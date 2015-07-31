@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.311"
 title: "Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Zentralschweiz anerkannten Vertragsschulen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/65907/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/65908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12773"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die gemäss Regionalem Schulabkommen
 Zentralschweiz anerkannten Vertragsschulen
-vom 1. Mai 2012 (Stand 1. August 2014)
+vom 1. Mai 2012 (Stand 1. August 2015)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Ziffer 2 des Kantonsratsbeschlusses über den Beitritt zum
 Regionalen Schulabkommen Innerschweiz vom 15. Oktober 1993 1),
@@ -26,8 +26,7 @@ Luzern
 Als Vertragsschulen im Kanton Luzern werden anerkannt:
 a.
 Sportschule Kriens: Volksschule, 7. bis 9. Schuljahr;
-b.
-Ausbildungszentrum Schweizerischer Fussballverband, Emmen: Sekundarstufe I, 8. und 9. Schuljahr;
+b. * …
 c.
 SEKplus Region Entlebuch: Sekundarstufe I, 7. bis 9. Schuljahr;
 d.
@@ -37,8 +36,9 @@ Reussbühl Luzern, Kantonsschule Sursee, Kantonsschule Willisau
 (alle Langzeitgymnasien nur für Schülerinnen und Schüler, welche
 die Aufnahmebedingungen für die Kantonsschule Obwalden sowie
 die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen
-sowie für Schülerinnen und Schüler, die ein Schwerpunktfach wählen, welches an der Kantonsschule Obwalden nicht angeboten wird
-und mit Grundlagenfach Italienisch);
+sowie für Schülerinnen und Schüler, die ein Schwerpunktfach
+wählen, welches an der Kantonsschule Obwalden nicht angeboten
+wird und mit Grundlagenfach Italienisch);
 
 1)
 
@@ -49,6 +49,24 @@ OGS 2012, 35
 410.311
 e.
 
+f.
+
+g. *
+
+h.
+i.
+
+k. *
+l.
+m.
+n. *
+o. *
+
+p.
+q.
+
+2
+
 Kurzzeitgymnasien: Kantonsschule Alpenquai Luzern, Sport- und
 Musikklasse, Kantonsschule Musegg Luzern, Kantonsschule Reussbühl Luzern, Kantonsschule Sursee, Kantonsschule Seetal Baldegg,
 Kantonsschule Schüpfheim, Kantonsschule Schüpfheim Gymnasium
@@ -58,31 +76,22 @@ Aufnahmebedingungen für die Kantonsschule Obwalden sowie die
 Promotionsbestimmungen der Kantonsschule Obwalden erfüllen sowie für Schülerinnen und Schüler, die ein Schwerpunktfach wählen,
 welches an der Kantonsschule Obwalden nicht angeboten wird und
 mit Grundlagenfach Italienisch);
-f.
 Maturitätsschule für Erwachsene, Reussbühl, Luzern: Maturitätslehrgang, Vorbereitungslehrgang Passerelle Berufsmatura – universitäre
 Hochschule;
-g. * Fach- und Wirtschaftsmittelschulzentrum Luzern: Fachmittelschulen:
+Fach- und Wirtschaftsmittelschulzentrum Luzern: Fachmittelschulen:
 Profil (Berufsfeld) Soziales, Profil (Berufsfeld) Pädagogik inkl. Fachmaturitätskurs, Orientierungsjahr an FMS als obligatorische Vorbereitung auf die Gesundheitsmittelschule;
-h.
 Fachmittelschule Sursee: Profil (Berufsfeld) Pädagogik inkl. Fachmaturitätskurs;
-i.
 Fachmittelschule KM Seetal: Profil (Berufsfeld) Pädagogik inkl.
 Fachmaturitätskurs, Profil (Berufsfeld) Musik inkl. Fachmaturitätskurs;
-k. * …
-l.
+…
 Berufsbildungszentrum Weiterbildung, Standort Luzern: Kurse Lesen und Schreiben für Erwachsene Ilettrismus;
-m. Validierungsverfahren inkl. ergänzende Bildung nach BBV Art. 31
+Validierungsverfahren inkl. ergänzende Bildung nach BBV Art. 31
 (Teilpauschalen I, II und III);
-n.
-Höhere Fachschule Gesundheit HFGZ Luzern: Pflegefachfrau/mann (dipl. HF) reguläre Ausbildung, Vollzeit, Teilzeit und berufsbegleitend, Pflegefachfrau/-mann (dipl. HF) verkürzte Ausbildung, Vollzeit, Teilzeit und berufsbegleitend, Update DIN I – Pflegefachfrau/mann (dipl. HF), Biomedizinischer Analytiker/in (dipl. HF);
-o. * MAZ – die Journalistenschule Luzern: Diplomausbildung Journalismus, Master of Arts in Journalism, Redaktionelle Fotografie, Visueller Journalismus;
-p.
+…
+MAZ – die Journalistenschule Luzern: Diplomausbildung Journalismus, Master of Arts in Journalism, Fotografie, Visueller Journalismus;
 Hochschule Luzern – Design & Kunst: Vorkurs für gestalterische Berufe Vollzeit und Teilzeit;
-q.
 Hochschule Luzern – Musik: Vorstudium Vollzeit, Vorkurs Teilzeit,
 Blasmusikdirektion B, Kirchenmusik C;
-
-2
 
 410.311
 r. *
@@ -113,13 +122,12 @@ Talentklassen (Sport, Kunst, Musik) MPS Rubiswil, Schwyz (Volksschule 7. bis 9. 
 b.
 Kantonsschule Kollegium Schwyz KKS: Maturitätsschule bilingual
 (nur für Schülerinnen und Schüler, welche die Aufnahmebedingungen der Kantonsschule Obwalden sowie die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen);
-c. * Theresianum Ingenbohl: Maturitätsschule bilingual (nur für Schülerin-nen, welche die Aufnahmebedingungen für die Kantonsschule
+c. * Theresianum Ingenbohl: Maturitätsschule bilingual (nur für Schülerinnen, welche die Aufnahmebedingungen für die Kantonsschule
 Obwalden sowie die Promotionsbestimmungen der Kantonsschule
-Obwalden erfüllen), Fachmittelschule Kanton Schwyz: Berufsfeld
-Pädagogik(Fachmaturität Pädagogik), Berufsfeld Gesundheit, Fachmaturität Gesundheit, Berufsfeld Soziales, Fachmaturität Soziale
-Arbeit;
+Obwalden erfüllen), Fachmittelschule: Berufsfeld Pädagogik(Fachmaturität Pädagogik), Berufsfeld Gesundheit, Fachmaturität Gesundheit, Berufsfeld Soziales, Fachmaturität Soziale Arbeit;
 d. * …
-e. * Pädagogische Hochschule Schwyz: Vorbereitungskurs auf die Aufnahmeprüfung an die PH Schwyz Niveau I.
+e. * Pädagogische Hochschule Schwyz: Vorbereitungskurs auf die Aufnahmeprüfung an die PH Schwyz Niveau I (Vollzeit und Teilzeit); Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein
+zusätzliches Fach): Primarstufe (10 bis max. 15 ECTS).
 Art. 4
 
 Nidwalden
@@ -133,9 +141,7 @@ Orientierungsschule Hergiswil: Begabtenförderung Ski Alpin (Volksschule 7. bis 
 3
 
 410.311
-b.
-
-Mittelschule Kollegium St. Fidelis Stans: Maturitätsschule (nur für
+b. * Kantonale Mittelschule Nidwalden, Stans: Maturitätsschule (nur für
 Schülerinnen und Schüler, welche die Aufnahmebedingungen für die
 Kantonsschule Obwalden sowie die Promotionsbestimmungen der
 Kantonsschule Obwalden erfüllen sowie für Schülerinnen und Schüler, die ein Schwerpunktfach wählen, welches an der Kantonsschule
@@ -157,8 +163,8 @@ Pädagogik;
 d.
 Validierungsverfahren inkl. ergänzende Bildung nach BBV Art. 31
 (Teilpauschalen I, II und III);
-e. * Pädagogische Hochschule Zug: Vorbereitungskurs auf die Aufnahmeprüfung an die PH Zug Niveau I; Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach): Primarstufe
-(10 bis max. 15 ECTS).
+e. * Pädagogische Hochschule Zug: Vorbereitungskurs auf die Aufnahmeprüfung an die PH Zug Niveau I (Vollzeit und Teilzeit); Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches
+Fach): Primarstufe (10 bis max. 15 ECTS).
 f. * Kunst- und Sportklasse Cham: Sekundarstufe I, 7. bis 9. Schuljahr.
 Art. 6
 
@@ -187,9 +193,11 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2012, 35
 geändert durch:
 - Nachtrag vom 26. März 2013, in Kraft seit 1. August 2013 (OGS 2013,
-15)
+15),
 - Nachtrag vom 25. März 2014, in Kraft seit 1. August 2014 (OGS 2014,
-11)
+11),
+- Nachtrag vom 17. März 2015, in Kraft seit 1. August 2015 (OGS 2015,
+17)
 
 5
 
@@ -222,6 +230,13 @@ Fundstelle
 25.03.2014
 25.03.2014
 25.03.2014
+17.03.2015
+17.03.2015
+17.03.2015
+17.03.2015
+17.03.2015
+17.03.2015
+17.03.2015
 
 01.08.2012
 01.08.2013
@@ -239,6 +254,13 @@ Fundstelle
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Erlass
 Art. 1 Abs. 1, g.
@@ -256,6 +278,13 @@ Art. 3 Abs. 1, d.
 Art. 4 Abs. 1, c.
 Art. 5 Abs. 1, b.
 Art. 5 Abs. 1, f.
+Art. 1 Abs. 1, b.
+Art. 1 Abs. 1, n.
+Art. 1 Abs. 1, o.
+Art. 3 Abs. 1, c.
+Art. 3 Abs. 1, e.
+Art. 4 Abs. 1, b.
+Art. 5 Abs. 1, e.
 
 Erstfassung
 geändert
@@ -273,6 +302,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 OGS 2012, 35
 OGS 2013, 15
@@ -290,6 +326,13 @@ OGS 2014, 11
 OGS 2014, 11
 OGS 2014, 11
 OGS 2014, 11
+OGS 2015, 17
+OGS 2015, 17
+OGS 2015, 17
+OGS 2015, 17
+OGS 2015, 17
+OGS 2015, 17
+OGS 2015, 17
 
 6
 
@@ -307,57 +350,88 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1 Abs. 1, b.
 Art. 1 Abs. 1, g.
 Art. 1 Abs. 1, g.
 Art. 1 Abs. 1, k.
+Art. 1 Abs. 1, n.
+Art. 1 Abs. 1, o.
 Art. 1 Abs. 1, o.
 Art. 1 Abs. 1, r.
 Art. 1 Abs. 1, r.
 Art. 2 Abs. 1, a.
 Art. 3 Abs. 1, c.
+Art. 3 Abs. 1, c.
 Art. 3 Abs. 1, d.
 Art. 3 Abs. 1, e.
+Art. 3 Abs. 1, e.
+Art. 4 Abs. 1, b.
 Art. 4 Abs. 1, c.
 Art. 5 Abs. 1, a.
 Art. 5 Abs. 1, b.
 Art. 5 Abs. 1, e.
+Art. 5 Abs. 1, e.
 Art. 5 Abs. 1, f.
 
 01.05.2012
+17.03.2015
 26.03.2013
 25.03.2014
 25.03.2014
+17.03.2015
 25.03.2014
+17.03.2015
 26.03.2013
 25.03.2014
 25.03.2014
 26.03.2013
+17.03.2015
+25.03.2014
+26.03.2013
+17.03.2015
+17.03.2015
 25.03.2014
 26.03.2013
 25.03.2014
 26.03.2013
-25.03.2014
-26.03.2013
+17.03.2015
 25.03.2014
 
 01.08.2012
+01.08.2015
 01.08.2013
 01.08.2014
 01.08.2014
+01.08.2015
 01.08.2014
+01.08.2015
 01.08.2013
 01.08.2014
 01.08.2014
 01.08.2013
+01.08.2015
+01.08.2014
+01.08.2013
+01.08.2015
+01.08.2015
 01.08.2014
 01.08.2013
 01.08.2014
 01.08.2013
-01.08.2014
-01.08.2013
+01.08.2015
 01.08.2014
 
 Erstfassung
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -365,30 +439,34 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 eingefügt
 
 OGS 2012, 35
+OGS 2015, 17
 OGS 2013, 15
 OGS 2014, 11
 OGS 2014, 11
+OGS 2015, 17
 OGS 2014, 11
+OGS 2015, 17
 OGS 2013, 15
 OGS 2014, 11
 OGS 2014, 11
 OGS 2013, 15
+OGS 2015, 17
+OGS 2014, 11
+OGS 2013, 15
+OGS 2015, 17
+OGS 2015, 17
 OGS 2014, 11
 OGS 2013, 15
 OGS 2014, 11
 OGS 2013, 15
-OGS 2014, 11
-OGS 2013, 15
+OGS 2015, 17
 OGS 2014, 11
 
 7
