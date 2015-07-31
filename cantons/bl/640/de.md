@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/7665/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/7667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 640
 
 Bildungsgesetz
-Vom 6. Juni 2002 (Stand 1. August 2014)
+Vom 6. Juni 2002 (Stand 1. August 2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
@@ -43,10 +43,9 @@ in ihren geistigen, körperlichen, seelischen, kulturellen und sozialen Fähigke
 Tradition verpflichtet.
 2
 Die angebotenen Bildungswege sind gleichwertig. Die Schulen, Lehrbetriebe
-und anderen Bildungsstätten vermitteln ihren Schülerinnen, Schülern oder Berufslernenden das für ihr Leben nötige Wissen und stärken ihr Selbstvertrauen.
-Sie achten dabei ihre geschlechtliche und kulturelle Identität und geben ihnen
-Werte weiter, die sie zu einem verantwortungsvollen Verhalten gegenüber den
-Menschen und der Umwelt befähigen. *
+und anderen Bildungsstätten vermitteln ihren Schülerinnen, Schülern oder
+Berufslernenden das für ihr Leben nötige Wissen und stärken ihr Selbstvertrauen. Sie achten dabei ihre geschlechtliche und kulturelle Identität und geben ihnen Werte weiter, die sie zu einem verantwortungsvollen Verhalten gegenüber
+den Menschen und der Umwelt befähigen. *
 3
 Schülerinnen, Schüler und Berufslernende tragen ihrem Alter entsprechend
 zum Erfolg ihrer Ausbildung bei. Sie respektieren die Regeln der Schule. *
@@ -206,8 +205,7 @@ Ausserkantonaler Schulbesuch
 Der Besuch ausserkantonaler staatlicher oder staatlich anerkannter Schulen
 steht grundsätzlich frei.
 2
-Ist eine finanzielle Leistung der Trägerschaft, ausgenommen Leistungen
-gemäss § 100 Absatz 2, damit verbunden, muss der ausserkantonale Schulbesuch durch die Bildungs-, Kultur- und Sportdirektion bewilligt werden.
+Ist eine finanzielle Leistung der Trägerschaft, ausgenommen Leistungen gemäss § 100 Absatz 2, damit verbunden, muss der ausserkantonale Schulbesuch durch die Bildungs-, Kultur- und Sportdirektion bewilligt werden.
 § 9
 Unentgeltlichkeit
 1
@@ -277,10 +275,10 @@ Anforderungsniveau E und P: Richtzahl 22, Höchstzahl 24
 d.
 Kleinklassen / Einführungsklassen: Richtzahl 10, Höchstzahl 13
 e.
-Berufsfachschule: Hochstzahl 22
+Berufsfachschule: Richtzahl 22
 f.
 Gymnasium, Berufsvorbereitende Schule BVS 2 und Fachmittelschule:
-Hochstzahl 24
+Richtzahl 24
 2
 Im Kindergarten sowie in der Primar- und Sekundarschule wird ab dem 6.
 fremdsprachigen Kind in einer Klasse dieses und jedes weitere fremdsprachige
@@ -562,8 +560,8 @@ Schülern den Schulbesuch in einem anderen Schulkreis bewilligen oder einzelne S
 § 31 *
 Ziel
 1
-Die Berufsfachschulen, die Lehrbetriebe und die Überbetrieblichen Kurse
-führen die Berufslernenden zu einem Abschluss einer beruflichen Grundbildung sowie zur Fachhochschulreife.
+Die Berufsfachschulen, die Lehrbetriebe und die Überbetrieblichen Kurse führen die Berufslernenden zu einem Abschluss einer beruflichen Grundbildung
+sowie zur Fachhochschulreife.
 2
 Sie vermitteln die zur Ausübung eines Berufes nötigen Kenntnisse und Fertigkeiten, fördern die Bereitschaft zur Fort- und Weiterbildung und stärken die
 Teamfähigkeit und Sozialkompetenz der Berufslernenden.
@@ -785,8 +783,7 @@ den volljährigen Schülerinnen und Schüler zu erfolgen. *
 im Einverständnis mit den Erziehungsberechtigten. In die Einführungsklasse ist
 eine Aufnahme gemäss § 25 Absatz 3 auch ohne Einverständnis der Erziehungsberechtigten möglich.
 4
-Für die Kursbildung und die Einzelmassnahmen der Speziellen Förderung
-gemäss § 44 Absatz 1 Buchstaben a bis e können Lektionenpauschalen vorgesehen werden.
+Für die Kursbildung und die Einzelmassnahmen der Speziellen Förderung gemäss § 44 Absatz 1 Buchstaben a bis e können Lektionenpauschalen vorgesehen werden.
 5
 Das Nähere regelt die Verordnung.
 § 46
@@ -915,7 +912,8 @@ Der Kanton kann weitere Hochschul- und Fachhochschulverträge abschliessen und s
 Ziel
 1
 Die mit der Erwachsenenbildung befassten Schulen und Institutionen fördern
-das lebenslange Lernen der Menschen und helfen ihnen, persönliche und berufliche Veränderungsprozesse zu gestalten.
+das lebenslange Lernen der Menschen und helfen ihnen, persönliche und
+berufliche Veränderungsprozesse zu gestalten.
 § 55
 Aufgaben des Kantons
 1
@@ -1607,8 +1605,7 @@ Der Schulrat kann auf Antrag der Schulleitung Schülerinnen und Schüler, die
 in schwerer Weise gegen Ordnung und Disziplin verstossen haben, aus der
 Schule ausschliessen.
 3
-Der Schulrat hört die Erziehungsberechtigten und die Kindes- und Erwachsenenschutzbehörde an, wenn er den Ausschluss von Schülerinnen und
-Schülern erwägt. Der Ausschluss hebt die Schulpflicht nicht auf. *
+Der Schulrat hört die Erziehungsberechtigten und die Kindes- und Erwachsenenschutzbehörde an, wenn er den Ausschluss von Schülerinnen und Schülern erwägt. Der Ausschluss hebt die Schulpflicht nicht auf. *
 4
 Das Nähere regelt die Verordnung.
 § 91
@@ -1701,13 +1698,13 @@ GS 34.0637
 
 640
 
-c.
+c. *
 
-an die Kosten von Überbetrieblichen Kursen durch Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der Interkantonalen Berufsfachschulvereinbarung definierten Ansätzen;
+an die Kosten von Überbetrieblichen Kursen durch um 100% erhöhte ProKopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen
+Berufsfachschulvereinbarung vom 22. Juni 20061) definierten Ansätzen.
+*
 d.
-an die Kosten für Baselbieter Lernende, deren Kurszentrum sich im
-Kanton Basel-Landschaft befindet, darüber hinaus durch einen Zuschlag
-von 100% auf die unter c. genannten Ansätze.
+…
 2
 Der Kanton kann zudem Beiträge leisten:
 a.
@@ -1717,7 +1714,8 @@ an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen;
 c.
 an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung der Ausbildung dienen.
 3
-Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten, beruflichen Grundschulen, Lehrlingsheimen und Fort- und Weiterbildungsveranstaltungen sowie an interkantonale Einrichtungen und Veranstaltungen ausrichten.
+Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten,
+beruflichen Grundschulen, Lehrlingsheimen und Fort- und Weiterbildungsveranstaltungen sowie an interkantonale Einrichtungen und Veranstaltungen ausrichten.
 4
 Das Nähere regelt die Verordnung.
 § 99
@@ -1745,6 +1743,8 @@ Der Landrat kann zum Erhalt einer für den gesamten Bildungssektor wichti gen Pr
 gewähren.
 4
 Das Nähere regelt die Verordnung.
+
+1) SGS 681.22, GS 36.0854
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1787,8 +1787,7 @@ bei teilzeitlicher Nutzung: Mietwert, Mietflächenquotient, Belegungsquotient, R
 Bei Vertragsverlängerung, spätestens jedoch nach 5 Jahren, erfolgt eine Anpassung an die Teuerung im Umfang von 80% des veränderten Landesindexes
 für Konsumentenpreise.
 3
-Die Korrektur des Zustandsquotienten erfolgt bei Vertragsverlängerung,
-spätestens jedoch alle 5 Jahre.
+Die Korrektur des Zustandsquotienten erfolgt bei Vertragsverlängerung, spätestens jedoch alle 5 Jahre.
 4
 Die Berechnung des Mietzinses für Aussensportanlagen erfolgt pauschal auf
 der Basis eines Drittels der jährlichen Betriebskosten.
@@ -1820,8 +1819,7 @@ Eigentumsverhältnisse gehen Land, Gebäude und Umgebung in das Eigentum
 einer Hand über.
 3
 Hat der Kanton von einer Gemeinde oder eine Gemeinde vom Kanton eine
-Schulbaute erworben und wird diese nicht mehr für öffentliche Zwecke
-benötigt, besteht gegenseitig ein zeitlich unbefristetes Rückkaufsrecht. Der Erwerbspreis richtet sich nach § 102e.
+Schulbaute erworben und wird diese nicht mehr für öffentliche Zwecke benötigt, besteht gegenseitig ein zeitlich unbefristetes Rückkaufsrecht. Der Erwerbspreis richtet sich nach § 102e.
 4
 Das Nähere regelt die Verordnung.
 § 102e * Berechnungsgrundlagen für den Erwerbspreis
@@ -3382,6 +3380,36 @@ eingefügt
 
 GS 38.34
 
+25.06.2015
+
+01.08.2015
+
+§ 98 Abs. 1, lit. c.
+
+geändert
+
+GS 2015.056
+
+25.06.2015
+
+01.08.2015
+
+§ 98 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2015.056
+
+25.06.2015
+
+01.08.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.056
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -4285,6 +4313,26 @@ totalrevidiert
 
 GS 36.848
 
+§ 98 Abs. 1, lit. c.
+
+25.06.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.056
+
+§ 98 Abs. 1, lit. d.
+
+25.06.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.056
+
 § 100 Abs. 2
 
 11.09.2008
@@ -4615,6 +4663,23 @@ aufgehoben
 
 GS 37.505
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+48
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 112p
 
 10.02.2011
@@ -4635,23 +4700,6 @@ aufgehoben
 
 GS 37.505
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-48
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Titel 7.4
 
 14.12.2005
@@ -4661,6 +4709,16 @@ Titel 7.4
 eingefügt
 
 GS 35.901
+
+Anhang 1
+
+25.06.2015
+
+01.08.2015
+
+Inhalt geändert
+
+GS 2015.056
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -4698,6 +4756,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+25.06.2015
+
+2015.056
+
+01.08.2015
+
+LRV 2015/037
 
 17.06.2010
 
@@ -4835,8 +4901,6 @@ Dezember 2009
 
 01.08.2003
 
-rückwirkend in Kraft
-
 21.04.2005
 
 35.852
@@ -4848,3 +4912,5 @@ rückwirkend in Kraft
 34.1134
 
 01.08.2003
+
+rückwirkend in Kraft
