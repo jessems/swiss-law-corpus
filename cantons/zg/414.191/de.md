@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.191"
 title: "Reglement über die Abschlussprüfungen an der Fachmittelschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.191/versions/1220/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.191/versions/1460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20660"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Abschlussprüfungen an der Fachmittelschule
 
-Vom 18. Juli 2008 (Stand 1. August 2013)
+Vom 18. Juli 2008 (Stand 1. August 2015)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -31,9 +31,9 @@ beschliesst:
 
 ###### § 2 Unregelmässigkeiten
 
-<sup>1</sup> Das Mitbringen und die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit können die Wegweisung von der ganzen Prüfung, die Verweigerung oder die Ungültigerklärung des Abschlusszeugnisses zur Folge haben. Die Prüfungskommission entscheidet, ob und gegebenenfalls wann die Prüfung wiederholt werden kann.
+<sup>1</sup> Unregelmässigkeiten im Zusammenhang mit Abschlussarbeiten (z. B. Einreichung eines Plagiats) oder den Abschlussprüfungen (insbesondere Mitbringen oder Gebrauch unerlaubter Hilfsmittel sowie Zuspätkommen oder Nichterscheinen) können mit einem Notenabzug, einem Ausschluss von den Prüfungen oder der Nichtbestanden-Erklärung der Abschlussprüfungen sanktioniert werden. \*
 
-<sup>2</sup> Liegt der begründete Verdacht einer Unregelmässigkeit vor, so erhält die Kandidatin bzw. der Kandidat im Einvernehmen mit der Schulleitung im betreffenden Fach neue Aufgaben.
+<sup>2</sup> … \*
 
 <sup>3</sup> Über jeden Vorfall ist von der Aufsichtsperson sofort ein Protokoll aufzunehmen und an die Schulleitung weiterzuleiten.
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### § 3 Prüfungskommission
 
-<sup>1</sup> Die Direktion für Bildung und Kultur wählt die Prüfungskommission. Sie setzt sich zusammen aus dem Leiter des Amtes für Mittelschulen (Präsident), zwei Vertreterinnen und Vertretern der Schulkommission, einer Vertretung der Schulleitung, einer Vertretung der PHZ Zug sowie einer Vertretung für die Bereiche Gesundheit und/oder Soziale Arbeit. \*
+<sup>1</sup> Die Direktion für Bildung und Kultur wählt die Prüfungskommission. Sie setzt sich zusammen aus der Leiterin oder dem Leiter des Amtes für Mittelschulen (Präsidentin oder Präsident), zwei Vertreterinnen und Vertretern der Schulkommission, einer Vertretung der Schulleitung, einer Vertretung der PH Zug sowie einer Vertretung für die Bereiche Gesundheit bzw. Soziale Arbeit. \*
 
 <sup>2</sup> Die Prüfungskommission hat insbesondere folgende Aufgaben:
 
@@ -257,7 +257,7 @@ beschliesst:
 
 <sup>6</sup> Falls der schriftliche Teil ungenügend ist, kann die Arbeit innert einer von der Schule festgelegten Frist verbessert werden.
 
-<sup>7</sup> Die mündliche Präsentation zählt zu einem Viertel für die Note der Fachmaturitätsarbeit.
+<sup>7</sup> Die mündliche Präsentation zählt zu einem Drittel für die Note der Fachmaturitätsarbeit. \*
 
 ###### § 23 Prüfungsfächer und Dauer
 
@@ -576,6 +576,10 @@ GS 29, 887
 | 31.08.2013 | 01.08.2013 | § 23 Abs. 2 | geändert | GS 2013/054 |
 | 31.08.2013 | 01.08.2013 | § 25 Abs. 4 | eingefügt | GS 2013/054 |
 | 31.08.2013 | 01.08.2013 | § 27 Abs. 3 | aufgehoben | GS 2013/054 |
+| 01.08.2015 | 01.08.2015 | § 2 Abs. 1 | geändert | GS 2015/038 |
+| 01.08.2015 | 01.08.2015 | § 2 Abs. 2 | aufgehoben | GS 2015/038 |
+| 01.08.2015 | 01.08.2015 | § 3 Abs. 1 | geändert | GS 2015/038 |
+| 01.08.2015 | 01.08.2015 | § 22 Abs. 7 | geändert | GS 2015/038 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -583,8 +587,11 @@ GS 29, 887
 |---|---|---|---|---|
 | Erlass | 18.07.2008 | 01.08.2008 | Erstfassung | GS 29, 887 |
 | Ingress | 17.09.2010 | 01.10.2010 | geändert | GS 30, 605 |
+| § 2 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/038 |
+| § 2 Abs. 2 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/038 |
 | § 3 Abs. 1 | 17.09.2010 | 01.10.2010 | geändert | GS 30, 605 |
 | § 3 Abs. 1 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
+| § 3 Abs. 1 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/038 |
 | § 5 Abs. 2 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 8 Abs. 2 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 9 Abs. 1, d) | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
@@ -597,6 +604,7 @@ GS 29, 887
 | § 15 Abs. 2, d) | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 15 Abs. 2, e) | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 15 Abs. 2, f) | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
+| § 22 Abs. 7 | 01.08.2015 | 01.08.2015 | geändert | GS 2015/038 |
 | § 23 Abs. 1, c) | 31.08.2013 | 01.08.2013 | geändert | GS 2013/054 |
 | § 23 Abs. 2 | 31.08.2013 | 01.08.2013 | geändert | GS 2013/054 |
 | § 25 Abs. 4 | 31.08.2013 | 01.08.2013 | eingefügt | GS 2013/054 |
