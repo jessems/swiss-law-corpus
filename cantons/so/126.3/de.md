@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/77977/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/77987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Februar 2015)
+vom 25. Oktober 2004 (Stand 1. August 2015)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -2830,25 +2830,26 @@ Die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, insbesondere die 
 Der Anspruch auf die AHV-Ersatzrente richtet sich nach § 26 der Statuten
 der Kantonalen Pensionskasse Solothurn vom 3. Juni 1992 (Statuten; BGS
 126.582).
-§ 205. Beteiligung des Arbeitgebers an der Finanzierung der
+§ 205. 1 )Beteiligung des Arbeitgebers an der Finanzierung der
 AHV-Ersatzrente
 1
-Die Finanzierung der AHV-Ersatzrente richtet sich grundsätzlich nach §
-43 der Statuten der Kantonalen Pensionskasse Solothurn. Zusätzlich beteiligt sich der Arbeitgeber an der Finanzierung der AHV-Ersatzrenten, die
-nach dem vollendeten 60. Altersjahr ausgerichtet werden, wie folgt:
-a) während zwei Jahren wird die AHV-Ersatzrente vollständig vom Arbeitgeber finanziert;
-b) von den zusätzlich ausgerichteten AHV-Ersatzrenten übernimmt der
-Arbeitgeber folgende Anteile:
+Die Finanzierung der AHV-Ersatzrente richtet sich nach § 25 des Vorsorgereglementes der Pensionskasse Kanton Solothurn. Zusätzlich beteiligt
+sich der Arbeitgeber an der Finanzierung der AHV-Ersatzrente, die nach
+dem vollendeten 60. Altersjahr ausgerichtet wird, wie folgt:
+a) …
+b) von der ausgerichteten AHV-Ersatzrente übernimmt der Arbeitgeber
+folgende Anteile:
 - 100%, wenn der Lohn (ohne Zulagen für Bereitschaftsdienste,
 Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze)
-vor dem Altersrücktritt nicht höher war als der Maximallohn in der Lohnklasse 12;
+vor dem Altersrücktritt nicht höher war als der Maximallohn in der
+Lohnklasse 12;
 - 45%, wenn der Lohn (ohne Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze) vor dem
 Altersrücktritt höher war als der Maximallohn in der Lohnklasse 19;
 - Wenn der Lohn (ohne Zulagen für Bereitschaftsdienste, Nachtdienste, unregelmässige Arbeitszeiten oder Sondereinsätze) vor dem Altersrücktritt den Maximallohn in der Lohnklasse 12 überschritt aber
 höchstens dem Maximallohn in der Lohnklasse 19 entsprach, so wird
 der prozentuale Anteil durch lineare Interpolation bestimmt. Die Interpolation ist in Anhang 2 NB AT GAV tabellarisch dargestellt.
 2
-…1)
+…
 
 E. Verantwortlichkeit, Rechtsbeistand,
 Administrative Untersuchung
@@ -2860,7 +2861,7 @@ dem Verantwortlichkeitsgesetz (VG; BGS 124.21)
 
 )
 
-§ 205 Absatz 2 aufgehoben am 8. Mai 2012.
+§ 205 Fassung vom 17. Februar 2015.
 
 57
 
@@ -2907,7 +2908,7 @@ Der Arbeitgeber hat die Persönlichkeit und die Gesundheit der Arbeitnehmenden z
 2
 Er hat zum Schutz von Leben, Gesundheit und persönlicher Integrität der
 Arbeitnehmenden die Massnahmen zu treffen, die nach den Erfahrungen
-notwendig, nach dem Stand der Technik anwendbar und den Verhältnissen des Betriebes angemessen sind, soweit es mit Rücksicht auf das einzel1
+notwendig, nach dem Stand der Technik anwendbar und den Verhältnis1
 
 )
 
@@ -2916,7 +2917,7 @@ notwendig, nach dem Stand der Technik anwendbar und den Verhältnissen des Betri
 § 207 Absatz 3bis eingefügt am 8. Juni 2010.
 
 126.3
-ne Anstellungsverhältnis und die Natur der Arbeitsleistung ihm billigerweise zugemutet werden kann.
+sen des Betriebes angemessen sind, soweit es mit Rücksicht auf das einzelne Anstellungsverhältnis und die Natur der Arbeitsleistung ihm billigerweise zugemutet werden kann.
 3
 Der Arbeitgeber hat insbesondere die betrieblichen Einrichtungen und
 die Arbeitsabläufe so zu gestalten, dass Gesundheitsgefährdungen und
@@ -2955,7 +2956,6 @@ c) Nötigungen;
 d) Nachstellungen inner- und ausserhalb des Betriebes;
 e) Annäherungsversuche, die mit Versprechen von Vorteilen oder Androhen
 von Nachteilen einhergehen;
-
 59
 
 126.3
@@ -4245,20 +4245,31 @@ Der jährliche Grundlohn basiert auf dem Landesindex der Konsumentenpreise vom M
 Durch die Beifügung des Buchstabens a bei einer Lohnklasse wird der
 Grundlohn um einen Drittel der Differenz zur nächst höheren Lohnklasse
 erhöht.
-§ 243. Grundlohn für soziales und medizinisches Personal
-Der Grundlohn für soziales und medizinisches Personal beträgt 105% der
-Beträge nach § 239 GAV.
+§ 243. 2Grundlohn für soziales und medizinisches Personal
+Der Grundlohn für soziales und medizinisches Personal beträgt für Mitarbeitende mit Stellenantritt vor dem 1. Januar 2016 105% der Beträge nach
+§ 239 GAV. Für Mitarbeitende mit Stellenantritt ab dem 1. Januar 2016
+wird der Grundlohn gemäss § 239 GAV festgelegt.
 § 244. Erfahrungsanstiege für soziales und medizinisches Personal
 Die ersten 10 Erfahrungsanstiege für soziales und medizinisches Personal
-betragen 3%, die weiteren Erfahrungsanstiege je 2.5%.
+mit Stellenantritt vor dem 1. Januar 2016 betragen 3%, die weiteren Erfahrungsanstiege je 2.5%. Für Mitarbeitende mit Stellenantritt ab dem
+1. Januar 2016 gilt der Erfahrungszuschlag nach § 133 GAV.
 
 1
 
 )
+)
+
+2
+
+)
+
+3
 
 76
 
 § 242 Sachüberschrift Fassung vom 26. Juni 2012.
+§ 243 Fassung vom 11. August 2015.
+§ 244 Fassung vom 11. August 2015.
 
 77
 
@@ -5522,10 +5533,10 @@ a. Arbeitszeit der Assistenz- und Oberärztinnen und -ärzte
 1
 Die Sollarbeitszeit der Assistenz- und Oberärztinnen und -ärzte wird innerhalb eines Rahmens von 42 bis 50 Wochenstunden festgelegt.
 2
-Der Klinikchef oder die Klinikchefin legt innerhalb des Rahmens von Absatz 1 gemäss den Bedürfnissen der Klinik die Sollarbeitszeit der dort be78
+Der Klinikchef oder die Klinikchefin legt innerhalb des Rahmens von Absatz 1 gemäss den Bedürfnissen der Klinik die Sollarbeitszeit der dort beschäftigten Assistenz- und Oberärztinnen und -ärzte fest. Bei der Festle78
 
 126.3
-schäftigten Assistenz- und Oberärztinnen und -ärzte fest. Bei der Festlegung sind auch die Zeiten für Weiter- und Fortbildung sowie für Supervision zu berücksichtigen.
+gung sind auch die Zeiten für Weiter- und Fortbildung sowie für Supervision zu berücksichtigen.
 3
 Es werden folgende Sollarbeitszeiten empfohlen:
 a) für Betriebe mit 24-Stunden-Notfalldienst: 48 Wochenstunden;
@@ -5604,23 +5615,29 @@ geht.
 
 b. Löhne und Lohnnebenleistungen
 1. Löhne
-§ 255. Einstufung der Assistenzärztinnen und -ärzte
+§ 255.1) Einstufung der Assistenzärztinnen und -ärzte
 1
-Assistenzärztinnen und -ärzte, welche mit Wirkung ab 1.1.2005 oder später angestellt werden, werden in die Lohnklasse 20 der Besoldungstabelle
-für soziale und medizinische Funktionen eingereiht.
+Assistenzärztinnen und –ärzte mit Stellenantritt vor dem 1. Januar 2016
+werden in die Lohnklasse 20 der Lohntabelle für soziale und medizinische
+1
+
+)
 
 80
 
-126.3
-2
-Die ersten vier jährlichen Erfahrungsanstiege sind bei den Assistenzärztinnen und -ärzten doppelte (E0, E2, E4, E6, E8; danach E9, E10 usw. bis
-E16).
+§ 255 Fassung vom 11. August 2015.
 
-§ 256. Einstiegslohn der Oberärztinnen und -ärzte mit FMH-Titel
-Oberärztinnen und -ärzte mit FMH-Titel, welche mit Wirkung ab 1.1.2005
-oder später angestellt werden, werden im 1. Erfahrungsjahr in die Erfahrungsstufe 2 der LK 28 der Besoldungstabelle für soziale und medizinische
-Funktionen eingereiht.
-§ 256bis.1) Einstiegslohn der Assistenz- und Oberärztinnen und -ärzte
+126.3
+Funktionen eingereiht. Für Assistenzärztinnen und –ärzte mit Stellenantritt ab dem 1. Januar 2016 wird der Grundlohn gemäss § 239 GAV festgelegt.
+2
+Die ersten vier jährlichen Erfahrungsanstiege sind bei den Assistenzärztinnen und –ärzten doppelte (E0, E2, E4, E6, E8; danach E9, E10 usw. bis
+E16).
+§ 256.1) Einstiegslohn der Oberärztinnen und -ärzte mit FMH-Titel
+Oberärztinnen und –ärzte mit FMH-Titel mit Stellenantritt vor dem 1. Januar 2016 werden im 1. Erfahrungsjahr in die Erfahrungsstufe 2 der LK 28
+der Besoldungstabelle für soziale und medizinische Funktionen eingereiht.
+Für Oberärztinnen und –ärzte mit FMH-Titel mit Stellenantritt ab dem
+1. Januar 2016 wird der Grundlohn gemäss § 239 GAV festgelegt. Die Einreihung im 1. Erfahrungsjahr erfolgt in der Erfahrungsstufe 2 der LK 28.
+§ 256bis.2) Einstiegslohn der Assistenz- und Oberärztinnen und -ärzte
 Die Dienstjahre der Assistenz- und Oberärztinnen und -ärzte in der gleichen Funktion in anderen Anstalten werden bei der Festsetzung des Einstieglohnes in der Regel voll angerechnet.
 § 257. Honoraranspruch bei Vertretung von Chefärzten
 Behandelt ein Oberarzt in Vertretung des Chefarztes einen Patienten der
@@ -5642,33 +5659,34 @@ Befristet angestellten Assistenz- und Oberärztinnen und –ärzten wird der
 Leistungsbonus in Anlehnung an die Mitarbeitendenbeurteilung festgesetzt und pro rata temporis ausbezahlt. Massgebend als Bemessungsperiode ist die effektive Anstellungsdauer bis zum Ende der jeweiligen Mitarbeitendenbeurteilungsperiode bzw. bis zum Austrittstermin. Umfasst die
 Anstellungsdauer weniger als sechs Monate, kann ein Leistungsbonus nur
 ausgerichtet werden, wenn die Ärztin oder der Arzt Sonderleistungen
-erbracht hat.2)
+erbracht hat.3)
 2
 Befristet angestellten Assistenz- und Oberärztinnen und -ärzten wird der
 Erfahrungszuschlag nicht auf den 1. Januar, sondern jeweils nach 12monatiger Anstellungsdauer, auf den 1. des darauffolgenden Monats gewährt.
-3
-Die Beurteilungsperiode dauert jeweils 12 Monate, gerechnet ab Anstellungsbeginn.3)
-4
-Am Anfang jeder Beurteilungsperiode (erstmals bei Anstellungsbeginn,
-spätestens bis zum Ende der Probezeit) werden auch die zu erreichenden
-
 1
 
 )
 )
-3
 )
-2
 
+2
+3
+
+§ 256 Fassung vom 11. August 2015.
 § 256bis eingefügt am 8. Juni 2010.
 § 258 Absatz 1 Fassung vom 8. Mai 2012.
-§ 258 Absatz 3 angefügt am 8. Mai 2012.
 
 81
 
 126.3
+3
+
+Die Beurteilungsperiode dauert jeweils 12 Monate, gerechnet ab Anstellungsbeginn.1)
+4
+Am Anfang jeder Beurteilungsperiode (erstmals bei Anstellungsbeginn,
+spätestens bis zum Ende der Probezeit) werden auch die zu erreichenden
 Weiterbildungsziele vereinbart und am Ende jeder Beurteilungsperiode
-beurteilt.1)
+beurteilt.2)
 2. Lohnnebenleistungen
 § 259. Vergütung für inkonveniente Dienste von Chefärztinnen und ärzten sowie Leitenden Ärztinnen und Ärzten
 Chefärztinnen und -ärzte sowie Leitende Ärztinnen und Ärzte haben keinen Anspruch auf Vergütung für inkonveniente Dienste.
@@ -5698,9 +5716,13 @@ Das Personal hat sich einer ärztlichen Eintrittsuntersuchung sowie periodischen
 1
 
 )
+)
+
+2
 
 82
 
+§ 258 Absatz 3 angefügt am 8. Mai 2012.
 § 258 Absatz 4 angefügt am 8. Mai 2012.
 
 126.3
@@ -5836,9 +5858,10 @@ Wohn- und Arbeitsort als Dienstfahrten.
 
 )
 )
-3
 )
+
 2
+3
 
 86
 
@@ -5935,25 +5958,24 @@ Als Spezialdienste gelten Einsätze, bei denen aus betrieblichen Gründen
 keine ordentliche Pause eingehalten und das Dienstende nicht festgesetzt
 werden kann. Sie sind im Dienstplan als solche zu bezeichnen und dauern
 in der Regel mindestens 6, höchstens 10 Stunden.
-
-88
-
-126.3
 2
 Der Zeitzuschlag beträgt 10% pro Stunde, zusätzlich zum Zeitzuschlag
 für Nacht-, Wochenend- und Feiertagsarbeit.
+88
 
+126.3
 3. Lohnnebenleistungen
 § 287. Nachtdienst
 Für einen Nachtdienst wird dem Korpsangehörigen eine Hauptmahlzeit
 und eine Zwischenverpflegung nach § 148 GAV vergütet.
 § 288. Schichtdienst
-1
 Pro Schichtdienst werden den Korpsangehörigen zwei Zwischenverpflegungen nach § 148 Absatz 2 GAV vergütet. Für Schichtdienst während der
 Nacht gilt § 287 GAV.
 2
 Wer ausschliesslich in der Observationsgruppe Dienst leistet, erhält eine
 Zulage von 500 Franken pro Monat.
+1
+
 § 289. Entschädigung für Unterhalt und Ersatz persönlicher Uniformstücke
 Die Korpsangehörigen haben für jeden geleisteten Arbeitstag Anspruch
 auf eine Entschädigung von 4.80 Franken. Davon werden die Kosten für
@@ -6119,6 +6141,7 @@ Wegmacher und Wegmacher/Chauffeure werden bei Bedarf jährlich folgende Kleider 
 - 1 Warnweste und 1 Fleece-Jacke;
 - Regenjacke, 1 Regenschutzhose und 1 Regenhut;
 - 1 Schutzhelm und 1 Schutzbrille.
+
 92
 
 126.3
@@ -6205,27 +6228,37 @@ Die Direktorin oder der Direktor der landwirtschaftlichen Fachschule
 gehört zu den Hauptlehrpersonen.
 
 B. Auflösung des Anstellungsverhältnisses
-§ 307. Austritt aus dem Schuldienst
+§ 307. Kündigungsfristen und –termine1)
 1
-Der Austritt aus dem Schuldienst ist grundsätzlich nur auf Ende eines
-Winter- oder Sommerkurses möglich. Die Kündigung ist spätestens 4 Monate vor diesem Zeitpunkt einzureichen.
+Die Kündigung ist grundsätzlich nur auf Ende eines Schulhalbjahres möglich. Sie ist spätestens vier Monate vor Ende des Schulhalbjahres einzureichen.2)
 2
 Liegen wichtige Gründe vor, kann die Anstellungsbehörde die Kündigung
 auf einen anderen Zeitpunkt gestatten.
+3
+Die viermonatige Kündigungsfrist gilt beidseitig.3)
 
+1
+
+)
+)
+)
+
+2
+3
+
+§ 307 Sachüberschrift Fassung vom 18. August 2015.
+§ 307 Absatz 1 Fassung vom 18. August 2015.
+§ 307 Absatz 3 angefügt am 18. August 2015.
+
+95
+
+126.3
 C. Inhalt des Anstellungsverhältnisses
 1. Pflichten der Lehrpersonen
 § 308. Gestaltung des Unterrichts
 Die Lehrpersonen sind innerhalb des Unterrichtsprogramms in der Behandlung des Lehrstoffes gemäss Lehrplan frei und selbständig. Wünschen und
 Anregungen der Aufsichtsbehörden in Bezug auf Gestaltung und Ausdehnung des Unterrichts sind möglichst Rechnung zu tragen.
-
-95
-
-126.3
-§ 309. Tätigkeit ausserhalb der Schule
-Der Vorsteher oder die Vorsteherin des Volkswirtschaftsdepartementes
-kann den Hauptlehrpersonen gemäss Pflichtenheft während des Sommersemesters Arbeiten aus ihrem Fachgebiet und Arbeiten im Beratungsdienst
-zuweisen.
+§ 309. …1)
 
 2. Rechte der Lehrpersonen
 a. Arbeitszeit, Ferien und Urlaub
@@ -6234,34 +6267,48 @@ a. Arbeitszeit, Ferien und Urlaub
 1
 Alle Lehrpersonen haben den ihnen laut Stundenplan zugewiesenen Unterricht zu erteilen.
 2
-Für die Hauptlehrpersonen an der landwirtschaftlichen Fachschule beträgt das wöchentliche Pflichtpensum 24 Lektionen, inklusive die Pflichtlektionen an der bäuerlichen Hauswirtschaftsschule. Vorbehalten bleiben
-die Bestimmungen über die Beratertätigkeit.
+Für die Hauptlehrpersonen an der landwirtschaftlichen Fachschule beträgt das wöchentliche Pflichtpensum 24 Lektionen, inklusive die Pflichtlektionen an der bäuerlichen Hauswirtschaftsschule. Die erteilten Lektionen werden bei gemischten Pensen bei einer 42 Arbeitsstundenbasis pro
+Woche mit dem Faktor 1.75 als Arbeitszeit angerechnet. Direkte Vor- und
+Nacharbeiten einer Lektion werden damit abgegolten.2)
 3
-Für die Hauptlehrpersonen an der bäuerlichen Hauswirtschaftsschule
-beträgt das wöchentliche Pflichtpensum 27 Lektionen.
+Für die Hauptlehrpersonen an der bäuerlich-hauswirtschaftlichen Fachschule beträgt das wöchentliche Pflichtpensum 27 Lektionen. Die erteilten
+Lektionen werden bei gemischten Pensen bei einer 42 Arbeitsstundenbasis
+pro Woche mit dem Faktor 1.56 als Arbeitszeit angerechnet. Direkte Vorund Nacharbeiten einer Lektion werden damit abgegolten.3)
 4
-Das wöchentliche Pflichtpensum des Direktors oder der Direktorin wird
-auf Vorschlag der Aufsichtskommission vom Regierungsrat festgelegt.
+…4)
 5
 Für die Altersentlastung gelten sinngemäss die Bestimmungen im Besonderen Teil Berufsschule.
-2. Ferien
-§ 311. Ferienanspruch der Lehrpersonen an der landwirtschaftlichen
-Fachschule
-Der Ferienanspruch der Hauptlehrpersonen richtet sich nach § 100 GAV. Er
-erhöht sich im Rahmen des Ferienanspruchs der Berufsschullehrpersonen
-entsprechend der Zahl der Unterrichtswochen pro Jahr.
-§ 312. Ferienanspruch der Lehrpersonen an der Bäuerinnenschule
+
 1
-Der Ferienanspruch richtet sich sinngemäss nach § 463 GAV.
+
+)
+)
+)
+4
+)
 2
-Die Ferienzeit wird auf die Organisation der beiden Kurse und auf die
-Ferienregelung für die Schülerinnen abgestimmt.
+3
 
 96
 
+§ 309 Aufgehoben am 18. August 2015.
+§ 310 Absatz 2 Fassung vom 18. August 2015.
+§ 310 Absatz 3 Fassung vom 18. August 2015.
+§ 310 Absatz 4 aufgehoben am 18. August 2015.
+
 126.3
+2. Ferien
+§ 311.1) Ferienanspruch der Lehrpersonen
+Der Ferienanspruch der Hauptlehrpersonen richtet sich nach § 100 GAV.
+2
+Die Ferienzeit wird auf die Organisation der Kurse und auf die Ferienregelung für die Schüler abgestimmt.
+1
+
+§ 312. …2)
+
 3. Urlaub für Lehrpersonen
 § 313. Allgemeines, Befugnisse
+1
 Auf rechtzeitiges und begründetes Gesuch hin kann Hauptlehrpersonen
 unbezahlter Urlaub oder bezahlter Studienurlaub gewährt werden. Die
 Lehrpersonen haben den Urlaub nach Absprache mit dem Direktor oder
@@ -6270,8 +6317,6 @@ der Direktorin zu beziehen.
 Urlaub bis zu zehn Halbtagen pro Schuljahr wird vom Direktor oder von
 der Direktorin, längere Urlaube und Studienurlaube werden auf Antrag
 der Aufsichtskommission vom Volkswirtschaftsdepartement bewilligt.
-1
-
 § 314. Anspruch auf Studienurlaub
 Anrecht auf den Bezug von bezahltem Studienurlaub haben Lehrpersonen, die in einem definitiven Anstellungsverhältnis stehen und mindestens
 5 Jahre ohne längeren Unterbruch am Wallierhof unterrichtet haben. In
@@ -6287,7 +6332,7 @@ bezahlten kann ein unbezahlter Urlaub von höchstens vier Monaten angeschlossen 
 
 § 315. Ziel und Verfahren bei Studienurlaub
 1
-Studienurlaube müssen zur Weiterbildung und im Interesse des Unterrichts verbracht werden.1) Vor dem Urlaub sind das Programm und nach
+Studienurlaube müssen zur Weiterbildung und im Interesse des Unterrichts verbracht werden.3) Vor dem Urlaub sind das Programm und nach
 dem Urlaub ein Urlaubsbericht mit Bestätigung zuhanden des Volkswirtschaftsdepartementes vorzulegen.
 2
 Bei Austritt aus dem Schuldienst innerhalb von drei Jahren nach dem
@@ -6295,6 +6340,22 @@ bezahlten Studienurlaub sind die Stellvertretungskosten anteilsmässig
 zurückzuerstatten. Der Regierungsrat kann bei Vorliegen besonderer
 Gründe Ausnahmen gewähren.
 
+1
+
+)
+)
+)
+
+2
+3
+
+§ 311 Fassung vom 18. August 2015.
+§ 312 aufgehoben am 18. August 2015.
+§ 314 Absatz 1 Satz 1 Fassung vom 9. Mai 2011.
+
+97
+
+126.3
 b. Stellvertretung
 § 316. Stellvertretung
 Über allfällige Stellvertretungen, die wegen Erkrankung, Schwangerschaft,
@@ -6302,52 +6363,37 @@ Militärdienst und bewilligtem Urlaub notwendig werden, entscheidet der
 Direktor oder die Direktorin. Die Kosten für die Stellvertretung trägt der
 Kanton.
 
+c. Löhne und Lohnnebenleistungen
+1. Löhne
+§ 317.1) Entlöhnung
+1
+Die Entlöhnung der Hauptlehrpersonen richtet sich nach den Vorschriften des Allgemeinen Teils GAV, diejenige der Fachlehrpersonen nach den
+Bestimmungen des Besonderen Teils Berufsschulen.
+2
+Experten, Beratungshilfen und Kursleiter erhalten eine Entschädigung
+nach Vereinbarung. 2. Entschädigung an Beraterpersonal
+§ 318. …2)
+
+Normative Bestimmungen, Besonderer Teil:
+V. …3)
+§§ 319. – 323. …4)
+
 1
 
 )
-
-§ 314 Absatz 1 Satz 1 Fassung vom 9. Mai 2011.
-
-97
-
-126.3
-c. Löhne und Lohnnebenleistungen
-1. Löhne
-§ 317. Entlöhnung
-Die Entlöhnung der Hauptlehrpersonen richtet sich nach den Vorschriften
-des Allgemeinen Teils GAV, diejenige der Fachlehrkräfte nach den Bestimmungen des Besonderen Teils Berufsschulen.
-2. Entschädigung an Beraterpersonal
-§ 318. Entschädigungen an Beraterpersonal
-1
-Die Hauptlehrpersonen der landwirtschaftlichen Fachschule haben für die
-Leitung einer Beratungsveranstaltung der Beratungsgruppen pro Winterwoche Anspruch auf eine Reduktion des wöchentlichen Unterrichtspensums um höchstens vier Lektionen. Der Leiter oder die Leiterin des Beratungsdienstes und die übrigen Zentralstellenleiter und -leiterinnen haben
-Anspruch auf eine solche um höchstens zwei Lektionen, wenn sie
-Hauptlehrperson sind. Der Direktor oder die Direktorin legt die Reduktion
-nach Rücksprache mit dem Leiter oder der Leiterin fest.
+)
+)
+4
+)
 2
-Die übrigen hauptamtlichen Berater können die Zeit für eine Beratungsveranstaltung, die ausserhalb der regulären Arbeitszeit stattfindet, kompensieren.
 3
-Experten, Beratungsgehilfen und Kursleiter erhalten eine Entschädigung
-nach vertraglicher Vereinbarung.
 
 98
 
-126.3
-Normative Bestimmungen, Besonderer Teil:
-V. …1)
-§§ 319. – 323. …2)
-
-1
-
-)
-)
-
-2
-
+§ 317 Fassung vom 18. August 2015.
+§ 318 aufgehoben am 18. August 2015.
 Teil V aufgehoben am 8. Mai 2012.
 §§ 319 – 323 aufgehoben am 8. Mai 2012.
-
-99
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6389,9 +6435,9 @@ Ausbildungsstand festgesetzt.
 
 )
 
-100
-
 § 327 Fassung vom 8. Mai 2012.
+
+99
 
 126.3
 C. Rechtspraktikanten
@@ -6412,9 +6458,9 @@ Pauschalentschädigung nach Buchstabe a.
 
 )
 
-§ 328 Buchstabe a Fassung vom 4. November 2008.
+100
 
-101
+§ 328 Buchstabe a Fassung vom 4. November 2008.
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6462,9 +6508,9 @@ b) dem Obergerichtsweibel:
 
 )
 
-102
-
 § 329bis eingefügt am 3. Dezember 2007.
+
+101
 
 126.3
 § 332. Verpflegungsentschädigung für spezielle Funktionen
@@ -6494,10 +6540,10 @@ sowie an ihre Stellvertreter und Stellvertreterinnen (BGS 123.425).
 
 2
 
+102
+
 § 332bis eingefügt am 3. Dezember 2007.
 § 335 Buchstabe a aufgehoben am 8. Juni 2010.
-
-103
 
 126.3
 Normative Bestimmungen, Besonderer Teil
@@ -6541,18 +6587,18 @@ zwei Jahre sichergestellt ist, wird im unbefristeten Vertrag der gesicherte
 
 )
 )
-3
 )
 4
 )
 2
-
-104
+3
 
 Titel VIII Fassung vom 26. Juni 2012.
 § 336 erster Satz Fassung vom 26. Juni 2012.
 § 337bis eingefügt am 20. Juni 2011.
 § 338 Fassung vom 12. August 2014.
+
+103
 
 126.3
 Pensenteil (Sockelpensum) und ein darüber hinausgehender Pensenrahmen von höchstens drei Lektionen (Maximalpensum) für den nicht gesicherten Pensenteil festgelegt.
@@ -6587,10 +6633,12 @@ c) zwei Monate vor Ende des Mutterschaftsurlaubes.
 1
 2
 
-§ 338bis eingefügt am 12. August 2014.
-) § 339 Fassung vom 17. Februar 2015.
+)
 
-105
+104
+
+§ 338bis eingefügt am 12. August 2014.
+§ 339 Fassung vom 17. Februar 2015.
 
 126.3
 E. Inhalt des Anstellungsverhältnisses
@@ -6633,18 +6681,18 @@ Absatz 2 Buchstabe b verpflichtet werden.3)
 
 )
 )
-3
 )
 4
 )
 2
-
-106
+3
 
 § 341 Fassung vom 9. Mai 2011.
 § 342 Fassung vom 9. Mai 2011.
 § 342 Absatz 2 Fassung vom 26. Juni 2012.
 § 342 Absatz 3 aufgehoben am 9. Mai 2011.
+
+105
 
 126.3
 b. Unterrichtsausfall
@@ -6694,9 +6742,9 @@ sicherzustellen.
 
 )
 
-§ 347 aufgehoben am 9. Mai 2011.
+106
 
-107
+§ 347 aufgehoben am 9. Mai 2011.
 
 126.3
 2
@@ -6735,28 +6783,28 @@ Die Arbeitszeit gliedert sich in
 a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen
 und Konferenzen, Beurteilungsgespräche, Material- und EDVBetreuung, Medienverwaltung, Durchführung von Schul- und Sportanlässen, Gespräche mit den Spezialdiensten, Weiterbildung im Kollegium, Elternabende usw.;
-
+c) Arbeit ohne Präsenzverpflichtung wie Unterrichtsvorbereitung, Auswertung des Unterrichts, persönliche Weiterbildung usw.
 1
 
 )
 )
-3
 )
 4
 )
 2
-
-108
+3
 
 Titel Fassung vom 9. Mai 2011.
 § 349 Fassung vom 9. Mai 2011.
 § 349 Absatz 1 Fassung vom 26. Juni 2012.
 § 350 Fassung vom 9. Mai 2011.
 
+107
+
 126.3
-c) Arbeit ohne Präsenzverpflichtung wie Unterrichtsvorbereitung, Auswertung des Unterrichts, persönliche Weiterbildung usw.
 3
 Der Tätigkeitsbereich gemäss § 341 Absatz 2 Buchstabe a umfasst mindestens 85 Prozent der Jahresarbeitszeit einer Lehrperson.
+
 § 351. Schuljahr (§ 8 VSG)
 1
 Das Schuljahr umfasst 38 Unterrichtswochen.
@@ -6795,23 +6843,24 @@ Ein Teilpensum beträgt in der Regel mindestens 10 Lektionen.
 Deutschunterrichts
 Die Schulleitung legt jeweils aufgrund der Schülerzahlen ein gesichertes
 Wochenpensum für die Dauer eines Schulhalbjahres fest. Sollten sich durch
-Zuzüge oder Abgänge während des Schulhalbjahres Veränderungen gegenüber dem festgelegten Pensum ergeben, sind die zusätzlichen Unter1
+Zuzüge oder Abgänge während des Schulhalbjahres Veränderungen gegenüber dem festgelegten Pensum ergeben, sind die zusätzlichen Unterrichtseinheiten als Einzellektionen zu entschädigen beziehungsweise die
+ausgefallenen Unterrichtseinheiten an der Schule zu kompensieren.
+1
 
 )
 )
-3
 )
+
 2
+3
+
+108
 
 § 352 Absatz 4 angefügt am 26. August 2013.
 § 353 aufgehoben am 26. Juni 2012.
 § 356 Fassung vom 20. Juni 2011.
 
-109
-
 126.3
-richtseinheiten als Einzellektionen zu entschädigen beziehungsweise die
-ausgefallenen Unterrichtseinheiten an der Schule zu kompensieren.
 § 357.1) Reduktion des Unterrichtspensums ohne Lohnkürzung
 Das Volksschulamt kann, wenn triftige Gründe vorliegen, das Unterrichtspensum ohne Lohnkürzung reduzieren.
 § 358. Präsenzzeit
@@ -6823,25 +6872,8 @@ Es besteht kein Anspruch auf einen persönlichen Lektionsplan, der bestimmte fre
 Gemeinschaftsaufgaben nach § 341 Absatz 2 Buchstabe b können im
 Bedarfsfall auch ausserhalb der Unterrichtszeiten einschliesslich Samstage
 angesetzt werden.3)
-
-1
-
-)
-)
-3
-)
-2
-
-110
-
-§ 357 Fassung vom 26. Juni 2012.
-§ 358 Absatz 1 Fassung vom 9. Mai 2011.
-§ 358 Absatz 3 Fassung vom 9. Mai 2011.
-
-126.3
 2. Altersentlastung
-§ 359.1) Anspruch
-1
+§ 359.4) Anspruch
 Lehrpersonen ab dem 58. Altersjahr haben Anspruch auf Altersentlastung, wenn ihr Gesamtpensum umgerechnet mindestens 23 und höchstens
 29 Lektionen pro Woche beträgt.
 2
@@ -6851,7 +6883,9 @@ Es werden nur Pensen an Schulen im Geltungsbereich des GAV berücksichtigt.
 4
 Der Anspruch entfällt, wenn das Pensum als Lehrperson geringer ist als
 12 Lektionen pro Woche.
-§ 360.2) Umfang
+1
+
+§ 360.5) Umfang
 Die Altersentlastung wird den Anspruchsberechtigten ausschliesslich für
 ihr Pensum als Lehrperson gewährt.
 2
@@ -6864,7 +6898,29 @@ c) für ein Pensum von 12–16 Lektionen: 1 Lektion pro Woche.
 § 361. Beginn des Anspruchs
 Der Anspruch auf Altersentlastung entsteht mit Beginn des Schuljahres, in
 dem die Lehrperson das 58. Altersjahr vollendet.
-§ 362.3) Lohn
+
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+§ 357 Fassung vom 26. Juni 2012.
+§ 358 Absatz 1 Fassung vom 9. Mai 2011.
+§ 358 Absatz 3 Fassung vom 9. Mai 2011.
+§ 359 Fassung vom 4. Juni 2013.
+§ 360 Fassung vom 4. Juni 2013.
+
+109
+
+126.3
+§ 362.1) Lohn
 Der Lehrperson wird auch für die Entlastungslektionen der Lohn ausgerichtet.
 § 363. Anstellungsform
 1
@@ -6873,39 +6929,18 @@ Die Form der Anstellung ist für die Altersentlastung nicht massgebend.
 Die Stellvertreter erhalten keine Altersentlastung.
 § 364. Nebenbeschäftigungen
 1
-Jede Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem Volksschulamt anzuzeigen.4)
+Jede Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem Volksschulamt anzuzeigen.2)
 2
-Das Volksschulamt entscheidet über die Zulässigkeit.5)
+Das Volksschulamt entscheidet über die Zulässigkeit.3)
 3
 Gegen den Entscheid kann beim Regierungsrat Beschwerde geführt werden.
-
-1
-
-)
-)
-3
-)
-4
-)
-5
-)
-2
-
-§ 359 Fassung vom 4. Juni 2013.
-§ 360 Fassung vom 4. Juni 2013.
-§ 362 Fassung vom 4. Juni 2013.
-§ 364 Absatz 1 Fassung vom 26. Juni 2012.
-§ 364 Absatz 2 Fassung vom 26. Juni 2012.
-
-111
-
-126.3
 § 365. Zusatzlektionen
-1
 Eine altersentlastete Lehrperson darf weder an der eigenen Schule Zusatzlektionen noch an anderen Schulen zusätzlich Unterricht erteilen.
 2
 Stunden, die über das nach § 359 GAV reduzierte Pflichtpensum hinaus
 erteilt werden müssen, sind zu kompensieren; sie gelten nicht als Zusatzlektionen.
+1
+
 § 366. Pensionskasse
 Die Altersentlastung hat Einfluss weder auf die späteren Ansprüche gegenüber der staatlichen Pensionskasse noch auf die Höhe des versicherten
 Lohnes. Arbeitgeber und Arbeitnehmende haben weiterhin die vollen Beiträge an die staatliche Pensionskasse zu leisten.
@@ -6917,6 +6952,23 @@ b. Löhne, Lohnnebenleistungen und Treueprämie
 Der Lohn besteht aus
 a) dem Grundlohn und
 b) dem Erfahrungszuschlag.
+
+1
+
+)
+)
+)
+
+2
+3
+
+110
+
+§ 362 Fassung vom 4. Juni 2013.
+§ 364 Absatz 1 Fassung vom 26. Juni 2012.
+§ 364 Absatz 2 Fassung vom 26. Juni 2012.
+
+126.3
 § 368. Anrechnung von Schuldienst (§ 18 Lehrerbesoldungsgesetz;
 LBG; BGS 126.515.851.1)
 1
@@ -6933,10 +6985,6 @@ und mehr gilt als ein ganzes Dienstjahr.
 § 370. Beginn und Ende des Lohnanspruches
 Der Lohnanspruch für das erste Schulhalbjahr beginnt am 1. August und
 endigt am 31. Januar, der Lohnanspruch für das zweite Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
-
-112
-
-126.3
 § 371.1) Einreihung
 Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
 ist in Anhang 1 geregelt.
@@ -6955,10 +7003,24 @@ Die Entschädigung für Lektionen, die das Pflichtpensum von 29 Lektionen
 übersteigen, beträgt pro Lektion 1/29 des individuellen Lohnes inklusive
 Teuerungszulage. Dazu kommt der Anteil des 13. Monatslohnes.
 § 374. …2)
+
+1
+
+)
+)
+
+2
+
+§ 371 Fassung vom 20. Juni 2011.
+§ 374 aufgehoben am 26. Juni 2012.
+
+111
+
+126.3
 § 375. Beschränkung der Zusatzlektionen
 Den Lehrpersonen dürfen grundsätzlich höchstens 3 Zusatzlektionen zugeteilt werden. Lektionen an andern Schulen gelten ebenfalls als Zusatzlektionen. In zwingenden Fällen kann das Departement für Bildung und Kultur Ausnahmen gestatten.
 1.3. Stellvertretungen
-§ 376.3) Lohnfortzahlung bei Krankheit und Unfall
+§ 376.1) Lohnfortzahlung bei Krankheit und Unfall
 1
 Stellvertretende haben bei Krankheit und Unfall Anspruch auf den vollen
 Lohn während längstens drei Wochen.
@@ -6969,39 +7031,37 @@ Liegt Vorsatz oder grobe Fahrlässigkeit vor, so kann der Anspruch gekürzt werd
 2. Lohnnebenleistungen
 § 377. Hinweis auf Anhang 2
 Lohnnebenleistungen sind in Anhang 2 § 396 ff. GAV geregelt.
-
-1
-
-)
-)
-3
-)
-2
-
-§ 371 Fassung vom 20. Juni 2011.
-§ 374 aufgehoben am 26. Juni 2012.
-§ 376 Fassung vom 20. Juni 2011.
-
-113
-
-126.3
 3. Treueprämie
 § 378. Treueprämie
-1
 Durch Urlaub unterbrochene Dienstjahre werden angerechnet, wenn die
 Dauer des Urlaubs sechs Monate pro Kalenderjahr nicht überschreitet. Bei
 Austritt aus dem Schuldienst oder längerem Urlaub wird die Dienstzeit vor
 und nach dem Wiedereintritt oder der Wiederaufnahme der Arbeit voll
 berücksichtigt.
 1bis
-Der Bezug des Treueprämienurlaubs erfolgt an mindestens fünf aufeinanderfolgenden Arbeitstagen.1)
+Der Bezug des Treueprämienurlaubs erfolgt an mindestens fünf aufeinanderfolgenden Arbeitstagen.2)
 2
 Kommunale Regelungen über Treueprämien und Dienstalterszulagen
 haben keine Geltung.
+1
+
 4. Einzelregelungen
 § 379. Verweisungsnorm
 Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen sind in Anhang 3 (§ 401 GAV) geregelt.
 
+1
+
+)
+)
+
+2
+
+112
+
+§ 376 Fassung vom 20. Juni 2011.
+§ 378 Absatz 1bis eingefügt am 8. Mai 2012.
+
+126.3
 c. Leistungen bei Krankheit, Unfall und Militärdienst
 § 380. Abtretung von Versicherungs- und Ersatzansprüchen (§ 16 LBG)
 Im Umfang der krankheits- oder unfallbedingten Fortzahlung des Lohnes
@@ -7017,15 +7077,6 @@ d. Schutz vor sexueller Belästigung und Mobbing
 Die formelle Anzeige bei sexueller Belästigung oder Mobbing nach § 221
 und 234 GAV ist beim Departement für Bildung und Kultur einzureichen.
 
-1
-
-)
-
-114
-
-§ 378 Absatz 1bis eingefügt am 8. Mai 2012.
-
-126.3
 F. Schlussbestimmungen
 § 383. Inkrafttreten
 1
@@ -7043,21 +7094,27 @@ fachlichen oder pädagogischen Qualifikation der Lehrperson gilt neues
 Recht;
 c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 2012 umgesetzt (mit Rückwirkung per 1. August 2011).
-§ 383ter.2) Übergangsbestimmung zur Änderung vom 26. Juni 2012
+
+1
+
+)
+
+§ 383bis eingefügt am 20. Juni 2011.
+
+113
+
+126.3
+§ 383ter.1) Übergangsbestimmung zur Änderung vom 26. Juni 2012
 Lehrpersonen und Lehrbeauftragten mit einem Pensum von 21–23 Lektionen für den Kindergartenunterricht, welche ihr 58. Altersjahr bis spätestens 31. Juli 2015 erreichen, wird eine Altersentlastung von 3 Lektionen
 pro Woche gewährt.
 
 1
 
 )
-)
 
-2
+114
 
-§ 383bis eingefügt am 20. Juni 2011.
 § 383ter eingefügt am 26. Juni 2012.
-
-115
 
 126.3
 Anhang 1: Lohn
@@ -7087,8 +7144,6 @@ Hochschuldiplom oder kantonales Primarschulpatent
 Hochschulstudium ohne Abschluss oder Studierende
 Berufsausbildung oder Maturität
 
-2
-
 20
 
 20
@@ -7097,6 +7152,8 @@ Berufsausbildung oder Maturität
 18
 15
 12
+
+2
 
 Lehrpersonen und Lehrbeauftragte für den sonder- bzw. heilpädagogischen Unterricht werden wie folgt eingereiht:
 Kategorie
@@ -7110,18 +7167,18 @@ Schulische Heilpädagogik) vom 12. Juni 20084)
 
 )
 )
-3
 )
 4
 )
 2
-
-116
+3
 
 § 384 Fassung vom 20. Juni 2011.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.4.
 EDK Rechtssammlung 4.2.2.2.
+
+115
 
 126.3
 Diplom gemäss Art. 22* des Reglementes über die 20
@@ -7167,6 +7224,8 @@ Lehrbeauftragte
 
 2
 
+116
+
 Hochschuldiplom oder kantonales Kindergärtne- 15
 rinnendiplom
 Hochschulstudium ohne Abschluss oder Studie- 12
@@ -7176,8 +7235,6 @@ Berufsausbildung oder Maturität
 
 EDK Rechtssammlung 4.2.2.2.
 EDK Rechtssammlung 4.2.2.3.
-
-117
 
 126.3
 4
@@ -7236,26 +7293,25 @@ und die Teuerungszulage.
 2
 Hat eine Stellvertretung an der gleichen Stelle mindestens ein Schulhalbjahr oder 19 Schulwochen gedauert, so ist der stellvertretenden Person
 rückwirkend ab Beginn der Vertretung der Lohn auszurichten, der ihr als
-
+Lehrperson beziehungsweise Lehrbeauftragte oder Lehrbeauftragter zustünde.
 1
 
 )
 )
-3
 )
 4
 )
 2
-
-118
+3
 
 § 384 Absatz 4 aufgehoben am 26. Juni 2012.
 EDK Rechtssammlung 4.2.2.3.
 EDK Rechtssammlung 4.2.2.5.
 § 385 Fassung vom 20. Juni 2011.
 
+117
+
 126.3
-Lehrperson beziehungsweise Lehrbeauftragte oder Lehrbeauftragter zustünde.
 a. …1)
 §§ 386. – 392. ...2)
 b. …3)
@@ -7266,21 +7322,21 @@ b. …3)
 
 )
 )
-3
 )
 4
 )
 5
 )
 2
+3
+
+118
 
 Titel aufgehoben am 20. Juni 2011.
 §§ 386 – 392 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 393 - 394 aufgehoben am 20. Juni 2011.
 § 395 aufgehoben am 3. Dezember 2007.
-
-119
 
 126.3
 Anhang 2: Lohnnebenleistungen
@@ -7325,10 +7381,10 @@ und Beratung angemessene Entschädigungen festsetzen.
 
 2
 
-120
-
 § 399 Fassung vom 26. Juni 2012.
 § 400 aufgehoben am 3. Dezember 2007.
+
+119
 
 126.3
 Anhang 3: Weitere Regelungen
@@ -7345,18 +7401,18 @@ e) ...4)
 
 )
 )
-3
 )
 4
 )
 2
+3
+
+120
 
 § 401 Buchstabe a aufgehoben am 8. Juni 2010.
 § 401 Buchstabe c aufgehoben am 8. Juni 2010.
 § 401 Buchstabe d aufgehoben am 3. Dezember 2007.
 § 401 Buchstabe e aufgehoben am 9. Mai 2011.
-
-121
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -7365,9 +7421,16 @@ A. Allgemeine Bestimmungen
 § 402. Geltungsbereich
 Der Besondere Teil Mittelschule regelt die Abweichungen und Ergänzungen gegenüber dem Allgemeinen Teil für das Anstellungsverhältnis der
 Lehrpersonen an den Mittelschule (§ 5 Abs. 1 GAV). Soweit dieser Besondere Teil nichts anderes bestimmt, findet der Allgemeine Teil Anwendung.
+§ 402 bis. 1) Sekundarschule P
+1
+Für die Lehrpersonen der progymnasialen Lehrgänge (Sekundarschule P)
+an den Mittelschulen gelten die Anstellungsbedingungen der Volksschule
+sinngemäss.
+2
+Es gilt ein Pensenrahmen von höchstens fünf Lektionen (§ 404 Abs. 3).
 
 B. Anstellungsformen
-§ 403.1) Kategorien von Lehrpersonen
+§ 403.2) Kategorien von Lehrpersonen
 1
 Der Lehrkörper setzt sich zusammen aus:
 a) Mittelschullehrpersonen;
@@ -7382,36 +7445,36 @@ Lehrbeauftragte erfüllen nicht alle für das entsprechende Fach geforderten wis
 in der Regel sechs Semester Fachstudium absolviert haben.
 4
 Stellvertretende werden für Lehrpersonen oder Lehrbeauftragte eingesetzt, die ihren Unterricht vorübergehend nicht erteilen können.
-§ 404.2) Unbefristete Anstellung
+§ 404.3) Unbefristete Anstellung
 Mittelschullehrpersonen werden grundsätzlich unbefristet angestellt.
 2
 Die unbefristete Anstellung kann von einer zweijährigen erfolgreichen
 Unterrichtstätigkeit an einer Mittelschule und dem Bestehen eines schulinternen Qualifikationsverfahrens abhängig gemacht werden.
+1
+
+1
+
+)
+)
 3
-Soweit das Pensum oder ein Teil davon voraussichtlich nicht für mehr als
-zwei Jahre sichergestellt ist, wird im unbefristeten Vertrag der gesicherte
-Pensenteil (Sockelpensum) und ein darüber hinausgehender Pensenrahmen von höchstens fünf Lektionen (Maximalpensum) für den nicht gesicherten Pensenteil festgelegt.
-1
-
-1
-
 )
-)
-
 2
 
-122
-
+§ 402 bis eingefügt am 17. Februar 2015.
 § 403 Fassung vom 20. Juni 2011.
 § 404 Fassung vom 20. Juni 2011.
 
+121
+
 126.3
+3
+
+Soweit das Pensum oder ein Teil davon voraussichtlich nicht für mehr als
+zwei Jahre sichergestellt ist, wird im unbefristeten Vertrag der gesicherte
+Pensenteil (Sockelpensum) und ein darüber hinausgehender Pensenrahmen von höchstens fünf Lektionen (Maximalpensum) für den nicht gesicherten Pensenteil festgelegt.
 4
-
 Angeordnete Pensenerhöhungen im festgelegten Pensenrahmen werden
-wirksam, wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der
-schriftlichen Mitteilung schriftlich ihren Verzicht auf die Erhöhung erklärt.
-
+wirksam, wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der schriftlichen Mitteilung schriftlich ihren Verzicht auf die Erhöhung erklärt.
 § 404bis.1) Befristete Anstellung
 Mittelschullehrpersonen werden soweit befristet angestellt, als mit dem
 Pensenrahmen die Unsicherheit in der Pensenfestlegung nicht abgedeckt
@@ -7438,10 +7501,6 @@ a. Auftrag
 1
 Bildung ist ein lebenslanger Prozess. Die Mittelschule führt den in der
 Volksschule angelegten Prozess fort und legt Grundlagen für weitere Entwicklungen auch nach der Mittelschulzeit. Bildung umfasst nicht ausschliesslich kognitive Bereiche. Die Mittelschulen haben einen eigenständigen Bildungs- und Erziehungsauftrag. Diesem kommt im gesellschaftlichen Umfeld für alle Partner hohe Bedeutung zu.
-2
-Die Lehrpersonen sind verantwortlich für das Fach und den Unterricht,
-den sie erteilen. Sie leisten ebenso ihren Beitrag zur Erziehung und zur
-Schaffung eines alle Beteiligten motivierenden Schulklimas sowie zur Gestaltung und Entwicklung ihrer Schule.
 
 1
 
@@ -7451,13 +7510,18 @@ Schaffung eines alle Beteiligten motivierenden Schulklimas sowie zur Gestaltung 
 )
 2
 
+122
+
 § 404bis eingefügt am 20. Juni 2011.
 § 405 Fassung vom 17. Februar 2015.
 § 406 Fassung vom 9. Mai 2011.
 
-123
-
 126.3
+2
+
+Die Lehrpersonen sind verantwortlich für das Fach und den Unterricht,
+den sie erteilen. Sie leisten ebenso ihren Beitrag zur Erziehung und zur
+Schaffung eines alle Beteiligten motivierenden Schulklimas sowie zur Gestaltung und Entwicklung ihrer Schule.
 3
 Die gestiegenen Anforderungen an diese pädagogischen Aufgaben setzen einen hohen Ausbildungsstand der Lehrpersonen voraus. Die Lehrpersonen sind sich ihres Vorbildcharakters bewusst. Ihre Tätigkeit zeichnet
 sich durch eine hohe Professionalität aus.
@@ -7474,7 +7538,6 @@ eigenen Lehrtätigkeit auf angemessene Freiräume während der unterrichtsfreien
 7
 Der Pflichtenkreis der Lehrpersonen wird im Einzelnen durch die Schulgesetzgebung und die darauf beruhenden Regelungen sowie die in den
 Lehrplänen festgesetzten Unterrichtsziele bestimmt.
-
 § 406bis. 1) Tätigkeitsbereiche
 Der Auftrag der Lehrpersonen ist ganzheitlich zu verstehen. Den Rahmen
 bilden der GAV sowie die entsprechenden gesetzlichen Grundlagen und
@@ -7490,25 +7553,21 @@ b) weitere Tätigkeiten:
 - Gemeinschaftsaufgaben für alle: Teilnahme an Konferenzen, Arbeiten in der Fachschaft, Vorbereitung, Durchführung und Korrektur
 von Aufnahme- und Schlussprüfungen, Qualitätssicherung, Mitarbeit
 in der Schulentwicklung;
-- Weiterbildung in allen Tätigkeitsbereichen, persönliche Weiterbildung;
-- Klassenlehramt;2)
 1
 
 1
 
 )
-)
-
-2
-
-124
 
 § 406bis eingefügt am 9. Mai 2011.
-Die Aufhebung von § 406bis Absatz 2 Buchstabe b viertes Lemma vom 26. August 2013 (Inkrafttreten 1. August 2014) wurde mit RRB Nr. 2014/570 vom
-24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch
-nicht in Kraft.
+
+123
 
 126.3
+- Weiterbildung in allen Tätigkeitsbereichen, persönliche Weiterbil-
+
+dung;
+- Klassenlehramt;1)
 - Übernahme von besonderen Aufgaben in Absprache mit der Schul-
 
 leitung wie Schulleitungsfunktionen, Fachschaftspräsidium, Stundenplanung, Mentorate usw.
@@ -7519,16 +7578,16 @@ Der Auftrag für die Lehrpersonen an den Mittelschulen mit Vollpensum
 gilt sinngemäss auch für die Lehrpersonen mit Teilpensum sowie für die
 Stellvertretungen.
 2
-Die in § 406bis aufgeführten Tätigkeiten verstehen sich für alle Lehrpersonen.1)
+Die in § 406bis aufgeführten Tätigkeiten verstehen sich für alle Lehrpersonen.2)
 3
 Lehrpersonen mit Teilpensum nehmen an schulinternen Weiterbildungen
 teil, sofern sie nicht einer Verpflichtung an einer anderen Arbeitsstelle
-Folge leisten müssen. 2)
+Folge leisten müssen. 3)
 4
 Lehrpersonen mit Teilpensum an verschiedenen kantonalen Schulen
 nehmen an den Sitzungen und Konferenzen der Schule, an der sie am
 meisten unterrichten, regelmässig, an denjenigen der anderen Schulen
-nach Möglichkeit und Bedarf teil. Die Lehrpersonen regeln mit den Schulleitungen die Einzelheiten. 3)
+nach Möglichkeit und Bedarf teil. Die Lehrpersonen regeln mit den Schulleitungen die Einzelheiten. 4)
 1
 
 b. Unterrichtsausfall
@@ -7544,30 +7603,41 @@ Dauer vom Departement für Bildung und Kultur gewährt.
 Diese Regelung gilt nicht für den Mutterschaftsurlaub.
 § 410. Kompensation des vorhersehbaren Unterrichtsausfalls
 Die Lehrpersonen haben Arbeitsausfälle (Lektionen u.a.), die sie selbst
-verursachen, vorbehältlich anderslautender eidgenössischer oder kantonaler Bestimmungen, nach Möglichkeit vor- oder nachzuholen. Die Schulleitung kann Ausnahmen bewilligen. Bei Bedarf kann der Unterrichtsausfall
+verursachen, vorbehältlich anderslautender eidgenössischer oder kantonaler Bestimmungen, nach Möglichkeit vor- oder nachzuholen. Die Schullei-
+
+1
+
+1
+
+)
+
+2
+
+)
+)
+)
+
+3
+4
+
+124
+
+Die Aufhebung von § 406bis Absatz 2 Buchstabe b viertes Lemma vom 26. August 2013 (Inkrafttreten 1. August 2014) wurde mit RRB Nr. 2014/570 vom
+24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch
+nicht in Kraft.
+§ 407 Absatz 2 Fassung vom 9. Mai 2011.
+§ 407 Absatz 3 angefügt am 9. Mai 2011.
+§ 407 Absatz 4 angefügt am 9. Mai 2011.
+
+126.3
+tung kann Ausnahmen bewilligen. Bei Bedarf kann der Unterrichtsausfall
 durch die Übernahme von anderen Aufgaben kompensiert werden.
 2
 Anstelle einer Kompensation kann auch ein Lohnabzug erfolgen.
 3
 Die Verantwortung für die Handhabung der Kompensation liegt bei der
 Schulleitung und bei den einzelnen Lehrpersonen.
-1
 
-1
-
-)
-)
-3
-)
-2
-
-§ 407 Absatz 2 Fassung vom 9. Mai 2011.
-§ 407 Absatz 3 angefügt am 9. Mai 2011.
-§ 407 Absatz 4 angefügt am 9. Mai 2011.
-
-125
-
-126.3
 c. Unterricht ausserhalb der Stammschule
 § 411. Unterricht ausserhalb der Stammschule
 1
@@ -7598,27 +7668,20 @@ a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen,
 Konferenzen und Schulanlässen, Durchführung von Schulanlässen,
 Weiterbildung im Kollegium usw.;
-c) Arbeit ohne Präsenzverpflichtung wie Unterrichtsvorbereitung, Auswertung, Auswertung des Unterrichts, persönliche Weiterbildung
-usw.2)
 1
 
 1
 
 )
-)
-
-2
-
-126
 
 § 412bis eingefügt am 9. Mai 2011.
-Der Regierungsrat hat am 16. November 2010 die prozentuale Aufteilung der
-Arbeitszeit auch für den Mittelschulbereich festgelegt. Der Unterricht gemäss
-§ 406bis Absatz 2 Buchstabe a umfasst mindestens 85 % der Jahresarbeitszeit einer Lehrperson (RRB Nr. 2010/2086).
+
+125
 
 126.3
-§ 413.1) Pflichtpensum
-1
+c) Arbeit ohne Präsenzverpflichtung wie Unterrichtsvorbereitung, Auswertung, Auswertung des Unterrichts, persönliche Weiterbildung
+usw.1)
+§ 413.2) Pflichtpensum
 Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen an den
 Mittelschulen beträgt grundsätzlich 23.5 Lektionen zu 45 Minuten.
 2
@@ -7629,8 +7692,13 @@ Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen für
 Hauswirtschaftsunterricht beträgt bei Einsatz in den hauswirtschaftlichen
 Wochenkursen der Maturitätslehrgänge 25.5 Lektionen zu 45 Minuten.
 4
-...2)
-§ 413bis.3) Präsenzzeit
+...3)
+5
+Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen der progymnasialen Lehrgänge (Sekundarschule P) beträgt 29 Lektionen zu 45
+Minuten.
+1
+
+§ 413bis.4) Präsenzzeit
 Die Lehrpersonen mit Vollpensum stehen der Schule während der ordentlichen Unterrichtszeit zur Verfügung.
 2
 Bei Teilzeitlehrpersonen wird in angemessener Weise auf die Ansprüche
@@ -7644,10 +7712,44 @@ Bedarfsfall auch ausserhalb der Unterrichtszeiten einschliesslich Samstag
 angesetzt werden.
 1
 
-1b. Weiterbildung4)
-§ 414.5) Reduktion des Unterrichtspensums
+1b. Weiterbildung5)
+§ 414.6) Reduktion des Unterrichtspensums
 Das Departement für Bildung und Kultur kann, wenn triftige Gründe vorliegen, das Unterrichtspensum ohne Lohnkürzung reduzieren.
-§ 414bis.6) Grundsatz
+
+1
+
+)
+
+2
+
+)
+)
+
+3
+
+4
+
+)
+)
+)
+
+5
+6
+
+126
+
+Der Regierungsrat hat am 16. November 2010 die prozentuale Aufteilung der
+Arbeitszeit auch für den Mittelschulbereich festgelegt. Der Unterricht gemäss
+§ 406bis Absatz 2 Buchstabe a umfasst mindestens 85 % der Jahresarbeitszeit einer Lehrperson (RRB Nr. 2010/2086).
+§ 413 Fassung vom 17. Februar 2015.
+Die Änderung von § 413 Absatz 4 eingefügt am 26. August 2013 (Inkrafttreten
+1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft.
+§ 313bis eingefügt am 9. Mai 2011.
+Titel eingefügt am 9. Mai 2011.
+§ 414 Fassung vom 20. Juni 2011.
+
+126.3
+§ 414bis.1) Grundsatz
 1
 Die Weiterbildung der Mittelschullehrpersonen dient dem Erhalten und
 Erweitern von Kenntnissen und Fähigkeiten, dem Erneuern und Vertiefen
@@ -7658,47 +7760,19 @@ Weiterbildung umfasst insbesondere berufsbegleitende Lehrgänge, Seminare, Kurse
 Intensivweiterbildungen, Nachdiplomkurse und -studien.
 3
 Die Massnahmen zur Weiterbildung bilden Gegenstand der Mitarbeitendengespräche zwischen Vorgesetzten und Lehrpersonen.
-1
-
-)
-)
-
-2
-
-3
-
-)
-)
-5
-)
-6
-)
-4
-
-§ 413 Fassung vom 20. Juni 2011.
-Die Änderung von § 413 Absatz 4 eingefügt am 26. August 2013 (Inkrafttreten
-1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft.
-§ 313bis eingefügt am 9. Mai 2011.
-Titel eingefügt am 9. Mai 2011.
-§ 414 Fassung vom 20. Juni 2011.
-§ 414bis eingefügt am 9. Mai 2011.
-
-127
-
-126.3
-§ 414ter.1) Finanzierung
+§ 414ter.2) Finanzierung
 1
 Die Schulleitung verfügt im Rahmen ihres Globalbudgets über entsprechende finanzielle Mittel für die gemeinsame und die individuelle Weiterbildung ihrer Lehrpersonen.
 2
 Sie entscheidet im Rahmen der Bedürfnisse und finanziellen Möglichkeiten und nach Massgabe der vom Departement und der Schulleitung festgelegten Prioritäten über die Durchführung von gemeinsamen Weiterbildungen und über die Ausrichtung von Beiträgen an die Kosten individueller Weiterbildungen.
-§ 414quater.2) Gemeinsame Weiterbildung
+§ 414quater.3) Gemeinsame Weiterbildung
 Die Schulleitung legt die Massnahmen zur gemeinsamen Weiterbildung
 der Lehrpersonen fest.
 2
 Sie kann diese in der unterrichtsfreien Zeit ansetzen.
 1
 
-§ 414quinquies.3) Individuelle Weiterbildung
+§ 414quinquies.4) Individuelle Weiterbildung
 Die individuelle Weiterbildung ist nach Möglichkeit während der frei
 gestaltbaren Arbeitszeit zu absolvieren. Ausnahmen sind von der Schulleitung zu bewilligen.
 2
@@ -7714,36 +7788,39 @@ Lehrpersonen, die eine Intensivweiterbildung absolvieren, sind verpflichtet, der
 Gesuche um bezahlte oder unbezahlte Beurlaubung vom Unterricht sind
 in der Regel spätestens drei Monate vor Beginn der Abwesenheit bei der
 Schulleitung einzureichen.
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+§ 414bis eingefügt am 9. Mai 2011.
+§ 414ter eingefügt am 9. Mai 2011.
+§ 414quater eingefügt am 9. Mai 2011.
+§ 414quinquies eingefügt am 9. Mai 2011.
+
+127
+
+126.3
 2
 Der Urlaub wird bis zu zehn Halbtagen pro Schuljahr bei dem oder der
 Vorsitzenden der Schulleitung, für eine längere Dauer auf Antrag des oder
 der Vorsitzenden der Schulleitung vom Amt für Mittelschulen und Hochschulen gewährt.
 3
 Diese Regelungen gelten nicht für den Mutterschaftsurlaub.
+
 § 416. Militär-, Zivil- und Zivilschutzdienst
 Lehrpersonen, die zum Militär-, Zivil- oder Zivilschutzdienst aufgeboten
 werden, haben die Vorsitzende oder den Vorsitzenden der Schulleitung
 sofort nach Veröffentlichung des Aufgebotsplakates oder, wenn nur durch
 persönlichen Marschbefehl aufgeboten wird, sofort nach dessen Empfang
 schriftlich zu benachrichtigen.
-1
-
-)
-)
-3
-)
-2
-
-128
-
-§ 414ter eingefügt am 9. Mai 2011.
-§ 414quater eingefügt am 9. Mai 2011.
-§ 414quinquies eingefügt am 9. Mai 2011.
-
-126.3
 3. Altersentlastung
 § 417.1) Anspruch
-1
 Lehrpersonen ab dem 58. Altersjahr haben Anspruch auf Altersentlastung, wenn ihr Gesamtpensum umgerechnet mindestens 80 und höchstens
 100 Prozent beträgt.
 2
@@ -7753,6 +7830,8 @@ Es werden nur Pensen an Schulen im Geltungsbereich des GAV berücksichtigt.
 4
 Der Anspruch entfällt, wenn das Pensum als Lehrperson geringer ist als
 9.5 beziehungsweise 10 Lektionen pro Woche.
+1
+
 § 418.2) Umfang
 Die Altersentlastung wird den Anspruchsberechtigten ausschliesslich für
 ihr Pensum als Lehrperson gewährt.
@@ -7773,31 +7852,28 @@ b) für ein Pensum von 15.5–20 Lektionen: 2 Lektionen pro Woche;
 c) für ein Pensum von 10–15 Lektionen: 1 Lektion pro Woche.
 1
 
+1
+
+)
+)
+
+2
+
+128
+
+§ 417 Fassung vom 4. Juni 2013.
+§ 418 Fassung vom 4. Juni 2013.
+
+126.3
 § 419. Beginn des Anspruchs
 Der Anspruch auf die Altersentlastung entsteht mit Beginn des Schuljahres, in dem die Lehrperson das 58. Altersjahr vollendet.
-§ 420.3) Lohn
+§ 420.1) Lohn
 Der Lehrperson wird auch für die Entlastungslektionen der Lohn ausgerichtet.
 § 421. Anstellungsform
 1
 Die Form der Anstellung ist für die Altersentlastung nicht massgebend.
 2
 Die Stellvertretung erhält keine Altersentlastung.
-
-1
-
-)
-)
-3
-)
-2
-
-§ 417 Fassung vom 4. Juni 2013.
-§ 418 Fassung vom 4. Juni 2013.
-§ 420 Fassung vom 4. Juni 2013.
-
-129
-
-126.3
 § 422. Nebenbeschäftigungen
 1
 Die Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem oder der Vorsitzenden der Schulleitung anzuzeigen. Diese leitet
@@ -7816,6 +7892,15 @@ erteilt werden müssen, sind zu kompensieren; sie gelten nicht als Zusatzlektion
 Die Altersentlastung hat Einfluss weder auf die späteren Ansprüche gegenüber der staatlichen Pensionskasse noch auf die Höhe des versicherten
 Lohnes. Arbeitgeber und Arbeitnehmer haben weiterhin die vollen Beiträge an die staatliche Pensionskasse zu leisten.
 
+1
+
+)
+
+§ 420 Fassung vom 4. Juni 2013.
+
+129
+
+126.3
 b. Löhne und Lohnnebenleistungen
 1. Löhne
 1.1. Lohnkonzept
@@ -7833,6 +7918,22 @@ b) Stellvertretungen an einer öffentlichen solothurnischen Schule sowie
 die Dienstzeit an einer staatlichen oder staatlich anerkannten solothurnischen Anstalt, wenn sie zusammen wenigstens ein Schuljahr ergeben.
 2
 Im Einzelfall entscheidet das Departement für Bildung und Kultur.
+§ 427. Berechnung der Dienstjahre
+Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr
+und mehr gilt als ein ganzes Dienstjahr.
+§ 428. Beginn und Ende des Lohnanspruches
+Der Lohnanspruch der Lehrpersonen für das erste Schulhalbjahr beginnt
+am 1. August und endigt am folgenden 31. Januar, jener für das zweite
+Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
+1.2. Zusatzlektionen
+§ 429. Grundsatz
+Als Zusatzlektionen gelten Lektionen, welche eine Lehrperson zusätzlich
+zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werden für die Berechnung des Vollpensums addiert.
+2
+Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
+oder im folgenden Schuljahr kompensiert. Sofern eine Kompensation nicht
+möglich ist, werden die Zusatzlektionen entschädigt.
+1
 
 1
 
@@ -7843,22 +7944,6 @@ Im Einzelfall entscheidet das Departement für Bildung und Kultur.
 § 425 Fassung vom 20. Juni 2011.
 
 126.3
-§ 427. Berechnung der Dienstjahre
-Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr
-und mehr gilt als ein ganzes Dienstjahr.
-§ 428. Beginn und Ende des Lohnanspruches
-Der Lohnanspruch der Lehrpersonen für das erste Schulhalbjahr beginnt
-am 1. August und endigt am folgenden 31. Januar, jener für das zweite
-Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
-1.2. Zusatzlektionen
-§ 429. Grundsatz
-1
-Als Zusatzlektionen gelten Lektionen, welche eine Lehrperson zusätzlich
-zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werden für die Berechnung des Vollpensums addiert.
-2
-Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
-oder im folgenden Schuljahr kompensiert. Sofern eine Kompensation nicht
-möglich ist, werden die Zusatzlektionen entschädigt.
 § 430.1) Entschädigung für Zusatzlektionen
 Die Entschädigung für Lektionen, die das Vollpensum übersteigen, entspricht dem Ansatz der Einzellektion des individuellen Lohnes.
 § 431. Beschränkung der Zusatzlektionen
@@ -7869,29 +7954,10 @@ Den Lehrpersonen dürfen grundsätzlich höchstens 3 Zusatzlektionen zugeteilt w
 § 438.4) Reisespesen von Stellvertretenden
 Stellvertretenden können die Reisespesen ganz oder teilweise vergütet
 werden.
-
-1
-
-)
-)
-3
-)
-4
-)
-2
-
-§ 430 Fassung vom 20. Juni 2011.
-Titel aufgehoben am 20. Juni 2011.
-§§ 432 – 437 aufgehoben am 20. Juni 2011.
-§ 438 Fassung vom 20. Juni 2011.
-
-131
-
-126.3
 3. Einzelregelungen
 § 439. Verweisungsnorm
 Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen sind in Anhang 3 (§ 448 GAV) geregelt.
-§ 439bis.1) Treueprämienurlaub
+§ 439bis.5) Treueprämienurlaub
 Der Bezug des Treueprämienurlaubs erfolgt an mindestens fünf aufeinanderfolgenden Arbeitstagen.
 
 E. Schlussbestimmungen
@@ -7901,8 +7967,30 @@ E. Schlussbestimmungen
 2
 § 430 GAV (Entschädigung für Zusatzlektionen) tritt am 1. Februar 2005
 in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
+
+1
+
+)
+)
+)
+4
+)
+5
+)
+2
+3
+
+§ 430 Fassung vom 20. Juni 2011.
+Titel aufgehoben am 20. Juni 2011.
+§§ 432 – 437 aufgehoben am 20. Juni 2011.
+§ 438 Fassung vom 20. Juni 2011.
+§ 439bis eingefügt am 8. Mai 2012.
+
+131
+
+126.3
 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
-§ 440bis.2) Übergangsbestimmung zur Änderung vom 20. Juni 2011
+§ 440bis.1) Übergangsbestimmung zur Änderung vom 20. Juni 2011
 Für Lehrpersonen und Lehrbeauftragte in bereits bestehenden Anstellungsverhältnissen gilt:
 a) Für diejenigen, die die fachlichen oder pädagogischen Anforderungen
 nach neuem Recht nicht erfüllen, gilt die bisherige Einreihung weiter;
@@ -7911,6 +7999,12 @@ fachlichen oder pädagogischen Qualifikation der Lehrperson gilt neues
 Recht;
 c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 2012 umgesetzt (mit Rückwirkung per 1. August 2011).
+§ 440ter.2) Übergangsbestimmung zur Änderung vom 17. Februar 2015
+Lehrpersonen und Lehrbeauftragten, deren Lohn vor dem 1. August 2015
+für den Unterricht an der Sek P über dem Maximallohn der Lohnklasse 21
+lag, wird der Besitzstand gewährt. Sie erhalten so lange keine Lohnanpassung (Teuerungszulage und Reallohnerhöhung), bis der bisherige Lohn
+dem neuen Lohn entspricht.
+1
 
 1
 
@@ -7921,16 +8015,19 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 
 132
 
-§ 439bis eingefügt am 8. Mai 2012.
 § 440bis eingefügt am 20. Juni 2011.
+§ 440ter eingefügt am 17. Februar 2015.
 
 126.3
 Anhang 1: Lohn
 § 441. …1)
-§ 442.2) Einreihung der Mittelschullehrpersonen
+§ 442.2) Einreihung der Lehrpersonen
 Mittelschullehrpersonen werden in die Lohnklasse 23 eingereiht.
 2
 Mittelschullehrpersonen für Instrumentalunterricht und Sologesang werden in die Lohnklasse 21 eingereiht.
+3
+Lehrpersonen der progymnasialen Lehrgänge (Sekundarschule P) an den
+Mittelschulen werden in die Lohnklasse 21 eingereiht.
 1
 
 § 443.3) Einreihung der Lehrbeauftragten
@@ -7954,12 +8051,10 @@ wie Lehrbeauftragte eingereiht.
 Anhang 2: …6)
 §§ 445. und 446. ... 7)
 § 447…8)
-
 1
 
 )
 )
-3
 )
 4
 )
@@ -7972,9 +8067,10 @@ Anhang 2: …6)
 8
 )
 2
+3
 
 § 441 aufgehoben am 20. Juni 2011.
-§ 442 Fassung vom 20. Juni 2011.
+§ 442 Fassung vom 17. Februar 2015.
 § 443 Fassung vom 20. Juni 2011.
 § 443bis eingefügt am 20. Juni 2011.
 § 444 Fassung vom 20. Juni 2011.
@@ -8059,9 +8155,10 @@ wirksam, wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der schriftlichen
 
 )
 )
-3
 )
+
 2
+3
 
 § 452 Fassung vom 9. Mai 2011.
 § 453 Fassung vom 20. Juni 2011.
@@ -8160,17 +8257,18 @@ c) Zusammenarbeit mit den Organisationen der Arbeitswelt, den abgebenden und auf
 Spezialdiensten der Schule;
 d) Weiterbildung in allen Tätigkeitsbereichen, persönliche Weiterbildung;
 e) Übernahme von besonderen Aufgaben in Absprache mit der Schulleitung wie Schulleitungsfunktionen, Fachschaftspräsidium, Stundenplanung, Mentorate usw.
+
 1
 
 )
 )
-3
 )
 4
 )
 5
 )
 2
+3
 
 § 456 Absatz 5 Fassung vom 9. Mai 2011.
 § 456 Absatz 6 Fassung vom 9. Mai 2011.
@@ -8221,6 +8319,9 @@ oder die Direktorin kann Ausnahmen bewilligen. Bei Bedarf kann der Unterrichtsau
 werden.
 2
 Anstelle einer Kompensation kann auch ein Lohnabzug erfolgen.
+3
+Die Verantwortung für die Handhabung der Kompensation liegt bei der
+Schulleitung und bei den einzelnen Lehrpersonen.
 1
 
 1
@@ -8236,11 +8337,6 @@ Anstelle einer Kompensation kann auch ein Lohnabzug erfolgen.
 § 457 Absatz 2 aufgehoben am 9. Mai 2011.
 
 126.3
-3
-
-Die Verantwortung für die Handhabung der Kompensation liegt bei der
-Schulleitung und bei den einzelnen Lehrpersonen.
-
 c. Unterricht ausserhalb der Stammschule
 § 462. Unterricht ausserhalb der Stammschule
 1
@@ -8327,7 +8423,6 @@ Diese Regelungen gelten nicht für den Mutterschaftsurlaub.
 
 )
 )
-3
 )
 4
 )
@@ -8336,6 +8431,7 @@ Diese Regelungen gelten nicht für den Mutterschaftsurlaub.
 6
 )
 2
+3
 
 7
 
@@ -8494,6 +8590,7 @@ b. Löhne und Lohnnebenleistungen
 § 482.2) Einreihung
 Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
 ist in den §§ 498 - 500 geregelt.
+
 1
 
 )
@@ -8580,13 +8677,13 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 
 )
 )
-3
 )
 4
 )
 5
 )
 2
+3
 
 Titel aufgehoben am 20. Juni 2011.
 §§ 489 - 494 aufgehoben am 20. Juni 2011.
@@ -8631,17 +8728,18 @@ Abschluss und ohne pädagogischen Abschluss: fünf Lohnklassen tiefer.
 Lehrbeauftragte aus einem anderen Schulbereich, welche ihre Funktion
 während mindestens fünf Jahren ausgeübt haben, übernehmen die der
 bisherigen Funktion entsprechende Lohnklasse, sofern diese höher liegt als
+die Einreihung nach Absatz 1. Eine Höhereinreihung als in die maximale
 1
 
 1
 
 )
 )
-3
 )
 4
 )
 2
+3
 
 146
 
@@ -8651,7 +8749,6 @@ Titel aufgehoben am 20. Juni 2011.
 § 499 Fassung vom 20. Juni 2011.
 
 126.3
-die Einreihung nach Absatz 1. Eine Höhereinreihung als in die maximale
 Lohnklasse für Lehrpersonen der entsprechenden Berufsschulstufe ist nicht
 möglich.
 3
@@ -8672,11 +8769,11 @@ c. …3)
 
 )
 )
-3
 )
 4
 )
 2
+3
 
 Titel aufgehoben am 20. Juni 2011.
 § 500 Fassung vom 20. Juni 2011.
@@ -8720,11 +8817,11 @@ Mentorate errichten.
 
 )
 )
-3
 )
 4
 )
 2
+3
 
 148
 
@@ -8800,11 +8897,11 @@ Anhang 3: …3)
 
 )
 )
-3
 )
 4
 )
 2
+3
 
 150
 
@@ -8863,6 +8960,9 @@ Bst. d);
 - 22. April 2014 am 1. August 2013;
 - 12. August 2014 am 1. August 2014;
 - 12. August 2014 am 1. September 2014;
-- 17. Februar 2015 am 1. Februar 2015.
+- 17. Februar 2015 am 1. Februar 2015;
+- 17. Februar 2015 am 1. August 2015;
+- 11. August 2015 am 1. August 2015;
+- 18. August 2015 am 1. August 2015.
 
 151
