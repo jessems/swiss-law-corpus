@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "416.113.1"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81293/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/81294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16466"
 format: "pdf"
 ---
 
 416.113.1
 Reglement über die Berufsmaturität
-Vom 5. Juni 2013 (Stand 1. Januar 2014)
+Vom 5. Juni 2013 (Stand 1. August 2015)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf die Artikel 8 Absatz 2, 14 Absatz 1, 20 Absatz 1, 27 Absatz 2
@@ -22,7 +22,7 @@ erlässt:
 § 1
 Gegenstand
 1
-Dieses Reglement regelt für die eidgenössische Berufsmaturität die Bedingungen und das Verfahren für die Aufnahme, den Unterricht und die Berufsmaturitätsprüfung.
+Dieses Reglement regelt für die eidgenössische Berufsmaturität die Bedingungen und das Verfahren für die Aufnahme, den Unterricht und die Be rufsmaturitätsprüfung.
 
 2. Aufnahme
 § 2
@@ -56,12 +56,12 @@ GS 2013, 21
 1
 
 416.113.1
-b)
+b)*
 
-wer das Qualifikationsverfahren der erweiterten beruflichen Grundbildung zum Kaufmann oder zur Kauffrau (E-Profil) mit einem
-Notendurchschnitt im schulischen Teil von mindestens 4,7 bestanden
-hat.
-
+wer die von der Berufsmaturitätskonferenz festgelegten Aufnahmekriterien für die Berufsmaturitätsausrichtung Wirtschaft und Dienstleistungen erfüllt.
+3
+Für den Berufsmaturitätslehrgang nach der Lehre (BM 2) bleibt eine erworbene Berechtigung zum prüfungsfreien Eintritt für zwei nachfolgende
+Jahre gültig.*
 § 4
 Aufnahme mit Prüfung
 1
@@ -71,9 +71,11 @@ die Aufnahmeprüfung bestehen.
 § 5
 Prüfungsfächer
 1
-Die Aufnahmeprüfung umfasst die Fächer Deutsch, Fremdsprachen (Französisch und Englisch) und Mathematik.
+Die Aufnahmeprüfung umfasst die Fächer Deutsch, Fremdsprachen
+(Französisch und Englisch) und Mathematik.
 2
-Für die Ausrichtung Gestaltung und Kunst der Berufsmaturität wird zusätzlich im Fachbereich Gestalten geprüft.
+Für die Ausrichtung Gestaltung und Kunst der Berufsmaturität wird
+zusätzlich im Fachbereich Gestalten geprüft.
 3
 Für die Ausrichtung Wirtschaft des Berufsmaturitätslehrgangs nach Abschluss der beruflichen Grundbildung wird an Stelle von Mathematik das
 Fach Wirtschaft und Gesellschaft geprüft.
@@ -109,13 +111,14 @@ Es kann im gleichen Jahr nur eine Aufnahmeprüfung absolviert werden,
 entweder für den Berufsmaturitätsunterricht oder die Fachmittelschule.
 3
 Eine nicht bestandene Aufnahmeprüfung kann einmal wiederholt werden. Dies ist frühestens nach einem Jahr möglich.
-4
-Eine bestandene Aufnahmeprüfung bleibt für das nachfolgende Schuljahr
-gültig, bei späterem Eintritt muss die Aufnahmeprüfung neu absolviert
-werden.
 2
 
 416.113.1
+4
+
+Eine bestandene Aufnahmeprüfung bleibt für das nachfolgende Schuljahr
+gültig, bei späterem Eintritt muss die Aufnahmeprüfung neu absolviert
+werden.
 § 9
 Aufnahmeverfahren in Zusammenarbeit mit der Fachmittelschule
 1
@@ -129,9 +132,12 @@ Sonderfälle
 Wer über eine Bewilligung für eine verkürzte Dauer der beruflichen
 Grundbildung verfügt und genügendes Wissen nachweist, wird in den Berufsmaturitätsunterricht einer höheren Klasse aufgenommen.
 2
-Wer nach Abschluss der obligatorischen Schulzeit in einer schweizerischen
-Mittelschule definitiv promoviert ist oder die Aufnahmebedingungen einer
-schweizerischen Mittelschule erfüllt hat, wird ohne Prüfung in den Berufsmaturitätsunterricht aufgenommen.
+Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer
+solothurnischen Mittelschule definitiv promoviert ist, wird ohne weiteres
+Verfahren in den Berufsmaturitätsunterricht aufgenommen. Wer provisorisch promoviert ist, absolviert die Aufnahmeprüfung.*
+2bis
+Ausserkantonale werden ohne weiteres Verfahren aufgenommen, wenn
+sie im Wohnsitzkanton die Bedingungen für den Berufsmaturitätsunterricht erfüllen.*
 3
 In Einzelfällen kann das zuständige Rektorat ausnahmsweise von den
 Aufnahmebedingungen dieses Reglements abweichen.
@@ -160,21 +166,20 @@ b)
 Französisch (zweite Landessprache);
 c)
 Englisch (dritte Sprache).
-§ 14
-Promotion
-1
-Die Promotion richtet sich nach Artikel 17 der Verordnung vom 24. Juni
-2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)2).
 
 1)
-2)
 
-SR 412.103.1.
 SR 412.103.1.
 
 3
 
 416.113.1
+§ 14
+Promotion
+1
+Die Promotion richtet sich nach Artikel 17 der Verordnung vom 24. Juni
+2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)1).
+
 4. Berufsmaturitätsprüfung
 § 15
 Zulassung
@@ -203,7 +208,7 @@ Prüfungsfächer und -stoff
 1
 Die Prüfungsfächer und der Prüfungsstoff richten sich nach Art. 21 der
 Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität
-(Berufsmaturitätsverordnung, BMV)1), nach dem Rahmenlehrplan des Bundes und dem kantonalen Lehrplan.
+(Berufsmaturitätsverordnung, BMV)2), nach dem Rahmenlehrplan des Bundes und dem kantonalen Lehrplan.
 § 19
 Prüfungswegleitung
 1
@@ -218,6 +223,16 @@ den Prüfungsablauf mit Bezeichnung der Prüfungsfächer und einer
 Fachwegleitung für jedes Fach mit Angaben über Form, Dauer und
 Inhalt der Prüfung, erlaubte Hilfsmittel, Bewertungsgrundsätze und
 Notengebung.
+
+1)
+2)
+
+4
+
+SR 412.103.1.
+SR 412.103.1.
+
+416.113.1
 § 20
 Verhinderung
 1
@@ -226,18 +241,10 @@ Gründen die Prüfung oder einen Teil davon nicht ablegen können, haben
 dies unverzüglich der Prüfungsleitung zu melden.
 2
 Sie haben ein Arztzeugnis beizubringen, wenn sie aus gesundheitlichen
-Gründen an der Prüfung verhindert sind. Nach Ablegen der Prüfung kön nen Krankheitsmeldungen nicht mehr berücksichtigt werden.
-1)
-
-4
-
-SR 412.103.1.
-
-416.113.1
+Gründen an der Prüfung verhindert sind. Nach Ablegen der Prüfung können Krankheitsmeldungen nicht mehr berücksichtigt werden.
+3
 Die Prüfungsleitung entscheidet unverzüglich über die Zulässigkeit des
 Fernbleibens und legt den Zeitpunkt der Nachprüfung fest.
-3
-
 § 21
 Unregelmässigkeiten, Unredlichkeiten
 1
@@ -281,27 +288,27 @@ Lernende der Berufsgruppe Kaufleute, welche die Bedingungen für den
 Erwerb des eidgenössischen Fähigkeitszeugnisses nicht erfüllen, können
 auf Gesuch hin anstelle der Wiederholung der Berufsmaturitätsprüfung die
 nächstfolgende ordentliche Abschlussprüfung der beruflichen Grundbildung ablegen. Das zuständige Rektorat entscheidet über das Gesuch.
-§ 25
-Wiederholung
-1
-Die Wiederholung der Prüfung richtet sich nach Artikel 26 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)4).
-2
-Sie findet in der Regel frühestens nach einem und spätestens nach drei
-Jahren an der gleichen Schule statt, an welcher die erste Prüfung absolviert
-wurde.
+
 1)
 2)
 3)
-4)
 
 SR 412.103.1.
 SR 412.103.1.
 BGS 416.144.
-SR 412.103.1.
 
 5
 
 416.113.1
+§ 25
+Wiederholung
+1
+Die Wiederholung der Prüfung richtet sich nach Artikel 26 der Verord nung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)1).
+2
+Sie findet in der Regel frühestens nach einem und spätestens nach drei
+Jahren an der gleichen Schule statt, an welcher die erste Prüfung absolviert
+wurde.
+
 5. Übergangsbestimmung
 § 26
 Übergangsbestimmung
@@ -315,8 +322,78 @@ Beschlossen vom Departement für Bildung und Kultur am 5. Juni 2013.
 Inkrafttreten am 1. Januar 2014.
 Publiziert im Amtblatt vom 21. Juni 2013.
 
+1)
 2)
 
 6
 
+SR 412.103.1.
 BGS 416.113.
+
+416.113.1
+* Änderungstabelle - Nach Beschluss
+Beschluss
+31.03.2015
+31.03.2015
+31.03.2015
+31.03.2015
+
+Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Element
+§ 3 Abs. 2, b)
+§ 3 Abs. 3
+§ 10 Abs. 2
+§ 10 Abs. 2bis
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2015, 14
+GS 2015, 14
+GS 2015, 14
+GS 2015, 14
+
+7
+
+416.113.1
+* Änderungstabelle - Nach Artikel
+Element
+§ 3 Abs. 2, b)
+§ 3 Abs. 3
+§ 10 Abs. 2
+§ 10 Abs. 2bis
+
+8
+
+Beschluss
+31.03.2015
+31.03.2015
+31.03.2015
+31.03.2015
+
+Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2015, 14
+GS 2015, 14
+GS 2015, 14
+GS 2015, 14
