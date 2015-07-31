@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV)"
 short: "VBPV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20150101-de-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20150801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20150801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Bundespersonalverordnung
 172.220.111.31
 
 (VBPV)
-vom 6. Dezember 2001 (Stand am 1. Januar 2015)
+vom 6. Dezember 2001 (Stand am 1. August 2015)
 
 Das Eidgenössische Finanzdepartement (EFD),1
 gestützt auf Artikel 116 Absatz 1 der Bundespersonalverordnung
@@ -250,11 +250,12 @@ die Arbeitsmarktzulage (Art. 50 BPV);
 
 e.
 
-der auf dem Lohn und den Zulagen zum Lohn nach den Buchstaben a–d entrichtete Teuerungsausgleich (Art. 44 BPV).
+der auf dem Lohn und den Zulagen zum Lohn nach den Buchstaben a–d entrichtete Teuerungsausgleich (Art. 44 BPV);
 
+f.11 die Barvergütung bei Vertrauensarbeitszeit.
 3 Der Ortszuschlag (Art. 43 BPV), die Familienzulage (Art. 51 BPV), die ergänzen-
 
-den Leistungen zur Familienzulage (Art. 51a BPV) und die Zulage für Verwandtschaftsunterstützung (Art. 51b BPV) werden in zwölf Teilen ausbezahlt.11
+den Leistungen zur Familienzulage (Art. 51a BPV) und die Zulage für Verwandtschaftsunterstützung (Art. 51b BPV) werden in zwölf Teilen ausbezahlt.12
 4 Der 13. Teil der Leistungen nach Absatz 2 wird wie folgt ausbezahlt:
 
 a. für die Monate Januar bis November: im November;
@@ -262,11 +263,13 @@ b. für den Monat Dezember: im Dezember.
 5 Wer vor dem Monat November aus der Bundesverwaltung ausscheidet, erhält den
 
 Betrag anteilsmässig mit dem letzten Monatslohn ausbezahlt.
-
 11
+12
 
 4
 
+Eingefügt durch Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1605).
 
@@ -287,6 +290,10 @@ in Anhang 1 aufgeführt.
 3 Ist der Ortszuschlag für den Wohnort der angestellten Person höher als derjenige
 
 für den Arbeitsort, so wird er nach dem Wohnort festgesetzt.
+4 Wird der Wohnort während des Monats gewechselt, so wird der Ortszuschlag auf
+
+den ersten Tag des Monats nach dem Wechsel angepasst. Wechseln Angestellte mit
+Versetzungspflicht vom Ausland in die Schweiz oder umgekehrt, so wird der Ortszuschlag sofort angepasst.13
 Art. 12
 
 Vergütung für Sonntags- und Nachtarbeit
@@ -297,14 +304,14 @@ Vergütung für Sonntags- und Nachtarbeit
 gütung in der Höhe von 33 Prozent des Stundenlohnes ausgerichtet.
 2 Als vergütungsberechtigte Feiertage gelten die Feiertage nach Artikel 66 Absatz 2
 
-BPV.12
+BPV.14
 3 Für jede angeordnete Stunde Nachtarbeit zwischen 20 und 6 Uhr beziehungsweise
 
-am Samstag ab 18 Uhr werden 6.59 Franken vergütet.13
+am Samstag ab 18 Uhr werden 6.59 Franken vergütet.15
 4 Für die Angestellten der industriellen Betriebe richten sich die Vergütungen ge-
 
 mäss den Absätzen 1 und 3 grundsätzlich nach dem Arbeitsgesetz vom 13. März
-196414. Die Bezeichnung der industriellen Betriebe und die Festsetzung der Höhe
+196416. Die Bezeichnung der industriellen Betriebe und die Festsetzung der Höhe
 der Vergütungen erfolgt im Einvernehmen mit dem EPA.
 Art. 13
 
@@ -313,31 +320,22 @@ Pikettdienst
 1 Die Vergütung für Pikettdienst beträgt für Angestellte, die in der 20. Lohnklasse
 
 oder tiefer eingereiht sind, 6.59 Franken pro Stunde. Für Angestellte ab der
-21. Lohnklasse beträgt die Vergütung 7.68 Franken.15
-2 Anstelle der Vergütung nach Absatz 1 kann die zuständige Stelle pro Stunde eine
+21. Lohnklasse beträgt die Vergütung 7.68 Franken.17
 
-Zeitgutschrift von 10 Prozent und eine Vergütung von 1.30 Franken ausrichten.16
-2bis Für Angestellte, deren Mobilität durch den Pikettdienst nicht eingeschränkt wird,
-kann die zuständige Stelle eine um höchstens 70 Prozent tiefere Vergütung als
-diejenige nach Absatz 1 festlegen.17
-
-12
 13
 14
 15
 16
 17
 
+Eingefügt durch Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 1605).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1605).
 SR 822.11
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1605).
 
 5
@@ -346,22 +344,30 @@ Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2
 
 Bundesrat und Bundesverwaltung
 
+2 Anstelle der Vergütung nach Absatz 1 kann die zuständige Stelle pro Stunde eine
+
+Zeitgutschrift von 10 Prozent und eine Vergütung von 1.30 Franken ausrichten.18
+2bis Für Angestellte, deren Mobilität durch den Pikettdienst nicht eingeschränkt wird,
+
+kann die zuständige Stelle eine um höchstens 70 Prozent tiefere Vergütung als
+diejenige nach Absatz 1 festlegen.19
 3 Für den Pikettdienst sind weiter die Artikel 14 und 15 der Verordnung 1 vom
 
-10. Mai 200018 zum Arbeitsgesetz anwendbar.
-Art. 1419
-Art. 1520
+10. Mai 200020 zum Arbeitsgesetz anwendbar.
+Art. 1421
+Art. 1522
 
-Zulage für unregelmässige Einsätze
+Zulage für Einsätze im Rahmen von festen Dienstplänen
 (Art. 45 Abs. 1 Bst. c BPV)
 
-1 Für den unregelmässigen Einsatz im Rahmen von festen Dienstplänen ohne glei-
+1 Für Einsätze im Rahmen von festen Dienstplänen kann je Einsatz eine Zulage von
 
-tende Arbeitszeit kann je Einsatz eine Zulage von 4.95 Franken ausgerichtet werden.
+4.95 Franken ausgerichtet werden.
 2 Die Departemente bezeichnen die Organisationseinheiten, bei denen eine Zulage
 
-für unregelmässige Einsätze ausgerichtet wird, und legen die entsprechenden Voraussetzungen fest.
-Art. 1621
+für die Einsätze ausgerichtet wird, und legen die entsprechenden Voraussetzungen
+fest.
+Art. 1623
 Art. 17
 
 Arbeitsmarktzulage
@@ -369,7 +375,7 @@ Arbeitsmarktzulage
 
 Die Arbeitsmarktzulage wird mindestens einmal jährlich überprüft. Sie wird nicht
 mehr ausgerichtet, wenn die Voraussetzungen zu ihrer Gewährung nicht mehr gegeben sind.
-Art. 1822
+Art. 1824
 Art. 19
 
 Stundenlohn und Zuschläge auf dem Stundenlohn
@@ -377,37 +383,44 @@ Stundenlohn und Zuschläge auf dem Stundenlohn
 1 Der Stundenlohn einer angestellten Person entspricht dem 2050. Teil der Summe
 
 aus Jahreslohn, Ortszuschlag, ergänzenden Leistungen zur Familienzulage und
-Zulage für Verwandtschaftsunterstützung. Der 13. Monatslohn ist im Stundenlohn
-inbegriffen.23
-2 Angestellte im Stundenlohn erhalten anstelle der Lohnfortzahlung bei Krankheit
-
-einen Zuschlag von 2,5 Prozent.
-3 Der Zuschlag anstelle des Ferienanspruchs beträgt:
-
-a.
 18
 19
 20
 21
 22
 23
+24
 
 6
 
-10,64 Prozent bei fünf Wochen Ferien;
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
 SR 822.111
 Aufgehoben durch Ziff. I der V des EFD vom 15. Okt. 2014, mit Wirkung seit
 1. Jan. 2015 (AS 2014 3405).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
+Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
 Aufgehoben durch Ziff. I 1 der V des EFD vom 20. Jan. 2009 über Optimierungen im
 Lohnsystem des Bundespersonals, mit Wirkung seit 1. Febr. 2009 (AS 2009 351).
 Aufgehoben durch Ziff. I der V des EFD vom 16. Dez. 2008, mit Wirkung seit
 1. Jan. 2009 (AS 2008 6413).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
 
 Bundespersonalverordnung. V des EFD
+
+172.220.111.31
+
+Zulage für Verwandtschaftsunterstützung. Der 13. Monatslohn ist im Stundenlohn
+inbegriffen.25
+2 Angestellte im Stundenlohn erhalten anstelle der Lohnfortzahlung bei Krankheit
+
+einen Zuschlag von 2,5 Prozent.
+3 Der Zuschlag anstelle des Ferienanspruchs beträgt:
+
+a.
+
+10,64 Prozent bei fünf Wochen Ferien;
 
 b.
 
@@ -415,9 +428,7 @@ b.
 
 c.
 
-15,56 Prozent bei sieben Wochen Ferien.24
-
-172.220.111.31
+15,56 Prozent bei sieben Wochen Ferien.26
 
 3. Abschnitt: Funktionsbewertung
 Art. 20
@@ -434,13 +445,36 @@ kel 52 Absatz 3 BPV und den Vergleich mit anderen Stellen.
 3 Die Human-Resources-Konferenz (HRK) koordiniert die Zuweisung von Funktio-
 
 nen, die departementsübergreifend vergleichbar sind, in die Lohnklassen 1–17.
-4 … 25
+4 … 27
 
-Art. 21 und 2226
+Art. 21 und 2228
 
 4. Abschnitt: Sozialleistungen
-Art. 2327
+Art. 2329
+
+25
+26
+27
+28
+29
+
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 1605).
+Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
+2013 (AS 2013 1605).
+Aufgehoben durch Ziff. I 1 der V des EFD vom 20. Jan. 2009 über Optimierungen im
+Lohnsystem des Bundespersonals, mit Wirkung seit 1. Febr. 2009 (AS 2009 351).
+Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
+2013 (AS 2013 1605).
+
+7
+
+172.220.111.31
 Art. 24
+
+Bundesrat und Bundesverwaltung
 
 Anrechnung von Leistungen der Sozialversicherung auf den Lohn
 (Art. 58 BPV)
@@ -450,30 +484,7 @@ Anrechnung von Leistungen der Sozialversicherung auf den Lohn
 bei Krankheit oder Unfall der angestellten Person die ihr zustehenden
 Leistungen der Sozialversicherungen fest, so werden sie mit den Zahlungen verrechnet, die der angestellten Person nach Artikel 56 BPV bis zu diesem Zeitpunkt, längstens aber bis zum Ausscheiden aus der Bundesverwaltung ausgerichtet wurden.
 Nicht in die Verrechnung einbezogen werden Renten der Ehegattin oder des Ehegatten sowie der Kinder der angestellten Person, die diese aufgrund eigener Invalidität
-erhalten.28
-
-24
-25
-26
-27
-28
-
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 1605).
-Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
-2013 (AS 2013 1605).
-Aufgehoben durch Ziff. I 1 der V des EFD vom 20. Jan. 2009 über Optimierungen im
-Lohnsystem des Bundespersonals, mit Wirkung seit 1. Febr. 2009 (AS 2009 351).
-Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
-2013 (AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-
-7
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
+erhalten.30
 
 2 Der Teil der Sozialversicherungsleistungen, der die Zahlungen nach Artikel 56
 
@@ -481,9 +492,9 @@ BPV übersteigt, verbleibt der angestellten Person unter Vorbehalt von Verrechnu
 3 Hält sich die angestellte Person auf Kosten der Militärversicherung oder SUVA in
 
 einer Heilanstalt auf, so werden die Ansprüche nach Artikel 27 der Verordnung vom
-20. Dezember 198229 über die Unfallversicherung beziehungsweise nach Artikel 21
-der Verordnung vom 10. November 199330 über die Militärversicherung gekürzt.
-Art. 2531
+20. Dezember 198231 über die Unfallversicherung beziehungsweise nach Artikel 21
+der Verordnung vom 10. November 199332 über die Militärversicherung gekürzt.
+Art. 2533
 
 Sozialzulagen
 (Art. 57 Abs. 1, 59 Abs. 5 und 60 Abs. 1 BPV)
@@ -497,31 +508,24 @@ Leistungen bei Berufsunfall
 
 1 Als massgebender Verdienst gelten:
 
-29
+a.
+
 30
 31
 32
 33
 34
+35
 
 8
 
-a.
-
 für die durch Berufsunfall invalid gewordene angestellte Person:
-1.32 der letzte Lohn, den sie vor dem Unfall bezogen hat (einschliesslich
+1.34 der letzte Lohn, den sie vor dem Unfall bezogen hat (einschliesslich
 Ortszuschlag, Familienzulage, ergänzende Leistungen zur Familienzulage, Zulage für Verwandtschaftsunterstützung und Teuerungsausgleich),
-2.33 die nach den Artikeln 46 und 49 BPV im Jahr vor dem Unfall ausgerichteten Funktionszulagen und Leistungsprämien sowie die nach Artikel 45 Absatz 1 Buchstabe a und Artikel 70 Absatz 2 BPV bezogenen
+2.35 die nach den Artikeln 46 und 49 BPV im Jahr vor dem Unfall ausgerichteten Funktionszulagen und Leistungsprämien sowie die nach Artikel 45 Absatz 1 Buchstabe a und Artikel 70 Absatz 2 BPV bezogenen
 Vergütungen,
-3.34 die der Beurteilungsstufe 3 entsprechenden Lohnerhöhungen, die die
-angestellte Person in den drei nächsten Jahren erwarten durfte, höchstens jedoch der maximale Betrag der vertraglich vereinbarten Lohnklasse,
-4. die Arbeitsmarktzulage nach Artikel 50 BPV,
-5. Sonderzulagen nach Artikel 48 BPV;
-
-b.
-
-für überlebende Ehegattinnen, Ehegatten, Lebenspartner oder Lebenspartnerinnen:
-
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
 SR 832.202
 SR 833.11
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
@@ -530,24 +534,24 @@ Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 20
 (AS 2013 1605).
 Fassung gemäss Ziff. I 1 der V des EFD vom 20. Jan. 2009 über Optimierungen im
 Lohnsystem des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2009 351).
-Fassung gemäss Ziff. I 1 der V des EFD vom 20. Jan. 2009 über Optimierungen im
-Lohnsystem des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2009 351).
 
 Bundespersonalverordnung. V des EFD
 
-1.
-
-2.
-3.
-
 172.220.111.31
 
-mit Anspruch auf Hinterlassenenrenten nach dem Bundesgesetz vom
-20. Dezember 194635 über die Alters- und Hinterlassenenversicherung
+3.36 die der Beurteilungsstufe 3 entsprechenden Lohnerhöhungen, die die
+angestellte Person in den drei nächsten Jahren erwarten durfte, höchstens jedoch der maximale Betrag der vertraglich vereinbarten Lohnklasse,
+4. die Arbeitsmarktzulage nach Artikel 50 BPV,
+5. Sonderzulagen nach Artikel 48 BPV;
+b.
+
+für überlebende Ehegattinnen, Ehegatten, Lebenspartner oder Lebenspartnerinnen:
+1. mit Anspruch auf Hinterlassenenrenten nach dem Bundesgesetz vom
+20. Dezember 194637 über die Alters- und Hinterlassenenversicherung
 (AHVG) und SUVA, mit Kindern: 100 Prozent des massgebenden Verdienstes nach Buchstabe a,
-mit Anspruch auf Hinterlassenenrenten nach AHVG und SUVA, ohne
+2. mit Anspruch auf Hinterlassenenrenten nach AHVG und SUVA, ohne
 Kinder: 85 Prozent des massgebenden Verdienstes nach Buchstabe a,
-ohne Anspruch auf Hinterlassenenrenten nach AHVG und SUVA, ohne
+3. ohne Anspruch auf Hinterlassenenrenten nach AHVG und SUVA, ohne
 Kinder: 65 Prozent des massgebenden Verdienstes nach Buchstabe a;
 
 c.
@@ -581,6 +585,20 @@ bei Krankheit oder Unfall
 1 Die Leistungen des Bundes können vorübergehend oder dauernd gekürzt oder in
 
 schweren Fällen verweigert werden, wenn:
+
+36
+37
+
+Fassung gemäss Ziff. I 1 der V des EFD vom 20. Jan. 2009 über Optimierungen im
+Lohnsystem des Bundespersonals, in Kraft seit 1. Febr. 2009 (AS 2009 351).
+SR 831.10
+
+9
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
 a.
 
 die angestellte Person das schädigende Ereignis absichtlich oder bei absichtlicher Ausübung eines Vergehens oder Verbrechens herbeigeführt oder verschlimmert hat; oder
@@ -592,22 +610,10 @@ einem Wagnis ausgesetzt hat.
 
 2 Bei Grobfahrlässigkeit sind die Grundsätze nach Artikel 37 des Unfallversiche-
 
-rungsgesetzes vom 20. März 198136 massgebend.
-
-35
-36
-
-SR 831.10
-SR 832.20
-
-9
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
+rungsgesetzes vom 20. März 198138 massgebend.
 
 5. Abschnitt: Arbeitszeit, Ferien und Urlaub
-Art. 2837
+Art. 2839
 
 Arbeitszeit
 (Art. 64 BPV)
@@ -628,14 +634,14 @@ Die Pausen gelten als Arbeitszeit.
 5 Die wöchentliche Arbeitszeit darf im Durchschnitt innerhalb eines Kalenderjahres
 
 45 Stunden nicht übersteigen.
-Art. 2938
+Art. 2940
 
 Vereinbarung des Arbeitszeitmodells
 (Art. 64 BPV)
 
 Die Angestellten der Lohnklassen 1–29 vereinbaren mit ihren Vorgesetzten das
 Arbeitszeitmodell.
-Art. 3039
+Art. 3041
 
 Jahresarbeitszeit
 (Art. 64 BPV)
@@ -645,19 +651,14 @@ Jahresarbeitszeit
 Arbeitszeitmodell der Jahresarbeitszeit wird der Zeitsaldo am Ende des
 Kalenderjahres auf einer Bandbreite von +50 Stunden bis –25 Stunden begrenzt.
 
-2 Guthaben, die am Ende des Kalenderjahres die obere Begrenzung der Bandbreite
-
-übersteigen, verfallen ohne Entschädigung.
-3 Die jährliche Sollarbeitszeit kann im Einvernehmen mit den Vorgesetzten in weni-
-
-ger als zwölf Monaten erbracht werden. Der Monatslohn bleibt dabei unverändert.
-
-37
 38
 39
+40
+41
 
 10
 
+SR 832.20
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 1605).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
@@ -667,9 +668,15 @@ Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 20
 
 Bundespersonalverordnung. V des EFD
 
-Art. 3140
-
 172.220.111.31
+
+2 Guthaben, die am Ende des Kalenderjahres die obere Begrenzung der Bandbreite
+
+übersteigen, verfallen ohne Entschädigung.
+3 Die jährliche Sollarbeitszeit kann im Einvernehmen mit den Vorgesetzten in weni-
+
+ger als zwölf Monaten erbracht werden. Der Monatslohn bleibt dabei unverändert.
+Art. 3142
 
 Gleitende Arbeitszeit
 (Art. 64 BPV)
@@ -680,7 +687,7 @@ ende auf einer Bandbreite von +50 Stunden bis –25 Stunden begrenzt.
 2 Guthaben, die am Ende des Monats die obere Begrenzung der Bandbreite überstei-
 
 gen, verfallen ohne Entschädigung.
-Art. 3241
+Art. 3243
 
 Bandbreitenmodell
 (Art. 64 BPV)
@@ -700,26 +707,14 @@ so sind sie im Folgejahr zu beziehen. Aus anderen Gründen nicht bezogene Ausgle
 
 ein Bandbreitenmodell mit einer Lohnreduktion gewählt, so werden die
 Zulagen zum Lohn entsprechend der Lohnreduktion gekürzt.
-Art. 3342
+Art. 3344
 
 Telearbeit
 (Art. 64 und 64a BPV)
 
 Die Angestellten können im Einvernehmen mit der zuständigen Stelle ihre Arbeit
 ganz oder teilweise ausserhalb des Arbeitsplatzes leisten.
-Art. 34
 
-Sabbatical
-(Art. 64 BPV)
-
-1 Die zuständige Stelle vereinbart mit der angestellten Person die Eröffnung eines
-
-Sabbaticalkontos und den Bezug des Sabbaticals (Auszeit), sofern es betrieblich und
-finanziell möglich ist.43
-1bis Für ein Sabbatical können insgesamt bis zu 100 Stunden Mehrarbeit oder Überzeit pro Jahr auf ein Sabbaticalkonto übertragen werden.44
-
-40
-41
 42
 43
 44
@@ -730,17 +725,22 @@ Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 20
 (AS 2013 1605).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 1605).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 1605).
 
 11
 
 172.220.111.31
+Art. 34
 
 Bundesrat und Bundesverwaltung
 
+Sabbatical
+(Art. 64 BPV)
+
+1 Die zuständige Stelle vereinbart mit der angestellten Person die Eröffnung eines
+
+Sabbaticalkontos und den Bezug des Sabbaticals (Auszeit), sofern es betrieblich und
+finanziell möglich ist.45
+1bis Für ein Sabbatical können insgesamt bis zu 100 Stunden Mehrarbeit oder Überzeit pro Jahr auf ein Sabbaticalkonto übertragen werden.46
 2 Ein Sabbatical können Angestellte ab der 24. Lohnklasse beziehen. In begründeten
 
 Fällen können tiefer eingereihte Angestellte ebenfalls eine Auszeit beziehen.
@@ -750,46 +750,27 @@ Auszeiten kann mit der angestellten Person vereinbart werden.
 4 Die Zeitguthaben verfallen fünf Jahre nach ihrem Übertrag auf das Sabbatical-
 
 Konto. Aus wichtigen Gründen kann diese Frist verlängert werden.
-5 …45
+5 …47
 
-Art. 3546
+Art. 3548
 
 Schichtarbeit
 (Art. 64 BPV)
 
 1 Für die Schichtarbeit gelten die Bestimmungen betreffend den Schutz der Arbeit-
 
-nehmenden des Arbeitsgesetzes vom 13. März 196447 und der Verordnung 1 vom
-10. Mai 200048 zum Arbeitsgesetz.
+nehmenden des Arbeitsgesetzes vom 13. März 196449 und der Verordnung 1 vom
+10. Mai 200050 zum Arbeitsgesetz.
 2 Die Departemente sind zuständig für die Bewilligung von Schichtarbeit und die
 
 Genehmigung der Schichtpläne.
-Art. 35a49
+Art. 35a51
 
 Berechnung der Barvergütung bei Vertrauensarbeitszeit
 (Art. 64a BPV)
 
 Der Jahreslohn als Basis für die Berechnung der Barvergütung gemäss Artikel 64a
-Absatz 5 BPV umfasst:50
-a.
-
-den Lohn nach Artikel 36 BPV;
-
-b.
-
-die Funktionszulagen nach Artikel 46 BPV.
-
-Art. 36
-
-Freie Tage
-(Art. 66 BPV)
-
-1 Feiertage, die in eine Abwesenheit wegen Krankheit, Unfalls oder obligatorischen
-
-Dienstes fallen, gelten als bezogen.
-2 Feiertage nach Artikel 66 Absatz 2 BPV, die in die Ferien fallen, zählen nicht als
-
-Ferientage.51
+Absatz 5 BPV umfasst:52
 
 45
 46
@@ -798,9 +779,22 @@ Ferientage.51
 49
 50
 51
+52
 
 12
 
+a.
+
+den Lohn nach Artikel 36 BPV;
+
+b.
+
+die Funktionszulagen nach Artikel 46 BPV.
+
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 1605).
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 1605).
 Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit
 1. Jan. 2014 (AS 2013 1605).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
@@ -811,14 +805,23 @@ Eingefügt durch Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 
 (AS 2008 6413).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 1605).
 
 Bundespersonalverordnung. V des EFD
 
-Art. 37
+Art. 36
 
 172.220.111.31
+
+Freie Tage
+(Art. 66 BPV)
+
+1 Feiertage, die in eine Abwesenheit wegen Krankheit, Unfalls oder obligatorischen
+
+Dienstes fallen, gelten als bezogen.
+2 Feiertage nach Artikel 66 Absatz 2 BPV, die in die Ferien fallen, zählen nicht als
+
+Ferientage.53
+Art. 37
 
 Unterbrechung von Ferien
 (Art. 67 BPV)
@@ -847,7 +850,7 @@ das Arbeitsverhältnis direkt im Anschluss an eine längere Abwesenheit aufgelö
 3 Wird das Arbeitsverhältnis infolge Todesfalles aufgelöst, so werden Ferien nicht
 
 abgegolten.
-Art. 3952
+Art. 3954
 
 Ferien bei Änderung des Beschäftigungsgrads
 (Art. 67 BPV)
@@ -865,6 +868,20 @@ neuem Beschäftigungsgrad dividiert.
 
 neuem Beschäftigungsgrad die gesamte Sollarbeitszeit der zu viel bezogenen Ferientage nach altem Beschäftigungsgrad vom Ferienanspruch nach neuem Beschäftigungsgrad subtrahiert und das Ergebnis durch die tägliche Sollarbeitszeit nach
 neuem Beschäftigungsgrad dividiert.
+53
+54
+
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 1605).
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+
+13
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
 4 Die Änderung des Beschäftigungsgrads darf erst dann vollzogen werden, wenn
 
 nach der Berechnung nach den Absätzen 2 und 3 der Ferienanspruch gemäss Artikel 67 Absatz 1 BPV gewährleistet ist.
@@ -877,17 +894,6 @@ Urlaub
 
 des Urlaubszwecks bezahlter, teilweise bezahlter oder unbezahlter Urlaub gewährt
 werden.
-52
-
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-
-13
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
-
 2 Bezahlter Urlaub kann insbesondere für die folgenden Aktivitäten gewährt werden:
 
 a.
@@ -925,21 +931,29 @@ Teilnahme an internationalen Sportwettkämpfen: die erforderliche Zeit, bis
 
 3 Für die folgenden Ereignisse wird bezahlter Urlaub gewährt:
 
-a.53 bei der eigenen Heirat, einschliesslich ziviler Trauung, oder bei Eintragung
+a.55 bei der eigenen Heirat, einschliesslich ziviler Trauung, oder bei Eintragung
 der Partnerschaft: 1 Arbeitstag;
-b.54 bei Geburt eines eigenen Kindes (Vaterschaftsurlaub) oder desjenigen des
+b.56 bei Geburt eines eigenen Kindes (Vaterschaftsurlaub) oder desjenigen des
 eingetragenen Partners oder der eingetragenen Partnerin: 10 Arbeitstage;
 diese sind in den ersten zwölf Monaten nach der Geburt eines oder mehrerer
 Kinder einzeln oder zusammen zu beziehen;
-c.55 im Fall einer Erkrankung oder eines Unfalls eines Familienmitglieds, des
-Lebenspartners oder der Lebenspartnerin für die erste Pflege und die Organisation der weiteren Pflege: die erforderliche Zeit, bis 2 Arbeitstage pro Ereignis;
 
-53
-54
 55
+56
 
 14
 
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Fassung gemäss Ziff. I der V des EFD vom 26. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4401).
+
+Bundespersonalverordnung. V des EFD
+
+172.220.111.31
+
+c.57 im Fall einer Erkrankung oder eines Unfalls eines Familienmitglieds, des
+Lebenspartners oder der Lebenspartnerin für die erste Pflege und die Organisation der weiteren Pflege: die erforderliche Zeit, bis 2 Arbeitstage pro Ereignis;
 d.
 
 beim Tod des Ehegatten oder der Ehegattin, des Lebenspartners oder der Lebenspartnerin, eines Elternteils oder Kindes: 3 Arbeitstage;
@@ -947,17 +961,6 @@ beim Tod des Ehegatten oder der Ehegattin, des Lebenspartners oder der Lebenspar
 e.
 
 beim Tod anderer Verwandter oder von Dritten zur Teilnahme an der Trauerfeier: die erforderliche Zeit, bis 1 Arbeitstag;
-
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 26. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4401).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-
-Bundespersonalverordnung. V des EFD
-
-172.220.111.31
 
 f.
 
@@ -969,7 +972,7 @@ bei Vorladung durch Behörden: die erforderliche Zeit, soweit der Termin
 nicht ausserhalb der Arbeitszeit angesetzt werden kann und es sich nicht um
 eine private Angelegenheit handelt;
 
-h.56 für Kurzabsenzen wegen Arzt- oder Zahnarztbesuchen: die erforderliche Zeit
+h.58 für Kurzabsenzen wegen Arzt- oder Zahnarztbesuchen: die erforderliche Zeit
 für den Besuch und höchstens eine Stunde Reisezeit für Hin- und Rückweg,
 wobei die geleistete Arbeitszeit zusammen mit der Kurzabsenz die tägliche
 Sollarbeitszeit nicht überschreiten darf.
@@ -998,31 +1001,35 @@ Art. 41
 Spesen
 (Art. 72 BPV)
 
-1 Vergütet werden Mehrauslagen, die der angestellten Person aufgrund ihres beruf-
+1 Vergütet werden die Auslagen, die der angestellten Person aufgrund ihres beruf-
 
 lichen Einsatzes ausserhalb eines Umkreises von zehn Kilometer Luftdistanz von
-ihrem Arbeits- und Wohnort entstehen, soweit nicht Dritte oder eine andere Abrechnungsstelle des Bundes dafür aufkommen.57
-1bis Die Mehrauslagen für die Benützung der öffentlichen Verkehrsmittel bei beruflichen Einsätzen können auch dann geltend gemacht werden, wenn der Einsatz innerhalb eines Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort
-der angestellten Person stattfindet.58
-2 Teilzeitbeschäftigte erhalten die gleichen Vergütungen wie Vollzeitbeschäftigte.
-
-56
+ihrem Arbeits- und Wohnort entstehen, soweit nicht Dritte oder eine andere Abrechnungsstelle des Bundes dafür aufkommen oder sie durch den Arbeitgeber direkt
+beglichen werden.59
 57
 58
+59
 
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1605).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1605).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
+Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
 
 15
 
 172.220.111.31
-Art. 42
 
 Bundesrat und Bundesverwaltung
+
+1bis Die Auslagen für die Benützung der öffentlichen Verkehrsmittel bei beruflichen
+Einsätzen können auch dann geltend gemacht werden, wenn der Einsatz innerhalb
+eines Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort der
+angestellten Person stattfindet.60
+2 Teilzeitbeschäftigte erhalten die gleichen Vergütungen wie Vollzeitbeschäftigte.
+
+Art. 42
 
 Dienstreisen
 (Art. 72 Bst. a und b BPV)
@@ -1038,23 +1045,24 @@ Art. 43
 Vergütung von Mahlzeiten
 (Art. 72 Abs. 2 Bst. a BPV)
 
-1 Mehrauslagen für Mahlzeiten ausserhalb des Arbeits- oder Wohnortes werden mit
+1 Auslagen
 
-folgenden Pauschalbeträgen vergütet:
+für Mahlzeiten ausserhalb des Arbeits- oder Wohnortes werden mit
+folgenden Pauschalbeträgen vergütet:61
 a.
 
 14.00 Franken für das Frühstück;
 
 b.
 
-27.50 Franken für das Mittag- oder das Nachtessen.59
+27.50 Franken für das Mittag- oder das Nachtessen.62
 
 2 Die zuständige Stelle kann mit diesen Pauschalbeträgen ebenfalls Auslagen für
 
 betrieblich notwendige Mahlzeiten am Arbeitsort vergüten.
-3 In begründeten Fällen können anstelle eines Pauschalbetrages die effektiven Mehr-
+3 In begründeten Fällen können anstelle eines Pauschalbetrages die effektiven Aus-
 
-auslagen vergütet werden.
+lagen vergütet werden.63
 Art. 44
 
 Vergütung von Übernachtungen
@@ -1062,7 +1070,30 @@ Vergütung von Übernachtungen
 
 Für auswärtiges Übernachten mit Frühstück werden die tatsächlichen Auslagen im
 Rahmen einer Mittelklasseunterkunft vergütet. Die Departemente legen die Höchstbeträge fest.
+
+60
+
+61
+62
+63
+
+16
+
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013 (AS 2013 1605). Fassung
+gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
+Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+
+Bundespersonalverordnung. V des EFD
+
 Art. 45
+
+172.220.111.31
 
 Vergütung von Bahnbilletten
 (Art. 72 Abs. 2 Bst. a BPV)
@@ -1074,7 +1105,7 @@ ckenkarten SBB erhalten.
 
 ab der 16. Lohnklasse können in öffentlichen Verkehrsmitteln die
 1. Klasse benützen.
-Art. 4660
+Art. 4664
 
 Vergütung bei Benützung privater Motorfahrzeuge
 (Art. 72 Abs. 2 Bst. a BPV)
@@ -1082,22 +1113,7 @@ Vergütung bei Benützung privater Motorfahrzeuge
 Bei bewilligter Benützung eines privaten Motorfahrzeuges auf Dienstreisen beträgt
 die Kilometerentschädigung für ein Auto 70 Rappen, für ein Motorrad oder einen
 Roller 30 Rappen.
-
-59
-60
-
-16
-
-Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
-Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6413).
-
-Bundespersonalverordnung. V des EFD
-
 Art. 47
-
-172.220.111.31
 
 Flugreisen
 (Art. 72 Abs. 2 Bst. a und b BPV)
@@ -1105,48 +1121,34 @@ Flugreisen
 1 Für Flugreisen von der Schweiz ins Ausland, vom Ausland ins Ausland oder vom
 
 Ausland in die Schweiz gelten folgende Bedingungen:
-a.61 bis zu einer Reisedauer von 4 Stunden (ab Abflug bis zur Landung an der
+a.65 bis zu einer Reisedauer von 4 Stunden (ab Abflug bis zur Landung an der
 Enddestination): kostengünstigstes Arrangement in der Economy-Klasse einer IATA-Fluggesellschaft für alle Angestellten;
-b.62 bei einer Reisedauer von mehr als 4 Stunden (ab Abflug bis zur Landung an
+b.66 bei einer Reisedauer von mehr als 4 Stunden (ab Abflug bis zur Landung an
 der Enddestination): kostengünstigstes Arrangement in der Economy-Klasse
 oder mit Zustimmung der zuständigen Stelle in der Business-Klasse einer
 IATA-Fluggesellschaft für alle Angestellten;
 c.
 
 eine höhere Klasse kann durch die zuständige Stelle bewilligt werden, wenn
-zwingende Gründe dies erfordern.63
+zwingende Gründe dies erfordern.67
 
 2 Mit Zustimmung der zuständigen Stelle können die Angestellten ihre Flugreise von
 
 der Bundesreisezentrale auch bei einer Nicht-IATA-Fluggesellschaft buchen lassen.
 Dabei dürfen auf der Liste der EU über verbotene Fluggesellschaften vermerkte
-Fluggesellschaften64 nur berücksichtigt werden, wenn das Reiseziel mit keiner
-anderen Fluggesellschaft erreichbar ist.65
-3 Ist das von den Angestellten gewählte Flugarrangement an die Bedingung eines
+Fluggesellschaften68 nur berücksichtigt werden, wenn das Reiseziel mit keiner
+anderen Fluggesellschaft erreichbar ist.69
 
-ein- oder mehrtägigen Aufenthaltes am Bestimmungsort geknüpft (Spezialarrangement) und gelten diese Tage nicht als Arbeitszeit, so können den Angestellten die
-Übernachtungskosten für den ersten freien Tag am Bestimmungsort vergütet werden. Die Gesamtkosten für Flug und Übernachtung dürfen die Kosten des von der
-Bundesreisezentrale vorgeschlagenen Flugarrangements nicht übersteigen.
-4 Die Bundesreisezentrale kann ein durch die Angestellten vorgeschlagenes Spezial-
-
-arrangement aus Gründen der Sicherheit oder wegen ungenügenden Versicherungsschutzes verweigern.
-Art. 48
-
-Vergütung der Mehrkosten bei Dienstreisen ins Ausland
-und Teilnahme an internationalen Konferenzen
-(Art. 72 Abs. 2 Bst. b und c BPV)
-
-1 Die Vergütung der Mahlzeiten und Übernachtungen richtet sich nach den vor Ort
-
-üblichen, vertretbaren Kosten.
-
-61
-62
-63
 64
-
 65
+66
+67
+68
 
+69
+
+Fassung gemäss Ziff. I der V des EFD vom 16. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6413).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1605).
 Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
@@ -1164,9 +1166,27 @@ Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 20
 
 Bundesrat und Bundesverwaltung
 
+3 Ist das von den Angestellten gewählte Flugarrangement an die Bedingung eines
+
+ein- oder mehrtägigen Aufenthaltes am Bestimmungsort geknüpft (Spezialarrangement) und gelten diese Tage nicht als Arbeitszeit, so können den Angestellten die
+Übernachtungskosten für den ersten freien Tag am Bestimmungsort vergütet werden. Die Gesamtkosten für Flug und Übernachtung dürfen die Kosten des von der
+Bundesreisezentrale vorgeschlagenen Flugarrangements nicht übersteigen.
+4 Die Bundesreisezentrale kann ein durch die Angestellten vorgeschlagenes Spezial-
+
+arrangement aus Gründen der Sicherheit oder wegen ungenügenden Versicherungsschutzes verweigern.
+Art. 48
+
+Vergütung der Auslagen bei Dienstreisen im Ausland und Teilnahme
+an internationalen Konferenzen70
+(Art. 72 Abs. 2 Bst. b und c BPV)
+
+1 Die Vergütung der Mahlzeiten und Übernachtungen richtet sich nach den vor Ort
+
+üblichen, vertretbaren Kosten.
 2 Vorbehalten bleiben die Kostenregelungen nach den Richtlinien des Bundesrates
 
-vom 1. Februar 200666 für die Entsendung von Delegationen an internationale Konferenzen sowie für deren Vorbereitung und Folgearbeiten.67
+vom 7. Dezember 201271 für die Entsendung von Delegationen an internationale
+Konferenzen.72
 Art. 49
 
 Vergütung bei Umzug aus dienstlichen Gründen
@@ -1196,6 +1216,23 @@ Pauschalen für Repräsentationsauslagen
 
 sowie des Bundeskanzlers oder der Bundeskanzlerin mit wiederkehrenden Repräsentationsaufgaben kann das Departement Pauschalen bis zu 10 000 Franken pro
 Jahr ausrichten.
+
+70
+71
+72
+
+18
+
+Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+BBl 2012 9491
+Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+
+Bundespersonalverordnung. V des EFD
+
+172.220.111.31
+
 2 Bei der Festlegung der Pauschale werden die Funktion, der Umfang der Repräsen-
 
 tationspflichten sowie der Einbezug des Ehegatten oder der Ehegattin beziehungsweise des Lebenspartners oder der Lebenspartnerin angemessen berücksichtigt.
@@ -1215,21 +1252,6 @@ Vergütung anderer Auslagen
 (Art. 72 BPV)
 
 Die Departemente regeln in ihrem Bereich die Vergütung von Auslagen:
-
-66
-67
-
-18
-
-BBl 2006 2455. Heute: nach den Richtlinien vom 7. Dez. 2012 über die Entsendung von
-Delegationen an internationale Konferenzen (BBl 2012 9491).
-Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6575).
-
-Bundespersonalverordnung. V des EFD
-
-172.220.111.31
-
 a.
 
 externer Stellenbewerber und -bewerberinnen;
@@ -1242,7 +1264,7 @@ c.
 
 für die Wahrnehmung der Vertretung des Bundes.
 
-Art. 51a68
+Art. 51a73
 
 Unterstützung der familienergänzenden Kinderbetreuung
 durch die Departemente
@@ -1261,7 +1283,7 @@ b.
 
 in externen Kinderbetreuungsstätten Krippenplätze finanzieren und für Kinder ihrer Angestellten reservieren.
 
-Art. 51b69
+Art. 51b74
 
 Vergütung von Kosten der familienergänzenden Kinderbetreuung
 (Art. 75a Abs. 2 BPV)
@@ -1273,10 +1295,23 @@ bemisst sich nach Anhang 2.
 monatlich höchstens 3600 Franken, für diejenige eines älteren Kindes monatlich
 höchstens 2400 Franken vergütet.
 3 Die Vergütung vermindert sich um:
+73
+74
+
+Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5967).
+Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5967).
+
+19
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
 
 a.
 
-…70
+…75
 
 b.
 
@@ -1288,40 +1323,21 @@ die von der Steuerverwaltung pauschal berechneten steuerlichen Einsparungen info
 
 4 Sind beide Partner einer Lebensgemeinschaft nach Artikel 75b Buchstabe a BPV
 erwerbstätig, so entspricht die anteilsmässige Vergütung pro Kind der Summe der
-Beschäftigungsgrade abzüglich 100 Prozent.71
+Beschäftigungsgrade abzüglich 100 Prozent.76
 
-68
-69
-70
-71
-
-Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5967).
-Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5967).
-Aufgehoben durch Ziff. I der V des EFD vom 30. Nov. 2012, mit Wirkung seit
-1. Jan. 2013 (AS 2012 6973).
-Fassung gemäss Ziff. I der V des EFD vom 26. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4401).
-
-19
-
-172.220.111.31
 Art. 52
-
-Bundesrat und Bundesverwaltung
 
 Treueprämie
 (Art. 73 BPV)
 
 1 Die Treueprämie wird am Tag der Vollendung der erforderlichen Anstellungsjahre
 
-fällig.72
+fällig.77
 2 Der bezahlte Urlaub ist ab Fälligkeit innerhalb von fünf Jahren zu beziehen.
 3 Der Barbetrag richtet sich nach den Bestandteilen des versicherbaren Lohnes nach
 Anhang 2 BPV, die am Tag der Fälligkeit von der angestellten Person bezogen
 werden. Die Leistungsprämie nach Anhang 2 Buchstabe h BPV wird dabei nicht
-berücksichtigt.73
+berücksichtigt.78
 4 Bei unregelmässiger Arbeit oder unterschiedlichem Beschäftigungsgrad wird die
 
 Treueprämie entsprechend dem durchschnittlichen Beschäftigungsgrad der letzten
@@ -1341,11 +1357,42 @@ b.
 
 c.
 
-22 Tage nach jeweils fünf weiteren Anstellungsjahren.74
+22 Tage nach jeweils fünf weiteren Anstellungsjahren.79
 
-6 Der Rest der Treueprämie nach Absatz 5 wird als Barbetrag ausgerichtet.75
+6 Der Rest der Treueprämie nach Absatz 5 wird als Barbetrag ausgerichtet.80
 
-Art. 5376
+75
+76
+77
+78
+79
+80
+
+20
+
+Aufgehoben durch Ziff. I der V des EFD vom 30. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 6973).
+Fassung gemäss Ziff. I der V des EFD vom 26. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4401).
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+
+Bundespersonalverordnung. V des EFD
+
+172.220.111.31
+
+7 Bei einer Änderung des Beschäftigungsgrads wird zur Berechnung der Urlaubstage
+
+die gesamte Sollarbeitszeit der noch nicht bezogenen Urlaubstage nach altem Beschäftigungsgrad durch die tägliche Sollarbeitszeit nach neuem Beschäftigungsgrad
+dividiert. Die Absätze 5 und 6 kommen betreffend maximal möglicher Anzahl
+Urlaubstage sinngemäss zur Anwendung.81
+Art. 5382
 
 Generalabonnement und Halbtaxabonnement der SBB
 (Art. 76 BPV)
@@ -1364,15 +1411,6 @@ ein vergünstigtes Generalabonnement «Erwachsene» der SBB.
 
 Vergünstigungen für das Generalabonnement «Erwachsene» betragen für
 Angestellte, die damit:
-
-72
-73
-74
-75
-76
-
-20
-
 a.
 
 bis zu 29 Tagen pro Jahr dienstlich reisen: 15 Prozent;
@@ -1384,28 +1422,13 @@ zwischen 30 und 59 Tagen pro Jahr dienstlich reisen: 40 Prozent;
 c.
 
 zwischen 60 und 89 Tagen pro Jahr dienstlich reisen: 60 Prozent;
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6575).
-
-Bundespersonalverordnung. V des EFD
 
 d.
-
-172.220.111.31
 
 90 Tage und mehr pro Jahr dienstlich reisen: 100 Prozent.
 
 2bis Als Dienstreisen gemäss Absatz 2 gelten berufliche Einsätze ausserhalb eines
-
-Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort der Angestellten.77
+Umkreises von zehn Kilometer Luftdistanz vom Arbeits- und Wohnort der Angestellten.83
 3 Ausnahmsweise können anstelle von Generalabonnementen nach Absatz 2 Buch-
 
 staben b–d Streckenabonnemente oder andere Fahrausweise abgegeben werden,
@@ -1415,8 +1438,31 @@ wenn dies für den Bund günstiger ist.
 
 nen als in Absatz 2 erworbenes Generalabonnement, so werden ihr die Reisekosten
 bis jährlich maximal 5 Prozent des Preises des Generalabonnements «Erwachsene»
-erstattet.78
-Art. 5479
+erstattet.84
+Art. 5485
+
+81
+82
+83
+84
+85
+
+Eingefügt durch Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
+Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6575).
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
+2013 (AS 2013 1605).
+
+21
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
 
 7. Abschnitt: Ideenmanagement
 Art. 55
@@ -1445,23 +1491,6 @@ Umsetzung.
 3 Das Prämiensystem soll transparent und nachvollziehbar sein und im Verhältnis
 
 zum steigenden Wert der Idee degressiv ausgestaltet werden.
-77
-78
-79
-
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
-2013 (AS 2013 1605).
-
-21
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
-
 4 Der Höchstbetrag einer Prämie beträgt 15 000 Franken.
 5 Zur
 
@@ -1471,7 +1500,7 @@ Höchstbetrag nach Absatz 4 maximal verdoppelt werden.
 6 Die Prämien und Leistungen werden aus der Rubrik «Personalbezüge» bezahlt und
 
 gehen zu Lasten der Organisationseinheit, welcher die Idee zugute kommt.
-Art. 5780
+Art. 5786
 
 Zuständigkeiten
 (Art. 74 BPV)
@@ -1480,8 +1509,23 @@ Die Departemente bestimmen den Teilnehmerkreis, die Organisation, die Zuständig
 die zu fördernden Innovationsbereiche.
 
 5. Kapitel: Pflichten des Personals
-Art. 5881
+Art. 5887
+
+86
+87
+
+22
+
+Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6575).
+Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
+2013 (AS 2013 1605).
+
+Bundespersonalverordnung. V des EFD
+
 Art. 59
+
+172.220.111.31
 
 Dienstwohnung
 (Art. 90 BPV)
@@ -1509,22 +1553,7 @@ berufliche Vorsorge. Spesenentschädigungen werden nicht berücksichtigt.
 3 Der abzuliefernde Betrag wird nach Absprache mit den Angestellten von ihrem
 
 Monatslohn abgezogen.
-
-80
-81
-
-22
-
-Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6575).
-Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
-2013 (AS 2013 1605).
-
-Bundespersonalverordnung. V des EFD
-
 Art. 61
-
-172.220.111.31
 
 Verhalten bei Krankheit oder Unfall
 
@@ -1536,16 +1565,31 @@ oder Unfall der Arbeit fernbleiben müssen.
 digen Stelle ein ärztliches Zeugnis ein. Bei wiederholten krankheitsbedingten Abwesenheiten kann diese Frist verkürzt werden.
 2bis Bei Pandemien, die eine Bedrohung für die öffentliche Gesundheit darstellen,
 wird die Frist nach Absatz 2 auf zehn Arbeitstage verlängert. Das EFD legt Anfang
-und Ende der Massnahme fest.82
+und Ende der Massnahme fest.88
 2ter Ist die angestellte Person an mindestens drei aufeinanderfolgenden Ferientagen
 
-infolge Krankheit oder Unfall arbeitsunfähig, so können die Ferientage gegen Vorlage eines ärztlichen Zeugnisses nachgeholt werden.83
+infolge Krankheit oder Unfall arbeitsunfähig, so können die Ferientage gegen Vorlage eines ärztlichen Zeugnisses nachgeholt werden.89
 3 Verunmöglichen Krankheit oder Unfall im Ausland die Rückreise, so hat ein Arzt
 
 oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
 4 Wird ein Kur- oder Erholungsaufenthalt verordnet, so reicht die angestellte Person
 
 bei der zuständigen Stelle ein schriftliches Gesuch ein. Sie legt dem Gesuch in
+
+88
+89
+
+Eingefügt durch Ziff. I der V des EFD vom 22. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4771).
+Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1605).
+
+23
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
 einem verschlossenen Briefumschlag ein entsprechendes Zeugnis zuhanden des ärztlichen Dienstes bei oder stellt es diesem direkt zu.
 Art. 62
 
@@ -1556,30 +1600,10 @@ Meldepflicht
 Festlegung und Ausrichtung von Leistungen des Arbeitgebers erforderlichen Angaben, namentlich den Wohnort, das Alter der Kinder und allfällige bezahlte Tätigkeiten zu Gunsten Dritter.
 2 Ist die angestellte Person aus dem Arbeitsverhältnis ausgeschieden und bezieht sie
 
-Leistungen nach den Artikeln 63 und 79 Absatz 5 BPV, so meldet sie anderweitige
-Renten oder Erwerbseinkommen wahrheitsgetreu der Organisationseinheit, bei der
-sie zuletzt angestellt war.84
+Leistungen nach Artikel 63 BPV, so meldet sie anderweitige Renten oder Erwerbseinkommen der Organisationseinheit, bei der sie zuletzt angestellt war.90
 3 Die Angestellten sind in geeigneter Form auf die Meldepflichten nach Absatz 1
 
 und 2 aufmerksam zu machen.
-
-82
-83
-84
-
-Eingefügt durch Ziff. I der V des EFD vom 22. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4771).
-Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1605).
-Fassung gemäss Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
-Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008
-(AS 2008 2739).
-
-23
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
 
 6. Kapitel: Mitwirkung und Sozialpartnerschaft
 Art. 63
@@ -1612,33 +1636,46 @@ der Anwendung des erweiterten Ermessensspielraums der Vorgesetzten bei
 der Gewährung von Urlaub.
 
 7. Kapitel: Schlussbestimmungen
-Art. 64 und 6585
-Art. 6686
-Art. 6787
-Art. 68
+Art. 64 und 6591
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-
-85
-86
-
-87
+90
+91
 
 24
 
-Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
-2013 (AS 2013 1605).
-Aufgehoben durch Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
-Bundesrechts infolge des Primatwechsels bei PUBLICA, mit Wirkung seit 1. Juli 2008
-(AS 2008 2739).
+Fassung gemäss Ziff. I der V des EFD vom 12. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2249).
 Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli
 2013 (AS 2013 1605).
 
 Bundespersonalverordnung. V des EFD
 
 172.220.111.31
+
+Art. 6692
+Art. 6793
+Art. 68
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+92
+
+93
+
+Aufgehoben durch Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
+Bundesrechts infolge des Primatwechsels bei PUBLICA, mit Wirkung seit 1. Juli 2008
+(AS 2008 2739).
+Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit
+1. Juli 2013 (AS 2013 1605).
+
+25
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
 Anhang 1
 (Art. 11)
 
@@ -1646,6 +1683,7 @@ Ortszuschlag
 1. Grundsatz
 Die Einreihung der Arbeitsorte in die Stufen für den Zeitraum 1989–1993 gilt bis
 auf Weiteres.
+
 2. Stufen und Beträge des Ortszuschlags
 Stufe 1
 Stufe 2
@@ -1683,8 +1721,11 @@ eingeschlossen.
 Teil 2 enthält die Betriebe und Betriebsteile, die mit dem Stammbetrieb weiterhin
 eine Einheit bilden, jedoch aus örtlichen oder betrieblichen Gründen an einen andern
 Ort verlegt wurden.
+
 4. Auslandzulagen in den Gemeinden der ausländischen Grenzzone
 1.
+
+26
 
 Angestellte schweizerischer Nationalität mit Arbeitsort in der ausländischen
 Grenzzone erhalten eine Auslandzulage. Diese setzt sich zusammen aus:
@@ -1694,15 +1735,11 @@ aufgeführt.
 b. einem Zuschlag für die mit dem Aufenthalt im Ausland verbundenen
 besonderen Auslagen in allen Gemeinden der ausländischen Grenzzone.
 Die Höhe des Zuschlags ist in Teil 3 aufgeführt.
-
-25
+c. einem Zuschlag pro Kind vom Beginn bis zum Abschluss der obligatorischen Schulpflicht. Die Höhe des Zuschlags ist in Teil 3 aufgeführt.
 
 172.220.111.31
-c.
 
-Bundesrat und Bundesverwaltung
-
-einem Zuschlag pro Kind vom Beginn bis zum Abschluss der obligatorischen Schulpflicht. Die Höhe des Zuschlags ist in Teil 3 aufgeführt.
+Bundespersonalverordnung. V des EFD
 
 2.
 
@@ -1762,6 +1799,8 @@ Stufe
 1121
 2121
 6102 *
+851
+402
 
 Aadorf
 Aarau
@@ -1795,6 +1834,8 @@ Airolo
 Alberswil
 Albeuve
 Albinen
+Albligen
+Alchenstorf
 
 3
 5
@@ -1828,9 +1869,9 @@ Albinen
 0
 0
 2
+1
+1
 
-851
-402
 5851
 6771
 2802
@@ -1861,9 +1902,11 @@ Albinen
 6602
 2841
 3101
+5421
+5031
+6261
+5001
 
-Albligen
-Alchenstorf
 Allaman
 Alle
 Allschwil
@@ -1894,9 +1937,11 @@ Andwil (SG)
 Anières
 Anwil
 Appenzell
+Apples
+Aquila
+Arbaz
+Arbedo-Castione
 
-1
-1
 0
 0
 13
@@ -1927,20 +1972,30 @@ Appenzell
 5
 0
 1
+1
+0
+0
+4
 
-26
+27
 
 172.220.111.31
 
-Bundespersonalverordnung. V des EFD
+Bundesrat und Bundesverwaltung
 
 Gemeinde
 Nr.
 
-5421
-5031
-6261
-5001
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
 2881
 4401
 381
@@ -1954,12 +2009,12 @@ Nr.
 4061
 602
 5144
-5144
+5144 A*
 3921
 5145
 1362
 3801
-3801
+3801 A*
 5702
 5241
 5091
@@ -1973,18 +2028,16 @@ Nr.
 2822
 2001
 6191
-6051
-3702
+6051 *
+3702 *
 322
 2173
 6401
+4223
+5302
+5451
+3681 *
 
-Arbeitsort
-
-Apples
-Aquila
-Arbaz
-Arbedo-Castione
 Arboldswil
 Arbon
 Arch
@@ -1998,12 +2051,12 @@ Arnex-sur-Orbe
 Arni (AG)
 Arni (BE)
 Arogno
-A* Arogno-Valmara/Pugera
+Arogno-Valmara/Pugera
 Arosa
 Arosio
 Arth
 Arvigo
-A* Arvigo/Landarenca
+Arvigo/Landarenca
 Arzier
 Arzo
 Ascona
@@ -2017,29 +2070,16 @@ Auenstein
 Augst
 Aumont
 Ausserberg
-*
 Ausserbinn
-*
 Ausserferrera
 Auswil
 Autigny
 Auvernier
+Auw
+Avegno
+Avenches
+Avers
 
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-1
-0
-0
-4
 0
 3
 1
@@ -2077,11 +2117,11 @@ Stufe
 1
 1
 4
+0
+1
+3
+5
 
-4223
-5302
-5451
-3681 *
 3681 A*
 2122
 2174
@@ -2089,31 +2129,6 @@ Stufe
 6604
 6082
 6231 *
-
-Auw
-Avegno
-Avenches
-Avers
-Avers-am Bach/Juf
-Avry-devant-Pont
-Avry-sur-Matran
-Avully
-Avusy
-Ayent
-Ayer
-
-0
-1
-3
-5
-6
-0
-1
-4
-4
-1
-3
-
 1701
 51
 81
@@ -2143,9 +2158,28 @@ Ayer
 2280
 4531
 2701
+6701
+52
+5703
+533
+2471
 
-Baar
+Avers-am Bach/Juf
+6
+Avry-devant-Pont
+0
+Avry-sur-Matran
+1
+Avully
 4
+4
+Avusy
+Ayent
+1
+Ayer
+3
+4
+Baar
 Bachenbülach
 4
 Bachs
@@ -2156,8 +2190,8 @@ Baden
 8
 Bagnes
 2
-Bagnes/Médières
 4
+Bagnes/Médières
 Bagnes/Sarreyer
 4
 Bagnes/Verbier-Mondzeu 4
@@ -2166,8 +2200,8 @@ Balerna
 3
 Balgach
 0
-Ballaigues
 0
+Ballaigues
 Ballens
 0
 Ballwil
@@ -2188,24 +2222,37 @@ Bäretswil
 1
 Bargen (BE)
 1
-1
 Bargen (SH)
+1
 Bäriswil
 3
 Bärschwil
 1
 Bas-Vully
 0
-Basadingen
 1
+Basadingen
 Basel
 13
+Bassecourt
+1
+Bassersdorf
+7
+Bassins
+1
+Bätterkinden
+3
+Bättwil
+2
 
-27
+28
+
+Stufe
+1989
 
 172.220.111.31
 
-Bundesrat und Bundesverwaltung
+Bundespersonalverordnung. V des EFD
 
 Gemeinde
 Nr.
@@ -2223,11 +2270,6 @@ Arbeitsort
 Stufe
 1989
 
-6701
-52
-5703
-533
-2471
 5745
 171
 5746
@@ -2264,12 +2306,12 @@ Stufe
 4023
 3521
 4062
+2932
+4801
+351
+3233
+6607
 
-Bassecourt
-Bassersdorf
-Bassins
-Bätterkinden
-Bättwil
 Baulmes
 Bauma
 Bavois
@@ -2306,12 +2348,12 @@ Berg am Irchel
 Bergdietikon
 Bergün/Bravuogn
 Berikon
+Beringen
+Berlingen
+Bern
+Berneck
+Bernex
 
-1
-7
-1
-3
-2
 1
 0
 0
@@ -2348,12 +2390,12 @@ Berikon
 3
 3
 3
+3
+0
+13
+0
+9
 
-2932
-4801
-351
-3233
-6607
 1081
 212
 5243
@@ -2390,12 +2432,12 @@ Berikon
 4132
 2807
 4902
+4471
+5154
+6173
+3531 *
+6192 *
 
-Beringen
-Berlingen
-Bern
-Berneck
-Bernex
 Beromünster
 Bertschikon
 Besazio
@@ -2432,12 +2474,12 @@ Birrhard
 Birrwil
 Birsfelden
 Birwinken
+Bischofszell
+Bissone
+Bitsch
+Bivio
+Blatten
 
-3
-0
-13
-0
-9
 3
 0
 0
@@ -2474,12 +2516,17 @@ Birwinken
 0
 12
 0
+1
+0
+1
+2
+2
 
-28
+29
 
 172.220.111.31
 
-Bundespersonalverordnung. V des EFD
+Bundesrat und Bundesverwaltung
 
 Gemeinde
 Nr.
@@ -2492,11 +2539,6 @@ Stufe
 Gemeinde
 Nr.
 
-4471
-5154
-6173
-3531
-6192
 641
 324
 6055
@@ -2533,12 +2575,12 @@ Nr.
 2808
 4303
 6471
+6404
+6032
+6502
+6131
+605
 
-Bischofszell
-Bissone
-Bitsch
-Bivio
-Blatten
 Blauen
 Bleienbach
 Blitzingen
@@ -2575,12 +2617,12 @@ Bottighofen
 Bottmingen
 Böttstein
 Boudevilliers
+Boudry
+Bourg-St-Pierre
+Boveresse
+Bovernier
+Bowil
 
-1
-0
-1
-2
-2
 1
 1
 2
@@ -2617,12 +2659,12 @@ Boudevilliers
 9
 2
 0
+3
+2
+0
+0
+1
 
-6404
-6032
-6502
-6131
-605
 4094
 3803
 6103
@@ -2659,9 +2701,13 @@ Boudevilliers
 5160
 3551
 3551
+491
+213
+2823
+112
+24
 
-*
-*
+30
 
 *
 
@@ -2674,13 +2720,7 @@ Boudevilliers
 
 Arbeitsort
 
-Boudry
-Bourg-St-Pierre
-Boveresse
-Bovernier
-Bowil
 Bözen
-*
 Braggio
 Bratsch
 Braunwald
@@ -2717,15 +2757,16 @@ Brunnadern
 Brusino-Arsizio
 Brusio
 A * Brusio-Viano
+Brüttelen
+Brütten
+Bubendorf
+Bubikon
+Buch am Irchel
+*
 
 Stufe
 1989
 
-3
-2
-0
-0
-1
 0
 4
 0
@@ -2762,12 +2803,15 @@ Stufe
 0
 0
 4
-
-29
+1
+1
+1
+1
+0
 
 172.220.111.31
 
-Bundesrat und Bundesverwaltung
+Bundespersonalverordnung. V des EFD
 
 Gemeinde
 Nr.
@@ -2782,14 +2826,6 @@ Nr.
 
 Arbeitsort
 
-Stufe
-1989
-
-491
-213
-2823
-112
-24
 2933
 923
 5623
@@ -2826,12 +2862,12 @@ Stufe
 4921
 4761
 384
+3391
+6503
+4064
+1083
+4230
 
-Brüttelen
-Brütten
-Bubendorf
-Bubikon
-Buch am Irchel
 Buchberg
 Buchholterberg
 Buchillon
@@ -2868,12 +2904,12 @@ Bussigny-près-Lausanne
 Bussnang
 Busswil (TG)
 Busswil bei Büren
+Bütschwil
+Buttes
+Büttikon
+Buttisholz
+Buttwil
 
-1
-1
-1
-1
-0
 0
 1
 0
@@ -2910,28 +2946,14 @@ Busswil bei Büren
 0
 1
 2
-
-3391
-6503
-4064
-1083
-4230
-2844
-
-Bütschwil
-Buttes
-Büttikon
-Buttisholz
-Buttwil
-Buus
-
 0
 0
 0
 1
 0
-0
 
+2844
+Buus
 5161
 Cademario
 5162
@@ -2997,7 +3019,21 @@ Celerina/Schlarigna
 Céligny
 5309 *
 Cerentino
+6434
+Le Cerneux-Péquignot
+6434 A Le Cerneux/Douane
+2126
+Cerniat (FR)
+6472
+Cernier
+6472 A * Cernier/Montagnes de
+5310
+Cevio
 
+Stufe
+1989
+
+0
 0
 2
 1
@@ -3032,143 +3068,146 @@ Cerentino
 8
 4
 2
+0
+1
+0
+0
+1
+0
 
-30
+31
 
 172.220.111.31
 
-Bundespersonalverordnung. V des EFD
-
 Gemeinde
 Nr.
 
-6434
-6434
-2126
-6472
-6472
-5310
-2005
-6232
-1702
-5904
-6022
-5553
-6151
-6611
-6233
-5882
-2127
-6779
-6132
-5841
-2325
-2067
-6704
-2068
-6421
-6435
-5707
-5708
-2069
-5627
-5749
-6612
-6613
-2177
-5872
-5872
-6234
-6234
-5909
-5582
-5709
-
 Arbeitsort
+
+Bundesrat und Bundesverwaltung
 
 Stufe
 1989
 
-Le Cerneux-Péquignot
-0
-Le Cerneux/Douane
-1
-0
-Cerniat (FR)
-Cernier
-0
-A * Cernier/Montagnes de
-1
-Cevio
-0
+2005
 Châbles
 0
+6232
 Chalais
 0
+1702
 Cham
 4
+5904
 Chamblon
 3
+6022
 Chamoson
 0
+5553
 Champagne
 0
+6151
 Champéry
 2
-Chancy
 4
-*
+6611
+Chancy
+6233 *
 Chandolin
 3
+5882
 Chardonne
 4
+2127
 Charmey
 0
+6779
 Charmoille
 0
+6132
 Charrat
 0
+5841
 Château-d’Oex
 6
+2325
 Châtel-St-Denis
 3
+2067
 Le Châtelard
 1
-Châtillon (JU)
 0
-2
+6704
+Châtillon (JU)
+2068
 Châtonnaye
+2
+6421
 La Chaux-de-Fonds
 8
+6435
 La Chaux-du-Milieu
 0
-2
+5707
 Chavannes-de-Bogis
+2
+5708
 Chavannes-des-Bois
 2
+2069
 Chavannes-les-Forts
 0
+5627
 Chavannes-près-Renens 13
+5749
 Chavornay
 2
+13
+6612
 Chêne-Bougeries
-13
-13
+6613
 Chêne-Bourg
+13
+2177
 Chénens
 0
+5872
 Le Chenit
 2
-A * Le Chenit/Le Brassus-D. 3
+5872 A * Le Chenit/Le Brassus-D. 3
+6234
 Chermignon
 1
-A Chermignon/Crans-Sierre 6
+6234 A Chermignon/Crans-Sierre 6
+5909
 Cheseaux-Noréaz
 1
+5582
 Cheseaux-sur-Lausanne 4
+5709
 Chéserex
 0
-A
+6780
+Chevenez
+0
+5601
+Chexbres
+4
+2010
+Cheyres
+0
+6473
+Chézard-St-Martin
+0
+5250
+Chiasso
+5
+5069
+Chiggiogna
+0
+
+32
 
 Gemeinde
 Nr.
@@ -3178,12 +3217,6 @@ Arbeitsort
 Stufe
 1989
 
-6780
-5601
-2010
-6473
-5250
-5069
 5628
 6235
 5070
@@ -3219,19 +3252,13 @@ Stufe
 5816
 5751
 2247
+431
+2183
+432
+6451
+6782
+2184
 
-Chevenez
-0
-Chexbres
-4
-Cheyres
-0
-Chézard-St-Martin
-0
-Chiasso
-5
-Chiggiogna
-0
 Chigny
 1
 Chippis
@@ -3258,16 +3285,16 @@ Coldrerio
 2
 Collex-Bossy
 5
-Collombey-Muraz
 1
-9
+Collombey-Muraz
 Collonge-Bellerive
+9
 Collonges
 1
-Cologny
 10
-4
+Cologny
 Colombier (NE)
+4
 Colombier (VD)
 0
 Comano
@@ -3276,14 +3303,14 @@ Combremont-le-Petit
 1
 Commugny
 3
-Comologno
 1
+Comologno
 Concise
 0
 Confignon
 8
-Conthey
 3
+Conthey
 Contone
 0
 Coppet
@@ -3299,28 +3326,28 @@ Corcelles-près-Payerne 0
 Corcelles-sur-Chavornay 0
 Cordast
 0
-
-31
+Corgémont
+0
+Corminboeuf
+3
+Cormoret
+0
+Cornaux
+1
+Cornol
+0
+Corpataux
+0
 
 172.220.111.31
+
+Bundespersonalverordnung. V des EFD
 
 Gemeinde
 Nr.
 
 Arbeitsort
 
-431
-Corgémont
-2183
-Corminboeuf
-432
-Cormoret
-6451
-Cornaux
-6782
-Cornol
-2184
-Corpataux
 5883
 Corseaux
 6619
@@ -3390,10 +3417,18 @@ Crissier
 Croglio
 5479
 Cuarnens
-
-32
-
-Bundesrat und Bundesverwaltung
+5456
+Cudrefin
+5104
+Cugnasco
+2011
+Cugy (FR)
+5516
+Cugy (VD)
+5786
+Les Cullayes
+5602
+Cully
 
 Stufe
 1989
@@ -3406,12 +3441,6 @@ Arbeitsort
 Stufe
 1989
 
-0
-3
-0
-1
-0
-0
 3
 7
 7
@@ -3447,37 +3476,16 @@ Stufe
 9
 0
 1
-
-5456
-5104
-2011
-5516
-5786
-5602
-5179
-5180
-5181
-
-Cudrefin
-Cugnasco
-Cugy (FR)
-Cugy (VD)
-Les Cullayes
-Cully
-Cureggia
-Cureglia
-Curio
-
 0
 1
 0
 2
 1
 4
-1
-1
-0
 
+5179
+5180
+5181
 25
 214
 1125
@@ -3509,7 +3517,17 @@ Curio
 3234
 1053
 385
+721
+4541
+243
+54
+4231
+216
+4194
 
+Cureggia
+Cureglia
+Curio
 Dachsen
 Dägerlen
 Dagmersellen
@@ -3541,7 +3559,17 @@ Diepflingen
 Diepoldsau
 Dierikon
 Diessbach bei Büren
+Diesse
+Diessenhofen
+Dietikon
+Dietlikon
+Dietwil
+Dinhard
+Dintikon
 
+1
+1
+0
 1
 0
 0
@@ -3573,181 +3601,23 @@ Diessbach bei Büren
 0
 3
 2
+1
+2
+9
+7
+0
+0
+0
+
+33
 
 172.220.111.31
 
-Bundespersonalverordnung. V des EFD
-
 Gemeinde
 Nr.
 
 Arbeitsort
 
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-1
-2
-9
-7
-0
-0
-0
-1
-3
-0
-2
-0
-1
-
-5634
-5482
-5787
-5635
-2188
-4096
-2401
-192
-4066
-6004
-3212
-901
-55
-4195
-4411
-1127
-1084
-3252
-4161
-1301
-6194
-217
-218
-1605
-219
-6283
-56
-1024
-1504
-4305
-1402
-1606
-864
-1607
-4026
-1505
-1506
-2132
-1002
-5584
-2189
-
-Echichens
-Eclépens
-Ecoteaux
-Ecublens (VD)
-Ecuvillens
-Effingen
-Egerkingen
-Egg
-Eggenwil
-Eggerberg
-Eggersriet
-Eggiwil
-Eglisau
-Egliswil
-Egnach
-Egolzwil
-Eich
-Eichberg
-Eiken
-Einsiedeln
-Eischoll
-Elgg
-Ellikon an der Thur
-Elm
-Elsau
-Embd
-Embrach
-Emmen
-Emmetten
-Endingen
-Engelberg
-Engi
-Englisberg
-Ennenda
-Ennetbaden
-Ennetbürgen
-Ennetmoos
-Enney
-Entlebuch
-Epalinges
-Ependes (FR)
-
-3
-0
-1
-13
-0
-1
-1
-3
-0
-1
-0
-1
-2
-0
-0
-0
-0
-0
-0
-3
-2
-1
-0
-1
-2
-2
-5
-7
-0
-2
-4
-0
-0
-0
-8
-1
-0
-0
-2
-8
-0
-
-721
-Diesse
-4541
-Diessenhofen
-243
-Dietikon
-54
-Dietlikon
-4231
-Dietwil
-216
-Dinhard
-4194
-Dintikon
 3982
 Disentis/Muster
 3982 A * Disentis/Mompe-Medel
@@ -3799,6 +3669,179 @@ Dürnten
 Dürrenäsch
 952
 Dürrenroth
+1126
+Ebersecken
+1054
+Ebikon
+3352
+Ebnat-Kappel
+5518
+Echallens
+5633
+Echandens
+2131
+Echarlens
+5634
+Echichens
+5482
+Eclépens
+5787
+Ecoteaux
+5635
+Ecublens (VD)
+2188
+Ecuvillens
+4096
+Effingen
+2401
+Egerkingen
+192
+Egg
+4066
+Eggenwil
+
+34
+
+Bundesrat und Bundesverwaltung
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+1
+3
+0
+2
+0
+1
+
+6004
+3212
+901
+55
+4195
+4411
+1127
+1084
+3252
+4161
+1301
+6194
+217
+218
+1605
+219
+6283
+56
+1024
+1504
+4305
+1402
+1606
+864
+1607
+4026
+1505
+1506
+2132
+1002
+5584
+2189
+5603
+2574
+2885
+953
+924
+492
+4479
+151
+763
+
+Eggerberg
+1
+Eggersriet
+0
+Eggiwil
+1
+Eglisau
+2
+0
+Egliswil
+Egnach
+0
+Egolzwil
+0
+Eich
+0
+Eichberg
+0
+Eiken
+0
+Einsiedeln
+3
+Eischoll
+2
+Elgg
+1
+0
+Ellikon an der Thur
+Elm
+1
+Elsau
+2
+2
+Embd
+Embrach
+5
+Emmen
+7
+Emmetten
+0
+Endingen
+2
+Engelberg
+4
+0
+Engi
+Englisberg
+0
+Ennenda
+0
+Ennetbaden
+8
+Ennetbürgen
+1
+Ennetmoos
+0
+Enney
+0
+Entlebuch
+2
+Epalinges
+8
+0
+Ependes (FR)
+Epesses
+0
+Eppenberg-Wöschnau
+1
+0
+Eptingen
+Eriswil
+1
+Eriz
+2
+Erlach
+1
+Erlen
+0
+Erlenbach (ZH)
+8
+Erlenbach im Simmental 2
 
 2
 0
@@ -3820,166 +3863,94 @@ Dürrenroth
 3
 0
 1
-
-1126
-1054
-3352
-5518
-5633
-2131
-
 0
 6
 1
 2
 6
 0
-
-Ebersecken
-Ebikon
-Ebnat-Kappel
-Echallens
-Echandens
-Echarlens
-
-33
-
-172.220.111.31
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Bundesrat und Bundesverwaltung
+3
+0
+1
+13
+0
+1
+1
+3
+0
 
 Stufe
 1989
 
-5603
-Epesses
-0
-2574
-Eppenberg-Wöschnau
-1
-0
-2885
-Eptingen
-953
-Eriswil
-1
-924
-Eriz
-2
-492
-Erlach
-1
-4479
-Erlen
-0
-151
-Erlenbach (ZH)
-8
-763
-Erlenbach im Simmental 2
-4005
-Erlinsbach
-3
-4646
-Ermatingen
-0
-1025
-Ermensee
-0
-6056
-Ernen
-1
-3331
-Ernetschwil
-0
-6105 *
-Erschmatt
-2
-2615
-Erschwil
-0
-405
-Ersigen
-1
-0
-1206
-Erstfeld
-1026
-Eschenbach (LU)
-0
-3332
-Eschenbach (SG)
-1
-4806
-Eschenz
-0
-692
-Eschert
-0
-4762
-Eschlikon
-1
-1003
-Escholzmatt
-2
-5520
-Essertines sur Yverdon 0
-5856
-Essertines-sur-Rolle
-0
-2133
-Estavannens
-0
-2015
-Estavayer-le-Lac
-2
-5521
-Etagnières
-0
-1
-5636
-Etoy
-2809
-Ettingen
-4
-1128
-Ettiswil
-1
-4162
-Etzgen
-0
-2518
-Etziken
-0
-372
-Evilard
-8
-6213
-Evionnaz
-0
-6083
-Evolène
-2
-6083 A * Evolène/Arolla
-4
-6083 B * Evolène/La Sage
-3
-5716
-Eysins
-3
+172.220.111.31
 
-34
+Bundespersonalverordnung. V des EFD
 
 Gemeinde
 Nr.
 
 Arbeitsort
 
+4005
+Erlinsbach
+4646
+Ermatingen
+1025
+Ermensee
+6056
+Ernen
+3331
+Ernetschwil
+6105 *
+Erschmatt
+2615
+Erschwil
+405
+Ersigen
+1206
+Erstfeld
+1026
+Eschenbach (LU)
+3332
+Eschenbach (SG)
+4806
+Eschenz
+692
+Eschert
+4762
+Eschlikon
+1003
+Escholzmatt
+5520
+Essertines sur Yverdon
+5856
+Essertines-sur-Rolle
+2133
+Estavannens
+2015
+Estavayer-le-Lac
+5521
+Etagnières
+5636
+Etoy
+2809
+Ettingen
+1128
+Ettiswil
+4162
+Etzgen
+2518
+Etziken
+372
+Evilard
+6213
+Evionnaz
+6083
+Evolène
+6083 A * Evolène/Arolla
+6083 B * Evolène/La Sage
+5716
+Eysins
 925
 Fahrni
 4196
@@ -4000,120 +3971,86 @@ Faoug
 Farvagny-le-Grand
 5427
 Féchy
-172
-Fehraltorf
-2616
-Fehren
-4561
-Felben
-2544
-Feldbrunnen-St.Niklaus
-3632 *
-Feldis/Veulden
-3731
-Felsberg
-6477
-Fenin-Vilars-Saules
-6195
-Ferden
-662
-Ferenbalm
-435
-La Ferrière
-6106 *
-Feschel
-2016
-Fétigny
-27
-Feuerthalen
-1321
-Feusisberg
-5522
-Fey
-3861
-Fideris
-6057
-Fiesch
-3522
-Filisur
-3522 A * Filisur-Jenisberg
-1608
-Filzbach
-6214
-Finhaut
-493
-Finsterhennen
-1129
-Fischbach
-4067
-Fischbach-Göslikon
-114
-Fischenthal
-4726
-Fischingen
-4306
-Fisibach
-4027
-Fislisbach
-28
-Flaach
-3951
-Fläsch
-3402
-Flawil
 
 Stufe
 1989
 
-1
-0
-0
-2
-2
-4
-0
-0
-0
-0
-2
-0
-0
-1
-2
-1
-0
-2
-2
-1
-2
-0
-4
-0
-0
-0
-1
-1
-3
-0
-4
-0
-0
-0
-0
-0
-0
-4
-0
-0
-3
-
-172.220.111.31
-
-Bundespersonalverordnung. V des EFD
-
 Gemeinde
 Nr.
 
+3
+0
+0
+1
+0
+2
+0
+1
+0
+0
+1
+0
+0
+1
+2
+0
+0
+0
+2
+0
+1
+4
+1
+0
+0
+8
+0
+2
+4
+3
+3
+1
+0
+0
+2
+2
+4
+0
+0
+0
+0
+
+172
+2616
+4561
+2544
+3632
+3731
+6477
+6195
+662
+435
+6106
+2016
+27
+1321
+5522
+3861
+6057
+3522
+3522
+1608
+6214
+493
+1129
+4067
+114
+4726
+4306
+4027
+28
+3951
+3402
 3662
 6506
 3732
@@ -4124,6 +4061,106 @@ Nr.
 29
 6478
 6479
+
+Arbeitsort
+
+Fehraltorf
+Fehren
+Felben
+Feldbrunnen-St.Niklaus
+*
+Feldis/Veulden
+Felsberg
+Fenin-Vilars-Saules
+Ferden
+Ferenbalm
+La Ferrière
+*
+Feschel
+Fétigny
+Feuerthalen
+Feusisberg
+Fey
+Fideris
+Fiesch
+Filisur
+A * Filisur-Jenisberg
+Filzbach
+Finhaut
+Finsterhennen
+Fischbach
+Fischbach-Göslikon
+Fischenthal
+Fischingen
+Fisibach
+Fislisbach
+Flaach
+Fläsch
+Flawil
+*
+Flerden
+Fleurier
+Flims
+Flüelen
+Flühli
+Flumenthal
+Flums
+Flurlingen
+Fontainemelon
+Fontaines (NE)
+
+Stufe
+1989
+
+2
+0
+0
+1
+2
+1
+0
+2
+2
+1
+2
+0
+4
+0
+0
+0
+1
+1
+3
+0
+4
+0
+0
+0
+0
+0
+0
+4
+0
+0
+3
+2
+0
+2
+0
+1
+0
+1
+3
+0
+0
+
+35
+
+172.220.111.31
+
+Gemeinde
+Nr.
+
 6479
 6790
 5604
@@ -4154,21 +4191,22 @@ Nr.
 4571
 781
 3022
+3442
+1342
+2259
+494
+6107
+495
+3272
+5184
+5184
+4164
+3403
+
+36
 
 Arbeitsort
 
-*
-
-Flerden
-Fleurier
-Flims
-Flüelen
-Flühli
-Flumenthal
-Flums
-Flurlingen
-Fontainemelon
-Fontaines (NE)
 A * Fontaines/Les Loges
 Fontenais
 Forel (Lavaux)
@@ -4203,6 +4241,19 @@ Gächlingen
 Gachnang
 Gadmen
 Gais
+Gaiserwald
+Galgenen
+Galmiz
+Gals
+Gampel
+Gampelen
+Gams
+Gandria
+A Gandria/Cantine
+Gansingen
+Ganterschwil
+
+Bundesrat und Bundesverwaltung
 
 Stufe
 1989
@@ -4212,16 +4263,9 @@ Nr.
 
 Arbeitsort
 
-2
-0
-2
-0
-1
-0
-1
-3
-0
-0
+Stufe
+1989
+
 1
 1
 1
@@ -4248,18 +4292,22 @@ Arbeitsort
 0
 2
 4
+0
+0
+2
+1
+5
+1
+0
+0
+0
+1
+0
+2
+2
+0
+0
 
-3442
-1342
-2259
-494
-6107
-495
-3272
-5184
-5184 A
-4164
-3403
 4029
 1027
 865
@@ -4290,29 +4338,18 @@ Arbeitsort
 5073
 4165
 1055
+1403
+5005
+2197
+5720
+5721
+1609
+58
+6714
+6060 *
+5006
+3213
 
-Gaiserwald
-5
-Galgenen
-1
-Galmiz
-0
-Gals
-0
-Gampel
-0
-1
-Gampelen
-Gams
-0
-Gandria
-2
-Gandria/Cantine
-2
-Gansingen
-0
-Ganterschwil
-0
 Gebenstorf
 2
 Gelfingen
@@ -4330,10 +4367,10 @@ Genève
 Les Geneveys-sur-Coffr. 0
 Les Genevez (JU)
 0
-0
 Genolier
-Genthod
+0
 8
+Genthod
 Gentilino
 3
 Gerlafingen
@@ -4342,8 +4379,8 @@ Geroldswil
 6
 Gerra (Verzasca)
 0
-0
 Gersau
+0
 Gerzensee
 1
 Geschinen
@@ -4372,20 +4409,32 @@ Gipf-Oberfrick
 0
 Gisikon
 1
-
-0
-0
-2
+Giswil
 1
-
-Stufe
-1989
-
-35
+Giubiasco
+4
+Givisiez
+5
+Givrins
+0
+Gland
+6
+Glarus
+1
+Glattfelden
+1
+Glovelier
+0
+Gluringen
+2
+Gnosca
+1
+Goldach
+3
 
 172.220.111.31
 
-Bundesrat und Bundesverwaltung
+Bundespersonalverordnung. V des EFD
 
 Gemeinde
 Nr.
@@ -4400,24 +4449,13 @@ Nr.
 
 Arbeitsort
 
-1403
-5005
-2197
-5720
-5721
-1609
-58
-6714
-6060 *
-5006
-3213
 3333
 5484
 3334
 326
 3102
 4135
-6175 *
+6175
 5314
 5108
 5007
@@ -4427,7 +4465,7 @@ Arbeitsort
 115
 4651
 5524
-6749 *
+6749
 3273
 6285
 539
@@ -4441,18 +4479,18 @@ Arbeitsort
 2134
 2328
 2198
+5818
+4006
+5187
+6176
+194
+646
+2546
+6177
+1056
+5109
+2576
 
-Giswil
-Giubiasco
-Givisiez
-Givrins
-Gland
-Glarus
-Glattfelden
-Glovelier
-Gluringen
-Gnosca
-Goldach
 Goldingen
 Gollion
 Gommiswald
@@ -4483,18 +4521,18 @@ Grandvaux
 Grandvillard
 Granges (Veveyse)
 Granges-Paccot
+Granges-près-Marmand
+Gränichen
+Gravesano
+Greich
+Greifensee
+Grellingen
+Grenchen
+Grengiols
+Greppen
+Gresso
+Gretzenbach
 
-1
-4
-5
-0
-6
-1
-1
-0
-2
-1
-3
 0
 1
 0
@@ -4525,18 +4563,18 @@ Granges-Paccot
 0
 0
 5
+0
+4
+2
+2
+4
+1
+5
+0
+0
+1
+1
 
-5818
-4006
-5187
-6176 *
-194
-646
-2546
-6177
-1056
-5109 *
-2576
 6237
 6263
 2617
@@ -4567,28 +4605,18 @@ Granges-Paccot
 2262
 1209
 867
+782
+6108
+4656
+6624
+579
+220
+2579
+3201
+4068
+3941
+2971
 
-Granges-près-Marmand 0
-Gränichen
-4
-Gravesano
-2
-Greich
-2
-Greifensee
-4
-Grellingen
-1
-Grenchen
-5
-Grengiols
-0
-0
-Greppen
-Gresso
-1
-Gretzenbach
-1
 Grimentz
 3
 Grimisuat
@@ -4597,8 +4625,8 @@ Grindel
 0
 Grindelwald
 6
-Grolley
 4
+Grolley
 Grône
 0
 Grono
@@ -4613,16 +4641,16 @@ Grosswangen
 1
 Grub (AR)
 0
-1
 Grüningen
+1
 Grüsch
 0
 Gruyères
 1
-4
 Gryon
-Gsteig
+4
 3
+Gsteig
 Gsteigwiler
 3
 Guarda
@@ -4648,61 +4676,49 @@ Gurtnellen
 0
 Gurzelen
 1
+Guttannen
+1
+Guttet
+2
+Güttingen
+0
+Gy
+4
+Habkern
+2
+Hagenbuch
+0
+Hägendorf
+3
+0
+Häggenschwil
+Hägglingen
+1
+Haldenstein
+1
+Hallau
+1
 
-36
+*
+
+*
+
+*
+
+*
 
 Stufe
 1989
+
+37
 
 172.220.111.31
 
-Bundespersonalverordnung. V des EFD
-
 Gemeinde
 Nr.
 
 Arbeitsort
 
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-782
-6108
-4656
-6624
-
-Guttannen
-Guttet
-Güttingen
-Gy
-
-1
-2
-0
-4
-
-579
-Habkern
-220
-Hagenbuch
-2579
-Hägendorf
-3201
-Häggenschwil
-4068
-Hägglingen
-3941
-Haldenstein
-2971
-Hallau
 2971 A * Hallau-Wunderklingen
 4197
 Hallwil
@@ -4760,56 +4776,87 @@ Hemberg
 Hemmental
 4198
 Hendschiken
-
-2
-0
-3
-0
-1
-1
-1
-2
-0
-0
-0
-1
-1
-1
-0
-3
-0
-0
-1
-3
-0
-5
-0
-0
-1
-0
-2
-3
-5
-1
-0
-0
-0
-1
-0
-0
-
 31
+Henggart
 2424
+Herbetswil
 610
+Herbligen
 4811
+Herdern
 6084
-6084 A
+Hérémence
+6084 A Hérémence seulement
 1507
+Hergiswil (NW)
 1132
+Hergiswil bei Willisau
 3001
+Herisau
 6625
+Hermance
 4069
+Hermetschwil-Staffeln
 152
+Herrliberg
+
+38
+
+Bundesrat und Bundesverwaltung
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+2
+0
+0
+0
+1
+1
+1
+0
+3
+0
+0
+1
+3
+0
+5
+0
+0
+1
+0
+2
+3
+5
+1
+0
+0
+0
+1
+0
+0
+2
+0
+1
+0
+0
+3
+2
+1
+3
+4
+0
+6
+
 4166
 979
 221
@@ -4839,19 +4886,19 @@ Hendschiken
 4136
 931
 153
+4816
+133
+60
+4421
+4167
+2523
+1058
+1210 *
+2548
+4937
+32
+3002
 
-Henggart
-Herbetswil
-Herbligen
-Herdern
-Hérémence
-Hérémence seulement
-Hergiswil (NW)
-Hergiswil bei Willisau
-Herisau
-Hermance
-Hermetschwil-Staffeln
-Herrliberg
 Herznach
 Herzogenbuchsee
 Hettlingen
@@ -4881,92 +4928,6 @@ Hölstein
 Holziken
 Homberg
 Hombrechtikon
-
-2
-0
-1
-0
-0
-3
-2
-1
-3
-4
-0
-6
-0
-3
-1
-0
-0
-6
-0
-2
-3
-2
-0
-0
-0
-1
-3
-2
-1
-1
-3
-0
-1
-0
-0
-0
-0
-0
-0
-1
-3
-
-37
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-4816
-133
-60
-4421
-4167
-2523
-1058
-1210 *
-2548
-4937
-32
-3002
-1703
-61
-4200
-134
-87
-4583
-954
-4821
-
 Homburg
 Horgen
 Höri
@@ -4979,15 +4940,36 @@ Hubersdorf
 Hugelshofen
 Humlikon
 Hundwil
-Hünenberg
-Hüntwangen
-Hunzenschwil
-Hütten
-Hüttikon
-Hüttlingen
-Huttwil
-Hüttwilen
 
+0
+3
+1
+0
+0
+6
+0
+2
+3
+2
+0
+0
+0
+1
+3
+2
+1
+1
+3
+0
+1
+0
+0
+0
+0
+0
+0
+1
+3
 0
 5
 3
@@ -5000,141 +4982,22 @@ Hüttwilen
 0
 0
 0
-3
-0
-0
-0
-0
-0
-1
-0
 
-1211
-6134
-5486
-5009
-2849
-362
+172.220.111.31
 
-Isenthal
-Isérables
-L’Isle
-Isone
-Itingen
-Ittigen
+Bundespersonalverordnung. V des EFD
 
-0
-1
-0
-0
-3
-13
+Gemeinde
+Nr.
 
-2138
-540
-3863
-3952
-738
-3335
-4071
-5885
-3405
-2081
-5585
-6626
-
-Jaun
-Jegenstorf
-Jenaz
-Jenins
-Jens
-Jona
-Jonen
-Jongny
-Jonschwil
-La Joux (FR)
-Jouxtens-Mézery
-Jussy
-
-3
-3
-0
-0
-1
-5
-1
-3
-0
-1
-4
-4
-
-4252
-4308
-4169
-304
-3313
-4871
-564
-565
-2850
-2580
-6
-305
-869
-870
-411
-1404
-2265
-4426
-2403
-2492
-611
-
-Kaiseraugst
-Kaiserstuhl
-Kaisten
-Kallnach
-Kaltbrunn
-Kaltenbach
-Kandergrund
-Kandersteg
-Känerkinden
-Kappel (SO)
-Kappel am Albis
-Kappelen
-Kaufdorf
-Kehrsatz
-Kernenried
-Kerns
-Kerzers
-Kesswil
-Kestenholz
-Kienberg
-Kiesen
-
-3
-0
-0
-0
-0
-1
-2
-5
-0
-3
-0
-1
-1
-9
-0
-1
-4
-0
-0
-0
-1
-
+1703
+61
+4200
+134
+87
+4583
+954
+4821
 6239
 3942
 3942
@@ -5155,9 +5018,30 @@ Kiesen
 739
 5284
 582
+1211
+6134
+5486
+5009
+2849
+362
+2138
+540
+3863
+3952
+738
+3335
+4071
 
-38
+Arbeitsort
 
+Hünenberg
+Hüntwangen
+Hunzenschwil
+Hütten
+Hüttikon
+Hüttlingen
+Huttwil
+Hüttwilen
 Icogne
 Igis
 A Igis/Landquart
@@ -5180,7 +5064,39 @@ Inwil
 Ipsach
 Iragna
 Iseltwald
+Isenthal
+Isérables
+L’Isle
+Isone
+Itingen
+Ittigen
+Jaun
+Jegenstorf
+Jenaz
+Jenins
+Jens
+Jona
+Jonen
 
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+3
+0
+0
+0
+0
+0
+1
+0
 0
 0
 2
@@ -5201,27 +5117,46 @@ Iseltwald
 5
 0
 1
+0
+1
+0
+0
+3
+13
+3
+3
+0
+0
+1
+5
+1
 
-172.220.111.31
-
-Bundespersonalverordnung. V des EFD
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
+5885
+3405
+2081
+5585
+6626
+4252
+4308
+4169
+304
+3313
+4871
+564
+565
+2850
+2580
+6
+305
+869
+870
+411
+1404
+2265
+4426
+2403
+2492
+611
 135
 4030
 6197
@@ -5237,33 +5172,33 @@ Stufe
 4309
 3871
 62
-7
-1089
-4310
-4276
-355
-355 A
-355 B
-355 C
-355 D
-355 E
-355 F
-355 G
-355 H
-612
-413
-1133
-566
-414
-4671
-666
-2525
-1059
-3354
-3882
-4031
-154
 
+Jongny
+Jonschwil
+La Joux (FR)
+Jouxtens-Mézery
+Jussy
+Kaiseraugst
+Kaiserstuhl
+Kaisten
+Kallnach
+Kaltbrunn
+Kaltenbach
+Kandergrund
+Kandersteg
+Känerkinden
+Kappel (SO)
+Kappel am Albis
+Kappelen
+Kaufdorf
+Kehrsatz
+Kernenried
+Kerns
+Kerzers
+Kesswil
+Kestenholz
+Kienberg
+Kiesen
 Kilchberg (ZH)
 Killwangen
 Kippel
@@ -5279,6 +5214,108 @@ Kleinlützel
 Klingnau
 Klosters-Serneus
 Kloten
+
+3
+0
+1
+4
+4
+3
+0
+0
+0
+0
+1
+2
+5
+0
+3
+0
+1
+1
+9
+0
+1
+4
+0
+0
+0
+1
+8
+5
+2
+2
+2
+0
+1
+0
+7
+0
+1
+0
+1
+4
+10
+
+39
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+7
+1089
+4310
+4276
+355
+355
+355
+355
+355
+355
+355
+355
+355
+612
+413
+1133
+566
+414
+4671
+666
+2525
+1059
+3354
+3882
+4031
+154
+1331
+4008
+2453
+3575
+1344
+6627
+3576
+6750
+6286
+722
+5189
+2887
+6628
+6455
+613
+
 Knonau
 Knutwil
 Koblenz
@@ -5305,22 +5342,22 @@ Krummenau
 Küblis
 Künten
 Küsnacht (ZH)
+Küssnacht am Rigi
+Küttigen
+Kyburg-Buchegg
+Laax
+Lachen
+Laconnex
+Ladir
+Lajoux (JU)
+Lalden
+Lamboing
+Lamone
+Lampenberg
+Lancy
+Le Landeron
+Landiswil
 
-8
-5
-2
-2
-2
-0
-1
-0
-7
-0
-1
-0
-1
-4
-10
 0
 1
 2
@@ -5347,109 +5384,119 @@ Küsnacht (ZH)
 0
 0
 8
-
-1331
-4008
-2453
-
-Küssnacht am Rigi
-Küttigen
-Kyburg-Buchegg
-
 1
 4
 0
+1
+1
+4
+2
+0
+0
+0
+2
+0
+13
+1
+1
 
-3575
-1344
-6627
-3576
-6750
-6286
-722
-5189
-2887
-6628
-6455
-613
 4687
-2888
-2550
-329
-136
-1134
-902
-4678
-3924
-3924
-3513
-842
-1365
-2852
-647
-34
-4170
-667
-2426
-903
-5586
-2828
-584
-584
-584
-
-Laax
-Lachen
-Laconnex
-*
-Ladir
-Lajoux (JU)
-Lalden
-Lamboing
-Lamone
-Lampenberg
-Lancy
-Le Landeron
-Landiswil
 Landschlacht
+2888
 Langenbruck
+2550
 Langendorf
+329
 Langenthal
+136
 Langnau am Albis
+1134
 Langnau bei Reiden
+902
 Langnau im Emmental
+4678
 Langrickenbach
-*
+3924 *
 Langwies
-A * Langwies/Sapün/Fondei
+3924 A * Langwies/Sapün/Fondei
+3513
 Lantsch/Lenz
+842
 Lauenen
+1365
 Lauerz
+2852
 Läufelfingen
+647
 Laufen
+34
 Laufen-Uhwiesen
+4170
 Laufenburg
+667
 Laupen
+2426
 Laupersdorf
+903
 Lauperswil
+5586
 Lausanne
+2828
 Lausen
+584
 Lauterbrunnen
-A Lauterbrunnen-Mürren
-B Lauterbrunnen-Wengen
+584 A Lauterbrunnen-Mürren
+584 B Lauterbrunnen-Wengen
+5112
+Lavertezzo
+5406
+Lavey-Morcles
+5406 A * Lavey/Morcles seul
+5637
+Lavigny
+3743 *
+Lavin
+6061
+Lax
+4311
+Leibstadt
+4137
+Leimbach (AG)
+330
+Leimiswil
+585
+Leissigen
+4312
+Lengnau (AG)
+387
+Lengnau (BE)
+792
+Lenk
+6240
+Lens
+2202
+Lentigny
+4201
+Lenzburg
 
-1
-1
-4
-2
-0
-0
-0
-2
-0
-13
-1
-1
+40
+
+A
+B
+C
+D
+E
+F
+G
+H
+
+*
+
+Arbeitsort
+
+Stufe
+1989
+
 2
 1
 3
@@ -5475,30 +5522,30 @@ B Lauterbrunnen-Wengen
 3
 6
 6
-
-39
+0
+3
+5
+0
+2
+1
+0
+0
+1
+1
+1
+4
+6
+1
+0
+2
 
 172.220.111.31
+
+Bundespersonalverordnung. V des EFD
 
 Gemeinde
 Nr.
 
-5112
-5406
-5406
-5637
-3743
-6061
-4311
-4137
-330
-585
-4312
-387
-792
-6240
-2202
-4201
 4313
 6110
 6111
@@ -5524,49 +5571,28 @@ Nr.
 1060
 5113
 6436
-
-40
+5285
+3707
+2917
+2526
+2903
+4738
+2551
+5638
+5190
+5115
+3821
+2493
+331
+3842
+5675
+1614
 
 Arbeitsort
-
-Bundesrat und Bundesverwaltung
 
 Stufe
 1989
 
-Lavertezzo
-0
-Lavey-Morcles
-3
-5
-A * Lavey/Morcles seul
-Lavigny
-0
-*
-Lavin
-2
-Lax
-1
-Leibstadt
-0
-Leimbach (AG)
-0
-Leimiswil
-1
-Leissigen
-1
-Lengnau (AG)
-1
-4
-Lengnau (BE)
-Lenk
-6
-Lens
-1
-Lentigny
-0
-Lenzburg
-2
 Leuggern
 1
 Leuk
@@ -5617,6 +5643,40 @@ Locarno
 8
 Le Locle
 6
+Lodrino
+2
+*
+Lohn (GR)
+3
+Lohn (SH)
+0
+1
+Lohn (SO)
+Löhningen
+0
+Lommis
+0
+Lommiswil
+1
+Lonay
+4
+Lopagno
+1
+Losone
+5
+Lostallo
+0
+Lostorf
+3
+Lotzwil
+2
+*
+Lü
+4
+Lucens
+1
+Luchsingen
+1
 
 Gemeinde
 Nr.
@@ -5626,38 +5686,6 @@ Arbeitsort
 Stufe
 1989
 
-5285
-Lodrino
-3707 *
-Lohn (GR)
-2917
-Lohn (SH)
-2526
-Lohn (SO)
-2903
-Löhningen
-4738
-Lommis
-2551
-Lommiswil
-5638
-Lonay
-5190
-Lopagno
-5115
-Losone
-3821
-Lostallo
-2493
-Lostorf
-331
-Lotzwil
-3842 *
-Lü
-5675
-Lucens
-1614
-Luchsingen
 1614 A Luchsingen-Augwil
 63
 Lufingen
@@ -5705,23 +5733,39 @@ Lützelflüh
 Lutzenberg
 3891
 Luzein
+1061
+Luzern
+306
+Lyss
+415
+Lyssach
+332
+Madiswil
+3783
+Madulain
+5116
+Magadino
+4253
+Magden
+4032
+Mägenwil
+5317
+Maggia
+5193
+Magliaso
+3953
+Maienfeld
+2853
+Maisprach
+3926
+Maladers
+3954
+Malans
+3912
+Malix
+697
+Malleray
 
-2
-3
-0
-1
-0
-0
-1
-4
-1
-5
-0
-3
-2
-4
-1
-1
 3
 1
 3
@@ -5747,52 +5791,30 @@ Luzein
 1
 0
 0
-
-172.220.111.31
-
-Bundespersonalverordnung. V des EFD
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-1061
-306
-415
-
-Luzern
-Lyss
-Lyssach
-
 8
 6
 0
+1
+3
+1
+0
+0
+0
+1
+1
+0
+0
+0
+0
+1
 
-332
-3783
-5116
-4253
-4032
-5317
-5193
-3953
-2853
-3926
-3954
-3912
-697
+41
+
+172.220.111.31
+
+Gemeinde
+Nr.
+
 1062
 5041
 5
@@ -5802,35 +5824,43 @@ Lyssach
 3253
 6457
 2206
-3533 *
+3533
 5195
 2140
 4941
 35
 6136
 6137
-6178 *
+6178
 8
-6085 *
+6085
 5196
 6215
 2086
 3943
 5919
+3708
+2208
+1615
+587
+543
+2427
+4591
+1091
+195
+5011
+3983
+3983
+3692
+1063
+1064
+307
+156
 
-Madiswil
-Madulain
-Magadino
-Magden
-Mägenwil
-Maggia
-Magliaso
-Maienfeld
-Maisprach
-Maladers
-Malans
-Malix
-Malleray
+42
+
+Arbeitsort
+
 Malters
 Malvaglia
 Männedorf
@@ -5840,6 +5870,7 @@ Marbach (LU)
 Marbach (SG)
 Marin-Epagnier
 Marly
+*
 Marmorera
 Maroggia
 Marsens
@@ -5847,28 +5878,49 @@ Märstetten
 Marthalen
 Martigny
 Martigny-Combe
+*
 Martisberg
 Maschwanden
+*
 Mase
 Massagno
 Massongex
 Massonnens
 Mastrils
 Mathod
+*
+Mathon
+Matran
+Matt
+Matten bei Interlaken
+Mattstetten
+Matzendorf
+Matzingen
+Mauensee
+Maur
+Medeglia
+Medel (Lucmagn)
+A * Medel (Lucmagn) Platta
+*
+Medels im Rheinwald
+Meggen
+Meierskappel
+Meikirch
+Meilen
 
-1
-3
-1
-0
-0
-0
-1
-1
-0
-0
-0
-0
-1
+Bundesrat und Bundesverwaltung
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
 2
 0
 5
@@ -5893,56 +5945,24 @@ Mathod
 1
 0
 0
-
-3708 *
-Mathon
 2
-2208
-Matran
 2
-1615
-Matt
 0
-587
-Matten bei Interlaken
 4
-543
-Mattstetten
 3
-2427
-Matzendorf
 0
-4591
-Matzingen
 0
-1091
-Mauensee
 0
-195
-Maur
 4
-5011
-Medeglia
 0
-3983
-Medel (Lucmagn)
 2
-3983 A * Medel (Lucmagn) Platta 3
-3692 *
-Medels im Rheinwald
 3
-1063
-Meggen
+3
 6
 1
-1064
-Meierskappel
-307
-Meikirch
 6
-156
-Meilen
 6
+
 6629
 Meinier
 9
@@ -5982,9 +6002,9 @@ Menziken
 1704
 Menzingen
 2
+0
 1136
 Menznau
-0
 5318 *
 Menzonio
 2
@@ -5997,9 +6017,9 @@ Merishausen
 6715
 Mervelier
 0
-1
 741
 Merzligen
+1
 3822
 Mesocco
 0
@@ -6013,37 +6033,69 @@ Mettmenstetten
 2477
 Metzerlen
 1
-
-41
+5489
+Mex (VD)
+1
+0
+2271
+Meyriez
+6630
+Meyrin
+13
+2087
+Mézières (FR)
+0
+1
+5791
+Mézières (VD)
+5199
+Mezzovico-Vira
+0
+2088
+Middes
+0
+6794
+Miécourt
+0
+6241
+Miège
+0
+5723
+Mies
+3
+5118
+Minusio
+8
+615
+Mirchel
+1
+2272
+Misery
+0
+1616
+Mitlödi
+0
+3406
+Mogelsberg
+0
+4254
+Möhlin
+2
+6242
+Mollens (VS)
+0
 
 172.220.111.31
 
-Bundesrat und Bundesverwaltung
+Bundespersonalverordnung. V des EFD
 
 Gemeinde
 Nr.
 
 Arbeitsort
 
-5489
-2271
-6630
-2087
-5791
-5199
-2088
-6794
-6241
-5723
-5118
-615
-2272
-1616
-3406
-4254
-6242
 1617
-3502 *
+3502
 196
 5587
 5859
@@ -6052,8 +6104,8 @@ Arbeitsort
 2029
 5922
 6243
-6243 A
-6243 B
+6243
+6243
 5756
 5013
 5202
@@ -6066,41 +6118,24 @@ Arbeitsort
 5886
 5492
 6717
+4277
+544
+5257
+5258
+5203
+6179
+5642
+742
+4203
+3596
+2143
+5527
+1366
+3214
+3394
+6507
+5678
 
-Mex (VD)
-1
-Meyriez
-0
-13
-Meyrin
-Mézières (FR)
-0
-Mézières (VD)
-1
-Mezzovico-Vira
-0
-Middes
-0
-Miécourt
-0
-Miège
-0
-Mies
-3
-Minusio
-8
-Mirchel
-1
-Misery
-0
-Mitlödi
-0
-Mogelsberg
-0
-Möhlin
-2
-Mollens (VS)
-0
 Mollis
 1
 Mon
@@ -6108,14 +6143,14 @@ Mon
 Mönchaltorf
 2
 Le Mont-sur-Lausanne 8
-Mont-sur-Rolle
 1
+Mont-sur-Rolle
 Montagnola
 2
-0
 Montagny-la-Ville
-Montagny-les-Monts
 0
+0
+Montagny-les-Monts
 Montagny-près-Yverdon 1
 Montana
 2
@@ -6123,14 +6158,14 @@ Montana-Station
 6
 Montana-Village
 6
-0
 Montcherand
+0
 Monte Carasso
 4
 Monteggio
 0
-0
 Montet (Broye)
+0
 Montfaucon
 0
 Mönthal
@@ -6147,8 +6182,47 @@ Montricher
 0
 Montsevelier
 0
+Moosleerau
+0
+Moosseedorf
+7
+Morbio Inferiore
+4
+Morbio Superiore
+1
+Morcote
+0
+Mörel
+1
+Morges
+7
+2
+Mörigen
+Möriken-Wildegg
+2
+Morissen
+2
+Morlon
+0
+Morrens (VD)
+2
+Morschach
+0
+Mörschwil
+2
+Mosnang
+1
+Môtiers (NE)
+0
+Moudon
+3
 
-42
+*
+
+A
+B
+
+*
 
 Stufe
 1989
@@ -6161,23 +6235,6 @@ Arbeitsort
 Stufe
 1989
 
-4277
-544
-5257
-5258
-5203
-6179
-5642
-742
-4203
-3596 *
-2143
-5527
-1366
-3214
-3394
-6507
-5678
 700
 6718
 5259 *
@@ -6195,23 +6252,6 @@ Stufe
 4255
 546 A
 
-Moosleerau
-Moosseedorf
-Morbio Inferiore
-Morbio Superiore
-Morcote
-Mörel
-Morges
-Mörigen
-Möriken-Wildegg
-Morissen
-Morlon
-Morrens (VD)
-Morschach
-Mörschwil
-Mosnang
-Môtiers (NE)
-Moudon
 Moutier
 Movelier
 Muggio
@@ -6236,24 +6276,25 @@ Münchringen
 Münchwilen (AG)
 Münchwilen (TG)
 Mund
+Münsingen
+Münster (VS)
+Muntelier
+Müntschemier
+Muolen
+Muotathal
+Muotathal/Bisistal
+Muralto
+Murgenthal
+Muri (AG)
+Muri bei Bern
+Muriaux
+Murist
+Murten
+Müstair
+Mutten
+Muttenz
+Muzzano
 
-0
-7
-4
-1
-0
-1
-7
-2
-2
-2
-0
-2
-0
-2
-1
-0
-3
 3
 0
 1
@@ -6278,35 +6319,6 @@ Mund
 4172
 4746
 6006
-
-8
-12
-1
-0
-0
-0
-2
-
-172.220.111.31
-
-Bundespersonalverordnung. V des EFD
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
 616
 6063
 2274
@@ -6326,25 +6338,13 @@ Stufe
 2811
 5205
 
-Münsingen
-Münster (VS)
-Muntelier
-Müntschemier
-Muolen
-Muotathal
-Muotathal/Bisistal
-Muralto
-Murgenthal
-Muri (AG)
-Muri bei Bern
-Muriaux
-Murist
-Murten
-Müstair
-Mutten
-Muttenz
-Muzzano
-
+8
+12
+1
+0
+0
+0
+2
 7
 2
 1
@@ -6363,6 +6363,25 @@ Muzzano
 2
 12
 1
+
+43
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
 
 1619
 6007
@@ -6386,6 +6405,25 @@ Muzzano
 4034
 1093
 2937
+1705
+4498
+2904
+723
+2211
+743
+981
+2405
+3422
+2891
+2494
+6198
+89
+2495
+90
+3423
+617
+4204
+877
 
 Näfels
 Naters
@@ -6409,6 +6447,25 @@ Neuenegg-Thörishaus
 Neuenhof
 Neuenkirch
 Neuhausen am Rheinfall
+Neuheim
+Neukirch an der Thur
+Neunkirch
+La Neuveville
+Neyruz (FR)
+Nidau
+Niederbipp
+Niederbuchsiten
+Niederbüren
+Niederdorf
+Niedererlinsbach
+Niedergesteln
+Niederglatt
+Niedergösgen
+Niederhasli
+Niederhelfenschwil
+Niederhünigen
+Niederlenz
+Niedermuhlern
 
 0
 4
@@ -6432,26 +6489,26 @@ Neuhausen am Rheinfall
 6
 0
 5
+3
+0
+0
+3
+2
+8
+2
+0
+0
+0
+2
+0
+4
+2
+4
+0
+1
+1
+1
 
-1705
-4498
-2904
-723
-2211
-743
-981
-2405
-3422
-2891
-2494
-6198
-89
-2495
-90
-3423
-617
-4204
-877
 4596
 982
 588
@@ -6474,45 +6531,26 @@ Neuhausen am Rheinfall
 2478
 2621
 64
+5724
+1706
+357
+983
+4108
+2406
+3424
+418
+619
+2892
+1508
+2553
+3111
+4036
+65
+6112 *
+245
+4010
+2496
 
-Neuheim
-3
-Neukirch an der Thur
-0
-Neunkirch
-0
-La Neuveville
-3
-Neyruz (FR)
-2
-Nidau
-8
-Niederbipp
-2
-Niederbuchsiten
-0
-Niederbüren
-0
-Niederdorf
-0
-Niedererlinsbach
-2
-Niedergesteln
-0
-Niederglatt
-4
-Niedergösgen
-2
-Niederhasli
-4
-Niederhelfenschwil
-0
-Niederhünigen
-1
-Niederlenz
-1
-Niedermuhlern
-1
 Niederneunforn
 0
 Niederönz
@@ -6556,12 +6594,53 @@ Nunningen
 1
 Nürensdorf
 4
+Nyon
+9
+Oberägeri
+1
+Oberbalm
+1
+Oberbipp
+1
+Oberbözberg
+0
+Oberbuchsiten
+1
+Oberbüren
+1
+Oberburg
+3
+Oberdiessbach
+1
+Oberdorf (BL)
+1
+Oberdorf (NW)
+0
+Oberdorf (SO)
+1
+1
+Oberegg
+Oberehrendingen
+2
+Oberembrach
+1
+Oberems
+2
+Oberengstringen
+7
+Oberentfelden
+4
+Obererlinsbach
+1
 
-43
+44
+
+Stufe
+1989
 
 172.220.111.31
 
-Bundesrat und Bundesverwaltung
+Bundespersonalverordnung. V des EFD
 
 Gemeinde
 Nr.
@@ -6571,38 +6650,6 @@ Arbeitsort
 Stufe
 1989
 
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-5724
-
-Nyon
-
-9
-
-1706
-357
-983
-4108
-2406
-3424
-418
-619
-2892
-1508
-2553
-3111
-4036
-65
-6112 *
-245
-4010
-2496
 4109
 2528
 6065 *
@@ -6624,84 +6671,6 @@ Nyon
 3254
 4037
 4237
-
-Oberägeri
-1
-Oberbalm
-1
-Oberbipp
-1
-0
-Oberbözberg
-Oberbuchsiten
-1
-Oberbüren
-1
-Oberburg
-3
-Oberdiessbach
-1
-Oberdorf (BL)
-1
-0
-Oberdorf (NW)
-Oberdorf (SO)
-1
-Oberegg
-1
-2
-Oberehrendingen
-Oberembrach
-1
-Oberems
-2
-Oberengstringen
-7
-Oberentfelden
-4
-Obererlinsbach
-1
-Oberflachs
-0
-Obergerlafingen
-0
-Obergesteln
-2
-5
-Oberglatt
-Obergösgen
-3
-Oberhallau
-0
-Oberhelfenschwil
-0
-Oberhof
-0
-Oberhofen am Thunersee 5
-1
-Oberiberg
-Oberkirch
-1
-Oberkulm
-0
-Oberlangenegg
-1
-Oberlunkhofen
-0
-Obermumpf
-0
-Oberönz
-2
-Oberried am Brienzersee 1
-Oberrieden
-6
-Oberriet (SG)
-1
-Oberrohrdorf
-2
-Oberrüti
-0
-
 3612
 2298
 4038
@@ -6723,70 +6692,91 @@ Oberrüti
 6798
 6798 A
 
-Obersaxen
-Oberschrot
-Obersiggenthal
-Oberstammheim
-Obersteckholz
-Oberthal
-Oberurnen
-Oberuzwil
-Oberwald
-Oberweningen
-Oberwichtrach
-Oberwil (AG)
-Oberwil (BL)
-Oberwil bei Büren
-Oberwil im Simmental
-Obfelden
-Obstalden
-Ochlenberg
-Ocourt
-Ocourt/Montvoie/
-La Motte
-Oekingen
-Oensingen
-Oeschgen
-Oetwil am See
-Oetwil an der Limmat
-Oftringen
-Olivone
-Ollon
-Ollon/Arveyes
-Ollon/Chesières
-Ollon/Villars
-Olsberg
-Olten
-Oltingen
-Onex
-Onnens (FR)
-Opfikon
-Oppligen
-Orbe
-Origlio
-
-2
+Oberflachs
 0
+Obergerlafingen
+0
+Obergesteln
+2
+Oberglatt
 5
+3
+Obergösgen
+Oberhallau
 0
+Oberhelfenschwil
+0
+Oberhof
+0
+Oberhofen am Thunersee 5
+Oberiberg
 1
+Oberkirch
 1
-2
-2
-2
+Oberkulm
+0
+Oberlangenegg
 1
+Oberlunkhofen
+0
+Obermumpf
+0
+Oberönz
 2
+Oberried am Brienzersee 1
+Oberrieden
+6
+Oberriet (SG)
+1
+Oberrohrdorf
 2
+Oberrüti
+0
+Obersaxen
+2
+Oberschrot
+0
+Obersiggenthal
+5
+Oberstammheim
+0
+Obersteckholz
+1
+Oberthal
+1
+Oberurnen
+2
+Oberuzwil
+2
+Oberwald
+2
+Oberweningen
+1
+Oberwichtrach
+2
+Oberwil (AG)
+2
+Oberwil (BL)
 8
+Oberwil bei Büren
 1
-1
+Oberwil im Simmental 1
+Obfelden
 0
+Obstalden
 0
+Ochlenberg
 1
+Ocourt
 0
+Ocourt/Montvoie/
 1
+La Motte
 
-44
+Gemeinde
+Nr.
+
+Arbeitsort
 
 2529
 2407
@@ -6808,60 +6798,50 @@ Origlio
 622
 5757
 5208
-
-0
-3
-0
-2
-5
-3
-0
-2
-4
-4
-4
-0
-5
-0
-13
-0
-9
-1
-3
-1
-
-172.220.111.31
-
-Bundespersonalverordnung. V des EFD
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
 2856
 5410
 5410 A
-5410 B
-5410 C
-5411
-5793
-744
-5121
-6034
-6034 A
-438
-5286
-37
-363
-94
-4205
-11
-5529
 
+Oekingen
+0
+Oensingen
+3
+Oeschgen
+0
+Oetwil am See
+2
+Oetwil an der Limmat
+5
+Oftringen
+3
+Olivone
+0
+Ollon
+2
+Ollon/Arveyes
+4
+Ollon/Chesières
+4
+Ollon/Villars
+4
+Olsberg
+0
+Olten
+5
+Oltingen
+0
+Onex
+13
+Onnens (FR)
+0
+9
+Opfikon
+Oppligen
+1
+Orbe
+3
+Origlio
+1
 Ormalingen
 2
 Ormont-Dessous
@@ -6898,75 +6878,78 @@ Othmarsingen
 Ottenbach
 1
 Oulens-sous-Echallens 0
+Pagig
+2
+Pailly
+1
 
+5410 B
+5410 C
+5411
+5793
+744
+5121
+6034
+6034 A
+438
+5286
+37
+363
+94
+4205
+11
+5529
 3928 *
 5530
-5122 *
-5795
-5209
-5494
-2145
-5210
-3913 *
-3634
-5588
-5822
-5211
-5320 *
-3929 *
-5495
-5496
-6632
-701
-5860
 
-Pagig
-Pailly
-Palagnedra
-Palézieux
-Pambio-Noranco
-Pampigny
-Le Pâquier (FR)
-Paradiso
-Parpan
-Paspels
-Paudex
-Payerne
-Pazzallo
-Peccia
-Peist
-Penthalaz
-Penthaz
-Perly-Certoux
-Perrefitte
-Perroy
+Stufe
+1989
 
-2
-1
-1
-2
-1
-1
-1
-10
-2
-0
-8
-5
-1
-2
-2
-2
-2
-9
-0
-0
+45
+
+172.220.111.31
 
 Gemeinde
 Nr.
 
 Arbeitsort
 
+5122 *
+Palagnedra
+5795
+Palézieux
+5209
+Pambio-Noranco
+5494
+Pampigny
+2145
+Le Pâquier (FR)
+5210
+Paradiso
+3913 *
+Parpan
+3634
+Paspels
+5588
+Paudex
+5822
+Payerne
+5211
+Pazzallo
+5320 *
+Peccia
+3929 *
+Peist
+5495
+Penthalaz
+5496
+Penthaz
+6632
+Perly-Certoux
+701
+Perrefitte
+5860
+Perroy
 5076
 Personico
 439
@@ -7010,6 +6993,64 @@ Poliez-Pittet
 Pollegio
 5497
 Pompaples
+
+46
+
+Bundesrat und Bundesverwaltung
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+1
+2
+1
+1
+1
+10
+2
+0
+8
+5
+1
+2
+2
+2
+2
+9
+0
+0
+0
+1
+4
+1
+4
+4
+1
+0
+3
+3
+0
+1
+3
+3
+2
+10
+0
+1
+2
+0
+0
+0
+0
+
 5926
 Pomy
 2147
@@ -7041,33 +7082,43 @@ Poschiavo
 3561 D * Poschiavo-Sfazu
 2219
 Posieux
+5725
+Prangins
+2220
+Praroman
+5078
+Prato (Leventina)
+5321 *
+Prato-Sornico
+2831
+Pratteln
+5215
+Pregassona
+6634
+Pregny-Chambesy
+725
+Prêles
+5015
+Preonzo
+6635
+Presinge
+5643
+Préverenges
+2221
+Prez-vers-Noréaz
+5589
+Prilly
+5607
+Puidoux
+5590
+Pully
+3785
+La Punt-Chamues-ch
+6636
+Puplinge
+5216
+Pura
 
-Stufe
-1989
-
-0
-1
-4
-1
-4
-4
-1
-0
-3
-3
-0
-1
-3
-3
-2
-10
-0
-1
-2
-0
-0
-0
-0
 0
 0
 1
@@ -7086,62 +7137,6 @@ Stufe
 3
 3
 4
-
-45
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-5725
-2220
-5078
-5321 *
-2831
-5215
-6634
-725
-5015
-6635
-5643
-2221
-5589
-5607
-5590
-3785
-6636
-5216
-
-Prangins
-Praroman
-Prato (Leventina)
-Prato-Sornico
-Pratteln
-Pregassona
-Pregny-Chambesy
-Prêles
-Preonzo
-Presinge
-Préverenges
-Prez-vers-Noréaz
-Prilly
-Puidoux
-Pully
-La Punt-Chamues-ch
-Puplinge
-Pura
-
 4
 0
 1
@@ -7161,6 +7156,58 @@ Pura
 9
 1
 
+3295
+Quarten
+3295 A * Quarten-Quinten
+5079
+Quinto
+309
+Radelfingen
+
+2
+3
+2
+3
+
+172.220.111.31
+
+Bundespersonalverordnung. V des EFD
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+67
+Rafz
+1037
+Rain
+2832
+Ramlinsburg
+3751
+Ramosch
+3751 A * Ramosch/Vnà
+2963
+Ramsen
+5262
+Rancate
+5760
+Rances
+6287
+Randa
+6244
+Randogne
+6244 A Randogne/MontanaVermala
+310
+Rapperswil (BE)
+3336
+Rapperswil (SG)
+6199
+Raron
+1212 *
+Realp
+3255
+Rebstein
 2530
 Recherswil
 2301
@@ -7209,6 +7256,25 @@ Renens (VD)
 Reute (AR)
 767
 Reutigen
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+1
+0
+0
+2
+4
+1
+0
+0
+2
+1
+6
+
 3723
 Rhäzüns
 38
@@ -7241,126 +7307,6 @@ Ried bei Brig
 Ried bei Kerzers
 3314
 Rieden
-
-3295
-Quarten
-3295 A * Quarten-Quinten
-5079
-Quinto
-
-2
-3
-2
-
-309
-Radelfingen
-67
-Rafz
-1037
-Rain
-2832
-Ramlinsburg
-3751
-Ramosch
-3751 A * Ramosch/Vnà
-2963
-Ramsen
-5262
-Rancate
-5760
-Rances
-6287
-Randa
-6244
-Randogne
-6244 A Randogne/MontanaVermala
-310
-Rapperswil (BE)
-3336
-Rapperswil (SG)
-6199
-Raron
-1212 *
-Realp
-3255
-Rebstein
-
-3
-1
-0
-0
-2
-4
-1
-0
-0
-2
-1
-6
-
-46
-
-0
-5
-0
-3
-0
-
-Arbeitsort
-
-Stufe
-1989
-
-1
-0
-2
-0
-1
-1
-1
-8
-0
-3
-0
-1
-0
-2
-9
-0
-0
-0
-0
-0
-1
-13
-0
-1
-0
-0
-0
-4
-0
-0
-6
-0
-0
-2
-2
-3
-2
-1
-0
-0
-
-172.220.111.31
-
-Bundespersonalverordnung. V des EFD
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
 1625
 Riedern
 2554
@@ -7410,50 +7356,58 @@ Roggenburg
 653 A * Roggenburg-Neumühle
 1142
 Roggliswil
-337
-Roggwil (BE)
-4431
-Roggwil (TG)
-4011
-Rohr (AG)
-338
-Rohrbach
-339
-Rohrbachgraben
-5861
-Rolle
-5761
-Romainmôtier-Envy
-5592
-Romanel-sur-Lausanne
-5645
-Romanel-sur-Morges
-4436
-Romanshorn
-1039
-Römerswil
-2096
-Romont (FR)
-1007
-Romoos
-3537 *
-Rona
-5125
-Ronco sopra Ascona
-1065
-Root
 
-Stufe
-1989
-
-Gemeinde
-Nr.
+0
+5
+0
+3
+0
+1
+0
+2
+0
+1
+1
+1
+8
+0
+3
+0
+1
+0
+2
+9
+0
+0
+0
+0
+0
+1
+13
+0
+1
 
 Arbeitsort
 
 Stufe
 1989
 
+0
+0
+0
+4
+0
+0
+6
+0
+0
+2
+2
+3
+2
+1
+0
+0
 1
 0
 11
@@ -7479,23 +7433,40 @@ Stufe
 0
 1
 0
-2
-0
-4
-1
-1
-5
-0
-6
-0
-3
-0
-3
-0
-2
-0
-1
 
+47
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+337
+4431
+4011
+338
+339
+5861
+5761
+5592
+5645
+4436
+1039
+2096
+1007
+3537 *
+5125
+1065
 5798
 68
 3215
@@ -7507,6 +7478,22 @@ Stufe
 5842
 986
 
+Roggwil (BE)
+Roggwil (TG)
+Rohr (AG)
+Rohrbach
+Rohrbachgraben
+Rolle
+Romainmôtier-Envy
+Romanel-sur-Lausanne
+Romanel-sur-Morges
+Romanshorn
+Römerswil
+Romont (FR)
+Romoos
+Rona
+Ronco sopra Ascona
+Root
 Ropraz
 Rorbas
 Rorschach
@@ -7533,22 +7520,23 @@ Rovio
 Rubigen
 Rüderswil
 Rüdlingen
-Rudolfstetten
-Rüdtligen-Alchenflüh
-Rue
-Rüeggisberg
-Rüegsau
-Rueun
-Rüfenach
-Rumisberg
-Rümlang
-Rümlingen
-Rünenberg
-Rupperswil
-Rüschegg
-Ruschein
-Rüschlikon
 
+2
+0
+4
+1
+1
+5
+0
+6
+0
+3
+0
+3
+0
+2
+0
+1
 0
 4
 3
@@ -7559,6 +7547,88 @@ Rüschlikon
 0
 2
 1
+
+4015
+Rudolfstetten
+420
+Rüdtligen-Alchenflüh
+2097
+Rue
+880
+Rüeggisberg
+956
+Rüegsau
+3614
+Rueun
+4112
+Rüfenach
+987
+Rumisberg
+97
+Rümlang
+881
+Rümlingen
+2860
+Rünenberg
+4206
+Rupperswil
+853
+Rüschegg
+3580
+Ruschein
+139
+Rüschlikon
+178
+Russikon
+6637
+Russin
+1098
+Ruswil
+3103
+Rüte
+3256
+Rüthi (Rheintal)
+1626
+Rüti (GL)
+118
+Rüti (ZH)
+393
+Rüti bei Büren
+882
+Rüti bei Riggisberg
+340
+Rütschelen
+2555
+Rüttenen
+3788
+S-Chanf
+843
+Saanen
+843 A * Saanen-Abländschen
+3883
+Saas
+6288
+Saas Almagell
+6289
+Saas Balen
+6290
+Saas Fee
+6291
+Saas Grund
+1406
+Sachseln
+4283
+Safenwil
+3651
+Safien
+746
+Safnern
+6423
+La Sagne
+3581
+Sagogn
+706
+Saicourt
 
 904
 3637
@@ -7574,21 +7644,8 @@ Rüschlikon
 623
 905
 2938
-4015
-420
-2097
-880
-956
-3614
-4112
-987
-97
-881
-2860
-4206
-853
-3580
-139
+
+48
 
 1
 0
@@ -7604,6 +7661,12 @@ Rüschlikon
 5
 1
 0
+
+Arbeitsort
+
+Stufe
+1989
+
 3
 2
 0
@@ -7619,48 +7682,6 @@ Rüschlikon
 1
 0
 7
-
-47
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-178
-6637
-1098
-3103
-3256
-1626
-118
-393
-882
-340
-2555
-
-Russikon
-Russin
-Ruswil
-Rüte
-Rüthi (Rheintal)
-Rüti (GL)
-Rüti (ZH)
-Rüti bei Büren
-Rüti bei Riggisberg
-Rütschelen
-Rüttenen
-
 0
 4
 2
@@ -7672,59 +7693,166 @@ Rüttenen
 1
 1
 1
+4
+6
+7
+0
+4
+2
+5
+3
+1
+0
+3
+4
+0
+0
+1
 
-3752 *
-Samnaun
+172.220.111.31
+
+Bundespersonalverordnung. V des EFD
+
+Gemeinde
+Nr.
+
+6757
+6140
+5568
+5568
+5220
+4851
+2152
+6113
+6264
+4441
+5265
+3538
+6218
+3786
+3752
 5127
-San Nazzaro
 3835
-San Vittore
 5017
-Sant’Antonino
-5018 A * Sant’Antonio/Carena
+5018
 3296
-Sargans
 4076
-Sarmenstorf
 1407
-Sarnen
 5498
-La Sarraz
 6638
-Satigny
 1371
-Sattel
 6484
-Savagnier
 6265
-Savièse
 5611
-Savigny
 3539
-Savognin
 5221
-Savosa
-5221 A Savosa/Crocifisso
+5221
 6141
-Saxon
 2939
-Schaffhausen
 4207
-Schafisheim
 906
-Schangnau
 3315
-Schänis
 3638
-Scharans
 1213
-Schattdorf
 786
-Schattenhalb
-3639 *
-Scheid
+3639
 1099
+
+Arbeitsort
+
+Stufe
+1989
+
+Saignelégier
+2
+Saillon
+0
+Sainte-Croix
+4
+A * Sainte-Croix/L’Auberson 5
+Sala Capriasca
+1
+Salenstein
+0
+Sâle (Gruyère)
+0
+0
+Salgesch
+Salins
+2
+Salmsach
+1
+Salorino
+0
+*
+Salouf
+2
+Salvan
+1
+Samedan
+8
+*
+Samnaun
+4
+San Nazzaro
+0
+San Vittore
+0
+Sant’Antonino
+1
+A * Sant’Antonio/Carena
+1
+Sargans
+2
+Sarmenstorf
+0
+Sarnen
+1
+La Sarraz
+0
+Satigny
+6
+Sattel
+1
+Savagnier
+0
+Savièse
+2
+Savigny
+3
+2
+Savognin
+Savosa
+4
+A Savosa/Crocifisso
+7
+Saxon
+2
+Schaffhausen
+7
+Schafisheim
+1
+Schangnau
+2
+Schänis
+1
+Scharans
+0
+Schattdorf
+0
+Schattenhalb
+1
+*
+Scheid
+3
 Schenkon
+4
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
 4113
 Scherz
 4688
@@ -7752,126 +7880,64 @@ Schlierbach
 Schlieren
 4142
 Schlossrued
-
-3788
-S-Chanf
-4
-843
-Saanen
-6
-843 A * Saanen-Abländschen
-7
-3883
-Saas
-0
-6288
-Saas Almagell
-4
-6289
-Saas Balen
-2
-6290
-Saas Fee
-5
-6291
-Saas Grund
-3
-1406
-Sachseln
-1
-4283
-Safenwil
-0
-3651
-Safien
-3
-746
-Safnern
-4
-6423
-La Sagne
-0
-3581
-Sagogn
-0
-706
-Saicourt
-1
-6757
-Saignelégier
-2
-6140
-Saillon
-0
-5568
-Sainte-Croix
-4
-5568 A * Sainte-Croix/L’Auberson 5
-5220
-Sala Capriasca
-1
-4851
-Salenstein
-0
-2152
-Sâle (Gruyère)
-0
-6113
-Salgesch
-0
-6264
-Salins
-2
-4441
-Salmsach
-1
-5265
-Salorino
-0
-3538 *
-Salouf
-2
-6218
-Salvan
-1
-3786
-Samedan
-8
-
-48
-
-Arbeitsort
+624
+Schlosswil
+3582
+Schluein
+3338
+Schmerikon
+4143
+Schmiedrued
+2305
+Schmitten (FR)
+3514 *
+Schmitten (GR)
+4318
+Schneisingen
+2461
+Schnottwil
+99
+Schöfflisdorf
+4144
+Schöftland
+140
+Schönenberg (ZH)
+2815
+Schönenbuch
+3003
+Schönengrund
+2583
+Schönenwerd
+1041
+Schongau
+4756
+Schönholzerswilen
+1143
+Schötz
+1346
+Schübelbach
+4259
+Schupfart
+311
+Schüpfen
+1008
+Schüpfheim
+4176
+Schwaderloch
+748
+Schwadernau
+1627
+Schwanden (GL)
+592
+Schwanden bei Brienz
+1066
+Schwarzenberg
+341
+Schwarzhäusern
 
 Stufe
 1989
 
-4
-0
-0
-1
-1
-2
-0
-1
-0
-6
-1
-0
-2
-3
-2
-4
-7
-2
-7
-1
-2
-1
-0
-0
-1
-3
-4
 0
 1
 1
@@ -7886,51 +7952,41 @@ Stufe
 0
 8
 0
+0
+0
+0
+0
+2
+2
+0
+0
+1
+0
+1
+3
+0
+3
+0
+0
+1
+1
+0
+2
+3
+0
+1
+1
+2
+1
+1
+
+49
 
 172.220.111.31
 
-Bundespersonalverordnung. V des EFD
-
 Gemeinde
 Nr.
 
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-624
-3582
-3338
-4143
-2305
-3514 *
-4318
-2461
-99
-4144
-140
-2815
-3003
-2583
-1041
-4756
-1143
-1346
-4259
-311
-1008
-4176
-748
-1627
-592
-1066
-341
 3004
 3105
 197
@@ -7940,39 +7996,43 @@ Arbeitsort
 312
 1214
 119
-709 *
+709
 1215
 4208
 2480
 3972
+883
+6069
+2833
+2556
+6035
+5019
+1102
+2336
+3274
+3763
+3763
+4209
+5799
+5222
+227
+3275
+3615
+2953
+6248
+4319
+907
+5728
+938
+1216
+3640
+3789
+3789
 
-Schlosswil
-Schluein
-Schmerikon
-Schmiedrued
-Schmitten (FR)
-Schmitten (GR)
-Schneisingen
-Schnottwil
-Schöfflisdorf
-Schöftland
-Schönenberg (ZH)
-Schönenbuch
-Schönengrund
-Schönenwerd
-Schongau
-Schönholzerswilen
-Schötz
-Schübelbach
-Schupfart
-Schüpfen
-Schüpfheim
-Schwaderloch
-Schwadernau
-Schwanden (GL)
-Schwanden bei Brienz
-Schwarzenberg
-Schwarzhäusern
+50
+
+Arbeitsort
+
 Schwellbrunn
 Schwende
 Schwerzenbach
@@ -7982,39 +8042,52 @@ Seeberg
 Seedorf (BE)
 Seedorf (UR)
 Seegräben
+*
 Seehof
 Seelisberg
 Seengen
 Seewen
 Seewis im Prättigau
+Seftigen
+*
+Selkingen
+Seltisberg
+Selzach
+Sembrancher
+Sementina
+Sempach
+Semsales
+Sennwald
+Sent
+A * Sent-Suren
+Seon
+Servion
+Sessa
+Seuzach
+Sevelen
+*
+Siat
+Siblingen
+Sierre
+Siglistorf
+Signau
+Signy-Avenex
+Sigriswil
+Silenen
+Sils im Domleschg
+A * Sils im Engadin/Fex
+Sils im Engadin/Segl
 
-0
-0
-0
-0
-2
-2
-0
-0
-1
-0
-1
-3
-0
-3
-0
-0
-1
-1
-0
-2
-3
-0
-1
-1
-2
-1
-1
+Bundesrat und Bundesverwaltung
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
 0
 0
 4
@@ -8029,59 +8102,34 @@ Seewis im Prättigau
 0
 0
 0
+1
+2
+1
+2
+0
+3
+2
+0
+0
+2
+3
+1
+0
+0
+5
+2
+2
+0
+4
+0
+1
+2
+4
+0
+0
+7
+6
 
-883
-Seftigen
-6069 *
-Selkingen
-2833
-Seltisberg
-2556
-Selzach
-6035
-Sembrancher
-5019
-Sementina
-1102
-Sempach
-2336
-Semsales
-3274
-Sennwald
-3763
-Sent
-3763 A * Sent-Suren
-4209
-Seon
-5799
-Servion
-5222
-Sessa
-227
-Seuzach
-3275
-Sevelen
-3615 *
-Siat
-2953
-Siblingen
-6248
-Sierre
-4319
-Siglistorf
-907
-Signau
-5728
-Signy-Avenex
-938
-Sigriswil
-1216
-Silenen
-3640
-Sils im Domleschg
-3789 A * Sils im Engadin/Fex
-3789
-Sils im Engadin/Segl
 3790
 Silvaplana
 6009 *
@@ -8110,61 +8158,6 @@ Soglio
 Solothurn
 5322
 Someo
-
-Stufe
-1989
-
-1
-2
-1
-2
-0
-3
-2
-0
-0
-2
-3
-1
-0
-0
-5
-2
-2
-0
-4
-0
-1
-2
-4
-0
-0
-7
-6
-7
-4
-0
-6
-2
-1
-4
-0
-0
-0
-1
-2
-5
-0
-
-49
-
-172.220.111.31
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
 4446
 Sommeri
 3985
@@ -8217,49 +8210,24 @@ St. Moritz
 3787 A St. Moritz/Champfer
 6292
 St. Niklaus
-3930 *
-St. Peter
-3376
-St. Peterzell
-2303
-St. Silvester
-2304
-St. Ursen
-2041
-St-Aubin (FR)
-6414
-St-Aubin-Sauges
-5535
-St-Barthélemy (VD)
-5727
-St-Cergue
-5727 A St-Cergue/La Cure
-5685
-St-Cierges
-5434
-St-George
-6155
-St-Gingolph
-443
-St-Imier
-6245 *
-St-Jean
-
-50
-
-Bundesrat und Bundesverwaltung
 
 Stufe
 1989
 
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
+7
+4
+0
+6
+2
+1
+4
+0
+0
+0
+1
+2
+5
+0
 0
 1
 0
@@ -8287,139 +8255,6 @@ Stufe
 12
 8
 3
-2
-0
-0
-0
-0
-2
-0
-3
-3
-1
-0
-2
-2
-2
-
-5888
-St-Légier-la-Chiésaz
-3
-6246
-St-Léonard
-2
-5435
-St-Livres
-0
-6247 *
-St-Luc
-2
-2335
-St-Martin (FR)
-1
-2
-6087
-St-Martin (VS)
-6217
-St-Maurice
-2
-5646
-St-Prex
-3
-5610
-St-Saphorin (Lavaux)
-0
-6509
-St-Sulpice (NE)
-0
-5648
-St-Sulpice (VD)
-6
-6804
-St-Ursanne
-0
-3844 A * Sta. Maria
-5
-im M./ Umbrail
-3844 *
-Sta. Maria im Münstertal 4
-3810 *
-Sta. Maria in Calanca
-1
-5266
-Stabio
-1
-100
-Stadel
-0
-158
-Stäfa
-5
-4284
-Staffelbach
-0
-6293
-Stalden (VS)
-1
-6294
-Staldenried
-0
-13
-Stallikon
-3
-3775 *
-Stampa
-2
-3775 A Stampa-Maloja
-4
-1509
-Stans
-2
-1510
-Stansstad
-2
-2584
-Starrkirch-Wil
-4
-4210
-Staufen
-0
-4864
-Steckborn
-2
-939
-Steffisburg
-7
-6200
-Steg
-0
-1
-4260
-Stein (AG)
-3005
-Stein (AR)
-0
-3356
-Stein (Toggenburg)
-0
-2964
-Stein am Rhein
-2
-3217
-Steinach
-2
-1373
-Steinen
-2
-1374
-Steinerberg
-0
-6070 *
-Steinhaus
-2
-1708
-Steinhausen
-4
 
 172.220.111.31
 
@@ -8428,10 +8263,142 @@ Bundespersonalverordnung. V des EFD
 Gemeinde
 Nr.
 
+3930
+3376
+2303
+2304
+2041
+6414
+5535
+5727
+5727
+5685
+5434
+6155
+443
+6245
+5888
+6246
+5435
+6247
+2335
+6087
+6217
+5646
+5610
+6509
+5648
+6804
+3844
+3844
+3810
+5266
+100
+158
+4284
+6293
+6294
+13
+3775
+3775
+1509
+1510
+2584
+
+*
+
 Arbeitsort
 
 Stufe
 1989
+
+St. Peter
+2
+St. Peterzell
+0
+St. Silvester
+0
+St. Ursen
+0
+St-Aubin (FR)
+0
+St-Aubin-Sauges
+2
+St-Barthélemy (VD)
+0
+3
+St-Cergue
+A St-Cergue/La Cure
+3
+St-Cierges
+1
+0
+St-George
+St-Gingolph
+2
+St-Imier
+2
+*
+St-Jean
+2
+St-Légier-la-Chiésaz
+3
+St-Léonard
+2
+St-Livres
+0
+*
+St-Luc
+2
+St-Martin (FR)
+1
+2
+St-Martin (VS)
+St-Maurice
+2
+St-Prex
+3
+St-Saphorin (Lavaux)
+0
+St-Sulpice (NE)
+0
+St-Sulpice (VD)
+6
+St-Ursanne
+0
+A * Sta. Maria
+5
+im M./ Umbrail
+*
+Sta. Maria im Münstertal 4
+*
+Sta. Maria in Calanca
+1
+Stabio
+1
+Stadel
+0
+Stäfa
+5
+Staffelbach
+0
+Stalden (VS)
+1
+Staldenried
+0
+Stallikon
+3
+*
+Stampa
+2
+A Stampa-Maloja
+4
+Stans
+2
+Stansstad
+2
+Starrkirch-Wil
+4
 
 Gemeinde
 Nr.
@@ -8441,30 +8408,61 @@ Arbeitsort
 Stufe
 1989
 
+4210
+4864
+939
+6200
+4260
+3005
+3356
+2964
+3217
+1373
+1374
+6070 *
+1708
 101
 179
 4041
 2919
 4606
 358
-3504
+3504 *
 4116
 4285
 749
 2499
 2532
-3695
+3695 *
 4012
 4510
 5501
 4178
 957
-3540
-3600
+3540 *
+3600 *
 1103
-3744
+3744 *
 750
+2306
+4077
+625
+4696
+3733
 
+Staufen
+Steckborn
+Steffisburg
+Steg
+Stein (AG)
+Stein (AR)
+Stein (Toggenburg)
+Stein am Rhein
+Steinach
+Steinen
+Steinerberg
+Steinhaus
+Steinhausen
 Steinmaur
 Sternenberg
 Stetten (AG)
@@ -8488,7 +8486,25 @@ Surcuolm
 Sursee
 Susch
 Sutz-Lattrigen
+Tafers
+Tägerig
+Tägertschi
+Tägerwilen
+Tamins
 
+0
+2
+7
+0
+1
+0
+0
+2
+2
+2
+0
+2
+4
 1
 0
 0
@@ -8512,43 +8528,41 @@ Sutz-Lattrigen
 5
 2
 4
-
-Tafers
-Tägerig
-Tägertschi
-Tägerwilen
-Tamins
-Tannay
-Tarasp
-Täsch
-Täuffelen
-Tavannes
-Tecknau
-Tegerfelden
-Tegna
-Tenero-Contra
-Tenna
-Tenniken
-Tentlingen
-
 1
 1
 1
 4
 1
-3
-2
-2
-3
-1
-1
-0
-1
-4
-3
-0
-0
 
+51
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+5729
+3745 *
+6295
+751
+713
+2862
+4320
+5130
+5131
+3652 *
+2863
+2307
 6010
 5226
 3024
@@ -8578,19 +8592,19 @@ Tentlingen
 5227
 5889
 2154
-958
-446
-3641 *
-2973
-6510
-500
-5730
-5267
-2226
-1104
-6142 *
-2500
 
+Tannay
+Tarasp
+Täsch
+Täuffelen
+Tavannes
+Tecknau
+Tegerfelden
+Tegna
+Tenero-Contra
+Tenna
+Tenniken
+Tentlingen
 Termen
 Tesserete
 Teufen (AR)
@@ -8620,19 +8634,19 @@ Törbel
 Torricella-Taverne
 La Tour-de-Peilz
 La Tour-de-Trême
-Trachselwald
-Tramelan
-Trans
-Trasadingen
-Travers
-Treiten
-Trélex
-Tremona
-Treyvaux
-Triengen
-Trient
-Trimbach
 
+3
+2
+2
+3
+1
+1
+0
+1
+4
+3
+0
+0
 1
 1
 3
@@ -8662,6 +8676,94 @@ Trimbach
 2
 7
 6
+
+958
+Trachselwald
+446
+Tramelan
+3641 *
+Trans
+2973
+Trasadingen
+6510
+Travers
+500
+Treiten
+5730
+Trélex
+5267
+Tremona
+2226
+Treyvaux
+1104
+Triengen
+6142 *
+Trient
+2500
+Trimbach
+3945
+Trimmis
+3734
+Trin
+3025
+Trogen
+6641
+Troinex
+6156
+Troistorrents
+6156 A * Troistorrents/Morgins
+908
+Trub
+909
+Trubschachen
+40
+Trüllikon
+3987
+Trun
+41
+Truttikon
+3669 *
+Tschappina
+3915 *
+Tschiertschen
+3845 *
+Tschierv
+3753 *
+Tschlin
+3753 A * Tschlin-Martina/Strada
+501
+Tschugg
+3218
+Tübach
+1347
+Tuggen
+3986
+Tujetsch
+3986 A * Tujetsch/Rueras
+3986 B * Tujetsch/
+Tscharmut-Selva
+228
+Turbenthal
+4042
+Turgi
+6114
+Turtmann
+752
+Tüscherz-Alfermée
+753
+Twann
+1067
+Udligenswil
+2308
+Ueberstorf
+
+52
+
+Arbeitsort
+
+Stufe
+1989
+
 2
 1
 3
@@ -8674,51 +8776,6 @@ Trimbach
 1
 4
 5
-
-*
-
-*
-
-*
-*
-*
-
-2306
-4077
-625
-4696
-3733
-5729
-3745 *
-6295
-751
-713
-2862
-4320
-5130
-5131
-3652 *
-2863
-2307
-
-51
-
-172.220.111.31
-
-Gemeinde
-Nr.
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
 1
 0
 2
@@ -8741,48 +8798,34 @@ Stufe
 2
 3
 3
+0
+4
+0
+4
+5
+1
+0
 
-228
-4042
-6114
-752
-753
+172.220.111.31
 
-Trimmis
-Trin
-Trogen
-Troinex
-Troistorrents
-A * Troistorrents/Morgins
-Trub
-Trubschachen
-Trüllikon
-Trun
-Truttikon
-*
-Tschappina
-*
-Tschiertschen
-*
-Tschierv
-*
-Tschlin
-A * Tschlin-Martina/Strada
-Tschugg
-Tübach
-Tuggen
-Tujetsch
-A * Tujetsch/Rueras
-B * Tujetsch/
-Tscharmut-Selva
-Turbenthal
-Turgi
-Turtmann
-Tüscherz-Alfermée
-Twann
+Bundespersonalverordnung. V des EFD
 
-1067
-2308
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
 943
 4179
 4286
@@ -8793,33 +8836,6 @@ Twann
 1144
 1145
 248
-
-Udligenswil
-Ueberstorf
-Uebeschi
-Ueken
-Uerkheim
-Uesslingen
-Uetendorf
-Uetikon am See
-Uezwil
-Uffikon
-Ufhusen
-Uitikon
-
-1
-0
-2
-0
-0
-0
-4
-5
-0
-0
-0
-7
-
 6071 *
 4118
 1709
@@ -8850,7 +8866,18 @@ Uitikon
 552
 3339
 3408
+5268
 
+Uebeschi
+Ueken
+Uerkheim
+Uesslingen
+Uetendorf
+Uetikon am See
+Uezwil
+Uffikon
+Ufhusen
+Uitikon
 Ulrichen
 Umiken
 Unterägeri
@@ -8881,7 +8908,18 @@ Uttwil
 Utzenstorf
 Uznach
 Uzwil
+Vacallo
 
+2
+0
+0
+0
+4
+5
+0
+0
+0
+7
 2
 2
 2
@@ -8912,8 +8950,8 @@ Uzwil
 1
 2
 2
+4
 
-5268
 5228
 6157
 6485
@@ -8923,69 +8961,6 @@ Uzwil
 5763
 5764
 3603
-
-Vacallo
-4
-1
-Vaglio
-Val-d’Illiez
-2
-Valangin
-0
-Valchava
-3
-Valcolla
-1
-Valeyres-sous-Montagny 0
-0
-Valeyres-sous-Rances
-Vallorbe
-2
-Vals
-2
-
-3945
-3734
-3025
-6641
-6156
-6156
-908
-909
-40
-3987
-41
-3669
-3915
-3845
-3753
-3753
-501
-3218
-1347
-3986
-3986
-3986
-
-52
-
-Arbeitsort
-
-Bundesrat und Bundesverwaltung
-
-0
-4
-0
-4
-5
-
-172.220.111.31
-
-Bundespersonalverordnung. V des EFD
-
-Gemeinde
-Nr.
-
 6642
 6116
 5731
@@ -8993,15 +8968,15 @@ Nr.
 5765
 2155
 3506
-3506
-3506
+3506 A
+3506 B
 359
 4120
 6806
 6249
-5132
+5132 *
 6726
-6088
+6088 *
 5230
 6219
 6643
@@ -9018,246 +8993,227 @@ Nr.
 5891
 5231
 5732
-3776
-3776
-6727
-5234
-3604
-3605
-5235
-2279
-2109
 
-Arbeitsort
-
+Vaglio
+1
+Val-d’Illiez
+2
+Valangin
+0
+Valchava
+3
+Valcolla
+1
+Valeyres-sous-Montagny 0
+Valeyres-sous-Rances
+0
+Vallorbe
+2
+Vals
+2
 Vandoeuvres
+9
 Varen
+0
 Le Vaud
+0
 Vauffelin
+1
 Vaulion
+0
 Vaulruz
+0
 Vaz/Obervaz
-A Vaz/Lenzerheide/Lai
-B Vaz/Valbella/Vaz
+2
+Vaz/Lenzerheide/Lai
+4
+Vaz/Valbella/Vaz
+4
 Vechigen
+6
+0
 Veltheim (AG)
 Vendlincourt
+0
 Venthône
-*
+0
 Vergeletto
+1
 Vermes
-*
+0
 Vernamiège
+2
 Vernate
+1
 Vernayaz
+0
 Vernier
+13
 Vérossaz
+0
 Les Verrières
+1
 Verscio
+1
 Versoix
+9
 Vétroz
+0
 Vevey
+7
 Vex
+0
 Veyras
+0
 Veyrier
+13
+2
 Veysonnaz
 Veytaux
+3
 Vezia
+3
 Vich
-Vicosoprano
-A * Vicosoprano-Casaccia
-Vicques
-Viganello
-*
-Vignogn
-Villa (GR)
-Villa Luganese
-Villarepos
-Villarimboud
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-9
 0
-0
-1
-0
-0
-2
-4
-4
-6
-0
-0
-0
-1
-0
-2
-1
-0
-13
-0
-1
-1
-9
-0
-7
-0
-0
-13
-2
-3
-3
-0
-0
-3
-0
-10
-2
-2
-1
-0
-0
-
-5570
-5537
-5651
-2228
-5538
-2111
-5414
-448
-5612
-4121
-4080
-4122
-3297
-502
-6158
-5134
-6297
-6298
-6251
-1068
-199
-6036
-4287
-1348
-6159
-3606 *
-2160
-5539
-5692
-5503
-5653
-2113
-2231
-5803
-5654
-
-Villars-Burquin
-0
-Villars-le-Terroir
-1
-Villars-Ste-Croix
-1
-Villars-sur-Glâne
-5
-Villars-Tiercelin
-1
-Villaz-St-Pierre
-0
-Villeneuve (VD)
-3
-Villeret
-1
-Villette (Lavaux)
-4
-Villigen
-3
-Villmergen
-2
-Villnachern
-0
-Vilters
-2
-Vinelz
-0
-Vionnaz
-0
-Vira (Gambarogno)
-1
-Visp
-3
-2
-Visperterminen
-Vissoie
-2
-Vitznau
-1
-Volketswil
-6
-Vollèges
-0
-Vordemwald
-1
-Vorderthal
-0
-Vouvry
-1
-Vrin
-3
-Vuadens
-1
-Vuarrens
-0
-Vucherens
-1
-Vufflens-la-Ville
-2
-Vufflens-le-Château
-1
-Vuisternens-devant-Rom. 0
-Vuisternens-en-Ogoz
-0
-Vulliens
-0
-Vullierens
-0
-
-946
-142
-4873
-651
-854
-
-Wachseldorn
-Wädenswil
-Wagenhausen
-Wahlen
-Wahlern
-
-1
-6
-0
-1
-3
 
 53
 
 172.220.111.31
 
+Gemeinde
+Nr.
+
+Arbeitsort
+
 Bundesrat und Bundesverwaltung
 
+Stufe
+1989
+
+3776
+Vicosoprano
+0
+3776 A * Vicosoprano-Casaccia
+3
+6727
+Vicques
+0
+5234
+Viganello
+10
+2
+3604 *
+Vignogn
+3605
+Villa (GR)
+2
+5235
+Villa Luganese
+1
+0
+2279
+Villarepos
+2109
+Villarimboud
+0
+5570
+Villars-Burquin
+0
+1
+5537
+Villars-le-Terroir
+5651
+Villars-Ste-Croix
+1
+2228
+Villars-sur-Glâne
+5
+5538
+Villars-Tiercelin
+1
+2111
+Villaz-St-Pierre
+0
+5414
+Villeneuve (VD)
+3
+448
+Villeret
+1
+5612
+Villette (Lavaux)
+4
+4121
+Villigen
+3
+2
+4080
+Villmergen
+4122
+Villnachern
+0
+3297
+Vilters
+2
+502
+Vinelz
+0
+6158
+Vionnaz
+0
+5134
+Vira (Gambarogno)
+1
+3
+6297
+Visp
+6298
+Visperterminen
+2
+6251
+Vissoie
+2
+1068
+Vitznau
+1
+199
+Volketswil
+6
+6036
+Vollèges
+0
+1
+4287
+Vordemwald
+1348
+Vorderthal
+0
+6159
+Vouvry
+1
+3606 *
+Vrin
+3
+2160
+Vuadens
+1
+5539
+Vuarrens
+0
+5692
+Vucherens
+1
+5503
+Vufflens-la-Ville
+2
+5653
+Vufflens-le-Château
+1
+2113
+Vuisternens-devant-Rom. 0
+
+54
+
 Gemeinde
 Nr.
 
@@ -9266,14 +9222,14 @@ Arbeitsort
 Stufe
 1989
 
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
+2231
+5803
+5654
+946
+142
+4873
+651
+854
 1710
 3036
 120
@@ -9307,15 +9263,15 @@ Stufe
 1146
 3316
 4262
-1069
-102
-4946
-251
-180
-2429
-394
-2865
 
+Vuisternens-en-Ogoz
+Vulliens
+Vullierens
+Wachseldorn
+Wädenswil
+Wagenhausen
+Wahlen
+Wahlern
 Walchwil
 Wald (AR)
 Wald (ZH)
@@ -9349,15 +9305,15 @@ Wattwil
 Wauwil
 Weesen
 Wegenstetten
-Weggis
-Weiach
-Weinfelden
-Weiningen (ZH)
-Weisslingen
-Welschenrohr
-Wengi
-Wenslingen
 
+0
+0
+0
+1
+6
+0
+1
+3
 2
 1
 1
@@ -9391,15 +9347,32 @@ Wenslingen
 0
 1
 0
-1
-0
-2
-5
-0
-0
-1
-0
 
+172.220.111.31
+
+Bundespersonalverordnung. V des EFD
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+1069
+102
+4946
+251
+180
+2429
+394
+2865
 1009
 4045
 14
@@ -9433,15 +9406,15 @@ Wenslingen
 230 A
 230 B
 230 C
-230 D
-2501
-2502
-4322
-3204
-2481
-4181
-4082
 
+Weggis
+Weiach
+Weinfelden
+Weiningen (ZH)
+Weisslingen
+Welschenrohr
+Wengi
+Wenslingen
 Werthenstein
 Wettingen
 Wettswil am Albis
@@ -9475,15 +9448,15 @@ Winterthur
 Winterthur-Oberseen
 Winterthur-Reutlingen
 Winterthur-Sennhof
-Winterthur-Stadel
-Winznau
-Wisen (SO)
-Wislikofen
-Wittenbach
-Witterswil
-Wittnau
-Wohlen (AG)
 
+1
+0
+2
+5
+0
+0
+1
+0
 2
 7
 3
@@ -9517,127 +9490,77 @@ Wohlen (AG)
 6
 6
 5
-6
-4
-0
-0
-5
-3
-0
-4
 
-54
-
-172.220.111.31
-
-Bundespersonalverordnung. V des EFD
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
-Stufe
-1989
-
-Gemeinde
-Nr.
-
-Arbeitsort
-
+230 D Winterthur-Stadel
+2501
+Winznau
+2502
+Wisen (SO)
+4322
+Wislikofen
+3204
+Wittenbach
+2481
+Witterswil
+4181
+Wittnau
+4082
+Wohlen (AG)
 360
-4046
-1511
-3038
-4182
-2408
-1107
-1323
-627
-627 A
-755
-2309
-4791
-4047
-4048
-345
-424
-960
-
 Wohlen bei Bern
+4046
 Wohlenschwil
+1511
 Wolfenschiessen
+3038
 Wolfhalden
+4182
 Wölflinswil
+2408
 Wolfwil
+1107
 Wolhusen
+1323
 Wollerau
+627
 Worb
-Worb-Rüfenacht
+627 A Worb-Rüfenacht
+755
 Worben
+2309
 Wünnewil-Flamatt
+4791
 Wuppenau
+4047
 Würenlingen
+4048
 Würenlos
+345
 Wynau
+424
 Wynigen
+960
 Wyssachen
-
-8
-0
-0
-0
-0
-0
-2
-2
-6
-8
-2
-5
-0
-3
-5
-0
-1
-1
-
 5655
-5938
-5939
-5415
-
 Yens
+5938
 Yverdon-les-Bains
+5939
 Yvonand
+5415
 Yvorne
-
-1
-6
-1
-0
-
 628
-2868
-4183
-4263
-1150
-231
-
 Zäziwil
+2868
 Zeglingen
+4183
 Zeihen
+4263
 Zeiningen
+1150
 Zell (LU)
+231
 Zell (ZH)
-
-2
-0
-0
-0
-0
-2
-
 6299 *
 Zeneggen
 6300
@@ -9647,60 +9570,102 @@ Zernez
 3746 A * Zernez-la Drossa
 4147
 Zetzwil
-2834
-Ziefen
-4518
-Zihlschlacht
-887
-Zimmerwald
-3947
-Zizers
-4289
-Zofingen
-361
-Zollikofen
-161
-Zollikon
-2534
-Zuchwil
-4083
-Zufikon
-1711
-Zug
-1711 A Zug-Oberwil
-2622
-Zullwil
-160
-Zumikon
-2869
-Zunzgen
-3791
-Zuoz
-253
-Zürich
-4323
-Zurzach
-4264
-Zuzgen
-557
-Zuzwil (BE)
-3426
-Zuzwil (SG)
-794
-Zweisimmen
-652
-Zwingen
-6011 *
-Zwischbergen
 
 Stufe
 1989
 
+6
+4
+0
+0
+5
+3
+0
+4
+8
+0
+0
+0
+0
+0
+2
+2
+6
+8
+2
+5
+0
+3
+5
+0
+1
+1
+1
+6
+1
+0
+2
+0
+0
+0
+0
+2
 2
 6
 4
 5
 0
+
+55
+
+172.220.111.31
+
+Bundesrat und Bundesverwaltung
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+Gemeinde
+Nr.
+
+Arbeitsort
+
+Stufe
+1989
+
+2834
+4518
+887
+3947
+4289
+361
+161
+2534
+4083
+1711
+1711 A
+2622
+160
+
+Ziefen
+Zihlschlacht
+Zimmerwald
+Zizers
+Zofingen
+Zollikofen
+Zollikon
+Zuchwil
+Zufikon
+Zug
+Zug-Oberwil
+Zullwil
+Zumikon
+
 0
 0
 1
@@ -9714,6 +9679,29 @@ Stufe
 4
 0
 6
+
+2869
+3791
+253
+4323
+4264
+557
+3426
+794
+652
+6011 *
+
+Zunzgen
+Zuoz
+Zürich
+Zurzach
+Zuzgen
+Zuzwil (BE)
+Zuzwil (SG)
+Zweisimmen
+Zwingen
+Zwischbergen
+
 2
 5
 13
@@ -9724,12 +9712,6 @@ Stufe
 6
 1
 5
-
-55
-
-172.220.111.31
-
-Bundesrat und Bundesverwaltung
 
 Teil 2
 Ortszuschlag für verlegte Betriebe oder Betriebsteile
@@ -9814,7 +9796,7 @@ Der Zuschlag beträgt pro Jahr für Kinder bis zu 12 Jahren 1099 Franken. Für K
 
 Bundesrat und Bundesverwaltung
 
-Anhang 288
+Anhang 294
 (Art. 51b Abs. 1)
 
 Tarifliste für die Vergütung von Kosten
@@ -9848,7 +9830,7 @@ unter 4 600
 95
 100
 
-88
+94
 
 58
 
