@@ -3,296 +3,320 @@ jurisdiction: "VS"
 number: "400.100"
 title: "Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/95251/de"
+version: "2015-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.100/versions/1224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18849"
-format: "pdf"
+format: "lexwork"
 ---
 
 400.100
--1-
 
-Reglement
-über die Gewährung von diversen Beiträgen
-aufgrund des Gesetzes über das öffentliche
-Unterrichtswesen
-vom 13. Januar 1988
+Reglement<br>über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen
+
+vom 13.01.1988 (Stand 01.08.2015)
+
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 120, 120bis, 120ter und 130 des Gesetzes vom 16. Mai
-1986 zur Einfügung von Organisationsbestimmungen über die
-Orientierungsschule in das Gesetz vom 4. Juli 1962 über das öffentliche
-Unterrichtswesen;
-eingesehen den Artikel 38 des Dekretes vom 25. Juni 1986 über die Hilfs- und
-Sonderschulen;
-eingesehen das Gesetz über die Massnahmen zugunsten der Behinderten vom
-12. Mai 1978;
+
+eingesehen die Artikel 120, 120a, 120b und 130 des Gesetzes vom 16. Mai 1986 zur Einfügung von Organisationsbestimmungen über die Orientierungsschule in das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+
+eingesehen den Artikel 38 des Dekretes über die Hilfs- und Sonderschulen vom 25. Juni 1986;
+
+eingesehen das Gesetz über die Massnahmen zugunsten der Behinderten vom 12. Mai 1978;
+
 auf Antrag des Erziehungsdepartementes,
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-Art. 1 1
-Zweck und Anwendungsbereich
-Das vorliegende Reglement bestimmt die finanziellen Leistungen des Staates
-aufgrund des Gesetzes vom 4. Juli 1962 über das öffentliche
-Unterrichtswesen.
-Art. 2 1
-Drittleistungen
-Die Gewährung eines Beitrages setzt grundsätzlich eine angemessene
-Leistung von seiten einer öffentlichen oder privaten Stelle voraus.
-Art. 3
-Gesuch
-Jedes Beitragsgesuch muss ausreichend begründet sein und dem
-Erziehungsdepartement (nachfolgend Departement genannt) vor der
-Ausführung der geplanten Massnahmen mit den notwendigen Unterlagen
-eingereicht werden.
-Art. 4
-Genehmigte Aufwendungen, Belege
-Die Subventionsbeiträge werden nur auf den vom Departement anerkannten
-und genehmigten Aufwendungen ausgerichtet.
-Zur Auszahlung sind die quittierten oder mit Quittungen versehenen
-Originalrechnungen vorzulegen.
+# 1 Allgemeine Bestimmungen
 
-400.100
--2Art. 5
+###### Art. 1 Zweck und Anwendungsbereich
 
-1
+<sup>1</sup> Das vorliegende Reglement bestimmt die finanziellen Leistungen des Staates aufgrund des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962. \*
 
-Verjährung
+###### Art. 2 \* Drittleistungen
 
-1
+<sup>1</sup> Die Gewährung eines Beitrages setzt grundsätzlich eine angemessene Leistung von seiten einer öffentlichen oder privaten Stelle voraus.
 
-Forderungen aus Subventionen verjähren nach Ablauf von fünf Jahren seit
-ihrer Fälligkeit.
-2
-Der Anspruch auf Rückerstattung von Subventionen verjährt ein Jahr,
-nachdem die verfügende oder den Vertrag abschliessende Behörde vom
-Rechtsgrund des Anspruchs Kenntnis erhalten hat, in jedem Falle aber zehn
-Jahre nach der Entstehung des Anspruches auf Rückerstattung.
-3
-Hat der Empfänger die in Artikel 26 Absatz 5 des Subventionsgesetzes vom
-13. November 1995 vorgeschriebene Meldung unterlassen und ist für ein
-Objekt eine zehn Jahre überschreitende Verwendungsdauer festgelegt, so
-endet die absolute Verjährungsfrist mit Ablauf der Verwendungsdauer,
-frühestens jedoch zehn Jahre nach der Entstehung des Anspruches auf
-Rückerstattung.
-4
-Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das
-Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
-Art. 6
-Weisungen und Richtlinien
-Die Einhaltung der sachbezüglichen Weisungen und Richtlinien des
-Departementes sind jeweils Voraussetzung zur Erlangung eines
-Kantonsbeitrages.
+###### Art. 3 Gesuch
 
-2. Für den Unterricht notwendige Lehrbücher, Apparate,
-Instrumente und allgemeines Unterrichtsmaterial
-Art. 7 1
+<sup>1</sup> Jedes Beitragsgesuch muss ausreichend begründet sein und dem Erziehungsdepartement (nachfolgend: Departement) vor der Ausführung der geplanten Massnahmen mit den notwendigen Unterlagen eingereicht werden.
 
-Für den Unterricht notwendige Lehrbücher, Apparate und
-Instrumente
-Die Gemeinde ist verantwortlich für die Anschaffung der im Programm der
-Primar- und Orientierungsschule vorgesehenen und für den Unterricht
-notwendigen Lehrbücher, Apparate und Instrumente.
-Art. 8
-Kostenaufteilung
-Die Kosten für Schulbücher sind nach Abzug des Kantonsbeitrags, von der
-Gemeinde zu tragen.
-Art. 9
-Unterrichtsmaterial, Unterrichtshilfen
-Das Unterrichtsmaterial und die Hilfsmittel für die Hand des Lehrers und den
-Unterricht werden gemäss Richtlinien des Departementes subventioniert.
+###### Art. 4 Genehmigte Aufwendungen - Belege
 
-3. Schülertransporte, Mahlzeiten und Unterkunft
-1. Schülertransporte
-Art. 10
-Grundsatz
-Wenn zeitliche oder örtliche Umstände es notwendig machen, sieht die
-Gemeinde, im vorherigem Einverständnis mit dem Departement, für Schüler
-des Kindergartens, der Primar- und Orientierungsschulen, die einen Schulweg
-von mehr als einer halben Stunde zu Fuss zurückzulegen haben, die
+<sup>1</sup> Die Subventionsbeiträge werden nur auf den vom Departement anerkannten und genehmigten Aufwendungen ausgerichtet.
 
-400.100
--3unentgeltliche Benützung von Transportmitteln für den Besuch der Schule
-und der Stützkurse ausserhalb des Stundenplanes vor (Stützunterricht und
-pädagogische Schülerhilfe)
-Art. 11 bis 13 1
-Aufgehoben
+<sup>2</sup> Zur Auszahlung sind die quittierten oder mit Quittungen versehenen Originalrechnungen vorzulegen.
 
-2. Schülermahlzeiten
-Art. 14 und 15 1
-Aufgehoben
-Art. 16
-Beteiligung der Eltern
-Der Anteil der Eltern soll grundsätzlich 30% der Auslagen für Mahlzeiten
-nicht übersteigen.
+###### Art. 5 \* Verjährung
 
-3. Unterkunft
-Art. 17 bis 19 1
-Aufgehoben
+<sup>1</sup> Forderungen aus Subventionen verjähren nach Ablauf von fünf Jahren seit ihrer Fälligkeit.
 
-4. Bibliotheken und Einrichtungen für besondere Räume
-1. Bibliotheken
-Art. 20
-Bau und Einrichtung
-Der Bau und die Einrichtung einer Schulbibliothek oder einer öffentlichen
-Bibliothek werden gleich wie die Schulbauten subventioniert.
-Schulbibliotheken sind nach Möglichkeit in die bestehenden Schulgebäude zu
-integrieren.
-Art. 21
-Betreuung der Schulbibliothek
-Die Verantwortung für die Schulbibliothek obliegt grundsätzlich einem von
-der zuständigen Schulkommission bestimmten Mitglied des Lehrkörpers, das
-für diese Tätigkeit, die in einem Pflichtenheft umschrieben wird, von
-Unterrichtsstunden entlastet wird. Eine Unterrichtsstunde entspricht
-grundsätzlich zwei Arbeitsstunden für die Bibliothek.
-Art. 22 1
-Aufgehoben
+<sup>2</sup> Der Anspruch auf Rückerstattung von Subventionen verjährt ein Jahr, nachdem die verfügende oder den Vertrag abschliessende Behörde vom Rechtsgrund des Anspruchs Kenntnis erhalten hat, in jedem Falle aber zehn Jahre nach der Entstehung des Anspruches auf Rückerstattung.
 
-2. Einrichtung von Sälen innerhalb der Schule
-Art. 23 1
-Aufgehoben
+<sup>3</sup> Hat der Empfänger die in Artikel 26 Absatz 5 des Subventionsgesetzes vom 13. November 1995 vorgeschriebene Meldung unterlassen und ist für ein Objekt eine zehn Jahre überschreitende Verwendungsdauer festgelegt, so endet die absolute Verjährungsfrist mit Ablauf der Verwendungsdauer, frühestens jedoch zehn Jahre nach der Entstehung des Anspruches auf Rückerstattung.
 
-400.100
--4-
+<sup>4</sup> Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
 
-5. Sprachaustausch und immersiver Unterricht
-Art. 24 1 Definition
-Sprachaustausche und immersiver Unterricht, wie sie in der Verordnung über
-die überregionalen Strukturen vorgesehen sind, können vom Staat
-subventioniert werden.
-Art. 25 bis 28 1
-Aufgehoben
+###### Art. 6 Weisungen und Richtlinien
 
-6. Beaufsichtigtes Studium und Kurse
-1. Beaufsichtigtes Studium
-Art. 29 1
-Aufgehoben
+<sup>1</sup> Die Einhaltung der sachbezüglichen Weisungen und Richtlinien des Departementes sind jeweils Voraussetzung zur Erlangung eines Kantonsbeitrages.
 
-2. Begleitendes Studium und Stützkurs ausserhalb des
-Stundenplanes
-Art. 30 1
-Für die obligatorische Schulzeit entsprechen das begeleitete Studium und die
-Stützkurse ausserhalb der Klasse dem Gesetz über den Anteil der Gemeinden
-an den Gehältern des Lehrpersonals der obligatorischen Schulzeit und an den
-Betriebsausgaben der sonderpädagogischen Einrichtungen. Für die übrigen
-Stufen übernimmt der Staat die damit verbundenen Kosten vollständig. Das
-beaufsichtigte Studium wird vollständig von den Gemeinden abgedeckt.
+# 2 Für den Unterricht notwendige Lehrbücher, Apparate, Instrumente und allgemeines Unterrichtsmaterial \*
 
-3. Ferien- und Sommerkurse
-Art. 31 und 32 1
-Aufgehoben
+###### Art. 7 \* Für den Unterricht notwendige Lehrbücher, Apparate und Instrumente
 
-4. Religiöse Tätigkeiten
-Art. 33 bis 35 1
-Aufgehoben
+<sup>1</sup> Die Gemeinde ist verantwortlich für die Anschaffung der im Programm der Primar- und Orientierungsschule vorgesehenen und für den Unterricht notwendigen Lehrbücher, Apparate und Instrumente.
 
-7. Wissenschaftliche, künstlerische und literarische Aktivitäten
-Art. 36
-Zweck
-Zur Förderung der literarischen, kulturellen und bildungspolitischen
-Tätigkeiten im Kanton kann der Staat den Gemeinden, Gesellschaften und
-Vereinigungen mit wissenschaftlichem, künstlerischem oder literarischem
-Zweck Beiträge ausrichten.
+###### Art. 8 Kostenaufteilung
 
-400.100
--5Art. 37
-Beiträge
-Der Kantonsbeitrag wird in jedem einzelnen Fall durch das Departement
-festgelegt. Er berücksichtigt die kulturelle und wissenschaftliche Bedeutung
-der Tätigkeit und trägt der wirtschaftlichen Lage des Gesuchstellers
-Rechnung.
+<sup>1</sup> Die Kosten für Schulbücher sind nach Abzug des Kantonsbeitrags, von der Gemeinde zu tragen.
 
-8. Studentenheime
-Art. 38
-Zweck
-Um den Zugang zu den Mittelschulen, zu den Schulen im Sinne der Artikel 58
-bis 61 des Berufsbildungsgesetzes und zu den Hochschulen zu erleichtern,
-kann der Staat an bestehende Studentenheime im oder ausserhalb des Kantons
-Beiträge ausrichten.
-Wenn die Umstände es rechtfertigen, kann er selbst solche Heime errichten.
-Art. 39
-Beiträge
-Der Beitrag an die bestehenden Heime wird durch den Staatsrat festgelegt.
-Art. 40
-Errichtung von Heimen
-Mit Rücksicht auf die finanzielle Tragweite eines solchen Unternehmens
-bildet die Errichtung von Studentenheimen ausserhalb oder im Kanton
-Gegenstand eines grossrätlichen Dekretes.
+###### Art. 9 Unterrichtsmaterial - Unterrichtshilfen
 
-9. Behinderte Kinder
-Art. 41
-Zweck
-Anstalten, welche Schüler im Kinderschulalter und schulpflichtigen Alter
-aufnehmen, die körperlich, geistig oder charakterlich behindert sind, werden
-vom Staat subventioniert, sobald sie als Einrichtungen öffentlichen Nutzens
-anerkannt sind.
-Art. 42
-Anerkennung
-Um anerkannt zu werden, muss sich die Anstalt durch ihren Zweck, die Zahl
-der ihrer Obhut anvertrauten Schüler und durch die Wirkungskraft ihrer Lehrund
-Erziehungsmethoden
-und
-der
-von
-ihr
-getroffenen
-Wiedereingliederungsmassnahmen rechtfertigen.
-Sie muss über Lehrkräfte verfügen, welche die ihrer besonderen Aufgabe
-entsprechenden Fähigkeiten und die notwendige Ausbildung besitzen und alle
-Gewähr für die Unterkunft und Pflege der Schüler bieten.
-Art. 43
-Beitrag
-Die Anstalten, welche die obgenannten Bedingungen erfüllen, werden vom
-Staat subventioniert.
-Dieser Beitrag umfasst den Bau und die Errichtung der Räumlichkeiten, den
-Ankauf der für den Unterricht und die Umschulung notwendigen Bücher,
-Apparate und Instrumente, sowie die Schaffung und den Unterhalt der
-Schulbibliotheken. Er berücksichtigt dabei die Bedeutung der Anstalt und ihre
-eigenen finanziellen Mittel.
+<sup>1</sup> Das Unterrichtsmaterial und die Hilfsmittel für die Hand des Lehrers und den Unterricht werden gemäss Richtlinien des Departementes subventioniert.
 
-400.100
--61
+# 3 Schülertransporte, Mahlzeiten und Unterkunft
 
-Art. 44
-Aufgehoben
-Art. 45
-Vertrag
-Der Staat kann mit öffentlichen oder privaten Gemeinschaften oder mit
-Privatpersonen Verträge abschliessen, um die Ausbildung behinderter Kinder
-im Sinne des gegenwärtigen Reglementes zu ermöglichen.
+## 3.1 Schülertransporte
 
-10. Höhe der Grundbeiträge
-Art. 46 1 Subventionsansatz
-Der vom Staat in Anwendung dieses Reglements gewährte Grundbeitrag
-beträgt 30 Prozent.
+###### Art. 10 Grundsatz
 
-11. Schlussbestimmungen
-Art. 47
-Aufhebung
-Mit dem Inkrafttreten dieses Reglementes ist das Reglement vom 29. Mai
-1974 über die Gewährung von diversen Beiträgen aufgrund des Gesetzes vom
-4. Juli 1962 über das öffentliche Unterrichtswesen aufgehoben.
-Es werden im weiteren alle diesem Reglement zuwiderlaufenden
-Ausführungsbestimmungen aufgehoben.
-Art. 48
-Inkrafttreten
-Der Staatsrat setzt das Inkrafttreten dieses Reglementes fest. Das
-Erziehungsdepartement ist mit seinem Vollzug beauftragt.
-So beschlossen im Staatsrat, in Sitten, den 13. Januar 1988.
-Der Präsident des Staatsrates: Hans Wyer
-Der Staatskanzler: Gaston Moulin
-Genehmigt im Grossen Rate zu Sitten, am 29. Januar 1988.
-Titel und Änderungen
-1
+<sup>1</sup> Wenn zeitliche oder örtliche Umstände es notwendig machen, sieht die Gemeinde, im vorherigem Einverständnis mit dem Departement, für Schüler des 1. bis 8. Schuljahres und der Orientierungsschulen, die einen Schulweg von mehr als einer halben Stunde zu Fuss zurückzulegen haben, die unentgeltliche Benützung von Transportmitteln für den Besuch der Schule und der Stützkurse ausserhalb des Stundenplanes vor (Stützunterricht). \*
 
-Powered by TCPDF (www.tcpdf.org)
+###### Art. 11 \* …
 
-Änderung vom 21.12.2011
+###### Art. 12 \* …
 
-Veröffentlichung
-GS/VS 1988, 219
-Abl. Nr. 1/2012
+###### Art. 13 \* …
 
-Inkrafftreten
-1.01.1988
-1.01.2012
+## 3.2 Schülermahlzeiten
+
+###### Art. 14 \* …
+
+###### Art. 15 \* …
+
+###### Art. 16 Beteiligung der Eltern
+
+<sup>1</sup> Der Anteil der Eltern soll grundsätzlich 30 Prozent der Auslagen für Mahlzeiten nicht übersteigen.
+
+## 3.3 … \*
+
+###### Art. 17 \* …
+
+###### Art. 18 \* …
+
+###### Art. 19 \* …
+
+# 4 Bibliotheken und Einrichtungen für besondere Räume
+
+## 4.1 Bibliotheken
+
+###### Art. 20 Bau und Einrichtung
+
+<sup>1</sup> Der Bau und die Einrichtung einer Schulbibliothek oder einer öffentlichen Bibliothek werden gleich wie die Schulbauten subventioniert.
+
+<sup>2</sup> Schulbibliotheken sind nach Möglichkeit in die bestehenden Schulgebäude zu integrieren.
+
+###### Art. 21 Betreuung der Schulbibliothek
+
+<sup>1</sup> Die Verantwortung für die Schulbibliothek obliegt grundsätzlich einem von der zuständigen Schulkommission bestimmten Mitglied des Lehrkörpers, das für diese Tätigkeit, die in einem Pflichtenheft umschrieben wird, von Unterrichtsstunden entlastet wird. Eine Unterrichtsstunde entspricht grundsätzlich zwei Arbeitsstunden für die Bibliothek.
+
+###### Art. 22 \* …
+
+## 4.2 … \*
+
+###### Art. 23 \* …
+
+# 5 Sprachaustausch und immersiver Unterricht \*
+
+###### Art. 24 Definition
+
+<sup>1</sup> Sprachaustausche und immersiver Unterricht, wie sie in der Verordnung über die überregionalen Strukturen vorgesehen sind, können vom Staat subventioniert werden. \*
+
+###### Art. 25 \* …
+
+###### Art. 26 \* …
+
+###### Art. 27 \* …
+
+###### Art. 28 \* …
+
+# 6 Beaufsichtigtes Studium und Kurse
+
+## 6.1 … \*
+
+###### Art. 29 \* …
+
+## 6.2 Begleitendes Studium und Stützkurs ausserhalb des Stundenplanes
+
+###### Art. 30 \*
+
+<sup>1</sup> Für die obligatorische Schulzeit entsprechen das begeleitete Studium und die Stützkurse ausserhalb der Klasse dem Gesetz über den Anteil der Gemeinden an den Gehältern des Lehrpersonals der obligatorischen Schulzeit und an den Betriebsausgaben der sonderpädagogischen Einrichtungen. Für die übrigen Stufen übernimmt der Staat die damit verbundenen Kosten vollständig. Das beaufsichtigte Studium wird vollständig von den Gemeinden abgedeckt.
+
+## 6.3 … \*
+
+###### Art. 31 \* …
+
+###### Art. 32 \* …
+
+## 6.4 … \*
+
+###### Art. 33 \* …
+
+###### Art. 34 \* …
+
+###### Art. 35 \* …
+
+# 7 Wissenschaftliche, künstlerische und literarische Aktivitäten
+
+###### Art. 36 Zweck
+
+<sup>1</sup> Zur Förderung der literarischen, kulturellen und bildungspolitischen Tätigkeiten im Kanton kann der Staat den Gemeinden, Gesellschaften und Vereinigungen mit wissenschaftlichem, künstlerischem oder literarischem Zweck Beiträge ausrichten.
+
+###### Art. 37 Beiträge
+
+<sup>1</sup> Der Kantonsbeitrag wird in jedem einzelnen Fall durch das Departement festgelegt. Er berücksichtigt die kulturelle und wissenschaftliche Bedeutung der Tätigkeit und trägt der wirtschaftlichen Lage des Gesuchstellers Rechnung.
+
+# 8 Studentenheime
+
+###### Art. 38 Zweck
+
+<sup>1</sup> Um den Zugang zu den Mittelschulen, zu den Schulen im Sinne der Artikel 58 bis 61 des Berufsbildungsgesetzes (BBG) und zu den Hochschulen zu erleichtern, kann der Staat an bestehende Studentenheime im oder ausserhalb des Kantons Beiträge ausrichten.
+
+<sup>2</sup> Wenn die Umstände es rechtfertigen, kann er selbst solche Heime errichten.
+
+###### Art. 39 Beiträge
+
+<sup>1</sup> Der Beitrag an die bestehenden Heime wird durch den Staatsrat festgelegt.
+
+###### Art. 40 Errichtung von Heimen
+
+<sup>1</sup> Mit Rücksicht auf die finanzielle Tragweite eines solchen Unternehmens bildet die Errichtung von Studentenheimen ausserhalb oder im Kanton Gegenstand eines grossrätlichen Dekretes.
+
+# 9 Behinderte Kinder
+
+###### Art. 41 Zweck
+
+<sup>1</sup> Anstalten, welche Schüler im Kinderschulalter und schulpflichtigen Alter aufnehmen, die körperlich, geistig oder charakterlich behindert sind, werden vom Staat subventioniert, sobald sie als Einrichtungen öffentlichen Nutzens anerkannt sind.
+
+###### Art. 42 Anerkennung
+
+<sup>1</sup> Um anerkannt zu werden, muss sich die Anstalt durch ihren Zweck, die Zahl der ihrer Obhut anvertrauten Schüler und durch die Wirkungskraft ihrer Lehr- und Erziehungsmethoden und der von ihr getroffenen Wiedereingliederungsmassnahmen rechtfertigen.
+
+<sup>2</sup> Sie muss über Lehrkräfte verfügen, welche die ihrer besonderen Aufgabe entsprechenden Fähigkeiten und die notwendige Ausbildung besitzen und alle Gewähr für die Unterkunft und Pflege der Schüler bieten.
+
+###### Art. 43 Beitrag
+
+<sup>1</sup> Die Anstalten, welche die obgenannten Bedingungen erfüllen, werden vom Staat subventioniert.
+
+<sup>2</sup> Dieser Beitrag umfasst den Bau und die Errichtung der Räumlichkeiten, den Ankauf der für den Unterricht und die Umschulung notwendigen Bücher, Apparate und Instrumente, sowie die Schaffung und den Unterhalt der Schulbibliotheken. Er berücksichtigt dabei die Bedeutung der Anstalt und ihre eigenen finanziellen Mittel.
+
+###### Art. 44 \* …
+
+###### Art. 45 Vertrag
+
+<sup>1</sup> Der Staat kann mit öffentlichen oder privaten Gemeinschaften oder mit Privatpersonen Verträge abschliessen, um die Ausbildung behinderter Kinder im Sinne des gegenwärtigen Reglementes zu ermöglichen.
+
+# 10 Höhe der Grundbeiträge
+
+###### Art. 46 \* Subventionsansatz
+
+<sup>1</sup> Der vom Staat in Anwendung dieses Reglements gewährte Grundbeitrag beträgt 30 Prozent.
+
+# 11 Schlussbestimmungen
+
+###### Art. 47 Aufhebung
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Reglementes ist das Reglement vom 29. Mai 1974 über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 aufgehoben.
+
+<sup>2</sup> Es werden im weiteren alle diesem Reglement zuwiderlaufenden Ausführungsbestimmungen aufgehoben.
+
+###### Art. 48 Inkrafttreten
+
+<sup>1</sup> Der Staatsrat setzt das Inkrafttreten dieses Reglementes fest. Das Erziehungsdepartement ist mit seinem Vollzug beauftragt.
+
+CSW RO/AGS 1988 f 209 | d 213
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 13.01.1988 | 01.01.1988 | Erlass | Erstfassung | RO/AGS 1988 f 209 \| d 213 |
+| 21.12.2011 | 01.01.2012 | Art. 1 Abs. 1 | geändert | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 2 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 5 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Titel 2 | geändert | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 7 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 11 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 12 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 13 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 14 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 15 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Titel 3.3 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 17 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 18 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 19 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 22 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Titel 4.2 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 23 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Titel 5 | geändert | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 24 Abs. 1 | geändert | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 25 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 26 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 27 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 28 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Titel 6.1 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 29 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 30 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Titel 6.3 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 31 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 32 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Titel 6.4 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 33 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 34 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 35 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 44 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| 21.12.2011 | 01.01.2012 | Art. 46 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| 16.03.2016 | 01.08.2015 | Art. 10 Abs. 1 | geändert | BO/Abl. 13/2016, 8/2015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 13.01.1988 | 01.01.1988 | Erstfassung | RO/AGS 1988 f 209 \| d 213 |
+| Art. 1 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012, 52/2011 |
+| Art. 2 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| Art. 5 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| Titel 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012, 52/2011 |
+| Art. 7 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| Art. 10 Abs. 1 | 16.03.2016 | 01.08.2015 | geändert | BO/Abl. 13/2016, 8/2015 |
+| Art. 11 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 12 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 13 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 14 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 15 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Titel 3.3 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 17 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 18 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 19 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 22 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Titel 4.2 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 23 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Titel 5 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012, 52/2011 |
+| Art. 24 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 1/2012, 52/2011 |
+| Art. 25 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 26 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 27 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 28 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Titel 6.1 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 29 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 30 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
+| Titel 6.3 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 31 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 32 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Titel 6.4 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 33 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 34 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 35 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 44 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 1/2012, 52/2011 |
+| Art. 46 | 21.12.2011 | 01.01.2012 | totalrevidiert | BO/Abl. 1/2012, 52/2011 |
