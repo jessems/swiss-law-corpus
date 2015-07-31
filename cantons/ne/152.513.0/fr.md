@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.0"
 title: "Règlement d'application pour le personnel des établissements d'enseignement public, de la loi concernant le statut général du personnel relevant du budget de l'Etat"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/56872/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/56873/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10764"
 format: "pdf"
 ---
@@ -19,9 +19,8 @@ pour le personnel des établissements d'enseignement
 public, de la loi concernant le statut général du personnel
 relevant du budget de l'Etat
 
-Etat au
-er
-1 janvier 2013
+Etat en
+août 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -267,7 +266,7 @@ Tableau 6
 
 152.513.0
 
-Cycles 1 et 2 de la scolarité obligatoire  Ecoles enfantine et primaire (tableau 1)
+Cycles 1 et 2 de la scolarité obligatoire  Ecoles enfantine et primaire (tableau 1)14)
 
 Années
 de scolarité selon
@@ -280,12 +279,14 @@ en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / insti.: institute
 et
 2e
 
-1
-
 EE
 
-17a-16a-15a
-(25)
+Diplôme
+d'ens. +
+formation
+compl. HEP
+pour le cycle
+1 (-2/+2)
 
 17a-16a-15a
 (25)
@@ -298,6 +299,14 @@ EE
 
 17a-16a-15a
 (25)
+
+17a-16a-15a
+(25)
+
+17a-16a-15a
+(25)
+
+EE
 
 Enseignant-e
 de soutien
@@ -316,6 +325,10 @@ le mouvement
 EP
 
 Enseignant-e
+
+3e
+à
+7e
 
 EP
 
@@ -355,22 +368,6 @@ pédagogique
 7e
 
 Diplôme
-d'ens. +
-formation
-compl. HEP
-pour le cycle
-1 (-2/+2)
-
-17a-16a-15a
-(25)
-
-EE
-
-3e
-à
-7e
-
-Diplôme
 d'insti. de
 l'école normale
 (ou certificat
@@ -384,7 +381,11 @@ et
 
 3e
 à
-7e
+6e
+
+14)
+
+1
 
 Diplôme
 d'ens. HEP
@@ -510,42 +511,63 @@ cycle 1)
 12a-11a-10a
 (29)
 
-Cycles 2 et 3 de la scolarité obligatoire  Secondaire 1 (tableaux 2 et 3)
-ACM: Activités Créatrices et Manuelles / BESI: Brevet pour l'Enseignement littéraire ou Scientifique / CEP: Certificat d'Education Physique / compl.: complémentaire / ECTS: European Credit
-Transfer and accumulation System / EFA: Economie Familiale / EMU: Education Musicale / ens.: enseignement / EPS: Education Physique et Sportive / EVA: Education Visuelle et Artistique / FCES:
+Teneur selon A du 14 août 2015 (FO 2015 N° 33) avec effet au début de la rentrée scolaire 2015-2016
 
 6
 
 152.513.0
 
+Cycles 2 et 3 de la scolarité obligatoire  Secondaire 1 (tableaux 2 et 3)15)
+ACM: Activités Créatrices et Manuelles / BESI: Brevet pour l'Enseignement littéraire ou Scientifique / CEP: Certificat d'Education Physique / compl.: complémentaire / ECTS: European Credit Transfer and
+accumulation System / EFA: Economie Familiale / EMU: Education Musicale / ens.: enseignement / EPS: Education Physique et Sportive / EVA: Education Visuelle et Artistique / FCES: Formation
+Complémentaire en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / péd.: pédagogique / HES: Haute Ecole Spécialisée / Instit.: instituteur-institutrice / PF: Plateforme / sec.: secondaire /
+TE: classe Terminale / uni. : universitaire
+Diplôme d'ens. HEP
+pour les cycles 1 et 2
+de la scolarité
+obligatoire ou
+diplôme d'instit.
++ formation compl.
+pour le sec. 1
+
 Années
 de scolarité
 selon HarmoS
-
-Formation Complémentaire en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / péd.: pédagogique / HES: Haute Ecole Spécialisée / Instit.: instituteur-institutrice / PF: Plateforme /
-sec.: secondaire / TE: classe Terminale / uni. : universitaire
-
-2
 
 Master* ou
 licence*
 uni. ou HES
 + titre
-pédagogiqu
-e reconnu
+pédagogique
+reconnu
 
-Bachelor*
-uni. ou HES
-+ titre
-pédagogiqu
-e reconnu
+2
 
+7e
+et
 8e
+
+Enseignant-e
+généraliste
+
+11a-10a-9a
+(29)
+
+9e
+
+Enseignant-e
+généraliste
+
+10a-9a-8a**
+(28)
+
+9e
 à
 11e
 
 Enseignant-e
-d'une branche
+d'une
+branche
 générale
 
 4a-3a-2a
@@ -563,9 +585,11 @@ C: 4a-3a-2a
 à
 11e
 
-Enseignant-e de
-branche spéciale
-(ACM, EMU, EVA)
+Enseignant-e
+de branche
+spéciale
+(ACM, EMU,
+EVA)
 
 9a-8a-7a
 (30)
@@ -582,40 +606,33 @@ C: 9a-8a-7a
 à
 11e
 
-Enseignant-e de
-l'ens.
+Enseignant-e
+de l'ens.
 ménager
 (EFA)
 
-Certificats* uni. ou
-HES
+Bachelor*
+uni. ou HES
++ titre
+pédagogiqu
+e reconnu
+
+Certificats*
+uni. ou HES
 A: de 120 à 179 ECTS
 B: 180 à 239 ECTS
 C: dès 240 ECTS
 
 BESI
 
-Brevet spécial
-pour l'ens. des
-langues
-modernes
-
-Diplôme d'ens.
-HEP pour les cycles
-1 et 2 de la scolarité
-obligatoire ou
-diplôme d'instit.
-+ formation compl.
-pour le sec. 1
-
 7a-6a-5a
 (28)
 
-8a-7a-6a
-(28)
-
-11a-10a-9a
-(28)
+Brevet
+spécial pour
+l'ens. des
+langues
+modernes
 
 Certificat
 d'ens. HEP
@@ -623,14 +640,6 @@ d'ens. HEP
 Brevet
 d'ens.
 ménager
-
-13a-12a11a
-(30)
-12a-11a10a
-(30)
-
-12a-11a10a
-(30)
 
 Brevet
 spécial A
@@ -644,8 +653,27 @@ spécial B
 13a-12a-11a
 (30)
 
+8a-7a-6a
+(28)
+
+13a-12a-11a
+(30)
+
+12a-11a-10a
+(30)
+
+12a-11a-10a
+(30)
+
 10a-9a-8a
 (30)
+
+**Passe en 8a-7a-6a, à l'indice 28, dans la discipline dans laquelle il ou elle a obtenu la formation complémentaire des enseignant-e-s généralistes pouvant
+enseigner les disciplines de niveau 2 dans le degré secondaire 1
+
+15)
+
+Teneur selon A du 14 août 2015 (FO 2015 N° 33) avec effet au début de la rentrée scolaire 2015-2016
 
 7
 
@@ -982,7 +1010,7 @@ ou péd.)
 
 152.513.0
 
-Lycées et fonctions couvrant l'ensemble du post-obligatoire (tableau 5)14)
+Lycées et fonctions couvrant l'ensemble du post-obligatoire (tableau 5)16)
 Bureaut.: bureautique / CEP: Certificat d'Education Physique / corres.: correspondance / ECTS: European Credit Transfer and Accumulation System / EFSM: Ecole Fédéral de Sport de Macolin / ens.:
 enseignement / HEP: Haute Ecole Pédagogique / HES: Haute Ecole Spécialisée / mat.: maturité / péd.: pédagogique / prof.: professionnel / uni.: universitaire
 Master*
@@ -1126,6 +1154,14 @@ d'EPS
 
 (30)
 
+2a-1a-hca
+
+4a-3a-2a
+
+(24)
+
+(24)
+
 B: 8a-7a-6a
 C: 7a-6a-5a
 (30)
@@ -1171,14 +1207,6 @@ de théorie de
 l'ens.
 commercial
 
-2a-1a-hca
-
-4a-3a-2a
-
-(24)
-
-(24)
-
 B: 4a-3a-2a
 C: 2a-1a-hca
 (24)
@@ -1214,7 +1242,7 @@ de bureautique
 (28)
 
 * en lien avec la-les branche-s enseignée-s
-14)
+16)
 
 Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire 2011-2012
 
