@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/86209/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/86217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf-layout"
 ---
@@ -54,7 +54,7 @@ Alle Bewerbenden verfügen über einen guten Leumund. Die Zulassung kann wegen s
 
 Von Studierenden, deren Muttersprache nicht Deutsch ist, wird der Nachweis der Sprachkompetenz Niveau C2 gemäss dem gemeinsamen europäischen Referenzrahmen verlangt.
 
-###### § 6 Zulassungsprüfung
+###### § 6[^3] Zulassungsprüfung
 
 <sup>1</sup> Als Vorbereitung auf die Zulassungsprüfung bietet die PHSZ einen Vorbereitungskurs an. Der Besuch des Vorbereitungskurses ist für Absolventen einer Fachmittelschule oder einer Handelsmittelschule obligatorisch.
 
@@ -66,19 +66,21 @@ Von Studierenden, deren Muttersprache nicht Deutsch ist, wird der Nachweis der S
 
 Vorleistungen können angerechnet werden.
 
-<sup>3</sup> An der Zulassungsprüfung werden folgende Fächer geprüft:
+<sup>3</sup> An der Zulassungsprüfung werden folgende Fachbereiche geprüft:
 
 - a) Deutsch;
 - b) Mathematik;
 - c) Englisch und/oder Französisch (beide Sprachen nur für ein entsprechendes Studium, wobei lediglich die bessere Note für die Zulassung gewertet wird);
-- d) ausgewählte Bereiche aus den Natur- oder Geisteswissenschaften;
-- e) mindestens zwei Bereiche aus den Fächern Sport, Musik, Technisches und Bildnerisches Gestalten.
+- d) Naturwissenschaften: Biologie, Chemie und Physik
+- e) Geistes- und Sozialwissenschaften: Geographie und Geschichte
+- f) Musischer Fachbereich: zwei Bereiche aus den Fächern Sport, Musik und Gestalten (technisches und bildnerisches Gestalten).
 
-<sup>4</sup> Die Zulassungsprüfung besteht aus mündlichen, schriftlichen und praktischen Elementen. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
+<sup>4</sup> Die Zulassungsprüfung besteht aus mündlichen, schriftlichen und praktischen Elementen. In allen 6 Fachbereichen (a-f) wird je eine Note gesetzt, gerundet auf Zehntel. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
 
-- a) eine Durchschnittsnote von 4.0 in allen Prüfungen;
-- b) höchstens zwei Noten unter 4.0;
-- c) keine Note unter 3.0.
+- a) eine Durchschnittsnote von mindestens 4.0 in allen Fachbereichen;
+- b) höchstens zwei Fachbereichsnoten unter 4.0;
+- c) nicht mehr als 1 Punkt unter 4.0.
+- d) Erst- und Zweitsprache mindestens je 4.0.
 
 <sup>5</sup> Die Zulassungsprüfung kann einmal zum ordentlichen Termin wiederholt werden. Bei Nichtbestehen der Prüfung ist eine Wiederholung der gesamten Prüfung frühestens nach zwei Jahren möglich.
 
@@ -183,7 +185,7 @@ Vorleistungen können angerechnet werden.
 
 <sup>6</sup> Bei der Einreichung von Seminararbeiten und der Bachelorarbeit haben die Studierenden eine schriftliche Redlichkeitserklärung abzugeben, mit der sie bestätigen, dass sie die Arbeit selbständig, nur mit den angegebenen Quellen, den erlaubten Hilfsmitteln und Hilfen verfasst und dass sie alle Zitate kenntlich gemacht haben.
 
-###### § 17[^3] Leistungsbewertung
+###### § 17[^4] Leistungsbewertung
 
 <sup>1</sup> Die Leistungen der Studierenden werden mit Noten bewertet und erfolgen auf einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut, genügend), Noten unter 4 für ungenügende Leistungen (ungenügend, schwach, sehr schwach).
 
@@ -192,6 +194,8 @@ Vorleistungen können angerechnet werden.
 <sup>3</sup> Die Dozierenden unterstützen den Lernprozess der Studierenden durch formative Rückmeldungen. Diese können in verschiedenen Formen erfolgen.
 
 <sup>4</sup> Formative Rückmeldungen sind interne Daten. Sie dienen Ausbildungszwecken und haben keine Referenzfunktion nach aussen.
+
+<sup>5</sup> Leistungen werden von den zuständigen Dozierenden bewertet. Promotionsentscheide werden vom Prorektor Ausbildung verfügt.
 
 ###### § 18 Bachelordiplom
 
@@ -229,7 +233,7 @@ F entspricht den Noten unter 4.
 
 <sup>5</sup> Die Bachelorarbeit kann einmal wiederholt werden. Eine Nachbesserung gilt als Wiederholung. Muss die Arbeit neu geschrieben werden, muss ein neues Thema gewählt werden.
 
-###### § 20[^4] Studienabschluss und Diplomierung
+###### § 20[^5] Studienabschluss und Diplomierung
 
 <sup>1</sup> Für den Studienabschluss sind die gemäss Ausbildungsplan erforderlichen Pflicht-, Wahlpflicht- und Wahlmodule sowie alle Praktika im Umfang von mindestens 180 CP erfolgreich abzuschliessen und die im Studiengang Primarstufe erforderlichen Sprachkompetenzen und Sprachaufenthalte nachzuweisen. Die Bachelorarbeit muss mindestens mit E bewertet worden sein.
 
@@ -248,13 +252,24 @@ F entspricht den Noten unter 4.
 
 <sup>2</sup> Ein allenfalls bereits ausgestellter Nachweis von Studienleistungen wird als ungültig erklärt. Es gelten die Verjährungsfristen des Strafgesetzbuches.
 
-###### § 22 Wiederholung
+###### § 22[^6] Wiederholung
 
 <sup>1</sup> Eine ungenügende Modulprüfung kann maximal zweimal wiederholt werden.
 
-<sup>2</sup> Im Laufe des Studiums kann ein obligatorisches Praktikum höchstens einmal wiederholt werden.
+<sup>2</sup> Einmal wiederholt werden können:
 
-<sup>3</sup> Ein dreimaliges Nichtbestehen einer Modulprüfung oder ein zweimaliges Nichtbestehen eines obligatorischen Praktikums führt zum Ausschluss aus der Ausbildung. Ein Wiedereintritt ist frühestens nach zwei Jahren möglich.
+- - ein nicht bestandenes Praktikum,
+- - eine nicht bestandene Diplomlektion,
+- - eine nicht bestandene Bachelorarbeit.
+
+<sup>3</sup> Zum Ausschluss aus der Ausbildung führen:
+
+- - ein dreimaliges Nichtbestehen einer Modulprüfung,
+- - ein zweimaliges Nichtbestehen eines Praktikums,
+- - ein zweimaliges Nichtbestehen der Diplomlektion,
+- - ein zweimaliges Nichtbestehen der Bachelorarbeit.
+
+Ein Wiedereintritt nach dem Ausschluss aus der Ausbildung ist frühestens nach zwei Jahren möglich.
 
 <sup>4</sup> Die erste Wiederholung einer Modulprüfung ist zum nächstmöglichen Zeitpunkt zu absolvieren. Den Termin für die zweite Wiederholung der Modulprüfung legt der Prorektor Ausbildung fest.
 
@@ -276,7 +291,7 @@ Die Studiengebühren betragen gemäss Verordnung über die Pädagogische Hochsch
 | e) Gebühr für Vorbereitungskurs | Fr. 500.-- |
 | f) Gebühr für Eignungsabklärung | Fr. 200.-- |
 
-###### § 24[^5] Weitere Gebühren
+###### § 24[^7] Weitere Gebühren
 
 <sup>1</sup> Es gelten folgende weitere Gebühren an der PHSZ:
 
@@ -292,12 +307,13 @@ Die Studiengebühren betragen gemäss Verordnung über die Pädagogische Hochsch
 | i) Ausstellung von Duplikaten | Fr. 200.-- |
 | j) Mündliche Fremdsprachenprüfung C1 | Fr. 200.-- |
 | k) Wiederholung Fremdsprachenprüfung C1 | Fr. 200.-- |
+| l) Gebühr für Prüfungen Diplomerweiterung | Fr. 200.-- |
 
 <sup>2</sup> Für Nachprüfungen in den ersten vier Wochen des neuen Semesters werden keine Semestergebühren erhoben.
 
 <sup>3</sup> Geleistete Gebühren werden auch bei Abbruch des Studiums oder des Kurses in der Regel nicht zurückerstattet. Eine Beurlaubung berechtigt nicht zur Reduktion von Gebühren. Bei einem Studienunterbruch sind keine Gebühren geschuldet. Bei Wiederaufnahme des Studiums nach mehr als einjährigem Unterbruch wird die Einschreibegebühr erneut erhoben.
 
-###### § 25[^6] Zahlungspflicht, Erlass von Gebühren
+###### § 25[^8] Zahlungspflicht, Erlass von Gebühren
 
 <sup>1</sup> Die Bezahlung der Einschreibe- und Studien- bzw. Kursgebühr ist Voraussetzung für die Zulassung zum Studium bzw. zum Vorbereitungskurs.
 
@@ -337,15 +353,15 @@ Können disziplinarische Schwierigkeiten nicht anders gelöst werden, stehen fol
 
 # VII. Verfahrens- und Schlussbestimmungen
 
-###### § 29[^7] Rechtspflege
+###### § 29[^9] Rechtspflege
 
 <sup>1</sup> Gegen Entscheide des Prorektors Ausbildung kann innert zehn Tagen schriftlich und begründet Beschwerde beim Rektor erhoben werden.
 
 <sup>2</sup> Im Weiteren richtet sich das Verfahren nach § 28 des Hochschulgesetzes.
 
-###### § 30[^8] Übergangsbestimmung
+###### § 30[^10] Übergangsbestimmung
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes[^9] laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die zu Beginn des jeweiligen Studienganges gültig waren.
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes[^11] laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die zu Beginn des jeweiligen Studienganges gültig waren.
 
 <sup>2</sup> Studierende, die ihr Studium an der PHZ nach EDK-anerkanntem Studienplan bis am 31.7.2013 abschliessen, aber im Laufe von 2013 noch Nachprüfungen absolvieren müssen, erhalten ein PHZ-Diplom, welches vom Präsidenten des Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
 
@@ -359,15 +375,21 @@ Der Rektor erlässt die für den Vollzug notwendigen Weisungen und Richtlinien.
 
 <sup>1</sup> Dieses Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Es tritt per 1. August 2013 in Kraft.[^10]
+<sup>2</sup> Es tritt per 1. August 2013 in Kraft.[^12]
 
-[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99) und vom 22. Mai 2014 (GS 24-11).
+## Übergangsbestimmung zur Änderung vom 18. Juni 2015
+
+Für Zulassungsprüfungen, die vor dem 1. Januar 2017 durchgeführt werden und für deren Wiederholungen gilt der bisherige § 6, auch wenn die Wiederholungsprüfung nach dem 1. Januar 2017 stattfindet.
+
+[^1]: GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99), vom 22. Mai 2014 (GS 24-11) und vom 18. Juni 2015 (GS 24-38).
 [^2]: SRSZ 631.410.
-[^3]: Abs. 1 in der Fassung vom 22. Mai 2014.
-[^4]: Abs. 3 in der Fassung vom 22. Mai 2014.
-[^5]: Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014.
-[^6]: Überschrift, Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 22. Mai 2014.
-[^7]: Abs. 2 in der Fassung vom 29. November 2013.
-[^8]: Abs. 1 in der Fassung vom 29. November 2013.
-[^9]: Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
-[^10]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3) und vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315) in Kraft getreten.
+[^3]: Abs. 3 und 4 in der Fassung vom 18. Juni 2015.
+[^4]: Abs. 1 in der Fassung vom 22. Mai 2014; Abs. 5 neu eingefügt am 18. Juni 2015.
+[^5]: Abs. 3 in der Fassung vom 22. Mai 2014.
+[^6]: Abs. 2 und 3 in der Fassung vom 18. Juni 2015.
+[^7]: Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014; Abs. 1 Bst. l neu eingefügt am 18. Juni 2015.
+[^8]: Überschrift, Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 22. Mai 2014.
+[^9]: Abs. 2 in der Fassung vom 29. November 2013.
+[^10]: Abs. 1 in der Fassung vom 29. November 2013.
+[^11]: Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
+[^12]: Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315) und vom 18. Juni 2015 am 1. August 2015 (Abl 2015 1434) in Kraft getreten.
