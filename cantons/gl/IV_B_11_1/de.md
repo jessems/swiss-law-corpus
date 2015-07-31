@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/11/1"
 title: "Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/1/versions/657/show_as_json"
+version: "2015-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/11/1/versions/1764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7201"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Gesundheitspflege und die Zahnpflege während der obligator
 
 (Schulgesundheits- und -zahnpflegeverordnung)
 
-Vom 26.06.2012 (Stand 01.08.2012)
+Vom 26.06.2012 (Stand 01.08.2015)
 
 Der Regierungsrat,
 
@@ -31,7 +31,7 @@ verordnet:
 
 ###### Art. 2 Zweck
 
-<sup>1</sup> Die Gesundheitspflege bezweckt die Erhaltung und Förderung der körperlichen und seelischen Gesundheit und insbesondere der Sinnesorgane.
+<sup>1</sup> Die Gesundheitspflege bezweckt die Erhaltung und Förderung der körperlichen und seelischen Gesundheit, insbesondere der Sinnesorgane. \*
 
 <sup>2</sup> Die Zahnpflege bezweckt die Erhaltung einer gesunden Mundhöhle durch Prophylaxe und Reihenuntersuchung.
 
@@ -54,15 +54,13 @@ verordnet:
 - a. sorgt für die Koordination der Leistungen der Gesundheitspflege;
 - b. ist Ansprechperson gegenüber der Genossenschaft für die Leistungen der Zahnpflege;
 - c. berät Schulbehörden sowie Schulärztinnen und Schulärzte in der Gesundheitsförderung, Prävention und Gesundheitserziehung;
-- d. wertet die gemäss Artikel 13 zu verfassenden Tätigkeitsberichte und erhobenen Daten der Organe aus.
+- d. \* …
 
 ###### Art. 6 Schulärztinnen und -ärzte; Schulzahnärztinnen und -ärzte
 
 <sup>1</sup> Die Schulärztinnen oder -ärzte führen die gesundheitspflegerischen Leistungen durch.
 
-<sup>2</sup> Sie beraten Schulen, Lehrpersonen, Erziehungsberechtigte sowie Lernende in Fragen der Gesundheitsförderung, Prävention und Gesundheitserziehung, wirken bei Bedarf an entsprechenden Veranstaltungen und Projekten mit und pflegen die Zusammenarbeit mit Erziehungsberechtigten, Lehrpersonen, Ärztinnen oder Ärzten, Schulpsychologinnen oder Schulpsychologen und den zuständigen Stellen der kantonalen Verwaltung.
-
-<sup>3</sup> Sie nehmen an Fortbildungsveranstaltungen teil.
+<sup>2–3</sup> … \*
 
 <sup>4</sup> Die Schulzahnärztinnen oder -ärzte führen den Untersuchungsteil der zahnpflegerischen Leistungen durch.
 
@@ -74,7 +72,7 @@ verordnet:
 
 ###### Art. 8 Schulärztliche Untersuchungen
 
-<sup>1</sup> Die Lernenden werden während der Dauer der obligatorischen Schulpflicht gemäss den geltenden Richtlinien der Gesellschaft für Pädiatrie untersucht.
+<sup>1</sup> Die Lernenden werden während der Dauer der obligatorischen Schulzeit gemäss den geltenden Richtlinien der Gesellschaft für Pädiatrie untersucht. Ebenso wird ihr Impfstatus kontrolliert. \*
 
 <sup>2</sup> Abklärungsbedürftige Befunde sind den Erziehungsberechtigten mit Empfehlungen für das weitere Vorgehen mitzuteilen.
 
@@ -93,13 +91,13 @@ verordnet:
 <sup>1</sup> Die Prophylaxe umfasst insbesondere
 
 - a. die Abgabe von Empfehlungen an die Lernenden sowie die Erziehungsberechtigten über Ernährung, Mundhygiene und Fluoridprophylaxe sowie
-- b. das regelmässige Üben der Zahnreinigung.
+- b. \* das schulstufengerechte Üben der Zahnreinigung.
 
 ###### Art. 11 Zahnärztliche Untersuchungen
 
 <sup>1</sup> Die Lernenden werden auf den Zustand ihrer Mundhöhle untersucht.
 
-<sup>2</sup> Artikel 8 Absatz 3 gilt sinngemäss.
+<sup>2</sup> Die Erziehungsberechtigen können die Untersuchungen auf ihre Kosten bei einer Zahnärztin oder einem Zahnarzt ihrer Wahl durchführen lassen. Die Schule orientiert die Erziehungsberechtigten über diese Möglichkeit. Wer davon Gebrauch macht, hat dies unter Angabe der selber gewählten Zahnarztperson der Schulzahnärztin oder dem Schulzahnarzt mitzuteilen und die Durchführung der Untersuchung zu bestätigen. \*
 
 # 5. Ankündigung, Durchführung und Berichterstattung
 
@@ -111,15 +109,15 @@ verordnet:
 
 <sup>3</sup> Sie erfolgt während den Schulstunden.
 
-###### Art. 13 Dokumentation und Berichterstattung
+<sup>4</sup> Die Schule meldet der Hauptabteilung Gesundheit bis zum 30. April des laufenden Schuljahres die Schülerzahlen je Schulstufe unter Angabe der zuständigen Schulärztin oder des zuständigen Schularztes bzw. Schulzahnärztin oder Schulzahnarztes. \*
 
-<sup>1</sup> Die Organe der Gesundheitspflege sowie der Zahnpflege dokumentieren die von ihnen erbrachten Leistungen und erstatten dem Departement Bericht über ihre Tätigkeit.
+###### Art. 13 \* …
 
 # 6. Kostentragung und Vergütung
 
 ###### Art. 14 Kostentragung
 
-<sup>1</sup> Der Kanton trägt die Kosten für die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit.
+<sup>1</sup> Der Kanton trägt die Kosten für die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit gemäss dieser Verordnung. \*
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen von Artikel 8 Absatz 3.
 
@@ -127,7 +125,9 @@ verordnet:
 
 <sup>1</sup> Die Vergütung für Impfungen richtet sich nach der Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung.
 
-<sup>2</sup> Für die Vergütung der Leistungen gemäss den Artikeln 8, 10 und 11 erlässt das Departement eine Tarifliste; sie wird dem Regierungsrat zur Genehmigung unterbreitet.
+<sup>2</sup> Die Abrechnung der Leistungen gemäss den Artikeln 8, 10 und 11 erfolgt auf Grundlage der Angaben gemäss Artikel 12 Absatz 4 im zweiten Semester des Schuljahres. Hierfür erlässt das Departement eine Tarifliste; sie wird dem Regierungsrat zur Genehmigung unterbreitet. \*
+
+<sup>3</sup> Die Hauptabteilung Gesundheit vergütet die Leistungen bis zum 30. Juli des Schuljahres auf die schweizerische Zahladresse der Schulärztin oder des Schularztes, der Schulzahnärztin oder des Schulzahnarztes bzw. der Genossenschaft. \*
 
 # 7. Schlussbestimmungen
 
@@ -146,9 +146,33 @@ SBE XII/4 312
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 26.06.2012 | 01.08.2012 | Erlass | Erstfassung | SBE XII/4 312 |
+| 05.05.2015 | 01.08.2015 | Art. 2 Abs. 1 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 5 Abs. 1, d. | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 6 Abs. 2 | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 6 Abs. 3 | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 8 Abs. 1 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 10 Abs. 1, b. | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 11 Abs. 2 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 12 Abs. 4 | eingefügt | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 13 | aufgehoben | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 14 Abs. 1 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 15 Abs. 2 | geändert | SBE 2015 12 |
+| 05.05.2015 | 01.08.2015 | Art. 15 Abs. 3 | eingefügt | SBE 2015 12 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2012 | 01.08.2012 | Erstfassung | SBE XII/4 312 |
+| Art. 2 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 5 Abs. 1, d. | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 6 Abs. 2 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 6 Abs. 3 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 8 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 10 Abs. 1, b. | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 11 Abs. 2 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 12 Abs. 4 | 05.05.2015 | 01.08.2015 | eingefügt | SBE 2015 12 |
+| Art. 13 | 05.05.2015 | 01.08.2015 | aufgehoben | SBE 2015 12 |
+| Art. 14 Abs. 1 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 15 Abs. 2 | 05.05.2015 | 01.08.2015 | geändert | SBE 2015 12 |
+| Art. 15 Abs. 3 | 05.05.2015 | 01.08.2015 | eingefügt | SBE 2015 12 |
