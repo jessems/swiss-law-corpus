@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/113.112/versions/4038/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/113.112/versions/4394/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16302"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die politischen Rechte
 
 (VpR)
 
-Vom 28.10.1996 (Stand 01.01.2013)
+Vom 28.10.1996 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -180,7 +180,7 @@ beschliesst:
 
 # 9. Die Wahlzettel
 
-###### § 23\* Wahlzettel G § 54 ff.
+###### § 23\* Wahlzettel G § 56\*
 
 <sup>1</sup> Der Wahlzettel enthält die Bezeichnung der Wahl und so viele leere Linien als Stellen zu besetzen sind.
 
@@ -289,11 +289,21 @@ beschliesst:
 
 <sup>3</sup> Im Weiteren gelten die Bestimmungen der Gesetzgebung über die politischen Rechte.
 
+###### § 39<sup>ter</sup>\* Schliessung elektronische Urne G § 91<sup>bis</sup>
+
+<sup>1</sup> Die elektronische Urne schliesst am Samstag vor dem Urnengang 12.00 Uhr Schweizer Zeit. Dies entspricht während der Sommerzeit der mitteleuropäischen Zeit (MEZ) plus einer Stunde.
+
 # 15. Die Feststellung der Ergebnisse durch die Gemeindewahlbüros
 
-###### § 40 Auszählen in einem vom Wahllokal getrennten Raum G § 92
+###### § 40 Grundsätze G § 92\*
 
-<sup>1</sup> Die an den Vortagen abgegebenen Wahl- und Stimmzettel sind von mindestens zwei Wahlbüromitgliedern auszuzählen, die unterschiedlichen Parteien angehören.
+<sup>1</sup> …\*
+
+<sup>1<sup>bis</sup></sup> Für Bundesurnengänge dürfen am Vortag einzig Vorbereitungshandlungen (Sortierung, Kontrolle der Stimmrechtsausweise und Trennung von den Stimmzetteln) vorgenommen werden.\*
+
+<sup>2</sup> Wird bei kantonalen, regionalen oder kommunalen Urnengängen mit der Ermittlung der Ergebnisse der brieflich abgegebenen Wahl- und Stimmzettel bereits am Vortag des Urnengangs ab 18.00 Uhr begonnen, hat das Wahlbüro alle für die Geheimhaltung der Ergebnisse notwendigen Vorkehren zu treffen.\*
+
+<sup>3</sup> Die an den Vortagen abgegebenen Wahl- und Stimmzettel sind von mindestens zwei Wahlbüromitgliedern auszuzählen, die unterschiedlichen Parteien angehören.\*
 
 ###### § 41 Überprüfung der ungültigen Wahl- und Stimmzettel G § 94
 
@@ -405,6 +415,13 @@ GS 93, 1205
 | 03.09.2012 | 01.01.2013 | § 4 Abs. 2, a) | geändert | GS 2012, 55 |
 | 03.09.2012 | 01.01.2013 | § 7 Abs. 5 | geändert | GS 2012, 55 |
 | 03.09.2012 | 01.01.2013 | § 9 Abs. 2 | geändert | GS 2012, 55 |
+| 24.03.2015 | 01.08.2015 | § 23 | Sachüberschrift geändert | GS 2015, 10 |
+| 24.03.2015 | 01.08.2015 | § 39<sup>ter</sup> | eingefügt | GS 2015, 10 |
+| 24.03.2015 | 01.08.2015 | § 40 | Sachüberschrift geändert | GS 2015, 10 |
+| 24.03.2015 | 01.08.2015 | § 40 Abs. 1 | aufgehoben | GS 2015, 10 |
+| 24.03.2015 | 01.08.2015 | § 40 Abs. 1<sup>bis</sup> | eingefügt | GS 2015, 10 |
+| 24.03.2015 | 01.08.2015 | § 40 Abs. 2 | eingefügt | GS 2015, 10 |
+| 24.03.2015 | 01.08.2015 | § 40 Abs. 3 | eingefügt | GS 2015, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -416,9 +433,16 @@ GS 93, 1205
 | § 7 Abs. 5 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 9 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 23 | 06.04.2004 | 01.08.2004 | totalrevidiert | - |
+| § 23 | 24.03.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 10 |
 | § 26 | 06.04.2004 | 01.08.2004 | totalrevidiert | - |
 | Titel 14<sup>bis</sup> | 02.03.2010 | 01.07.2010 | eingefügt | - |
 | § 39<sup>bis</sup> | 02.03.2010 | 01.07.2010 | eingefügt | - |
+| § 39<sup>ter</sup> | 24.03.2015 | 01.08.2015 | eingefügt | GS 2015, 10 |
+| § 40 | 24.03.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 10 |
+| § 40 Abs. 1 | 24.03.2015 | 01.08.2015 | aufgehoben | GS 2015, 10 |
+| § 40 Abs. 1<sup>bis</sup> | 24.03.2015 | 01.08.2015 | eingefügt | GS 2015, 10 |
+| § 40 Abs. 2 | 24.03.2015 | 01.08.2015 | eingefügt | GS 2015, 10 |
+| § 40 Abs. 3 | 24.03.2015 | 01.08.2015 | eingefügt | GS 2015, 10 |
 | § 46 Abs. 1 | 06.04.2004 | 01.08.2004 | geändert | - |
 
 [^1]: BGS 111.1
