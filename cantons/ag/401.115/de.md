@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.115"
 title: "Verordnung zur geleiteten Schule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/609/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/136"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zur geleiteten Schule
-Vom 23. November 2005 (Stand 1. August 2013)
+Vom 23. November 2005 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 71 Abs. 3 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1)
@@ -30,7 +30,8 @@ zur Schul-, Kreisschulpflege und Schulleitung, zur Mitwirkung der Lehrpersonen,
 zum Inspektorat sowie zur externen Schulevaluation.
 2
 Sie bezweckt den Aufbau und die Stärkung der geleiteten Schule und die damit
-verbundene Weiterentwicklung der Schulqualität in den Bereichen Organisation, Unterricht und Personal.
+verbundene Weiterentwicklung der Schulqualität in den Bereichen Organisation,
+Unterricht und Personal.
 § 2
 Merkmale der geleiteten Schule
 1
@@ -41,6 +42,7 @@ b) * …
 c) * …
 d) * …
 e) * …
+
 1)
 2)
 
@@ -56,14 +58,17 @@ AGS 2005 S. 726
 2
 
 Das Departement Bildung, Kultur und Sport formuliert dazu Standards und überprüft deren Einhaltung.
+
 § 3
 Leistungsvereinbarungen
-1
 Das Departement Bildung, Kultur und Sport kann zur Unterstützung der Gemeinden bei der Einrichtung von Schulleitungen, zum Erreichen der Qualitätsansprüche
 und zur Aus- und Weiterbildung von Schulleiterinnen, Schulleitern, Inspektorinnen
-und Inspektoren Leistungsvereinbarungen mit pädagogischen Hochschulen oder anderen fachlich ausgewiesenen Institutionen abschliessen.
+und Inspektoren Leistungsvereinbarungen mit pädagogischen Hochschulen oder
+anderen fachlich ausgewiesenen Institutionen abschliessen.
 2
 Zum Aufbau und Betrieb einer Stelle für externe Schulevaluation wird eine Leistungsvereinbarung mit der pädagogischen Hochschule der Fachhochschule Nordwestschweiz abgeschlossen.
+1
+
 § 4
 Beiträge an die Qualitätssicherung
 1
@@ -79,20 +84,22 @@ und erstattet jeweils am Ende eines Schuljahrs Bericht.
 2. Schulpflege und Kreisschulpflege
 § 5
 Effizienz
-1
 Die Schulpflege sorgt für eine Arbeitsweise, die insbesondere in Beschwerde- und
 Disziplinarverfahren kurzfristige Entscheide ermöglicht.
 3
-Sie kann für einzelne Aufgaben Delegationen oder Arbeitsgruppen bezeichnen, denen auch aussen stehende Personen angehören dürfen.
+Sie kann für einzelne Aufgaben Delegationen oder Arbeitsgruppen bezeichnen,
+denen auch aussen stehende Personen angehören dürfen.
+1
+
 § 6
 Sitzungen
 1
-In Bezug auf die Organisation und Ablauf der Sitzungen sowie die Beschlussfas sung sind die für den Gemeinderat geltenden Regelungen anwendbar.
+In Bezug auf die Organisation und Ablauf der Sitzungen sowie die Beschlussfassung sind die für den Gemeinderat geltenden Regelungen anwendbar.
 2
-An den Sitzungen der Schulpflege übernimmt ein Schulleitungsmitglied in der Regel die Vertretung der Lehrerschaft, die im Voraus und in angemessener Form über
-die Traktanden zu informieren ist. Bei Meinungsdifferenzen zwischen Schulleitung
-und der Konferenz der Lehrpersonen hat diese das Recht, ihre Anliegen direkt in der
-Sitzung der Schulpflege einbringen zu lassen.
+An den Sitzungen der Schulpflege übernimmt ein Schulleitungsmitglied in der
+Regel die Vertretung der Lehrerschaft, die im Voraus und in angemessener Form
+über die Traktanden zu informieren ist. Bei Meinungsdifferenzen zwischen Schulleitung und der Konferenz der Lehrpersonen hat diese das Recht, ihre Anliegen direkt
+in der Sitzung der Schulpflege einbringen zu lassen.
 
 2
 
@@ -100,12 +107,14 @@ Sitzung der Schulpflege einbringen zu lassen.
 3
 
 Die Schulpflege kann bei Traktanden, bei denen die Gefahr von Interessenskonflikten besteht oder Persönlichkeitsrechte Dritter tangiert sind, die Vertretung der Schulleitung und/oder der Konferenz der Lehrpersonen ausschliessen.
+
 § 7
 Protokoll, Aktenaufbewahrung
-1
 Über die Sitzungen ist ein Protokoll zu führen.
 2
 Die Akten sind während mindestens 10 Jahren aufzubewahren.
+1
+
 § 8
 Einrichtung einer Schulleitung
 1
@@ -129,11 +138,12 @@ Es stellt die notwendigen Arbeitsinstrumente zur Verfügung und vermittelt Fachp
 3. Schulleitung
 § 9
 Bestellung und Gliederung
-1
 Für die Schulen und Kindergärten einer Gemeinde oder eines Gemeindeverbands
 bestellt die Schulpflege beziehungsweise Kreisschulpflege eine Schulleitung.
 2
 Die Schulleitung kann hierarchisch in eine Gesamtleitung und Schulhaus-, Stufenoder Fachleitungen gegliedert werden.
+1
+
 § 10 *
 
 …
@@ -153,19 +163,18 @@ SAR 411.211
 § 12
 Konferenz der Lehrpersonen
 1
-Die Lehrpersonen bringen ihre Anliegen und Anträge zu organisatorischen,
-pädagogischen und didaktischen Fragestellungen in der Konferenz vor. Ein Mitglied
-der Schulleitung hat den Vorsitz.
+Die Lehrpersonen bringen ihre Anliegen und Anträge zu organisatorischen, pädagogischen und didaktischen Fragestellungen in der Konferenz vor. Ein Mitglied der
+Schulleitung hat den Vorsitz.
 2
 Die Konferenz der Lehrpersonen ist bei der Ausarbeitung der Massnahmen gemäss
-§ 8 Abs. 1 dieser Verordnung beteiligt, bespricht zusammen mit der Schulleitung alle
-weiteren Geschäfte, die für die gesamte Schule von Bedeutung sind, und hat ein An tragsrecht an Schulleitung und Schulpflege.
+§ 8 Abs. 1 dieser Verordnung beteiligt, bespricht zusammen mit der Schulleitung
+alle weiteren Geschäfte, die für die gesamte Schule von Bedeutung sind, und hat ein
+Antragsrecht an Schulleitung und Schulpflege.
 
 5. Inspektorat
 5.1. Allgemeines
 § 13
 Organisation
-1
 Das Inspektorat steht unter der Leitung des Departements Bildung, Kultur und
 Sport und ist in regionale, geleitete Inspektoratsgruppen gegliedert.
 2
@@ -176,34 +185,34 @@ zu.
 Es ist bezüglich der Ausbildung und Erfahrung seiner Inspektorinnen und Inspektoren im Schuldienst sowie der Vertretung von Frau und Mann ausgewogen zusammengesetzt.
 4
 …*
+1
+
 § 14
 Rechte der Inspektorinnen und Inspektoren
 1
 Die Inspektorinnen und Inspektoren haben das Recht, unmittelbar von Lehrpersonen, Schulleitungen, Schulpflegen, Eltern sowie Schülerinnen und Schülern die für
-ihre Arbeit erforderlichen Auskünfte zu verlangen, Einblick in die einschlägigen Unterlagen zu nehmen und diesbezüglich direkte Weisungen an die betroffenen Personen zu erteilen.
+ihre Arbeit erforderlichen Auskünfte zu verlangen, Einblick in die einschlägigen
+Unterlagen zu nehmen und diesbezüglich direkte Weisungen an die betroffenen
+Personen zu erteilen.
 2
 Sie treffen Schulpflege und Schulleitung der ihnen zugeteilten Schulen mindestens
 einmal jährlich zu einem Standortgespräch.
 
+5.2. Aufsicht
+§ 15 *
+
 4
 
+…
+
 401.115
-5.2. Aufsicht
-§ 15
-Einzelaufsicht
-1
-Schulpflege und Schulleitung können das Inspektorat um Beaufsichtigung einzelner Lehrpersonen ersuchen.
-2
-Lehrpersonen können von sich aus eine persönliche Einzelaufsicht verlangen.
-3
-Die Inspektorinnen und Inspektoren beaufsichtigen die Lehrpersonen in fachlicher,
-didaktischer und pädagogischer Hinsicht.
 § 16
 Schulaufsicht
-1
 Die Inspektorinnen und Inspektoren überprüfen die Umsetzung von Massnahmen,
 die aus den Empfehlungen der externen Schulevaluationsteams abgeleitet und von
 der Schulpflege beschlossen worden sind.
+1
+
 § 17
 Aufsicht aufgrund eines departementalen Auftrags
 1
@@ -236,10 +245,6 @@ deren Ersuchen.
 2
 Sie können Fachpersonen beiziehen oder vermitteln. Das Departement Bildung,
 Kultur und Sport ernennt entsprechend qualifizierte Personen.
-
-5
-
-401.115
 § 20
 Beratung der Schulen
 1
@@ -250,12 +255,16 @@ bei der Organisations-, Unterrichts- und Personalentwicklung,
 b)
 bei der Bewältigung schwieriger Situationen.
 
+5
+
+401.115
 6. Externe Schulevaluation
 § 21
 Modalität und Grundlagen
 1
 Die Schulen werden in der Regel im Abstand von 4 bis 6 Jahren evaluiert. Die
-Schulpflege kann im Einverständnis mit der Schulleitung und den Lehrpersonen dafür zulasten der Gemeinde einen kürzeren Rhythmus vorsehen.
+Schulpflege kann im Einverständnis mit der Schulleitung und den Lehrpersonen
+dafür zulasten der Gemeinde einen kürzeren Rhythmus vorsehen.
 2
 Die zu evaluierenden Schulen werden jährlich vom Departement Bildung, Kultur
 und Sport bestimmt.
@@ -285,10 +294,6 @@ Die Mitglieder des Evaluationsteams haben das Recht, unmittelbar von Schulpflege
 Auskünfte zu verlangen sowie Einblick in die einschlägigen Unterlagen zu nehmen.
 2
 Die Evaluationsteams können im Rahmen der externen Schulevaluation vergleichende Leistungstests durchführen oder Ergebnisse aus vergleichenden Leistungstests beiziehen.
-
-6
-
-401.115
 § 24
 Berichterstattung
 1
@@ -297,14 +302,18 @@ Zustände ausweisen: *
 a) * Funktionsfähigkeit,
 b) * Gefährdung der Funktionsfähigkeit,
 c) * Funktionsstörung.
+
+6
+
+401.115
 2
-Die Evaluationsteams informieren Schulpflege und Schulleitung sowie die zuständige Inspektoratsperson über die Evaluationsergebnisse vorab mündlich und erstatten anschliessend einen detaillierten schriftlichen Bericht. Bei Funktionsstörungen
-informieren die Evaluationsteams auch die Lehrpersonen direkt. Der Anspruch auf
-Zugang zum gesamten Evaluationsbericht ist für die vorgenannten Personen gewährleistet. *
+
+Die Evaluationsteams informieren Schulpflege und Schulleitung sowie
+die zuständige Inspektoratsperson über die Evaluationsergebnisse vorab mündlich
+und erstatten anschliessend einen detaillierten schriftlichen Bericht. Bei Funktionsstörungen informieren die Evaluationsteams auch die Lehrpersonen direkt. Der Anspruch auf Zugang zum gesamten Evaluationsbericht ist für die vorgenannten Personen gewährleistet. *
 3
 Schulpflege und Schulleitung setzen die zuständige Inspektoratsperson im
-Standortgespräch in Kenntnis über die von ihnen geplanten und beschlossenen
-Massnahmen. *
+Standortgespräch in Kenntnis über die von ihnen geplanten und beschlossenen Massnahmen. *
 4
 …*
 § 24a * Information des Departements
@@ -312,7 +321,7 @@ Massnahmen. *
 Die Stelle für externe Schulevaluation erstattet dem Departement Bildung, Kultur
 und Sport regelmässig einen zusammenfassenden Bericht mit Empfehlungen.
 2
-Sie informiert das Departement Bildung, Kultur und Sport in der Regel nach erfolgter Evaluation über die Ergebnisse des rechenschaftsorientierten Teils der jewei ligen Schule. Bei Funktionsstörungen ist der Bericht mit dringenden Empfehlungen
+Sie informiert das Departement Bildung, Kultur und Sport in der Regel nach erfolgter Evaluation über die Ergebnisse des rechenschaftsorientierten Teils der jeweiligen Schule. Bei Funktionsstörungen ist der Bericht mit dringenden Empfehlungen
 zu versehen.
 § 25
 Schulevaluationskommission
@@ -323,8 +332,7 @@ einem Mitglied des Erziehungsrats (Vorsitz),
 b)
 zwei Mitarbeitenden des Departements Bildung, Kultur und Sport;
 c)
-einem Mitglied der Vereinigung aargauischer Schulpflegepräsidentinnen und
--präsidenten (VASP),
+einem Mitglied der Vereinigung aargauischer Schulpflegepräsidentinnen und präsidenten (VASP),
 d)
 einem Mitglied des Verbands Schulleiterinnen und Schuleiter Kanton Aargau
 (VSLAG),
@@ -335,29 +343,31 @@ der Leiterin beziehungsweise des Leiters der Stelle für externe Schulevaluation
 2
 Die Schulevaluationskommission behandelt Einwendungen der Schulen, die sich
 gegen die im Bericht dargelegten Evaluationsergebnisse richten, und gibt Empfehlungen ab.
-
-7
-
-401.115
 § 26
 Massnahmen; ausserordentliche Schulevaluation
 1
 Werden Funktionsstörungen festgestellt, legen Schulpflege und Schulleitung ihre
-aufgrund des detaillierten Evaluationsberichts geplanten Massnahmen dem Inspektorat zur Genehmigung vor. In der Regel findet innerhalb von zwei Jahren eine Nachevaluation statt. *
+aufgrund des detaillierten Evaluationsberichts geplanten Massnahmen dem Inspektorat zur Genehmigung vor. In der Regel findet innerhalb von zwei Jahren eine
+Nachevaluation statt. *
 2
 Das Inspektorat kann zusätzliche Massnahmen anordnen, wenn Schulpflege und
 Schulleitung die festgestellten Qualitätsmängel nicht von sich aus zu beheben vermögen.
+7
+
+401.115
 3
+
 Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulevaluationskommission, des Inspektorats oder der betreffenden Schulpflege selber
 eine ausserordentliche Schulevaluation zur Überprüfung der Massnahmenumsetzung
 anordnen.
+
 § 27
 Weitergabe und Veröffentlichung von Berichten
-1
 Die Schulpflege hat als öffentliches Organ die Verfügungsmacht über die Evaluationsberichte und ist verantwortliche Behörde im Sinne des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
 24. Oktober 2006 1). *
 2
 Sie informiert die Öffentlichkeit in geeigneter Weise über die Ergebnisse des rechenschaftsorientierten Teils der Evaluation. *
+1
 
 7. Schluss- und Übergangsbestimmungen
 § 28 *
@@ -370,13 +380,19 @@ Sie informiert die Öffentlichkeit in geeigneter Weise über die Ergebnisse des 
 
 § 30
 Anpassung geltenden Rechts
-1
 Die Verordnung über die Volksschule vom 29. April 1985 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 2
-Die Verordnung über die Abschlussprüfung an den Bezirksschulen und den ordentlichen Übertritt an die Mittelschulen (Verordnung Bezirksschulabschlussprüfung, V
-BAP) vom 13. November 1972 3) wird wie folgt geändert:
+Die Verordnung über die Abschlussprüfung an den Bezirksschulen und den ordentlichen
+Übertritt
+an
+die
+Mittelschulen
+(Verordnung
+Bezirksschulabschlussprüfung, V BAP) vom 13. November 1972 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+1
+
 1)
 2)
 
@@ -392,10 +408,12 @@ AGS Bd. 8. S. 341; Bd. 9 S. 197; Bd. 10 S. 153, 687; Bd. 11 S. 169; Bd. 12 S. 25
 S. 467; 1998 S. 185; 1999 S. 127 (SAR 421.751)
 
 401.115
+
 § 31
 Inkrafttreten
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
+1. Januar 2006 in Kraft.
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2006 in Kraft.
 
 Aarau, 23. November 2005
 
@@ -440,6 +458,7 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+17.12.2014
 
 10
 
@@ -473,6 +492,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2015
 
 Element
 § 13 Abs. 4
@@ -504,6 +524,7 @@ Anhang 1
 § 28
 § 29
 Anhang 1
+§ 15
 
 Änderung
 eingefügt
@@ -532,6 +553,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -566,6 +588,7 @@ AGS 2012/7-8
 AGS 2012/7-8
 AGS 2012/7-8
 AGS 2012/7-8
+AGS 2014/6-22
 
 401.115
 
@@ -581,6 +604,7 @@ Element
 § 11
 § 13 Abs. 4
 § 13 Abs. 4
+§ 15
 § 22 Abs. 1, lit. b)
 § 22 Abs. 2
 § 22 Abs. 3
@@ -612,6 +636,7 @@ Beschluss
 27.06.2012
 08.11.2006
 27.06.2012
+17.12.2014
 17.11.2010
 17.11.2010
 17.11.2010
@@ -643,6 +668,7 @@ Inkrafttreten
 01.08.2013
 01.01.2007
 01.08.2013
+01.08.2015
 01.01.2011
 01.01.2011
 01.01.2011
@@ -675,6 +701,7 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -705,6 +732,7 @@ AGS 2012/7-8
 AGS 2012/7-8
 AGS 2006 S. 232
 AGS 2012/7-8
+AGS 2014/6-22
 AGS 2010/5-33
 AGS 2010/5-33
 AGS 2010/5-33
