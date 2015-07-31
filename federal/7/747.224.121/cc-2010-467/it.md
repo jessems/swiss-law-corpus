@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Ordinanza del DATEC dell' 11 giugno 2010 sulla messa in vigore del regolamento concernente il personale di navigazione sul Reno"
 lang: "it"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20131201-it-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20150801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20150801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DATEC
 sulla messa in vigore del regolamento
 concernente il personale di navigazione sul Reno
-dell’11 giugno 2010 (Stato 1° dicembre 2013)
+dell’11 giugno 2010 (Stato 1° agosto 2015)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni (DATEC),
@@ -22,6 +22,7 @@ navigazione interna;
 in esecuzione della risoluzione 2010-I-8 della Commissione centrale per
 la navigazione sul Reno,
 ordina:
+
 Art. 1
 Il regolamento concernente il personale di navigazione sul Reno, nel tenore approvato dalla Commissione centrale per la navigazione sul Reno il 2 giugno 20102, è
 messo in vigore con effetto dal 1° luglio 2011 per il tratto del Reno compreso tra il
@@ -40,15 +41,17 @@ RU 2010 3403
 1
 RS 747.201
 2
-RS 747.224.121. Questo R non è pubblicato nella RU (vedi RU 2011 3653 3655, 2012
-703 7155 e 2013 743). Può essere consultato gratuitamente all’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dal sito www.bav.admin.ch. Ne possono
-essere richieste copie all’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
+RS 747.224.121. Il testo di questo R non è pubblicato nella RU (RU 2011 3655, 2012 703
+7155, 2013 743 e 2015 2363). Può essere consultato gratuitamente all’Ufficio federale dei
+trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dal sito www.bav.admin.ch (soltanto in
+tedesco o francese). Ne possono essere richieste copie all’UFCL, Vendita di pubblicazioni
+federali, 3003 Berna.
 
 1
 
 747.224.121
 
-Navigazione sul Reno
+Navigazione
 
 Art. 4
 Sono abrogati il regolamento del 31 maggio 20073 concernente le patenti per la
