@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150701-fr-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er juillet 2015)
+du 26 octobre 2011 (Etat le 1er août 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7964,6 +7964,7 @@ tarifaire douane par
 1103.1912
 1103.1993
 1104.1220
+1104.1929
 34
 
 60
@@ -8006,6 +8007,7 @@ tarifaire douane par
 23.00 *
 25.00 *
 19.70 *
+25.55 *
 
 Numéro Droit de
 tarifaire douane par
@@ -8051,6 +8053,7 @@ tarifaire douane par
 1103.1922
 1103.2012
 1104.1290
+1104.1993
 
 4.70
 9.00 *
@@ -8090,6 +8093,7 @@ tarifaire douane par
 16.70 *
 23.00 *
 21.15 *
+29.00 *
 
 Numéro Droit de
 tarifaire douane par
@@ -8135,6 +8139,7 @@ tarifaire douane par
 1103.1929
 1103.2022
 1104.1912
+1104.2220
 
 0.00
 12.00
@@ -8174,6 +8179,7 @@ tarifaire douane par
 21.15 *
 23.00 *
 23.00 *
+21.10 *
 
 Numéro Droit de
 tarifaire douane par
@@ -8219,6 +8225,7 @@ tarifaire douane par
 1103.1932
 1103.2092
 1104.1922
+1104.2230
 
 3.70
 12.00
@@ -8258,9 +8265,10 @@ tarifaire douane par
 0.00
 25.00 *
 25.00 *
+19.70 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 juin 2015, en vigueur depuis le
-1er juil. 2015 (RO 2015 2483).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 juil. 2015, en vigueur depuis le
+1er août 2015 (RO 2015 2487).
 
 916.01
 
@@ -8272,7 +8280,6 @@ tarifaire douane par
 (CHF)
 [1]
 
-1104.1929
 1104.2320
 1104.2932
 1104.3081
@@ -8326,8 +8333,8 @@ tarifaire douane par
 1509.9010
 1511.9091
 1512.2110
+1513.1991
 
-25.55 *
 7.00
 25.55 *
 2.70
@@ -8381,6 +8388,7 @@ tarifaire douane par
 0.00
 0.00
 0.00
+0.00
 
 Numéro Droit de
 tarifaire douane par
@@ -8388,7 +8396,6 @@ tarifaire douane par
 (CHF)
 [1]
 
-1104.1993
 1104.2390
 1104.2933
 1104.3093
@@ -8442,8 +8449,8 @@ tarifaire douane par
 1510.0010
 1512.1110
 1512.2910
+1513.2110
 
-29.00 *
 28.35
 25.00 *
 0.00
@@ -8497,6 +8504,7 @@ tarifaire douane par
 0.00
 0.00
 0.00
+0.00
 
 Numéro Droit de
 tarifaire douane par
@@ -8504,7 +8512,6 @@ tarifaire douane par
 (CHF)
 [1]
 
-1104.2220
 1104.2912
 1104.2993
 1105.1021
@@ -8558,8 +8565,8 @@ tarifaire douane par
 1511.1010
 1512.1911
 1513.1110
+1513.2911
 
-21.10 *
 22.00 *
 28.00 *
 8.70
@@ -8613,6 +8620,7 @@ tarifaire douane par
 0.00
 0.00
 0.00
+0.00
 
 Numéro Droit de
 tarifaire douane par
@@ -8620,7 +8628,6 @@ tarifaire douane par
 (CHF)
 [1]
 
-1104.2230
 1104.2923
 1104.3070
 1105.2021
@@ -8674,8 +8681,8 @@ tarifaire douane par
 1511.9011
 1512.1991
 1513.1911
+1513.2991
 
-19.70 *
 0.70
 2.70
 10.70
@@ -8729,6 +8736,7 @@ tarifaire douane par
 0.00
 0.00
 0.00
+0.00
 
 61
 
@@ -8742,7 +8750,6 @@ tarifaire douane par
 (CHF)
 [1]
 
-1513.1991
 1514.1110
 1515.1110
 1515.3010
@@ -8773,7 +8780,6 @@ tarifaire douane par
 0.00
 0.00
 0.00
-0.00
 6.00
 0.00
 0.00
@@ -8790,7 +8796,6 @@ tarifaire douane par
 (CHF)
 [1]
 
-1513.2110
 1514.1910
 1515.1910
 1515.5011
@@ -8819,7 +8824,6 @@ tarifaire douane par
 0.00
 0.00
 0.00
-0.00
 8.70
 0.00
 0.00
@@ -8838,7 +8842,6 @@ tarifaire douane par
 (CHF)
 [1]
 
-1513.2911
 1514.9110
 1515.2110
 1515.5020
@@ -8867,7 +8870,6 @@ tarifaire douane par
 0.00
 0.00
 0.00
-0.00
 6.00
 0.00
 1.00
@@ -8884,7 +8886,6 @@ tarifaire douane par
 (CHF)
 [1]
 
-1513.2991
 1514.9910
 1515.2910
 1515.9011
@@ -8904,7 +8905,6 @@ tarifaire douane par
 2309.9089
 3823.1110
 
-0.00
 0.00
 0.00
 0.00
