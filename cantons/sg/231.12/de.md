@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.12"
 title: "Gebührentarif für die Berufsbildung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/82756/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/82768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16771"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
 für die Berufsbildung
-vom 9. März 2010 (Stand 1. Januar 2015)
+vom 9. März 2010 (Stand 1. August 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -91,6 +91,10 @@ Art. 2, Abs. 1, a)
 Anhang 1
 Anhang 1
 Anhang –
+Anhang –
+Anhang –
+Anhang –
+Anhang –
 
 Änderungstyp
 Grunderlass
@@ -98,6 +102,10 @@ geändert
 Inhalt geändert
 aufgehoben
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 45–43
@@ -105,6 +113,10 @@ nGS-Fundstelle
 2015-010
 2015-010
 2015-010
+2015-010
+2015-060
+2015-082
+2015-082
 
 Erlassdatum
 09.03.2010
@@ -112,6 +124,10 @@ Erlassdatum
 14.10.2014
 14.10.2014
 14.10.2014
+14.10.2014
+17.03.2015
+22.09.2015
+22.09.2015
 
 Vollzugsbeginn
 01.08.2010
@@ -119,6 +135,10 @@ Vollzugsbeginn
 01.08.2014
 01.01.2015
 01.01.2015
+01.08.2015
+01.08.2015
+01.01.2015
+01.08.2015
 
 Änderungstyp
 Grunderlass
@@ -126,6 +146,10 @@ geändert
 Inhalt geändert
 aufgehoben
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 45–43
@@ -133,6 +157,10 @@ nGS-Fundstelle
 2015-010
 2015-010
 2015-010
+2015-010
+2015-060
+2015-082
+2015-082
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -141,6 +169,10 @@ Erlassdatum
 14.10.2014
 14.10.2014
 14.10.2014
+14.10.2014
+17.03.2015
+22.09.2015
+22.09.2015
 
 Vollzugsbeginn
 01.08.2010
@@ -148,6 +180,10 @@ Vollzugsbeginn
 01.08.2014
 01.01.2015
 01.01.2015
+01.08.2015
+01.08.2015
+01.01.2015
+01.08.2015
 
 Bestimmung
 Erlass
@@ -155,31 +191,38 @@ Art. 2, Abs. 1, a)
 Anhang 1
 Anhang 1
 Anhang –
+Anhang –
+Anhang –
+Anhang –
+Anhang –
 
 3
 
-231.12
+231.12
 Anhang
 1. Berufliche Grundbildung1
 Brückenangebote
 Nr.
 
 1	Als Gebühr für das allgemeine Berufsvorbereitungsjahr bezahlen Lernende
-1.1
-mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
-1.2
-ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
+1.12 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
+1.22 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
 2	Als Gebühr für den gestalterischen Vorkurs bezahlen Kursteilnehmende
 2.1
 mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
 2.2
 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
-32
-42
-52
-62
-72
-82
+33
+43
+53
+64	Als Gebühr für die Vorlehre und für den Integrationskurs
+für Fremdsprachige bezahlen Lernende je Schuljahr
+6.1
+mit stipendienrechtlichem Wohnsitz im Kanton St.Gallen
+6.2
+ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
+73
+83
 
 Fr.
 
@@ -189,11 +232,14 @@ Fr.
 4 200.–
 18 500.–
 
+900.–
+5 600.–
+
 Lehrwerkstätten
 Nr.
 
 9	Als Gebühr für die Lehrwerkstätte für Gestalterinnen /
-Gestalter3 des Gewerblichen Berufs- und Weiterbildungszentrums St.Gallen bezahlen Lernende je Lehrjahr
+Gestalter 5 des Gewerblichen Berufs- und Weiterbildungszentrums St.Gallen bezahlen Lernende je Lehrjahr
 9.1
 bei stipendienrechtlichem Wohnsitz im Kanton St.Gallen
 ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen
@@ -209,17 +255,20 @@ Fr.
 
 30 000.–
 
+1	Ganzer Abschnitt geändert durch Nachtrag vom 13. Dezember 2011, nGS 47–5.
+2	
+Geändert durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010, und III. Nachtrag vom
+17. März 2015, nGS 2015-060; in Vollzug ab 1. August 2015.
+3	Ganzer Abschnitt aufgehoben durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in
+Vollzug ab 1. Januar 2015.
+4	Eingefügt durch IV. Nachtrag vom 22. September 2015, nGS 2015-082.
+5
+Neue Berufsbezeichnung ab Lehrbeginn 2010 / 2011: Grafiker / Grafikerin.
+
+231.12
 Bildung in beruflicher Praxis
 11	Als Gebühr für eine Zwischenprüfung bezahlt, wer deren
 Durchführung verlangt hat  . . . . . . . . . . . . . . . . . . . . . . . . .  50.– bis   400.–
-
-1	Ganzer Abschnitt geändert durch Nachtrag vom 13. Dezember 2011, nGS 47–5.
-2	Ganzer Abschnitt aufgehoben durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in
-Vollzug ab 1. Januar 2015.
-3
-Neue Berufsbezeichnung ab Lehrbeginn 2010 / 2011: Grafiker / Grafikerin.
-
-231.12
 Berufsfachschulen
 12	Als einmalige Einschreibgebühr für den Berufsmaturitätsunterricht bezahlen Kandidatinnen und Kandidaten  . . . .
 13	Als Gebühr für den Berufsmaturitätsunterricht für gelernte
@@ -257,6 +306,11 @@ Kanton St.Gallen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 450.–
 650.–
 
+1
+Geändert durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
+2	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
+
+231.12
 2. Höhere Berufsbildung
 Nr.
 
@@ -265,6 +319,14 @@ Lektion
 18.1 in der Höheren Fachschule . . . . . . . . . . . . . . . . . . . . . . . . . .
 18.2 in einem Vorbereitungskurs auf eine Höhere Fachprüfung
 18.3 in einem Vorbereitungskurs auf eine Berufsprüfung  . . . .
+191	Studierende ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen bezahlen zusätzlich zur Gebühr nach Nr. 18
+dieses Erlasses den geltenden Tarif je Jahreswochenlektion
+19.12	an höheren Fachschulen nach der Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren
+Fachschulen (HFSV) vom 22. März 20123, wenn nicht der
+entsprechende Wohnsitzkanton diesen Beitrag übernimmt
+19.2 2	an einen Vorbereitungskurs auf eine Höhere Fachprüfung
+oder eine Berufsprüfung nach der Interkantonalen Fachschulvereinbarung vom 27. August 19984, wenn die Zahlungsbereitschaft für den entsprechenden Bildungsgang vom
+Wohnsitzkanton nicht erklärt wurde
 
 Fr.
 
@@ -272,16 +334,7 @@ Fr.
 5.– bis 50.–
 5.– bis 50.–
 
-1
-Geändert durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
-2	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. Januar 2015.
-
-231.12
-19	Studierende in der Höheren Berufsbildung ohne stipendienrechtlichen Wohnsitz im Kanton St.Gallen bezahlen
-zusätzlich zur Gebühr nach Nr. 18 dieses Erlasses den nach
-der Interkantonalen Fachschulvereinbarung vom 27. Au­gust
-19981 geltenden Tarif je Jahreswochenlektion.
-3. Berufs-, Studien- und Laufbahnberatung 2
+3. Berufs-, Studien- und Laufbahnberatung 5
 Nr.
 
 20	In kantonalen Berufs-, Studien- und Laufbahnberatungsstellen bezahlen
@@ -297,7 +350,18 @@ Fr.
 130.–
 50.– bis 500.–
 
-4. Gestalterischer Vorkurs für Erwachsene 3
+1	
+Geändert durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. August 2015.
+2
+Eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. August 2015.
+3
+sGS 231.811.
+4
+sGS 211.82.
+5	Ganzer Abschnitt geändert durch Nachtrag vom 13. Dezember 2011, nGS 47–5.
+
+231.12
+4. Gestalterischer Vorkurs für Erwachsene 1
 Nr.
 
 21	Als Gebühr für den Vollzeitlehrgang des Gestalterischen
@@ -317,7 +381,4 @@ Fr.
 9 750.–
 4 500.–
 
-1
-sGS 211.82.
-2	Ganzer Abschnitt geändert durch Nachtrag vom 13. Dezember 2011, nGS 47–5.
-3	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. August 2014.
+1	Ganzer Abschnitt eingefügt durch II. Nachtrag vom 14. Oktober 2014, nGS 2015-010; in Vollzug ab 1. August 2014.
