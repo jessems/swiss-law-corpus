@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/1907/show_as_json"
+version: "2015-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.155/versions/2117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Handelsmittelschule
 
 (V HMS)
 
-Vom 19.05.2010 (Stand 01.01.2014)
+Vom 19.05.2010 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007[^1], die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009[^2] sowie die Art. 14 Abs. 3, 23 Abs. 3, 24 Abs. 2, 25 Abs. 1, 30 Abs. 3 und 35 Abs. 2 der Verordnung über die Berufsmaturität (Berufsmaturitätsverordnung) vom 30. November 1998[^3],
+gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007[^1], die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009[^2] sowie die Art. 8 Abs. 2, 14 Abs. 1, 20 Abs. 1, 27 Abs. 2 und 34 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 [^3], \*
 
 beschliesst:
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), die Berufsmaturität kaufmännischer Richtung an Handelsmittelschulen sowie den Übertritt ans Gymnasium.
+<sup>1</sup> Diese Verordnung regelt die Beurteilungen, die Promotionsentscheide, das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) sowie die Berufsmaturität kaufmännischer Richtung an Handelsmittelschulen. \*
 
 ###### § 2 Beurteilung
 
@@ -45,62 +45,73 @@ beschliesst:
 
 <sup>3</sup> Über Art und Umfang der Massnahmen zum Nachteilsausgleich entscheidet im Rahmen von § 2 die Schulleitung.
 
-# 2. Promotionsentscheide und Zwischenbeurteilung
+# 2. Promotion \*
 
 ###### § 3 Promotionsentscheide
 
 <sup>1</sup> Promotionsentscheide dienen der Zuordnung der Schülerinnen und Schüler in diejenigen Klassen, die ihren Fähigkeiten entsprechen, sowie der Entlassung derjenigen Schülerinnen und Schüler, die den schulischen Anforderungen nicht zu genügen vermögen.
 
-<sup>2</sup> Promotionsentscheide werden am Ende der Probezeit und am Ende des 1. und 2. Schuljahrs getroffen. Beurteilungsperiode ist die Probezeit beziehungsweise das jeweils vorangegangene Schuljahr.
+<sup>2</sup> Die Promotionskonferenz setzt die Zeugnisnoten fest und entscheidet am Ende jedes Semesters über die Promotion ins nächste Semester. \*
 
-<sup>3</sup> Die Promotionskonferenz setzt die Noten fest und trifft die Promotionsentscheide.
+<sup>3</sup> … \*
 
 ###### § 4 Promotionsfächer
 
-<sup>1</sup> Promotionsfächer in der 1. Klasse sind:
+<sup>1</sup> Promotionswirksam in der 1. Klasse sind: \*
 
-Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staatslehre, Volkswirtschaft/Betriebswirtschaft/Recht, Mathematik, Finanz- und Rechnungswesen, Wirtschaftsgeografie, Naturwissenschaften, Information/Kommunikation/Administration (IKA) und Sport.
+- a) \* die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik;
+- b) \* die Schwerpunktfächer Finanz und Rechnungswesen sowie Wirtschaft und Recht;
+- c) \* die Ergänzungsfächer Geschichte und Politik sowie Technik und Umwelt;
+- d) \* das für das eidgenössische Fähigkeitszeugnis erforderliche Fach (EFZ-Fach) Information, Kommunikation, Administration (IKA);
+- e) \* das Fach Sport.
 
-<sup>2</sup> Promotionsfächer in der 2. Klasse sind:
+<sup>2</sup> Promotionswirksam in der 2. Klasse sind: \*
 
-- a) Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staatslehre, Volkswirtschaft/Betriebswirtschaft/ Recht, Mathematik, Finanz- und Rechnungswesen, Information/ Kommunikation/Administration, Projektunterricht/Interdisziplinäre Projektarbeit (IDAP) und Sport, sowie
-- b) entweder das Ergänzungsfach Wirtschaftsgeografie, Naturwissenschaften oder Italienisch beziehungsweise Spanisch. Wenn mehr als ein Ergänzungsfach belegt wird, zählt dasjenige mit der besten Note.
+- a) \* die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik;
+- b) \* die Schwerpunktfächer Wirtschaft und Recht sowie Finanz- und Rechnungswesen;
+- c) \* das Ergänzungsfach Geschichte und Politik;
+- d) \* die EFZ-Fächer Information, Kommunikation, Administration (IKA), Projekte Vertiefen und Vernetzen sowie Integrierte Praxisteile (IPT);
+- e) \* ein zusätzliches, allgemeinbildendes Fach der schulisch organisierten Grundbildung gemäss Bildungsplan (SOG+-Fach) und das Fach Sport. Wenn mehr als ein SOG+-Fach belegt wird, zählt dasjenige mit der besseren Note.
+
+<sup>3</sup> Promotionswirksam im 1. Semester der 3. Klasse sind: \*
+
+- a) die Grundlagenfächer Deutsch, Französisch beziehungsweise Italienisch, Englisch und Mathematik;
+- b) die Schwerpunktfächer Wirtschaft und Recht sowie Finanz- und Rechnungswesen;
+- c) das Ergänzungsfach Geschichte und Politik;
+- d) das EFZ-Fach Information, Kommunikation, Administration (IKA);
+- e) ein SOG+-Fach und das Fach Sport. Wenn mehr als ein SOG+-Fach belegt wird, zählt dasjenige mit der besseren Note.
+
+###### § 4a \* Anrechnung bereits erbrachter Lernleistungen
+
+<sup>1</sup> Die Schulleitung entscheidet über Dispensationen vom Unterricht. Sofern sich die Dispensation auf das Qualifikationsverfahren auswirkt, entscheidet das Departement Bildung, Kultur und Sport (BKS).
 
 ###### § 5 Definitive Aufnahme, Beförderung
 
-<sup>1</sup> Schülerinnen und Schüler werden nach der allfälligen Probezeit, welche bis zum Ende des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des Schuljahrs in die nächsthöhere Klasse befördert, wenn in den Promotionsfächern
+<sup>1</sup> Schülerinnen und Schüler werden nach der allfälligen Probezeit, welche bis zum Ende des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des Semesters definitiv befördert, wenn kumulativ die Promotionsvoraussetzungen gemäss Art. 17 BMV erfüllt sind sowie in den Promotionsfächern gemäss § 4 \*
 
 - a) der Durchschnitt der Fachnoten mindestens 4,0 beträgt,
 - b) höchstens drei Fachnoten ungenügend sind,
 - c) die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert 2,5 nicht übersteigt.
 
-<sup>2</sup> Liegen wichtige Gründe vor, können Schülerinnen und Schüler, welche die Voraussetzungen von Absatz 1 nicht erfüllen, definitiv aufgenommen beziehungsweise befördert werden, wenn ihnen für das Erreichen der Lernziele der entsprechenden Klasse eine günstige Prognose gestellt werden kann.
+<sup>2</sup> … \*
 
 ###### § 6 Nichtbeförderung
 
-<sup>1</sup> Wer am Ende eines Schuljahrs die Voraussetzungen gemäss § 5 erstmals nicht erfüllt, wird nicht befördert.
+<sup>1</sup> Wer die Voraussetzungen gemäss § 5 am Ende eines Semesters nicht erfüllt, wird provisorisch befördert. Nach einer provisorischen Beförderung müssen die Voraussetzungen gemäss § 5 am Ende des nachfolgenden Semesters erfüllt werden, andernfalls müssen die letzten beiden absolvierten Semester repetiert werden. \*
 
 <sup>2</sup> Eine freiwillige Repetition gilt als Nichtbeförderung.
 
 ###### § 7 Entlassung
 
-<sup>1</sup> Wer am Ende der Probezeit oder nach bereits einmal erfolgter Nichtbeförderung die Voraussetzungen gemäss § 5 nicht beziehungsweise wieder nicht erfüllt, wird aus der Schule entlassen.
+<sup>1</sup> Wer am Ende der Probezeit die Voraussetzungen gemäss § 5 nicht erfüllt, wird aus der Schule entlassen. \*
 
-###### § 8 Zeugnis
+<sup>2</sup> Wer nach erfolgter Nichtbeförderung die Voraussetzungen gemäss § 5 ein weiteres Mal nicht erfüllt, wird aus der Schule entlassen. \*
 
-<sup>1</sup> Zeugnisse werden an den Promotionsterminen und am Ende des 3. Schuljahrs ausgestellt. Bei der Zwischenbeurteilung gemäss § 9 wird ein Zwischenzeugnis ausgestellt.
+###### § 8 \* …
 
-<sup>2</sup> Das Zeugnis enthält die Noten sämtlicher Fächer, an den Promotionsterminen den Promotionsentscheid und in den Fällen von § 5 Abs. 2 eine zusätzliche Begründung.
+###### § 9 \* …
 
-###### § 9 Zwischenbeurteilung
-
-<sup>1</sup> Die Zwischenbeurteilung ist eine Standortbestimmung. Sie wird jeweils am Ende des 1. Semesters vorgenommen.
-
-<sup>2</sup> Die Promotionskonferenz nimmt die Zwischenbeurteilungen vor.
-
-###### § 10 Gespräch
-
-<sup>1</sup> Ergibt die Zwischenbeurteilung eine für den weiteren Ausbildungsverlauf ungünstige Prognose, so führt die zuständige Abteilungslehrperson mit der Schülerin oder dem Schüler ein Gespräch zur Klärung der Gründe und über die allenfalls zu treffenden Massnahmen.
+###### § 10 \* …
 
 ###### § 11 \* …
 
@@ -110,110 +121,92 @@ Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staa
 
 <sup>1</sup> Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) richtet sich nach den massgebenden Bestimmungen des Bundes und der Verordnung über die Berufs- und Weiterbildung (VBW) vom 7. November 2007[^4].
 
+<sup>2</sup> Das BKS entscheidet auf Antrag der Schulleitung über das Bestehen des schulischen Teils des Qualifikationsverfahrens. \*
+
 # 4. Berufsmaturität
 
-## 4.1. Schulische Prüfung
+## 4.1. Abschlussprüfung \*
 
 ###### § 13 Prüfungstermin, Zulassung
 
-<sup>1</sup> Die schulische Prüfung findet am Ende des Lehrgangs statt.
+<sup>1</sup> Die Abschlussprüfung findet am Ende der schulischen Ausbildung statt. \*
 
-<sup>2</sup> Die Zulassung zur Prüfung setzt den Besuch des letzten Schuljahrs in der Regel an derjenigen Lehranstalt voraus, an welcher die Prüfung abgelegt wird.
+<sup>2</sup> Die Zulassung zur Abschlussprüfung setzt den Besuch des letzten Schuljahrs in der Regel an derjenigen Lehranstalt voraus, an welcher die Prüfung abgelegt wird. \*
 
-###### § 14 Prüfungsziel, Inhalte und Anforderungen
+###### § 13a \* Prüfungsorganisation
 
-<sup>1</sup> Die Schülerinnen und Schüler haben sich durch die schulische Prüfung über die von der Schule vermittelten beruflichen Kenntnisse und für die Fachhochschulreife erforderliche Allgemeinbildung auszuweisen.
+<sup>1</sup> Für die Organisation und Durchführung der Abschlussprüfung ist die von der jeweiligen Schule beauftragte Prüfungsleitung zuständig.
 
-<sup>2</sup> Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
+<sup>2</sup> Die Handelsmittelschulen erstellen eine einheitliche Prüfungswegleitung und unterbreiten diese dem BKS zur Genehmigung.
 
-<sup>3</sup> Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den Lehrplanzielen.
+###### § 13b \* Validierung
 
-###### § 15 Prüfungsfächer
+<sup>1</sup> Die Validierung der Prüfungsaufgaben obliegt den Handelsmittelschulen in Zusammenarbeit mit den Fachhochschulen.
 
-<sup>1</sup> Prüfungsfächer sind Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staatslehre, Volkswirtschaft/Betriebswirtschaft/ Recht, Mathematik sowie Finanz- und Rechnungswesen.
+###### § 14 \* …
+
+###### § 15 \* …
 
 ###### § 16 Art und Dauer der Prüfungen
 
-<sup>1</sup> Die Fächer werden folgendermassen geprüft:
+<sup>1</sup> … \*
 
-| Fach | Art | Dauer |
-|---|---|---|
-| Deutsch | Schriftlich | 120 Minuten |
-| Deutsch | Mündlich | 15 Minuten |
-| Französisch beziehungsweise Italienisch | Schriftlich | 90 Minuten |
-| Französisch beziehungsweise Italienisch | Mündlich (mit Hörverständnis) | 40 Minuten |
-| Englisch | Schriftlich | 90 Minuten |
-| Englisch | Mündlich (mit Hörverständnis) | 40 Minuten |
-| Geschichte und Staatslehre | Mündlich | 20 Minuten |
-| Volkswirtschaft/Betriebswirtschaft/Recht (VBR) | Schriftlich | 120 Minuten |
-| Mathematik | Schriftlich | 150 Minuten |
-| Finanz- und Rechnungswesen | Schriftlich | 180 Minuten |
+<sup>1<sup>bis</sup></sup> Hinsichtlich Art und Dauer der Abschlussprüfung ist der Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) im Zusammenhang mit der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, massgebend. \*
+
+<sup>2</sup> Die Grundlagenfächer Französisch beziehungsweise Italienisch und Englisch werden schriftlich geprüft. \*
+
+<sup>3</sup> Die mündlichen Abschlussprüfungen in den Grundlagenfächern Deutsch, Französisch beziehungsweise Italienisch und Englisch dauern je Fach 15 Minuten. \*
+
+###### § 16a \* Anrechnung bereits erbrachter Lernleistungen
+
+<sup>1</sup> Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann auf Gesuch hin durch das BKS von der Abschlussprüfung dispensiert werden. Im Berufsmaturitätszeugnis wird der Vermerk "erfüllt" eingetragen.
 
 ###### § 17 Fremdsprachen
 
-<sup>1</sup> Bei Fremdsprachen können anstelle der Schulprüfungen die Ergebnisse von internationalen Prüfungen gemäss der jeweils aktuellen Evaluationstabelle der Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission berücksichtigt werden.
+<sup>1</sup> Bei Fremdsprachen können anstelle von Schulprüfungen vom SBFI anerkannte Fremdsprachendiplome einen Teil der Abschlussprüfung im entsprechenden Fach oder die ganze Abschlussprüfung ersetzen. \*
 
-###### § 18 Prüfungsnoten
-
-<sup>1</sup> Die Ergebnisse der einzelnen Prüfungen sind in ganzen und halben Noten auszudrücken. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
-
-<sup>2</sup> Werden schriftliche und mündliche Noten gesetzt, entspricht die Prüfungsnote dem ungerundeten Mittel der beiden Noten.
+###### § 18 \* …
 
 ###### § 19 Verstösse gegen die Prüfungsordnung
 
-<sup>1</sup> Bei nachgewiesenen unredlichen Handlungen wird die ganze schulische Prüfung auf Antrag der Prüfungsleitung durch das Departement Bildung, Kultur und Sport für ungültig und nicht bestanden erklärt. Die Kandidatinnen und Kandidaten sind vor Beginn der schulischen Prüfung von der Schulleitung darauf aufmerksam zu machen.
+<sup>1</sup> Das BKS erklärt die Abschlussprüfung für ungültig, wenn unredliche Handlungen begangen werden, insbesondere wenn unerlaubte Hilfsmittel verwendet werden. Die Kandidatinnen und Kandidaten sind vor Beginn der Abschlussprüfung von der Schulleitung darauf aufmerksam zu machen. \*
 
-<sup>2</sup> Die schulische Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
+<sup>2</sup> Die Abschlussprüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat. \*
 
-<sup>3</sup> Auf Gesuch hin kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die Zeugnisnoten des Wiederholungsjahrs für die schulische Prüfung.
+<sup>3</sup> Auf Gesuch hin kann das letzte Schuljahr wiederholt werden. In diesem Fall zählen die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. \*
 
-###### § 20 Prüfungsorganisation
+###### § 20 \* …
 
-<sup>1</sup> Für die Organisation und Durchführung der schulischen Prüfung ist die von der jeweiligen Schule beauftragte Prüfungsleitung zuständig.
+## 4.2. Berufsmaturitätsabschluss \*
 
-## 4.2. Berufsmaturitätsabschluss und Berufsmaturitätszeugnis
+###### § 21 \* …
 
-###### § 21 Berufsmaturitätsabschlussfächer
-
-<sup>1</sup> Für den Berufsmaturitätsabschluss massgebend sind die Grundlagenfächer, das Schwerpunktfach und ein Ergänzungsfach gemäss Anhang 6 der Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai 2010[^5]. Ist mehr als ein Ergänzungsfach gewählt worden, zählt dasjenige mit der besten Note.
-
-###### § 22 Fachnoten
-
-<sup>1</sup> In denjenigen Fächern, die schriftlich oder mündlich geprüft werden, entspricht die Fachnote dem auf eine Dezimalstelle gerundeten arithmetischen Mittel von Vorschlagsnote und der schriftlichen oder mündlichen Prüfungsnote. Die Vorschlagsnote ist die Zeugnisnote des letzten schulischen Ausbildungsjahrs.
-
-<sup>2</sup> In denjenigen Fächern, die schriftlich und mündlich geprüft werden, entspricht die Fachnote dem auf eine Dezimalstelle gerundeten arithmetischen Mittel von Vorschlagsnote und dem ungerundeten Mittel der schriftlichen und mündlichen Prüfungsnote. Die Vorschlagsnote ist die Zeugnisnote des letzten schulischen Ausbildungsjahrs.
-
-<sup>3</sup> Im Ergänzungsfach entspricht die Fachnote der Zeugnisnote des letzten schulischen Ausbildungsjahrs.
+###### § 22 \* …
 
 ###### § 23 Notengebung und Antrag
 
-<sup>1</sup> Der Notenkonvent gemäss § 17 der Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November 2007[^6] setzt die Fachnoten fest und stellt dem Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise Nichtbestehen des Berufsmaturitätsabschlusses.
+<sup>1</sup> Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung stellt dem BKS Antrag auf Bestehen beziehungsweise Nichtbestehen des Berufsmaturitätsabschlusses. \*
 
-###### § 24 Bestehensnorm
+###### § 24 \* …
 
-<sup>1</sup> Der Berufsmaturitätsabschluss ist bestanden, wenn
+###### § 25 Entscheid Berufsmaturitätsabschluss \*
 
-- a) die Gesamtnote mindestens 4,0 beträgt,
-- b) höchstens zwei Fachnoten ungenügend sind,
-- c) die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert 2,0 nicht übersteigt.
+<sup>1</sup> Das BKS entscheidet über das Bestehen des Berufsmaturitätsabschlusses. \*
 
-<sup>2</sup> Die Gesamtnote ist der Durchschnitt aus allen Fachnoten der Prüfungsfächer und der Fächer ohne schulische Prüfung. Sie wird auf eine Dezimalstelle gerundet.
+###### § 26 Wiederholung bei Nichtbestehen \*
 
-###### § 25 Entscheid Berufsmaturiätsabschluss
+<sup>1</sup> … \*
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen des Berufsmaturitätsabschlusses.
+<sup>2</sup> Wer den Berufsmaturitätsabschluss nicht bestanden hat, kann wahlweise \*
 
-###### § 26 Wiederholung bei Nichtbestehen, Dispensation
+- a) \* die Abschlussprüfung in denjenigen Fächern wiederholen, in denen eine ungenügende Note erzielt wurde,
+- b) \* vor einem zweiten Versuch das letzte Schuljahr wiederholen. Die Abschlussprüfung ist in diesem Fall in allen Fächern zu wiederholen.
 
-<sup>1</sup> Wer den Berufsmaturitätsabschluss nicht bestanden hat, erhält das eidgenössische Fähigkeitszeugnis Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), sofern die Bedingungen für dessen Erwerb am Ende des Lehrgangs erfüllt sind.
-
-<sup>2</sup> Wer den Berufsmaturitätsabschluss nicht bestanden hat, muss vor einem zweiten Versuch das letzte Schuljahr wiederholen. Die Kandidatin oder der Kandidat kann sich vom Unterrichtsbesuch und der schulischen Prüfung in denjenigen Fächern dispensieren lassen, in welchen sie beziehungsweise er beim ersten Versuch mindestens die Note 5 erzielt hat. Diese Noten zählen auch beim zweiten Versuch. Eine dritte schulische Prüfung ist nicht gestattet.
-
-<sup>3</sup> Wer weder die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses noch diejenigen für den Erwerb des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen.
+<sup>3</sup> Wer weder den schulischen Teil des Qualifikationsverfahrens für den Erwerb des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) noch die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, muss das letzte Schuljahr vor einem zweiten Versuch wiederholen. Erst danach darf ein Eintritt in den betrieblichen Praxisaufenthalt (Langzeitpraktikum) erfolgen. \*
 
 ###### § 27 Ersatzprüfung
 
-<sup>1</sup> Wer die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, nicht aber diejenigen für den Erwerb des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann unmittelbar im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden.
+<sup>1</sup> Wer die Bedingungen für das Bestehen des Berufsmaturitätsabschlusses erfüllt, nicht aber diejenigen für den Erwerb des eidgenössischen Fähigkeitszeugnisses Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil), kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren. Die Ersatzprüfung kann im Anschluss an die Prüfungsperiode oder im Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden. \*
 
 <sup>2</sup> Es zählen lediglich die Noten der Ersatzprüfung ohne Berücksichtigung der Vorschlagsnoten.
 
@@ -221,30 +214,21 @@ Deutsch, Französisch beziehungsweise Italienisch, Englisch, Geschichte und Staa
 
 <sup>1</sup> Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das eidgenössische Fähigkeitszeugnis Kauffrau beziehungsweise Kaufmann erweiterte Grundbildung (E-Profil) besitzt.
 
-###### § 29 Berufsmaturitätszeugnis
-
-<sup>1</sup> Das Berufsmaturitätszeugnis enthält
-
-- a) die Überschrift «Kanton Aargau» und die Bezeichnung der Schule,
-- b) den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin oder des Inhabers,
-- c) die Angaben der Zeit, während der die Inhaberin beziehungsweise der Inhaber die aargauische Handelsmittelschule besucht hat,
-- d) die Noten der Prüfungsfächer gemäss § 15 und die Note des zählenden Ergänzungsfachs gemäss § 22 Abs. 3,
-- e) die Gesamtnote gemäss § 24 Abs. 2,
-- f) die Note und das Thema der Interdisziplinären Projektarbeit,
-- g) die Note des nicht zählenden Ergänzungsfachs beziehungsweise die Noten der nicht zählenden Ergänzungsfächer,
-- h) die Note im Fach Sport,
-- i) die Unterschrift der Vorsteherin beziehungsweise des Vorstehers des Departements und der Rektorin beziehungsweise des Rektors der Schule,
-- k) einen Vermerk betreffend die Anerkennung des Berufsmaturitätszeugnisses durch den Bund.
+###### § 29 \* …
 
 # 5. Übergangs- und Schlussbestimmungen
 
 ###### § 30 Übergangsbestimmung
 
-<sup>1</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2010/11 begonnen haben, können Ende des Schuljahrs 2012/13 in die 3. Klasse des Gymnasiums übertreten, wenn sie in den Fächern der schulischen Prüfung gemäss § 15 einen Notendurchschnitt von mindestens 4,5 erreichen. Repetentinnen und Repetenten können Ende des Schuljahrs 2013/14 nicht mehr in die 3. Klasse des Gymnasiums übertreten. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Die vom Erziehungsrat auf die Amtsdauer von vier Jahren ernannte Prüfungskommission Handelsmittelschule (Prüfungskommission HMS) gemäss bisherigem Recht ist bis Ende Schuljahr 2012/13 für jene Schülerinnen und Schüler zuständig, die ihre Ausbildung vor dem Schuljahr 2010/11 begonnen haben. Für diejenigen Schülerinnen und Schüler, welche die Diplomprüfungen oder die berufspraktischen Prüfungen bis Ende Schuljahr 2012/13 nicht bestanden haben, ist die Prüfungsleitung der jeweiligen Schule und der Notenkonvent gemäss neuem Recht zuständig. \*
+<sup>3</sup> … \*
+
+<sup>4</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2015/16 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
+
+<sup>5</sup> Im Falle der Repetition gelten für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2014/15 begonnen haben, die Bestimmungen des neuen Rechts. Die Erfahrungsnoten werden auf Basis jener Noten berechnet, die während der Repetition und den nachfolgenden Semestern bis Ende der 3. Klasse erreicht werden. Sofern bestimmte Fächer nicht belegt werden konnten, sind für den schulischen Teil des Qualifikationsverfahrens oder den Berufsmaturitätsabschluss jene Noten massgebend, die in vergleichbaren Fächern vor der Repetition erworben wurden. \*
 
 ###### § 31 Publikation und Inkrafttreten
 
@@ -276,23 +260,153 @@ Dr. Grünenfelder
 | 02.11.2011 | 01.01.2012 | § 30 Abs. 1 | geändert | 2011/6-18 |
 | 02.11.2011 | 01.01.2012 | § 30 Abs. 2 | geändert | 2011/6-18 |
 | 25.09.2013 | 01.01.2014 | § 2a | eingefügt | 2013/7-16 |
+| 20.05.2015 | 01.08.2015 | Ingress | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 1 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | Titel 2. | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 3 Abs. 2 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 3 Abs. 3 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 1, lit. a) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 1, lit. b) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 1, lit. c) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 1, lit. d) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 1, lit. e) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 2 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 2, lit. a) | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 2, lit. b) | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 2, lit. c) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 2, lit. d) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 2, lit. e) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4 Abs. 3 | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 4a | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 5 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 5 Abs. 2 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 6 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 7 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 7 Abs. 2 | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 8 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 9 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 10 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 12 Abs. 2 | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | Titel 4.1. | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 13 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 13 Abs. 2 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 13a | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 13b | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 14 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 15 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 16 Abs. 1 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 16 Abs. 1<sup>bis</sup> | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 16 Abs. 2 | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 16 Abs. 3 | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 16a | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 17 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 18 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 19 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 19 Abs. 2 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 19 Abs. 3 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 20 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | Titel 4.2. | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 21 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 22 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 23 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 24 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 25 | Titel geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 26 | Titel geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 26 Abs. 1 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 26 Abs. 2 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 26 Abs. 2, lit. a) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 26 Abs. 2, lit. b) | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 26 Abs. 3 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 27 Abs. 1 | geändert | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 29 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 30 Abs. 1 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 30 Abs. 2 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 30 Abs. 3 | aufgehoben | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 30 Abs. 4 | eingefügt | 2015/3-15 |
+| 20.05.2015 | 01.08.2015 | § 30 Abs. 5 | eingefügt | 2015/3-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 156 |
+| Ingress | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 1 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
 | § 2a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
+| Titel 2. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 3 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 3 Abs. 3 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 4 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 4 Abs. 1, lit. a) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 1, lit. b) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 1, lit. c) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 1, lit. d) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 1, lit. e) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 4 Abs. 2, lit. a) | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 4 Abs. 2, lit. b) | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 4 Abs. 2, lit. c) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 2, lit. d) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 2, lit. e) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4 Abs. 3 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 4a | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 5 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 5 Abs. 2 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 6 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 7 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 7 Abs. 2 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 8 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 9 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 10 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 11 | 11.05.2011 | 01.08.2011 | aufgehoben | 2011/3-32 |
+| § 12 Abs. 2 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| Titel 4.1. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 13 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 13 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 13a | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 13b | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 14 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 15 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 16 Abs. 1 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 16 Abs. 1<sup>bis</sup> | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 16 Abs. 2 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 16 Abs. 3 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 16a | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 17 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 18 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 19 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 19 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 19 Abs. 3 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 20 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| Titel 4.2. | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 21 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 22 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 23 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 24 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 25 | 20.05.2015 | 01.08.2015 | Titel geändert | 2015/3-15 |
+| § 25 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 26 | 20.05.2015 | 01.08.2015 | Titel geändert | 2015/3-15 |
+| § 26 Abs. 1 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 26 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 26 Abs. 2, lit. a) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 26 Abs. 2, lit. b) | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 26 Abs. 3 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 27 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-15 |
+| § 29 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 30 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-32 |
 | § 30 Abs. 1 | 02.11.2011 | 01.01.2012 | geändert | 2011/6-18 |
+| § 30 Abs. 1 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 30 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-32 |
 | § 30 Abs. 2 | 02.11.2011 | 01.01.2012 | geändert | 2011/6-18 |
+| § 30 Abs. 2 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
 | § 30 Abs. 3 | 11.05.2011 | 01.08.2011 | eingefügt | 2011/3-32 |
+| § 30 Abs. 3 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-15 |
+| § 30 Abs. 4 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
+| § 30 Abs. 5 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-15 |
 
 [^1]: SAR 422.200
 [^2]: SAR 423.120
-[^3]: AS 1999 1367
+[^3]: SR 412.103.1
 [^4]: SAR 422.211
-[^5]: SAR 423.121
-[^6]: SAR 422.251
