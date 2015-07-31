@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.115"
 title: "Verordnung zur geleiteten Schule"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.115/versions/1808/show_as_json"
+version: "2015-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.115/versions/2087/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur geleiteten Schule
 
-Vom 23.11.2005 (Stand 01.08.2013)
+Vom 23.11.2005 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -130,13 +130,7 @@ beschliesst:
 
 ## 5.2. Aufsicht
 
-###### § 15 Einzelaufsicht
-
-<sup>1</sup> Schulpflege und Schulleitung können das Inspektorat um Beaufsichtigung einzelner Lehrpersonen ersuchen.
-
-<sup>2</sup> Lehrpersonen können von sich aus eine persönliche Einzelaufsicht verlangen.
-
-<sup>3</sup> Die Inspektorinnen und Inspektoren beaufsichtigen die Lehrpersonen in fachlicher, didaktischer und pädagogischer Hinsicht.
+###### § 15 \* …
 
 ###### § 16 Schulaufsicht
 
@@ -318,6 +312,7 @@ Dr. Grünenfelder
 | 27.06.2012 | 01.08.2013 | § 28 | aufgehoben | 2012/7-08 |
 | 27.06.2012 | 01.08.2013 | § 29 | aufgehoben | 2012/7-08 |
 | 27.06.2012 | 01.08.2013 | Anhang 1 | aufgehoben | 2012/7-08 |
+| 17.12.2014 | 01.08.2015 | § 15 | aufgehoben | 2014/6-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -334,6 +329,7 @@ Dr. Grünenfelder
 | § 11 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
 | § 13 Abs. 4 | 08.11.2006 | 01.01.2007 | eingefügt | 2006 S. 232 |
 | § 13 Abs. 4 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
+| § 15 | 17.12.2014 | 01.08.2015 | aufgehoben | 2014/6-22 |
 | § 22 Abs. 1, lit. b) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 22 Abs. 2 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
 | § 22 Abs. 3 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
