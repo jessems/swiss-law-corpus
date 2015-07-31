@@ -1,376 +1,306 @@
 ---
 jurisdiction: "TI"
 number: "415.120"
-title: "Regolamento sulla maturità professionale"
+title: "Regolamento della maturità professionale"
 lang: "it"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/112175/it"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/112177/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20806"
 format: "pdf"
 ---
 
 5.2.2.2.1
 Regolamento
-sulla maturità professionale
-(del 4 aprile 2000)
+della maturità professionale
+(del 1 luglio 2015)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti:
-la Legge federale sulla formazione professionale del 13 dicembre 2002 e la relativa Ordinanza
-del 19 novembre 2003;
-l’Ordinanza sulla maturità professionale del 30 novembre 1998;
-la Legge della scuola del 1° febbraio 1990;
-la Legge sulle scuole professionali del 2 ottobre 1996;
-ritenuto che le denominazioni personali e professionali usate nel presente regolamento si
-1
-intendono al maschile e al femminile;
+–
+la legge federale sulla formazione professionale del 13 dicembre 2002;
+–
+l’ordinanza sulla maturità professionale federale del 24 giugno 2009;
+–
+la legge della scuola del 1° febbraio 1990;
+–
+la legge sulle scuole professionali del 2 ottobre 1996;
 decreta:
-Capitolo I
+Capitolo primo
 Disposizioni generali
 Campo d’applicazione
+1Il presente regolamento si applica ai corsi per il conseguimento della maturità
 Art. 1
-Il presente regolamento si applica ai corsi per il conseguimento della maturità
-professionale negli indirizzi stabiliti dall’Ordinanza dell’UFFT sulla maturità professionale del 30
-novembre 1998 (OMP) e in quelli di competenza cantonale.
+professionale negli indirizzi stabiliti dall’ordinanza sulla maturità professionale federale del 24
+giugno 2009 e in quelli di competenza cantonale.
+2Per quanto non definito dal presente regolamento si applicano le disposizioni del regolamento
+sulle scuole professionali del 1° luglio 2015.
 Direzione generale
-2
 Art. 2
-La sovraintendenza amministrativa e la vigilanza didattica sulla maturità professionale è
-esercitata dal Dipartimento dell’educazione, della cultura e dello sport (DECS) per il tramite della
-Divisione della formazione professionale (DFP), nel rispetto dell’OMP e delle direttive dell’UFFT.
-Scuole che preparano alla
-maturità professionale
-3
-Art. 3
-Possono essere istituiti corsi per il conseguimento della maturità professionale:
-a) nelle scuole professionali di grado secondario contemplate dalla Legge federale sulla
-formazione professionale del 13 dicembre 2002 (LFPr);
-b) nelle scuole di grado secondario che preparano a professioni di competenza cantonale.
+La sovraintendenza amministrativa e la vigilanza didattica sulla maturità professionale
+è esercitata dal Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento)
+per il tramite della Divisione della formazione professionale (di seguito Divisione), nel rispetto delle
+norme federali e delle direttive della Segreteria di Stato per la formazione, la ricerca e
+l’innovazione (di seguito SEFRI).
 Organizzazione dei corsi
-per professionisti qualificati
-4
-1Nei corsi per professionisti qualificati, la DFP può autorizzare un’organizzazione
-Art. 4
-dell’insegnamento per moduli.
-2Per i titolari di un diploma di scuola media di commercio (SMC - ciclo diploma), accanto alla
-pratica in azienda, è previsto un complemento di formazione di almeno 280 lezioni.
-Art. 5
+1La maturità professionale può essere frequentata in tutti gli indirizzi, parallelamente
+Art. 3
+alla formazione professionale (MP1) o dopo aver conseguito un attestato federale di capacità
+(MP2).
+2L’istituzione o la soppressione di corsi di maturità professionale nelle diverse scuole, la forma
+nella quale essi sono offerti e i diversi indirizzi è decisa dal Dipartimento.
+3Oltre che a tempo pieno, la Divisione può autorizzare un’organizzazione dei corsi che favorisca la
+frequenza scolastica parallela all’esercizio di un’attività lavorativa.
 
-5
-
-…
-
-Tasse e materiale scolastico
-1La frequenza dei corsi di maturità professionale per professionisti qualificati può
-Art. 6
-prevedere il prelevamento di una tassa semestrale, il cui importo è fissato dalla DFP.
-2L’acquisto del materiale scolastico personale come pure le spese di partecipazione a uscite di
-studio sono a carico degli studenti e degli apprendisti.
-3La direzione della scuola può richiedere agli studenti e agli apprendisti il versamento di un
-deposito di garanzia; l’importo non utilizzato viene restituito al termine della formazione.
-1
-
-Ingresso modificato dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 185.
-Art. modificato dal R 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 66.
-3
-Art. modificato dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 185.
-4
-Art. modificato dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 185.
-5
-Art. abrogato dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 185.
-2
-
-1
-
-Capitolo II
+Capitolo secondo
 Ammissione e promozione
-Ammissione ai corsi di maturità
-professionale nelle scuole a tempo
-pieno e nei corsi di preparazione
-6
-paralleli al tirocinio
-7
-1
-Art. 7
-Sono ammessi ai corsi di maturità professionale nelle scuole medie professionali
-(SMP):
-a) i candidati che dispongono della licenza della scuola media con diritto d’iscrizione alle scuole
-medie superiori senza esami di ammissione;
-b) i candidati che dispongono della licenza dalla scuola media con al massimo un’insufficienza,
-non inferiore al 3, e con almeno 4,5 di media nelle materie obbligatorie (italiano, tedesco,
-inglese, storia e civica, geografia, matematica, scienze naturali, educazione fisica, opzione
-capacità espressive e tecniche), ridotta di un decimo di punto per ogni corso attitudinale
-frequentato.
-2I candidati in difetto dei requisiti indicati al cpv. 1 devono superare un esame di ammissione.
-3L’esame di ammissione comprende prove scritte in ognuna delle seguenti materie:
-lingua italiana;
-lingua tedesca;
-matematica.
-4L’esame di ammissione è superato quando la media dei risultati ottenuti nelle prove è uguale o
-superiore a 4 e vi è al massimo un’insufficienza, non inferiore a 3.
-5Il Consiglio di Stato può prevedere condizioni particolari per l’ammissione alle scuole a tempo
-pieno, d’arti e mestieri, d’arte applicata, sanitarie e sociali.
-6I regolamenti o i regolamenti interni o i piani di studio delle scuole definiscono nei casi previsti,
-sulla scorta delle condizioni di cui al cpv. 1, le modalità di ammissione su graduatoria.
-7La direzione della scuola decide l’ammissione diretta ai semestri superiori per i candidati che sono
-in grado di provare di disporre di conoscenze e competenze almeno equipollenti a quelle previste
-dai rispettivi programmi d’insegnamento semestrali.
-Iscrizione e ammissione ai corsi di
-maturità professionale per
-8
-professionisti qualificati
-9
-1
-Art. 8
-Per iscriversi ai corsi di maturità professionale per professionisti qualificati (CPQ), i
-candidati sono tenuti a presentare un dossier personale e a sostenere un colloquio con i
-responsabili della sede scolastica di attribuzione.
-2La DFP stabilisce la forma e i contenuti del dossier personale, i termini di iscrizione ai corsi e la
-sede di attribuzione del candidato.
-3L’ammissione ai CPQ è decisa dai responsabili della sede scolastica d’attribuzione sulla base del
-dossier e dell’esito del colloquio.
-4I candidati dovranno inoltre certificare le competenze acquisite in tedesco e inglese e sostenere
-un esame di matematica in base alle relative disposizioni emesse dal DECS rispettivamente dalla
-DFP. Per consentire di prepararsi a tali certificazioni e all’esame di matematica, è possibile
-frequentare corsi propedeutici gratuiti organizzati dalla DFP.
-5Nei CPQ della durata di due semestri, il primo semestre è considerato periodo di prova e il
-passaggio al secondo semestre avviene quando:
-a) la media delle note sia almeno uguale a 4;
-b) lo scarto delle note insufficienti per arrivare al 4 non superi complessivamente 2 punti.
-Art. 8a
+Ammissione ai corsi di maturità professionale MP1
+1Sono ammessi ai corsi di maturità professionale MP1 senza esame di ammissione:
+Art. 4
+a) le persone in formazione che dispongono della licenza della scuola media con diritto
+d’iscrizione alle scuole medie superiori;
+b) le persone in formazione che dispongono della licenza di scuola media con al massimo
+un’insufficienza non inferiore al 3 e con almeno una media di 4.5 nelle discipline obbligatorie
+(italiano, tedesco, inglese, storia e civica, geografia, matematica, scienze naturali, educazione
+fisica, opzione capacità espressive e tecniche), ridotta di un decimo di punto per ogni corso
+attitudinale frequentato; per le scuole medie di commercio la media deve essere almeno di
+4.8 ridotta di due decimi di punto per ogni corso attitudinale frequentato.
+2Le scuole, salvo le scuole medie di commercio, possono organizzare esami di ammissione per le
+persone in formazione che non dispongono dei requisiti indicati al cpv. 1; gli esami comprendono
+prove scritte in italiano, tedesco e matematica.
+3L’esame di ammissione è superato quando la media dei risultati ottenuti nelle prove è almeno di 4
+e vi è al massimo un’insufficienza non inferiore a 3.
 
-10
+4Il Consiglio di Stato può prevedere ulteriori condizioni particolari per l’ammissione alle scuole
 
-...
+professionali a tempo pieno.
+5I regolamenti degli studi elaborati per singole scuole o gruppi di scuole definiscono, sulla scorta
+delle condizioni di cui al cpv. 1, le modalità di ammissione su graduatoria.
+Ammissione ai corsi di maturità professionale MP2
+1Per essere ammessi ai corsi di maturità professionale MP2 le persone in formazione
+Art. 5
+devono certificare le competenze acquisite in base alle relative disposizioni emesse dalla
+Divisione per i diversi settori.
+2La Divisione stabilisce la forma e i contenuti del dossier personale, i termini di iscrizione al ciclo di
+formazione e la sede di attribuzione della persona in formazione.
+3L’ammissione alla MP2 è decisa dai responsabili della sede scolastica o di settore d’attribuzione
+sulla base del dossier e dell’esito di un eventuale colloquio.
+Criteri di promozione
+1La promozione al periodo successivo avviene quando la media complessiva delle
+Art. 6
+discipline di maturità professionale, approccio interdisciplinare escluso, è almeno pari alla
+sufficienza, lo scarto tra le note insufficienti e il 4 non supera complessivamente i 2 punti e non
+sono state attribuite più di due note insufficienti. Nei cicli di formazione della MP2 della durata di
+due semestri il passaggio al secondo semestre avviene quando la media complessiva delle
+discipline di maturità professionale è almeno pari alla sufficienza e lo scarto tra le note insufficienti
+e il 4 non supera complessivamente i 2 punti e non sono state attribuite più di due note
+insufficienti.
+2Chi non soddisfa le condizioni di promozione:
+a) nella MP1 è promosso una prima volta in via provvisoria; la seconda volta è escluso dalla
+maturità professionale;
+b) nella MP2 è escluso dall’insegnamento per l’ottenimento della maturità professionale.
+3La promozione provvisoria è concessa una sola volta nel corso dell’intera formazione e, dal
+momento che è stata concessa, viene indicata su tutte le pagelle.
+4La ripetizione dell’anno è ammessa una sola volta.
+5Se la persona in formazione non supera l’ultimo semestre del ciclo di formazione, è comunque
+ammessa agli esami.
 
-6
-
-Nota marginale modificata dal R 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 66.
-Art. modificato dal R 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 66.
-8
-Nota marginale modificata dal R 20.1.2009; in vigore dal 1.9.2008 - BU 2009, 17; precedente modifica:
-BU 2002, 204.
-9
-Art. modificato dal R 20.1.2009; in vigore dal 1.9.2008 - BU 2009, 181; precedenti modifiche: BU 2002,
-204; BU 2004, 214; BU 2009, 17.
-10
-Art. abrogato dal R 20.1.2009; in vigore dal 1.9.2008 - BU 2009, 181; precedenti modifiche: BU 2002,
-204; BU 2006, 185.
-7
-
-2
-
-Promozione nelle scuole a tempo pieno,
-d’arti e mestieri e d’arte applicata
-Art. 9
-Nelle scuole a tempo pieno, d’arti e mestieri e d’arte applicata la promozione può
-essere decisa annualmente. Possono inoltre essere applicate condizioni di promozione
-supplementari.
-Capitolo III
+Capitolo terzo
 Insegnamento
-Piani di studio
-11
-1La DFP approva i piani di studio e i modelli organizzativi per tutti gli indirizzi di maturità
+Articolazione e programmi
+1L’insegnamento per l’ottenimento della maturità professionale comprende un ambito
+Art. 7
+fondamentale, un ambito specifico e un ambito complementare.
+2Il Dipartimento approva i piani di sede per il ciclo di formazione e i modelli organizzativi per tutti
+gli indirizzi di maturità professionale.
+3Il Dipartimento può accordare alle scuole la facoltà di ampliare l’offerta nelle singole discipline.
+4L’insegnamento della civica e dell’educazione alla cittadinanza sono compresi nella disciplina
+«storia e politica».
+
+Capitolo quarto
+Approccio interdisciplinare
+Principi
+1Un decimo dell’insegnamento disciplinare e delle ore di studio di maturità
+Art. 8
+professionale è dedicato all’approccio interdisciplinare.
+2Esso si compone dell’approccio interdisciplinare tematico e del progetto didattico interdisciplinare.
+3L’approccio interdisciplinare prepara le persone in formazione allo svolgimento di compiti
+complessi e al tipo di lavoro autonomo richiesti dalle scuole universitarie professionali.
+Valutazione
+1L’approccio interdisciplinare è disciplina di maturità professionale ed è oggetto di una
+Art. 9
+nota scolastica specifica, che si compone in parti uguali delle note finali delle sue due componenti.
+
+2La
+
+nota dell’approccio interdisciplinare non è considerata ai fini della promozione, ma è
+determinante ai fini del superamento dell’esame di maturità professionale.
+Approccio interdisciplinare tematico
+1L’approccio interdisciplinare tematico è dedicato allo sviluppo di competenze
 Art. 10
-professionale.
-2La DFP può accordare alle scuole la facoltà di ampliare l’offerta di materie complementari.
-3L’insegnamento della civica e l’educazione alla cittadinanza sono compresi nella materia Storia e
-istituzioni politiche.
-Progetto didattico interdisciplinare
-12
-Art. 10a 1Per tutti gli indirizzi di maturità professionale, l’insegnamento comprende l’elaborazione
-di un progetto didattico interdisciplinare (PDI).
-2Il PDI coinvolge due o più materie di maturità professionale, di cui almeno una fondamentale e
-tratta tematiche che evidenziano il carattere interdisciplinare e le interconnessioni tra le materie.
-3Il PDI è condizione per accedere agli esami finali di maturità professionale nella sessione che
-conclude il ciclo di studio.
-4L’accesso agli esami finali di maturità professionale è consentito quando la nota del PDI è uguale
-o superiore a 4.0.
-5Il PDI è valutato con una nota che va dall’1 al 6; è ammesso l’uso dei mezzi punti.
-6La valutazione del PDI avviene sulla base di criteri stabiliti dalle direzioni scolastiche,
-conformemente alle disposizioni emanate dalla Divisione della formazione professionale.
-7Chi non soddisfa le condizioni del cpv. 4 ha il diritto di rimediare ottemperando alle disposizioni
-emanate dalla Divisione della formazione professionale.
-8L’attestato federale di maturità professionale menziona il titolo del PDI, le materie coinvolte e la
-sua valutazione.
-Obbligo di frequenza e dispensa dalle lezioni
-1La frequenza alle lezioni previste nei programmi-quadro di maturità professionale è
+metodologiche e alla risoluzione di problemi ed è promosso ed esercitato nell’ambito di piccoli
+progetti, di prestazioni di trasferimento, di gestione di progetti e di comunicazione.
+2Esso si estende a tutti gli ambiti d’insegnamento (fondamentale, specifico e complementare) e
+prepara al progetto didattico interdisciplinare.
+3Esso è incentrato su un tema adatto, tratto dagli ambiti di apprendimento di due o più discipline,
+si ricollega agli interessi delle persone in formazione, è in relazione con il mondo del lavoro e
+coniuga aspetti contenutistici e metodologici delle discipline coinvolte.
+4Esso può essere organizzato nelle forme seguenti:
+a) sequenza didattica interdisciplinare: viene svolto durante le lezioni delle discipline coinvolte;
+b) piccoli progetti: viene svolto nel quadro di escursioni, mezze giornate tematiche, giornate
+dedicate a un progetto, laboratori o blocchi di lezione oppure in altri contesti idonei;
+c) studio autogestito: le persone in formazione ricevono assistenza attraverso colloqui o
+accompagnamento a distanza.
+5La direzione di istituto assicura le condizioni organizzative per lo svolgimento dell’approccio
+interdisciplinare tematico e ne dà comunicazione alle persone in formazione all’inizio dell’anno
+scolastico; la compresenza dei docenti non è necessaria.
+Valutazione dell’approccio interdisciplinare tematico
+1Per il calcolo della nota dell’approccio interdisciplinare tematico fanno stato almeno
 Art. 11
-obbligatoria.
-2In caso di frequenza inferiore all’85% delle lezioni dispensate in una materia e nel corso di un
-anno scolastico, la DFP, su proposta della direzione della scuola, può escludere il candidato dai
-13
-corsi o negargli l’accesso agli esami finali.
-3Può essere dispensato dalla frequenza delle lezioni in una determinata materia chi dimostra di
-disporre di conoscenze e competenze almeno equipollenti a quelle previste dal programmaquadro.
-4La dispensa viene accordata dalla direzione della scuola che può richiedere in ogni momento una
-verifica del grado di conoscenza-competenza della materia oppure la partecipazione alle prove
-semestrali di valutazione.
-Capitolo IV
-Esami finali
-Materie d’esame
-14
-1Per tutti gli indirizzi di maturità professionale, le materie fondamentali esaminate sono:
+due note semestrali, ciascuna delle quali calcolata in base ad almeno due prestazioni
+interdisciplinari svolte nello stesso semestre. Per i corsi della MP2 della durata di due semestri, il
+calcolo della nota si basa su almeno tre prestazioni.
+2È compito dei singoli istituti disciplinare nei dettagli la valutazione dell’approccio interdisciplinare
+tematico informando adeguatamente le persone in formazione all’inizio del ciclo scolastico di
+maturità professionale.
+Progetto didattico interdisciplinare
+1Le persone in formazione realizzano un progetto didattico interdisciplinare che fa
 Art. 12
-a) lingua italiana (esame scritto e orale);
-b) lingua tedesca (esame scritto e orale);
-11
-
-Art. modificato dal R 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 66; precedente modifica: BU 2002,
-204.
-12
-Art. introdotto dal R 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 66.
-13
-Cpv. modificato dal R 9.7.2002; in vigore dal 1.9.2002 - BU 2002, 204.
-14
-Art. modificato dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214; precedente modifica: BU 2002,
-204.
-
-3
-
-c) lingua inglese (esame scritto e orale);
-d) matematica (esame scritto).
-2L’esame di maturità professionale comprende inoltre:
-a) per la maturità di indirizzo commerciale, l’esame di economia politica/economia
-aziendale/diritto (esame scritto o orale).
-b) per la maturità di indirizzo artistico, tecnico e sociosanitario, a turno, negli anni dispari della
-sessione d’esame, storia e istituzioni politiche (esame orale) e, negli anni pari, economia
-politica/economia aziendale/diritto (esame scritto o orale).
-3Le materie specifiche di maturità professionale esaminate sono:
-a) per la maturità d’indirizzo tecnico: fisica (esame scritto);
-b) per la maturità d’indirizzo commerciale: contabilità analitica e finanziaria (esame scritto);
-c) per la maturità d’indirizzo artistico: creazione, cultura e arte (esame scritto e orale);
-d) per la maturità d’indirizzo sociosanitario, a turno negli anni pari della sessione d’esame,
-scienze naturali (esame scritto e orale) e, negli anni dispari, scienze sociali (esame scritto e
-orale).
-4Per i modelli integrativi o additivi dei corsi di maturità, a seconda dell’indirizzo professionale del
-tirocinio, la DFP può prescrivere l’esame in una o più materie specifiche oppure, quando il modello
-organizzativo adottato lo richiede, autorizzare un’altra alternanza delle materie esaminate a turno.
-Periodo degli esami
-1Gli esami finali si svolgono, di regola, alla fine della formazione, nel periodo fissato
+riferimento al mondo del lavoro e coinvolge almeno due discipline di maturità professionale.
+2La sua elaborazione avviene sotto forma di progetto, individuale o di gruppo, e consiste in gran
+parte di lavoro autonomo.
+3Il progetto didattico interdisciplinare deve essere svolto entro la fine del primo semestre
+dell’ultimo anno di formazione. Nei corsi MP2 della durata di due semestri esso è svolto nel
+secondo semestre.
+4Di regola il tema del progetto didattico interdisciplinare è proposto dai docenti e sottoposto per
+approvazione alla direzione di istituto.
+Struttura del progetto didattico interdisciplinare
+1La struttura del progetto didattico interdisciplinare e la sua organizzazione sono
 Art. 13
-dalla DFP.
-2Gli esami di lingua italiana, lingua tedesca, matematica e di almeno una materia specifica si
-svolgono al termine della formazione.
-3Nel caso di insegnamento organizzato per moduli, la DFP stabilisce le condizioni di svolgimento
-degli esami finali.
-Dispensa dagli esami in determinate materie
+definite all’inizio dell’attività dai docenti coinvolti.
+2Il progetto verte su una tematica comune e comprende parti approfondite individualmente ben
+riconoscibili.
+3L’elaborato scritto è strutturato in un unico documento, secondo le disposizioni particolari
+emanate dalla direzione dell’istituto. Le fonti di riferimento per testi e immagini devono essere
+esplicitamente dichiarate.
+4L’elaborato scritto può essere accompagnato da supporti audiovisivi, informatici, manufatti o
+fabbricazioni, mostre o altro.
+5Il prodotto finale del progetto può consistere in una produzione creativa o in una produzione
+tecnica, che include un elaborato scritto.
+6Il progetto didattico interdisciplinare è sempre accompagnato da una presentazione orale, che
+deve anche consentire la verifica della padronanza dei contenuti del progetto di ogni singola
+persona in formazione.
+Valutazione del progetto didattico interdisciplinare
+1La valutazione del progetto didattico interdisciplinare è concordata tra i docenti
 Art. 14
-La dispensa dagli esami in determinate materie è accordata dalla DFP su proposta
-della direzione della scuola.
-Attestato federale di maturità professionale
+coinvolti.
+
+2Per la valutazione si applicano i criteri definiti nel programma quadro d’insegnamento per la
+
+maturità professionale, segnatamente menzionati nell’allegato 3 dello stesso.
+3La nota del progetto comprende per almeno 2/3 la valutazione del processo di elaborazione e del
+prodotto e per al massimo 1/3 la valutazione della presentazione orale.
+4La nota 4 è raggiunta con il 60% dei punti ottenibili.
+
+Capitolo quinto
+Esami di maturità professionale
+Esami finali
+1L’autorità d’esame della maturità professionale è la direzione di istituto.
 Art. 15
-L’attestato federale di maturità professionale viene rilasciato dalla DFP.
-Insuccesso agli esami di
-maturità professionale
-1Chi frequenta i corsi di maturità professionale durante il tirocinio (modello integrativo o
+2Secondo le disposizioni federali, gli esami finali concernono, per tutti gli indirizzi, le discipline
+dell’ambito fondamentale: «italiano» (esame scritto e orale), «tedesco» (esame scritto e orale),
+«inglese» (esame scritto e orale) e «matematica» (esame scritto).
+3Essi concernono pure le discipline dell’ambito specifico a dipendenza dell’indirizzo,
+segnatamente:
+a) per la maturità d’indirizzo Economia e servizi: «contabilità analitica e finanziaria» (esame
+scritto) e «economia e diritto» (esame scritto);
+b) per la maturità d’indirizzo Tecnica, architettura e scienze della vita: «matematica» (esame
+scritto) e «scienze naturali» (esame scritto);
+c) per la maturità d’indirizzo Natura, paesaggio e alimentazione: «scienze naturali» (esame
+scritto);
+d) per la maturità d’indirizzo Creazione e arte: «creazione, cultura e arte» (esame scritto e
+pratico) e «informazione e comunicazione» (esame scritto e pratico);
+e) per la maturità d’indirizzo sanità e socialità: nel settore Sanità «scienze naturali» (esame
+scritto) e «scienze sociali» (esame scritto e orale), mentre nel settore Lavoro sociale
+«economia e diritto» (esame scritto) e «scienze sociali» (esame scritto e orale).
+Superamento dell’esame
+1Ai fini del superamento dell’esame di maturità professionale sono considerate:
 Art. 16
-additivo) negli indirizzi tecnico, artistico o artigianale e non supera l’esame finale, ma soddisfa le
-altre condizioni previste dal rispettivo regolamento di tirocinio, per l’ottenimento dell’attestato di
-capacità è tenuto a superare un esame sostitutivo di “Cultura generale”.
-2Gli esami sostitutivi di “Cultura generale” sono regolamentati dalla DFP; l’organizzazione degli
-stessi compete alle direzioni scolastiche.
-3Chi frequenta i corsi di maturità professionale durante il tirocinio (modello integrativo o additivo)
-nell’indirizzo commerciale e non supera l’esame finale, ma soddisfa le condizioni previste dal
-rispettivo regolamento di tirocinio ottiene l’attestato, se del caso dopo aver superato i relativi esami
-integrativi.
-4I regolamenti interni delle scuole a tempo pieno, d’arti e mestieri e d’arte applicata stabiliscono le
-modalità di ottenimento dell’attestato di capacità per i candidati che non superano l’esame finale di
-maturità professionale.
-Azioni illecite durante gli esami
-1La direzione della scuola può escludere dagli esami, per una o più materie, i candidati
+a) le note nelle discipline dell’ambito fondamentale;
+b) le note nelle discipline dell’ambito specifico;
+c) le note nelle discipline dell’ambito complementare;
+d) la nota ottenuta nell’approccio interdisciplinare.
+2Le condizioni per la promozione di cui all’art. 6 cpv. 1 si applicano per analogia.
+Ripetizione degli esami
+1Se non è superato, l’esame di maturità professionale può essere ripetuto una volta.
 Art. 17
-colpevoli di azioni illecite durante le prove.
-2L’esclusione da un esame comporta la ripetizione dello stesso che è predisposta dalla direzione
-della scuola d’intesa con la DFP.
-3In caso di azioni illecite giudicate gravi dalla direzione della scuola, l’esclusione può comportare la
-ripetizione degli esami in tutte le materie durante la sessione successiva.
-Capitolo V
-Organi della maturità professionale
-
-4
-
-Commissione cantonale di maturità professionale
-1La DFP designa una Commissione cantonale di maturità professionale (CCMP).
+2La ripetizione verte solo sulle discipline nelle quali al primo tentativo è stata ottenuta una nota
+insufficiente.
+3Nelle discipline dell’ambito fondamentale e dell’ambito specifico in cui l’esame è ripetuto la nota
+d’esame fa stato e non è tenuto conto della nota finale della disciplina.
+4In caso di ripetizione, è sostenuto un esame anche nelle discipline dell’ambito complementare.
+Solo la nota d’esame fa stato.
+5Se la nota dell’approccio interdisciplinare è insufficiente, per la ripetizione si applicano le regole
+seguenti:
+a) il progetto didattico interdisciplinare insufficiente deve essere rielaborato;
+b) se la nota finale della disciplina è insufficiente, si deve sostenere un esame orale
+sull’approccio interdisciplinare.
+6Se nella preparazione alla ripetizione dell’esame vengono frequentate le lezioni per almeno due
+semestri, nel calcolo delle note si considerano solo le nuove note finali della disciplina.
+7L’autorità cantonale decide la data di ripetizione dell’esame.
+Passaggio dai corsi della maturità professionale
+alla formazione di base senza maturità professionale
+1La persona in formazione che passa dai corsi della maturità professionale a quelli di
 Art. 18
-2Alla CCMP compete l’esame di tutte le questioni connesse con l’applicazione del presente
-regolamento.
-3La CCMP si compone dei capi degli Uffici di formazione interessati, di un rappresentante dei
-direttori dei corsi di maturità professionale di ogni indirizzo, del coordinatore cantonale ed è
-presieduta da un capoufficio della DFP.
-4La CCMP può valersi di altri collaboratori, in particolare dei rappresentanti cantonali in seno alla
-Commissione federale di maturità professionale.
-5In aggiunta alla CCMP possono essere istituiti altri organismi di coordinamento settoriali,
-segnatamente con la SUPSI e altre scuole professionali superiori o i corsi di preparazione agli
-esami professionali o professionali superiori.
-Conferenza dei direttori delle scuole di
-maturità professionale
-15
-1La DFP riunisce periodicamente la conferenza dei direttori delle scuole di maturità
+cultura generale prima dell’ultimo anno di formazione professionale di base deve assolvere l’intera
+procedura di qualificazione. La nota scolastica concerne il periodo durante il quale sono stati
+seguiti corsi di cultura generale presso la scuola professionale.
+
+2Se il passaggio avviene durante l’ultimo anno di formazione, la nota del lavoro interdisciplinare
+
+conta come nota del lavoro di approfondimento. Se manca tale valutazione, la nota finale di
+cultura generale corrisponde a quella ottenuta nell’esame finale. Non viene attribuita alcuna nota
+scolastica.
+3Chi ha frequentato il corso di maturità professionale e sostenuto l’esame finale è dispensato dalla
+disciplina «cultura generale» e ottiene una menzione in tal senso nella pagella scolastica.
+4Chi non ha superato l’esame di maturità professionale al termine di un ciclo di formazione seguito
+durante la formazione professionale di base consegue l’attestato federale di capacità, purché le
+condizioni per il suo ottenimento siano soddisfatte.
+5La Divisione disciplina la portata e lo svolgimento degli esami sostitutivi necessari e emana
+disposizioni sulle situazioni particolari.
+
+Capitolo sesto
+Organi della maturità professionale
+Commissione cantonale di maturità professionale
+1Il Dipartimento designa come organo consultivo una Commissione cantonale di
 Art. 19
+maturità professionale, alla quale compete l’esame di tutte le questioni connesse con la maturità
 professionale.
-2La conferenza dei direttori delle scuole di maturità professionale coordina l'applicazione del
-presente regolamento e decide in materia di competenza delle scuole.
-Esperti di materia
-1La DFP designa, per la durata del periodo amministrativo, gli esperti di materia per la
-Art. 20
+2La Commissione si compone di un membro della direzione della Divisione, dei direttori degli uffici
+di formazione, di un rappresentante dei tre collegi dei direttori e del coordinatore cantonale della
 maturità professionale.
-2I compiti degli esperti di materia sono definiti dalla DFP su proposta della CCMP.
-3Gli esperti di materia sono, di regola, docenti di scuola universitaria professionale.
-Gruppi di materia
-16
-1Per ogni materia di maturità professionale viene costituito annualmente un gruppo
+3La Commissione può avvalersi di altre collaborazioni, in particolare degli esperti di materia e dei
+rappresentanti cantonali in seno alla Commissione federale di maturità professionale; essa si
+riunisce periodicamente con i direttori di istituto della maturità professionale.
+4In aggiunta alla Commissione possono essere istituiti altri organismi di coordinamento settoriali,
+segnatamente con la Scuola universitaria professionale della Svizzera italiana o con altre scuole o
+enti che organizzano formazioni di grado terziario non universitario.
+
+Capitolo settimo
+Norme finali
+Reclamo
+Art. 20
+In materia di valutazione dei periodi di formazione o d’esame è ammesso il reclamo alla
+direzione di istituto nel termine di 10 giorni.
+Norme transitorie
+1Ai maturandi che hanno iniziato la formazione di maturità professionale prima del 1°
 Art. 21
-formato da tutti i docenti di quella materia.
-2I gruppi di materia, presieduti dai rispettivi esperti e con la loro collaborazione, hanno il compito di
-preparare sussidi didattici, elaborare e coordinare i programmi d’insegnamento e gli esami finali.
-Capitolo VI
-Rimedi giuridici
-Ricorsi in materia di valutazione
+gennaio 2015 si applica il diritto previgente.
+2La ripetizione dell’esame di maturità professionale secondo il diritto previgente si svolge per
+l’ultima volta nel 2019.
+Abrogazione ed entrata in vigore
+1È abrogato il Regolamento sulla maturità professionale del 4 aprile 2000.
 Art. 22
-Contro le decisioni in materia di valutazioni semestrali, finali o d’esame è data facoltà di
-ricorso conformemente alla Legge della scuola.
-Capitolo VII
-Disposizioni transitorie
-17
+2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
+Cantone Ticino ed entra in vigore il 1° agosto 2015.
 
-…
-18
-…
-
-Art. 23
-Art. 23a
-19
-
-Art. 23b 1Le disposizioni dell’art. 7 al cpv. 1, lettera b) non si applicano ai candidati che hanno
-terminato la scuola media prima dell’anno scolastico 2006/2007.
-2In questo caso i candidati sono ammessi se dispongono della licenza dalla scuola media con al
-massimo un’insufficienza, non inferiore al 3, e con almeno 4,5 di media nelle materie obbligatorie
-(italiano, francese, tedesco, storia, geografia, matematica, scienze naturali, educazione fisica,
-opzione 3), ridotta di un decimo di punto per ogni corso attitudinale frequentato.
-Capitolo VIII
-Disposizioni finali
-15
-
-Art. modificato dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214.
-Art. modificato dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214.
-17
-Art. abrogato dal R 9.7.2002; in vigore dal 1.9.2002 - BU 2002, 204.
-18
-Art. abrogato dal R 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 66; precedente modifica: BU 2004,
-214.
-19
-Art. introdotto dal R 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 66.
-16
-
-5
-
-Entrata in vigore
-Art. 24
-Il presente regolamento unitamente al suo allegato di abrogazione di regolamento è
-pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra
-immediatamente in vigore, con effetto retroattivo al 1° gennaio 2000.
-
-Pubblicato nel BU 2000, 113.
-
-6
+Pubblicato nel BU 2015, 396, 426.
