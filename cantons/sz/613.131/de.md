@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.131"
 title: "Weisungen über das sonderpädagogische Angebot"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85421/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/85423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17368"
 format: "pdf"
 ---
@@ -26,7 +26,6 @@ I. Allgemeines
 
 Grundsatz
 
-1
 Die Schulträger entwickeln im Rahmen der kantonalen Vorgaben ein Konzept
 zur Förderung von Schülerinnen und Schülern mit besonderen pädagogischen
 Bedürfnissen. Dieses beschreibt das Angebot und die Zuständigkeiten auf der
@@ -39,12 +38,12 @@ Die Lernziele werden den individuellen Bedürfnissen der Schülerinnen und
 Schüler angepasst und in einer Förderplanung geregelt. Die Weisungen über die
 Unterrichtsorganisation an der Volksschule sowie das Promotionsreglement
 gelten wegleitend.
+1
 
 §25
 
 Arten und Umfang
 
-1
 Die Arten und der Umfang des sonderpädagogischen Angebots werden in der
 Volksschulverordnung festgelegt.
 2
@@ -59,23 +58,24 @@ nicht selber führen, stellen entsprechende Fördermöglichkeiten durch Vereinba
 4
 Das Therapieangebot (Abs. 2 Bst. b) ist freiwillig. Die Schulträger können das
 Therapieangebot durch Vereinbarung mit anderen Schulträgern bereitstellen.
+1
 
 II. Integrative Förderung
 §3
 
 Grundsätze
 
-1
 Die integrative Förderung dient der Entwicklung der Selbst-, Sozial- und Sachkompetenz von Schülerinnen und Schülern mit Lern-, Leistungs- und Verhaltensproblemen in der Regelklasse.
+1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
 613.131
+2
 Die Förderung erfolgt in Zusammenarbeit zwischen der Klassenlehrperson und
 der Fachperson für integrative Förderung.
-2
 
 §46
 
@@ -122,9 +122,10 @@ Zusammenarbeit mit der Fachperson;
 Verantwortung für die Förderplanung;
 Standortgespräche mit den Erziehungsberechtigten und den Fachpersonen;
 Regelmässiges Überprüfen der Förderplanung;
-Beantragung von angepassten Lernzielen mit Notenbefreiung in Zusammenarbeit mit der Fachperson an die Schulaufsicht und Information an die
-Schulleitung;
+Beantragung von angepassten Lernzielen mit Notenbefreiung in Zusammenarbeit mit der Fachperson an die Abteilung Schulcontrolling und Information
+an die Schulleitung;
 − Orientierung der Erziehungsberechtigten über die längerfristigen Konsequenzen einer Notenbefreiung.
+
 1
 
 −
@@ -145,7 +146,7 @@ Klassenlehrperson und weiteren Bezugs- oder Fachpersonen;
 − Regelmässige Überprüfung der Ziele, sowie der Wirksamkeit der getroffenen
 Massnahmen;
 − Erstellung des Jahresberichts der integrativen Förderung an die Schulleitung
-und die Schulaufsicht.
+und die Abteilung Schulcontrolling.
 2
 
 −
@@ -156,13 +157,13 @@ III. Therapie
 
 Psychomotorik
 
+1
 Die Psychomotoriktherapie dient der Förderung von Kindern, die in ihrem Bewegungs- und Beziehungsverhalten und damit in ihren Entwicklungsmöglichkeiten eingeschränkt sind.
 2
 Die Schulträger können Psychomotoriktherapie als freiwilliges sonderpädagogisches Angebot anbieten. Wird das Angebot geführt, haben die Schulträger entsprechende Räume einzurichten.
 3
 Den Erziehungsberechtigten entstehen für die Therapie ihres Kindes keine
 Kosten.
-1
 
 §89
 
@@ -179,7 +180,7 @@ ihre Abklärungsbefunde.
 Die Zuweisung zur Therapie erfolgt durch die Schulleitung gemäss Volksschulverordnung. Sie entscheidet im gleichen Verfahren über die Entlassung.
 1
 
-§9
+§ 9 10
 
 Aufgaben der Fachperson für Psychomotorik
 
@@ -189,15 +190,16 @@ Der Fachperson für Psychomotorik obliegen folgende Aufgaben:
 
 Zusammenarbeit mit den Lehrpersonen sowie mit weiteren an der Förderung
 des Kindes beteiligten Personen;
-Erstellung eines Jahresberichts an die Schulleitung und die Schulaufsicht.
+Erstellung eines Jahresberichts an die Schulleitung und die Abteilung
+Schulcontrolling.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
 613.131
 IV. Besondere Klassen
-§ 10 10
+§ 10 11
 
 Grundsätze
 
@@ -208,7 +210,8 @@ Besondere Klassen sind ausserhalb der Regelklassen geführte Lerngruppen
 oder Kleinklassen. Auf der Sekundarstufe I entsprechen diese den Werkschulklassen oder den Stammklassen C.
 3
 Die Zuweisung in die besondere Klasse erfolgt durch die Schulleitung gemäss
-Volksschulverordnung. Sie entscheidet im gleichen Verfahren über die Rückgliederung in die Regelklasse. Die Abteilung Schulpsychologie und die Schulaufsicht können beigezogen werden.
+Volksschulverordnung. Sie entscheidet im gleichen Verfahren über die Rückgliederung in die Regelklasse. Die Abteilung Schulpsychologie und die Abteilung
+Schulcontrolling können beigezogen werden.
 4
 Die individuell angepassten Lernziele werden durch die Klassenlehrperson in
 Form einer Förderplanung festgelegt.
@@ -245,7 +248,7 @@ Regelklasse.
 4
 
 613.131
-§ 14 11
+§ 14 12
 
 c) Kleinklasse zur Förderung und Integration von fremdsprachigen
 Schülerinnen und Schüler
@@ -254,16 +257,16 @@ Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen
 und Schüler nimmt Lernende auf, die aus einem fremdsprachigen Gebiet kommen und über keine oder ungenügende Deutschkenntnisse verfügen. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Die sprachliche und kulturelle
 Integration steht im Vordergrund. Es wird ein möglichst schneller Übertritt in die
 Regelklasse angestrebt.
-§ 15 12
+§ 15 13
 
 d) Unterrichtszeit
 
+1
 Für die Kleinklassen der Primarstufe ist die Lektionentafel der entsprechenden
 Primarklassen wegleitend. Verbindlich gültig ist die Anzahl Lektionen je Klasse
 und Woche.
 2
 Für die Werkschule bzw. Stammklasse C auf der Sekundarstufe I gilt die folgende Lektionentafel:
-1
 
 1.-3. Klasse der Sekundarstufe I
 Sprachen
@@ -284,15 +287,15 @@ Mathematik
 9
 
 Mensch und
-Umwelt
+Umwelt*
 
-Lebenskunde, Klassenlehrerstunde,
+Lebenskunde, Klassenlehrerstunde*,
 Naturlehre, Geografie/Geschichte,
 Tastaturschreiben/Informatik
 
-7
+7*
 
-11
+11*
 
 Musik, Gestalten
 und Sport
@@ -306,13 +309,13 @@ Turnen und Sport
 
 Total Lektionen
 
-32-34
+32-34*
 
+*3. Klasse Sekundarstufe I: keine Klassenlehrerstunde; Total: 31-33 Lektionen.
 3
 Englisch und/oder Französisch werden nach den Voraussetzungen der Schülerinnen und Schüler individuell angepasst unterrichtet.
 4
-Die Schulaufsicht regelt weiter gehende Details mittels Praxisweiser.
-
+Die Abteilung Schulcontrolling regelt weiter gehende Details mittels Praxisweiser.
 § 16
 
 Lerngruppen
@@ -331,7 +334,7 @@ Form von Intensivkursen oder Stützkursen erfolgen.
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 5
 
@@ -349,7 +352,7 @@ kann in begründeten Einzelfällen eine Verlängerung bewilligen. Pro Woche werd
 2
 
 V. Übergangs- und Schlussbestimmungen
-§ 18 13
+§ 18 14
 
 Konzept
 
@@ -360,8 +363,8 @@ drei Jahren nach Inkrafttreten des Volksschulgesetzes.
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft. 14
-Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978 15 und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
+Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft. 15
+Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978 16 und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
 3
 Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in
 die Gesetzsammlung aufgenommen.
@@ -371,7 +374,8 @@ die Gesetzsammlung aufgenommen.
 1
 
 GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a), vom 25. Februar 2010 (GS 22-98),
-vom 4. Juli 2012 (GS 23-51) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
+vom 4. Juli 2012 (GS 23-51), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26b)
+und vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42d).
 2
 SRSZ 611.210.
 3
@@ -386,28 +390,33 @@ Abs. 3 in der Fassung vom 4. Juli 2012.
 7
 Abs. 2 in der Fassung vom 2. Juli 2008; Abs. 3 in der Fassung vom 12. Dezember 2013.
 8
-Abs. 2 (erster Satz) in der Fassung vom 4. Juli 2012.
+Abs. 2 (erster Satz) in der Fassung vom 4. Juli 2012; Abs. 1 und 2 in der Fassung vom 24.
+April 2015.
 9
 Abs. 1 in der Fassung vom 2. Juli 2008; Abs. 3 in der Fassung vom 12. Dezember 2013.
 10
-Abs. 3 in der Fassung vom 12. Dezember 2013.
+Fassung vom 24. April 2015.
 11
-Fassung vom 4. Juli 2012.
-12
-Abs. 2 in der Fassung vom 4. Juli 2012; Abs. 4 in der Fassung vom 2. Juli 2008.
-13
-Fassung vom 12. Dezember 2013.
-14
-1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
-1512), vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754), vom 4. Juli 2012 am 1.
+Abs. 3 in der Fassung vom 24. April 2015.
 6
 
 613.131
-August 2013 (Abl 2012 1908) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10)
-in Kraft getreten.
-15
-GS 17-17.
+12
 
-SRSZ 1.1.2015
+Fassung vom 4. Juli 2012.
+Abs. 2 in der Fassung vom 18. September 2014; Abs. 4 in der Fassung vom 24. April 2015.
+14
+Fassung vom 12. Dezember 2013.
+15
+1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
+1512), vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754), vom 4. Juli 2012 am 1.
+August 2013 (Abl 2012 1908), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10),
+vom 18. September 2014 am 1. August 2015 (Abl 2015 228) und vom 24. April 2015 am 1.
+August 2015 (Abl 2015 1190) in Kraft getreten.
+16
+GS 17-17.
+13
+
+SRSZ 1.2.2016
 
 7
