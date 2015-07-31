@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "416.110"
 title: "Regolamento della formazione professionale e continua"
 lang: "it"
-version: "2014-11-07"
-source: "https://www.lexfind.ch/tolv/108620/it"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/108629/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20451"
 format: "pdf"
 ---
@@ -282,7 +282,7 @@ c) i corsi supplementari, di consolidamento o di sviluppo delle conoscenze delle
 formazione, considerando le specificità territoriali e aziendali della regione linguistica;
 d) i corsi integrativi per le persone in formazione;
 e) i corsi per ripetenti;
-f) i corsi per candidati singoli alle procedure di qualificazione secondo l’art. 33 della Legge
+f) i corsi per candidati singoli alle procedure di qualificazione secondo l’art. 33 della legge
 federale sulla formazione professionale del 13 dicembre 2002.
 Composizione delle commissioni dei corsi
 Art. 28
@@ -532,9 +532,10 @@ Art. 55
 Il Consiglio di Stato può delegare per convenzione l’organizzazione della procedura di
 qualificazione o di parte di essa a un’OML che ne faccia richiesta.
 Iscrizione alla procedura di qualificazione
-1Le persone in formazione che stanno frequentando l’ultimo anno sono iscritte d’ufficio
+1Le persone in formazione che stanno frequentando l’ultimo anno di una scuola
 Art. 56
-alle procedure di qualificazione.
+2
+professionale sono iscritte d’ufficio alle procedure di qualificazione.
 2Candidati alla procedura di qualificazione da praticanti o da privatisti e ripetenti senza contratto di
 tirocinio si iscrivono direttamente presso la Divisione.
 Esonero parziale dalla procedura di qualificazione
@@ -561,54 +562,97 @@ convenzione definisce le responsabilità di capoperito.
 5La Divisione, in collaborazione con le OML, promuove l’organizzazione di corsi di formazione per
 periti d’esame.
 6La Divisione può rendere obbligatoria la partecipazione di periti ai corsi.
-Assenza dall’esame
+2
 
-1Se un candidato non si presenta all’esame è tenuto ad avvisare immediatamente la
+Cpv. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+
+3
+
+Assenza dalla procedura di qualificazione
+4
+1Se un candidato non si presenta alla procedura di qualificazione è tenuto ad avvisare
 Art. 60
-Divisione e a motivare la sua assenza; se la stessa è giustificata, la Divisione provvede alla sua
-riconvocazione a una successiva sessione.
-2Se la Divisione considera l’assenza ingiustificata, può ritenere l’esame come non superato o
-riconvocare il candidato a una successiva sessione per la quale lo stesso è tenuto a risarcire le
-spese.
-
-Comportamenti illeciti all’esame
-1Comportamenti illeciti in sede d’esame devono essere segnalati dai periti alla
+immediatamente l’autorità d’esame e a motivare la sua assenza; se la stessa è giustificata, essa
+provvede alla sua riconvocazione a una successiva sessione.
+2Se l’autorità d’esame considera l’assenza ingiustificata, può ritenere la procedura come non
+superata o riconvocare il candidato a una successiva sessione per la quale lo stesso è tenuto a
+risarcire le spese.
+Comportamenti illeciti alla procedura
+5
+di qualificazione
+6
+1I comportamenti illeciti in sede di procedura di qualificazione devono essere segnalati
 Art. 61
-Divisione.
-2Un comportamento illecito può comportare, per decisione della Divisione:
-a) una diminuzione della nota per la parte d’esame in oggetto;
-b) l’esclusione dal seguito degli esami;
-c) l’annullamento a posteriori del campo di qualificazione in oggetto o dell’intera procedura di
+dai periti all’autorità d’esame.
+2L’autorità d’esame, considerata la natura e la gravità dell’accaduto, decide nei confronti del
+candidato coinvolto:
+a) una diminuzione della nota per la parte della procedura di qualificazione in oggetto;
+b) la mancata assegnazione della nota per la parte della procedura di qualificazione in oggetto;
+c) l’esclusione dal seguito della procedura di qualificazione;
+d) l’annullamento a posteriori del campo di qualificazione in oggetto o dell’intera procedura di
 qualificazione e l’obbligo della sua ripetizione.
-Accesso agli esami
+7
+
+Pubblicità
+8
 Art. 62
-Gli esami non sono pubblici; la Divisione può accordare deroghe.
-Certificato delle note e pubblicazione
-1La Divisione rilascia gratuitamente:
+Le procedure di qualificazione non sono pubbliche; l’autorità d’esame può accordare
+deroghe.
+9
+
+Certificati e titoli
+10
+1La Divisione rilascia gratuitamente il certificato delle note alla persona in formazione e
 Art. 63
-a) il certificato delle note alla persona in formazione e all’azienda formatrice;
-b) il certificato di formazione pratica o l’attestato federale di capacità al termine del contratto di
-tirocinio.
-2L’elenco dei candidati che hanno superato l’esame è pubblicato dalla Divisione, per professione,
-sul Foglio ufficiale.
-3Il rilascio di duplicati è soggetto a una tassa.
+all’azienda formatrice.
+2Il Dipartimento rilascia gratuitamente i certificati di formazione pratica e gli attestati federali di
+capacità. Su richiesta e dietro pagamento di una tassa di fr. 200.- possono essere rilasciati in
+forma calligrafica degli attestati cantonali che ne confermano il conseguimento.
+3Duplicati sono rilasciati dal Dipartimento previa istanza scritta dietro pagamento di una tassa di fr.
+50.-.
 Spese per le procedure di qualificazione
 Art. 64
 Le spese per le procedure di qualificazione e il materiale d’esame sono assunte dal
 Fondo cantonale per la formazione professionale.
 Locali, attrezzature e materiali
-1I locali e le attrezzature dei corsi interaziendali sono messi a disposizione per gli
+11
+1I locali e le attrezzature dei corsi interaziendali sono messi a disposizione
 Art. 65
-esami gratuitamente.
-2Se l’esame si svolge nell’azienda formatrice, gli spazi, le attrezzature e il materiale sono messi a
-disposizione gratuitamente da quest’ultima.
-3Se l’esame si svolge in un’altra azienda, le spese per l’uso degli spazi e delle infrastrutture sono
-assunte dal Fondo cantonale per la formazione professionale.
-Rimborso spese d’esame
+gratuitamente per le procedure di qualificazione.
+2Se la procedura di qualificazione si svolge nell’azienda formatrice, gli spazi, le attrezzature e il
+materiale sono messi a disposizione gratuitamente da quest’ultima.
+3Se la procedura di qualificazione si svolge in un’altra azienda, le spese per l’uso degli spazi e
+delle infrastrutture sono assunte dal Fondo cantonale per la formazione professionale.
+Rimborso delle spese della procedura
+12
+di qualificazione
+13
 Art. 66
 L’azienda formatrice rimborsa le spese di viaggio e di vitto alla persona in formazione di
-cui il domicilio e il luogo di tirocinio distano più di 5 km dalla sede dell’esame; se la persona in
-formazione non può rincasare rimborsa anche le spese di alloggio.
+cui il domicilio e il luogo di tirocinio distano più di 5 km dalla sede della procedura di qualificazione;
+se la persona in formazione non può rincasare rimborsa anche le spese di alloggio.
+3
+
+Nota marginale modificata dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+5
+Nota marginale modificata dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+6
+Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+7
+Nota marginale modificata dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+8
+Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+9
+Nota marginale modificata dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+10
+Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+11
+Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+12
+Nota marginale modificata dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+4
+
 Capitolo decimo
 Vigilanza sul tirocinio
 Ispettori del tirocinio
@@ -625,19 +669,12 @@ aziende;
 d) consiglia il formatore aziendale sui vari aspetti della formazione pratica;
 e) si adopera per risolvere eventuali contenziosi fra le parti.
 3Sulla visita l’ispettore del tirocinio redige un rapporto all’intenzione delle parti e della Divisione.
-
 4Gli ispettori del tirocinio visitano pure i corsi interaziendali, almeno una volta per corso annuale.
 5Gli ispettori del tirocinio collaborano con altri servizi dello Stato, segnatamente:
-
-a)
-b)
-c)
-
-con l’Ufficio dell’orientamento scolastico e professionale nel collocamento dei giovani a
+a) con l’Ufficio dell’orientamento scolastico e professionale nel collocamento dei giovani a
 tirocinio;
-con la Sezione del lavoro nella formazione e nel collocamento degli adulti;
-con l’Ufficio dell’ispettorato del lavoro.
-
+b) con la Sezione del lavoro nella formazione e nel collocamento degli adulti;
+c) con l’Ufficio dell’ispettorato del lavoro.
 Obbligo di informazione
 Art. 68
 L’ispettore del tirocinio può chiedere al formatore aziendale tutte le informazioni
@@ -672,6 +709,10 @@ Formazione per adulti
 Corsi per adulti
 Art. 71
 Il servizio di formazione per adulti organizzato dal Cantone è svolto dai Corsi per adulti.
+13
+
+Art. modificato dal R 1.7.2015; in vigore dal 1.8.2015 - BU 2015, 395.
+
 Vigilanza e collaboratori
 1La vigilanza sui corsi è svolta da ispettori della formazione continua e da esperti di
 Art. 72
@@ -690,7 +731,6 @@ Art. 74
 da un regolamento interno emanato dalla Divisione.
 2Il regolamento interno ha valore di base contrattuale per gli utenti e i collaboratori.
 Capitolo quarto
-
 Aggiornamento, perfezionamento e riqualificazione professionali
 Collaborazioni
 1Per l’attuazione di provvedimenti di aggiornamento, perfezionamento e riqualificazione
@@ -731,6 +771,7 @@ TITOLO IV
 Servizi
 Capitolo primo
 Sostegno individuale
+
 Istituzione e compiti
 1È istituito il Servizio di sostegno individuale, che si occupa di persone con difficoltà
 Art. 80
@@ -749,7 +790,6 @@ responsabile del servizio e per gli aspetti d’ordine scolastico alla direzione
 5Il responsabile del servizio, d’intesa con gli uffici dipartimentali competenti, promuove la
 formazione degli incaricati. Essi sono convocati a una riunione plenaria almeno una volta all’anno
 dalla Divisione per trattare temi d’interesse comune.
-
 Avvio dell’intervento
 1L’intervento di sostegno individuale può essere avviato:
 Art. 82
@@ -792,6 +832,7 @@ di giovani a rischio nella formazione.
 regolarmente gli uffici dipartimentali competenti delle attività del servizio stesso.
 3Il servizio ha l’obiettivo di far ottenere ai giovani seguiti un titolo professionale di base nel
 secondario II.
+
 Capitolo terzo
 Provvedimenti per regioni e gruppi sfavoriti
 Tipologia
@@ -808,9 +849,7 @@ Istituzione e compiti
 1È istituito il Servizio per le procedure di qualificazione degli adulti, che si occupa della
 Art. 87
 consulenza per la raccolta, il bilancio e la certificazione delle competenze.
-
 2Nel servizio operano esperti dell’insegnamento professionale agli adulti e orientatori scolastici e
-
 professionali.
 3Per le tariffe delle prestazioni erogate il servizio si conforma a quelle adottate intercantonalmente.
 4La Divisione definisce:
@@ -851,7 +890,10 @@ Art. 91
 della qualità certificati secondo:
 a) le rispettive norme ISO per le attività di formazione professionale di base, nonché per le
 attività di formazione superiore scolastica;
-b) la norma eduQua per le attività di formazione superiore non scolastica e di formazione
+
+b)
+
+la norma eduQua per le attività di formazione superiore non scolastica e di formazione
 continua.
 2La Divisione può riconoscere altri sistemi.
 TITOLO IV
@@ -868,10 +910,9 @@ Art. 93
 di qualificazione, retti da specifici regolamenti approvati dal Dipartimento.
 2Questi ultimi definiscono in particolare:
 a) la composizione della commissione esaminatrice;
-
-la procedura d’iscrizione all’esame o alla procedura di qualificazione;
-le condizioni di ammissione all’esame o alla procedura di qualificazione;
-le materie e l’oggetto dell’esame o della procedura di qualificazione, come pure la natura e la
+b) la procedura d’iscrizione all’esame o alla procedura di qualificazione;
+c) le condizioni di ammissione all’esame o alla procedura di qualificazione;
+d) le materie e l’oggetto dell’esame o della procedura di qualificazione, come pure la natura e la
 durata degli stessi;
 e) le modalità di assegnazione delle note;
 f) le condizioni per il superamento dell’esame o della procedura di qualificazione;
@@ -880,10 +921,6 @@ g) la denominazione esatta del titolo cantonale conferito.
 quale istruisce la pratica all’indirizzo del Dipartimento.
 4Il titolare del diploma cantonale è autorizzato a utilizzare il titolo rilasciato con la menzione
 «diplomato cantonale».
-b)
-c)
-d)
-
 Capitolo secondo
 Altre certificazioni
 Autorità competente
@@ -915,7 +952,9 @@ Certificazione di moduli o di unità di insegnamento
 Art. 97
 titoli di studio o di abilitazioni sono delegate per principio a istanze federali o intercantonali
 riconosciute dal Cantone; se richiesto il Cantone formula un preavviso.
+
 2In assenza della possibilità di ricorrere a istanze federali o intercantonali, queste certificazioni
+
 sono decise dalla Divisione, su preavviso facoltativo della Commissione della formazione
 professionale, sulla base di criteri riconosciuti a livello nazionale.
 Procedura
@@ -932,10 +971,7 @@ dell’abilitazione;
 f) ogni altro documento utile all’evasione della domanda.
 3La domanda di equivalenza di un titolo di studio o di un’abilitazione con titoli di studio o
 abilitazioni già riconosciuti deve comprendere gli stessi elementi.
-
-4Le
-
-domande di certificazione di moduli o di unità d’insegnamento devono comprendere
+4Le domande di certificazione di moduli o di unità d’insegnamento devono comprendere
 l’indicazione:
 a) degli obiettivi di formazione;
 b) della durata di tali moduli o unità;
@@ -975,6 +1011,7 @@ Art. 101 I corsi per altri responsabili della formazione professionale, segnatam
 posti di tirocinio, ispettori del tirocinio, funzionari cantonali della formazione professionale, sono
 organizzati dal medesimo istituto.
 TITOLO VI
+
 Finanziamento della formazione professionale
 Domanda
 Art. 102 1OML, aziende o altri enti che intendono chiedere contributi al Cantone e alla
@@ -994,9 +1031,7 @@ metodi di valutazione degli utenti;
 l)
 modalità di accompagnamento e di valutazione;
 m) preventivo dettagliato di spesa e d’investimento e piano di finanziamento.
-
 3Per i corsi interaziendali, con il preventivo l’ente richiedente indica pure i volumi di frequenza
-
 previsti per la determinazione della quota giornaliera per persona in formazione e per professione
 delle spese residue non coperte da contributi cantonali e federali o da mezzi di terzi.
 In caso di attività ricorrenti
@@ -1035,7 +1070,8 @@ per:
 a) le retribuzioni, di regola senza gli oneri sociali, comprese quelle di direzione e del personale
 amministrativo, per ogni attività contemplata dalla legge;
 b) le retribuzioni di eventuali supplenti dei formatori;
-c) la promozione, la progettazione, l’allestimento e la diffusione di sussidi didattici o di materiale
+
+la promozione, la progettazione, l’allestimento e la diffusione di sussidi didattici o di materiale
 informativo;
 d) le trasferte ai fini della formazione;
 e) le tasse di frequenza a corsi che, in mancanza di equivalenti possibilità di formazione in
@@ -1050,16 +1086,14 @@ le costruzioni, le infrastrutture tecniche e il primo arredamento;
 l)
 le attrezzature scientifiche, didattiche e dimostrative;
 m) il materiale scolastico, di laboratorio e d’officina d’uso generale e personale.
+c)
+
 Entità dei contributi obbligatori
 Art. 108 1Richiamata la possibilità di cui all’art. 32 cpv. 3 lett. d Lorform, quando eroga contributi
 obbligatori il Cantone partecipa nella misura minima del 50%, fino all’assunzione totale delle
 spese:
-
-a)
-b)
-
-alle spese del personale, compresi gli oneri sociali, dei corsi e centri interaziendali;
-al costo delle pigioni degli spazi adibiti allo svolgimento dei corsi interaziendali; nel casi in cui
+a) alle spese del personale, compresi gli oneri sociali, dei corsi e centri interaziendali;
+b) al costo delle pigioni degli spazi adibiti allo svolgimento dei corsi interaziendali; nel casi in cui
 in questi spazi si svolgono anche gli esami finali di tirocinio e le attività di formazione
 continua, il costo è assunto totalmente.
 2Esso partecipa nella misura massima del 50% alle singole altre spese di gestione o alle uscite
@@ -1097,6 +1131,7 @@ Art. 113 1L’ente organizzatore che dispone delle infrastrutture tecniche e del
 scientifiche, didattiche e dimostrative deve tenerne un inventario aggiornato a disposizione della
 Divisione in ogni momento.
 2L’alienazione dell’inventario o di una sua parte è possibile solo previo consenso della Divisione.
+
 Riserve e accantonamenti
 Art. 114 Nel caso di attività al beneficio di contributi di formazione professionale di base,
 superiore o continua che si estendono su più anni, le OML o gli altri enti organizzatori possono
@@ -1112,7 +1147,6 @@ c) le procedure di qualificazione degli adulti;
 d) la realizzazione nelle aziende delle attività di ricerca applicata e sviluppo e di trasferimento di
 tecnologia.
 Riversamento dei contributi federali
-
 Art. 116 1Il riversamento dei contributi federali è effettuato all’aliquota massima del 50% delle
 spese o delle uscite considerate computabili di cui all’art. 107 del presente regolamento.
 2La quota del contributo federale sulle spese di gestione per i corsi interaziendali è interamente
@@ -1151,6 +1185,7 @@ Art. 119 1Il reclamo verso l’istanza decisionale è ammesso nel termine di 10 
 l’esito dell’esame finale di tirocinio il reclamo è possibile per il candidato e per l’azienda formatrice.
 2Contro le decisioni su reclamo degli uffici di formazione e della Divisione è dato ricorso al
 Consiglio di Stato nel termine di 15 giorni.
+
 Norme penali
 Art. 120 Le infrazioni alla legge federale e alle relative disposizioni esecutive sono perseguite in
 applicazione della legge di procedura per le contravvenzioni del 20 aprile 2010; l’avvertimento o la
@@ -1169,7 +1204,6 @@ regolamento sul sostegno individuale dell’11 settembre 2007;
 –
 regolamento sui corsi interaziendali del 7 settembre 2010.
 Entrata in vigore
-
 Art. 122 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi del Cantone Ticino ed entra in vigore il 1° agosto 2014.
 
