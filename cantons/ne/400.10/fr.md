@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.10"
 title: "Règlement général sur l'accueil des enfants"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/53687/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/53690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10098"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ général sur l'accueil des enfants (REGAE)
 
 Etat au
 er
-1 janvier 2014
+1 août 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 316 du code civil suisse (CC), du 10 décembre 19071);
@@ -92,25 +92,28 @@ Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
 
 Définitions
 
-Art. 4 On entend par:
+Art. 49) On entend par:
 a) parents nourriciers: personnes qui offrent des places d'accueil avec
 hébergement chez elles, contre rémunération ou non;
 b) parents d'accueil de jour: personnes qui offrent des places d'accueil de jour
 chez elles contre rémunération;
-c) structure d'accueil parascolaire: institution qui accueille les enfants dès leur
-scolarisation et jusqu'à la fin du second cycle scolaire ouverte en continu ou
-non;
-d) institution de prise en charge de jour: structure d'accueil extrafamilial offrant
+c) structure d'accueil parascolaire 1er cycle scolaire: institution qui accueille les
+enfants de la 1ère à la 4e année de la scolarité obligatoire, en dehors des
+horaires scolaires;
+d) structure d'accueil parascolaire 2ème cycle scolaire: institution qui accueille
+les enfants de la 5e à la 8e année de la scolarité obligatoire, en dehors des
+horaires scolaires;
+e) institution de prise en charge de jour: structure d'accueil extrafamilial offrant
 une prise en charge en continu durant la journée;
-e) institution de prise en charge de jour non-ouverte en continu: structure
+f) institution de prise en charge de jour non-ouverte en continu: structure
 d'accueil extrafamilial offrant une prise en charge partielle durant la journée;
-f) lieu d'accueil: personnes ou structures d'accueil extrafamilial décrites aux
+g) lieu d'accueil: personnes ou structures d'accueil extrafamilial décrites aux
 lettres a à e;
-g) structures d'accueil extrafamilial: les structures d'accueil préscolaire,
+h) structures d'accueil extrafamilial: les structures d'accueil préscolaire,
 parascolaire et familial de jour.
 
 CHAPITRE 2
-Dispositions d'application de l'OPE9)
+Dispositions d'application de l'OPE10)
 Section 1: Dispositions générales applicables à tous les lieux d'accueil
 Autorisation
 
@@ -135,23 +138,23 @@ a) les institutions d’enseignement public soumises à surveillance d’une aut
 autorité;
 b) les institutions spécialisées soumises à la loi sur l’aide financière aux
 établissements spécialisés pour enfants et adolescents du canton (LESEA),
-du 22 novembre 196710), et à la loi sur les mesures en faveur des invalides,
-du 11 décembre 197211);
-c) les organisations de jeunesse, notamment mouvement scout, unions
-chrétiennes de jeunes gens, organisations de vacances et de camps,
+
 9)
-
-er
-
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-RSN 832.10
-11)
-RSN 820.221
 10)
 
 2
 
+er
+
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+er
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
+
 400.10
+du 22 novembre 196711), et à la loi sur les mesures en faveur des invalides,
+du 11 décembre 197212);
+c) les organisations de jeunesse, notamment mouvement scout, unions
+chrétiennes de jeunes gens, organisations de vacances et de camps,
 mouvements de jeunesse des églises reconnues, clubs sportifs et culturels,
 groupements musicaux, ainsi que celles qui sont réservées exclusivement
 aux membres d’une association.
@@ -209,9 +212,8 @@ Section 2: Prise en charge chez des parents nourriciers
 Nombre d'enfants
 admis
 
-Art. 12 Les parents nourriciers peuvent accueillir en même temps jusqu'à 5
-enfants âgés de 0 à 15 ans, y compris les leurs, dont 3 au maximum non
-scolarisés.
+Art. 1213) Les parents nourriciers peuvent accueillir en même temps jusqu'à 5
+enfants mineurs, y compris les leurs, dont 3 au maximum non scolarisés.
 
 Accueil d’enfants
 de nationalité
@@ -220,6 +222,15 @@ de nationalité
 Art. 13 Sur demande du service des migrations, le service procède à une
 évaluation de la famille susceptible d’accueillir un enfant de nationalité
 étrangère pour d’autres motifs que l’adoption.
+
+11)
+
+RSN 832.10
+RSN 820.221
+13)
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+12)
 
 3
 
@@ -247,24 +258,30 @@ aménagé.
 personnel doit bénéficier d’un espace séparé de l’espace réservé aux
 enfants.
 Espace intérieur
-Art. 16 1Les institutions doivent disposer d'un espace intérieur équivalent à 3
-par place d'accueil m2 au moins par place d'accueil.
-2Les
+Art. 16
+par place d'accueil
+2
 
+1Les institutions doivent disposer d'un espace intérieur équivalent à 3
+
+m au moins par place d'accueil.
 meubles, la buanderie, la cuisine, l’espace réservé au personnel, les
 sanitaires, le lieu de repos des enfants, les corridors, la cave, les sous-sols et
 autres lieux de passage ne sont pas pris en considération dans le calcul de
 l'espace intérieur.
+2Les
+
 Personnel
 d’encadrement
 des enfants
 
-Art. 17 1Les enfants doivent être pris en charge selon un taux d’encadrement
-correspondant aux tranches d’âge suivantes:
+Art. 1714) 1Les enfants doivent être pris en charge selon un taux
+d’encadrement correspondant aux tranches d’âge suivantes:
 a) un adulte pour 5 enfants accueillis de moins de 24 mois;
-b) un adulte pour 8 enfants accueillis de 24 à 48 mois;
-c) un adulte pour 12 enfants accueillis de 48 à 72 mois;
-d) un adulte pour 18 enfants accueillis dès 72 mois.
+b) un adulte pour 8 enfants accueillis de 24 mois à l'entrée au 1er cycle
+scolaire;
+c) un adulte pour 12 enfants accueillis fréquentant le 1er cycle scolaire;
+d) un adulte pour 18 enfants accueillis fréquentant le 2ème cycle scolaire.
 2Le
 
 taux d’encadrement des enfants est déterminé en fonction du nombre
@@ -287,17 +304,24 @@ dérogations relatives à l’espace intérieur prévu.
 les circonstances le justifient, le service peut également accorder des
 dérogations relatives au taux d'encadrement; elles sont toutefois limitées dans
 le temps.
+14)
 
 4
 
+er
+
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+
 400.10
 Sous-section 2: Exigences spécifiques aux institutions de prise en
-charge de jour
+charge de jour et aux structures d'accueil parascolaire 1 er cycle
+scolaire15)
 Concept
 institutionnel
 
-Art. 19 Les institutions de prise en charge de jour élaborent un concept
-institutionnel décrivant notamment:
+Art. 1916) Les institutions de prise en charge de jour et les structures d'accueil
+parascolaire 1er cycle scolaire élaborent un concept institutionnel décrivant
+notamment:
 a) l’approche théorique et pratique d’un projet éducatif;
 b) la formation et l’organisation des ressources humaines;
 c) l’utilisation de l’espace et des ressources matérielles.
@@ -305,44 +329,78 @@ c) l’utilisation de l’espace et des ressources matérielles.
 Taux
 d'encadrement
 
-Art. 20 En tout temps, au moins deux tiers du personnel travaillant
-directement avec les enfants dans les institutions de prise en charge de jour
-doivent être au bénéfice d’un diplôme d’éducatrice ou d’éducateur de
-l'enfance, d’un certificat fédéral de capacité d'assistant socio-éducatif ou
-d'assistante socio-éducative (CFC ASE) délivré par une école reconnue ou
-d’un titre jugé équivalent.
+Art. 2017) En tout temps, au moins deux tiers du personnel travaillant
+directement avec les enfants dans les institutions de prise en charge de jour et
+les structures d'accueil parascolaire 1er cycle scolaire doivent être au bénéfice
+d'un diplôme d'éducatrice ou d'éducateur de l'enfance, d'un certificat fédéral de
+capacité d'assistant socio-éducatif ou d'assistante socio-éducative (CFC ASE)
+délivré par une école reconnue ou d'un titre jugé équivalent.
 
 Formation du
 directeur ou de la
 directrice
 
-Art. 21 Le directeur ou la directrice d'une institution de prise en charge de
-jour doit être au bénéfice d’une formation spécifique d’une école reconnue.
+Art. 2118) Le directeur ou la directrice d'une institution de prise en charge de
+jour ou d'une structure d'accueil parascolaire 1er cycle scolaire doit être au
+bénéfice d'une formation spécifique d'une école reconnue.
 
 Sous-section 3: Exigences spécifiques aux institutions de prise en
-charge de jour non-ouvertes en continu
+charge de jour non-ouvertes en continu et aux structures d'accueil
+parascolaire 2ème cycle scolaire 19)
 Concept
 institutionnel
 
-Art. 22 Les institutions de prise en charge de jour non-ouvertes en continu
-élaborent un concept adapté à leurs besoins.
+Art. 2220) Les institutions de prise en charge de jour non-ouvertes en continu
+et les structures d'accueil parascolaire 2ème cycle scolaire élaborent un concept
+adapté à leurs besoins.
 
 Formation du
 directeur ou de la
 directrice
 
-Art. 23 Le directeur ou la directrice de l'institution de prise en charge de jour
-non-ouverte en continu doit être au bénéfice d’une formation en lien avec
-l’enfance et l’activité proposée.
+Art. 2321) Le directeur ou la directrice d'une institution de prise en charge de
+jour non-ouverte en continu ou d'une structure d'accueil parascolaire 2ème cycle
+scolaire doit être au bénéfice d'une formation en lien avec l'enfance et l'activité
+proposée.
 
 Section 4: Prise en charge chez des parents d'accueil de jour
 Nombre d'enfants
 admis
 
-Art. 24 Les parents d'accueil de jour peuvent accueillir en même temps
-jusqu'à 5 enfants âgés de 0 à 15 ans, y compris les leurs, dont 3 au maximum
-non scolarisés.
+Art. 2422) Les parents d'accueil de jour peuvent accueillir en même temps
+jusqu'à 5 enfants de 0 à 12 ans, y compris les leurs, dont 3 au maximum non
+scolarisés.
 
+15)
+
+er
+
+Introduit par A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+17)
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+18)
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+19)
+er
+Introduit par A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+20)
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+21)
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+22)
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+16)
+
+5
+
+400.10
 Section 5: Procédure
 Demandes
 d’autorisation
@@ -371,10 +429,6 @@ L’autorisation est établie au nom:
 
 a) des parents nourriciers;
 b) du directeur ou de la directrice de l’institution;
-
-5
-
-400.10
 c) du parent d'accueil de jour.
 2
 
@@ -383,7 +437,7 @@ L'organisme responsable en est informé.
 Durée de
 l’autorisation
 
-Art. 2812) L’autorisation est valable pour une durée de 2 ans.
+Art. 2823) L’autorisation est valable pour une durée de 2 ans.
 
 Affichage de
 l’autorisation
@@ -428,6 +482,15 @@ l’accueil présentent des insuffisances manifestes ou lorsque les qualités
 personnelles, les aptitudes éducatives ou l’état de santé de la personne
 appelée à garder l’enfant sont manifestement incompatibles avec cette tâche.
 
+23)
+
+6
+
+er
+
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
+
+400.10
 CHAPITRE 3
 Dispositions d'application de la LAE
 Section 1: Subventionnement des structures d’accueil extrafamilial
@@ -445,16 +508,6 @@ c) avoir sollicité les subventions fédérales au sens de l'ordonnance sur les
 aides financières fédérales;
 d) appliquer un plan comptable agréé par le service;
 e) utiliser la plateforme informatique de gestion de l'accueil extrafamilial (ETICAEF);
-
-12)
-
-6
-
-er
-
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-
-400.10
 f) facturer le prix coûtant net fixé par le service et n'excédant pas le prix de
 référence de facturation.
 2Lorsque les taux de couverture prévus à l'article 1 de la loi sont atteints, les
@@ -474,13 +527,13 @@ civile.
 spécifiques aux
 structures
 d'accueil
-parascolaire
-ouvertes en
-continu
+er
+parascolaire 1
+cycle scolaire
 
-Art. 36 1Pour être subventionnées intégralement, les structures d'accueil
-parascolaire ouvertes en continu doivent accueillir les enfants au moins 11
-heures par jour ouvrable durant au moins 225 jours par année civile.
+Art. 3624) 1Pour être subventionnées intégralement, les structures d'accueil
+parascolaire 1er cycle scolaire doivent accueillir les enfants au moins 11 heures
+par jour ouvrable, durant au moins 225 jours par année civile.
 
 2
 
@@ -490,11 +543,11 @@ l'autorité cantonale compétente.
 
 2
 
-Si l'accueil est inférieur à 225 jours par année civile, la subvention est réduite
-proportionnellement.
+Si l'accueil est inférieur à 11 heures par jour et/ou à 225 jours par année
+civile, la subvention est réduite proportionnellement.
 3
 
-Les structures d'accueil parascolaire ouvertes en continu doivent former des
+Les structures d'accueil parascolaire 1er cycle scolaire doivent former des
 apprentis sous réserve des conditions fixées par l'ordonnance fédérale de
 formation ASE et par l'autorité cantonale compétente.
 4. Conditions
@@ -502,12 +555,14 @@ spécifiques aux
 structures
 d'accueil
 parascolaire
-non-ouvertes
-en continu
+ème
+2
+cycle
+scolaire
 
-Art. 37 1Pour être subventionnées intégralement, les structures d'accueil
-parascolaire non-ouvertes en continu, doivent accueillir les enfants au moins 7
-heures et demie par jour ouvrable, durant au moins 195 jours par année civile.
+Art. 3725) 1Pour être subventionnées intégralement, les structures d'accueil
+parascolaire 2ème cycle scolaire doivent accueillir les enfants au moins 7
+heures par jour ouvrable, durant au moins 195 jours par année civile.
 
 Modification de la
 capacité d’accueil
@@ -517,41 +572,48 @@ modification de la capacité d'accueil de la structure d'accueil extrafamilial.
 
 2
 
-Si l'accueil est inférieur à 7 heures et demie par jour et/ou à 195 jours par
-année civile, la subvention est réduite proportionnellement.
+Si l'accueil est inférieur à 7 heures par jour et/ou à 195 jours par année civile,
+la subvention est réduite proportionnellement.
 
+24)
+25)
+
+er
+
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+
+7
+
+400.10
 Section 2: Fixation des prix coûtant bruts et des prix de référence de
 facturation
 Prix coûtant bruts
 
-Art. 3913) Les prix coûtant bruts correspondent à:
+Art. 3926) Les prix coûtants bruts correspondent, par jour, à:
 a) 110 francs pour l'accueil préscolaire;
-b) 70 francs pour l'accueil parascolaire ouvert en continu;
-c) 60 francs pour l'accueil parascolaire non-ouvert en continu.
+b) 75 francs pour l'accueil parascolaire 1er cycle scolaire;
+c) 60 francs pour l'accueil parascolaire 2ème cycle scolaire.
 
 Prix de référence
 de facturation
 
-Art. 40 Les prix de référence de facturation correspondent, par jour, à:
+Art. 4027) Les prix de référence de facturation correspondent, par jour, à:
 a) 80 francs pour l'accueil préscolaire;
-b) 60 francs pour l'accueil parascolaire ouvert en continu;
-c) 50 francs pour l'accueil parascolaire non-ouvert en continu.
+b) 60 francs pour l'accueil parascolaire 1er cycle scolaire;
+c) 50 francs pour l'accueil parascolaire 2ème cycle scolaire.
 
 Section 3: Processus budgétaire et comptable
 Fixation des prix
 coûtant nets
 
-Art. 41 Le service détermine les prix coûtant nets pour chaque structure
+Art. 4128) 1Le service détermine les prix coûtants nets pour chaque structure
 d'accueil extrafamilial.
-13)
+2
 
-er
-
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-
-7
-
-400.10
+La commune détermine les prix coûtants nets de chaque structure d'accueil
+exclusivement parascolaire qui déploie son activité sur son territoire.
 Remise des
 budgets et des
 comptes
@@ -593,6 +655,23 @@ gestion
 Art. 45 1Chaque caisse adresse au fonds un rapport annuel de gestion
 portant notamment sur le montant des contributions perçues et l'état du
 contentieux.
+26)
+
+er
+
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014 et A du
+er
+27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+27)
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+28)
+er
+Teneur selon A du 27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+
+8
+
+400.10
 2
 
 Elle joint à ce rapport l'attestation de conformité établie par son organe de
@@ -603,12 +682,8 @@ caisses
 Art. 46 Les caisses perçoivent pour leurs tâches une rémunération forfaitaire
 correspondant à 3% des montants facturés.
 
-Collaboration entre Art. 47
+Collaboration entre Art. 47 1Le fonds et les caisses collaborent dans l'application des dispositions
 fonds et caisses
-
-1
-
-Le fonds et les caisses collaborent dans l'application des dispositions
 légales et réglementaires.
 2
 
@@ -640,9 +715,6 @@ malades et enfants reconnues par le Conseil d'Etat qui organisent la garde d'enf
 spécifiques
 Il prend en charge les surcoûts liés à l'accueil d'enfants à besoins spécifiques.
 
-8
-
-400.10
 CHAPITRE 4
 Rôle des communes
 Subventions
@@ -656,7 +728,7 @@ participation des
 représentants
 légaux
 
-Art. 5214) 1Les communes calculent le taux de participation des représentants
+Art. 5229) 1Les communes calculent le taux de participation des représentants
 légaux au coût de l'accueil extrafamilial selon la formule exponentielle
 suivante:
 −5 )𝑐𝑐
@@ -674,6 +746,16 @@ cc correspond à la capacité contributive.
 
 Le taux de participation des représentants légaux ne peut pas dépasser
 100%.
+
+29)
+
+er
+
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
+
+9
+
+400.10
 2
 
 Selon le mode de fréquentation de l'enfant, le taux de participation des
@@ -693,36 +775,20 @@ Participation des représentants légaux
 Capacité
 contributive
 
-Art. 5315) 1La capacité contributive est déterminée par le chiffre 2.6 de la
+Art. 5330) 1La capacité contributive est déterminée par le chiffre 2.6 de la
 taxation fiscale la plus récente.
 2
 
 En cas d'autorité parentale conjointe et de garde commune ou alternée, la
 capacité contributive est déterminée par les revenus cumulés des
 représentants légaux selon le chiffre 2.6 de leur taxation fiscale la plus récente.
-Art. 5416)
-
-14)
-
-er
-
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-er
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-16)
-er
-Abrogé par A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-15)
-
-9
-
-400.10
+Art. 5431)
 Modification du
 taux de
 participation en
 cours d'année
 
-Art. 5517) 1Le taux de participation des représentants légaux est revu lorsque
+Art. 5532) 1Le taux de participation des représentants légaux est revu lorsque
 leur capacité contributive s'écarte de plus ou moins 10% de celle déterminante
 pour leur taux de participation.
 2
@@ -735,16 +801,16 @@ Abrogé.
 
 Rabais de fratrie
 
-Art. 5618) 1Lorsque plusieurs enfants d'une même fratrie sont accueillis en
-structure d'accueil préscolaire ou parascolaire, un rabais de fratrie est accordé
+Art. 5633) 1Lorsque plusieurs enfants d'une même fratrie sont accueillis en
+structure d'accueil extrafamilial subventionnée, un rabais de fratrie est accordé
 de la manière suivante:
 a) 20% sur la facture du 2ème enfant accueilli;
 b) 50% sur la facture du 3ème enfant accueilli;
 c) 75% sur la facture du 4ème enfant accueilli;
-d) 90% sur la facture du 5ème enfant accueilli;
+d) 90% sur la facture du 5ème enfant accueilli.
 2
 
-Abrogé.
+Le premier enfant est le plus jeune enfant accueilli.
 
 CHAPITRE 6
 Structures d'accueil extrafamilial
@@ -753,6 +819,26 @@ coût de l'accueil
 
 Art. 57 1Sur indication de la commune de domicile des enfants placés, la
 structure d'accueil subventionnée facture aux représentants légaux le coût de
+30)
+
+er
+
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
+er
+Abrogé par A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
+32)
+er
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
+33)
+er
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014 et A du
+er
+27 avril 2015 (FO 2015 N° 17) avec effet au 1 août 2015
+31)
+
+10
+
+400.10
 l'accueil qui leur incombe.
 2Elle facture aux communes de domicile des représentants le coût de l’accueil
 
@@ -788,19 +874,6 @@ des contrôles ordinaires, l'autorité peut percevoir un émolument entre 250 et
 
 L'émolument est fixé en fonction du temps nécessaire à la surveillance, de
 son importance et de sa difficulté.
-
-17)
-18)
-
-10
-
-er
-
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-er
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2014
-
-400.10
 Émolument de
 dérogation (art.
 18)
@@ -817,15 +890,31 @@ Les textes suivants sont abrogés:
 
 a) règlement d'application de l'ordonnance réglant le placement d'enfants à
 des fins d'entretien et en vue d'adoption (RAOPEE), du 13 novembre
-200219);
+200234);
 b) règlement d'application de la loi sur les structures d'accueil de la petite
-enfance (RALSAPE), du 5 juin 200220);
+enfance (RALSAPE), du 5 juin 200235);
 c) arrêté fixant le montant des subventions forfaitaires octroyées aux
-structures d'accueil de la petite enfance, du 27 mars 200621);
+structures d'accueil de la petite enfance, du 27 mars 200636);
 d) arrêté fixant le prix de référence de la journée pour les structures d'accueil
-de la petite enfance, du 5 juin 200222);
+de la petite enfance, du 5 juin 200237);
 e) arrêté fixant le prix de référence de la journée pour les structures d'accueil
-parascolaire, du 10 janvier 201123).
+parascolaire, du 10 janvier 201138).
+
+34)
+
+FO 2002 N° 87
+FO 2002 N° 42
+36)
+FO 2006 N° 24
+37)
+FO 2002 N° 42
+38)
+FO 2011 N° 2
+35)
+
+11
+
+400.10
 Dispositions
 transitoires
 1. Subventionnement des
@@ -874,16 +963,4 @@ L'article 54, alinéa 3, entre en vigueur le 1er août 2012.
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
-19)
-
-FO 2002 N° 87
-FO 2002 N° 42
-21)
-FO 2006 N° 24
-22)
-FO 2002 N° 42
-23)
-FO 2011 N° 2
-20)
-
-11
+12
