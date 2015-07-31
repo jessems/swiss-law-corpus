@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.2"
 title: "Gesetz über die Orientierungsschule"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/94740/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/94744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18773"
 format: "pdf"
 ---
@@ -42,8 +42,8 @@ vise indifféremment l’homme ou la femme.
 Art. 3
 Définition
 1
-Le CO fait suite à la sixième année de l’école primaire. Il comprend les trois
-dernières années de la scolarité obligatoire.
+Le CO fait suite à la huitième année de l'école primaire. Il comprend les trois
+dernières années de la scolarité obligatoire.1
 2
 L’élève en âge de scolarité obligatoire qui fréquente la première année du
 lycée-collège est soumis aux dispositions relatives à l'enseignement du degré
@@ -235,26 +235,24 @@ c) Le statut des enseignants est régi par la législation spéciale.
 2. Les élèves: La législation spéciale régit les droits et devoirs des élèves. Un
 Conseil des élèves peut être constitué.
 
-Chapitre 3: Transition Primaire – CO
-Art. 17
-Mesures particulières
-Pour assurer un passage harmonieux entre la 6e primaire et le CO, des
-mesures particulières sont prévues, notamment les conditions et missions
-
 411.2
--5spécifiques définies par le Département pour les maîtres concernés.
-Art. 18
-Entretiens d’appréciation
-En vue de l’admission au CO, des entretiens individuels entre le maître de 6e
-primaire, l’élève et les parents sont organisés. L’appui d’un intervenant
+-5-
+
+Chapitre 3: Transition Primaire – CO
+Art. 17 1 Mesures particulières
+Pour assurer un passage harmonieux entre la 8e primaire et le CO, des
+mesures particulières sont prévues, notamment les conditions et missions
+spécifiques définies par le Département pour les maîtres concernés.
+Art. 18 1 Entretiens d’appréciation
+En vue de l'admission au CO, des entretiens individuels entre le titulaire de 8e
+primaire, l'élève et les parents sont organisés. L'appui d'un intervenant
 spécialisé peut être demandé.
-Art. 19
-Rapport d’évaluation
-Le maître de 6e primaire établit un rapport d'évaluation de fin d'année scolaire
-fondé sur divers éléments d'appréciation. Il indique également les niveaux qui
-seront suivis par l’élève en première année du CO (1CO). Ce document
-officiel est présenté aux parents qui le signent. Il est transmis à la direction du
-CO.
+Art. 19 1 Rapport d’évaluation
+Le titulaire de 8e primaire établit un rapport d'évaluation de fin d'année
+scolaire fondé sur divers éléments d'appréciation. Il indique également les
+niveaux qui seront suivis par l'élève en première année du CO (1CO). Ce
+document officiel est présenté aux parents qui le signent. Il est transmis à la
+direction du CO.
 Art. 20
 Inscriptions en 1CO
 Les communes, par l'entremise des commissions scolaires ou des directions
@@ -270,23 +268,25 @@ Admission
 Art. 21
 Elèves admis
 1
-Au terme de la 6e année de l’école primaire, est admis au CO:
-a) l’élève promu, soit celui dont la moyenne des notes du premier groupe et la
+Au terme de la 8e année de l'école primaire, est admis au CO:1
+a) l'élève promu, soit celui dont la moyenne des notes du premier groupe et la
 moyenne générale sont égales ou supérieures à 4.0;
-b) l’élève non promu mais auquel il ne reste que deux années de scolarité
+b) l'élève non promu mais auquel il ne reste que deux années de scolarité
 obligatoire;
-c) l’élève au bénéfice d’un programme adapté dans une ou plusieurs
-disciplines de 6e primaire.
+c) l'élève au bénéfice d'un programme adapté dans une ou plusieurs
+disciplines de 8e primaire.
 2
 L’inspecteur scolaire, sur préavis de la direction, les parents entendus, statue
 sur les cas particuliers. Cas échéant, une décision du Département est requise.
-Art. 22
-Exception à l’admission – Responsabilité des parents
-En se fondant sur l’évaluation de fin de la 6e primaire, les parents peuvent
-décider sous leur responsabilité de faire redoubler la 6e primaire à leur enfant
+Art. 22 1 Exception à l’admission – Responsabilité des parents
+En se fondant sur l'évaluation de fin de la 8e primaire, les parents peuvent
+décider sous leur responsabilité de faire redoubler la 8e primaire à leur enfant
 promu, si sa moyenne annuelle dans les branches du 1er groupe et/ou sa
 moyenne générale se situent entre 4,0 et 4,2, pour autant qu'il lui reste trois
 ans de scolarité obligatoire à accomplir.
+
+411.2
+-6-
 
 Section 2:
 
@@ -298,16 +298,13 @@ Principe
 Le CO est organisé sur trois ans en classes hétérogènes. Les disciplines
 expressément prévues dans la présente loi sont dispensées en cours à deux
 niveaux.
-
-411.2
--6Pour les disciplines en question, les élèves sont répartis année après année
+2
+Pour les disciplines en question, les élèves sont répartis année après année
 dans des niveaux différenciés afin de favoriser au mieux une orientation
 progressive en fonction de leurs goûts et aptitudes.
 3
 Les critères de répartition par niveaux sont définis ci-après par année de
 cursus.
-2
-
 Art. 24
 
 Première année du CO (1CO) – Caractéristiques – Répartition des
@@ -324,16 +321,16 @@ raisons pédagogiques, de ressources humaines ou matérielles. La direction en
 propose l'organisation au Département pour approbation.
 3
 La répartition dans les niveaux en 1CO se fait en fonction de la moyenne
-annuelle en fin de 6e primaire dans chacune des branches considérées:
-a) moyenne annuelle de 5,0 ou plus: possibilité de suivre l’enseignement en
+annuelle en fin de 8e primaire dans chacune des branches considérées:1
+a) moyenne annuelle de 5,0 ou plus: possibilité de suivre l'enseignement en
 niveau I;
 b) moyenne annuelle de 4,7 ou moins: niveau II;
 c) moyenne annuelle à 4,8 ou 4,9: niveau I si au moins deux des trois critères
 ci-après sont favorables, sinon niveau II:
-- résultat de l’examen cantonal: 5,0 et plus: niveau I; 4,9 et moins: niveau
+- résultat de l'examen cantonal: 5,0 et plus: niveau I; 4,9 et moins: niveau
 II;
 - avis des parents;
-- avis du maître de 6e primaire fondé sur une évaluation globale.
+- avis du maître de 8e primaire fondé sur une évaluation globale.
 Art. 25
 
 Deuxième année du CO (2CO) – Caractéristiques – Répartition
@@ -353,12 +350,12 @@ Pour les nouvelles disciplines enseignées à niveaux (L2 et sciences
 naturelles), la répartition s’effectue en fonction de la moyenne annuelle dans
 chacune des deux disciplines considérées à la fin de la 1CO, soit:
 a) 5,0 ou plus: possibilité de suivre l’enseignement en niveau I;
-b) 4,7 ou moins: niveau II;
-c) 4,8 ou 4,9: décision du directeur sur préavis du conseil de classe, les
-parents entendus.
 
 411.2
--7Art. 26
+-7b) 4,7 ou moins: niveau II;
+c) 4,8 ou 4,9: décision du directeur sur préavis du conseil de classe, les
+parents entendus.
+Art. 26
 Troisième année du CO (3CO) - Caractéristiques
 1
 La troisième année regroupe tous les élèves en classes hétérogènes sauf pour
@@ -416,13 +413,13 @@ de la promotion.
 3
 Une moyenne générale des appréciations chiffrées est calculée. Elle est la
 moyenne de toutes les disciplines sauf celles enseignées à niveaux qui sont
-prises en compte séparément.
+
+411.2
+-8prises en compte séparément.
 4
 Des épreuves cantonales peuvent être organisées par le Département dans
 toutes les classes et à tous les niveaux du CO. Dans les disciplines où une
-
-411.2
--8épreuve cantonale est organisée, le résultat est pris en compte dans une
+épreuve cantonale est organisée, le résultat est pris en compte dans une
 proportion déterminée par le Département.
 5
 À la fin de chaque année scolaire, le conseil de classe donne son préavis au
@@ -473,18 +470,17 @@ Transfert en cours d’année scolaire
 1
 En cours d’année scolaire, selon les aptitudes et résultats de l’élève, un
 transfert peut avoir lieu en principe à la fin du premier semestre mais entre la
-deuxième moitié du premier semestre et la fin mars au plus tard.
+
+411.2
+-9deuxième moitié du premier semestre et la fin mars au plus tard.
 2
 En cours d’année scolaire, un transfert de niveau II en niveau I n’est possible
 que si la note dans la discipline considérée est égale ou supérieure à 5,0.
-
-411.2
--9Les demandes de transfert(s) en cours d’année sont adressées par le titulaire,
+3
+Les demandes de transfert(s) en cours d’année sont adressées par le titulaire,
 sur éventuelle proposition des parents, au directeur qui décide.
 4
 Les parents peuvent refuser ce transfert.
-3
-
 Art. 36
 Transfert en fin d’année scolaire
 1
@@ -539,18 +535,18 @@ Des études dirigées sont proposées à l’élève ayant besoin d’une aide
 particulière pour effectuer les tâches à domicile, indépendamment du fait qu’il
 soit dans les niveaux I, II ou qu’il relève de mesures de l’enseignement
 spécialisé.
-2
-Le Département détermine le nombre de périodes affectées aux études
-dirigées.
 
 411.2
-- 10 L’organisation des études dirigées est placée sous la responsabilité du
+- 10 Le Département détermine le nombre de périodes affectées aux études
+dirigées.
+3
+L’organisation des études dirigées est placée sous la responsabilité du
 directeur qui autorise l’élève à les fréquenter, sur préavis du titulaire ou du
 conseil de classe et avec l’accord des parents.
 4
 Les études dirigées, organisées hors du temps de classe, sont intégrées à
 l’horaire de travail d’enseignants de branches.
-3
+2
 
 Art. 41
 Soutien pédagogique pour les élèves allophones
@@ -563,10 +559,9 @@ I ou II.
 L’enseignement est dispensé par un enseignant de branche ayant, en principe,
 une formation complémentaire spécifique pour l’enseignement aux élèves
 allophones.
-Art. 42
-Etudes surveillées
+Art. 42 1 Etudes surveillées
 Le directeur peut organiser des études surveillées répondant aux besoins des
-élèves. Ces études sont subventionnées par le Département.
+élèves.
 Art. 43
 Placement particulier
 Pour l’élève particulièrement difficile et pour lequel toutes les mesures prises
@@ -600,17 +595,16 @@ Les élèves au bénéfice de mesures d’enseignement spécialisé sont les
 suivants:
 a) L’élève n’ayant plus que deux années de scolarité obligatoire à accomplir
 et qui n’a pas satisfait aux exigences pour l’entrée au cycle d’orientation.
-b) L’élève qui, au degré primaire, était au bénéfice d’un programme adapté
+
+411.2
+- 11 b) L’élève qui, au degré primaire, était au bénéfice d’un programme adapté
 dans une ou plusieurs branches.
 c) L’élève qui n’a pas réussi la 1CO et à qui il reste une seule année de
 scolarité obligatoire à accomplir.
-
-411.2
-- 11 Sur la base d’un signalement spécifique du directeur, le conseiller
+2
+Sur la base d’un signalement spécifique du directeur, le conseiller
 pédagogique de l’enseignement spécialisé et l’inspecteur scolaire statuent sur
 les autres cas particuliers.
-2
-
 Art. 46
 
 Elèves concernés par les mesures renforcées d’enseignement
@@ -623,13 +617,13 @@ Principe
 1
 L’intégration des élèves ayant des besoins particuliers est recherchée.
 2
-A son entrée au CO, l’élève répondant à un des critères décrits aux articles 45
+A son entrée au CO, l'élève répondant à un des critères décrits aux articles 45
 et 46 peut accéder au niveau II dans la ou les branches concernées si au moins
-deux des trois critères ci-après sont favorables:
-a) réussite à l’examen cantonal dans la ou les branches concernées;
+deux des trois critères ci-après sont favorables:1
+a) réussite à l'examen cantonal dans la ou les branches concernées;
 b) avis des parents;
-c) avis du maître de 6e primaire fondé sur une évaluation globale.
-Sinon des mesures d’enseignement spécialisé sont en principe prévues à son
+c) avis du maître de 8e primaire fondé sur une évaluation globale.
+Sinon des mesures d'enseignement spécialisé sont en principe prévues à son
 intention.
 3
 En 2CO et en 3CO, si un élève répondant à un des critères décrits aux articles
@@ -657,14 +651,14 @@ classes d’observation conformes à l’article 23 de la loi sur l’enseigneme
 spécialisé. Chaque fois que cela est possible, l’intégration des élèves de
 classes d’observation dans les branches à niveaux ou/et dans les classes
 hétérogènes est favorisée.
-Art. 49
+
+411.2
+- 12 Art. 49
 Choix de l’organisation scolaire
 Sur proposition de l’autorité scolaire responsable, les enseignants consultés,
 l’organisation des mesures d’enseignement spécialisé est soumise à l’accord du
 Département.
-
-411.2
-- 12 Art. 50
+Art. 50
 Attribution des heures
 L’attribution des heures d’enseignement spécialisé est basée sur le nombre
 d’élèves par CO devant bénéficier de mesures d’enseignement spécialisé et sur
@@ -716,14 +710,14 @@ les différents profils de métiers qui composent le monde du travail et de
 découvrir les divers types de formation et de parcours scolaires possibles;
 b) l’élève a un enseignant référent pour l’aider et le soutenir dans les étapes
 liées à des choix entre ses projets et la réalité qui s’offrent à lui, voire pour
-l’aider dans ses démarches en cas de besoins avérés;
+
+411.2
+- 13 l’aider dans ses démarches en cas de besoins avérés;
 c) l’élève peut effectuer un ou des stages en milieu professionnel pendant la
 durée du CO;
 d) un portfolio d’orientation, défini à l’article 54, aide l’élève à établir un
 bilan continu de ses choix de formation(s) future(s);
-
-411.2
-- 13 e) un conseiller en orientation est à la disposition de l'élève et de ses parents
+e) un conseiller en orientation est à la disposition de l'élève et de ses parents
 ainsi que des établissements scolaires pour une orientation individualisée;
 f) l’élève réalise un bilan de son orientation scolaire et professionnelle en
 milieu de 2CO en collaboration avec le titulaire et les parents et, en cas de
@@ -774,16 +768,18 @@ Fin de scolarité – Diplôme – Attestation
 Art. 57
 Diplôme et attestation en fin de scolarité obligatoire au CO
 1
-L’élève qui arrive au terme de son obligation de scolarisation (15 ans et 9 ans
-de scolarité) reçoit une attestation de libération de la scolarité obligatoire.
-2
-L’élève qui a réussi la 3CO obtient un diplôme.
+L'élève qui arrive au terme de son obligation de scolarisation (en principe 15
+ans révolus au 31 juillet et 11 ans de scolarité) reçoit une attestation de
+libération de la scolarité obligatoire.1
+
+411.2
+- 14 L’élève qui a réussi la 3CO obtient un diplôme.
 3
 L’élève relevant de l’enseignement spécialisé et ayant réussi sa dernière
 année de programme de scolarité obligatoire obtient une attestation.
+2
 
-411.2
-- 14 Art. 58
+Art. 58
 Classe de préapprentissage
 1
 La classe de préapprentissage, qui relève du degré secondaire I, a pour but de
@@ -830,10 +826,8 @@ Art. 61
 Durée de l'année scolaire
 La durée de l'année scolaire est régie par les dispositions spécifiques en la
 matière.
-Art. 62
-Congés
-Les congés des élèves du CO sont régis par le règlement concernant les
-congés et les mesures disciplinaires dans les limites de la scolarité obligatoire.
+Art. 62 1 Congés
+Les congés des élèves du CO sont régis par une ordonnance du Conseil d'Etat.
 
 411.2
 - 15 Art. 63
@@ -928,6 +922,11 @@ Toutes les dispositions contraires à la présente loi sont abrogées, notamment
 a) la loi concernant le cycle d’orientation du 13 mai 1987;
 b) les articles 16 et 46 à 56 de la loi sur l’instruction publique du 4 juillet
 1962.
+Art. 71bis 1
+Application par analogie
+Les articles 3 à 15, 17, 18, 19 alinéas 1 à 4, 20, 21, 23 à 26, 28 à 34, 37, 38,
+40, 42 à 44 et 66 à 72 de la loi sur l'enseignement primaire s'appliquent
+également au cycle d'orientation.
 Art. 72
 Dispositions transitoires
 1
@@ -941,15 +940,31 @@ Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d’Etat arrête la date d’entrée en vigueur de la présente loi.1
+Le Conseil d’Etat arrête la date d’entrée en vigueur de la présente loi.
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 10
 septembre 2009.
 Le président du Grand Conseil: Gilbert Loretan
-Le chef du Service parlementaire: Claude Bumann
 
-1
+411.2
+- 17 Le chef du Service parlementaire: Claude Bumann
 
-Entrée en vigueur selon l’arrêté du 11 août 2010 (BO No 37/2010): pour la 1CO à la rentrée scolaire 2011-2012;
-pour la 1CO et la 2CO à la rentrée scolaire 2012-2013; pour tout le CO à la rentrée scolaire 2013-2014
+Intitulé et modifications
 
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+
+Entrée en
+vigueur
+
+Loi sur le Cycle d'Orientation du 10
+BO No 39/2009; BO
+septembre 2009
+No 37/2010
+1
+Modification du 15 novembre 2013 (Loi sur BO No 51/2013; BO
+l'enseignement primaire du 15 novembre 2013,
+No 8/2015
+art. 73)
+
+01.08.2015
