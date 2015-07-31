@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150722/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150722-de-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 22. Juli 2015)
+vom 16. Mai 2007 (Stand am 1. August 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -255,7 +255,7 @@ Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (
 2015 725), vom 13. März 2015 (AS 2015 931), vom 13. April 2015 (AS 2015 1107), vom
 15. April 2015 (AS 2015 1141), vom 22. April 2015 (AS 2015 1211), vom 27. Mai 2015
 (AS 2015 1665), vom 18. Juni 2015 (AS 2015 2069), vom 8. Juli 2015 (AS 2015 2405)
-und vom 21. Juli 2015, in Kraft seit 22. Juli 2015 (AS 2015 2495).
+und vom 29. Juli 2015, in Kraft seit 1. Aug. 2015 (AS 2015 2637).
 
 916.443.106
 
@@ -306,8 +306,7 @@ zuletzt geändert durch Durchführungsbeschluss (EU)
 2015/557, ABl. L 92 vom 8.4.2015, S. 107.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert
-pathogenfreie Eier; Fleisch,
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
 Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
@@ -321,7 +320,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/1153, ABl. L 187 vom 15.7.2015, S. 10.
+2015/1220, ABl. L 197 vom 25.7.2015, S. 1.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -805,13 +804,10 @@ zuletzt geändert durch Durchführungsbeschluss 2014/332/EU,
 ABl. L 167 vom 4.6.2014, S. 52.
 
 7. Geflügel; Eintagsküken;
-Bruteier; spezifiziert
-pathogenfreie Eier; Fleisch,
-Hackfleisch und
-Separatorenfleisch von
-Geflügel, einschliesslich
-Laufvögeln und
-Wildgeflügel; Eier und
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
+Hackfleisch und Separatorenfleisch von Geflügel,
+einschliesslich Laufvögeln
+und Wildgeflügel; Eier und
 Eiprodukte
 
 Verordnung (EG) Nr. 798/2008 der Kommission vom
@@ -822,7 +818,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/1153, ABl. L 187 vom 15.7.2015, S. 10.
+2015/1220, ABl. L 197 vom 25.7.2015, S. 1.
 
 8. Rinderembryonen
 

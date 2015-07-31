@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150722/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150722-fr-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 22 juillet 2015)
+du 16 mai 2007 (Etat le 1er août 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -95,7 +95,7 @@ Certificats additionnels
 
 dération suisse et la Communauté européenne relatif aux échanges de produits
 agricoles (Accord)10, un certificat additionnel est requis pour importer des animaux
-des espèces ci-desssous en provenance des Etats membres de l’UE:11
+des espèces ci-dessous en provenance des Etats membres de l’UE:11
 a.
 
 animaux de l’espèce bovine: un certificat attestant qu’ils sont indemnes
@@ -269,16 +269,12 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 565), du 17 fév. 2015 (RO 2015 633), du 26 fév. 2015 (RO 2015 725), du 13 mars 2015
 (RO 2015 931), du 13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO 2015 1141),
 du 22 avr. 2015 (RO 2015 1211), du 27 mai 2015 (RO 2015 1665), du 18 juin 2015
-(RO 2015 2069), du 8 juil. 2015 (RO 2015 2405) et du 21 juil. 2015, en vigueur depuis le
-22 juil. 2015 (RO 2015 2495).
-
-916.443.106
+(RO 2015 2069), du 8 juil. 2015 (RO 2015 2405) et du 29 juil. 2015, en vigueur depuis le
+1er août 2015 (RO 2015 2637).
 
 O sur les contrôles OITE
 
-Catégorie
-
-Texte législatif de l’UE
+916.443.106
 
 2. produits à base de viande;
 estomacs, vessies et boyaux
@@ -334,28 +330,16 @@ ovoproduits
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou
 compartiments en provenance desquels les volailles et les
-produits de volailles peuvent être importés dans la
-Communauté et transiter par celle-ci ainsi que les règles en
-matière de certification vétérinaire, JO L 226 du 23.8.2008,
-p. 1;
+produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de
+certification vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/1153, JO L 187 du 15.7.2015, p. 10.
+2015/1220, JO L 197 du 25.7.2015, p. 1.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2014/891/UE, JO L 353 du 10.12.2014, p. 17.
-
-5
-
-916.443.106
-
-Production agricole
-
-Catégorie
-
-Texte législatif de l’UE
 
 5. embryons d’animaux de
 l’espèce bovine
@@ -367,6 +351,12 @@ d’embryons de bovin et abrogeant la décision 2005/217/CE,
 JO L 57 du 28.2.2006, p. 19;
 modifiée en dernier lieu par la décision d’exécution
 2013/309/UE, JO L 172 du 25.6.2013, p. 32.
+
+5
+
+916.443.106
+
+Production agricole
 
 6. sperme d’animaux
 domestiques de l’espèce
@@ -423,16 +413,6 @@ propriétaire, JO L 8 du 13.1.2007, p. 29;
 modifiée en dernier lieu par la décision d’exécution
 2013/635/UE, JO L 293 du 5.11.2013, p. 40.
 
-6
-
-916.443.106
-
-O sur les contrôles OITE
-
-Catégorie
-
-Texte législatif de l’UE
-
 11. viandes de lapins
 d’élevage, de léporidés
 sauvages et de mammifères
@@ -442,8 +422,7 @@ l’exclusion des ongulés)
 Règlement (CE) no 119/2009 de la Commission du
 9 février 2009 établissant une liste de pays tiers, ou de parties
 de pays tiers, pour l’importation dans la Communauté ou le
-transit par celle-ci de viandes de léporidés sauvages, de
-certains mammifères terrestres sauvages et de lapins d’élevage,
+transit par celle-ci de viandes de léporidés sauvages, de certains mammifères terrestres sauvages et de lapins d’élevage,
 ainsi que les exigences applicables à la certification vétérinaire,
 JO L 39 du 10.2.2009, p. 12;
 modifié en dernier lieu par le règlement d’exécution
@@ -454,6 +433,12 @@ conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2014/891/UE, JO L 353 du 10.12.2014, p. 17.
+
+6
+
+O sur les contrôles OITE
+
+916.443.106
 
 12. escargots, cuisses de
 grenouilles, gélatine, miel et
@@ -473,16 +458,6 @@ conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2014/891/UE, JO L 353 du 10.12.2014, p. 17.
-
-7
-
-916.443.106
-
-Production agricole
-
-Catégorie
-
-Texte législatif de l’UE
 
 13. sous-produits animaux
 
@@ -511,6 +486,12 @@ d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision d’exécution
 2013/429/UE, JO L 217 du 13.8.2013, p. 37.
 
+7
+
+916.443.106
+
+Production agricole
+
 14. lait et produits laitiers
 
 Règlement (UE) no 605/2010 de la Commission du
@@ -527,16 +508,6 @@ conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2014/891/UE, JO L 353 du 10.12.2014, p. 17.
-
-8
-
-916.443.106
-
-O sur les contrôles OITE
-
-Catégorie
-
-Texte législatif de l’UE
 
 15. poissons, mollusques,
 crustacés d’aquaculture,
@@ -565,8 +536,8 @@ modifiée en dernier lieu par la décision d’exécution
 2014/891/UE, JO L 353 du 10.12.2014, p. 17.
 
 16. produits de la pêche,
-mollusques bivalves, échinodermes, tuniciers,
-gastéropodes marins destinés à l’alimentation humaine
+mollusques bivalves, échinodermes, tuniciers, gastéropodes marins destinés à
+l’alimentation humaine
 
 Décision 2006/766/CE de la Commission du 6 novembre 2006
 établissant les listes des pays tiers et territoires en provenance
@@ -584,6 +555,12 @@ de furets sont autorisées ainsi que le modèle du certificat
 sanitaire devant accompagner ces importations, version du JO
 L 281 du 23.10.2013, p. 20.
 
+8
+
+916.443.106
+
+O sur les contrôles OITE
+
 18. foin et paille
 
 Règlement (CE) no 136/2004 de la Commission du
@@ -592,13 +569,7 @@ aux postes d’inspection frontaliers de la Communauté lors de
 l’importation des produits en provenance de pays tiers,
 JO L 21 du 28.1.2004, p. 11;
 modifié en dernier par le règlement d’exécution (UE)
-no 494/2014 , JO L 139 du 14.5.2014, p. 11.
-
-9
-
-916.443.106
-
-Production agricole
+no 494/2014, JO L 139 du 14.5.2014, p. 11.
 
 2. Entreprises de pays tiers autorisées
 Catégorie
@@ -658,6 +629,16 @@ d’animaux de l’espèce bovine, JO L 194 du 22.7.1988, p. 10;
 modifiée en dernier lieu par la décision d’exécution
 2011/629/UE, JO L 247 du 24.9.2012, p. 22.
 
+9
+
+916.443.106
+
+Production agricole
+
+Catégorie
+
+Texte législatif de l’UE
+
 5. sperme de porcs
 domestiques
 
@@ -667,16 +648,6 @@ intracommunautaires et aux importations de sperme d’animaux
 de l’espèce porcine, JO L 224 du 18.8.1990, p. 62;
 modifiée en dernier lieu par le règlement d’exécution (UE)
 no 176/2012, JO L 61 du 2.3.2012, p. 1.
-
-10
-
-916.443.106
-
-O sur les contrôles OITE
-
-Catégorie
-
-Texte législatif de l’UE
 
 6. sperme, ovules et
 embryons d’ovins et de
@@ -729,11 +700,11 @@ qui concerne les exigences liées à la mise en quarantaine des
 animaux d’aquaculture, version du JO L 337 du 16.12.2008,
 p. 94.
 
-11
+10
 
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 3. Liste de la législation de l’UE concernant les certificats vétérinaires
 officiels
@@ -793,11 +764,11 @@ directives du Conseil 90/427/CEE et 2009/156/CE en ce qui
 concerne les méthodes d’identification des équidés (règlement
 sur le passeport équin), version du JO L 59 du 3.3.2015, p. 1.
 
-12
+11
 
 916.443.106
 
-O sur les contrôles OITE
+Production agricole
 
 Catégorie
 
@@ -852,22 +823,18 @@ modifiée en dernier lieu par la décision d’exécution
 jour; œufs à couver; œufs
 exempts de microorganismes pathogènes
 spécifiés; viandes, viandes
-hachées et séparées
-mécaniquement de volailles,
+hachées et séparées mécaniquement de volailles,
 y compris viandes de ratites
-et de gibier à plumes
-sauvage, œufs et
-ovoproduits
+et de gibier à plumes sauvage, œufs et ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou
 compartiments en provenance desquels les volailles et les
-produits de volailles peuvent être importés dans la
-Communauté et transiter par celle-ci ainsi que les règles en
-matière de certification vétérinaire, JO L 226 du 23.8.2008,
-p. 1;
+produits de volailles peuvent être importés dans la Communauté
+et transiter par celle-ci ainsi que les règles en matière de
+certification vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/1153, JO L 187 du 15.7.2015, p. 10.
+2015/1220, JO L 197 du 25.7.2015, p. 1.
 
 8. embryons d’animaux de
 l’espèce bovine
@@ -880,11 +847,11 @@ JO L 57 du 28.2.2006, p. 19;
 modifiée en dernier lieu par la décision d’exécution
 2013/309/UE, JO L 172 du 25.6.2013, p. 32.
 
-13
+12
 
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 Catégorie
 
@@ -957,11 +924,11 @@ propriétaire, JO L 8 du 13.1.2007, p. 29;
 modifiée en dernier lieu par la décision d’exécution
 2013/635/UE, JO L 293 du 5.11.2013, p. 40.
 
-14
+13
 
 916.443.106
 
-O sur les contrôles OITE
+Production agricole
 
 Catégorie
 
@@ -1045,11 +1012,11 @@ no 854/2004, JO L 338 du 22.12.2005, p. 27;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1012/2012, JO L 306 du 6.11.2012, p. 1.
 
-15
+14
 
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1110,11 +1077,11 @@ directive, JO L 54 du 26.2.2011, p. 1;
 modifié en dernier lieu par le règlement (UE) 2015/9, JO L 3
 du 7.1.2015, p. 10.
 
-16
+15
 
 916.443.106
 
-O sur les contrôles OITE
+Production agricole
 
 Catégorie
 
@@ -1192,11 +1159,11 @@ p. 74;
 modifiée en dernier lieu par la décision d’exécution
 2014/802/UE, JO L 331 du 18.11.2014, p. 28.
 
-17
+16
 
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1250,11 +1217,11 @@ l’importation d’animaux vivants et de produits animaux en
 provenance de Nouvelle-Zélande, JO L 338 du 5.12.2006,
 p. 45.
 
-18
+17
 
 916.443.106
 
-O sur les contrôles OITE
+Production agricole
 
 5. Mesures de protection concernant la santé animale et la sécurité
 alimentaire
@@ -1287,7 +1254,7 @@ la diarrhée épidémique porcine en ce qui concerne les conditions de police sa
 dans l’Union européenne, version du JO L 203 du 11.7.2014, p.
 91.
 modifié en dernier lieu par le règlement d’exécution (UE)
-No 1306/2014, JO L351 du 9.12.2014, p. 1.
+No 1306/2014, JO L 351 du 9.12.2014, p. 1.
 Décision 2008/866/CE de la Commission du
 12 novembre 2008 concernant des mesures d’urgence
 suspendant l’importation de certains mollusques bivalves
@@ -1305,11 +1272,11 @@ no 840/2014, JO L 231 du 2.8.2014, p. 3.
 3. mollusques bivalves
 vivants
 
-19
+18
 
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 Catégorie
 
@@ -1368,11 +1335,11 @@ version du JO L 337 du 16.12.2008, p. 76.
 
 6. …
 
-20
+19
 
 916.443.106
 
-O sur les contrôles OITE
+Production agricole
 
 Catégorie
 
@@ -1440,24 +1407,23 @@ l’introduction du virus de la fièvre aphteuse dans l’Union à
 partir de l’Algérie, de la Libye, du Maroc et de la Tunisie,
 version du JO L 287 du 1.10.2014, p. 27.
 
+20
+
+O sur les contrôles OITE
+
+916.443.106
+Annexe 221
+
+21
+
+Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5273).
+
 21
 
 916.443.106
 
 Production agricole
-
-Annexe 221
-
-21
-
-22
-
-Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 5273).
-
-916.443.106
-
-O sur les contrôles OITE
 
 Annexe 322
 (art. 5a)
@@ -1508,6 +1474,8 @@ règlement (UE) no 142/2011.
 
 23
 
+22
+
 valable
 jusqu’au
 
@@ -1530,11 +1498,9 @@ certains échantillons et articles exemptés des contrôles vétérinaires effec
 frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu
 par le R (UE) 2015/9, JO L 3 du 7.1.2015, p. 10.
 
-23
-
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 Source
 
@@ -1558,16 +1524,16 @@ l’annexe XV du règlement (UE) no 142/2011.
 
 4.3.2011
 
-24
-
-4.3.2011
-
 valable
 jusqu’au
 
+4.3.2011
+
+23
+
 916.443.106
 
-O sur les contrôles OITE
+Production agricole
 
 Annexe 424
 (art. 5b)
@@ -1670,23 +1636,23 @@ Introduite par le ch. II de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1e
 (RO 2009 1619). Mise à jour selon le ch. I de l’O de l’OSAV du 26 juin 2013, en vigueur
 depuis le 1er juil. 2013 (RO 2013 2129).
 
-Extraits de malt et préparations alimentaires Uniquement les préparatide farines, gruaux, semoules, amidons,
-ons contenant des produits à
+24
+
+Extraits de malt et préparations alimentaires Uniquement les préparade farines, gruaux, semoules, amidons,
+tions contenant des produits
 fécules ou extraits de malt
-base de viande, du lait ou
+à base de viande, du lait ou
 des produits de la laiterie
 Pâtes alimentaires, telles que spaghettis,
-Uniquement les préparatimacaronis, nouilles, lasagnes, gnocchis,
-ons contenant des produits à
+Uniquement les préparamacaronis, nouilles, lasagnes, gnocchis,
+tions contenant des produits
 raviolis, cannellonis ou couscous
-base de viande, du lait ou
+à base de viande, du lait ou
 des produits de la laiterie
-
-25
 
 916.443.106
 
-Production agricole
+O sur les contrôles OITE
 
 Numéro de tarif
 des douanes
@@ -1761,9 +1727,6 @@ la laiterie
 
 II. Peuvent être importés sans restriction les produits animaux en provenance
 d’Andorre, de Norvège et de Saint-Marin ainsi que les denrées alimentaires suivantes, à condition qu’elles ne contiennent pas de viande:
-
-26
-
 a.
 
 biscuits et petits produits similaires de la biscuiterie;
@@ -1799,10 +1762,11 @@ extraits de viande et concentrés de viande;
 i.
 
 olives farcies de poisson;
+25
 
 916.443.106
 
-O sur les contrôles OITE
+Production agricole
 
 j.
 
@@ -1882,10 +1846,4 @@ le ch. I, let. b. et sous-produits animaux Islande
 destinés à l’alimentation des animaux de
 compagnie
 
-27
-
-916.443.106
-
-28
-
-Production agricole
+26
