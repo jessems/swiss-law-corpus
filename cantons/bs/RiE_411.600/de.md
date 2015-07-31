@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/3323/show_as_json"
+version: "2015-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/3471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung für die Schulen der Gemeinden Bettingen und Riehen
 
 (Schulordnung)
 
-Vom 25. März 2009 (Stand 1. Januar 2014)
+Vom 25. März 2009 (Stand 1. August 2015)
 
 Der Einwohnerrat Riehen
 
@@ -225,7 +225,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 25 Lohnentwicklung
 
-<sup>1</sup> In Abweichung von § 9 der Lohnordnung entwickelt sich das individuelle Gehalt der Lehrpersonen unter Berücksichtigung des jährlichen Zuwachses an Erfahrung auf der mittleren Lohnkurve (C) des jeweiligen Anforderungsniveaus gemäss Lohnordnung.
+<sup>1</sup> Das individuelle Gehalt von Lehrpersonen entwickelt sich gemäss § 9 Abs. 2 der Lohnordnung. \*
 
 ###### § 26 Zuschläge und Vergütungen
 
@@ -257,7 +257,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 28a \*
 
-<sup>1</sup> Die §§ 20 Abs. 1, 21 und 22 sowie 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie und Psychomotorik.
+<sup>1</sup> Die §§ 20 Abs. 1 und 21 sowie die §§ 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie und Psychomotorik. \*
 
 # V. Verschiedene Bestimmungen
 
@@ -551,6 +551,8 @@ KB 01.04.2009
 | 25.09.2013 | 01.01.2014 | § 21 Abs. 1 | geändert | - |
 | 25.09.2013 | 01.01.2014 | § 22 | totalrevidiert | - |
 | 25.09.2013 | 01.01.2014 | § 23 Abs. 1 | eingefügt | - |
+| 29.04.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 01.08.2015 | § 28a Abs. 1 | geändert | KB 09.05.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -567,11 +569,13 @@ KB 01.04.2009
 | § 21 Abs. 1 | 25.09.2013 | 01.01.2014 | geändert | - |
 | § 22 | 25.09.2013 | 01.01.2014 | totalrevidiert | - |
 | § 23 Abs. 1 | 25.09.2013 | 01.01.2014 | eingefügt | - |
+| § 25 Abs. 1 | 29.04.2015 | 01.08.2015 | geändert | KB 09.05.2015 |
 | § 27 Abs. 2<sup>bis</sup> | 30.05.2012 | 09.07.2012 | eingefügt | - |
 | § 27 Abs. 4 | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 27 Abs. 5 | 30.05.2012 | 09.07.2012 | geändert | - |
 | Titel (IV.)4. | 30.05.2012 | 09.07.2012 | eingefügt | - |
 | § 28a | 30.05.2012 | 09.07.2012 | eingefügt | - |
+| § 28a Abs. 1 | 29.04.2015 | 01.08.2015 | geändert | KB 09.05.2015 |
 | § 30 Abs. 2, lit. d) | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 30 Abs. 2, lit. e) | 30.05.2012 | 09.07.2012 | geändert | - |
 | Titel (VIII.)2. | 24.08.2011 | 30.09.2011 | geändert | - |
