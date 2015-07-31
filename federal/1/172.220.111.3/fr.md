@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)"
 short: "OPers"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20150101-fr-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20150801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20150801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel de la Confédération
 172.220.111.3
 
 (OPers)
-du 3 juillet 2001 (Etat le 1er janvier 2015)
+du 3 juillet 2001 (Etat le 1er août 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)1,
@@ -54,18 +54,14 @@ sens de l’art. 22, al. 2, de la loi du 19 mars 2010 sur l’organisation des a
 d.
 
 du personnel du secrétariat de l’autorité de surveillance du Ministère public
-de la Confédération.4
+de la Confédération;
 
+e.4 du personnel des Services du Parlement, pour autant que l’Assemblée fédérale n’édicte pas de dispositions contraires ou complémentaires.5
 2 Ne sont pas soumis à la présente ordonnance:
 
 a.
 
-le personnel régi par le code des obligations (CO)5 (art. 6, al. 5 et 6, LPers);
-
-b.
-
-le personnel du Département fédéral des affaires étrangères (DFAE)
-employé à l’étranger sur la base d’un contrat de droit privé et non transférable;
+le personnel régi par le code des obligations (CO)6 (art. 6, al. 5 et 6, LPers);
 
 RO 2001 2206
 1
@@ -75,46 +71,53 @@ RS 172.010.1
 3
 RS 173.71
 4
+Introduite par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+5
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5793).
-5
+6
 RS 220
 
 1
 
 172.220.111.3
+b.
 
 Conseil fédéral et administration fédérale
 
-c.6 le personnel du domaine des EPF.
+le personnel du Département fédéral des affaires étrangères (DFAE)
+employé à l’étranger sur la base d’un contrat de droit privé et non transférable;
+
+c.7 le personnel du domaine des EPF.
 d.
 
-les apprentis, régis par la loi fédérale du 19 avril 1978 sur la formation professionnelle7;
+les apprentis, régis par la loi fédérale du 19 avril 1978 sur la formation professionnelle8;
 
 e.
 
-le personnel régi par la loi du 20 mars 1981 sur le travail à domicile8;
+le personnel régi par la loi du 20 mars 1981 sur le travail à domicile9;
 
-f.9
-
-le personnel régi par l’ordonnance du 2 décembre 2005 sur le personnel
+f.10 le personnel régi par l’ordonnance du 2 décembre 2005 sur le personnel
 affecté à la promotion de la paix, au renforcement des droits de l’homme et à
-l’aide humanitaire (OPers-PDHH)10.
-
+l’aide humanitaire (OPers-PDHH)11.
 3 Dans la présente ordonnance, le terme «département» désigne les départements et
 
 la Chancellerie fédérale.
-4 En tant qu’employeurs, le Ministère public de la Confédération et l’autorité de
+4 En
 
-surveillance du Ministère public de la Confédération ne sont pas liés aux normes et
-directives du Conseil fédéral. Ils assument pour leur personnel par analogie les
-compétences que la présente ordonnance attribue aux départements et prennent les
-décisions de l’employeur.11
+tant qu’employeurs, le Ministère public de la Confédération, l’autorité de
+surveillance du Ministère public de la Confédération et l’Assemblée fédérale pour le
+personnel des Services du Parlement ne sont pas liés aux normes et directives du
+Conseil fédéral. Ils assument pour leur personnel par analogie les compétences que
+la présente ordonnance attribue aux départements et prennent les décisions de
+l’employeur.12
+
 5 La politique du personnel du Conseil fédéral et du DFF est déterminante pour le
 
 Ministère public de la Confédération et pour l’autorité de surveillance du Ministère
 public de la Confédération, pour autant que le statut ou la fonction particulière de
-ces autorités n’exige pas une autre solution.12
+ces autorités n’exige pas une autre solution.13
 Art. 2
 
 Autorités compétentes
@@ -125,25 +128,19 @@ Autorités compétentes
 travail:
 a.
 
-des secrétaires d’Etat;
-
-b.13 des directeurs d’office et des personnes exerçant des responsabilités comparables au sein des départements;
-c.
-
-6
 7
-
 8
-9
 
+9
 10
+
 11
 12
 13
 
 2
 
-des officiers généraux;
+des secrétaires d’Etat;
 
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5793).
@@ -156,18 +153,21 @@ Nouvelle teneur selon l’art. 42 ch. 1 de l’O du 2 déc. 2005 sur le personne
 promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire, en
 vigueur depuis le 1er janv. 2006 (RO 2005 5607).
 RS 172.220.111.9
+Introduit selon le ch. I de l’O du 20 nov. 2013 (RO 2013 4397). Nouvelle teneur selon le
+ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2243).
 Introduit selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4397).
-Introduit selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4397).
-Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4567).
 
 Personnel de la Confédération. O
 
 172.220.111.3
 
-d.14 des secrétaires généraux des départements;
+b.14 des directeurs d’office et des personnes exerçant des responsabilités comparables au sein des départements;
+c.
+
+des officiers généraux;
+
+d.15 des secrétaires généraux des départements;
 e.
 
 des vice-chanceliers de la Confédération;
@@ -176,16 +176,17 @@ f.
 
 des chefs de mission;
 
-g.15 …
-h.16 …
+g.16 …
+h.17 …
 1bis Le chef de département est compétent pour conclure, modifier et résilier les
+
 rapports de travail des suppléants des secrétaires d’Etat, des directeurs d’office et
-des secrétaires généraux des départements.17
+des secrétaires généraux des départements.18
 2 Le Conseil fédéral décide du transfert des chefs de mission.
 3 Les départements prennent les autres décisions de l’employeur relatives au person-
 
 nel visé aux al. 1 et 1bis, pour autant que ni la présente ordonnance ni tout autre acte
-n’en dispose autrement.18
+n’en dispose autrement.19
 4 Les départements règlent les compétences relatives à l’ensemble des décisions de
 
 l’employeur qui concernent le reste de leur personnel, à moins que la LPers, d’autres
@@ -193,8 +194,8 @@ actes législatifs supérieurs, la présente ordonnance ou d’autres prescripti
 5 La compétence de l’employeur de prendre des décisions visée à l’al. 4 est présu-
 
 mée appartenir aux offices fédéraux ou aux unités d’organisation qui leur sont
-assimilables, pour autant que les départements n’en disposent autrement.19
-Art. 2a20
+assimilables, pour autant que les départements n’en disposent autrement.20
+Art. 2a21
 
 Titre de «directeur»
 
@@ -204,10 +205,7 @@ Art. 3
 Titres diplomatiques et consulaires
 
 1 Le Conseil fédéral confère les titres diplomatiques et consulaires.
-2 Le DFAE confère les titres en usage dans les relations internationales au personnel
 
-qu’il engage, pour autant que ces titres ne correspondent pas au rang de chef de
-mission.21
 14
 15
 16
@@ -217,6 +215,8 @@ mission.21
 20
 21
 
+Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4567).
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4567).
 Abrogée par le ch. I de l’O du 24 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5793).
@@ -230,14 +230,17 @@ Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 
 (RO 2013 1515).
 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
 
 3
 
 172.220.111.3
 
 Conseil fédéral et administration fédérale
+
+2 Le DFAE confère les titres en usage dans les relations internationales au personnel
+
+qu’il engage, pour autant que ces titres ne correspondent pas au rang de chef de
+mission.22
 
 Chapitre 2
 Section 1
@@ -247,17 +250,17 @@ Principes
 
 Art. 4
 
-Développement du personnel, formation et perfectionnement22
+Développement du personnel, formation et perfectionnement23
 (art. 4, al. 2, let. b, LPers)
 
 1 L’employeur favorise le développement de tous ses employés par des mesures
 
-prises sur le lieu de travail et par la formation et la formation continue.23
+prises sur le lieu de travail et par la formation et la formation continue.24
 1bis Le Département fédéral des finances (DFF) élabore la stratégie de développe-
 
 ment du personnel conjointement avec les autres départements, soutient ces derniers
 dans sa mise en œuvre et favorise le développement d’une culture d’entreprise au
-niveau de la Confédération.24
+niveau de la Confédération.25
 2 Les départements prennent des mesures ciblées afin:
 
 a.
@@ -281,13 +284,11 @@ ces de l’emploi et s’adaptent aux changements.
 que suivent les employés pour répondre aux besoins du service et libère le temps
 nécessaire à ces formations. Il peut prendre à sa charge tout ou partie des frais des
 formations et des formations continues que les employés suivent pour leurs propres
-besoins et libérer le temps nécessaire à ces formations.25
+besoins et libérer le temps nécessaire à ces formations.26
 5 Il peut demander à l’employé de rembourser les frais de formation et de formation
 
 continue si celui-ci interrompt la formation ou la formation continue ou s’il résilie
 son contrat de travail dans les deux ans qui suivent la fin de la formation ou de la
-formation continue sans établir immédiatement de nouveaux rapports de travail
-auprès d’une autre unité administrative au sens de l’art. 1.26
 
 22
 23
@@ -301,9 +302,9 @@ Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1e
 (RO 2013 1515).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
@@ -312,16 +313,18 @@ Personnel de la Confédération. O
 
 172.220.111.3
 
+formation continue sans établir immédiatement de nouveaux rapports de travail
+auprès d’une autre unité administrative au sens de l’art. 1.27
 6 Il peut accorder un délai de quatre ans au maximum pour le remboursement des
 
 frais de formation ou de formation continue si la part des frais à sa charge est d’au
-moins 50 000 francs.27
+moins 50 000 francs.28
 Art. 5
 
-Développement des cadres28
+Développement des cadres29
 (art. 4, al. 2, let. c, LPers)
 
-1 L’employeur veille au développement des cadres.29
+1 L’employeur veille au développement des cadres.30
 2 Les départements prennent des mesures ciblées afin:
 
 a.
@@ -351,7 +354,7 @@ d’améliorer la représentation des femmes dans les postes de cadre.
 
 3 Le DFF élabore la stratégie de développement des cadres conjointement avec les
 
-départements. Il assure la mise en œuvre de cette stratégie et soutient les départements en la matière.30
+départements. Il assure la mise en œuvre de cette stratégie et soutient les départements en la matière.31
 Art. 6
 
 Egalité des sexes
@@ -366,16 +369,15 @@ nent des mesures ciblées afin de réaliser dans les faits l’égalité des cha
 l’égalité de traitement entre femmes et hommes. Ils établissent des programmes
 d’encouragement à cet effet et peuvent faire appel à des spécialistes ou fixer des
 quotas.
-3 Ils protègent la dignité de la femme et de l’homme sur le lieu de travail et prennent
-
-des mesures adéquates pour faire respecter l’interdiction de la discrimination,
-notamment pour prévenir toute forme de harcèlement sexuel.
 
 27
 28
 29
 30
+31
 
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
@@ -388,14 +390,19 @@ Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1e
 5
 
 172.220.111.3
-Art. 731
 
 Conseil fédéral et administration fédérale
+
+3 Ils protègent la dignité de la femme et de l’homme sur le lieu de travail et prennent
+
+des mesures adéquates pour faire respecter l’interdiction de la discrimination,
+notamment pour prévenir toute forme de harcèlement sexuel.
+Art. 732
 
 Plurilinguisme
 
 Les départements prennent les mesures de promotion du plurilinguisme visées aux
-art. 6 à 8d de l’ordonnance du 4 juin 2010 sur les langues32.
+art. 6 à 8d de l’ordonnance du 4 juin 2010 sur les langues33.
 Art. 8
 
 Emploi et intégration des personnes handicapées
@@ -425,7 +432,7 @@ b.
 le fait d’exercer ou de tolérer des attaques ou des actions contre la dignité
 individuelle ou professionnelle de l’employé.
 
-Art. 1033
+Art. 1034
 
 Respect de l’environnement
 (art. 4, al. 2, let. h, et 32, let. d, LPers)
@@ -433,7 +440,24 @@ Respect de l’environnement
 Le DFF prend, conjointement avec les autres départements, des mesures propres à
 inciter le personnel de la Confédération à adopter un comportement respectueux de
 l’environnement dans l’exercice de son activité professionnelle.
-Art. 10a34
+
+32
+33
+34
+
+6
+
+Nouvelle teneur selon le ch. II 3 de l’O du 27 août 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2987).
+RS 441.11
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+Personnel de la Confédération. O
+
+Art. 10a35
+
+172.220.111.3
 
 Sécurité au travail, protection de la santé et promotion de la santé
 (art. 32, let. d, LPers)
@@ -446,26 +470,75 @@ la santé au sein des départements.
 
 la santé de leurs collaborateurs, ainsi que de la promotion de la santé dans leurs
 unités administratives.
-31
-32
-33
-34
+Art. 10b36
 
-6
+Protection de la santé et temps de travail pour les engagements
+effectués dans le cadre de plans de service fixes
+(art. 32, let. d, LPers)
 
-Nouvelle teneur selon le ch. II 3 de l’O du 27 août 2014, en vigueur depuis le
-1er oct. 2014 (RO 2014 2987).
-RS 441.11
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
+1 Les employés qui effectuent des engagements dans le cadre de plans de service
+
+fixes doivent bénéficier d’une durée de repos quotidien d’au moins onze heures
+consécutives. Cette durée de repos peut être réduite à huit heures une fois par
+semaine, pour autant que la moyenne sur deux semaines atteigne onze heures.
+2 Le travail est interrompu par des pauses d’au moins:
+
+a.
+
+un quart d’heure si la journée de travail dure quatre heures;
+
+b.
+
+une demi-heure si la journée de travail dure plus de sept heures;
+
+c.
+
+une heure si la journée de travail dure plus de neuf heures;
+
+d.
+
+deux heures si la journée de travail dure douze heures; la pause peut être
+divisée en deux moitiés et échelonnée.
+
+3 Dans le cadre des systèmes de temps de travail comportant trois équipes ou plus, la
+
+rotation des équipes s’effectue vers l’avant: du matin vers le soir, et du soir vers la
+nuit.
+4 Les pauses comptent comme temps de travail lorsque les employés ne sont pas
+
+autorisés à quitter leur place de travail.
+5 La durée du travail de nuit n’excède pas neuf heures. Elle est comprise dans un
+
+espace de dix heures, pauses incluses.
+6 Les employés qui effectuent un travail de nuit pendant au moins 25 nuits par année
+
+civile ont droit, à leur demande, à un examen médical, de même qu’à des conseils
+médicaux. Ils peuvent faire valoir leur droit tous les deux ans et, à partir de 45 ans
+révolus, chaque année.
+7 L’examen médical est obligatoire pour les employés qui effectuent un travail de
+
+nuit sans alternance, qui travaillent en équipe de douze heures ou qui travaillent
+seuls. L’examen a lieu tous les deux ans et, à partir de 45 ans révolus, chaque année.
+
+35
+36
+
 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
+Introduit par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
 
-Personnel de la Confédération. O
-
-Art. 1135
+7
 
 172.220.111.3
+
+Conseil fédéral et administration fédérale
+
+8 Les départements sont compétents pour autoriser les engagements effectués dans le
+
+cadre de plans de service fixes et approuver les plans correspondants. A titre exceptionnel, ils peuvent prévoir dans les autorisations des dérogations aux al. 1 à 5,
+dûment justifiées, lorsque l’application de ces prescriptions entraînerait des difficultés extraordinaires et que la majorité des employés intéressés consentent à ces dérogations.
+Art. 1137
 
 Service médical
 (art. 4, al. 2, let. g, LPers)
@@ -501,7 +574,7 @@ e.
 il peut conseiller et assister les unités administratives, à leur demande, pour
 tout ce qui a trait à la sécurité au travail ainsi qu’à la protection et à la promotion de la santé.
 
-Art. 11a36
+Art. 11a38
 
 Mesures de réadaptation de l’employeur
 (art. 4, al. 2, let. g, 21, al. 1, let. d, et 27d, al. 1, LPers)
@@ -515,28 +588,29 @@ l’administration fédérale.
 2 L’autorité compétente peut obliger l’employé à collaborer à la mise en œuvre des
 
 mesures de réadaptation.
-Art. 12
 
-Responsabilités familiales et sociales
-(art. 4, al. 2, let. i, LPers)
+37
+38
 
-Les départements veillent à ce que les employés puissent assumer leurs responsabilités au sein de la famille et de la société; les besoins du service doivent être pris en
-considération.
-
-35
-36
+8
 
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
 Introduit par le ch. I de l’O du 15 juin 2007 (RO 2007 2871). Nouvelle teneur selon
 le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1515).
 
-7
+Personnel de la Confédération. O
+
+Art. 12
 
 172.220.111.3
-Art. 13
 
-Conseil fédéral et administration fédérale
+Responsabilités familiales et sociales
+(art. 4, al. 2, let. i, LPers)
+
+Les départements veillent à ce que les employés puissent assumer leurs responsabilités au sein de la famille et de la société; les besoins du service doivent être pris en
+considération.
+Art. 13
 
 Création de places d’apprentissage et de places de formation
 (art. 4, al. 2, let. j, LPers)
@@ -559,7 +633,7 @@ tôt toutes les informations relatives aux dossiers importants du service.
 2 Les départements fournissent suffisamment tôt à leur personnel toutes les informa-
 
 tions nécessaires.
-3 Le DFF assure régulièrement l’information du personnel de la Confédération.37
+3 Le DFF assure régulièrement l’information du personnel de la Confédération.39
 4 La forme et le contenu de l’information doivent répondre aux besoins des destina-
 
 taires.
@@ -585,39 +659,35 @@ la façon dont il dirige son unité.
 
 en fonction des objectifs convenus en matière de prestations, de comportement et de
 compétences.
-3bis Le salaire des employés ayant eu des absences de longue durée pendant la période d’évaluation n’évolue que s’ils ont néanmoins été présents assez longtemps pour
-que leurs prestations, leur comportement et leurs capacités puissent être évalués.38
-4 L’entretien avec le collaborateur et l’évaluation personnelle s’effectuent dans le
 
-respect des principes directeurs en matière de politique du personnel.
-
-37
-38
-
-8
+39
 
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
 
-Personnel de la Confédération. O
-
-Art. 16
+9
 
 172.220.111.3
+
+Conseil fédéral et administration fédérale
+
+3bis Le salaire des employés ayant eu des absences de longue durée pendant la période d’évaluation n’évolue que s’ils ont néanmoins été présents assez longtemps pour
+que leurs prestations, leur comportement et leurs capacités puissent être évalués.40
+4 L’entretien avec le collaborateur et l’évaluation personnelle s’effectuent dans le
+
+respect des principes directeurs en matière de politique du personnel.
+Art. 16
 
 Critères d’évaluation
 (art. 4, al. 3, LPers)
 
 1 Les critères extra-professionnels tels que le sexe, l’âge, la langue, la position, la
-
 nationalité ou la religion ne doivent pas intervenir dans l’évaluation personnelle ni
 dans la fixation du salaire. Il faut tenir compte de l’influence que ces critères peuvent exercer dans la perception et le jugement lors de la préparation et de la formation à l’entretien, et lors de l’entretien lui-même.
 2 Les collaborateurs sont informés des éléments déterminants pour l’entretien avec le
 
 collaborateur, pour l’évaluation personnelle et pour la fixation du salaire.
-Art. 1739
+Art. 1741
 
 Echelons d’évaluation
 (art. 4, al. 3, LPers)
@@ -658,34 +728,32 @@ autant que ces compétences ne consistent pas à édicter des règles de droit.
 3 Le service chargé des questions du personnel est l’Office fédéral du personnel
 
 (OFPER). Il a les tâches suivantes:
-a.40 il élabore la politique du personnel et la politique de prévoyance professionnelle et traite des questions de gestion;
+
+40
+41
+
+10
+
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3403).
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
+a.42 il élabore la politique du personnel et la politique de prévoyance professionnelle et traite des questions de gestion;
 b.
 
 il prépare les projets du Conseil fédéral relatifs à la politique du personnel;
 
-bbis.41 il applique les décisions du Conseil fédéral, pour autant que leur exécution
+bbis.43 il applique les décisions du Conseil fédéral, pour autant que leur exécution
 n’ait pas été confiée explicitement aux départements;
-39
-40
-41
-
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3403).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-9
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
-c.42 il dirige le Centre de formation de l’administration fédérale en tant que prestataire de services de formation et de formation continue au niveau de la
+c.44 il dirige le Centre de formation de l’administration fédérale en tant que prestataire de services de formation et de formation continue au niveau de la
 Confédération et offre les services correspondants, en particulier dans les
 domaines du personnel, de la formation professionnelle ainsi que de la promotion des compétences directionnelles, personnelles et sociales;
-d.43 il définit l’aménagement des systèmes centralisés d’information concernant
+d.45 il définit l’aménagement des systèmes centralisés d’information concernant
 le personnel de l’administration fédérale et gère ces systèmes; il peut autoriser l’utilisation de systèmes spécifiques aux départements;
 e.
 
@@ -695,8 +763,8 @@ f.
 
 il coordonne la mise en œuvre des mesures en faveur de l’égalité des chances et de l’égalité de traitement entre femmes et hommes;
 
-g.44 …
-h.45 il coordonne la mise en œuvre des mesures en faveur de l’emploi et de
+g.46 …
+h.47 il coordonne la mise en œuvre des mesures en faveur de l’emploi et de
 l’intégration des handicapés;
 i.
 
@@ -707,27 +775,15 @@ j.
 il élabore les bases des rapports destinés au Conseil fédéral et à l’Assemblée
 fédérale (art. 21);
 
-k.46 il conseille et appuie les départements dans la mise en œuvre de la politique
+k.48 il conseille et appuie les départements dans la mise en œuvre de la politique
 du personnel et de la politique de prévoyance professionnelle;
 l.
 
 il gère un service de consultation sociale et de conseil du personnel;
 
-m.47 il assure la communication interne au niveau de la Confédération, ainsi que
+m.49 il assure la communication interne au niveau de la Confédération, ainsi que
 l’information centralisée du personnel fédéral;
 n.
-
-il entretient des relations suivies avec les partenaires sociaux;
-
-o.
-
-il centralise la mise au concours des offres d’emploi et élabore des stratégies
-interdépartementales de recherche de personnel qualifié;
-
-p.48 il met à disposition les systèmes et les instruments nécessaires à la mise en
-œuvre de mesures dans les domaines de la sécurité au travail ainsi que de la
-protection et de la promotion de la santé.
-
 42
 43
 44
@@ -735,9 +791,14 @@ protection et de la promotion de la santé.
 46
 47
 48
+49
 
-10
+il entretient des relations suivies avec les partenaires sociaux;
 
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
@@ -750,14 +811,21 @@ Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1e
 (RO 2013 1515).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
 
-Personnel de la Confédération. O
-
-Art. 19
+11
 
 172.220.111.3
+o.
+
+Conseil fédéral et administration fédérale
+
+il centralise la mise au concours des offres d’emploi et élabore des stratégies
+interdépartementales de recherche de personnel qualifié;
+
+p.50 il met à disposition les systèmes et les instruments nécessaires à la mise en
+œuvre de mesures dans les domaines de la sécurité au travail ainsi que de la
+protection et de la promotion de la santé.
+Art. 19
 
 Départements
 (art. 5 LPers)
@@ -765,7 +833,7 @@ Départements
 Les départements sont responsables, dans leur domaine d’activité, de la mise en
 œuvre de la politique du personnel et de l’application des instruments et systèmes
 définis. Ils ont notamment les tâches suivantes:
-a.49 ils concrétisent, coordonnent et pilotent le développement des ressources
+a.51 ils concrétisent, coordonnent et pilotent le développement des ressources
 humaines et de l’organisation, y compris le développement des cadres;
 b.
 
@@ -780,7 +848,7 @@ d.
 ils coordonnent le controlling des ressources humaines dans leur domaine
 d’activité avec le controlling stratégique de l’OFPER.
 
-Art. 2050
+Art. 2052
 
 Conférence des ressources humaines
 
@@ -791,6 +859,13 @@ départements et est dirigée par l’OFPER.
 
 de la politique du personnel et de la politique de prévoyance professionnelle du
 Conseil fédéral et remplit en particulier les tâches suivantes:
+
+50
+51
+52
+
+12
+
 a.
 
 elle examine les questions fondamentales posées par la mise en œuvre de la
@@ -802,7 +877,18 @@ b.
 elle évalue le développement des instruments et systèmes et vérifie leur
 utilisation.
 
-Art. 20a51
+Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+Personnel de la Confédération. O
+
+Art. 20a53
+
+172.220.111.3
 
 Service de médiation pour le personnel de la Confédération et
 Service de médiation pour le personnel du DDPS
@@ -817,24 +903,6 @@ pas être réglés par la voie hiérarchique ordinaire.
 2 Les membres des services de médiation sont nommés pour une période unique de
 quatre ans. Si aucun successeur adéquat n’a été trouvé à l’expiration de cette
 période, le mandat peut être prolongé de deux ans au maximum.
-49
-50
-51
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515). Nouvelle teneur selon le ch. I de l’O du 13 sept. 2013, en vigueur
-depuis le 1er janv. 2014 (RO 2013 3209).
-
-11
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 3 Peut être nommée membre toute personne qui a exercé une fonction de cadre
 
 supérieur au sein de l’administration fédérale et n’est plus partie à un rapport de
@@ -876,7 +944,24 @@ les qualifications du personnel.
 
 3 Le DFF informe tous les ans le Conseil fédéral de la répartition des salaires entre les
 quatre échelons d’évaluation et de l’allocation de primes de prestations et d’autres
-primes ou allocations importantes; il en expose les conséquences financières.52
+primes ou allocations importantes; il en expose les conséquences financières.54
+
+53
+
+54
+
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515). Nouvelle teneur selon le ch. I de l’O du 13 sept. 2013, en vigueur
+depuis le 1er janv. 2014 (RO 2013 3209).
+Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+
+13
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
 4 Les
 
 départements utilisent le système informatisé de gestion du personnel de
@@ -895,21 +980,7 @@ Mise au concours des postes
 
 1 Les postes à pourvoir dans l’administration fédérale sont mis au concours au moins
 
-dans le bulletin électronique des postes vacants de la Confédération, sur Internet.53
-52
-53
-
-12
-
-Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
-salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6417).
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
+dans le bulletin électronique des postes vacants de la Confédération, sur Internet.55
 2 Ne sont pas tenus de faire l’objet d’une mise au concours publique les postes à
 
 pourvoir:
@@ -917,18 +988,56 @@ a.
 
 pour une durée n’excédant pas 1 année;
 
-b.54 par recrutement interne au sein d’une unité administrative, à l’exception des
+b.56
+
+par recrutement interne au sein d’une unité administrative, à l’exception des
 postes mentionnés à l’art. 2, al. 1, let. a, b et e;
-bbis.55 mentionnés à l’art. 2, al. 1, let. d;
+
+bbis.57 mentionnés à l’art. 2, al. 1, let. d;
 c.
 
 par voie d’échange temporaire de personnel (job rotation);
 
-d.56 dans le cadre de la réintégration professionnelle de collaborateurs malades
-ou accidentés ou de l’intégration de personnes handicapées.
-3 …57
+d.58
+
+dans le cadre de la réintégration professionnelle de collaborateurs malades
+ou accidentés ou de l’intégration de personnes handicapées;
+
+e.59 qui seront occupés par des employés touchés par une restructuration ou une
+réorganisation.
+3 Les postes à pourvoir qui ne sont pas exclus de l’obligation d’une mise au con-
+
+cours publique sont annoncés aux offices régionaux de placement au plus tard une
+semaine avant leur publication dans le bulletin électronique des postes vacants de la
+Confédération.60
+
+55
+56
+57
+58
+59
+60
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6417).
+Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4567).
+Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4567).
+Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Introduite par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+
+Personnel de la Confédération. O
 
 Art. 23
+
+172.220.111.3
 
 Restriction de l’accès aux postes
 (art. 8, al. 3, LPers)
@@ -943,7 +1052,7 @@ par le Département fédéral de justice et police (DFJP), pour le personnel
 affecté à la lutte internationale contre la criminalité et pour le personnel
 employé dans la police ou auprès d’autorités chargées de la poursuite pénale;
 
-b.58 par le Département fédéral de la défense, de la protection de la population et
+b.61 par le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS), pour le personnel affecté à la défense nationale et au
 Service de renseignement de la Confédération;
 c.
@@ -960,36 +1069,8 @@ e.
 par les départements, pour le personnel du département qui représente la
 Suisse lors de négociations internationales;
 
-f.59 …
-2 …60
-
-54
-55
-56
-57
-58
-59
-60
-
-Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4567).
-Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4567).
-Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Abrogé par le ch. I de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4567).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Abrogée par le ch. 1 de l’annexe à l’O du 7 sept. 2005, avec effet au 1er janv. 2007
-(RO 2005 4595).
-Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
-
-13
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
+f.62 …
+2 …63
 3 Si l’accès à un poste est limité, l’autorité compétente en vertu de l’art. 2 le signale
 
 dans la mise au concours (art. 22).
@@ -1007,7 +1088,31 @@ d’exercice des droits civils.
 vent être engagés pour une durée indéterminée que s’ils possèdent exclusivement la
 nationalité suisse. Le DFAE peut prévoir des exceptions si l’intéressé ne peut pas
 renoncer à l’autre nationalité pour des raisons juridiques.
+3 Si les activités d’une personne touchent à la sécurité, son engagement après la
+
+conclusion du contrat de travail ou le maintien à son poste peuvent être subordonnés
+à une évaluation médicale de ses aptitudes. Le DFF établit en collaboration avec les
+départements une liste des activités concernées et fixe la fréquence de cette évaluation.64
+
+61
+62
+63
+64
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Abrogée par le ch. 1 de l’annexe à l’O du 7 sept. 2005, avec effet au 1er janv. 2007
+(RO 2005 4595).
+Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
+Introduit par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+
+15
+
+172.220.111.3
 Art. 25
+
+Conseil fédéral et administration fédérale
 
 Contrat de travail
 (art. 8 LPers)
@@ -1037,40 +1142,23 @@ e.
 
 le taux d’occupation;
 
-f.61 la classe de salaire et le salaire;
+f.65 la classe de salaire et le salaire;
 g.
 
 les règles relatives à la prévoyance professionnelle et au plan de prévoyance.
 
 3 L’employeur peut, sans résilier le contrat de travail et moyennant le respect des
 
-délais fixés à l’art. 30a, al. 1 à 3:62
+délais fixés à l’art. 30a, al. 1 à 3:66
 a.
 
 changer la fonction ou le domaine d’activité de l’employé ainsi que son lieu
 de travail, si ce changement est imposé par des raisons de service et peut raisonnablement être exigé;
 
-b.63 intégrer l’employé à une autre unité d’organisation, si ce changement
+b.67 intégrer l’employé à une autre unité d’organisation, si ce changement
 s’inscrit dans une restructuration ou une réorganisation.
 3bis Il peut, sans modifier le contrat de travail et pour une durée de douze mois au
 plus:
-
-61
-62
-63
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-Personnel de la Confédération. O
-
-172.220.111.3
 
 a.
 
@@ -1080,12 +1168,33 @@ de travail, si ce changement est imposé par des raisons de service et peut rais
 b.
 
 intégrer l’employé à une autre unité d’organisation, si ce changement
-s’inscrit dans une restructuration ou une réorganisation.64
+s’inscrit dans une restructuration ou une réorganisation.68
 
 4 Le personnel soumis à la discipline des transferts peut être affecté en tout temps
 
 par instruction de service à un autre domaine d’activité ou à un autre lieu de travail.
-Art. 2665
+
+65
+66
+67
+68
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+Personnel de la Confédération. O
+
+Art. 2669
+
+172.220.111.3
 
 Conditions d’engagement fixées dans le contrat de travail
 (art. 10, al. 3, let. f, LPers)
@@ -1126,25 +1235,10 @@ lorsqu’une autre fonction ou un autre commandement ne peut leur être attribu�
 
 les contrats de travail conclus avec d’autres employés que si le Conseil fédéral a
 donné son accord.
-
-64
-65
-
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-15
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 7 L’employeur peut ne pas appliquer les conditions d’engagement prévues aux al. 1,
 3 et 4 au personnel du DFAE soumis à la discipline des transferts.
 
-Art. 2766
+Art. 2770
 
 Période d’essai
 (art. 8, al. 2, LPers)
@@ -1156,9 +1250,21 @@ peut être prolongée contractuellement jusqu’à six mois au plus pour les
 catégories de personnel suivantes:
 a.
 
-le personnel militaire;
+69
+70
 
+le personnel militaire;
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+17
+
+172.220.111.3
 b.
+
+Conseil fédéral et administration fédérale
 
 les aspirants du corps des gardes-frontière et de la douane civile ainsi que les
 collaborateurs du Contrôle des métaux précieux;
@@ -1179,7 +1285,7 @@ régulièrement accès à des informations sensibles.
 3 Les parties peuvent, d’un commun accord, supprimer la période d’essai ou fixer
 
 une période d’essai plus courte.
-Art. 2867
+Art. 2871
 
 Rapports de travail de durée déterminée
 (art. 9 LPers)
@@ -1190,27 +1296,37 @@ l’obligation de mettre les postes au concours.
 Art. 29
 
 Changement d’unité administrative
-(art. 10 LPers)68
+(art. 10 LPers)72
 
 1 L’employé qui, de sa propre initiative, change d’unité administrative au sens de
 
 l’art. 1, al. 1, doit résilier son contrat de travail. En pareil cas, les intéressés fixent
 conjointement la date d’entrée dans la nouvelle unité. En cas de désaccord, les délais
-de congé fixés à l’art. 30a sont applicables.69
+de congé fixés à l’art. 30a sont applicables.73
 2 Si le nouveau contrat de travail fait suite immédiatement à l’ancien, les disposi-
 
-tions de l’art. 336c du CO70 relatives à la protection contre le licenciement s’appliquent également pendant la période d’essai convenue.
+tions de l’art. 336c du CO74 relatives à la protection contre le licenciement s’appliquent également pendant la période d’essai convenue.
+3 S’il y a transfert temporaire de personnel dans une autre unité administrative au
 
-66
-67
-68
-69
-70
+sens de l’art. 1, le contrat de travail ne doit pas être résilié pour la durée de ce transfert. Les intéressés fixent conjointement les conditions du changement d’unité.
+4 Tous les rapports de travail exercés sans interruption au sein des unités administra-
 
-16
+tives selon l’art. 1, al. 1, sont pris en compte pour le calcul des délais de congé.75
+Art. 30
 
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
+Modification du contrat de travail
+(art. 8, al. 1, et 13, LPers)
+
+1 Toute modification du contrat de travail doit être faite en la forme écrite.
+
+71
+72
+73
+74
+75
+
+18
+
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
@@ -1218,28 +1334,18 @@ Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
 RS 220
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
 
 Personnel de la Confédération. O
 
 172.220.111.3
 
-3 S’il y a transfert temporaire de personnel dans une autre unité administrative au
-
-sens de l’art. 1, le contrat de travail ne doit pas être résilié pour la durée de ce transfert. Les intéressés fixent conjointement les conditions du changement d’unité.
-4 Tous les rapports de travail exercés sans interruption au sein des unités administra-
-
-tives selon l’art. 1, al. 1, sont pris en compte pour le calcul des délais de congé.71
-Art. 30
-
-Modification du contrat de travail
-(art. 8, al. 1, et 13, LPers)
-
-1 Toute modification du contrat de travail doit être faite en la forme écrite.
 2 Si aucune entente n’est trouvée au sujet d’une modification du contrat, ce dernier
 
 doit être résilié conformément aux dispositions de l’art. 10 LPers; les cas visés à
-l’art. 25, al. 3, 3bis et 4, font exception à cette règle.72
-Art. 30a73
+l’art. 25, al. 3, 3bis et 4, font exception à cette règle.76
+Art. 30a77
 
 Délais de congé
 (art. 12, al. 2, LPers)
@@ -1285,26 +1391,14 @@ Résiliation des rapports de travail due à une faute de l’employé
 1 La résiliation du contrat de travail est considérée comme due à une faute de
 
 l’employé si:
-71
-72
-73
-
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-17
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
-a.74 l’employeur le résilie pour un des motifs définis à l’art. 10, al. 3, let. a à d,
+a.78 l’employeur le résilie pour un des motifs définis à l’art. 10, al. 3, let. a à d,
 ou 4, LPers ou pour un autre motif objectif imputable à une faute de
 l’employé;
+
+76
+77
+78
+
 b.
 
 l’employé refuse de prendre, auprès d’un des employeurs définis à l’art. 3
@@ -1316,15 +1410,27 @@ l’employé soumis à la discipline des transferts du DFAE qui est engagé pour
 une durée indéterminée renonce de son propre gré à la nationalité suisse ou a
 caché ou acquis de sa propre initiative une autre nationalité (art. 24, al 2);
 
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+19
+
+172.220.111.3
 d.
+
+Conseil fédéral et administration fédérale
 
 l’employé soumis à la discipline des transferts refuse de donner suite à un
 transfert.
 
 2 Dans les cas relevant de l’art. 10, al. 3, let. c, LPers, l’autorité compétente en vertu
 
-de l’art. 2 peut décider, pour de justes motifs, que la résiliation est considérée comme n’étant pas due à une faute de l’employé.75
-Art. 31a76
+de l’art. 2 peut décider, pour de justes motifs, que la résiliation est considérée comme n’étant pas due à une faute de l’employé.79
+Art. 31a80
 
 Résiliation des rapports de travail en cas d’incapacité de travailler
 pour cause de maladie ou d’accident
@@ -1332,47 +1438,24 @@ pour cause de maladie ou d’accident
 
 1 En cas d’incapacité de travailler pour cause de maladie ou d’accident, l’employeur
 
-peut, une fois la période d’essai écoulée, résilier les rapports de travail au plus tôt
-deux ans après le début de l’incapacité de travailler.
-2 S’il existait déjà un motif de résiliation selon l’art. 10, al. 3 et 4, LPers avant le
-
-début de l’incapacité de travailler pour cause de maladie ou d’accident, l’employeur
-peut résilier les rapports de travail avant la fin du délai fixé à l’al. 1 en invoquant ce
-motif, pour autant que le motif de résiliation ait été communiqué à l’employé avant
-le début de l’incapacité de travailler. Fait exception la résiliation au sens de l’art. 10,
-al. 3, let. c, LPers, pour autant que l’aptitude ou la capacité insuffisante soit due à la
-santé de l’employé.
+peut, une fois la période d’essai écoulée, résilier les rapports de travail de manière
+ordinaire au plus tôt deux ans après le début de l’incapacité de travailler.81
+2 S’il existait déjà un motif de résiliation selon l’art. 10, al. 3, LPers avant le début
+de l’incapacité de travailler pour cause de maladie ou d’accident, l’employeur peut,
+dès l’expiration des délais prévus par l’art. 336c, al. 1, let. b, CO82, résilier les rapports de travail avant la fin du délai fixé à l’al. 1, à condition que le motif de résiliation ait été communiqué à l’employé avant le début de l’incapacité de travailler. Fait
+exception la résiliation au sens de l’art. 10, al. 3, let. c, LPers, pour autant que
+l’aptitude ou la capacité insuffisante soit due à la santé de l’employé.83
 3 En cas d’incapacité de travailler suite à une nouvelle maladie ou à un nouvel
 
 accident ou suite à une rechute d’une maladie ou de séquelles d’un accident, le délai
 prévu à l’al. 1 commence à nouveau à courir, pour autant que l’employé ait eu
 auparavant une capacité de travail correspondant à son taux d’occupation pendant au
 moins douze mois sans interruption. Les absences de courte durée ne sont pas prises
-en considération.77
+en considération.84
 4 Si l’employé refuse de collaborer à la mise en œuvre des mesures de réadaptation
 
 selon l’art. 11a ou ne suit pas les ordres du médecin conformément à l’art. 56, al. 4,
 l’employeur peut résilier le contrat de travail avant l’expiration du délai prévu à
-74
-75
-76
-77
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4397).
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
 l’al. 1, pour autant qu’un motif de résiliation selon l’art. 10, al. 3 et 4, LPers soit
 constaté.
 5 Si un employé présente une incapacité partielle de travailler permanente et recon-
@@ -1380,10 +1463,35 @@ constaté.
 nue par l’assurance-invalidité, l’employeur peut résilier son contrat de travail pour
 cause de capacités insuffisantes avant l’expiration du délai prévu à l’al. 1, à condition de lui proposer un autre travail pouvant raisonnablement être exigé de lui. La
 résiliation ne peut pas intervenir avant le début du paiement de la rente d’invalidité.
-Art. 3278
-Art. 33 et 3479
-Art. 34a80
-Art. 3581
+79
+80
+81
+82
+83
+84
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+RS 220
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4397).
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
+Art. 3285
+Art. 33 et 3486
+Art. 34a87
+Art. 3588
 
 Age limite
 (art. 10, al. 2, LPers)
@@ -1398,7 +1506,7 @@ Section 1
 Prestations de l’employeur
 Salaire
 
-Art. 3682
+Art. 3689
 
 Classes de salaire
 (art. 15 LPers)
@@ -1411,18 +1519,34 @@ Montant maximal en francs
 38
 37
 36
+35
+34
+33
+32
+31
+30
+29
+28
 
 370 568
 308 552
 289 645
+270 922
+252 402
+234 053
+215 920
+206 892
+197 876
+184 415
+175 683
 
-78
-79
+85
+86
 
-80
+87
 
-81
-82
+88
+89
 
 Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
 Abrogés par l’art. 7 de l’O du 20 fév. 2013 sur la retraite des membres des catégories
@@ -1437,7 +1561,7 @@ Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
 
-19
+21
 
 172.220.111.3
 
@@ -1447,14 +1571,6 @@ Classe de salaire
 
 Montant maximal en francs
 
-35
-34
-33
-32
-31
-30
-29
-28
 27
 26
 25
@@ -1483,14 +1599,6 @@ Montant maximal en francs
 2
 1
 
-270 922
-252 402
-234 053
-215 920
-206 892
-197 876
-184 415
-175 683
 168 040
 160 427
 152 804
@@ -1532,24 +1640,29 @@ l’art. 36. Elle tient compte dans une juste mesure de sa formation et de son e
 
 2 Le DFF publie chaque année des valeurs indicatives servant à fixer le salaire.
 
-20
-
-Personnel de la Confédération. O
-
 Art. 38
-
-172.220.111.3
 
 Salaire du personnel à temps partiel
 (art. 15 LPers)
 
 1 Le salaire, l’indemnité de résidence et les allocations versés aux employés à temps
 
-partiel sont adaptés à leur degré d’occupation. L’art. 51a est réservé.83
+partiel sont adaptés à leur degré d’occupation. L’art. 51a est réservé.90
+90
+
+22
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 2 Si l’horaire de travail est irrégulier, il peut être convenu avec l’employé d’un
 
 salaire journalier, d’un salaire moyen ou d’un salaire horaire.
-Art. 38a84
+Art. 38a91
 
 Salaire en cas de capacité de travail réduite
 (art. 15 LPers)
@@ -1574,7 +1687,7 @@ la capacité de travail, pour un taux d’occupation restant inchangé.
 examine périodiquement la modification du contrat. Dès que
 l’employé présente à nouveau la capacité de travail requise pour l’exécution de ses
 tâches, la modification doit être annulée.
-Art. 3985
+Art. 3992
 
 Evolution du salaire
 (art. 15 LPers)
@@ -1594,33 +1707,38 @@ salaire soit atteint.
 4 Si les prestations correspondent à l’échelon d’évaluation 2, le salaire peut être
 
 augmenté chaque année de 1 % au plus, jusqu’à ce que le montant maximal de la
-classe de salaire soit atteint.86
+classe de salaire soit atteint.93
+5 Si les prestations correspondent à l’échelon d’évaluation 1, le salaire peut être
 
-83
-84
-85
+réduit chaque année au maximum de 2 % du montant maximal de la classe de
+salaire.94
 
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
+91
+92
+93
+94
+
 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
 Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
 salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3403).
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
 
-21
+23
 
 172.220.111.3
 
 Conseil fédéral et administration fédérale
 
-5 Si les prestations correspondent à l’échelon d’évaluation 1, le salaire est réduit
-chaque année au maximum de 2 % du montant maximal de la classe de salaire.
 6 Les offices fédéraux et les unités administratives assimilables aux offices fixent le
 salaire de l’employé sur proposition de son supérieur direct. Les départements, les
 offices fédéraux ou les unités administratives assimilables aux offices peuvent
 définir des principes directeurs.
 
-Art. 4087
+Art. 4095
 
 Adaptations exceptionnelles du salaire
 (art. 15 LPers)
@@ -1635,7 +1753,7 @@ Versement
 (art. 15 LPers)
 
 Le salaire est versé en treize parts.
-Art. 4288
+Art. 4296
 
 Mesures spéciales et responsabilités
 (art. 15 LPers)
@@ -1652,21 +1770,6 @@ salaire sont modifiés dans le contrat de travail. L’art. 52a n’est pas appl
 
 prestations doivent s’assurer que leur budget du personnel est respecté.
 
-86
-87
-88
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3403).
-Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
-salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
-Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
-salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
-
-Personnel de la Confédération. O
-
 Section 2
 
 Suppléments sur le salaire
@@ -1674,17 +1777,29 @@ Suppléments sur le salaire
 Art. 43
 
 Indemnité de résidence
-
-172.220.111.3
-
 (art. 15 LPers)
+
 1 Au salaire s’ajoute une indemnité de résidence échelonnée en fonction du coût de
 
 la vie, des impôts, de l’importance et de la situation de la localité où l’emploi est
 exercé.
 2 L’indemnité de résidence ne doit pas dépasser 6000 francs.
 
+95
+96
+
+24
+
+Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+
+Personnel de la Confédération. O
+
 Art. 44
+
+172.220.111.3
 
 Compensation du renchérissement
 (art. 16 LPers)
@@ -1723,17 +1838,17 @@ g.
 
 l’allocation liée au marché de l’emploi;
 
-h.89
+h.97
 
 l’allocation familiale et les allocations la complétant;
 
-i.90 l’allocation pour assistance aux proches parents.
+i.98 l’allocation pour assistance aux proches parents.
 3 Les montants maximaux fixés pour le salaire (art. 36) et pour l’indemnité de rési-
 
 dence (art. 43) sont majorés en fonction du renchérissement,
-4 …91
+4 …99
 
-Art. 44a92
+Art. 44a100
 
 Augmentation du salaire réel
 (art. 15 LPers)
@@ -1742,26 +1857,6 @@ Augmentation du salaire réel
 
 montant de l’augmentation du salaire réel et le moment auquel elle prend effet. Il
 peut ne pas accorder l’augmentation du salaire réel aux employés rangés dans
-89
-90
-91
-92
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
-Introduite par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales, en
-vigueur depuis le 1er janv. 2009 (RO 2008 145).
-Abrogé par le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système salarial du
-personnel, avec effet au 1er fév. 2009 (RO 2008 5643).
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-23
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 certaines classes de salaire lorsque la situation prévalant sur le marché du travail
 justifie une telle mesure, ou moduler le montant de l’augmentation du salaire réel en
 fonction des classes de salaire.
@@ -1771,6 +1866,26 @@ travail ne sont pas résiliés au moment où l’augmentation devient effective,
 les rapports de travail son résiliés par suite du départ de l’employé à la retraite
 anticipée volontaire ou de son engagement auprès d’une autre unité administrative
 au sens de l’art. 1, al. 1.
+
+97
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
+98
+Introduite par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales, en
+vigueur depuis le 1er janv. 2009 (RO 2008 145).
+99
+Abrogé par le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système salarial du
+personnel, avec effet au 1er fév. 2009 (RO 2008 5643).
+100 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+25
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
 3 N’ont pas droit à une augmentation de leur salaire réel les employés occupant une
 
 fonction moins bien évaluée que précédemment, mais dont le salaire antérieur a été
@@ -1798,8 +1913,7 @@ b.
 
 le service de permanence;
 
-c.93 les engagements irréguliers effectués dans le cadre de plans de service fixes
-où l’horaire de travail mobile n’est pas appliqué.
+c.101 les engagements effectués dans le cadre de plans de service fixes.
 2 Le DFF définit le mode de calcul et le montant de l’indemnité.
 
 Art. 46
@@ -1814,23 +1928,8 @@ une classe de salaire supérieure.
 2 La prime de fonction ne doit pas dépasser la différence entre le montant maximal
 
 de la classe de salaire fixée dans le contrat de travail et le montant maximal de la
-classe de salaire à laquelle est affectée la fonction.94
-
-93
-94
-
-24
-
-Introduite par le ch. I de l’O du 27 nov. 2009 (RO 2009 6417). Nouvelle teneur selon le
-ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1515).
-Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
-salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
-Art. 4795
+classe de salaire à laquelle est affectée la fonction.102
+Art. 47103
 Art. 48
 
 Allocation spéciale
@@ -1843,7 +1942,22 @@ rents à la fonction ou l’exercice de la fonction dans des conditions difficil
 
 risques et les conditions à prendre en considération, ainsi que le mode de calcul de
 l’allocation et son montant.
-Art. 4996
+101
+
+Introduite par le ch. I de l’O du 27 nov. 2009 (RO 2009 6417). Nouvelle teneur selon le
+ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2243).
+102 Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+103 Abrogé par le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système salarial du
+personnel, avec effet au 1er fév. 2009 (RO 2008 5643).
+
+26
+
+Personnel de la Confédération. O
+
+Art. 49104
+
+172.220.111.3
 
 Primes de prestations
 (art. 15 LPers)
@@ -1854,7 +1968,7 @@ moyenne et des engagements particuliers.
 2 Aucune prime de prestations ne peut être allouée aux employés dont les prestations
 
 correspondent aux échelons d’évaluation 1 et 2.
-Art. 49a97
+Art. 49a105
 
 Prime spontanée
 (art. 15 LPers)
@@ -1866,7 +1980,7 @@ une prime spontanée peut être allouée en nature jusqu’à une contre-valeur 
 2 Aucune prime spontanée ne peut être allouée aux employés dont les prestations
 
 correspondent à l’échelon d’évaluation 1.
-Art. 49b98
+Art. 49b106
 
 Montant et fixation des primes
 (art. 15 LPers)
@@ -1879,26 +1993,7 @@ dans le contrat de travail.
 prime de prestations et la prime spontanée sur proposition du supérieur direct de
 l’employé.
 
-95
-96
-97
-98
-
-Abrogé par le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système salarial du
-personnel, avec effet au 1er fév. 2009 (RO 2008 5643).
-Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3403).
-Introduit par le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3403).
-Introduit par le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3403).
-
-25
-
-172.220.111.3
 Art. 50
-
-Conseil fédéral et administration fédérale
 
 Allocation liée au marché de l’emploi
 (art. 15 LPers)
@@ -1907,20 +2002,37 @@ Allocation liée au marché de l’emploi
 
 marché de l’emploi afin d’attirer ou de fidéliser un personnel aux compétences
 reconnues; cette allocation représente 20 % au plus du montant maximal de la classe
-de salaire fixée dans le contrat de travail.99
+de salaire fixée dans le contrat de travail.107
 2 L’allocation liée au marché de l’emploi est octroyée après approbation du DFF. Le
 
 Conseil fédéral statue sur l’octroi de cette allocation au personnel visé à l’art. 2,
 al. 1.
-Art. 51100
+
+104
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3403).
+105 Introduit par le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3403).
+106 Introduit par le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3403).
+107 Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+
+27
+
+172.220.111.3
+Art. 51108
+
+Conseil fédéral et administration fédérale
 
 Droit à l’allocation familiale
 
 L’allocation familiale est versée jusqu’à ce que l’enfant atteigne l’âge de 18 ans.
 Pour les enfants suivant une formation et les enfants présentant une incapacité de
 gain (art. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances
-sociales)101, elle est versée jusqu’à ce qu’ils atteignent l’âge de 25 ans au maximum.
-Art. 51a102
+sociales)109, elle est versée jusqu’à ce qu’ils atteignent l’âge de 25 ans au maximum.
+Art. 51a110
 
 Allocations complétant l’allocation familiale
 
@@ -1948,35 +2060,14 @@ prises en considération en tant qu’allocations familiales:
 a.
 
 les allocations familiales perçues par d’autres personnes en application de la
-loi du 24 mars 2006 sur les allocations familiales103;
+loi du 24 mars 2006 sur les allocations familiales111;
 
-b.104 les allocations familiales, allocations pour enfants ou allocations pour charge
+b.112 les allocations familiales, allocations pour enfants ou allocations pour charge
 d’assistance perçues par l’employé auprès d’un autre employeur.
-
-99
-100
-101
-102
-103
-104
-
-26
-
-Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
-salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
-RS 830.1
-Introduit par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales, en
-vigueur depuis le 1er janv. 2009 (RO 2008 145).
-RS 836.2
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
+2bis Si l’employé a droit à des allocations pour plusieurs enfants vivant dans des
+familles ou des ménages différents, des allocations complémentaires au sens de
+l’al. 1, let. a, sont versées pour le premier enfant donnant droit aux allocations par
+ménage ou par famille.113
 3 Les employés dont le taux d’occupation est inférieur à 50 % perçoivent les allo-
 
 cations complétant l’allocation familiale seulement dans les cas de rigueur. Si plusieurs employés ont droit à des allocations familiales pour le même enfant, les
@@ -1985,14 +2076,39 @@ taux d’occupation total soit d’au moins 50 %.
 4 Les allocations complétant l’allocation familiale peuvent être versées au personnel
 
 transféré ou affecté à l’étranger même s’il existe un droit à l’allocation familiale à
+
+108
+109
+110
+111
+112
+113
+
+28
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
+RS 830.1
+Introduit par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales, en
+vigueur depuis le 1er janv. 2009 (RO 2008 145).
+RS 836.2
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Introduit par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 l’étranger au sens de l’art. 7, al. 1, let. a, de l’ordonnance du 31 octobre 2007 sur les
-allocations familiales105.106
+allocations familiales114.115
 5 Des allocations complémentaires selon l’al. 4 peuvent également être versées pour
 
 les enfants d’un autre lit et les enfants recueillis qui vivent à l’étranger, pour autant
 que les conditions prévues aux art. 4 et 5 de l’ordonnance du 31 octobre 2007 sur les
-allocations familiales107 soient remplies.108
-Art. 51b109
+allocations familiales116 soient remplies.117
+Art. 51b118
 
 Allocation pour assistance aux proches parents
 
@@ -2024,25 +2140,6 @@ de l’art. 2 demande l’expertise de l’organe d’évaluation visé à l’a
 
 tâches ainsi que le niveau d’exigences, de responsabilités et de risques inhérents à la
 fonction.
-
-105
-106
-
-RS 836.21
-Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er janv. 2009
-(RO 2009 1137).
-107 RS 836.21
-108 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-109 Introduit par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales, en
-vigueur depuis le 1er janv. 2009 (RO 2008 145).
-
-27
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 4 Le DFF détermine les fonctions qui doivent faire l’objet d’une classification uni-
 
 forme dans toute l’administration fédérale et règle l’affectation de ces fonctions à
@@ -2054,18 +2151,36 @@ relèvent de leur seule compétence.
 
 classes 1 à 31 dans la classe supérieure à celle que prévoit l’évaluation ordinaire de
 la fonction, à condition que cette mesure soit fondée sur un élargissement de la
-fonction lié aux qualités particulières de la personne engagée. A cette même condition, chaque département peut ranger jusqu’à 5 % des postes des classes 32 et plus
+fonction lié aux qualités particulières de la personne engagée. A cette même condi114
+115
+
+RS 836.21
+Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er janv. 2009
+(RO 2009 1137).
+116 RS 836.21
+117 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+118 Introduit par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales, en
+vigueur depuis le 1er janv. 2009 (RO 2008 145).
+
+29
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
+tion, chaque département peut ranger jusqu’à 5 % des postes des classes 32 et plus
 dans la classe supérieure à celle que prévoit l’évaluation ordinaire de la fonction,
-exception faite pour les postes mentionnés à l’art. 2, al. 1 et 1bis.110
-7 …111
+exception faite pour les postes mentionnés à l’art. 2, al. 1 et 1bis.119
+7 …120
 7bis Lorsque la condition d’affectation d’une fonction à une classe supérieure prévue
 à l’al. 6 n’est plus remplie, la classe de salaire et le salaire sont modifiés dans le
-contrat de travail. L’art. 52a n’est pas applicable.112
+contrat de travail. L’art. 52a n’est pas applicable.121
 8 Pour le personnel en cours de formation ou engagé sur la base de conditions parti-
 
 culières, le DFF peut fixer un salaire maximum qui se situe au-dessous du montant
-maximal de la classe de salaire 1.113
-Art. 52a114
+maximal de la classe de salaire 1.122
+Art. 52a123
 
 Affectation de la fonction à une classe de salaire inférieure
 
@@ -2076,19 +2191,27 @@ imputables, la classe de salaire est modifiée dans le contrat de travail. Si le
 dépasse le montant maximal fixé pour cette nouvelle classe, le salaire acquis est
 maintenu pendant deux ans. Pendant ce délai, il n’est pas indexé sur le renchérissement et aucune augmentation relevant de l’art. 39 n’est accordée tant qu’il dépasse
 le montant auquel l’employé peut prétendre sur la base de l’évaluation de la fonction. Le salaire est adapté à la valeur effective de la fonction après deux ans au plus
-tard.115
+tard.124
 1bis Pour les employés visés à l’art. 26, al. 5, le délai d’adaptation du salaire à la
-valeur effective de la fonction est de quatre ans au plus.116
+valeur effective de la fonction est de quatre ans au plus.125
+2 Si la fonction d’un employé âgé de 55 ans révolus ou plus est affectée à une classe
 
-110
-111
-112
-113
-114
-115
-116
+de salaire inférieure ou qu’une fonction moins bien évaluée lui est confiée pour des
+raisons qui ne lui sont pas imputables, la classe de salaire est modifiée dans le contrat de travail. Le salaire acquis est maintenu, mais il n’est pas indexé sur le
+renchérissement et aucune augmentation relevant de l’art. 39 n’est accordée tant
+qu’il dépasse le montant auquel l’employé peut prétendre sur la base de l’évaluation
+de la fonction. Cette disposition ne s’applique pas aux employés visés à l’art. 26,
+al. 5.126
+119
+120
+121
+122
+123
+124
+125
+126
 
-28
+30
 
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4567).
@@ -2103,26 +2226,20 @@ Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1e
 (RO 2013 1515).
 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
 
 Personnel de la Confédération. O
 
 172.220.111.3
 
-2 Si la fonction d’un employé âgé de 55 ans révolus ou plus est affectée à une classe
-
-de salaire inférieure ou qu’une fonction moins bien évaluée lui est confiée pour des
-raisons qui ne lui sont pas imputables, la classe de salaire est modifiée dans le contrat de travail. Le salaire acquis est maintenu, mais il n’est pas indexé sur le
-renchérissement et aucune augmentation relevant de l’art. 39 n’est accordée tant
-qu’il dépasse le montant auquel l’employé peut prétendre sur la base de l’évaluation
-de la fonction. Cette disposition ne s’applique pas aux employés visés à l’art. 26,
-al. 5.117
 3 Le Conseil fédéral peut adapter après deux ans le salaire de l’employé qui avait
 
 55 ans révolus lors de la réévaluation de la fonction et qui était rangé dans la classe
 32 ou dans une classe supérieure avant cette réévaluation, si le montant maximal
 fixé pour ladite classe dépasse de plus de 10 % le montant maximal fixé pour la
 nouvelle classe.
-Art. 52b118
+Art. 52b127
 
 Suppléance
 
@@ -2144,7 +2261,7 @@ supérieur direct.
 
 la suppléance prend fin, la garantie du salaire est réglée conformément à
 l’art. 52a.
-Art. 53119
+Art. 53128
 
 Organes chargés de l’évaluation de la fonction
 (art. 15 LPers)
@@ -2163,23 +2280,7 @@ les départements pour les fonctions des classes 1 à 31.
 2 Les départements peuvent déléguer une partie des compétences d’évaluation aux
 
 groupes et aux offices qui leur sont directement subordonnés.
-
-117
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-118 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-119 Nouvelle teneur selon le ch. I de l’O du 24 janv. 2007, en vigueur depuis le 1er janv. 2007
-(RO 2007 271 869).
-
-29
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
-Art. 54 et 55120
+Art. 54 et 55129
 
 Section 4
 
@@ -2194,6 +2295,21 @@ Droit au salaire en cas de maladie ou d’accident
 
 verse à l’employé l’intégralité du salaire visé aux art. 15 et 16 de la LPers pendant
 12 mois.
+127
+
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+128 Nouvelle teneur selon le ch. I de l’O du 24 janv. 2007, en vigueur depuis le 1er janv. 2007
+(RO 2007 271 869).
+129 Abrogés par le ch. I de l’O du 24 janv. 2007, avec effet au 1er janv. 2007
+(RO 2007 271 869).
+
+31
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
 2 Au terme de ce délai, l’employeur verse à l’employé 90 % du salaire pendant
 
 12 mois. Le salaire après réduction ne doit pas être inférieur aux prestations de
@@ -2214,50 +2330,58 @@ les employés recommencent temporairement à travailler selon leur taux
 d’occupation après le début de l’incapacité de travailler, les délais fixés aux al. 1 à 3
 sont prolongés du nombre de jours pendant lesquels ils effectuent la totalité du
 temps de travail quotidien réglementaire et satisfont aux exigences fixées dans le
-descriptif de poste.121
+descriptif de poste.130
 
 6 Les délais prévus aux al. 1 à 3 commencent à nouveau à courir en cas d’incapacité
 de travailler pour cause de nouvelle maladie ou de nouvel accident. La rechute d’une
 maladie ou les séquelles d’un accident sont considérées comme une nouvelle maladie ou un nouvel accident lorsque l’employé a eu auparavant une capacité de travail
-correspondant à son taux d’occupation pendant au moins douze mois sans interruption. Les absences de courte durée ne sont pas prises en considération.122
+correspondant à son taux d’occupation pendant au moins douze mois sans interruption. Les absences de courte durée ne sont pas prises en considération.131
 7 Si le contrat de travail d’un employé est résilié en vertu de l’art. 31a, al. 5,
 l’obligation de verser le salaire conformément aux al. 1 et 2 subsiste aussi longtemps
 que le contrat résilié le prévoyait. Le salaire perçu en vertu du nouveau contrat de
+travail ainsi que les prestations financières de l’assurance-invalidité et de PUBLICA
+sont imputés sur le salaire versé.132
+8 Au terme des délais fixés aux al. 1 à 3, l’employé perd tout droit au salaire, que le
 
-120
+contrat de travail subsiste ou non.133
+9 Dans le cas d’un contrat de travail de durée déterminée, le versement du salaire
 
-Abrogés par le ch. I de l’O du 24 janv. 2007, avec effet au 1er janv. 2007
-(RO 2007 271 869).
-121 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
+selon les al. 1 et 2 cesse au plus tard à la fin du contrat de travail.134
+
+130
+131
+132
+133
+134
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4397).
-122 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4397).
-
-30
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
 
 Personnel de la Confédération. O
 
+Art. 56a135
+
 172.220.111.3
 
-travail ainsi que les prestations financières de l’assurance-invalidité et de PUBLICA
-sont imputés sur le salaire versé.123
-8 Au terme des délais fixés aux al. 1 à 3, l’employé perd tout droit au salaire, que le
-
-contrat de travail subsiste ou non.124
-9 Dans le cas d’un contrat de travail de durée déterminée, le versement du salaire
-
-selon les al. 1 et 2 cesse au plus tard à la fin du contrat de travail.125
-Art. 56a126
-
-Prestations en cas de maladie ou d’accident pendant des voyages
-de service à l’étranger
+Prestations en cas de maladie ou d’accident pendant des voyages de
+service à l’étranger
 (art. 29 LPers)
 
 L’employeur prend en charge les frais non couverts par les assurances privées de
 l’employé en cas de maladie ou d’accident pendant des voyages de service à
 l’étranger, pour autant que les prestations fournies soient remboursées dans le cadre
-de la loi fédérale du 18 mars 1994 sur l’assurance-maladie127 et de la loi fédérale du
-20 mars 1981 sur l’assurance-accidents128.
+de la loi fédérale du 18 mars 1994 sur l’assurance-maladie136 et de la loi fédérale du
+20 mars 1981 sur l’assurance-accidents137.
 Art. 57
 
 Réduction du droit au salaire
@@ -2278,49 +2402,43 @@ exposé à un danger extraordinaire ou lancé dans une entreprise téméraire.
 4 Si l’employé refuse, sans motif légitime, de collaborer à la mise en œuvre des
 
 mesures de réadaptation visées à l’art. 11a, l’autorité compétente peut réduire le
-droit au salaire selon l’art. 56, al. 1 à 3, ou le supprimer dans les cas graves.129
-
-123
-124
-125
-126
-127
-128
-129
-
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6417).
-RS 832.10
-RS 832.20
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-31
-
-172.220.111.3
+droit au salaire selon l’art. 56, al. 1 à 3, ou le supprimer dans les cas graves.138
 Art. 58
-
-Conseil fédéral et administration fédérale
 
 Imputation des prestations des assurances sociales sur le salaire
 (art. 29, al. 3, LPers)
 
 1 Les prestations de l’assurance militaire, de la Caisse nationale suisse d’assurance
 
-en cas d’accidents (CNA) ou d’une autre assurance-accidents obligatoire sont imputées sur le salaire auquel l’employé a droit en cas de maladie et d’accident. Les
-rentes et les indemnités journalières de l’assurance-invalidité sont imputées dans la
-mesure où, la somme de ces rentes et indemnités, du salaire et des prestations dues
-par l’assurance militaire, par la CNA ou par une autre assurance-accident obligatoire
-dépasse le salaire auquel l’employé a droit avant réduction.
+en cas d’accidents (CNA) ou d’une autre assurance-accidents obligatoire sont imputées selon le taux d’occupation sur le salaire auquel l’employé a droit en cas de
+maladie et d’accident. Les rentes et les indemnités journalières de l’assuranceinvalidité sont imputées selon le taux d’occupation dans la mesure où la somme de
+ces rentes et indemnités, du salaire et des prestations dues par l’assurance militaire,
+par la CNA ou par une autre assurance-accident obligatoire dépasse le salaire auquel
+l’employé a droit avant réduction.139
 2 Le droit est réduit conformément aux principes de l’institution d’assurance lorsque
 
-l’employé séjourne dans un établissement hospitalier aux frais de l’assurance militaire, de la CNA, d’une autre assurance-accidents obligatoire ou de l’assuranceinvalidité.
+l’employé séjourne dans un établissement hospitalier aux frais de l’assurance mili135
+136
+137
+138
+139
+
+Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6417).
+RS 832.10
+RS 832.20
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+
+33
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
+taire, de la CNA, d’une autre assurance-accidents obligatoire ou de l’assuranceinvalidité.
 Art. 59
 
 Service militaire, protection civile et service civil
@@ -2332,7 +2450,7 @@ civile suisses et pendant la durée du service civil, le salaire intégral est v
 allocations pour perte de gain prévues par la loi reviennent à l’employeur.
 2 Si l’employé perçoit un supplément de solde pendant la durée du service, son
 
-salaire est réduit en conséquence.130
+salaire est réduit en conséquence.140
 3 Si l’employé a été engagé pendant moins de 4 ans, la restitution du salaire versé
 pendant l’instruction de base peut être exigée pour autant que celui-ci dépasse
 l’allocation pour perte de gain.
@@ -2341,7 +2459,7 @@ l’allocation pour perte de gain.
 maximum.
 5 Les allocations sociales sont versées intégralement.
 
-Art. 60131
+Art. 60141
 
 Versement du salaire en cas de maternité
 (art. 29, al. 1, LPers)
@@ -2355,27 +2473,12 @@ date présumée de l’accouchement.
 3 Si le droit au salaire visé à l’al. 1 prend fin avant l’expiration du droit à l’allocation
 
 de maternité prévue par la loi fédérale du 25 septembre 1952 sur les allocations pour
-perte de gain (LAPG)132 en raison de l’ajournement du versement de cette alloca130
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-131 Nouvelle teneur selon le ch. I 2 de l’O du 10 juin 2005 portant introduction de l’allocation
-de maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le
-1er juil. 2005 (RO 2005 2479).
-132 RS 834.1
-
-32
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
-tion, seule l’allocation de maternité prévue par la LAPG est versée à l’employée
+perte de gain (LAPG)142 en raison de l’ajournement du versement de cette allocation, seule l’allocation de maternité prévue par la LAPG est versée à l’employée
 pendant la période comprise entre la fin du droit au salaire et la fin du droit à
 l’allocation.
 4 Les réglementations cantonales sont réservées.
 
-Art. 60a133
+Art. 60a143
 
 Réduction du taux d’occupation suite à une naissance
 ou à une adoption
@@ -2383,8 +2486,25 @@ ou à une adoption
 1 Les parents, après la naissance ou l’adoption d’un ou de plusieurs enfants, et les
 
 partenaires enregistrés, après la naissance d’un ou de plusieurs enfants, ont droit
+140
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+141 Nouvelle teneur selon le ch. I 2 de l’O du 10 juin 2005 portant introduction de l’allocation
+de maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le
+1er juil. 2005 (RO 2005 2479).
+142 RS 834.1
+143 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+34
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 dans leur fonction à une réduction de 20 % au plus du taux d’occupation. Le taux
-d’occupation ne doit toutefois pas devenir inférieur à 60 %.134
+d’occupation ne doit toutefois pas devenir inférieur à 60 %.144
 2 Le droit à la réduction du taux d’occupation doit être exercé dans les douze mois
 
 qui suivent la naissance ou l’adoption de l’enfant.
@@ -2394,7 +2514,7 @@ délai de douze mois selon l’al. 2.
 Art. 61
 
 Versement du salaire en cas d’adoption
-(art. 17a, al. 4, LPers)135
+(art. 17a, al. 4, LPers)145
 
 1 Si l’employé est absent parce qu’il accueille de jeunes enfants dont il assure
 
@@ -2403,7 +2523,7 @@ pendant 2 mois.
 2 Si les deux parents adoptifs travaillent dans l’administration fédérale, le droit au
 
 versement du salaire ne vaut que pour un seul d’entre eux. Ils peuvent répartir librement entre eux les 2 mois d’absence.
-3 Les réglementations cantonales sont réservées.136
+3 Les réglementations cantonales sont réservées.146
 
 Art. 62
 
@@ -2413,33 +2533,8 @@ Versement du salaire en cas de décès
 1 Si l’employé décède, ses survivants reçoivent un sixième de son salaire annuel.
 2 La même règle s’applique au versement de l’allocation pour assistance aux proches
 
-parents au sens de l’art. 51b.137
-
-133
-134
-135
-136
-
-137
-
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4397, 2014 717).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Introduit par le ch. I 2 de l’O du 10 juin 2005 portant introduction de l’allocation de
-maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le
-1er juil. 2005 (RO 2005 2479).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations
-familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
-
-33
-
-172.220.111.3
+parents au sens de l’art. 51b.147
 Art. 63
-
-Conseil fédéral et administration fédérale
 
 Prestations en cas d’accident professionnel
 (art. 29, al. 1 et 2, LPers)
@@ -2456,6 +2551,24 @@ a.
 
 il fixe le salaire déterminant de l’employé touché par l’événement ou de ses
 survivants;
+
+144
+
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4397, 2014 717).
+145 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+146 Introduit par le ch. I 2 de l’O du 10 juin 2005 portant introduction de l’allocation de
+maternité dans la législation sur le personnel de la Confédération, en vigueur depuis le
+1er juil. 2005 (RO 2005 2479).
+147 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations
+familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
+
+35
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
 
 b.
 
@@ -2477,37 +2590,20 @@ Temps de travail
 1 La durée moyenne de la semaine de travail est de 41,5 heures. Cette durée est
 
 réduite en fonction du taux d’occupation pour les personnes occupant un poste à
-temps partiel. Les réglementations dérogatoires applicables aux cadres sont réservées.138
-2 …139
-2bis…140
+temps partiel. Les réglementations dérogatoires applicables aux cadres sont réservées.148
+2 …149
+2bis…150
 3 Si des circonstances particulières exigent un temps de travail plus long, la durée de
 
 la semaine de travail peut être portée temporairement à 45 heures au maximum. Les
 heures de travail effectuées en plus doivent être compensées dans un délai d’un an.
 4 Des modèles de temps de travail flexibles ainsi que la possibilité de travailler à
 
-temps partiel ou le partage de poste sont proposés aux employés si le fonctionnement du service le permet.141
+temps partiel ou le partage de poste sont proposés aux employés si le fonctionnement du service le permet.151
 4bis Les employés effectuent leur temps de travail sur la base de l’horaire à l’année
 ou selon l’horaire de travail fondé sur la confiance prévu à l’art. 64a. Pour des
-
-138
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 1515).
-139 Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er janv. 2014 (RO 2013 1515).
-140 Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6411). Abrogé par le ch. I de l’O
-du 1er mai 2013, avec effet au 1er janv. 2014 (RO 2013 1515).
-141 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 1515).
-
-34
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
 raisons d’exploitation, les départements peuvent proposer, en plus, l’horaire de
-travail mobile.142
+travail mobile.152
 5 Une majoration de temps de 10 % est accordée à l’employé pour un travail régulier
 
 et ordonné accompli entre 20 heures et minuit.
@@ -2520,8 +2616,32 @@ l’année civile au cours de laquelle l’employé atteint l’âge de 55 ans.
 7 Au lieu des majorations de temps prévues aux al. 5 et 6, l’employeur peut verser
 
 aux employés des entreprises industrielles les majorations prévues à l’art. 17b de la
-loi du 13 mars 1964 sur le travail143.144
-Art. 64a145
+loi du 13 mars 1964 sur le travail153.154
+148
+149
+150
+151
+152
+153
+
+36
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1515).
+Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er janv. 2014 (RO 2013 1515).
+Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6411). Abrogé par le ch. I de l’O
+du 1er mai 2013, avec effet au 1er janv. 2014 (RO 2013 1515).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1515).
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1515).
+RS 822.11
+
+Personnel de la Confédération. O
+
+Art. 64a155
+
+172.220.111.3
 
 Horaire de travail fondé sur la confiance
 (art. 17 LPers)
@@ -2539,8 +2659,8 @@ leur supérieur hiérarchique, appliquer l’horaire de travail fondé sur la co
 4 Les employés qui perçoivent des cotisations supplémentaires de l’employeur au
 
 sens de l’art. 3, al. 2, let. a ou b, de l’ordonnance du 20 février 2013 sur la retraite
-des membres des catégories particulières de personnel146 ne peuvent pas appliquer
-l’horaire de travail fondé sur la confiance.147
+des membres des catégories particulières de personnel156 ne peuvent pas appliquer
+l’horaire de travail fondé sur la confiance.157
 5 Les employés appliquant l’horaire de travail fondé sur la confiance reçoivent une
 
 compensation annuelle sous la forme d’une indemnité en espèces représentant 6 %
@@ -2548,34 +2668,7 @@ du salaire annuel, qui remplace la compensation des heures d’appoint, des heur
 supplémentaires ou du solde positif de l’horaire mobile. L’indemnité en espèces
 peut, à titre exceptionnel et en accord avec le supérieur hiérarchique, être remplacée
 par 10 jours de compensation ou par une bonification de 100 heures sur un compte
-pour congé sabbatique.148
-142
-143
-144
-145
-146
-147
-148
-
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 1515).
-RS 822.11
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 1515).
-Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6411).
-RS 172.220.111.35
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2171).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 1515).
-
-35
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
+pour congé sabbatique.158
 6 Les jours de compensation doivent être pris durant l’année où naît le droit à ces
 
 jours. S’ils ne peuvent l’être pour cause de maladie, d’accident ou de maternité, ils
@@ -2597,6 +2690,28 @@ réserves de temps de l’horaire mobile et de l’horaire à la carte sont épu
 3 Si une personne occupant un poste à temps partiel travaille pendant un nombre
 
 d’heures supérieur au nombre d’heures convenu dans le contrat, mais inférieur au
+154
+155
+156
+157
+158
+
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1515).
+Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6411).
+RS 172.220.111.35
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2171).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1515).
+
+37
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
 nombre d’heures correspondant à un poste à temps plein, et que les réserves de
 temps de l’horaire mobile et de l’horaire à la carte sont épuisées, les heures de travail effectuées en plus peuvent être reconnues comme heures d’appoint.
 4 Les heures d’appoint et les heures supplémentaires sont compensées par du temps
@@ -2622,20 +2737,9 @@ rangés dans une classe de salaire supérieure à la classe 23. L’octroi d’u
 en espèces au personnel visé à l’art. 2, al. 1, est soumis à l’approbation du DFF.
 7 Un total de 100 heures au maximum peuvent être reportées sur l’année civile
 suivante ou sur un compte pour congé sabbatique au titre des heures d’appoint et des
-heures supplémentaires.149
+heures supplémentaires.159
 
-149
-
-36
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 1515).
-
-Personnel de la Confédération. O
-
-Art. 66150
-
-172.220.111.3
+Art. 66160
 
 Jours fériés
 (art. 17 LPers)
@@ -2659,6 +2763,19 @@ Vacances
 
 1 L’employé a droit à:
 
+159
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1515).
+160 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1515).
+
+38
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 a.
 
 6 semaines de vacances par année civile jusqu’à l’année au cours de laquelle
@@ -2677,7 +2794,7 @@ laquelle il atteint l’âge de 50 ans;
 d.
 
 7 semaines de vacances par année civile à partir de l’année au cours de
-laquelle il atteint l’âge de 60 ans.151
+laquelle il atteint l’âge de 60 ans.161
 
 2 Les vacances doivent être fixées de manière à ne pas nuire à l’exécution des tra-
 
@@ -2687,34 +2804,33 @@ vaux et à permettre à l’employé de se détendre.
 aux vacances prend naissance. Si cela est impossible pour des raisons d’exploitation
 majeures ou en raison d’un accident ou d’une maladie, elles doivent être prises
 l’année suivante.
-4 Les vacances sont réduites en proportion de la durée de l’absence si, au cours
+4 …162
+
+Art. 67a163
+
+Réduction des vacances
+(art. 17a LPers)
+
+1 Les vacances sont réduites en proportion de la durée de l’absence si, au cours
 
 d’une année civile, l’employé est absent de son poste plus longtemps que:
 a.
 
-90 jours en tout pour cause de maladie, d’accident ou de service obligatoire;
-les 90 premiers jours d’absence ne sont pas pris en compte dans le calcul de
-la réduction;
+66 jours ouvrés en tout pour cause de maladie, d’accident ou de service obligatoire;
 
 b.
 
-30 jours en raison d’un congé non payé.152
+22 jours ouvrés en raison d’un congé non payé.
 
-150
+2 Pour calculer la réduction des vacances selon l’al. 1, let. a, les 66 premiers jours
 
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 1515).
-151 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 1515).
-152 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 1515).
+d’absence ne sont pas pris en compte. Sont réputés jours d’absence ceux pendant
+lesquels l’employé n’a pas travaillé à son taux d’occupation.
+3 Pour calculer la réduction des vacances selon l’al. 1, les jours d’absence totale et
 
-37
-
-172.220.111.3
+partielle sont additionnés, puis le total est divisé par le nombre de jours ouvrés que
+comporte l’année concernée.
 Art. 68
-
-Conseil fédéral et administration fédérale
 
 Congés
 (art. 17 LPers)
@@ -2723,13 +2839,29 @@ Congés
 
 der un congé payé, partiellement payé ou non payé à l’autorité compétente en vertu
 de l’art. 2; ils doivent motiver leur demande.
+
+161
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 1515).
+162 Introduit par le ch. I de l’O du 1er mai 2013 (RO 2013 1515). Abrogé par le ch. I de l’O
+du 12 juin 2015, avec effet au 1er août 2015 (RO 2015 2243).
+163 Introduit par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+
+39
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
 2 L’autorité compétente examine la demande en tenant compte des raisons invoquées
 
 par l’intéressé et de sa situation professionnelle. Si la situation le justifie, elle peut
 également prendre en compte ses prestations et son comportement.
 3 Les congés accordés par l’autorité compétente ne peuvent dépasser trois ans. Les
 
-exceptions relevant de l’art. 88, al. 1, let. a, sont réservées.153
+exceptions relevant de l’art. 88, al. 1, let. a, sont réservées.164
 
 Section 6
 
@@ -2781,20 +2913,20 @@ doivent respecter des règles de sécurité particulières.
 2 Dans les cas visés à l’al. 1, let. b et c, une indemnité peut remplacer la remise de
 
 vêtements de service si la situation l’exige.
-153
+3 Les départements fixent les modalités dans leur domaine d’activité.
 
-38
+164
+
+40
 
 Introduit par le ch. I de l’O du 15 juin 2007 (RO 2007 2871). Nouvelle teneur selon le
 ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5793).
 
 Personnel de la Confédération. O
 
-172.220.111.3
-
-3 Les départements fixent les modalités dans leur domaine d’activité.
-
 Art. 71
+
+172.220.111.3
 
 Véhicules de service personnels
 (art. 18, al. 1, LPers)
@@ -2817,9 +2949,9 @@ Art. 72
 Remboursement des frais
 (art. 18, al. 2, LPers)
 
-1 Les frais supplémentaires déboursés par le personnel dans l’exercice de son activité
+1 Les frais déboursés par le personnel dans l’exercice de son activité professionnelle
 
-professionnelle lui sont remboursés.
+lui sont remboursés.165
 2 Le DFF fixe les indemnités versées pour:
 
 a.
@@ -2862,21 +2994,23 @@ en la moitié du salaire mensuel après 10 années et 15 années de travail;
 
 c.
 
-en un salaire mensuel après chaque nouvelle tranche de 5 années de travail.154
+en un salaire mensuel après chaque nouvelle tranche de 5 années de travail.166
 
 3 La prime de fidélité est en principe versée en espèces. En accord avec le supérieur
 
 hiérarchique, elle peut, à titre exceptionnel, être prise sous la forme d’un congé
-payé.155
+payé.167
 
-154
+165
 
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+166 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6411).
-155 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+167 Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6411).
 
-39
+41
 
 172.220.111.3
 
@@ -2888,10 +3022,10 @@ prime de fidélité aux employés dont les prestations ou le comportement ne don
 que partiellement satisfaction.
 5 Les rapports de travail exercés sans interruption auprès d’employeurs selon l’art. 2,
 
-al. 1, let. b, f et g, LPers ainsi qu’au sein d’unités administratives selon l’art. 1 sont
-pris en compte pour le calcul du nombre d’années de travail, quel que soit le taux
+al. 1, let. f et g, LPers ainsi qu’au sein d’unités administratives selon l’art. 1 sont pris
+en compte pour le calcul du nombre d’années de travail, quel que soit le taux
 d’occupation. La période d’apprentissage au sens de la législation sur la formation
-professionnelle et les stages qui y sont liés ne sont pas pris en compte.156
+professionnelle et les stages qui y sont liés ne sont pas pris en compte.168
 Art. 74
 
 Inventions, propositions d’améliorations
@@ -2907,7 +3041,7 @@ ou par d’autres prestations de même valeur.
 Art. 75
 
 Soutien d’équipements collectifs en faveur du personnel
-(art. 32, let. e, LPers)157
+(art. 32, let. e, LPers)169
 
 1 Afin d’améliorer les conditions de travail ou l’organisation individuelle du travail,
 
@@ -2927,11 +3061,11 @@ l’achat de logements d’habitation.
 
 2 En outre, des conditions avantageuses peuvent être accordées pour les capitaux
 
-placés auprès de la Caisse d’épargne du personnel fédéral.158
+placés auprès de la Caisse d’épargne du personnel fédéral.170
 3 Les départements peuvent soutenir les activités destinées à promouvoir les rela-
 
 tions entre employés actifs et employés retraités.
-Art. 75a159
+Art. 75a171
 
 Accueil extrafamilial des enfants
 (art. 4, al. 2, let. i, et 31, al. 2, LPers)
@@ -2939,18 +3073,18 @@ Accueil extrafamilial des enfants
 1 L’employeur contribue aux frais engagés par la personne employée pour l’accueil
 
 extrafamilial des enfants.
-156
+168
 
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2171).
-157 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+169 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-158 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+170 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-159 Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+171 Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5793).
 
-40
+42
 
 Personnel de la Confédération. O
 
@@ -2958,7 +3092,7 @@ Personnel de la Confédération. O
 
 2 Le DFF règle le montant de la contribution.
 
-Art. 75b160
+Art. 75b172
 
 Droit au remboursement des coûts de l’accueil extrafamilial
 des enfants
@@ -2973,7 +3107,7 @@ lucrative ou est en formation;
 
 b.
 
-lorsqu’un rapport de filiation au sens de l’art. 252 du code civil161 est établi
+lorsqu’un rapport de filiation au sens de l’art. 252 du code civil173 est établi
 entre l’employé et l’enfant accueilli et que l’enfant est sous sa garde, ou
 lorsque l’enfant est recueilli par lui, ou lorsqu’il s’agit d’un enfant d’un autre
 lit;
@@ -2993,7 +3127,7 @@ visées à la let. a ou le revenu brut mensuel de la personne seule investie de
 l’autorité parentale, y compris la part du treizième mois de salaire, n’excède
 pas 20 000 francs.
 
-Art. 75c162
+Art. 75c174
 
 Durée du droit
 (art. 4, al. 2, let. i, et. 31, al. 2, LPers)
@@ -3015,18 +3149,18 @@ c.
 
 3 Il n’est pas accordé en cas de congé non payé de l’employé ou du partenaire.
 
-160
+172
 
 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4397).
-161 RS 210
-162 Introduit par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
+173 RS 210
+174 Introduit par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 4397).
 
-41
+43
 
 172.220.111.3
-Art. 76163
+Art. 76175
 
 Conseil fédéral et administration fédérale
 
@@ -3061,11 +3195,11 @@ pour de justes motifs, avant que le tribunal ait rendu son jugement.
 Art. 78
 
 Versement d’indemnités
-(art. 19, al. 3 et 4, LPers)164
+(art. 19, al. 3 et 4, LPers)176
 
-1 Reçoivent l’indemnité visée à l’art. 19, al. 3, LPers:165
+1 Reçoivent l’indemnité visée à l’art. 19, al. 3, LPers:177
 
-a.166 les employés exerçant une profession de monopole et les employés occupant
+a.178 les employés exerçant une profession de monopole et les employés occupant
 une fonction très spécialisée;
 b.
 
@@ -3078,15 +3212,15 @@ s’ils ont plus de 50 ans.
 
 2 Les indemnités visées à l’art. 19, al. 4, LPers peuvent être versées lors de la résilia-
 
-tion du contrat de travail:167
+tion du contrat de travail:179
 
-163
-164
-165
-166
-167
+175
+176
+177
+178
+179
 
-42
+44
 
 a.
 
@@ -3149,48 +3283,46 @@ au personnel de la DDC.
 
 2bis Les indemnités visées aux al. 1 et 2 peuvent également être versées lorsque la
 
-cessation des rapports de travail intervient d’un commun accord.168
+cessation des rapports de travail intervient d’un commun accord.180
 3 Aucune indemnité n’est versée aux personnes:
 
 a.
 
 qui trouvent un emploi auprès d’un des employeurs définis à l’art. 3 LPers;
 
-b.169…
+b.181…
 c.
 
-dont le contrat de travail est résilié en application de l’art. 31.170
+dont le contrat de travail est résilié en application de l’art. 31.182
 
 4 Les personnes qui ont perçu l’indemnité visée aux al. 1 ou 2 et sont engagées par
 
 un des employeurs définis à l’art. 3 LPers dans l’année qui suit la résiliation de leur
-contrat de travail doivent restituer tout ou partie de l’indemnité.171
-5 …172
+contrat de travail doivent restituer tout ou partie de l’indemnité.183
+5 Si l’indemnité est allouée sous la forme d’un versement en tranches, le montant
 
-Art. 79173
+intégral doit avoir été versé au plus tard douze mois après la fin des rapports de
+travail.184
+Art. 79185
 
 Montant de l’indemnité
-(art. 19, al. 4bis et 5, let. a, LPers)174
+(art. 19, al. 4bis et 5, let. a, LPers)186
 
 1 L’indemnité visée à l’art. 78, al. 1, 2 et 2bis, représente au moins un salaire mensuel
-et au plus un salaire annuel.175
+et au plus un salaire annuel.187
 2 S’il y a résiliation pour le motif visé à l’art. 26, al. 1 ou s’il y a résiliation du con-
 
 trat de travail d’un secrétaire général selon l’art. 26, al. 3, le montant de l’indemnité
 représente un salaire annuel.
-3 Les
 
-indemnités accordées aux personnes visées à l’art. 2, al. 1, doivent être
-approuvées par le Conseil fédéral.176
-
-168
-169
-170
-171
-172
-173
-174
-175
+180
+181
+182
+183
+184
+185
+186
+187
 
 Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6417).
@@ -3199,8 +3331,8 @@ Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1e
 (RO 2009 6417).
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-Introduit par le ch. I de l’O du 22 déc. 2004 (RO 2005 3). Abrogé par le ch. I de l’O du
-1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
+Introduit par le ch. I de l’O du 22 déc. 2004 (RO 2005 3). Nouvelle teneur selon le ch. I
+de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2243).
 Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2005 3).
 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
@@ -3208,11 +3340,16 @@ Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6417).
 
-43
+45
 
 172.220.111.3
 
 Conseil fédéral et administration fédérale
+
+3 Les
+
+indemnités accordées aux personnes visées à l’art. 2, al. 1, doivent être
+approuvées par le Conseil fédéral.188
 
 4 Lors de la fixation des indemnités, il est tenu compte notamment de l’âge de
 
@@ -3221,14 +3358,26 @@ emploi auprès des unités administratives au sens de l’art. 1 et du délai de
 5 Le calcul des indemnités se fait en fonction des éléments du salaire assurable selon
 
 l’annexe 2 qui seraient perçus par l’employé le jour de l’échéance des indemnités.
-La prime de prestations n’est pas prise en compte.177
-6 et 7…178
+La prime de prestations n’est pas prise en compte.189
+6 et 7…190
 
-Art. 80179
+Art. 80191
+
+Réparation de dommages non couverts en raison de clauses
+d’exclusion
+
+1 Si un employé a subi un dommage, sans faute de sa part, dans le cadre de son
+
+activité professionnelle et que la réparation de ce dommage lui est refusée en raison
+des clauses d’exclusion d’une assurance complémentaire privée, il est dédommagé
+de la perte de prestations en découlant.
+2 Avant de prendre une décision, l’employeur consulte l’Administration fédérale des
+
+finances dans la mesure où la demande de dédommagement correspond à un montant supérieur à 5000 francs.
 
 Section 7
-Prestations de l’employeur en cas de transfert, d’affectation
-à l’étranger ou d’engagement dans des organisations internationales
+Prestations de l’employeur en cas de transfert, d’affectation à
+l’étranger ou d’engagement dans des organisations internationales
 Art. 81
 
 Indemnité pour inconvénients et indemnité de mobilité
@@ -3244,7 +3393,24 @@ de l’âge et de la durée du séjour à l’étranger.
 
 soumis à la discipline des transferts perçoit également cette indemnité lorsque son
 lieu de travail se trouve en Suisse.
+
+188
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+189 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+190 Abrogés par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
+191 Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+
+46
+
+Personnel de la Confédération. O
+
 Art. 82
+
+172.220.111.3
 
 Indemnité pour la couverture des frais
 (art. 18, al. 2, LPers)
@@ -3257,8 +3423,6 @@ Indemnité pour la couverture des frais
 résultant du séjour à l’étranger sont pris en compte dans une juste mesure.
 3 Les frais supplémentaires sont couverts notamment:
 
-176
-
 a.
 
 par dédommagement des frais;
@@ -3267,20 +3431,7 @@ b.
 
 par adaptation à la hausse au pouvoir d’achat du lieu d’affectation;
 
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-177 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-178 Abrogés par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
-179 Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
-
-44
-
-Personnel de la Confédération. O
-
 c.
-
-172.220.111.3
 
 par l’indemnité forfaitaire allouée pour le travail de relations publiques.
 
@@ -3309,8 +3460,8 @@ le taux de change officiel.
 du salaire, sur les allocations complétant l’allocation familiale visées à l’art. 51a, sur
 l’allocation pour assistance aux proches parents, sur les indemnités forfaitaires
 allouées pour le travail de relations publiques et sur l’indemnité de couverture des
-frais sur le lieu de travail.180
-3 …181
+frais sur le lieu de travail.192
+3 …193
 
 Art. 84
 
@@ -3323,7 +3474,21 @@ nationales est prise en compte dans la fixation du salaire et des autres prestat
 2 Les économies qui en résultent sont imputées sur les indemnités visées aux art. 81
 
 et 82.
+
+192
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+193 Introduit par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales,
+(RO 2008 145). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er janv. 2009
+(RO 2009 1137).
+
+47
+
+172.220.111.3
 Art. 85
+
+Conseil fédéral et administration fédérale
 
 Octroi de prêts
 (art. 18, al. 2, LPers)
@@ -3338,23 +3503,8 @@ Prestations en cas de maladie
 1 L’employeur prend en charge les coûts d’assurance supplémentaires occasionnés
 
 par le séjour à l’étranger de l’employé qui y a été envoyé, de son conjoint, de son
-
-180
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-181 Introduit par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales,
-(RO 2008 145). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er janv. 2009
-(RO 2009 1137).
-
-45
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 partenaire enregistré et de ceux de leurs enfants qui donnent droit à une allocation
-familiale.182
+familiale.194
 2 Le DFAE peut régler en accord avec le DFF, dans le cadre d’un contrat d’assu-
 
 rance collectif conclu auprès d’une caisse maladie reconnue, l’obligation de
@@ -3376,49 +3526,44 @@ Art. 88
 
 Prestations en cas d’engagement dans des organisations
 internationales
-(art. 17a LPers)183
+(art. 17a LPers)195
 
 1 Les prestations ci-après peuvent notamment être accordées au personnel afin de
 
 promouvoir son engagement dans des organisations internationales:
-a.184 octroi d’un congé payé, partiellement payé ou non payé de dix ans au maximum;
+a.196 octroi d’un congé payé, partiellement payé ou non payé de dix ans au maximum;
 b.
+
+194
 
 prise en charge des frais liés à l’engagement de l’employé dans l’organisation internationale, dans la mesure où il n’est pas dédommagé de ces frais
 par cette dernière.
 
-2 On entend par organisations internationales au sens de la présente disposition les
-
-bénéficiaires institutionnels au sens de l’art. 2, al. 1, let a, b, c, h, i, j, k, l et m, de la
-loi du 22 juin 2007 sur l’Etat hôte185 qui ont leur siège en Suisse ou à l’étranger.186
-3 …187
-
-182
-183
-184
-185
-186
-187
-
-46
-
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations
 familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+195 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+196 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-RS 192.12
-Introduit par le ch. 4 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte, en vigueur
-depuis le 1er janv. 2008 (RO 2007 6657).
-Introduit par le ch. I de l’O du 20 nov. 2013 (RO 2013 4397). Abrogé par le ch. I de l’O
-du 20 juin 2014, avec effet au 1er août 2014 (RO 2014 2171).
+
+48
 
 Personnel de la Confédération. O
 
 172.220.111.3
 
-Chapitre 4a188 Prévoyance professionnelle
+2 On entend par organisations internationales au sens de la présente disposition les
+
+bénéficiaires institutionnels au sens de l’art. 2, al. 1, let a, b, c, h, i, j, k, l et m, de la
+loi du 22 juin 2007 sur l’Etat hôte197 qui ont leur siège en Suisse ou à l’étranger.198
+3 A la fin de leur engagement dans des organisations internationales, les personnes
+
+visées à l’art. 2, al. 1, excepté les chefs de mission, sont employées dans la fonction
+qui était la leur avant leur mise en congé ou dans une autre fonction pouvant raisonnablement être exigée d’elles. Si cela n’est pas possible, les rapports de travail sont
+résiliés conformément à l’art. 10, al. 3, let. e, LPers et une indemnité de départ
+équivalant au maximum à un salaire annuel est versée.199
+
+Chapitre 4a200 Prévoyance professionnelle
 Section 1
 Salaire déterminant
 Art. 88a
@@ -3429,18 +3574,50 @@ Salaire assurable
 1 Sont assurés auprès de PUBLICA, dans le cadre des dispositions réglementaires, le
 
 salaire ainsi que les éléments du salaire selon l’annexe 2. Ne sont pas assurées les
-prestations de l’employeur selon les art. 81 à 83.189
+prestations de l’employeur selon les art. 81 à 83.201
 2 Si aucune compensation du renchérissement n’est versée à un employé en vertu de
 
 l’art. 52a, ou si le salaire de cet employé est réduit en vertu de l’art. 56, al. 2 et 3, le
 salaire assurable précédent reste inchangé jusqu’à ce que la compensation du
 renchérissement soit à nouveau versée ou que le droit au salaire en cas de maladie ou
-d’accident s’éteigne.190
-3 …191
+d’accident s’éteigne.202
+3 …203
 4 Lors de mesures en cas de restructuration ou de réorganisation selon l’art. 104, le
 
-salaire assurable est déterminé selon le plan social.192
+salaire assurable est déterminé selon le plan social.204
+
+197
+198
+199
+200
+201
+
+202
+203
+204
+
+RS 192.12
+Introduit par le ch. 4 de l’annexe à l’O du 7 décembre 2007 sur l’Etat hôte, en vigueur
+depuis le 1er janv. 2008 (RO 2007 6657).
+Introduit par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4397).
+Introduit par le ch. I de l’O du 15 juin 2007, en vigueur depuis le 1er juil. 2008
+(RO 2007 2871, 2008 577).
+Nouvelle teneur selon le ch. II 3 de l’O du 21 mai 2008 modifiant le droit fédéral à la
+suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
+1er juil. 2008 (RO 2008 2181).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+Abrogé par le ch. I de l’O du 20 juin 2014, avec effet au 1er août 2014 (RO 2014 2171).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+49
+
+172.220.111.3
 Art. 88b
+
+Conseil fédéral et administration fédérale
 
 Annonce
 (art. 32g, al. 5, LPers)
@@ -3459,31 +3636,7 @@ Participation au rachat
 
 L’autorité compétente en vertu de l’art. 2 peut participer au rachat réglementaire en
 le finançant par ses crédits de personnel si, lors d’un nouvel engagement, la prévoyance semble inadéquate au regard de l’importance de la fonction et des qualifications de la personne à engager.
-
-188
-189
-
-190
-191
-192
-
-Introduit par le ch. I de l’O du 15 juin 2007, en vigueur depuis le 1er juil. 2008
-(RO 2007 2871, 2008 577).
-Nouvelle teneur selon le ch. II 3 de l’O du 21 mai 2008 modifiant le droit fédéral à la
-suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
-1er juil. 2008 (RO 2008 2181).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-Abrogé par le ch. I de l’O du 20 juin 2014, avec effet au 1er août 2014 (RO 2014 2171).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-47
-
-172.220.111.3
 Art. 88d
-
-Conseil fédéral et administration fédérale
 
 Congé
 (art. 17 et art. 31, al. 5, LPers)
@@ -3505,12 +3658,26 @@ risques de décès et d’invalidité.
 4 Les cotisations dues par l’employé pendant son congé sont déduites de son salaire
 
 dès la reprise du travail.
-Art. 88dbis193 Maintien de la prévoyance après une réduction de salaire
+Art. 88dbis205 Maintien de la prévoyance après une réduction de salaire
 1 Lorsque le salaire assuré d’une personne employée est réduit de moitié au plus
+
 après l’âge de 58 ans, la prévoyance peut à sa demande être maintenue au niveau de
-la dernière couverture d’assurance (art. 33a LPP194); à cette fin la personne employée doit s’acquitter non seulement de ses propres cotisations d’épargne mais
+la dernière couverture d’assurance (art. 33a LPP206); à cette fin la personne employée doit s’acquitter non seulement de ses propres cotisations d’épargne mais
 également de celles de l’employeur et de la prime de risque sur la part du salaire
 assuré jusqu’alors correspondant à la réduction de salaire.
+
+205
+
+Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5793).
+206 RS 831.40
+
+50
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 2 Les adaptations salariales générales, notamment les augmentations de salaire en
 
 termes réels et les corrections globales de classification n’ont aucune incidence sur
@@ -3520,26 +3687,11 @@ les cotisations versées sur la part correspondant à la réduction de salaire.
 au sens de l’art. 2, cette dernière peut prendre à sa charge la moitié au plus des
 cotisations d’épargne et de la prime de risque destinées au maintien de la prévoyance, et en imputer les coûts au budget du personnel. Cette contribution peut être
 temporaire.
-Art. 88dter195 Maintien de la prévoyance après l’âge de 65 ans
+Art. 88dter207 Maintien de la prévoyance après l’âge de 65 ans
 Lorsque l’employeur et la personne employée conviennent de maintenir les relations
 de travail au-delà de l’âge de 65 ans, la prévoyance vieillesse de la personne
 employée peut être maintenue, à sa demande, jusqu’à la fin de son activité lucrative,
-
-193
-
-Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5793).
-194 RS 831.40
-195 Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5793).
-
-48
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
-mais au plus tard jusqu’à ce qu’elle ait atteint l’âge de 70 ans (art. 33 LPP196). Dans
+mais au plus tard jusqu’à ce qu’elle ait atteint l’âge de 70 ans (art. 33 LPP208). Dans
 ce cas, l’autorité compétente finance les cotisations d’épargne de l’employeur.
 Art. 88e
 
@@ -3548,7 +3700,7 @@ Invalidité professionnelle
 
 1 L’autorité compétente en vertu de l’art. 2 demande à PUBLICA de verser une
 
-prestation d’invalidité professionnelle à l’employé:197
+prestation d’invalidité professionnelle à l’employé:209
 a.
 
 s’il a atteint l’âge de 50 ans;
@@ -3559,9 +3711,9 @@ si le service médical constate, à la demande de l’autorité compétente en v
 d’exercer ou ne peut exercer que partiellement l’activité qu’il exerçait
 jusqu’alors ou une autre activité pouvant raisonnablement être exigée de lui;
 
-c.198 si une décision de l’office AI compétent excluant le droit à une rente ou ne
+c.210 si une décision de l’office AI compétent excluant le droit à une rente ou ne
 prévoyant qu’une rente partielle en vertu de la loi fédérale du 19 juin 1959
-sur l’assurance-invalidité (LAI)199 est entrée en force;
+sur l’assurance-invalidité (LAI)211 est entrée en force;
 d.
 
 si les mesures de réadaptation au sens de l’art. 11a n’ont pas eu d’effet, sans
@@ -3571,39 +3723,17 @@ qu’il y ait faute de l’employé.
 
 et leur montant sont fixés dans le Règlement de prévoyance du 15 juin 2007 pour les
 personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la
-Confédération (RPEC)200.
-3 En accord avec le DFF, le DDPS peut s’écarter de l’âge fixé à l’al. 1, let. a, pour
+Confédération (RPEC)212.
 
-les employés du service vol.
-Art. 88f201
+207
+208
+209
+210
+211
+212
 
-Participation de l’employeur au financement de la rente transitoire
-(art. 32k LPers)
-
-1 L’employeur participe au financement de la rente transitoire si l’employé:
-
-196
-197
-198
-199
-200
-201
-
-a.
-
-prend à titre volontaire une retraite anticipée complète ou partielle;
-
-b.
-
-a été employé, immédiatement avant sa retraite anticipée, pendant au moins
-cinq ans auprès d’employeurs selon l’art. 2, al. 1, let. b, f ou g, LPers ou au
-sein d’unités administratives selon l’art. 1; et qu’il
-
-c.
-
-demande le versement d’une rente transitoire complète ou d’une demi-rente
-transitoire.
-
+Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5793).
 RS 831.40
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
@@ -3611,14 +3741,34 @@ Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1e
 (RO 2013 1515).
 RS 831.20
 RS 172.220.141
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2171).
 
-49
+51
 
 172.220.111.3
 
 Conseil fédéral et administration fédérale
+
+3 En accord avec le DFF, le DDPS peut s’écarter de l’âge fixé à l’al. 1, let. a, pour
+
+les employés du service vol.
+Art. 88f213
+
+Participation de l’employeur au financement de la rente transitoire
+(art. 32k LPers)
+
+1 L’employeur participe au financement de la rente transitoire si l’employé:
+
+a.
+
+prend à titre volontaire une retraite anticipée complète ou partielle;
+
+b.214 a été employé, immédiatement avant sa retraite anticipée, pendant au moins
+cinq ans auprès d’employeurs selon l’art. 2, al. 1, let. f ou g, LPers ou au
+sein d’unités administratives selon l’art. 1; et qu’il
+c.
+
+demande le versement d’une rente transitoire complète ou d’une demi-rente
+transitoire.
 
 2 Le montant maximal de la rente transitoire complète correspond à la rente simple
 
@@ -3628,12 +3778,13 @@ maximale de vieillesse de l’AVS.
 calcul des coûts actuariels d’une rente transitoire tient compte du nombre
 d’années de travail, du taux d’occupation moyen pendant ces années de travail et du
 pourcentage de la rente de vieillesse réglementaire à percevoir.
-4 Les rapports de travail exercés auprès d’employeurs selon l’art. 2, al. 1, let. b, f et
+4 Les rapports de travail exercés auprès d’employeurs selon l’art. 2, al. 1, let. f et g,
 
-g, LPers ainsi qu’au sein d’unités administratives selon l’art. 1 sont pris en compte
-pour le calcul du nombre d’années de travail et du degré d’occupation moyen, pourautant qu’ils n’aient pas été interrompus pendant plus de trois ans. Les années de
+LPers ainsi qu’au sein d’unités administratives selon l’art. 1 sont pris en compte
+pour le calcul du nombre d’années de travail et du degré d’occupation moyen, pour
+autant qu’ils n’aient pas été interrompus pendant plus de trois ans. Les années de
 travail entamées sont retenues comme années entières après achèvement du sixième
-mois. La période d’apprentissage au sens de la législation sur la formation professionnelle et les stages qui y sont liés ne sont pas pris en compte.
+mois. La période d’apprentissage au sens de la législation sur la formation professionnelle et les stages qui y sont liés ne sont pas pris en compte.215
 5 La participation en pourcentage de l’employeur au financement de la rente transi-
 
 toire est réglée à l’annexe 1. En cas de retraite anticipée après l’âge de 62 ans révolus, elle est réduite d’un vingt-cinquième par année manquante jusqu’à la 25e année
@@ -3643,39 +3794,34 @@ de travail révolue.
 avant sa retraite anticipée examine si les conditions d’octroi d’une rente transitoire
 sont remplies et calcule le degré d’occupation moyen de l’employé.
 
-Section 3
+213
 
-…
+Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2171).
+214 Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+215 Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
 
-Art. 88g à 88j202
-
-Section 4203
-Organes paritaires de la surveillance fédérale des
-marchés financiers et de la caisse de pensions du personnel du
-Ministère public204
-Art. 88k
-1 L’Autorité fédérale de surveillance des marchés financiers règle la composition, la
-
-procédure d’élection et l’organisation de l’organe paritaire de sa caisse de prévoyance.205
-202
-
-Abrogés par l’art. 7 de l’O du 20 fév. 2013 sur la retraite des membres des catégories
-particulières de personnel, avec effet au 1er juil. 2013 (RO 2013 771). Voir toutefois les
-disp. trans. à l’art. 8 de cette O.
-203 Introduite par le ch. II 3 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite du
-changement de régime de prévoyance de PUBLICA, en vigueur depuis le 1er juin 2008
-(RO 2008 2181).
-204 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5793).
-205 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-50
+52
 
 Personnel de la Confédération. O
 
+Section 3
+
 172.220.111.3
 
+…
+
+Art. 88g à 88j216
+
+Section 4217
+Organes paritaires de la surveillance fédérale des marchés financiers et
+de la caisse de pensions du personnel du Ministère public218
+Art. 88k
+1 L’Autorité fédérale de surveillance des marchés financiers règle la composition, la
+
+procédure d’élection et l’organisation de l’organe paritaire de sa caisse de prévoyance.219
 2 Seules peuvent être élues membres de l’organe paritaire des personnes compé-
 
 tentes et aptes à exercer leur tâche de gestion. Dans la mesure du possible, les sexes
@@ -3683,7 +3829,7 @@ et les langues officielles doivent être représentés équitablement.
 3 Les indemnités versées aux membres de l’organe paritaire sont fixées par la Com-
 
 mission de la caisse de PUBLICA.
-Art. 88l206
+Art. 88l220
 
 Chapitre 5
 
@@ -3696,7 +3842,34 @@ Lieu de domicile
 
 Les départements peuvent, après entente avec le DFF, imposer à certaines catégories
 de personnel de résider dans un lieu déterminé dans la mesure où les besoins du service l’exigent.
+
+216
+
+217
+
+218
+219
+220
+
+Abrogés par l’art. 7 de l’O du 20 fév. 2013 sur la retraite des membres des catégories
+particulières de personnel, avec effet au 1er juil. 2013 (RO 2013 771). Voir toutefois les
+disp. trans. à l’art. 8 de cette O.
+Introduite par le ch. II 3 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite du
+changement de régime de prévoyance de PUBLICA, en vigueur depuis le 1er juin 2008
+(RO 2008 2181).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5793).
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Introduit par le ch. I de l’O du 24 nov. 2010 (RO 2010 5793). Abrogé par le ch. I de l’O
+du 20 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4397).
+
+53
+
+172.220.111.3
 Art. 90
+
+Conseil fédéral et administration fédérale
 
 Logement de service
 (art. 21, al. 1, let. b, LPers)
@@ -3706,7 +3879,7 @@ Logement de service
 au montant à payer à ce titre.
 2 Les départements fixent les modalités dans leur domaine d’activité.
 
-Art. 91207
+Art. 91221
 
 Activité accessoire
 (art. 23 LPers)
@@ -3717,10 +3890,10 @@ tés rétribuées qu’ils exercent en dehors de leurs rapports de travail.
 1bis Les
 
 activités non rétribuées doivent être annoncées si le risque de conflit
-d’intérêts ne peut être exclu.208
+d’intérêts ne peut être exclu.222
 2 Les charges et les activités au sens des al. 1 et 1bis requièrent une autorisation si
 
-elles:209
+elles:223
 a.
 
 mobilisent l’employé dans une mesure susceptible de compromettre ses
@@ -3730,27 +3903,10 @@ b.
 
 risquent, de par leur nature, de générer un conflit avec les intérêts du service.
 
-206
-
-Introduit par le ch. I de l’O du 24 nov. 2010 (RO 2010 5793). Abrogé par le ch. I de l’O
-du 20 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 4397).
-207 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6417).
-208 Introduit par le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
-(RO 2012 4483).
-209 Nouvelle teneur selon le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
-(RO 2012 4483).
-
-51
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 3 Si tout risque de conflit d’intérêt ne peut pas être écarté dans le cas particulier,
+
 l’autorisation est refusée. Des conflits d’intérêt peuvent notamment survenir en
 rapport avec les activités suivantes:
-
 a.
 
 conseil ou représentation de tiers pour des affaires qui font partie des tâches
@@ -3770,7 +3926,23 @@ activités au DFAE. Celui-ci règle les modalités.
 
 engagés dans une représentation suisse à l’étranger, une obligation d’annonce et
 d’autorisation pour les activités rétribuées.
+
+221
+
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6417).
+222 Introduit par le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
+(RO 2012 4483).
+223 Nouvelle teneur selon le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
+(RO 2012 4483).
+
+54
+
+Personnel de la Confédération. O
+
 Art. 92
+
+172.220.111.3
 
 Obligation de remettre le revenu à la Confédération
 (art. 21, al. 2, LPers)
@@ -3781,7 +3953,7 @@ travail conclu avec la Confédération doivent verser à celle-ci le revenu obte
 cette activité si la somme de ce dernier et du salaire excède au cours d’une année
 civile 110 % du montant maximal de la classe de salaire fixée dans le contrat de
 travail. Ils doivent fournir toutes les indications requises à l’autorité compétente en
-vertu de l’art. 2.210
+vertu de l’art. 2.224
 2 Si l’activité exercée au profit de tiers sert des intérêts importants de la Confédéra-
 
 tion, l’employé peut être dispensé entièrement ou partiellement de l’obligation de
@@ -3789,7 +3961,7 @@ remettre le revenu à la Confédération.
 3 Le DFF définit le revenu à prendre en compte et règle le mode de remise de ce
 
 revenu.
-Art. 93211
+Art. 93225
 
 Acceptation de dons et d’autres avantages
 (art. 21, al. 3, LPers)
@@ -3803,19 +3975,6 @@ n’excède pas 200 francs.
 
 l’interdiction d’accepter des avantages de faible importance conformes aux usages
 sociaux:
-210
-
-Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
-salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
-211 Nouvelle teneur selon le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
-(RO 2012 4483).
-
-52
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
 a.
 
 si l’avantage est offert par:
@@ -3836,7 +3995,20 @@ Confédération.
 4 En cas de doute, l’employé examine avec son supérieur si les avantages peuvent
 
 être acceptés ou non.
-Art. 93a212
+
+224
+
+Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
+225 Nouvelle teneur selon le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
+(RO 2012 4483).
+
+55
+
+172.220.111.3
+Art. 93a226
+
+Conseil fédéral et administration fédérale
 
 Invitation
 (art. 21, al. 3, LPers)
@@ -3875,26 +4047,13 @@ d’instructions.
 2 L’obligation de garder le secret de fonction et le secret professionnel subsiste après
 
 la fin des rapports de travail.
-
-212
-
-Introduit par le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
-(RO 2012 4483).
-
-53
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 3 L’employé ne peut déposer en justice ni comme partie, ni comme témoin ou
 
 expert, sur des constatations en rapport avec ses tâches, faites en raison de ces dernières ou dans l’exercice de ses fonctions, qu’avec l’autorisation écrite de l’autorité
 compétente en vertu de l’art. 2.
-4 L’art. 47bis de la loi du 23 mars 1962 sur les rapports entre les conseils213 est
+4 L’art. 156 de la loi du 13 décembre 2002 sur le Parlement227 est réservé.228
 
-réservé.
-Art. 94a214
+Art. 94a229
 
 Récusation
 (art. 20 LPers)
@@ -3904,6 +4063,22 @@ Récusation
 risquent d’être partiaux pour d’autres motifs. L’apparence de partialité suffit à
 motiver la récusation.
 2 Sont réputés être des motifs de partialité notamment:
+
+226
+
+Introduit par le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
+(RO 2012 4483).
+227 RS 171.10
+228 Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+229 Introduit par le ch. I de l’O du 27 nov. 2009 (RO 2009 6417). Nouvelle teneur selon le
+ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012 (RO 2012 4483).
+
+56
+
+Personnel de la Confédération. O
+
+172.220.111.3
 
 a.
 
@@ -3920,8 +4095,8 @@ par celui-ci.
 partialité. En cas de doute, il appartient au supérieur de décider de la récusation.
 4 Les employés qui doivent prendre ou préparer une décision sont soumis à l’art. 10
 
-de la loi fédérale du 20 décembre 1968 sur la procédure administrative215.
-Art. 94b216
+de la loi fédérale du 20 décembre 1968 sur la procédure administrative230.
+Art. 94b231
 
 Indépendance
 (art. 23 LPers)
@@ -3929,34 +4104,11 @@ Indépendance
 Les unités administratives qui prennent ou préparent des décisions dans les domaines de la surveillance, de la taxation ou de l’adjudication ou des décisions de portée
 comparable peuvent convenir, lors de la conclusion du contrat de travail avec des
 employés exerçant la fonction de secrétaire général, de directeur, de directeur suppléant ou de sous-directeur, ainsi qu’avec les autres membres de la direction, que ces
-213
-
-[RO 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 ch. II 1,
-1978 688 art. 88 ch. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 app. ch. 1,
-1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 annexe ch. I 2868,
-1997 753 ch. II 760 art. 1 2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8,
-1999 468, 2000 273 2093, 2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119.
-RO 2003 3543 annexe ch. I 3]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement
-(RS 171.10).
-214 Introduit par le ch. I de l’O du 27 nov. 2009 (RO 2009 6417). Nouvelle teneur selon le
-ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012 (RO 2012 4483).
-215 RS 172.021
-216 Anciennement art. 94a al. 2. Introduit par le ch. I de l’O du 15 août 2012
-(RO 2012 4483). Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis
-le 1er juil. 2013 (RO 2013 1515).
-
-54
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
 employés n’ont pas le droit, pendant au maximum deux ans après la fin de leurs
 rapports de travail, d’exercer une activité pour un autre employeur ou mandant qui,
 au cours des deux années ayant précédé la résiliation des rapports de travail, a été
 concerné de manière déterminante par une des décisions mentionnées.
-Art. 94c217
+Art. 94c232
 
 Opérations pour compte propre
 (art. 20 LPers)
@@ -3980,14 +4132,29 @@ b.
 
 que l’employé organise pour des proches; ou
 
+230
+231
+
+RS 172.021
+Anciennement art. 94a al. 2. Introduit par le ch. I de l’O du 15 août 2012
+(RO 2012 4483). Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis
+le 1er juil. 2013 (RO 2013 1515).
+232 Introduit par le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
+(RO 2012 4483).
+
+57
+
+172.220.111.3
 c.
+
+Conseil fédéral et administration fédérale
 
 que l’employé fait réaliser par un tiers, notamment pour cacher sa propre
 identité.
 
 4 Les dispositions du droit boursier et du droit pénal demeurent réservées.
 
-Art. 94d218
+Art. 94d233
 
 Concrétisation des obligations de comportement
 (art. 20 LPers)
@@ -4017,19 +4184,7 @@ b.
 
 quittent leur pays de résidence;
 
-217
-
-Introduit par le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
-(RO 2012 4483).
-218 Introduit par le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
-(RO 2012 4483).
-
-55
-
-172.220.111.3
 c.
-
-Conseil fédéral et administration fédérale
 
 publient des textes et font des déclarations publiques.
 
@@ -4039,7 +4194,7 @@ pays où il travaille.
 3 Le DFAE peut prévoir, à l’intention des personnes accompagnant des employés
 
 engagés dans une représentation suisse à l’étranger, une obligation d’annonce et
-d’autorisation pour les charges publiques.219
+d’autorisation pour les charges publiques.234
 Art. 96
 
 Privation du droit de grève
@@ -4048,6 +4203,9 @@ Privation du droit de grève
 L’exercice du droit de grève est interdit aux membres des catégories de personnel ciaprès qui remplissent des tâches essentielles pour la protection de la sécurité de
 l’Etat, la sauvegarde d’intérêts importants commandés par les relations extérieures
 ou pour la garantie de l’approvisionnement du pays en biens et services vitaux:
+
+233
+
 a.
 
 membres des états-majors de conduite civils et militaires des départements;
@@ -4065,14 +4223,25 @@ d.
 
 corps des gardes-frontière et personnel civil des douanes;
 
-e.220 les membres de l’escadre de surveillance, du personnel militaire de la sécurité de la navigation aérienne et de la formation professionnelle de la sécurité
+Introduit par le ch. I de l’O du 15 août 2012, en vigueur depuis le 15 sept. 2012
+(RO 2012 4483).
+234 Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6417).
+
+58
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
+e.235 les membres de l’escadre de surveillance, du personnel militaire de la sécurité de la navigation aérienne et de la formation professionnelle de la sécurité
 militaire.
 
 Chapitre 6
 
 Manquements aux obligations professionnelles
 
-Art. 97221
+Art. 97236
 Art. 98
 
 Enquête disciplinaire
@@ -4083,24 +4252,7 @@ Enquête disciplinaire
 personne qui en sera chargée. L’enquête peut être confiée à des personnes extérieures à l’administration fédérale.
 2 La procédure disciplinaire de première instance est régie par la loi fédérale du
 
-20 décembre 1968 sur la procédure administrative222.
-
-219
-
-Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6417).
-220 Nouvelle teneur selon le ch. II 1 de l’O du 5 déc. 2003 sur l’abrogation et la mod. d’O en
-relation avec la nouvelle réglementation du personnel militaire, en vigueur depuis le
-1er janv. 2004 (RO 2003 5011).
-221 Abrogé par le ch. II de l’O du 10 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5251).
-222 RS 172.021
-
-56
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
+20 décembre 1968 sur la procédure administrative237.
 3 L’enquête disciplinaire cesse automatiquement dès lors que les rapports de travail
 
 prennent fin.
@@ -4122,7 +4274,7 @@ a.
 
 avertissement;
 
-b.223 …
+b.238 …
 c.
 
 changement du domaine d’activité.
@@ -4133,6 +4285,21 @@ prises contre l’employé qui a manqué à ses obligations professionnelles int
 a.
 
 réduction du salaire de 10 % au maximum pendant 1 année au plus;
+
+235
+
+Nouvelle teneur selon le ch. II 1 de l’O du 5 déc. 2003 sur l’abrogation et la mod. d’O en
+relation avec la nouvelle réglementation du personnel militaire, en vigueur depuis le
+1er janv. 2004 (RO 2003 5011).
+236 Abrogé par le ch. II de l’O du 10 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5251).
+237 RS 172.021
+238 Abrogée par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
+
+59
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
 
 b.
 
@@ -4166,20 +4333,8 @@ Responsabilité des employés
 
 La responsabilité des employés qui ont causé un dommage à la Confédération ou à
 un tiers et la procédure visant à fixer ce dommage sont régies par la loi du 14 mars
-1958 sur la responsabilité224.
-
-223
-224
-
-Abrogée par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
-RS 170.32
-
-57
-
-172.220.111.3
+1958 sur la responsabilité239.
 Art. 102
-
-Conseil fédéral et administration fédérale
 
 Responsabilité pénale
 (art. 25 LPers)
@@ -4190,16 +4345,23 @@ une infraction aux législations pénales fédérale ou cantonales, les départe
 transmettent le dossier de l’enquête et les procès-verbaux d’interrogatoire au Ministère public de la Confédération.
 2 L’ouverture d’une procédure pénale contre l’employé est régie par l’art. 7 de
 
-l’ordonnance du 30 décembre 1958 de la loi sur la responsabilité225.
+l’ordonnance du 30 décembre 1958 de la loi sur la responsabilité240.
 Art. 103
 
 Suspension
-(art. 25 LPers)226
+(art. 25 LPers)241
 
 1 Si l’exécution correcte des tâches est compromise, l’autorité compétente en vertu
 
 de l’art. 2 peut immédiatement, à titre préventif, prononcer la suspension de
 l’employé ou lui attribuer une autre fonction:
+
+239
+240
+241
+
+60
+
 a.
 
 lorsque des événements graves susceptibles de justifier une mesure pénale
@@ -4213,38 +4375,33 @@ c.
 
 lorsqu’une procédure en cours est entravée.
 
+RS 170.32
+RS 170.321
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 2 En outre, l’autorité compétente peut réduire ou supprimer le salaire et d’autres
 
 prestations versées à l’employé.
-Art. 103a227
+Art. 103a242
 
 Suspension après résiliation des rapports de travail
 (art. 25 LPers)
 
 1 Si les rapports de travail sont résiliés par l’autorité compétente, celle-ci peut pro-
 
-noncer la suspension de l’employé si la confiance nécessaire n’est plus garantie.
+noncer la suspension de l’employé pendant le délai de congé fixé à l’art. 30a si la
+confiance nécessaire n’est plus garantie.243
 2 L’employé
 
 doit déclarer tout revenu de remplacement perçu auprès d’autres
 employeurs ou mandants. Ce revenu est déduit de son salaire.
 
-225
-226
-
-RS 170.321
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-227 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-58
-
-Personnel de la Confédération. O
-
-172.220.111.3
-
-Chapitre 7228
+Chapitre 7244
 Mesures et prestations de l’employeur dans des cas particuliers
 Section 1
 Restructurations et réorganisations
@@ -4278,6 +4435,21 @@ Autre travail réputé raisonnablement exigible
 1 Un travail au sein de l’administration fédérale peut raisonnablement être exigé
 
 d’un employé si:
+242
+
+Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+243 Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+244 Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2171).
+
+61
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
 a.
 
 la classe de salaire qui lui est attribuée est inférieure de trois classes au
@@ -4288,7 +4460,7 @@ b.
 la durée du trajet aller-retour entre le domicile et le lieu de travail au moyen
 des transports publics n’excède pas quatre heures au total; et si
 
-c.229 après la période d’introduction et compte tenu de sa formation, de sa langue
+c.245 après la période d’introduction et compte tenu de sa formation, de sa langue
 et de son âge, l’employé est en mesure d’atteindre les objectifs fixés en
 matière de prestations et de comportement à un niveau correspondant à
 l’échelon d’évaluation 3.
@@ -4297,19 +4469,6 @@ l’échelon d’évaluation 3.
 raisonnablement être exigé pour les employés ayant 55 ans révolus et dont le poste
 est rangé dans la classe de salaire 24 ou dans une classe supérieure si la nouvelle
 classe de salaire est inférieure de cinq classes au maximum par rapport à la précédente.
-228
-
-Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2171).
-229 Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3403).
-
-59
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 3 Un
 
 travail à l’extérieur de l’administration fédérale peut raisonnablement être
@@ -4348,6 +4507,18 @@ Affectation à un autre poste au sein de l’administration fédérale
 
 rale, elle reste employée par l’unité administrative actuelle pendant trois mois après
 avoir pris ce poste et figure sur la liste des salaires de celle-ci.
+
+245
+
+62
+
+Nouvelle teneur selon le ch. I de l’O du 15 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3403).
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 2 Si, à l’expiration des trois mois, la nouvelle unité administrative reprend la personne placée, elle conclut avec cette dernière un nouveau contrat de travail. L’ancien
 contrat de travail est résilié.
 3 Si, à l’expiration des trois mois, la personne placée n’obtient pas de nouveau
@@ -4369,13 +4540,7 @@ LPers.
 
 six mois ayant suivi la signature de l’accord, l’employeur résilie le contrat de travail
 en vertu de l’art. 10, al. 3, let. e, LPers.
-60
-
-Personnel de la Confédération. O
-
 Art. 104f
-
-172.220.111.3
 
 Financement
 
@@ -4420,6 +4585,11 @@ c.
 
 s’il n’est pas nécessaire de supprimer le poste d’une personne plus jeune du
 fait de son départ à la retraite.
+63
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
 
 3 Si l’employé a entre 60 et 62 ans à la date de sa retraite anticipée, il perçoit la rente
 
@@ -4449,12 +4619,6 @@ b.
 
 un service de placement externe;
 
-61
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 c.
 
 une participation temporaire aux frais de déplacement entre le domicile et le
@@ -4478,12 +4642,12 @@ participation aux coûts de maintien de la prévoyance selon l’art. 88dbis, al
 b.
 
 participation au rachat visant à augmenter la rente de vieillesse au sens de
-l’art. 32a RPEC230;
+l’art. 32a RPEC246;
 
 c.
 
 prise en charge complète ou partielle des cotisations sur le revenu tiré des
-rentes selon l’art. 28 du règlement du 31 octobre 1947 sur l’assurancevieillesse et survivants231, mais au plus tard jusqu’à l’âge de la retraite AVS;
+rentes selon l’art. 28 du règlement du 31 octobre 1947 sur l’assurancevieillesse et survivants247, mais au plus tard jusqu’à l’âge de la retraite AVS;
 
 d.
 
@@ -4498,13 +4662,25 @@ Financement
 selon le plan social par le biais du budget.
 2 L’al. 1 ne s’applique pas au DDPS.
 
+246
+247
+
+64
+
+RS 172.220.141.1
+RS 831.101
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 Section 2
-Prestations de l’employeur pour assurer la protection sociale
-du personnel
+Prestations de l’employeur pour assurer la protection sociale du
+personnel
 Art. 106
 
-Prestations en cas de résiliation d’un commun accord des rapports
-de travail
+Prestations en cas de résiliation d’un commun accord des rapports de
+travail
 (art. 19, al. 3, et 31, al. 5, LPers)
 
 1 L’employeur peut également fournir à l’employé âgé de 60 ans révolus les presta-
@@ -4521,11 +4697,6 @@ s’il n’existe pas de motif de résiliation selon l’art. 10, al. 3 ou 4, LP
 
 2 Des raisons d’exploitation ou de politique du personnel existent notamment si:
 
-230
-231
-
-62
-
 a.
 
 les conditions d’application du plan social ne sont pas remplies;
@@ -4537,14 +4708,8 @@ la suppression du poste est prévue;
 c.
 
 le règlement durable de la succession de l’employé l’exige;
-RS 172.220.141.1
-RS 831.101
-
-Personnel de la Confédération. O
 
 d.
-
-172.220.111.3
 
 l’initiation à une nouvelle technique, une nouvelle organisation ou un nouveau processus ne semble plus rationnelle, pour des raisons objectives ou
 personnelles.
@@ -4573,12 +4738,24 @@ Partenariat social
 
 règlement des questions relatives au personnel, notamment en cas de restructuration
 ou de réorganisation, ces derniers doivent recevoir suffisamment tôt toutes les
-informations nécessaires; au besoin, des négociations sont menées avec eux.232
+informations nécessaires; au besoin, des négociations sont menées avec eux.248
+
+248
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+65
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
 3 Le chef du DFF signe à intervalles réguliers avec les associations du personnel
 
 fédéral reconnues, dans le cadre défini par les directives du Conseil fédéral, une
 déclaration d’intention relative à la collaboration et aux objectifs en matière de
-politique du personnel; cette déclaration est portée à la connaissance du personnel.233
+politique du personnel; cette déclaration est portée à la connaissance du personnel.249
 4 Le DFF est le partenaire social des associations de personnel reconnues lorsque
 
 toute l’administration fédérale ou plusieurs parties de celles-ci sont concernées.
@@ -4596,20 +4773,6 @@ Comité de suivi des partenaires sociaux
 des partenaires sociaux qui a qualité d’organe consultatif. Les tâches, l’organisation
 et la composition de ce comité font l’objet de la déclaration d’intention périodique
 visée à l’art. 107, al. 3.
-
-232
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-233 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-63
-
-172.220.111.3
-
-Conseil fédéral et administration fédérale
-
 2 Le comité de suivi assure en particulier l’accompagnement des entretiens avec les
 
 collaborateurs, de l’évaluation personnelle et de la rémunération.
@@ -4619,7 +4782,7 @@ fonctions et toutes les classes. Sont considérées comme des données impersonn
 les observations d’ordre général rendues anonymes qui concernent l’application des
 dispositions sur l’entretien avec le collaborateur, sur l’évaluation personnelle et sur
 la rémunération.
-4 …234
+4 …250
 5 Le comité de suivi peut instituer un comité paritaire pour le traitement des cas par-
 
 ticuliers. Ce comité peut comprendre des personnes qui ne font pas partie du comité
@@ -4636,16 +4799,25 @@ personnel peuvent être créées afin d’encourager la collaboration entre la d
 l’unité administrative et le personnel.
 2 Les départements déterminent la procédure d’élection. Ils peuvent déléguer cette
 
-compétence aux offices ou aux unités d’organisation assimilables aux offices.235
+compétence aux offices ou aux unités d’organisation assimilables aux offices.251
+
+249
+
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+250 Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
+251 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+
+66
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 3 Les commissions du personnel émettent un avis à l’intention des organes de direc-
 
 tion au sujet:
-
-234
-235
-
-64
-
 a.
 
 des questions générales relatives au personnel de l’unité administrative;
@@ -4658,28 +4830,20 @@ c.
 
 des propositions relatives aux questions de santé et de formation.
 
-Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 2013 1515).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-
-Personnel de la Confédération. O
-
 Chapitre 9
 
-172.220.111.3
+Prescription252
 
-Prescription236
-
-Art. 110237
-Art. 111238
-Art. 112239
+Art. 110253
+Art. 111254
+Art. 112255
 Art. 113
 
-…240
+…256
 (art. 34 LPers)
 
 Les délais de prescription pour des prétentions qui résultent des rapports de travail
-sont réglés conformément aux art. 127 et 128 CO241.
+sont réglés conformément aux art. 127 et 128 CO257.
 
 Chapitre 10 Dispositions d’exécution
 Art. 114
@@ -4695,7 +4859,16 @@ l’application des art. 81 à 88.
 2 Le DFAE peut, en accord avec le DFF, édicter des dispositions dérogatoires appli-
 
 cables au personnel soumis à la discipline des transferts et au personnel affecté à
-l’étranger, dans les domaines suivants:242
+l’étranger, dans les domaines suivants:258
+
+252
+253
+254
+255
+256
+257
+258
+
 a.
 
 art. 15 à 17: entretien avec le collaborateur et évaluation personnelle;
@@ -4703,33 +4876,6 @@ art. 15 à 17: entretien avec le collaborateur et évaluation personnelle;
 b.
 
 art. 38: salaire du personnel à temps partiel;
-
-c.
-
-art. 39: évolution du salaire;
-
-d.
-
-art. 43: indemnité de résidence;
-
-e.
-
-art. 44: compensation du renchérissement;
-
-f.
-
-art. 46: prime de fonction;
-
-g.243 art. 49: prime de prestations;
-
-236
-237
-238
-239
-240
-241
-242
-243
 
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
@@ -4741,19 +4887,34 @@ Abrogé par le ch. I de l’O du 1er mai 2013, avec effet au 1er juil. 2013 (RO 
 RS 220
 Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
-salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
 
-65
+67
 
 172.220.111.3
-h.
+c.
+
+art. 39: évolution du salaire;
+
+d.
+
+art. 43: indemnité de résidence;
 
 Conseil fédéral et administration fédérale
 
+e.
+
+art. 44: compensation du renchérissement;
+
+f.
+
+art. 46: prime de fonction;
+
+g.259 art. 49: prime de prestations;
+h.
+
 art. 52: évaluation de la fonction;
 
-hbis.244 art. 52a: affectation de la fonction à une classe de salaire inférieure;
+hbis.260 art. 52a: affectation de la fonction à une classe de salaire inférieure;
 i.
 
 art. 53: organes chargés de l’évaluation de la fonction;
@@ -4766,7 +4927,7 @@ k.
 
 art. 64: temps de travail
 
-kbis.245 art. 64a: horaire de travail fondé sur la confiance.
+kbis.261 art. 64a: horaire de travail fondé sur la confiance.
 l.
 
 art. 65: heures d’appoint et heures supplémentaires;
@@ -4780,34 +4941,29 @@ o.
 
 art. 68: congés;
 
-obis.246 art. 75a, al. 2: accueil extrafamilial des enfants;
-oter.247 art. 75b: droit au remboursement des coûts de l’accueil extrafamilial des
+obis.262 art. 75a, al. 2: accueil extrafamilial des enfants;
+oter.263 art. 75b: droit au remboursement des coûts de l’accueil extrafamilial des
 enfants;
-p.248 art. 78, al. 2, let. k: versement d’indemnités au personnel de la DDC;
-q.249 art. 78, al. 2bis: indemnités au personnel de la DDC pour cessation des rapports de travail intervenue d’un commun accord;
-r. et s.250 …
+p.264 art. 78, al. 2, let. k: versement d’indemnités au personnel de la DDC;
+q.265 art. 78, al. 2bis: indemnités au personnel de la DDC pour cessation des rapports de travail intervenue d’un commun accord;
+r. et s.266 …
 3 La situation personnelle du personnel envoyé à l’étranger est prise en compte dans
 
 la détermination du montant de l’indemnité et dans la définition des mesures visées
 aux art. 63 et 81 à 88. Dans ses dispositions d’exécution le DFAE détermine, en
-accord avec le DFF, si et dans quelle mesure il y a lieu de prendre en considération
-des personnes accompagnantes autres que les membres de la famille; il fixe les
-modalités.
-4 Le DFAE édicte, en accord avec le DFF, des dispositions relatives à l’indexation
+259
+260
+261
+262
+263
+264
+265
+266
 
-des lieux d’affectation selon le degré de difficulté des conditions de vie, la ville de
-Berne servant de référence avec 100 points d’indice, et désigne les lieux d’affectation où les conditions de vie sont très difficiles.251
-244
-245
-246
-247
-248
-249
-250
-251
+68
 
-66
-
+Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
 Anciennement let. r. Introduite par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2005 3).
 Anciennement let. s. Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le
@@ -4822,20 +4978,25 @@ Nouvelle teneur selon le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1e
 (RO 2013 1515).
 Abrogées par le ch. I de l’O du 24 nov. 2010, avec effet au 1er janv. 2011
 (RO 2010 5793).
-Introduit par le ch. 7 de l’O du 20 fév. 2013 sur la retraite des membres des catégories
-particulières de personnel, en vigueur depuis le 1er juil. 2013 (RO 2013 771).
 
 Personnel de la Confédération. O
 
-Art. 115
-
 172.220.111.3
+
+accord avec le DFF, si et dans quelle mesure il y a lieu de prendre en considération
+des personnes accompagnantes autres que les membres de la famille; il fixe les
+modalités.
+4 Le DFAE édicte, en accord avec le DFF, des dispositions relatives à l’indexation
+
+des lieux d’affectation selon le degré de difficulté des conditions de vie, la ville de
+Berne servant de référence avec 100 points d’indice, et désigne les lieux d’affectation où les conditions de vie sont très difficiles.267
+Art. 115
 
 Département fédéral de la défense, de la protection de la population
 et des sports (DDPS)
 (art. 37 LPers)
 
-Le DDPS peut, en accord avec le DFF, édicter des dispositions dérogatoires applicables au personnel militaire:252
+Le DDPS peut, en accord avec le DFF, édicter des dispositions dérogatoires applicables au personnel militaire:268
 a.
 
 art. 4: développement des ressources humaines et formation;
@@ -4856,7 +5017,7 @@ e.
 
 art. 48: allocation spéciale;
 
-ebis.253art. 60a: réduction du taux d’occupation suite à une naissance ou à une
+ebis.269art. 60a: réduction du taux d’occupation suite à une naissance ou à une
 adoption; la dérogation ne peut concerner que les employés pour lesquels
 une réduction du taux d’occupation est impossible pour des raisons de service.
 f.
@@ -4890,34 +5051,37 @@ Département fédéral des finances (DFF)
 2 Il peut, après entente avec le Département fédéral de l’intérieur, édicter des dispo-
 
 sitions dérogatoires:
+267
+
+Introduit par le ch. 7 de l’O du 20 fév. 2013 sur la retraite des membres des catégories
+particulières de personnel, en vigueur depuis le 1er juil. 2013 (RO 2013 771).
+268 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4397).
+269 Introduite par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4397).
+
+69
+
+172.220.111.3
+
+Conseil fédéral et administration fédérale
+
 a.
 
 pour le personnel des bureaux de douane et du corps de gardes-frontière,
 dans les domaines suivants:
 1. art. 5: formation et relève des cadres, développement des capacités de
 gestion;
+1bis. 270 art. 10b, al. 1, 2, let. d. et 3: protection de la santé et temps de travail
+pour les engagements effectués dans le cadre de plans de service fixes;
 2. art. 24: lieu de travail et mobilité;
 3. art. 64: temps de travail;
 4. art. 65: heures d’appoint et heures supplémentaires;
 5. art. 69: port d’armes;
 6. art. 72: remboursement des frais
+7. art. 102: responsabilité pénale.
 
-252
-
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4397).
-253 Introduite par le ch. I de l’O du 20 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4397).
-
-67
-
-172.220.111.3
-7.
 b.
-
-Conseil fédéral et administration fédérale
-
-art. 102: responsabilité pénale.
 
 pour les inspecteurs fiscaux de l’Administration fédérale des contributions,
 dans les domaines suivants:
@@ -4926,59 +5090,27 @@ dans les domaines suivants:
 3. art. 65: heures d’appoint et heures supplémentaires;
 4. art. 72: remboursement des frais.
 
-c.254 pour les experts chargés des estimations auprès de l’Office fédéral des
+c.271 pour les experts chargés des estimations auprès de l’Office fédéral des
 constructions et de la logistique, dans le domaine du remboursement des
 frais (art. 72).
 
-Chapitre 11 Dispositions finales255
-Art. 116a256
-Art. 116b257
+270
 
-Dispositions transitoires relatives aux prestations versées en cas de
-résiliation des rapports de travail des employés visés à l’art. 26, al. 1
-
-1 …258
-2 La personne qui a 58 ans révolus le 1er janvier 2005 et qui est employée dans l’une
-
-des fonctions citées à l’art. 26, al. 1 à cette date, a droit à une rente de PUBLICA au
-lieu d’une indemnité si son contrat de travail est résilié pour le motif visé à l’art. 26,
-al. 1 et s’il compte à la date de la résiliation au moins dix ans dans les unités administratives au sens de l’art. 1. Les prestations sont déterminées en fonction de la
-durée d’assurance que l’employé aurait atteinte à l’âge de 65 ans. Les départements
-remboursent à la PUBLICA la partie non financée des prestations au moment de la
-résiliation du contrat de travail. La rente transitoire n’est pas financée par
-l’employeur.
-3 Les indemnités versées en application de l’al. 1 doivent être approuvées par la
-
-Délégation des finances des Chambres fédérales. Cette dernière doit être informée
-des coûts visés à l’al. 2.
-
-254
-255
-256
-
-257
-258
-
-68
-
-Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+Introduit par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 1er août 2015
+(RO 2015 2243).
+271 Introduite par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1515).
-Anciennement avant l’art. 117. Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en
-vigueur depuis le 1er janv. 2005 (RO 2005 3).
-Introduit par le ch. I de l’O du 22 déc. 2004 (RO 2005 3). Abrogé par le ch. II 3 de l’O du
-21 mai 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance
-de PUBLICA, avec effet au 1er juil. 2008 (RO 2008 2181).
-Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2005 3).
-Abrogé par le ch. II 3 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite du
-changement de régime de prévoyance de PUBLICA, avec effet au 1er juil. 2008
-(RO 2008 2181).
+
+70
 
 Personnel de la Confédération. O
 
-Art. 116c259
-
 172.220.111.3
+
+Chapitre 11 Dispositions finales272
+Art. 116a273
+Art. 116b274
+Art. 116c275
 
 Disposition transitoire relative à la modification du 15 juin 2007
 (art. 41a, al. 1, LPers)
@@ -4987,11 +5119,11 @@ Disposition transitoire relative à la modification du 15 juin 2007
 
 de travail ont cessé en raison d’une retraite anticipée prise en vertu de l’ancien droit
 avant l’entrée en vigueur de la modification du 15 juin 2007, ont droit aux rentes et
-aux prestations complémentaires prévues par l’ancien droit260.
+aux prestations complémentaires prévues par l’ancien droit276.
 2 Au début du congé de préretraite au sens de l’art. 34, une indemnité équivalant aux
 
 trois quarts du salaire annuel perçu pour la dernière année de service est versée en
-remplacement de la prestation selon l’art. 88h:261
+remplacement de la prestation selon l’art. 88h:277
 a.
 
 aux employés visés à l’art. 33, al. 1, let a et b, qui ont 51 ans révolus au
@@ -5010,30 +5142,30 @@ révolus au moment de la mise en vigueur intégrale de la loi relative à PUBLIC
 
 4 L’indemnité selon les al. 2 et 3 est créditée sur l’avoir de vieillesse de l’assuré
 
-auprès de PUBLICA dans le cadre de la LPP262, ou versée directement à l’assuré si
+auprès de PUBLICA dans le cadre de la LPP278, ou versée directement à l’assuré si
 celui-ci le demande.
-5 L’art. 34a, al. 2, ne s’applique pas aux employés selon l’al. 2.263
+5 L’art. 34a, al. 2, ne s’applique pas aux employés selon l’al. 2.279
 
-Art. 116d264
+272
+273
 
-Disposition transitoire relative à la modification du 5 décembre 2008
-(art. 17 LPers)
+274
 
-Les jours de compensation selon l’art. 64, al. 2 et les jours de congé selon l’art. 66,
-al. 1, qui ne sont pas pris jusqu’au 31 décembre 2008, peuvent être pris jusqu’au
-31 décembre 2012 au plus tard; après cette date, ils sont perdus sans donner droit à
-un dédommagement.
+275
 
-259
+276
 
-260
+277
+278
 
-261
-262
-263
-
-264
-
+Anciennement avant l’art. 117. Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en
+vigueur depuis le 1er janv. 2005 (RO 2005 3).
+Introduit par le ch. I de l’O du 22 déc. 2004 (RO 2005 3). Abrogé par le ch. II 3 de l’O du
+21 mai 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance
+de PUBLICA, avec effet au 1er juil. 2008 (RO 2008 2181).
+Introduit par le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2005 3). Abrogé par le ch. I de l’O du 12 juin 2015, avec effet au 1er août 2015
+(RO 2015 2243).
 Introduit par le ch. I de l’O du 15 juin 2007, en vigueur depuis le 1er juil. 2008
 (RO 2007 2871, 2008 577). Voir aussi les disp. trans. à l’art. 8 de l’O du 20 fév. 2013 sur
 la retraite des membres des catégories particulières de personnel (RS 172.220.111.35).
@@ -5045,18 +5177,22 @@ service particuliers, dans la version de la mod. du 28 juin 2000 (RO 2000 2429).
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6417).
 RS 831.40
-Nouvelle teneur selon le ch. II 3 de l’O du 21 mai 2008 modifiant le droit fédéral
-à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis
-le 1er juil. 2008 (RO 2008 2181).
-Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6411).
 
-69
+71
 
 172.220.111.3
-Art. 116e265
+Art. 116d280
 
 Conseil fédéral et administration fédérale
+
+Disposition transitoire relative à la modification du 5 décembre 2008
+(art. 17 LPers)
+
+Les jours de compensation selon l’art. 64, al. 2 et les jours de congé selon l’art. 66,
+al. 1, qui ne sont pas pris jusqu’au 31 décembre 2008, peuvent être pris jusqu’au
+31 décembre 2012 au plus tard; après cette date, ils sont perdus sans donner droit à
+un dédommagement.
+Art. 116e281
 
 Dispositions transitoires de la modification du 1er mai 2013
 
@@ -5079,7 +5215,7 @@ l’incapacité de travailler est déduite de la période de deux ans prévue à
 2013 la période de trois mois pendant laquelle il a repris le travail à raison d’au
 moins 50 %, selon l’art. 56, al. 5, de l’ancien droit, l’incapacité de travailler n’est
 pas interrompue.
-Art. 116f266
+Art. 116f282
 
 Dispositions transitoires relatives à la modification du 20 juin 2014
 
@@ -5095,6 +5231,24 @@ employés qui ont atteint l’âge de 59 ans révolus avant l’entrée en vigue
 modification du 20 juin 2014 et qui prendront une retraite anticipée au plus tard le
 31 juillet 2017 est réglée en vertu de l’ancien droit.
 
+279
+
+Nouvelle teneur selon le ch. II 3 de l’O du 21 mai 2008 modifiant le droit fédéral
+à la suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis
+le 1er juil. 2008 (RO 2008 2181).
+280 Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6411).
+281 Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1515).
+282 Introduit par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
+(RO 2014 2171).
+
+72
+
+Personnel de la Confédération. O
+
+172.220.111.3
+
 3 Le calcul de la rente transitoire selon l’art. 88f tient compte, en vertu de l’ancien
 
 droit, des années de travail reconnues avant l’entrée en vigueur de la modification du
@@ -5105,24 +5259,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur au 1er janvier 2002.
 
-265
-
-Introduit par le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-266 Introduit par le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014
-(RO 2014 2171).
-
-70
+73
 
 172.220.111.3
 
-Personnel de la Confédération. O
+Conseil fédéral et administration fédérale
 
-Annexe 1267
+Annexe 1283
 (art. 88f, al. 5)
 
-Participation des employeurs au financement
-de la rente transitoire
+Participation des employeurs au financement de la rente
+transitoire
 Plan standard
 (classes de salaire)
 
@@ -5181,27 +5328,23 @@ retraite
 45 %
 50 %
 
-267
+283
+
+74
 
 Introduite par le ch. II de l’O du 15 juin 2007 (RO 2007 2871, 2008 577). Nouvelle teneur
 selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 1er août 2014.
 
-71
+Personnel de la Confédération. O
 
 172.220.111.3
-
-Conseil fédéral et administration fédérale
-
-Annexe 2268
-(art. 79, al. 8, et 88a, al. 1)
+Annexe 2284
+(art. 88a, al. 1)
 
 Eléments du salaire assurable
-
-268
-
 a.
 
-Salaire mensuel selon l’art. 36 et salaire mensuel du personnel de la Confédération selon l’art. 12, al. 2, OPers-PDHH269, mais au maximum le salaire
+Salaire mensuel selon l’art. 36 et salaire mensuel du personnel de la Confédération selon l’art. 12, al. 2, OPers-PDHH285, mais au maximum le salaire
 mensuel du département concerné; évolution du salaire selon l’art. 39, al. 1 à
 5, et adaptations exceptionnelles du salaire selon l’art. 40 jusqu’au montant
 maximal de la classe de salaire;
@@ -5252,11 +5395,19 @@ l.
 
 salaire annuel déterminant selon l’art. 21, al. 2, OPers-PDHH.
 
+284
+
 Introduite par le ch. II 3 de l’O du 21 mai 2008 modifiant le droit fédéral à la suite du
 changement de régime de prévoyance de PUBLICA (RO 2008 2181). Mise à jour selon le
 ch. I 1 de l’O du 5 nov. 2008 sur l’optimisation du système salarial du personnel
-(RO 2008 5643) et le ch. I de l’O du 1er mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1515).
-269 RS 172.220.111.9
+(RO 2008 5643), le ch. I des O du 1er mai 2013 (RO 2013 1515) et du 12 juin 2015, en
+vigueur depuis le 1er août 2015 (RO 2015 2243).
+285 RS 172.220.111.9
 
-72
+75
+
+172.220.111.3
+
+76
+
+Conseil fédéral et administration fédérale
