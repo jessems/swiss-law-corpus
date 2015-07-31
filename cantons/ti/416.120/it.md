@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "416.120"
 title: "Regolamento sull’orientamento scolastico e professionale"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/113660/it"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/113669/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20971"
 format: "pdf"
 ---
 
-5.2.1.1.4
+416.120
+
 Regolamento
 sull’orientamento scolastico e professionale
 (del 1° luglio 2014)
@@ -66,7 +67,9 @@ l’informazione su professioni, formazioni e mondo del lavoro.
 a) redige testi e documenti informativi destinati alle scuole e alle persone interessate;
 b) gestisce i siti internet e le banche dati relative all’informazione documentaria
 dell’orientamento;
+1
 
+416.120
 c) svolge attività di informazione verso il pubblico.
 3Il responsabile del servizio dirige i progetti e coordina le relative procedure di realizzazione.
 Collegio degli orientatori
@@ -87,9 +90,11 @@ interessata, da specifici esami psicodiagnostici e da eventuali stage di orienta
 3La consulenza può essere prestata anche collettivamente, in forma di bilancio di competenze o di
 orientamento, segnatamente nel caso di adulti, e in corsi di preparazione a procedure di
 qualificazione.
-4Per le prestazioni di cui all’art. 29 cpv. 3 lett. c) della legge sull’orientamento scolastico e
-professionale e sulla formazione professionale e continua del 4 febbraio 1998 la tariffa oraria è di
-fr. 80.–, le cui modalità di prelievo sono definite dal Dipartimento.
+4Le prestazioni di cui all’art. 29 cpv. 3 lett. c) della legge sull’orientamento scolastico e
+professionale e sulla formazione professionale e continua del 4 febbraio 1998 e quelle a favore di
+giovani e adulti domiciliati in Svizzera ma non in Ticino sono a pagamento. La tariffa oraria è di fr.
+80.–; le modalità di prelievo sono definite dal Dipartimento. Sono esclusi dal pagamento i giovani
+che stanno frequentando una scuola ticinese nella quale è presente la figura dell’orientatore.1
 Informazione scolastica e professionale
 1L’informazione collettiva ha lo scopo di presentare ai giovani l’insieme delle possibilità
 Art. 8
@@ -122,12 +127,20 @@ b) con altri enti
 Art. 11
 professionale e continua e al reinserimento professionale.
 2Le modalità della collaborazione e le persone designate sono stabilite dalla direzione dell’ufficio.
+1
+
+2
+
+Cpv. modificato dal R 29.4.2015; in vigore dal 1.8.2015 - BU 2015, 211.
+
+416.120
+
 Capitolo quarto
 Disposizioni finali
-
 Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi del Cantone Ticino ed entra in vigore il 1° agosto 2014.
-
 Pubblicato nel BU 2014, 338.
+
+3
