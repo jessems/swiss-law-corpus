@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/4205/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/4382/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitä
 
 (Promotionsreglement Maturitätsschulen)
 
-Vom 30.03.1998 (Stand 01.08.2013)
+Vom 30.03.1998 (Stand 01.08.2015)
 
 Das Erziehungs-Departement[^1] des Kantons Solothurn
 
@@ -85,6 +85,8 @@ verfügt:
 
 <sup>3</sup> …\*
 
+<sup>4</sup> Für die Aufnahme in die Sonderklasse für sportlich oder musisch besonders Begabte muss zusätzlich eine qualifizierte Bestätigung der besonderen Begabung eingereicht werden.\*
+
 ###### § 12 Globalurteil
 
 <sup>1</sup> Die bisherige Schule bewertet die Eignung des Kandidaten oder der Kandidatin für eine Maturitätsausbildung anhand von vorgegebenen Kriterien. Diese werden zu einem Globalurteil zusammengefasst und mit den Punktzahlen 3, 2 und 1 bewertet. Zwischenwerte sind möglich.\*
@@ -97,7 +99,7 @@ verfügt:
 
 ###### § 14 Prüfungsfreie Aufnahme\*
 
-<sup>1</sup> Schüler und Schülerinnen der zweiten Klasse der Sekundarschule P werden prüfungsfrei aufgenommen, wenn sie am Ende der zweiten Klasse die Promotionsbedingungen erfüllen. Vorbehalten bleibt § 11 Absatz 3.\*
+<sup>1</sup> Schüler und Schülerinnen der zweiten Klasse der Sekundarschule P werden prüfungsfrei aufgenommen, wenn sie am Ende der zweiten Klasse die Promotionsbedingungen erfüllen.\*
 
 - a)\* …
 - b)\* …
@@ -128,6 +130,8 @@ verfügt:
 <sup>1</sup> Bei Aufnahmen aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung und Globalurteil entscheidet die Prüfungskonferenz.\*
 
 <sup>2</sup> …\*
+
+<sup>3</sup> Über die Aufnahme in die Sonderklasse für sportlich oder musisch besonders Begabte entscheidet die Schulleitung in Absprache mit dem Amt.\*
 
 ###### § 19\* Form der Aufnahme
 
@@ -304,15 +308,9 @@ verfügt:
 
 <sup>1</sup> Dieses Reglement tritt auf den 1. August 1998 in Kraft. Es gilt für alle Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang gemäss der Verordnung über die Maturitätsschulen des Kantons Solothurn vom 30. Juni 1997[^4] beginnen.
 
-###### § 39<sup>bis</sup>\* Schlussbestimmungen der Teilrevision vom 31. Mai 2006; Inkrafttreten und Befristung
+###### § 39<sup>bis</sup>\* …
 
-<sup>1</sup> Die Änderungen treten am 1. August 2006 in Kraft. Vorbehalten bleibt das Inkrafttreten der Änderung der Verordnung über die Maturitätsschulen des Kantons Solothurn[^5] und das Inkrafttreten der Änderung der Verordnung über die Erteilung der Maturität an den Maturitätsschulen des Kantons Solothurn (Maturitätsverordnung)[^6].
-
-<sup>2</sup> Die §§ 11 Absatz 3, 17 Absatz 2 und 18 Absatz 2 treten am 31. Juli 2013 ausser Kraft, die §§ 22<sup>bis</sup>, 23<sup>bis</sup>, 28<sup>bis</sup>, 32<sup>bis</sup>, 33 Absatz 4 und 39<sup>bis</sup> am 31. Juli 2018.\*
-
-###### § 39<sup>ter</sup>\* Übergangsbestimmung
-
-<sup>1</sup> Für Schüler und Schülerinnen des Untergymnasiums und der Bezirksschule gilt im Schuljahr 2012/2013 noch das bisherige Recht.
+###### § 39<sup>ter</sup>\* …
 
 ###### § 40\* …
 
@@ -392,6 +390,11 @@ GS 94, 440
 | 01.07.2013 | 01.08.2013 | § 20 Abs. 2 | geändert | GS 2013, 24 |
 | 01.07.2013 | 01.08.2013 | § 20 Abs. 2<sup>bis</sup> | eingefügt | GS 2013, 24 |
 | 01.07.2013 | 01.08.2013 | § 27 Abs. 1 | geändert | GS 2013, 24 |
+| 16.03.2015 | 01.08.2015 | § 11 Abs. 4 | eingefügt | GS 2015, 9 |
+| 16.03.2015 | 01.08.2015 | § 14 Abs. 1 | geändert | GS 2015, 9 |
+| 16.03.2015 | 01.08.2015 | § 18 Abs. 3 | eingefügt | GS 2015, 9 |
+| 16.03.2015 | 01.08.2015 | § 39<sup>bis</sup> | aufgehoben | GS 2015, 9 |
+| 16.03.2015 | 01.08.2015 | § 39<sup>ter</sup> | aufgehoben | GS 2015, 9 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -413,11 +416,13 @@ GS 94, 440
 | § 11 Abs. 3 | 31.05.2006 | 01.08.2006 | eingefügt | - |
 | § 11 Abs. 3 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 11 Abs. 3 | 21.05.2012 | 01.08.2013 | aufgehoben | GS 2012, 33 |
+| § 11 Abs. 4 | 16.03.2015 | 01.08.2015 | eingefügt | GS 2015, 9 |
 | § 12 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 12 Abs. 2 | 10.12.2001 | 01.08.2002 | geändert | - |
 | § 13 | 21.05.2012 | 01.08.2012 | aufgehoben | GS 2012, 33 |
 | § 14 | 21.05.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 33 |
 | § 14 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
+| § 14 Abs. 1 | 16.03.2015 | 01.08.2015 | geändert | GS 2015, 9 |
 | § 14 Abs. 1, a) | 13.03.2007 | 01.08.2007 | geändert | - |
 | § 14 Abs. 1, a) | 21.05.2012 | 01.08.2012 | aufgehoben | GS 2012, 33 |
 | § 14 Abs. 1, b) | 13.03.2007 | 01.08.2007 | geändert | - |
@@ -436,6 +441,7 @@ GS 94, 440
 | § 18 | 31.05.2006 | 01.08.2006 | totalrevidiert | - |
 | § 18 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 18 Abs. 2 | 21.05.2012 | 01.08.2013 | aufgehoben | GS 2012, 33 |
+| § 18 Abs. 3 | 16.03.2015 | 01.08.2015 | eingefügt | GS 2015, 9 |
 | § 19 | 06.04.2000 | 01.08.2000 | totalrevidiert | - |
 | § 19 Abs. 1 | 30.07.2003 | 01.08.2003 | geändert | - |
 | § 19 Abs. 2 | 30.07.2003 | 01.08.2003 | aufgehoben | - |
@@ -461,14 +467,14 @@ GS 94, 440
 | § 33 Abs. 4 | 31.05.2006 | 01.08.2006 | eingefügt | - |
 | § 37 | 30.07.2003 | 01.08.2003 | totalrevidiert | - |
 | § 39<sup>bis</sup> | 31.05.2006 | 01.08.2006 | eingefügt | - |
+| § 39<sup>bis</sup> | 16.03.2015 | 01.08.2015 | aufgehoben | GS 2015, 9 |
 | § 39<sup>bis</sup> Abs. 2 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 39<sup>bis</sup> Abs. 2 | 21.05.2012 | 01.08.2013 | geändert | GS 2012, 33 |
 | § 39<sup>ter</sup> | 21.05.2012 | 01.08.2012 | eingefügt | GS 2012, 33 |
+| § 39<sup>ter</sup> | 16.03.2015 | 01.08.2015 | aufgehoben | GS 2015, 9 |
 | § 40 | 30.07.2003 | 01.08.2003 | aufgehoben | - |
 
 [^1]: Ab 1. August 2000 Bezeichnung: Departement für Bildung und Kultur.
 [^2]: BGS 414.111.
 [^3]: Die Aufzählung wurde gemäss RRB Nr. 2010/980 vom 1. Juni 2010 angepasst.
 [^4]: BGS 414.114.
-[^5]: BGS 414.114.
-[^6]: BGS 414.471.11.
