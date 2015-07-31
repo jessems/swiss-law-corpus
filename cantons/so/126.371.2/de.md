@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.371.2"
 title: "Verordnung über die Lernenden"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/76195/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/76196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15236"
 format: "pdf"
 ---
 
 126.371.2
 Verordnung über die Lernenden
-Vom 9. Dezember 2013 (Stand 1. August 2014)
+Vom 9. Dezember 2013 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn (KV)
@@ -152,10 +152,10 @@ anteilsmässig mit dem letzten Monatslohn ausbezahlt.
 Leistungsbonus
 1
 In Anlehnung an die individuelle Mitarbeiter- und Mitarbeiterinnenbeurteilung kann den Lernenden der Kategorien A - K ein Leistungsbonus ausbezahlt werden.
-§ 6
-Vergütung für inkonveniente Dienste
-1
-Die Vergütungen für inkonveniente Dienste richten sich nach den Bestimmungen des Gesamtarbeitsvertrages1).
+§ 6*
+
+…
+
 § 7
 Prämien für gute Lehrabschlüsse
 1
@@ -166,7 +166,6 @@ Für Gesamtabschlussnote
 5.2 und 5.3
 5.4 und 5.5
 5.6 und mehr
-2
 
 Prämie in Franken
 200
@@ -174,22 +173,20 @@ Prämie in Franken
 400
 500
 
-Die Prämien gehen zu Lasten der jeweiligen Dienststelle und werden mit
-dem letzten Monatslohn ausbezahlt.
-
-1)
-
 2
 
-BGS 126.3.
-
-126.371.2
+Die Prämien gehen zu Lasten der jeweiligen Dienststelle und werden mit
+dem letzten Monatslohn ausbezahlt.
 § 8
 Sprachaufenthalte, Stütz- und Förderkurse
 1
 Lernende, die während der Dauer der beruflichen Grundbildung Sprachaufenthalte sowie Stütz- und Förderkurse absolvieren, können dafür
 höchstens 20 Arbeitstage pro Lehrverhältnis beanspruchen.
 2
+
+126.371.2
+2
+
 Entsprechende Gesuche werden von den Vorgesetzten bewilligt, wenn:
 a)
 der Sprachaufenthalt, Stütz- oder Förderkurs den Berufsschulunterricht sowie die überbetrieblichen Kurse nicht tangiert;
@@ -216,9 +213,90 @@ Ferien
 1
 Die Lernenden der Kategorien A - K haben für die gesamte Dauer ihres
 Lehrverhältnisses Anspruch auf 25 Ferientage pro Lehrjahr.
+§ 11* Lohnfortzahlung bei Krankheit und Unfall
+1
+Lernende haben bei Krankheit und Unfall unter Vorbehalt von Absatz 2
+Anspruch auf den vollen Lohn:
+a)
+für die Dauer von drei Monaten im 1. Lehrjahr;
+b)
+für die Dauer von sechs Monaten im 2. Lehrjahr;
+c)
+für die Dauer von zwölf Monaten ab dem 3. Lehrjahr.
+2
+Die Lohnfortzahlungspflicht nach Absatz 1 erlischt in jedem Fall am Ende
+des Lehrverhältnisses.
+§ 12* Mutterschaftsurlaub
+1
+Lernende haben folgenden Anspruch auf bezahlten Mutterschaftsurlaub:
+a)
+14 Wochen im 1. und 2. Lehrjahr;
+b)
+16 Wochen ab dem 3. Lehrjahr.
+2
+Der Anspruch auf bezahlten Mutterschaftsurlaub erlischt in jedem Fall am
+Ende des Lehrverhältnisses.
 RRB Nr. 2013/2284 vom 9. Dezember 2013.
 Die Einspruchsfrist ist am 7. Februar 2014 unbenutzt abgelaufen.
 Inkrafttreten am 1. August 2014.
 Publiziert im Amtsblatt vom 14. Februar 2014.
 
 3
+
+126.371.2
+* Änderungstabelle - Nach Beschluss
+Beschluss
+26.05.2015
+26.05.2015
+26.05.2015
+
+4
+
+Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
+
+Element
+§6
+§ 11
+§ 12
+
+Änderung
+aufgehoben
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2015, 21
+GS 2015, 21
+GS 2015, 21
+
+126.371.2
+* Änderungstabelle - Nach Artikel
+Element
+§6
+§ 11
+§ 12
+
+Beschluss
+26.05.2015
+26.05.2015
+26.05.2015
+
+Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
+
+Änderung
+aufgehoben
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2015, 21
+GS 2015, 21
+GS 2015, 21
+
+5
