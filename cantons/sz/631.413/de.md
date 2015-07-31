@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.413"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Schwyz"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/86209/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/86217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17532"
 format: "pdf"
 ---
@@ -17,6 +17,7 @@ Der Hochschulrat der Pädagogischen Hochschule Schwyz,
 gestützt auf § 16 Abs. 2 Bst. k des Hochschulgesetzes vom 23. Mai 2012, 2
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §1
 
@@ -38,6 +39,7 @@ Sprachliche Gleichbehandlung
 
 Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Männer
 und Frauen.
+
 II. Zulassung
 §3
 
@@ -51,7 +53,7 @@ c) Studienabschluss einer Fachhochschule;
 d) EDK-anerkanntes Lehrdiplom;
 e) Berufsmaturität mit bestandener Ergänzungsprüfung gemäss Passerellenreglement;
 f) bestandene Zulassungsprüfung gemäss § 6.
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 1
 
@@ -68,7 +70,7 @@ Sprachliche Voraussetzungen
 
 Von Studierenden, deren Muttersprache nicht Deutsch ist, wird der Nachweis
 der Sprachkompetenz Niveau C2 gemäss dem gemeinsamen europäischen Referenzrahmen verlangt.
-§6
+§63
 
 Zulassungsprüfung
 
@@ -82,20 +84,23 @@ b) oder eine eidgenössisch anerkannte Berufsmaturität;
 c) oder einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens zweijähriger Berufstätigkeit.
 Vorleistungen können angerechnet werden.
 3
-An der Zulassungsprüfung werden folgende Fächer geprüft:
+An der Zulassungsprüfung werden folgende Fachbereiche geprüft:
 a) Deutsch;
 b) Mathematik;
 c) Englisch und/oder Französisch (beide Sprachen nur für ein entsprechendes
 Studium, wobei lediglich die bessere Note für die Zulassung gewertet wird);
-d) ausgewählte Bereiche aus den Natur- oder Geisteswissenschaften;
-e) mindestens zwei Bereiche aus den Fächern Sport, Musik, Technisches und
-Bildnerisches Gestalten.
+d) Naturwissenschaften: Biologie, Chemie und Physik
+e) Geistes- und Sozialwissenschaften: Geographie und Geschichte
+f) Musischer Fachbereich: zwei Bereiche aus den Fächern Sport, Musik und
+Gestalten (technisches und bildnerisches Gestalten).
 4
 Die Zulassungsprüfung besteht aus mündlichen, schriftlichen und praktischen
-Elementen. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
-a) eine Durchschnittsnote von 4.0 in allen Prüfungen;
-b) höchstens zwei Noten unter 4.0;
-c) keine Note unter 3.0.
+Elementen. In allen 6 Fachbereichen (a-f) wird je eine Note gesetzt, gerundet
+auf Zehntel. Die Prüfung hat bestanden, wer folgende Bedingungen erfüllt:
+a) eine Durchschnittsnote von mindestens 4.0 in allen Fachbereichen;
+b) höchstens zwei Fachbereichsnoten unter 4.0;
+c) nicht mehr als 1 Punkt unter 4.0.
+d) Erst- und Zweitsprache mindestens je 4.0.
 5
 Die Zulassungsprüfung kann einmal zum ordentlichen Termin wiederholt werden. Bei Nichtbestehen der Prüfung ist eine Wiederholung der gesamten Prüfung frühestens nach zwei Jahren möglich.
 1
@@ -105,15 +110,16 @@ Die Zulassungsprüfung kann einmal zum ordentlichen Termin wiederholt werden. Be
 Zulassungsentscheid
 
 Über die Zulassung entscheidet der Rektor.
-Der Rektor setzt eine Zulassungskommission ein. Sie setzt sich aus dem Prorektor Ausbildung, dem Leiter Vorbereitungskurs und einem Vertreter der Dozierenden zusammen. Für ausgewählte Themen kann die Kommission Vertretungen
-der Abgeberschulen einladen. Die Zulassungskommission steht dem Rektor
-beratend zur Verfügung und stellt ihm bezüglich konkreter Aufnahmen Anträge.
-1
 2
+Der Rektor setzt eine Zulassungskommission ein. Sie setzt sich aus dem Prorektor Ausbildung, dem Leiter Vorbereitungskurs und einem Vertreter der Dozierenden zusammen. Für ausgewählte Themen kann die Kommission Vertretungen
+1
 
 2
 
 631.413
+der Abgeberschulen einladen. Die Zulassungskommission steht dem Rektor
+beratend zur Verfügung und stellt ihm bezüglich konkreter Aufnahmen Anträge.
+3
 Die Zulassungskommission berät Zulassungs- und Anerkennungsbegehren, die
 problematisch oder unklar geregelt sind. Sie überprüft periodisch die Zulassungspraxis, die Vergleichbarkeit der Anerkennung von Vorleistungen sowie die
 Anerkennung von in- und ausländischen Abschlüssen.
@@ -122,7 +128,6 @@ In Bezug auf die Anerkennung ausländischer Ausbildungsabschlüsse gelten
 das Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse der
 EDK vom 27. Oktober 2006 und die Empfehlungen der CRUS zur Bewertung
 ausländischer Reifezeugnisse.
-3
 
 III.
 
@@ -169,7 +174,7 @@ etc.) Ausnahmen bewilligen.
 1
 2
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 3
 
@@ -283,7 +288,7 @@ den erlaubten Hilfsmitteln und Hilfen verfasst und dass sie alle Zitate kenntlic
 gemacht haben.
 1
 
-§ 17 3
+§ 17 4
 
 Leistungsbewertung
 
@@ -298,14 +303,18 @@ können die Leistungen der Studierenden auch mit „erfüllt/nicht erfüllt“ b
 werden.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 5
 
 631.413
-Die Dozierenden unterstützen den Lernprozess der Studierenden durch formative Rückmeldungen. Diese können in verschiedenen Formen erfolgen.
-4 Formative Rückmeldungen sind interne Daten. Sie dienen Ausbildungszwecken und haben keine Referenzfunktion nach aussen.
 3
+Die Dozierenden unterstützen den Lernprozess der Studierenden durch formative Rückmeldungen. Diese können in verschiedenen Formen erfolgen.
+4
+Formative Rückmeldungen sind interne Daten. Sie dienen Ausbildungszwecken
+und haben keine Referenzfunktion nach aussen.
+5
+Leistungen werden von den zuständigen Dozierenden bewertet. Promotionsentscheide werden vom Prorektor Ausbildung verfügt.
 
 § 18
 
@@ -366,7 +375,7 @@ Thema gewählt werden.
 6
 
 631.413
-§ 20 4
+§ 20 5
 
 Studienabschluss und Diplomierung
 
@@ -398,41 +407,47 @@ b) ein „Transcript of records“ mit den bestandenen Modulen sowie den erzielt
 
 Unredlichkeit
 
+1
 Wer in einer Modulprüfung oder bei der Bachelorarbeit unerlaubte Mittel einsetzt (z.B. Plagiarismus), hat die entsprechende Leistungsüberprüfung nicht
 bestanden.
 2
 Ein allenfalls bereits ausgestellter Nachweis von Studienleistungen wird als
 ungültig erklärt. Es gelten die Verjährungsfristen des Strafgesetzbuches.
-1
 
-§ 22
+§ 22 6
 
 Wiederholung
 
 Eine ungenügende Modulprüfung kann maximal zweimal wiederholt werden.
-Im Laufe des Studiums kann ein obligatorisches Praktikum höchstens einmal
-wiederholt werden.
+Einmal wiederholt werden können:
+- ein nicht bestandenes Praktikum,
+- eine nicht bestandene Diplomlektion,
+- eine nicht bestandene Bachelorarbeit.
 3
-Ein dreimaliges Nichtbestehen einer Modulprüfung oder ein zweimaliges
-Nichtbestehen eines obligatorischen Praktikums führt zum Ausschluss aus der
-Ausbildung. Ein Wiedereintritt ist frühestens nach zwei Jahren möglich.
-4
-Die erste Wiederholung einer Modulprüfung ist zum nächstmöglichen Zeitpunkt
-zu absolvieren. Den Termin für die zweite Wiederholung der Modulprüfung legt
-der Prorektor Ausbildung fest.
+Zum Ausschluss aus der Ausbildung führen:
+- ein dreimaliges Nichtbestehen einer Modulprüfung,
+- ein zweimaliges Nichtbestehen eines Praktikums,
+- ein zweimaliges Nichtbestehen der Diplomlektion,
+- ein zweimaliges Nichtbestehen der Bachelorarbeit.
+Ein Wiedereintritt nach dem Ausschluss aus der Ausbildung ist frühestens nach
+zwei Jahren möglich.
 1
 2
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 7
 
 631.413
+Die erste Wiederholung einer Modulprüfung ist zum nächstmöglichen Zeitpunkt
+zu absolvieren. Den Termin für die zweite Wiederholung der Modulprüfung legt
+der Prorektor Ausbildung fest.
+5
 Den Termin für die Wiederholung eines obligatorischen Praktikums legt der
 Prorektor Ausbildung fest.
 6
 Bestandene Modulprüfungen können nicht wiederholt werden.
-5
+4
 
 V.
 
@@ -449,9 +464,7 @@ Fr. 250.-c) Studiensemestergebühr
 Fr. 650.-d) Gebühr für Bachelorprüfung
 Fr. 400.-e) Gebühr für Vorbereitungskurs
 Fr. 500.-f) Gebühr für Eignungsabklärung
-Fr. 200.--
-
-§ 24 5
+Fr. 200.-§ 24 7
 
 Weitere Gebühren
 
@@ -480,6 +493,8 @@ Fr.
 Fr.
 200.-k) Wiederholung Fremdsprachenprüfung C1
 Fr.
+200.-l) Gebühr für Prüfungen Diplomerweiterung
+Fr.
 200.-2
 Für Nachprüfungen in den ersten vier Wochen des neuen Semesters werden
 keine Semestergebühren erhoben.
@@ -492,7 +507,7 @@ wird die Einschreibegebühr erneut erhoben.
 8
 
 631.413
-§ 25 6
+§ 25 8
 
 Zahlungspflicht, Erlass von Gebühren
 
@@ -506,7 +521,6 @@ Teilzahlungen bewilligen. Davon ausgenommen sind die Einschreibegebühren.
 1
 
 VI. Disziplinarordnung
-
 § 26
 
 Disziplinarverstösse
@@ -520,7 +534,6 @@ d) Störung von Veranstaltungen und Beeinträchtigungen des Betriebs der
 PHSZ;
 e) Belästigungen oder Bedrohungen von Angehörigen oder Besuchern der
 PHSZ.
-
 § 27
 
 Disziplinarmassnahmen
@@ -532,7 +545,6 @@ b) schriftlicher Verweis;
 c) Androhung des Ausschlusses aus der Ausbildung;
 d) vorübergehender Ausschluss aus der PHSZ;
 e) definitiver Ausschluss aus der PHSZ.
-
 § 28
 
 Verfahren
@@ -545,14 +557,13 @@ b verfügen.
 3
 Der Rektor kann Disziplinarmassnahmen gemäss § 27 Bst. a bis e verfügen.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2017
 
 9
 
 631.413
 VII. Verfahrens- und Schlussbestimmungen
-
-§ 29 7
+§ 29 9
 
 Rechtspflege
 
@@ -561,11 +572,12 @@ Gegen Entscheide des Prorektors Ausbildung kann innert zehn Tagen schriftlich un
 Im Weiteren richtet sich das Verfahren nach § 28 des Hochschulgesetzes.
 1
 
-§ 30 8
+§ 30 10
 
 Übergangsbestimmung
 
-Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes 9 laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die
+1
+Die im Zeitpunkt des Inkrafttretens des Hochschulgesetzes 11 laufenden Studiengänge werden nach den Bestimmungen durchgeführt und abgeschlossen, die
 zu Beginn des jeweiligen Studienganges gültig waren.
 2
 Studierende, die ihr Studium an der PHZ nach EDK-anerkanntem Studienplan
@@ -574,7 +586,6 @@ absolvieren müssen, erhalten ein PHZ-Diplom, welches vom Präsidenten des
 Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
 3
 Alle anderen Studierenden erhalten ein PHSZ-Diplom, welches vom Präsidenten des Hochschulrats und dem Rektor der PHSZ unterzeichnet wird.
-1
 
 § 31
 
@@ -588,29 +599,45 @@ Inkrafttreten
 Dieses Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten in
 die Gesetzsammlung aufgenommen.
 2
-Es tritt per 1. August 2013 in Kraft. 10
+Es tritt per 1. August 2013 in Kraft. 12
 1
 
+Übergangsbestimmung zur Änderung vom 18. Juni 2015
+Für Zulassungsprüfungen, die vor dem 1. Januar 2017 durchgeführt werden und
+für deren Wiederholungen gilt der bisherige § 6, auch wenn die Wiederholungsprüfung nach dem 1. Januar 2017 stattfindet.
 1
-GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99) und vom 22. Mai 2014 (GS 24-11).
+GS 23-73 mit Änderungen vom 29. November 2013 (HRB Anpassung an neue Kantonsverfassung, GS 23-99), vom 22. Mai 2014 (GS 24-11) und vom 18. Juni 2015 (GS 24-38).
 2
 SRSZ 631.410.
 3
-Abs. 1 in der Fassung vom 22. Mai 2014.
+Abs. 3 und 4 in der Fassung vom 18. Juni 2015.
 4
-Abs. 3 in der Fassung vom 22. Mai 2014.
+Abs. 1 in der Fassung vom 22. Mai 2014; Abs. 5 neu eingefügt am 18. Juni 2015.
 5
-Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014.
+Abs. 3 in der Fassung vom 22. Mai 2014.
 6
-Überschrift, Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 22. Mai 2014.
+Abs. 2 und 3 in der Fassung vom 18. Juni 2015.
 7
-Abs. 2 in der Fassung vom 29. November 2013.
+Abs. 1 Bst. b, c in der Fassung vom und Bst. j, k neu eingefügt am 22. Mai 2014; Abs. 1 Bst. l
+neu eingefügt am 18. Juni 2015.
 8
-Abs. 1 in der Fassung vom 29. November 2013.
-9
-Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
-10
-Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3) und
-vom 22. Mai 2014 am 1. August 2014 (Abl 2014 1315) in Kraft getreten.
+Überschrift, Abs. 1 in der Fassung vom und Abs. 2, 3 neu eingefügt am 22. Mai 2014.
 
 10
+
+631.413
+9
+
+Abs. 2 in der Fassung vom 29. November 2013.
+Abs. 1 in der Fassung vom 29. November 2013.
+11
+Inkraftgetreten am 1. August 2013 als Verordnung über die Hochschulen.
+12
+Abl 2013 714; Änderungen vom 29. November 2013 am 1. Januar 2014 (Abl 2014 3), vom
+22. Mai 2014 am 1. August 2014 (Abl 2014 1315) und vom 18. Juni 2015 am 1. August 2015
+(Abl 2015 1434) in Kraft getreten.
+10
+
+SRSZ 1.2.2017
+
+11
