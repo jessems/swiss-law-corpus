@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.1"
 title: "Loi sur l'accueil des enfants"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/53444/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/53446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10055"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'accueil des enfants (LAE)
 
 Etat au
 er
-1 janvier 2014
+1 août 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'initiative législative populaire cantonale "Pour un nombre approprié de
@@ -31,7 +31,7 @@ CHAPITRE PREMIER
 Dispositions générales
 But
 
-Article premier La présente loi a pour but:
+Article premier1) La présente loi a pour but:
 a) de développer l'accueil extrafamilial des enfants de leur naissance jusqu'à
 la fin du second cycle scolaire;
 b) de garantir la qualité et l'universalité de l'accueil extrafamilial;
@@ -39,8 +39,8 @@ c) d'encourager le développement de l'accueil extrafamilial d'enfants à besoin
 spécifiques et la garde d'enfants malades;
 d) d'encourager le développement d'accueil familial de jour;
 e) d'encourager le développement préscolaire et parascolaire, de sorte à
-atteindre un taux de couverture de 30% pour l'accueil préscolaire et de 15%
-pour l'accueil parascolaire;
+atteindre un taux de couverture cantonal d'au moins 30% pour l'accueil
+préscolaire et d'au moins 20% pour l'accueil parascolaire;
 f) de régler les modes de financement de l'accueil des enfants par l'Etat, les
 communes, les employeurs et les représentants légaux.
 
@@ -64,6 +64,9 @@ leur naissance jusqu'à leur scolarisation;
 o
 
 FO 2010 N 41
+1)
+er
+Teneur selon L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 août 2015
 
 1
 
@@ -88,12 +91,12 @@ CHAPITRE 2
 Rôle de l'Etat
 Principe
 
-Art. 4 1L’Etat soutient la création et le développement de structures d’accueil
+Art. 42) 1L’Etat soutient la création et le développement de structures d’accueil
 extrafamilial.
 2
 
-Il coordonne l’action des communes et veille au respect des objectifs de la
-présente loi.
+Il coordonne et soutient l'action des communes et veille au respect des
+objectifs de la présente loi.
 Subventionnement Art. 5
 
 L’Etat subventionne les structures d’accueil extrafamilial.
@@ -125,16 +128,19 @@ protection de
 l'adulte et de la
 jeunesse
 
-Art. 91) Le service de protection de l'adulte et de la jeunesse (ci-après: le
+Art. 93) Le service de protection de l'adulte et de la jeunesse (ci-après: le
 service) est l'organe opérationnel du département; il est l'autorité au sens de la
 présente loi.
 
-1)
+2)
+3)
 
 2
 
 er
 
+Teneur selon L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 août 2015
+er
 Teneur selon L du 6 décembre 2012 (RSN 231.32; FO 2012 N° 46) avec effet au 1 janvier
 2013
 
@@ -172,7 +178,7 @@ Il se constitue et s'organise lui-même.
 
 2. Missions
 
-Art. 13
+Art. 134)
 
 1
 
@@ -184,7 +190,9 @@ b) de donner son avis sur le barème cantonal relatif à l'accueil préscolaire 
 parascolaire;
 c) de préaviser les prix coûtant bruts et les prix de référence de facturation;
 d) de préaviser les modifications des normes prévues aux articles 25 et
-suivants.
+suivants;
+e) d'édicter une grille salariale de référence pour le personnel des structures
+d'accueil extrafamilial.
 2
 
 Il est consulté, au besoin, sur toute question touchant le domaine de l’accueil
@@ -194,9 +202,9 @@ CHAPITRE 4
 Participation des employeurs
 Contribution
 
-Art. 14 1Les employeurs versent une contribution qui s’élève au plus à 0,18
-pour cent des salaires déterminants selon la loi fédérale sur l’assurancevieillesse et survivants (LAVS), du 20 décembre 19462), correspondant au
-maximum à 10 millions de francs indexés à l'IPC, base janvier 2011.
+Art. 145) 1Les employeurs versent une contribution qui s'élève au plus à 0,18
+pour cent des salaires déterminants selon la loi fédérale sur l'assurancevieillesse et survivants (LAVS), du 20 décembre 19466), correspondant au
+maximum à 12 millions de francs indexés à l'IPC, base janvier 2011.
 2
 
 La contribution est fixée chaque année par le Conseil d’Etat.
@@ -204,21 +212,28 @@ La contribution est fixée chaque année par le Conseil d’Etat.
 3
 
 Elle est versée dans le fonds pour les structures d’accueil extrafamilial (ciaprès: le fonds).
+
+4)
+5)
+6)
+
+er
+
+Teneur selon L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 août 2015
+er
+Teneur selon L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 août 2015
+RS 831.10
+
+3
+
+400.1
 Employeurs
 assujettis
 
 Art. 15 La contribution est due par les employeurs assujettis à la loi
 d'introduction de la loi fédérale sur les allocations familiales (LILAFam), du 3
-septembre 20083).
-2)
-3)
+septembre 20087).
 
-RS 831.10
-RSN 822.10
-
-3
-
-400.1
 Perception
 
 Art. 16 1La contribution est perçue par les caisses de compensation pour
@@ -252,7 +267,7 @@ Titre exécutoire
 Art. 19 Les décisions des caisses de compensation fixant le montant de la
 contribution due par les employeurs, passées en force, valent titre exécutoire,
 au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite
-(LP), du 11 avril 18894).
+(LP), du 11 avril 18898).
 
 Réduction de la
 contribution
@@ -267,7 +282,7 @@ Conseil de gestion du fonds pour les structures d'accueil extrafamilial.
 
 CHAPITRE 5
 Participation des représentants légaux
-Art. 21 1La participation des représentants légaux aux coûts de l’accueil
+Art. 219) 1La participation des représentants légaux aux coûts de l’accueil
 extrafamilial est fixée selon leur capacité contributive.
 2
 
@@ -278,13 +293,23 @@ barème cantonal arrêté par le Conseil d'Etat pour chaque type d'accueil.
 Le Conseil d’Etat fixe les modalités de la participation des représentants
 légaux.
 
-4)
+7)
+8)
+9)
 
 4
 
+RSN 822.10
 RS 281.1
+er
+Teneur selon L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 août 2015
 
 400.1
+4
+
+Pour les représentants légaux domiciliés hors canton, la participation aux
+coûts de l'accueil extrafamilial est fixée au prix coûtant brut.
+
 CHAPITRE 6
 Structures d'accueil extrafamilial
 
@@ -308,7 +333,7 @@ ces subventions.
 3
 
 Ces subventions sont des aides financières au sens de l'article 3, alinéa 1,
-lettre b, de la loi sur les subventions (LSub), du 1er février 19995).
+lettre b, de la loi sur les subventions (LSub), du 1er février 199910).
 Facturation
 
 Art. 24 1Les structures d’accueil extrafamilial subventionnées facturent aux
@@ -352,23 +377,26 @@ Art. 27 Avant toute utilisation, l'ensemble des locaux de la structure d'accueil
 extrafamilial est soumis à l'autorisation des services communaux et cantonaux
 compétents.
 
-Personnel
-d’encadrement
-des enfants
-
-Art. 28 1Les enfants doivent être pris en charge selon un taux d’encadrement
-correspondant aux tranches d’âge suivantes:
-a) au moins un adulte pour 5 enfants accueillis de moins de 24 mois;
-5)
+10)
 
 RSN 601.8
 
 5
 
 400.1
-b) au moins un adulte pour 8 enfants accueillis de 24 à 48 mois;
-c) au moins un adulte pour 12 enfants accueillis de 48 mois à 72 mois;
-d) au moins un adulte pour 18 enfants accueillis dès 72 mois.
+Personnel
+d’encadrement
+des enfants
+
+Art. 2811) 1Les enfants doivent être pris en charge selon un taux
+d'encadrement correspondant aux tranches d'âge suivantes:
+a) au moins un adulte pour 5 enfants accueillis de moins de 24 mois;
+b) au moins un adulte pour 8 enfants accueillis de 24 mois à l'entrée au 1er
+cycle scolaire;
+c) au moins un adulte pour 12 enfants accueillis fréquentant le 1er cycle
+scolaire;
+d) au moins un adulte pour 18 enfants accueillis fréquentant le 2e cycle
+scolaire.
 2
 
 La direction de la structure d'accueil extrafamilial doit assurer, selon les
@@ -376,20 +404,20 @@ activités proposées, un encadrement des enfants adapté à leur âge et à leu
 autonomie.
 Personnel formé
 
-Art. 29 1Pour les structures d'accueil préscolaire et parascolaire ouvertes en
-continu, en équivalent plein temps, au moins deux tiers du personnel travaillant
-directement avec les enfants doit avoir une formation reconnue par l’autorité.
+Art. 2912) 1Pour les structures d'accueil préscolaire et parascolaire du 1er cycle
+scolaire, en équivalent plein temps, au moins deux tiers du personnel
+travaillant avec les enfants doivent avoir une formation reconnue par l'autorité.
 Cette proportion doit être respectée en permanence auprès des enfants.
 2
 
-Pour les structures d'accueil préscolaire et parascolaire ouvertes en continu,
+Pour les structures d'accueil préscolaire et parascolaire du 1er cycle scolaire,
 la directrice ou le directeur doit être au bénéfice d'une formation spécifique
 d'une école reconnue.
 3
 
-Pour les structures d'accueil parascolaire non-ouvertes en continu, la
-directrice ou le directeur doit être au bénéfice d'une formation en lien avec
-l'enfance et l'activité proposée.
+Pour les structures d'accueil parascolaire du 2e cycle scolaire, la directrice ou
+le directeur doit être au bénéfice d'une formation en lien avec l'enfance et
+l'activité proposée.
 Dérogations
 
 Art. 30 1Si les circonstances le justifient, l’autorité cantonale peut accorder
@@ -425,6 +453,18 @@ Art. 32 Le fonds a pour buts:
 a) de financer des structures d'accueil extrafamilial;
 b) d'encourager la création de nouvelles places d'accueil extrafamilial.
 
+11)
+12)
+
+6
+
+er
+
+Teneur selon L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 août 2015
+er
+Teneur selon L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 août 2015
+
+400.1
 Section 2: Financement
 Ressources
 
@@ -439,16 +479,13 @@ Art. 34 Les subventions de l'Etat, sous forme d'indemnités au sens de l'article
 correspondent à la contribution du fonds après déduction de la contribution des
 employeurs.
 
-6
-
-des
-
-400.1
 Contributions des
 employeurs
 
 Art. 35 Les contributions des employeurs sont définies aux articles 14 et
 suivants de la présente loi.
+
+des
 
 Section 3: Conseil de gestion
 Principe
@@ -492,10 +529,22 @@ fonds aux coûts
 des structures
 d’accueil
 
-Art. 40 1Le financement des structures d'accueil extrafamilial est assuré par
+Art. 4013) 1Le financement des structures d'accueil extrafamilial est assuré par
 le fonds, par place occupée, dans la mesure suivante:
-a) 27 pour cent du prix coûtant brut pour l'accueil préscolaire;
-b) 22 pour cent du prix coûtant brut pour l'accueil parascolaire.
+a) 27% du prix coûtant brut pour les places occupées par des enfants en âge
+préscolaire;
+
+13)
+
+er
+
+Teneur selon L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 août 2015
+
+7
+
+400.1
+b) 22% du prix coûtant brut pour les places occupées par des enfants en âge
+scolaire.
 2
 
 L'indexation des prix coûtant bruts est arrêtée par le Conseil d'Etat, mais au
@@ -511,9 +560,6 @@ dispositions d'exécution, notamment:
 a) quiconque élude ou tente d'éluder le paiement de la contribution;
 b) quiconque s'oppose au contrôle prescrit pour assurer l'application de la
 présente loi ou l'empêche;
-7
-
-400.1
 c) quiconque, étant astreint à donner des renseignements, en fournit
 sciemment de faux ou d'incomplets ou refuse d'en fournir sera puni de
 l'amende jusqu'à 40.000 francs.
@@ -557,18 +603,21 @@ cantonal.
 Procédure
 
 Art. 46 Les procédures de recours sont régies par la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19796).
+juridiction administratives (LPJA), du 27 juin 197914).
 
+14)
+
+8
+
+RSN 152.130
+
+400.1
 CHAPITRE 10
 Dispositions transitoires et finales
 Réalisation des
-Art. 47
-taux de couverture
+Art. 47 1Les communes ou les groupements de communes veillent à la
+taux de couverture réalisation des taux de couverture prévus par la présente loi dans un délai de
 
-1
-
-Les communes ou les groupements de communes veillent à la
-réalisation des taux de couverture prévus par la présente loi dans un délai de
 quatre ans dès son entrée en vigueur.
 2
 
@@ -586,20 +635,9 @@ A cette fin, il s'appuie sur le CISA.
 Programme
 d'impulsion
 
-Art. 487) 1Pour atteindre les taux de couverture fixés par la loi, le Conseil de
+Art. 4815) 1Pour atteindre les taux de couverture fixés par la loi, le Conseil de
 gestion met sur pied un programme d’impulsion visant à encourager la création
 de nouvelles places d’accueil extrafamilial.
-
-6)
-7)
-
-8
-
-RSN 152.130
-er
-Teneur selon L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014
-
-400.1
 2
 
 Le programme consiste à verser aux structures d'accueil extrafamilial une
@@ -609,10 +647,10 @@ extrafamilial.
 
 Les montants versés à ce titre par le fonds sont les suivants:
 
-a) dans le domaine préscolaire: 2.500 francs pour chaque nouvelle place
-créée entre le 1er juillet 2010 et le 31 décembre 2013;
-b) dans le domaine parascolaire: 1.500 francs pour chaque nouvelle place
-créée entre le 1er juillet 2010 et le 31 décembre 2014.
+a) dans le domaine parascolaire 1er cycle scolaire: 1.000 francs pour chaque
+nouvelle place créée entre le 1er janvier 2015 et le 31 décembre 2020;
+b) dans le domaine parascolaire 2e cycle scolaire: 500 francs pour chaque
+nouvelle place créée entre le 1er janvier 2015 et le 31 décembre 2020.
 4
 
 Le programme d'impulsion est financé par le fonds pour les structures
@@ -624,7 +662,7 @@ l'entrée en vigueur de la loi sont réputées remplir les conditions prévues p
 celle-ci pour bénéficier des subventions.
 
 Abrogation du droit Art. 50
-8)
+16)
 en vigueur
 
 La loi sur les structures d'accueil de la petite enfance, du 6 février
@@ -633,7 +671,7 @@ La loi sur les structures d'accueil de la petite enfance, du 6 février
 Promulgation et
 entrée en vigueur
 
-Art. 519)
+Art. 5117)
 
 1
 
@@ -651,16 +689,25 @@ Abrogé.
 
 Abrogé.
 
+15)
+
+er
+
+Teneur selon L du 2 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014 et L du
+er
+20 janvier 2015 (FO 2015 N° 5) avec effet au 1 août 2015
+16)
+FO 2001 N° 35
+17)
+Teneur selon D du 30 mars 2011 (FO 2011 N° 14)
+
+9
+
+400.1
 La loi, dans sa teneur modifiée par décret du 30 mars 2011 (FO 2011 N° 14), a
 été acceptée en votation populaire le 19 juin 2011, par 27.012 oui contre 9.043
 non.
 Loi promulguée par le Conseil d'Etat le 6 juillet 2011.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2012.
 
-8)
-9)
-
-FO 2001 N° 35
-Teneur selon D du 30 mars 2011 (FO 2011 N° 14)
-
-9
+10
