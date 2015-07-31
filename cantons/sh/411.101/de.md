@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.101"
 title: "Verordnung des Erziehungsrates betreffend die Schulordnung der Primar- und Orientierungsschulen des Kantons Schaffhausen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/72048/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/72049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14261"
 format: "pdf"
 ---
@@ -244,9 +244,9 @@ leistet.
 
 § 14a
 1 Auf schriftliche Anmeldung der Erziehungsberechtigten hin hat Jokertage
-jedes Kind ohne Begründung Anspruch auf zwanzig freie Halbtage
-im obligatorischen Kindergartenjahr bzw. vier freie Halbtage pro
+jedes Kind, ohne Begründung, Anspruch auf zwanzig freie Halbtage pro Schuljahr im Kindergarten bzw. vier freie Halbtage pro
 Schuljahr in der Primar- und Orientierungsschule. Die Beanspruchung dieser Jokertage ist der Kindergärtnerin bzw. dem Klassenlehrer spätestens drei Schultage vor Antritt der freien Tage oder
+17)
 Halbtage zu melden.
 2 Während Schulanlässen gemäss Semester- oder Jahresprogramm der Schule können keine Jokertage eingesetzt werden.
 § 15
@@ -277,7 +277,7 @@ gegen Schüler
 ist nach § 7 und 8 vorzugehen.
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2016
 
 5
 
@@ -372,9 +372,11 @@ am 1. Dezember 2005 (Amtsblatt 2005, S. 1563).
 15) Eingefügt durch ERB vom 25. Juni 2014, in Kraft getreten am 1. August 2014 (Amtsblatt 2014, S. 966).
 16) Aufgehoben durch ERB vom 25. Juni 2014, in Kraft getreten am
 1. August 2014 (Amtsblatt 2014, S. 966).
+17) Fassung gemäss ERB vom 24. Juni 2015, in Kraft getreten am
+1. August 2015 (Amtsblatt 2015, S. 905).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2016
 
 7
