@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.100"
 title: "Reglement über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/182066/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/182067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32195"
 format: "pdf"
 ---
@@ -37,6 +37,8 @@ ergänzen und zu präzisieren.
 
 Allgemeines und Definitionen
 
+2
+
 Art. 2
 Besoldung des Personals der obligatorischen Schulzeit
 Die Besoldung des Personals der obligatorischen Schulzeit schliesst die
@@ -44,7 +46,7 @@ gesamte Lohnsumme [d.h. die Bruttolohnsumme einschliesslich des
 Arbeitgeberanteils an den Sozialkosten nach Abzug der Lohnzusätze
 (Krankentaggeldversicherung oder andere)] ein, die der Staat für das
 Unterrichtswesen anerkennt:
-a) Unterricht der Primarstufe (einschliesslich Kindergarten);
+a) Unterricht der Primarstufe (1. bis 8. Schuljahr);
 b) Unterricht der Sekundarstufe I;
 c) Sonderschulunterricht in den kommunalen / regionalen Schulstrukturen
 der obligatorischen Schulzeit;
@@ -108,10 +110,9 @@ Schülerzahlen der obligatorischen Schulzeit
 1
 Zum Schülerbestand der obligatorischen Schulzeit und der spezialisierten
 Institutionen zählen sämtliche Schüler, die im Wallis ihren Wohnsitz haben
-und wie folgt eingeschult sind:1
-1
-a) in einer öffentlichen Walliser Primarschule (inkl. Kindergarten);
-b) in einer öffentlichen Walliser Orientierungsschule oder1
+und wie folgt eingeschult sind:1,2
+a) in einer öffentlichen Walliser Primarschule des 1. bis 8.1,2Schuljahres;1,2
+b) in einer öffentlichen Walliser Orientierungsschule oder
 c) in
 einer
 spezialisierten
@@ -119,7 +120,7 @@ Institution
 (heilpädagogische
 und
 sozialpädagogische Einrichtungen), wie im vorliegenden Reglement
-aufgelistet, an der die obligatorische Schulzeit absolviert werden kann.1
+aufgelistet, an der die obligatorische Schulzeit absolviert werden kann.1,2
 
 405.100
 -3Schüler aus dem Asylbereich werden nicht zum Schülerbestand dazu
@@ -155,10 +156,10 @@ Zusammenhang mit dem Grundsatz der Bürgernähe und mit der Logistik der
 Schulen der obligatorischen Schulzeit stehen.
 2
 Die persönlichen Daten der Schüler werden nach Unterrichtsstufe
-(Unterstufe inkl. Kindergarten, Orientierungsstufe, spezialisierte Institutionen)
-in die Datenbank zur Schulverwaltung erfasst, wofür die Schuldirektionen
-bzw. die Schulkommissionen, die Gemeinden oder Gemeindevereinigungen
-die Verantwortung tragen.
+(Primarstufe, Orientierungsstufe, spezialisierte Institutionen) in die Datenbank
+zur Schulverwaltung erfasst, wofür die Schuldirektionen bzw. die
+Schulkommissionen, die Gemeinden oder Gemeindevereinigungen die
+Verantwortung tragen.2
 3
 Die Schuldirektion bzw. die Schulkommission, die Gemeinde oder die
 Gemeindevereinigung muss die Liste mit den per 31. Dezember in ihrer/n
@@ -189,11 +190,11 @@ eingetragenen Angaben massgebend.1
 Die Gemeinden sind dafür verantwortlich, ihre Beiträge für die
 verschiedenen
 Unterrichtsstufen
-(Unterstufe
-inkl.
-Kindergarten,
-Orientierungsstufe, spezialisierte Institutionen) basierend auf dem geltenden
-harmonisierten Rechnungsmodell zu budgetieren und zu verbuchen.
+(Primarstufe,
+Orientierungsstufe,
+spezialisierte Institutionen) basierend auf dem geltenden harmonisierten
+2
+Rechnungsmodell zu budgetieren und zu verbuchen.
 7
 Die Gemeinden müssen ihre Beiträge gemäss den Bestimmungen der
 Verordnung zum Inkasso- und Eintreibungsverfahren vom 28. Juni 2006
@@ -239,8 +240,8 @@ Aufgaben und Verantwortlichkeit des Kantons
 1
 Das Departement verrechnet jeder Gemeinde des Kantons jährlich vor dem
 31. Mai die Beiträge für die per 31. Dezember in der Gemeinde wohnhaften
-Schüler der Unterstufe (inkl. Kindergarten), Orientierungsstufe und der
-spezialisierten Institutionen.
+Schüler der Primarstufe (1. bis 8. Schuljahr), Orientierungsstufe und der
+spezialisierten Institutionen.2
 2
 Diese Jahresrechnung beinhaltet die provisorischen Beiträge für das laufende
 Jahr sowie den Saldo für die provisorische und definitive Abrechnung des
@@ -301,6 +302,8 @@ spezialisierten Institutionen vom 20. Juni
 2012
 1
 Änderung vom 11. Februar 2015
+2
+Änderung vom 16. März 2016
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -311,5 +314,9 @@ Inkrafftreten
 01.01.2012
 
 Abl. Nr. 8/2015
+Abl. Nr. 13/2016;
+Abl. Nr. 51/2013;
+Abl. Nr. 8/2015
 
 01.01.2015
+01.08.2015
