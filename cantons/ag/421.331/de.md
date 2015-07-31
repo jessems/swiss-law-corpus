@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/946/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/948/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Förderung von Kindern und Jugendlichen mit
 besonderen schulischen Bedürfnissen
-Vom 28. Juni 2000 (Stand 1. August 2014)
+Vom 28. Juni 2000 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 15a Abs. 3 und 91 Abs. 1 des Schulgesetzes vom
@@ -108,8 +108,7 @@ Bei paralleler Führung von Regelklassen mit heilpädagogischer Unterstützung u
 Kleinklassen dürfen die vom Kanton zugeteilten Lektionen insgesamt nicht höher
 sein als bei Führung von Regelklassen mit heilpädagogischer Unterstützung allein. *
 4
-Das Departement Bildung, Kultur und Sport formuliert Standards für die
-heilpädagogische Unterstützung von Regelklassen. *
+Das Departement Bildung, Kultur und Sport formuliert Standards für die heilpädagogische Unterstützung von Regelklassen. *
 § 9
 Lehrplan
 1
@@ -139,29 +138,27 @@ Muttersprache und der Kultur ihres Heimatlandes verwurzelt bleiben.
 3
 
 421.331
-§ 12 *
-Deutsch im Kindergarten
+§ 12 * Deutsch im Kindergarten
 1
 Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist,
-bewilligt das Departement Bildung, Kultur und Sport pro Abteilung für 3 Kinder 3,
-für 4 bis 6 Kinder 4, für 7 bis 10 Kinder 6, für 11 bis 13 Kinder 8 Lektionen und für
-jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann es auf
-Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen
-bewilligen. *
+bewilligt das Departement Bildung, Kultur und Sport pro Abteilung für 3 bis 4 Kinder 3, für 5 bis 7 Kinder 4, für 8 bis 11 Kinder 6, für 12 bis 14 Kinder 7 Lektionen
+und für jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann
+es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen bewilligen. *
 § 13
 Stützkurse
 1
-Schülerinnen und Schüler der 1. und 2. Klasse der Primarschule, deren Erstsprache
-nicht Deutsch ist, haben während dieser Zeit einen Anspruch auf den Besuch eines
-Stützkurses. *
+Schülerinnen und Schüler der Einschulungsklasse sowie der 1. und 2. Klasse der
+Primarschule und der Kleinklasse, deren Erstsprache nicht Deutsch ist, haben
+während dieser Zeit einen Anspruch auf den Besuch eines Stützkurses. *
 1bis
 Schülerinnen und Schüler höherer Klassen, die im Anschluss an einen Intensivkurs oder einen Integrationskurs weiterer Förderung zur Beherrschung der deutschen
 Sprache bedürfen, haben für eine Dauer von bis zu drei Jahren Anspruch auf den Besuch eines Stützkurses. *
 2
 Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse im Umfang
 von zwei Lektionen pro Woche und kann in Ausnahmefällen eine Verlängerung von
-maximal einem Semester gewähren. In der Regel werden in einem Kurs maximal sechs Schülerinnen und Schüler gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als zwei Lektionen pro Woche bewilligt werden. Werden
-nicht mindestens zwei Schülerinnen oder Schüler unterrichtet, besteht nur Anspruch
+maximal einem Semester gewähren. In der Regel werden in einem Kurs maximal sechs Schülerinnen und Schüler gemeinsam unterrichtet, in einem Kurs der Einschulungsklasse maximal zehn Schülerinnen und Schüler. Bei der Bildung grösserer
+Kurse können mehr als zwei Lektionen pro Woche bewilligt werden. Werden nicht
+mindestens zwei Schülerinnen oder Schüler unterrichtet, besteht nur ein Anspruch
 auf eine Lektion. *
 3
 Die Lektionen sind gleichmässig über die Woche zu verteilen. *
@@ -185,7 +182,8 @@ Die Lektionen sind gleichmässig über die Woche zu verteilen. *
 § 15
 Einschulungsbegleitung
 1
-Schülerinnen und Schülern, die nach Beginn der Primarschule oder später aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs gewährt werden. *
+Schülerinnen und Schülern, die nach Beginn der Primarschule oder später aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs
+gewährt werden. *
 2
 Das Departement Bildung, Kultur und Sport kann als Einschulungsbegleitung pro
 Schülerin bzw. Schüler eine Lektion während 12 Schulwochen bewilligen.
@@ -333,8 +331,7 @@ c) * Individuelle Lernvereinbarung.
 3
 Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981 1) kann das Departement Bildung, Kultur und Sport auf
 Antrag der Schulpflege und Empfehlung des Inspektorats unterstützende Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. *
-§ 26a *
-Berichterstattung
+§ 26a * Berichterstattung
 1
 Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres
 Schulangebots zusätzliche unterstützende Massnahmen im Einzelfall bewilligt wurden, haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines
@@ -360,9 +357,9 @@ Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
 8
 
-SAR 401.100
-
 …
+
+SAR 401.100
 
 421.331
 § 31 *
@@ -384,13 +381,11 @@ SAR 401.100
 …
 
 6bis Spezialklassen *
-§ 34a *
-Zweck
+§ 34a * Zweck
 1
 Schülerinnen und Schüler mit disziplinarischen oder sozialen Auffälligkeiten erhalten in Spezialklassen die Möglichkeit, ihre schulische Situation zu verbessern, damit
 sie nach rund 20 Wochen wieder in ihre Herkunftsschule oder eine andere Regel klasse zurückkehren und ihre Grundausbildung abschliessen können.
-§ 34b *
-Zuweisung
+§ 34b * Zuweisung
 1
 Die Schulpflege am Herkunftsort der betreffenden Schülerin beziehungsweise des
 betreffenden Schülers entscheidet aufgrund folgender Unterlagen über die Zuweisung:
@@ -411,8 +406,7 @@ Kultur und Sport die Zustimmung zur beabsichtigten Zuweisung einzuholen.
 9
 
 421.331
-§ 34c *
-Organisation
+§ 34c * Organisation
 1
 Spezialklassen werden regional als Tagesschulen geführt, die bei der Gestaltung
 der Tagesstruktur auf die Mitarbeit und Mitverantwortung der Schülerinnen und
@@ -420,16 +414,14 @@ Schüler aufbaut.
 2
 Zeugnis und Promotionsentscheide bleiben in der Zuständigkeit der betreffenden Lehrpersonen und Instanzen der Herkunftsschule. Basis bildet der Lernbericht
 der Lehrpersonen der Spezialklasse.
-§ 34d *
-Unterricht
+§ 34d * Unterricht
 1
 Der Unterricht umfasst die Kernfächer gemäss Lehrplan des jeweiligen Schuljahrs
 der Schülerin oder des Schülers. Erweiterungsfächer werden soweit möglich angeboten.
 2
 Für Jugendliche ab vollendetem 14. Altersjahr dürfen Kooperationslösungen mit
 dem lokalen Gewerbe vereinbart werden.
-§ 34e *
-Wiedereingliederung
+§ 34e * Wiedereingliederung
 1
 Die Wiedereingliederung in die Herkunftsschule erfolgt nach rund 20 Wochen auf
 der Grundlage eines Austrittsgesprächs.
@@ -782,20 +774,35 @@ AGS 2014/3-15
 421.331
 Beschluss
 26.03.2014
+21.01.2015
+21.01.2015
+21.01.2015
 
 12
 
 Inkrafttreten
 01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
 
 Element
+§ 13 Abs. 2
+§ 12 Abs. 1
+§ 13 Abs. 1
 § 13 Abs. 2
 
 Änderung
 geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2014/3-15
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
 
 421.331
 
@@ -826,10 +833,13 @@ Titel 2.
 § 12
 § 12 Abs. 1
 § 12 Abs. 1
+§ 12 Abs. 1
+§ 13 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 1
 § 13 Abs. 1bis
+§ 13 Abs. 2
 § 13 Abs. 2
 § 13 Abs. 3
 § 14 Abs. 1
@@ -859,9 +869,6 @@ Titel 6.4.
 § 34
 Titel 6bis
 § 34a
-§ 34b
-§ 34c
-§ 34d
 
 Beschluss
 27.06.2012
@@ -889,11 +896,14 @@ Beschluss
 20.06.2006
 27.06.2012
 26.03.2014
+21.01.2015
 11.03.2009
 27.06.2012
 26.03.2014
+21.01.2015
 26.03.2014
 26.03.2014
+21.01.2015
 20.06.2006
 27.06.2012
 20.06.2006
@@ -920,9 +930,6 @@ Beschluss
 19.08.2009
 19.08.2009
 19.08.2009
-20.11.2013
-20.11.2013
-20.11.2013
 20.11.2013
 20.11.2013
 
@@ -952,11 +959,14 @@ Inkrafttreten
 01.01.2007
 01.08.2013
 01.08.2014
+01.08.2015
 01.08.2010
 01.08.2013
 01.08.2014
+01.08.2015
 01.08.2014
 01.08.2014
+01.08.2015
 01.01.2007
 01.08.2013
 01.01.2007
@@ -983,9 +993,6 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
-01.08.2014
-01.08.2014
-01.08.2014
 01.08.2014
 01.08.2014
 
@@ -1018,37 +1025,37 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 
@@ -1078,11 +1085,14 @@ AGS 2006 S. 137
 AGS 2006 S. 137
 AGS 2012/7-14
 AGS 2014/3-15
+AGS 2015/2-3
 AGS 2010 S. 41
 AGS 2012/7-14
 AGS 2014/3-15
+AGS 2015/2-3
 AGS 2014/3-15
 AGS 2014/3-15
+AGS 2015/2-3
 AGS 2006 S. 137
 AGS 2012/7-14
 AGS 2006 S. 137
@@ -1109,9 +1119,6 @@ AGS 2010 S. 54
 AGS 2010 S. 54
 AGS 2010 S. 54
 AGS 2010 S. 54
-AGS 2014/3-7
-AGS 2014/3-7
-AGS 2014/3-7
 AGS 2014/3-7
 AGS 2014/3-7
 
@@ -1119,18 +1126,33 @@ AGS 2014/3-7
 
 421.331
 Element
+§ 34b
+§ 34c
+§ 34d
 § 34e
 
 14
 
 Beschluss
 20.11.2013
+20.11.2013
+20.11.2013
+20.11.2013
 
 Inkrafttreten
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.2014
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
+AGS 2014/3-7
+AGS 2014/3-7
+AGS 2014/3-7
 AGS 2014/3-7
