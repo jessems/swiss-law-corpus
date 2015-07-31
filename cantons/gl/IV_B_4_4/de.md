@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IV B/4/4"
 title: "Verordnung über die Aufnahme in die Kantonsschule"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/34250/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/34252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6932"
 format: "pdf"
 ---
 
 IV B/4/4
 Verordnung über die Aufnahme in die Kantonsschule *
-Vom 6. Juni 1995 (Stand 1. September 2014)
+Vom 6. Juni 1995 (Stand 1. August 2015)
 
 Der Regierungsrat,
 gestützt auf Artikel 8 Absatz 2 der Schulordnung der Kantonsschule1),
@@ -162,16 +162,17 @@ Anmeldung; Durchführung der Aufnahmeprüfung
 
 1
 
-Der Anmeldetermin ist Mitte Februar und wird rechtzeitig im Amtsblatt des
-Kantons Glarus bekanntgegeben. Mit der Anmeldung ist die Beurteilung der
-abgebenden Stufe (Art. 5) sowie die schriftliche Wahlarbeit (Art. 6) einzureichen. *
+Die Schulleitung legt die Anmelde- und Prüfungstermine fest. Sie werden
+im Amtsblatt des Kantons Glarus bekannt gegeben. *
+1a
+Mit der Anmeldung sind die Beurteilung der abgebenden Stufe (Art. 5) und
+die schriftliche Wahlarbeit (Art. 6) einzureichen. *
 2
-Die Aufnahmeprüfung findet Mitte bis Ende März statt. Sie ist nicht öffentlich. Die Durchführung erfolgt in der Regel gemeinsam durch Lehrkräfte der
-Kantonsschule und der abgebenden Stufen. *
+Die Aufnahmeprüfung ist nicht öffentlich. Sie wird in der Regel von den
+Lehrkräften der Kantonsschule und der abgebenden Stufen durchgeführt. *
 3
-Die Aufnahmeprüfung ist für Schülerinnen und Schüler mit Wohnsitz im
-Kanton Glarus grundsätzlich kostenlos. Bei Doppelanmeldungen (Gymnasium / FMS) sowie bei Ausserkantonalen wird jedoch mit der Anmeldung eine
-Prüfungsgebühr von 200 Franken erhoben. *
+Für Lernende mit Wohnsitz im Kanton Glarus ist die Aufnahmeprüfung
+kostenlos. Für Lernende mit ausserkantonalem Wohnsitz und bei Doppelanmeldungen (Gymnasium / FMS) beträgt die Prüfungsgebühr 200 Franken. *
 Art. 8
 1
 
@@ -591,6 +592,46 @@ geändert
 
 SBE 2014 55
 
+16.06.2015
+
+01.08.2015
+
+Art. 7 Abs. 1
+
+geändert
+
+SBE 2015 18
+
+16.06.2015
+
+01.08.2015
+
+Art. 7 Abs. 1a
+
+eingefügt
+
+SBE 2015 18
+
+16.06.2015
+
+01.08.2015
+
+Art. 7 Abs. 2
+
+geändert
+
+SBE 2015 18
+
+16.06.2015
+
+01.08.2015
+
+Art. 7 Abs. 3
+
+geändert
+
+SBE 2015 18
+
 5
 
 IV B/4/4
@@ -776,6 +817,26 @@ geändert
 
 SBE 2013 30
 
+Art. 7 Abs. 1
+
+16.06.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 18
+
+Art. 7 Abs. 1a
+
+16.06.2015
+
+01.08.2015
+
+eingefügt
+
+SBE 2015 18
+
 Art. 7 Abs. 2
 
 04.07.2013
@@ -786,6 +847,16 @@ geändert
 
 SBE 2013 30
 
+Art. 7 Abs. 2
+
+16.06.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 18
+
 Art. 7 Abs. 3
 
 04.07.2013
@@ -795,6 +866,16 @@ Art. 7 Abs. 3
 eingefügt
 
 SBE 2013 30
+
+Art. 7 Abs. 3
+
+16.06.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 18
 
 Art. 8a
 
@@ -937,3 +1018,7 @@ geändert
 SBE 2014 55
 
 6
+
+IV B/4/4
+
+7
