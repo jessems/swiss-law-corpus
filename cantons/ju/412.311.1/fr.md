@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.311.1"
 title: "Règlement concernant l’organisation des études au Lycée cantonal"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/49165/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/49167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9280"
 format: "pdf"
 ---
@@ -18,16 +18,13 @@ du 17 janvier 2001
 Le Département de l'Education,
 vu l'ordonnance fédérale du 15 février 1995 sur la reconnaissance des
 certificats de maturité gymnasiale (ORM)1),
-vu le règlement de la Conférence suisse des directeurs cantonaux de
-l'instruction publique du 16 janvier 1995 sur la reconnaissance des
-certificats de maturité gymnasiale (RRM)2),
-vu l'article 10, alinéas 1 et 3, de la loi du 9 novembre 1978 sur les
-écoles moyennes3),
+vu la loi du 1er octobre 2008 sur l'enseignement et la formation des
+niveaux secondaire II et tertiaire et sur la formation continue 2),
 vu l'ordonnance du 6 décembre 1978 concernant les examens
 ordinaires de baccalauréat et de maturité dans les lycées de la
-République et Canton du Jura4),
+République et Canton du Jura3,
 vu les plans d'études cadres pour les écoles de maturité arrêtés par la
-Conférence suisse des directeurs cantonaux de l'instruction publique,
+Conférence suisse des directeurs cantonaux de l'instruction publique,9)
 arrête :
 
 SECTION 1 : Dispositions générales
@@ -48,9 +45,11 @@ indifféremment aux femmes et aux hommes.
 Objectifs de la
 formation
 
-Art. 3 La formation dispensée au Lycée cantonal poursuit les objectifs
-fixés aux articles 7 de la loi sur les écoles moyennes et 5 du règlement
-sur la reconnaissance des certificats de maturité gymnasiale.
+Art. 310) La formation dispensée au Lycée cantonal poursuit les
+objectifs fixés aux articles 30 de la loi sur l'enseignement et la
+formation des niveaux secondaire II et tertiaire et sur la formation
+continue2) et 5 de l'ordonnance fédérale sur la reconnaissance des
+certificats de maturité gymnasiale (ORM)1).
 
 Durée des
 études
@@ -64,20 +63,17 @@ s'appliquent
 
 412.311.1
 
-2
+2 Elles sont précédées d’un enseignement de caractère prégymnasial
 
-Elles sont précédées d’un enseignement de caractère prégymnasial
 dispensé par l'école secondaire dans le cadre de la scolarité
 obligatoire. L'organisation, la grille horaire et le plan d'études de l'école
 secondaire prennent en compte les objectifs généraux assignés aux
 études conduisant à l'obtention de la maturité.
 Certificat
 
-Art. 56) Le certificat de maturité est délivré au terme du cursus
+Art. 56)10) Le certificat de maturité est délivré au terme du cursus
 d'études mentionné à l'article 4, conformément à l'ordonnance fédérale
-sur la reconnaissance des certificats de maturité gymnasiale1) et au
-règlement sur la reconnaissance des certificats de maturité
-gymnasiale2).
+sur la reconnaissance des certificats de maturité gymnasiale 1).
 SECTION 2 : Grille horaire
 
 Structure
@@ -92,34 +88,40 @@ travail de maturité, ainsi que des cours facultatifs.6)
 Selon les règles y relatives et sous réserve, le cas échéant, du
 respect des normes en matière d’effectifs, le programme
 d’enseignement offre diverses possibilités de choix aux élèves.
-3
+3 Les élèves préparent et effectuent leurs choix dans l'année scolaire
 
-Les élèves préparent et effectuent leurs choix dans l'année scolaire
 qui précède leur mise en application pratique. Le Département de la
 Formation, de la Culture et des Sports (ci-après : "Département")
 arrête les modalités.6)
-4
-
 L’enseignement est conçu de manière à favoriser une approche
 intégrée de la formation, dépassant les clivages traditionnels entre les
 disciplines. Le libellé du plan d'études, les activités liées au travail de
 maturité et une collaboration régulière entre les enseignants visent à
 ce but.
+4
+
 Disciplines
 fondamentales
 
 Art. 76) Les disciplines fondamentales sont :
-le français;
-une deuxième langue nationale à choisir entre l'allemand ou l'italien;
-une troisième langue à choisir entre l'italien, l'anglais, le latin ou le
+ le français;
+ une deuxième langue nationale à choisir entre l'allemand ou l'italien;
+ une troisième langue à choisir entre l'italien, l'anglais, le latin ou le
 grec, à l’exclusion de la deuxième langue nationale choisie;
-les mathématiques;
-la biologie;
-la chimie;
-la physique;
+ les mathématiques;
+ la biologie;
+ la chimie;
+ la physique;
+
 2
 
 412.311.1
+
+
+
+
+
+
 l'histoire;
 la géographie;
 l'introduction à l'économie et au droit;
@@ -128,16 +130,15 @@ la philosophie, enseignée en deuxième et troisième années; pour les
 élèves qui ont choisi une option spécifique scientifique,
 l'enseignement de la philosophie en deuxième année est remplacée
 par un cours de mathématiques;
-l'environnement et société;
-l'éducation physique et sportive.
+ l'environnement et société;
+ l'éducation physique et sportive.
 Option
 spécifique
 
 Art. 8 1 Durant les trois années du cursus, les élèves étudient une
 discipline ou un groupe de disciplines à titre d'option spécifique.
-2
+2 Ils opèrent un choix entre les disciplines ou groupes de disciplines
 
-Ils opèrent un choix entre les disciplines ou groupes de disciplines
 suivants : allemand, italien, anglais, latin, grec, espagnol, physique et
 applications des mathématiques, biologie et chimie, économie et droit,
 arts visuels, musique ou théâtre.
@@ -147,13 +148,11 @@ complémentaire
 Art. 9 1 Durant les deux dernières années du cursus, les élèves
 étudient une discipline ou un groupe de disciplines à titre d'option
 complémentaire.
-2
+2 Ils opèrent un choix entre les disciplines ou groupes de disciplines
 
-Ils opèrent un choix entre les disciplines ou groupes de disciplines
 suivants : applications des mathématiques, informatique, physique,
 chimie, biologie, histoire, géographie, économie et droit, science des
 religions, arts visuels, musique, théâtre ou sport.6)
-
 Règles de choix
 des disciplines
 
@@ -170,12 +169,13 @@ secondaire dans la discipline considérée;
 être choisie comme option spécifique;
 4. une même discipline ne peut pas être choisie comme option
 spécifique et comme option complémentaire;
-5. pour l'option spécifique , le choix du latin ou du grec nécessite
-d’avoir suivi les cours dispensés à l'école secondaire dans la
-discipline considérée;
+
 3
 
 412.311.1
+5. pour l'option spécifique, le choix du latin ou du grec nécessite
+d’avoir suivi les cours dispensés à l'école secondaire dans la
+discipline considérée;
 6. le choix d'une option spécifique dans le domaine des sciences
 exclut le choix de l'option complémentaire "applications des
 mathématiques";
@@ -247,7 +247,47 @@ Biologie
 0
 0
 
-Histoire
+Mathématiques
+& Sciences
+expérimentales
+
+Langue 1
+
+2e
+
+Langue 2
+
+1e
+
+Langue 3
+
+Disciplines
+fondamentales
+
+Options spécifiques
+
+Options
+complémentaires
+
+Allemand
+Italien
+Anglais
+Latin
+Grec
+Espagnol
+Physique / Application
+des mathématiques1)
+
+Chimie – Biologie1)
+
+Application des
+mathématiques
+Physique
+Informatique
+Chimie
+Biologie
+
+4
 
 1
 
@@ -280,61 +320,9 @@ Géographie + Sciences
 
 1
 
-Sciences
-humaines
-
-Mathématiques
-& Sciences
-expérimentales
-
-Langue 1
-
-2e
-
-Langue 2
-
-1e
-
-Langue 3
-
-Disciplines
-fondamentales
-
-Options spécifiques
-
-Options
-complémentaires
-
-Allemand
-Italien
-Anglais
-Latin
-Grec
-Espagnol
-Physique / Application
-des mathématiques1)
-
-Chimie – Biologie
-
-Economie - Droit
-
-1)
-
-Application des
-mathématiques
-Physique
-Informatique
-Chimie
-Biologie
-Histoire
-Géographie
-Economie - Droit
-Science des
-religions
-
-4
-
 Arts
+
+Arts visuels ou musique2)
 
 2
 
@@ -391,7 +379,10 @@ Travail de maturité
 
 Total
 
-Arts visuels ou musique2)
+Sciences
+humaines
+
+Histoire
 
 Options
 
@@ -405,6 +396,14 @@ scientifiques
 
 35.5 34.5
 
+Histoire
+Géographie
+Economie - Droit
+
+Economie - Droit
+
+Science des
+religions
 Arts visuels
 Musique
 Théâtre
@@ -471,27 +470,31 @@ b) Option spécifique "Biologie et chimie"
 Biologie
 Chimie
 Mathématiques
-2
-
-Le choix d'une option spécifique d'orientation scientifique entraîne en
-deuxième année du cursus la fréquentation d'un cours de
-mathématique en lieu et place de la philosophie.
 
 5
 
 412.311.1
 
+2 Le choix d'une option spécifique d'orientation scientifique entraîne en
+
+deuxième année du cursus la fréquentation
+mathématique en lieu et place de la philosophie.
 Enseignement
 de la musique
+
+d'un
+
+cours
+
+de
 
 Art. 13 1 Les élèves qui ont choisi la musique en qualité de discipline
 fondamentale, d'option spécifique ou d'option complémentaire suivent,
 en supplément de l'enseignement figurant à la grille horaire, un
 enseignement de musique instrumentale pour l'instrument de leur
 choix.
-2
+2 Le Lycée assure un enseignement de la musique instrumentale pour
 
-Le Lycée assure un enseignement de la musique instrumentale pour
 un ensemble déterminé d'instruments à raison d'une demi-leçon
 hebdomadaire par élève.
 3
@@ -501,9 +504,8 @@ instrumentale en dehors du Lycée pour autant qu'ils puissent ainsi
 acquérir un niveau d'aptitudes au moins analogue à celui qui est
 assuré au Lycée. Ils reçoivent à ce titre une indemnité forfaitaire
 annuelle dont le montant est fixé par le Département.6)
-4
+4 Les élèves peuvent suivre les cours de la chorale qui est considérée
 
-Les élèves peuvent suivre les cours de la chorale qui est considérée
 comme instrument de leur choix.7)
 Education
 physique
@@ -515,7 +517,7 @@ réservés sur la base de certificats médicaux appropriés.
 
 Les résultats obtenus par les élèves en éducation physique et
 sportive donnent lieu à l'inscription d'une note dans le bulletin
-semestriel. Cette note compte pour la promotion des élèves.6)
+semestriel. Cette note compte pour la promotion des élèves. 6)
 3
 
 Au cas où un élève ne pourrait pas suivre les cours d'éducation
@@ -523,6 +525,11 @@ physique pour des raisons médicales, les professeurs mettent en
 place un programme spécial qui est évalué et compte pour la
 promotion.7)
 Art. 158)
+
+6
+
+412.311.1
+
 Cours de base
 en anglais
 
@@ -531,29 +538,22 @@ fondamentale ni comme option spécifique ont la possibilité de suivre
 un cours de base en anglais selon une dotation de deux leçons
 hebdomadaires annuelles.
 
-6
-
-412.311.1
-
 Cours facultatifs
 
 Art. 17 1 Les élèves ont la faculté de compléter leur programme
 obligatoire en choisissant un ou deux cours facultatifs, organisés par
 le Lycée lui-même ou en collaboration avec d’autres établissements.
-2
+2 Les cours facultatifs portent principalement sur des domaines qui ne
 
-Les cours facultatifs portent principalement sur des domaines qui ne
 sont enseignés ni comme discipline fondamentale, ni en option
 spécifique et ni en option complémentaire, à l'exception du théâtre qui
-peut être proposé sous la forme d'atelier préparant un spectacle.6)
-3
+peut être proposé sous la forme d'atelier préparant un spectacle. 6)
+3 L'inscription d'un élève à un cours facultatif l'engage pour toute la
 
-L'inscription d'un élève à un cours facultatif l'engage pour toute la
 durée du cours ou, pour les cours qui s'étendent sur une année ou
 plus, pour une année complète.
-4
+4 Les cours facultatifs peuvent être dispensés selon l'horaire annuel
 
-Les cours facultatifs peuvent être dispensés selon l'horaire annuel
 traditionnel, mais aussi de manière concentrée ou irrégulière en cours
 d'année scolaire. Ils sont organisés en procédant au regroupement
 d'élèves de classes, de degrés, voire d'établissements différents.
@@ -585,14 +585,13 @@ prévus au chiffre 1;
 3.
 pour les options complémentaires, les effectifs des groupes se
 situent entre 8 et 16 élèves;
-6)
-4.
-pour les cours facultatifs, un effectif minimal de 8 élèves par
-cours à l'ouverture de celui-ci est requis.
-
 7
 
 412.311.1
+4.6)
+
+pour les cours facultatifs, un effectif minimal de 8 élèves par
+cours à l'ouverture de celui-ci est requis.
 
 2
 
@@ -600,21 +599,18 @@ Les normes ci-dessus servent de référence pour la constitution
 initiale des groupes; les fluctuations des effectifs durant le cursus
 d'études, notamment en fonction de départs ou de non-promotions,
 demeurent réservées.
-3
+3 La direction du Lycée compose les groupes d'élèves en fonction de
 
-La direction du Lycée compose les groupes d'élèves en fonction de
 la grille horaire, des choix des élèves et des normes ci-dessus. Elle
 veille à concilier le maintien d'une offre aussi large que possible avec
 les préceptes d’une gestion économe.
-4
+4 Pour assurer le maintien de certaines disciplines conformément aux
 
-Pour assurer le maintien de certaines disciplines conformément aux
 normes ci-dessus, l'enseignement peut être organisé de manière
 cyclique par une réunion au sein d'un même groupe d’élèves de
 plusieurs années du cursus.
-5
+5 Dans des cas particuliers, le Département peut, sur proposition du
 
-Dans des cas particuliers, le Département peut, sur proposition du
 directeur général du Centre jurassien d'enseignement et de formation,
 accorder des dérogations à l'application des normes en matière
 d'effectifs.6)
@@ -630,25 +626,21 @@ devant un jury.
 
 Le sujet du travail de maturité doit être original, à la portée d'un
 lycéen et d'une ampleur appropriée.
-3
-
 Le travail de maturité tend à la mise en œuvre de méthodes de
 recherche, à la promotion d'approches transdisciplinaires et, autant
 que possible, au développement du travail en groupe.
-Choix du travail
-de maturité
-
-Art. 20 1 Les élèves effectuent leur travail de maturité dans un champ
-compris dans leur option spécifique ou leur option complémentaire. Ils
-peuvent également l'accomplir en français, pour autant que ce travail
-consiste en une œuvre de création. A titre tout à fait exceptionnel,
-avec l'accord de la direction du Lycée cantonal, le sujet du travail de
-maturité peut être choisi dans une autre discipline que l'option
-spécifique ou l'option complémentaire.6)
+3
 
 8
 
 412.311.1
+
+Choix du travail
+de maturité
+
+Art. 20 1 Les élèves effectuent leur travail de maturité dans une
+discipline enseignée au Lycée cantonal dont ils suivent ou ont suivi
+l'enseignement durant une année au moins. 6)10)
 2
 
 Durant le premier semestre de deuxième année, les groupes de
@@ -680,56 +672,51 @@ besoins en la matière.
 3
 
 Durant l'accomplissement du travail de maturité, les élèves
-bénéficient d'un appui régulier de la part du professeur de la discipline
-dans laquelle ils ont choisi leur sujet.
-4
+bénéficient d'un appui régulier de la part d'un enseignant de
+l'établissement.10)
+4 Un contrat passé entre les élèves et les professeurs concernés par
 
-Un contrat passé entre les élèves et les professeurs concernés par
 les travaux de maturité prévoit les éléments suivants :
-l'organisation d'environ quatre séances de travail consacrées à la
+ l'organisation d'environ quatre séances de travail consacrées à la
 mise en place et à l'organisation générale du travail de maturité;
-les jours et les heures de la semaine où il sera possible pour les
+ les jours et les heures de la semaine où il sera possible pour les
 professeurs et les élèves de se rencontrer;
-la tenue d'un carnet de bord dans lequel seront consignées les
+ la tenue d'un carnet de bord dans lequel seront consignées les
 différentes étapes de l'exécution du travail de maturité, les missions
 à remplir ainsi que les échéances.
-5
-
-Le travail de maturité devrait représenter pour les élèves environ une
-quarantaine d'heures de travail.
 
 9
 
 412.311.1
 
+5 Le travail de maturité devrait représenter pour les élèves environ une
+
+quarantaine d'heures de travail.
 Forme du travail
 de maturité
 
 Art. 22 1 Le travail de maturité peut prendre diverses formes : dossier
 écrit, CD-rom, CD-audio, vidéo, page internet, création plastique,
 musicale ou théâtrale, etc.
-2
+2 Lorsque
 
-Lorsque le travail de maturité n'est pas un dossier écrit, un texte
+le travail de maturité n'est pas un dossier écrit, un texte
 d'accompagnement en précise la démarche, les références
 éventuelles et les conditions de réalisation.
-3
+3 Les textes, graphiques et autres documents produits dans le cadre
 
-Les textes, graphiques et autres documents produits dans le cadre
 du travail de maturité n'excèdent en principe pas vingt pages. Les
 documents cités en référence sont joints en annexe.
-4
+4 Pour les travaux réalisés en groupe, l'ampleur du travail de maturité
 
-Pour les travaux réalisés en groupe, l'ampleur du travail de maturité
 doit être adaptée en conséquence.
 Evaluation
 
 Art. 23 1 L'évaluation du travail de maturité prend en compte de
 manière conjointe la présentation du travail proprement dite et sa
 soutenance orale durant environ quinze minutes.
-2
+2 L'évaluation du travail de maturité est assurée par un jury composé
 
-L'évaluation du travail de maturité est assurée par un jury composé
 du professeur responsable et d'un autre professeur (éventuellement
 d'un expert extérieur).
 3
@@ -741,33 +728,28 @@ responsable procède avec les élèves à une évaluation intermédiaire.
 L'évaluation du travail de maturité et de sa soutenance orale est
 opérée au moyen du barème habituel des notes, 6 étant la meilleure
 et 1 la plus mauvaise; l'usage des demi-points est autorisé.6)
-5
+5 L'élève ou le groupe d'élèves dont le travail de maturité a été évalué
 
-L'élève ou le groupe d'élèves dont le travail de maturité a été évalué
 au moyen d'une note inférieure à 4 peut présenter un complément à
 son travail de maturité sur la base de corrections. Ce complément
 débouche sur une nouvelle évaluation qui revêt alors un caractère
 définitif.6)
-6
-
-Implication des
-professeurs
-
-…8)
-
-Art. 24 1 Les professeurs participent de manière appropriée et
-équitable à l'accomplissement des travaux de maturité.
+6 …8)
 
 10
 
 412.311.1
-2
 
-La direction du Lycée veille à une répartition judicieuse des tâches
+Implication des
+professeurs
+
+Art. 24 1 Les professeurs participent de manière appropriée et
+équitable à l'accomplissement des travaux de maturité.
+2 La direction du Lycée veille à une répartition judicieuse des tâches
+
 occasionnées par les travaux de maturité.
-3
+3 Les professeurs responsables de travaux de maturité sont mis au
 
-Les professeurs responsables de travaux de maturité sont mis au
 bénéfice d'une leçon hebdomadaire annuelle d'allégement pour six
 travaux de groupes et/ou huit travaux individuels. L’éventuel expert
 extérieur prévu à l’article 23, alinéa 2, reçoit une indemnité
@@ -781,15 +763,12 @@ Plan d’études
 Art. 25 1 L'enseignement au Lycée est dispensé selon un plan
 d'études arrêté par le Département sur proposition de la conférence
 des maîtres.6)
-2
+2 Le plan d'études du Lycée se fonde sur les objectifs définis à l'article
 
-Le plan d'études du Lycée se fonde sur les objectifs définis à l'article
 5 du règlement sur la reconnaissance des certificats de maturité
 gymnasiale et sur les plans d'études cadres édictés par la Conférence
 suisse des directeurs cantonaux de l'instruction publique.
-3
-
-Le plan d'études du Lycée est publié.
+3 Le plan d'études du Lycée est publié.
 
 Interdisciplinarité
 
@@ -805,22 +784,20 @@ français afin de permettre la délivrance d'un certificat de maturité avec
 mention bilingue tel que prévu par l'article 18 du règlement sur la
 reconnaissance des certificats de maturité gymnasiale et par les
 recommandations de la commission suisse de maturité.
-2
-
-Indépendamment de l'enseignement dans la langue concernée, la
-formule d'enseignement bilingue porte, sur les trois années du cursus
-d'études du Lycée, sur un minimum de 600 leçons dispensées dans la
-langue concernée et dans les disciplines réparties dans divers
-domaines.
 
 11
 
 412.311.1
 
-3
+2 Indépendamment de l'enseignement dans la langue concernée, la
 
-Les conditions particulières d'accès, d'études et de certification finale
-de cette formule sont fixées dans des directives du Département.6)
+formule d'enseignement bilingue porte, sur les trois années du cursus
+d'études du Lycée, sur un minimum de 600 leçons dispensées dans la
+langue concernée et dans les disciplines réparties dans divers
+domaines.
+3 Les conditions particulières d'accès, d'études et de certification finale
+
+de cette formule sont fixées dans des directives du Département. 6)
 Sportifs ou
 artistes de
 haut niveau
@@ -862,6 +839,11 @@ en leçons hebdomadaires de ces branches durant le semestre
 concerné. Cette moyenne est arrondie au demi-point le plus proche.
 Si la partie décimale de la moyenne est 0.25 ou 0.75, on arrondit vers
 le haut.
+
+12
+
+412.311.1
+
 Disciplines de
 promotion
 annuelle
@@ -870,10 +852,6 @@ Art. 306) La promotion annuelle des élèves est déterminée par la
 moyenne des notes des deux bulletins semestriels obtenues dans les
 disciplines fondamentales énumérées à l'article 7, ainsi que dans
 l'option spécifique et dans l'option complémentaire.
-
-12
-
-412.311.1
 
 Bulletin suffisant
 
@@ -901,9 +879,8 @@ Répétition
 
 Art. 336) 1 L'élève non promu répète l'année scolaire au terme de
 laquelle il n'a pas été promu.
-2
+2 La répétition d'une même année scolaire n'est possible qu'une seule
 
-La répétition d'une même année scolaire n'est possible qu'une seule
 fois. L'élève doit quitter l'école lorsqu'il n'obtient pas la promotion
 annuelle deux fois consécutivement.
 Promotion et
@@ -923,20 +900,19 @@ l'enseignement de la dernière année du cursus d'études et de se
 présenter une seconde fois aux examens. Il est cependant dispensé
 du travail de maturité si celui qu’il a fourni a été évalué au moyen
 d'une note égale ou supérieure à 4.
+
+13
+
+412.311.1
+
 Instances
 compétentes
 
 Art. 35 1 Les propositions relatives à la promotion des élèves sont
 élaborées par les conseils de classe regroupant les professeurs
 concernés.
+2 Les décisions relatives à la promotion des élèves sont prises par le
 
-13
-
-412.311.1
-
-2
-
-Les décisions relatives à la promotion des élèves sont prises par le
 directeur général du Centre jurassien d'enseignement et de formation
 sur la base des propositions des conseils de classe et en conformité
 avec le présent règlement.6)
@@ -947,13 +923,12 @@ Art. 36 1 Dans des cas particuliers, un conseil de classe peut
 proposer la promotion conditionnelle d'élèves qui paraissent présenter
 les aptitudes nécessaires pour poursuivre leurs études avec succès; il
 est notamment tenu compte des progrès accomplis.
-2
+2 Une
 
-Une promotion conditionnelle ne peut être accordée qu'une seule
+promotion conditionnelle ne peut être accordée qu'une seule
 fois en cours de scolarité.
-3
+3 L'élève qui n'est pas promu à la suite d'une promotion conditionnelle
 
-L'élève qui n'est pas promu à la suite d'une promotion conditionnelle
 est soumis aux règles habituelles concernant la non-promotion
 annuelle.6)
 Dérogations
@@ -965,8 +940,12 @@ longue durée, accident, changement de lieu scolaire, langue
 maternelle étrangère ou circonstances personnelles d'une gravité
 avérée, admettre une promotion ne répondant pas aux conditions
 fixées par le présent règlement.
-SECTION 6 : Formule de la voie longue
 
+14
+
+412.311.1
+
+SECTION 6 : Formule de la voie longue
 Généralités
 
 Art. 386) Les élèves des écoles de commerce qui le désirent et qui
@@ -983,110 +962,126 @@ première année, en école de commerce et partiellement au Lycée les
 deuxième et troisième années, entièrement au Lycée la quatrième
 année.
 
-14
-
-412.311.1
-
 Conditions
 d’admission
 
-Art. 396) Sont admis à suivre la voie longue les élèves qui, au terme
-de la première année d'école de commerce, remplissent, pour les cinq
-disciplines de base - français, deuxième langue nationale, anglais,
-mathématiques, gestion financière - les deux conditions suivantes :
-a) un total d'au moins 47,5 points par addition des notes semestrielles
-des deux bulletins;
-b) dans une discipline au plus, une moyenne annuelle inférieure à 4.
+Art. 396)10) Sont admis à suivre la voie longue les élèves qui, au
+terme de la première année d'école de commerce, remplissent, pour
+les six disciplines de base - français, deuxième langue nationale,
+anglais, mathématiques, finances et comptabilité, économie et droit les deux conditions suivantes :
+a)
+
+b)
 
 Programme
 d’enseignement
 
+dans chaque discipline sont prises en compte les notes des deux
+semestres et celle de l'examen d'orientation; un total d'au moins
+85,5 points par addition des notes des deux bulletins semestriels
+et des examens d'orientation pour chaque discipline;
+dans une discipline au plus, une moyenne annuelle inférieure à
+4.
+
 Art. 40 1 Les élèves des écoles de commerce admis à suivre la voie
 longue voient leur programme aménagé de la manière suivante :
-a) en deuxième année de l'école de commerce :
-allégement de 9 leçons dans le programme de l'école de
-commerce, soit 2 leçons de mathématiques, 2 leçons d'éducation
-physique, une leçon de correspondance française, 4 leçons
-d'option;
-complément de 10 à 11 leçons selon le programme de première
-année du Lycée, soit 4 ou 5 leçons de mathématiques, 2 leçons
-de biologie, 2 leçons de chimie et 2 leçons de physique, ces trois
-derniers éléments étant obligatoirement enseignés dans le cadre
-du Lycée;
-b) en troisième année de l'école supérieure de commerce :
-allégement de 9 leçons dans le programme de l'école de
-commerce, conformément à la lettre a, premier tiret ci-dessus;
-complément de 12 ou 11 leçons selon le programme de
-deuxième année du Lycée, soit 4 ou 3 leçons de mathématiques,
-2 leçons de biologie, 2 leçons de chimie, 2 leçons de physique et
-2 leçons d'option complémentaire, ces quatre derniers éléments
-étant obligatoirement enseignés dans le cadre du Lycée;
-c) en troisième année de Lycée (soit en quatrième année de voie
-longue) :
-programme de troisième année du Lycée;
-un complément de deux leçons en musique ou en arts visuels.6)
-2
+a)10)
 
-L'option spécifique des élèves de la voie longue est obligatoirement
-"économie et droit".
-3
-
-Pour l'option complémentaire, les élèves de la voie longue ont le
-même choix que leurs condisciples du Lycée, selon les mêmes règles.
+en deuxième année de l'école de commerce :
+ allégement de 12 leçons dans le programme de l'école de
+commerce, soit 2 leçons de mathématiques, 2 leçons
+d'éducation physique, 2 leçons de marketing, 1 leçon de
+ressources humaines, 3 leçons de branches complémentaires,
+2 leçons de techniques et environnement;
+ complément de 10 à 11 leçons selon le programme de
+première année du Lycée, soit 4 ou 5 leçons de
+mathématiques, 2 leçons de biologie, 2 leçons de chimie et 2
+leçons de physique, ces trois derniers éléments étant
+obligatoirement enseignés dans le cadre du Lycée;
 
 15
 
 412.311.1
+b)10)
 
-4
+c)
 
-Le travail de maturité commerciale réalisé dans le cadre de l'école
-de commerce et de la voie longue est reconnu comme travail de
-maturité gymnasiale pour autant que son sujet porte sur un thème
-ressortissant à l'économie et au droit avec des liaisons possibles avec
-d'autres disciplines et qu'il ait été évalué conjointement par un
-professeur de l'école de commerce et par un professeur du Lycée qui
-est responsable du suivi et de la soutenance.6)
+en troisième année de l'école de commerce :
+ allégement de 10 leçons dans le programme de l'école de
+commerce, soit 2 leçons de mathématiques, 2 leçons
+d'éducation physique, 2 leçons d'analyse financière, 1 leçon
+de ressources humaines, 3 leçons de branches
+complémentaires;
+ complément de 11 ou 12 leçons selon le programme de
+deuxième année du Lycée, soit 3 ou 4 leçons de
+mathématiques, 2 leçons de biologie, 2 leçons de chimie,
+2 leçons de physique et 2 leçons d'option complémentaire, ces
+quatre derniers éléments étant obligatoirement enseignés
+dans le cadre du Lycée;
+en troisième année de Lycée (soit en quatrième année de voie
+longue) :
+ programme de troisième année du Lycée;
+ un complément de deux leçons en musique ou en arts
+visuels.6)
+
+2 L'option spécifique des élèves de la voie longue est obligatoirement
+
+"économie et droit".
+3 Pour l'option
+
+complémentaire, les élèves de la voie longue ont le
+même choix que leurs condisciples du Lycée, selon les mêmes règles.
+4 Le travail interdisciplinaire centré sur un projet (TIP) réalisé dans le
+
+cadre de l'école de commerce et de la voie longue est reconnu
+comme travail de maturité gymnasiale pour autant qu'il soit évalué
+conjointement par un professeur de l'école de commerce et par un
+professeur du Lycée qui est responsable du suivi et de la
+soutenance.6)10)
 Promotion dans
 la voie longue
 
 Art. 41 1 Pour poursuivre leur formation dans le cadre de la voie
 longue, les élèves doivent remplir toutes les conditions suivantes :
 a) au terme de la deuxième année d'école de commerce :
-un total d'au moins 45 points par addition des notes semestrielles
-des deux bulletins pour les 5 disciplines de base : français,
-deuxième langue nationale, anglais, mathématiques, gestion
-financière;
-pour les 5 disciplines précitées, pas plus d'une note inférieure à 4
-et pour les disciplines de biologie, de chimie et de physique, pas
+ un total d'au moins 54 points par addition des notes semestrielles
+des deux bulletins pour les 6 disciplines de base : français,
+deuxième langue nationale, anglais, mathématiques, finances et
+comptabilité, économie et droit;
+ pour les 6 disciplines précitées, pas plus de deux notes
+inférieures à 4;
+ pour les disciplines de biologie, de chimie et de physique, pas
 plus de deux moyennes annuelles inférieures à 3.75 et pas plus
 d'une moyenne inférieure à 3.25;
-b) au terme de la troisième année d'école de commerce :
-un total d'au moins 63 points par addition des notes semestrielles
-des deux bulletins pour les 7 disciplines suivantes : français,
-deuxième langue nationale, anglais, mathématiques, gestion
-financière, histoire, et pour la discipline conjointe économie
-d'entreprise, droit et économie politique;
-pour les 7 disciplines précitées, pas plus de deux notes
-inférieures à 4, ainsi que pour les disciplines de biologie, de
-chimie et de physique, pas plus de deux moyennes annuelles
-inférieures à 3.75 et pas plus d'une moyenne inférieure à 3.25;
-pour les disciplines de français, deuxième langue nationale et
-mathématiques, pas plus d'une moyenne annuelle inférieure à
-4.6)
-2
-
-Dans le cadre de la voie longue, un élève n'est autorisé qu'à un seul
-redoublement.
-3
-
-Dans tous les cas, les situations d'échec en voie longue donnent lieu
-à une concertation entre le Lycée et l'école de commerce.6)
 
 16
 
 412.311.1
+b) au terme de la troisième année d'école de commerce :
+ un total d'au moins 54 points par addition des notes semestrielles
+des deux bulletins pour les 6 disciplines suivantes : français,
+deuxième langue nationale, anglais, mathématiques, finances et
+comptabilité, économie et droit;
+ pour les 6 disciplines précitées, pas plus de deux notes
+inférieures à 4;
+ pour les disciplines de biologie, de chimie et de physique, pas
+plus de deux moyennes annuelles inférieures à 3.75 et pas plus
+d'une moyenne inférieure à 3.25;
+ pour les disciplines de français, deuxième langue nationale et
+mathématiques, pas plus d'une moyenne annuelle inférieure à
+4.6.6)10)
+2 Dans le cadre de la voie longue, un élève n'est autorisé qu'à un seul
 
+redoublement.
+3
+
+Les situations d'échec en voie longue donnent lieu à une
+concertation entre le Lycée et l'école de commerce. Dans des cas
+dûment prouvés, tels que maladie de longue durée, accident,
+changement de lieu scolaire, langue maternelle étrangère ou
+circonstances personnelles d'une gravité avérée, les directions des
+divisions peuvent admettre une promotion ne répondant pas aux
+conditions précitées.6)10)
 SECTION 7 : Dispositions finales
 Abrogation du
 droit en vigueur
@@ -1102,6 +1097,10 @@ l'année scolaire 2000-2001 pour les élèves de deuxième et troisième
 années du Lycée cantonal et durant l'année scolaire 2001-2002 pour
 les élèves de troisième année.
 
+17
+
+412.311.1
+
 Entrée en
 vigueur
 
@@ -1113,37 +1112,29 @@ L’EDUCATION
 La Ministre : Anita Rion
 Disposition transitoires et finales de la modification du 11 juillet
 2008
-1
+1 La présente modification entre en vigueur le 1 er août 2008.
+2 Les dispositions antérieures demeurent applicables durant l'année
 
-La présente modification entre en vigueur le 1er août 2008.
-
-2
-
-Les dispositions antérieures demeurent applicables durant l'année
 scolaire 2008-2009 pour les élèves de deuxième et troisième années
 du Lycée cantonal et durant l'année scolaire 2009-2010 pour les
 élèves de troisième année.
+
 1)
-2)
-3)
-4)
-5)
-6)
-
-7)
-
-8)
 
 RS 413.11
-RSJU 412.350
 RSJU 412.11
-RSJU 412.351
-RSJU 410.257
-Nouvelle teneur selon le ch. l du règlement du 11 juillet 2008, en vigueur depuis
+3) RSJU 412.351
+5) RSJU 410.257
+6) Nouvelle teneur selon le ch. l du règlement du 11 juillet 2008, en vigueur depuis
 le 1er août 2008
-Introduit par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1er août
+7) Introduit par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1 er août
 2008
-Abrogé par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1er août
+8) Abrogé par le ch. l du règlement du 11 juillet 2008, en vigueur depuis le 1 er août
 2008
+9) Nouvelle teneur du préambule selon le ch. l du règlement du 5 juin 2015, en
+vigueur depuis le 1er août 2015
+10) Nouvelle teneur selon le ch. l du règlement du 5 juin 2015, en vigueur depuis le
+1er août 2015
+2)
 
-17
+18
