@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "436.911.1"
-title: "Reglement über die Aufnahmeprüfung für den Studiengang Vorschulstufe und Primarstufe sowie den Studiengang Sekundarstufe I"
+title: "Reglement über die Ergänzungsprüfung"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/133675/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/133676/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23846"
 format: "pdf"
 ---
