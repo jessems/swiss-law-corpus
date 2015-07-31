@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.211"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/84988/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/84990/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17223"
 format: "pdf-layout"
 ---
@@ -99,17 +99,19 @@ Für die Unterstützung von Schülerinnen und Schülern mit besonderen pädagogi
 
 ###### § 8[^5] Umfang
 
-<sup>1</sup> Die Schulträgerhaben haben für das Sonderpädagogische Angebot Pensenpools bereitzustellen, welche der Gemeinde- oder Bezirksrat auf Antrag des Schulrates festlegt.
+<sup>1</sup> Die Schulträger haben für das Sonderpädagogische Angebot Pensenpools bereitzustellen, welche der Gemeinde- oder Bezirksrat auf Antrag des Schulrates festlegt. Die besonderen Klassen gemäss § 7 Abs. 1 Bst. a und b und Abs. 2 werden nicht dem Pensenpool belastet.
 
-<sup>2</sup> Für die integrative Förderung und die besonderen Klassen gemäss § 7 Bst. a, b und d sind pro Schulkind minimal 0.13 und maximal 0.21 Lektionen für den Pensenpool bereitzustellen.
+<sup>2</sup> Für die integrative Förderung sind pro Schulkind auf der Kindergarten- und Primarstufe minimal 0.16 und maximal 0.22 Lektionen sowie auf der Sekundarstufe I minimal 0.08 und maximal 0.16 Lektionen für den Pensenpool bereitzustellen.
 
 <sup>3</sup> Für die Psychomotoriktherapie können pro Schulkind maximal 0.03 Lektionen für den Pensenpool bereitgestellt werden.
 
 <sup>4</sup> Fremdsprachige Schulkinder haben Anspruch auf Förderung in der Unterrichtssprache, sofern sie dem Unterricht nicht zu folgen vermögen. Für die besonderen Klassen zur Förderung und Integration fremdsprachiger Kinder sind pro Schulkind maximal 0.08 Lektionen für den Pensenpool bereitzustellen.
 
-<sup>5</sup> Das Amt für Volksschulen und Sport kann auf ein begründetes Gesuch hin Abweichungen vom Umfang der Pensenpools gemäss Abs. 2 bis 4 genehmigen.
+<sup>5</sup> Kleinstschulen, mit weniger als sechs Klassen, welche eine Schulleitungsvereinbarung mit einem anderen Schulträger haben, sind nicht an die Vorgaben gemäss Absatz 2 bis 4 gebunden. Schülerinnen und Schüler von Kleinstschulen haben Anspruch auf angemessene integrative Förderung und Förderung in der Unterrichtssprache.
 
-<sup>6</sup> Die Schulleitung kontrolliert die Einhaltung des Umfanges der festgelegten Förderangebote und prüft die angeordneten Massnahmen auf ihre Notwendigkeit und Wirksamkeit.
+<sup>6</sup> Das Amt für Volksschulen und Sport kann auf ein begründetes Gesuch hin Abweichungen vom Umfang der Pensenpools gemäss Abs. 2 bis 4 genehmigen.
+
+<sup>7</sup> Die Schulleitung kontrolliert die Einhaltung des Umfanges der festgelegten Förderangebote und prüft die angeordneten Massnahmen auf ihre Notwendigkeit und Wirksamkeit.
 
 ###### § 9[^6] Zuweisung – a) Integrative Förderung und besondere Klassen
 
@@ -237,11 +239,11 @@ Der Erziehungsrat nimmt für die kantonalen Sonderschulen die Aufgaben des Schul
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17. Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 22-46), vom 26. Juni 2013 (GS 23-42), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 27. Mai 2014 (GS 24-12).
+[^1]: GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17. Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 22-46), vom 26. Juni 2013 (GS 23-42), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. Mai 2014 (GS 24-12) und vom 1. Juli 2014 (Pensenpool, GS 24-50a).
 [^2]: SRSZ 611.210.
 [^3]: Abs. 1 Bst. a, b, e und f in der Fassung vom 26. Juni 2012; Abs. 3 in der Fassung vom 17. Juni 2008.
 [^4]: Abs. 1 Bst. a in der Fassung vom 17. Juni 2008; Abs. 2 in der Fassung vom 17. Dezember 2013.
-[^5]: Abs. 5 in der Fassung vom 17. Juni 2008.
+[^5]: Abs. 5 (jetzt Abs. 6) in der Fassung vom 17. Juni 2008; Abs. 1 und 2 in der Fassung vom und Abs. 5 neu eingefügt am 1. Juli 2014, Abs. 5 und 6 werden zu Abs. 6 und 7.
 [^6]: Abs. 2 in der Fassung vom 17. Juni 2008.
 [^7]: Abs. 2 in der Fassung vom 17. Juni 2008.
 [^8]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
@@ -255,4 +257,4 @@ Der Erziehungsrat nimmt für die kantonalen Sonderschulen die Aufgaben des Schul
 [^16]: GS 16-375.
 [^17]: GS 19-304.
 [^18]: GS 20-319.
-[^19]: Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339), vom 25. November 2008 am 1. Januar 2008 (Abl 2008 2503), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1626), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 27. Mai 2014 am 1. August 2014 (Abl 2014 1410) in Kraft getreten.
+[^19]: Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339), vom 25. November 2008 am 1. Januar 2008 (Abl 2008 2503), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1626), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 27. Mai 2014 am 1. August 2014 (Abl 2014 1410) und vom 1. Juli 2014 am 1. August 2015 (Abl 2015 1619) in Kraft getreten.
