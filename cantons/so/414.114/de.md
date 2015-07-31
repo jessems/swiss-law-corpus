@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.114"
 title: "Verordnung über die gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.114/versions/4180/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.114/versions/4445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16098"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die gymnasialen Maturitätsschulen\*
 
 (Gymnasiumsverordnung; GymV)
 
-Vom 30.06.1997 (Stand 01.08.2013)
+Vom 30.06.1997 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -165,7 +165,7 @@ beschliesst:
 
 ###### § 15 Besoldungswirksame Lektionen
 
-<sup>1</sup> Für den vierjährigen Maturitätslehrgang stehen den Schulen pro Klasse im Durchschnitt höchstens 158 Jahreswochenstunden für den ordentlichen Unterricht und für die Freifächer (ohne Instrumentalunterricht und Kunstbetrachtung) zur Verfügung.\*
+<sup>1</sup> Für den vierjährigen Maturitätslehrgang stehen den Schulen pro Klasse im Durchschnitt höchstens 156 Jahreswochenstunden für den ordentlichen Unterricht und für die Freifächer (ohne Instrumentalunterricht und Kunstbetrachtung) zur Verfügung.\*
 
 <sup>2</sup> Bei Klassen mit verschiedenen Schwerpunktfächern kann die Zahl der besoldungswirksamen Lektionen um höchstens drei Jahreswochenstunden pro Jahr erhöht werden.\*
 
@@ -259,6 +259,7 @@ GS 94, 202
 | 02.04.2013 | 01.08.2013 | § 18 Abs. 1 | geändert | GS 2013, 10 |
 | 02.04.2013 | 01.08.2013 | § 21 | aufgehoben | GS 2013, 10 |
 | 02.04.2013 | 01.08.2013 | § 22 | aufgehoben | GS 2013, 10 |
+| 03.06.2014 | 01.08.2015 | § 15 Abs. 1 | geändert | GS 2014, 25 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -298,6 +299,7 @@ GS 94, 202
 | § 14 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
 | § 14 Abs. 2 | 06.05.2008 | 01.08.2008 | aufgehoben | - |
 | § 15 Abs. 1 | 27.04.2010 | 01.08.2010 | geändert | - |
+| § 15 Abs. 1 | 03.06.2014 | 01.08.2015 | geändert | GS 2014, 25 |
 | § 15 Abs. 2 | 11.04.2000 | 01.08.2000 | geändert | - |
 | § 16 | 02.04.2013 | 01.08.2013 | aufgehoben | GS 2013, 10 |
 | § 16 Abs. 3 | 11.04.2000 | 01.08.2000 | geändert | - |
