@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.415"
 title: "Besondere Studienordnung für den Master of Arts in Fine Arts der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2010-05-01"
-source: "https://zh.odat.ch/cc/414.263.415-069.html"
+version: "2015-08-01"
+source: "https://zh.odat.ch/cc/414.263.415-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23759"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -129,7 +129,7 @@ Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Aus
 
 <sup>1</sup> Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
 
-<sup>2</sup> Als Leistungsnachweise gelten insbesondere:
+<sup>2</sup> Als Leistungsnachweise gelten insbesondere:[^3]
 
 - a. schriftliche oder mündliche Prüfungen,
 - b. schriftliche Arbeiten, Übungen und Berichte,
@@ -138,8 +138,7 @@ Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Aus
 - e. Absolvierung von Kursen oder Modulen,
 - f. Standortgespräche,
 - g. Kolloquien,
-- h. Diplomarbeiten und -prüfungen,
-- i. Mentorate.
+- h. Mentorate.
 
 <sup>3</sup> Die Bedingungen der Durchführung, insbesondere Zeitpunkt, Form und Umfang der Leistungsnachweise, werden in der Modulausschreibung vor Semesterbeginn veröffentlicht.
 
@@ -160,25 +159,49 @@ Bei ungenügender Teilnehmerzahl, infolge höherer Gewalt oder bei längerem Aus
 - e. Reflexionsfähigkeit,
 - f. Kommunikationsfähigkeit.
 
-###### § 14 Diplomprüfungen und Diplomarbeiten
+###### § 14[^3] Diplomprüfung – a. Anmeldung und Leistungsnachweise
 
-<sup>1</sup> Folgende Leistungsnachweise sind für das Diplom massgebend:
+<sup>1</sup> Die Studierenden melden sich ein Semester vor dem Abschluss zur Diplomprüfung mit mindestens 90 ECTS-Punkten an, nach einer Studiendauer von mindestens drei oder höchstens fünf Semestern.
 
-- a. künstlerische Arbeit (praktischer Teil),
-- b. theoretische Arbeit (diskursiver, schriftlicher Teil),
-- c. im Falle eines Theorieabschlusses: theoretische Arbeit,
-- d. Präsentation der Diplomarbeit vor einer Jury,
-- e. Teilnahme an einer öffentlichen Präsentation.
+<sup>2</sup> Folgende Leistungsnachweise sind für die Diplomprüfung massgebend:
 
-<sup>2</sup> Diplomarbeiten von Gruppen werden als Gruppenarbeit bewertet.
+- a. Praxis und Präsentation der Praxis anhand ausgewählter Arbeiten aus der Studienzeit vor der Diplomprüfungskommission,
+- b. diskursiver, schriftlicher Teil und Präsentation des diskursiven, schriftlichen Teils vor der Diplomprüfungskommission.
 
-<sup>3</sup> Alle für das Diplom massgeblichen Leistungsnachweise werden gesamthaft als «bestanden», «nicht bestanden» oder «mit Auszeichnung» bewertet.
+###### § 14a[^4] b. Bewertungskriterien
 
-<sup>4</sup> Jeder einzelne Leistungsnachweis muss als bestanden bewertet werden, damit der Mastertitel vergeben werden kann.
+<sup>1</sup> Für die Beurteilung der Praxis und ihrer Präsentation sind folgende Kriterien massgebend:
 
-<sup>5</sup> Einzelne, als «nicht bestanden» bewertete Teile der Diplomprüfung müssen innerhalb von zwei Semestern wiederholt werden.
+- a. Qualität der konzeptionellen Grundlagen, der Recherche und der Ausführung,
+- b. Entwicklung der eigenen Praxis im Verlauf des Studiums,
+- c. Präsenz in der Öffentlichkeit mit Ausstellungen, Präsentationen oder anderen Veröffentlichungsformaten,
+- d. Potenzial der Praxis für die eigene Weiterentwicklung,
+- e. Qualität der Darlegung und Reflexion der Praxis.
 
-<sup>6</sup> Die Studiengangsleitung bestimmt für Durchführung und Bewertung der Diplomprüfung und der Diplomarbeit eine Prüfungskommission, bestehend aus drei Dozierenden des Studienganges und drei externen Expertinnen und Experten, die sich über besondere Kenntnisse im Prüfungsfach ausweisen.
+<sup>2</sup> Für die Beurteilung des diskursiven, schriftlichen Teils sind folgende Kriterien massgebend:
+
+- a. Qualität der Recherche und der konzeptionellen Grundlagen,
+- b. sprachlich und inhaltlich angemessene Darlegung und Reflektion des gewählten Themas.
+
+###### § 14b[^4] c. Bewertung
+
+<sup>1</sup> Alle für die Diplomprüfung massgebenden Leistungsnachweise werden gesamthaft beurteilt gemäss der Bewertungsskala (Anhang zur Allgemeinen Studienordnung).
+
+<sup>2</sup> Wird der diskursive, schriftliche Teil von der Konzeption her als «bestanden» beurteilt, die Ausführung jedoch mit «nicht bestanden», kann die Diplomprüfungskommission auf eine Nachbearbeitung innerhalb von drei Monaten entscheiden.
+
+<sup>3</sup> Einzelne, als «nicht bestanden» bewertete Teile der Diplomprüfung können innerhalb von einem Semester wiederholt werden. Zu diesem Zweck wird eine Prüfungskommission einberufen, die aus dem Departementsleiter oder der Departementsleiterin, dem Studiengangsleiter oder der Studiengangsleiterin und einem Experten oder einer Expertin besteht.
+
+<sup>4</sup> Das Prüfungsergebnis wird schriftlich mitgeteilt. Im Falle von «nicht bestanden» oder «Nachbearbeitung» wird der Entscheid begründet.
+
+###### § 14c[^4] d. Ablauf
+
+<sup>1</sup> Die Studiengangsleitung bestimmt für die Durchführung der Diplomprüfung eine Diplomprüfungskommission, bestehend aus zwei Dozierenden des Studiengangs und zwei externen Expertinnen oder Experten.
+
+<sup>2</sup> Die Studiengangsleitung informiert rechtzeitig über die Einzelheiten des Prüfungsablaufes.
+
+<sup>3</sup> Die Verleihung des Mastertitels verpflichtet zur Teilnahme an der öffentlichen Abschlusspräsentation.
+
+<sup>4</sup> Die definitive Auswahl der an der Abschlusspräsentation gezeigten Arbeiten obliegt der Studiengangsleitung.
 
 ###### § 15 Erteilung von ECTS-Punkten
 
@@ -278,7 +301,7 @@ Ein unbegründet versäumter Leistungsnachweis gilt als nicht bestanden.
 
 <sup>1</sup> Der Abschluss des Masterstudiums setzt insgesamt vier und mindestens drei im Studiengang absolvierte Semester voraus.
 
-<sup>2</sup> Der Mastertitel wird verliehen, wenn 120 ECTS-Punkte nachgewiesen werden und die Masterarbeit als «bestanden» oder «mit Auszeichnung» bewertet wird.
+<sup>2</sup> Der Mastertitel wird verliehen, wenn 120 ECTS-Punkte nachgewiesen werden und die Diplomprüfung bestanden wurde.[^3]
 
 # H. Schlussbestimmungen
 
@@ -290,5 +313,13 @@ Der Studiengang ist im Zeitpunkt des Erlasses der Studienordnung von den zustän
 
 Diese BSO tritt nach der Genehmigung durch den Fachhochschulrat am 1. Mai 2010 in Kraft.
 
+# I. Übergangsbestimmung zur Änderung vom 4. Februar 2015[^4]
+
+###### § 31[^4]
+
+Für Studierende des Studiengangs Master of Arts in Fine Arts, die im Zeitpunkt des Inkrafttretens von §§ 14–14 c das Diplomsemester bereits begonnen haben, gelten die Regelungen vom 3. Februar 2010.
+
 [^1]: OS 65, 199. Vom Fachhochschulrat genehmigt am 16. März 2010.
 [^2]: LS 414.262.
+[^3]: Fassung gemäss B vom 4. Februar 2015 (OS 70, 120; ABl 2015-03-20). In Kraft seit 1. August 2015.
+[^4]: Eingefügt durch B vom 4. Februar 2015 (OS 70, 120; ABl 2015-03-20). In Kraft seit 1. August 2015.
