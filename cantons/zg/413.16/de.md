@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.16"
 title: "Reglement über die Höhere Fachschule für Technik und Gestaltung (HFTG)"
 lang: "de"
-version: "2014-04-18"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.16/versions/1307/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.16/versions/1422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19939"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Reglement<br>über die Höhere Fachschule für Technik und Gestaltung (HFTG)
 
-Vom 30. August 2007 (Stand 18. April 2014)
+Vom 30. August 2007 (Stand 1. August 2015)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
-gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes Berufsbildung vom 30. August 2001[^1] und § 6 Bst. c der Delegationsverordnung vom 23. November 1999[^2]
+gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes Berufsbildung vom 30. August 2001[^1] und § 6 Bst. c der Delegationsverordnung vom 23. November 1999[^2], \*
 
 verfügt:
 
@@ -25,21 +25,26 @@ verfügt:
 
 ###### § 1 Struktur / Übersicht
 
-<sup>1</sup> Die Höhere Fachschule für Technik und Gestaltung (HFTG) ist eine Abteilung des Gewerblich-industriellen Bildungszentrums Zug (GIBZ). Sie wird von der zuständigen Prorektorin oder vom zuständigen Prorektor des GIBZ geleitet.
+<sup>1</sup> Die Höhere Fachschule für Technik und Gestaltung (HFTG) ist eine Abteilung des Gewerblich-industriellen Bildungszentrums Zug (GIBZ). \*
 
-<sup>2</sup> Die HFTG gliedert sich in eine Vollzeitausbildung mit den Lehrgängen Technik und Gestaltung sowie in berufsbegleitende Ausbildungen wie Nachdiplomstudiengänge (NDS) und Vorbereitungskurse für Berufsprüfungen (Fachausweis) und Höhere Fachprüfungen (Meisterdiplome).
+<sup>2</sup> Die HFTG gliedert sich in eine Vollzeitausbildung mit den Lehrgängen \*
 
-<sup>3</sup> NDS-Lehrgänge sind im separaten Reglement über die Nachdiplomstudiengänge am GIBZ[^3] geregelt.
+- a) \* Fachrichtung Holztechnik HF, Vertiefungsrichtung Schreinerei;
+- b) \* Fachrichtung Bauplanung HF, Vertiefungsrichtung Innenarchitektur;
+- c) \* Fachrichtung Gestalter/in HF, Vertiefungsrichtung Produktdesign;
+- d) \* dipl. Gestalter/in HF Innenausbau.
+
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Vorbereitungskurse für Berufsprüfungen und Höhere Fachprüfungen richten sich nach den einschlägigen Bestimmungen für Ausbildungsgänge, welche die zuständigen Organisationen der Arbeitswelt (OdA) erlassen.
 
-<sup>5</sup> Die Bestimmungen dieses Reglements betreffen ausschliesslich die Lehrgänge Technik und Gestaltung.
+<sup>5</sup> … \*
 
 ###### § 2 HFTG-Kommission
 
 <sup>1</sup> Die Volkswirtschaftsdirektion wählt auf Amtsdauer eine HFTG-Kommission, die 7 bis 9 Mitglieder zählt und bezeichnet deren Präsidentin oder Präsidenten.
 
-<sup>2</sup> Die Rektorin oder der Rektor des GIBZ, die Leiterin oder der Leiter der HFTG und eine Vertreterin oder ein Vertreter des Amts für Berufsbildung gehören der Kommission von Amtes wegen an. Zwei Kommissionsmitglieder rekrutieren sich aus einschlägigen Organisationen der Arbeitswelt (OdA).
+<sup>2</sup> Die für die HFTG zuständige Prorektorin oder der zuständige Prorektor, die Leiterin oder der Leiter der HFTG und eine Vertreterin oder ein Vertreter des Amts für Berufsbildung gehören der Kommission von Amtes wegen an. Zwei Kommissionsmitglieder rekrutieren sich aus einschlägigen Organisationen der Arbeitswelt (OdA). \*
 
 <sup>3</sup> Die Kommission kann Ausschüsse bilden und bei Bedarf Fachleute zuziehen.
 
@@ -48,15 +53,16 @@ verfügt:
 - a) begutachtet die Studienkonzepte und Lehrpläne;
 - b) befasst sich mit der Weiterentwicklung der HFTG;
 - c) orientiert sich über den Stand und die Qualität der Ausbildungen und kann Schulbesuche machen;
-- d) erlässt Richtlinien betreffend der Diplomarbeiten;
+- d) \* erlässt Richtlinien betreffend die Diplomarbeiten;
 - e) ernennt die Prüfungsexpertinnen und -experten auf Vorschlag der Leitung der HFTG;
-- f) erwahrt die Diplomnoten.
+- f) \* erwahrt die Diplomnoten;
+- g) \* entscheidet über Einsprachen.
 
 ###### § 3 Studium
 
-<sup>1</sup> Die Lehrgänge Technik und Gestaltung umfassen 2200 Lektion à 45 Minuten.
+<sup>1</sup> Die Lehrgänge umfassen je 3600 Lernstunden. \*
 
-<sup>2</sup> Die Ausbildung erfolgt im Präsenzunterricht (Unterrichtslektionen à 45 Minuten), in selbständigen Projektarbeiten (Lernstunden à 60 Minuten), in Praktika sowie im Selbststudium.
+<sup>2</sup> Die Ausbildung erfolgt im Präsenzunterricht, in selbständigen Projektarbeiten, in Praktika sowie im Selbststudium. \*
 
 <sup>3</sup> Das Studienkonzept gliedert sich in verschiedene Kompetenzbereiche.
 
@@ -76,10 +82,10 @@ verfügt:
 
 ###### § 5 Aufnahmebedingungen
 
-<sup>1</sup> Für die Aufnahme an die HFTG gelten folgende Bedingungen, wobei praktische Berufserfahrung von mindestens 1 Jahr vorzuweisen ist:
+<sup>1</sup> Für die Aufnahme an die HFTG gelten folgende Bedingungen: \*
 
-- a) abgeschlossene Berufslehre und Berufserfahrung im Berufsfeld Innenausbau oder in einem anderen Bereich, z.B. in den Berufsfeldern Bau, Verkauf, Dekor, usw.;
-- b) bestandenes Aufnahmeverfahren oder Berufsmatura.
+- a) \* Prüfungsfrei aufgenommen wird, wer gemäss entsprechendem Rahmenlehrplan einen für die Fachrichtung als einschlägig geltenden Berufsabschluss hat.
+- b) \* Inhaberinnen und Inhaber anderer Fähigkeitszeugnisse und anderer Abschlüsse der Sekundarstufe II werden aufgenommen, wenn sie sich in einer Eignungsabklärung über die erforderlichen Grundkenntnisse ausweisen und vor dem Eintritt in den Bildungsgang in einem einschlägigen Berufsfeld eine praktische Tätigkeit von mindestens einem Jahr ausgeübt haben.
 
 <sup>2</sup> Die Zahl der Studienplätze ist beschränkt. Übersteigt die Zahl der Bewerbenden, welche die Aufnahmebedingungen erfüllen, die Zahl der Studienplätze, so entscheidet die Leitung der HFTG abschliessend über die Aufnahme.
 
@@ -105,7 +111,7 @@ verfügt:
 
 ###### § 8 Semesterzeugnis
 
-<sup>1</sup> Bei Semesterschluss erhalten die Studierenden ein Zeugnis, das die Bewertungen derjenigen Fachbereiche enthält, die im betreffenden Semester unterrichtet wurden sowie den Durchschnitt pro Kompetenzbereich.
+<sup>1</sup> Bei Semesterschluss erhalten die Studierenden ein Zeugnis, das die Bewertungen derjenigen Fachbereiche enthält, die im betreffenden Semester unterrichtet wurden, sowie den Durchschnitt pro Kompetenzbereich. \*
 
 <sup>2</sup> Grundlage für die Semesternoten bilden jeweils mindestens drei Lernzielkontrollen.
 
@@ -113,7 +119,7 @@ verfügt:
 
 <sup>1</sup> Am Ende jedes Semesters wird auf Grund der Semesternoten über die Promotion entschieden.
 
-<sup>2</sup> Definitiv ins nächste Semester wird promoviert, wer im abgeschlossenen Semester nicht mehr als drei ungenügende Fachbereichsnoten aufweist und im Durchschnitt aller Fachbereichsnoten mindestens 4,0 erreicht.
+<sup>2</sup> Definitiv ins nächste Semester wird promoviert, wer im abgeschlossenen Semester nicht mehr als drei ungenügende Fachbereichsnoten aufweist, im Durchschnitt aller Fachbereichsnoten mindestens 4,0 erreicht und 80 % Präsenzzeit in den einzelnen Fächern vorweisen kann. \*
 
 <sup>3</sup> Die Kompetenzbereiche können pro Studiengang gewichtet werden.
 
@@ -125,7 +131,7 @@ verfügt:
 
 <sup>2</sup> Die Leitung der HFTG kann Studierende aus disziplinarischen Gründen vom Studium ausschliessen.
 
-<sup>3</sup> Seitens der Studierenden kann ein vorzeitiger Austritt nur auf Ende eines Semesters erfolgen. Er ist unter Einhaltung einer zweimonatigen Kündigungsfrist der Leitung der HFTG schriftlich mitzuteilen.
+<sup>3</sup> Seitens der Studierenden kann ein vorzeitiger Austritt nur auf Ende eines Semesters erfolgen. Er ist der Leitung der HFTG unter Einhaltung einer zweimonatigen Kündigungsfrist schriftlich mitzuteilen. \*
 
 # 4. Diplomprüfung
 
@@ -137,7 +143,7 @@ verfügt:
 
 <sup>3</sup> Die Diplomprüfung besteht aus je einer schriftlichen Abschlussprüfung pro Kompetenzbereich, einer Diplomarbeit sowie der mündlichen Präsentation dieser Arbeit.
 
-<sup>4</sup> Die Schulleitung sowie die Mitglieder der HFTG-Kommission haben Zutritt zu den Prüfungen.
+<sup>4</sup> Die Leitung des GIBZ sowie die Mitglieder der HFTG-Kommission haben Zutritt zu den Prüfungen. \*
 
 ###### § 12 Durchführung
 
@@ -145,7 +151,7 @@ verfügt:
 
 <sup>2</sup> Die Abschlussprüfungen werden durch die entsprechenden Lehrpersonen (Examinatorinnen und Examinatoren) in Absprache mit den zugewiesenen Expertinnen und Experten vorbereitet und durchgeführt und von mindestens einer Person überwacht. Die Beurteilung erfolgt durch die Expertin oder den Experten sowie durch die Examinatorin oder den Examinator, welche/welcher die definitive Note setzt.
 
-<sup>3</sup> Für die Diplomarbeit (inklusive Präsentation) gelten die durch die HFTG-Kommission erlassenen Richtlinien betreffend der Diplomarbeiten (§ 2 Abs. 4 Bst. d dieses Reglements).
+<sup>3</sup> Für die Diplomarbeit (inklusive Präsentation) gelten die durch die HFTG-Kommission erlassenen Richtlinien betreffend die Diplomarbeiten (§ 2 Abs. 4 Bst. d). \*
 
 <sup>4</sup> Die zulässigen Hilfsmittel werden den Kandidatinnen und Kandidaten vor den Prüfungen bekannt gegeben.
 
@@ -153,19 +159,19 @@ verfügt:
 
 ###### § 13 Prüfungsergebnis
 
-<sup>1</sup> Für jeden Kompetenzbereich wird eine Abschlussnote (halbe oder ganze Note) ermittelt. Diese errechnet sich als Durchschnitt der Abschlussnote des Kompetenzbereichs und dem Durchschnitt aller Semesternoten im entsprechenden Kompetenzbereich (Erfahrungsnote).
+<sup>1</sup> Für jeden Kompetenzbereich wird eine Abschlussnote (halbe oder ganze Note) ermittelt. Diese errechnet sich als Durchschnitt der Abschlussnote des Fachbereichs und dem Durchschnitt aller Semesternoten der Fächer im entsprechenden Kompetenzbereich. \*
 
 <sup>2</sup> Die Abschlussprüfung gilt als bestanden, wenn der Durchschnitt der Abschlussnoten aller Kompetenzbereiche mindestens 4,0 beträgt und kein Fachbereich unter 3,0 bewertet ist.
 
 <sup>3</sup> Die Diplomarbeit und ihre Präsentation werden separat bewertet (halbe oder ganze Noten).
 
-<sup>4</sup> Die Diplomprüfung gilt als bestanden, wenn sowohl die Abschlussprüfung, die Diplomarbeit und die Präsentation je mindestens eine 4,0 aufweisen.
+<sup>4</sup> Die Diplomprüfung gilt als bestanden, wenn in der Abschlussprüfung, in der Diplomarbeit und in der Präsentation je mindestens 4,0 erreicht wurde. \*
 
 <sup>5</sup> Die Diplomprüfungsnote bildet der auf einen Zehntel berechnete Durchschnitt aus der fünffach gezählten Abschlussprüfung, der vierfach gezählten Diplomarbeit und der einfach gezählten Präsentation.
 
-<sup>6</sup> Absolventinnen und Absolventen, welche die Diplomprüfung bestanden haben, erhalten das Diplom der HFTG gemäss eidg. Verordnung über die Mindestvorschriften für Höhere Fachschulen mit Angabe der Studienrichtung und der Schule. Das Diplom wird von der Leiterin oder dem Leiter der HFTG und der Vorsteherin oder dem Vorsteher der Volkswirtschaftsdirektion unterzeichnet.
+<sup>6</sup> Absolventinnen und Absolventen, welche die Diplomprüfung bestanden haben, erhalten das Diplom der HFTG gemäss der Verordnung des EVD über die Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF)[^3] mit Angabe der Fachrichtung und der Schule. Das Diplom wird von der Rektorin oder dem Rektor des GIBZ und der Vorsteherin oder dem Vorsteher der Volkswirtschaftsdirektion unterzeichnet. \*
 
-<sup>7</sup> Der dazu gehörende Notenausweis enthält die Abschlussnote jedes Kompetenzbereichs, die Note der Abschlussprüfung, der Diplomarbeit und der Präsentation sowie die Gesamtnote der Diplomprüfung.
+<sup>7</sup> Der dazugehörende Notenausweis enthält die Abschlussnote jedes Kompetenzbereichs, die Note der Abschlussprüfung, der Diplomarbeit und der Präsentation sowie die Gesamtnote der Diplomprüfung. Im Notenausweis ist der Titel mit der Vertiefungsrichtung zu ergänzen. \*
 
 ###### § 14 Prüfungseinsicht
 
@@ -173,17 +179,17 @@ verfügt:
 
 ###### § 15 Wiederholung der Prüfung
 
-<sup>1</sup> Die Diplomprüfung kann höchstens zweimal wiederholt werden.
+<sup>1</sup> Die Diplomprüfung kann höchstens einmal wiederholt werden. \*
 
-<sup>2</sup> Wurde die Abschlussprüfung nicht bestanden, müssen alle Abschlussprüfungen der Kompetenzbereiche mit ungenügenden Noten wiederholt werden; dies kann ausschliesslich im Rahmen der ordentlichen Prüfungstermine erfolgen. Dabei werden keine Erfahrungsnoten berücksichtigt.
+<sup>2</sup> Wurde die Diplomprüfung nicht bestanden, müssen alle Abschlussprüfungen der Kompetenzbereiche mit ungenügenden Noten wiederholt werden; dies kann ausschliesslich im Rahmen der ordentlichen Prüfungstermine erfolgen. Für die Wiederholungsergebnisse werden keine Noten aus dem Unterricht berücksichtigt.. \*
 
-<sup>3</sup> Eine nicht bestandene Diplomarbeit kann frühestens bei der nächstfolgenden offiziellen Diplomprüfungszeit wiederholt werden. Dabei muss die neue Diplomarbeit präsentiert werden, selbst wenn die vorhergehende Präsentation genügend war. Die neue Note zählt.
+<sup>3</sup> Eine nicht bestandene Diplomarbeit kann frühestens bei der nächstfolgenden offiziellen Diplomprüfungszeit wiederholt werden. Dabei muss die neue Diplomarbeit präsentiert werden, selbst wenn die vorhergehende Präsentation genügend war. Die neue Note zählt. Die Diplomprüfung kann einmal wiederholt werden. \*
 
-###### § 16 Urheberrecht für Diplomarbeiten
+###### § 16 Urheberrecht für Arbeiten \*
 
-<sup>1</sup> Ergebnisse von Diplomarbeiten, die nicht durch die HFTG finanziert wurden, können für Unterrichtszwecke verwendet werden. Die Regelung des Urheberrechts ist in diesem Fall Angelegenheit zwischen der Diplomandin oder dem Diplomanden und der finanzierenden Institution.
+<sup>1</sup> Ergebnisse von Arbeiten, die nicht durch die HFTG finanziert wurden, können für Unterrichtszwecke verwendet werden. Die Regelung des Urheberrechts ist in diesem Fall Angelegenheit zwischen der Studentin oder dem Studenten und der finanzierenden Institution. \*
 
-<sup>2</sup> Die HFTG kann Diplomarbeiten in Absprache mit der Diplomandin oder dem Diplomanden finanzieren. In diesem Fall gehen die Arbeit und das Urheberrecht in das Eigentum der HFTG über.
+<sup>2</sup> Die HFTG kann Arbeiten in Absprache mit der Studentin oder dem Studenten finanzieren. In diesem Fall gehen die Arbeit und das Urheberrecht in das Eigentum der HFTG über. \*
 
 # 5. Schulgeld / Gebühren
 
@@ -201,13 +207,15 @@ verfügt:
 
 <sup>1</sup> Die Kosten für die Lehrmittel und das Schulmaterial gehen zulasten der Studierenden.
 
+# 5a. Rechtsschutz \*
+
+###### § 19a \* Rechtspflege
+
+<sup>1</sup> Die Rechtspflege richtet sich nach §§ 7 und 8 des EG Berufsbildung[^4].
+
 # 6. Schlussbestimmung
 
-###### § 20 Inkrafttreten
-
-<sup>1</sup> Dieses Reglement tritt am 1. September 2007 in Kraft und ersetzt das Schulreglement STZ vom 18. Dezember 2001[^4]. Für jene Studierenden, welche das Studium vor dem 1. Januar 2005 aufgenommen haben, gilt das Reglement vom 18. Dezember 2001.
-
-<sup>2</sup> Es wird in die Gesetzessammlung aufgenommen und im Amtsblatt veröffentlicht.
+###### § 20 \* …
 
 GS 29, 323
 
@@ -217,15 +225,87 @@ GS 29, 323
 |---|---|---|---|---|
 | 30.08.2007 | 01.09.2007 | Erlass | Erstfassung | GS 29, 323 |
 | 14.04.2014 | 18.04.2014 | § 17 Abs. 1 | geändert | GS 2014/013 |
+| 20.02.2015 | 01.08.2015 | Ingress | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 1 Abs. 1 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 1 Abs. 2 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 1 Abs. 2, a) | eingefügt | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 1 Abs. 2, b) | eingefügt | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 1 Abs. 2, c) | eingefügt | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 1 Abs. 2, d) | eingefügt | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 1 Abs. 3 | aufgehoben | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 1 Abs. 5 | aufgehoben | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 2 Abs. 2 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 2 Abs. 4, d) | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 2 Abs. 4, f) | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 2 Abs. 4, g) | eingefügt | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 3 Abs. 1 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 3 Abs. 2 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 5 Abs. 1 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 5 Abs. 1, a) | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 5 Abs. 1, b) | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 8 Abs. 1 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 9 Abs. 2 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 10 Abs. 3 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 11 Abs. 4 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 12 Abs. 3 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 13 Abs. 1 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 13 Abs. 4 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 13 Abs. 6 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 13 Abs. 7 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 15 Abs. 1 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 15 Abs. 2 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 15 Abs. 3 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 16 | Titel geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 16 Abs. 1 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 16 Abs. 2 | geändert | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | Titel 5a. | eingefügt | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 19a | eingefügt | GS 2015/010 |
+| 20.02.2015 | 01.08.2015 | § 20 | aufgehoben | GS 2015/010 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.08.2007 | 01.09.2007 | Erstfassung | GS 29, 323 |
+| Ingress | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 1 Abs. 1 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 1 Abs. 2 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 1 Abs. 2, a) | 20.02.2015 | 01.08.2015 | eingefügt | GS 2015/010 |
+| § 1 Abs. 2, b) | 20.02.2015 | 01.08.2015 | eingefügt | GS 2015/010 |
+| § 1 Abs. 2, c) | 20.02.2015 | 01.08.2015 | eingefügt | GS 2015/010 |
+| § 1 Abs. 2, d) | 20.02.2015 | 01.08.2015 | eingefügt | GS 2015/010 |
+| § 1 Abs. 3 | 20.02.2015 | 01.08.2015 | aufgehoben | GS 2015/010 |
+| § 1 Abs. 5 | 20.02.2015 | 01.08.2015 | aufgehoben | GS 2015/010 |
+| § 2 Abs. 2 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 2 Abs. 4, d) | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 2 Abs. 4, f) | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 2 Abs. 4, g) | 20.02.2015 | 01.08.2015 | eingefügt | GS 2015/010 |
+| § 3 Abs. 1 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 3 Abs. 2 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 5 Abs. 1 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 5 Abs. 1, a) | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 5 Abs. 1, b) | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 8 Abs. 1 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 9 Abs. 2 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 10 Abs. 3 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 11 Abs. 4 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 12 Abs. 3 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 13 Abs. 1 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 13 Abs. 4 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 13 Abs. 6 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 13 Abs. 7 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 15 Abs. 1 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 15 Abs. 2 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 15 Abs. 3 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 16 | 20.02.2015 | 01.08.2015 | Titel geändert | GS 2015/010 |
+| § 16 Abs. 1 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
+| § 16 Abs. 2 | 20.02.2015 | 01.08.2015 | geändert | GS 2015/010 |
 | § 17 Abs. 1 | 14.04.2014 | 18.04.2014 | geändert | GS 2014/013 |
+| Titel 5a. | 20.02.2015 | 01.08.2015 | eingefügt | GS 2015/010 |
+| § 19a | 20.02.2015 | 01.08.2015 | eingefügt | GS 2015/010 |
+| § 20 | 20.02.2015 | 01.08.2015 | aufgehoben | GS 2015/010 |
 
 [^1]: BGS 413.11
 [^2]: BGS 153.3
-[^3]: BGS 413.34
-[^4]: GS 27, 313
+[^3]: SR 412.101.61
+[^4]: BGS 413.11
