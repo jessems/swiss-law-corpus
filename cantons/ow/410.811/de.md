@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.811"
 title: "Ausführungsbestimmungen über die für Hochbegabte anerkannten Vertragsschulen"
 lang: "de"
-version: "2014-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.811/versions/837/show_as_json"
+version: "2015-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.811/versions/953/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12786"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die für Hochbegabte anerkannten Vertragsschulen
 
-vom 07.02.2006 (Stand 01.08.2014)
+vom 07.02.2006 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -27,6 +27,7 @@ beschliesst:
 
 - 1. \* Zürich:
   -  Zürcher Hochschule der Künste (ZHdK), Tanzakademie Zürich: Bühnentanz Propädeutikum (Grundstudium);
+  -  Kunst- und Sportgymnasium am Mathematisch-Naturwissenschaftlichen Gymnasium Kantonsschule Rämibühl: Anschluss an die 2. Klasse der Sekundarschule oder des Langzeitgymnasiums. Angeboten wird das mathematisch-naturwissenschaftliche, das musische und das neusprachliche Profil. Die Ausbildung bis zur Maturität wird um ein Jahr verlängert und dauert fünf Jahre.
 - 2. \* Bern:
   -  Ausbildungszentrum Huttwil des Schweizerischen Fussballverbandes für Mädchen: 7. bis 9. Schuljahr (Kostenübernahme zu je 50 Prozent Kanton und Einwohnergemeinde), Gymnasium, Fachmittelschule und Berufsfachschule;
   -  Feusi Privatschule: 8. und 9. Schuljahr (Kostenübernahme zu je 50 Prozent Kanton und Einwohnergemeinde), Handelsschule und Gymnasium;
@@ -56,7 +57,8 @@ geändert durch
 - Nachtrag vom 26. Februar 2008, in Kraft seit 1. August 2008 (OGS 2008, 28),
 - Nachtrag vom 12. April 2011, in Kraft seit 1. August 2011 (OGS 2011, 24),
 - Nachtrag vom 17. Januar 2012, in Kraft seit 1. August 2012 (OGS 2012, 5),
-- Nachtrag vom 11. Februar 2014, in Kraft seit 1. August 2014 (OGS 2014, 3)
+- Nachtrag vom 11. Februar 2014, in Kraft seit 1. August 2014 (OGS 2014, 3),
+- Nachtrag vom 24. Februar 2015, in Kraft seit 1. August 2015 (OGS 2015, 8)
 
 OGS 2006, 13
 
@@ -71,6 +73,7 @@ OGS 2006, 13
 | 12.04.2011 | 01.08.2011 | Art. 1 | totalrevidiert | OGS 2011, 24 |
 | 17.01.2012 | 01.08.2012 | Art. 1 Abs. 1, 1. | eingefügt | OGS 2012, 5 |
 | 11.02.2014 | 01.08.2014 | Art. 1 Abs. 1, 3a. | eingefügt | OGS 2014, 3 |
+| 24.02.2015 | 01.08.2015 | Art. 1 Abs. 1, 1., b. | eingefügt | OGS 2015, 8 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -79,6 +82,7 @@ OGS 2006, 13
 | Erlass | 07.02.2006 | 01.08.2005 | Erstfassung | OGS 2006, 13 |
 | Art. 1 | 12.04.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 24 |
 | Art. 1 Abs. 1, 1. | 17.01.2012 | 01.08.2012 | eingefügt | OGS 2012, 5 |
+| Art. 1 Abs. 1, 1., b. | 24.02.2015 | 01.08.2015 | eingefügt | OGS 2015, 8 |
 | Art. 1 Abs. 1, 2. | 26.02.2008 | 01.08.2008 | geändert | OGS 2008, 28 |
 | Art. 1 Abs. 1, 3a. | 11.02.2014 | 01.08.2014 | eingefügt | OGS 2014, 3 |
 | Art. 1 Abs. 1, 5. | 26.02.2008 | 01.08.2008 | geändert | OGS 2008, 28 |
