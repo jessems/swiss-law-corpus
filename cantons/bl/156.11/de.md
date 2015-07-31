@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "156.11"
 title: "Verordnung über Schulvergütungen an den Schulen des Kantons Basel-Landschaft"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/11835/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/11840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3029"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über Schulvergütungen an den Schulen des Kantons
 Basel-Landschaft
-Vom 15. März 2005 (Stand 1. August 2013)
-
+Vom 15. März 2005 (Stand 1. August 2015)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeines
@@ -27,9 +26,9 @@ Geltungsbereich
 Die Bestimmungen dieser Verordnung gelten für die öffentlichen Schulen des
 Kantons und der Gemeinden.
 2
-Sie regelt
+Sie regelt:
 a.
-den Pool für Schulorganisation und Schulentwicklung, darin
+den Pool für Schulorganisation und Schulentwicklung, darin:
 1.
 die Vergütung Dritter für die Ausübung bestimmter Tätigkeiten an
 den Schulen (Zusatztätigkeiten);
@@ -70,7 +69,7 @@ den Auslagenersatz.
 Zusatztätigkeiten
 1
 Vergütungen oder Lektionenentlastungen werden ausgerichtet, soweit sie
-nicht durch spezielle Vereinbarung zwischen der Schulleitung und der Lehrperson in den Berufsauftrag integriert sind, für
+nicht durch spezielle Vereinbarung zwischen der Schulleitung und der Lehrperson in den Berufsauftrag integriert sind, für:
 a.
 die in dieser Verordnung genannten Tätigkeiten;
 b.
@@ -107,7 +106,7 @@ Mehrlektionen sind in der Regel über eine zeitliche Kompensation im folgenden S
 6
 Bei Anstellungen an verschiedenen Schulen mit verschiedenen Pflichtlektionenzahlen erfolgt die Berechnung allfälliger Mehrlektionen aus dem Verhältnis
 der Lektionen an anderen Schulen zu den Pflichtlektionen am Hauptschulort.
-1) GS 33.691, SGS 153.15
+1) GS 33.0691, SGS 153.15
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -117,25 +116,26 @@ GS 35.0478
 
 156.11
 
-7
-
 Können bezahlte Mehrlektionen wegen Arbeitsunfähigkeit infolge Krankheit
 oder Unfalls, sowie während der Dauer eines Einsatzes im Rahmen von öffentlichen Dienstleistungen, sowie während der Dauer vom Arbeitgeber nicht angeordneter Absenzen, nicht geleistet werden, besteht nach einer Abwesenheit
-von einer Woche kein Anspruch mehr auf Vergütung. Bei Abwesenheit aus den
+von 1 Woche kein Anspruch mehr auf Vergütung. Bei Abwesenheit aus den
 gleichen Gründen während der zeitlichen Kompensation darf die Stundenbuchhaltung nicht belastet werden..
 8
-Entlastungslektionen können innerhalb des Pensums bei Übernahme von anderen Aufgaben innerhalb des Schulbereiches gewährt werden.
+Entlastungslektionen können innerhalb des Pensums bei Übernahme von
+anderen Aufgaben innerhalb des Schulbereiches gewährt werden.
 9
 Bei Entlastungen aller Art werden keine Mehrlektionen vergütet. Sie sind zeitlich zu kompensieren.
+7
+
 § 7
 Berechnungen
 1
 Die Stundenlöhne werden wie folgt berechnet:
 a.
-über das Vollpensum hinausgehende Unterrichtslektion = Jahresgehalt / (Pflichtlektionen * 52)
-b. * ordentliche Unterrichtslektion = Jahresgehalt / (Pflichtlektionenzahl * 39)
+über das Vollpensum hinausgehende Unterrichtslektion = Jahresgehalt / (Pflichtlektionen * 52);
+b. * ordentliche Unterrichtslektion = Jahresgehalt / (Pflichtlektionenzahl * 39);
 c.
-Verwaltungsstunde = Jahresbesoldung / 2'192.4 Stunden
+Verwaltungsstunde = Jahresbesoldung / 2'192,4 Stunden.
 § 8
 Umrechnung
 1
@@ -147,26 +147,26 @@ Schulpool, Grösse
 1
 Die Schulträger leisten den Schulen für Tätigkeiten, die zusätzlich zur Unterrichtserteilung erbracht werden, die folgenden Beiträge.
 2
-Die Vergütung für die Kindergärten und Primarschulen beträgt 500 Fr. für jede
-Klasse.
+Die Vergütung für die Kindergärten und Primarschulen beträgt CHF 500 für
+jede Klasse.
 3
 Die Vergütung für die Sekundarstufe I und II beträgt:
 a.
-Sockel 5'000 Fr. ;
+Sockel CHF 5'000;
 b.
-700 Fr. pro Klasse für Sekundarstufe I;
+CHF 700 pro Klasse für Sekundarstufe I;
 c.
-900 Fr. pro Klasse für Sekundarstufe II.
+CHF 900 pro Klasse für Sekundarstufe II.
 4
 Die Vergütungen können in Entlastungslektionen umgerechnet werden.
 5
-Die jährlichen Entlastungslektionen werden wie folgt angerechnet :
+Die jährlichen Entlastungslektionen werden wie folgt angerechnet:
 a.
-für die Primarschule 3'600 Fr.;
+für die Primarschule CHF 3'600;
 b.
-für die Sekundarstufe I 4'500 Fr.;
+für die Sekundarstufe I CHF 4'500;
 c.
-für die Sekundarstufe II 5'900 Fr.
+für die Sekundarstufe II CHF 5'900.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -175,15 +175,15 @@ GS 35.0478
 
 156.11
 
-6
-
 Für präventive und gesundheitsfördernde Massnahmen erhält jede Schule
 der Primarschulstufe, der Sekundarstufe I und II folgende Beträge:
 a.
-bis zu 9 Klassen einen Sockelbetrag von 1'000 Fr., ab 10 Klassen einen
-Sockelbetrag von 2'000 Fr.;
+bis zu 9 Klassen einen Sockelbetrag von CHF 1'000, ab 10 Klassen einen
+Sockelbetrag von CHF 2'000;
 b.
-pro Klasse den Betrag von 300 Fr.
+pro Klasse den Betrag von CHF 300.
+6
+
 § 10
 Schulpool, Verteilung und Rechenschaft
 1
@@ -196,9 +196,9 @@ Informatikbetreuung
 1
 An den Schulen der Sekundarstufe I wird den Schulleitungen für die Informatikbetreuung folgende Vergütung ausgerichtet:
 a.
-4'500 Fr. pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2. - 4. Klassenzüge bis 9 Klassen und mindestens 13 Computern (exklusive Peripheriegeräte);
+CHF 4'500 pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2. - 4. Klassenzüge bis 9 Klassen und mindestens 13 Computern (exklusive Peripheriegeräte);
 b.
-9'000 Fr. pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2. - 4. Klassenzüge ab 10 Klassen und mehr als 20 Computern (exklusive Peripheriegeräte).
+CHF 9'000 pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2. - 4. Klassenzüge ab 10 Klassen und mehr als 20 Computern (exklusive Peripheriegeräte).
 § 12
 Gesamtstundenplan
 1
@@ -207,15 +207,15 @@ auf der Sekundarstufe II wird eine Lektionenentlastungen gewährt.
 2
 Die Entlastung beträgt:
 a.
-für 1 - 9 Klassen 1 Lektion,
+für 1 - 9 Klassen 1 Lektion;
 b.
-für 10-29 Klassen 2 Lektionen,
+für 10-29 Klassen 2 Lektionen;
 c.
-für 30-49 Klassen 3 Lektionen,
+für 30-49 Klassen 3 Lektionen;
 d.
-für 50-69 Klassen 4 Lektionen,
+für 50-69 Klassen 4 Lektionen;
 e.
-für 70-89 Klassen 5 Lektionen,
+für 70-89 Klassen 5 Lektionen;
 f.
 für 90 und mehr Klassen 6 Lektionen.
 3
@@ -232,11 +232,11 @@ dem Schulpool gemäss § 9 Absatz 2 abgegolten.
 
 GS 35.0478
 
+5
+
 156.11
 
-5
 3 Abgeltung anderer Leistungen
-
 § 13
 Betreuung technischer Einrichtungen
 1
@@ -255,54 +255,70 @@ höchstens 2 Lehrpersonen pro Klasse Auslagenersatz gemäss der Verordnung
 vom 15. Juni 19991) über den Auslagenersatz gewährt.
 2
 Für Schullager wird den Leitern und Leiterinnen (maximal 2 pro Klasse) pro
-Woche und Person 200 Fr. für Unterkunft und Verpflegung vergütet.
+Woche und Person CHF 200 für Unterkunft und Verpflegung vergütet.
 3
 Die Schulleitungskonferenzen der Sekundarstufe II legen Kostenobergrenzen
-fest. Für Bildungsreisen wird den höchstens 2 Lehrpersonen pro Klasse Auslagenersatz bis zu maximal 700 Fr. entschädigt.
+fest. Für Bildungsreisen wird den höchstens 2 Lehrpersonen pro Klasse Auslagenersatz bis zu maximal CHF 700 entschädigt.
+§ 14a * Auslagenersatz für die Nutzung privater Informatikmittel
+1
+Für die Nutzung privater Informatikmittel als Arbeitsinstrumente erhalten die
+Lehrpersonen der Sekundarstufen I und II pro Schuljahr einen Pauschalbeitrag.
+2
+Der Pauschalbeitrag beträgt pro Schuljahr:
+a.
+CHF 200 bei einem Pensum von 51 bis 100%;
+b.
+CHF 100 bei einem Pensum von 15 bis 50%;
+c.
+CHF 50 bei einem Pensum von weniger als 15%.
+3
+Voraussetzungen für die Ausrichtung des Beitrags sind die Einhaltung der
+Mindestanforderungen für den Einsatz privater Geräte, welche durch das Steuergremium Schulinformatik (SGSI) erlassen werden, sowie die Unterzeichnung
+der entsprechenden Weisung.
 § 15
 Mehrjahrgangsklassenunterricht
 1
-Für den Unterricht an einer Mehrjahrgangsklasse der Primarschule, ausgenommen Kleinklassen, werden bei 2-3 Schuljahrgängen eine Mehrlektion und
-bei 4-5 Schuljahrgängen zwei Mehrlektionen vergütet.
-2
-Der Anspruch besteht nur dann, wenn die Klasse aus 14 oder mehr Schülerinnen und Schülern besteht.
-§ 16
-Betreuung
-1
-... *
-2
-Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
-Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
-§ 17
-1
-2
-
-Expertinnen und Experten, Ressortleitende und Fachschaftsdelegierte *
-
-... *
-... *
-
-1) GS 33.691, SGS 153.15
+Für den Unterricht an einer Mehrjahrgangsklasse der Primarschule, ausgenommen Kleinklassen, werden bei 2-3 Schuljahrgängen 1 Mehrlektion und bei
+4-5 Schuljahrgängen 2 Mehrlektionen vergütet.
+1) GS 33.0691, SGS 153.15
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
 
-6
-
 156.11
 
-3
+6
+
+Der Anspruch besteht nur dann, wenn die Klasse aus 14 oder mehr Schülerinnen und Schülern besteht.
+2
+
+§ 16
+Betreuung
+1
+*
+...
+2
+Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
+Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
+§ 17
+
+Expertinnen und Experten, Ressortleitende und Fachschaftsdelegierte *
 
 ... *
-Beansprucht die Tätigkeit weniger als eine Arbeitsstunde (60 Minuten), so ist
-sie in halben Stunden abzurechnen.
+2
+... *
+3
+... *
+4
+Beansprucht die Tätigkeit weniger als 1 Arbeitsstunde (60 Minuten), so ist sie
+in halben Stunden abzurechnen.
 5
 ... *
 6
 Die Tätigkeit der Fachexpertinnen und Fachexperten im Bereich der weiterführenden Schulen sowie der Fachschaftsdelegierten an den Gymnasien, die
 im Schuldienst tätig sind, wird entsprechend der Besoldungseinreihung vergütet. Diese Vergütung kann in Entlastung umgewandelt werden. Für die Umwandlung in Unterrichtslektionen ist § 8 massgebend. *
-4
+1
 
 § 18
 Referate
@@ -327,23 +343,7 @@ Ausgleich
 Für die in dieser Verordnung aufgeführten und gestützt auf diese Verordnung
 zur Anwendung kommenden Beträge gilt die im Personaldekret vom 8. Juni
 20001), Anhang II, aufgeführte Lohntabelle 2005 als 100% Basis.
-2
-Wird die im Personaldekret, Anhang II, aufgeführte Lohntabelle auf den 1. Januar eines Jahres erhöht, erhöhen sich auf den gleichen Zeitpunkt hin auch die
-in dieser Verordnung aufgeführten Beträge um den gleichen Prozentsatz.
-§ 20
-Schlussbestimmungen
-1
-Aufgehoben werden
-a.
-die Verordnung vom 14. Januar 19922) über Schulvergütungen an den
-Volksschulen;
-b.
-die Verordnung vom 7. November 19953) über Schulvergütungen an den
-weiterführenden Schulen und den Berufsschulen.
-
 1) GS 33.1248, SGS 150.1
-2) GS 31.15, SGS 156.14
-3) GS 32.322, SGS 156.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -353,10 +353,27 @@ GS 35.0478
 
 156.11
 
+Wird die im Personaldekret, Anhang II, aufgeführte Lohntabelle auf den 1. Januar eines Jahres erhöht, erhöhen sich auf den gleichen Zeitpunkt hin auch die
+in dieser Verordnung aufgeführten Beträge um den gleichen Prozentsatz.
+2
+
+§ 20
+Schlussbestimmungen
+1
+Aufgehoben werden:
+a.
+die Verordnung vom 14. Januar 19921) über Schulvergütungen an den
+Volksschulen;
+b.
+die Verordnung vom 7. November 19952) über Schulvergütungen an den
+weiterführenden Schulen und den Berufsschulen.
 § 21
 Inkraftreten
 1
 Diese Verordnung tritt am 1. August 2005 in Kraft.
+
+1) GS 31.15, SGS 156.14
+2) GS 32.322, SGS 156.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -497,6 +514,16 @@ aufgehoben
 
 wg. GS 38.81
 
+30.06.2015
+
+01.08.2015
+
+§ 14a
+
+eingefügt
+
+GS 2015.044
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -535,6 +562,16 @@ GS 35.0478
 geändert
 
 GS 37.721
+
+§ 14a
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.044
 
 § 16 Abs. 1
 
@@ -639,3 +676,128 @@ wg. GS 38.81
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
+
+Berufsauftrag für Lehrpersonen Basel-Landschaft
+Spezialfunktionen
+
+Bibliotheks- / Mediotheksbetreuerin / Bibliotheks- /
+Mediotheksbetreuer
+Vorgesetzte Stelle: Schulleitung
+Aufgaben
+Verantwortlich für die Leitung und den Betrieb der Bibliothek, Mediothek, weiterer
+Dokumentationen und der Infrastruktur
+Auswahl, Beschaffung, Katalogisierung und Ausrüstung der verschiedenen
+Medien
+Pflege des OPACs (Bibliothekskatalog)
+Beratung und Unterstützung bei der Literatur- und Informationssuche (Ausleihe
+und Nutzung)
+Führen der Buchhaltung
+Budgetverantwortung
+Marketing-Massnahmen
+Besondere Anforderungen
+Obligatorische Ausbildung zur Schulbibliothekarin / Schulbibliothekar
+
+Berufsauftrag für Lehrpersonen Basel-Landschaft
+Spezialfunktionen
+
+Informatikbeauftragte / Informatikbeauftragter
+
+Vorgesetzte Stelle: Schulleitung
+-
+
+-
+
+-
+
+-
+
+Aufgaben
+Verantwortung für den Informatikbereich der Schule
+Installation von Standardsoftware
+Pflege der Hardware, Aufsicht über die Pflege und die sorgfältige Behandlung der
+Hardware
+Planung und Durchführung von Informationsveranstaltungen zu ICT
+Vertretung der Schule in ICT-spezifischen Gremien und Arbeitsgruppen
+Führen von Protokollen der Sitzungen im ICT-Bereich der Schule
+Interpretieren und Dokumentieren von Systemfehlermeldungen und Treffen der
+richtigen Massnahmen
+Benutzerunterstützung / First Level Support
+ICT-Beratung von Lehrpersonen
+Empfehlungen und Ratschläge an die Schulleitung im ICT-Bereich
+Kontakte mit den Informatikverantwortlichen der Bildungs-, Kultur- und
+Sportdirektion
+Führen des Inventars (Computer Hardware, Software, Peripherie)
+Ausführung einfacher Reparaturen
+
+Besondere Anforderungen
+Obligatorische Ausbildungen / Fortbildungen im ICT Bereich
+Überdurchschnittliche gute Kenntnis der Entwicklungen im ICT Bereich.
+
+Berufsauftrag für Lehrpersonen Basel-Landschaft
+Spezialfunktionen
+
+Konventsleitung
+Wahlgremium: Konvent
+Aufgaben
+Planung
+- Erarbeiten von Traktandenlisten und Themenbereichen, die vor den Schulkonvent
+gebracht werden müssen
+- Erarbeitung von Vorschlägen zur Behandlung einzelner Geschäfte bzw. Themen
+in Zusammenarbeit mit der Schulleitung (Referenten, Workshops u.a.)
+- Erarbeitung des Sitzungskalenders für den Vorstand, den Gesamtkonvent und für
+Arbeitsgruppen, die im Auftrag des Konvents eingesetzt werden
+Sitzungsmoderation
+- Leitung der Vorstandssitzungen des Konvents
+- Leitung der Schulkonvente
+- Sicherung der Mitsprache des Kollegiums bei wichtigen Traktanden (Einhaltung
+des Konventsreglements; z.B. bei Wahlen für die Schulleitung)
+- Wahrung der Rechte der Schülervertretung im Konvent
+Administration
+- Führen eines Konventsordners (Protokollablage, Beschlüsse)
+- Führen einer Konventskasse (falls vorhanden)
+- Führen der Liste der Stimmberechtigten und Information betr. Verpflichtung für die
+Teilnahme an Schulkonventen in Zusammenarbeit mit der Schulleitung
+Besondere Anforderungen
+- Kenntnisse in Sitzungsmoderation und Abstimmungsprozeduren
+- Teamfähigkeit und gutes Konfliktmanagement (Interessensausgleich zwischen
+Kollegium und Schulleitung)
+
+Berufsauftrag für Lehrpersonen Basel-Landschaft
+Spezialfunktionen
+
+Materialverwalterin / Materialverwalter
+Vorgesetzte Stelle: Schulleitung
+Aufgaben
+-
+
+Zuständig für Bestellung von Geräten, Schul- und Büromaterial
+Bestandesaufnahme / Inventar
+Verantwortung für die Lagerung
+Prüfen von Innovationen
+Beratung und Unterstützung der Nutzer und Nutzerinnen
+Bearbeitung der Bestellungen und Auslieferungen
+Kontieren von Rechnungen
+
+Berufsauftrag für Lehrpersonen Basel-Landschaft
+Spezialfunktionen
+
+Stundenplanordnerin / Stundenplanordner
+
+Vorgesetzte Stelle: Schulleitung
+Aufgaben
+-
+
+Verantwortung für die Stundenplanlegung der Schule
+Planung und Steuerung des Prozesses der Stundenplanlegung
+Durchführung einer Vernehmlassung
+Vermittlung und Konfliktregelung
+Durchsetzung der Stundenplanregelung
+Empfehlung / Beratung der Schulleitung
+Bestandesaufbau und -pflege von Dokumentationen
+Mitwirkung bei stundentafel- / lehrplantechnischen Projekten
+Information gegenüber Lehrpersonen, Erziehungsberechtigten, Schülerinnen und
+Schülern
+Beratung von Lehrpersonen bei der Kursbildung
+
+Besondere Anforderungen
+- Eigene Berufserfahrung als Lehrperson
