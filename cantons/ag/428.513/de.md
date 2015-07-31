@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/4377/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/4378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 Jugendlichen mit Behinderungen, die Sonderschulung
 sowie die besonderen Förder- und Stützmassnahmen
 (V Sonderschulung)
-Vom 8. November 2006 (Stand 1. August 2014)
+Vom 8. November 2006 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. 3 sowie 91
@@ -92,13 +92,13 @@ die Inhaber der elterlichen Sorge einverstanden sind,
 b) * das Kind oder der Jugendliche auf Grund seiner Fähigkeiten voraussichtlich in
 der Lage sein wird, aus dem Unterricht in der vorgesehenen Klasse einen
 sinnvollen Nutzen für seine weitere Entwicklung zu ziehen sowie am gemeinschaftlichen Leben der Abteilung teilzuhaben,
+c)
+die Rahmenbedingungen an der Schule geeignet sind,
 1
 
 2
 
 428.513
-c)
-die Rahmenbedingungen an der Schule geeignet sind,
 d) * mit den verstärkten Massnahmen gemäss den §§ 5–7 eine angemessene Unterstützung gewährleistet ist,
 e) * die Schulleitung des Schulorts und der Schulpsychologische Dienst die integrative Schulung insgesamt positiv beurteilen.
 § 4
@@ -144,17 +144,17 @@ bewilligt. *
 Zuständig für die Bewilligung ist das Departement Bildung, Kultur und Sport auf
 Antrag der Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen.
 3
+…*
 
-428.513
 3
 
-…*
+428.513
+3bis
+
 Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat beigezogen werden. *
 4
 Bezüglich Durchführung des Sprachheilunterrichts und Transportkosten sind die
 §§ 31 und 36 anwendbar.
-3bis
-
 § 7
 Behinderungsspezifische Beratung und Begleitung
 1
@@ -192,6 +192,7 @@ b)
 die Selbstständigkeit, die sozialen Kompetenzen sowie die persönliche Entwicklung gefördert,
 c)
 die Eltern in ihrer Betreuungsaufgabe fachlich unterstützt.
+
 1)
 
 4
@@ -229,7 +230,6 @@ Psychotherapie.
 
 § 13
 Schülertransport
-1
 Für Schülerinnen und Schüler, die den Sonderkindergarten oder die Sonderschule
 nicht selbstständig zu Fuss, mit dem Fahrrad oder mit öffentlichen Verkehrsmitteln
 erreichen können, organisiert die Schule den Transport.
@@ -238,12 +238,14 @@ Die Sonderkindergärten und Sonderschulen übernehmen die notwendigen Transportk
 3
 Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der
 Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der
-Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 45
-Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet. *
+Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer
+45 Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet. *
 4
 Können sich die Schule und die gesetzliche Vertretung der Schülerin oder des
 Schülers über die Modalitäten des Transports und den Kostenersatz nicht einigen,
 entscheidet darüber das Departement Bildung, Kultur und Sport. *
+1
+
 § 14
 Verpflegung und Betreuung über Mittag
 1
@@ -286,11 +288,11 @@ Kultur und Sport. *
 4
 Bei Platzierungen in Sonderkindergärten und Sonderschulen, die ohne Zustimmung der zuständigen Schulpflege erfolgen, entfällt jede Leistungspflicht von Kanton und Gemeinden.
 § 17 * Abklärungen
+1
 Der Schulpsychologische Dienst führt mit Einverständnis der Inhaber der elterlichen Sorge die notwendigen Abklärungen durch, ermittelt den Bildungs- und Förderbedarf des Kinds oder Jugendlichen mittels standardisiertem Abklärungsverfahren, erstellt einen Fachbericht und gibt eine Empfehlung zur künftigen Schulung ab.
 Abklärungen anderer Fachstellen und Fachpersonen können mitberücksichtigt werden. *
 2
 …*
-1
 
 6
 
@@ -395,7 +397,6 @@ fachliche Beratung und Anleitung der Lehrpersonen und der Eltern.
 2
 Die Psychomotorik-Therapie beginnt in der Regel frühestens mit dem Eintritt in
 den Kindergarten und endet spätestens mit dem Austritt aus der Volksschule.
-
 1
 
 8
@@ -499,7 +500,7 @@ für den Sprachheilunterricht ein Pensenpool zur Verfügung. *
 2
 Auf jeweils 100 Kinder, die den Regelkindergarten, die Primarschule oder ein
 entsprechendes Angebot einer Privatschule in der Gemeinde besuchen, werden der
-Gemeinde oder dem Sprachheilverband pro Schuljahr 6,35 Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. *
+Gemeinde oder dem Sprachheilverband pro Schuljahr 6,02 Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. *
 2bis
 Sprachheilunterricht gemäss § 6 geht nicht zu Lasten des Pensenpools. *
 
@@ -550,9 +551,9 @@ Bei den übrigen besonderen Förder- und Stützmassnahmen tragen die Eltern allf
 Nachweis des genügenden Unterrichts
 1
 Bei privater Schulung schulpflichtiger Kinder und Jugendlicher mit Behinderungen
-im Sinne von § 2a wird der Nachweis des genügenden Unterrichts gemäss § 58 Abs.
-3 des Schulgesetzes von den Eltern gegenüber der zuständigen Schulpflege erbracht,
-wenn *
+im Sinne von § 2a wird der Nachweis des genügenden Unterrichts gemäss § 58
+Abs. 3 des Schulgesetzes von den Eltern gegenüber der zuständigen Schulpflege
+erbracht, wenn *
 a)
 die Bildungsziele behinderungsspezifisch jenen der Sonderschulen entsprechen,
 b)
@@ -978,6 +979,7 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+21.01.2015
 
 Inkrafttreten
 01.08.2011
@@ -1002,6 +1004,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2015
 
 Element
 § 38 Abs. 4
@@ -1026,6 +1029,7 @@ Titel 6.
 § 41
 § 42
 § 43
+§ 33 Abs. 2
 
 Änderung
 geändert
@@ -1050,6 +1054,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2011/3-22
@@ -1074,6 +1079,7 @@ AGS 2012/7-16
 AGS 2012/7-16
 AGS 2012/7-16
 AGS 2012/7-16
+AGS 2015/2-3
 
 15
 
@@ -1411,6 +1417,7 @@ Element
 § 33 Abs. 2
 § 33 Abs. 2
 § 33 Abs. 2
+§ 33 Abs. 2
 § 33 Abs. 2bis
 § 36 Abs. 1bis
 § 36 Abs. 1bis
@@ -1435,6 +1442,7 @@ Beschluss
 14.03.2007
 27.04.2011
 27.06.2012
+21.01.2015
 27.04.2011
 07.11.2007
 27.06.2012
@@ -1459,6 +1467,7 @@ Inkrafttreten
 01.05.2007
 01.08.2012
 01.08.2014
+01.08.2015
 01.08.2012
 01.01.2008
 01.01.2013
@@ -1476,6 +1485,7 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1507,6 +1517,7 @@ AGS 2011/3-22
 AGS 2007 S. 29
 AGS 2011/3-22
 AGS 2012/7-16
+AGS 2015/2-3
 AGS 2011/3-22
 AGS 2007 S. 475
 AGS 2012/7-16
