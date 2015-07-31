@@ -1,504 +1,868 @@
 ---
 jurisdiction: "VS"
 number: "413.106"
-title: "Reglement über die Handelsmittelschulen (Vollzeit)"
+title: "Reglement der Handelsmittelschulen"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/93681/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/93686/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18620"
 format: "pdf"
 ---
 
 413.106
--1-
 
 Reglement
-über die Handelsmittelschulen (Vollzeit)
-vom 24. Juni 2011
+der Handelsmittelschulen
+vom 19.08.2015 (Stand 01.08.2015)
+
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesetz vom 4. Juli 1962 über das öffentliche
-Unterrichtswesen;
-eingesehen das Bundesgesetz über die Berufsbildung (BBG) vom 13.
-Dezember 2002;
-eingesehen die Bundesverordnung über die Berufsbildung (BBV) vom 19.
-November 2003;
-eingesehen die Verordnung über die eidgenössische Berufsmaturität (BMV)
-vom 24. Juni 2009;
-eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung
-(EGBBG) vom 13. Juni 2008;
-eingesehen die Verordnung über das Einführungsgesetz zum Bundesgesetz
-über die Berufsbildung (VEGGB) vom 9. Februar 2011;
-eingesehen das Gesetz über die Orientierungsschule vom 10. September 2009;
-eingesehen die Richtlinien des BBT vom 26. November 2009 für die
-Organisation der beruflichen Grundbildung und des Qualifikationsverfahrens
-an Handelsmittelschulen;
-auf Antrag des Departements für Erziehung, Kultur und Sport (nachfolgend
-Departement),
-beschliesst:
+eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember
+2002 (BBG);
+eingesehen die Bundesverordnung über die Berufsbildung vom 19. November 2003 (BBV);
+eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008 (EGBBG);
+eingesehen die Verordnung zum Einführungsgesetz des Bundesgesetzes
+über die Berufsbildung vom 9. Februar 2011(VOEGBBG);
+eingesehen die Verordnung über die eidgenössische Berufsmaturität vom
+24. Juni 2009 (Berufsmaturitätsverordnung, BMV);
+eingesehen die Verordnung des Staatssekretariats für Bildung, Forschung
+und Innovation (nachfolgend: das SBFI) über die berufliche Grundbildung
+Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 26.
+September 2011;
+eingesehen den Bildungsplan Kauffrau/Kaufmann EFZ vom 21. November
+2014 für die schulisch organisierte Grundbildung (nachfolgend: BiPla SOG);
+eingesehen den Rahmenlehrplan des SBFI für die Berufsmaturität vom 18.
+Dezember 2012;
+eingesehen die kantonale Verordnung über die Organisation der Berufsmaturität vom 10. September 2014;
+eingesehen den Plan d'études romand pour la maturité professionnelle
+(PER-MP) vom 18. September 2014;
+auf Antrag des Departements für Bildung und Sicherheit,
+beschliesst: 1)
 
-1. Abschnitt:
+1)
 
-Allgemeine Bestimmungen
+Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts oder der
+Funktion in gleicher Weise für Mann und Frau.
+* Änderungstabellen am Schluss des Erlasses
 
-Art. 1
-Geltungsbereich
 1
-Das
-vorliegende
-Reglement
-definiert
-die
-Aufgaben
-der
-Vollzeit-Handelsmittelschulen des Kantons Wallis sowie die Zulassungs- und
-Promotionsbestimmungen.
-2
-Es enthält die Bestimmungen für die Organisation und den Ablauf der
-Abschlussprüfungen für das eidgenössische Fähigkeitszeugnis „Gelernter
-Kaufmann / Gelernte Kauffrau“ (EFZ) und den kaufmännischer
-Berufsmaturitätsausweis.
-Art. 2
-Definition
-Die Handelsmittelschulen sind berufsbildende Schulen der Sekundarstufe II,
-die:
-a) eine vertiefte allgemeine und berufliche Ausbildung vermitteln;
-b) die Entwicklung der Persönlichkeit fördern, indem die sozialen und
-persönlichen Kompetenzen gestärkt werden;
-c) basierend auf dem Reglement über die Ausbildung und die
-Lehrabschlussprüfung
-«Kauffrau/Kaufmann»
-eine
-berufliche
 
 413.106
--2Grundbildung (EFZ) vermitteln;
-d) im Rahmen des Modells 3+1 (drei Jahre Vollzeit-Schule und ein Jahr
-Berufspraktikum) eine kaufmännische Berufsmaturität (KMB) anbieten;
-e) auf Bildungsgänge der höheren Berufsbildung, die höheren Fachschulen
-(HF) und die Fachhochschulen (FH) vorbereiten.
-Art. 3
-Ausgestellte Abschlüsse
-Die Handelsmittelschulen stellen ein EFZ Kauffrau/Kaufmann und einen
-kaufmännischen Berufsmaturitätsausweis aus, die den diesbezüglichen
-eidgenössischen Bestimmungen entsprechen.
-Art. 4
-Anerkannte Schulen
+1 Allgemeines
+Art. 1
+
+Anwendungsbereich
+
+Das vorliegende Reglement definiert die Aufgabe der Handelsmittelschulen des Kantons Wallis.
 1
-Der Staat Wallis erteilt folgenden Einrichtungen eine Bewilligung, diesen
-Ausbildungsgang anzubieten:
-a) Handels- und Fachmittelschule Sankt Ursula (HFMS) in Brig-Glis;
-b) Sportmittelschule hsk+m des Kollegium Spiritus Sanctus in Brig-Glis;
-c) Ecole de commerce et de culture générale (ECCG) in Siders;
-d) Ecole de commerce et de culture générale (ECCG) in Sitten;
-e) Ecole de commerce et de culture générale (ECCG) in Martinach;
-f) Ecole de commerce et de culture générale (ECCG) in Monthey.
+
+Es legt die organisatorischen Bestimmungen und Besonderheiten dieser
+Ausbildungsrichtung fest, die zum gleichzeitigen Erwerb eines eidgenössischen Fähigkeitszeugnisses Kaufmann/Kauffrau (EFZ) und eines Berufsmaturitätszeugnisses Wirtschaft und Dienstleistungen, Typ Wirtschaft (BMZeugnis) führt.
 2
-Diese Liste kann durch den Staatsrat abgeändert werden.
-3
-Der Staatsrat kann das Angebot von zweisprachigen Ausbildungsgängen
-bewilligen.
-4
-Der Staatsrat kann das Angebot von Ausbildungsgängen für
-Nachwuchssportler und Nachwuchskünstler bewilligen.
+
+Art. 2
+
+Definition
+
+Die Handelsmittelschulen sind berufsbildende Schulen der Sekundarstufe
+II, die:
+1
+
+a)
+b)
+
+c)
+
+d)
+e)
+
+eine vertiefte allgemeine und berufliche Ausbildung vermitteln;
+basierend auf der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis
+(EFZ) vom 26. September 2011 und dem BiPla SOG eine erweiterte
+berufliche Grundbildung (EFZ, E-Profil) vermitteln;
+im Rahmen des konzentrierten Modells 3+1 (drei Jahre Vollzeit-Schule und ein Jahr Berufspraktikum in einem Betrieb) eine Berufsmaturität Wirtschaft und Dienstleistungen, Typ Wirtschaft anbieten; Für Absolventen einer Sport-Kunst-Ausbildung (S-K-A) gilt das konzentrierte
+Modell 4+1. Sie besuchen also vier Jahre lang vollzeit die Schule und
+absolvieren dann ein Jahr Berufspraktikum in einem Betrieb;
+auf Fachhochschulen (FH), höhere Fachschulen (HF) und Bildungsgänge der höheren Berufsbildung vorbereiten;
+die Entwicklung der Persönlichkeit fördern, indem die sozialen und
+persönlichen Kompetenzen gestärkt werden.
+
+Art. 3
+
+Ausgestellte Abschlüsse
+
+Die Handelsmittelschulen stellen ein EFZ Kauffrau/Kaufmann und ein eidgenössisches Berufsmaturitätszeugnis Wirtschaft und Dienstleistungen,
+Typ Wirtschaft aus, die den diesbezüglichen eidgenössischen Bestimmungen entsprechen.
+1
+
+Der Erwerb des Maturitätszeugnisses ist an das Bestehen des EFZ gekoppelt.
+2
+
+2
+
+413.106
+Art. 4
+
+Eröffnung eines Ausbildungsganges
+
+Das Departement, welches für die Bildung zuständig ist (nachfolgend: das
+Departement) entscheidet über die Eröffnung eines Berufsmaturitätslehrganges Wirtschaft und Dienstleistungen, Typ Wirtschaft, eines zweisprachigen Bildungsganges und eines Bildungsganges für Sportler und Künstler
+(S-K-A).
+1
+
 Art. 5
+
 Unterrichtssprache
+
 Die Sprache, in der an der Schule offiziell unterrichtet wird, gilt als Sprache I.
-Französisch bzw. Deutsch ist zwingend die zweite Unterrichtssprache.
+1
+
+Die andere Amtssprache, also Französisch oder Deutsch, ist zwingend die
+zweite Unterrichtssprache.
+2
+
+3
+
+Vorbehalten bleiben die Bestimmungen zu zweisprachigen Klassen.
+
+2 Organisation der Ausbildung
 Art. 6
-Gleichstellung
-Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts oder
-der Funktion in gleicher Weise für Mann und Frau.
 
-2. Abschnitt:
+Dauer der Ausbildung
 
-Organisation der Ausbildung
+Für den gleichzeitigen Erwerb des EFZ und der BM Wirtschaft und Dienstleistungen, Typ Wirtschaft ist eine Ausbildungsdauer von vier Jahren vorgesehen.
+1
+
+Für den gleichzeitigen Erwerb des EFZ und der BM Wirtschaft und Dienstleistungen, Typ Wirtschaft ist für die Absolventen einer S-K-A-Struktur eine
+Ausbildungsdauer von fünf Jahren vorgesehen.
+2
 
 Art. 7
-Dauer der Ausbildung
-1
-Für den gleichzeitigen Erwerb des EFZ und der KBM ist eine
-Ausbildungsdauer von vier Jahren vorgesehen.
-2
-Vorbehalten bleiben die Bestimmungen der Lehrgänge in den
-Sport-Kunst-Ausbildungsstrukturen (S-K-A).
-Art. 8
+
 Lehrvertrag
+
+Zwischen dem Lernenden und der Handelsmittelschule muss ein Lehrvertrag abgeschlossen werden, den die für die Berufsbildung zuständige
+Dienststelle (nachfolgend die Dienststelle) zu genehmigen hat.
 1
-Zwischen dem Lernenden und der Handelsmittelschule muss ein Lehrvertrag
-abgeschlossen werden, den die zuständige Dienststelle zu genehmigen hat.
+
+2
+
 Damit verpflichten sich die Vertragsparteien für die Dauer der Ausbildung.
 
+3
+
 413.106
--3Mit der Unterzeichnung des Lehrvertrags erklärt sich der Lernende oder sein
-gesetzlicher Vertreter einverstanden, sich an die Bestimmungen des
-vorliegenden Reglements sowie den Bestimmungen, die sich aus dem
-Lehrvertrag und der Gesetzgebung über die Berufsmaturität ergeben, zu
-halten.
+Art. 8
+
+Lehrplan
+
+Der Lehrplan für den gleichzeitigen Erwerb des EFZ und der BM
+Wirtschaft und Dienstleistungen, Typ Wirtschaft richtet sich nach dem Rahmenlehrplan für die Berufsmaturität und dem Bildungsplan Kauffrau/Kaufmann EFZ für die schulisch organisierte Grundbildung (BiPla SOG).
+1
+
+Die Ausbildung wird in einem Lehrplan, der den "Plan d'études romand
+pour la maturité professionnelle" (PER-MP) beinhaltet, geregelt, der von
+der zuständigen Dienststelle genehmigt und vom SBFI anerkannt wird.
 2
 
 Art. 9
-Lehrplan
+
+Schulischer Unterricht und Bildung in beruflicher Praxis
+
+Der schulische Unterricht erfolgt gemäss Lehrplan, welcher in Artikel 8
+dieses Reglements behandelt wird.
 1
-Der Lehrplan für den gleichzeitigen Erwerb des EFZ und der BM richtet sich
-nach den Standardlehrplänen des BBT für die Bildung in beruflicher Praxis
-und den schulischen Unterricht an Handelsmittelschulen.
+
+In den Handelsmittelschulen wird die Bildung in beruflicher Praxis in drei
+Formen vermittelt:
 2
-Die Ausbildung wird in einem Lehrplan formuliert, den der Staatsrat
-genehmigt.
-Art. 10
-Bildung in beruflicher Praxis
-1
-In den Handelsmittelschulen wird die Bildung in beruflicher Praxis wie folgt
-vermittelt:
-a) in integrierten Praxisteilen (IPT);
-b) im problemorientierten Unterricht (POU);
-c) in den überbetrieblichen Kursen (ÜK);
-d) in Betriebspraktika (BP).
-2
+
+a)
+b)
+c)
+
+in integrierten Praxisteilen (IPT);
+im problemorientierten Unterricht (POU);
+in den überbetrieblichen Kursen (üK).
+
 Die Bildung in beruflicher Praxis wird zusammen mit den betroffenen
 Berufsverbänden umgesetzt.
-Art. 11
-Schulischer Unterricht
-Der schulische Unterricht erfolgt gemäss dem kantonalen Lehrplan.
-Art. 12
-Praktikum
-1
-Im vierten Schuljahr wird in einem Ausbildungsbetrieb des Kantons ein
-zwölfmonatiges Berufspraktikum absolviert.
-2
-Das Berufspraktikum kann, nach Absprache mit der zuständigen Dienststelle,
-auch ausserhalb des Kantons absolviert werden, sofern die Betreuung des
-Lernenden im Unternehmen gewährleistet wird.
 3
-Die zuständige Dienststelle erstellt in Zusammenarbeit mit der
-verantwortlichen zuständigen Organisation der Arbeitswelt (OdA) ein
-Pflichtenheft für die Praktikumsbetreuung. Dieses Pflichtenheft regelt die
-Zusammenarbeit
-zwischen
-der
-Handelsmittelschule
-und
-dem
-Praktikumsbetrieb.
+
+Art. 10
+
+Überbetriebliche Kurse
+
+Die überbetrieblichen Kurse (üK) werden von den Berufsverbänden der
+anerkannten Ausbildungs- und Prüfungsbranchen organisiert.
+1
+
+In den Kursen werden berufspraktische Inhalte vermittelt, Prozesseinheiten (PE) bearbeitet sowie die Lernenden auf die betriebliche Prüfung vorbereitet.
+2
+
+Während der schulischen Ausbildung werden im zweiten und dritten Ausbildungsjahr je zwei Tage überbetrieblicher Kurse organisiert.
+3
+
 4
-Die Arbeit des Lernenden wird während des gesamten Praktikums von einer
-Ansprechperson
-im
-Betrieb
-und
-einer
-Ansprechperson
-der
-Handelsmittelschule begleitet.
-5
-Zwischen der Handelsmittelschule, dem Lernenden und dem
-Ausbildungsbetrieb muss ein Praktikumsvertrag geschlossen werden, den die
-zuständige Dienststelle bewilligt.
-6
-Die Schulen sind dafür verantwortlich, dauerhaft eine ausreichende Anzahl
-Praktikumsplätze zur Verfügung zu stellen.
-7
-Die Praktikumsbetriebe unterstehen den Bestimmungen und den
-Anforderungen, die im Reglement über die Ausbildung und die
+
+4
+
+Während des Praktikumsjahrs sind für die ÜK vier Tage vorgesehen.
 
 413.106
--4Lehrabschlussprüfung «Kauffrau/Kaufmann» an die Ausbildungsbetriebe
-gestellt werden.
+Art. 11
+
+Betriebspraktikum
+
+Im vierten Ausbildungsjahr wird in einem Praktikumsbetrieb ein Langzeitpraktikum von 47 Wochen absolviert, wobei die Ferien hierin nicht inbegriffen sind. Für die Absolventen einer S-K-A-Struktur wird das Praktikum im
+fünften Ausbildungsjahr absolviert und kann auf zwei Jahre aufgeteilt werden.
+1
+
+Zwischen der Handelsmittelschule, dem Lernenden oder seinem gesetzlichen Vertreter und dem Ausbildungsbetrieb muss ein Praktikumsvertrag
+geschlossen werden, den die Dienststelle bewilligt.
+2
+
+Die Schulen achten darauf, eine ausreichende Anzahl Praktikumsplätze
+zur Verfügung zu stellen.
+3
+
+Für die Praktikumsbetriebe und die Berufsbildner gelten die Bestimmungen und Anforderungen, die gemäss der Verordnung des SBFI über die
+berufliche Grundbildung Kauffrau/Kaufmann EFZ vom 26. September 2011
+für die Lehrbetriebe gelten.
+4
+
+3 Aufnahme und Übertritte
+Art. 12
+
+Aufnahme
+
+Die Lernenden werden zu den in Artikel 6 der kantonalen Verordnung über
+die Organisation der Berufsmaturität vom 10. September 2014 festgelegten
+Bedingungen in die Handelsmittelschule aufgenommen.
+1
+
 Art. 13
-Überbetriebliche Kurse
-Während dem Praktikum im 4. Jahr sind mindestens vier Tage für die
-überbetrieblichen Kurse (ÜK) vorgesehen. Diese werden von den
-Berufsverbänden organisiert, die sich an den Ausbildungs- und
-Prüfungsbranchen beteiligen. In den Kursen werden berufspraktische Inhalte
-vermittelt, PE bearbeitet sowie die Lernenden auf die betriebliche Prüfung
-vorbereitet.
 
-3. Abschnitt:
+Sonderfälle für die Aufnahme
 
-Aufnahme und Übertritte
+Kandidaten, welche die in Artikel 12 erwähnten Bestimmungen nicht erfüllen, müssen für die Aufnahme eine schriftliche Prüfung bestehen.
+1
 
 Art. 14
-Aufnahme
-1
-Nach Abschluss des dritten Orientierungsschuljahres kann der Lernende
-gemäss den Bestimmungen im Gesetz über die Orientierungsschule vom 10.
-September 2009 in die Handelsmittelschule übertreten.
-2
-Hat ein Schüler die erste Klasse eines anerkannten Gymnasiums bestanden,
-kann er in das erste Jahr der Handelsmittelschule aufgenommen werden.
-Art. 15
-Sonderfälle für die Aufnahme
-Für Kandidaten, welche die in Artikel 14 festgehaltenen Bestimmungen nicht
-erfüllen, ist die Aufnahme einer schriftlichen Prüfung unterstellt.
-Art. 16
+
 Übertritte
+
+Übertritte zwischen den allgemeinen Mittelschulen, den Berufsfachschulen
+und den Handelsmittelschulen sind möglich.
 1
-Übertritte zwischen den allgemeinen Mittelschulen, der Berufsfachschule
-und der Handelsmittelschule sind möglich.
+
+Die Bedingungen sind in den Weisungen des Departements zu finden, die
+dieses zur Promotion und den Wechsel der Handelsmittelschulen ins duale
+System erlassen hat.
 2
-Die entsprechenden Bestimmungen werden vom Departement festgelegt.
 
-4. Abschnitt:
+5
 
-Bestimmungen für die Semesterpromotion
+413.106
+4 Bestimmungen für die Semesterpromotion
+Art. 15
+
+Notenskala
+
+Der Wert jeder schriftlichen und mündlichen Prüfung ist auf eine Dezimalstelle gerundet in den folgenden Noten auszudrücken:
+1
+
+a)
+b)
+
+4.0 bis 6.0 für genügende Leistungen;
+1.0 bis 3.9 für ungenügende Leistungen.
+
+Die Note 1 wird gegeben, wenn keine Antwort erteilt wird oder Betrug vorliegt.
+2
+
+Art. 16
+
+Bewertung der Leistungen und Notengebung
+
+Die Berechnung der von den Lernenden erzielten Noten und Ergebnisse
+wird in Artikel 16 der eidgenössischen Verordnung über die eidgenössische
+Berufsmaturität vom 24. Juni 2009 und in der Verordnung des SBFI über
+die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 26. September 2011 geregelt.
+1
 
 Art. 17
-Notenskala
+
+Semesterpromotion
+
+Für das nächste Semester promoviert ist jener Lernende, der für die im
+Stundenplan aufgeführten Maturitätsfächer folgende kumulativen Bedingungen erfüllt:
 1
-Der Wert jeder schriftlichen und mündlichen Prüfung ist in den folgenden
-Noten auszudrücken:
-- 6; 5,5; 5; 4,5 und 4 für genügende Leistungen;
-- 3,5; 3; 2,5; 2; 1,5 und 1 für die ungenügenden Leistungen.
+
+a)
+b)
+c)
+
+die Gesamtnote beträgt mindestens 4.0;
+es sind höchstens zwei Fachnoten ungenügend;
+die Differenz der ungenügenden Fachnoten zur Note 4.0 übersteigt
+gesamthaft den Wert 2.0 nicht.
+
+Erfüllt ein Lernender die Bedingungen für die Semesterpromotion nicht,
+wird er provisorisch promoviert. Erfüllt er die Bedingungen während seines
+schulischen Teils ein zweites Mal nicht, wird er von der Ausbildung an der
+Handelsmittelschule ausgeschlossen. Vorbehalten bleibt die unter Absatz 3
+des vorliegenden Artikels aufgeführte Bestimmung.
 2
-Die Note 1 wird gegeben, wenn jede Antwort verweigert wird oder Betrug
-vorliegt.
-Art. 18
-Bewertung der Leistungen und Notengebung
-1
-Die im Zeugnis festgehaltenen Durchschnittsnoten werden auf eine
-Zehntelsnote berechnet und dann auf ganze oder halbe Noten gerundet.
-2
-Der Gesamtdurchschnitt entspricht dem Durchschnitt aller berücksichtigten
-Noten und wird auf die erste Dezimale gerundet.
+
+Besteht ein Lernender das erste Jahr zweimal nicht, kann er das Jahr wiederholen, wenn er in nicht mehr als drei Maturitätsfächern eine Note unter
+4.0 hat.
+3
+
+6
 
 413.106
--5Art. 19
-Semesterpromotion
-1
-Für das nächste Semester promoviert ist jener Lernende, der für die im
-Stundenplan aufgeführten Fächer folgende kumulativen Bedingungen erfüllt:
-a) die Gesamtnote beträgt mindestens 4.0;
-b) es sind höchstens zwei Fachnoten ungenügend;
-c) die Differenz der ungenügenden Fachnoten zur Note 4.0 übersteigt
-gesamthaft den Wert 2.0 nicht.
-2
-EFZ-Fächer: Für die Promotion in den ersten beiden Semestern muss
-mindestens eine Gesamtnote von 4.0 erreicht werden.
-3
-Vorbehalten bleiben die Bestimmungen der Lehrgänge in den
-Sport-Kunst-Ausbildungsstrukturen (S-K-A) sowie die Bestimmungen der
-zweisprachigen Ausbildungsgänge.
+Der Lernende, der das erste Jahr unter den im dritten Absatz erwähnten
+Voraussetzungen wiederholt, gilt als provisorisch promoviert. Wird das Semester erneut nicht bestanden, führt dies zum Ausschluss aus der Ausbildung.
 4
-Erfüllt ein Lernender die Bedingungen für die Semesterpromotion nicht, wird
-er provisorisch promoviert. Werden die Promotionsbestimmungen ein zweites
-Mal nicht erfüllt, wird der Kandidat von der Ausbildung an der
-Handelsmittelschule ausgeschlossen.
-Art. 20
-Fächer, die zur Semesterpromotion zählen
+
+Wird der Schulbesuch während des Semesters abgebrochen, gilt das Semester als nicht bestanden. Vorbehalten sind Sonderfälle, namentlich aus
+medizinisch attestierten Gründen, die von der Dienststelle behandelt werden.
+5
+
+Art. 18
+
+Jahrespromotion für die Schüler der Sport-Kunst-Ausbildungsstruktur
+
+Für das nächste Jahr promoviert ist jener Lernende, der für die im Stundenplan aufgeführten Maturitätsfächer folgende kumulativen Bedingungen
+erfüllt:
 1
-Die folgenden Fächer werden gemäss dem Stundenplan bei der
-Semesterpromotion berücksichtigt:
-Französisch
-Englisch
-Geschichte
-/
-Staatslehre
-/
-Religionswissenschaften - Volkswirtschaft / Betriebswirtschaft / Recht /
-Geografie - Mathematik - Finanz- und Rechnungswesen Ergänzungsfächer KBM - IKA (Informatik, Korrespondenz,
-Textverarbeitung)
+
+a)
+b)
+c)
+
+die Gesamtnote beträgt mindestens 4.0;
+es sind höchstens zwei Fachnoten ungenügend;
+die Differenz der ungenügenden Fachnoten zur Note 4.0 übersteigt
+gesamthaft den Wert 2.0 nicht.
+
+Besteht ein Lernender das zweite Jahr zweimal nicht, kann er das Jahr
+wiederholen, wenn er in nicht mehr als drei Maturitätsfächern eine Note unter 4.0 hat.
 2
-Die folgenden Fächer werden benotet, haben allerdings auf die
-Semesterpromotion keinen Einfluss:
-Sport - Wahlfach
 
-5. Abschnitt:
+Der Lernende, der das Jahr unter den im zweiten Absatz erwähnten Voraussetzungen wiederholt, gilt als provisorisch promoviert. Wird das Jahr erneut nicht bestanden, führt dies zum Ausschluss aus der Ausbildung.
+3
 
-Qualifikationsverfahren
+Werden die Promotionsbestimmungen während der schulischen Ausbildung ein zweites Mal nicht erfüllt, wird der Kandidat von der Ausbildung an
+der Handelsmittelschule ausgeschlossen.
+4
+
+Wird das Schuljahr nach Ausstellung des Notenblattes des ersten Semesters abgebrochen, zählt das ganze Schuljahr als nicht bestanden. Vorbehalten sind Sonderfälle, namentlich aus medizinisch attestierten Gründen, die
+von der Dienststelle behandelt werden.
+5
+
+7
+
+413.106
+Art. 19
+
+Fächer, die zur Semesterpromotion bzw. für die Absolventen
+einer S-K-A-Struktur zur Jahrespromotion zählen
+
+Bei der Semesterpromotion respektive der Jahrespromotion für die Absolventen einer S-K-A-Struktur werden nur folgende im Stundenplan enthaltenen Fächer berücksichtigt:
+1
+
+a)
+
+b)
+
+c)
+
+Grundlagenbereich:
+1.
+Deutsch,
+2.
+Französisch,
+3.
+Englisch,
+4.
+Mathematik;
+Schwerpunktbereich:
+1.
+Finanz- und Rechnungswesen,
+2.
+Wirtschaft und Recht;
+Ergänzungsbereich:
+1.
+Geschichte und Politik,
+2.
+Technik und Umwelt.
+
+5 Qualifikationsverfahren
+Art. 20
+
+Prüfungssessionen
+
+Die Prüfungssessionen der Abschlussprüfungen finden grundsätzlich im
+Anschluss an das dritte und vierte Schuljahr statt.
+1
+
+Für die Absolventen einer S-K-A-Struktur finden die Prüfungssessionen
+der Abschlussprüfungen grundsätzlich im Anschluss an das vierte und fünfte Schuljahr statt.
+2
 
 Art. 21
-Prüfungssessionen
-Die Prüfungssessionen der Abschlussprüfungen finden für gewöhnlich im
-Anschluss an das 3. und 4. Schuljahr statt.
-Art. 22
+
 Zulassungsbedingungen
+
+Zu den Abschlussprüfungen werden nur jene Lernenden zugelassen, die
+an ihrer Handelsmittelschule alle Kurse des letzten Schuljahres besucht haben.
 1
-Zur ersten Session der Abschlussprüfungen werden nur jene Lernende
-zugelassen, die an ihrer Handelsmittelschule alle Kurse des letzten
-Schuljahres besucht haben.
+
+Das Berufspraktikum absolvieren können nur jene Lernenden, die sowohl
+für das EFZ wie auch für die BM den schulischen Teil der Ausbildung abgeschlossen und bestanden haben.
 2
-Das Berufspraktikum absolvieren können nur jene Lernende, die den
-„schulischen Teil“ der Ausbildung abgeschlossen und bestanden haben.
-Art. 23
+
+8
+
+413.106
+Wird der BM-Teil zweimal nicht, der EFZ-Teil jedoch bestanden, hat der
+Lernende die Möglichkeit, das Praktikum zu absolvieren, um so das EFZ zu
+erwerben.
+3
+
+Art. 22
+
 Prüfungsanmeldung
-Die Kandidaten haben bei
-Anmeldeformular einzureichen.
 
-ihrer
+Zum Ende des dreijährigen schulischen Teils ihrer Ausbildung müssen die
+Kandidaten bei ihrer Schuldirektion ein offizielles Formular zur Prüfungsanmeldung einreichen.
+1
 
-Schuldirektion
+Zum Ende des vierjährigen schulischen Teils ihrer Ausbildung müssen die
+Absolventen einer S-K-A-Struktur bei ihrer Schuldirektion ein offizielles Formular zur Prüfungsanmeldung einreichen.
+2
 
-ein
+Art. 23
 
-offizielles
-
-413.106
--6Art. 24
 Prüfungsaufsicht
+
+In Anwendung der Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung vom 9. Februar 2011 (VOEGBBG) finden die
+Prüfungen unter der Aufsicht des Departements statt.
 1
-Die Prüfungen finden unter der Zuständigkeit des Departements statt.
+
 2
-Die Experten werden vom Departement ernannt. Für den betrieblichen Teil
-der Prüfungen können die entsprechenden Berufsverbände Experten
-vorschlagen, die aus der Arbeitgeber- oder Arbeitnehmerschaft ausgewählt
-werden.
-Art. 25
+
+Die Experten werden vom Departement ernannt.
+
+Die interessierten Berufsverbände können für die Prüfungen im betrieblichen Teil Prüfungsexperten vorschlagen.
+3
+
+Art. 24
+
 Durchführung der Prüfungen
+
+Die Prüfungen laufen gemäss den in den eidgenössischen Regelungen
+über die erweiterte berufliche Grundbildung Kauffrau/Kaufmann und die
+Berufsmaturität festgehaltenen Modalitäten ab.
 1
-Die Durchführung und die Beaufsichtigung der Prüfungen für den
-„schulischen Teil“ obliegen der Direktion der entsprechenden Schule unter
-der Kontrolle des Departements.
+
+Die Organisation der Prüfungen des schulischen Teils ist Aufgabe der einzelnen Schuldirektionen, wobei das Departement gemäss Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 13. Juni 2008
+(EGBBG) die Prüfungsaufsicht ausübt.
 2
-Die Durchführung und die Beaufsichtigung der betrieblichen Prüfungen
-obliegen den betroffenen Berufsverbänden, die mit den Schuldirektionen
-zusammenarbeiten und unter der Kontrolle des Departements stehen.
+
+Beim Qualifikationsverfahren für die BM, Wirtschaft und Dienstleistungen,
+Typ Wirtschaft werden folgende Fächer berücksichtigt:
 3
-Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag der
-Schuldirektion ausserordentliche Prüfungen durchführen.
-Art. 26
-Abschlussprüfungen «schulischer» und «betrieblicher» Teil
-Die Prüfungen laufen gemäss den in den eidgenössischen Regelungen über die
-kaufmännische Grundbildung und die Berufsmaturität festgehaltenen
-Modalitäten ab.
-Art. 27
-Hilfsmittel
-Die für den «schulischen Teil» der Prüfungen zugelassenen Hilfsmittel werden
-vom Departement festgelegt; die für den «betrieblichen Teil» von den
-Berufsverbänden.
-Art. 28
-Verzicht während der Prüfungen
-1
-Zieht sich ein Kandidat im Verlaufe der Prüfungen zurück, hat er nicht
-bestanden. Vorbehalten bleiben Fälle höherer Gewalt, über die das
-Departement entscheidet.
-2
-Arztzeugnisse werden nur dann für den Entscheid in Betracht gezogen, wenn
-sie vor Beginn der Prüfungen abgegeben werden.
-Art. 29
-Wiederholung der Prüfungen des schulischen Teils
-1
-Lernende, welche die Berufsmaturitätsprüfungen nicht bestehen, dürfen ein
-zweites Mal antreten.
-2
-Es kann nur für jene Fächer eine neue Prüfung geschrieben werden, bei
-denen bei der ersten Prüfung eine ungenügende Note erzielt wurde.
-3
-Wiederholt der Lernende die Kurse während mindestens zwei Semester,
-werden nur die neuen Erfahrungs- und Prüfungsnoten berücksichtigt.
-4
-Wiederholt der Lernende die Kurse nicht, werden nur die Prüfungsnoten
-berücksichtigt.
-5
-Wiederholt der Lernende ein nichtbestandenes Fach, welches mit einer
-Erfahrungsnote abgeschlossen wird, nicht, hat er dafür eine Prüfung zu
-schreiben.
+
+a)
+b)
+c)
+d)
+e)
+
+Deutsch;
+Französisch;
+Englisch;
+Mathematik;
+Finanz- und Rechnungswesen;
+9
 
 413.106
--7Art. 30
-Wiederholung der Prüfungen des betrieblichen Teils
-1
-Besteht ein Lernender die Prüfungen des betrieblichen Teils nicht, kann er
-sie zweimal wiederholen.
-2
-Es kann nur für Fächer eine neue Prüfung geschrieben werden, bei denen bei
-der ersten Prüfung eine ungenügende Note erzielt wurde.
-3
-Wird die Ausbildung verlängert, werden die ungenügenden Fachnoten in den
-Fächern Arbeits- und Lernsituationen sowie Prozesseinheiten durch die neuen
-Noten ersetzt. Wird die Ausbildung nicht verlängert, findet entsprechend den
-Weisungen der Prüfungskommission der ganzen Schweiz eine
-Wiederholungsprüfung statt.
+f)
+g)
+h)
+i)
+
+Wirtschaft und Recht;
+Geschichte und Politik;
+Technik und Umwelt;
+Interdisziplinäres Arbeiten (interdisziplinäres Arbeiten in den Fächern
+aller Unterrichtsbereiche (IDAF) und interdisziplinäre Projektarbeit
+(IDPA)).
+
+Beim Qualifikationsverfahren fürs EFZ werden folgende Fächer berücksichtigt:
 4
-Die Prüfungen «Berufspraktische Situationen und Fälle» sowie «Berufliche
-Situationen, die kommunikative Fähigkeiten erfordern» werden bei der
-nächsten Prüfungssession wiederholt.
-Art. 31
-Betrug
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+
+h)
+
+Deutsch;
+Französisch;
+Englisch;
+Information, Kommunikation, Administration (IKA);
+Finanz- und Rechnungswesen;
+Wirtschaft und Recht;
+Vertiefen und Vernetzen (V&V): setzt sich aus drei Noten zusammen,
+wobei die erste im ersten Jahr und die beiden anderen im zweiten
+Jahr festgelegt werden;
+Selbstständige Arbeit (SA): Übernahme der Note der IDPA.
+
+Folgende Fächer werden zwar benotet, haben aber auf die Semesterpromotionen und das Qualifikationsverfahren keinen Einfluss:
+5
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+
+Sport;
+Überfachliche Kompetenzen (ÜfK);
+Wirtschaftsinformatik;
+Regionalwirtschaft;
+Wirtschaftsgeschichte;
+Wirtschaftsgeografie;
+Arbeitstechnik;
+Leistungssportkunde.
+
+Nach Abschluss seiner Ausbildung erhält der Lernende eine zusätzliche
+Bestätigung, auf der die zusätzlichen, allgemeinbildenden Fächer SOG+
+aufgeführt sind (namentlich die unter den Buchstaben c bis h des obigen
+Absatzes aufgelisteten Fächer) und in denen er eine Note von 4.0 oder höher erzielt hat. Ebenfalls aufgeführt ist der Titel des in den integrierten
+Praxisteilen (IPT) erarbeiteten Projekts.
+6
+
+Die integrierten Praxisteile (IPT) werden nur für das Qualifikationsverfahren des betrieblichen Teils berücksichtigt.
+7
+
+10
+
+413.106
+Die Durchführung der Prüfungen des betrieblichen Teils obliegt den betroffenen Berufsverbänden, die mit den Schuldirektionen zusammenarbeiten
+und unter der Kontrolle des Departements stehen.
+8
+
+Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag
+der Schuldirektion ausserordentliche Prüfungen durchführen.
+9
+
+Art. 25
+
+Voraussetzungen für die Zulassung zum Betriebspraktikum
+
+Das Bestehen des BM-Teils wird in Artikel 24 der Bundesverordnung über
+die eidgenössische Berufsmaturität vom 24. Juni 2009 geregelt.
 1
-Bei Benützung nicht bewilligter Hilfsmittel oder bei Betrug schreitet die
-Aufsichtsperson oder der Experte ein. Solange die Sanktion nicht verhängt ist,
-setzt der Kandidat die Prüfung fort.
+
+Das Qualifikationsverfahren des BM-Teils ist bestanden, wenn folgende
+Bedingungen in den Endnoten erfüllt sind:
 2
-In allen Fällen von Betrug hat die Aufsichtsperson oder der Experte einen
-schriftlichen Bericht an die Schuldirektion zu richten. Diese leitet den Bericht,
-begleitet mit einem Strafantrag, sofort an die zuständige Behörde weiter.
-Diese legt die Strafe fest, die vom Ausschluss von den Prüfungen bis zum
-Verlust des Anrechts auf die Fachmaturität gehen kann.
+
+a)
+
+b)
+c)
+
+die Gesamtnote, d.h. der Durchschnitt der Endnoten der Fächer der
+Grundlagen-, Schwerpunkt- und Ergänzungsbereiche wie in Artikel 19
+dieses Reglements aufgeführt sowie der Endnote der interdisziplinären Projektarbeit (IDPA), beträgt 4.0 oder mehr;
+höchstens zwei Endnoten liegen unter 4.0;
+die Differenz der Endnoten der ungenügenden Fächer zur Note 4.0
+beträgt maximal 2.
+
+Das Bestehen des schulischen Teils des EFZ wird in der Verordnung des
+SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 26. September 2011 geregelt.
 3
-Die Bestimmungen dieses Artikels und die Liste der bewilligten Hilfsmittel
-werden vor den Prüfungen den Kandidaten ausdrücklich mitgeteilt.
+
+Das Qualifikationsverfahren des schulischen Teils des EFZ ist bestanden,
+wenn folgende Bedingungen in den Endnoten erfüllt sind:
+4
+
+a)
+b)
+c)
+
+die Gesamtnote beträgt 4.0 oder mehr;
+höchstens zwei Endnoten liegen unter 4.0;
+die negativ gewichtete Differenz der Endnoten der ungenügenden Fächer zur Note 4.0 beträgt maximal 2. Das Fach Wirtschaft und Gesellschaft der Grundbildung ergibt im Rahmen des EFZ-Qualifikationsverfahrens zwei Noten, wovon jede für ein unterschiedliches Fach steht.
+Wirtschaft und Gesellschaft I (W&G I), das doppelt zählt, setzt sich
+aus den Abschlussprüfungen der Fächer Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen, während Wirtschaft und
+Gesellschaft II (W&G II) sich aus den Semesternoten dieser Fächer
+zusammensetzt.
+
+11
+
+413.106
+Art. 26
+
+Voraussetzungen für das Bestehen des betrieblichen Teils EFZ
+
+Das Qualifikationsverfahren des betrieblichen Teils des EFZ ist bestanden,
+wenn folgende Bedingungen kumulativ in den Endnoten erfüllt sind:
+1
+
+a)
+b)
+
+die Endnote beträgt 4.0 oder mehr;
+es liegt nur eine einzige Fachnote unter 4.0, jedoch nicht unter 3.0.
+
+Art. 27
+
+Hilfsmittel
+
+Welche Hilfsmittel für die Prüfungen des schulischen und betrieblichen
+Teils zugelassen sind, wird von den Chefexperten vorgeschlagen und von
+der Dienststelle validiert.
+1
+
+Art. 28
+
+Rückzug vor oder während den Prüfungen
+
+Zieht sich ein Kandidat vor Beginn oder während der Prüfungen zurück,
+hat er nicht bestanden. Vorbehalten bleiben Fälle höherer Gewalt, über die
+das Departement entscheidet.
+1
+
+Arztzeugnisse werden nur dann für den Entscheid in Betracht gezogen,
+wenn sie vor Beginn der Session oder der Prüfung abgegeben werden.
+2
+
+Art. 29
+
+Eröffnung der Ergebnisse
+
+Da das Bestehen der schulischen Teile der BM und des EFZ Voraussetzung für das Antreten des betrieblichen Praktikums ist, sind die Direktionen
+der Handelsmittelschulen dazu befugt, den Lernenden die Ergebnisse der
+schulischen Teile BM und EFZ der Abschlussprüfungen zu kommunizieren.
+1
+
+Werden die Abschlussprüfungen (schulischer Teil der BM, des EFZ oder
+beide Teile) nicht bestanden, teilt die Schuldirektion dem Kandidaten mit,
+unter welchen Bedingungen die Prüfungen wiederholt werden können.
+2
+
+12
+
+413.106
+Art. 30
+
+Wiederholen der Prüfungen des schulischen Teils
+
+In Anwendung der Verordnung über die eidgenössische Berufsmaturität
+vom 24. Juni 2009 und der Verordnung des SBFI über die berufliche
+Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis
+(EFZ) vom 26. September 2011 kann der Lernende, der die Prüfungen des
+schulischen Teils der Berufsmaturität nicht besteht, diese gemäss nachfolgenden Bedingungen einmal wiederholen:
+1
+
+a)
+
+b)
+
+der Lernende wiederholt das dritte Ausbildungsjahr, besucht während
+dieses Jahres alle Kurse und wiederholt alle Prüfungen. In diesem
+Fall zählen nur die neuen Schul- (der letzten beiden Semester) und
+Prüfungsnoten;
+der Lernende wiederholt das dritte Ausbildungsjahr und besucht während dieses Jahres nur jene Fächer, in denen er ungenügend war. In
+diesem Fall behalten die Noten der bestandenen Fächer ihre Gültigkeit, während in den wiederholten Fächern nur die neuen Schul- (der
+letzten beiden Semester) und Prüfungsnoten berücksichtigt werden.
+
+In Fällen, in denen der Lernende sich entscheidet, die Kurse nicht zu besuchen, sondern nur die Abschlussprüfungen zu wiederholen, finden Artikel
+16 der kantonalen Verordnung über die Organisation der Berufsmaturität
+vom 10. September 2014 und die Artikel 23 und 44 der Verordnung des
+SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 26. September 2011 Anwendung.
+2
+
+Die Wahl der unter Absatz 1 Buchstabe a und b sowie Absatz 2 des vorliegenden Artikels aufgelisteten Möglichkeiten bildet Gegenstand eines formellen schriftlichen Antrags des Lernenden und seines gesetzlichen Vertreters zuhanden der Schuldirektion.
+3
+
+Art. 31
+
+Wiederholen der Prüfungen des betrieblichen Teils
+
+Gemäss der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 26. September 2011 kann der Lernende, der die Prüfungen des betrieblichen Teils
+nicht besteht, diese zweimal wiederholen.
+1
+
+Es kann nur für Fächer eine neue Prüfung geschrieben werden, bei denen
+bei der ersten Prüfung eine ungenügende Note erzielt wurde.
+2
+
+13
+
+413.106
+Wird die Ausbildung verlängert, werden die ungenügenden Fachnoten in
+den Fächern Arbeits- und Lernsituationen (ALS) sowie Prozesseinheiten
+(PE) durch die neuen Noten ersetzt. Für Lernende, die die Abschlussprüfung ohne erneute Bildung in beruflicher Praxis wiederholen, gilt gemäss
+Artikel 23 Absatz 2 der Verordnung des SBFI über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ)
+vom 26. September 2011 die bisherige Erfahrungsnote.
+3
+
+Die Prüfungen "Berufspraktische Situationen und Fälle" sowie "Berufliche
+Situationen", die kommunikative Fähigkeiten erfordern, die ungenügend
+ausfielen, werden bei der nächsten Prüfungssession wiederholt.
+4
+
 Art. 32
-Anwesenheit von Drittpersonen
-Erlaubt ist die Anwesenheit von Aufsichtspersonen, Lehrpersonen, Experten,
-Schuldirektoren, Departementsabgeordneten und Vertretern des BBT.
+
+Betrug
+
+Die Verwendung nicht bewilligter Hilfsmittel oder Betrug, welche das
+Einschreiten der Aufsichtsperson oder des Experten zur Folge haben, werden sanktioniert. Solange die Sanktion nicht vom Departement verhängt ist,
+setzt der Kandidat die Prüfung fort.
+1
+
+In allen Fällen von Betrug hat die Aufsichtsperson oder der Experte einen
+schriftlichen Bericht an die Schuldirektion zu richten. Diese leitet den Bericht zusammen mit einem Strafantrag, sofort ans Departement weiter. Das
+Departement legt die Strafe fest, die bis zum Ausschluss von der Prüfungssession gehen kann.
+2
+
+Die Bestimmungen dieses Artikels und die Liste der bewilligten Hilfsmittel
+werden den Kandidaten vor den Prüfungen ausdrücklich mitgeteilt.
+3
+
 Art. 33
-Erwerb des EFZ und der KBM
-Das EFZ «Gelernter Kaufmann / Gelernte Kauffrau» und die KBM werden
-jenen Kandidaten erteilt, die die in der Verordnung über die berufliche
-Grundbildung und der Verordnung über die eidgenössische Berufsmaturität
-festgehaltenen Bestimmungen erfüllen.
+1
+
+Anwesenheit von Drittpersonen
+
+Die Prüfungen sind nicht öffentlich.
+
+Erlaubt ist die Anwesenheit von Aufsichtspersonen, Lehrpersonen, Experten, Schuldirektoren, Departementsvertretern und Vertretern des SBFI.
+2
+
 Art. 34
 
-Fächer, die im eidgenössischen Fähigkeitszeugnis «Kaufmann/
-Kauffrau» und im kaufmännischen Berufsmaturitätsausweis
-aufgeführt werden
-Die in den Diplomen aufgeführten Fächer entsprechen den diesbezüglichen
-eidgenössischen Regelungen.
+Erwerb des EFZ und des BM-Zeugnisses Wirtschaft und
+Dienstleistungen, Typ Wirtschaft
 
-6. Abschnitt:
-
-Beschwerdeverfahren
-
-Art. 35
-Beschwerde
+Das EFZ Kauffrau/Kaufmann und die BM Wirtschaft und Dienstleistungen,
+Typ Wirtschaft werden jenen Kandidaten erteilt, welche die in der Verordnung des SBFI über die erweiterte berufliche Grundbildung Kauffrau/Kaufmann vom 26. September 2011 und der Verordnung über die eidgenössische Berufsmaturität vom 24. Juni 2009 festgehaltenen Bestimmungen erfüllen.
 1
-Nicht-Promotionsentscheide oder Entscheide des Nicht-Bestehens der
-Abschlussprüfungen fallen in die Zuständigkeit des Departements und können
+
+14
 
 413.106
--8innert 30 Tagen nach deren Bekanntgabe beim Staatsrat angefochten werden.
-2
-Ebenfalls Gegenstand einer Beschwerde können Entscheide sein über:
-a) die Zulassung zur Abschlussprüfung;
-b) die Sanktionen bei Examensbetrug.
+Art. 35
 
-7. Abschnitt:
+Fächer, die im eidgenössischen Fähigkeitszeugnis
+Kauffrau/Kaufmann und im Berufsmaturitätszeugnis Wirtschaft
+und Dienstleistungen, Typ Wirtschaft aufgeführt werden
 
-Übergangs- und Schlussbestimmungen
+Die in den jeweiligen Zeugnissen aufgeführten Fächer entsprechen den
+diesbezüglichen eidgenössischen Regelungen.
+1
 
+6 Beschwerdeverfahren
 Art. 36
 
-Übergangsbestimmungen
-für
-die
-Zulassung
-zur
-Handelsmittelschule
-1
-Für das Schuljahr 2011/2012 werden die Kandidaten noch basierend auf den
-Bestimmungen des Gesetzes vom 13. Mai 1987 über die Orientierungsschule
-zur Handelsmittelschule zugelassen.
-2
-Für die Schuljahre 2012/2013 und 2013/2014 wird die Zulassung zur
-Handelsmittelschule durch eine Weisung des Departements geregelt.
-Art. 37
-Aufhebung und Inkrafttreten
-1
-Das vorliegende Reglement hebt das Reglement der Handelsmittelschulen
-des Kantons Wallis vom 20. Mai 1992 sowie das Reglement über die
-kaufmännische Berufsmatura in den Handelsmittelschulen vom 21. Dezember
-1994 auf. Es tritt auf das Schuljahr 2011/2012 für den ersten Lehrgang in
-Kraft.
-2
-Schüler, welche ihre Ausbildung vor Inkrafttreten des vorliegenden
-Reglements begonnen haben, bleiben den Bestimmungen der Reglemente
-vom 20. Mai 1992 und vom 21. Dezember 1994 unterworfen.
-3
-Die Weisungen des Departements regeln bei Nicht-Promotion oder
-Nicht-Bestehen der Abschlussprüfungen die Fälle der Lernenden, die den
-Reglementen vom 20. Mai 1992 und vom 21. Dezember 1994 unterstehen.
-So angenommen im Staatsrat zu Sitten, den 24. Juni 2011.
-Der Präsident des Staatsrates: Jacques Melly
-Der Staatskanzler: Philipp Spörri
+Beschwerde
 
-Powered by TCPDF (www.tcpdf.org)
+Gemäss Artikel 17 der Verordnung über die Organisation der Berufsmaturität vom 10. September 2014 kann gegen die Entscheide der Schule
+betreffend die Semesternoten, die für die Berufsmaturitätsprüfung übernommen werden, beim Departement innert dreissig Tagen nach Übergabe
+des Notenblatts Beschwerde eingereicht werden.
+1
+
+Der Entscheid des Departementsvorstehers ist im Sinne von Artikel 74
+EGBBG endgültig. Im Falle einer Verletzung von verfassungsmässigen
+Rechten im Sinne von Artikel 116 des Bundesgesetzes über das Bundesgericht vom 17. Juni 2005 (BGG) ist die Beschwerde ans Kantonsgericht zulässig.
+2
+
+Gegen Entscheide des Departements betreffend den Erwerb der Berufsmaturität kann innert dreissig Tagen nach deren Eröffnung beim Staatsrat
+Beschwerde eingereicht werden.
+3
+
+Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976
+(VVRG).
+4
+
+7 Aufhebung und Inkrafttreten
+Art. 37
+
+Übergangsbestimmungen
+
+Lernende, die ihre Ausbildung bis zum August 2014 begonnen haben, bleiben dem Reglement über die Handelsmittelschulen (Vollzeit) vom 24. Juni
+2011 unterstellt; dies auch im Falle einer Repetition.
+1
+
+15
+
+413.106
+Art. 38
+
+Aufhebungsklausel
+
+Das vorliegende Reglement hebt das Reglement über die Handelsmittelschulen (Vollzeit) vom 24. Juni 2011 für alle Lernenden auf.
+1
+
+Art. 39
+1
+
+16
+
+Inkrafttreten
+
+Das vorliegende Reglement tritt am 1. August 2015 in Kraft.
+
+413.106
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+19.08.2015
+
+Inkrafttreten
+01.08.2015
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 35/2015
+
+17
+
+413.106
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+18
+
+Beschluss
+19.08.2015
+
+Inkrafttreten
+01.08.2015
+
+Änderung
+Erstfassung
+
+Quelle Publikation
+BO/Abl. 35/2015
