@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82314/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/82321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf-layout"
 ---
@@ -110,9 +110,9 @@ Block C Mathematik
 
 <sup>1</sup> Am Vormittag gilt die Blockzeitenregelung gemäss Gesetz. Die Unterrichtszeit umfasst vier Lektionen plus eine angemessene Pause.
 
-<sup>2</sup> An Nachmittagen mit Unterricht ist eine Unterrichtszeit von zwei bis drei Lektionen anzusetzen, mit einer Pause nach der zweiten Lektion. Muss aus organisatorischen Gründen davon abgewichen werden, ist bei der Fachstelle für Schulaufsicht eine Genehmigung einzuholen.
+<sup>2</sup> An Nachmittagen mit Unterricht ist eine Unterrichtszeit von zwei bis drei Lektionen anzusetzen, mit einer Pause nach der zweiten Lektion. Muss aus organisatorischen Gründen davon abgewichen werden, ist bei der Abteilung Schulcontrolling eine Genehmigung einzuholen.
 
-<sup>3</sup> Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren in der ersten und zweiten Primarklasse.
+<sup>3</sup> Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren in der ersten und zweiten Primarklasse. Es können maximal zwei Unterrichtslektionen alterniert werden.
 
 <sup>4</sup> Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine Betreuung zu organisieren.
 
@@ -146,69 +146,78 @@ Block C Mathematik
 
 <sup>2</sup> Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A, B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung geführt werden.
 
-| Stammkl. A mit höheren Ansprüchen Mathematik, Französisch, Englisch, Deutsch, Realien und weiteren |  | Französisch, Deutsch, | mit mittleren Ansprüchen Mathematik, Realien und alle weiteren Fächer | Englisch, | Stammkl. B |  |
-|---|---|---|---|---|---|---|
-|  | Mathematik | A |  |  |  |  |
-|  |  |  |  |  |  | Stammkl. C mit Grundansprüchen |
-|  | Mathematik | B |  |  |  |  |
-|  | Französisch | A |  |  |  |  |
-|  | Französisch | B |  |  |  |  |
-|  | alle Englisch Fächer | A |  |  |  |  |
-|  | Englisch | B |  |  |  |  |
+| Stammkl. A mit höheren Ansprüchen Mathematik, Französisch, Englisch, Deutsch, Realien und weiteren |  |  |  |  |  | Stammkl. B mit mittleren Ansprüchen Mathematik, Französisch, Englisch, Deutsch, Realien und alle weiteren Fächer | Stammkl. C mit Grundansprüchen |
+|---|---|---|---|---|---|---|---|
+|  |  | Mathematik |  | A |  |  |  |
+|  |  |  | Mathematik |  | B |  |  |
+|  |  | Französisch |  |  |  |  |  |
+|  |  |  |  | A |  |  |  |
+|  |  |  | Französisch |  | B |  |  |
+|  | alle Fächer | Englisch |  | A |  |  |  |
+|  |  |  | Englisch |  | B |  |  |
 
 Stütz- und Förderkurse
 
 <sup>3</sup> Die Werkschule bzw. Stammklasse C sind besondere Klassen und gehören zum sonderpädagogischen Angebot. Sie werden in den entsprechenden Weisungen geregelt.
 
-###### § 15 Durchlässigkeit
+###### § 15[^7] Durchlässigkeit
 
 <sup>1</sup> Die kooperative Sekundarstufe I ist durchlässig. Schülerinnen und Schüler können bei entsprechenden Leistungen ohne Zeitverlust in die nächst höhere Stammklasse oder in das höhere Niveau aufsteigen oder sie werden bei ungenügenden Leistungen in die nächst tiefere Stammklasse oder in das tiefere Niveau abgestuft. Für Stütz- und Förderkurse kann ausserhalb der Stundentafel maximal eine Lektion pro Klasse zusätzlich eingesetzt werden.
 
-<sup>2</sup> Die dreiteilige Sekundarstufe I strebt Durchlässigkeit an. Schülerinnen und Schüler können in der 1. Klasse ohne Zeitverlust in den nächst höheren Schultyp aufsteigen. Dafür kann ein Förderpool eingesetzt werden, der maximal 80 Lektionen pro Schulort und Schuljahr umfasst.
+<sup>2</sup> Die dreiteilige Sekundarstufe I gestaltet das erste Jahr durchlässig. Mit einem geregelten Aufstufungsverfahren werden alle Schülerinnen und Schüler überprüft, um den geeigneten eine Aufstufung in den nächst höheren Schultyp ohne Zeitverlust zu ermöglichen. Unterstützend kann dazu im ersten Jahr ein Förderpool eingesetzt werden, der max. 1 Jahreslektion pro 1. Realschulklasse umfasst. In kleineren Schulorten umfasst dieser Pool max. 2 Jahreslektionen.
 
-###### § 16[^7] Unterrichtszeit
+###### § 16[^8] Unterrichtszeit
 
 <sup>1</sup> Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss nachstehender Lektionentafel zusammen. Eine Lektion entspricht 45 Minuten.
 
-| Fachbereiche | 7. Schuljahr |  | 8. Schuljahr |  | 9. Schuljahr |  |  |  |
-|---|---|---|---|---|---|---|---|---|
-|  | Sek KOS | Real | Sek KOS | Real | Sek KOS |  | Real |  |
-|  |  |  |  |  | Obl | WF | Obl | WF |
-| Sprachen |  |  |  |  |  |  |  |  |
-| - Deutsch | 4 | 5 /2E | 4 | 5 | 5 |  | 7 |  |
-| - Französisch | 4 | 0 /4WF | 4 | 0 /2WF | mind. 3 | 3-4 |  | 2-3 |
-| - Englisch | 3 | 3 | 3 | 3 |  | 3-4 |  | 2-3 |
-| - Italienisch |  |  |  |  |  | 3 |  | 3 |
-| Mathematik |  |  |  |  |  |  |  |  |
-| - Mathematik | 6 | 6 | 6 | 6 | 7 |  | 7 |  |
-| - Geom. Zeichnen |  |  |  |  |  | 2 |  | 2 |
-| Mensch u. Umwelt |  |  |  |  |  |  |  |  |
-| - Lebenskunde | 1 | 1 | 1 | 1 | 1 |  | 1 |  |
-| - KL-Stunde | 1 | 1 | 1 | 1 | 1 |  | 1 |  |
-| - Naturlehre | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
-| - Geografie/Gesch. | 3 | 3 | 3 | 3 | 4 |  | 4 |  |
-| - Tast./Informatik | 1 | 1 | 0 | 1 |  | 2 |  | 2 |
-| Musik, Gest., Sport |  |  |  |  |  |  |  |  |
-| - Musik | 1 | 1 | 1 | 1 |  | 1-2 |  | 1-2 |
-| - Bildn. Gestalten | 2 | 2 | 2 | 3 |  | 2 |  | 2 |
-| - Techn. Gestalten | 3 | 3 |  |  |  | 2-3 |  | 2-3 |
-| - Hauswirtschaft | 0 | 0 | 4 | 4 |  | 2 |  | 2-4 |
-| - Turnen und Sport | 3 | 3 | 3 | 3 | 3 |  | 3 |  |
-|  |  |  |  |  | 26 |  | 25 |  |
-| Verbindliche Lektionenzahl | 34 | 33/35 | 34 | 33/35 | 32–34 |  | 32–34 |  |
+| Klasse Fachbereiche |  |  | 1. |  |  |  | 2. |  | 3. |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  | Sek KOS |  | Real |  | Sek KOS | Real | Sek KOS |  | Real |  |
+|  |  |  |  |  |  |  |  |  | Obl | WF | Obl | WF |
+| Sprachen |  |  |  |  |  |  |  |  |  |  |  |  |
+| - Deutsch |  |  | 4-5 |  | 5 |  | 4 | 4-5 | 4-5 |  | 6-7 |  |
+| - Französisch |  |  | 3-4\* | 3-4\* | 3-4\* | 2\* |  |  | mind. 3 | 3-4 |  | 2-3 |
+| - Englisch |  |  | 2-3 |  | 2-3 |  | 2-3 | 2-3 |  | 3-4 |  | 2-3 |
+| - Italienisch |  |  |  |  |  |  |  |  |  | 3 |  | 3 |
+| \*Ersatzprogramm |  |  | 3-4\* | 3-4\* | 3-4\* | 2\* |  |  |  |  |  |  |
+|  | Mathematik |  |  |  |  |  |  |  |  |  |  |  |
+| - Mathematik |  |  | 5-6 |  | 5-6 |  | 5-6 | 5-6 | 6-7 |  | 6-7 |  |
+| - Geom. Zeichnen |  |  |  |  |  |  |  |  |  | 2 |  | 2 |
+|  | Mensch | & Umwelt |  |  |  |  |  |  |  |  |  |  |
+| - Lebenskunde |  |  | 1 |  | 1 |  | 1 | 1 | 1 |  | 1 |  |
+| - KL-Stunde |  |  | 1 |  | 1 |  | 1 | 1 |  |  |  |  |
+| - Naturlehre |  |  | 2 |  | 2 |  | 2 | 2 | 2 | 2 | 2 | 2 |
+| - Geografie/Gesch. |  |  | 3 |  | 3 |  | 3 | 3 | 4 |  | 4 |  |
+
+| - Tast./Informatik |  |  | 1 | 1 | 0 | 1 |  | 2 | 0 | 2 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Musik, | Gest., | Sport |  |  |  |  |  |  |  |  |
+| - Musik |  |  | 1 | 1 | 1 | 1 |  | 1-2 |  | 1-2 |
+| - Bildn. Gestalten |  |  | 2 | 2 | 2 | 3 |  | 2 |  | 2 |
+| - Techn. Gestalten |  |  | 3 | 3 |  |  |  | 2-3 |  | 2-3 |
+| - Hauswirtschaft |  |  | 0 | 0 | 4 | 4 |  | 2 |  | 2-4 |
+| - Turnen und Sport |  |  | 3 | 3 | 3 | 3 | 3 |  | 3 |  |
+| Flexible Lektionen |  |  | 3 | 3 | 3 | 3 |  | 3 |  | 3 |
+|  |  |  |  |  |  |  | 23-25 | 8-10 | 22-24 | 9-11 |
+| Verbindliche Lektionenzahl |  |  | 34 | 35 | 34 | 35 | 31–33 |  | 31–33 |  |
 
 | KOS = Kooperative Sekundarstufe I | WF = Wahlfachangebot |
 |---|---|
-| Obl = Obligatorische Lektionen | E = Ersatz (für Französisch) |
-| KL-Stunde = Klassenlehrerstunde | Tast. = Tastaturschreiben |
+| Obl = Obligatorische Lektionen | KL-Stunde = Klassenlehrerstunde |
 
-<sup>2</sup> Die Schulaufsicht regelt Einzelheiten zur Umsetzung der Lektionentafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
+Tast. = Tastaturschreiben
 
-<sup>3</sup> Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
+\* Sekundarschule und Stammklasse A: obligatorisch; Realschule und Stammklasse B: Wahlfach oder Ersatzprogramm (vor allem in Sprachen und Mathematik) kursive Lektionenzahlen: verbindlich für Schulen, die die flexible Lektionentafel nicht nutzen
 
-###### § 17[^8] Verteilung der Unterrichtszeit
+<sup>2</sup> Die flexiblen Lektionen können zur bedarfsgerechten individuellen Förderung der Schülerinnen und Schüler eingesetzt werden. Die Schulleitung und die Abteilung Schulcontrolling genehmigen das Konzept.
 
-Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw. mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten Fällen kann die Schulaufsicht Ausnahmen bewilligen.
+<sup>3</sup> Die Abteilung Schulcontrolling regelt Einzelheiten zur Umsetzung der Lektionentafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
+
+<sup>4</sup> Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
+
+###### § 17[^9] Verteilung der Unterrichtszeit
+
+Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw. mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten Fällen kann die Abteilung Schulcontrolling Ausnahmen bewilligen.
 
 ###### § 18 Einführung der kooperativen Sekundarstufe I
 
@@ -230,29 +239,30 @@ Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die
 
 ###### § 20 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^9]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^10]
 
 <sup>2</sup> Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
 
-- − Weisungen über die Führung von Kindergärten vom 3. April 1974[^10]
-- − Weisungen über die Einführungsklassen vom 3. Februar 1988[^11]
-- − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^12]
-- − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^13]
-- − Weisungen zur Orientierungsschule vom 5. Juni 2002[^14]
+- − Weisungen über die Führung von Kindergärten vom 3. April 1974[^11]
+- − Weisungen über die Einführungsklassen vom 3. Februar 1988[^12]
+- − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^13]
+- − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^14]
+- − Weisungen zur Orientierungsschule vom 5. Juni 2002[^15]
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2. Juli 2008 (GS 22-23c) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
+[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2. Juli 2008 (GS 22-23c), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a) und vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c).
 [^2]: SRSZ 611.210.
 [^3]: Abs. 2 in der Fassung vom 2. Juli 2008.
 [^4]: Abs. 1 in der Fassung vom 12. Dezember 2013.
-[^5]: Abs. 1 in der Fassung vom 12. Dezember 2013.
+[^5]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 3 in der Fassung vom 18. September 2014; Abs. 2 in der Fassung vom 24. April 2015.
 [^6]: Fassung vom 2. Juli 2008.
-[^7]: Berichtigte Fassung vom 23. November 2006; Abs. 2 in der Fassung vom 2. Juli 2008.
-[^8]: Fassung vom 2. Juli 2008.
-[^9]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
-[^10]: GS 16-407.
-[^11]: GS 17-763.
-[^12]: GS 18-333.
-[^13]: GS 16-613.
-[^14]: GS 20-229.
+[^7]: Abs. 2 in der Fassung vom 10. Juni 2014.
+[^8]: Berichtigte Fassung vom 23. November 2006; Abs. 1 in der Fassung vom 18. September 2014; Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4; Abs. 2 in der Fassung vom 24. April 2015.
+[^9]: Fassung vom 24. April 2015.
+[^10]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228) und vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) in Kraft getreten.
+[^11]: GS 16-407.
+[^12]: GS 17-763.
+[^13]: GS 18-333.
+[^14]: GS 16-613.
+[^15]: GS 20-229.
