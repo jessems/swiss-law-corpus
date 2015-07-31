@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/37806/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/37807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. April 2015)
+Vom 21. März 2006 (Stand 1. August 2015)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -472,7 +472,8 @@ kann von sich aus dem Regierungsrat Vorschläge unterbreiten.
 2
 Sie steht unter der Leitung des Ratsschreibers oder der Ratsschreiberin.
 3
-Zu den Sitzungen werden neben den Departementssekretären und -sekretärinnen nach Bedarf auch andere Personen eingeladen.
+Zu den Sitzungen werden neben den Departementssekretären und
+-sekretärinnen nach Bedarf auch andere Personen eingeladen.
 
 3. Planung und Überprüfung der Zielerreichung
 Art. 31
@@ -690,6 +691,7 @@ m.
 n.
 o.
 p.
+q. *
 
 Sport,
 Stipendienwesen,
@@ -697,6 +699,7 @@ Landesarchiv,
 Kulturpflege,
 Ortsbildschutz und Denkmalpflege,
 Archäologie und naturwissenschaftliche Sammlung.
+Familienfragen
 
 Art. A1-4 Departement Bau und Umwelt
 1
@@ -760,11 +763,10 @@ e. * Landwirtschaft einschliesslich Pflanzenschutz und Weinbau,
 f. * ……
 g.
 wirtschaftliche Landesversorgung,
-h.
-Handelsregister,
 13
 
 II A/3/3
+h.
 i.
 k.
 l.
@@ -778,6 +780,7 @@ s.
 t.
 u.
 
+Handelsregister,
 Stiftungsaufsicht (klassische Stiftungen),
 Grundbuch,
 Sekretariat Schlichtungsbehörde für Mietverhältnisse,
@@ -915,6 +918,7 @@ Hauptabteilung Volksschule und Sport
 0.2. Sonderpädagogik
 0.3. Beratung für Fremdsprachige/Integration
 0.4. Sportschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+0.5. * Familie
 1.
 Abteilung Volksschule
 1.1. Aufsicht und Qualitätsmanagement
@@ -942,12 +946,14 @@ Pflegeschule (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 5.
 Schulisches Zusatzangebot (gemäss Art. 25 Abs. 2 RVOG
 administrativ zugewiesen)
-d.
-Hauptabteilung Kultur
-0.1. Landesarchiv
+
 16
 
 II A/3/3
+d.
+
+Hauptabteilung Kultur
+0.1. Landesarchiv
 0.2. Kulturpflege
 0.3. Kommission zur Förderung des kulturellen Lebens (gemäss
 Art. 25 Abs. 2 RVOG administrativ zugewiesen)
@@ -956,6 +962,7 @@ Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 0.6. Archäologie
 1.
 Abteilung Landesbibliothek
+
 Art. A2-4 * Departement Bau und Umwelt
 1
 
@@ -1672,6 +1679,26 @@ eingefügt
 
 SBE 2015 02
 
+02.07.2015
+
+01.08.2015
+
+Art. A1-3 Abs. 1, q.
+
+eingefügt
+
+SBE 2015 25
+
+02.07.2015
+
+01.08.2015
+
+Art. A2-3 Abs. 1, b., 0.5.
+
+eingefügt
+
+SBE 2015 25
+
 21
 
 II A/3/3
@@ -1806,6 +1833,16 @@ Art. A1-3 Abs. 1, d.
 geändert
 
 SBE XII/1 8
+
+Art. A1-3 Abs. 1, q.
+
+02.07.2015
+
+01.08.2015
+
+eingefügt
+
+SBE 2015 25
 
 Art. A1-5 Abs. 1, e.
 
@@ -1987,6 +2024,16 @@ totalrevidiert
 
 SBE XII/1 8
 
+Art. A2-3 Abs. 1, b., 0.5.
+
+02.07.2015
+
+01.08.2015
+
+eingefügt
+
+SBE 2015 25
+
 Art. A2-3 Abs. 1, c., 3.
 
 22.04.2014
@@ -2027,6 +2074,21 @@ totalrevidiert
 
 SBE 2013 01
 
+0.10.
+
+22
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-4 Abs. 1, b., 0.3.
 
 11.03.2014
@@ -2046,21 +2108,6 @@ Art. A2-4 Abs. 1, c., 2.3.
 eingefügt
 
 SBE 2014 08
-
-0.10.
-
-22
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-5
 
