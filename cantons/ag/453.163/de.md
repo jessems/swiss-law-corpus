@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.163"
 title: "Verordnung über den Vorkurs Pädagogik"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/2252/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/2253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/785"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Vorkurs Pädagogik (V Vorkurs Pädagogik)
-Vom 21. Mai 2003 (Stand 1. August 2010)
+Vom 21. Mai 2003 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 34 Abs. 1, 40 Abs. 2 und 41 Abs. 2 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 1), *
@@ -25,26 +25,22 @@ Die Aargauische Maturitätsschule für Erwachsene führt einen Vorkurs, der Pers
 Nordwestschweiz FHNW vorbereitet.
 § 2*
 Zulassungsvoraussetzungen
+1
 Zum Vorkurs wird zugelassen, wer sich an der Pädagogischen Hochschule FHNW
 um die Aufnahme in einen aargauischen Diplomstudiengang beworben und eine
 Aufnahmeprüfung zu absolvieren hat.
-
-1
-
 § 3*
 Beginn
-Der Beginn des Vorkurses wird von der Schulleitung der Aargauischen Maturitätsschule für Erwachsene unter Berücksichtigung des Datums der Aufnahmeprüfung an die Pädagogische Hochschule FHNW festgelegt.
-
 1
-
+Der Beginn des Vorkurses wird von der Schulleitung der Aargauischen Maturitätsschule für Erwachsene unter Berücksichtigung des Datums der Aufnahmeprüfung an
+die Pädagogische Hochschule FHNW festgelegt.
 § 4
 Ausbildungsform; Kursangebot
+1
 Die Ausbildung setzt sich aus Direktunterricht und Selbststudium zusammen. Der
 Direktunterricht findet in der Regel an zwei Wochentagen statt.
 2
 Die einzelnen Ausbildungsmodule sind im Anhang festgelegt.
-1
-
 1)
 
 SAR 423.120
@@ -58,31 +54,27 @@ AGS 2003 S. 144
 § 5
 Kostenbeteiligung der Studierenden
 1
-Studierende, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens 1)
-ausserhalb des Kantons Aargau haben und für welche kein anderer Staat oder Kanton auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist,
-entrichten für das gesamte Kursangebot gemäss Anhang (420 Lektionen) ein Kursgeld von Fr. 6'300.–.
+Die Studierenden haben für den gesamten Lehrgang ein persönliches Schulgeld
+von Fr. 1'000.– zu bezahlen. *
 2
-Wer sich nicht für das ganze Kursangebot anmeldet, bezahlt ein anteilsmässig
-reduziertes Kursgeld.
+Bei den ausserkantonalen Studierenden richtet sich das zu bezahlende Kursgeld
+nach der Verordnung über die Schulgelder für ausserkantonale Schülerinnen und
+Schüler an den kantonalen Mittelschulen und Studierende an der Aargauischen Maturitätsschule für Erwachsene vom 12. Februar 1997 1). *
 3
 Die Kosten für die Lehrmittel tragen die Studierenden.
 § 6*
 Ergänzendes Recht
-Hinsichtlich der Ferien und des Disziplinarverfahrens sind die entsprechenden
-Bestimmungen der Verordnung über die Aargauische Maturitätsschule für Erwachsene vom 9. September 1991 2) anwendbar.
-
 1
-
+Hinsichtlich der Ferien und des Disziplinarverfahrens sind die entsprechenden Bestimmungen der Verordnung über die Aargauische Maturitätsschule für Erwachsene
+vom 9. September 1991 2) anwendbar.
 § 7
 Aufhebung bisherigen Rechts
 1
-Die Verordnung über die Zulassung zu den Vorkursen Pädagogik an der Aargauischen Maturitätsschule für Erwachsene vom 18. Februar 2003 3) wird aufgehoben.
+Die Verordnung über die Zulassung zu den Vorkursen Pädagogik an der Aargaui schen Maturitätsschule für Erwachsene vom 18. Februar 2003 3) wird aufgehoben.
 § 8
 Publikation und Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. August 2003 in Kraft.
-
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 2003 in Kraft.
 
 Aarau, 21. Mai 2003
 
@@ -93,15 +85,12 @@ Staatsschreiber
 PFIRTER
 
 1)
-
 2)
 3)
 
 2
 
-Regionales Schulabkommen (RSA 2000) zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich über die gegenseitige
-Aufnahme von Auszubildenden vom 17. Mai 2000 (AGS 2001 S. 197; aufgehoben
-(AGS 2009 S. 155))
+SAR 423.191
 SAR 453.111
 AGS 2003 S. 97
 
@@ -114,6 +103,8 @@ Beschluss
 05.07.2006
 05.07.2006
 19.05.2010
+21.01.2015
+21.01.2015
 
 Inkrafttreten
 01.09.2006
@@ -121,6 +112,8 @@ Inkrafttreten
 01.09.2006
 01.09.2006
 01.08.2010
+01.08.2015
+01.08.2015
 
 Element
 §1
@@ -128,12 +121,16 @@ Element
 §3
 §6
 Ingress
+§ 5 Abs. 1
+§ 5 Abs. 2
 
 Änderung
 totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
 geändert
 
 AGS Fundstelle
@@ -142,6 +139,8 @@ AGS 2006 S. 53
 AGS 2006 S. 53
 AGS 2006 S. 53
 AGS 2010 S. 193
+AGS 2015/2-3
+AGS 2015/2-3
 
 3
 
@@ -153,6 +152,8 @@ Ingress
 §1
 §2
 §3
+§ 5 Abs. 1
+§ 5 Abs. 2
 §6
 
 4
@@ -162,6 +163,8 @@ Beschluss
 05.07.2006
 05.07.2006
 05.07.2006
+21.01.2015
+21.01.2015
 05.07.2006
 
 Inkrafttreten
@@ -169,6 +172,8 @@ Inkrafttreten
 01.09.2006
 01.09.2006
 01.09.2006
+01.08.2015
+01.08.2015
 01.09.2006
 
 Änderung
@@ -176,6 +181,8 @@ geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
 totalrevidiert
 
 AGS Fundstelle
@@ -183,6 +190,8 @@ AGS 2010 S. 193
 AGS 2006 S. 53
 AGS 2006 S. 53
 AGS 2006 S. 53
+AGS 2015/2-3
+AGS 2015/2-3
 AGS 2006 S. 53
 
 453.163
