@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.353.13"
 title: "Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/81068/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/81070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16407"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.353.13
 Absenzen- und Disziplinarordnung der
 kantonalen Berufsfachschulen
-Vom 22. Juni 2009 (Stand 1. August 2010)
+Vom 22. Juni 2009 (Stand 1. August 2015)
 
 Das Departement für Bildung und Kultur
 gestützt auf § 22 des Gesetzes über die Berufsbildung vom 3. September
@@ -123,6 +123,7 @@ zwei Wochen nach Wiederaufnahme des Schulbesuches beziehungsweise
 der Arbeit im Lehrbetrieb als begründet anerkannt wird.
 2
 Wird ein Arztzeugnis nicht wie vorgeschrieben beigebracht, gilt die Absenz als unentschuldigt.
+
 2
 
 416.353.13
@@ -184,13 +185,14 @@ grundsätzlich verboten.
 3
 
 416.353.13
-Das Rektorat kann Alkoholkonsum bei speziellen Veranstaltungen ausnahmsweise gestatten.
 2
 
+Das Rektorat kann Alkoholkonsum bei speziellen Veranstaltungen ausnahmsweise gestatten.
 § 15
 Gewaltandrohung und -anwendung
 1
-Jede Form von physischer und psychischer Gewaltandrohung oder Gewaltanwendung ist untersagt.
+Jede Form von physischer und psychischer Gewaltandrohung oder
+Gewaltanwendung ist untersagt.
 § 16
 Sachbeschädigungen
 1
@@ -210,8 +212,7 @@ Massnahmen bei unentschuldigten Absenzen
 Das Rektorat verwarnt Lernende, die dem Unterricht erstmals unentschuldigt fernbleiben, schriftlich.
 2
 Es auferlegt Lernenden, die innerhalb eines Jahres nach einer Verwarnung dem Unterricht wiederum unentschuldigt fernbleiben, eine Busse
-von 20 Franken pro versäumte Lektion. Diese ist innert Monatsfrist zu bezahlen; wird die Zahlungsfrist nicht eingehalten, wird eine Mahngebühr
-von 30 Franken erhoben.
+von 20 Franken pro versäumte Lektion. Diese ist innert Monatsfrist zu bezahlen.*
 3
 Das Rektorat teilt dem Amt unverzüglich mit, wenn eine lernende Person
 unentschuldigt 20 oder mehr Lektionen pro Schuljahr versäumt hat.
@@ -317,7 +318,7 @@ Publiziert im Amtsblatt vom 10. Juli 2009.
 6
 
 416.353.13
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 25.05.2010
 25.05.2010
@@ -328,11 +329,16 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 
+30.03.2015
+
+01.08.2015
+
 Element
 §2
 § 10bis
 § 21 Abs. 1, b),
 5.
+§ 18 Abs. 2
 
 Änderung
 totalrevidiert
@@ -342,13 +348,18 @@ eingefügt
 GS Fundstelle
 -
 
+geändert
+
+GS 2015, 13
+
 7
 
 416.353.13
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §2
 § 10bis
+§ 18 Abs. 2
 § 21 Abs. 1, b),
 5.
 
@@ -357,17 +368,21 @@ Element
 Beschluss
 25.05.2010
 25.05.2010
+30.03.2015
 25.05.2010
 
 Inkrafttreten
 01.08.2010
 01.08.2010
+01.08.2015
 01.08.2010
 
 Änderung
 totalrevidiert
 eingefügt
+geändert
 eingefügt
 
 GS Fundstelle
+GS 2015, 13
 -
