@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1421"
 title: "REGLEMENT über den Schulmedizinischen Dienst"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/89616/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/89617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18087"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1421
 REGLEMENT
 über den Schulmedizinischen Dienst
-(vom 6. April 2011 1 ; Stand am 1. Februar 2013)
+(vom 6. April 2011 1 ; Stand am 1. August 2015)
 
 Der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 29g der Verordnung vom 22. April 1998 zum Schulgesetz (Schulverordnung) 2 ,
@@ -303,8 +303,8 @@ für die Schulzahnpflegeinstruktion
 1 Die
 
 Entschädigung der Personen für Schulzahnpflegeinstruktion beträgt
-pro Lektion à 45 Minuten inkl. 13. Monatslohn und Ferienentschädigung 32
-Franken.
+pro Lektion à 45 Minuten inkl. 13. Monatslohn und Ferienentschädigung
+35 Franken. 8
 2 Der Ansatz entspricht dem Indexstand der Konsumentenpreise von 100
 Punkten gemäss dem Landesindex der Konsumentenpreise per 1. Mai
 1993. Der Ansatz wird jährlich so der Teuerung angepasst, wie der Regierungsrat das für die kantonalen Angestellten beschliesst.
@@ -320,5 +320,11 @@ Das Reglement tritt am 1. Januar 2012 in Kraft.
 Im Namen des Erziehungsrats
 Der Präsident: Josef Arnold
 Der Sekretär: Dr. Peter Horat
+
+___________
+8
+
+Fassung gemäss ERB vom 22. April 2015, in Kraft gesetzt auf den 1. August 2015
+(AB vom 8. Mai 2015).
 
 6
