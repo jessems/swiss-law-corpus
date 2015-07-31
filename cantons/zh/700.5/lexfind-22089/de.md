@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.5"
 title: "Normalien über die Anforderungen an Zugänge"
 lang: "de"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/122443/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/122448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22089"
 format: "pdf"
 ---
@@ -38,13 +38,7 @@ stücke bzw. Bauten und Anlagen heranzuführen, dass ein wirksamer
 Einsatz der öffentlichen Dienste möglich ist.
 2 Auf eine Notzufahrt kann verzichtet werden, soweit der Notfalleinsatz der öffentlichen Dienste anderweitig gewährleistet ist.
 
-2. Zugangsarten
-§ 5. 1 Es wird zwischen folgenden Zugangsarten unterschieden:
-a. Zufahrtsweg,
-b. Zufahrtsstrasse,
-1. 7. 12 - 77
-
-Grundformen
+1. 10. 15 - 90
 
 1
 
@@ -52,10 +46,21 @@ Grundformen
 
 Zugangsnormalien
 
-c. Erschliessungsstrasse,
-d. nutzungsorientierte Sammelstrasse.
+2. Zugangsarten
+Grundformen
+
+§ 5. 1 Es wird zwischen folgenden Zugangsarten unterschieden:
+Zufahrtsweg,
+Zufahrtsstrasse,
+Erschliessungsstrasse,
+nutzungsorientierte Sammelstrasse.
 2 Die technischen Anforderungen sind im Anhang zu diesen Normalien geregelt.
 3 Verkehrspolizeilichen Massnahmen ist Rechnung zu tragen.
+a.
+b.
+c.
+d.
+
 Festlegung
 
 § 6. 1 Die Festlegung der Zugangsart erfolgt nach dem voraussichtlichen Verkehrsaufkommen aufgrund der Nutzung mit Wohneinheiten gemäss den Anwendungsbereichen im Anhang. Die Auswirkungen von anderen Nutzungen werden in Wohneinheiten umgerechnet.
@@ -87,30 +92,28 @@ Anlagen
 zu den Anforderungen gemäss Anhang, die Anordnung von Ausweichstellen, werden deren Lage und Gestaltung je nach der Länge
 des Zugangs, dem zu erwartenden Verkehr und den örtlichen Verhältnissen festgelegt.
 
-Grosses
-Verkehrsaufkommen
-
-§ 10. Für Bauten und Anlagen mit grossem Verkehrsaufkommen,
-wie grosse Dienstleistungs- und Gewerbebetriebe, Industrieanlagen
-und Grossparkanlagen, werden die Anforderungen an die Zugänglichkeit im Einzelfall festgelegt.
-
 2
 
 Zugangsnormalien
 
 700.5
 
-2. Erleichterungen
-§ 11. 1 Wenn es aufgrund der tatsächlichen Verhältnisse unerläss- Geringere
-lich ist, können im Einzelfall unter Vorbehalt der Notzufahrt geringere Anforderungen
-Anforderungen gestellt werden, insbesondere:
-– bei steilen Hanglagen;
-– im Interesse von Objekten des Natur- und Heimatschutzes.
-2 Unter demselben Vorbehalt sind Erleichterungen zulässig bei:
-– landwirtschaftlichen Heimwesen;
-– gemeinschaftlichen Parkierungslösungen;
-– separat geführter Rad- oder Fusswegerschliessung;
-– Fussgängerzonen.
+§ 10. Für Bauten und Anlagen mit grossem Verkehrsaufkommen, Grosses
+wie grosse Dienstleistungs- und Gewerbebetriebe, Industrieanlagen Verkehrsund Grossparkanlagen, werden die Anforderungen an die Zugänglich- aufkommen
+keit im Einzelfall festgelegt.
+
+2. Geringere Anforderungen3
+§ 11.3 Wenn aufgrund der Verhältnisse des Einzelfalls wichtige
+Gründe bestehen, können unter Vorbehalt der Notzufahrt sowie der
+Verkehrssicherheit geringere Anforderungen gestellt werden, insbesondere:
+a. bei steilen Hanglagen,
+b. im Interesse von Objekten des Natur- und Heimatschutzes,
+c. bei landwirtschaftlichen Heimwesen,
+d. bei gemeinschaftlichen Parkierungslösungen,
+e. bei separat geführter Rad- oder Fusswegerschliessung,
+f. bei einer Siedlungsentwicklung nach innen in bereits überwiegend
+überbautem Siedlungsgebiet,
+g. bei Fussgängerzonen, Begegnungszonen sowie Tempo-30-Zonen.
 
 3. Verkehrsberuhigung
 § 12. 1 Zugänge können in der Weise erstellt werden, dass Ver- Vorauskehrsführung und bauliche Gestaltung die Fahrzeuglenker zu zurück- setzungen und
@@ -125,25 +128,34 @@ eine ausreichende Belichtung und Belüftung sowie die Zugänglichkeit
 für die öffentlichen Dienste zu gewährleisten.
 2 Fussgänger- und Fahrverkehr sind zu trennen.
 
+1. 10. 15 - 90
+
+3
+
+700.5
+
+Zugangsnormalien
+
 V. Inkrafttreten
 § 14. 1 Diese Normalien treten am 1. Januar 1988 in Kraft.
 2 Auf den gleichen Zeitpunkt werden die Normalien vom 19. Dezember 1979 aufgehoben.
 
 1
-2
 
 OS 50, 272. Vom Regierungsrat erlassen.
 LS 700.1.
+3 Fassung gemäss RRB vom 6. Mai 2015 (OS 70, 267; ABl 2015-05-15). In Kraft
+seit 1. August 2015.
+2
 
-1. 7. 12 - 77
+4
 
-3
-
-Anhang: Technische
-700.5Anforderungen
-Zugangsarten
+700.5
 
 Zugangsnormalien
+
+Anhang: Technische Anforderungen
+Zugangsarten
 
 Anwendungsbereiche (vgl. § 6)
 
@@ -261,15 +273,16 @@ Gehweg
 Abkürzungen:
 PBG = Planungs- und Baugesetz
 WE = Wohneinheiten bzw. umgerechnete
-Auswirkungen
+1. 10. 15 - Auswirkungen
+90
 anderer Nutzungen
-4
 R
 = Radius in der Achse
 
 LH = Lichte Höhe
 B
 = Bankett
+5
 F
 = Fahrbahn
 FGS = Fussgängerschutzstreifen
@@ -279,6 +292,7 @@ T
 700.5
 
 Zugangsnormalien
+
 Ausbaugrössen
 
 Massgebender
@@ -361,9 +375,7 @@ b
 TS = Trennstreifen
 b
 = Breite der Fahrbahn
-FE
-1. 7. 12= - Fussweg
-77
+FE = Fussweg 6
 RW = Radweg
 RG = Rad- und Gehweg
 
@@ -384,6 +396,5 @@ Grünstreifen min. 1,5 m
 FG = Fussgänger
 RS = Rollstuhlfahrer (Kinderwagen)
 RF = Radfahrer
-5
 PW = Personenwagen
 LW = Lastwagen / Bus
