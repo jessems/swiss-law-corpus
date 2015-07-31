@@ -1,30 +1,29 @@
 ---
 jurisdiction: "BE"
 number: "436.911.17"
-title: "Reglement über die Gebühren für die Dienstleistungen für Dritte sowie die Kanzlei- und Bearbeitungsgebühren der deutschsprachigen Pädagogischen Hochschule"
+title: "Reglement über die Gebühren für Dienstleistungen für Dritte"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/133698/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/133700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23852"
 format: "pdf"
 ---
 
 436.911.17
-27. Mai 2011
+16. Juni 2015
 
 Reglement
-über die Gebühren für die Dienstleistungen für Dritte sowie die
-Kanzlei- und Bearbeitungsgebühren der deutschsprachigen
-Pädagogischen Hochschule
+über die Gebühren für Dienstleistungen für Dritte
 Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes in der Bernischen Amtlichen
 Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
-Er ersetzt das Reglement vom 30. Januar 2007 über die Kanzlei- und Bearbeitungsgebühren der
-deutschsprachigen Pädagogischen Hochschule
+Er ersetzt das Reglement vom 27. Mai 2011 über die Gebühren für die Dienstleistungen für Dritte sowie
+die Kanzlei- und Bearbeitungsgebühren der deutschsprachigen Pädagogischen Hochschule (BSG
+436.911.17).
 Der Erlass kann bei folgender Stelle bezogen werden:
 PH Bern
 Rektorat
 Fabrikstrasse 2
 3012 Bern
 Anhang
-27.5.2011 R
-BAG 11–62, in Kraft am 1. 8. 2011
+16.6.2015 R
+BAG 15–55, in Kraft am 1. 8. 2015
