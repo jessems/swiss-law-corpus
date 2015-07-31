@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV D/1/2"
 title: "Sportverordnung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20D/1/2/versions/1692/show_as_json"
+version: "2015-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20D/1/2/versions/1781/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7091"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV D/1/2
 
 Sportverordnung
 
-Vom 03.07.2014 (Stand 01.09.2014)
+Vom 03.07.2014 (Stand 01.08.2015)
 
 Der Regierungsrat,
 
@@ -50,11 +50,19 @@ verordnet:
 
 <sup>1</sup> Gesuche um Baubeiträge an Sportanlagen gemäss Artikel 9 des Sportgesetzes sind mindestens 3 Monate vor Beginn der Ausführung, spätestens aber im Zeitpunkt der Baueingabe bei der Fachstelle, einzureichen.
 
-<sup>2</sup> Das Gesuch ist ausreichend zu dokumentieren und namentlich mit Plänen, Baubeschrieb und Kostenvoranschlag sowie einer Aufstellung über die Abdeckung der voraussichtlichen Betriebs- und Unterhaltskosten zu versehen.
+<sup>2</sup> Das Gesuch ist ausreichend zu dokumentieren und namentlich mit folgenden Unterlagen zu versehen: \*
+
+- a. \* Pläne;
+- b. \* Baubeschrieb;
+- c. \* Kostenvoranschlag;
+- d. \* Finanzierungsplan;
+- e. \* Aufstellung über die Finanzierung der voraussichtlichen Betriebs- und Unterhaltskosten.
 
 ###### Art. 5 Anrechenbare Kosten
 
-<sup>1</sup> Als anrechenbar gelten die Kosten gemäss Baukostenplan 2, BKP 2. Namentlich die Kosten für Betrieb, Unterhalt und Instandhaltung sind nicht beitragsberechtigt.
+<sup>1</sup> Als anrechenbare Kosten gelten diejenigen Kosten, die direkt und unmittelbar mit der Errichtung oder der Erweiterung einer Anlage in Zusammenhang stehen. \*
+
+<sup>2</sup> Namentlich die Kosten für Betrieb, Unterhalt und Instandhaltung sind nicht beitragsberechtigt. \*
 
 ###### Art. 6 Subventionsbedingungen
 
@@ -89,11 +97,27 @@ SBE 2014 55
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 03.07.2014 | 01.09.2014 | Erlass | Erstfassung | SBE 2014 55 |
+| 23.06.2015 | 01.08.2015 | Art. 4 Abs. 2 | geändert | SBE 2015 20 |
+| 23.06.2015 | 01.08.2015 | Art. 4 Abs. 2, a. | eingefügt | SBE 2015 20 |
+| 23.06.2015 | 01.08.2015 | Art. 4 Abs. 2, b. | eingefügt | SBE 2015 20 |
+| 23.06.2015 | 01.08.2015 | Art. 4 Abs. 2, c. | eingefügt | SBE 2015 20 |
+| 23.06.2015 | 01.08.2015 | Art. 4 Abs. 2, d. | eingefügt | SBE 2015 20 |
+| 23.06.2015 | 01.08.2015 | Art. 4 Abs. 2, e. | eingefügt | SBE 2015 20 |
+| 23.06.2015 | 01.08.2015 | Art. 5 Abs. 1 | geändert | SBE 2015 20 |
+| 23.06.2015 | 01.08.2015 | Art. 5 Abs. 2 | eingefügt | SBE 2015 20 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.07.2014 | 01.09.2014 | Erstfassung | SBE 2014 55 |
+| Art. 4 Abs. 2 | 23.06.2015 | 01.08.2015 | geändert | SBE 2015 20 |
+| Art. 4 Abs. 2, a. | 23.06.2015 | 01.08.2015 | eingefügt | SBE 2015 20 |
+| Art. 4 Abs. 2, b. | 23.06.2015 | 01.08.2015 | eingefügt | SBE 2015 20 |
+| Art. 4 Abs. 2, c. | 23.06.2015 | 01.08.2015 | eingefügt | SBE 2015 20 |
+| Art. 4 Abs. 2, d. | 23.06.2015 | 01.08.2015 | eingefügt | SBE 2015 20 |
+| Art. 4 Abs. 2, e. | 23.06.2015 | 01.08.2015 | eingefügt | SBE 2015 20 |
+| Art. 5 Abs. 1 | 23.06.2015 | 01.08.2015 | geändert | SBE 2015 20 |
+| Art. 5 Abs. 2 | 23.06.2015 | 01.08.2015 | eingefügt | SBE 2015 20 |
 
 [^1]: GS IV D/1/1
