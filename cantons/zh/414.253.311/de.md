@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/133264/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/133266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "pdf"
 ---
@@ -40,11 +40,12 @@ a. Biotechnologie
 b. Chemie
 – Chemie,
 – Biologische Chemie,
-c. Facility Management
+c.6 Facility Management
+– General Facility Management,
 – Immobilienmanagement,
 – Hospitality Management,
 
-1. 7. 14 - 85
+1. 7. 15 - 89
 
 1
 
@@ -56,12 +57,12 @@ d. Lebensmitteltechnologie
 – Lebensmitteltechnologie,
 – Getränketechnologie,
 – Ernährung,
-e. Umweltingenieurwesen
+e.6 Umweltingenieurwesen
 – Landschaft – Bildung – Tourismus,
 – Biologische Landwirtschaft und Hortikultur,
 – Nachwachsende Rohstoffe und Erneuerbare Energien,
 – Naturmanagement,
-– Urbaner Gartenbau.
+– Urbane Ökosysteme.
 2 Die Bachelorstudiengänge können als Vollzeit- und als Teilzeitstudium angeboten werden.
 Anrechnung
 von Credits
@@ -124,7 +125,7 @@ wie in § 9 verfahren.
 § 12. Für Leistungsnachweise in der Bachelorarbeit kann eine c. Nacheinmalige Nachbesserung erbracht werden, wenn die Gesamtbewer- besserung
 tung der Bachelorarbeit zwischen 3,5 und 3,9 liegt. Für eine erfolgreiche Nachbesserung wird die Note 4,0 erteilt.
 
-1. 7. 14 - 85
+1. 7. 15 - 89
 
 3
 
@@ -198,23 +199,41 @@ für Bachelorstudiengänge der Hochschule Wädenswil vom 1. September 2006 fort.
 2013 und Studierende im Teilzeitstudium, die bis Ende Frühjahrssemester 2016 ihr Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt. Die Studienleitung
 regelt die Anrechnung bereits erbrachter Leistungen.
 
+H. Übergangsbestimmung zur Änderung vom 26. März 20155
+§ 21.5 Studierende, die ihr Studium vor dem Herbstsemester 2015/ Studiengang
+2016 aufgenommen und dieses bis Ende Frühlingssemester 2017 been- Umweltdet haben, schliessen mit den Vertiefungstiteln gemäss der vor der Än- ingenieurwesen
+derung vom 26. März 2015 geltenden Regelung ab.
+
 1
 
 OS 65, 31. Vom Fachhochschulrat genehmigt am 15. Dezember 2009.
 LS 414.252.3.
 3 Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
 seit 1. August 2014.
-4 Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
-seit 1. August 2014.
 2
 
-1. 7. 14 - 85
+1. 7. 15 - 89
 
 5
 
 414.253.311
 
+4
+
 Studienordnung für Bachelorstudiengänge an der ZHAW
+
+Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
+seit 1. August 2014.
+5 Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft
+seit 1. August 2015.
+6 Fassung gemäss B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft
+seit 1. August 2015.
+
+6
+
+Studienordnung für Bachelorstudiengänge an der ZHAW
+
+414.253.311
 
 Anhänge3
 zur Studienordnung für die Bachelorstudiengänge
@@ -233,4 +252,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-6
+1. 7. 15 - 89
+
+7
