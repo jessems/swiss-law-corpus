@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "921.111"
 title: "Décret sur les forêts"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/48100/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/48102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9055"
 format: "pdf"
 ---
@@ -31,13 +31,11 @@ Opposition
 Art. 2 1 Des oppositions peuvent être formées pendant la durée du dépôt
 public contre le projet de constatation. Elles sont adressées au secrétariat
 communal à l'intention de l'Office de l'environnement12).
-2
+2 L'Office de l'environnement convoque les opposants à une séance de
 
-L'Office de l'environnement convoque les opposants à une séance de
 conciliation; le résultat des pourparlers est consigné dans un procèsverbal.
-3
+3 Lorsque la constatation de la nature forestière est établie conformément
 
-Lorsque la constatation de la nature forestière est établie conformément
 à l'article 14, alinéa 2, de la loi sur les forêts, l'opposition est régie par les
 dispositions de la législation sur les constructions et l'aménagement du
 territoire.
@@ -56,9 +54,8 @@ l'environnement qui statue en outre sur les oppositions.
 
 921.111
 
-2
+2 Lorsque la constatation de la nature forestière est ordonnée à l'occasion
 
-Lorsque la constatation de la nature forestière est ordonnée à l'occasion
 d'une procédure relevant de la législation sur les constructions et
 l'aménagement du territoire (art. 14, al. 2, LFOR), le Service de
 l'aménagement du territoire transmet les oppositions à l'Office de
@@ -78,14 +75,12 @@ débours
 Art. 5 1 Les émoluments et les débours résultant de la constatation de la
 forêt et de l'établissement des plans sont supportés par celui qui en a fait
 la demande.
-2
+2 Lorsque la constatation est liée à un plan de zones ou à un plan spécial,
 
-Lorsque la constatation est liée à un plan de zones ou à un plan spécial,
 les émoluments et les débours incombent à la commune. Celle-ci peut les
 reporter sur les propriétaires intéressés.
-3
+3 Lorsque la constatation est liée à une demande de défrichement, les
 
-Lorsque la constatation est liée à une demande de défrichement, les
 émoluments et les débours sont supportés par le requérant du
 défrichement.
 SECTION 2 : Circulation des véhicules à moteur
@@ -101,13 +96,11 @@ signalisation.
 
 b) Elaboration
 
-2
+2 Le conseil communal établit le plan de signalisation après avoir recueilli
 
-Le conseil communal établit le plan de signalisation après avoir recueilli
 les avis et les propositions des propriétaires et des personnes
 intéressées. Ceux-ci sont consignés dans un procès-verbal. Il peut
 recourir aux conseils de l'arrondissement forestier.
-
 Examen
 préalable
 
@@ -118,9 +111,8 @@ rapport et les procès-verbaux à l'Office de l'environnement.
 
 921.111
 
-2
+2 L'Office de l'environnement requiert le préavis des services concernés,
 
-L'Office de l'environnement requiert le préavis des services concernés,
 en fait la synthèse et les coordonne; il dresse un rapport d'examen
 préalable à l'intention du conseil communal.
 Dépôt public,
@@ -136,9 +128,8 @@ public contre le plan de signalisation.
 
 Le conseil communal convoque les opposants à une séance de
 conciliation; le résultat des pourparlers est consigné dans un procèsverbal.
-4
+4 L'article 19, alinéa 2, de la loi sur les constructions et l'aménagement du
 
-L'article 19, alinéa 2, de la loi sur les constructions et l'aménagement du
 territoire3) s'applique par analogie à la définition de la qualité d'opposant.
 Approbation
 
@@ -161,13 +152,11 @@ Principes
 Art. 11 1 Conformément à l'article 59, alinéa 2, de la loi sur les forêts, le
 Canton et les communes participent aux frais résultant des mesures qu'ils
 imposent aux propriétaires de forêts.
-2
+2 Les tiers bénéficiaires de prestations d'une forêt participent aux frais du
 
-Les tiers bénéficiaires de prestations d'une forêt participent aux frais du
 propriétaire dans une mesure équitable (art. 59, al. 2, lettre d LFOR).
-3
+3 L'Etat supporte les dépenses du service forestier requis pour conserver
 
-L'Etat supporte les dépenses du service forestier requis pour conserver
 l'aire forestière et garantir les fonctions protectrices de la forêt, pour les
 tâches de la police forestière, le martelage des coupes et la vulgarisation
 (art. 60, al. 1 LFOR).
@@ -197,9 +186,8 @@ Art. 1311) 1 Avant d'imposer une mesure d'intérêt public correspondant
 aux critères de l'article 12, alinéa 1, l'autorité compétente informe par écrit
 les propriétaires de forêts, les communes et les tiers bénéficiaires des
 dispositions qui peuvent avoir des incidences financières.
-2
+2 Dans la mesure du possible, des arrangements écrits sont passés entre
 
-Dans la mesure du possible, des arrangements écrits sont passés entre
 les parties concernées. Si nécessaire, il peut être fait appel à un expert
 indépendant.
 Communes
@@ -224,29 +212,24 @@ forestiers de triage au titre de la conservation de l'aire forestière, de la
 garantie de la fonction protectrice et de la collaboration à l'exercice de la
 police forestière, se détermine en fonction de la surface soumise à la
 législation forestière.8)
-2
+2 L'indemnité due pour les activités des gardes forestiers de triage dans
 
-L'indemnité due pour les activités des gardes forestiers de triage dans
 les martelages et dans la vulgarisation se détermine en fonction des
 volumes moyens de bois exploités par catégories de propriétaires, la
 possibilité servant de référence dans les forêts soumises à l'obligation du
 plan de gestion.8)
-3
-
-En outre, l'Etat encourage les efforts des triages visant à améliorer
-l'efficacité de la gestion. Ce type d'aide peut être limité dans le temps.
+3 …13)
 
 4
 
 921.111
 
-4
+4 Le Gouvernement fixe, par voie d'ordonnance, le mode de détermination
 
-Le Gouvernement fixe, par voie d'ordonnance, le mode de détermination
 du dédommagement à verser aux triages forestiers.
-5
+5 La
 
-La contribution de l'Etat aux triages forestiers ne peut en aucun cas
+contribution de l'Etat aux triages forestiers ne peut en aucun cas
 dépasser un tiers du traitement brut moyen des gardes forestiers et des
 charges sociales obligatoires de l'employeur.
 6
@@ -272,13 +255,11 @@ Art. 16 1 L'Etat participe à la couverture des dépenses nécessitées par la
 formation et le perfectionnement professionnels, ainsi qu'à celles des
 dépenses des organisations forestières en vertu des articles 63 et 64 de
 la loi sur les forêts.
-2
+2 Les subventions sont allouées dans les limites des crédits budgétaires.
 
 Projets forestiers
 et autres
 mesures
-
-Les subventions sont allouées dans les limites des crédits budgétaires.
 
 Art. 17 L'Etat encourage les projets et mesures suivants8) :
 a)
@@ -327,21 +308,16 @@ critères
 
 Art. 188) 1 Le taux de subvention est de 80 % au maximum des dépenses
 pour les projets et mesures mentionnés à l'article 17.
-2
+2 L'article 66, alinéa 1, de la loi sur les forêts 1) est réservé.
+3 Les subventions peuvent être versées forfaitairement ou sur la base de
 
-L'article 66, alinéa 1, de la loi sur les forêts1) est réservé.
-
-3
-
-Les subventions peuvent être versées forfaitairement ou sur la base de
 coûts effectifs. Les taux de subvention sont fixés, dans les limites des
 alinéas 1 et 2, en fonction de l'intérêt public du projet ou de la mesure, du
 degré de difficulté des travaux et de la participation qui peut être exigée
 des différents bénéficiaires de la mesure, notamment en fonction de leurs
 moyens.
-4
+4 L'Office de l'environnement pondère les critères pour chaque type de
 
-L'Office de l'environnement pondère les critères pour chaque type de
 projet et de mesure.
 Octroi des
 subventions
@@ -350,14 +326,12 @@ Art. 19 1 Les subventions prévues à l'article 17, lettres a à d, sont
 arrêtées lors de l'approbation du projet par le Gouvernement ou par le
 Département de l'Environnement et de l'Equipement selon leurs
 compétences pour engager les dépenses.
-2
+2 Les subventions prévues à l'article 17, lettres e à l, sont octroyées par
 
-Les subventions prévues à l'article 17, lettres e à l, sont octroyées par
 l'autorité ayant la compétence pour engager les dépenses en fonction des
 montants à allouer.8)
-3
+3 Dans tous les cas, les limites posées par l'article 66 de la loi sur les
 
-Dans tous les cas, les limites posées par l'article 66 de la loi sur les
 forêts demeurent réservées.
 Conditions
 
@@ -397,10 +371,6 @@ b)8)
 c)
 d)
 
-2
-
-Intérêts
-
 comme crédits de construction, jusqu'à 80 % des frais de
 construction;
 pour le financement du solde des frais occasionnés par exécution
@@ -411,7 +381,9 @@ jusqu'à 80% des frais;
 pour la construction d'installations destinées à l'exploitation
 forestière, jusqu'à 80 % des frais.
 
-Il n'est pas accordé de prêt inférieur à 10 000 francs.
+2 Il n'est pas accordé de prêt inférieur à 10 000 francs.
+
+Intérêts
 
 Art. 23 1 Les prêts sont généralement alloués sans intérêts.
 2
@@ -442,26 +414,21 @@ des forêts;
 b) la situation financière des requérants l'exige;
 c) des garanties suffisantes sont fournies quant au remboursement du
 prêt et au paiement des intérêts.
-2
+2 Les requérants doivent épuiser leurs propres moyens financiers et faire
 
-Les requérants doivent épuiser leurs propres moyens financiers et faire
 valoir leurs droits aux prestations de tiers.
-3
+3 Il n'existe aucun droit direct à l'octroi de crédits d'investissement. Un tel
 
-Il n'existe aucun droit direct à l'octroi de crédits d'investissement. Un tel
 droit naît seulement au moment où la décision accordant le crédit est
 prise.
 Compétences
 
 Art. 26 1 L'autorité compétente en matière financière décide de l'octroi
 des crédits et en fixe les conditions.
-2
+2 Le Gouvernement précise, dans une ordonnance, les modalités d'octroi
 
-Le Gouvernement précise, dans une ordonnance, les modalités d'octroi
 des crédits.
-3
-
-L'Office de l'environnement :
+3 L'Office de l'environnement :
 
 a) examine les requêtes et les préavise;
 b) gère les crédits de la Confédération;
@@ -502,32 +469,28 @@ Le vice-chancelier : Jean-Claude Montavon
 
 RSJU 921.11
 RS 451
-3)
-RSJU 701.1
-4)
-RS 921.01
-5)
-RSJU 172.111
-6)
-Texte inséré dans ledit décret
-7)
-1er janvier 1999
-8)
-Nouvelle teneur selon le ch. l du décret du 26 septembre 2007, en vigueur depuis le
+3) RSJU 701.1
+4) RS 921.01
+5) RSJU 172.111
+6) Texte inséré dans ledit décret
+7) 1er janvier 1999
+8) Nouvelle teneur selon le ch. l du décret du 26 septembre 2007, en vigueur depuis le
 1er janvier 2008
-9)
-Introduite par le ch. l du décret du 26 septembre 2007, en vigueur depuis le 1er janvier
+9) Introduite par le ch. l du décret du 26 septembre 2007, en vigueur depuis le 1 er janvier
 2008
-10)
-RS 921.0
-11)
-Nouvelle teneur selon le ch. l du décret du 23 avril 2008, en vigueur depuis le
+10) RS 921.0
+11) Nouvelle teneur selon le ch. l du décret du 23 avril 2008, en vigueur depuis le
 1er janvier 2009
-12)
-Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
+12) Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
 Gouvernement et de l'administration cantonale du 20 juin 2007, en vigueur depuis le
 1er janvier 2008 (RSJU 172.111). Il a été tenu compte de cette modification dans tout
 le présent décret
+13) Abrogé par le ch. l du décret du 17 décembre 2014, en vigueur depuis le 1er août
+2015
 2)
 
 9
+
+921.111
+
+10
