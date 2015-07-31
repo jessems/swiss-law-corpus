@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.11"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/75268/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/185463/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14967"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 215.11
 
 Mittelschulverordnung
-vom 17. März 1981 (Stand 27. März 2012)
+vom 17. März 1981 (Stand 1. August 2015)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -28,7 +28,7 @@ Geltungsbereich
 
 1
 
-Diese Verordnung gilt für die staatlichen Mittelschulen.3
+Diese Verordnung gilt für die staatlichen Mittelschulen. 3
 
 2
 
@@ -62,8 +62,8 @@ Die Übertragung von Aufgaben der Schulleitung an Prorektorinnen und Prorektoren
 3
 
 sGS 215.1.
-Abgekürzt MSV. nGS 16–19; nGS 44–76. Im Amtlichen Schulblatt veröffentlicht am 15. April
-1981, SchBl 1981, 99; in Vollzug ab Beginn des Schuljahres 1981/82.
+Abgekürzt MSV. nGS 16–19; nGS 44–76. Im Amtlichen Schulblatt veröffentlicht am 15.
+April 1981, SchBl 1981, 99; in Vollzug ab Beginn des Schuljahres 1981/82.
 Art. 4 MSG, sGS 215.1.
 
 nGS 47–70
@@ -183,26 +183,26 @@ Lektionen belegt werden.
 2
 
 Art. 13*
-Art. 14*
+
+5
 
 …
+
+Art. 2 RTG, sGS 454.1(aufgehoben).
+
+3
+
+215.11
+Art. 14*
+
 Leistungsbewertung
 
 Im Zeugnis werden die Leistungen mit Noten von 6 bis 1 bewertet. Die Noten 6
 bis 4 bezeichnen genügende Leistungen, die Noten unter 4 ungenügende Leistungen. Halbe Noten sind zulässig.
 1
 
-5
 6
 
-6
-
-Art. 2 RTG, sGS 454.1(aufgehoben).
-Art. 34 MSG, sGS 215.1.
-
-3
-
-215.11
 Die Noten müssen sich auf mehrere schriftliche Prüfungen oder Arbeiten abstützen. Die mündlichen Leistungen sind zu berücksichtigen.
 2
 
@@ -258,8 +258,15 @@ Die Rektoratskommission kann Schülerinnen und Schüler in begründeten Ausnahme
 
 2
 
+6
+
+4
+
 …
 
+Art. 34 MSG, sGS 215.1.
+
+215.11
 Art. 19*
 
 Freiwilliger Instrumentalunterricht
@@ -271,9 +278,6 @@ Der Eintritt in den Instrumentalunterricht ohne Vorkenntnisse erfolgt bis zum
 Beginn der zweiten Klasse.
 2
 
-4
-
-215.11
 Für den Ausschluss vom freiwilligen Instrumentalunterricht wird Art. 17 Abs. 3
 dieser Verordnung sachgemäss angewendet.
 3
@@ -286,8 +290,8 @@ Art. 20*
 
 Hospitantinnen und Hospitanten
 
-Schülerinnen und Schüler aus Schulen mit wesentlich verschiedenem Lehrprogramm oder aus anderen Sprachgebieten können von der Rektoratskommission als
-Hospitantinnen und Hospitanten ohne Aufnahmeprüfung für ein bis zwei Semester zum Unterricht zugelassen werden.
+Schülerinnen und Schüler aus Schulen mit wesentlich verschiedenem Lehrprogramm oder aus anderen Sprachgebieten können von der Rektoratskommission
+als Hospitantinnen und Hospitanten ohne Aufnahmeprüfung für ein bis zwei Semester zum Unterricht zugelassen werden.
 1
 
 Sie sind den übrigen Schülerinnen und Schülern in Rechten und Pflichten gleichgestellt.
@@ -322,9 +326,12 @@ c) …
 d) der Vorstand.
 1
 
+5
+
+215.11
 Art. 24*
 
-Schülerschaf
+Schülerschaft
 
 Die Schülerschaft beschliesst über Gründung und Aufhebung der Schülerorganisation und wählt die Mitglieder des Vorstandes und aus deren Mitte die Präsiden tin oder den Präsidenten.
 1
@@ -332,9 +339,6 @@ Die Schülerschaft beschliesst über Gründung und Aufhebung der Schülerorganis
 Sie erlässt Statuten, die der Genehmigung des Erziehungsrates bedürfen. Die Statuten dürfen die Rechte der Schülerinnen und Schüler nicht beschränken und Beteiligten ohne ihre Zustimmung keine Pflichten auferlegen. Obligatorische Mitgliederbeiträge sind unzulässig.
 2
 
-5
-
-215.11
 3
 
 Sie trifft Beschlüsse und Wahlen durch Abstimmung in den Klassen.
@@ -373,20 +377,31 @@ Art. 29
 
 Mitsprache in Schulorganen
 
-Die Mitwirkung der Schülerorganisation in den Schulorganen nach Art. 46 Abs. 3
-des Mittelschulgesetzes7 erfolgt in Form der Mitsprache.
 1
 
+Die Mitwirkung der Schülerorganisation in den Schulorganen
+Art. 46 Abs. 3 des Mittelschulgesetzes 7 erfolgt in Form der Mitsprache.
+
+nach
+
 3. Disziplinarordnung
-Art. 30*
 
 (3.3.)
+
+Art. 30*
 
 Geltung
 
 Der Disziplinarordnung unterstehen die Schülerinnen und Schüler und die Hospitantinnen und Hospitanten.
 1
 
+7
+
+6
+
+sGS 215.1.
+
+215.11
 Art. 31*
 
 Disziplinarmassnahmen
@@ -399,13 +414,6 @@ c) schriftlicher Verweis. Die Kenntnisnahme ist von der Inhaberin oder vom Inhab
 d) herabgesetzte Betragensnote im Zeugnis.
 1
 
-7
-
-6
-
-sGS 215.1.
-
-215.11
 Die befristete Androhung des Ausschlusses von der Schule wird dem Bildungsdepartement mitgeteilt.
 2
 
@@ -443,9 +451,13 @@ Art. 35
 
 Ausschluss von der Schule
 
-Vor der Androhung des Ausschlusses von der Schule ist die Klassenkonferenz anzuhören, vor dem Ausschluss von der Schule zusätzlich die Rektoratskommission.
+Vor der Androhung des Ausschlusses von der Schule ist die Klassenkonferenz
+anzuhören, vor dem Ausschluss von der Schule zusätzlich die Rektoratskommission.
 1
 
+7
+
+215.11
 Art. 36*
 
 Ausschluss vom Unterricht
@@ -465,10 +477,6 @@ Untersuchende stellt der Rektoratskommission nach Abschluss der Disziplinarunter
 Der oder dem Betroffenen ist Gelegenheit zu geben, zum begründeten Antrag der
 oder des Untersuchenden Stellung zu nehmen.
 2
-
-7
-
-215.11
 
 IV. Lehrperson*
 Art. 38*
@@ -490,19 +498,37 @@ Die zuständige Instanz beschliesst über die Dauer des Urlaubs und über die Au
 
 Anspruch auf Urlaub besteht nicht.
 
+Art. 38a*
+1
+
+Fortbildungskurse und -veranstaltungen
+
+Fortbildungskurse werden in der Regel in der unterrichtsfreien Zeit besucht.
+
+Die Rektorin oder der Rektor kann in Randwochen der unterrichtsfreien Zeit
+Fortbildungsveranstaltungen anordnen. Sie oder er kündigt diese Arbeitstage
+rechtzeitig an.
+2
+
 Art. 39*
 
 Fortbildungssemester
 
 Das Bildungsdepartement kann Hauptlehrpersonen nach dem 15. Laufbahnjahr 8
-und nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im
-Kanton ein bezahltes Fortbildungssemester gewähren.
+und nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule
+im Kanton ein bezahltes Fortbildungssemester gewähren.
 1
 
 2
 
-…
+8
 
+8
+
+…
+Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
+
+215.11
 3
 
 Das Bildungsdepartement kann Auflagen verfügen.
@@ -540,21 +566,11 @@ Die Beschlüsse werden durch einfaches Mehr der Stimmenden gefasst.
 
 Die oder der Vorsitzende stimmt nur, wenn Stimmengleichheit festgestellt ist.
 
-8
-9
-
-8
-
-Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
-Art. 60 und 61 MSG, sGS 215.1.
-
-215.11
 Art. 42*
 
 c) Anträge zur Tagesordnung
 
-Anträge von Lehrpersonen zur Tagesordnung sind der Rektorin oder dem Rektor
-vor der Einberufung des Konventes schriftlich einzureichen.
+Anträge von Lehrpersonen zur Tagesordnung sind der Rektorin oder dem Rektor vor der Einberufung des Konventes schriftlich einzureichen.
 1
 
 Art. 43
@@ -577,10 +593,26 @@ V. Besondere Bestimmungen für einzelne Schulen
 1. Lehrerseminar
 Art. 44*
 
+9
+
+(5.1.)
+
+…
+
+2. Arbeits- und Hauswirtschaftslehrerinnenseminar
+Art. 45*
+
+(5.)
+
 (5.2.)
 
 …
 
+Art. 60 und 61 MSG, sGS 215.1.
+
+9
+
+215.11
 3. Übungsschulen
 Art. 46*
 
@@ -593,15 +625,6 @@ Art. 47*
 Vbis. Schulbesuch ausserhalb des Kantons St.Gallen*
 Art. 47bis*
 
-(5.1.)
-
-…
-
-2. Arbeits- und Hauswirtschaftslehrerinnenseminar
-Art. 45*
-
-(5.)
-
 (5.3.)
 
 (5bis.)
@@ -610,14 +633,6 @@ Beiträge
 
 Der Erziehungsrat stellt die Beitragsberechtigung nach Art. 84bis des Mittelschulgesetzes10 fest.
 1
-
-10
-
-sGS 215.1.
-
-9
-
-215.11
 
 VI. Schlussbestimmungen
 Art. 48
@@ -647,12 +662,7 @@ Diese Verordnung wird ab Beginn des Schuljahres 1981/82 angewendet.
 
 Übergangsbestimmung des IV. Nachtrags vom 27. März 201217
 II.
-Das Bildungsdepartement kann Hauptlehrpersonen bis ins Jahr 2015 nach dem
-12. Laufbahnjahr18 und bis ins Jahr 2018 nach dem 14. Laufbahnjahr19, je nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton, ein
-bezahltes Fortbildungssemester nach Art. 39 der Mittelschulverordnung vom
-17. März 198120 in der Fassung gemäss IV. Nachtrag vom 27. März 201221
-gewähren.
-
+10
 11
 12
 13
@@ -660,13 +670,10 @@ gewähren.
 15
 16
 17
-18
-19
-20
-21
 
 10
 
+sGS 215.1.
 nGS 12–44 (sGS 215.31).
 nGS 13–87 (sGS 215.311).
 nGS 10–38 (sGS 215.532).
@@ -674,10 +681,24 @@ nGS 9, 84 (sGS 215.534).
 nGS 9, 87 (sGS 215.535).
 nGS 10–39 (sGS 215.552).
 nGS 47–69.
+
+215.11
+Das Bildungsdepartement kann Hauptlehrpersonen bis ins Jahr 2015 nach dem
+12. Laufbahnjahr18 und bis ins Jahr 2018 nach dem 14. Laufbahnjahr19, je nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton, ein
+bezahltes Fortbildungssemester nach Art. 39 der Mittelschulverordnung vom
+17. März 198120 in der Fassung gemäss IV. Nachtrag vom 27. März 201221 gewähren.
+
+18
+19
+20
+21
+
 Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
 Vgl. Anhang zur Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen, sGS 143.4.
 sGS 215.11.
 nGS 47–69.
+
+11
 
 215.11
 
@@ -717,11 +738,14 @@ Art. 36
 Art. 37
 Gliederungstitel 4.
 Art. 38
+Art. 38a
 Art. 39
 Art. 40
 Art. 41
 Art. 42
 Art. 44
+
+12
 
 Änderungstyp
 Grunderlass
@@ -758,6 +782,7 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -799,6 +824,7 @@ nGS-Fundstelle
 47–69
 47-69
 47–69
+2015-046
 47–69
 47–69
 24–31
@@ -840,6 +866,7 @@ Erlassdatum
 27.03.2012
 27.03.2012
 27.03.2012
+24.03.2015
 27.03.2012
 27.03.2012
 02.05.1989
@@ -881,13 +908,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2015
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-
-11
 
 215.11
 Bestimmung
@@ -959,6 +985,7 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 
 nGS-Fundstelle
 47–70
@@ -983,6 +1010,7 @@ nGS-Fundstelle
 47–69
 47–69
 47-69
+47–69
 47–69
 47–69
 47–69
@@ -1030,11 +1058,11 @@ Erlassdatum
 27.03.2012
 27.03.2012
 27.03.2012
-
-12
+27.03.2012
 
 Vollzugsbeginn
 01.08.1981
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1102,6 +1130,9 @@ Art. 25
 Art. 26
 Art. 27
 Art. 30
+Art. 31
+
+13
 
 215.11
 Erlassdatum
@@ -1115,7 +1146,9 @@ Erlassdatum
 27.03.2012
 27.03.2012
 27.03.2012
-27.03.2012
+24.03.2015
+
+14
 
 Vollzugsbeginn
 keine Angabe
@@ -1128,10 +1161,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
+01.08.2015
 
 Bestimmung
-Art. 31
 Art. 34
 Art. 36
 Art. 37
@@ -1142,22 +1174,22 @@ Art. 40
 Art. 42
 Art. 44
 Art. 45
+Art. 38a
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
-geändert
 aufgehoben
 geändert
 geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 nGS-Fundstelle
-47–69
 47–69
 47–69
 47–69
@@ -1168,5 +1200,4 @@ nGS-Fundstelle
 47–69
 47–69
 47–69
-
-13
+2015-046
