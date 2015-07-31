@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "415.100"
 title: "Legge sulle scuole professionali"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/123554/it"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/123556/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22229"
 format: "pdf"
 ---
@@ -399,11 +399,10 @@ Formazione dei docenti delle scuole professionali
 
 Docenti
 44
-1I docenti delle scuole professionali sono di regola abilitati e aggiornati dall’Istituto
+1I docenti delle scuole professionali sono di regola abilitati dall’Istituto universitario
 Art. 22
-universitario federale per la formazione professionale.
+federale per la formazione professionale, il quale organizza anche attività di formazione continua.
 2Durante l’abilitazione i docenti sono retribuiti secondo disposizioni del Consiglio di Stato.
-
 38
 
 Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
@@ -419,7 +418,8 @@ Capitolo modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/20
 43
 Nota marginale modificata dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
 44
-Art. modificato dalla L 17.3.2009; in vigore con l’anno scolastico 2009/2010 - BU 2009, 241.
+Art. modificato dalla L 23.2.2015; in vigore dal 1.8.2015 - BU 2015, 205; precedente modifica: BU 2009,
+241.
 39
 
 3In caso di cessazione volontaria o per colpa propria dell’insegnamento prima di sei anni dal
