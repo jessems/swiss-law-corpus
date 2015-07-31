@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "425.140"
 title: "Verordnung über die Fachmittelschule"
 lang: "it"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/47162/it"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/47166/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8863"
 format: "pdf"
 ---
 
 425.140
 
-Ordinanza sulla scuola media di diploma (OSMD)
-del 2 settembre 2008 (stato 1 ottobre 2012)
+Ordinanza sulla scuola specializzata (OSS)
+del 2 settembre 2008 (stato 1 agosto 2015)
 
 emanata dal Governo il 2 settembre 2008
 visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scuole medie 2)
@@ -21,25 +21,22 @@ visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scu
 Art. 1
 Oggetto, campo d'applicazione
 1
-La presente ordinanza disciplina l'esecuzione delle disposizioni della Conferenza
-dei direttori cantonali della pubblica educazione per la scuola media di diploma, in
-particolare l'ottenimento del diploma e della maturità professionale, basate
-sull'Accordo intercantonale sul riconoscimento dei diplomi scolastici e professionali.
+La presente ordinanza disciplina in particolare la promozione alla classe successiva
+e l'ottenimento del certificato di scuola specializzata e della maturità specializzata
+per la scuola specializzata gestita secondo le disposizioni della Conferenza dei diret tori cantonali della pubblica educazione *
 2
 I regolamenti di scuole medie private che divergono da disposizioni che rientrano
 nel campo d'applicazione della presente ordinanza necessitano dell'approvazione del
 Governo.
 Art. 2
-Applicabilità sussidiaria dell'Olic
+Diritto sussidiario *
 1
 Nella misura in cui la presente ordinanza non contiene esplicite regolamentazioni,
 vengono applicate per analogia le disposizioni dell'ordinanza sul liceo 3).
 Art. 3
 Durata della formazione
 1
-La formazione per l'ottenimento del diploma dura di norma tre anni. In seguito
-all'ottenimento del diploma è possibile conseguire la maturità professionale entro un
-anno.
+La formazione per l'ottenimento del certificato di scuola specializzata dura di norma tre anni. In seguito all'ottenimento del certificato è possibile conseguire la maturità specializzata entro un anno.
 
 1)
 2)
@@ -60,34 +57,48 @@ Programma d'insegnamento
 L'insegnamento è impartito secondo i programmi emanati o approvati dal Governo
 e allestiti conformemente alle raccomandazioni della Conferenza dei direttori canto nali della pubblica educazione.
 
-2. La Scuola media di diploma
+2. La scuola specializzata
 Art. 5
-Campi professionali, pratica extrascolastica
+Campi professionali, periodo di pratica *
 1
 I campi professionali sono:
-1.
-pedagogia con le materie musica II, pedagogia/psicologia, forma e colore;
-2.
-lavoro sociale con le materie economia e diritto, pedagogia/psicologia, economia domestica;
-3.
-salute con le materie biologia umana, pedagogia/psicologia, fisica e chimica.
+1. * pedagogia con le materie:
+a) * musica II;
+b) * psicologia;
+c) * forma e colore;
+2. * lavoro sociale con le materie:
+a) * economia e diritto;
+b) * psicologia;
+c) * economia domestica;
+3. * salute con le materie:
+a) * biologia umana;
+b) * psicologia;
+c) * fisica e chimica.
 2
 Alla fine del secondo anno di formazione gli allievi svolgono un periodo di pratica
 extrascolastica della durata di quattro settimane. L'azienda di pratica è attiva in uno
-dei campi professionali della scuola media di diploma.
+dei campi professionali della scuola specializzata. *
 Art. 6
 Materie di promozione
 1
-Sono materie di promozione la lingua prima (Deutsch, rumantsch, italiano), la seconda lingua, l'inglese, la matematica, la biologia, la fisica e la chimica, la geografia,
-la storia e la civica, le arti visive, la musica, la psicologia/opzione professionale,
-nonché nel secondo e nel terzo anno le tre materie del campo professionale scelto.
+Sono materie di promozione una lingua cantonale quale lingua prima, una lingua
+nazionale quale seconda lingua, l'inglese quale terza lingua, la matematica, la biologia, la fisica e la chimica, la geografia, la storia e la civica, le arti visive, la musica,
+la psicologia/pedagogia, lo sport nonché nel secondo e nel terzo anno le tre materie
+del campo professionale scelto. *
+2
+Il romancio o l'italiano possono essere definiti lingua prima insieme al tedesco. *
 Art. 7
 Condizioni di promozione
 1
-Un allievo è promosso alla fine dell'anno scolastico se nelle materie di promozione
-nella seconda pagella non sono conseguiti più di due punti e mezzo negativi e la media dei voti di promozione raggiunge il valore di 4,00.
+Un allievo è promosso alla fine dell'anno scolastico se, nella seconda pagella, con
+riguardo ai voti di promozione la somma dei punti che mancano per raggiungere il
+voto 4 non è superiore a 2,5 e la media dei voti di promozione raggiunge il valore 4. *
+
+2
+
+425.140
 Art. 8
-Lavoro autonomo
+Lavoro autonomo *
 1
 Nel terzo anno di formazione, gli allievi realizzano e presentano da soli o in gruppo
 un lavoro autonomo scritto o commentato per iscritto.
@@ -96,123 +107,189 @@ La direzione scolastica disciplina i dettagli circa la stesura e la valutazione 
 Art. 9
 Ammissione all'esame finale
 1
-L'ammissione presuppone la frequenza di una scuola media di diploma nel Cantone
-dei Grigioni, di regola almeno durante gli ultimi due anni prima dell'esame di diploma, e prestazioni sufficienti per una promozione nella classe finale.
-
-2
-
-425.140
+Se per quanto concerne la frequenza della scuola non esiste un'autorizzazione
+d'eccezione dell'Ufficio, l'ammissione all'esame finale presuppone la frequenza di
+una scuola media nel Cantone dei Grigioni durante almeno gli ultimi due anni prima
+dell'esame finale nonché prestazioni sufficienti per la promozione nella classe finale. *
 Art. 10
 Materie dell'esame finale
 1
-Sono oggetto dell'esame scritto la lingua prima (Deutsch, rumantsch, italiano), la
-seconda lingua, la matematica, una materia stabilita dall'Ufficio su proposta della di rezione scolastica dai settori di studio delle scienze naturali, delle scienze sociali o
-delle arti e dello sport, nonché una materia riferita al campo professionale.
+Su proposta presentata dalla direzione scolastica all'Ufficio vengono esaminati per
+iscritto: *
+1. * lingua prima
+180 minuti
+2. * seconda lingua
+180 minuti
+3. * matematica
+180 minuti
+4. * una materia dei settori di studio scienze naturali, scienze sociali, arti e sport
+120 minuti
+5. * una materia riferita al campo professionale:
+a)
+tranne forma e colore
+120 minuti
+b)
+forma e colore
+240 minuti
 2
-Sono oggetto dell'esame orale la lingua prima, la seconda e la terza lingua; l'Ufficio
-stabilisce inoltre su proposta della direzione scolastica una materia d'esame non esaminata già per iscritto dai settori di studio delle scienze naturali e delle scienze sociali, nonché una materia d'esame riferita al campo professionale.
-Art. 11
-Voti degli esami finali
-1
-Per le materie con esame scritto e orale, il voto dell'esame viene calcolato come
-media non arrotondata dei voti dei due esami.
-2
-Nel diploma figurano voti interi e mezzi voti.
-Art. 12
-Riuscita degli esami
-1
-Il superamento dell'esame finale si conforma alle disposizioni della Conferenza dei
-direttori cantonali della pubblica educazione.
-Art. 13
-Aspetti formali del diploma
-1
-Nel diploma figura quale lingua prima una lingua cantonale, quale terza lingua
-l'inglese, quali settori professionali pedagogia, lavoro sociale o sanità. Il diploma
-può inoltre contenere il voto dell'insegnamento strumentale, nonché indicazioni riguardo al luogo e all'azienda della pratica extrascolastica.
-
-3. Le maturità professionali sanitaria e sociale
-Art. 14
-Ammissione
-1
-I titolari di un diploma di scuola media di diploma nei settori sanitario o sociale
-possono conseguire la relativa maturità professionale secondo le direttive della Conferenza dei direttori cantonali della pubblica educazione.
-Art. 15
-Luoghi di formazione e di diploma
-1
-Il luogo di formazione per conseguire la maturità professionale sanitaria è la Handelsschule Surselva.
-2
-Il luogo di formazione per conseguire la maturità professionale sociale è la Scuola
-cantonale grigione.
+Sono oggetto dell'esame orale la lingua prima, la seconda lingua e l'inglese. L'Uffi cio stabilisce su proposta della direzione scolastica una materia non esaminata già
+per iscritto dai settori di studio delle scienze naturali o delle scienze sociali, nonché
+una materia riferita al campo professionale. *
 3
-Il luogo di diploma è la rispettiva scuola media di diploma.
+L'esame orale dura 15 minuti; in precedenza viene concesso un tempo di preparazione sotto sorveglianza di 15 minuti. *
+Art. 11
+Certificato di scuola specializzata *
+1
+Con riguardo all'aspetto del certificato di scuola specializzata fanno stato le disposizioni della Conferenza dei direttori cantonali della pubblica educazione. Il certificato di scuola specializzata può inoltre contenere il voto in insegnamento strumenta le, in sport nonché indicazioni riguardo al luogo e all'azienda della pratica extrascolastica. *
+2
+Nel certificato di scuola specializzata vengono indicati voti interi e mezzi voti,
+eventuali risultati intermedi non vengono arrotondati ai fini del calcolo del voto da
+inserire nel certificato di scuola specializzata. *
 
 3
 
 425.140
-Art. 16
-Programma d'insegnamento, esami, voti
+Art. 12
+Condizioni per il superamento *
 1
-La formazione e gli esami si basano sulle disposizioni della Conferenza dei direttori cantonali della pubblica educazione per la maturità professionale nel settore sanitario, rispettivamente nel settore sociale. Il programma d'insegnamento viene emanato dal Governo.
-2
-Ogni materia del ciclo di formazione per l'ottenimento della maturità professionale
-viene conclusa con un esame, dal quale risulta un voto arrotondato al mezzo voto.
-Art. 17
-Prestazioni durante la pratica, lavoro di maturità professionale
-1
-Il Dipartimento disciplina in istruzioni in particolare i dettagli relativi alla pratica e
-al lavoro di maturità professionale.
+Il superamento dell'esame finale si conforma alle disposizioni della Conferenza dei
+direttori cantonali della pubblica educazione, sulla base dei voti del certificato di
+scuola specializzata. *
+Art. 13 *
 
-4. La maturità professionale pedagogica
-Art. 18
-Ammissione
-1
-I titolari di un diploma di scuola media di diploma nel settore della pedagogia possono conseguire la relativa maturità professionale.
-Art. 19
-Luogo di formazione e di diploma
-1
-Il luogo di formazione e di diploma per il conseguimento della maturità professionale pedagogica è la Scuola media evangelica di Schiers.
-Art. 20
+…
 
-Collaborazione fra il luogo di formazione e l'Alta scuola pedagogica
-dei Grigioni
+3. Le maturità specializzate sanitaria e sociale
+Art. 14
+Ammissione alla maturità specializzata *
 1
-La direzione della Scuola media evangelica di Schiers collabora con la direzione
-dell'Alta scuola pedagogica.
+I titolari di un certificato di scuola specializzata nei settori sanitario o sociale possono conseguire la relativa maturità specializzata secondo le direttive della Confe renza dei direttori cantonali della pubblica educazione.
 2
-In accordo con la direzione dell'Alta scuola pedagogica, la Scuola media evangelica di Schiers stabilisce il termine d'iscrizione per il ciclo di formazione per il conseguimento della maturità professionale.
-Art. 21
-Programma d'insegnamento, esami, voti
+La formazione volta al conseguimento della maturità specializzata può di norma
+essere iniziata entro tre anni dal conseguimento del certificato di scuola specializzata. *
+Art. 15
+Sede di formazione e luogo di rilascio del certificato
 1
-La formazione e gli esami si basano sulle disposizioni della Conferenza dei direttori cantonali della pubblica educazione per la maturità professionale nel settore pedagogico. La formazione è strutturata in moduli. Il programma d'insegnamento viene
-emanato dal Governo.
+La sede di formazione per conseguire la maturità specializzata sanitaria è il Centro
+di formazione Surselva. A quest'ultimo competono in particolare la direzione ammi nistrativa del ciclo di formazione e l'organizzazione della presentazione del lavoro di
+maturità specializzata. *
 2
-Le materie d'esame nella prima e nella seconda lingua sono due lingue cantonali
-oppure una lingua cantonale e l'inglese. *
+La sede di formazione per conseguire la maturità specializzata sociale è la Scuola
+cantonale grigione. A quest'ultima competono in particolare la direzione amministrativa del ciclo di formazione e l'organizzazione della presentazione del lavoro di maturità specializzata. *
 3
-Ogni materia del ciclo di formazione per l'ottenimento della maturità professionale
-viene conclusa con un esame, dal quale risulta un voto arrotondato al mezzo voto.
+Il luogo di rilascio del certificato è la rispettiva scuola specializzata. A quest'ultima
+competono in particolare l'assistenza agli allievi durante il periodo di pratica, nonché
+l'assistenza durante il lavoro di maturità specializzata e la sua valutazione. *
+Art. 16 *
+
+…
+
+Art. 17
+Periodo di pratica e lavoro di maturità specializzata *
+1
+Durante il ciclo di formazione va svolto un periodo di pratica e va redatto un lavoro
+di maturità specializzata. Fanno stato le disposizioni della Conferenza dei direttori
+cantonali della pubblica educazione. *
+2
+Il Dipartimento disciplina mediante istruzioni in particolare i dettagli relativi al periodo di pratica e al lavoro di maturità specializzata. *
 
 4
 
 425.140
+Art. 17a *
+Condizioni per il superamento, possibilità di ripetizione
+1
+La maturità specializzata è considerata superata se il lavoro di maturità specializzata ha ottenuto almeno il voto 4 e il periodo di pratica è stato qualificato come "svol to".
+2
+Le parti non superate della maturità specializzata possono essere ripetute una volta
+l'anno seguente.
+Art. 17b *
+Certificato di maturità specializzata
+1
+Il certificato di maturità specializzata viene consegnato conformemente alle disposizioni della Conferenza dei direttori cantonali della pubblica educazione nel luogo
+di rilascio del certificato e viene firmato anche dalla direzione della scuola specializzata della rispettiva sede di formazione.
+
+4. La maturità specializzata pedagogica
+Art. 18
+Ammissione alla maturità specializzata *
+1
+I titolari di un certificato di scuola specializzata nel campo professionale della pe dagogia possono conseguire la corrispondente maturità specializzata secondo le direttive della Conferenza dei direttori cantonali della pubblica educazione. *
+2
+La formazione volta al conseguimento della maturità specializzata può di norma
+essere iniziata entro tre anni dal conseguimento del certificato di scuola specializzata. *
+Art. 19
+Sede di formazione e luogo di rilascio del certificato
+1
+La sede di formazione per il conseguimento della maturità specializzata pedagogica è la Scuola media evangelica di Schiers. A quest'ultima competono in particolare
+la direzione amministrativa e operativa nonché lo svolgimento del ciclo di formazio ne e l'organizzazione della presentazione del lavoro di maturità specializzata. *
+2
+Il luogo di rilascio del certificato è la rispettiva scuola specializzata. A quest'ultima
+competono in particolare l'assistenza durante il lavoro di maturità specializzata e la
+sua valutazione. *
+Art. 20
+Coordinamento con l'Alta scuola pedagogica dei Grigioni *
+1
+La direzione della Scuola media evangelica di Schiers collabora con la direzione
+dell'Alta scuola pedagogica dei Grigioni e coordina con essa il termine di iscrizione
+al ciclo di formazione per l'ottenimento della maturità specializzata. *
+2
+…*
+
+5
+
+425.140
+Art. 21
+Programma d'insegnamento, esami, voti
+1
+La formazione e gli esami per la maturità specializzata nel campo professionale
+della pedagogia si conformano alle disposizioni della Conferenza dei direttori cantonali della pubblica educazione. La formazione è strutturata in moduli. Il programma
+d'insegnamento viene emanato dal Governo. *
+2
+Le materie d'esame nella lingua prima e nella seconda lingua sono due lingue cantonali oppure una lingua cantonale e l'inglese. *
+3
+Ogni materia del ciclo di formazione per l'ottenimento della maturità specializzata
+viene conclusa con un esame, dal quale risulta un voto arrotondato al voto intero o al
+mezzo voto. *
 Art. 22
-Lavoro di maturità professionale
+Lavoro di maturità specializzata
 1
 Durante il ciclo di formazione, i candidati devono redigere un lavoro di maturità
-professionale. Dalla valutazione del lavoro di maturità professionale deriva un voto
-arrotondato al mezzo voto.
+specializzata. Dalla valutazione del lavoro di maturità specializzata deriva un voto
+arrotondato al voto intero o al mezzo voto. *
 2
-Per l'ammissione agli esami finali è necessario che il lavoro di maturità professionale sia stato valutato almeno con il voto 4,0. Un lavoro di maturità professionale insufficiente può venire migliorato una volta.
+Per l'ammissione agli esami finali è necessario che il lavoro di maturità specializzata sia stato valutato almeno con il voto 4. *
 3
 Il Dipartimento disciplina in istruzioni in particolare i dettagli relativi al lavoro di
-maturità professionale.
+maturità specializzata.
 Art. 23
 Organizzazione dell'esame
 1
 Gli esami vengono organizzati e svolti dalla Scuola media evangelica di Schiers.
 2
 L'Ufficio designa gli esperti esaminatori.
+Art. 23a *
+Condizioni per il superamento, possibilità di ripetizione
+1
+Per il conferimento del certificato di maturità specializzata fanno stato le condizio ni seguenti:
+1.
+la media dei voti delle materie d'esame e del lavoro di maturità specializzata è
+almeno del 4;
+2.
+nelle materie d'esame, al massimo due voti sono insufficienti;
+3.
+nelle materie d'esame, la somma dei punti che mancano per raggiungere il
+voto 4 non è superiore a 1.
+2
+Chi non ha superato la maturità specializzata può ripetere una volta gli esami in occasione della prossima sessione d'esami. La ripetizione comprende tutte le materie
+nelle quali non sono stati ottenuti voti sufficienti.
+Art. 23b *
+Certificato di maturità specializzata
+1
+Il certificato di maturità specializzata viene consegnato conformemente alle disposizioni della Conferenza dei direttori cantonali della pubblica educazione nel luogo
+di rilascio del certificato e viene firmato anche dalla direzione della scuola specializzata della rispettiva sede di formazione.
+6
 
+425.140
 5. Disposizioni finali
 Art. 24
 Esecuzione
@@ -231,7 +308,7 @@ La presente ordinanza entra in vigore retroattivamente il 1° settembre 2008.
 
 AGS 1999, 4547; AGS 2003, FUC 2162; AGS 2004, FUC 2774, AGS 2005, FUC 2406
 
-5
+7
 
 425.140
 
@@ -239,44 +316,678 @@ Tabella modifiche - Secondo decisione
 Decisione
 02.09.2008
 16.04.2012
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 
-6
+8
 
 Entrata in vigore
 01.09.2008
 01.10.2012
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Elemento
 atto normativo
 Art. 21 cpv. 2
+Art. 1 cpv. 1
+Art. 2
+Art. 5
+Art. 5 cpv. 1, 1.
+Art. 5 cpv. 1, 1., a)
+Art. 5 cpv. 1, 1., b)
+Art. 5 cpv. 1, 1., c)
+Art. 5 cpv. 1, 2.
+Art. 5 cpv. 1, 2., a)
+Art. 5 cpv. 1, 2., b)
+Art. 5 cpv. 1, 2., c)
+Art. 5 cpv. 1, 3.
+Art. 5 cpv. 1, 3., a)
+Art. 5 cpv. 1, 3., b)
+Art. 5 cpv. 1, 3., c)
+Art. 5 cpv. 2
+Art. 6 cpv. 1
+Art. 6 cpv. 2
+Art. 7 cpv. 1
+Art. 8
+Art. 9 cpv. 1
+Art. 10 cpv. 1
+Art. 10 cpv. 1, 1.
+Art. 10 cpv. 1, 2.
+Art. 10 cpv. 1, 3.
+Art. 10 cpv. 1, 4.
+Art. 10 cpv. 1, 5.
+Art. 10 cpv. 2
+Art. 10 cpv. 3
+Art. 11
+Art. 11 cpv. 1
+Art. 11 cpv. 2
+Art. 12
+Art. 12 cpv. 1
+Art. 13
+Art. 14
+Art. 14 cpv. 2
+Art. 15 cpv. 1
+Art. 15 cpv. 2
+Art. 15 cpv. 3
+Art. 16
+Art. 17
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17a
+Art. 17b
+Art. 18
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 19 cpv. 1
+Art. 19 cpv. 2
+Art. 20
+Art. 20 cpv. 1
+Art. 20 cpv. 2
+Art. 21 cpv. 1
+Art. 21 cpv. 2
+Art. 21 cpv. 3
+Art. 22 cpv. 1
+Art. 22 cpv. 2
 
 Cambiamento
 prima versione
 modifica
+modifica
+modifica titolo
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+abrogazione
+modifica titolo
+introduzione
+modifica
+modifica
+modifica
+abrogazione
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
--
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+
+425.140
+Decisione
+30.06.2015
+30.06.2015
+
+Entrata in vigore
+01.08.2015
+01.08.2015
+
+Elemento
+Art. 23a
+Art. 23b
+
+Cambiamento
+introduzione
+introduzione
+
+Rimando AGS
+2015-030
+2015-030
+
+9
 
 425.140
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1
+Art. 2
+Art. 5
+Art. 5 cpv. 1, 1.
+Art. 5 cpv. 1, 1., a)
+Art. 5 cpv. 1, 1., b)
+Art. 5 cpv. 1, 1., c)
+Art. 5 cpv. 1, 2.
+Art. 5 cpv. 1, 2., a)
+Art. 5 cpv. 1, 2., b)
+Art. 5 cpv. 1, 2., c)
+Art. 5 cpv. 1, 3.
+Art. 5 cpv. 1, 3., a)
+Art. 5 cpv. 1, 3., b)
+Art. 5 cpv. 1, 3., c)
+Art. 5 cpv. 2
+Art. 6 cpv. 1
+Art. 6 cpv. 2
+Art. 7 cpv. 1
+Art. 8
+Art. 9 cpv. 1
+Art. 10 cpv. 1
+Art. 10 cpv. 1, 1.
+Art. 10 cpv. 1, 2.
+Art. 10 cpv. 1, 3.
+Art. 10 cpv. 1, 4.
+Art. 10 cpv. 1, 5.
+Art. 10 cpv. 2
+Art. 10 cpv. 3
+Art. 11
+Art. 11 cpv. 1
+Art. 11 cpv. 2
+Art. 12
+Art. 12 cpv. 1
+Art. 13
+Art. 14
+Art. 14 cpv. 2
+Art. 15 cpv. 1
+Art. 15 cpv. 2
+Art. 15 cpv. 3
+Art. 16
+Art. 17
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17a
+Art. 17b
+Art. 18
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 19 cpv. 1
+Art. 19 cpv. 2
+Art. 20
+Art. 20 cpv. 1
+Art. 20 cpv. 2
+Art. 21 cpv. 1
 Art. 21 cpv. 2
+Art. 21 cpv. 2
+Art. 21 cpv. 3
+Art. 22 cpv. 1
+Art. 22 cpv. 2
+
+10
 
 Decisione
 02.09.2008
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 16.04.2012
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 
 Entrata in vigore
 01.09.2008
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.10.2012
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Cambiamento
 prima versione
 modifica
+modifica titolo
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+abrogazione
+modifica titolo
+introduzione
+modifica
+modifica
+modifica
+abrogazione
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
--
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
 
-7
+425.140
+Elemento
+Art. 23a
+Art. 23b
+
+Decisione
+30.06.2015
+30.06.2015
+
+Entrata in vigore
+01.08.2015
+01.08.2015
+
+Cambiamento
+introduzione
+introduzione
+
+Rimando AGS
+2015-030
+2015-030
+
+11
