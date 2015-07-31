@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.5"
 title: "Gesetz über die staatlichen Stipendien und Studiendarlehen"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/211.5/versions/1308/show_as_json"
+version: "2015-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/211.5/versions/1898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15022"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die staatlichen Stipendien und Studiendarlehen (Stipendiengesetz
 
 (StipG)
 
-vom 03.12.1968 (Stand 10.01.2002)
+vom 03.12.1968 (Stand 01.08.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -77,6 +77,8 @@ als Gesetz:[^5]
 
 <sup>1</sup> Der Bewerber hat stipendienrechtlichen Wohnsitz im Kanton, wenn die Eltern zivilrechtlichen Wohnsitz im Kanton haben.
 
+<sup>2</sup> Sind die Eltern geschieden und haben sie zivilrechtlichen Wohnsitz in verschiedenen Kantonen, ist der Wohnsitz des bisherigen oder letzten Inhabers der elterlichen Sorge massgebend. Bei gemeinsamer elterlicher Sorge ist der Wohnsitz jenes Elternteils massgebend, unter dessen Obhut der Bewerber hauptsächlich steht oder zuletzt stand.\*
+
 ###### Art. 6<sup>ter</sup>\* 2.2. Erwerb oder Familienhaushalt
 
 <sup>1</sup> Der Bewerber hat stipendienrechtlichen Wohnsitz im Kanton, wenn er nach Abschluss der Erstausbildung während wenigstens zweier Jahre ununterbrochen:
@@ -84,14 +86,16 @@ als Gesetz:[^5]
 - a) zivilrechtlichen Wohnsitz im Kanton hatte und
 - b) durch eigenen Erwerb finanziell unabhängig war oder einen Familienhaushalt führte und nicht in Ausbildung stand.
 
+<sup>2</sup> Vier Jahre finanzielle Unabhängigkeit durch eigenen Erwerb entsprechen einer abgeschlossenen Erstausbildung.\*
+
 ###### Art. 6<sup>quater</sup>\* 2.3. Ausländer
 
 <sup>1</sup> Der Bewerber ohne Schweizer Bürgerrecht hat stipendienrechtlichen Wohnsitz im Kanton, wenn:
 
 - a) die Eltern zivilrechtlichen Wohnsitz im Ausland haben und
-- b) er seit wenigstens fünf Jahren zivilrechtlichen Wohnsitz in der Schweiz und seit wenigstens zwei Jahren zivilrechtlichen Wohnsitz im Kanton hat.
+- b)\* er seit wenigstens fünf Jahren zivilrechtlichen Wohnsitz in der Schweiz hat.
 
-###### Art. 6<sup>quinquies</sup>\* 2.4. Kantonsbürger[^6]
+###### Art. 6<sup>quinquies</sup>\* 2.4. Kantonsbürger
 
 <sup>1</sup> Der Bewerber mit st.gallischem Bürgerrecht hat stipendienrechtlichen Wohnsitz im Kanton, wenn:
 
@@ -112,13 +116,13 @@ als Gesetz:[^5]
 
 <sup>1</sup> Die Regierung erstattet dem Grossen Rat mit dem Voranschlag des Staates Bericht über die Mindest- und Höchstansätze der Stipendien und Studiendarlehen, die für die einzelnen Ausbildungs- und Weiterbildungsarten vorzusehen sind, und stellt Antrag über die erforderlichen Kredite.\*
 
-<sup>2</sup> Gestützt auf die Kreditbeschlüsse des Grossen Rates setzt die Regierung die Mindest- und Höchstansätze der Stipendien und Studiendarlehen auf dem Verordnungsweg fest.[^7]\*
+<sup>2</sup> Gestützt auf die Kreditbeschlüsse des Grossen Rates setzt die Regierung die Mindest- und Höchstansätze der Stipendien und Studiendarlehen auf dem Verordnungsweg fest.[^6]\*
 
 ###### Art. 9\* b) Bemessung
 
 <sup>1</sup> Die Höhe der Stipendien und der Studiendarlehen richtet sich im Einzelfall einerseits nach den Kosten der Ausbildung oder Weiterbildung, der Reise zum Schul- oder Lehrort, der Unterkunft und der Verpflegung und anderseits nach den finanziellen und familiären Verhältnissen des Empfängers und seiner Eltern.
 
-<sup>2</sup> In aussergewöhnlichen Fällen werden Stipendien und Studiendarlehen gewährt, welche die Höchstansätze übersteigen.
+<sup>2</sup> …\*
 
 <sup>3</sup> Bei mehreren vergleichbaren Ausbildungen oder Weiterbildungen kann in besonderen Fällen auf eine kostengünstigere abgestellt werden.
 
@@ -131,6 +135,10 @@ als Gesetz:[^5]
 ###### Art. 11 Verlust des Anspruches
 
 <sup>1</sup> Der Anspruch auf Stipendien und Studiendarlehen erlischt, wenn seine Voraussetzungen nicht mehr erfüllt sind oder wenn sie zweckwidrig verwendet wurden.
+
+###### Art. 11<sup>bis</sup>\* Abtretung des Anspruchs auf Leistungen
+
+<sup>1</sup> Wer Anspruch auf Leistungen nach diesem Erlass hat, kann diesen an staatliche Stellen, nicht jedoch an Private abtreten.
 
 # (2.) II. Stipendien
 
@@ -185,7 +193,7 @@ als Gesetz:[^5]
 
 ###### Art. 20 Departement und Stipendienabteilung
 
-<sup>1</sup> Der Vollzug dieses Gesetzes obliegt dem zuständigen Departement[^8] und der ihm unterstellten Stipendienabteilung.
+<sup>1</sup> Der Vollzug dieses Gesetzes obliegt dem zuständigen Departement[^7] und der ihm unterstellten Stipendienabteilung.
 
 <sup>2</sup> Die Stipendienabteilung bereitet die Verfügungen des Departementes über Stipendien und Studiendarlehen vor.
 
@@ -193,7 +201,7 @@ als Gesetz:[^5]
 
 ###### Art. 21 Stipendienkommission
 
-<sup>1</sup> Dem zuständigen Departement[^9] steht eine von der Regierung gewählte Stipendienkommission zur Seite.\*
+<sup>1</sup> Dem zuständigen Departement[^8] steht eine von der Regierung gewählte Stipendienkommission zur Seite.\*
 
 <sup>2</sup> Sie berät das Departement beim Vollzug dieses Gesetzes, begutachtet die Entwürfe zu Vollzugsverordnungen und Kreisschreiben und lässt sich periodisch Bericht erstatten.
 
@@ -203,17 +211,21 @@ als Gesetz:[^5]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 23 [^10]
+###### Art. 23 [^9]
 
 ###### Art. 24 Vollzugsvorschriften
 
-<sup>1</sup> Die Regierung erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.[^11]\*
+<sup>1</sup> Die Regierung erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.[^10]\*
 
 ###### Art. 25 Vollzugsbeginn
 
 <sup>1</sup> Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.\*
 
-**Übergangsbestimmung des II. Nachtrags vom 10. Januar 2002**[^12]
+###### Art. 26\* Übergangsbestimmung des III. Nachtrags vom 28. Januar 2014
+
+<sup>1</sup> Das Gesuch um Beiträge an eine Ausbildung, die vor Vollzugsbeginn dieses Erlasses begonnen wurde und bei Vollzugsbeginn dieses Erlasses noch nicht abgeschlossen ist, wird nach neuem Recht beurteilt, wenn dieses für die Gesuchstellerin oder den Gesuchsteller günstiger ist.
+
+**Übergangsbestimmung des II. Nachtrags vom 10. Januar 2002**[^11]
 
 III.
 
@@ -234,14 +246,19 @@ nGS 5, 533
 | Art. 5 | aufgehoben | 38–40 | 10.01.2002 | *keine Angabe* |
 | Art. 6 | geändert | 38–40 | 10.01.2002 | *keine Angabe* |
 | Art. 6<sup>bis</sup> | eingefügt | 38-40 | 10.01.2002 | *keine Angabe* |
+| Art. 6<sup>bis</sup>, Abs. 2 | eingefügt | 2015-052 | 28.01.2014 | 01.08.2015 |
 | Art. 6<sup>ter</sup> | eingefügt | 38–40 | 10.01.2002 | *keine Angabe* |
+| Art. 6<sup>ter</sup>, Abs. 2 | eingefügt | 2015-052 | 28.01.2014 | 01.08.2015 |
 | Art. 6<sup>quater</sup> | eingefügt | 38–40 | 10.01.2002 | *keine Angabe* |
+| Art. 6<sup>quater</sup>, Abs. 1, b) | geändert | 2015-052 | 28.01.2014 | 01.08.2015 |
 | Art. 6<sup>quinquies</sup> | eingefügt | 38–40 | 10.01.2002 | *keine Angabe* |
 | Art. 6<sup>sexies</sup> | eingefügt | 38–40 | 10.01.2002 | *keine Angabe* |
 | Art. 8, Abs. 1 | geändert | 33–56 | 18.06.1998 | *keine Angabe* |
 | Art. 8, Abs. 2 | geändert | 33–56 | 18.06.1998 | *keine Angabe* |
 | Art. 9 | geändert | 38–40 | 10.01.2002 | *keine Angabe* |
+| Art. 9, Abs. 2 | aufgehoben | 2015-052 | 28.01.2014 | 01.08.2015 |
 | Art. 10 | geändert | 38–40 | 10.01.2002 | *keine Angabe* |
+| Art. 11<sup>bis</sup> | eingefügt | 2015-052 | 28.01.2014 | 01.08.2015 |
 | Art. 13 | aufgehoben | 38–40 | 10.01.2002 | *keine Angabe* |
 | Art. 14 | aufgehoben | 38–40 | 10.01.2002 | *keine Angabe* |
 | Art. 18 | geändert | 38–40 | 10.01.2002 | *keine Angabe* |
@@ -250,6 +267,7 @@ nGS 5, 533
 | Art. 21, Abs. 1 | geändert | 33–56 | 18.06.1998 | *keine Angabe* |
 | Art. 24, Abs. 1 | geändert | 33–56 | 18.06.1998 | *keine Angabe* |
 | Art. 25, Abs. 1 | geändert | 33–56 | 18.06.1998 | *keine Angabe* |
+| Art. 26 | eingefügt | 2015-052 | 28.01.2014 | 01.08.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -280,16 +298,21 @@ nGS 5, 533
 | 10.01.2002 | *keine Angabe* | Art. 14 | aufgehoben | 38–40 |
 | 10.01.2002 | *keine Angabe* | Art. 18 | geändert | 38–40 |
 | 10.01.2002 | *keine Angabe* | Art. 19 | geändert | 38–40 |
+| 28.01.2014 | 01.08.2015 | Art. 6<sup>bis</sup>, Abs. 2 | eingefügt | 2015-052 |
+| 28.01.2014 | 01.08.2015 | Art. 6<sup>ter</sup>, Abs. 2 | eingefügt | 2015-052 |
+| 28.01.2014 | 01.08.2015 | Art. 6<sup>quater</sup>, Abs. 1, b) | geändert | 2015-052 |
+| 28.01.2014 | 01.08.2015 | Art. 9, Abs. 2 | aufgehoben | 2015-052 |
+| 28.01.2014 | 01.08.2015 | Art. 11<sup>bis</sup> | eingefügt | 2015-052 |
+| 28.01.2014 | 01.08.2015 | Art. 26 | eingefügt | 2015-052 |
 
 [^1]: ABl 1967, 1512.
 [^2]: nGS 2, 101.
 [^3]: nGS 5, 204.
 [^4]: SR 416.0. Siehe auch eidg VV zum BG über die Gewährung von Beiträgen an die Aufwendungen der Kantone für Stipendien vom 9. Juli 1956, SR 416.01; Art. 79 der eidgV über die landwirtschaftliche Berufsbildung vom 13. Dezember 1993, SR 915.1; Art. 19 der eidgV über die hauswirtschaftliche Ausbildung und über die Berufsbildung der Bäuerin vom 27. November 1989, SR 915.2; Art. 30 der eidgV I zum BG über die Arbeitsvermittlung vom 16. Januar 1991, SR 823.111.
 [^5]: Abgekürzt StipG. nGS 5, 533; nGS 13–22; nGS 18–29. Vom Grossen Rat erlassen am 23. Oktober 1968; nach unbenützter Referendumsfrist rechtsgültig geworden am 3. Dezember 1968; in Vollzug ab 1. April 1969 (Sommersemester 1969).
-[^6]: Eingefügt durch II. NG.
-[^7]: Stipendienverordnung, sGS 211.51.
-[^8]: Erziehungsdepartement; Art. 23 Bst. a und d GeschR, sGS 141.3.
-[^9]: Erziehungsdepartement; Art. 23 lit. a und d GeschR, sGS 141.3.
-[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^11]: Stipendienverordnung, sGS 211.51.
-[^12]: nGS 38–40.
+[^6]: Stipendienverordnung, sGS 211.51.
+[^7]: Erziehungsdepartement; Art. 23 Bst. a und d GeschR, sGS 141.3.
+[^8]: Erziehungsdepartement; Art. 23 lit. a und d GeschR, sGS 141.3.
+[^9]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^10]: Stipendienverordnung, sGS 211.51.
+[^11]: nGS 38–40.
