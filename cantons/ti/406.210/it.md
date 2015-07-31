@@ -1,171 +1,319 @@
 ---
 jurisdiction: "TI"
 number: "406.210"
-title: "Regolamento concernente il finanziamento dei corsi di aggiornamento dei docenti"
+title: "Regolamento sulla formazione continua dei docenti"
 lang: "it"
-version: "2008-05-09"
-source: "https://www.lexfind.ch/tolv/129301/it"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/129302/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23019"
 format: "pdf"
 ---
 
 5.1.4.3.2
 Regolamento
-concernente il finanziamento dei corsi di
-aggiornamento dei docenti
-(del 15 aprile 1992)
+sulla formazione continua dei docenti
+(del 9 giugno 2015)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la Legge concernente l’aggiornamento dei docenti, del 19 giugno 1990, e il
-Regolamento concernente le indennità ai dipendenti dello Stato e agli altri rappresentanti in organi
-1
-cantonali, del 5 febbraio 1997;
+vista la legge sulla formazione continua dei docenti del 19 giugno 1990,
+
 decreta:
-TITOLO I
-Docenti delle scuole cantonali
-Corsi obbligatori organizzati dal Cantone
-1Le spese di partecipazione all’aggiornamento obbligatorio organizzato dal Cantone, o
+
+Capitolo primo
+Principi generali
+Dipartimento competente
+1Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento) è
 Art. 1
-da enti riconosciuti dal Dipartimento dell’educazione della cultura e dello sport, sono interamente a
-carico del Cantone; ai partecipanti sono rimborsate le spese di viaggio secondo i seguenti criteri:
-nel Cantone: utilizzazione dei mezzi di trasporto pubblici (biglietto ferroviario IIa classe);
-2
-fuori Cantone e all’estero: biglietto ferroviario Ia classe.
-2Per i pasti e per il pernottamento, qualora non fossero organizzati dal Cantone, valgono le
-indennità previste dal Regolamento concernente le indennità ai dipendenti dello Stato del 5
-3
-febbraio 1997.
-Corsi facoltativi organizzati dal Cantone
-1Le spese per l’aggiornamento facoltativo organizzato dal Cantone (uffici dipartimentali,
+competente per l’attuazione della legge sulla formazione continua dei docenti del 19 giugno 1990
+e del presente regolamento.
+2Gli uffici dipartimentali ai sensi del presente regolamento sono:
+a) l’Ufficio delle scuole comunali per le scuole dell’infanzia e le scuole elementari;
+b) l’Ufficio dell’insegnamento medio per le scuole medie;
+c) l’Ufficio dell’insegnamento medio superiore per le scuole medie superiori;
+d) l’Ufficio della pedagogia speciale per le scuole speciali;
+e) l’Ufficio della formazione industriale, agraria, artigianale e artistica per le scuole professionali
+tecniche, agrarie e artistiche;
+f) l’Ufficio della formazione commerciale e dei servizi per le scuole professionali commerciali;
+g) l’Ufficio della formazione sanitaria e sociale per le scuole professionali sociosanitarie;
+h) l’Ufficio della formazione continua e dell’innovazione per l’istituto della formazione continua.
+Organizzazione e finanziamento delle attività
+1Le attività di formazione continua sono di regola organizzate o promosse:
 Art. 2
-istituti previsti dalla Legge concernente l’aggiornamento dei docenti) sono, di regola, a carico del
-Cantone; non sono rimborsate le spese di viaggio e le indennità per pasti e pernottamenti per corsi
-4
-organizzati nel Cantone.
-2In casi particolari il Cantone può prelevare una tassa d’iscrizione.
-Corsi facoltativi organizzati da enti diversi
-1Le spese di partecipazione all’aggiornamento facoltativo organizzato da enti diversi nel
+a) dal Dipartimento o dai suoi uffici;
+b) dal Dipartimento o dai suoi uffici in collaborazione con enti esterni o istituti di formazione dei
+docenti riconosciuti sotto la responsabilità del Dipartimento;
+c) da enti esterni e istituti di formazione dei docenti riconosciuti sotto la loro responsabilità;
+d) da gruppi di istituti scolastici o di docenti, rispettivamente da singoli istituti scolastici o docenti.
+2Le attività di cui al cpv. 1 lett. a) e b) sono finanziate dal Cantone nel quadro della gestione
+ordinaria.
+3Le attività organizzate dagli istituti di formazione dei docenti riconosciuti (Dipartimento formazione
+e apprendimento della Scuola universitaria professionale della Svizzera italiana e Istituto
+universitario federale per la formazione professionale) sono finanziate dal Cantone tramite
+specifici accordi.
+4Le attività riconosciute promosse da gruppi di istituti scolastici o di docenti, rispettivamente da
+singoli istituti scolastici o docenti, sono finanziate dal Cantone nel quadro della gestione ordinaria.
+5Le attività promosse da enti esterni, rispettivamente dagli istituti di formazione dei docenti
+riconosciuti al di fuori di quanto previsto al cpv. 3 se riconosciute, danno luogo al finanziamento
+della frequenza secondo le modalità definite al capitolo quarto.
+6Nella misura in cui le attività sono anche indirizzate ai docenti delle scuole comunali i Comuni e i
+consorzi collaborano con il Cantone, segnatamente agevolando la frequenza dei docenti e
+mettendo a disposizione gli spazi richiesti.
+
+Capitolo secondo
+Pianificazione quadriennale
+Documenti ufficiali
+1Il Dipartimento elabora ogni quattro anni:
 Art. 3
-Cantone o fuori Cantone sono a carico dei partecipanti.
-2Ai partecipanti autorizzati dal Dipartimento sono concessi sussidi:
-a. sulle spese per pasti e per pernottamenti fuori Cantone esposte in base ai criteri indicati all’art.
-1, e sulla tassa d’iscrizione, in base alle seguenti percentuali:
-interesse professionale
-fuori tempo in tempo di scuola
-del corso a giudizio del
-di scuola
-Dipartimento
-basso
-20%
-non autorizzato
-medio
-40%
-20%
-alto
-70%
-50%
-b. sulle spese di viaggio per i corsi fuori Cantone: rimborso della spesa effettiva sopportata in
-5
-base ai criteri indicati all’art. 1 fino a un massimo di fr. 300.-.
-3Il numero massimo di giorni di corsi sussidiati in un biennio è così stabilito:
-20 giorni fuori del tempo di scuola: nel caso di corsi di durata superiore a 10 giorni il sussidio è
-dimezzato a partire dall’11° giorno di corso;
-10 giorni in tempo di scuola.
-1
 
-Ingresso modificato dal R 5.8.1997; in vigore con l’anno scolastico 1997/98 - BU 1997, 428.
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 377; precedente modifica: BU
-2002, 195.
-3
-Cpv. modificato dal R 6.5.2008; in vigore dal 9.5.2008 - BU 2008, 236; precedenti modifiche: BU 1997,
-428; BU 2003, 421.
-4
-Cpv. modificato dal R 5.8.1997; in vigore con l’anno scolastico 1997/98 - BU 1997, 428.
-5
-Cpv. modificato dal R 5.8.1997; in vigore con l’anno scolastico 1997/98 - BU 1997, 428.
-2
+a)
 
-1
-
-4Con l’indicazione “in tempo di scuola” s’ intende il periodo di 36,5 settimane di scuola previste dal
-
-calendario scolastico, limitate ai giorni dal lunedì al venerdì, indipendentemente dall’orario
-personale del partecipante.
-5L’autorizzazione e la concessione dei sussidi di cui al cpv. 2 sono subordinate ai crediti stanziati
-per finanziare l’aggiornamento dei docenti. La priorità è data all’aggiornamento fuori del tempo di
-scuola.
-TITOLO II
-Docenti delle scuole comunali
-Indennità e sussidio ai docenti delle scuole comunali
-1Per i docenti delle scuole comunali valgono le indennità e le condizioni di
+il documento di indirizzo della formazione continua dei docenti delle scuole di ogni ordine e
+grado;
+b) la pianificazione delle attività di formazione continua dei docenti delle scuole di ogni ordine e
+grado.
+2Il documento di indirizzo comprende la descrizione per schede degli ambiti nei quali dovranno
+essere sviluppate attività di formazione continua nel corso del quadriennio, le priorità e gli obiettivi
+da raggiungere. Le schede sono aggiornate ogni anno.
+3La pianificazione delle attività comprende un programma di massima quadriennale e le modalità
+organizzative e finanziarie. Le attività di formazione organizzate dal Dipartimento devono iscriversi
+nell’ambito del documento di indirizzo.
+Adozione, pubblicazione e monitoraggio
+1I documenti ufficiali di cui all’art. 3 sono approvati dal Dipartimento dopo consultazione
 Art. 4
-sussidiamento stabilite dal presente regolamento per i docenti cantonali.
-2L’autorizzazione da parte dell’autorità di nomina alla frequenza di corsi di aggiornamento implica il
-riconoscimento per i docenti delle indennità e dei sussidi stabiliti dal presente regolamento.
-3Le spese di sussidiamento spettano ai comuni, rispettivamente ai consorzi, riservati i casi previsti
-dagli art. 1 e 2 del presente regolamento.
-4Il Cantone partecipa alle spese di sussidiamento sopportate dai comuni e dai consorzi nella
-misura stabilita dall’art. 20 della Legge concernente l’aggiornamento dei docenti.
-TITOLO III
-Docenti delle scuole private
-Corsi obbligatori organizzati dal Cantone
-1Le spese di partecipazione all’aggiornamento obbligatorio organizzato dal Cantone
+degli organi scolastici e delle associazioni rappresentative del corpo insegnante.
+2Il Dipartimento ne cura la pubblicazione e l’aggiornamento costante.
+3Il Dipartimento vigila sull’attuazione delle attività di formazione continua inserite nella
+pianificazione e redige un rapporto annuale all’indirizzo del Consiglio di Stato.
+
+Capitolo terzo
+Pianificazione quadriennale
+Principi
+1Ogni docente è tenuto a seguire delle attività di formazione continua riconosciute per
 Art. 5
-(uffici dipartimentali, istituti previsti dalla Legge concernente l’aggiornamento dei docenti) dei
-docenti delle scuole private parificate dell’obbligo sono interamente a carico dei partecipanti.
-2Le spese di organizzazione sono a carico del Cantone, il quale non preleva tasse d’iscrizione.
-Corsi facoltativi organizzati dal Cantone
-1Le spese di partecipazione all’aggiornamento facoltativo organizzato dal Cantone
+almeno 8 giornate complessive nell’arco di un quadriennio. Esse comprendono sia le attività
+obbligatorie, sia quelle facoltative.
+2Nel caso in cui il docente abbia già svolto 8 o più giornate di formazione continua obbligatoria, gli
+uffici dipartimentali competenti possono autorizzarlo a seguire fino a 2 ulteriori giornate facoltative
+alle stesse condizioni di cui all’art. 8 cpv. 1.
+3Ogni docente è tenuto a documentare le attività di formazione continua riconosciute. Se lo
+desidera può documentare anche le attività personali.
+Modalità di documentazione e colloquio
+1Al termine di un’attività di formazione continua ogni docente aggiorna la propria
 Art. 6
-(uffici dipartimentali, istituti previsti dalla Legge concernente l’aggiornamento dei docenti) dei
-docenti delle scuole private, parificate e non, sono interamente a carico dei partecipanti.
-2Le spese di organizzazione sono a carico del Cantone.
-3In casi particolari il Cantone può prelevare una tassa d’iscrizione.
-TITOLO IV
-Autorizzazione e rimborso spese
-Presentazione della domanda
-1L’autorizzazione a partecipare ai corsi facoltativi di cui all’art. 3 deve essere chiesta dai
+scheda elettronica tramite Internet.
+2Ogni quattro anni il docente redige un rapporto scritto sulle attività di formazione continua
+riconosciute che ha seguito, come pure sulle sue aspettative future. Il rapporto viene inviato al
+direttore dell’istituto in cui ha la sede di servizio e, ove presente, anche all’esperto di materia o
+all’ispettorato; esso fa parte del suo dossier personale.
+3Il rapporto può essere oggetto di un colloquio, richiesto sia dal docente sia dai destinatari del
+rapporto.
+
+Capitolo quarto
+Riconoscimento, finanziamento della frequenza, rimborsi e supplenze
+Sezione 1
+Attività di formazione continua riconosciute
+Definizioni
+1Le attività di formazione continua inserite nella pianificazione e quelle organizzate
 Art. 7
-docenti delle scuole cantonali e comunali per il tramite dell’apposito formulario, ottenibile presso la
-Sezione amministrativa del Dipartimento, le direzioni o gli ispettorati scolastici.
-2La domanda, corredata del preventivo di spesa, deve essere presentata al competente ufficio
-dell’insegnamento, per la via di servizio, con almeno un mese di anticipo, salvo eccezioni motivate.
-Preavvisi
-1La domanda di partecipazione è preavvisata:
+dagli istituti di formazione dei docenti riconosciuti e finanziate tramite convenzioni sono
+considerate attività riconosciute.
+2Le altre, segnatamente quelle promosse da enti esterni, da gruppi di istituti scolastici o di docenti,
+da singoli istituti scolastici o docenti, rispettivamente dagli istituti di formazione dei docenti
+riconosciuti al di fuori di quanto previsto all’art. 2 cpv. 2, vengono riconosciute dagli uffici
+dipartimentali sulla base della loro qualità e pertinenza. Per il riconoscimento il Dipartimento
+istituisce una procedura.
+3Le attività di formazione continua riconosciute possono essere obbligatorie o facoltative; queste
+ultime sono scelte liberamente dai docenti.
+
+4Le attività di formazione continua non riconosciute sono considerate personali e di principio
+
+esulano da questo regolamento.
+
+Sezione 2
+Docenti cantonali
+Attività riconosciute obbligatorie e facoltative
+1Per le attività di formazione continua obbligatorie, come pure per quelle facoltative
 Art. 8
-a) in prima istanza
-dall’ispettore di circondario per le scuole dell’infanzia, le scuole elementari e le scuole speciali;
-dal direttore dell’istituto per le altre scuole cantonali;
-b) in seconda istanza
-dal competente ufficio (scuole comunali, insegnamento medio, insegnamento medio
-superiore, educazione speciale e insegnamento professionale), che valuta l’interesse
-6
-professionale del corso.
-2Per i docenti cantonali e comunali l’autorizzazione spetta all’autorità di nomina; per i docenti
-comunali l’autorizzazione è subordinata al preavviso favorevole del Dipartimento.
-Rapporto e rimborso spese
-1I partecipanti ai corsi facoltativi riconosciuti dal Dipartimento e organizzati da enti
+considerate nel quadro del quantitativo minimo, le spese di partecipazione sono interamente a
+carico del Cantone. Ai partecipanti sono rimborsate:
+a
+a) le spese di viaggio con i mezzi pubblici pari al costo dei biglietti di 2 classe per le attività nel
+a
+Cantone e di 1 classe per le attività fuori Cantone e all’estero;
+b) le spese di pasto e pernottamento, qualora non fossero incluse nell’organizzazione
+dell’attività, secondo quanto disposto dal regolamento concernente le indennità ai dipendenti
+dello Stato del 27 settembre 2011.
+2Per le altre attività facoltative, le spese di partecipazione sono a carico del Cantone se esse sono
+organizzate dal Dipartimento, dagli uffici dipartimentali o dagli istituti di formazione dei docenti
+riconosciuti. In casi particolari il Dipartimento può richiedere una partecipazione alle spese.
+3Per le attività di cui al cpv. 2 organizzate da enti esterni, esse possono essere sostenute con i
+contributi sulla tassa d’iscrizione e sulle spese per pasti e per pernottamenti fuori Cantone di cui al
+cpv. 1 lett. b) in base alle seguenti percentuali:
+interesse professionale
+del corso a giudizio del
+Dipartimento
+Basso
+Medio
+Alto
+
+fuori dal tempo
+di scuola
+
+durante il tempo di
+scuola
+
+20%
+40%
+70%
+
+non autorizzato
+20%
+50%
+
+4Per le attività di cui al cpv. 3 le spese di viaggio all’interno del Cantone non sono riconosciute,
+
+mentre per le attività fuori Cantone vale il principio di cui al cpv. 1 lett. a) fino ad un massimo di fr.
+400.–.
+5Il numero massimo di giornate di attività riconosciute che possono beneficiare di un contributo nel
+corso di un quadriennio, salvo autorizzazioni eccezionali, è così stabilito:
+a) 40 giorni fuori dal tempo di scuola (orario di insegnamento e degli oneri di istituto che il
+docente è obbligato ad ottemperare);
+b) 20 giorni durante il tempo di scuola.
+6La concessione di un contributo ai sensi dei capoversi precedenti è decisa nel quadro
+dell’autorizzazione alla frequenza di cui all’art. 11.
+
+Sezione 3
+Docenti comunali
+Principio
+1Ai docenti delle scuole comunali si applicano per analogia le disposizioni valide per i
 Art. 9
-diversi sono tenuti a presentare un rapporto al competente ufficio dell’insegnamento. Il rapporto
-6
+docenti cantonali.
+2L’autorizzazione alla frequenza delle attività di cui all’art. 8 implica il riconoscimento per i docenti
+delle indennità e dei contributi stabiliti dal presente regolamento.
+3Le spese per i contributi sono a carico dei Comuni e dei Consorzi, riservate quelle a carico del
+Cantone di cui all’art. 8 cpv. 1 e 2.
+4Il Cantone partecipa alle spese sopportate dai Comuni e dai Consorzi nella misura stabilita dalla
+legge.
 
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 377.
-
-2
-
-deve contenere una descrizione del corso e, se del caso, una riflessione sulle possibilità di
-applicazione didattica nelle rispettive scuole.
-2Il rapporto è da aggiungere al resoconto finanziario steso sull’apposito formulario.
-3Il versamento del sussidio è preavvisato dal competente ufficio dell’insegnamento all’autorità di
-nomina.
-TITOLO V
-Disposizioni finali
-Pubblicazione ed entrata in vigore
+Sezione 4
+Docenti delle scuole private
+Principio
 Art. 10
-Il presente regolamento abroga la ris. gov. n. 3962 del 19 aprile 1977 nonché tutte le
-precedenti disposizioni contrarie o incompatibili. Esso è pubblicato nel Bollettino ufficiale delle leggi
-e degli atti esecutivi ed entra in vigore con il 1° giugno 1992.
 
-Pubblicato nel BU 1992, 144 e 165.
+1Ai docenti delle scuole private parificate si applicano le disposizioni dell’art. 5.
 
-3
+2Le spese di partecipazione alle attività riconosciute da parte dei docenti delle scuole private sono
+
+interamente a carico dei partecipanti.
+3Le spese di organizzazione delle attività obbligatorie organizzate dal Dipartimento sono a carico
+del Cantone, il quale non preleva tasse d’iscrizione.
+
+Sezione 5
+Procedura
+Richiesta di autorizzazione alla frequenza
+1L’autorizzazione alla frequenza delle attività facoltative di cui all’art. 8 deve essere
+Art. 11
+chiesta dai docenti delle scuole cantonali e comunali per il tramite dell’apposito formulario.
+2La richiesta, corredata del preventivo di spesa, deve essere presentata almeno un mese prima
+dell’inizio dell’attività, salvo eccezioni motivate.
+Preavviso e decisione
+1La richiesta di autorizzazione alla frequenza è preavvisata dal direttore dell’istituto
+Art. 12
+scolastico. La priorità è data alle attività fuori dal tempo di scuola.
+2La decisione sull’autorizzazione spetta per i docenti cantonali agli uffici dipartimentali e per i
+docenti comunali al Municipio.
+Modalità del rimborso spese
+1Il rimborso delle spese è subordinato alla consegna da parte del docente di un
+Art. 13
+rapporto di sintesi del contenuto del corso accompagnato da un consuntivo delle spese.
+2Il versamento del contributo è preavvisato dal competente ufficio dipartimentale.
+Supplenze cantonali e comunali
+Art. 14
+Le assenze occasionate dalla partecipazione ad attività riconosciute fino al
+raggiungimento del minimo di cui all’art. 5 cpv. 1 sono coperte da supplenze esterne, così come
+quelle occasionate dalla partecipazione ad attività obbligatorie.
+
+Capitolo quinto
+Congedo di formazione
+Limiti
+1Il congedo di formazione o ricerca è accordato annualmente a un numero limitato di
+Art. 15
+docenti delle scuole cantonali e comunali che soddisfano i requisiti stabiliti dalla legge.
+2Il numero dei congedi messi a disposizione, equivalenti ad altrettanti posti d’insegnamento a
+orario completo, è deciso annualmente in base ai crediti stanziati dal Gran Consiglio in sede di
+preventivo.
+
+Durata
+1Il congedo di formazione o ricerca ha, di regola, la durata di un anno scolastico ed è
+Art. 16
+concesso nella misura del rapporto di nomina del richiedente.
+2In casi motivati esso può essere ripartito su due anni scolastici continui.
+3Il congedo di formazione o ricerca può anche essere concesso nella forma della riduzione
+parziale dell’onere di lavoro definito dal rapporto di nomina.
+Richieste
+1Le richieste di congedo devono essere presentate tramite l’apposito formulario.
+Art. 17
+2Esse devono essere obbligatoriamente accompagnate da un piano di lavoro che indichi:
+a) il campo tematico scelto e il progetto particolareggiato della formazione o della ricerca
+prevista, con l’indicazione delle consulenze (persone o istituti) a cui si intende far capo;
+b) gli obiettivi pedagogici, disciplinari o interdisciplinari perseguiti;
+c) la relazione tra le attività previste e le possibili applicazioni didattiche.
+3Le richieste devono essere inoltrate all’ufficio dipartimentale competente.
+Termini
+1Le richieste devono essere presentate almeno un anno prima dell’inizio del congedo,
+Art. 18
+in ogni caso entro il 31 agosto.
+
+2Le richieste inoltrate dopo questa data sono escluse d’ufficio, come pure le richieste incomplete.
+
+Esame delle richieste e decisione
+1Le richieste sono esaminate e preavvisate dalla Commissione cantonale prevista
+Art. 19
+dall’art. 18 della legge, viste le osservazioni degli uffici dipartimentali.
+2La Commissione, composta di rappresentanti del Dipartimento, delle associazioni rappresentative
+del corpo insegnante e di docenti universitari, può avvalersi della consulenza di esperti.
+3Le decisioni sulla concessione dei congedi, che spettano alle autorità di nomina, sono
+comunicate di regola entro la fine del mese di marzo. Per i docenti comunali il Consiglio di Stato
+esprime all’autorità di nomina comunale il proprio parere in merito.
+Rendiconto
+1I beneficiari di un congedo di formazione o ricerca sono tenuti a:
+Art. 20
+a) presentare semestralmente un rapporto intermedio sull’attività svolta all’ufficio dipartimentale;
+b) presentare il rapporto finale di cui all’art. 15 lett. f) della legge;
+c) presentare l’esito degli approfondimenti svolti nel quadro del congedo a docenti ed altri
+interessati di cui all’art. 15 lett. g) della legge secondo modalità definite dall’ufficio
+dipartimentale, segnatamente nel quadro di attività di formazione continua.
+2Il Dipartimento si riserva di procedere alla diffusione dei risultati conseguiti.
+Pubblicazione e proprietà intellettuale
+1La pubblicazione privata di un lavoro sull’oggetto del congedo di formazione o ricerca
+Art. 21
+è sottoposta ad autorizzazione da parte dell’autorità di nomina.
+2La proprietà intellettuale è definita all’art. 31 cpv. 1 lett. a) della legge sull’ordinamento degli
+impiegati dello Stato e dei docenti del 15 marzo 1995.
+
+Capitolo sesto
+Trasferimento temporaneo con finalità di formazione continua
+Principi
+1Le richieste di trasferimento temporaneo con finalità di formazione continua devono
+Art. 22
+essere presentate tramite l’apposito formulario all’ufficio dipartimentale competente di regola entro
+il 31 agosto dell’anno precedente il trasferimento. Esse devono specificare le motivazioni e le
+ricadute sull’attività professionale.
+2Il trasferimento temporaneo ha una durata massima di 3 anni e non rientra nel conteggio degli
+anni di congedo non pagato definito all’art. 50 della legge sull’ordinamento degli impiegati dello
+Stato e dei docenti del 15 marzo 1995.
+
+Capitolo settimo
+Disposizioni finali
+Abrogazioni
+1Il regolamento concernente il finanziamento dei corsi di aggiornamento dei docenti del
+Art. 23
+15 aprile 1992 è abrogato.
+2Il regolamento concernente la concessione dei congedi di aggiornamento per i docenti cantonali
+e comunali del 28 gennaio 1992 è abrogato.
+Entrata in vigore
+Art. 24
+Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+ed entra in vigore il 1° agosto 2015.
+
+Pubblicato nel BU 2015, 297.
