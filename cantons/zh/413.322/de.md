@@ -1,357 +1,200 @@
 ---
 jurisdiction: "ZH"
 number: "413.322"
-title: "Reglement über das Absenzenwesen und die Disziplinarordnung an den Berufsfach- und Berufsmaturitätsschulen sowie an Schulen, die Berufsvorbereitungsjahre anbieten"
+title: "Disziplinarreglement Berufsbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124699/de"
+version: "2015-08-01"
+source: "https://zh.odat.ch/cc/413.322-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22381"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Disziplinarreglement
-
-413.322
-
-Reglement
-über das Absenzenwesen und die Disziplinarordnung
-an den Berufsfach- und Berufsmaturitätsschulen sowie
-an Schulen, die Berufsvorbereitungsjahre anbieten
-(Disziplinarreglement)11
-(vom 4. Oktober 2004)1
-Die Bildungsdirektion verfügt:
-
-I. Allgemeines
-§ 1.11 1 Dieses Reglement regelt das Absenzenwesen und die Dis- Geltungsbereich
-ziplinarordnung an den kantonalen Berufsfach- und Berufsmaturitätsschulen, den staatsbeitragsberechtigten Berufsfachschulen mit
-nicht staatlicher Trägerschaft sowie den Schulen, die Berufsvorbereitungsjahre gemäss § 6 EG BBG3 anbieten.
-2 Dem Reglement unterstehen:
-a. Lernende, die den obligatorischen Unterricht, den Berufsmaturitätsunterricht, Freikurse oder Stützkurse besuchen,
-b. Berufsleute, die sich ausserhalb eines Lehrverhältnisses an einer
-Berufsfachschule auf die Lehrabschlussprüfung vorbereiten,
-c. Personen, die nach Abschluss einer beruflichen Grundbildung die
-Berufsmaturitätsschule besuchen, sowie
-d. Personen, die ein Berufsvorbereitungsjahr gemäss § 6 EG BBG3
-besuchen.
-3 Die Disziplinargewalt steht den in diesem Disziplinarreglement
-genannten Instanzen zu.
-4 Die Regelungen dieses Disziplinarreglements, die den Lehrbetrieb betreffen, sind sinngemäss auf Vorlehrbetriebe anwendbar.
-§ 2. 1 Lernende sind gemäss Art. 21 Abs. 3 des Berufsbildungs- Pflicht zum
-gesetzes8 verpflichtet, den Unterricht nach Massgabe des für ihren Besuch des
-Beruf geltenden Lehrplanes vom Beginn der Probezeit an regelmässig Unterrichts
-zu besuchen und die Anordnungen der Schule zu befolgen.
-2 Der Lehrbetrieb hat die Lernenden zum Besuch des obligatorischen Unterrichts anzuhalten und ihnen die hiefür notwendige Zeit
-freizugeben. Lernende, die in Betrieb und Schule die Voraussetzungen
-erfüllen, können die Berufsmaturitätsschule oder Freikurse besuchen.
-
-1. 1. 11 - 71
-
-1
-
-413.322
-
-Disziplinarreglement
-
-3 Personen, die ein Berufsvorbereitungsjahr absolvieren, sind verpflichtet, den Unterricht nach Massgabe der Schulordnung zu besuchen
-und die Anordnungen der Schule zu befolgen.10
-
-Rechtliches
-Gehör
-
-§ 3. Lernende, über die eine Disziplinarmassnahme verhängt
-werden soll, sind vorgängig anzuhören.
-
-II. Absenzenwesen
-Absenzen
-
-§ 4. 1 Das Fernbleiben von Unterrichtsstunden sowie das Zuspätkommen und das vorzeitige Verlassen des Unterrichts gelten als
-Absenzen.
-2 Als unentschuldigt gilt jede Absenz, die nicht vorher bewilligt
-oder spätestens innert 4 Wochen ausreichend begründet wird.
-
-Entschuldigungsgründe
-
-§ 5. Als Entschuldigungsgründe gelten:
-a. Krankheit, Unfall, aussergewöhnliche Ereignisse in der Familie der
-Lernenden,
-b. geschäftliche Inanspruchnahme bei ausserordentlichen Ereignissen zur Abwendung von bedeutendem Schaden, soweit das übrige
-Personal für den gleichen Zweck in Anspruch genommen wird;
-auswärtige Berufsarbeit, sofern sie für die Ausbildung unumgänglich ist, der Schulbesuch nicht zugemutet werden kann und sich die
-Absenz vom Unterricht verantworten lässt,
-c. ausserhalb des Einflussbereichs der Lernenden liegende Ereignisse
-wie z.B. Zugsverspätungen,
-d. Militär-, ziviler Ersatz-, Zivilschutz- und Feuerwehrdienst,
-e. für Lernende nichtchristlicher Konfession die hohen Feiertage
-ihrer Religion,
-f. Ferien, die aus zwingenden Gründen nicht während der Schulferien bezogen werden können,
-g. die Teilnahme an Bildungslagern der Lehrbetriebe sowie an berufsbezogenen Branchenkursen der Berufsverbände, die theoretisches
-oder fachtechnisches Wissen vermitteln, das im berufskundlichen
-Unterricht nicht behandelt wird, während höchstens einer Schulwoche pro Jahr, in der Regel unmittelbar vor den Herbstferien,
-sofern diese Veranstaltungen aus zwingenden Gründen nicht während der Schulferien oder der Prüfungswochen durchgeführt werden können,
-
-2
-
-Disziplinarreglement
-
-413.322
-
-h. der Urlaub für ausserschulische Jugendarbeit gemäss Art. 329 e des
-Obligationenrechts (OR) vom 30. März 19116 und die Teilnahme
-an der fliegerischen Vorschulung,
-i. andere von der Schulleiterin oder vom Schulleiter im Einzelfall
-anerkannte besondere Umstände. Die Schulleiterin oder der Schulleiter kann den versäumten Unterricht vor- oder nachholen lassen.
-§ 6. 1 Die Entschuldigungsgesuche sind schriftlich mit Angabe Entschuldides Grundes der Absenz der Schulleitung einzureichen. Sie sind von gungsgesuche
-den Lernenden, vom Lehrbetrieb sowie von der Inhaberin oder vom
-Inhaber der elterlichen Sorge zu unterzeichnen.
-2 Bei voraussehbaren Absenzen ist ein Gesuch mindestens 14 Tage
-im Voraus einzureichen.
-§ 7. 1 Die Schulleiterin oder der Schulleiter kann Gesuche um Ablehnung
-Dispensation gemäss § 5 lit. b und f–i ablehnen, wenn die Absenz in
-das Semester vor der Lehrabschlussprüfung fällt, wenn bereits mehrere Absenzen im laufenden Schuljahr vorliegen oder bei schlechter
-Arbeitshaltung oder schwachen Leistungen der Lernenden.
-2 Ablehnungen erfolgen schriftlich mit Begründung und mit Rechtsmittelbelehrung.
-§ 8. 1 Jede Lehrperson führt eine Kontrolle mit den entschuldig- Absenzenkontrolle
-ten und unentschuldigten Absenzen.
-2 Bei unentschuldigten Absenzen wird festgehalten, durch wen
-diese verursacht worden sind.
-3 Die unentschuldigten Absenzen werden mit Beginn jedes Schuljahres neu gezählt.
-§ 9. Bei unentschuldigten Absenzen, für die der Lernende ver- Massnahmen
-antwortlich ist, kann die Schulleitung folgende Massnahmen treffen: bei Verantwortlichkeit des
-a. bei der ersten unentschuldigten Absenz: mündliche oder schrift- Lernenden
-liche Ermahnung,
-b. ab der zweiten unentschuldigten Absenz im obligatorischen Unterricht: schriftlicher Verweis,
-c. bei der zweiten unentschuldigten Absenz im Berufsmaturitätsschul-, Freifach- oder Stützkursunterricht: schriftlicher Verweis mit
-Androhung des Ausschlusses,
-d. bei der dritten unentschuldigten Absenz im Berufsmaturitätsschul-,
-Freifach- oder Stützkursunterricht: Ausschluss vom Besuch des
-Berufsmaturitätsschul-, Freifach- oder Stützkursunterrichts.
-
-1. 1. 11 - 71
-
-3
-
-413.322
-
-Disziplinarreglement
-
-Mitteilung
-
-§ 10. 1 Der schriftliche Verweis ist dem Lehrbetrieb, dem Lernenden und der Inhaberin oder dem Inhaber der elterlichen Sorge schriftlich mitzuteilen. Der Lehrbetrieb sendet den unterzeichneten Verweis
-unverzüglich der Schulleitung zurück.
-2 Der schriftliche Verweis mit Androhung des Ausschlusses vom
-Besuch des Berufsmaturitätsschul-, Freifach- oder Stützkursunterrichts sowie der Ausschluss ist dem Lehrbetrieb, dem Lernenden und
-der Inhaberin oder dem Inhaber der elterlichen Sorge schriftlich mitzuteilen.
-
-Massnahmen
-bei Verantwortlichkeit des
-Lehrbetriebs
-
-§ 11. Bei unentschuldigten Absenzen, für welche der Lehrbetrieb
-verantwortlich ist, kann die Schulleitung folgende Massnahmen treffen:
-a. Bei der ersten unentschuldigten Absenz: schriftliche Ermahnung,
-b. ab der zweiten unentschuldigten Absenz: schriftlicher Verweis,
-c. bei weiteren unentschuldigten Absenzen: schriftlicher Verweis mit
-Androhung des Antrages auf Widerruf der Bildungsbewilligung
-(Art. 11 Berufsbildungsverordnung9).
-
-Mitteilung
-
-§ 12. Der schrifliche Verweis ist dem Lernenden, der Inhaberin
-oder dem Inhaber der elterlichen Sorge sowie dem Mittelschul- und
-Berufsbildungsamt schriftlich mitzuteilen.
-
-Aufhebung des
-Lehrvertrages
-
-§ 13. Erfolgt trotz mehrfachen schriftlichen Verweisen keine Besserung, führt das Mittelschul- und Berufsbildungsamt eine Untersuchung durch. Es kann den Lehrvertrag aufheben (Art. 24 Abs. 5
-Berufsbildungsgesetz8) oder die Bildungsbewilligung widerrufen (Art. 11
-Abs. 1 Berufsbildungsverordnung9).
-
-III. Übriges Disziplinarwesen
-Verantwortlichkeit
-
-§ 14. 1 Lehrpersonen und Schulleitung sind für die Disziplin im
-Unterricht und an der Schule verantwortlich.
-2 Die Lehrpersonen protokollieren gravierende Vorkommnisse unverzüglich und melden diese der Abteilungsleiterin oder dem Abteilungsleiter bzw. der Schulleiterin oder dem Schulleiter.
-
-Konsum von
-Alkohol und
-psychoaktiven
-Substanzen
-
-§ 15. 1 Der Konsum von Alkohol und anderen psychoaktiven
-Substanzen ist vor und während des Unterrichts und anlässlich der
-weiteren Schulveranstaltungen verboten.
-2 Bei besonderen Veranstaltungen kann die zuständige Lehrperson
-den Konsum von Alkohol gestatten.
-
-4
-
-Disziplinarreglement
-
-413.322
-
-§ 16.12 Schulleitungsmitglieder, Lehrpersonen und Hausdienst- Vorläufige
-angestellte sind zur vorläufigen Festnahme gemäss Art. 218 StPO7 Festnahme
-befugt.
-§ 17.12 Schulleitungsmitglieder, Lehrpersonen und Hausdienst- Vorläufige
-angestellte sind im Schulhaus oder auf dem Schulareal zur vorläufigen Sicherstellung
-Sicherstellung, insbesondere von Waffen und Drogen, gemäss Art. 263
-Abs. 3 StPO7 berechtigt.
-§ 18. Gegen Lernende, die den Berufsfach- oder Berufsmaturi- Disziplinarmasstätsschulunterricht stören, die den Schulbetrieb beeinträchtigen, Lehr- nahmen
-Pflicht- oder
-personen oder Schulleitung verunglimpfen oder sonstwie gegen die im
-BerufsmittelDisziplinarordnung verstossen, können folgende Massnahmen ergrif- schulunterricht
-fen werden:
-a. durch die Lehrperson:
-– Ermahnung,
-– Wegweisung aus der Unterrichtsstunde,
-– Anzeige an die Abteilungsleiterin oder den Abteilungsleiter
-bzw. die Schulleiterin oder den Schulleiter;
-b. durch die Abteilungsleiterin oder den Abteilungsleiter bzw. die
-Schulleiterin oder den Schulleiter:
-– mündlicher oder schriftlicher Verweis,
-– Wegweisung vom Unterricht für einen halben oder einen ganzen Tag in die Lehrfirma,
-– schriftlicher Verweis und Androhung des Antrags auf Ausschluss vom Besuch des Berufsmaturitätsschulunterrichts;
-c. durch die Schulleiterin bzw. den Schulleiter
-– schriftlicher Verweis mit Antrag auf Aufhebung des Lehrvertrages im Sinne von Art. 24 Abs. 5 des Berufsbildungsgesetzes8
-an das Mittelschul- und Berufsbildungsamt,
-– Antrag auf Versetzung in eine andere Berufsfachschule,
-– Antrag auf Ausschluss vom Besuch des Berufsmaturitätsschulunterrichts,
-– Wegweisung von der Schule längstens bis zum Abschluss eines
-Strafverfahrens oder bis zum Entscheid über die Aufhebung
-des Lehrvertrages im Sinne von Art. 24 Abs. 5 des Berufsbildungsgesetzes8;
-
-1. 1. 11 - 71
-
-5
-
-413.322
-
-Disziplinarreglement
-
-d. durch das Mittelschul- und Berufsbildungsamt:
-– Verwarnung und Androhung der Aufhebung des Lehrvertrages,
-– Aufhebung des Lehrvertrages im Sinne von Art. 24 Abs. 5 des
-Berufsbildungsgesetzes8,
-– Versetzung in eine andere Berufsfachschule,
-– Ausschluss vom Besuch des Berufsmaturitätsschulunterrichts.
-Disziplinarmassnahmen im Freifach- oder Stützkursunterricht
-
-§ 19. Gegen Lernende, die den Freifach- oder Stützkursunterricht stören, können folgende Massnahmen ergriffen werden:
-a. durch die Lehrperson:
-– Ermahnung,
-– Wegweisung aus der Unterrichtsstunde,
-– Anzeige an die Schulleitung;
-b. durch die Schulleitung:
-– mündlicher oder schriftlicher Verweis,
-– Ausschluss vom Besuch des Freifach- oder Stützkursunterrichts.
-
-Disziplinarmassnahmen im
-Berufsvorbereitungsjahr
-
-§ 19 a.10 Gegen Absolventinnen und Absolventen eines Berufsvorbereitungsjahrs, welche die Schulpflicht verletzen oder sonstwie
-gegen die Disziplinarordnung verstossen, können folgende Massnahmen ergriffen werden:
-a. durch die Lehrperson:
-– Ermahnung,
-– Wegweisung aus der Unterrichtsstunde oder anderen schulischen Anlässen,
-– Anzeige an die Schulleitung;
-b. durch die Schulleitung:
-– Ermahnung in mündlicher und schriftlicher Form,
-– mündlicher oder schriftlicher Verweis,
-– vorübergehende Wegweisung vom Unterricht bis höchstens vier
-Wochen,
-– Ausschluss vom Berufsvorbereitungsjahr.
-
-Verstösse gegen
-§ 15 (Konsum
-von Alkohol
-und anderen
-psychoaktiven
-Substanzen)
-
-§ 20. 1 Bei Verstössen gegen das Verbot des Konsums von Alkohol
-und anderen psychoaktiven Substanzen gemäss § 15 treffen Lehrpersonen bzw. Schulleitung die erforderlichen pädagogischen Massnahmen gemäss den Richtlinien des Mittelschul- und Berufsbildungsamtes.
-
-6
-
-Disziplinarreglement
-
-413.322
-
-2 Lernende, die unter Einwirkung von Alkohol oder anderen nicht
-ärztlich verordneten psychoaktiven Substanzen stehen, können vom
-Unterricht ausgeschlossen werden. Es können weitere Disziplinarmassnahmen gemäss §§ 18–19 a ergriffen werden.11
-
-§ 21. Ist eine ordnungsgemässe Durchführung des Unterrichts Einstellung des
-nicht mehr gewährleistet, kann das Mittelschul- und Berufsbildungs- Unterrichts
-amt auf Antrag der Schulleiterin oder des Schulleiters den Unterricht
-an der Schule vorübergehend einstellen.
-§ 22. 1 Beim erstmaligen schriftlichen Verweis wird eine Staats- Gebühren
-gebühr von maximal Fr. 200 erhoben. Die Staatsgebühr für weitere
-Verweise sowie die Schreibgebühren werden nach Massgabe der
-Gebührenordnung für die Verwaltungsbehörden5 festgesetzt.
-2 Die nichtstaatlichen Berufsfachschulen und die Anbietenden der
-Berufsvorbereitungsjahre erheben eine analoge Gebühr für die entstandenen Umtriebe.11
-§ 23.11 1 Massnahmen gemäss § 18 Abs. 1 lit. b–d, § 19 lit. b oder Mitteilung
-§ 19 a lit. b werden der oder dem Lernenden, der Inhaberin oder dem
-Inhaber der elterlichen Sorge und dem Lehrbetrieb mitgeteilt.
-2 Anordnungen gemäss § 18 Abs. 1 lit. b werden, sofern sie von der
-Abteilungsleiterin oder vom Abteilungsleiter getroffen werden, der
-Schulleitung, solche gemäss § 18 Abs. 1 lit. c unverzüglich dem Mittelschul- und Berufsbildungsamt gemeldet.
-3 Der Ausschluss einer Person vom Berufsvorbereitungsjahr gemäss § 19 a lit. b wird der Gemeinde gemäss § 2 der Verordnung über
-die Berufsvorbereitungsjahre 2009/2010 und 2010/2011 vom 22. April
-20094 mitgeteilt.
-
-IV. Verwaltungsrechtspflege
-§ 24. Mit der Verfügung betreffend Wegweisung vom Unterricht Entzug der
-kann dem Lauf der Rekursfrist und der Einreichung des Rekurses die aufschiebenden
-aufschiebende Wirkung entzogen werden (§ 25 des Verwaltungsrechts- Wirkung
-pflegegesetzes vom 24. Mai 19592).
-§ 25.11
-
-Das Rechtsmittelverfahren richtet sich nach § 47 EG BBG3. Verfahren gegen
-Entscheide der
-Schulen und des
-Mittelschul- und
-Berufsbildungsamtes
-
-1. 1. 11 - 71
-
-7
-
-413.322
-
-Disziplinarreglement
-
-V. Schlussbestimmungen
-Vollzug
-
-§ 26. 1 Der Vollzug dieses Reglements obliegt den Schulleitungen. Das Mittelschul- und Berufsbildungsamt erlässt Weisungen und
-Formulare, die einen einheitlichen Vollzug sicherstellen.
-2 Der Inhalt dieses Reglements ist den Lernenden sowie den Lehrbetrieben in geeigneter Form bekannt zu geben.
-
-Inkrafttreten
-
-§ 27. Dieses Reglement tritt am 4. Oktober 2004 in Kraft. Auf den
-gleichen Zeitpunkt wird das Disziplinarreglement vom 29. September
-1995 aufgehoben.
-
-1
-
-OS 59, 365.
-LS 175.2.
-3 LS 413.31.
-4 LS 413.311.9.
-5 LS 682.
-6 SR 220.
-7 SR 312.0.
-8 SR 412.10.
-9 SR 412.101.
-10 Eingefügt durch Vfg. vom 14. August 2009 (OS 64, 541). In Kraft seit 17. August 2009.
-11 Fassung gemäss Vfg. vom 14. August 2009 (OS 64, 541). In Kraft seit 17. August 2009.
-12 Fassung gemäss RRB vom 3. November 2010 (OS 65, 798; ABl 2010, 2429). In
-Kraft seit 1. Januar 2011.
-2
-
-8
+Disziplinarreglement Berufsbildung
+
+(vom 5. März 2015)[^1][^2]
+
+Die Bildungsdirektion,
+
+gestützt auf § 20 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008 (EG BBG)[^3],
+
+verfügt:
+
+# A. Allgemeine Bestimmungen
+
+###### § 1 Geltungsbereich
+
+Dieses Reglement gilt für Lernende an:
+
+- a. einer kantonalen oder vom Kanton beauftragten Berufsfach- oder Berufsmaturitätsschule,
+- b. einer kantonalen Vollzeitschule oder Lehrwerkstätte oder einer vom Kanton gemäss § 22 EG BBG beauftragten Vollzeitschule oder Lehrwerkstätte.
+
+###### § 2 Vollzug
+
+<sup>1</sup> Der Vollzug dieses Reglements obliegt den Schulleitungen.
+
+<sup>2</sup> Weist dieses Reglement einen Entscheid der Schulleitung zu, so kann diese die Entscheidkompetenz an einzelne ihrer Mitglieder oder an Abteilungsleiterinnen und -leiter delegieren.
+
+# B. Absenzen
+
+###### § 3 Absenzen
+
+<sup>1</sup> Als Absenzen gelten das Fernbleiben vom Unterricht, das Zuspätkommen und das vorzeitige Verlassen des Unterrichts. Zum Unterricht gehören die obligatorischen und die von den Lernenden gewählten Fächer sowie die übrigen obligatorischen Schulveranstaltungen.
+
+<sup>2</sup> Als entschuldigt gilt jede Absenz, welche die Anforderungen gemäss §§ 4–8 erfüllt.
+
+###### § 4 Entschuldigungsgründe – a. Allgemeine
+
+<sup>1</sup> Als Entschuldigungsgründe gelten:
+
+- a. Krankheit, Unfall und aussergewöhnliche familiäre Ereignisse,
+- b. ausserhalb des Einflussbereichs der oder des Lernenden liegende Ereignisse wie Zugsverspätungen,
+- c. Militär-, ziviler Ersatz-, Zivilschutz- und Feuerwehrdienst,
+- d. hohe Feiertage oder besondere Anlässe religiöser oder konfessioneller Art,
+- e. Urlaub für ausserschulische Jugendarbeit gemäss Art. 329 e des Obligationenrechts vom 30. März 1911[^4] und die Teilnahme an der fliegerischen Vorschulung,
+- f. geschäftliche Inanspruchnahme nach den Voraussetzungen gemäss § 5,
+- g. Ferien, die aus zwingenden Gründen nicht während der Schulferien bezogen werden können,
+- h. Teilnahme an Bildungslagern der Lehrbetriebe und an berufsbezogenen Branchenkursen der Berufsverbände nach den Voraussetzungen gemäss § 6,
+- i. andere von der Schulleitung im Einzelfall anerkannte besondere Umstände.
+
+<sup>2</sup> Die Schulleitung kann Entschuldigungsgesuche gemäss Abs. 1 lit. e–h ablehnen, wenn eine oder mehrere der nachstehenden Voraussetzungen gegeben sind:
+
+- a. die Absenz fällt in das Semester vor der Lehrabschlussprüfung,
+- b. es liegen bereits mehrere Absenzen im laufenden Schuljahr vor,
+- c. ungenügende Leistung der oder des Lernenden.
+
+###### § 5 b. Geschäftliche Inanspruchnahme
+
+Die geschäftliche Inanspruchnahme gilt als Entschuldigungsgrund, wenn
+
+- a. bei ausserordentlichen Ereignissen ein bedeutender Schaden abgewendet und das übrige Personal für den gleichen Zweck in Anspruch genommen wird, oder
+- b. die auswärtige Berufsarbeit für die Ausbildung unumgänglich ist, der Schulbesuch nicht zugemutet werden kann, insbesondere weil die auswärtige Berufsarbeit zu weit von der Schule entfernt ist, und die oder der Lernende den versäumten Unterricht nacharbeiten kann.
+
+###### § 6 c. Teilnahme an Bildungslagern
+
+Die Teilnahme an Bildungslagern der Lehrbetriebe und an berufsbezogenen Branchenkursen der Berufsverbände gilt bis zu einer Schulwoche pro Jahr als Entschuldigungsgrund, wenn
+
+- a. theoretisches oder fachtechnisches Wissen vermittelt wird, das im berufskundlichen Unterricht nicht behandelt wird, und
+- b. diese Veranstaltungen aus zwingenden Gründen nicht während der Schulferien oder der Prüfungswochen durchgeführt werden können.
+
+###### § 7 Entschuldigungsgesuch – a. Form
+
+<sup>1</sup> Das Entschuldigungsgesuch ist nach den Vorgaben der Schule schriftlich und mit Angabe des Entschuldigungsgrundes einzureichen. Es ist von der oder dem Lernenden, dem Lehrbetrieb und bis zur Volljährigkeit von der Inhaberin oder vom Inhaber der elterlichen Sorge oder allfälliger weiterer Erziehungsberechtigten zu unterzeichnen.
+
+<sup>2</sup> Ein ärztliches Zeugnis wegen Krankheit oder Unfall ist in der Regel vorzulegen bei
+
+- a. Abwesenheiten von zwei oder mehr Schultagen in Folge,
+- b. kurzen, sich wiederholenden Abwesenheiten.
+
+<sup>3</sup> Bestehen begründete Zweifel an der Richtigkeit des ärztlichen Zeugnisses, kann die Schule eine Untersuchung bei einem von ihr bezeichneten Vertrauensarzt anordnen.
+
+###### § 8 b. Frist
+
+<sup>1</sup> Das Entschuldigungsgesuch ist einzureichen bei
+
+- a. vorhersehbaren Absenzen mindestens 14 Tage im Voraus,
+- b. den übrigen Absenzen unverzüglich, sobald es die Umstände erlauben.
+
+<sup>2</sup> Das Entschuldigungsgesuch wird als rechtzeitig eingereichtes Gesuch behandelt, wenn die Gründe für die Verspätung ausserhalb des Einflussbereichs der oder des Lernenden liegen.
+
+###### § 9 c. Entscheid
+
+Der Entscheid über das Entschuldigungsgesuch erfolgt in der Regel schriftlich.
+
+# C. Verhalten in der Schulgemeinschaft
+
+###### § 10 Beeinträchtigung des Schulbetriebs
+
+Jede Beeinträchtigung des Schulbetriebs ist untersagt. Dazu gehören insbesondere
+
+- a. Verstösse gegen die Hausordnung und schulinterne Erlasse,
+- b. Nichtbefolgung von Anweisungen der Schulleitung, Lehrpersonen und anderen von der Schulleitung ermächtigen Personen,
+- c. Stören des Unterrichts,
+- d. physische und psychische Gewaltandrohung oder Gewaltanwendung,
+- e. Übertragung und Aufzeichnung von Bild und Ton auf elektronische Datenträger ohne ausdrückliche Genehmigung der betroffenen Person,
+- f. öffentliche Herabsetzung von Angehörigen oder Gästen der Schule,
+- g. unlauteres Verhalten bei Prüfungen und Hausarbeiten.
+
+###### § 11 Rauchen und Konsum von psychoaktiven Substanzen
+
+<sup>1</sup> Das Rauchen ist auf dem Schulareal verboten. Die Schule kann Raucherbereiche bezeichnen.
+
+<sup>2</sup> Der Konsum von Alkohol und anderen nicht ärztlich verordneten psychoaktiven Substanzen ist vor und während dem Unterricht, den Schulveranstaltungen und auf dem Schulareal verboten.
+
+<sup>3</sup> Die Schulleitung oder die zuständige Lehrperson kann bei besonderen Veranstaltungen den Konsum von Alkohol gestatten.
+
+# D. Disziplinarmassnahmen
+
+###### § 12 Disziplinarmassnahmen – a. Absenzen
+
+<sup>1</sup> Bei unentschuldigten Absenzen im obligatorischen Berufsfachschulunterricht und an obligatorischen Schulveranstaltungen können folgende Massnahmen nacheinander ergriffen werden:
+
+- a. durch die Schulleitung oder, wenn von dieser vorgesehen, durch die Lehrperson bei der ersten unentschuldigten Absenz: mündliche oder schriftliche Ermahnung;
+- b. durch die Schulleitung ab der zweiten unentschuldigten Absenz: schriftlicher Verweis;
+- c. durch das Mittelschul- und Berufsbildungsamt (Amt):
+  - 1. ab der dritten unentschuldigten Absenz: Androhung der Wegweisung von der Berufsfachschule und der Aufhebung des Lehrvertrags,
+  - 2. ab der vierten unentschuldigten Absenz: Wegweisung von der Berufsfachschule und Aufhebung des Lehrvertrags.
+
+<sup>2</sup> Bei unentschuldigten Absenzen im Freikurs-, Stützkurs- oder Berufsmaturitätsunterricht oder bei unentschuldigten Absenzen von Lernenden ohne Lehrvertrag können folgende Massnahmen nacheinander ergriffen werden:
+
+- a. durch die Schulleitung oder, wenn von dieser vorgesehen, durch die Lehrperson bei der ersten unentschuldigten Absenz: mündliche oder schriftliche Ermahnung;
+- b. durch die Schulleitung:
+  - 1. ab der zweiten unentschuldigten Absenz: schriftlicher Verweis mit Androhung des Ausschlusses aus dem betreffenden Unterricht,
+  - 2. ab der dritten unentschuldigten Absenz: Ausschluss aus dem betreffenden Unterricht.
+
+<sup>3</sup> Massnahmen nach Abs. 1 lit. c und Abs. 2 lit. b können nur bei unentschuldigten Absenzen im Berufsmaturitätsunterricht und bei Fernbleiben vom Unterricht an der Berufsfachschule, wenn keine Entschuldigungsgründe gemäss § 4 vorliegen, ergriffen werden. Ausserdem ist insbesondere dem bisherigen Verhalten der oder des Lernenden Rechnung zu tragen.
+
+###### § 13 b. Zählen der Absenzen
+
+Die unentschuldigten Absenzen werden mit Beginn jedes Schuljahrs neu gezählt.
+
+###### § 14 c. Verhalten
+
+<sup>1</sup> Bei Verstössen gegen §§ 10 und 11 können je nach Schwere des Verstosses und Verschuldens folgende Massnahmen ergriffen werden:
+
+- a. durch die Lehrperson:
+  - 1. Wegweisung aus der Unterrichtsstunde,
+  - 2. zeitweiliges Einziehen von Gegenständen während des Unterrichts;
+- b. durch die Schulleitung oder, wenn von dieser vorgesehen, durch die Lehrperson: mündliche oder schriftliche Ermahnung;
+- c. durch die Schulleitung:
+  - 1. schriftlicher Verweis,
+  - 2. vorübergehende Wegweisung vom Unterricht in den Lehr- oder den Praktikumsbetrieb,
+  - 3. schriftlicher Verweis mit Androhung des Ausschlusses vom Besuch des Freikurs-, Stützkurs- oder Berufsmaturitätsunterrichts,
+  - 4. Ausschluss vom Besuch des Freikurs-, Stützkurs- oder Berufsmaturitätsunterrichts,
+  - 5. Antrag auf Versetzung in eine andere Berufsfachschule an das Amt,
+  - 6. schriftlicher Verweis mit Antrag auf Aufhebung des Lehrvertrags an das Amt.
+- d. durch das Amt:
+  - 1. Androhung auf Wegweisung von der Berufsfachschule und Aufhebung des Lehrvertrags,
+  - 2. Versetzung in eine andere Berufsfachschule,
+  - 3. Wegweisung von der Berufsfachschule und Aufhebung des Lehrvertrags.
+
+<sup>2</sup> Es können gleichzeitig mehrere Massnahmen gemäss Abs. 1 ergriffen werden.
+
+###### § 15 Rechtliches Gehör
+
+<sup>1</sup> Lernende haben vor der Anordnung einer Disziplinarmassnahme die Möglichkeit, sich zu den erhobenen Vorwürfen zu äussern.
+
+<sup>2</sup> Bei Massnahmen gemäss § 12 Abs. 1 lit. c sowie § 14 Abs. 1 lit. c Ziff. 6 und lit. d sind bei minderjährigen Lernenden die Inhaberin oder der Inhaber der elterlichen Sorge anzuhören. In besonderen Fällen können weitere Erziehungsberechtigte angehört werden.
+
+###### § 16 Busse und Gebühren
+
+<sup>1</sup> Bei schriftlichen Verweisen kann eine Busse erhoben werden:
+
+- a. beim ersten Verweis: höchstens Fr. 100,
+- b. bei zweiten Verweis: höchstens Fr. 200,
+- c. ab dem dritten Verweis: höchstens Fr. 500.
+
+<sup>2</sup> Die schriftlichen Verweise werden über die gesamte Schulzeit gezählt.
+
+<sup>3</sup> Bei allen schriftlich verfügten Disziplinarmassnahmen kann unabhängig vom Aussprechen einer Busse eine Staatsgebühr von höchstens Fr. 100 zuzüglich Schreibgebühren erhoben werden.
+
+###### § 17 Mitteilung
+
+<sup>1</sup> Massnahmen gemäss § 12 Abs. 1 lit. b und c, Abs. 2 lit. b sowie § 14 Abs. 1 lit. c und d werden dem Lehrbetrieb und den Inhabern der elterlichen Sorge und weiteren Erziehungsberechtigten mitgeteilt.
+
+<sup>2</sup> Die Eltern mündiger Lernender werden benachrichtigt, wenn sie für deren Unterhalt aufkommen.
+
+[^1]: OS 70, 162; Begründung siehe ABl 2015-03-13.
+[^2]: Inkrafttreten: 1. August 2015.
+[^3]: LS 413.31.
+[^4]: SR 220.
