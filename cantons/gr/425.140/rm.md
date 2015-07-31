@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.140"
 title: "Verordnung über die Fachmittelschule"
 lang: "rm"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/47162/rm"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/47166/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8863"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 425.140
 
 Ordinaziun davart la scola media professiunala (OSMP)
-dals 02-09-2008 (versiun dals 01-10-2012)
+dals 02-09-2008 (versiun dals 01-08-2015)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) e sin l'art. 19 da la lescha davart
 las scolas medias2)
@@ -22,15 +22,16 @@ relaschada da la regenza ils 2 da settember 2008
 Art. 1
 Object, champ d'applicaziun
 1
-Questa ordinaziun regla l'execuziun da las disposiziuns da la conferenza svizra da
-las directuras e dals directurs chantunals da l'educaziun publica per la scola media
-professiunala che sa basan sin la cunvegna da diploms, en spezial il cuntanscher il
-certificat da scola media professiunala e la maturitad spezialisada.
+Questa ordinaziun regla cunzunt la promoziun en la proxima classa pli auta sco er
+l'acquisiziun dal certificat da scola media professiunala e da la maturitad
+spezialisada per la scola media professiunala che vegn manada tenor las disposiziuns
+da la conferenza svizra da las directuras e dals directurs chantunals da l'educaziun
+publica. *
 2
 Reglaments da scolas medias privatas che divergeschan da disposiziuns en il
 champ d'applicaziun da questa ordinaziun basegnan l'approvaziun da la regenza.
 Art. 2
-Applitgabladad subsidiara da la OGim
+Dretg subsidiar *
 1
 Uschenavant che questa ordinaziun na cuntegna naginas regulaziuns expressivas,
 vegnan applitgadas confurm al senn las disposiziuns da l'ordinaziun davart il
@@ -64,35 +65,48 @@ svizra da las directuras e dals directurs chantunals da l'educaziun publica.
 
 2. La scola media professiunala
 Art. 5
-Champs da professiun, praticum ordaifer la scola
+Champs da professiun, praticum *
 1
 Ils champs da professiun èn:
-1.
-pedagogia cun ils roms musica II, pedagogia/psicologia; furma e colur;
-2.
-lavur sociala cun ils roms economia e dretg, pedagogia/psicologia, economia
-da chasa;
-3.
-sanadad cun ils roms biologia umana, pedagogia/psicologia, fisica e chemia.
+1. * pedagogia cun ils roms:
+a) * musica II;
+b) * psicologia;
+c) * furma e colur;
+2. * lavur sociala cun ils roms:
+a) * economia e dretg;
+b) * psicologia;
+c) * economia da chasa;
+3. * sanadad cun ils roms:
+a) * biologia umana;
+b) * psicologia;
+c) * fisica e chemia.
 2
 A la fin dal segund onn da scolaziun absolvan las scolaras ed ils scolars in praticum
 da 4 emnas ordaifer la scola. Il manaschi da praticum è activ en in dals champs da
-professiun da la scola media professiunala.
+professiun da la scola media professiunala. *
 Art. 6
 Roms da promoziun
 1
-Ils roms da promoziun èn l'emprima lingua (Deutsch, rumantsch, italiano), la
-segunda lingua, englais, matematica, biologia, fisica e chemia, geografia, istorgia ed
-instrucziun civica, furmar creativ, musica, psicologia/tscherna da professiun sco er
-en il segund e terz onn ils trais roms dal champ da professiun elegì.
+Ils roms da promoziun èn ina lingua chantunala sco emprima lingua, ina lingua
+naziunala sco segunda lingua, englais sco terza lingua, matematica, biologia, fisica e
+chemia, geografia, istorgia ed instrucziun civica, furmar creativ, musica,
+psicologia/pedagogia, sport sco er en il segund e terz onn ils trais roms dal champ da
+professiun elegì. *
+2
+Rumantsch u talian po vegnir designà ensemen cun tudestg sco emprima lingua. *
 Art. 7
 Cundiziuns da promoziun
 1
-Ina scolara u in scolar vegn promovì la fin da l'onn da scola, sch'i na vegnan betg
-fatgs en ils roms da promoziun dal segund attestat dapli che dus puncts e mez minus
-e sche la media da las notas da promoziun cuntanscha la valur 4.00.
+Ina scolara u in scolar vegn promovì la fin da l'onn da scola, sche la summa da las
+divergenzas da las notas da promoziun envers la nota 4 n'importa vers engiu betg
+dapli che 2.5 en il segund attestat e sche la media da las notas da promoziun
+cuntanscha la valur 4. *
+
+2
+
+425.140
 Art. 8
-Lavur independenta
+Lavur independenta *
 1
 En il terz onn da scolaziun fan e preschentan las scolaras ed ils scolars – sulets u en
 ina gruppa – ina lavur independenta en scrit u commentada en scrit.
@@ -101,137 +115,182 @@ La direcziun da la scola regla ils detagls per far e per valitar questa lavur.
 Art. 9
 Admissiun a l'examen final
 1
-L'admissiun pretenda per regla d'avair frequentà ina scola media professiunala en il
+Sch'i n'è betg avant maun ina permissiun excepziunala da l'uffizi per frequentar la
+scola, pretenda l'admissiun a l'examen final la frequentaziun d'ina scola media en il
 chantun Grischun durant almain ils 2 ultims onns avant l'examen final e prestaziuns
-suffizientas per ina promoziun en la classa finala.
-
-2
-
-425.140
+suffizientas per ina promoziun en la classa finala. *
 Art. 10
 Roms da l'examen final
 1
-Examinads en scrit vegnan l'emprima lingua (Deutsch, rumantsch, italiano), la
-segunda lingua, matematica, in rom che vegn fixà da l'uffizi sin proposta da la
-direcziun da la scola or dals sectur d'emprender da las scienzas natiralas, da las
-scienzas socialas u da las activitads musicas e dal sport sco er in rom relativ al
-champ da professiun.
+Sin proposta da la direcziun da la scola a l'uffizi vegnan examinads en scrit: *
+1. * emprima lingua
+180 minutas
+2. * segunda lingua
+180 minutas
+3. * matematica
+180 minutas
+4. * in rom dals secturs d'emprender scienzas natiralas, scienzas socialas,
+activitads artisticas e sport
+120 minutas
+5. * in rom relativ al champ da professiun:
+a)
+cun excepziun da furma e colur
+120 minutas
+b)
+furma e colur
+240 minutas
 2
-Examinads a bucca vegnan l'emprima lingua, la segunda e la terza lingua; ultra da
-quai fixescha l'uffizi sin proposta da la direcziun da la scola in rom d'examen che n'è
-betg anc vegnì examinà en scrit or dals secturs d'emprender da las scienzas natiralas
-e da las scienzas socialas sco er in rom d'examen relativ al champ da professiun.
+Examinadas a bucca vegnan l'emprima lingua, la segunda lingua ed englais. Sin
+proposta da la direcziun da la scola fixescha l'uffizi in rom or dals secturs
+d'emprender scienzas natiralas u scienzas socialas che n'è anc betg vegnì examinà en
+scrit sco er in rom relativ al champ da professiun. *
+3
+L'examen a bucca dura 15 minutas. Avant vegn concedida ina preparaziun
+survegliada da 15 minutas. *
 Art. 11
-Notas dals examens finals
+Certificat da scola media professiunala *
 1
-Per ils roms ch'èn vegnids examinads en scrit ed a bucca vegn calculada la nota da
-l'examen sco media betg arrundada da las notas dals dus examens.
+Per concepir il certificat da scola media professiunala valan las disposiziuns da la
+conferenza svizra da las directuras e dals directurs chantunals da l'educaziun publica.
+Il certificat da scola media professiunala po cuntegnair supplementarmain la nota per
+l'instrucziun d'in instrument, per sport sco er il renviament al lieu ed al manaschi dal
+praticum ordaifer la scola. *
 2
-En il certificat da scola media professiunala vegnan messas notas entiras e mesas
-notas.
+En il certificat da scola media professiunala vegnan dadas notas entiras e mesas
+notas, senza dentant arrundar eventuals resultats intermediars per calcular las notas
+dal certificat da scola media professiunala. *
+
+3
+
+425.140
 Art. 12
-Reussida da l'examen
+Premissas per reussir l'examen final *
 1
-La reussida da l'examen final sa drizza tenor las disposiziuns da la conferenza
-svizra da las directuras e dals directurs chantunals da l'educaziun publica.
-Art. 13
-Concepziun dal certificat da scola media professiunala
-1
-En il certificat da scola media professiunala figurescha sco emprima lingua ina
-lingua chantunala, sco terza lingua l'englais, sco champs da professiun la pedagogia,
-la lavur sociala u la sanadad. El po cuntegnair supplementarmain la nota per
-l'instrucziun d'in instrument sco er il renviament al lieu ed al manaschi dal praticum
-ordaifer la scola.
+La reussida da l'examen final sa drizza sin basa da las notas dal certificat da scola
+media professiunala tenor las disposiziuns da la conferenza svizra da las directuras e
+dals directurs chantunals da l'educaziun publica. *
+Art. 13 *
+
+…
 
 3. Las maturitads spezialisadas en sanadad ed en lavur sociala
 Art. 14
-Admissiun
+Admissiun a la maturitad spezialisada *
 1
 Titularas e titulars d'in certificat d'ina scola media professiunala en ils champs da
 professiun sanadad u lavur sociala pon far la maturitad spezialisada correspundenta
 tenor las directivas da la conferenza svizra da las directuras e dals directurs
 chantunals da l'educaziun publica.
+2
+La scolaziun da maturitad spezialisada po vegnir cumenzada per regla fin il pli tard
+3 onns suenter ch'il certificat da scola media professiunala è vegnì acquistà. *
 Art. 15
 Lieus da scola e da l'examen final
 1
-Il lieu da scola per far la maturitad spezialisada en sanadad è la scola mercantila
-Surselva.
-
-3
-
-425.140
+Il lieu da scola per far la maturitad spezialisada en sanadad è il center da furmaziun
+Surselva. Quel è particularmain responsabel per la direcziun administrativa dal studi
+e per l'organisaziun da la preschentaziun da la lavur da maturitad spezialisada. *
 2
-
 Il lieu da scola per far la maturitad spezialisada en lavur sociala è la scola
-chantunala grischuna.
+chantunala grischuna. Quella è particularmain responsabla per la direcziun
+administrativa dal studi e per l'organisaziun da la preschentaziun da la lavur da
+maturitad spezialisada. *
 3
-Il lieu, nua che l'examen final vegn fatg, è la scola media spezialisada respectiva.
-Art. 16
-Plan d'instrucziun, examens, notas dal rom
-1
-La scolaziun ed ils examens sa basan sin las disposiziuns da la conferenza svizra da
-las directuras e dals directurs chantunals da l'educaziun publica per la maturitad
-spezialisada dal champ da professiun sanadad respectivamain dal champ da
-professiun lavur sociala. Il plan d'instrucziun vegn relaschà da la regenza.
-2
-Mintga rom da la scolaziun per la maturitad spezialisada vegn terminà cun in
-examen e dat ina nota dal rom che vegn arrundada sin mesas notas.
+Il lieu, nua che l'examen final vegn fatg, è la scola media professiunala respectiva.
+Quella assista particularmain las scolaras ed ils scolars durant il praticum ed assista e
+giuditgescha la lavur da maturitad spezialisada. *
+Art. 16 *
+
+…
+
 Art. 17
-Prestaziuns en il praticum, lavur da maturitad spezialisada
+Praticum e lavur da maturitad spezialisada *
 1
-En directivas regla il departament en spezial ils detagls davart il praticum e davart
-la lavur da maturitad spezialisada.
-
-4. La maturitad spezialisada en pedagogia
-Art. 18
-Admissiun
-1
-Titularas e titulars d'in certificat d'ina scola media professiunala en il champ da
-professiun pedagogia pon far la maturitad spezialisada correspundenta.
-Art. 19
-Lieu da scola
-1
-Il lieu da scola per far la maturitad spezialisada en pedagogia è la scola media
-evangelica da Schiers.
-Art. 20
-
-Collavuraziun dal lieu da scola e da la scola auta da pedagogia dal
-Grischun
-1
-La direcziun da la scola media evangelica da Schiers collavura cun la direcziun da
-la scola auta da pedagogia.
+Durant il studi sto vegnir absolvì in praticum e redigida ina lavur da maturitad
+spezialisada. Valair valan las disposiziuns da la conferenza svizra da las directuras e
+dals directurs chantunals da l'educaziun publica. *
 2
-Suenter avair consultà la direcziun da la scola auta da pedagogia fixescha la scola
-media evangelica da Schiers il termin d'annunzia per la scolaziun per la maturitad
-spezialisada.
-Art. 21
-Plan d'instrucziun, examens, notas dal rom
-1
-La scolaziun ed ils examens sa basan sin las disposiziuns da la conferenza svizra da
-las directuras e dals directurs chantunals da l'educaziun publica per la maturitad
-spezialisada dal champ da professiun pedagogia. La scolaziun è structurada en moda
-modulara. Il plan d'instrucziun vegn relaschà da la regenza.
+En directivas regla il departament en spezial ils detagls davart il praticum e davart
+la lavur da maturitad spezialisada. *
 
 4
 
 425.140
-2
+Art. 17a *
 
+Premissas per reussir, pussaivladad da repeter la maturitad
+spezialisada
+1
+La maturitad spezialisada vala sco reussida, sche la lavur da maturitad spezialisada
+vegn valitada almain cun la nota 4 e sch'il praticum vegn qualifitgà sco "ademplì".
+2
+Las parts da la maturitad spezialisada che n'èn betg reussidas pon vegnir repetidas
+ina giada l'onn suandant.
+Art. 17b *
+Attestat da scola media professiunala
+1
+L'attestat da scola media professiunala vegn emess al lieu d'examen tenor las
+disposiziuns da la conferenza svizra da las directuras e dals directurs chantunals da
+l'educaziun publica e consutsegnà da la direcziun da la scola media professiunala dal
+lieu da scola respectiv.
+
+4. La maturitad spezialisada en pedagogia
+Art. 18
+Admissiun a la maturitad spezialisada *
+1
+Las titularas ed ils titulars d'in certificat d'ina scola media professiunala en il
+champ da professiun pedagogia pon far la maturitad spezialisada correspundenta
+tenor las prescripziuns da la conferenza svizra da las directuras e dals directurs
+chantunals da l'educaziun publica. *
+2
+La scolaziun da maturitad spezialisada po vegnir cumenzada per regla fin il pli tard
+3 onns suenter ch'il certificat da scola media professiunala è vegnì acquistà. *
+Art. 19
+Lieu da scola
+1
+Il lieu da scola per far la maturitad spezialisada en pedagogia è la scola media
+evangelica da Schiers. Quella è particularmain responsabla per la direcziun
+administrativa ed operativa sco er per la realisaziun dal studi e per l'organisaziun da
+la preschentaziun da la lavur da maturitad spezialisada. *
+2
+Il lieu, nua che l'examen final vegn fatg, è la scola media professiunala respectiva.
+Quella assista e giuditgescha particularmain la lavur da maturitad spezialisada. *
+Art. 20
+Coordinaziun cun la scola auta da pedagogia dal Grischun *
+1
+La direcziun da la scola media evangelica da Schiers collavura cun la direcziun da
+la scola auta da pedagogia dal Grischun e coordinescha cun tala il termin d'annunzia
+per la scolaziun da maturitad spezialisada. *
+2
+…*
+
+5
+
+425.140
+Art. 21
+Plan d'instrucziun, examens, notas dal rom
+1
+La scolaziun ed ils examens per la maturitad spezialisada dal champ da professiun
+pedagogia sa drizzan tenor las disposiziuns da la conferenza svizra da las directuras
+e dals directurs chantunals da l'educaziun publica. La scolaziun è structurada en
+moda modulara. Il plan d'instrucziun vegn relaschà da la regenza. *
+2
 Ils roms d'examen da l'emprima lingua e da la segunda lingua èn duas linguas
 chantunalas u ina lingua chantunala ed englais. *
 3
 Mintga rom da la scolaziun per la maturitad spezialisada vegn terminà cun in
-examen e dat ina nota dal rom che vegn arrundada sin mesas notas.
+examen e dat ina nota dal rom che vegn arrundada sin notas entiras u sin mesas
+notas. *
 Art. 22
 Lavur da maturitad spezialisada
 1
 Durant la scolaziun han las candidatas ed ils candidats da rediger ina lavur da
 maturitad spezialisada. La valitaziun da la prestaziun per la lavur da maturitad
-spezialisada dat ina nota dal rom che vegn arrundada sin mesas notas.
+spezialisada dat ina nota dal rom che vegn arrundada sin notas entiras u sin mesas
+notas. *
 2
 Per l'admissiun als examens finals sto la lavur da maturitad spezialisada vegnir
-valitada almain cun la nota 4.0. Ina lavur da maturitad spezialisada ch'è insuffizienta
-po vegnir curregida ina giada.
+valitada almain cun la nota 4. *
 3
 En directivas regla il departament en spezial ils detagls davart la lavur da maturitad
 spezialisada.
@@ -241,6 +300,35 @@ Organisaziun da l'examen
 Ils examens vegnan organisads e realisads da la scola media evangelica da Schiers.
 2
 L'uffizi determinescha las expertas ed ils experts da l'examen.
+Art. 23a *
+
+Premissas per reussir, pussaivladad da repeter la maturitad
+spezialisada
+1
+Per conceder l'attestat da scola media professiunala valan las suandantas premissas:
+1.
+la media da las notas dals roms d'examen e da la lavur da maturitad
+spezialisada importa almain 4;
+2.
+maximalmain 2 notas dals roms d'examen èn insuffizientas;
+3.
+la summa da la divergenza da las notas dals roms d'examen envers la nota 4
+vers engiu n'importa betg dapli che 1.
+2
+Tgi che n'ha betg reussì la maturitad spezialisada, po repeter ils examens ina giada
+la proxima sessiun d'examen. La repetiziun cumpiglia tut ils roms, dals quals la nota
+è stada insuffizienta.
+
+6
+
+425.140
+Art. 23b *
+Attestat da scola media professiunala
+1
+L'attestat da scola media professiunala vegn emess al lieu d'examen tenor las
+disposiziuns da la conferenza svizra da las directuras e dals directurs chantunals da
+l'educaziun publica e consutsegnà da la direcziun da la scola media professiunala dal
+lieu da scola respectiv.
 
 5. Disposiziuns finalas
 Art. 24
@@ -261,7 +349,7 @@ Questa ordinaziun entra retroactivamain en vigur il 1. da settember 2008.
 
 CUL 1999, 4547; CUL 2003, FUC 2162; CUL 2004, FUC 2774 e CUL 2005, FUC 2406
 
-5
+7
 
 425.140
 
@@ -269,44 +357,678 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 02-09-2008
 16-04-2012
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 
-6
+8
 
 Entrada en vigur
 01-09-2008
 01-10-2012
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
 
 Element
 relasch
 Art. 21 al. 2
+Art. 1 al. 1
+Art. 2
+Art. 5
+Art. 5 al. 1, 1.
+Art. 5 al. 1, 1., a)
+Art. 5 al. 1, 1., b)
+Art. 5 al. 1, 1., c)
+Art. 5 al. 1, 2.
+Art. 5 al. 1, 2., a)
+Art. 5 al. 1, 2., b)
+Art. 5 al. 1, 2., c)
+Art. 5 al. 1, 3.
+Art. 5 al. 1, 3., a)
+Art. 5 al. 1, 3., b)
+Art. 5 al. 1, 3., c)
+Art. 5 al. 2
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 8
+Art. 9 al. 1
+Art. 10 al. 1
+Art. 10 al. 1, 1.
+Art. 10 al. 1, 2.
+Art. 10 al. 1, 3.
+Art. 10 al. 1, 4.
+Art. 10 al. 1, 5.
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 12
+Art. 12 al. 1
+Art. 13
+Art. 14
+Art. 14 al. 2
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 16
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17a
+Art. 17b
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 19 al. 1
+Art. 19 al. 2
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 22 al. 1
+Art. 22 al. 2
 
 Modificaziun
 emprima versiun
 midada
+midada
+midada dal titel
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
+midada
+integraziun
+midada
+midada dal titel
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+midada dal titel
+midada
+midada
+midada dal titel
+midada
+aboliziun
+midada dal titel
+integraziun
+midada
+midada
+midada
+aboliziun
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+integraziun
+midada
+integraziun
+midada dal titel
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+
+425.140
+Conclus
+30-06-2015
+30-06-2015
+
+Entrada en vigur
+01-08-2015
+01-08-2015
+
+Element
+Art. 23a
+Art. 23b
+
+Modificaziun
+integraziun
+integraziun
+
+Publicaziun en la CUL
+2015-030
+2015-030
+
+9
 
 425.140
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 1 al. 1
+Art. 2
+Art. 5
+Art. 5 al. 1, 1.
+Art. 5 al. 1, 1., a)
+Art. 5 al. 1, 1., b)
+Art. 5 al. 1, 1., c)
+Art. 5 al. 1, 2.
+Art. 5 al. 1, 2., a)
+Art. 5 al. 1, 2., b)
+Art. 5 al. 1, 2., c)
+Art. 5 al. 1, 3.
+Art. 5 al. 1, 3., a)
+Art. 5 al. 1, 3., b)
+Art. 5 al. 1, 3., c)
+Art. 5 al. 2
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 8
+Art. 9 al. 1
+Art. 10 al. 1
+Art. 10 al. 1, 1.
+Art. 10 al. 1, 2.
+Art. 10 al. 1, 3.
+Art. 10 al. 1, 4.
+Art. 10 al. 1, 5.
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 12
+Art. 12 al. 1
+Art. 13
+Art. 14
+Art. 14 al. 2
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 16
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17a
+Art. 17b
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 19 al. 1
+Art. 19 al. 2
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 21 al. 1
 Art. 21 al. 2
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 22 al. 1
+Art. 22 al. 2
+
+10
 
 Conclus
 02-09-2008
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 16-04-2012
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
 
 Entrada en vigur
 01-09-2008
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
 01-10-2012
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
 
 Modificaziun
 emprima versiun
 midada
+midada dal titel
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
+midada
+integraziun
+midada
+midada dal titel
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+midada dal titel
+midada
+midada
+midada dal titel
+midada
+aboliziun
+midada dal titel
+integraziun
+midada
+midada
+midada
+aboliziun
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+integraziun
+midada
+integraziun
+midada dal titel
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
--
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
+2015-030
 
-7
+425.140
+Element
+Art. 23a
+Art. 23b
+
+Conclus
+30-06-2015
+30-06-2015
+
+Entrada en vigur
+01-08-2015
+01-08-2015
+
+Modificaziun
+integraziun
+integraziun
+
+Publicaziun en la CUL
+2015-030
+2015-030
+
+11
