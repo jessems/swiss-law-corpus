@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.113.1"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.113.1/versions/4233/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.113.1/versions/4383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16466"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Berufsmaturität
 
-Vom 05.06.2013 (Stand 01.01.2014)
+Vom 05.06.2013 (Stand 01.08.2015)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -42,7 +42,9 @@ erlässt:
 <sup>2</sup> In die Berufsmaturitätslehrgänge nach Abschluss der beruflichen Grundbildung wird prüfungsfrei aufgenommen,
 
 - a) wer einen von der Berufsmaturitätskonferenz anerkannten vorbereitenden Lehrgang bestanden hat; oder
-- b) wer das Qualifikationsverfahren der erweiterten beruflichen Grundbildung zum Kaufmann oder zur Kauffrau (E-Profil) mit einem Notendurchschnitt im schulischen Teil von mindestens 4,7 bestanden hat.
+- b)\* wer die von der Berufsmaturitätskonferenz festgelegten Aufnahmekriterien für die Berufsmaturitätsausrichtung Wirtschaft und Dienstleistungen erfüllt.
+
+<sup>3</sup> Für den Berufsmaturitätslehrgang nach der Lehre (BM 2) bleibt eine erworbene Berechtigung zum prüfungsfreien Eintritt für zwei nachfolgende Jahre gültig.\*
 
 ###### § 4 Aufnahme mit Prüfung
 
@@ -94,7 +96,9 @@ erlässt:
 
 <sup>1</sup> Wer über eine Bewilligung für eine verkürzte Dauer der beruflichen Grundbildung verfügt und genügendes Wissen nachweist, wird in den Berufsmaturitätsunterricht einer höheren Klasse aufgenommen.
 
-<sup>2</sup> Wer nach Abschluss der obligatorischen Schulzeit in einer schweizerischen Mittelschule definitiv promoviert ist oder die Aufnahmebedingungen einer schweizerischen Mittelschule erfüllt hat, wird ohne Prüfung in den Berufsmaturitätsunterricht aufgenommen.
+<sup>2</sup> Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer solothurnischen Mittelschule definitiv promoviert ist, wird ohne weiteres Verfahren in den Berufsmaturitätsunterricht aufgenommen. Wer provisorisch promoviert ist, absolviert die Aufnahmeprüfung.\*
+
+<sup>2<sup>bis</sup></sup> Ausserkantonale werden ohne weiteres Verfahren aufgenommen, wenn sie im Wohnsitzkanton die Bedingungen für den Berufsmaturitätsunterricht erfüllen.\*
 
 <sup>3</sup> In Einzelfällen kann das zuständige Rektorat ausnahmsweise von den Aufnahmebedingungen dieses Reglements abweichen.
 
@@ -218,12 +222,20 @@ GS 2013, 21
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 05.06.2013 | 01.01.2014 | Erlass | Erstfassung | GS 2013, 21 |
+| 31.03.2015 | 01.08.2015 | § 3 Abs. 2, b) | geändert | GS 2015, 14 |
+| 31.03.2015 | 01.08.2015 | § 3 Abs. 3 | eingefügt | GS 2015, 14 |
+| 31.03.2015 | 01.08.2015 | § 10 Abs. 2 | geändert | GS 2015, 14 |
+| 31.03.2015 | 01.08.2015 | § 10 Abs. 2<sup>bis</sup> | eingefügt | GS 2015, 14 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.06.2013 | 01.01.2014 | Erstfassung | GS 2013, 21 |
+| § 3 Abs. 2, b) | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 14 |
+| § 3 Abs. 3 | 31.03.2015 | 01.08.2015 | eingefügt | GS 2015, 14 |
+| § 10 Abs. 2 | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 14 |
+| § 10 Abs. 2<sup>bis</sup> | 31.03.2015 | 01.08.2015 | eingefügt | GS 2015, 14 |
 
 [^1]: SR 412.103.1.
 [^2]: BGS 416.111.
