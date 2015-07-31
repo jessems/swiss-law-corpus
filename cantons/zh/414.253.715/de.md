@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.715"
 title: "Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2008-11-01"
-source: "https://zh.odat.ch/cc/414.253.715-063.html"
+version: "2015-08-01"
+source: "https://zh.odat.ch/cc/414.253.715-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23596"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,13 +12,11 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften
 
-(vom 18. September 2008)[^1]
+(vom 30. Oktober 2014)[^1][^2]
 
 Die Hochschulleitung,
 
-gestützt auf
-
-§ 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008,
 
 beschliesst:
 
@@ -26,25 +24,28 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-Diese Studienordnung regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] den Masterstudiengang Engineering an der ZHAW.
+<sup>1</sup> Diese Studienordnung regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO) den Masterstudiengang Engineering an der ZHAW.
 
-###### § 2 Partnerhochschulen
+<sup>2</sup> Die ZHAW führt den Masterstudiengang in Kooperation mit der Berner Fachhochschule, der Fachhochschule Nordwestschweiz, der Fachhochschule Ostschweiz, der Haute Ecole Spécialisée de Suisse occidentale, der Hochschule Luzern sowie der Scuola Universitaria Professionale della Svizzera Italiana durch.
 
-Die ZHAW führt den Masterstudiengang in Kooperation mit der Berner Fachhochschule, der Fachhochschule Nordwestschweiz, der Fachhochschule Ostschweiz, der Haute Ecole Spécialisée de Suisse occidentale, der Hochschule Luzern sowie der Scuola Universitaria Professionale della Svizzera Italiana durch.
+###### § 2 Anhang
+
+Einzelheiten zum Studiengang, insbesondere zu den Zulassungsvoraussetzungen, zu den Modulen und den zu erreichenden Credits, werden in einem Anhang geregelt.
 
 ###### § 3 Vertiefungen
 
-Die ZHAW bietet folgende Vertiefungen an:
+Der Masterstudiengang kann in den folgenden Vertiefungen angeboten werden:
 
 - a. Business Engineering and Production,
 - b. Energy and Environment,
 - c. Information and Communication Technologies,
 - d. Industrial Technologies,
-- e. Public Planning, Construction and Building Technology.
+- e. Civil Engineering & Building Technology,
+- f. Spatial Development & Landscape Architecture.
 
 ###### § 4 Vollzeit- und Teilzeitstudium und Umfang
 
-<sup>1</sup> Der Masterstudiengang wird als Vollzeit- und als Teilzeitstudium angeboten.
+<sup>1</sup> Der Masterstudiengang kann als Vollzeit- und als Teilzeitstudium angeboten werden.
 
 <sup>2</sup> Der Studiengang umfasst Studienleistungen von 90 Credits.
 
@@ -54,133 +55,107 @@ An der ZHAW oder andernorts erworbene Credits werden während zehn Jahren ab dem
 
 ###### § 6 Betreuung der Studierenden und Studienvereinbarung
 
-<sup>1</sup> Jedem und jeder Studierenden wird eine Studienberatung (Advisor) zugewiesen.
+<sup>1</sup> Jeder und jedem Studierenden wird eine Studienberatung (Advisor) zugewiesen.
 
-<sup>2</sup> Der Advisor erarbeitet mit dem oder der Studierenden einen individuellen Studienplan.
+<sup>2</sup> Der Advisor erarbeitet mit der oder dem Studierenden einen individuellen Studienplan.
 
 <sup>3</sup> Der erarbeitete Studienplan wird in einer Studienvereinbarung festgehalten.
 
-<sup>4</sup> Kommt keine Einigung zwischen dem Advisor und dem oder der Studierenden über den Studienplan zustande, entscheidet die Studienleitung.
+<sup>4</sup> Kommt keine Einigung zwischen dem Advisor und der oder dem Studierenden über den Studienplan zustande, entscheidet die Studienleitung.
 
 # B. Zulassung
 
 ###### § 7 Voraussetzungen
 
-<sup>1</sup> Bewerberinnen und Bewerber werden zum Studium zugelassen, wenn sie
+<sup>1</sup> Bewerberinnen und Bewerber mit einem Abschluss in einer technischen Studienrichtung werden zum Studium zugelassen, wenn sie
 
-- a. über einen sehr guten Hochschulabschluss einer technischen Studienrichtung verfügen und
-- b. das Verfahren zur Eignungsabklärung erfolgreich durchlaufen haben.
+- a. über einen sehr guten Hochschulabschluss verfügen oder
+- b. die Voraussetzungen für eine nachträgliche Qualifikation erfüllen.
 
-<sup>2</sup> Ein Hochschulabschluss gilt als sehr gut, wenn
+<sup>2</sup> Die nachträgliche Qualifikation setzt einen guten Hochschulabschluss, Berufspraxis, eine akademische Weiterbildung und die Eignung für die gewählte Master Research Unit voraus.
 
-- a. der oder die Studierende zu den besten 35% der erfolgreich abschliessenden Studierenden gehört und
-- b. der Abschluss mit einem Bachelordiplom einer Schweizer Fachhochschule vergleichbar ist.
+<sup>3</sup> Die Einzelheiten zur Definition eines sehr guten und guten Hochschulabschlusses und zu den übrigen Voraussetzungen der nachträglichen Qualifikation werden im Anhang festgehalten.
 
-###### § 8 Eignungsabklärung
+###### § 8 Qualifikationsgespräch
 
-<sup>1</sup> Die ZHAW führt für sämtliche Bewerberinnen und Bewerber ein Verfahren zur Eignungsabklärung durch.
+<sup>1</sup> Alle Bewerberinnen und Bewerber, welche die Zulassungsvoraussetzungen gemäss § 7 erfüllen, müssen ein Qualifikationsgespräch erfolgreich durchlaufen.
 
-<sup>2</sup> Es werden folgende Fähigkeiten überprüft:
-
-- a. Allgemeine Fachkompetenz,
-- b. Vertiefungsrelevante Fachkompetenz,
-- c. Kontextkompetenz.
-
-<sup>3</sup> Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn zwei der drei Kriterien gemäss Abs. 2 lit. a–c als «sehr gut erfüllt» und keines schlechter als «gut erfüllt» beurteilt werden.
+<sup>2</sup> Einzelheiten zum Qualifikationsgespräch werden im Anhang geregelt.
 
 # C. Module
 
 ###### § 9 Modulkategorien
 
-<sup>1</sup> Jedes Modul ist einer der folgenden Kategorien zugeordnet:
+Jedes Modul ist einer Kategorie zugeordnet. Einzelheiten zu den Kategorien und den zu belegenden Modulen werden im Anhang geregelt.
 
-- a. Technisch-wissenschaftliche Vertiefung,
-- b. Erweiterte theoretische Grundlagen,
-- c. Kontextmodule,
-- d. Fachliche Vertiefung in Form von praxisbezogenen Ausbildungseinheiten,
-- e. Masterarbeit.
-
-<sup>2</sup> Für erfolgreich absolvierte Module der Kategorien gemäss Abs. 1 lit. a–c werden drei Credits vergeben.
-
-###### § 10 Pflichtmodule
-
-<sup>1</sup> Im Masterstudiengang sind folgende Pflichtmodule zu belegen:
-
-- a. Masterarbeit mit 27 Credits,
-- b. Blockmodul aus der Modulkategorie «Kontextmodule» mit drei Credits.
-
-<sup>2</sup> Das Blockmodul wird in der unterrichtsfreien Zeit durchgeführt.
-
-###### § 11 Fachliche Vertiefung
-
-Module aus der Modulkategorie «Fachliche Vertiefung» können länger als ein Semester dauern.
-
-###### § 12 Modulsprachen
+###### § 10 Modulsprachen
 
 <sup>1</sup> Module können in Deutsch, Englisch, Französisch oder Italienisch durchgeführt werden.
 
 <sup>2</sup> Die Studierenden müssen mindestens eine Landessprache beherrschen und dem Unterricht in Englisch folgen können.
 
+###### § 11 Überzählige Credits
+
+Werden mehr Module als nötig belegt, so gelten als überzählige Module diejenigen mit der tiefsten Bewertung. Diese werden nicht zur Durchschnittsbildung in der Abschlussnote herangezogen.
+
 # D. Prüfungen und andere Leistungsnachweise
 
-###### § 13 Expertinnen und Experten
+###### § 12 Expertinnen und Experten
 
-<sup>1</sup> Die ZHAW setzt für die Bewertung der fachlichen Vertiefung und der Masterarbeit Expertinnen und Experten ein. Diese arbeiten mit der betreuenden Lehrkraft zusammen.
+<sup>1</sup> Die ZHAW setzt für die Bewertung der fachlichen Vertiefung und der Masterarbeit Expertinnen und Experten ein. Diese arbeiten mit der oder dem betreuenden Dozierenden zusammen.
 
-<sup>2</sup> Expertinnen und Experten haben bei der Notenvergabe eine beratende Funktion. Den abschliessenden Entscheid fällt die Studienleitung auf Antrag des Advisors.
+<sup>2</sup> Expertinnen und Experten haben bei der Notenvergabe eine beratende Funktion. Der abschliessende Entscheid wird durch die betreuende Dozierende oder den betreuenden Dozierenden gefällt.
 
-###### § 14 Masterarbeit
+###### § 13 Masterarbeit
 
-<sup>1</sup> Mit der Masterarbeit kann begonnen werden, wenn sämtliche Module aus den Modulkategorien «Technisch-wissenschaftliche Vertiefung», «Erweiterte theoretische Grundlagen» und «Fachliche Vertiefung» abgeschlossen sind. Die Studienleitung kann auf Antrag des Advisors in begründeten Fällen Ausnahmen zulassen.
+<sup>1</sup> Mit der Masterarbeit kann begonnen werden, wenn die notwendigen Credits in den übrigen Modulkategorien erworben wurden. Die Studienleitung kann auf Antrag des Advisors in begründeten Fällen Ausnahmen zulassen.
 
 <sup>2</sup> Die Masterarbeit kann länger als ein Semester dauern.
 
-###### § 15 ECTS-Grade
+###### § 14 Nachbesserung
 
-<sup>1</sup> Für Studierende, die ein Modul im gleichen Semester erfolgreich abschliessen, wird ein ECTS-Grade ausgewiesen.
-
-<sup>2</sup> Umfasst die Gruppe der Studierenden gemäss Abs. 1 weniger als 30 Studierende, werden keine Grades ausgewiesen.
-
-<sup>3</sup> Für eine ungenügende Modulnote wird der Grade F ausgewiesen.
-
-###### § 16 Nachbesserung
-
-Für Module aus der Kategorie «Fachliche Vertiefung» kann eine Nachbesserung angeboten werden. Der Advisor entscheidet über Art und Zeitpunkt der Nachbesserung.
+Für Module aus der Kategorie «Fachliche Vertiefung» und «Masterarbeit» kann eine Nachbesserung angeboten werden. Der Advisor entscheidet über Art und Zeitpunkt der Nachbesserung.
 
 # E. Abschluss und Masterdiplom
 
-###### § 17 Abschluss des Studiums
+###### § 15 Abschluss des Studiums
 
 <sup>1</sup> Der Mastertitel wird vergeben, wenn
 
 - a. 90 Credits erreicht und
-- b. alle Pflichtmodule bestanden sind.
+- b. alle Pflichtmodule gemäss Anhang bestanden sind.
 
-<sup>2</sup> Die Credits müssen in den folgenden Kategorien erworben werden:
+<sup>2</sup> Die Einzelheiten zur Verteilung der zu erwerbenden Credits sind im Anhang geregelt.
 
-- a. Technisch-wissenschaftliche Vertiefung: mindestens 6 Credits,
-- b. Erweiterte theoretische Grundlagen: mindestens 9 Credits,
-- c. Kontextmodule: mindestens 12 Credits,
-- d. Fachliche Vertiefung: 30 Credits,
-- e. Masterarbeit: 27 Credits.
+###### § 16 Abschlussnote
 
-<sup>3</sup> Insgesamt müssen aus den Kategorien gemäss Abs. 2 lit. a und b 18 Credits erworben werden.
+Die Abschlussnote errechnet sich aus dem Durchschnitt der Modulnoten. Die Modulnoten werden nach Credits gewichtet.
 
-<sup>4</sup> Aus den Kategorien gemäss Abs. 2 lit. a, b und c müssen insgesamt 33 Credits, davon 3 Credits für das Modul «Blockmodul», erworben werden.
-
-###### § 18 Abschlussnote
-
-Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
-
-###### § 19 Titel
+###### § 17 Titel
 
 Das Masterstudium wird mit dem Titel «Master of Science ZFH in Engineering mit Vertiefung in [Vertiefungsrichtung]» abgeschlossen.
 
 # F. Schlussbestimmung
 
-###### § 20 Genehmigung und Inkrafttreten
+###### § 18 Aufhebung bisherigen Rechts
 
-Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. November 2008 in Kraft.
+Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften vom 18. September 2008.
 
-[^1]: OS 63, 560. Vom Fachhochschulrat genehmigt am 30. September 2008.
-[^2]: LS 414.252.3.
+# Anhang zur Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang Engineering an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+[^1]: OS 70, 17; Begründung siehe ABl 2014-12-19. Vom Fachhochschulrat genehmigt am 9. Dezember 2014.
+[^2]: Inkrafttreten: 1. August 2015.
