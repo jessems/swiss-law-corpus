@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/1/versions/1179/show_as_json"
+version: "2015-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/1/versions/1787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6925"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ IV B/31/1
 
 Verordnung über die Volksschule
 
-Vom 23.12.2009 (Stand 01.08.2013)
+Vom 23.12.2009 (Stand 01.08.2015)
 
 Der Landrat,
 
-gestützt auf die Artikel 25, 43, 104, 105 und 115 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^1],
+gestützt auf die Artikel 25, 43, 104, 105, 105a und 115 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^1], \*
 
 verordnet:
 
@@ -198,17 +198,17 @@ verordnet:
 
 # 3. Finanzielle Bestimmungen
 
-###### Art. 22 Kantonsbeiträge an die Kosten der Tagesstrukturen
+###### Art. 22 Bemessung der Beiträge an die Tagesstrukturen für Schulpflichtige und an die Betreuung vorschulpflichtiger Kinder \*
 
-<sup>1</sup> Der Kanton richtet den Gemeinden jährlich für jedes betreute Kind einen pauschalen Beitrag an die Betreuungskosten aus.
+<sup>1</sup> Der Kanton richtet jährlich für jedes betreute Kind einen pauschalen Beitrag an die Betreuungskosten aus. \*
 
-<sup>2</sup> Die Beitragshöhe richtet sich nach dem Umfang der täglich in Anspruch genommenen Betreuungseinheiten vor dem Unterricht, über Mittag und am Nachmittag sowie nach der wirtschaftlichen Leistungsfähigkeit der Erziehungsberechtigten gemäss Sozialtarif.
+<sup>2</sup> Die Beitragshöhe richtet sich nach dem Umfang der täglich in Anspruch genommenen Betreuung und nach der wirtschaftlichen Leistungsfähigkeit der Erziehungsberechtigten gemäss Sozialtarif. \*
 
-<sup>3</sup> Der Regierungsrat bestimmt die Höhe der pauschalen Beiträge und legt die Abstufung der Sozialtarife fest.
+<sup>3</sup> Der Landrat bestimmt auf Antrag des Regierungsrates jährlich mit dem Budget den Höchstwert einer Beitragspauschale mit Wirkung auf Beginn des folgenden Schuljahres. \*
 
-<sup>4</sup> Die Ausrichtung der Beiträge erfolgt im Rahmen des vom Landrat bewilligten Budgets. Falls die Mittel nicht ausreichen, werden alle Beiträge prozentual gekürzt.
+<sup>4</sup> Der Regierungsrat legt die Abstufung der Sozialtarife fest. \*
 
-<sup>5</sup> Von den Gesamtkosten der Tagesstrukturen trägt jede Gemeinde einen Anteil in der Höhe von mindestens 10 Prozent.
+<sup>5</sup> Von den Gesamtkosten der Tagesstrukturen für Schulpflichtige trägt jede Gemeinde einen Anteil in der Höhe von mindestens 10 Prozent. \*
 
 ###### Art. 23 Kosten der integrativen Sonderschulung
 
@@ -252,15 +252,29 @@ SBE XI/4 290
 | 24.10.2012 | 01.08.2013 | Art. 6 Abs. 1, a1. | eingefügt | SBE XII/5 |
 | 24.10.2012 | 01.08.2013 | Art. 7a | eingefügt | SBE XII/5 |
 | 24.10.2012 | 01.01.2013 | Art. 16 Abs. 1 | geändert | SBE XII/5 |
+| 24.06.2015 | 01.08.2015 | Ingress | geändert | SBE 2015 24 |
+| 24.06.2015 | 01.08.2015 | Art. 22 | Sachüberschrift geänd. | SBE 2015 24 |
+| 24.06.2015 | 01.08.2015 | Art. 22 Abs. 1 | geändert | SBE 2015 24 |
+| 24.06.2015 | 01.08.2015 | Art. 22 Abs. 2 | geändert | SBE 2015 24 |
+| 24.06.2015 | 01.08.2015 | Art. 22 Abs. 3 | geändert | SBE 2015 24 |
+| 24.06.2015 | 01.08.2015 | Art. 22 Abs. 4 | geändert | SBE 2015 24 |
+| 24.06.2015 | 01.08.2015 | Art. 22 Abs. 5 | geändert | SBE 2015 24 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.12.2009 | 01.08.2011 | Erstfassung | SBE XI/4 290 |
+| Ingress | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
 | Art. 6 Abs. 1, a1. | 24.10.2012 | 01.08.2013 | eingefügt | SBE XII/5 |
 | Art. 7a | 24.10.2012 | 01.08.2013 | eingefügt | SBE XII/5 |
 | Art. 16 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | SBE XII/5 |
+| Art. 22 | 24.06.2015 | 01.08.2015 | Sachüberschrift geänd. | SBE 2015 24 |
+| Art. 22 Abs. 1 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
+| Art. 22 Abs. 2 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
+| Art. 22 Abs. 3 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
+| Art. 22 Abs. 4 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
+| Art. 22 Abs. 5 | 24.06.2015 | 01.08.2015 | geändert | SBE 2015 24 |
 
 [^1]: GS IV B/1/3
 [^2]: Art. 3 in Kraft ab 1. August 2010 (B RR 09.02.2010); Art. 8–10, 12–19 und 24 in Kraft ab 1. August 2010 (B RR 15.06.2010)
