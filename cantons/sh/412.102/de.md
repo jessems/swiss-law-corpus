@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "412.102"
 title: "Verordnung über die Schul- bzw. Studiengelder und die Gebühren im Berufsbildungswesen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/72809/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/72811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14409"
 format: "pdf"
 ---
@@ -113,18 +113,18 @@ V über Schulgelder und Gebühren im Berufsbildungswesen
 
 §4
 1
-Von Studierenden der Höheren Fachschule für Wirtschaft wird ein Höhere
-3)
-Berufsbildung
-Studiengeldbeitrag von 2'700 Franken pro Semester erhoben.
-2 Von Studierenden der Höheren Fachschule für Technik wird ein
-3)
-Studiengeldbeitrag von 2'200 Franken pro Semester erhoben.
-3
-Von ausserkantonalen Studierenden der Höheren Fachschule für
+Von Studierenden der Höheren Fachschule für Wirtschaft wird Höhere
+semesterweise nach Abzug des ordentlichen Kantonsbeitrages Berufsbildung
+gemäss Interkantonaler Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) ein kostendeckender Studiengeldbeitrag erhoben. Die Schulleitung legt jeweils vor
+Beginn des neuen Semesters die konkret zu entrichtenden Beiträ4)
+ge in einem Reglement fest.
+2 Von Studierenden der Höheren Fachschule für Technik wird semesterweise nach Abzug des ordentlichen Kantonsbeitrages gemäss HFSV ein kostendeckender Studiengeldbeitrag erhoben. Die
+Schulleitung legt jeweils vor Beginn des neuen Semesters die kon4)
+kret zu entrichtenden Beiträge in einem Reglement fest.
+3 Von ausserkantonalen Studierenden der Höheren Fachschule für
 Wirtschaft und der Höheren Fachschule für Technik wird zusätzlich
-zu den in Abs. 1 bzw. Abs. 2 genannten Studiengeldbeiträgen das
-volle Studiengeld erhoben, sofern nicht der Wohnsitzkanton aufgrund einer interkantonalen Vereinbarung den Betrag übernimmt.
+zu den in Abs. 1 bzw. 2 genannten kostendeckenden Studiengeldbeiträgen das volle Studiengeld erhoben, sofern nicht der Wohnsitzkanton aufgrund einer interkantonalen Vereinbarung den Kan4)
+tonsbeitrag übernimmt.
 4
 Von Studierenden der Höheren Fachschule für Pflege wird vorbehältlich interkantonaler Vereinbarungen ein Studiengeldbeitrag von
 3)
@@ -144,14 +144,22 @@ die Gebühren im Berufsbildungswesen vom 4. Dezember 1990 bisherigen
 Rechts
 aufgehoben.
 §6
-1
-
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2007 in Kraft.
+2
 1)
 Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+1
 
-2
+Schaffhauser Rechtsbuch 1997
+
+1/2016
+
+3
+
+412.102
+
+V über Schulgelder und Gebühren im Berufsbildungswesen
 
 Fussnoten:
 1) Amtsblatt 2007, S. 1033.
@@ -159,17 +167,8 @@ Fussnoten:
 am 1. Januar 2008 (Amtsblatt 2007, S. 1025).
 3) Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten
 am 1. August 2012 (Amtsblatt 2012, S. 775).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2013
-
-3
-
-412.102
+4) Fassung gemäss RRB vom 16. Dezember 2014, in Kraft getreten am 1. August 2015 (Amtsblatt 2015, S. 1872).
 
 4
-
-V über Schulgelder und Gebühren im Berufsbildungswesen
 
 Schaffhauser Rechtsbuch 1997
