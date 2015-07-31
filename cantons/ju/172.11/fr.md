@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.11"
 title: "Loi d’organisation du Gouvernement et de l’administration cantonale"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/47042/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/47043/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8843"
 format: "pdf"
 ---
@@ -368,14 +368,24 @@ l'administration et à le conseiller dans l'organisation de celle-ci.
 Art. 265)
 Art. 26a6) Le chancelier assure la coordination entre le Gouvernement et
 le Parlement.
+Suppléance
+
+Art. 26b15) En accord avec le Bureau du Parlement et le Gouvernement,
+le Chancelier d'Etat et le Secrétaire du Parlement organisent leur
+suppléance respective.
+
 Renvoi
 
 Art. 277) Pour le reste, les attributions de la Chancellerie sont réglées
 par voie de décret.
 Art. 285)
+
+6
+
+172.11
+
 CHAPITRE II : Les départements
 subordonnés
-
 Organisation
 
 et
@@ -397,10 +407,6 @@ de base ainsi que des services mobiles9).
 3
 
 Les services fixes et mobiles sont définis par voie de décret9).
-
-6
-
-172.11
 
 4
 
@@ -451,11 +457,15 @@ Gouvernement
 Art. 32 1 Sur décision du Gouvernement, les départements et la
 Chancellerie accomplissent les tâches de l'administration cantonale dont
 l'exécution n'est pas attribuée à une instance administrative déterminée.
+
+7
+
+172.11
+
 2
 
 Sont réservées les tâches administratives attribuées par la législation à
 des particuliers ou à des institutions spéciales de droit public ou privé.
-
 Conflits de
 compétence au
 sein des
@@ -472,12 +482,17 @@ service et d'office
 
 Art. 34 Les chefs de département, de service et d'office ont en
 particulier les tâches suivantes :
+
+Tâches
+particulières des
+chefs de service
+et d'office
+
+Art. 35 1 Les chefs de service et d'office sont les collaborateurs directs
+du chef de département.
+
 a) ils définissent périodiquement les objectifs à atteindre et les tâches à
 accomplir;
-
-7
-
-172.11
 b) ils planifient les activités dont ils sont responsables et préparent leur
 budget;
 c) ils rendent les décisions et, le cas échéant, édictent les directives qui
@@ -487,13 +502,7 @@ leur sont subordonnés;
 e) ils informent l'administration des activités de leurs services et offices;
 f) ils exercent les compétences qui leur sont attribuées par la
 législation.
-Tâches
-particulières des
-chefs de service
-et d'office
 
-Art. 35 1 Les chefs de service et d'office sont les collaborateurs directs
-du chef de département.
 2
 
 En plus des tâches définies à l'article 34 de la présente loi :
@@ -516,6 +525,11 @@ problèmes relatifs à leur collaboration et à leur coordination.
 
 La conférence peut faire des propositions aux chefs de département et
 au Gouvernement.
+
+8
+
+172.11
+
 CHAPITRE III : Le pouvoir d'organisation administrative
 Le pouvoir
 d'organisation du
@@ -534,16 +548,12 @@ des services et offices qui leur sont subordonnés.
 
 4
 
-Il peut aussi supprimer des unités administratives citées à l'alinéa 1.
-
-8
-
-172.11
-
 Le pouvoir
 d'organisation du
 Gouvernement et
 de l'administration
+
+Il peut aussi supprimer des unités administratives citées à l'alinéa 1.
 
 Art. 38 1 Dans les limites de la présente loi et des décrets du Parlement,
 le Gouvernement précise au besoin l'organisation et les compétences
@@ -588,6 +598,10 @@ Référendum
 
 Art. 40 La présente loi est soumise au peuple.
 
+9
+
+172.11
+
 Entrée en
 vigueur
 
@@ -599,10 +613,6 @@ AU NOM DE L'ASSEMBLEE CONSTITUANTE
 DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
-
-9
-
-172.11
 
 1)
 
@@ -646,6 +656,10 @@ actes législatifs liés à la prolongation de la législature, en vigueur depui
 Nouvelle teneur selon le ch. III de la loi du 1er octobre 2014 portant modification des
 actes législatifs liés au changement de statut des magistrats, fonctionnaires,
 employés de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+15)
+Introduit par le ch. IV de la loi du 17 décembre 2014 modifiant les actes législatifs
+liés au rattachement du Secrétariat du Parlement à la Chancellerie d'Etat, en
+vigueur depuis le 1er août 2015
 2)
 
 10
