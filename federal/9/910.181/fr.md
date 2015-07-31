@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150701-fr-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 1er juillet 2015)
+du 22 septembre 1997 (Etat le 1er août 2015)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 11, al. 2, 12, al. 2, 13, al. 3bis, 15, al. 2, 16a, al. 1 et 2, 16h, 16k, al. 1,
@@ -67,8 +67,8 @@ Art. 37
 Promotion de l’agriculture en général
 
 Utilisation des produits et substances visés à l’art. 16j, al. 2,
-let. b et c, de l’ordonnance sur l’agriculture biologique
-pour la transformation de denrées alimentaires
+let. b et c, de l’ordonnance sur l’agriculture biologique pour la
+transformation de denrées alimentaires
 
 1 Peuvent être utilisés pour la transformation de denrées alimentaires sauf la levure
 et le vin:8
@@ -133,8 +133,8 @@ Art. 3a12
 910.181
 
 Utilisation des produits et substances visés à l’art. 16j, al. 2,
-let. b et c, de l’ordonnance sur l’agriculture biologique pour
-la transformation de levures
+let. b et c, de l’ordonnance sur l’agriculture biologique pour la
+transformation de levures
 
 1 Peuvent être utilisées pour la production, la fabrication et l’élaboration de levures
 
@@ -260,8 +260,8 @@ d’autres caractéristiques relatives à l’hébergement des diverses espèces
 sont fixées dans l’annexe 6.
 Art. 4abis 20
 
-Additifs pour l’alimentation animale, auxiliaires
-technologiques et méthodes de transformation interdits
+Additifs pour l’alimentation animale, auxiliaires technologiques et
+méthodes de transformation interdits
 
 1 Sont interdits les additifs pour l’alimentation animale et les auxiliaires technologiques suivants:
 
@@ -312,8 +312,8 @@ de synthèse peuvent exceptionnellement être utilisés.
 tion des graisses et le raffinage au moyen d’un traitement chimique sont interdits.
 Art. 4b21
 
-Utilisation de matières premières d’aliments pour animaux
-et d’additifs pour l’alimentation animale
+Utilisation de matières premières d’aliments pour animaux et
+d’additifs pour l’alimentation animale
 
 1 Pour
 
@@ -1366,24 +1366,22 @@ Paille, autres matières à paillis
 2.1. Produits d’origine minérale
 Phosphate naturel tendre*
 Phosphate alumino-calcique*
-Scories provenant de la fabrication de fer
-et d’acier*
+Scories provenant de la fabrication de fer et
+d’acier*
 Sel brut de potassium contenant du sel
+Tiré de sel brut de potasse. A utiliser
 de magnésium*
+uniquement après mise en évidence
+d’une carence en potassium à l’aide
+d’échantillons du sol
 Sulfate de potassium*
-
 Tiré de sel brut de potasse. A utiliser
 uniquement après mise en évidence
 d’une carence en potassium à l’aide
 d’échantillons du sol
-Tiré de sel brut de potasse. A utiliser
-uniquement après mise en évidence
-d’une carence en potassium à l’aide
-d’échantillons du sol
-
-Carbonate de calcium d’origine naturelle
-(p. ex. craie, marne, roche calcique moulue, maërl [lithotamne, calcaire d’algues
-marines], craie phosphatée)
+Carbonate de calcium d’origine naturelle (p.
+ex. craie, marne, roche calcique moulue,
+maërl [lithotamne, calcaire d’algues marines], craie phosphatée)
 
 59
 
@@ -1407,19 +1405,13 @@ Agriculture biologique. O du DEFR
 
 Dénomination
 
-Carbonate de calcium et de magnésium
-(p. ex. : craie magnésienne, roche calcique magnésienne moulue, dolomite)
+Carbonate de calcium et de magnésium (p.
+ex. : craie magnésienne, roche calcique
+magnésienne moulue, dolomite)
 Chaux dérivée de la production de sucre
 (Ricokalk)*
 Sulfate de magnésium (p. ex. kiésérite)*
 Solution de chlorure de calcium*
-Sulfate de calcium (gypse)
-Soufre élémentaire*
-Chlorure de sodium*
-Argiles préparées (p. ex. perlite,
-vermiculite)
-Farines de pierre (p. ex. farines de quartz,
-de basalte, d’argile)
 
 Description; exigences concernant la composition;
 règles d’utilisation
@@ -1428,7 +1420,14 @@ Uniquement d’origine naturelle
 Traitement foliaire, après mise en
 évidence d’une carence en calcium
 Uniquement d’origine naturelle
+
+Sulfate de calcium (gypse)
+Soufre élémentaire*
+Chlorure de sodium*
 Uniquement sel gemme
+Argiles préparées (p. ex. perlite, vermiculite)
+Farines de pierre (p. ex. farines de quartz, de
+basalte, d’argile)
 
 2.2. Produits organiques et organo-minéraux
 Fumier*
@@ -1438,16 +1437,12 @@ Indication des espèces animales
 Fumier séché et fiente de volaille
 Indication des espèces animales
 déshydratée*
-Excréments animaux compostés,
-Indication des espèces animales
-y compris les fientes de volaille et
-le fumier composté*
-Excréments animaux liquides
-Utilisation après fermentation contrô(lisier, urine)*
-lée et/ou dilution appropriée
-Compost ou digestats provenant
-Déchets ménagers triés, compostés ou
-de déchets ménagers*
+Excréments animaux compostés, y compris Indication des espèces animales
+les fientes de volaille et le fumier composté*
+Excréments animaux liquides (lisier, urine)* Utilisation après fermentation
+contrôlée et/ou dilution appropriée
+Compost ou digestats provenant de déchets Déchets ménagers triés, compostés ou
+ménagers*
 issus de la méthanisation lors de la
 production de biogaz. Uniquement
 déchets végétaux et animaux. Produits
@@ -1461,31 +1456,37 @@ chrome (au total): 70; chrome (VI):
 Tourbe
 Uniquement pour la sélection végétale
 et les terres de bruyère
+Substrat de champignonnières
+La composition initiale du substrat doit
+être limitée à des produits mentionnés
+dans la présente liste
 
 21
 
 910.181
 
-Promotion de l’agriculture en général
-
 Dénomination
-
-Description; exigences concernant la composition;
-règles d’utilisation
-
-Substrat de champignonnières
-
-La composition initiale du substrat doit
-être limitée à des produits mentionnés
-dans la présente liste
 
 Déjections de vers (lombricompost) et
 d’insectes
 Guano*
 Mélanges de matériel végétal et/ou
-d’excréments animaux compostés ou
-fermentés énumérés dans la présente
+d’excréments animaux compostés
+ou fermentés énumérés dans la présente
 annexe
+
+Promotion de l’agriculture en général
+
+Description; exigences concernant la composition;
+règles d’utilisation
+
+Indication des espèces animales
+Compostés ou issus de la
+méthanisation lors de la production de
+biogaz
+Ne pas appliquer sur les parties
+comestibles de la plante
+
 Les produits et les sous-produits d’origine
 animale mentionnés ci-dessous*:
 – farine de sang***
@@ -1497,15 +1498,17 @@ animale mentionnés ci-dessous*:
 – farine de poisson
 – farine de plumes et de poils
 – laine
-– chiquettes de laines (production de
-feutre)
+– chiquettes de laines (production de feutre)
 – parties de peaux d’animaux (farine de
+Teneur maximale de la matière sèche
 cuir)
+en chrome (VI) en mg/kg: 0***
 – poils de soies
 – produits laitiers
 – protéines hydrolysées
-Par exemple les produits et les sous-produits d’origine végétale mentionnés
-ci-dessous:
+Ne pas appliquer sur les parties comestibles de la plante
+Par exemple les produits et les sous-produits
+d’origine végétale mentionnés ci-dessous:
 – farine de tourteau d’oléagineux
 – coques de cacao
 – germes de malt
@@ -1513,31 +1516,9 @@ ci-dessous:
 – vinasse, mélasse
 – marc
 Drêche et extraits de drêche
-
-22
-
-Indication des espèces animales
-Compostés ou issus de la méthanisation lors de la production de biogaz
-Ne pas appliquer sur les parties comestibles de la plante
-
-Teneur maximale de la matière sèche
-en chrome (VI) en mg/kg: 0***
-Ne pas appliquer sur les parties comestibles de la plante
-
 D’origine suisse, exclusion des drêches
 ammoniacales
-
-Agriculture biologique. O du DEFR
-
-910.181
-
-Dénomination
-
-Description; exigences concernant la composition;
-règles d’utilisation
-
 Algues et produits d’algues*
-
 Obtenus directement et uniquement
 par:
 a. traitement physiques incluant
@@ -1546,12 +1527,28 @@ broyage;
 b. extraction à l’eau, ou avec des
 solutions acides et/ou basiques; ou
 c. fermentation.
-Uniquement si elle est obtenue dans le
+22
+
+Agriculture biologique. O du DEFR
+
+Dénomination
+
+910.181
+
+Description; exigences concernant la composition;
+règles d’utilisation
+
+Chitine (polysaccharide obtenu à partir de la Uniquement si elle est obtenue dans le
+carapace de crustacés
 contexte d’une pêche durable
+Leonardite (sédiments organiques bruts,
 Uniquement si elle est obtenue en tant
+riches en acides humiques)
 que sous-produit d’activités minières
+Sédiments anaérobies riches en matières
 Uniquement les sédiments organiques
-qui sont des sous-produits de la gestion
+organiques provenant de masses d’eau douce qui sont des sous-produits de la gestion
+(p. ex. sapropèle)
 des masses d’eau douce ou qui sont
 extraits d’anciennes masses d’eau
 douce
@@ -1567,39 +1564,17 @@ de matière sèche: cadmium: 0,7;
 cuivre: 70; nickel: 25; plomb: 45;
 zinc: 200; mercure: 0,4 ; chrome
 (total): 70; chrome (VI): 0**
+Sciures et copeaux de bois
 Bois non traité chimiquement
+Compost d’écorces
 Bois non traité chimiquement
+Cendres de bois
 Bois non traité chimiquement, ainsi
 que seules les cendres produites dans
 l’exploitation ou avec une autorisation
 selon l’ordonnance sur les engrais***
-
-Chitine (polysaccharide obtenu à partir de
-la carapace de crustacés
-Leonardite (sédiments organiques bruts,
-riches en acides humiques)
-Sédiments anaérobies riches en matières
-organiques provenant de masses d’eau
-douce (p. ex. sapropèle)
-
-Sciures et copeaux de bois
-Compost d’écorces
-Cendres de bois
-
 2.3 Oligo-éléments
 Oligo-éléments*
-
-23
-
-910.181
-
-Dénomination
-
-Promotion de l’agriculture en général
-
-Description; exigences concernant la composition;
-règles d’utilisation
-
 2.4 Cultures de micro-organismes pour le traitement des sols
 Préparations à base de micro-organismes
 Uniquement micro-organismes non
@@ -1614,6 +1589,16 @@ thés
 Liquide obtenu après homogénéisation
 ou élimination du matériel végétal
 ayant macéré dans l’eau
+23
+
+910.181
+
+Dénomination
+
+Promotion de l’agriculture en général
+
+Description; exigences concernant la composition;
+règles d’utilisation
 
 Préparations bio-dynamiques
 4. Substrats
@@ -1625,70 +1610,66 @@ Part de tourbe: max. 70 % vol.
 Pour la production de champignons, des substrats peuvent être employés s’ils comprennent uniquement les composants suivants:
 Provenant d’exploitations biologiques
 5.1 Fumier et excréments animaux
-Le fumier d’équidés peut être
-utilisé, à condition que le détenteur:
-
-a. utilise de la paille issue de la culture biologique;
+Le fumier d’équidés peut être utilisé, à
+a. utilise de la paille issue de la
+condition que le détenteur:
+culture biologique;
 b. respecte les prescriptions de
-l’ordonnance sur l’agriculture biologique en matière
+l’ordonnance sur l’agriculture
+biologique en matière
 d’affouragement;
 c. accorde à l’organe de certification
-un droit de contrôle sur sa production
-chevaline.
-
-5.2 Pour autant que leur part ne dépasse
-pas 25 % du poids de tous les composants****, les substrats ci-dessous ne
-provenant pas d’exploitations biologiques, si les substrats équivalents
-provenant d’exploitations biologiques
-ne sont pas disponibles et si le besoin
-en est reconnu par l’organisme de certification
+un droit de contrôle sur sa
+production chevaline.
+5.2 Pour autant que leur part ne dépasse pas
+25 % du poids de tous les
+composants****, les substrats ci-dessous
+ne provenant pas d’exploitations
+biologiques, si les substrats équivalents
+provenant d’exploitations biologiques ne
+sont pas disponibles et si le besoin en est
+reconnu par l’organisme de certification
 Fumier
-
-24
 
 Mélange d’excréments animaux et de
 matière végétale (litière). Indication
 obligatoire des espèces animales
 
-910.181
-
-Agriculture biologique. O du DEFR
-
-Dénomination
-
-Description; exigences concernant la composition;
-règles d’utilisation
-
-Fumier séché et fiente de volaille
-déshydratée
+Fumier séché et fiente de volaille déshy- Indication obligatoire des espèces
+dratée
+animales
+Compost d’excréments animaux, y
+compris les fientes de volaille et le fumier composté
 
 Indication obligatoire des espèces
 animales
 
-Compost d’excréments animaux,
-y compris les fientes de volaille
-et le fumier composté
-
-Indication obligatoire des espèces
-animales
-
-Excréments animaux liquides
-(lisier, urine)
+Excréments animaux liquides (lisier,
+urine)
 
 Utilisation après fermentation contrôlée et/ou dilution appropriée
 
-5.3 Autres produits d’origine agricole
-(paille par ex.)
-
-Provenant d’exploitations biologiques
-
+5.3 Autres produits d’origine agricole (paille Provenant d’exploitations biologiques
+par ex.)
 5.4 Tourbe, bois
 
 Non traités chimiquement
 
 5.5 Produits d’origine minérale
 
-Conformément au ch. 2.1 de la présente annexe
+Conformément au ch. 2.1 de la
+présente annexe
+
+24
+
+Agriculture biologique. O du DEFR
+
+Dénomination
+
+910.181
+
+Description; exigences concernant la composition;
+règles d’utilisation
 
 5.6 Eau, terre
 *
@@ -1710,8 +1691,8 @@ Promotion de l’agriculture en général
 Annexe 361
 (art. 3)
 
-Produits et substances destinés à la fabrication
-de denrées alimentaires transformées
+Produits et substances destinés à la fabrication de denrées
+alimentaires transformées
 Partie A:
 Additifs alimentaires autorisés, y compris les supports
 L’utilisation de tous les additifs est soumise aux restrictions selon l’ordonnance du
@@ -1720,66 +1701,58 @@ Code
 
 Dénomination
 
-d’origine végétale
-
-d’origine animale
-
 E 153
 
 Charbon végétal
 
-Non admis
+Conditions d’utilisation pour la préparation de denrées alimentaires
+d’origine végétale
 
-E 160b* Annatto, bixine,
-norbixine
-
-Non admis
-
-E 170
-
-Carbonate de calcium
-
-E 220
-ou
-E 224
-
-Dioxyde de soufre
-
-E 250
-ou
-E 252
-
-Nitrite de sodium
-
-Admis uniquement pour
-colorer ni enrichir des
-produits en calcium
-Admis uniquement dans
-les vins de fruits (vins
-élaborés à partir de fruits
-autres que le raisin)
-Dans les vins de fruits sans
-addition de sucre et dans
-l’hydromel: 50 mg/l (*)
-Dans le cidre et le poiré
-avec addition de sucre ou
-de jus concentré après
-fermentation: 100 mg/l (*)
-(*) Teneurs maximales
-disponibles provenant de
-toutes les sources, exprimées en SO2 en mg/l
-Non admis
+d’origine animale
 
 Admis uniquement dans le
 fromage de chèvre cendré
 et dans le morbier
+E 160b* Annatto, bixine, norbixine Non admis
 Admis uniquement dans
 les fromages Red Leicester, Double Gloucester,
 Cheddar et Mimolette
+E 170
+Carbonate de calcium
 Admis uniquement pour
-colorer ni enrichir des
+Admis uniquement pour
+colorer ni enrichir des pro- colorer ni enrichir des
 produits en calcium
-Admis
+duits en calcium
+E 220
+Dioxyde de soufre
+Admis uniquement dans les Admis
+ou
+vins de fruits (vins élaborés à
+partir de fruits autres que le
+E 224
+Disulfite de potassium
+raisin)
+Dans les vins de fruits sans
+addition de sucre et dans
+l’hydromel: 50 mg/l (*)
+Dans le cidre et le poiré avec
+addition de sucre ou de jus
+concentré après fermentation:
+100 mg/l (*)
+(*) Teneurs maximales
+disponibles provenant de
+toutes les sources, exprimées
+en SO2 en mg/l
+E 250
+Nitrite de sodium
+Non admis
+Admis uniquement dans
+ou
+les produits à base de
+Nitrate de potassium
+E 252
+viande
 
 61
 
@@ -1787,15 +1760,7 @@ Admis
 
 26
 
-Disulfite de potassium
-
-Nitrate de potassium
-
-Conditions d’utilisation pour la préparation de denrées alimentaires
-
-Admis uniquement dans
-les produits à base de
-viande
+Non admis
 
 Nouvelle teneur selon le ch. III al. 2 de l’O du DEFR du 31 oct. 2012 (RO 2012 6357).
 Mise à jour selon le ch. I de l’O du DEFR du 15 mai 2013, en vigueur depuis le
@@ -1813,92 +1778,6 @@ Dénomination
 Conditions d’utilisation pour la préparation de denrées alimentaires
 d’origine végétale
 
-E 270
-E 290
-E 296
-E 300
-
-Acide lactique
-Dioxyde de carbone
-Acide malique
-Acide ascorbique
-
-Admis
-Admis
-Admis
-Admis
-
-E 301
-
-Ascorbate de sodium
-
-Non admis
-
-E 306*
-
-Extrait riche en
-tocophérol
-
-E 322*
-
-Lécithine
-
-Admis uniquement comme
-antioxydant pour les
-graisses et huiles
-Admis
-
-E 325
-
-Lactate de sodium
-
-Non admis
-
-E 330
-Acide citrique
-E 331
-Citrates de sodium
-E 333
-Citrate de calcium
-E 334
-Acide tartrique L (+)/–
-E 335
-Tartrate de sodium
-E 336
-Tartrate de potassium
-E 341 (i) Phosphate monocalcique
-E 400
-
-Acide alginique
-
-Admis
-Non admis
-Admis
-Admis
-Admis
-Admis
-Admis uniquement en tant
-que poudre à lever
-Admis
-
-E 401
-
-Alginate de sodium
-
-Admis
-
-E 402
-
-Alginate de potassium
-
-Admis
-
-E 406
-
-Agar-agar
-
-Admis
-
 d’origine animale
 
 E 250: Dose indicative
@@ -1913,37 +1792,89 @@ NaNO2: 50 mg/kg
 E 252: quantité maximale
 résiduelle exprimée en
 NaNO3: 50 mg/kg
+E 270
+Acide lactique
 Admis
+Admis
+Admis
+Admis
+E 290
+Dioxyde de carbone
+E 296
+Acide malique
 Admis
 Non admis
+E 300
+Acide ascorbique
+Admis
 Admis uniquement dans
 les produits à base de
 viande
+E 301
+Ascorbate de sodium
+Non admis
 Admis uniquement dans
 les produits à base de
 viande en liaison avec les
 nitrites et nitrates
-Admis uniquement comme
-antioxydant pour les
+E 306* Extrait riche en tocophérol Admis uniquement comme Admis uniquement comme
+antioxydant pour les graisses antioxydant pour les
 graisses et huiles
+et huiles
+E 322* Lécithine
+Admis
 Admis uniquement dans
 les produits laitiers
+E 325
+Lactate de sodium
+Non admis
 Admis uniquement dans
 les produits laitiers et les
 produits à base de viande
-Non admis
+E 330
+Acide citrique
 Admis
 Non admis
 Non admis
+Admis
+E 331
+Citrates de sodium
+E 333
+Citrate de calcium
+Admis
+Non admis
+E 334
+Acide tartrique L (+)/–
+Admis
 Non admis
 Non admis
+E 335
+Tartrate de sodium
+Admis
+E 336
+Tartrate de potassium
+Admis
 Non admis
+E 341 (i) Phosphate monocalcique Admis uniquement en tant Non admis
+que poudre à lever
+E 400
+Acide alginique
+Admis
 Admis uniquement dans
 les produits laitiers
+E 401
+Alginate de sodium
+Admis
 Admis uniquement dans
 les produits laitiers
+E 402
+Alginate de potassium
+Admis
 Admis uniquement dans
 les produits laitiers
+E 406
+Agar-agar
+Admis
 Admis uniquement dans
 les produits laitiers et les
 produits à base de viande
@@ -1975,8 +1906,8 @@ Admis
 
 E 410*
 
-Farine de graines
-de caroube
+Farine de graines de
+caroube
 Farine de graines de guar
 Gomme arabique
 Xanthan
@@ -1990,113 +1921,84 @@ E 415
 E 422
 
 E 440*(i) Pectine
-
-Admis
-Admis
-Admis
-Admis uniquement dans
-les extraits végétaux
-Admis
-
 E 464
-
-Hydroxypropylméthylcellulose
-
-Admis uniquement comme
-matériel d’encapsulage
-pour capsules
-Admis
-
 E 500
-
-Carbonates de sodium
 
 E 501
 E 503
 E 504
-
-Admis
-Admis
-Admis
-
 E 509
-
-Carbonates de potassium
-Carbonates d’ammonium
-Carbonates de
-magnésium
-Chlorure de calcium
-
 E 516
-
-Sulfate de calcium
-
 E 524
-
-Hydoxyde de sodium
-
 E 551
-
-Dioxyde de silicium
-
 E 553b
-
-Talc
-
-Admis uniquement comme
-support
-Admis uniquement comme
-traitement de surface du
-«Laugengebäck»
-Admis uniquement comme
-antiagglomérant pour
-herbes et épices
-Admis
-
 E 938
 E 939
 E 941
 E 948
 
-Argon
-Hélium
-Azote
-Oxygène
-
 Admis
 Admis
 Admis
+Admis uniquement dans les
+extraits végétaux
 Admis
-
-Non admis
 
 Admis
 Admis
 Admis
 Non admis
+
 Admis uniquement dans
 les produits laitiers
-Admis uniquement comme
-matériel d’encapsulage
+HydroxypropylAdmis uniquement comme Admis uniquement comme
+méthylcellulose
+matériel d’encapsulage pour matériel d’encapsulage
 pour capsules
+capsules
+Carbonates de sodium
+Admis
 Admis uniquement dans la
 confiture de lait (ou «dulce
 de leche»), le beurre de
 crème acidulée et le
 fromage au lait acidulé
 Non admis
+Carbonates de potassium Admis
+Carbonates d’ammonium Admis
+Non admis
+Carbonates de magnésium Admis
 Non admis
 Non admis
 Admis uniquement pour la
+Chlorure de calcium
 coagulation du lait
-Non admis
-Non admis
-Non admis
+Sulfate de calcium
+Admis uniquement comme Non admis
+support
+Hydoxyde de sodium
+Admis uniquement comme Non admis
+traitement de surface du
+«Laugengebäck»
+Dioxyde de silicium
+Admis uniquement comme Non admis
+antiagglomérant pour herbes
+et épices
+Talc
+Admis
 Admis uniquement comme
 agent d’enrobage pour les
 produits à base de viande
+Argon
 Admis
 Admis
+Hélium
+Admis
+Admis
+Azote
+Admis
+Admis
+Oxygène
 Admis
 Admis
 
@@ -2123,8 +2025,6 @@ Dénomination
 Conditions d’utilisation pour la préparation de denrées alimentaires
 d’origine végétale
 
-d’origine animale
-
 Eau
 
 Eau potable au sens de
@@ -2132,19 +2032,28 @@ l’ordonnance du DFI du
 23 novembre 2005 sur l’eau
 potable, l’eau de source et
 l’eau minérale63
+Chlorure de calcium
 Admis uniquement comme
 agent de coagulation
+Carbonate de calcium
 Admis
 Admis
+Hydroxyde de calcium
+Sulfate de calcium
 Admis uniquement comme
 agent de coagulation
-Admis uniquement comme
+Chlorure de magnésium (ou nigari) Admis uniquement comme
 agent de coagulation
-Admis uniquement pour
-le séchage du raisin
-Admis uniquement pour
-la production de sucre
+Carbonates de potassium
+Admis uniquement pour le
+séchage du raisin
+Carbonates de sodium
+Admis uniquement pour la
+production de sucre
 Non admis
+Acide lactique
+
+d’origine animale
 
 Eau potable au sens de
 l’ordonnance du DFI du
@@ -2152,16 +2061,21 @@ l’ordonnance du DFI du
 potable, l’eau de source et
 l’eau minérale
 Non admis
-
-Chlorure de calcium
-Carbonate de calcium
-Hydroxyde de calcium
-Sulfate de calcium
-Chlorure de magnésium
-(ou nigari)
-Carbonates de potassium
-Carbonates de sodium
-Acide lactique
+Non admis
+Non admis
+Non admis
+Non admis
+Non admis
+Non admis
+Admis uniquement pour la
+régulation du pH de la
+saumure dans la fabrication
+de fromage
+Admis uniquement pour la
+régulation du pH de la
+saumure dans la fabrication
+de fromage
+Non admis
 
 Acide citrique
 
@@ -2171,33 +2085,25 @@ l’hydrolyse de l’amidon
 
 Hydroxyde de sodium
 
-Admis uniquement pour
-la production de sucre et
-d’huile de colza
-(Brassica spp.)
-Admis uniquement pour
-la production de sucre
+Admis uniquement pour la
+production de sucre et d’huile
+de colza (Brassica spp.)
+Admis uniquement pour la
+Admis uniquement pour la
+production de sucre
+production de gélatine
+Non admis
+Admis uniquement pour la
+production de gélatine et
+pour la régulation du pH de
+la saumure dans la fabrication de Gouda, d’Edam, de
+Maasdammer, de Boerenkaas, de Friese et de Leidse
+Nagelkaas
 
 Acide sulfurique
+Acide chlorhydrique
 
 63
-
-Non admis
-Non admis
-Non admis
-Non admis
-Non admis
-Non admis
-Admis uniquement pour
-la régulation du pH de
-la saumure dans la fabrication de fromage
-Admis uniquement pour
-la régulation du pH de
-la saumure dans la fabrication de fromage
-Non admis
-
-Admis uniquement pour
-la production de gélatine
 
 RS 817.022.102
 
@@ -2213,10 +2119,6 @@ Conditions d’utilisation pour la préparation de denrées alimentaires
 d’origine végétale
 
 d’origine animale
-
-Acide chlorhydrique
-
-Non admis
 
 Hydroxyde d’ammonium
 
@@ -2241,21 +2143,14 @@ Admis
 Admis
 Admis
 Admis uniquement comme
-lubrifiant, agent antiadhérent ou antimoussant
+lubrifiant, agent antiadhérent
+ou antimoussant
 Admis
 
-Admis uniquement pour
-la production de gélatine et
-pour la régulation du pH
-de la saumure dans la
-fabrication de Gouda,
-d’Edam, de Maasdammer,
-de Boerenkaas, de Friese et
-de Leidse Nagelkaas
-Admis uniquement pour
-la production de gélatine
-Admis uniquement pour
-la production de gélatine
+Admis uniquement pour la
+production de gélatine
+Admis uniquement pour la
+production de gélatine
 Admis
 Admis
 Admis uniquement comme
@@ -2268,8 +2163,8 @@ Caséine
 Gélatine
 Ichtyocolle
 Huiles végétales
-Gel ou solution colloïdale
-de dioxyde de silicium
+Gel ou solution colloïdale de
+dioxyde de silicium
 Charbon activé
 Talc
 
@@ -2279,19 +2174,18 @@ Caolin
 
 Admis
 Admis uniquement en
-conformité avec le critère
-de pureté spécifique pour
+conformité avec le critère de
+pureté spécifique pour
 l’additif alimentaire E 553b
 Admis uniquement en
-conformité avec le critère
-de pureté spécifique pour
+conformité avec le critère de
+pureté spécifique pour
 l’additif alimentaire E 558
 
 Cellulose
 
-Admis uniquement en
-conformité avec le critère
-de pureté spécifique pour
+Admis uniquement en conformité avec le critère de
+pureté spécifique pour
 l’additif alimentaire E 559
 Admis
 
@@ -2302,6 +2196,19 @@ Admis
 Perlite
 
 Admis
+
+Coques de noisettes
+Farine de riz
+Cire d’abeilles
+
+Admis
+Admis
+Admis uniquement comme
+agent antiadhérent
+Admis uniquement comme
+agent antiadhérent
+
+Cire de carnauba
 
 30
 
@@ -2323,49 +2230,29 @@ spécifique pour l’additif
 alimentaire E 558
 Non admis
 
-Admis uniquement pour
-la production de gélatine
-Admis uniquement pour
-la production de gélatine
-Admis uniquement pour
-la production de gélatine
+Admis uniquement pour la
+production de gélatine
+Admis uniquement pour la
+production de gélatine
+Admis uniquement pour la
+production de gélatine
+Non admis
+Non admis
+Non admis
+Non admis
 
 910.181
 
 Agriculture biologique. O du DEFR
 
-Dénomination
-
-Coques de noisettes
-Farine de riz
-Cire d’abeilles
-Cire de carnauba
-
 2.
-
-Conditions d’utilisation pour la préparation de denrées alimentaires
-d’origine végétale
-
-d’origine animale
-
-Admis
-Admis
-Admis uniquement comme
-agent antiadhérent
-Admis uniquement comme
-agent antiadhérent
-
-Non admis
-Non admis
-Non admis
-Non admis
 
 Auxiliaires utilisés indirectement et autres produits autorisés
 dans la transformation d’ingrédients d’origine agricole produits
 biologiquement
 
-Bois, rognures et farines de bois
-non traités
+Bois, rognures et farines de bois non
+traités
 
 Production de fumée pour la fumaison
 
@@ -2397,11 +2284,8 @@ Graisses animales naturelles
 Agent d’enrobage pour œufs
 
 Colorants autorisés d’une manière
-générale dans la législation relative
-aux denrées alimentaires
-
-Marquage des œufs, de viande et
-de fromage
+Marquage des œufs, de viande et de frogénérale dans la législation relative aux mage
+denrées alimentaires
 
 Partie C:
 Ingrédients agricoles non issus de l’agriculture biologique
@@ -2415,17 +2299,8 @@ Groseilles à maquereau (Ribes crispa L.)
 Fruits de la passion (Passiflora edulis)
 Framboises séchées (Rubus idaeus L.)
 Groseilles rouges séchées (Ribes rubrum L.)
-64
-
-RS 817.022.108
-
-31
-
-910.181
 
 1.2.
-
-Promotion de l’agriculture en général
 
 Epices comestibles et herbes aromatiques
 
@@ -2435,7 +2310,17 @@ Petit galanga (Alpinia officinarum)
 Safran bâtard (Cartamus tinctorius)
 Cresson de fontaine (Nasturtium officinale)
 
+64
+
+RS 817.022.108
+
+31
+
+910.181
+
 1.3.
+
+Promotion de l’agriculture en général
 
 Divers
 
@@ -2487,6 +2372,7 @@ méthodes traditionnelles d’élaboration des denrées alimentaires
 Gélatine
 Petit-lait en poudre
 Boyaux naturels
+
 32
 
 910.181
@@ -2496,8 +2382,8 @@ Agriculture biologique. O du DEFR
 Annexe 3a65
 (art. 3a)
 
-Substances pouvant être utilisées pour l’élaboration de levures
-et de produits à base de levures
+Substances pouvant être utilisées pour l’élaboration de levures et
+de produits à base de levures
 Nom
 
 Conditions particulières
@@ -2508,8 +2394,8 @@ Acide citrique
 Acide lactique
 Azote
 Oxygène
-Fécule de pommes
-de terre
+Fécule de pommes de
+terre
 Carbonates de sodium
 Huiles végétales
 
@@ -2521,30 +2407,33 @@ Fabrication et élaboration de levures
 
 Admis
 Admis
-Admis uniquement pour la régulation du pH dans la production de
-levures
-Admis uniquement pour la régulation du pH dans la production de
-levures
+Admis uniquement pour la
+régulation du pH dans la production
+de levures
+Admis uniquement pour la
+régulation du pH dans la production
+de levures
 Admis
 Admis
-Admis uniquement pour
-la filtration
-Admis uniquement pour
-la régulation du pH
-Admis uniquement comme
-lubrifiant, agent antiadhérent
-ou antimoussant
+Admis uniquement pour la filtration
 
 Non admis
 Admis
 Non admis
+
+Admis uniquement pour la
+régulation du pH
+Admis uniquement comme
+lubrifiant, agent antiadhérent ou
+antimoussant
+
 Non admis
 Admis
 Admis
-Admis uniquement pour
-la filtration
-Admis uniquement pour
-la régulation du pH
+Admis uniquement pour la
+filtration
+Admis uniquement pour la
+régulation du pH
 Admis uniquement comme
 lubrifiant, agent antiadhérent
 ou antimoussant
@@ -2649,8 +2538,8 @@ Ch. 10: clarification
 
 – Charbon à usage œnologique
 – Gélatine alimentaire(2)
-– Matières protéiques d’origine végétale issues
-de blé ou de pois(2)
+– Matières protéiques d’origine végétale issues de
+blé ou de pois(2)
 – Colle de poisson(2)
 – Ovalbumine(2)
 – Tanins(2)
@@ -2767,8 +2656,8 @@ animaux portant ou destinés à porter des
 indications faisant référence à la conversion
 à l’agriculture biologique.
 
-Produits agricoles transformés destinés
-à l’alimentation humaine1
+Produits agricoles transformés destinés à
+l’alimentation humaine1
 
 C
 
@@ -2798,6 +2687,10 @@ Ley 25 127 sobre «Producción ecológica, biológica y orgánica»
 Servicio Nacional
 www.senasa.gov.ar
 
+68
+
+38
+
 de
 
 Sanidad
@@ -2810,6 +2703,15 @@ Agroalimentaria
 
 SENASA,
 
+Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 23 oct. 2013 (RO 2013 3885).
+Mise à jour selon le ch. II al. 2 de l’O du DEFR du 29 oct. 2014 (RO 2014 3979), le ch. I
+des O du DEFR du 20 mai 2015 (RO 2015 1749) et du 30 juin 2015, en vigueur depuis le
+1er août 2015 (RO 2015 2305).
+
+910.181
+
+Agriculture biologique. O du DEFR
+
 5. Organismes de certification:
 Numéro de code
 
@@ -2821,37 +2723,18 @@ AR-BIO-001
 AR-BIO-002
 
 Food Safety S.A.
-Instituto Argentino para la Certificación
-y Promoción de Productos Agropecuari-os
+Instituto Argentino para la Certificación y
+Promoción de Productos Agropecuari-os
 Orgánicos S.A. (Ar-gencert)
+Letis S.A.
+Organización Internacional Agropecuaria
+(OIA)
 
 www.foodsafety.com.ar
 www.argencert.com
 
-68
-
-38
-
-Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 23 oct. 2013 (RO 2013 3885).
-Mise à jour selon le ch. II al. 2 de l’O du DEFR du 29 oct. 2014 (RO 2014 3979) et le ch.
-I de l’O du DEFR du 20 mai 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1749).
-
-910.181
-
-Agriculture biologique. O du DEFR
-
-Numéro de code
-
-Nom
-
-Adresse Internet
-
 AR-BIO-003
 AR-BIO-004
-
-Letis S.A.
-Organización Internacional Agropecuaria
-(OIA)
 
 www.letis.com.ar
 www.oia.com.ar
@@ -2869,8 +2752,8 @@ Produits végétaux non transformés
 
 A
 
-Produits agricoles transformés destinés
-à l’alimentation humaine1
+Produits agricoles transformés destinés à
+l’alimentation humaine1
 
 C
 
@@ -2907,31 +2790,36 @@ AU-BIO-001
 AU-BIO-002
 
 Australian Certified Organic Pty Ltd.
-Australian Government Department of
-Agriculture, Fisheries and Forestry (DAFF)
-Bio-dynamic Research Institute (BDRI)
-NASAA Certified Organic (NCO)
-Organic Food Chain Pty Ltd. (OFC)
-AUS-QUAL Pty Ltd.
-
 www.australianorganic.com.au
-www.aqis.gov.au
-
-AU-BIO-003
-AU-BIO-004
-AU-BIO-005
-AU-BIO-006
-
-www.demeter.org.au
-www.nasaa.com.au
-www.organicfoodchain.com.au
-www.ausqual.com.au
+Australian Government Department of Agricul- www.aqis.gov.au
+ture, Fisheries and Forestry (DAFF)
 
 39
 
 910.181
 
 Promotion de l’agriculture en général
+
+Numéro de code
+
+Nom
+
+Adresse Internet
+
+AU-BIO-003
+AU-BIO-004
+AU-BIO-005
+AU-BIO-006
+
+Bio-dynamic Research Institute (BDRI)
+NASAA Certified Organic (NCO)
+Organic Food Chain Pty Ltd. (OFC)
+AUS-QUAL Pty Ltd.
+
+www.demeter.org.au
+www.nasaa.com.au
+www.organicfoodchain.com.au
+www.ausqual.com.au
 
 6.
 
@@ -2947,25 +2835,20 @@ Catégorie de produits
 
 Code
 
+Limitations
+
 Produits végétaux non transformés
-Produits animaux vivants ou non
-transformés
-Produits agricoles transformés destinés
-à l’alimentation humaine1
-Produits agricoles transformés destinés
-à l’alimentation animale
+A
+Produits animaux vivants ou non transfor- B
+més
+Produits agricoles transformés destinés à C
+l’alimentation humaine1
+Produits agricoles transformés destinés à D
+l’alimentation animale
+E
 Matériel de reproduction végétative et
 semences utilisés à des fins de culture
 1 Vins et levures non inclus
-
-A
-B
-
-Limitations
-
-C
-D
-E
 
 2. Provenance:
 Les produits des catégories A, B et E et les composants des catégories C et D, issus
@@ -2980,32 +2863,17 @@ Numéro de code
 
 Nom
 
-CA-ORG-001 Atlantic Certified Organic Cooperative Ltd.
-(ACO)
-CA-ORG-002 British Columbia Association for
-Regenerative Agriculture (BCARA)
-CA-ORG-003 CCOF Certification Services
-CA-ORG-004 Centre for Systems Integration (CSI)
-CA-ORG-005 Consorzio per il Controllo dei Prodotti
-Biologici Società a responsabilità limitata
-(CCPB SRL)
-CA-ORG-006 Ecocert Canada
-CA-ORG-007 Fraser Valley Organic Producers Association
-(FVOPA)
-CA-ORG-008 Global Organic Alliance
-
-40
-
 Adresse Internet
 
+CA-ORG-001 Atlantic Certified Organic Cooperative Ltd.
 www.atlanticcertifiedorganic.ca
-www.certifiedorganic.bc.ca
+(ACO)
+CA-ORG-002 British Columbia Association for Regenerative www.certifiedorganic.bc.ca
+Agriculture (BCARA)
+CA-ORG-003 CCOF Certification Services
 www.ccof.org
-www.csi-ics.com
-www.ccp.it
-www.ecocertcanada.com
-www.fvopa.ca
-www.goa-online.org
+
+40
 
 910.181
 
@@ -3017,8 +2885,14 @@ Nom
 
 Adresse Internet
 
-CA-ORG-009 International Certification Serives
-Incorporated (ICS)
+CA-ORG-004 Centre for Systems Integration (CSI)
+CA-ORG-005 Consorzio per il Controllo dei Prodotti Biologici Società a responsabilità limitata (CCPB
+SRL)
+CA-ORG-006 Ecocert Canada
+CA-ORG-007 Fraser Valley Organic Producers Association
+(FVOPA)
+CA-ORG-008 Global Organic Alliance
+CA-ORG-009 International Certification Serives Incorporated (ICS)
 CA-ORG-010 LETIS SA
 CA-ORG-011 Oregon Tilth Incorporated (OTCO)
 CA-ORG-012 Organic Certifiers
@@ -3035,6 +2909,11 @@ CA-ORG-018 Quality Certification Services (QCS)
 CA-ORG-019 Organisme de Certification Québec Vrai
 (OCQV)
 
+www.csi-ics.com
+www.ccp.it
+www.ecocertcanada.com
+www.fvopa.ca
+www.goa-online.org
 www.ics-intl.com
 www.letis.com.ar
 http://tilth.org
@@ -3060,8 +2939,8 @@ Produits végétaux non transformés
 
 A
 
-Produits agricoles transformés destinés
-à l’alimentation humaine1
+Produits agricoles transformés destinés à
+l’alimentation humaine1
 
 C
 
@@ -3078,18 +2957,17 @@ Produits végétaux transformés uniquement.
 
 Vins et levures non inclus
 
-2. Provenance:
-Les produits des catégories A et E et les composants de la catégorie C, issus d’un
-mode de production biologique, doivent avoir été produits au Costa Rica.
-3. Prescriptions de production:
-Reglamento sobre la agricultura orgánica
-
 41
 
 910.181
 
 Promotion de l’agriculture en général
 
+2. Provenance:
+Les produits des catégories A et E et les composants de la catégorie C, issus d’un
+mode de production biologique, doivent avoir été produits au Costa Rica.
+3. Prescriptions de production:
+Reglamento sobre la agricultura orgánica
 4. Autorité compétente:
 Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería,
 www.sfe.go.cr
@@ -3098,28 +2976,26 @@ Numéro de code
 
 Nom
 
-Adresse Internet
-
 CR-BIO-001
 
-Servicio Fitosanitario del Estado,
-Ministerio de Agricultura y Ganadería
-BCS Öko-Garantie
-Eco-LOGICA
-Control Union Certifications
-Primus Labs. Esta
-
-www.protecnet.go.cr/SFE/
+Servicio Fitosanitario del Estado, Ministerio de www.protecnet.go.cr/SFE/
+Agricultura y Ganadería
 Organica.htm
+BCS Öko-Garantie
 www.bcs-oeko.com
+Eco-LOGICA
 www.eco-logica.com
+Control Union Certifications
 www.cuperu.com
+Primus Labs. Esta
 www.primuslabs.com
 
 CR-BIO-002
 CR-BIO-003
 CR-BIO-004
 CR-BIO-006
+
+Adresse Internet
 
 6. Autorité délivrant le certificat de contrôle:
 Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería
@@ -3131,8 +3007,6 @@ Etats membres de l’UE
 Catégorie de produits
 
 Code
-
-Limitations
 
 Produits végétaux non transformés
 
@@ -3146,17 +3020,18 @@ B
 A l’exception des lapins et de leurs produits
 dérivés non transformés.
 
-Produits agricoles transformés destinés
-à l’alimentation humaine
+Produits agricoles transformés destinés à
+l’alimentation humaine
 
 C
 
-A l’exception des produits dont les composants, issus d’un mode de production
+A l’exception des produits dont les
+composants, issus d’un mode de production
 écologique, comportent des dérivés de
 lapins, manufacturés dans l’UE.
 
-Produits agricoles transformés destinés
-à l’alimentation animale
+Produits agricoles transformés destinés à
+l’alimentation animale
 
 D
 
@@ -3165,7 +3040,15 @@ semences utilisés à des fins de culture
 
 E
 
+42
+
+Limitations
+
+Agriculture biologique. O du DEFR
+
 2.
+
+910.181
 
 Provenance:
 
@@ -3174,13 +3057,7 @@ d’un mode de production biologique, doivent avoir été produits dans l’UE o
 été importés:
 a.
 
-42
-
 de Suisse;
-
-910.181
-
-Agriculture biologique. O du DEFR
 
 b.
 
@@ -3210,26 +3087,9 @@ Services ou autorités de contrôle prévus à l’art. 27 du règlement (CE) no
 6. Certificat de contrôle: aucun certificat de contrôle n’est requis.
 7. Admission valable jusqu’au 31 décembre 2018.
 
-Inde
-1. Catégories de produits:
-Catégorie de produits
-
-Code
-
-Produits végétaux non transformés
-
-A
-
-Matériel de reproduction végétative et
-semences utilisés à des fins de culture
-
-E
-
 69
 
 70
-
-Limitations
 
 R (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à
 l’étiquetage des produits biologiques et abrogeant le R (CEE) no 2092/91, JO L 189 du
@@ -3245,8 +3105,304 @@ biologiques en provenance des pays tiers, JO L 334 du 12.12.2008, p. 25.
 
 Promotion de l’agriculture en général
 
+Etats-Unis d’Amérique
+1. Catégories de produits:
+Catégorie de produits
+
+Code
+
+Produits végétaux non transformés
+
+A
+
+Produits animaux vivants ou non
+transformés
+
+B
+
+Produits agricoles transformés destinés à
+l’alimentation humaine
+
+C
+
+Produits agricoles transformés destinés à
+l’alimentation animale
+
+D
+
+Matériel de reproduction végétative et
+semences utilisés à des fins de culture
+
+E
+
+Limitations
+
+Uniquement les vins produits et étiquetés
+conformément à l’ordonnance sur
+l’agriculture biologique
+
+2. Provenance:
+Les produits des catégories A, B et E et les composants des catégories C et D, issus
+d’un mode de production biologique doivent avoir été produits aux Etats-Unis ou y
+avoir été importés et transformés ou conditionnés conformément à la législation
+américaine.
+3. Prescriptions de production:
+Organic Foods Production Act of 1990 (7 U.S.C 65 et seq.), National Organic Program (7 CFR 205)
+4. Autorité compétente:
+United States Department of Agriculture (USDA), Agricultural Marketing Service
+(AMS), www.usda.gov
+5. Organismes de certification:
+Numéro de code
+
+Nom
+
+Adresse Internet
+
+US-ORG-001
+US-ORG-002
+US-ORG-003
+US-ORG-004
+
+A Bee Organic
+Agricultural Services
+Baystate Organic Certifiers
+BCS — Oko Garantie GmbH
+
+www.abeeorganic.com
+www.ascorganic.com
+www.baystateorganic.org
+www.bcs-oeko.com/
+en_index.html
+www.bioagricert.org/English/
+index.php
+www.ccof.org
+www.colorado.gov
+www.skalint.com
+www.clemson.edu/public/
+regulatory/plant_industry/
+organic_certification
+
+US-ORG-005 BioAgriCert
+US-ORG-006
+US-ORG-007
+US-ORG-008
+US-ORG-009
+
+44
+
+CCOF Certification Services
+Colorado Department of Agriculture
+Control Union Certifications
+Department of Plant Industry
+
+910.181
+
+Agriculture biologique. O du DEFR
+
+Numéro de code
+
+Nom
+
+Adresse Internet
+
+US-ORG-010
+US-ORG-011
+US-ORG-012
+US-ORG-013
+US-ORG-014
+
+Ecocert S.A.
+Georgia Crop Improvement Association, Inc.
+Global Culture
+Global Organic Alliance, Inc.
+Global Organic Certification Services
+
+www.ecocert.com
+www.certifiedseed.org
+www.globalculture.us
+www.goa-online.org
+www.globalorganicservices.
+com
+www.agri.idaho.gov/
+Categories/PlantsInsects/
+Organic/
+indexOrganicHome.php
+www.indianacertifiedorganic.
+com
+www.ics-intl.com
+www.agriculture.state.ia.us
+
+US-ORG-015 Idaho State Department of Agriculture
+
+US-ORG-016 Indiana Certified Organic LLC
+US-ORG-017 International Certification Services, Inc.
+US-ORG-018 Iowa Department of Agriculture and Land
+Stewardship
+US-ORG-019 Kentucky Department of Agriculture
+US-ORG-020 LACON GmbH
+US-ORG-022 Marin County
+US-ORG-023 Maryland Department of Agriculture
+US-ORG-024
+US-ORG-025
+US-ORG-026
+US-ORG-027
+US-ORG-028
+
+Mayacert S.A.
+Midwest Organic Services Association, Inc.
+Minnesota Crop Improvement Association
+MOFGA Certification Services, LLC
+Montana Department of Agriculture
+
+US-ORG-029 Monterey County Certified Organic
+US-ORG-030
+US-ORG-031
+US-ORG-032
+US-ORG-033
+
+Natural Food Certifiers
+Nature’s International Certification Services
+Nevada State Department of Agriculture
+New Hampshire Department of Agriculture,
+Division of Regulatory Services,
+
+US-ORG-034 New Jersey Department of Agriculture
+US-ORG-035 New Mexico Department of Agriculture,
+Organic Program
+US-ORG-036
+US-ORG-037
+US-ORG-038
+US-ORG-039
+US-ORG-040
+
+NOFA—New York Certified Organic, LLC
+Ohio Ecological Food and Farm Association
+OIA North America, LLC
+Oklahoma Department of Agriculture
+OneCert
+
+www.kyagr.com/marketing/
+plantmktg/organic/index.htm
+www.lacon-institut.com
+www.co.marin.ca.us/depts/ag/
+main/moca.cfm
+www.mda.state.md.us/
+md_products/certified_md_
+organic_farms/index.php
+www.mayacert.com
+www.mosaorganic.org
+www.mncia.org
+www.mofga.org/
+www.agr.mt.gov.organic/
+Program.asp
+www.ag.co.monterey.ca.us/
+pages/organics
+www.nfccertification.com
+www.naturesinternational.com/
+http://www.agri.state.nv.us
+http://agriculture.nh.gov/
+divisions/markets/
+organic_certification.htm
+www.state.nj.us/agriculture/
+http://nmdaweb.nmsu.edu/
+organics-program/
+Organic%20Program.html
+http://www.nofany.org
+www.oeffa.org
+www.oianorth.com
+www.oda.state.ok.us
+www.onecert.com
+
+45
+
+910.181
+
+Numéro de code
+
+Promotion de l’agriculture en général
+
+Nom
+
+Adresse Internet
+
+US-ORG-041 Oregon Department of Agriculture
+US-ORG-042 Oregon Tilth Certified Organic
+US-ORG-043 Organic Certifiers, Inc.
+US-ORG-044 Organic Crop Improvement Association
+US-ORG-045 Organic National & International Certifiers
+(ON&IC)
+US-ORG-046 Organizacion Internacional Agropecuraria
+US-ORG-047 Pennsylvania Certified Organic
+US-ORG-048 Primuslabs.com
+US-ORG-049 Pro-Cert Organic Systems, Ltd
+US-ORG-050 Quality Assurance International
+US-ORG-051 Quality Certification Services
+US-ORG-052 Rhode Island Department of Environmental
+Management
+US-ORG-053 Scientific Certification Systems
+US-ORG-054 Stellar Certification Services, Inc.
+US-ORG-055 Texas Department of Agriculture
+US-ORG-056 Utah Department of Agriculture
+US-ORG-057 Vermont Organic Farmers, LLC
+US-ORG-058 Washington State Department of Agriculture
+US-ORG-059 Yolo County Department of Agriculture
+US-ORG-060 Institute for Marketecology (IMO)
+
+www.oregon.gov/ODA/CID
+www.tilth.org
+http://www.organiccertifiers.
+com
+www.ocia.org
+http://www.on-ic.com
+www.oia.com.ar
+www.paorganic.org
+www.primuslabs.com
+www.pro-cert.org
+www.qai-inc.com
+www.QCSinfo.org
+www.dem.ri.gov/programs/
+bnatres/agricult/orgcert.htm
+www.SCScertified.com
+http://demeter-usa.org/
+www.agr.state.tx.us
+http://ag.utah.gov/divisions/
+plant/organic/index.html
+http://www.nofavt.org
+http://agr.wa.gov/FoodAnimal?
+Organic/default.htm
+www.yolocounty.org/
+Index.aspx?page=501
+http://imo.ch/
+
+6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
+7. Admission valable jusqu’au 31 décembre 2020.
+
+Inde
+1. Catégories de produits:
+Catégorie de produits
+
+Code
+
+Produits végétaux non transformés
+
+A
+
+Matériel de reproduction végétative et
+semences utilisés à des fins de culture
+
+E
+
+Limitations
+
 2. Provenance:
 Les produits des catégories A et E doivent avoir été produits en Inde.
+
+46
+
+910.181
+
+Agriculture biologique. O du DEFR
+
 3. Prescriptions de production:
 National Programme for Organic Production
 4. Autorité compétente:
@@ -3281,9 +3437,9 @@ www.foodcert.in
 IMO Control Pvt. Ltd.
 www.imo.ch
 Indian Organic Certification Agency (Indocert) www.indocert.org
-ISCOP (Indian Society for Certification
+ISCOP (Indian Society for Certification of
 www.iscoporganiccertification.
-of Organic Products)
+Organic Products)
 org
 Lacon Quality Certification Pvt. Ltd.
 www.laconindia.com
@@ -3292,19 +3448,17 @@ OneCert Asia Agri Certification Pvt. Ltd.
 www.onecertasia.in
 SGS India Pvt. Ltd.
 www.in.sgs.com
-www.organicuttarakhand.org/
-Uttarakhand State Organic Certification
+Uttarakhand State Organic Certification Agen- www.organicuttarakhand.org/
+cy (USOCA)
 certification.html
-Agency (USOCA)
-Vedic Organic Certification Agency
 www.vediccertification.com
-www.krishi.rajasthan.gov.in
+Vedic Organic Certification Agency
 Rajasthan Organic Certification Agency
+www.krishi.rajasthan.gov.in
 (ROCA)
 Chhattisgarh Certification Society (CGCERT) www.cgcert.com
-www.tnocd.net
-Tamil Nadu Organic Certification
-Department (TNOCD)
+Tamil Nadu Organic Certification Department www.tnocd.net
+(TNOCD)
 TUV India Pvt. Ltd.
 www.tuvindia.co.in
 Intertek India Pvt. Ltd.
@@ -3331,16 +3485,16 @@ IN-ORG-021
 IN-ORG-022
 IN-ORG-023
 
-44
-
 Adresse Internet
-
-910.181
-
-Agriculture biologique. O du DEFR
 
 6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
 7. Admission valable jusqu’au 31 décembre 2018.
+
+47
+
+910.181
+
+Promotion de l’agriculture en général
 
 Israel
 1. Catégories de produits:
@@ -3352,8 +3506,8 @@ Produits végétaux non transformés
 
 A
 
-Produits agricoles transformés destinés
-à l’alimentation humaine1
+Produits agricoles transformés destinés à
+l’alimentation humaine1
 
 C
 
@@ -3414,14 +3568,13 @@ www.iqc.co.il
 www.ppis.moag.gov.il
 
 6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
+7. Admission valable jusqu’au 31 décembre 2018.
 
-45
+48
 
 910.181
 
-Promotion de l’agriculture en général
-
-7. Admission valable jusqu’au 31 décembre 2018.
+Agriculture biologique. O du DEFR
 
 Japon
 1. Catégories de produits:
@@ -3433,8 +3586,8 @@ Produits végétaux non transformés
 
 A
 
-Produits agricoles transformés destinés
-à l’alimentation humaine1
+Produits agricoles transformés destinés à
+l’alimentation humaine1
 
 C
 
@@ -3482,35 +3635,39 @@ Numéro de code
 
 Nom
 
-Adresse Internet
-
 JP-BIO-001
 
-Hyogo prefectural Organic Agriculture
-Society (HOAS)
+Hyogo prefectural Organic Agriculture Socie- www.hyoyuken.org
+ty (HOAS)
 AFAS Certification Center Co., Ltd.
-NPO Kagoshima Organic Agriculture
-Association
+www.afasseq.com
+NPO Kagoshima Organic Agriculture Associa- www.koaa.or.jp
+tion
 Center of Japan Organic Farmers Group
-Japan Organic & Natural Foods Association
-
-www.hyoyuken.org
+www.yu-ki.or.jp
+Japan Organic & Natural Foods Association http://jona-japan.org/english/
+Ecocert Japan Ltd.
+http://ecocert.co.jp
+Japan Certification Services, Inc.
+www.pure-foods.co.jp
+OCIA Japan
+www.ocia-jp.com
 
 JP-BIO-002
 JP-BIO-003
 JP-BIO-004
 JP-BIO-005
+JP-BIO-006
+JP-BIO-007
+JP-BIO-008
 
-46
+Adresse Internet
 
-www.afasseq.com
-www.koaa.or.jp
-www.yu-ki.or.jp
-http://jona-japan.org/english/
+49
 
 910.181
 
-Agriculture biologique. O du DEFR
+Promotion de l’agriculture en général
 
 Numéro de code
 
@@ -3518,14 +3675,8 @@ Nom
 
 Adresse Internet
 
-JP-BIO-006
-JP-BIO-007
-JP-BIO-008
 JP-BIO-009
 
-Ecocert Japan Ltd.
-Japan Certification Services, Inc.
-OCIA Japan
 Overseas Merchandise Inspection Co. Ltd.
 
 JP-BIO-010
@@ -3541,9 +3692,6 @@ Ooita Prefecture Organic Agricultural
 Research Center
 AINOU
 
-http://ecocert.co.jp
-www.pure-foods.co.jp
-www.ocia-jp.com
 www.omicnet.com/
 index.html.en
 www3.ocn.ne.jp/~yusuikyo
@@ -3565,10 +3713,8 @@ JP-BIO-020
 Center for Eco-design Certification Co. Ltd.
 Organic Certification Association
 Japan Eco-system Farming Association
-Hiroshima Environment and Health
-Association
-Assistant Center of Certification and
-Inspection for Sustainability
+Hiroshima Environment and Health Association
+Assistant Center of Certification and Inspection for Sustainability
 Organic Certification Organization Co. Ltd.
 Rice Research Organic Food Institute
 Aya town miyazaki, Japan
@@ -3591,6 +3737,8 @@ JP-BIO-032
 JP-BIO-033
 JP-BIO-034
 JP-BIO-035
+
+50
 
 www.epfnetwork.org/okome
 www.d-b.ne.jp/oitayuki
@@ -3616,16 +3764,14 @@ Tokushima Organic Certified Association
 www.tokukaigi.or.jp/yuuki/
 Association of Certified Organic Hokkaido
 www.acohorg.org/
-NPO Kumamoto Organic Agriculture
-www.kumayuken.org/jas/
-Association
+NPO Kumamoto Organic Agriculture Associa- www.kumayuken.org/jas/
+tion
 certification/index.html
 Hokkaido Organic Promoters Association
 www.hosk.jp/CCP.html
-www8.ocn.ne.jp/~koaa/
-Association of organic agriculture
+Association of organic agriculture certification www8.ocn.ne.jp/~koaa/
 jisseki.html
-certification Kochi corporation NPO
+Kochi corporation NPO
 LIFE Co., Ltd.
 www.life-silver.com/jas/“
 www.vaw.ne.jp/aso/woca
@@ -3639,11 +3785,9 @@ International Nature Farming Research Center www.infrc.or.jp
 Organic Certification Center
 www.organic-cert.or.jp
 
-47
-
 910.181
 
-Promotion de l’agriculture en général
+Agriculture biologique. O du DEFR
 
 6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
 7. Admission valable jusqu’au 31 décembre 2016.
@@ -3716,11 +3860,11 @@ soient importés.
 MPI Official Organic Assurance Programme Technical Rules for Organic Production
 4. Autorité compétente:
 New Zealand Ministry for Primary Industries (MPI), www.mpi.govt.nz
-48
+51
 
 910.181
 
-Agriculture biologique. O du DEFR
+Promotion de l’agriculture en général
 
 5. Organismes de certification:
 Numéro de code
@@ -3757,8 +3901,8 @@ Produits végétaux non transformés
 
 A
 
-Produits agricoles transformés destinés
-à l’alimentation humaine1
+Produits agricoles transformés destinés à
+l’alimentation humaine1
 
 C
 
@@ -3799,18 +3943,18 @@ TN-BIO-006
 
 Ecocert S.A. en Tunisie
 BCS
-Institut National de la Normalisation et
-de la Propriété Intellectuelle (INNORPI)
+Institut National de la Normalisation et de la
+Propriété Intellectuelle (INNORPI)
 
 www.ecocert.com
 www.bcs-oeko.com
 www.innorpi.tn
 
-49
+52
 
 910.181
 
-Promotion de l’agriculture en général
+Agriculture biologique. O du DEFR
 
 Numéro de code
 
@@ -3830,11 +3974,12 @@ www.ccpb.it
 6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
 7. Admission valable jusqu’au 31 décembre 2015.
 
-50
-
-Agriculture biologique. O du DEFR
+53
 
 910.181
+
+Promotion de l’agriculture en général
+
 Annexe 571
 (art. 4a, al. 1)
 
@@ -3889,6 +4034,8 @@ cette dernière activité, différents substrats peuvent être utilisés.
 
 72
 
+54
+
 Introduite par le ch. II de l’O du DEFR du 23 août 2000 (RO 2000 2508). Mise à jour
 selon le ch. II al. 1 de l’O du DEFR du 9 nov. 2005 (RO 2005 5531), le ch. I de l’O du
 DEFR du 26 mai 2008 (RO 2008 2907), le ch. I 1 de l’O du DEFR du 12 nov. 2008
@@ -3896,11 +4043,9 @@ DEFR du 26 mai 2008 (RO 2008 2907), le ch. I 1 de l’O du DEFR du 12 nov. 2008
 1er janv. 2013 (RO 2012 6357).
 RS 910.132.4
 
-51
+Agriculture biologique. O du DEFR
 
 910.181
-
-Promotion de l’agriculture en général
 
 13
 
@@ -3968,11 +4113,11 @@ un lac lorsque les conditions météorologiques le permettent.
 Les volailles doivent pouvoir accéder aux parcours durant un tiers de leur vie
 au moins, pour autant que les conditions météorologiques le permettent.
 
-52
-
-Agriculture biologique. O du DEFR
+55
 
 910.181
+
+Promotion de l’agriculture en général
 
 2.
 
@@ -4019,11 +4164,11 @@ pour animaux et certains produits destinés à l’alimentation des animaux ne
 doivent pas avoir été obtenus par l’utilisation d’organismes génétiquement
 modifiés ou de leurs dérivés ou contenir de tels produits.
 
-53
+56
 
 910.181
 
-Promotion de l’agriculture en général
+Agriculture biologique. O du DEFR
 
 Annexe 673
 (art. 4a, al. 2)
@@ -4080,16 +4225,17 @@ Les exigences fixées à l’annexe 2 de l’ordonnance du 25 juin 2008 sur les 
 
 74
 
-54
-
 Introduite par le ch. II de l’O du DEFR du 23 août 2000 (RO 2000 2508). Nouvelle teneur
 selon le ch. I 2 de l’O du DEFR du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5829).
 RS 910.132.4
 
-Agriculture biologique. O du DEFR
+57
 
 910.181
+
+Promotion de l’agriculture en général
+
 Annexe 775
 (art. 4b)
 
@@ -4101,6 +4247,8 @@ Matières premières d’aliments pour animaux
 Matières premières d’aliments pour animaux, d’origine minérale
 
 75
+
+58
 
 –
 
@@ -4187,13 +4335,11 @@ selon le ch. III al. 2 de l’O du DEFR du 31 oct. 2012 (RO 2012 6357). Mise à 
 le ch. II al. 2 de l’O du DEFR du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 3979).
 
-55
-
 910.181
 
-2.
+Agriculture biologique. O du DEFR
 
-Promotion de l’agriculture en général
+2.
 
 Autres matières premières d’aliments pour animaux
 
@@ -4269,16 +4415,16 @@ tocophérols
 76
 77
 
-56
+Description, conditions d’utilisation
 
 RS 916.307
 RS 916.307.1
 
-Description, conditions d’utilisation
+59
 
 910.181
 
-Agriculture biologique. O du DEFR
+Promotion de l’agriculture en général
 
 Groupes fonctionnels: g) Liants et i) antiagglomérants:
 Code
@@ -4302,21 +4448,12 @@ NaCl (calculé en anions ferrocyanure)
 
 E 551b
 E 551c
-
-1
-1
-
 E 558
-
-1
-
-Silice colloïdale
-Kieselgur (terre de diatomée
-purifiée)
-Bentonite-Montmorillonite
-
 E 559
 
+1
+1
+1
 1
 
 E 560
@@ -4327,25 +4464,25 @@ E 561
 E 562
 E 566
 E 568
-
-1
-1
-1
-1
-
 E 599
 
 1
+1
+1
+1
+1
 
+Silice colloïdale
+Kieselgur (terre de diatomée purifiée)
+Bentonite-Montmorillonite
 Argiles kaolinitiques, exemptes
 d’amiante
-Mélanges naturels de stéatites et
-de chlorite
+Mélanges naturels de stéatites et de
+chlorite
 Vermiculite
 Sépiolite
 Natrolite-phonolite
-Clinoptilolite d’origine
-sédimentaire
+Clinoptilolite d’origine sédimentaire
 Perlite
 
 Groupe fonctionnel: k) Additifs d’ensilage:
@@ -4363,9 +4500,8 @@ Description, conditions d’utilisation
 
 Enzymes, levures et bactéries
 
-Pour ensilage: uniquement si
-les conditions climatiques ne
-permettent pas une fermentation
+Pour ensilage: uniquement si les
+conditions climatiques ne permettent pas une fermentation
 suffisante
 
 Catégorie 2: Additifs sensoriels
@@ -4374,16 +4510,16 @@ Code
 
 2b
 
+60
+
 Substances aromatisantes
 
-Seulement des extraits issus
-de produits agricoles
+Seulement des extraits issus de
+produits agricoles
 
-57
+Agriculture biologique. O du DEFR
 
 910.181
-
-Promotion de l’agriculture en général
 
 Catégorie 3: Additifs nutritionnels
 Groupe fonctionnel: a) Vitamines, provitamines
@@ -4425,12 +4561,6 @@ E1 Fer
 
 3b
 
-E2 Iode
-E3
-Cobalt
-
-3b
-
 –
 –
 –
@@ -4438,14 +4568,11 @@ Cobalt
 –
 –
 
-E4
-Cuivre
-
-3b
+E2 Iode 3b
+E3 Cobalt 3b
 
 –
-
-3b
+E4 Cuivre 3b
 
 E5 Man- 3b
 ganèse
@@ -4455,24 +4582,22 @@ E6 Zinc
 
 E7 Mo- 3b
 lybdène
-E8
 3b
+E8
 Sélénium
 
-58
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+Description, conditions d’utilisation
 
 oxyde ferrique
 carbonate ferreux
@@ -4495,11 +4620,14 @@ sulfate de zinc monohydraté
 sulfate de zinc heptahydraté
 molybdate de sodium
 
-Description, conditions d’utilisation
+– sélénate de sodium
+– sélénite de sodium
 
-Agriculture biologique. O du DEFR
+61
 
 910.181
+
+Promotion de l’agriculture en général
 
 Catégorie 4: Additifs zootechniques
 Code
@@ -4510,16 +4638,15 @@ fonctionnel
 
 Désignation
 
-Description, conditions d’utilisation
-
 Enzymes et microorganismes
 
-59
+62
+
+Description, conditions d’utilisation
+
+Agriculture biologique. O du DEFR
 
 910.181
-
-Promotion de l’agriculture en général
-
 Annexe 878
 (art. 4c)
 
@@ -4599,8 +4726,6 @@ chaux
 
 79
 
-60
-
 En outre, sont autorisés
 –
 
@@ -4618,22 +4743,23 @@ La liste des substances actives notifiées peut être obtenue, contre facture, a
 l’Organe de réception des notifications des produits chimiques, 3003 Berne, ou consultée
 gratuitement à l’adresse Internet www.cheminfo.ch.
 
+63
+
 910.181
 
-Agriculture biologique. O du DEFR
+Promotion de l’agriculture en général
 
 Annexe 980
 (art. 16c et 16f)
 
 Partie A:
-Certificat de contrôle pour l’importation de produits issus
-de l’agriculture biologique
+Certificat de contrôle pour l’importation de produits issus de
+l’agriculture biologique
 Confédération suisse
 Certificat de contrôle pour l’importation de produits issus de l’agriculture
 biologique
-1. Organisme de certification ou autorité
-du pays d’origine chargés de délivrer
-le certificat (nom et adresse)
+1. Organisme de certification ou autorité du
+pays d’origine chargés de délivrer le certificat (nom et adresse)
 
 2. Importation selon:
 ordonnance sur l’agriculture biologique,
@@ -4680,6 +4806,8 @@ douanier
 
 80
 
+64
+
 14. Quantité déclarée
 en unités pertinentes
 (kilogrammes, litres,
@@ -4693,11 +4821,9 @@ l’O du DEFR du 1er mai 2009 (RO 2009 2577), le ch. II al. 2 de l’O du DEFR d
 2009, (RO 2009 6337) et le ch. II de l’O du DEFR du 25 mai 2011, en vigueur depuis le
 1er juil. 2011 (RO 2011 2369).
 
-61
-
 910.181
 
-Promotion de l’agriculture en général
+Agriculture biologique. O du DEFR
 
 15. Déclaration de l’autorité ou de l’organisme mentionnés sous la rubrique 1
 Il est confirmé que les produits mentionnés sous la rubrique 12 ont été obtenus dans le
@@ -4732,16 +4858,16 @@ Nom et signature de la personne autorisée
 
 81
 
-62
-
 R (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production biologique et à
 l’étiquetage des produits biologiques et abrogeant le R (CEE) no 2092/91, JO L 189 du
 20.7.2007 p. 1; modifié en dernier lieu par le R (CE) no 967/2008 du Conseil du
 29 sept. 2008, JO L 264 du 3.10.2008, p. 1.
 
+65
+
 910.181
 
-Agriculture biologique. O du DEFR
+Promotion de l’agriculture en général
 
 Partie B:
 Certificat de contrôle partiel
@@ -4802,11 +4928,11 @@ Date:
 Nom et signature de la personne autorisée
 Timbre de l’organisme compétent
 
-63
+66
+
+Agriculture biologique. O du DEFR
 
 910.181
-
-Promotion de l’agriculture en général
 
 15. Déclaration du destinataire du lot
 Il est confirmé que le lot a été reçu conformément à l’annexe 1, ch. 8.5,
@@ -4815,11 +4941,12 @@ Nom de l’entreprise
 Date:
 Nom et signature de la personne autorisée
 
-64
-
-Agriculture biologique. O du DEFR
+67
 
 910.181
+
+Promotion de l’agriculture en général
+
 Annexe 1082
 (art. 16i)
 
@@ -4828,34 +4955,33 @@ Pas d’enregistrement pour le moment
 
 82
 
+68
+
 Introduite par le ch. II al. 3 de l’O du DEFR du 26 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 5357).
 
-65
+Agriculture biologique. O du DEFR
 
 910.181
-
-Promotion de l’agriculture en général
-
 Annexe 1183
 
 83
-
-66
 
 Introduite par le ch. II al. 3 de l’O du DEFR du 18 nov. 2009 (RO 2009 6337). Abrogée
 par le ch. II al. 2 de l’O du DEFR du 27 oct. 2010, avec effet au 1er janv. 2011
 (RO 2010 5863).
 
+69
+
 910.181
 
-Agriculture biologique. O du DEFR
+Promotion de l’agriculture en général
 
 Annexe 1284
 (art. 4e)
 
-Modèle de rapport annuel des organismes de certification sur les contrôles dans le secteur
-de la production biologique
+Modèle de rapport annuel des organismes de certification sur les contrôles dans le secteur de la
+production biologique
 Informations relatives au contrôle des opérateurs
 
 Organisme de
@@ -4869,7 +4995,7 @@ agricoles
 
 84
 
-67
+70
 
 Transformateurs
 **
@@ -4987,7 +5113,7 @@ opérateurs
 
 910.181
 
-Promotion de l’agriculture en général
+Agriculture biologique. O du DEFR
 
 Organisme de
 certification
@@ -5042,18 +5168,21 @@ opérateurs
 ***
 
 Seules les irrégularités et les infractions qui altèrent le caractère biologique des produits et/ou qui ont donné lieu à une mesure (y compris une simple observation) sont indiquées.
-(2)
-Lorsque l’irrégularité constatée concerne la non-conformité avec les exigences établies par la présente ordonnance et que l’organisme de certification s’assure
-qu’aucune référence au mode de production biologique ne figure sur l’étiquetage et dans la publicité relatifs à l’ensemble du lot ou de la production concerné
-par cette irrégularité.
-(3)
-Lorsqu’une infraction grave ou une infraction avec effet prolongé est constatée, l’organisme de certification interdit à l’opérateur en cause de commercialiser
-des produits comportant une référence au mode de production biologique sur l’étiquetage et dans la publicité pendant une période à convenir avec l’autorité
-compétente.
-*
-Les producteurs agricoles incluent uniquement les producteurs agricoles, les producteurs qui sont également transformateurs, les producteurs qui sont également importateurs ainsi que les autres producteurs mixtes non spécifiés.
+(2) Lorsque l’irrégularité constatée concerne la non-conformité avec les exigences établies par la présente ordonnance et que l’organisme de certification s’assure
+qu’aucune référence au mode de production biologique ne figure sur l’étiquetage et dans la publicité relatifs à l’ensemble du lot ou de la production concerné par
+cette irrégularité.
+(3) Lorsqu’une infraction grave ou une infraction avec effet prolongé est constatée, l’organisme de certification interdit à l’opérateur en cause de commercialiser des
+produits comportant une référence au mode de production biologique sur l’étiquetage et dans la publicité pendant une période à convenir avec l’autorité compétente.
+* Les producteurs agricoles incluent uniquement les producteurs agricoles, les producteurs qui sont également transformateurs, les producteurs qui sont également
+importateurs ainsi que les autres producteurs mixtes non spécifiés.
 ** Les transformateurs incluent uniquement les transformateurs, les transformateurs qui sont également importateurs ainsi que les autres transformateurs mixtes
 non spécifiés.
 *** Les autres opérateurs incluent les négociants (grossistes, détaillants) ainsi que les autres opérateurs non spécifiés.
 
-68
+71
+
+Promotion de l’agriculture en général
+
+72
+
+910.181
