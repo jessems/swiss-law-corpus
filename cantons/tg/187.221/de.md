@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.221"
 title: "Anstellungsrichtlinien der Evangelischen Synode des Kantons Thurgau für katechetisch und sozial-diakonisch Tätige der Kirchgemeinden"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/87287/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/87294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17715"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Anstellungsrichtlinien der Evangelischen Synode des
 Kantons Thurgau für katechetisch und sozial-diakonisch
 Tätige der Kirchgemeinden
-vom 24. November 2003 (Stand 1. August 2004)
+vom 24. November 2003 (Stand 1. August 2015)
 
 1. Allgemeines
 § 1
@@ -25,10 +25,11 @@ Geltungsbereich
 umfassen.
 § 2
 Anstellung, Aufsicht
-1 Katecheten, Katechetinnen und nicht ordinierte sozial-diakonisch Mitarbeitende
-werden von der Kirchenvorsteherschaft angestellt.
+1 Katecheten, Katechetinnen und nicht-ordinierte sozial-diakonisch Mitarbeitende
+werden von der Kirchenvorsteherschaft angestellt. *
 2 Die Kirchenvorsteherschaft führt die Aufsicht und ist für die fachliche Begleitung
 besorgt.
+3 Die Fachstellen der Landeskirche unterstützen die Kirchenvorsteherschaft dabei. *
 § 3
 Arbeitsvertrag, Pflichtenheft
 1 Das Dienstverhältnis wird in einem Arbeitsvertrag und einem Pflichtenheft vertraglich geregelt.
@@ -55,17 +56,19 @@ Landeskirche1) geregelt.
 
 § 5
 Vorsorge
-1 Die Mitarbeitenden sind in eine Vorsorgeversicherung aufzunehmen, wenn dies der
-Jahreslohn ermöglicht.
-2 Bei Teilzeitanstellungen in verschiedenen Kirchgemeinden übernimmt die Gemeinde mit dem höchsten Anstellungsverhältnis die Administration.
+1 Die Mitarbeitenden sind in die Vorsorgeversicherung PERKOS aufzunehmen,
+wenn dies der über alle Kirchgemeinden kumulierte Jahreslohn ermöglicht. *
+2 Für die bei mehreren Kirchgemeinden angestellten Mitarbeiter und Mitarbeiterinnen rechnet in der Regel die Kirchgemeinde mit dem höchsten Anstellungsgrad mit
+der Pensionskasse ab. Ausnahmsweise kann jede Kirchgemeinde für ihr Teilpensum
+abrechnen. *
+3 Eine Jahreslektion Religionsunterricht entspricht 3,75 % einer 100 %-Anstellung. *
 § 6
 Spesen, Entschädigungen
 1 Die Kirchenvorsteherschaft legt die Ansätze für Spesen und Entschädigungen fest
 soweit diese nicht von der Synode geregelt sind.
 § 7
 Weiterbildung, Supervision
-1 Die Mitarbeitenden haben das Recht, sich regelmässig weiterzubilden. Die Kirchenvorsteherschaft fördert den Besuch der Aus- und Weiterbildung, sowie der
-Supervision durch finanzielle Beiträge.
+1 Die Mitarbeitenden haben das Recht und die Pflicht, sich regelmässig weiterzubilden. Die Kirchenvorsteherschaft fördert den Besuch der Aus- und Weiterbildung sowie der Supervision durch finanzielle Beiträge. *
 
 2. Anstellungsbedingungen für katechetisch Tätige
 § 8
@@ -75,11 +78,7 @@ vorgängige Ausbildung oder eine berufsbegleitende Fachausbildung notwendig.
 2 Die Anstellungsfähigkeit für eine katechetische Tätigkeit wird durch den Kirchenrat mit einem Ausweis für die entsprechende Stufe anerkannt.
 3 Lehrpersonen ohne Ausweis oder in Ausbildung können provisorisch angestellt
 werden.
-§ 9
-Dienstverhältnis
-1 Die Anstellung erfolgt in der Regel für die Dauer von mindestens einem Schuljahr
-oder auf unbestimmte Zeit mit einer dreimonatigen Kündigungsfrist jeweilen auf
-Ende eines Schulsemesters.
+
 1)
 
 2
@@ -88,54 +87,46 @@ Ende eines Schulsemesters.
 
 Anstellungsrichtlinien der Evangelischen Synode
 
-2
-
 187.221
 
-Bei Neuanstellungen kann eine ein- bis dreimonatige Probezeit vereinbart werden.
-
+§ 9
+Dienstverhältnis
+1 Die Anstellung erfolgt in der Regel für die Dauer von mindestens einem Schuljahr
+oder auf unbestimmte Zeit mit einer dreimonatigen Kündigungsfrist jeweilen auf
+Ende eines Schulsemesters.
+2 Bei Neuanstellungen kann eine ein- bis dreimonatige Probezeit vereinbart werden.
 § 10
 Ausfall von Lektionen
-1 Der Ausfall von Lektionen aus persönlichen Gründen der Unterrichtenden wird
-nach Möglichkeit kompensiert. Bei ungenügend begründeten Lektionsausfällen kann
-die Entlöhnung gekürzt werden.
-2 Vorhersehbare Unterrichtsausfälle sind so frühzeitig wie möglich dem mit dem
-Ressort für Katechetik beauftragten Mitglied der Kirchenvorsteherschaft und den
-Schulinstanzen zu melden.
-3 Bei Ausfall von Lektionen aus Gründen von Dritten (Feiertage, Schuleinstellungen,
-Lager und Schulanlässe, etc.) ist auf einen Lohnabzug zu verzichten.
+1 Unterrichtsausfälle sind so frühzeitig wie möglich dem Ressortverantwortlichen für
+Katechetik zu melden. *
+2 Wenn der Unterricht während der Blockzeit stattfindet, muss eine Stellvertretung
+zur Betreuung oder für den Unterricht organisiert werden. Findet die Unterrichtslektion ausserhalb der Blockzeit statt, so sind ausfallende Lektionen in gleicher Weise
+zu handhaben oder nachzuholen. Der Ressortverantwortliche ist verantwortlich für
+die Organisation der Stellvertretungen und für die Information der Schulinstanzen. *
+3 Lektionen, die aus Gründen der Feiertagsregelung oder des Schulbetriebs ausfallen,
+werden ohne Verpflichtung zur Kompensation vergütet. *
 § 11
 Ferien
 1 Für den Religionsunterricht gilt die örtliche Ferienregelung der Schule.
 § 12
-Besoldung nach Lektionen
-1 Bis zu einem Pensum von vier Wochenlektionen kann die Besoldung mit Pauschalen pro Jahreslektion (40 Lektionen im Schuljahr) nach folgenden Ansätzen festgelegt werden:
-1.
-Unterrichtende mit Ausweis:
-1.1. Unter- und Mittelstufe:
-Fr. 2 600.–
-1.2. Oberstufe:
-Fr. 2 800.–
-2.
-Unterrichtende ohne Ausweis oder in Ausbildung:
-2.1. Unter- und Mittelstufe:
-Fr. 2 000.– bis Fr. 2 400.–
-2.2. Oberstufe:
-Fr. 2 200.– bis Fr. 2 600.–
-2 Die Beträge sind der Teuerung anzupassen.
-3 Die Besoldung der Unterrichtenden wird als Pauschale pro Jahreslektion monatlich
-ausbezahlt.
-4 Einzellektionen bei Stellvertretungen werden mit 1/40 der Jahrespauschale entschädigt.
-§ 13
-Tages-Pauschalen
-1 Zusätzliche Projekte oder Intensivtage sind nach Aufwand und Verantwortlichkeit
-im Rahmen der folgenden Ansätze zu entschädigen:
-1.
-Pro Halbtag
-Fr. 150.– bis Fr. 200.–
-2.
-Pro Tag
-Fr. 250.– bis Fr. 330.–
+Besoldung *
+1 Die Besoldung wird mit einer Pauschale pro Jahreslektion nach folgenden Ansätzen festgelegt:: *
+1. * Für Unterrichtende auf der Primarstufe
+Fr. 3 100.–
+1.1. * …
+1.2. * …
+2. * Für Unterrichtende auf der Sekundarstufe I
+Fr. 3 300.–
+2.1. * …
+2.2. * …
+2 Die Pauschale wird um Fr. 200.– reduziert bei Unterrichtenden in Ausbildung oder
+ohne Fachausweis Katechetik. *
+3 Die Pauschale wird während der ersten 12 Jahre durch einen Erfahrungszuschlag
+mit je 1 % des Anfangslohnes erhöht. Es zählen die Dienstjahre nach der abgeschlossenen Ausbildung. *
+4 Die Beträge sind der Teuerung anzupassen. *
+5 Die Besoldung der Unterrichtenden wird als Pauschale pro Jahreslektion monatlich
+ausbezahlt. *
+6 Einzellektionen bei Stellvertretungen werden mit 1/40 der Jahrespauschale entschädigt. *
 
 3
 
@@ -143,16 +134,33 @@ Fr. 250.– bis Fr. 330.–
 
 Anstellungsrichtlinien der Evangelischen Synode
 
+In der Jahrespauschale sind der 13. Monatslohn und die Ferienentschädigung enthalten. *
+8 Mit der Pauschale sind Büro- und PC-Nutzungskosten und ähnliches abgegolten. *
+7
+
+§ 13
+Aufwand ausserhalb Unterrichtslektionen *
+1 Elternabende und Besprechungen im üblichen Rahmen mit Eltern, Behörden oder
+Schulleitungen sowie die Mitgestaltung eines Gottesdienstes pro Schuljahr gehören
+zum Lehrauftrag und werden nicht separat entschädigt. *
+1. * …
+2. * …
+2 Besondere Aktionen oder Exkursionen können kompensiert oder ausfallenden Lektionen angerechnet werden. *
+3 zusätzliche Projekte oder Intensivtage sind nach Aufwand und Verantwortlichkeit
+im Rahmen der folgenden Ansätze zu entschädigen: *
+1.
+Pro Halbtag
+Fr. 150.– bis Fr. 200.–
+2.
+Pro Tag
+Fr. 250.– bis Fr. 330.–
 § 14
-Besoldung im Voll- oder Teilzeitamt
-1 Umfasst die katechetische Tätigkeit auf Dauer fünf und mehr Wochenlektionen
-oder weitere Aufgabenbereiche, wird eine Besoldung im Rahmen der Besoldungsklassen und Besoldungsregelung der Verordnung der Evangelischen Synode des
-Kantons Thurgau über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Evangelischen Landeskirche 1)
-festgelegt (Lohntabelle Anhang 1).
-2 Die Einreihung erfolgt nach dem Aufgaben- und Verantwortungsbereich sowie der
-Ausbildung im Rahmen der Besoldungsklassen 4 oder 5. Die Beanspruchung pro
-Wochenlektion kann mit 3.5 Stellenprozenten angerechnet werden (Einreihungsplan
-Anhang 2).
+Spesen *
+1 Arbeitsmittel und Schulmaterial gehen zu Lasten der Kirchgemeinde. Die Anschaffung erfolgt in Absprache mit der ressortverantwortlichen Person und im Rahmen
+des Budgets. *
+2 Fahrspesen für dienstliche Fahrten und allenfalls Wegentschädigung für ausserhalb
+der Kirchgemeinde wohnhafte Katecheten oder Katechetinnen werden gemäss Reglement der Synode über Entschädigungen in der Evangelischen Landeskirche des
+Kantons Thurgau1) entschädigt. *
 
 3. Anstellungsbedingungen für sozial-diakonisch Tätige
 § 15
@@ -163,7 +171,20 @@ Voraussetzungen
 Dienstverhältnis
 1 Die Anstellung erfolgt auf unbestimmte Zeit mit einer mindestens dreimonatigen
 Kündigungsfrist.
-2 Bei Neuanstellungen kann eine ein- bis dreimonatige Probezeit vereinbart werden.
+1)
+
+4
+
+187.143
+
+Anstellungsrichtlinien der Evangelischen Synode
+
+2
+
+187.221
+
+Bei Neuanstellungen kann eine ein- bis dreimonatige Probezeit vereinbart werden.
+
 § 17
 Besoldung
 1 Von der Kirchenvorsteherschaft angestellte Diakone oder Diakoninnen sowie nicht
@@ -176,16 +197,6 @@ Anhänge 1 und 2).
 § 18
 Ferien
 1 Die Ferienregelung entspricht jener für das Staatspersonal.
-
-1)
-
-4
-
-187.22
-
-Anstellungsrichtlinien der Evangelischen Synode
-
-187.221
 
 4. Schlussbestimmungen
 § 19
@@ -201,20 +212,205 @@ Anstellungsrichtlinien der Evangelischen Synode
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 2 Abs. 1
+§ 2 Abs. 3
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 7 Abs. 1
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 12
+§ 12 Abs. 1
+§ 12 Abs. 1, 1.
+§ 12 Abs. 1, 1.,
+1.1.
+§ 12 Abs. 1, 1.,
+1.2.
+§ 12 Abs. 1, 2.
+§ 12 Abs. 1, 2.,
+2.1.
+§ 12 Abs. 1, 2.,
+2.2.
+§ 12 Abs. 2
+§ 12 Abs. 3
+§ 12 Abs. 4
+§ 12 Abs. 5
+§ 12 Abs. 6
+§ 12 Abs. 7
+§ 12 Abs. 8
+§ 13
+§ 13 Abs. 1
+§ 13 Abs. 1, 1.
+§ 13 Abs. 1, 2.
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 2
 
 6
 
 Beschluss
 24.11.2003
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
 
 Inkrafttreten
 01.08.2004
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
 
 Amtsblatt
 keine Angabe
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+
+24.11.2014
+
+01.08.2015
+
+aufgehoben
+
+16/2015
+
+24.11.2014
+24.11.2014
+
+01.08.2015
+01.08.2015
+
+geändert
+aufgehoben
+
+16/2015
+16/2015
+
+24.11.2014
+
+01.08.2015
+
+aufgehoben
+
+16/2015
+
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+24.11.2014
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
+16/2015
 
 187.221
 
