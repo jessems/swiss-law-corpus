@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2014-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/86/show_as_json"
+version: "2015-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/1413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,9 +13,13 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.08.2014)
+Vom 17.03.2009 (Stand 01.08.2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 2002[^2], beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 2002[^2],
+
+beschliesst:
 
 # 1 Allgemeine Bestimmungen
 
@@ -114,14 +118,14 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 - a. die Überbetrieblichen Kurse ins Konzept einer lernortübergreifenden Qualitätssicherung und entwicklung einbezieht;
 - b. Überbetriebliche Kurse mit anderen Kantonen koordiniert;
 - c. beim Fehlen einer Organisation der Arbeitswelt selber Überbetriebliche Kurse durchführt oder Dritte damit beauftragt;
-- d. Kostenbeiträge an ausserkantonale Überbetriebliche Kurse leistet, wobei die Pro-Kopf-Beiträge höchstens denjenigen des Standortkantons entsprechen.
+- d. \* Kostenbeiträge an Überbetriebliche Kurse leistet.
 
 ###### § 12 Beiträge des Kantons
 
 <sup>1</sup> Der Kanton leistet Beiträge:
 
-- a. an die Kosten von Überbetrieblichen Kursen durch Pro-Kopf-und-Kurstag-Beiträge gemäss den im Anhang der Interkantonalen Berufsfachschulvereinbarung definierten Ansätzen;
-- b. an die Kosten für Baselbieter Lernende, deren Kurszentrum sich im Kanton Basel-Landschaft befindet, darüber hinaus durch einen Zuschlag von 100 Prozent auf die unter a genannten Ansätze auf der Grundlage von Leistungsvereinbarungen mit den Kursträgern.
+- a. \* an die Kosten von Überbetrieblichen Kursen durch um 100% erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung[^6] definierten Ansätzen.
+- b. \* …
 
 <sup>2</sup> Der Kanton kann zudem Beiträge leisten:
 
@@ -184,7 +188,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 <sup>1</sup> Die Berufsfachschulen des Kantons sorgen für den vom Bund vorgeschriebenen beruflichen Unterricht während der Lehrzeit.
 
-<sup>1 <sup>bis</sup></sup> Sie führen die Wirtschaftsmittelschule nach den Grundsätzen des Modells 3 + 1 gemäss den Richtlinien vom 26. November 2009 für die Organisation der beruflichen Grundbildung und des Qualifikationsverfahrens an Handelsmittelschulen des Bundesamts für Berufsbildung und Technologie. Dieses besteht aus drei Jahren schulischer Ausbildung und einem Jahr praktischer Ausbildung in einem Praktikumsbetrieb. \*
+<sup>1 <sup>bis</sup></sup> Sie führen die Wirtschaftsmittelschule nach den Grundsätzen des Modells 3+1 gemäss den Richtlinien vom 26. November 2009 für die Organisation der beruflichen Grundbildung und des Qualifikationsverfahrens an Handelsmittelschulen des Bundesamts für Berufsbildung und Technologie. Dieses besteht aus 3 Jahren schulischer Ausbildung und 1 Jahr praktischer Ausbildung in einem Praktikumsbetrieb. \*
 
 <sup>2</sup> Der Regierungsrat kann die Führung des beruflichen Unterrichts sowie die Bildungsbewilligung zur Vermittlung der praktischen Bildung und zu deren Durchführung mittels Praktikumsverträgen mit den Anbietenden von Betriebspraktika der Wirtschaftsmittelschule durch Vertrag privatrechtlichen Organisationen übertragen. \*
 
@@ -231,17 +235,17 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 ###### § 23 Fahrtenpauschalen
 
-<sup>1</sup> Wird Lernenden vom Amt für Berufsbildung und Berufsberatung eine Berufsfachschule ausserhalb des Tarifverbundes Nordwestschweiz zugewiesen, entrichtet das Amt für Berufsbildung und Berufsberatung ab Schuljahr 2009/10 eine Fahrtenpauschale an den Lehrbetrieb. Diese Pauschale ist den Lernenden weiter zu geben.
+<sup>1</sup> Wird Lernenden vom Amt für Berufsbildung und Berufsberatung eine Berufsfachschule ausserhalb des Tarifverbundes Nordwestschweiz zugewiesen, entrichtet das Amt für Berufsbildung und Berufsberatung ab Schuljahr 2009/10 eine Fahrtenpauschale an den Lehrbetrieb. Diese Pauschale ist den Lernenden weiterzugeben.
 
-<sup>2</sup> Die Höhe der Fahrtenpauschale bemisst sich nach der Distanz der den Lernenden jeweils zugewiesenen Berufsfachschule, die hierzu aufgrund ihrer Distanz ab Liestal sieben Kreisen zugeordnet werden:
+<sup>2</sup> Die Höhe der Fahrtenpauschale bemisst sich nach der Distanz der den Lernenden jeweils zugewiesenen Berufsfachschule, die hierzu aufgrund ihrer Distanz ab Liestal 7 Kreisen zugeordnet werden:
 
-- a. Kreis 1: Fr. 300.00/Semester (Wisen, Olten, Zofingen);
-- b. Kreis 2: Fr. 450.00/Semester (Aarau, Dagmersellen, Delémont, Lenzburg, Sursee);
-- c. Kreis 3: Fr. 600.00/Semester (Baden, Brugg, Burgdorf, Grenchen, Solothurn, Luzern);
-- d. Kreis 4: Fr. 750.00/Semester (Bern, Biel, Weggis, Zürich);
-- e. Kreis 5: Fr. 900.00/Semester (Horgen, Wallisellen, Wädenswil);
-- f. Kreis 6: Fr. 1'000.00/Semester (La Chaux-de-Fonds, Winterthur, Zug);
-- g. Kreis 7: Fr. 1'200.00/Semester (Duisburg (D), Gernsbach (D), Interlaken, Lausanne, St. Gallen, Uzwil).
+- a. Kreis 1: CHF 300.00/Semester (Wisen, Olten, Zofingen);
+- b. Kreis 2: CHF 450.00/Semester (Aarau, Dagmersellen, Delémont, Lenzburg, Sursee);
+- c. Kreis 3: CHF 600.00/Semester (Baden, Brugg, Burgdorf, Grenchen, Solothurn, Luzern);
+- d. Kreis 4: CHF 750.00/Semester (Bern, Biel, Weggis, Zürich);
+- e. Kreis 5: CHF 900.00/Semester (Horgen, Wallisellen, Wädenswil);
+- f. Kreis 6: CHF 1'000.00/Semester (La Chaux-de-Fonds, Winterthur, Zug);
+- g. Kreis 7: CHF 1'200.00/Semester (Duisburg (D), Gernsbach (D), Interlaken, Lausanne, St. Gallen, Uzwil).
 
 <sup>3</sup> In der Aufzählung nicht aufgeführte Berufsfachschulstandorte werden vom Amt für Berufsbildung und Berufsberatung zur Festlegung der Fahrtenpauschalen dem Kreis zugeordnet, der aufgrund des Quervergleichs am ehesten entspricht.
 
@@ -261,10 +265,10 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 <sup>1</sup> Sofern in Reglementen und Lehrplänen nichts anderes vorgesehen ist, wird in Klassen unterrichtet.
 
-<sup>2</sup> Bei der Bildung der Klassen und Kurse sind folgende Klassen- und Kursgrössen massgebend[^6]:
+<sup>2</sup> Bei der Bildung der Klassen und Kurse sind folgende Klassen- und Kursgrössen massgebend[^7]:
 
-- a. Unterricht in den Pflicht- und Berufsmaturitätsschulfächern der drei- und vierjährigen beruflichen Grundbildungen: 22
-- b. zweijährige berufliche Grundbildungen:
+- a. Unterricht in den Pflicht- und Berufsmaturitätsschulfächern der 3- und 4-jährigen beruflichen Grundbildungen: 22
+- b. 2-jährige berufliche Grundbildungen:
   -  Anlehre: 12
   -  Berufsattest gewerblich-industrieller und landwirtschaftlicher Richtung: 12
   -  Berufsattest anderer Richtung: 14
@@ -385,7 +389,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 <sup>3</sup> Die Notwendigkeit des Besuchs von Stützkursen wird periodisch überprüft.
 
-<sup>4</sup> Lernende in einer zweijährigen beruflichen Grundbildung mit Attest haben bei Bedarf Anrecht auf eine fachkundige individuelle Begleitung durch eine von der Schulleitung bezeichnete Lehrperson, die in der entsprechenden Klasse unterrichtet.
+<sup>4</sup> Lernende in einer 2-jährigen beruflichen Grundbildung mit Attest haben bei Bedarf Anrecht auf eine fachkundige individuelle Begleitung durch eine von der Schulleitung bezeichnete Lehrperson, die in der entsprechenden Klasse unterrichtet.
 
 <sup>5</sup> Die mit der fachkundigen individuellen Begleitung beauftragte Lehrperson begleitet die Lernenden an allen Lernorten und ist Koordinations- und Triagestelle.
 
@@ -579,7 +583,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 ###### § 57 Jährliche Finanzkompetenz
 
-<sup>1</sup> Der Schulrat hat eine jährliche Finanzkompetenz von höchstens 1000 Franken zulasten des Kantons.
+<sup>1</sup> Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1'000 zulasten des Kantons.
 
 ## 4.3 Amt für Berufsbildung und Berufsberatung
 
@@ -634,7 +638,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 - a. mündliche Ermahnung,
 - b. zusätzliche Hausaufgaben,
 - c. kurze Wegweisung vom Unterricht,
-- d. Nachsitzen in der schulfreien Zeit bis zu zwei Stunden,
+- d. Nachsitzen in der schulfreien Zeit bis zu 2 Stunden,
 - e. Aussprache mit den Erziehungsberechtigten oder den volljährigen Lernenden und der Berufsbildnerin oder dem Berufsbildner unter Beizug des zuständigen Ausbildungsberaters oder der zuständigen Ausbildungsberaterin,
 - f. schriftlicher Verweis zuhanden der Erziehungsberechtigten oder der volljährigen Lernenden mit Mitteilung an den Lehrbetrieb und an die zuständige Ausbildungsberaterin oder den Ausbildungsberater,
 - g. \* ...
@@ -653,12 +657,12 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 - b. befristeter Ausschluss von einzelnen Schulfächern oder Schulausschluss bis zu 10 Schultagen mit Mitteilung an den Lehrbetrieb und die zuständige Ausbildungsberaterin oder den zuständigen Ausbildungsberater sowie bei nicht volljährigen Lernenden an die Erziehungsberechtigten,
 - c. Antrag an das Amt für Berufsbildung und Berufsberatung, die Lernende oder den Lernenden in eine andere Berufsfachschule zu versetzen, mit Mitteilung an den Lehrbetrieb sowie bei nicht volljährigen Auszubildenden an die Erziehungsberechtigten,
 - d. Versetzung in eine andere Klasse oder die Freistellung zur Arbeit im Lehrbetrieb, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Ansicht gelangt, dass eine solche gerechtfertigt ist,
-- e. Androhung des Antrages an den Schulrat auf Schulausschluss bis zu acht Wochen.
+- e. Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8 Wochen.
 - f. Antrag an den Lehrbetrieb und das Amt für Berufsbildung und Berufsberatung auf Auflösung des Lehrvertrages mit Mitteilung an die Erziehungsberechtigten bei nicht volljährigen Lernenden.
 
 ###### § 64 Massnahmen des Schulrats
 
-<sup>1</sup> Der Schulrat kann auf Antrag der Schulleitung und nach Rücksprache mit dem Lehrbetrieb und dem Amt für Berufsbildung und Berufsberatung zusätzlich einen befristeten Schulausschluss von bis zu acht Wochen oder einen unbefristeten Schulausschluss anordnen.
+<sup>1</sup> Der Schulrat kann auf Antrag der Schulleitung und nach Rücksprache mit dem Lehrbetrieb und dem Amt für Berufsbildung und Berufsberatung zusätzlich einen befristeten Schulausschluss von bis zu 8 Wochen oder einen unbefristeten Schulausschluss anordnen.
 
 ###### § 65 Verhältnismässigkeit
 
@@ -676,23 +680,23 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 ###### § 67 Anlehre
 
-<sup>1</sup> Eine Anlehre dauert in der Regel zwei Jahre, mindestens aber ein Jahr.
+<sup>1</sup> Eine Anlehre dauert in der Regel 2 Jahre, mindestens aber 1 Jahr.
 
 <sup>2</sup> Im Anlehrvertrag ist insbesondere die Anlehrberufsbezeichnung sowie das individuelle Ausbildungsprogramm für die Lernenden festzuhalten.
 
 <sup>3</sup> Vor der Genehmigung wird der Anlehrvertrag durch das Amt für Berufsbildung und Berufsberatung geprüft.
 
-<sup>4</sup> Die Bestimmungen für die drei- und vierjährigen beruflichen Grundbildungen gelten für die Anlehre sinngemäss.
+<sup>4</sup> Die Bestimmungen für die 3- und 4-jährigen beruflichen Grundbildungen gelten für die Anlehre sinngemäss.
 
 <sup>5</sup> Anlehren werden längstens bis 2012 weitergeführt.
 
 ###### § 68 Berufsvorbereitende Angebote
 
-<sup>1</sup> Die berufsvorbereitenden Angebote für Jugendliche, denen nach der obligatorischen Schulzeit der direkte Übertritt in die Berufsbildung nicht gelingt, dauern ein Jahr.
+<sup>1</sup> Die berufsvorbereitenden Angebote für Jugendliche, denen nach der obligatorischen Schulzeit der direkte Übertritt in die Berufsbildung nicht gelingt, dauern 1 Jahr.
 
 <sup>2</sup> Der Kanton kann Dritte mit der Führung von berufsvorbereitenden Angeboten beauftragen.
 
-<sup>3</sup> Bei den von Berufsfachschulen und Betrieben gemeinsam geführten berufsvorbereitenden Angeboten wird ein Vorlehrvertrag abgeschlossen. Die Bestimmungen für die zwei- bis vierjährigen beruflichen Grundbildungen gelten sinngemäss.
+<sup>3</sup> Bei den von Berufsfachschulen und Betrieben gemeinsam geführten berufsvorbereitenden Angeboten wird ein Vorlehrvertrag abgeschlossen. Die Bestimmungen für die 2- bis 4-jährigen beruflichen Grundbildungen gelten sinngemäss.
 
 ###### § 69 Lernende mit Behinderungen
 
@@ -729,7 +733,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 ###### § 74 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 13. Mai 2003[^7] für die Berufsbildung wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 13. Mai 2003[^8] für die Berufsbildung wird aufgehoben.
 
 ###### § 75 Inkrafttreten
 
@@ -754,6 +758,9 @@ GS 36.1022
 | 07.06.2011 | 01.08.2011 | § 38 Abs. 1 | geändert | GS 37.557 |
 | 13.03.2012 | 01.08.2012 | § 21a | eingefügt | GS 37.858 |
 | 11.06.2013 | 01.08.2014 | § 62 Abs. 1, Bst. g. | aufgehoben | wg. GS 38.147 |
+| 10.11.2015 | 01.08.2015 | § 11 Abs. 2, Bst. d. | geändert | GS 2015.067 |
+| 10.11.2015 | 01.08.2015 | § 12 Abs. 1, Bst. a. | geändert | GS 2015.067 |
+| 10.11.2015 | 01.08.2015 | § 12 Abs. 1, Bst. b. | aufgehoben | GS 2015.067 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -763,6 +770,9 @@ GS 36.1022
 | Titel 2.2 | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 10a | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 10b | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
+| § 11 Abs. 2, Bst. d. | 10.11.2015 | 01.08.2015 | geändert | GS 2015.067 |
+| § 12 Abs. 1, Bst. a. | 10.11.2015 | 01.08.2015 | geändert | GS 2015.067 |
+| § 12 Abs. 1, Bst. b. | 10.11.2015 | 01.08.2015 | aufgehoben | GS 2015.067 |
 | § 18 Abs. 1 <sup>bis</sup> | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 18 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 21a | 13.03.2012 | 01.08.2012 | eingefügt | GS 37.858 |
@@ -773,10 +783,11 @@ GS 36.1022
 | § 38 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 62 Abs. 1, Bst. g. | 11.06.2013 | 01.08.2014 | aufgehoben | wg. GS 38.147 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 34.637, SGS 640
+[^1]: SGS 100, GS 29.276
+[^2]: SGS 640, GS 34.637
 [^3]: SR 412.10
 [^4]: SR 412.101
 [^5]: SR 412.103.1
-[^6]: Zahl = Richtzahl
-[^7]: GS 34.999, SGS 681.11
+[^6]: SGS 681.22, GS 36.0854
+[^7]: Zahl = Richtzahl
+[^8]: GS 34.999, SGS 681.11
