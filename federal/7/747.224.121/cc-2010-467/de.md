@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Verordnung des UVEK vom 11. Juni 2010 über die Inkraftsetzung der Verordnung über das Schiffspersonal auf dem Rhein"
 lang: "de"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20131201-de-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20150801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20150801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 
 747.224.121
 
-vom 11. Juni 2010 (Stand am 1. Dezember 2013)
+vom 11. Juni 2010 (Stand am 1. August 2015)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -24,6 +24,7 @@ gestützt auf Artikel 28 Absatz 1 des Bundesgesetzes vom 3. Oktober 19751
 in Ausführung des Beschlusses 2010-I-8 der Zentralkommission für
 die Rheinschifffahrt,
 verordnet:
+
 Art. 1
 Die Verordnung über das Schiffspersonal auf dem Rhein wird in der von der Zentralkommission für die Rheinschifffahrt am 2. Juni 20102 beschlossenen Fassung auf
 der Rheinstrecke von der schweizerischen Landesgrenze bis zur Mittleren Rheinbrücke in Basel auf den 1. Juli 2011 in Kraft gesetzt.
@@ -41,15 +42,16 @@ AS 2010 3403
 SR 747.201
 2
 Diese Verordnung wird nicht in der AS veröffentlicht. Sie kann beim Bundesamt für
-Verkehr, Mühlestrasse 6, 3063 Ittigen, gratis eingesehen oder im Internet unter
-www.bav.admin.ch abgerufen werden. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich (siehe AS 2011 3653 3655, 2012 703 7155,
-2013 743).
+Verkehr, Mühlestrasse 6, 3063 Ittigen gratis eingesehen oder im Internet unter
+www.bav.admin.ch abgerufen werden. Separatdrucke sind beim BBL, Verkauf
+Bundespublikationen, 3003 Bern erhältlich (AS 2011 3655, 2012 703 7155, 2013 743,
+2015 2363).
 
 1
 
 747.224.121
 
-Rhein
+Schifffahrt
 
 Art. 4
 Die Patentverordnung Rhein vom 31. Mai 20073 die Verordnung des UVEK vom
