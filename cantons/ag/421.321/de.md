@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.321"
 title: "Verordnung über die Ressourcierung der Volksschule"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/6231/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/6233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1644"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ressourcierung der Volksschule
 (Ressourcenverordnung)
-Vom 27. Juni 2012 (Stand 1. August 2014)
+Vom 27. Juni 2012 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14 Abs. 1 und 2, 14a Abs. 3, 15 Abs. 6 sowie 91 Abs. 1 des
@@ -31,7 +31,9 @@ Abteilungen im jeweiligen Schulkreis und teilt gestützt auf die Anhänge 1–4 
 Verordnung die Lektionen zu, die gemäss Lehrplan zu erteilen sind (Grundausstattung).
 2
 Es kann dabei auf die Verteilung der Schulanlagen innerhalb des Schulkreises
-Rücksicht nehmen.
+Rücksicht nehmen und bei der Bildung von Einschulungsklassen eine Plafonierung
+auf 8,5 % aller Schülerinnen und Schüler der ersten beiden Primarschuljahrgänge im
+Kanton vornehmen. *
 3
 In die Zuteilung der Lektionen eingeschlossen ist je eine Lektion pro Abteilung für
 die Erfüllung der Aufgaben als Klassenlehrperson.
@@ -61,7 +63,19 @@ für einklassige bis vierklassige Abteilungen 25 Schülerinnen und Schüler,
 b)
 für fünfklassige und sechsklassige Abteilungen 22 Schülerinnen und Schüler.
 2
-Als Mindestschülerzahl gelten für alle Abteilungen 12 Schülerinnen und Schüler.
+Als Mindestschülerzahl gelten für alle Abteilungen 15 Schülerinnen und Schüler. *
+3
+Kleinere Abteilungen mit mindestens 12 Schülerinnen und Schülern werden nicht
+aufgehoben, wenn *
+a)
+dadurch weniger als 1/3 eines Normalpensums eingespart werden kann,
+b)
+die neu gebildeten Abteilungen mehr als 23 Schülerinnen und Schüler umfassen,
+c)
+es sich um eine 6. Klasse handelt,
+d)
+dadurch eine fünfklassige beziehungsweise sechsklassige Abteilung mehr als
+21 Schülerinnen und Schüler umfasst.
 § 4
 Oberstufe
 1
@@ -96,9 +110,10 @@ im Berufswahljahr
 Fachunterricht, Grundsatz
 1
 Als Höchstschülerzahlen gelten für eine Lerngruppe
-a) * in den Fächern Textiles Werken ab 3. Klasse Primarschule, Werken ab 6. Klasse Primarschule, Hauswirtschaft, Realienpraktikum, Geometrisches Zeichnen,
-Musikgrundschule
-14 Schülerinnen und Schüler,
+a) * in den Fächern Textiles Werken ab 3. Klasse Primarschule, Werken ab 6. Klasse Primarschule, Hauswirtschaft, Geometrisch-technisches Zeichnen, Projekte und
+Recherchen, Musikgrundschule
+14 Schülerinnen und
+Schüler,
 b)
 im Fach Deutsch für Fremdsprachige6 Schülerinnen und
 Schüler,
@@ -106,30 +121,32 @@ c)
 im Instrumentalunterricht 3 Schülerinnen und Schüler.
 2
 Als Mindestschülerzahlen gelten für eine Lerngruppe
-a)
-in den Wahlpflichtfächern und Wahlfächern im Allgemeinen
+a) * in den Wahlpflichtfächern und Wahlfächern unter Vorbehalt von Litera b–d
 8 Schülerinnen und Schüler,
+
+2
+
+421.321
 b)
+
 in den Wahlpflichtfächern und Wahlfächern, die für die
 Schullaufbahn unabdingbar sind
 6 Schülerinnen und
 Schüler,
-c)
-im Ensembleunterricht
-6 Schülerinnen und Schüler.
+c) * im Ensembleunterricht
+6 Schülerinnen und Schüler,
+d) * in den Wahlfächern Italienisch, Geometrisch-technisches Zeichnen und Chor 10 Schülerinnen und Schüler.
+3
+Pro Abteilung der 2. und 3. Klasse der Bezirks-, der Sekundar- und der Realschule
+stehen für das Fach Praktikum maximal 1,25 Lektionen zur Verfügung. *
 § 6
 Fachunterricht, Spezialfälle
 1
 Bei mehrklassigen Lerngruppen im Fremdsprachenunterricht wird die Lektionenzahl um eine Lektion pro darin vertretene zusätzliche Jahrgangsklasse erhöht. Für
 die Bemessung der Lektionenzahl gilt folgende Basis:
-
-2
-
-421.321
 a)
-b)
-
 die unterste Jahrgangsklasse für Fremdsprachen an der Primarschule,
+b)
 diejenige Jahrgangsklasse mit den meisten Schülerinnen und Schülern im
 Fach Latein.
 2
@@ -152,8 +169,7 @@ an Kleinklassen, inklusive Werkjahr
 und Schüler.
 2
 Als Mindestschülerzahlen gelten für Abteilungen
-a)
-an der Einschulungsklasse 8 Schülerinnen und Schüler,
+a) * an der Einschulungsklasse 10 Schülerinnen und Schüler,
 b)
 an Kleinklassen, inklusive Werkjahr 8 Schülerinnen und
 Schüler.
@@ -163,6 +179,10 @@ Als Höchstschülerzahl für eine Abteilung der Spezialklasse gelten acht Schül
 2
 Je eine Person mit heilpädagogischer und eine Person mit sozialpädagogischer
 Ausbildung führen gemeinsam eine Abteilung. Zur Erfüllung des Berufsauftrags stehen maximal 200 Stellenprozente zur Verfügung.
+
+3
+
+421.321
 § 8
 Überschreiten der Höchstschülerzahlen
 1
@@ -174,12 +194,7 @@ Die Höchstschülerzahl einer Abteilung der Einschulungsklasse, der Kleinklasse
 Schülerinnen und Schüler überschritten werden.
 3
 Die Höchstschülerzahl einer Abteilung Werkjahr kann aus wichtigen Gründen, namentlich bei im Verlauf eines Schuljahrs Eintretenden, um höchstens fünf Schülerinnen und Schüler überschritten werden.
-
-3
-
-421.321
 4
-
 Die Höchstschülerzahl einer Abteilung kann überschritten werden, wenn im Einverständnis der beteiligten Lehrpersonen Abteilungen in einzelnen Fächern oder in
 einzelnen Lektionen zusammengelegt werden.
 § 9
@@ -208,6 +223,9 @@ Das BKS koordiniert die Einreihung der Löhne der Schulleitungen, wenn sich im
 Vergleich zu anderen Schulen mit ähnlichen Strukturen und Schulleitungsmodellen
 wesentliche Differenzen ergeben.
 
+4
+
+421.321
 2. Zusatzlektionen
 § 11
 Zuteilung
@@ -220,10 +238,6 @@ b)
 Anteil der Sozialhilfe beziehenden Kinder im Alter zwischen fünf und vierzehn Jahren mit Wohnsitz in der Gemeinde, gemessen am Gesamtbestand der
 Bevölkerung der entsprechenden Altersklasse mit Wohnsitz am gleichen Ort
 (Sozialhilfequote),
-
-4
-
-421.321
 c) * Anteil der Einkommensschwachen, das heisst, Anteil der Steuerpflichtigen der
 Gemeinde mit Kinder- oder Unterstützungsabzug, die in der unteren Hälfte
 der kantonalen Einkommensverteilung (satzbestimmendes Einkommen) liegen, gemessen am Gesamtbestand der Bevölkerung mit Kinder- oder Unterstützungsabzug mit Wohnsitz am gleichen Ort (Quote Einkommensschwache).
@@ -252,6 +266,9 @@ Wirkungsüberprüfung
 1
 Das BKS sorgt für eine periodische Wirkungsüberprüfung der Zusatzlektionen.
 
+5
+
+421.321
 3. Assistenzen in sehr schwierigen Klassensituationen
 § 14
 Zuteilung
@@ -267,10 +284,6 @@ Bandenbildung, starke Leistungs- und Motivationsprobleme, gehäufte Verweigerung
 b)
 schwerwiegende Vorfälle zu verzeichnen sind, wie beispielsweise Mobbing,
 Gewalt und Auswüchse von Suchtverhalten.
-
-5
-
-421.321
 § 15
 Subsidiarität und Befristung
 1
@@ -307,6 +320,16 @@ Beschluss
 26.03.2014
 26.03.2014
 26.03.2014
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
 
 Inkrafttreten
 01.08.2014
@@ -316,6 +339,16 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Element
 § 7a
@@ -325,6 +358,16 @@ Element
 § 11 Abs. 3
 Anhang 1
 Anhang 2
+§ 1 Abs. 2
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 5 Abs. 1, lit. a)
+§ 5 Abs. 2, lit. a)
+§ 5 Abs. 2, lit. c)
+§ 5 Abs. 2, lit. d)
+§ 5 Abs. 3
+§ 7 Abs. 2, lit. a)
+Anhang 4
 
 Änderung
 eingefügt
@@ -333,6 +376,16 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -343,6 +396,16 @@ AGS 2014/3-14
 AGS 2014/3-14
 AGS 2014/3-14
 AGS 2014/3-14
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
 
 7
 
@@ -350,51 +413,101 @@ AGS 2014/3-14
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 2
+§ 3 Abs. 2
+§ 3 Abs. 3
 § 5 Abs. 1, lit. a)
+§ 5 Abs. 1, lit. a)
+§ 5 Abs. 2, lit. a)
+§ 5 Abs. 2, lit. c)
+§ 5 Abs. 2, lit. d)
+§ 5 Abs. 3
+§ 7 Abs. 2, lit. a)
 § 7a
 § 10 Abs. 1bis
 § 11 Abs. 1, lit. c)
 § 11 Abs. 3
 Anhang 1
 Anhang 2
+Anhang 4
 
 8
 
 Beschluss
+21.01.2015
+21.01.2015
+21.01.2015
 26.03.2014
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
+21.01.2015
 20.11.2013
 20.11.2013
 26.03.2014
 26.03.2014
 26.03.2014
 26.03.2014
+21.01.2015
 
 Inkrafttreten
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
+01.08.2015
 
 Änderung
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
 AGS 2014/3-14
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
+AGS 2015/2-3
 AGS 2014/3-7
 AGS 2014/3-7
 AGS 2014/3-14
 AGS 2014/3-14
 AGS 2014/3-14
 AGS 2014/3-14
+AGS 2015/2-3
 
 421.321
 Anhang 1 1 (Stand 1. August 2014) 2
@@ -774,7 +887,7 @@ AGS 2013/1-14
 1
 
 421.321
-Anhang 4 1 (Stand 1. August 2014) 2
+Anhang 4 1 (Stand 1. August 2015)
 
 Schülerzahlen und Zuteilung von Lektionen an der
 Einschulungsklasse (EK) und an Kleinklassen (KK)
@@ -789,17 +902,17 @@ Kleinklasse
 Oberstufe3)
 
 Anzahl Lektionen
-29
-
-30
-
 28
 
 29
 
-24
+27
 
-25
+28
+
+23
+
+24
 
 15
 14
@@ -864,10 +977,7 @@ Entlastung von 60 Stunden pro Schuljahr enthalten (siehe § 38b Abs. 1 VALL).
 
 1
 
-2
-
 Anhang 4 zur Verordnung über die Ressourcierung der Volksschule (Ressourcenverordnung) vom 27. Juni 2012 (SAR 421.321)
-AGS 2013/1-14
 
 1
 
