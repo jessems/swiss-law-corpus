@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150701-it-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° luglio 2015)
+del 22 settembre 1997 (Stato 1° agosto 2015)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 13 capoverso 3bis, 15 capoverso 2,
@@ -157,9 +157,12 @@ Agricoltura biologica. O del DEFR
 sato di lievito non biologico nella misura massima del 5 per cento, calcolato in
 sostanza secca, se è provato che l’estratto o l’autolisato di lievito di produzione
 biologica non è disponibile.
-Art. 3b15 Utilizzazione di prodotti e sostanze di cui all’articolo 16j
-capoverso 2 lettere b e c dell’ordinanza sull’agricoltura biologica per la
-produzione di vino
+Art. 3b15
+
+Utilizzazione di prodotti e sostanze di cui all’articolo 16j
+capoverso 2 lettere b e c dell’ordinanza sull’agricoltura biologica per
+la produzione di vino
+
 Per la produzione di vino possono essere utilizzati prodotti e sostanze di cui all’allegato 3b parte A.
 Art. 3c16
 
@@ -391,8 +394,8 @@ Introdotto dal n. I dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2
 
 Promovimento dell’agricoltura in generale
 
-Sezione 2:26 Esigenze riguardanti l’apicoltura e i prodotti
-dell’apicoltura
+Sezione 2:26
+Esigenze riguardanti l’apicoltura e i prodotti dell’apicoltura
 Art. 5
 
 Superficie agricola utile
@@ -1617,12 +1620,12 @@ allegato.
 **
 ***
 
-Da utilizzare in caso di bisogno comprovato
-Limite di determinazione
+Da utilizzare in caso di bisogno comprovato.
+Limite di determinazione.
 Solo prodotti autorizzati in virtù dell’art. 11 dell’O dell’10 gen. 2001 sui concimi
-(RS 916.171)
+(RS 916.171).
 **** Calcolato senza materiale di copertura, prima del compostaggio e dell’aggiunta di
-acqua
+acqua.
 
 25
 
@@ -2683,23 +2686,19 @@ Nome
 Sito Internet
 
 AR-BIO-001
-AR-BIO-002
 
 Food Safety S.A.
-Instituto Argentino para la Certificación y
-Promoción de Productos Agropecuarios
-Orgánicos S.A. (Ar-gencert)
 
 www.foodsafety.com.ar
-www.argencert.com
 
 68
 
 38
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 23 ott. 2013 (RU 2013 3885).
-Aggiornato dal n. II cpv. 2 dell’O del DEFR del 29 ott. 2014 (RU 2014 3979) e dal n. I
-dell’O del DEFR del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1749).
+Aggiornato dal n. II cpv. 2 dell’O del DEFR del 29 ott. 2014 (RU 2014 3979), dai n. I
+delle O del DEFR del 20 mag. 2015 (RU 2015 1749) e del 30 giu. 2015, in vigore dal
+1° ago. 2015 (RU 2015 2305).
 
 910.181
 
@@ -2712,18 +2711,26 @@ Nome
 
 Sito Internet
 
-AR-BIO-003
-AR-BIO-004
+AR-BIO-002
 
+Instituto Argentino para la Certificación y
+Promoción de Productos Agropecuarios
+Orgánicos S.A. (Ar-gencert)
 Letis S.A.
 Organización Internacional Agropecuaria
 (OIA)
+
+www.argencert.com
+
+AR-BIO-003
+AR-BIO-004
 
 www.letis.com.ar
 www.oia.com.ar
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 7. Data di scadenza dell’inclusione: 31 dicembre 2018.
+
 Australia
 1. Categorie di prodotti:
 Categorie di prodotti
@@ -2752,7 +2759,7 @@ Limitazioni
 Costituiti essenzialmente da uno o più
 ingredienti di origine vegetale.
 
-Esclusi vino e lievito
+Esclusi vino e lievito.
 
 2. Provenienza:
 I prodotti delle categorie A ed E e i componenti della categoria C, ottenuti secondo i
@@ -2778,21 +2785,15 @@ Australian Government Department of
 Agriculture, Fisheries and Forestry (DAFF)
 Bio-dynamic Research Institute (BDRI)
 NASAA Certified Organic (NCO)
-Organic Food Chain Pty Ltd. (OFC)
-AUS-QUAL Pty Ltd.
 
 www.australianorganic.com.au
 www.aqis.gov.au
 
 AU-BIO-003
 AU-BIO-004
-AU-BIO-005
-AU-BIO-006
 
 www.demeter.org.au
 www.nasaa.com.au
-www.organicfoodchain.com.au
-www.ausqual.com.au
 
 39
 
@@ -2800,8 +2801,25 @@ www.ausqual.com.au
 
 Promovimento dell’agricoltura in generale
 
+Numero di
+codice
+
+Nome
+
+Sito Internet
+
+AU-BIO-005
+AU-BIO-006
+
+Organic Food Chain Pty Ltd. (OFC)
+AUS-QUAL Pty Ltd.
+
+www.organicfoodchain.com.au
+www.ausqual.com.au
+
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 7. Data di scadenza dell’inclusione: 31 dicembre 2018.
+
 Canada
 1. Categorie di prodotti:
 Categoria di prodotti
@@ -2837,7 +2855,7 @@ E
 
 Limitazioni
 
-Esclusi vino e lievito
+Esclusi vino e lievito.
 
 2. Provenienza:
 I prodotti delle categorie A, B ed E e i componenti delle categorie C e D, ottenuti
@@ -2861,11 +2879,6 @@ Atlantic Certified Organic Cooperative Ltd.
 British Columbia Association for
 Regenerative Agriculture (BCARA)
 CCOF Certification Services
-Centre for Systems Integration (CSI)
-Consorzio per il Controllo dei Prodotti
-Biologici Società a responsabilità limitata
-(CCPB SRL)
-Ecocert Canada
 
 www.atlanticcertifiedorganic.
 ca
@@ -2873,16 +2886,10 @@ www.certifiedorganic.bc.ca
 
 CA-ORG-002
 CA-ORG-003
-CA-ORG-004
-CA-ORG-005
-CA-ORG-006
 
 40
 
 www.ccof.org
-www.csi-ics.com
-www.ccp.it
-www.ecocertcanada.com
 
 910.181
 
@@ -2894,8 +2901,14 @@ Nome
 
 Sito Internet
 
-CA-ORG-007
+CA-ORG-004
+CA-ORG-005
 
+Centre for Systems Integration (CSI)
+Consorzio per il Controllo dei Prodotti
+Biologici Società a responsabilità limitata
+(CCPB SRL)
+Ecocert Canada
 Fraser Valley Organic Producers Association
 (FVOPA)
 Global Organic Alliance
@@ -2917,8 +2930,11 @@ Quality Certification Services (QCS)
 Organisme de Certification Québec Vrai
 (OCQV)
 
-www.fvopa.ca
+www.csi-ics.com
+www.ccp.it
 
+CA-ORG-006
+CA-ORG-007
 CA-ORG-008
 CA-ORG-009
 CA-ORG-010
@@ -2932,6 +2948,8 @@ CA-ORG-017
 CA-ORG-018
 CA-ORG-019
 
+www.ecocertcanada.com
+www.fvopa.ca
 www.goa-online.org
 www.ics-intl.com
 www.letis.com.ar
@@ -2947,6 +2965,7 @@ www.quebecvrai.org
 
 6. Enti che rilasciano il certificato di controllo: vedi il precendente numero 5.
 7. Data di scadenza dell’inclusione: 31 dicembre 2018.
+
 Costa Rica
 1. Categorie di prodotti:
 Categorie di prodotti
@@ -2974,19 +2993,19 @@ Limitazioni
 
 Solo prodotti vegetali trasformati.
 
-Esclusi vino e lievito
+Esclusi vino e lievito.
 
-2. Provenienza:
-I prodotti delle categorie A ed E e i componenti della categoria C, ottenuti secondo i
-metodi di produzione biologica, devono essere stati prodotti in Costa Rica.
-3. Norme di produzione:
-Reglamento sobre la agricultura orgánica
 41
 
 910.181
 
 Promovimento dell’agricoltura in generale
 
+2. Provenienza:
+I prodotti delle categorie A ed E e i componenti della categoria C, ottenuti secondo i
+metodi di produzione biologica, devono essere stati prodotti in Costa Rica.
+3. Norme di produzione:
+Reglamento sobre la agricultura orgánica
 4. Autorità competente:
 Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería,
 www.sfe.go.cr
@@ -3023,6 +3042,7 @@ CR-BIO-006
 Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería
 www.sfe.go.cr
 7. Data di scadenza dell’inclusione: 31 dicembre 2018.
+
 Giappone
 1. Categorie di prodotti:
 Categoria di prodotti
@@ -3051,14 +3071,17 @@ Limitazioni
 Costituiti essenzialmente da uno o più
 ingredienti di origine vegetale.
 
-Escluso il vino
+Esclusi vino e lievito.
 
 2. Provenienza:
 I prodotti delle categorie A ed E e i componenti della categoria C, ottenuti secondo i
 metodi di produzione biologica, devono essere stati prodotti in Giappone o importati
 in Giappone:
-
 42
+
+910.181
+
+Agricoltura biologica. O del DEFR
 
 a.
 
@@ -3068,10 +3091,6 @@ b.
 
 da un Paese le cui prescrizioni relative alla produzione e al controllo sono
 state riconosciute dal Giappone come equivalenti a quelle del diritto giapponese.
-
-910.181
-
-Agricoltura biologica. O del DEFR
 
 3. Norme di produzione:
 Japanese Agricultural Standard for Organic Plants (Notification No. 1605 of the
@@ -3138,22 +3157,13 @@ Ehime Organic Agricultural Association
 JP-BIO-017
 JP-BIO-018
 JP-BIO-019
-JP-BIO-020
 
 Center for Eco-design Certification Co. Ltd.
 Organic Certification Association
 Japan Eco-system Farming Association
-Hiroshima Environment and Health
-Association
-Assistant Center of Certification and
-Inspection for Sustainability
-Organic Certification Organization Co. Ltd.
 
 JP-BIO-012
 JP-BIO-013
-
-JP-BIO-021
-JP-BIO-022
 
 www.afasseq.com
 www.koaa.or.jp
@@ -3178,10 +3188,6 @@ ninntei20110201.html
 www.eco-de.co.jp/list.html
 www.yuukinin.jimdo.com
 www.npo-jefa.com
-www.kanhokyo.or.jp/jigyo/
-jigyo_05A.html
-www.accis.jp
-www.oco45.net
 
 43
 
@@ -3193,12 +3199,26 @@ Numero di codice
 
 Nome
 
-JP-BIO-023
-JP-BIO-024
+Sito Internet
 
+JP-BIO-020
+
+Hiroshima Environment and Health
+Association
+Assistant Center of Certification and
+Inspection for Sustainability
+Organic Certification Organization Co. Ltd.
 Rice Research Organic Food Institute
 Aya town miyazaki, Japan
 
+www.kanhokyo.or.jp/jigyo/
+jigyo_05A.html
+www.accis.jp
+
+JP-BIO-021
+JP-BIO-022
+JP-BIO-023
+JP-BIO-024
 JP-BIO-025
 JP-BIO-026
 JP-BIO-027
@@ -3211,39 +3231,39 @@ JP-BIO-033
 JP-BIO-034
 JP-BIO-035
 
-Sito Internet
-
+www.oco45.net
 http://inasaku.or.tv
 www.town.aya.miyazaki.jp/
 ayatown/organicfarming/
 index.html
-www.tokukaigi.or.jp/yuuki/
 Tokushima Organic Certified Association
-www.acohorg.org/
+www.tokukaigi.or.jp/yuuki/
 Association of Certified Organic Hokkaido
+www.acohorg.org/
 NPO Kumamoto Organic Agriculture
 www.kumayuken.org/jas/
 Association
 certification/index.html
-www.hosk.jp/CCP.html
 Hokkaido Organic Promoters Association
+www.hosk.jp/CCP.html
 Association of organic agriculture certification www8.ocn.ne.jp/~koaa/
-Kochi corporation NPO
 jisseki.html
+Kochi corporation NPO
 LIFE Co., Ltd.
 www.life-silver.com/jas/“
-Wakayama Organic Certified Association
 www.vaw.ne.jp/aso/woca
+Wakayama Organic Certified Association
 Shimane Organic Agriculture Association
 www.shimaneyuki.or.jp/index.html
-The Mushroom Research Institute of Japan
 www.kinoko.or.jp
+The Mushroom Research Institute of Japan
 International Nature Farming Research Center www.infrc.or.jp
 Organic Certification Center
 www.organic-cert.or.jp
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 7. Data di scadenza dell’inclusione: 31 dicembre 2016.
+
 India
 1. Categorie di prodotti:
 Categoria di prodotti
@@ -3265,9 +3285,6 @@ Limitazioni
 I prodotti delle categorie A ed E devono essere stati prodotti in India.
 3. Norme di produzione:
 National Programme for Organic Production
-4. Autorità competente:
-Agricultural and Processed Food Export Development Authority (APEDA),
-www.apeda.gov.in/apedawebsite/index.asp
 
 44
 
@@ -3275,6 +3292,9 @@ www.apeda.gov.in/apedawebsite/index.asp
 
 Agricoltura biologica. O del DEFR
 
+4. Autorità competente:
+Agricultural and Processed Food Export Development Authority (APEDA),
+www.apeda.gov.in/apedawebsite/index.asp
 5. Enti di certificazione:
 Numero di codice
 
@@ -3305,15 +3325,15 @@ www.imo.ch
 Indian Organic Certification Agency
 www.indocert.org
 (Indocert)
-ISCOP (Indian Society for Certification of
 www.
-Organic Products)
+ISCOP (Indian Society for Certification of
 iscoporganiccertification.org
-Lacon Quality Certification Pvt. Ltd.
+Organic Products)
 www.laconindia.com
+Lacon Quality Certification Pvt. Ltd.
 Natural Organic Certification Agro Pvt. Ltd. www.nocaagro.com
-www.onecertasia.in
 OneCert Asia Agri Certification Pvt. Ltd.
+www.onecertasia.in
 SGS India Pvt. Ltd.
 www.in.sgs.com
 Uttarakhand State Organic Certification
@@ -3359,6 +3379,13 @@ Sito Internet
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 7. Data di scadenza dell’inclusione: 31 dicembre 2018.
+
+45
+
+910.181
+
+Promovimento dell’agricoltura in generale
+
 Israele
 1. Categorie di prodotti:
 Categoria di prodotti
@@ -3375,21 +3402,6 @@ alimentare1
 
 C
 
-Limitazioni
-
-A eccezione dei prodotti animali o dei
-relativi prodotti trasformati.
-
-45
-
-910.181
-
-Promovimento dell’agricoltura in generale
-
-Categoria di prodotti
-
-Codice
-
 Materiale vegetativo di moltiplicazione
 e sementi per la coltura
 
@@ -3399,7 +3411,10 @@ E
 
 Limitazioni
 
-Esclusi vino e lievito
+A eccezione dei prodotti animali o dei
+relativi prodotti trasformati.
+
+Esclusi vino e lievito.
 
 2. Provenienza:
 I prodotti delle categorie A ed E e i componenti della categoria C, ottenuti secondo i
@@ -3445,6 +3460,13 @@ www.ppis.moag.gov.il
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 7. Data di scadenza dell’inclusione: 31 dicembre 2018.
+
+46
+
+910.181
+
+Agricoltura biologica. O del DEFR
+
 Nuova Zelanda
 1. Categorie di prodotti:
 Categoria di prodotti
@@ -3472,29 +3494,18 @@ C
 A eccezione dei prodotti animali che recano
 o devono recare indicazioni concernenti la
 conversione all’agricoltura biologica o dei
-
-46
-
-Limitazioni
-
-910.181
-
-Agricoltura biologica. O del DEFR
-
-Categoria di prodotti
-
-Codice
-
-Limitazioni
-
 relativi prodotti trasformati.
+
 Materiale vegetativo di moltiplicazione
 e sementi per la coltura
-1
 
 E
 
-Escluso il lievito
+1
+
+Limitazioni
+
+Escluso il lievito.
 
 2. Provenienza:
 I prodotti delle categorie A, B ed E e i componenti della categoria C, ottenuti
@@ -3530,27 +3541,34 @@ Sito Internet
 
 NZ-BIO-001
 
-New Zealand Ministry for Primary Industries
+New Zealand Ministry for Primary Industries www.foodsafety.govt.nz/
 (MPI)
-AsureQuality Ltd.
-BioGro New Zealand
-
-www.foodsafety.govt.nz/
 industry/ sectors/organics
-www.organiccertification.co.nz
-www.biogro.co.nz
-
-NZ-BIO-002
-NZ-BIO-003
-
-6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 4.
-7. Data di scadenza dell’inclusione: 31 dicembre 2018.
 
 47
 
 910.181
 
 Promovimento dell’agricoltura in generale
+
+Numero di
+codice
+
+Nome
+
+Sito Internet
+
+NZ-BIO-002
+NZ-BIO-003
+
+AsureQuality Ltd.
+BioGro New Zealand
+
+www.organiccertification.co.nz
+www.biogro.co.nz
+
+6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 4.
+7. Data di scadenza dell’inclusione: 31 dicembre 2018.
 
 Stati membri dell’UE
 1. Categorie di prodotti:
@@ -3595,6 +3613,9 @@ E
 I prodotti delle categorie A ed E e i componenti delle categorie C e D, ottenuti
 secondo i metodi di produzione biologica, devono essere stati prodotti nell’UE o
 importati nell’UE:
+
+69
+
 a.
 
 dalla Svizzera;
@@ -3608,17 +3629,6 @@ c.
 
 da un Paese terzo; i prodotti devono essere certificati da un servizio o
 un’autorità di controllo riconosciuti equivalenti dall’UE in virtù dell’articolo 33 paragrafo 3 del regolamento (CE) n. 834/2007 in combinato disposto
-con l’allegato IV del regolamento (CE) n. 1235/2008, e il riconoscimento
-deve valere per la categoria di prodotti interessata e per il campo d’applicazione geografico; o
-
-d.
-
-da un Paese terzo, se un Paese membro dell’UE ha autorizzato la commercializzazione del pertinente prodotto in virtù dell’articolo 19 del regolamento
-(CE) n. 1235/2008.
-
-3. Norme di produzione:
-Regolamento (CE) n. 834/2007 del Consiglio del 28 giugno 2007
-69
 
 Regolamento (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione
 biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE)
@@ -3634,6 +3644,15 @@ importazione di prodotti biologici dai paesi terzi, GU L 334 del 12 dic. 2008, p
 
 Agricoltura biologica. O del DEFR
 
+con l’allegato IV del regolamento (CE) n. 1235/2008, e il riconoscimento
+deve valere per la categoria di prodotti interessata e per il campo d’applicazione geografico; o
+d.
+
+da un Paese terzo, se un Paese membro dell’UE ha autorizzato la commercializzazione del pertinente prodotto in virtù dell’articolo 19 del regolamento
+(CE) n. 1235/2008.
+
+3. Norme di produzione:
+Regolamento (CE) n. 834/2007 del Consiglio del 28 giugno 2007
 4. Autorità competente:
 European Commission, Agriculture Directorate-General, Unit H3
 5. Enti di certificazione:
@@ -3641,6 +3660,275 @@ Servizi o autorità di controllo previsti dall’articolo 27 del regolamento (CE
 n. 834/2007,
 6. Certificato di controllo: non è necessario alcun certificato di controllo.
 7. Data di scadenza dell’inclusione: 31 dicembre 2018.
+
+Stati Uniti
+1. Categorie di prodotti
+Categoria di prodotti
+
+Codice
+
+Prodotti vegetali non trasformati
+
+A
+
+Animali vivi o prodotti animali non
+trasformati
+
+B
+
+Prodotti agricoli trasformati destinati
+all’uso alimentare
+
+C
+
+Prodotti agricoli trasformati destinati a
+essere utilizzati come mangimi
+
+D
+
+Limitazioni
+
+Solo vino fabbricato e caratterizzato secondo l’ordinanza sull’agricoltura biologica
+
+Materiale di moltiplicazione vegetativa e E
+sementi per la coltura
+
+2. Provenienza:
+I prodotti delle categorie A, B ed E e i componenti delle categorie C e D ottenuti
+secondo i metodi di produzione biologica devono essere stati prodotti negli Stati
+Uniti o importati negli Stati Uniti e ivi trasformati o confezionati in conformità con
+la legislazione statunitense.
+3. Norme di produzione
+Organic Foods Production Act of 1990 (7 U.S.C 65 et seq.), National Organic Program (7 CFR 205)
+
+49
+
+910.181
+
+Promovimento dell’agricoltura in generale
+
+4. Autorità competente:
+United States Department of Agriculture (USDA), Agricultural Marketing Service
+(AMS), www.usda.gov
+5. Enti di certificazione:
+Numero di codice Nome
+
+Sito Internet
+
+US-ORG-001
+US-ORG-002
+US-ORG-003
+US-ORG-004
+
+www.abeeorganic.com
+www.ascorganic.com
+www.baystateorganic.org
+www.bcs-oeko.com/
+en_index.html
+www.bioagricert.org/English/
+index.php
+www.ccof.org
+www.colorado.gov
+www.skalint.com
+www.clemson.edu/public/
+regulatory/plant_industry/
+organic_certification
+www.ecocert.com
+www.certifiedseed.org
+www.globalculture.us
+www.goa-online.org
+www.globalorganicservices.
+com
+www.agri.idaho.gov/
+Categories/PlantsInsects/
+Organic/indexOrganicHome.
+php
+www.indianacertifiedorganic.
+com
+www.ics-intl.com
+www.agriculture.state.ia.us
+
+A Bee Organic
+Agricultural Services
+Baystate Organic Certifiers
+BCS — Oko Garantie GmbH
+
+US-ORG-005 BioAgriCert
+US-ORG-006
+US-ORG-007
+US-ORG-008
+US-ORG-009
+
+CCOF Certification Services
+Colorado Department of Agriculture
+Control Union Certifications
+Department of Plant Industry
+
+US-ORG-010
+US-ORG-011
+US-ORG-012
+US-ORG-013
+US-ORG-014
+
+Ecocert S.A.
+Georgia Crop Improvement Association, Inc.
+Global Culture
+Global Organic Alliance, Inc.
+Global Organic Certification Services
+
+US-ORG-015 Idaho State Department of Agriculture
+
+US-ORG-016 Indiana Certified Organic LLC
+US-ORG-017 International Certification Services, Inc.
+US-ORG-018 Iowa Department of Agriculture and Land
+Stewardship
+US-ORG-019 Kentucky Department of Agriculture
+US-ORG-020 LACON GmbH
+US-ORG-022 Marin County
+US-ORG-023 Maryland Department of Agriculture
+US-ORG-024
+US-ORG-025
+US-ORG-026
+US-ORG-027
+
+50
+
+Mayacert S.A.
+Midwest Organic Services Association, Inc.
+Minnesota Crop Improvement Association
+MOFGA Certification Services, LLC
+
+www.kyagr.com/marketing/
+plantmktg/organic/index.htm
+www.lacon-institut.com
+www.co.marin.ca.us/depts/ag/
+main/moca.cfm
+www.mda.state.md.us/
+md_products/certified_md_
+organic_farms/index.php
+www.mayacert.com
+www.mosaorganic.org
+www.mncia.org
+www.mofga.org/
+
+910.181
+
+Agricoltura biologica. O del DEFR
+
+Numero di codice Nome
+
+Sito Internet
+
+US-ORG-028 Montana Department of Agriculture
+
+www.agr.mt.gov.organic/
+Program.asp
+www.ag.co.monterey.ca.us/
+pages/organics
+www.nfccertification.com
+www.naturesinternational.com/
+http://www.agri.state.nv.us
+http://agriculture.nh.gov/
+divisions/markets/
+organic_certification.htm
+www.state.nj.us/agriculture/
+http://nmdaweb.nmsu.edu/
+organics-program/
+Organic%20Program.html
+http://www.nofany.org
+www.oeffa.org
+www.oianorth.com
+www.oda.state.ok.us
+www.onecert.com
+www.oregon.gov/ODA/CID
+www.tilth.org
+http://www.organiccertifiers.
+com
+www.ocia.org
+http://www.on-ic.com
+
+US-ORG-029 Monterey County Certified Organic
+US-ORG-030
+US-ORG-031
+US-ORG-032
+US-ORG-033
+
+Natural Food Certifiers
+Nature’s International Certification Services
+Nevada State Department of Agriculture
+New Hampshire Department of Agriculture,
+Division of Regulatory Services,
+
+US-ORG-034 New Jersey Department of Agriculture
+US-ORG-035 New Mexico Department of Agriculture,
+Organic Program
+US-ORG-036
+US-ORG-037
+US-ORG-038
+US-ORG-039
+US-ORG-040
+US-ORG-041
+US-ORG-042
+US-ORG-043
+
+NOFA—New York Certified Organic, LLC
+Ohio Ecological Food and Farm Association
+OIA North America, LLC
+Oklahoma Department of Agriculture
+OneCert
+Oregon Department of Agriculture
+Oregon Tilth Certified Organic
+Organic Certifiers, Inc.
+
+US-ORG-044 Organic Crop Improvement Association
+US-ORG-045 Organic National & International Certifiers
+(ON&IC)
+US-ORG-046 Organizacion Internacional Agropecuraria
+US-ORG-047 Pennsylvania Certified Organic
+US-ORG-048 Primuslabs.com
+US-ORG-049 Pro-Cert Organic Systems, Ltd
+US-ORG-050 Quality Assurance International
+US-ORG-051 Quality Certification Services
+US-ORG-052 Rhode Island Department of Environmental
+Management
+US-ORG-053 Scientific Certification Systems
+US-ORG-054 Stellar Certification Services, Inc.
+US-ORG-055 Texas Department of Agriculture
+US-ORG-056 Utah Department of Agriculture
+US-ORG-057 Vermont Organic Farmers, LLC
+US-ORG-058 Washington State Department of Agriculture
+US-ORG-059 Yolo County Department of Agriculture
+US-ORG-060 Institute for Marketecology (IMO)
+
+www.oia.com.ar
+www.paorganic.org
+www.primuslabs.com
+www.pro-cert.org
+www.qai-inc.com
+www.QCSinfo.org
+www.dem.ri.gov/programs/
+bnatres/agricult/orgcert.htm
+www.SCScertified.com
+http://demeter-usa.org/
+www.agr.state.tx.us
+http://ag.utah.gov/divisions/
+plant/organic/index.html
+http://www.nofavt.org
+http://agr.wa.gov/FoodAnimal?
+Organic/default.htm
+www.yolocounty.org/Index.
+aspx?page=501
+http://imo.ch/
+
+51
+
+910.181
+
+Promovimento dell’agricoltura in generale
+
+6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
+7. Data di scadenza dell’inclusione: 31 dicembre 2020.
+
 Tunisia
 1. Categorie di prodotti:
 Categoria di prodotti
@@ -3669,7 +3957,7 @@ Limitazioni
 Costituiti essenzialmente da uno o più
 ingredienti di origine vegetale.
 
-Esclusi vino e lievito
+Esclusi vino e lievito.
 
 2. Provenienza:
 I prodotti delle categorie A ed E e i componenti della categoria C, ottenuti secondo i
@@ -3697,37 +3985,22 @@ BCS
 Institut National de la Normalisation et de
 la Propriété Intellectuelle (INNORPI)
 Suolo e Salute
+CCPB Srl
 
 www.ecocert.com
 www.bcs-oeko.com
 www.innorpi.tn
 
 TN-BIO-007
-
-www.suoloesalute.it
-
-49
-
-910.181
-
-Promovimento dell’agricoltura in generale
-
-Numero di codice
-
-Nome
-
-Sito Internet
-
 TN-BIO-008
 
-CCPB Srl
-
+www.suoloesalute.it
 www.ccpb.it
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 7. Data di scadenza dell’inclusione: 31 dicembre 2015.
 
-50
+52
 
 Agricoltura biologica. O del DEFR
 
@@ -3794,7 +4067,7 @@ RS 910.132.4
 
 72
 
-51
+53
 
 910.181
 
@@ -3868,7 +4141,7 @@ Gli uccelli acquatici devono poter costantemente accedere a un corso d’acqua, 
 Il pollame deve avere accesso, per almeno un terzo della sua vita, ad aree
 d’uscita, per quanto le condizioni atmosferiche lo permettano.
 
-52
+54
 
 Agricoltura biologica. O del DEFR
 
@@ -3916,7 +4189,7 @@ suddette categorie.
 Gli alimenti per animali, le materie prime per gli alimenti per animali, gli
 alimenti composti per animali, gli additivi per gli alimenti per animali, le sostanze ausiliarie per la lavorazione che servono alla fabbricazione degli alimenti per animali e certi prodotti usati nell’alimentazione animale non devono essere stati prodotti con l’impiego di organismi geneticamente modificati o di prodotti da essi derivati né contenere siffatti prodotti.
 
-53
+55
 
 910.181
 
@@ -3968,7 +4241,7 @@ Devono essere soddisfatte le esigenze di cui all’allegato 2 dell’ordinanza d
 
 74
 
-54
+56
 
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo testo
 giusta n. I 2 dell’O del DEFR del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008
@@ -4078,7 +4351,7 @@ Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Nuovo te
 giusta il n. III cpv. 2 dell’O del DEFR del 31 ott. 2012 (RU 2012 6357). Aggiornato dal n.
 II cpv. 2 dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
 
-55
+57
 
 910.181
 –
@@ -4179,7 +4452,7 @@ Silice colloidale
 76
 77
 
-56
+58
 
 RS 916.307
 RS 916.307.1
@@ -4297,7 +4570,7 @@ identiche alle vitamine
 derivate da prodotti
 agricoli possono essere
 
-57
+59
 
 910.181
 
@@ -4366,7 +4639,7 @@ Selenio
 
 3b
 
-58
+60
 
 3b
 
@@ -4427,7 +4700,7 @@ Descrizione e condizioni per l’uso
 
 Enzimi e microorganismi
 
-59
+61
 
 910.181
 
@@ -4510,7 +4783,7 @@ calce.
 78
 79
 
-60
+62
 
 –
 
@@ -4593,7 +4866,7 @@ mag. 2008 (RU 2008 2907), dal n. II dell’O del DEFR del 1° mag. 2009 (RU 2009
 dal n. II cpv. 2 dell’O del DEFR del 18 nov. 2009 (RU 2009 6337) e dal n. II dell’O del
 DEFR del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2369).
 
-61
+63
 
 910.181
 
@@ -4632,7 +4905,7 @@ Nome e firma del responsabile
 
 81
 
-62
+64
 
 R (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione biologica e
 all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91,
@@ -4706,7 +4979,7 @@ Data:
 Nome e firma del responsabile
 Timbro dell’ente competente
 
-63
+65
 
 910.181
 
@@ -4719,7 +4992,7 @@ Nome dell’impresa
 Data:
 Nome e firma del responsabile
 
-64
+66
 
 Agricoltura biologica. O del DEFR
 
@@ -4735,7 +5008,7 @@ Nessuna registrazione per il momento
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5357).
 
-65
+67
 
 910.181
 
@@ -4746,7 +5019,7 @@ Allegato 1183
 
 83
 
-66
+68
 
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 18 nov. 2009 (RU 2009 6337). Abrogato
 dal n. II cpv. 2 dell’O del 27 ott. 2010, con effetto dal 1° gen. 2011 (RU 2010 5863).
@@ -4764,7 +5037,7 @@ della produzione biologica
 
 84
 
-67
+69
 
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3979).
 
@@ -4901,16 +5174,14 @@ imprese***
 
 Limitatamente alle irregolarità e infrazioni che incidono sulla qualificazione biologica dei prodotti e/o che hanno determinato l’applicazione di una misura.
 Ove sia constatata un’irregolarità in relazione all’osservanza delle prescrizioni della presente ordinanza, riguardo alla quale l’ente di certificazione assicuri che
-nell’etichettatura e nella pubblicità dell’intera partita o dell’intero ciclo di produzione in cui è stata riscontrata l’irregolarità non sia fatto riferimento al metodo
-di produzione biologico.
-(3)
-Ove sia constatata un’infrazione grave o avente effetti prolungati, riguardo alla quale l’ente di certificazione vieti all’impresa interessata di commercializzare
+nell’etichettatura e nella pubblicità dell’intera partita o dell’intero ciclo di produzione in cui è stata riscontrata l’irregolarità non sia fatto riferimento al metodo di
+produzione biologico.
+(3) Ove sia constatata un’infrazione grave o avente effetti prolungati, riguardo alla quale l’ente di certificazione vieti all’impresa interessata di commercializzare
 prodotti nella cui etichettatura e pubblicità è fatto riferimento al metodo di produzione biologico per un periodo da concordare con l’autorità preposta
 all’esecuzione.
-*
-«Produttori agricoli» si riferisce ai produttori agricoli, ai produttori che sono anche trasformatori, ai produttori che sono anche importatori e ad altri produttori
+* «Produttori agricoli» si riferisce ai produttori agricoli, ai produttori che sono anche trasformatori, ai produttori che sono anche importatori e ad altri produttori
 vari non classificati altrove.
 ** «Trasformatori» si riferisce ai trasformatori, ai trasformatori che sono anche importatori e ad altri trasformatori vari non classificati altrove.
 *** «Altre imprese» si riferisce ai commercianti (grossisti, dettaglianti) e ad altre imprese non classificate altrove.
 
-68
+70
