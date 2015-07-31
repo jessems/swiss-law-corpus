@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "222.105.1"
 title: "ARRÊTÉ établissant un contrat-type de travail pour le personnel des ménages privés"
 lang: "fr"
-version: "2006-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c7d35ec8-1e10-4aaa-be18-a2b78ca254e5/html"
+version: "2015-08-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e7a2ed4e-5c21-4497-9c09-d601cd91aa84/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22557"
 format: "portal-html"
 ---
@@ -19,9 +19,9 @@ du 18 janvier 2006
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 359 du Code des obligations
+vu l'article 359 du Code des obligations[^1]
 
-vu l'article 63 de la loi du 5 juillet 2005 sur l'emploi
+vu l'article 63 de la loi du 5 juillet 2005 sur l'emploi[^2]
 
 vu le préavis du Département de l'économie
 
@@ -192,21 +192,18 @@ arrête
 
 <sup>5</sup> Lorsque les composantes du salaire ne subissent pas de variations et sont par conséquent identiques d'un mois à l'autre, le décompte ne doit être obligatoirement établi que pour le premier mois d'activité.
 
-###### Art. 20 Salaires minimaux[^2]
+###### Art. 20 Salaires minimaux[^3]
 
 <sup>1</sup> Les salaires bruts minimaux sont les suivants :
 
-| - employé qualifié (avec CFC ou titre équivalent) | - Fr. 3'600.- |
-|---|---|
-| - employé semi-qualifié (après quatre ans d'expérience) | Fr. 3'300.- |
-| - employé non qualifié | Fr. 3'000.- |
-| - employé qualifié (avec CFC ou titre équivalent) | Fr. 21.-/ h |
-| - employé semi-qualifié (après quatre ans d'expérience) | Fr. 19.-/ h |
-| - employé non qualifié | Fr. 17.-/ h |
-| - employé non qualifié de moins de 20 ans | Fr. 16.-/ h |
-| - employé non qualifié de moins de 18 ans | Fr. 14.-/ h |
+| - | employé qualifié avec CFC (ou titre équivalent) | Fr. 22.40/h. |
+|---|---|---|
+| - | employé qualifié avec AFP | Fr. 20.35/h. |
+| - | employé non qualifié avec au moins 4 ans d'expérience | Fr. 20.35/h. |
+|  | professionnelle dans la branche |  |
+| - | employé non qualifié | Fr. 18.55/h. |
 
-<sup>2</sup> Lorsque le personnel à temps partiel effectue un horaire hebdomadaire d'au moins 20 heures par semaine, en moyenne sur l'année civile, les salaires mensualisés minimaux figurant ci-dessus sont calculés prorata temporis.
+<sup>2</sup> …
 
 ###### Art. 21 Empêchement du travailleur
 
@@ -238,7 +235,7 @@ arrête
 
 <sup>5</sup> En cas de grossesse de la travailleuse, l'employeur est tenu de lui verser le salaire dans la même mesure qu'aux alinéas précédents.
 
-<sup>6</sup> L'employeur qui a conclu en faveur du travailleur une assurance d'indemnités journalières en cas d'incapacité de travail pour cause de maladie couvrant, dès le 3ème jour d'arrêt de travail, le 80% du salaire pendant 720 jours dans une période de 900 jours, est libéré des obligations prévues aux alinéas 1, 2 et 3, y compris pendant le délai d'attente de 2 jours. Les prestations doivent correspondre au moins à celles de l'assurance d'indemnités journalières de la législation fédérale sur l'assurance-maladie (LAMal)[^3] .
+<sup>6</sup> L'employeur qui a conclu en faveur du travailleur une assurance d'indemnités journalières en cas d'incapacité de travail pour cause de maladie couvrant, dès le 3ème jour d'arrêt de travail, le 80% du salaire pendant 720 jours dans une période de 900 jours, est libéré des obligations prévues aux alinéas 1, 2 et 3, y compris pendant le délai d'attente de 2 jours. Les prestations doivent correspondre au moins à celles de l'assurance d'indemnités journalières de la législation fédérale sur l'assurance-maladie (LAMal)[^4] .
 
 <sup>7</sup> L'employeur et le travailleur supportent chacun la moitié de la prime.
 
@@ -260,13 +257,13 @@ arrête
 
 <sup>1</sup> L'employeur informe le travailleur sur l'obligation de s'assurer contre les conséquences économiques de la maladie.
 
-<sup>2</sup> Les frais médicaux, pharmaceutiques et d'hospitalisation doivent être assurés conformément à la loi fédérale sur l'assurance-maladie (LAMal)[^3] .
+<sup>2</sup> Les frais médicaux, pharmaceutiques et d'hospitalisation doivent être assurés conformément à la loi fédérale sur l'assurance-maladie (LAMal)[^4] .
 
 # Chapitre IX Hygiène, prévention des accidents, logement, nourriture
 
 ###### Art. 25
 
-<sup>1</sup> L'employeur doit prendre des mesures suffisantes pour assurer l'hygiène du travail, prévenir les accidents et sauvegarder la sécurité, la santé et la vie du travailleur. Les mesures d'hygiène s'étendent aux locaux d'habitation du travailleur logé par l'employeur[^4] .
+<sup>1</sup> L'employeur doit prendre des mesures suffisantes pour assurer l'hygiène du travail, prévenir les accidents et sauvegarder la sécurité, la santé et la vie du travailleur. Les mesures d'hygiène s'étendent aux locaux d'habitation du travailleur logé par l'employeur .
 
 <sup>2</sup> L'employeur veille à respecter le règlement cantonal concernant le logement du personnel par les employeurs.
 
@@ -276,7 +273,7 @@ arrête
 
 ###### Art. 26
 
-<sup>1</sup> Les contestations de droit civil auxquelles donnent lieu le présent contrat-type ou les contrats individuels de même nature sont réglées conformément à la loi du 17 mai 1999 sur la juridiction du travail .
+<sup>1</sup> Les contestations de droit civil auxquelles donnent lieu le présent contrat-type ou les contrats individuels de même nature sont réglées conformément à la loi du 17 mai 1999 sur la juridiction du travail[^5] .
 
 # Chapitre XI Dispositions transitoires
 
@@ -298,10 +295,10 @@ arrête
 
 <sup>1</sup> Le présent arrêté entrera en vigueur le 1er mars 2006.
 
-[^1]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^2]: Historique: Modif. 1 du 24.06.2015 (Modification Al. 1; entrée en vigueur au 01.08.2015; Abrogation Al. 2; entrée en vigueur au 01.08.2015) / Modif. 2 du 15.05.2024 (Modification Al. 1; entrée en vigueur au 01.06.2024)
-[^3]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^4]: Règlement du 01.07.2002 sur le logement du personnel par les employeurs (BLV 822.01.1)
+[^1]: Code des obligations du 30 mars 1911, RS 220
+[^2]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[^3]: Historique: Modif. 1 du 24.06.2015 (Modification Al. 1; entrée en vigueur au 01.08.2015; Abrogation Al. 2; entrée en vigueur au 01.08.2015) / Modif. 2 du 15.05.2024 (Modification Al. 1; entrée en vigueur au 01.06.2024)
+[^4]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 [^5]: Loi du 12.01.2010 sur la juridiction du travail ( BLV 173.61)
-[^6]: Code des obligations du 30 mars 1911, RS 220
-[^7]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[^6]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^7]: Règlement du 01.07.2002 sur le logement du personnel par les employeurs (BLV 822.01.1)
