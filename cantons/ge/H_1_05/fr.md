@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2015-02-07"
-source: "https://www.lexfind.ch/tolv/173914/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/173915/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -112,6 +112,13 @@ charge du bénéficiaire.
 Art. 8A (24) Transport professionnel de personnes handicapées
 Les véhicules sérigraphiés et spécialement équipés, affectés au transport professionnel de personnes handicapées, au bénéfice d’une concession délivrée par le département, sont
 autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, à condition qu’ils transportent effectivement une ou plusieurs personnes handicapées.
+Art. 8B (28) Véhicules de police
+Les véhicules sérigraphiés de la police cantonale, des polices municipales, du corps des gardes-frontière et de la police des transports sont autorisés à utiliser les voies réservées aux
+bus.
+Art. 8C (28) Véhicules des services du feu
+Les véhicules des services du feu (pompiers) sont autorisés à utiliser les voies réservées aux bus.
+Art. 8D (28) Véhicules de transport sanitaire
+Les véhicules de transport sanitaire (ambulances) d’une entreprise privée ou d’un organisme public sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI.
 
 Chapitre III Conducteurs et véhicules
 Art. 9 (17) Compétence
@@ -170,6 +177,7 @@ Art. 15(12) Composition
 Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en
 désigne le président.
 Art. 16(12) Rôle
+
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un avis à la demande du département ou formule des propositions sur les
 questions importantes intéressant le domaine de la circulation.
 
@@ -178,7 +186,6 @@ Art. 16A(27) Composition
 1 Le Conseil d’Etat nomme une commission du transport professionnel, conseil du transport privé professionnel de marchandises, formée de 8 membres. Il en désigne le président.
 2 Quatre sièges sont attribués aux représentants des secteurs du transport de choses et du transport de personnes, à l’exclusion des secteurs des taxis et des limousines.
 3 Deux sièges sont attribués aux représentants du secteur de la construction et des artisans.
-
 4 Un siège est attribué aux représentants des milieux du commerce.
 5 Un siège est attribué à un représentant des milieux du tourisme.
 Art. 16B(27) Rôle
@@ -278,6 +285,7 @@ Entrée en vigueur
 24.01.2014
 15.02.2014
 05.12.2014
+16.04.2015
 
 03.09.2012
 04.03.2013
@@ -285,6 +293,7 @@ Entrée en vigueur
 22.03.2014
 15.02.2014
 07.02.2015
+01.08.2015
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -316,3 +325,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 25. n. : 3/2
 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17)
 27. n. : section 3 du chap. V, 16A, 16B
+28. n. : 8B, 8C, 8D
