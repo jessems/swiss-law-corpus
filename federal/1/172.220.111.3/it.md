@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/319"
 title: "Ordinanza del 3 luglio 2001 sul personale federale (OPers)"
 short: "OPers"
 lang: "it"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20150801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20150801-it-pdf-a.pdf"
+version: "2015-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/319/20150804/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-319-20150804-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale federale
 172.220.111.3
 
 (OPers)
-del 3 luglio 2001 (Stato 1° agosto 2015)
+del 3 luglio 2001 (Stato 4 agosto 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20001 sul personale federale (LPers),
@@ -1072,8 +1072,8 @@ a.
 modificare la funzione o il settore di attività e il luogo di lavoro, se necessario per ragioni di servizio e ragionevolmente esigibile;
 
 b.66 integrare l’impiegato in un’altra unità organizzativa a seguito di una ristrutturazione o una riorganizzazione.
-3bis Il datore di lavoro, senza disdire il contratto di lavoro, può ordinare le seguenti
-misure per al massimo 12 mesi:
+3bis Il datore di lavoro, senza modificare il contratto di lavoro, può ordinare le
+seguenti misure per al massimo 12 mesi:67
 
 a.
 
@@ -1081,20 +1081,13 @@ modificare la funzione o il settore di attività e il luogo di lavoro, se necess
 
 b.
 
-integrare l’impiegato in un’altra unità organizzativa a seguito di una ristrutturazione o una riorganizzazione.67
+integrare l’impiegato in un’altra unità organizzativa a seguito di una ristrutturazione o una riorganizzazione.68
 
 4 Il personale soggetto al regime dell’obbligo di trasferimento può essere assegnato
 
 in ogni momento a un altro settore di attività e a un altro luogo di lavoro mediante
 un’istruzione di servizio.
-Art. 2668
 
-Condizioni contrattuali di assunzione
-(art. 10 cpv. 3 lett. f LPers)
-
-1 Il contratto di lavoro concluso con i segretari di Stato, i direttori d’Ufficio e i
-
-vicecancellieri prevede che la cessazione della collaborazione proficua con il capo di
 64
 65
 66
@@ -1107,16 +1100,22 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 (RU 2013 1515).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
+Correzione del 4 ago. 2015 (RU 2015 2579).
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
-Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1515).
 
 15
 
 172.220.111.3
+Art. 2669
 
 Consiglio federale e Amministrazione federale
 
+Condizioni contrattuali di assunzione
+(art. 10 cpv. 3 lett. f LPers)
+
+1 Il contratto di lavoro concluso con i segretari di Stato, i direttori d’Ufficio e i
+
+vicecancellieri prevede che la cessazione della collaborazione proficua con il capo di
 Dipartimento o con il Cancelliere della Confederazione costituisce motivo di disdetta ordinaria secondo l’articolo 10 capoverso 3 lettera f LPers.
 2 Se una disdetta del contratto secondo il capoverso 1 è proposta al Consiglio fede-
 
@@ -1150,7 +1149,7 @@ cordate con altri impiegati solamente previa approvazione del Consiglio federale
 7 Il datore di lavoro può escludere il personale del DFAE soggetto all’obbligo di
 
 trasferimento dalle condizioni di assunzione di cui ai capoversi 1, 3 e 4.
-Art. 2769
+Art. 2770
 
 Periodo di prova
 (art. 8 cpv. 2 LPers)
@@ -1161,6 +1160,7 @@ Periodo di prova
 contratto a sei mesi al massimo:
 
 69
+70
 
 16
 
@@ -1172,6 +1172,15 @@ b.
 
 aspiranti del Corpo delle guardie di confine e della Dogana civile nonché
 collaboratori del Controllo dei metalli preziosi;
+
+Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1515).
+Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1515).
+
+Personale federale. O
+
+172.220.111.3
 
 c.
 
@@ -1185,17 +1194,11 @@ e.
 
 collaboratori del Servizio delle attività informative della Confederazione
 aventi regolarmente accesso a informazioni sensibili.
-Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1515).
-
-Personale federale. O
-
-172.220.111.3
 
 3 Di comune intesa le parti possono rinunciare al periodo di prova o concordarne uno
 
 più breve.
-Art. 2870
+Art. 2871
 
 Rapporti di lavoro di durata determinata
 (art. 9 LPers)
@@ -1206,23 +1209,23 @@ mettere a concorso i posti.
 Art. 29
 
 Cambiamenti di unità amministrativa
-(art. 10 LPers)71
+(art. 10 LPers)72
 
 1 L’impiegato che passa di propria iniziativa a un’altra unità amministrativa ai sensi
 
 dell’articolo 1 capoverso 1 deve disdire il contratto di lavoro in corso. Le parti
 interessate concordano la data del cambiamento. In caso di disaccordo, si applicano i
-termini di disdetta secondo l’articolo 30a.72
+termini di disdetta secondo l’articolo 30a.73
 2 Se il nuovo contratto di lavoro succede ininterrottamente al contratto precedente, le
 
-disposizioni di protezione dalla disdetta ai sensi dell’articolo 336c CO73 si applicano
+disposizioni di protezione dalla disdetta ai sensi dell’articolo 336c CO74 si applicano
 anche durante il periodo di prova convenuto.
 3 Se il passaggio interno a un’altra unità amministrativa secondo l’articolo 1 è tem-
 
 poraneo, il contratto di lavoro non deve essere disdetto. Le parti interessate concordano le condizioni del cambiamento.
 4 Per il calcolo dei termini di disdetta sono determinanti tutti i rapporti di lavoro
 
-prestati senza interruzione nelle unità amministrative di cui all’articolo 1 capoverso 1.74
+prestati senza interruzione nelle unità amministrative di cui all’articolo 1 capoverso 1.75
 Art. 30
 
 Modifica del contratto di lavoro
@@ -1232,9 +1235,7 @@ Modifica del contratto di lavoro
 2 In caso di mancata intesa sulla modifica, il contratto deve essere disdetto secondo
 
 le disposizioni dell’articolo 10 LPers, ad eccezione dei casi previsti nell’articolo 25
-capoversi 3, 3bis e 4.75
-
-70
+capoversi 3, 3bis e 4.76
 71
 72
 73
@@ -1249,13 +1250,11 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 (RU 2013 1515).
 RS 220
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
-Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1515).
 
 17
 
 172.220.111.3
-Art. 30a76
+Art. 30a77
 
 Consiglio federale e Amministrazione federale
 
@@ -1304,7 +1303,7 @@ Risoluzione del rapporto di lavoro per colpa
 1 La risoluzione del rapporto di lavoro è considerata come dovuta a una colpa
 
 dell’impiegato se:
-a.77 il datore di lavoro risolve il rapporto per uno dei motivi menzionati
+a.78 il datore di lavoro risolve il rapporto per uno dei motivi menzionati
 nell’articolo 10 capoversi 3 lettere a–d o 4 LPers oppure per un altro motivo
 oggettivo dovuto a una colpa dell’impiegato;
 b.
@@ -1323,22 +1322,22 @@ l’impiegato soggetto all’obbligo di trasferimento si rifiuta di trasferirsi.
 2 Per ragioni importanti, l’autorità competente ai sensi dell’articolo 2 può determi-
 
 nare, nei casi di cui all’articolo 10 capoverso 3 lettera c LPers, che la disdetta è
-considerata non dovuta a una colpa dell’impiegato.78
+considerata non dovuta a una colpa dell’impiegato.79
 76
 77
 78
 
 18
 
-Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
+Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
 
 Personale federale. O
 
-Art. 31a79
+Art. 31a80
 
 172.220.111.3
 
@@ -1349,18 +1348,18 @@ Disdetta in caso d’impedimento al lavoro per malattia o infortunio
 
 periodo di prova il datore di lavoro può disdire il rapporto di lavoro in via ordinaria
 al più presto al termine di un periodo di due anni dall’inizio dell’impedimento al
-lavoro.80
+lavoro.81
 2 Se un motivo di disdetta secondo l’articolo 10 capoverso 3 LPers esisteva già
 
 prima dell’inizio dell’impedimento al lavoro per malattia o infortunio, il datore di
-lavoro può disdire il rapporto di lavoro prima del termine del periodo di cui al capoverso 1 una volta decorsi i periodi di protezione in virtù dell’articolo 336c capoverso 1 lettera b CO81, a condizione che il motivo di disdetta sia stato comunicato
+lavoro può disdire il rapporto di lavoro prima del termine del periodo di cui al capoverso 1 una volta decorsi i periodi di protezione in virtù dell’articolo 336c capoverso 1 lettera b CO82, a condizione che il motivo di disdetta sia stato comunicato
 all’impiegato prima dell’inizio dell’impedimento al lavoro. È fatta salva la disdetta
 fondata sull’articolo 10 capoverso 3 lettera c LPers, a condizione che l’incapacità o
-l’inattitudine sia dovuta a motivi di salute.82
+l’inattitudine sia dovuta a motivi di salute.83
 3 In caso di impedimento al lavoro a seguito di una nuova malattia o di un nuovo
 infortunio o a seguito del ripetersi di una malattia o di conseguenze di un infortunio,
 il periodo di cui al capoverso 1 ricomincia a decorrere, a condizione che precedentemente l’impiegato sia stato abile al lavoro secondo il proprio tasso di occupazione
-per almeno 12 mesi consecutivi. Le assenze di breve durata non sono prese in considerazione.83
+per almeno 12 mesi consecutivi. Le assenze di breve durata non sono prese in considerazione.84
 4 Se
 
 l’impiegato si rifiuta di collaborare ai provvedimenti d’integrazione di cui
@@ -1381,7 +1380,10 @@ disdetta può avvenire al più presto con effetto dall’inizio del versamento d
 81
 82
 83
+84
 
+Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1515).
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
@@ -1397,10 +1399,10 @@ Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 201
 
 Consiglio federale e Amministrazione federale
 
-Art. 3284
-Art. 33 e 3485
-Art. 34a86
-Art. 3587
+Art. 3285
+Art. 33 e 3486
+Art. 34a87
+Art. 3588
 
 Limite d’età
 (art. 10 cpv. 2 LPers)
@@ -1411,7 +1413,7 @@ d’accordo con la persona interessata oltre l’età ordinaria di pensionamento
 
 Capitolo 4: Prestazioni del datore di lavoro
 Sezione 1: Stipendio
-Art. 3688
+Art. 3689
 
 Classi di stipendio
 (art. 15 LPers)
@@ -1445,13 +1447,13 @@ Importi massimi in franchi
 184 415
 175 683
 
-84
 85
-
 86
 
 87
+
 88
+89
 
 20
 
@@ -1553,8 +1555,8 @@ Stipendio in caso di occupazione a tempo parziale
 
 1 Il salario, l’indennità di residenza e gli assegni degli impiegati a tempo parziale
 
-corrispondono al loro tasso di occupazione. È fatto salvo l’articolo 51a.89
-89
+corrispondono al loro tasso di occupazione. È fatto salvo l’articolo 51a.90
+90
 
 Nuovo testo giusta il n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
 dal 1° gen. 2009 (RU 2008 145).
@@ -1568,7 +1570,7 @@ Consiglio federale e Amministrazione federale
 2 Se l’impiego è irregolare, si può convenire con gli impiegati uno stipendio giorna-
 
 liero, medio oppure orario.
-Art. 38a90
+Art. 38a91
 
 Stipendio in caso di capacità di rendimento ridotta
 (art. 15 LPers)
@@ -1590,7 +1592,7 @@ un’indennità di residenza meno elevati corrispondenti alla capacità di rendi
 
 Quest’ultima deve essere annullata non appena l’impiegato raggiunge nuovamente la
 capacità di rendimento richiesta per l’adempimento dei compiti.
-Art. 3991
+Art. 3992
 
 Evoluzione dello stipendio
 (art. 15 LPers)
@@ -1611,16 +1613,16 @@ stipendio.
 4 Se le prestazioni corrispondono al livello di valutazione 2, lo stipendio può essere
 
 aumentato dell’1 per cento al massimo ogni anno fino a raggiungere l’importo
-massimo della classe di stipendio.92
+massimo della classe di stipendio.93
 5 Se le prestazioni corrispondono al livello di valutazione 1, lo stipendio può essere
 
 diminuito ogni anno al massimo del 2 per cento dell’importo massimo della classe di
-stipendio.93
+stipendio.94
 
-90
 91
 92
 93
+94
 
 22
 
@@ -1640,7 +1642,7 @@ Personale federale. O
 
 stipendio su domanda dei superiori diretti degli impiegati. I dipartimenti, gli uffici
 federali e le unità amministrative ad essi equiparabili possono emanare direttive.
-Art. 4094
+Art. 4095
 
 Adeguamenti straordinari dello stipendio
 (art. 15 LPers)
@@ -1655,7 +1657,7 @@ Versamento
 (art. 15 LPers)
 
 Lo stipendio è versato in tredici parti.
-Art. 4295
+Art. 4296
 
 Misure speciali e responsabilità
 (art. 15 LPers)
@@ -1682,8 +1684,8 @@ vita, alle imposte e alla grandezza e ubicazione della località in cui è eserc
 lavoro.
 2 L’indennità di residenza non deve superare i 6000 franchi.
 
-94
 95
+96
 
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
@@ -1733,14 +1735,14 @@ g.
 
 l’indennità in funzione del mercato del lavoro;
 
-h.96 l’assegno familiare e le prestazioni integrative;
-i.97 l’assegno per l’assistenza a congiunti.
+h.97 l’assegno familiare e le prestazioni integrative;
+i.98 l’assegno per l’assistenza a congiunti.
 3 Gli importi massimi dello stipendio (art. 36) e dell’indennità di residenza (art. 43)
 
 sono aumentati in funzione della compensazione del rincaro.
-4 …98
+4 …99
 
-Art. 44a99
+Art. 44a100
 
 Aumento reale dello stipendio
 (art. 15 LPers)
@@ -1759,19 +1761,18 @@ amministrativa di cui all’articolo 1 capoverso 1.
 valutazione inferiore della funzione, è garantito in termini nominali lo stipendio
 attuale (art. 52a).
 
-96
 97
-98
-99
-
-24
 
 Nuovo testo giusta il n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
 dal 1° gen. 2009 (RU 2008 145).
+98
 Introdotta dal n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore dal
 1° gen. 2009 (RU 2008 145).
+99
 Abrogato dal n. I 1 dell’O del 5 nov. 2008, con effetto dal 1° feb. 2009 (RU 2008 5643).
-Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
+100 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
+
+24
 
 Personale federale. O
 
@@ -1799,7 +1800,7 @@ b.
 
 il servizio di picchetto;
 
-c.100 impieghi nel quadro di piani di servizio fissi.
+c.101 impieghi nel quadro di piani di servizio fissi.
 2 Il DFF disciplina il modo di calcolare l’indennità e il suo importo.
 
 Art. 46
@@ -1813,8 +1814,8 @@ particolarmente esigenti senza che tuttavia si giustifichi un trasferimento dure
 una classe di stipendio superiore.
 2 Le indennità di funzione non devono superare la differenza tra l’importo massimo
 
-della classe di stipendio stabilita nel contratto di lavoro e l’importo massimo stabilito per la funzione con classe di stipendio superiore.101
-Art. 47102
+della classe di stipendio stabilita nel contratto di lavoro e l’importo massimo stabilito per la funzione con classe di stipendio superiore.102
+Art. 47103
 Art. 48
 
 Indennità speciali
@@ -1828,19 +1829,19 @@ nella funzione esercitata e per onorare condizioni particolari di lavoro.
 rischi e le condizioni di cui tener conto, il modo di calcolare le indennità e il loro
 importo.
 
-100
+101
 
 Introdotta dal n. I dell’O del 27 nov. 2009 (RU 2009 6417). Nuovo testo giusta il n. I
 dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2243).
-101 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
+102 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
-102 Abrogato dal n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema
+103 Abrogato dal n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema
 salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2008 5643).
 
 25
 
 172.220.111.3
-Art. 49103
+Art. 49104
 
 Consiglio federale e Amministrazione federale
 
@@ -1853,7 +1854,7 @@ possono essere ricompensate con premi di prestazione.
 2 Non si possono versare premi di prestazione agli impiegati le cui prestazioni corri-
 
 spondono ai livelli di valutazione 1 e 2.
-Art. 49a104
+Art. 49a105
 
 Premi spontanei
 (art. 15 LPers)
@@ -1866,7 +1867,7 @@ essere assegnati premi in natura fino al controvalore di 500 franchi.
 2 Non si possono versare premi spontanei agli impiegati le cui prestazioni corrispon-
 
 dono al livello di valutazione 1.
-Art. 49b105
+Art. 49b106
 
 Ammontare e determinazione dei premi
 (art. 15 LPers)
@@ -1888,27 +1889,27 @@ Indennità in funzione del mercato del lavoro
 
 competente ai sensi dell’articolo 2 può concedere un’indennità in funzione del
 mercato del lavoro che ammonta fino al 20 per cento dell’importo massimo della
-classe di stipendio stabilita nel contratto di lavoro.106
+classe di stipendio stabilita nel contratto di lavoro.107
 2 La
 
 concessione dell’indennità sottostà all’approvazione del DFF. Il Consiglio
 federale decide in merito alla concessione dell’indennità agli impiegati di cui
 all’articolo 2 capoverso 1.
 
-103
+104
 
 Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3403).
-104 Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3403).
 105 Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3403).
-106 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
+106 Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3403).
+107 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
 
 26
 
 Personale federale. O
 
-Art. 51107
+Art. 51108
 
 172.220.111.3
 
@@ -1916,8 +1917,8 @@ Diritto all’assegno familiare
 
 L’assegno familiare è versato fino a quando i figli compiono il 18° anno d’età. Per i
 figli in formazione e per i figli che presentano un’incapacità al guadagno (art. 7 della
-legge federale del 6 ottobre 2000108 sulla parte generale del diritto delle assicurazioni sociali) è versato al massimo fino al compimento del 25° anno d’età.
-Art. 51a109
+legge federale del 6 ottobre 2000109 sulla parte generale del diritto delle assicurazioni sociali) è versato al massimo fino al compimento del 25° anno d’età.
+Art. 51a110
 
 Prestazioni che integrano l’assegno familiare
 
@@ -1945,14 +1946,14 @@ familiare:
 a.
 
 gli assegni familiari percepiti da altre persone secondo la legge del 24 marzo
-2006110 sugli assegni familiari;
+2006111 sugli assegni familiari;
 
-b.111 gli assegni familiari, gli assegni per i figli e gli assegni di custodia percepiti
+b.112 gli assegni familiari, gli assegni per i figli e gli assegni di custodia percepiti
 dall’impiegato presso altri datori di lavoro.
 2bis Se l’impiegato ha diritto alle prestazioni integrative per più figli facenti parte di
 diverse comunità domestiche o familiari, le prestazioni che integrano l’assegno
 familiare di cui al capoverso 1 lettera a sono versate per ogni primo figlio che ha
-diritto all’assegno per ciascuna comunità domestica o familiare.112
+diritto all’assegno per ciascuna comunità domestica o familiare.113
 3 Gli impiegati che hanno un tasso di occupazione inferiore al 50 per cento ricevono
 le prestazioni integrative soltanto se si tratta di casi di rigore. Se più impiegati hanno
 diritto ad assegni familiari per il medesimo figlio, le prestazioni integrative sono
@@ -1960,8 +1961,7 @@ versate loro a condizione che il tasso di occupazione complessivo ammonti almeno
 al 50 per cento.
 4 Le prestazioni che integrano l’assegno familiare possono essere versate al perso-
 
-nale trasferito o in servizio all’estero anche se sussiste un diritto all’assegno familiare all’estero ai sensi dell’articolo 7 capoverso 1 lettera a dell’ordinanza del 31 ottobre 2007113 sugli assegni familiari.114
-107
+nale trasferito o in servizio all’estero anche se sussiste un diritto all’assegno familiare all’estero ai sensi dell’articolo 7 capoverso 1 lettera a dell’ordinanza del 31 ottobre 2007114 sugli assegni familiari.115
 108
 109
 110
@@ -1969,6 +1969,7 @@ nale trasferito o in servizio all’estero anche se sussiste un diritto all’as
 112
 113
 114
+115
 
 Nuovo testo giusta il n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
 dal 1° gen. 2009 (RU 2008 145).
@@ -1990,8 +1991,8 @@ Consiglio federale e Amministrazione federale
 
 5 Prestazioni integrative secondo il capoverso 4 sono versate anche per figliastri e
 
-affiliati con domicilio all’estero, se sono soddisfatte le condizioni di cui agli articoli 4 e 5 dell’ordinanza del 31 ottobre 2007115 sugli assegni familiari.116
-Art. 51b117
+affiliati con domicilio all’estero, se sono soddisfatte le condizioni di cui agli articoli 4 e 5 dell’ordinanza del 31 ottobre 2007116 sugli assegni familiari.117
+Art. 51b118
 
 Assegno per il sostegno a congiunti
 
@@ -2032,20 +2033,20 @@ che rientrano esclusivamente nel loro settore di competenza.
 posti che rientrano nelle classi 1–31 a una classe superiore a quella prevista dalla
 valutazione ordinaria; questa misura può essere decisa solo in caso di ampliamento
 della funzione legato specificamente all’impiegato interessato. Alle stesse condizioni, ogni Dipartimento può assegnare a una classe superiore rispetto alla valutazione ordinaria fino al 5 per cento dei posti delle classi 32 e oltre, a eccezione dei
-posti di cui all’articolo 2 capoversi 1 e 1bis.118
-7 …119
+posti di cui all’articolo 2 capoversi 1 e 1bis.119
+7 …120
 
-115
 116
 117
+118
 
 RS 836.21
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 Introdotto dal n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore dal
 1° gen. 2009 (RU 2008 145).
-118 Nuovo testo giusta il n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015
+119 Nuovo testo giusta il n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4567).
-119 Abrogato dal n. I dell’O del 22 dic. 2004, con effetto dal 1° gen. 2005 (RU 2005 3).
+120 Abrogato dal n. I dell’O del 22 dic. 2004, con effetto dal 1° gen. 2005 (RU 2005 3).
 
 28
 
@@ -2055,12 +2056,12 @@ Personale federale. O
 
 7bis Se i presupposti per l’assegnazione a una classe superiore secondo il capoverso 6
 non sono più dati, la classe di stipendio e lo stipendio sono adeguati nel contratto di
-lavoro. L’articolo 52a non è applicabile.120
+lavoro. L’articolo 52a non è applicabile.121
 8 Per il personale che segue una formazione o è assunto a condizioni particolari, il
 
 DFF può stabilire uno stipendio massimo inferiore all’importo massimo della classe
-di stipendio 1.121
-Art. 52a122
+di stipendio 1.122
+Art. 52a123
 
 Inquadramento della funzione in una classe inferiore di stipendio
 
@@ -2069,9 +2070,9 @@ Inquadramento della funzione in una classe inferiore di stipendio
 classe inferiore di stipendio o se a un impiegato viene assegnata una funzione inquadrata in una classe inferiore di stipendio, la classe di stipendio è adeguata nel contratto di lavoro. Se supera l’importo massimo stabilito per questa nuova classe, lo
 stipendio rimane invariato per due anni. Durante tale periodo e fintantoché lo stipendio supera l’ammontare giustificato in base alla valutazione della funzione non è
 versata l’indennità di rincaro e non è accordato alcun aumento secondo l’articolo 39.
-Lo stipendio è adeguato alla nuova classe al più tardi dopo due anni.123
+Lo stipendio è adeguato alla nuova classe al più tardi dopo due anni.124
 1bis Per gli impiegati di cui all’articolo 26 capoverso 5 il periodo per l’adeguamento
-dello stipendio alla nuova classe è di quattro anni al massimo.124
+dello stipendio alla nuova classe è di quattro anni al massimo.125
 2 Se per motivi non riconducibili all’impiegato la funzione di un impiegato che ha
 
 compiuto 55 anni viene inquadrata in una classe inferiore di stipendio o se a tale
@@ -2079,19 +2080,19 @@ impiegato viene assegnata una funzione inquadrata in una classe inferiore di sti
 invariato, ma non è versata l’indennità di rincaro e non è accordato alcun aumento
 secondo l’articolo 39 fintantoché esso supera l’ammontare giustificato in base alla
 valutazione della funzione. Questa disposizione non si applica agli impiegati di cui
-all’articolo 26 capoverso 5.125
+all’articolo 26 capoverso 5.126
 3 Il Consiglio federale può adeguare, dopo due anni, lo stipendio di un impiegato che
 ha compiuto i 55 anni prima della nuova valutazione della sua funzione e la cui
 funzione era inquadrata nella classe di stipendio 32 o in una classe superiore prima
 di questa valutazione se l’ammontare massimo della nuova classe è inferiore di oltre
 il 10 per cento a quello della classe precedente.
 
-120
 121
 122
 123
 124
 125
+126
 
 Introdotto dal n. I 1 dell’O del 5 nov. 2008 2008 concernente l’ottimizzazione del sistema
 salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
@@ -2107,7 +2108,7 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 29
 
 172.220.111.3
-Art. 52b126
+Art. 52b127
 
 Consiglio federale e Amministrazione federale
 
@@ -2129,7 +2130,7 @@ personale.
 
 2 In caso di cessazione della supplenza, la garanzia salariale è retta dall’articolo 52a.
 
-Art. 53127
+Art. 53128
 
 Organi di valutazione
 (art. 15 LPers)
@@ -2147,7 +2148,7 @@ i Dipartimenti per le funzioni delle classi 1–31.
 2 I Dipartimenti possono delegare parte delle loro competenze di valutazione agli
 
 aggruppamenti e agli uffici federali loro direttamente subordinati.
-Art. 54 e 55128
+Art. 54 e 55129
 
 Sezione 4: Prestazioni sociali
 Art. 56
@@ -2168,13 +2169,13 @@ nire, in casi eccezionali debitamente motivati, fino al termine degli accertamen
 medici o fino al versamento di una rendita, al più tardi tuttavia durante ulteriori
 12 mesi.
 
-126
 127
+128
 
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 Nuovo testo giusta il n. I dell’O del 24 gen. 2007, in vigore dal 1° gen. 2007
 (RU 2007 271 869).
-128 Abrogati dal n. I dell’O del 24 gen. 2007, con effetto dal 1° gen. 2007 (RU 2007 271
+129 Abrogati dal n. I dell’O del 24 gen. 2007, con effetto dal 1° gen. 2007 (RU 2007 271
 869).
 
 30
@@ -2191,24 +2192,24 @@ medico di fiducia o dal servizio medico.
 5 Se un impiegato riprende a lavorare temporaneamente secondo il proprio tasso
 
 d’occupazione dopo l’inizio dell’impedimento al lavoro, i periodi di cui ai capoversi 1–3 sono prorogati del numero di giorni in cui è prestata l’intera durata giornaliera del lavoro convenuta e sono soddisfatti i requisiti fissati nella descrizione del
-posto.129
+posto.130
 6 In caso d’impedimento al lavoro a seguito di una nuova malattia o di un nuovo
 
 infortunio, il periodo di cui ai capoversi 1–3 ricomincia a decorrere. Il ripetersi di
 una malattia o di conseguenze di un infortunio è considerato come una nuova malattia o un nuovo infortunio a condizione che precedentemente l’impiegato sia stato
-abile al lavoro secondo il proprio tasso di occupazione per almeno 12 mesi consecutivi. Le assenze di breve durata non sono prese in considerazione.130
+abile al lavoro secondo il proprio tasso di occupazione per almeno 12 mesi consecutivi. Le assenze di breve durata non sono prese in considerazione.131
 7 Se il rapporto di lavoro di un impiegato è disdetto in virtù dell’articolo 31a capo-
 
 verso 5 l’obbligo di continuare a pagare lo stipendio di cui ai capoversi 1 e 2 prosegue finché lo prevede il contratto disdetto. In tal caso sono computati lo stipendio in
-virtù del nuovo rapporto di lavoro nonché le prestazioni finanziarie dell’assicurazione per l’invalidità e di PUBLICA.131
+virtù del nuovo rapporto di lavoro nonché le prestazioni finanziarie dell’assicurazione per l’invalidità e di PUBLICA.132
 8 Allo scadere dei periodi di cui ai capoversi 1–3 non esiste più alcun diritto allo
 
-stipendio, indipendentemente dall’esistenza del rapporto di lavoro.132
+stipendio, indipendentemente dall’esistenza del rapporto di lavoro.133
 9 In caso di rapporti di lavoro di durata determinata, la continuazione del pagamento
 
 dello stipendio secondo i capoversi 1 e 2 termina al più tardi con la conclusione del
-rapporto di lavoro.133
-Art. 56a134
+rapporto di lavoro.134
+Art. 56a135
 
 Prestazioni in caso di malattia e infortunio
 durante i viaggi di servizio all’estero
@@ -2217,10 +2218,9 @@ durante i viaggi di servizio all’estero
 In caso di malattia o infortunio durante i viaggi di servizio all’estero, il datore di
 lavoro assume le spese non coperte dalle assicurazioni private degli impiegati per le
 prestazioni che in Svizzera sono rimborsate nel quadro della legge federale del
-18 marzo 1994135 sull’assicurazione malattie e della legge federale del 20 marzo
-1981136 sull’assicurazione contro gli infortuni.
+18 marzo 1994136 sull’assicurazione malattie e della legge federale del 20 marzo
+1981137 sull’assicurazione contro gli infortuni.
 
-129
 130
 131
 132
@@ -2228,6 +2228,7 @@ prestazioni che in Svizzera sono rimborsate nel quadro della legge federale del
 134
 135
 136
+137
 
 Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4397).
@@ -2263,7 +2264,7 @@ o un infortunio intenzionalmente o per negligenza grave oppure si è esposto con
 4 L’autorità competente può ridurre il diritto allo stipendio di cui all’articolo 56
 
 capoversi 1–3 o in casi gravi sopprimerlo se l’impiegato, senza valido motivo, si
-rifiuta di collaborare ai provvedimenti d’integrazione di cui all’articolo 11a.137
+rifiuta di collaborare ai provvedimenti d’integrazione di cui all’articolo 11a.138
 Art. 58
 
 Computo delle prestazioni delle assicurazioni sociali sullo stipendio
@@ -2277,7 +2278,7 @@ quale l’impiegato ha diritto in caso di malattia o infortunio. Le rendite e le
 giornaliere dell’assicurazione per l’invalidità sono computate in funzione del tasso
 di occupazione nella misura in cui, aggiunte allo stipendio comprensivo delle prestazioni computate dell’assicurazione militare, dell’INSAI o di un’altra assicurazione
 obbligatoria contro gli infortuni, superano lo stipendio al quale l’impiegato aveva
-diritto prima della riduzione.138
+diritto prima della riduzione.139
 2 Il diritto è ridotto secondo i principi dell’istituto assicurativo se la persona sog-
 
 giorna in uno stabilimento ospedaliero a spese dell’assicurazione militare, dell’INSAI o di un’altra assicurazione obbligatoria contro gli infortuni oppure dell’assicurazione per l’invalidità.
@@ -2289,17 +2290,17 @@ Servizio militare, servizio di protezione civile e servizio civile
 1 In caso di interruzione del lavoro dovuta a servizio obbligatorio militare e servizio
 
 di protezione civile svizzero e per tutta la durata del servizio civile, è versato lo
-stipendio integrale. Le indennità per perdita di guadagno previste dalla legge spettano al datore di lavoro.139
+stipendio integrale. Le indennità per perdita di guadagno previste dalla legge spettano al datore di lavoro.140
 2 Se durante il servizio è percepito un supplemento di soldo, lo stipendio è ridotto
 
 dell’importo corrispondente.
-137
 138
+139
 
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
-139 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
+140 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
 
 32
@@ -2317,7 +2318,7 @@ durata del rapporto di lavoro sia inferiore a quattro anni.
 dieci giorni lavorativi all’anno.
 5 Gli assegni sociali sono versati integralmente.
 
-Art. 60140
+Art. 60141
 
 Continuazione del pagamento dello stipendio in caso di maternità
 (art. 29 cpv. 1 LPers)
@@ -2331,13 +2332,13 @@ prima della data prevista per il parto.
 3 Se il diritto allo stipendio di cui al capoverso 1 prende fine prima che abbia preso
 
 fine il diritto all’indennità di maternità conformemente alla legge federale del
-25 settembre 1952141 sulle indennità di perdita di guadagno poiché il versamento di
+25 settembre 1952142 sulle indennità di perdita di guadagno poiché il versamento di
 tale indennità è stato differito, durante il periodo compreso tra la fine del diritto allo
 stipendio e la fine del diritto all’indennità è versata all’impiegata soltanto l’indennità
 di maternità.
 4 Sono fatti salvi i disciplinamenti cantonali.
 
-Art. 60a142
+Art. 60a143
 
 Riduzione del tasso di occupazione dopo la nascita o l’adozione
 
@@ -2345,7 +2346,7 @@ Riduzione del tasso di occupazione dopo la nascita o l’adozione
 
 nascita di uno o più figli, hanno diritto nella loro funzione a una riduzione del tasso
 di occupazione del 20 per cento al massimo. Il nuovo tasso di occupazione non può
-essere tuttavia inferiore al 60 per cento.143
+essere tuttavia inferiore al 60 per cento.144
 2 Il diritto alla riduzione del tasso di occupazione deve essere fatto valere entro
 
 12 mesi dalla nascita o dall’adozione.
@@ -2353,14 +2354,14 @@ essere tuttavia inferiore al 60 per cento.143
 
 successivo al periodo di 12 mesi di cui al capoverso 2.
 
-140
+141
 
 Nuovo testo giusta il n. I 2 dell’O del 10 giu. 2005 concernente l’introduzione
 dell’indennità di maternità nella legislazione sul personale federale, in vigore dal
 1° lug. 2005 (RU 2005 2479).
-141 RS 834.1
-142 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
-143 Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014
+142 RS 834.1
+143 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
+144 Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4397).
 
 33
@@ -2371,7 +2372,7 @@ Art. 61
 Consiglio federale e Amministrazione federale
 
 Continuazione del pagamento dello stipendio in caso di adozione
-(art. 17a cpv. 4 LPers)144
+(art. 17a cpv. 4 LPers)145
 
 1 In caso di interruzione del lavoro dovuta ad accoglimento di bambini in tenera età
 
@@ -2383,7 +2384,7 @@ entrambi i genitori adottivi lavorano presso l’Amministrazione federale, il
 diritto si applica solo a uno di loro. Essi possono ripartirsi liberamente i due mesi di
 interruzione del lavoro.
 
-3 Sono fatti salvi i disciplinamenti cantonali.145
+3 Sono fatti salvi i disciplinamenti cantonali.146
 
 Art. 62
 
@@ -2395,7 +2396,7 @@ Continuazione del pagamento dello stipendio in caso di decesso
 dello stipendio pari a un sesto dello stipendio annuale.
 2 L’assegno per il sostegno a congiunti previsto dall’articolo 51b è versato nella
 
-stessa misura.146
+stessa misura.147
 Art. 63
 
 Prestazioni in caso di infortunio professionale
@@ -2409,7 +2410,7 @@ superstiti sempre che la totalità delle prestazioni delle assicurazioni sociali
 possono essere versati contributi unici.
 2 Il DFF ha i compiti seguenti:
 
-144
+145
 
 a.
 
@@ -2426,10 +2427,10 @@ designa l’organo competente per versare le prestazioni del datore di lavoro.
 
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
-145 Introdotto dal n. I 2 dell’O del 10 giu. 2005 concernente l’introduzione dell’indennità di
+146 Introdotto dal n. I 2 dell’O del 10 giu. 2005 concernente l’introduzione dell’indennità di
 maternità nella legislazione sul personale federale, in vigore dal 1° lug. 2005
 (RU 2005 2479).
-146 Nuovo testo giusta il n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
+147 Nuovo testo giusta il n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
 dal 1° gen. 2009 (RU 2008 145).
 
 34
@@ -2447,19 +2448,19 @@ Tempo di lavoro
 1 La durata settimanale del lavoro è, in media, di 41,5 ore. Per gli impiegati occupati
 
 a tempo parziale essa si riduce in funzione del tasso di occupazione. Sono fatte salve
-le deroghe al disciplinamento applicabili ai quadri.147
-2 …148
-2bis …149
+le deroghe al disciplinamento applicabili ai quadri.148
+2 …149
+2bis …150
 3 Qualora circostanze particolari esigano un tempo di lavoro più lungo, la durata
 settimanale del lavoro può essere prolungata temporaneamente a un massimo di
 45 ore. La compensazione di queste ore deve avvenire entro un anno.
 4 Se l’esercizio lo permette, agli impiegati sono offerti modelli di orario di lavoro
 
 flessibile e la possibilità di lavorare a tempo parziale o di condividere il posto di
-lavoro.150
+lavoro.151
 4bis Gli impiegati prestano il loro tempo di lavoro sulla base del modello di orario di
 lavoro calcolato sull’arco dell’anno o su quello basato sulla fiducia di cui all’articolo 64a. Per motivi aziendali i Dipartimenti possono offrire in aggiunta il modello
-di orario di lavoro flessibile.151
+di orario di lavoro flessibile.152
 5 Un supplemento di tempo di riposo del 10 per cento è assegnato agli impiegati per
 un lavoro svolto regolarmente, su ordine, tra le 20 e le 24.
 6 Il supplemento di tempo per il lavoro notturno svolto tra le 24 e le 4 ammonta al
@@ -2469,15 +2470,15 @@ cento a decorrere dall’inizio dell’anno civile nel quale l’impiegato compi
 7 Agli impiegati delle aziende industriali il datore di lavoro può versare, in luogo dei
 
 supplementi di cui ai capoversi 5 e 6, i supplementi di cui all’articolo 17b della
-legge del 13 marzo 1964152 sul lavoro.153
+legge del 13 marzo 1964153 sul lavoro.154
 
-147
 148
 149
 150
 151
 152
 153
+154
 
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014
 (RU 2013 1515).
@@ -2493,7 +2494,7 @@ Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014 (RU 
 35
 
 172.220.111.3
-Art. 64a154
+Art. 64a155
 
 Consiglio federale e Amministrazione federale
 
@@ -2512,9 +2513,9 @@ sulla fiducia è obbligatorio.
 superiore l’orario di lavoro basato sulla fiducia.
 4 Gli impiegati che ricevono dal datore di lavoro contributi supplementari ai sensi
 
-dell’articolo 3 capoverso 2 lettera a o b dell’ordinanza del 20 febbraio 2013155
+dell’articolo 3 capoverso 2 lettera a o b dell’ordinanza del 20 febbraio 2013156
 concernente il pensionamento in particolari categorie di personale non possono
-convenire l’orario di lavoro basato sulla fiducia.156
+convenire l’orario di lavoro basato sulla fiducia.157
 5 In luogo della compensazione per lavoro aggiuntivo, lavoro straordinario e saldi
 
 attivi dell’orario flessibile, gli impiegati che hanno convenuto l’orario di lavoro
@@ -2522,7 +2523,7 @@ basato sulla fiducia ricevono una compensazione annua sotto forma di indennità 
 contanti pari al 6 per cento del salario annuo. In luogo dell’indennità in contanti e
 d’intesa con il superiore, a titolo eccezionale gli impiegati possono prendere dieci
 giorni di compensazione oppure chiedere l’accreditamento di 100 ore su un conto di
-congedo sabbatico.157
+congedo sabbatico.158
 6 I giorni di compensazione devono essere presi nel corso dell’anno civile in cui
 
 nasce il diritto agli stessi. Ove ciò non fosse possibile per ragioni di malattia, infortunio o congedo di maternità, essi devono essere presi nel corso dell’anno successivo. I giorni di compensazione non presi per qualsiasi altro motivo decadono senza
@@ -2544,15 +2545,15 @@ assunti a tempo parziale lavorano più dell’orario convenuto, ma meno di quant
 previsto per un posto a tempo pieno e se le riserve dell’orario di lavoro flessibile
 sono esaurite.
 
-154
 155
 156
+157
 
 Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6411).
 RS 172.220.111.35
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2171).
-157 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
+158 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
 
 36
@@ -2586,8 +2587,8 @@ del DFF.
 7 Sull’anno civile successivo o su un conto di congedo sabbatico possono essere
 
 riportate complessivamente non più di 100 ore di lavoro aggiuntivo e di lavoro
-straordinario.158
-Art. 66159
+straordinario.159
+Art. 66160
 
 Giorni festivi
 (art. 17 LPers)
@@ -2618,11 +2619,11 @@ a.
 sei settimane di vacanza fino all’anno civile incluso in cui compiono il
 20° anno d’età;
 
-158
+159
 
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014
 (RU 2013 1515).
-159 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014
+160 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014
 (RU 2013 1515).
 
 37
@@ -2644,7 +2645,7 @@ sei settimane di vacanza a partire dall’anno civile in cui compiono il
 d.
 
 sette settimane di vacanza a partire dall’anno civile in cui compiono il
-60° anno d’età.160
+60° anno d’età.161
 
 2 Le vacanze devono essere stabilite in modo da non pregiudicare il lavoro e da con-
 
@@ -2652,9 +2653,9 @@ sentire all’impiegato di riposare.
 3 Le vacanze devono essere prese nel corso dell’anno civile in cui nasce il diritto. Se
 
 questo non è possibile a causa di impellenti motivi di lavoro, di malattia o infortunio, esse devono essere prese l’anno successivo.
-4 ...161
+4 ...162
 
-Art. 67a162
+Art. 67a163
 
 Riduzione delle vacanze
 (art. 17a LPers )
@@ -2693,13 +2694,13 @@ per ottenere un congedo pagato, parzialmente pagato o non pagato.
 della situazione lavorativa. In casi debitamente motivati può considerare anche le
 prestazioni e il comportamento.
 
-160
+161
 
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° gen. 2014
 (RU 2013 1515).
-161 Introdotto dal n. I dell’O del 1° mag. 2013 (RU 2013 1515). Abrogato dal n. I dell’O del
+162 Introdotto dal n. I dell’O del 1° mag. 2013 (RU 2013 1515). Abrogato dal n. I dell’O del
 12 giu. 2015, con effetto dal 1° ago. 2015 (RU 2015 2243).
-162 Introdotto dal n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2243).
+163 Introdotto dal n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2243).
 
 38
 
@@ -2709,7 +2710,7 @@ Personale federale. O
 
 3 I congedi accordati dall’autorità competente non possono superare i tre anni. Sono
 
-fatte salve le eccezioni secondo l’articolo 88 capoverso 1 lettera a.163
+fatte salve le eccezioni secondo l’articolo 88 capoverso 1 lettera a.164
 
 Sezione 6: Altre prestazioni del datore di lavoro
 Art. 69
@@ -2771,7 +2772,7 @@ Veicoli di servizio personali
 compiti lo esige.
 2 In merito all’assegnazione di veicoli di servizio personali decidono:
 
-163
+164
 
 Introdotto dal n. I dell’O del 15 giu. 2007 (RU 2007 2871). Nuovo testo giusta il n. I
 dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
@@ -2797,7 +2798,7 @@ Spese
 
 1 Agli impiegati sono rimborsate le spese sostenute nell’esercizio della loro attivi-
 
-tà.164
+tà.165
 2 Il DFF disciplina i rimborsi per:
 
 a.
@@ -2840,12 +2841,12 @@ nella metà dello stipendio mensile, dopo dieci e 15 anni d’impiego;
 
 c.
 
-in uno stipendio mensile, dopo ulteriori cinque anni d’impiego.165
+in uno stipendio mensile, dopo ulteriori cinque anni d’impiego.166
 
 3 Il premio di fedeltà viene in linea di principio corrisposto in contanti. D’intesa con
 
 il superiore e a titolo eccezionale gli impiegati lo possono prendere sotto forma di
-congedo pagato.166
+congedo pagato.167
 4 L’autorità competente ai sensi dell’articolo 2 può rifiutare tutto il premio di fedeltà
 
 o parte di esso a impiegati le cui prestazioni o il cui comportamento sono soltanto in
@@ -2854,13 +2855,13 @@ parte soddisfacenti.
 di occupazione, i rapporti di lavoro ininterrotti presso i datori di lavoro ai sensi
 dell’articolo 2 capoverso 1 lettere f e g LPers e nelle unità amministrative ai sensi
 
-164
+165
 
 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
-165 Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6411).
 166 Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6411).
+167 Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6411).
 
 40
@@ -2869,7 +2870,7 @@ Personale federale. O
 
 172.220.111.3
 
-dell’articolo 1. Il periodo di tirocinio secondo la legislazione sulla formazione professionale e i periodi di pratica corrispondenti non sono presi in considerazione.167
+dell’articolo 1. Il periodo di tirocinio secondo la legislazione sulla formazione professionale e i periodi di pratica corrispondenti non sono presi in considerazione.168
 Art. 74
 
 Invenzioni, proposte di miglioramento
@@ -2884,12 +2885,12 @@ o con altre prestazioni di pari controvalore.
 Art. 75
 
 Sostegno di infrastrutture a favore del personale
-(art. 32 lett. e LPers)168
+(art. 32 lett. e LPers)169
 
 1 Per agevolare le condizioni o l’organizzazione individuale del lavoro, il datore di
 
 lavoro può sostenere infrastrutture a favore del personale, segnatamente:
-a.169 strutture destinate alla custodia dei bambini fuori della famiglia;
+a.170 strutture destinate alla custodia dei bambini fuori della famiglia;
 b.
 
 la gestione di ristoranti per il personale, bar e altre strutture che consentano
@@ -2901,11 +2902,11 @@ l’acquisto di abitazioni.
 
 2 Condizioni favorevoli possono inoltre essere accordate sui capitali a risparmio
 
-depositati presso la Cassa di risparmio del personale federale.170
+depositati presso la Cassa di risparmio del personale federale.171
 3 I Dipartimenti possono sostenere le iniziative destinate a promuovere i contatti tra
 
 gli impiegati attivi e quelli in pensione.
-Art. 75a171
+Art. 75a172
 
 Custodia di bambini complementare alla famiglia
 (art. 4 cpv. 2 lett. i e art. 31 cpv. 2 LPers)
@@ -2915,11 +2916,11 @@ Custodia di bambini complementare alla famiglia
 complementare alla famiglia.
 2 Il DFF disciplina l’ammontare della partecipazione.
 
-167
 168
 169
 170
 171
+172
 
 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
@@ -2934,7 +2935,7 @@ Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2
 41
 
 172.220.111.3
-Art. 75b172
+Art. 75b173
 
 Consiglio federale e Amministrazione federale
 
@@ -2952,7 +2953,7 @@ svolge un’attività lucrativa o segue una formazione;
 b.
 
 tra l’impiegato e il bambino custodito sussiste un rapporto di filiazione ai
-sensi dell’articolo 252 del Codice civile173 e l’impiegato detiene la custodia
+sensi dell’articolo 252 del Codice civile174 e l’impiegato detiene la custodia
 del bambino, oppure se il bambino custodito è un affiliato o un figliastro
 dell’impiegato;
 
@@ -2970,7 +2971,7 @@ il reddito lordo mensile complessivo delle persone che vivono in comunione
 di vita di cui alla lettera a o il reddito lordo al mese della famiglia monoparentale cui è affidata l’educazione, compresa in entrambi i casi la quota
 del 13° stipendio mensile, non supera i 20 000 franchi.
 
-Art. 75c174
+Art. 75c175
 
 Durata del diritto
 (art. 4 cpv. 2 lett. i e 31 cpv. 2 LPers)
@@ -2997,18 +2998,18 @@ c.
 
 partner.
 
-172
+173
 
 Introdotto dal n. I dell’O del 24 nov. 2010 (RU 2010 5793). Nuovo testo giusta il n. I
 dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4397).
-173 RS 210
-174 Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4397).
+174 RS 210
+175 Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4397).
 
 42
 
 Personale federale. O
 
-Art. 76175
+Art. 76176
 
 172.220.111.3
 
@@ -3043,12 +3044,12 @@ tribunale decida.
 Art. 78
 
 Versamento di indennità
-(art. 19 cpv. 3 e 4 LPers)176
+(art. 19 cpv. 3 e 4 LPers)177
 
 1 Hanno diritto a un’indennità ai sensi dell’articolo 19 capoverso 3 LPers gli impie-
 
-gati:177
-a.178 attivi in professioni di monopolio o che rivestono una funzione altamente
+gati:178
+a.179 attivi in professioni di monopolio o che rivestono una funzione altamente
 specializzata;
 b.
 
@@ -3061,13 +3062,13 @@ che hanno più di 50 anni.
 
 2 In caso di risoluzione del rapporto di lavoro le indennità ai sensi dell’articolo 19
 
-capoverso 4 LPers possono essere versate:179
+capoverso 4 LPers possono essere versate:180
 
-175
 176
 177
 178
 179
+180
 
 a.
 
@@ -3132,14 +3133,14 @@ k.
 al personale della DSC.
 
 2bis Le indennità ai sensi dei capoversi 1 e 2 possono essere versate anche in caso di
-risoluzione del rapporto di lavoro di comune intesa.180
+risoluzione del rapporto di lavoro di comune intesa.181
 3 Non è versata alcuna indennità a persone:
 
 a.
 
 che vengono occupate presso un datore di lavoro giusta l’articolo 3 LPers;
 
-b.181 …
+b.182 …
 c.
 
 il cui rapporto di lavoro è risolto ai sensi dell’articolo 31.
@@ -3148,32 +3149,32 @@ il cui rapporto di lavoro è risolto ai sensi dell’articolo 31.
 
 lavoro di cui all’articolo 3 LPers entro un anno dalla risoluzione del rapporto di
 lavoro devono restituire parzialmente o per intero l’indennità di cui ai capoversi 1
-e 2.182
+e 2.183
 5 Se versata a rate, l’indennità deve essere versata completamente al più tardi entro
-12 mesi dopo la cessazione del rapporto di lavoro.183
+12 mesi dopo la cessazione del rapporto di lavoro.184
 
-Art. 79184
+Art. 79185
 
 Ammontare dell’indennità
-(art. 19 cpv. 5 lett. a LPers)185
+(art. 19 cpv. 5 lett. a LPers)186
 
 1 L’indennità di cui all’articolo 78 capoversi 1, 2 e 2bis corrisponde almeno a uno
 
-stipendio mensile e al massimo a uno stipendio annuo.186
+stipendio mensile e al massimo a uno stipendio annuo.187
 2 In caso di disdetta secondo l’articolo 26 capoverso 1 o in caso di disdetta del
 
 contratto di lavoro di un segretario generale secondo l’articolo 26 capoverso 3,
 l’indennità corrisponde a uno stipendio annuo.
 3 Le indennità versate a persone di cui all’articolo 2 capoverso 1 devono essere
 
-approvate dal Consiglio federale.187
-180
+approvate dal Consiglio federale.188
 181
 182
 183
 184
 185
 186
+187
 
 44
 
@@ -3201,10 +3202,10 @@ disdetta.
 5 Il calcolo delle indennità è retto dalle componenti dello stipendio assicurabile
 
 secondo l’allegato 2 che l’impiegato percepirebbe il giorno dell’esigibilità. Ne sono
-esclusi i premi di prestazione.188
-6 e 7 …189
+esclusi i premi di prestazione.189
+6 e 7 …190
 
-Art. 80190
+Art. 80191
 
 Risarcimento di danni non coperti in virtù di clausole d’esclusione
 
@@ -3235,14 +3236,14 @@ dal tasso di occupazione, dall’età e dalla durata del soggiorno nel luogo di 
 soggetti all’obbligo di trasferimento ricevono questa indennità anche in un luogo di
 lavoro in Svizzera.
 
-187
+188
 
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
-188 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
+189 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
-189 Abrogati dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1515).
-190 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
+190 Abrogati dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1515).
+191 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
 
 45
@@ -3299,8 +3300,8 @@ influiscono sul costo della vita nel luogo di lavoro sia del tasso ufficiale di 
 
 o per difetto, lo stipendio, le prestazioni che integrano l’assegno familiare di cui
 all’articolo 51a, l’assegno per il sostegno a congiunti, gli importi forfettari per
-attività di pubbliche relazioni e le indennità per le spese sul luogo di lavoro.191
-3 …192
+attività di pubbliche relazioni e le indennità per le spese sul luogo di lavoro.192
+3 …193
 
 Art. 84
 
@@ -3312,11 +3313,11 @@ Considerazione dell’esenzione fiscale
 impiegati sulla base di accordi internazionali.
 2 I minori costi sono dedotti dalle indennità di cui agli articoli 81 e 82.
 
-191
+192
 
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
-192 Introdotto dal n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari (RU 2008 145).
+193 Introdotto dal n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari (RU 2008 145).
 Abrogato dal n. I dell’O del 6 mar. 2009, con effetto dal 1° gen. 2009 (RU 2009 1137).
 
 46
@@ -3341,7 +3342,7 @@ Prestazioni in caso di malattia
 1 Il datore di lavoro assume le spese supplementari per assicurazioni rese necessarie
 
 dal soggiorno all’estero del personale distaccato, del coniuge, del partner registrato e
-dei figli che danno diritto ad assegni familiari.193
+dei figli che danno diritto ad assegni familiari.194
 2 Il DFAE può disciplinare d’intesa con il DFF, nel quadro di un contratto di assicurazione collettiva, l’obbligo assicurativo, le prestazioni dell’assicurazione e il contributo federale.
 
 Art. 87
@@ -3359,12 +3360,12 @@ Art. 88
 
 Prestazioni per promuovere l’impegno in organizzazioni
 internazionali
-(art. 17a LPers)194
+(art. 17a LPers)195
 
 1 Per promuovere l’impegno degli impiegati che lavorano in organizzazioni inter-
 
 nazionali possono essere accordate in particolare le seguenti prestazioni:
-a.195 un congedo pagato, parzialmente pagato o non pagato della durata di dieci
+a.196 un congedo pagato, parzialmente pagato o non pagato della durata di dieci
 anni al massimo;
 b.
 
@@ -3373,13 +3374,13 @@ l’assunzione della parte dei costi collegati all’impegno profuso dall’inte
 2 Per organizzazioni internazionali ai sensi della presente disposizione si intendono i
 
 beneficiari istituzionali di cui all’articolo 2 capoverso 1 lettere a, b, c, h, i, j, k, l e m
-della legge del 22 giugno 2007196 sullo Stato ospite che hanno la sede in Svizzera o
-all’estero.197
-193
+della legge del 22 giugno 2007197 sullo Stato ospite che hanno la sede in Svizzera o
+all’estero.198
 194
 195
 196
 197
+198
 
 Nuovo testo giusta il n. 2 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
 dal 1° gen. 2009 (RU 2008 145).
@@ -3400,9 +3401,9 @@ Consiglio federale e Amministrazione federale
 3 Al termine del loro impegno in organizzazioni internazionali, le persone di cui
 all’articolo 2 capoverso 1, fatti salvi i capimissione, vengono impiegate nella funzione svolta prima del loro congedo o in un’altra funzione ragionevolmente esigibile. Se ciò non è possibile, il rapporto di lavoro è disdetto conformemente
 all’articolo 10 capoverso 3 lettera e LPers, dietro versamento di un’indennità di
-partenza che corrisponde al massimo a uno stipendio annuo.198
+partenza che corrisponde al massimo a uno stipendio annuo.199
 
-Capitolo 4a:199 Previdenza professionale
+Capitolo 4a:200 Previdenza professionale
 Sezione 1: Salario determinante
 Art. 88a
 
@@ -3412,17 +3413,17 @@ Salario assicurabile
 1 Sono assicurati presso PUBLICA, nel quadro delle disposizioni regolamentari, lo
 
 stipendio e le componenti dello stipendio di cui all’allegato 2. Non sono assicurate le
-prestazioni del datore di lavoro ai sensi degli articoli 81–83.200
+prestazioni del datore di lavoro ai sensi degli articoli 81–83.201
 2 Se, secondo l’articolo 52a, a un impiegato non viene versata alcuna indennità di
 
 rincaro oppure se, secondo l’articolo 56 capoverso 2 o 3, il salario di tale impiegato
 viene ridotto, il salario assicurabile precedente resta invariato fino a quando
 l’indennità di rincaro è di nuovo versata o il diritto al salario in caso di malattia o di
-infortunio si estingue.201
-3 …202
+infortunio si estingue.202
+3 …203
 4 Nel
 
-caso di misure legate a ristrutturazioni o riorganizzazioni secondo l’articolo 104, il salario assicurabile è determinato in funzione del piano sociale.203
+caso di misure legate a ristrutturazioni o riorganizzazioni secondo l’articolo 104, il salario assicurabile è determinato in funzione del piano sociale.204
 
 Art. 88b
 
@@ -3432,13 +3433,13 @@ Comunicazione
 Il salario assicurabile è comunicato a PUBLICA quale stipendio determinante
 dall’autorità competente secondo l’articolo 2.
 
-198
 199
 200
-
 201
+
 202
 203
+204
 
 48
 
@@ -3488,12 +3489,12 @@ rischi di morte e invalidità.
 4 I contributi dovuti dall’impiegato durante il suo congedo sono dedotti dal suo
 
 salario alla ripresa del lavoro.
-Art. 88dbis204 Continuazione della previdenza in seguito alla riduzione
+Art. 88dbis205 Continuazione della previdenza in seguito alla riduzione
 dello stipendio
 1 Se lo stipendio assicurabile di un impiegato che ha compiuto il 58° anno d’età è
 
 diminuito al massimo della metà, l’impiegato può mantenere, dietro sua richiesta, la
-previdenza per la copertura assicurativa precedente (art. 33a LPP205) pagando, oltre
+previdenza per la copertura assicurativa precedente (art. 33a LPP206) pagando, oltre
 ai propri contributi di risparmio, anche i contributi di risparmio del datore di lavoro e
 il premio di rischio sulla quota del guadagno finora assicurato corrispondente alla
 riduzione dello stipendio.
@@ -3503,8 +3504,8 @@ alla quota corrispondente alla riduzione dello stipendio.
 
 questa autorità può finanziare a carico dei crediti per il personale i contributi di
 
-204
 205
+206
 
 Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
 RS 831.40
@@ -3517,11 +3518,11 @@ Consiglio federale e Amministrazione federale
 
 risparmio e il premio di rischio per la continuazione della previdenza, al massimo in
 ragione del 50 per cento. La partecipazione ai costi può essere limitata nel tempo.
-Art. 88dter206 Continuazione della previdenza dopo il compimento del 65° anno
+Art. 88dter207 Continuazione della previdenza dopo il compimento del 65° anno
 d’età
 Se il datore di lavoro e l’impiegato convengono il proseguimento del rapporto di
 lavoro oltre il 65° anno d’età, l’impiegato può richiedere la continuazione della
-previdenza per la vecchiaia fino alla cessazione dell’attività lucrativa, ma al massimo fino al compimento del 70° anno d’età (art. 33 LPP207). In questo caso l’autorità
+previdenza per la vecchiaia fino alla cessazione dell’attività lucrativa, ma al massimo fino al compimento del 70° anno d’età (art. 33 LPP208). In questo caso l’autorità
 competente finanzia i contributi di risparmio del datore di lavoro.
 Art. 88e
 
@@ -3530,7 +3531,7 @@ Invalidità professionale
 
 1 L’autorità competente secondo l’articolo 2 chiede a PUBLICA il versamento di
 
-una prestazione di invalidità professionale per un impiegato se:208
+una prestazione di invalidità professionale per un impiegato se:209
 a.
 
 ha raggiunto il 50° anno d’età;
@@ -3541,8 +3542,8 @@ il servizio medico constata, su richiesta dell’autorità competente secondo
 l’articolo 2, che per motivi di salute l’impiegato è incapace di esercitare o
 può esercitare soltanto parzialmente l’attività esercitata finora o un’altra attività ragionevolmente esigibile da lui;
 
-c.209 vi è una decisione passata in giudicato dell’ufficio AI competente che esclude il diritto a una rendita o che prevede soltanto una rendita parziale secondo
-la legge federale del 19 giugno 1959210 su l’assicurazione per l’invalidità
+c.210 vi è una decisione passata in giudicato dell’ufficio AI competente che esclude il diritto a una rendita o che prevede soltanto una rendita parziale secondo
+la legge federale del 19 giugno 1959211 su l’assicurazione per l’invalidità
 (LAI);
 d.
 
@@ -3551,30 +3552,30 @@ i provvedimenti d’integrazione ai sensi dell’articolo 11a sono stati infrutt
 2 Le modalità del diritto alla prestazione di invalidità professionale nonché il genere
 
 e l’importo della stessa sono disciplinati nel Regolamento di previdenza del 15
-giugno 2007211 per gli impiegati e i beneficiari di rendite della Cassa di previdenza
+giugno 2007212 per gli impiegati e i beneficiari di rendite della Cassa di previdenza
 della Confederazione (RPIC).
 3 D’intesa con il DFF, il DDPS può scostarsi dall’età fissata nel capoverso 1 lettera a
 
 per gli impiegati del servizio di volo.
 
-206
 207
 208
+209
 
 Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5793).
 RS 831.40
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
-209 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
+210 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
-210 RS 831.20
-211 RS 172.220.141
+211 RS 831.20
+212 RS 172.220.141
 
 50
 
 Personale federale. O
 
-Art. 88f212
+Art. 88f213
 
 172.220.111.3
 
@@ -3589,7 +3590,7 @@ a.
 
 chiede il pensionamento anticipato parziale o integrale;
 
-b.213 nel periodo che precede immediatamente il pensionamento anticipato è stato
+b.214 nel periodo che precede immediatamente il pensionamento anticipato è stato
 impiegato per almeno cinque anni presso datori di lavoro ai sensi dell’articolo 2 capoverso 1 lettere f o g LPers oppure nelle unità amministrative ai
 sensi dell’articolo 1; e
 c.
@@ -3611,7 +3612,7 @@ LPers e nelle unità amministrative ai sensi dell’articolo 1, purché non sian
 interrotti per più di tre anni. Gli anni d’impiego interrotti vengono computati quali
 anni d’impiego interi solo dopo il sesto mese. Il periodo di tirocinio secondo la
 legislazione sulla formazione professionale e i periodi di pratica corrispondenti non
-sono presi in considerazione.214
+sono presi in considerazione.215
 5 La partecipazione percentuale del datore di lavoro al finanziamento della rendita
 
 transitoria è disciplinata nell’allegato 1. In caso di pensionamento anticipato dopo il
@@ -3621,13 +3622,13 @@ compimento del 62° anno d’età, tale partecipazione è decurtata di un ventic
 immediatamente il pensionamento anticipato verifica le condizioni del diritto alla
 rendita e calcola il suo tasso di occupazione medio.
 
-212
+213
 
 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2171).
-213 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2243).
 214 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
+(RU 2015 2243).
+215 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
 
 51
@@ -3637,17 +3638,17 @@ Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 201
 Consiglio federale e Amministrazione federale
 
 Sezione 3: …
-Art. 88g a 88j215
+Art. 88g a 88j216
 
-Sezione 4:216
+Sezione 4:217
 Organo paritetico dell’Autorità federale di vigilanza sui mercati
 finanziari e Cassa pensioni del personale del Ministero pubblico
-della Confederazione217
+della Confederazione218
 Art. 88k
 1 L’autorità federale di vigilanza sui mercati finanziari disciplina la composizione, la
 
 procedura di elezione e l’organizzazione dell’organo paritetico della sua cassa di
-previdenza.218
+previdenza.219
 2 Possono essere eletti membri dell’organo paritetico solo persone competenti e
 
 idonee a svolgere il loro compito dirigenziale. Nella misura del possibile, le lingue
@@ -3655,7 +3656,7 @@ ufficiali e i sessi devono essere rappresentati in modo adeguato.
 3 Le indennità erogate ai membri dell’organo paritetico sono stabilite dalla Commis-
 
 sione della Cassa di PUBLICA.
-Art. 88l219
+Art. 88l220
 
 Capitolo 5: Obblighi del personale
 Art. 89
@@ -3666,13 +3667,13 @@ Luogo di residenza
 I Dipartimenti possono, d’intesa con il DFF, prevedere per singole categorie di personale l’obbligo di risiedere in un determinato luogo in quanto questo sia necessario
 per motivi di servizio.
 
-215
-
 216
 
 217
+
 218
 219
+220
 
 52
 
@@ -3703,7 +3704,7 @@ Alloggio di servizio
 tivo importo da pagare.
 2 I Dipartimenti disciplinano i particolari per i loro settori.
 
-Art. 91220
+Art. 91221
 
 Occupazioni accessorie
 (art. 23 LPers)
@@ -3713,9 +3714,9 @@ Occupazioni accessorie
 tutte le attività svolte dietro pagamento al di fuori del rapporto di lavoro.
 1bis Le attività svolte gratuitamente devono essere comunicate se non possono essere
 
-esclusi conflitti di interessi.221
+esclusi conflitti di interessi.222
 2 L’esercizio delle cariche e delle attività di cui ai capoversi 1 e 1bis necessita
-dell’autorizzazione se:222
+dell’autorizzazione se:223
 
 a.
 
@@ -3747,12 +3748,12 @@ impiegati dei servizi di carriera del DFAE soggiacciono all’obbligo di autoriz
 svolte dietro pagamento dalle persone al seguito del personale impiegato in una
 rappresentanza svizzera all’estero.
 
-220
+221
 
 Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6417).
-221 Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
-222 Nuovo testo giusta il n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012
+222 Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
+223 Nuovo testo giusta il n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012
 (RU 2012 4483).
 
 53
@@ -3772,14 +3773,14 @@ con la Confederazione devono versare a quest’ultima il reddito ricavato nella 
 in cui esso, sommato allo stipendio, superi nel corso di un anno civile il 110 per
 cento dell’importo massimo previsto dalla classe di stipendio stabilita nel contratto
 di lavoro. Essi devono fornire tutti i dati necessari all’autorità competente ai sensi
-dell’articolo 2.223
+dell’articolo 2.224
 2 Se l’attività esercitata a favore di terzi riveste un notevole interesse per la Confede-
 
 razione, gli impiegati possono essere esentati del tutto o in parte dall’obbligo di fornire il reddito conseguito.
 3 Il DFF stabilisce il reddito da prendere in considerazione e il modo in cui deve
 
 essere versato.
-Art. 93224
+Art. 93225
 
 Accettazione di omaggi e di altri vantaggi
 (art. 21 cpv. 3 LPers)
@@ -3811,18 +3812,18 @@ l’eventuale realizzazione di tali omaggi avviene tramite l’autorità compete
 
 dell’accettazione di un vantaggio.
 
-223
+224
 
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
-224 Nuovo testo giusta il n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012
+225 Nuovo testo giusta il n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012
 (RU 2012 4483).
 
 54
 
 Personale federale. O
 
-Art. 93a225
+Art. 93a226
 
 172.220.111.3
 
@@ -3868,9 +3869,9 @@ anche dopo la cessazione del rapporto di lavoro.
 impiegati non possono deporre in giudizio come parti, testimoni o periti giudiziari
 intorno a constatazioni attinenti ai loro compiti fatte in virtù di questi ultimi o
 nell’esercizio delle loro funzioni.
-4 È fatto salvo l’articolo 156 della legge del 13 dicembre 2002226 sul Parlamento.227
+4 È fatto salvo l’articolo 156 della legge del 13 dicembre 2002227 sul Parlamento.228
 
-Art. 94a228
+Art. 94a229
 
 Ricusazione
 (art. 20 LPers)
@@ -3881,15 +3882,15 @@ in dubbio a causa di un interesse personale in una determinata questione oppure 
 altri motivi. L’apparenza di prevenzione è motivo sufficiente di ricusazione.
 2 Sono considerati motivi di prevenzione segnatamente:
 
-225
 226
 227
+228
 
 Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
 RS 171.10
 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
-228 Introdotto dal n. I dell’O del 27 nov. 2009 (RU 2009 6417). Nuovo testo giusta il n. I
+229 Introdotto dal n. I dell’O del 27 nov. 2009 (RU 2009 6417). Nuovo testo giusta il n. I
 dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
 
 55
@@ -3915,9 +3916,9 @@ o giuridica che partecipa a un affare o a un processo decisionale oppure che
 zione inevitabili. In caso di dubbio, i superiori decidono in merito alla ricusazione.
 4 Agli impiegati che devono prendere o preparare una decisione si applica l’arti-
 
-colo 10 della legge federale del 20 dicembre 1968229 sulla procedura amministrativa
+colo 10 della legge federale del 20 dicembre 1968230 sulla procedura amministrativa
 (PA).
-Art. 94b230
+Art. 94b231
 
 Indipendenza
 (art. 23 LPers)
@@ -3929,7 +3930,7 @@ segretario generale, direttore, direttore sostituto o vicedirettore e con i rest
 dopo la cessazione del rapporto di lavoro, non svolgano attività per un datore di
 lavoro o mandante che nei due anni precedenti la cessazione del rapporto di lavoro è
 stato interessato in misura determinante da una delle suddette decisioni.
-Art. 94c231
+Art. 94c232
 
 Affari per conto proprio
 (art. 20 LPers)
@@ -3946,8 +3947,8 @@ tali valori mobiliari o valute. L’acquisto di valute per la copertura del fabb
 giornaliero è sempre consentito.
 3 È considerato affare per conto proprio ogni negozio giuridico che:
 
-229
 230
+231
 
 a.
 
@@ -3966,7 +3967,7 @@ RS 172.021
 Originario art. 94a cpv. 2. Introdotto dal n. I dell’O del 15 ago. 2012 (RU 2012 4483).
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
-231 Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
+232 Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 set. 2012 (RU 2012 4483).
 
 56
 
@@ -3976,7 +3977,7 @@ Personale federale. O
 
 4 Sono fatte salve le disposizioni di diritto borsistico e di diritto penale.
 
-Art. 94d232
+Art. 94d233
 
 Concretizzazione degli obblighi comportamentali
 (art. 20 LPers)
@@ -4014,7 +4015,7 @@ all’estero.
 3 Il DFAE può prevedere un obbligo di notifica e di autorizzazione per l’esercizio di
 
 cariche pubbliche all’estero da parte di persone al seguito del personale impiegato in
-una rappresentanza svizzera all’estero.233
+una rappresentanza svizzera all’estero.234
 Art. 96
 
 Soppressione del diritto di scioperare
@@ -4039,12 +4040,12 @@ d.
 
 al Corpo delle guardie di confine e al personale civile delle dogane;
 
-e.234 ai membri della squadra di vigilanza, del personale militare della sicurezza
+e.235 ai membri della squadra di vigilanza, del personale militare della sicurezza
 aerea e della formazione di professionisti della sicurezza militare.
 
-232
 233
 234
+235
 
 Introdotto dal n. I dell’O del 15 ago. 2012, in vigore dal 15 sei. 2012 (RU 2012 4483).
 Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6417).
@@ -4059,7 +4060,7 @@ in vigore dal 1° gen. 2004 (RU 2003 5011).
 Consiglio federale e Amministrazione federale
 
 Capitolo 6: Violazione degli obblighi professionali
-Art. 97235
+Art. 97236
 Art. 98
 
 Inchiesta disciplinare
@@ -4071,7 +4072,7 @@ la persona incaricata di svolgerla. L’inchiesta può essere affidata anche a p
 esterne all’Amministrazione federale.
 2 La procedura disciplinare di prima istanza è disciplinata dalla legge federale del
 
-20 dicembre 1968236 sulla procedura amministrativa.
+20 dicembre 1968237 sulla procedura amministrativa.
 3 L’inchiesta disciplinare termina automaticamente con la cessazione del rapporto di
 
 lavoro.
@@ -4094,7 +4095,7 @@ a.
 
 avvertimento;
 
-b.237 …
+b.238 …
 c.
 
 modifica dell’ambito di attività.
@@ -4104,9 +4105,9 @@ modifica dell’ambito di attività.
 per negligenza grave possono essere prese, oltre alle misure di cui al capoverso 2, le
 seguenti misure disciplinari:
 
-235
 236
 237
+238
 
 58
 
@@ -4155,7 +4156,7 @@ Responsabilità degli impiegati
 
 La responsabilità degli impiegati che hanno causato un danno alla Confederazione o
 a terzi e la procedura intesa a far valere questo danno sono determinate secondo la
-legge federale del 14 marzo 1958238 sulla responsabilità.
+legge federale del 14 marzo 1958239 sulla responsabilità.
 Art. 102
 
 Responsabilità penale
@@ -4167,11 +4168,11 @@ di un reato secondo il diritto penale federale o cantonale, i Dipartimenti trasm
 gli atti, con i verbali degli interrogatori, al Ministero pubblico della Confederazione.
 2 L’apertura di un procedimento penale contro gli impiegati è disciplinata dall’arti-
 
-colo 7 dell’ordinanza del 30 dicembre 1958239 concernente la legge sulla responsabilità.
+colo 7 dell’ordinanza del 30 dicembre 1958240 concernente la legge sulla responsabilità.
 Art. 103
 
 Sospensione dal servizio
-(art. 25 LPers)240
+(art. 25 LPers)241
 
 1 Se l’esecuzione corretta dei compiti è compromessa, l’autorità competente ai sensi
 
@@ -4190,9 +4191,9 @@ c.
 
 2 Inoltre, essa può ridurre o sopprimere lo stipendio e altre prestazioni.
 
-238
 239
 240
+241
 
 RS 170.32
 RS 170.321
@@ -4202,7 +4203,7 @@ Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 20
 59
 
 172.220.111.3
-Art. 103a241
+Art. 103a242
 
 Consiglio federale e Amministrazione federale
 
@@ -4212,12 +4213,12 @@ Sospensione dopo disdetta
 1 Se disdice il rapporto di lavoro, l’autorità competente può sospendere l’impiegato
 
 dal lavoro durante il termine di disdetta di cui all’articolo 30a qualora non sia più
-data la necessaria fiducia.242
+data la necessaria fiducia.243
 2 L’impiegato deve notificare il reddito sostitutivo conseguito presso un altro datore
 
 di lavoro o mandante. Tale reddito è dedotto dal salario.
 
-Capitolo 7:243 Misure e prestazioni del datore di lavoro in casi
+Capitolo 7:244 Misure e prestazioni del datore di lavoro in casi
 particolari
 Sezione 1: Ristrutturazioni e riorganizzazioni
 Art. 104
@@ -4247,8 +4248,8 @@ Posto ragionevolmente esigibile
 posto all’interno dell’Amministrazione federale è ritenuto ragionevolmente
 esigibile se:
 
-241
 242
+243
 
 a.
 
@@ -4263,7 +4264,7 @@ massimo; e
 Introdotto dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015
 (RU 2015 2243).
-243 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014
+244 Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2171).
 
 60
@@ -4272,7 +4273,7 @@ Personale federale. O
 
 172.220.111.3
 
-c.244 tenuto conto della sua formazione preliminare, della lingua e dell’età, dopo
+c.245 tenuto conto della sua formazione preliminare, della lingua e dell’età, dopo
 aver concluso il periodo di introduzione l’impiegato è in grado di raggiungere gli obiettivi di prestazione e di comportamento corrispondenti al livello
 di valutazione 3.
 2 In deroga al capoverso 1 lettera a, per gli impiegati che hanno compiuto il 55° anno
@@ -4327,7 +4328,7 @@ esistente viene sciolto.
 3 Qualora non sia concluso un nuovo contratto di lavoro allo scadere di tre mesi, la
 persona collocata rimane alle dipendenze dell’attuale unità amministrativa.
 
-244
+245
 
 Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015
 (RU 2014 3403).
@@ -4460,13 +4461,13 @@ l’articolo 88dbis capoverso 3;
 b.
 
 partecipazione al riscatto finalizzato all’aumento della rendita di vecchiaia
-secondo l’articolo 32a RPIC245;
+secondo l’articolo 32a RPIC246;
 
 c.
 
 assunzione completa o parziale dei contributi dovuti sul reddito conseguito
 in forma di rendita secondo l’articolo 28 dell’ordinanza del 31 ottobre
-1947246 sull’assicurazione per la vecchiaia e i superstiti, ma al massimo fino
+1947247 sull’assicurazione per la vecchiaia e i superstiti, ma al massimo fino
 al raggiungimento dell’età di pensionamento AVS;
 
 d.
@@ -4483,8 +4484,8 @@ Finanziamento
 secondo il piano sociale mediante preventivo.
 2 Il capoverso 1 non si applica al DDPS.
 
-245
 246
+247
 
 RS 172.220.141.1
 RS 831.101
@@ -4554,12 +4555,12 @@ Collaborazione con le parti sociali
 2 Nell’interesse della consultazione del personale e della collaborazione con le parti
 
 sociali in merito a questioni che riguardano il personale, in particolare in occasione
-di ristrutturazioni o riorganizzazioni, i suddetti interlocutori sono informati tempestivamente ed esaustivamente; se del caso, sono condotte con loro trattative.247
+di ristrutturazioni o riorganizzazioni, i suddetti interlocutori sono informati tempestivamente ed esaustivamente; se del caso, sono condotte con loro trattative.248
 3 Il capo del DFF conclude periodicamente con le associazioni del personale federale
 
 riconosciute, nel rispetto delle direttive del Consiglio federale, una dichiarazione
 
-247
+248
 
 64
 
@@ -4571,7 +4572,7 @@ Personale federale. O
 172.220.111.3
 
 d’intenti in merito alla collaborazione e agli obiettivi di politica del personale; il
-personale è informato sul contenuto della dichiarazione.248
+personale è informato sul contenuto della dichiarazione.249
 4 Il DFF assume il ruolo di interlocutore delle associazioni riconosciute del personale federale se l’Amministrazione federale o più parti di essa ne sono interessate.
 5 I Dipartimenti sono interlocutori delle associazioni del personale federale se sol-
 
@@ -4594,7 +4595,7 @@ tore, della valutazione del personale e della rimunerazione.
 
 classi di stipendio. Sono considerati dati impersonali le osservazioni di ordine generale rese anonime che concernono l’applicazione delle disposizioni sul colloquio con
 il collaboratore, la valutazione del personale e la rimunerazione.
-4 …249
+4 …250
 5 Il comitato di seguito può istituire un comitato paritetico per trattare singoli casi.
 
 Ne possono far parte anche persone che non sono membri del comitato di seguito. Il
@@ -4611,7 +4612,7 @@ del personale per promuovere la collaborazione tra le direzioni delle unità amm
 2I
 
 Dipartimenti stabiliscono la procedura di elezione. Possono delegare questa
-competenza agli Uffici o alle unità organizzative a essi equiparabili.250
+competenza agli Uffici o alle unità organizzative a essi equiparabili.251
 
 3 Le commissioni del personale valutano all’attenzione delle direzioni:
 
@@ -4619,12 +4620,12 @@ a.
 
 questioni generali inerenti al personale delle loro unità amministrative;
 
-248
+249
 
 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
-249 Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1515).
-250 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
+250 Abrogato dal n. I dell’O del 1° mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1515).
+251 Nuovo testo giusta il n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1515).
 
 65
@@ -4642,17 +4643,17 @@ c.
 
 proposte concernenti questioni relative alla salute e alla formazione.
 
-Capitolo 9: Prescrizione251
-Art. 110252
-Art. 111253
-Art. 112254
+Capitolo 9: Prescrizione252
+Art. 110253
+Art. 111254
+Art. 112255
 Art. 113
 
-…255
+…256
 (art. 58 LPers)
 
 I termini di prescrizione per pretese derivanti dal rapporto di lavoro sono disciplinati
-dagli articoli 127 e 128 CO256.
+dagli articoli 127 e 128 CO257.
 
 Capitolo 10: Disposizioni d’esecuzione
 Art. 114
@@ -4668,12 +4669,12 @@ degli articoli 81–88.
 nale soggetto all’obbligo di trasferimento e per il personale impiegato all’estero nei
 seguenti settori:
 
-251
 252
 253
 254
 255
 256
+257
 
 66
 
@@ -4713,12 +4714,12 @@ Personale federale. O
 
 172.220.111.3
 
-g.257 articolo 49: premi di prestazione;
+g.258 articolo 49: premi di prestazione;
 h.
 
 articolo 52: valutazione della funzione;
 
-hbis.258 articolo 52a: inquadramento di una funzione in una classe inferiore di stipendio;
+hbis.259 articolo 52a: inquadramento di una funzione in una classe inferiore di stipendio;
 i.
 
 articolo 53: organi di valutazione;
@@ -4731,7 +4732,7 @@ k.
 
 articolo 64: tempo di lavoro;
 
-kbis.259 articolo 64a: orario di lavoro basato sulla fiducia;
+kbis.260 articolo 64a: orario di lavoro basato sulla fiducia;
 l.
 
 articolo 65: lavoro aggiuntivo e lavoro straordinario;
@@ -4745,13 +4746,13 @@ o.
 
 articolo 68: congedi;
 
-obis.260 articolo 75a capoverso 2: Custodia di bambini complementare alla famiglia;
-oter.261 articolo 75b: Diritto al rimborso dei costi per la custodia di bambini complementare alla famiglia;
-p.262 articolo 78 capoverso 2 lettera k: versamento d’indennità al personale della
+obis.261 articolo 75a capoverso 2: Custodia di bambini complementare alla famiglia;
+oter.262 articolo 75b: Diritto al rimborso dei costi per la custodia di bambini complementare alla famiglia;
+p.263 articolo 78 capoverso 2 lettera k: versamento d’indennità al personale della
 DSC;
-q.263 articolo 78 capoverso 2bis: indennità al personale della DSC per cessazione
+q.264 articolo 78 capoverso 2bis: indennità al personale della DSC per cessazione
 del rapporto di lavoro intervenuta di comune accordo;
-r. e s.264 …
+r. e s.265 …
 3 Nel determinare le retribuzioni e altre misure a favore del personale secondo gli
 articoli 63 e 81–88 si tiene conto della situazione peculiare del personale distaccato.
 Il DFAE, d’intesa con il DFF, stabilisce nelle disposizioni d’esecuzione in quale
@@ -4761,7 +4762,6 @@ e disciplina i particolari.
 
 luoghi d’impiego, classificati per difficoltà delle condizioni di vita, basandosi in
 
-257
 258
 259
 260
@@ -4769,6 +4769,7 @@ luoghi d’impiego, classificati per difficoltà delle condizioni di vita, basan
 262
 263
 264
+265
 
 Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del
 sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2008 5643).
@@ -4791,7 +4792,7 @@ Abrogate dal n. I dell’O del 24 nov. 2010, con effetto dal 1° gen. 2011 (RU 2
 Consiglio federale e Amministrazione federale
 
 merito sull’indice di 100 punti della Città di Berna, e stabilisce i luoghi d’impiego
-dove regnano condizioni di vita molto difficili.265
+dove regnano condizioni di vita molto difficili.266
 Art. 115
 
 Dipartimento federale della difesa, della protezione
@@ -4799,7 +4800,7 @@ della popolazione e dello sport (DDPS)
 (art. 37 LPers)
 
 Il DDPS può, d’intesa con il DFF, emanare disposizioni derogatorie applicabili al
-personale militare:266
+personale militare:267
 a.
 
 articolo 4: sviluppo del personale e formazione;
@@ -4820,7 +4821,7 @@ e.
 
 articolo 48: indennità speciali;
 
-ebis.267
+ebis.268
 
 articolo 60a: riduzione del tasso di occupazione dopo la nascita o
 l’adozione; la deroga può concernere soltanto gli impiegati per i quali una
@@ -4859,21 +4860,21 @@ disposizioni necessarie all’applicazione unitaria della presente ordinanza.
 derogatorie:
 a.
 
-265
+266
 
 per il personale degli uffici doganali e del Corpo delle guardie di confine nei
 settori seguenti:
 1. articolo 5: promovimento dei quadri e sviluppo delle capacità gestionali;
-1bis.268 articolo 10b capoversi 1, 2 lettera d e 3: tutela della salute e tempo di
+1bis.269 articolo 10b capoversi 1, 2 lettera d e 3: tutela della salute e tempo di
 lavoro per gli impieghi nel quadro di piani di servizio fissi;
 2. articolo 24: luogo di lavoro e mobilità;
 
 Introdotto dall’art. 7 dell’O del 20 feb. 2013 concernente il pensionamento in particolari
 categorie di personale, in vigore dal 1° lug. 2013 (RU 2013 771).
-266 Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014
+267 Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4397).
-267 Introdotta dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4397).
-268 Introdotto dal n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2243).
+268 Introdotta dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4397).
+269 Introdotto dal n. I dell’O del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2243).
 
 68
 
@@ -4901,12 +4902,12 @@ settori seguenti:
 3. articolo 65: lavoro aggiuntivo e lavoro straordinario;
 4. articolo 72: spese;
 
-c.269 per i periti incaricati delle stime dell’Ufficio federale delle costruzioni e della logistica nel settore delle spese (art. 72);
+c.270 per i periti incaricati delle stime dell’Ufficio federale delle costruzioni e della logistica nel settore delle spese (art. 72);
 
-Capitolo 11: Disposizioni finali270
-Art. 116a271
-Art. 116b272
-Art. 116c273
+Capitolo 11: Disposizioni finali271
+Art. 116a272
+Art. 116b273
+Art. 116c274
 
 Disposizioni transitorie relative alla modifica del 15 giugno 2007
 (art. 41a cpv. 1 LPers)
@@ -4914,16 +4915,16 @@ Disposizioni transitorie relative alla modifica del 15 giugno 2007
 1 Gli impiegati, ad eccezione del personale trasferibile del DFAE, il cui rapporto di
 
 lavoro è terminato in seguito a un pensionamento anticipato secondo il diritto anteriore prima dell’entrata in vigore della modifica del 15 giugno 2007, hanno diritto
-alle rendite e alle prestazioni complementari secondo il diritto anteriore274.
+alle rendite e alle prestazioni complementari secondo il diritto anteriore275.
 
-269
 270
 271
-
 272
-273
 
+273
 274
+
+275
 
 Introdotta dal n. I dell’O del 1° mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1515).
 Originario avanti art. 117. Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal
@@ -4949,7 +4950,7 @@ Consiglio federale e Amministrazione federale
 
 2 All’inizio del congedo di prepensionamento ai sensi dell’articolo 34 le persone
 
-seguenti percepiscono, in luogo della prestazione secondo l’articolo 88h, un’indennità unica equivalente ai tre quarti dell’ultimo salario annuo:275
+seguenti percepiscono, in luogo della prestazione secondo l’articolo 88h, un’indennità unica equivalente ai tre quarti dell’ultimo salario annuo:276
 a.
 
 gli impiegati di cui all’articolo 33 capoverso 1 lettere a e b che al momento
@@ -4968,11 +4969,11 @@ vigore integrale della legge su PUBLICA hanno compiuto il 55° anno d’età per
 ultimo salario annuo.
 4 L’indennità unica secondo i capoversi 2 e 3 è accreditata sull’avere di vecchiaia
 
-dell’assicurato presso PUBLICA nel quadro della LPP276 o versata direttamente
+dell’assicurato presso PUBLICA nel quadro della LPP277 o versata direttamente
 all’assicurato su sua richiesta.
-5 L’articolo 34a capoverso 2 non si applica agli impiegati di cui al capoverso 2.277
+5 L’articolo 34a capoverso 2 non si applica agli impiegati di cui al capoverso 2.278
 
-Art. 116d278
+Art. 116d279
 
 Disposizione transitoria della modifica del 5 dicembre 2008
 (art. 17 LPers)
@@ -4980,7 +4981,7 @@ Disposizione transitoria della modifica del 5 dicembre 2008
 I giorni di compensazione di cui all’articolo 64 capoverso 2 e i giorni di libero di cui
 all’articolo 66 capoverso 1 che non sono stati presi entro il 31 dicembre 2008 possono essere presi al più tardi entro il 31 dicembre 2012; in seguito decadono senza
 indennità.
-Art. 116e279
+Art. 116e280
 
 Disposizioni transitorie della modifica del 1° maggio 2013
 
@@ -4994,12 +4995,12 @@ all’articolo 1 dopo l’entrata in vigore della modifica del 1° maggio 2013, 
 calcolo del premio di fedeltà non si tiene più conto degli anni d’impiego prestati in
 precedenza.
 
-275
 276
 277
-
 278
+
 279
+280
 
 70
 
@@ -5023,7 +5024,7 @@ computata nel periodo di due anni secondo l’articolo 31a.
 
 mesi secondo l’articolo 56 capoverso 5 del diritto anteriore soltanto dopo l’entrata in
 vigore della modifica del 1° maggio 2013, l’impedimento al lavoro non è interrotto.
-Art. 116f280
+Art. 116f281
 
 Disposizioni transitorie della modifica del 20 giugno 2014
 
@@ -5048,7 +5049,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-280
+281
 
 Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2171).
 
@@ -5058,7 +5059,7 @@ Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2
 
 Consiglio federale e Amministrazione federale
 
-Allegato281
+Allegato282
 (art. 88f cpv. 5)
 
 Partecipazione percentuale del datore di lavoro al finanziamento
@@ -5110,7 +5111,7 @@ namento
 45 %
 50 %
 
-281
+282
 
 72
 
@@ -5126,14 +5127,14 @@ il n. II dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2171).
 Personale federale. O
 
 172.220.111.3
-Allegato 2282
+Allegato 2283
 (art. 88a cpv. 1)
 
 Componenti dello stipendio assicurabile
 a.
 
 stipendio mensile secondo l’articolo 36 e stipendio mensile degli impiegati
-della Confederazione secondo l’articolo 12 capoverso 2 OPers-PRA283, ma
+della Confederazione secondo l’articolo 12 capoverso 2 OPers-PRA284, ma
 al massimo lo stipendio mensile del dipartimento da cui proviene
 l’impiegato. L’evoluzione dello stipendio secondo l’articolo 39 capoversi 1–
 5 e gli adeguamenti straordinari dello stipendio secondo l’articolo 40 fino
@@ -5185,14 +5186,14 @@ l.
 
 il salario annuo determinante secondo l’articolo 21 capoverso 2 OPers-PRA.
 
-282
+283
 
 Introdotto dal n. II 3 dell’O del 21 mag. 2008 concernente modifiche del diritto federale
 in seguito al cambiamento di primato presso PUBLICA (RU 2008 2181). Aggiornato dal
 n. I 1 dell’O del 5 nov. 2008 concernente l’ottimizzazione del sistema salariale del
 personale federale (RU 2008 5643), dai n. I delle O del 1° mag. 2013 (RU 2013 1515) e
 del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2243).
-283 RS 172.220.111.9
+284 RS 172.220.111.9
 
 73
 
