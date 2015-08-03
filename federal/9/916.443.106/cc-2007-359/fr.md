@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150801-fr-pdf-a.pdf"
+version: "2015-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150804-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er août 2015)
+du 16 mai 2007 (Etat le 4 août 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -255,22 +255,22 @@ modifiée en dernier lieu par la décision d’exécution
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OSAV du 9 nov. 2010 (RO 2010 5097).
 Mise à jour selon le ch. I de l’O de l’OSAV du 16 janv. 2012 (RO 2012 461), le ch. II de
 l’O du DFI du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OSAV du 29 mars 2012
-(RO 2012 1607), du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012
-(RO 2012 6439 6883), du 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061),
-du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
-(RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 30 sept. 2013 (RO 2013 3265), du
-11 nov. 2013 (RO 2013 4089), du 11 déc. 2013 (RO 2013 5345), du 24 janv. 2014
-(RO 2014 391), du 18 fév. 2014 (RO 2014 509), du 13 mars 2014 (RO 2014 705), du
-15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014
-(RO 2014 1711), du 30 juil. 2014 (RO 2014 2469), du 15 sept. 2014 (RO 2014 3017), du
-24 sept. 2014 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 déc. 2014
-(RO 2014 4679), du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du
-17 déc. 2014 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015
-565), du 17 fév. 2015 (RO 2015 633), du 26 fév. 2015 (RO 2015 725), du 13 mars 2015
-(RO 2015 931), du 13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO 2015 1141),
-du 22 avr. 2015 (RO 2015 1211), du 27 mai 2015 (RO 2015 1665), du 18 juin 2015
-(RO 2015 2069), du 8 juil. 2015 (RO 2015 2405) et du 29 juil. 2015, en vigueur depuis le
-1er août 2015 (RO 2015 2637).
+(RO 2012 1607), du 11 juin 2012 (RO 2012 3469), du 16 nov. 2012 (RO 2012 6439),
+du 29 nov. 2012 (RO 2012 6883), du 28 fév. 2013 (RO 2013 801), du 26 mars 2013
+(RO 2013 1061), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du
+14 août 2013 (RO 2013 2697), du 30 sept. 2013 (RO 2013 3265), du 11 nov. 2013
+(RO 2013 4089), du 11 déc. 2013 (RO 2013 5345), du 24 janv. 2014 (RO 2014 391), du
+18 fév. 2014 (RO 2014 509), du 13 mars 2014 (RO 2014 705), du 15 mai 2014
+(RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014 (RO 2014 1711), du
+30 juil. 2014 (RO 2014 2469), du 15 sept. 2014 (RO 2014 3017), du 24 sept. 2014
+(RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 déc. 2014 (RO 2014 4679),
+du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 2014
+(RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du
+17 fév. 2015 (RO 2015 633), du 26 fév. 2015 (RO 2015 725), du 13 mars 2015
+(RO 2015 931), du 13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO 2015 1141), du
+22 avr. 2015 (RO 2015 1211), du 18 juin 2015 (RO 2015 2069), du 8 juil. 2015
+(RO 2015 2405), du 29 juil. 2015 (RO 2015 2637) et du 31 juil. 2015, en vigueur depuis
+le 4 août 2015 (RO 2015 2703).
 
 O sur les contrôles OITE
 
@@ -1038,14 +1038,11 @@ enveloppes à saucisses
 
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention, le
-contrôle et l’éradication de certaines encéphalopathies
-spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
-modifié en dernier lieu par le règlement (UE) 2015/728,
-JO L 116 du 7.5.2015, p. 1.
+contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
+modifié en dernier lieu par le règlement (UE) 2015/1162,
+JO L 188 du 16.7.2015, p. 3.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
-établissant les conditions sanitaires et la certification
-vétérinaire requises à l’importation de boyaux d’animaux en
-provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
+établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
 modifiée en dernier lieu par la décision 2004/414/CE, JO L 151
 du 30.4.2004, p. 65.
 Décision 2007/453/CE de la Commission du 29 juin 2007
@@ -1267,7 +1264,7 @@ Règlement d’exécution (UE) no 743/2013 de la Commission du
 importations de mollusques bivalves de Turquie destinés à la
 consommation humaine, JO L 205 du 1.8.2013, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 840/2014, JO L 231 du 2.8.2014, p. 3.
+2015/1205, JO L 196 du 24.7.2015, p. 2.
 
 3. mollusques bivalves
 vivants
@@ -1282,8 +1279,8 @@ Catégorie
 
 Texte législatif de l’UE
 
-4. produits de la pêche et de
-l’aquaculture
+4. produits de la pêche et
+de l’aquaculture
 
 Décision 2004/225/CE de la Commission du 2 mars 2004
 relative à des mesures de protection à l’égard de certains
@@ -1317,12 +1314,12 @@ produits de l’aquaculture importés d’Inde et destinés à la
 consommation humaine, JO L 174 du 9.7.2010, p. 51;
 modifiée en dernier lieu par la décision d’exécution
 2012/690/UE, JO L 308 du 8.11.2012, p. 21.
-Règlement d’exécution (UE) no 743/2013 de la Commission
-du 31 juillet 2013 concernant des mesures de protection sur les
+Règlement d’exécution (UE) no 743/2013 de la Commission du
+31 juillet 2013 concernant des mesures de protection sur les
 importations de mollusques bivalves de Turquie destinés à la
 consommation humaine, JO L 205 du 1.8.2013, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 840/2014, JO L 231 du 2.8.2014, p. 3.
+2015/1205, JO L 196 du 24.7.2015, p. 2.
 
 5. poissons vivants et
 produits d’aquaculture
