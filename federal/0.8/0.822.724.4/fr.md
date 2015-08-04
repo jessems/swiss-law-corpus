@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convention n<sup>o</sup> 144 du 21 juin 1976 concernant les consultations tripartites destinées à promouvoir la mise en uvre des normes internationales du travail"
 lang: "fr"
-version: "2013-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20130109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20130109-fr-pdf-a.pdf"
+version: "2015-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20150805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20150805-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvée par l’Assemblée fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 28 juin 2000
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 9
+(Etat le 5
 
-janvier 2013)
+août 2015)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -98,7 +98,7 @@ b)
 les propositions à présenter à l’autorité ou aux autorités compétentes en relation avec la soumission qui doit leur être faite des conventions et recom-
 
 Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail
+internationales du travail. Conv. no 144
 
 0.822.724.4
 
@@ -191,7 +191,7 @@ Membres.
 RS 0.120
 
 Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail
+internationales du travail. Conv. no 144
 
 0.822.724.4
 
@@ -200,10 +200,15 @@ teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas l
 Art. 14
 Les versions française et anglaise du texte de la présente Convention font également
 foi.
-
 (Suivent les signatures)
 
-Champ d’application le 9 janvier 20136
+5
+
+0.822.724.4
+
+Protection des travailleurs
+
+Champ d’application le 5 août 20156
 Etats parties
 
 Ratification
@@ -234,6 +239,20 @@ Brésil
 Bulgarie
 Burkina Faso
 Burundi
+Chili
+Chine
+Hong Kong* a
+Macaob
+Chypre
+Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
+Danemark*
+Djibouti
 
 7 avril
 18 février
@@ -259,6 +278,22 @@ Burundi
 12 juin
 25 juillet
 10 octobre
+29 juillet
+2 novembre
+6 juin
+20 décembre
+28 juin
+9 novembre
+6 juin
+26 novembre
+20 juin
+15 novembre
+29 juillet
+5 juin
+6 juin
+28 février
+
+6
 
 6
 
@@ -288,6 +323,20 @@ Entrée en vigueur
 1998
 2001
 1997
+1992
+1990
+1997
+1999
+1977
+1999
+2014
+1999
+2001
+1999
+1981
+1987
+1978
+2005
 
 7 avril
 18 février
@@ -313,6 +362,20 @@ Entrée en vigueur
 12 juin
 25 juillet
 10 octobre
+29 juillet
+2 novembre
+1er juillet
+20 décembre
+28 juin
+9 novembre
+6 juin
+26 novembre
+20 juin
+15 novembre
+29 juillet
+5 juin
+6 juin
+28 février
 
 2011
 2004
@@ -338,16 +401,29 @@ Entrée en vigueur
 1999
 2002
 1998
+1993
+1991
+1997
+1999
+1978
+2000
+2015
+2000
+2002
+2000
+1982
+1988
+1979
+2006
 
-RO 2003 1625, 2005 4447, 2008 33, 2010 3539 et 2013 409.
+RO 2003 1625, 2005 4447, 2008 33, 2010 3539, 2013 409, 2015 2735.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-5
+Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
+internationales du travail. Conv. no 144
 
 0.822.724.4
-
-Protection des travailleurs
 
 Etats parties
 
@@ -355,19 +431,8 @@ Ratification
 Déclaration de
 succession (S)
 
-Chili
-Chine
-Hong Kong* a
-Macaob
-Chypre
-Colombie
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Danemark*
-Djibouti
+Entrée en vigueur
+
 Dominique
 Egypte
 El Salvador
@@ -399,20 +464,19 @@ Ghana
 Grèce
 Grenade
 Guatemala
+Guinée
+Guyana
+Honduras
+Hongrie
+Inde
+Indonésie
+Iraq
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
 
-29 juillet
-2 novembre
-6 juin
-20 décembre
-28 juin
-9 novembre
-26 novembre
-20 juin
-15 novembre
-29 juillet
-5 juin
-6 juin
-28 février
 29 avril
 25 mars
 15 juin
@@ -421,19 +485,6 @@ Guatemala
 22 mars
 15 juin
 
-1992
-1990
-1997
-1999
-1977
-1999
-1999
-2001
-1999
-1981
-1987
-1978
-2005
 2002
 1982
 1995
@@ -442,19 +493,6 @@ Guatemala
 1994
 1988
 
-29 juillet
-2 novembre
-1er juillet
-20 décembre
-28 juin
-9 novembre
-26 novembre
-20 juin
-15 novembre
-29 juillet
-5 juin
-6 juin
-28 février
 29 avril
 25 mars
 15 juin
@@ -463,19 +501,6 @@ Guatemala
 22 mars
 15 juin
 
-1993
-1991
-1997
-1999
-1978
-2000
-2000
-2002
-2000
-1982
-1988
-1979
-2006
 2003
 1983
 1996
@@ -525,6 +550,18 @@ Guatemala
 28 août
 25 octobre
 13 juin
+16 octobre
+10 janvier
+12 juin
+4 janvier
+27 février
+17 octobre
+11 septembre
+22 juin
+30 juin
+21 janvier
+18 octobre
+23 octobre
 
 1989
 2011
@@ -543,6 +580,18 @@ Guatemala
 1981
 1994
 1989
+1995
+1983 S
+2012
+1994
+1978
+1990
+1978
+1979
+1981
+2010
+1979
+1996
 
 15 juin
 6 juin
@@ -561,6 +610,18 @@ Guatemala
 28 août
 25 octobre
 13 juin
+16 octobre
+10 janvier
+12 juin
+4 janvier
+27 février
+17 octobre
+11 septembre
+22 juin
+30 juin
+21 janvier
+18 octobre
+23 octobre
 
 1989
 2012
@@ -579,13 +640,23 @@ Guatemala
 1982
 1995
 1990
+1996
+1983
+2013
+1995
+1979
+1991
+1979
+1980
+1982
+2011
+1980
+1997
+7
 
-6
+0.822.724.4
 
-Entrée en vigueur
-
-Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail
+Protection des travailleurs
 
 Etats parties
 
@@ -593,17 +664,6 @@ Ratification
 Déclaration de
 succession (S)
 
-Guinée
-Guyana
-Hongrie
-Inde
-Indonésie
-Iraq
-Irlande
-Islande
-Israël
-Italie
-Jamaïque
 Japon
 Jordanie
 Kazakhstan
@@ -620,6 +680,7 @@ Madagascar
 Malaisie
 Malawi
 Mali
+Maroc
 Maurice
 Mexique
 Moldova
@@ -634,20 +695,20 @@ Norvège
 Nouvelle-Zélande*
 Ouganda
 Pakistan
+Panama
 Pays-Bas
 Aruba
+Pérou
+Philippines
+Pologne
+Portugal
+République centrafricaine
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
 
-16 octobre
-10 janvier
-4 janvier
-27 février
-17 octobre
-11 septembre
-22 juin
-30 juin
-21 janvier
-18 octobre
-23 octobre
 14 juin
 5 août
 13 décembre
@@ -664,6 +725,7 @@ Aruba
 14 juin
 1er octobre
 23 janvier
+16 mai
 14 juin
 28 juin
 12 août
@@ -678,24 +740,24 @@ Aruba
 5 juin
 13 janvier
 25 octobre
+11 juin
 27 juillet
 6 août
+8 novembre
+10 juin
+15 mars
+9 janvier
+5 juin
+15 juin
+9 octobre
+9 décembre
+15 février
+18 décembre
 
-0.822.724.4
+8
 
 Entrée en vigueur
 
-1995
-1983 S
-1994
-1978
-1990
-1978
-1979
-1981
-2010
-1979
-1996
 2002
 2003
 2000
@@ -712,6 +774,7 @@ Entrée en vigueur
 2002
 1986
 2008
+2013
 1994
 1978
 1996
@@ -726,20 +789,20 @@ Entrée en vigueur
 1987
 1994
 1994
+2015
 1978
 1986
+2004
+1991
+1993
+1981
+2006
+1999
+2000
+1992
+1977
+2014
 
-16 octobre
-10 janvier
-4 janvier
-27 février
-17 octobre
-11 septembre
-22 juin
-30 juin
-21 janvier
-18 octobre
-23 octobre
 14 juin
 5 août
 13 décembre
@@ -756,6 +819,7 @@ Entrée en vigueur
 14 juin
 1er octobre
 23 janvier
+16 mai
 14 juin
 28 juin
 12 août
@@ -770,20 +834,20 @@ Entrée en vigueur
 5 juin
 13 janvier
 25 octobre
+11 juin
 27 juillet
 6 août
+8 novembre
+10 juin
+15 mars
+9 janvier
+5 juin
+15 juin
+9 octobre
+9 décembre
+16 mai
+18 décembre
 
-1996
-1983
-1995
-1979
-1991
-1979
-1980
-1982
-2011
-1980
-1997
 2003
 2004
 2001
@@ -800,6 +864,7 @@ Entrée en vigueur
 2003
 1987
 2009
+2014
 1995
 1979
 1997
@@ -814,13 +879,22 @@ Entrée en vigueur
 1988
 1995
 1995
+2016
 1979
 1986
-7
+2005
+1992
+1994
+1982
+2007
+2000
+2001
+1993
+1978
+2015
 
-0.822.724.4
-
-Protection des travailleurs
+Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
+internationales du travail. Conv. no 144
 
 Etats parties
 
@@ -828,15 +902,6 @@ Ratification
 Déclaration de
 succession (S)
 
-Pérou
-Philippines
-Pologne
-Portugal
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les-Grenadines
@@ -847,12 +912,14 @@ Seychelles
 Sierra Leone
 Singapour
 Slovaquie
+Slovénie
 Sri Lanka
 Suède
 Suisse
 Suriname
 Swaziland
 Syrie
+Tadjikistan
 Tanzanie
 Tchad
 Togo
@@ -866,15 +933,6 @@ Yémen
 Zambie
 Zimbabwe
 
-8 novembre
-10 juin
-15 mars
-9 janvier
-5 juin
-15 juin
-9 octobre
-9 décembre
-15 février
 12 octobre
 23 mai
 9 novembre
@@ -885,12 +943,14 @@ Zimbabwe
 21 janvier
 4 octobre
 10 février
+29 juin
 17 mars
 16 mai
 28 juin
 16 novembre
 5 juin
 28 mai
+23 janvier
 30 mai
 7 janvier
 8 novembre
@@ -908,23 +968,10 @@ Zimbabwe
 a
 b
 
-8
-
-Réserves et déclarations, voir ci-après.
-Applicable avec modifications.
-Applicable sans modification.
+0.822.724.4
 
 Entrée en vigueur
 
-2004
-1991
-1993
-1981
-2006
-1999
-2000
-1992
-1977
 2000
 1985
 2010
@@ -935,12 +982,14 @@ Entrée en vigueur
 1985
 2010
 1997
+2011
 1994
 1977
 2000
 1979
 1981
 1985
+2014
 1983
 1998
 1983
@@ -954,15 +1003,6 @@ Entrée en vigueur
 1978
 1989
 
-8 novembre
-10 juin
-15 mars
-9 janvier
-5 juin
-15 juin
-9 octobre
-9 décembre
-16 mai
 12 octobre
 23 mai
 9 novembre
@@ -973,12 +1013,14 @@ Entrée en vigueur
 21 janvier
 4 octobre
 10 février
+29 juin
 17 mars
 16 mai
 28 juin
 16 novembre
 5 juin
 28 mai
+23 janvier
 30 mai
 7 janvier
 8 novembre
@@ -992,15 +1034,6 @@ Entrée en vigueur
 4 décembre
 14 décembre
 
-2005
-1992
-1994
-1982
-2007
-2000
-2001
-1993
-1978
 2001
 1986
 2011
@@ -1011,12 +1044,14 @@ Entrée en vigueur
 1986
 2011
 1998
+2012
 1995
 1978
 2001
 1980
 1982
 1986
+2015
 1984
 1999
 1984
@@ -1030,30 +1065,32 @@ Entrée en vigueur
 1979
 1990
 
-Consultations tripartites destinées à promouvoir la mise en oeuvre des normes
-internationales du travail
+Réserves et déclarations, voir ci-après.
+Applicable avec modifications.
+Applicable sans modification.
+
+9
 
 0.822.724.4
+
+Protection des travailleurs
 
 Réserves et déclarations
 Australie
 L’Australie déclare que la convention n’est pas applicable aux Iles Norfolk.
+
 Danemark
 Le Danemark déclare que la convention n’est pas applicable aux Iles Féroé et au
 Groenland.
+
 Hong Kong
 En ce qui concerne l’application de l’art. 3 de la convention à la Région administrative spéciale de Hong-Kong: «les employeurs et les travailleurs sont représentés par
 six membres représentant chacune des parties au sein du Conseil consultatif du
 travail. Cinq des représentants employeurs sont librement désignés par leurs associations respectives et cinq des représentants travailleurs sont élus tous les deux ans au
 scrutin secret par les syndicats de travailleurs. Les membres restants sont désignés
 directement par le chef de l’exécutif».
+
 Nouvelle-Zélande
 La Nouvelle-Zélande déclare que la convention n’est pas applicable aux Tokelau.
 
-9
-
-0.822.724.4
-
 10
-
-Protection des travailleurs

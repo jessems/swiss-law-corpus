@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Convenzione n. 144 del 21 giugno 1976 concernente le consultazioni tripartite destinate a promuovere l'attuazione di norme internazionali del lavoro"
 lang: "it"
-version: "2013-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20130109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20130109-it-pdf-a.pdf"
+version: "2015-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20150805/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20150805-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 marzo 20002
 Ratificata dalla Svizzera con strumenti scambiati il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 9 gennaio 2013)
+(Stato 5 agosto 2015)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -46,10 +46,9 @@ promuovere l’attuazione di norme internazionali del lavoro, 1976.
 
 RU 2003 1620; FF 2000 277
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
-Art. 1 cpv. 1 lett. a del DF del 9 mar. 2000 (RU 2003 926)
+Art. 1 cpv. 1 lett. a del DF del 9 mar. 2000 (RU 2003 926).
 3
 RS 0.822.719.7
 4
@@ -108,7 +107,7 @@ lavoro5;
 RS 0.820.1
 
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
-internazionali del lavoro
+internazionali del lavoro. Conv. n. 144
 
 0.822.724.4
 
@@ -201,7 +200,7 @@ emendata.
 RS 0.120
 
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
-internazionali del lavoro
+internazionali del lavoro. Conv. n. 144
 
 0.822.724.4
 
@@ -215,7 +214,7 @@ I testi francese e inglese della presente Convenzione fanno parimenti fede.
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 9 gennaio 20137
+Campo d’applicazione il 5 agosto 20157
 Stati partecipanti
 
 Ratifica
@@ -252,6 +251,7 @@ Hong Kong* a
 Macaob
 Cipro
 Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
@@ -291,6 +291,7 @@ Dominicana, Repubblica
 20 dicembre
 28 giugno
 9 novembre
+6 giugno
 26 novembre
 20 giugno
 15 novembre
@@ -336,6 +337,7 @@ Entrata in vigore
 1999
 1977
 1999
+2014
 1999
 2001
 1999
@@ -375,6 +377,7 @@ Entrata in vigore
 20 dicembre
 28 giugno
 9 novembre
+6 giugno
 26 novembre
 20 giugno
 15 novembre
@@ -414,6 +417,7 @@ Entrata in vigore
 1999
 1978
 2000
+2015
 2000
 2002
 2000
@@ -423,12 +427,12 @@ Entrata in vigore
 2003
 2000
 
-RU 2003 1625, 2005 4447, 2008 33, 2010 3539 e 2013 409.
+RU 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409 e 2015 2735.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
-internazionali del lavoro
+internazionali del lavoro. Conv. n. 144
 
 Stati partecipanti
 
@@ -464,6 +468,7 @@ Grenada
 Guatemala
 Guinea
 Guyana
+Honduras
 India
 Indonesia
 Iraq
@@ -478,7 +483,6 @@ Kuwait
 Laos
 Lesotho
 Lettonia
-Liberia
 
 23 novembre
 25 marzo
@@ -508,6 +512,7 @@ Liberia
 13 giugno
 16 ottobre
 10 gennaio
+12 giugno
 27 febbraio
 17 ottobre
 11 settembre
@@ -522,7 +527,6 @@ Liberia
 29 ottobre
 27 gennaio
 25 luglio
-25 marzo
 
 0.822.724.4
 
@@ -556,6 +560,7 @@ Entrata in vigore
 1989
 1995
 1983 S
+2012
 1978
 1990
 1978
@@ -570,7 +575,6 @@ Entrata in vigore
 2010
 1998
 1994
-2003
 
 23 novembre
 25 marzo
@@ -600,6 +604,7 @@ Entrata in vigore
 13 giugno
 16 ottobre
 10 gennaio
+12 giugno
 27 febbraio
 17 ottobre
 11 settembre
@@ -614,7 +619,6 @@ Entrata in vigore
 29 ottobre
 27 gennaio
 25 luglio
-25 marzo
 
 1980
 1983
@@ -644,6 +648,7 @@ Entrata in vigore
 1990
 1996
 1983
+2013
 1979
 1991
 1979
@@ -658,7 +663,6 @@ Entrata in vigore
 2011
 1999
 1995
-2004
 7
 
 0.822.724.4
@@ -671,12 +675,14 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Liberia
 Lituania
 Macedonia
 Madagascar
 Malawi
 Malaysia
 Mali
+Marocco
 Maurizio
 Messico
 Moldova
@@ -692,12 +698,14 @@ Nuova Zelanda*
 Paesi Bassi
 Aruba
 Pakistan
+Panama
 Perù
 Polonia
 Portogallo
 Regno Unito
 Rep. Centrafricana
 Romania
+Russia
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 San Marino
@@ -709,19 +717,17 @@ Sierra Leone
 Singapore
 Siria
 Slovacchia
+Slovenia
 Spagna
-Sri Lanka
-Stati Uniti
-Commonwealth delle Isole
-Marianne Settentrionalib
-Guamb
 
+25 marzo
 26 settembre
 8 dicembre
 22 aprile
 1° ottobre
 14 giugno
 23 gennaio
+16 maggio
 14 giugno
 28 giugno
 12 agosto
@@ -737,12 +743,14 @@ Guamb
 27 luglio
 6 agosto
 25 ottobre
+11 giugno
 8 novembre
 15 marzo
 9 gennaio
 15 febbraio
 5 giugno
 9 dicembre
+18 dicembre
 12 ottobre
 9 novembre
 23 maggio
@@ -754,16 +762,21 @@ Guamb
 4 ottobre
 28 maggio
 10 febbraio
+29 giugno
 13 febbraio
-17 marzo
-15 giugno
 
+8
+
+Entrata in vigore
+
+2003
 1994
 2005
 1997
 1986
 2002
 2008
+2013
 1994
 1978
 1996
@@ -779,12 +792,14 @@ Guamb
 1978
 1986
 1994
+2015
 2004
 1993
 1981
 1977
 2006
 1992
+2014
 2000
 2010
 1985
@@ -796,16 +811,17 @@ Guamb
 2010
 1985
 1997
+2011
 1984
-1994
-1988
 
+25 marzo
 26 settembre
 8 dicembre
 22 aprile
 1° ottobre
 14 giugno
 23 gennaio
+16 maggio
 14 giugno
 28 giugno
 12 agosto
@@ -821,12 +837,14 @@ Guamb
 27 luglio
 6 agosto
 25 ottobre
+11 giugno
 8 novembre
 15 marzo
 9 gennaio
 16 maggio
 5 giugno
 9 dicembre
+18 dicembre
 12 ottobre
 9 novembre
 23 maggio
@@ -838,16 +856,17 @@ Guamb
 4 ottobre
 28 maggio
 10 febbraio
+29 giugno
 13 febbraio
-17 marzo
-15 giugno
 
+2004
 1995
 2006
 1998
 1987
 2003
 2009
+2014
 1995
 1979
 1997
@@ -863,12 +882,14 @@ Guamb
 1979
 1986
 1995
+2016
 2005
 1994
 1982
 1978
 2007
 1993
+2015
 2001
 2011
 1986
@@ -880,28 +901,11 @@ Guamb
 2011
 1986
 1998
+2012
 1985
-1995
-1989
-
-28 febbraio
-28 febbraio
-
-1989
-1989
-
-15 giugno
-15 giugno
-
-1989
-1989
-
-8
-
-Entrata in vigore
 
 Consultazioni tripartite destinate a promuovere l’attuazione di norme
-internazionali del lavoro
+internazionali del lavoro. Conv. n. 144
 
 0.822.724.4
 
@@ -911,16 +915,22 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Sri Lanka
+Stati Uniti
+Commonwealth delle Isole
+Marianne Settentrionalib
+Guamb
 Isole Vergini americaneb
 Portoricob
 Samoa americaneb
-Territorio sotto tutela delle Isole
-del Pacificob
+Territorio sotto tutela delle
+Isole del Pacificob
 Sudafrica
 Suriname
 Svezia
 Svizzera
 Swaziland
+Tagikistan
 Tanzania
 Togo
 Trinidad e Tobago
@@ -935,6 +945,20 @@ Yemen
 Zambia
 Zimbabwe
 
+17 marzo
+15 giugno
+
+1994
+1988
+
+17 marzo
+15 giugno
+
+1995
+1989
+
+28 febbraio
+28 febbraio
 28 febbraio
 28 febbraio
 28 febbraio
@@ -942,11 +966,17 @@ Zimbabwe
 1989
 1989
 1989
+1989
+1989
 
 15 giugno
 15 giugno
 15 giugno
+15 giugno
+15 giugno
 
+1989
+1989
 1989
 1989
 1989
@@ -957,6 +987,7 @@ Zimbabwe
 16 maggio
 28 giugno
 5 giugno
+23 gennaio
 30 maggio
 8 novembre
 7 giugno
@@ -977,6 +1008,7 @@ Zimbabwe
 1977
 2000
 1981
+2014
 1983
 1983
 1995
@@ -997,6 +1029,7 @@ Zimbabwe
 16 maggio
 28 giugno
 5 giugno
+23 gennaio
 30 maggio
 8 novembre
 7 giugno
@@ -1017,6 +1050,7 @@ Zimbabwe
 1978
 2001
 1982
+2015
 1984
 1984
 1996
@@ -1038,12 +1072,19 @@ b
 Entrata in vigore
 
 Riserve e dichiarazioni, vedi qui appresso.
-Applicabile con modifiche.
-Applicabile senza modifiche.
+Applicabile con mod.
+Applicabile senza mod.
 
 Riserve e dichiarazioni
 Australia
 L’Australia dichiara che la convenzione non si applica alle Isole Norfolk.
+
+9
+
+0.822.724.4
+
+Tutela dei lavoratori
+
 Hong Kong
 Per quanto concerne l’applicazione dell’articolo 3 della convenzione alla Regione
 amministrativa speciale di Hong Kong: «in seno al Consiglio di consultazione del
@@ -1051,12 +1092,6 @@ lavoro (Labour Advisory Board), i datori di lavoro e i lavoratori sono rappresen
 sei membri per parte. Cinque rappresentanti dei datori di lavoro sono scelti liberamente dalle loro organizzazioni rappresentative e cinque rappresentanti dei lavoratori
 sono eletti ogni due anni mediante voto segreto dai sindacati dei lavoratori. I membri
 rimanenti sono scelti direttamente dal capo dell’Esecutivo».
-9
-
-0.822.724.4
-
-Tutela dei lavoratori
-
 Danimarca
 La Danimarca dichiara che la convenzione non si applica alle Isole Färöer e alla
 Groenlandia.
