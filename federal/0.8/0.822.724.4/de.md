@@ -4,8 +4,8 @@ sr: "0.822.724.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/253"
 title: "Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen"
 lang: "de"
-version: "2013-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20130109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20130109-de-pdf-a.pdf"
+version: "2015-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/253/20150805/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-253-20150805-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 9. Januar 2013)
+(Stand am 5. August 2015)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 Die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -91,7 +91,7 @@ Internationalen Arbeitskonferenz und Stellungnahmen der Regierungen zu
 Textentwürfen, die von der Konferenz zu erörtern sind;
 
 Dreigliedrige Beratungen zur Förderung der Durchführung
-internationaler Arbeitsnormen
+internationaler Arbeitsnormen. Übereink. Nr. 144
 
 0.822.724.4
 
@@ -190,7 +190,7 @@ ratifiziert haben.
 SR 0.120
 
 Dreigliedrige Beratungen zur Förderung der Durchführung
-internationaler Arbeitsnormen
+internationaler Arbeitsnormen. Übereink. Nr. 144
 
 0.822.724.4
 
@@ -206,7 +206,7 @@ gleicher Weise massgebend.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 9. Januar 20137
+Geltungsbereich am 5. August 20157
 Vertragsstaaten
 
 Ratifikation
@@ -394,14 +394,14 @@ Estland
 
 6
 
-AS 2003 1620, 2005 4447, 2008 33, 2010 3539 und 2013 409.
+AS 2003 1620, 2005 4447, 2008 33, 2010 3539, 2013 409 und 2015 2735.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 0.822.724.4
 
 Dreigliedrige Beratungen zur Förderung der Durchführung
-internationaler Arbeitsnormen
+internationaler Arbeitsnormen. Übereink. Nr. 144
 
 Vertragsstaaten
 
@@ -427,6 +427,7 @@ Griechenland
 Guatemala
 Guinea
 Guyana
+Honduras
 Indien
 Indonesien
 Irak
@@ -442,6 +443,7 @@ Kasachstan
 Kenia
 Kirgisistan
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
@@ -451,8 +453,6 @@ Lesotho
 Lettland
 Liberia
 Litauen
-Madagaskar
-Malawi
 
 18. Mai
 1998
@@ -487,6 +487,8 @@ Malawi
 1995
 10. Januar
 1983 N
+12. Juni
+2012
 27. Februar
 1978
 17. Oktober
@@ -514,6 +516,8 @@ Malawi
 12. Januar
 2007
 9. November 1999
+6. Juni
+2014
 26. November 1999
 20. Juni
 2001
@@ -529,10 +533,6 @@ Malawi
 25. März
 2003
 26. September 1994
-22. April
-1997
-1. Oktober
-1986
 
 18. Mai
 1999
@@ -567,6 +567,8 @@ Malawi
 1996
 10. Januar
 1983
+12. Juni
+2013
 27. Februar
 1979
 17. Oktober
@@ -594,6 +596,8 @@ Malawi
 12. Januar
 2008
 9. November 2000
+6. Juni
+2015
 26. November 2000
 20. Juni
 2002
@@ -609,10 +613,6 @@ Malawi
 25. März
 2004
 26. September 1995
-22. April
-1998
-1. Oktober
-1987
 7
 
 0.822.724.4
@@ -626,8 +626,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Madagaskar
+Malawi
 Malaysia
 Mali
+Marokko
 Mauritius
 Mazedonien
 Mexiko
@@ -645,11 +648,13 @@ Nigeria
 Norwegen
 Österreich
 Pakistan
+Panama
 Peru
 Philippinen
 Polen
 Portugal
 Rumänien
+Russland
 Sambia
 San Marino
 São Tomé und Príncipe
@@ -662,19 +667,20 @@ Sierra Leone
 Simbabwe
 Singapur
 Slowakei
+Slowenien
 Spanien
 Sri Lanka
-St. Kitts und Nevis
-St. Vincent und die Grenadinen
-Südafrika
-Suriname
-Swasiland
-Syrien
 
+22. April
+1997
+1. Oktober
+1986
 14. Juni
 2002
 23. Januar
 2008
+16. Mai
+2013
 14. Juni
 1994
 8. Dezember 2005
@@ -707,6 +713,8 @@ Syrien
 1979
 25. Oktober
 1994
+11. Juni
+2015
 8. November 2004
 10. Juni
 1991
@@ -715,6 +723,7 @@ Syrien
 9. Januar
 1981
 9. Dezember 1992
+18. Dezember 2014
 4. Dezember 1978
 23. Mai
 1985
@@ -736,25 +745,23 @@ Syrien
 2010
 10. Februar
 1997
+29. Juni
+2011
 13. Februar
 1984
 17. März
 1994
-12. Oktober
-2000
-9. November 2010
-18. Februar
-2003
-16. November 1979
-5. Juni
-1981
-28. Mai
-1985
 
+22. April
+1998
+1. Oktober
+1987
 14. Juni
 2003
 23. Januar
 2009
+16. Mai
+2014
 14. Juni
 1995
 8. Dezember 2006
@@ -787,6 +794,8 @@ Syrien
 1980
 25. Oktober
 1995
+11. Juni
+2016
 8. November 2005
 10. Juni
 1992
@@ -795,6 +804,7 @@ Syrien
 9. Januar
 1982
 9. Dezember 1993
+18. Dezember 2015
 4. Dezember 1979
 23. Mai
 1986
@@ -816,27 +826,19 @@ Syrien
 2011
 10. Februar
 1998
+29. Juni
+2012
 13. Februar
 1985
 17. März
 1995
-12. Oktober
-2001
-9. November 2011
-18. Februar
-2004
-16. November 1980
-5. Juni
-1982
-28. Mai
-1986
 
 8
 
 0.822.724.4
 
 Dreigliedrige Beratungen zur Förderung der Durchführung
-internationaler Arbeitsnormen
+internationaler Arbeitsnormen. Übereink. Nr. 144
 
 Vertragsstaaten
 
@@ -845,6 +847,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Kitts und Nevis
+St. Vincent und die Grenadinen
+Südafrika
+Suriname
+Swasiland
+Syrien
+Tadschikistan
 Tansania
 Togo
 Trinidad und Tobago
@@ -869,6 +878,18 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+12. Oktober
+2000
+9. November 2010
+18. Februar
+2003
+16. November 1979
+5. Juni
+1981
+28. Mai
+1985
+23. Januar
+2014
 30. Mai
 1983
 8. November 1983
@@ -897,6 +918,18 @@ Zypern
 28. Februar
 1989
 
+12. Oktober
+2001
+9. November 2011
+18. Februar
+2004
+16. November 1980
+5. Juni
+1982
+28. Mai
+1986
+23. Januar
+2015
 30. Mai
 1984
 8. November 1984
@@ -965,28 +998,25 @@ Zypern
 2007
 1978
 
-*
-a
-b
-
-Vorbehalte und Erklärungen siehe hiernach.
-Anwendung mit Änderungen.
-Anwendung ohne Änderungen.
+* Vorbehalte und Erklärungen siehe hiernach.
+a Anwendung mit Änderungen.
+b Anwendung ohne Änderungen.
 
 Vorbehalte und Erklärungen
 Australien
 Australien erklärt, dass das Abkommen auf die Norfolkinsel nicht anwendbar ist.
-Dänemark
-Dänemark erklärt, dass das Abkommen auf die Färöer-Inseln und Grönland nicht anwendbar ist.
-Hongkong
-In Anwendung des Artikels 3 des Abkommens betreffend Hongkong die Besondere
-Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs Mit9
+
+9
 
 0.822.724.4
 
 Arbeitnehmerschutz
 
-gliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf der
+Dänemark
+Dänemark erklärt, dass das Abkommen auf die Färöer-Inseln und Grönland nicht anwendbar ist.
+Hongkong
+In Anwendung des Artikels 3 des Abkommens betreffend Hongkong die Besondere
+Verwaltungsregion (SAR): «während Arbeitgeber und Arbeitnehmer mit sechs Mitgliedern auf jeder Seite im Labour Advisory Board vertreten sind werden Fünf der
 Arbeitgebervertreter von ihren jeweiligen Verbänden frei benannt und Fünf der
 Arbeitnehmervertreter alle zwei Jahre von den Arbeitnehmergewerkschaften in geheimer Wahl bestimmt. Die restlichen Mitglieder werden vom Gouverneur unmittelbar benannt».
 Neuseeland
