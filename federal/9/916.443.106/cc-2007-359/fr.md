@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150804-fr-pdf-a.pdf"
+version: "2015-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150807/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150807-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 4 août 2015)
+du 16 mai 2007 (Etat le 7 août 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -219,12 +219,15 @@ Catégorie
 
 Texte législatif de l’UE
 
-1. artiodactyles, périssodactyles (sans équidés) et
-proboscidiens vivants;
-viandes fraîches provenant
-d’artiodactyles, de périssodactyles, d’équidés et de
-proboscidiens; abeilles et
-bourdons
+1. artiodactyles,
+périssodactyles (sans
+équidés) et proboscidiens
+vivants; viandes fraîches
+provenant d’artiodactyles,
+de périssodactyles,
+d’équidés et de
+proboscidiens; abeilles
+et bourdons
 
 Règlement (UE) no 206/2010 de la Commission du
 12 mars 2010 établissant des listes des pays tiers, territoires ou
@@ -245,8 +248,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2014/355/UE, JO L 175 du 14.6.2014, p. 32.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1338, JO L 206 du 1.8.2015, p. 69.
 
 20
 
@@ -269,8 +272,8 @@ du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 201
 17 fév. 2015 (RO 2015 633), du 26 fév. 2015 (RO 2015 725), du 13 mars 2015
 (RO 2015 931), du 13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO 2015 1141), du
 22 avr. 2015 (RO 2015 1211), du 18 juin 2015 (RO 2015 2069), du 8 juil. 2015
-(RO 2015 2405), du 29 juil. 2015 (RO 2015 2637) et du 31 juil. 2015, en vigueur depuis
-le 4 août 2015 (RO 2015 2703).
+(RO 2015 2405), du 29 juil. 2015 (RO 2015 2637), du 31 juil. 2015 (RO 2015 2703) et du
+5 août 2015, en vigueur depuis le 7 août 2015 (RO 2015 2707).
 
 O sur les contrôles OITE
 
@@ -301,8 +304,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2014/891/UE, JO L 353 du 10.12.2014, p. 17.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1338, JO L 206 du 1.8.2015, p. 69.
 
 3. équidés; sperme, ovules et
 embryons de l’espèce équine
@@ -330,16 +333,18 @@ ovoproduits
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou
 compartiments en provenance desquels les volailles et les
-produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de
-certification vétérinaire, JO L 226 du 23.8.2008, p. 1;
+produits de volailles peuvent être importés dans la
+Communauté et transiter par celle-ci ainsi que les règles en
+matière de certification vétérinaire, JO L 226 du 23.8.2008,
+p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
 2015/1220, JO L 197 du 25.7.2015, p. 1.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2014/891/UE, JO L 353 du 10.12.2014, p. 17.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1338, JO L 206 du 1.8.2015, p. 69.
 
 5. embryons d’animaux de
 l’espèce bovine
@@ -422,17 +427,18 @@ l’exclusion des ongulés)
 Règlement (CE) no 119/2009 de la Commission du
 9 février 2009 établissant une liste de pays tiers, ou de parties
 de pays tiers, pour l’importation dans la Communauté ou le
-transit par celle-ci de viandes de léporidés sauvages, de certains mammifères terrestres sauvages et de lapins d’élevage,
+transit par celle-ci de viandes de léporidés sauvages, de
+certains mammifères terrestres sauvages et de lapins d’élevage,
 ainsi que les exigences applicables à la certification vétérinaire,
 JO L 39 du 10.2.2009, p. 12;
-modifié en dernier lieu par le règlement d’exécution
-(UE) no 191/2013, JO L 62 du 6.3.2013, p. 22.
+modifié par le règlement d’exécution (UE) no 191/2013,
+JO L 62 du 6.3.2013, p. 22.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2014/891/UE, JO L 353 du 10.12.2014, p. 17.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1338, JO L 206 du 1.8.2015, p. 69.
 
 6
 
@@ -446,7 +452,8 @@ gelée royale destinés à la
 consommation humaine
 
 Décision 2003/812/CE de la Commission du
-17 novembre 2003 établissant des listes de pays tiers en provenance desquels les Etats membres doivent autoriser
+17 novembre 2003 établissant des listes de pays tiers en
+provenance desquels les Etats membres doivent autoriser
 l’importation de certains produits destinés à la consommation
 humaine visés par la directive 92/118/CEE du Conseil,
 JO L 305 du 22.11.2003, p. 17;
@@ -456,8 +463,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2014/891/UE, JO L 353 du 10.12.2014, p. 17.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1338, JO L 206 du 1.8.2015, p. 69.
 
 13. sous-produits animaux
 
@@ -506,13 +513,14 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2014/891/UE, JO L 353 du 10.12.2014, p. 17.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1338, JO L 206 du 1.8.2015, p. 69.
 
 15. poissons, mollusques,
 crustacés d’aquaculture,
 produits de ces animaux et
-animaux aquatiques ornementaux
+animaux aquatiques
+ornementaux
 
 Règlement (CE) no 1251/2008 de la Commission du
 12 décembre 2008 portant application de la directive
@@ -521,7 +529,7 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
-modifié en dernier lieu par le règlement d’exécution(UE)
+modifié en dernier lieu par le règlement d’exécution (UE)
 no 25/2014, JO L 9 du 14.1.2014, p. 5.
 Décision 2008/946/CE de la Commission du
 12 décembre 2008 portant application de la directive
@@ -532,8 +540,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution
-2014/891/UE, JO L 353 du 10.12.2014, p. 17.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1338, JO L 206 du 1.8.2015, p. 69.
 
 16. produits de la pêche,
 mollusques bivalves, échinodermes, tuniciers, gastéropodes marins destinés à
