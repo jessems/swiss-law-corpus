@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150804/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150804-it-pdf-a.pdf"
+version: "2015-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150807/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150807-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 4 agosto 2015)
+del 16 maggio 2007 (Stato 7 agosto 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -216,11 +216,12 @@ Categoria
 Testo normativo dell’UE
 
 1. artiodattili, perissodattili
-(senza equidae) e proboscidati; carni fresche di animali
-dell’ordine artiodattili,
-perissodattili e proboscidati
-e della famiglia equidae; api
-e bombi
+(senza equidae) e
+proboscidati; carni fresche
+di animali dell’ordine
+artiodattili, perissodattili e
+proboscidati e della famiglia
+equidae; api e bombi
 
 Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
@@ -230,17 +231,17 @@ modificato da ultimo dal regolamento di esecuzione (UE)
 2015/604, GU L 100 del 17.4.2015, pag. 60.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una
-delle loro regioni sulla base del loro rischio di BSE, GU L 172
-del 30.6.2007, pag. 84;
+alla BSE di uno Stato membro, di un paese terzo o di una delle
+loro regioni sulla base del loro rischio di BSE, GU L 172 del
+30.6.2007, pag. 84;
 modificata da ultimo dalla decisione di esecuzione
 2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata da ultimo dalla decisione di esecuzione
-2014/355/UE, GU L 175 del 14.6.2014, pag. 32.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1338, GU L 206 del 1.8.2015, pag. 69.
 
 20
 
@@ -263,7 +264,8 @@ feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2
 633), del 26 feb. 2015 (RU 2015 725), del 13 mar. 2015 (RU 2015 931), del 13 apr. 2015
 (RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211), del
 18 giu. 2015 (RU 2015 2069), dell’8 lug. 2015 (RU 2015 2405), del 29 lug. 2015 (RU
-2015 2637) e del 31 lug. 2015, in vigore dal 4 ago. 2015 (RU 2015 2703).
+2015 2637), del 31 lug. 2015, in vigore dal 4 ago. 2015 (RU 2015 2703) e del 5 ago.
+2015, in vigore dal 7 ago. 2015 (RU 2015 2707).
 
 916.443.106
 
@@ -278,12 +280,11 @@ stomaci, vesciche e intestini
 trattati destinati al consumo
 umano
 
-Decisione 2007/777/CE della Commissione del
-29 novembre 2007, che definisce le condizioni sanitarie e di
-polizia sanitaria nonché i modelli dei certificati per le importazioni da paesi terzi di prodotti a base di carne e stomaci,
-vesciche e intestini trattati destinati al consumo umano e
-abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
-pag. 49;
+Decisione 2007/777/CE della Commissione del 29 novembre 2007, che definisce le condizioni sanitarie e di polizia
+sanitaria nonché i modelli dei certificati per le importazioni da
+paesi terzi di prodotti a base di carne e stomaci, vesciche e
+intestini trattati destinati al consumo umano e abroga la
+decisione 2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
 modificata da ultimo dalla decisione di esecuzione (UE)
 2015/911, GU L 148 del 13.6.2015, pag. 25.
 Decisione 2007/453/CE della Commissione, del
@@ -297,8 +298,8 @@ Decisione 2011/163/UE della Commissione, del 16 marzo
 2011, relativa all’approvazione dei piani presentati da paesi
 terzi a norma dell’articolo 29 della direttiva 96/23/CE del
 Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata da ultimo dalla decisione di esecuzione
-2014/891/UE, GU L 353 del 10.12.2014, pag. 17.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1338, GU L 206 del 1.8.2015, pag. 69.
 
 3. equidi; sperma, ovuli ed
 embrioni della specie equina
@@ -323,17 +324,18 @@ ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
-territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base
-di pollame e che definisce le condizioni di certificazione
+territori, zone o compartimenti da cui sono consentiti le
+importazioni e il transito nella Comunità di pollame e prodotti
+a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
 2015/1220, GU L 197 del 25.7.2015, pag. 1.
-Decisione 2011/163/UE della Commissione, del 16 marzo
-2011, relativa all’approvazione dei piani presentati da paesi
-terzi a norma dell’articolo 29 della direttiva 96/23/CE del
-Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata da ultimo dalla decisione di esecuzione
-2014/891/UE, GU L 353 del 10.12.2014, pag. 17.
+Decisione 2011/163/UE della Commissione, del
+16 marzo 2011, relativa all’approvazione dei piani presentati
+da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
+del Consiglio, GU L 70 del 17.3.2011, pag. 40;
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1338, GU L 206 del 1.8.2015, pag. 69.
 
 5
 
@@ -430,14 +432,14 @@ fini dell’importazione nella Comunità, o del transito sul suo
 territorio, della carne dei leporidi selvatici, di alcuni mammiferi
 terrestri selvatici e dei conigli d’allevamento, GU L 39 del
 10.2.2009, pag. 12;
-modificato da ultimo dal regolamento di esecuzione
+modificato dal regolamento di esecuzione
 (UE) n. 191/2013, GU L 62 del 6.3.2013, pag. 22.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata da ultimo dalla decisione di esecuzione
-2014/891/UE, GU L 353 del 10.12.2014, pag. 17.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1338, GU L 206 del 1.8.2015, pag. 69.
 
 12. lumache, cosce di rana,
 gelatina, miele e pappa reale
@@ -445,16 +447,18 @@ destinati al consumo umano
 
 Decisione 2003/812/CE della Commissione, del
 17 novembre 2003, che stabilisce elenchi di Paesi terzi dai
-quali gli Stati membri autorizzano l’importazione di determinati prodotti destinati al consumo umano disciplinati dalla direttiva 92/118/CEE del Consiglio, GU L 305 del 22.11.2003,
-pag. 17;
+quali gli Stati membri autorizzano l’importazione di
+determinati prodotti destinati al consumo umano disciplinati
+dalla direttiva 92/118/CEE del Consiglio, GU L 305 del
+22.11.2003, pag. 17;
 modificata da ultimo dalla decisione 2006/696/CE, GU L 295
 del 25.10.2006, pag. 1.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata da ultimo dalla decisione di esecuzione
-2014/891/UE, GU L 353 del 10.12.2014, pag. 17.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1338, GU L 206 del 1.8.2015, pag. 69.
 
 13. sottoprodotti di origine
 animale
@@ -507,29 +511,34 @@ Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata da ultimo dalla decisione di esecuzione
-2014/891/UE, GU L 353 del 10.12.2014, pag. 17.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1338, GU L 206 del 1.8.2015, pag. 69.
 
-15. pesci, molluschi, crostacei d’acquacoltura, prodotti
-di questi animali e animali
-acquatici ornamentali
+15. pesci, molluschi,
+crostacei d’acquacoltura,
+prodotti di questi animali e
+animali acquatici
+ornamentali
 
 Regolamento (CE) n. 1251/2008 della Commissione, del
-12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e
+12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le
+certificazioni necessarie per l’immissione sul mercato e
 l’importazione nella Comunità di animali d’acquacoltura e i
 relativi prodotti e che stabilisce un elenco di specie vettrici,
 GU L 337 del 16.12.2008, pag. 41;
 modificato da ultimo dal regolamento di esecuzione (UE)
 n. 25/2014, GU L 9 del 14.1.2014, pag. 5.
 Decisione 2008/946/CE della Commissione, del
-12 dicembre 2008, recante modalità di applicazione della direttiva 2006/88/CE del Consiglio per quanto riguarda le prescrizioni in materia di quarantena degli animali d’acquacoltura,
-versione della GU L 337 del 16.12.2008, pag. 94.
+12 dicembre 2008, recante modalità di applicazione della direttiva 2006/88/CE del Consiglio per quanto riguarda le
+prescrizioni in materia di quarantena degli animali
+d’acquacoltura, versione della GU L 337 del 16.12.2008,
+pag. 94.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
 del Consiglio, GU L 70 del 17.3.2011, pag. 40;
-modificata da ultimo dalla decisione di esecuzione
-2014/891/UE, GU L 353 del 10.12.2014, pag. 17.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1338, GU L 206 del 1.8.2015, pag. 69.
 
 16. prodotti della pesca,
 molluschi bivalvi, echinodermi, tunicati e gasteropodi
