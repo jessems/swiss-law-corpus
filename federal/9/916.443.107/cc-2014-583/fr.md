@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordonnance de lOSAV du 21 octobre 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2015-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150723/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150723-fr-pdf-a.pdf"
+version: "2015-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150808-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir la propagation
 de la peste porcine africaine présente dans certains
 Etats membres de l’Union européenne
-du 21 octobre 2014 (Etat le 23 juillet 2015)
+du 21 octobre 2014 (Etat le 6 août 2015)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -59,7 +59,8 @@ RS 916.40
 RS 916.443.10
 3
 Décision d’exécution 2014/709/UE de la Commission du 9 oct. 2014 concernant des
-mesures zoosanitaires de lutte contre la peste porcine africaine dans certains Etats membres et abrogeant la décision d’exécution 2014/178/UE, version du JO L 295 du
+mesures zoosanitaires de lutte contre la peste porcine africaine dans certains Etats
+membres et abrogeant la décision d’exécution 2014/178/UE, version du JO L 295 du
 11.10.2014, p. 63.
 
 1
@@ -176,8 +177,8 @@ Etats membres et zones concernés
 1
 1.1
 
-Risque découlant d’une proximité relative avec la population de
-porcs sauvages contaminés par la peste porcine africaine
+Risque découlant d’une proximité relative avec la population
+de porcs sauvages contaminés par la peste porcine africaine
 Estonie
 
 Les zones suivantes en Estonie:
@@ -187,27 +188,7 @@ Les zones suivantes en Estonie:
 
 4
 
-la ville (linn) de Kunda;
-
-–
-
-la ville de Paide;
-
-–
-
-la ville de Tartu;
-
-–
-
-la ville de Võru;
-
-–
-
-le comté (maakond) de Jõgeva;
-
-–
-
-le comté de Põlvamaa;
+le comté (maakond) de Harjumaa;
 
 –
 
@@ -215,23 +196,11 @@ la commune (vald) d’Alatskivi;
 
 –
 
-la commune d’Albu;
-
-–
-
-la commune d’Ambla;
-
-–
-
-la commune d’Anija;
-
-–
-
 la commune d’Are;
 
 –
 
-la commune de Häädemeeste;
+la commune d’Elva;
 
 –
 
@@ -243,11 +212,7 @@ la commune de Halinga;
 
 –
 
-la commune d’Imavere;
-
-–
-
-la commune de Järva-Jaani;
+la commune de Haljala;
 
 –
 
@@ -255,7 +220,15 @@ la commune de Järvakandi;
 
 –
 
+la commune de Jõgeva;
+
+–
+
 la commune de Juuru;
+
+–
+
+la commune de Kadrina;
 
 –
 
@@ -267,7 +240,7 @@ la commune de Kambja;
 
 –
 
-la commune de Kareda;
+la commune de Kasepää;
 
 –
 
@@ -275,45 +248,11 @@ la commune de Kehtna;
 
 –
 
-la commune de Koeru;
-
-–
-
 la commune de Kohila;
-
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 21 juil. 2015, en vigueur depuis le
-23 juil. 2015 (RO 2015 2543).
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
-–
-
-la commune de Koigi;
-
-–
-
-la commune de Kõpu;
-
-–
-
-la commune de Kose;
-
-–
-
-la commune de Kõue;
 
 –
 
 la commune de Laekvere;
-
-–
-
-la commune de Laeva;
-
-–
-
-la commune de Lasva;
 
 –
 
@@ -333,19 +272,29 @@ la commune de Meeksi;
 
 –
 
-la commune de Meremäe;
-
-–
-
 la commune de Nõo;
 
 –
 
-la commune de Paide;
+la commune de Paikuse;
 
 –
 
-la commune de Paikuse;
+la commune de Pajusi;
+
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 6 août 2015, en vigueur depuis le
+8 août 2015 (RO 2015 2711).
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
+–
+
+la commune de Pala;
+
+–
+
+la commune de Palamuse;
 
 –
 
@@ -365,19 +314,23 @@ la commune de Raikküla;
 
 –
 
+la commune de Rakvere;
+
+–
+
 la commune de Rapla;
 
 –
 
-la commune de Roosna-Alliku;
-
-–
-
-la commune de Saarde;
+la commune de Saare;
 
 –
 
 la commune de Sauga;
+
+–
+
+la commune de Sindi;
 
 –
 
@@ -389,19 +342,19 @@ la commune de Surju;
 
 –
 
+la commune de Tabivere;
+
+–
+
 la commune de Tahkuranna;
 
 –
 
-la commune de Tähtvere;
+la commune de Tapa;
 
 –
 
 la commune de Tartu;
-
-–
-
-la commune de Türi;
 
 –
 
@@ -413,28 +366,23 @@ la commune de Tori;
 
 –
 
-la commune d’Ülenurme;
+la commune de Torma;
 
 –
 
-la commune de Väätsa;
+la commune d’Ülenurme;
 
-916.443.107
-
-5
-
-916.443.107
 –
 
 la commune de Vara;
 
 –
 
-la commune de Vastseliina;
+la commune de Vigala;
 
 –
 
-la commune de Vigala;
+la commune de Vihula;
 
 –
 
@@ -450,7 +398,33 @@ la commune de Võnnu;
 
 –
 
-la commune de Võru.
+la ville (linn) de Jõgeva;
+
+–
+
+la ville de Kallaste;
+
+–
+
+la ville de Kunda;
+
+–
+
+la ville de Mustvee;
+
+–
+
+la ville de Rakvere;
+
+–
+
+la ville de Tartu.
+
+916.443.107
+
+5
+
+916.443.107
 
 1.2
 
@@ -464,136 +438,133 @@ Les zones suivantes en Lettonie:
 
 –
 
-dans l’arrondissement (novads) d’Alūksne, les communes (pagasti) d’Ilzene,
-de Zeltiņi, de Kalncempji, d’Anna, de Maliena, de Jaunanna, de Mālupe et
-de Liepna;
+dans la municipalité (novads) d’Alūksne, les communes rurales (pagasti)
+d’Ilzene, de Zeltiņi, de Kalncempji, d’Anna, de Maliena, de Jaunanna, de
+Mālupe et de Liepna;
 
 –
 
-dans l’arrondissement d’Ape, la commune de Vireši;
+dans la municipalité d’Ape, la commune rurale de Vireši;
 
 –
 
-dans l’arrondissement de Krimuldas, la commune de Krimuldas;
+dans la municipalité de Krimulda, la commune rurale de Krimulda;
 
 –
 
-l’arrondissement d’Aizkraukle;
+dans la municipalité de Priekuļi, les communes rurales de Priekuļi et de
+Veselava;
 
 –
 
-l’arrondissement d’Amata;
+dans la municipalité de Smiltene, les communes rurales de Branti, de Launkalne, de Variņi und de Palsmane;
 
 –
 
-l’arrondissement de Baltinava;
+dans la municipalité de Vecpiebalga, la commune rurale de Dzērbene;
 
 –
 
-l’arrondissement de Balvi;
+la municipalité d’Aizkraukle;
 
 –
 
-l’arrondissement de Cēsis;
+la municipalité d’Amata;
 
 –
 
-l’arrondissement de Gulbene;
+la municipalité de Baltinava;
 
 –
 
-l’arrondissement d’Ikšķile;
+la municipalité de Balvi;
 
 –
 
-l’arrondissement d’Inčukalns;
+la municipalité de Cēsis;
 
 –
 
-l’arrondissement de Jaunjelgava;
+la municipalité de Gulbene;
 
 –
 
-l’arrondissement de Jaunpiepalga;
+la municipalité d’Ikšķile;
 
 –
 
-l’arrondissement de Ķegums;
+la municipalité d’Inčukalns;
 
 –
 
-l’arrondissement de Lielvārde;
+la municipalité de Jaunjelgava;
 
 –
 
-l’arrondissement de Līgatne;
+la municipalité de Ķegums;
 
 –
 
-l’arrondissement de Mālpils;
+la municipalité de Lielvārde;
 
 –
 
-l’arrondissement de Nereta;
+la municipalité de Līgatne;
 
 –
 
-l’arrondissement d’Ogre;
+la municipalité de Mālpils;
 
 –
 
-l’arrondissement de Priekuļi;
+la municipalité de Nereta;
 
 –
 
-l’arrondissement de Rauna;
+la municipalité d’Ogre;
 
 –
 
-l’arrondissement de Ropaži;
+la municipalité de Rauna;
+
+–
+
+la municipalité de Ropaži;
+
+–
+
+la municipalité de Rugāji;
+
+–
+
+la municipalité de Sala;
+
+–
+
+la municipalité de Sēja;
+
+–
+
+la municipalité de Sigulda;
+
+–
+
+la municipalité de Skrīveri;
+
+–
+
+la municipalité de Vecumnieki;
 
 Mesures destinées à prévenir la propagation de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
-l’arrondissement de Rugāji;
+la municipalité de Viesīte;
 
 –
 
-l’arrondissement de Sala;
-
-–
-
-l’arrondissement de Sēja;
-
-–
-
-l’arrondissement de Sigulda;
-
-–
-
-l’arrondissement de Skrīveri;
-
-–
-
-l’arrondissement de Smiltene;
-
-–
-
-l’arrondissement de Vecpiebalga;
-
-–
-
-l’arrondissement de Vecumnieki;
-
-–
-
-l’arrondissement de Viesīte;
-
-–
-
-l’arrondissement de Viļaka.
+la municipalité de Viļaka.
 
 1.3
 
@@ -656,10 +627,6 @@ la municipalité de Marijampolė.
 Pologne
 
 Les zones suivantes en Pologne, situées dans la voïvodie de Podlachie:
-
-7
-
-916.443.107
 –
 
 dans le district (powiat) d’Augustów, les communes (gminy) d’Augustów,
@@ -683,6 +650,11 @@ ville d’Hajnówka, de Dubicze Cerkiewne, de Kleszczele et de Czeremcha;
 
 dans le district de Siemiatycze, les communes de Grodzisk, de Dziadkowice
 et de Milejczyce;
+7
+
+916.443.107
+
+Production agricole
 
 –
 
@@ -733,27 +705,30 @@ Les zones suivantes en Estonie:
 
 8
 
-Production agricole
-
-–
-
-la ville (linn) de Vändra;
-
-–
-
-la ville de Viljandi;
-
-–
-
-la ville de Võhma;
-
 –
 
 le comté (maakond) d’Ida-Virumaa;
 
 –
 
-le comté de Valgamaa;
+le comté de Järvamaa;
+
+–
+
+le comté de Põlvamaa;
+
+–
+
+la partie de la commune (vald) de Suure-Jaani située à l’ouest de la route
+no 49;
+
+–
+
+la partie de la commune de Viiratsi située à l’ouest de la ligne définie par la
+partie occidentale de la route no 92 jusqu’au croisement avec la route no 155,
+puis de la route no 155 jusqu’au croisement avec la route no 24156, puis de
+la route no 24156 jusqu’à la traversée de la rivière Verilaske et enfin de la
+rivière Verilaske à la frontière méridionale de la commune;
 
 –
 
@@ -761,10 +736,7 @@ la commune (vald) d’Abja;
 
 –
 
-la commune d’Antsla;
-
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
+la commune de Häädemeeste;
 
 –
 
@@ -784,15 +756,18 @@ la commune de Käru;
 
 –
 
-la commune de Kolga-Jaani;
+la commune de Kõpu;
 
 –
 
-la commune de Konguta;
+la commune de Lasva;
 
 –
 
-la commune de Kõo;
+la commune de Meremäe;
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
@@ -800,55 +775,19 @@ la commune de Misso;
 
 –
 
-la commune de Mõniste;
-
-–
-
-la commune de Paistu;
-
-–
-
 la commune de Pärsti;
 
 –
 
-la commune de Puhja;
+la commune de Rakke;
 
 –
 
-la commune de Rannu;
+la commune de Saarde;
 
 –
 
-la commune de Rõngu;
-
-–
-
-la commune de Rõuge;
-
-–
-
-la commune de Saarepeedi;
-
-–
-
-la commune de Sõmerpalu;
-
-–
-
-la commune de Suure-Jaani;
-
-–
-
-la commune de Tarvastu;
-
-–
-
-la commune de Türi;
-
-–
-
-la commune d’Urvaste;
+la commune de Tamsalu;
 
 –
 
@@ -856,11 +795,27 @@ la commune de Vändra;
 
 –
 
-la commune de Varstu;
+la commune de Väike-Maarja;
 
 –
 
-la commune de Viiratsi.
+la commune de Vastseliina;
+
+–
+
+la commune de Võru;
+
+–
+
+la ville (linn) de Vändra;
+
+–
+
+la ville de Viljandi;
+
+–
+
+la ville de Võru.
 
 2.2
 
@@ -871,91 +826,108 @@ Lettonie
 Les zones suivantes en Lettonie:
 –
 
-dans l’arrondissement (novads) d’Alūksne, les communes (pagasti) de
+dans la municipalité (novads) d’Alūksne, les communes (pagasti) de
 Veclaicene, de Jaunlaicene, de Ziemeri, d’Alsviķi, de Mārkalne, de Jaunalūksne et de Pededze;
 
 –
 
-dans l’arrondissement d’Ape, les communes de Gaujiena, de Trapene et
+dans la municipalité d’Ape, les communes de Gaujiena, de Trapene et
 d’Ape;
 
 –
 
-dans l’arrondissement de Krimulda, la commune de Lēdurga;
+dans la municipalité de Krimulda, la commune rurale de Lēdurga;
 
 –
 
-l’arrondissement d’Aknīste;
+dans la municipalité de Priekuļi, les communes rurales de Liepa et de Mārsnēni;
+
+–
+
+dans la municipalité de Smiltene, les communes rurales de Blome, de Smiltene, de Bilska, de Grundzāle et de Smiltene;
+
+–
+
+dans la municipalité de Vecpiebalga, les communes rurales de Kaive, de
+Ineši, de Vecpiebalga et de Tauren;
+
+–
+
+la municipalité d’Aknīste;
+
+–
+
+la municipalité d’Aloja;
+
+–
+
+la municipalité de Cesvaine;
+
+–
+
+la municipalité d’Ērgļi;
+
+–
+
+la municipalité d’Ilūkste;
+
+–
+
+la municipalité de Jaunpiebalga;
+
+–
+
+la municipalité de Jēkabpils;
+
+–
+
+la municipalité de Kocēni;
 9
 
 916.443.107
 –
 
-l’arrondissement d’Aloja;
+la municipalité de Koknese;
 
 –
 
-l’arrondissement de Cesvaine;
+la municipalité de Krustpils;
 
 –
 
-l’arrondissement d’Ērgļi;
+la municipalité de Limbaži;
 
 –
 
-l’arrondissement d’Ilūkste;
+la municipalité de Līvāni;
 
 –
 
-l’arrondissement de Jēkabpils;
+la municipalité de Lubāna;
 
 –
 
-l’arrondissement de Kocēni;
+la municipalité de Madona;
 
 –
 
-l’arrondissement de Koknese;
+la municipalité de Mazsalaca;
 
 –
 
-l’arrondissement de Krustpils;
+la municipalité de Pārgauja;
 
 –
 
-l’arrondissement de Limbaži;
+la municipalité de Pļaviņi;
 
 –
 
-l’arrondissement de Līvāni;
+la municipalité de Salacgrīva;
 
 –
 
-l’arrondissement de Lubāna;
-
-–
-
-l’arrondissement de Madona;
-
-–
-
-l’arrondissement de Mazsalaca;
-
-–
-
-l’arrondissement de Pārgauja;
-
-–
-
-l’arrondissement de Pļaviņi;
-
-–
-
-l’arrondissement de Salacgrīva;
-
-–
-
-l’arrondissement de Varakļāni;
+la municipalité de Varakļāni;
 
 –
 
@@ -1007,9 +979,6 @@ la municipalité urbaine de Panevėžys;
 
 la municipalité urbaine de Vilnius;
 
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
 –
 
 la municipalité du district de Biržai;
@@ -1033,6 +1002,9 @@ la municipalité du district de Kėdainiai;
 –
 
 la municipalité du district de Prienai;
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
 
 –
 
@@ -1101,86 +1073,200 @@ Białowieża.
 Risque découlant des exploitations porcines et de la population
 de porcs sauvages contaminées par le virus de la peste porcine
 africaine: zones où la situation épidémiologique est instable
-Lettonie
+Estonie
 
-Les zones suivantes en Lettonie:
+Les zones suivantes en Estonie:
 –
 
-l’arrondissement d’Aglona;
+la région (maakond) de Valgamaa;
 
 –
 
-l’arrondissement de Beverīna;
+la partie de la commune (vald) de Suure-Jaani située à l’est de la route no 49;
+
+–
+
+la partie de la commune de Viiratsi située à l’est de la ligne définie par la
+partie occidentale de la route no 92 jusqu’au croisement avec la route no 155,
+puis de la route no 155 jusqu’au croisement avec la route no 24156, puis de
+la route 24156 jusqu’à la traversée de la rivière Verilaske et enfin de la
+rivière Verilaske à la frontière méridionale de la commune;
+
+–
+
+la commune de Kolga-Jaani;
+
+–
+
+la commune de Kõo;
+
 11
 
 916.443.107
 –
 
-l’arrondissement de Burtnieki;
+la commune de Saarepeedi;
 
 –
 
-l’arrondissement de Ciblai;
+la commune de Paistu;
 
 –
 
-l’arrondissement de Dagda;
+la commune de Tarvastu;
 
 –
 
-l’arrondissement de Daugavpils;
+la commune d’Antsla;
 
 –
 
-l’arrondissement de Kārsava;
+la commune de Konguta;
 
 –
 
-l’arrondissement de Krāslava;
+la commune de Laeva;
 
 –
 
-l’arrondissement de Ludza;
+la commune de Mõniste;
 
 –
 
-l’arrondissement de Naukšēni;
+la commune de Põltsamaa;
 
 –
 
-l’arrondissement de Preiļi;
+la commune de Puhja;
 
 –
 
-l’arrondissement de Rēzekne;
+la commune de Puurmani;
 
 –
 
-l’arrondissement de Riebiņi;
+la commune de Rannu;
 
 –
 
-l’arrondissement de Rūjiena;
+la commune de Rõngu;
 
 –
 
-l’arrondissement de Streņči;
+la commune de Rõuge;
 
 –
 
-l’arrondissement de Valka;
+la commune de Sõmerpalu;
 
 –
 
-l’arrondissement de Vārkava;
+la commune de Tähtvere;
 
 –
 
-l’arrondissement de Viļāni;
+la commune d’Urvaste;
 
 –
 
-l’arrondissement de Zilupes;
+la commune de Varstu;
+
+–
+
+la ville (linn) de Põltsamaa;
+
+–
+
+la ville de Võhma.
+
+3.2
+
+Lettonie
+
+Les zones suivantes en Lettonie:
+
+12
+
+–
+
+la municipalité d’Aglona;
+
+–
+
+la municipalité de Beverīna;
+
+–
+
+la municipalité de Burtnieki;
+
+–
+
+la municipalité de Ciblai;
+
+–
+
+la municipalité de Dagda;
+
+–
+
+la municipalité de Daugavpils;
+
+–
+
+la municipalité de Kārsava;
+
+–
+
+la municipalité de Krāslava;
+
+–
+
+la municipalité de Ludza;
+
+–
+
+la municipalité de Naukšēni;
+
+–
+
+la municipalité de Preiļi;
+
+–
+
+la municipalité de Rēzekne;
+
+Production agricole
+
+Mesures destinées à prévenir la propagation de la peste porcine africaine
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
+–
+
+la municipalité de Riebiņi;
+
+–
+
+la municipalité de Rūjiena;
+
+–
+
+la municipalité de Streņči;
+
+–
+
+la municipalité de Valka;
+
+–
+
+la municipalité de Vārkava;
+
+–
+
+la municipalité de Viļāni;
+
+–
+
+la municipalité de Zilupes;
 
 –
 
@@ -1190,16 +1276,13 @@ la ville républicaine (republikas pilsēta) de Daugavpils;
 
 la ville républicaine de Rēzekne.
 
-3.2
+3.3
 
-Production agricole
+916.443.107
 
 Lituanie
 
 Les zones suivantes en Lituanie:
-
-12
-
 –
 
 dans la municipalité du district (rajono savivaldybė) d’Anykščiai, la partie
@@ -1238,19 +1321,11 @@ la municipalité du district de Zarasai;
 
 la municipalité (savivaldybe) de Visaginas.
 
-Mesures destinées à prévenir la propagation de la peste porcine africaine
-présente dans certains Etats membres de l’UE. O de l’OSAV
-
-3.3
-
-916.443.107
+3.4
 
 Pologne
 
 Les zones suivantes en Pologne, situées dans la voïvodie de Podlachie:
-
-4
-
 –
 
 dans le district de Bialystok, les communes de Gródek et de Michałowo;
@@ -1260,16 +1335,18 @@ dans le district de Bialystok, les communes de Gródek et de Michałowo;
 dans le district de Sokółka, les communes de Krynki, de Kuźnica, de
 Sokółka et de Szudziałowo.
 
+13
+
+916.443.107
+
+4
+
 Risque découlant des exploitations porcines et de la population
 de porcs sauvages contaminées par le virus de la peste porcine
 africaine: zones où la maladie est endémique
 
 Les zones suivantes en Italie:
 Toutes les zones de la Sardaigne.
-
-13
-
-916.443.107
 
 14
 

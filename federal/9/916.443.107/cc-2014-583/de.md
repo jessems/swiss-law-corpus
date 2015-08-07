@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2015-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150723/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150723-de-pdf-a.pdf"
+version: "2015-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150808-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 23. Juli 2015)
+vom 21. Oktober 2014 (Stand am 8. August 2015)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -186,18 +186,13 @@ Afrikanischen Schweinepest infizierten Wildschweinpopulation
 Estland
 
 Die folgenden Gebiete in Estland:
+–
 
 8
 
 4
 
-–
-
-Jõgeva maakond;
-
-–
-
-Põlvamaa maakond;
+Harjumaa maakond;
 
 –
 
@@ -205,23 +200,11 @@ Alatskivi vald;
 
 –
 
-Albu vald;
-
-–
-
-Ambla vald;
-
-–
-
-Anija vald;
-
-–
-
 Are vald;
 
 –
 
-Häädemeeste vald;
+Elva vald;
 
 –
 
@@ -233,11 +216,7 @@ Halinga vald;
 
 –
 
-Imavere vald;
-
-–
-
-Järva-Jaani vald;
+Haljala vald;
 
 –
 
@@ -245,7 +224,15 @@ Järvakandi vald;
 
 –
 
+Jõgeva vald;
+
+–
+
 Juuru vald;
+
+–
+
+Kadrina vald;
 
 –
 
@@ -257,7 +244,7 @@ Kambja vald;
 
 –
 
-Kareda vald;
+Kasepää vald;
 
 –
 
@@ -265,45 +252,11 @@ Kehtna vald;
 
 –
 
-Koeru vald;
-
-–
-
 Kohila vald;
 
 –
 
-Koigi vald;
-
-–
-
-Kõpu vald;
-
-–
-
-Kose vald;
-
-–
-
-Kõue vald;
-
-Fassung gemäss Ziff. I der V des BLV vom 21. Juli 2015, in Kraft seit 23. Juli 2015
-(AS 2015 2543).
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-–
-
 Laekvere vald;
-
-–
-
-Laeva vald;
-
-–
-
-Lasva vald;
 
 –
 
@@ -323,19 +276,29 @@ Meeksi vald;
 
 –
 
-Meremäe vald;
-
-–
-
 Nõo vald;
 
 –
 
-Paide vald;
+Paikuse vald;
 
 –
 
-Paikuse vald;
+Pajusi vald;
+
+Fassung gemäss Ziff. I der V des BLV vom 6. Aug. 2015, in Kraft seit 8. Aug. 2015
+(AS 2015 2711).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+–
+
+Pala vald;
+
+–
+
+Palamuse vald;
 
 –
 
@@ -355,19 +318,23 @@ Raikküla vald;
 
 –
 
+Rakvere vald;
+
+–
+
 Rapla vald;
 
 –
 
-Roosna-Alliku vald;
-
-–
-
-Saarde vald;
+Saare vald;
 
 –
 
 Sauga vald;
+
+–
+
+Sindi vald;
 
 –
 
@@ -379,11 +346,15 @@ Surju vald;
 
 –
 
+Tabivere vald;
+
+–
+
 Tahkuranna vald;
 
 –
 
-Tähtvere vald;
+Tapa vald;
 
 –
 
@@ -399,11 +370,11 @@ Tori vald;
 
 –
 
-Ülenurme vald;
+Torma vald;
 
 –
 
-Vändra vald;
+Ülenurme vald;
 
 –
 
@@ -411,11 +382,11 @@ Vara vald;
 
 –
 
-Vastseliina vald;
+Vigala vald;
 
 –
 
-Vigala vald;
+Vihula vald;
 
 –
 
@@ -425,18 +396,17 @@ Vinni vald;
 
 Viru-Nigula vald;
 
-916.443.107
-
-5
-
-916.443.107
 –
 
 Võnnu vald;
 
 –
 
-Võru vald;
+Jõgeva linn;
+
+–
+
+Kallaste linn;
 
 –
 
@@ -444,21 +414,27 @@ Kunda linn;
 
 –
 
-Paide linn;
+Mustvee linn;
 
 –
 
-Tartu linn;
+Rakvere linn;
 
 –
 
-Võru linn.
+Tartu linn.
+
+916.443.107
+
+5
+
+916.443.107
 
 1.2
 
-Lettland
-
 Landwirtschaftliche Produktion
+
+Lettland
 
 Die folgenden Gebiete in Lettland:
 
@@ -475,6 +451,18 @@ im Apes novads die pagasts Virešu;
 –
 
 im Krimuldas novads die pagasts Krimuldas;
+
+–
+
+im Priekuļu novads die pagasti Priekuļu und Veselavas;
+
+–
+
+im Smiltenes novads die pagasti Brantu, Launkalnes, Variņu und Palsmanes;
+
+–
+
+im Vecpiebalgas novads die pagasts Dzērbenes;
 
 –
 
@@ -514,10 +502,6 @@ Jaunjelgavas novads;
 
 –
 
-Jaunpiebalgas novads;
-
-–
-
 Ķeguma novads;
 
 –
@@ -542,10 +526,6 @@ Ogres novads;
 
 –
 
-Priekuļu novads;
-
-–
-
 Raunas novads;
 
 –
@@ -559,9 +539,6 @@ Rugāju novads;
 –
 
 Salas novads;
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -577,14 +554,6 @@ Skrīveru novads;
 
 –
 
-Smiltenes novads;
-
-–
-
-Vecpiebalgas novads;
-
-–
-
 Vecumnieku novads;
 
 –
@@ -594,6 +563,9 @@ Viesītes novads;
 –
 
 Viļakas novads.
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 1.3
 
@@ -660,9 +632,6 @@ In der Woiwodschaft Podlachien (Podlaskie):
 
 im powiat augustowski die gminy Augustów mit der Stadt Augustów, Nowinka, Sztabin und Bargłów Kościelny;
 
-7
-
-916.443.107
 –
 
 im powiat białostocki die gminy Choroszcz, Juchnowiec Kościelny, Suraż,
@@ -687,6 +656,11 @@ Kościelne, Sokoły, Wysokie Mazowieckie mit der Stadt Wysokie Mazowieckie, Nowe
 –
 
 im powiat sejnénski die gminy Krasnopol und Puńsk;
+7
+
+916.443.107
+
+Landwirtschaftliche Produktion
 
 –
 
@@ -727,15 +701,28 @@ Die folgenden Gebiete in Estland:
 
 8
 
-Landwirtschaftliche Produktion
-
 –
 
 IDA-Virumaa maakond;
 
 –
 
-Valgamaa maakond;
+Järvamaa maakond;
+
+–
+
+Põlvamaa maakond;
+
+–
+
+der westlich der Strasse Nr. 49 gelegene Teil der Suure-Jaani vald;
+
+–
+
+der Teil der Viiratsi vald, der westlich der Linie gelegen ist, die gebildet
+wird durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der
+Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse
+Nr. 24156, dann die Strasse Nr. 24156 bis zur Querung des Flusses Verilaske, dann den Fluss Verilaske bis zur südlichen Grenze der vald;
 
 –
 
@@ -743,7 +730,7 @@ Abja vald;
 
 –
 
-Antsla vald;
+Häädemeeste vald;
 
 –
 
@@ -763,30 +750,19 @@ Käru vald;
 
 –
 
-Kolga-Jaani vald;
+Kõpu vald;
 
 –
 
-Konguta vald;
+Lasva vald;
 
 –
 
-Kõo vald;
+Meremäe vald;
 
 –
 
 Misso vald;
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-–
-
-Mõniste vald;
-
-–
-
-Paistu vald;
 
 –
 
@@ -794,43 +770,18 @@ Pärsti vald;
 
 –
 
-Puhja vald;
+Rakke vald;
 
 –
 
-Rannu vald;
+Saarde vald;
 
 –
 
-Rõngu vald;
+Tamsalu vald;
 
-–
-
-Rõuge vald;
-
-–
-
-Saarepeedi vald;
-
-–
-
-Sõmerpalu vald;
-
-–
-
-Suure-Jaani vald;
-
-–
-
-Tarvastu vald;
-
-–
-
-Türi vald;
-
-–
-
-Urvaste vald;
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -838,11 +789,15 @@ Vändra vald;
 
 –
 
-Varstu vald;
+Väike-Maarja vald;
 
 –
 
-Viiratsi vald;
+Vastseliina vald;
+
+–
+
+Võru vald;
 
 –
 
@@ -854,13 +809,13 @@ Viljandi linn;
 
 –
 
-Võhma linn.
+Võru linn.
 
 2.2
 
-916.443.107
-
 Lettland
+
+916.443.107
 
 Die folgenden Gebiete in Lettland:
 –
@@ -874,6 +829,19 @@ im Apes novads die pagasti Gaujienas, Trapenes und Apes;
 –
 
 im Krimuldas novads die pagasts Lēdurgas;
+
+–
+
+im Priekuļu novads die pagasti Liepas und Mārsnēnu;
+
+–
+
+im Smiltenes novads die pagasti Blomes, Smiltenes, Bilskas und Grundzāles
+sowie die Smiltenes pilsēta;
+
+–
+
+im Vecpiebalgas novads die pagasti Kaives, Inešu, Vecpiebalgas and Taurenes;
 
 –
 
@@ -897,15 +865,16 @@ Ilūkstes novads;
 
 –
 
+Jaunpiebalgas novads;
+
+–
+
 Jēkabpils novads;
 
 –
 
 Kocēnu novads;
 
-9
-
-916.443.107
 –
 
 Kokneses novads;
@@ -933,7 +902,9 @@ Madonas novads;
 –
 
 Mazsalacas novads;
+9
 
+916.443.107
 –
 
 Pārgaujas novads;
@@ -971,7 +942,7 @@ Die folgenden Gebiete in Litauen:
 –
 
 im Anykščiai rajono savivaldybė die seniūnijos Andrioniškis, Anykščiai,
-Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai und Viešintos sowie der südlich der Straße Nr. 118 gelegene Teil von Svėdasai;
+Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai und Viešintos sowie der südlich der Strasse Nr. 118 gelegene Teil von Svėdasai;
 
 –
 
@@ -1031,9 +1002,6 @@ Prienai rajono savivaldybė;
 
 Širvintos rajono savivaldybė;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Trakai rajono savivaldybė;
@@ -1054,6 +1022,9 @@ Birštonas savivaldybė;
 
 Elektrėnai savivaldybė.
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 2.4
 
 916.443.107
@@ -1066,7 +1037,7 @@ In der Woiwodschaft Podlachien (Podlaskie):
 
 im powiat białostocki die gminy Czarna Białostocka, Supraśl, Wasilków und
 ein Teil von Zabłudów (der nordöstliche Teil der gmina, abgegrenzt durch
-die durch die Straße Nr. 19 geschaffene und die Straße Nr. 685 verlängerte
+die durch die Strasse Nr. 19 geschaffene und die Strasse Nr. 685 verlängerte
 Linie);
 
 –
@@ -1094,9 +1065,119 @@ Risiko hervorgerufen durch mit dem Virus der Afrikanischen
 Schweinepest infizierte Schweinehaltungsbetriebe und durch
 die mit diesem Virus infizierte Wildschweinpopulation: Gebiete
 mit instabiler epidemiologischer Lage
+Estland
+
+Die folgenden Gebiete in Estland:
+–
+
+Valgamaa maakond;
+
+–
+
+der östlich der Strasse Nr. 49 gelegene Teil der Suure-Jaani vald;
+
+–
+
+der Teil der Viiratsi vald, der östlich der Linie gelegen ist, die gebildet wird
+durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse Nr.
+24156, dann die Strasse Nr. 24156 bis zur Querung des Flusses Verilaske,
+dann den Fluss Verilaske bis zur südlichen Grenze der vald;
+
+–
+
+Kolga-Jaani vald;
+
+–
+
+Kõo vald;
+
+–
+
+Saarepeedi vald;
+
+–
+
+Paistu vald;
+
+–
+
+Tarvastu vald;
+
+–
+
+Antsla vald;
+
+–
+
+Konguta vald;
+
+–
+
+Laeva vald;
+
+–
+
+Mõniste vald;
+
+–
+
+Põltsamaa vald;
+
+11
+
+916.443.107
+–
+
+Puhja vald;
+
+–
+
+Puurmani vald;
+
+–
+
+Rannu vald;
+
+–
+
+Rõngu vald;
+
+–
+
+Rõuge vald;
+
+–
+
+Sõmerpalu vald;
+
+–
+
+Tähtvere vald;
+
+–
+
+Urvaste vald;
+
+–
+
+Varstu vald;
+
+–
+
+Põltsamaa linn;
+
+–
+
+Võhma linn.
+
+3.2
+
 Lettland
 
 Die folgenden Gebiete in Lettland:
+
+12
+
 –
 
 Aglonas novads;
@@ -1136,9 +1217,7 @@ Ludzas novads;
 –
 
 Naukšēnu novads;
-11
 
-916.443.107
 –
 
 Preiļu novads;
@@ -1179,20 +1258,25 @@ Zilupes novads;
 
 Daugavpils republikas pilsēta;
 
+Landwirtschaftliche Produktion
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 –
 
+3.3
+
+916.443.107
+
 Rēzeknee republikas pilsēta.
-
-3.2
-
-Landwirtschaftliche Produktion
 
 Litauen
 
 Die folgenden Gebiete in Litauen:
 –
 
-im Anykščiai rajono savivaldybė der nördlich der Straße Nr. 118 gelegene
+im Anykščiai rajono savivaldybė der nördlich der Strasse Nr. 118 gelegene
 Teil der seniūnija Svėdasai;
 
 –
@@ -1227,14 +1311,14 @@ Zarasai rajono savivaldybė;
 
 Visaginas savivaldybė.
 
-3.3
+3.4
 
 Polen
 
 Die folgenden Gebiete in Polen:
 In der Woiwodschaft Podlachien (Podlaskie):
 
-12
+4
 
 –
 
@@ -1243,13 +1327,6 @@ im powiat białostocki die gminy Gródek und Michałowo;
 –
 
 im powiat sokólski die gminy Krynki, Kuźnica, Sokółka und Szudziałowo.
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-4
-
-916.443.107
 
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
 Schweinepest infizierte Schweinehaltungsbetriebe und durch
