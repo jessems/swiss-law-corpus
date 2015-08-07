@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2015-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150723/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150723-it-pdf-a.pdf"
+version: "2015-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 23 luglio 2015)
+del 21 ottobre 2014 (Stato 8 agosto 2015)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -173,34 +173,13 @@ di suini selvatici infetta dalla peste suina africana
 Estonia
 
 Le seguenti zone in Estonia:
+–
 
 8
 
 4
 
-–
-
-la città (linn) di Kunda;
-
-–
-
-la città (linn) di Paide;
-
-–
-
-la città (linn) di Tartu;
-
-–
-
-la città (linn) di Võru;
-
-–
-
-la contea (maakond) di Jõgeva;
-
-–
-
-la contea (maakond) di Põlvamaa;
+la contea (maakond) di Harjumaa;
 
 –
 
@@ -208,23 +187,11 @@ il comune (vald) di Alatskivi;
 
 –
 
-il comune (vald) di Albu;
-
-–
-
-il comune (vald) di Ambla;
-
-–
-
-il comune (vald) di Anija;
-
-–
-
 il comune (vald) di Are;
 
 –
 
-il comune (vald) di Häädemeeste;
+il comune (vald) di Elva;
 
 –
 
@@ -236,11 +203,7 @@ il comune (vald) di Halinga;
 
 –
 
-il comune (vald) di Imavere;
-
-–
-
-il comune (vald) di Järva–Jaani;
+il comune (vald) di Haljala;
 
 –
 
@@ -248,7 +211,15 @@ il comune (vald) di Järvakandi;
 
 –
 
+il comune (vald) di Jõgeva;
+
+–
+
 il comune (vald) di Juuru;
+
+–
+
+il comune (vald) di Kadrina;
 
 –
 
@@ -260,7 +231,7 @@ il comune (vald) di Kambja;
 
 –
 
-il comune (vald) di Kareda;
+il comune (vald) di Kasepää;
 
 –
 
@@ -268,45 +239,11 @@ il comune (vald) di Kehtna;
 
 –
 
-il comune (vald) di Koeru;
-
-–
-
 il comune (vald) di Kohila;
-
-Nuovo testo giusta il n. I dellʼO dellʼUSAV del 21 lug. 2015, in vigore dal 23 lug. 2015
-(RU 2015 2543).
-
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
-–
-
-il comune (vald) di Koigi;
-
-–
-
-il comune (vald) di Kõpu;
-
-–
-
-il comune (vald) di Kose;
-
-–
-
-il comune (vald) di Kõue;
 
 –
 
 il comune (vald) di Laekvere;
-
-–
-
-il comune (vald) di Laeva;
-
-–
-
-il comune (vald) di Lasva;
 
 –
 
@@ -326,19 +263,29 @@ il comune (vald) di Meeksi;
 
 –
 
-il comune (vald) di Meremäe;
-
-–
-
 il comune (vald) di Nõo;
 
 –
 
-il comune (vald) di Paide;
+il comune (vald) di Paikuse;
 
 –
 
-il comune (vald) di Paikuse;
+il comune (vald) di Pajusi;
+
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 6 ago. 2015, in vigore dallʼ8 ago. 2015
+(RU 2015 2711).
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
+
+–
+
+il comune (vald) di Pala;
+
+–
+
+il comune (vald) di Palamuse;
 
 –
 
@@ -358,19 +305,23 @@ il comune (vald) di Raikküla;
 
 –
 
+il comune (vald) di Rakvere;
+
+–
+
 il comune (vald) di Rapla;
 
 –
 
-il comune (vald) di Roosna–Alliku;
-
-–
-
-il comune (vald) di Saarde;
+il comune (vald) di Saare;
 
 –
 
 il comune (vald) di Sauga;
+
+–
+
+il comune (vald) di Sindi;
 
 –
 
@@ -382,11 +333,15 @@ il comune (vald) di Surju;
 
 –
 
+il comune (vald) di Tabivere;
+
+–
+
 il comune (vald) di Tahkuranna;
 
 –
 
-il comune (vald) di Tähtvere;
+il comune (vald) di Tapa;
 
 –
 
@@ -402,28 +357,23 @@ il comune (vald) di Tori;
 
 –
 
-il comune (vald) di Ülenurme;
+il comune (vald) di Torma;
 
 –
 
-il comune (vald) di Väätsa;
+il comune (vald) di Ülenurme;
 
 –
 
 il comune (vald) di Vara;
 
-916.443.107
-
-5
-
-916.443.107
-–
-
-il comune (vald) di Vastseliina;
-
 –
 
 il comune (vald) di Vigala;
+
+–
+
+il comune (vald) di Vihula;
 
 –
 
@@ -439,7 +389,33 @@ il comune (vald) di Võnnu;
 
 –
 
-il comune (vald) di Võru.
+la città (linn) di Jõgeva;
+
+–
+
+la città (linn) di Kallaste;
+
+–
+
+la città (linn) di Kunda;
+
+–
+
+la città (linn) di Mustvee;
+
+–
+
+la città (linn) di Rakvere;
+
+–
+
+la città (linn) di Tartu.
+
+916.443.107
+
+5
+
+916.443.107
 
 1.2
 
@@ -548,9 +524,6 @@ il comune (novads) di Rugāju;
 
 il comune (novads) di Salas;
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
 –
 
 il comune (novads) di Sējas;
@@ -570,6 +543,9 @@ il comune (novads) di Smiltenes;
 –
 
 il comune (novads) di Vecpiebalgas;
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -647,9 +623,6 @@ Il voivodato della Podlachia:
 i comuni (gminy) di Augustów, con la città di Augustów, Nowinka, Sztabin
 e Bargłów Kościelny nella provincia (powiat) di Augustów;
 
-7
-
-916.443.107
 –
 
 i comuni (gminy) di Choroszcz, Juchnowiec Kościelny, Suraż, Turośń
@@ -663,6 +636,12 @@ creata dalla strada n. 19 e prolungata dalla strada n. 685) nella provincia
 i comuni (gminy) di Czyże, Hajnówka con la città di Hajnówka, Dubicze
 Cerkiewne, Kleszczele e Czeremcha nella provincia (powiat) di Hajnówka;
 
+7
+
+916.443.107
+
+Produzione agricola
+
 –
 
 i comuni (gminy) di Grodzisk, Dziadkowice e Milejczyce nella provincia
@@ -670,7 +649,8 @@ i comuni (gminy) di Grodzisk, Dziadkowice e Milejczyce nella provincia
 
 –
 
-i comuni (gminy) di Kobylin-Borzymy, Kulesze Kościelne, Sokoły, Wysokie Mazowieckie con la città di Wysokie Mazowieckie, Nowe Piekuty, Szepietowo, Klukowo e Ciechanowiec nella provincia (powiat) di Wysokie
+i comuni (gminy) di Kobylin-Borzymy, Kulesze Kościelne, Sokoły, Wysokie Mazowieckie con la città di Wysokie Mazowieckie, Nowe Piekuty,
+Szepietowo, Klukowo e Ciechanowiec nella provincia (powiat) di Wysokie
 Mazowieckie;
 
 –
@@ -717,27 +697,27 @@ Le seguenti zone in Estonia:
 
 8
 
-Produzione agricola
-
-–
-
-la città (linn) di Vändra;
-
-–
-
-la città (linn) di Viljandi;
-
-–
-
-la città (linn) di Võhma;
-
 –
 
 la contea (maakond) di IDA-Virumaa;
 
 –
 
-la contea (maakond) di Valgamaa;
+la contea (maakond) di Järvamaa;
+
+–
+
+la contea (maakond) di Põlvamaa;
+
+–
+
+la parte del comune (vald) di Suure-Jaani situata a ovest della strada 49;
+
+–
+
+la parte del comune (vald) di Viiratsi situata a ovest della linea tracciata dalla parte occidentale della strada 92 fino all’incrocio con la strada 155; dalla
+strada 155 fino all’incrocio con la strada 24156; dalla strada 24156 fino
+all’incrocio con il fiume Varilaske e dal fiume Varilaske fino al confine meridionale del comune (vald);
 
 –
 
@@ -745,18 +725,15 @@ il comune (vald) di Abja;
 
 –
 
-il comune (vald) di Antsla;
-
-–
-
 il comune (vald) di Haanja;
 
 –
 
-il comune (vald) di Halliste;
+il comune (vald) di Häädemeeste;
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
+–
+
+il comune (vald) di Halliste;
 
 –
 
@@ -768,15 +745,14 @@ il comune (vald) di Käru;
 
 –
 
-il comune (vald) di Kolga-Jaani;
+il comune (vald) di Kõpu;
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
-il comune (vald) di Konguta;
-
-–
-
-il comune (vald) di Kõo;
+il comune (vald) di Lasva;
 
 –
 
@@ -784,11 +760,7 @@ il comune (vald) di Misso;
 
 –
 
-il comune (vald) di Mõniste;
-
-–
-
-il comune (vald) di Paistu;
+il comune (vald) di Meremäe;
 
 –
 
@@ -796,43 +768,19 @@ il comune (vald) di Pärsti;
 
 –
 
-il comune (vald) di Puhja;
+il comune (vald) di Rakke;
 
 –
 
-il comune (vald) di Rannu;
+il comune (vald) di Saarde;
 
 –
 
-il comune (vald) di Rõngu;
+il comune (vald) di Tamsalu;
 
 –
 
-il comune (vald) di Rõuge;
-
-–
-
-il comune (vald) di Saarepeedi;
-
-–
-
-il comune (vald) di Sõmerpalu;
-
-–
-
-il comune (vald) di Suure-Jaani;
-
-–
-
-il comune (vald) di Tarvastu;
-
-–
-
-il comune (vald) di Türi;
-
-–
-
-il comune (vald) di Urvaste;
+il comune (vald) di Väike-Maarja;
 
 –
 
@@ -840,11 +788,23 @@ il comune (vald) di Vändra;
 
 –
 
-il comune (vald) di Varstu;
+il comune (vald) di Vastseliina;
 
 –
 
-il comune (vald) di Viiratsi.
+il comune (vald) di Võru;
+
+–
+
+la città (linn) di Vändra;
+
+–
+
+la città (linn) di Viljandi;
+
+–
+
+la città (linn) di Võru.
 
 2.2
 
@@ -868,6 +828,18 @@ nel comune (novads) di Krimuldas, la frazione (pagasts) di Lēdurgas;
 
 –
 
+nel comune (novads) di Priekuļu, le frazioni (pagasti) di Liepas e Mārsnēnu;
+
+–
+
+nel comune (novads) di Smiltenes, le frazioni (pagasti) di Blomes, Smiltenes, Bilskas e Grundzāles e la città (pilsēta) di Smiltenes;
+
+–
+
+nel comune (novads) di Vecpiebalgas, le frazioni di Kaives, Inešu, Vecpiebalgas e Taurenes;
+
+–
+
 il comune (novads) di Aknīstes;
 
 –
@@ -881,17 +853,22 @@ il comune (novads) di Cesvaines;
 –
 
 il comune (novads) di Ērgļu;
-9
 
-916.443.107
 –
 
 il comune (novads) di Ilūkstes;
 
 –
 
+il comune (novads) di Jaunpiebalgas;
+
+–
+
 il comune (novads) di Jēkabpils;
 
+9
+
+916.443.107
 –
 
 il comune (novads) di Kocēnu;
@@ -1001,9 +978,6 @@ il comune distrettuale (rajono savivaldybė) di Jonava;
 
 il comune distrettuale (rajono savivaldybė) di Kaišiadorys;
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
 –
 
 il comune distrettuale (rajono savivaldybė) di Kaunas;
@@ -1011,6 +985,9 @@ il comune distrettuale (rajono savivaldybė) di Kaunas;
 –
 
 il comune distrettuale (rajono savivaldybe) di Kėdainiai;
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -1082,9 +1059,118 @@ di Hajnówka.
 Rischio riconducibile alle aziende suinicole infette dal virus della
 peste suina africana e alla popolazione di suini selvatici infetta da
 tale virus: zone con situazione epidemiologica instabile
+Estonia
+
+Le seguenti zone in Estonia:
+–
+
+la contea (maakond) di Valgamaa;
+
+–
+
+la parte del comune (vald) di Suure-Jaani situata a est della strada 49;
+
+–
+
+la parte del comune (vald) di Viiratsi situata a ovest della linea tracciata dalla parte occidentale della strada 92 fino all’incrocio con la strada 155; dalla
+strada 155 fino all’incrocio con la strada 24156; dalla strada 24156 fino
+all’incrocio con il fiume Varilaske e dal fiume Varilaske fino al confine meridionale del comune (vald);
+
+11
+
+916.443.107
+–
+
+il comune (vald) di Kolga-Jaani;
+
+–
+
+il comune (vald) di Kõo;
+
+–
+
+il comune (vald) di Saarepeedi;
+
+–
+
+il comune (vald) di Paistu;
+
+–
+
+il comune (vald) di Tarvastu;
+
+–
+
+il comune (vald) di Antsla;
+
+–
+
+il comune (vald) di Konguta;
+
+–
+
+il comune (vald) di Laeva;
+
+–
+
+il comune (vald) di Mõniste;
+
+–
+
+il comune (vald) di Põltsamaa;
+
+–
+
+il comune (vald) di Puhja;
+
+–
+
+il comune (vald) di Puurmani;
+
+–
+
+il comune (vald) di Rannu;
+
+–
+
+il comune (vald) di Rõngu;
+
+–
+
+il comune (vald) di Rõuge;
+
+–
+
+il comune (vald) di Sõmerpalu;
+
+–
+
+il comune (vald) di Tähtvere;
+
+–
+
+il comune (vald) di Urvaste;
+
+–
+
+il comune (vald) di Varstu;
+
+–
+
+la città (linn) di Põltsamaa;
+
+–
+
+la città (linn) di Võhma.
+
+3.2
+
 Lettonia
 
 Le seguenti zone in Lettonia:
+
+12
+
 –
 
 il comune (novads) di Aglonas;
@@ -1100,9 +1186,7 @@ il comune (novads) di Burtnieku;
 –
 
 il comune (novads) di Ciblas;
-11
 
-916.443.107
 –
 
 il comune (novads) di Dagdas;
@@ -1126,6 +1210,11 @@ il comune (novads) di Ludzas;
 –
 
 il comune (novads) di Naukšēnu;
+
+Produzione agricola
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
@@ -1171,16 +1260,13 @@ la città (republikas pilsēta) di Daugavpils;
 
 la città (republikas pilsēta) di Rēzekne.
 
-3.2
+3.3
 
-Produzione agricola
+916.443.107
 
 Lituania
 
 Le seguenti zone in Lituania:
-
-12
-
 –
 
 nel comune distrettuale (rajono savivaldybe) di Anykščiai, la parte del
@@ -1218,20 +1304,12 @@ il comune distrettuale (rajono savivaldybe) di Zarasai;
 
 il comune di Visaginas.
 
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
-3.3
-
-916.443.107
+3.4
 
 Polonia
 
 Le seguenti zone in Polonia:
 Nel voivodato della Podlachia:
-
-4
-
 –
 
 i comuni (gminy) di Gródek e Michałowo nella provincia (powiat) di Białystok;
@@ -1240,16 +1318,18 @@ i comuni (gminy) di Gródek e Michałowo nella provincia (powiat) di Białystok;
 
 i comuni (gminy) di Krynki, Kuźnica, Sokółka e Szudziałowo nella provincia (powiat) di Sokółka.
 
+13
+
+916.443.107
+
+4
+
 Rischio riconducibile alle aziende suinicole infette dal virus della
 peste suina africana e alla popolazione di suini selvatici infetta da
 tale virus: zone dove la malattia è endemica
 
 Le seguenti zone in Italia:
 tutto il territorio della Sardegna.
-
-13
-
-916.443.107
 
 14
 
