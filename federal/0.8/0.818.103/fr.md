@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Règlement sanitaire international (2005) du 23 mai 2005 (avec annexes)"
 lang: "fr"
-version: "2008-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20081113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20081113-fr-pdf-a.pdf"
+version: "2015-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20150811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20150811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,9 @@ Règlement sanitaire international (2005)1
 Adopté par la Cinquante-huitième Assemblée mondiale de la Santé le 23 mai 2005
 Entré en vigueur pour la Suisse le 15 juin 2007
 
-(Etat le 13 novembre 2008)
+(Etat le 11
+
+août 2015)
 
 La Cinquante-huitième Assemblée mondiale de la Santé,
 ayant examiné le projet de Règlement sanitaire international révisé;
@@ -135,9 +137,9 @@ telle que révisée par l’OACI,
 
 d’acquérir et de renforcer les capacités de l’OMS à exécuter pleinement et
 de manière efficace les fonctions qui lui sont confiées au titre du Règlement
-sanitaire international (2005), en particulier au moyen des opérations sanitaires stratégiques qui apportent un soutien aux pays en vue du dépistage et de
-l’évaluation des urgences de santé publique et en vue de l’action pour y faire
-face,
+sanitaire international (2005), en particulier au moyen des opérations sanitaires stratégiques qui apportent un soutien aux pays en vue du dépistage et
+de l’évaluation des urgences de santé publique et en vue de l’action pour y
+faire face,
 
 5)
 
@@ -248,8 +250,7 @@ Règlement sanitaire international (2005)
 
 «décontamination» s’entend d’une procédure qui consiste à prendre des mesures
 sanitaires pour éliminer un agent ou une matière infectieux ou toxiques sur la surface
-du corps d’une personne ou d’un animal, dans ou sur un produit destiné à la
-consommation ou sur d’autres objets inanimés, y compris des moyens de transport,
+du corps d’une personne ou d’un animal, dans ou sur un produit destiné à la consommation ou sur d’autres objets inanimés, y compris des moyens de transport,
 pouvant constituer un risque pour la santé publique;
 «départ» s’entend, pour une personne, un bagage, une cargaison, un moyen de
 transport ou une marchandise, de l’acte de quitter un territoire;
@@ -257,10 +258,9 @@ transport ou une marchandise, de l’acte de quitter un territoire;
 pour maîtriser ou éliminer les rongeurs vecteurs de maladies humaines présents dans
 les bagages, cargaisons, conteneurs, moyens de transport, services, marchandises et
 colis postaux au point d’entrée;
-«désinfection» s’entend de la procédure qui consiste à prendre des mesures sanitaires pour maîtriser ou éliminer des agents infectieux présents sur la surface du corps
-d’une personne ou d’un animal ou dans ou sur des bagages, cargaisons, conteneurs,
-moyens de transport, marchandises et colis postaux par exposition directe à des
-agents chimiques ou physiques;
+«désinfection» s’entend de la procédure qui consiste à prendre des mesures sanitaires pour maîtriser ou éliminer des agents infectieux présents sur la surface du
+corps d’une personne ou d’un animal ou dans ou sur des bagages, cargaisons, conteneurs, moyens de transport, marchandises et colis postaux par exposition directe à
+des agents chimiques ou physiques;
 «désinsectisation» s’entend de la procédure qui consiste à prendre des mesures
 sanitaires pour maîtriser ou éliminer les insectes vecteurs de maladies humaines
 présents dans les bagages, cargaisons, conteneurs, moyens de transport, marchandises et colis postaux;
@@ -464,9 +464,7 @@ les autorités responsables, dans sa propre juridiction, de la mise en oeuvre de
 points focaux nationaux RSI auront notamment pour fonctions:
 a)
 
-d’adresser aux points de contact RSI à l’OMS, au nom de l’Etat Partie
-concerné, les communications urgentes relatives à l’application du présent
-Règlement, notamment celles visées par les art. 6 à 12; et
+d’adresser aux points de contact RSI à l’OMS, au nom de l’Etat Partie concerné, les communications urgentes relatives à l’application du présent Règlement, notamment celles visées par les art. 6 à 12; et
 
 b)
 
@@ -496,7 +494,9 @@ points de contact RSI. Ces coordonnées sont actualisées en permanence et confi
 des points focaux nationaux RSI qui lui sont communiquées en application du présent article.
 
 Titre II
+
 Information et action de santé publique
+
 Art. 5
 
 Surveillance
@@ -529,6 +529,7 @@ l’intermédiaire du point focal national RSI et dans les 24 heures suivant l�
 des informations de santé publique, tout événement survenu sur son territoire pouvant constituer une urgence de santé publique de portée internationale au regard de
 l’instrument de décision, ainsi que toute mesure sanitaire prise pour faire face à ces
 événements. Si la notification reçue par l’OMS touche à la compétence de l’Agence
+
 10
 
 Règlement sanitaire international (2005)
@@ -805,7 +806,9 @@ ni ne limite la fourniture par l’OMS de conseils, d’un soutien ou d’une as
 technique ou autre à des fins de santé publique.
 
 Titre III
+
 Recommandations
+
 Art. 15
 
 Recommandations temporaires
@@ -819,15 +822,14 @@ après quoi d’autres recommandations temporaires peuvent être publiées, selo
 besoins, aux fins d’en prévenir ou détecter rapidement la résurgence.
 2. Les recommandations temporaires peuvent concerner les mesures sanitaires à
 mettre en oeuvre par l’Etat Partie où survient l’urgence de santé publique de portée
-internationale, ou par d’autres Etats Parties, en ce qui concerne les personnes, baga15
+internationale, ou par d’autres Etats Parties, en ce qui concerne les personnes, bagages, cargaisons, conteneurs, moyens de transport, marchandises et/ou colis pos15
 
 0.818.103
 
 Lutte contre les maladies
 
-ges, cargaisons, conteneurs, moyens de transport, marchandises et/ou colis postaux
-pour prévenir ou réduire la propagation internationale de maladies et éviter toute
-entrave inutile au trafic international.
+taux pour prévenir ou réduire la propagation internationale de maladies et éviter
+toute entrave inutile au trafic international.
 3. Les recommandations temporaires peuvent à tout moment être annulées conformément à la procédure définie à l’art. 49 et expirent automatiquement trois mois
 après leur publication. Elles peuvent être modifiées ou prorogées pour des périodes
 supplémentaires de trois mois au maximum. Les recommandations temporaires ne
@@ -1008,7 +1010,9 @@ et
 refuser le départ ou l’entrée.
 
 Titre IV
+
 Points d’entrée
+
 Art. 19
 
 Obligations générales
@@ -1135,7 +1139,8 @@ d)
 
 avertissent les exploitants de moyens de transport, aussi longtemps à
 l’avance que possible, de leur intention d’appliquer des mesures de lutte à un
-moyen de transport, et leur fournissent, le cas échéant, des informations écrites sur les méthodes à utiliser;
+moyen de transport, et leur fournissent, le cas échéant, des informations
+écrites sur les méthodes à utiliser;
 
 e)
 
@@ -1175,9 +1180,11 @@ autres procédures sanitaires sont conduites de manière à éviter de causer un
 cargaisons, conteneurs, moyens de transport, marchandises et colis postaux.
 
 Titre V
-Mesures de santé publique
 Chapitre I
+
+Mesures de santé publique
 Dispositions générales
+
 Art. 23
 
 Mesures sanitaires à l’arrivée et au départ
@@ -1185,24 +1192,26 @@ Mesures sanitaires à l’arrivée et au départ
 1. Sous réserve des accords internationaux applicables et des articles pertinents du
 présent Règlement, un Etat Partie peut, à des fins de santé publique, à l’arrivée ou au
 départ:
+a)
+
 20
+
+s’agissant des voyageurs:
+i) les interroger au sujet de leur destination afin de pouvoir les contacter,
 
 Règlement sanitaire international (2005)
 
 0.818.103
 
-a)
+ii)
 
-s’agissant des voyageurs:
-i) les interroger au sujet de leur destination afin de pouvoir les contacter,
-ii) les interroger au sujet de leur itinéraire afin de vérifier s’ils ont séjourné
+les interroger au sujet de leur itinéraire afin de vérifier s’ils ont séjourné
 dans une zone affectée ou à proximité, ou sur leurs autres contacts
 éventuels avec une infection ou une contamination avant leur arrivée, et
 vérifier les documents sanitaires de ces voyageurs s’ils sont exigés aux
 termes du présent Règlement, et/ou
 iii) exiger un examen médical non invasif, c’est-à-dire l’examen le moins
 intrusif possible pour atteindre l’objectif de santé publique;
-
 b)
 
 exiger l’inspection des bagages, cargaisons, conteneurs, moyens de transport, marchandises, colis postaux et restes humains.
@@ -1239,16 +1248,15 @@ Exploitants de moyens de transport
 
 1. Les Etats Parties prennent toutes les mesures possibles compatibles avec le
 présent Règlement pour assurer que les exploitants de moyens de transport:
+a)
+
+appliquent les mesures sanitaires recommandées par l’OMS et adoptées par
+l’Etat Partie;
 21
 
 0.818.103
 
 Lutte contre les maladies
-
-a)
-
-appliquent les mesures sanitaires recommandées par l’OMS et adoptées par
-l’Etat Partie;
 
 b)
 
@@ -1257,7 +1265,8 @@ adoptées par l’Etat Partie aux fins de leur application à bord; et
 
 c)
 
-maintiennent en permanence les moyens de transport dont ils sont responsables exempts de sources d’infection ou de contamination, notamment de vecteurs et de réservoirs. L’application de mesures destinées à éliminer les
+maintiennent en permanence les moyens de transport dont ils sont responsables exempts de sources d’infection ou de contamination, notamment de
+vecteurs et de réservoirs. L’application de mesures destinées à éliminer les
 sources d’infection ou de contamination peut être exigée si des signes de
 leur présence sont découverts.
 
@@ -1305,6 +1314,8 @@ Moyens de transport affectés
 
 1. Si des signes cliniques ou des symptômes et des informations se fondant sur des
 faits ou des éléments attestant qu’il existe un risque pour la santé publique, notamment des sources d’infection et de contamination, sont découverts à bord d’un
+moyen de transport, l’autorité compétente considère que le moyen de transport est
+affecté et peut:
 
 22
 
@@ -1312,8 +1323,6 @@ Règlement sanitaire international (2005)
 
 0.818.103
 
-moyen de transport, l’autorité compétente considère que le moyen de transport est
-affecté et peut:
 a)
 
 désinfecter, décontaminer, désinsectiser ou dératiser ce moyen de transport,
@@ -1370,15 +1379,15 @@ technique rend ce déroutement dangereux.
 2. Sous réserve des dispositions de l’art. 43 ou de celles des accords internationaux
 applicables, la libre pratique ne peut être refusée, pour des raisons de santé publique, à un navire ou un aéronef par les Etats Parties; en particulier, il ne peut être
 empêché de procéder à l’embarquement ou au débarquement, au déchargement ou
+au chargement de marchandises ou de ravitaillement, ni d’embarquer du carburant,
+de l’eau, de la nourriture et des provisions. Les Etats Parties peuvent subordonner
+l’autorisation de libre pratique à une inspection et, si une source d’infection ou de
 23
 
 0.818.103
 
 Lutte contre les maladies
 
-au chargement de marchandises ou de ravitaillement, ni d’embarquer du carburant,
-de l’eau, de la nourriture et des provisions. Les Etats Parties peuvent subordonner
-l’autorisation de libre pratique à une inspection et, si une source d’infection ou de
 contamination est découverte à bord, à la désinfection, à la décontamination, à la
 désinsectisation ou à la dératisation du navire ou de l’aéronef, ou à d’autres mesures
 nécessaires pour prévenir la propagation de l’infection ou de la contamination.
@@ -1425,6 +1434,7 @@ commandant de bord d’un aéronef peut prendre toutes les mesures d’urgence q
 peuvent être nécessaires pour protéger la santé et la sécurité des passagers. Il
 informe l’autorité compétente dès que possible de toute mesure prise en application
 du présent paragraphe.
+
 24
 
 Règlement sanitaire international (2005)
@@ -1438,8 +1448,7 @@ Camions, trains et autocars civils aux points d’entrée
 L’OMS, en consultation avec les Etats Parties, élabore des principes directeurs pour
 l’application de mesures sanitaires aux camions, trains et autocars civils se présentant aux points d’entrée et franchissant un poste-frontière.
 
-Chapitre III
-Dispositions spéciales applicables aux voyageurs
+Chapitre III Dispositions spéciales applicables aux voyageurs
 Art. 30
 
 Voyageurs en observation à des fins de santé publique
@@ -1489,6 +1498,7 @@ l’art. 23:
 a)
 
 se soumettre à l’examen médical le moins invasif et le moins intrusif possible pour atteindre l’objectif de santé publique visé;
+
 25
 
 0.818.103
@@ -1551,8 +1561,7 @@ Conteneurs et zones de chargement des conteneurs
 conteneurs utilisent, dans le trafic international, des conteneurs exempts de sources
 d’infection ou de contamination, notamment de vecteurs et de réservoirs, en particulier au cours de l’empotage.
 2. Les Etats Parties veillent, dans la mesure du possible, à ce que les zones de
-chargement des conteneurs demeurent exemptes de sources d’infection ou de
-contamination, notamment de vecteurs et de réservoirs.
+chargement des conteneurs demeurent exemptes de sources d’infection ou de contamination, notamment de vecteurs et de réservoirs.
 
 26
 
@@ -1571,7 +1580,9 @@ chargement des conteneurs pour l’inspection et l’isolement des conteneurs.
 usages multiples.
 
 Titre VI
+
 Documents sanitaires
+
 Art. 35
 
 Règle générale
@@ -1602,13 +1613,13 @@ Déclaration maritime de santé
 1. Avant sa première escale sur le territoire d’un Etat Partie, le capitaine d’un navire
 s’assure de l’état de santé à bord et, à moins que cet Etat Partie ne l’exige pas, il
 remplit et remet à l’autorité compétente du port, à l’arrivée ou avant l’arrivée du
+navire si celui-ci est doté de l’équipement voulu et si l’Etat Partie exige qu’elle lui
 27
 
 0.818.103
 
 Lutte contre les maladies
 
-navire si celui-ci est doté de l’équipement voulu et si l’Etat Partie exige qu’elle lui
 soit remise à l’avance, une Déclaration maritime de santé qui est contresignée par le
 médecin de bord, s’il y en a un.
 2. Le capitaine ou, s’il y en a un, le médecin de bord, fournit à l’autorité compétente
@@ -1649,10 +1660,7 @@ la Déclaration générale d’aéronef relative aux questions sanitaires; ou
 b)
 
 d’exiger la présentation de la partie de la Déclaration générale d’aéronef
-relative aux questions sanitaires en application d’une recommandation
-concernant les aéronefs en provenance de zones affectées ou de l’exiger des
-aéronefs pouvant être autrement porteurs d’une source d’infection ou de
-contamination.
+relative aux questions sanitaires en application d’une recommandation concernant les aéronefs en provenance de zones affectées ou de l’exiger des aéronefs pouvant être autrement porteurs d’une source d’infection ou de contamination.
 
 L’Etat Partie informe les exploitants d’aéronefs ou leurs représentants de ces prescriptions.
 
@@ -1693,7 +1701,9 @@ que, de l’avis de l’autorité compétente du port où l’opération est pra
 effet sur le certificat de contrôle sanitaire de navire.
 
 Titre VII
+
 Droits
+
 Art. 40
 
 Droits perçus au titre des mesures sanitaires concernant
@@ -1705,6 +1715,7 @@ a)
 
 tout examen médical prévu par le présent Règlement, ou tout examen complémentaire, qui peut être exigé par l’Etat Partie pour s’assurer de l’état de
 santé du voyageur examiné;
+
 29
 
 0.818.103
@@ -1799,7 +1810,9 @@ marchandises ou colis postaux nationaux et étrangers.
 jours avant la perception de tout droit y figurant.
 
 Titre VIII
+
 Dispositions générales
+
 Art. 42
 
 Mise en oeuvre des mesures sanitaires
@@ -1848,13 +1861,13 @@ tout conseil ou avis spécifique disponible émis par l’OMS.
 3. Un Etat Partie qui applique les mesures sanitaires supplémentaires visées au
 par. 1 du présent article, qui entravent de manière importante le trafic international,
 fournit à l’OMS les raisons de santé publique et les informations scientifiques qui la
-justifient. L’OMS communique ces informations à d’autres Etats Parties et commu31
+justifient. L’OMS communique ces informations à d’autres Etats Parties et communique les informations concernant les mesures sanitaires appliquées. Aux fins du
+31
 
 0.818.103
 
 Lutte contre les maladies
 
-nique les informations concernant les mesures sanitaires appliquées. Aux fins du
 présent article, entrave importante s’entend généralement du refus de laisser entrer
 ou partir les voyageurs internationaux, les bagages, les cargaisons, les conteneurs,
 les moyens de transport, les marchandises et objets assimilés, ou du report de plus de
@@ -1975,8 +1988,7 @@ Lutte contre les maladies
 
 Titre IX
 Liste d’experts du RSI, Comité d’urgence et Comité d’examen
-Chapitre I
-Liste d’experts du RSI
+Chapitre I Liste d’experts du RSI
 Art. 47
 
 Composition
@@ -1993,8 +2005,7 @@ informe périodiquement les Etats Parties et les organisations intergouvernement
 et organisations d’intégration économique régionale compétentes de la composition
 de la Liste d’experts du RSI.
 
-Chapitre II
-Le Comité d’urgence
+Chapitre II Le Comité d’urgence
 Art. 48
 
 Mandat et composition
@@ -2019,18 +2030,18 @@ d’experts de l’Organisation. Le Directeur général détermine la durée du 
 membres afin d’assurer la continuité de l’examen d’un événement particulier et de
 ses conséquences. Le Directeur général choisit les membres du Comité d’urgence
 sur la base des compétences et de l’expérience requises pour une séance particulière
-et en tenant dûment compte des principes d’une représentation géographique équitable. L’un au moins des membres du Comité d’urgence devrait être un expert désigné
-par un Etat Partie sur le territoire duquel l’événement survient.
+et en tenant dûment compte des principes d’une représentation géographique équitable. L’un au moins des membres du Comité d’urgence devrait être un expert
+désigné par un Etat Partie sur le territoire duquel l’événement survient.
+3. Le Directeur général peut, de sa propre initiative ou à la demande du Comité
+d’urgence, nommer un ou plusieurs experts techniques pour conseiller le Comité.
 
 34
 
 Règlement sanitaire international (2005)
 
-0.818.103
-
-3. Le Directeur général peut, de sa propre initiative ou à la demande du Comité
-d’urgence, nommer un ou plusieurs experts techniques pour conseiller le Comité.
 Art. 49
+
+0.818.103
 
 Procédure
 
@@ -2063,19 +2074,19 @@ proposer au Directeur général de mettre fin à une urgence de santé publique 
 portée internationale et/ou aux recommandations temporaires, et peuvent présenter
 un exposé à cet effet au Comité d’urgence.
 
+Chapitre III Le Comité d’examen
+Art. 50
+
+Mandat et composition
+
+1. Le Directeur général crée un Comité d’examen qui exerce les fonctions suivantes:
+
 35
 
 0.818.103
 
 Lutte contre les maladies
 
-Chapitre III
-Le Comité d’examen
-Art. 50
-
-Mandat et composition
-
-1. Le Directeur général crée un Comité d’examen qui exerce les fonctions suivantes:
 a)
 
 adresser des recommandations techniques au Directeur général concernant
@@ -2115,14 +2126,7 @@ et ses institutions spécialisées et d’autres organisations intergouvernement
 organisations non gouvernementales compétentes en relations officielles avec
 l’OMS à désigner des représentants pour assister aux sessions du Comité. Ces représentants peuvent soumettre des mémorandums et, avec l’accord du Président, faire
 des déclarations sur les sujets à l’examen. Ils n’ont pas le droit de vote.
-
-36
-
-Règlement sanitaire international (2005)
-
 Art. 52
-
-0.818.103
 
 Rapports
 
@@ -2133,6 +2137,13 @@ adressés au Directeur général. Le texte du rapport ne peut pas être modifié
 l’accord du Comité.
 2. Si les conclusions du Comité d’examen ne sont pas unanimes, tout membre a le
 droit d’exprimer un ou des avis professionnels divergents dans un rapport individuel
+
+36
+
+Règlement sanitaire international (2005)
+
+0.818.103
+
 ou de groupe, qui indique les raisons pour lesquelles une opinion dissidente est
 formulée et qui fait partie du rapport du Comité.
 3. Le rapport du Comité est soumis au Directeur général, qui communique les avis
@@ -2158,7 +2169,8 @@ c)
 
 le Directeur général peut demander à tout Etat Partie, toute organisation intergouvernementale ou toute organisation non gouvernementale en relations
 officielles avec l’OMS de mettre à la disposition du Comité d’examen les
-informations dont ils disposent concernant l’objet des recommandations permanentes proposées, tel qu’indiqué par le Comité d’examen;
+informations dont ils disposent concernant l’objet des recommandations
+permanentes proposées, tel qu’indiqué par le Comité d’examen;
 
 d)
 
@@ -2169,7 +2181,8 @@ Comité d’examen. Ces experts n’ont pas le droit de vote;
 e)
 
 les rapports contenant les avis et conseils du Comité d’examen sur les
-recommandations permanentes sont transmis au Directeur général pour examen et décision. Le Directeur général communique les avis et conseils du
+recommandations permanentes sont transmis au Directeur général pour
+examen et décision. Le Directeur général communique les avis et conseils du
 Comité d’examen à l’Assemblée de la Santé;
 
 f)
@@ -2181,14 +2194,10 @@ g)
 
 le Directeur général soumet les recommandations permanentes à l’Assemblée de la Santé suivante pour examen.
 
-37
-
-0.818.103
-
-Lutte contre les maladies
-
 Titre X
+
 Dispositions finales
+
 Art. 54
 
 Présentation de rapports et examen
@@ -2197,6 +2206,12 @@ Présentation de rapports et examen
 l’application du présent Règlement selon ce qu’aura décidé l’Assemblée de la Santé.
 2. L’Assemblée de la Santé examine périodiquement le fonctionnement du présent
 Règlement. A cette fin, elle peut demander conseil au Comité d’examen par
+37
+
+0.818.103
+
+Lutte contre les maladies
+
 l’intermédiaire du Directeur général. Le premier de ces examens a lieu au plus tard
 cinq ans après l’entrée en vigueur du présent Règlement.
 3. L’OMS procède périodiquement à des études pour examiner et évaluer le fonctionnement de l’annexe 2. Le premier de ces examens est entrepris un an au plus tard
@@ -2232,19 +2247,20 @@ général, qui fait tout son possible pour le régler.
 3. Un Etat Partie peut à tout moment déclarer par écrit au Directeur général qu’il
 accepte de soumettre à l’arbitrage obligatoire tous les différends concernant
 l’interprétation ou l’application du présent Règlement auxquels il est partie ou tel
-différend spécifique l’opposant à tout autre Etat Partie qui accepte la même obligation. L’arbitrage se déroule conformément au Règlement facultatif de la Cour per38
-
-Règlement sanitaire international (2005)
-
-0.818.103
-
-manente d’arbitrage pour l’arbitrage des différends entre deux Etats en vigueur à la
+différend spécifique l’opposant à tout autre Etat Partie qui accepte la même obligation. L’arbitrage se déroule conformément au Règlement facultatif de la Cour permanente d’arbitrage pour l’arbitrage des différends entre deux Etats en vigueur à la
 date de présentation de la demande d’arbitrage. Les Etats Parties qui sont convenus
 d’accepter l’arbitrage comme obligatoire acceptent la sentence arbitrale comme étant
 obligatoire et définitive. Le Directeur général en informe l’Assemblée de la Santé
 s’il y a lieu.
 4. Aucune des dispositions du présent Règlement ne porte atteinte au droit qu’ont
 les Etats Parties en vertu de tout accord international auquel ils sont parties, de
+
+38
+
+Règlement sanitaire international (2005)
+
+0.818.103
+
 recourir aux mécanismes de règlement des différends mis en place par d’autres
 organisations intergouvernementales ou en vertu d’un accord international.
 5. En cas de différend entre l’OMS et un ou plusieurs Etats Parties au sujet de
@@ -2290,13 +2306,7 @@ pathogènes.
 Parties qui sont membres d’une organisation d’intégration économique régionale
 appliquent les règles communes en vigueur au sein de cette organisation dans le
 cadre de leurs relations mutuelles.
-
-39
-
-0.818.103
 Art. 58
-
-Lutte contre les maladies
 
 Accords et règlements sanitaires internationaux
 
@@ -2316,6 +2326,11 @@ c)
 
 Arrangement international concernant la suppression des patentes de santé,
 signé à Paris le 22 décembre 1934;
+39
+
+0.818.103
+
+Lutte contre les maladies
 
 d)
 
@@ -2329,9 +2344,8 @@ Convention portant modification de la Convention sanitaire internationale du
 
 f)
 
-Convention sanitaire internationale de 1944 portant modification de la
-Convention du 21 juin 1926, ouverte à la signature à Washington le
-15 décembre 1944;
+Convention sanitaire internationale de 1944 portant modification de la Convention du 21 juin 1926, ouverte à la signature à Washington le 15 décembre
+1944;
 
 g)
 
@@ -2362,8 +2376,8 @@ en vigueur, à l’exception des art. 2, 9, 10, 11, 16 à 53 inclus, 61 et 62, a
 s’appliquent les dispositions pertinentes du par. 1 du présent article.
 Art. 59
 
-Entrée en vigueur; délai prévu pour formuler un refus
-ou des réserves
+Entrée en vigueur; délai prévu pour formuler un refus ou
+des réserves
 
 1. Le délai prévu à l’art. 22 de la Constitution de l’OMS pour refuser le présent
 Règlement ou un amendement à celui-ci ou y formuler des réserves est de 18 mois à
@@ -2371,20 +2385,14 @@ compter de la date de notification, par le Directeur général, de l’adoption 
 Règlement ou dudit amendement au présent Règlement par l’Assemblée de la Santé.
 Un refus ou une réserve reçus par le Directeur général après l’expiration de ce délai
 sera sans effet.
+2. Le présent Règlement entre en vigueur 24 mois après la date de notification visée
+au par. 1 du présent article, excepté à l’égard:
+
 4
 5
 
 40
 
-RS 0.818.101
-RS 0.818.102
-
-Règlement sanitaire international (2005)
-
-0.818.103
-
-2. Le présent Règlement entre en vigueur 24 mois après la date de notification visée
-au par. 1 du présent article, excepté à l’égard:
 a)
 
 d’un Etat qui a refusé le Règlement ou un amendement à celui-ci conformément à l’art. 61;
@@ -2401,7 +2409,14 @@ le Directeur général visée au par. 1 du présent article et qui n’est pas d
 partie au présent Règlement, à l’égard duquel le Règlement entre en vigueur
 comme prévu à l’art. 60; et
 
+RS 0.818.101
+RS 0.818.102
+
+Règlement sanitaire international (2005)
+
 d)
+
+0.818.103
 
 d’un Etat non Membre de l’OMS mais qui accepte le présent Règlement
 et à l’égard duquel ce dernier entre en vigueur conformément au par. 1 de
@@ -2439,6 +2454,15 @@ Réserves
 1. Tout Etat peut formuler des réserves au Règlement en application du présent
 article. Ces réserves ne doivent pas être incompatibles avec l’objet et le but du
 présent Règlement.
+2. Toute réserve au présent Règlement doit être notifiée au Directeur général conformément aux dispositions du par. 1 de l’art. 59 et de l’art. 60, le par. 1 de l’art. 63
+ou le par. 1 de l’art. 64 selon le cas. Un Etat non Membre de l’OMS doit aviser le
+Directeur général de toute réserve qu’il fait dans sa notification d’acceptation du
+présent Règlement. Tout Etat qui formule des réserves doit en faire connaître les
+motifs au Directeur général.
+3. Un refus partiel du présent Règlement ou d’un amendement à celui-ci équivaut à
+une réserve.
+4. En application des dispositions du par. 2 de l’art. 65, le Directeur général notifie
+toute réserve reçue au titre du par. 2 du présent article. Le Directeur général:
 
 41
 
@@ -2446,16 +2470,6 @@ présent Règlement.
 
 Lutte contre les maladies
 
-2. Toute réserve au présent Règlement doit être notifiée au Directeur général
-conformément aux dispositions du par. 1 de l’art. 59 et de l’art. 60, le par. 1 de
-l’art. 63 ou le par. 1 de l’art. 64 selon le cas. Un Etat non Membre de l’OMS doit
-aviser le Directeur général de toute réserve qu’il fait dans sa notification
-d’acceptation du présent Règlement. Tout Etat qui formule des réserves doit en faire
-connaître les motifs au Directeur général.
-3. Un refus partiel du présent Règlement ou d’un amendement à celui-ci équivaut à
-une réserve.
-4. En application des dispositions du par. 2 de l’art. 65, le Directeur général notifie
-toute réserve reçue au titre du par. 2 du présent article. Le Directeur général:
 a)
 
 si la réserve a été formulée avant l’entrée en vigueur du présent Règlement,
@@ -2491,13 +2505,7 @@ répercussions pratiques de la réserve sur l’application du présent Règleme
 9. Le Directeur général soumet la réserve et l’avis du Comité d’examen, le cas
 échéant, à l’Assemblée de la Santé pour examen. Si l’Assemblée de la Santé, par un
 vote à la majorité simple, s’oppose à la réserve au motif qu’elle est incompatible
-avec l’objet et le but du présent Règlement, la réserve n’est pas acceptée et le pré42
-
-Règlement sanitaire international (2005)
-
-0.818.103
-
-sent Règlement n’entre en vigueur à l’égard de l’Etat réservataire qu’après qu’il a
+avec l’objet et le but du présent Règlement, la réserve n’est pas acceptée et le présent Règlement n’entre en vigueur à l’égard de l’Etat réservataire qu’après qu’il a
 retiré sa réserve conformément à l’art. 63. Si l’Assemblée de la Santé accepte la
 réserve, le présent Règlement entre en vigueur à l’égard de l’Etat réservataire avec
 cette réserve.
@@ -2509,6 +2517,12 @@ Retrait d’un refus et d’une réserve
 moyennant une notification adressée au Directeur général. Dans ce cas, le Règlement entre en vigueur à l’égard de cet Etat à la date de la réception, par le Directeur
 général, de la notification, sauf si l’Etat émet une réserve lorsqu’il retire son refus,
 auquel cas le Règlement entre en vigueur comme prévu à l’art. 62. En aucun cas, le
+42
+
+Règlement sanitaire international (2005)
+
+0.818.103
+
 Règlement n’entre en vigueur à l’égard de cet Etat avant un délai de 24 mois après la
 date de la notification visée au par. 1 de l’art. 59.
 2. Tout ou partie d’une réserve peuvent à tout moment être retirés par l’Etat Partie
@@ -2540,13 +2554,7 @@ autres Parties à tout accord ou règlement sanitaire international visé à l�
 devenu Partie au présent Règlement ou à tout amendement au présent Règlement,
 toute notification reçue par l’OMS en application des art. 60 à 64 respectivement,
 ainsi que toute décision prise par l’Assemblée de la Santé en application de l’art. 62.
-
-43
-
-0.818.103
 Art. 66
-
-Lutte contre les maladies
 
 Textes authentiques
 
@@ -2558,6 +2566,13 @@ Parties à tout accord ou règlement sanitaire international visé à l’art. 5
 notification prévue au par. 1 de l’art. 59.
 3. Au moment de l’entrée en vigueur du présent Règlement, le Directeur général en
 transmet des copies certifiées conformes au Secrétaire général de l’Organisation des
+
+43
+
+0.818.103
+
+Lutte contre les maladies
+
 Nations Unies pour enregistrement, conformément à l’art. 102 de la Charte des
 Nations Unies6.
 
@@ -2773,9 +2788,8 @@ de sortie; et
 
 g)
 
-d’assurer l’accès à des équipements spéciaux et à du personnel qualifié
-convenablement protégé, pour permettre le transfert des voyageurs pouvant
-être porteurs d’une source d’infection ou de contamination.
+d’assurer l’accès à des équipements spéciaux et à du personnel qualifié convenablement protégé, pour permettre le transfert des voyageurs pouvant être
+porteurs d’une source d’infection ou de contamination.
 
 0.818.103
 
@@ -2783,8 +2797,8 @@ Règlement sanitaire international (2005)
 
 Annexe 2
 
-Instrument de décision permettant d’évaluer et de notifier
-les événements qui peuvent constituer une urgence de santé
+Instrument de décision permettant d’évaluer et de notifier les
+événements qui peuvent constituer une urgence de santé
 publique de portée internationale
 Evénements détectés par le système de surveillance national (voir annexe 1)
 
@@ -2824,8 +2838,10 @@ présence des maladies
 ci-après entraîne toujours
 l’utilisation de l’algorithme,
 car il a été démontré qu’elles
-pouvaient avoir d’ importantes répercussions sur la santé
-publique et étaient susceptibles de se propager rapidement au plan internationalb:
+pouvaient avoir d’ importantes répercussions sur la
+santé publique et étaient
+susceptibles de se propager
+rapidement au plan internationalb:
 – Choléra
 – Peste pulmonaire
 – Fièvre jaune
@@ -2919,16 +2935,16 @@ L’événement est-il inhabituel ou inattendu?
 II. L’événement est-il inhabituel ou inattendu?
 4. L’événement est-il inhabituel?
 EXEMPLES D’ÉVÉNEMENTS INHABITUELS:
-9 L’événement est causé par un agent inconnu, ou bien la source, le vecteur,
+ L’événement est causé par un agent inconnu, ou bien la source, le vecteur,
 la voie de transmission sont inhabituels ou inconnus.
-9 L’évolution des cas est plus grave que prévu (notamment le taux de morbidité
+ L’évolution des cas est plus grave que prévu (notamment le taux de morbidité
 ou de létalité) ou s’accompagne de symptômes inhabituels.
-9 La survenue de l’événement est inhabituelle pour la zone, la saison ou la
+ La survenue de l’événement est inhabituelle pour la zone, la saison ou la
 population.
 
 5. L’événement est-il inattendu dans une perspective de santé publique?
 EXEMPLES D’ÉVÉNEMENTS INATTENDUS:
-9 L’événement est causé par une maladie/un agent qui a déjà été éliminé(e) ou
+ L’événement est causé par une maladie/un agent qui a déjà été éliminé(e) ou
 éradiqué(e) dans l’Etat Partie ou qui n’a pas été signalé(e) précédemment.
 L’EVENEMENT EST-IL INHABITUEL OU INATTENDU?
 Répondre «oui» si l’on a répondu «oui» aux questions 4 ou 5 ci-dessus.
@@ -2947,12 +2963,7 @@ Y a-t-il un facteur quelconque qui fasse craindre la possibilité d’un mouveme
 
 EXEMPLES DE CIRCONSTANCES FAVORABLES À UNE PROPAGATION
 INTERNATIONALE:
-9
-
-9
-9
-
-Quand il y a des signes de propagation locale, un cas indicateur (ou d’autres
+ Quand il y a des signes de propagation locale, un cas indicateur (ou d’autres
 cas qui lui sont associés) observé[s] le mois précédent:
 – sujet ayant effectué un voyage international au cours de cette période
 (ou pendant une durée équivalant à la période d’incubation si l’agent
@@ -2961,12 +2972,11 @@ pathogène est connu); ou
 manifestation sportive, conférence, etc.); ou
 – sujet ayant eu un contact rapproché avec un voyageur international ou une
 population très mobile.
-Evénement causé par une contamination de l’environnement qui risque de se
+ Evénement causé par une contamination de l’environnement qui risque de se
 propager au-delà des frontières internationales.
-Evénement survenant dans une zone de trafic international intense ayant une
+ Evénement survenant dans une zone de trafic international intense ayant une
 capacité limitée de contrôle sanitaire, de détection dans l’environnement ou
 de décontamination.
-
 Y A-T-IL UN RISQUE IMPORTANT DE PROPAGATION INTERNATIONALE?
 Répondre «oui» si l’on a répondu «oui» aux questions 6 ou 7 ci-dessus.
 
@@ -3005,12 +3015,26 @@ Les Etats Parties ayant répondu « oui » à la question de savoir si l’évé
 
 52
 
-Annexe 3
-
 0.818.103
 
-53
+Règlement sanitaire international (2005)
 
+Annexe 3
+
+Modèle de certificat d’exemption de contrôle sanitaire de navire/certificat de contrôle sanitaire de navire
+Port: …………….....…………… Date: ……...……………………
+Le présent certificat rend compte de l’inspection et:
+1. de l’exemption du contrôle ou
+2. des mesures appliquées
+Nom du navire ou du bateau de navigation intérieure: ……...………………… Pavillon: ……...………………… No: d’immatriculation/OMI: ……...……………
+Au moment de l’inspection, les cales étaient déchargées/chargées de ......…..................... tonnes de cargaison
+Nom et adresse du bureau d’inspection ………….......………………
+
+Certificat d’exemption de contrôle sanitaire de navire
+Secteurs, (systèmes et services)
+inspectés
+
+Cuisine
 Cambuse
 Entrepôts de stockage
 Cale(s)/cargaison
@@ -3020,57 +3044,20 @@ Quartiers:
 – cabines des passagers
 – pont
 
-Cuisine
-
-Secteurs, (systèmes et services)
-inspectés
+53
 
 Signes constatés1
 
 Résultats de l’analyse
 des échantillons 2
 
-Certificat d’exemption de contrôle sanitaire de navire
+Certificat de contrôle sanitaire de navire
+Documents examinés
 
 Journal du médecin
 de bord
 Journal de bord
 Autres
-
-Documents examinés
-
-Mesures de lutte
-appliquées
-
-Date de réinspection
-
-Remarques concernant les conditions
-observées
-
-Certificat de contrôle sanitaire de navire
-
-Port: …………….....…………… Date: ……...……………………
-Le présent certificat rend compte de l’inspection et:
-1. de l’exemption du contrôle ou
-2. des mesures appliquées
-Nom du navire ou du bateau de navigation intérieure: ……...………………… Pavillon: ……...………………… No: d’immatriculation/OMI: ……...……………
-Au moment de l’inspection, les cales étaient déchargées/chargées de ......…..................... tonnes de cargaison
-Nom et adresse du bureau d’inspection ………….......………………
-
-Modèle de certificat d’exemption de contrôle sanitaire de navire/certificat de contrôle sanitaire de navire
-
-Règlement sanitaire international (2005)
-
-54
-
-2
-
-1
-
-Résultats de l’analyse
-des échantillons 2
-
-Documents examinés
 
 Mesures de lutte
 appliquées
@@ -3082,21 +3069,25 @@ observées
 
 0.818.103
 
-a) Signes d’infection ou de contamination, y compris: vecteurs à tous les stades de leur croissance, réservoirs animaux de vecteurs, rongeurs ou autres espèces
-qui pourraient être porteurs de maladies humaines, risques microbiologiques, chimiques et autres pour la santé humaine, mesures d’hygiène insuffisantes;
-b) Information concernant des cas humains (à faire figurer dans la déclaration maritime de santé).
-Résultats de l’analyse des échantillons prélevés à bord: résultats à fournir dans les plus brefs délais au capitaine du navire et, si une nouvelle inspection est
-requise, à l’escale suivante, la plus appropriée compte tenu de la date de réinspection indiquée dans le certificat.
-Les certificats d’exemption de contrôle sanitaire et les certificats de contrôle sanitaire sont valables six mois au maximum; toutefois, la durée de validité peut
-être prolongée d’un mois si l’inspection ne peut pas être effectuée au port et s’il n’y a aucun signe d’infection ou de contamination.
+Lutte contre les maladies
 
-Les mesures de lutte indiquées ont été appliquées à la date
-ci-dessous.
-Nom et titre de l’agent qui délivre le certificat: …………………………… Signature et sceau: …………………………Date: ………………………………
+Secteurs, (systèmes et services)
+inspectés
 
 Signes constatés1
 
-Aucun signe constaté. Le navire/bateau est exempté de mesures de lutte.
+Résultats de l’analyse
+des échantillons 2
+
+Documents examinés
+
+Mesures de lutte
+appliquées
+
+Date de réinspection
+
+Remarques concernant les conditions
+observées
 
 Eau potable
 Eaux usées
@@ -3108,11 +3099,32 @@ Services médicaux
 Autres secteurs spécifiés –
 voir pièce jointe
 Pour les secteurs non concernés, indiquer «sans objet»
+Aucun signe constaté. Le navire/bateau est exempté de mesures de lutte.
 
-Secteurs, (systèmes et services)
+Les mesures de lutte indiquées ont été appliquées à la date
+ci-dessous.
+Nom et titre de l’agent qui délivre le certificat: …………………………… Signature et sceau: …………………………Date: ………………………………
+1
+
+2
+
+54
+
+a) Signes d’infection ou de contamination, y compris: vecteurs à tous les stades de leur croissance, réservoirs animaux de vecteurs, rongeurs ou autres espèces
+qui pourraient être porteurs de maladies humaines, risques microbiologiques, chimiques et autres pour la santé humaine, mesures d’hygiène insuffisantes;
+b) Information concernant des cas humains (à faire figurer dans la déclaration maritime de santé).
+Résultats de l’analyse des échantillons prélevés à bord: résultats à fournir dans les plus brefs délais au capitaine du navire et, si une nouvelle inspection est
+requise, à l’escale suivante, la plus appropriée compte tenu de la date de réinspection indiquée dans le certificat.
+Les certificats d’exemption de contrôle sanitaire et les certificats de contrôle sanitaire sont valables six mois au maximum; toutefois, la durée de validité peut
+être prolongée d’un mois si l’inspection ne peut pas être effectuée au port et s’il n’y a aucun signe d’infection ou de contamination.
+
+0.818.103
+
+Règlement sanitaire international (2005)
+
+Pièce jointe au modèle de certificat d’exemption de contrôle sanitaire de navire/certificat de contrôle sanitaire de navire
+Secteurs/installations/ systèmes
 inspectés
-
-Lutte contre les maladies
 
 Signes constatés
 
@@ -3120,10 +3132,6 @@ Résultats de l’analyse
 des échantillons
 
 Documents examinés
-
-55
-
-Lorsque des secteurs figurant sur cette liste ne sont pas concernés, indiquez «sans objet».
 
 Nourriture
 Source
@@ -3148,22 +3156,17 @@ Fonctionnement
 Médicaments
 Autres secteurs inspectés
 
-Secteurs/installations/ systèmes
-inspectés
+Lorsque des secteurs figurant sur cette liste ne sont pas concernés, indiquez «sans objet».
+
+55
 
 Mesures de lutte
 appliquées
 
 Date de réinspection
 
-Pièce jointe au modèle de certificat d’exemption de contrôle sanitaire de navire/certificat de contrôle sanitaire de navire
-
-Règlement sanitaire international (2005)
-
 Remarques concernant
 les conditions observées
-
-0.818.103
 
 0.818.103
 
@@ -3259,13 +3262,6 @@ doivent en être informées à l’avance par l’autorité compétente qui en f
 de contrôle sanitaire de navire.
 6. Un moyen de transport est considéré comme suspect et doit être inspecté pour y
 déceler la présence de vecteurs ou réservoirs:
-
-57
-
-0.818.103
-
-Lutte contre les maladies
-
 a)
 
 s’il y a à bord un cas possible de maladie à transmission vectorielle;
@@ -3274,8 +3270,12 @@ b)
 
 si un cas possible de maladie à transmission vectorielle est survenu à bord au
 cours d’un voyage international; ou
+57
 
+0.818.103
 c)
+
+Lutte contre les maladies
 
 si ce moyen de transport a quitté une zone affectée alors que les vecteurs
 présents à bord pouvaient encore être porteurs de maladie.
@@ -3322,8 +3322,8 @@ parents ou tuteurs doit le signer à sa place. La signature d’un illettré doi
 9. Si le clinicien responsable est d’avis que la vaccination ou l’administration d’une
 prophylaxie est contre-indiquée pour des raisons médicales, il remet à l’intéressé un
 certificat de contre-indication dûment motivé, rédigé en anglais ou en français et, le
-cas échéant, dans une autre langue en plus de l’anglais ou du français, que les autorités compétentes du lieu d’arrivée doivent prendre en compte. Le clinicien responsable et les autorités compétentes informent l’intéressé de tout risque associé à la nonvaccination ou à la non-utilisation de la prophylaxie conformément aux dispositions
-de l’art. 23, par. 4.
+cas échéant, dans une autre langue en plus de l’anglais ou du français, que les autorités compétentes du lieu d’arrivée doivent prendre en compte. Le clinicien responsable et les autorités compétentes informent l’intéressé de tout risque associé à la
+non-vaccination ou à la non-utilisation de la prophylaxie conformément aux dispositions de l’art. 23, par. 4.
 10. Un document équivalent délivré par les forces armées à un membre actif de ces
 forces sera accepté en lieu et place d’un certificat international conforme au modèle
 figurant dans la présente annexe:
@@ -3473,12 +3473,11 @@ que son certificat de vaccination ne soit devenu valable entre-temps.
 
 i)
 
-Les voyageurs en possession d’un certificat d’exemption de vaccination
-antiamarile signé par un médecin autorisé ou un agent de santé agréé peuvent néanmoins être autorisés à entrer sur le territoire, sous réserve des dispositions de l’alinéa précédent de la présente annexe et pour autant qu’ils
-aient reçu des informations sur la protection contre les vecteurs de la fièvre
-jaune. Les voyageurs qui n’ont pas été mis en quarantaine peuvent être tenus
-de signaler tout symptôme fébrile ou tout autre symptôme pertinent à
-l’autorité compétente et placés sous surveillance.
+Les voyageurs en possession d’un certificat d’exemption de vaccination antiamarile signé par un médecin autorisé ou un agent de santé agréé peuvent
+néanmoins être autorisés à entrer sur le territoire, sous réserve des dispositions de l’alinéa précédent de la présente annexe et pour autant qu’ils aient
+reçu des informations sur la protection contre les vecteurs de la fièvre jaune.
+Les voyageurs qui n’ont pas été mis en quarantaine peuvent être tenus de signaler tout symptôme fébrile ou tout autre symptôme pertinent à l’autorité
+compétente et placés sous surveillance.
 
 63
 
@@ -3603,11 +3602,20 @@ Médecin de bord (s’il y a lieu)
 
 66
 
-67
+0.818.103
+
+Règlement sanitaire international (2005)
+
+Pièce jointe au modèle de déclaration maritime de santé
+Nom
 
 *
 
-Nom
+67
+
+Classe ou
+fonctions
+à bord
 
 Age
 
@@ -3639,59 +3647,54 @@ au patient
 
 Observations
 
-0.818.103
-
 Indiquer: 1) si la personne s’est rétablie, si elle est encore malade ou si elle est décédée; et 2) si la personne est encore à bord, si elle a été évacuée (donner le
 nom du port ou de l’aéroport), ou si son corps a été immergé.
-
-Classe ou
-fonctions
-à bord
-
-Pièce jointe au modèle de déclaration maritime de santé
-
-Règlement sanitaire international (2005)
 
 0.818.103
 
 Lutte contre les maladies
 
-Annexe 9
+Annexe 97
 
-Ce document fait partie de la déclaration générale d’aéronef
-promulguée par l’Organisation internationale de l’Aviation
-civile∗
-Partie relative aux questions sanitaires de la déclaration générale
-d’aéronef
+Ce document8 fait partie de la déclaration générale d’aéronef
+promulguée par l’Organisation de l’Aviation civile internationale
+Partie relative aux questions sanitaires de la Déclaration générale
+d’aéronef9
 Déclaration de santé
-Cas de maladie, à l’exclusion du mal de l’air ou des accidents (y compris les personnes présentant des symptômes ou signes tels qu’éruption, fièvre, frissons, diarrhée),
-constatés à bord ou débarqués au cours du voyage …....……………………………
-……..……………………………………………………………………..…………
-Présence à bord d’autres affections susceptibles d’être à l’origine de la propagation
-d’une maladie …....……………………………………………………………………
-..…………………..………….....................................................................................
-Détails se rapportant à chaque désinsectisation ou autre mesure d’hygiène (lieu, date,
-heure, méthode) pratiquée en cours de vol. S’il n’y a pas eu de désinsectisation en
-cours de vol, donner des précisions sur la désinsectisation la plus récente .................
-.....................................................................................................................................
-Signature (si nécessaire): ...........................................
+Nom et numéro de siège ou fonction des personnes à bord atteintes de maladies
+autres que le mal de l’air ou des accidents, qui peuvent souffrir d’une maladie
+transmissible (la présence de fièvre [température égale ou supérieure à 38 °C
+(100 °F)] accompagnée d’un ou de plusieurs des signes et symptômes suivants:
+malaise évident; toux persistante; respiration pénible; diarrhée continue; vomissement continu; éruptions cutanées; ecchymose ou saignement sans antécédent traumatique; ou confusion mentale apparue nouvellement, accroît la possibilité que la
+personne souffre de maladie transmissible), ainsi que des cas de maladie débarqués
+au cours d’un arrêt précédent
+…………………………………………………………………………………………
+…………………………………………………………………………………………
+Renseignements détaillés sur chaque désinsectisation ou autre opération sanitaire
+(lieu, date, heure, méthode) effectuée au cours du vol. S’il n’y a pas eu de désinsectisation en cours de vol, donner des précisions sur la désinsectisation la plus
+récente ………………………………………………………………………………...
+…………………………………………………………………………………………
+Signature, s’il y a lieu, avec date et heure …………………………
 
-Membre de l’équipage concerné
+Membre d’équipage intéressé
 
-∗
+7
+8
+9
 
 68
 
-Un groupe de travail informel s’est réuni pendant la deuxième session du groupe de
-travail intergouvernemental et a recommandé des changements à apporter au présent
-document que l’OMS communiquera à l’Organisation de l’Aviation civile internationale
-pour suite à donner.
+Nouvelle teneur selon l'amendement du 3 avril 2008, en vigueur depuis le 15 juillet 2007
+(RO 2009 1013).
+http://www.who.int/gb/ebwha/pdf_files/A61/A61_7-fr.pdf
+On pourra trouver le document complet sur le site Web de l’Organisation de l’Aviation
+civile internationale, Direction de la navigation aérienne (ANB), Section de médecine aéronautique (MED): http://www.icao.int/icao/fr/med/guidelines-f.htm.
 
 0.818.103
 
-Règlement sanitaire international (2005)
+R sanitaire international (2005)
 
-Champ d’application le 13 novembre 20087
+Champ d’application le 11 août 201510
 Etats parties
 
 Entrée en vigueur
@@ -3735,8 +3738,6 @@ Chili
 Chine*
 Chypre
 Colombie
-Comores
-Congo (Kinshasa)
 
 15 juin
 15 juin
@@ -3777,10 +3778,8 @@ Congo (Kinshasa)
 15 juin
 15 juin
 15 juin
-15 juin
-15 juin
 
-7
+10
 
 2007
 2007
@@ -3821,11 +3820,10 @@ Congo (Kinshasa)
 2007
 2007
 2007
-2007
-2007
 
+RO 2007 2471, 2009 345, 2015 2937.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 69
 
@@ -3837,6 +3835,8 @@ Etats parties
 
 Entrée en vigueur
 
+Comores
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
@@ -3881,9 +3881,9 @@ Iraq
 Irlande
 Islande
 Israël
-Italie
-Jamaïque
 
+15 juin
+15 juin
 15 juin
 15 juin
 15 juin
@@ -3922,8 +3922,6 @@ Jamaïque
 15 juin
 15 juin
 8 août
-15 juin
-15 juin
 15 juin
 15 juin
 15 juin
@@ -3982,12 +3980,14 @@ Jamaïque
 
 0.818.103
 
-Règlement sanitaire international (2005)
+R sanitaire international (2005)
 
 Etats parties
 
 Entrée en vigueur
 
+Italie
+Jamaïque
 Japon
 Jordanie
 Kazakhstan
@@ -4001,6 +4001,7 @@ Lettonie
 Liban
 Libéria
 Libye
+Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
@@ -4031,9 +4032,6 @@ Nioué
 Norvège
 Nouvelle-Zélande
 Oman
-Ouganda
-Ouzbékistan
-Pakistan
 
 15 juin
 15 juin
@@ -4048,6 +4046,9 @@ Pakistan
 15 juin
 15 juin
 15 juin
+15 juin
+15 juin
+28 mars
 15 juin
 15 juin
 15 juin
@@ -4078,9 +4079,6 @@ Pakistan
 15 juin
 15 juin
 15 juin
-15 juin
-15 juin
-15 juin
 
 2007
 2007
@@ -4095,6 +4093,9 @@ Pakistan
 2007
 2007
 2007
+2007
+2007
+2012
 2007
 2007
 2007
@@ -4125,9 +4126,6 @@ Pakistan
 2007
 2007
 2007
-2007
-2007
-2007
 71
 
 0.818.103
@@ -4138,6 +4136,9 @@ Etats parties
 
 Entrée en vigueur
 
+Ouganda
+Ouzbékistan
+Pakistan
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
@@ -4171,6 +4172,7 @@ Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -4180,10 +4182,6 @@ Syrie
 Tadjikistan
 Tanzanie
 Tchad
-Thaïlande
-Timor-Leste
-Togo
-Tonga*
 
 15 juin
 15 juin
@@ -4221,7 +4219,7 @@ Tonga*
 15 juin
 15 juin
 15 juin
-15 juin
+16 avril
 15 juin
 15 juin
 15 juin
@@ -4270,7 +4268,7 @@ Tonga*
 2007
 2007
 2007
-2007
+2013
 2007
 2007
 2007
@@ -4283,12 +4281,16 @@ Tonga*
 
 0.818.103
 
-Règlement sanitaire international (2005)
+R sanitaire international (2005)
 
 Etats parties
 
 Entrée en vigueur
 
+Thaïlande
+Timor-Leste
+Togo
+Tonga*
 Trinité-et-Tobago
 Tunisie
 Turkménistan
@@ -4316,34 +4318,36 @@ Zimbabwe
 15 juin
 15 juin
 15 juin
+15 juin
+15 juin
+15 juin
+15 juin
 
-*
-**
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
 
-a
-
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-
-Réserves et déclarations
-Objections
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en anglais pourront être consultés à l’adresse du site
-Internet de l’Organisation mondiale de la santé (OMS):
-http://www.who.int/csr/ihr/states parties/fr/index.html ou obtenus à la Direction du droit
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la santé
+(OMS): www.who.int/csr/ihr/states parties/fr/index.html ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-Déclarations de la Présidence au nom des Etats parties à l’Union européenne.
+a Déclarations de la Présidence au nom des Etats parties à l’Union européenne.
 
 73
 
