@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Internationales Übereinkommen von 1990 vom 30. November 1990 über Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet der Ölverschmutzung (mit Anlage)"
 lang: "de"
-version: "2012-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20120307/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20120307-de-pdf-a.pdf"
+version: "2015-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20150811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20150811-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19952
 Schweizerische Beitrittsurkunde hinterlegt am 4. Juli 1996
 In Kraft getreten für die Schweiz am 4. Oktober 1996
 
-(Stand am 7. März 2012)
+(Stand am 11. August 2015)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der Notwendigkeit, die menschliche Umwelt im Allgemeinen und
@@ -38,8 +38,7 @@ sofortige und wirksame Massnahmen wesentlich sind, um den Schaden, der aus
 einem solchen Ereignis entstehen kann, auf ein Mindestmass zu beschränken,
 unter Betonung der Bedeutung einer wirksamen Vorbereitung für die Bekämpfung
 von Ölverschmutzungsereignissen sowie der wichtigen Rolle, die in diesem Zusammenhang der Mineralölwirtschaft und der Schifffahrtsindustrie zukommt
-sowie in Erkenntnis der Bedeutung gegenseitiger Unterstützung und internationaler
-Zusammenarbeit insbesondere im Zusammenhang mit dem Austausch von Informationen über die den einzelnen Staaten zur Verfügung stehenden Mittel zur Bekämpfung von Ölverschmutzungsereignissen, der Aufstellung von Vorsorgeplänen für
+
 AS 1998 1016; BBl 1995 IV 241
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
@@ -61,6 +60,8 @@ SR 0.814.288.2
 
 Schutz des ökologischen Gleichgewichts
 
+sowie in Erkenntnis der Bedeutung gegenseitiger Unterstützung und internationaler
+Zusammenarbeit insbesondere im Zusammenhang mit dem Austausch von Informationen über die den einzelnen Staaten zur Verfügung stehenden Mittel zur Bekämpfung von Ölverschmutzungsereignissen, der Aufstellung von Vorsorgeplänen für
 Ölverschmutzungen, dem Austausch von Berichten über bedeutende Ereignisse mit
 möglichen Auswirkungen auf die Meeresumwelt oder die Küste und damit zusammenhängende Interessen von Staaten sowie Forschungs- und Entwicklungsvorhaben
 in Bezug auf Mittel zur Bekämpfung der Verschmutzung der Meeresumwelt durch
@@ -82,17 +83,15 @@ besonderen Bedürfnisse der Entwicklungsländer und insbesondere der kleinen Ins
 in der Erwägung, dass diese Ziele am besten durch den Abschluss eines Internationalen Übereinkommens über Vorsorge, Bekämpfung und Zusammenarbeit auf dem
 Gebiet der Ölverschmutzung erreicht werden können –
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Allgemeine Bestimmungen
 
 (1) Die Vertragsparteien verpflichten sich, einzeln oder gemeinsam alle geeigneten
 Massnahmen im Einklang mit diesem Übereinkommen und seiner Anlage zu ergreifen, um sich auf Ölverschmutzungsereignisse vorzubereiten und sie zu bekämpfen.
-(2) Die Anlage zu diesem Übereinkommen ist Bestandteil des Übereinkommens;
-jede Bezugnahme auf dieses Übereinkommen ist gleichzeitig eine Bezugnahme auf
-die Anlage.
-(3) Dieses Übereinkommen findet keine Anwendung auf Kriegsschiffe, Flottenhilfsschiffe oder sonstige einem Staat gehörende oder von ihm betriebene Schiffe, die
-derzeit im Staatsdienst stehen und ausschliesslich anderen als Handelszwecken die7
+
+7
 8
 
 2
@@ -101,11 +100,15 @@ SR 0.814.291
 [AS 1998 1046. 1999 740]
 
 Vorsorge, Bekämpfung und Zusammenarbeit
-auf dem Gebiet der Ölverschmutzung. Übereink.
+auf dem Gebiet der Ölverschmutzung. Internationales Übereink.von 1990
 
 0.814.290
 
-nen. Jedoch stellt jede Vertragspartei durch geeignete, den Betrieb oder die Betriebsfähigkeit nicht beeinträchtigende Massnahmen sicher, dass derartige ihr gehörende
+(2) Die Anlage zu diesem Übereinkommen ist Bestandteil des Übereinkommens;
+jede Bezugnahme auf dieses Übereinkommen ist gleichzeitig eine Bezugnahme auf
+die Anlage.
+(3) Dieses Übereinkommen findet keine Anwendung auf Kriegsschiffe, Flottenhilfsschiffe oder sonstige einem Staat gehörende oder von ihm betriebene Schiffe, die
+derzeit im Staatsdienst stehen und ausschliesslich anderen als Handelszwecken dienen. Jedoch stellt jede Vertragspartei durch geeignete, den Betrieb oder die Betriebsfähigkeit nicht beeinträchtigende Massnahmen sicher, dass derartige ihr gehörende
 oder von ihr betriebene Schiffe soweit zumutbar und durchführbar in Übereinstimmung mit diesem Übereinkommen handeln.
 Art. 2
 
@@ -150,7 +153,12 @@ Der Ausdruck «Organisation» bezeichnet die Internationale SeeschifffahrtsOrgan
 
 Der Ausdruck «Generalsekretär» bezeichnet den Generalsekretär der Organisation.
 
+3
+
+0.814.290
 Art. 3
+
+Schutz des ökologischen Gleichgewichts
 
 Notfallpläne für Ölverschmutzungen
 
@@ -161,13 +169,8 @@ Ein Schiff, das einen Notfallplan für Ölverschmutzungen nach Buchstabe a
 mitführen muss, unterliegt während seines Aufenthalts in einem Hafen oder
 an einem der Küste vorgelagerten Umschlagplatz im Hoheitsbereich einer
 Vertragspartei der Überprüfung durch von dieser Vertragspartei ordnungsgemäss ermächtigte Bedienstete in Übereinstimmung mit den in bestehenden
-3
-
-0.814.290
-
-Schutz des ökologischen Gleichgewichts
-
 internationalen Übereinkünften oder in den innerstaatlichen Rechtsvorschriften vorgesehenen Verfahren.
+
 (2) Jede Vertragspartei schreibt vor, dass die Betreiber von der Küste vorgelagerten
 Einrichtungen in ihrem Hoheitsbereich über Notfallpläne für Ölverschmutzungen
 verfügen, die mit dem nach Artikel 6 geschaffenen innerstaatlichen System abgestimmt und nach den von der zuständigen innerstaatlichen Behörde vorgesehenen
@@ -203,6 +206,11 @@ i) im Fall eines Schiffes dem nächstgelegenen Küstenstaat,
 ii) im Fall einer der Küste vorgelagerten Einrichtung dem Staat, dessen
 Hoheitsgewalt die Einrichtung untersteht;
 
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Internationales Übereink.von 1990
+
+0.814.290
+
 c)
 
 schreibt vor, dass für Seehäfen und Ölumschlaganlagen in ihrem Hoheitsbereich verantwortliche Personen der zuständigen innerstaatlichen Behörde
@@ -216,12 +224,7 @@ Luftfahrzeuge und anderen zuständigen Dienststellen oder Bediensteten an,
 der zuständigen innerstaatlichen Behörde beziehungsweise dem nächstgelegenen Küstenstaat unverzüglich jedes beobachtete Vorkommnis auf See, in
 einem Seehafen oder in einer Ölumschlaganlage, bei dem Öl ins Meer gelangt, oder das Vorhandensein von Öl im Meer zu melden;
 
-Vorsorge, Bekämpfung und Zusammenarbeit
-auf dem Gebiet der Ölverschmutzung. Übereink.
-
 e)
-
-0.814.290
 
 ersucht die Führer ziviler Luftfahrzeuge, dem nächstgelegenen Küstenstaat
 unverzüglich jedes beobachtete Vorkommnis auf See, bei dem Öl ins Meer
@@ -261,18 +264,19 @@ Vorgehen beschlossen haben.
 soll diese Vertragspartei der Organisation unmittelbar oder gegebenenfalls über die
 zuständige regionale Organisation oder die zuständigen regionalen Einrichtungen die
 Angaben nach Absatz 1 Buchstaben b und c zur Verfügung stellen.
+
+5
+
+0.814.290
+
+Schutz des ökologischen Gleichgewichts
+
 (3) Wenn es durch die Schwere des Ölverschmutzungsereignisses gerechtfertigt ist,
 werden andere davon betroffene Staaten dringend ersucht, die Organisation unmittelbar oder gegebenenfalls über die zuständigen regionalen Organisationen oder Einrichtungen über ihre Bewertung des Ausmasses der Bedrohung ihrer Interessen sowie über alle ergriffenen oder geplanten Massnahmen zu unterrichten.
 (4) Die Vertragsparteien sollen, soweit durchführbar, für den Informationsaustausch
 und Nachrichtenverkehr mit anderen Staaten und der Organisation das von der
 Organisation ausgearbeitete Verfahren zur Meldung von Ölverschmutzungen benutzen.
-
-5
-
-0.814.290
 Art. 6
-
-Schutz des ökologischen Gleichgewichts
 
 Innerstaatliche und regionale Systeme für Vorsorgeund Bekämpfungsmassnahmen
 
@@ -294,6 +298,9 @@ einen innerstaatlichen Vorsorgeplan für Vorsorge- und Bekämpfungsmassnahmen, i
 (2) Ausserdem hält jede Vertragspartei im Rahmen ihrer Möglichkeiten entweder
 allein oder im Rahmen zwei- oder mehrseitiger Zusammenarbeit sowie gegebenenfalls in Zusammenarbeit mit der Mineralölwirtschaft und der Schifffahrtsindustrie,
 mit Hafenbehörden und sonstigen in Betracht kommenden Stellen folgendes vor:
+
+6
+
 a)
 
 einen Grundbestand an dezentral gelagertem und der jeweiligen Gefahr angemessenem Gerät zur Bekämpfung ausgelaufenen Öls samt den dazugehörigen Einsatzplänen;
@@ -309,7 +316,12 @@ c)
 detaillierte Pläne und Nachrichtenmittel für die Bekämpfung eines Ölverschmutzungsereignisses. Diese Mittel sollen ununterbrochen zur Verfügung
 stehen;
 
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Internationales Übereink.von 1990
+
 d)
+
+0.814.290
 
 einen Mechanismus oder eine Regelung zur Koordinierung der Bekämpfung
 eines Ölverschmutzungsereignisses, gegebenenfalls einschliesslich der Möglichkeiten zur Mobilisierung der erforderlichen Einsatzkräfte und -mittel.
@@ -319,14 +331,7 @@ oder über die zuständige regionale Organisation oder die zuständigen regional
 Einrichtungen laufend unterrichtet wird über
 a)
 
-6
-
 den Sitz, die Fernmeldeanschlüsse und gegebenenfalls die Zuständigkeitsbereiche der in Absatz 1 Buchstabe a genannten Behörden und sonstigen Stellen;
-
-Vorsorge, Bekämpfung und Zusammenarbeit
-auf dem Gebiet der Ölverschmutzung. Übereink.
-
-0.814.290
 
 b)
 
@@ -370,17 +375,16 @@ Forschung und Entwicklung
 (1) Die Vertragsparteien kommen überein, unmittelbar oder gegebenenfalls über die
 Organisation oder die zuständigen regionalen Organisationen oder Einrichtungen bei
 der Förderung von Forschungs- und Entwicklungsvorhaben zur Hebung des Standes
-der Technik im Bereich der Vorsorge und Bekämpfung auf dem Gebiet der Ölverschmutzung sowie beim Austausch der Ergebnisse solcher Vorhaben einschliesslich
-Technologien und Verfahren der Überwachung, Eindämmung, Wiedergewinnung,
-Dispersion und Reinigung sowie sonstiger Methoden zur Verringerung oder Milderung der Auswirkungen von Ölverschmutzungen und zur Wiederherstellung des
-ursprünglichen Zustands zusammenzuarbeiten.
-
 7
 
 0.814.290
 
 Schutz des ökologischen Gleichgewichts
 
+der Technik im Bereich der Vorsorge und Bekämpfung auf dem Gebiet der Ölverschmutzung sowie beim Austausch der Ergebnisse solcher Vorhaben einschliesslich
+Technologien und Verfahren der Überwachung, Eindämmung, Wiedergewinnung,
+Dispersion und Reinigung sowie sonstiger Methoden zur Verringerung oder Milderung der Auswirkungen von Ölverschmutzungen und zur Wiederherstellung des
+ursprünglichen Zustands zusammenzuarbeiten.
 (2) Zu diesem Zweck verpflichten sich die Vertragsparteien, unmittelbar oder gegebenenfalls über die Organisation oder die zuständigen regionalen Organisationen
 oder Einrichtungen die notwendigen Verbindungen zwischen den Forschungseinrichtungen der Vertragsparteien herzustellen.
 (3) Die Vertragsparteien kommen überein, unmittelbar oder über die Organisation
@@ -423,11 +427,10 @@ bei Vorsorge- und Bekämpfungsmassnahmen
 
 Die Vertragsparteien bemühen sich um den Abschluss zwei- oder mehrseitiger
 Übereinkünfte über die Vorsorge und Bekämpfung auf dem Gebiet der Ölverschmutzung. Abschriften derartiger Übereinkünfte sind der Organisation zu übermitteln, die sie den Vertragsparteien auf Ersuchen zur Verfügung stellen soll.
-
 8
 
 Vorsorge, Bekämpfung und Zusammenarbeit
-auf dem Gebiet der Ölverschmutzung. Übereink.
+auf dem Gebiet der Ölverschmutzung. Internationales Übereink.von 1990
 
 Art. 11
 
@@ -549,7 +552,7 @@ für den Schutz der Meeresumwelt zur Zeit der Beschlussfassung über
 die Änderung festzusetzenden Zeitabschnitts, der mindestens zehn Monate betragen muss, als angenommen, sofern nicht innerhalb dieser Zeit
 
 Vorsorge, Bekämpfung und Zusammenarbeit
-auf dem Gebiet der Ölverschmutzung. Übereink.
+auf dem Gebiet der Ölverschmutzung. Internationales Übereink.von 1990
 
 0.814.290
 
@@ -659,7 +662,7 @@ bezeichneten längeren Zeitabschnitts wirksam.
 12
 
 Vorsorge, Bekämpfung und Zusammenarbeit
-auf dem Gebiet der Ölverschmutzung. Übereink.
+auf dem Gebiet der Ölverschmutzung. Internationales Übereink.von 1990
 
 Art. 18
 
@@ -671,8 +674,7 @@ Verwahrer
 (2) Der Generalsekretär
 a)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
-oder ihm beigetreten sind,
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind,
 i) von jeder neuen Unterzeichnung oder Hinterlegung einer Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunde unter Angabe des
 Zeitpunkts,
@@ -736,14 +738,14 @@ solchen Ersuchens berücksichtigen die hilfeleistenden Vertragsparteien in angem
 (4) Dieses Übereinkommen ist nicht so auszulegen, als beeinträchtige es in irgendeiner Weise die Rechte der Vertragsparteien, von Dritten die Kosten für Massnahmen zur Bekämpfung einer Verschmutzung oder einer drohenden Verschmutzung
 aufgrund anderer anwendbarer Bestimmungen und Regeln des innerstaatlichen
 Rechtes und des Völkerrechts wiederzuerlangen. Hierbei sind das Internationale
-Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und das Internationale Übereinkommen von 1971 über die Errichtung eines
-14
+Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungs14
 
 Vorsorge, Bekämpfung und Zusammenarbeit
-auf dem Gebiet der Ölverschmutzung. Übereink.
+auf dem Gebiet der Ölverschmutzung. Internationales Übereink.von 1990
 
 0.814.290
 
+schäden und das Internationale Übereinkommen von 1971 über die Errichtung eines
 Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden sowie
 spätere Änderungen dieser Übereinkommen besonders zu beachten.
 
@@ -753,7 +755,7 @@ spätere Änderungen dieser Übereinkommen besonders zu beachten.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 7. März 201210
+Geltungsbereich am 11. August 201510
 Vertragsstaaten
 
 Ratifikation
@@ -776,6 +778,7 @@ Chile
 China
 Hongkong
 Macau
+Côte d’Ivoire
 Dänemark
 Färöer
 Deutschland
@@ -815,12 +818,6 @@ Italien
 15. Oktober
 30. März
 
-10
-
-16
-
-Inkrafttreten
-
 1992
 2008 B
 2005 B
@@ -837,47 +834,59 @@ Inkrafttreten
 1997 B
 1998 B
 
+8. Juli
 22. Oktober
-1996
 18. Februar
-2003
 15. Februar
-1995
 31. August
-2001 B
 19. Januar
-1998 B
 29. Januar
-2002 B
 9. Oktober
-1995 B
 16. Mai
-2008 B
 21. Juli
-1993
-6. November 1992
+6. November
 12. April
-2005 B
 20. Februar
-1996 B
 2. Juni
-2010
 7. März
-1995
 2. Oktober
-2002
-10. Dezember 1997 B
-17. November 1997 B
+10. Dezember
+17. November
 25. Februar
-1998 B
 26. April
-2001 B
 21. Juni
-1993
 24. März
-1999
 2. März
+
+2013 B
+1996
+2003
+1995
+2001 B
+1998 B
+2002 B
+1995 B
+2008 B
+1993
+1992
+2005 B
+1996 B
+2010
+1995
+2002
+1997 B
+1997 B
+1998 B
+2001 B
+1993
 1999
+1999
+
+10
+
+16
+
+Inkrafttreten
 
 13. Mai
 1995
@@ -913,6 +922,8 @@ Inkrafttreten
 2001
 01. Mai
 2001
+8. Oktober
+2013
 22. Januar
 1997
 18. Februar
@@ -956,24 +967,23 @@ Inkrafttreten
 2. Juni
 1999
 
-AS 1998 1029, 2003 2448, 2005 1671, 2008 23 4135 und 2012 1575.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
-
-0.814.290
+AS 1998 1016, 2003 2448, 2005 1671, 2008 23 4135, 2012 1575 und 2015 2935.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 Vorsorge, Bekämpfung und Zusammenarbeit
-auf dem Gebiet der Ölverschmutzung. Übereink.
+auf dem Gebiet der Ölverschmutzung. Internationales Übereink.von 1990
+
+0.814.290
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-Inkrafttreten
-
 Jamaika
 Japan
+Jemen
 Jordanien
 Kamerun
 Kanada
@@ -1015,66 +1025,84 @@ Oman
 Pakistan
 Palau
 Peru
-Polen
 
-8. September 2000 B
-17. Oktober 1995 B
+8. September
+17. Oktober
+10. Mai
 14. April
-2004 B
-18. September 2009 B
+18. September
 7. März
-1994 B
 4. Juli
-2003 B
 8. Mai
-2007 B
 21. Juli
-1999 B
 11. Juni
-2008 B
 5. Januar
-2000 B
-7. Dezember 2004 B
-9. November 1999 B
+7. Dezember
+9. November
 12. Januar
-1998 B
 10. April
-2008 B
-30. November 2001 B
+30. November
 30. März
-2005
 5. Oktober
-1995 B
 18. Juni
-2004 B
-23. Dezember 2002
+23. Dezember
 20. Mai
-2002
 30. Juli
-1997 B
 21. Januar
-2003
 29. April
-2003
-16. Oktober 1995 B
-22. November 1999 B
-2. Dezember 1999 B
+16. Oktober
+22. November
+2. Dezember
 13. Mai
-1994 B
-19. Oktober 1999 B
-9. November 2005 B
+19. Oktober
+9. November
 18. Juni
-2007 B
 2. Juli
-1999 B
-1. Dezember 1994
+1. Dezember
 13. Oktober
+10. Oktober
+
+2000 B
+1995 B
+2013 B
+2004 B
+2009 B
+1994 B
+2003 B
+2007 B
+1999 B
+2008 B
+2000 B
+2004 B
+1999 B
+1998 B
+2008 B
+2001 B
+2005
+1995 B
+2004 B
+2002
+2002
+1997 B
+2003
+2003
+1995 B
+1999 B
+1999 B
+1994 B
+1999 B
+2005 B
+2007 B
+1999 B
+1994
 2006
-10. Oktober 2010
+2010
 
 8. Dezember 2000
 17. Januar
 1996
+10. August
+2013
 14. Juli
 2004
 18. Dezember 2009
@@ -1136,22 +1164,22 @@ Polen
 2010
 
 10. Oktober
-2010
 10. Oktober
-2010
 25. Mai
-1993 B
 8. März
-1994
 26. Juni
-2008 B
 21. Juli
-1993 B
-29. September 2011 B
+29. September
 24. April
+
+2010
+2010
+1993 B
+1994
+2008 B
+1993 B
+2011 B
 2002
-12. Juni
-2003
 
 10. Oktober
 2010
@@ -1167,7 +1195,9 @@ Polen
 29. Dezember 2011
 24. Juli
 2002
-12. September 2003
+
+Inkrafttreten
+
 17
 
 0.814.290
@@ -1179,8 +1209,8 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Inkrafttreten
-
+Philippinen
+Polen
 Portugal
 Rumänien
 Russland
@@ -1197,11 +1227,13 @@ Slowenien
 Spanien
 St. Kitts und Nevis
 Südafrika
+Sudan
 Syrien
 Tansania
 Thailand
 Tonga
 Trinidad und Tobago
+Togo
 Tunesien
 Türkei
 Uruguay
@@ -1211,58 +1243,85 @@ Vereinigte Staaten
 Vereinigtes Königreich
 Insel Man
 
+6. Februar
+12. Juni
 27. Februar
-2006 B
-17. November 2000 B
-18. September 2009 B
+17. November
+18. September
 20. Mai
-2004 B
 18. Mai
-2004 B
 30. Juli
-2009 B
 30. März
-1992
 4. Juli
-1996 B
 24. März
-1994
 26. Juni
-1992 B
 10. März
-2008 B
 10. März
-1999 B
 31. Mai
-2001 B
 12. Januar
-1994
-7. Oktober 2004 B
+7. Oktober
 4. Juli
-2008 B
+21. Januar
 14. März
-2003
 16. Mai
-2006 B
 20. April
-2000 B
 1. Februar
-1996 B
 6. März
-2000 B
-23. Oktober 1995 B
+23. April
+23. Oktober
 1. Juli
-2004 B
-27. September 1994
+27. September
 18. Februar
-1999 B
-12. Dezember 1994
+12. Dezember
 27. März
-1992
-16. September 1997 B
+16. September
 16. Mai
+
+a
+
+18
+
+Inkrafttreten
+
+2014 B
+2003
+2006 B
+2000 B
+2009 B
+2004 B
+2004 B
+2009 B
+1992
+1996 B
+1994
+1992 B
+2008 B
+1999 B
+2001 B
+1994
+2004 B
+2008 B
+2015 B
+2003
+2006 B
+2000 B
+1996 B
+2000 B
+2012 B
+1995 B
+2004 B
+1994
+1999 B
+1994
+1992
+1997 B
 2003
 
+Das Übereinkommen gilt für das Königreich in Europa.
+
+6. Mai
+2014
+12. September 2003
 27. Mai
 2006
 17. Februar
@@ -1294,6 +1353,8 @@ Insel Man
 2005
 4. Oktober
 2008
+21. April
+2015
 14. Juni
 2003
 16. August
@@ -1304,6 +1365,8 @@ Insel Man
 1996
 6. Juni
 2000
+23. Juli
+2012
 23. Januar
 1996
 1. Oktober
@@ -1319,9 +1382,3 @@ Insel Man
 16. Dezember 1997
 16. Mai
 2003
-
-a
-
-18
-
-Das Übereinkommen gilt für das Königreich in Europa.
