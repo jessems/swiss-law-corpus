@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Convenzione internazionale del 1990 del 30 novembre 1990 sulla preparazione, la lotta e la cooperazione in materia di inquinamento da idrocarburi (con annesso)"
 lang: "it"
-version: "2012-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20120307/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20120307-it-pdf-a.pdf"
+version: "2015-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20150811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20150811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale l’11 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 4 luglio 1996
 Entrato in vigore per la Svizzera il 4 ottobre 1996
 
-(Stato 7 marzo 2012)
+(Stato 11 agosto 2015)
 
 Le Parti alla presente Convenzione,
 consapevoli della necessità di preservare l’ambiente dell’uomo in generale ed in
@@ -46,10 +46,9 @@ internazionale per quanto riguarda in particolare lo scambio di informazioni sui
 mezzi di cui dispongono gli Stati per far fronte ad incidenti di inquinamento da
 idrocarburi, la predisposizione di piani di emergenza contro l’inquinamento da
 idrocarburi, lo scambio di rapporti concernenti incidenti significativi suscettibili di
-RU 1998 1016; FF 1995 IV 229
+pregiudicare l’ambiente o il litorale marino e gli interessi connessi degli Stati, nonRU 1998 1016; FF 1995 IV 229
 1
-Il testo originale francese è pubblicato, sotto lo stesso numero, nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. a del DF dell’11 dic. 1995 (RU 1998 1015).
 3
@@ -67,7 +66,7 @@ RS 0.814.288.2
 
 Protezione dell’equilibrio ecologico
 
-pregiudicare l’ambiente o il litorale marino e gli interessi connessi degli Stati, nonché dei programmi di ricerca e di sviluppo sui mezzi per far fronte all’inquinamento
+ché dei programmi di ricerca e di sviluppo sui mezzi per far fronte all’inquinamento
 prodotto da idrocarburi dell’ambiente marino;
 tenendo conto del principio «chi inquina paga» come principio generale del diritto
 internazionale ambientale,
@@ -83,6 +82,7 @@ diritto del mare, in particolare la Parte XII di tale Convenzione,
 consapevoli della necessità di promuovere la cooperazione internazionale e di rafforzare i mezzi esistenti nazionali, regionali e globali di preparazione e di lotta,
 considerando che il modo migliore di conseguire tali obiettivi consiste nella conclusione di una Convenzione Internazionale sulla preparazione, la lotta e la cooperazione contro l’inquinamento prodotto da idrocarburi,
 hanno stabilito quanto segue:
+
 Art. 1
 
 Disposizioni generali
@@ -107,7 +107,7 @@ RS 0.814.291
 [RU 1998 1046. RU 1999 740]
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi. Conv.
+da idrocarburi. Conv. internazionale del 1990
 
 Art. 2
 
@@ -232,7 +232,7 @@ adottati dall’Organizzazione nella misura applicabile.
 4
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi. Conv.
+da idrocarburi. Conv. internazionale del 1990
 
 Art. 5
 
@@ -356,7 +356,7 @@ necessari provvedimenti legali o amministrativi per agevolare:
 6
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi. Conv.
+da idrocarburi. Conv. internazionale del 1990
 
 0.814.290
 
@@ -478,7 +478,7 @@ assistenza tecnica:
 i) agevolare la fornitura di assistenza tecnica agli Stati che hanno in funzione dispositivi di lotta contro gli incidenti di inquinamento da idrocarburi nazionali o regionali,
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi. Conv.
+da idrocarburi. Conv. internazionale del 1990
 
 ii)
 
@@ -600,7 +600,7 @@ generale che informerà le Parti di tale notifica e della data alla quale è per
 10
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi. Conv.
+da idrocarburi. Conv. internazionale del 1990
 
 Art. 15
 
@@ -703,7 +703,7 @@ Fatto a Londra, il 30 novembre 1990.
 RS 0.120
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi. Conv.
+da idrocarburi. Conv. internazionale del 1990
 
 0.814.290
 
@@ -751,7 +751,7 @@ ogni successivo emendamento a tali Convenzioni.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 7 marzo 201210
+Campo d’applicazione l’11 agosto 201510
 Stati partecipanti
 
 Ratifica
@@ -781,6 +781,7 @@ Colombia
 Comore
 Congo (Brazzaville)
 Corea (Sud)
+Costa d’Avorio
 Croazia
 Cuba
 Danimarca
@@ -790,13 +791,12 @@ Ecuador
 Egitto
 El Salvador
 Estonia
+Filippine
 Finlandia
 Francia
 Gabon
 Georgia
 Germania
-Ghana
-Giamaica
 
 2 gennaio
 8 marzo
@@ -840,6 +840,7 @@ Giamaica
 5 gennaio
 7 settembre
 9 novembre
+8 luglio
 12 gennaio
 10 aprile
 22 ottobre
@@ -849,18 +850,18 @@ Giamaica
 29 giugno
 9 ottobre
 16 maggio
+6 febbraio
 21 luglio
 6 novembre
 12 aprile
 20 febbraio
 15 febbraio
-2 giugno
-8 settembre
 
 2008 A
 2000 A
 2004 A
 1999 A
+2013 A
 1998 A
 2008 A
 1996
@@ -870,13 +871,12 @@ Giamaica
 1992
 1995 A
 2008 A
+2014 A
 1993
 1992
 2005 A
 1996 A
 1995
-2010
-2000 A
 
 10
 
@@ -908,6 +908,7 @@ Entrata in vigore
 5 aprile
 7 dicembre
 9 febbraio
+8 ottobre
 12 aprile
 10 luglio
 22 gennaio
@@ -917,17 +918,12 @@ Entrata in vigore
 13 maggio
 9 gennaio
 16 agosto
+6 maggio
 13 maggio
 13 maggio
 12 luglio
 20 maggio
 15 maggio
-2 settembre
-8 dicembre
-
-RU 1998 1029, 2003 2448, 2005 1671, 2008 23 4135 e 2012 1575.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 2008
 2005
@@ -953,6 +949,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2000
 2004
 2000
+2013
 1998
 2008
 1997
@@ -962,16 +959,19 @@ DFAE (www.dfae.admin.ch/trattati).
 1995
 1996
 2008
+2014
 1995
 1995
 2005
 1996
 1995
-2010
-2000
+
+RU 1998 1016, 2003 2448, 2005 1671, 2008 23 4135, 2012 1575 e 2015 2935. Una
+versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi. Conv.
+da idrocarburi. Conv. internazionale del 1990
 
 0.814.290
 
@@ -982,6 +982,8 @@ Adesione (A)
 
 Entrata in vigore
 
+Ghana
+Giamaica
 Giappone
 Gibuti
 Giordania
@@ -992,7 +994,6 @@ India
 Iran
 Irlanda
 Islanda
-Isole Marshall
 Israele
 Italia
 Kenya
@@ -1005,6 +1006,7 @@ Madagascar
 Malaysia
 Malta
 Marocco
+Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -1015,7 +1017,7 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassi*
+Paesi Bassia
 Aruba
 Curaçao
 Parte caraibica (Bonaire,
@@ -1024,9 +1026,9 @@ Sint Maarten
 Pakistan
 Palau
 Perù
-Polonia
-Portogallo
 
+2 giugno
+8 settembre
 17 ottobre
 19 gennaio
 14 aprile
@@ -1037,7 +1039,6 @@ Portogallo
 25 febbraio
 26 aprile
 21 giugno
-16 ottobre
 24 marzo
 2 marzo
 21 luglio
@@ -1050,6 +1051,7 @@ Portogallo
 30 luglio
 21 gennaio
 29 aprile
+16 ottobre
 22 novembre
 2 dicembre
 13 maggio
@@ -1064,6 +1066,8 @@ Portogallo
 13 ottobre
 10 ottobre
 
+2010
+2000 A
 1995 A
 1998 A
 2004 A
@@ -1074,7 +1078,6 @@ Portogallo
 1998 A
 2001 A
 1993
-1995 A
 1999
 1999
 1999 A
@@ -1087,6 +1090,7 @@ Portogallo
 1997 A
 2003
 2003
+1995 A
 1999 A
 1999 A
 1994 A
@@ -1101,6 +1105,8 @@ Portogallo
 2006
 2010
 
+2 settembre
+8 dicembre
 17 gennaio
 19 aprile
 14 luglio
@@ -1111,7 +1117,6 @@ Portogallo
 25 maggio
 26 luglio
 13 maggio
-16 gennaio
 24 giugno
 2 giugno
 21 ottobre
@@ -1124,6 +1129,7 @@ Portogallo
 30 ottobre
 21 aprile
 29 luglio
+16 gennaio
 22 febbraio
 2 marzo
 13 maggio
@@ -1138,6 +1144,8 @@ Portogallo
 13 ottobre
 10 ottobre
 
+2010
+2000
 1996
 1998
 2004
@@ -1148,7 +1156,6 @@ Portogallo
 1998
 2001
 1995
-1996
 1999
 1999
 1999
@@ -1161,6 +1168,7 @@ Portogallo
 1997
 2003
 2003
+1996
 2000
 2000
 1995
@@ -1180,32 +1188,24 @@ Portogallo
 21 luglio
 29 settembre
 24 aprile
-12 giugno
-27 febbraio
 
 2010
 2010
 1993 A
 2011 A
 2002 A
-2003
-2006 A
 
 10 ottobre
 10 ottobre
 13 maggio
 29 dicembre
 24 settembre
-12 settembre
-27 maggio
 
 2010
 2010
 1995
 2011
 2002
-2003
-2006
 15
 
 0.814.290
@@ -1217,6 +1217,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Polonia
+Portogallo
 Qatar
 Regno Unito
 Isola di Man
@@ -1234,10 +1236,12 @@ Slovenia
 Spagna
 Stati Uniti
 Sudafrica
+Sudan
 Svezia
 Svizzera
 Tanzania
 Thailandia
+Togo
 Tonga
 Trinidad e Tobago
 Tunisia
@@ -1245,7 +1249,10 @@ Turchia
 Uruguay
 Vanuatu
 Venezuela
+Yemen
 
+12 giugno
+27 febbraio
 8 maggio
 16 settembre
 16 maggio
@@ -1263,10 +1270,12 @@ Venezuela
 12 gennaio
 27 marzo
 4 luglio
+21 gennaio
 30 marzo
 4 luglio
 16 maggio
 20 aprile
+23 aprile
 1° febbraio
 6 marzo
 23 ottobre
@@ -1274,11 +1283,18 @@ Venezuela
 27 settembre
 18 febbraio
 12 dicembre
+10 maggio
+
+a
 
 16
 
+Per il Regno in Europa
+
 Entrata in vigore
 
+2003
+2006 A
 2007 A
 1997 A
 2003
@@ -1296,10 +1312,12 @@ Entrata in vigore
 1994
 1992
 2008 A
+2015 A
 1992
 1996 A
 2006 A
 2000 A
+2012 A
 1996 A
 2000 A
 1995 A
@@ -1307,7 +1325,10 @@ Entrata in vigore
 1994
 1999 A
 1994
+2013 A
 
+12 settembre
+27 maggio
 8 agosto
 16 dicembre
 16 maggio
@@ -1325,10 +1346,12 @@ Entrata in vigore
 13 maggio
 13 maggio
 4 ottobre
+21 aprile
 13 maggio
 4 ottobre
 16 agosto
 20 luglio
+23 luglio
 1° maggio
 6 giugno
 23 gennaio
@@ -1336,7 +1359,10 @@ Entrata in vigore
 13 maggio
 18 maggio
 13 maggio
+10 agosto
 
+2003
+2006
 2007
 1997
 2003
@@ -1354,10 +1380,12 @@ Entrata in vigore
 1995
 1995
 2008
+2015
 1995
 1996
 2006
 2000
+2012
 1996
 2000
 1996
@@ -1365,3 +1393,4 @@ Entrata in vigore
 1995
 1999
 1995
+2013
