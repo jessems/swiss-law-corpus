@@ -4,8 +4,8 @@ sr: "0.818.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/343"
 title: "Regolamento sanitario internazionale (2005) del 23 maggio 2005 (con allegati)"
 lang: "it"
-version: "2008-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20081113/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20081113-it-pdf-a.pdf"
+version: "2015-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/343/20150811/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-343-20150811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Regolamento sanitario internazionale (2005)2
 Adottato alla cinquantottesima Assemblea mondiale della Sanità il 23 maggio 2005
 Entrato in vigore per la Svizzera il 15 giugno 2007
 
-(Stato 13 novembre 2008)
+(Stato 11 agosto 2015)
 
 La cinquantottesima Assemblea mondiale della Sanità,
 avendo esaminato la bozza di revisione del Regolamento sanitario internazionale;
@@ -43,8 +43,7 @@ risoluzione, da riferirsi come «Regolamento sanitario internazionale (2005)»;
 che l’Assemblea mondiale della Sanità, in tale occasione, consideri il programma
 RU 2007 2471
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Revisione totale del Reg. sanitario internazionale del 25 lug. 1969 (RS 0.818.102).
 3
@@ -2332,14 +2331,14 @@ IMPATTO GRAVE SULLA SANITÀ PUBBLICA:
 
 L’evento ha un impatto grave sulla sanità pubblica?
 
-9
-9
-9
-9
-9
-9
-9
-9
+
+
+
+
+
+
+
+
 
 3.
 
@@ -2363,7 +2362,7 @@ e/o una vasta area geografica.
 l’evento attuale o per evitare nuovi casi?
 
 I SEGUENTI ESEMPI ILLUSTRANO CASI IN CUI SIA NECESSARIA ASSISTENZA:
-9
+
 
 Risorse umane, finanziarie, materiali o tecniche insufficienti – in particolare:
 – capacità di laboratorio o epidemiologica insufficiente per indagare sull’evento (attrezzatura,
@@ -2386,16 +2385,16 @@ L’evento è insolito o inaspettato?
 II. L’evento è insolito o inaspettato?
 4. L’evento è insolito?
 I SEGUENTI ESEMPI ILLUSTRANO EVENTI INSOLITI:
-9
+
 L’evento è causato da un agente sconosciuto o la fonte, il veicolo o la via di
 trasmissione sono insoliti o sconosciuti.
-9
+
 L’evoluzione dei casi è più grave del previsto (inclusa morbosità o letalità) o
 presenta sintomi insoliti.
-9 Si verificano eventi insoliti per tale area, stagione o popolazione.
+ Si verificano eventi insoliti per tale area, stagione o popolazione.
 5. L’evento è inaspettato dal punto di vista sanitario?
 GLI ESEMPI SEGUENTI ILLUSTRANO EVENTI INASPETTATI:
-9 L’evento causato è da una malattia/da un agente già eliminata/o o eradicata/o
+ L’evento causato è da una malattia/da un agente già eliminata/o o eradicata/o
 dallo Stato Parte o non precedentemente rilevata/o.
 L’EVENTO È INSOLITO O INASPETTATO?
 
@@ -2416,7 +2415,7 @@ frontiera dell’agente, veicolo o ospite?
 
 I SEGUENTI ESEMPI ILLUSTRANO CIRCOSTANZE CHE POSSONO INDURRE UNA
 DIFFUSIONE INTERNAZIONALE:
-9 In caso di prove attestanti una diffusione a livello locale, un caso indice
+ In caso di prove attestanti una diffusione a livello locale, un caso indice
 (o altri casi collegati) con anamnesi entro il mese precedente:
 – soggetto che ha effettuato un viaggio internazionale in questo periodo
 (o in un periodo corrispondente al periodo di incubazione in caso di agente
@@ -2424,9 +2423,9 @@ patogeno conosciuto); o
 – soggetto che ha partecipato a un raduno internazionale (pellegrinaggio,
 evento sportivo, conferenza ecc.); o
 – soggetto che ha avuto un contatto ravvicinato con un viaggiatore internazionale o una popolazione ad alta mobilità.
-9 Evento causato da una contaminazione ambientale che può potenzialmente
+ Evento causato da una contaminazione ambientale che può potenzialmente
 diffondersi a livello internazionale.
-9 Evento in un’area a intenso traffico internazionale con una limitata capacità
+ Evento in un’area a intenso traffico internazionale con una limitata capacità
 di sanificazione o di rilevamento o decontaminazione ambientale.
 ESISTE UN RISCHIO SIGNIFICATIVO DI DIFFUSIONE INTERNAZIONALE?
 Rispondere «sì» se si è risposto «sì» ai precedenti quesiti 6 e 7.
@@ -2466,11 +2465,24 @@ all’OMS in base all’articolo 6 del Regolamento sanitario internazionale.
 
 52
 
-Allegato 3
-
 0.818.103
 
-53
+Reg. sanitario internazionale (2005)
+
+Allegato 3
+
+Modello di certificato di esenzione dalla sanificazione della nave/certificato di sanificazione della nave
+Porto di: …………….....…………… Date: …......................................................................................................................................................…...……………………
+Il presente certificato registra l’ispezione e:
+1. l’esenzione dal controllo o
+2. le misure di controllo applicate
+Nome della nave o del mezzo di navigazione interna: …….....................…………. Bandiera: ………………….. N. di immatricolazione/IMO…….…………………
+Al momento dell’ispezione le stive erano scariche/cariche di ……..… tonnellate di ……………….................................................................................…….…………
+Nome e indirizzo dell’ufficiale che ha eseguito l’ispezione ………….......…..........................................................................................................................…….………
+
+Certificato di esenzione dalla sanificazione della nave
+Aree
+(impianti e servizi) ispezionate
 
 Cucina di bordo
 Cambusa
@@ -2483,53 +2495,18 @@ Alloggi:
 – coperta
 Acqua potabile
 
-Aree
-(impianti e servizi) ispezionate
+53
 
 Prove rilevate1
 
 Risultati dei campioni2
 
-Certificato di esenzione dalla sanificazione della nave
+Certificato di sanificazione della nave
+Documenti verificati
 
 Registro medico
 Giornale di bordo
 Altri
-
-Documenti verificati
-
-Misure di controllo
-applicate
-
-Data della nuova
-ispezione
-
-Commenti relativi alle
-condizioni riscontrate
-
-Certificato di sanificazione della nave
-
-Porto di: …………….....…………… Date: …......................................................................................................................................................…...……………………
-Il presente certificato registra l’ispezione e:
-1. l’esenzione dal controllo o
-2. le misure di controllo applicate
-Nome della nave o del mezzo di navigazione interna: …….....................…………. Bandiera: ………………….. N. di immatricolazione/IMO…….…………………
-Al momento dell’ispezione le stive erano scariche/cariche di ……..… tonnellate di ……………….................................................................................…….…………
-Nome e indirizzo dell’ufficiale che ha eseguito l’ispezione ………….......…..........................................................................................................................…….………
-
-Modello di certificato di esenzione dalla sanificazione della nave/certificato di sanificazione della nave
-
-Reg. sanitario internazionale (2005)
-
-54
-
-2
-
-1
-
-Risultati dei campioni2
-
-Documenti verificati
 
 Misure di controllo
 applicate
@@ -2542,20 +2519,25 @@ condizioni riscontrate
 
 0.818.103
 
-Le misure di controllo indicate sono state adottate alla data
-sottoindicata.
-Nome e incarico dell’ufficiale che rilascia il documento: ……………..……………… Firma e timbro: ………...……………… Data: ………....………………
-a) Prove di infezione o contaminazione, inclusi: vettori a tutti gli stadi di crescita, serbatoi animali per vettori; roditori o altre specie che potrebbero trasportare
-malattie umane, rischi microbiologici, chimici e diversi per la sanità dell’uomo; segni di misure sanitarie inadeguate.
-b) Informazioni relative a eventuali casi umani (da includere nella dichiarazione marittima di sanità).
-Risultati dei campioni prelevati a bordo. Analisi da fornire al comandante della nave con il mezzo più conveniente e, se è richiesta una nuova ispezione, nel
-porto di scalo successivo più conveniente che coincida con la data della nuova ispezione specificata nel presente certificato.
-I certificati di esenzione dalla sanificazione e i certificati di sanificazione sono validi per un massimo di sei mesi, ma il periodo di validità può essere prolungato
-di un mese se l’ispezione non può essere eseguita nel porto e non ci sono prove di infezione o contaminazione.
+Lotta contro le malattie
+
+Aree
+(impianti e servizi) ispezionate
 
 Prove rilevate1
 
-Nessuna prova rilevata. La nave/il mezzo di navigazione è esentato dalle misure di controllo.
+Risultati dei campioni2
+
+Documenti verificati
+
+Misure di controllo
+applicate
+
+Data della nuova
+ispezione
+
+Commenti relativi alle
+condizioni riscontrate
 
 Acque di scarico
 Casse di zavorra
@@ -2567,17 +2549,32 @@ Altre aeree specificate –
 vedere allegati
 Contrassegnare le aree non
 applicabili con N/A
+Nessuna prova rilevata. La nave/il mezzo di navigazione è esentato dalle misure di controllo.
 
-Aree
-(impianti e servizi) ispezionate
+1
 
-Lotta contro le malattie
+2
 
-Prove riscontrate
+Le misure di controllo indicate sono state adottate alla
+data sottoindicata.
 
-55
+Nome e incarico dell’ufficiale che rilascia il documento: ……………..……………… Firma e timbro: ………...……………… Data: ………....………………
+a) Prove di infezione o contaminazione, inclusi: vettori a tutti gli stadi di crescita, serbatoi animali per vettori; roditori o altre specie che potrebbero trasportare
+malattie umane, rischi microbiologici, chimici e diversi per la sanità dell’uomo; segni di misure sanitarie inadeguate.
+b) Informazioni relative a eventuali casi umani (da includere nella dichiarazione marittima di sanità).
+Risultati dei campioni prelevati a bordo. Analisi da fornire al comandante della nave con il mezzo più conveniente e, se è richiesta una nuova ispezione, nel porto
+di scalo successivo più conveniente che coincida con la data della nuova ispezione specificata nel presente certificato.
+I certificati di esenzione dalla sanificazione e i certificati di sanificazione sono validi per un massimo di sei mesi, ma il periodo di validità può essere prolungato
+di un mese se l’ispezione non può essere eseguita nel porto e non ci sono prove di infezione o contaminazione.
 
-Contrassegnare le aree elencate non applicabili con N/A
+54
+
+0.818.103
+
+Reg. sanitario internazionale (2005)
+
+Allegato al modello di certificato di esenzione dalla sanificazione della nave/certificato di sanificazione della nave
+Aree/strutture/impianti ispezionati
 
 Alimenti
 Origine
@@ -2601,7 +2598,11 @@ Funzionamento
 Medicinali
 Altre aree ispezionate
 
-Aree/strutture/impianti ispezionati
+Contrassegnare le aree elencate non applicabili con N/A
+
+55
+
+Prove riscontrate
 
 Risultati dei
 campioni
@@ -2614,14 +2615,8 @@ applicate
 Data della nuova
 ispezione
 
-Allegato al modello di certificato di esenzione dalla sanificazione della nave/certificato di sanificazione della nave
-
-Reg. sanitario internazionale (2005)
-
-Commenti relativi alle
-condizioni riscontrate
-
-0.818.103
+Commenti re
+condizioni ris
 
 0.818.103
 
@@ -2772,12 +2767,6 @@ modulo; e
 lingua in aggiunta all’inglese o al francese, riportante la natura e la data del
 vaccino o della profilassi in conformità al presente paragrafo.
 
-60
-
-0.818.103
-
-Reg. sanitario internazionale (2005)
-
 Modello di certificato internazionale di vaccinazione o di profilassi
 Il presente per certificare che [nome] …………………………………………, data
 di nascita ……………………. sesso ……….…., nazionalità …………………..
@@ -2821,11 +2810,11 @@ La validità del presente certificato deve protrarsi fino alla data indicata per
 inglese o in francese. Il certificato può essere completato anche in un’altra lingua
 sullo stesso documento in aggiunta all’inglese o al francese.
 
-61
+60
 
 0.818.103
 
-Lotta contro le malattie
+Reg. sanitario internazionale (2005)
 
 Allegato 7
 
@@ -2862,11 +2851,11 @@ febbre gialla all’interno dei loro territori per assicurare la qualità e la s
 l’Organizzazione abbia determinato un rischio di trasmissione della febbre
 gialla e ogni membro dell’equipaggio di un mezzo di trasporto che utilizzi
 tale punto di ingresso deve essere in possesso di un certificato valido di vaccinazione contro la febbre gialla.
-62
-
-Reg. sanitario internazionale (2005)
+61
 
 0.818.103
+
+Lotta contro le malattie
 
 (h) Uno Stato Parte nel cui territorio siano presenti vettori della febbre gialla
 può richiedere che un viaggiatore di ritorno da un’area in cui l’Organizzazione abbia determinato un rischio di trasmissione di febbre gialla incapace
@@ -2877,6 +2866,8 @@ possibile esposizione all’infezione, a seconda di quale condizione si verifich
 per prima.
 (i)
 
+62
+
 I viaggiatori che posseggano un’esenzione dalla vaccinazione contro la febbre gialla, firmata da un ufficiale medico autorizzato o da un operatore sanitario autorizzato possono essere ugualmente autorizzati all’ingresso, nel
 rispetto delle disposizioni del paragrafo precedente del presente allegato, e a
 condizione che vengano informati relativamente alla protezione dai vettori di
@@ -2884,12 +2875,9 @@ febbre gialla. In caso i viaggiatori non vengano posti in quarantena, può
 essere loro richiesto di comunicare all’autorità competente eventuali stati
 febbrili o altri sintomi e di essere posti sotto osservazione.
 
-63
+Reg. sanitario internazionale (2005)
 
 0.818.103
-
-Lotta contro le malattie
-
 Allegato 8
 
 Modello di dichiarazione marittima di sanità
@@ -2937,11 +2925,11 @@ da: 1) ……………… 2) ………………
 Numero dei membri dell’equipaggio a bordo ………...........................………………
 Numero dei passeggeri a bordo ………………….................................................……
 
-64
-
-Reg. sanitario internazionale (2005)
+63
 
 0.818.103
+
+Lotta contro le malattie
 
 Quesiti di carattere sanitario
 1) Sono morte persone a bordo durante il viaggio per motivi diversi dal verificarsi
@@ -2980,11 +2968,11 @@ come ragione per sospettare l’esistenza di una malattia di natura infettiva:
 (iii) diarrea grave, o
 (iv) convulsioni ricorrenti.
 
-65
+64
+
+Reg. sanitario internazionale (2005)
 
 0.818.103
-
-Lotta contro le malattie
 
 Dichiaro con la presente che i dettagli e le risposte ai quesiti posti nella presente
 dichiarazione di sanità (incluso il modulo) sono veritieri e corretti in base alle mie
@@ -2998,13 +2986,17 @@ Comandante
 Controfirmato: …………….…………………
 Medico (se a bordo)
 
-66
+65
 
-67
+0.818.103
 
-*
+Lotta contro le malattie
 
+Allegato al modello di dichiarazione marittima di sanità
 Nome
+
+Classe e
+qualifica
 
 Età
 
@@ -3038,54 +3030,58 @@ al paziente
 
 Commenti
 
+* Indicare: (1) se la persona è guarita, è ancora ammalata o è morta; e (2) se la persona è ancora a bordo, è stata evacuata (incluso il nome del porto o aeroporto),
+o è stata sepolta in mare.
+
+66
+
 0.818.103
 
-Indicare: (1) se la persona è guarita, è ancora ammalata o è morta; e (2) se la persona è ancora a bordo, è stata evacuata (incluso il nome del porto o aeroporto), o è stata sepolta in mare.
-
-Classe e
-qualifica
-
-Allegato al modello di dichiarazione marittima di sanità
-
 Reg. sanitario internazionale (2005)
+
+Allegato 98
+
+Il presente documento è parte della Dichiarazione generale di
+aeromobile, promulgata dall’Organizzazione dell’aviazione civile
+internazionale
+Parte sanitaria della Dichiarazione generale di aeromobile9
+Dichiarazione di sanità
+Nominativo e numero di posto o funzione delle persone a bordo che soffrono di
+malattie non imputabili al mal d’aria o a incidenti, o che potrebbero essere affette da
+una malattia trasmissibile (la presenza di febbre [temperatura di 38 °C/100 °F o più
+elevata] associata ad uno o più segni o sintomi – come: evidente stato di malessere,
+tosse persistente, difficoltà respiratorie, diarrea persistente, vomito persistente,
+eruzioni cutanee, ecchimosi o sanguinamenti in assenza di traumi pregressi e stato
+confusionale di recente manifestazione – aumenta le possibilità che la persona sia
+affetta da una malattia trasmissibile), nonché dei casi di malattia sbarcati durante un
+precedente scalo
+…………………………………………………………………………………………
+…………………………………………………………………………………………
+Dettagli relativi ad ogni disinfestazione o trattamento sanitario (luogo, data, ora,
+metodo) effettuati durante il volo. Se durante il volo non è stata eseguita alcuna
+disinfestazione, fornire i dettagli relativi alla disinfestazione più recente
+…………………………………………………………………………………………
+…………………………………………………………………………………………
+Firma, se del caso con orario e data: ………………………………………
+
+Membro dell’equipaggio responsabile
+
+8
+9
+
+Nuovo testo giusta l’emendamento del 3 apr. 2008, in vigore dal 15 lug. 2007
+(RU 2009 1013).
+Il documento può essere consultato in versione integrale (solo in lingua francese)
+all’indirizzo dell’Organizzazione dell’aviazione civile internazionale, Direzione della navigazione aerea (ANB), Sezione della medicina aeronautica (MED):
+http://www.icao.int/icao/fr/med/guidelines_f.htm.
+
+67
 
 0.818.103
 
 Lotta contro le malattie
 
-Allegato 9
-
-Il presente documento è parte della Dichiarazione generale di
-aeromobile, promulgata dall’Organizzazione internazionale
-dell’aviazione civile∗
-Parte sanitaria della Dichiarazione generale di aeromobile
-Dichiarazione di sanità
-Persone a bordo con malattie diverse dal mal d’aria o da conseguenze di incidenti
-(incluse le persone con sintomi o segni di malattie come eruzione cutanea, febbre,
-brividi, diarrea) nonché i casi di malattia sbarcati durante il viaggio ………………
-…………………………………………………………………....................................
-Qualsiasi altra patologia a bordo che potrebbe causare la diffusione di una malattia ……………………………………………………………………………..………
-Dettagli relativi a ogni disinfestazione o trattamento sanitario (luogo, data, ora,
-metodo) durante il volo. Se durante il volo non è stata eseguita nessuna disinfestazione, fornire i dettagli relativi alla disinfestazione più recente. ……………………
-……………………………………………………………………............................…
-Firma, se richiesta:
-
-Membro dell’equipaggio
-
-∗
-
-68
-
-Un gruppo di lavoro informale si è incontrato durante la seconda sessione del gruppo di
-lavoro intergovernativo e ha raccomandato modifiche al presente documento che l’OMS
-trasmetterà all’Organizzazione internazionale dell’aviazione civile affinché vengano prese
-in debita considerazione.
-
-0.818.103
-
-Reg. sanitario internazionale (2005)
-
-Campo d'applicazione il 13 novembre 20088
+Campo d’applicazione l’11 agosto 201510
 Stati partecipanti
 
 Afghanistan
@@ -3128,8 +3124,9 @@ Cina*
 Cipro
 Colombia
 Comore
-Congo (Kinshasa)
-8
+10
+
+68
 
 Ratifica
 
@@ -3175,7 +3172,10 @@ Entrata in vigore
 15 giugno
 15 giugno
 15 giugno
-15 giugno
+
+RU 2007 2471, 2009 345 e 2015 2937.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2007
 2007
@@ -3217,17 +3217,14 @@ Entrata in vigore
 2007
 2007
 2007
-2007
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-69
 
 0.818.103
 
+Reg. sanitario internazionale (2005)
+
 Stati partecipanti
 
+Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
@@ -3272,15 +3269,12 @@ Iran**
 Iraq
 Irlanda
 Islanda
-Isole Cook
-70
-
-Lotta contro le malattie
 
 Ratifica
 
 Entrata in vigore
 
+15 giugno
 15 giugno
 15 giugno
 15 giugno
@@ -3325,7 +3319,6 @@ Entrata in vigore
 15 giugno
 15 giugno
 15 giugno
-15 giugno
 
 2007
 2007
@@ -3372,13 +3365,13 @@ Entrata in vigore
 2007
 2007
 2007
+69
 
 0.818.103
 
-Reg. sanitario internazionale (2005)
-
 Stati partecipanti
 
+Isole Cook
 Isole Marshall
 Israele
 Italia
@@ -3393,6 +3386,7 @@ Lettonia
 Libano
 Liberia
 Libia
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
@@ -3422,8 +3416,9 @@ Nigeria
 Niue
 Norvegia
 Nuova Zelanda
-Oman
-Paesi Bassi
+70
+
+Lotta contro le malattie
 
 Ratifica
 
@@ -3443,6 +3438,8 @@ Entrata in vigore
 15 giugno
 15 giugno
 15 giugno
+15 giugno
+28 marzo
 15 giugno
 15 giugno
 15 giugno
@@ -3472,8 +3469,6 @@ Entrata in vigore
 15 giugno
 15 giugno
 15 giugno
-15 giugno
-15 giugno
 
 2007
 2007
@@ -3489,6 +3484,8 @@ Entrata in vigore
 2007
 2007
 2007
+2007
+2012
 2007
 2007
 2007
@@ -3518,14 +3515,15 @@ Entrata in vigore
 2007
 2007
 2007
-2007
-2007
-71
 
 0.818.103
 
+Reg. sanitario internazionale (2005)
+
 Stati partecipanti
 
+Oman
+Paesi Bassi
 Pakistan
 Palau
 Panama
@@ -3561,6 +3559,7 @@ Sri Lanka
 Stati Uniti*
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
 Svizzera
@@ -3568,17 +3567,13 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
-Timor-Leste
-Togo
-Tonga*
-72
-
-Lotta contro le malattie
 
 Ratifica
 
 Entrata in vigore
 
+15 giugno
+15 giugno
 15 giugno
 15 giugno
 15 giugno
@@ -3614,9 +3609,7 @@ Entrata in vigore
 18 luglio
 15 giugno
 15 giugno
-15 giugno
-15 giugno
-15 giugno
+16 aprile
 15 giugno
 15 giugno
 15 giugno
@@ -3662,6 +3655,7 @@ Entrata in vigore
 2007
 2007
 2007
+2013
 2007
 2007
 2007
@@ -3669,14 +3663,15 @@ Entrata in vigore
 2007
 2007
 2007
-2007
+71
 
 0.818.103
 
-Reg. sanitario internazionale (2005)
-
 Stati partecipanti
 
+Timor-Leste
+Togo
+Tonga*
 Trinidad e Tobago
 Tunisia
 Turchia*
@@ -3693,6 +3688,14 @@ Vietnam
 Yemen
 Zambia
 Zimbabwe
+*
+**
+
+a
+
+72
+
+Lotta contro le malattie
 
 Ratifica
 
@@ -3714,6 +3717,9 @@ Entrata in vigore
 15 giugno
 15 giugno
 15 giugno
+15 giugno
+15 giugno
+15 giugno
 
 2007
 2007
@@ -3731,21 +3737,15 @@ Entrata in vigore
 2007
 2007
 2007
+2007
+2007
+2007
 
-* Riserve e dichiarazioni.
-** Obiezioni.
+Riserve e dichiarazioni.
+Obiezioni.
 Le riserve, dichiarazionei ed obiezioni non sono pubblicate nella RU. Il testo, in inglese,
 può essere consultato sul sito Internet dell’Organizzazione Mondiale della Sanità (OMS):
 http://www.who.int/csr/ihr/states_parties/fr/index.html oppure ottenuto presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
 3003 Berna.
-a
 Dichiarazioni della Presidenza nel nome degli Stati membri dell’Unione europea.
-
-73
-
-0.818.103
-
-74
-
-Lotta contro le malattie
