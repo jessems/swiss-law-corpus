@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2014-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20141211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20141211-it-pdf-a.pdf"
+version: "2015-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20150811/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20150811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Bielorussia
 
 946.231.116.9
 
-del 28 giugno 2006 (Stato 11 dicembre 2014)
+del 28 giugno 2006 (Stato 11 agosto 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -91,8 +91,7 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate nell’allegato.4
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe per ragioni
-
+2 La Segreteria di Stato della migrazione (SEM)5 può concedere deroghe per ragioni
 umanitarie comprovate, per la partecipazione a riunioni di organizzazioni internazionali o a dialoghi politici concernenti la Bielorussia oppure per tutelare interessi
 svizzeri.
 
@@ -102,7 +101,7 @@ Art. 4
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 1.
-2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 3.
 3 Il
@@ -121,21 +120,25 @@ Dichiarazioni obbligatorie
 
 conoscenza di risorse economiche, presumibilmente rientranti nel campo
 d’applicazione del blocco di cui all’articolo 1 capoverso 1, li dichiarano senza indugio alla SECO.
-2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
-
-delle risorse economiche bloccati.
 4
+5
 
 2
 
 Nuovo testo giusta il n. I 10 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Provvedimenti nei confronti della Bielorussia. O
 
-Art. 6
-
 946.231.116.9
+
+2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
+
+delle risorse economiche bloccati.
+Art. 6
 
 Disposizioni penali
 
@@ -151,8 +154,8 @@ all’articolo 10 LEmb.
 
 SECO; quest’ultima può ordinare sequestri e confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore5
-Art. 6a6
+Sezione 3: Pubblicazione ed entrata in vigore6
+Art. 6a7
 
 Pubblicazione
 
@@ -160,13 +163,13 @@ Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale dell
 federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 7
 
-Entrata in vigore7
+Entrata in vigore8
 
 La presente ordinanza entra in vigore il 29 giugno 2006.
 
-5
 6
 7
+8
 
 Nuovo testo giusta il n. I 10 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
@@ -179,30 +182,30 @@ allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255
 
 946.231.116.9
 
-Commercio con l'estero
+Commercio con l’estero
 
-Allegato8
+Allegato9
 (art. 1 cpv. 1 e 3 cpv. 1)
 
 Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
 di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie
 
-8
+9
 
 4
 
-Originario all. 1. L’all. e le sue mod. non é pubblicato né nella RU né nella RS
-(vedi RU 2013 255 2071 2447 5495, 2014 795 2473 4419 e 4689). È possibile ordinare il
-contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
-Politica economica esterna > Sanzioni / Embarghi.
+Originario all. 1. L’all. non é pubblicato nella RU (RU 2013 255 2071 2447 5495, 2014
+795 2473 4419 4689 e 2015 2725). È possibile ordinare il contenuto dell’all. presso il
+settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al
+seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni / Embarghi
 
 Provvedimenti nei confronti della Bielorussia. O
 
 946.231.116.9
-Allegato 29
+Allegato 210
 
-9
+10
 
 Abrogato dal n. I 10 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
 allegati alle ordinanze sugli embarghi, con effetto dal 1° feb. 2013 (RU 2013 255).
@@ -213,4 +216,4 @@ allegati alle ordinanze sugli embarghi, con effetto dal 1° feb. 2013 (RU 2013 2
 
 6
 
-Commercio con l'estero
+Commercio con l’estero
