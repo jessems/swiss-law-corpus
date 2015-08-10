@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Convention internationale de 1990 du 30 novembre 1990 sur la préparation, la lutte et la coopération en matière de pollution par les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2012-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20120307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20120307-fr-pdf-a.pdf"
+version: "2015-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20150811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20150811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 11 décembre 19951
 Instrument d’adhésion déposé par la Suisse le 4 juillet 1996
 Entrée en vigueur pour la Suisse le 4 octobre 1996
 
-(Etat le 7 mars 2012)
+(Etat le 11 août 2015)
 
 Les Parties à la présente Convention,
 conscientes de la nécessité de préserver l’environnement humain en général et
@@ -87,6 +87,7 @@ considérant que la meilleure façon d’atteindre ces objectifs est de conclure
 Convention internationale sur la préparation, la lutte et la coopération en matière de
 pollution par les hydrocarbures,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Dispositions générales
@@ -101,8 +102,6 @@ son annexe.
 3) La présente Convention ne s’applique ni aux navires de guerre ou navires de
 guerre auxiliaires ni aux autres navires appartenant à un Etat ou exploités par cet
 Etat tant que celui-ci les utilise exclusivement à des fins gouvernementales et non
-commerciales. Cependant, chaque Partie doit s’assurer, en prenant des mesures
-appropriées qui ne compromettent pas les opérations ou la capacité opérationnelle
 6
 7
 
@@ -112,10 +111,12 @@ RS 0.814.291
 [RO 1998 1046. RO 1999 740]
 
 Préparation, lutte et coopération en matière de
-pollution par les hydrocarbures
+pollution par les hydrocarbures. Conv. internationale de 1990
 
 0.814.290
 
+commerciales. Cependant, chaque Partie doit s’assurer, en prenant des mesures
+appropriées qui ne compromettent pas les opérations ou la capacité opérationnelle
 des navires de ce type lui appartenant ou exploités par elle, que ceux-ci agissent
 d’une manière compatible avec la présente Convention, pour autant que cela soit
 raisonnable dans la pratique.
@@ -179,7 +180,6 @@ Un navire tenu d’avoir à bord un plan d’urgence de bord contre la pollution
 par les hydrocarbures conformément à l’al. a), lorsqu’il se trouve dans un
 port ou un terminal au large relevant de la juridiction d’une Partie, est soumis à une inspection par les agents dûment autorisés de cette Partie, conformément aux pratiques prévues dans les accords internationaux existants ou
 dans sa législation nationale.
-
 3
 
 0.814.290
@@ -227,7 +227,8 @@ d’entraîner un rejet d’hydrocarbures ou toute présence d’hydrocarbures;
 
 d)
 
-donne à ses navires ou aéronefs chargés de l’inspection des mers et à ses autres services ou agents compétents des instructions les invitant à signaler
+donne à ses navires ou aéronefs chargés de l’inspection des mers et à ses
+autres services ou agents compétents des instructions les invitant à signaler
 sans retard à l’autorité nationale compétente ou, selon le cas, à l’Etat côtier
 le plus proche, tout événement observé en mer, dans un port maritime ou
 dans une installation de manutention d’hydrocarbures, qui entraîne un rejet
@@ -240,7 +241,7 @@ proche tout événement observé en mer qui entraîne un rejet d’hydrocarbures
 ou toute présence d’hydrocarbures.
 
 Préparation, lutte et coopération en matière de
-pollution par les hydrocarbures
+pollution par les hydrocarbures. Conv. internationale de 1990
 
 0.814.290
 
@@ -366,7 +367,7 @@ appui technique et du matériel pour faire face à un événement de pollution p
 6
 
 Préparation, lutte et coopération en matière de
-pollution par les hydrocarbures
+pollution par les hydrocarbures. Conv. internationale de 1990
 
 0.814.290
 
@@ -457,9 +458,10 @@ Arrangements institutionnels
 
 1) Les Parties chargent l’Organisation, sous réserve de son accord et de la disponibilité de ressources suffisantes pour maintenir ces activités, d’assurer les fonctions et
 les activités ci-après:
-a)
 
 8
+
+a)
 
 services d’information:
 i) recevoir, collationner et diffuser sur demande les informations fournies
@@ -467,17 +469,20 @@ par les Parties (voir par exemple les art. 5 2) et 3), 6 3) et 10) et les rensei
 ii) fournir une assistance pour aider à identifier les sources de financement
 provisoire des frais [voir par exemple l’art. 7 2)];
 
-Préparation, lutte et coopération en matière de
-pollution par les hydrocarbures
-
-0.814.290
-
 b)
 
 Enseignement et formation:
 i) promouvoir la formation en matière de préparation et de lutte contre la
 pollution par les hydrocarbures (voir par exemple l’art. 9); et
-ii) encourager la tenue de colloques internationaux [voir par exemple
+
+Préparation, lutte et coopération en matière de
+pollution par les hydrocarbures. Conv. internationale de 1990
+
+ii)
+
+0.814.290
+
+encourager la tenue de colloques internationaux [voir par exemple
 l’art. 8 3)];
 
 c)
@@ -518,13 +523,6 @@ Amendements
 1) La présente Convention peut être modifiée selon l’une des procédures définies
 dans les paragraphes ci-après.
 2) Amendement après examen par l’Organisation:
-
-9
-
-0.814.290
-
-Protection de l’équilibre écologique
-
 a)
 
 Tout amendement proposé par une Partie à la Convention est soumis à
@@ -535,6 +533,11 @@ b)
 
 Tout amendement proposé et diffusé selon la procédure ci-dessus est soumis
 pour examen au Comité de la protection du milieu marin de l’Organisation.
+9
+
+0.814.290
+
+Protection de l’équilibre écologique
 
 c)
 
@@ -568,8 +571,9 @@ l’expiration d’un délai qui est fixé par le Comité de la protection du mi
 moins que pendant cette période, une objection n’ait été communiquée
 au Secrétaire général par un tiers au moins des Parties.
 Un amendement à un article ou à l’Annexe de la Convention qui est
-accepté conformément à l’al. f) i) entre en vigueur six mois après la date à laquelle il est réputé avoir été accepté à l’égard des Parties qui ont
-notifié au Secrétaire général qu’elles l’acceptent.
+accepté conformément à l’al. f) i) entre en vigueur six mois après la
+date à laquelle il est réputé avoir été accepté à l’égard des Parties qui
+ont notifié au Secrétaire général qu’elles l’acceptent.
 Un amendement à un appendice qui est accepté conformément à
 l’al. f) ii) entre en vigueur six mois après la date à laquelle il est réputé
 avoir été accepté à l’égard de toutes les Parties, à l’exception de celles
@@ -578,9 +582,6 @@ tout moment retirer une objection communiquée antérieurement en
 soumettant une notification écrite à cet effet au Secrétaire général.
 
 3) Amendement par une conférence:
-
-10
-
 a)
 
 A la demande d’une Partie, appuyée par un tiers au moins des Parties, le Secrétaire général convoque une conférence des Parties à la Convention pour
@@ -589,18 +590,14 @@ examiner des amendements à la Convention.
 b)
 
 Un amendement adopté par cette conférence à la majorité des deux tiers des
-Parties présentes et votantes est communiqué par le Secrétaire général à toutes les Parties pour acceptation.
+Parties présentes et votantes est communiqué par le Secrétaire général à
+toutes les Parties pour acceptation.
 
 c)
 
 A moins que la conférence n’en décide autrement, l’amendement est réputé
 avoir été accepté et entre en vigueur conformément aux procédures prévues
 aux al. 2) f) et g).
-
-Préparation, lutte et coopération en matière de
-pollution par les hydrocarbures
-
-0.814.290
 
 4) L’adoption et l’entrée en vigueur d’un amendement consistant à ajouter une
 annexe ou un appendice sont soumises aux procédures applicables à un amendement
@@ -609,6 +606,13 @@ annexe ou un appendice sont soumises aux procédures applicables à un amendemen
 vertu de l’al. 2) f) i) ou un amendement consistant à ajouter un appendice ou une
 annexe en vertu du par. 4), ou qui a communiqué une objection à un amendement à
 un appendice en vertu de l’al. 2) f) ii), est considérée comme non Partie aux seules
+10
+
+Préparation, lutte et coopération en matière de
+pollution par les hydrocarbures. Conv. internationale de 1990
+
+0.814.290
+
 fins de l’application de cet amendement, et ce jusqu’à la soumission d’une notification d’acceptation en vertu de l’al. 2) f) i) ou de retrait de l’objection en vertu de
 l’al. 2) g) ii).
 6) Le Secrétaire général informe toutes les Parties de tout amendement qui entre en
@@ -651,18 +655,19 @@ l’art. 15.
 2) Pour les Etats qui ont déposé un instrument de ratification, d’acceptation,
 d’approbation de la présente Convention ou d’adhésion à celle-ci après que les conditions régissant son entrée en vigueur ont été remplies mais avant son entrée en
 vigueur, la ratification, l’acceptation, l’approbation ou l’adhésion prend effet à la
-11
-
-0.814.290
-
-Protection de l’équilibre écologique
-
 date de l’entrée en vigueur de la présente Convention, ou trois mois après la date du
 dépôt de l’instrument si cette dernière date est postérieure.
 3) Pour les Etats qui ont déposé un instrument de ratification, d’acceptation,
 d’approbation de la présente Convention ou d’adhésion à celle-ci après son entrée en
 vigueur, la présente Convention prend effet trois mois après la date du dépôt de
 l’instrument.
+
+11
+
+0.814.290
+
+Protection de l’équilibre écologique
+
 4) Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion
 déposé après la date à laquelle un amendement à la présente Convention est réputé
 avoir été accepté conformément à l’art. 14 s’applique à la Convention dans sa forme
@@ -689,8 +694,8 @@ a)
 informe tous les Etats qui ont signé la présente Convention ou qui y ont adhéré:
 i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
-leur date;
-ii) de la date d’entrée en vigueur de la présente Convention; et
+leur date,
+ii) de la date d’entrée en vigueur de la présente Convention, et
 iii) du dépôt de tout instrument de dénonciation de la présente Convention,
 ainsi que de la date à laquelle il a été reçu et de la date à laquelle la dénonciation prend effet;
 
@@ -701,6 +706,12 @@ transmet des copies certifiées conformes de la présente Convention aux gouvern
 3) Dès l’entrée en vigueur de la présente Convention, une copie certifiée conforme
 en est transmise par le dépositaire au Secrétaire général de l’Organisation des Nations Unies pour être enregistrée et publiée conformément à l’art. 102 de la Charte
 des Nations Unies8.
+Art. 19
+
+Langues
+
+La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également
+foi.
 
 8
 
@@ -709,15 +720,10 @@ des Nations Unies8.
 RS 0.120
 
 Préparation, lutte et coopération en matière de
-pollution par les hydrocarbures
-
-Art. 19
+pollution par les hydrocarbures. Conv. internationale de 1990
 
 0.814.290
 
-Langues
-
-La présente Convention est établie en un seul exemplaire original en langues anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également foi.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont apposé leur signature à la présente Convention.
 Fait à Londres ce trente novembre mil neuf cent quatre-vingt-dix.
@@ -762,21 +768,23 @@ assistante de renoncer au remboursement des frais qui dépassent les sommes inde
 par. 2). Elle peut également demander à surseoir au remboursement de ces frais.
 Lorsqu’elles examinent une telle demande, les Parties assistantes tiennent dûment
 compte des besoins des pays en développement.
-4) Les dispositions de la présente Convention ne doivent pas être interprétées comme portant atteinte de quelque manière que ce soit aux droits des Parties de recouvrer auprès de tiers le coût des mesures prises pour faire face à une pollution ou à
-une menace de pollution en vertu d’autres dispositions et règles applicables du droit
-national et international. Une attention particulière doit être accordée à la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à
+4) Les dispositions de la présente Convention ne doivent pas être interprétées
+comme portant atteinte de quelque manière que ce soit aux droits des Parties de
+recouvrer auprès de tiers le coût des mesures prises pour faire face à une pollution
+ou à une menace de pollution en vertu d’autres dispositions et règles applicables du
+droit national et international. Une attention particulière doit être accordée à la Convention internationale de 1969 sur la responsabilité civile pour les dommages dus à
 la pollution par les hydrocarbures et à la Convention internationale de 1971 portant
 création d’un Fonds international d’indemnisation pour les dommages dus à la pollution par les hydrocarbures ou à tout amendement apporté ultérieurement à ces
 conventions.
 
 14
 
+Préparation, lutte et coopération en matière de
+pollution par les hydrocarbures. Conv. internationale de 1990
+
 0.814.290
 
-Préparation, lutte et coopération en matière de
-pollution par les hydrocarbures
-
-Champ d’application le 7 mars 20129
+Champ d’application le 11 août 20159
 Etats parties
 
 Ratification
@@ -808,6 +816,7 @@ Colombie
 Comores
 Congo (Brazzaville)
 Corée (Sud)
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -818,8 +827,6 @@ Egypte
 El Salvador
 Equateur
 Espagne
-Estonie
-Etats-Unis
 
 4 juillet
 2 janvier
@@ -847,6 +854,7 @@ Etats-Unis
 5 janvier
 7 décembre
 9 novembre
+8 juillet
 12 janvier
 10 avril
 22 octobre
@@ -857,8 +865,6 @@ Etats-Unis
 9 octobre
 29 janvier
 12 janvier
-16 mai
-27 mars
 
 9
 
@@ -890,6 +896,7 @@ Entrée en vigueur
 2000 A
 2004 A
 1999 A
+2013 A
 1998 A
 2008 A
 1996
@@ -900,8 +907,6 @@ Entrée en vigueur
 1995 A
 2002 A
 1994
-2008 A
-1992
 
 4 octobre
 2 avril
@@ -929,6 +934,7 @@ Entrée en vigueur
 5 avril
 7 décembre
 9 février
+8 octobre
 12 avril
 10 juillet
 22 janvier
@@ -938,8 +944,6 @@ Entrée en vigueur
 13 mai
 9 janvier
 29 avril
-13 mai
-16 août
 13 mai
 
 2008
@@ -968,6 +972,7 @@ Entrée en vigueur
 2000
 2004
 2000
+2013
 1998
 2008
 1997
@@ -978,10 +983,8 @@ Entrée en vigueur
 1996
 2002
 1995
-2008
-1995
 
-RO 1998 1029, 2003 2448, 2005 1671, 2008 23 et 4135 et 2012 1575.
+RO 1998 1029, 2003 2448, 2005 1671, 2008 23 4135, 2012 1575, 2015 2935.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -996,6 +999,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Estonie
+Etats-Unis
 Finlande
 France
 Gabon
@@ -1039,9 +1044,9 @@ Palaos
 Pays-Basa
 Aruba
 Curaçao
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
 
+16 mai
+27 mars
 21 juillet
 6 novembre
 12 avril
@@ -1086,6 +1091,12 @@ Sint Eustatius et Saba)
 13 octobre
 10 octobre
 
+16
+
+Entrée en vigueur
+
+2008 A
+1992
 1993
 1992
 2005 A
@@ -1130,6 +1141,8 @@ Sint Eustatius et Saba)
 2006
 2010
 
+16 août
+13 mai
 13 mai
 13 mai
 12 juillet
@@ -1174,6 +1187,8 @@ Sint Eustatius et Saba)
 13 octobre
 10 octobre
 
+2008
+1995
 1995
 1995
 2005
@@ -1218,30 +1233,16 @@ Sint Eustatius et Saba)
 2006
 2010
 
-10 octobre
-
-2010
-
-10 octobre
-
-2010
-
-16
-
-Entrée en vigueur
-
-0.814.290
-
 Préparation, lutte et coopération en matière de
-pollution par les hydrocarbures
+pollution par les hydrocarbures. Conv. internationale de 1990
 
 Etats parties
 
-Ratification
-Adhésion (A)
-
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Sint Maarten
 Pérou
+Philippines
 Pologne
 Portugal
 Qatar
@@ -1257,11 +1258,13 @@ Seychelles
 Sierra Leone
 Singapour
 Slovénie
+Soudan
 Suède
 Suisse
 Syrie
 Tanzanie
 Thaïlande
+Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
@@ -1269,9 +1272,16 @@ Turquie
 Uruguay
 Vanuatu
 Venezuela
+Yémen
+a
+
+Ratification
+Adhésion (A)
 
 10 octobre
+10 octobre
 24 avril
+6 février
 12 juin
 27 février
 8 mai
@@ -1287,11 +1297,13 @@ Venezuela
 10 mars
 10 mars
 31 mai
+21 janvier
 30 mars
 4 juillet
 14 mars
 16 mai
 20 avril
+23 avril
 1er février
 6 mars
 23 octobre
@@ -1299,13 +1311,16 @@ Venezuela
 27 septembre
 18 février
 12 décembre
+10 mai
 
-a
+0.814.290
 
 Entrée en vigueur
 
 2010
+2010
 2002
+2014 A
 2003
 2006 A
 2007 A
@@ -1321,11 +1336,13 @@ Entrée en vigueur
 2008 A
 1999 A
 2001 A
+2015 A
 1992
 1996 A
 2003
 2006 A
 2000 A
+2012 A
 1996 A
 2000 A
 1995 A
@@ -1333,9 +1350,12 @@ Entrée en vigueur
 1994
 1999 A
 1994
+2013 A
 
 10 octobre
+10 octobre
 24 juillet
+6 mai
 12 septembre
 27 mai
 8 août
@@ -1351,11 +1371,13 @@ Entrée en vigueur
 10 juin
 10 juin
 31 août
+21 avril
 13 mai
 4 octobre
 14 juin
 16 août
 20 juillet
+23 juillet
 1er mai
 6 juin
 23 janvier
@@ -1363,9 +1385,12 @@ Entrée en vigueur
 13 mai
 18 mai
 13 mai
+10 août
 
 2010
+2010
 2002
+2014
 2003
 2006
 2007
@@ -1381,11 +1406,13 @@ Entrée en vigueur
 2008
 1999
 2001
+2015
 1995
 1996
 2003
 2006
 2000
+2012
 1996
 2000
 1996
@@ -1393,6 +1420,7 @@ Entrée en vigueur
 1995
 1999
 1995
+2013
 
 La convention est applicable au Royaume en Europe.
 
