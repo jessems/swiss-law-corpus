@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2014-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20141211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20141211-de-pdf-a.pdf"
+version: "2015-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20150811/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20150811-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.116.9
 
-vom 28. Juni 2006 (Stand am 11. Dezember 2014)
+vom 28. Juni 2006 (Stand am 11. August 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -92,11 +92,10 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den im
 
 Anhang aufgeführten natürlichen Personen verboten.3
-2 Das Bundesamt für Migration (BFM) kann Ausnahmen gewähren aus erwiesenen
+2 Das Staatssekretariat für Migration (SEM)4 kann Ausnahmen gewähren aus erwie-
 
-humanitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien, an
-internationalen Konferenzen oder an einem politischen Dialog betreffend Belarus
-oder zur Wahrung schweizerischer Interessen.
+senen humanitären Gründen, zwecks Teilnahme an Tagungen internationaler Gremien, an internationalen Konferenzen oder an einem politischen Dialog betreffend
+Belarus oder zur Wahrung schweizerischer Interessen.
 
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 4
@@ -104,7 +103,7 @@ Art. 4
 Kontrolle und Vollzug
 
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach Artikel 1.
-2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
+2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -121,13 +120,16 @@ nach Artikel 1 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
-
 3
+4
 
 2
 
 Fassung gemäss Ziff. I 10 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
 Massnahmen gegenüber Belarus. V
 
@@ -143,8 +145,8 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten4
-Art. 6a5
+3. Abschnitt: Veröffentlichung und Inkrafttreten5
+Art. 6a6
 
 Veröffentlichung
 
@@ -152,13 +154,13 @@ Der Inhalt des Anhangs wird in der Amtlichen Sammlung des Bundesrechts (AS)
 und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 Art. 7
 
-Inkrafttreten6
+Inkrafttreten7
 
 Diese Verordnung tritt am 29. Juni 2006 in Kraft.
 
-4
 5
 6
+7
 
 Fassung gemäss Ziff. I 10 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
@@ -173,7 +175,7 @@ der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
 Aussenhandel
 
-Anhang7
+Anhang8
 (Art. 1 Abs. 1 und 3 Abs. 1)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -181,20 +183,20 @@ das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-7
+8
 
 4
 
-Ursprünglich: Anhang 1. Dieser Anhang und seine Änd. werden weder in der AS noch in
-der SR veröffentlicht (siehe AS 2013 255 2071 2447, 2014 795 2473 4419 4689). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
+Ursprünglich: Anhang 1. Dieser Anhang wird in der AS nicht veröffentlicht
+(AS 2013 255 2071 2447, 2014 795 2473 4419 4689, 2015 2725). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
 bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 Masnahmen gegenüber Belarus. V
 
 946.231.116.9
-Anhang 28
+Anhang 29
 
-8
+9
 
 Aufgehoben durch Ziff. I 10 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, mit Wirkung seit 1. Febr. 2012
 (AS 2013 255 2074 5495).

@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Bélarus"
 lang: "fr"
-version: "2014-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20141211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20141211-fr-pdf-a.pdf"
+version: "2015-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20150811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20150811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Bélarus
 
 946.231.116.9
 
-du 28 juin 2006 (Etat le 11 décembre 2014)
+du 28 juin 2006 (Etat le 11 août 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -93,8 +93,7 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées à l’annexe.3
-2 L’Office fédéral des migrations (ODM) peut accorder des exceptions pour des
-
+2 Le Secrétariat d’Etat aux migrations (SEM)4 peut accorder des exceptions pour des
 motifs humanitaires avérés, lorsque la personne se déplace pour assister à des réunions d’organismes internationaux, à des conférences internationales ou pour mener
 un dialogue politique concernant le Bélarus ou si la protection d’intérêts suisses
 l’exige.
@@ -108,11 +107,11 @@ Art. 4
 Contrôle et exécution
 
 1 Le SECO surveille l’exécution des mesures de coercition prévues à l’art. 1.
-2 L’ODM
+2 Le
 
-surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-
+SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 3.
+
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instructions du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -129,13 +128,16 @@ coup du gel selon l’art. 1, al. 1, doivent le déclarer sans délai au SECO.
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
-
 3
+4
 
 2
 
 Nouvelle teneur selon le ch. I 10 de l’O du 19 déc. 2012 modifiant la publication des
 annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2014 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Mesures à l’encontre du Bélarus. O
 
@@ -159,9 +161,9 @@ ordonner des saisies ou des confiscations.
 
 Section 3
 
-Publication et entrée en vigueur4
+Publication et entrée en vigueur5
 
-Art. 6a5
+Art. 6a6
 
 Publication
 
@@ -169,13 +171,13 @@ Le texte de l’annexe n’est publié ni au Recueil officiel du droit fédéral
 Recueil systématique du droit fédéral (RS).
 Art. 7
 
-Entrée en vigueur6
+Entrée en vigueur7
 
 La présente ordonnance entre en vigueur le 29 juin 2006.
 
-4
 5
 6
+7
 
 Nouvelle teneur selon le ch. I 10 de l’O du 19 déc. 2012 modifiant la publication des
 annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
@@ -190,28 +192,29 @@ O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
 Commerce extérieur
 
-Annexe7
+Annexe8
 (art. 1, al. 1, et 3, al. 1)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-7
+8
 
 4
 
-Anciennement annexe 1. Cette annexe et ses mod. ne sont publiées ni au RO ni au RS
-(voir RO 2013 255 2071 2447 5495, 2014 795 2473 4419 4689). Le texte de l’annexe
-peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Anciennement annexe 1. Cette annexe n’est pas publiée au RO (RO 2013 255 2071 2447
+5495, 2014 795 2473 4419 4689, 2015 2725). Elle peut être commandée au SECO,
+secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
+Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 Mesures à l’encontre du Bélarus. O
 
 946.231.116.9
-Annexe 28
+Annexe 29
 (art. 3, al. 1)
 
-8
+9
 
 Abrogée par le ch. I 10 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
 O relatives aux embargos, avec effet au 1er fév. 2013 (RO 2013 255).
