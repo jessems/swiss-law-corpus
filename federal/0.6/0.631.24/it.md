@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2014-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20141103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20141103-it-pdf-a.pdf"
+version: "2015-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20150812/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20150812-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,34 +20,34 @@ Approvata dall’Assemblea federale il 21 settembre 19942
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
 Entrata in vigore per la Svizzera l’11 agosto 1995
 
-(Stato 3 novembre 2014)
+(Stato 12 agosto 2015)
 
 Preambolo
 Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale,
 constatando l’attuale insoddisfacente situazione dovuta al moltiplicarsi e alla
-dispersione delle convenzioni doganali internazionali relative all’ammissione temporanea,
+dispersione delle convenzioni doganali internazionali relative all’ammissione temporanea;
 considerando che questa situazione potrebbe ulteriormente aggravarsi se altri casi di
-ammissione temporanea formassero oggetto di normativa internazionale,
+ammissione temporanea formassero oggetto di normativa internazionale;
 tenuto conto dei voti espressi dai rappresentanti del commercio e da altri ambienti
-interessati che auspicano l’adozione di facilitazioni per l’espletamento delle formalità relative all’ammissione temporanea,
+interessati che auspicano l’adozione di facilitazioni per l’espletamento delle formalità relative all’ammissione temporanea;
 considerando che la semplificazione e l’armonizzazione dei regimi doganali, in
 particolare l’adozione di uno strumento internazionale unico raggruppante tutte le
 convenzioni esistenti in materia di ammissione temporanea, possono facilitare agli
 operatori l’accesso alle disposizioni internazionali vigenti in proposito e contribuire
 efficacemente allo sviluppo del commercio internazionale e di altre forme di scambi
-internazionali,
+internazionali;
 convinte che uno strumento internazionale in cui figurino disposizioni uniformi in
 materia di ammissione temporanea possa arrecare notevoli vantaggi agli scambi
 internazionali e garantire una maggiore semplificazione e armonizzazione dei regimi
 doganali, che costituisce uno dei principali obiettivi del Consiglio di cooperazione
-doganale,
+doganale;
 decise a facilitare l’ammissione temporanea semplificando e armonizzando le relative procedure, perseguendo obiettivi di carattere economico, umanitario, culturale,
-sociale o turistico,
+sociale o turistico;
 considerando che l’adozione di modelli standardizzati di titoli di ammissione temporanea, in quanto documenti doganali internazionali corredati di una garanzia
 
 RU 1995 4685; FF 1994 II 1
 1
-Dall’originale francese.
+Dal testo originale francese.
 2
 RU 1995 4683
 
@@ -55,7 +55,7 @@ RU 1995 4683
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 internazionale, contribuisce a facilitare la procedura di ammissione temporanea
 quando siano richiesti un documento doganale e una garanzia,
@@ -168,7 +168,7 @@ RS 0.631.121.2
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 3. Salvo disposizioni contrarie previste in un allegato, l’importo della garanzia non
 supera l’importo dei dazi e delle tasse all’importazione la cui riscossione è sospesa.
@@ -248,7 +248,7 @@ autorizzi, sempre che siano soddisfatte le condizioni e le formalità in tal cas
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 14
 1. L’appuramento dell’ammissione temporanea può essere ottenuto se le merci (ivi
@@ -324,7 +324,7 @@ di autore e della proprietà industriale.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Infrazioni
 Art. 20
@@ -403,7 +403,7 @@ mediante negoziati diretti fra le Parti.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 2. Qualsiasi controversia che non abbia potuto essere composta mediante negoziati
 diretti viene sottoposta dalle parti in causa al comitato di gestione, che la esamina e
@@ -502,7 +502,7 @@ data della loro entrata in vigore.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 3. Quando insorga una controversia tra una Parte contraente e il depositario riguardo
 all’esplicazione delle mansioni di quest’ultimo, il depositario o la Parte in causa
@@ -576,17 +576,17 @@ presente convenzione si estende a un territorio le cui relazioni internazionali 
 soggette alla sua responsabilità, può notificare al depositario, alle condizioni di cui
 all’articolo 31, che tale territorio cessa di applicare la convenzione.
 
+13
+
+0.631.24
+
+Ordinamento generale delle dogane
+
 Denunzia
 Art. 31
 1. La presente convenzione è conclusa per una durata illimitata. Tuttavia, ogni Parte
 contraente può denunciarla in qualsiasi momento dopo la data della sua entrata in
 vigore, quale è stabilita all’articolo 26.
-13
-
-0.631.24
-
-Ordinamento generale
-
 2. La denunzia è notificata a mezzo di strumento scritto depositato presso il depositario.
 3. La denunzia ha efficacia sei mesi dopo che il depositario ha ricevuto lo strumento
 di denunzia.
@@ -612,18 +612,18 @@ effetti.
 5. Ai fini della notifica di un’obiezione, si reputa che ogni allegato costituisca una
 convenzione separata.
 
-Accettazione degli emendamenti
-Art. 33
-1. Si reputa che ogni Parte contraente che ratifichi la presente convenzione o vi aderisca abbia accettato gli emendamenti entrati in vigore alla data del deposito del suo
-strumento di ratifica o di adesione.
-2. Si reputa che ogni Parte contraente che accetti un allegato abbia accettato gli
-emendamenti di tale allegato entrati in vigore alla data in cui ha notificato al depo14
+14
 
 Ammissione temporanea. Conv.
 
 0.631.24
 
-sitario la propria accettazione, salvo il caso in cui abbia formulato riserve conformemente alle disposizioni dell’articolo 29.
+Accettazione degli emendamenti
+Art. 33
+1. Si reputa che ogni Parte contraente che ratifichi la presente convenzione o vi aderisca abbia accettato gli emendamenti entrati in vigore alla data del deposito del suo
+strumento di ratifica o di adesione.
+2. Si reputa che ogni Parte contraente che accetti un allegato abbia accettato gli
+emendamenti di tale allegato entrati in vigore alla data in cui ha notificato al depositario la propria accettazione, salvo il caso in cui abbia formulato riserve conformemente alle disposizioni dell’articolo 29.
 Art. 34
 Conformemente all’articolo 102 dello Statuto delle Nazioni Unite6 la presente convenzione è registrata presso il Segretariato delle Nazioni Unite, a richiesta del depositario.
 In fede di che i sottoscritti, debitamente autorizzati, hanno firmato la presente convenzione.
@@ -641,13 +641,12 @@ RS 0.120
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Allegato A
 
 Allegato relativo ai titoli di ammissione temporanea
 (Carnet ATA, Carnet CPD)
-
 Capitolo I
 Definizioni
 Art. 1
@@ -749,7 +748,7 @@ temporanea rilasciati dalle associazioni emittenti corrispondenti.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 5
 1. Le associazioni emittenti non possono rilasciare titoli di ammissione temporanea
@@ -847,7 +846,7 @@ depositate o versate, fornire le prove di cui alla lettera a).
 0.631.24
 c)
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Per le Parti contraenti le cui leggi e i cui regolamenti non prevedano il deposito o il versamento provvisorio dei dazi e delle tasse all’importazione, i
 pagamenti che venissero effettuati alle condizioni di cui alla lettera b) sono
@@ -941,7 +940,7 @@ doganali interessate procedono allo scarico del titolo sostituito.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 2. La validità dei carnet CPD può essere prorogata una sola volta per un periodo
 non superiore a un anno. Dopo tale termine deve essere rilasciato un nuovo carnet, in
@@ -993,7 +992,7 @@ sono accettati fino al termine delle operazioni per le quali sono stati rilascia
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Appendice I all’Allegato A
 
@@ -1019,7 +1018,7 @@ L’associazione emittente deve iscrivere il suo nome in ciascuno dei tagliandi,
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Allegato B.I.
 
@@ -1130,7 +1129,7 @@ loro ammissione temporanea.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 5
 1. In applicazione delle disposizioni dell’articolo 13 della presente convenzione,
@@ -1223,7 +1222,7 @@ RS 0.631.244.56
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Allegato B. 2.10
 
@@ -1331,7 +1330,7 @@ prevedibile durata della loro permanenza nel territorio di ammissione temporanea
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 6
 Ciascuna Parte contraente ha il diritto di rifiutare o di revocare il beneficio
@@ -1434,11 +1433,12 @@ apparecchi per la ripresa di immagini televisive;
 –
 
 telecinema;
+
 33
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 –
 
@@ -1574,7 +1574,7 @@ B. Veicoli progettati o adattati appositamente per essere utilizzati ai fini sop
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Appendice III
 
@@ -1637,16 +1637,15 @@ apparecchi di trasmissione e di comunicazione.
 D. Materiale necessario agli esperti incaricati di combattere l’inquinamento.
 E. Strumenti e apparecchi necessari ai medici, ai chirurghi, ai veterinari, alle levatrici, nonché alle persone che esercitano professioni analoghe.
 F. Materiale necessario agli esperti di archeologia, paleontologia, geografia, zoologia, ecc.
-
+G. Materiale necessario agli artisti, alle compagnie teatrali e alle orchestre, quale gli
+oggetti utilizzati per la rappresentazione, gli strumenti musicali, gli scenari e i
+costumi, ecc.
 36
 
 Ammissione temporanea. Conv.
 
 0.631.24
 
-G. Materiale necessario agli artisti, alle compagnie teatrali e alle orchestre, quale gli
-oggetti utilizzati per la rappresentazione, gli strumenti musicali, gli scenari e i
-costumi, ecc.
 H. Materiale necessario ai conferenzieri per illustrare le conferenze.
 I. Materiale necessario in occasione di viaggi effettuati per realizzare fotografie
 (apparecchi fotografici di qualsiasi tipo, cassette, esposimetri, obiettivi, cavalletti,
@@ -1659,13 +1658,13 @@ K. Attrazioni da fiera, per quanto il funzionamento o la manutenzione di tale ma
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Allegato B.3.12
 
 Allegato relativo ai contenitori, alle palette, agli imballaggi,
-ai campioni e alle altre merci importate nel quadro di un’operazione
-commerciale
+ai campioni e alle altre merci importate nel quadro di
+un’operazione commerciale
 Capitolo I
 Definizioni
 Art. 1
@@ -1764,7 +1763,7 @@ di contenitori ammessi temporaneamente, importati con il contenitore per
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 essere riesportati separatamente o con un altro contenitore, oppure importati
 separatamente per essere riesportati con un contenitore;
@@ -1885,7 +1884,7 @@ Le appendici del presente allegato ne costituiscono parte integrante.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 9
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
@@ -1945,7 +1944,7 @@ propagandare un articolo determinato o a uno scopo determinato.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Appendice II
 
@@ -2004,21 +2003,19 @@ Definizione
 Art. 1
 Ai fini dell’applicazione del presente allegato per «merci importate nel quadro di un
 processo di fabbricazione» si intendono:
-1. a)
+1.
 
-le matrici, i clichés, gli stampi, i disegni, i progetti, i modelli e altri oggetti
-simili,
-
+a)
 b)
-
-gli strumenti di misura, di controllo, di verifica ed altri oggetti simili,
-
 c)
 
+2.
+
+le matrici, i clichés, gli stampi, i disegni, i progetti, i modelli e altri
+oggetti simili,
+gli strumenti di misura, di controllo, di verifica ed altri oggetti simili,
 gli utensili e gli strumenti speciali,
 importati per essere utilizzati nel corso del processo di fabbricazione; e
-
-2.
 
 per «mezzi di produzione sostitutivi»:
 gli strumenti, gli apparecchi e le macchine che, in attesa della fornitura o
@@ -2039,18 +2036,17 @@ a)
 le merci importate nel quadro di un processo di fabbricazione devono appartenere ad una persona stabilita fuori del territorio di ammissione temporanea
 ed essere destinate ad una persona stabilita in detto territorio;
 
-45
-
-0.631.24
-
-Ordinamento generale
-
 b)
 
 la totalità o parte (secondo le disposizioni della legislazione nazionale) della
 produzione risultante dall’impiego delle merci importate nel quadro di un
-processo di fabbricazione, di cui all’articolo 1, paragrafo 1 del presente allegato, deve essere esportata dal territorio di ammissione temporanea;
+45
 
+0.631.24
+
+Ordinamento generale delle dogane
+
+processo di fabbricazione, di cui all’articolo 1, paragrafo 1 del presente allegato, deve essere esportata dal territorio di ammissione temporanea;
 c)
 
 i mezzi di produzione sostitutivi devono essere messi provvisoriamente e
@@ -2114,7 +2110,7 @@ o la riparazione del predetto materiale.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Capitolo III
 Disposizioni varie
@@ -2180,7 +2176,7 @@ RS 0.631.242.012
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Appendice I
 
@@ -2286,7 +2282,7 @@ Parti, pezzi staccati e accessori del materiale di conforto.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Appendice III
 
@@ -2346,7 +2342,7 @@ Beneficiano dell’ammissione temporanea, conformemente all’articolo 2 della p
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Capitolo III
 Disposizioni varie
@@ -2426,7 +2422,7 @@ vela, attrezzatura per il golf, deltaplani, parapendio.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Appendice II
 
@@ -2518,11 +2514,11 @@ materiale per la ginnastica,
 
 bussole,
 
-Ammissione temporanea. Conv.
-
 –
 
 tappeti per gli sport di lotta e tatami,
+
+Ammissione temporanea. Conv.
 
 –
 
@@ -2559,7 +2555,7 @@ apparecchi per l’analisi del sangue e dell’urina.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Allegato B.7.
 
@@ -2588,16 +2584,15 @@ della sua destinazione.
 Art. 4
 Il termine per la riesportazione del materiale di propaganda turistica è di almeno
 dodici mesi a decorrere dalla data della sua ammissione temporanea.
-
+Art. 5
+L’ammissione in franchigia dai dazi e dalle tasse all’importazione è accordata al
+materiale di propaganda turistica indicato qui di seguito:
 58
 
 Ammissione temporanea. Conv.
 
 0.631.24
 
-Art. 5
-L’ammissione in franchigia dai dazi e dalle tasse all’importazione è accordata al
-materiale di propaganda turistica indicato qui di seguito:
 a)
 
 documenti (opuscoli, stampati, libri, riviste, guide, manifesti incorniciati o
@@ -2638,7 +2633,7 @@ RS 0.631.250.211
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Appendice
 
@@ -2676,12 +2671,14 @@ Diorama, modelli, diapositive, clichés per la stampa, negativi fotografici.
 Esemplari in numero ragionevole di prodotti dell’artigianato nazionale, di
 costumi regionali e di altri simili di carattere folcloristico.
 
+0.631.24
+
 Ammissione temporanea. Conv.
 
-0.631.24
 Allegato B.8.
 
-Allegato relativo alle merci importate in regime di traffico frontaliero
+Allegato relativo alle merci importate in regime di traffico
+frontaliero
 Capitolo I
 Definizione
 Art. 1
@@ -2719,7 +2716,7 @@ Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della pr
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Capitolo III
 Disposizioni varie
@@ -2805,11 +2802,12 @@ c)
 
 le spedizioni aventi carattere di urgenza devono essere destinate a persone
 autorizzate dalle autorità competenti del territorio di ammissione temporanea.
+
 63
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 4
 1. Per il materiale medico-chirurgico e di laboratorio devono poter essere accettati,
@@ -2876,7 +2874,7 @@ nonché i serbatoi adattati ad altri sistemi di cui possono essere muniti i mezz
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Capitolo II
 Campo d’applicazione
@@ -2975,7 +2973,7 @@ mesi.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 10
 Ciascuna Parte contraente ha il diritto di formulare una riserva, alle condizioni
@@ -3071,7 +3069,7 @@ della zona di frontiera attigua a quella di ammissione temporanea.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Art. 4
 1. L’ammissione temporanea degli animali da tiro di cui all’articolo 3, lettera b) del
@@ -3120,7 +3118,7 @@ ciechi, ecc.)
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Allegato E
 
@@ -3197,9 +3195,9 @@ allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
 0.631.24
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-Campo d’applicazione il 30 dicembre 201125
+Campo d’applicazione il 12 agosto 201525
 Stati partecipanti
 
 Ratifica
@@ -3211,6 +3209,7 @@ Andorra*
 Arabia Saudita
 Australia*
 Austria*
+Bahrein
 Belarus*
 Belgio*
 Bosnia ed Erzegovina
@@ -3233,6 +3232,7 @@ Grecia*
 Hong Kong* a
 Irlanda*
 Italia*
+Kazakistan
 Lettonia*
 Liechtenstein*
 Lituania*
@@ -3242,8 +3242,6 @@ Madagascar
 Mali*
 Malta*
 Maurizio*
-Moldova
-Mongolia*
 
 28 maggio
 8 maggio
@@ -3251,6 +3249,7 @@ Mongolia*
 4 maggio
 9 gennaio
 29 settembre
+31 maggio
 7 maggio
 18 giugno
 7 aprile
@@ -3273,6 +3272,7 @@ Mongolia*
 15 febbraio
 18 giugno
 18 giugno
+21 agosto
 16 luglio
 11 maggio
 26 febbraio
@@ -3282,8 +3282,6 @@ Mongolia*
 8 ottobre
 8 gennaio
 7 giugno
-2 febbraio
-5 giugno
 
 25
 
@@ -3297,6 +3295,7 @@ Entrata in vigore
 2011
 1992 A
 1994 A
+2012 A
 1998 A
 1997
 2010 A
@@ -3319,6 +3318,7 @@ Entrata in vigore
 1995 A
 1997
 1997
+2013 A
 1999 A
 1995
 1998 A
@@ -3328,8 +3328,6 @@ Entrata in vigore
 2004 A
 2001 A
 1995 A
-2009
-2003 A
 
 28 agosto
 8 agosto
@@ -3337,6 +3335,7 @@ Entrata in vigore
 4 agosto
 27 novembre
 29 dicembre
+31 agosto
 7 agosto
 18 settembre
 7 luglio
@@ -3359,6 +3358,7 @@ Entrata in vigore
 15 maggio
 18 settembre
 18 settembre
+21 novembre
 16 ottobre
 11 agosto
 26 maggio
@@ -3368,12 +3368,10 @@ Entrata in vigore
 8 gennaio
 8 aprile
 7 settembre
-2 maggio
-5 settembre
 
-RU 2005 2622, 2006 2121, 2007 1901 e 2012 413.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2006 2121, 2007 1901, 2012 413 e 2015 2929.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2009
 1998
@@ -3381,6 +3379,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2011
 1993
 1994
+2012
 1998
 1997
 2010
@@ -3403,6 +3402,7 @@ DFAE (www.dfae.admin.ch/trattati).
 1995
 1997
 1997
+2013
 1999
 1995
 1998
@@ -3412,8 +3412,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2005
 2001
 1995
-2009
-2003
 
 0.631.24
 
@@ -3424,12 +3422,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Moldova
+Mongolia*
 Montenegro
 Nigeria*
+Oman
 Paesi Bassi*
 Pakistan*
 Polonia*
 Portogallo*
+Qatar*
 Regno Unito*
 Romania*
 Russia*
@@ -3442,18 +3444,23 @@ Svezia*
 Svizzera*
 Tagikistan*
 Thailandia
+Trinidad e Tobago
 Turchia*
 Ucraina*
 Ungheria*
 Unione europea (UE)*
 Zimbabwe*
 
+2 febbraio
+5 giugno
 23 giugno
 10 giugno
+11 gennaio
 18 giugno
 18 maggio
 12 settembre
 18 giugno
+10 settembre
 18 giugno
 26 novembre
 18 aprile
@@ -3466,24 +3473,25 @@ Zimbabwe*
 11 maggio
 27 agosto
 5 gennaio
+29 agosto
 15 dicembre
 22 giugno
 31 gennaio
 18 giugno
 17 novembre
 
-*
-
-a
-
 Entrata in vigore
 
+2009
+2003 A
 2008
 1993
+2012 A
 1997
 2004
 1995 A
 1997
+2014 A
 1997
 2002 A
 1996 A
@@ -3496,18 +3504,23 @@ Entrata in vigore
 1995
 1997 A
 2007
+2011 A
 2004
 2004 A
 2005
 1997
 1992
 
+2 maggio
+5 settembre
 23 settembre
 27 novembre
+11 aprile
 18 settembre
 18 agosto
 12 dicembre
 18 settembre
+10 dicembre
 18 settembre
 26 febbraio
 18 luglio
@@ -3520,18 +3533,23 @@ Entrata in vigore
 11 agosto
 27 novembre
 5 gennaio
+29 novembre
 15 marzo
 22 settembre
 30 aprile
 18 settembre
 27 novembre
 
+2009
+2003
 2008
 1993
+2013
 1997
 2004
 1995
 1997
+2014
 1997
 2003
 1996
@@ -3544,17 +3562,23 @@ Entrata in vigore
 1995
 1997
 2007
+2011
 2005
 2004
 2005
 1997
 1993
 
-Riserve e dichiarazione.
-Le riserve e dichiarazione, ad eccezione di quelle della Svizzera, non sono pubblicate. I
-testi si possono ottenere presso la Direzione generale delle dogane, Sezione degli affari
-internazionali, 3003 Berna.
-Amministrazione doganale.
+* Riserve e dichiarazioni.
+Il testo delle riserve circa talune disposizioni degli all. può essere consultato presso la
+Direzione generale delle dogane, Sezione degli affari internazionali, 3003 Berna.
+a Amministrazione doganale.
+
+75
+
+0.631.24
+
+Ordinamento generale delle dogane
 
 Riserve e dichiarazioni
 Svizzera26
@@ -3562,22 +3586,6 @@ La Svizzera ha accettato i seguenti allegati con riserve:
 Allegato A
 Allegato B.1
 Allegato B.2
-
-26
-
-relativo ai titoli di ammissione temporanea (Carnet ATA,
-Carnet CPD).
-relativo alle merci destinate ad essere presentate o utilizzate in
-occasione di un’esposizione, una fiera, un congresso o una
-manifestazione analoga.
-relativo al materiale professionale.
-
-Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
-
-75
-
-0.631.24
-
 Allegato B.3
 Allegato B.5
 Allegato B.6
@@ -3587,8 +3595,12 @@ Allegato B.9
 Allegato C
 Allegato D
 
-Ordinamento generale
-
+relativo ai titoli di ammissione temporanea (Carnet ATA,
+Carnet CPD).
+relativo alle merci destinate ad essere presentate o utilizzate in
+occasione di un’esposizione, una fiera, un congresso o una
+manifestazione analoga.
+relativo al materiale professionale.
 relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
 altre merci importate nel quadro di un’operazione commerciale.
 relativo alle merci importate a fini educativi, scientifici o culturali.
@@ -3605,11 +3617,13 @@ vincolato alla Confederazione Svizzera da un Trattato di unione doganale27.
 
 Campo d’applicazione degli allegati il 10 aprile 200628
 
+26
 27
 28
 
 76
 
+Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
 RS 0.631.112.514
 Il campo d’applicazione degli all. non è pubblicato nella RU. I testi francese e inglese
 possono essere consultati sul sito internet dell’Organizzazione mondiale delle dogane:
