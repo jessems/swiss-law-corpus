@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Übereinkommen vom 26. Juni 1990 über die vorübergehende Verwendung (mit Anlagen)"
 lang: "de"
-version: "2014-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20141103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20141103-de-pdf-a.pdf"
+version: "2015-08-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20150812/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20150812-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. September 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1995
 In Kraft getreten für die Schweiz am 11. August 1995
 
-(Stand am 3. November 2014)
+(Stand am 12. August 2015)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens, das im Rahmen des Rates für die
@@ -1050,6 +1050,7 @@ oder Apparate benötigt werden,
 Stände ausländischer Aussteller,
 (iii) Werbe- und Anschauungsmaterial, das offensichtlich zur Werbung für
 die ausgestellten ausländischen Waren verwendet werden soll, wie Tonund Videoaufnahmen, Filme und Diapositive sowie die zu ihrer Vorführung erforderlichen Apparate;
+
 c)
 
 Gegenstände, einschliesslich Übersetzungseinrichtungen, Ton- und Videoaufnahmegeräte und Filme erzieherischen, wissenschaftlichen oder kulturellen Charakters, die auf internationalen Treffen, Konferenzen oder Kongressen verwendet werden sollen.
@@ -3065,7 +3066,8 @@ Zollordnung im Allgemeinen
 
 Anlage E
 
-Anlage über Waren, die unter teilweiser Befreiung von den Eingangsabgaben eingeführt werden
+Anlage über Waren, die unter teilweiser Befreiung von den
+Eingangsabgaben eingeführt werden
 Kapitel I
 Begriffsbestimmungen
 Art. 1
@@ -3136,7 +3138,7 @@ Artikel 2 dieser Anlage in Bezug auf die teilweise Befreiung von den Eingangsabg
 
 Zollordnung im Allgemeinen
 
-Geltungsbereich am 30. Dezember 201125
+Geltungsbereich am 12. August 201525
 Vertragsstaaten
 
 Ratifikation
@@ -3148,6 +3150,7 @@ Albanien
 Algerien*
 Andorra*
 Australien*
+Bahrain
 Belarus*
 Belgien*
 Bosnien und Herzegowina
@@ -3167,6 +3170,8 @@ Hongkong* a
 Irland*
 Italien*
 Jordanien*
+Kasachstan
+Katar*
 Kroatien*
 Lettland*
 Liechtenstein*
@@ -3181,8 +3186,6 @@ Moldau
 Mongolei*
 Montenegro
 Niederlande*
-Nigeria*
-Österreich*
 
 28. Mai
 2009
@@ -3191,6 +3194,8 @@ Nigeria*
 2. September 1998 B
 9. Januar
 1992 B
+31. Mai
+2012 B
 7. Mai
 1998 B
 18. Juni
@@ -3229,6 +3234,9 @@ Nigeria*
 1997
 24. Juni
 1992 B
+21. August
+2013 B
+10. September 2014 B
 1. März
 1999 B
 16. Juli
@@ -3257,9 +3265,6 @@ Nigeria*
 2008
 18. Juni
 1997
-10. Juni
-1993
-29. September 1994 B
 
 28. August
 2009
@@ -3267,6 +3272,8 @@ Nigeria*
 1998
 2. Dezember 1998
 27. November 1993
+31. August
+2012
 7. August
 1998
 18. September 1997
@@ -3294,6 +3301,8 @@ Nigeria*
 18. September 1997
 18. September 1997
 27. November 1993
+21. November 2013
+10. Dezember 2014
 1. Juni
 1999
 16. Oktober
@@ -3316,14 +3325,12 @@ Nigeria*
 5. September 2003
 23. September 2008
 18. September 1997
-27. November 1993
-29. Dezember 1994
 
 25
 
 74
 
-AS 2005 2622, 2006 2121, 2007 1901 und 2012 413.
+AS 2005 2622, 2006 2121, 2007 1901, 2012 413 und 2015 2929.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -3338,6 +3345,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nigeria*
+Oman
+Österreich*
 Pakistan*
 Polen*
 Portugal*
@@ -3354,6 +3364,7 @@ Spanien*
 Südafrika*
 Tadschikistan*
 Thailand
+Trinidad und Tobago
 Tschechische Republik*
 Türkei*
 Ukraine*
@@ -3362,6 +3373,11 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Zypern*
 
+10. Juni
+1993
+11. Januar
+2012 B
+29. September 1994 B
 18. Mai
 2004
 12. September 1995 B
@@ -3390,6 +3406,8 @@ Zypern*
 1997 B
 5. Januar
 2007
+29. August
+2011 B
 24. November 1999
 15. Dezember 2004
 22. Juni
@@ -3402,6 +3420,10 @@ Zypern*
 25. Oktober
 2004 B
 
+27. November 1993
+11. April
+2013
+29. Dezember 1994
 18. August
 2004
 12. Dezember 1995
@@ -3427,6 +3449,7 @@ Zypern*
 27. November 1997
 5. Januar
 2007
+29. November 2011
 24. Februar
 2000
 15. März
@@ -3453,13 +3476,20 @@ Zollverwaltung
 Vorbehalte und Erklärungen
 Schweiz26
 Die Schweiz hat folgende Anlagen mit Vorbehalten angenommen:
+Anlage A
 
 26
 
-Anlage A
-
 über Zollpapiere für die vorübergehende Verwendung (Carnets
 ATA, Carnets CPD).
+
+Art. 1 Abs. 1 Bst. b des BB vom 21. Sept. 1994 (AS 1995 4683).
+
+75
+
+0.631.24
+
+Zollordnung im Allgemeinen
 
 Anlage B.1
 
@@ -3470,14 +3500,6 @@ sollen.
 Anlage B.2
 
 über Berufsausrüstung.
-
-Art. 1 Abs. 1 Bst. b des BB vom 21. Sept. 1994 (AS 1995 4683).
-
-75
-
-0.631.24
-
-Zollordnung im Allgemeinen
 
 Anlage B.3
 
