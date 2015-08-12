@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo al Protocollo per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20140319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20140319-it-pdf-a.pdf"
+version: "2015-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20150813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20150813-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall'Assemblea federale il 13 giugno 20082
 Ratificato con strumento depositato dalla Svizzera il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 19 marzo 2014)
+(Stato 13 agosto 2015)
 
 Gli Stati Parte al presente Protocollo,
 essendo parti del Protocollo per la repressione di atti illeciti contro la sicurezza delle
@@ -31,6 +31,7 @@ piattaforme fisse situate sulla piattaforma continentale, concluso a Roma il 10 
 riconoscendo che le ragioni per le quali il Protocollo del 2005 relativo alla Convenzione4 per la repressione di atti illeciti contro la sicurezza della navigazione marittima è stato elaborato sono valide anche per le piattaforme fisse situate sulla piattaforma continentale,
 tenendo conto delle disposizioni dei predetti Protocolli,
 hanno convenuto quanto segue:
+
 Art. 1
 Ai fini del presente Protocollo:
 1. Per «Protocollo del 1988» s’intende il Protocollo per la repressione di atti illeciti
@@ -44,8 +45,7 @@ seguente:
 
 RU 2010 3345; FF 2008 985
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2010 3343
 3
@@ -335,7 +335,7 @@ situate sulla piattaforma continentale. Prot. del 2005
 
 0.747.711.1
 
-Campo di applicazione il 19 marzo 20146
+Campo d’applicazione il 13 agosto 20156
 Stati partecipanti
 
 Ratifica
@@ -345,15 +345,18 @@ Algeria
 Arabia Saudita
 Austria
 Bulgaria
+Congo (Kinshasa)
 Costa d’Avorio
+Cuba
 Dominicana, Repubblica
 Estonia
 Figi
 Giamaica
+Gibuti
 Grecia
-Isole Marshall
 Lettonia
 Liechtenstein
+Marshall, Isole
 Mauritania
 Nauru
 Norvegia
@@ -362,24 +365,30 @@ Palau
 Panama
 Qatar
 Saint Vincent e Grenadine
+San Marino
 Santa Lucia
 Spagna
+Svezia
 Svizzera
+Uruguay
 Vanuatu
 
 25 gennaio
 31 luglio
 18 giugno
 7 ottobre
+28 maggio
 23 marzo
+10 aprile
 9 ottobre
 16 maggio
 21 maggio
 28 novembre
+23 aprile
 11 settembre
-9 maggio
 16 novembre
 28 agosto
+9 maggio
 21 agosto
 29 aprile
 30 settembre
@@ -388,10 +397,17 @@ Vanuatu
 24 febbraio
 10 gennaio
 5 luglio
+15 dicembre
 8 novembre
 16 aprile
+22 settembre
 15 ottobre
+29 aprile
 20 agosto
+
+a
+
+6
 
 Entrata in vigore
 
@@ -399,15 +415,18 @@ Entrata in vigore
 2013 A
 2010
 2010
+2015 A
 2012 A
+2014 A
 2010 A
 2008
 2008 A
 2013 A
+2014 A
 2013
-2008 A
 2009 A
 2009
+2008 A
 2013 A
 2010 A
 2013
@@ -416,20 +435,26 @@ Entrata in vigore
 2011 A
 2014 A
 2010
+2014 A
 2012 A
 2008
+2014
 2008 A
+2015 A
 2008 A
 
 25 aprile
 29 ottobre
 16 settembre
 5 gennaio
+26 agosto
 21 giugno
+9 luglio
 28 luglio
 28 luglio
 28 luglio
 26 febbraio
+22 luglio
 10 dicembre
 28 luglio
 28 luglio
@@ -442,30 +467,25 @@ Entrata in vigore
 25 maggio
 10 aprile
 3 ottobre
+15 marzo
 6 febbraio
 28 luglio
+21 dicembre
 28 luglio
 28 luglio
-
-a
-
-Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e
-Saba).
-
-6
-
-RU 2010 3345, 2011 3821 e 2014 767.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+28 luglio
 
 2011
 2013
 2010
 2011
+2015
 2012
+2014
 2010
 2010
 2010
+2014
 2014
 2013
 2010
@@ -479,10 +499,19 @@ DFAE (www.dfae.admin.ch/trattati).
 2011
 2014
 2010
+2015
 2013
 2010
+2014
 2010
+2015
 2010
+
+Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e Saba).
+
+RU 2010 3345, 2011 3821, 2014 767 e 2015 2931.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 7
 
