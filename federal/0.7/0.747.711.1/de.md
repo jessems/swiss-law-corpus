@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Protokoll zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20140319/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20140319-de-pdf-a.pdf"
+version: "2015-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20150813/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20150813-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 19. März 2014)
+(Stand am 13. August 2015)
 
 Die Vertragsstaaten dieses Protokolls,
 als Vertragsparteien des am 10. März 19883 in Rom beschlossenen Protokolls zur
@@ -34,6 +34,7 @@ Sicherheit der Seeschifffahrt4 auch hinsichtlich fester Plattformen, die sich au
 Festlandsockel befinden, zutreffen,
 unter Berücksichtigung der Bestimmungen der genannten Protokolle,
 sind wie folgt übereingekommen:
+
 Art. 1
 Im Sinne dieses Protokolls:
 1. bedeutet «Protokoll von 1988» das am 10. März 1988 in Rom beschlossene
@@ -41,10 +42,12 @@ Protokoll zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit feste
 Plattformen, die sich auf dem Festlandsockel befinden;
 2. bedeutet «Organisation» die Internationale Seeschifffahrts-Organisation;
 3. bedeutet «Generalsekretär» den Generalsekretär der Organisation.
-
+Art. 2
+Artikel 1 Absatz 1 des Protokolls von 1988 wird durch folgenden Wortlaut ersetzt:
+1. Artikel 1 Absatz 1 Buchstaben c, d, e, f, g und h sowie Artikel 1 Absatz 2 Buchstabe a, die Artikel 2bis, 5, 5bis und 7 sowie die Artikel 10–16 einschliesslich der
 AS 2010 3345; BBl 2008 1153
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 2010 3343
 3
@@ -58,9 +61,6 @@ SR 0.747.712
 
 Schifffahrt
 
-Art. 2
-Artikel 1 Absatz 1 des Protokolls von 1988 wird durch folgenden Wortlaut ersetzt:
-1. Artikel 1 Absatz 1 Buchstaben c, d, e, f, g und h sowie Artikel 1 Absatz 2 Buchstabe a, die Artikel 2bis, 5, 5bis und 7 sowie die Artikel 10–16 einschliesslich der
 Artikel 11bis, 11ter und 12bis des Übereinkommens zur Bekämpfung widerrechtlicher
 Handlungen gegen die Sicherheit der Seeschifffahrt in seiner durch das Protokoll
 von 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen
@@ -87,17 +87,13 @@ Art. 2bis
 Eine Straftat im Sinne dieses Protokolls begeht, wer widerrechtlich und vorsätzlich
 zum Zweck einer Handlung, die aufgrund ihres Wesens oder der Umstände darauf
 abzielt, eine Bevölkerung einzuschüchtern oder eine Regierung oder eine internationale Organisation zu einem Tun oder Unterlassen zu nötigen:
-a)
 
 2
 
+a)
+
 Sprengsätze, radioaktives Material oder biologische, chemische oder Kernwaffen in einer Weise gegen eine feste Plattform oder auf einer festen Plattform einsetzt oder von einer festen Plattform aus auslöst, die den Tod,
 schwere Verletzungen oder Schäden verursacht oder zu verursachen geeignet ist; oder
-
-Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden.
-Prot. von 2005
-
-0.747.711.1
 
 b)
 
@@ -109,6 +105,11 @@ c)
 droht, eine unter Buchstabe a oder b genannte Straftat zu begehen, gleichviel
 ob die Drohung nach innerstaatlichem Recht mit einer Bedingung verknüpft
 ist.
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester
+Plattformen, die sich auf dem Festlandsockel befinden. Prot. von 2005
+
+0.747.711.1
 
 2. Folgender Wortlaut wird als Artikel 2ter eingefügt:
 Art. 2ter
@@ -159,19 +160,19 @@ b)
 
 von einem Angehörigen dieses Staates.
 
-3
-
-0.747.711.1
-
-Schifffahrt
-
 2. Artikel 3 Absatz 3 des Protokolls von 1988 wird durch folgenden Wortlaut ersetzt:
 3. Jeder Vertragsstaat, der seine Gerichtsbarkeit nach Absatz 2 begründet hat,
 notifiziert dies dem Generalsekretär. Hebt der Vertragsstaat diese Gerichtsbarkeit
 später wieder auf, so notifiziert er dies dem Generalsekretär.
 3. Artikel 3 Absatz 4 des Protokolls von 1988 wird durch folgenden Wortlaut ersetzt:
 4. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
-über die in den Artikeln 2, 2bis und 2ter genannten Straftaten für den Fall zu begründen, dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er den Verdächtigen nicht an einen der Vertragsstaaten ausliefert, die in Übereinstimmung mit
+über die in den Artikeln 2, 2bis und 2ter genannten Straftaten für den Fall zu begründen, dass der Verdächtige sich in seinem Hoheitsgebiet befindet und er den Ver3
+
+0.747.711.1
+
+Schifffahrt
+
+dächtigen nicht an einen der Vertragsstaaten ausliefert, die in Übereinstimmung mit
 den Absätzen 1 und 2 des vorliegenden Artikels ihre Gerichtsbarkeit begründet
 haben.
 Art. 6
@@ -189,8 +190,7 @@ Folgender Wortlaut wird als Artikel 4bis des Protokolls eingefügt:
 Art. 4bis
 
 Schlussklauseln des Protokolls von 2005 zur Bekämpfung
-widerrechtlicher Handlungen gegen die Sicherheit fester
-Plattformen, die sich auf dem Festlandsockel befinden
+widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden
 
 Die Schlussklauseln des Protokolls von 2005 zur Bekämpfung widerrechtlicher
 Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel
@@ -199,13 +199,6 @@ Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen,
 die sich auf dem Festlandsockel befinden. Bezugnahmen auf Vertragsstaaten im
 vorliegenden Protokoll gelten als Bezugnahmen auf Vertragsstaaten des Protokolls
 von 2005.
-
-4
-
-Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden.
-Prot. von 2005
-
-0.747.711.1
 
 Schlussklauseln
 Art. 8
@@ -217,6 +210,9 @@ Genehmigung und Beitritt
 der Organisation zur Unterzeichnung und danach zum Beitritt auf.
 2. Staaten können ihre Zustimmung, durch dieses Protokoll gebunden zu sein,
 ausdrücken:
+
+4
+
 a)
 
 indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
@@ -230,6 +226,11 @@ unterzeichnen und später ratifizieren, annehmen oder genehmigen; oder
 c)
 
 indem sie ihm beitreten.
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester
+Plattformen, die sich auf dem Festlandsockel befinden. Prot. von 2005
+
+0.747.711.1
 
 3. Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt erfolgt durch
 Hinterlegung einer entsprechenden Urkunde beim Generalsekretär.
@@ -256,13 +257,7 @@ Inkrafttretens des Protokolls für den betreffenden Staat gekündigt werden.
 Generalsekretär.
 3. Eine Kündigung wird ein Jahr oder einen gegebenenfalls in der Kündigungsurkunde angegebenen längeren Zeitabschnitt nach Hinterlegung der Urkunde beim
 Generalsekretär wirksam.
-
-5
-
-0.747.711.1
 Art. 11
-
-Schifffahrt
 
 Revision und Änderung
 
@@ -278,6 +273,12 @@ Depositar
 
 1. Dieses Protokoll und seine nach Artikel 11 beschlossenen Änderungen werden
 beim Generalsekretär hinterlegt.
+5
+
+0.747.711.1
+
+Schifffahrt
+
 2. Der Generalsekretär:
 a)
 
@@ -301,19 +302,7 @@ beigetreten sind, beglaubigte Abschriften des Protokolls.
 Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift des Wortlauts
 zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten
 Nationen5.
-
-5
-
-6
-
-SR 0.120
-
-Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden.
-Prot. von 2005
-
 Art. 13
-
-0.747.711.1
 
 Sprachen
 
@@ -322,13 +311,18 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 Geschehen zu London am 14. Oktober 2005.
 (Es folgen die Unterschriften)
 
-7
+5
+
+6
+
+SR 0.120
 
 0.747.711.1
 
-Schifffahrt
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester
+Plattformen, die sich auf dem Festlandsockel befinden. Prot. von 2005
 
-Geltungsbereich am 19. März 20146
+Geltungsbereich am 13. August 20156
 Vertragsstaaten
 
 Ratifikation
@@ -340,11 +334,14 @@ Algerien
 Bulgarien
 Côte d’Ivoire
 Dominikanische Republik
+Dschibuti
 Estland
 Fidschi
 Griechenland
 Jamaika
 Katar
+Kongo (Kinshasa)
+Kuba
 Lettland
 Liechtenstein
 Marshallinseln
@@ -355,11 +352,14 @@ Norwegen
 Österreich
 Palau
 Panama
+San Marino
 Saudi-Arabien
+Schweden
 Schweiz
 Spanien
 St. Lucia
 St. Vincent und die Grenadinen
+Uruguay
 Vanuatu
 
 25. Januar
@@ -370,6 +370,8 @@ Vanuatu
 2012 B
 9. Oktober
 2010 B
+23. April
+2014 B
 16. Mai
 2008
 21. Mai
@@ -377,6 +379,10 @@ Vanuatu
 11. September 2013
 28. November 2013 B
 10. Januar
+2014 B
+28. Mai
+2015 B
+10. April
 2014 B
 16. November 2009 B
 28. August
@@ -395,8 +401,10 @@ Vanuatu
 29. September 2011 B
 24. Februar
 2011 B
+15. Dezember 2014 B
 31. Juli
 2013 B
+22. September 2014
 15. Oktober
 2008 B
 16. April
@@ -404,6 +412,8 @@ Vanuatu
 8. November 2012 B
 5. Juli
 2010
+29. April
+2015 B
 20. August
 2008 B
 
@@ -415,6 +425,8 @@ Vanuatu
 2012
 28. Juli
 2010
+22. Juli
+2014
 28. Juli
 2010
 28. Juli
@@ -423,6 +435,10 @@ Vanuatu
 26. Februar
 2014
 10. April
+2014
+26. August
+2015
+9. Juli
 2014
 28. Juli
 2010
@@ -440,8 +456,11 @@ Vanuatu
 28. Dezember 2011
 25. Mai
 2011
+15. März
+2015
 29. Oktober
 2013
+21. Dezember 2014
 28. Juli
 2010
 28. Juli
@@ -451,15 +470,23 @@ Vanuatu
 3. Oktober
 2010
 28. Juli
+2015
+28. Juli
 2010
 
 a
 
-Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire,
-Sint Eustatius und Saba).
+Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire, Sint
+Eustatius und Saba).
 
 6
 
-AS 2010 3345, 2011 3821 und 2014 767. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2010 3345, 2011 3821, 2014 767 und 2015 2931. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+7
+
+0.747.711.1
 
 8
+
+Schifffahrt
