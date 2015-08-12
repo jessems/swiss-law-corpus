@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20140319/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20140319-de-pdf-a.pdf"
+version: "2015-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20150813/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20150813-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 19. März 2014)
+(Stand am 13. August 2015)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -42,10 +42,9 @@ im Hinblick auf die Resolution 51/210 der Generalversammlung der Vereinten
 Nationen vom 17. Dezember 1996 und die Erklärung zur Ergänzung der Erklärung
 von 1994 über Massnahmen zur Beseitigung des internationalen Terrorismus, die
 dieser als Anlage beigefügt ist,
-
 AS 2010 3355; BBl 2008 1153
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 2010 3353
 3
@@ -112,8 +111,10 @@ SR 0.353.21
 SR 0.353.22
 SR 0.353.23
 
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
+
+0.747.712
 
 versammlung der Vereinten Nationen beschlossenen Internationalen Übereinkommens
 zur Bekämpfung nuklearterroristischer Handlungen,
@@ -141,7 +142,7 @@ ferner im Hinblick auf die Resolution 58/187 der Generalversammlung der Vereinte
 jede zur Bekämpfung des Terrorismus getroffene Massnahme mit ihren Verpflichtungen aus dem Völkerrecht, insbesondere den internationalen Menschenrechten,
 dem internationalen Flüchtlingsrecht und dem humanitären Völkerrecht, vereinbar
 ist,
-
+in der Überzeugung, dass es notwendig ist, Bestimmungen zur Ergänzung des Übereinkommens zu beschliessen, um weitere terroristische gewalttätige Handlungen
 16
 17
 18
@@ -156,9 +157,9 @@ SR 0.747.363.33
 
 Schifffahrt
 
-in der Überzeugung, dass es notwendig ist, Bestimmungen zur Ergänzung des Übereinkommens zu beschliessen, um weitere terroristische gewalttätige Handlungen
 gegen die Sicherheit der internationalen Seeschifffahrt zu bekämpfen und die Wirksamkeit des Übereinkommens zu verbessern,
 sind wie folgt übereingekommen:
+
 Art. 1
 Im Sinne dieses Protokolls:
 1. bedeutet «Übereinkommen» das am 10. März 1988 in Rom beschlossene Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der
@@ -197,15 +198,17 @@ bedeutet «biologische, chemische oder Kernwaffen»
 i) «biologische Waffen», nämlich:
 1. mikrobiologische oder andere biologische Agenzien oder – ungeachtet ihres Ursprungs oder ihrer Herstellungsmethode – Toxine
 von Arten und in Mengen, die nicht durch Vorbeugungs-, Schutzoder sonstige friedliche Zwecke gerechtfertigt sind, oder
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
-
-2.
-
-Waffen, Ausrüstungen oder Trägersysteme, die für die Verwendung solcher Agenzien oder Toxine für feindselige Zwecke oder in
+2. Waffen, Ausrüstungen oder Trägersysteme, die für die Verwendung solcher Agenzien oder Toxine für feindselige Zwecke oder in
 einem bewaffneten Konflikt bestimmt sind;
-ii) «chemische Waffen», die zusammen oder für sich allein:
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
+
+0.747.712
+
+ii)
+
+«chemische Waffen», die zusammen oder für sich allein:
 1. toxische Chemikalien und ihre Vorprodukte sind, mit Ausnahme
 derjenigen, die für folgende Zwecke bestimmt sind:
 A) industrielle, landwirtschaftliche, forschungsbezogene, medizinische, pharmazeutische oder sonstige friedliche Zwecke
@@ -243,18 +246,19 @@ h)
 
 bedeutet «Generalsekretär» den Generalsekretär der Organisation.
 
+2. Im Sinne dieses Übereinkommens:
+a)
+
+haben die Ausdrücke «öffentlicher Ort», «staatliche oder öffentliche Einrichtung», «Versorgungseinrichtung» und «öffentliches Verkehrssystem» dieselbe Bedeutung wie in dem am 15. Dezember 1997 in New York beschlos-
+
 5
 
 0.747.712
 
 Schifffahrt
 
-2. Im Sinne dieses Übereinkommens:
-a)
-
-haben die Ausdrücke «öffentlicher Ort», «staatliche oder öffentliche Einrichtung», «Versorgungseinrichtung» und «öffentliches Verkehrssystem» dieselbe Bedeutung wie in dem am 15. Dezember 1997 in New York beschlossenen Internationalen Übereinkommen zur Bekämpfung terroristischer
+senen Internationalen Übereinkommen zur Bekämpfung terroristischer
 Bombenanschläge; und
-
 b)
 
 haben die Ausdrücke «Ausgangsmaterial» und «besonderes spaltbares Material» dieselbe Bedeutung wie in der am 26. Oktober 195619 beschlossenen
@@ -276,7 +280,12 @@ und dem am 13. Januar 199322 in Paris beschlossenen Übereinkommen über das
 Verbot der Entwicklung, Herstellung, Lagerung und des Einsatzes chemischer
 Waffen und über die Vernichtung solcher Waffen für die Vertragsstaaten dieser
 Verträge ergeben, unberührt.
-
+Art. 4
+1. Der einleitende Halbsatz des Artikels 3 Absatz 1 des Übereinkommens wird durch
+folgenden Wortlaut ersetzt:
+Eine Straftat im Sinne dieses Übereinkommens begeht, wer widerrechtlich und
+vorsätzlich …
+2. Artikel 3 Absatz 1 Buchstabe f des Übereinkommens wird durch folgenden Wortlaut ersetzt:
 19
 20
 21
@@ -289,16 +298,12 @@ SR 0.515.03
 SR 0.515.07
 SR 0.515.08
 
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
 
-Art. 4
-1. Der einleitende Halbsatz des Artikels 3 Absatz 1 des Übereinkommens wird durch
-folgenden Wortlaut ersetzt:
-Eine Straftat im Sinne dieses Übereinkommens begeht, wer widerrechtlich und
-vorsätzlich …
-2. Artikel 3 Absatz 1 Buchstabe f des Übereinkommens wird durch folgenden Wortlaut ersetzt:
 f)
+
+0.747.712
 
 …wissentlich unrichtige Angaben macht und dadurch die sichere Führung
 eines Schiffes gefährdet.
@@ -328,12 +333,7 @@ iii) ein Schiff in einer Weise verwendet, die den Tod, schwere Verletzungen oder
 iv) droht, eine unter Ziffer i, ii oder iii genannte Straftat zu begehen,
 gleichviel ob die Drohung nach innerstaatlichem Recht mit einer Bedingung verknüpft ist; oder
 
-7
-
-0.747.712
 b)
-
-Schifffahrt
 
 Folgendes an Bord eines Schiffes befördert:
 i) Sprengsätze oder radioaktives Material in der Kenntnis, dass diese verwendet werden sollen, um den Tod oder schwere Verletzungen oder
@@ -343,6 +343,12 @@ internationale Organisation zu einem Tun oder Unterlassen zu nötigen,
 gleichviel ob die Drohung nach innerstaatlichem Recht mit einer Bedingung verknüpft ist, oder
 ii) biologische, chemische oder Kernwaffen, in der Kenntnis, dass es sich
 um eine biologische, chemische oder Kernwaffe im Sinne des Artikels 1 handelt, oder
+7
+
+0.747.712
+
+Schifffahrt
+
 iii) Ausgangs- und besonderes spaltbares Material oder Ausrüstungen oder
 Materialien, die eigens für die Verarbeitung, Verwendung oder Herstellung von besonderem spaltbarem Material vorgesehen oder hergerichtet sind, in der Kenntnis, dass sie bei einer Kernexplosion oder einer
 anderen nuklearen Tätigkeit verwendet werden sollen, die nicht Sicherungsmassnahmen aufgrund einer umfassenden IAEO-Übereinkunft
@@ -350,7 +356,6 @@ anderen nuklearen Tätigkeit verwendet werden sollen, die nicht Sicherungsmassna
 iv) Ausrüstungen, Materialien und Software oder damit zusammenhängende Technologien, die wesentlich zur Entwicklung, Herstellung oder
 Lieferung einer biologischen, chemischen oder Kernwaffe beitragen,
 und beabsichtigt, sie für einen solchen Zweck zu verwenden.
-
 2. Es ist keine Straftat im Sinne dieses Übereinkommens, einen Gegenstand oder
 Material zu befördern, der beziehungsweise das von Absatz 1 Buchstabe b Ziffer iii
 oder, sofern er beziehungsweise es mit Kernwaffen oder sonstigen Kernsprengkörpern im Zusammenhang steht, von Absatz 1 Buchstabe b Ziffer iv erfasst ist, wenn
@@ -376,20 +381,22 @@ Art. 3ter
 Eine Straftat im Sinne dieses Übereinkommens begeht, wer widerrechtlich und
 vorsätzlich eine andere Person an Bord eines Schiffes befördert in der Kenntnis, dass
 diese Person eine Handlung begangen hat, die eine in Artikel 3, 3bis oder 3quater
-genannte Straftat oder eine in einem der in der Anlage aufgeführten Verträge ge8
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
-
-nannte Straftat darstellt, und beabsichtigt, dieser Person zu helfen, sich der Strafverfolgung zu entziehen.
+genannte Straftat oder eine in einem der in der Anlage aufgeführten Verträge genannte Straftat darstellt, und beabsichtigt, dieser Person zu helfen, sich der Strafverfolgung zu entziehen.
 7. Folgender Wortlaut wird als Artikel 3quater des Übereinkommens eingefügt:
 Art. 3quater
 Eine Straftat im Sinne dieses Übereinkommens begeht auch, wer:
 a)
 
+8
+
 widerrechtlich und vorsätzlich im Zusammenhang mit der Begehung einer
 der in Artikel 3 Absatz 1, Artikel 3bis oder Artikel 3ter genannten Straftaten
 eine Person verletzt oder tötet;
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
+
+0.747.712
 
 b)
 
@@ -428,18 +435,19 @@ Sitz in seinem Hoheitsgebiet hat oder nach seinem Recht gegründet wurde, zur
 Verantwortung ziehen zu können, wenn eine für die Leitung oder Kontrolle dieser
 juristischen Person zuständige Person in dieser Eigenschaft eine in diesem Übereinkommen genannte Straftat begangen hat. Diese Verantwortung kann strafrechtlicher,
 zivilrechtlicher oder verwaltungsrechtlicher Art sein.
-9
-
-0.747.712
-
-Schifffahrt
-
 2. Diese Verantwortung besteht unbeschadet der strafrechtlichen Verantwortung
 von Einzelpersonen, welche die Straftaten begangen haben.
 3. Jeder Vertragsstaat stellt insbesondere sicher, dass über juristische Personen, die
 nach Absatz 1 verantwortlich sind, wirksame, angemessene und abschreckende
 Strafen beziehungsweise andere Massnahmen strafrechtlicher, zivilrechtlicher oder
 verwaltungsrechtlicher Art verhängt werden. Dies kann auch Geld- und Vermögensstrafen umfassen.
+
+9
+
+0.747.712
+
+Schifffahrt
+
 Art. 6
 1. Der einleitende Halbsatz des Artikels 6 Absatz 1 des Übereinkommens wird durch
 folgenden Wortlaut ersetzt:
@@ -468,18 +476,19 @@ gegen völkerrechtlich geschützte Personen einschliesslich Diplomaten, angenomm
 von der Generalversammlung der Vereinten Nationen am 14. Dezember 1973
 4. Internationales Übereinkommen gegen Geiselnahme, angenommen von der
 Generalversammlung der Vereinten Nationen am 17. Dezember 1979
-
-10
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
-
 5. Übereinkommen über den physischen Schutz von Kernmaterial, beschlossen
 am 26. Oktober 1979 in Wien
 6. Protokoll zur Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, in Ergänzung des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt, beschlossen am 24. Februar 1988 in Montreal
 7. Protokoll zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
 fester Plattformen, die sich auf dem Festlandsockel befinden, beschlossen am
 10. März 1988 in Rom
+10
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
+
+0.747.712
+
 8. Internationales Übereinkommen zur Bekämpfung terroristischer Bombenanschläge, angenommen von der Generalversammlung der Vereinten Nationen am
 15. Dezember 1997
 9. Internationales Übereinkommen zur Bekämpfung der Finanzierung des Terrorismus, angenommen von der Generalversammlung der Vereinten Nationen am
@@ -503,19 +512,18 @@ Vertragspartei das Ersuchen so bald wie möglich schriftlich. Die ersuchte Vertr
 dem Anhalten eines Schiffes auf See und dem Durchsuchen seiner Ladung verbunden sind, und prüfen, ob es andere geeignete zwischen den betreffenden Staaten
 vereinbarte Massnahmen gibt, die im nächsten Anlaufhafen oder anderswo sicherer
 getroffen werden können.
-
-11
-
-0.747.712
-
-Schifffahrt
-
 4. Ein Vertragsstaat, der begründeten Anlass zum Verdacht hat, dass eine in Artikel 3, 3bis, 3ter oder 3quater genannte Straftat begangen wurde, gerade begangen wird
 oder begangen werden soll, an der ein seine Flagge führendes Schiff beteiligt ist,
 kann andere Vertragsstaaten ersuchen, ihm bei der Verhütung oder Bekämpfung der
 Straftat zu helfen. Die darum ersuchten Vertragsstaaten bemühen sich nach besten
 Kräften, im Rahmen der ihnen zur Verfügung stehenden Mittel diese Hilfe zu leisten.
 5. Begegnen Strafverfolgungsbeamte oder andere befugte Beamte eines Vertragsstaats («ersuchende Partei») einem Schiff, das die Flagge eines anderen Vertragsstaats («erste Partei») führt oder dessen Registrierungszeichen zeigt, seewärts des
+11
+
+0.747.712
+
+Schifffahrt
+
 Küstenmeers eines Staates und hat die ersuchende Partei begründeten Anlass zum
 Verdacht, dass das Schiff oder eine an Bord des Schiffes befindliche Person an der
 Begehung einer in Artikel 3, 3bis, 3ter oder 3quater genannten Straftat beteiligt war,
@@ -550,26 +558,27 @@ genannten Massnahmen treffen.
 
 12
 
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
-
 d)
 
 ein Vertragsstaat kann bei oder nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde dem Generalsekretär notifizieren, dass der ersuchenden Partei für Schiffe, die seine Flagge führen oder
 sein Registrierungszeichen zeigen, die Genehmigung erteilt wird, das Schiff
 anzuhalten und das Schiff, seine Ladung und die an Bord befindlichen Personen zu durchsuchen und diese zu befragen, um Unterlagen über die
 Staatszugehörigkeit des Schiffes zu finden und zu prüfen und um festzustellen, ob eine in Artikel 3, 3bis, 3ter oder 3quater genannte Straftat begangen
-wurde, begangen wird oder begangen werden soll, falls die erste Partei innerhalb von vier Stunden, nachdem sie den Eingang eines Ersuchens um
-Bestätigung der Staatszugehörigkeit bestätigt hat, nicht geantwortet hat;
+wurde, begangen wird oder begangen werden soll, falls die erste Partei innerhalb von vier Stunden, nachdem sie den Eingang eines Ersuchens um Bestätigung der Staatszugehörigkeit bestätigt hat, nicht geantwortet hat;
 
 e)
 
 ein Vertragsstaat kann bei oder nach Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde dem Generalsekretär notifizieren, dass der ersuchenden Partei für Schiffe, die seine Flagge führen oder
 sein Registrierungszeichen zeigen, die Genehmigung erteilt wird, das Schiff
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
+
+0.747.712
+
 anzuhalten und das Schiff, seine Ladung und die an Bord befindlichen Personen zu durchsuchen und diese zu befragen, um festzustellen, ob eine in
 Artikel 3, 3bis, 3ter oder 3quater genannte Straftat begangen wurde, begangen
 wird oder begangen werden soll.
-
 Die Notifikationen nach diesem Absatz können jederzeit zurückgenommen werden.
 6. Werden infolge eines nach diesem Artikel vorgenommenen Anhaltens Beweise
 für die in Artikel 3, 3bis, 3ter oder 3quater beschriebenen Handlungen gefunden, so
@@ -590,12 +599,6 @@ seine Gerichtsbarkeit über ein zurückgehaltenes Schiff, seine Ladung oder ande
 Bord befindliche Gegenstände und Personen auszuüben, einschliesslich der Beschlagnahme, Einziehung, Festnahme und Strafverfolgung. Der Flaggenstaat kann
 jedoch vorbehaltlich seiner Verfassung und seiner Gesetze in die Ausübung der
 Gerichtsbarkeit durch einen anderen Staat einwilligen, der nach Artikel 6 die Gerichtsbarkeit hat.
-13
-
-0.747.712
-
-Schifffahrt
-
 9. Bei der Durchführung der genehmigten Massnahmen nach diesem Artikel ist die
 Anwendung von Gewalt zu vermeiden, es sei denn, sie ist zum Schutz der an Bord
 befindlichen Beamten und Personen oder in den Fällen erforderlich, in denen die
@@ -603,15 +606,21 @@ Beamten an der Durchführung der genehmigten Massnahmen gehindert werden.
 Jede Anwendung von Gewalt nach diesem Artikel darf das geringste Mass an Gewalt, das unter den gegebenen Umständen erforderlich und angemessen ist, nicht
 überschreiten.
 10. Sicherungsmassnahmen:
-
-14
-
 a)
 
 Trifft ein Vertragsstaat in Übereinstimmung mit diesem Artikel Massnahmen gegen ein Schiff, so
 i) trägt er der Notwendigkeit gebührend Rechnung, die Sicherheit des
 menschlichen Lebens auf See nicht zu gefährden;
-ii) sorgt er dafür, dass alle an Bord befindlichen Personen in einer Weise
+
+13
+
+0.747.712
+
+Schifffahrt
+
+ii)
+
+sorgt er dafür, dass alle an Bord befindlichen Personen in einer Weise
 behandelt werden, die ihre grundlegende Menschenwürde wahrt und
 die in Einklang mit den anwendbaren Bestimmungen des Völkerrechts
 einschliesslich derjenigen über die Menschenrechte steht;
@@ -633,24 +642,19 @@ und dem Flaggenstaat Verbindung aufzunehmen;
 ix) unternimmt er alle angemessenen Anstrengungen, um zu vermeiden,
 dass ein Schiff ungebührlich lange zurückgehalten oder aufgehalten
 wird.
-
 b)
 
 Sofern die Genehmigung eines Flaggenstaats zum Anhalten eines Schiffes
 diesen nicht per se haftbar macht, haften die Vertragsstaaten für alle Schäden, Verletzungen oder Verluste, die ihnen aufgrund von nach diesem Artikel getroffenen Massnahmen zuzurechnen sind:
 i) wenn sich der Verdacht für die Massnahmen als unbegründet erweist,
 es sei denn, von Seiten des Schiffes wurde eine die getroffenen Massnahmen rechtfertigende Handlung begangen; oder
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
-
-ii)
-
-wenn die Massnahmen widerrechtlich sind oder das überschreiten, was
+ii) wenn die Massnahmen widerrechtlich sind oder das überschreiten, was
 angesichts der verfügbaren Informationen zur Durchführung dieses Artikels begründeterweise erforderlich ist.
-
 Die Vertragsstaaten gewährleisten wirksamen Rechtsschutz für solche Schäden, Verletzungen oder Verluste.
+
 c)
+
+14
 
 Trifft ein Vertragsstaat in Übereinstimmung mit diesem Übereinkommen
 Massnahmen gegen ein Schiff, so hat er der Notwendigkeit gebührend
@@ -658,7 +662,15 @@ Rechnung zu tragen, dass Folgendes nicht behindert oder beeinträchtigt
 wird:
 i) die Rechte und Pflichten sowie die Ausübung der Hoheitsbefugnisse
 der Küstenstaaten in Übereinstimmung mit dem internationalen Seerecht; oder
-ii) die Befugnis des Flaggenstaats, die Hoheitsgewalt und Kontrolle in verwaltungsmässigen, technischen und sozialen Angelegenheiten in Bezug
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
+
+ii)
+
+0.747.712
+
+die Befugnis des Flaggenstaats, die Hoheitsgewalt und Kontrolle in verwaltungsmässigen, technischen und sozialen Angelegenheiten in Bezug
 auf das Schiff auszuüben.
 
 d)
@@ -684,20 +696,19 @@ treffen.
 gegebenenfalls Konsultationen mit dem Ziel aufzunehmen, solche genormten Vorgehensweisen für die Durchführung von Einsätzen zu harmonisieren.
 13. Die Vertragsstaaten können untereinander Übereinkünfte oder Vereinbarungen
 schliessen, um in Übereinstimmung mit diesem Artikel durchgeführte Strafverfolgungseinsätze zu erleichtern.
-
+14. Jeder Vertragsstaat trifft geeignete Massnahmen, um sicherzustellen, dass seine
+Strafverfolgungsbeamten und anderen befugten Beamten und in seinem Auftrag
+handelnde Strafverfolgungsbeamte und andere dazu befugte Beamte anderer Vertragsstaaten ermächtigt sind, nach diesem Artikel zu handeln.
+15. Jeder Vertragsstaat benennt bei oder nach Hinterlegung seiner Ratifikations-,
+Annahme-, Genehmigungs- oder Beitrittsurkunde die Behörde oder, falls erforderlich, die Behörden, die Ersuchen um Hilfeleistung, um die Bestätigung der Staatszugehörigkeit und um die Genehmigung, geeignete Massnahmen zu treffen, entgegennehmen und beantworten. Die Benennung, einschliesslich der Angaben zur Kontaktaufnahme, wird dem Generalsekretär innerhalb eines Monats, nachdem der Staat
+Vertragspartei wurde, notifiziert; dieser unterrichtet alle anderen Vertragsstaaten
+innerhalb eines Monats nach der Benennung. Jeder Vertragsstaat ist dafür verantwortlich, dass jede Änderung der Benennung oder von Angaben zur Kontaktaufnahme über den Generalsekretär umgehend notifiziert wird.
 15
 
 0.747.712
 
 Schifffahrt
 
-14. Jeder Vertragsstaat trifft geeignete Massnahmen, um sicherzustellen, dass seine
-Strafverfolgungsbeamten und anderen befugten Beamten und in seinem Auftrag
-handelnde Strafverfolgungsbeamte und andere dazu befugte Beamte anderer Vertragsstaaten ermächtigt sind, nach diesem Artikel zu handeln.
-15. Jeder Vertragsstaat benennt bei oder nach Hinterlegung seiner Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde die Behörde oder, falls erforderlich, die Behörden, die Ersuchen um Hilfeleistung, um die Bestätigung der Staatszugehörigkeit und um die Genehmigung, geeignete Massnahmen zu treffen, entgegennehmen und beantworten. Die Benennung, einschliesslich der Angaben zur
-Kontaktaufnahme, wird dem Generalsekretär innerhalb eines Monats, nachdem der
-Staat Vertragspartei wurde, notifiziert; dieser unterrichtet alle anderen Vertragsstaaten innerhalb eines Monats nach der Benennung. Jeder Vertragsstaat ist dafür verantwortlich, dass jede Änderung der Benennung oder von Angaben zur Kontaktaufnahme über den Generalsekretär umgehend notifiziert wird.
 Art. 9
 Artikel 10 Absatz 2 wird durch folgenden Wortlaut ersetzt:
 2. Wenn nach diesem Übereinkommen eine Person in Haft genommen wird, gegen
@@ -722,12 +733,6 @@ Bedingungen.
 abhängig machen, erkennen unter sich die in den Artikeln 3, 3bis, 3ter und 3quater
 genannten Straftaten als auslieferungsfähige Straftaten vorbehaltlich der im Recht
 des ersuchten Vertragsstaats vorgesehenen Bedingungen an.
-
-16
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
-
 4. Die in den Artikeln 3, 3bis, 3ter und 3quater genannten Straftaten werden für die
 Zwecke der Auslieferung zwischen Vertragsstaaten nötigenfalls so behandelt, als
 seien sie nicht nur an dem Ort, an dem sie sich ereignet haben, sondern auch an
@@ -739,6 +744,13 @@ einer politischen Straftat zusammenhängende oder als eine auf politischen Beweg
 oder Rechtshilfe, das auf einer solchen Straftat beruht, nicht allein mit der Begründung verweigert werden, dass es sich um eine politische Straftat, um eine mit einer
 politischen Straftat zusammenhängende oder um eine auf politischen Beweggründen
 beruhende Straftat handelt.
+16
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
+
+0.747.712
+
 3. Folgender Wortlaut wird als Artikel 11ter des Übereinkommens eingefügt:
 Art. 11ter
 Dieses Übereinkommen ist nicht so auszulegen, als enthalte es eine Verpflichtung
@@ -757,12 +769,6 @@ Art. 12bis
 eine Strafe verbüsst und um deren Anwesenheit in einem anderen Vertragsstaat zum
 Zweck der Identifizierung, der Einvernahme oder einer sonstigen Hilfeleistung zur
 Beschaffung von Beweisen für Ermittlungen oder die Strafverfolgung wegen in den
-17
-
-0.747.712
-
-Schifffahrt
-
 Artikeln 3, 3bis, 3ter und 3quater genannter Straftaten ersucht wird, darf überstellt
 werden, wenn die folgenden Bedingungen erfüllt sind:
 a)
@@ -787,6 +793,12 @@ der Staat, dem die betreffende Person überstellt wird, erfüllt entsprechend
 einer vorherigen oder sonstigen Vereinbarung der zuständigen Behörden
 beider Staaten unverzüglich seine Verpflichtung, die Person wieder dem
 Staat rückzuüberstellen, von dem sie überstellt wurde;
+
+17
+
+0.747.712
+
+Schifffahrt
 
 c)
 
@@ -820,11 +832,6 @@ nach ihrem innerstaatlichen Recht Informationen austauschen sowie die getroffene
 
 2. Ist wegen der Begehung einer in Artikel 3, 3bis, 3ter und 3quater genannten Straftat
 die Fahrt eines Schiffes verzögert oder unterbrochen worden, so ist jeder Vertragsstaat, in dessen Hoheitsgebiet sich das Schiff, die Fahrgäste oder die Besatzung
-18
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
-
 befinden, verpflichtet, alle nur möglichen Anstrengungen zu unternehmen, um zu
 vermeiden, dass ein Schiff, seine Fahrgäste, seine Besatzung oder seine Ladung
 ungebührlich lange zurückgehalten oder aufgehalten werden.
@@ -833,6 +840,14 @@ Artikel 14 des Übereinkommens wird durch folgenden Wortlaut ersetzt:
 Jeder Vertragsstaat, der Grund zur Annahme hat, dass eine in Artikel 3, 3bis, 3ter
 oder 3quater genannte Straftat begangen werden wird, übermittelt nach seinem innerstaatlichen Recht so schnell wie möglich alle in seinem Besitz befindlichen sachdienlichen Angaben den Staaten, bei denen es sich nach seiner Auffassung um die
 Staaten handelt, die in Übereinstimmung mit Artikel 6 ihre Gerichtsbarkeit begründet haben.
+
+18
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
+
+0.747.712
+
 Art. 14
 Artikel 15 Absatz 3 des Übereinkommens wird durch folgenden Wortlaut ersetzt:
 3. Der Generalsekretär teilt allen Vertragsstaaten, den Mitgliedern der Organisation,
@@ -848,20 +863,15 @@ des Protokolls als eine einzige Übereinkunft angesehen und ausgelegt.
 Sicherheit der Seeschifffahrt und werden als solches bezeichnet (SUA-Übereinkommen 2005).
 Art. 16
 Folgender Wortlaut wird als Artikel 16bis des Übereinkommens eingefügt:
-Art. 16bis
-
 Schlussklauseln des Übereinkommens von 2005 zur Bekämpfung
-widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt
+widerrechtlicher Handlungen gegen die Sicherheit der Seeschiff
+fahrt
+
+Art. 16bis
 
 Die Schlussklauseln des Übereinkommens von 2005 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt sind die Artikel 17–24 des
 Protokolls von 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. Bezugnahmen auf Vertragsstaaten in
 dem Übereinkommen gelten als Bezugnahmen auf Vertragsstaaten des Protokolls.
-
-19
-
-0.747.712
-
-Schifffahrt
 
 Schlussklauseln
 Art. 17
@@ -881,8 +891,12 @@ b)
 
 indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
 unterzeichnen und später ratifizieren, annehmen oder genehmigen; oder
+19
 
+0.747.712
 c)
+
+Schifffahrt
 
 indem sie ihm beitreten.
 
@@ -914,11 +928,6 @@ Art. 20
 Revision und Änderung
 
 1. Die Organisation kann eine Konferenz zur Revision oder Änderung dieses Protokolls einberufen.
-20
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
-
 2. Der Generalsekretär beruft eine Konferenz der Vertragsstaaten dieses Protokolls
 zur Revision oder Änderung des Protokolls ein, wenn ein Drittel der Vertragsstaaten
 oder zehn Vertragsstaaten, je nachdem, welche Zahl grösser ist, dies verlangen.
@@ -930,6 +939,13 @@ Erklärungen
 
 1. Bei Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde kann ein Vertragsstaat, der nicht Vertragspartei eines in der Anlage
 aufgeführten Vertrags ist, erklären, dass der betreffende Vertrag bei der Anwendung
+20
+
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
+
+0.747.712
+
 dieses Protokolls auf den Vertragsstaat als nicht in Artikel 3ter aufgeführt gilt. Die
 Erklärung wird ungültig, sobald der Vertrag für den Vertragsstaat in Kraft getreten
 ist, was dieser dem Generalsekretär notifiziert.
@@ -966,12 +982,6 @@ Generalsekretär zugestimmt haben.
 4. Die beschlossene Änderung der Anlage tritt dreissig Tage nach Hinterlegung der
 zwölften Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu dieser
 Änderung beim Generalsekretär für die Vertragsstaaten des Protokolls in Kraft, die
-21
-
-0.747.712
-
-Schifffahrt
-
 eine solche Urkunde hinterlegt haben. Für jeden Vertragsstaat des Protokolls, der die
 Änderung nach Hinterlegung der zwölften Urkunde beim Generalsekretär ratifiziert,
 annimmt oder genehmigt, tritt die Änderung am dreissigsten Tag nach Hinterlegung
@@ -983,6 +993,13 @@ Depositar
 
 1. Dieses Protokoll und seine nach den Artikeln 20 und 22 beschlossenen Änderungen werden beim Generalsekretär hinterlegt.
 2. Der Generalsekretär:
+
+21
+
+0.747.712
+
+Schifffahrt
+
 a)
 
 unterrichtet alle Staaten, die dieses Protokoll unterzeichnet haben oder dem
@@ -1014,23 +1031,18 @@ Art. 24
 Sprachen
 
 Dieses Protokoll ist in einer Urschrift in arabischer, chinesischer, englischer, französischer, russischer und spanischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist.
-
-22
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
-
 Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu London am 14. Oktober 2005.
 (Es folgen die Unterschriften)
 
-23
+22
 
 0.747.712
 
-Schifffahrt
+Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit
+der Seeschifffahrt. Prot. von 2005
 
-Geltungsbereich am 19. März 201423
+Geltungsbereich am 13. August 201523
 Vertragsstaaten
 
 Ratifikation
@@ -1043,22 +1055,28 @@ Bulgarien
 Cook-Inseln
 Côte d’Ivoire
 Dominikanische Republik
+Dschibuti
 Estland
 Fidschi
 Griechenland
 Jamaika
 Katar*
+Kongo (Kinshasa)
+Kuba
 Lettland
 Liechtenstein
 Marshallinseln
 Mauretanien
 Nauru
 Niederlandea
+Nigeria
 Norwegen
 Österreich
 Palau
 Panama
+San Marino
 Saudi-Arabien
+Schweden
 Schweiz*
 Serbien
 Spanien
@@ -1066,7 +1084,6 @@ St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Türkei
-Vanuatu
 
 25. Januar
 2011 B
@@ -1078,6 +1095,8 @@ Vanuatu
 2012 B
 9. März
 2010 B
+23. April
+2014 B
 16. Mai
 2008
 21. Mai
@@ -1085,6 +1104,10 @@ Vanuatu
 11. September 2013
 28. November 2013 B
 10. Januar
+2014 B
+28. Mai
+2015 B
+10. April
 2014 B
 16. November 2009 B
 28. August
@@ -1097,14 +1120,18 @@ Vanuatu
 2010 B
 1. März
 2011
+18. Juni
+2015 B
 30. September 2013
 18. Juni
 2010
 29. September 2011 B
 24. Februar
 2011 B
+15. Dezember 2014 B
 31. Juli
 2013 B
+22. September 2014
 15. Oktober
 2008 B
 8. Juli
@@ -1118,8 +1145,6 @@ Vanuatu
 2010 B
 19. Juli
 2010
-20. August
-2008 B
 
 25. April
 2011
@@ -1131,6 +1156,8 @@ Vanuatu
 2012
 28. Juli
 2010
+22. Juli
+2014
 28. Juli
 2010
 28. Juli
@@ -1139,6 +1166,10 @@ Vanuatu
 26. Februar
 2014
 10. April
+2014
+26. August
+2015
+9. Juli
 2014
 28. Juli
 2010
@@ -1151,13 +1182,17 @@ Vanuatu
 2010
 30. Mai
 2011
+16. September 2015
 29. Dezember 2013
 16. September 2010
 28. Dezember 2011
 25. Mai
 2011
+15. März
+2015
 29. Oktober
 2013
+21. Dezember 2014
 28. Juli
 2010
 6. Oktober
@@ -1172,28 +1207,49 @@ Vanuatu
 2010
 17. Oktober
 2010
-28. Juli
-2010
+
+23
+
+AS 2010 3355, 2011 3823, 2014 769 und 2015 2933. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA www.eda.admin.ch/vertraege).
+
+23
+
+0.747.712
+
+Schifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Uruguay
+Vanuatu
+
+29. April
+20. August
 
 *
 
 a
 
-23
+Inkrafttreten
 
-24
+2015 B
+2008 B
+
+28. Juli
+28. Juli
+
+2015
+2010
 
 Erklärungen.
-Die Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
-Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
+Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire,
 Sint Eustatius und Saba).
-
-AS 2010 3378, 2011 3823 und 2014 769. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
-
-Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. 0.747.712
-Prot. von 2005
 
 Erklärung
 Schweiz24
@@ -1204,12 +1260,6 @@ strafrechtliche Verfolgung nach anderen Gesetzen verhindert.
 
 24
 
+24
+
 Art. 1 Abs. 3 des BRB vom 13. Juni 2008 (AS 2010 3353).
-
-25
-
-0.747.712
-
-26
-
-Schifffahrt
