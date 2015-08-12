@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocole de 2005 du 14 octobre 2005 relatif au Protocole pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20140319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20140319-fr-pdf-a.pdf"
+version: "2015-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20150813/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20150813-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entré en vigueur pour la Suisse le 28 juillet 2010
 
-(Etat le 19 mars 2014)
+(Etat le 13 août 2015)
 
 Les Etats parties au présent Protocole,
 étant Parties au Protocole pour la répression d’actes illicites contre la sécurité des
@@ -33,6 +33,7 @@ pour la répression d’actes illicites contre la sécurité de la navigation ma
 élaboré s’appliquent également aux plates-formes fixes situées sur le plateau continental,
 tenant compte des dispositions desdits Protocoles,
 sont convenus de ce qui suit:
+
 Art. 1
 Aux fins du présent Protocole:
 1. «Protocole de 1988» s’entend du Protocole pour la répression d’actes illicites
@@ -43,10 +44,7 @@ Rome le 10 mars 1988.
 Art. 2
 Remplacer le par. 1 de l’art. 1 du Protocole de 1988 par le texte suivant:
 1. Les dispositions des par. 1 c), d), e), f), g), h) et 2 a) de l’art. 1, celles des art. 2bis,
-5, 5bis et 7 et celles des art. 10 à 16, y compris les art. 11bis, 11ter et 12bis, de la
-Convention pour la répression d’actes illicites contre la sécurité de la navigation
-maritime, telle que modifiée par le Protocole de 2005 relatif à la Convention pour la
-RO 2010 3345; FF 2008 1041
+5, 5bis et 7 et celles des art. 10 à 16, y compris les art. 11bis, 11ter et 12bis, de la Convention pour la répression d’actes illicites contre la sécurité de la navigation mariRO 2010 3345; FF 2008 1041
 1
 RO 2010 3343
 2
@@ -60,6 +58,7 @@ RS 0.747.712
 
 Navigation
 
+time, telle que modifiée par le Protocole de 2005 relatif à la Convention pour la
 répression d’actes illicites contre la sécurité de la navigation maritime, s’appliquent
 également mutatis mutandis aux infractions visées aux art. 2, 2bis et 2ter du présent
 Protocole lorsque ces infractions sont commises à bord ou à l’encontre de platesformes fixes situées sur le plateau continental.
@@ -99,13 +98,13 @@ b)
 déverse, à partir d’une plate-forme fixe, des hydrocarbures, du gaz naturel
 liquéfié, ou d’autres substances nocives ou potentiellement dangereuses, qui
 ne sont pas visés à l’al. a), en quantités ou concentrations qui provoquent ou
-risquent de provoquer la mort ou des dommages corporels ou matériels graves; ou
+risquent de provoquer la mort ou des dommages corporels ou matériels
+graves; ou
 
 c)
 
 menace de commettre l’une quelconque des infractions visées à l’al. a) ou
-b), ladite menace étant ou non assortie, en vertu du droit interne, d’une
-condition.
+b), ladite menace étant ou non assortie, en vertu du droit interne, d’une condition.
 
 Répression d’actes illicites contre la sécurité des plates-formes fixes
 situées sur le plateau continental. Prot. de 2005
@@ -168,7 +167,6 @@ informe le Secrétaire général.
 4. Chaque Etat Partie prend les mesures nécessaires pour établir sa compétence aux
 fins de connaître des infractions visées aux art. 2, 2bis et 2ter dans les cas où l’auteur
 présumé de l’infraction se trouve sur son territoire et où il ne l’extrade pas vers l’un
-
 3
 
 0.747.711.1
@@ -193,8 +191,8 @@ Ajouter le texte ci-après en tant qu’art. 4bis du Protocole:
 Art. 4bis
 
 Clauses finales du Protocole de 2005 pour la répression d’actes
-illicites contre la sécurité des plates-formes fixes situées sur
-le plateau continental
+illicites contre la sécurité des plates-formes fixes situées sur le
+plateau continental
 
 Les clauses finales du Protocole de 2005 pour la répression d’actes illicites contre la
 sécurité des plates-formes fixes situées sur le plateau continental sont les art. 8 à 13
@@ -332,7 +330,7 @@ situées sur le plateau continental. Prot. de 2005
 
 0.747.711.1
 
-Champ d’application le 19 mars 20145
+Champ d’application le 13 août 20155
 Etats parties
 
 Ratification
@@ -342,7 +340,10 @@ Algérie
 Arabie Saoudite
 Autriche
 Bulgarie
+Congo (Kinshasa)
 Côte d’Ivoire
+Cuba
+Djibouti
 Espagne
 Estonie
 Fidji
@@ -359,16 +360,22 @@ Panama
 Pays-Bas a
 Qatar
 République dominicaine
+Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie
+Suède
 Suisse
+Uruguay
 Vanuatu
 
 25 janvier
 31 juillet
 18 juin
 7 octobre
+28 mai
 23 mars
+10 avril
+23 avril
 16 avril
 16 mai
 21 mai
@@ -385,10 +392,17 @@ Vanuatu
 1er mars
 10 janvier
 9 octobre
+15 décembre
 5 juillet
 8 novembre
+22 septembre
 15 octobre
+29 avril
 20 août
+
+a
+
+5
 
 Entrée en vigueur
 
@@ -396,7 +410,10 @@ Entrée en vigueur
 2013 A
 2010
 2010
+2015 A
 2012 A
+2014 A
+2014 A
 2008
 2008
 2008 A
@@ -413,16 +430,22 @@ Entrée en vigueur
 2011 A
 2014 A
 2010 A
+2014 A
 2010
 2012 A
+2014
 2008 A
+2015 A
 2008 A
 
 25 avril
 29 octobre
 16 septembre
 5 janvier
+26 août
 21 juin
+9 juillet
+22 juillet
 28 juillet
 28 juillet
 28 juillet
@@ -439,8 +462,11 @@ Entrée en vigueur
 30 mai
 10 avril
 28 juillet
+15 mars
 3 octobre
 6 février
+21 décembre
+28 juillet
 28 juillet
 28 juillet
 
@@ -448,7 +474,10 @@ Entrée en vigueur
 2013
 2010
 2011
+2015
 2012
+2014
+2014
 2010
 2010
 2010
@@ -465,19 +494,18 @@ Entrée en vigueur
 2011
 2014
 2010
+2015
 2010
 2013
+2014
 2010
+2015
 2010
 
-a
+Pour le Royaume en Europe et la partie caribéenne des Pays-Bas (Bonaire, Sint Eustatius et
+Saba).
 
-Pour le Royaume en Europe et la partie caribéenne des Pays-Bas (Bonaire, Sint Eustatius
-et Saba).
-
-5
-
-RO 2010 3351, 2011 3821, 2014 767.
+RO 2010 3351, 2011 3821, 2014 767, 2015 2931.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
