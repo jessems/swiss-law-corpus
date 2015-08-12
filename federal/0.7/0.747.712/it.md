@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo alla Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2014-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20140319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20140319-it-pdf-a.pdf"
+version: "2015-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20150813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20150813-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 13 giugno 20082
 Strumento di ratifica depositato il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 19 marzo 2014)
+(Stato 13 agosto 2015)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -45,11 +45,11 @@ sulle misure intese a eliminare il terrorismo internazionale annessa a quest’u
 richiamate le risoluzioni 1368 (2001) e 1373 (2001) del Consiglio di sicurezza delle
 Nazioni Unite, che esprimono la volontà della comunità internazionale di combattere
 il terrorismo in tutte le sue forme e in tutte le sue manifestazioni e che, a questo
-
+scopo, affidano mansioni e responsabilità agli Stati, tenuto conto delle minacce che
+gli attentati terroristici continuano a far pesare,
 RU 2010 3355; FF 2008 985
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2010 3353
 3
@@ -61,8 +61,6 @@ RS 0.747.71
 
 Navigazione
 
-scopo, affidano mansioni e responsabilità agli Stati, tenuto conto delle minacce che
-gli attentati terroristici continuano a far pesare,
 richiamata pure la risoluzione 1540 (2004) del Consiglio di sicurezza delle Nazioni
 Unite che considera necessario che tutti gli Stati adottino urgentemente misure
 effettive supplementari per impedire la proliferazione di armi nucleari, chimiche e
@@ -87,7 +85,9 @@ terrorismo, adottata dall’Assemblea generale delle Nazioni Unite il 9 dicembre
 adottata dall’Assemblea generale delle Nazioni Unite il 13 aprile 200515,
 tenuto conto dell’importanza della Convenzione delle Nazioni Unite sul diritto
 marittimo, conclusa a Montego Bay il 10 dicembre 198216, e del diritto internazionale consuetudinario marittimo,
-
+richiamate la risoluzione 59/46 dell’Assemblea generale delle Nazioni Unite in cui si
+ribadisce che la cooperazione internazionale e le misure adottate dagli Stati per
+lottare contro il terrorismo dovrebbero essere applicate nel rispetto dei principi
 4
 5
 6
@@ -123,9 +123,6 @@ Prot. del 2005
 
 0.747.712
 
-richiamate la risoluzione 59/46 dell’Assemblea generale delle Nazioni Unite in cui si
-ribadisce che la cooperazione internazionale e le misure adottate dagli Stati per
-lottare contro il terrorismo dovrebbero essere applicate nel rispetto dei principi
 sanciti nello Statuto delle Nazioni Unite17, dei principi del diritto internazionale e
 delle pertinenti convenzioni internazionali, come pure la risoluzione 59/24 dell’Assemblea generale delle Nazioni Unite che impegna vivamente gli Stati a divenire parti della Convenzione per la repressione di atti illeciti contro la sicurezza della
 navigazione marittima e del relativo Protocollo, li invita a partecipare all’esame di
@@ -152,6 +149,7 @@ ritenendo necessario adottare disposizioni a complemento di quelle della Convenz
 sicurezza della navigazione marittima internazionale e di rafforzare l’effetto utile
 della Convenzione,
 hanno convenuto quanto segue:
+
 Art. 1
 Ai fini del presente Protocollo:
 1. per «Convenzione» s’intende la Convenzione per la repressione di atti illeciti
@@ -310,6 +308,10 @@ di commettere uno qualunque dei reati di cui alle lettere b), c) ed e) del parag
 se la minaccia è tale da mettere in pericolo la sicurezza della navigazione della nave
 in questione, sia tale minaccia accompagnata o no, secondo la legislazione nazionale, da una condizione intesa a costringere una persona fisica o giuridica a compiere o
 ad astenersi dal compiere un qualsivoglia atto.
+5. Aggiungere il testo seguente quale articolo 3bis della Convenzione:
+Art. 3bis
+1. Commette un reato ai sensi della presente Convenzione chiunque illecitamente e
+intenzionalmente:
 
 20
 21
@@ -326,10 +328,6 @@ Prot. del 2005
 
 0.747.712
 
-5. Aggiungere il testo seguente quale articolo 3bis della Convenzione:
-Art. 3bis
-1. Commette un reato ai sensi della presente Convenzione chiunque illecitamente e
-intenzionalmente:
 a)
 
 allo scopo di compiere un atto che, per sua natura e visto il suo contesto, si
@@ -371,19 +369,18 @@ beni, materie o materiale menzionati nel paragrafo 1 b) iii) o, sempre che abbia
 una relazione con un’arma nucleare o un altro dispositivo esplosivo nucleare, nel
 paragrafo 1 b) iv), se questi beni, queste materie o questo materiale sono trasportati a
 destinazione del territorio di uno Stato Parte al Trattato di non proliferazione nucleare o provengono dallo stesso o sono trasportati sotto il suo controllo, qualora:
-7
-
-0.747.712
-
-Navigazione
-
 a)
 
 il trasferimento o il ricevimento conseguenti dei beni, delle materie o del
 materiale, anche all’interno di uno Stato, non sia contrario agli obblighi di
 questo Stato Parte derivanti dal Trattato di non proliferazione nucleare; e
 
+7
+
+0.747.712
 b)
+
+Navigazione
 
 nel caso in cui i beni, le materie o il materiale siano destinati al vettore di
 un’arma nucleare o a un altro dispositivo esplosivo nucleare di uno Stato
@@ -401,9 +398,6 @@ l’intenzione di aiutare questa persona a sottrarsi al perseguimento penale.
 7. Aggiungere il testo seguente quale articolo 3quater della Convenzione:
 Art. 3quater
 Commette altresì un reato ai sensi della presente Convenzione chiunque:
-
-8
-
 a)
 
 illecitamente e intenzionalmente ferisce o uccide una persona, sempre che
@@ -434,14 +428,16 @@ lo scopo, qualora questa attività o questo scopo implichi la commissione di un 
 ii) sapendo che il gruppo intende commettere un reato menzionato
 nell’articolo 3, 3bis o 3ter.
 
+Art. 5
+1. Sostituire l’articolo 5 della Convenzione con il testo seguente:
+Ogni Stato Parte reprime i reati menzionati negli articoli 3, 3bis, 3ter e 3quater applicando pene adeguate che tengano in considerazione la gravità di tali reati.
+8
+
 Repressione di atti illeciti contro la sicurezza della navigazione marittima.
 Prot. del 2005
 
 0.747.712
 
-Art. 5
-1. Sostituire l’articolo 5 della Convenzione con il testo seguente:
-Ogni Stato Parte reprime i reati menzionati negli articoli 3, 3bis, 3ter e 3quater applicando pene adeguate che tengano in considerazione la gravità di tali reati.
 2. Aggiungere il testo seguente quale articolo 5bis della Convenzione:
 Art. 5bis
 1. Ogni Stato Parte adotta, in conformità dei principi del suo diritto interno, i provvedimenti necessari affinché la responsabilità di una persona giuridica situata sul suo
@@ -885,8 +881,8 @@ Art. 16
 Aggiungere il testo seguente quale articolo 16bis della Convenzione:
 Art. 16bis
 
-Clausole finali della Convenzione del 2005 per la repressione di atti
-illeciti contro la sicurezza della navigazione marittima
+Clausole finali della Convenzione del 2005 per la repressione di
+atti illeciti contro la sicurezza della navigazione marittima
 
 Le clausole finali della Convenzione del 2005 per la repressione di atti illeciti contro
 la sicurezza della navigazione marittima sono gli articoli 17–24 del Protocollo del
@@ -1073,7 +1069,7 @@ Prot. del 2005
 
 0.747.712
 
-Campo d’applicazione il 19 marzo 201423
+Campo d’applicazione il 13 agosto 201523
 Stati partecipanti
 
 Ratifica
@@ -1083,18 +1079,22 @@ Algeria
 Arabia Saudita
 Austria
 Bulgaria
-Costa d’Avorio
+Congo (Kinshasa)
+Cook, Isole
+Côte d’Ivoire
+Cuba
 Dominicana, Repubblica
 Estonia
 Figi
 Giamaica
+Gibuti
 Grecia
-Isole Cook
-Isole Marshall
 Lettonia
 Liechtenstein
+Marshall, Isole
 Mauritania
 Nauru
+Nigeria
 Norvegia
 Paesi Bassia
 Palau
@@ -1102,29 +1102,34 @@ Panama
 Qatar*
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
+San Marino
 Santa Lucia
 Serbia
 Spagna
+Svezia
 Svizzera*
 Turchia
-Vanuatu
 
 25 gennaio
 31 luglio
 18 giugno
 7 ottobre
+28 maggio
+12 marzo
 23 marzo
+10 aprile
 9 marzo
 16 maggio
 21 maggio
 28 novembre
+23 aprile
 11 settembre
-12 marzo
-9 maggio
 16 novembre
 28 agosto
+9 maggio
 21 agosto
 29 aprile
+18 giugno
 30 settembre
 1° marzo
 29 settembre
@@ -1132,16 +1137,13 @@ Vanuatu
 10 gennaio
 29 marzo
 5 luglio
+15 dicembre
 8 novembre
 8 luglio
 16 aprile
+22 settembre
 15 ottobre
 19 luglio
-20 agosto
-
-*
-
-a
 
 23
 
@@ -1151,18 +1153,22 @@ Entrata in vigore
 2013 A
 2010
 2010
+2015 A
+2007 A
 2012 A
+2014 A
 2010 A
 2008
 2008 A
 2013 A
+2014 A
 2013
-2007 A
+2009 A
+2009 A
 2008 A
-2009 A
-2009 A
 2013 A
 2010 A
+2015 A
 2013
 2011
 2011 A
@@ -1170,29 +1176,34 @@ Entrata in vigore
 2014 A
 2007 A
 2010 A
+2014 A
 2012 A
 2010
 2008
+2014
 2008 A
 2010
-2008 A
 
 25 aprile
 29 ottobre
 16 settembre
 5 gennaio
+26 agosto
+28 luglio
 21 giugno
+9 luglio
 28 luglio
 28 luglio
 28 luglio
 26 febbraio
+22 luglio
 10 dicembre
-28 luglio
 28 luglio
 28 luglio
 28 luglio
 19 novembre
 28 luglio
+16 settembre
 29 dicembre
 30 maggio
 28 dicembre
@@ -1200,29 +1211,34 @@ Entrata in vigore
 10 aprile
 28 luglio
 3 ottobre
+15 marzo
 6 febbraio
 6 ottobre
 28 luglio
+21 dicembre
 28 luglio
 17 ottobre
-28 luglio
 
 2011
 2013
 2010
 2011
+2015
+2010
 2012
+2014
 2010
 2010
 2010
+2014
 2014
 2013
 2010
 2010
 2010
-2010
 2013
 2010
+2015
 2013
 2011
 2011
@@ -1230,30 +1246,56 @@ Entrata in vigore
 2014
 2010
 2010
+2015
 2013
 2010
 2010
-2010
+2014
 2010
 2010
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
-Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e
-Saba).
-
-Completa quelli in RU 2010 3355, 2011 3823 e 2014 769.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2010 3355, 2011 3823, 2014 769 e 2015 2933.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 23
 
 0.747.712
 
 Navigazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uruguay
+Vanuatu
+
+29 aprile
+20 agosto
+
+*
+
+a
+
+Entrata in vigore
+
+2015 A
+2008 A
+
+28 luglio
+28 luglio
+
+2015
+2010
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
+testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale
+per la navigazione marittima (IMO): www.imo.org/ oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e Saba).
 
 Dichiarazione
 Svizzera24
