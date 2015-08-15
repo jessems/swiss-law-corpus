@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "365.150"
 title: "Reglement betreffend das Halten von Hunden"
 lang: "de"
-version: "2014-05-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/2940/show_as_json"
+version: "2015-08-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/365.150/versions/3534/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3991"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend das Halten von Hunden
 
-Vom 21. April 2011 (Stand 29. Mai 2014)
+Vom 21. April 2011 (Stand 16. August 2015)
 
 Das Veterinäramt Basel-Stadt,
 
@@ -78,9 +78,9 @@ beschliesst:
   -  Liesbergermatte
   -  Liestaleranlage: Spielplatzbereich
   -  Matthäuskirchplatz: Spielplatzbereich
-  -  Nachtigallenwäldeli: Promenade auf Seite Binningerstrasse
+  -  …
   -  Oekolampad-Anlage (beim Allschwilerplatz)
-  -  Parkanlage Riehenring – Riehenstrasse
+  -  …
   -  Parkanlage zwischen Reinacherstrasse und Jakobsbergerstrasse
   -  Pestalozzistrasse: vor den Schulhäusern
   -  Peter Rot-Strasse: Grünflächen und Spielplatzbereich
@@ -89,6 +89,7 @@ beschliesst:
   -  Pfirteranlage
   -  Pilatusplatz
   -  Reservoir Jakobsberg: Wiese
+  -  Rheinschanze inkl. Verbindungsweg Rheinschanze – St. Johanns-Rheinweg (Ausgenommen befestigte Wege: Leinenpflicht)
   -  Rosenfeldpark
   -  Sandgrubenweglein (Ausgenommen Vogelsangweglein)
   -  Schäfermatte
@@ -99,7 +100,7 @@ beschliesst:
   -  Steinbühlplatz
   -  Steinenschanze
   -  St. Johanns-Park
-  -  St. Johanns-Platz (Ausgenommen befestigte Wege: Leinenpflicht)
+  -  St. Johanns-Platz (beide an den St. Johannsring angrenzenden Abschnitte; Ausgenommen befestigte Wege: Leinenpflicht)
   -  St. Johanns-Tor-Anlage
   -  Theodorsgrabenanlage
   -  Untere Rheinbermen: entlang St. Alban-Rheinweg (ausgenommen ausgeschilderte Hundebadezone), entlang St. Johanns-Rheinweg, entlang Elsässerrheinweg, entlang Schaffhauserrheinweg, entlang Oberer Rheinweg, entlang Unterer Rheinweg
@@ -151,12 +152,13 @@ beschliesst:
   -  Letziplatz
   -  Liestaleranlage (Ausgenommen Spielplatzbereich: Hundeverbot)
   -  Matthäuskirchplatz (Ausgenommen Spielplatzbereich: Hundeverbot)
+  -  Nachtigallewäldeli
   -  Oberer Rheinweg: Fussgängerpromenade
   -  Peter Rot-Strasse: Fussweg und begehbare Plätze
   -  Petersplatz: Fusswege um Grünflächen herum
   -  Promenade Hegenheimerstrasse – Ensisheimerstrasse
   -  Promenade Reservoirstrasse – Bodenackerstrasse (entlang Predigerhofstrasse)
-  -  Rheinschanze inkl. Verbindungsweg Rheinschanze – St. Johanns-Rheinweg
+  -  Rheinschanze inkl. Verbindungsweg Rheinschanze – St. Johanns-Rheinweg: befestigte Wege
   -  Rosentalanlage
   -  Schwarzpark
   -  Solitudepark / Paul Sacher-Anlage (Ausgenommen Spielplatzbereich: Hundeverbot)
@@ -165,7 +167,7 @@ beschliesst:
   -  St. Alban-Tor-Anlage: Fussweg St. Alban-Tor – St. Alban-Talstrasse und südöstlicher Teil der Anlage
   -  St. Galler-Ring: auf Höhe Gotthelfschulhaus
   -  St. Johanns-Parkweg
-  -  St. Johanns-Platz: befestigte Wege
+  -  St. Johanns-Platz (beide an den St. Johannsring angrenzenden Abschnitte): befestigte Wege
   -  Tierpark Lange Erlen
   -  Unterer Rheinweg: Fussgängerpromenade
   -  Voltamatte: Bereich um Robispielplatz
@@ -198,6 +200,13 @@ KB 30.04.2011
 | 28.05.2013 | 01.06.2013 | § 4 Abs. 1, lit. a), 49. | geändert | - |
 | 08.05.2014 | 29.05.2014 | § 4 Abs. 1, lit. a), 15. | aufgehoben | - |
 | 08.05.2014 | 29.05.2014 | § 5 Abs. 1, lit. a), 12a. | eingefügt | - |
+| 11.08.2015 | 16.08.2015 | § 4 Abs. 1, lit. a), 25. | aufgehoben | KB 15.08.2015 |
+| 11.08.2015 | 16.08.2015 | § 4 Abs. 1, lit. a), 27. | aufgehoben | KB 15.08.2015 |
+| 11.08.2015 | 16.08.2015 | § 4 Abs. 1, lit. a), 35a. | eingefügt | KB 15.08.2015 |
+| 11.08.2015 | 16.08.2015 | § 4 Abs. 1, lit. a), 46. | geändert | KB 15.08.2015 |
+| 11.08.2015 | 16.08.2015 | § 5 Abs. 1, lit. a), 21a. | eingefügt | KB 15.08.2015 |
+| 11.08.2015 | 16.08.2015 | § 5 Abs. 1, lit. a), 27. | geändert | KB 15.08.2015 |
+| 11.08.2015 | 16.08.2015 | § 5 Abs. 1, lit. a), 36. | geändert | KB 15.08.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -205,8 +214,15 @@ KB 30.04.2011
 |---|---|---|---|---|
 | Erlass | 21.04.2011 | 01.05.2011 | Erstfassung | KB 30.04.2011 |
 | § 4 Abs. 1, lit. a), 15. | 08.05.2014 | 29.05.2014 | aufgehoben | - |
+| § 4 Abs. 1, lit. a), 25. | 11.08.2015 | 16.08.2015 | aufgehoben | KB 15.08.2015 |
+| § 4 Abs. 1, lit. a), 27. | 11.08.2015 | 16.08.2015 | aufgehoben | KB 15.08.2015 |
+| § 4 Abs. 1, lit. a), 35a. | 11.08.2015 | 16.08.2015 | eingefügt | KB 15.08.2015 |
+| § 4 Abs. 1, lit. a), 46. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
 | § 4 Abs. 1, lit. a), 49. | 28.05.2013 | 01.06.2013 | geändert | - |
 | § 5 Abs. 1, lit. a), 12a. | 08.05.2014 | 29.05.2014 | eingefügt | - |
+| § 5 Abs. 1, lit. a), 21a. | 11.08.2015 | 16.08.2015 | eingefügt | KB 15.08.2015 |
+| § 5 Abs. 1, lit. a), 27. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
+| § 5 Abs. 1, lit. a), 36. | 11.08.2015 | 16.08.2015 | geändert | KB 15.08.2015 |
 
 [^1]: SG 365.110.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
