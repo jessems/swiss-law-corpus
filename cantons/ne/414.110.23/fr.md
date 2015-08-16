@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement des études des personnes en formation au CIFOM-ET (admission, promotion, procédure de qualification)"
 lang: "fr"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/63957/fr"
+version: "2015-08-17"
+source: "https://www.lexfind.ch/tolv/63959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des études des personnes en formation au CIFOM-ET
 (admission, promotion, procédure de qualification)
 
 Etat en
-août 2014
+août 2015
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -226,29 +226,34 @@ enseignants en informent la direction de l'ET qui adressera un avertissement
 aux intéressés et, en cas de récidive, prononcera leur exclusion.
 Notation
 
-Art. 16 1Les résultats obtenus aux épreuves écrites ou orales et à des
+Art. 168) 1Les résultats obtenus aux épreuves écrites ou orales et à des
 travaux pratiques sont exprimés selon l'échelle fédérale des notes:
 6 = très bien, qualitativement et quantitativement
 5 = bien, correspondant au but fixé
 4 = travail satisfaisant aux exigences
 3 = faible, incomplet
-2 = très faible
-1 = inutilisable ou non exécuté.
+8)
+
+Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
+2015-2016
 
 3
 
 414.110.23
+2 = très faible
+1 = inutilisable ou non exécuté.
 2
 
 Seules les demi-notes sont admises.
 
 3
 
-Toutes les moyennes sont calculées au dixième et arrondies au dixième
-supérieur, à partir de cinq centièmes.
+Toutes les moyennes sont calculées au centième de points et sont arrondies
+à la demie supérieure à partir de vingt-cinq centièmes ou à l'entier supérieur à
+partir de septante-cinq centièmes.
 Bulletin périodique
 
-Art. 178) 1Les résultats sont consignés dans un bulletin périodique qui est
+Art. 179) 1Les résultats sont consignés dans un bulletin périodique qui est
 communiqué:
 – à la personne en formation si elle est majeure;
 – à son représentant légal si elle est mineure.
@@ -283,7 +288,7 @@ dans un bulletin remis à la personne en formation à la fin de l'année scolair
 Moyenne de
 branche
 
-Art. 20 1Toutes les branches figurant au programme d'enseignement font
+Art. 2010) 1Toutes les branches figurant au programme d'enseignement font
 l'objet d'une moyenne semestrielle et annuelle.
 2
 
@@ -291,34 +296,48 @@ La moyenne semestrielle de branche est calculée sur un minimum de deux
 notes.
 3
 
-La moyenne annuelle de branche est calculée sur l'ensemble des notes de
-l'année qui doivent être au nombre de cinq au minimum, trois si la branche
-n'est enseignée que sur un semestre.
-Moyenne générale Art. 21
+La moyenne annuelle de branche est calculée sur la base des moyennes des
+deux semestres précédents et arrondie au demi-point.
+Moyenne générale Art. 2111)
+
+1
 
 Une moyenne générale est calculée sur la base des moyennes
 annuelles de branche, la moyenne de pratique étant affectée du coefficient 5.
+2
 
+La moyenne générale est calculée au centième de point et arrondie au
+dixième supérieur à partir de cinq centièmes.
+
+9)
+
+Teneur selon A du 19 juin 2014 (FO 2014 N° 26) avec effet au début de l'année scolaire
+2014-2015
+10)
+Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
+2015-2016
+11)
+Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
+2015-2016
+
+4
+
+414.110.23
 TITRE IV
 Promotion
 Conditions de
 promotion
 
-Art. 22 Pour être promue, la personne en formation doit remplir les conditions
-cumulatives suivantes:
+Art. 2212) 1Pour être promue, la personne en formation doit remplir les
+conditions cumulatives suivantes:
 a) une moyenne générale annuelle de 4.0 au moins;
-b) une moyenne annuelle de travail pratique de 4.0 au moins;
+b) une moyenne de 4.0 au moins dans toutes les branches pratiques;
 c) pas plus de trois notes de branches inférieures à 4.0;
 d) aucune note de branches inférieure à 3.0.
+2
 
-8)
-
-4
-
-Teneur selon A du 19 juin 2014 (FO 2014 N° 26) avec effet au début de l'année scolaire
-2014-2015
-
-414.110.23
+En dérogation à l'alinéa 1, les conditions de promotion des informaticiens en
+formation modulaire sont définies par une directive interne.
 Promotion
 conditionnelle
 
@@ -344,13 +363,18 @@ d'apprentissage.
 Répétition d'une
 année
 
-Art. 24 1Une personne non promue peut recommencer l'année ou rompre son
-contrat d'apprentissage ou de formation.
+Art. 2413) 1Une personne non promue peut recommencer l'année ou rompre
+son contrat d'apprentissage ou de formation.
 2
 
 Elle ne peut répéter qu'une seule fois la même année et ne peut être en
 situation d'échec en fin d'année plus de deux fois au cours de son
 apprentissage.
+3
+
+La répétition d'une année peut être refusée lorsque l'échec est dû à des
+absences fréquentes ou délibérées, ou à des résultats très nettement
+insuffisants. La direction du CIFOM-ET se prononce dans chaque cas.
 
 TITRE V
 Procédure de qualification
@@ -363,6 +387,18 @@ les procédures de qualification pour l'obtention du CFC ou de l'AFP.
 
 Les conditions de réussite sont fixées par les ordonnances de formation
 édictées par l'OFFT.
+
+12)
+
+Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
+2015-2016
+13)
+Teneur selon A du 27 février 2015 (FO 2015 N° 10) avec effet au début de l'année scolaire
+2015-2016
+
+5
+
+414.110.23
 3
 
 Une personne en formation qui ne dépose pas de travail personnel
@@ -397,9 +433,6 @@ qualification pour des raisons indépendantes de sa volonté doit fournir une
 excuse valable et dûment motivée. Sur décision de la commission d'examen,
 elle peut se présenter à la prochaine session de la procédure de qualification.
 
-5
-
-414.110.23
 Exclusion de la
 procédure de
 qualification
@@ -414,7 +447,7 @@ fixées à l'article 28 du présent règlement. Elle ne peut, en revanche, se
 prévaloir d'aucune note finale acquise.
 Diplôme de l'école
 
-Art. 309) 1L'ET peut délivrer un diplôme aux personnes ayant suivi une
+Art. 3014) 1L'ET peut délivrer un diplôme aux personnes ayant suivi une
 formation à plein temps amenant au CFC. Le diplôme récompense l'élève
 ayant suivi l'enseignement avec assiduité et obtenu de très bons résultats au
 terme de sa formation. Pour l'obtention du diplôme d'école, l'élève doit
@@ -432,8 +465,20 @@ TITRE VI
 Dispositions finales
 Voies de recours
 
-Art. 3110) 1Les décisions prises en application du présent règlement, hormis
+Art. 3115) 1Les décisions prises en application du présent règlement, hormis
 celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un
+14)
+15)
+
+6
+
+Teneur selon A du 10 décembre 2009 (FO 2009 N°50)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+414.110.23
 recours auprès de la direction générale du CIFOM, Serre 62, 2300 La Chauxde-Fonds.
 2
 
@@ -443,7 +488,7 @@ faire l'objet d'un recours auprès du Département de l'éducation et de la fami
 
 Le recours doit être adressé par écrit, dans les trente jours dès la réception de
 la décision, selon la loi sur la procédure et la juridiction administratives, du 27
-juin 197911).
+juin 197916).
 Abrogation
 
 Art. 32 Le présent règlement abroge le règlement des études relatif à la
@@ -465,15 +510,8 @@ Le présent règlement entre en vigueur dès l'année scolaire 2009-
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil systématique de la législation neuchâteloise.
 
-9)
+16)
 
-Teneur selon A du 10 décembre 2009 (FO 2009 N°50)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-11)
 RSN 152.130
-10)
 
-6
+7
