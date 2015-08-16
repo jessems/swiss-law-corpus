@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.18"
 title: "Règlement concernant la filière d'assistante et assistant en gestion"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63603/fr"
+version: "2015-08-17"
+source: "https://www.lexfind.ch/tolv/63605/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12136"
 format: "pdf"
 ---
@@ -17,9 +17,8 @@ novembre
 Règlement
 concernant la filière d'assistante et assistant en gestion1)
 
-Etat au
-er
-1 août 2013
+Etat en
+août 2015
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -296,10 +295,7 @@ Il est signé par le chef du département et la direction de l'école.
 
 CHAPITRE 7
 Ecolages et autres frais
-Principe
-
-Art. 1720) 1Les élèves domiciliés dans le canton ne paient pas d'écolage, sous
-réserve de l'article 19 ci-dessous.
+Art. 1720)
 
 16)
 
@@ -314,80 +310,29 @@ l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 201
 er
 31), avec effet au 1 août 2013.
 20)
-Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+Abrogé par A du 23 janvier 2015 (FO 2015 N° 4) avec effet au début de l'année scolaire
+2015-2016
 17)
 
 4
 
 414.110.18
-2
-
-La gratuité est étendue aux élèves qui ont été fiscalement imposés dans le
-canton durant les deux années précédant l'entrée en formation.
 Ecolage
 
-Art. 1821) Les élèves domiciliés dans un autre canton, voire à l'étranger, sont
-tenus d'acquitter un écolage fixé à l'article 21.
+Art. 1821) Un écolage de 9.000 francs suisses est perçu dès le début de la
+formation.
+Art. 1922)
 
-Taxe
-
-Art. 1922) 1Les élèves qui, outre un titre de maturité gymnasiale, sont
-également titulaires d'un titre universitaire ou d'un titre HES et pour lesquels le
-titre d'assistante et assistant en gestion constitue une seconde formation, sont
-tenus d'acquitter une taxe fixée à CHF 500.-.
-2
-
-Pour les élèves domiciliés hors canton ou à l'étranger, cette taxe est due en
-plus de l'écolage mentionné à l'article 18.
 Auditeurs
 
-Art. 20 Les auditeurs sont tenus d'acquitter un écolage.
+Art. 2023) Les auditeurs sont tenus d'acquitter un écolage calculé au prorata
+des périodes de cours suivis. L'écolage fixé à l'article 18 sert de base de
+calcul.
+Art. 2124)
 
-Montant des
-écolages
-
-Art. 2123)
-
-1
-
-Le montant des écolages est arrêté comme suit:
-Elèves domiciliés
-Elèves domiciliés Auditeurs
-dans un autre canton à l'étranger
-
-Certificat
-d'assistante et
-assistant en
-gestion
-
-Base pour le tarif: 1
-Base pour le
-semestre AEPr
-tarif: 1 semestre
-(accord intercantonal AEPr
-sur les contributions
-dans le domaine de
-la formation
-professionnelle
-initiale)
-
-Par heure
-annuelle, la
-somme globale
-ne pouvant
-dépasser le
-montant des
-écolages des
-élèves réguliers
-
-2
-
-Les montants arrêtés ci-devant seront modifiés lorsque l'indice suisse des prix
-à la consommation établi par le Département fédéral de l'économie aura varié
-de 10 points par rapport à l'indice de fin août 2007.
 Taxe forfaitaire
 
-Art. 2224) 1Une taxe forfaitaire annuelle (fixée selon arrêté concernant les
+Art. 2225) 1Une taxe forfaitaire annuelle (fixée selon arrêté concernant les
 lycées) est facturée à tous les élèves en guise de participation financière à des
 manifestations culturelles, à des frais de photocopies ou de matériel scolaire.
 2
@@ -404,22 +349,8 @@ Recours
 
 Art. 23 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du département, selon la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197925).
-21)
+et la juridiction administratives (LPJA), du 27 juin 197926).
 
-Teneur selon A du 10 août 2009 (FO 2009 N° 33)
-Teneur selon A du 10 août 2009 (FO 2009 N° 33)
-23)
-Teneur selon A du 10 août 2009 (FO 2009 N° 33)
-24)
-Teneur selon A du 10 août 2009 (FO 2009 N° 33)
-25)
-RSN 152.130
-22)
-
-5
-
-414.110.18
 Entrée en vigueur
 
 Art. 24 Le présent règlement entre en vigueur au début de l'année scolaire
@@ -429,4 +360,22 @@ Art. 24 Le présent règlement entre en vigueur au début de l'année scolaire
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-6
+21)
+
+Teneur selon A du 10 août 2009 (FO 2009 N° 33) et A du 23 janvier 2015 (FO 2015 N° 4)
+avec effet au début de l'année scolaire 2015-2016
+22)
+Abrogé par A du 23 janvier 2015 (FO 2015 N° 4) avec effet au début de l'année scolaire
+2015-2016
+23)
+Teneur selon A du 23 janvier 2015 (FO 2015 N° 4) avec effet au début de l'année scolaire
+2015-2016
+24)
+Abrogé par A du 23 janvier 2015 (FO 2015 N° 4) avec effet au début de l'année scolaire
+2015-2016
+25)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+26)
+RSN 152.130
+
+5
