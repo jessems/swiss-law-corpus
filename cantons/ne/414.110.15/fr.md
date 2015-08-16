@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15"
 title: "Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/59723/fr"
+version: "2015-08-17"
+source: "https://www.lexfind.ch/tolv/59725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11303"
 format: "pdf"
 ---
@@ -18,9 +18,8 @@ Règlement
 concernant la filière CFC de commerce modèle i (intégré)
 en école à plein temps
 
-Etat au
-er
-1 décembre 2013
+Etat en
+août 2015
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -847,11 +846,92 @@ A la rentrée 2011-2012 sont admis les élèves de la section préprofessionnell
 qui ont réussi l'examen d'admission et sont promus en fin de 11e année avec
 un total de 15 points en français, mathématiques et allemand.
 
-14)
-15)
+CHAPITRE 716)
+Dispositions liées à la suppression de la filière
+Suppression de la
+filière
 
-10
+Art. 4217)
+
+1
+
+Dès la rentrée 2020-2021, la filière est supprimée.
+
+2
+
+Dès la rentrée scolaire 2015-2016, il n'y a plus d'admission possible dans
+cette filière.
+Promotion en fin
+d'année scolaire
+2014-2015
+
+Art. 4318) 1En dérogation aux articles 20 et suivants ci-dessus, la première
+année de formation ne pourra pas être répétée.
+2
+
+Les élèves de première année en échec à la fin de l'année scolaire 2014-2015
+devront quitter l'école.
+Répétition en fin
+d'année scolaire
+2015-2016
+
+Art. 4419) 1En dérogation aux articles 20 et suivants ci-dessus, la deuxième
+année de formation pourra être répétée, mais dans un cadre particulier défini
+par la direction d'école.
+2
+
+Un cursus sur mesure sera proposé, voire une intégration avec les filières
+duales, permettant la répétition des branches CFC, voire celles du certificat
+cantonal. Un programme de pratique intégrée supplémentaire auprès de
+Practime sera également mis sur pied.
+Répétition en fin
+d'année scolaire
+2016-2017, 20172018, 2018-2019
+et 2019-2020
+
+Art. 4520) 1En dérogation aux articles 20 et suivants ci-dessus, la troisième
+année de formation pourra être répétée, mais dans un cadre particulier défini
+par la direction d'école.
+
+14)
 
 FO 2010 N° 27
 er
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+16)
+er
+Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+2015-2016
+17)
+er
+Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+2015-2016
+18)
+er
+Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+2015-2016
+19)
+er
+Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+2015-2016
+20)
+er
+Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+2015-2016
+15)
+
+10
+
+414.110.15
+2
+
+Un cursus sur mesure sera proposé avec une intégration dans les filières
+duales, permettant la répétition des branches CFC, mais non celle du certificat
+cantonal. Un programme de pratique intégrée supplémentaire auprès de
+Practime sera également mis sur pied.
+3
+
+L'élève qui doit répéter son examen CFC pour la 3ème fois, n'est plus sous
+contrat de formation et doit s'acquitter des frais d'examen.
+
+11
