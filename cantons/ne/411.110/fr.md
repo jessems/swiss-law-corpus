@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.110"
 title: "Règlement des études des lycées cantonaux (admission, promotion et examens)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59615/fr"
+version: "2015-08-17"
+source: "https://www.lexfind.ch/tolv/59617/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11286"
 format: "pdf"
 ---
@@ -18,9 +18,8 @@ Règlement
 des études des lycées cantonaux (admission, promotion
 et examens)
 
-Etat au
-er
-1 août 2013
+Etat en
+août 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -175,29 +174,19 @@ CHAPITRE 3
 Disciplines et promotion6)
 En général
 
-Art. 77) 1Les disciplines suivantes entrent en considération pour la promotion
+Art. 77) 1Les branches suivantes entrent en considération pour la promotion
 selon la grille horaire de chaque lycée:
-a) les disciplines fondamentales:
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+a) les branches fondamentales:
+-
 
-le français;
-l’allemand ou l’italien;
-l’anglais ou l’italien ou le grec;
+le français (langue 1);
+l'allemand ou l'italien (langue 2);
+l'anglais ou l'italien ou le grec (langue 3);
 les mathématiques;
 la biologie;
 la chimie;
 la physique;
-l’histoire;
+l'histoire;
 la géographie;
 la philosophie;
 les arts visuels ou la musique;
@@ -234,7 +223,6 @@ Note annuelle
 Art. 99) 1Dans chaque discipline, la note annuelle est la moyenne établie sur
 l'ensemble des résultats obtenus par l'élève au cours de l'année. Elle est
 exprimée en points et demi-points.
-
 6)
 
 7)
@@ -246,7 +234,8 @@ exprimée en points et demi-points.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 9 avril 2008 (FO 2008 N° 21) avec
 effet au début de l'année scolaire 2008-2009
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
-2008-2009
+2008-2009 et A du 26 mai 2015 (FO 2015 N° 21) avec effet au début de l'année scolaire
+2015-2016
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
@@ -277,11 +266,13 @@ mais qui n'entre pas dans les conditions de promotion.
 Conditions de
 promotion
 
-Art. 1110) La promotion est obtenue si, pour l'ensemble des disciplines de
-maturité définies à l'article 7:
-a) le double de la somme de tous les écarts vers le bas par rapport à la note 4
-n'est pas supérieur à la somme simple de tous les écarts vers le haut par
-rapport à cette même note;
+Art. 1110) La promotion est obtenue:
+1. si la somme de 16 points au moins est obtenue en cumulant les notes des
+branches langue 1, langue 2, mathématiques, et option spécifique;
+2. et si pour l'ensemble des branches de maturité définies à l'article 7:
+a) le double de la somme de tous les écarts vers le bas par rapport à la
+note 4 n'est pas supérieur à la somme simple de tous les écarts vers le
+haut par rapport à cette même note;
 b) quatre notes au plus sont inférieures à 4;
 c) aucune note n'est inférieure à 3.
 
@@ -313,17 +304,12 @@ réservée.
 
 La répétition d'une classe peut être refusée dans les cas de répétition
 successive ou lorsque l'échec est dû à des absences fréquentes et délibérées
-ou à des résultats très nettement insuffisants. La conférence se prononce dans
-chaque cas.
-3
-
-Tout élève de première ou deuxième année qui quitte l'école avant le
-31 décembre n'est pas considéré comme répétant en cas d'éventuel retour.
 
 10)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
-2008-2009
+2008-2009 et A du 26 mai 2015 (FO 2015 N° 21) avec effet au début de l'année scolaire
+2015-2016
 11)
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
@@ -332,11 +318,23 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 2008-2009
 13)
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
-2008-2009
+2008-2009 et A du 26 mai 2015 (FO 2015 N° 21) avec effet au début de l'année scolaire
+2015-2016
 
 4
 
 411.110
+ou à des résultats très nettement insuffisants. La conférence se prononce dans
+chaque cas.
+3
+
+Tout élève de première ou deuxième année qui quitte l'école avant le 31
+décembre n'est pas considéré comme répétant en cas d'éventuel retour. Au
+cours du cursus, une seule interruption est acceptée.
+4
+
+Une interruption avant le 31 décembre n'est pas possible si l'élève est
+répétant.
 Promotion après
 répétition
 
@@ -390,14 +388,6 @@ En général
 
 Art. 18 Les examens de maturité ont lieu, en principe, dans le courant des
 mois de mai et juin.
-Ils sont organisés par chaque lycée et sont communs aux écoles qu'il
-comprend.
-
-Admission
-
-Art. 1917) 1Seuls les élèves qui ont suivi régulièrement les cours de dernière
-année sont admis aux examens ordinaires de maturité.
-
 14)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
@@ -408,13 +398,16 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 16)
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
-17)
-Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
-2008-2009
 
 5
 
 411.110
+Ils sont organisés par chaque lycée et sont communs aux écoles qu'il
+comprend.
+Admission
+
+Art. 1917) 1Seuls les élèves qui ont suivi régulièrement les cours de dernière
+année sont admis aux examens ordinaires de maturité.
 2
 
 Tout retrait pendant le mois qui précède la session d'examen ou durant celleci est considéré comme un échec.
@@ -478,15 +471,11 @@ d) l'option spécifique.
 
 Une cinquième discipline, choisie par l'élève, fait l'objet d'un examen écrit qui
 peut être complété par un oral. Les possibilités sont les suivantes:
-a) l'anglais ou l'italien ou le grec;
-b) la discipline de l'option complémentaire.
-L'élève doit définir son choix une année avant l'examen.
-3
+17)
 
-Les deux niveaux de mathématiques font l'objet d'un examen différencié.
-
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
 18)
-
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
 19)
@@ -499,6 +488,13 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 6
 
 411.110
+a) l'anglais ou l'italien ou le grec;
+b) la discipline de l'option complémentaire.
+L'élève doit définir son choix une année avant l'examen.
+3
+
+Les deux niveaux de mathématiques font l'objet d'un examen différencié.
+
 Durée des
 examens
 
@@ -554,12 +550,6 @@ point;
 b) les notes supérieures ou égales à 4 sont ensuite arrondies à la demie ou à
 l'entier, avec un gain total, cumulé à celui de la lettre a, nul ou d'un quart de
 point.
-Critères de
-réussite
-
-Art. 3025) 1Le certificat de maturité est obtenu si pour l'ensemble des quatorze
-notes de maturité:
-
 21)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
@@ -572,13 +562,15 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 2008-2009
 24)
 Teneur selon A du 20 septembre 2006 (FO 2006 N° 72) avec effet rétroactif au 21 août 2006
-25)
-Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
-2008-2009
 
 7
 
 411.110
+Critères de
+réussite
+
+Art. 3025) 1Le certificat de maturité est obtenu si pour l'ensemble des quatorze
+notes de maturité:
 a) le double de la somme de tous les écarts vers le bas par rapport à la note 4
 n'est pas supérieur à la somme simple de tous les écarts vers le haut par
 rapport à cette même note;
@@ -626,14 +618,12 @@ Entrée en vigueur
 
 Art. 3631) 1Le présent règlement entre en vigueur au début de l'année scolaire
 2008-2009.
-2
 
-Ce règlement ne s'applique pas aux volées de deuxième et troisième année
-de l'année 2008-2009. Les élèves de ces volées restent soumis au règlement
-du 13 mai 1997 jusqu'à l'obtention de leur certificat de maturité.
+25)
 
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
+2008-2009
 26)
-
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire
 2008-2009
 27)
@@ -656,6 +646,11 @@ Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année
 8
 
 411.110
+2
+
+Ce règlement ne s'applique pas aux volées de deuxième et troisième année
+de l'année 2008-2009. Les élèves de ces volées restent soumis au règlement
+du 13 mai 1997 jusqu'à l'obtention de leur certificat de maturité.
 Dernières
 maturités à types
 
