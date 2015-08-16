@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.630"
 title: "Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt"
 lang: "de"
-version: "2013-08-12"
-source: "https://www.lexfind.ch/tolv/17785/de"
+version: "2015-08-17"
+source: "https://www.lexfind.ch/tolv/17787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4126"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Abschlussverordnung FMS
 
 Verordnung über die Abschlüsse an der Fachmaturitätsschule
 Basel-Stadt (Abschlussverordnung FMS)
-Vom 5. April 2005 (Stand 12. August 2013)
+Vom 5. April 2005 (Stand 17. August 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 des Schulgesetzes vom 4. April 1929 1), auf Antrag
 des Erziehungsrates,
@@ -25,11 +25,9 @@ I. Allgemeine Bestimmungen
 § 1.
 Die Verordnung regelt die Organisation und Durchführung der Abschlussprüfungen an der Fachmaturitätsschule Basel-Stadt.
 2
-Den Fachmittelschulausweis erhält, wer die dreijährige Ausbildung
-vollständig abgeschlossen, die Prüfungen erfolgreich absolviert und
-die selbstständige Arbeit erstellt hat.
+… 2)
 3
-Das Fachmaturitätszeugnis erhält, wer die Bedingungen zur Erteilung des Fachmittelschulausweises erfüllt und die zusätzlichen praktischen Leistungen bzw. die ergänzte Allgemeinbildung sowie die Fachmaturitätsarbeit mindestens mit der Bewertung genügend erstellt hat.
+… 3)
 1
 
 II. Abschlussprüfungen, selbstständige Arbeit und
@@ -54,9 +52,12 @@ Die Prüfungsleitung bestimmt die Modalitäten der Prüfungen, der
 Praktika, der selbstständigen Arbeit und der Fachmaturitätsarbeit, soweit sie nicht in dieser Verordnung festgelegt sind.
 1
 
-1)
-
 SG 410.100.
+Aufgehoben am 3. März 2015, wirksam seit 17. August 2015 (KB 07.03.2015)
+3)
+Aufgehoben am 3. März 2015, wirksam seit 17. August 2015 (KB 07.03.2015)
+1)
+2)
 
 1
 
@@ -144,7 +145,7 @@ Lernbereichen «Sprachen», «Mathematik und Naturwissenschaften»,
 «Sozialwissenschaften» sowie «Musische Aktivitäten und Sport» mindestens ein Fach.
 2
 Die Prüfung umfasst in allen Fachrichtungen: Deutsch, eine weitere
-mindestens zwei Jahre belegte Sprache, Mathematik, ein berufsfeldbezogenes Fach und zwei weitere Fächer gemäss der nachstehenden Liste. 2)
+mindestens zwei Jahre belegte Sprache, Mathematik, ein berufsfeldbezogenes Fach und zwei weitere Fächer gemäss der nachstehenden Liste. 4)
 1
 
 § 9.
@@ -162,7 +163,7 @@ schriftlich geprüft.
 Die Fächer Humanbiologie, Geographie, Geschichte, Kunstbetrachtung, Recht und Gesellschaft (ausser in der Fachrichtung Soziale Arbeit), Psychologie und Philosophie/Ethik werden mündlich geprüft.
 4
 Die Fächer Sport, Musik, Tanz, Körper/ Stimme/Bewegung, der individuelle Unterricht in Musik oder Tanz oder Theater, Bildnerisches
-Gestalten, Grafisches Gestalten, Räumliches Gestalten, Textiles Gestalten, Bildnerisches/Räumliches Gestalten und Medienwissen werden praktisch geprüft. 3)
+Gestalten, Grafisches Gestalten, Räumliches Gestalten, Textiles Gestalten, Bildnerisches/Räumliches Gestalten und Medienwissen werden praktisch geprüft. 5)
 5
 Schriftliche Prüfungen werden unter ständiger Aufsicht geschrieben.
 6
@@ -177,8 +178,8 @@ Prüfungsinhalte
 In der Aufgabenstellung und Bewertung der Prüfungen soll Einheitlichkeit angestrebt werden.
 1
 
-2)
-3)
+4)
+5)
 
 § 8 Abs. 2: Liste der Prüfungsfächer im Anhang.
 § 9 Abs. 4 geändert durch RRB vom 18. 12. 2012 (wirksam seit 12. 8. 2013).
@@ -289,8 +290,8 @@ Im Laufe der 2. und 3. Klasse erstellen alle Schülerinnen und Schüler
 eine schriftlich kommentierte selbstständige Arbeit, welche zu präsentieren ist. Der Kommentar erläutert den Entstehungsprozess der
 Arbeit.
 2
-Als eine Bedingung zur Erlangung der Fachmaturität wird eine Fachmaturitätsarbeit erstellt, welche ebenfalls schriftlich kommentiert und
-präsentiert wird.
+Als eine Bedingung zur Erlangung der Fachmaturität wird eine Fachmaturitätsarbeit erstellt, welche aus einem schriftlichen/praktischen
+Teil und einer mündlichen Präsentation besteht. 6)
 3
 Die selbstständige Arbeit bzw. die Fachmaturitätsarbeit kann alleine
 oder bei einem geeigneten Thema zu zweit erstellt werden. Über die
@@ -301,6 +302,10 @@ Die weiteren Rahmenbedingungen, insbesondere bezüglich der Wahl
 des Themas und der Betreuungsperson sowie die Bewertungskriterien
 werden von der Prüfungsleitung festgelegt.
 1
+
+6)
+
+Fassung vom 3. März 2015, wirksam seit 17. August 2015 (KB 07.03.2015)
 
 5
 
@@ -316,7 +321,8 @@ selbstständig, ohne Verwendung unerlaubter Hilfsmittel, unter korrekter Angabe 
 
 Bewertung der selbstständigen Arbeit/Fachmaturitätsarbeit
 
-Die selbstständige Arbeit bzw. die Fachmaturitätsarbeit wird mit einer Note bewertet.
+Die selbstständige Arbeit bzw. die Fachmaturitätsarbeit wird mit einer Note bewertet. Die Note der Fachmaturitätsarbeit setzt sich zusammen aus je einer Note für den schriftlichen/praktischen Teil sowie
+für die Präsentation. 7)
 2
 Bei Teamarbeiten vereinbaren Prüfungsleitung und Teammitglieder
 vor Arbeitsbeginn schriftlich, ob die selbstständige Arbeit bzw. die
@@ -334,7 +340,7 @@ bzw. Fachmaturitätsarbeiten bleiben begründete Ausnahmen vorbehalten.
 
 Bestehensnormen
 
-Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig 4)
+Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig 8)
 a)
 der Durchschnitt aus allen Abschlussnoten inkl. der Note der
 selbstständigen Arbeit 4,0 erreicht
@@ -360,21 +366,27 @@ erfüllt
 b)
 die gemäss Reglement über die Anerkennung der Abschlüsse
 von Fachmittelschulen vom 12. Juni 2003 zusätzlichen praktischen Leistungen bzw. die ergänzte Allgemeinbildung erfolgreich nachgewiesen und
-c)
-die Fachmaturitätsarbeit mindestens mit der Bewertung genügend erstellt hat.
 
-4)
+7)
 
+Fassung vom 3. März 2015, wirksam seit 17. August 2015 (KB 07.03.2015)
 Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und
 -buchstaben.
+
+8)
 
 6
 
 Abschlussverordnung FMS
 
-§ 22.
-
 413.630
+
+c) 9)
+
+im schriftlichen/praktischen Teil sowie in der Präsentation der
+Fachmaturitätsarbeit jeweils mindestens die Bewertung genügend erhalten hat.
+
+§ 22.
 
 Abschlusskonferenz/Fachmaturitätskonferenz, Validierung der Noten
 
@@ -415,10 +427,21 @@ den Abschlussprüfungen können die Benutzung unerlaubter Hilfsmittel, die versu
 3
 Über Massnahmen bis zur Verweigerung des Fachmittelschulausweises bzw. des Fachmaturitätszeugnisses entscheidet die Prüfungsleitung.
 4
-In besonders schweren Fällen kann die Vorsteherin bzw. der Vorsteher des Erziehungsdepartementes auf Antrag der Inspektion 5) Ausschluss für immer verfügen.
+In besonders schweren Fällen kann die Vorsteherin bzw. der Vorsteher des Erziehungsdepartementes auf Antrag der Inspektion 10) Ausschluss für immer verfügen.
 1
 
+9)
+10)
+
+Fassung vom 3. März 2015, wirksam seit 17. August 2015 (KB 07.03.2015)
+§ 24 Abs. 4: Mit der Änderung des Schulgesetzes vom 14. 1. 2009 ist der Begriff «Inspektion» geändert worden in «Schulkommission».
+
+7
+
+413.630
 § 25.
+
+Mittelschulen
 
 Fernbleiben und Rücktritt von den Abschlussprüfungen
 
@@ -427,23 +450,12 @@ Die Prüfungsleitung ist über das Fernbleiben oder den Rücktritt einer Schüle
 Kann eine Schülerin oder ein Schüler aus gesundheitlichen Gründen
 an einer Abschlussprüfung nicht teilnehmen oder tritt eine Schülerin
 oder ein Schüler während einer Prüfung aus gesundheitlichen Gründen von dieser zurück, ist ein ärztliches Zeugnis beizubringen.
-1
-
-5)
-
-§ 24 Abs. 4: Mit der Änderung des Schulgesetzes vom 14. 1. 2009 ist der Begriff «Inspektion» geändert worden in «Schulkommission».
-
-7
-
-413.630
-
-Mittelschulen
-
+3
 Der Fachmittelschulausweis wird verweigert, wenn eine Schülerin
 oder ein Schüler ohne ausreichende Begründung einer Abschlussprüfung fernbleibt oder von einer begonnenen Abschlussprüfung zurücktritt.
 4
 Eine erbrachte Prüfungsleistung kann nicht nachträglich aus gesundheitlichen Gründen für ungültig erklärt werden.
-3
+1
 
 § 26.
 
@@ -477,6 +489,12 @@ praktischen Leistungen bzw. den Nachweis über die erweiterte Allgemeinbildung n
 Zur Erlangung der Fachmaturität sind maximal zwei Versuche zulässig.
 1
 
+8
+
+Abschlussverordnung FMS
+
+413.630
+
 III. Fachmittelschulausweis
 § 28.
 1
@@ -491,28 +509,20 @@ den Namen, Vornamen, Bürgerort/Staatsangehörigkeit und
 Geburtsdatum der Absolventin oder des Absolventen,
 d)
 die Abschlussnoten der Fächer der Allgemeinbildung,
-
-8
-
-Abschlussverordnung FMS
-
 e)
-f)
-g)
-h)
-i)
-j)
-k)
-
-413.630
-
 die Abschlussnoten der berufsfeldbezogenen Fächer,
+f)
 den Titel und die Note der selbstständigen Arbeit,
+g)
 die Besonderen Schulanlässe (Projektwoche, Kulturprojekt,
 Studienreise) mit Prädikat,
+h)
 die Bestätigung des absolvierten Land- und Sozialpraktikums,
+i)
 die Bestätigung des berufsfeldbezogenen Praktikums,
+j)
 das Ausstellungsdatum des Fachmittelschulausweises,
+k)
 die Unterschriften der Vorsteherin bzw. des Vorstehers des
 Erziehungsdepartementes und der Rektorin oder des Rektors der Fachmaturitätsschule.
 
@@ -553,22 +563,17 @@ m)
 die Unterschriften der Vorsteherin bzw. des Vorstehers des
 Erziehungsdepartementes und der Rektorin oder des Rektors der Fachmaturitätsschule.
 
-V. Rechtsmittel
-§ 30.
-Gegen Verfügungen der Prüfungsleitung und der Abschlusskonferenz bzw. der Fachmaturitätskonferenz kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw.
-den zuständigen Departementsvorsteher rekurriert werden. 6)
-1
-
-6)
-
-§ 30 zweiter Satz aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12.
-2009).
-
 9
 
 413.630
 
 Mittelschulen
+
+V. Rechtsmittel
+§ 30.
+Gegen Verfügungen der Prüfungsleitung und der Abschlusskonferenz bzw. der Fachmaturitätskonferenz kann nach den allgemeinen Bestimmungen an die zuständige Departementsvorsteherin bzw.
+den zuständigen Departementsvorsteher rekurriert werden. 11)
+1
 
 VI. Schluss- und Übergangsbestimmungen
 § 31.
@@ -584,6 +589,11 @@ Diplomprüfungen der Diplommittelschule Basel-Stadt vom 9. Mai
 4
 Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2005/2006 am 15. August 2005 wirksam.
 1
+
+11)
+
+§ 30 zweiter Satz aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12.
+2009).
 
 10
 
