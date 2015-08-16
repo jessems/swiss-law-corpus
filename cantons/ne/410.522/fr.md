@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.522"
 title: "Arrêté concernant l'évaluation des apprentissages de l'élève dans le cycle 1"
 lang: "fr"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/64546/fr"
+version: "2015-08-17"
+source: "https://www.lexfind.ch/tolv/64547/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12387"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'évaluation des apprentissages de l'élève
 dans le cycle 1
 
 Etat en
-août 2014
+août 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -350,8 +350,8 @@ Ecoles
 spécialisées et
 institutions
 
-Art. 23 Les écoles spécialisées et les institutions ont un délai d'un an pour la
-mise en application dudit arrêté.
+Art. 233) Le présent arrêté est applicable à la rentrée scolaire 2016-2017
+dans les écoles spécialisées et les institutions avec classes internes.
 
 Entrée en vigueur
 et publication
@@ -362,5 +362,10 @@ scolaire 2014-2015.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
+
+3)
+
+Teneur selon A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
+2015-2016
 
 5
