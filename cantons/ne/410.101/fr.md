@@ -1,0 +1,985 @@
+---
+jurisdiction: "NE"
+number: "410.101"
+title: "Règlement du cycle 3 de la scolarité obligatoire"
+lang: "fr"
+version: "2015-08-17"
+source: "https://www.lexfind.ch/tolv/64663/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12436"
+format: "pdf"
+---
+
+410.101
+6
+mai
+2015
+
+Règlement
+du cycle 3 de la scolarité obligatoire
+
+Etat en
+août 2015
+
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
+vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842);
+vu la loi portant rénovation du cycle 3, années 9, 10 et 11 de la scolarité
+obligatoire, du 18 février 2014;
+sur la proposition de la conseillère d'Etat, cheffe du Département de
+l'éducation et de la famille,
+arrête:
+
+TITRE PREMIER
+Dispositions générales, évaluation et organisation
+CHAPITRE PREMIER
+Dispositions générales
+Objet
+
+Article premier Le présent règlement définit pour le cycle 3 de la scolarité
+obligatoire, son organisation, les modalités d’évaluation des apprentissages de
+l’élève, les critères d'admission dans les niveaux, les critères de promotion
+ainsi que la communication entre l'école et les familles.
+
+Organisation de
+l'année scolaire
+
+Art. 2 L'année scolaire est divisée en deux semestres:
+
+Enseignement
+dans le cycle 3
+
+Art. 3 1Les abréviations utilisées pour les domaines disciplinaires ou les
+disciplines définis dans le Plan d'études romand (ci-après: PER) sont les
+suivantes:
+
+a) le premier semestre qui s’étend du début de l'année scolaire à fin janvier;
+b) et le second semestre qui s’étend de la fin du mois de janvier à la fin de
+l'année scolaire.
+
+Domaines disciplinaires
+
+Disciplines
+
+Abréviations
+
+Arts
+
+Activités créatrices manuelles
+Arts visuels
+Musique
+
+ACM
+AVI
+MUS
+
+Capacités transversales
+Corps et mouvement
+
+CTR
+Education physique
+Economie familiale
+
+EPH
+EFA
+
+o
+
+FO 2015 N 18
+1)
+RSN 410.23
+2)
+RSN 410.10
+
+1
+
+410.101
+Formation générale
+
+Formation générale
+
+FGE
+
+Langues
+
+Allemand
+Anglais
+Français
+Langues et cultures de l'Antiquité
+
+ALL
+ANG
+FRA
+LCA
+
+Mathématiques et sciences de Mathématiques
+la nature
+Sciences de la nature
+Sciences humaines et
+sociales
+
+MAT
+SCN
+
+Géographie
+Histoire
+Monde contemporain et citoyenneté
+
+GEO
+HIS
+MCC
+
+Option activités créatrices manuelles
+Option dessin technique et artistique
+Option expression orale et corporelle
+Option informatique appliquée et gestion
+Option langues anciennes
+Option langues modernes
+(italien ou espagnol)
+Option sciences expérimentales
+Option sciences humaines
+
+OCM
+ODE
+OEX
+OIG
+OLA
+OLM
+(ITA ou ESP)
+OSE
+OSH
+
+Activités complémentaires facultatives
+Français renforcement
+Mathématiques renforcement
+
+ACF
+FRR
+MAR
+
+Choix cantonaux
+
+Autres disciplines
+
+2
+
+L'enseignement veille à intégrer les thématiques de la formation générale et à
+favoriser les capacités transversales de l'élève.
+Retard scolaire
+
+Art. 4 1Un élève ne peut rester plus de deux ans dans la même année
+scolaire, ni accuser, sauf circonstances spéciales, un retard scolaire de trois
+ans sur l'ensemble de sa scolarité.
+2
+
+La réorientation d'un élève ayant un retard de plus d'un an est de la
+compétence de l'autorité scolaire communale ou intercommunale qui prend
+l'avis des représentants légaux, du conseil de classe et, cas échéant, d'un
+conseiller en orientation du département de l'éducation et de la famille.
+3
+
+Un élève dont les difficultés le justifient peut être orienté vers l'enseignement
+spécialisé.
+Disciplines à
+niveaux
+
+Art. 5 L'enseignement de certaines disciplines se fait à niveaux dès la 9e
+année. On entend par niveaux 1 et 2 au sens du présent règlement:
+a) Niveau 1: un enseignement basé sur l'atteinte des objectifs fondamentaux,
+soit le niveau 2 décrit dans le PER pour le français, les mathématiques et
+l'allemand ainsi que le niveau 1 décrit dans le PER pour l'anglais et les
+sciences de la nature.
+b) Niveau 2: un enseignement basé sur l'atteinte des objectifs de niveaux plus
+élevés, soit le niveau 3 décrit dans le PER pour le français, les
+mathématiques et l'allemand ainsi que le niveau 2 décrit dans le PER pour
+l'anglais et les sciences de la nature.
+
+Effectifs des
+groupes
+
+2
+
+Art. 6 Dans les disciplines à niveaux, les effectifs des groupes de niveau 1
+sont en principe inférieurs à ceux des groupes de niveau 2.
+
+410.101
+Dédoublements
+
+Art. 7 Certaines leçons sont données de manière dédoublée conformément à
+la grille horaire des périodes attribuées aux élèves et à celle des périodes
+d'encadrement.
+
+CHAPITRE 2
+Evaluation
+Echelle des
+notes
+
+Art. 8 L'échelle des notes va de 1, moins bonne note, à 6, meilleure note, par
+demi-points.
+
+Seuil de
+suffisance
+
+Art. 9 La note 4 constitue le seuil de suffisance.
+
+Moyenne
+annuelle
+
+Art. 10 1Par moyenne annuelle, on entend la moyenne arithmétique, arrondie
+au demi-point, des notes attribuées du début à la fin de l'année scolaire dans
+chaque discipline évaluée.
+2
+
+A partir du 1/4 de point, la moyenne annuelle est arrondie au 1/2 point
+supérieur.
+3
+
+A partir de 3/4 de point, elle est arrondie à la note entière supérieure.
+
+Moyenne
+générale
+
+Art. 11 Par moyenne générale, on entend la moyenne arithmétique, arrondie
+au dixième de point, des moyennes annuelles, au sens de l’article 10, des
+disciplines qui ne sont pas à niveaux.
+
+Groupes
+
+Art. 12 1Les apprentissages de l'élève sont évalués dans les disciplines
+suivantes qui sont réparties dans les trois groupes ci-après (A, B et C):
+e
+
+Groupe A
+(disciplines à
+niveaux)
+
+Groupe B
+
+e
+
+e
+
+9 année
+
+10 année
+
+11 année
+
+FRA
+MAT
+
+ALL
+FRA
+MAT
+SCN
+
+ALL
+FRA
+MAT
+SCN
+
+ACM
+ALL
+ANG
+AVI
+EPH
+GEO
+HIS
+MUS
+LCA
+SCN
+
+ACM
+AVI
+EPH
+GEO
+HIS
+LCA
+
+AVI
+EFA
+EPH
+MCC
+MUS
+OPTION
+
+ANG
+
+ANG
+
+Groupe C
+(discipline à
+niveaux et à choix
+e
+en 11 année)
+2
+
+Les options professionnelles font l'objet d'une évaluation par grille de
+compétences à la fin de chaque semestre.
+Besoins éducatifs
+particuliers
+
+Art. 13 Les membres du corps enseignant et de direction concernés tiennent
+3
+
+410.101
+compte, lors de l'évaluation des apprentissages, des éventuelles mesures
+d'adaptation dont les élèves ayant des besoins éducatifs particuliers
+bénéficient, selon les dispositions cantonales en vigueur.
+
+CHAPITRE 3
+Organisation de la 9e année
+Grille horaire et
+e
+disciplines de 9
+
+Art. 14
+2
+
+1
+
+La grille horaire de l'élève comprend 33 périodes hebdomadaires.
+
+e
+
+La 9 année est organisée comme suit:
+Enseignement ordinaire
+Disciplines à niveaux:
+FRA et MAT
+
+Autres disciplines
+de la grille horaire
+
+Enseignement spécialisé
+3
+
+La dotation horaire hebdomadaire est la suivante:
+Disciplines
+
+Epreuves
+cantonales
+e
+de 9
+
+Nombre de périodes
+
+FRA
+
+5
+
+MAT
+Autres disciplines de la grille horaire
+
+6
+22
+
+Art. 15 1Des épreuves cantonales sont organisées en 9e année en allemand,
+en anglais et en sciences de la nature.
+2
+
+En cas d'absence, même partielle, l'élève passe en principe des épreuves de
+remplacement.
+
+CHAPITRE 4
+Organisation de la 10e année
+Grille horaire et
+e
+disciplines de 10
+
+Art. 16
+
+1
+
+La grille horaire de l'élève comprend 33 périodes hebdomadaires.
+
+2
+
+La 10e année est organisée comme suit:
+Enseignement ordinaire
+Disciplines à niveaux:
+FRA, MAT, ALL, ANG et SCN
+
+Autres disciplines de la grille horaire
+
+Enseignement spécialisé
+3
+
+La dotation horaire hebdomadaire est la suivante:
+Disciplines
+FRA niveau 1
+FRA niveau 2
+LCA (pour FRA niveau 2)
+MAT
+ALL
+ANG
+SCN
+Autres disciplines de la grille horaire
+
+4
+
+Nombre de périodes
+6
+5
+1
+6
+3
+3
+3
+12
+
+L'élève de niveau 2 en français suit également un enseignement de langues
+et cultures de l'Antiquité.
+
+4
+
+410.101
+CHAPITRE 5
+Organisation de la 11e année
+Principe
+
+Art. 17 L'organisation de la 11e année est conçue pour permettre à l'élève de
+se préparer aux formations subséquentes en fonction de ses potentialités et de
+ses intérêts.
+
+Grille horaire et
+e
+disciplines de 11
+
+Art. 18 1La grille horaire hebdomadaire de l'élève comprend 34 ou 35
+périodes réparties entre des disciplines à niveaux, communes, à choix et à
+option.
+2
+
+La 11e année est organisée comme suit:
+Enseignement ordinaire
+Disciplines à
+niveaux:
+FRA, MAT, ALL,
+ANG et SCN
+
+Disciplines
+communes
+
+Disciplines à choix:
+ANG ou
+renforcement de
+FRA ou de MAT
+
+Disciplines à option
+
+Enseignement spécialisé
+Disciplines à
+niveaux
+
+Art. 19 Les disciplines à niveaux et leur dotation horaire hebdomadaire sont
+les suivantes:
+Disciplines
+
+Nombre de périodes
+
+FRA
+
+6
+
+MAT
+
+6
+
+ALL
+
+3
+2 pour le niveau 1
+3 pour le niveau 2
+3
+
+ANG*
+SCN
+*également discipline à choix.
+
+Disciplines
+communes
+
+Art. 20
+
+1
+
+Les disciplines communes sont suivies par l'ensemble des élèves.
+
+2
+
+Les disciplines communes et leur dotation horaire hebdomadaire sont les
+suivantes:
+Disciplines
+AVI
+MUS
+EPH
+EFA
+FGE
+MCC
+
+Disciplines
+à choix
+
+Nombre de périodes
+1
+1
+3
+2
+1
+2
+
+Art. 21 1L'élève suit une discipline à choix parmi les trois proposées; le choix
+s'opère en fonction des formations envisagées et/ou des renforcements à
+mettre en place.
+2
+
+L'élève qui souhaite s'orienter vers une filière de maturité (professionnelle,
+spécialisée ou gymnasiale) à l'issue de sa scolarité obligatoire doit suivre
+l'anglais.
+
+5
+
+410.101
+3
+
+La dotation horaire hebdomadaire des disciplines à choix est la suivante:
+Disciplines
+FRA renforcement
+MAT renforcement
+ANG
+
+Disciplines à
+option
+
+Nombre de périodes
+2
+2
+2 pour le niveau 1
+3 pour le niveau 2
+
+Art. 22 1Les disciplines à option offrent des orientations spécifiques au choix
+de l'élève en vue de sa sortie de l'école obligatoire et de son entrée dans les
+formations postobligatoires.
+2
+
+Elles sont organisées en options professionnelles et en options académiques.
+
+Choix des options
+
+Art. 23 1L'élève choisit soit deux options professionnelles, une pour chaque
+semestre, soit une option académique qui couvre en principe l'ensemble de
+l'année scolaire.
+2
+
+L'accès aux options académiques est soumis à condition.
+
+3
+
+Le suivi d'une option académique est nécessaire pour poursuivre en maturité
+gymnasiale sans pour autant en garantir l'accès.
+Options
+professionnelles
+
+Art. 24 1Les options professionnelles et leur dotation horaire hebdomadaire
+sont les suivantes:
+Options professionnelles
+
+Nombre de périodes
+
+OCM
+
+3
+
+ODE
+
+3
+
+OEX
+
+3
+
+OIG
+
+3
+
+2
+
+Une période supplémentaire est attribuée pour rédiger un projet personnel en
+rapport avec la préparation à la vie professionnelle et en lien avec les objectifs
+du domaine de la formation générale du PER.
+Options
+académiques
+
+Art. 25 1Les options académiques et leur dotation horaire hebdomadaire sont
+les suivantes:
+Options académiques
+
+Nombre de périodes
+
+OLA
+
+4
+
+OLM
+
+4
+
+OSE
+
+4
+
+OSH
+
+4
+
+2
+
+Pour accéder à une option académique, l'élève doit, en début de 11e année,
+suivre au minimum trois disciplines de niveau 2 ou:
+a) suivre un niveau 2 en mathématiques et en sciences de la nature pour
+l'option sciences expérimentales;
+b) suivre un niveau 2 en allemand et en anglais pour l'option langues
+modernes (italien ou espagnol);
+
+6
+
+410.101
+c) suivre un niveau 2 en français et en allemand et obtenir une moyenne
+annuelle de 5 ou plus en histoire en fin de 10e année pour l'option langues
+anciennes;
+d) suivre un niveau 2 en français et obtenir une moyenne annuelle de 5 ou
+plus en histoire et en géographie en fin de 10e année pour l'option sciences
+humaines.
+3
+
+A la fin du premier semestre, l'élève d'option professionnelle qui remplit les
+conditions de l'alinéa 2 peut accéder à une option académique pour le second
+semestre. En cas de besoin, un cours de rattrapage est organisé par l’école.
+
+TITRE II
+Niveaux
+CHAPITRE PREMIER
+Admission dans les niveaux de 9e et de 10e années
+Niveaux de 9
+année
+
+e
+
+Niveaux de 10
+année
+
+Art. 26 Les conditions d'admission dans les niveaux de 9e année sont fixées
+par la réglementation applicable à la 8e année.
+e
+
+Art. 27 L'admission dans les niveaux de 10e année en allemand, anglais et
+sciences de la nature, se fait comme suit en fonction de la moyenne annuelle
+de 9e année de la discipline concernée arrondie au centième:
+a) niveau 2 si la moyenne annuelle est égale ou supérieure à 4,75;
+b) niveau 1 si la moyenne annuelle est inférieure à 4,50;
+c) niveau 2 si la moyenne annuelle est comprise entre 4,50 et 4,74 et si deux
+critères sur les trois cités ci-après sont remplis:
+- une indication de niveau 2 aux résultats des épreuves cantonales de 9e
+année ou l’avis du conseil de classe si l'élève n'a pas participé aux
+épreuves;
+- un avis des enseignants concernés favorable au niveau 2;
+- un avis des représentants légaux favorable au niveau 2 suite à un
+entretien avec les enseignants concernés.
+
+CHAPITRE 2
+Passages entre les niveaux d'enseignement
+Principe
+
+Art. 28 Selon les aptitudes et résultats de l’élève, un passage d'un niveau à
+l'autre peut avoir lieu chaque année au semestre, ou en fin de 9e et de 10e
+années.
+
+Passage du
+niveau 1 au
+niveau 2
+
+Art. 29 1Un passage du niveau 1 au niveau 2 est possible si la moyenne
+calculée au dixième dans les disciplines considérées est égale ou supérieure à
+5,0.
+2
+
+La moyenne obtenue au niveau 1 avant le passage dans les disciplines
+concernées est retenue comme une note comptant pour la moyenne de fin
+d'année au niveau 2.
+
+7
+
+410.101
+Passage d'office
+du niveau 2 au
+niveau 1
+
+Art. 30 1En fin de 9e et de 10e années, tout élève de niveau 2 obtenant une
+moyenne insuffisante mais non inférieure à 3 passe d'office, dans chaque
+discipline concernée, au niveau 1.
+2
+
+Jusqu'en fin de premier semestre, un passage du niveau 2 au niveau 1 est
+possible si la situation scolaire de l'élève le justifie. Dans ce cas, la moyenne
+de fin d'année ne tient compte que des notes obtenues dans le niveau 1.
+Procédure
+
+Art. 31 1La demande de passage d'un niveau à un autre est adressée à
+l'autorité scolaire communale ou intercommunale par les représentants légaux.
+2
+
+Celle-ci décide du passage de l'élève en s'appuyant notamment, durant le
+semestre, sur l'avis des enseignants des disciplines concernées et, en fin
+d'année sur l'avis du conseil de classe.
+
+TITRE III
+Promotion, promotion par dérogation, passage, non-promotion
+CHAPITRE PREMIER
+Dispositions générales
+Principes
+
+Art. 32 1Pour les trois années du cycle 3, la promotion est basée sur les
+résultats de fin d'année scolaire.
+2
+
+Elle permet à l'élève d'accéder aux apprentissages de l'année suivante.
+
+3
+
+L’élève non promu recommence l'année.
+
+4
+
+Toute moyenne de fin d'année inférieure à 3 sur l'ensemble des disciplines de
+tous les groupes, y compris pour les niveaux 2, entraîne la non-promotion.
+
+CHAPITRE 2
+En fin de 9e et de 10e années
+Compétence
+
+Art. 33 1Au terme des 9e et 10e années, les autorités scolaires communales
+ou intercommunales décident, sur la base des résultats scolaires de l'élève, de
+la promotion ou de la non-promotion de l'élève.
+2
+
+Elles décident également de son passage ou, après consultation du conseil
+de classe, de sa promotion par dérogation.
+Promotion
+
+Art. 34
+
+1
+
+Pour être promu au terme de la 9e et de la 10e année, l'élève:
+
+a) ne doit pas avoir plus d’une insuffisance en 9e année et deux insuffisances
+en 10e année dans les disciplines qui ont été suivies au niveau 1;
+b) doit obtenir une moyenne générale de 4 au moins sur l’ensemble des
+disciplines du groupe B;
+c) ne doit pas avoir plus de trois moyennes annuelles insuffisantes sur
+l'ensemble des disciplines de tous les groupes;
+d) ne doit pas avoir plus d'une moyenne annuelle à 3 sur l'ensemble des
+disciplines de tous les groupes.
+2
+
+Pour les disciplines dans lesquelles un passage d'office intervient au sens de
+l'article 30, alinéa 1, les moyennes insuffisantes au niveau 2, ne sont pas
+
+8
+
+410.101
+comptabilisées dans les critères de promotion définis aux lettres c et d ciavant.
+3
+
+Avant toute décision de non-promotion, le titulaire de classe prend contact
+avec les représentants légaux et les avise de la situation au cours d’un
+entretien personnel.
+Promotion par
+dérogation
+
+Art. 35 1Au terme des 9e et 10e années, en dérogation des conditions de
+promotion précitées, une promotion par dérogation peut être envisagée dans
+les cas où un élève est:
+a) non francophone et/ou externe et scolarisé dans le canton depuis une durée
+inférieure à deux ans;
+b) non promu mais qui a déjà deux ans de retard.
+2
+
+Exceptionnellement, lorsque les intérêts de l’élève le commandent, une
+promotion par dérogation dans une autre situation que celles prévues à l’alinéa
+1 peut être envisagée.
+3
+
+Avant toute décision de promotion par dérogation, le titulaire de classe prend
+contact avec les représentants légaux et les avise de la situation au cours d’un
+entretien personnel.
+Passage de l'élève
+relevant de
+l'enseignement
+spécialisé
+
+Art. 36 Le passage permet à un élève, relevant de l'enseignement spécialisé
+et bénéficiant d'un projet pédagogique individualisé pour l'ensemble des
+disciplines, de poursuivre sa scolarité dans le cycle 3.
+
+CHAPITRE 3
+En fin de 11e année
+Compétence
+
+Art. 37 Au terme de la 11e année, les autorités scolaires communales ou
+intercommunales décident, sur la base des résultats scolaires de l'élève, de sa
+promotion ou de sa non-promotion.
+
+Promotion
+
+Art. 38
+
+1
+
+Pour être promu au terme de la 11e année, l'élève:
+
+a) ne doit pas avoir plus d'une insuffisance dans les disciplines à niveaux;
+b) doit obtenir une moyenne générale de 4 au moins sur l’ensemble des
+disciplines du groupe B autres que les options professionnelles;
+c) ne doit pas avoir plus de trois moyennes annuelles insuffisantes sur
+l'ensemble des disciplines de tous les groupes;
+d) ne doit pas avoir plus d'une moyenne annuelle à 3 sur l'ensemble des
+disciplines de tous les groupes.
+2
+
+En cas d'insuffisance des options professionnelles en fin d'année, ce résultat
+compte comme une moyenne annuelle insuffisante.
+3
+
+Avant toute décision de non-promotion, le titulaire prend contact avec les
+représentants légaux et les avise de la situation au cours d’un entretien
+personnel.
+Prolongement de
+la scolarité
+obligatoire
+
+Art. 39 A la demande des représentants légaux, l'autorité scolaire
+communale ou intercommunale, sur préavis du conseil de classe, peut
+
+9
+
+410.101
+accorder le prolongement de la scolarité obligatoire à un élève qui n'accuse
+pas un retard scolaire de plus d'une année et qui, soit:
+a) n'a pas encore suivi le programme de 11e année;
+b) est non promu en fin de 11e année;
+c) est non francophone et/ou externe, et scolarisé dans le canton depuis une
+durée inférieure à deux ans;
+d) a terminé la 11e année en obtenant une moyenne annuelle égale ou
+supérieure à 5,0 dans au moins deux disciplines suivies au niveau 1, lui
+permettant ainsi d'être transféré au niveau 2, tout en ayant une moyenne
+générale de 4,8 au moins.
+
+TITRE IV
+Communication avec les parents
+Séance des
+parents
+
+Art. 40 Une séance de parents est organisée durant le premier semestre de
+l'année scolaire.
+
+Agenda scolaire
+
+Art. 41 1L'agenda scolaire, dans lequel les enseignants inscrivent les notes,
+fait le lien entre l’école et la famille.
+2
+
+La direction, les enseignants, les représentants légaux et l’élève peuvent y
+consigner régulièrement les observations, les communications et les
+remarques ponctuelles.
+3
+
+Il sert également à aviser rapidement les représentants légaux des
+observations importantes concernant l'élève.
+1
+
+Bulletin scolaire
+
+Art. 42 Un bulletin scolaire donnant des informations globales sous forme de
+notes, d’évaluations et/ou de commentaires est remis à l'élève au semestre et
+à la fin de l'année.
+2
+
+Au terme des 9e et 10e années, il certifie la promotion, la promotion par
+dérogation ou la non-promotion de l’élève, ainsi que le niveau qui sera suivi en
+10e ou en 11e année scolaire dans les disciplines concernées.
+3
+
+Au terme de la 11e année, il certifie la promotion ou la non-promotion de
+l’élève.
+4
+
+Au terme des 9e et 10e années, pour tout élève bénéficiant d'un projet
+pédagogique individualisé dans le cadre de l'enseignement spécialisé, il
+indique que la scolarité se poursuit en 10e ou en 11e année.
+5
+
+Un espace y est ouvert aux enseignants des cours de langue et de culture
+d’origine.
+Rapport de fin de
+e
+9 année pour les
+nouvelles
+disciplines à
+e
+niveaux de 10
+année
+
+Art. 43 1A la fin du deuxième semestre de la 9e année, le titulaire de classe
+établit pour chacun de ses élèves un rapport d'évaluation qui est transmis aux
+représentants légaux.
+2
+
+Ce rapport consigne les différents critères permettant de définir l'admission,
+dans les niveaux 1 et 2 de 10e année, soit:
+a) les résultats scolaires comprenant:
+
+10
+
+410.101
+- la moyenne annuelle en allemand, en anglais et en sciences de la
+nature, indiquée une fois au centième et une fois au demi-point;
+- la moyenne générale;
+b) l'avis des enseignants concernés;
+c) l'évaluation en termes de compétences obtenue à l'issue des épreuves
+cantonales de 9e année;
+d) l'avis des représentants légaux de l'élève dont la moyenne annuelle en
+allemand et/ou en anglais et/ou en sciences de la nature se situe entre 4,50
+et 4,74.
+3
+
+Avant que la décision finale d'admission dans les niveaux ne soit prise, ce
+rapport est présenté aux représentants légaux de l'élève pour avis, dans les
+cas visés par l'alinéa 2, lettre d, ainsi qu'à ceux de l'élève concerné par une
+promotion par dérogation.
+4
+
+Il est ensuite restitué à la direction selon les modalités définies dans chaque
+centre.
+5
+
+Une mention des éventuelles mesures d'adaptation dont l'élève a bénéficié
+durant l'année peut être annexée au rapport d'évaluation.
+
+TITRE V
+Dispositions finales
+Entrée en vigueur
+
+Art. 44 1Le présent règlement entre en vigueur au début de l'année scolaire
+2015-2016.
+2
+
+Il est applicable aux élèves à mesure de leur intégration dans le système à
+niveaux, à savoir dès le début de l'année scolaire 2015-2016 pour la 9e année,
+dès le début de l'année scolaire 2016-2017 pour la 10e année et dès le début
+de l'année scolaire 2017-2018 pour la 11e année.
+Publication
+
+Art. 45 Il est publié dans la Feuille officielle et inséré au Recueil de la
+législation neuchâteloise.
+
+11
