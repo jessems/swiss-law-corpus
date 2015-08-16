@@ -1,0 +1,982 @@
+---
+jurisdiction: "NE"
+number: "414.110.15.4"
+title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle 3+1 (concentré) en école à plein temps"
+lang: "fr"
+version: "2015-08-17"
+source: "https://www.lexfind.ch/tolv/64654/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/12432"
+format: "pdf"
+---
+
+414.110.15.4
+8
+juillet
+2015
+
+Règlement
+concernant la filière employé de commerce CFC et
+maturité professionnelle orientation Economie et services,
+type Economie, modèle 3+1 (concentré) en école à plein
+temps
+
+Etat en
+août 2015
+
+La Cheffe du Département de l'éducation et de la famille,
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
+20021);
+vu l'ordonnance du SEFRI sur la formation professionnelle initiale d'employée
+de commerce/employé de commerce avec certificat fédéral de capacité (CFC),
+du 26 septembre 20112);
+vu l'ordonnance fédérale sur la maturité professionnelle (OMPr), du 24 juin
+20093);
+vu la loi sur la formation professionnelle (LFP), du 22 février 20054);
+vu le règlement d'application de la loi sur la formation professionnelle, du 16
+août 20065);
+vu le règlement général des établissements de la formation professionnelle, du
+5 juillet 20076);
+vu le règlement général des filières de maturité professionnelle, du 1er juillet
+20157);
+sur la proposition du service des formations postobligatoires et de l'orientation,
+arrête:
+
+Objet
+
+Article premier Le présent règlement fixe les dispositions régissant
+l'admission des élèves, l'organisation de l'année scolaire, l'évaluation du travail
+scolaire, le stage, les conditions de promotion, d'examens et de délivrance du
+CFC d'employé ou d'employée de commerce et du certificat de maturité
+professionnelle (MP) modèle 3+1 (concentré), formation élargie.
+
+Déroulement
+de la formation
+
+Art. 2 Cette formation comprend trois ans de cours en école à plein temps et
+une année de stage de longue durée en entreprise.
+
+o
+
+FO 2015 N 34
+1)
+RS 412.10
+2)
+RS 412.101.221.73
+3)
+RS 412.103.1
+4)
+RSN 414.10
+5)
+RSN 414.110
+6)
+RSN 414.110.01
+7)
+RSN 414.110.1
+
+1
+
+414.110.15.4
+CHAPITRE PREMIER
+Admission
+Conditions
+d'admission
+
+Art. 3 Sont admis comme élèves réguliers en filière CFC/MP modèle 3+1
+concentré, les élèves provenant de l'année scolaire précédente:
+– de la section de maturités qui sont promus en fin de 11e année scolaire;
+– de la section moderne qui remplissent les conditions de promotion au terme
+du premier et du second semestre de 11e année avec un total de 18 points
+au moins en français, allemand, anglais ou italien et mathématiques;
+– de la section moderne qui ont réussi l'examen d'admission et sont promus
+en fin de 11e année avec un total de 18 points au moins en français,
+allemand, anglais ou italien et mathématiques;
+– de la section préprofessionnelle qui ont réussi l'examen d'admission et sont
+promus en fin de 11e année avec un total de 20 points en français,
+allemand, anglais et mathématiques;
+– d'une classe de raccordement reconnue et qui remplissent les conditions de
+promotion au terme du premier et du second semestre avec un total de 18
+points au moins en français, allemand, anglais et mathématiques ;
+– d'une classe de raccordement qui ont réussi l'examen d'admission et sont
+promus en fin d'année avec un total de 18 points au moins en français,
+allemand, anglais et mathématiques.
+
+Examen
+d'admission
+
+Art. 4 Peuvent se présenter à un examen d'admission qui porte sur le
+français, l'allemand, l'anglais ou l'italien et les mathématiques, les élèves
+provenant:
+– de la section moderne qui au terme du premier semestre de 11e année ne
+remplissent pas les conditions énumérées à l'article 3;
+– de la section préprofessionnelle qui au terme du premier semestre de 11e
+année ont un total de 20 points en français, allemand, anglais et
+mathématiques, pour autant qu'ils remplissent les conditions de promotion;
+– d'une classe de raccordement qui au terme du premier semestre ne
+remplissent pas les conditions énumérées à l'article 3.
+
+Admission
+conditionnelle
+
+Art. 5
+
+1
+
+Sont admis conditionnellement les élèves provenant:
+
+– de la section moderne qui remplissent les conditions énumérées à l'article 3
+au terme du premier semestre de 11e année ou qui ont réussi l'examen
+d'admission, mais sont promus en fin de 11e année avec moins de 18 points
+en français, allemand, anglais ou italien et mathématiques;
+– de la section préprofessionnelle qui ont réussi l'examen d'admission, et sont
+promus en fin de 11e année avec un total de moins de 20 points en français,
+allemand, anglais et mathématiques;
+– d'une classe de raccordement reconnue du canton de Neuchâtel qui
+remplissent les conditions de promotion énumérées à l'article 3 au terme du
+premier semestre ou qui ont réussi l'examen d'admission, mais sont promus
+en fin d'année avec moins de 18 points en français, allemand, anglais et
+mathématiques.
+– de l'Ecole Moderne et qui sont considérés comme répondant aux conditions
+de l'article3, selon directive interne du service.
+
+2
+
+414.110.15.4
+2
+
+En cas d'admission conditionnelle, les élèves doivent remplir les conditions de
+promotion au terme du premier semestre d'enseignement. Dans le cas
+contraire, l'admission régulière est refusée et l'élève doit quitter la filière sauf
+circonstances particulières. Les élèves de l'Ecole Moderne doivent être promus
+au terme du second semestre.
+Autres
+provenances
+
+Art. 6 1Les élèves provenant d'une école officielle d'un autre canton sont
+admis en qualité d'élèves réguliers s'ils satisfont aux conditions d'entrée dans
+une filière identique du canton concerné. Demeurent réservés les accords
+particuliers entre cantons.
+2
+
+La direction examine les dossiers des élèves ne remplissant pas les
+conditions énoncées ci-dessus, mais pour lesquels une équivalence de niveau
+scolaire peut être reconnue. Les élèves peuvent être astreints à un examen
+d'admission. Dans ce cas, l'admission est conditionnelle. L'article 5, alinéa 2,
+ci-dessus est applicable.
+3
+
+La direction peut admettre des candidats en 2e ou 3e année, sur présentation
+et acceptation d'un dossier.
+4
+
+Dans ce cas, l'admission est conditionnelle. Cela signifie que les élèves
+doivent remplir les conditions de promotion au terme du premier semestre
+d'enseignement. Dans le cas contraire, l'admission régulière est refusée et
+l'élève doit quitter la filière sauf circonstances particulières.
+En particulier
+
+Art. 7 L'admission peut être subordonnée aux possibilités d'accueil. Sauf
+circonstances exceptionnelles, l'entrée se fait au début de l'année scolaire.
+
+Auditeurs
+
+Art. 8 1La direction peut dans certains cas (échanges scolaires, par exemple)
+admettre des élèves en qualité d'auditeurs, dans la mesure des places
+disponibles.
+2
+
+Les auditeurs sont astreints aux mêmes obligations que les élèves réguliers.
+La direction peut en tout temps exclure la personne dont le comportement ou
+le travail ne donnerait pas satisfaction.
+3
+
+Les auditeurs doivent en principe s'acquitter d'une taxe.
+
+Clause d'âge
+
+Art. 9 L'école se prononce, dans chaque cas, sur l'admission des élèves et
+auditeurs dont l'âge dépasse de plus de deux ans la norme reconnue pour un
+degré scolaire déterminé.
+
+Passerelles
+
+Art. 10 1Selon les circonstances, un changement d'orientation ou de voie de
+formation est possible.
+2
+
+Des passerelles entre les différentes formations sont possibles, pour autant
+qu'elles respectent les directives du département et du service des formations
+postobligatoires et de l'orientation (ci-après: le service).
+3
+
+Tout passage doit recevoir l'aval de la direction. La mise à niveau que le
+transfert implique, est placée sous la responsabilité de la personne en
+formation.
+
+3
+
+414.110.15.4
+CHAPITRE 2
+Droits et obligations des élèves
+Contrat de
+formation
+
+Art. 11 1Un contrat de formation d'une durée de quatre ans est signé entre
+l'élève, ses représentants légaux s'il est mineur, et l'école.
+2
+
+Toute modification ou prolongation du contrat doit se faire par écrit (avenant
+au contrat de formation).
+3
+
+Le contrat doit être validé par le service.
+
+Fréquentation
+des cours
+
+Art. 12
+
+1
+
+L'élève a l'obligation de suivre tous les cours prévus à l'horaire.
+
+2
+
+En cas d'absences trop fréquentes ou de manque d'assiduité manifeste, des
+mesures disciplinaires peuvent être prises (avertissement, suspension,
+exclusion).
+3
+
+Les modalités de gestion des absences sont fixées dans des dispositions
+arrêtées par la direction de l'école.
+Prise en compte
+des acquis
+
+Art. 13 1Avant l'entrée en formation, des dispenses de cours et/ou d'examen
+peuvent être octroyées aux titulaires d'un titre du secondaire 2 et/ou d'un
+diplôme international de langue.
+2
+
+La direction peut dispenser de certains cours les élèves pouvant justifier de
+connaissances étendues dans une ou plusieurs branches figurant au plan
+d'études. Les élèves au bénéfice d'une telle dispense peuvent néanmoins être
+astreints aux épreuves d'évaluation.
+3
+
+Le service décide des dispenses en matière d'examen.
+
+Règlements
+d'école
+
+Art. 14 Les élèves sont en outre soumis aux règlements internes de l'école
+fréquentée.
+
+CHAPITRE 3
+Evaluation du travail scolaire
+Evaluations
+
+Art. 15 1Le travail des élèves est évalué de manière continue, pour chaque
+branche figurant au plan de formation, par des épreuves écrites ou pratiques
+et/ou des interrogations orales. Les notes sont attribuées au demi-point ou à
+l'entier.
+2
+
+L'échelle s'étend de 1 à 6 (résultat excellent). La note 4 indique un résultat
+suffisant.
+3
+
+Toutes les branches font l'objet de notes, sauf l'éducation physique et sportive
+qui est appréciée par une mention (insuffisant, suffisant, bien, très bien).
+Bulletin semestriel
+
+Art. 16 1Un bulletin est délivré au terme de chaque semestre. Il comprend
+deux parties, la première concerne le CFC, la seconde la MP.
+2
+
+Il contient:
+
+a) les moyennes semestrielles de branche;
+b) les moyennes générales semestrielles;
+c) les observations éventuelles à valeur promotionnelle ou indicative;
+d) la décision de promotion.
+4
+
+414.110.15.4
+Moyenne
+semestrielle
+
+Art. 17 1Dans chaque branche, la note semestrielle est établie sur l'ensemble
+des résultats obtenus par l'élève au cours du semestre. Elle est exprimée en
+demi-point ou à l'entier.
+2
+
+Elle prend une valeur décisionnelle pour les élèves admis ou promus
+conditionnellement et pour ceux qui répètent l'année scolaire.
+Combinaisons de
+moyennes
+
+Art. 18 Quand la note semestrielle est une combinaison de moyennes de
+plusieurs disciplines, la moyenne des disciplines correspond à la moyenne
+arithmétique simple.
+
+Moyenne générale Art. 19
+
+1
+
+La moyenne générale est la moyenne des notes semestrielles des
+branches concernées.
+2
+
+Elle se calcule au centième et est arrondie au dixième supérieur à partir de
+cinq centièmes.
+
+CHAPITRE 4
+Conditions de promotion
+Principe
+
+Art. 20 Jusqu'à l'entrée en semestre 6, les conditions de promotion prévues
+ci-dessous doivent être remplies chaque semestre tant en filière CFC qu'en
+filière MP.
+
+Branches
+considérées
+
+Art. 21 Les branches suivantes interviennent dans la promotion:
+a) Branches CFC:
+-
+
+Français;
+Allemand ou Italien;
+Anglais;
+ICA;
+Economie et société E&S.
+
+b) Branches MP:
+- Domaine fondamental:
+-
+
+Français;
+Allemand ou Italien;
+Anglais;
+Mathématiques.
+
+- Domaine spécifique:
+-
+
+Finance et comptabilité;
+Economie et droit.
+
+- Domaine complémentaire:
+Combinaison
+de notes
+
+Histoire et institutions politiques;
+Technique et environnement.
+
+Art. 22 1En CFC, la note de la branche E&S correspond à la moyenne
+arithmétique simple des notes d'école des branches "Finance et comptabilité"
+et "Economie et droit".
+
+5
+
+414.110.15.4
+2
+
+La branche E&S est pondérée deux fois dans la moyenne et les écarts à 4.0.
+
+Conditions
+de promotion
+
+Art. 23 Pour être promus, les élèves doivent satisfaire aux conditions
+cumulatives suivantes:
+a) Branches CFC:
+- une moyenne générale de 4.0 au moins;
+- une somme des écarts entre les moyennes de branches insuffisantes et
+4.0 inférieure ou égale à 1.0.
+b) Branches MP:
+- une moyenne générale de 4.0 au moins;
+- pas plus de 2 moyennes de branche inférieures à 4.0 ;
+- une somme des écarts entre les moyennes de branches insuffisantes et
+4.0 inférieure ou égale à 2.0.
+
+Décision
+
+Art. 24 Sur la base du bulletin semestriel et du préavis du conseil de classe,
+la direction décide:
+–
+–
+–
+–
+
+de la promotion;
+de la promotion conditionnelle dans le semestre suivant;
+de la non-promotion impliquant une répétition;
+de la non-promotion impliquant une exclusion de la filière.
+
+Promotion
+conditionnelle
+
+Art. 25 La promotion conditionnelle ne peut intervenir qu'une seule fois dans
+le cursus de formation à la maturité.
+
+Répétition
+d'une année
+
+Art. 26 1La répétition d'une année ne peut intervenir qu'une seule fois durant
+le cursus de formation, à l'exception de la troisième année qui peut être
+répétée une fois.
+2
+
+La répétition d'une classe peut être refusée lorsque l'échec est dû à des
+absences fréquentes et/ou injustifiées, à des problèmes de comportement ou à
+des résultats très nettement insuffisants. La direction, sur préavis du conseil de
+classe, se prononce sur chaque cas.
+3
+
+La répétition porte sur deux semestre au minimum et il n'est tenu compte
+d'aucun acquis, à l'exception des notes d'examen et des notes suffisantes de
+branches dont l'enseignement est terminé.
+Exclusion
+de la filière
+
+Art. 27 Est exclue de l'enseignement, la personne non promue et ne pouvant
+pas bénéficier d'une promotion conditionnelle ou répéter l'année.
+
+Exceptions
+
+Art. 28 La direction peut accorder une promotion conditionnelle
+supplémentaire lorsque pour cause de maladie, d'accident ou de circonstances
+particulières les résultats ne répondraient pas aux conditions de promotion.
+
+CHAPITRE 5
+Stage de longue durée
+Objectifs du stage
+de longue durée
+
+6
+
+Art. 29 1Une fois la formation scolaire terminée, un stage d'une année (stage
+de longue durée) en entreprise doit être effectué.
+
+414.110.15.4
+2
+
+Le stage de longue durée a pour objectif de permettre d'acquérir les
+compétences pratiques liées à l'obtention du CFC.
+Lieu de stage de
+longue durée
+
+Art. 30 1Le stage de longue durée se déroule dans une entreprise au
+bénéfice d'une autorisation de former au sens de la loi sur la formation
+professionnelle.
+2
+
+Il peut se dérouler dans un autre canton, voire à l'étranger, sous certaines
+conditions.
+3
+
+Le service se prononce sur les cas particuliers.
+
+Contrat de stage
+de longue durée
+
+Art. 31 1Un contrat de stage de longue durée est signé entre l'entreprise et la
+personne en formation.
+2
+
+Il doit être validé par le service.
+
+Evaluations durant Art. 32 Durant le stage de longue durée, l'entreprise doit évaluer les
+le stage de longue prestations de la personne en formation par le biais de deux situations de
+durée
+
+travail et d'apprentissage (STA) et une unité de formation (UF) ou un contrôle
+de compétences durant les cours interentreprises (CC-CIE).
+
+Cours
+interentreprises
+
+Art. 33 Durant le stage de longue durée, la personne en formation est tenue
+de participer à des cours interentreprises d'une durée fixée par la branche de
+l'organisation du monde du travail (Ortra).
+
+Délivrance des
+titres
+
+Art. 34 Les titres CFC et/ou MP ne sont délivrés qu'au terme du stage de
+longue durée.
+
+Directive
+
+Art. 35 Le service fixe les modalités d'organisation du stage et est chargé de
+sa surveillance.
+
+CHAPITRE 6
+Conditions d'obtention du CFC et du certificat de maturité
+Branches prises
+en considération
+
+Art. 36 1Pour l'obtention du CFC/MP, les branches suivantes sont prises en
+compte:
+2
+
+Pour le CFC, les branches suivantes sont prises en compte:
+
+a) partie entreprise:
+- branche 1
+
+Pratique professionnelle – écrit
+
+examen écrit
+
+- branche 2
+
+Pratique professionnelle – oral
+
+examen oral
+
+- branche 3
+
+Note d'expérience de la
+partie moyenne de
+entreprise
+
+quatre notes deux STA et
+une UF (ou CC-CIE) et
+une de contrôle de
+compétence en partie
+pratique intégrée (CC-PPI)
+
+7
+
+414.110.15.4
+b) partie scolaire:
+- branche 1
+
+Français
+
+note d'examen et note d'école
+
+- branche 2
+
+Allemand ou Italien
+
+note d'examen et note d'école
+
+- branche 3
+
+Anglais
+
+note d'examen et note d'école
+
+- branche 4
+
+ICA
+
+note d'examen et note d'école
+
+- branche 5
+
+E&S1
+
+- branche 6
+
+E&S2
+
+- branche 7
+
+Travaux de projet
+
+note d'examen de Finance et
+comptabilité et Economie et droit
+note d'école de Finance et
+comptabilité et Economie et droit
+moyenne d'"Approfondir et relier" et
+du TIP
+
+3
+
+Pour la MP, les branches suivantes sont prises en compte:
+Français
+
+note d'examen et note d'école
+
+Allemand ou Italien
+
+note d'examen et note d'école
+
+Anglais
+
+note d'examen et note d'école
+
+Mathématiques
+
+note d'examen et note d'école
+
+Finance et comptabilité
+
+note d'examen et note d'école
+
+Economie et droit
+
+note d'examen et note d'école
+
+Histoire et institutions politiques
+
+note d'école
+
+Technique et environnement
+
+note d'école
+
+Travail interdisciplinaire
+Travail
+interdisciplinaire
+
+note d'école (TIB) et note du TIP
+
+Art. 37 1Le travail interdisciplinaire constitue une branche de la maturité
+professionnelle.
+2
+
+Il comprend à parts égales, la note du travail interdisciplinaire centré sur un
+projet (TIP) et la note d'école (TIB), la moyenne est arrondie à la première
+décimale.
+3
+
+La note du TIP se compose à parts égales de l'évaluation de la démarche, du
+dossier et de sa présentation orale.
+4
+
+La note du TIB correspond à la moyenne de deux semestres comprenant
+chacun deux travaux en filière maturité intégrée et la moyenne des travaux sur
+l'année en filière maturité post-CFC.
+5
+
+Le dossier relatif au TIP remis après le délai imparti est sanctionné par la note
+1.0. S'il n'est pas du tout rendu, l'accès à l'examen oral est refusé et le TIP est
+sanctionné par la note 1.0.
+Note d'école
+
+Art. 38 1Les notes d'école CFC et MP correspondent à la moyenne de toutes
+les moyennes semestrielles obtenues dans chaque branche.
+2
+
+Elles sont arrondies au demi-point ou à l'entier.
+
+Note d'examen
+
+8
+
+Art. 39 1La note d'examen dans les branches CFC est arrondie au demi-point
+ou à l'entier.
+
+414.110.15.4
+2
+
+La note d'examen dans les branches MP est arrondie pour l'examen oral et
+écrit au demi-point ou à l'entier. La moyenne d'examen est également arrondie
+au demi-point ou à l'entier.
+Admission à
+l'examen
+
+Art. 40
+
+1
+
+Seuls les élèves sous contrat de formation sont admis aux examens.
+
+2
+
+Tout retrait avant ou pendant la session d'examens est considéré comme un
+échec.
+3
+
+En cas d'empêchement dû à la maladie ou à un accident, un certificat médical
+est exigé. La direction peut organiser une session spéciale d'examen. D'autres
+cas de force majeure peuvent être pris en considération.
+4
+
+Les élèves qui se présentent pour la 3e fois au CFC sont admis en tant que
+candidats libres. Ils sont soumis à une taxe d'examen.
+Manquements
+
+Art. 41 En cas d'absence injustifiée, d'indiscipline, de manquements graves
+durant l'examen (tels que fraude ou tentative de fraude), les candidats sont
+exclus de la procédure de qualification. Le renvoi est considéré comme un
+échec. Les candidats ne peuvent se prévaloir d'aucun acquis pour la session
+d'examen en cours et ne peuvent pas consulter leurs épreuves.
+
+Notes de CFC et
+MP
+
+Art. 42
+suit:
+
+1
+
+Dans chaque branche, la note finale du certificat est établie comme
+
+2
+
+Pour le CFC, les branches suivantes sont prises en compte:
+
+a) partie entreprise:
+- branche 1
+- branche 2
+- branche 3
+
+Pratique professionnelle –
+écrit
+Pratique professionnelle –
+oral
+Note d'expérience de la
+partie moyenne entreprise
+
+note d'examen
+note d'examen
+pondérée 2 fois arrondie
+au demi-point ou à l'entier
+
+b) partie scolaire:
+- branche 1
+
+Français
+
+moyenne arrondie au dixième
+
+- branche 2
+
+Allemand ou Italien
+
+moyenne arrondie au dixième
+
+- branche 3
+
+Anglais
+
+moyenne arrondie au dixième
+
+- branche 4
+
+ICA
+
+moyenne arrondie au dixième
+
+- branche 5
+
+E&S1
+
+moyenne arrondie au dixième
+
+- branche 6
+
+E&S2
+
+pondérée deux fois moyenne
+arrondie au dixième
+
+- branche 7
+
+Travaux de projet
+
+moyenne arrondie au dixième
+
+3
+
+Pour la MP, les branches suivantes sont prises en compte:
+- Français
+- Allemand ou Italien
+- Anglais
+
+moyenne arrondie au
+dixième
+moyenne arrondie au
+dixième
+moyenne arrondie au
+9
+
+414.110.15.4
+dixième
+moyenne arrondie au
+dixième
+moyenne arrondie au
+dixième
+moyenne arrondie au
+dixième
+note d'école
+
+- Mathématiques
+- Finance et comptabilité
+- Economie et droit
+- Histoire et institutions politiques
+- Technique et environnement
+- Travail interdisciplinaire
+
+Moyenne générale Art. 43
+du CFC
+
+note d'école
+note du TIB et note du TIP
+arrondie au dixième
+
+Deux moyennes générales sont calculées pour le CFC:
+
+a) pour les branches de la partie entreprise: la branche 3 compte double;
+b) pour les branches de la partie scolaire: la branche 5 compte double.
+Conditions de
+réussite du CFC
+
+Art. 44 Pour obtenir le CFC, les candidats doivent remplir les conditions
+cumulatives suivantes:
+a) pour la partie entreprise:
+– une moyenne générale de 4.0 au moins;
+– une seule insuffisance, mais pas inférieure à 3.0.
+b) pour la partie scolaire:
+– une moyenne générale de 4.0 au moins;
+– une somme des écarts entre les notes pondérées de branches
+insuffisantes et la note 4.0 inférieure ou égale à 2.0;
+– pas plus de deux moyennes de branches insuffisantes.
+
+Moyenne générale Art. 45 La moyenne pour la MP est calculée sur toutes les branches de
+du certificat de
+maturité.
+maturité
+Conditions de
+réussite du
+certificat de
+maturité
+
+Art. 46 Pour obtenir la MP, les candidats doivent remplir les conditions
+cumulatives suivantes:
+a) remplir les conditions d'obtention du CFC;
+b) obtenir dans les branches de MP:
+– une moyenne générale égale ou supérieure à 4.0;
+– pas plus de deux moyennes de branches inférieures à 4.0;
+– une somme des écarts entre les moyennes de branche insuffisantes et la
+note 4.0 inférieure ou égale à 2.0.
+
+Mention
+
+Art. 47 La mention "Très bien" est décernée aux candidats obtenant le
+certificat de maturité avec une moyenne générale de 5.5 au moins et la
+mention "Bien" à ceux dont la moyenne générale est de 5.0 au moins.
+
+Articulation CFC
+et MP
+
+Art. 48 1La personne qui échoue à l'examen de MP reçoit le CFC pour autant
+qu'elle remplisse les conditions requises pour l'obtenir.
+
+10
+
+414.110.15.4
+2
+
+En cas d'échec au CFC et de réussite des examens de MP, le titre de
+maturité est remis au moment où le CFC est acquis.
+Répétition de
+l'examen CFC
+
+Art. 49
+
+1
+
+L'examen final du CFC peut être répété deux fois.
+
+2
+
+Seules les branches du CFC insuffisantes doivent être répétées.
+
+3
+
+Pour les élèves répétants qui fréquentent l'école durant deux semestres au
+moins, seules les nouvelles notes sont prises en compte. Si la note de branche
+"Travaux de projet" est insuffisante et:
+a) si la note "Approfondir et relier" est insuffisante, un des trois modules doit
+être refait et noté. Pour le calcul de la note de branche, seule la nouvelle
+note compte;
+b) si la note "Travail autonome" (TIP) est insuffisante, ce module doit être
+refait. Pour le calcul de la note de branche, seule la nouvelle note compte.
+4
+
+Pour les élèves qui ne fréquentent plus l'école et/ou le stage de longue durée,
+les anciennes notes et les notes de Travaux de projet sont prises en compte.
+5
+
+Pour les personnes qui doivent suivre à nouveau le stage de longue durée et
+ainsi répéter la note d'expérience de la partie entreprise, seules les nouvelles
+notes sont prises en compte, soit:
+a) deux STA et
+b) une UF ou CC-CIE.
+Répétition de
+l'examen MP
+
+Art. 50
+fois.
+
+1
+
+L'examen final de maturité professionnelle peut être répété une seule
+
+2
+
+Toutes les branches sont réexaminées à l'exception de celles pour lesquelles
+la note de maturité est de 4.0 au moins.
+3
+
+Lorsque la note du travail interdisciplinaire est insuffisante:
+
+a) le travail interdisciplinaire centré sur un projet (TIP) doit être remanié s'il est
+jugé insuffisant; l'école définit les modalités au cas par cas ainsi que les
+parties évaluées à remanier;
+b) le travail interdisciplinaire dans les branches (TIB) doit faire l'objet d'un
+examen oral s'il est insuffisant;
+c) la note d'école (TIB) est prise en compte si elle est suffisante.
+4
+
+Si une personne suit l'enseignement pendant au moins deux semestres en
+vue de répéter l'examen final, seules les nouvelles notes d'école comptent
+dans le calcul des notes.
+5
+
+Lorsque la personne ne suit pas d'enseignement, seule compte la note
+d'examen. Dans les branches du domaine complémentaire, un examen
+particulier doit être passé.
+Diplôme
+international de
+langue
+
+Art. 51 La dispense de suivi de cours et/ou d'examen pour les élèves
+titulaires d'un diplôme international de langue reconnu est régie par une
+directive interne du service.
+
+11
+
+414.110.15.4
+CHAPITRE 7
+Dispositions finales
+Recours
+
+Art. 52 Les décisions rendues en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
+selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19792).
+
+Entrée en vigueur
+
+Art. 53 1Le présent règlement entre en vigueur dès l'année scolaire 20152016. Il s'applique aux élèves qui entrent en 1e année à ce moment-là.
+2
+
+En cas de redoublement de la première ou deuxième année, les élèves qui
+ont débuté leur formation lors de la rentrée 2014-2015 seront soumis au
+présent règlement. Ils seront considérés comme répétants.
+3
+
+Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
+Recueil de la législation neuchâteloise.
+
+2)
+
+12
+
+RSN 152.130
