@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "424.200"
 title: "Verordnung über die schulischen und betrieblichen Abschlussprüfungen zur Erlangung des Eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau EFZ/Kaufmann EFZ und der Berufsmaturität an der Wirtschaftsmittelschule"
 lang: "de"
-version: "2012-09-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.200/versions/2307/show_as_json"
+version: "2015-08-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.200/versions/3621/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2917"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die schulischen und betrieblichen Abschlussprüfungen zur Erlan
 
 (Prüfungsverordnung WMS)
 
-Vom 20. Dezember 2011 (Stand 16. September 2012)
+Vom 20. Dezember 2011 (Stand 17. August 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -83,6 +83,8 @@ beschliesst:
 
 <sup>1</sup> Zu den schulischen Abschlussprüfungen wird zugelassen, wer mindestens das letzte Schuljahr an der Wirtschaftsmittelschule Basel besucht und einen gültig abgeschlossenen Praktikumsvertrag für das Betriebspraktikum vorweisen kann.
 
+<sup>2</sup> Über Ausnahmen entscheidet die Schulleitung. \*
+
 ###### § 7 Zeitpunkt der Prüfungen
 
 <sup>1</sup> Die schulischen Abschlussprüfungen finden in der Regel in dem Semester statt, in welchem zum letzten Mal im betreffenden Fach Unterricht erteilt wird. Es dürfen jedoch höchstens drei Fächer vor dem Ende der schulischen Ausbildung abgeschlossen werden.
@@ -101,32 +103,33 @@ beschliesst:
   -  Information/Kommunikation/Administration
   -  Wirtschaft und Gesellschaft 1
   -  Wirtschaft und Gesellschaft 2
-  -  Wirtschaft und Gesellschaft 3
+  -  …
   -  Deutsch
   -  Französisch
   -  Englisch
-  -  Ausbildungseinheiten und selbständige Arbeit.
+  -  Projektarbeiten.
 - b) Fächer für die Berufsmaturität:
   -  Deutsch
   -  Französisch
   -  Englisch
   -  Mathematik
-  -  Volkswirtschaft, Betriebswirtschaft, Recht
+  -  Wirtschaft und Recht
   -  Finanz- und Rechnungswesen
-  -  Geschichte und Staatslehre
-  -  Ergänzungsfächer: Biologie und Ökologie oder Wirtschaftsgeographie.
+  -  Geschichte und Politik
+  -  Technik und Umwelt
+  -  Interdisziplinäres Arbeiten.
 
 ###### § 10 Prüfungsarten
 
-<sup>1</sup> Von den massgebenden Fächern werden schriftlich geprüft: Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen, Information/ Kommunikation/ Administration.
+<sup>1</sup> Von den massgebenden Fächern werden schriftlich geprüft: Deutsch, Englisch, Mathematik, Wirtschaft und Recht, Finanz- und Rechnungswesen, Information/ Kommunikation/ Administration. \*
 
-<sup>2</sup> Von den massgebenden Fächern werden mündlich geprüft: Deutsch, Französisch, Englisch, Volkswirtschaft, Betriebswirtschaft, Recht, Geschichte und Staatslehre.
+<sup>2</sup> Von den massgebenden Fächern werden mündlich geprüft: Deutsch, Französisch, Englisch, Geschichte und Politik. \*
 
 ###### § 11 Dauer
 
-<sup>1</sup> Die schriftlichen Prüfungen dauern je 2–4 Stunden.
+<sup>1</sup> Die schriftlichen Prüfungen dauern je 2–3 Stunden. \*
 
-<sup>2</sup> Die mündlichen Prüfungen dauern je nach Fach 15–40 Minuten einschliesslich der Vorbereitungszeit.
+<sup>2</sup> Die mündlichen Prüfungen dauern je nach Fach 15–30 Minuten einschliesslich der Vorbereitungszeit. \*
 
 ###### § 12 Hilfsmittel
 
@@ -150,15 +153,18 @@ beschliesst:
 
 <sup>1</sup> Die Noten des schulischen Notenausweises werden wie folgt ermittelt:
 
-- a) in Fächern mit schriftlicher und mündlicher Prüfung entspricht die Fachnote dem auf eine Dezimalstelle gerundeten arithmetischen Mittel von Erfahrungsnote und dem auf halbe oder ganze Noten gerundeten Mittel der schriftlichen und mündlichen Prüfungsnote;
-- b) in Fächern mit nur schriftlicher oder nur mündlicher Prüfung aus dem arithmetischen Durchschnitt der Prüfungsnote und der Erfahrungsnote;
+- a) \* in Fächern mit schriftlicher und mündlicher Prüfung entspricht für das Eidgenössische Fähigkeitszeugnis (EFZ) die Fachnote dem auf eine Dezimalstelle gerundeten arithmetischen Mittel von Erfahrungsnote und dem auf eine halbe oder ganze Note gerundeten Mittel der schriftlichen und mündlichen Prüfungsnote und für die Berufsmaturität (BM) dem auf eine halbe oder ganze Note gerundeten Mittel von Erfahrungsnote und dem auf eine halbe oder ganze Note gerundeten Mittel der schriftlichen und mündlichen Prüfungsnote;
+- b) \* in Fächern mit nur schriftlicher oder nur mündlicher Prüfung aus dem auf eine Dezimalstelle gerundeten arithmetischen Mittel der Prüfungsnote und der Erfahrungsnote beim EFZ oder aus dem auf eine halbe oder ganze Note gerundeten Mittel der Prüfungsnote und der Erfahrungsnote bei der BM;
 - c) in Fächern ohne Prüfung aus der Erfahrungsnote;
-- d) die Erfahrungsnote für die Fächer der Berufsmaturität aus dem arithmetischen Durchschnitt der letzten beiden Zeugnisnoten;
-- e) die Erfahrungsnote für die Fächer des EFZ resultiert aus dem arithmetischen Durchschnitt der letzten vier Zeugnisnoten;
-- f) die Note des EFZ Fachs Wirtschaft und Gesellschaft 1 resultiert aus der Prüfungsnote Rechnungswesen;
-- g) die Note des EFZ Fachs Wirtschaft und Gesellschaft 2 resultiert aus der Prüfungsnote Volkswirtschaft, Betriebswirtschaft, Recht;
-- h) \* die Note des EFZ Fachs Wirtschaft und Gesellschaft 3 resultiert aus dem auf eine Dezimalstelle gerundeten arithmetischen Mittel von der Erfahrungsnote Rechnungswesen und aus der Erfahrungsnote Volkswirtschaft, Betriebswirtschaft, Recht;
-- i) die Note des EFZ Fachs Ausbildungseinheiten und selbständige Arbeit aus dem arithmetischen Durchschnitt des doppelt gewichteten Mittelwerts aller durchgeführten Ausbildungseinheiten und der Note der im Rahmen der Berufsmaturität erfassten interdisziplinären Projektarbeit.
+- d) \* die Erfahrungsnote für die Fächer des EFZ und für die Fächer der BM resultiert aus dem auf eine halbe oder ganze Note gerundeten Mittelwert aller Semesterzeugnisnoten im entsprechenden Fachbereich;
+- e) \* …
+- f) \* die doppelt zählende Note des EFZ Fachs Wirtschaft und Gesellschaft 1 (W & G 1) resultiert aus dem auf eine Dezimalstelle gerundeten arithmetischen Mittel der Prüfungsnote in Finanz- und Rechnungswesen und der Prüfungsnote in Wirtschaft und Recht;
+- g) \* die Note des EFZ Fachs Wirtschaft und Gesellschaft 2 (W & G 2) resultiert aus dem auf eine Dezimalstelle gerundeten arithmetischen Mittel der Erfahrungsnote in Finanz- und Rechnungswesen und der Erfahrungsnote in Wirtschaft und Recht;
+- h) \* …
+- i) \* die Note des EFZ Fachs Projektarbeiten resultiert aus dem auf eine Dezimalstelle gerundeten arithmetischen Mittel des auf eine halbe oder ganze Note gerundeten Durchschnitts der Noten aus den drei Modulen "Vertiefen und Vernetzen" und der Note der im Rahmen der Berufsmaturität verfassten Interdisziplinären Projektarbeiten (IDPA);
+- j) \* die Note des BM Fachs Interdisziplinäres Arbeiten resultiert aus dem auf eine halbe oder ganze Note gerundeten Mittel der Note für die IDPA und des auf eine halbe oder ganze Note gerundeten Mittel der Erfahrungsnoten Interdisziplinäres Arbeiten (IDAF);
+- k) \* die Gesamtnote des EFZ aus dem auf eine Dezimalstelle gerundeten Durchschnitt aus allen sieben Fachnoten entsprechend ihrer Gewichtung;
+- l) \* die Gesamtnote der BM aus dem auf eine Dezimalstelle gerundeten Durchschnitt aus allen neun Fachnoten.
 
 ###### § 16 Noten ohne Einfluss auf das Erlangen des schulischen Notenausweis
 
@@ -225,19 +231,23 @@ beschliesst:
 
 <sup>2</sup> Für das Modell 3 + 1 entspricht die Lern- und Leistungsdokumentation dem auf die Bedürfnisse des Langzeitpraktikums angepassten Modellehrgang der beteiligten Ausbildung- und Prüfungsbranchen.
 
-###### § 23 Fächer und Zeitpunkt der betrieblichen Prüfungen
+###### § 23 Ermittlung der betrieblichen Noten \*
 
-<sup>1</sup> Das Qualifikationsverfahren umfasst folgende Fächer:
+<sup>1</sup> Die Erfahrungsnote betrieblicher Teil zählt doppelt und resultiert aus dem auf die halbe oder ganze Note gerundeten arithmetischen Mittel der Note im Kompetenznachweis im Fach Integrierte Praxisteile, der Note Arbeits- und Lernsituationen 1, der Note Arbeits- und Lernsituationen 2 und der Note Prozesseinheit oder ÜK-Kompetenznachweis im Betriebspraktikum. Die einzelnen Teilnoten werden in halben oder ganzen Noten ausgedrückt. \*
 
-| a) | Fach 1: Arbeits- und Lernsituationen (ALS) | Zwei Beurteilungen während des Langzeitpraktikums. |
+| a) \* | … | … |
 |---|---|---|
-| b) | Fach 2: Prozesseinheiten (PE) | Je eine Prozesseinheit im Rahmen der integrierten Praxisteile und während des Langzeitpraktikums. Termin: frühestens im 2. Ausbildungsjahr. |
-| c) | Fach 3: Berufspraktische Situationen und Fälle | Teilweise zentral vorgegebene, teilweise branchenspezifische schriftliche Prüfung aufgrund der Leistungsziele für die Bildung in beruflicher Praxis. Dauer: 120 Minuten. Termin: gegen Ende der Ausbildung. |
-| d) | Fach 4: Berufliche Situationen, die kommunikative Fähigkeiten erfordern | Modell 3 + 1: branchenspezifische mündliche Prüfung. Dauer: 30 Minuten. Termin: gegen Ende der Ausbildung. |
+| b) \* | … | … |
+| c) \* | … | … |
+| d) \* | … | … |
 
-###### § 24 Zulassung zu Fach 3 und Fach 4 der betrieblichen Abschlussprüfungen
+<sup>2</sup> Die Fachnote Berufspraxis schriftlich entspricht der halben oder ganzen Note der branchenspezifischen schriftlichen Prüfung. \*
 
-<sup>1</sup> Zu Fach 3 und Fach 4 der betrieblichen Abschlussprüfungen wird zugelassen, wer die Leistungsnachweise für Fach 1 und Fach 2 erbracht hat.
+<sup>3</sup> Die Fachnote Berufspraxis mündlich entspricht der halben oder ganzen Note der branchenspezifischen mündlichen Prüfung, die in Form eines Fachgesprächs und/oder eines Rollenspiels absolviert wird. \*
+
+<sup>4</sup> Die Gesamtnote der betrieblichen Prüfung resultiert aus dem auf eine Dezimalstelle gerundeten Durchschnitt aus der Erfahrungsnote und den beiden Fachnoten entsprechend ihrer Gewichtung. \*
+
+###### § 24 \* …
 
 ###### § 25 Bewertung der betrieblichen Abschlussprüfungen
 
@@ -308,6 +318,10 @@ beschliesst:
 
 <sup>2</sup> Lernende, die vor dem letzten Semester repetieren müssen, holen in ihrem Repetitionsjahr die Erfordernisse der neuen WMS nach und schliessen nach dem neuen Recht ab.
 
+###### § 35 \* Übergangsbestimmung für Lernende, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben
+
+<sup>1</sup> Für Lernende, die ihre Berufsmaturitätsausbildung an der Wirtschaftsmittelschule vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht.
+
 Schlussbestimmung
 
 Diese Verordnung ist zu publizieren. Sie wird rückwirkend auf Beginn des Schuljahres 2011/12 am 15. August 2011 wirksam.[^3] Auf den gleichen Zeitpunkt werden die Verordnung über die Diplomprüfung an der Handelsmittelschule Basel (Prüfungsverordnung HMS) vom 5. Februar 2002, die Verordnung für die kaufmännische Berufsmaturität an der Handelsmittelschule Basel (Prüfungsverordnung HMS/BM) vom 5. Februar 2002 und die Verordnung über die Zeugnisse und die Promotionen und Remotionen für die Kantonale Handelsschule Basel vom 26. April 1966 aufgehoben.
@@ -320,13 +334,79 @@ KB 29.12.2011
 |---|---|---|---|---|
 | 20.12.2011 | 15.08.2011 | Erlass | Erstfassung | KB 29.12.2011 |
 | 11.09.2012 | 16.09.2012 | § 15 Abs. 1, lit. h) | geändert | - |
+| 01.12.2015 | 17.08.2015 | § 6 Abs. 2 | eingefügt | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 9 Abs. 1, lit. a), 4) | aufgehoben | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 9 Abs. 1, lit. a), 8) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 9 Abs. 1, lit. b), 5) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 9 Abs. 1, lit. b), 7) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 9 Abs. 1, lit. b), 8) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 9 Abs. 1, lit. b), 9) | eingefügt | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 10 Abs. 1 | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 10 Abs. 2 | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 11 Abs. 1 | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 11 Abs. 2 | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. a) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. b) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. d) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. e) | aufgehoben | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. f) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. g) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. h) | aufgehoben | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. i) | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. j) | eingefügt | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. k) | eingefügt | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 15 Abs. 1, lit. l) | eingefügt | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 23 | Titel geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 23 Abs. 1 | geändert | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 23 Abs. 1, Tabelle, "a)" | aufgehoben | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 23 Abs. 1, Tabelle, "b)" | aufgehoben | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 23 Abs. 1, Tabelle, "c)" | aufgehoben | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 23 Abs. 1, Tabelle, "d)" | aufgehoben | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 23 Abs. 2 | eingefügt | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 23 Abs. 3 | eingefügt | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 23 Abs. 4 | eingefügt | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 24 | aufgehoben | KB 05.12.2015 |
+| 01.12.2015 | 17.08.2015 | § 35 | eingefügt | KB 05.12.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.12.2011 | 15.08.2011 | Erstfassung | KB 29.12.2011 |
+| § 6 Abs. 2 | 01.12.2015 | 17.08.2015 | eingefügt | KB 05.12.2015 |
+| § 9 Abs. 1, lit. a), 4) | 01.12.2015 | 17.08.2015 | aufgehoben | KB 05.12.2015 |
+| § 9 Abs. 1, lit. a), 8) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 9 Abs. 1, lit. b), 5) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 9 Abs. 1, lit. b), 7) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 9 Abs. 1, lit. b), 8) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 9 Abs. 1, lit. b), 9) | 01.12.2015 | 17.08.2015 | eingefügt | KB 05.12.2015 |
+| § 10 Abs. 1 | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 10 Abs. 2 | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 11 Abs. 1 | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 11 Abs. 2 | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 15 Abs. 1, lit. a) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 15 Abs. 1, lit. b) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 15 Abs. 1, lit. d) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 15 Abs. 1, lit. e) | 01.12.2015 | 17.08.2015 | aufgehoben | KB 05.12.2015 |
+| § 15 Abs. 1, lit. f) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 15 Abs. 1, lit. g) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
 | § 15 Abs. 1, lit. h) | 11.09.2012 | 16.09.2012 | geändert | - |
+| § 15 Abs. 1, lit. h) | 01.12.2015 | 17.08.2015 | aufgehoben | KB 05.12.2015 |
+| § 15 Abs. 1, lit. i) | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 15 Abs. 1, lit. j) | 01.12.2015 | 17.08.2015 | eingefügt | KB 05.12.2015 |
+| § 15 Abs. 1, lit. k) | 01.12.2015 | 17.08.2015 | eingefügt | KB 05.12.2015 |
+| § 15 Abs. 1, lit. l) | 01.12.2015 | 17.08.2015 | eingefügt | KB 05.12.2015 |
+| § 23 | 01.12.2015 | 17.08.2015 | Titel geändert | KB 05.12.2015 |
+| § 23 Abs. 1 | 01.12.2015 | 17.08.2015 | geändert | KB 05.12.2015 |
+| § 23 Abs. 1, Tabelle, "a)" | 01.12.2015 | 17.08.2015 | aufgehoben | KB 05.12.2015 |
+| § 23 Abs. 1, Tabelle, "b)" | 01.12.2015 | 17.08.2015 | aufgehoben | KB 05.12.2015 |
+| § 23 Abs. 1, Tabelle, "c)" | 01.12.2015 | 17.08.2015 | aufgehoben | KB 05.12.2015 |
+| § 23 Abs. 1, Tabelle, "d)" | 01.12.2015 | 17.08.2015 | aufgehoben | KB 05.12.2015 |
+| § 23 Abs. 2 | 01.12.2015 | 17.08.2015 | eingefügt | KB 05.12.2015 |
+| § 23 Abs. 3 | 01.12.2015 | 17.08.2015 | eingefügt | KB 05.12.2015 |
+| § 23 Abs. 4 | 01.12.2015 | 17.08.2015 | eingefügt | KB 05.12.2015 |
+| § 24 | 01.12.2015 | 17.08.2015 | aufgehoben | KB 05.12.2015 |
+| § 35 | 01.12.2015 | 17.08.2015 | eingefügt | KB 05.12.2015 |
 
 [^1]: SG 420.200.
 [^2]: SG 410.100.
