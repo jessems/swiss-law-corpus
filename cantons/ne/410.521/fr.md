@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "410.521"
-title: "Arrêté définissant les modalités d'appréciation du travail des élèves et les critères de promotion dans les années 5, 6 et 7 de la scolarité obligatoire"
+title: "Arrêté définissant les modalités d'appréciation du travail des élèves et les critères de promotion dans les années 6 et 7 de la scolarité obligatoire"
 lang: "fr"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/60708/fr"
+version: "2015-08-17"
+source: "https://www.lexfind.ch/tolv/60710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11490"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ février
 
 Arrêté
 définissant les modalités d'appréciation du travail des
-élèves et les critères de promotion dans les années 5, 6 et
-7 de la scolarité obligatoire1)
+élèves et les critères de promotion dans les années 6 et 7
+de la scolarité obligatoire1)
 
-Etat au
-18 août 2014
+Etat en
+août 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation scolaire, du 28 mars 19842);
@@ -42,24 +42,14 @@ Dispositions générales
 But
 
 Article premier7) Le présent arrêté définit les modalités de promotion dans
-les années 5, 6 et 7 de la scolarité obligatoire.
-
-Champ
-d'application
-
+les années 6 et 7 de la scolarité obligatoire.
 Art. 28)
 
-CHAPITRE 2
-Appréciation du travail scolaire
-Evaluation
-sommative
-
-Art. 3 1Les résultats du travail des élèves font l’objet de codes sous forme de
-lettres ou de commentaires.
 1)
 
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015
+2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
+2015-2016
 o
 FO 2005 N 15
 2)
@@ -74,13 +64,21 @@ RSN 410.311
 RSN 410.312
 7)
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015
+2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
+2015-2016
 8)
 Abrogé par A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire 20142015
 
 1
 
 410.521
+CHAPITRE 2
+Appréciation du travail scolaire
+Evaluation
+sommative
+
+Art. 3 1Les résultats du travail des élèves font l’objet de codes sous forme de
+lettres ou de commentaires.
 2
 
 Les codes A, B, C et D ont les significations suivantes:
@@ -113,24 +111,24 @@ allemand (en 6e et en 7e).
 
 2
 
-En 5e, l'allemand fait l'objet d'un commentaire.
+En 7e, l'anglais fait l'objet d'un commentaire.
 
 3
 
-En 7e, l'anglais fait l'objet d'un commentaire.
+Abrogé.
 
 Epreuves
 cantonales
 
-Art. 510) En fin d’année scolaire, le Département de l’éducation et de la famille
-(ci-après: le département) organise des épreuves de référence pour les élèves
-des années 5 à 7 qui servent à mesurer l'acquisition des objectifs du
-programme.
+Art. 510) En fin d’année scolaire, le Département de l’éducation et de la
+famille11) (ci-après: le département) organise des épreuves de référence pour
+les élèves de 6e et de 7e années qui servent à mesurer l'acquisition des
+objectifs du programme.
 
 Bulletin
 d'informations
 
-Art. 611) 1Un bulletin d’informations destiné à renseigner les parents est remis
+Art. 612) 1Un bulletin d’informations destiné à renseigner les parents est remis
 à tous les élèves à mi-novembre, à fin janvier et à fin avril.
 2
 
@@ -145,31 +143,20 @@ entre les enseignants et les parents.
 
 Une rubrique est ouverte à l’élève et à ses parents.
 
-5
-
-A la fin de l’année scolaire, le bulletin d’informations devient la propriété des
-parents.
-Carnet scolaire
-
-Art. 712) 1Un carnet scolaire qui couvre notamment les années 5, 6 et 7 de la
-scolarité obligatoire est remis à l’élève à la fin de chaque année scolaire.
-2
-
-Il donne des informations globales sous forme de codes et de commentaires.
-
 9)
 
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015
+2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
+2015-2016
 10)
+Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
+2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
+2015-2016
+11)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
-(FO 2013 N° 31), avec effet au 1 août 2013. Teneur selon A du 21 mai 2014 (FO 2014 N°
-21) avec effet au début de l'année scolaire 2014-2015
-11)
-Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015
+(FO 2013 N° 31), avec effet au 1 août 2013.
 12)
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
 2014-2015
@@ -177,6 +164,18 @@ Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année 
 2
 
 410.521
+5
+
+A la fin de l’année scolaire, le bulletin d’informations devient la propriété des
+parents.
+Carnet scolaire
+
+Art. 713) 1Un carnet scolaire qui couvre notamment les années 6 et 7 de la
+scolarité obligatoire est remis à l’élève à la fin de chaque année scolaire.
+2
+
+Il donne des informations globales sous forme de codes et de commentaires.
+
 3
 
 Abrogé.
@@ -206,14 +205,14 @@ rencontrées par leur enfant.
 
 CHAPITRE 3
 Passage et promotion des élèves
-Art. 1013)
+Art. 1014)
 e
 
 Passage de 6 en
 e
 7
 
-Art. 1114) 1Au terme de la 6e année, le passage en 7e année est automatique.
+Art. 1115) 1Au terme de la 6e année, le passage en 7e année est automatique.
 En 6e année, les codes qui expriment l’évaluation sommative n’ont qu’une
 valeur indicative.
 2
@@ -224,56 +223,57 @@ Normes de
 promotion au
 terme des cycles
 
-Art. 1215) 1La promotion de 5e en 6e année est soumise à l’obtention du code
-A, B ou C dans six disciplines au moins parmi les sept disciplines évaluées par
-un code. Le code D en français ou en mathématiques entraîne la nonpromotion.
+Art. 1216) 1La promotion de 7e en 8e année est soumise à l’obtention du code
+A, B ou C dans sept disciplines au moins parmi les huit disciplines évaluées
+par un code. Le code D en français ou en mathématiques entraîne la nonpromotion.
 2
-
-La promotion de 7e en 8e année est soumise à l’obtention du code A, B ou C
-dans sept disciplines au moins parmi les huit disciplines évaluées par un code.
-Le code D en français ou en mathématiques entraîne la non-promotion.
-3
 
 Sont réservés les cas particuliers.
 
-Dérogations
-
-Art. 1316)
-
-1
+3
 
 Abrogé.
 
-2
-
-En cours de cycle, lorsque les circonstances le justifient, une décision de
-répétition du degré peut être prononcée au terme d’une année scolaire qui ne
-clôt pas un cycle.
-3
-
-Lorsque des circonstances particulières l’exigent, un retour dans l'année
-scolaire qui précède peut être effectué durant l'année scolaire.
-
 13)
 
-Abrogé par A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire 20142015
-14)
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015
+2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
+2015-2016
+14)
+Abrogé par A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire 20142015
 15)
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
 2014-2015
 16)
 Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
-2014-2015
+2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
+2015-2016
 
 3
 
 410.521
-4
+Dérogations
+
+Art. 1317)
+répétée.
+
+1
+
+Lorsque les circonstances le justifient, l'année scolaire peut être
+
+2
+
+Lorsque des circonstances particulières l’exigent, un retour dans l'année
+scolaire qui précède peut être effectué durant l'année scolaire.
+3
 
 Les décisions, sur préavis du maître de classe, sont de la compétence de
 l'autorité scolaire compétente.
+4
+
+L’accord du maître de classe, des représentants légaux et de l’autorité
+scolaire communale ou intercommunale compétente est nécessaire dans les
+cas prévus aux alinéas 1 et 2.
 5
 
 L’accord de toutes les parties (enseignants, parents, autorités scolaires
@@ -297,10 +297,10 @@ Le présent arrêté entre en vigueur au début de l’année scolaire 2005-
 2
 
 Il abroge l’arrêté définissant les modalités d’appréciation du travail scolaire et
-les critères de promotion dans l’enseignement primaire, du 28 août 200217).
+les critères de promotion dans l’enseignement primaire, du 28 août 200218).
 Exécution
 
-Art. 1518) Le département est chargé de l’application du présent arrêté.
+Art. 1519) Le département est chargé de l’application du présent arrêté.
 
 Publication
 
@@ -308,9 +308,13 @@ Art. 16 Le présent arrêté sera publié dans la Feuille officielle et inséré
 Recueil de la législation neuchâteloise.
 
 17)
+
+Teneur selon A du 21 mai 2014 (FO 2014 N° 21) avec effet au début de l'année scolaire
+2014-2015 et A du 6 juillet 2015 (FO 2015 N° 27) avec effet au début de l'année scolaire
+2015-2016
 18)
+FO 2002 N° 65
+19)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 4
-
-FO 2002 N° 65
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
