@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.1"
 title: "Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans"
 lang: "de"
-version: "2014-03-24"
-source: "https://zh.odat.ch/cc/701.1-097.html"
+version: "2015-08-24"
+source: "https://zh.odat.ch/cc/701.1-084.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23051"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,16 +18,12 @@ Der Richtplan wird weder in der Offiziellen Gesetzessammlung (OS) noch in der Lo
 
 Er kann eingesehen werden unter www.richtplan.zh.ch.
 
-Fundstellen in der Offiziellen Gesetzessammlung:
+Fundstelle in der Offiziellen Gesetzessammlung:
 
 OS 69, 209
 
-und
-
-OS 69, 210
-
 Änderungen:
 
-| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4 Verkehr, Groberschliessungsstrasse für öffentliche Bauten und Anlagen sowie Glattalbahn und Kapitel 6 öffentliche Bauten und Anlagen, Gebietsplanung Nationaler Innovationspark, Hubstandort Dübendorf sowie Heliport mit Bundesbasis, Wangen-Brüttisellen) vom 29. Juni 2015 | OS 72, 181 |
-|---|---|
-| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 6.3 öffentliche Bauten und Anlagen – Bildung und Forschung, Eintrag Universität Zürich-Zentrum, Ersatzneubau Plattenstrasse 14–22) vom 24. August 2015 | OS 72, 182 |
+Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4.7.1 «Flughafen Zürich») vom 24. März 2014
+
+OS 69, 210
