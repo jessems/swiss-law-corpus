@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordonnance de l'OFROU du 22 mai 2008 concernant l'ordonnance sur le contrôle de la circulation routière (OOCCR-OFROU)"
 short: "OOCCR-OFROU"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20140101-fr-pdf-a.pdf"
+version: "2015-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20150825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20150825-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la circulation routière
 741.013.1
 
 (OOCCR-OFROU)
-du 22 mai 2008 (Etat le 1er janvier 2014)
+du 22 mai 2008 (Etat le 25 août 2015)
 
 L’Office fédéral des routes (OFROU),
 en accord avec la Direction générale des douanes, l’Institut fédéral de métrologie1
@@ -530,9 +530,9 @@ urines en utilisant à cet effet le rapport prévu à l’annexe 2.
 caments contient en outre un mandat destiné à mesurer l’alcoolémie lorsque
 l’individu est soupçonné d’avoir consommé non seulement des stupéfiants ou des
 médicaments, mais aussi de l’alcool.
-3 L’autorité doit transmettre au laboratoire toutes les données et informations requi-
+3 L’autorité doit transmettre au laboratoire toutes les données et informations re-
 
-ses, notamment le rapport d’un éventuel examen médical réalisé conformément à
+quises, notamment le rapport d’un éventuel examen médical réalisé conformément à
 l’annexe 3.
 4 Le laboratoire doit informer sans délai l’autorité mandante lorsqu’il constate des
 
@@ -586,9 +586,9 @@ Conservation d’échantillons et d’enregistrements
 
 a.
 
-conserver, pendant au moins un an ou sur ordre de l’autorité d’enquête jusqu’à la fin de la procédure, les échantillons de sang et d’urine qui subsistent
-après les analyses, dans leur récipient d’origine, dans un congélateur à une
-température de moins 18 degrés Celsius ou inférieure;
+conserver, pendant au moins un an ou sur ordre de l’autorité d’enquête
+jusqu’à la fin de la procédure, les échantillons de sang et d’urine qui subsistent après les analyses, dans leur récipient d’origine, dans un congélateur à
+une température de moins 18 degrés Celsius ou inférieure;
 
 b.
 
@@ -1014,17 +1014,15 @@ du tronçon. Distance variable.
 
 6
 
-*
-
-La marge de sécurité est définie en km/h pour les vitesses inférieures ou égales
+* La marge de sécurité est définie en km/h pour les vitesses inférieures ou égales
 à 100 km/h et en pour cent pour les vitesses supérieures à 100 km/h.
 
 24
 
+14
+
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis
 le 1er janv. 2014 (RO 2013 4675).
-
-14
 
 741.013.1
 
@@ -1033,11 +1031,10 @@ Contrôle de la circulation routière. O de l’OFROU
 Annexe 225
 (art. 22, al. 1, et 26, al. 1)
 
-Rapport lorsqu’une personne est suspectée d’incapacité
-de conduire (notamment de consommation d’alcool, de
-stupéfiants ou de médicaments, ou de surmenage) et
-confirmation du mandat de procéder à un prélèvement de
-sang ou d’urine
+Rapport lorsqu’une personne est suspectée d’incapacité de
+conduire (notamment de consommation d’alcool, de stupéfiants
+ou de médicaments, ou de surmenage) et confirmation du
+mandat de procéder à un prélèvement de sang ou d’urine
 1
 
 Identité
@@ -1116,9 +1113,9 @@ de
 Fin de la consommation
 d’alcool
 
-Mise à jour selon le ch. I de l’O de l’OFROU du 7 nov. 2011 (RO 2011 5645) et le
-ch. II al. 2 de l’O de l’OFROU du 3 déc. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4675).
+Mise à jour selon le ch. I de l’O de l’OFROU du 7 nov. 2011 (RO 2011 5645). le ch. II
+al. 2 de l’O de l’OFROU du 3 déc. 2013 (RO 2013 4675) et l’erratum du 25 août 2015
+(RO 2015 2885).
 
 15
 
@@ -1136,13 +1133,18 @@ ultérieure d’alcool
 Déclarations de l’intéressé(e) quant au sommeil
 A dormi pour la dernière fois le
 
-7
-
 Date
 
 de
 
 à
+
+6
+
+Déclarations de l’intéressé(e) quant à la dernière ingestion d’aliments
+(type, quantité, heure)
+
+7
 
 Observations faites sur l’intéressé(e)
 (symptômes d’alcoolémie, déficiences, etc.)
@@ -1198,13 +1200,6 @@ La reconnaissance de la valeur inférieure mesurée constitue une preuve aux
 conséquences juridiques. La constatation du taux d’alcool dans le sang
 entraîne l’introduction d’une procédure administrative (retrait du permis de
 conduire, avertissement ou interdiction de circuler) et pénale (amende).
-Remarque:
-Le soussigné reconnaît la valeur inférieure de la mesure de l’air expiré, pour
-autant que le résultat soit:
-a. de 0,50 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé conduisait un
-véhicule automobile;
-b. de 0,50 ‰ ou plus, mais de moins de 1,10 ‰, si l’intéressé conduisait un
-véhicule non motorisé ou un cyclomoteur;
 
 16
 
@@ -1212,6 +1207,13 @@ véhicule non motorisé ou un cyclomoteur;
 
 Contrôle de la circulation routière. O de l’OFROU
 
+Remarque:
+Le soussigné reconnaît la valeur inférieure de la mesure de l’air expiré, pour
+autant que le résultat soit:
+a. de 0,50 ‰ ou plus, mais de moins de 0,80 ‰, si l’intéressé conduisait un
+véhicule automobile;
+b. de 0,50 ‰ ou plus, mais de moins de 1,10 ‰, si l’intéressé conduisait un
+véhicule non motorisé ou un cyclomoteur;
 c. de 0,10 ‰ ou plus, mais de moins de 0,50 ‰, si l’intéressé est soumis à
 l’interdiction de conduire sous l’influence de l’alcool au sens de l’art. 2a,
 al. 1, de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière26.
@@ -1275,10 +1277,21 @@ négatif
 Benzodiazépine
 Barbituriques
 Date:
-13
+
+26
 
 Signature de la personne chargée du procès-verbal
 (autorité de contrôle) :
+
+RS 741.11
+
+17
+
+741.013.1
+
+13
+
+Circulation routière
 
 Confirmation/délivrance du mandat pour le prélèvement et l’analyse du
 sang/des urines concernant:
@@ -1289,17 +1302,7 @@ Le médecin a été chargé par … de procéder à un prélèvement de sang/
 de récolter un échantillon d’urine, conformément à l’art. 12 de l’ordonnance
 du 28 mars 2007 sur le contrôle de la circulation routière (OCCR).
 
-26
-
-RS 741.11
-
-17
-
-741.013.1
-
 14
-
-Circulation routière
 
 Analyse supplémentaire par le laboratoire reconnu par l’OFROU
 S’agissant de la capacité de conduire, il convient de faire analyser les substances suivantes:
@@ -1634,8 +1637,9 @@ calme
 
 hésitante
 
-fatiguée / apathi- ralentie
-que
+fatiguée / apathique
+
+ralentie
 
 active
 
@@ -1643,13 +1647,13 @@ détachée
 
 agressive
 
+désapprobatrice
+
 excitée/irritée
 
 larmoyante
 
 volubile
-
-désapprobatrice
 
 Humeur
 normale
@@ -1966,8 +1970,8 @@ Contrôle de la circulation routière. O de l’OFROU
 Annexe 5
 (art. 36)
 
-Rapport d’inspection pour le contrôle du transport routier
-de marchandises dangereuses
+Rapport d’inspection pour le contrôle du transport routier de
+marchandises dangereuses
 1.
 2.
 3.

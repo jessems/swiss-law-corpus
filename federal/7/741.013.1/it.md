@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordinanza dell'USTRA del 22 maggio 2008 concernente l'ordinanza sul controllo della circolazione stradale (OOCCS-USTRA)"
 short: "OOCCS-USTR"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20140101-it-pdf-a.pdf"
+version: "2015-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20150825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20150825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della circolazione stradale
 741.013.1
 
 (OOCCS-USTRA)
-del 22 maggio 2008 (Stato 1° gennaio 2014)
+del 22 maggio 2008 (Stato 25 agosto 2015)
 
 L’Ufficio federale delle strade (USTRA),
 d’intesa con la Direzione generale delle dogane, l’Istituto federale di metrologia1 e
@@ -804,6 +804,13 @@ Controllo delle merci pericolose: rapporto di controllo e certificato
 7 e 40 del rapporto di controllo nell’allegato 5 e riportare eventuali contestazioni
 attestate.
 
+Capitolo 8: Notifiche dei Cantoni
+Art. 37
+
+Termine per le notifiche all’USTRA
+
+1 I Cantoni trasmettono alla banca dati centrale dell’USTRA (art. 47 cpv. 1 OCCS):
+
 17
 
 12
@@ -813,13 +820,6 @@ RS 741.11
 Controllo della circolazione stradale. O dell’USTRA
 
 741.013.1
-
-Capitolo 8: Notifiche dei Cantoni
-Art. 37
-
-Termine per le notifiche all’USTRA
-
-1 I Cantoni trasmettono alla banca dati centrale dell’USTRA (art. 47 cpv. 1 OCCS):
 
 a.
 
@@ -920,7 +920,7 @@ del tratto.
 Valore medio su tutta la lun- –
 ghezza del tratto di misurazione. Distanza variabile, maggiore alla fine rispetto all’inizio
 della misurazione.
-Valore medio su tutta la lun- 5
+Valore medio su tutta la lun- 15
 ghezza del tratto di misurazione o finestra di misurazione in
 linea per stabilire il percorso
 più rapido su tutta la lunghezza
@@ -967,17 +967,16 @@ Valore medio su tutta la lunghezza del tratto di misurazione. Distanza variabile
 
 6
 
-*
-
-In caso di velocità rilevata inferiore o uguale a 100 km/h, la deduzione del margine di
-sicurezza è effettuata in km/h; in caso di velocità rilevata superiore a 100 km/h la deduzione del margine di sicurezza è effettuata in percentuale.
+* In caso di velocità rilevata inferiore o uguale a 100 km/h, la deduzione del margine di
+sicurezza è effettuata in km/h; in caso di velocità rilevata superiore a 100 km/h la deduzione
+del margine di sicurezza è effettuata in percentuale.
 
 23
 
+14
+
 Nuovo testo giusta il n. II cpv. 1 dell’O dell’USTRA del 3 dic. 2013, in vigore dal
 1° gen. 2014 (RU 2013 4675).
-
-14
 
 741.013.1
 
@@ -1064,7 +1063,8 @@ medicamenti)
 24
 
 Aggiornato dal n. II dell’O dell’USTRA del 7 nov. 2011 (RU 2011 5645) e dal n.
-II cpv. 2 dell’O dell’USTRA del 3 dic. 2013, in vigore dal 1° gen. 2014 (RU 2013 4675).
+II cpv. 2 dell’O dell’USTRA del 3 dic. 2013 (RU 2013 4675). La correzione del
+25 ago. 2015 concerne solo il testo francese (RU 2015 2885).
 
 15
 
@@ -1171,9 +1171,10 @@ Controllo della circolazione stradale. O dell’USTRA
 
 b. se tali valori sono pari o superiori allo 0,50 ‰ ma inferiori all’1,10 ‰, se
 era alla guida di un veicolo senza motore o di un ciclomotore;
-c. se tali valori sono pari o superiori allo 0,10 ‰ ma inferiori allo 0,50 ‰, se è
-soggetto al divieto di guidare sotto l’influsso dell’alcol di cui all’articolo 2a
-capoverso 1 dell’ordinanza del 13 novembre 196225 sulle norme della circolazione stradale.
+c. se tali valori sono pari o superiori allo 0,10 ‰ ma inferiori allo 0,50 ‰, se
+è soggetto al divieto di guidare sotto l’influsso dell’alcol di cui all’articolo
+2a capoverso 1 dell’ordinanza del 13 novembre 196225 sulle norme della
+circolazione stradale.
 
 11
 
@@ -1600,8 +1601,9 @@ imprecisa
 balbettante
 
 Comprensione verbale
-nessun problema
+problematica, motivo:
 
+nessun problema
 14
 
 euforico
@@ -1621,14 +1623,13 @@ normale
 
 incerta
 
-problematica, motivo:
-
 Cooperazione
 buona
 
 controvoglia
 
 rifiutata
+
 21
 
 741.013.1
@@ -1721,15 +1722,6 @@ c)
 d)
  Autobus7
 
-e)
-f)
-g)
-
- Autocarri e trattori a sella
-pesanti oltre 12 t
- Semirimorchi4
- Autoarticolato6
-
 7.
 
 Impresa di trasporto/Indirizzo:
@@ -1742,25 +1734,33 @@ Numero della licenza di trasporto:
 
 Nazionalità:
 
+e)
+f)
+g)
+
+ Autocarri e trattori a sella
+pesanti oltre 12 t
+ Semirimorchi4
+ Autoarticolato6
+
 9.
 
 Conducente:
 
 1
 
-Gli «autocarri» sono autoveicoli pesanti (oltre 3,50 t) per il trasporto di cose
-(classi N2 o N3).
+Gli «autocarri» sono autoveicoli pesanti (oltre 3,50 t) per il trasporto di cose (classi N2 o
+N3).
 I «trattori a sella pesanti» sono autoveicoli costruiti per trainare semirimorchi con un peso
 garantito superiore a 3,50 t (classi N2 e N3).
 I «rimorchi» sono veicoli senza dispositivo di propulsione proprio, costruiti per essere
-trainati da altri veicoli, ai quali sono accoppiati in modo snodato mediante un idoneo
-dispositivo di agganciamento (i carrelli di sostegno non sono considerati rimorchi). I
+trainati da altri veicoli, ai quali sono accoppiati in modo snodato mediante un idoneo dispositivo di agganciamento (i carrelli di sostegno non sono considerati rimorchi). I
 «rimorchi per il trasporto di cose» sono rimorchi muniti di ponte di carico, di cisterne o di
 altri spazi destinati al trasporto di cose. Essi sono suddivisi nelle classi seguenti:
-a. «classe O1» Rimorchi con un peso garantito di al massimo 0,75 t;
-b. ««classe O2» Rimorchi con un peso garantito di oltre 0,75 t fino al massimo 3,50 t;
-c. «classe O3» Rimorchi con un peso garantito di oltre 3,50 t fino al massimo 10 t;
-d. «classe O4» Rimorchi con un peso garantito di oltre 10 t.
+«classe O1» Rimorchi con un peso garantito di al massimo 0,75 t;
+««classe O2» Rimorchi con un peso garantito di oltre 0,75 t fino al massimo 3,50 t;
+«classe O3» Rimorchi con un peso garantito di oltre 3,50 t fino al massimo 10 t;
+«classe O4» Rimorchi con un peso garantito di oltre 10 t.
 I «semirimorchi» sono rimorchi agganciati a un veicolo a motore (trattore a sella) in
 modo tale che poggiano parzialmente su quest’ultimo. Una parte essenziale del peso del
 rimorchio e del suo carico grava sul veicolo trattore
@@ -1772,8 +1772,11 @@ sedere, compreso quello del conducente (classe M2 oltre 3,50 t o M3).
 2
 3
 
+a.
+b.
+c.
+d.
 4
-
 5
 6
 7

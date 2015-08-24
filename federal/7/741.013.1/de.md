@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Verordnung des ASTRA vom 22. Mai 2008 zur Strassenverkehrskontrollverordnung (VSKV-ASTRA)"
 short: "VSKV-ASTRA"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20140101-de-pdf-a.pdf"
+version: "2015-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20150825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20150825-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,10 @@ zur Strassenverkehrskontrollverordnung
 741.013.1
 
 (VSKV-ASTRA)
-vom 22. Mai 2008 (Stand am 1. Januar 2014)
+vom 22. Mai 2008 (Stand am 25. August 2015)
 
 Das Bundesamt für Strassen (ASTRA),
-im Einvernehmen mit der Oberzolldirektion, dem Eidgenössischen Institut für
-Metrologie1 und dem Bundesamt für Verkehr,
+im Einvernehmen mit der Oberzolldirektion, dem Eidgenössischen Institut für Metrologie1 und dem Bundesamt für Verkehr,
 gestützt auf die Artikel 4 Absatz 5, 9 Absätze 2 und 3, 11 Absatz 3, 13 Absatz 3,
 15 Absatz 1, 18, 24 Absatz 4, 26 Absatz 5, 44 Absatz 2 sowie 45 Absatz 3
 der Strassenverkehrskontrollverordnung vom 28. März 20072 (SKV),
@@ -53,15 +52,6 @@ b.
 
 durch die zuständige Behörde zur Durchführung der Kontroll- und Auswertungstätigkeiten ermächtigt sein.
 
-Art. 3
-
-Messverfahren und Messsysteme
-
-1 Die
-
-Anforderungen an Messverfahren, Messsysteme und Zusatzgeräte, die im
-Rahmen von Strassenverkehrskontrollen für die amtliche Feststellung von Sachverhalten verwendet werden, das Inverkehrbringen solcher Systeme und Geräte sowie
-
 AS 2008 2447
 1
 Ausdruck gemäss Ziff. I der V des ASTRA vom 26. Nov. 2012, in Kraft seit 1. Jan. 2013
@@ -72,8 +62,16 @@ SR 741.013
 1
 
 741.013.1
+Art. 3
 
 Strassenverkehr
+
+Messverfahren und Messsysteme
+
+1 Die
+
+Anforderungen an Messverfahren, Messsysteme und Zusatzgeräte, die im
+Rahmen von Strassenverkehrskontrollen für die amtliche Feststellung von Sachverhalten verwendet werden, das Inverkehrbringen solcher Systeme und Geräte sowie
 
 die Kontrolle nach dem Inverkehrbringen richten sich nach der Messmittelverordnung vom 15. Februar 20063 sowie nach allfälligen messmittelspezifischen Verordnungen.
 2 Wer ein Messsystem verwendet, muss sicherstellen, dass es den rechtlichen Anfor-
@@ -120,10 +118,18 @@ Messarten zu wählen:
 
 2
 
+SR 941.210
+Aufgehoben durch Ziff. I der V des ASTRA vom 7. Nov. 2011, mit Wirkung seit 1.
+Jan. 2012 (AS 2011 5645).
+SR 741.03
+
+Strassenverkehrskontrollverordnung. V des ASTRA
+
+741.013.1
+
 a.
 
-Messungen mit stationären Messsystemen, die durch eine Messperson
-beaufsichtigt werden;
+Messungen mit stationären Messsystemen, die durch eine Messperson beaufsichtigt werden;
 
 b.
 
@@ -132,23 +138,9 @@ Messungen mit stationären Messsystemen, die autonom betrieben werden;
 c.
 
 mobile Messungen:
-
-SR 941.210
-Aufgehoben durch Ziff. I der V des ASTRA vom 7. Nov. 2011, mit Wirkung seit 1. Jan.
-2012 (AS 2011 5645).
-SR 741.03
-
-Strassenverkehrskontrollverordnung. V des ASTRA
-
-1.
-2.
-
-741.013.1
-
-aus einem mit einem Messsystem ausgerüsteten Fahrzeug oder einem
+1. aus einem mit einem Messsystem ausgerüsteten Fahrzeug oder einem
 Helikopter (Moving-Geschwindigkeitsmessung), oder
-durch Nachfahren und Ermittlung der Geschwindigkeit durch einen
-Geschwindigkeitsvergleich zwischen den beiden Fahrzeugen (Nachfahrkontrolle);
+2. durch Nachfahren und Ermittlung der Geschwindigkeit durch einen Geschwindigkeitsvergleich zwischen den beiden Fahrzeugen (Nachfahrkontrolle);
 
 d.
 
@@ -200,17 +192,19 @@ bei stationären Radarmessungen in Kurven:
 
 d.
 
-bei mobilen Messungen nach Artikel 6 Buchstabe c Ziffer 1 mit Radar
-(Moving-Radar):
-1. 7 km/h bei einem Messwert bis 100 km/h,
-2. 8 km/h bei einem Messwert von 101–150 km/h,
-3. 9 km/h bei einem Messwert ab 151 km/h;
-
+bei mobilen Messungen nach Artikel 6 Buchstabe c Ziffer 1 mit Radar (Moving-Radar):
 3
 
 741.013.1
+1.
+2.
+3.
 
 Strassenverkehr
+
+7 km/h bei einem Messwert bis 100 km/h,
+8 km/h bei einem Messwert von 101–150 km/h,
+9 km/h bei einem Messwert ab 151 km/h;
 
 e.
 
@@ -247,19 +241,13 @@ bei Geschwindigkeitsermittlungen auf der Basis eines zugelassenen Abstandsmessve
 2 Bei
 
 Aufzeichnungen von Fahrt- und Restwegschreibern sowie Datenaufzeichnungsgeräten sind von der aufgezeichneten Geschwindigkeit abzuziehen:
-a.
 
 6
 7
 8
 9
-10
 
 4
-
-10 km/h bei analogen Fahrtschreibern (Art. 100 Abs. 1 Bst. b der V vom
-19. Juni 199510 über die technischen Anforderungen an Strassenfahrzeuge,
-VTS) und bei analogen Restwegschreibern;
 
 Fassung gemäss Ziff. I der V des ASTRA vom 3. Dez. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4675).
@@ -269,11 +257,16 @@ Eingefügt durch Ziff. I der V des ASTRA vom 3. Dez. 2013, in Kraft seit 1. Jan.
 (AS 2013 4675).
 Eingefügt durch Ziff. I der V des ASTRA vom 3. Dez. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4675).
-SR 741.41
 
 Strassenverkehrskontrollverordnung. V des ASTRA
 
 741.013.1
+
+a.
+
+10 km/h bei analogen Fahrtschreibern (Art. 100 Abs. 1 Bst. b der V vom
+19. Juni 199510 über die technischen Anforderungen an Strassenfahrzeuge,
+VTS) und bei analogen Restwegschreibern;
 
 b.
 
@@ -315,6 +308,9 @@ handlungen gegen das Haltegebot durch Lichtsignale.
 Art. 11
 Die für die Kontrolle der Arbeits-, Lenk- und Ruhezeit verwendete Kontrollsoftware
 muss mindestens folgenden Anforderungen genügen:
+
+10
+
 a.
 
 Auslesen der Daten aus der Fahrerkarte ohne digitalen Fahrtschreiber;
@@ -335,6 +331,13 @@ manuelles Erfassen von Daten;
 e.
 
 Auswerten der nationalen und internationalen Arbeits-, Lenk- und Ruhezeitvorschriften;
+SR 741.41
+
+5
+
+741.013.1
+
+Strassenverkehr
 
 f.
 
@@ -344,12 +347,6 @@ g.
 
 Auswerten der Daten aus dem Fahrtschreiber, den Einlageblättern und den
 Fahrerkarten;
-
-5
-
-741.013.1
-
-Strassenverkehr
 
 h.
 
@@ -404,14 +401,17 @@ Messwert;
 
 c.
 
-bei Geräten mit einer Digitalanzeige der angezeigte Messwert abzüglich
-einen halben Teilungswert.
+bei Geräten mit einer Digitalanzeige der angezeigte Messwert abzüglich einen halben Teilungswert.
 
 2 Wo ein bestimmtes Gewicht nicht unterschritten werden darf, ist ein Sicherheits-
 
 wert von 3 Prozent zu den ermittelten Achslasten beziehungsweise Betriebsgewichten dazuzuzählen. Als ermittelter Wert gilt dabei:
 
 6
+
+Strassenverkehrskontrollverordnung. V des ASTRA
+
+741.013.1
 
 a.
 
@@ -423,14 +423,9 @@ b.
 bei einer Zeigerstellung auf einem Teilstrich der diesem entsprechende
 Messwert;
 
-Strassenverkehrskontrollverordnung. V des ASTRA
-
 c.
 
-741.013.1
-
-bei Geräten mit einer Digitalanzeige der angezeigte Messwert zuzüglich
-einen halben Teilungswert.
+bei Geräten mit einer Digitalanzeige der angezeigte Messwert zuzüglich einen halben Teilungswert.
 
 5. Kapitel: Kontrolle der Fahrzeugabmessungen mit Profilmessanlagen
 Art. 15
@@ -471,7 +466,6 @@ Sicherheitsabzug
 
 Von den Messwerten bei Messungen mit Atemalkoholtestgeräten dürfen keine
 Abzüge vorgenommen werden.
-
 11
 12
 
@@ -513,8 +507,7 @@ konsumiert hat.
 4 Das
 
 Laboratorium muss die beauftragende Behörde unverzüglich informieren,
-wenn es im Zusammenhang mit den eingegangenen Proben und Unterlagen
-Unstimmigkeiten feststellt oder wenn es den Auftrag nicht erfüllen kann.
+wenn es im Zusammenhang mit den eingegangenen Proben und Unterlagen Unstimmigkeiten feststellt oder wenn es den Auftrag nicht erfüllen kann.
 Art. 23
 
 Dokumentationspflicht
@@ -906,8 +899,8 @@ Messstrecke oder mitlaufendes
 Messfenster zur Ermittlung
 der schnellsten Fahrstrecke
 innerhalb der gesamten Messstrecke.
-15
 Mittelwert über gesamte
+15
 Freie
 Nachfahrt Messstrecke. Abstand variabel,
 am Schluss grösser als zu
@@ -1053,32 +1046,32 @@ Was/wie viel?
 
 43
 
-Angaben der Person zu allfälligem Nachtrunk
-
-5
-
-Angaben der Person zum Schlaf
-Letztmals geschlafen am
-
 23
-
-Datum
 
 Trink-Ende bei Alkohol
 
-von
+Angaben der Person zu allfälligem Nachtrunk
 
-bis
-
-Bereinigt gemäss Ziff. II der V des ASTRA vom 7. Nov. 2011 (AS 2011 5645) und
-Ziff. II Abs. 2 der V des ASTRA vom vom 3. Dez. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4675).
+Bereinigt gemäss Ziff. II der V des ASTRA vom 7. Nov. 2011 (AS 2011 5645),
+Ziff. II Abs. 2 der V des ASTRA vom 3. Dez. 2013 (AS 2013 4675) und der am
+25. Aug. 2015 veröffentlichten Berichtigung in französischer Sprache (AS 2015 2885).
 
 15
 
 741.013.1
 
+5
+
 Strassenverkehr
+
+Angaben der Person zum Schlaf
+Letztmals geschlafen am
+
+Datum
+
+von
+
+bis
 
 6
 
@@ -1145,29 +1138,31 @@ a. bei Werten von 0,50 ‰ und mehr, aber weniger als 0,80 ‰, wenn sie ein
 Motorfahrzeug geführt hat;
 b. bei Werten von 0,50 ‰ und mehr, aber weniger als 1,10 ‰, wenn sie ein
 motorloses Fahrzeug oder ein Motorfahrrad geführt hat;
-c. bei Werten von 0,10 ‰ und mehr, aber weniger als 0,50 ‰, wenn sie dem
-Verbot nach Artikel 2a Absatz 1 der Verkehrsregelnverordnung vom
+c. bei Werten von 0,10 ‰ und mehr, aber weniger als 0,50 ‰, wenn sie
+dem Verbot nach Artikel 2a Absatz 1 der Verkehrsregelnverordnung vom
 13. November 196224, unter Alkoholeinfluss zu fahren, untersteht.
-Atem-Alkoholmessung
-anerkannt
 24
 
 16
 
 SR 741.11
 
-ja
-
-nein
-
 741.013.1
 
 Strassenverkehrskontrollverordnung. V des ASTRA
 
-Ort, Datum:
 11
 
+Atem-Alkoholmessung
+anerkannt
+
+ja
+
+Ort, Datum:
+
 Unterschrift:
+
+nein
 
 Betäubungsmittelvortest
 nein
@@ -1348,10 +1343,10 @@ nein
 ja, welche?
 
 Konsumgewohnheiten:
-ja
-
 Methadonprogramm:
 51
+
+ja
 
 nein
 
@@ -1418,11 +1413,9 @@ Angaben der Person zu Art, Menge, Zeit der letzten Nahrungsaufnahme
 Unterschrift der Hilfsperson:
 
 8
-
-Untersuchungsbefunde
-
 81
 
+Untersuchungsbefunde
 Orientierung (zeitlich, örtlich):
 erhalten
 
@@ -1436,8 +1429,6 @@ Haut:
 frische Einstiche
 
 83
-
-20
 
 gerötet
 
@@ -1471,11 +1462,7 @@ ja; Symptome:
 Augen:
 Ungestörte Folgebewegung
 
-ja
-
 nein
-
-Drehnystagmus
 
 ja
 
@@ -1504,6 +1491,12 @@ unauffällig
 gerötet
 
 glänzend
+
+Drehnystagmus
+
+20
+
+ja
 
 741.013.1
 
@@ -1624,17 +1617,18 @@ verweigert
 
 Gesamtbeurteilung
 Eine Beeinträchtigung ist aufgrund der erhobenen Befunde
-nicht merkbar
-
-leicht
-
-ausgeprägt
 
 21
 
 741.013.1
 
+nicht merkbar
+
 Strassenverkehr
+
+leicht
+
+ausgeprägt
 
 16
 
@@ -1646,9 +1640,10 @@ Auftraggeber/in (Kontrollbehörde/Untersuchungsrichter/in)
 
 18
 
+Dauer der Untersuchung
+
 19
 
-Dauer der Untersuchung
 Von:
 
 Bis:
@@ -1909,8 +1904,8 @@ Amtl. Ausweis:
 8. Absender, Anschrift, Verladeort:1, 2
 9. Empfänger, Anschrift, Entladeort:1, 2
 10. Gesamtmenge Gefahrgut je Beförderungseinheit (in Tonnen):
- Ja
 11. Freigrenze nach ADR 1.1.3.6 überschritten
+ Ja
 12. Verkehrsträger
  in loser Schüttung
  Versandstück
@@ -1924,10 +1919,10 @@ Amtl. Ausweis:
 Dokumente an Bord
  kontrolliert  OBV  Anzeige  nicht anwendbar
 13. Beförderungspapier:
-14. Schriftliche Weisungen:
  kontrolliert  OBV  Anzeige  nicht anwendbar
- Anzeige  nicht anwendbar
+14. Schriftliche Weisungen:
 15. Bilaterale/multilaterale Verein-  kontrolliert
+ Anzeige  nicht anwendbar
 barung, nationale Genehmigung:
  kontrolliert
  Anzeige  nicht anwendbar
@@ -1938,8 +1933,8 @@ Fahrzeug:
 Fahrer/in:
 Beförderung
 18. Gut zur Beförderung zugelassen:  kontrolliert
- kontrolliert
 19. Fahrzeug zur Beförderung
+ kontrolliert
 zugelassen:
 20. Gut zugelassen als lose
  kontrolliert
@@ -1947,20 +1942,19 @@ Schüttung, im Versandstück, im
 Tank:
 21. Zusammenladeverbot:
  kontrolliert
- kontrolliert
 22. Beladen/Ladungssicherung3:
+ kontrolliert
  kontrolliert
 23. Austreten von Gütern oder
 Beschädigung des Versandstücks3:
-24. Versandstück/Tank
  kontrolliert
+24. Versandstück/Tank
 geprüft/codiert2, 3:
 25. UN-Nr. und Gefahrzettel am
  kontrolliert
 Versandstück:
- kontrolliert
 26. Grosszettel (Placards) auf
-Tank/Fahrzeug:
+ kontrolliert
 
  Anzeige  nicht anwendbar
  Anzeige  nicht anwendbar
@@ -1975,7 +1969,7 @@ Tank/Fahrzeug:
 25
 
 741.013.1
-
+Tank/Fahrzeug:
 27. Kennzeichnung Beförderungseinheit (orangefarbene
 Tafel/erwärmter Zustand):
 
@@ -1988,12 +1982,12 @@ Ausrüstung
  Anzeige  nicht anwendbar
 28. Sonstige Ausrüstung
 (Teil 8 ADR):
-29. Zusatzausrüstung gemäss
  kontrolliert
  Anzeige  nicht anwendbar
+29. Zusatzausrüstung gemäss
 Sondervorschrift:
- Anzeige  nicht anwendbar
 30. Ausrüstung gemäss schriftlichen  kontrolliert
+ Anzeige  nicht anwendbar
 Weisungen:
 31. Feuerlöscher:
  kontrolliert  OBV  Anzeige  nicht anwendbar
