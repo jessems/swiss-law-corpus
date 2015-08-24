@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150807/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150807-fr-pdf-a.pdf"
+version: "2015-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150825-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 7 août 2015)
+du 16 mai 2007 (Etat le 25 août 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -219,15 +219,13 @@ Catégorie
 
 Texte législatif de l’UE
 
-1. artiodactyles,
-périssodactyles (sans
-équidés) et proboscidiens
-vivants; viandes fraîches
-provenant d’artiodactyles,
-de périssodactyles,
-d’équidés et de
-proboscidiens; abeilles
-et bourdons
+1. artiodactyles, périssodactyles (sans équidés) et
+proboscidiens vivants;
+viandes fraîches provenant
+d’artiodactyles, de
+périssodactyles, d’équidés et
+de proboscidiens; abeilles et
+bourdons
 
 Règlement (UE) no 206/2010 de la Commission du
 12 mars 2010 établissant des listes des pays tiers, territoires ou
@@ -242,14 +240,14 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision d’exécution
-2013/429/UE, JO L 217 du 13.8.2013, p. 37.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1356, JO L 209 du 6.8.2015, p. 5.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution (UE)
-2015/1338, JO L 206 du 1.8.2015, p. 69.
+modifiée en dernier lieu par la décision d’exécution
+2015/1338/UE, JO L 206 du 1.8.2015, p. 69.
 
 20
 
@@ -271,9 +269,9 @@ du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du 17 déc. 201
 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du
 17 fév. 2015 (RO 2015 633), du 26 fév. 2015 (RO 2015 725), du 13 mars 2015
 (RO 2015 931), du 13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO 2015 1141), du
-22 avr. 2015 (RO 2015 1211), du 18 juin 2015 (RO 2015 2069), du 8 juil. 2015
-(RO 2015 2405), du 29 juil. 2015 (RO 2015 2637), du 31 juil. 2015 (RO 2015 2703) et du
-5 août 2015, en vigueur depuis le 7 août 2015 (RO 2015 2707).
+22 avr. 2015 (RO 2015 1211), du 8 juil. 2015 (RO 2015 2405), du 31 juil. 2015
+(RO 2015 2703), du 5 août 2015 (RO 2015 2707) et du 20 août 2015, en vigueur depuis le
+25 août 2015 (RO 2015 2911).
 
 O sur les contrôles OITE
 
@@ -288,24 +286,22 @@ Décision 2007/777/CE de la Commission du
 29 novembre 2007 établissant les conditions sanitaires et de
 police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
-d’estomacs, vessies et boyaux traités destinés à la
-consommation humaine en provenance de pays tiers et
-abrogeant la décision 2005/432/CE, JO L 312 du 30.11.2007,
-p. 49;
+d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
+décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par la décision d’exécution (UE)
-2015/911, JO L 148 du 13.6.2015, p. 25.
+2015/1353, JO L 208 du 5.8.2015, p. 36.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision d’exécution
-2013/429/UE, JO L 217 du 13.8.2013, p. 37.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1356, JO L 209 du 6.8.2015, p. 5.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution (UE)
-2015/1338, JO L 206 du 1.8.2015, p. 69.
+modifiée en dernier lieu par la décision d’exécution
+2015/1338/UE, JO L 206 du 1.8.2015, p. 69.
 
 3. équidés; sperme, ovules et
 embryons de l’espèce équine
@@ -323,28 +319,22 @@ modifiée en dernier lieu par la décision d’exécution (UE)
 jour; œufs à couver; œufs
 exempts de microorganismes pathogènes
 spécifiés; viandes, viandes
-hachées et séparées
-mécaniquement de volailles,
+hachées et séparées mécaniquement de volailles,
 y compris viandes de ratites
-et de gibier à plumes
-sauvage, œufs et
-ovoproduits
+et de gibier à plumes sauvage, œufs et ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
-établissant une liste des pays tiers, territoires, zones ou
-compartiments en provenance desquels les volailles et les
-produits de volailles peuvent être importés dans la
-Communauté et transiter par celle-ci ainsi que les règles en
-matière de certification vétérinaire, JO L 226 du 23.8.2008,
-p. 1;
+établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
+volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
+vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/1220, JO L 197 du 25.7.2015, p. 1.
+2015/1363, JO L 210 du 7.8.2015, p. 24.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par la décision d’exécution (UE)
-2015/1338, JO L 206 du 1.8.2015, p. 69.
+modifiée en dernier lieu par la décision d’exécution
+2015/1338/UE, JO L 206 du 1.8.2015, p. 69.
 
 5. embryons d’animaux de
 l’espèce bovine
@@ -490,8 +480,8 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision d’exécution
-2013/429/UE, JO L 217 du 13.8.2013, p. 37.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1356, JO L 209 du 6.8.2015, p. 5.
 
 7
 
@@ -831,18 +821,22 @@ modifiée en dernier lieu par la décision d’exécution
 jour; œufs à couver; œufs
 exempts de microorganismes pathogènes
 spécifiés; viandes, viandes
-hachées et séparées mécaniquement de volailles,
+hachées et séparées
+mécaniquement de volailles,
 y compris viandes de ratites
-et de gibier à plumes sauvage, œufs et ovoproduits
+et de gibier à plumes
+sauvage, œufs et
+ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou
 compartiments en provenance desquels les volailles et les
-produits de volailles peuvent être importés dans la Communauté
-et transiter par celle-ci ainsi que les règles en matière de
-certification vétérinaire, JO L 226 du 23.8.2008, p. 1;
+produits de volailles peuvent être importés dans la
+Communauté et transiter par celle-ci ainsi que les règles en
+matière de certification vétérinaire, JO L 226 du 23.8.2008,
+p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/1220, JO L 197 du 25.7.2015, p. 1.
+2015/1363, JO L 210 du 7.8.2015, p. 24.
 
 8. embryons d’animaux de
 l’espèce bovine
@@ -986,7 +980,7 @@ consommation humaine en provenance de pays tiers et
 abrogeant la décision 2005/432/CE, JO L 312 du 30.11.2007,
 p. 49;
 modifiée en dernier lieu par la décision d’exécution (UE)
-2015/911, JO L 148 du 13.6.2015, p. 25.
+2015/1353, JO L 208 du 5.8.2015, p. 36.
 
 17. préparations de viandes
 
@@ -1046,19 +1040,22 @@ enveloppes à saucisses
 
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention, le
-contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
+contrôle et l’éradication de certaines encéphalopathies
+spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
 modifié en dernier lieu par le règlement (UE) 2015/1162,
 JO L 188 du 16.7.2015, p. 3.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
-établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
+établissant les conditions sanitaires et la certification
+vétérinaire requises à l’importation de boyaux d’animaux en
+provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
 modifiée en dernier lieu par la décision 2004/414/CE, JO L 151
 du 30.4.2004, p. 65.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par la décision d’exécution
-2013/429/UE, JO L 217 du 13.8.2013, p. 37.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1356, JO L 209 du 6.8.2015, p. 5.
 
 21. sous-produits animaux
 
