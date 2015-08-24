@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-08-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150807/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150807-it-pdf-a.pdf"
+version: "2015-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 7 agosto 2015)
+del 16 maggio 2007 (Stato 25 agosto 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -225,8 +225,10 @@ equidae; api e bombi
 
 Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
-loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
-certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
+loro parti autorizzati a introdurre nell’Unione europea
+determinati animali e carni fresche e che definisce le
+condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
+pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
 2015/604, GU L 100 del 17.4.2015, pag. 60.
 Decisione 2007/453/CE della Commissione, del
@@ -234,8 +236,8 @@ Decisione 2007/453/CE della Commissione, del
 alla BSE di uno Stato membro, di un paese terzo o di una delle
 loro regioni sulla base del loro rischio di BSE, GU L 172 del
 30.6.2007, pag. 84;
-modificata da ultimo dalla decisione di esecuzione
-2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1356, GU L 209 del 6.8.2015, pag. 5.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -262,10 +264,9 @@ lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 
 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9
 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015
 633), del 26 feb. 2015 (RU 2015 725), del 13 mar. 2015 (RU 2015 931), del 13 apr. 2015
-(RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211), del
-18 giu. 2015 (RU 2015 2069), dell’8 lug. 2015 (RU 2015 2405), del 29 lug. 2015 (RU
-2015 2637), del 31 lug. 2015, in vigore dal 4 ago. 2015 (RU 2015 2703) e del 5 ago.
-2015, in vigore dal 7 ago. 2015 (RU 2015 2707).
+(RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211),
+dell’8 lug. 2015 (RU 2015 2405), , del 31 lug. 2015 (RU 2015 2703), del 5 ago. 2015
+(RU 2015 2707) e del 20 ago. 2015, in vigore dal 25 ago. 2015 (RU 2015 2911).
 
 916.443.106
 
@@ -280,20 +281,21 @@ stomaci, vesciche e intestini
 trattati destinati al consumo
 umano
 
-Decisione 2007/777/CE della Commissione del 29 novembre 2007, che definisce le condizioni sanitarie e di polizia
-sanitaria nonché i modelli dei certificati per le importazioni da
-paesi terzi di prodotti a base di carne e stomaci, vesciche e
-intestini trattati destinati al consumo umano e abroga la
-decisione 2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
+Decisione 2007/777/CE della Commissione del
+29 novembre 2007, che definisce le condizioni sanitarie e di
+polizia sanitaria nonché i modelli dei certificati per le importazioni da paesi terzi di prodotti a base di carne e stomaci,
+vesciche e intestini trattati destinati al consumo umano e
+abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
+pag. 49;
 modificata da ultimo dalla decisione di esecuzione (UE)
-2015/911, GU L 148 del 13.6.2015, pag. 25.
+2015/1353, GU L 208 del 5.8.2015, pag. 36.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
 loro regioni sulla base del loro rischio di BSE, GU L 172 del
 30.6.2007, pag. 84;
-modificata da ultimo dalla decisione di esecuzione
-2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1356, GU L 209 del 6.8.2015, pag. 5.
 Decisione 2011/163/UE della Commissione, del 16 marzo
 2011, relativa all’approvazione dei piani presentati da paesi
 terzi a norma dell’articolo 29 della direttiva 96/23/CE del
@@ -324,12 +326,11 @@ ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
-territori, zone o compartimenti da cui sono consentiti le
-importazioni e il transito nella Comunità di pollame e prodotti
-a base di pollame e che definisce le condizioni di certificazione
+territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base
+di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/1220, GU L 197 del 25.7.2015, pag. 1.
+2015/1363, GU L 210 del 7.8.2015, pag. 24.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -477,13 +478,13 @@ del Consiglio recante norme sanitarie relative ai sottoprodotti
 di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto
 riguarda taluni campioni e articoli non sottoposti a controlli
 veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1;
-modificato in ultimo dal regolamento (UE) 2015/9,
-GU L 3 del 7.1.2015, pag. 10.
+modificato in ultimo dal regolamento (UE) 2015/9, GU L 3 del
+7.1.2015, pag. 10.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una
-delle loro regioni sulla base del loro rischio di BSE, GU L 172
-del 30.6.2007, pag. 84;
+alla BSE di uno Stato membro, di un paese terzo o di una delle
+loro regioni sulla base del loro rischio di BSE, GU L 172 del
+30.6.2007, pag. 84;
 
 7
 
@@ -495,8 +496,8 @@ Produzione agricola
 
 Testo normativo dell’UE
 
-modificata in ultimo dalla decisione di esecuzione
-2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1356, GU L 209 del 6.8.2015, pag. 5.
 14. latte e prodotti a base
 di latte
 
@@ -839,7 +840,7 @@ importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/1220, GU L 197 del 25.7.2015, pag. 1.
+2015/1363, GU L 210 del 7.8.2015, pag. 24.
 
 8. embrioni di bovini
 
@@ -983,7 +984,7 @@ stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312 del
 30.11.2007, pag. 49;
 modificata da ultimo dalla decisione di esecuzione (UE)
-2015/911, GU L 148 del 13.6.2015, pag. 25.
+2015/1353, GU L 208 del 5.8.2015, pag. 36.
 
 17. preparazioni di carni
 
@@ -1055,8 +1056,8 @@ Decisione 2007/453/CE della Commissione, del
 alla BSE di uno Stato membro, di un paese terzo o di una delle
 loro regioni sulla base del loro rischio di BSE, GU L 172 del
 30.6.2007, pag. 84;
-modificata da ultimo dalla decisione di esecuzione
-2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1356, GU L 209 del 6.8.2015, pag. 5.
 
 15
 
