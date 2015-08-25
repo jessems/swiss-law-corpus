@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177159/fr"
+version: "2015-08-26"
+source: "https://www.lexfind.ch/tolv/177160/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -375,8 +375,8 @@ recours à des bâches, à des filets, ou à l’arrosage.
 
 Art. 41 Lunettes
 1 Le port de lunettes de protection est obligatoire lors de tous travaux dangereux pour les yeux, notamment taille de pierre,
-
 soudure, nettoyage mécanique des plateaux.(19)
+
 2 L’entreprise doit fournir les lunettes en bon état, en exiger le port effectif et le contrôler le plus souvent possible.
 Art. 42 Masque
 Le port d’un masque approprié fourni par l’entreprise est obligatoire lors de tout travail malsain tel que sablage, peinture au
@@ -435,8 +435,8 @@ Art. 49 Généralités
 
 2 Les échelles verticales et les échelles de corde ou de câbles sont interdites, de même que les cordes à nœuds. Les échelles
 ne peuvent être utilisées comme poste de travail que dans des circonstances où le niveau de risque est faible et où les
-
 autres moyens de protection ne peuvent être utilisés.(21)
+
 3 Les échelles de lattes ou de planches clouées sont interdites, sauf si elles sont appuyées sur toute leur longueur (échelles
 
 de couvreur) et fortement amarrées.
@@ -448,8 +448,8 @@ niveau desservi de 1 m(10) au moins ou être prolongées par un montant de même
 
 Art. 50 Echelles d’échafaudage
 1 Les échelles d’accès aux ponts d’un échafaudage doivent chevaucher et un palier de protection doit être aménagé à
-chaque étage.
 
+chaque étage.
 2 Les échelles inclinées, fixées latéralement à un échafaudage, sont assimilées aux échelles chevauchées. Elles doivent être
 
 supportées par un dispositif solide, fixées à chaque perche ou montant de l’échafaudage et munies d’un garde-corps du côté
@@ -2037,10 +2037,9 @@ du 25 novembre 1987, doivent être observées.
 
 Chapitre IX Contrôles et sanctions
 Art. 330 Inspection
-1 Le personnel assermenté des départements de l’aménagement, du logement et de l’énergie(28) et de la sécurité et de
-
-l’économie(28) a le droit d’inspecter en tout temps les chantiers et de constater et signaler les infractions au présent
-règlement.(17)
+1 Le personnel assermenté du département de l’aménagement, du logement et de l’énergie, du département de la sécurité
+et de l’économie et du département de l’environnement, des transports et de l’agriculture a le droit d’inspecter en tout
+temps les chantiers et de constater et signaler les infractions au présent règlement.(29)
 Saisie
 
 2 Il a le droit de saisir tout objet afin d’assurer la mise hors service de machines ou de choses défectueuses ou dangereuses.
@@ -2310,3 +2309,9 @@ a. : 43/4, section 6 du chap. II, 76-91, paragraphes 1-2 de la section 2 du chap
 15.05.2014
 
 15.05.2014
+
+29. n.t. : 330/1
+
+19.08.2015
+
+26.08.2015
