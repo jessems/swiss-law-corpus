@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 05.01"
 title: "Règlement d’exécution de la loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175432/fr"
+version: "2015-08-26"
+source: "https://www.lexfind.ch/tolv/175433/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31423"
 format: "pdf"
 ---
@@ -88,9 +88,9 @@ LE CONSEIL D’ÉTAT
 Arrête:
 La loi ci-dessus doit être publiée dans la Feuille d’avis officielle.
 Le délai de référendum expire le ................
-Art. 9 Décisions fédérales
-Les décisions du Tribunal fédéral ou du Conseil fédéral entraînant la suspension, l’annulation ou la remise en vigueur d’un texte déjà publié dans la Feuille d’avis officielle y sont
-également mentionnées.
+Art. 9 (10) Décisions judiciaires
+Les décisions de la chambre constitutionnelle de la Cour de justice, du Tribunal fédéral ou du Conseil fédéral entraînant la suspension, l'annulation ou la remise en vigueur d'un texte
+déjà publié dans la Feuille d'avis officielle, ou d'une partie de celui-ci, y sont également mentionnées.
 Art. 10 Promulgation
 Le Conseil d’Etat promulgue les lois constitutionnelles et les lois (1) au moyen d’un arrêté publié lui-même à la suite du texte et ainsi conçu :
 LE CONSEIL D’ÉTAT,
@@ -98,8 +98,8 @@ vu l’expiration du délai de référendum;
 ou
 vu l’acceptation par le Conseil général, en date du .............. de la loi constitutionnelle (ou de la loi) ci-dessus;
 ou
-vu l’urgence;
 
+vu l’urgence;
 et
 (en cas de non-publication du texte vu son étendue)
 vu l’article 13, alinéa 3, de la loi du 8 décembre 1956 sur la forme, la publication et la promulgation des actes officiels,
@@ -182,6 +182,7 @@ Entrée en vigueur
 21.12.2011
 03.09.2012
 15.05.2014
+19.08.2015
 
 06.05.1960
 25.05.1989
@@ -192,6 +193,7 @@ Entrée en vigueur
 29.12.2011
 03.09.2012
 15.05.2014
+26.08.2015
 
 Modifications :
 1. n.t. : 6/a-b, 8 phr. 1, 10 phr. 1, 10 in fine
@@ -203,3 +205,4 @@ Modifications :
 7. n.t. : 5, 16, 17, 18, 19
 8. n.t. : rectification selon 7C/1, B 2 05 (13)
 9. n.t. : rectification selon 7C/1, B 2 05 (13)
+10. n.t. : 9
