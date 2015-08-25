@@ -4,8 +4,8 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Convenzione del Consiglio d'Europa del 25 ottobre 2007 sulla protezione dei minori contro lo sfruttamento e l'abuso sessuali"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20140701-it-pdf-a.pdf"
+version: "2015-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20150826/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20150826-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 27 settembre 20132
 Strumento di ratifica depositato dalla Svizzera il 18 marzo 2014
 Entrata in vigore per la Svizzera il 1° luglio 2014
 
-(Stato 1° luglio 2014)
+(Stato 26 agosto 2015)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati firmatari della presente
 Convenzione,
@@ -49,8 +49,7 @@ esseri umani (STCE n. 197);
 
 RU 2014 1165; FF 2012 6761
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 DF del 27 set. 2013 (RU 2014 1159).
 
@@ -77,11 +76,11 @@ posizione della vittima nel procedimento penale (2001/220/GAI) e la decisione qu
 tenuti in debito conto gli altri importanti strumenti giuridici e programmi internazionali in materia, in particolare la dichiarazione e il programma d’azione di Stoccolma
 adottati in occasione del primo Congresso mondiale contro lo sfruttamento sessuale
 dei bambini a fini commerciali (27–31.08.1996), l’impegno globale di Yokohama
-adottato in occasione del secondo Congresso mondiale contro lo sfruttamento sessuale dei bambini a fini commerciali (17–20.12.2001), l’impegno e il piano d’azione di
-Budapest adottati in occasione della conferenza preparatoria al secondo Congresso
-(20–21.11.2001), la risoluzione S-27/2 dell’Assemblea generale delle Nazioni Unite
-«Un mondo a misura di bambino» e il programma triennale «Costruire un’Europa
-per e con i bambini» adottato a seguito del Vertice di Varsavia e lanciato in occasione della Conferenza di Monaco (4–5.4.2006);
+adottato in occasione del secondo Congresso mondiale contro lo sfruttamento sessuale dei bambini a fini commerciali (17–20.12.2001), l’impegno e il piano d’azione
+di Budapest adottati in occasione della conferenza preparatoria al secondo Congresso (20–21.11.2001), la risoluzione S-27/2 dell’Assemblea generale delle Nazioni
+Unite «Un mondo a misura di bambino» e il programma triennale «Costruire
+un’Europa per e con i bambini» adottato a seguito del Vertice di Varsavia e lanciato
+in occasione della Conferenza di Monaco (4–5.4.2006);
 determinati a concorrere efficacemente al comune obiettivo di proteggere i minori
 dallo sfruttamento e dall’abuso sessuali, quali che ne siano gli autori, e a fornire
 assistenza alle vittime;
@@ -1267,30 +1266,36 @@ Comunità europea e a ogni altro Stato invitato ad aderire alla presente Convenz
 Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
 Conv. del Consiglio d’Europa
 
-Campo d’applicazione il 7 aprile 2014
+Campo d’applicazione il 26 agosto 20159
 Stati partecipanti
 
 Ratifica
 
 Albania
+Andorra*
 Austria*
 Belgio*
 Bosnia ed Erzegovina*
 Bulgaria*
+Cipro
 Croazia
 Danimarca*
 Finlandia
 Francia*
+Georgia*
 Grecia
 Islanda
 Italia
+Lettonia*
 Lituania
 Lussemburgo
 Macedonia
 Malta
 Moldova
+Monaco*
 Montenegro*
 Paesi Bassi*
+Polonia*
 Portogallo
 Romania
 Russia*
@@ -1300,28 +1305,32 @@ Slovenia*
 Spagna*
 Svezia*
 Svizzera*
-Turchia
-Ucraina*
 
 14 aprile
+30 aprile
 25 febbraio
 8 marzo
 14 novembre
 15 dicembre
+12 febbraio
 21 settembre
 18 novembre
 9 giugno
 27 settembre
+23 settembre
 10 marzo
 20 settembre
 3 gennaio
+18 agosto
 9 aprile
 9 settembre
 11 giugno
 6 settembre
 12 marzo
+7 ottobre
 29 novembre
 1° marzo
+20 febbraio
 23 agosto
 17 maggio
 9 agosto
@@ -1331,32 +1340,36 @@ Ucraina*
 5 agosto
 28 giugno
 18 marzo
-7 dicembre
-27 giugno
 
-*
+9
 
 Entrata in vigore
 
 2009
+2014
 2011
 2013
 2012
 2011
+2015
 2011
 2009
 2011
 2010
+2014
 2009
 2012
 2013
+2014
 2013
 2011
 2012
 2010
 2012
+2014
 2010
 2010
+2015
 2012
 2011
 2013
@@ -1366,11 +1379,11 @@ Entrata in vigore
 2010
 2013
 2014
-2011
-2012
 
 1° luglio
 2010
+1° agosto
+2014
 1° giugno
 2011
 1° luglio
@@ -1379,17 +1392,21 @@ Entrata in vigore
 2012
 1° aprile
 2012
+1° giugno
+2015
 1° gennaio 2012
 1° luglio
 2010
 1° ottobre
 2011
 1° gennaio 2011
+1° gennaio 2015
 1° luglio
 2010
 1° gennaio 2013
 1° maggio
 2013
+1° dicembre 2014
 1° agosto
 2013
 1° gennaio 2012
@@ -1398,10 +1415,13 @@ Entrata in vigore
 1° gennaio 2011
 1° luglio
 2012
+1° febbraio 2015
 1° marzo
 2011
 1° luglio
 2010
+1° giugno
+2015
 1° dicembre 2012
 1° settembre 2011
 1° dicembre 2013
@@ -1414,23 +1434,45 @@ Entrata in vigore
 2013
 1° luglio
 2014
-1° aprile
-2012
-1° dicembre 2012
 
-Riserve e dichiarazioni (le dichiarazioni di tutte le Parti concernenti le autorità competenti
-per la registrazione e la conservazione di dati secondo l’art. 37 par. 1 non sono indicate
-con * nel campo d’applicazione).
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+RU 2014 1165 e 2015 3123
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 23
 
 0.311.40
 
 Repressione di taluni reati
+
+Stati partecipanti
+
+Ratifica
+
+Turchia
+Ucraina*
+Ungheria
+
+7 dicembre
+27 giugno
+3 agosto
+
+Entrata in vigore
+
+2011
+2012
+2015
+
+1° aprile
+2012
+1° dicembre 2012
+1° dicembre 2015
+
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera

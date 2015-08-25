@@ -4,8 +4,8 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Convention du Conseil de l'Europe du 25 octobre 2007 sur la protection des enfants contre l'exploitation et les abus sexuels"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20140701-fr-pdf-a.pdf"
+version: "2015-08-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20150826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20150826-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 septembre 20131
 Instrument de ratification déposé par la Suisse le 18 mars 2014
 Entrée en vigueur pour la Suisse le 1er juillet 2014
 
-(Etat le 1er juillet 2014)
+(Etat le 26 août 2015)
 
 Les Etats membres du Conseil de l’Europe et les autres signataires de la présente
 Convention;
@@ -113,12 +113,14 @@ RS 0.822.728.2
 Protection des enfants contre l’exploitation et les abus sexuels.
 Conv. du Conseil de l’Europe
 
-Chapitre I
-Art. 1
-
 0.311.40
 
+Chapitre I
+
 Objet, principe de non-discrimination et définitions
+
+Art. 1
+
 Objet
 
 1) La présente Convention a pour objet:
@@ -141,8 +143,9 @@ Art. 2
 
 Principe de non-discrimination
 
-La mise en œuvre de la présente Convention par les Parties, en particulier le bénéfice des mesures visant à protéger les droits des victimes, doit être assurée sans discrimination aucune, fondée notamment sur le sexe, la race, la couleur, la langue, la
-religion, les opinions politiques ou toutes autres opinions, l’origine nationale ou
+La mise en œuvre de la présente Convention par les Parties, en particulier le bénéfice des mesures visant à protéger les droits des victimes, doit être assurée sans
+discrimination aucune, fondée notamment sur le sexe, la race, la couleur, la langue,
+la religion, les opinions politiques ou toutes autres opinions, l’origine nationale ou
 sociale, l’appartenance à une minorité nationale, la fortune, la naissance, l’orientation sexuelle, l’état de santé, le handicap ou toute autre situation.
 Art. 3
 
@@ -163,10 +166,9 @@ c)
 le terme «victime» désigne tout enfant victime d’exploitation ou d’abus
 sexuels.
 
-Chapitre II
+Chapitre II Mesures préventives
 Art. 4
 
-Mesures préventives
 Principes
 
 Chaque Partie prend les mesures législatives ou autres nécessaires pour prévenir
@@ -180,8 +182,8 @@ Art. 5
 
 Répression de certains délits
 
-Recrutement, formation et sensibilisation des personnes
-travaillant au contact des enfants
+Recrutement, formation et sensibilisation des personnes travaillant
+au contact des enfants
 
 1) Chaque Partie prend les mesures législatives ou autres nécessaires pour promouvoir la sensibilisation à la protection et aux droits de l’enfant des personnes amenées
 à avoir des contacts réguliers avec des enfants dans les secteurs de l’éducation, de la
@@ -232,8 +234,8 @@ Art. 9
 
 0.311.40
 
-Participation des enfants, du secteur privé, des médias
-et de la société civile
+Participation des enfants, du secteur privé, des médias et de la
+société civile
 
 1) Chaque Partie encourage la participation des enfants, selon leur stade de développement, à l’élaboration et à la mise en œuvre des politiques, des programmes
 publics ou autres portant sur la lutte contre l’exploitation et les abus sexuels concernant des enfants.
@@ -242,16 +244,14 @@ les secteurs bancaires et financiers, ainsi que la société civile, à particip
 l’élaboration et à la mise en œuvre des politiques de prévention de l’exploitation et
 des abus sexuels concernant des enfants, et à mettre en œuvre des normes internes à
 travers l’autorégulation ou la corégulation.
-3) Chaque Partie encourage les médias à fournir une information appropriée
-concernant tous les aspects de l’exploitation et des abus sexuels concernant des
-enfants, dans le respect de l’indépendance des médias et de la liberté de la presse.
+3) Chaque Partie encourage les médias à fournir une information appropriée concernant tous les aspects de l’exploitation et des abus sexuels concernant des enfants,
+dans le respect de l’indépendance des médias et de la liberté de la presse.
 4) Chaque Partie encourage le financement, y compris, le cas échéant, par la création de fonds, des projets et programmes pris en charge par la société civile en vue
 de prévenir et de protéger les enfants contre l’exploitation et les abus sexuels.
 
-Chapitre III
+Chapitre III Autorités spécialisées et instances de coordination
 Art. 10
 
-Autorités spécialisées et instances de coordination
 Mesures nationales de coordination et de collaboration
 
 1) Chaque Partie prend les mesures nécessaires pour assurer la coordination au plan
@@ -283,12 +283,11 @@ les abus sexuels concernant des enfants.
 
 0.311.40
 
-Chapitre IV
-Art. 11
-
 Répression de certains délits
 
-Mesures de protection et assistance aux victimes
+Chapitre IV Mesures de protection et assistance aux victimes
+Art. 11
+
 Principes
 
 1) Chaque Partie établit des programmes sociaux efficaces et met en place des
@@ -353,10 +352,9 @@ l’enfant.
 proches de la victime puissent bénéficier, le cas échéant, d’une aide thérapeutique,
 notamment d’un soutien psychologique d’urgence.
 
-Chapitre V
+Chapitre V Programmes ou mesures d’intervention
 Art. 15
 
-Programmes ou mesures d’intervention
 Principes généraux
 
 1) Chaque Partie prévoit ou promeut, conformément à son droit interne, des programmes ou mesures d’intervention efficaces pour les personnes visées à l’art. 16,
@@ -381,14 +379,15 @@ respect des règles qui régissent le principe de la présomption d’innocence.
 condamnées pour avoir commis l’une des infractions établies conformément à la
 présente Convention puissent accéder aux programmes ou mesures mentionnés à
 l’art. 15, par. 1.
-3) Chaque Partie prévoit, conformément à son droit interne, que des programmes ou
-mesures d’intervention soient mis en place ou adaptés pour répondre aux besoins
+
 7
 
 0.311.40
 
 Répression de certains délits
 
+3) Chaque Partie prévoit, conformément à son droit interne, que des programmes ou
+mesures d’intervention soient mis en place ou adaptés pour répondre aux besoins
 liés au développement des enfants qui ont commis des infractions à caractère sexuel,
 y compris ceux en deçà de l’âge de la responsabilité pénale, afin de traiter leurs
 problèmes de comportement sexuel.
@@ -402,10 +401,9 @@ visées à l’art. 16 auxquelles des programmes ou mesures d’intervention son
 auxquelles des programmes ou mesures d’intervention sont proposés puissent les
 refuser et, s’il s’agit de personnes condamnées, qu’elles soient informées des conséquences éventuelles qui pourraient s’attacher à leur refus.
 
-Chapitre VI
+Chapitre VI Droit pénal matériel
 Art. 18
 
-Droit pénal matériel
 Abus sexuels
 
 1) Chaque Partie prend les mesures législatives ou autres nécessaires pour ériger en
@@ -513,8 +511,8 @@ par ceux-ci, avec leur accord et uniquement pour leur usage privé.
 le par. 1.f.
 Art. 21
 
-Infractions se rapportant à la participation d’un enfant
-à des spectacles pornographiques
+Infractions se rapportant à la participation d’un enfant à des
+spectacles pornographiques
 
 1) Chaque Partie prend les mesures législatives ou autres nécessaires pour ériger en
 infraction pénale les comportements intentionnels suivants:
@@ -631,9 +629,8 @@ points d et e du par. 1 ne soit pas subordonné à la condition que la poursuite
 précédée d’une plainte de la victime ou d’une dénonciation de l’Etat du lieu où les
 faits ont été commis.
 7) Chaque Partie prend les mesures législatives ou autres nécessaires pour établir sa
-compétence à l’égard de toute infraction établie conformément à la présente
-Convention, lorsque l’auteur présumé est présent sur son territoire et ne peut être
-extradé vers une autre Partie à raison de sa nationalité.
+compétence à l’égard de toute infraction établie conformément à la présente Convention, lorsque l’auteur présumé est présent sur son territoire et ne peut être extradé
+vers une autre Partie à raison de sa nationalité.
 8) Lorsque plusieurs Parties revendiquent leur compétence à l’égard d’une infraction présumée établie conformément à la présente Convention, les Parties concernées se concertent, lorsque cela est opportun, afin de déterminer la mieux à même
 d’exercer les poursuites.
 9) Sans préjudice des règles générales de droit international, la présente Convention
@@ -650,7 +647,8 @@ Responsabilité des personnes morales
 
 1) Chaque Partie prend les mesures législatives ou autres nécessaires pour que les
 personnes morales puissent être tenues pour responsables des infractions établies
-conformément à la présente Convention, lorsqu’elles sont commises pour leur compte par toute personne physique, agissant soit individuellement, soit en tant que
+conformément à la présente Convention, lorsqu’elles sont commises pour leur
+compte par toute personne physique, agissant soit individuellement, soit en tant que
 membre d’un organe de la personne morale, qui exerce un pouvoir de direction en
 son sein, sur les bases suivantes:
 a)
@@ -776,25 +774,23 @@ g)
 
 l’auteur a déjà été condamné pour des faits de même nature.
 
+13
+
+0.311.40
 Art. 29
+
+Répression de certains délits
 
 Condamnations antérieures
 
 Chaque Partie prend les mesures législatives ou autres nécessaires pour prévoir la
 possibilité de prendre en compte, dans le cadre de l’appréciation de la peine, les
-13
-
-0.311.40
-
-Répression de certains délits
-
 condamnations définitives prononcées dans une autre Partie pour des infractions
 établies conformément à la présente Convention.
 
-Chapitre VII
+Chapitre VII Enquêtes, poursuites et droit procédural
 Art. 30
 
-Enquêtes, poursuites et droit procédural
 Principes
 
 1) Chaque Partie prend les mesures législatives ou autres nécessaires pour que les
@@ -812,8 +808,8 @@ procès équitable et impartial, conformément à l’art. 6 de la Convention de
 5) Chaque Partie prend les mesures législatives ou autres nécessaires pour, conformément aux principes fondamentaux de son droit interne:
 –
 
-garantir des enquêtes et des poursuites efficaces des infractions établies
-conformément à la présente Convention, permettant, s’il y a lieu, la possibilité de mener des enquêtes discrètes;
+garantir des enquêtes et des poursuites efficaces des infractions établies conformément à la présente Convention, permettant, s’il y a lieu, la possibilité
+de mener des enquêtes discrètes;
 
 –
 
@@ -830,27 +826,27 @@ Mesures générales de protection
 1) Chaque Partie prend les mesures législatives ou autres nécessaires pour protéger
 les droits et les intérêts des victimes, notamment en tant que témoins, à tous les
 stades des enquêtes et procédures pénales, en particulier:
+a)
 
 14
 
-a)
-
 en les tenant informées de leurs droits et des services à leur disposition et, à
 moins qu’elles ne souhaitent pas recevoir une telle information, des suites
-données à leur plainte, des chefs d’accusation retenus, du déroulement général de l’enquête ou de la procédure et de leur rôle au sein de celle-ci ainsi
-que de la décision rendue;
-
-b)
-
-en veillant à ce que, au moins dans les cas où il existerait un danger pour les
-victimes et leurs familles, celles-ci puissent être informées, si cela s’avère
+données à leur plainte, des chefs d’accusation retenus, du déroulement géné-
 
 Protection des enfants contre l’exploitation et les abus sexuels.
 Conv. du Conseil de l’Europe
 
 0.311.40
 
+ral de l’enquête ou de la procédure et de leur rôle au sein de celle-ci ainsi
+que de la décision rendue;
+b)
+
+en veillant à ce que, au moins dans les cas où il existerait un danger pour les
+victimes et leurs familles, celles-ci puissent être informées, si cela s’avère
 nécessaire, de toute remise en liberté, temporaire ou définitive, de la personne, poursuivie ou condamnée;
+
 c)
 
 en leur donnant, d’une manière conforme aux règles de procédure du droit
@@ -890,8 +886,14 @@ représentant spécial pour la victime lorsque, en vertu du droit interne, celle
 avoir la qualité de partie à la procédure judiciaire et que les détenteurs des responsabilités parentales se voient privés de la faculté de la représenter dans cette procédure
 à la suite d’un conflit d’intérêts avec elle.
 5) Chaque Partie prévoit, au moyen de mesures législatives ou autres et conformément aux conditions prévues par son droit interne, la possibilité pour des groupes,
-fondations, associations ou organisations gouvernementales ou non gouvernementales d’assister et/ou de soutenir les victimes qui y consentent au cours des procédures
-pénales concernant les infractions établies conformément à la présente Convention.
+fondations, associations ou organisations gouvernementales ou non gouvernementales d’assister et/ou de soutenir les victimes qui y consentent au cours des procédures pénales concernant les infractions établies conformément à la présente Convention.
+
+15
+
+0.311.40
+
+Répression de certains délits
+
 6) Chaque Partie veille à ce que les informations données aux victimes, conformément aux dispositions du présent article, le soient d’une manière adaptée à leur âge
 et à leur degré de maturité et dans une langue qu’elles peuvent comprendre.
 Art. 32
@@ -900,12 +902,6 @@ Mise en œuvre de la procédure
 
 Chaque Partie prend les mesures législatives ou autres nécessaires pour que les
 enquêtes ou les poursuites concernant les infractions établies conformément à la
-15
-
-0.311.40
-
-Répression de certains délits
-
 présente Convention ne soient pas subordonnées à la déclaration ou à l’accusation
 émanant d’une victime et que la procédure puisse se poursuivre même si la victime
 se rétracte.
@@ -934,6 +930,9 @@ Art. 35
 Auditions de l’enfant
 
 1) Chaque Partie prend les mesures législatives ou autres nécessaires pour que:
+
+16
+
 a)
 
 les auditions de l’enfant aient lieu sans retard injustifié après que les faits ont
@@ -957,7 +956,12 @@ e)
 
 le nombre des auditions soit limité au minimum et dans la mesure strictement nécessaire au déroulement de la procédure;
 
+Protection des enfants contre l’exploitation et les abus sexuels.
+Conv. du Conseil de l’Europe
+
 f)
+
+0.311.40
 
 l’enfant puisse être accompagné par son représentant légal ou, le cas
 échéant, par la personne majeure de son choix, sauf décision contraire motivée prise à l’égard de cette personne.
@@ -966,13 +970,6 @@ l’enfant puisse être accompagné par son représentant légal ou, le cas
 auditions de la victime ou, le cas échéant, celles d’un enfant témoin des faits, puissent faire l’objet d’un enregistrement audiovisuel et que cet enregistrement puisse
 être admissible comme moyen de preuve dans la procédure pénale, selon les règles
 prévues par son droit interne.
-16
-
-Protection des enfants contre l’exploitation et les abus sexuels.
-Conv. du Conseil de l’Europe
-
-0.311.40
-
 3) En cas d’incertitude sur l’âge de la victime et lorsqu’il existe des raisons de
 croire qu’elle est un enfant, les mesures prévues aux par. 1 et 2 s’appliquent, dans
 l’attente que son âge soit vérifié et établi.
@@ -997,8 +994,8 @@ par le recours à des technologies de communication appropriées.
 Chapitre VIII Enregistrement et conservation de données
 Art. 37
 
-Enregistrement et conservation des données nationales
-sur les délinquants sexuels condamnés
+Enregistrement et conservation des données nationales sur les
+délinquants sexuels condamnés
 
 1) Aux fins de prévention et de répression des infractions établies conformément à
 la présente Convention, chaque Partie prend les mesures législatives ou autres nécessaires pour enregistrer et conserver, conformément aux dispositions pertinentes
@@ -1010,20 +1007,20 @@ ainsi qu’au profil génétique (ADN) des personnes condamnées pour les infrac
 ratification, d’acceptation, d’approbation ou d’adhésion, communique au Secrétaire
 Général du Conseil de l’Europe les nom et adresse de la seule autorité nationale
 responsable aux fins du par. 1.
-3) Chaque Partie prend les mesures législatives ou autres nécessaires pour que les
-informations visées au par. 1 puissent être transmises à l’autorité compétente d’une
-autre Partie, conformément aux conditions établies par son droit interne et les instruments internationaux pertinents.
 
 17
 
 0.311.40
 
-Chapitre IX
-Art. 38
-
 Répression de certains délits
 
-Coopération internationale
+3) Chaque Partie prend les mesures législatives ou autres nécessaires pour que les
+informations visées au par. 1 puissent être transmises à l’autorité compétente d’une
+autre Partie, conformément aux conditions établies par son droit interne et les instruments internationaux pertinents.
+
+Chapitre IX Coopération internationale
+Art. 38
+
 Principes généraux et mesures de coopération internationale
 
 1) Les Parties coopèrent, conformément aux dispositions de la présente Convention,
@@ -1055,10 +1052,9 @@ l’extradition pour les infractions établies conformément à la présente Con
 l’exploitation et les abus sexuels concernant des enfants dans les programmes
 d’assistance au développement conduits au profit d’Etats tiers.
 
-Chapitre X
+Chapitre X Mécanisme de suivi
 Art. 39
 
-Mécanisme de suivi
 Comité des Parties
 
 1) Le Comité des Parties est composé des représentants des Parties à la Convention.
@@ -1068,7 +1064,14 @@ vigueur de la présente Convention pour le dixième signataire l’ayant ratifi�
 réunira par la suite à la demande d’au moins un tiers des Parties ou du Secrétaire
 Général.
 3) Le Comité des Parties adopte ses propres règles de procédure.
+18
+
+Protection des enfants contre l’exploitation et les abus sexuels.
+Conv. du Conseil de l’Europe
+
 Art. 40
+
+0.311.40
 
 Autres représentants
 
@@ -1076,13 +1079,6 @@ Autres représentants
 l’homme, le Comité européen pour les problèmes criminels (CDPC) ainsi que
 d’autres comités intergouvernementaux pertinents du Conseil de l’Europe désignent
 chacun un représentant auprès du Comité des Parties.
-18
-
-Protection des enfants contre l’exploitation et les abus sexuels.
-Conv. du Conseil de l’Europe
-
-0.311.40
-
 2) Le Comité des Ministres peut inviter d’autres organes du Conseil de l’Europe à
 désigner un représentant au Comité des Parties après avoir consulté ce dernier.
 3) Des représentants de la société civile, et notamment des organisations non gouvernementales, peuvent être admis en tant qu’observateurs au Comité des Parties
@@ -1117,10 +1113,15 @@ l’exercice de ses fonctions découlant du présent article.
 5) Le CDPC est tenu périodiquement au courant des activités prévues aux par. 1, 2
 et 3 du présent article.
 
-Chapitre XI
+19
+
+0.311.40
+
+Répression de certains délits
+
+Chapitre XI Relation avec d’autres instruments internationaux
 Art. 42
 
-Relation avec d’autres instruments internationaux
 Relation avec la Convention des Nations Unies relative aux droits
 de l’enfant et son Protocole facultatif concernant la vente d’enfants,
 la prostitution des enfants et la pornographie mettant en scène
@@ -1131,13 +1132,7 @@ dispositions de la Convention des Nations Unies relative aux droits de l’enfan
 Protocole facultatif concernant la vente d’enfants, la prostitution des enfants et la
 pornographie mettant en scène des enfants; elle a pour but de renforcer la protection
 instaurée par ces instruments et de développer et compléter les normes qu’ils énoncent.
-
-19
-
-0.311.40
 Art. 43
-
-Répression de certains délits
 
 Relation avec d’autres instruments internationaux
 
@@ -1155,10 +1150,9 @@ le sujet particulier concerné et applicables au cas d’espèce, sans préjudic
 et du but de la présente Convention et sans préjudice de son entière application à
 l’égard des autres Parties.
 
-Chapitre XII
+Chapitre XII Amendements à la Convention
 Art. 44
 
-Amendements à la Convention
 Amendements
 
 1) Tout amendement à la présente Convention proposé par une Partie devra être
@@ -1169,9 +1163,16 @@ présente Convention conformément à l’art. 45, par. 1, et à tout Etat invit
 la présente Convention, conformément aux dispositions de l’art. 46, par. 1.
 2) Tout amendement proposé par une Partie est communiqué au CDPC, qui soumet
 au Comité des Ministres son avis sur ledit amendement.
+
+20
+
+Protection des enfants contre l’exploitation et les abus sexuels.
+Conv. du Conseil de l’Europe
+
+0.311.40
+
 3) Le Comité des Ministres examine l’amendement proposé et l’avis soumis par le
-CDPC et, après consultation avec les Etats non membres parties à la présente
-Convention, peut adopter l’amendement.
+CDPC et, après consultation avec les Etats non membres parties à la présente Convention, peut adopter l’amendement.
 4) Le texte de tout amendement adopté par le Comité des Ministres conformément
 au par. 3 du présent article sera communiqué aux Parties, en vue de son acceptation.
 5) Tout amendement adopté conformément au par. 3 du présent article entrera en
@@ -1179,17 +1180,8 @@ vigueur le premier jour du mois suivant l’expiration d’une période d’un m
 la date à laquelle toutes les Parties auront informé le Secrétaire Général qu’elles
 l’ont accepté.
 
-20
-
-Protection des enfants contre l’exploitation et les abus sexuels.
-Conv. du Conseil de l’Europe
-
-Chapitre XIII
+Chapitre XIII Clauses finales
 Art. 45
-
-0.311.40
-
-Clauses finales
 
 Signature et entrée en vigueur
 
@@ -1214,8 +1206,19 @@ Adhésion à la Convention
 1) Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe pourra, après consultation des Parties à la Convention et en
 avoir obtenu l’assentiment unanime, inviter tout Etat non membre du Conseil de
-l’Europe n’ayant pas participé à l’élaboration de la Convention à adhérer à la présente Convention par une décision prise à la majorité prévue à l’art. 20.d du Statut du
-Conseil de l’Europe7, et à l’unanimité des voix des représentants des Etats contractants ayant le droit de siéger au Comité des Ministres.
+l’Europe n’ayant pas participé à l’élaboration de la Convention à adhérer à la présente Convention par une décision prise à la majorité prévue à l’art. 20.d du Statut
+du Conseil de l’Europe7, et à l’unanimité des voix des représentants des Etats contractants ayant le droit de siéger au Comité des Ministres.
+
+7
+
+RS 0.192.030
+
+21
+
+0.311.40
+
+Répression de certains délits
+
 2) Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois
 suivant l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 Art. 47
@@ -1228,16 +1231,6 @@ d’adhésion, désigner le ou les territoires auxquels s’appliquera la prése
 2) Toute Partie peut, à tout autre moment par la suite, par une déclaration adressée
 au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente
 Convention à tout autre territoire désigné dans cette déclaration dont elle assure les
-7
-
-RS 0.192.030
-
-21
-
-0.311.40
-
-Répression de certains délits
-
 relations internationales ou au nom duquel elle est autorisée à prendre des engagements. La Convention entrera en vigueur à l’égard de ce territoire le premier jour du
 mois suivant l’expiration d’une période de trois mois après la date de réception de la
 déclaration par le Secrétaire Général.
@@ -1263,10 +1256,11 @@ Art. 50
 
 Notification
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe, à tout Etat signataire, à tout Etat Partie, à la Communauté
-européenne, à tout Etat ayant été invité à signer la présente Convention conformément aux dispositions de l’art. 45, et à tout Etat invité à adhérer à la Convention
-conformément aux dispositions de l’art. 46:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe, à tout Etat signataire, à tout Etat Partie, à la Communauté européenne, à tout Etat ayant été invité à signer la présente Convention conformément
+aux dispositions de l’art. 45, et à tout Etat invité à adhérer à la Convention conformément aux dispositions de l’art. 46:
+
+22
+
 a)
 
 toute signature;
@@ -1275,6 +1269,11 @@ b)
 
 le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion;
+
+Protection des enfants contre l’exploitation et les abus sexuels.
+Conv. du Conseil de l’Europe
+
+0.311.40
 
 c)
 
@@ -1296,18 +1295,10 @@ toute dénonciation faite en vertu des dispositions de l’art. 49;
 
 g)
 
-tout autre acte, notification ou communication ayant trait à la présente
-Convention.
+tout autre acte, notification ou communication ayant trait à la présente Convention.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
-22
-
-Protection des enfants contre l’exploitation et les abus sexuels.
-Conv. du Conseil de l’Europe
-
-0.311.40
-
 Fait à Lanzarote, le 25 octobre 2007, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
@@ -1321,31 +1312,38 @@ non membres ayant participé à l’élaboration de la présente Convention, à 
 
 Répression de certains délits
 
-Champ d’application le 7 avril 2014
+Champ d’application le 26 août 20158
 Etats parties
 
 Ratification
 
 Albanie
+Andorre*
 Autriche*
 Belgique*
 Bosnie et Herzégovine*
 Bulgarie*
+Chypre
 Croatie
 Danemark*
 Espagne*
 Finlande
 France*
+Géorgie*
 Grèce
+Hongrie*
 Islande
 Italie
+Lettonie*
 Lituanie
 Luxembourg
 Macédoine
 Malte
 Moldova
+Monaco*
 Monténégro*
 Pays-Bas*
+Pologne*
 Portugal
 Roumanie
 Russie*
@@ -1358,25 +1356,32 @@ Turquie
 Ukraine*
 
 14 avril
+30 avril
 25 février
 8 mars
 14 novembre
 15 décembre
+12 février
 21 septembre
 18 novembre
 5 août
 9 juin
 27 septembre
+23 septembre
 10 mars
+3 août
 20 septembre
 3 janvier
+18 août
 9 avril
 9 septembre
 11 juin
 6 septembre
 12 mars
+7 octobre
 29 novembre
 1er mars
+20 février
 23 août
 17 mai
 9 août
@@ -1388,32 +1393,39 @@ Ukraine*
 7 décembre
 27 juin
 
-*
+8
 
 24
 
 Entrée en vigueur
 
 2009
+2014
 2011
 2013
 2012
 2011
+2015
 2011
 2009
 2010
 2011
 2010
+2014
 2009
+2015
 2012
 2013
+2014
 2013
 2011
 2012
 2010
 2012
+2014
 2010
 2010
+2015
 2012
 2011
 2013
@@ -1426,25 +1438,32 @@ Entrée en vigueur
 2012
 
 1er juillet
+1er août
 1er juin
 1er juillet
 1er mars
 1er avril
+1er juin
 1er janvier
 1er juillet
 1er décembre
 1er octobre
 1er janvier
+1er janvier
 1er juillet
+1er décembre
 1er janvier
 1er mai
+1er décembre
 1er août
 1er janvier
 1er octobre
 1er janvier
 1er juillet
+1er février
 1er mars
 1er juillet
+1er juin
 1er décembre
 1er septembre
 1er décembre
@@ -1457,25 +1476,32 @@ Entrée en vigueur
 1er décembre
 
 2010
+2014
 2011
 2013
 2012
 2012
+2015
 2012
 2010
 2010
 2011
 2011
+2015
 2010
+2015
 2013
 2013
+2014
 2013
 2012
 2012
 2011
 2012
+2015
 2011
 2010
+2015
 2012
 2011
 2013
@@ -1487,19 +1513,34 @@ Entrée en vigueur
 2012
 2012
 
-Réserves et déclarations
-(les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les
-Etats parties concernant les autorités compétentes pour la réception et la conservation des
-données au sens de l’art. 37, par. 1).
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
-Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
-Internet du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+RO 2014 1165.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 Protection des enfants contre l’exploitation et les abus sexuels.
 Conv. du Conseil de l’Europe
 
+Etats parties
+
+Ratification
+
 0.311.40
+
+Entrée en vigueur
+
+* Réserves et déclarations
+(les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les
+Etats parties concernant les autorités compétentes pour la réception et la conservation des
+données au sens de l’art. 37, par. 1).
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+25
+
+0.311.40
+
+Répression de certains délits
 
 Réserves et déclarations
 Suisse
@@ -1518,10 +1559,4 @@ L’Office fédéral de la police (fedpol) du Département fédéral de justice 
 Nussbaumstrasse 29, 3003 Berne, est l’autorité compétente pour la réception et la
 conservation des données au sens de l’art. 37, par. 1.
 
-25
-
-0.311.40
-
 26
-
-Répression de certains délits
