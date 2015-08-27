@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2015-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150513-it-pdf-a.pdf"
+version: "2015-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150828/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150828-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 13 maggio 2015)
+del 30 marzo 2011 (Stato 28 agosto 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -471,10 +471,9 @@ dalle sanzioni finanziarie
 
 10
 
-Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541 e 2015 985). È possibile
-ordinare il contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg
-36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch >
-Temi > Politica economica esterna > Sanzioni / Embarghi
+Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541, 2015 985 e 2971). È possibile ordinare il contenuto degli allegati presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti della Libia. O
 
@@ -506,7 +505,7 @@ Persone fisiche interessante dal divieto di entrata e di transito
 
 12
 
-Non pubblicato nella RU (RU 2013 255 2073 e 2015 985). È possibile ordinare il
-contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch >
-Temi > Politica economica esterna > Sanzioni / Embarghi
+Non pubblicato nella RU (RU 2013 255 2073, 2015 985 e 2971). È possibile ordinare il
+contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
+Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi >
+Politica economica esterna > Sanzioni / Embarghi.
