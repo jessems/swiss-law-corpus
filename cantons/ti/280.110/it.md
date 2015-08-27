@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "280.110"
 title: "Regolamento sull’organizzazione dell’Ufficio di esecuzione e dell’Ufficio dei fallimenti"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/131518/it"
+version: "2015-08-28"
+source: "https://www.lexfind.ch/tolv/131524/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23400"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ e dell’Ufficio dei fallimenti
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati gli articoli 1 e 2 della legge cantonale di applicazione della legge federale sulla
-esecuzione e sul fallimento del 12 marzo 1997 (LALEF)
+esecuzione e sul fallimento del 12 marzo 1997 (LALEF);
 decreta:
 Ufficiali
 Art. 1
@@ -78,12 +78,17 @@ esecutivi e i formulari previsti dalle norme federali.
 2Gli Ufficiali possono delegare ai propri funzionari il diritto di firma individuale di cui al capoverso 1.
 Promulgano al riguardo un regolamento interno.
 Norma transitoria
+1
 Art. 9
-Fino al 30 giugno 2015, le operazioni allo sportello, il traffico dei pagamenti e il rilascio
-delle informazioni di cui all’articolo 8a LEF sono disciplinate secondo il diritto previgente.
+Fino al 31 dicembre 2015, le operazioni allo sportello, il traffico dei pagamenti e il
+rilascio delle informazioni di cui all’articolo 8a LEF sono disciplinate secondo il diritto previgente.
 Entrata in vigore
 Art. 10
 Il regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
 entra in vigore il 1° gennaio 2015.
 
 Pubblicato nel BU 2014, 567.
+
+1
+
+Art. modificato dal R 25.8.2015; in vigore dal 28.8.2015 - BU 2015, 448.
