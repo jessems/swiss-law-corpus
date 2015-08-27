@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2015-04-17"
-source: "https://www.lexfind.ch/tolv/123369/it"
+version: "2015-08-28"
+source: "https://www.lexfind.ch/tolv/123372/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -106,11 +106,13 @@ Le deleghe contenute nel presente allegato sono suddivise per competenze diparti
 ufficiale delle leggi del Cantone Ticino. Ciò permette una doppia possibilità di ricerca.
 Abbreviazioni:
 Legge (L)
+
+Dipartimento del Territorio (DT)
+
 Decreto legislativo (DL)
 Decreto esecutivo (DE)
 Bollettino ufficiale (BU)
 
-Dipartimento del Territorio (DT)
 Dipartimento delle finanze e
 dell’economia (DFE)
 Servizi Generali (SG)
@@ -145,7 +147,7 @@ Sezione amministrativa immobiliare
 (SAI)
 Divisione della formazione professionale
 (DFP)
-Istutito delle assicurazioni sociali (IAS)
+Istituto delle assicurazioni sociali (IAS)
 Organizzazione sociopsichiatrica
 cantonale (OSC)
 
@@ -177,8 +179,8 @@ CdS
 
 fino a fr. 5’000.– resp. CC
 fino a fr. 10’000.–
-divisione o segreteria generale fino
-a fr. 30’000.–
+divisione o segreteria generale
+fino a fr. 30’000.–
 dipartimento oltre CdS
 
 NO
@@ -367,6 +369,12 @@ Segreteria GC
 
 NO
 
+CdS
+
+Segreteria GC
+
+NO
+
 CANCELLERIA DELLO STATO
 Atto
 
@@ -404,12 +412,6 @@ L
 
 ordine di pubblicazione sul FU di leggi e decreti
 legislativi
-
-CdS
-
-Segreteria GC
-
-NO
 
 VOLUME 3
 Atto
@@ -526,8 +528,8 @@ L
 stipulazione, aggiornamento e modifica di contratti di
 locazione
 
-fino a fr. 30 000.– SL
-fino a fr. 50 000.– DR
+fino a fr. 30’000.– SL
+fino a fr. 50’000.– DR
 
 NO
 
@@ -542,9 +544,9 @@ noleggio
 
 CdS
 
-fino a fr. 10 000.– Area di gestione
-fino a fr. 50 000.– SL
-fino a fr. 100 000.– DR
+fino a fr. 10’000.– Area di gestione
+fino a fr. 50’000.– SL
+fino a fr. 100’000.– DR
 
 NO
 
@@ -558,9 +560,9 @@ mobili
 
 CdS
 
-fino a fr. 50 000.–
+fino a fr. 50’000.–
 (valore d’acquisto) SL e CSI
-fino a fr. 100 000.–
+fino a fr. 100’000.–
 (valore d’acquisto) DR
 
 NO
@@ -587,7 +589,7 @@ SI
 accettazione o rinuncia all’eredità per successioni senza CdS
 eredi
 
-fino a fr. 30 000.– SF, oltre DR
+fino a fr. 30’000.– SF, oltre DR
 
 SI
 
@@ -600,11 +602,11 @@ manutenzione e attribuzione di mandati di consulenza
 tecnica, stipulazione, aggiornamento e rinnovo di
 contratti di noleggio per attrezzature e linee di
 trasmissione, contratti di licenza per programmi e
-fornitura di stampati.
+fornitura di stampati
 
-fino a fr. 10 000.– Aree del CSI
-fino a fr. 50 000.– CSI
-fino a fr. 100 000.– DR
+fino a fr. 10’000.– Aree del CSI
+fino a fr. 50’000.– CSI
+fino a fr. 100’000.– DR
 
 NO
 
@@ -630,9 +632,9 @@ assicurazione
 
 CdS
 
-fino a fr. 30 000.– SRU/Ufficio degli
+fino a fr. 30’000.– SRU/Ufficio degli
 stipendi e delle assicurazioni
-fino a fr. 50 000.– DR
+fino a fr. 50’000.– DR
 
 NO
 
@@ -658,7 +660,7 @@ Compagnie di assicurazione per risarcimento danni
 
 CdS
 
-fino a fr. 200 000.– SRU/Ufficio degli NO
+fino a fr. 200’000.– SRU/Ufficio degli NO
 stipendi e delle assicurazioni
 oltre DR
 
@@ -674,9 +676,9 @@ prestazioni di manutenzione e di riparazione e
 attribuzione di mandati di consulenza tecnica per i Corpi
 pompieri, la lotta contro gli incendi e la polizia del fuoco
 
-fino a fr. 20 000.– Ufficio della difesa NO
+fino a fr. 20’000.– Ufficio della difesa NO
 contro gli incendi
-fino a fr. 50 000.– DR
+fino a fr. 50’000.– DR
 
 L
 
@@ -688,32 +690,13 @@ costruzione
 fino a fr. 5000.–
 NO
 SL/Direttori di cantiere
-fino a fr. 10 000.–
+fino a fr. 10’000.–
 SL/Area di costruzione/ capi progetto
 
 CdS
 
-CdS
-
-fino a fr. 30 000.– SL
-fino a fr. 50 000.– DR
-fino a fr. 5000.– SL/Servizio
-fino a fr. 10 000.– SL/Area di
-gestione
-fino a fr. 30 000.– SL
-fino a fr. 50 000.– DR
-fino a fr. 10 000.–
-SL/Area di program./
-capi progetto
-fino a fr. 30 000.– SL
-fino a fr. 50 000.– DR
-fino a fr. 5000.– SL/Tecnici
-di settore
-fino a fr. 10 000.– SL/Area tecnica
-fino a fr. 50 000.– SL
-fino a fr. 200 000.– DR
-SL
-
+fino a fr. 30’000.– SL
+fino a fr. 50’000.– DR
 L
 
 2.5.1.1
@@ -725,20 +708,45 @@ L
 
 2.5.1.1
 
-aggiudicazione mandati di prestazione per progettazione CdS
+L
+
+2.5.1.1
 
 L
 
 2.5.1.1
+
+L
+
+CdS
+
+fino a fr. 5000.– SL/Servizio
+fino a fr. 10’000.– SL/Area di
+gestione
+fino a fr. 30’000.– SL
+fino a fr. 50’000.– DR
+
+NO
+
+aggiudicazione mandati di prestazione per progettazione CdS
+
+fino a fr. 10’000.–
+SL/Area di program./
+capi progetto
+fino a fr. 30’000.– SL
+fino a fr. 50’000.– DR
+
+NO
 
 assegnazione a ditte deliberatarie dei lotti di
 manutenzione ordinaria
 
 CdS
 
-L
-
-2.5.1.1
+fino a fr. 5000.– SL/Tecnici di settore NO
+fino a fr. 10’000.– SL/Area tecnica
+fino a fr. 50’000.– SL
+fino a fr. 200’000.– DR
 
 3
 
@@ -747,7 +755,9 @@ costruzione gestiti dalla Sezione della logistica
 
 CdS
 
-L
+SL
+
+NO
 
 2.5.1.1
 
@@ -770,8 +780,7 @@ L
 33 lett. c
 35
 
-assunzione di impegni finanziari irettamente connessi
-CdS
+assunzione di impegni finanziari direttamente connessi CdS
 con l’attività dell'Azienda Agraria Cantonale di Mezzana
 
 Azienda agraria cantonale di
@@ -847,12 +856,6 @@ SRU e Direzione IAS
 
 NO
 
-NO
-
-NO
-
-NO
-
 L
 
 2.5.4.1
@@ -897,6 +900,21 @@ CdS
 SRU e Direzione IAS
 
 NO
+
+L
+
+2.5.4.1
+
+18 cpv. 2 e
+cpv. 3
+
+disdetta in periodo di prova e prolungo del periodo di
+prova
+
+CdS
+
+SRU, Sezione amministrativa DECS NO
+e Direzione IAS
 
 L
 
@@ -1026,41 +1044,48 @@ definizione delle condizioni d’uso e per la
 determinazione delle tasse di posteggio in seno
 all’amministrazione cantonale
 
-L
-
-2.5.4.1.4
-
-4
-
-L
-
-2.5.4.4
-
-L
+DFE
 
 Sezione della logistica
 Area di gestione
 
 NO
 
-la responsabilità per l’assunzione, la gestione e la firma Sezione delle
-di tutti i rapporti contrattuali di lavoro con il personale di risorse umane
+L
+
+2.5.4.1.4
+
+4
+
+la responsabilità per l’assunzione, la gestione e la firma
+di tutti i rapporti contrattuali di lavoro con il personale di
 pulizia
 
-Sezione della logistica/
+Sezione delle
+risorse umane
+
+Sezione della logistica /
 Area di gestione
 
 NO
+
+L
+
+2.5.4.4
 
 15
 
 concessione di gratificazioni per anzianità di servizio ai
 dipendenti dello Stato
 
+CdS
+
 SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 SI
+
+L
 
 2.5.4.4
 
@@ -1107,6 +1132,10 @@ L
 
 2.5.4.4
 
+decisione di restituzione delle trattenute salariali (3%) e CdS
+rideterminazione della carriera; correzione della
+retribuzione a seguito di sentenze o errori amministrativi
+
 SRU
 
 NO
@@ -1115,19 +1144,14 @@ L
 
 2.5.5.1
 
-decisione di restituzione delle trattenute salariali (3%) e CdS
-rideterminazione della carriera; correzione della
-retribuzione a seguito di sentenze o errori amministrativi
+17
+
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità ai pensionati
 
 DR
 
 NO
-
-Competenza
-originaria
-DFE
 
 Delega a
 
@@ -1136,24 +1160,6 @@ Reclamo
 Ufficio dell’ispettorato del lavoro
 
 NO
-
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
-USE
-
-NO
-
-17
-
-DFE
-
-CdS
 
 VOLUME 6
 Atto
@@ -1175,6 +1181,11 @@ infortuni e delle malattie professionali previste dal titolo
 sesto della LAINF
 
 VOLUME 7
+
+Competenza
+originaria
+DFE
+
 Atto
 
 No.
@@ -1183,13 +1194,25 @@ Art.
 
 Oggetto
 
+Delega a
+
+Reclamo
+
+concessione di sussidi
+
+Competenza
+originaria
+CdS
+
 DL
 
 7.1.1.1.4
 
 2
 
-concessione di sussidi
+USE
+
+NO
 
 DL
 
@@ -1238,7 +1261,7 @@ DL
 
 7.1.1.1.4
 
-5 cpv.4
+5 cpv. 4
 
 ratifica della convenzione
 
@@ -1252,7 +1275,7 @@ DL
 
 7.1.1.1.4
 
-6 cpv.1
+6 cpv. 1
 
 autorizzazione al cambiamento di destinazione
 
@@ -1378,17 +1401,14 @@ DFE
 
 NO
 
+Oggetto
+
+Competenza
+originaria
+
 Delega a
 
 Reclamo
-
-IACM
-
-SI
-
-Sezione agricoltura
-
-NO
 
 VOLUME 8
 Atto
@@ -1396,8 +1416,6 @@ Atto
 No.
 
 Art.
-
-Oggetto
 
 L
 
@@ -1407,9 +1425,11 @@ L
 
 indennità insegnanti IACM
 
-Competenza
-originaria
 CdS
+
+IACM
+
+SI
 
 L
 
@@ -1421,6 +1441,10 @@ e5
 sussidi per smercio della produzione
 
 CdS
+
+Sezione agricoltura
+
+NO
 
 L
 
@@ -1614,31 +1638,30 @@ da fr. 5000.– a fr. 10'000.– DR
 
 NO
 
+VOLUME 10
+Atto
+
+No.
+
 Art.
 
 Oggetto
-
-Competenza
-originaria
 
 Delega a
 
 Reclamo
 
-VOLUME 10
-Atto
+prolungamento degli orari di apertura dei negozi
 
-No.
+Competenza
+originaria
+CdS
 
 L
 
 10.1.1.1
 
 22
-
-prolungamento degli orari di apertura dei negozi
-
-CdS
 
 DFE
 
@@ -1648,7 +1671,7 @@ L
 
 10.1.2.1
 
-2 lett. a)
+2 lett. a
 
 istruzione delle domande
 
@@ -1662,7 +1685,7 @@ L
 
 10.1.2.1
 
-2 lett. b)
+2 lett. b
 
 la sorveglianza sulle casse di compensazione ed altre
 istituzioni, come all’art. 5 cpv. 2 LOCCL
@@ -1677,7 +1700,7 @@ L
 
 10.1.2.1
 
-2 lett. c)
+2 lett. c
 
 i controlli in conformità dell’art. 6 LOCCL
 
@@ -1691,7 +1714,7 @@ L
 
 10.1.2.1
 
-2 lett. d)
+2 lett. d
 
 la determinazione delle spese e la ripartizione fra le
 associazioni interessate
@@ -1866,7 +1889,7 @@ DL
 11.3.3.3.4
 
 10 cpv. 1 lett. ammonimento contro l’Ente
-a)
+a
 
 CdS
 
@@ -1878,8 +1901,8 @@ DL
 
 11.3.3.3.4
 
-10 cpv. 1 lett. Multa contro l’Ente
-b)
+10 cpv. 1 lett. multa contro l’Ente
+b
 
 CdS
 
@@ -6322,5 +6345,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 155; BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011,
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
-BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139.
-L’allegato è aggiornato al 17 aprile 2015.
+BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449.
+L’allegato è aggiornato al 28 agosto 2015.
