@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "813.630"
 title: "Regolamento concernente l’esame per l’ottenimento dell’autorizzazione d’esercizio quale terapista complementare"
 lang: "it"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/121637/it"
+version: "2015-08-28"
+source: "https://www.lexfind.ch/tolv/121642/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21980"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ DELLA REPUBBLICA E CANTONE TICINO
 -
 
 richiamati gli art. 63 cpv. 2 lett. a) e 63a della Legge sulla promozione della salute e il
-coordinamento sanitario (Legge sanitaria) del 18 aprile 1989
+coordinamento sanitario (Legge sanitaria) del 18 aprile 1989,
 decreta:
 Capitolo I
 Disposizioni generali
@@ -67,8 +67,6 @@ particolari la Commissione può concedere delle deroghe.
 Capitolo III
 Ammissione all’esame
 
-1
-
 Bando d’esame
 1Il bando d’esame è pubblicato sul Foglio ufficiale del Cantone Ticino almeno due mesi
 Art. 6
@@ -111,8 +109,10 @@ Sono esclusi dalla prosecuzione degli esami quei candidati che:
 a) infrangono in modo grave la disciplina degli esami;
 b) tentano di ingannare gli esaminatori.
 Sorveglianza degli esami, esaminatori
+1
 Art. 13
-Gli esami sono condotti da due o più esaminatori.
+Gli esami sono condotti da due o più esaminatori. Essi possono controllare l’identità dei
+candidati.
 Capitolo V
 Svolgimento dell’esame
 Materie d’esame e durata massima
@@ -126,23 +126,41 @@ e) igiene scritto - 1 ora;
 f) pronto soccorso scritto - 1 ora;
 g) legislazione sanitaria - scritto - 1 ora.
 Valutazione delle materie
+1
+
+Art. modificato dal R 25.8.2015; in vigore dal 28.8.2015 - BU 2015, 448.
+
 1Le prestazioni sono valutate con le note da 6 a 1; è ammesso l’uso di mezzi punti.
 Art. 15
 2Il 4 e le note superiori designano prestazioni sufficienti; le note inferiori al 4 indicano prestazioni
 insufficienti.
 
-2
-
 Capitolo VI
 Superamento o ripetizione dell’esame
-Condizione per il superamento dell’esame
+2
+
+Condizioni per il superamento dell’esame
+3
+1Nella valutazione dei risultati degli esami le materie di anatomia, fisiologia e patologia
 Art. 16
-L’esame è superato se tutte le materie d’esame previste sono risultate sufficienti.
+contano il doppio nel calcolo della media.
+2L’esame è superato se, cumulativamente:
+a) la media delle note di tutte le materie di cui all’art. 14 è sufficiente (nota 4);
+b) al massimo solo una delle materie che contano il doppio, indicate al cpv. 1, è insufficiente
+(inferiore al 4);
+c) in totale non figurano più di due note insufficienti (inferiori al 4);
+d) non vi sono note inferiori al 3.
 Ripetizione dell’esame
+4
+1Qualora l’esame non fosse superato il candidato può ripresentarsi con tutte le materie
 Art. 17
-Qualora l’esame non fosse superato il candidato può ripresentarsi nella sessione
-successiva. Sono riesaminate solo le materie non sufficienti; nel caso fossero più di tre deve
-essere ripetuto l’intero esame.
+di cui all’art. 14 ad una sessione successiva.
+2L’esame può essere eseguito per un massimo di tre volte. Esaurite tali possibilità il candidato è
+escluso dagli esami.
+3L’assenza all’esame non giustificata dal candidato ai sensi dell’art. 11 equivale al mancato
+superamento della sessione d’esame. Se l’assenza è stata giustificata il candidato viene
+convocato per recuperare l’esame mancato, che sarà valutato nell’insieme degli altri esami in
+applicazione dei parametri di cui all’art. 16.
 Diritto di ricorso
 1Contro la decisione della SSMT può essere inoltrato reclamo alla Divisione della
 Art. 18
@@ -158,6 +176,10 @@ dell’esame di terapista complementare.
 2Per i primi tre anni dall’entrata in vigore del presente regolamento può essere nominato quale
 membro della commissione d’esame di cui all’art. 3 cpv. 3 lett. c) un guaritore ai sensi del diritto
 previgente in grado di comprovare un’attività di almeno 10 anni.
+3Per i candidati che partecipano alle prime due sessioni d’esame fissate subito dopo l’entrata in
+vigore della modifica di cui agli art. 16 e 17 per ripetere le materie insufficienti, valgono le
+5
+previgenti disposizioni in materia di superamento o ripetizione dell’esame.
 Entrata in vigore
 Art. 20
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
@@ -165,4 +187,12 @@ esecutivi ed entra in vigore il 1° marzo 2004.
 
 Pubblicato nel BU 2004, 95.
 
+2
+
+Nota marginale modificata dal R 25.8.2015; in vigore dal 28.8.2015 - BU 2015, 448.
+Art. modificato dal R 25.8.2015; in vigore dal 28.8.2015 - BU 2015, 448.
+4
+Art. modificato dal R 25.8.2015; in vigore dal 28.8.2015 - BU 2015, 448.
+5
+Cpv. introdotto dal R 25.8.2015; in vigore dal 28.8.2015 - BU 2015, 448.
 3
