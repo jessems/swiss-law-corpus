@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172437/fr"
+version: "2015-08-29"
+source: "https://www.lexfind.ch/tolv/172439/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -347,8 +347,9 @@ c) la 3 e zone comprend les régions dont la transformation en quartiers urbains
 des inconvénients graves pour le voisinage ou le public, des activités peuvent également y être autorisées.
 Elle est divisée en 2 classes :
 a) la 4 e zone urbaine (4 e zone A);
-b) la 4 e zone rurale (4 e zone B) applicable aux villages et aux hameaux. L’article 110 de la loi sur les constructions et les installations diverses est réservé. Le changement de
-destination d’une construction à vocation agricole n’est autorisé que dans la mesure où il ne lèse aucun intérêt prépondérant de l’agriculture.(20)
+b) la 4 e zone rurale (4 e zone B) applicable aux villages et aux hameaux. Si la loi de modification des limites de zones le prévoit, elle peut être destinée à des activités agricoles ou
+viticoles à titre égal ou prépondérant par rapport à l’habitat. L’article 110 de la loi sur les constructions et les installations diverses, du 14 avril 1988, est réservé. Le changement
+de destination d’une construction à vocation agricole n’est autorisé que dans la mesure où il ne lèse aucun intérêt prépondérant de l’agriculture.(67)
 5 e zone
 
 3 La 5 e zone est une zone résidentielle destinée aux villas; des exploitations agricoles peuvent également y trouver place. Le propriétaire, l’ayant droit ou le locataire d’une villa peut, à
@@ -396,8 +397,8 @@ Plans localisés agricoles
 4 A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les principes fixés par ce document, la délivrance d’autorisations de construire
 portant sur des constructions et installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, est subordonnée à l’adoption préalable,
 par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(57)
-5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
 
+5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
 16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
 plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
 suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(57)
@@ -483,8 +484,8 @@ Hors des zones à bâtir, en dérogation à l’article 20, une autorisation ne 
 a) si l’emplacement de la construction prévue est imposé par sa destination, et,
 b) si elle ne lèse aucun intérêt prépondérant, notamment du point de vue de la protection de la nature et des sites et du maintien de la surface agricole utile pour l’entreprise
 agricole.
-Art. 27A(36) Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
 
+Art. 27A(36) Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
 Les changements d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation sont autorisés en application de l'article 24a de la loi fédérale et aux conditions
 fixées par cette disposition.
 Art. 27B(36) Activités accessoires non agricoles hors de la zone à bâtir
@@ -545,7 +546,7 @@ S’ils sont destinés à des équipements communaux, le droit de préemption de
 d’exercice du droit de préemption.
 3 Lorsque le propriétaire d’un bien-fonds inclus dans une zone de développement affectée à de l’équipement public en fait la demande, le bénéficiaire du droit de préemption est tenu
 d’exercer ce droit dans un délai de 2 ans et selon les modalités de l’article 30B. A défaut, et sous réserve de l’application d’autres lois, le propriétaire reprend la libre disposition de son
-bien-fonds selon les normes de la zone de fonds. Le délai de 2 ans est toutefois suspendu en cas de recours contre la décision d’exercice du droit de préemption.
+bien-fonds selon les normes de la zone de fond. Le délai de 2 ans est toutefois suspendu en cas de recours contre la décision d’exercice du droit de préemption.
 4 Le Grand Conseil peut en outre déclarer d’utilité publique, au sens de l’article 3 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, l’acquisition de tout ou partie
 des biens-fonds compris dans une zone de développement affectée à l’équipement public.
 Art. 30B(11) Procédure
@@ -574,9 +575,9 @@ de 60 jours ne commence à courir qu’après réception de cet avis et de la co
 suivant cette notification, notifie à son tour aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
+
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de cette offre;
 d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
-
 1933.
 Remboursement des frais
 
@@ -656,9 +657,9 @@ Les restrictions au droit de propriété instituées par l’article 19, alinéa
 département(43) dès l’approbation des plans d’affectation par le Grand Conseil.
 
 Titre V(3) Dispositions finales et voies de recours
+
 Art. 32(3) Plans de zones
 1 Les plans de zones de construction au sens de l’article 10 de la loi originale sur les constructions et les installations diverses, du 25 mars 1961, ayant force de loi au moment de
-
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
@@ -899,6 +900,7 @@ a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 n.t. : 30I/1, 30L, 30M/3, 34/2
 65. n.t. : 30D/3
 66. n.t. : rectification selon 7C/1, B 2 05 (2/4)
+67. n.t. : 19/2b
 
 03.04.2009
 
@@ -942,8 +944,10 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 
 04.10.2013
 15.05.2014
+05.06.2015
 
 01.01.2014
 15.05.2014
+29.08.2015
 
 Modifications et commentaire :
