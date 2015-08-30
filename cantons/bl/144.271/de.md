@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.271"
 title: "Verordnung über die Gebühren des Sicherheitsinspektorates"
 lang: "de"
-version: "2009-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/144.271/versions/1297/show_as_json"
+version: "2015-08-31"
+source: "https://bl.clex.ch/api/de/texts_of_law/144.271/versions/2309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3130"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren des Sicherheitsinspektorates
 
-Vom 26.04.1994 (Stand 01.10.2009)
+Vom 26.04.1994 (Stand 31.08.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Kantonsverfassung[^1], \*
+gestützt auf § 74 Abs. 2 der Kantonsverfassung[^1], \*
 
 beschliesst:
 
 ###### § 1 \* Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Gebühren des Sicherheitsinspektorats für Tätigkeiten, die dem Kanton beim Vollzug der Störfallverordnung[^2], der Einschliessungsverordnung[^3] und der Freisetzungsverordnung[^4] überbunden werden.
+<sup>1</sup> Diese Verordnung regelt die Gebühren des Sicherheitsinspektorats für Tätigkeiten, die dem Kanton beim Vollzug der Störfallverordnung[^2], der Einschliessungsverordnung[^3], der Freisetzungsverordnung[^4] und der Gefahrgutbeauftragtenverordnung[^5] überbunden werden. \*
 
 ###### § 2 Gebührenpflichtige Tätigkeiten
 
@@ -32,7 +32,8 @@ beschliesst:
 - a. Kontrolle von Anlagen und Betrieben,
 - b. Einsätze bei Störfällen sowie die nachfolgende Tätigkeit bei der Ermittlung der Ursachen und bei der Feststellung oder Behebung der Schäden,
 - c. Prüfung von Kurzberichten und Risikoermittlungen,
-- d. besondere Dienstleistungen im Rahmen des Vollzugs der Gesetzgebung über den Katastrophenschutz.
+- d. \* besondere Dienstleistungen im Rahmen des Vollzugs der Gesetzgebung über den Katastrophenschutz,
+- e. \* Kontrolle des Vollzugs der Gefahrgutbeauftragtenverordnung[^6].
 
 ###### § 3 Gebührenansätze
 
@@ -60,7 +61,7 @@ beschliesst:
 
 <sup>2</sup> Nach Ablauf der Zahlungsfrist wird ein Verzugszins erhoben. Die Höhe richtet sich nach dem für die Staatssteuer geltenden Zinssatz.
 
-<sup>3</sup> Die Mahngebühren betragen für die erste Mahnung 20 Franken, für jede weitere Mahnung 40 Franken.
+<sup>3</sup> Die Mahngebühren betragen für die 1. Mahnung CHF 20, für jede weitere Mahnung CHF 40.
 
 ###### § 7 Inkrafttreten
 
@@ -78,6 +79,9 @@ GS 31.639
 | 20.10.2009 | 01.10.2009 | § 3 Abs. 1 | geändert | GS 36.1218 |
 | 20.10.2009 | 01.10.2009 | § 4 Abs. 1 | geändert | GS 36.1218 |
 | 20.10.2009 | 01.10.2009 | § 4 Abs. 2 | geändert | GS 36.1218 |
+| 25.08.2015 | 31.08.2015 | § 1 Abs. 1 | geändert | GS 2015.051 |
+| 25.08.2015 | 31.08.2015 | § 2 Abs. 1, Bst. d. | geändert | GS 2015.051 |
+| 25.08.2015 | 31.08.2015 | § 2 Abs. 1, Bst. e. | eingefügt | GS 2015.051 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -86,11 +90,16 @@ GS 31.639
 | Erlass | 26.04.1994 | 01.07.1994 | Erstfassung | GS 31.639 |
 | Ingress | 20.10.2009 | 01.10.2009 | geändert | GS 36.1218 |
 | § 1 | 20.10.2009 | 01.10.2009 | totalrevidiert | GS 36.1218 |
+| § 1 Abs. 1 | 25.08.2015 | 31.08.2015 | geändert | GS 2015.051 |
+| § 2 Abs. 1, Bst. d. | 25.08.2015 | 31.08.2015 | geändert | GS 2015.051 |
+| § 2 Abs. 1, Bst. e. | 25.08.2015 | 31.08.2015 | eingefügt | GS 2015.051 |
 | § 3 Abs. 1 | 20.10.2009 | 01.10.2009 | geändert | GS 36.1218 |
 | § 4 Abs. 1 | 20.10.2009 | 01.10.2009 | geändert | GS 36.1218 |
 | § 4 Abs. 2 | 20.10.2009 | 01.10.2009 | geändert | GS 36.1218 |
 
-[^1]: SGS 100, GS 29.276
+[^1]: GS 29.276, SGS 100
 [^2]: StFV, SR 814.012
 [^3]: ESV, SR 814.912
 [^4]: FrSV, SR 814.911
+[^5]: GGBV, SR 741.622
+[^6]: GGBV; SR 741.622
