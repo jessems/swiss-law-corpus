@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.271"
 title: "Verordnung über die Gebühren des Sicherheitsinspektorates"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/12615/de"
+version: "2015-08-31"
+source: "https://www.lexfind.ch/tolv/12620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3130"
 format: "pdf"
 ---
@@ -15,15 +15,15 @@ format: "pdf"
 
 Verordnung
 über die Gebühren des Sicherheitsinspektorates
-Vom 26. April 1994 (Stand 1. Oktober 2009)
+Vom 26. April 1994 (Stand 31. August 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung1), *
+gestützt auf § 74 Abs. 2 der Kantonsverfassung1), *
 beschliesst:
 § 1*
 Geltungsbereich
 1
-Diese Verordnung regelt die Gebühren des Sicherheitsinspektorats für Tätigkeiten, die dem Kanton beim Vollzug der Störfallverordnung 2), der Einschliessungsverordnung3) und der Freisetzungsverordnung4) überbunden werden.
+Diese Verordnung regelt die Gebühren des Sicherheitsinspektorats für Tätigkeiten, die dem Kanton beim Vollzug der Störfallverordnung 2), der Einschliessungsverordnung3), der Freisetzungsverordnung4) und der Gefahrgutbeauftragtenverordnung5) überbunden werden. *
 § 2
 Gebührenpflichtige Tätigkeiten
 1
@@ -34,9 +34,9 @@ b.
 Einsätze bei Störfällen sowie die nachfolgende Tätigkeit bei der Ermittlung der Ursachen und bei der Feststellung oder Behebung der Schäden,
 c.
 Prüfung von Kurzberichten und Risikoermittlungen,
-d.
-besondere Dienstleistungen im Rahmen des Vollzugs der Gesetzgebung
-über den Katastrophenschutz.
+d. * besondere Dienstleistungen im Rahmen des Vollzugs der Gesetzgebung
+über den Katastrophenschutz,
+e. * Kontrolle des Vollzugs der Gefahrgutbeauftragtenverordnung 6).
 § 3
 Gebührenansätze
 1
@@ -45,20 +45,20 @@ deckenden Stundenansätzen erhoben. *
 2
 Auslagen sowie der ausserordentliche Aufwand für Material und Apparate
 werden gesondert berechnet, jedoch zusammen mit der Gebühr erhoben.
-§ 4
-Gebührenfreiheit
-1
-Das Sicherheitsinspektorat erhebt keine Gebühren für seine Tätigkeit bei Anlagen und Betrieben, die dem Kanton oder den Gemeinden gehören. *
 
 1)
 2)
 3)
 4)
+5)
+6)
 
-SGS 100, GS 29.276
+GS 29.276, SGS 100
 StFV, SR 814.012
 ESV, SR 814.912
 FrSV, SR 814.911
+GGBV, SR 741.622
+GGBV; SR 741.622
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -68,8 +68,11 @@ GS 31.639
 
 144.271
 
+§ 4
+Gebührenfreiheit
+1
+Das Sicherheitsinspektorat erhebt keine Gebühren für seine Tätigkeit bei Anlagen und Betrieben, die dem Kanton oder den Gemeinden gehören. *
 2
-
 Es erhebt auch keine Gebühr für die erstmalige Kontrolle von Anlagen und
 Betrieben, wenn diese ohne besondere Vorkehren durchgeführt werden kann
 und keine Mängel festgestellt werden. *
@@ -81,7 +84,8 @@ Gebührenverfügung; Rechtsmittel
 1
 Die Gebühren werden im Rahmen des Entscheides über die Bewilligung eines Gesuchs oder in einer speziellen Verfügung erhoben.
 2
-Gegen die Gebührenfestlegung kann innert 10 Tagen beim Regierungsrat Beschwerde eingereicht werden.
+Gegen die Gebührenfestlegung kann innert 10 Tagen beim Regierungsrat
+Beschwerde eingereicht werden.
 § 6
 Fälligkeit, Verzugszins
 1
@@ -90,7 +94,8 @@ Die Zahlungsfrist für rechtskräftig verfügte Gebühren beträgt 30 Tage.
 Nach Ablauf der Zahlungsfrist wird ein Verzugszins erhoben. Die Höhe richtet
 sich nach dem für die Staatssteuer geltenden Zinssatz.
 3
-Die Mahngebühren betragen für die erste Mahnung 20 Franken, für jede weitere Mahnung 40 Franken.
+Die Mahngebühren betragen für die 1. Mahnung CHF 20, für jede weitere
+Mahnung CHF 40.
 § 7
 Inkrafttreten
 1
@@ -175,6 +180,36 @@ geändert
 
 GS 36.1218
 
+25.08.2015
+
+31.08.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2015.051
+
+25.08.2015
+
+31.08.2015
+
+§ 2 Abs. 1, lit. d.
+
+geändert
+
+GS 2015.051
+
+25.08.2015
+
+31.08.2015
+
+§ 2 Abs. 1, lit. e.
+
+eingefügt
+
+GS 2015.051
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.639
@@ -223,6 +258,36 @@ GS 36.1218
 totalrevidiert
 
 GS 36.1218
+
+§ 1 Abs. 1
+
+25.08.2015
+
+31.08.2015
+
+geändert
+
+GS 2015.051
+
+§ 2 Abs. 1, lit. d.
+
+25.08.2015
+
+31.08.2015
+
+geändert
+
+GS 2015.051
+
+§ 2 Abs. 1, lit. e.
+
+25.08.2015
+
+31.08.2015
+
+eingefügt
+
+GS 2015.051
 
 § 3 Abs. 1
 
