@@ -1,162 +1,124 @@
 ---
 jurisdiction: "NE"
 number: "561.161"
-title: "Arrêté relatif à la facturation des frais de sécurité publique des manifestations sportives exposées à la violence"
+title: "Règlement d'exécution de la loi sur la prévention de la violence à l'occasion de manifestations sportives"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63682/fr"
+version: "2015-08-31"
+source: "https://www.lexfind.ch/tolv/63683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12153"
 format: "pdf"
 ---
 
 561.161
-23
-juin
-2008
+31
+août
+2015
 
-Arrêté
-relatif à la facturation des frais de sécurité publique
-des manifestations sportives exposées à la violence
+Règlement
+d'exécution de la loi sur la prévention de la violence à
+l'occasion de manifestations sportives (RELViSpo)
 
 Etat au
-er
-1 août 2013
+31 août 2015
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale instituant des mesures visant au maintien de la sûreté
-intérieure (LMSI), du 21 mars 19971);
-vu l'ordonnance sur les mesures visant au maintien de la sûreté intérieure
-(OMSI), du 27 juin 20012);
-vu la loi sur la police neuchâteloise (LPol), du 20 février 20073);
-vu la loi concernant les émoluments, du 10 novembre 19204);
-vu le préavis du Conseil cantonal de sécurité publique;
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi sur la prévention de la violence à l'occasion de manifestations
+sportives (LViSpo), du 29 janvier 20131);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et des finances;
+sécurité et de la culture,
 arrête:
 
-Champ
-d'application
+But
 
-Article premier Le présent arrêté s'applique aux manifestations sportives au
-cours desquelles des comportements violents ou actes de violence justifiant un
-important service de maintien de l’ordre, sont à craindre.
+Article premier Le présent règlement a pour but de fixer la participation des
+organisateurs de manifestations sportives aux frais de sécurité publique et d'en
+définir les modalités.
 
-Principe
+Participation de
+l'organisateur
 
-Art. 2 1Les organisateurs de telles manifestations versent à l'Etat un
-émolument pour couvrir les frais engagés pour garantir la sécurité publique.
+Art. 2 La participation de l'organisateur aux frais de sécurité publique est
+fixée à 80% au maximum et à 60% au minimum des frais prévus par l'article 9,
+alinéa 2 de la loi sur la prévention de la violence à l'occasion de manifestations
+sportives.
+
+Réduction des
+frais de sécurité
+a) mesures de
+sécurité
+
+Art. 3 1Le montant des frais de sécurité mis à la charge de l'organisateur est
+fixé en fonction des mesures prises par celui-ci pour garantir la sécurité et
+l'ordre et éviter les comportements violents.
 2
 
-Cet émolument correspond à tout ou partie des frais engagés par la police
-neuchâteloise pour le renforcement de la sécurité.
-Définitions
+La police neuchâteloise définit les critères de réduction et les mesures
+sécuritaires qui devront être pris en vue de la fixation des frais de sécurité.
+3
 
-Art. 3 Dans le présent arrêté, on entend par:
-a) comportements violents ou actes de violence: tout comportement ou actes
-de violence tels que ceux qui sont notamment définis à l'article 21a de
-l'ordonnance sur les mesures visant au maintien de la sûreté intérieure
-(OMSI), du 27 juin 2001, et qui se déroulent à l’occasion de manifestations
-sportives;
-b) important service de maintien de l'ordre: l'engagement des effectifs
-supplémentaires de la police conduisant notamment à la révocation des
-congés, à la suppression des vacances voire à l'appel de renforts provenant
-d'autres cantons, ceci en vue d'assurer la sécurité publique.
+Les mesures sécuritaires s'inscriront notamment dans les domaines suivants:
 
-Participation des
-organisateurs
+a) l'existence d'un concept de sécurité;
+b) la gestion des flux de supporters;
+c) la fouille des supporters;
+d) le comportement du personnel de sécurité.
+4
 
-Art. 4 1La participation des organisateurs est fixée à 80% du coût effectif des
-frais engagés pour garantir la sécurité publique.
+La police neuchâteloise contrôle systématiquement l'application des critères
+au début de chaque match et détermine en fonction de ceux-ci la participation
+financière de l'organisateur aux frais de sécurité publique.
+b) circonstances
+exceptionnelles
+de caractère
+sportif
+
+Art. 4 1Le montant des frais de sécurité publique mis à la charge de
+l'organisateur peut être réduit, par le Conseil d'Etat, en-dessous de la limite
+fixée par l'article 2 du présent règlement pour tenir compte de circonstances
+exceptionnelles, tels que notamment:
+a) la ligue dans laquelle l'organisateur évolue;
 o
 
-FO 2008 N 32
+FO 2015 N 35
 1)
-RS 120
-2)
-RS 120.2
-3)
-RSN 561.1
-4)
-RSN 152.150
+RSN 561.15
 
 1
 
 561.161
+b) le caractère populaire de la manifestation.
 2
 
-Le montant des frais peut être réduit en fonction des mesures prises par les
-organisateurs pour éviter les comportements violents ou les actes de violence.
-3
+Une réduction peut également intervenir dans ce contexte pour marquer le
+soutien de l'Etat à une manifestation.
+Emoluments
 
-La police neuchâteloise définit les critères de réduction.
+Art. 5 Les émoluments relatifs à l'examen de la demande par la police
+neuchâteloise et à la décision d'autorisation sont fixés par l'arrêté fixant le tarif
+des émoluments de la police neuchâteloise, du 18 décembre 20132).
 
-4
+Abrogation du droit Art. 6
+en vigueur
 
-La participation minimale des organisateurs est fixée à 60% du coût effectif
-des frais engagés.
-Procédure
-a) évaluation et
-information
+L'arrêté relatif à la facturation des frais de sécurité publique des
+manifestations sportives exposées à la violence, du 23 juin 20083), est abrogé.
 
-Art. 5 1La police neuchâteloise procède à l'évaluation des risques et des frais
-de sécurité pour chacune des rencontres.
-2
-
-Elle informe les organisateurs du montant relatif à chaque manifestation.
-
-b) établissement
-et transmission
-de la facture
-
-Art. 6 Une facture est établie pour chaque manifestation et adressée
-directement aux organisateurs par la police neuchâteloise.
-
-c) titre exécutoire
-
-Art. 7 Les factures établies par la police neuchâteloise valent titre exécutoire
-en faveur de l'Etat, au sens de l'article 80 de la loi fédérale sur la poursuite
-pour dettes et la faillite (LP), du 11 avril 18895).
-
-d) voies de
-recours
-
-Art. 86) 1Les factures établies en vertu du présent arrêté peuvent faire l'objet
-d'un recours auprès du Département de la justice, de la sécurité et de la
-culture (ci-après: le département).
-2
-
-Les décisions du département peuvent faire l'objet d'un recours au Tribunal
-cantonal.
-3
-
-Au surplus, la loi sur la procédure et la juridiction administratives (LPJA), du
-27 juin 19797), est applicable.
-Entrée en vigueur
-et publication
-
-Art. 9
+Entrée en vigueur / Art. 7
+Publication
 
 1
 
-Le présent arrêté entre en vigueur au 1er juillet 2008.
+Le présent règlement entre en vigueur immédiatement.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-6)
-
-7)
+2)
+3)
 
 2
 
-RS 281.1
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. La
-désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-RSN 152.130
+RSN 561.11
+FO 2008 N° 32
