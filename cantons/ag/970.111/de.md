@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.111"
 title: "Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/561/show_as_json"
+version: "2015-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/2139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/100"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getr
 
 (Gastgewerbeverordnung, GGV)
 
-Vom 25.03.1998 (Stand 01.09.2005)
+Vom 25.03.1998 (Stand 01.09.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -193,7 +193,7 @@ beschliesst:
 - a) Für die Bearbeitung der Meldung über die dauerhafte Aufnahme der Wirtetätigkeit
 - b) Für die Bearbeitung der Meldung von Änderungen in der Betriebsführung
 - c) Für die Abnahme der Wirtefachprüfung pro Prüfungsfach der Haupt-, Nach- und Ergänzungsprüfung
-- d) Für die Prüfung von Gesuchen für den Kleinhandel mit Spirituosen
+- d) \* Für die Prüfung von Gesuchen für den Kleinhandel mit Spirituosen nach Aufwand
 - e) Für die Prüfung von Gesuchen auf Verlängerung der Öffnungszeit für einen bestimmten Anlass
 
 ###### § 24 Alkoholabgabe
@@ -205,6 +205,14 @@ beschliesst:
 <sup>3</sup> Bei Aufnahme der Wirte- oder Verkaufstätigkeit während einer Veranlagungsperiode wird die Alkoholabgabe bis zur nächsten ordentlichen Veranlagung nach Ermessen festgesetzt.
 
 <sup>4</sup> Die Alkoholabgabe ist im Voraus zu entrichten.
+
+###### § 24a \* Einzelanlässe
+
+<sup>1</sup> Die Alkoholabgabe für den Kleinhandel mit Spirituosen an Einzelanlässen beträgt:
+
+- a) Für Einzelanlässe, die höchstens einen Tag dauern
+- b) Für Einzelanlässe, die mehrere Tage dauern, pro Folgetag
+- c) Für Einzelanlässe, die mehrere Tage dauern und mehrere Festwirtschaften umfassen
 
 # 5. Verfahren
 
@@ -268,6 +276,8 @@ Pfirter
 | 10.08.2005 | 01.09.2005 | § 24 Abs. 1 | geändert | 2005 S. 461 |
 | 10.08.2005 | 01.09.2005 | § 24 Abs. 2 | geändert | 2005 S. 461 |
 | 10.08.2005 | 01.09.2005 | § 28 | totalrevidiert | 2005 S. 462 |
+| 01.07.2015 | 01.09.2015 | § 23 Abs. 1, lit. d) | geändert | 2015/4-03 |
+| 01.07.2015 | 01.09.2015 | § 24a | eingefügt | 2015/4-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -279,8 +289,10 @@ Pfirter
 | § 10 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 18 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 22 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
+| § 23 Abs. 1, lit. d) | 01.07.2015 | 01.09.2015 | geändert | 2015/4-03 |
 | § 24 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 24 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
+| § 24a | 01.07.2015 | 01.09.2015 | eingefügt | 2015/4-03 |
 | § 28 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 462 |
 
 [^1]: SAR 970.100
