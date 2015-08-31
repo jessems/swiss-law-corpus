@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20140901-it-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20150901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 1° settembre 2014)
+del 14 giugno 2004 (Stato 1° settembre 2015)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -181,8 +181,8 @@ umane e sociali.
 4 Il ciclo bachelor è considerato superato con l’acquisizione di 120 crediti ECTS. Il
 
 superamento del ciclo bachelor è la condizione per passare al ciclo master. È fatto
-salvo l’articolo 31 capoverso 1 dell’ordinanza del 14 giugno 20047 sulla verifica degli
-studi al PFL.8
+salvo l’articolo 31 capoverso 1 dell’ordinanza del 14 giugno 2004 7 sulla verifica
+degli studi al PFL.8
 
 Sezione 3: Master
 Art. 9
@@ -321,11 +321,11 @@ Bachelor e master
 
 Sezione/Campo
 
-Designazione professionale
-del titolare del master
+Designazione professionale del titolare
+del master
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Ingegneria civile
 Civil Engineering
@@ -334,7 +334,7 @@ Ingegnere civile
 (ing. civ. dipl. PF)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Scienze e ingegneria
 Ingegnere ambientale
@@ -344,7 +344,7 @@ Environmental Sciences and
 Engineering
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Ingegneria meccanica
 Mechanical Engineering
@@ -353,7 +353,7 @@ Ingegnere meccanico
 (ing. mecc. dipl. PF)
 
 Bachelor of Science BSc
-Master of Science MSc
+Master* of Science MSc
 
 Microtecnica
 Microengineering
@@ -370,7 +370,7 @@ Ingegnere elettronico
 (ing. el. dipl. PF)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Sistemi di comunicazione
 Communication Systems
@@ -380,21 +380,28 @@ comunicazione
 (ing. sist. com. dipl. PF)
 
 Bachelor of Science BSc
-Master of Science MSc
+
+Fisica
+Physics
+
 Master* of Science MSc
 
 Fisica
 Physics
+
+Fisico (fis. dipl. PF)
+
+Master of Science MSc
+
 Ingegneria fisica
 Applied Physics
 
-Fisico (fis. dipl. PF)
 Ingegnere fisico
 (ing. fis. dipl. PF)
 
-Master* of Science MSc
-PF Losanna –
-PF Zurigo***
+Master of Science MSc
+PF Losanna – PF
+Zurigo***
 
 Ingegneria nucleare
 Nuclear Engineering
@@ -409,22 +416,12 @@ chimica
 Chemistry and Chemical
 Engineering
 
-Master of Science MSc
-
-Chimica molecolare
-e biologica
-Molecular and Biological
-Chemistry
-
 11
 
 6
 
-Chimico
-(chim. dipl. PF)
-
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 19 mag. 2014, in vigore dal
-1° set. 2014 (RU 2014 2181).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 18 mag. 2015, in vigore dal
+1° set. 2015 (RU 2015 2535).
 
 414.132.3
 
@@ -434,25 +431,34 @@ Bachelor e master
 
 Sezione/Campo
 
-Designazione professionale
-del titolare del master
+Designazione professionale del titolare
+del master
 
 Master* of Science MSc
 
-Ingegneria chimica e
-biotecnologie
-Chemical Engineering
-and Biotechnology
+Chimica molecolare e
+biologica
+Molecular and Biological
+Chemistry
+
+Chimico
+(chim. dipl. PF)
+
+Master of Science MSc
 
 Ingegnere chimico
+Ingegneria chimica e
 (ing. chim. dipl. PF)
+biotecnologie
+Chemical Engineering and
+Biotechnology
 
 Bachelor of Science BSc
 
 Matematica
 Mathematics
 
-Master of Science MSc
+Master* of Science MSc
 
 Matematica
 Mathematics
@@ -460,7 +466,7 @@ Mathematics
 Matematico
 (mat. dipl. PF)
 
-Master* of Science MSc
+Master of Science MSc
 
 Ingegneria matematica
 Applied Mathematics
@@ -468,17 +474,17 @@ Applied Mathematics
 Ingegnere matematico
 (ing. mat. dipl. PF)
 
-Master* of Science MSc
-PF Losanna –
-HEP Vaud****
+Master of Science MSc
+PF Losanna – HEP
+Vaud ****
 
 Matematica per
-l’insegnamento
-
 Matematico per
 l’insegnamento
+l’insegnamento
+Mathematics for education (mat. ins. dipl. PF-HEP)
 
-Master* of Science MSc
+Master of Science MSc
 
 Scienze e ingegneria
 computazionali
@@ -486,11 +492,11 @@ Computational Science
 and Engineering
 
 Ingegnere in scienze
-computazionali (ing. sc.
-comput. dipl. PF)
+computazionali
+(ing. sc. comput. dipl. PF)
 
 Bachelor of Science BSc
-Master of Science MSc
+Master* of Science MSc
 
 Informatica
 Computer Science
@@ -501,8 +507,8 @@ Ingegnere informatico
 Bachelor of Science BSc
 Master of Science MSc
 
-Scienza e ingegneria
-dei materiali
+Scienza e ingegneria dei
+materiali
 Materials Science and
 Engineering
 
@@ -511,7 +517,7 @@ materiali
 (ing. sc. mat. dipl. PF)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Architettura
 Architecture
@@ -520,10 +526,10 @@ Architetto
 (arch. dipl. PF)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
-Scienze e
-tecnologie della vita
+Scienze e tecnologie della
+vita
 Life Sciences and
 Technology
 
@@ -532,7 +538,7 @@ tecnologie della vita
 (ing. sc. e tecn. della vita
 dipl. PF)
 
-Master* of Science MSc
+Master of Science MSc
 
 Bioingegneria
 Bioengineering
@@ -540,26 +546,13 @@ Bioengineering
 Ingegnere in bioingegneria
 (ing. bioing. dipl. PF)
 
-Master* of Science MSc
+Master of Science MSc
 
 Ingegneria finanziaria
 Financial Engineering
 
 Ingegnere finanziario
 (ing. fin. dipl. PF)
-
-Master* of Science MSc
-
-Gestione, tecnologia
-e imprenditoria
-Management,
-Technology and
-Entrepreneurship
-
-Ingegnere in gestione tecnologia e imprenditoria (ing.
-gest. tecn. imp. dipl. PF)
-
-Mathematics for education (mat. ins. dipl. PF-HEP)
 
 7
 
@@ -571,10 +564,22 @@ Bachelor e master
 
 Sezione/Campo
 
-Designazione professionale
-del titolare del master
+Designazione professionale del titolare
+del master
 
-Master* of Science MSc
+Master of Science MSc
+
+Gestione, tecnologia e
+imprenditoria
+Management, Technology
+and Entrepreneurship
+
+Ingegnere in gestione,
+tecnologia e imprenditoria
+(ing. gest. tecn. imp. dipl.
+PF)
+
+Master of Science MSc
 
 Gestione dell’energia e
 sostenibilità
@@ -583,19 +588,22 @@ Sustainability
 
 Ingegnere in gestione
 dell’energia e sostenibilità
-
-*
-**
-
 (ing. ener. gest. sost. dipl.
 PF)
 
-per il master sono richiesti 120 crediti ECTS (per il ciclo master 90 crediti)
+*
+
+per il master sono richiesti 90 crediti ECTS (per il ciclo master 60 crediti), per gli altri 120
+crediti.
+
+**
+
 master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
-per sistemi integrati, di 120 crediti, che si conclude con un Master of Science in ingegneria
-elettrica ed elettronica conferito in comune con altre due istituzioni universitarie
-*** master conferito in comune con il PFZ
-**** master conferito in comune con la Haute école pédagogique du canton de Vaud
+per sistemi integrati che si conclude con un Master of Science in ingegneria elettrica e
+elettronica conferito in comune con altre due istituzioni universitarie.
+
+*** master conferito in comune con il PFZ.
+**** master conferito in comune con la Haute école pédagogique du canton de Vaud.
 
 8
 

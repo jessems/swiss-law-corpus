@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20140901-fr-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20150901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Ecole polytechnique fédérale de Lausanne
 414.132.3
 
 (Ordonnance sur la formation à l’EPFL)
-du 14 juin 2004 (Etat le 1er septembre 2014)
+du 14 juin 2004 (Etat le 1er septembre 2015)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -47,9 +47,9 @@ Art. 3
 
 Titres
 
-1 L’EPFL décerne les titres suivants dans ses domaines d’études (sections ou domai-
+1 L’EPFL décerne les titres suivants dans ses domaines d’études (sections ou do-
 
-nes):3
+maines):3
 a.
 
 le bachelor;
@@ -83,9 +83,9 @@ master, la désignation professionnelle du titulaire, ainsi qu’une éventuelle
 
 autre haute école. Il est délivré à l’étudiant exmatriculé de l’EPFL avant d’obtenir le
 master.
-4 Tout titulaire du diplôme de l’EPFL (art. 15, al. 1) est autorisé à se présenter com-
+4 Tout titulaire du diplôme de l’EPFL (art. 15, al. 1) est autorisé à se présenter
 
-me titulaire du master de l’EPFL (annexe I).
+comme titulaire du master de l’EPFL (annexe I).
 5 La liste des titres et désignations correspondantes selon les domaines d’études
 
 figure dans l’annexe I de la présente ordonnance.
@@ -102,8 +102,7 @@ Crédits d’études ECTS
 
 1 L’EPFL attribue des crédits pour les prestations d’études contrôlées, conformé-
 
-ment au système européen de transfert et d’accumulation de crédits d’études (European Credit Transfer and Accumulation System, ci-après ECTS). Le nombre de crédits défini pour une matière est fonction du volume de travail à fournir pour
-atteindre l’objectif de formation.
+ment au système européen de transfert et d’accumulation de crédits d’études (European Credit Transfer and Accumulation System, ci-après ECTS). Le nombre de crédits défini pour une matière est fonction du volume de travail à fournir pour atteindre l’objectif de formation.
 2 Les crédits ECTS sont acquis de façon cumulative selon les conditions définies par
 
 l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL4. Les règlements
@@ -341,11 +340,10 @@ Bachelor et master
 
 Sections / Domaines
 
-Désignation professionnelle
-accompagnant le master
+Désignation professionnelle accompagnant le master
 
-Bachelor of Science BS
-Master* of Science MSc
+Bachelor of Science BSc
+Master of Science MSc
 
 Génie civil
 Civil Engineering
@@ -354,10 +352,10 @@ Ingénieur civil
 (ing. civ. dipl. EPF)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
-Sciences et ingénierie
-de l’environnement
+Sciences et ingénierie de
+l’environnement
 Environmental Sciences
 and Engineering
 
@@ -365,7 +363,7 @@ Ingénieur en environnement
 (ing. env. dipl. EPF)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Génie mécanique
 Mechanical Engineering
@@ -374,7 +372,7 @@ Ingénieur mécanicien
 (ing. méc. dipl. EPF)
 
 Bachelor of Science BSc
-Master of Science MSc
+Master* of Science MSc
 
 Microtechnique
 Microengineering
@@ -391,30 +389,37 @@ Ingénieur électricien
 (ing. él. dipl. EPF)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Systèmes de
 communication
 Communication Systems
 
-Ingénieur en systèmes
-de communication
+Ingénieur en systèmes de
+communication
 (ing. sys. com. dipl. EPF)
 
 Bachelor of Science BSc
-Master of Science MSc
+
+Physique
+Physics
+
 Master* of Science MSc
 
 Physique
 Physics
+
+Physicien (phys. dipl. EPF)
+
+Master of Science MSc
+
 Ingénierie physique
 Applied Physics
 
-Physicien (phys. dipl. EPF)
 Ingénieur physicien
 (ing. phys. dipl. EPF)
 
-Master* of Science MSc
+Master of Science MSc
 EPF Lausanne – ETH
 Zürich***
 
@@ -430,7 +435,7 @@ Chimie et génie chimique
 Chemistry and Chemical
 Engineering
 
-Master of Science MSc
+Master* of Science MSc
 
 Chimie moléculaire et
 biologique
@@ -444,8 +449,8 @@ Chemistry
 Chimiste
 (chim. dipl. EPF)
 
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 19 mai 2014, en
-vigueur depuis le 1er sept. 2014 (RO 2014 2181).
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 18 mai 2015, en
+vigueur depuis le 1er sept. 2015 (RO 2015 2535).
 
 414.132.3
 
@@ -455,25 +460,23 @@ Bachelor et master
 
 Sections / Domaines
 
-Désignation professionnelle
-accompagnant le master
+Désignation professionnelle accompagnant le master
 
-Master* of Science MSc
+Master of Science MSc
 
 Génie chimique et
-biotechnologie
-Chemical Engineering
-and Biotechnology
-
 Ingénieur chimiste
+biotechnologie
 (ing. chim. dipl. EPF)
+Chemical Engineering and
+Biotechnology
 
 Bachelor of Science BSc
 
 Mathématiques
 Mathematics
 
-Master of Science MSc
+Master* of Science MSc
 
 Mathématiques
 Mathematics
@@ -481,7 +484,7 @@ Mathematics
 Mathématicien
 (math. dipl. EPF)
 
-Master* of Science MSc
+Master of Science MSc
 
 Ingénierie mathématique
 Applied Mathematics
@@ -489,9 +492,9 @@ Applied Mathematics
 Ingénieur mathématicien
 (ing. math. dipl. EPF)
 
-Master* of Science MSc
+Master of Science MSc
 EPF Lausanne – HEP
-Vaud****
+Vaud ****
 
 Mathématiques pour
 Mathématicien pour
@@ -499,7 +502,7 @@ l’enseignement
 l’enseignement
 Mathematics for education (math. ens. dipl. EPF-HEP)
 
-Master* of Science MSc
+Master of Science MSc
 
 Science et ingénierie
 computationnelles
@@ -511,6 +514,7 @@ computationnelles
 (ing. sc. comput. dipl. EPF)
 
 Bachelor of Science BSc
+Master* of Science MSc
 
 Informatique
 Computer Science
@@ -518,20 +522,29 @@ Computer Science
 Ingénieur informaticien
 (ing. info. dipl. EPF)
 
-Science et génie
-des matériaux
+Bachelor of Science BSc
+Master of Science MSc
+
+Science et génie des
+matériaux
 Materials Science and
 Engineering
 
-Ingénieur en science
-des matériaux
+Ingénieur en science des
+matériaux
 (ing. sc. mat. dipl. EPF)
+
+Bachelor of Science BSc
+Master of Science MSc
 
 Architecture
 Architecture
 
 Architecte
 (arch. dipl. EPF)
+
+Bachelor of Science BSc
+Master of Science MSc
 
 Sciences et technologies
 du vivant
@@ -543,7 +556,7 @@ technologies du vivant
 (ing. sc. technol. viv. dipl.
 EPF)
 
-Master* of Science MSc
+Master of Science MSc
 
 Bioingénierie
 Bioengineering
@@ -551,7 +564,7 @@ Bioengineering
 Ingénieur en bioingénierie
 (ing. bioing. dipl. EPF)
 
-Master* of Science MSc
+Master of Science MSc
 
 Ingénierie financière
 Financial Engineering
@@ -560,27 +573,18 @@ Ingénieur en sciences
 financières
 (ing. fin. dipl. EPF)
 
-Master* of Science MSc
+Master of Science MSc
 
 Management, technologie
 et entrepreneuriat
-Management,
-Technology and
-Entrepreneurship
+Management, Technology
+and Entrepreneurship
 
 Ingénieur en management,
 technologie et
 entrepreneuriat
 (ing. manag. techn. entrepr.
 dipl. EPF)
-
-Master of Science MSc
-Bachelor of Science BSc
-Master of Science MSc
-Bachelor of Science BSc
-Master* of Science MSc
-Bachelor of Science BSc
-Master* of Science MSc
 
 7
 
@@ -592,10 +596,9 @@ Bachelor et master
 
 Sections / Domaines
 
-Désignation professionnelle
-accompagnant le master
+Désignation professionnelle accompagnant le master
 
-Master* of Science MSc
+Master of Science MSc
 
 Gestion de l’énergie et
 durabilité
@@ -610,8 +613,9 @@ EPF)
 *
 **
 
-master à 120 crédits ECTS (cycle master à 90 crédits)
-master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, de 120 crédits, aboutissant à un master of science en Génie
+masters à 90 crédits ECTS (cycle master à 60 crédits), les autres étant à 120 crédits
+master offrant également une voie de formation spécialisée en Micro- and
+Nanotechnologies in Integrated Systems, aboutissant à un master of science en Génie
 électrique et électronique décerné en commun avec deux autres institutions universitaires
 *** master décerné en commun avec l’EPFZ
 **** master décerné en commun avec la Haute école pédagogique du canton de Vaud
