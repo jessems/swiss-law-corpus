@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150701-it-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° giugno 2015)
+del 4 aprile 2007 (Stato 1° settembre 2015)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -722,8 +722,8 @@ del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del 21 ago. 20
 (RU 2014 2637), del 29 set. 2014 (RU 2014 3125), del 24 ott. 2014 (RU 2014 3681), del
 19 dic. 2014 (RU 2015 21), dell’O del DFF del 19 gen. 2015, in vigore 1° feb. 2015 (RU
 2015 309), della DGD del 22 gen. 2015 (RU 2015 363), del 27 mar. 2015 (RU 2015 995)
-del 23 apr. 2015 (RU 2015 1247), del 26 mag. 2015 (RU 2015 1641) e del 25 giu. 2015,
-in vigore dal 1° lug. 2015 (RU 2015 2257).
+del 23 apr. 2015 (RU 2015 1247), del 26 mag. 2015 (RU 2015 1641), del 25 giu. 2015
+(RU 2015 2257) e del 19 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2945).
 
 11
 
@@ -783,9 +783,8 @@ Carni e frattaglie commestibili di
 0301.
 
 Piccole trote arcobaleno (Onco91 00 rhynchus mykiss) d’un peso unitario
-non
-eccedente 100 g e d’una lunghezza non
-superiore a 20 cm
+non eccedente 100 g e d’una lunghezza
+non superiore a 20 cm
 
 16
 
@@ -881,9 +880,6 @@ Voce di tariffa
 
 Designazione della merce
 
-Siero di latte in polvere, demineralizza10 00 to
-
-10 19
 11 10
 19 10
 21 10
@@ -896,28 +892,7 @@ Siero di latte in polvere, demineralizza10 00 to
 
 99 19
 
-Burro di capra
-Uova da incubare
-
-per la fabbricazione di
-prodotti alimentari o
-come foraggio di
-complemento per
-animali giovani
-per la fabbricazione di
-prodotti farmaceutici
-per la produzione di
-pulcini da ingrasso
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
 50.—
-
-20.––
-1.—
 
 Uova di volatili, in guscio, fresche
 
@@ -929,8 +904,7 @@ all’industria alimentare
 Uova di volatili, in guscio, fresche
 
 come uova di trasformazione destinate
-all’industria alimentare,
-per l’ottenimento di
+all’industria alimentare, per l’ottenimento di
 tuorli liquidi destinati
 alla fabbricazione
 industriale di prodotti
@@ -963,6 +937,9 @@ liquori
 
 1.—
 
+Burro di capra
+Uova da incubare
+
 Tuorli liquidi
 
 Merci di questa voce
@@ -970,6 +947,25 @@ Merci di questa voce
 Cipolle di tulipani, allo stato di riposo
 10 10 vegetativo
 20 20
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+per la fabbricazione di
+prodotti alimentari o
+come foraggio di
+complemento per
+animali giovani
+per la fabbricazione di
+prodotti farmaceutici
+per la produzione di
+pulcini da ingrasso
+
+Siero di latte in polvere, demineralizza10 00 to
+
+10 19
 
 Impiego
 
@@ -983,6 +979,9 @@ Ciliegie
 21 11
 29 10
 29 11
+
+20.––
+1.—
 
 1.—
 
@@ -1348,7 +1347,6 @@ forma di pellets, di cereali
 11 19 – – semolino di grano duro
 11 99 – – altri
 13 90 – – di granoturco
-13 90 – – di granoturco
 
 16
 
@@ -1359,8 +1357,6 @@ per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la produzione di
-alcol o per usi tecnici
 
 Dazio di
 favore
@@ -1373,13 +1369,13 @@ esente
 
 1.50
 
-7.50
+8.00
 
-7.50
+8.00
 
-7.50
+8.00
 
-7.50
+8.00
 
 20.—
 20.—
@@ -1388,7 +1384,6 @@ esente
 4.50
 4.50
 40.—
-4.50
 4.50
 
 631.012
@@ -1399,6 +1394,7 @@ Voce di tariffa
 
 Designazione della merce
 
+13 90 – – di granoturco
 – – di altri cereali
 19 19 – – – di segala, di frumento segalato
 o di triticale
@@ -1435,29 +1431,36 @@ perlati, tagliati o spezzati)
 
 Impiego
 
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
+per la produzione di
+alcol o per usi tecnici
+
+4.50
+
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+
 40.—
+
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+
 40.—
 10.—
 10.—
@@ -1608,7 +1611,7 @@ l’alimentazione umana
 ––.20
 
 10.—
-14.40
+15.00
 
 10.—
 10.—
@@ -2114,44 +2117,44 @@ basta.
 
 Impiego
 
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per la fabbricazione
+di grassi o di oli
+commestibili
+
+per la fabbricazione
+di grassi o di oli
+commestibili
+
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-per la fabbricazione
-di grassi o di oli
-commestibili
-
 139.75
-
-per la fabbricazione
-di grassi o di oli
-commestibili
-
-146.15
 
 140.90
 
 144.90
+
+146.15
 
 23
 
@@ -2487,44 +2490,44 @@ basta.
 
 Impiego
 
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per raffinazione successiva e poi fabbricazione di grassi ed oli
+commestibili
+(La raffinazione
+successiva comprende
+una o più delle seguenti
+fasi della raffinazione:
+desacidificazione,
+decolorazione,
+deodorizzazione)
+per la fabbricazione
+di grassi o di oli
+commestibili
+
+per la fabbricazione
+di grassi o di oli
+commestibili
+
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-per raffinazione successiva e poi fabbricazione di grassi ed oli
-commestibili
-(La raffinazione
-successiva comprende
-una o più delle seguenti
-fasi della raffinazione:
-desacidificazione,
-decolorazione,
-deodorizzazione)
-per la fabbricazione
-di grassi o di oli
-commestibili
-
 139.75
-
-per la fabbricazione
-di grassi o di oli
-commestibili
-
-146.15
 
 140.90
 
 144.90
+
+146.15
 
 27
 
@@ -2845,7 +2848,8 @@ Grassi e oli animali o vegetali e loro
 10 91 frazioni, diversi dagli oli di cocco o di
 20 93 salmisti, parzialmente o totalmente
 idrogenati, interesterificati, riesterificati
-o elaidinizzati, raffinati, ma non altrimenti preparati, raffinati
+o elaidinizzati, raffinati, ma non
+altrimenti preparati, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
 solo se le frazioni subiscono un
@@ -2860,7 +2864,8 @@ Grassi e oli animali o vegetali e loro
 10 99 frazioni, diversi dagli oli di cocco o di
 20 98 salmisti, parzialmente o totalmente
 idrogenati, interesterificati, riesterificati
-o elaidinizzati, raffinati, ma non altrimenti preparati, raffinati
+o elaidinizzati, raffinati, ma non
+altrimenti preparati, raffinati
 Osservazione:
 L’agevolazione doganale è accordata
 solo se le frazioni subiscono un
@@ -2878,7 +2883,8 @@ o oli di questo capitolo
 Miscele non alimentari di oli
 00 19 vegetali
 1518.
-Miscele non alimentari di grassi anima00 97 li
+Miscele non alimentari di grassi
+00 97 animali
 
 Impiego
 
@@ -3042,8 +3048,8 @@ lavorazione industriale
 per l’ulteriore
 lavorazione industriale
 per l’ulteriore lavorazione e condizionamento in recipienti
-ermeticamente chiusi di
-5 kg o meno, nonché
+ermeticamente chiusi
+di 5 kg o meno, nonché
 fabbricazione
 industriale di polvere di
 pomodoro
@@ -3888,7 +3894,8 @@ Cordura, filati testurizzati, di poli32 00 ammidi, aventi un titolo di 560 dtex
 Filati di filamenti sintetici (fili di
 44 00 elastomero), di poliuretano, greggi,
 49 00 imbianchiti od appannati in bianco, non
-59 00 testurizzati, non ritorti, non condizionati per la vendita al minuto
+59 00 testurizzati, non ritorti, non condizionati
+per la vendita al minuto
 5402.
 Filati di filamenti sintetici
 31 00
