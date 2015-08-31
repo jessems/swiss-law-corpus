@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/538"
 title: "Ordonnance du 26 août 2009 sur la coopération opérationnelle avec les autres Etats Schengen en vue de la protection des frontières extérieures de l'espace Schengen (OCOFE)"
 short: "OCOFE"
 lang: "fr"
-version: "2014-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20141229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-538-20141229-fr-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-538-20150901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la coopération opérationnelle avec les autres Etats
 Schengen en vue de la protection des frontières extérieures
 de l’espace Schengen
 (OCOFE)
-du 26 août 2009 (Etat le 29 décembre 2014)
+du 26 août 2009 (Etat le 1er septembre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, et 130 de la loi du 18 mars 2005 sur les douanes1,
@@ -34,7 +34,54 @@ Objet
 1 La présente ordonnance règle les modalités de la coopération opérationnelle avec
 
 les autres Etats Schengen aux frontières extérieures de l’espace Schengen au sens
-des règlements (CE) no 2007/20043 (règlement FRONTEX) et no 863/20074 (règlement RABIT), ainsi que l’engagement de conseillers en matière de documents.
+des règlements européens suivants:
+a.
+
+règlement (CE) no 2007/20043 (règlement FRONTEX);
+
+b.
+
+règlement (CE) no 863/20074 (règlement RABIT);
+
+c.
+
+règlement (UE) no 1052/20135 (règlement EUROSUR).6
+
+1bis Elle règle en outre l’engagement de conseillers en matière de documents.7
+
+RO 2009 4553
+1
+RS 631.0
+2
+RS 172.220.1
+3
+Règlement (CE) no 2007/2004 du Conseil du 26 octobre 2004 portant création d’une
+Agence européenne pour la gestion de la coopération opérationnelle aux frontières
+extérieures des Etats membres de l’UE, JO L 349 du 25.11.2004, p. 1; modifié en dernier
+lieu par le règlement (UE) no 656/2014, JO L 189 du 27.6.2014, p. 93.
+4
+Règlement (CE) no 863/2007 du Parlement européen et du Conseil du 11 juillet 2007
+instituant un mécanisme de création d’équipes d’intervention rapide aux frontières et
+modifiant le règlement (CE) n° 2007/2004 du Conseil pour ce qui a trait à ce mécanisme
+et définissant les tâches et compétences des agents invités, version du JO L 199 du
+31.7.2007, p. 30.
+5
+Règlement (UE) no 1052/2013 du Parlement européen et du Conseil du 22 octobre 2013
+portant création du système européen de surveillance des frontières (EUROSUR), version
+du JO L 295 du 6.11.2013, p. 11.
+6
+Nouvelle teneur selon le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
+(RO 2015 2749).
+7
+Introduit par le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
+(RO 2015 2749).
+
+1
+
+631.062
+
+Régime général douanier
+
 2 Pour le personnel suisse visé à l’art. 2, let. a, la présente ordonnance règle les
 
 modalités de l’engagement, dans la mesure où l’Etat d’affectation n’est pas compétent en la matière, ainsi que les particularités des rapports de travail.
@@ -51,30 +98,8 @@ a.
 personnel suisse: les collaborateurs d’autorités suisses chargées de la surveillance des frontières qui, sous la direction du Corps des gardes-frontière
 (Cgfr), participent en compagnie de personnel étranger, dans d’autres Etats
 Schengen, à des engagements visant à protéger les frontières extérieures de
-
-RO 2009 4553
-1
-RS 631.0
-2
-RS 172.220.1
-3
-R (CE) no 2007/2004 du Conseil du 26 oct. 2004 portant création d’une Agence
-européenne pour la gestion de la coopération opérationnelle aux frontières extérieures des
-Etats membres de l’UE, JO L 349 du 25.11.2004, p. 1; modifié par le R (CE) no
-863/2007, JO L 199 du 31.7.2007, p. 30.
-4
-R (CE) no 863/2007 du Parlement européen et du Conseil du 11 juillet 2007 instituant un
-mécanisme de création d’équipes d’intervention rapide aux frontières et modifiant le R
-(CE) no 2007/2004 du Conseil pour ce qui a trait à ce mécanisme et définissant les tâches
-et compétences des agents invités, JO L 199 du 31.7.2007, p. 30.
-
-1
-
-631.062
-
-Régime général douanier
-
 l’espace Schengen ou qui exercent l’activité de conseiller en matière de documents dans des Etats Schengen ou des Etats tiers;
+
 b.
 
 personnel étranger: les collaborateurs d’autorités étrangères chargées de la
@@ -93,7 +118,8 @@ Compétences
 1 Le Cgfr a compétence pour la collaboration avec l’Agence européenne pour la
 
 gestion de la coopération opérationnelle aux frontières extérieures des Etats
-membres de l’Union européenne (FRONTEX). En particulier:
+membres de l’Union européenne (FRONTEX) et pour la collaboration et l’échange
+d’informations sur la base du règlement EUROSUR8. En particulier:9
 a.
 
 il est représenté dans le conseil d’administration de FRONTEX;
@@ -105,16 +131,34 @@ FRONTEX;
 
 c.
 
-il a compétence pour la mise en œuvre des décisions du conseil d’administration et peut conclure à cet effet des conventions avec FRONTEX.
+il a compétence pour la mise en œuvre des décisions du conseil d’administration et peut conclure à cet effet des conventions avec FRONTEX;
 
+d.10 il a compétence pour la mise en service et l’exploitation du centre national
+de coordination au sens de l’art. 5 du règlement EUROSUR.
 2 En cas d’engagement en Suisse, il a compétence:
 
 a.
 
+8
+9
+10
+
+2
+
 pour la présentation, auprès de FRONTEX, de demandes de déploiement
 d’équipes d’engagement en Suisse ainsi que pour la participation à l’élaboration du plan d’engagement;
+Cf. note de bas de page relative à l’art. 1, al. 1, let. c.
+Nouvelle teneur selon le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
+(RO 2015 2749).
+Introduite par le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
+(RO 2015 2749).
+
+Coopération opérationnelle avec les autres Etats Schengen en vue
+de la protection des frontières extérieures de l’espace Schengen. O
 
 b.
+
+631.062
 
 pour la conduite opérationnelle du personnel étranger.
 
@@ -145,24 +189,17 @@ tions régissant la formation, le perfectionnement et le départ du pool sont fi
 une convention additionnelle au contrat de travail existant.
 3 Les règles d’engagement applicables à chaque collaborateur du pool sont consignées par le Cgfr dans un ordre d’engagement. Celui-ci se fonde sur l’ordre d’engagement de FRONTEX.
 
-2
-
-Coopération opérationnelle avec les autres Etats Schengen en vue
-de la protection des frontières extérieures de l’espace Schengen. O
-
 Art. 5
-
-631.062
 
 Responsabilité
 
 1 La responsabilité des dommages causés par le personnel suisse à l’étranger est
 
 assumée par l’Etat d’affectation. Si les dommages ont été causés par négligence
-grave ou intentionnellement, la loi du 14 mars 1958 sur la responsabilité5 est applicable si l’Etat d’affectation exige de la Suisse le remboursement des montants payés.
+grave ou intentionnellement, la loi du 14 mars 1958 sur la responsabilité11 est applicable si l’Etat d’affectation exige de la Suisse le remboursement des montants payés.
 2 Les membres du Cgfr qui commettent une infraction lors d’un engagement à
 
-l’étranger sont soumis au droit de l’Etat d’affectation. Si cet Etat renonce à la poursuite pénale, c’est le code pénal militaire du 13 juin 19276 qui est applicable.
+l’étranger sont soumis au droit de l’Etat d’affectation. Si cet Etat renonce à la poursuite pénale, c’est le code pénal militaire du 13 juin 192712 qui est applicable.
 Art. 6
 
 Equipement et armement
@@ -170,12 +207,26 @@ Equipement et armement
 1 Le Cgfr détermine l’équipement du personnel d’engagement et assume les coûts.
 2 Le personnel suisse peut emporter à l’étranger les armes et l’équipement visés à
 
-l’art. 227 de l’ordonnance du 1er novembre 2006 sur les douanes (OD)7. Des prescriptions plus sévères de l’Etat d’affectation sont réservées.
+l’art. 227 de l’ordonnance du 1er novembre 2006 sur les douanes (OD)13. Des prescriptions plus sévères de l’Etat d’affectation sont réservées.
 3 A l’étranger, l’usage de l’arme est régi par le droit de l’Etat d’affectation, à la
 
 condition toutefois que les compétences en matière d’usage de l’arme ne soient pas
 plus étendues que celles exposées dans les art. 229 à 232 OD.
+
+11
+12
+13
+
+RS 170.32
+RS 321.0
+RS 631.01
+
+3
+
+631.062
 Art. 7
+
+Régime général douanier
 
 Exportation et réimportation d’armes, de matériel et de chiens
 de service
@@ -186,34 +237,14 @@ La carte de légitimation officielle sert de document de légitimation.
 2 L’ordonnance
 
 du 28 novembre 2014 concernant l’importation, le transit et
-l’exportation d’animaux de compagnie8 s’applique par analogie à l’exportation et à
-la réimportation de chiens de service.9
+l’exportation d’animaux de compagnie14 s’applique par analogie à l’exportation et à
+la réimportation de chiens de service.15
 Art. 8
 
 Soutien logistique
 
 Dans la mesure du possible et en cas de nécessité, les autres unités administratives
 soutiennent sur demande les engagements du personnel suisse à l’étranger en fournissant du matériel ainsi que des services de logistique et de transport.
-
-5
-6
-7
-8
-9
-
-RS 170.32
-RS 321.0
-RS 631.01
-RS 916.443.14
-Nouvelle teneur selon le ch. II 2 de l’annexe 6 à l’O du 28 nov. 2014 concernant
-l’importation, le transit et l’exportation d’animaux de compagnie, en vigueur depuis le
-29 déc. 2014 (RO 2014 4521).
-
-3
-
-631.062
-
-Régime général douanier
 
 Section 3
 Temps de travail, vacances et congés du personnel suisse à l’étranger
@@ -241,7 +272,23 @@ des exceptions dans des cas motivés.
 
 temps ou à des indemnités pour des heures d’appoint et des heures supplémentaires
 ni pour du travail du dimanche ou du travail de nuit.
+
+14
+15
+
+4
+
+RS 916.443.14
+Nouvelle teneur selon le ch. II 2 de l’annexe 6 à l’O du 28 nov. 2014 concernant
+l’importation, le transit et l’exportation d’animaux de compagnie, en vigueur depuis le
+29 déc. 2014 (RO 2014 4521).
+
+Coopération opérationnelle avec les autres Etats Schengen en vue
+de la protection des frontières extérieures de l’espace Schengen. O
+
 Art. 10
+
+631.062
 
 Voyages de vacances
 
@@ -266,15 +313,7 @@ faire et défaire ses bagages avant le début et à la fin de l’engagement.
 2 En cas de mariages, de naissances et de décès, ainsi qu’en cas de maladies et
 
 d’accidents au sens de l’art. 40, al. 3, de l’ordonnance du DFF du 6 décembre 2001
-
-4
-
-Coopération opérationnelle avec les autres Etats Schengen en vue
-de la protection des frontières extérieures de l’espace Schengen. O
-
-631.062
-
-concernant l’ordonnance sur le personnel de la Confédération (O-OPers)10, le congé
+concernant l’ordonnance sur le personnel de la Confédération (O-OPers)16, le congé
 peut être prolongé pour la durée du voyage, mais de quatre jours au maximum.
 3 Dans les cas visés à l’art. 40, al. 3, let. a à e et g, O-OPers, la DGD peut prendre en
 
@@ -294,11 +333,22 @@ Frais de voyage
 
 1 La DGD assume les frais des trajets d’aller et de retour directs. Ces frais sont
 
-calculés conformément aux art. 45, 46 et 47, al. 1, O-OPers11.
+calculés conformément aux art. 45, 46 et 47, al. 1, O-OPers17.
 2 Les frais de voyage ne sont pas pris en charge s’il existe une possibilité de transport gratuit.
 3 L’utilisation de véhicules à moteur privés n’est pas autorisée.
 
+16
+17
+
+RS 172.220.111.31
+RS 172.220.111.31
+
+5
+
+631.062
 Art. 14
+
+Régime général douanier
 
 Frais de transport des effets personnels
 
@@ -322,19 +372,6 @@ Indemnité d’engagement
 engagement. Elle sert à dédommager la personne engagée des conditions d’engagement particulières telles que la disponibilité permanente, les privations et les risques
 accrus et à compenser les coûts supplémentaires directement liés au séjour à
 l’étranger.
-
-10
-11
-
-RS 172.220.111.31
-RS 172.220.111.31
-
-5
-
-631.062
-
-Régime général douanier
-
 2 Avec l’indemnité d’engagement, les droits liés au travail du dimanche, au travail
 
 de nuit et au travail en équipe ainsi qu’au service de permanence qui naissent dans
@@ -348,7 +385,7 @@ Frais de repas et d’hébergement
 1 Le remboursement des frais de repas et d’hébergement est régi par analogie par les
 
 indemnités fixées par le DFAE sur la base de l’art. 67 de l’ordonnance du DFAE du
-20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération12.
+20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération18.
 2 La DGD peut verser pour les repas une indemnité journalière correspondant aux
 
 prix locaux en usage. Elle peut la réduire après 60 jours d’engagement.
@@ -366,7 +403,18 @@ compensations de temps pour le travail du dimanche, le travail de nuit et le tra
 équipe ainsi que pour le service de permanence.
 2 Font exception à la restriction concernant les indemnités l’allocation de résidence
 
-au sens de l’art. 43 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)13, l’allocation liée au marché de l’emploi au sens de l’art. 50 OPers et
+au sens de l’art. 43 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédé18
+
+6
+
+RS 172.220.111.343.3
+
+Coopération opérationnelle avec les autres Etats Schengen en vue
+de la protection des frontières extérieures de l’espace Schengen. O
+
+631.062
+
+ration (OPers)19, l’allocation liée au marché de l’emploi au sens de l’art. 50 OPers et
 la prime de fonction au sens de l’art. 46 OPers.
 Art. 18
 
@@ -384,20 +432,6 @@ Accidents professionnels et maladies professionnelles
 l’étranger en particulier les accidents qui surviennent en raison d’un acte de violence
 dirigé contre lui en relation avec sa fonction ainsi que ceux qui surviennent à la suite
 d’actes de guerre, par suite d’une révolution ou d’une émeute.
-
-12
-13
-
-6
-
-RS 172.220.111.343.3
-RS 172.220.111.3
-
-Coopération opérationnelle avec les autres Etats Schengen en vue
-de la protection des frontières extérieures de l’espace Schengen. O
-
-631.062
-
 2 Sont
 
 considérées comme maladies professionnelles assimilables à un accident
@@ -431,6 +465,17 @@ Subordination d’engagement et compétences
 2 Le Cgfr convient des moyens et des modalités de l’engagement avec FRONTEX et
 
 avec les autres Etats Schengen.
+
+19
+
+RS 172.220.111.3
+
+7
+
+631.062
+
+Régime général douanier
+
 3 Le personnel étranger ne peut exercer des activités relevant de la puissance pu-
 
 blique que sous la direction de personnel suisse.
@@ -450,27 +495,18 @@ Equipement et armement
 
 1 Le personnel étranger peut emporter des armes et des pièces d’équipement au sens
 
-de l’art. 227 OD14.
+de l’art. 227 OD20.
 2 L’utilisation d’armes et de moyens de contrainte est régie par les art. 229 à 232
 
 OD. Le Cgfr peut ordonner des restrictions au cas par cas.
-14
-
-RS 631.01
-
-7
-
-631.062
 Art. 25
-
-Régime général douanier
 
 Systèmes d’information et protection des données
 
 1 Le personnel étranger dispose des mêmes droits d’accès aux systèmes d’informa-
 
 tion de l’administration des douanes que les collaborateurs du Cgfr.
-2 L’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD15 est
+2 L’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD21 est
 
 applicable; toutefois, l’accès aux systèmes d’information ne peut avoir lieu que sous
 la direction de personnel suisse.
@@ -487,16 +523,34 @@ transit pour les armes et le matériel qu’il emporte en Suisse dans le cadre d
 matériel.
 2 L’ordonnance du 18 avril 2007 concernant l’importation d’animaux de compa-
 
-gnie16 s’applique par analogie à l’importation, à l’exportation et au transit de chiens
+gnie22 s’applique par analogie à l’importation, à l’exportation et au transit de chiens
 de service.
+
+20
+21
+22
+
+8
+
+RS 631.01
+RS 631.061
+[RO 2007 2769, 2008 4191, 2012 2865, 2013 3111 annexe ch. II 3. RO 2014 4521 annexe
+6 ch. I]. Voir actuellement l’O du 28 nov. 2014 concernant l’importation, le transit et
+l’exportation d’animaux de compagnie (RS 916.443.14).
+
+Coopération opérationnelle avec les autres Etats Schengen en vue
+de la protection des frontières extérieures de l’espace Schengen. O
+
 Art. 27
+
+631.062
 
 Responsabilité
 
-1 La loi du 14 mars 1958 sur la responsabilité17 s’applique aux dommages causés en
+1 La loi du 14 mars 1958 sur la responsabilité23 s’applique aux dommages causés en
 
 Suisse par le personnel étranger.
-2 Le code pénal militaire du 13 juin 192718 est applicable par analogie au personnel
+2 Le code pénal militaire du 13 juin 192724 est applicable par analogie au personnel
 
 étranger qui commet une infraction pendant un engagement en Suisse sous la direction du Cgfr.
 
@@ -507,78 +561,87 @@ Entrée en vigueur
 Art. 28
 La présente ordonnance entre en vigueur le 1er octobre 2009.
 
-15
-16
-17
-18
+23
+24
 
-8
-
-RS 631.061
-RS 916.443.14
 RS 170.32
 RS 321.0
-
-Coopération opérationnelle avec les autres Etats Schengen en vue
-de la protection des frontières extérieures de l’espace Schengen. O
-
-631.062
-
-Annexe 1
-(art. 2, let. c)
-
-Accords d’association à Schengen
-Les accords d’association à Schengen comprennent:
-
-19
-20
-21
-22
-23
-
-a.
-
-l’accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
-suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)19;
-
-b.
-
-l’accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
-de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs20;
-
-c.
-
-l’accord du 17 décembre 2004 entre la Confédération suisse, la République
-d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
-développement de l’acquis de Schengen et sur les critères et les mécanismes
-permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège21;
-
-d.
-
-l’accord du 28 avril 2005 entre la Confédération suisse et le Royaume du
-Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne22;
-
-e.
-
-le protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
-l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen23.
-
-RS 0.362.31
-RS 0.362.1
-RS 0.362.32
-RS 0.362.33
-RS 0.362.311
 
 9
 
 631.062
 
 Régime général douanier
+
+Annexe 125
+(art. 2, let. c)
+
+Accords d’association à Schengen
+Les accords d’association à Schengen comprennent:
+
+25
+26
+27
+28
+29
+30
+31
+
+10
+
+a.
+
+l’accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la communauté européenne sur l’association de la Confédération
+suisse à la mise en œuvre, à l’application et au développement de l’acquis de
+Schengen (AAS)26;
+
+b.
+
+l’accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
+de l’Union européenne et la Confédération suisse concernant les Comités qui
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs27;
+
+c.
+
+l’arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
+la Confédération suisse sur la participation de ces Etats aux travaux des
+comités qui assistent la Commission Européenne dans l’exercice de ses
+pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et
+du développement de l’acquis de Schengen28;
+
+d.
+
+l’accord du 17 décembre 2004 entre la Confédération suisse, la République
+d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
+développement de l’acquis de Schengen et sur les critères et les mécanismes
+permettant de déterminer l’Etat responsable de l’examen d’une demande
+d’asile introduite en Suisse, en Islande ou en Norvège29;
+
+e.
+
+l’accord du 28 avril 2005 entre la Confédération suisse et le Royaume du
+Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
+instituant la Communauté européenne30;
+
+f.
+
+le protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
+l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
+développement de l’acquis de Schengen31.
+
+Nouvelle teneur selon le ch. II de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
+(RO 2015 2749).
+RS 0.362.31
+RS 0.362.1
+RS 0.362.11
+RS 0.362.32
+RS 0.362.33
+RS 0.362.311
+
+631.062
+
+Coopération opérationnelle avec les autres Etats Schengen en vue
+de la protection des frontières extérieures de l’espace Schengen. O
 
 Annexe 2
 (art. 14, al. 3)
@@ -679,4 +742,10 @@ maritime/terrestre
 + 50 kg de fret
 aérien
 
-10
+11
+
+631.062
+
+12
+
+Régime général douanier
