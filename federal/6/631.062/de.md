@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/538"
 title: "Verordnung vom 26. August 2009 über die operative Zusammenarbeit mit den anderen Schengen-Staaten zum Schutz der Aussengrenzen des Schengen-Raums (VZAG)"
 short: "VZAG"
 lang: "de"
-version: "2014-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20141229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-538-20141229-de-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-538-20150901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ der Aussengrenzen des Schengen-Raums
 631.062
 
 (VZAG)
-vom 26. August 2009 (Stand am 29. Dezember 2014)
+vom 26. August 2009 (Stand am 1. September 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2 und 130 des Zollgesetzes vom 18. März 20051
@@ -33,15 +33,20 @@ Gegenstand
 1 Diese Verordnung regelt die Modalitäten der operativen Zusammenarbeit mit den
 
 anderen Schengen-Staaten an den Aussengrenzen des Schengen-Raums im Sinne der
-Verordnungen (EG) Nr. 2007/20043 (FRONTEX-Verordnung) und Nr. 863/20074
-(RABIT-Verordnung) sowie den Einsatz von Dokumentenberaterinnen und -beratern.
-2 Für das schweizerische Personal nach Artikel 2 Buchstabe a regelt diese Verord-
+folgenden EU-Verordnungen:
+a.
 
-nung die Modalitäten des Einsatzes, soweit dafür nicht der Einsatzstaat zuständig ist,
-sowie die Besonderheiten im Arbeitsverhältnis.
-3 Für das ausländische Personal nach Artikel 2 Buchstabe b regelt sie die Modalitä-
+Verordnung (EG) Nr. 2007/20043 (FRONTEX-Verordnung);
 
-ten des Einsatzes in der Schweiz.
+b.
+
+Verordnung (EG) Nr. 863/20074 (RABIT-Verordnung);
+
+c.
+
+Verordnung (EU) Nr. 1052/20135 (EUROSUR-Verordnung).6
+
+1bis Sie regelt überdies den Einsatz von Dokumentenberaterinnen und -beratern.7
 
 AS 2009 4553
 1
@@ -49,22 +54,39 @@ SR 631.0
 2
 SR 172.220.1
 3
-Verordnung (EG) Nr. 2007/2004 des Rates vom 26. Okt. 2004 zur Errichtung einer
-Europäischen Agentur für die operative Zusammenarbeit an den Aussengrenzen der
-Mitgliedstaaten der Europäischen Union, ABl. L 349 vom 25.11.2004, S. 1; geändert
-durch Verordnung (EG) Nr. 863/2007, ABl. L 199 vom 31.7.2007, S. 30.
+Verordnung (EG) Nr. 2007/2004 des Rates vom 26. Oktober 2004 zur Errichtung einer
+Europäischen Agentur für die operative Zusammenarbeit an den Aussengrenzen der Mitgliedstaaten der Europäischen Union, ABl. L 349 vom 25.11.2004, S. 1; zuletzt geändert
+durch Verordnung (EU) Nr. 656/2014, ABl. L 189 vom 27.6.2014, S. 93.
 4
 Verordnung (EG) Nr. 863/2007 des Europäischen Parlaments und des Rates vom
 11. Juli 2007 über einen Mechanismus zur Bildung von Soforteinsatzteams für Grenzsicherungszwecke und zur Änderung der Verordnung (EG) Nr. 2007/2004 hinsichtlich
 dieses Mechanismus und der Regelung der Aufgaben und Befugnisse von abgestellten
-Beamten, ABl. L 199 vom 31.7.2007, S. 30.
+Beamten, Fassung gemäss ABl. L 199 vom 31.7.2007, S. 30.
+5
+Verordnung (EU) Nr. 1052/2013 des Europäischen Parlaments und des Rates vom
+22. Oktober 2013 zur Errichtung eines Europäischen Grenzüberwachungssystems
+(EUROSUR), Fassung gemäss ABl. L 295 vom 6.11.2013, S. 11.
+6
+Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2749).
+7
+Eingefügt durch Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2749).
 
 1
 
 631.062
-Art. 2
 
 Zollordnung im Allgemeinen
+
+2 Für das schweizerische Personal nach Artikel 2 Buchstabe a regelt diese Verord-
+
+nung die Modalitäten des Einsatzes, soweit dafür nicht der Einsatzstaat zuständig ist,
+sowie die Besonderheiten im Arbeitsverhältnis.
+3 Für das ausländische Personal nach Artikel 2 Buchstabe b regelt sie die Modalitä-
+
+ten des Einsatzes in der Schweiz.
+Art. 2
 
 Begriffe
 
@@ -93,7 +115,7 @@ Zuständigkeiten
 
 1 Das GWK ist zuständig für die Zusammenarbeit mit der Europäischen Agentur für
 
-die operative Zusammenarbeit an den Aussengrenzen der Mitgliedstaaten der Europäischen Union (FRONTEX). Insbesondere:
+die operative Zusammenarbeit an den Aussengrenzen der Mitgliedstaaten der Europäischen Union (FRONTEX) und für die Zusammenarbeit und den Informationsaustausch auf der Grundlage der EUROSUR-Verordnung8. Insbesondere:9
 a.
 
 nimmt es Einsitz im Verwaltungsrat von FRONTEX;
@@ -105,15 +127,32 @@ ist es die nationale Kontaktstelle im Sinne von Artikel 8f der FRONTEXVerordnung
 c.
 
 ist es zuständig für die Umsetzung von Beschlüssen des Verwaltungsrates
-und darf zu diesem Zweck Vereinbarungen mit FRONTEX schliessen.
+und darf zu diesem Zweck Vereinbarungen mit FRONTEX schliessen;
 
+d.10 ist es zuständig für den Aufbau und Betrieb des nationalen Koordinierungszentrums im Sinne von Artikel 5 der EUROSUR-Verordnung.
 2 Bei einem Einsatz in der Schweiz ist es zuständig für:
 
 a.
 
+8
+9
+10
+
+2
+
 die Einreichung von Ersuchen bei FRONTEX um Entsendung von Einsatzteams in die Schweiz sowie die Mitwirkung bei der Ausarbeitung des Einsatzplans;
+Siehe Fussnote zu Art. 1 Abs. 1 Bst. c.
+Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2749).
+Eingefügt durch Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2749).
+
+Operative Zusammenarbeit mit den anderen Schengen-Staaten
+zum Schutz der Aussengrenzen des Schengen-Raums. V
 
 b.
+
+631.062
 
 die operative Führung des ausländischen Personals.
 
@@ -135,13 +174,6 @@ Einsatzpersonal
 1 Das GWK unterhält einen Mitarbeiterpool mit spezialisiertem Personal, das für
 
 Einsätze im Ausland speziell aus- und weitergebildet wird.
-2
-
-Operative Zusammenarbeit mit den anderen Schengen-Staaten
-zum Schutz der Aussengrenzen des Schengen-Raums. V
-
-631.062
-
 2 Die Teilnahme am Mitarbeiterpool ist freiwillig. Die Voraussetzungen für die Aus-
 
 und Weiterbildung sowie für den Austritt aus dem Pool werden in einer Zusatzvereinbarung zum bestehenden Arbeitsvertrag festgehalten.
@@ -155,12 +187,12 @@ Verantwortlichkeit
 1 Für Schäden, die von schweizerischem Personal im Ausland verursacht werden,
 
 haftet der Einsatzstaat. Sind die Schäden grobfahrlässig oder vorsätzlich verursacht
-worden, so ist das Verantwortlichkeitsgesetz vom 14. März 19585 anwendbar, wenn
+worden, so ist das Verantwortlichkeitsgesetz vom 14. März 195811 anwendbar, wenn
 der Einsatzstaat von der Schweiz die Rückerstattung entrichteter Beträge verlangt.
 2 Angehörige des GWK, die bei einem Einsatz im Ausland eine Straftat begehen,
 
 unterstehen dem Recht des Einsatzstaats. Verzichtet dieser auf die Strafverfolgung,
-so ist das Militärstrafgesetz vom 13. Juni 19276 anwendbar.
+so ist das Militärstrafgesetz vom 13. Juni 192712 anwendbar.
 Art. 6
 
 Ausrüstung und Bewaffnung
@@ -168,12 +200,26 @@ Ausrüstung und Bewaffnung
 1 Das GWK bestimmt die Ausrüstung des Einsatzpersonals und trägt die Kosten.
 2 Das schweizerische Personal darf im Ausland Waffen und Ausrüstung nach Arti-
 
-kel 227 der Zollverordnung vom 1. November 20067 (ZV) mitführen. Strengere
+kel 227 der Zollverordnung vom 1. November 200613 (ZV) mitführen. Strengere
 Vorschriften des Einsatzstaats bleiben vorbehalten.
 3 Der Waffeneinsatz im Ausland richtet sich nach dem Recht des Einsatzstaats,
 
 jedoch unter der Bedingung, dass die Befugnisse für den Waffeneinsatz nicht umfassender sind als diejenigen nach den Artikeln 229–232 ZV.
+
+11
+12
+13
+
+SR 170.32
+SR 321.0
+SR 631.01
+
+3
+
+631.062
 Art. 7
+
+Zollordnung im Allgemeinen
 
 Aus- und Wiedereinfuhr von Waffen, Material und Diensthunden
 
@@ -183,27 +229,9 @@ Einsätzen oder zu Ausbildungszwecken im Ausland benötigt, aus- und wiedereinf�
 2 Für
 
 die Aus- und Wiedereinfuhr von Diensthunden gilt die Verordnung vom
-28. November 20148 über die Ein-, Durch- und Ausfuhr von Heimtieren sinngemäss.9
+28. November 201414 über die Ein-, Durch- und Ausfuhr von Heimtieren sinngemäss.15
 
-5
-6
-7
-8
-9
-
-SR 170.32
-SR 321.0
-SR 631.01
-SR 916.443.14
-Fassung gemäss Anhang 6 Ziff. II 2 der V vom 28. Nov. 2014 über die Ein-, Durch- und
-Ausfuhr von Heimtieren, in Kraft seit 29. Dez. 2014 (AS 2014 4521).
-
-3
-
-631.062
 Art. 8
-
-Zollordnung im Allgemeinen
 
 Logistische Unterstützung
 
@@ -242,6 +270,20 @@ Ferienreise
 1 Das Personal hat Anspruch auf eine bezahlte Ferienreise pro sechs Monate Einsatz.
 
 Die Reise kann frühestens nach drei vollen Einsatzmonaten bezogen werden.
+14
+15
+
+4
+
+SR 916.443.14
+Fassung gemäss Anhang 6 Ziff. II 2 der V vom 28. Nov. 2014 über die Ein-, Durch- und
+Ausfuhr von Heimtieren, in Kraft seit 29. Dez. 2014 (AS 2014 4521).
+
+Operative Zusammenarbeit mit den anderen Schengen-Staaten
+zum Schutz der Aussengrenzen des Schengen-Raums. V
+
+631.062
+
 2 Nicht bezogene Ferienreisen verfallen mit der Entstehung eines neuen Anrechts
 
 oder mit dem Ende des Einsatzes.
@@ -257,17 +299,9 @@ Urlaub und Urlaubsreisen
 1 Das Personal hat Anspruch auf höchstens je zwei bezahlte Urlaubstage für das Ein-
 
 und Auspacken vor Beginn und am Ende des Einsatzes.
-
-4
-
-Operative Zusammenarbeit mit den anderen Schengen-Staaten
-zum Schutz der Aussengrenzen des Schengen-Raums. V
-
-631.062
-
 2 Bei Hochzeiten, Geburten und Todesfällen sowie bei Erkrankungen und Unfällen
 
-nach Artikel 40 Absatz 3 der Verordnung des EFD vom 6. Dezember 200110 zur
+nach Artikel 40 Absatz 3 der Verordnung des EFD vom 6. Dezember 200116 zur
 Bundespersonalverordnung (VBPV) kann der Urlaub für die Dauer der Reise, jedoch um höchstens vier Tage verlängert werden.
 3 Die OZD kann die Reisekosten in den Fällen nach Artikel 40 Absatz 3 Buchsta-
 
@@ -288,7 +322,7 @@ Reisekosten
 
 1 Die OZD übernimmt die Reisekosten für den direkten Hin- und Rückweg. Diese
 
-werden nach den Artikeln 45, 46 und 47 Absatz 1 VBPV11 berechnet.
+werden nach den Artikeln 45, 46 und 47 Absatz 1 VBPV17 berechnet.
 2 Die Reisekosten werden nicht übernommen, wenn eine kostenlose Transportmög-
 
 lichkeit zur Verfügung steht.
@@ -301,6 +335,19 @@ Kosten für den Transport persönlicher Effekten
 1 Persönliche Effekten können je nach Einsatzdauer und örtlichen Verhältnissen als
 
 begleitetes Gepäck, Übergepäck oder Fracht transportiert werden.
+
+16
+17
+
+SR 172.220.111.31
+SR 172.220.111.31
+
+5
+
+631.062
+
+Zollordnung im Allgemeinen
+
 2 Die OZD organisiert den Transport und übernimmt die tatsächlichen Kosten des
 
 Transports der Effekten.
@@ -316,18 +363,6 @@ Einsatzzulage
 
 dient der Abgeltung besonderer Einsatzbedingungen wie permanenter Verfügbarkeit, Entbehrungen und erhöhter Risiken sowie dem materiellen Ausgleich für die
 mit dem Einsatz direkt verbundenen Mehrkosten.
-10
-11
-
-SR 172.220.111.31
-SR 172.220.111.31
-
-5
-
-631.062
-
-Zollordnung im Allgemeinen
-
 2 Mit der Einsatzzulage gelten die im regulären Betrieb des GWK entstehenden
 
 Ansprüche aus Sonntags-, Nacht- und Schichtarbeit sowie dem Pikettdienst als
@@ -341,7 +376,7 @@ Kosten für Mahlzeiten und Übernachtungen
 1 Die Vergütung für Mahlzeiten und Übernachtungen richtet sich sinngemäss nach
 
 den vom EDA gestützt auf Artikel 67 der Verordnung des EDA vom 20. September
-200212 zur Bundespersonalverordnung festgesetzten Vergütungen.
+200218 zur Bundespersonalverordnung festgesetzten Vergütungen.
 2 Die OZD kann für die Mahlzeiten ein Taggeld ausrichten, das den ortsüblichen
 
 Kosten entspricht. Sie kann es nach 60 Tagen Einsatz kürzen.
@@ -360,12 +395,25 @@ gutschrift für Sonntags-, Nacht- und Schichtarbeit sowie Pikettdienst.
 2 Von
 
 der Vergütungsbeschränkung ausgenommen sind der Ortszuschlag nach
-Artikel 43 der Bundespersonalverordnung vom 3. Juli 200113 (BPV), die Arbeitsmarktzulage nach Artikel 50 BPV und die Funktionszulage nach Artikel 46 BPV.
+Artikel 43 der Bundespersonalverordnung vom 3. Juli 200119 (BPV), die Arbeitsmarktzulage nach Artikel 50 BPV und die Funktionszulage nach Artikel 46 BPV.
 Art. 18
 
 Versicherung
 
 Die OZD setzt im Einvernehmen mit der Eidgenössischen Finanzverwaltung allfällige angemessene Leistungen des Bundes fest für die Risiken Bergung, Repatriierung, Heilungskosten, Invalidität und Tod, die über diejenigen der Schweizerischen
+18
+19
+
+6
+
+SR 172.220.111.343.3
+SR 172.220.111.3
+
+Operative Zusammenarbeit mit den anderen Schengen-Staaten
+zum Schutz der Aussengrenzen des Schengen-Raums. V
+
+631.062
+
 Unfallversicherungsanstalt sowie der Krankenversicherungen des Personals hinausgehen.
 Art. 19
 
@@ -379,21 +427,7 @@ Gewaltanwendung sowie durch Kriegshandlungen, Revolutionen oder Aufruhr.
 
 eingesetzten schweizerischen Personal gelten insbesondere Krankheiten wegen
 hygienischer und besonderer Verhältnisse am Einsatzort.
-
-12
-13
-
-6
-
-SR 172.220.111.343.3
-SR 172.220.111.3
-
-Operative Zusammenarbeit mit den anderen Schengen-Staaten
-zum Schutz der Aussengrenzen des Schengen-Raums. V
-
 Art. 20
-
-631.062
 
 Gesundheitsschutz
 
@@ -433,27 +467,22 @@ Arbeitsverhältnis und Disziplinarwesen
 
 Das ausländische Personal untersteht in Bezug auf das Arbeitsverhältnis sowie in
 disziplinarrechtlicher Hinsicht den Vorschriften des Herkunftsstaats.
+7
+
+631.062
 Art. 24
+
+Zollordnung im Allgemeinen
 
 Ausrüstung und Bewaffnung
 
-1 Das ausländische Personal darf Waffen und Ausrüstung nach Artikel 227 ZV14
+1 Das ausländische Personal darf Waffen und Ausrüstung nach Artikel 227 ZV20
 
 mitführen.
 2 Der Einsatz von Waffen und Zwangsmitteln richtet sich nach den Artikeln 229–
 
 232 ZV. Das GWK kann im Einzelfall Einschränkungen anordnen.
-
-14
-
-SR 631.01
-
-7
-
-631.062
 Art. 25
-
-Zollordnung im Allgemeinen
 
 Informationssysteme und Datenschutz
 
@@ -461,7 +490,7 @@ Informationssysteme und Datenschutz
 
 tionssysteme der Zollverwaltung wie die Mitarbeiterinnen und Mitarbeiter des
 GWK.
-2 Die Datenbearbeitungsverordnung für die EZV vom 4. April 200715 ist anwendbar;
+2 Die Datenbearbeitungsverordnung für die EZV vom 4. April 200721 ist anwendbar;
 jedoch darf der Zugriff auf die Informationssysteme nur unter der Leitung von
 schweizerischem Personal erfolgen.
 3 Das GWK kann die Zugriffsrechte im Einzelfall einschränken.
@@ -477,80 +506,98 @@ Aus- oder Durchfuhrbewilligung. Für die Ein-, Aus- und Durchfuhr von Waffen und
 Material gilt der Dienstausweis als Legitimationsdokument.
 2 Für die Ein-, Aus- und Durchfuhr von Diensthunden gilt die Verordnung vom
 
-18. April 200716 über die Einfuhr von Heimtieren sinngemäss.
+18. April 200722 über die Einfuhr von Heimtieren sinngemäss.
 Art. 27
 
 Verantwortlichkeit
 
 1 Auf Schäden, die von ausländischem Personal in der Schweiz verursacht werden,
 
-ist das Verantwortlichkeitsgesetz vom 14. März 195817 anwendbar.
+ist das Verantwortlichkeitsgesetz vom 14. März 195823 anwendbar.
 2 Auf ausländisches Personal, das während eines Einsatzes in der Schweiz und unter
 
 der Leitung des GWK eine Straftat begeht, ist das Militärstrafgesetz vom 13. Juni
-192718 sinngemäss anwendbar.
+192724 sinngemäss anwendbar.
 
 6. Abschnitt: Inkrafttreten
 Art. 28
 Diese Verordnung tritt am 1. Oktober 2009 in Kraft.
+20
+21
+22
 
-15
-16
-17
-18
+23
+24
 
 8
 
+SR 631.01
 SR 631.061
-SR 916.443.14
+[AS 2007 2769, 2008 2985 Anhang 6 Ziff. II 3, 2008 4191, 2009 1037 5275, 2012 731
+2865 3631, 2013 2141 3111 Anhang Ziff. II 3, 2014 2243 Anhang Ziff. 4, 4055 4521.
+AS 2014 4521 Anhang 6 Ziff. I]. Siehe heute: die V vom 28. Nov. 2014 (SR 916.443.14).
 SR 170.32
 SR 321.0
+
+631.062
 
 Operative Zusammenarbeit mit den anderen Schengen-Staaten
 zum Schutz der Aussengrenzen des Schengen-Raums. V
 
-631.062
-
-Anhang 1
+Anhang 125
 (Art. 2 Bst. c)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-19
-20
-21
-22
-23
+25
+26
+27
+28
+29
+30
+31
 
 a.
 
-das Abkommen vom 26. Oktober 200419 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
-und Entwicklung des Schengen-Besitzstands (SAA);
+Abkommen vom 26. Oktober 200426 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
+Entwicklung des Schengen-Besitzstands;
 
 b.
 
-das Abkommen vom 26. Oktober 200420 in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der
-Ausübung ihrer Durchführungsbefugnisse unterstützen;
+Abkommen vom 26. Oktober 200427 in Form eines Briefwechsels zwischen
+dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-das Übereinkommen vom 17. Dezember 200421 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in
-Norwegen gestellten Asylantrags;
+Vereinbarung vom 22. September 201128 zwischen der Europäischen Union
+sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
+Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
+dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
 
 d.
 
-das Abkommen vom 28. April 200522 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die
-auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+Übereinkommen vom 17. Dezember 200429 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
+die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 e.
 
-das Protokoll vom 28. Februar 200823 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft
-und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über
-die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+Abkommen vom 28. April 200530 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
+Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
+Gemeinschaft basieren;
 
+f.
+
+Protokoll vom 28. Februar 200831 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft,
+Fassung gemäss Ziff. II der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2749).
 SR 0.362.31
 SR 0.362.1
+SR 0.362.11
 SR 0.362.32
 SR 0.362.33
 SR 0.362.311
@@ -560,6 +607,15 @@ SR 0.362.311
 631.062
 
 Zollordnung im Allgemeinen
+
+der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+10
+
+Operative Zusammenarbeit mit den anderen Schengen-Staaten
+zum Schutz der Aussengrenzen des Schengen-Raums. V
+
+631.062
 
 Anhang 2
 (Art. 14 Abs. 3)
@@ -631,4 +687,10 @@ Landfracht
 Landfracht
 + 50 kg Luftfracht
 
-10
+11
+
+631.062
+
+12
+
+Zollordnung im Allgemeinen
