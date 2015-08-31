@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/169798/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/169799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ b) la direction générale de l’intérieur, qui comprend :
 1° l’office cantonal de la statistique,
 2° le service de surveillance des communes,
 3° le service cantonal du développement durable,
-4° le bureau de la promotion de l’égalité entre femmes et hommes,
+4° le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques, (12)
 5° les Archives d’Etat de Genève;
 c) la direction générale de l’extérieur, qui comprend :
 1° le service de la Genève internationale,
@@ -108,8 +108,8 @@ g) l'office des faillites, qui comprend :
 – le service d'audit interne de l'Etat de Genève. (5)
 3 Les organismes suivants sont placés sous la surveillance du département :
 a) l’autorité cantonale de surveillance des fondations et des institutions de prévoyance;
-b) les Rentes genevoises – Assurance pour la vieillesse;
 
+b) les Rentes genevoises – Assurance pour la vieillesse;
 c) la caisse publique de prêts sur gages.
 4 L’office du personnel de l'Etat gère administrativement :
 a) le personnel du secrétariat général du Grand Conseil sur délégation du bureau du Grand Conseil;
@@ -180,8 +180,7 @@ a) le secrétariat général, qui comprend :
 5° la direction juridique,
 6° la direction administrative,
 7° la cellule communication,
-8° le délégué aux violences domestiques,
-9° le service de la promotion économique; (4)
+8° le service de la promotion économique; (12)
 b) le corps de police, qui comprend :
 1° la gendarmerie,
 2° la police judiciaire,
@@ -434,9 +433,11 @@ Entrée en vigueur
 
 17.12.2014
 25.03.2015
+19.08.2015
 
 01.01.2015
 01.04.2015
+01.09.2015
 
 Modifications :
 1. n.t. : 7/1e 1°;
@@ -456,3 +457,5 @@ n.t. : 5/1d 4°, 5/1d 5°;
 a. : 5/1a 10°
 10. n.t. : 5/2j
 11. n.t. : 3/1a, 3/1c 6°, 3/1f, 3/1g, 6/1b 4°
+12. n.t. : 2/1b 4°;
+a. : 5/1a 8° (d. : 5/1a 9° >> 5/1a 8°)
