@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150101-de-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Januar 2015)
+vom 14. Juni 2002 (Stand am 1. September 2015)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -599,14 +599,14 @@ Satellitennavigationssysteme (RNSS)
 
 5
 5
-4
+5
 4
 1
 10
 15
 7
-20
-11
+21
+12
 5
 6
 5
@@ -634,12 +634,12 @@ BAKOM vom 7. April 2011 (AS 2011 1391), vom 5. Sept. 2011 (AS 2011 4339),
 Ziff. I der V des BAKOM vom 14. Nov. 2011 (AS 2011 5265), vom 12. April 2012
 (AS 2012 1921), vom 13. Aug. 2012 (AS 2012 4337), Ziff. II der V des BAKOM vom
 26. Nov. 2012 (AS 2012 6565), Ziff. I der V des BAKOM vom 12. Aug. 2013
-(AS 2013 2649), vom 25. Nov. 2013 (AS 2013 4129), vom 8. April 2014 (AS 2014 919)
-und Ziff. II der V des BAKOM vom 24. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4357).
-Die vorgeschriebenen Schnittstellen können beim Bundesamt für Kommunikation,
-Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.ch > Das BAKOM >
-Rechtliche Grundlagen > Vollzugspraxis > Geräte & Anlagen > Technische Schnittstellenanforderungen (RIR) bezogen werden.
+(AS 2013 2649), vom 25. Nov. 2013 (AS 2013 4129), vom 8. April 2014 (AS 2014 919),
+Ziff. II der V des BAKOM vom 24. Nov. 2014 (AS 2014 4357) und Ziff. I der V des
+BAKOM vom 11. Aug. 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2771).
+Die für die Schnittstellen geltenden Vorschriften können bezogen werden beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, oder unter
+www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte &
+Anlagen > Technische Schnittstellenanforderungen (RIR).
 
 9
 
@@ -791,20 +791,24 @@ Dokumenttitel33
 TAV 5.1
 (Art. 1a)
 
-Technische und administrative Vorschriften zu den leitungsgebundenen Fernmeldeeinrichtungen mit Powerline Communication (PLC)-Technologie im
-Rahmen von Fernmeldediensten und Privatnetzen, die sich über mehrere nicht
-aneinander angrenzende Gebäude erstrecken
+Technische und administrative Vorschriften zu den leitungsgebundenen
+2
+Fernmeldeeinrichtungen mit Powerline-Communication-Technologie
+(PLC-Technologie) im Rahmen von Fernmeldediensten und Privatnetzen,
+die sich über mehrere nicht aneinander angebaute Gebäude erstrecken
 
 32
+
 33
 
-Eingefügt durch Ziff. II der V des BAKOM vom 6. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5839).
+Ausgabe
+
+Eingefügt durch Ziff. II der V des BAKOM vom 6. Nov. 2009 (AS 2009 5839). Fassung gemäss Ziff. I der V des BAKOM vom 11. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2771)
 Diese technischen und administrativen Vorschriften können bezogen werden beim
-Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel. Siehe auch
-unter: www.bakom.ch («Das BAKOM», dann «Rechtliche Grundlagen», dann
-«Vollzugspraxis», dann «Geräte und Anlagen», dann «Technische und administrative
-Anforderungen»).
+Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, oder unter
+www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte &
+Anlagen > andere Anforderungen.
 
 13
 

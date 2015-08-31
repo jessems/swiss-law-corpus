@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150101-fr-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er janvier 2015)
+du 14 juin 2002 (Etat le 1er septembre 2015)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -228,13 +228,13 @@ a.
 
 la marque de conformité suisse définie à l’annexe 4, ch. 1; ou
 
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avr. 2008, en vigueur depuis le
 15 mai 2008 (RO 2008 1907).
-Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le
+Introduit par le ch. I de l’O de l’OFCOM du 28 avr. 2008, en vigueur depuis le
 15 mai 2008 (RO 2008 1907).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 7081).
-Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le
+Introduit par le ch. I de l’O de l’OFCOM du 28 avr. 2008, en vigueur depuis le
 15 mai 2008 (RO 2008 1907).
 
 3
@@ -292,9 +292,9 @@ Catégorie
 
 Identificateur
 
-Installations de radiocommunication
-dont l’exploitation est interdite ou soumise à
-restriction, concession ou autorisation:
+Installations de radiocommunication dont
+l’exploitation est interdite ou soumise à restriction,
+concession ou autorisation:
 Autres installations
 
 16
@@ -370,9 +370,9 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueu
 RS 784.102.1
 Introduit par le ch. I de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193). Nouvelle
 teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 1001).
+1er avr. 2007 (RO 2007 1001).
 Introduit par le ch. I de l’O de l’OFCOM du 9 mars 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 1001).
+1er avr. 2007 (RO 2007 1001).
 
 5
 
@@ -381,8 +381,8 @@ Art. 723
 
 Télécommunications
 
-Disposition applicable en cas de modification
-des normes techniques désignées par l’OFCOM
+Disposition applicable en cas de modification des normes techniques
+désignées par l’OFCOM
 (art. 31, al. 2, let. a, LTC)
 
 1 En cas de modification d’une norme technique désignée, l’OFCOM fixe la date à
@@ -426,10 +426,10 @@ Art. 9a25
 
 6
 
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 avr. 2011, en vigueur depuis le
 1er mai 2011 (RO 2011 1391).
 [RO 1998 485, 2000 1077 3017, 2001 968 2881]
-Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907). Abrogé par le
+Introduit par le ch. I de l’O de l’OFCOM du 28 avr. 2008 (RO 2008 1907). Abrogé par le
 ch. I de l’O de l’OFCOM du 26 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6565).
 
 Installations de télécommunication. O de l’OFCOM
@@ -451,8 +451,8 @@ Télécommunications
 Annexe 126
 (art. 1, al. 1)
 
-Exigences essentielles applicables au sens de l’art. 7, al. 4, OIT
-et installations de télécommunication ou catégories concernées
+Exigences essentielles applicables au sens de l’art. 7, al. 4, OIT et
+installations de télécommunication ou catégories concernées
 No
 
 Titre du document
@@ -465,8 +465,11 @@ essentielle(s) applicable(s)
 PTA 01
 Ed. 2
 
-Prescriptions techniques et administratives concernant les équipements de radiocommunication soumis
-à l’arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure.
+Prescriptions techniques et administratives
+concernant les équipements de radiocommunication
+soumis à l’arrangement régional relatif au service
+radiotéléphonique sur les voies de navigation
+intérieure.
 
 Installations de radiocommunication pour la
 navigation intérieure/
@@ -475,12 +478,14 @@ art. 7, al. 4, let. e, OIT
 PTA 02
 Ed. 4
 
-Prescriptions techniques et administratives concernant les équipements hertziens marins utilisés à bord
-des navires non soumis à la convention SOLAS27,
-en vue de participer au système mondial de détresse
-et de sécurité en mer (SMDSM)
-Prescriptions techniques et administratives concernant les balises d’avalanche avec une fréquence de
-travail de 457 kHz.
+Prescriptions techniques et administratives
+concernant les équipements hertziens marins utilisés
+à bord des navires non soumis à la convention
+SOLAS27, en vue de participer au système mondial
+de détresse et de sécurité en mer (SMDSM)
+Prescriptions techniques et administratives
+concernant les balises d’avalanche avec une
+fréquence de travail de 457 kHz.
 Prescriptions techniques et administratives concernant les équipements hertziens destinés à équiper des
 navires non-SOLAS et à participer au système
 d’identification automatique (AIS).
@@ -516,7 +521,7 @@ art. 7, al. 4, let. e, OIT
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 19 mai 2005 (RO 2005 2219).
 Mise à jour selon le ch. I des O de l’OFCOM du 21 nov. 2005 (RO 2005 5139) et du
-8 avril 2014, en vigueur depuis le 1er mai 2014 (RO 2014 919).
+8 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 919).
 RS 0.747.363.33
 
 Installations de télécommunication. O de l’OFCOM
@@ -557,7 +562,6 @@ RIR0806
 RIR0808
 RIR0809
 RIR1001
-RIR1002
 
 Prescription technique d’interface: document de base
 Communication aéronautique
@@ -584,18 +588,17 @@ Stations terriennes fixes de communication par satellite (FSS)
 Stations terriennes mobiles de communication par satellite (MSS)
 Systèmes de radionavigation par satellite (RNSS)
 Systèmes d’alarme
-Applications ferroviaires
 
 5
 5
-4
+5
 4
 1
 10
 15
 7
-20
-11
+21
+12
 5
 6
 5
@@ -611,7 +614,6 @@ Applications ferroviaires
 11
 1
 9
-8
 
 28
 
@@ -621,12 +623,13 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 déc. 2008 (RO 2008 64
 à jour selon le ch. II de l’O de l’OFCOM du 17 août 2009 (RO 2009 4229), le ch. I des
 O de l’OFCOM du 30 nov. 2009 (RO 2009 6543), du 15 mars 2010 (RO 2010 959), du
 16 août 2010 (RO 2010 3549), du 1er nov. 2010 (RO 2010 5067), le ch. II des O de
-l’OFCOM du 7 avril 2011 (RO 2011 1391) et du 5 sept. 2011 (RO 2011 4339), le ch. I
-des O de l’OFCOM du 14 nov. 2011 (RO 2011 5265), du 12 avril 2012 (RO 2012 1921),
-du 13 août 2012 (RO 2012 4337), le ch. II de l’O de l’OFCOM du 26 nov. 2012
+l’OFCOM du 7 avr. 2011 (RO 2011 1391) et du 5 sept. 2011 (RO 2011 4339), le ch. I des
+O de l’OFCOM du 14 nov. 2011 (RO 2011 5265), du 12 avr. 2012 (RO 2012 1921), du
+13 août 2012 (RO 2012 4337), le ch. II de l’O de l’OFCOM du 26 nov. 2012
 (RO 2012 6565), le ch. I des O de l’OFCOM du 12 août 2013 (RO 2013 2649), du
-25 nov. 2013 (RO 2013 4129), du 8 avr. 2014 (RO 2014 919) et le ch. II de l’O de
-l’OFCOM du 24 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4357).
+25 nov. 2013 (RO 2013 4129), du 8 avr. 2014 (RO 2014 919), le ch. II de l’O de
+l’OFCOM du 24 nov. 2014 (RO 2014 4357) et le ch. I de l’O de l’OFCOM du
+11 août 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2771).
 Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
 communication, rue de l’Avenir 44, case postale, 2501 Bienne ou à l’adresse Internet suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution >
 Appareils et installations > Prescriptions techniques d’interface (RIR).
@@ -641,6 +644,7 @@ Nº
 
 Titre du document
 
+RIR1002
 RIR1003
 RIR1004
 RIR1005
@@ -658,12 +662,14 @@ RIR1101
 RIR1102
 RIR1108
 
+Applications ferroviaires
+8
 Recherche, suivi et acquisition de données
 10
-Radiorepérage
 11
-9
+Radiorepérage
 Applications inductives
+9
 Applications sans fil dans le domaine de la santé
 11
 Télécommandes de modèles réduits
@@ -672,21 +678,21 @@ Applications à courte portée non spécifiques
 14
 Microphones sans fil
 18
-Systèmes de transmission de données à large bande
 12
-8
+Systèmes de transmission de données à large bande
 Identification par fréquence radio (RFID)
+8
 Télématique des transports et du trafic (TTT)
 8
-Applications audio sans fil
 12
+Applications audio sans fil
 Télécommande, transmission de données et télémétrie à puissance élevée 9
 Applications à bande ultra large (UWB)
 7
-Equipements radioamateurs
 8
-6
+Equipements radioamateurs
 Equipements radio CB
+6
 Radiolocalisation (civil)
 5
 
@@ -716,7 +722,7 @@ plus tard le 31 décembre 2007.
 30
 
 Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 1001).
+1er avr. 2007 (RO 2007 1001).
 
 11
 
@@ -752,7 +758,7 @@ reconnaissance mutuelle de leur conformité32. L’illustration a un caractère 
 
 12
 
-Introduite par le ch. II al. 2 de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le
+Introduite par le ch. II al. 2 de l’O de l’OFCOM du 28 avr. 2008, en vigueur depuis le
 15 mai 2008 (RO 2008 1907).
 JO no 91 du 7.4.1999, p. 27. Le texte de cette directive peut être obtenu auprès de l’Office
 fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne.
@@ -764,26 +770,33 @@ Annexe 533
 (art. 1a)
 
 Prescriptions techniques et administratives diverses
-No
+Nº
 
 Titre du document34
+
+Edition
 
 PTA 5.1
 (art. 1a)
 
-Prescriptions techniques et administratives concernant les installations de télécommunication filaires utilisant la technologie des courants porteurs en ligne
-(CPL) dans le cadre de services de télécommunication et de réseaux privés
-s’étendant sur plusieurs bâtiments non contigus
+Prescriptions techniques et administratives concernant les installations
+de télécommunication filaires utilisant la technologie des courants
+porteurs en ligne (CPL) dans le cadre de services de télécommunication
+et de réseaux privés s’étendant sur plusieurs bâtiments non contigus
+
+2
 
 33
+
 34
 
-Introduit par le ch. II de l’O de l’OFCOM du 6 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5839).
+Introduite par le ch. II de l’O de l’OFCOM du 6 nov. 2009 (RO 2009 5839). Nouvelle
+teneur selon le ch. I de l’O de l’OFCOM du 11 août 2015, en vigueur depuis le
+1er sept. 2015 (RO 2015 2771).
 Ces prescriptions techniques et administratives peuvent être obtenues auprès de l’Office
 fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou à l’adresse
 Internet suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière
-d’exécution > Appareils et installations > Prescriptions techniques et administratives.
+d’exécution > Appareils et installations > Autres prescriptions.
 
 13
 
