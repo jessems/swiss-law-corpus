@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/929"
 title: "Ordonnance du DETEC du 7 décembre 2007 sur les tarifs des émoluments dans le domaine des télécommunications"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20150101-fr-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20150901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des télécommunications
 
 784.106.12
 
-du 7 décembre 2007 (Etat le 1er janvier 2015)
+du 7 décembre 2007 (Etat le 1er septembre 2015)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -598,6 +598,62 @@ s’élève à 750 francs par année. Aucun émolument n’est perçu pour un IC
 
 nées par paquets (packet radio) sur les fréquences des radiocommunications à usage
 général s’élève à 25 francs pour 5 ans.35
+Art. 30a36
+
+Attribution et gestion des noms de domaine subordonnés à
+l’extension «.swiss»
+
+Les émoluments suivants sont facturés aux registraires des noms de domaine subordonnés à l’extension «.swiss»:
+
+31
+
+32
+33
+34
+35
+36
+37
+
+a.
+
+pour l’attribution et la gestion d’un nom de domaine au sens des art. 27,
+al. 2, et 53, al. 1 et 3, de l’ordonnance du 5 novembre 2014 sur les domaines
+Internet (ODI)37: 90 francs par année (TVA non comprise);
+
+b.
+
+pour l’attribution et la gestion de noms de domaine sous mandat de
+nommage au sens de l’art. 56 ODI:
+1. par mandat, un émolument unique de 2900 francs (TVA non comprise)
+et un émolument de 360 francs par année (TVA non comprise);
+
+Les abréviations utilisées dans le présent article sont explicitées dans l’annexe de l’O du
+6 oct. 1997 sur les ressources d’adressage dans le domaine des télécommunications
+(RS 784.104).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5851).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 28 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4079).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 28 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4079).
+Introduit par le ch. I de l’O du DETEC du 1er nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6585).
+Introduit par le ch. I de l’O du DETEC du 11 août 2015, en vigueur depuis le
+1er sept. 2015 (RO 2015 2801).
+RS 784.104.2
+
+9
+
+784.106.12
+
+Télécommunications
+
+2.
+
+des suppléments calculés en fonction du temps consacré (TVA non
+comprise) lorsqu’un mandat de nommage au sens de l’art. 56, al. 3,
+let. c, ODI, se rapporte à plusieurs noms de domaine.
+
 Art. 31
 
 Délégation de tâches de gestion de ressources d’adressage
@@ -614,53 +670,28 @@ Art. 32
 Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
-
-31
-
-32
-33
-34
-35
-36
-
 a.
 
 l’ordonnance du DETEC du 22 décembre 1997 sur les émoluments dans le
-domaine des télécommunications36;
+domaine des télécommunications38;
 
 b.
 
 l’ordonnance de l’Office fédéral de la communication du 22 décembre 1997
-sur les redevances dans le domaine des télécommunications37.
+sur les redevances dans le domaine des télécommunications39.
 
-Les abréviations utilisées dans le présent article sont explicitées dans l’annexe de l’O du
-6 oct. 1997 sur les ressources d’adressage dans le domaine des télécommunications
-(RS 784.104).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 4 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5851).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 28 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4079).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 28 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4079).
-Introduit par le ch. I de l’O du DETEC du 1er nov. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6585).
-[RO 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
-2004 4273, 2005 5037, 2007 1053 3459]
-
-9
-
-784.106.12
 Art. 33
-
-Télécommunications
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-37
+38
+39
 
 10
 
+[RO 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
+2004 4273, 2005 5037, 2007 1053 3459]
 [RO 1998 514, 1999 385, 2000 1099 3034, 2002 2128, 2003 4779, 2005 5147,
 2006 4671, 2007 1051]
