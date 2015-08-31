@@ -1,531 +1,302 @@
 ---
 jurisdiction: "UR"
 number: "50.1311"
-title: "VERORDNUNG über den Strassenverkehr"
+title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/87128/de"
+version: "2015-09-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/50.1311/versions/1020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17688"
-format: "pdf"
+format: "lexwork"
 ---
 
 50.1311
-VERORDNUNG
-über den Strassenverkehr
-(vom 14. Februar 1990 1 ; Stand am 1. Januar 2009)
+
+Verordnung<br>über den Strassenverkehr
+
+Vom 18.03.2015 (Stand 01.09.2015)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 106 des Bundesgesetzes vom 19. Dezember 1958 über
-den Strassenverkehr (SVG) 2 und auf Artikel 90 der Kantonsverfassung 3 ,
+
+gestützt auf Artikel 106 des Bundesgesetzes vom 19. Dezember 1958 über den Strassenverkehr (SVG, SR 741.01) und auf Artikel 90 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Zweck und Geltungsbereich
+# 1 Zweck und Geltungsbereich
 
-Artikel 1
-1 Diese Verordnung regelt die Zuständigkeiten und den Vollzug im Bereich
+###### Artikel 1
 
-des Strassenverkehrsrechts.
-2 Sie setzt im Rahmen des Bundesrechts ergänzendes kantonales Recht.
-3 Die Verordnung gilt, soweit nicht besondere Vorschriften oder interkanto-
+<sup>1</sup> Diese Verordnung regelt die Zuständigkeiten und den Vollzug im Bereich des Strassenverkehrsrechts.
 
-nale Vereinbarungen bestehen.
-2. Abschnitt:
-
-Organisation und Zuständigkeiten
-
-Artikel 2
-
-Regierungsrat
-
-1 Der Regierungsrat übt die Oberaufsicht aus über den Strassenverkehr und
-
-erfüllt die Aufgaben, die ihm diese Verordnung überträgt.
-2 Er setzt eine Strassenverkehrskommission ein, die sich mit Fragen des
-
-Strassenverkehrs zu befassen hat.
-Artikel 3
-
-Zuständige Direktion im Strassenverkehr
-
-1 Die für den Strassenverkehr zuständige Direktion 4 :
-
-___________
-1
-
-AB vom 23. Februar 1990
-Jetzt Strassenverkehrsgesetz (SR 741.01)
-3
-RB 1.1101
-4
-Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
-2
-
-1
+<sup>2</sup> Sie setzt im Rahmen des Bundesrechts ergänzendes kantonales Recht.
 
-50.1311
-a) entscheidet Beschwerden über Administrativmassnahmen gegen Fahrzeuglenker und -halter im Sinne des Bundesgesetzes über den Strassenverkehr; 5
-b) bezeichnet die Vertrauensärzte für ärztliche Untersuchungen im Zusammenhang mit dem Strassenverkehr;
-c) erfüllt die weiteren Aufgaben, die ihr diese Verordnung ausdrücklich
-überträgt.
-Artikel 4
+<sup>3</sup> Die Verordnung gilt, soweit nicht besondere Vorschriften oder interkantonale Vereinbarungen bestehen.
 
-Zuständige Direktion im Strassenbau
-
-1 Die für den Strassenbau zuständige Direktion 6 trifft alle Anordnungen und
+# 2 Organisation und Zuständigkeiten
 
-Entscheidungen, die mit Verkehrsbeschränkungen, Strassensignalisationen
-und -markierungen zusammenhängen und die nicht ausdrücklich einer anderen Instanz übertragen sind.
-2 Darüber hinaus erfüllt sie die Aufgaben, die ihr diese Verordnung ausdrücklich überträgt.
-Artikel 5
+###### Artikel 2 Regierungsrat
 
-Kantonspolizei
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht aus über den Strassenverkehr und erfüllt die Aufgaben, die ihm diese Verordnung überträgt.
 
-1 Die
+###### Artikel 3 Zuständige Direktion im Strassenbau
 
-Kantonspolizei überwacht und regelt den Verkehr auf öffentlichen
-Strassen. Sie übt die Funktion der Verkehrspolizei aus nach den Bestimmungen des Strassenverkehrsgesetzes und der entsprechenden Vollzugsvorschriften. Vorbehalten bleiben die Befugnisse besonderer Polizeiorgane
-im Rahmen des Ordnungsbussenverfahrens.
-2 Sie erteilt Verkehrsunterricht im Rahmen der allgemeinen Verkehrserziehung.
-3 Darüber hinaus hat die Kantonspolizei:
-a) zu bewilligen, dass Fahrzeuge ausnahmsweise ohne vorgeschriebenes
-Kontrollschild auf öffentlichen Strassen und Parkplätzen abgestellt werden;
-b) die Verkehrsunfälle dem Eidgenössischen statistischen Amt zu melden;
-c) die weiteren Aufgaben zu erfüllen, die ihr diese Verordnung ausdrücklich
-überträgt.
-Artikel 6
+<sup>1</sup> Die für den Strassenbau zuständige Direktion[^1] erfüllt die Aufgaben, die ihr diese Verordnung ausdrücklich überträgt.
 
-Zuständiges Amt im Strassenverkehr
+<sup>2</sup> Darüber hinaus trifft sie alle Anordnungen und Entscheidungen, die mit Verkehrsbeschränkungen, Strassensignalisationen und ‑markierungen zusammenhängen und die nicht ausdrücklich einer anderen Instanz übertragen sind.
 
-1 Soweit nicht besondere Vorschriften etwas anderes bestimmen, übt das
+###### Artikel 4 Kantonspolizei
 
-für den Strassenverkehr zuständige Amt 7 die Befugnisse und Pflichten aus,
-die die Bundesgesetzgebung über den Strassenverkehr der zuständigen
-Behörde des Kantons zuweist.
-2 Es hat insbesondere:
-___________
-5
+<sup>1</sup> Die Kantonspolizei überwacht und regelt den Verkehr auf öffentlichen Strassen. Sie übt die Funktion der Verkehrspolizei aus nach den Bestimmungen des Strassenverkehrsgesetzes (SR 741.01) und der entsprechenden Vollzugsvorschriften. Vorbehalten bleiben die Befugnisse besonderer Polizeiorgane im Rahmen des Ordnungsbussenverfahrens.
 
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
-6
-Baudirektion; siehe Organisationsreglement (RB 2.3322).
-7
-Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
+<sup>2</sup> Darüber hinaus hat die Kantonspolizei:
 
-2
+- a) die Chauffeurverordnung (SR 822.221) und die ARV2 (SR 822.222) zu vollziehen
+- b) den Verkehrsunterricht im Rahmen der allgemeinen Verkehrserziehung zu erteilen
+- c) zu bewilligen, dass Fahrzeuge in Absprache mit dem Strassenhoheitsträger ausnahmsweise ohne vorgeschriebenes Kontrollschild auf öffentlichen Strassen und Parkplätzen abgestellt werden
+- d) die Verkehrsunfälle dem Bundesamt für Strassen zu melden
+- e) die weiteren Aufgaben zu erfüllen, die ihr diese Verordnung ausdrücklich überträgt
 
-50.1311
-a) die Verordnung über die Zulassung von Personen und Fahrzeugen zum
-Strassenverkehr 8 anzuwenden;
-b) die Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer 9 zu vollziehen;
-c) die vorgeschriebenen Register und Kontrollen über Fahrzeuglenker und
-Fahrzeuge zu führen;
-d) die Verkehrssteuern und Verkehrsgebühren zu veranlagen und einzukassieren;
-e) Kontrollschilder und Fahrzeugausweise einzuziehen, wenn die Verkehrssteuern nicht bezahlt worden sind oder wenn die Versicherung gekündigt ist;
-f) Sonderbewilligungen für Ausnahmefahrzeuge und Ausnahmetransporte
-zu erteilen;
-g) Ausnahmen vom Sonntags- und Nachtfahrverbot zu bewilligen;
-h) Ausnahmen von signalisierten Vorschriften zu bewilligen;
-i) Ausnahmen für Fahrten des werkinternen Verkehrs auf öffentlichen
-Strassen zu bewilligen;
-k) Durchfahrten von Strassentunnels mit gefährlichen Gütern zu bewilligen;
-l) die Verordnung über die Schwerverkehrsabgabe 10 und jene über die
-Abgabe für die Benützung von Nationalstrassen 11 zu vollziehen;
-m) die weiteren Aufgaben zu erfüllen, die ihr diese Verordnung ausdrücklich
-überträgt.
-n) Administrativmassnahmen gegen Fahrzeugführer und -halter im Sinne
-des Bundesgesetzes über den Strassenverkehr zu treffen. 12
-3 In ausgewiesenen Notfällen kann auch die Kantonspolizei Ausnahmebewilligungen nach Buchstaben f bis k erteilen.
+###### Artikel 5 Zuständiges Amt im Strassenverkehr
 
-___________
-8
+<sup>1</sup> Soweit nicht besondere Vorschriften etwas anderes bestimmen, übt das für den Strassenverkehr zuständige Amt[^2] die Befugnisse und Pflichten aus, die die Bundesgesetzgebung über den Strassenverkehr der zuständigen Behörde des Kantons zuweist.
 
-SR 741.51
-SR 822.221
-Jetzt Schwerverkehrsabgabeverordnung (SR 641.811)
-11
-SR 741.72
-12
-Eingefügt durch LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
-9
+<sup>2</sup> Es hat insbesondere:
 
-10
+- a) die Verkehrszulassungsverordnung (SR 741.51) anzuwenden
+- b) die vorgeschriebenen Register und Kontrollen über Fahrzeuglenker und Fahrzeuge zu führen
+- c) die Verkehrssteuern und Verkehrsgebühren zu veranlagen und einzukassieren
+- d) Kontrollschilder und Fahrzeugausweise einzuziehen, wenn die Verkehrssteuern nicht bezahlt worden sind oder wenn die Versicherung gekündigt ist
+- e) in Absprache mit dem betroffenen Strassenhoheitsträger Sonderbewilligungen für Ausnahmefahrzeuge und Ausnahmetransporte zu erteilen
+- f) Ausnahmen vom Sonntags- und Nachtfahrverbot zu bewilligen
+- g) in Absprache mit dem betroffenen Strassenhoheitsträger Ausnahmen von signalisierten Vorschriften zu bewilligen
+- h) Ausnahmen für Fahrten des werkinternen Verkehrs auf öffentlichen Strassen zu bewilligen
+- i) Durchfahrten von Strassentunnels im Zuständigkeitsbereich des Kantons Uri mit gefährlichen Gütern zu bewilligen
+- j) die Schwerverkehrsabgabeverordnung (SR 641.811) und die Nationalstrassenabgabeverordnung (SR 741.711) zu vollziehen
+- k) Administrativmassnahmen gegen Fahrzeugführer und ‑halter im Sinne des Strassenverkehrsgesetzes (SR 741.01) zu treffen
+- l) die weiteren Aufgaben zu erfüllen, die ihr diese Verordnung ausdrücklich überträgt
 
-3
+<sup>3</sup> In ausgewiesenen Notfällen kann auch die Kantonspolizei Ausnahmebewilligungen nach Absatz 2 Buchstabe e bis i erteilen.
 
-50.1311
-3. Abschnitt:
+# 3 Besondere Bewilligungen
 
-Besondere Bewilligungen
+###### Artikel 6 Bewilligungspflicht
 
-Artikel 7
+<sup>1</sup> Folgende Veranstaltungen auf öffentlichen Strassen bedürfen einer Bewilligung:
 
-Motor- und radsportliche Veranstaltungen
-und Versuchsfahrten
+- a) sportliche Veranstaltungen
+- b) Versuchsfahrten
+- c) Umzüge
+- d) Demonstrationsveranstaltungen mit Motorfahrzeugen
+- e) motorsportähnliche Veranstaltungen mit Wettbewerbscharakter, auch wenn keine Ranglisten erstellt werden
+- f) Veranstaltungen, bei denen Rekordversuche mit Motorfahrzeugen durchgeführt werden
 
-1 Wer
+<sup>2</sup> Als sportliche Veranstaltungen im Sinne dieser Verordnung gelten insbesondere motor- und radsportliche Anlässe sowie weitere wettkampfmässig ausgelegte Anlässe, bei denen die Leistung der Teilnehmenden aufgrund bestimmter Kriterien gemessen und eine Rangfolge ermittelt wird.
 
-motor- oder radsportliche Veranstaltungen oder Versuchsfahrten
-durchführen will, benötigt hiefür eine Bewilligung der Kantonspolizei.
-2 Die Bewilligung wird nach Absprache mit den betroffenen Gemeinden erteilt, wenn die bundesrechtlichen Voraussetzungen erfüllt sind.
-4. Abschnitt:
+<sup>3</sup> Vorbehalten bleiben weitere Bewilligungen aufgrund der besonderen Gesetzgebung, namentlich die Bewilligung der Strassenhoheitsträgerin oder des Strassenhoheitsträgers wegen gesteigertem Gemeingebrauch.
 
-Lenker und Fahrzeuge
+###### Artikel 7 Zuständigkeit und Verfahren
 
-Artikel 8
+<sup>1</sup> Die Bewilligung für Versuchsfahrten und Umzüge wird durch die für den Strassenbau zuständige Direktion[^3] erteilt. Für die übrigen Bewilligungen ist die Kantonspolizei zuständig. Alle Gesuche sind bei der Kantonspolizei einzureichen, die Verfügung und Stellungnahmen koordiniert.
 
-Prüfung der Motorfahrräder
+<sup>2</sup> Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden.
 
-1 Das für den Strassenverkehr zuständige Amt 13
+###### Artikel 8 Verkehrskonzept
 
-prüft die Motorfahrräder,
-die zum Verkehr zugelassen werden sollen, jährlich auf ihre Betriebssicherheit.
-2 Es kann diese Prüfung gestützt auf entsprechende Vereinbarungen privaten Fachleuten übertragen.
-Artikel 9
+<sup>1</sup> Die für die Bewilligung zuständige Behörde kann vom Veranstalter verlangen, mit dem Gesuch um Bewilligungserteilung ein Verkehrskonzept einzureichen, in dem insbesondere die Massnahmen zur Sicherung des Verkehrs, die erforderlichen Umleitungen, der Ordnungsdienst und die Parkraumbewirtschaftung festgelegt werden.
 
-Zulassung der Motorfahrräder
+# 4 Lenker und Fahrzeuge
 
-1 Motorfahrräder müssen jährlich neu zum Verkehr zugelassen werden.
-2 Voraussetzungen hiefür sind:
+###### Artikel 9 Prüfung der Motorfahrräder
 
-a) der betriebsbereite Zustand, der durch den Prüfungsbericht nach Artikel
-8 bestätigt werden muss;
-b) der Versicherungsnachweis oder die Anmeldung zur kantonalen Kollektiv-Haftpflichtversicherung.
-3 Sind diese Voraussetzungen erfüllt, gibt das für den Strassenverkehr zuständige Amt 14 das Kontrollschild ab. Es kann die Abgabe des Kontrollschildes gegen angemessene Entschädigung geeigneten Stellen übertragen und
-mit diesen entsprechende Vereinbarungen treffen.
-Artikel 10
+<sup>1</sup> Das für den Strassenverkehr zuständige Amt[^4] prüft die Motorfahrräder, die zum Verkehr zugelassen werden sollen, jährlich auf ihre Betriebssicherheit. Davon ausgenommen sind Motorfahrräder mit einem Elektromotor, der bei einer Tretunterstützung bis höchstens 45 km/h wirkt.
 
-Zulassung der Fahrräder
+<sup>2</sup> Es kann diese Prüfung gestützt auf entsprechende Vereinbarungen privaten Fachleuten übertragen.
 
-1 Fahrräder und diesen gleichgestellte Fahrzeuge sind zum Verkehr zuge-
+###### Artikel 10 Zulassung der Motorfahrräder
 
-lassen, wenn sie den Vorschriften entsprechen und mit dem amtlichen
-Kennzeichen versehen sind.
-2 Das für den Strassenverkehr zuständige Amt 15 oder eine von ihm bezeichnete Stelle gibt das amtliche Kennzeichen ab.
-___________
-13
-14
-15
+<sup>1</sup> Motorfahrräder müssen jährlich zum Verkehr zugelassen werden.
 
-4
+<sup>2</sup> Voraussetzungen hierfür sind:
 
-Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
-Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
-Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
+- a) der betriebssichere Zustand, der durch den Prüfungsbericht nach Artikel 9 bestätigt werden muss
+- b) der Versicherungsnachweis oder die Anmeldung zur kantonalen Kollektiv-Haftpflichtversicherung
 
-50.1311
-Artikel 11
+<sup>3</sup> Sind diese Voraussetzungen erfüllt, gibt das für den Strassenverkehr zuständige Amt[^5] das Kontrollschild bzw. die Vignette ab. Es kann die Abgabe des Kontrollschilds und der Vignette gegen angemessene Entschädigung geeigneten Stellen übertragen und mit diesen entsprechende Vereinbarungen treffen.
 
-Kollektiv-Haftpflichtversicherung
+###### Artikel 11 Kollektiv-Haftpflichtversicherung
 
-Der Kanton schliesst eine Kollektiv-Haftpflichtversicherung für Motorfahrradund Radfahrer und für Halter von Motorfahrzeugen mit Tagesausweisen ab.
-Artikel 12
+<sup>1</sup> Der Kanton schliesst eine Kollektiv-Haftpflichtversicherung für Motorfahrräder und Motorfahrzeuge mit Tagesausweisen ab.
 
-Entfernung von Fahrzeugen
+###### Artikel 12 Entfernung von Fahrzeugen
 
-1 Vorschriftswidrig aufgestellte Fahrzeuge, die den Verkehr behindern oder
+<sup>1</sup> Vorschriftswidrig abgestellte Fahrzeuge, die den Verkehr behindern oder gefährden, können von der Kantonspolizei auf Kosten und Gefahr des Eigentümers entfernt werden, wenn dieser nicht erreichbar ist oder sich weigert, das Fahrzeug wegzustellen.
 
-gefährden, werden von der Kantonspolizei auf Kosten und Gefahr des Lenkers entfernt, wenn dieser nicht erreichbar ist oder sich weigert, das Fahrzeug wegzustellen.
-2 Lässt sich der Lenker nicht ermitteln, werden solche Fahrzeuge auf Kosten und Gefahr des Halters entfernt.
-5. Abschnitt:
+<sup>2</sup> Lässt sich der Eigentümer nicht ermitteln, werden solche Fahrzeuge auf Kosten und Gefahr des Besitzers entfernt.
 
-Verkehrsbeschränkungen
+# 5 Motorschlitten und Raupenfahrzeuge
 
-Artikel 13
+###### Artikel 13 Grundsatz
 
-Begriff
+<sup>1</sup> Die Benützung von Motorschlitten und Raupenfahrzeugen ohne Bewilligung ist verboten.
 
-1 Verkehrsbeschränkungen
+###### Artikel 14 Ausnahmen
 
-sind dauernde oder vorübergehende örtliche
-Massnahmen auf öffentlichen Strassen, die durch Vorschrifts- und Vortrittssignale sowie durch andere Signale mit Vorschriftscharakter angezeigt werden.
-2 Dauernd ist eine Verkehrsbeschränkung, die länger als sechzig Tage dauert oder sich periodisch wiederholen soll. Andere Verkehrsbeschränkungen
-gelten als vorübergehende.
-Artikel 14
+<sup>1</sup> Vom Verbot ausgenommen ist die berufliche oder dienstliche Verwendung von Motorschlitten und Raupenfahrzeugen für folgende Dienste und Berufe:
 
-Dauernde Verkehrsbeschränkungen
-a) Zuständigkeit
+- a) Armee, Zivilschutz, Katastrophenhilfe
+- b) Polizei, Feuerwehr, Chemiewehr
+- c) Sanität, Rettungsdienst
 
-1 Es
+<sup>2</sup> Vom Verbot ausgenommen ist ferner der Einsatz von Motorschlitten und Raupenfahrzeugen zur Pistenbearbeitung, wenn sie mit den erforderlichen Kontrollschildern versehen sind und eine Bewilligung gemäss Artikel 78 Verkehrsregelnverordnung (SR 741.11) vorliegt.
 
-sind zuständig, dauernde Verkehrsbeschränkungen zu erlassen, zu
-ändern und aufzuheben:
-a) das Eidgenössische Justiz- und Polizeidepartement für die Nationalstrassen;
-b) die für den Strassenbau zuständige Direktion 16 für die Kantonsstrassen;
-c) der Gemeinderat für die Gemeindestrassen und für die öffentlichen
-Strassen privater Eigentümer oder öffentlich-rechtlicher Körperschaften;
-d) der Korporationsbürgergemeinderat für die Korporationsstrassen.
-2 Für nicht öffentliche Strassen privater Eigentümer bleiben richterliche Anordnungen nach der Zivilprozessordnung 17 vorbehalten.
+<sup>3</sup> Das für den Strassenverkehr zuständige Amt[^6] kann überdies den Einsatz von Motorschlitten und Raupenfahrzeugen bewilligen, wenn der Gesuchsteller ein berechtigtes Bedürfnis nachweist. Dies ist der Fall, bei:
 
-___________
-16
-17
+- a) Hotels und Restaurants in Skigebieten ohne Zufahrt über geräumte Strassen, jedoch mit Zugang über Skipisten, Langlaufloipen oder Fusswege
+- b) Landwirtschaftsbetrieben im Berggebiet, sofern deren Bewirtschaftung eine regelmässige Anwesenheit erfordert (z.B. wegen Vieh)
+- c) Verkehrsbetrieben sowie Betreibern von Bergbahnen und Skiliften, für die Kontrolle und den Unterhalt der Anlagen sowie für den Rettungsdienst, sofern das Fahrzeug nicht ausschliesslich für den Rettungsdienst zugelassen ist
+- d) weiteren Fällen, bei denen ein berechtigtes berufliches oder gewerbliches Bedürfnis oder eine private Notwendigkeit vorliegt
 
-Baudirektion; siehe Organisationsreglement (RB 2.3322).
-RB 9.2211
+# 6 Verkehrsbeschränkungen
 
-5
+###### Artikel 15 Begriff
 
-50.1311
-Artikel 15
+<sup>1</sup> Verkehrsbeschränkungen sind dauernde oder vorübergehende örtliche Massnahmen auf öffentlichen Strassen, die durch Vorschrifts- und Vortrittssignale sowie durch andere Signale mit Vorschriftscharakter angezeigt werden.
 
-b) Verfahren
+<sup>2</sup> Dauernd ist eine Verkehrsbeschränkung, die länger als 60 Tage dauert oder sich periodisch wiederholen soll. Andere Verkehrsbeschränkungen gelten als vorübergehend.
 
-1 Beabsichtigte Verkehrsbeschränkungen sind der für den Strassenbau zu-
+###### Artikel 16 Dauernde Verkehrsbeschränkungen: Zuständigkeit
 
-ständigen Direktion 18 zur Vorprüfung einzureichen. Die Vorprüfung erfolgt in
-Zusammenarbeit mit der Kantonspolizei.
-2 Anschliessend sind sie im Amtsblatt mit dem Hinweis zu veröffentlichen,
-dass dagegen innert dreissig Tagen beim Regierungsrat Beschwerde geführt werden kann.
-3 Der Regierungsrat entscheidet die Beschwerden und genehmigt die Verkehrsbeschränkungen.
-Artikel 16
+<sup>1</sup> Sofern die Zuständigkeit nicht unter der Hoheit des Bundes steht, sind zuständig, dauernde Verkehrsbeschränkungen zu erlassen, zu ändern und aufzuheben:
 
-Vorübergehende Verkehrsbeschränkungen
+- a) die für den Strassenbau zuständige Direktion[^7] für die Kantonsstrassen
+- b) der Gemeinderat oder die vom Gemeinderecht hierfür zuständig bezeichnete Behörde für die Gemeindestrassen und auf Antrag des jeweiligen Strasseneigentümers für die übrigen Strassen im Gemeingebrauch
+- c) der Engere Rat oder die vom Recht der Korporation hierfür zuständig bezeichnete Behörde für die Korporationsstrassen
 
-1 Die Kantonspolizei trifft vorübergehende Verkehrsbeschränkungen.
-2 Sollen diese länger als acht Tage dauern, müssen sie von der für den
+<sup>2</sup> Verfügungen nach Absatz 1 haben in Absprache mit der Kantonspolizei zu erfolgen.
 
-Strassenbau zuständigen Direktion 19 genehmigt werden.
-3 Vorübergehende Verkehrsbeschränkungen auf Nationalstrassen erlässt
-die Kantonspolizei in Absprache mit dem für den Strassenbau zuständigen
-Amt 20 .
-6. Abschnitt:
+<sup>3</sup> Für nicht öffentliche Strassen privater Eigentümer bleibt das gerichtliche Verbot nach der Schweizerischen Zivilprozessordnung (SR 272) vorbehalten.
 
-Strassensignalisationen und -markierungen
+###### Artikel 17 Dauernde Verkehrsbeschränkungen: Verfahren
 
-Artikel 17
+<sup>1</sup> Beabsichtigte Verkehrsbeschränkungen sind der für den Strassenbau zuständigen Direktion[^8] zur Vorprüfung einzureichen. Die jeweilige Hoheits-trägerin oder der jeweilige Hoheitsträger der übrigen Strassen im Gemeingebrauch kann beim Gemeinderat eine Verkehrsbeschränkung beantragen, sofern die Gemeindesatzung nicht eine andere Behörde hierfür bezeichnet. Die Vorprüfung erfolgt in Zusammenarbeit mit der Kantonspolizei.
 
-Zuständigkeit und Kostenpflicht
+<sup>2</sup> Anschliessend sind sie im Amtsblatt mit dem Hinweis zu veröffentlichen, dass dagegen innert 30 Tagen beim Regierungsrat Beschwerde geführt werden kann.
 
-1 Rechtskräftig verfügte Verkehrsbeschränkungen sind durch die zutreffen-
+###### Artikel 18 Vorübergehende Verkehrsbeschränkungen
 
-den Signale oder Markierungen anzuzeigen.
-2 Das Gemeinwesen, das die Verkehrsbeschränkung verfügt hat, bringt in
+<sup>1</sup> Sofern die Zuständigkeit nicht unter der Hoheit des Bundes steht, verfügt die für den Strassenbau zuständige Direktion[^9] in Absprache mit dem Strassenhoheitsträger Versuche mit Verkehrsmassnahmen bis zu einem Jahr.
 
-Absprache mit der Kantonspolizei auch die entsprechenden Signale und
-Markierungen an.
-3 Für Signale und Markierungen auf Nationalstrassen, welche das für den
-Strassenbau zuständige Amt 21 anzubringen hat, bleibt die Bewilligung des
-Eidgenössischen Verkehrs- und Energiewirtschaftsdepartementes vorbehalten.
-Artikel 18
+<sup>2</sup> Sie kann Signale für dauernde Verkehrsbeschränkungen nach Artikel 16 vor der Veröffentlichung im Amtsblatt während höchstens 60 Tagen anbringen.
 
-Private Grundstücke
+<sup>3</sup> In besonderen Fällen kann die Kantonspolizei bis zu längstens acht Tage die erforderlichen Massnahmen treffen, namentlich den Verkehr vorübergehend beschränken oder umleiten. Massnahmen, die länger als acht Tage dauern sollen, müssen im Verfahren nach Artikel 17 verfügt und veröffentlicht werden.
 
-Wer zum Schutz seines Grundstückes ein richterliches Verbot erwirkt hat,
-kann das zutreffende Signal in Absprache mit der Kantonspolizei aufstellen.
+# 7 Strassensignalisationen und ‑markierungen
 
-___________
-18
+###### Artikel 19 Zuständigkeit und Kostenpflicht
 
-Baudirektion; siehe Organisationsreglement (RB 2.3322).
-Baudirektion; siehe Organisationsreglement (RB 2.3322).
-20
-Amt für Tiefbau; siehe Organisationsreglement (RB 2.3322).
-21
-Amt für Tiefbau; siehe Organisationsreglement (RB 2.3322).
-19
+<sup>1</sup> Betriebswegweiser und rechtskräftig verfügte Verkehrsbeschränkungen sind durch die zutreffenden Signale oder Markierungen anzuzeigen.
 
-6
+<sup>2</sup> Der jeweilige Strassenhoheitsträger bringt in Absprache mit der Kantonspolizei und auf eigene Kosten die entsprechenden Signale und Markierungen an.
 
-50.1311
-Artikel 19
+<sup>3</sup> Bei den übrigen Strassen im Gemeingebrauch ist es der Gemeinderat, sofern die Gemeindesatzung nicht eine andere Behörde hierfür bezeichnet, der in Absprache mit der Kantonspolizei und auf Kosten des Strassenhoheitsträgers die entsprechenden Signale und Markierungen anbringt.
 
-Aufsicht
+###### Artikel 20 Private Grundstücke
 
-für den Strassenbau zuständige Amt 22 führt die Aufsicht über die
-Signalisationen und Markierungen.
-2 Es behandelt Einsprachen gegen unrichtige oder fehlende Signale oder
-Markierungen.
-1 Das
+<sup>1</sup> Wer zum Schutz seines Grundstücks ein richterliches Verbot erwirkt hat, kann das zutreffende Signal in Absprache mit der Kantonspolizei aufstellen.
 
-7. Abschnitt:
+###### Artikel 21 Aufsicht
 
-Strassenreklamen und Betriebswegweiser
+<sup>1</sup> Die für den Strassenbau zuständige Direktion[^10] führt die Aufsicht über die Signalisationen und Markierungen.
 
-Artikel 20
+<sup>2</sup> Sie behandelt Einsprachen gegen unrichtige oder fehlende Signale oder Markierungen.
 
-Bewilligungspflicht
+# 8 Strassenreklamen und Betriebswegweiser
 
-1 Wer Strassenreklamen oder Betriebswegweiser anbringen will, bedarf hie-
+###### Artikel 22 Bewilligungspflicht
 
-für einer Bewilligung.
-2 Vorbehalten bleiben die Bestimmungen der Verordnung über das Rekla-
+<sup>1</sup> Wer dauernde oder temporäre Strassenreklamen oder Betriebswegweiser anbringen will, bedarf hierfür einer Bewilligung.
 
-mewesen 23 .
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Verordnung über das Reklamewesen (RB 70.1411).
 
-Artikel 21
+###### Artikel 23 Zuständigkeit und Aufsicht
 
-Zuständigkeit und Aufsicht
+<sup>1</sup> Die Bewilligung wird erteilt:
 
-1 Die Bewilligung wird erteilt:
+- a) im Bereich von Nationalstrassen durch die für den Strassenbau zuständige Direktion[^11]. Für Bewilligungen im Bereich der Nationalstrassen 1. und 2. Klasse ist die Genehmigung des zuständigen Bundesamts einzuholen
+- b) im Bereich von Kantonsstrassen durch die für den Strassenbau zuständige Direktion[^12]
+- c) im Bereich von Gemeindestrassen und den übrigen öffentlichen Strassen im Gemeingebrauch vom Gemeinderat, sofern die Gemeindesatzung nicht eine andere Behörde hierfür bezeichnet
+- d) im Bereich von Korporationsstrassen der Engere Rat, sofern das Recht der Korporation nichts anderes bestimmt
 
-a) im Bereich von Kantons- und Nationalstrassen von der für den Strassenbau zuständigen Direktion 24 ;
-b) im Bereich der übrigen öffentlichen Strassen vom Gemeinderat, sofern
-die Gemeindesatzung nicht eine andere Behörde hiefür bezeichnet.
-2 Die für den Strassenbau zuständige Direktion 25 führt die Aufsicht über die
-Strassenreklamen und Betriebswegweiser.
-8. Abschnitt:
+<sup>2</sup> Bewilligungen nach Absatz 1 Buchstabe b bis d haben in Absprache mit der Kantonspolizei zu erfolgen.
 
-Ordnungsbussen
+<sup>3</sup> Die für den Strassenbau zuständige Direktion[^13] führt die Aufsicht über die Strassenreklamen und Betriebswegweiser.
 
-Artikel 22
+# 9 Ordnungsbussen
 
-Zuständige Polizeiorgane
+###### Artikel 24 Zuständige Polizeiorgane
 
-1 Die Kantonspolizei erhebt Bussen nach dem Bundesrecht über Ordnungs-
+<sup>1</sup> Die Kantonspolizei erhebt Bussen nach dem Bundesrecht über Ordnungsbussen im Strassenverkehr.
 
-bussen im Strassenverkehr.
-hinaus kann der Gemeinderat gemeindeeigene Polizeiorgane
-einsetzen, um auf dem Gemeindegebiet Ordnungsbussen im ruhenden Verkehr zu erheben. Er hat die hiefür bestimmten Personen umgehend dem
-Regierungsrat zu melden.
+<sup>2</sup> Darüber hinaus kann der Gemeinderat gemeindeeigene Polizeiorgane einsetzen, um auf dem Gemeindegebiet Ordnungsbussen im ruhenden Verkehr zu erheben. Er hat die hierfür bestimmten Personen umgehend der Kantonspolizei zu melden.
 
-2 Darüber
+<sup>3</sup> Der Regierungsrat kann nach Artikel 58a des Gerichtsorganisationsgesetzes (RB 2.3221) für bestimmte Sachbereiche weitere Personen ermächtigen, Ordnungsbussen zu erheben.
 
-3 26
+<sup>4</sup> Die Kantonspolizei hat die Polizeiorgane nach Absatz 2 und 3 über ihre Aufgaben zu instruieren.
 
-___________
-22
+###### Artikel 25 Inkasso
 
-Amt für Tiefbau; siehe Organisationsreglement (RB 2.3322).
-RB 70.1411
-Baudirektion; siehe Organisationsreglement (RB 2.3322).
-25
-Baudirektion; siehe Organisationsreglement (RB 2.3322).
-26
-Aufgehoben durch LRB vom 3. September 2008, in Kraft gesetzt auf den 1. Januar 2009
-(AB vom 19. September 2008).
-23
-24
+<sup>1</sup> Die Ordnungsbussen fallen demjenigen Gemeinwesen zu, dessen Polizeiorgane sie erhoben haben.
 
-7
+<sup>2</sup> Wird das ordentliche Strafverfahren durchgeführt, so fallen die Bussen im Strassenverkehr dem Kanton zu.
 
-50.1311
-4 27
-5 Die Kantonspolizei hat die Polizeiorgane nach Absatz 2 und 3 über ihre
+# 10 Weitere Bestimmungen
 
-Aufgaben zu instruieren.
-Artikel 23
+###### Artikel 26 Rechtsmittel
 
-Inkasso
+<sup>1</sup> Soweit das Bundesrecht oder diese Verordnung nichts anderes vorsehen, richten sich die Rechtsmittelmöglichkeiten nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-1 Die Ordnungsbussen fallen demjenigen Gemeinwesen zu, dessen Polizei-
+###### Artikel 27 Strafbestimmungen
 
-organe sie erhoben haben.
-2 Wird das ordentliche Strafverfahren durchgeführt, so fallen die Bussen im
+<sup>1</sup> Mit Busse bis zu 10'000 Franken wird bestraft, wer ohne notwendige Bewilligung gemäss Artikel 14 einen Motorschlitten oder ein Raupenfahrzeug führt.
 
-Strassenverkehr dem Kanton zu.
-9. Abschnitt:
+<sup>2</sup> Das Strafverfahren richtet sich nach den Bestimmungen der Schweizerischen Strafprozessordnung (SR 312.0).
 
-Weitere Bestimmungen
+# 11 Schluss- und Übergangsbestimmungen
 
-Artikel 24 28
-Artikel 25 29
+###### Artikel 28 Aufhebung bisherigen Rechts
 
-Rechtsmittel
+<sup>1</sup> Die Verordnung vom 14. Februar 1990 über den Strassenverkehr wird aufgehoben.
 
-1 Soweit das Bundesrecht oder diese Verordnung nichts anderes vorsehen,
+###### Artikel 29 Inkrafttreten
 
-richten sich die Rechtsmittelmöglichkeiten nach der Verordnung über die
-Verwaltungsrechtspflege 30 .
-2 Der Beschwerdeentscheid der zuständigen Direktion über Administrativmassnahmen im Strassenverkehr kann direkt mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
-Artikel 26
-1 Mit Busse
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-Strafbestimmungen
-31
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^14].
 
-bis zu 1 000 Franken wird bestraft, wer:
-a) motor- oder radsportliche Veranstaltungen oder Versuchsfahrten ohne
-Bewilligung durchführt;
-b) Betriebswegweiser oder Strassenreklamen ohne die erforderliche Bewilligung anbringt;
-c) ohne Bewilligung ein Fahrzeug ohne vorgeschriebenes Kontrollschild auf
-öffentlichen Strassen und Parkplätzen abstellt;
-d) unbefugterweise Signale und Markierungen anbringt oder bestehende
-entfernt.
-___________
-27
+AB 27.03.2015
 
-Aufgehoben durch LRB vom 3. September 2008, in Kraft gesetzt auf den 1. Januar 2009
-(AB vom 19. September 2008).
-28
-Aufgehoben durch LRB vom 4. Juni 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 13. Juni 1997).
-29
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
-30
-RB 2.2345
-31
-Fassung gemäss LRB vom 14. Juni 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 7. Juli 2006).
+# Änderungstabelle - Nach Beschluss
 
-8
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 18.03.2015 | 01.09.2015 | Erlass | Erstfassung | AB 27.03.2015 |
 
-50.1311
-2 Das Strafverfahren richtet sich nach den Bestimmungen über die kantona-
+# Änderungstabelle - Nach Artikel
 
-le Strafrechtspflege.
-3 Die Bestimmungen über das Ordnungsbussenverfahren und die besonde-
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.03.2015 | 01.09.2015 | Erstfassung | AB 27.03.2015 |
 
-ren Strafbefugnisse nach Artikel 27 bleiben vorbehalten.
-Artikel 27
-
-Besondere Strafbefugnisse
-
-1 Die für den Strassenverkehr zuständige Direktion 32
-
-beurteilt Übertretungen im Strassenverkehr, bei denen in tatsächlicher und verschuldensmässiger Hinsicht einfache und leichte Verhältnisse vorliegen, keine Rechtsgüter
-erheblich verletzt wurden und nur auf Busse erkannt wird.
-2 Für solche Strafverfügungen sind auch diejenigen Angestellten unterschriftsberechtigt, die der zuständige Direktionsvorsteher dazu ermächtigt. 33
-3 Strafverfügungen der zuständigen Direktion 34 können innert zehn Tagen
-seit der Zustellung bei der Staatsanwaltschaft angefochten werden.
-10. Abschnitt: Schlussbestimmungen
-Artikel 28
-
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
-a) die Verordnung betreffend Benützung von Kantonsstrassengebiet;
-b) die Vollziehungsverordnung zum Bundesgesetz über den Strassenverkehr 35 ;
-c) die kantonale Vollziehungsverordnung zum Bundesgesetz über den Motorfahrzeug- und Fahrradverkehr;
-d) der Regierungsratsbeschluss über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer;
-e) die Ausführungsvorschriften betreffend Erhebung von Ordnungsbussen;
-f) die Verordnung über den Vollzug der Schwerverkehrs- und der Nationalstrassenabgabe.
-Artikel 29
-...
-
-Änderung bisherigen Rechts
-
-36
-
-___________
-32
-
-Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
-Fassung gemäss LRB vom 15. Dezember 1999, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 24. Dezember 1999).
-34
-Sicherheitsdirektion; siehe Organisationsreglement (RB 2.3322).
-35
-RB 50.1311
-36
-Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-33
-
-9
-
-50.1311
-Artikel 30
-
-Inkrafttreten
-
-1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Sie tritt am 1. Juli 1990 in Kraft.
-
-Im Namen des Landrates
-Der Präsident: Peter Baumann
-Der Kanzleidirektor: Dr. Peter Huber
-
-10
+[^1]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
+[^3]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
+[^5]: Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
+[^6]: Amt für Strassen- und Schiffsverkehr; siehe Organisationsreglement (RB 2.3322).
+[^7]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^8]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^9]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^10]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^11]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^12]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^13]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
+[^14]: Vom Regierungsrat in Kraft gesetzt auf den 1. September 2015 (AB vom 10. Juli 2015).
