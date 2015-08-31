@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/125148/de"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/125150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22438"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Diesen Kreisen können auch andere Gemeinden zugewiesen werden.
 § 3. 1 Das Obergericht bezeichnet für jedes Notariat ein benach- Stellvertretung
 bartes Notariat als stellvertretendes Amt.
 
-1. 1. 11 - 71
+1. 10. 15 - 90
 
 1
 
@@ -128,7 +128,7 @@ a. Im Beurkunmerkbare Rechte an Grundstücken;
 dungswesen
 c. zu Beglaubigungen.
 
-1. 1. 11 - 71
+1. 10. 15 - 90
 
 3
 
@@ -187,7 +187,6 @@ f.
 eine juristische Person, sofern er einem ihrer Organe angehört
 oder an ihr finanziell massgeblich beteiligt ist.
 2 Die gleichen Ausstandsgründe gelten für seine Mitarbeiter.
-
 4
 
 Notariatsgesetz (NotG)
@@ -230,7 +229,7 @@ Beschluss der General- oder Gesellschafterversammlung beträgt 1‰ erhöhung
 Gesellschaftsdes Gründungs- oder Erhöhungsbetrages.15
 recht
 2 Der Kantonsrat setzt Mindest- und Höchstansätze fest.
-1. 1. 11 - 71
+1. 10. 15 - 90
 
 5
 
@@ -302,8 +301,7 @@ b. Obergericht
 2 Gegen Beschwerdeentscheide gemäss § 33 Abs. 2 kann beim
 Obergericht Beschwerde erhoben werden. § 84 GOG3 ist anwendbar.16
 § 35. 1 Dem Obergericht ist das Notariatsinspektorat angegliedert. Notariats2 Das Notariatsinspektorat übt die unmittelbare Aufsicht über die inspektorat
-Amtsführung der Notariate aus, insbesondere durch regelmässige
-Besuche, und kontrolliert das Rechnungswesen.
+Amtsführung der Notariate aus, insbesondere durch regelmässige Besuche.17
 3 Das Obergericht kann dem Notariatsinspektorat weitere Aufgaben übertragen.
 4 Das Obergericht stellt die Notariatsinspektoren und ihre Adjunkte
 an.13 § 21 ist auch auf sie anwendbar.
@@ -332,7 +330,7 @@ vom 14. Dezember 1873;
 b. das Gesetz betreffend die Organisation der Notariatskanzleien
 vom 28. Juli 1907.
 
-1. 1. 11 - 71
+1. 10. 15 - 90
 
 7
 
@@ -378,6 +376,8 @@ seit 1. Juli 2009.
 16 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
+17 Fassung gemäss G vom 2. Februar 2015 (OS 70, 247; ABl 2014-07-25). In Kraft
+seit 1. September 2015.
 2
 
 8
