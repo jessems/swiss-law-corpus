@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.16"
 title: "Arrêté concernant l'organisation de gestion de crise et de catastrophe du canton de Neuchâtel"
 lang: "fr"
-version: "2014-02-17"
-source: "https://www.lexfind.ch/tolv/64508/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/64509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12369"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ février
 Arrêté
 concernant l’organisation de gestion de crise et de
 catastrophe du canton de Neuchâtel (ORCCAN)
+
+Etat au
+er
+1 septembre 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi d'application de la législation fédérale sur la protection de la population
@@ -166,7 +170,7 @@ y relatives.
 
 Etat-major réduit
 
-Art. 14
+Art. 142)
 
 1
 
@@ -180,8 +184,9 @@ police neuchâteloise;
 - le médecin cantonal;
 - le chef du service informatique de l’entité neuchâteloise;
 - l'ingénieur cantonal;
-- le commandant du service d’incendie et de secours professionnel de
+- le commandant du service de protection et sauvetage de la Ville de
 Neuchâtel;
+- l'inspecteur cantonal des sapeurs-pompiers;
 - le secrétaire de l'EMCC, en la personne d'un collaborateur du SSCM.
 2
 
@@ -207,15 +212,21 @@ d'alerte, d'alarme et de coordination.
 
 Il établit un rapport annuel de ses activités à l’intention du Conseil d’Etat.
 
+2)
+
+er
+
+Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 septembre 2015
+
+3
+
+521.16
 7
 
 Il fonctionne comme groupe de travail en collaboration avec le Conseil de la
 protection de la population afin d'assurer le traitement continu de la préparation
 aux situations d'urgence ainsi que l'analyse et l'actualisation permanentes des
 risques. A cet effet, il est appuyé par des sous-groupes techniques, des
-3
-
-521.16
 représentants des organisations partenaires de la protection de la population,
 des représentants des services de l'Etat, des communes et de consultants
 spécialisés.
@@ -281,16 +292,16 @@ d’intervention pour les actions menées sur le terrain.
 Section 3: Infrastructures de conduite
 Salle de conduite
 
+4
+
 Art. 18 1Une salle de conduite permanente, exploitée et entretenue par le
 SSCM, est mise à disposition de l’EMCC.
+
+521.16
 2
 
 Elle est équipée de mobilier, de moyens télématiques, audiovisuels et
 didactiques nécessaires à l’accomplissement de ses missions.
-
-4
-
-521.16
 Documentation
 
 Art. 19 1Le SSCM est responsable d’établir et d'archiver la documentation
@@ -358,13 +369,13 @@ a) les membres des autorités exécutives cantonales et communales aux
 activités de conduite;
 b) les membres de l’EMCC, les membres des OCRg aux activités de conduites
 et au travail d’état-major.
+5
+
+521.16
 2
 
 L’organisation et la direction de ces cours sont confiées à l'EMR.
 
-5
-
-521.16
 Séminaires
 
 Art. 24 1L’EMR organise des séminaires en relation avec les dangers et les
@@ -443,11 +454,11 @@ des opérations
 Art. 31 1Dès la mise sur pied de l’EMCC, le poste de commandement des
 opérations (ci-après: PCO), composé des membres de l’EMR et des
 spécialistes nécessaires à remplir les missions qui leur sont attribuées dans le
-cadre de l’événement est constitué. Sauf indication contraire en relation avec
 
 6
 
 521.16
+cadre de l’événement est constitué. Sauf indication contraire en relation avec
 l’événement, le PCO est établi dans la salle de conduite définie à l’art. 18 du
 présent arrêté.
 2
@@ -595,31 +606,45 @@ atteintes, l'EMR et les services concernés prennent les mesures commandées
 par les circonstances; ils les informent sans délai.
 Rôle de la CET
 
-Art. 39 1La CET est l’organe responsable pour la réception des messages
+Art. 393) 1La CET est l’organe responsable pour la réception des messages
 d’alerte de la Confédération. Elle doit en tout temps être en mesure de recevoir
 des annonces de la CENAL et de les diffuser dans les plus brefs délais aux
 organes compétents du canton.
 2
 
-La CET est responsable d’alarmer les formations de protection civile
-responsables du déclenchement de l’alarme à la population.
+La CET est responsable:
+
+a) de déclencher les sirènes fixes au moyen du système POLYALERT;
+b) d’alarmer les formations de protection
+déclenchement de l’alarme à la population.
 Moyens d’alarme
 
-Art. 40 1L’alarme à la population est transmise au moyen de sirènes fixes et
-de sirènes mobiles. L’exploitation de ces sirènes est confiée aux organisations
-de protection civile.
+civile
+
+responsables
+
+du
+
+Art. 404) 1L’alarme à la population est transmise au moyen de sirènes fixes et
+de sirènes mobiles.
 2
 
 Pour les bâtiments habités isolés qui ne sont pas desservis par les sirènes,
 l’alarme est transmise par téléphone ou tout autre moyen à disposition.
-Déclenchement de Art. 41
+Déclenchement de Art. 415)
 l’alarme
 
-Les organisations de protection civile sont responsables du
-déclenchement des sirènes fixes, du parcours à effectuer avec les sirènes
-mobiles et des appels téléphoniques aux bâtiments isolés, selon la procédure
-établie par le SSCM.
+1
 
+Sur ordre de l'autorité compétente définie à l'article 38, la CET
+déclenche l'alarme à la population au moyen des sirènes fixes via
+POLYALERT.
+2
+
+Les organisations de protection civile sont responsables du parcours à
+effectuer avec les sirènes mobiles, des appels téléphoniques aux bâtiments
+isolés et du déclenchement des sirènes fixes en cas de panne du système
+POLYALERT selon la procédure établie par le SSCM.
 Zone 2 de
 Mühleberg
 
@@ -637,7 +662,21 @@ Châtelot
 Art. 43 Le SSCM informe à titre préventif la population résidant dans la zone
 d’inondation du barrage du Châtelot sur le comportement à adopter en cas
 d’alarme-eau.
+3)
+4)
+5)
 
+er
+
+Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 septembre 2015
+er
+Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 septembre 2015
+er
+Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 septembre 2015
+
+9
+
+521.16
 Section 8: Frais
 Gestion
 
@@ -650,10 +689,6 @@ exercices
 
 Art. 45 1Les frais consécutifs à l’entretien des locaux dédiés à ORCCAN, à
 l'achat de documents, de matériel y compris son entretien, de même que les
-
-9
-
-521.16
 frais occasionnés par les préparations et les planifications, l'organisation de
 cours d'instruction et d'exercices ainsi que les représentations sont supportés
 par l'Etat.
@@ -686,7 +721,7 @@ abrogées
 
 Art. 47 Les articles 3 à 23 du règlement d’exécution de la loi d’application de
 la législation fédérale sur la protection de la population et sur la protection
-civile, du 25 mai 20052) sont abrogés.
+civile, du 25 mai 20056) sont abrogés.
 Art. 48 1Le Département de la justice, de la sécurité et de la culture est
 chargé de l'application du présent arrêté, qui entre en vigueur dès sa signature
 par le Conseil d'Etat.
@@ -695,7 +730,7 @@ par le Conseil d'Etat.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+6)
 
 10
 
