@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20140901-de-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20150901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne
 414.132.3
 
 (Ausbildungsverordnung ETHL)
-vom 14. Juni 2004 (Stand am 1. September 2014)
+vom 14. Juni 2004 (Stand am 1. September 2015)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung vom
@@ -328,7 +328,7 @@ Den Master begleitende
 Berufsbezeichnung
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Bauingenieurwesen
 Civil Engineering
@@ -337,7 +337,7 @@ Bauingenieur/in
 (Dipl. Bau-Ing. ETH)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Umweltingenieurwesen
 Environmental Sciences
@@ -347,14 +347,14 @@ Umweltingenieur/in
 (Dipl. Umwelt-Ing. ETH)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Maschineningenieurwesen Maschineningenieur/in
 Mechanical Engineering
 (Dipl. Masch.-Ing. ETH)
 
 Bachelor of Science BSc
-Master of Science MSc
+Master* of Science MSc
 
 Mikrotechnik
 Microengineering
@@ -370,7 +370,7 @@ Elektroingenieur/in
 (Dipl. El.-Ing. ETH)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Kommunikationssysteme
 Communication Systems
@@ -378,22 +378,29 @@ Communication Systems
 Kommunikationssystemingenieur/in (Dipl. Kom.Syst.-Ing. ETH)
 
 Bachelor of Science BSc
-Master of Science MSc
+
+Physik
+Physics
+
 Master* of Science MSc
 
 Physik
 Physics
-Physik-Wissenschaften
-Applied Physics
 
 Physiker/in
 (Dipl. Phys. ETH)
+
+Master of Science MSc
+
+Physik-Wissenschaften
+Applied Physics
+
 Physikingenieur/in
 (Dipl. Phys.-Ing. ETH)
 
-Master* of Science MSc
-EPF Lausanne –
-ETH Zürich***
+Master of Science MSc
+EPF Lausanne – ETH
+Zürich***
 
 Kerntechnik
 Nuclear Engineering
@@ -408,10 +415,9 @@ Chemieingenieurwesen
 Chemistry and Chemical
 Engineering
 
-Master of Science MSc
+Master* of Science MSc
 
-Molekulare und
-biologische Chemie
+Molekulare und biologische Chemie
 Molecular and Biological
 Chemistry
 
@@ -419,11 +425,11 @@ Chemistry
 
 6
 
-Chemiker/in
-(Dipl. Chem. ETH)
+Chemiker/in (Dipl. Chem.
+ETH)
 
-Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 19. Mai 2014, in Kraft seit
-1. Sept. 2014 (AS 2014 2181).
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 18. Mai 2015, in Kraft seit
+1. Sept. 2015 (AS 2015 2535).
 
 414.132.3
 
@@ -433,10 +439,7 @@ Bachelor und Master
 
 Sektionen/Lehrgebiete
 
-Den Master begleitende
-Berufsbezeichnung
-
-Master* of Science MSc
+Master of Science MSc
 
 Chemieingenieurwesen
 Chemieingenieur/in
@@ -447,10 +450,13 @@ Biotechnology
 
 Bachelor of Science BSc
 
+Den Master begleitende
+Berufsbezeichnung
+
 Mathematik
 Mathematics
 
-Master of Science MSc
+Master* of Science MSc
 
 Mathematik
 Mathematics
@@ -458,36 +464,32 @@ Mathematics
 Mathematiker/in
 (Dipl. Math. ETH)
 
-Master* of Science MSc
+Master of Science MSc
 
-Mathematische
-Wissenschaften
+Mathematische Wissenschaften
 Applied Mathematics
 
 Mathematikingenieur/in
 (Dipl. Math.-Ing. ETH)
 
-Master* of Science MSc
+Master of Science MSc
 EPF Lausanne – HEP
 Vaud****
 
 Mathematikdidaktik
-
 Mathematikdidaktiker/in
+Mathematics for education (Dipl. Math.-Did. ETH-PH)
 
-Master* of Science MSc
+Master of Science MSc
 
-Rechnergestützte
-Wissenschaften
-Computational Science
-and Engineering
-
-Ingenieur/in in rechnergestützten Wissenschaften
-(Dipl. Rechnerwiss.-Ing.
+Rechnergestützte Wissen- Ingenieur/in in rechnergestützten Wissenschaften
+schaften
+Computational Science and (Dipl. Rechnerwiss.-Ing.
 ETH)
+Engineering
 
 Bachelor of Science BSc
-Master of Science MSc
+Master* of Science MSc
 
 Informatik
 Computer Science
@@ -506,7 +508,7 @@ Werkstoffingenieur/in
 (Dipl. Werkstoff-Ing. ETH)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
 Architektur
 Architecture
@@ -515,17 +517,16 @@ Architekt/in
 (Dipl. Arch. ETH)
 
 Bachelor of Science BSc
-Master* of Science MSc
+Master of Science MSc
 
-Lebenswissenschaften
-und Technologie
-Life Sciences and
-Technology
+Lebenswissenschaften und
+Technologie
+Life Sciences and Technology
 
 Ingenieur/in in Lebenswissenschaften und Technologie
 (Dipl. Lebenswiss. & Technol.-Ing. ETH)
 
-Master* of Science MSc
+Master of Science MSc
 
 Bioingenieurwesen
 Bioengineering
@@ -533,16 +534,14 @@ Bioengineering
 Ingenieur/in Bioingenieurwesen
 (Dipl. Bio.-Ing. ETH)
 
-Master* of Science MSc
+Master of Science MSc
 
 Finanzingenieurwesen
 Financial Engineering
 
 Ingenieur/in im Bereich
-Finanzen (Dipl. Finanz-Ing.
-ETH)
-
-Mathematics for education (Dipl. Math.-Did. ETH-PH)
+Finanzen
+(Dipl. Finanz-Ing. ETH)
 
 7
 
@@ -557,14 +556,12 @@ Sektionen/Lehrgebiete
 Den Master begleitende
 Berufsbezeichnung
 
-Master* of
-Science MSc
+Master of Science MSc
 
 Management, Technologie
 und Unternehmensführung
-Management,
-Technology and
-Entrepreneurship
+Management, Technology
+and Entrepreneurship
 
 Ingenieur/in im Bereich
 Management, Technologie
@@ -572,7 +569,7 @@ und Unternehmensführung
 (Dipl. Manag. Techn.-Ing.
 ETH)
 
-Master* of Science MSc
+Master of Science MSc
 
 Energiemanagement und
 Nachhaltigkeit
@@ -582,17 +579,14 @@ Sustainability
 Ingenieur/in im Bereich
 Energiemanagement und
 Nachhaltigkeit
-
-*
-**
-
 (Dipl. Ener.-Manag.Nachh.-Ing. ETH)
 
-Master zu 120 ECTS-Kreditpunkten (Masterstufe im Umfang von 90 Kreditpunkten).
-Masterstudiengang, der auch eine Fachausbildung «Mikro- und Nanotechnologie in
-integrierten Systemen» beinhaltet. Der Studiengang mit 120 ECTS-Punkten führt zum
-Master of Science in Elektrotechnik und wird gemeinsam mit zwei anderen universitären
-Institutionen vergeben.
+*
+
+Master zu 90 ECTS-Kreditpunkten (Masterstufe im Umfang von 60 Kreditpunkten), die
+anderen Master sind zu 120 Kreditpunkten.
+** Masterstudiengang, der auch eine Fachausbildung «Mikro- und Nanotechnologie in
+integrierten Systemen» beinhaltet. Der Studiengang führt zum Master of Science in Elektrotechnik und wird gemeinsam mit zwei anderen universitären Institutionen vergeben.
 *** Dieser Master wird gemeinsam mit der ETHZ verliehen.
 **** Dieser Master wird gemeinsam mit der Pädagogischen Hochschule Waadt verliehen.
 
