@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/177510/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/177511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31612"
 format: "pdf"
 ---
@@ -171,8 +171,8 @@ Art. 18 Recueil systématique
 Il est publié un Recueil officiel systématique de la législation genevoise.
 Art. 19 Contenu
 
-1 Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le Conseil général, par le Grand Conseil, par le Conseil d’Etat, ou par une
-autre autorité lorsque la loi le prévoit, à l’exclusion des actes qui concernent :(10)
+1 Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le corps électoral (13), par le Grand Conseil, par le Conseil d’Etat, ou par
+une autre autorité lorsque la loi le prévoit, à l’exclusion des actes qui concernent :(10)
 a) une personne privée considérée isolément;
 b) un événement considéré isolément;
 c) une chose ou un lieu considérés isolément;
@@ -236,8 +236,10 @@ Entrée en vigueur
 21.03.2015
 
 21.03.2015
+01.09.2015
 
 21.03.2015
+01.09.2015
 
 Modifications :
 1. n.t. : 4/1 préambule
@@ -254,3 +256,4 @@ Création du RSG
 11. n.t. : Remplacement de « en Conseil général » par « par le corps électoral » : 3/1, 3/2, 4/2c;
 n.t. : 5, 8/4, 11, 12
 12. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/1)
+13. n.t. : rectification selon 7C/1, B 2 05 (19/1 phr. 1)
