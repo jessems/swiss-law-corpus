@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3322"
 title: "REGLEMENT über die Organisation der Regierungs- und der Verwaltungstätigkeit"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/181952/de"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/181953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32186"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Organisation der Regierungs- und der Verwaltungstätigkeit
 (Organisationsreglement, ORR)
-(vom 29. August 2007 1 ; Stand am 1. Januar 2015)
+(vom 29. August 2007 1 ; Stand am 1. September 2015)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 3, 4, 10, 11, 38, 43, 49 und 85 der Verordnung vom
@@ -1315,22 +1315,23 @@ a) Direktionssekretariat 78
 – Vollzug der Gesetzgebung über Geldspielautomaten und Spiellokale
 – Vollzug der Gesetzgebung über das Skilehrer- und Bergführerwesen
 – Vollzug der Gesetzgebung über das alpine Rettungswesen
-– Beurteilung als Übertretungsstrafbehörde von Übertretungen im
-Strassenverkehr im Sinne von Artikel 27 Verordnung über den
-Strassenverkehr (VSV; RB 50.1311)
+– … 79
 – Unterstützung des Sicherheitsdirektors bei der Kontrolle des kantonalen Vollzugsorgans nach der Verordnung über den Nachrich___________
 78
 
 Fassung gemäss RRB vom 30. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 17. Dezember 2010).
+79
+Aufhebung gemäss RRB vom 30. Juni 2015, in Kraft gesetzt auf den 1. September 2015
+(AB vom 10. Juli 2015).
 
 28
 
 2.3322
 tendienst des Bundes (V-NDB; SR 121.1)
 – Aufgaben nach Artikel 26 dieses Reglements
-b) Amt für Kantonspolizei 79
-1. Abteilung Kommandodienste 80
+b) Amt für Kantonspolizei 80
+1. Abteilung Kommandodienste 81
 – allgemeine Stabsdienste für das Polizeikommando
 – Bearbeiten des Personal-, Organisations-, Ausbildungs- und Informationswesens
 – allgemeine Sekretariatsdienste für die Kantonspolizei
@@ -1348,23 +1349,23 @@ Wahrung der inneren Sicherheit und des Konkordats über Massnahmen gegen Gewalt 
 – Wahrnehmung von sicherheits- und verkehrspolizeilichen Aufgaben in Zusammenarbeit mit der Abteilung Bereitschafts- und Verkehrspolizei
 – Vollzug der Gesetzgebung über die computerunterstützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten
 im Rahmen des Konkordats über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten
-vom 2. April 2009 (ViCLAS-Konkordat) 81
-3. Abteilung Bereitschafts- und Verkehrspolizei 82
+vom 2. April 2009 (ViCLAS-Konkordat) 82
+3. Abteilung Bereitschafts- und Verkehrspolizei 83
 – permanente Gewährleistung der polizeilichen Erst-Intervention
 – Wahrnehmung der sicherheitspolizeilichen Aufgaben
 – Wahrnehmung von kriminalpolizeilichen Aufgaben in Zusammenarbeit mit der Abteilung Kriminalpolizei
 ___________
-79
+80
 
 Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
 (AB vom 30. April 2010).
-80
+81
 Fassung gemäss RRB vom 30. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 17. Dezember 2010).
-81
+82
 Eingefügt durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 13. Dezember 2013).
-82
+83
 Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
 (AB vom 8. April 2011).
 
@@ -1376,13 +1377,13 @@ Fassung gemäss RRB vom 29. März 2011, in Kraft gesetzt auf den 1. Juli 2011
 Verkehrserziehung
 – Bearbeitung von Verkehrsunfällen
 – Mitwirkung bei der Strafrechtspflege
-– Meldestelle für die Anzeige verloren gegangener Tiere 83
+– Meldestelle für die Anzeige verloren gegangener Tiere 84
 – Hilfeleistung bei Unglücksfällen und Katastrophen
 – Erteilen von Bewilligungen im Sinne von Artikel 67 Absatz 3
-Signalisationsverordnung 84 für Schüler-, Werk- und KadettenVerkehrsdienste sowie für private Verkehrsdienste
+Signalisationsverordnung 85 für Schüler-, Werk- und KadettenVerkehrsdienste sowie für private Verkehrsdienste
 – Erteilen von Bewilligungen im Sinne von Artikel 7 der Verordnung
-über den Strassenverkehr für motor- und radsportliche Veranstaltungen 85
-4. Abteilung Schwerverkehrszentrum 86
+über den Strassenverkehr für motor- und radsportliche Veranstaltungen 86
+4. Abteilung Schwerverkehrszentrum 87
 – Erfüllen der zwischen der Schweizerischen Eidgenossenschaft
 und dem Kanton Uri geschlossenen Leistungsvereinbarung über
 den Betrieb des Schwerverkehrszentrums
@@ -1390,33 +1391,39 @@ den Betrieb des Schwerverkehrszentrums
 – Bewirtschaften der Verkehrs- und Parkflächen im SVZ
 – Betreiben des vorgelagerten Warteraums für das Tropfenzählersystem
 – Erfüllen von weiteren Aufgaben im Zusammenhang mit Schwerverkehrskontrollen
-c) Amt für Strassen- und Schiffsverkehr
-1. Abteilung Massnahmen und Bewilligungen 87
-– Vollzug der Gesetzgebung über den Strassenverkehr
-– Vollzug der Verordnung über das automatisierte Administrativmassnahmen-Register 88
-– Vollzug der Ausführungsbestimmungen zur Gesetzgebung über
-die Luftfahrt
+– Vollzug der Chauffeurverordnung 88
+– Vollzug der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen
+und schweren Personenwagen 89
+– Durchführung von Betriebskontrollen bei Betrieben, die der Gesetzgebung über die Arbeits- und Ruhezeitkontrolle unterstehen
+– Durchführung von Strassenkontrollen bei den berufsmässigen
+Führerinnen und Führern von leichten Personentransportfahrzeugen und schweren Personenwagen über die Einhaltung
+der Vorschriften
 ___________
-83
+84
 
 Art. 720a ZGB; SR 210
 SSV; SR 741.21
-85
+86
 Eingefügt durch RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 13. Dezember 2013).
-86
-Eingefügt durch RRB vom 19. August 2008, in Kraft gesetzt auf den 1. Januar 2009
-(AB vom 24. Oktober 2008).
 87
-Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
-(AB vom 30. April 2010).
+Fassung gemäss RRB vom 30. Juni 2015, in Kraft gesetzt auf den 1. September 2015
+(AB vom 10. Juli 2015).
 88
-SR 741.55
-84
+SR 822.221
+89
+SR 822.222
+85
 
 30
 
 2.3322
+c) Amt für Strassen- und Schiffsverkehr
+1. Abteilung Massnahmen und Bewilligungen 90
+– Vollzug der Gesetzgebung über den Strassenverkehr
+– Vollzug der Verordnung über das automatisierte Administrativmassnahmen-Register 91
+– Vollzug der Ausführungsbestimmungen zur Gesetzgebung über
+die Luftfahrt
 – Erteilen von Sonderbewilligungen für Ausnahmefahrzeuge und
 -transporte
 – Erteilen von Bewilligungen für die Durchfahrt durch den Gotthardtunnel mit gefährlichen Gütern
@@ -1432,41 +1439,46 @@ von Luftfahrzeugen zu Reklame- und Propagandazwecken
 2. Abteilung Verkehrszulassung
 – Vollzug der Gesetzgebung über den Strassenverkehr
 – Vollzug der Gesetzgebung über die Strassenverkehrssteuer
-– Vollzug der Verkehrsversicherungsverordnung 89
-– Vollzug der Verkehrsregelnverordnung 90
+– Vollzug der Verkehrsversicherungsverordnung 92
+– Vollzug der Verkehrsregelnverordnung 93
 – Vollzug der Verordnung über die Zulassung von Personen und
-Fahrzeugen zum Strassenverkehr 91
-– Vollzug der Verordnung über eine leistungsabhängige Schwerverkehrsabgabe 92
+Fahrzeugen zum Strassenverkehr 94
+– Vollzug der Verordnung über eine leistungsabhängige Schwerverkehrsabgabe 95
 – Immatrikulation von Fahrzeugen
 – Erteilen von Lernfahr- und Führerausweisen
-– Disposition von Führer-, Fahrzeug-, Schiffsführer- und Schiffsprüfungen
+– Disposition von Führer-, Fahrzeug-, Schiffsführer- und Schiffsprü___________
+90
+
+Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
+(AB vom 30. April 2010).
+91
+SR 741.55
+92
+SR 741.31
+93
+SR 741.11
+94
+SR 741.51
+95
+SR 641.811
+
+31
+
+2.3322
+fungen
 – Führen der zentralen Fahrzeug- und Halterdatei
 – Veranlagung und Inkasso von Verkehrssteuern, Schwerverkehrsabgaben und Gebühren
 – Veranlagung und Inkasso von Schiffssteuern und -gebühren
 – Ausgabe, Verkauf und Rücknahme von Kontrollschildern
 – System- und Anwenderbetreuung im Amt für Strassen- und
 Schiffsverkehr
-___________
-89
-
-SR 741.31
-SR 741.11
-91
-SR 741.51
-92
-SR 641.811
-90
-
-31
-
-2.3322
 3. Abteilung Technik und Schifffahrt
 – Vollzug der Gesetzgebung über den Strassenverkehr
 – Vollzug der Gesetzgebung über die Binnenschifffahrt
 – Vollzug der Verordnung über die technischen Anforderungen an
-Strassenfahrzeuge 93
+Strassenfahrzeuge 96
 – Vollzug der Verordnung über technische Anforderungen an
-Transportmotorwagen und deren Anhänger 94
+Transportmotorwagen und deren Anhänger 97
 – Durchführung von Fahrzeugprüfungen
 – Abnahme von theoretischen und praktischen Fahrzeugführer- und
 Schiffsführerprüfungen
@@ -1477,43 +1489,34 @@ Schiffsführerprüfungen
 – Erstellen von Expertisen
 4. Abteilung Eichstätte
 – Vollzug der Verordnung über die Aufgaben und Befugnisse der
-Kantone im Messwesen 95
+Kantone im Messwesen 98
 – Vollzug der Verordnung über die Eich- und Kontrollgebühren im
-Messwesen 96
+Messwesen 99
 – Eichung (amtliche Prüfung und Stempelung) im zuständigen Eichkreis (Messmittel in Handel und Verkehr sowie Abgasmessgeräte)
 – Nachschau über die Verwendung der Messmittel
 – statistische Kontrollen von Fertigpackungen beim Inverkehrbringer
 – Marktüberwachung von Fertigpackungen, Schankgefässen und
 Massbehältnissen
-5. Abteilung Arbeits- und Ruhezeitkontrolle
-– Vollzug der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen 97
-– Vollzug der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen
-und schweren Personenwagen 98
-– Durchführung von Betriebskontrollen bei Betrieben, die der Gesetzgebung über die Arbeits- und Ruhezeitkontrolle unterstehen
+
 ___________
-93
+96
 
 SR 741.41
 SR 741.412
+98
 SR 941.292
-96
+99
 SR 941.298
 97
-SR 822.221
-98
-SR 822.222
-94
-95
 
 32
 
 2.3322
-– Durchführung von Strassenkontrollen bei den berufsmässigen
-Führerinnen und Führern von leichten Personentransportfahrzeugen und schweren Personenwagen über die Einhaltung der Vorschriften
-6. Kantonale Zentralstelle für wirtschaftliche Landesversorgung 99
+5. … 100
+6. Kantonale Zentralstelle für wirtschaftliche Landesversorgung 101
 – Vollzug der Gesetzgebung über die wirtschaftliche Landesversorgung, soweit nicht eine andere Verwaltungsstelle ausdrücklich
 damit beauftragt ist
-d) Amt für Bevölkerungsschutz und Militär 100
+d) Amt für Bevölkerungsschutz und Militär 102
 – Führen des kantonalen Führungsstabs
 – Übernahme der Gesamteinsatzleitung im Ereignisfall
 – Anordnung von Sofortmassnahmen bei Dringlichkeit
@@ -1526,26 +1529,30 @@ d) Amt für Bevölkerungsschutz und Militär 100
 – Verwaltung, Betrieb und Unterhalt des Zivilschutz-Ausbildungszentrums Erstfeld
 – Beratung in Zivilschutzbelangen
 – Verwaltung, Lagerung, Unterhalt und Instandstellung der historischen kantonalen Kostüme, Flaggen und Fahnen sowie des kantonalen Jugend- und Sportmaterials
-2. Abteilung Brandschutz und Schutzbauten 101
+2. Abteilung Brandschutz und Schutzbauten 103
 – Vollzug der Gesetzgebung über den Brandschutz
 – Beratung im vorsorglichen Brandschutz
 – Vollzug der Gesetzgebung über die öffentlichen und privaten
 Schutzbauten
-3. Abteilung Feuerwehrinspektorat 102
+3. Abteilung Feuerwehrinspektorat 104
 – Vollzug der Gesetzgebung über den kantonalen Feuerlöschfonds
 – Inspizieren der Feuerwehren sowie deren Aus- und Weiterbildung
-___________
-99
 
+___________
+100
+
+Aufgehoben gemäss RRB vom 30. Juni 2015, in Kraft gesetzt auf den 1. September
+2015 (AB vom 10. Juli 2015).
+101
 Eingefügt durch RRB vom 14. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 24. Dezember 2010).
-100
+102
 Fassung gemäss RRB vom 11. Dezember 2007, in Kraft gesetzt auf den 1. Januar
 2008 (AB vom 21. Dezember 2007).
-101
+103
 Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
 (AB vom 30. April 2010).
-102
+104
 Fassung gemäss RRB vom 20. April 2010, in Kraft gesetzt auf den 1. Mai 2010
 (AB vom 30. April 2010).
 
@@ -1572,7 +1579,7 @@ die Warnung, Alarmierung und Verbreitung von Verhaltensanweisungen an die Bevöl
 – Vorbereitung, Koordination und Durchführung der Ausbildung des
 kantonalen Führungsstabs und der Gemeindeführungsstäbe sowie der Partnerorganisationen des Bevölkerungsschutzes im Verbund
 – Beratung in Belangen der Notorganisation
-6. Abteilung Chemiewehr und Schadenwehr 103
+6. Abteilung Chemiewehr und Schadenwehr 105
 – Vollzug der Gesetzgebung über die Schadenwehr (Chemie- und
 Schadenwehr, dabei insbesondere die Bewältigung der ABCEinsätze)
 e) Amt für Forst und Jagd
@@ -1583,7 +1590,7 @@ e) Amt für Forst und Jagd
 – Beratung der Forstbetriebe der Gemeinden
 – Verwaltung des Kantonswalds
 ___________
-103
+105
 
 Eingefügt durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
 (AB vom 9. Januar 2015).
@@ -1603,12 +1610,12 @@ Eingefügt durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2
 deren Aufforstungen
 – Beobachtung, Kartierung und Beurteilung von Naturgefahren sowie Führung des Ereigniskatasters
 – Durchführung von Gletschermessungen
-Artikel 34 104 Volkswirtschaftsdirektion (VD)
+Artikel 34 106 Volkswirtschaftsdirektion (VD)
 Der Volkswirtschaftsdirektion sind folgende Aufgaben zugeteilt:
 a) Direktionssekretariat
 – Aufgaben nach Artikel 26 dieses Reglements
 – NEAT-Koordinationsstelle
-b) Amt für Wirtschaft und öffentlichen Verkehr 105
+b) Amt für Wirtschaft und öffentlichen Verkehr 107
 1. Abteilung Wirtschaft und Tourismus
 – Vollzug des kantonalen Wirtschaftsförderungsgesetzes
 – Vollzug des kantonalen Gesetzes über die Förderung des Tourismus
@@ -1623,11 +1630,11 @@ Verkehrs
 – Vollzug der Gesetzgebung über die Förderung des öffentlichen
 Verkehrs
 ___________
-104
+106
 
 Fassung gemäss RRB vom 3. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 13. Dezember 2013).
-105
+107
 Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den
 1. Januar 2015 (AB vom 9. Januar 2015).
 
@@ -1718,7 +1725,7 @@ Artikel 35
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 28. Februar 1983 über die Organisation der Regierungs- und der Verwaltungstätigkeit (Organisationsreglement) 106 wird aufgehoben.
+Das Reglement vom 28. Februar 1983 über die Organisation der Regierungs- und der Verwaltungstätigkeit (Organisationsreglement) 108 wird aufgehoben.
 Artikel 36
 
 Inkrafttreten
@@ -1730,7 +1737,7 @@ Der Landammann: Dr. Markus Stadler
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-106
+108
 
 RB 2.3322
 
