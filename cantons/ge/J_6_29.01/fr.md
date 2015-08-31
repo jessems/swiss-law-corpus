@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2014-10-15"
-source: "https://www.lexfind.ch/tolv/178575/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/178576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -189,7 +189,7 @@ Art. 25 Composition
 1 La commission cantonale de la petite enfance est composée de 20 membres, soit : (5)
 a) de 2 représentants de l’Etat, à savoir :
 1° la directrice ou le directeur général de l’office de l’enfance et de la jeunesse (9) ou son représentant,
-2° la directrice ou le directeur du bureau de la promotion de l’égalité entre femmes et hommes (8) ou son représentant; (5)
+2° la directrice ou le directeur du bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques ou son représentant; (13)
 b) de 3 représentants des communes, à savoir :
 1° 2 représentants de l’Association des communes genevoises,
 2° 1 représentant de la Ville de Genève;
@@ -520,6 +520,7 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 10. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 11. n.t. : rectification selon 7C/1, B 2 05 (annexe (8/1))
 12. n.t. : 9/4, 14/1, 14/2, chap. VII, 26, 28, 29
+13. n.t. : 25/1a 2°
 
 20.02.2007 20.02.2007
 11.11.2008 11.11.2008
@@ -534,3 +535,4 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 03.06.2013 03.06.2013
 09.09.2013 09.09.2013
 08.10.2014 15.10.2014
+19.08.2015 01.09.2015
