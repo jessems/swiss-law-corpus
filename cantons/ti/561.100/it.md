@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.100"
 title: "Legge sulla polizia"
 lang: "it"
-version: "2014-06-13"
-source: "https://www.lexfind.ch/tolv/113717/it"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/113723/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20973"
 format: "pdf"
 ---
@@ -162,8 +162,8 @@ Art. 9a
 domicilio e dalle sue immediate vicinanze, come pure vietarle l’accesso a determinati locali e luoghi, se lei
 rappresenta un serio pericolo per l’integrità fisica, psichica o sessuale di altre persone facenti parte della
 stessa comunione domestica.
-2Questa competenza può essere esercitata anche da un ufficiale della polizia comunale, se
-quest’ultima è al beneficio di una delega rilasciata dal Consiglio di Stato ai sensi dell’art. 26.
+10
+2…
 3La polizia si fa consegnare dalla persona allontanata le chiavi dell’abitazione e la invita a designare
 un recapito. La persona allontanata ha la possibilità di prendere con sé gli effetti personali
 strettamente necessari per la durata dell’allontanamento.
@@ -177,11 +177,11 @@ decisioni dell’autorità. Copia della decisione viene trasmessa immediatamente
 coinvolte e al pretore, il quale esamina la decisione sulla base degli atti e può ordinare un dibattimento
 orale. Egli decide entro tre giorni. Sono applicabili per analogia gli articoli 261 e seguenti del codice di
 procedura civile del 19 dicembre 2008. Gli atti vengono notificati alla persona allontanata per il tramite
-10
+11
 della polizia.
 Registrazioni audio e video
 per l’identificazione dei veicoli
-11
+12
 1La polizia può effettuare registrazioni audio e video mediante apparecchi di lettura
 Art. 9b
 automatica e di riconoscimento delle targhe dei veicoli, per l’identificazione di veicoli nell’ambito di
@@ -197,14 +197,16 @@ dicembre 1999.
 9
 
 Art. introdotto dalla L 27.2.2007; in vigore dal 1.1.2008 - BU 2007, 607.
-Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 318.
+Cpv. abrogato dalla L 16.3.2011; in vigore dal 1.9.2015 - BU 2012, 252.
 11
+Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 318.
+12
 Art. introdotto dalla L 13.11.2007; in vigore dal 1.2.2009 - BU 2009, 51.
 10
 
 Registrazioni audio e video
 a supporto operativo
-12
+13
 1La polizia può effettuare registrazioni audio e video, mediante apparecchi tecnici fissi e
 Art. 9c
 mobili che permettono l’identificazione di persone, allo scopo di garantire, nel rispetto dei diritti
@@ -234,7 +236,7 @@ protezione e la sicurezza dei dati.
 8Per il resto sono applicabili la legge sulla protezione dei dati personali del 9 marzo 1987 e la legge
 sulla protezione dei dati personali elaborati dalla polizia cantonale e dalle polizie comunali del 13
 dicembre 1999.
-13
+14
 
 Tasse, recupero spese e ricompense
 1La polizia interviene gratuitamente.
@@ -245,30 +247,32 @@ da regolamento; le spese della polizia per intervento ed inchiesta nei procedime
 contravvenzione sono attribuite e percepite dall’autorità che pronuncia sulla colpevolezza, secondo le
 rispettive norme di procedura.
 2aContro le tasse prelevate dalla polizia cantonale è dato ricorso al Consiglio di Stato, le cui decisioni
-14
+15
 sono impugnabili davanti al Tribunale cantonale amministrativo.
-3Interventi per compiti di polizia locale possono essere messi a carico dei Comuni che provvedono
-insufficientemente con mezzi propri.
+16
+3…
 4Chi, in determinati casi, contribuisce alla prevenzione di reati e alla identificazione o all’arresto dei
 loro autori può essere indennizzato o ricompensato.
 5I costi per prestazioni dipendenti da libero impegno contrattuale possono essere integralmente
-15
+17
 recuperati.
 Trasporto detenuti
-16
+18
 Art. 10a 1Il Consiglio di Stato può trasferire a privati il compito di provvedere al trasporto
 intercantonale dei detenuti e alla relativa sorveglianza dei detenuti.
-12
+13
 
 Art. introdotto dalla L 29.11.2011; in vigore dal 1.3.2012 - BU 2012, 77.
 Nota marginale modificata dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
-14
-Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
 15
-Cpv. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
+Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
 16
+Cpv. abrogato dalla L 16.3.2011; in vigore dal 1.9.2015 - BU 2012, 252.
+17
+Cpv. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
+18
 Art. introdotto dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 40.
-13
+14
 
 2Le modalità, che devono rispettare i diritti e la dignità umana delle persone trasportate, sono stabilite
 
@@ -276,7 +280,7 @@ da contratti o accordi separati.
 Misure contro la violenza in occasione
 di manifestazioni sportive.
 Competenza
-17
+19
 Art. 10b 1L’ufficiale della polizia cantonale è competente:
 a) a vietare a una persona di accedere, in determinati orari, a un’area esattamente delimitata in
 prossimità di una manifestazione sportiva;
@@ -288,19 +292,19 @@ giorni.
 3Il Dipartimento competente definisce i confini delle singole aree vietate.
 4È competente il Pretore del luogo di residenza della persona interessata o in cui si temono atti
 violenti.
-5Le decisioni in materia di autorizzazione di manifestazioni sono adottate dalla polizia cantonale. 18
+5Le decisioni in materia di autorizzazione di manifestazioni sono adottate dalla polizia cantonale. 20
 Ricorsi
-19
+21
 Art. 10c 1Contro i provvedimenti adottati dall’ufficiale di polizia ai sensi dell’art. 10b cpv. 1 lett. a) e
 b) è dato ricorso al Dipartimento competente, le cui decisioni possono essere impugnate davanti al
 Tribunale cantonale amministrativo.
 2Contro la misura del fermo preventivo di polizia è dato ricorso al Tribunale cantonale amministrativo.
 3Contro le decisioni della polizia cantonale in materia di autorizzazione di manifestazioni è data facoltà
 di ricorso al Consiglio di Stato; il ricorso non ha effetto sospensivo, salvo diversa decisione
-20
+22
 dell’autorità di ricorso.
 Misure contro la violenza in altre manifestazioni
-21
+23
 Art. 10d 1L’ufficiale della polizia cantonale è competente a adottare le misure indicate nell’articolo
 10b capoverso 1, qualora sia necessario per prevenire atti violenti o danni alle persone o alle cose in
 altre manifestazioni; per l’adozione di queste misure sono applicabili per analogia i criteri in materia di
@@ -308,35 +312,35 @@ violenza in occasione di manifestazioni sportive.
 2L’articolo 10b capoversi 2 e 4 e l’articolo 10c sono applicabili per analogia; l’area vietata è stabilita
 dall’ufficiale della polizia cantonale nella decisione sul divieto di accesso all’area.
 Ricerca e salvataggio di persone disperse
-22
+24
 Art. 10e 1L’ufficiale di picchetto della polizia cantonale è competente a ordinare la sorveglianza del
 traffico delle telecomunicazioni allo scopo di ritrovare una persona dispersa.
 2L’autorità d’approvazione dell’ordine di sorveglianza, e garante della successiva distruzione degli
-23
+25
 elementi raccolti, è il giudice dei provvedimenti coercitivi.
 Rapporti con le autorità estere
-24
+26
 Art. 10f 1La polizia cantonale è competente, nei limiti delle disposizioni federali e cantonali, per
 presentare e per evadere in proprio nome richieste di informazioni per autorità di polizia estere.
 
-17
+19
 
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 47; precedente modifica: BU 2008,
 203.
-18
-Cpv. introdotto dal DL 15.4.2013; in vigore dall’11.6.2013 - BU 2013, 266.
-19
-Art. introdotto dalla L 19.2.2008; in vigore dall’11.4.2008 - BU 2008, 203.
 20
 Cpv. introdotto dal DL 15.4.2013; in vigore dall’11.6.2013 - BU 2013, 266.
 21
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 47.
+Art. introdotto dalla L 19.2.2008; in vigore dall’11.4.2008 - BU 2008, 203.
 22
+Cpv. introdotto dal DL 15.4.2013; in vigore dall’11.6.2013 - BU 2013, 266.
+23
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 47.
+24
 Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 47; precedente modifica: BU 2008,
 503.
-23
+25
 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 367.
-24
+26
 Art. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010. 250.
 
 2La polizia cantonale, nei limiti delle disposizioni federali e cantonali, cura i rapporti con gli enti
@@ -345,7 +349,7 @@ internazionali di polizia e con la polizia dei paesi stranieri, particolarmente 
 TITOLO II
 Organizzazione della polizia cantonale
 Composizione
-25
+27
 1La polizia cantonale è composta dallo Stato Maggiore, dalla Polizia Giudiziaria, dalla
 Art. 11
 Gendarmeria (con compiti di Polizia Mobile e Polizia di Prossimità) e dai Servizi Generali.
@@ -355,32 +359,31 @@ militare, segnatamente nell’impiego di reparti e nella condotta in situazioni 
 organica dei dipendenti dello Stato, non si applicano le disposizioni per gli agenti di polizia, riservati
 analoghi diritti e doveri connessi con le funzioni svolte.
 Ufficiali
-26
+28
 1Gli ufficiali sono funzionari dirigenti del corpo che assicurano, in particolare, il
 Art. 12
 coordinamento tra gendarmeria e polizia giudiziaria.
 2Il comandante del corpo risponde, nei confronti del direttore del Dipartimento, per il funzionamento e
 la disciplina del corpo; egli assicura, con la cooperazione degli altri ufficiali, la direzione del corpo.
 Gendarmeria
-27
+29
 1La gendarmeria comprende aiutanti, sergenti maggiori, sergenti, caporali, appuntati e
 Art. 13
 gendarmi.
 2La gendarmeria presta servizio di regola in uniforme e opera prevalentemente tramite il contatto
 locale con la popolazione (polizia di prossimità) e l’intervento rapido (polizia mobile).
-3La polizia di prossimità deve essere svolta in collaborazione con le polizie comunali.
-4Le strategie di polizia di prossimità sono coordinate dal comando della polizia cantonale, d’intesa con
-i responsabili delle polizie comunali.
-28
+3…
+4…
+30
 
 Polizia giudiziaria
-29
+31
 1La polizia giudiziaria comprende commissari e ispettori, oltre ai responsabili definiti dal
 Art. 14
 regolamento.
 2La polizia giudiziaria svolge prevalentemente compiti investigativi in abiti civili.
 Distribuzione nel territorio
-30
+32
 1Il comando ha sede nel distretto di Bellinzona.
 Art. 15
 2La polizia giudiziaria, oltre ad una sede principale per le sezioni specialistiche, dispone di sedi nei
@@ -395,19 +398,20 @@ il coordinamento tra le unità, in particolare tra polizia mobile, polizia di pr
 TITOLO III
 Statuto dell’agente di polizia cantonale - formazione permanente
 
-25
+27
 
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-27
+29
+Art. modificato dalla L 16.3.2011; in vigore dal 1.9.2015 - BU 2012, 252; precedente modifica: BU 2001,
+381.
+30
+Nota marginale modificata dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+31
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+32
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 28
-Nota marginale modificata dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-29
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-30
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-26
 
 Principi
 1Il rapporto d’impiego degli agenti di polizia è regolato dalla legge sull’ordinamento degli
@@ -420,7 +424,7 @@ richiedono.
 4La funzione di agente di polizia, anche se svolta a tempo parziale, esclude ogni altra attività
 professionale.
 Assunzione degli ufficiali
-31
+33
 1Gli ufficiali sono assunti per pubblico concorso, aperto ad agenti di gendarmeria o di
 Art. 17
 polizia giudiziaria e a candidati esterni con titolo accademico o con altra formazione adeguata.
@@ -444,7 +448,7 @@ l’ammissione alla scuola, visti i risultati dell’esame;
 il licenziamento immediato dalla scuola per inidoneità;
 la retribuzione e in genere lo statuto degli aspiranti durante la scuola.
 Nomine
-32
+34
 1La nomina a gendarme avviene, al termine della scuola aspiranti conclusa con successo,
 Art. 20
 con il rilascio, mediante la firma del relativo attestato, della Dichiarazione di fedeltà alla Costituzione e
@@ -460,18 +464,18 @@ La formazione permanente e, ove occorre, la specializzazione costituiscono un ob
 ogni agente. Ad esse si provvede con corsi e periodi di formazione all’interno e all’esterno del corpo di
 polizia, compreso il servizio presso polizie di altri Cantoni e di altri Stati.
 Promozioni e trasferimenti
-33
+35
 1Il grado è attribuito agli ufficiali con l’assunzione o tramite promozione, conformemente
 Art. 22
 alla pianta organica e alle funzioni assunte.
 
-31
+33
 
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-33
+35
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-32
+34
 
 2Nella gendarmeria e nella polizia giudiziaria le promozioni avvengono secondo gli esami superati, i
 
@@ -490,98 +494,75 @@ Fine del rapporto
 Art. 24
 Gli agenti che lasciano di propria volontà il corpo nei due anni successivi alla scuola per
 aspiranti possono essere tenuti al rimborso dei costi dell’istruzione.
-34
+36
 
 TITOLO IIIA
 Rimedi di diritto
 Autorità di ricorso
-35
+37
 Art. 24a Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
 amministrativo.
 TITOLO IV
 Polizie comunali
 Generalità
+38
 1Nell’esercizio delle funzioni di polizia locale i Municipi si avvalgono degli agenti della
 Art. 25
-36
 polizia comunale; ad essi si applicano gli art. 3, 4, 5, 7b, e 9 della presente legge.
-2Il Dipartimento, sentiti i Municipi interessati, può emanare disposizioni sull’istruzione, l’uniforme, le
-armi, la rete radio e altri mezzi delle polizie comunali, così come estendere ad esse disposizioni di
-servizio della polizia cantonale sulle modalità di intervento e di costatazione.
-Delega di compiti:
-37
-a) in generale
-1Le polizie comunali provvedono in primo luogo all’esecuzione di decisioni amministrative e
+2…
+39
+
 Art. 26
-giudiziarie civili, riservato l’intervento sussidiario della polizia cantonale.
-2Il Dipartimento autorizza singolarmente le polizie comunali all’esercizio di funzioni di controllo e di
-accertamento su oggetti di competenza delle autorità amministrative cantonali e giudiziarie civili; il
-provento delle multe è in questi casi parzialmente accreditato al Comune, secondo norme speciali.
-3…38
-b) in particolare
-39
-Art. 26a 1Il Consiglio di Stato può delegare a organi pubblici con compiti di sicurezza,
-segnatamente alle polizie comunali, al corpo delle guardie di confine federale e alla polizia ferroviaria,
-funzioni di controllo, di accertamento e di polizia giudiziaria su oggetti di competenza dell’autorità
-giudiziaria penale relativi a reati minori; il magistrato può servirsi degli organi pubblici con compiti di
 
-34
+…
 
-Titolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1. 2009 - BU 2009, 21.
-36
-Cpv. modificato dalla L 16.3.2011; in vigore dal 1.9.2012 - BU 2012, 252; precedente modifica: BU 2010,
-250.
-37
-Nota marginale modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 250.
-38
-Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 250.
-39
-Art. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 250.
-35
+Art. 26a
 
-sicurezza per l’assunzione di informazioni o mezzi di prova per il tramite della polizia cantonale
-incaricata del coordinamento.
-2Il Consiglio di Stato può delegare a singole polizie comunali compiti di polizia mobile sul loro
-territorio, fatta salva la competenza cantonale per gli interventi specialistici e la condotta di forze miste
-per operazioni puntuali.
-3Il Consiglio di Stato può delegare a singole polizie comunali o a più polizie comunali compiti di polizia
-di prossimità; i compiti di polizia di prossimità sono svolti dalla polizia cantonale, laddove i Comuni non
-vi provvedano; in tal senso i Comuni sono tenuti a partecipare ai costi di gestione del servizio secondo
-le modalità stabilite dal Consiglio di Stato.
-4La delega in materia di polizia giudiziaria è subordinata alle seguenti condizioni:
-a) l’attività delegata di polizia giudiziaria è sottoposta alla vigilanza e alle istruzioni del Ministero
-pubblico e delle autorità giudiziarie competenti conformemente alle norme della procedura
-penale;
-b) l’esercizio dell’attività di polizia giudiziaria è subordinato al coordinamento della polizia cantonale,
-secondo le modalità stabilite dal regolamento della polizia cantonale.
-5Le prestazioni fornite dagli organi pubblici di sicurezza avvengono senza controprestazione da parte
-del Cantone, salvo un proporzionale riversamento a favore dei Comuni laddove la polizia cantonale
-fatturi le prestazioni di attività svolte con l’intervento e la collaborazione di agenti di polizia comunali.
-Collaborazione con la polizia cantonale
-1Per i controlli di prevenzione, la cattura di ricercati e in genere quando le circostanze lo
+…
+
 Art. 27
-esigono, le polizie comunali rinforzano la polizia cantonale.
-2Nella misura in cui operano a rinforzo della polizia cantonale, gli agenti esercitano i poteri di polizia
-senza riguardo per i confini comunali, e si applica l’art. 6 cpv. 3 della presente legge.
-3Lo scambio di informazioni su persone fra polizia cantonale e polizie comunali è sempre lecito
-quando rientra nei compiti di cui all’art. 1; sulle informazioni ricevute dalla polizia cantonale le polizie
-comunali sono tenute al segreto d’ufficio, anche nei confronti delle autorità comunali.
-4Se il Municipio chiede l’intervento della polizia cantonale per compiti di polizia locale, deve
-subordinare ad essa gli agenti di polizia comunale di cui dispone.
-Strutture miste
+
+…
+
+Art. 27a
+
+…
+
 40
-Art. 27a 1I compiti di polizia di prossimità possono essere svolti da agenti di polizia cantonale in
-collaborazione con agenti delle polizie comunali opportunamente formati, organizzati in strutture
-miste.
-2Il Consiglio di Stato, nell’intento di favorire la regionalizzazione del servizio di polizia, sancisce i
-termini della collaborazione, stipula convenzioni con i Municipi e rilascia le deleghe necessarie.
+
 41
+
+42
+
+43
 
 TITOLO IVA
 Altri statuti del personale di Polizia
 Agente di custodia armato
+36
+
+Titolo introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1. 2009 - BU 2009, 21.
+38
+Art. modificato dalla L 16.3.2011; in vigore dal 1.9.2015 - BU 2012, 252; precedente modifica: BU 2010,
+250.
+39
+Art. abrogato dalla L 16.3.2011; in vigore dal 1.9.2015 - BU 2012, 252; precedente modifica: BU 2010,
+250.
+40
+Art. abrogato dalla L 16.3.2011; in vigore dal 1.9.2015 - BU 2012, 252; precedente modifica: BU 2010,
+250.
+41
+Art. abrogato dalla L 16.3.2011; in vigore dal 1.9.2015 - BU 2012, 252.
 42
+Art. abrogato dalla L 16.3.2011; in vigore dal 1.9.2015 - BU 2012, 252; precedente modifica: BU 2001,
+381.
+43
+Titolo introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
+37
+
+44
+
 Art. 27b 1Gli agenti di custodia armati della polizia cantonale hanno le seguenti competenze:
 a) gestione delle persone in stato di detenzione all’esterno delle Strutture carcerarie;
 b) trasporto dei detenuti nel cantone, da e verso altri cantoni nonché all’estero;
@@ -593,29 +574,20 @@ a) nei casi di cui all’art. 4 cpv. 2 cifre 1 e 2;
 b) quando persone pericolose o che hanno commesso o sono indiziate di aver commesso un grave
 reato e che sono sotto la loro custodia, tentano di fuggire.
 Assistente di polizia
-40
-
-Art. introdotto dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
-Titolo introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
-42
-Art. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
-41
-
-43
-
+45
 Art. 27c 1Gli assistenti di polizia hanno in particolare le seguenti competenze:
 a) controllo e gestione del traffico, compresa l’intimazione e l’incasso di multe nell’ambito della
 circolazione stradale e l’avvio di procedure ordinarie;
 b) supporto nei compiti attribuiti agli agenti e definiti dal regolamento.
 2Gli assistenti di polizia non sono armati.
 Ausiliario di polizia
-44
+46
 Art. 27d 1Gli ausiliari di polizia hanno le seguenti competenze:
 a) controllo e gestione del traffico ai sensi della legislazione cantonale sulla circolazione stradale;
 b) disciplinamento del traffico, limitatamente a segnalazioni manuali.
 2Gli ausiliari di polizia non sono armati.
 Obblighi
-45
+47
 Art. 27e 1Gli agenti di custodia armati, gli assistenti di polizia e gli ausiliari di polizia, sono tenuti al
 lavoro a turni nonché alla particolare disciplina richiesta dalla loro funzione.
 2Essi seguono un’apposita formazione sotto l’egida del Centro regionale di formazione di polizia.
@@ -626,70 +598,73 @@ Art. 28
 Il Consiglio di Stato emana le norme necessarie per l’esecuzione di questa legge.
 Art. 29
 
-46
+48
 
 ...
 
 Legge speciale
-47
+49
 Art. 30
 La protezione dei dati personali nell’ambito delle attività di polizia è disciplinata dalla legge
 sulla protezione dei dati personali elaborati dalla polizia cantonale e dalle polizie comunali del
 13.12.1999.
 Art. 31
 
-48
+50
 
 …
 
 Norme transitorie
-49
+51
 Art. 32
 Il Consiglio di Stato, entro tre anni dall’entrata in vigore della presente legge, rende conto
 delle sperimentazioni fatte e propone gli adattamenti di legge necessari all’integrazione tra polizia
 cantonale e polizie comunali nello svolgimento dei compiti di polizia di prossimità.
-Entrata in vigore
-1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
-Art. 33
-nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 50
-
-Pubblicata nel BU 1990, 57.
-
-N.B. Norma transitoria:
-BU 2012, 252 (27 giugno 2012)
-43
+44
 
 Art. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
-Art. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
-45
 Art. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
 46
-Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Art. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
 47
-Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+Art. introdotto dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 294.
 48
 Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 49
 Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
 50
-Entrata in vigore: 1° gennaio 1990 - BU 1990, 57.
-44
+Art. abrogato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+51
+Art. modificato dalla L 6.12.2000; in vigore dal 1.1.2002 - BU 2001, 381.
+45
 
+Entrata in vigore
+1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
+Art. 33
+nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato fissa la data dell’entrata in vigore.52
+
+Pubblicata nel BU 1990, 57.
+
+N.B. Norma transitoria:
+BU 2012, 252, 359 (3-17 luglio 2012)
 1I comuni sprovvisti di un corpo di polizia strutturato, entro 3 anni dall’entrata in vigore della legge
-
 sulla collaborazione fra la polizia cantonale e le polizie comunali sono tenuti a:
 a) dotarsi di un corpo di polizia comunale strutturato, oppure
 b) sottoscrivere una convenzione con il comune polo o con un comune appartenente alla medesima
 regione provvisto di un corpo di polizia strutturato.
 2Entro il medesimo periodo i corpi di polizia comunali non strutturati sono soppressi, con facoltà per i
 comuni interessati di attribuire i loro agenti ai corpi di polizia strutturati.
-3Gli art. 9a cpv. 2, 10 cpv. 3, 13 cpv. 3 e 4, 25-27a della legge sulla polizia del 12 dicembre 1989
-permangono applicabili limitatamente a quelle situazioni in cui il Consiglio di Stato non abbia ancora
-avallato, tramite ratifica, la capacità dei comuni di assolvere le competenze di polizia che il
-regolamento riserva loro (art. 3 della legge sulla collaborazione fra polizia cantonale e le polizie
+3Gli art. 9a cpv. 2, 10 cpv. 3, 13 cpv. 3 e 4, 25 cpv. 2 e art. 26-27a della legge sulla polizia del 12
+dicembre 1989 permangono applicabili limitatamente a quelle situazioni in cui il Consiglio di Stato non
+abbia ancora avallato, tramite ratifica, la capacità dei comuni di assolvere le competenze di polizia che
+il regolamento riserva loro (art. 3 della legge sulla collaborazione fra polizia cantonale e le polizie
 comunali), e, per i comuni polo, di adempiere alle competenze di coordinamento sul piano regionale
 (art. 6 della legge sulla collaborazione fra polizia cantonale e le polizie comunali).
-In ogni caso gli art. 9a cpv. 2, 10 cpv. 3, 13 cpv. 3 e 4, 25-27a della legge sulla polizia sono abrogati
-tre anni dopo l’entrata in vigore della legge sulla collaborazione fra polizia cantonale e le polizie
-comunali.
+In ogni caso gli art. 9a cpv. 2, 10 cpv. 3, 13 cpv. 3 e 4, 25 cpv. 2 e art. 26-27a della legge sulla polizia
+sono abrogati tre anni dopo l’entrata in vigore della legge sulla collaborazione fra polizia cantonale e le
+polizie comunali.
+
+52
+
+Entrata in vigore: 1° gennaio 1990 - BU 1990, 57.
