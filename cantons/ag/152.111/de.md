@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.111"
 title: "Verordnung zum Grossratswahlgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.111/versions/1207/show_as_json"
+version: "2015-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.111/versions/2138/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Grossratswahlgesetz
 
-Vom 11.07.1988 (Stand 01.01.2012)
+Vom 11.07.1988 (Stand 01.09.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 4a \* Berechnungsgrundlage
 
-<sup>1</sup> Berechnungsgrundlage für die Zuteilung der Mandate an die Bezirke ist die Bevölkerungszahl am 31. Dezember des zweiten dem Wahljahr vorangehenden Jahres.
+<sup>1</sup> Berechnungsgrundlage für die Zuteilung der Mandate an die Bezirke ist die Bevölkerungszahl am 30. Juni des dem Wahljahr vorangehenden Jahres. \*
 
 # 2. Vorverfahren
 
@@ -264,6 +264,7 @@ Bd. 12 S. 686
 | 28.09.2011 | 01.01.2012 | § 19 Abs. 3 | aufgehoben | 2011/6-14 |
 | 28.09.2011 | 01.01.2012 | § 20 Abs. 1 | geändert | 2011/6-14 |
 | 28.09.2011 | 01.01.2012 | § 22 Abs. 1 | geändert | 2011/6-14 |
+| 10.06.2015 | 01.09.2015 | § 4a Abs. 1 | geändert | 2015/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -281,6 +282,7 @@ Bd. 12 S. 686
 | § 4 | 07.05.2008 | 01.07.2008 | totalrevidiert | 2008 S. 135 |
 | Titel 1<sup>bis</sup>. | 15.09.2004 | 01.11.2004 | eingefügt | 2004 S. 135 |
 | § 4a | 15.09.2004 | 01.11.2004 | eingefügt | 2004 S. 135 |
+| § 4a Abs. 1 | 10.06.2015 | 01.09.2015 | geändert | 2015/4-02 |
 | § 5 Abs. 1 | 21.06.2000 | 01.08.2000 | geändert | 2000 S. 95 |
 | § 5 Abs. 1 | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
 | § 5 Abs. 4 | 15.09.2004 | 01.11.2004 | geändert | 2004 S. 135 |
