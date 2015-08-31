@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.250"
 title: "Decreto esecutivo concernente le tasse per prestazioni della polizia cantonale"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/111722/it"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/111725/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20761"
 format: "pdf"
 ---
@@ -192,105 +192,130 @@ h)
 
 i)
 
-k)
 2
 
 – per formati straordinari: supplemento secondo le
 maggiori
 spese effettive
 – diapositive a colori, per copia
-fr.
-5.–
 – stampa della fotografia radar, per ogni foto
-fr. 20.–
 – copia cassetta video (inclusa la cassetta)
-fr. 30.–
 – stampa fotogramma da filmato video, per copia
-fr. 10.–
 – copia CD o DVD con immagini/dati con doc
 originale
-fr. 30.–
 Planimetrie (con apparecchiatura speciale)
 – tassa base
-fr. 200.–
 – in più per ogni formato A4
-fr. 30.–
 – copie eliografiche, per ogni formato A4
-fr. 20.–
 Schizzi planimetrici semplici (croquis)
 – allestimento, per ogni formato A4, esclusi i rilievi
-fr. 50.–
 Diversi
 – rilegatura fascicolo
-fr. 20.–
 Prestazioni varie
 Assistenza procedure esecutive
 – sequestro targhe e licenza di circolazione di
-fr 100.–
 veicoli a motore ordinate da autorità
 – intimazione di documenti ordinata da autorità in
-fr. 100.–
 seguito a impedimento colpevole della notifica
 postale
-– assistenza nelle procedure d’esecuzione e
-fallimento: secondo la tariffa federale
+– sfratto, traduzione forzata e assistenza nelle
+procedure d’esecuzione e di fallimento
+– notifica di atti ufficiali:
+– in caso di esito positivo
+– in caso di esito negativo
 Ricerche d’archivio e ricerche statistiche
 – tassa base
-fr. 30.–
 – supplemento per costi del personale come alla
 lett. a)
 Procedura di cui all’art. 5 della legge sull’esercizio
-fr. 100.–
 2
 della prostituzione del 25 giugno 2001
 Gestione reperti
 Deposito nei magazzini del Servizio reperti
 – spese di deposito degli oggetti
 – collo fino a 0.25 mc
-fr. 8.–/ mese
 – collo da 0.25 a 0.5 mc
-fr. 15.–/ mese
 – collo da 0.5 a 1 mc
-fr. 30.–/ mese
 – spese di custodia e parcheggio automobili
 – all’esterno
-fr. 15.–/giorno
 – all’interno
-fr. 20.–/giorno
 – spese di custodia parcheggio motocicli all’interno
-fr. 8.–/giorno
 Deposito presso magazzini privati
 – spese secondo tariffario privato
-Costi effettivi
 Recupero oggetti o veicoli tramite i servizi di polizia
 o del Servizio reperti
 – tariffa operatore
-fr. 100.– / ora
 – tariffa veicolo
-fr.
-2.– / km
 Recupero oggetti o veicoli tramite privati
 – ditta di trasporto o trasloco
-Costi effettivi
 – garage o carrozzeria di servizio (veicoli)
-Costi effettivi
 Spese di mantenimento / conservazione oggetti
 – lavanderia
-Costi effettivi
 – trattamenti di conservazione in genere
-Costi effettivi
 Costi di spedizione
 – spese postali
+
+fr.
+fr.
+fr.
+fr.
+
+5.–
+20.–
+30.–
+10.–
+
+fr.
+
+30.–
+
+fr. 200.–
+fr. 30.–
+fr. 20.–
+fr.
+
+50.–
+
+fr.
+
+20.–
+
+fr. 100.–
+
+fr. 100.–
+fr. 100.–
+fr. 30.–
+fr. 10.–
+fr. 30.–
+
+fr. 100.–
+
+fr. 8.–/ mese
+fr. 15.–/ mese
+fr. 30.–/ mese
+fr. 15.–/giorno
+fr. 20.–/giorno
+fr. 8.–/giorno
+Costi effettivi
+
+fr. 100.– / ora
+fr.
+2.– / km
+Costi effettivi
+Costi effettivi
+Costi effettivi
+Costi effettivi
 Costo rimborso
+
+Lett. modificata dal DE 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 403; precedente modifica: BU
+2014, 469.
+
 – costi di imballaggio
 Costi effettivi
 – costi di trasporto
 Costi effettivi
-prestazioni varie dipendenti da libero impegno contrattuale
+k) prestazioni varie dipendenti da libero impegno contrattuale
 Prestazioni di selezione
-
-Lett. modificata dal DE 8.10.2014; in vigore dal 1.1.2015 - BU 2014, 469.
-
 – organizzazione e gestione delle procedure di
 Costi effettivi
 selezione
