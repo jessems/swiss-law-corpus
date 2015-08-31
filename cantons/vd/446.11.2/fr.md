@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "446.11.2"
 title: "RÈGLEMENT concernant le Fonds cantonal des arts de la scène"
 lang: "fr"
-version: "2015-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e64bce71-b62a-4e81-9514-8fb753488305/html"
+version: "2015-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/446.11.2?id=c54e8a6c-534c-4fee-9523-f55998269df1"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18948"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 1 avril 2015
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 8 avril 2014 sur la vie culturelle et la création artistique (LVCA)
+vu la loi du 8 avril 2014 sur la vie culturelle et la création artistique (LVCA)[^1]
 
 vu le préavis du Département de la formation, de la jeunesse et de la culture
 
@@ -43,7 +43,7 @@ arrête
 
 <sup>1</sup> Le fonds est financé par :
 
-- a. un crédit annuel inscrit au budget du département en charge de la culture (ci-après : le département) ;
+- a. un crédit annuel inscrit au budget du département en charge de la culture (ci-après : le département)[^2] ;
 - b. des dons ou legs conformes à la destination du fonds.
 
 ###### Art. 4 Gestion
@@ -82,7 +82,7 @@ arrête
 
 <sup>6</sup> Au besoin, la commission peut constituer des sous-commissions en son sein.
 
-<sup>7</sup> Les membres de la commission, respectivement des sous-commissions qui la composent, sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions[^1] .
+<sup>7</sup> Les membres de la commission, respectivement des sous-commissions qui la composent, sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions[^3] .
 
 # Chapitre III Conditions générales relatives à l'octroi d'une subvention
 
@@ -118,7 +118,7 @@ arrête
 
 <sup>1</sup> En règle générale, le requérant doit justifier, durant les dix dernières années, de cinq années de pratique dans le domaine d'expression concerné, au cours desquelles il aura présenté au minimum trois créations professionnelles.
 
-###### Art. 13 Présentation et examen de la demande[^2]
+###### Art. 13 Présentation et examen de la demande[^4]
 
 <sup>1</sup> Le requérant doit présenter sa demande au service au plus tard le 30 novembre pour un spectacle à créer pendant l'année suivante, qui va du 1er septembre suivant au 31 août de l'année d'après.
 
@@ -127,7 +127,7 @@ arrête
 - a. le statut juridique du requérant et le curriculum vitae des intervenants ;
 - b. la désignation précise de la création envisagée et la description artistique de celle-ci ;
 - c. le budget détaillé du projet indiquant les dépenses prévues et les recettes escomptées, ainsi que les autres sources de financement espérées ou confirmées ;
-- d. des garanties concernant le respect des dispositions légales en matière de protection sociale (LAVS, LPP, etc.) ;
+- d. des garanties concernant le respect des dispositions légales en matière de protection sociale et la garantie que le personnel est annoncé à la caisse LPP[^5] dès le premier jour de travail, respectivement le premier franc gagné ;
 - e. les comptes des productions précédentes, ainsi que les recensions médiatiques ;
 - f. les lieux et les dates des représentations envisagés ;
 - g. toute autre information utile à l'examen du projet.
@@ -146,13 +146,13 @@ arrête
 
 <sup>1</sup> Les requérants remplissant les conditions mentionnées à l'article 14 du présent règlement peuvent faire acte de candidature en vue de l'octroi d'une subvention ponctuelle de durée déterminée, selon la procédure et le délai fixés par le département.
 
-###### Art. 16 Présentation et examen de la demande[^3]
+###### Art. 16 Présentation et examen de la demande[^6]
 
 <sup>1</sup> La demande doit contenir au moins les éléments suivants :
 
 - a. le statut juridique du requérant et le curriculum vitae des intervenants ;
 - b. le descriptif des créations inscrites dans une démarche artistique pluriannuelle et les budgets y relatifs ;
-- c. des garanties concernant le respect des dispositions légales en matière de protection sociale (LAVS, LPP, etc.) ;
+- c. des garanties concernant le respect des dispositions légales en matière de protection sociale et la garantie que le personnel est annoncé à la caisse LPP[^5] dès le premier jour de travail, respectivement le premier franc gagné ;
 - d. un dispositif de médiation culturelle ;
 - e. des potentialités de coproduction ou de diffusion au-delà des limites du canton ;
 - f. les comptes des deux exercices précédents, ainsi que les recensions médiatiques des créations récentes ;
@@ -176,9 +176,9 @@ arrête
 
 <sup>2</sup> La subvention ponctuelle de durée déterminée est versée au cours du premier trimestre de chaque année.
 
-###### Art. 19 Devoir d'information et vérification[^4]
+###### Art. 19 Devoir d'information et vérification[^7]
 
-<sup>1</sup> À la demande du service, le bénéficiaire d'une subvention donne toutes les informations utiles sur l'état d'avancement du projet, sur le respect des dispositions légales en matière de protection sociale et sur l'utilisation du montant de la subvention.
+<sup>1</sup> À la demande du service, le bénéficiaire d'une subvention donne toutes les informations utiles sur l'état d'avancement du projet, sur le respect des dispositions légales et réglementaires en matière de protection sociale et sur l'utilisation du montant de la subvention.
 
 <sup>2</sup> Le bénéficiaire doit également permettre au service et aux membres de la commission de vérifier la mise en œuvre et la réalisation du projet subventionné.
 
@@ -187,7 +187,7 @@ arrête
 <sup>1</sup> Le département peut demander la rétrocession, en tout ou en partie, de la subvention versée dans les cas suivants :
 
 - a. le projet pour lequel elle a été octroyée n'est pas réalisé ou ne l'est que partiellement ;
-- b. le bénéficiaire ne respecte pas les dispositions légales en matière de prévoyance sociale ou celles prévues par la LVCA , le présent règlement ou la convention.
+- b. le bénéficiaire ne respecte pas les dispositions légales en matière de prévoyance sociale ou celles prévues par la LVCA[^1] , le présent règlement ou la convention.
 
 <sup>2</sup> Il peut aussi dénoncer la convention sans délai.
 
@@ -203,10 +203,10 @@ arrête
 
 <sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2015.
 
-[^1]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-[^2]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 2 d; entrée en vigueur au 01.09.2015)
-[^3]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 2 c; entrée en vigueur au 01.09.2015)
-[^4]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015)
-[^5]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
-[^6]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^7]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
+[^1]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
+[^2]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[^3]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^4]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 2 d; entrée en vigueur au 01.09.2015)
+[^5]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^6]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 2 c; entrée en vigueur au 01.09.2015)
+[^7]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015)
