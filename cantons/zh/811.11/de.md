@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.11"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/129340/de"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/129344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23027"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ erteilt, jedoch längstens bis zum Erreichen des 70. Altersjahres der der Bewill
 Gesuchstellerin oder des Gesuchstellers. Danach wird sie jeweils für
 die Dauer von längstens drei Jahren erteilt.
 
-1. 7. 08 - 61
+1. 10. 15 - 90
 
 1
 
@@ -105,8 +105,7 @@ Hochschule einen Bachelorabschluss erlangt haben,
 b. für den betreffenden Masterstudiengang immatrikuliert sind und
 c. seit der Immatrikulation für den Masterstudiengang die gemäss geltender Studienordnung erforderliche Anzahl Kreditpunkte geleistet haben.
 2 Die Beschäftigung einer Praktikantin oder eines Praktikanten
-während längstens sechs innerhalb von zwölf Monaten ist ohne Bewilligung zulässig. Der Beginn des Praktikums ist der zuständigen Stelle
-zu melden.
+während längstens acht innerhalb von zwölf Monaten ist ohne Bewilligung zulässig.6
 3 Längerdauernde Praktika bedürfen der Bewilligung der zuständigen Stelle. Die Bewilligung wird für längstens ein Jahr erteilt. Sie kann
 aus wichtigen Gründen verlängert werden.
 4 Praktikantinnen und Praktikanten von Ausbildungsgängen zu
@@ -131,7 +130,8 @@ Woche.
 ihrer unselbstständig tätigen Medizinalpersonen.
 2 Bei kurzfristiger Abwesenheit im Sinne von § 8 gewährleistet sie
 die Erreichbarkeit während ihre unselbstständig tätigen Medizinalpersonen Tätigkeiten im Sinne von § 3 GesG2 vornehmen.
-1. 7. 08 - 61
+
+1. 10. 15 - 90
 
 3
 
@@ -172,8 +172,9 @@ Bekanntmachung
 2 Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über die akademische Qualifikation täuschen können,
 dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden.
 3 Die Verwendung von Fachtiteln und die Bezeichnung als Spezialistin oder Spezialist sowie die Bezeichnung als Fach- oder Spezialpraxis für eine bestimmte Fachrichtung setzen einen eidgenössischen
-oder eidgenössisch anerkannten ausländischen Weiterbildungstitel
-oder einen Weiterbildungstitel eines gesamtschweizerischen Berufsverbands voraus.
+oder eidgenössisch anerkannten ausländischen Weiterbildungstitel oder
+einen Weiterbildungstitel eines gesamtschweizerischen Berufsverbands
+voraus.
 4 Hinweise auf besondere Fachkenntnisse setzen den Nachweis überdurchschnittlicher theoretischer Kenntnisse und praktischer Fähigkeiten in diesem Fachbereich voraus.
 
 4
@@ -215,7 +216,7 @@ c. die Gewährleistung der Qualität der Leistungserbringung,
 d. die Meldung von Mitgliederwechseln in der gesamtverantwortlichen
 Leitung,
 
-1. 7. 08 - 61
+1. 10. 15 - 90
 
 5
 
@@ -283,7 +284,7 @@ keine geeignete Person gemäss Abs. 1 um die Stelle bewirbt oder wenn
 ein Personalaustausch zu Ausbildungszwecken erfolgt.
 
 3. Abschnitt: Chiropraktorinnen und Chiropraktoren
-§ 22. Bewilligungen der zuständigen Stelle berechtigen zu dia- Tätigkeitsgnostischen und therapeutischen Verrichtungen im berufsspezifischen bereich
+§ 22. Bewilligungen der zuständigen Stelle berechtigen zu diag- Tätigkeitsnostischen und therapeutischen Verrichtungen im berufsspezifischen bereich
 Bereich des Bewegungsapparates, unter Berücksichtigung der Interaktionen zwischen Bewegungsapparat und Gesamtorganismus einerseits und der Möglichkeiten und Grenzen der Chiropraktik anderseits.
 § 23. Für die Beschäftigung von Chiropraktorinnen und Chiro- Tätigkeit
 praktoren in Spitälern, Altersheimen, Alters- und Pflegeheimen, Pflege- in Institutionen
@@ -291,14 +292,14 @@ des Gesundheimen und Polikliniken gilt § 19 sinngemäss.
 heitswesens
 
 4. Abschnitt: Apothekerinnen und Apotheker
-§ 24. 1 Bewilligungen der zuständigen Stelle berechtigen Heilmit- Tätigkeitsbereich
-tel in Verkehr zu bringen.
+§ 24.6 1 Bewilligungen der zuständigen Stelle berechtigen Heil- Tätigkeitsbereich
+mittel in Verkehr zu bringen.
 2 Apothekerinnen und Apotheker dürfen in öffentlichen Apotheken Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur
 Verhütung von Krankheiten übernehmen, sofern sie aufgrund ihrer
 Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der
 Wissenschaften auszuführen.
 
-1. 7. 08 - 61
+1. 10. 15 - 90
 
 7
 
@@ -306,9 +307,16 @@ Wissenschaften auszuführen.
 
 Verordnung über die universitären Medizinalberufe (MedBV)
 
-3 Apothekerinnen und Apotheker sind im Sinne von Art. 27 a VAM4
-im Rahmen ihrer Berufsausübung zur Anwendung von Arzneimitteln
-berechtigt.
+3 Sie sind im Rahmen ihrer Berufsausübung zur Anwendung von
+verschreibungspflichtigen und nicht verschreibungspflichtigen Arzneimitteln berechtigt. Mit Bewilligung der Gesundheitsdirektion sind sie
+befugt, ohne ärztliche Verschreibung an gesunden Personen ab 16 Jahren folgende Impfungen vorzunehmen:
+a. Impfung gegen Grippe,
+b. Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
+c. Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B,
+wenn die erste Impfung durch eine Ärztin oder einen Arzt erfolgt
+ist.
+4 Die Bewilligung nach Abs. 3 Satz 2 wird Apothekerinnen und
+Apothekern erteilt, die über eine genügende fachliche Aus- oder Weiterbildung verfügen.
 
 Tätigkeit
 in Institutionen
@@ -341,20 +349,19 @@ Vollzug
 
 § 28. Vorbehältlich abweichender Zuständigkeitsregelungen sind
 folgende Stellen für den Vollzug der Gesundheitsgesetzgebung zuständig:
-a. der Kantonsärztliche Dienst gegenüber Ärztinnen und Ärzten sowie
-gegenüber Chiropraktorinnen und Chiropraktoren,
-b. der Kantonszahnärztliche Dienst gegenüber Zahnärztinnen und
-Zahnärzten,
-c. die Kantonale Heilmittelkontrolle gegenüber Apothekerinnen
-und Apothekern,
-d. das Veterinäramt gegenüber Tierärztinnen und Tierärzten.
-
 8
 
 Verordnung über die universitären Medizinalberufe (MedBV)
 
 811.11
 
+a. der Kantonsärztliche Dienst gegenüber Ärztinnen und Ärzten sowie
+gegenüber Chiropraktorinnen und Chiropraktoren,
+b. der Kantonszahnärztliche Dienst gegenüber Zahnärztinnen und
+Zahnärzten,
+c. die Kantonale Heilmittelkontrolle gegenüber Apothekerinnen und
+Apothekern,
+d. das Veterinäramt gegenüber Tierärztinnen und Tierärzten.
 § 29. 1 Für die Erteilung von Berufsausübungs- und Betriebs- Gebühren
 bewilligungen sowie für Bescheinigungen werden folgende Gebühren
 erhoben:
@@ -376,15 +383,10 @@ Voraussetzungen nach § 7 erfüllen.
 2 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
-§ 31. 1 Für Personen, die bei Inkrafttreten dieser Verordnung Übergangsbereits unselbstständig tätig sind und deren Tätigkeit neu bewilli- bestimmungen
-gungspflichtig wird, ist innert eines Jahres nach Inkrafttreten dieser
-Verordnung eine Bewilligung bei der zuständigen Stelle einzuholen.
-2 Bis zur vollständigen Ablösung der altrechtlichen Studiengänge
-dürfen weiterhin auch Studierende in universitären Medizinalberufen
-mit eidgenössischem oder eidgenössisch anerkanntem Abschluss nach
-Absolvieren des zweiten klinischen Studienjahrs nach altem Curriculum für ein Praktikum nach § 7 beschäftigt werden.
+§ 31. 1 Für Personen, die bei Inkrafttreten dieser Verordnung be- Übergangsreits unselbstständig tätig sind und deren Tätigkeit neu bewilligungs- bestimmungen
+pflichtig wird, ist innert eines Jahres nach Inkrafttreten dieser Verordnung eine Bewilligung bei der zuständigen Stelle einzuholen.
 
-1. 7. 08 - 61
+1. 10. 15 - 90
 
 9
 
@@ -392,10 +394,13 @@ Absolvieren des zweiten klinischen Studienjahrs nach altem Curriculum für ein P
 
 Verordnung über die universitären Medizinalberufe (MedBV)
 
+2 Bis zur vollständigen Ablösung der altrechtlichen Studiengänge
+dürfen weiterhin auch Studierende in universitären Medizinalberufen
+mit eidgenössischem oder eidgenössisch anerkanntem Abschluss nach
+Absolvieren des zweiten klinischen Studienjahrs nach altem Curriculum für ein Praktikum nach § 7 beschäftigt werden.
 3 Wer bei Inkrafttreten dieser Verordnung Inhaberin oder Inhaber
-eines Apothekerassistentendiploms nach alter Studienordnung ist
-oder wer vor Inkrafttreten dieser Verordnung zur Assistenz nach bisherigem Recht bewilligt worden ist, wird auf entsprechendes Gesuch
-weiterhin zur Assistenz bewilligt.
+eines Apothekerassistentendiploms nach alter Studienordnung ist oder
+wer vor Inkrafttreten dieser Verordnung zur Assistenz nach bisherigem Recht bewilligt worden ist, wird auf entsprechendes Gesuch weiterhin zur Assistenz bewilligt.
 4 Bekanntmachungen sind innert eines Jahres seit Inkrafttreten
 dieser Verordnung anzupassen.
 
@@ -410,6 +415,8 @@ LS 810.1.
 3 SR 811.11.
 4 SR 812.212.21.
 5 SR 832.102.
+6 Fassung gemäss RRB vom 27. Mai 2015 (OS 70, 305; ABl 2015-06-05). In
+Kraft seit 1. September 2015 (ABl 2015-09-18).
 2
 
 10
