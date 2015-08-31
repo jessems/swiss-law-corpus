@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2015-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20150720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20150720-fr-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20150901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’une activité lucrative
 142.201
 
 (OASA)
-du 24 octobre 2007 (Etat le 20 juillet 2015)
+du 24 octobre 2007 (Etat le 1er septembre 2015)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -2878,14 +2878,20 @@ Validité des décisions préalables des autorités du marché du travail
 
 La durée de validité des décisions préalables des autorités du marché du travail est
 de six mois. Elle peut être prolongée pour des raisons majeures.
-Art. 85
+Art. 8595
 
 Autorisations soumises à approbation et décisions préalables
-(art. 99 LEtr)
+(art. 30, al. 2, et 99 LEtr)
 
 1 Le SEM a la compétence d’approuver l’octroi et le renouvellement des autorisa-
 
-tions de séjour et de courte durée, ainsi que l’octroi de l’établissement, lorsque
+tions de courte durée et de séjour, l’octroi de l’établissement ainsi que les décisions
+préalables des autorités cantonales du marché du travail (art. 83).
+2 Le Département fédéral de justice et police détermine dans une ordonnance les cas
+
+dans lesquels les autorisations de courte durée, de séjour ou d’établissement ainsi
+que les décisions préalables des autorités du marché du travail doivent être soumises
+à la procédure d’approbation.
 
 90
 
@@ -2896,24 +2902,9 @@ tions de séjour et de courte durée, ainsi que l’octroi de l’établissement
 
 94
 
+95
+
 40
-
-a.
-
-il estime qu’une procédure d’approbation est nécessaire pour certaines catégories de personnes afin d’assurer une pratique uniforme de la loi;
-
-b.
-
-il exige que l’approbation lui soit soumise dans un cas d’espèce;
-
-c.
-
-l’octroi préalable de l’autorisation d’établissement doit avoir lieu conformément à l’art. 34, al. 3 et 4, LEtr;
-
-d.
-
-l’autorisation d’exercer une activité lucrative est octroyée pour quatre mois
-au maximum au sens de l’art. 19, al. 4, let. a.
 
 Introduit par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin (RO 2008 5421).
 Nouvelle teneur selon le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en
@@ -2927,25 +2918,19 @@ R (CE) n° 562/2006 du Parlement européen et du Conseil du 15 mars 2006 établi
 code communautaire relatif au régime de franchissement des frontières par les personnes
 (code frontières Schengen), JO L 105 du 13.4.2006, p. 1; modifié en dernier lieu par le
 R (UE) n° 1051/2013, JO L 295 du 6.11.2013, p. 1.
-Décision 2004/191/CE du Conseil du 23 février 2004 définissant les critères et modalités
-pratiques de la compensation des déséquilibres financiers résultant de l’application de la
-directive 2001/40/CE relative à la reconnaissance mutuelle des décisions d’éloignement
-des ressortissants de pays tiers, version du JO L 60 du 27.2.2004, p. 55.
+D 2004/191/CE du Conseil du 23 février 2004 définissant les critères et modalités pratiques de la compensation des déséquilibres financiers résultant de l’application de la directive 2001/40/CE relative à la reconnaissance mutuelle des décisions d’éloignement des
+ressortissants de pays tiers, version du JO L 60 du 27.2.2004, p. 55.
+Nouvelle teneur selon le ch. I de l’O du 12 août 2015, en vigueur depuis le 1er sept. 2015
+(RO 2015 2739).
 
 Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
 
-2 Les décisions préalables des autorités du marché du travail (art. 83) doivent être
+3 L’autorité cantonale compétente en matière d’étranger (art. 88, al. 1) peut sou-
 
-soumises au SEM pour approbation avant l’octroi d’une autorisation de séjour de
-courte durée au sens de l’art. 32 LEtr ou d’une autorisation de séjour au sens de
-l’art. 33 LEtr avec activité lucrative, à l’exception des décisions préalables relatives
-aux autorisations visées à l’art. 19, al. 4 et à celles pour les artistes de cabaret
-(art. 34).
-3 L’autorité cantonale compétente en matière d’étrangers (art. 88, al. 1) peut en outre
-
-soumettre, pour approbation, une décision au SEM pour qu’il vérifie si les conditions prévues par le droit fédéral sont remplies.
+mettre pour approbation une décision au SEM afin qu’il vérifie si les conditions
+prévues par le droit fédéral sont remplies.
 Art. 86
 
 Procédure d’approbation
@@ -2983,7 +2968,7 @@ dans sa demande, sans que la modification du but du séjour ait été ultérieur
 l’autorisation initiale de séjour ou de courte durée. Sont exceptées les autorisations
 visées à l’art. 85, al. 2.
 4 L’approbation du SEM demeure valable en cas de changement de canton.
-5 Le titre de séjour ne peut être établi que lorsque le SEM a donné son approbation.95
+5 Le titre de séjour ne peut être établi que lorsque le SEM a donné son approbation.96
 
 Chapitre 10 Protection des données
 Art. 87
@@ -2995,16 +2980,9 @@ Collecte de données à des fins d’identification
 
 des conditions d’entrée ou lors d’une procédure relevant du droit des étrangers, les
 autorités compétentes peuvent relever les données biométriques suivantes:
-95
 
-Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5855).
-
-41
-
-142.201
-
-Migration
+96
+97
 
 a.
 
@@ -3017,7 +2995,16 @@ photos;
 c.
 
 profils d’ADN conformément à l’art. 33 de la loi fédérale du 8 octobre 2004
-sur l’analyse génétique humaine96.
+sur l’analyse génétique humaine97.
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5855).
+RS 810.12
+
+41
+
+142.201
+
+Migration
 
 1bis Les empreintes digitales et les photos visées à l’al. 1, let. a et b, peuvent être
 prises dans le but de leur enregistrement dans le système automatique d’identification des empreintes digitales (AFIS) de l’Office fédéral de la police dans la
@@ -3044,66 +3031,68 @@ présente des pièces justificatives fausses ou falsifiées;
 e.
 
 entre en Suisse ou quitte la Suisse illégalement ou séjourne illégalement en
-Suisse.97
+Suisse.98
 
 1ter Afin d’établir l’identité de la personne concernée et d’enregistrer ses données, les
 
 autorités mentionnées à l’art. 4, al. 1, let. e, de l’ordonnance du 6 décembre 2013 sur
-le traitement des données signalétiques biométriques98 peuvent faire enregistrer les
-données signalétiques biométriques dans AFIS.99
+le traitement des données signalétiques biométriques99 peuvent faire enregistrer les
+données signalétiques biométriques dans AFIS.100
 1quater Le SEM peut autoriser une autorité mentionnée à l’art. 4, al. 1, let. h, de
 l’ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques (autorité requérante) à effectuer des comparaisons de données dans AFIS.
 L’autorité requérante adresse au préalable une demande écrite au SEM dans laquelle
 elle expose les motifs pour lesquels elle a besoin d’effectuer ces comparaisons pour
-pouvoir exécuter ses tâches.100
+pouvoir exécuter ses tâches.101
 1quinquies Il
 
 prépare le résultat d’une comparaison effectuée conformément à
 l’al. 1quater que lui a transmis le service chargé de la gestion d’AFIS et le transmet à
-l’autorité requérante.101
+l’autorité requérante.102
 1sexies Les données signalétiques biométriques relevées par les autorités mentionnées
 à l’art. 4, al. 1, let. h, de l’ordonnance du 6 décembre 2013 sur le traitement des
-données signalétiques biométriques ne sont pas enregistrées dans AFIS.102
-96
-97
+données signalétiques biométriques ne sont pas enregistrées dans AFIS.103
+2 La transmission et l’enregistrement des empreintes digitales, de même que le
+traitement des données personnelles correspondantes, sont effectués conformément
+aux dispositions de l’ordonnance du 6 décembre 2013 sur le traitement des données
 
-RS 810.12
-Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
-signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
 98
-RS 361.3
 99
-Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
-signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-100 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
-signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-101 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
-signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-102 Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
-signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+100
+101
+102
+103
 
 42
+
+Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
+signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+RS 361.3
+Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
+signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
+signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
+signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+Introduit par le ch. 1 de l’annexe à l’O du 6 déc. 2013 sur le traitement des données
+signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
 
 Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
 
-2 La transmission et l’enregistrement des empreintes digitales, de même que le
-traitement des données personnelles correspondantes, sont effectués conformément
-aux dispositions de l’ordonnance du 6 décembre 2013 sur le traitement des données
 signalétiques biométriques. Les empreintes des doigts sont effacées deux ans après
-la saisie signalétique.103
+la saisie signalétique.104
 3 Le traitement, la communication et l’enregistrement des données, ainsi que la
 
 sécurité des données sont régis par les dispositions correspondantes de l’ordonnance
 du 12 avril 2006 sur le système d’information central sur la migration (ordonnance
-SYMIC)104, notamment les art. 2, 4, 9, 11, 16 à 19 de l’ordonnance SYMIC.
+SYMIC)105, notamment les art. 2, 4, 9, 11, 16 à 19 de l’ordonnance SYMIC.
 4 L’image du visage et les empreintes digitales de deux doigts visées à l’art. 71c sont
 utilisées aux fins de l’émission d’un titre de séjour en conformité avec le règlement
-(CE) n° 1030/2002105. L’accès à ces données est régi par l’ordonnance SYMIC
-(annexe 1).106
+(CE) n° 1030/2002106. L’accès à ces données est régi par l’ordonnance SYMIC
+(annexe 1).107
 
-Chapitre 10a107 Eurodac
+Chapitre 10a108 Eurodac
 Art. 87a
 
 Expert en empreintes digitales
@@ -3116,7 +3105,7 @@ l’art. 102ater LAsi en cas de consultation de la banque de données Eurodac se
 l’art. 111i, al. 6, LEtr.
 2 La procédure est régie par l’art. 11 de l’ordonnance 3 du 11 août 1999 sur l’asile
 
-(OA 3)108. L’expert transmet le résultat de sa vérification au SEM ainsi qu’aux
+(OA 3)109. L’expert transmet le résultat de sa vérification au SEM ainsi qu’aux
 services (Corps des gardes-frontière, polices cantonales et communales) qui ont
 procédé à la comparaison Eurodac.
 Art. 87b
@@ -3125,17 +3114,17 @@ Droit d’accès et droit à la rectification ou à l’effacement des
 données Eurodac
 
 La procédure relative à l’exercice du droit d’accès et du droit à la rectification ou à
-l’effacement des données Eurodac est régie par l’art. 11a OA 3109.
+l’effacement des données Eurodac est régie par l’art. 11a OA 3110.
 
-103
 104
 105
 106
-
 107
 
 108
+
 109
+110
 
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4441).
@@ -3160,14 +3149,14 @@ Migration
 Responsabilité en lien avec l’exploitation d’Eurodac
 
 La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la
-loi du 14 mars 1958 sur la responsabilité110, notamment par ses art. 19a à 19c, qui
+loi du 14 mars 1958 sur la responsabilité111, notamment par ses art. 19a à 19c, qui
 s’appliquent par analogie.
 Art. 87d
 
 Surveillance du traitement des données Eurodac et sécurité
 des données
 
-Les art. 11c et 12 OA 3111 s’appliquent par analogie à la surveillance du traitement
+Les art. 11c et 12 OA 3112 s’appliquent par analogie à la surveillance du traitement
 des données Eurodac et à la sécurité des données.
 
 Chapitre 11 Compétences, communications et délais
@@ -3181,7 +3170,7 @@ cantonal, de l’exécution de la LEtr et des ordonnances d’application.
 2 Le SEM se charge de toutes les tâches d’exécution de la LEtr et des ordonnances
 
 d’application qui n’ont été attribuées ni à une autorité cantonale ni à une autre autorité fédérale.
-Art. 88a112
+Art. 88a113
 
 Situation particulière des mineurs non accompagnés
 (art. 64, al. 4 et 5, et 64a, al. 3bis, LEtr)
@@ -3202,9 +3191,9 @@ l’adoption des mesures de contrainte visées aux art. 73 à 81 LEtr.
 
 a.
 
-110
 111
 112
+113
 
 44
 
@@ -3240,7 +3229,7 @@ Art. 89
 Directives du SEM
 
 Le SEM édicte les directives nécessaires à l’exécution de la présente ordonnance.
-Art. 89a113
+Art. 89a114
 
 Communication de données personnelles à un Etat qui n’est lié à
 aucun des accords d’association à Schengen
@@ -3250,7 +3239,7 @@ lorsque des garanties suffisantes résultant notamment de clauses contractuelles
 portant sur les données transmises et leur traitement sont fournies sur les points
 suivants:
 
-113
+114
 
 a.
 
@@ -3312,12 +3301,12 @@ Calcul des délais
 Lors du calcul des délais pour la déclaration d’arrivée, le jour de l’arrivée en Suisse
 est compté.
 
-Chapitre 11a114 Dispositions pénales
+Chapitre 11a115 Dispositions pénales
 (art. 120, al. 2, LEtr)
 
 Art. 90a
 Est puni d’une amende de 1000 francs au plus quiconque contrevient, intentionnellement ou par négligence, à l’obligation, visée à l’art. 63 ou 72, de présenter ou de
-remettre son titre de séjour.115
+remettre son titre de séjour.116
 
 Chapitre 12 Dispositions finales
 Art. 91
@@ -3326,39 +3315,39 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-114
 115
 116
 117
 118
 119
 120
+121
 
 46
 
 1.
 
 le règlement d’exécution du 1er mars 1949 de la loi fédérale sur le séjour et
-l’établissement des étrangers116;
+l’établissement des étrangers117;
 
 2.
 
 l’ordonnance du 20 avril 1983 sur la procédure d’approbation en droit des
-étrangers117;
+étrangers118;
 
 3.
 
 l’ordonnance du 20 janvier 1971 concernant la déclaration du départ des
-étrangers118;
+étrangers119;
 
 4.
 
 l’ordonnance du 19 janvier 1965 concernant l’assurance de l’autorisation de
-séjour pour prise d’emploi119;
+séjour pour prise d’emploi120;
 
 5.
 
-l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers120.
+l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers121.
 
 Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6273).
@@ -3377,7 +3366,7 @@ ch. I 4 4869 ch.I 6, 2007 4967]
 
 Admission, séjour et exercice d’une activité lucrative. O
 
-Art. 91a121
+Art. 91a122
 
 142.201
 
@@ -3406,7 +3395,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-121
+122
 
 Introduit par le ch. I de l’O du 18 juin 2008 (RO 2008 2737). Nouvelle teneur selon le
 ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er juil. 2014 (RO 2013 4371,
@@ -3418,7 +3407,7 @@ ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er juil. 2014 (RO 2013 437
 
 Migration
 
-Annexe 1122
+Annexe 1123
 (art. 19 et 19a)
 
 Nombre maximum d’autorisations de séjour de courte durée
@@ -3537,7 +3526,7 @@ Nombre maximum pour la Confédération: 2000
 
 2. Ces maximums sont valables du 1er janvier au 31 décembre 2015.
 3. Si le nombre maximum d’autorisations fixé par la modification du 29 novembre
-2013123 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
+2013124 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
 4. Le nombre maximum d’autorisations de séjour de courte durée délivrées aux
 personnes visées à l’art. 19a est fixé à 2000 au total:
 1er janvier–31 mars
@@ -3558,11 +3547,11 @@ personnes visées à l’art. 19a est fixé à 2000 au total:
 
 5. Ces maximums sont valables du 1er janvier au 31 décembre 2015; les autorisations sont accordées trimestriellement.
 
-122
+123
 
 Nouvelle teneur selon le ch. II de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4441).
-123 RO 2013 4371
+124 RO 2013 4371
 
 48
 
@@ -3581,7 +3570,7 @@ suivante.
 
 Migration
 
-Annexe 2124
+Annexe 2125
 (art. 20 et 20a)
 
 Nombre maximum d’autorisations de séjour
@@ -3701,7 +3690,7 @@ Nombre maximum pour la Confédération: 1250
 
 2. Ces maximums sont valables du 1er janvier au 31 décembre 2015.
 3. Si le nombre maximum d’autorisations fixé par la modification du 29 novembre
-2013125 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
+2013126 de la présente ordonnance n’est pas atteint, les autorisations restantes peuvent être octroyées ultérieurement. Elles sont alors imputées sur le nombre maximum d’autorisations réservé à la Confédération (ch. 1, let. b).
 4. Le nombre maximum d’autorisations de séjour délivrées aux personnes visées à
 l’art. 20a est fixé à 250 au total:
 1er janvier–31 mars
@@ -3722,11 +3711,11 @@ l’art. 20a est fixé à 250 au total:
 
 5. Ces maximums sont valables du 1er janvier au 31 décembre 2015; les autorisations sont accordées trimestriellement.
 
-124
+125
 
 Nouvelle teneur selon le ch. II de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4441).
-125 RO 2013 4371
+126 RO 2013 4371
 
 50
 
@@ -3745,18 +3734,18 @@ suivante.
 
 Migration
 
-Annexe 3126
+Annexe 3127
 (art. 1, al. 2)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-126
 127
 128
 129
 130
 131
+132
 
 52
 
@@ -3764,13 +3753,13 @@ a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)127;
+Schengen (AAS)128;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs128;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs129;
 
 c.
 
@@ -3778,13 +3767,13 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège129;
+d’asile introduite en Suisse, en Islande ou en Norvège130;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne130;
+instituant la Communauté européenne131;
 
 e.
 
@@ -3792,7 +3781,7 @@ Protocole du 28 février 2008 entre l’Union européenne, la Communauté
 européenne, la Confédération suisse et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur
 l’association de la Confédération suisse à la mise en œuvre, à l’application et
-au développement de l’acquis de Schengen131.
+au développement de l’acquis de Schengen132.
 
 Introduite par le ch. I 3 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
@@ -3805,25 +3794,25 @@ RS 0.362.311
 Admission, séjour et exercice d’une activité lucrative. O
 
 142.201
-Annexe 4132
+Annexe 4133
 (art. 1, al. 3)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-132
-
 133
+
 134
 135
 136
+137
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)133;
+Etat membre ou en Suisse (AAD)134;
 
 b.
 
@@ -3831,21 +3820,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège134;
+d’asile introduite en Suisse, en Islande ou en Norvège135;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse135;
+présentée dans un Etat membre ou en Suisse136;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse136.
+Membre ou en Suisse137.
 
 Introduite par le ch. I 1 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
 nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
