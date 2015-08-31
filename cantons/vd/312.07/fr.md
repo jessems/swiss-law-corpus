@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.07"
 title: "LOI sur l'exécution de la détention avant jugement"
 lang: "fr"
-version: "2012-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/70021632-1530-46a2-847f-8122e14c9276/html"
+version: "2015-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b68fe2c0-6956-44e4-946e-3bfa0781651a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24138"
 format: "portal-html"
 ---
@@ -195,9 +195,13 @@ décrète
 
 <sup>2</sup> Les détenus ont accès, sans surveillance, aux équipes médicales, médecins, représentants des communautés religieuses et assistants sociaux attitrés des établissements de détention avant jugement ainsi qu'aux autres personnes ayant un mandat de l'administration pénitentiaire, sous réserve de décisions contraires de l'autorité dont ils dépendent.
 
+###### Art. 17a Soins médicaux[^25]
+
+<sup>1</sup> Les articles 33a à 33e et 33g de la loi sur l'exécution des condamnations pénales[^26] s'appliquent par analogie aux personnes soumises à la présente loi.
+
 ## Chapitre III Des sanctions disciplinaires
 
-###### Art. 18 Compétence[^25]
+###### Art. 18 Compétence[^27]
 
 <sup>1</sup> Les établissements de détention avant jugement peuvent prononcer des sanctions disciplinaires à l'encontre des détenus qui contreviennent de manière fautive aux dispositions légales et réglementaires relatives à la discipline.
 
@@ -211,19 +215,17 @@ décrète
 
 <sup>3</sup> Le dépôt du recours ne suspend pas l'exécution de la décision attaquée, sauf décision contraire prise, d'office ou sur requête, par le Service pénitentiaire.
 
-###### Art. 20 Recours auprès du Juge d'application des peines[^26]
+###### Art. 20 Recours au Tribunal cantonal[^28]
 
-<sup>1</sup> Les décisions rendues sur recours par le Service pénitentiaire peuvent faire l'objet d'un recours auprès du juge d'application des peines.
+<sup>1</sup> Les décisions rendues sur recours par le Service pénitentiaire peuvent faire l'objet d'un recours au Tribunal cantonal.
 
-<sup>2</sup> Le recours auprès du juge d'application des peines s'exerce par écrit dans les trente jours dès la notification de la décision attaquée.
+<sup>2</sup> La procédure est régie par les dispositions prévues aux articles 393 et suivants du Code de procédure pénale suisse (CPP)[^29] .
 
-<sup>3</sup> Les articles 3, 9 à 12, 18, 19, 20, alinéa 1, 21, 26, 27, alinéa 3, 29, 30, 34, 47, alinéas 2 et 3, 49, alinéa 1, 51, 55, 56, alinéa 2, 57, 63, 74, 75, 78, 79, alinéa 1, 80, 81, 86 et 89 à 91 de la loi sur la procédure administrative sont applicables par analogie.
-
-<sup>4</sup> …
+<sup>3</sup> Les motifs de recours sont limités à ceux fixés aux articles 95 et 97 de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF) .
 
 ## Chapitre IV Du transfert dans un autre établissement
 
-###### Art. 21 Transfert dans un établissement hospitalier[^27]
+###### Art. 21 Transfert dans un établissement hospitalier[^30]
 
 <sup>1</sup> Si l'état de santé physique ou mental des détenus justifie leur transfert dans un établissement hospitalier, le médecin attitré de l'établissement de détention avant jugement en informe l'autorité dont lesdits détenus dépendent par un rapport motivé.
 
@@ -231,7 +233,7 @@ décrète
 
 <sup>3</sup> En cas d'urgence, le médecin ordonne le transfert immédiatement et fait rapport à l'autorité concernée, qui valide ce transfert.
 
-###### Art. 22 Accès au régime des condamnés[^28]
+###### Art. 22 Accès au régime des condamnés[^31]
 
 <sup>1</sup> Les détenus qui, conformément à l'article 75, alinéa 2 du Code pénal , sont transférés dans un établissement d'exécution de peine, sont soumis à tous égards au régime de détention applicable aux condamnés.
 
@@ -269,13 +271,14 @@ décrète
 [^22]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
 [^23]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
 [^24]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^25]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^26]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 4; entrée en vigueur au 01.01.2011) / Modif. 6 du 03.03.2015 (Introduction Art. 17a; entrée en vigueur au 01.09.2015; Modification Art. 20; entrée en vigueur au 01.09.2015) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Abrogation Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^27]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^28]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^29]: Loi du 04.07.2006 sur l’exécution des condamnations pénales (BLV 340.01)
-[^30]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^31]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
-[^32]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^33]: Règlement du 16.01.2008 sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes de détention applicables ( BLV 340.02.5)
-[^34]: Voir l'organigramme de l'Etat de Vaud
+[^25]: Historique: Modif. 6 du 03.03.2015 (Introduction Art. 17a; entrée en vigueur au 01.09.2015)
+[^26]: Loi du 04.07.2006 sur l’exécution des condamnations pénales (BLV 340.01)
+[^27]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^28]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 4; entrée en vigueur au 01.01.2011) / Modif. 6 du 03.03.2015 (Modification Art. 20; entrée en vigueur au 01.09.2015) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Abrogation Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^29]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^30]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^31]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^32]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^33]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^34]: Règlement du 16.01.2008 sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes de détention applicables ( BLV 340.02.5)
+[^35]: Voir l'organigramme de l'Etat de Vaud
