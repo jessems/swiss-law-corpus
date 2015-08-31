@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "242"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/242-071.html"
+version: "2015-09-01"
+source: "https://zh.odat.ch/cc/242-090.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22438"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -261,7 +261,7 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 <sup>1</sup> Dem Obergericht ist das Notariatsinspektorat angegliedert.
 
-<sup>2</sup> Das Notariatsinspektorat übt die unmittelbare Aufsicht über die Amtsführung der Notariate aus, insbesondere durch regelmässige Besuche, und kontrolliert das Rechnungswesen.
+<sup>2</sup> Das Notariatsinspektorat übt die unmittelbare Aufsicht über die Amtsführung der Notariate aus, insbesondere durch regelmässige Besuche.[^12]
 
 <sup>3</sup> Das Obergericht kann dem Notariatsinspektorat weitere Aufgaben übertragen.
 
@@ -273,7 +273,7 @@ Die Notariatsverwaltung obliegt dem Obergericht.
 
 <sup>1</sup> Der Kantonsrat erlässt eine Verordnung über die Notariats- und Grundbuchgebühren[^8].
 
-<sup>2</sup> Er beschliesst über die Einteilung des Kantons in Notariatskreise, deren Benennung und den Sitz der Notariate[^12].
+<sup>2</sup> Er beschliesst über die Einteilung des Kantons in Notariatskreise, deren Benennung und den Sitz der Notariate[^13].
 
 ###### § 37 Verordnungen des Obergerichtes
 
@@ -295,15 +295,15 @@ Die nachstehenden Gesetze werden aufgehoben:
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^13]
-- b. das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^13]
-- c. das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 27. Mai 1913: . . .[^14]
+- a. das Gerichtsverfassungsgesetz vom 13. Juni 1976: . . .[^14]
+- b. das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911: . . .[^14]
+- c. das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 27. Mai 1913: . . .[^15]
 
 ###### § 40 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^15].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^16].
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 [^2]: OS 49, 423.
@@ -316,8 +316,9 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^9]: LS 175.2.
 [^10]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^11]: LS 211.1.
-[^12]: LS 242.5.
-[^13]: Text siehe OS 49, 430.
-[^14]: Text siehe OS 49, 431.
-[^15]: In Kraft seit 1. Januar 1989 (OS 50, 530).
-[^16]: LS 312.
+[^12]: Fassung gemäss G vom 2. Februar 2015 (OS 70, 247; ABl 2014-07-25). In Kraft seit 1. September 2015.
+[^13]: LS 242.5.
+[^14]: Text siehe OS 49, 430.
+[^15]: Text siehe OS 49, 431.
+[^16]: In Kraft seit 1. Januar 1989 (OS 50, 530).
+[^17]: LS 312.
