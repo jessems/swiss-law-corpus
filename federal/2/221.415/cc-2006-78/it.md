@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Ordinanza del 15 febbraio 2006 sul Foglio ufficiale svizzero di commercio (Ordinanza FUSC, OFUSC)"
 lang: "it"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20110301-it-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20150901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul Foglio ufficiale svizzero di commercio
 221.415
 
 (Ordinanza FUSC)
-del 15 febbraio 2006 (Stato 1° marzo 2011)
+del 15 febbraio 2006 (Stato 1° settembre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 931 capoversi 2bis e 3 del Codice delle obbligazioni1,
@@ -56,10 +56,7 @@ f.
 
 titoli smarriti;
 
-g.
-
-... 2
-
+g. 2 ...
 h.
 
 controllo metalli preziosi;
@@ -101,13 +98,11 @@ Art. 4
 Annunci delle imprese
 
 1 Gli annunci delle imprese sono pubblicati nella rubrica relativa.
-2 L’Ufficio federale delle costruzioni e della logistica è competente per la gestione di
-
-tali annunci.
+2 ...3
 
 Sezione 3: Editore
 Art. 5
-Il FUSC è pubblicato dalla Segreteria di Stato dell’economia (SECO)3.
+Il FUSC è pubblicato dalla Segreteria di Stato dell’economia (SECO)4.
 
 Sezione 4: Modalità di pubblicazione e versione facente fede
 Art. 6
@@ -116,7 +111,7 @@ Frequenza di pubblicazione
 
 1 Il FUSC è pubblicato dal lunedì al venerdì e reca la data della pubblicazione elet-
 
-tronica.4
+tronica.5
 2 Il FUSC non è pubblicato nei giorni festivi generali. Sono considerati giorni festivi
 
 generali il Capodanno, il 2 gennaio, il Venerdì Santo, il lunedì di Pasqua, l’Ascensione, il lunedì di Pentecoste, il 1° agosto, il Natale e il 26 dicembre.
@@ -132,11 +127,14 @@ no) in cui pervengono al FUSC.
 2 In casi motivati le comunicazioni possono essere pubblicate in inglese.
 
 3
-
 4
+
+5
 
 2
 
+Abrogato dal n. I dell’O del 12 ago. 2015, con effetto dal 1° set. 2015
+(RU 2015 2745).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
 tenuto conto in tutto il presente testo.
@@ -145,7 +143,7 @@ Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 201
 
 221.415
 
-Ordinanza FUSC
+O FUSC
 
 Art. 8
 
@@ -153,10 +151,10 @@ Forma e data della pubblicazione
 
 1 Il FUSC è pubblicato in forma elettronica e in forma cartacea. La pubblicazione
 
-elettronica precede la pubblicazione cartacea.5
+elettronica precede la pubblicazione cartacea.6
 2 L’editore munisce i dati del FUSC di una firma elettronica. Quest’ultima deve es-
 
-sere fondata su un certificato qualificato emesso da un fornitore di servizi di certificazione riconosciuto ai sensi della legge federale del 19 dicembre 20036 sui servizi
+sere fondata su un certificato qualificato emesso da un fornitore di servizi di certificazione riconosciuto ai sensi della legge federale del 19 dicembre 20037 sui servizi
 di certificazione nel campo della firma elettronica.
 Art. 9
 
@@ -175,7 +173,7 @@ elettronica. A tale scopo la SECO mette a disposizione formulari interattivi.
 tono periodicamente un grande volume di dati.
 3 Le comunicazioni possono essere trasmesse in altra forma elettronica, se non sono
 
-disponibili formulari interattivi o interfacce dirette.7
+disponibili formulari interattivi o interfacce dirette.8
 
 Sezione 6: Forme della pubblicazione elettronica
 Art. 11
@@ -191,9 +189,9 @@ massimo per un anno.
 
 rubriche e comunicazioni.
 
-5
 6
 7
+8
 
 Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011
 (RU 2011 529).
@@ -209,7 +207,7 @@ Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
 4 Le comunicazioni che non sono più consultabili nell’archivio online sono accessi-
 
-bili presso la Biblioteca nazionale svizzera8.9
+bili presso la Biblioteca nazionale svizzera9.10
 Art. 12
 
 Abbonamenti per l’ottenimento dei dati del FUSC
@@ -221,7 +219,7 @@ forma elettronica e strutturata.
 2 Permette di scegliere le rubriche comprese nell’abbonamento come pure la fre-
 
 quenza e il formato dei dati.
-3 ...10
+3 ...11
 
 Art. 13
 
@@ -230,10 +228,7 @@ Condizioni per l’utilizzo dei dati
 1 Per l’utilizzo in forma elettronica dei dati di cui all’articolo 12 si applicano le
 
 condizioni seguenti:
-a.
-
-...11
-
+a.12 ...
 b.
 
 il contenuto dei dati non deve essere modificato;
@@ -250,6 +245,14 @@ devono essere pubblicate anche le indicazioni apportate dalla SECO concernenti l
 2 Per l’utilizzo di dati che non sono muniti di firma elettronica qualificata si applica-
 
 no inoltre le condizioni seguenti:
+
+9
+10
+11
+12
+
+4
+
 a.
 
 i dati devono essere accompagnati dall’indicazione seguente: «La presente
@@ -260,28 +263,6 @@ b.
 
 gli annunci pubblicitari, l’imballaggio, il supporto dei dati o il mezzo di comunicazione elettronico non devono suggerire che si tratti di una pubblicazione ufficiale.
 
-Sezione 7: Emolumenti
-Art. 14
-
-Obbligo di versare emolumenti
-
-1 È tenuto a versare un emolumento chiunque:
-
-8
-9
-10
-11
-
-4
-
-a.
-
-trasmette una comunicazione la cui pubblicazione è prescritta dalla legge;
-
-b.
-
-riceve in abbonamento la versione cartacea del FUSC;
-
 http://e-helvetica.nb.admin.ch
 Introdotto dal n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 529).
 Abrogato dal n. I dell’O del 26 gen. 2011, con effetto dal 1° mar. 2011 (RU 2011 529).
@@ -289,7 +270,20 @@ Abrogata dal n. I dell’O del 26 gen. 2011, con effetto dal 1° mar. 2011 (RU 2
 
 221.415
 
-Ordinanza FUSC
+O FUSC
+
+Sezione 7: Emolumenti
+Art. 14
+
+Obbligo di versare emolumenti
+
+1 È tenuto a versare un emolumento chiunque:
+
+a.13 trasmette comunicazioni la cui pubblicazione è prescritta dalla legge o
+annunci delle imprese;
+b.
+
+riceve in abbonamento la versione cartacea del FUSC;
 
 c.
 
@@ -304,14 +298,14 @@ Emolumento per la pubblicazione
 1 Gli emolumenti per la pubblicazione sono calcolati in base alle tariffe dell’allegato.
 2 Salvo disposizione contraria della presente ordinanza, si applicano le disposizioni
 
-dell’ordinanza generale dell’8 settembre 200412 sugli emolumenti.
+dell’ordinanza generale dell’8 settembre 200414 sugli emolumenti.
 Art. 16
 
 Emolumenti per gli abbonamenti
 
 1 Gli emolumenti per gli abbonamenti alla versione cartacea o elettronica del FUSC
 
-sono stabiliti conformemente all’ordinanza del 23 novembre 200513 sugli emolumenti per le pubblicazioni.
+sono stabiliti conformemente all’ordinanza del 23 novembre 200515 sugli emolumenti per le pubblicazioni.
 2 Le unità dell’amministrazione federale decentralizzata, le autorità intercantonali, i
 
 Cantoni e i Comuni beneficiano di un abbonamento gratuito al FUSC.
@@ -321,19 +315,22 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 giugno 193714 sul Foglio ufficiale svizzero di commercio è abrogata.
+L’ordinanza del 7 giugno 193716 sul Foglio ufficiale svizzero di commercio è abrogata.
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2006.
 
-12
 13
 14
+15
+16
 
+Nuovo testo giusta il n. I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015
+(RU 2015 2745).
 RS 172.041.1
-RS 172.041.11
+[RU 2005 5433. RU 2014 4329 art. 8]. Vedi ora l’O del 19 nov. 2014 (RS 172.041.11).
 [CS 2 712; RU 2000 187 art. 21 n. II]
 
 5
@@ -342,7 +339,7 @@ RS 172.041.11
 
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
-Allegato15
+Allegato17
 (art. 15)
 
 Emolumenti per la pubblicazione
@@ -351,7 +348,7 @@ Gli emolumenti comprendono l’IVA.
 1
 11
 
-Pubblicazioni ai sensi dell’articolo 2 (bilanci esclusi)
+Pubblicazioni ai sensi degli articoli 2 e 4
 In generale
 
 Comunicazioni trasmesse mediante
@@ -359,10 +356,15 @@ formulario interattivo (art. 10 cpv. 1)
 
 Tariffa per tipo di comunicazione:
 Fallimenti
+fr. 15.–
 Concordati
+fr. 15.–
 Esecuzioni
+fr. 15.–
 Diffide ai creditori
+fr. 15.–
 Titoli smarriti
+fr. 15.–
 
 Comunicazioni trasmesse in altra forma
 elettronica (art. 10 cpv. 3)
@@ -371,15 +373,11 @@ Emolumento di base:
 
 12
 
-fr. 20.–
-fr. 30.–
-fr. 25.–
-fr. 30.–
-fr. 20.–
+Per ogni 50 caratteri supplementari:
 
-fr. 60.– (incl.
+fr. 30.– (incl.
 650 caratteri)
-Per ogni 50 caratteri supplementari: fr. 5.–
+fr. 2,50
 
 Interfacce
 
@@ -390,19 +388,91 @@ capoverso 2 pagano importi forfetari ridotti.
 
 Iscrizioni provenienti dal registro di commercio
 
-Gli emolumenti per la pubblicazione nel FUSC delle iscrizioni nel registro di commercio sono calcolati conformemente all’ordinanza del 3 dicembre 195416 sulle
+Gli emolumenti per la pubblicazione nel FUSC delle iscrizioni nel registro di commercio sono calcolati conformemente all’ordinanza del 3 dicembre 195418 sulle
 tasse in materia di registro di commercio.
 
 2
 
 Bilanci ai sensi dell’articolo 2
 
-Gli emolumenti per la pubblicazione di bilanci ammontano a 200 franchi per bilancio e versione linguistica.
+Gli emolumenti per la pubblicazione di bilanci ammontano a 100 franchi per bilancio e versione linguistica.
 
-15
-16
+17
+18
 
 6
 
-Aggiornato dal n. II dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 529).
+Nuovo testo giusta il n. II dell’O del 12 ago. 2015, in vigore dal 1° set. 2015
+(RU 2015 2745).
 RS 221.411.1
+
+221.415
+
+O FUSC
+
+3
+
+Annunci delle imprese ai sensi dell’articolo 4
+
+Dimensioni dell’annuncio
+
+Fornitura materiale grezzo
+
+Fornitura materiale pronto
+per la pubblicazione
+
+Sedicesimo di pagina (140×45 mm)
+
+fr. 160.–
+
+fr. 112.–
+
+Ottavo di pagina (140×95 mm)
+
+fr. 320.–
+
+fr. 224.–
+
+Quarto di pagina (140×95 mm)
+
+fr. 640.–
+
+fr. 448.–
+
+Terzo di pagina (140×310 mm)
+
+fr. 960.–
+
+fr. 672.–
+
+Mezza pagina verticale (140×410 mm)
+
+fr. 1280.–
+
+fr. 896.–
+
+Mezza pagina orizzontale (285×200 mm) fr. 1280.–
+
+fr. 896.–
+
+Sei ottavi di pagina (285×310 mm)
+
+fr. 1920.–
+
+fr. 1344.–
+
+Pagina intera (285×410 mm)
+
+fr. 2560.–
+
+fr. 1750.–
+
+Agli annunci su più pagine si applicano emolumenti ridotti.
+
+7
+
+221.415
+
+8
+
+Disposizioni di complemento e d’applicazione del Codice delle obbligazioni

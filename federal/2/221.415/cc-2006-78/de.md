@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Verordnung vom 15. Februar 2006 über das Schweizerische Handelsamtsblatt (Verordnung SHAB, VSHAB)"
 lang: "de"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20110301-de-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20150901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 221.415
 
 (Verordnung SHAB)
-vom 15. Februar 2006 (Stand am 1. März 2011)
+vom 15. Februar 2006 (Stand am 1. September 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 931 Absätze 2bis und 3 des Obligationenrechts1,
@@ -32,7 +32,8 @@ Art. 2
 
 Gesetzlich vorgeschriebene Bekanntmachungen
 
-Das SHAB führt für gesetzlich vorgeschriebene Bekanntmachungen folgende Rubriken:
+Das SHAB führt für gesetzlich vorgeschriebene Bekanntmachungen folgende
+Rubriken:
 a.
 
 Handelsregister;
@@ -57,10 +58,7 @@ f.
 
 abhanden gekommene Werttitel;
 
-g.
-
-…2
-
+g.2 …
 h.
 
 Edelmetallkontrolle;
@@ -102,7 +100,7 @@ Unternehmensanzeigen
 1 Im SHAB können Unternehmensanzeigen in der gleichnamigen Rubrik veröffent-
 
 licht werden.
-2 Das Bundesamt für Bauten und Logistik ist für das Anzeigengeschäft zuständig.
+2 …3
 
 3. Abschnitt: Herausgeber
 Art. 5
@@ -115,7 +113,7 @@ Erscheinungsrhythmus
 
 1 Das SHAB erscheint Montag bis Freitag und trägt das Datum der elektronischen
 
-Veröffentlichung.3
+Veröffentlichung.4
 2 Das SHAB erscheint nicht an allgemeinen Feiertagen. Als Feiertage gelten Neujahr,
 
 Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Bundesfeiertag,
@@ -135,9 +133,12 @@ Italienisch) veröffentlicht, in der sie beim SHAB eingehen.
 den.
 
 3
+4
 
 2
 
+Aufgehoben durch Ziff. I der V vom 12. Aug. 2015, mit Wirkung seit 1. Sept. 2015
+(AS 2015 2745).
 Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
 
 Verordnung SHAB
@@ -150,13 +151,13 @@ Form und Zeitpunkt der Veröffentlichung
 
 1 Das SHAB wird in elektronischer und gedruckter Form veröffentlicht. Die elektro-
 
-nische Veröffentlichung erfolgt vor der gedruckten Publikation.4
+nische Veröffentlichung erfolgt vor der gedruckten Publikation.5
 2 Die
 
 SHAB-Daten werden vom Herausgeber mit einer elektronischen Signatur
 versehen. Die Signatur muss auf einem qualifizierten Zertifikat einer anerkannten
 Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom
-19. Dezember 20035 über Zertifizierungsdienste im Bereich der elektronischen Signatur beruhen.
+19. Dezember 20036 über Zertifizierungsdienste im Bereich der elektronischen Signatur beruhen.
 Art. 9
 
 Massgebende Fassung
@@ -174,7 +175,7 @@ elektronisch zugestellt. Das SECO stellt dazu interaktive Formulare bereit.
 anliefern, direkte Schnittstellen zwischen den Systemen einrichten.
 3 Meldungen können in anderer elektronischer Form zugestellt werden, falls kein
 
-interaktives Formular und keine direkte Schnittstelle zur Verfügung stehen.6
+interaktives Formular und keine direkte Schnittstelle zur Verfügung stehen.7
 
 6. Abschnitt: Formen der elektronischen Veröffentlichung
 Art. 11
@@ -184,19 +185,18 @@ Veröffentlichung im Internet
 1 Das SECO veröffentlicht das SHAB im Internet.
 2 Es führt ein Online-Archiv mit einem auf maximal drei Jahre beschränkten Such-
 
-zeitraum. Meldungen über Privatkonkurse sind maximal während einem Jahr
-zugänglich.
+zeitraum. Meldungen über Privatkonkurse sind maximal während einem Jahr zugänglich.
 3 Es stellt Zugriffshilfen zur Verfügung, die eine selektive Suche nach Rubriken und
 
 Einzelmeldungen ermöglichen.
 4 Meldungen, die nicht mehr im Online-Archiv zugänglich sind, können bei der
 
-Schweizerischen Nationalbibliothek7 eingesehen werden.8
-4
+Schweizerischen Nationalbibliothek8 eingesehen werden.9
 5
 6
 7
 8
+9
 
 Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
 SR 943.03
@@ -219,7 +219,7 @@ strukturierter Form an.
 2 Es ermöglicht eine Auswahl der zu abonnierenden Rubriken, des Intervalls der
 
 Zustellung und des Formats der Daten.
-3 …9
+3 …10
 
 Art. 13
 
@@ -228,10 +228,7 @@ Auflagen für die Verwertung von Daten
 1 Für die Verwertung der Daten nach Artikel 12 in elektronischer Form gelten die
 
 folgenden Auflagen:
-a.
-
-…10
-
+a.11 …
 b.
 
 Die Daten dürfen inhaltlich nicht verändert werden.
@@ -267,36 +264,36 @@ Gebührenpflicht
 
 1 Eine Gebühr hat zu bezahlen, wer:
 
-a.
-
-gesetzlich vorgeschriebene Meldungen zur Bekanntgabe zustellt;
-
+a.12 gesetzlich vorgeschriebene Meldungen oder Unternehmensanzeigen zur Bekanntgabe zustellt;
 b.
+
+10
+11
+12
+
+4
 
 das SHAB in gedruckter Form abonniert;
 
+Aufgehoben durch Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. März 2011
+(AS 2011 529).
+Aufgehoben durch Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. März 2011
+(AS 2011 529).
+Fassung gemäss Ziff. I der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2745).
+
+Verordnung SHAB
+
 c.
+
+221.415
 
 elektronisch aufbereitete Daten im Abonnement bezieht.
 
 2 Die Verwaltungseinheiten der zentralen Bundesverwaltung bezahlen keine Gebüh-
 
 ren.
-9
-10
-
-4
-
-Aufgehoben durch Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. März 2011
-(AS 2011 529).
-Aufgehoben durch Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. März 2011
-(AS 2011 529).
-
-Verordnung SHAB
-
 Art. 15
-
-221.415
 
 Gebühren für Veröffentlichungen
 
@@ -304,14 +301,14 @@ Gebühren für Veröffentlichungen
 2 Soweit diese Verordnung keine besonderen Gebührenregelungen für Veröffentli-
 
 chungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung
-vom 8. September 200411.
+vom 8. September 200413.
 Art. 16
 
 Abonnementsgebühren
 
 1 Die Gebühren für die Abonnements des SHAB in gedruckter oder elektronischer
 
-Form bestimmen sich nach der Verordnung vom 23. November 2005 12 über die
+Form bestimmen sich nach der Verordnung vom 23. November 2005 14 über die
 Gebühren für den Vertrieb von Publikationen des Bundes.
 2 Die
 
@@ -323,7 +320,7 @@ Art. 17
 
 Aufhebung des bisherigen Rechts
 
-Die Verordnung vom 7. Juni 193713 über das Schweizerische Handelsamtsblatt wird
+Die Verordnung vom 7. Juni 193715 über das Schweizerische Handelsamtsblatt wird
 aufgehoben.
 Art. 18
 
@@ -331,12 +328,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2006 in Kraft.
 
-11
-12
 13
+14
+15
 
 SR 172.041.1
-SR 172.041.11
+[AS 2005 5433. AS 2014 4329 Art. 8]. Siehe heute: die Gebührenverordnung Publikationen vom 19. Nov. 2014 (SR 172.041.11).
 [BS 2 725; AS 2000 187 Art. 21 Ziff. 2]
 
 5
@@ -345,7 +342,7 @@ SR 172.041.11
 
 Ergänzungs- und Ausführungserlasse zum Obligationenrecht
 
-Anhang14
+Anhang16
 (Art. 15)
 
 Gebühren für Veröffentlichungen
@@ -354,7 +351,7 @@ Die Gebühren verstehen sich inklusive Mehrwertsteuer.
 1
 11
 
-Veröffentlichungen nach Artikel 2 (ohne Bilanzen)
+Veröffentlichungen nach den Artikeln 2 und 4
 Generell
 
 Mittels interaktiver Formulare
@@ -376,14 +373,14 @@ Grundgebühr:
 
 Je weitere 50 Zeichen:
 
-Fr. 20.–
-Fr. 30.–
-Fr. 25.–
-Fr. 30.–
-Fr. 20.–
-Fr. 60.– (inkl.
+Fr. 15.–
+Fr. 15.–
+Fr. 15.–
+Fr. 15.–
+Fr. 15.–
+Fr. 30.– (inkl.
 650 Zeichen)
-Fr. 5.–
+Fr. 2.50
 
 Schnittstellen
 
@@ -396,20 +393,92 @@ Handelsregistereintragungen
 
 Die Gebühren für die Veröffentlichung von Handelsregistereintragungen im SHAB
 sind in den Handelsregistergebühren gemäss der Verordnung vom 3. Dezember
-195415 über die Gebühren für das Handelsregister enthalten.
+195417 über die Gebühren für das Handelsregister enthalten.
 
 2
 
-Bilanzen nach Art. 2
+Bilanzen nach Artikel 2
 
-Die Gebühr für die Veröffentlichung von Bilanzen beläuft sich auf 200 Franken pro
+Die Gebühr für die Veröffentlichung von Bilanzen beläuft sich auf 100 Franken pro
 Bilanz und Sprache.
 
-14
-15
+16
+17
 
 6
 
-Bereinigt gemäss Ziff. II der V vom 26. Jan. 2011, in Kraft seit 1. März 2011
-(AS 2011 529).
+Fassung gemäss Ziff. II der V vom 12. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2745).
 SR 221.411.1
+
+221.415
+
+Verordnung SHAB
+
+3
+
+Unternehmensanzeigen nach Artikel 4
+
+Anzeigengrösse
+
+Anlieferung Rohmaterial
+
+Anlieferung Druckfertig
+
+Sechzehntelseite (140×45 mm)
+
+Fr. 160.–
+
+Fr. 112.–
+
+Achtelseite (140×95 mm)
+
+Fr. 320.–
+
+Fr. 224.–
+
+Viertelseite (140×95 mm)
+
+Fr. 640.–
+
+Fr. 448.–
+
+Dreiachtelseite (140×310 mm)
+
+Fr. 960.–
+
+Fr. 672.–
+
+Halbe Seite hoch (140×410 mm)
+
+Fr. 1280.–
+
+Fr. 896.–
+
+Halbe Seite quer (285×200 mm)
+
+Fr. 1280.–
+
+Fr. 896.–
+
+Sechsachtelseite (285×310 mm)
+
+Fr. 1920.–
+
+Fr. 1344.–
+
+Ganze Seite (285×410 mm)
+
+Fr. 2560.–
+
+Fr. 1750.–
+
+Für mehrseitige Anzeigen kommen ermässigte Gebühren zur Anwendung.
+
+7
+
+221.415
+
+8
+
+Ergänzungs- und Ausführungserlasse zum Obligationenrecht
