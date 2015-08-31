@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20150101-it-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20150901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 1° gennaio 2015)
+del 9 dicembre 1997 (Stato 1° settembre 2015)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
@@ -104,8 +104,8 @@ Prescrizioni tecniche e amministrative relative alla segnalazione di interferenz
 
 Aggiornato dal n. II dell’O dell’UFCOM del 14 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4353).
-Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né nella
-RS. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi
+Il testo delle prescrizioni tecniche e amministrative non è pubblicato nella RU. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile
+all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi
 d’esecuzione > Telecomunicazione
 
 Servizi di telecomunicazione e elementi d’indirizzo. O dell’UFCOM
@@ -114,8 +114,8 @@ Servizi di telecomunicazione e elementi d’indirizzo. O dell’UFCOM
 Allegato 28
 (art. 2)
 
-Piani nazionali di numerazione e prescrizioni tecniche
-e amministrative relative agli elementi d’indirizzo9
+Piani nazionali di numerazione e prescrizioni tecniche e
+amministrative relative agli elementi d’indirizzo9
 1.
 
 …
@@ -162,7 +162,9 @@ d’informazione sugli elenchi (7a edizione)
 13. Prescrizioni tecniche e amministrative relative all’attribuzione e alla gestione
 di nomi di dominio di secondo livello che dipendono dal dominio «.ch» (7a
 edizione)
-14. ...
+14. Prescrizioni tecniche e amministrative relative all’attribuzione e alla gestione
+di nomi di dominio di secondo livello che dipendono dal dominio «.swiss»
+(1a edizione)
 15. Prescrizioni tecniche e amministrative relative all’utilizzazione degli elementi d’indirizzo senza attribuzione formale (3a edizione)
 
 8
@@ -172,14 +174,15 @@ edizione)
 11
 12
 
-Aggiornato dal n. II dell’O dell’UFCOM del 14 nov. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4353).
-Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né nella
-RS. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi
-d’esecuzione > Telecomunicazione
-Approvato dalla Commissione federale delle comunicazioni il 29 ott. 2009.
-Approvato dalla Commissione federale delle comunicazioni il 28 feb. 2007.
-Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
+Aggiornato dal n. II dell’O dell’UFCOM del 14 nov. 2014 (RU 2014 4353) e dal n. I
+dell’O dell’UFCOM del 14 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2769)
+I piani di numerazione e delle prescrizioni tecniche e amministrative non sono pubblicati
+nella RU. Sono ottenibili presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501
+Bienne o consultabili all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi
+legali > Prassi d’esecuzione > Telecomunicazione
+Approvato dalla ComCom il 29 ott. 2009.
+Approvato dalla ComCom il 28 feb. 2007.
+Approvato dalla ComCom il 9 dic. 1997.
 
 3
 
