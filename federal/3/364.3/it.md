@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/760"
 title: "Ordinanza del 12 novembre 2008 sulla coercizione di polizia e le misure di polizia negli ambiti di competenza della Confederazione (Ordinanza sulla coercizione, OCoe)"
 short: "OCoe"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-760-20090101-it-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-760-20150901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ negli ambiti di competenza della Confederazione
 364.3
 
 (Ordinanza sulla coercizione, OCoe)
-del 12 novembre 2008 (Stato 1° gennaio 2009)
+del 12 novembre 2008 (Stato 1° settembre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14, 16, 17 capoverso 1, 26 e 29 della legge del 20 marzo 20081
@@ -132,7 +132,7 @@ prova di rottura e privi di spigoli o punte.
 
 2
 
-Ordinanza sulla coercizione
+O sulla coercizione
 
 Art. 8
 
@@ -264,9 +264,9 @@ Modulo di trasporto
 
 1 Il DFGP prepara un modello di modulo contenente le rubriche seguenti:
 
-a.
-
 4
+
+a.
 
 ordine di trasporto;
 
@@ -282,7 +282,7 @@ d.
 
 inventario degli effetti personali delle persone da trasportare.
 
-Ordinanza sulla coercizione
+O sulla coercizione
 
 Art. 17
 
@@ -423,7 +423,7 @@ contattare l’organo d’esecuzione.
 
 6
 
-Ordinanza sulla coercizione
+O sulla coercizione
 
 364.3
 
@@ -439,12 +439,12 @@ di polizia del Cantone incaricato del rinvio o che ha ordinato il rinvio.
 
 organi della polizia aeroportuale.
 3 La polizia aeroportuale prepara il trasporto sull’area dell’aeroporto.
-4 Il Cantone comunica all’Ufficio federale della migrazione (UFM) il numero di
+4 Il Cantone comunica alla Segreteria di Stato della migrazione (SEM)3 il numero di
 
 persone da rimpatriare e il numero di agenti di scorta che può mettere a disposizione.
-5 L’aiuto all’esecuzione fornito dall’UFM, in particolare l’organizzazione del rinvio
+5 L’aiuto all’esecuzione fornito dalla SEM, in particolare l’organizzazione del rinvio
 
-per via aerea, si fonda sull’ordinanza dell’11 agosto 19993 concernente l’esecuzione
+per via aerea, si fonda sull’ordinanza dell’11 agosto 19994 concernente l’esecuzione
 dell’allontanamento e dell’espulsione di stranieri.
 Art. 28
 
@@ -479,10 +479,25 @@ e va rimpatriata con un volo speciale. La persona è scortata da almeno due
 agenti di polizia. È ammesso l’impiego dei mezzi coercitivi previsti per il
 livello 3.
 
-2 Per ogni rinvio di livello 4 l’UFM designa, su proposta dei Cantoni, un caposqua-
+2 Per ogni rinvio di livello 4 la SEM designa, su proposta dei Cantoni, un caposqua-
 
 dra appositamente istruito.
+
+3
+
+4
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+RS 142.281
+
+7
+
+364.3
 Art. 29
+
+Coordinamento e prestazioni di servizio della polizia
 
 Colloquio di preparazione
 
@@ -490,17 +505,6 @@ Colloquio di preparazione
 
 preparazione con la persona da rimpatriare. Se si tratta di un rinvio di livello 4, il
 caposquadra o un altro membro della squadra di scorta partecipa al colloquio.
-
-3
-
-RS 142.281
-
-7
-
-364.3
-
-Coordinamento e prestazioni di servizio della polizia
-
 2 Se vi sono indizi che la persona da rimpatriare opporrà resistenza fisica, la si
 informa delle conseguenze di un simile comportamento, in particolare per quel che
 concerne l’uso di mezzi coercitivi.
@@ -546,7 +550,7 @@ organizzazione. Formula all’indirizzo dei dipartimenti raccomandazioni sul con
 
 8
 
-Ordinanza sulla coercizione
+O sulla coercizione
 
 Art. 33
 
@@ -603,11 +607,11 @@ aerea, la Confederazione versa ai Cantoni un importo forfettario giornaliero di
 180 franchi per partecipante.
 Art. 35
 
-Formazione del personale delle società di sicurezza private
+Formazione del personale delle imprese di sicurezza private5
 
-1 Se la legislazione prevede la possibilità di affidare compiti di polizia a società di
+1 Se la legislazione prevede la possibilità di affidare compiti di polizia a imprese di
 
-sicurezza private, la formazione dei loro agenti di sicurezza deve rispettare le disposizioni dell’ordinanza del 31 ottobre 20074 sull’impiego di società di sicurezza private da parte della Confederazione.
+sicurezza private, la formazione dei loro agenti di sicurezza deve rispettare le disposizioni dell’ordinanza del 24 giugno 20156 sull’impiego di imprese di sicurezza.7
 2 Sono fatte salve le disposizioni applicabili al personale addetto alla sicurezza delle
 
 imprese di trasporto.
@@ -619,9 +623,15 @@ Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-4
+5
+6
+7
 
+Nuovo testo giusta l’art. 14 cpv. 2 dell’O del 24 giu. 2015 sull’impiego di imprese di
+sicurezza, in vigore dal 1° set. 2015 (RU 2015 2333).
 RS 124
+Nuovo testo giusta l’art. 14 cpv. 2 dell’O del 24 giu. 2015 sull’impiego di imprese di
+sicurezza, in vigore dal 1° set. 2015 (RU 2015 2333).
 
 9
 
@@ -662,35 +672,18 @@ La presente ordinanza entra in vigore il 1° gennaio 2009.
 
 10
 
-Ordinanza sulla coercizione
+O sulla coercizione
 
 364.3
 Allegato
 (art. 36)
 
 Modifica del diritto vigente
-Le seguenti ordinanze sono modificate come segue:
+...8
 
-1. Ordinanza del 26 ottobre 19945 concernente i poteri di polizia
-dell’esercito
-Art. 4
-…
+8
 
-2. Ordinanza del 1° novembre 20066 sulle dogane
-Art. 227 cpv. 1 lett. d
-…
-
-3. Ordinanza del 14 novembre 19737 sulla navigazione aerea
-Art. 122c cpv. 2bis
-…
-
-5
-6
-7
-
-RS 510.32. La modifica qui appresso é inserita nell'O menzionata.
-RS 631.01. La modifica qui appresso é inserita nell'O menzionata.
-RS 748.01. La modifica qui appresso é inserita nell'O menzionata.
+Le mod. possono essere consultate alla RU 2008 5475.
 
 11
 

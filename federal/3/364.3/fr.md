@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/760"
 title: "Ordonnance du 12 novembre 2008 relative à l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Ordonnance sur l'usage de la contrainte, OLUsC)"
 short: "OLUsC"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-760-20090101-fr-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-760-20150901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la compétence de la Confédération
 364.3
 
 (Ordonnance sur l’usage de la contrainte, OLUsC)
-du 12 novembre 2008 (Etat le 1er janvier 2009)
+du 12 novembre 2008 (Etat le 1er septembre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 14, 16, 17, al. 1, 26 et 29 de la loi du 20 mars 2008 sur l’usage
@@ -148,7 +148,7 @@ de défense incassables et ne présentant pas d’arêtes ou de pointes.
 
 2
 
-Ordonnance sur l'usage de la contrainte
+O sur l’usage de la contrainte
 
 Art. 8
 
@@ -295,19 +295,19 @@ b.
 
 indications et conditions relatives au transport;
 
-Ordonnance sur l'usage de la contrainte
-
 c.
 
 procès-verbal de transport;
 
+O sur l’usage de la contrainte
+
 d.
+
+364.3
 
 inventaire des effets personnels de la personne à transporter.
 
 Art. 17
-
-364.3
 
 Procès-verbal de transport
 
@@ -360,13 +360,14 @@ Art. 22
 
 Besoins personnels
 
-1 Si la durée du transport, l’heure à laquelle il a lieu ou d’autres circonstances l’exi-
+1 Si la durée du transport, l’heure à laquelle il a lieu ou d’autres circonstances
 
-gent, l’organe d’exécution fournit des boissons et de la nourriture à la personne à
-transporter.
+l’exigent, l’organe d’exécution fournit des boissons et de la nourriture à la personne
+à transporter.
 2 La personne à transporter doit pouvoir accéder aux toilettes avant le départ et à
 
 intervalles réguliers pendant le transport.
+
 5
 
 364.3
@@ -449,7 +450,7 @@ pouvoir communiquer avec l’organe d’exécution.
 
 6
 
-Ordonnance sur l'usage de la contrainte
+O sur l’usage de la contrainte
 
 364.3
 
@@ -466,13 +467,12 @@ canton chargé de l’exécution du renvoi ou ayant pris la décision de renvoi.
 
 police de l’aéroport.
 3 La police de l’aéroport exécute les préparatifs du transport sur l’aire de l’aéroport.
-4 Le canton informe l’Office fédéral des migrations (ODM) du nombre de personnes
-
-à rapatrier et d’agents d’escorte qu’il peut fournir.
-5 L’assistance à l’exécution fournie par l’ODM, en particulier l’organisation des
+4 Le canton informe le Secrétariat d’Etat aux migrations (SEM)3 du nombre de
+personnes à rapatrier et d’agents d’escorte qu’il peut fournir.
+5 L’assistance à l’exécution fournie par le SEM, en particulier l’organisation des
 
 rapatriements par voie aérienne, est régie par l’ordonnance du 11 août 1999 sur
-l’exécution du renvoi et de l’expulsion d’étrangers3.
+l’exécution du renvoi et de l’expulsion d’étrangers4.
 Art. 28
 
 Niveaux d’exécution des rapatriements
@@ -505,12 +505,17 @@ niveau 4: la personne à rapatrier est susceptible d’opposer une forte résist
 est escortée par deux agents de police au moins; les moyens de contrainte
 prévus pour le niveau 3 peuvent être utilisés.
 
-2 L’ODM désigne, sur proposition des cantons, un chef d’équipe formé à cet effet
+2 Le SEM désigne, sur proposition des cantons, un chef d’équipe formé à cet effet
 
 pour chaque rapatriement de niveau 4.
 
 3
 
+4
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 142.281
 
 7
@@ -577,7 +582,7 @@ l’organisation de la formation.
 
 8
 
-Ordonnance sur l'usage de la contrainte
+O sur l’usage de la contrainte
 
 Art. 33
 
@@ -635,13 +640,11 @@ Art. 35
 
 Formation du personnel des entreprises de sécurité privées
 
-1 Si
+1 Si la législation prévoit que des entreprises de sécurité privées peuvent être char-
 
-la législation prévoit que des entreprises de sécurité privées peuvent être
-chargées de tâches de sécurité, la formation de leur personnel doit respecter les
-dispositions de l’ordonnance du 31 octobre 2007 sur l’engagement d’entreprises de
-sécurité4.
-
+gées de tâches en matière de protection, la formation de leur personnel doit respecter
+les dispositions de l’ordonnance du 24 juin 2015 sur l’engagement d’entreprises de
+sécurité5.6
 2 Les dispositions applicables au personnel de sécurité des entreprises de transport
 
 sont réservées.
@@ -656,9 +659,12 @@ Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
 
-4
+5
+6
 
 RS 124
+Nouvelle teneur selon l’art. 14 al. 2 de l’O du 24 juin 2015 sur l’engagement d’entreprises
+de sécurité, en vigueur depuis le 1er sept. 2015 (RO 2015 2333).
 
 9
 
@@ -673,8 +679,11 @@ Dispositions transitoires
 
 al. 2, entrent en fonction trois mois au plus tard après l’entrée en vigueur de la
 présente ordonnance.
-2 Pendant un an à compter de l’entrée en vigueur de la présente ordonnance, l’aptitude au service des moyens de contrainte est déterminée par les recommandations de
-la CTPS.
+2 Pendant
+
+un an à compter de l’entrée en vigueur de la présente ordonnance,
+l’aptitude au service des moyens de contrainte est déterminée par les recommandations de la CTPS.
+
 3 Les départements concernés adaptent au nouveau droit leurs règlements et direc-
 
 tives relatifs à la formation, un an au plus tard après l’entrée en vigueur de la présente ordonnance.
@@ -695,35 +704,18 @@ La présente ordonnance entre en vigueur le 1er janvier 2009.
 
 10
 
-Ordonnance sur l'usage de la contrainte
+O sur l’usage de la contrainte
 
 364.3
 Annexe
 (art. 36)
 
 Modifications du droit en vigueur
-Les ordonnances ci-après sont modifiées comme suit:
+…7
 
-1. Ordonnance du 26 octobre 1994 concernant les pouvoirs de police
-de l’armée5
-Art. 4
-…
-
-2. Ordonnance du 1er novembre 2006 sur les douanes6
-Art. 227, al. 1, let. d
-…
-
-3. Ordonnance du 14 novembre 1973 sur l’aviation7
-Art. 122c, al. 2bis
-…
-
-5
-6
 7
 
-RS 510.32. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 631.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 748.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Les mod. peuvent être consultées au RO 2008 5475.
 
 11
 
