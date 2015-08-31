@@ -1,563 +1,587 @@
 ---
 jurisdiction: "VS"
 number: "455.1"
-title: "Gesetz welches das eidgenössische Tierschutzgesetz vollzieht"
+title: "Ausführungsgesetz zum eidgenössischen Tierschutzgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/93952/de"
+version: "2015-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/455.1/versions/1873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18665"
-format: "pdf"
+format: "lexwork"
 ---
 
 455.1
--1-
 
-Gesetz
-welches das eidgenössische Tierschutzgesetz
-vollzieht
-vom 14. November 1984
+Ausführungsgesetz zum eidgenössischen Tierschutzgesetz
+
+(AGTSchG)
+
+vom 19.12.2014 (Stand 01.09.2015)
+
 Der Grosse Rat des Kantons Wallis
-eingesehen das eidgenössische Tierschutzgesetz vom 9. März 1978 (TSchG);
-eingesehen die eidgenössische Tierschutzverordnung vom 27. Mai 1981
-(TSchV);
-eingesehen die Artikel 30, 37 und 44 der Kantonsverfassung;
+
+eingesehen das eidgenössische Tierschutzgesetz vom 16. Dezember 2005 (TSchG);
+
+eingesehen die eidgenössische Tierschutzverordnung vom 23. April 2008 (TSchV);
+
+eingesehen die Schweizerische Strafprozessordnung vom 5. Oktober 2007 (StPO);
+
+eingesehen das Einführungsgesetz zur Schweizerischen Strafprozessordnung vom 11. Februar 2009 (EGStPO);
+
+eingesehen die Artikel 31 Absatz 3 Buchstabe a und 42 Absatz 2 der Kantonsverfassung;
+
+eingesehen Artikel 20 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
+
+eingesehen das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG);
+
 auf Antrag des Staatsrates,
-verordnet:
 
-1. Abschnitt:
+verordnet:[^1]
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Grundsätze
 
-Art. 1
-Organe
-Vollzugsorgane im Sinne des eidgenössischen Tierschutzgesetzes sind:
-a) der Staatsrat durch die Departemente und die verschiedenen Dienststellen,
-welche für die Bereiche Veterinär-, Jagd-, Fischerei-, Wildbestandswesen
-zuständig sind und durch die Polizei;
-b) die Gemeindebehörden.
-Art. 2
-Staatsrat
-1
-Der Staatsrat hat die Oberaufsicht über den Vollzug der
-Tierschutzvorschriften im Kanton.
-2
-Er kann die interkantonale Kommission für die Tierversuche für verbindliche
-Vormeinungen in diesem Bereiche beauftragen.
-Art. 3
-Das für Veterinärwesen zuständige Departement
-Unter Vorbehalt von Artikel 4 ist das zuständige Departement für
-Veterinärwesen die unmittelbare Aufsichtsbehörde der Vollzugsbehörde,
-nachfolgend Departement genannt.
-Art. 4
-Das für Jagdwesen zuständige Departement
-1
-Das zuständige Departement für Jagdwesen übt die unmittelbare Aufsicht im
-Rahmen der Gesetzgebung über die Jagd, die Fischerei und den Vogelschutz
-aus. Die Befugnisse, die Aufgaben sowie das Verfahren sind in der
-entsprechenden Gesetzgebung geregelt.
-2
-Die Überwachung der Tiertransporte fällt in den Zuständigkeitsbereich der
-Kantonspolizei.
+###### Art. 1 Zweck
 
-455.1
--2Art. 5
-Kantonaler Veterinärdienst
-1
-Kantonaler Veterinärdienst ist das kantonale Vollzugsorgan des
-Tierschutzgesetzes, sofern kein anderes Organ bezeichnet ist.
-2
-Er stellt die Aus- und Weiterbildung derjenigen Personen sicher, welche für
-den Vollzug des Tierschutzgesetzes in der Gemeinde verantwortlich sind.
-3
-Er organisiert die Kurse für Halter von Hunden, die als gefährlich beurteilt
-worden sind oder als potentiell gefährlich gelten.
-4
-Er unterstützt die Organisation von Sensibilisierungskursen für alle
-Hundehalter.
-5
-Er fördert die Prävention in Zusammenarbeit mit dem für Erziehung
-zuständigen Departement sowie mit privaten Vereinen.
-Art. 6
-Kantonale Dienststelle für Jagd, Fischerei und Wildtiere
-Die kantonale Dienststelle für Jagd, Fischerei und Wildtiere vollzieht die
-Vorschriften über die Ausbildung von Jagdhunden.
-Art. 7
-Fleischkontrolleure
-Die Fleischkontrolleure vollziehen die Tierschutzgesetzgebung in den
-Schlachtbetrieben. Sie überprüfen namentlich den Zustand der Tiere bei der
-Anlieferung und überwachen das Ausladen, die Haltung, das Treiben, die
-Betäubung und das Entbluten der Tiere.
-Art. 8
-Experten
-Der Kantonstierarzt kann Experten in sehr spezifischen Sachbereichen
-betreffend die Anwendung dieses Gesetzes beauftragen.
-Art. 9
-Offizielle Tierärzte
-1
-Das Departement ernennt die offiziellen Tierärzte.
-2
-Diese handeln im Auftrage des Veterinärdienstes und können mit
-Vollzugsaufgaben betraut werden.
-3
-Sie werden gemäss den Tarifen, welche für die Seuchenbekämpfung
-angewandt werden, entschädigt.
-Art. 10
-Gemeindebehörden
-1
-Die Gemeinden sind zur Mithilfe im Vollzug der Tierschutzgesetzgebung
-verpflichtet.
-2
-Die Gemeindebehörden zeigen mittels eines Feststellungsberichtes alle
-Vorfälle an, welche im Zusammenhang mit dem Tierschutz stehen, dem
-Veterinärdienst. Sie melden insbesondere die Hunde an, welche sie auf Grund
-bisheriger Vorfälle, ihres Verhaltens, deren Haltungsbedingungen oder ihrer
-Rasse als potentiell gefährlich betrachten. Sie ergreifen die erforderlichen
-Notmassnahmen.
-3
-Im Falle eines Wohnsitzwechsels eines Hundehalters haben die Gemeinden
-die Pflicht, der neuen Gemeinde jede Information über einen Hund, welcher
-eine Aggression gegenüber einem Menschen begangen hat, mitzuteilen.
+<sup>1</sup> Das vorliegende Gesetz regelt den Vollzug der eidgenössischen Tierschutzgesetzgebung im Kanton.
 
-455.1
--3Bei einem Baubewilligungsverfahren für Neu- und Umbauten von
-Tierunterkünften muss der Gemeinderat die Vormeinung der spezialisierten
-Dienststellen des Kantons, namentlich des Veterinärdienstes, der Dienststelle
-für Landwirtschaft und der Dienststelle für Umweltschutz einholen und sich
-daran halten.
-5
-Die Gemeinden errichten die notwendigen Vorrichtungen zum Einsammeln
-und zur Entsorgung des Hundekots.
-6
-Die Gemeinden können Orte bestimmen, in denen keine Hunde gehalten
-werden dürfen.
-7
-Die Gemeinden kontrollieren die Einhaltung der Hygienebestimmungen
-betreffend Hundehaltung und bestrafen die Verletzung dieser
-Gesundheitsbestimmungen gemäss Artikel 28 Absatz 2.
-8
-Die Gemeinden führen ein Hunderegister für alle Hunde, die älter als sechs
-Monate sind, deren Halter in der Gemeinde wohnsässig ist. Dieses Register
-muss gemäss den Weisungen der Dienststelle geführt werden.
-4
+<sup>2</sup> Es enthält unter anderem kantonale Vorschriften über gefährliche Hunde und über die Fauna.
 
-Art. 10a Pflichten der Hundehalter
-1
-Unter Vorbehalt einer anderen gesetzlichen Grundlage und ohne
-anderslautenden Gemeindeentscheid müssen die Hunde innerorts an der Leine
-geführt werden und ausserorts unter Kontrolle stehen.
-2
-Die Hundehalter haben die Pflicht, den Kot ihres Hundes einzusammeln. Sie
-müssen über das nötige Material zum Einsammeln des Hundekots auf
-öffentlichem Grund verfügen.
-3
-Die Hundehalter haben die Pflicht, einen Angriff ihres Hundes auf einen
-Menschen dem Veterinärdienst zu melden.
-4
-Jeder Hundehalter hat die Pflicht, für seinen Hund eine
-Haftpflichtversicherung zu haben.
-Art. 11
-Zusammenarbeit in Belangen des Tierschutzes
-Die Kantons-, die Gemeinde- und die interkommunale Polizei, die kantonale
-Dienststelle für Jagd, Fischerei und Wildtiere und die landwirtschaftlichen
-Betriebsberater arbeiten mit dem Veterinärdienst im Vollzug dieses Gesetzes
-zusammen. Sie sind verpflichtet, alle Widerhandlungen gegen das
-Tierschutzgesetz anzuzeigen.
-Art. 11a Amtsgeheimnis
-Die Organe, die mit dem Vollzug dieses Gesetzes betraut sind, sind an das
-Amtsgeheimnis für die Angelegenheiten gebunden, die sie in Ausübung ihrer
-Funktion zur Kenntnis nehmen.
+<sup>3</sup> Die Vorschriften des Bundesrechts und der kantonalen Spezialgesetzgebung bleiben vorbehalten.
 
-2. Abschnitt:
-Art. 12
-Aufgehoben
+# 2 Zuständige Organe
 
-Tierpfleger
+## 2.1 Aufsichtsorgane
 
-455.1
--4-
+###### Art. 2 Staatsrat
 
-3. Abschnitt:
+<sup>1</sup> Der Staatsrat übt die Aufsicht über den Vollzug der Tierschutzgesetzgebung im Kanton aus.
 
-Ausbildung von Jagdhunden
+###### Art. 3 Für das Veterinärwesen zuständiges Departement
 
-Art. 13
-Kunstbaue
-1
-Die kantonale Dienststelle für Jagd, Fischerei und Wildtiere bewilligt die
-Kunstbaue zum Abrichten und Prüfen von Bodenhunden.
-2
-Der kantonalen Dienststelle für Jagd, Fischerei und Wildtiere ist jede
-Veranstaltung zu melden, bei der Bodenhunde am Bau abgerichtet oder
-geprüft werden.
+<sup>1</sup> Unter Vorbehalt von Artikel 4 ist das für das Veterinärwesen zuständige Departement (nachstehend: Departement) die Aufsichtsbehörde der Vollzugsorgane.
 
-4. Abschnitt:
+###### Art. 4 Für das Jagdwesen zuständiges Departement
 
-Bewilligung von Wildtierhaltungen
+<sup>1</sup> Das für das Jagdwesen zuständige Departement übt die Aufsicht im Rahmen der Gesetzgebung über die Jagd, die Fischerei und den Schutz der Fauna aus.
 
-Art. 14
-Gesuche, Meldungen und Überprüfung
-1
-Die Gesuche für die Bewilligung von gewerbsmässigen und privaten
-Wildtierhaltungen sind auf einem diesbezüglichen errichteten Formular beim
-Veterinärdienst einzureichen.
-2
-Die Entwürfe für wesentliche Änderungen an Bauten, namentlich bedingt
-durch die beabsichtigte Änderung des Wildtierbestands, sind dem
-Veterinärdienst im voraus zu melden. Er entscheidet, ob hierfür eine neue
-Bewilligung erforderlich ist.
-3
-Der Veterinärdienst überprüft mindestens einmal jährlich die gewerbsmässig
-geführten Betriebe von Wildtierhaltungen.
-4
-Nötigenfalls kann der Veterinärdienst einen Fachmann auf Kosten des
-Wildtierhalters beiziehen.
-Art. 15
-Kontrollregister für den Wildtierbestand
-1
-Das Kontrollregister für den Wildtierbestand muss Folgendes enthalten:
-a) die Art und die Anzahl der gehaltenen Tiere;
-b) das Datum des Erwerbs oder der Geburt des Tieres;
-c) das Datum der Veräusserung oder des Todes des Tieres;
-d) die Herkunft des Tieres sowie der neue Tierhalter;
-e) die Todesursachen, sofern diese bekannt sind.
-2
-Über Süsswasserfische und Futtertiere muss keine Kontrolle geführt werden.
-3
-Das Kontrollregister ist während zwei Jahren nach dem Verkauf oder nach
-dem Tod der eingetragenen Tiere aufzubewahren. Der Veterinärdienst kann
-jederzeit Einsicht nehmen.
-4
-Der Veterinärdienst kann Weisungen zur Führung des Kontrollregisters
-erteilen. Er kann insbesondere die Markierung der Tiere anordnen und diese
-Kennzeichnung im Kontrollregister aufführen lassen.
+<sup>2</sup> Die Befugnisse, die Obliegenheiten sowie das Verfahren sind in der diesbezüglichen Gesetzgebung geregelt.
 
-5. Abschnitt:
+## 2.2 Vollzugsorgane
 
-Handel mit Kleintieren, Tierausstellungen
-und Werbung mit Tieren
+###### Art. 5 Vollzugsorgane
 
-Art. 16
-Gesuche, Anerkennung und Überprüfung
-1
-Der Veterinärdienst ist zuständig für:
-a) die Bewilligung für den Handel mit Kleintieren, Tierausstellungen und die
-Werbung mit Tieren;
+<sup>1</sup> Die für den Vollzug der eidgenössischen Tierschutzgesetzgebung zuständigen Organe sind:
 
-455.1
--5b) die Bewilligung des Betriebs von zoologischen Gärten und Tierparks, die
-Handel mit Affen, Halbaffen und Raubtieren betreiben.
-2
-Der Veterinärdienst überprüft regelmässig die Kleintiergeschäfte und die
-Tierausstellungen.
-Art. 17
-Kontrollregister für den Tierbestand
-1
-Die Personen, welche den Tierhandel betreiben, müssen ein Kontrollregister
-führen für:
-a) die Wildtiere, welche gemäss Tierschutzgesetzgebung nur mit einer
-Bewilligung gehalten werden dürfen;
-b) die Hunde und die Katzen;
-c) die Papageien und die Sittiche.
-2
-Die Bestimmungen des Artikels 15 dieses Gesetzes sind für die Führung des
-Kontrollregisters anwendbar.
+- a) der Staatsrat;
+- b) die für das Veterinärwesen, das Jagdwesen, die Fischerei und die Fauna zuständigen Departemente, Dienststellen und Ämter;
+- c) die amtlichen Tierärzte;
+- d) die praktizierenden Tierärzte;
+- e) die amtlichen Fachassistenten Fleisch;
+- f) alle vom kantonalen Veterinäramt beauftragten Personen;
+- g) die Gemeindebehörden;
+- h) die Kantonspolizei, die Gemeindepolizeien und die interkommunalen Polizeien;
+- i) die kantonale Kommission für Tierversuche.
 
-6. Abschnitt:
+<sup>2</sup> Die Vollzugsorgane üben die Befugnisse aus und ergreifen die Massnahmen, welche ihnen durch das vorliegende Gesetz oder die entsprechenden Dekrete zugewiesen werden. Sie arbeiten mit dem kantonalen Veterinäramt zusammen.
 
-Tierversuche
+<sup>3</sup> Sie sind verpflichtet, dem kantonalen Veterinäramt unverzüglich alle der Tierschutzgesetzgebung zuwiderlaufenden Fakten zu melden, mit Ausnahme von leichten Fällen.
 
-Art. 18
-Anmeldepflicht
-Wer Versuche mit Tieren durchführen will, hat dies dem Veterinärdienst unter
-Angabe des Versuchszwecks und einer Beschreibung der Art des Versuches
-auf einem spezifischen Gesuchsformular mitzuteilen.
-Art. 19
-Bewilligung und Abschluss der Versuche
-1
-Der Veterinärdienst ist die zuständige Bewilligungsinstanz.
-2
-Er kann Abweichungen von den Tierhaltungsvorschriften zulassen.
-3
-Die Bewilligung ist grundsätzlich zeitlich auf das unerlässliche Mass
-beschränkt.
-4
-Der Abschluss der Tierversuche ist auf einem spezifischen Formular innert
-zweier Monate nach Versuchsabschluss dem Veterinärdienst zu melden.
-Art. 20
-Aufgehoben
-Art. 21
-Überprüfung von Instituten, Protokollen und Berichten
-1
-Die interkantonale Kommission für Tierversuche kontrolliert mindestens
-einmal im Jahr jene Betriebe, die bewilligte Tierversuche durchführen.
-2
-Sie überprüft insbesondere, ob:
-a) die Versuchstiere gemäss den Vorschriften der Tierschutzgesetzgebung
-gehalten werden;
-b) die Tierversuche entsprechend der Bewilligung durchgeführt werden;
-c) die Tierversuche vom Versuchsleiter vorschriftsgemäss beaufsichtigt
-werden;
-d) die Tierbestandeskontrolle und das Protokoll über den Tierversuch
-vorschriftsgemäss geführt werden.
-3
-Sie erstellt über jede Kontrolle zuhanden des Veterinärdienstes ein Protokoll.
-Die Beanstandungen, welche Massnahmen oder den Widerruf der
-Bewilligung nach sich ziehen, werden dem Betrieb durch den Veterinärdienst
+<sup>4</sup> Sie werden gemäss dem Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen entschädigt, ausser wenn besondere Bestimmungen erlassen werden.
 
-455.1
--6mitgeteilt.
-4
-Die Kommission erstattet dem Staatsrat jährlich einen Bericht über ihre
-Tätigkeit.
-Art. 22
-Aufgehoben
-Art. 23
-Aufgehoben
+###### Art. 6 Amtsgeheimnis
 
-7. Abschnitt:
+<sup>1</sup> Die Vollzugsorgane sind für alle Angelegenheiten, von denen sie in der Ausübung ihrer Tätigkeit Kenntnis erlangen, an das Amtsgeheimnis gebunden.
 
-Dopingkontrollen bei Tieren
+###### Art. 7 Staatsrat
 
-Art. 24
-Kontrolle bei Wettkämpfen
-Der Veterinärdienst kann die Veranstalter von sportlichen Wettkämpfen
-verpflichten, Dopingkontrollen bei den Tieren durchzuführen.
+<sup>1</sup> Der Staatsrat ist für folgende Aufgaben zuständig:
 
-8. Abschnitt:
+- a) die Ernennung des Kantonstierarztes;
+- b) die Ernennung der amtlichen Tierärzte;
+- c) die Ernennung der kantonalen Kommission für Tierversuche;
+- d) die Ernennung der amtlichen Fachassistenten Fleisch.
 
-Hunde und Tierheime
+<sup>2</sup> Der Staatsrat kann mit anderen Kantonen, öffentlich-rechtlichen oder privatrechtlichen Trägerschaften zusammenarbeiten und Vereinbarungen oder Verträge in bestimmten Bereichen, die mit dem Vollzug der Tierschutzgesetzgebung zusammenhängen, abschliessen.
 
-Art. 24a Identifizierung der Hunde
-1
-Jeder Hund, welcher älter als sechs Monate ist und dessen Halter im Wallis
-wohnsässig ist, muss mit einem elektronischen Chip versehen sein.
-Andernfalls wird das Tier durch die Polizeiorgane beschlagnahmt, welche ihre
-Leistungen gestützt auf staatsrätlich festgelegten Gebühren in Rechnung
-stellen können.
-2
-Sämtliche Kosten in Zusammenhang mit dem elektronischen Chip gehen zu
-Lasten des Tierhalters.
-Art. 24b Gefährliche Hunde
-1
-Gefährliche Hunde werden in die Kategorie verbotene, potentiell gefährliche
-und als gefährlich beurteilte Hunde unterteilt.
-2
-Der Staatsrat kann eine Liste von Hunderassen und ihrer Kreuzungen
-erlassen, deren Haltung im Wallis verboten ist.
-3
-Der Staatsrat erlässt eine Liste von potentiell gefährlichen Hunderassen und
-ihrer Kreuzungen. Diese Hunde müssen ausserhalb der Privatsphäre immer an
-der Leine geführt werden und mit einem Maulkorb versehen sein.
-4
-Gegenstand einer Prüfung muss jeder Hund bilden, welcher durch die
-Gemeinden angezeigt wurde, durch den Veterinärdienst bestimmt wurde
-sowie derjenige, der seine Aggressivität unter Beweis gestellt hat.
-5
-Die Beurteilung des gefährlichen Charakters eines Hundes bildet Gegenstand
-einer Prüfung durch den Veterinärdienst.
-6
-Der Hundehalter, dessen Tier durch den Veterinärdienst für die Prüfung
-bestimmt worden ist, hat die Pflicht, sein Tier der Prüfung unterziehen zu
-lassen.
-7
-Der Veterinärdienst bestimmt, ob das Tier für den Menschen als gefährlich
-qualifiziert werden muss und ob sein Verhalten durch entsprechende
-Ausbildung korrigiert werden kann.
+###### Art. 8 Für das Veterinärwesen zuständiges Departement
 
-455.1
--7Falls ein Hund durch den Veterinärdienst als gefährlich qualifiziert wird,
-muss er ausserhalb der Privatsphäre an der Leine geführt werden und einen
-Maulkorb tragen.
-9
-Falls das Verhalten des Hundes durch den Veterinärdienst als korrigierbar
-beurteilt wird, muss der Tierhalter sofort die entsprechenden Kurse für
-Hundeausbildung besuchen. Der Veterinärdienst kann noch weitere
-Massnahmen anordnen.
-10
-Falls das Verhalten des Hundes als nicht mehr korrigierbar beurteilt wird,
-verfügt der Veterinärdienst die Tötung des Hundes.
-11
-Alle Prüfungskosten sowie die weiteren Kosten, die im Rahmen des
-Vollzugs dieser Bestimmung entstehen, gehen zu Lasten des Tierhalters.
-8
+<sup>1</sup> In Anwendung von Artikel 38 TSchG kann das Departement Organisationen und Firmen für den Vollzug der Tierschutzgesetzgebung beiziehen, wobei es die ihnen übertragenen Aufgaben und Befugnisse in einem Leistungsauftrag umschreibt, sofern die diesbezüglichen eidgenössischen oder kantonalen gesetzlichen Anforderungen eingehalten werden.
 
-Art. 24c Offizielle Tierheime
-1
-Der Veterinärdienst kann mit offiziell bezeichneten Tierheimen für Haustiere
-zusammenarbeiten, um die Übernahme von verlorenen, herrenlosen oder
-durch die zuständige Behörde beschlagnahmten Haustiere sicherzustellen.
-Diese werden als offizielle Tierheime bezeichnet.
-2
-Die offiziellen Tierheime stellen dem Veterinärdienst und den Organen
-gemäss Artikel 11 für die Platzierung der Haustiere eine entsprechende
-Unterbringungsmöglichkeit zur Verfügung. Es muss das Wohl des Tieres
-während der gesamten Dauer seiner Platzierung, wie dies im Leistungsvertrag
-vorgesehen ist, gewährleisten.
-3
-Die offiziellen Tierheime haben die Pflicht, alle durch die zuständigen
-Behörden beschlagnahmten Hunde aufzunehmen. Nach 45 Tagen
-Beherbergung werden die Hunde in die alleinige Verantwortung der
-Tierheime übergeben. Diese Kosten tragen die Tierheime.
-4
-Die Modalitäten der Zusammenarbeit zwischen den offiziellen Tierheimen
-und dem Veterinärdienst werden in einem Leistungsvertrag festgelegt.
-5
-Die Beherbergungskosten für die Hunde fallen zu Lasten des
-Tiereigentümers an.
-Art. 24d Leistungsvertrag
-Der Leistungsvertrag zwischen den Tierheimen für Haustiere und dem
-Veterinärdienst, welcher die Modalitäten der Zusammenarbeit regelt, muss im
-Minimum folgende Angaben aufweisen:
-a) die gesetzliche Grundlage;
-b) die Rechte und Pflichten der Parteien;
-c) die Modalitäten der Finanzierung;
-d) die Verteilung der Kosten;
-e) das Inkrafttreten und die Bedingungen für die Vertragsauflösung;
-f) den Gerichtsstand.
-Art. 24e Kontaktstelle
-Der Staatsrat kann ein Kontaktorgan ernennen, welches beauftragt ist, die
-Auskunft zu allen geforderten Informationen bezüglich der richtigen
-Tierhaltung sicherzustellen, welche von jedermann in Anspruch genommen
-werden kann.
+###### Art. 9 Kantonales Veterinäramt
 
-455.1
--8-
+<sup>1</sup> Das kantonale Veterinäramt ist das Vollzugsorgan der Tierschutzgesetzgebung, sofern die eidgenössische oder kantonale Gesetzgebung diese Zuständigkeit nicht anderen Organen zuweist.
 
-9. Abschnitt:
+<sup>2</sup> Es ist die für den Tierschutz zuständige kantonale Fachstelle im Sinne von Artikel 33 TSchG und Artikel 210 TSchV.
 
-Schlussbestimmungen
+<sup>3</sup> Das kantonale Veterinäramt ist insbesondere zuständig für:
 
-Art. 25
-Aufgehoben
-Art. 26
-Gebühren
-1
-Die Vollzugsorgane erheben für die Bewilligungen und andere Verfügungen
-sowie für die Durchführung der vorgeschriebenen Kontrollen eine
-entsprechende Gebühr.
-2
-Der Staatsrat legt die Gebühren in einem Beschluss fest, welche für das
-gesamte Kantonsgebiet einheitlich sind.
-Art. 26a 2 Finanzierung
-Alle Kosten, welche in Anwendung des vorliegenden Gesetzes entstehen,
-namentlich für die Einrichtungen zur Sicherstellung der Hygiene auf
-öffentlichen Plätzen, die Experten, die Expertisen usw. werden auf
-kommunaler Ebene durch die Einnahmen der Hundesteuer gedeckt.
-Art. 27
-Zutrittsrecht zu den Einrichtungen
-1
-Die Mitarbeiter des Veterinärdienstes haben Zutritt zu den Räumen,
-Einrichtungen, Fahrzeugen, Gegenständen und Tieren; dabei haben sie die
-Eigenschaft von Beamten der gerichtlichen Polizei.
-2
-Falls diesen der Zutritt zu den Einrichtungen verweigert wird, können sie die
-Unterstützung der Polizei anfordern.
-Art. 27a Verwaltungsmassnahmen
-1
-Der Veterinärdienst ergreift alle erforderlichen und geeigneten Massnahmen,
-um die Einhaltung der Tierschutzvorschriften sicherzustellen.
-2
-Vor der Ergreifung jeder Massnahme muss dem Tierhalter eine eingehende
-Erläuterung über die artgerechte Tierhaltung und die vorzunehmenden
-Anpassungen abgegeben werden.
-3
-In Fällen schwerer Misshandlung von Tieren kann der Veterinärdienst sofort
-die notwendigen Massnahmen ergreifen, ohne vorgängig dem Tierhalter das
-rechtliche Gehör zu gewähren.
-4
-Jeder Hund, welcher einen Menschen angegriffen hat, wird zwecks Prüfung
-durch den Veterinärdienst beschlagnahmt.
-5
-Es können namentlich folgende Massnahmen ergriffen werden:
-a) die obligatorische Anbindung an eine Leine;
-b) das Tragen eines Maulkorbs;
-c) die Beschlagnahmung;
-d) die Tötung des Tieres.
-6
-Für eine erneuerbare Dauer von drei Jahren können die Gemeinden jeder
-Person, welche sich trotz der offiziellen Verwarnung nicht an die
-Gesetzesvorschriften gehalten hat, die Hundehaltung verbieten. Die Kosten
-des Tierheims oder der Platzierung des Hundes gehen zu Lasten des
-Tierhalters.
+- a) die Entgegennahme der in der Gesetzgebung vorgesehenen Meldungen;
+- b) die durch die Tierschutzgesetzgebung verlangten Kontrollen;
+- c) das Ergreifen der erforderlichen und geeigneten Verwaltungsmassnahmen, um die Einhaltung der Tierschutzbestimmungen sicherzustellen;
+- d) die Erteilung der in der Tierschutzgesetzgebung vorgesehenen Bewilligungen, sofern kein anderes Organ bezeichnet wird;
+- e) das Aussprechen von Tierhalteverboten im Sinne von Artikel 23 TSchG;
+- f) die Zusammenarbeit mit der kantonalen Kommission für Tierversuche im Sinne der Artikel 12 und 18 TSchG;
+- g) die Übermittlung der vom Bundesrecht geforderten Daten betreffend Tierversuche an die zuständigen Bundesbehörden;
+- h) das Anordnen der Aus- und Weiterbildungsmassnahmen gemäss Artikel 191 TSchV;
+- i) die Anerkennung der Ausbildung, der Weiterbildung und der Fortbildung gemäss Artikel 199 Absätze 3 und 4 TSchV;
+- j) den Entscheid über die Zulässigkeit belasteter Linien und Stämme gemäss Artikel 127 TSchV;
+- k) die Eingabe der Bewilligungen und Ergebnisse der amtlichen Kontrollen in das zentrale Informationssystem gemäss Artikel 209 Absatz 2 TSchV.
 
-455.1
--9Art. 28
-Strafbestimmungen
-1
-Die Zuwiderhandlungen gegen die Bestimmungen der eidgenössischen
-Tierschutzgesetzgebung werden gemäss ihrer Artikel 27ff bestraft.
-2
-Alle Übertretungen gegen die Vorschriften dieses Gesetzes können mit einer
-Busse bis zu 50'000 Franken bestraft werden.
-Art. 29
-Zuständige Behörden
-1
-Die Verfolgung und Beurteilung von Tierquälerei obliegt dem
-Strafuntersuchungsrichter. Das Verfahren richtet sich nach der
-Strafprozessordnung.
-2
-Der Veterinärdienst ist die zuständige kantonale Behörde für die Anwendung
-von Verwaltungsmassnahmen im Sinne des Bundesgesetzes über den
-Tierschutz.
-3
-Die Rechtsverletzungen, deren Ahndung in die Vollzugskompetenz der
-Gemeinde fällt, werden gestützt auf die Polizeireglemente der Gemeinden
-bestraft.
-Art. 30
-Einsprache und Beschwerde
-1
-Gegen Verfügungen des Veterinärdienstes kann gemäss den Artikeln 34a ff
-des Gesetzes vom 6. Oktober 1976 über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege Einsprache erhoben werden.
-2
-Gegen die Einspracheentscheide kann Beschwerde beim Staatsrat eingereicht
-werden.
-Art. 30a Mitteilung
-Die Strafverfügungen, die Strafurteile und die Einstellungsverfügungen über
-Widerhandlungen gegen die Vorschriften der Tierschutzgesetzgebung sind
-dem kantonalen Veterinärdienst, dem Bundesamt für Veterinärwesen und der
-Bundesanwaltschaft mitzuteilen.
-Art. 30b Übergangsbestimmung
-Alle Hunde müssen spätestens ein Jahr nach Inkrafttreten dieses Gesetzes mit
-einem elektronischen Chip versehen sein.
-Art. 31
-Aufgehoben
-Art. 32
-Aufhebung
-Das Gesetz vom 24. November 1890 betreffend den Tierschutz, sowie Artikel
-30 der kantonalen Vollziehungsverordnung vom 11. Juni 1969 zum
-Bundesgesetz vom 1. Juli 1966 über die Bekämpfung von Tierseuchen und
-zur Verordnung vom 15. Dezember 1967 werden aufgehoben.
-Art. 33
-Inkrafttreten
-Das vorliegende Gesetz ist dem Bundesrat zur Genehmigung zu unterbreiten.
-Es wird nicht der Volksabstimmung unterbreitet. Es tritt mit der
-Veröffentlichung im Amtsblatt in Kraft.
+<sup>4</sup> Das kantonale Veterinäramt stellt auf Gesuch hin oder bei Bedarf die Ausbildung, die Weiterbildung und die Fortbildung der Personen, die für den Vollzug des vorliegenden Gesetzes in den Gemeinden zuständig sind, sicher.
 
-455.1
-- 10 So angenommen in zweiter Lesung, im Grossen Rate zu Sitten, den
-14. November 1984.
-Der Präsident des Grossen Rates: R. Gertschen
-Die Schriftführer: P. Amherd, A. Burrin
-Vom Bundesrat genehmigt am 11. Februar 1985 und vom Eidgenössischen
-Volkswirtschaftsdepartement am 10. Juni 2003
-Titel und Änderungen
-Änderung vom 6.12.2002 (Art. 1 bis 31)
-2
-Fassung gemäss Ziff. II/8 des Gesetzes über
-die zweite Etappe der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung
-zwischen Bund, Kanton und Gemeinden vom
-15.09.2011
+###### Art. 10 Kantonstierarzt
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>1</sup> Der Kantonstierarzt ist dafür zuständig, die in der eidgenössischen und in der kantonalen Gesetzgebung vorgesehenen Tierschutzmassnahmen umzusetzen und anzuordnen.
 
-Veröffentlichung
-GS/VS 1985, 50
-Abl. Nr. 4/2003
-Abl. Nr. 38/2011
+<sup>2</sup> Er leitet das kantonale Veterinäramt.
 
-Inkrafftreten
-1.03.1985
-1.01.2004
-1.01.2012
+###### Art. 11 Dienststelle für Jagd, Fischerei und Wildtiere
+
+<sup>1</sup> Die Dienststelle für Jagd, Fischerei und Wildtiere ist für die Anwendung der Vorschriften der eidgenössischen Tierschutzgesetzgebung in Sachen Ausbildung der Jagdhunde zuständig.
+
+<sup>2</sup> Sie überwacht die durch die Jagdgesetzgebung geregelte Haltung geschützter Tiere.
+
+###### Art. 12 Amtliche Tierärzte
+
+<sup>1</sup> Das kantonale Veterinäramt erstellt das Pflichtenheft der amtlichen Tierärzte.
+
+###### Art. 13 Praktizierende Tierärzte
+
+<sup>1</sup> Die praktizierenden Tierärzte sind gehalten, die Aufgaben anzunehmen, die ihnen der Kantonstierarzt im Rahmen der Anwendung der Tierschutzmassnahmen überträgt.
+
+###### Art. 14 Amtliche Fachassistenten Fleisch
+
+<sup>1</sup> Die amtlichen Fachassistenten Fleisch sind für den Vollzug der Tierschutzgesetzgebung in den Schlachtbetrieben zuständig.
+
+<sup>2</sup> Sie überprüfen insbesondere den Transport und den Zustand der Tiere bei der Anlieferung und überwachen das Ausladen, die Haltung, das Treiben, die Betäubung und das Entbluten der Tiere.
+
+###### Art. 15 Gemeinden
+
+<sup>1</sup> Die Gemeinden sind beim Vollzug der Tierschutzgesetzgebung zur Mitarbeit verpflichtet.
+
+<sup>2</sup> Die Gemeinden sind die zuständige Behörde in Sachen entlaufene Tiere, gemäss Artikel 720a des Schweizerischen Zivilgesetzbuches.
+
+<sup>3</sup> Die Gemeinden treffen die Sofortmassnahmen, die in Sachen Tierschutzgesetzgebung und in Sachen öffentliche Sicherheit im Zusammenhang mit der Tierhaltung notwendig sind.
+
+<sup>4</sup> Bei Baubewilligungsverfahren für Neu- und Umbauten von Unterkünften für Tiere muss der Gemeinderat die Vormeinung der Fachstellen des Kantons, namentlich des Veterinäramts, der Dienststelle für Landwirtschaft und der Dienststelle für Umweltschutz einholen und sich daran halten. Die Bewilligungen und Verfahren gemäss der Spezialgesetzgebung bleiben vorbehalten.
+
+<sup>5</sup> Die Gemeinden erfüllen die Aufgaben in den Bereichen Hundehaltung, gefährliche Hunde und Wildtiere, wie sie im vorliegenden Gesetz vorgesehen sind.
+
+<sup>6</sup> Sie erfüllen die im Reglement betreffend die Erhebung der Hundesteuer vorgesehenen Aufgaben.
+
+<sup>7</sup> Neben den Einnahmen aus der Hundesteuer haben die Gemeinden für ihre Mitarbeit kein Anrecht auf eine Entschädigung.
+
+<sup>8</sup> Sie sind befugt, mit offiziellen Tierheimen oder mit Tierpensionen in Sachen Unterbringung und Platzierung von Tieren Vereinbarungen abzuschliessen.
+
+###### Art. 16 Polizei
+
+<sup>1</sup> Die Aufsichts-, Vollzugs- und Strafbehörden können die Hilfe der Kantonspolizei, der Gemeindepolizeien und der interkommunalen Polizeien in Anspruch nehmen.
+
+<sup>2</sup> Die Polizei wirkt dabei mit, mutmassliche Widerhandlungen gegen die Tierschutzgesetzgebung abzuklären.
+
+<sup>3</sup> Sie überwacht den Tiertransport.
+
+<sup>4</sup> Die Polizei und die anderen Vollzugsorgane müssen ihre Tätigkeiten so koordinieren, dass der Tierschutz gewährleistet ist und die nützlichen Elemente für gerichtspolizeiliche Ermittlungen beschlagnahmt sind.
+
+<sup>5</sup> Diese Mitarbeit wird nicht entschädigt.
+
+## 2.3 Kantonale Kommission für Tierversuche
+
+###### Art. 17 Kantonale Kommission für Tierversuche - Aufgaben
+
+<sup>1</sup> Der Staatsrat ernennt eine kantonale Kommission für Tierversuche oder beauftragt eine interkantonale Kommission mit diesen Aufgaben. Das Mandat kann erneuert werden.
+
+<sup>2</sup> Die kantonale oder interkantonale Kommission übt die Aufgaben aus, die ihr durch die Tierschutzgesetzgebung übertragen werden. Sie gibt insbesondere eine Vormeinung zu den Gesuchen für Tierversuche ab und kontrolliert die zugelassenen Versuchstierhaltungen sowie die Versuchsdurchführung. Die Kommission schlägt dem kantonalen Veterinäramt die nötigen Verfügungen und Massnahmen vor.
+
+<sup>3</sup> Die Kommission legt dem kantonalen Veterinäramt jährlich einen Tätigkeitsbericht vor.
+
+###### Art. 18 Kantonale Kommission für Tierversuche - Zusammensetzung
+
+<sup>1</sup> Wird eine kantonale Kommission ernannt, zählt diese höchstens zwölf Mitglieder, darunter mindestens:
+
+- a) ein Vertreter einer Tierschutzorganisation;
+- b) ein Arzt;
+- c) ein Tierarzt;
+- d) ein Pharmazeut;
+- e) ein Biologe;
+- f) ein Ethologe;
+- g) ein Wissenschaftler aus dem Hochschulbereich oder der Industrie, der Tierversuche durchführt.
+
+<sup>2</sup> Der Kantonstierarzt kann an den Sitzungen mit beratender Stimme teilnehmen.
+
+## 2.4 Koordinationsorgan
+
+###### Art. 19 Kantonales Veterinäramt - Koordination und Delegierung
+
+<sup>1</sup> Das kantonale Veterinäramt koordiniert die Tätigkeiten der verschiedenen Vollzugsorgane und informiert sie in tierschutzbezüglichen Fragen. Es gibt die nötigen Anweisungen.
+
+<sup>2</sup> Es kann für Vollzugs- und Kontrollaufgaben beglaubigte Personen oder Organisationen sowie andere Behörden beiziehen, insbesondere die Organe der Tierseuchenpolizei, die Organe der Fleisch- und der Lebensmittelkontrolle sowie die Mitarbeiter der kantonalen Dienststelle für Jagd, Fischerei und Wildtiere.
+
+<sup>3</sup> Es ist befugt, mit offiziellen Tierheimen oder mit Tierpensionen in Sachen Unterbringung und Platzierung von Tieren Vereinbarungen abzuschliessen. Gegebenenfalls kann es auch geeignete Personen oder Organisationen beiziehen.
+
+<sup>4</sup> In spezifischen Bereichen kann es Experten beauftragen.
+
+## 2.5 Mitarbeit der Tierhalter
+
+###### Art. 20 Verpflichtung der Tierhalter zur Mitarbeit
+
+<sup>1</sup> Sofern der Vollzug der Tierschutzgesetzgebung es verlangt, müssen die Tierhalter den Aufsichts- und Vollzugsorganen:
+
+- a) die verlangten Auskünfte erteilen;
+- b) den Zutritt zu Einrichtungen für die Tierhaltung, den Tiertransport und die Versuchstierhaltung gewähren;
+- c) die Einsichtnahme in die Dokumente, die gemäss der Tierschutzgesetzgebung zu führen sind, erlauben;
+- d) die Untersuchung der Tiere erlauben.
+
+###### Art. 21 Zutrittsrecht
+
+<sup>1</sup> Die mit dem Vollzug des vorliegenden Gesetzes beauftragten Behörden haben Zutritt zu den Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren; dabei haben sie die Eigenschaft der Organe der gerichtlichen Polizei.
+
+<sup>2</sup> Falls ihnen der Zutritt verweigert wird, können sie die Unterstützung der Polizei anfordern.
+
+# 3 Besondere Vollzugsbestimmungen
+
+###### Art. 22 Kantonale Vollzugsbestimmungen
+
+<sup>1</sup> Die Tierhaltung, die Tierzucht, die gewerbsmässigen Tätigkeiten mit Tieren und Tierprodukten, die Tierversuche, die gentechnischen Veränderungen, die Tiertransporte, das Töten und Schlachten von Tieren sowie die Aus-, Weiter- und Fortbildung in der Tierhaltung werden grundsätzlich durch die Bundesgesetzgebung geregelt.
+
+<sup>2</sup> Das vorliegende Gesetz enthält zusätzliche Vollzugsbestimmungen. Bei Bedarf kann der Staatsrat andere Vollzugsbestimmungen erlassen oder diese Kompetenz an das kantonale Veterinäramt delegieren, sofern die Bundesgesetzgebung nicht abschliessend ist.
+
+###### Art. 23 Verwaltungsmassnahmen bezüglich Tierschutz
+
+<sup>1</sup> Das kantonale Veterinäramt schreitet unverzüglich ein, wenn es feststellt, dass schwere Widerhandlungen gegen die Tierschutzgesetzgebung begangen wurden, dass Tiere vernachlässigt oder unter völlig ungeeigneten Bedingungen gehalten werden.
+
+<sup>2</sup> Es ergreift alle erforderlichen und geeigneten Massnahmen, um die Einhaltung der Tierschutzbestimmungen sicherzustellen. Es kann insbesondere:
+
+- a) alle Massnahmen anordnen, um tiergerechte Haltungsbedingungen zu gewährleisten;
+- b) die Tiere vorsorglich oder endgültig beschlagnahmen und sie auf Kosten des Halters an einem geeigneten Ort unterbringen;
+- c) die Tiere verkaufen lassen;
+- d) die Tötung oder Schlachtung anordnen;
+- e) gemäss Artikel 23 TSchG das Halten, den Handel und die Zucht von Tieren oder die berufsmässige Beschäftigung mit Tieren auf bestimmte oder unbestimmte Zeit ganz oder teilweise verbieten.
+
+<sup>3</sup> Hierzu kann es die Polizeiorgane beiziehen.
+
+<sup>4</sup> Vor dem Ergreifen jeder Verwaltungsmassnahme muss der Tierhalter eingehend über die artgerechte Tierhaltung und die Massnahmen, die er treffen muss, damit die Haltung tierschutzkonform wird, informiert werden.
+
+<sup>5</sup> In Fällen schwerer Misshandlung von Tieren kann das Veterinäramt sofort die notwendigen Massnahmen ergreifen, ohne vorgängig den Tierhalter angehört zu haben.
+
+###### Art. 24 Offizielle Tierheime - Aufgaben
+
+<sup>1</sup> Das kantonale Veterinäramt bezeichnet die offiziellen Tierheime.
+
+<sup>2</sup> Die offiziellen Tierheime müssen mit dem kantonalen Veterinäramt und den Gemeinden zusammenarbeiten, um die Betreuung der von der zuständigen Behörde beschlagnahmten Heimtiere zu gewährleisten.
+
+<sup>3</sup> Die offiziellen Tierheime müssen dem Veterinäramt und den Organen, die gemäss Artikel 19 mit diesem zusammenarbeiten, für die Heimtiere geeignete Unterbringungsmöglichkeiten zur Verfügung stellen. Sie müssen gemäss den im Leistungsvertrag vorgesehenen Modalitäten das Wohl des Tieres während der gesamten Dauer seiner Unterbringung gewährleisten.
+
+<sup>4</sup> Die offiziellen Tierheime sind verpflichtet, alle von den zuständigen Behörden gebrachten Heimtiere aufzunehmen. Handelt es sich um entlaufene Tiere, kommen die im Zivilgesetzbuch vorgesehenen Fristen zur Anwendung. Nach dieser Frist werden die Tiere in die alleinige Verantwortung des betroffenen Tierheims übergeben. Diese Kosten trägt das Tierheim.
+
+<sup>5</sup> Sie sind verpflichtet, das aufgenommene Tier unverzüglich bei der vom Kanton gewählten Datenbank für gefundene Tiere zu melden.
+
+###### Art. 25 Offizielle Tierheime - Leistungsvertrag
+
+<sup>1</sup> Die Einzelheiten der Zusammenarbeit zwischen den Vollzugsbehörden und den offiziellen Tierheimen werden in einem Leistungsvertrag geregelt, der mindestens die folgenden Angaben enthalten muss:
+
+- a) Rechtsgrundlagen;
+- b) Rechte und Pflichten der jeweiligen Parteien;
+- c) Beschreibung des Mandats;
+- d) Finanzierungsmodalitäten;
+- e) Kostenaufteilung;
+- f) Inkrafttreten und Bedingungen für die Vertragsauflösung;
+- g) Gerichtsstand.
+
+###### Art. 26 Wettbewerbe und sportliche Wettkämpfe mit Tieren
+
+<sup>1</sup> Jeder Wettbewerb oder sportliche Wettkampf mit Tieren muss mindestens 20 Tage vor seiner Durchführung dem kantonalen Veterinäramt gemeldet werden.
+
+<sup>2</sup> Es kann die Veranstaltungen bewilligungspflichtig machen, Auflagen erlassen sowie die Zahl und die Dauer der Veranstaltungen begrenzen.
+
+<sup>3</sup> Es kann stichprobenweise Kontrollen durchführen.
+
+<sup>4</sup> Es kann die Veranstalter von Wettbewerben und sportlichen Wettkämpfen dazu verpflichten, bei den Tieren Dopingkontrollen durchzuführen, oder beim nationalen Sportverband beantragen, dass solche Kontrollen durchgeführt werden. Die Kosten gehen zulasten des Veranstalters.
+
+<sup>5</sup> Für Jagdhundeprüfungen braucht es eine Bewilligung der für die Jagd zuständigen Dienststelle zu den Bedingungen der diesbezüglichen Gesetzgebung.
+
+###### Art. 27 Ausstellungen und Werbung mit Tieren
+
+<sup>1</sup> Ausstellungen und Werbung mit Tieren unterliegen einer Bewilligung durch das kantonale Veterinäramt.
+
+<sup>2</sup> Das Gesuch muss mindestens 20 Tage vor Beginn der Ausstellung oder Veranstaltung gestellt werden.
+
+# 4 Hunde
+
+###### Art. 28 Bundesgesetzgebung
+
+<sup>1</sup> Die Anforderungen bei der Hundehaltung, die Ausbildung der Hundehalter, der Einsatz von Hunden als Nutzhunde, Begleithunde oder Hunde für Tierversuche, der nötige Sozialkontakt, die Bewegung, die Unterkunft, die Böden, der Umgang mit Hunden, die Ausbildung im Schutzdienst, die Ausbildung von Jagdhunden, die Verwendung von Hilfsmitteln und Geräten, die Verantwortung der Personen, die Hunde halten oder ausbilden oder jeder anderen Person, die eine gewerbsmässige Tätigkeit im Zusammenhang mit Hunden ausübt, sowie die Meldung von Vorfällen werden grundsätzlich durch die Bundesgesetzgebung geregelt.
+
+<sup>2</sup> Das vorliegende Gesetz enthält zusätzliche Vollzugsbestimmungen. Bei Bedarf kann der Staatsrat andere Vollzugsbestimmungen erlassen oder diese Kompetenz an das kantonale Veterinäramt delegieren, sofern die Bundesgesetzgebung nicht abschliessend ist.
+
+## 4.1 Pflichten des Halters
+
+###### Art. 29 Identifizierung der Hunde
+
+<sup>1</sup> Jeder Hund, der älter als drei Monate ist, muss mit einem elektronischen Chip versehen werden. Andernfalls kann er von der Polizei beschlagnahmt werden.
+
+<sup>2</sup> Sämtliche Kosten im Zusammenhang mit dem elektronischen Chip gehen zulasten des Tierhalters.
+
+###### Art. 30 Leinenpflicht
+
+<sup>1</sup> Unter Vorbehalt gegenteiliger Gesetzesgrundlagen und Verfügungen der Gemeinden müssen Hunde an der Leine geführt werden:
+
+- a) innerorts;
+- b) in der Umgebung von Schulen;
+- c) auf öffentlichen Spiel- und Sportanlagen;
+- d) in öffentlichen Verkehrsmitteln, an Bahnhöfen und Haltestellen;
+- e) an stark frequentierten öffentlichen Orten;
+- f) in der unmittelbaren Umgebung von stark befahrenen oder schlecht übersichtlichen Strassen;
+- g) in der Nähe von Nutztieren;
+- h) an anderen Orten, an denen eine Leinenpflicht signalisiert ist.
+
+<sup>2</sup> Überall sonst müssen Hunde unter Kontrolle gehalten werden. Es ist namentlich verboten, Hunde im öffentlichen Raum und auf bewirtschafteten Landwirtschaftsflächen unbeaufsichtigt laufen zu lassen. Nutzhunde im Sinne von Artikel 69 TSchV werden ihrem Verwendungszweck entsprechend eingesetzt.
+
+<sup>3</sup> Die Nachbargemeinden koordinieren ihre Vorschriften bezüglich Leinenpflicht in interkommunalen Erholungsgebieten.
+
+<sup>4</sup> Treibhunde, Herdenschutzhunde und Jagdhunde unterstehen während ihres Einsatzes nicht der Leinenpflicht. Als Herdenschutzhunde gelten nur Hunde, die als solche in der zentralen Datenbank eingetragen sind.
+
+###### Art. 31 Haftpflichtversicherung
+
+<sup>1</sup> Der Hundehalter haften für Schäden, die sein Hund verursacht.
+
+<sup>2</sup> Er muss für seinen Hund eine Haftpflichtversicherung haben. Die Gemeinden kontrollieren die Einhaltung der Versicherungspflicht.
+
+###### Art. 32 Hundekot
+
+<sup>1</sup> Der Hundehalter ist verpflichtet, den Kot seines Hundes auf öffentlichem Grund einzusammeln und muss über das hierfür notwendige Material verfügen.
+
+<sup>2</sup> Die Gemeinden stellen die notwendigen Vorrichtungen zum Einsammeln und zur Entsorgung des Hundekots auf.
+
+## 4.2 Aufgaben der Gemeinden und des Kantons
+
+###### Art. 33 Für Hunde verbotene Orte
+
+<sup>1</sup> Die Gemeinden können Orte bestimmen, an denen Hunde verboten sind.
+
+###### Art. 34 Einhaltung der Hygienebestimmungen
+
+<sup>1</sup> Die Gemeinden kontrollieren auf dem öffentlichen Gebiet die Einhaltung der Hygienebestimmungen betreffend Hundehaltung und bestrafen die Verletzung dieser Bestimmungen als Widerhandlung.
+
+###### Art. 35 Streunende und entlaufene Hunde
+
+<sup>1</sup> Ein streunender oder entlaufener Hund wird von der Gemeinde übernommen. Er ist seinem Halter zurückzugeben.
+
+<sup>2</sup> Kann der Halter nicht innert vernünftiger Frist gefunden werden, wird der Hund in ein offizielles Tierheim gebracht.
+
+<sup>3</sup> Die Betreuungskosten bis zur Unterbringung im offiziellen Tierheim gehen zulasten der Gemeinde. Wird der Halter gefunden, hat er alle Kosten zu übernehmen.
+
+###### Art. 36 Ausbildung von Jagdhunden
+
+<sup>1</sup> Die Dienststelle für Jagd, Fischerei und Wildtiere bewilligt die für die Ausbildung und Prüfung von Bodenhunden bestimmten Kunstbaue sowie das Anlegen von Schwarzwildgattern, die für die Ausbildung von Hunden verwendet werden, die zur Jagd auf diese Tierart ermächtigt sind. Die Bewilligungen, die bei den für das Bauwesen oder die Raumplanung zuständigen Behörden einzuholen sind, bleiben vorbehalten.
+
+<sup>2</sup> Jede Veranstaltung, bei der Bodenhunde am Bau abgerichtet oder geprüft werden, ist der Dienststelle für Jagd, Fischerei und Wildtiere mindestens 20 Tage vor dem Beginn der Veranstaltung zu melden. Diese achtet darauf, dass die Veranstaltungen einer ständigen Kontrolle unterliegen.
+
+<sup>3</sup> Sie kann die Zahl der Kunstbaue und Veranstaltungen begrenzen.
+
+## 4.3 Gefährliche oder verhaltensauffällige Hunde
+
+###### Art. 37 Gefährliche Hunde
+
+<sup>1</sup> Gefährliche Hunde werden in zwei Kategorien eingeteilt:
+
+- a) potenziell gefährliche Hunde;
+- b) verbotene Hunde.
+
+<sup>2</sup> Der Staatsrat erlässt eine Liste von potenziell gefährlichen Hunderassen und deren Kreuzungen.
+
+<sup>3</sup> Die potenziell gefährlichen Hunde müssen ausserhalb des Privatbereichs immer an der Leine geführt werden und einen Maulkorb oder einen Beissschutz tragen, der Bisse in jeder Situation verhindert oder abschwächt.
+
+<sup>4</sup> Der Staatsrat kann eine Liste von Hunderassen und ihrer Kreuzungen erlassen, deren Haltung im Wallis verboten ist.
+
+###### Art. 38 Verhaltensauffällige Hunde - Obligatorische Meldung und Prüfung
+
+<sup>1</sup> Die Tierärzte, Ärzte, Tierheim- oder Tierpensionsverantwortlichen, Hundeausbildner und Vollzugsbehörden sind verpflichtet, dem kantonalen Veterinäramt Folgendes zu melden:
+
+- a) jeden Vorfall, bei dem ein Hund einen Menschen verletzt oder ein anderes Tier erheblich verletzt hat;
+- b) jeden Hund, der ein übermässiges Aggressionsverhalten zeigt;
+- c) jeden Hundehalter, der nicht eine sichere und verantwortungsbewusste Haltung zu gewährleisten scheint.
+
+<sup>2</sup> Der Hundehalter muss ebenfalls jeden Vorfall melden, bei dem sein eigener Hund einen Menschen verletzt oder ein anderes Tier erheblich verletzt hat.
+
+<sup>3</sup> Nach Eingang einer Meldung über einen verhaltensauffälligen Hund erstellt das kantonale Veterinäramt das Dossier und beurteilt die Gefährlichkeit des Hundes. Es kann Experten beiziehen.
+
+<sup>4</sup> Der Halter, dessen Hund vom kantonalen Veterinäramt für eine Prüfung bestimmt worden ist, hat die Pflicht, seinen Hund der Prüfung unterziehen zu lassen.
+
+<sup>5</sup> Nach Abschluss des Verfahrens entscheidet das kantonale Veterinäramt und trifft gegebenenfalls die nötigen und geeigneten Massnahmen.
+
+<sup>6</sup> Im Falle eines Wohnsitzwechsels des Hundehalters hat die Gemeinde die Pflicht, der neuen Wohnsitzgemeinde jede Information über Hunde mitzuteilen, die ein Problem für die öffentliche Sicherheit darstellen, namentlich solche, die einen Menschen angegriffen haben.
+
+###### Art. 39 Verhaltensauffällige Hunde - Massnahmen
+
+<sup>1</sup> Die Gemeinden oder die Polizeiorgane treffen die nötigen Sofortmassnahmen, wenn ein Hund einen Menschen angegriffen hat, oder wenn das Tier eine ausgeprägte Gefahr für die öffentliche Sicherheit darstellt, insbesondere die vorübergehende Beschlagnahme und das Verbringen in ein offizielles Tierheim.
+
+<sup>2</sup> Wenn ein Hund übermässiges Aggressionsverhalten zeigt, können insbesondere folgende Massnahmen ergriffen werden:
+
+- a) Prüfung des Hundes auf Verhaltensstörungen;
+- b) Pflicht des Hundehalters zum Besuch eines Kurses mit oder ohne seinen Hund; das kantonale Veterinäramt bestimmt ebenfalls das von Seiten des Hundeausbildners verlangte Ausbildungsniveau;
+- c) Verpflichtung, den Hund an der Leine zu führen;
+- d) Verpflichtung, dem Hund einen Maulkorb oder einen Beissschutz anzulegen, der Bisse in jeder Situation verhindert oder abschwächt;
+- e) vorübergehendes Verbringen des Hundes in ein Hundeheim oder in eine andere geeignete Tierhaltung;
+- f) Begrenzung der Anzahl Hunde in einer Tierhaltung oder für einen Tierhalter;
+- g) Haltungs- oder Zuchtverbot;
+- h) Anordnung der Kastration oder Sterilisation des Hundes;
+- i) vorübergehende oder definitive Beschlagnahme des Hundes;
+- j) Anordnung der Einschläferung des Hundes, wenn sein Verhalten als unkorrigierbar beurteilt wird.
+
+<sup>3</sup> Alle Prüfungskosten sowie die anderen Kosten, die im Rahmen des Vollzugs der vorliegenden Bestimmung entstehen, gehen zulasten des Tierhalters.
+
+<sup>4</sup> Für eine maximale Dauer von drei Jahren, die erneuerbar ist, können die Gemeinden jeder Person, die sich trotz einer offiziellen Verwarnung nicht an die Gesetzesvorschriften gehalten hat, die Hundehaltung verbieten. Die Kosten des Tierheims oder der Platzierung des Hundes gehen zulasten des Tierhalters.
+
+###### Art. 40 Prävention
+
+<sup>1</sup> Das kantonale Veterinäramt fördert in Zusammenarbeit mit dem für die Erziehung zuständigen Departement oder anderen öffentlichen oder privaten Organen die Prävention von Vorfällen mit Hunden.
+
+# 5 Finanzierung
+
+###### Art. 41 Kosten
+
+<sup>1</sup> Wer gemäss der Tierschutzgesetzgebung eine Behörde zum Handeln veranlasst, muss gemäss Artikel 41 TSchG die diesbezüglichen Kosten tragen.
+
+###### Art. 42 Erhebung der Gebühren
+
+<sup>1</sup> Die kantonalen Vollzugsorgane erheben eine Gebühr im Rahmen der eidgenössischen Tierschutzgesetzgebung.
+
+<sup>2</sup> Eine Gebühr wird erhoben für:
+
+- a) Bewilligungen und Verfügungen;
+- b) Kontrollen, die zu Beanstandungen geführt haben;
+- c) besondere Dienstleistungen, die einen Aufwand verursacht haben, der über die übliche Amtstätigkeit hinausgeht.
+
+###### Art. 43 Höhe der Gebühren
+
+<sup>1</sup> Die Höhe der einzuziehenden Gebühren wird vom Staatsrat festgelegt, sofern diese nicht vom Bundesrat erlassen wird, namentlich im Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen.
+
+<sup>2</sup> Die Gebühren sind auf dem gesamten Kantonsgebiet einheitlich.
+
+###### Art. 44 Finanzierung auf kommunaler Ebene
+
+<sup>1</sup> Die durch den Vollzug der Tierschutzgesetzgebung auf kommunaler Ebene verursachten Kosten werden durch die Einnahmen aus der Hundesteuer gedeckt.
+
+<sup>2</sup> Die Erhebung der Hundesteuer ist in der kantonalen Steuergesetzgebung geregelt.
+
+###### Art. 45 Kaution
+
+<sup>1</sup> Das kantonale Veterinäramt kann beim Erteilen einer Bewilligung zur gewerbsmässigen Haltung von Wildtieren oder für den gewerbsmässigen Handel mit Tieren eine Kaution verlangen.
+
+<sup>2</sup> Die Kaution ist in Form einer Bank- oder Versicherungsgarantie zu erbringen.
+
+# 6 Verwaltungsverfahren
+
+###### Art. 46 Verfügungen
+
+<sup>1</sup> Die Verwaltungsmassnahmen und verwaltungsrechtlichen Verfügungen werden von der zuständigen Vollzugsbehörde getroffen.
+
+<sup>2</sup> Die allgemeinen Verfahrensgrundsätze und das Verfahren vor den Verwaltungsbehörden werden im VVRG geregelt.
+
+###### Art. 47 Einsprache- und Beschwerdeverfahren vor den Verwaltungsbehörden
+
+<sup>1</sup> Die Verfügungen können innert 30 Tagen seit ihrer Eröffnung Gegenstand einer Einsprache bei der Behörde, welche die Verfügung ausgesprochen hat, bilden. Der Betroffene wird in der Verfügung auf die Einsprachemöglichkeit hingewiesen.
+
+<sup>2</sup> Die Einspracheentscheide können innert 30 Tagen seit ihrer Eröffnung Gegenstand einer Beschwerde an den Staatsrat bilden.
+
+<sup>3</sup> Das Einsprache- und das Beschwerdeverfahren werden im VVRG geregelt.
+
+###### Art. 48 Beschwerdeverfahren vor Kantonsgericht
+
+<sup>1</sup> Die Entscheide des Staatsrates können innert 30 Tagen seit ihrer Eröffnung Gegenstand einer Verwaltungsgerichtsbeschwerde an das Kantonsgericht bilden.
+
+<sup>2</sup> Das Verfahren richtet sich nach dem VVRG.
+
+###### Art. 49 Spezifische Fristen
+
+<sup>1</sup> Im Fall der Beschlagnahme eines Tieres betragen die Einsprache- und die Beschwerdefrist vor den Verwaltungsbehörden und dem Kantonsgericht 10 Tage, um die Haltungsdauer in einem Hundeheim oder in einem offiziellen Tierheim zu verkürzen.
+
+# 7 Strafbestimmungen
+
+###### Art. 50 Anzeigerecht und -pflicht
+
+<sup>1</sup> Die Mitglieder der mit dem Vollzug der Tierschutzgesetzgebung betrauten Behörden sind gehalten, bei den zuständigen Behörden Strafanzeige zu erstatten, wenn sie bei der Ausübung ihrer Tätigkeit Verstösse feststellen oder ihnen solche gemeldet werden, sofern sie nicht selbst für deren Verfolgung zuständig sind.
+
+<sup>2</sup> In leichten Fällen können sie auf eine Strafanzeige verzichten.
+
+###### Art. 51 Vergehen nach Bundesrecht
+
+<sup>1</sup> Vergehen nach Bundesrecht werden gemäss den Bestimmungen des TSchG bestraft.
+
+<sup>2</sup> Unter Vorbehalt von Artikel 31 Absätze 2 bis 4 TSchG obliegen die Strafverfolgung und -beurteilung den kantonalen Strafbehörden. Die Zuständigkeiten werden im EGStPO geregelt.
+
+<sup>3</sup> Das Verfahren wird in der StPO und im EGStPO geregelt.
+
+###### Art. 52 Übertretungen des Bundesrechts
+
+<sup>1</sup> Übertretungen des Bundesrechts werden gemäss den Bestimmungen des TSchG bestraft.
+
+<sup>2</sup> Die Strafverfolgung und -beurteilung obliegen dem kantonalen Veterinäramt, das in Sachen Übertretungen als zuständige Strafbehörde amtet. Es hat die Befugnisse der Staatsanwaltschaft.
+
+<sup>3</sup> Das Verfahren wird in der StPO und im EGStPO geregelt.
+
+###### Art. 53 Übertretungen des kantonalen Rechts
+
+<sup>1</sup> Jede vorsätzliche oder fahrlässige Widerandlung gegen die kantonalen Ausführungsbestimmungen in Sachen Tierschutz kann mit einer Busse bis zu 20'000 Franken bestraft werden.
+
+<sup>2</sup> Jede vorsätzliche oder fahrlässige Widerhandlung gegen die Verfügungen der Vollzugsbehörden kann mit einer Busse bis zu 20'000 Franken bestraft werden. Die Verfügung ist unter Hinweis auf die in Artikel 28 TSchG und in der vorliegenden Bestimmung vorgesehenen Strafen zu eröffnen.
+
+<sup>3</sup> Die Verfolgung und die Beurteilung in Sachen Widerhandlungen gegen das kantonale Recht obliegen dem kantonalen Veterinäramt.
+
+<sup>4</sup> Das Verfahren ist in den Artikeln 34j und folgenden des VVRG geregelt.
+
+###### Art. 54 Übertretungen des Gemeinderechts
+
+<sup>1</sup> Die Gemeindegesetzgebung kann für Übertretungen des Gemeinderechts Bussen bis zu 10'000 Franken vorsehen.
+
+<sup>2</sup> Die Zuständigkeiten für die Verfolgung und Beurteilung der Übertretungen des Gemeinderechts sind in den Gemeindereglementen geregelt. Mangels gegenteiliger Bestimmungen erkennt das Polizeigericht auf Übertretungen des Gemeinderechts. Für die Untersuchung kann es die Mitarbeit der Polizei anfordern.
+
+<sup>3</sup> Das Verfahren ist in den Artikeln 34j und folgenden des VVRG geregelt.
+
+###### Art. 55 Rechtsmittel
+
+<sup>1</sup> Bei Widerhandlungen und Übertretungen des Bundesrechts werden die Rechtsmittel durch die StPO und das EGStPO geregelt.
+
+<sup>2</sup> Bei Übertretungen des kantonalen Rechts werden die Rechtsmittel durch das VVRG geregelt.
+
+<sup>3</sup> Bei Übertretungen des Gemeinderechts werden die Rechtsmittel durch das VVRG geregelt.
+
+###### Art. 56 Verjährung
+
+<sup>1</sup> Bei Übertretungen des kantonalen Rechts und des Gemeinderechts verjährt die Strafverfolgung nach fünf Jahren.
+
+<sup>2</sup> Die Verjährungsfrist für den Strafvollzug bei Übertretungen beträgt vier Jahre.
+
+# 8 Übergangs- und Schlussbestimmungen
+
+###### Art. 57 Aufhebung geltenden Rechts
+
+<sup>1</sup> Das kantonale Gesetz, welches das eidgenössische Tierschutzgesetz vollzieht, vom 14. November 1984 wird aufgehoben.
+
+###### Art. 58 Übergangsbestimmung
+
+<sup>1</sup> Für laufende Verfahren bleibt das bisherige Recht anwendbar.
+
+###### Art. 59 Inkrafttreten
+
+<sup>1</sup> Die im vorliegenden Gesetz enthaltenen Ausführungsbestimmungen der eidgenössischen Gesetzgebung unterstehen nicht dem fakultativen Referendum. Die Artikel 28 bis 40 des vorliegenden Gesetzes unterstehen dem fakultativen Referendum.
+
+<sup>2</sup> Der Staatsrat wird mit dem Vollzug des vorliegenden Gesetzes beauftragt.
+
+<sup>3</sup> Er legt das Inkrafttreten fest.
+
+CSW BO/Abl. 5/2015, 36/2015
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 19.12.2014 | 01.09.2015 | Erlass | Erstfassung | BO/Abl. 5/2015, 36/2015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 19.12.2014 | 01.09.2015 | Erstfassung | BO/Abl. 5/2015, 36/2015 |
+
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
