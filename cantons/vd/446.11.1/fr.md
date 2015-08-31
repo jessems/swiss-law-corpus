@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "446.11.1"
 title: "RÈGLEMENT concernant le Fonds cantonal des activités culturelles"
 lang: "fr"
-version: "2015-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fb0aabec-92d4-46f8-aed1-098a2d2b4b49/html"
+version: "2015-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/446.11.1?id=dc39a619-bab8-4bed-a04e-c675b62a3ce5"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20114"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 1 avril 2015
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 8 avril 2014 sur la vie culturelle et la création artistique (LVCA)
+vu la loi du 8 avril 2014 sur la vie culturelle et la création artistique (LVCA)[^1]
 
 vu le préavis du Département de la formation, de la jeunesse et de la culture
 
@@ -27,7 +27,7 @@ arrête
 
 ###### Art. 1 Buts
 
-<sup>1</sup> Le Fonds cantonal des activités culturelles (ci-après : le fonds) institué selon l'article 15 LVCA a pour but d'encourager, par des aides financières, des activités menées notamment dans les domaines suivants : musique, littérature, arts du spectacle, arts plastiques, arts visuels, arts appliqués et arts populaires.
+<sup>1</sup> Le Fonds cantonal des activités culturelles (ci-après : le fonds) institué selon l'article 15 LVCA[^1] a pour but d'encourager, par des aides financières, des activités menées notamment dans les domaines suivants : musique, littérature, arts du spectacle, arts plastiques, arts visuels, arts appliqués et arts populaires.
 
 <sup>2</sup> Les activités encouragées par le présent fonds doivent être à but non lucratif. En outre, sont exclues celles qui relèvent du simple divertissement ou qui poursuivent un but commercial.
 
@@ -37,7 +37,7 @@ arrête
 
 <sup>1</sup> Le fonds est financé par :
 
-- a. un crédit annuel inscrit au budget du département en charge de la culture (ci-après : le département) ;
+- a. un crédit annuel inscrit au budget du département en charge de la culture (ci-après : le département)[^2] ;
 - b. des dons ou legs conformes à la destination du fonds.
 
 ###### Art. 3 Gestion
@@ -74,7 +74,7 @@ arrête
 
 <sup>8</sup> Le fonctionnement des sous-commissions relève du service.
 
-<sup>9</sup> Les membres de la commission, respectivement des sous-commissions qui la composent, sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions[^1] .
+<sup>9</sup> Les membres de la commission, respectivement des sous-commissions qui la composent, sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions[^3] .
 
 ###### Art. 7 Formes d'aide
 
@@ -94,7 +94,7 @@ arrête
 
 <sup>1</sup> Le bénéficiaire d'une subvention doit disposer de la personnalité juridique et avoir son siège dans le canton.
 
-<sup>2</sup> L'activité ou la manifestation envisagée se déroule dans le canton, à moins qu'il ne s'agisse d'une coopération ou d'un échange culturel au sens de l'article 5, alinéa 1, lettre c) LVCA .
+<sup>2</sup> L'activité ou la manifestation envisagée se déroule dans le canton, à moins qu'il ne s'agisse d'une coopération ou d'un échange culturel au sens de l'article 5, alinéa 1, lettre c) LVCA[^1] .
 
 ###### Art. 10 Aide à l'édition
 
@@ -125,7 +125,7 @@ arrête
 - c. importance pour le développement des activités culturelles d'une région ou de la démarche artistique d'une personne ;
 - d. accessibilité du public.
 
-###### Art. 15 Présentation et examen de la demande[^2]
+###### Art. 15 Présentation et examen de la demande[^4]
 
 <sup>1</sup> Le requérant qui sollicite une aide au sens des articles 9, 10 et 11 du présent règlement doit présenter sa demande au service au moins trois mois avant le début du projet concerné. Le département peut fixer un délai particulier pour certains types d'aide. À titre exceptionnel, il peut décider de traiter une demande dans un plus bref délai. Dans ce cas, il décide et renseigne la commission lors de sa prochaine séance.
 
@@ -133,7 +133,7 @@ arrête
 
 - a. le statut juridique du requérant et le curriculum vitae des intervenants ;
 - b. la désignation précise du projet envisagé, le lieu et la date de son déroulement ;
-- c. le cas échéant, des garanties concernant le respect des dispositions légales en matière de protection sociale (LAVS, LPP, etc.) ;
+- c. le cas échéant, des garanties concernant le respect des dispositions légales en matière de protection sociale et la garantie que le personnel est annoncé à la caisse LPP[^5] dès le premier jour de travail, respectivement le premier franc gagné ;
 - d. le budget détaillé du projet indiquant les dépenses prévues et les recettes escomptées, ainsi que les autres sources de financement espérées ou confirmées ;
 - e. les comptes de l'exercice précédent ;
 - f. toute autre information utile à l'examen du projet.
@@ -146,9 +146,9 @@ arrête
 
 <sup>2</sup> Le versement d'une garantie de déficit est décidé par le département sur présentation des comptes définitifs du projet concerné.
 
-###### Art. 17 Devoir d'information et vérification[^3]
+###### Art. 17 Devoir d'information et vérification[^6]
 
-<sup>1</sup> À la demande du département, le bénéficiaire d'une aide donne toutes les informations utiles sur l'état d'avancement du projet, le cas échéant, sur le respect des dispositions légales en matière de protection sociale et sur l'utilisation du montant de l'aide.
+<sup>1</sup> À la demande du département, le bénéficiaire d'une aide donne toutes les informations utiles sur l'état d'avancement du projet, le cas échéant, sur le respect des dispositions légales et réglementaires en matière de protection sociale et sur l'utilisation du montant de l'aide.
 
 <sup>2</sup> Le bénéficiaire doit également permettre au service et aux membres de la commission de vérifier la mise en œuvre et la réalisation du projet concerné.
 
@@ -168,9 +168,9 @@ arrête
 
 <sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2015.
 
-[^1]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-[^2]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 1 c; entrée en vigueur au 01.09.2015)
-[^3]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015)
-[^4]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
+[^1]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
+[^2]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[^3]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^4]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 1 c; entrée en vigueur au 01.09.2015)
 [^5]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^6]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[^6]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015)
