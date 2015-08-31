@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.1/versions/1566/show_as_json"
+version: "2015-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.1/versions/1937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14416"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz
 
 (PG)
 
-vom 10.04.1980 (Stand 01.01.2014)
+vom 10.04.1980 (Stand 01.09.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -143,13 +143,30 @@ als Gesetz:[^3]
 
 ###### Art. 18\* …
 
+###### Art. 18<sup>bis</sup>\* Sicherheitsassistentinnen und Sicherheitsassistenten a) Grundsatz
+
+<sup>1</sup> Sicherheitsassistentinnen und Sicherheitsassistenten üben im Gefangenendienst selbständige, hoheitliche Befugnisse aus.
+
+<sup>2</sup> Sie müssen eine Ausbildung zur Sicherheitsassistentin oder zum Sicherheitsassistenten oder eine gleichwertige Ausbildung absolviert haben.
+
+###### Art. 18<sup>ter</sup>\* b) Einsatz
+
+<sup>1</sup> Die Kantonspolizei kann Sicherheitsassistentinnen und Sicherheitsassistenten zur Erfüllung folgender Aufgaben einsetzen:
+
+- a) Aufnahme von Gefangenen;
+- b) Zutrittskontrollen und Objektschutz von Gefängnissen;
+- c) Durchführung von Polizeitransporten;[^8]
+- d) Zuführung von Gefangenen;
+- e) Vollzug von sitzungspolizeilichen Massnahmen;
+- f) weitere Aufgaben unter Begleitung und Führung durch Angehörige des Polizeikorps.
+
 ###### Art. 19\* Grenzpolizei und Seepolizei
 
 <sup>1</sup> Die Regierung kann grenzpolizeiliche und seepolizeiliche Aufgaben Mitarbeiterinnen und Mitarbeitern übertragen, die nicht der Kantonspolizei angehören.
 
 ###### Art. 20\* Hilfskräfte
 
-<sup>1</sup> Das zuständige Departement[^8] kann in besonderen Fällen Privaten verkehrspolizeiliche Aufgaben übertragen.
+<sup>1</sup> Das zuständige Departement[^9] kann in besonderen Fällen Privaten verkehrspolizeiliche Aufgaben übertragen.
 
 <sup>2</sup> Es kann Vereinbarungen über die Zusammenarbeit mit Privaten für den Transport von Häftlingen abschliessen.
 
@@ -257,7 +274,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Bei einer mündlichen Wegweisung und Fernhaltung kann innert fünf Tagen eine schriftliche Verfügung verlangt werden.
 
-<sup>2</sup> Der Rechtsschutz gegen schriftliche Verfügungen über Wegweisung und Fernhaltung richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^9]. Die Rechtsmittelfrist beginnt mit der schriftlichen Eröffnung der Verfügung. Das Rechtsmittel hat keine aufschiebende Wirkung.
+<sup>2</sup> Der Rechtsschutz gegen schriftliche Verfügungen über Wegweisung und Fernhaltung richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^10]. Die Rechtsmittelfrist beginnt mit der schriftlichen Eröffnung der Verfügung. Das Rechtsmittel hat keine aufschiebende Wirkung.
 
 <sup>3</sup> Ist das Rechtsmittel begründet, stellt die Rechtsmittelinstanz die Rechtswidrigkeit der Verfügung fest.
 
@@ -265,9 +282,9 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Polizei kann im Rahmen fahndungspolizeilicher Kontrollen Personen verpflichten, mitgeführte Behältnisse zu öffnen und den Inhalt vorzuzeigen.
 
-<sup>2</sup> Sie kann die Behältnisse durchsuchen, wenn der dringende Verdacht besteht, dass sich darin Gegenstände befinden, die der Beschlagnahme[^10] unterliegen. Vorbehalten bleiben die Bestimmungen des Gesetzes über die Strafrechtspflege über die Durchsuchung von Papieren.[^11]
+<sup>2</sup> Sie kann die Behältnisse durchsuchen, wenn der dringende Verdacht besteht, dass sich darin Gegenstände befinden, die der Beschlagnahme[^11] unterliegen. Vorbehalten bleiben die Bestimmungen des Gesetzes über die Strafrechtspflege über die Durchsuchung von Papieren.[^12]
 
-###### Art. 31 Durchsuchung von Personen[^12]
+###### Art. 31 Durchsuchung von Personen[^13]
 
 <sup>1</sup> Die Polizei kann Personen durchsuchen, die:
 
@@ -290,7 +307,7 @@ als Gesetz:[^3]
 
 ###### Art. 34\* bb) Voraussetzungen
 
-<sup>1</sup> Die Beschaffung erkennungsdienstlicher Unterlagen im Strafverfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^13]
+<sup>1</sup> Die Beschaffung erkennungsdienstlicher Unterlagen im Strafverfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.[^14]
 
 <sup>2</sup> Die Polizei kann erkennungsdienstliche Unterlagen beschaffen über:
 
@@ -319,12 +336,14 @@ als Gesetz:[^3]
 - a) Art und Umfang der gespeicherten Daten;
 - b) die Löschung von Daten.
 
-###### Art. 39<sup>bis</sup>\* Polizeilicher Informationsaustausch
+###### Art. 39<sup>bis</sup>\* Informationsaustausch mit anderen Polizeikorps und dem Grenzwachtkorps\*
 
-<sup>1</sup> Ausserhalb eines Strafverfahrens dürfen Informationen mit anderen Polizeikorps ausgetauscht werden, wenn sie der Empfänger benötigt:
+<sup>1</sup> Ausserhalb eines Strafverfahrens dürfen Informationen und die Funkübermittlung mit anderen Polizeikorps und dem Grenzwachtkorps ausgetauscht werden, wenn sie der Empfänger benötigt:\*
 
 - a) zum Schutz wichtiger Polizeigüter, namentlich zur Gefahrenabwehr;
 - b) um eine strafbare Handlung zu verhindern oder aufzuklären.
+
+<sup>1<sup>bis</sup></sup> Unter den gleichen Voraussetzungen kann die Funkübermittlung für andere Polizeikorps und das Grenzwachtkorps gegenseitig zugänglich gemacht werden.\*
 
 <sup>2</sup> Die Informationen dürfen in einer elektronischen Datensammlung bearbeitet werden. Sie werden zwei Jahre nach der Speicherung gelöscht.
 
@@ -362,7 +381,7 @@ als Gesetz:[^3]
 
 ###### Art. 42<sup>bis</sup>\* d) Beendigung
 
-<sup>1</sup> Die Polizei entlässt die in Gewahrsam genommene Person nach Anordnung des Zwangsmassnahmengerichtes oder wenn von ihr keine Gefährdung mehr ausgeht. Vorbehalten bleiben Anordnungen der Kindes- und Erwachsenenschutzbehörde oder eine freiheitsentziehende strafprozessuale Zwangsmassnahme[^14]
+<sup>1</sup> Die Polizei entlässt die in Gewahrsam genommene Person nach Anordnung des Zwangsmassnahmengerichtes oder wenn von ihr keine Gefährdung mehr ausgeht. Vorbehalten bleiben Anordnungen der Kindes- und Erwachsenenschutzbehörde oder eine freiheitsentziehende strafprozessuale Zwangsmassnahme[^15]
 
 <sup>2</sup> Sie informiert gefährdete Personen auf Verlangen über die Entlassung.
 
@@ -372,9 +391,9 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die in Gewahrsam genommene Person kann durch die Anklagekammer überprüfen lassen, ob die Anordnung des Gewahrsams rechtmässig und ob dieser aufgrund der Sachlage zum Zeitpunkt der Überprüfung begründet war.
 
-<sup>2</sup> Ungesetzlicher oder unverschuldeter Freiheitsentzug gibt ihr Anspruch auf Schadenersatz und Genugtuung gegenüber dem Staat. Wer den Entschädigungsfall vorsätzlich oder grobfahrlässig verursacht hat, kann gegenüber dem Staat ersatzpflichtig erklärt werden. Vorbehalten bleiben Ansprüche nach dem Verantwortlichkeitsgesetz.[^15]
+<sup>2</sup> Ungesetzlicher oder unverschuldeter Freiheitsentzug gibt ihr Anspruch auf Schadenersatz und Genugtuung gegenüber dem Staat. Wer den Entschädigungsfall vorsätzlich oder grobfahrlässig verursacht hat, kann gegenüber dem Staat ersatzpflichtig erklärt werden. Vorbehalten bleiben Ansprüche nach dem Verantwortlichkeitsgesetz.[^16]
 
-<sup>3</sup> Das Gesuch um Überprüfung oder Entschädigung ist der Anklagekammer innert eines Jahres nach Entlassung aus dem Gewahrsam schriftlich und begründet einzureichen. Die Anklagekammer gibt dem zuständigen Departement[^16] Gelegenheit zur Stellungnahme. Sie kann eigene Erhebungen durchführen. Sie entscheidet aufgrund der Akten abschliessend.
+<sup>3</sup> Das Gesuch um Überprüfung oder Entschädigung ist der Anklagekammer innert eines Jahres nach Entlassung aus dem Gewahrsam schriftlich und begründet einzureichen. Die Anklagekammer gibt dem zuständigen Departement[^17] Gelegenheit zur Stellungnahme. Sie kann eigene Erhebungen durchführen. Sie entscheidet aufgrund der Akten abschliessend.
 
 ###### Art. 43\* Wegweisung und Rückkehrverbot bei häuslicher Gewalt a) Gründe und Dauer
 
@@ -455,29 +474,29 @@ als Gesetz:[^3]
 
 <sup>1</sup> Bei einem Unglücksfall oder bei Gemeingefahr kann die Polizei jedermann zu einer zumutbaren Hilfeleistung verpflichten.
 
-<sup>2</sup> Der Staat oder die Gemeinde haftet ohne Rücksicht auf ein Verschulden ihrer Organe für den Schaden, den Private bei der Hilfeleistung erleiden. Die Vorschriften des Verantwortlichkeitsgesetzes[^17] werden sachgemäss angewendet.
+<sup>2</sup> Der Staat oder die Gemeinde haftet ohne Rücksicht auf ein Verschulden ihrer Organe für den Schaden, den Private bei der Hilfeleistung erleiden. Die Vorschriften des Verantwortlichkeitsgesetzes[^18] werden sachgemäss angewendet.
 
 ###### Art. 50<sup>bis</sup>\* Überwachung des Fernmeldeverkehrs
 
-<sup>1</sup> Der Kommandant der Kantonspolizei kann im Rahmen von Art. 3 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000[^18] eine Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden.[^19]\*
+<sup>1</sup> Der Kommandant der Kantonspolizei kann im Rahmen von Art. 3 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000[^19] eine Überwachung des Fernmeldeverkehrs anordnen, um eine vermisste Person zu finden.[^20]\*
 
 <sup>2</sup> Für Personen, die ab der Stadt St.Gallen vermisst werden, steht diese Befugnis dem Kommandanten der Stadtpolizei St.Gallen zu.
 
-<sup>3</sup> Die Anordnung bedarf der Genehmigung durch das Zwangsmassnahmengericht.[^20]\*
+<sup>3</sup> Die Anordnung bedarf der Genehmigung durch das Zwangsmassnahmengericht.[^21]\*
 
-<sup>4</sup> Gegen die Überwachung kann Beschwerde bei der Anklagekammer erhoben werden.[^21]\*
+<sup>4</sup> Gegen die Überwachung kann Beschwerde bei der Anklagekammer erhoben werden.[^22]\*
 
 ###### Art. 50<sup>ter</sup>\* …
 
 ###### Art. 51 Privatdetektive
 
-<sup>1</sup> Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer Bewilligung des zuständigen Departementes.[^22]
+<sup>1</sup> Wer sich gewerbsmässig als Privatdetektiv betätigt, bedarf einer Bewilligung des zuständigen Departementes.[^23]
 
 <sup>2</sup> Die Bewilligung wird natürlichen Personen erteilt, die handlungsfähig sind und nach Vorleben und Ausbildung für eine einwandfreie Berufsausübung hinreichend Gewähr bieten.
 
 <sup>3</sup> Die Bewilligung wird entzogen, wenn die Voraussetzungen zur Erteilung nicht mehr bestehen.
 
-<sup>4</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^23]\*
+<sup>4</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^24]\*
 
 ###### Art. 51<sup>bis</sup>\* Bewachungsunternehmen
 
@@ -494,12 +513,12 @@ als Gesetz:[^3]
 
 ###### Art. 51<sup>quater</sup>\* Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-<sup>1</sup> Zuständige Behörden nach Art. 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^24] sind:
+<sup>1</sup> Zuständige Behörden nach Art. 13 Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^25] sind:
 
 - a) für das Gebiet der Stadt St.Gallen die von der politischen Gemeinde St.Gallen bezeichnete Stelle;
 - b) für das übrige Kantonsgebiet das Polizeikommando der Kantonspolizei.
 
-<sup>2</sup> Über die Rechtmässigkeit des Polizeigewahrsams nach Art. 8 Abs. 5 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^25] entscheidet die Anklagekammer.
+<sup>2</sup> Über die Rechtmässigkeit des Polizeigewahrsams nach Art. 8 Abs. 5 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^26] entscheidet die Anklagekammer.
 
 ###### Art. 52 Kostenersatz
 
@@ -524,29 +543,29 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Kantonspolizei kann Personen und Sachen an allgemein zugänglichen Orten verdeckt beobachten und dabei Bild- und Tonaufzeichnungen machen, wenn:
 
-- a) Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^26] kommen könnte und
+- a) Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^27] kommen könnte und
 - b) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
 
 <sup>2</sup> Hat eine Observation einen Monat gedauert, bedarf ihre Fortsetzung der Genehmigung durch den Kommandanten der Kantonspolizei.
 
-<sup>3</sup> Art. 283 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^27] über die Mitteilung an die von einer Observation betroffenen Personen wird sachgemäss angewendet.
+<sup>3</sup> Art. 283 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^28] über die Mitteilung an die von einer Observation betroffenen Personen wird sachgemäss angewendet.
 
 ###### Art. 52<sup>quater</sup>\* Verdeckte Fahndung a) Begriff
 
-<sup>1</sup> Verdeckte Fahndung nach diesem Gesetz hat zum Zweck, mit Angehörigen der Kantonspolizei und der Stadtpolizei St.Gallen, deren wahre Identität und Funktion nicht erkennbar ist, im Rahmen kurzer Einsätze ohne Verwendung einer Legende nach Art. 52septies dieses Gesetzes die Vorbereitung von Verbrechen und Vergehen.[^28] zu erkennen oder solche Straftaten zu verhindern.
+<sup>1</sup> Verdeckte Fahndung nach diesem Gesetz hat zum Zweck, mit Angehörigen der Kantonspolizei und der Stadtpolizei St.Gallen, deren wahre Identität und Funktion nicht erkennbar ist, im Rahmen kurzer Einsätze ohne Verwendung einer Legende nach Art. 52septies dieses Gesetzes die Vorbereitung von Verbrechen und Vergehen.[^29] zu erkennen oder solche Straftaten zu verhindern.
 
 ###### Art. 52<sup>quinquies</sup>\* b) Voraussetzungen
 
 <sup>1</sup> Die Kantonspolizei kann eine verdeckte Fahndung anordnen, wenn:
 
-- a) hinreichende Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^29] kommen könnte und
+- a) hinreichende Anzeichen bestehen, dass es zu einem Verbrechen oder Vergehen.[^30] kommen könnte und
 - b andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
 
 <sup>2</sup> Hat eine verdeckte Fahndung einen Monat gedauert, bedarf ihre Fortsetzung der Genehmigung durch den Kommandanten der Kantonspolizei.
 
 ###### Art. 52<sup>sexies</sup>\* c) Durchführung
 
-<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungender Schweizerischen Strafprozessordung vom 5. Oktober 2007[^30] angewendet:
+<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungender Schweizerischen Strafprozessordung vom 5. Oktober 2007[^31] angewendet:
 
 - a) für die Anforderungen an die eingesetzten Polizeibeamten Art. 287;
 - b) für die Aufgaben der verdeckten Fahnder und Führungspersonen Art.291 bis 294;
@@ -560,7 +579,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Kantonspolizei kann eine verdeckte Ermittlunganordnen, wenn:
 
-- a) hinreichende Anzeichen bestehen, dass es zu einer in Art. 286 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^31] genannten Straftat kommen könnte;
+- a) hinreichende Anzeichen bestehen, dass es zu einer in Art. 286 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^32] genannten Straftat kommen könnte;
 - b) die Schwere der Straftat die verdeckte Ermittlung rechtfertigt und
 - c) andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig erschwert würden.
 
@@ -568,7 +587,7 @@ als Gesetz:[^3]
 
 ###### Art. 52<sup>novies</sup>\* Durchführung
 
-<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^32] angewendet:
+<sup>1</sup> Es werden sachgemäss die folgenden Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^33] angewendet:
 
 - a) für die Anforderungen an die eingesetzten Personen Art. 287;
 - b) für Legende und Zusicherung der Anonymität Art. 288 und 151;
@@ -578,22 +597,22 @@ als Gesetz:[^3]
 
 # (V.) V. Schlussbestimmungen
 
-###### Art. 53 [^33]
+###### Art. 53 [^34]
 
-###### Art. 54 [^34]
+###### Art. 54 [^35]
 
-###### Art. 55 [^35]
+###### Art. 55 [^36]
 
-###### Art. 56 [^36]
+###### Art. 56 [^37]
 
-###### Art. 57 [^37]
+###### Art. 57 [^38]
 
 ###### Art. 58 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz über die Kantonspolizei vom 9. August 1954;[^38]
-- b)\* Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29. Dezember 1947;[^39]
+- a) das Gesetz über die Kantonspolizei vom 9. August 1954;[^39]
+- b)\* Art. 52, 53, 55 bis 57, 133 und 163 des Organisationsgesetzes vom 29. Dezember 1947;[^40]
 
 ###### Art. 59 Übergangsbestimmung
 
@@ -621,6 +640,8 @@ nGS 37–61
 | Art. 16 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 17 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 18 | aufgehoben | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 18<sup>bis</sup> | eingefügt | 2015-068 | 04.08.2015 | 01.09.2015 |
+| Art. 18<sup>ter</sup> | eingefügt | 2015-068 | 04.08.2015 | 01.09.2015 |
 | Art. 19 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 20 | geändert | 37–43 | 04.04.2002 | *keine Angabe* |
 | Art. 20<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
@@ -643,6 +664,9 @@ nGS 37–61
 | Art. 38 | aufgehoben | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 39 | geändert | 44–37 | 20.01.2009 | *keine Angabe* |
 | Art. 39<sup>bis</sup> | eingefügt | 39–118 | 03.08.2004 | *keine Angabe* |
+| Art. 39<sup>bis</sup> | Artikeltitel geändert | 2015-068 | 04.08.2015 | 01.09.2015 |
+| Art. 39<sup>bis</sup>, Abs. 1 | geändert | 2015-068 | 04.08.2015 | 01.09.2015 |
+| Art. 39<sup>bis</sup>, Abs. 1<sup>bis</sup> | eingefügt | 2015-068 | 04.08.2015 | 01.09.2015 |
 | Art. 39<sup>ter</sup> | eingefügt | 47–17 | 29.11.2011 | *keine Angabe* |
 | Art. 40 | geändert | 45–102 | 03.08.2010 | *keine Angabe* |
 | Art. 41 | geändert | 45–102 | 03.08.2010 | *keine Angabe* |
@@ -752,6 +776,11 @@ nGS 37–61
 | 19.11.2013 | 01.01.2014 | Art. 52<sup>octies</sup> | eingefügt | 2014-016 |
 | 19.11.2013 | 01.01.2014 | Art. 52<sup>novies</sup> | eingefügt | 2014-016 |
 | 19.11.2013 | 01.01.2014 | Art. 58, Abs. 1, b) | geändert | 2014-016 |
+| 04.08.2015 | 01.09.2015 | Art. 18<sup>bis</sup> | eingefügt | 2015-068 |
+| 04.08.2015 | 01.09.2015 | Art. 18<sup>ter</sup> | eingefügt | 2015-068 |
+| 04.08.2015 | 01.09.2015 | Art. 39<sup>bis</sup> | Artikeltitel geändert | 2015-068 |
+| 04.08.2015 | 01.09.2015 | Art. 39<sup>bis</sup>, Abs. 1 | geändert | 2015-068 |
+| 04.08.2015 | 01.09.2015 | Art. 39<sup>bis</sup>, Abs. 1<sup>bis</sup> | eingefügt | 2015-068 |
 
 [^1]: ABl 1979, 855.
 [^2]: Aufgehoben, nGS 25–61 (sGS 111.1).
@@ -760,35 +789,36 @@ nGS 37–61
 [^5]: StP, sGS 962.1, und VV dazu, sGS 962.11.
 [^6]: SR 741; sGS 711.
 [^7]: Art. 8 PV, sGS 451.11.
-[^8]: Sicherheits- und Justizdepartement; Art. 26 lit. d GeschR, sGS 141.3.
-[^9]: sGS 951.1.
-[^10]: Art. 106 ff. StP, sGS 962.1.
-[^11]: Art. 112 ff. StP, sGS 962.1.
-[^12]: Vgl. Art. 115 ff. StP, sGS 962.1; Art. 64 Abs. 1 PV, sGS 451.11.
-[^13]: Art. 255 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-[^14]: Art. 212 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-[^15]: sGS 161.1.
-[^16]: Sicherheits- und Justizdepartement; Art. 26 Bst. c GeschR, sGS 141.3.
-[^17]: sGS 161.1.
-[^18]: SR 780.1.
-[^19]: Art. 12 Bst. f dieses Erlasses.
-[^20]: Art. 3 Abs. 3 und 4 BÜPF, SR 780.1.
+[^8]: Art. 59 ff. der Polizeiverordnung, sGS 451.11.
+[^9]: Sicherheits- und Justizdepartement; Art. 26 lit. d GeschR, sGS 141.3.
+[^10]: sGS 951.1.
+[^11]: Art. 106 ff. StP, sGS 962.1.
+[^12]: Art. 112 ff. StP, sGS 962.1.
+[^13]: Vgl. Art. 115 ff. StP, sGS 962.1; Art. 64 Abs. 1 PV, sGS 451.11.
+[^14]: Art. 255 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+[^15]: Art. 212 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+[^16]: sGS 161.1.
+[^17]: Sicherheits- und Justizdepartement; Art. 26 Bst. c GeschR, sGS 141.3.
+[^18]: sGS 161.1.
+[^19]: SR 780.1.
+[^20]: Art. 12 Bst. f dieses Erlasses.
 [^21]: Art. 3 Abs. 3 und 4 BÜPF, SR 780.1.
-[^22]: Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
-[^23]: Privatdetektivverordnung, sGS 451.13.
-[^24]: sGS 451.51.
+[^22]: Art. 3 Abs. 3 und 4 BÜPF, SR 780.1.
+[^23]: Sicherheits- und Justizdepartement; Art. 26 Bst. d GeschR, sGS 141.3.
+[^24]: Privatdetektivverordnung, sGS 451.13.
 [^25]: sGS 451.51.
-[^26]: Art. 10 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, (SR 311.0;abgekürzt StGB).
-[^27]: SR 312.0.
-[^28]: Art. 10 StGB, SR 311.0.
+[^26]: sGS 451.51.
+[^27]: Art. 10 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, (SR 311.0;abgekürzt StGB).
+[^28]: SR 312.0.
 [^29]: Art. 10 StGB, SR 311.0.
-[^30]: SR 312.0.
+[^30]: Art. 10 StGB, SR 311.0.
 [^31]: SR 312.0.
 [^32]: SR 312.0.
-[^33]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^33]: SR 312.0.
 [^34]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^35]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^36]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^37]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^38]: nGS 12–39 (sGS 451.1).
-[^39]: nGS 16–52 (sGS 151.1).
+[^38]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^39]: nGS 12–39 (sGS 451.1).
+[^40]: nGS 16–52 (sGS 151.1).
