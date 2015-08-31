@@ -1,175 +1,149 @@
 ---
 jurisdiction: "TG"
 number: "187.29"
-title: "Reglement der Evangelischen Synode des Kantons Thurgau über die Ausrichtung von kirchlichen Ausbildungsbeiträgen"
+title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Ausrichtung von kirchlichen Ausbildungsbeiträgen"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.29/versions/927/show_as_json"
+version: "2015-09-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.29/versions/2049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18331"
 format: "lexwork"
 ---
 
 187.29
 
-Reglement der Evangelischen Synode des Kantons Thurgau über die Ausrichtung von kirchlichen Ausbildungsbeiträgen
+Verordnung der Evangelischen Synode des Kantons Thurgau über die Ausrichtung von kirchlichen Ausbildungsbeiträgen
 
 (Stipendienreglement)
 
-vom 02.12.1991 (Stand 01.01.1992)
+vom 22.06.2015 (Stand 01.09.2015)
 
 # 1. Voraussetzungen für Ausbildungsbeiträge
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Ausbildungsbeiträge der Evangelischen Landeskirche des Kantons Thurgau werden ausgerichtet an Personen, die aufgrund ihrer finanziellen Verhältnisse nicht in der Lage sind, für die Kosten ihrer beruflichen Erst- oder Zweitausbildung oder des Besuches von berufsbezogenen Schulen und Kursen vollständig aufzukommen.
+<sup>1</sup> Die Evangelische Landeskirche des Kantons Thurgau richtet Ausbildungsbeiträge an ihre Mitglieder aus, die sich auf eine kirchliche Berufstätigkeit vorbereiten und nicht in der Lage sind, für die Kosten ihrer diesbezüglichen Erst- oder Zweitausbildung oder des Besuchs von berufsbegleitenden Schulen und Kursen vollständig aufzukommen.
 
-###### § 2 Beitragsberechtigte Personen
+###### § 2 Beitragsberechtigte Ausbildungen
 
-<sup>1</sup> Anspruch auf Ausbildungsbeiträge haben:
+<sup>1</sup> Ausbildungsbeiträge werden insbesondere für folgende Ausbildungswege nach der obligatorischen Schulpflicht gewährt:
 
-- a. Evangelische Schweizerbürger, die selbst oder deren Eltern im Thurgau wohnen;
-- b. Evangelische Ausländer mit mindestens fünfjährigem Wohnsitz im Thurgau;
-- c. Christliche, anerkannte Flüchtlinge mit Wohnsitz im Thurgau.
+- 1. Theologie- und Kirchenmusikstudium;
+- 2. Ausbildungen, die zur Wahl oder Anstellung im Diakonat, als sozialdiakonische(r) Mitarbeiter(in) oder in der kirchlichen Jugendarbeit führen;
+- 3. Ausbildungen, die zur Anstellungsfähigkeit als Religionslehrer oder -lehrerin führen.
 
-###### § 3 Beitragsberechtigte Ausbildung
-
-<sup>1</sup> Kirchliche Ausbildungsbeiträge werden für folgende Ausbildungswege nach der obligatorischen Schulpflicht gewährt:
-
-- a. Theologie- und Kirchenmusikstudium;
-- b. Ausbildung zum Gemeindehelfer, Diakon oder kirchlichen Sozialarbeiter;
-- c. Weiterbildung und Umschulung im Sinne einer Zweitausbildung für kirchliche Sozialarbeit, zum Theologen oder Diakon sowie Berufsausbildung für Personen, die gleichzeitig für eine Anstellung in der Kirche bereit sind.
-
-###### § 4 Dauer der Beitragsberechtigung
+###### § 3 Dauer der Beitragsberechtigung
 
 <sup>1</sup> Die Beitragsberechtigung besteht während der üblichen Dauer der Ausbildung.
 
 <sup>2</sup> Die Beiträge werden erstmals für jenes Semester oder jenen Kurs gewährt, in welchem das Gesuch eingereicht worden ist.
 
-<sup>3</sup> Bei einem Wechsel der Ausbildung ist die Dauer der neuen Ausbildung massgebend.
+# 2. Beitragsarten
 
-<sup>4</sup> Wer ohne zwingende Gründe die Ausbildung mehr als einmal wechselt, verliert den Anspruch auf Ausbildungsbeiträge.
+###### § 4 Beitragsarten
 
-# 2. Art und Höhe der Ausbildungsbeiträge
+<sup>1</sup> Es werden folgende Arten von Ausbildungsbeiträgen unterschieden:
 
-###### § 5 Stipendien, Ausbildungsdarlehen
+- 1. Unterstützungsbeiträge;
+- 2. Stipendien;
+- 3. Darlehen;
+- 4. Härtefallbeiträge.
 
-<sup>1</sup> Ausbildungsbeiträge werden in der Regel in Form von nicht rückzahlbaren Stipendien ausgerichtet.
+###### § 5 Unterstützungsbeiträge
 
-<sup>2</sup> Reicht ein Stipendium nicht aus oder kann keines zugesprochen werden, um die Ausbildung erfolgreich abzuschliessen, kann ausschliesslich oder zusätzlich ein Ausbildungsdarlehen gewährt werden.
+<sup>1</sup> Unterstützungsbeiträge können an Personen ausgerichtet werden, die sich in Ausbildungen gemäss § 2 befinden und beim Quästorat des Kirchenrates ein begründetes Gesuch einreichen.
 
-###### § 6 Bemessungsgrundlagen für Stipendien
+<sup>2</sup> Unterstützungbeiträge können im Blick auf ordentliche Ausbildungskosten, aber auch auf ausserordentliche Ausbildungskosten, namentlich für Studiensemester im Ausland, ausgerichtet werden.
 
-<sup>1</sup> Die Bemessung der Stipendien richtet sich insbesondere nach den persönlichen Verhältnissen des Bewerbers, namentlich seinen zumutbaren Eigenleistungen, den finanziellen Möglichkeiten seiner Eltern oder seines Ehepartners, den mutmasslichen Kosten der Ausbildung und den von anderer Seite zugesicherten oder erhaltenen Ausbildungsbeiträgen.
+<sup>3</sup> Unterstützungsbeiträge können an Gesuchsteller oder Gesuchstellerinnen ausgerichtet werden, die entweder selbst oder deren Eltern den gesetzlichen Wohnsitz im Kanton Thurgau haben.
 
-<sup>2</sup> Die Bemessung der Stipendien erfolgt in Anlehnung an die Kostenberechnung sowie einer allfälligen Defizitberechnung des staatlichen Stipendienamtes.
+###### § 6 Stipendien
 
-###### § 7 Höchstgrenze der Stipendien und Ausbildungsdarlehen
+<sup>1</sup> Stipendien werden an Personen aus dem Thurgau ausgerichtet, die sich in Ausbildungen gemäss § 2 befinden, deren Ausbildung aber eine Zweitausbildung darstellt und die von kantonalen Stipendien ausgeschlossen sind. Massgeblich ist der zivilrechtliche Wohnsitz des Gesuchstellers oder der Gesuchstellerin bei Ausbildungsbeginn.
 
-<sup>1</sup> Die Stipendien, Bundesbeiträge inbegriffen, betragen in jedem Falle höchstens Fr. 4000.– pro Jahr.
+<sup>2</sup> Personen, die um kirchliche Stipendien nachsuchen, reichen beim Quästorat des Kirchenrates die gleichen Unterlagen ein, die sie bei Gesuchstellung an das kantonale Stipendienamt einreichen müssten.
 
-<sup>2</sup> Ausbildungsdarlehen können bis zur Höchstgrenze von Fr. 12 000.– für die ganze Ausbildung gewährt werden.
+###### § 7 Darlehen
 
-<sup>3</sup> Der Kirchenrat ist befugt, die Ansätze veränderten Verhältnissen anzupassen.
+<sup>1</sup> In begründeten Fällen können rückzahlbare Darlehen gewährt werden.
 
-<sup>4</sup> In begründeten Fällen kann die Höchstgrenze überschritten werden.
+###### § 8 Härtefallbeiträge
 
-# 3. Bewerbung
+<sup>1</sup> Zusätzlich können Härtefallbeiträge gewährt werden, namentlich an Personen, die sich in Ausbildungen gemäss § 2 befinden, deren Eltern aber einen Beitrag an ihre kirchliche Ausbildung verweigern.
 
-###### § 8 Einreichungsstelle
+# 3. Höhe der Ausbildungsbeiträge
 
-<sup>1</sup> Bewerbungen um Ausbildungsbeiträge sind soweit möglich für die ganze voraussichtliche Dauer der Ausbildung, Weiterbildung oder Umschulung an das Quästorat der Evangelischen Landeskirche des Kantons Thurgau einzureichen.
+###### § 9 Unterstützungsbeiträge
 
-###### § 9 Erste Bewerbung, Unterlagen
+<sup>1</sup> Unterstützungsbeiträge können maximal in der Höhe von Fr. 1'500 pro Semester ausgerichtet werden.
 
-<sup>1</sup> Bei der ersten Bewerbung sind vorzulegen:
+###### § 10 Stipendien
 
-- a. Eine Erklärung über die beabsichtigte Ausbildung und Laufbahn,
-- b. ein Bericht über die vorausgesehene Ausbildung,
-- c. eine kurze Darstellung der persönlichen Verhältnisse des Bewerbers, seiner Eltern und des Ehepartners unter Beilage der Steuerausweise,
-- d. eine Aufstellung über die von anderer Seite zugesicherten oder erhaltenen Ausbildungsbeiträge.
+<sup>1</sup> Die Bemessung der Stipendien richtet sich nach den persönlichen Verhältnissen des Bewerbers oder der Bewerberin, hauptsächlich seinen beziehungsweise ihren zumutbaren Eigenleistungen, den finanziellen Möglichkeiten der Eltern oder des Ehepartners, den mutmasslichen Kosten der Ausbildung und den von anderer Seite zugesicherten oder erhaltenen Ausbildungsbeiträgen.
 
-###### § 10 Auszahlung, notwendige Ausweise
+<sup>2</sup> Die Bemessung der Stipendien erfolgt analog der Kostenberechnung des kantonalen Stipendienamts. Die Obergrenze liegt bei Fr. 5'000 pro Semester.
 
-<sup>1</sup> Die erste Rate der Ausbildungsbeiträge wird nur ausbezahlt, wenn eine Bestätigung der Ausbildungsstätte vorliegt, dass die angegebene Ausbildung auch wirklich stattfindet oder der Schüler definitiv aufgenommen worden ist.
+###### § 11 Darlehen
 
-<sup>2</sup> Der Kirchenrat entscheidet jährlich neu über die Zahlung weiterer Raten. Die weitere Unterstützung erfolgt unter der Bedingung, dass jährlich Testathefte, Zeugnisse, Studienberichte oder Kursausweise eingereicht werden.
+<sup>1</sup> Darlehen können maximal in der Höhe von Fr. 30'000 für die gesamte Ausbildung gewährt werden.
 
-###### § 11 Meldepflicht
+###### § 12 Härtefallbeiträge
 
-<sup>1</sup> Die Empfänger von Stipendien oder Ausbildungsdarlehen haben dem Kirchenrat jede Änderung der Verhältnisse, die für die Anspruchsberechtigung von Bedeutung ist, zu melden.
+<sup>1</sup> Härtefallbeiträge können maximal in der Höhe von Fr. 4'000 pro Semester ausgerichtet werden.
 
-# 4. Rückerstattung von Ausbildungsbeiträgen
+# 4. Verfahren
 
-###### § 12 Stipendien
+###### § 13 Gesuch
 
-<sup>1</sup> Stipendien sind dem Grundsatz nach nicht zurückzuerstatten.
+<sup>1</sup> Erstmalige Gesuche sind mit den nötigen Unterlagen bis spätestens einen Monat nach Beginn des betreffenden Semesters an das Quästorat des Kirchenrates zu richten.
 
-<sup>2</sup> Freiwillig zurückerstattete Stipendien fallen in den Stipendienfonds.
+<sup>2</sup> Gesuche um Fortsetzung von Ausbildungsbeiträgen sind im Lauf jedes Studiensemesters unter Beibringung eines Dokuments, in dem die Ausbildungsstätte die Fortführung der Ausbildung bestätigt, an das Quästorat des Kirchenrates zu richten.
 
-###### § 13 Verlust des Bezugsrechtes, Rückerstattungspflicht
+###### § 14 Entscheid
 
-<sup>1</sup> Hat ein Empfänger Ausbildungsbeiträge durch falsche Angaben oder Verschweigung erheblicher Tatsachen erwirkt oder nicht für die angegebene Ausbildung verwendet, sind sie zuzüglich Zinsen innert zwei Jahre zurückzuerstatten.
+<sup>1</sup> Über Unterstützungsbeiträge entscheidet die kirchenrätliche Finanzkommission abschliessend.
 
-<sup>2</sup> Beendet ein Empfänger die Ausbildung aus eigenem Verschulden nicht, sind die Ausbildungsbeiträge zuzüglich Zinsen innert einer vom Kirchenrat festzulegenden Frist zurückzuerstatten.
+<sup>2</sup> Über die Ausrichtung von Stipendien oder Härtefallbeiträgen sowie die Gewährung von Darlehen entscheidet der Kirchenrat auf Antrag der Finanzkommission.
 
-<sup>3</sup> Über Stundung oder Erlass entscheidet der Kirchenrat.
+# 5. Finanzielles
 
-###### § 14 Darlehensvertrag, Verzinsung und Rückzahlung von Darlehen
+###### § 15 Stipendienfonds
 
-<sup>1</sup> Bei der Zusprache von Ausbildungsdarlehen ist zwischen dem Bewerber und dem Kirchenrat ein Darlehensvertrag abzuschliessen.
+<sup>1</sup> Die Finanzierung der Ausbildungsbeiträge und Darlehen erfolgt aus den Mitteln des Evangelischen Stipendienfonds.
 
-<sup>2</sup> Ausbildungsdarlehen sind innert fünf Jahren nach Beendigung der Ausbildung zurückzuerstatten.
+<sup>2</sup> Sinkt der Fondsbestand unter Fr. 100'000, ist er auf dem Budgetweg wieder zu äufnen.
 
-<sup>3</sup> Ab Beginn des dritten Jahres sind sie zum Zinsfuss für erste Hypotheken der Thurgauer Kantonalbank zu verzinsen.
+###### § 16 Rückzahlung
 
-<sup>4</sup> Bei Härtefällen entscheidet der Kirchenrat über Erlass oder Stundung der Rückerstattung.
+<sup>1</sup> Ausbildungsbeiträge sind mit Ausnahme der Darlehen grundsätzlich nicht zurückzuerstatten.
 
-# 5. Finanzielles, Organisation
+<sup>2</sup> Über die Bedingungen der Rückzahlung von Darlehen entscheidet bei Abschluss des Darlehensvertrags der Kirchenrat.
 
-###### § 15 Finanzierung
+<sup>3</sup> Bei Unterstützung von Zweitausbildungen, die zum Pfarrberuf führen, kann der Kirchenrat mit den Begünstigten eine ganze oder teilweise Rückzahlungspflicht vereinbaren für den Fall, dass diese nach Abschluss der Ausbildung nicht mindestens für die Dauer von 5 Jahren ein Pfarramt in einer der Kirchen des Konkordats ausüben.
 
-<sup>1</sup> Die Finanzierung der Stipendien und Darlehen erfolgt aus den Mitteln und den Zinsen des Evangelischen Stipendienfonds.
+<sup>4</sup> Rückzahlungen jeder Art fliessen in den Stipendienfonds.
 
-<sup>2</sup> Sinkt der Fondsbestand unter 100 000 Franken, ist er auf dem Budgetweg wieder regelmässig zu äufnen.
+###### § 17 Quästorat
 
-###### § 16 Rückzahlungen
-
-<sup>1</sup> Rückzahlungen und Bundesbeiträge fallen in den Stipendienfonds.
-
-###### § 17 Verwaltung
-
-<sup>1</sup> Dem Quästorat der Landeskirche obliegt das gesamte Stipendienwesen und die Verwaltung des Stipendienfonds.
-
-###### § 18 Zuständigkeit
-
-<sup>1</sup> Der Kirchenrat legt auf Antrag seiner Finanzkommission die Höhe der auszurichtenden Ausbildungs- oder Praktikumsbeiträge fest.
-
-###### § 19 Reglement
-
-<sup>1</sup> Jedem Interessenten für Ausbildungsbeiträge ist mit dem Bewerbungsformular ein Exemplar dieses Reglementes zuzustellen.
+<sup>1</sup> Dem Quästorat der Landeskirche obliegt die Verwaltung des Stipendienfonds und die Korrespondenz mit den Gesuchstellenden.
 
 # 6. Übergangs- und Schlussbestimmungen
 
-###### § 20 Übergangsbestimmungen
+###### § 18 Übergangsbestimmungen
 
-<sup>1</sup> Die Bestimmungen dieses Reglementes gelten für alle nach seinem Inkrafttreten eingereichten Gesuche und Erneuerungsgesuche.
+<sup>1</sup> Die Bestimmungen dieser Verordnung gelten für alle nach deren Inkrafttreten eingereichten Gesuche. Der Besitzstand ist gewahrt.
 
-<sup>2</sup> Bisher beitragsberechtigte Bewerber erhalten bis zum ordentlichen Abschluss der Ausbildung die Beiträge nach bisherigem Recht.
+<sup>2</sup> Diese Verordnung ersetzt das Reglement der Evangelischen Synode des Kantons Thurgau über die Ausrichtung von kirchliche Ausbildungsbeiträgen (Stipendienreglement) vom 2. Dezember 1991.
 
-<sup>3</sup> Die Rückzahlung von Stipendien und Darlehen, die nach altem Recht zugesprochen worden sind, richtet sich nach diesem.
+###### § 19 Inkrafttreten
 
-###### § 21 ...[^1]
+<sup>1</sup> Diese Verordnung tritt auf einen vom Kirchenrat festzusetzenden Zeitpunkt in Kraft[^1].
 
-###### § 22 Inkraftsetzung
-
-<sup>1</sup> Dieses Reglement tritt nach Annahme durch die Synode auf dem 1. Januar 1992 in Kraft.
-
-keine Angabe
+33/2015
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
-| Erlass | 02.12.1991 | 01.01.1992 | Erstfassung | keine Angabe |
+| Erlass | 22.06.2015 | 01.09.2015 | Erstfassung | 33/2015 |
 
-[^1]: Aufhebung bisherigen Rechtes, ABl. 1992, Seite 795.
+[^1]: Von der Synode genehmigt am 22. Juni 2015 in Kreuzlingen.
