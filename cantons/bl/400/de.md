@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/1331/show_as_json"
+version: "2015-09-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/1581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Raumplanungs- und Baugesetz
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.07.2015)
+Vom 08.01.1998 (Stand 01.09.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -172,7 +172,7 @@ beschliesst:[^2]
 - b. \* die betroffenen Grundeigentümerinnen und Grundeigentümer sowie weitere Personen, die durch den angefochtenen Plan berührt sind und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung haben.
 - c. kantonale Vereinigungen in Form einer juristischen Person, die sich nach den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz oder dem Umweltschutz widmen, und die seit mindestens 5 Jahren vor der Einspracheerhebung bestehen;
 
-<sup>5</sup> Die Einsprachen sind von der Bau- und Umweltschutzdirektion soweit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^3] kostenlos. \*
+<sup>5</sup> Die Einsprachen sind von der Bau- und Umweltschutzdirektion so weit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^3] kostenlos. \*
 
 ## 1.3 Ortsplanung
 
@@ -369,7 +369,7 @@ beschliesst:[^2]
 - a. \* die betroffenen Grundeigentümerinnen und Grundeigentümer sowie weitere Personen, die durch den angefochtenen Plan berührt sind und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung haben.
 - b. kantonale Vereinigungen in Form einer juristischen Person, die sich nach den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz oder dem Umweltschutz widmen, und die seit mindestens 5 Jahren vor der Einspracheerhebung bestehen.
 
-<sup>3</sup> Die Einsprachen sind vom Gemeinderat soweit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^4] kostenlos. \*
+<sup>3</sup> Die Einsprachen sind vom Gemeinderat so weit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^4] kostenlos. \*
 
 <sup>4</sup> Die Gemeinden reichen mit dem Antrag zur Genehmigung der Zonenvorschriften den nach Bundesrecht vorgeschriebenen Bericht ein.
 
@@ -531,7 +531,7 @@ beschliesst:[^2]
 - a. in den Wohn-, Wohn- und Geschäfts-, Kern- und Zentrumszonen bis zu einer Nettoladenfläche von 1'000 m²;
 - b. in den Gewerbe- und Industriezonen bis zu einer Nettoladenfläche von 500 m².
 
-<sup>2</sup> Neue Verkaufseinheiten für Waren des täglichen und periodischen Bedarfs mit einer Nettoladenfläche von mehr als 1'000m2 in Wohn-, Wohn- und Geschäfts-, Kern- und Zentrumszonen und solche mit mehr als 500 m² in Gewerbe- und Industriezonen unterstehen der Quartierplanpflicht und sind unter Berücksichtigung der Grundsätze der kantonalen und kommunalen Raumordnung zulässig. \*
+<sup>2</sup> Neue Verkaufseinheiten für Waren des täglichen und periodischen Bedarfs mit einer Nettoladenfläche von mehr als 1'000 m² in Wohn-, Wohn- und Geschäfts-, Kern- und Zentrumszonen und solche mit mehr als 500 m² in Gewerbe- und Industriezonen unterstehen der Quartierplanpflicht und sind unter Berücksichtigung der Grundsätze der kantonalen und kommunalen Raumordnung zulässig. \*
 
 <sup>3</sup> Der Regierungsrat regelt in der Verordnung das Verfahren, die Berechnung der Nettoladenfläche und die Erschliessungsvoraussetzungen.
 
@@ -567,7 +567,7 @@ beschliesst:[^2]
 
 ###### § 54 Bausperre
 
-<sup>1</sup> Die Baubewilligungsbehörde kann auf Antrag des Gemeinderates oder der Bau- und Umweltschutzdirektion die Entscheidung über die Zulässigkeit von Bauten und Anlagen im Einzelfall für einen Zeitraum von bis zu einem Jahr ausstellen, wenn das Baugesuch Anlass gibt, die Verwirklichung der laufenden Planung zu verunmöglichen oder zu erschweren.
+<sup>1</sup> Die Baubewilligungsbehörde kann auf Antrag des Gemeinderates oder der Bau- und Umweltschutzdirektion die Entscheidung über die Zulässigkeit von Bauten und Anlagen im Einzelfall für einen Zeitraum von bis zu 1 Jahr ausstellen, wenn das Baugesuch Anlass gibt, die Verwirklichung der laufenden Planung zu verunmöglichen oder zu erschweren.
 
 <sup>2</sup> Die Baubewilligungsbehörde verfügt die Ausstellung des Baubewilligungsverfahrens. Einer gegen diese Verfügung erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
 
@@ -703,7 +703,7 @@ beschliesst:[^2]
 
 <sup>3</sup> Mit der Auflage des Neuzuteilungsplanes werden ebenfalls die Entscheide der Schätzungskommission aufgelegt, welche für die Neuzuteilung massgebend sind.
 
-<sup>4</sup> Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission soweit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^8] kostenlos. \*
+<sup>4</sup> Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission so weit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^8] kostenlos. \*
 
 ###### § 70 Genehmigung und Eintrag im Grundbuch
 
@@ -723,7 +723,7 @@ beschliesst:[^2]
 
 <sup>4</sup> Für die Umlegungskosten und für die Ausgleichszahlungen besteht ohne Eintrag im Grundbuch zugunsten der Baulandumlegungsgenossenschaft ein gesetzliches Grundpfandrecht, das allen anderen Pfandrechten vorangeht. Dieses Pfandrecht kann von der Genossenschaft an einen anderen Gläubiger abgetreten werden.
 
-<sup>5</sup> Die Betroffenen können innert der Auflagefrist bei der Schätzungskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Schätzungskommission soweit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet das Enteignungsgericht.
+<sup>5</sup> Die Betroffenen können innert der Auflagefrist bei der Schätzungskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Schätzungskommission so weit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet das Enteignungsgericht.
 
 ## 2.4 Vereinfachtes Verfahren
 
@@ -805,7 +805,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Kommt die Eigentumsbeschränkung einer Enteignung gleich und ist sie für die Eigentümerin bzw. den Eigentümer unzumutbar, können diese beim Enteignungsgericht die Enteignung verlangen (Heimschlagsrecht).
 
-<sup>2</sup> Der gleiche Anspruch steht sowohl der Eigentümerin bzw. dem Eigentümer als auch dem Gemeinwesen dann zu, wenn die Entschädigung mehr als 2 Drittel des Verkehrswertes des ursprünglichen, ungeschmälerten Rechtes ausmacht.
+<sup>2</sup> Der gleiche Anspruch steht sowohl der Eigentümerin bzw. dem Eigentümer als auch dem Gemeinwesen dann zu, wenn die Entschädigung mehr als 2/3 des Verkehrswertes des ursprünglichen, ungeschmälerten Rechtes ausmacht.
 
 <sup>3</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen über die Ausdehnung der Enteignung.
 
@@ -1222,7 +1222,13 @@ beschliesst:[^2]
 
 <sup>2</sup> Das Baubewilligungsverfahren bildet das Leitverfahren. Zuständig für die Koordination ist die Baubewilligungsbehörde.
 
-<sup>3</sup> Erweist sich ein anderes Verfahren als Leitverfahren, hat die dafür zuständige Behörde die Verfahrenskoordination zu übernehmen.
+<sup>3</sup> Bei Bauvorhaben, die auch eine Bewilligung für das Bauen ausserhalb der Bauzone benötigen, ist dieses Bewilligungsverfahren das Leitverfahren. Bei Bauvorhaben, die auch eine Konzession des Kantons benötigen, ist das Konzessionsverfahren das Leitverfahren. \*
+
+###### § 119a \* Verfahrenskoordination und einheitliche Rechtsmittelinstanz
+
+<sup>1</sup> Bei koordinierten Verfahren gemäss § 119 sind die koordiniert ergehenden Verfügungen oder Entscheide mehrerer Behörden bei einer einheitlichen Rechtsmittelinstanz anfechtbar. Es handelt sich dabei um diejenige Rechtsmittelinstanz, welche gemäss der spezifischen Gesetzgebung Rechtsmittelinstanz für Verfügungen und Entscheide im Leitverfahren ist.
+
+<sup>2</sup> Die Rechtsmittelinstanz nimmt eine Überprüfung hinsichtlich Rechtsverletzungen einschliesslich der Überschreitung, Unterschreitung oder des Missbrauchs des Ermessens vor sowie hinsichtlich unrichtiger oder unvollständiger Feststellung des Sachverhalts und Unangemessenheit.
 
 ## 6.2 Baubewilligung
 
@@ -1309,7 +1315,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Wer gegen ein Bauvorhaben Einwendungen hat, kann Einsprache erheben.
 
-<sup>2</sup> Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Einsprachen kann die Baubewilligungsbehörde Verfahrenskosten bis 3000 Fr. erheben.
+<sup>2</sup> Bei offensichtlich unzulässigen oder offensichtlich unbegründeten Einsprachen kann die Baubewilligungsbehörde Verfahrenskosten bis CHF 3000 erheben.
 
 <sup>3</sup> Der Gemeinderat ist verpflichtet, Einsprache zu erheben, wenn Bau- und Planungsvorschriften verletzt sind.
 
@@ -1407,13 +1413,13 @@ beschliesst:[^2]
 
 ###### § 135 Gebühren
 
-<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
+<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird eine Gebühr bis CHF 100'000 erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
 
 <sup>2</sup> Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung erfordern, kann die Gebühr angemessen erhöht werden.
 
-<sup>3</sup> Die Baubewilligungsgebühr fällt zu 2 Dritteln an den Kanton und zu einem Drittel an die Gemeinde. Ist die Gemeinde für die Erteilung der Baubewilligung zuständig, erhält sie 2 Drittel der Gebühr.
+<sup>3</sup> Die Baubewilligungsgebühr fällt zu 2/3 an den Kanton und zu 1/3 an die Gemeinde. Ist die Gemeinde für die Erteilung der Baubewilligung zuständig, erhält sie 2/3 der Gebühr.
 
-<sup>4</sup> Bei Bauvorhaben mit Umweltverträglichkeitsprüfung reduziert sich der Anteil der Gemeinde auf einen Viertel der Gebühr. Ist die Gemeinde für die Erteilung der Baubewilligung zuständig, erhält sie die Hälfte der Gebühr.
+<sup>4</sup> Bei Bauvorhaben mit Umweltverträglichkeitsprüfung reduziert sich der Anteil der Gemeinde auf 1/4 der Gebühr. Ist die Gemeinde für die Erteilung der Baubewilligung zuständig, erhält sie die Hälfte der Gebühr.
 
 <sup>5</sup> Die Bewilligungsgebühr wird auch für Bauvorhaben des Kantons, der Einwohner- und der Bürgergemeinden, der staatlich anerkannten Kirchen und ihren Gemeinden sowie des Kirchen- und Schulgutes erhoben.
 
@@ -1421,7 +1427,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der Gemeinden verstösst, wird mit Busse bestraft. \*
 
-<sup>2</sup> In schweren Fällen kann die Busse auf 100'000 Fr. erhöht werden. \*
+<sup>2</sup> In schweren Fällen kann die Busse auf CHF 100'000 erhöht werden. \*
 
 <sup>3</sup> Widerrechtliche Gewinne werden nach den Bestimmungen des Schweizerischen Strafgesetzbuches eingezogen.
 
@@ -1536,8 +1542,8 @@ GS 33.0289
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1110)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/1111)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2027)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/2028)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1586,6 +1592,9 @@ GS 33.0289
 | 22.05.2014 | 01.01.2015 | Anhang 2 | eingefügt | GS 2014.105 |
 | 18.09.2014 | 01.07.2015 | § 105a | eingefügt | GS 2015.040 |
 | 18.09.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2015.040 |
+| 04.06.2015 | 01.09.2015 | § 119 Abs. 3 | geändert | GS 2015.050 |
+| 04.06.2015 | 01.09.2015 | § 119a | eingefügt | GS 2015.050 |
+| 04.06.2015 | 01.09.2015 | Anhang 1 | Inhalt geändert | GS 2015.050 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1620,6 +1629,8 @@ GS 33.0289
 | § 113 Abs. 4 | 05.02.2004 | 01.07.2004 | eingefügt | GS 35.170 |
 | § 115 | 08.06.2006 | 01.09.2006 | totalrevidiert | GS 35.954 |
 | § 116 | 08.06.2006 | 01.09.2006 | aufgehoben | GS 35.954 |
+| § 119 Abs. 3 | 04.06.2015 | 01.09.2015 | geändert | GS 2015.050 |
+| § 119a | 04.06.2015 | 01.09.2015 | eingefügt | GS 2015.050 |
 | § 121a | 09.12.2009 | 01.10.2010 | eingefügt | GS 37.37 |
 | § 129 Abs. 4 | 16.11.2006 | 01.08.2007 | eingefügt | GS 36.214 |
 | § 133 Abs. 2 | 10.06.2004 | 01.01.2004 | aufgehoben | GS 35.302 |
@@ -1633,6 +1644,7 @@ GS 33.0289
 | § 139a | 22.05.2014 | 01.01.2015 | eingefügt | GS 2014.105 |
 | Anhang 1 | 22.05.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.105 |
 | Anhang 1 | 18.09.2014 | 01.07.2015 | Inhalt geändert | GS 2015.040 |
+| Anhang 1 | 04.06.2015 | 01.09.2015 | Inhalt geändert | GS 2015.050 |
 | Anhang 2 | 22.05.2014 | 01.01.2015 | eingefügt | GS 2014.105 |
 
 [^1]: GS 29.276, SGS 100
