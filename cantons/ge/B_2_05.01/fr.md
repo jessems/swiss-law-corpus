@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 05.01"
 title: "Règlement d’exécution de la loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2015-08-26"
-source: "https://www.lexfind.ch/tolv/175433/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/175434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31423"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ sur la proposition ............. (uniquement pour les arrêtés de nomination, c
 Arrête:
 (texte)
 
-Art. 5 (7) Forme du corps du texte règlementaire
+Art. 5 (7) Forme du corps du texte réglementaire
 Les règlements doivent comporter :
 a) la numérotation des articles et des alinéas;
 b) pour chaque article, des titres et éventuellement des sous-titres.
@@ -80,7 +80,7 @@ Lois constitutionnelles
 
 LE CONSEIL D’ÉTAT
 Arrête:
-La loi constitutionnelle ci-dessus doit être publiée dans la Feuille d’avis officielle avant d’être soumise au vote du Conseil général.
+La loi constitutionnelle ci-dessus doit être publiée dans la Feuille d’avis officielle avant d’être soumise au vote du corps électoral (11).
 ou
 Lois
 
@@ -96,7 +96,7 @@ Le Conseil d’Etat promulgue les lois constitutionnelles et les lois (1) au moy
 LE CONSEIL D’ÉTAT,
 vu l’expiration du délai de référendum;
 ou
-vu l’acceptation par le Conseil général, en date du .............. de la loi constitutionnelle (ou de la loi) ci-dessus;
+vu l’acceptation par le corps électoral (11), en date du .............. de la loi constitutionnelle (ou de la loi) ci-dessus;
 ou
 
 vu l’urgence;
@@ -183,6 +183,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 19.08.2015
+01.09.2015
 
 06.05.1960
 25.05.1989
@@ -194,6 +195,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 26.08.2015
+01.09.2015
 
 Modifications :
 1. n.t. : 6/a-b, 8 phr. 1, 10 phr. 1, 10 in fine
@@ -206,3 +208,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (13)
 9. n.t. : rectification selon 7C/1, B 2 05 (13)
 10. n.t. : 9
+11. n.t. : rectification selon 7C/1, B 2 05 (8, 10)
