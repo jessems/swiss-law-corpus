@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.27"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die berufliche Vorsorge für die Arbeitnehmerinnen und Arbeitnehmer der Evangelischen Kirchgemeinden und der Evangelischen Landeskirche"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.27/versions/925/show_as_json"
+version: "2015-09-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.27/versions/1177/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18186"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die berufliche Vorsorge für die Arbeitnehmerinnen und Arbeitnehmer der Evangelischen Kirchgemeinden und der Evangelischen Landeskirche
 
-vom 26.06.1995 (Stand 01.01.1995)
+vom 26.06.1995 (Stand 01.09.2015)
 
 ###### § 1 PERKOS
 
@@ -35,11 +35,11 @@ vom 26.06.1995 (Stand 01.01.1995)
 
 ###### § 5 Rechnungs- und Geschäftsprüfungskommission der Stiftung
 
-<sup>1</sup> Die Geschäftsprüfungskommission der Synode wählt aus den Mitgliedern der Synode eine Vertreterin oder einen Vertreter der Landeskirche in die Rechnungs- und Geschäftsprüfungskommission der PERKOS.
+<sup>1</sup> Die Geschäftsprüfungskommission der Synode wählt aus den Mitgliedern der Evangelischen Landeskirche eine Vertreterin oder einen Vertreter der Landeskirche in die Geschäftsprüfungskommission der PERKOS (Pensionskasse evangelisch-reformierter Kirchen in der Ostschweiz)[^1]. \*
 
 ###### § 6 Versicherte Personen
 
-<sup>1</sup> Bei der PERKOS sind die folgenden dem Versicherungsobligatorium gemäss dem Bundesgesez über die berufliche Vorsorge (BVG)[^1] unterstehenden Arbeitnehmerinnen und Arbeitnehmer zu versichern:
+<sup>1</sup> Bei der PERKOS sind die folgenden dem Versicherungsobligatorium gemäss dem Bundesgesez über die berufliche Vorsorge (BVG)[^2] unterstehenden Arbeitnehmerinnen und Arbeitnehmer zu versichern:
 
 - a. Pfarrerinnen, Pfarrer und Diakone der Gemeinden;
 - b. Inhaber und Inhaberinnen regionaler oder landeskirchlicher Pfarrämter;
@@ -73,5 +73,7 @@ vom 26.06.1995 (Stand 01.01.1995)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 26.06.1995 | 01.01.1995 | Erstfassung | - |
+| § 5 Abs. 1 | 22.06.2015 | 01.09.2015 | geändert | 33/2015 |
 
-[^1]: SR 831.40
+[^1]: Von der Synode genehmigt am 22. Juni 2015 in Kreuzlingen.
+[^2]: SR 831.40
