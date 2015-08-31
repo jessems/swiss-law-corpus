@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/92965/de"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/92966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.1
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 1)
-vom 3. Juli 1991 (Stand 1. Juni 2015)
+vom 3. Juli 1991 (Stand 1. September 2015)
 
 1. Sachliche Zuständigkeit
 § 1
@@ -38,14 +38,11 @@ ZGB).
 Kindes- und Erwachsenenschutzbehörde
 1 Die Kindes- und Erwachsenenschutzbehörde ist für Aufgaben und Entscheide
 zuständig, die ihr gemäss Bundesrecht zugewiesen sind. Der Regierungsrat bezeichnet die einzelnen Aufgaben und Entscheide.
-2 Zudem beurteilt sie Beschwerden gegen Freiheitsbeschränkungen im Sinne der
-§§ 33c bis e in Verbindung mit § 45 Absatz 2 des Gesetzes über das Gesundheitswesen2).
+2 … *
 
 1)
-2)
 
 SR 210
-810.1
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -1175,6 +1172,7 @@ Erlass
 § 2 Abs. 1, 5.
 § 2 Abs. 1, 6.
 §3
+§ 3 Abs. 2
 §4
 § 6 Abs. 1, 1.
 §8
@@ -1207,7 +1205,6 @@ Titel 2.1bis.
 § 18
 § 22
 § 23
-§ 23a
 
 Beschluss
 03.07.1991
@@ -1220,6 +1217,7 @@ Beschluss
 29.02.2012
 29.02.2012
 29.02.2012
+03.12.2014
 29.02.2012
 29.02.2012
 10.05.2000
@@ -1250,7 +1248,6 @@ Beschluss
 29.02.2012
 29.02.2012
 10.05.2000
-05.05.2004
 05.05.2004
 05.05.2004
 
@@ -1265,6 +1262,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.09.2015
 01.01.2013
 01.01.2013
 01.01.2001
@@ -1295,7 +1293,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2001
-01.06.2005
 01.06.2005
 01.06.2005
 
@@ -1310,6 +1307,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1342,7 +1340,6 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
 
 Amtsblatt
 ABl. 7/1992
@@ -1355,6 +1352,7 @@ ABl. 10/2012
 ABl. 10/2012
 ABl. 10/2012
 ABl. 10/2012
+ABl. 50/2014
 ABl. 10/2012
 ABl. 10/2012
 ABl. 20/2000
@@ -1385,7 +1383,6 @@ ABl. 20/2000
 ABl. 10/2012
 ABl. 10/2012
 ABl. 20/2000
-ABl. 19/2004
 ABl. 19/2004
 ABl. 19/2004
 
@@ -1393,6 +1390,7 @@ ABl. 19/2004
 
 210.1
 Element
+§ 23a
 § 23b
 § 23c
 § 35
@@ -1437,13 +1435,13 @@ Titel 5.6.
 § 68 Abs. 1, 6.
 § 68 Abs. 1, 6a.
 § 68 Abs. 1, 7.
-§ 68 Abs. 1, 8.
 
 28
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
 Beschluss
+05.05.2004
 05.05.2004
 05.05.2004
 09.09.1999
@@ -1488,9 +1486,9 @@ Beschluss
 04.07.2007
 27.03.2013
 25.08.1999
-21.12.2011
 
 Inkrafttreten
+01.06.2005
 01.06.2005
 01.06.2005
 01.01.2000
@@ -1535,11 +1533,11 @@ Inkrafttreten
 01.01.2008
 01.08.2013
 01.01.2000
-01.01.2013
 
 Änderung
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1582,9 +1580,9 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 
 Amtsblatt
+ABl. 19/2004
 ABl. 19/2004
 ABl. 19/2004
 ABl. 23/1999
@@ -1629,13 +1627,13 @@ ABl. 50/1993
 ABl. 28/2007
 ABl. 14/2013
 ABl. 35/1999
-ABl. 1/2011
 
 210.1
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
 Element
+§ 68 Abs. 1, 8.
 § 68 Abs. 2
 § 69
 § 71 Abs. 2
@@ -1647,6 +1645,7 @@ Element
 § 84
 
 Beschluss
+21.12.2011
 15.12.1993
 29.02.2012
 15.12.1993
@@ -1658,6 +1657,7 @@ Beschluss
 29.02.2012
 
 Inkrafttreten
+01.01.2013
 01.01.1994
 01.01.2013
 01.01.1994
@@ -1669,6 +1669,7 @@ Inkrafttreten
 30.06.2012
 
 Änderung
+eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -1680,6 +1681,7 @@ eingefügt
 geändert
 
 Amtsblatt
+ABl. 1/2011
 ABl. 50/1993
 ABl. 10/2012
 ABl. 50/1993
