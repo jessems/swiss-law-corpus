@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "126.21"
 title: "Tarif der Verwaltungsgebühren"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/23184/de"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/23185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5274"
 format: "pdf"
 ---
@@ -68,8 +68,19 @@ Fr.
 staatlichen Aufsicht unterstehen (Bewilligungen
 für Finanzierungen oder für Geschäfte mit
 Finanzcharakter)
+150–3500
 a)
-…
+Prüfung
+und
+Genehmigung
+von
+Bebauungs-, Alignements-, Baugrenzen-,
+Parzellierungs- und andern ähnlichen
+Plänen und deren Änderung, wenn diese
+Verrichtungen von Dienststellen und
+Organen durchgeführt werden, die keinen
+eigenen Tarif in diesem Bereich haben
+400–10 000
 b)
 Prüfung und Genehmigung von Plänen
 betreffend
@@ -79,17 +90,20 @@ Instandstellung und Korrektion von
 Gemeindestrassen, Trottoirs, Brücken,
 Kanalisationen, städtebauliche Objekte
 auf Kantonsstrassen usw.
+100–2000
 c)
 ...
 d)
 Bewilligung von dauernden Verkehrsbeschränkungen auf Gemeindestrassen
 und öffentlichen Zufahrtswegen
+100–2000
 e)
 Studien betreffend Signalisation von
 Gemeindestrassen
 und
 öffentlichen
 Zufahrtswegen
+100–2000
 f)
 ...
 g)
@@ -101,20 +115,29 @@ Erteilung einer Bewilligung oder eines
 Antrags für die Erstellung oder die
 Inbetriebnahme einer Seilbahn oder eines
 Skilifts und Kontrolle der Einrichtungen
+150–3000
 j)
 Erstellung von Berichten, Dokumenten
 und
 Anträgen
 betreffend
 die
+50–3000
 Luftsicherheit
 k)
 Erteilung einer Bewilligung oder einer
 Stellungnahme für die Erstellung oder
 den Betrieb von Rohrleitungsanlagen zur
 Beförderung flüssiger oder gasförmiger
+2
+
+Verwaltungsgebühren – T
+
+126.21
+Fr.
+
 Brenn- oder Treibstoffe
-l)
+500–5000
 Entscheid zur Abfallbewirtschaftung
 (Bewilligung
 zum
@@ -125,34 +148,8 @@ Entsorgungsanlagen,
 Transport
 von
 Sonderabfällen, Entleerung, Sanierung
-
-150–3500
-
-100–2000
-
-100–2000
-
-100–2000
-
-150–3000
-50–3000
-
-500–5000
-
-2
-
-Verwaltungsgebühren – T
-
-126.21
-Fr.
-
-7.
-
-8.
-
-9.
-
 usw.)
+100–5 000
 Bewilligungen an Private:
 a)
 ...
@@ -171,9 +168,11 @@ a)
 Übertragung des Enteignungsrechts oder
 Bewilligung zum Enteignen auf dem
 Gebiet einer Drittgemeinde
+100–500
 b)
 Entscheid über Einsprachen gegen die
 Enteignung
+50–2000
 c)
 Erstellung, Wiedererstellung und Umbau
 eines Gebäudes
@@ -183,19 +182,46 @@ Entfernung
 von
 öffentlichen
 Verkehrswegen oder Wäldern
+50–1300
 d)
 Strassenpolizeiliche Bewilligung für eine
 dauernde oder zeitweilige Einrichtung
+50–1300
 e)
-…
+Bewilligungsgesuch
+(Standort,
+Bau,
+Abbruch, Materialabbau) – Prüfung und
+Entscheid, wenn diese Verrichtungen von
+Dienststellen und Organen durchgeführt
+werden, die keinen eigenen Tarif in
+diesem Bereich haben
+100–10 000
 f)
 ...
 g)
 Ablenkung einer Quelle oder eines
 Flusslaufes
+50–500
+l)
+
+7.
+
+8.
+
+3
+
+Verwaltungsgebühren – T
+
+126.21
+Fr.
+
 h)
-Rodungsbewilligung
 i)
+
+9.
+
+Rodungsbewilligung
 Genehmigung
 von
 Waldbewirtschaftungsplänen
@@ -209,52 +235,32 @@ c)
 …
 d)
 …
-
-100–5 000
-
-100–500
-50–2000
-
-50–1300
-50–1300
-
-50–500
-100–500
-100–200
-
-50–300
-
-3
-
-Verwaltungsgebühren – T
-
-126.21
-Fr.
-
 e)
-f)
-g)
-
-h)
-i)
-
-j)
-
 Darlehensgewährung
 gegen
 Viehverpfändung
+f)
 Genehmigung
 von
 Statuten
 oder
 Reglementen sowie der Änderungen
+g)
 Anerkennung der landwirtschaftlichen
 Betriebe, Sömmerungsbetriebe, Betriebsund Tierhaltungsgemeinschaften
+h)
 ...
+i)
 Bewilligung für die Aufnahme von
 Kindern in einer familienergänzenden
 Betreuungseinrichtung
+j)
 …
+
+100–500
+100–200
+
+50–300
 
 100
 50–3000
@@ -274,33 +280,13 @@ Patente
 bis
 12 .
 …
-ter
-12 .
+12ter.
 …
 13.
 …
-13bis.
+bis
+13 .
 …
-14.
-…
-15.
-...
-16.
-...
-17.
-Ernennung zum Notar und Notariatspatent
-18.
-Bewilligung für ein Notariatspraktikum
-Erneuerung der Bewilligung
-19.
-Geometerpatent
-
-600
-120
-120
-450
-
-Beglaubigungen
 
 4
 
@@ -309,19 +295,33 @@ Verwaltungsgebühren – T
 126.21
 Fr.
 
-20.
-21.
+14.
+15.
+16.
+17.
+18.
+19.
 
+…
+...
+...
+Ernennung zum Notar und Notariatspatent
+Bewilligung für ein Notariatspraktikum
+Erneuerung der Bewilligung
+Geometerpatent
+
+Beglaubigungen
+20.
 Beglaubigung
 von
 Heimatscheinen
 und
 Zivilstandsurkunden
+21.
 Beglaubigung von notariellen Urkunden,
 Vollmachten, Bescheinigungen, usw.
 Für Abschriften (Doppel) wird die Gebühr auf
 die Hälfte ermässigt.
-
 Bescheinigungen
 22.
 Ausfertigung eines Zeugnisses über geltendes
@@ -351,23 +351,11 @@ Fotokopie, pro A4-Seite
 Verrichtungen der kantonalen Verwaltung im
 Interesse von Gemeinden oder Privaten und
 Konsultationen ähnlicher Natur
-27.
-a)
-Übergabe einer Gemeindekasse
-b)
-Finanzplanung einer Gemeinde oder eines
-Gemeindeverbandes
-c)
-Steuer- oder Buchführungsexpertisen
-d)
-Einrichtung einer Gemeindebuchhaltung
-auf Informatik
-e)
-Hilfe beim Rechnungsabschluss einer
-Gemeinde
-f)
-Prüfung eines Gemeindereglements ohne
-abschliessende Stellungnahme
+
+600
+120
+120
+450
 
 5
 10–200
@@ -381,12 +369,7 @@ abschliessende Stellungnahme
 0.50
 
 50–1500
-200–3000
-200–6000
-200–50 000
-200–6000
-150–2000
-50–3000
+
 5
 
 126.21
@@ -395,13 +378,31 @@ Verwaltungsgebühren – T
 
 Fr.
 
-g)
+27.
 
 28.
 
 29.
 30.
 
+a)
+b)
+
+Übergabe einer Gemeindekasse
+Finanzplanung einer Gemeinde oder eines
+Gemeindeverbandes
+c)
+Steuer- oder Buchführungsexpertisen
+d)
+Einrichtung einer Gemeindebuchhaltung
+auf Informatik
+e)
+Hilfe beim Rechnungsabschluss einer
+Gemeinde
+f)
+Prüfung eines Gemeindereglements ohne
+abschliessende Stellungnahme
+g)
 Erstellung eines Rechtsgutachtens auf
 Verlangen einer Gemeinde oder eines
 Gemeindeverbands (Kostenbeteiligung)
@@ -418,6 +419,13 @@ Reisespesen,
 Drucklegung, Ausfertigung, Porti, Telefon usw.)
 ...
 Amtliche Übersetzung, je Seite
+
+200–3000
+200–6000
+200–50 000
+200–6000
+150–2000
+50–3000
 
 150–3500
 
@@ -436,25 +444,29 @@ Die im gegenwärtigen Tarif festgesetzten Gebühren werden bei der
 Staatskanzlei, den Oberämtern, den Finanzdiensten oder bei der
 betreffenden Direktion entrichtet und an die Finanzverwaltung
 weitergeleitet. Die betreffenden Dienstabteilungen führen die
+6
+
+126.21
+
+Verwaltungsgebühren – T
+
 erforderlichen
 Kontrollen
-und
-erstellen
-allvierteljährlich
-die
 Einnahmenausweise.
+
+und
+
+erstellen
+
+allvierteljährlich
+
+die
+
 Art. 4
 Vom Gesuchsteller kann nach Massgabe des Gesetzes über die
 Verwaltungsrechtspflege ein Kostenvorschuss verlangt werden.
 Art. 5
 Die besondern Tarife der Direktionen bleiben vorbehalten.
-
-6
-
-Verwaltungsgebühren – T
-
-126.21
-
 Art. 6
 Der Tarif der Verwaltungsabgaben und -gebühren vom 24. Dezember 1963
 ist aufgehoben.
