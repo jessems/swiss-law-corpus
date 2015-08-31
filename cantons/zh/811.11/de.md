@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "811.11"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2008-07-01"
-source: "https://zh.odat.ch/cc/811.11-061.html"
+version: "2015-09-01"
+source: "https://zh.odat.ch/cc/811.11-090.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23027"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Verordnung über die universitären Medizinalberufe (MedBV)
 
 Der Regierungsrat,
 
-gestützt auf Art. 37 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006 (MedBG)[^2], Art. 27a der Arzneimittelverordnung vom 17. Oktober 2001 (VAM)[^3] sowie §§ 3 Abs. 2, 6 Abs. 2 und 3, 34, 45 und 61 Abs. 6 des Gesundheitsgesetzes vom 2. April 2007 (GesG)[^4],
+gestützt auf Art. 37 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006 (MedBG)[^2], Art. 27 a der Arzneimittelverordnung vom 17. Oktober 2001 (VAM)[^3] sowie §§ 3 Abs. 2, 6 Abs. 2 und 3, 34, 45 und 61 Abs. 6 des Gesundheitsgesetzes vom 2. April 2007 (GesG)[^4],
 
 beschliesst:
 
@@ -87,7 +87,7 @@ Die Bewilligung wird jeweils für die Dauer von zehn Jahren erteilt, jedoch län
 - b. für den betreffenden Masterstudiengang immatrikuliert sind und
 - c. seit der Immatrikulation für den Masterstudiengang die gemäss geltender Studienordnung erforderliche Anzahl Kreditpunkte geleistet haben.
 
-<sup>2</sup> Die Beschäftigung einer Praktikantin oder eines Praktikanten während längstens sechs innerhalb von zwölf Monaten ist ohne Bewilligung zulässig. Der Beginn des Praktikums ist der zuständigen Stelle zu melden.
+<sup>2</sup> Die Beschäftigung einer Praktikantin oder eines Praktikanten während längstens acht innerhalb von zwölf Monaten ist ohne Bewilligung zulässig.[^6]
 
 <sup>3</sup> Längerdauernde Praktika bedürfen der Bewilligung der zuständigen Stelle. Die Bewilligung wird für längstens ein Jahr erteilt. Sie kann aus wichtigen Gründen verlängert werden.
 
@@ -230,13 +230,19 @@ Für die Beschäftigung von Chiropraktorinnen und Chiropraktoren in Spitälern, 
 
 ## 4. Abschnitt: Apothekerinnen und Apotheker
 
-###### § 24 Tätigkeitsbereich
+###### § 24[^6] Tätigkeitsbereich
 
 <sup>1</sup> Bewilligungen der zuständigen Stelle berechtigen Heilmittel in Verkehr zu bringen.
 
 <sup>2</sup> Apothekerinnen und Apotheker dürfen in öffentlichen Apotheken Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten übernehmen, sofern sie aufgrund ihrer Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der Wissenschaften auszuführen.
 
-<sup>3</sup> Apothekerinnen und Apotheker sind im Sinne von Art. 27 a VAM[^3] im Rahmen ihrer Berufsausübung zur Anwendung von Arzneimitteln berechtigt.
+<sup>3</sup> Sie sind im Rahmen ihrer Berufsausübung zur Anwendung von verschreibungspflichtigen und nicht verschreibungspflichtigen Arzneimitteln berechtigt. Mit Bewilligung der Gesundheitsdirektion sind sie befugt, ohne ärztliche Verschreibung an gesunden Personen ab 16 Jahren folgende Impfungen vorzunehmen:
+
+- a. Impfung gegen Grippe,
+- b. Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
+- c. Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die erste Impfung durch eine Ärztin oder einen Arzt erfolgt ist.
+
+<sup>4</sup> Die Bewilligung nach Abs. 3 Satz 2 wird Apothekerinnen und Apothekern erteilt, die über eine genügende fachliche Aus- oder Weiterbildung verfügen.
 
 ###### § 25 Tätigkeit in Institutionen des Gesundheitswesens
 
@@ -314,3 +320,4 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^3]: SR 812.212.21.
 [^4]: LS 810.1.
 [^5]: SR 832.102.
+[^6]: Fassung gemäss RRB vom 27. Mai 2015 (OS 70, 305; ABl 2015-06-05). In Kraft seit 1. September 2015 (ABl 2015-09-18).
