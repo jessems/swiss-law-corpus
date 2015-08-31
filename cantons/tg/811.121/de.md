@@ -1,59 +1,51 @@
 ---
 jurisdiction: "TG"
 number: "811.121"
-title: "Verordnung des Regierungsrates über Berufe des Gesundheitswesens"
+title: "Verordnung des Regierungsrates über Berufe und Einrichtungen des Gesundheitswesens"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/90137/de"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/90141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18164"
 format: "pdf"
 ---
 
 811.121
 
-Verordnung des Regierungsrates über Berufe des
-Gesundheitswesens
-vom 17. August 2004 (Stand 1. Juli 2014)
+Verordnung des Regierungsrates über Berufe und
+Einrichtungen des Gesundheitswesens
+vom 25. August 2015 (Stand 1. September 2015)
 
 1. Gemeinsame Bestimmungen
 § 1
 Geltungsbereich
-1 Diese Verordnung regelt die Berechtigung zur selbständigen Ausübung der Berufe
-des Gesundheitswesens.
+1 Diese Verordnung regelt:
+1.
+die Bewilligung für die selbständige und die unselbständige Ausübung von
+universitären Medizinalberufen;
+2.
+die Bewilligung für die selbständige Ausübung von nichtuniversitären Medizinalberufen;
+3.
+die Betriebsbewilligung für die stationären und ambulanten Einrichtungen des
+Gesundheitswesens.
+2 Soweit diese Verordnung keine Bestimmungen enthält, richtet sich die Anwendung
+von Heilmitteln durch die zur Ausübung von Medizinalberufen berechtigten Personen nach der Verordnung des Regierungsrates betreffend Heilmittel (Heilmittelver ordnung)1).
 § 2
-Bewilligungspflichtige Tätigkeiten
-1 Folgende Tätigkeiten bedürfen einer Bewilligung:
-1.
-Feststellen, Vorbeugen und Behandeln von Gesundheitsstörungen an Mensch
-und Tier;
-2.
-Inverkehrbringen von Mitteln zur Vorbeugung, Erkennung und Behandlung
-von Gesundheitsstörungen (Heilmittel);
-3.
-Durchführung medizinischer Analysen;
-4.
-Behandeln von Schwangeren;
-5.
-Geburtshilfe.
+Bewilligungsvoraussetzungen
+1 Die Bewilligung zur Berufsausübung oder zum Betrieb einer Einrichtung des Gesundheitswesens erhält, wer die allgemeinen Voraussetzungen des Gesetzes über das
+Gesundheitswesen (Gesundheitsgesetz) 2) und die in dieser Verordnung und in der
+Heilmittelverordnung geregelten besonderen Voraussetzungen erfüllt.
+2 Das zuständige Departement bezeichnet die für die Bewilligung notwendigen besonderen Anforderungen und Unterlagen. Es kann Weisungen dazu erlassen.
+3 Gesuche sind schriftlich einzureichen.
 § 3
-Abgrenzung
-1 Soweit damit keine Krankheitsfeststellung oder Heilbehandlung verbunden sind,
-fallen insbesondere folgende Tätigkeiten nicht unter die Bewilligungspflicht:
-1.
-Gesundheits- und Sportmassage;
-2.
-Gymnastik und Haltungsturnen mit Gesunden;
-3.
-äussere ungefährliche Anwendungen zu kosmetischen Zwecken mit Ausnahme der Behandlung von Erkrankungen der Haut, der Haare, der Nägel und des
-Unterhautzellgewebes;
-4.
-Bildung und Schulung körperlich oder geistig Behinderter;
-5.
-Übungsbehandlung von Sprachstörungen mit Ausnahme der klinischen Logopädie;
-6.
-psychologische Beratung und psychotechnische Beurteilung gesunder Personen;
-7.
-Ernährungsberatung von Gesunden.
+Befristung der Bewilligung
+1 Bewilligungen für die selbständige Berufsausübung sowie für Einrichtungen des
+Gesundheitswesens werden in der Regel unbefristet erteilt, jene für unselbständige
+Berufsausübung jeweils für höchstens fünf Jahre.
+1)
+2)
+
+812.2
+810.1
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -61,963 +53,493 @@ Ernährungsberatung von Gesunden.
 
 811.121
 
-RRV Berufe des Gesundheitswesens
+RRV Berufe und Einrichtungen des Gesundheitswesens
+
+Das zuständige Departement erlässt Weisungen über die Anforderungen und das
+Verfahren für die Verlängerung von Bewilligungen über das 70. Altersjahr hinaus.
+3 Bewilligungen für Einrichtungen des Gesundheitswesens gemäss §§ 24 und 25 Gesundheitsgesetz1) werden jeweils für die Dauer von höchstens zehn Jahren erteilt.
+4 Bewilligungen können auf Gesuch erneuert werden.
+2
 
 § 4
-Erteilung der Bewilligung
-1 Die Bewilligung zur selbständigen Berufausübung erhält, wer die allgemeinen Voraussetzung der Berufsausübung gemäss § 16 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz)1) und die in dieser Verordnung geregelten speziellen Voraussetzungen erfüllt.
-2 Personen, die über ein ausländisches Diplom oder einen ausländischen Ausweis
-verfügen, haben das Vorhandensein der genügenden Fachkenntnisse durch den
-Nachweis der Gleichwertigkeit ihrer Ausbildung zu belegen.
+Meldepflicht
+1 Die selbständig tätige Person und die Einrichtung melden der zuständigen Stelle
+schriftlich insbesondere:
+1.
+Aufnahme, Verlegung und Aufgabe der Tätigkeit oder Betriebsführung sowie
+wesentliche Änderungen des Leistungsbereichs und Betriebskonzepts;
+2.
+Ausübung der Tätigkeit oder Betriebsführung an mehr als einem Standort;
+3.
+Namenswechsel;
+4.
+für die Tätigkeit oder Betriebsführung wesentliche personelle Mutationen, insbesondere Wechsel in der Betriebs- oder Fachbereichsleitung.
 § 5
-Gleichwertigkeit ausländischer Diplome und Ausweise
-1 Der Nachweis der Gleichwertigkeit der Ausbildung wird durch die Anerkennung
-der ausländischen Diplome und Ausweise durch die vom Bund oder den Kantonen
-dafür bezeichneten Stellen erbracht.
-2 Bei Berufen, bei denen keine vom Bund oder den Kantonen bezeichnete Stelle besteht, entscheidet über die Gleichwertigkeit der Ausbildung das zuständige Departement.
-§ 6
-Gesuchsunterlagen: 1. Im Allgemeinen
-1 Mit dem Gesuch um Erteilung einer Berufsausübungsbewilligung sind insbesondere folgende Unterlagen einzureichen: *
-1. * gemäss der Bundesgesetzgebung und den kantonalen Rechtsgrundlagen vorgeschriebene Diplome und Ausweise über die berufliche Aus-, Weiter- und
-Fortbildung sowie Nachweis über die bisherige berufliche Tätigkeit (Curriculum);
-2. * aktueller Auszug aus dem Zentralstrafregister;
-3. * aktueller Auszug aus dem Betreibungsregister;
-4. * Bestätigung, dass im Zeitpunkt des Gesuchs gegen den Gesuchsteller oder die
-Gesuchstellerin kein Strafverfahren hängig ist (Selbstdeklaration);
-5. * Bestätigung des Kantons, in dem die Tätigkeit zuletzt ausgeübt wurde, dass
-die Berufsausübung zu keinen Beanstandungen Anlass gegeben hat;
-6. * Bestätigung, dass keine schwerwiegenden gesundheitlichen Störungen vorliegen, die eine einwandfreie Berufsausübung verunmöglichen (Selbstdeklaration);
-7. * Ausweis über das Vorhandensein der zur Berufsausübung nötigen Räume und
-Einrichtungen, einschliesslich Grundrissplan;
-8. * Police der Berufshaftpflichtversicherung des Gesuchstellers oder der Gesuchstellerin;
-9. * Gesuch zur Führung einer ärztlichen Privatapotheke.
-2 Gesuche sind in Briefform einzureichen. *
+Werbung und Bekanntmachung
+1 Bei Bekanntmachungen sind die selbständig tätigen Personen namentlich zu nennen.
+2 Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über
+die akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder des Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden.
+3 Die Verwendung von Fachtiteln und die Bezeichnung als Spezialist oder Spezialistin sowie die Bezeichnung als Fach- oder Spezialpraxis für eine bestimmte Fachrichtung setzen einen eidgenössischen oder eidgenössisch anerkannten ausländischen
+Weiterbildungstitel oder einen Weiterbildungstitel eines gesamtschweizerischen
+Berufsverbands voraus.
+4 Hinweise auf besondere Fachkenntnisse setzen den Nachweis überdurchschnittlicher theoretischer Kenntnisse und praktischer Fähigkeiten voraus.
+
 1)
 
 2
 
 810.1
 
-RRV Berufe des Gesundheitswesens
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
 811.121
 
-Die zuständigen Stellen können weitere für die Prüfung der persönlichen und sachlichen Bewilligungsvoraussetzungen nötige Unterlagen verlangen. *
-3
-
+2. Universitäre Medizinalberufe
+§ 6
+Besondere Bewilligungsvoraussetzungen
+1 Die Bewilligungsvoraussetzungen und Berufspflichten der selbständig und unselbständig tätigen Medizinalpersonen richten sich nach § 10 Gesundheitsgesetz, jene
+der selbständig tätigen zusätzlich nach dem Bundesgesetz über universitären Medizinalberufe (MedBG)1).
 § 7
-2. Ausländische Diplome und Ausweise
-1 Personen, die über ein ausländisches Diplom oder einen ausländischen Ausweis
-verfügen, haben mit dem Gesuch um Erteilung einer Bewilligung zur Berufsausübung insbesondere einzureichen: *
-1. * Originale oder beglaubigte Abschriften des ausländischen Diploms oder Ausweises und der Nachweis über die berufliche Aus-, Weiter- und Fortbildung
-sowie Nachweis über die bisherige berufliche Tätigkeit (Curriculum);
-2. * aktueller Auszug aus dem Zentralstrafregister und gleichwertiges Dokument
-des Herkunftsstaates;
-3. * aktueller Auszug aus dem Betreibungsregister;
-4. * Bestätigung, dass im Zeitpunkt des Gesuchs gegen den Gesuchsteller oder die
-Gesuchstellerin kein Strafverfahren hängig ist (Selbstdeklaration);
-5. * Bestätigung des Kantons oder des Herkunftsstaates, in dem die Tätigkeit zuletzt ausgeübt wurde, dass die Berufsausübung zu keinen Beanstandungen Anlass gegeben hat;
-6. * Bestätigung, dass keine schwerwiegenden gesundheitlichen Störungen vorliegen, die eine einwandfreie Berufsausübung verunmöglichen (Selbstdeklaration);
-7. * Ausweis über das Vorhandensein der zur Berufsausübung nötigen Räume und
-Einrichtungen, einschliesslich Grundrissplan;
-8. * Police der Berufshaftpflichtversicherung des Gesuchstellers oder der Gesuchstellerin;
-9. * Gesuch zur Führung einer ärztlichen Privatapotheke.
-2 Den Unterlagen, die nicht in der Amtssprache abgefasst sind, ist neben dem Urtext
-eine beglaubigte Übersetzung beizufügen. *
-3 Bei Gesuchen um Erteilung einer Bewilligung zur unselbständigen Berufsausübung
-ist zusätzlich ein Gesuch der medizinisch verantwortlichen Person erforderlich. *
-4 Gesuche sind in Briefform einzureichen. *
-5 Die zuständigen Stellen können weitere Unterlagen verlangen, die für die Prüfung
-der persönlichen und sachlichen Bewilligungsvoraussetzungen erforderlich sind. *
-6 Die ausländerrechtlichen Bestimmungen bleiben vorbehalten. *
+Unselbständig tätige Medizinalpersonen
+1 Mit einer Bewilligung zur unselbständigen Berufsausübung arbeiten universitäre
+Medizinalpersonen, die sich in Weiterbildung befinden oder nicht selbständig im
+Sinne von § 8 Absatz 1 Gesundheitsgesetz2) tätig sind.
+
+3. Nichtuniversitäre Medizinalberufe
+3.1. Bewilligung zur Berufsausübung
+§ 8
+Bewilligungspflichtige Berufe
+1 Bewilligungspflichtig ist die selbständige Ausübung folgender Berufe:
+1.
+Dentalhygieniker und Dentalhygienikerin;
+2.
+Drogist und Drogistin;
+3.
+Ergotherapeut und Ergotherapeutin;
+4.
+Ernährungsberater und Ernährungsberaterin;
+5.
+Hebamme;
+6.
+Klinischer Logopäde und klinische Logopädin;
+7.
+Leiter und Leiterin eines medizinischen Labors;
+8.
+Medizinischer Masseur und medizinische Masseurin;
+9.
+Naturheilpraktiker und Naturheilpraktikerin;
+10. Optometrist und Optometristin;
+11. Osteopath und Osteopathin;
+12. Pflegefachmann und Pflegefachfrau;
+13. Physiotherapeut und Physiotherapeutin;
+14. Podologe und Podologin;
+15. Psychotherapeut und Psychotherapeutin;
+16. Rettungssanitäter und Rettungsanitäterin;
+17. Zahntechniker und Zahntechnikerin.
+1)
+2)
+
+SR 811.11
+810.1
 
 3
 
 811.121
 
-RRV Berufe des Gesundheitswesens
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
-§ 7a *
-Ambulante ärztliche Einrichtungen
-1 Beim Departement können eine Betriebsbewilligung beantragen:
-1.
-Einrichtungen gemäss Artikel 36a des Bundesgesetzes über die Krankenversicherung (KVG)1), die der ambulanten Krankenpflege durch Ärzte und Ärztinnen dienen;
-2.
-Einrichtungen, in denen Ärzte und Ärztinnen Patienten und Patientinnen im
-Rahmen besonderer Vereinbarungen mit einer oder mehreren Krankenversicherungen behandeln;
-3.
-Einrichtungen, die medizinische Dienstleistungen ausschliesslich für andere
-Leistungserbringer im diagnostischen oder Behandlungsbereich anbieten, namentlich in den Bereichen diagnostische Radiologie oder Pathologie.
-2 Die Bewilligung wird erteilt, wenn die Einrichtung:
-1.
-über die für das Leistungsangebot notwendigen Räume und Ausstattungen
-verfügt;
-2.
-genügend qualifiziertes Personal in ausreichender Zahl beschäftigt;
-3.
-die gegenüber der Bewilligungsbehörde gesamtverantwortliche Leitungsperson und deren Stellvertretung bezeichnet hat, die über Bewilligungen zur selbständigen Berufsausübung als Arzt oder Ärztin verfügen und die für die Einhaltung der gesundheitspolizeilichen Vorschriften durch den Betrieb und seine
-Mitarbeiter und Mitarbeiterinnen verantwortlich sind;
-4.
-über eine geeignete Qualitätssicherung verfügt sowie eine sorgfältige, nach
-anerkannten Grundsätzen des Berufs, der Ethik und der Wirtschaftlichkeit ausgerichtete Leistungserbringung gewährleistet;
-5.
-eine der Art und dem Risiko der Leistungserbringung angemessene Betriebshaftpflichtversicherung abgeschlossen hat.
-3 Die Bewilligung kann natürlichen und juristischen Personen erteilt werden.
-4 Medizinalpersonen und Angehörige anderer Gesundheitsberufe, die in einer Einrichtung der ambulanten Krankenpflege tätig sind, müssen über die gemäss den Vorschriften des Gesundheitsgesetzes und dieser Verordnung notwendigen Berufsausübungsbewilligungen verfügen und haben die damit verbundenen Pflichten zu erfüllen. § 12 dieser Verordnung gilt für Einrichtungen sinngemäss.
-§ 8
-Tätigkeitsbereich
-1 Dem Bewilligungsinhaber oder der Bewilligungsinhaberin sind nur jene Tätigkeiten erlaubt, für die eine Bewilligung zur selbständigen Berufsausübung erteilt worden ist.
+§ 9
+Beschäftigung unselbständig Tätiger
+1 Die Beschäftigung unselbständig tätiger nichtuniversitärer Medizinalpersonen ist
+nicht bewilligungspflichtig.
+2 Eine unselbständig tätige Person, die im bewilligungspflichtigen Bereich tätig ist,
+muss über das für die selbständige Berufsausübung erforderliche Diplom verfügen.
+Für die unselbständige Tätigkeit von Drogisten und Drogistinnen genügt das eidgenössische Fähigkeitszeugnis als Drogist oder Drogistin.
+3 Die fachlich verantwortliche Person stellt die genügende Aufsicht auch bei ihrer
+Abwesenheit sicher.
+4 Wer sich in der Ausbildung zum entsprechenden nichtuniversitären Medizinalberuf
+befindet, darf als Praktikant oder Praktikantin beschäftigt werden.
+5 Praktikanten und Praktikantinnen dürfen nur unter ständiger Aufsicht der fachlich
+verantwortlichen Person bewilligungspflichtige Tätigkeiten vornehmen.
 
-1)
+3.2. Besondere Berufsausübungsbestimmungen
+§ 10
+Dentalhygieniker und Dentalhygienikerin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
+1.
+über ein Diplom als Dentalhygieniker oder Dentalhygienikerin HF oder ein
+vom Schweizerischen Roten Kreuz (SRK) oder vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) als gleichwertig anerkanntes Diplom
+oder über ein Diplom einer vom SRK anerkannten Ausbildungsstätte in Dentalhygiene oder ein eidgenössisch anerkanntes ausländisches Diplom in Dentalhygiene verfügt und
+2.
+zwei Jahre unter der fachlichen Verantwortung einer Person, welche die Bewilligungsvoraussetzungen dieser Verordnung erfüllt, oder in einer zahnärztlichen Praxis praktisch tätig gewesen ist.
+§ 11
+Dentalhygieniker und Dentalhygienikerin: 2. Tätigkeitsbereich
+1 Die Bewilligung berechtigt Dentalhygieniker und Dentalhygienikerinnen:
+1.
+selbständig Zahnreinigungen und Zahnsteinentfernungen vorzunehmen, Patienten und Patientinnen bezüglich Mundhygiene und Prophylaxe zu beraten
+und anzuleiten sowie allgemeine zahnmedizinische Diagnostik zu betreiben
+und
+2.
+auf zahnärztliche oder ärztliche Verordnung hin paradontaltherapeutische
+Leistungen zu erbringen, soweit diese keine zahnärztlichen Kenntnisse voraussetzen.
 
 4
 
-SR 832.10
-
-RRV Berufe des Gesundheitswesens
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
 811.121
 
-§ 9
-Stellvertretung
-1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin darf nur solche Personen
-des Gesundheitswesens anstellen oder sich von solchen vertreten lassen, welche die
-für die Berufsausübung erforderlichen Fachkenntnisse besitzen oder darin ausgebildet werden.
-2 Diese Personen dürfen nur jene Tätigkeiten verrichten, für die dem Bewilligungsin haber oder der Bewilligungsinhaberin eine Bewilligung zur selbständigen Berufsausübung erteilt worden ist.
-§ 10
-Meldepflicht
-1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat dem zuständigen Departement jede Tatsache, die für die Berufsausübungsbewilligung von Belang ist, namentlich die Verlegung, Wiedereröffnung, Schliessung der Praxis oder des Betriebes, zu melden.
-§ 11
-Aufzeichnungspflicht
-1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin ist dafür verantwortlich,
-dass über die in seiner oder ihrer Praxis oder dem Betrieb behandelten Personen
-Aufzeichnungen gemacht werden (Datum und Art der Behandlung, Rezepte usw.).
-2 Die Aufzeichnungen sind mindestens zehn Jahre lang aufzubewahren.
-3 Die Übergabe der Aufzeichnungen an Drittpersonen ist nur nach ausdrücklicher
-Zustimmung der behandelten Person zulässig.
-4 Bei Aufgabe der selbständigen Berufsausübung sind die Aufzeichnungen dem Kantonsarzt oder der Kantonsärztin zur Aufbewahrung zu übergeben. Wird die Praxis
-oder der Betrieb übernommen, können die Aufzeichnungen an den Nachfolger oder
-die Nachfolgerin übergeben werden.
-§ 12
-Werbung
-1 Der Bewilligungsinhaber oder die Bewilligungsinhaberin darf die Öffentlichkeit
-über die Angebote informieren.
-2 Verboten ist aufdringliche oder irreführende Werbung sowie das Verwenden
-falscher oder irreführender Titel oder Berufsbezeichnungen.
-§ 13
-Klinische Versuche
-1 Für die Vornahme von klinischen oder wissenschaftlichen Versuchen ist die Zustimmung der kantonalen Ethikkommission gemäss der Verordnung des Regierungsrates betreffend Heilmittel (Heilmittelverordnung) 1) einzuholen.
-1)
+Das Betreiben einer Röntgenanlage sowie die Durchführung von Leitungs-, Lokalund Oberflächenanästhesien ist Dentalhygienikern und Dentalhygienikerinnen nicht
+erlaubt.
+2
 
-812.2
+§ 12
+Drogist und Drogistin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person über das höhere eidgenössische Fachdiplom als Drogist oder Drogistin oder ein eidgenössisch anerkanntes ausländisches Drogistendiplom verfügt.
+§ 13
+Drogist und Drogistin: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Drogisten und Drogistinnen zur Führung einer Drogerie.
+§ 14
+Ergotherapeut und Ergotherapeutin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
+1.
+über ein eidgenössisch anerkanntes Fachhochschuldiplom, ein vom SRK anerkanntes oder ein eidgenössisch anerkanntes ausländisches Diplom in Ergotherapie verfügt und
+2.
+zwei Jahre unter der fachlichen Verantwortung einer Person, welche die Bewilligungsvoraussetzungen dieser Verordnung erfüllt, praktisch tätig gewesen
+ist.
+§ 15
+Ergotherapeut und Ergotherapeutin: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Ergotherapeuten und
+Ergotherapeutinnen, auf ärztliche Verordnung hin körperliche und neuropsychologische Funktionsstörungen insbesondere durch Anwendung gezielt ausgewählter Tätigkeiten zu behandeln.
+§ 16
+Ernährungsberater und Ernährungsberaterin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
+1.
+über ein eidgenössisch anerkanntes Fachhochschuldiplom, ein vom SRK anerkanntes oder ein eidgenössisch anerkanntes ausländisches Diplom in Ernährungsberatung verfügt und
+2.
+zwei Jahre unter der fachlichen Verantwortung einer Person, welche die Bewilligungsvoraussetzungen dieser Verordnung erfüllt, praktisch tätig gewesen
+ist.
 
 5
 
 811.121
 
-RRV Berufe des Gesundheitswesens
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
-§ 14
-Fortbildung
-1 Personen des Gesundheitswesens haben sich entsprechend den Anforderungen ihrer
-Tätigkeit fortzubilden. Soweit nötig, kann das zuständige Departement einen entsprechenden Nachweis verlangen.
-§ 15
-Berufsausübung in besonderen Fällen
-1 Ärzten oder Ärztinnen, Zahnärzten oder Zahnärztinnen und Tierärzten oder
-Tierärztinnen mit besonderer Spezialisierung, die über eine Berufsausübungsbewilligung eines anderen Kantons verfügen, kann eine beschränkte Bewilligung für die
-Besuchstätigkeit in bestimmten Einrichtungen erteilt werden.
-2 Ärzte oder Ärztinnen, Tierärzte oder Tierärztinnen, deren Praxis sich im Grenzgebiet eines Nachbarkantons befindet, können ohne Bewilligung eine berufliche Besuchstätigkeit in einem thurgauischen Grenzgebiet ausüben, sofern sie im Besitze einer Berufsausübungsbewilligung ihres Praxiskantons sind. Die Ausübung einer regelmässigen Besuchstätigkeit ist dem zuständigen Departement zu melden.
-
-2. Besondere Bestimmungen für die selbständige
-Berufsausübung
-2.1. Augenoptiker, Augenoptikerin
-§ 16
-Tätigkeitsbereich
-1 Der Augenoptiker oder die Augenoptikerin fertigt Brillen und andere Sehhilfen an.
 § 17
-Fachkenntnisse
-1 Der Nachweis der erforderlichen Fachkenntnisse wird durch das höhere eidgenössische Fachdiplom als Augenoptiker oder Augenoptikerin erbracht.
-§ 18 *
-Besondere Berufsausübungsbestimmungen
-1 Der Augenoptiker oder die Augenoptikerin hat eine vorgängige augenärztliche Untersuchung zu empfehlen, wenn er oder sie krankhafte oder altersbedingte Augenveränderungen oder Korrelationsstörungen vermutet beziehungsweise feststellt.
-2 Kontaktlinsen dürfen bei Aphakie und anderen postoperativen Zuständen, bei
-krankhaften Veränderungen der brechenden Medien sowie bei Refraktionsanomalien
-nur im Einverständnis mit dem Augenarzt oder der Augenärztin angepasst werden.
+Ernährungsberater und Ernährungsberaterin: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Ernährungsberater
+und Ernährungsberaterinnen, auf ärztliche Verordnung hin Patienten und Patientinnen mit in Artikel 9b der Verordnung des EDI über Leistungen in der obligatorischen
+Krankenpflegeversicherung1) genannten Krankheiten über die ihrer Krankheit angepasste Ernährung zu beraten.
+§ 18
+Hebamme: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
+1.
+über ein eidgenössisch anerkanntes Fachhochschuldiplom, ein vom SRK anerkanntes oder ein eidgenössisch anerkanntes ausländisches Hebammendiplom
+verfügt und
+2.
+zwei Jahre, davon ein Jahr in der Schweiz bei einer Hebamme, welche die Bewilligungsvoraussetzungen dieser Verordnung erfüllt, oder in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung einer Hebamme praktisch tätig gewesen ist.
+§ 19
+Hebamme: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Hebammen, die
+Frau und das Neugeborene während Schwangerschaft, Geburt und Wochenbett zu
+betreuen und die Eltern während dieser Zeit zu beraten.
+2 Bei einer Risikoschwangerschaft ohne manifeste Pathologie arbeiten sie mit einem
+Arzt oder einer Ärztin zusammen, bei einer solchen mit manifester Pathologie nur
+auf ärztliche Verordnung hin.
+§ 20
+
+Klinischer Logopäde und klinische Logopädin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
+1.
+über ein von der Konferenz der kantonalen Erziehungsdirektorinnen und Erziehungsdirektoren anerkanntes Diplom in Logopädie verfügt und
+2.
+zwei Jahre unter der fachlichen Verantwortung einer Person, welche die Bewilligungsvoraussetzungen dieser Verordnung erfüllt, im medizinischen Bereich praktisch tätig gewesen ist.
+
+1)
 
 6
 
-RRV Berufe des Gesundheitswesens
+SR 832.112.31
+
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
 811.121
 
-2.2. Chiropraktor, Chiropraktorin
-§ 19
-Tätigkeitsbereich
-1 Der Chiropraktor oder die Chiropraktorin diagnostiziert und behandelt Krankheiten
-der Wirbelsäule und des Beckens. Die Behandlung derselben beschränkt sich auf
-manipulative Massnahmen.
-§ 20
-Fachkenntnisse
-1 Der Chiropraktor oder die Chiropraktorin hat sich über die bestandene interkantonale Fachprüfung für Chiropraktoren und Chiropraktorinnen und die Prüfung für
-Chiropraktoren und Chiropraktorinnen über den Strahlenschutz auszuweisen.
 § 21
-Besondere Berufsausübungsbestimmungen
-1 Der Chiropraktor oder die Chiropraktorin ist verpflichtet, einen Arzt oder eine Ärztin beizuziehen oder den Patienten oder die Patientin einem Arzt oder einer Ärztin
-zuzuweisen, wenn Gesundheitsstörungen vorliegen, die nicht durch manipulative
-Massnahmen angegangen werden können.
-2 Nicht erlaubt sind folgende Verrichtungen:
-1.
-Behandlung übertragbarer Krankheiten;
-2.
-chirurgische, gynäkologische oder geburtshilfliche Eingriffe;
-3.
-Verordnung und Abgabe von Heilmitteln;
-4.
-Injektionen;
-5.
-physikalische Therapie, die nicht der Unterstützung der manipulativen Behandlung dient.
-3 Der Chiropraktor oder die Chiropraktorin ist nur zur Aufnahme von Röntgenbildern der Wirbelsäule und des Beckens befugt.
-
-2.3. Dentalhygieniker, Dentalhygienikerin
+Klinischer Logopäde und klinische Logopädin: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt klinische Logopäden
+und Logopädinnen, auf ärztliche Verordnung hin Sprach-, Sprech-, Stimm- und
+Schluckstörungen sowie Gesichtslähmungen im medizinischen Bereich abzuklären
+und zu behandeln.
 § 22
-Tätigkeitsbereich
-1 Der Dentalhygieniker oder die Dentalhygienikerin betreibt dentalhygienische Diagnostik, berät Patienten und Patientinnen bezüglich Mundhygiene und Prophylaxe
-und weiterem Behandlungsbedarf.
+
+Leiter und Leiterin eines medizinischen Labors: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person die in Artikel 54 Absatz 3 der Verordnung über die Krankenversi cherung1) vorgesehenen Voraussetzungen erfüllt.
 § 23
-Fachkenntnisse
-1 Eine Bewilligung als Dentalhygieniker oder Dentalhygienikerin erhält, wer:
+Leiter und Leiterin eines medizinischen Labors: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Leiter und Leiterinnen von medizinischen Laboratorien, medizinische Analysen im betreffenden Fachbereich durchzuführen. Diagnostische und therapeutische Tätigkeiten sind ihnen
+nicht erlaubt.
+§ 24
+
+Medizinischer Masseur und Medizinische Masseurin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
 1.
-einen Prüfungsausweis des Schweizerischen Roten Kreuzes erworben hat,
-oder
+über einen eidgenössischen Fachausweis als medizinischer Masseur oder medizinische Masseurin oder ein entsprechendes eidgenössisch anerkanntes ausländisches Diplom verfügt und
+2.
+zwei Jahre bei einem Physiotherapeuten oder einer Physiotherapeutin mit Praxisbewilligung, in einer physikalisch-therapeutischen Spezialabteilung eines
+Spitals oder in einer fachärztlichen Praxis unter Leitung eines Physiotherapeu ten oder einer Physiotherapeutin mit Praxisbewilligung oder bei einem medi zinischen Masseur oder einer medizinischen Masseurin mit Praxisbewilligung
+praktisch tätig gewesen ist.
+§ 25
+
+Medizinischer Masseur und Medizinische Masseurin: 2. Tätigkeitsbereich
+1 Der medizinische Masseur oder die medizinische Masseurin führt passive physikalische Heilanwendungen durch, soweit die Behandlungsmethode keine ärztlichen,
+chiropraktischen oder physiotherapeutischen Fachkenntnisse voraussetzt.
+
+1)
+
+SR 832.102
 
 7
 
 811.121
-2.
-3.
 
-RRV Berufe des Gesundheitswesens
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
-im Besitze eines Prüfungsausweises der Schweizerischen Zahnärztegesellschaft ist,
-und eine zweijährige unselbständige praktische Tätigkeit als Dentalhygieniker
-oder Dentalhygienikerin nachweisen kann.
-
-§ 24
-Besondere Berufsausübungsbestimmungen
-1 Dentalhygienische Leistungen, welche über den in § 22 dieser Verordnung bestimmten Tätigkeitsbereich hinausgehen, insbesondere parodontalherapeutische
-Leistungen, dürfen vom Dentalhygieniker oder von der Dentalhygienikerin nur auf
-Verordnung eines Zahnarztes oder einer Zahnärztin, eines Arztes oder einer Ärztin
-erbracht werden und nur soweit, als diese Behandlungen keine zahnärztlichen Fachkenntnisse voraussetzen.
-2 Die Behandlung von medizinischen Risikopatienten und Risikopatientinnen sowie
-die Durchführung von Leitungs-, Lokal- oder Oberflächenanästhesie ist dem Dentalhygieniker oder der Dentalhygienikerin untersagt.
-
-2.4. Drogist, Drogistin
-§ 25
-Tätigkeitsbereich
-1 Der Drogist oder die Drogistin führt in selbständiger Position eine Drogerie. Sie
-beraten Kunden und Kundinnen in Fragen der Selbstmedikation.
 § 26
-Fachkenntnisse
-1 Der Nachweis der erforderlichen Fachkenntnisse wird durch das höhere eidgenössische Fachdiplom als Drogist oder Drogistin erbracht.
-§ 27
-Besondere Berufsausübungsbestimmungen
-1 Das Drogistensortiment umfasst die Heilmittel der Kategorien D und E.
-
-2.5. Ergotherapeut, Ergotherapeutin
-§ 28
-Tätigkeitsbereich
-1 Der Ergotherapeut oder die Ergotherapeutin führt nach ärztlicher Anordnung Behandlungen an Kranken, Verunfallten oder Behinderten durch, um deren körperliche
-oder geistige Selbständigkeit zu verbessern oder zu erhalten.
-
-8
-
-RRV Berufe des Gesundheitswesens
-
-811.121
-
-§ 29
-Fachkenntnisse
-1 Eine Bewilligung als Ergotherapeut oder Ergotherapeutin erhält, wer:
-1.
-einen schweizerisch anerkannten Ausbildungsabschluss erworben hat und
-2.
-eine zweijährige praktische Tätigkeit bei einem Ergotherapeuten oder einer
-Ergotherapeutin mit Praxisbewilligung, in einer Arztpraxis, in einem Spital
-oder einer Organisation der Ergotherapie unter der Leitung eines Ergotherapeuten oder einer Ergotherapeutin mit Praxisbewilligung nachweist.
-§ 30
-Ergotherapieorganisationen
-1 Organisationen der Ergotherapie erhalten eine Bewilligung, wenn sie von einem
-Ergotherapeuten oder einer Ergotherapeutin geleitet werden, welche die Voraussetzungen von § 29 dieser Verordnung erfüllen.
-
-2.6. Ernährungsberater, Ernährungsberaterin
-§ 31
-Tätigkeitsbereich
-1 Der Ernährungsberater oder die Ernährungsberaterin berät aufgrund ärztlicher Verordnung Patienten und Patientinnen mit in Artikel 9b der Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung1) genannten Krankheiten.
-§ 32
-Fachkenntnisse
-1 Eine Bewilligung als Ernährungsberater oder Ernährungsberaterin erhält, wer:
-1.
-ein Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule für
-Ernährungsberatung oder ein von dieser Stelle als gleichwertig anerkanntes
-Diplom erworben hat und
-2.
-eine zweijährige praktische Tätigkeit bei einem Ernährungsberater oder Ernährungsberaterin mit Praxisbewilligung, in einer Arztpraxis, in einem Spital
-oder einer Organisation der Ernährungsberatung unter der Leitung eines Ernährungsberaters oder einer Ernährungsberaterin mit Praxisbewilligung nachweist.
-§ 33
-Ernährungsberatungsorganisationen
-1 Organisationen der Ernährungsberatung erhalten eine Bewilligung, wenn sie von
-einem Ernährungsberater oder Ernährungsberaterin geleitet werden, welche die Voraussetzungen von § 32 dieser Verordnung erfüllen.
-
-1)
-
-SR 832.112.31
-
-9
-
-811.121
-
-RRV Berufe des Gesundheitswesens
-
-2.7. Hebamme
-§ 34
-Tätigkeitsbereich
-1 Die Hebamme berät und überwacht Schwangere, bereitet sie auf die Geburt vor,
-leitet Geburten und pflegt Wöchnerinnen und Neugeborene.
-§ 35
-Fachkenntnisse
-1 Eine Bewilligung als Hebamme erhält, wer:
-1.
-das Hebammendiplom einer vom Schweizerischen Roten Kreuz anerkannten
-Schule oder ein von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat und
-2.
-über eine zweijährige praktische Tätigkeit bei einer nach der Verordnung über
-die Krankenversicherung1) zugelassenen Hebamme oder in der geburtshilflichen Abteilung eines Spitals oder in einer fachärztlichen Praxis unter der Leitung einer Hebamme verfügt.
-§ 36
-Besondere Berufsausübungsbestimmungen
-1 Die Hebamme ist berechtigt, mit Heilmitteln nach ärztlicher Anordnung auf
-Schwangerschaft und Geburt einzuwirken, soweit die Heilmittel in der dafür notwendigen Bewilligung aufgeführt sind. Im Weiteren muss das Dispensarium von einem Konsiliarapotheker oder einer Konsiliarapothekerin beaufsichtigt werden.
-2 Sie ist verpflichtet, bei Komplikationen einen Arzt oder eine Ärztin beizuziehen. In
-Notfällen kann sie die Schwangere in ein Spital einweisen.
-3 Sie meldet aussergewöhnliche Befunde bei Mutter oder Kind unverzüglich dem
-Arzt oder der Ärztin. Bei Totgeburten ist der Amtsarzt oder die Amtsärztin zu be nachrichtigen.
-4 Sie führt Entbindungstabellen.
-5 Andere Tätigkeiten, insbesondere Untersuchungen bei gynäkologischen Krankheiten, sind ihr untersagt.
-
-2.8. Leiter oder Leiterin eines medizinischen Labors
-§ 37
-Tätigkeitsbereich
-1 Der Leiter oder die Leiterin eines medizinischen Labors führt medizinische Analysen, medizinisch-chemische, hämatologische oder ähnliche Untersuchungen durch.
-
-1)
-
-10
-
-SR 832.102
-
-RRV Berufe des Gesundheitswesens
-
-811.121
-
-§ 38
-Fachkenntnisse
-1 Eine Bewilligung als Leiter oder Leiterin eines Laboratoriums für medizinisch-chemische, hämatologische, histologische, zytologische und mikrobiologische Untersuchungen erhält, wer die Voraussetzungen der Artikel 53 und 54 der Verordnung des
-Bundesrates über die Krankenversicherung erfüllt.
-§ 39
-Besondere Berufsausübungsbestimmungen
-1 Auskündigungen, die sich an das Publikum wenden, sind verboten.
-
-2.9. Klinischer Logopäde, klinische Logopädin
-§ 40
-Tätigkeitsbereich
-1 Der klinische Logopäde oder die klinische Logopädin behandelt Störungen der
-Sprache, der Artikulation, der Stimme oder des Redeflusses.
-§ 41
-Fachkenntnisse
-1 Eine Bewilligung als klinischer Logopäde oder klinische Logopädin erhält, wer die
-in Artikel 50 der Verordnung über die Krankenversicherung 1) genannten Voraussetzungen erfüllt.
-
-2.10. Medizinischer Masseur, medizinische Masseurin
-§ 42
-Tätigkeitsbereich
-1 Der medizinische Masseur oder die medizinische Masseurin führt passive physikalische Heilanwendungen durch, soweit die Behandlungsmethode keine ärztlichen,
-chiropraktischen oder physiotherapeutischen Fachkenntnisse voraussetzt.
-§ 43
-Fachkenntnisse
-1 Eine Bewilligung als medizinischer Masseur oder medizinische Masseurin erhält,
-wer:
-1.
-ein Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule für
-medizinische Masseure und medizinische Masseurinnen oder ein von dieser
-Stelle als gleichwertig anerkanntes Diplom erworben hat und
-
-1)
-
-SR 832.102
-
-11
-
-811.121
-2.
-
-RRV Berufe des Gesundheitswesens
-
-eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten oder einer
-Physiotherapeutin mit Praxisbewilligung, in einer physikalisch-therapeutischen Spezialabteilung eines Spitals oder in einer fachärztlichen Praxis unter
-Leitung eines Physiotherapeuten oder einer Physiotherapeutin mit Praxisbewilligung oder bei einem medizinischen Masseur oder einer medizinischen
-Masseurin mit Praxisbewilligung nachweist.
-
-§ 44
-Besondere Berufsausübungsbestimmungen
-1 Der medizinische Masseur oder die medizinische Masseurin darf nur Heilmittel der
-Kategorien D und E verwenden, soweit sie für die äussere Anwendung auf der ge sunden Haut bestimmt sind.
-2 Für die physikalische Therapie an Kranken, Schwangeren und Verunfallten bedarf
-es einer ärztlichen Anordnung.
-3 Die Krankheitsdiagnostik ist dem medizinischen Masseur oder der medizinischen
-Masseurin untersagt.
-
-2.11. Naturheilpraktiker, Naturheilpraktikerin
-§ 45 *
-Tätigkeitsbereich
-1 Einer Bewilligung als Naturheilpraktiker oder -praktikerin bedarf, wer
-1.
-sich im Bereich der Homöopathie, der Traditionellen Chinesischen Medizin
-oder der Traditionellen Europäischen Naturheilkunde betätigt oder
-2.
-unter einem eidgenössisch anerkannten Diplom der Komplementärmedizin tätig wird.
-§ 46 *
-Fachkenntnisse
-1 Die Bewilligung für die Berufsausübung wird Personen erteilt, die über ein eidgenössisch anerkanntes Diplom der Komplementärmedizin verfügen.
-2 Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementärmedizin
-wird die Bewilligung für die Berufsausübung Personen erteilt, die sich wie folgt ausweisen:
+Naturheilpraktiker und Naturheilpraktikerin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person über das eidgenössische Diplom als Naturheilpraktiker oder Naturheilpraktikerin verfügt.
+2 Inhaber und Inhaberinnen des von der Organisation der Arbeitswelt Alternativmedizin (OdA AM) ausgestellten Zertifikats OdA AM erhalten eine auf fünf Jahre be fristete Berufsausübungsbewilligung für eine supervidierte Tätigkeit. Die Supervision ist durch die OdA AM sicherzustellen.
+3 Während einer Übergangsfrist von fünf Jahren ab Inkrafttreten dieser Verordnung wird die Bewilligung für die Berufsausübung Personen erteilt, die sich wie
+folgt ausweisen:
 1.
 im Fachbereich Homöopathie: über eine Registrierung beim Erfahrungsmedizinischen Register (EMR) oder die erfolgreiche Absolvierung der Prüfung
 beim Verein Schweizerische Homöopathie Prüfung (shp);
 2.
 im Fachbereich Traditionelle Chinesische Medizin: über eine Registrierung
 beim EMR oder die erfolgreiche Absolvierung der Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin (SBOTCM);
-
-12
-
-RRV Berufe des Gesundheitswesens
-
-811.121
-
 3.
-
 im Fachbereich Traditionelle Europäische Naturheilkunde: über eine Registrierung beim EMR oder die erfolgreiche Absolvierung der Prüfung bei der
 Schulprüfungs- und Anerkennungskommission der Naturärztevereinigung der
 Schweiz (SPAK).
-3 Das Departement bezeichnet die in den einzelnen Fachbereichen für die Registrierung beim EMR erforderlichen Methoden und Methodengruppen. Das Departement
+4.
+im Fachbereich Ayurveda: über eine Registrierung beim EMR und eine Mitgliedschaft der Kategorie I im Verband Schweizer Ayurveda-Mediziner und
+-Therapeuten (VSAMT) oder im Schweizerischen Verband für Maharishi
+Ayurveda (SVMAV).
+4 Das Departement bezeichnet die in den einzelnen Fachbereichen für die Registrierung beim EMR erforderlichen Methoden und Methodengruppen. Das Departement
 kann weitere Qualitätslabel oder Prüfungen, welche von gesamtschweizerisch tätigen Institutionen oder Verbänden vergeben oder angeboten werden, anerkennen.
-§ 47 *
-Besondere Berufsausübungsbestimmungen
-1 Dem Naturheilpraktiker oder der Naturheilpraktikerin ist die Anwendung von nicht
-verschreibungspflichtigen oder nicht zulassungspflichtigen Arzneimitteln gestattet,
-die zur Anwendung in ihrem Fachbereich bestimmt sind.
-2 Es ist ihm oder ihr untersagt, Patienten und Patientinnen die Verwendung von verschreibungs- und apothekenpflichtigen Arzneimitteln zu empfehlen. Eine schriftliche Empfehlung von Arzneimitteln der Abgabekategorie D bis E ist als „Arzneimittelempfehlung“ zu kennzeichnen.
-3 Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfordert, ist ein Arzt oder eine Ärztin beizuziehen.
-4 In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist unverzüglich der Kantonsarzt zu benachrichtigen.
-5 Verboten sind chirurgische oder geburtshilfliche Verrichtungen, Injektionen,
-Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten.
+§ 27
+Naturheilpraktiker und Naturheilpraktikerin: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Naturheilpraktiker
+und Naturheilpraktikerinnen zur Behandlung von Patienten und Patientinnen auf der
+Grundlage der Ayurveda-Medizin, der Homöopathie, der Traditionellen Chinesischen Medizin oder der Traditionellen Europäischen Naturheilkunde.
+2 Dem Naturheilpraktiker oder der Naturheilpraktikerin ist die Anwendung von komplementärmedizinischen Arzneimitteln aus seinem oder ihrem Fachbereich gestattet.
+3 Verboten sind chirurgische oder geburtshilfliche Verrichtungen, Injektionen,
+Blutentnahmen sowie die Behandlung von Geschlechtskrankheiten und anderer
+übertragbarer Krankheiten.
 
-2.12. Pflegefachmann, Pflegefachfrau
-§ 48
-Tätigkeitsbereich
-1 Der Pflegefachmann oder die Pflegefachfrau sorgt für die Gesundheits- und Krankenpflege. Sie beraten Eltern bei der Pflege, Ernährung und Erziehung von Säuglingen und Kleinkindern.
-§ 49
-Fachkenntnisse
-1 Eine Bewilligung als Pflegefachmann oder Pflegefachfrau erhält, wer:
-1. * über ein eidgenössisch anerkanntes Diplom einer höheren Fachschule oder einer Fachhochschule, ein vom Schweizerischen Roten Kreuz anerkanntes Diplom, das zur Führung des Titels dipl. Fachfrau HF oder dipl. Fachmann HF
-berechtigt, oder über ein entsprechendes eidgenössisch anerkanntes ausländisches Diplom in Pflege verfügt und
+8
 
-13
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
 811.121
 
-RRV Berufe des Gesundheitswesens
-
-2. *
-
-eine zweijährige praktische Tätigkeit bei einer Pflegefachperson mit Bewilligung zur selbständigen Berufsausübung oder in einem Spital oder einer Organisation der Krankenpflege und Hilfe zu Hause nachweist.
-2 Die Bewilligung wird entsprechend der nachgewiesenen Aus- und Weiterbildung
-für einen bestimmten Tätigkeitsbereich ausgestellt.
-§ 50
-Besondere Berufsausübungsbestimmungen
-1 Diagnostische und therapeutische Verrichtungen dürfen nur nach Anordnung eines
-Arztes oder einer Ärztin ausgeführt werden.
-§ 51 *
-Spitexorganisationen
-1 Der Betrieb einer Spitexorganisation ist bewilligungspflichtig. Der Regierungsrat
-erlässt die für die Zulassung und die Aufsicht notwendigen Weisungen 1). *
-
-2.13. Physiotherapeut, Physiotherapeutin
-§ 52
-Tätigkeitsbereich
-1 Der Physiotherapeut oder die Physiotherapeutin führt passive und aktive physikalische Heilanwendungen durch, soweit die Behandlungsmethode keine ärztlichen oder
-chiropraktorischen Fachkenntnisse voraussetzt.
-§ 53
-Fachkenntnisse
-1 Eine Bewilligung als Physiotherapeut oder Physiotherapeutin erhält, wer:
+§ 28
+Optometrist und Optometristin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person über ein Diplom als Optometrist oder Optometristin FH oder über
+ein eidgenössisch anerkanntes ausländisches Diplom in Optometrie verfügt.
+§ 29
+Optometrist und Optometristin: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Optometristen und
+Optometristinnen, optometrische Messungen vorzunehmen und Kontaktlinsen anzupassen.
+§ 30
+Osteopath und Osteopathin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person die Prüfung gemäss Reglement der Schweizerischen Konferenz der
+kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) für die interkantonale
+Prüfung von Osteopathen und Osteopathinnen in der Schweiz bestanden hat.
+§ 31
+Osteopath und Osteopathin: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Ostheopathen und
+Osteopathinnen zur Behandlung von Einschränkungen der Beweglichkeit und funktionellen Störungen des Organismus mit Hilfe ostheopatischer Techniken und Manipulationen nach Massgabe des Prüfungsreglements in Verbindung mit dem Fächerund Lernzielkatalog der GDK.
+2 Der Osteopath und die Osteopathin darf Patienten und Patientinnen selbständig behandeln und ostepathische Diagnosen zu stellen. Erfordert deren Zustand eine ärztliche Abklärung, ist ein Arzt oder eine Ärztin beizuziehen.
+§ 32
+Pflegefachmann und Pflegefachfrau: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person:
 1.
-ein Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule für
-Physiotherapie oder ein von dieser Stelle als gleichwertig anerkanntes Diplom
-erworben hat und
+über ein eidgenössisch anerkanntes Diplom einer höheren Fachschule, ein
+vom SRK anerkanntes Diplom, das zur Führung des Titels «dipl. Pflegefachfrau HF/dipl. Pflegefachmann HF» berechtigt, einen Fachhochschulabschluss
+als Bachelor in Pflege oder über ein Diplom einer vom SRK anerkannten Ausbildungsstätte in Pflege oder ein eidgenössisch anerkanntes ausländisches Diplom in Pflege verfügt und
 2.
-eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten oder einer
-Physiotherapeutin mit Praxisbewilligung, in einer physikalisch-therapeutischen Spezialabteilung eines Spitals oder in einer fachärztlichen Praxis unter
-Leitung eines Physiotherapeuten oder einer Physiotherapeutin mit Praxisbewilligung nachweist.
-§ 54
-Besondere Berufsausübungsbestimmungen
-1 Der Physiotherapeut oder die Physiotherapeutin darf nur Heilmittel der Kategorien
-D und E verwenden, soweit sie für die äussere Anwendung auf der gesunden Haut
-bestimmt sind.
-1)
+zwei Jahre, davon ein Jahr in der Schweiz unter der fachlichen Verantwortung
+einer Pflegefachperson, welche die Bewilligungsvoraussetzungen nach dieser
+Verordnung erfüllt, praktisch tätig gewesen ist.
 
-14
-
-ABl. 23/2014; www.gesundheitsamt.tg.ch
-
-RRV Berufe des Gesundheitswesens
+9
 
 811.121
 
-Für die physikalische Therapie an Kranken, Schwangeren und Verunfallten bedarf
-es einer ärztlichen Anordnung.
-3 Die Krankheitsdiagnostik ist dem Physiotherapeuten oder der Physiotherapeutin
-untersagt.
-2
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
-2.14. Podologe, Podologin
-§ 55
-Tätigkeitsbereich
-1 Der Podologe oder die Podologin behandelt Hühneraugen, Schwielen, Verhornungen und Warzen an den Füssen sowie verformte oder eingewachsene Zehennägel unblutig und gibt Fussstützen und Einlagen ab.
-§ 56
-Fachkenntnisse
-1 Der Podologe oder die Podologin hat sich über eine dreijährige praktische und
-theoretische Ausbildung bei einem anerkannten Fachlehrer oder einer anerkannten
-Fachlehrerin oder an einer anerkannten Ausbildungsstätte auszuweisen.
+§ 33
+Pflegefachmann und Pflegefachfrau: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Pflegefachpersonen,
+auf ärztliche Verordnung hin pflegerische Leistungen zu erbringen.
+§ 34
+Physiotherapeut und Physiotherapeutin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
+1.
+über ein eidgenössisch anerkanntes Fachhochschuldiplom, ein vom SRK anerkanntes oder ein eidgenössisch anerkanntes ausländisches Diplom in Physiotherapie verfügt und
+2.
+zwei Jahre unter der fachlichen Verantwortung einer Person, welche die Bewilligungsvoraussetzungen dieser Verordnung erfüllt, praktisch tätig gewesen
+ist.
+§ 35
+Physiotherapeut und Physiotherapeutin: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Physiotherapeuten
+und Physiotherapeutinnen, auf ärztliche Verordnung hin körperliche Funktionsstörungen insbesondere mit Massnahmen der Bewegungstherapie sowie der Thermo-,
+Hydro-, Elektro- und Mechanotherapie zu behandeln. Die Anwendung von «Dry
+Needling» ist an den Erwerb der entsprechenden Qualifikation gebunden.
+§ 36
+Podologe und Podologin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person über ein Diplom als Podologe oder Podologin HF oder ein eidgenössisch als gleichwertig anerkanntes ausländisches Diplom in Podologie verfügt.
+2 Während einer Übergangsfrist von fünf Jahren ab Inkrafttreten dieser Verordnung
+wird die Bewilligung für die Berufsausübung Personen erteilt, die über eidgenössisches Fähigkeitszeugnis oder ein eidgenössische anerkanntes ausländisches Zeugnis
+in Podologie verfügen.
+§ 37
+Podologe und Podologin: 2. Tätigkeitsbereich
+1 Die Bewilligung zur selbständigen Berufsausübung berechtigt Podologen und Podologinnen, Erkrankungen oder Veränderungen von Haut und Nagel des Fusses zu
+behandeln und zur Erhaltung und Förderung von dessen Beweglichkeit beizutragen.
 
-2.15. Psychotherapeut, Psychotherapeutin
-§ 57
-Tätigkeitsbereich
+10
+
+RRV Berufe und Einrichtungen des Gesundheitswesens
+
+811.121
+
+§ 38
+Psychotherapeut und Psychotherapeutin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung als Psychotherapeut oder
+Psychotherapeutin wird erteilt, wenn die gesuchstellende Person die in den Bestimmungen des Bundesgesetzes über die Psychologieberufe 1) genannten Voraussetzungen erfüllt.
+§ 39
+Psychotherapeut und Psychotherapeutin: 2. Tätigkeitsbereich
 1 Der Psychotherapeut oder die Psychotherapeutin beurteilt und behandelt Gesundheitsstörungen, deren Ursachen ausschliesslich in der Psyche liegen und die sich
 nach anerkannter wissenschaftlicher Lehre mit psychologischen Methoden behandeln lassen.
-§ 58
-Fachkenntnisse
-1 Eine Bewilligung als Psychotherapeut oder Psychotherapeutin erhält, wer die in
-den Bestimmungen des Bundesgesetzes über die Psychologieberufe 1) genannten Voraussetzungen erfüllt. *
-1. * …
-2. * …
-3. * …
-4. * …
+§ 40
+Rettungssanitäter und Rettungssanitäterin: 1. Fachliche Anforderungen
+1 Die Bewilligung als Rettungssanitäter oder Rettungssanitäterin wird erteilt, wenn
+die gesuchstellende Person über ein Diplom als Rettungssanitäter oder Rettungssanitäterin HF oder ein vom SRK als gleichwertig anerkanntes ausländisches Diplom in
+Rettungssanität verfügt und hauptberuflich als Rettungssanitäter oder Rettungssanitäterin tätig ist.
+§ 41
+Rettungssanitäter und Rettungssanitäterin: 2. Tätigkeitsbereich
+1 Der Rettungssanitäter oder die Rettungssanitäterin führt die präklinischen nichtärztlichen und ärztlich delegierten Rettungsmassnahmen (Erste Hilfe und Transport)
+durch.
+2 Rettungssanitäter und Rettungssanitäterinnen dürfen nur unter Aufsicht und Verantwortung eines Arztes oder einer Ärztin Notfallpatienten und Notfallpatientinnen beurteilen und die präklinischen nichtärztlichen und ärztlich delegierten Rettungsmassnahmen durchführen.
+§ 42
+Zahntechniker und Zahntechnikerin: 1. Fachliche Anforderungen
+1 Die Bewilligung zur selbständigen Berufsausübung wird erteilt, wenn die gesuchstellende Person
+1.
+über einen eidgenössischen Fachausweis als Zahntechniker oder als Zahntechnikerin oder einen eidgenössisch anerkannten ausländischen Fachausweis in
+Zahntechnik verfügt und
+2.
+zwei Jahre unter der fachlichen Verantwortung einer Person, welche die Bewilligungsvoraussetzungen dieser Verordnung erfüllt, praktisch tätig gewesen
+ist.
 
 1)
 
 SR 935.81
 
-15
+11
 
 811.121
 
-RRV Berufe des Gesundheitswesens
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
-§ 59
-Besondere Berufsausübungsbestimmungen
-1 Der Psychotherapeut oder die Psychotherapeutin hat sich an die anerkannten Regeln der wissenschaftlichen Lehre zu halten.
-2 Sie sind verpflichtet, einen Arzt oder eine Ärztin beizuziehen, wenn der Zustand
-des Patienten oder der Patientin ärztliche Abklärung und Behandlung erfordert.
-3 Der Psychotherapeut oder die Psychotherapeutin ist nicht berechtigt, Heilmittel zu
-verordnen oder abzugeben.
-§ 60 *
-
-…
-
-2.16. Rettungssanitäter, Rettungssanitäterin
-§ 61
-Tätigkeitsbereich
-1 Der Rettungssanitäter oder die Rettungssanitäterin führt die präklinischen nichtärztlichen und ärztlich delegierten Rettungsmassnahmen (Erste Hilfe und Transport)
-durch.
-§ 62
-Fachkenntnisse
-1 Eine Bewilligung als Rettungssanitäter oder Rettungssanitäterin erhält, wer über
-ein Diplom des Interverbandes für Rettungswesen oder des Schweizerischen Roten
-Kreuzes verfügt und hauptberuflich als Rettungssanitäter oder Rettungssanitäterin
-tätig ist.
-§ 63
-Besondere Berufsausübungsbestimmungen
-1 Rettungssanitäter und Rettungssanitäterinnen dürfen nur unter Aufsicht und Verantwortung eines Arztes oder einer Ärztin Notfallpatienten und Notfallpatientinnen beurteilen und die präklinischen nichtärztlichen und ärztlich delegierten Rettungsmassnahmen durchführen.
-§ 64 *
-Rettungsdienste
-1 Rettungsdienste benötigen eine Betriebsbewilligung. Sie wird erteilt, wenn der Gesuchsteller über die Anerkennung des Interverbandes für Rettungswesen (IVR) verfügt und der Versorgungsbedarf für den Kanton ausgewiesen ist. *
-2 Das Departement erlässt Bestimmungen über die Höchstzahl der für die Versorgung des Kantons notwendigen Rettungsdienste und Stützpunkte. Es richtet sich dabei nach den Anerkennungsrichtlinien für Rettungsdienste des IVR. *
-3 Ausserkantonale Rettungsdienste haben geplante Einsätze vorgängig dem kantonsärztlichen Dienst zu melden. *
-
-16
-
-RRV Berufe des Gesundheitswesens
-
-811.121
-
-2.17. Zahntechniker, Zahntechnikerin
-§ 65
-Tätigkeitsbereich
-1 Der Zahntechniker oder die Zahntechnikerin fertigt künstlichen Zahnersatz an. Sie
-stellen Apparate zur Regulierung der Zahnstellung, Apparate für kieferorthopädische
-Zwecke sowie Kieferbruchschienen und Epithesen her.
-§ 66
-Fachkenntnisse
-1 Der Zahntechniker oder die Zahntechnikerin bedarf eines eidgenössischen Fähigkeitsausweises als Zahntechniker oder Zahntechnikerin.
-2 Zusätzlich ist eine mindestens zweijährige praktische Tätigkeit als angestellter
+Zusätzlich ist eine mindestens zweijährige praktische Tätigkeit als angestellter
 Zahntechniker oder als angestellte Zahntechnikerin erforderlich.
-§ 67
-Besondere Berufsausübungsbestimmungen
-1 Zahntechnische Arbeiten mit Ausnahme der Reparatur gebrochener Gebisse und
-Ersatz von herausgefallenen oder zerbrochenen Zähnen dürfen nur auf Grund einer
-zahnärztlichen Ordination am Modell ausgeführt werden.
-2 Die Betätigung am Patienten oder an der Patientin, insbesondere das Abdrucknehmen für ein künstliches Gebiss oder für eine Reparatur sowie Bissnahmen, Unterfütterung und Einproben, ist untersagt.
-
-2.18. Osteopath, Osteopathin *
-§ 67a * Tätigkeitsbereich
-1 Der Osteopath oder die Osteopathin behandelt Einschränkungen der Beweglichkeit
-und funktionelle Störungen des Organismus mit Hilfe osteopathischer Techniken
-und Manipulationen.
-§ 67b * Fachkenntnisse
-1 Eine Bewilligung als Osteopath oder Osteopathin erhält, wer die Prüfung gemäss
-Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) für die interkantonale Prüfung von Osteopathen und Osteopathinnen in der Schweiz erfolgreich absolviert hat.
-§ 67c *
-Besondere Berufsausübungsbestimmungen
-1 Der Osteopath oder die Osteopathin darf auf dem Fachgebiet der Osteopathie Pati entinnen und Patienten selbständig oder auf ärztliche Überweisung hin behandeln.
-Er oder sie ist befugt, osteopathische Diagnosen zu stellen.
-
-17
-
-811.121
-
-RRV Berufe des Gesundheitswesens
-
-Wenn der Zustand des Patienten oder der Patientin eine ärztliche Abklärung erfordert, ist ein Arzt oder eine Ärztin beizuziehen.
-3 In allen Fällen, in denen Anzeichen einer anzeigepflichtigen übertragbaren Krankheit bestehen, ist unverzüglich der Kantonsarzt zu benachrichtigen.
-4 Verboten sind chirurgische, radiologische oder geburtshilfliche Verrichtungen, Injektionen, Blutentnahmen, Manipulationen an der Wirbelsäule, Elektrotherapien sowie die Behandlung von Geschlechtskrankheiten und anderer übertragbarer Krankheiten.
 2
 
-3. Übergangs- und Schlussbestimmungen
-§ 68
-Bisherige Berufsausübungsbewilligungen
-1 Personen des Gesundheitswesens, die bereits eine rechtsgültige Berufausübungsbewilligung erhalten haben, können ihren Beruf weiterhin ausüben. Sie sind jedoch
-den Bestimmungen betreffend Tätigkeitsbereich und Berufsausübung unterworfen.
-§ 69
-Neu der Bewilligungspflicht unterstellte Berufe
-1 Personen des Gesundheitswesen, die bisher eine Tätigkeit ausübten, die neu unter
-die Bewilligungspflicht fällt, können ihre Tätigkeit weiterhin ausüben, wenn sie
-Gewähr für eine fachgerechte Ausübung ihres Berufes bieten, auch wenn sie die formalen Ausbildungserfordernisse nicht erfüllen. Sie bedürfen dazu einer Bewilligung
-des Departements, die innert sechs Monaten nach Inkrafttreten dieser Verordnung
-anzubegehren ist.
-2 Bestehende Organisationen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzung dieser Verordnung erfüllen. Sie
-haben innert sechs Monaten nach Inkrafttreten dieser Verordnung um eine Bewilligung nachzusuchen.
-§ 69a * Übergangsbestimmung
-1 Bestehende Rettungsdienste ohne Anerkennung des Interverbandes für Rettungswesen haben dem Departement die nachträglich eingeholte Anerkennung innert
-zwölf Monaten nach Inkrafttreten dieser Verordnung einzureichen.
-§ 70
+§ 43
+Zahntechniker und Zahntechnikerin: 2. Tätigkeitsbereich
+1 Die Bewilligung berechtigt den Inhaber oder die Inhaberin zur Anfertigung und
+Reparatur von Zahnersatzteilen und Zahnspangen aufgrund einer zahnärztlichen
+Verordnung.
 
-...1)
+4. Betriebsbewilligung
+§ 44
+Allgemeine Anforderungen
+1 Die Bewilligung für Einrichtungen des Gesundheitswesens wird erteilt, wenn die
+Institution:
+1.
+über die für das Leistungsangebot notwendigen Ausrüstungen, Einrichtungen
+und Räumlichkeiten verfügt;
+2.
+das für eine qualifizierte Leistungserbringung notwendige Personal in ausreichender Zahl nachweist und
+3.
+gegenüber der Bewilligungsbehörde eine gesamtverantwortliche Leitung sowie ein Mitglied der gesamtverantwortlichen Leitung bezeichnet, das für die
+Einhaltung der gesundheitspolizeilichen Vorschriften zuständig ist und über
+die dafür notwendige fachliche Qualifikation verfügt.
+2 Einrichtungen gemäss § 24 Absatz 1 Ziffer 1 bis 4 des Gesundheitsgesetzes 1) müssen ausserdem in der Lage sein, medizinische Komplikationen selbständig oder in
+einer vereinbarten Kooperation mit einem nachgelagerten Leistungserbringer zu bewältigen.
+3 Für die Alters- und Pflegeheime gelten zusätzlich die Bestimmungen des Sozialhilfegesetzes2) über die Heimbewilligung und die darauf beruhenden Weisungen, für
+die Spitexorganisationen die Weisungen des Departementes betreffend die Bewilli gung und den Betrieb von Spitexorganisationen.
+4 Unter die Bewilligungspflicht fallen Einrichtungen gemäss § 25 Absatz 1 Ziffer 1
+Gesundheitsgesetz, wenn sie von mindestens fünf Ärzten und Ärztinnen betrieben
+werden.
+5 Für Einrichtungen des Gesundheitswesens gelten die Bestimmungen über die Berufe des Gesundheitswesens sinngemäss.
 
-§ 71
-Inkrafttreten
-1 Diese Verordnung tritt am 1. September 2004 in Kraft.
 1)
+2)
 
-18
+12
 
-Aufhebung bisherigen Rechtes, ABl. 2004, Seite 1972 und ABl. 2007, Seite 2395.
+810.1
+850.1
+
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
 811.121
 
-RRV Berufe des Gesundheitswesens
+§ 45
+Krankentransport- und Rettungswesen
+1 Krankentransport- und Rettungsunternehmen wird die Betriebsbewilligung erteilt,
+wenn sie die Voraussetzungen gemäss § 44 dieser Verordnung erfüllen, über die Anerkennung des Interverbandes für Rettungswesen (IVR) verfügen, die ärztliche Leitung über eine Bewilligung zur selbständigen Berufsausübung verfügt und der Versorgungsbedarf für den Kanton ausgewiesen ist.
+2 Das zuständige Departement legt die Höchstzahl der für die Versorgung notwendi gen Rettungsdienste und Stützpunkte fest. Es richtet sich dabei nach den Anerken nungsrichtlinien des IVR.
+3 Ausserkantonale Rettungsdienste haben geplante Einsätze vorgängig der Bewilligungsbehörde zu melden.
+
+5. Übergangsbestimmung
+§ 46
+Bisherige Bewilligungen
+1 Vor Inkrafttreten dieser Verordnung erteilte Bewilligungen gelten weiter und kön nen erneuert werden, auch wenn die fachlichen Anforderungen dieser Verordnung
+nicht erfüllt sind.
+2 Bestehende Einrichtungen, für die bisher keine Bewilligungspflicht bestand, können weiterhin tätig sein, wenn sie die Voraussetzungen des Gesundheitsgesetzes 1)
+und dieser Verordnung erfüllen. Sie haben innert sechs Monaten nach Inkrafttreten
+dieser Verordnung um eine Bewilligung nachzusuchen.
+
+Diese Verordnung tritt auf den 1. September 2015 in Kraft.
+
+1)
+
+810.1
+
+13
+
+811.121
+
+RRV Berufe und Einrichtungen des Gesundheitswesens
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
-§ 6 Abs. 1
-§ 6 Abs. 1, 1.
-§ 6 Abs. 1, 2.
-§ 6 Abs. 1, 3.
-§ 6 Abs. 1, 4.
-§ 6 Abs. 1, 5.
-§ 6 Abs. 1, 6.
-§ 6 Abs. 1, 7.
-§ 6 Abs. 1, 8.
-§ 6 Abs. 1, 9.
-§ 6 Abs. 2
-§ 6 Abs. 3
-§ 7 Abs. 1
-§ 7 Abs. 1, 1.
-§ 7 Abs. 1, 2.
-§ 7 Abs. 1, 3.
-§ 7 Abs. 1, 4.
-§ 7 Abs. 1, 5.
-§ 7 Abs. 1, 6.
-§ 7 Abs. 1, 7.
-§ 7 Abs. 1, 8.
-§ 7 Abs. 1, 9.
-§ 7 Abs. 2
-§ 7 Abs. 3
-§ 7 Abs. 4
-§ 7 Abs. 5
-§ 7 Abs. 6
-§ 7a
-§ 18
-§ 45
-§ 46
-§ 47
-§ 49 Abs. 1, 1.
-§ 49 Abs. 1, 2.
-§ 51
-§ 51 Abs. 1
-§ 58 Abs. 1
-§ 58 Abs. 1, 1.
-§ 58 Abs. 1, 2.
-§ 58 Abs. 1, 3.
-§ 58 Abs. 1, 4.
-§ 60
+
+14
 
 Beschluss
-17.08.2004
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-21.06.2005
-30.10.2007
-30.10.2007
-30.10.2007
-11.12.2012
-11.12.2012
-11.12.2007
-27.05.2014
-23.04.2013
-23.04.2013
-23.04.2013
-23.04.2013
-23.04.2013
-23.04.2013
+25.08.2015
 
 Inkrafttreten
-01.09.2004
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-25.06.2005
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2008
-01.07.2014
-01.04.2013
-01.04.2013
-01.04.2013
-01.04.2013
-01.04.2013
-01.04.2013
+01.09.2015
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 Amtsblatt
-ABl. 34/2004
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-50/2012
-25/2005
-44/2007
-44/2007
-44/2007
-50/2012
-50/2012
-50/2007
-23/2014
-17/2013
-17/2013
-17/2013
-17/2013
-17/2013
-17/2013
-
-19
-
-811.121
-Element
-§ 64
-§ 64 Abs. 1
-§ 64 Abs. 2
-§ 64 Abs. 3
-Titel 2.18.
-§ 67a
-§ 67b
-§ 67c
-§ 69a
-
-20
-
-RRV Berufe des Gesundheitswesens
-
-Beschluss
-15.09.2009
-11.12.2012
-11.12.2012
-11.12.2012
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-15.09.2009
-
-Inkrafttreten
-01.10.2009
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.10.2009
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Amtsblatt
-38/2009
-50/2012
-50/2012
-50/2012
-44/2007
-44/2007
-44/2007
-44/2007
-38/2009
+35/2015
