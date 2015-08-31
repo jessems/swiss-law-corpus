@@ -4,8 +4,8 @@ sr: "813.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 lang: "en"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20150701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20150701-en-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20150901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20150901-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,6 +20,7 @@ Biocidal Products
 of 18 May 2005 (Status as of 1 July 2015)
 
 Please note: this translation does not yet include the amendments of 01.09.2015
+Please note: this translation does not yet include the amendments of 17.11.2015
 
 The Swiss Federal Council,
 based on the Chemicals Act of 15 December 20001 (ChemA),
@@ -1345,7 +1346,8 @@ Authorised under the Simplified Procedure and for Biocidal Product
 Families
 Art. 13c
 
-Biocidal products from the EU or EFTA authorised under the simplified procedure
+Biocidal products from the EU or EFTA authorised under the
+simplified procedure
 
 Any person who professionally or commercially imports biocidal products which
 have been authorised in an EU or EFTA Member State under the simplified procedure specified in Article 26 of Regulation (EU) No 528/201273 must declare the trade
@@ -2318,7 +2320,9 @@ for which a decision on inclusion in Annex I to Directive 98/8/EC99 was not take
 before 1 September 2013 shall expire no later than 31 December 2025.100
 Art. 29101
 
-Obligation to make advance enquiries so as to avoid tests on vertebrates and the Notification Authority’s obligations to provide information
+Obligation to make advance enquiries so as to avoid tests on
+vertebrates and the Notification Authority’s obligations to provide
+information
 
 1 For the applicant’s obligation to make advance enquiries so as to avoid tests on
 
