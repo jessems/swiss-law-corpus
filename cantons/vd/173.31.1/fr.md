@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/65b3396d-b46a-4b82-9fa5-8a0354f67df1/html"
+version: "2015-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fb416ea7-03e7-40a0-9e55-9d3d1223c3e4/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "portal-html"
 ---
@@ -215,7 +215,7 @@ arrête
 
 ###### Art. 26 Chambre des recours pénale[^27]
 
-<sup>1</sup> La Chambre des recours pénale a les attributions que désigne l'article 80 LOJV et statue, en outre, sur tout recours au Tribunal cantonal en matière pénale qui ne relève pas de la compétence d'une autre section.
+<sup>1</sup> La Chambre des recours pénale a les attributions que désigne l'article 80 LOJV ; elle statue en outre sur les recours contre les décisions rendues par l'Office d'exécution des peines et contre les décisions rendues sur recours par le Service pénitentiaire, ainsi que sur tout recours au Tribunal cantonal en matière pénale qui ne relève pas de la compétence d'une autre section.
 
 <sup>2</sup> Elle statue également sur les demandes de distraction de for en matière pénale (art. 38, al. 2 CPP ).
 
