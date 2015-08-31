@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "840.11.1"
 title: "RÈGLEMENT d'application de la loi sur le logement du 9 septembre 1975"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/100804/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/100812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19647"
 format: "pdf"
 ---
 
-Adopté le 17.01.2007, entrée en vigueur le 01.03.2007 - Etat au 01.07.2015 (en vigueur)
+Adopté le 17.01.2007, entrée en vigueur le 01.03.2007 - Etat au 01.09.2015 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi sur le logement du 9 septembre 1975
@@ -59,15 +59,15 @@ La Commission cantonale consultative du logement (ci-après : la commission) est
 Il convoque la commission aussi souvent que la situation du marché du logement et les activités qui en découlent pour le
 service l'exigent.
 Art. 5
-SVLM
+Société vaudoise pour le logement 3
 1
-La Société vaudoise pour la création de logements à loyers modérés (ci-après : la SVLM) est investie des tâches attribuées
-à l'institution prévue par l'article 16 de la loi A.
+La Société vaudoise pour le logement (SVL) SA (ci-après : la SVL) est investie des tâches attribuées à l’institution prévue
+à l’article 16 de la loi. De plus, elle appuie les communes dans leurs projets de logements.
 2
-Son conseil d'administration se compose de trois à onze membres, dont la majorité est désignée par le Conseil d'Etat.
-Celui-ci nomme en outre le président et le vice-président.
+Son conseil d’administration se compose de trois à onze membres, dont la majorité au moins est désignée directement par
+le Conseil d’Etat. Celui-ci nomme en outre le président et le vice-président.
 3
-Les statuts régissant la SVLM sont soumis à l'approbation du Conseil d'Etat.
+Les statuts régissant la SVL sont soumis à l'approbation du Conseil d'Etat.
 
 TITRE II
 
@@ -459,7 +459,7 @@ Exécution et entrée en vigueur
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mars 2007.
 
 en vigueur
-Etat au 01.07.2015
+Etat au 01.09.2015
 
 Tableau des modifications ( RLL )
 
@@ -553,6 +553,8 @@ Alinéa(s)
 
 10
 
+En vigueur le
+
 Etat
 Modification
 
@@ -585,9 +587,6 @@ Introduction
 historique
 
 20a
-
-En vigueur le
-
 21
 
 2a
@@ -616,6 +615,56 @@ historique
 
 1
 
+Modification
+
+historique
+
+840.11.1-03
+
+modif. en
+bloc le 02.09.2015
+
+(RA/FAO 11.09.2015)
+
+ev le 01.09.2015
+
+(RA/FAO 11.09.2015)
+Actes liés
+
+Art.
+5
+
+Alinéa(s)
+t,1,3
+
+840.11.1-04
+
+En vigueur le
+
+modif. en
+bloc le 06.12.2017
+
+Etat
+Modification
+
+(RA/FAO 15.12.2017)
+
+historique
+
+ev le 01.01.2018
+
+(RA/FAO 15.12.2017)
+Actes liés
+
+Art.
+5
+
+Alinéa(s)
+1,2
+
+En vigueur le
+
+Etat
 Modification
 
 historique
