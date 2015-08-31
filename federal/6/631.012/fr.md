@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150701-fr-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juillet 2015)
+du 4 avril 2007 (Etat le 1er septembre 2015)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -697,36 +697,15 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 731 1301]
 [RO 1996 2122, 1997 1476, 1999 1068]
 
-631.012
-
 O sur les allégements douaniers
 
+631.012
 Annexe 115
 (art. 3)
 
 Allégements douaniers accordés selon l’emploi
-No du tarif
 
-Désignation de la marchandise
-
-Emploi
-
-0103.
-
-Animaux de l’espèce porcine, vivants
-
-pour la recherche ou
-des buts médicaux
-
-10 90
-91 90
 15
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-10.—
 
 Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du
 6 juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du
@@ -772,76 +751,29 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2014 3125), du 24 oct. 2014 (RO 2014 3681), du 19 déc. 2014 (RO 2015 21), du
 DFF du 19 janv. 2015 (RO 2015 309), de la DGD du 22 janv. 2015 (RO 2015 363),
 du 27 mars 2015 (RO 2015 995), du 23 avr. 2015 (RO 2015 1247), du 26 mai 2015, en
-(RO 2015 1641) et du 25 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 2257).
+(RO 2015 1641), du 25 juin 2015 (RO 2015 2257) et du 19 août 2015, en vigueur depuis
+le 1er sept. 2015 (RO 2015 2945).
 
 11
 
 631.012
 
-No du tarif
-
 Régime général douanier
+
+No du tarif
 
 Désignation de la marchandise
 
-0201.
-
-Morceaux parés de la cuisse de boeuf,
-30 99 désossés, frais ou réfrigérés
-0202.
-Morceaux parés de la cuisse de bœuf,
-30 99 désossés, congelés
-0206.
-Abats comestibles des animaux des
-22 90 espèces bovine, porcine et ovine,
-29 90 congelés
-41 91
-41 99
-49 91
-49 99
-90 90
-
-0206.
-
-Couennes de porc, fraîches,
-30 91 réfrigérées ou congelées
-49 91
-0207.
-Viandes et abats comestibles des
-14 99 volailles du no 0105, congelés
-27 99
-45 99
-55 99
-60 99
-
-0208.
-
-Viandes et abats comestibles de
-10 00 lapins ou de lièvres ou de gibier,
-90 10 congelés
-
-0301.
-
-Truitelles arc-en-ciel (Oncorhynchus
-91 00 mykiss) d’un poids unitaire
-n’excédant pas 100 g et d’une longueur n’excédant pas 20 cm
-0404.
-Lactosérum en poudre, déminéralisé
-10 00
-
-0405.
-
-12
-
-10 19
-
-Beurre de chèvre
-
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
+0103.
+
+Animaux de l’espèce porcine, vivants
+
+pour la recherche ou
+des buts médicaux
+
+10.—
 
 pour la fabrication de
 viande séchée
@@ -895,10 +827,61 @@ denrées alimentaires ou
 comme aliment de
 complément pour les
 jeunes animaux
-pour la fabrication de
-produits pharmaceutiques
 
 50.—
+
+10 90
+91 90
+0201.
+
+Morceaux parés de la cuisse de boeuf,
+30 99 désossés, frais ou réfrigérés
+0202.
+Morceaux parés de la cuisse de bœuf,
+30 99 désossés, congelés
+0206.
+Abats comestibles des animaux des
+22 90 espèces bovine, porcine et ovine,
+29 90 congelés
+41 91
+41 99
+49 91
+49 99
+90 90
+
+0206.
+
+Couennes de porc, fraîches,
+30 91 réfrigérées ou congelées
+49 91
+0207.
+Viandes et abats comestibles des
+14 99 volailles du no 0105, congelés
+27 99
+45 99
+55 99
+60 99
+
+0208.
+
+0301.
+
+Viandes et abats comestibles de
+10 00 lapins ou de lièvres ou de gibier,
+90 10 congelés
+
+Truitelles arc-en-ciel (Oncorhynchus
+91 00 mykiss) d’un poids unitaire
+n’excédant pas 100 g et d’une longueur n’excédant pas 20 cm
+0404.
+Lactosérum en poudre, déminéralisé
+10 00
+
+12
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 1190.––
 —.10
@@ -908,8 +891,6 @@ produits pharmaceutiques
 —.10
 
 2.40
-
-20.––
 
 631.012
 
@@ -921,10 +902,12 @@ Désignation de la marchandise
 
 Emploi
 
-0407.
+0405.
 
-Œufs à couver
+Beurre de chèvre
 
+pour la fabrication de
+produits pharmaceutiques
 pour la production de
 poussins
 d’engraissement
@@ -932,6 +915,7 @@ d’engraissement
 destinés à l’industrie
 alimentaire
 
+0407.
 0407.
 
 0407.
@@ -944,6 +928,7 @@ alimentaire
 0804.
 0805.
 
+10 19
 11 10
 19 10
 21 10
@@ -959,6 +944,7 @@ alimentaire
 10 10
 20 20
 
+Œufs à couver
 Œufs d’oiseaux, en coquilles, frais
 
 Œufs d’oiseaux, en coquilles, frais
@@ -1026,6 +1012,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+20.––
 1.—
 35.—
 
@@ -1422,13 +1409,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-9.—
-
-9.—
+8.—
 
 8.—
 
-9.—
+8.—
+
+8.—
 
 20.—
 20.—
@@ -1569,7 +1556,7 @@ l’alimentation humaine
 10.—
 
 10.—
-11.80
+10.60
 
 —.60
 
