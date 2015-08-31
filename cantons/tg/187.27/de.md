@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.27"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die berufliche Vorsorge für die Arbeitnehmerinnen und Arbeitnehmer der Evangelischen Kirchgemeinden und der Evangelischen Landeskirche"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/90260/de"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/90266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18186"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung der Evangelischen Synode des Kantons
 Thurgau betreffend die berufliche Vorsorge für die
 Arbeitnehmerinnen und Arbeitnehmer der Evangelischen
 Kirchgemeinden und der Evangelischen Landeskirche
-vom 26. Juni 1995 (Stand 1. Januar 1995)
+vom 26. Juni 1995 (Stand 1. September 2015)
 
 § 1
 PERKOS
@@ -37,10 +37,6 @@ in den Stiftungsrat.
 2 Die Versicherten wählen ein Mitglied und ein Ersatzmitglied als Vertreter der
 Arbeitnehmerinnen, Arbeitnehmer, Rentnerinnen und Rentner in den Stiftungsrat.
 Der Kirchenrat ordnet diese Wahl an.
-§ 5
-Rechnungs- und Geschäftsprüfungskommission der Stiftung
-1 Die Geschäftsprüfungskommission der Synode wählt aus den Mitgliedern der
-Synode eine Vertreterin oder einen Vertreter der Landeskirche in die Rechnungs- und Geschäftsprüfungskommission der PERKOS.
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -50,10 +46,15 @@ Synode eine Vertreterin oder einen Vertreter der Landeskirche in die Rechnungs- 
 
 V der Evangelischen Synode - Berufliche Vorsorge
 
+§ 5
+Rechnungs- und Geschäftsprüfungskommission der Stiftung
+1 Die Geschäftsprüfungskommission der Synode wählt aus den Mitgliedern der
+Evangelischen Landeskirche eine Vertreterin oder einen Vertreter der Landeskirche
+in die Geschäftsprüfungskommission der PERKOS (Pensionskasse evangelischreformierter Kirchen in der Ostschweiz) 1). *
 § 6
 Versicherte Personen
 1 Bei der PERKOS sind die folgenden dem Versicherungsobligatorium gemäss dem
-Bundesgesez über die berufliche Vorsorge (BVG) 1) unterstehenden Arbeitnehmerinnen und Arbeitnehmer zu versichern:
+Bundesgesez über die berufliche Vorsorge (BVG) 2) unterstehenden Arbeitnehmerinnen und Arbeitnehmer zu versichern:
 a.
 Pfarrerinnen, Pfarrer und Diakone der Gemeinden;
 b.
@@ -77,19 +78,28 @@ Renten der Teuerung anpassen.
 PERKOS. Sie wird auf Antrag des Kirchenrates durch die Synode mit dem Vorschlag beschlossen.
 § 8
 Aufhebung bisherigen Rechtes
-1 Die Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die berufliche Vorsorge für die kirchlichen Mitarbeiter im Bereich der Evangelischen
+1 Die Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die
+berufliche Vorsorge für die kirchlichen Mitarbeiter im Bereich der Evangelischen
 Landeskirche des Kantons Thurgau vom 3. Dezember 1990 wird aufgehoben.
 2 Der zweite Satz von § 47 des Geschäftsreglementes der Evangelischen Synode des
 Kantons Thurgau wird aufgehoben.
+1)
+2)
+
+2
+
+Von der Synode genehmigt am 22. Juni 2015 in Kreuzlingen.
+SR 831.40
+
+V der Evangelischen Synode - Berufliche Vorsorge
+
+187.27
+
 § 9
 Inkraftsetzung
 1 Diese Verordnung tritt rückwirkend auf den 1. Januar 1995 in Kraft.
 
-1)
-
-2
-
-SR 831.40
+3
 
 187.27
 
@@ -98,17 +108,21 @@ V der Evangelischen Synode - Berufliche Vorsorge
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 5 Abs. 1
+
+4
 
 Beschluss
 26.06.1995
+22.06.2015
 
 Inkrafttreten
 01.01.1995
+01.09.2015
 
 Änderung
 Erstfassung
+geändert
 
 Amtsblatt
--
-
-3
+33/2015
