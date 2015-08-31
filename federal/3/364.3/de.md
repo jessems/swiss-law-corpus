@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/760"
 title: "Verordnung vom 12. November 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsverordnung, ZAV)"
 short: "ZAV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-760-20090101-de-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-760-20150901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 und polizeilicher Massnahmen im Zuständigkeitsbereich
 des Bundes
 (Zwangsanwendungsverordnung, ZAV)
-vom 12. November 2008 (Stand am 1. Januar 2009)
+vom 12. November 2008 (Stand am 1. September 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14, 16, 17 Absatz 1, 26 und 29
@@ -264,18 +264,17 @@ Transport einer Person durchführt, einen Auftrag.
 
 2 Der Auftrag ist schriftlich mit einem Transportformular zu erteilen.
 
-4
-
-Zwangsanwendungsverordnung
-
 Art. 16
-
-364.3
 
 Transportformular
 
 Das EJPD erstellt ein Muster für das Transportformular. Dieses enthält folgende
 Rubriken:
+
+4
+
+Zwangsanwendungsverordnung
+
 a.
 
 Transportauftrag;
@@ -293,6 +292,8 @@ d.
 Effektenverzeichnis der zu transportierenden Person.
 
 Art. 17
+
+364.3
 
 Transportprotokoll
 
@@ -343,6 +344,7 @@ allfällige besondere Risiken hin.
 2 Sie sorgen dafür, dass die zu transportierende Person weder Waffen noch andere
 
 für sie selbst oder Dritte gefährliche Gegenstände mit sich führt.
+
 5
 
 364.3
@@ -449,20 +451,23 @@ Vorbereitung des Transportes
 
 organen des Kantons durchgeführt, der mit der Rückführung beauftragt wurde oder
 diese verfügt hat.
-2 Die Rückführung selbst wird unter der Leitung des Equipenleiters oder der Equi-
+2 Die
 
-penleiterin und in Zusammenarbeit mit den Organen der Flughafenpolizei durchgeführt.
+Rückführung selbst wird unter der Leitung des Equipenleiters oder der
+Equipenleiterin und in Zusammenarbeit mit den Organen der Flughafenpolizei
+durchgeführt.
+
 3 Die Flughafenpolizei sorgt für die Vorbereitung des Transports auf dem Areal des
 
 Flughafens.
-4 Der Kanton informiert das Bundesamt für Migration (BFM) über die Anzahl der
+4 Der Kanton informiert das Staatssekretariat für Migration (SEM)3 über die Anzahl
 
-rückzuführenden Personen und über die Anzahl der Begleitpersonen, die er zur
+der rückzuführenden Personen und über die Anzahl der Begleitpersonen, die er zur
 Verfügung stellen kann.
-5 Die vom BFM zu leistende Vollzugsunterstützung, insbesondere die Organisation
+5 Die vom SEM zu leistende Vollzugsunterstützung, insbesondere die Organisation
 
 der Rückführung auf dem Luftweg, richtet sich nach der Verordnung vom
-11. August 19993 über den Vollzug der Weg- und Ausweisung von ausländischen
+11. August 19994 über den Vollzug der Weg- und Ausweisung von ausländischen
 Personen.
 Art. 28
 
@@ -473,6 +478,8 @@ Vollzugsstufen für die Rückführungen
 der rückzuführenden Person zu erwarten ist, eine der folgenden Vollzugsstufen an:
 
 3
+
+4
 
 a.
 
@@ -485,6 +492,9 @@ Vollzugsstufe 2: Die rückzuführende Person hat einer selbstständigen Rückrei
 Polizisten in Zivil begleitet. Sofern nötig, können Handfesseln eingesetzt
 werden;
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 SR 142.281
 
 7
@@ -507,7 +517,7 @@ Jede rückzuführende Person wird von mindestens zwei Polizistinnen oder
 Polizisten begleitet. Es dürfen die gleichen Zwangsmittel eingesetzt werden
 wie bei der Vollzugsstufe 3.
 
-2 Für jede Rückführung der Vollzugsstufe 4 bezeichnet das BFM auf Vorschlag der
+2 Für jede Rückführung der Vollzugsstufe 4 bezeichnet das SEM auf Vorschlag der
 
 Kantone einen ausgebildeten Equipenleiter oder eine ausgebildete Equipenleiterin.
 Art. 29
@@ -634,13 +644,12 @@ Art. 35
 Polizeikoordination und Dienstleistungen
 
 Anforderungen an die Ausbildung des Personals
-privater Sicherheitsdienste
+privater Sicherheitsunternehmen5
 
 1 Werden bei der Ausführung von Polizeiaufgaben im Rahmen der entsprechenden
 
-Spezialgesetzgebung private Sicherheitsfirmen beigezogen, so muss die Ausbildung
-der eingesetzten Personen den Vorschriften der Verordnung vom 31. Oktober 20074
-über die Vergabe von Aufträgen des Bundes an private Sicherheitsfirmen entsprechen.
+Spezialgesetzgebung private Sicherheitsunternehmen beigezogen, so muss die Ausbildung der eingesetzten Personen den Vorschriften der Verordnung vom 24. Juni
+20156 über den Einsatz von Sicherheitsunternehmen entsprechen.7
 2 Die für das Sicherheitspersonal der Transportunternehmungen geltenden Bestim-
 
 mungen bleiben vorbehalten.
@@ -681,42 +690,29 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-4
+5
+6
+7
 
 10
 
+Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
 SR 124
-
-364.3
+Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
 
 Zwangsanwendungsverordnung
 
+364.3
 Anhang
 (Art. 36)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…8
 
-1. Verordnung vom 26. Oktober 19945 über die Polizeibefugnisse
-der Armee
-Art. 4
-…
+8
 
-2. Zollverordnung vom 1. November 20066
-Art. 227 Abs. 1 Bst. d
-…
-
-3. Luftfahrtverordnung vom 14. November 19737
-Art. 122c Abs. 2bis
-…
-
-5
-6
-7
-
-SR 510.32. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 631.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 748.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änd. können unter AS 2008 5475 konsultiert werden.
 
 11
 
