@@ -4,8 +4,8 @@ sr: "784.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/929"
 title: "Verordnung des UVEK vom 7. Dezember 2007 über die Verwaltungsgebührenansätze im Fernmeldebereich (Fernmeldegebührenverordnung UVEK)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20150101-de-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/929/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-929-20150901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Fernmeldebereich
 784.106.12
 
 (Fernmeldegebührenverordnung UVEK)
-vom 7. Dezember 2007 (Stand am 1. Januar 2015)
+vom 7. Dezember 2007 (Stand am 1. September 2015)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation,
@@ -476,23 +476,6 @@ Ausweisdoppel
 
 Die Gebühr für die Erstellung eines Doppels eines Ausweises beträgt 50 Franken.
 
-24
-25
-26
-
-Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4379).
-Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4379).
-Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4379).
-
-7
-
-784.106.12
-
-Fernmeldeverkehr
-
 4. Abschnitt: Adressierungselemente
 Art. 29
 
@@ -501,6 +484,26 @@ Zuteilung von Adressierungselementen
 1 Die Verwaltungsgebühr für die Zuteilung eines Adressierungselementes beträgt
 
 420 Franken.27
+24
+25
+26
+27
+
+Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4379).
+Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4379).
+Fassung gemäss Ziff. I der V des UVEK vom 24. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4379).
+Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5851).
+
+7
+
+784.106.12
+
+Fernmeldeverkehr
+
 2 Für die Zuteilung einer Einzelnummer beträgt die Verwaltungsgebühr 80 Fran-
 
 ken.28
@@ -533,7 +536,13 @@ b.34 jährlich 12 Franken pro Einzelnummer.
 3 Für die Verwaltung einer Kurznummer beträgt die Verwaltungsgebühr pro Inhabe-
 
 rin jährlich 1500 Franken.35
-27
+4 Für die Verwaltung von Kommunikationsparametern, ausgenommen ISPC und
+
+ICD, beträgt die Verwaltungsgebühr jährlich 100 Franken pro Kommunikationsparameter. Für einen ISPC beträgt die Verwaltungsgebühr jährlich 750 Franken. Für
+einen ICD wird keine Verwaltungsgebühr erhoben.
+5 Für die Verwaltung eines Rufzeichens für die Übertragung von Daten (Packet
+
+Radio) auf Frequenzen des Jedermannsfunks-Rufzeichens beträgt die Verwaltungsgebühr für fünf Jahre 25 Franken.36
 28
 29
 30
@@ -545,8 +554,6 @@ rin jährlich 1500 Franken.35
 
 8
 
-Fassung gemäss Ziff. I der V des UVEK vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5851).
 Fassung gemäss Ziff. I der V des UVEK vom 28. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4079).
 SR 784.104
@@ -565,15 +572,27 @@ Fassung gemäss Ziff. I der V des UVEK vom 28. Okt. 2013, in Kraft seit 1. Jan. 
 
 Fernmeldegebührenverordnung UVEK
 
+Art. 30a37
+
 784.106.12
 
-4 Für die Verwaltung von Kommunikationsparametern, ausgenommen ISPC und
+Zuteilung und Verwaltung von Domain-Namen mit der Endung
+«.swiss»
 
-ICD, beträgt die Verwaltungsgebühr jährlich 100 Franken pro Kommunikationsparameter. Für einen ISPC beträgt die Verwaltungsgebühr jährlich 750 Franken. Für
-einen ICD wird keine Verwaltungsgebühr erhoben.
-5 Für die Verwaltung eines Rufzeichens für die Übertragung von Daten (Packet
+Den Registraren von Domain-Namen mit der Endung «.swiss» werden folgende
+Verwaltungsgebühren in Rechnung gestellt:
+a.
 
-Radio) auf Frequenzen des Jedermannsfunks-Rufzeichens beträgt die Verwaltungsgebühr für fünf Jahre 25 Franken.36
+für die Zuteilung und Verwaltung eines Domain-Namens nach den Artikeln 27 Absatz 2 und 53 Absätze 1 und 3 der Verordnung vom 5. November
+201438 über Internet-Domains (VID): jährlich 90 Franken (ohne Mehrwertsteuer);
+
+b.
+
+für die Zuteilung und Verwaltung von Domain-Namen mittels Namenszuteilungsmandat nach Artikel 56 VID:
+1. pro Mandat einmalig 2900 Franken (ohne Mehrwertsteuer) sowie jährlich 360 Franken (ohne Mehrwertsteuer);
+2. Zuschläge gemäss dem zusätzlichen Zeitaufwand (ohne Mehrwertsteuer), wenn das Mandat nach Artikel 56 Absatz 3 Buchstabe c VID
+mehrere Domainnamen umfasst.
+
 Art. 31
 
 Übertragung von Aufgaben der Verwaltung
@@ -589,12 +608,12 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 a.
 
-Verordnung des UVEK vom 22. Dezember 199737 über Verwaltungsgebühren im Fernmeldebereich;
+Verordnung des UVEK vom 22. Dezember 199739 über Verwaltungsgebühren im Fernmeldebereich;
 
 b.
 
 Verordnung des Bundesamtes für Kommunikation vom 22. Dezember
-199738 über Gebühren im Fernmeldebereich.
+199740 über Gebühren im Fernmeldebereich.
 
 Art. 33
 
@@ -605,9 +624,14 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 36
 37
 38
+39
+40
 
 Eingefügt durch Ziff. I der V des UVEK vom 1. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6585).
+Eingefügt durch Ziff. I der V des UVEK vom 11. Aug. 2015, in Kraft seit 1. Sept. 2015
+(AS 2015 2801).
+SR 784.104.2
 [AS 1998 517, 1999 386, 2000 1100 3036, 2001 2885, 2002 211, 2003 475 4781,
 2004 4273, 2005 5037, 2007 1053 3459]
 [AS 1998 514, 1999 385, 2000 1099 3034, 2002 2128, 2003 4779, 2005 5147, 2006 4671,
