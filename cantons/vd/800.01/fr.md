@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/112692/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/112715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "pdf"
 ---
 
-Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.07.2015 (en vigueur)
+Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.09.2015 (en vigueur)
 
 LOI
 sur la santé publique
@@ -602,39 +602,9 @@ recherche ultérieure du consentement des personnes concernées implique des dif
 disproportionnées. Si le consentement ne peut être obtenu, la conservation de la collection à des fins de recherche est
 annoncée à la Commission d'éthique de la recherche désignée par le département.
 Art. 23a 13, 30 …
-Art. 23b
-Soins en cas de détention 13, 30
-1
-En cas de détention, le service médical mandaté par le Service pénitentiaire (ci-après : le service médical) peut prescrire
-par écrit une médication contre la volonté d'un détenu qui souffre de troubles psychiques nécessitant un traitement reconnu
-si les conditions cumulatives suivantes sont remplies :
-a. le détenu a été condamné à des mesures thérapeutiques ou à un internement sur la base des articles 56 et suivants du
-Code pénal A ;
-b. le défaut de traitement met gravement en péril la santé du détenu ou la vie ou l'intégrité corporelle d'autrui ;
-c. le détenu n'a pas la capacité de discernement requise pour saisir la nécessité du traitement ;
-d. il n'existe pas de mesures appropriées moins rigoureuses.
-2
-Un plan de traitement écrit doit être établi par le médecin responsable et transmis pour validation au Médecin cantonal.
-Dans la mesure du possible, le service médical doit informer le détenu et le cas échéant sa personne de confiance au sens de
-l'article 56c LSP, sur tous les éléments essentiels du traitement envisagé. L'information porte en particulier sur les raisons,
-le but, la nature, les modalités, les risques et les effets secondaires du traitement et les voies de droit à son encontre.
-3
-Le traitement doit avoir lieu dans des locaux adaptés et une surveillance médicale adéquate doit être assurée.
-4
-Le plan de traitement doit être adapté à l'évolution de l'état de la personne concernée.
-5
-Le plan de traitement est communiqué par écrit au détenu et le cas échéant à sa personne de confiance qui peuvent en
-appeler auprès de la Commission d'examen des plaintes conformément à l'article 15d LSP.
-Art. 23c
-En cas d'urgence 13, 30
-1
-En cas d'urgence, les soins médicaux indispensables peuvent être administrés immédiatement si la protection du détenu ou
-celle d'autrui l'exige. Lorsque le service médical pénitentiaire sait comment la personne entend être traitée, il prend en
-considération sa volonté.
-2
+Art. 23b 13, 30, 32
 …
-3
-…
+Art. 23c 13, 30, 32…
 Art. 23d
 Mesures de contrainte 13, 30
 1
@@ -656,13 +626,7 @@ Lorsque la mesure concerne une personne incapable de discernement en EMS ou divi
 indiquées à l'alinéa précédent doivent s'adresser à l'autorité de protection de l'adulte.
 3
 Le médiateur peut être sollicité au préalable dans tous les cas.
-
-Organisation de la santé en général
-
-800.01
-
 4
-
 L'autorité de surveillance au sens de l'article 151 LSP est informée du dépôt de la requête ainsi que de la décision rendue.
 S'il s’agit d'un détenu, le Médecin cantonal en est informé.
 Art. 24
@@ -678,11 +642,10 @@ Si le professionnel de la santé a des raisons de craindre que la consultation d
 pour le patient, il peut demander que la consultation n'ait lieu qu'en sa présence ou celle d'un autre professionnel désigné
 par le patient.
 Art. 25
+1
 
 Recherche biomédicale avec des personnes 13, 26
 a) Principes
-
-1
 
 Toute recherche biomédicale impliquant des personnes doit être menée conformément aux règles des bonnes pratiques des
 essais cliniques, reconnues au niveau national, dont le but est de garantir la protection des sujets de recherche et d'assurer la
@@ -694,6 +657,11 @@ diplôme équivalent et a l'autorisation de pratiquer la médecine ou la médeci
 réservée ;
 b. les risques prévisibles pour les sujets de recherche ne sont pas disproportionnés par rapport aux bénéfices potentiels
 de la recherche ;
+
+Organisation de la santé en général
+
+800.01
+
 c. la protection des données relatives aux sujets de recherche est garantie ;
 d. la recherche a obtenu l'avis favorable de la ou des commissions d'éthique de la recherche compétentes ;
 e. les sujets de recherche ont donné leur consentement libre, exprès et éclairé, par écrit ou attesté par écrit, après avoir
@@ -705,9 +673,10 @@ recherche, leur droit de retirer leur consentement à tout moment sans préjudic
 Les dispositions relatives à l'annonce préalable des recherches biomédicales ainsi que celles concernant l'autorisation
 d'exploiter et la surveillance des organismes de recherche sous contrat sont réglées par le Conseil d'Etat.
 Art. 25a
-1
 
 b) Personnes mineures ou interdites et personnes incapables de discernement 13
+
+1
 
 Une recherche biomédicale ne peut impliquer des personnes mineures ou interdites ou des personnes incapables de
 discernement que si les conditions suivantes sont remplies :
@@ -731,11 +700,7 @@ personnes dans la même catégorie d'âge ou souffrant de la même maladie ou tr
 caractéristiques;
 b. les risques et les inconforts qui peuvent être encourus par les sujets de recherche ainsi que les contraintes doivent
 être minimes.
-
-800.01
 Art. 25b
-
-L. santé publique
 
 c) Recherche en situation d'urgence médicale 13
 
@@ -771,6 +736,11 @@ Les personnes chargées de l'enseignement veillent à ce que la dignité et la v
 circonstances.
 2
 S'il y a lieu, l'accord du représentant légal sera requis.
+
+800.01
+
+L. santé publique
+
 Art. 26
 Autopsies
 1
@@ -811,13 +781,7 @@ l'équipe soignante, le médecin traitant et les proches désignés par le patie
 suicider ;
 2. souffre d'une maladie ou de séquelles d'accident, graves et incurables ;
 b. des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résident.
-
-Organisation de la santé en général
-
-800.01
-
 2
-
 Lors de l'examen des conditions prévues à la lettre a) de l'alinéa 1, le médecin responsable peut solliciter l'avis d'un autre
 médecin autorisé à pratiquer dans le Canton de Vaud ou d'une commission d'évaluation interne à l'établissement.
 3
@@ -855,6 +819,11 @@ h. l'éducation sportive et la médecine du sport ;
 i. la santé sexuelle et reproductive ;
 j. la santé maternelle et infantile ;
 k. la prévention des maladies chroniques et infectieuses ;
+
+Organisation de la santé en général
+
+800.01
+
 l. la santé mentale.
 Art. 29
 Rôle de l'Etat 26
@@ -893,13 +862,7 @@ addictions ;
 c. la Fondation Profa, pour l'éducation sexuelle, le planning familial, le conseil en périnatalité et le conseil conjugal ;
 d. l'Organisme médico-social vaudois, pour la santé scolaire et les activités préventives des infirmières de santé
 publique.
-
-800.01
-
-L. santé publique
-
 2
-
 L'Institut universitaire de médecine sociale et préventive ainsi que l'Institut universitaire de médecine et d'hygiène du
 travail peuvent participer, chacun dans son domaine, aux programmes de prévention.
 3
@@ -938,7 +901,13 @@ Il est créé un Groupe d'experts en matière d'addictions chargé de donner son
 – les priorités cantonales dans le domaine d'addictions ;
 – les projets ou programmes relatifs aux addictions pour lesquels des demandes de financement sont adressées à la
 CPSLA.
+
+800.01
+
+L. santé publique
+
 2
+
 Le GEA préavise directement au Conseil d'Etat pour tous les projets ou programmes liés à la répression dans le domaine
 des addictions.
 Art. 33a
@@ -980,13 +949,7 @@ Fourniture d'eau de boisson
 Quiconque livre, à titre gratuit ou onéreux, de l'eau de boisson à des tiers doit leur fournir une eau qui répond en tout
 temps aux exigences de l'ordonnance fédérale sur les denrées alimentaires A. La même obligation incombe aux propriétaires
 de fontaines accessibles au public.
-
-Organisation de la santé en général
-
-800.01
-
 2
-
 Le fournisseur est tenu d'établir, d'entretenir et d'exploiter les installations de captage et de distribution conformément aux
 règles du métier et aux exigences de l'hygiène et de contrôler régulièrement l'eau livrée.
 3
@@ -1024,6 +987,11 @@ Le médecin cantonal, ou ses adjoints, est chargé des tâches médicales qui s'
 surveillance, de prévention, de protection et de traitement, entre autres les études de couverture vaccinale et des enquêtes
 auprès des populations à risque. Il contrôle les déclarations incombant aux médecins et aux laboratoires et renseigne
 l'autorité fédérale.
+
+Organisation de la santé en général
+
+800.01
+
 Art. 40a
 Commission cantonale des maladies transmissibles 26
 1
@@ -1072,13 +1040,7 @@ Frais des interventions 24
 Outre les dépenses mises à la charge des cantons par la législation fédérale, l'Etat peut participer à des dépenses
 facultatives dans le domaine de la prévention. Le département fixe, de cas en cas, l'étendue et les conditions de cette
 participation.
-
-800.01
-
-L. santé publique
-
 2
-
 Le département peut mettre à la charge des personnes intéressées les frais des mesures de prévention, de protection et de
 traitement prises en application de l'article 40, alinéa 2.
 Art. 45
@@ -1113,6 +1075,11 @@ cela est nécessaire aux conseils et à la collaboration du médecin, du médeci
 sous certaines conditions à des organismes spécialisés.
 3
 Ces activités s'exercent dans le cadre de l'horaire scolaire, sur la base d'un règlement établi par le Conseil d'Etat.
+
+800.01
+
+L. santé publique
+
 Art. 49
 Service dentaire scolaire 26
 1
@@ -1160,11 +1127,6 @@ Les personnes exerçant les professions soumises à la présente loi doivent, da
 toute consommation abusive ou inadéquate de médicaments ou de substances nocives.
 2
 Dans les cas d'abus graves, elles peuvent avertir le médecin cantonal.
-
-Organisation de la santé en général
-
-800.01
-
 Art. 55
 Protection de la santé et sécurité au travail 26
 1
@@ -1195,14 +1157,15 @@ Généralités 30
 1
 Le placement à des fins d'assistance est réglé par le Code civil Aet la loi vaudoise d'application de la protection de l'adulte
 et de l'enfant (LVPAE) B. Il est complété par les articles 57ss de la présente loi.
+
+Organisation de la santé en général
+
+800.01
+
 Art. 56a 13, 30 …
 Art. 56b 13, 26, 30
 …
-Art. 56c
-Personne de confiance 15, 30
-1
-Les dispositions du Code civil Arelatives à la personne de confiance s'appliquent par analogie aux personnes détenues
-(art. 23b LSP).
+Art. 56c 15, 30, 32…
 Art. 57
 Compétences des médecins 27, 30
 1
@@ -1224,28 +1187,19 @@ prescrire un traitement ambulatoire lorsqu'une cause de placement à des fins d'
 soins requis par la personne peuvent être pratiqués sous forme ambulatoire.
 2
 La LVPAE Aprécise la procédure applicable.
-
-800.01
-
-L. santé publique
-
 Art. 59 30
 
 …
 
-Art. 60
-
-30
+Art. 60 30
 
 …
 
-Art. 61
-
-30
+Art. 61 30
 
 …
 
-Art. 62 30
+30
 
 …
 
@@ -1253,36 +1207,39 @@ Art. 63 30
 
 …
 
-30
+Art. 64 30
 
 …
 
-Art. 64
+Art. 62
 
-Art. 65 13
+Art. 65
+
+13
+
 Art. 66 30
 
 …
 
-30
+Art. 67 30
 
 …
 
-Art. 68 30
-
-…
-
-Art. 69 30
-
-…
+Art. 68
 
 30
 
 …
 
-Art. 67
+Art. 69
 
-Art. 70
+30
+
+…
+
+Art. 70 30
+
+…
 
 Chapitre VI
 
@@ -1316,6 +1273,11 @@ Pompes funèbres et opérations mortuaires 2
 1
 L'inhumation, l'incinération et le transport de cadavres humains, ainsi que les interventions pratiquées sur eux font l'objet
 de règlements spéciaux A.
+
+800.01
+
+L. santé publique
+
 Art. 73a
 Entreprises de pompes funèbres 2, 26
 1
@@ -1338,17 +1300,10 @@ Art. 73b
 Règles et usages professionnels 2, 26
 1
 Le Conseil d'Etat soumet les entreprises de pompes funèbres à des règles et usages professionnels.
-
-Organisation de la santé en général
-
-800.01
-
 2
-
 …
-…
-
 3
+…
 
 Chapitre VII
 SECTION I
@@ -1398,6 +1353,11 @@ l'autorité compétente.
 La loi fédérale sur les professions médicales Aest réservée.
 9
 On entend par exercice à titre indépendant une activité non salariée, rémunérée par des honoraires.
+
+Organisation de la santé en général
+
+800.01
+
 Art. 75a
 
 Autorisation de pratiquer pour les titulaires d'un diplôme ou d'un titre postgrade délivré par un
@@ -1426,13 +1386,7 @@ L'exercice à titre dépendant des autres professions de la santé citées dans 
 lorsque le professionnel est titulaire d'un titre admis au niveau fédéral, intercantonal ou cantonal. S'il s'agit d'un
 chiropraticien, titulaire du seul diplôme fédéral ou d'un titre jugé équivalent, il doit exercer sous la supervision d'un
 chiropraticien autorisé à pratiquer dans le Canton de Vaud.
-
-800.01
-
-L. santé publique
-
 4
-
 L'exercice à titre dépendant d'une profession de la santé au sens de l'alinéa 3 est soumis à autorisation lorsque le
 professionnel assume des tâches de supervision ou exerce de façon professionnelle indépendante. Les règles et conditions
 régissant la pratique à titre indépendant s'appliquent alors par analogie.
@@ -1488,8 +1442,14 @@ entre professionnels de la santé.
 3
 Lorsque les intérêts d'un patient l'exigent, les professionnels de la santé peuvent toutefois, avec son consentement, se
 transmettre des informations le concernant.
+
+800.01
 4
+
+L. santé publique
+
 Les avis et déclarations aux autorités sanitaires ordonnés par les lois et les règlements sont réservés.
+
 Art. 80a
 Déclaration 13, 26, 27
 1
@@ -1518,13 +1478,7 @@ Publicité 26
 1
 Les professionnels de la santé doivent s'abstenir de toute publicité qui n'est pas objective et ne répond pas à l'intérêt
 général. Cette publicité ne doit en outre ni importuner ni induire en erreur.
-
-Organisation de la santé en général
-
-800.01
-
 2
-
 Les professionnels de la santé sont autorisés à faire de la publicité dans la mesure nécessaire à leur fonctionnement et dans
 les limites définies par le Conseil d'Etat, après consultation des associations professionnelles concernées.
 3
@@ -1575,7 +1529,13 @@ mesures nécessaires s'il constate que le professionnel :
 1. n'a pas l'exercice des droits civils;
 2. a fait l'objet d'une condamnation pénale ou d'une sanction disciplinaire incompatible avec l'exercice de sa
 profession.
+
+Organisation de la santé en général
+
+800.01
+
 4
+
 Dans le cas où l'employeur constate des compétences insuffisantes ou des comportements inadéquats chez un
 professionnel, notamment si cela donne lieu à la cessation des rapports de travail, il informe le département sur les
 manquements observés.
@@ -1605,11 +1565,6 @@ Autorisation d'exploiter
 1
 Le Conseil d'Etat détermine quelles sont les professions pour lesquelles les installations doivent faire l'objet d'une
 autorisation d'exploiter.
-
-800.01
-
-L. santé publique
-
 Art. 89
 Attributions du département 26
 1
@@ -1663,7 +1618,13 @@ l'exécution des tâches confiées par la présente disposition.
 5
 Par convention, l'Etat peut accorder à l'association professionnelle délégataire une subvention destinée à financer la
 rémunération des professionnels de la santé astreints à un dispositif de garde et d'urgence.
+
+800.01
+
+L. santé publique
+
 6
+
 Les décisions sur recours rendues par une association professionnelle sur les dispenses de l'obligation de participer au
 dispositif de garde et sur le paiement de la taxe de compensation peuvent faire l'objet d'un recours au département. Les
 membres des professions médicales qui ne respectent pas leur obligation de participer au dispositif de garde sont dénoncés
@@ -1693,13 +1654,7 @@ Assistants 2, 4, 13, 26
 1
 L'assistant exerce à titre dépendant sous la responsabilité et la surveillance directe d'un médecin, d'un médecin-dentiste,
 d'un médecin-vétérinaire d'un pharmacien ou d'un chiropraticien autorisé à pratiquer.
-
-Organisation de la santé en général
-
-800.01
-
 2
-
 Le médecin, le médecin-dentiste, le médecin-vétérinaire, le pharmacien ou le chiropraticien qui désire s'adjoindre un
 assistant doit demander l'autorisation du département si l'assistant n'est pas porteur du diplôme fédéral, d'un diplôme jugé
 équivalent par le droit fédéral ou d'un diplôme d'une université suisse. Si l'assistant est porteur d'un tel diplôme,
@@ -1758,7 +1713,13 @@ Les institutions de soins ambulatoires sont des institutions où sont dispensés
 exerçant à titre dépendant.
 2
 Ils sont assimilés à des établissements sanitaires ou apparentés au sens des articles 144 et 152 LSP.
+
+Organisation de la santé en général
+
+800.01
+
 3
+
 Si l'institution compte trois médecins ou moins autorisés à pratiquer à titre dépendant, ils sont assimilés à un cabinet de
 groupe. Ils peuvent s'adjoindre un médecin diplômé ou un assistant.
 4
@@ -1787,11 +1748,7 @@ soumet aux directives du médecin cantonal.
 2
 Il lui signale les personnes qui, atteintes d'une maladie transmissible, refusent de se faire traiter ou interrompent
 prématurément leur traitement.
-
-800.01
 Art. 100
-
-L. santé publique
 
 Médecins-dentistes
 a) Compétences
@@ -1847,8 +1804,12 @@ sens des articles 144 et 152, notamment s'ils pratiquent des interventions sensi
 professionnels de la santé déploient leur activité au sein de la même structure.
 5
 L'article 76 est réservé.
+
+800.01
 Art. 106
 1
+
+L. santé publique
 
 Médecins-vétérinaires
 a) Compétences
@@ -1875,21 +1836,17 @@ c) Cabinets vétérinaires 4
 Les médecins-vétérinaires autorisés à pratiquer à titre indépendant dans le canton exercent leur activité en cabinet
 individuel ou en cabinet de groupe.
 Art. 109
-1
 
 d) Cliniques vétérinaires 4
+
+1
 
 Par clinique vétérinaire, on entend une institution dans laquelle des animaux malades, accidentés ou opérés sont gardés en
 traitement et en pension, et qui fonctionne 24 heures sur 24, tous les jours de l'année, sous la surveillance permanente du
 personnel soignant.
 2
 Les cliniques vétérinaires sont soumises par analogie aux dispositions des articles 145 à 151.
-
-Organisation de la santé en général
-
 Art. 109a
-
-800.01
 
 e) Permanences vétérinaires 4
 
@@ -1947,16 +1904,19 @@ d) Pharmacien adjoint et assistant
 Le pharmacien responsable peut s'adjoindre un ou plusieurs pharmaciens adjoints et un ou plusieurs assistants,
 conformément aux articles 86 et 93.
 Art. 114
+1
 
 e) Autorisation 13
-
-1
 
 L'activité de pharmacien adjoint ou d'assistant s'exerce à titre dépendant.
 Le pharmacien adjoint doit être titulaire d'un titre reconnu conforme à l'article 91, alinéa 1. L'assistant doit être titulaire du
 certificat d'examen fédéral, d'un titre reconnu conforme à l'article 91, alinéa 1 ou d'un titre d'assistant pharmacien agréé par
 le département.
 2
+
+Organisation de la santé en général
+
+800.01
 
 Art. 115
 Définition de la pharmacie 26
@@ -1986,11 +1946,6 @@ La vente par correspondance de médicaments est régie par la législation féd�
 département.
 2
 Le Conseil d'Etat réglemente la procédure d'autorisation.
-
-800.01
-
-L. santé publique
-
 Art. 117
 Pharmacie d'établissement 26
 1
@@ -2053,8 +2008,11 @@ d) Cabinets secondaires 2
 Le chiropraticien qui exploite plusieurs cabinets pratique personnellement dans chacun d'eux. Ils ne seront ainsi ouverts
 qu'alternativement. Le chiropraticien informe le département de l'existence de ces cabinets.
 
+800.01
 SECTION III
 Art. 122a
+
+L. santé publique
 
 AUTRES PROFESSIONS DE LA SANTÉ
 Psychothérapeutes non-médecins 2, 8
@@ -2085,21 +2043,17 @@ minimales.
 3
 Le département statue sur l'équivalence d'autres titres.
 Art. 122c
-1
 
 Logopédistes-orthophonistes 13
 a) Rôle et compétence
+
+1
 
 Le logopédiste-orthophoniste administre des traitements aux personnes souffrant de troubles de la communication
 (langage oral et écrit, voix). Il exerce également des activités de conseil et de prévention dans les mêmes domaines.
 2
 Le logopédiste-orthophoniste exerce à titre dépendant ou indépendant.
-
-Organisation de la santé en général
-
 Art. 122d
-
-800.01
 
 b) Autorisation de pratiquer 13
 
@@ -2156,6 +2110,11 @@ physiologiques, dispenser les soins curatifs que prescrit le médecin ou que né
 d'urgence ; lorsqu'elle assure le suivi d'une grossesse physiologique, la sage-femme est tenue de signaler à la
 patiente qu'une consultation médicale est indiquée avant la 16ème semaine ;
 b. assister la mère et l'enfant pendant l'accouchement, ainsi que conduire de façon indépendante un accouchement
+
+Organisation de la santé en général
+
+800.01
+
 présumé normal ; s'il se présente des complications, elle est tenue de faire immédiatement appel à un médecin ;
 c. donner les premiers soins au nouveau-né et à l'accouchée ainsi qu'enseigner aux parents les mesures d'hygiène
 personnelle et les soins à donner aux enfants ;
@@ -2183,20 +2142,15 @@ Il collabore avec le médecin traitant et les autres professionnels de la santé
 4
 Le thérapeute de la psychomotricité pratique à titre dépendant ou indépendant.
 Art. 122j
-1
 
 b) Formation 13
+
+1
 
 L'exercice de la profession est réservé aux porteurs d'un diplôme d'une école suisse reconnue par l'Association suisse des
 thérapeutes de la psychomotricité ou par un organisme désigné en application de l'accord intercantonal sur la
 reconnaissance des diplômes.
-
-800.01
-
-L. santé publique
-
 2
-
 En l'absence d'un tel organisme, le département statue sur l'équivalence d'autres diplômes après avoir pris l'avis de
 l'association professionnelle.
 Art. 123
@@ -2249,15 +2203,19 @@ L'hygiéniste dentaire pratique à titre dépendant ou indépendant.
 2
 
 Art. 123b
+1
 
 b) Formation 26
 
-1
-
 Peut seule être autorisée à pratiquer l'hygiéniste dentaire titulaire d'un diplôme répondant aux exigences du droit fédéral.
-…
+
+800.01
+
+L. santé publique
 
 2
+
+…
 
 Art. 124
 Infirmières 13
@@ -2288,11 +2246,6 @@ Elle assure des soins et des prestations relevant des domaines tant administrati
 médico-technique.
 4
 Elle pratique exclusivement à titre dépendant.
-
-Organisation de la santé en général
-
-800.01
-
 Art. 125
 Infirmières assistantes
 1
@@ -2349,6 +2302,11 @@ Ambulanciers 13, 26
 L'activité de l'ambulancier consiste à :
 a. prendre en charge et effectuer les transports primaires et secondaires de personnes, avec l'aide d'un équipier ;
 b. évaluer ou apprécier, dans les limites de ses compétences, l'état physique et psychique des personnes prises en
+
+Organisation de la santé en général
+
+800.01
+
 charge ;
 c. prendre, dans les limites de ses compétences, les mesures propres à maintenir ou rétablir les fonctions vitales avant
 l'intervention du médecin ;
@@ -2365,25 +2323,15 @@ L'ambulancier pratique à titre dépendant ou indépendant.
 L'ambulancier n'est pas astreint à tenir le dossier de patient de l'article 87. Il doit établir une fiche d'intervention.
 6
 Le Conseil d'Etat Arègle les modalités d'interventions et de transports.
-
-800.01
 Art. 130 8
-
-L. santé publique
-
-…
-
 Art. 130a
 
-10, 13
-
-Art. 130b
-
+…
 10, 13
 
 …
-…
 
+Art. 130b 10, 13…
 Art. 130c
 Diététiciens 10
 1
@@ -2429,11 +2377,10 @@ traitement.
 3
 La technicienne en analyses biomédicales pratique exclusivement à titre dépendant.
 Art. 134
+1
 
 Opticiens 13, 26
 a) Rôle et compétences
-
-1
 
 Il existe deux catégories d'opticiens :
 a. l'opticien titulaire du diplôme fédéral de formation supérieure et qui est seul autorisé à pratiquer les travaux à risques
@@ -2446,10 +2393,15 @@ Le département se prononce sur l'équivalence d'autres titres.
 4
 Seuls l'opticien et l'opticien diplômé sont habilités à préparer les verres et les lentilles de contact destinés à une correction
 optique prédéterminée par un opticien diplômé ou un ophtalmologue.
+
+800.01
 Art. 135
-1
+
+L. santé publique
 
 b) Commerces d'optique 13
+
+1
 
 Le commerce d'optique doit être placé sous la responsabilité d'un opticien diplômé ou d'un opticien. Le responsable doit
 être présent durant 80 % des heures d'ouverture. Il ne peut diriger qu'un seul commerce.
@@ -2462,12 +2414,7 @@ contact) peuvent être placés sous la responsabilité d'un opticien.
 3
 Le Conseil d'Etat peut réserver certaines activités particulières, notamment l'adaptation des verres de contact, aux
 opticiens diplômés ayant acquis une formation spécialisée dans ce domaine.
-
-Organisation de la santé en général
-
 Art. 136
-
-800.01
 
 c) Obligations professionnelles 13, 26
 
@@ -2539,10 +2486,9 @@ Art. 141 26
 Seul le droguiste titulaire du diplôme fédéral peut être autorisé à diriger une droguerie.
 
 Art. 142
+1
 
 b) Conditions d'exploitation
-
-1
 
 L'installation et l'exploitation des drogueries sont subordonnées à l'autorisation du département.
 La droguerie doit être exploitée sous la direction d'un droguiste diplômé, dit droguiste responsable, qui doit exercer
@@ -2558,7 +2504,11 @@ l'indépendance nécessaire pour assumer la direction et la responsabilité de l
 L'article 196 est réservé.
 2
 
+Organisation de la santé en général
+
 Art. 143 26
+
+800.01
 
 …
 
@@ -2570,11 +2520,6 @@ Définition 10
 1
 Les organisations de soins sont des organisations qui emploient des personnes exerçant des professions soignantes au sens
 de l'article 74 et qui dispensent des soins à des patients non hébergés dans un établissement sanitaire.
-
-800.01
-
-L. santé publique
-
 Art. 143b
 Autorisation d'exploiter 10
 1
@@ -2641,6 +2586,11 @@ subventions destinées à couvrir la part résiduelle du coût des soins en appl
 organisation de soins à domicile doit respecter par analogie les conditions posées par l’article 4, alinéa 1, lettres a, b, e et h,
 ainsi que par les articles 32a et suivants de la loi sur la planification et le financement des établissements sanitaires A. Elle
 doit en outre bénéficier d’un mandat accordé par le département, sur la base des conditions suivantes :
+
+800.01
+
+L. santé publique
+
 a. capacité de répondre à la couverture des besoins, notamment du point de vue des soins, du champ géographique
 d’intervention et du type de patientèle ;
 b. présence d’un dispositif d’admission, d’évaluation et de suivi des cas ;
@@ -2650,14 +2600,12 @@ et de soins à domicile ainsi qu’avec les réseaux de soins ;
 e. engagement à fournir des informations permettant à l’Etat de vérifier le respect de la législation, notamment
 concernant l’affectation conforme des ressources allouées et l’édiction de règles comptables et financières ;
 f. engagement à autoriser l’Etat à s’assurer de la qualité de la prise en charge des personnes ;
-
-Organisation de la santé en général
-
-800.01
-
 g. capacité à fournir des "soins aigus et de transition" au sens de l’article143f.
+
 SECTION III
+
 ORGANISATIONS D'ERGOTHÉRAPIE
+
 Art. 143h
 Conditions d'exploitation 10, 26
 1
@@ -2723,6 +2671,11 @@ c. son organisation est adéquate et respecte les droits des patients au sens de
 la présente loi ;
 d. la localisation de l'établissement, ses accès sont adéquats et son
 environnement ne présente pas d'inconvénient au sens de la présente loi ;
+
+Organisation de la santé en général
+
+800.01
+
 e. l'établissement dispose des locaux et de l'équipement nécessaire répondant
 aux exigences d'hygiène et de sécurité des patients ;
 f.
@@ -2737,11 +2690,6 @@ Le requérant qui répond aux conditions susmentionnées reçoit une autorisatio
 part du département.
 3
 Le Conseil d'Etat Arègle les conditions d'octroi et d'exercice de l'autorisation.
-
-800.01
-
-L. santé publique
-
 Art. 148
 Responsable de l'exploitation 26
 1
@@ -2811,8 +2759,14 @@ entre les sites.
 3
 Ces responsables collaborent avec les directions médicale et administrative, ainsi qu'avec le responsable de la surveillance
 pharmaceutique de l'établissement.
+
+800.01
 4
+
+L. santé publique
+
 Le règlement précise les exigences en matière de formation et les conditions d'exercice de la fonction.
+
 Art. 150
 Publicité 4, 26
 1
@@ -2823,13 +2777,7 @@ Surveillance et inspection 13, 26
 1
 Le département est habilité à procéder, avec ou sans préavis, à l'inspection des établissements, notamment pour contrôler
 la qualité et la sécurité des prestations fournies aux patients et aux résidents.
-
-Organisation de la santé en général
-
-800.01
-
 2
-
 Les inspectrices disposent d'un libre accès aux locaux, aux documents liés à l'organisation de l'établissement et aux
 renseignements sur la dotation et les qualifications du personnel.
 3
@@ -2851,11 +2799,8 @@ Art. 151c 13
 1
 
 Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 151, 151a et 151b.
-
 SECTION II
-
 ETABLISSEMENTS APPARENTÉS DE DROIT PRIVÉ
-
 Art. 152
 Définition 2, 26
 1
@@ -2902,8 +2847,15 @@ Définition 6
 1
 Les établissements et instituts sanitaires cantonaux sont des établissements sanitaires, au sens des articles 144 et 152, ainsi
 que des instituts scientifiques créés et exploités par l'Etat. Ils sont placés sous l'autorité du département.
+
+Organisation de la santé en général
+
+800.01
+
 2
+
 …
+
 Art. 156
 Enseignement
 1
@@ -2914,11 +2866,6 @@ Conventions
 1
 Le Conseil d'Etat peut conclure avec des institutions publiques ou privées des conventions portant sur l'enseignement, la
 recherche, les soins ou d'autres prestations.
-
-800.01
-
-L. santé publique
-
 Art. 158 2, 4, 6 …
 Art. 159 6
 
@@ -2933,17 +2880,15 @@ Art. 161 26
 
 …
 
+26
+
+…
+
+Art. 163 26
+
+…
+
 Art. 162
-
-26
-
-…
-
-Art. 163
-
-26
-
-…
 
 ... 26
 
@@ -2967,9 +2912,11 @@ Art. 167 26
 
 …
 
-Art. 168 26
+26
 
 …
+
+Art. 168
 
 Art. 169
 Autorisation de fabrication 26
@@ -3015,28 +2962,25 @@ marché du département.
 …
 3
 ...
-4
-Le Conseil d’Etat fixe les conditions d’octroi et la procédure d’autorisation de mise sur le marché.
 
-Organisation de la santé en général
+800.01
+4
+
+L. santé publique
+
+Le Conseil d’Etat fixe les conditions d’octroi et la procédure d’autorisation de mise sur le marché.
 
 Art. 172 26
 
 …
 
-Art. 173
-
-13
+Art. 173 13
 
 …
 
-Art. 174
-
-26
+Art. 174 26
 
 …
-
-800.01
 
 Art. 175
 Mise dans le commerce 9, 24, 26
@@ -3116,9 +3060,9 @@ préhospitalières A. Ces dernières sont gérées par une Centrale d'appels san
 Il met en place un dispositif cantonal dont les modalités de fonctionnement sont fixées dans le règlement. L'Etat participe
 à son financement.
 
-800.01
+Organisation de la santé en général
 
-L. santé publique
+800.01
 
 Art. 183a 13, 31…
 
@@ -3194,9 +3138,9 @@ exécutoire.
 Les compétences de la Commission d'examen des plaintes, figurant à l'article 15d, alinéa 4, lettre c de la présente loi sont
 réservées.
 
-Organisation de la santé en général
-
 800.01
+
+L. santé publique
 
 Art. 191a
 Mesures provisionnelles 26
@@ -3287,9 +3231,9 @@ f. la loi du 9 décembre 1952 sur l'organisation sanitaire ;
 g. le décret du 8 septembre 1965 autorisant le subventionnement des centres officiels régionaux d'ambulances et de
 premiers secours.
 
-800.01
+Organisation de la santé en général
 
-L. santé publique
+800.01
 
 Art. 199
 1
@@ -3314,7 +3258,7 @@ Il est chargé de prendre toutes mesures pour assurer la transition entre la nou
 Entrée en vigueur : 01.01.1986.
 
 en vigueur
-Etat au 01.07.2015
+Etat au 01.09.2015
 
 Tableau des modifications ( LSP )
 
@@ -5444,33 +5388,42 @@ Art.
 Alinéa(s)
 6
 
-800.01-24
-
 En vigueur le
-
-modif. en
-bloc le 06.05.2008
 
 Etat
 Modification
 
-(RA/FAO 20.05.2008)
-
 historique
+
+800.01-24
+
+modif. en
+bloc le 06.05.2008
+
+(RA/FAO 20.05.2008)
 
 ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
+
+EMPL :
+Législature 2007-2012,
+TOME 4 Conseil d'Etat 217
+
+1er débat :
+TOME 4 Grand Conseil 497
+
+2ème débat :
+TOME 5 Grand Conseil 17
+
+3ème débat :
+TOME 5 Grand Conseil 17
+
 Actes liés
 
 Art.
 13
 
-Alinéa(s)
-1d
-
-44
-
 En vigueur le
 01.01.2009
 
@@ -5485,6 +5438,10 @@ Modification
 
 historique
 
+Alinéa(s)
+1d
+
+44
 164
 
 1
@@ -5505,12 +5462,22 @@ Modification
 
 historique
 
+800.01-25
+
 modif. en
 bloc le 28.10.2008
 
 (RA/FAO 11.11.2008)
 
-800.01-25
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat
+
+1er débat :
+TOME 6 Grand Conseil 356
+
+2ème débat :
+TOME 6 Grand Conseil 499
 
 ev le 01.01.2009
 
@@ -5719,14 +5686,13 @@ Introduction
 
 historique
 
+15b
+
 01.10.2009
 
 Modification
 
 historique
-
-15b
-15c
 
 1-3,5,6
 
@@ -5735,8 +5701,6 @@ historique
 Modification
 
 historique
-
-15c
 
 7
 
@@ -5819,6 +5783,9 @@ historique
 Modification
 
 historique
+
+15c
+15c
 
 19
 23
@@ -7039,12 +7006,7 @@ Alinéa(s)
 
 2
 
-800.01-29
-
 En vigueur le
-
-modif. en
-bloc le 21.02.2012
 
 Etat
 Introduction
@@ -7055,13 +7017,18 @@ Introduction
 
 historique
 
+800.01-29
+
+modif. en
+bloc le 21.02.2012
+
 (RA/FAO 09.03.2012)
 
 ev le 31.12.2012
 
 (RA/FAO 18.01.2013)
-
 Actes liés
+
 Cette modification résulte de l'acceptation par le peuple le 17 juin 2012 du contre-projet du Grand Conseil à l'initiative "Assistance au suicide en EMS"
 Art.
 27d
@@ -7397,6 +7364,8 @@ Modification
 
 historique
 
+rejetée
+
 15a
 
 8bis
@@ -7412,8 +7381,6 @@ historique
 Modification
 
 historique
-
-rejetée
 
 15c
 
@@ -7612,9 +7579,46 @@ historique
 
 183a
 191
-199a
 
 4
+
+199a
+
+800.01-32
+
+modif. en
+bloc le 03.03.2015
+
+(RA/FAO 01.09.2015)
+
+ev le 01.09.2015
+
+(RA/FAO 01.09.2015)
+Actes liés
+
+Art.
+23b
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Abrogation
+
+historique
+
+23c
+
+Abrogation
+
+historique
+
+56c
+
+Abrogation
+
+historique
 
 Tableau des commentaires (LSP)
 
@@ -7709,9 +7713,6 @@ lien vers article
 
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
 public et des réseaux de soins (RSV 810.01)
-
-Art. 23b lien vers article
-Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 23d lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
@@ -7864,9 +7865,9 @@ public et des réseaux de soins (RSV 810.01)
 Art. 145 lien vers article
 Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de
 droit privé dans le Canton de Vaud ( RSV 810.03.1)
+
 Comm. B : Voir art. 103 ss de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV
 700.11) et le règlement d'application du 19.09.1986 (RSV 700.11.1)
-
 Art. 147 lien vers article
 Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de
 droit privé dans le Canton de Vaud ( RSV 810.03.1)
