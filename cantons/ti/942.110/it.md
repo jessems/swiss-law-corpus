@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "942.110"
 title: "Regolamento della legge sugli esercizi alberghieri e sulla ristorazione"
 lang: "it"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/107441/it"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/107443/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20336"
 format: "pdf"
 ---
@@ -428,8 +428,8 @@ Documentazione
 Art. 54
 La domanda di autorizzazione deve essere corredata dai seguenti documenti:
 a) attestazione del Municipio dell’idoneità dei locali comprensiva del numero dei posti disponibili;
-b) dichiarazione dell’Ufficio di esecuzione e fallimenti comprovante l’inesistenza di attestati di
-carenza beni o procedure fallimentari a carico del gerente;
+5
+b) …;
 c) permesso di soggiorno che autorizzi il gerente all’esercizio dell’attività lucrativa, se straniero;
 d) documentazione attestante il godimento del diritto d’uso dei locali. Inoltre in caso di
 sublocazione, l’assenso scritto del proprietario immobiliare della struttura;
@@ -446,7 +446,7 @@ se responsabile della conduzione di un agriturismo, la decisione di riconoscimen
 dell’esercizio da parte della Sezione dell’agricoltura (art. 31).
 Chiusura per mancanza dei presupposti
 (art. 7, 8 e 9)
-5
+6
 Art. 55
 Se la Sezione constata che sono venuti a mancare i requisiti per il rilascio o il
 mantenimento dell’autorizzazione, ordina la chiusura dell’esercizio.
@@ -459,7 +459,9 @@ Cambiamenti
 a) Personali
 (art. 7 e 10)
 5
+6
 
+Lett. abrogata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 409.
 Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
 
 1Ogni cambiamento di gerenza deve essere oggetto di una nuova domanda di
@@ -473,11 +475,11 @@ b) Strutturali
 Art. 58
 In caso di cambiamenti strutturali suscettibili di modificare la capacità ricettiva e la
 funzionalità della struttura, il Municipio è tenuto a rilasciare una nuova attestazione di idoneità ed a
-6
+7
 darne tempestivamente comunicazione alla Sezione.
 c) Chiusura di un esercizio
 (art. 7 e 10)
-7
+8
 Art. 59
 In caso di chiusura di un esercizio superiore a 60 giorni, il Municipio ed il gerente sono
 tenuti a darne comunicazione alla Sezione ed al Laboratorio cantonale.
@@ -489,7 +491,7 @@ Prova del contratto d’assicurazione
 Art. 60
 dell’assicuratore.
 2Tale dichiarazione deve indicare le prestazioni stipulate e l’impegno per l’assicuratore di notificare
-8
+9
 tempestivamente alla Sezione la modifica, la sospensione o la cessazione dell’assicurazione.
 Garanzia minima
 (art. 8 cpv. 1 lett. e) e cpv. 2)
@@ -507,12 +509,12 @@ Eccezioni all’obbligo del diploma
 (art. 4 cpv. 2 e 8 cpv. 2)
 1Per gli esercizi elencati all’art. 6 cifra 2, 3 e 4 rispettivamente all’art. 7 cifra 3, 6 e 7 la
 Art. 63
-9
+10
 Sezione può autorizzare la gerenza senza diploma tenendo segnatamente conto dell’esperienza
 nel ramo, delle esigenze dell’art. 23 cpv. 1 dell’Ordinanza federale sui requisiti igienici (ORI),
 dell’ubicazione, della capienza e dell’importanza.
 2La Sezione dell’agricoltura autorizza la gerenza senza diploma di un agriturismo tenendo
-10
+11
 segnatamente conto delle condizioni di cui al cpv. 1.
 Vigilanza sulla formazione professionale
 (art. 12)
@@ -520,26 +522,26 @@ Art. 64
 La vigilanza sulla formazione professionale e sull’organizzazione degli esami per
 l’ottenimento del diploma è di competenza del Dipartimento dell’educazione, della cultura e dello
 sport che la esercita per il tramite della DFP.
-11
+12
 
 Art. 65-66 …
-6
+7
 
 Denominazione modificata in «alla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
 Art. modificato dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
-8
-Denominazione modificata in «alla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
 9
-Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
+Denominazione modificata in «alla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
 10
-Cpv. introdotto dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
 11
+Cpv. introdotto dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+12
 Art. abrogati dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 556.
-7
+8
 
 Regolamento d’esame
 (art. 13)
-12
+13
 1Il Dipartimento dell’educazione, della cultura e dello sport emana il relativo
 Art. 67
 regolamento d’esame e nomina la Commissione d’esame, in cui devono figurare almeno un
@@ -572,7 +574,7 @@ Comprova
 (art. 13)
 1Il periodo di pratica in Svizzera è comprovato da una dichiarazione salariale AVS,
 Art. 69
-13
+14
 presso un esercizio pubblico di cui all’art. 6 Lear.
 2Il periodo di pratica all’estero è comprovato da una dichiarazione rilasciata dall’autorità preposta
 del luogo dove è stato effettuato.
@@ -596,8 +598,8 @@ previgenti normative sono riconosciuti come equivalenti al diploma.
 Capitolo decimo
 Orari di apertura e chiusura
 
-12
 13
+14
 
 Art. modificato dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 556.
 Cpv. modificato dal R 19.2.2013; in vigore dal 22.2.2013 - BU 2013, 111.
@@ -623,7 +625,7 @@ Capitolo undicesimo
 Obblighi e facoltà del gerente
 Gerente
 (art. 4 cpv. 2 e 21)
-1Il gerente è responsabile verso la Sezione14 del rispetto della legge e del regolamento.
+1Il gerente è responsabile verso la Sezione15 del rispetto della legge e del regolamento.
 Art. 73
 2Il gerente è responsabile verso il Laboratorio cantonale per il rispetto delle normative in materia di
 derrate alimentari.
@@ -661,7 +663,7 @@ b) di un esercizio per il quale non è richiesto il diploma cantonale.
 2La presenza del gerente deve in tutti casi essere garantita per almeno 20 ore sull’arco della
 settimana.
 
-14
+15
 
 Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
 
@@ -669,7 +671,7 @@ Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2
 (art. 6 cpv. 2 e 3 e 21 cpv. 2)
 1Di regola la gerenza di più esercizi da parte della stessa persona è esclusa.
 Art. 78
-2La Sezione15 può tuttavia rilasciare eccezionalmente alla medesima persona un’unica
+2La Sezione16 può tuttavia rilasciare eccezionalmente alla medesima persona un’unica
 autorizzazione di gerenza per più locali nei casi in cui gli esercizi siano situati nello stesso stabile
 oppure costituiscano una sola unità turistica o commerciale; l’autorizzazione può comprendere al
 massimo tre esercizi.
@@ -690,7 +692,7 @@ L’assenza temporanea di cui all’art. 22 cpv. 1 Lear non libera il gerente da
 responsabilità.
 V. Sostituzione
 (art. 22 cpv. 2)
-1L’autorizzazione alla sostituzione è rilasciata dalla Sezione,16 per un periodo massimo
+1L’autorizzazione alla sostituzione è rilasciata dalla Sezione,17 per un periodo massimo
 Art. 81
 di un anno, su richiesta del gerente, quando si verifica l’impossibilità per il medesimo di proseguire
 la conduzione dell’esercizio per cause di forza maggiore, ma transitorie.
@@ -698,11 +700,11 @@ la conduzione dell’esercizio per cause di forza maggiore, ma transitorie.
 a) le generalità complete della persona alla quale si intende affidare la sostituzione;
 b) i documenti previsti alle lett. g) e h) dell’art. 54 relativi al sostituto;
 c) la documentazione comprovante l’esistenza dell’impedimento;
-17
+18
 d) le informazioni che permettano alla Sezione di valutare le capacità professionali (diploma
 cantonale d’esercente, certificato di servizio, pratica esercitata nel campo degli esercizi, ecc.)
 del sostituto.
-3In caso di decesso del gerente la Sezione18 rilascia un’autorizzazione ad una persona con
+3In caso di decesso del gerente la Sezione19 rilascia un’autorizzazione ad una persona con
 adeguata pratica professionale per la durata massima di un anno.
 VI. Bevande analcoliche
 (art. 24 cpv. 1)
@@ -718,21 +720,21 @@ dell’ordine e della quiete.
 della gerenza il divieto decade.
 3Se richiesto dall’interessato, il provvedimento di divieto di accesso deve essergli motivato per
 iscritto da parte del gerente entro 5 giorni.
-4La Sezione19 dirime le contestazioni sulla base di divieti d’accesso scritti e motivati.
+4La Sezione20 dirime le contestazioni sulla base di divieti d’accesso scritti e motivati.
 Capitolo dodicesimo
 Permessi speciali
-15
+16
 
 Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
 Denominazione modificata in «dalla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014,
 458.
-17
-Denominazione modificata in «alla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
 18
-Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
+Denominazione modificata in «alla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
 19
 Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
-16
+20
+Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
+17
 
 Requisiti del titolare
 (art. 30)
@@ -748,40 +750,43 @@ dall’attività di esercizio.
 2Per il resto valgono gli art. 60 e 61.
 Capitolo tredicesimo
 Disposizioni diverse
-Deleghe di compiti di controllo
-a) Compiti delegati ai Municipi
+Compiti di controllo
+a) Dei Municipi
+21
 (art. 32)
-20
+22
 Art. 86
-Ai Municipi possono essere delegate le competenze relative al controllo:
-a) dell’esposizione degli orari (art. 28 Lear);
-b) dell’età degli avventori (art. 14 Lear);
-c) della vendita di bevande alcoliche (art. 23 e 25 Lear);
-d) della presenza del gerente nell’esercizio e dell’allestimento del piano di lavoro (art. 21 Lear;
-75 e 79);
-e) dell’esposizione dei prezzi (art. 34 Lear; 93-96);
-f) del divieto di fumo (art. 35 Lear).
-b) Compiti delegati alle associazioni di categoria
+I Municipi, per il tramite dei corpi di polizia comunale strutturati, sono competenti ad
+eseguire i controlli nei seguenti ambiti di competenza:
+a) esposizione degli orari (art. 28 Lear);
+b) età degli avventori (art. 14 Lear);
+c) vendita di bevande alcoliche (art. 23 e 25 Lear);
+d) presenza del gerente nell’esercizio e allestimento del piano di lavoro (art. 21 Lear);
+e) esposizione dei prezzi (art. 34 Lear);
+f) divieto di fumo (art. 35 Lear).
+b) Delle associazioni di categoria
+23
 (art. 32)
 Art. 87
 I compiti di controllo demandati alle associazioni di categoria, come pure le indennità,
 sono definiti dalla delega conferita dal Dipartimento delle istituzioni.
 Istanza
 (art. 32)
+24
 Art. 88
-Il Municipio e le associazioni di categoria richiedono le competenze di cui all’art. 86
-presentando istanza scritta al Dipartimento delle istituzioni.
+Le associazioni di categoria richiedono le competenze di cui all’art. 86 e presentano
+istanza scritta al Dipartimento delle istituzioni.
 Procedura contravvenzionale
 (art. 32 cpv. 2, 44 e 48 cpv. 2)
-21
-1Le infrazioni di competenza dell’autorità cantonale constatate da parte della Polizia
+25
+1Le infrazioni constatate dalle Polizie comunali strutturate sono oggetto di un rapporto
 Art. 89
-22
-comunale, sono oggetto di un rapporto che è trasmesso alla Sezione per l’eventuale apertura di
-una procedura penale in materia di contravvenzioni, conformemente al Codice di procedura
-penale del 5 ottobre 2007.
+che è trasmesso alla Sezione polizia amministrativa della Polizia cantonale per l’eventuale
+apertura di una procedura penale in materia di contravvenzioni, conformemente alla legge di
+26
+procedura per le contravvenzioni del 20 aprile 2010.
 2Copia della decisione è trasmessa al Municipio.
-3Ai Comuni è riversato annualmente, da parte della Sezione,23 un importo pari ai 2/3 delle multe
+3Ai Comuni è riversato annualmente, da parte della Sezione,27 un importo pari ai 2/3 delle multe
 incassate in applicazione dell’art. 86. È riservata l’applicazione dell’art. 3 cpv. 1 della Legge sulla
 tariffa giudiziaria del 30 novembre 2010.
 Impianti pubblicitari
@@ -789,22 +794,29 @@ a) Principio
 (art. 33)
 1L’esercizio deve esporre un’insegna visibile esternamente.
 Art. 90
-2Il testo deve indicare la natura esatta e la denominazione (nome proprio o di fantasia)
-dell’esercizio, conformemente al tenore dell’autorizzazione; di tale indicazione deve essere data
-sistematica comunicazione al Municipio.
-20
-
-Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
-Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
-22
-Denominazione modificata in «alla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
-23
-Denominazione modificata in «della Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014,
-458.
 21
 
-3Nel Comune non sono ammesse denominazioni identiche.
+Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 409.
+Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 409.
+23
+Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 409.
+24
+Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 409.
+25
+Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+26
+Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 409.
+27
+Denominazione modificata in «della Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014,
+458.
+22
 
+2Il
+
+testo deve indicare la natura esatta e la denominazione (nome proprio o di fantasia)
+dell’esercizio, conformemente al tenore dell’autorizzazione; di tale indicazione deve essere data
+sistematica comunicazione al Municipio.
+3Nel Comune non sono ammesse denominazioni identiche.
 b) Dimensione e contenuto
 (art. 33)
 1L’insegna di cui all’art. 90 cpv. 1 deve avere dimensioni e appariscenza nettamente
@@ -851,7 +863,7 @@ Capitolo quattordicesimo
 Tasse
 Tasse di autorizzazione
 (art. 38)
-24
+28
 Art. 97
 La Sezione percepisce una tassa unica per il rilascio dell’autorizzazione alla
 conduzione di un esercizio.
@@ -861,39 +873,34 @@ per esercizi alberghieri e della ristorazione
 1La tassa annua per l’esercizio del commercio di bevande alcoliche, contemplata dalla
 Art. 98
 legge federale sull’alcool, relativamente all’attività di esercizi alberghieri e della ristorazione,
-ammonta ad un importo base di fr. 175.--, a cui si aggiungono fr. 6.-- per posto interno e fr. 3.-- per
-25
-posto esterno a disposizione dell’esercizio.
-24
-25
+28
 
 Denominazione modificata in «la Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
-Cpv. modificato dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 451.
 
+ammonta ad un importo base di fr. 175.--, a cui si aggiungono fr. 6.-- per posto interno e fr. 3.-- per
+29
+posto esterno a disposizione dell’esercizio.
 2Nel computo della tassa si terrà conto della durata dell’attività.
 3Per i commerci situati in località discoste, su domanda può essere concessa una riduzione della
-
+30
 tassa riscotibile.
-
-26
-
 Tassa annua sull’alcool per altri commerci
 (art. 39)
 1La tassa annua per l’esercizio del commercio di bevande alcoliche, contemplata dalla
 Art. 99
 legge federale sull’alcool, relativamente ad altri commerci è di fr. 175.-- per metro cubo di
-27
+31
 esposizione di vendita.
 2Le frazioni di metro cubo valgono quali unità intere.
 Altre tasse
 Tassa per deroghe d’orario
 (art. 40)
-28
+32
 Art. 100 1La tassa per deroga d’orario ammonta al massimo a fr. 60.– per ora.
 2In casi particolari il Municipio può astenersi dal prelevare la tassa.
 Tassa per permessi speciali
 (art. 40)
-29
+33
 Art. 101 1La tassa per il rilascio del permesso speciale varia da fr. 60.– a fr. 500.– a dipendenza
 dei giorni di attività autorizzati.
 2In casi particolari il Municipio può astenersi dal prelevare la tassa.
@@ -919,30 +926,32 @@ Sanzioni
 Revoca dell’autorizzazione
 (art. 45)
 Art. 105 1La decisione di revoca dell’autorizzazione a condurre un esercizio è presa dalla
-30
+34
 Sezione, di regola previa comminatoria, da intimare al gerente.
-2Con la comminatoria il gerente viene diffidato a compiere o ad astenersi da un determinato
-comportamento.
-3La durata minima della revoca è di 15 giorni.
 
-26
-
-Cpv. introdotto dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
-Cpv. modificato dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 451.
-28
-Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
 29
+
+Cpv. modificato dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 451.
+Cpv. introdotto dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+31
+Cpv. modificato dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 451.
+32
 Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
-30
+33
+Art. modificato dal R 23.11.2011; in vigore dal 25.11.2011 - BU 2011, 566.
+34
 Denominazione modificata in «dalla Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014,
 458.
-27
+30
 
+2Con la comminatoria il gerente viene diffidato a compiere o ad astenersi da un determinato
+
+comportamento.
+3La durata minima della revoca è di 15 giorni.
 4La revoca dell’autorizzazione comporta la chiusura del locale e la sospensione dell’attività del
-
 gerente.
 Comunicazione
-31
+35
 Art. 106 Le decisioni di revoca dell’autorizzazione sono comunicate al Municipio interessato e al
 Laboratorio cantonale, quest’ultimo nel caso di esercizi con attività alimentare.
 Pubblicazioni delle decisioni
@@ -963,6 +972,6 @@ esecutivi ed entra in vigore il 1° aprile 2011.
 
 Pubblicato nel BU 2011, 143.
 
-31
+35
 
 Art. modificato dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 458.
