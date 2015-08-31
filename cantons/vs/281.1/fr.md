@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/96552/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/96554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19032"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 -1-
 
 Loi d'application
-de la loi fédérale sur la poursuite pour dettes et la
-faillite
+d'application de la loi fédérale sur la poursuite
+pour dettes et la faillite
 du 20 juin 1996
 Le Grand Conseil du canton du Valais
 vu l'article premier du chiffre II de la loi fédérale sur la poursuite pour dettes
@@ -26,9 +26,12 @@ ordonne:
 
 Chapitre 1: Organisation
 1. Généralités
-Art. 1
-Principes1
+Art. 1 2
+
+Principes
+
 1
+
 Chaque district constitue en principe un arrondissement de poursuites et de
 faillites. Chaque arrondissement est doté d'un office des poursuites et des
 faillites, avec le statut d'office étatisé.
@@ -45,9 +48,11 @@ Art. 2
 Egalité entre hommes et femmes
 Toute désignation de personne, de statut, de fonction ou de profession utilisée
 dans la présente loi s'applique indifféremment aux femmes et aux hommes.
-Art. 3
-Direction et personnel de l'office2
+Art. 3 2
 1
+
+Direction et personnel de l'office
+
 Chaque office est dirigé par un préposé. Un substitut le remplace en cas
 d'empêchement ou de récusation. Un même préposé et un même substitut
 peuvent être tenus de fonctionner simultanément dans plusieurs offices.
@@ -58,24 +63,30 @@ En cas d'empêchement ou de récusation du préposé et de son substitut, le
 Conseil d'Etat nomme un préposé extraordinaire.
 4
 Le préposé est responsable de la gestion de son office.
-5
-S'appliquent, pour le surplus, la législation cantonale sur le statut des
-fonctionnaires et la législation d'application de la LP.
-1
-2
-
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
 
 281.1
--2Art. 3a
-Autorité de surveillance au sens des articles 13 et 14 LP3
+-2S'appliquent, pour le surplus, la législation cantonale sur le statut des
+fonctionnaires et la législation d'application de la LP.
+5
+
+Art. 3a 2,4 Autorité de surveillance
 1
-Le Conseil d'Etat est l'autorité de surveillance au sens des articles 13 et 14
-LP. L'Inspection cantonale des finances le seconde dans cette mission.
+
+L'autorité de surveillance est:
+a) l'autorité de plainte (art. 19) lorsque la loi reconnaît à l'autorité de
+surveillance la compétence de rendre une décision déployant des effets
+juridiques externes directs sur le justiciable dans une procédure de
+poursuite ou de faillite (surveillance judiciaire);
+b) le Conseil d'Etat en matière disciplinaire au sens de l'article 14 alinéa 2 LP
+(surveillance disciplinaire);
+c) le département dont relèvent les offices des poursuites et faillites (ci-après:
+département) dans tous les autres cas (surveillance administrative).
 2
-Le département dont relèvent les offices des poursuites et des faillites doit
-notamment:
+Le département exerce la surveillance administrative par l'intermédiaire d'un
+délégué aux poursuites et faillites. De plus, il est secondé par l'Inspection
+cantonale des finances.
+3
+En outre, le département doit:
 a) optimiser les ressources humaines et matérielles des offices;
 b) fournir un appui scientifique aux préposés et une formation spécifique aux
 préposés ainsi qu'au personnel des offices;
@@ -85,16 +96,17 @@ e) mettre à disposition des offices une base de données juridiques;
 f) procéder à l'inspection annuelle des offices et, au besoin, à des inspections
 extraordinaires;
 g) informer le public en matière de LP et veiller à la mise à jour du site
-Internet.
-3
-Il dispose à cet effet d'un délégué aux poursuites et faillites.
-Art. 4
-Publications4
+internet.
+Art. 4 2
+Publications
 La nomination des préposés, des substituts ainsi que la désignation du siège de
 l'office sont rendues publiques par la voie du Bulletin Officiel.
-Art. 5
-Registres5
+Art. 5 2
+
+Registres
+
 1
+
 Les offices doivent tenir les registres, tableaux, journaux, livres et autres
 inventaires ou répertoires conformément au droit fédéral et aux directives.
 2
@@ -102,17 +114,20 @@ En outre, chaque office tient un registre des débiteurs contre lesquels il a
 délivré des actes de défaut de biens après saisie infructueuse ou faillite. Le
 Conseil d'Etat réglemente la tenue de ce registre et les communications qui en
 sont tirées.
-Art. 6
-Locaux6
+Art. 6 2
 1
+
+Locaux
+
 La fourniture et l'ameublement des locaux nécessaires aux offices sont
 supportés par le compte d'exploitation.
 2
 Au besoin, la commune du siège met à disposition d'un office les locaux
 nécessaires à son activité. Le loyer et les charges sont supportés par le compte
 d'exploitation de l'office.
-3
-Les bureaux des offices doivent être ouverts au public tous les jours
+
+281.1
+-3Les bureaux des offices doivent être ouverts au public tous les jours
 ouvrables sauf le samedi et les jours tombant entre deux jours fériés, selon un
 horaire prescrit par le Conseil d'Etat. Ce dernier peut, dans des cas
 particuliers, accorder des dérogations qui seront publiées dans le Bulletin
@@ -120,29 +135,19 @@ Officiel.
 4
 Pendant les féries, les bureaux sont ouverts au minimum deux demi-journées
 par semaine. Le Conseil d'Etat arrête les modalités.
-Art. 7
-Dépôts et consignations7
+3
+
+Art. 7 2
+Dépôts et consignations
 La Banque cantonale du Valais et ses agences sont désignées comme caisses
 de dépôts et de consignations. Sur demande et dans des circonstances
 particulières, le Conseil d'Etat peut accorder une dérogation.
-3
+Art. 8 2
 
-Introduit par la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-6
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-7
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-4
-5
-
-281.1
--38
-
-Art. 8
 Gestion financière
+
 1
+
 Toutes les opérations de l'office sont enregistrées dans un compte
 d'exploitation spécifique, intégré au compte de l'Etat.
 2
@@ -161,9 +166,12 @@ communal du lieu de domicile du destinataire de la notification.
 3
 Dans l'exécution de leur mission, les organes de police sont de simples
 auxiliaires de l'office, auquel ils sont momentanément subordonnés.
-Art. 10
-Responsabilité et action récursoire9
+Art. 10 2
+
+Responsabilité et action récursoire
+
 1
+
 La responsabilité du canton au sens de l'article 5 LP est régie par la loi
 cantonale sur la responsabilité des collectivités publiques et de leurs agents.
 2
@@ -171,49 +179,38 @@ L'action récursoire de l'Etat contre les auteurs de dommages est réglée par l
 même loi.
 
 2. Offices en régie
-Art. 11-16
-...10
+Art. 11-16 2
+Abrogés.
 
 3. Offices étatisés
-Art. 17 et 18
-...11
+Art. 17 et 18 2
+Abrogés.
+
+281.1
+-4-
 
 Chapitre 2: Des autorités de plainte et de la plainte
 1. Des autorités de plainte
-Art. 19
-Autorité supérieure12
+Art. 19 2
+
+Autorité supérieure
+
 1
+
 Le Tribunal cantonal est l'autorité supérieure en matière de plainte. Il exerce
 cette fonction par l'entremise d'une section formée de trois membres et de
 deux suppléants. Un juge unique peut toutefois connaître du recours contre
 une décision sur plainte.
 2
-Abrogé
+Abrogé.
 3
-Abrogé
+Abrogé.
 4
 L'autorité supérieure connaît des recours formés contre les décisions des
 autorités inférieures.
 5
-Abrogé
-8
-
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-Abrogés par la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-11
-Abrogés par la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-12
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-9
-
-10
-
-281.1
--413
-
-Art. 20
-Autorité inférieure
+Abrogé.
+Art. 20 2 Autorité inférieure
 Le juge de district est l'autorité inférieure en matière de plainte.
 Art. 21
 Rapport d'activité
@@ -221,9 +218,12 @@ L'autorité supérieure de surveillance rend compte chaque année de son activit
 dans un chapitre du rapport sur l'administration de la justice.
 
 2. De la plainte
-Art. 22
-Mémoire14
+Art. 22 2
+
+Mémoire
+
 1
+
 La plainte est adressée par écrit à l'autorité inférieure en autant de doubles
 qu'il y a d'intéressés.
 2
@@ -243,13 +243,16 @@ court délai supplémentaire pour rectifier son mémoire.
 2
 Elle avise en même temps le plaignant que si le délai n'est pas utilisé, sa
 plainte ne sera pas prise en considération.
-Art. 24
-Instruction15
+Art. 24 2
 1
+
+Instruction
+
 L'autorité inférieure peut, d'office ou à la requête du plaignant, suspendre la
 mesure attaquée.
-2
-Elle transmet la plainte à l'office pour lui permettre de formuler ses
+
+281.1
+-5Elle transmet la plainte à l'office pour lui permettre de formuler ses
 observations et l'invite à produire son dossier. Les observations de l'office sont
 portées à la connaissance du plaignant, à qui l'autorité inférieure impartit un
 bref délai de réponse.
@@ -263,27 +266,22 @@ procédure civile contentieuse. Elle apprécie librement les preuves.
 5
 Sous réserve des cas de nullité (art. 22 LP), elle ne peut aller au-delà des
 conclusions des parties.
-Art. 25
-Décision16
+2
+
+Art. 25 2
+
+Décision
+
 1
+
 L'autorité inférieure statue dans les 30 jours qui suivent la clôture de
 l'instruction.
 2
 Si l'autorité inférieure reconnaît la plainte fondée, elle annule ou redresse
 l'acte qui en fait l'objet; elle ordonne l'exécution des opérations auxquelles
 l'office se refuse indûment de procéder ou dont il retarde l'accomplissement.
-13
-
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-16
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-14
-15
-
-281.1
--5La décision mentionne brièvement les opérations de l'instruction, les
+3
+La décision mentionne brièvement les opérations de l'instruction, les
 déclarations importantes des parties, les faits de la cause et les motifs.
 4
 Elle est notifiée par écrit aux parties, à l'office concerné et à d'autres
@@ -295,11 +293,12 @@ mauvaise foi.
 6
 La décision est datée et signée; elle mentionne la voie et le délai de recours.
 Celui-ci court dès la notification.
-3
+Art. 26 2
 
-Art. 26
-Recours17
+Recours
+
 1
+
 Le recours à l'autorité supérieure doit être adressé par écrit au greffe du
 Tribunal cantonal dans les dix jours.
 2
@@ -312,19 +311,24 @@ recourant ou son mandataire.
 4
 De nouvelles conclusions, l'allégation de faits nouveaux et l'offre de pièces
 nouvelles sont recevables.
-Art. 27
-Décision sur recours18
+Art. 27 2
 1
+
+Décision sur recours
+
 L'autorité supérieure peut, par une décision sommairement motivée, écarter
 un recours manifestement irrecevable ou rejeter un recours manifestement mal
 fondé; le cas échéant, elle peut renvoyer aux motifs de la décision attaquée.
 2
 Dans le cas contraire, elle instruit et juge conformément aux règles du
 présent chapitre.
-3
-Elle peut, si elle admet le recours, soit renvoyer l'affaire à l'autorité inférieure
+
+281.1
+-6Elle peut, si elle admet le recours, soit renvoyer l'affaire à l'autorité inférieure
 pour nouvelle décision dans le sens des considérants, soit statuer elle-même
 sur le fond.
+3
+
 Art. 28
 Examen d'office
 1
@@ -341,16 +345,6 @@ Toutes les plaintes sont enregistrées dans un répertoire. Il est constitué po
 chaque affaire un dossier particulier.
 
 Chapitre 3: De l'autorité judiciaire et de la procédure
-
-17
-18
-
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-
-281.1
--6-
-
 1. De la compétence des autorités judiciaires
 Art. 30
 En qualité d'organes de la poursuite
@@ -362,23 +356,26 @@ b) pour connaître des contestations de droit des poursuites.
 En ces matières, le Tribunal cantonal est saisi des décisions du juge de
 district lorsqu'un recours est prévu par la loi fédérale sur la poursuite pour
 dettes et la faillite ou par le code de procédure civile suisse. La cause peut être
-confiée à un juge unique.19
-Art. 31
-...20
+confiée à un juge unique.3
+Art. 31 3
+Abrogé.
 
 2. De la procédure sommaire
-Art. 32 et 33
-...21
-Art. 34 à 39
-...22
+Art. 32 et 33 3
+Abrogés.
+Art. 34 à 39 3
+Abrogés.
 
 3. De la procédure accélérée
-Art. 40 et 41
-...23
+Art. 40 et 41 3
+Abrogés.
+
+281.1
+-7-
 
 4. De la procédure ordinaire
-Art. 42 et 43
-...24
+Art. 42 et 43 3
+Abrogés.
 
 Chapitre 4: Dispositions diverses, transitoires et finales
 1. Dispositions diverses
@@ -392,35 +389,13 @@ Poursuite contre les collectivités de droit public
 L'office des poursuites est l'autorité chargée d'exécuter la poursuite pour dettes
 contre les communes et autres collectivités de droit public cantonal de son
 arrondissement.
-19
-
-Nouvelle teneur selon l'art. 10 ch. 9 de la loi d'application du code de procédure civile suisse (LACPC) du 11 fév.
-2009. En vigueur depuis le 1er jan. 2011 (BO No 26/2010)
-20
-Abrogé par l'art. 10 ch. 9 de la loi d'application du code de procédure civile suisse (LACPC) du 11 fév. 2009. En
-vigueur depuis le 1er jan. 2011 (BO No 26/2010)
-21
-Abrogés par l'art. 10 ch. 9 de la loi d'application du code de procédure civile suisse (LACPC) du 11 fév. 2009. En
-vigueur depuis le 1er jan. 2011 (BO No 26/2010)
-22
-Abrogés par l'art. 318 ch. 3 du code de procédure civil du 24 mars 1998. En vigueur depuis le 1er janv. 1999
-(RO/VS 1998, 85)
-23
-Abrogés par l'art. 10 ch. 9 de la loi d'application du code de procédure civile suisse (LACPC) du 11 fév. 2009. En
-vigueur depuis le 1er jan. 2011 (BO No 26/2010)
-24
-Abrogés par l'art. 10 ch. 9 de la loi d'application du code de procédure civile suisse (LACPC) du 11 fév. 2009. En
-vigueur depuis le 1er jan. 2011 (BO No 26/2010)
-
-281.1
--7Art. 46
+Art. 46
 Obligations de droit public
 Les décisions définitives relatives aux obligations de droit public prises par
 l'autorité administrative compétente, cantonale ou communale, dans les
 formes prévues par les lois et règlements, ont force exécutoire au sens de
 l'article 80 LP.
-Art. 47
-Compétence subsidiaire du juge ou de l'administration25
+Art. 47 2 Compétence subsidiaire du juge ou de l'administration
 Les décisions et mesures que la présente loi n'attribue pas expressément à une
 autorité relèvent:
 a) du juge de district lorsque la LP prévoit la compétence du juge;
@@ -446,6 +421,9 @@ Les procédures déjà introduites lors de l'entrée en vigueur de la présente 
 sont poursuivies jusqu'à décision par l'autorité selon l'ancien droit. La
 procédure de recours est, en revanche, régie par la présente loi.
 
+281.1
+-8-
+
 3. Dispositions finales
 Art. 50
 Abrogation
@@ -464,17 +442,48 @@ Ne renfermant pas que des dispositions absolument nécessaires pour assurer
 l'exécution de la LP, la présente loi d'application est soumise au référendum
 facultatif.
 2
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.26
-25
-26
-
-Nouvelle teneur selon la modification du 5 avril 2007. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 2 et 446)
-Entrée en vigueur le 1er janv. 1997 selon l'arrêté du 18 déc. 1996 (RO/VS 1996, 174 et 534)
-
-281.1
--8Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 20juin
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 20juin
 1996.
 Le président du Grand Conseil: Hermann Fux
 Les secrétaires: Florian Boisset, Herbert Marty
 
+Disposition transitoire selon la modification du 11 juin 2015
+Les procédures en cours à l'entrée en vigueur du présent acte législatif se
+poursuivent selon le nouveau droit.
+Intitulé et modifications
+
+Publication
+
+Loi d'application de la loi fédérale sur la
+RO/VS 1996, 174 et
+poursuite pour dettes et la faillite du 20 juin
+534
+1996
+1
+Abrogés par l'art. 318 ch. 3 du code de
+RO/VS 1998, 85
+procédure civil du 24 mars 1998
+2
+Modification du 5 avril 2007
+RO/VS 2008, 2 et
+446
+3
+Modification 11 février 2009 (loi
+BO No 26/2010
+d'application du code de procédure civile
+suisse du 11 février 2009, art. 10 ch. 9)
+4
+Modification du 11 juin 2015
+BO No 27/2015; BO
+No 34/2015
+
 Powered by TCPDF (www.tcpdf.org)
+
+Entrée en
+vigueur
+01.01.1997
+01.01.1999
+01.01.2009
+01.01.2011
+01.09.2015

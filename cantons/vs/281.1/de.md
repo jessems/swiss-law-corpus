@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/96552/de"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/96554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19032"
 format: "pdf"
 ---
@@ -29,9 +29,12 @@ verordnet:
 Organisation
 
 1. Allgemeines
-Art. 1
-Grundsätze1
+Art. 1 2
+
+Grundsätze
+
 1
+
 Grundsätzlich bildet jeder Bezirk einen Betreibungs- und Konkurskreis.
 Jeder Kreis ist mit einem verstaatlichten Betreibungs- und Konkursamt
 ausgestattet.
@@ -49,9 +52,11 @@ Gleichstellung der Geschlechter
 Jede im vorliegenden Gesetz verwendete Bezeichnung für Personen, Statute,
 Funktionen oder Berufe versteht sich ohne Unterschied für Personen beiderlei
 Geschlechts.
-Art. 3
-Leitung und Personal des Amtes2
+Art. 3 2
 1
+
+Leitung und Personal des Amtes
+
 Jedes Amt wird von einem Vorsteher geleitet. Dieser hat einen Stellvertreter,
 welcher ihn im Falle der Verhinderung oder des Ausstandes ersetzt. Ein
 Vorsteher und ein Stellvertreter können verpflichtet werden, gleichzeitig in
@@ -59,17 +64,12 @@ mehreren Ämtern tätig zu sein.
 2
 Der Vorsteher, der Stellvertreter und das Personal werden vom Staatsrat
 ernannt.
-3
-Im Falle der Verhinderung oder des Ausstandes des Vorstehers und seines
-Stellvertreters ernennt der Staatsrat einen ausserordentlichen Stellvertreter.
-1
-2
-
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
 
 281.1
--2Der Vorsteher ist für die Geschäftsführung seines Amtes verantwortlich.
+-2Im Falle der Verhinderung oder des Ausstandes des Vorstehers und seines
+Stellvertreters ernennt der Staatsrat einen ausserordentlichen Stellvertreter.
+4
+Der Vorsteher ist für die Geschäftsführung seines Amtes verantwortlich.
 5
 Im
 Weiteren
@@ -80,36 +80,45 @@ Beamtengesetz
 und
 die
 Einführungsgesetzgebung zum SchKG anwendbar.
-4
+3
 
-Art. 3a
-Aufsichtsbehörde im Sinne der Artikel 13 und 14 SchKG3
+Art. 3a 2,4 Aufsichtsbehörde
 1
-Der Staatsrat ist die Aufsichtsbehörde im Sinne vom Artikel 13 und 14
-SchKG. Das kantonale Finanzinspektorat unterstützt ihn in dieser Aufgabe.
+
+Die Aufsichtsbehörde ist:
+a) die Beschwerdebehörde (Art. 19), wenn das Gesetz der Aufsichtsbehörde
+die Zuständigkeit für Entscheide zuerkennt, die in einem Betreibungsoder Konkursverfahren direkte äussere Rechtswirkungen auf den
+Rechtssuchenden haben (richterliche Aufsicht);
+b) der Staatsrat in Disziplinarsachen im Sinne von Artikel 14 Absatz 2
+SchKG (disziplinarische Aufsicht);
+c) das für die Betreibungs- und Konkursämter zuständige Departement
+(nachstehend: Departement) in allen anderen Fällen (administrative
+Aufsicht).
 2
-Das für die Betreibungs- und Konkursämter zuständige Departement muss
-namentlich:
-a) die personellen und materiellen Ressourcen optimieren;
-b) die Vorsteher in fachlichen Fragen unterstützen, sowie den Vorstehern als
-auch dem Personal eine spezifische Ausbildung anbieten;
+Das Departement übt die administrative Aufsicht über einen
+Schuldbetreibungs- und Konkursdelegierten aus. Zudem erhält es
+Unterstützung vom kantonalen Finanzinspektorat.
+3
+Das Departement muss ausserdem:
+a) die personellen und materiellen Ressourcen der Ämter optimieren;
+b) die Vorsteher in fachlichen Fragen unterstützen sowie ihnen und dem
+Personal der Ämter eine spezifische Ausbildung anbieten;
 c) eine einheitliche Praxis in den Ämtern garantieren;
 d) allgemeine oder spezifische Weisungen erlassen;
-e) den Ämtern eine juristische Beratung zur Verfügung stellen;
-f) die jährlichen, und falls erforderlich, auch ausserordentliche Inspektionen
-durchführen;
+e) den Ämtern eine juristische Datenbank zur Verfügung stellen;
+f) die jährliche Inspektion und, falls erforderlich, ausserordentliche
+Inspektionen durchführen;
 g) die Öffentlichkeit über das SchKG informieren und den Internetauftritt
 betreuen.
-3
-Es verfügt zu diesem Zweck über einen Schuldbetreibungs- und
-Konkursdelegierten
-Art. 4
-Veröffentlichung4
+Art. 4 2
+Veröffentlichung
 Die Ernennung der Vorsteher, der Stellvertreter sowie die Bezeichnung des
 Amtssitzes werden im Amtsblatt veröffentlicht.
-Art. 5
-Register5
+Art. 5 2
 1
+
+Register
+
 Die Ämter müssen die Register, Verzeichnisse, Tagebücher,
 Rechnungsbücher und andere Inventare oder Repertorien entsprechend dem
 Bundesrecht und den Weisungen führen.
@@ -118,9 +127,16 @@ Ausserdem führt jedes Amt ein Register der Schuldner, gegen welche
 Verlustscheine infolge fruchtloser Pfändung oder Konkurses ausgestellt
 wurden. Der Staatsrat regelt die Führung dieses Registers und die daraus
 erfolgenden Mitteilungen.
-Art. 6
-Lokale6
+
+281.1
+-3Art. 6
+
+2
+
+Lokale
+
 1
+
 Die Kosten für Beschaffung und Ausstattung der für die Ämter notwendigen
 Lokale werden der Betriebsbuchhaltung belastet.
 2
@@ -135,27 +151,17 @@ Abweichungen bewilligen, welche im Amtsblatt veröffentlicht werden.
 4
 Während den Ferien sind die Ämter mindestens während zwei Halbtagen pro
 Woche geöffnet. Der Staatsrat beschliesst die Modalitäten.
-3
-
-Eingefügt durch die Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-6
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-4
-5
-
-281.1
--37
-
-Art. 7
+Art. 7 2
 Depositenanstalt
 Als Depositenanstalt werden die Walliser Kantonalbank und ihre Agenturen
 bezeichnet. Auf Verlangen und unter besonderen Umständen kann der
 Staatsrat eine Ausnahme bewilligen.
-Art. 8
-Finanzhaushalt8
+Art. 8 2
+
+Finanzhaushalt
+
 1
+
 Alle Vorgänge des Amtes werden in einer gesonderten Betriebsbuchhaltung
 verbucht, welche in der Staatsrechnung integriert ist.
 2
@@ -176,9 +182,11 @@ wenden.
 3
 In Erfüllung ihrer Aufgaben sind die Polizeiorgane einfache Hilfspersonen
 der Ämter, denen sie während ihres Einsatzes unterstellt sind.
-Art. 10
-Verantwortlichkeit und Rückgriff9
+Art. 10 2
 1
+
+Verantwortlichkeit und Rückgriff
+
 Die Haftung des Kantons im Sinne von Artikel 5 SchKG wird durch das
 Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer
 Amtsträger geregelt.
@@ -186,38 +194,28 @@ Amtsträger geregelt.
 Das Rückgriffsrecht des Kantons auf die Schadenverursacher wird durch
 dasselbe Gesetz geregelt.
 
+281.1
+-4-
+
 2. Regieämter
-Art. 11 bis 16
-...10
+Art. 11 bis 16 2
+Aufgehoben.
 
 3. Verstaatlichte Ämter
-Art. 17 und 18
-...11
+Art. 17 und 18 2
+Aufgehoben.
 
 2. Kapitel:
 
 Beschwerdebehörde und Beschwerde
 
 1. Beschwerdebehörden
+Art. 19 2
 
-7
-
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-10
-Aufgehoben durch die Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-11
-Aufgehoben durch die Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-8
-9
-
-281.1
--412
-
-Art. 19
 Obere Behörde
+
 1
+
 Das Kantonsgericht ist die obere Behörde in Beschwerdesachen. Es bildet zu
 diesem Zweck eine dreigliedrige Abteilung mit zwei Stellvertretern. Über den
 Rekurs gegen einen Beschwerdeentscheid kann gleichwohl ein Einzelrichter
@@ -231,8 +229,7 @@ Die obere Behörde beurteilt Beschwerden gegen Entscheide der unteren
 Behörden.
 5
 Aufgehoben
-Art. 20
-Untere Behörde13
+Art. 20 2 Untere Behörde
 Der Bezirksrichter ist die untere Behörde in Beschwerdesachen.
 Art. 21
 Tätigkeitsbericht
@@ -240,9 +237,11 @@ Die obere Aufsichtsbehörde erstattet jährlich Bericht über ihre Tätigkeit in
 einem Kapitel des Berichtes über die Rechtspflege.
 
 2. Beschwerde
-Art. 22
-Beschwerdeschrift14
+Art. 22 2
 1
+
+Beschwerdeschrift
+
 Die Beschwerde ist der unteren Behörde schriftlich in so vielen Doppeln
 einzureichen, als Interessierte bestehen.
 2
@@ -254,7 +253,9 @@ unterzeichnen und zu datieren.
 Die angefochtene Massnahme und die als Beweismittel angerufenen
 Urkunden sind beizulegen, soweit der Beschwerdeführer sie in den Händen
 hat.
-Art. 23
+
+281.1
+-5Art. 23
 Verbesserung
 1
 Genügt die Beschwerde diesen Anforderungen nicht oder lassen die
@@ -266,27 +267,19 @@ Nachfrist zur Verbesserung der Beschwerdeschrift ein.
 Sie verbindet die Nachfrist mit der Androhung an den Beschwerdeführer,
 dass nach unbenutztem Ablauf der Frist, seine Beschwerde nicht behandelt
 wird.
-Art. 24
-Untersuchung15
+Art. 24 2
+
+Untersuchung
+
 1
+
 Die untere Behörde kann von Amtes wegen oder auf Gesuch des
 Beschwerdeführers die angefochtene Massnahme aufschieben.
 2
 Sie stellt die Beschwerde dem Amt zur Vernehmlassung zu, mit der
 Aufforderung, seine Akten einzusenden. Die Vernehmlassung des Amtes wird
 dem Beschwerdeführer zur Kenntnis gebracht. Die untere Behörde gewährt
-12
-
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-15
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-13
-14
-
-281.1
--5diesem eine kurze Frist zur Beantwortung.
+diesem eine kurze Frist zur Beantwortung.
 3
 Sie stellt den Sachverhalt von Amtes wegen fest.
 4
@@ -298,9 +291,11 @@ Beweiswürdigung vor.
 5
 Unter Vorbehalt der Nichtigkeitsfälle (Art. 22 SchKG) darf sie nicht über die
 Parteianträge hinausgehen.
-Art. 25
-Entscheid16
+Art. 25 2
 1
+
+Entscheid
+
 Die untere Behörde entscheidet innert 30 Tagen seit Abschluss der
 Untersuchung.
 2
@@ -321,9 +316,16 @@ böswilliger oder mutwilliger Beschwerdeführung.
 6
 Der Entscheid wird datiert und unterzeichnet; er weist auf das Rechtsmittel
 und die Rechtsmittelfrist hin, welche ab Zustellung läuft.
-Art. 26
-Rekurs17
+
+281.1
+-6Art. 26
+
+2
+
+Rekurs
+
 1
+
 Der Rekurs an die obere Behörde ist innert zehn Tage schriftlich an die
 Kantonsgerichtskanzlei zu richten.
 2
@@ -336,9 +338,12 @@ Sie ist vom Beschwerdeführer oder seinem Vertreter zu unterzeichnen und zu
 datieren.
 4
 Neue Begehren, neue Tatsachen und neue Beweismittel sind zulässig.
-Art. 27
-Rekursentscheid18
+Art. 27 2
+
+Rekursentscheid
+
 1
+
 Die obere Behörde kann durch summarisch begründeten Entscheid auf einen
 offensichtlich unzulässigen Rekurs nicht eintreten oder einen offensichtlich
 unbegründeten Rekurs abweisen; gegebenenfalls kann sie auf die Begründung
@@ -346,19 +351,9 @@ des angefochtenen Entscheids verweisen.
 2
 Gegenteiligenfalls untersucht und entscheidet sie gemäss den Bestimmungen
 dieses Kapitels.
-16
-17
-18
-
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-
-281.1
--6Wenn sie den Rekurs gutheisst, kann sie den Handel der unteren Behörde zu
-neuem Entscheid im Sinne der Erwägungen zurückweisen oder selber urteilen.
 3
-
+Wenn sie den Rekurs gutheisst, kann sie den Handel der unteren Behörde zu
+neuem Entscheid im Sinne der Erwägungen zurückweisen oder selber urteilen.
 Art. 28
 Prüfung von Amtes wegen
 1
@@ -391,40 +386,26 @@ b) für die Beurteilung betreibungsrechtlicher Streitigkeiten.
 In diesen Bereichen wird das Kantonsgericht für Entscheide des
 Bezirksrichters angerufen, soweit eine Beschwerde vom Bundesgesetz über
 Schuldbetreibung und Konkurs oder von der Schweizerischen
-Zivilprozessordnung vorgesehen ist. Der Fall kann einem Einzelrichter
-übertragen werden.19
-Art. 31
-...20
-
-2. Summarisches Verfahren
-Art. 32 und 33
-...21
-Art. 34 bis 39
-...22
-
-3. Beschleunigtes Verfahren
-
-19
-
-Fassung gemäss Art. 10 Ziff. 9 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO) vom
-11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr. 26/2010)
-20
-Aufgehoben durch Art. 10 Ziff. 9 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO)
-vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr. 26/2010)
-21
-Aufgehoben durch Art. 10 Ziff. 9 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO)
-vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr. 26/2010)
-22
-Aufgehoben durch Art. 318 Ziff. 3 der Zivilprozessordnung vom 24. März 1998. In Kraft seit 1. Jan. 1999 (GS/VS
-1998, 92)
 
 281.1
--7Art. 40 und 41
-...23
+-7Zivilprozessordnung vorgesehen ist. Der Fall kann einem Einzelrichter
+übertragen werden.3
+Art. 31 3
+Aufgehoben.
+
+2. Summarisches Verfahren
+Art. 32 und 33 3
+Aufgehoben.
+Art. 34 bis 39 1
+Aufgehoben.
+
+3. Beschleunigtes Verfahren
+Art. 40 und 41 3
+Aufgehoben.
 
 4. Ordentliches Verfahren
-Art. 42 und 43
-...24
+Art. 42 und 43 3
+Aufgehoben.
 
 4.Kapitel:
 
@@ -448,8 +429,12 @@ Die rechtskräftigen von der zuständigen Behörde des Kantons oder der
 Gemeinde in den gesetzlichen oder reglementarischen Formen erlassenen
 Entscheide, betreffend öffentlich-rechtliche Verpflichtungen, sind gemäss
 Artikel 80 SchKG vollstreckbar.
+
+281.1
+-82
+
 Art. 47
-Subsidiäre Zuständigkeit des Richters oder der Verwaltung25
+Subsidiäre Zuständigkeit des Richters oder der Verwaltung
 Alle Verfügungen und Massnahmen, die das vorliegende Gesetz nicht
 ausdrücklich einer Behörde zuweist, fallen in die Zuständigkeit:
 a) des Bezirksrichters, wenn das SchKG die Zuständigkeit eines Richters
@@ -469,22 +454,9 @@ mittels
 Verordnung
 Ausführungsbestimmungen zum vorliegenden Gesetz.
 
-23
-
 die
 
 notwendigen
-
-Aufgehoben durch Art. 10 Ziff. 9 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO)
-vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr. 26/2010)
-24
-Aufgehoben durch Art. 10 Ziff. 9 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO)
-vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr. 26/2010)
-25
-Fassung gemäss Änderung vom 5. April 2007. In Kraft seit 1. Jan. 2009 (GS/VS 2008, 2 und 469)
-
-281.1
--8-
 
 2. Übergangsbestimmungen
 Art. 49
@@ -521,14 +493,56 @@ zur Ausführung des SchKG enthält, ist es dem fakultativen Referendum
 unterstellt.
 2
 Der Staatsrat bestimmt das Datum für das Inkrafttreten des vorliegenden
-Gesetzes.26
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 20. Juni
+Gesetzes.
+
+281.1
+-9So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 20. Juni
 1996.
 Der Präsident des Grossen Rates: Hermann Fux
 Die Schriftführer: Herbert Marty, Florian Boisset
 
-26
+Übergangsbestimmungen der Änderung vom 11. Juni 2015
+Die zum Zeitpunkt des Inkrafttretens des vorliegenden Rechtserlasses
+laufenden Verfahren werden nach neuem Recht weitergeführt.
+Titel und Änderungen
+Einführungsgesetz zum Bundesgesetz über
+Schuldbetreibung und Konkurs vom 20.
+Juni 1996
+1
+Aufgehoben durch Art. 318 Ziff. 3 der
+Zivilprozessordnung vom 24. März 1998
+2
+Änderung vom 5. April 2007
+3
+
+Änderung vom 11. Februar 2009
+(Einführungsgesetzes zur Schweizerischen
+Zivilprozessordnung vom. 11. Februar 2009,
+art. 10 ziff. 9)
+4
+Änderung vom 11. Juni 2015
 
 Powered by TCPDF (www.tcpdf.org)
 
-Inkrafttreten am 1. Jan. 1997 gemäss Beschluss vom 18. Dez. 1996 (GS/VS 1996, 179)
+Veröffentlichung
+GS/VS 1996, 179
+
+Inkrafftreten
+01.01.1997
+
+GS/VS 1998, 92
+
+01.01.1999
+
+GS/VS 2008, 2 und
+469
+Abl. Nr. 26/2010
+
+01.01.2009
+
+Abl. Nr. 27/2015;
+Abl. Nr. 34/2015
+
+01.09.2015
+
+01.01.2011
