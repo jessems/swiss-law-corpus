@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.1"
 title: "RÈGLEMENT d'application de la loi sur le logement du 9 septembre 1975"
 lang: "fr"
-version: "2015-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7152bff2-f060-4d91-946c-56f3a49cbd97/html"
+version: "2015-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d2d9996c-bd9f-41fb-8fde-2b6583d85253/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19647"
 format: "portal-html"
 ---
@@ -53,13 +53,13 @@ arrête
 
 <sup>2</sup> Il convoque la commission aussi souvent que la situation du marché du logement et les activités qui en découlent pour le service l'exigent.
 
-###### Art. 5 SVLM[^4]
+###### Art. 5 Société vaudoise pour le logement[^4]
 
-<sup>1</sup> La Société vaudoise pour la création de logements à loyers modérés (ci-après : la SVLM) est investie des tâches attribuées à l'institution prévue par l'article 16 de la loi.
+<sup>1</sup> La Société vaudoise pour le logement (ci-après : SVL) est investie des tâches attribuées à l'institution prévue à l'article 16 de la loi[^1] .
 
 <sup>2</sup> Son conseil d'administration se compose de trois à onze membres, dont la majorité est désignée par le Conseil d'Etat. Celui-ci nomme en outre le président et le vice-président.
 
-<sup>3</sup> Les statuts régissant la SVLM sont soumis à l'approbation du Conseil d'Etat.
+<sup>3</sup> Les statuts régissant la SVL sont soumis à l'approbation du Conseil d'Etat.
 
 # Titre II Aide à la pierre
 
