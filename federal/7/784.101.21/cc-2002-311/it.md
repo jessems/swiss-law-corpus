@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150101-it-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° gennaio 2015)
+del 14 giugno 2002 (Stato 1° settembre 2015)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -212,8 +212,8 @@ devono essere redatte in entrambe le lingue ufficiali.14
 13
 14
 
-Nuova espr. giusta il n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5839). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal
+1° gen. 2010 (RU 2009 5839). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal
 15 mag. 2008 (RU 2008 1907).
 Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag. 2008
@@ -555,13 +555,14 @@ RIR0705
 RIR0806
 RIR0808
 RIR0809
+RIR1001
 
 Prescrizioni tecniche d’interfacce: documento di base
 5
 Comunicazione aeronautica
 5
 Navigazione aeronautica
-4
+5
 4
 Sorveglianza aeronautica
 Sistemi d’emergenza aeronautica
@@ -573,8 +574,8 @@ Impianti ausiliari di radiodiffusione (SAP/SAB e ENG/OB)
 Ponti radio punto a multipunto
 7
 Ponti radio punto a punto
-20
-11
+21
+12
 Telefonia digitale cellulare
 Telefoni senza filo
 5
@@ -603,6 +604,8 @@ Stazioni terrestri mobili di comunicazioni via satellite (MSS)
 11
 Sistemi di navigazione satellitare (RNSS)
 1
+Sistemi d’allarme
+9
 
 28
 
@@ -618,11 +621,13 @@ dell’O dell’UFCOM del 7 apr. 2011 (RU 2011 1391), del 5 set. 2011 (RU 2011 4
 dai n. I delle O dell’UFCOM del 14 nov. 2011 (RU 2011 5265), del 12 apr. 2012 (RU
 2012 1921), del 13 ago. 2012 (RU 2012 4337), dal n. II dell’O dell’UFCOM del 26 nov.
 2012 (RU 2012 6565), dai n. I delle O dell’UFCOM del 12 ago. 2013 (RU 2013 2649),
-del 25 nov. 2013 (RU 2013 4129), dell’8 apr. 2014 (RU 2014 919) e dal n. II dell’O
-dell’UFCOM del 24 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4357).
-Le prescrizioni relative alle interfacce sono ottenibili presso l’UFCOM, rue de l’Avenir
-44, casella postale, 2501 Bienne oppure sul sito Internet: www.ufcom.ch > L’UFCOM >
-Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR)
+del 25 nov. 2013 (RU 2013 4129), dell’8 apr. 2014 (RU 2014 919), dal n. II dell’O
+dell’UFCOM del 24 nov. 2014 (RU 2014 4357) e dal n. I dell’O dell’UFCOM
+dell’11 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2771).
+Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
+comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet:
+www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti
+> Prescrizioni tecniche delle interfacce (RIR).
 
 9
 
@@ -636,7 +641,6 @@ Titolo del documento
 
 Edizione
 
-RIR1001
 RIR1002
 RIR1003
 RIR1004
@@ -655,7 +659,6 @@ RIR1101
 RIR1102
 RIR1108
 
-Sistemi d’allarme
 Applicazioni ferroviarie
 Ricerca, seguito ed acquisizione di dati
 Radiodeterminazione
@@ -674,7 +677,6 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
-9
 8
 10
 11
@@ -773,20 +775,24 @@ Titolo del documento34
 PTA 5.1
 (art.1a)
 
-Prescrizioni tecniche e amministrative concernenti gli impianti terminali di
-telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti
-on line (CPL) nell’ambito dei servizi di telecomunicazione e delle reti private
-che si estendono a diversi edifici non contigui.
+Prescrizioni tecniche e amministrative concernenti gli impianti terminali
+2
+di telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti on line (CPL) nell’ambito dei servizi di telecomunicazione e
+delle reti private che si estendono a diversi edifici non contigui.
 
 33
+
 34
 
-Introdotto dal n. II dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5839).
+Edizione
+
+Introdotto dal n. II dell’O dell’UFCOM del 6 nov. 2009 (RU 2009 5839). Nuovo testo
+giusta il n. I dell’O dell’UFCOM dell’11 ago. 2015, in vigore dal 1° set. 2015 (RU 2015
+2771).
 Queste prescrizioni tecniche e amministrative sono ottenibili presso l’UFCOM, rue de
-l’Avenir 44, casella postale, 2501 Bienne, oppure sul sito Internet «www.ufcom.ch» alla
-rubrica «L’UFCOM» , quindi «Basi legali», «Prassi d’esecuzione», «Apparecchi e
-impianti», «Prescrizioni tecniche e amministrative»
+l’Avenir 44, casella postale, 2501 Bienne, oppure sul sito Internet: www.ufcom.ch >
+L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e impianti >
+Altre prescrizioni.
 
 13
 
