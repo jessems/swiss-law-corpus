@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20150101-fr-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20150901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 1er janvier 2015)
+du 9 décembre 1997 (Etat le 1er septembre 2015)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1,
@@ -109,10 +109,10 @@ Prescriptions techniques et administratives concernant l’annonce des perturbat
 
 Mise à jour selon le ch. II de l’O de l’OFCOM du 14 nov. 2014, en vigueur depuis le
 1er janv. 2015 (RO 2014 4353).
-Le texte de ces prescriptions n’est publié ni au RO ni au RS (voir RO 2001 3130, 2002
-2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369,
-2013 1095, 2014 535). Il peut être obtenu auprès de l’Office fédéral de la communication,
-rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargé à l’adresse
+Ces prescriptions ne sont pas publiées au RO (RO 2001 3130, 2002 2673 4226,
+2003 3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369, 2013 1095,
+2014 535). Elles peuvent être obtenues auprès de l’Office fédéral de la communication,
+rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargées à l’adresse
 www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution >
 Télécommunication.
 
@@ -122,8 +122,8 @@ Services de télécommunication et ressources d’adressage. O de l’OFCOM
 Annexe 28
 (art. 2)
 
-Plans nationaux de numérotation et prescriptions techniques
-et administratives relatives aux ressources d’adressage9
+Plans nationaux de numérotation et prescriptions techniques et
+administratives relatives aux ressources d’adressage9
 1.
 
 …
@@ -160,23 +160,27 @@ numéros E.164 (15e édition)
 des services de renseignements sur les annuaires (7e édition)
 13. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine
 «.ch» (7e édition)
-14. …
+14. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine
+«.swiss» (1re édition)
 15. Prescriptions techniques et administratives concernant l’utilisation de ressources d’adressage sans attribution formelle (3e édition)
 
 8
+
 9
 
 10
 11
 12
 
-Mise à jour selon le ch. II de l’O de l’OFCOM du 14 nov. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4353).
-Le texte de ces plans et de ces prescriptions n’est publié ni au RO ni au RS (voir RO 1999
-600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276
-368 3246, 2004 1031, 2005 673 4625 5033, 2006 4907, 2007 989 et 2013 1095). Il peut
-être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargé à l’adresse www.ofcom.admin.ch > L’OFCOM > Bases
-légales > Pratique en matière d’exécution > Télécommunication.
+Mise à jour selon le ch. II de l’O de l’OFCOM du 14 nov. 2014 (RO 2014 4353) et le ch. I
+de l’O de l’OFCOM du 14 août 2015, en vigueur depuis le 1er sept. 2015
+(RO 2015 2769).
+Ces plans et prescriptions ne sont pas publiés au RO (RO 1999 600 2470 3589, 2000 1056
+2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368 3246, 2004 1031,
+2005 4625 5033, 2006 4907, 2007 989, 2013 1095). Ils peuvent être obtenus auprès de
+l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou
+téléchargé à l’adresse www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en
+matière d’exécution > Télécommunication.
 Approuvé par la Commission fédérale de la communication le 29 oct. 2009.
 Approuvé par la Commission fédérale de la communication le 28 fév. 2007.
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
