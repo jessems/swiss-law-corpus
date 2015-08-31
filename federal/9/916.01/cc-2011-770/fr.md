@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2015-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150801-fr-pdf-a.pdf"
+version: "2015-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er août 2015)
+du 26 octobre 2011 (Etat le 1er septembre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -6873,6 +6873,16 @@ Dispositions spécifiques: l’attribution des contingents tarifaires est régl�
 à 33, la détermination des droits de douane des numéros tarifaires concernés aux
 art. 4 ou 6. Les numéros tarifaires du chap. 12 du tarif douanier ne sont soumis à
 aucune disposition spécifique.
+[1]
+
+Seuls les droits de douanes qui dérogent au tarif général sont indiqués.
+Le tarif d’usage publié sur www.tares.ch contient d’autres droits de
+douane applicables.
+
+[15-1] Le droit de douane est fixé selon l’art. 6.
+[15-2] Ce numéro tarifaire est soumis au régime du PGI à partir de 20 kg brut,
+conformément aux dispositions de la LAP
+[15-3] Seules les semences requièrent un PGI.
 Numéro tarifaire
 
 1001.1921
@@ -6900,17 +6910,6 @@ Numéro tarifaire
 1102.2010
 1102.9011
 1102.9044
-1102.9051
-1102.9061
-1103.1119
-1103.1199
-1103.1390
-1103.1919
-1103.1929
-1103.1939
-1103.1992
-1103.1999
-1103.2019
 
 52
 
@@ -6944,17 +6943,6 @@ Annexe 2
 Annexe 2
 50.70
 50.70
-25.60
-50.70
-66.90
-50.70
-Annexe 2
-50.70
-Annexe 2
-26.10
-50.70
-50.70
-50.70
 
 Nombre de kg brut non soumis au régime No du
 du PGI
@@ -6981,17 +6969,6 @@ non soumis au régime du PGI
 [15-2]
 non soumis au régime du PGI
 [15-2]
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
@@ -7044,16 +7021,6 @@ complémentaires
 [15-1]
 [15-1]
 [15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
-[15-1]
 
 916.01
 
@@ -7061,6 +7028,17 @@ O sur les importations agricoles
 
 Numéro tarifaire
 
+1102.9051
+1102.9061
+1103.1119
+1103.1199
+1103.1390
+1103.1919
+1103.1929
+1103.1939
+1103.1992
+1103.1999
+1103.2019
 1103.2029
 1103.2099
 1104.1290
@@ -7105,23 +7083,23 @@ Numéro tarifaire
 1207.1099
 1207.2991
 1207.2999
-1207.3091
-1207.3099
-1207.4091
-1207.4099
-1207.5091
-1207.5099
-1207.6091
-1207.6099
-1207.7091
-1207.7099
-1207.9118
 
 Droit de
 douane par
 100 kg brut
 [1] (CHF)
 
+25.60
+50.70
+66.90
+50.70
+Annexe 2
+50.70
+Annexe 2
+26.10
+50.70
+50.70
+50.70
 50.70
 50.70
 Annexe 2
@@ -7166,17 +7144,6 @@ Annexe 2
 0.10
 0.10
 0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
 
 Nombre de kg brut non soumis au régime No du
 du PGI
@@ -7202,6 +7169,17 @@ non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
 [15-2]
 non soumis au régime du PGI
 non soumis au régime du PGI
@@ -7222,17 +7200,6 @@ non soumis au régime du PGI
 20
 non soumis au régime du PGI
 20
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
@@ -7242,6 +7209,16 @@ non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
 
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
+[15-1]
 [15-1]
 [15-1]
 [15-1]
@@ -7279,6 +7256,17 @@ Production agricole
 
 Numéro tarifaire
 
+1207.3091
+1207.3099
+1207.4091
+1207.4099
+1207.5091
+1207.5099
+1207.6091
+1207.6099
+1207.7091
+1207.7099
+1207.9118
 1207.9119
 1207.9927
 1207.9929
@@ -7295,6 +7283,17 @@ douane par
 0.10
 0.10
 0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
+0.10
 
 Nombre de kg brut non soumis au régime No du
 du PGI
@@ -7304,6 +7303,17 @@ tarifaire
 Informations
 complémentaires
 
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
@@ -7343,17 +7353,6 @@ Numéro tarifaire
 1504.2099
 1504.3091
 1504.3099
-1506.0091
-1506.0099
-1507.1090
-1507.9018
-1507.9019
-1507.9098
-1507.9099
-1508.1090
-1508.9018
-1508.9019
-1508.9098
 
 54
 
@@ -7382,17 +7381,6 @@ Droit de douane par 100 kg brut
 156.95
 145.50
 156.95
-141.50
-156.95
-134.05
-164.50
-175.95
-145.50
-156.95
-134.05
-164.50
-175.95
-145.50
 
 Informations complémentaires
 
@@ -7402,6 +7390,17 @@ O sur les importations agricoles
 
 Numéro tarifaire
 
+1506.0091
+1506.0099
+1507.1090
+1507.9018
+1507.9019
+1507.9098
+1507.9099
+1508.1090
+1508.9018
+1508.9019
+1508.9098
 1508.9099
 1509.1091
 1509.1099
@@ -7447,23 +7446,23 @@ Numéro tarifaire
 1515.3091
 1515.3099
 1515.5019
-1515.5091
-1515.5099
-1515.9013
-1515.9018
-1515.9019
-1515.9028
-1515.9029
-1515.9038
-1515.9039
-1515.9098
-1515.9099
 
 Droit de douane par 100 kg brut
 [1] (CHF)
 
 Informations complémentaires
 
+141.50
+156.95
+134.05
+164.50
+175.95
+145.50
+156.95
+134.05
+164.50
+175.95
+145.50
 156.95
 93.00
 141.50
@@ -7509,17 +7508,6 @@ Informations complémentaires
 145.50
 156.95
 134.05
-145.50
-156.95
-131.10
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
 
 55
 
@@ -7532,6 +7520,17 @@ Numéro tarifaire
 Droit de douane par 100 kg brut
 [1] (CHF)
 
+1515.5091
+1515.5099
+1515.9013
+1515.9018
+1515.9019
+1515.9028
+1515.9029
+1515.9038
+1515.9039
+1515.9098
+1515.9099
 1516.1091
 1516.1099
 1516.2092
@@ -7556,6 +7555,17 @@ Droit de douane par 100 kg brut
 1517.9091
 1517.9099
 
+145.50
+156.95
+131.10
+145.50
+156.95
+145.50
+156.95
+145.50
+156.95
+145.50
+156.95
 164.50
 175.95
 164.50
@@ -7600,48 +7610,8 @@ douane applicables.
 [17-1] Seules les semences de tomates et de chicorées du groupe Radicchio rosso
 de l’espèce Cichorium intybus L. Partim requièrent un PGI. Conformément
 à l’art. 44, les quantités inférieures à 20 kg sont également soumises au régime du PGI.
-Numéro tarifaire
-
-0713.5015
-0713.5018
-1201.1000
-1202.3000
-1207.2100
-1209.1090
-1209.2100
-1209.2200
-1209.2300
 
 56
-
-Droit de douane par
-100 kg brut [1] (CHF)
-
-0.00
-0.00
-0.10
-0.10
-0.10
-0.00
-0.00
-0.00
-0.00
-
-Nombre de kg brut non soumis au
-régime du PGI
-
-non soumis au régime du PGI
-non soumis au régime du PGI
-20
-non soumis au régime du PGI
-20
-20
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-
-Informations
-complémentaires
 
 916.01
 
@@ -7652,6 +7622,15 @@ Numéro tarifaire
 Droit de douane par
 100 kg brut [1] (CHF)
 
+0713.5015
+0713.5018
+1201.1000
+1202.3000
+1207.2100
+1209.1090
+1209.2100
+1209.2200
+1209.2300
 1209.2400
 1209.2500
 1209.2919
@@ -7665,6 +7644,15 @@ régime du PGI
 
 0.00
 0.00
+0.10
+0.10
+0.10
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 0.50
@@ -7673,6 +7661,15 @@ régime du PGI
 Informations
 complémentaires
 
+non soumis au régime du PGI
+non soumis au régime du PGI
+20
+non soumis au régime du PGI
+20
+20
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
 non soumis au régime du PGI
@@ -7920,11 +7917,8 @@ des céréales, des aliments pour animaux, des oléagineux,
 des marchandises dont les sous-produits de transformation
 servent à l’alimentation des animaux et des céréales secondaires
 pour l’alimentation humaine
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
+Numéro
+tarifaire
 
 0505.9011
 0511.9919
@@ -7964,56 +7958,54 @@ tarifaire douane par
 1103.1912
 1103.1993
 1104.1220
-1104.1929
 34
 
 60
 
-4.70
-3.70
-10.00 *
-1.00 *
-9.00 *
-9.00 *
-0.90 *
-9.00 *
-9.00 *
-0.90 *
-10.00 *
-0.00
-0.00
-0.70
-0.70
-3.70
-0.00
-1.80 *
-1.80 *
-1.70 *
-3.90 *
-42.00
-1.00 *
-12.00
-18.00 *
-18.00 *
-0.20
-18.00 *
-3.00
-0.55 *
-57.00
-18.00 *
-20.00 *
-22.00 *
-23.00 *
-23.00 *
-25.00 *
-19.70 *
-25.55 *
-
-Numéro Droit de
-tarifaire douane par
+Droit de Numéro
+douane par tarifaire
 100 kg brut
 (CHF)
 [1]
+
+4.70
+3.70
+12.00 *
+1.20 *
+11.00 *
+11.00 *
+1.10 *
+11.00 *
+11.00 *
+1.10 *
+12.00 *
+0.00
+0.00
+0.70
+0.70
+3.70
+0.00
+1.60 *
+1.60 *
+1.50 *
+3.90
+42.00
+0.50 *
+14.00 *
+17.00 *
+17.00 *
+0.20
+17.00 *
+3.00
+0.50 *
+57.00
+17.00 *
+18.00 *
+20.00 *
+21.00 *
+21.00 *
+23.00 *
+17.70 *
 
 0508.0091
 0708.9010
@@ -8053,19 +8045,24 @@ tarifaire douane par
 1103.1922
 1103.2012
 1104.1290
-1104.1993
+
+Droit de Numéro
+douane par tarifaire
+100 kg brut
+(CHF)
+[1]
 
 4.70
-9.00 *
-1.00 *
-10.00 *
-9.00 *
-0.90 *
-9.00 *
-9.00 *
-0.90 *
-9.00 *
-10.00 *
+11.00 *
+1.20 *
+12.00 *
+11.00 *
+1.10 *
+11.00 *
+11.00 *
+1.10 *
+11.00 *
+12.00 *
 0.00
 0.00
 0.00
@@ -8075,31 +8072,24 @@ tarifaire douane par
 40.00
 55.00
 51.50
-18.00 *
-0.70 *
+17.00 *
+0.35 *
 43.00
-1.20
+1.40 *
 0.00
-1.00
-18.00 *
+0.00 *
+17.00 *
 0.00
 0.10
+17.00 *
+17.00 *
+16.00 *
+25.00 *
 18.00 *
-18.00 *
-18.00 *
-24.30
-20.00 *
-23.00 *
-16.70 *
-23.00 *
-21.15 *
-29.00 *
-
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
+21.00 *
+14.70 *
+21.00 *
+20.60 *
 
 0511.9110
 0709.9991
@@ -8139,53 +8129,51 @@ tarifaire douane par
 1103.1929
 1103.2022
 1104.1912
-1104.2220
 
-0.00
-12.00
-10.00 *
-9.00 *
-0.90 *
-9.00 *
-9.00 *
-0.90 *
-9.00 *
-10.00 *
-1.00 *
-0.00
-0.00
-0.00
-0.00
-0.00
-18.00 *
-18.00 *
-18.00 *
-8.50 *
-17.00 *
-18.00 *
-3.00
-18.00 *
-18.00 *
-18.00 *
-3.00
-0.00
-18.00 *
-18.00 *
-16.00 *
-0.55 *
-14.00
-1.70
-17.00
-21.15 *
-23.00 *
-23.00 *
-21.10 *
-
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
+Droit de Numéro
+douane par tarifaire
+100 kg
+brut (CHF)
 [1]
+
+0.00
+14.00 *
+12.00 *
+11.00 *
+1.10 *
+11.00 *
+11.00 *
+1.10 *
+11.00 *
+12.00 *
+1.20 *
+0.00
+0.00
+0.00
+0.00
+0.00
+17.00 *
+17.00 *
+17.00 *
+8.50
+17.00
+17.00 *
+3.50 *
+17.00 *
+17.00 *
+17.00 *
+3.00
+0.00
+17.00 *
+16.00 *
+16.00
+0.50 *
+16.00 *
+1.70
+19.00 *
+20.55 *
+21.00 *
+21.00 *
 
 0511.9911
 0712.9070
@@ -8225,61 +8213,63 @@ tarifaire douane par
 1103.1932
 1103.2092
 1104.1922
-1104.2230
+
+Droit de
+douane par
+100 kg brut
+(CHF)
+[1]
 
 3.70
-12.00
-10.00 *
-0.90 *
-9.00 *
-9.00 *
-0.90 *
-9.00 *
-9.00 *
-1.00 *
-10.00 *
+14.00 *
+12.00 *
+1.10 *
+11.00 *
+11.00 *
+1.10 *
+11.00 *
+11.00 *
+1.20 *
+12.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-18.00 *
-18.00 *
-17.00 *
+16.00 *
+16.00 *
+15.00 *
 0.50
-2.55 *
-4.00 *
-18.00 *
+2.55
+2.00 *
+17.00 *
 0.00
-1.00
+0.00 *
 7.00
 0.10
-18.00 *
-18.00 *
-0.55 *
-1.60 *
-23.00 *
-19.00 *
-23.00 *
-26.00
+17.00 *
+16.00 *
+0.50 *
+1.60
+21.00 *
+19.00
+21.00 *
+27.00 *
 0.00
-25.00 *
-25.00 *
-19.70 *
+23.00 *
+25.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 juil. 2015, en vigueur depuis le
-1er août 2015 (RO 2015 2487).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 août 2015, en vigueur depuis le
+1er sept. 2015 (RO 2015 2819).
 
 916.01
 
 O sur les importations agricoles
 
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
+Numéro
+tarifaire
 
+1104.1929
 1104.2320
 1104.2932
 1104.3081
@@ -8333,17 +8323,23 @@ tarifaire douane par
 1509.9010
 1511.9091
 1512.2110
-1513.1991
 
+Droit de Numéro
+douane par tarifaire
+100 kg brut
+(CHF)
+[1]
+
+25.55
 7.00
-25.55 *
+25.55
 2.70
-12.70 *
+14.70 *
 2.70
 0.00
 3.70
 24.35
-0.30
+0.00 *
 43.75
 0.10
 0.10
@@ -8388,14 +8384,8 @@ tarifaire douane par
 0.00
 0.00
 0.00
-0.00
 
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
-
+1104.1993
 1104.2390
 1104.2933
 1104.3093
@@ -8449,10 +8439,16 @@ tarifaire douane par
 1510.0010
 1512.1110
 1512.2910
-1513.2110
 
-28.35
-25.00 *
+Droit de Numéro
+douane par tarifaire
+100 kg brut
+(CHF)
+[1]
+
+27.00 *
+29.70 *
+25.00
 0.00
 0.00
 3.70
@@ -8504,14 +8500,8 @@ tarifaire douane par
 0.00
 0.00
 0.00
-0.00
 
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
-
+1104.2220
 1104.2912
 1104.2993
 1105.1021
@@ -8565,15 +8555,21 @@ tarifaire douane par
 1511.1010
 1512.1911
 1513.1110
-1513.2911
 
-22.00 *
-28.00 *
+Droit de Numéro
+douane par tarifaire
+100 kg
+brut (CHF)
+[1]
+
+20.55 *
+20.00 *
+26.00 *
 8.70
 9.70
 4.70
 1.70
-3.00
+0.00 *
 0.10
 0.10
 0.10
@@ -8620,14 +8616,8 @@ tarifaire douane par
 0.00
 0.00
 0.00
-0.00
 
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
-
+1104.2230
 1104.2923
 1104.3070
 1105.2021
@@ -8681,13 +8671,19 @@ tarifaire douane par
 1511.9011
 1512.1991
 1513.1911
-1513.2991
 
+Droit de
+douane par
+100 kg brut
+(CHF)
+[1]
+
+17.70 *
 0.70
 2.70
 10.70
 1.70
-2.00 *
+2.00
 3.70
 0.10
 0.10
@@ -8736,20 +8732,15 @@ tarifaire douane par
 0.00
 0.00
 0.00
-0.00
 
 61
 
 916.01
 
-Production agricole
+Numéro
+tarifaire
 
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
-
+1513.1991
 1514.1110
 1515.1110
 1515.3010
@@ -8770,6 +8761,15 @@ tarifaire douane par
 3505.1010
 3823.1210
 
+Production agricole
+
+Droit de Numéro
+douane par tarifaire
+100 kg brut
+(CHF)
+[1]
+
+0.00
 0.00
 0.00
 0.00
@@ -8790,12 +8790,7 @@ tarifaire douane par
 0.00
 3.70
 
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
-
+1513.2110
 1514.1910
 1515.1910
 1515.5011
@@ -8816,6 +8811,13 @@ tarifaire douane par
 3505.2010
 3823.1910
 
+Droit de Numéro
+douane par tarifaire
+100 kg brut
+(CHF)
+[1]
+
+0.00
 0.00
 0.00
 0.00
@@ -8827,21 +8829,16 @@ tarifaire douane par
 8.70
 0.00
 0.00
-8.00
+6.00 *
 0.00
 0.00
 0.00
 7.00
-161.50 *
+161.45 *
 11.70
 0.00
 
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
-
+1513.2911
 1514.9110
 1515.2110
 1515.5020
@@ -8861,6 +8858,13 @@ tarifaire douane par
 2309.9082
 3809.1010
 
+Droit de Numéro
+douane par tarifaire
+100 kg
+brut (CHF)
+[1]
+
+0.00
 0.00
 0.00
 0.00
@@ -8880,12 +8884,7 @@ tarifaire douane par
 10.25 *
 17.70
 
-Numéro Droit de
-tarifaire douane par
-100 kg brut
-(CHF)
-[1]
-
+1513.2991
 1514.9910
 1515.2910
 1515.9011
@@ -8905,6 +8904,13 @@ tarifaire douane par
 2309.9089
 3823.1110
 
+Droit de
+douane par
+100 kg brut
+(CHF)
+[1]
+
+0.00
 0.00
 0.00
 0.00
@@ -8915,7 +8921,7 @@ tarifaire douane par
 0.00
 0.00
 10.00
-13.00
+15.00 *
 0.00
 0.00
 5.00
