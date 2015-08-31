@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "451"
 title: "Loi sur la protection de la nature et du paysage"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/50928/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/50930/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9628"
 format: "pdf"
 ---
@@ -67,8 +67,9 @@ de la loi fédérale sur la protection de la nature et du paysage.
 2
 
 La protection des paysages bâtis, la conservation des monuments
-historiques, l'archéologie et la surveillance des fouilles paléontologiques font
-l'objet d'une réglementation spécifique.
+historiques, l'archéologie et la paléontologie, ainsi que les fouilles qui y sont
+liées, et la protection des sites fossilifères font l'objet de réglementations
+spécifiques.10)
 
 Terminologie
 
@@ -113,12 +114,13 @@ b) de participer à l’élaboration des dispositions légales touchant à la
 protection de la nature et du paysage;
 c) d’examiner les propositions visant au maintien de la biodiversité ainsi qu'à
 la sauvegarde d’espèces animales et végétales et de leurs habitats;
-d) d'évaluer l'impact sur la nature et le paysage des projets cantonaux et
-communaux d'une certaine importance et de donner un préavis à ce sujet
-lors des procédures d'examen;
+
 2
 
 451
+d) d'évaluer l'impact sur la nature et le paysage des projets cantonaux et
+communaux d'une certaine importance et de donner un préavis à ce sujet
+lors des procédures d'examen;
 e) de donner son avis sur tout objet que lui soumettent les autorités.
 3
 
@@ -162,18 +164,18 @@ alluviales, les gravières et sablières, les falaises et les éboulis.
 Les géotopes sont des portions de la géosphère délimitées dans l’espace et
 d’une importance géologique, géomorphologique ou géoécologique particulière. Il s’agit, entre autres, des formations karstiques telles que lapiés, rus,
 vallées sèches, emposieux, gouffres et grottes, sources et résurgences,
-terrasses alluviales, concrétions et tuffières et sites fossilifères.
+terrasses alluviales, concrétions et tuffières.10)
+
+3
+
+451
+
 5
 
 Les paysages naturels caractéristiques sont des entités, relativement bien
 préservées, représentatives des différentes régions du canton telles que
 pâturages boisés, cluses, zones bocagères, sites marécageux et vergers à
 hautes tiges.
-
-3
-
-451
-
 Réserves
 naturelles
 
@@ -225,15 +227,14 @@ cadre des plans d'aménagement local ou par voie d'arrêté de protection.
 
 Les mesures nécessaires à la protection des objets d’importance locale sont
 prises par les communes dans le cadre de leur plan d’aménagement local.
-3
-
-Les mesures de protection peuvent également être définies sur la base de
-contrats volontaires.
 
 4
 
 451
+3
 
+Les mesures de protection peuvent également être définies sur la base de
+contrats volontaires.
 4
 
 Pour les autres objets qui ne figurent pas dans les inventaires, les mesures
@@ -985,6 +986,7 @@ L'article 22 a été approuvé par le Département fédéral de justice et polic
 7)
 8)
 9)
+10)
 
 RS 451
 RS 451.1
@@ -995,5 +997,8 @@ RSJU 711
 RS 910.14
 RS 313.0
 1er septembre 2010
+Nouvelle teneur selon l'article 37 de la loi du 27 mai 2015 sur la protection du patrimoine
+archéologique et paléontologique (LPPAP), en vigueur depuis le 1er septembre 2015
+(RSJU 445.4)
 
 16
