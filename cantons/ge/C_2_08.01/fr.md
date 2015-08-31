@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2014-03-05"
-source: "https://www.lexfind.ch/tolv/170042/fr"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/170043/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -142,7 +142,8 @@ d) les institutions de formation et les centres d'enseignement professionnel con
 Chapitre V(3) Dispositif « Femme et emploi » et information
 Art. 16(3) Dispositif « Femme et emploi »
 1 En application de l’article 5, alinéa 4, de la loi, il est mis en place un dispositif « Femme et emploi » qui est placé sous la responsabilité de l’office, lequel en assume la coordination
-avec le concours des partenaires concernés (établissements et institutions, entreprises, bureau de la promotion de l’égalité entre femmes et hommes(13), office cantonal de l’emploi).
+avec le concours des partenaires concernés (établissements et institutions, entreprises, bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences
+domestiques, office cantonal de l’emploi).(15)
 2 Le dispositif « Femme et emploi » est chargé d’orienter les femmes intéressées vers les différentes structures de formation et d’insertion.
 Art. 17(3) Information et conseil (12)
 1 L’office assure une information systématique au sens de l’article 7 de la loi.
@@ -178,8 +179,8 @@ formation continue est initiée par une association professionnelle ou des assoc
 4 Pour décider de l’octroi de la participation financière, il est tenu compte des critères suivants :
 a) la conséquence de l’action de formation continue en termes de maintien d’emplois ou d’emplois à créer;
 b) l’adaptation de l’action de formation continue aux innovations contenues dans la loi.
-5 Il est pris en considération les autres aides financières qui peuvent être accordées par l’Etat.
 
+5 Il est pris en considération les autres aides financières qui peuvent être accordées par l’Etat.
 6 Sont applicables par analogie l'article 71 de la loi sur la formation professionnelle, du 15 juin 2007, et les articles 69 à 73 du règlement d'application de la loi sur la formation
 professionnelle, du 17 mars 2008.(5)
 
@@ -258,8 +259,8 @@ b) des chèques qui ont servi de moyen de paiement.
 
 Chapitre II Analyse et évaluation
 Art. 31(3) Rapport quadriennal d’évaluation
-1 Il est préparé à l’intention de la commission externe d’évaluation des politiques publiques la documentation utile à l’élaboration du rapport d’évaluation prévu à l’article 12, alinéas 1 et
 
+1 Il est préparé à l’intention de la commission externe d’évaluation des politiques publiques la documentation utile à l’élaboration du rapport d’évaluation prévu à l’article 12, alinéas 1 et
 3, de la loi.(12)
 2 A cet effet l’office, en collaboration avec les services compétents concernés, recueille toutes les informations nécessaires, notamment auprès des bénéficiaires du chèque annuel de
 formation.
@@ -343,9 +344,11 @@ R d'application de la loi sur la formation continue des adultes
 
 04.03.2013
 04.06.2014
+19.08.2015
 
 04.03.2013
 05.03.2014
+01.09.2015
 
 Modifications :
 1. n.t. : 14/3
@@ -368,3 +371,4 @@ n.t. : 4/1a, 4/2b, 7/2, 7/3, 8/a, chap. IV du titre II, 11/2, 11/4, 12, 13, 17 (
 a. : 4/2c
 13. n.t. : rectification selon 7C/1, B 2 05 (16/1)
 14. n.t. : 5/1 phr. 1, 5/3
+15. n.t. : 16/1
