@@ -3,62 +3,43 @@ jurisdiction: "SO"
 number: "922.15"
 title: "Verordnung über die Entschädigung der Kantonalen Schätzungsstelle für die Schätzung des landwirtschaftlichen Ertragswertes"
 lang: "de"
-version: "2007-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/922.15/versions/3324/show_as_json"
+version: "2015-09-01"
+source: "https://www.lexfind.ch/tolv/246008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15070"
-format: "lexwork"
+format: "pdf-tagged"
 ---
-
-922.15
 
 Verordnung über die Entschädigung der Kantonalen Schätzungsstelle für die Schätzung des landwirtschaftlichen Ertragswertes
 
-Vom 08.09.1992 (Stand 01.09.2007)
+Vom 2. Juni 2015 (Stand 1. September 2015)
 
 Der Regierungsrat des Kantons Solothurn
 
-gestützt auf § 45 Absatz 1 und 9 des Gesetzes über das Staatspersonal vom 23. November 1941[^1], §§ 6 und 12 der Verordnung über die Überprüfung der allgemeinen Revision der Katasterschätzung vom 14. Juli 1978[^2] und die Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes vom 15. September 1987[^3]
+gestützt auf § 2 Absatz 5 und § 45 Absatz 1 des Gesetzes über das Staatspersonal vom 27. September 1992[^1], §§ 6 und 12 der Verordnung über die Überprüfung der allgemeinen Revision der Katasterschätzung vom 14. Juli 1978[^2] und die Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes vom 15. September 1987[^3]
 
 beschliesst:
 
-###### § 1
+###### § 1 Entschädigungen
 
 <sup>1</sup> Die Kantonale Schätzungsstelle für die Schätzung des landwirtschaftlichen Ertragswertes hat Anspruch auf:
 
-- a) eine pauschale Entschädigung von 50 Franken für jede Schätzung nach § 4 Absatz 2 der Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes[^4].
-- b) eine Entschädigung von 29 Franken pro volle Arbeitsstunde des Schätzers, ohne Zeitaufwand für den Weg zwischen Wohnort und Arbeitsort;
-- c) eine pauschale Spesenentschädigung von 4 Franken pro volle Arbeitsstunde des Schätzers;
-- d)\* eine Entschädigung für Dienstfahrten nach den Bestimmungen des Gesamtarbeitsvertrages vom 25. Oktober 2004[^5].
+- a) eine pauschale Entschädigung von 50 Franken für jede Schätzung nach § 4 Absatz 2 der Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes[^4];
+- b) eine Entschädigung für die Durchführung der Schätzung nach dem Arbeitsaufwand des Schätzers; der Stundenansatz für die Entschädigung entspricht dem jeweils geltenden Stundenlohn für das Personal der kantonalen Verwaltung in Lohnklasse 18, Erfahrungsstufe 16, mit einem Zuschlag von 100%;
+- c) eine Entschädigung für Dienstfahrten nach den Bestimmungen des Gesamtarbeitsvertrages vom 25. Oktober 2004[^5].
 
-###### § 2
+###### § 2 Abrechnung
 
-<sup>1</sup> Die Kantonale Schätzungsstelle für die Schätzung des landwirtschaftlichen Ertragswertes hat der Kantonalen Katasterschätzung pro Schätzer regelmässig Rapporte zur Auszahlung der Entschädigung zuzustellen.
+<sup>1</sup> Für Schätzungen nach § 1 Abs. 1 Buchstabe e der Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes[^6] stellt die Schätzungsstelle dem Kantonalen Steueramt, Katasterschätzung, halbjährlich Rechnung.
 
-###### § 3
+<sup>2</sup> In den übrigen Fällen stellt sie der auftraggebenden Dienststelle oder den privaten Auftraggebern im Anschluss an die Schätzung Rechnung.
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1993 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>3</sup> In der Rechnung sind der Arbeitsaufwand und die Art der Entschädigung für jede Schätzung im Detailauszuweisen.
 
-<sup>2</sup> Die Verordnung über die Entschädigung der nebenamtlichen kantonalen Schätzer für den landwirtschaftlichen Ertragswert vom 15. September 1987[^6] ist aufgehoben.
-
-GS 92, 573
-
-# \* Änderungstabelle - Nach Beschluss
-
-| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| 08.09.1992 | 01.01.1993 | Erlass | Erstfassung | GS 92, 573 |
-| 25.06.2007 | 01.09.2007 | § 1 Abs. 1, d) | geändert | - |
-
-# \* Änderungstabelle - Nach Artikel
-
-| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 08.09.1992 | 01.01.1993 | Erstfassung | GS 92, 573 |
-| § 1 Abs. 1, d) | 25.06.2007 | 01.09.2007 | geändert | - |
+RRB Nr. 2015/912 vom 2. Juni 2015. Die Einspruchsfrist ist am 3. August 2015 unbenutzt abgelaufen. Inkrafttreten am 1. September 2015. Publiziert im Amtsblatt vom 7. August 2015.
 
 [^1]: BGS 126.1.
 [^2]: BGS 212.478.41.
-[^3]: GS 90, 957.
-[^4]: GS 90, 957.
+[^3]: BGS 212.473.82.
+[^4]: BGS 212.473.82.
 [^5]: BGS 126.3.
-[^6]: GS 90, 960.
+[^6]: BGS 212.473.82.
