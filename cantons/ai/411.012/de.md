@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2015-04-29"
-source: "https://www.lexfind.ch/tolv/3277/de"
+version: "2015-09-02"
+source: "https://www.lexfind.ch/tolv/3281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 1
 
 411.012
@@ -35,36 +35,36 @@ Art. 1a5
 
 In der Einführungsklasse wird der Unterrichtsstoff der ersten Primarklasse auf zwei
 Schuljahre verteilt.
-
-Begriff
-
 2
 
 Die zwei Jahre der Einführungsklasse sind als Einheit zu verstehen. Sie werden
 deshalb innerhalb der obligatorischen Schulpflicht als ein Jahr gezählt.
-Art. 26
-1
 
-In die Einführungsklasse werden normal begabte Kinder aufgenommen, die voraussichtlich später dem Primarschulunterricht folgen können, die aber momentan
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
 28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008, 5. November 2008, 11. Februar
 2009, 18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 23. Juni 2010, 30. März
 2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012, 20. Juni 2012, 12. März
-2013, 23. Oktober 2013, 2. Juli 2014, 17. Dezember 2014, 21. Januar 2015 und 29. April 2015.
+2013, 23. Oktober 2013, 2. Juli 2014, 17. Dezember 2014, 21. Januar 2015, 29. April 2015 und
+2. September 2015.
 2 Abschnitt eingefügt durch LdsKB vom 6. Dezember 2011.
 3 Eingefügt durch LdsKB vom 6. Dezember 2011.
 4 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
 5 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
-6 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 
-Aufnahme
+Begriff
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
 2
 
+Art. 21
+Aufnahme
+
+1
+
+In die Einführungsklasse werden normal begabte Kinder aufgenommen, die voraussichtlich später dem Primarschulunterricht folgen können, die aber momentan
 den Anforderungen der ersten Primarklasse noch nicht gewachsen sind, bspw. aus
 folgenden Gründen:
 a) allgemein leicht verzögerte Entwicklung;
@@ -111,6 +111,15 @@ Primarklasse über.
 2
 
 Schüler, die voraussichtlich am Ende der zweiten Einführungsklasse das Unterrichtsziel nicht erreichen werden, müssen spätestens Ende April dem Schulrat gemeldet werden.
+
+1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – September 2015
+3
+
+411.012
+
 3
 
 Der Schulrat entscheidet über die weitere Beschulung der Schüler. Er kann dazu
@@ -118,15 +127,8 @@ einen zusätzlichen Bericht des schulpsychologischen Dienstes anfordern.
 4
 
 Die Einführungsklassen können nicht wiederholt werden.
-
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Gesetzessammlung Appenzell I. Rh. – April 2015
-3
-
-411.012
-
 Art. 5
+
 Die beiden Jahrgangsklassen zusammen sollten in der Regel nicht mehr als 14
 Schüler zählen.
 
@@ -181,7 +183,7 @@ orientieren.
 
 Schülerbeurteilung und Zeugnisse
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -247,7 +249,7 @@ Die Vorschulklasse kann nicht wiederholt werden.
 2 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 3 Abgeändert (Abs. 1 und 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 5
 
 411.012
@@ -309,7 +311,7 @@ Die Aufnahme in die Kleinklasse erfolgt in der Regel zu Beginn des Schulsemester
 
 Aufnahmeverfahren
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -369,7 +371,7 @@ Schulische Heilpädagogin eingesetzt.
 2 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 7
 
 411.012
@@ -436,7 +438,7 @@ Privatschulen
 und die Erteilung
 von Privatunterricht
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -515,7 +517,7 @@ Vorschulpflichtige Kinder
 Die Schulbehörden erfassen die Kinder ohne ausreichende Vorkenntnisse in der
 deutschen Sprache spätestens ein Jahr vor Beginn der Schulpflicht.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 9
 
 411.012
@@ -585,7 +587,7 @@ a) auf Beginn des 2. Semesters in die nächste Primarklasse überzutreten;
 
 Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -637,7 +639,7 @@ b) Nachweis der Institution über die besondere Begabung;
 2 Eingefügt durch LdsKB vom 23. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 3 Abschnitt eingefügt durch LdsKB vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 11
 
 c)
@@ -698,7 +700,7 @@ b) den Einsatz ausgebildeter Förderkräfte, Trainer, Instruktoren nachzuweisen;
 
 Aufgaben der Institution
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -762,7 +764,7 @@ Urlaubsgewährung
 Wird eine Freistellung von Unterrichtslektionen erteilt, entfällt ein weiterer Anspruch
 auf Urlaubstage nach Art. 89 Abs. 2, 4 und 5 dieses Beschlusses.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 13
 
 411.012
@@ -820,7 +822,7 @@ von der Fortbildungspflicht befreien.
 Umfang der
 Fortbildungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -878,7 +880,7 @@ visiert die Rechnungen und leitet sie den Schulkassieren zur Auszahlung weiter.
 1Abs. 1 geändert, Abs. 2 eingefügt, bisheriger Abs. 2 wird Abs. 3 und Abs. 4 aufgehoben durch LdsKB
 vom 22. Juni 2011. Abs. 1 und Abs. 2 geändert durch LdsKB vom 23. Oktober 2013.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 15
 
 411.012
@@ -932,7 +934,7 @@ c) garantierter Platz im Intensivfortbildungskurs der Erziehungsdirektorenkonfer
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -992,7 +994,7 @@ der aufnehmenden Schulgemeinde wird mit dem ordentlichen Ansatz subventioniert.
 
 Bei Nichterfüllung des Programms müssen die Kosten anteilsmässig, gemäss Entscheid der Landesschulkommission, zurückerstattet werden.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 17
 
 411.012
@@ -1044,7 +1046,7 @@ f) Vorlage der Abschlussarbeit.
 
 Vertrag
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -1098,7 +1100,7 @@ dem Schulpräsidium zuhanden des Schularchivs zu übergeben. Der Schulrat kontro
 
 1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 19
 
 411.012
@@ -1154,7 +1156,7 @@ Rechenfertigkeit
 
 Noten
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -1215,7 +1217,7 @@ des Schülers.
 2 Neue Fassung durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010) und 30. März
 2010.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 21
 
 411.012
@@ -1272,7 +1274,7 @@ mit unterschriftlicher Bestätigung oder per eingeschriebenen Brief, über die G
 Meldung an die
 Inhaber der elterlichen Sorge
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -1343,7 +1345,7 @@ Diese sind von unten nach oben zu erteilen, z.B. 5-6,
 
 1 Abgeändert durch LdsKB vom 27. Juni 2007.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 23
 
 411.012
@@ -1399,7 +1401,7 @@ Information an
 die Inhaber der
 elterlichen Sorge
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -1450,7 +1452,7 @@ Art. 593
 2 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
 3 Abgeändert durch LdsKB vom 27. Juni 2007.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 25
 
 411.012
@@ -1514,7 +1516,7 @@ b) ein Erfahrungselement;
 
 Aufnahmeverfahren
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -1562,7 +1564,7 @@ Im Erfahrungselement werden jene Faktoren beurteilt, welche die Langzeitleistung
 der Kinder stark beeinflussen, insbesondere Arbeitshaltung, Motivation, körperliche
 und psychische Leistungsfähigkeit, Frustrationstoleranz, Durchhaltevermögen und
 Sozialverhalten.
-Art. 66
+Art. 662
 Qualitätssicherung und Kontrolle
 
 1
@@ -1570,25 +1572,27 @@ Qualitätssicherung und Kontrolle
 Die von der Landesschulkommission festgelegten Prozentanteile der einzelnen Abteilungen (Grenzwerte) dienen der Qualitätssicherung und der Kontrolle.
 2
 
-Es gelten als Richtwerte:
+Es gelten die Richtwerte:
 a) für die Sekundarstufe l Niveau C (Gymnasium) ein Prozentanteil von 15 - 25 %
 eines Jahrganges;
-b) für die Sekundarstufe l Niveau B (Sekundarschule) 35 - 55 % eines Jahrganges;
-c) für die Sekundarstufe l Niveau A (Realschule) 30 - 40 % eines Jahrganges;
-
+b) für die Sekundarstufe l Niveau B (Sekundarschule) 40 - 50 % eines Jahrganges;
+c) für die Sekundarstufe l Niveau A (Realschule) 30 - 40 % eines Jahrganges.
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007. Abs. 4 angefügt
 durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
+2 Abgeändert (Abs. 2 lit. b und Abs. 3) sowie eingefügt (Abs. 4) durch LdsKB vom 2. September 2015.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 27
 
 411.012
 
-gesamthaft 60 - 70 % in die anforderungsreicheren Abteilungen, davon 50 - 55 %
-direkt aus der Primarklasse und 10 - 15 % über die 1. Realklasse.
 3
 
-Werden die Grenzwerte unter- oder überschritten, schlägt das Schulamt der Aufnahme- resp. der Landesschulkommission Massnahmen vor.
+Für das Niveau B (Sekundarschule) stammen 5 - 15 % aus der ersten Klasse der
+Realschule.
+4
+
+Werden die Grenzwerte auf Dauer unter- oder überschritten, schlägt das Volksschulamt der Aufnahme- resp. der Landesschulkommission Massnahmen vor.
 Art. 671
 1
 
@@ -1616,9 +1620,6 @@ Lehrkräfte mit der Dokumentation über die bisherigen Leistungen.
 Die Aufnahmekommission des inneren Landesteils entscheidet aufgrund der Empfehlungen durch die abgebenden Lehrkräfte durch Verfügung:
 – über die Zuteilung in die einzelnen Abteilungen der Sekundarstufe l;
 – sowie aufgrund der Notendurchschnitte und der Beurteilung durch die Lehrkräfte während der Probezeit über eine allfällige Umteilung in eine andere Abteilung.
-4
-
-Das Schulamt:
 
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006. Abgeändert (Abs. 3 und 6) und Abs. 7 aufgehoben durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert (Abs. 3) durch
 LdsKB vom 6. Dezember 2011.
@@ -1626,28 +1627,23 @@ LdsKB vom 6. Dezember 2011.
 Aufgaben und
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
-–
-
-–
-–
-–
-–
-
 28
 
-überwacht das Übertrittsverfahren, insbesondere die Einhaltung der Grenzwerte sowie den Erfolg der Schüler in den weiterführenden Schulen und in der Berufsausbildung;
-organisiert die Vergleichsarbeiten und Tests und wertet sie zuhanden der Lehrkräfte aus;
-berichtet der Landesschulkommission alljährlich bis Ende Februar über den
-Verlauf des Übertrittsverfahrens und der Probezeit;
-führt jährlich Informationsveranstaltungen für die Eltern, soweit notwendig für
-die Lehrkräfte und für eine breitere Öffentlichkeit durch;
-erlässt Weisungen über die Gestaltung der Probezeit und über die Versetzung
-in andere Abteilungen der Sekundarstufe l.
+4
 
+Das Schulamt:
+– überwacht das Übertrittsverfahren, insbesondere die Einhaltung der Grenzwerte sowie den Erfolg der Schüler in den weiterführenden Schulen und in der Berufsausbildung;
+– organisiert die Vergleichsarbeiten und Tests und wertet sie zuhanden der Lehrkräfte aus;
+– berichtet der Landesschulkommission alljährlich bis Ende Februar über den
+Verlauf des Übertrittsverfahrens und der Probezeit;
+– führt jährlich Informationsveranstaltungen für die Eltern, soweit notwendig für
+die Lehrkräfte und für eine breitere Öffentlichkeit durch;
+– erlässt Weisungen über die Gestaltung der Probezeit und über die Versetzung
+in andere Abteilungen der Sekundarstufe l.
 5
 
 Die Landesschulkommission:
@@ -1681,14 +1677,14 @@ Bei einer Gefährdung der Promotion ist dieses Gespräch in der ersten Hälfte d
 Monats November durchzuführen.
 3
 
-Über alle aufgenommenen Schüler, welche den zum Bestehen der Probezeit nötigen Durchschnitt nicht erreichen, erstatten die Lehrkräfte Bericht an die Aufnahmekommission, welche anhand dieses Berichtes den Schüler in der Regel unter Mittei1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
+Über alle aufgenommenen Schüler, welche den zum Bestehen der Probezeit nötigen Durchschnitt nicht erreichen, erstatten die Lehrkräfte Bericht an die Aufnahme1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 29
 
 411.012
 
-lung an die betreffenden Lehrkräfte und die Inhaber der elterlichen Sorge auf den
+kommission, welche anhand dieses Berichtes den Schüler in der Regel unter Mitteilung an die betreffenden Lehrkräfte und die Inhaber der elterlichen Sorge auf den
 ersten Montag im neuen Semester an die Abteilung mit leichteren Anforderungen
 versetzt oder bei erfüllter Schulpflicht entlässt.
 4
@@ -1734,7 +1730,6 @@ b) ausgeglichene Verteilung von Mädchen und Knaben.
 2
 
 Die Sekundarlehrkräfte erstellen zuhanden des Schulrates einen Einteilungsvorschlag unter Berücksichtigung der Vorschläge der Primarlehrkräfte, sowie der folgenden zusätzlichen Kriterien:
-a) Belegung von Wahlfächern;
 1 Eingefügt (Abschnitt II.) durch LdsKB vom 28. November 2007. Titel abgeändert durch LdsKB vom
 12. März 2013.
 2 Abgeändert (Abs. 2) durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
@@ -1742,14 +1737,16 @@ a) Belegung von Wahlfächern;
 Zuteilungen in
 die Stammklassen
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
+a)
 b)
 
 30
 
+Belegung von Wahlfächern;
 Machbarkeit des Stundenplanes.
 Art. 69d1
 
@@ -1804,7 +1801,7 @@ LdsKB vom 12. März 2013.
 2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
 LdsKB vom 12. März 2013.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 31
 
 411.012
@@ -1865,7 +1862,7 @@ Die Blockzeiten gelten nicht für das 1. Kindergartenjahr.
 
 Blockzeiten
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -1934,7 +1931,7 @@ Bestellwesen
 Die Lehrkräfte bestellen ihren jährlichen Bedarf in der Regel auf Schuljahresbeginn
 bei der Lehrmittelverwaltung. Sie holen die bestellten Lehrmittel dort ab.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 33
 
 411.012
@@ -1986,7 +1983,7 @@ zu publizieren sind.
 
 Besondere Weisungen
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -2049,7 +2046,7 @@ Das Amt für Berufsbildung und Berufsberatung unterstützt den Berufswahlprozess
 3 Abgeändert durch LdsKB vom 21. Januar 2015.
 4 Abgeändert durch LdsKB vom 21. Januar 2015.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 35
 
 411.012
@@ -2105,7 +2102,7 @@ Der Schüler hat das Recht auf einen frei wählbaren Urlaubstag pro Schuljahr. D
 
 Urlaubstage
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -2161,7 +2158,7 @@ f) Verhinderung wegen ungangbar gewordener Schulwege.
 Die Lehrkraft ist berechtigt, in Zweifelsfällen eine schriftliche Bestätigung der Absenzursache durch den Inhaber der elterlichen Sorge oder den behandelnden Arzt
 zu verlangen. Absenzgesuche sind vorgängig an die Lehrkraft zu richten.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 37
 
 411.012
@@ -2217,7 +2214,7 @@ geringes Eigenkapital bzw. die Nettoverschuldung
 
 Kriterien
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -2264,14 +2261,16 @@ vorausgesetzt und ist deshalb nicht als wertvermehrend und damit subventionsbere
 3
 
 Für Aufwendungen, die besondere Energieeinsparungen bringen, kann die Landesschulkommission Kantonsbeiträge bewilligen.
+III. Beiträge an die Aktion Freizeitgestaltung
+Art. 99 – Art. 1031
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+1 Aufgehoben durch LdsKB vom 25. Mai 2011.
+
+Gesetzessammlung Appenzell I. Rh. – September 2015
 39
 
 411.012
 
-III. Beiträge an die Aktion Freizeitgestaltung
-Art. 99 – Art. 1031
 IV. Beiträge an die Musikschule
 Art. 104
 1
@@ -2287,7 +2286,7 @@ Oberegg
 
 Der Schulgemeinde Oberegg wird jährlich ein Betrag von Fr. 500.-- an die Kosten
 der Musikschule, welcher sie angeschlossen ist, zugesprochen.
-J. Aufgabenübertragung an Lehrpersonen2
+J. Aufgabenübertragung an Lehrpersonen1
 
 Art. 105
 1
@@ -2328,33 +2327,34 @@ Erarbeitung und Umsetzung einer Schulhauskultur;
 Rechnungsverantwortung innerhalb des dem Schulvorsteher zur Verfügung gestellten Budgets;
 Planung des Raumbedarfs und der Infrastrukturen.
 
-1 Aufgehoben durch LdsKB vom 25. Mai 2011.
-2 Neuer Abschnittstitel und Art. 105-110 eingefügt durch LdsKB vom 20. Juni 2012 (Inkrafttreten:
-1. August 2012).
-
 Leitungsbereiche
 und Kompetenzen für Schulvorsteher
-
-Gesetzessammlung Appenzell I. Rh. – April 2015
-
-411.012
-
-40
 
 Art. 107
 Die Leitungsfunktion für Schulleiter kann zusätzlich zu Art. 106 die folgenden Bereiche umfassen:
 a)
 b)
 c)
-d)
-e)
-
-Leitungsbereiche
-und Kompetenzen für Schulleitungen
 
 Personelle Führung der Lehrpersonen:
 Vorbereitung der Personalentscheide;
 Interne Qualitätsentwicklung und Qualitätssicherung;
+
+1 Neuer Abschnittstitel und Art. 105-110 eingefügt durch LdsKB vom 20. Juni 2012 (Inkrafttreten:
+1. August 2012).
+
+Leitungsbereiche
+und Kompetenzen für Schulleitungen
+
+Gesetzessammlung Appenzell I. Rh. – September 2015
+
+411.012
+
+d)
+e)
+
+40
+
 Förderung, Koordination und Planung der berufsbezogenen persönlichen und
 der schulinternen Weiterbildung der Lehrpersonen und des Lehrerteams;
 Durchführung von Teamentwicklungsprojekten.
@@ -2400,7 +2400,7 @@ Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
 
 1 Abgeändert (Nummerierung) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 41
 
 411.012
@@ -2448,7 +2448,7 @@ Arbeit mit Lerngruppen nach Auftrag der Lehrperson, Lern- und Aufgabenhilfe, Auf
 
 Aufgabenbereich
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 
 411.012
 
@@ -2481,7 +2481,7 @@ Entschädigung
 
 Die Entschädigung erfolgt gemäss Vereinbarung zwischen Schulrat und der Assistenzperson zu Lasten der Schulgemeinde.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – September 2015
 43
 
 411.012
