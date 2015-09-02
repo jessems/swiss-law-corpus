@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Ordinanza del 14 marzo 2014 che istituisce provvedimenti nei confronti della Repubblica Centrafricana"
 lang: "it"
-version: "2015-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20150121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20150121-it-pdf-a.pdf"
+version: "2015-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20150903/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20150903-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Repubblica Centrafricana
 
 946.231.123.6
 
-del 14 marzo 2014 (Stato 21 gennaio 2015)
+del 14 marzo 2014 (Stato 3 settembre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -205,7 +205,7 @@ decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2015. Di detta modifica è tenuto conto in tutto il presente testo.
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 
 3
 
@@ -285,10 +285,8 @@ alle sanzioni finanziarie
 
 6
 
-L’all., e le sue mod., non é pubblicato nella RU (RU 2014 707 1211 4421 4691 e 2015
-375).
-È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+L’all. non é pubblicato nella RU (RU 2014 707 1211 4421 4691, 2015 375 e 3117).
+È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 5
