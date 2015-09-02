@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2015-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150827/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150827-de-pdf-a.pdf"
+version: "2015-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150903/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150903-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 27. August 2015)
+vom 21. Oktober 2014 (Stand am 3. September 2015)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -186,10 +186,29 @@ Afrikanischen Schweinepest infizierten Wildschweinpopulation
 Estland
 
 Die folgenden Gebiete in Estland:
+–
 
 8
 
 4
+
+Kallaste linn;
+
+–
+
+Kunda linn;
+
+–
+
+Mustvee linn;
+
+–
+
+Pärnu linn;
+
+–
+
+Tartu linn;
 
 –
 
@@ -222,10 +241,6 @@ Halinga vald;
 –
 
 Haljala vald;
-
-–
-
-Kadrina vald;
 
 –
 
@@ -271,6 +286,12 @@ Pala vald;
 
 der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Palamuse vald;
 
+Fassung gemäss Ziff. I der V des BLV vom 1. Sept. 2015, in Kraft seit 3. Sept. 2015
+(AS 2015 2955).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 –
 
 Peipsiääre vald;
@@ -282,16 +303,6 @@ Piirissaare vald;
 –
 
 Rägavere vald;
-
-–
-
-Rakvere vald;
-
-Fassung gemäss Ziff. I der V des BLV vom 25. Aug. 2015, in Kraft seit 27. Aug. 2015
-(AS 2015 2915).
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -309,11 +320,11 @@ Sindi vald;
 
 Sõmeru vald;
 
-916.443.107
-
 –
 
 Surju vald;
+
+916.443.107
 
 –
 
@@ -322,10 +333,6 @@ der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tabivere vald;
 –
 
 Tahkuranna vald;
-
-–
-
-Tapa vald;
 
 –
 
@@ -365,31 +372,7 @@ Viru-Nigula vald;
 
 –
 
-Võnnu vald;
-
-–
-
-Kallaste linn;
-
-–
-
-Kunda linn;
-
-–
-
-Mustvee linn;
-
-–
-
-Pärnu linn;
-
-–
-
-Rakvere linn;
-
-–
-
-Tartu linn.
+Võnnu vald.
 
 1.2
 
@@ -416,9 +399,6 @@ Amatas novads;
 
 Cēsu novads;
 
-5
-
-916.443.107
 –
 
 Ikšķiles novads;
@@ -435,6 +415,9 @@ Jaunjelgavas novads;
 
 Ķeguma novads;
 
+5
+
+916.443.107
 –
 
 Lielvārdes novads;
@@ -469,10 +452,6 @@ Siguldas novads;
 
 –
 
-Skrīveri novads;
-
-–
-
 Vecumnieku novads;
 
 –
@@ -486,9 +465,6 @@ Landwirtschaftliche Produktion
 Litauen
 
 Die folgenden Gebiete in Litauen:
-
-6
-
 –
 
 im Jurbarkas rajono savivaldybė die seniūnijos Raudonės, Veliuonos,
@@ -519,11 +495,11 @@ Pasvalys rajono savivaldybė;
 
 –
 
-Radviliškis rajono savivaldybė;
+Vilkaviškis rajono savivaldybė;
 
 –
 
-Vilkaviškis rajono savivaldybė;
+Radviliškis rajono savivaldybė;
 
 –
 
@@ -537,17 +513,20 @@ Kazlų Rūda savivaldybė;
 
 Marijampolė savivaldybė.
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 1.4
-
-916.443.107
 
 Polen
 
 Die folgenden Gebiete in Polen:
 In der Woiwodschaft Podlachien (Podlaskie):
+
+6
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+916.443.107
+
 –
 
 im powiat augustowski die gminy Augustów mit der Stadt Augustów, Nowinka, Sztabin und Bargłów Kościelny;
@@ -557,7 +536,7 @@ im powiat augustowski die gminy Augustów mit der Stadt Augustów, Nowinka, Szta
 im powiat białostocki die gminy Choroszcz, Juchnowiec Kościelny, Suraż,
 Turośń Kościelna, Tykocin, Łapy, Poświętne, Zawady, Dobrzyniewo Duże
 und ein Teil von Zabłudów (der südwestliche Teil der gmina, abgegrenzt
-durch die durch die Straße Nr. 19 geschaffene und die Straße Nr. 685 verlängerte Linie);
+durch die durch die Strasse Nr. 19 geschaffene und die Strasse Nr. 685 verlängerte Linie);
 
 –
 
@@ -579,7 +558,8 @@ im powiat sejnénski die gminy Krasnopol und Puńsk;
 
 –
 
-im powiat suwalski die gminy Rutka-Tartak, Szypliszki, Suwałki, Raczki;
+im powiat suwalski die gminy Rutka-Tartak, Szypliszki, Suwałki und
+Raczki;
 
 –
 
@@ -615,7 +595,19 @@ Estland
 Die folgenden Gebiete in Estland:
 –
 
-Ida-Virumaa maakond;
+Rakvere linn;
+
+–
+
+Vändra linn;
+
+–
+
+Viljandi linn;
+
+–
+
+IDA-Virumaa maakond;
 
 –
 
@@ -633,18 +625,19 @@ der westlich der Strasse Nr. 49 gelegene Teil der Suure-Jaani vald;
 
 der nordöstlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tamsalu vald;
 
-–
-
-der Teil der Viiratsi vald, der westlich der Linie gelegen ist, die gebildet
-wird durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der
 7
 
 916.443.107
 
 Landwirtschaftliche Produktion
 
+–
+
+der Teil der Viiratsi vald, der westlich der Linie gelegen ist, die gebildet
+wird durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der
 Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse
 Nr. 24156, dann die Strasse Nr. 24156 bis zur Querung des Flusses Verilaske, dann den Fluss Verilaske bis zur südlichen Grenze der vald;
+
 –
 
 Abja vald;
@@ -656,6 +649,10 @@ Häädemeeste vald;
 –
 
 Halliste vald;
+
+–
+
+Kadrina vald;
 
 –
 
@@ -671,19 +668,19 @@ Pärsti vald;
 
 –
 
+Rakvere vald;
+
+–
+
 Saarde vald;
 
 –
 
-Vändra vald;
+Tapa vald;
 
 –
 
-Vändra linn;
-
-–
-
-Viljandi linn.
+Vändra vald.
 
 2.2
 
@@ -757,6 +754,9 @@ Ilūkstes novads;
 
 Jaunpiebalgas novads;
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 –
 
 Jēkabpils novads;
@@ -764,9 +764,6 @@ Jēkabpils novads;
 –
 
 Kocēnu novads;
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -842,18 +839,17 @@ Die folgenden Gebiete in Litauen:
 –
 
 im Anykščiai rajono savivaldybė die seniūnijos Andrioniškis, Anykščiai,
-Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai und Viešintos sowie der südlich der Strasse Nr. 118 gelegene Teil von Svėdasai;
+Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis und Troškūnai sowie
+der südlich der Strasse Nr. 118 gelegene Teil von Svėdasai;
 
 –
 
-im Jonava rajono savivaldybė die seniūnijos Šilų und Bukonių und in der
-seniūnija Žeimių die kaimai Biliuškiai, Drobiškiai, Normainiai II, Normainėliai, Juškonys, Pauliukai, Mitėniškiai, Zofijauka und Naujokai;
+im Jonava rajono savivaldybė die seniūnijos Šilų und Bukonių, in der seniūnija Žeimių die kaimai Biliuškiai, Drobiškiai, Normainiai II, Normainėliai, Juškonys, Pauliukai, Mitėniškiai, Zofijauka und Naujokai;
 
 –
 
 im Kaišiadorys rajono savivaldybė die seniūnijos Kaišiadorių apylinkės,
-Kruonio, Nemaitonių, Paparčių, Žąslių, Žiežmarių und Žiežmarių apylinkės
-sowie der südlich der Straße N. A1 gelegene Teil der seniūnija Rumšiškių;
+Kruonio, Nemaitonių, Paparčių, Žąslių, Žiežmarių, Žiežmarių apylinkės sowie der südlich der Strasse N. A1 gelegene Teil der seniūnija Rumšiškių;
 
 –
 
@@ -862,15 +858,6 @@ Batniavos, Čekiškės, Domeikavos, Ežerėlio, Garliavos, Garliavos apylinkių,
 Kačerginės, Kulautuvos, Linksmakalnio, Raudondvario, Ringaudų, Rokų,
 Samylų, Taurakiemio, Užliedžių, Vilkijos, Vilkijos apylinkių und Zapyškio;
 
-–
-
-im Kėdainiai rajono savivaldybė die seniūnijos Josvainių, Pernaravos, Krakių, Dotnuvos, Gudžiūnų, Surviliškio, Vilainių, Truskavos, Šėtos und
-Kėdainių miesto;
-
-–
-
-im Kupiškis rajono savivaldybė die seniūnijos Alizava, Kupiškis, Noriūnai
-und Subačius;
 9
 
 916.443.107
@@ -879,8 +866,13 @@ Landwirtschaftliche Produktion
 
 –
 
+im Kėdainiai rajono savivaldybė die seniūnijos Josvainių, Pernaravos, Krakių, Dotnuvos, Gudžiūnų, Surviliškio, Vilainių, Truskavos, Šėtos und
+Kėdainių miesto;
+
+–
+
 im Panevėžys rajono savivaldybė die seniūnijos Karsakiškio, Miežiškių,
-Paįstrio, Panevėžio, Raguvos, Ramygalos, Vadoklių und Velžio;
+Paįstrio, Panevėžio, Ramygalos, Raguvos, Vadoklių und Velžio;
 
 –
 
@@ -890,38 +882,6 @@ im Šalčininkai rajono savivaldybė die seniūnijos Jašiūnų, Turgelių, Akme
 
 im Varėna rajono savivaldybė die seniūnijos Kaniavos, Marcinkonių und
 Merkinės;
-
-–
-
-Alytus rajono savivaldybė
-
-–
-
-Biržai rajono savivaldybė;
-
-–
-
-Druskininkai rajono savivaldybė.
-
-–
-
-Lazdijai rajono savivaldybė;
-
-–
-
-Prienai rajono savivaldybė;
-
-–
-
-Širvintos rajono savivaldybė;
-
-–
-
-Ukmergė rajono savivaldybė;
-
-–
-
-Vilnius rajono savivaldybė;
 
 –
 
@@ -942,6 +902,38 @@ Panevėžys miesto savivaldybė;
 –
 
 Vilnius miesto savivaldybė;
+
+–
+
+Alytus rajono savivaldybė;
+
+–
+
+Biržai rajono savivaldybė;
+
+–
+
+Druskininkai rajono savivaldybė;
+
+–
+
+Lazdijai rajono savivaldybė;
+
+–
+
+Prienai rajono savivaldybė;
+
+–
+
+Širvintos rajono savivaldybė;
+
+–
+
+Ukmergė rajono savivaldybė;
+
+–
+
+Vilnius rajono savivaldybė;
 
 –
 
@@ -976,6 +968,11 @@ und Sidra;
 
 im powiat sejnénski die gminy Giby und Sejny mit der Stadt Sejny;
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+916.443.107
+
 –
 
 im powiat augustowski die gminy Lipsk und Płaska;
@@ -984,14 +981,9 @@ im powiat augustowski die gminy Lipsk und Płaska;
 
 im powiat hajnowski die gminy Narew, Narewka und Białowieża.
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 3
 
 3.1
-
-916.443.107
 
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
 Schweinepest infizierte Schweinehaltungsbetriebe und durch
@@ -1000,6 +992,22 @@ mit instabiler epidemiologischer Lage
 Estland
 
 Die folgenden Gebiete in Estland:
+–
+
+Elva linn;
+
+–
+
+Jõgeva linn;
+
+–
+
+Põltsamaa linn;
+
+–
+
+Võhma linn;
+
 –
 
 Järvamaa maakond;
@@ -1074,7 +1082,9 @@ Pajusi vald;
 –
 
 Põltsamaa vald;
+11
 
+916.443.107
 –
 
 Puhja vald;
@@ -1103,12 +1113,9 @@ Saarepeedi vald;
 
 Tähtvere vald;
 
-11
-
-916.443.107
 –
 
-Tarvastu vald;
+Tarvastu vald,
 
 –
 
@@ -1120,23 +1127,7 @@ Torma vald;
 
 –
 
-Väike-Maarja vald;
-
-–
-
-Elva linn;
-
-–
-
-Jõgeva linn;
-
-–
-
-Põltsamaa linn;
-
-–
-
-Võhma linn.
+Väike-Maarja vald.
 
 3.2
 
@@ -1228,6 +1219,9 @@ Strenču novads;
 
 Valkas novads;
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 –
 
 Vārkavas novads;
@@ -1239,9 +1233,6 @@ Viļānu novads;
 –
 
 Zilupes novads;
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -1260,19 +1251,22 @@ Litauen
 Die folgenden Gebiete in Litauen:
 –
 
-im Anykščiai rajono savivaldybė der nördlich der Strasse Nr. 118 gelegene
-Teil der seniūnija Svėdasai;
+im Anykščiai rajono savivaldybė die seniūnija Viešintos und der nördlich
+der Strasse Nr. 118 gelegene Teil der seniūnija Svėdasai;
 
 –
 
 im Jonava rajono savivaldybė die seniūnijos Upninkų, Ruklos, Dumsių,
-Užusalių und Kulvos und in der seniūnija Žeimiai die kaimai Akliai, Akmeniai, Barsukinė, Blauzdžiai, Gireliai, Jagėlava, Juljanava, Kuigaliai, Liepkalniai, Martyniškiai, Milašiškiai, Mimaliai, Naujasodis, Normainiai I,
-Paduobiai, Palankesiai, Pamelnytėlė, Pėdžiai, Skrynės, Svalkeniai, Terespolis, Varpėnai, Žeimių gst., Žieveliškiai und Žeimių miestelis;
+Užusalių, Kulvos und in der seniūnija Žeimiai die kaimai Akliai, Akmeniai,
+Barsukinė, Blauzdžiai, Gireliai, Jagėlava, Juljanava, Kuigaliai, Liepkalniai,
+Martyniškiai, Milašiškiai, Mimaliai, Naujasodis, Normainiai I, Paduobiai,
+Palankesiai, Pamelnytėlė, Pėdžiai, Skrynės, Svalkeniai, Terespolis,
+Varpėnai, Žeimių gst., Žieveliškiai und Žeimių miestelis;
 
 –
 
 im Kaišiadorys rajono savivaldybė die seniūnijos Palomenės, Pravieniškių
-und der nördlich der Straße N. A1 gelegene Teil der seniūnija Rumšiškių;
+und der nördlich der Strasse N. A1 gelegene Teil der seniūnija Rumšiškių;
 
 –
 
@@ -1282,10 +1276,6 @@ Karmėlavos und Neveronių;
 –
 
 im Kėdainiai rajono savivaldybė die seniūnija Pelėdnagių;
-
-–
-
-im Kupiškis rajono savivaldybė die seniūnijos Šimonys und Skapiškis;
 
 –
 
@@ -1299,7 +1289,15 @@ Varėnos und Vydenių;
 
 –
 
+Jonava miesto savivaldybė;
+
+–
+
 Ignalina rajono savivaldybė;
+
+–
+
+Kupiškis rajono savivaldybė;
 
 –
 
@@ -1324,10 +1322,6 @@ Utena rajono savivaldybė;
 –
 
 Zarasai rajono savivaldybė;
-
-–
-
-Jonava miesto savivaldybė;
 
 –
 
