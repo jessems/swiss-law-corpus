@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2015-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150827/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150827-it-pdf-a.pdf"
+version: "2015-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150903/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150903-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 27 agosto 2015)
+del 21 ottobre 2014 (Stato 3 settembre 2015)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -180,11 +180,31 @@ Le seguenti zone in Estonia:
 
 –
 
+la città (linn) di Kallaste;
+
+–
+
+la città (linn) di Kunda;
+
+–
+
+la città (linn) di Mustvee;
+
+–
+
+la città (linn) di Pärnu;
+
+–
+
+la città (linn) di Tartu;
+
+–
+
 la contea (maakond) di Harjumaa;
 
 –
 
-la contea di Läänemaa;
+la contea (maakond) di Läänemaa;
 
 –
 
@@ -192,191 +212,156 @@ il comune (vald) di Alatskivi;
 
 –
 
-il comune di Are;
+il comune (vald) di Are;
 
 –
 
-il comune di Audru;
+il comune (vald) di Audru;
 
 –
 
-il comune di Haaslava;
+il comune (vald) di Haaslava;
 
 –
 
-il comune di Halinga;
+il comune (vald) di Halinga;
 
 –
 
-il comune di Haljala;
+il comune (vald) di Haljala;
 
 –
 
-il comune di Kadrina;
+il comune (vald) di Kambja;
 
 –
 
-il comune di Kambja;
+il comune (vald) di Kasepää;
 
 –
 
-il comune di Kasepää;
+il comune (vald) di Koonga;
 
 –
 
-il comune di Koonga;
+il comune (vald) di Laekvere;
 
 –
 
-il comune di Laekvere;
+il comune (vald) di Lavassaare;
 
 –
 
-il comune di Lavassaare;
+il comune (vald) di Luunja;
 
 –
 
-il comune di Luunja;
+il comune (vald) di Mäksa;
 
 –
 
-il comune di Mäksa;
+il comune (vald) di Meeksi;
 
 –
 
-il comune di Meeksi;
+il comune (vald) di Paikuse;
 
 –
 
-il comune di Paikuse;
+il comune (vald) di Pala;
 
 –
 
-il comune di Pala;
-
-–
-
-la parte del comune di Palamuse situata a est della ferrovia Tallinn-Tartu;
-
-–
-
-il comune di Peipsiääre;
-
-–
-
-il comune di Piirissaare;
-
-–
-
-il comune di Rägavere;
-
-–
-
-il comune di Rakvere;
-
-Nuovo testo giusta il n. I dellʼO dellʼUSAV del 25 ago. 2015, in vigore dal 27 ago. 2015
-(RU 2015 2915).
+la parte del comune (vald) di Palamuse situata a est della ferrovia Tallinn–
+Tartu;
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 1° set. 2015, in vigore dal 3 set. 2015
+(RU 2015 2955).
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
-il comune di Saare;
+il comune (vald) di Peipsiääre;
 
 –
 
-il comune di Sauga;
+il comune (vald) di Piirissaare;
 
 –
 
-il comune di Sindi;
+il comune (vald) di Rägavere;
 
 –
 
-il comune di Sõmeru;
+il comune (vald) di Saare;
+
+–
+
+il comune (vald) di Sauga;
+
+–
+
+il comune (vald) di Sindi;
 
 916.443.107
 
 –
 
-il comune di Surju;
+il comune (vald) di Sõmeru;
 
 –
 
-la parte del comune di Tabivere situata a est della ferrovia Tallinn-Tartu;
+il comune (vald) di Surju;
 
 –
 
-il comune di Tahkuranna;
+la parte del comune (vald) di Tabivere situata a est della ferrovia Tallinn–
+Tartu;
 
 –
 
-il comune di Tapa;
+il comune (vald) di Tahkuranna;
 
 –
 
-la parte del comune di Tartu situata a est della ferrovia Tallinn-Tartu;
+la parte del comune (vald) di Tartu situata a est della ferrovia Tallinn–Tartu;
 
 –
 
-il comune di Tootsi;
+il comune (vald) di Tootsi;
 
 –
 
-il comune di Tori;
+il comune (vald) di Tori;
 
 –
 
-il comune di Tõstamaa;
+il comune (vald) di Tõstamaa;
 
 –
 
-il comune di Vara;
+il comune (vald) di Vara;
 
 –
 
-il comune di Varbla;
+il comune (vald) di Varbla;
 
 –
 
-il comune di Vihula;
+il comune (vald) di Vihula;
 
 –
 
-il comune di Vinni;
+il comune (vald) di Vinni;
 
 –
 
-il comune di Viru–Nigula;
+il comune (vald) di Viru-Nigula;
 
 –
 
-il comune di Võnnu;
-
-–
-
-la città (linn) di Kallaste;
-
-–
-
-la città di Kunda;
-
-–
-
-la città di Mustvee;
-
-–
-
-la città di Pärnu;
-
-–
-
-la città di Rakvere;
-
-–
-
-la città di Tartu.
+il comune (vald) di Võnnu.
 
 1.2
 
@@ -389,83 +374,78 @@ nel comune (novads) di Krimuldas, la frazione (pagasts) di Krimuldas;
 
 –
 
-nel comune di Ogres, le frazioni di Lauberes, Suntažu, Ķeipenes, Taurupes,
-Ogresgala e Mazozolu;
+nel comune (novads) di Ogres, le frazioni (pagasti) di Lauberes, Suntažu,
+Ķeipenes, Taurupes, Ogresgala e Mazozolu;
 
 –
 
-nel comune di Priekuļu, le frazioni di Priekuļu e Veselavas;
+nel comune (novads) di Priekuļu, le frazioni (pagasti) di Priekuļu e Veselavas;
 
 –
 
-il comune di Amatas;
+il comune (novads) di Amatas;
 
 –
 
-il comune di Cēsu;
+il comune (novads) di Cēsu;
 
+–
+
+il comune (novads) di Ikšķiles;
+
+–
+
+il comune (novads) di Inčukalna;
+
+–
+
+il comune (novads) di Jaunjelgavas;
 5
 
 916.443.107
 –
 
-il comune di Ikšķiles;
+il comune (novads) di Ķeguma;
 
 –
 
-il comune di Inčukalna;
+il comune (novads) di Lielvārdes;
 
 –
 
-il comune di Jaunjelgavas;
+il comune (novads) di Līgatnes;
 
 –
 
-il comune di Ķeguma;
+il comune (novads) di Mālpils;
 
 –
 
-il comune di Lielvārdes;
+il comune (novads) di Neretas;
 
 –
 
-il comune di Līgatnes;
+il comune (novads) di Ropažu;
 
 –
 
-il comune di Mālpils;
+il comune (novads) di Salas;
 
 –
 
-il comune di Neretas;
+il comune (novads) di Sējas;
 
 –
 
-il comune di Ropažu;
+il comune (novads) di Siguldas;
 
 –
 
-il comune di Salas;
+il comune (novads) di Vecumnieku;
 
 –
 
-il comune di Sējas;
-
-–
-
-il comune di Siguldas;
-
-–
-
-il comune di Skrīveri;
-
-–
-
-il comune di Vecumnieku;
-
-–
-
-il comune di Viesītes.
+il comune (novads) di Viesītes.
 
 1.3
 
@@ -483,34 +463,33 @@ nel comune distrettuale (rajono savivaldybė) di Jurbarkas, le frazioni (seniūn
 
 –
 
-nel comune distrettuale di Pakruojis, le frazioni di Klovainių, Rozalimo e
-Pakruojo;
+nel comune distrettuale (rajono savivaldybė) di Pakruojis, le frazioni (seniūnija) di Klovainių, Rozalimo e Pakruojo;
 
 –
 
-nel comune distrettuale di Panevežys, le frazioni di Krekenavos, Upytės,
-Naujamiesčio e Smilgių;
+nel comune distrettuale (rajono savivaldybė) di Panevežys, le frazioni (seniūnija) di Krekenavos, Upytės, Naujamiesčio e Smilgių;
 
 –
 
-nel comune distrettuale di Raseiniai, le frazioni di Ariogalos, Ariogalos miestas, Betygalos, Pagojukų e Šiluvos;
+nel comune distrettuale (rajono savivaldybė) di Raseiniai, le frazioni (seniūnija) di Ariogalos, Ariogalos miestas, Betygalos, Pagojukų e Šiluvos;
 
 –
 
-nel comune distrettuale di Šakiai, le frazioni di Plokščių, Kriūkų, Lekėčių,
-Lukšių, Griškabūdžio, Barzdų, Žvirgždaičių, Sintautų, Kudirkos Naumiesčio, Slavikų, Šakių;
+nel comune distrettuale (rajono savivaldybė) di Šakiai, le frazioni (seniūnija)
+di Plokščių, Kriūkų, Lekėčių, Lukšių, Griškabūdžio, Barzdų, Žvirgždaičių,
+Sintautų, Kudirkos Naumiesčio, Slavikų, Šakių;
 
 –
 
-il comune distrettuale di Pasvalys;
+il comune distrettuale (rajono savivaldybė) di Pasvalys;
 
 –
 
-il comune distrettuale di Radviliškis;
+il comune distrettuale (rajono savivaldybė) di Vilkaviškis;
 
 –
 
-il comune distrettuale di Vilkaviškis;
+il comune distrettuale (rajono savivaldybė) di Radviliškis;
 
 –
 
@@ -518,11 +497,11 @@ il comune (savivaldybė) di Kalvarija;
 
 –
 
-il comune di Kazlų Rūda;
+il comune (savivaldybė) di Kazlų Rūda;
 
 –
 
-il comune di Marijampolė.
+il comune (savivaldybė) di Marijampolė.
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
@@ -542,41 +521,41 @@ e Bargłów Kościelny nella provincia (powiat) di Augustów;
 
 –
 
-i comuni di Choroszcz, Juchnowiec Kościelny, Suraż, Turośń Kościelna,
-Tykocin, Łapy, Poświętne, Zawady, Dobrzyniewo Duże e parte di Zabłudów
-(la parte sud-occidentale del comune delimitata dalla linea creata dalla strada
-n. 19 e prolungata dalla strada n. 685) nella provincia di Białystok;
+i comuni (gminy) di Choroszcz, Juchnowiec Kościelny, Suraż, Turośń
+Kościelna, Tykocin, Łapy, Poświętne, Zawady, Dobrzyniewo Duże e parte
+di Zabłudów (la parte sud-occidentale del comune delimitata dalla linea
+tracciata dalla strada n. 19 e prolungata dalla strada n. 685) nella provincia
+(powiat) di Białystok;
 
 –
 
-i comuni di Czyże, Hajnówka con la città di Hajnówka, Dubicze Cerkiewne,
-Kleszczele e Czeremcha nella provincia di Hajnówka;
+i comuni (gminy) di Czyże, Hajnówka con la città di Hajnówka, Dubicze
+Cerkiewne, Kleszczele e Czeremcha nella provincia (powiat) di Hajnówka;
 
 –
 
-i comuni di Grodzisk, Dziadkowice e Milejczyce nella provincia (powiat) di
-Siemiatycze;
+i comuni (gminy) di Grodzisk, Dziadkowice e Milejczyce nella provincia
+(powiat) di Siemiatycze;
 
 –
 
-i comuni di Kobylin-Borzymy, Kulesze Kościelne, Sokoły, Wysokie Mazowieckie con la città di Wysokie Mazowieckie, Nowe Piekuty, Szepietowo,
-Klukowo e Ciechanowiec nella provincia di Wysokie Mazowieckie;
+i comuni (gminy) di Kobylin-Borzymy, Kulesze Kościelne, Sokoły, Wysokie Mazowieckie con la città di Wysokie Mazowieckie, Nowe Piekuty, Szepietowo, Klukowo e Ciechanowiec nella provincia (powiat) di Wysokie Mazowieckie;
 
 –
 
-i comuni di Krasnopol e Puńsk nella provincia (powiat) di Sejny;
+i comuni (gminy) di Krasnopol e Puńsk nella provincia (powiat) di Sejny;
 
 –
 
-i comuni di Rutka-Tartak, Szypliszki, Suwałki, Raczki nella provincia (powiat) di Suwałki;
+i comuni (gminy) di Rutka-Tartak, Szypliszki, Suwałki, Raczki nella provincia (powiat) di Suwałki;
 
 –
 
-il comune di Rutki nella provincia di Zambrów;
+il comune (gminy) di Rutki nella provincia (powiat) di Zambrów;
 
 –
 
-i comuni di Suchowola e Korycin nella provincia di Sokółka;
+i comuni (gminy) di Suchowola e Korycin nella provincia (powiat) di Sokółka;
 
 –
 
@@ -584,15 +563,15 @@ la provincia (powiat) di Bielsk;
 
 –
 
-la provincia di Białystok;
+la provincia (powiat) di Białystok;
 
 –
 
-la provincia di Suwałki;
+la provincia (powiat) di Suwałki;
 
 –
 
-la provincia di Mońki.
+la provincia (powiat) di Mońki.
 
 2
 2.1
@@ -604,68 +583,7 @@ Estonia
 Le seguenti zone in Estonia:
 –
 
-la contea (maakond) di Ida-Virumaa;
-
-–
-
-la contea di Põlvamaa;
-
-–
-
-la contea di Raplamaa;
-
-–
-
-la parte del comune (vald) di Suure-Jaani situata a ovest della strada 49;
-
-–
-
-la parte del comune di Tamsalu situata a nord-est della linea ferroviaria Tallinn-Tartu;
-7
-
-916.443.107
-
-Produzione agricola
-
-–
-
-la parte del comune di Viiratsi situata a ovest della linea tracciata dalla parte
-occidentale della strada 92 fino all’incrocio con la strada 155; dalla strada
-155 fino all’incrocio con la strada 24156; dalla strada 24156 fino
-all’attraversamento del fiume Varilaske e dal fiume Varilaske fino al confine
-meridionale del comune;
-
-–
-
-il comune di Abja;
-
-–
-
-il comune di Häädemeeste;
-
-–
-
-il comune di Halliste;
-
-–
-
-il comune di Karksi;
-
-–
-
-il comune di Kõpu;
-
-–
-
-il comune di Pärsti;
-
-–
-
-il comune di Saarde;
-
-–
-
-il comune di Vändra;
+la città (linn) di Rakvere;
 
 –
 
@@ -673,7 +591,82 @@ la città (linn) di Vändra;
 
 –
 
-la città di Viljandi.
+la città (linn) di Viljandi;
+
+7
+
+916.443.107
+–
+
+la contea (maakond) di IDA-Virumaa;
+
+–
+
+la contea (maakond) di Põlvamaa;
+
+Produzione agricola
+
+–
+
+la contea (maakond) di Raplamaa;
+
+–
+
+la parte del comune (vald) di Suure-Jaani situata a ovest della strada n. 49;
+
+–
+
+la parte del comune (vald) di Tamsalu situata a nord-est della linea ferroviaria Tallinn–Tartu;
+
+–
+
+la parte del comune (vald) di Viiratsi situata a ovest della linea tracciata dalla parte occidentale della strada n. 92 fino all'incrocio con la strada n. 155;
+dalla strada n. 155 fino all'incrocio con la strad n. 24156; dalla strada n.
+24156 fino all'attraversamento del fiume Verilaske e dal fiume Verilaske fino al confine meridionale del comune (vald);
+
+–
+
+il comune (vald) di Abja;
+
+–
+
+il comune (vald) di Häädemeeste;
+
+–
+
+il comune (vald) di Halliste;
+
+–
+
+il comune (vald) di Kadrina;
+
+–
+
+il comune (vald) di Karksi;
+
+–
+
+il comune (vald) di Kõpu;
+
+–
+
+il comune (vald) di Pärsti;
+
+–
+
+il comune (vald) di Rakvere;
+
+–
+
+il comune (vald) di Saarde;
+
+–
+
+il comune (vald) di Tapa;
+
+–
+
+il comune (vald) di Vändra.
 
 2.2
 
@@ -689,19 +682,21 @@ nel comune (novads) di Krimuldas, la frazione (pagasts) di Lēdurgas;
 
 –
 
-nel comune di Limbažu, le frazioni di Skultes, Vidridžu, Limbažu e Umurgas;
+nel comune (novads) di Limbažu, le frazioni (pagasti) di Skultes, Vidridžu,
+Limbažu e Umurgas;
 
 –
 
-nel comune di Ogres, le frazioni (pagasti) di Krapes, Madlienas e Menģeles;
+nel comune (novads) di Ogres, le frazioni (pagasti) di Krapes, Madlienas e
+Menģeles;
 
 –
 
-nel comune di Priekuļu, le frazioni di Liepas e Mārsnēnu;
+nel comune (novads) di Priekuļu, le frazioni (pagasti) di Liepas e Mārsnēnu;
 
 –
 
-nel comune di Salacgrīvas, la frazione di Liepupes;
+nel comune (novads) di Salacgrīvas, la frazione di Liepupes;
 
 –
 
@@ -709,114 +704,118 @@ il comune (novads) di Aizkraukles;
 
 –
 
-il comune di Aknīstes;
+il comune (novads) di Aknīstes;
 
 –
 
-il comune di Alūksnes;
+il comune (novads) di Alūksnes;
 
 –
 
-il comune di Apes;
-
-–
-
-il comune di Baltinavas;
-
-–
-
-il comune di Balvi;
-
-–
-
-il comune di Cesvaines;
-
-–
-
-il comune di Ērgļu;
-
-–
-
-il comune di Gulbenes;
-
-–
-
-il comune di Ilūkstes;
-
-–
-
-il comune di Jaunpiebalgas;
+il comune (novads) di Apes;
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
-il comune di Jēkabpils;
+il comune (novads) di Baltinavas;
 
 –
 
-il comune di Kocēnu;
+il comune (novads) di Balvi;
 
 –
 
-il comune di Kokneses;
+il comune (novads) di Cesvaines;
 
 –
 
-il comune di Krustpils;
+il comune (novads) di Ērgļu;
 
 –
 
-il comune di Līvānu;
+il comune (novads) di Gulbenes;
 
 –
 
-il comune di Lubānas;
+il comune (novads) di Ilūkstes;
 
 –
 
-il comune di Madonas;
+il comune (novads) di Jaunpiebalgas;
 
 –
 
-il comune di Pārgaujas;
+il comune (novads) di Jēkabpils;
 
 –
 
-il comune di Pļaviņu;
+il comune (novads) di Kocēnu;
 
 –
 
-il comune di Raunas;
+il comune (novads) di Kokneses;
 
 –
 
-il comune di Rugāju;
+il comune (novads) di Krustpils;
 
 –
 
-il comune di Skrīveru;
+il comune (novads) di Līvānu;
 
 –
 
-il comune di Smiltenes;
+il comune (novads) di Lubānas;
 
 –
 
-il comune di Varakļānu;
+il comune (novads) di Madonas;
 
 –
 
-il comune di Vecpiebalgas;
+il comune (novads) di Pārgaujas;
 
 –
 
-il comune di Viļakas, la città (republikas pilsēta) di Jēkabpils;
+il comune (novads) di Pļaviņu;
 
 –
 
-la città di Valmiera.
+il comune (novads) di Raunas;
+
+–
+
+il comune (novads) di Rugāju;
+
+–
+
+il comune (novads) di Skrīveru;
+
+–
+
+il comune (novads) di Smiltenes;
+
+–
+
+il comune (novads) di Varakļānu;
+
+–
+
+il comune (novads) di Vecpiebalgas;
+
+–
+
+il comune (novads) di Viļakas;
+
+–
+
+la città (republikas pilsēta) di Jēkabpils;
+
+–
+
+la città (republikas pilsēta) di Valmiera.
 
 2.3
 
@@ -827,89 +826,52 @@ Lituania
 Le seguenti zone in Lituania:
 –
 
-nel comune distrettuale (rajono savivaldybė) di Anykščiai, le frazioni
-(seniūnija) di Andrioniškis, Anykščiai, Debeikiai, Kavarskas, Kurkliai,
-Skiemonys, Traupis, Troškūnai, Viešintos e la parte di Svėdasai situata a sud
-della strada n. 118;
+nel comune distrettuale (rajono savivaldybė) di Anykščiai, le frazioni (seniūnija) di Andrioniškis, Anykščiai, Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai e la parte di Svėdasai situata a sud della strada n.
+118;
 
 –
 
-nel comune distrettuale di Jonava, le frazioni di Šilų, Bukonių e nella frazione di Žeimių, i villaggi (kaimas) di Biliuškiai, Drobiškiai, Normainiai II,
-Normainėliai, Juškonys, Pauliukai, Mitėniškiai, Zofijauka e Naujokai;
+nel comune distrettuale (rajono savivaldybė) di Jonava, le frazioni (seniūnija) di Šilų, Bukonių e nella frazione (seniūnija) di Žeimių, i villaggi (kaimas)
 
-–
-
-nel comune distrettuale di Kaišiadorys, le frazioni di Kaišiadorių apylinkės,
-Kruonio, Nemaitonių, Paparčių, Žąslių, Žiežmarių, Žiežmarių apylinkės e la
-parte della frazione di Rumšiškių situata a sud dell’autostrada A1;
-
-–
-
-nel comune distrettuale di Kaunas, le frazioni di Akademijos, Alšėnų, Babtų,
-Batniavos, Čekiškės, Domeikavos, Ežerėlio, Garliavos, Garliavos apylinkių,
-Kačerginės, Kulautuvos, Linksmakalnio, Raudondvario, Ringaudų, Rokų,
-Samylų, Taurakiemio, Užliedžių, Vilkijos, Vilkijos apylinkių e Zapyškio;
-
-–
-
-nel comune distrettuale di Kėdainiai, le frazioni di Josvainių, Pernaravos,
-Krakių, Dotnuvos, Gudžiūnų, Surviliškio, Vilainių, Truskavos, Šėtos e
-Kėdainių miesto;
 9
 
 916.443.107
 
 Produzione agricola
 
-–
+di Biliuškiai, Drobiškiai, Normainiai II, Normainėliai, Juškonys, Pauliukai,
+Mitėniškiai, Zofijauka e Naujokai;
 
-nel comune distrettuale di Kupiškis, le frazioni di Alizava, Kupiškis, Noriūnai e Subačius;
-
-–
-
-nel comune distrettuale di Panevėžys, le frazioni di Karsakiškio, Miežiškių,
-Paįstrio, Panevėžio, Ramygalos, Raguvos, Vadoklių e Velžio;
+10
 
 –
 
-nel comune distrettuale di Šalčininkai, le frazioni di Jašiūnų, Turgelių, Akmenynės, Šalčininkų, Gerviškių, Butrimonių, Eišiškių, Poškonių, Dieveniškių;
+nel comune distrettuale (rajono savivaldybė) di Kaišiadorys, le frazioni (seniūnija) di Kaišiadorių apylinkės, Kruonio, Nemaitonių, Paparčių, Žąslių,
+Žiežmarių, Žiežmarių apylinkės e la parte della frazione (seniūnija) di
+Rumšiškių situata a sud dell'autostrada A1;
 
 –
 
-nel comune distrettuale di Varėna, le frazioni di Kaniavos, Marcinkonių,
-Merkinės;
+nel comune distrettuale (rajono savivaldybė) di Kaunas, le frazioni (seniūnija) di Akademijos, Alšėnų, Babtų, Batniavos, Čekiškės, Domeikavos,
+Ežerėlio, Garliavos, Garliavos apylinkių, Kačerginės, Kulautuvos, Linksmakalnio, Raudondvario, Ringaudų, Rokų, Samylų, Taurakiemio, Užliedžių,
+Vilkijos, Vilkijos apylinkių e Zapyškio;
 
 –
 
-il comune distrettuale di Alytus;
+nel comune distrettuale (rajono savivaldybė) di Kėdainiai, le frazioni di Josvainių, Pernaravos, Krakių, Dotnuvos, Gudžiūnų, Surviliškio, Vilainių,
+Truskavos, Šėtos e Kėdainių miesto;
 
 –
 
-il comune distrettuale di Biržai;
+nel comune distrettuale (rajono savivaldybė) di Panevėžys, le frazioni (seniūnija) di Karsakiškio, Miežiškių, Paįstrio, Panevėžio, Ramygalos, Raguvos, Vadoklių e Velžio;
 
 –
 
-il comune distrettuale di Druskininkai;
+nel comune distrettuale (rajono savivaldybė) di Šalčininkai, le frazioni (seniūnija) di Jašiūnų, Turgelių, Akmenynės, Šalčininkų, Gerviškių, Butrimonių, Eišiškių, Poškonių, Dieveniškių;
 
 –
 
-il comune distrettuale di Lazdijai;
-
-–
-
-il comune distrettuale di Prienai;
-
-–
-
-il comune distrettuale di Širvintos;
-
-–
-
-il comune distrettuale di Ukmergė;
-
-–
-
-il comune distrettuale di Vilnius;
+nel comune distrettuale (rajono savivaldybė) di Varėna, le frazioni (seniūnija) di Kaniavos, Marcinkonių, Merkinės;
 
 –
 
@@ -917,19 +879,51 @@ il comune urbano (miesto savivaldybė) di Alytus;
 
 –
 
-il comune urbano di Kaišiadorys;
+il comune urbano (miesto savivaldybė) di Kaišiadorys;
 
 –
 
-il comune urbano di Kaunas;
+il comune urbano (miesto savivaldybė) di Kaunas;
 
 –
 
-il comune urbano di Panevėžys;
+il comune urbano (miesto savivaldybė) di Panevėžys;
 
 –
 
-il comune urbano di Vilnius;
+il comune urbano (miesto savivaldybė) di Vilnius;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Alytus;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Biržai;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Druskininkai;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Lazdijai;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Prienai;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Širvintos;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Ukmergė;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Vilnius;
 
 –
 
@@ -937,43 +931,42 @@ il comune (savivaldybė) di Birštonas;
 
 –
 
-il comune di Elektrenai.
+il comune (savivaldybė) di Elektrėnai.
+
+Provvedimenti per prevenire lʼintroduzione della peste suina africana
+da taluni Stati membri dell’UE. O dellʼUSAV
 
 2.4
+
+916.443.107
 
 Polonia
 
 Le seguenti zone in Polonia:
 Nel voivodato della Podlachia:
-
-10
-
 –
 
-i comuni (gminy) di Czarna Białostocka, Supraśl, Wasilków e parte di Zabłudów (la parte sud-occidentale del comune delimitata dalla linea creata
+i comuni (gminy) di Czarna Białostocka, Supraśl, Wasilków e parte di Zabłudów (la parte nord-orientale del comune delimitata dalla linea tracciata
 dalla strada n. 19 e prolungata dalla strada n. 685) nella provincia (powiat) di
 Białystok;
 
 –
 
-i comuni di Dąbrowa Białostocka, Janów, Nowy Dwór e Sidra nella provincia di Sokółka;
+i comuni (gminy) di Dąbrowa Białostocka, Janów, Nowy Dwór e Sidra nella
+provincia (powiat) di Sokółka;
 
 –
 
-i comuni di Giby e Sejny, con la città di Sejny, nella provincia di Sejny;
-
-Provvedimenti per prevenire lʼintroduzione della peste suina africana
-da taluni Stati membri dell’UE. O dellʼUSAV
-
-916.443.107
+i comuni (gminy) di Giby e Sejny, con la città di Sejny, nella provincia (powiat) di Sejny;
 
 –
 
-i comuni di Lipsk e Płaska nella provincia di Augustów;
+i comuni (gminy) di Lipsk e Płaska nella provincia (powiat) di Augustów;
 
 –
 
-i comuni di Narew, Narewka e Białowieża nella provincia di Hajnówka.
+i comuni (gminy) di Narew, Narewka e Białowieża nella provincia (powiat)
+di Hajnówka.
 
 3
 3.1
@@ -986,147 +979,149 @@ Estonia
 Le seguenti zone in Estonia:
 –
 
-la contea (maakond) di Järvamaa;
-
-–
-
-la contea di Valgamaa;
-
-–
-
-la contea di Võrumaa;
-
-–
-
-la parte del comune (vald) di Palamuse situata a ovest della ferrovia TallinnTartu;
-
-–
-
-la parte del comune di Suure-Jaani situata a est della strada 49;
-
-–
-
-la parte del comune di Tabivere situata a ovest della ferrovia Tallinn-Tartu;
-
-–
-
-la parte del comune di Tamsalu situata a sud-ovest della linea ferroviaria
-Tallinn-Tartu;
-
-–
-
-la parte del comune di Tartu situata a ovest della ferrovia Tallinn-Tartu;
-
-–
-
-la parte del comune di Viiratsi situata a est della linea tracciata dalla parte
-occidentale della strada 92 fino all’incrocio con la strada 155; dalla strada
-155 fino all’incrocio con la strada 24156; dalla strada 24156 fino
-all’attraversamento del fiume Varilaske e dal fiume Varilaske fino al confine
-meridionale del comune;
-
-–
-
-il comune di Jõgeva;
-
-–
-
-il comune di Kolga-Jaani;
-
-–
-
-il comune di Konguta;
-
-–
-
-il comune di Kõo;
-
-–
-
-il comune di Laeva;
-
-–
-
-il comune di Nõo;
-
-–
-
-il comune di Paistu;
-
-–
-
-il comune di Pajusi;
-
-–
-
-il comune di Põltsamaa;
-
-–
-
-il comune di Puhja;
-
-–
-
-il comune di Puurmani;
-
-–
-
-il comune di Rakke;
-
-11
-
-916.443.107
-–
-
-il comune di Rannu;
-
-–
-
-il comune di Rõngu;
-
-–
-
-il comune di Saarepeedi;
-
-–
-
-il comune di Tähtvere;
-
-–
-
-il comune di Tarvastu;
-
-–
-
-il comune di Torma;
-
-–
-
-il comune di Ülenurme;
-
-–
-
-il comune di Väike-Maarja;
-
-–
-
 la città (linn) di Elva;
 
 –
 
-la città di Jõgeva;
+la città (linn) di Jõgeva;
 
 –
 
-la città di Põltsamaa;
+la città (linn) di Põltsamaa;
 
 –
 
-la città di Võhma.
+la città (linn) di Võhma;
 
-3.2
+–
+
+la contea (maakond) di Järvamaa;
+
+–
+
+la contea (maakond) di Valgamaa;
+
+–
+
+la contea (maakond) di Võrumaa;
+
+–
+
+la parte del comune (vald) di Palamuse situata a ovest della ferrovia Tallinn–
+Tartu;
+
+–
+
+la parte del comune (vald) di Suure-Jaani situata a est della strada n. 49;
+
+–
+
+la parte del comune (vald) di Tabivere situata a ovest della ferrovia Tallinn–
+Tartu;
+
+–
+
+la parte del comune (vald) di Tamsalu situata a sud-ovest della linea ferroviaria Tallinn–Tartu;
+
+–
+
+la parte del comune (vald) di Tartu situata a ovest della ferrovia Tallinn–
+Tartu;
+
+11
+
+916.443.107
 
 Produzione agricola
+
+–
+
+la parte del comune (vald) di Viiratsi situata a est della linea tracciata dalla
+parte occidentale della strada n. 92 fino all'incrocio con la strada n. 155; dalla strada n. 155 fino all'incrocio con la strada n. 24156; dalla strada n. 24156
+fino all'attraversamento del fiume Verilaske e dal fiume Verilaske fino al
+confine meridionale del comune (vald);
+
+–
+
+il comune (vald) di Jõgeva;
+
+–
+
+il comune (vald) di Kolga-Jaani;
+
+–
+
+il comune (vald) di Konguta;
+
+–
+
+il comune (vald) di Kõo;
+
+–
+
+il comune (vald) di Laeva;
+
+–
+
+il comune (vald) di Nõo;
+
+–
+
+il comune (vald) di Paistu;
+
+–
+
+il comune (vald) di Pajusi;
+
+–
+
+il comune (vald) di Põltsamaa;
+
+–
+
+il comune (vald) di Puhja;
+
+–
+
+il comune (vald) di Puurmani;
+
+–
+
+il comune (vald) di Rakke;
+
+–
+
+il comune (vald) di Rannu;
+
+–
+
+il comune (vald) di Rõngu;
+
+–
+
+il comune (vald) di Saarepeedi;
+
+–
+
+il comune (vald) di Tähtvere;
+
+–
+
+il comune (vald) di Tarvastu;
+
+–
+
+il comune (vald) di Torma;
+
+–
+
+il comune (vald) di Ülenurme;
+
+–
+
+il comune (vald) di Väike-Maarja.
+
+3.2
 
 Lettonia
 
@@ -1141,94 +1136,94 @@ Katvaru;
 
 –
 
-nel comune di Salacgrīvas, le frazioni di Ainažu and Salacgrīvas;
+nel comune (novads) di Salacgrīvas, le frazioni (pagasti) di Ainažu and Salacgrīvas;
 
 –
 
-il comune di Aglonas;
+il comune (novads) di Aglonas;
 
 –
 
-il comune di Alojas;
+il comune (novads) di Alojas;
 
 –
 
-il comune di Beverīinas;
-
-–
-
-il comune di Burtnieku;
-
-–
-
-il comune di Ciblas;
-
-–
-
-il comune di Dagdas;
-
-–
-
-il comune di Daugavpils;
-
-–
-
-il comune di Kārsavas;
-
-–
-
-il comune di Krāslavas;
-
-–
-
-il comune di Ludzas;
-
-–
-
-il comune di Mazsalacas;
-
-–
-
-il comune di Naukšēnu;
-
-–
-
-il comune di Preiļu;
-
-–
-
-il comune di Rēzeknes;
-
-–
-
-il comune di Riebiņu;
-
-–
-
-il comune di Rūjienas;
+il comune (novads) di Beverīinas;
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
 
 –
 
-il comune di Strenču;
+il comune (novads) di Burtnieku;
 
 –
 
-il comune di Valkas;
+il comune (novads) di Ciblas;
 
 –
 
-il comune di Vārkavas;
+il comune (novads) di Dagdas;
 
 –
 
-il comune di Viļānu;
+il comune (novads) di Daugavpils;
 
 –
 
-il comune di Zilupes;
+il comune (novads) di Kārsavas;
+
+–
+
+il comune (novads) di Krāslavas;
+
+–
+
+il comune (novads) di Ludzas;
+
+–
+
+il comune (novads) di Mazsalacas;
+
+–
+
+il comune (novads) di Naukšēnu;
+
+–
+
+il comune (novads) di Preiļu;
+
+–
+
+il comune (novads) di Rēzeknes;
+
+–
+
+il comune (novads) di Riebiņu;
+
+–
+
+il comune (novads) di Rūjienas;
+
+–
+
+il comune (novads) di Strenču;
+
+–
+
+il comune (novads) di Valkas;
+
+–
+
+il comune (novads) di Vārkavas;
+
+–
+
+il comune (novads) di Viļānu;
+
+–
+
+il comune (novads) di Zilupes;
 
 –
 
@@ -1236,7 +1231,7 @@ la città (republikas pilsēta) di Daugavpils;
 
 –
 
-la città di Rēzekne.
+la città (republikas pilsēta) di Rēzekne.
 
 3.3
 
@@ -1247,86 +1242,84 @@ Lituania
 Le seguenti zone in Lituania:
 –
 
-nel comune distrettuale (rajono savivaldybe) di Anykščiai, la parte del
-comune (seniūnija) di Svėdasai situata a nord della strada n. 118;
+nel comune distrettuale (rajono savivaldybė) di Anykščiai, la frazione (seniūnija) di Viešintos e la parte della frazione di Svėdasai situata a nord della
+strada n. 118;
 
 –
 
-nel comune distrettuale di Jonava le frazioni di Upninkų, Ruklos, Dumsių,
-Užusalių, Kulvos e, nella frazione di Žeimiai, i villaggi (kaimas) di Akliai,
-Akmeniai, Barsukinė, Blauzdžiai, Gireliai, Jagėlava, Juljanava, Kuigaliai,
-Liepkalniai, Martyniškiai, Milašiškiai, Mimaliai, Naujasodis, Normainiai I,
-Paduobiai, Palankesiai, Pamelnytėlė, Pėdžiai, Skrynės, Svalkeniai, Terespolis, Varpėnai, Žeimių gst., Žieveliškiai e Žeimių miestelis;
+nel comune distrettuale (rajono savivaldybė) di Jonava le frazioni (seniūnija)
+di Upninkų, Ruklos, Dumsių, Užusalių, Kulvos e, nella frazione (seniūnija)
+di Žeimiai, i villaggi (kaimas) di Akliai, Akmeniai, Barsukinė, Blauzdžiai,
+Gireliai, Jagėlava, Juljanava, Kuigaliai, Liepkalniai, Martyniškiai, Milašiškiai, Mimaliai, Naujasodis, Normainiai I, Paduobiai, Palankesiai, Pamelnytėlė, Pėdžiai, Skrynės, Svalkeniai, Terespolis, Varpėnai, Žeimių gst.,
+Žieveliškiai e Žeimių miestelis;
 
 –
 
-nel comune distrettuale di Kaišiadorys, le frazioni di Palomenės, Pravieniškių e la parte della frazione di Rumšiškių situata a nord dell’autostrada
-A1;
-
-–
-
-nel comune distrettuale di Kaunas, le frazioni di Vandžiogalos, Lapių,
-Karmėlavos e Neveronių;
-
-–
-
-nel comune distrettuale di Kėdainiai, la frazione di Pelėdnagių;
-
-–
-
-nel comune distrettuale di Kupiškis, le frazioni di Šimonys e Skapiškis;
-
-–
-
-nel comune distrettuale di Šalčininkai, le frazioni di Baltosios Vokės,
-Pabarės, Dainavos, Kalesninkų;
-
-–
-
-nel comune distrettuale di Varėna, le frazioni (seniūnija) di Valkininkų, Jakėnų, Matuizų, Varėnos, Vydenių;
-
-–
-
-il comune distrettuale di Ignalina;
-
-–
-
-il comune distrettuale di Moletai;
-
-–
-
-il comune distrettuale di Rokiškis;
-
-–
-
-il comune distrettuale di Švencionys;
-
-–
-
-il comune distrettuale di Trakai;
-
-–
-
-il comune distrettuale di Utena;
-
-–
-
-il comune distrettuale di Zarasai;
-
+nel comune distrettuale (rajono savivaldybė) di Kaišiadorys, le frazioni (seniūnija) di Palomenės, Pravieniškių e la parte della frazione (seniūnija) di
+Rumšiškių situata a nord dell'autostrada A1;
 13
 
 916.443.107
+
+Produzione agricola
+
+–
+
+nel comune distrettuale (rajono savivaldybė) di Kaunas, le frazioni (seniūnija) di Vandžiogalos, Lapių, Karmėlavos e Neveronių;
+
+–
+
+nel comune distrettuale (rajono savivaldybė) di Kėdainiai, la frazione (seniūnija) di Pelėdnagių;
+
+–
+
+nel comune distrettuale (rajono savivaldybė) di Šalčininkai, le frazioni (seniūnija) di Baltosios Vokės, Pabarės, Dainavos, Kalesninkų;
+
+–
+
+nel comune distrettuale (rajono savivaldybė) di Varėna, le frazioni (seniūnija) di Valkininkų, Jakėnų, Matuizų, Varėnos, Vydenių;
+
 –
 
 il comune urbano (miesto savivaldybė) di Jonava;
 
 –
 
+il comune distrettuale (rajono savivaldybė) di Ignalina;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Kupiškis;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Moletai;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Rokiškis;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Švencionys;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Trakai;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Utena;
+
+–
+
+il comune distrettuale (rajono savivaldybė) di Zarasai;
+
+–
+
 il comune (savivaldybe) di Visaginas.
 
 3.4
-
-Produzione agricola
 
 Polonia
 
@@ -1341,7 +1334,7 @@ i comuni (gminy) di Gródek e Michałowo nella provincia (powiat) di Białystok;
 
 –
 
-i comuni di Krynki, Kuźnica, Sokółka e Szudziałowo nella provincia di Sokółka.
+i comuni (gminy) di Krynki, Kuźnica, Sokółka e Szudziałowo nella provincia (powiat) di Sokółka.
 
 Rischio riconducibile alle aziende suinicole infette dal virus della
 peste suina africana e alla popolazione di suini selvatici infetta da
