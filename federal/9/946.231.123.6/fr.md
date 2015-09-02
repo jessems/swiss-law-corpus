@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Ordonnance du 14 mars 2014 instituant des mesures à l'encontre de la République centrafricaine"
 lang: "fr"
-version: "2015-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20150121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20150121-fr-pdf-a.pdf"
+version: "2015-09-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20150903/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20150903-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ République centrafricaine
 
 946.231.123.6
 
-du 14 mars 2014 (Etat le 21 janvier 2015)
+du 14 mars 2014 (Etat le 3 septembre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -29,8 +29,8 @@ Mesures de coercition
 
 Art. 1
 
-Interdiction de fournir des biens d’équipement militaires et
-du matériel connexe
+Interdiction de fournir des biens d’équipement militaires et du
+matériel connexe
 
 1 La vente, la fourniture, l’exportation et le transit de biens d’équipement militaires
 de toute sorte, y compris les armes et les munitions, les véhicules et les équipements
@@ -280,16 +280,15 @@ Mesures à l’encontre de la République centrafricaine. O
 Annexe6
 (art. 2, al. 1, let. a, et 4, al. 1)
 
-Personnes physiques visées par les sanctions financières et
-par l’interdiction d’entrée et de transit, et entreprises et entités
-visées par les sanctions financières
+Personnes physiques visées par les sanctions financières et par
+l’interdiction d’entrée et de transit, et entreprises et entités visées
+par les sanctions financières
 
 6
 
-Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 707 1211 4421 4691,
-2015 375).
-Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+Cette annexe n’est pas publiée au RO (RO 2014 707 1211 4421 4691, 2015 375 3117).
+Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos
 
 5
 
