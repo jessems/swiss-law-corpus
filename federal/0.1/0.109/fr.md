@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2014-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20140909/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20140909-fr-pdf-a.pdf"
+version: "2015-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20150904/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20150904-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 20131
 Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(Etat le 9 septembre 2014)
+(Etat le 4 septembre 2015)
 
 Les Etats Parties à la présente Convention,
 a)
@@ -336,7 +336,8 @@ f)
 entreprendre ou encourager la recherche et le développement de biens, services, équipements et installations de conception universelle, selon la définition qui en est donnée à l’art. 2 de la présente Convention, qui devraient
 nécessiter le minimum possible d’adaptation et de frais pour répondre aux
 besoins spécifiques des personnes handicapées, encourager l’offre et l’utilisation de ces biens, services, équipements et installations et encourager
-l’incorporation de la conception universelle dans le développement des normes et directives;
+l’incorporation de la conception universelle dans le développement des
+normes et directives;
 
 g)
 
@@ -355,7 +356,8 @@ h)
 
 fournir aux personnes handicapées des informations accessibles concernant
 les aides à la mobilité, les appareils et accessoires et les technologies
-d’assistance, y compris les nouvelles technologies, ainsi que les autres formes d’assistance, services d’accompagnement et équipements;
+d’assistance, y compris les nouvelles technologies, ainsi que les autres
+formes d’assistance, services d’accompagnement et équipements;
 
 i)
 
@@ -378,8 +380,7 @@ enfants handicapés, par l’intermédiaire des organisations qui les représent
 figurer dans la législation d’un Etat Partie ou dans le droit international en vigueur
 pour cet Etat. Il ne peut être admis aucune restriction ou dérogation aux droits de
 l’homme et aux libertés fondamentales reconnus ou en vigueur dans un Etat Partie à
-la présente Convention en vertu de lois, de conventions, de règlements ou de coutumes, sous prétexte que la présente Convention ne reconnaît pas ces droits et libertés
-ou les reconnaît à un moindre degré.
+la présente Convention en vertu de lois, de conventions, de règlements ou de coutumes, sous prétexte que la présente Convention ne reconnaît pas ces droits et libertés ou les reconnaît à un moindre degré.
 5. Les dispositions de la présente Convention s’appliquent, sans limitation ni exception aucune, à toutes les unités constitutives des Etats fédératifs.
 Art. 5
 
@@ -552,7 +553,8 @@ technologies de l’information et de la communication, y compris l’internet;
 
 h)
 
-promouvoir l’étude, la mise au point, la production et la diffusion de systèmes et technologies de l’information et de la communication à un stade précoce, de façon à en assurer l’accessibilité à un coût minimal.
+promouvoir l’étude, la mise au point, la production et la diffusion de systèmes et technologies de l’information et de la communication à un stade
+précoce, de façon à en assurer l’accessibilité à un coût minimal.
 
 Art. 10
 
@@ -635,8 +637,7 @@ liberté.
 2. Les Etats Parties veillent à ce que les personnes handicapées, si elles sont privées
 de leur liberté à l’issue d’une quelconque procédure, aient droit, sur la base de
 l’égalité avec les autres, aux garanties prévues par le droit international des droits de
-l’homme et soient traitées conformément aux buts et principes de la présente
-Convention, y compris en bénéficiant d’aménagements raisonnables.
+l’homme et soient traitées conformément aux buts et principes de la présente Convention, y compris en bénéficiant d’aménagements raisonnables.
 Art. 15
 
 Droit de ne pas être soumis à la torture ni à des peines ou traitements
@@ -853,8 +854,7 @@ de l’égalité avec les autres, et veillent à ce que:
 a)
 
 soit reconnu à toutes les personnes handicapées, à partir de l’âge nubile, le
-droit de se marier et de fonder une famille sur la base du libre et plein
-consentement des futurs époux;
+droit de se marier et de fonder une famille sur la base du libre et plein consentement des futurs époux;
 
 b)
 
@@ -1027,7 +1027,8 @@ handicapées;
 e)
 
 interdisent dans le secteur des assurances la discrimination à l’encontre des
-personnes handicapées, qui doivent pouvoir obtenir à des conditions équitables et raisonnables une assurance maladie et, dans les pays où elle est autorisée par le droit national, une assurance-vie;
+personnes handicapées, qui doivent pouvoir obtenir à des conditions équitables et raisonnables une assurance maladie et, dans les pays où elle est
+autorisée par le droit national, une assurance-vie;
 
 f)
 
@@ -1072,14 +1073,14 @@ Travail et emploi
 1. Les Etats Parties reconnaissent aux personnes handicapées, sur la base de
 l’égalité avec les autres, le droit au travail, notamment à la possibilité de gagner leur
 vie en accomplissant un travail librement choisi ou accepté sur un marché du travail
-et dans un milieu de travail ouverts, favorisant l’inclusion et accessibles aux personnes handicapées. Ils garantissent et favorisent l’exercice du droit au travail, y compris pour ceux qui ont acquis un handicap en cours d’emploi, en prenant des mesures
-appropriées, y compris des mesures législatives, pour notamment:
+et dans un milieu de travail ouverts, favorisant l’inclusion et accessibles aux personnes handicapées. Ils garantissent et favorisent l’exercice du droit au travail, y
+compris pour ceux qui ont acquis un handicap en cours d’emploi, en prenant des
+mesures appropriées, y compris des mesures législatives, pour notamment:
 a)
 
 interdire la discrimination fondée sur le handicap dans tout ce qui a trait à
 l’emploi sous toutes ses formes, notamment les conditions de recrutement,
-d’embauche et d’emploi, le maintien dans l’emploi, l’avancement et les
-conditions de sécurité et d’hygiène au travail;
+d’embauche et d’emploi, le maintien dans l’emploi, l’avancement et les conditions de sécurité et d’hygiène au travail;
 
 b)
 
@@ -1157,7 +1158,8 @@ droit, y compris des mesures destinées à:
 
 a)
 
-assurer aux personnes handicapées l’égalité d’accès aux services d’eau salubre et leur assurer l’accès à des services, appareils et accessoires et autres aides répondant aux besoins créés par leur handicap qui soient appropriés et
+assurer aux personnes handicapées l’égalité d’accès aux services d’eau salubre et leur assurer l’accès à des services, appareils et accessoires et autres
+aides répondant aux besoins créés par leur handicap qui soient appropriés et
 abordables;
 
 b)
@@ -1353,8 +1355,8 @@ apporter, s’il y a lieu, une assistance technique et une aide économique, y
 compris en facilitant l’acquisition et la mise en commun de technologies
 d’accès et d’assistance et en opérant des transferts de technologie.
 
-2. Les dispositions du présent article sont sans préjudice de l’obligation dans laquelle se trouve chaque Etat Partie de s’acquitter des obligations qui lui incombent en
-vertu de la présente Convention.
+2. Les dispositions du présent article sont sans préjudice de l’obligation dans laquelle se trouve chaque Etat Partie de s’acquitter des obligations qui lui incombent
+en vertu de la présente Convention.
 
 21
 
@@ -1655,7 +1657,7 @@ En foi de quoi les plénipotentiaires soussignés, dûment habilités par leurs 
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 9 septembre 20149
+Champ d’application le 4 septembre 20159
 Etats parties
 
 Ratification
@@ -1700,7 +1702,6 @@ Corée (Sud)*
 Costa Rica
 Côte d’Ivoire
 Croatie
-Cuba
 
 18 septembre
 30 novembre
@@ -1741,7 +1742,6 @@ Cuba
 1er octobre
 10 janvier
 15 août
-6 septembre
 
 9
 
@@ -1788,7 +1788,6 @@ Entrée en vigueur
 2008
 2014
 2007
-2007
 
 18 octobre
 3 mai
@@ -1829,7 +1828,6 @@ Entrée en vigueur
 31 octobre
 9 février
 3 mai
-3 mai
 
 2012
 2008
@@ -1870,10 +1868,10 @@ Entrée en vigueur
 2008
 2014
 2008
-2008
 
-RO 2014 1119 3269. Une version du champ d’application mise à jour est publiée sur le
-site web du DFAE (www.dfae.admin.ch/traites).
+RO 2014 1119 3269, 2015 3763.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.109
 
@@ -1884,11 +1882,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Cuba
 Danemark
 Djibouti
 Dominique
 Egypte*
-El Salvador*
+El Salvador
 Emirats arabes unis
 Equateur
 Espagne**
@@ -1896,6 +1895,7 @@ Estonie*
 Ethiopie
 France* **
 Gabon
+Gambie
 Ghana
 Grèce*
 Grenade
@@ -1908,6 +1908,7 @@ Haïti
 Honduras
 Hongrie**
 Iles Cook
+Iles Marshall
 Inde
 Indonésie
 Iran*
@@ -1917,6 +1918,7 @@ Italie
 Jamaïque
 Japon*
 Jordanie
+Kazakhstan
 Kenya
 Kiribati
 Koweït*
@@ -1925,11 +1927,8 @@ Lesotho
 Lettonie**
 Libéria
 Lituanie*
-Luxembourg
-Macédoine
-Malaisie*
-Malawi
 
+6 septembre
 24 juillet
 18 juin
 1er octobre
@@ -1942,6 +1941,7 @@ Malawi
 7 juillet
 18 février
 1er octobre
+6 juillet
 31 juillet
 31 mai
 27 août
@@ -1954,6 +1954,7 @@ Malawi
 14 avril
 20 juillet
 8 mai
+17 mars
 1er octobre
 30 novembre
 23 octobre
@@ -1963,6 +1964,7 @@ Malawi
 30 mars
 20 janvier
 31 mars
+21 avril
 19 mai
 27 septembre
 22 août
@@ -1971,13 +1973,10 @@ Malawi
 1er mars
 26 juillet
 18 août
-26 septembre
-29 décembre
-19 juillet
-27 août
 
 Entrée en vigueur
 
+2007
 2009
 2012 A
 2012
@@ -1990,6 +1989,7 @@ Entrée en vigueur
 2010
 2010
 2007
+2015 A
 2012
 2012
 2014
@@ -2002,6 +2002,7 @@ Entrée en vigueur
 2008
 2007
 2009 A
+2015 A
 2007
 2011
 2009 A
@@ -2011,6 +2012,7 @@ Entrée en vigueur
 2007
 2014
 2008
+2015
 2008
 2013 A
 2013 A
@@ -2019,11 +2021,8 @@ Entrée en vigueur
 2010
 2012
 2010
-2011
-2011
-2010
-2009
 
+3 mai
 23 août
 18 juillet
 31 octobre
@@ -2036,6 +2035,7 @@ Entrée en vigueur
 6 août
 20 mars
 3 mai
+5 août
 30 août
 30 juin
 26 septembre
@@ -2048,6 +2048,7 @@ Entrée en vigueur
 14 mai
 3 mai
 7 juin
+16 avril
 3 mai
 30 décembre
 22 novembre
@@ -2057,6 +2058,7 @@ Entrée en vigueur
 3 mai
 19 février
 3 mai
+21 mai
 18 juin
 27 octobre
 21 septembre
@@ -2065,11 +2067,8 @@ Entrée en vigueur
 31 mars
 25 août
 17 septembre
-26 octobre
-28 janvier
-18 août
-26 septembre
 
+2008
 2009
 2012
 2012
@@ -2082,6 +2081,7 @@ Entrée en vigueur
 2010
 2010
 2008
+2015
 2012
 2012
 2014
@@ -2094,6 +2094,7 @@ Entrée en vigueur
 2008
 2008
 2009
+2015
 2008
 2011
 2009
@@ -2103,6 +2104,7 @@ Entrée en vigueur
 2008
 2014
 2008
+2015
 2008
 2013
 2013
@@ -2111,10 +2113,6 @@ Entrée en vigueur
 2010
 2012
 2010
-2011
-2012
-2010
-2009
 29
 
 0.109
@@ -2126,6 +2124,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Luxembourg
+Macédoine
+Madagascar
+Malaisie*
+Malawi
 Maldives
 Mali
 Malte*
@@ -2166,12 +2169,12 @@ Royaume-Uni*
 Russie
 Rwanda
 Saint-Marin
-Saint-Vincent-et-les Grenadines
-Serbie
-Seychelles
-Sierra Leone
-Singapour*
 
+26 septembre
+29 décembre
+12 juin
+19 juillet
+27 août
 5 avril
 7 avril
 10 octobre
@@ -2212,16 +2215,16 @@ Singapour*
 25 septembre
 15 décembre
 22 février
-29 octobre
-31 juillet
-2 octobre
-4 octobre
-18 juillet
 
 30
 
 Entrée en vigueur
 
+2011
+2011
+2015
+2010
+2009
 2010
 2008
 2012
@@ -2262,12 +2265,12 @@ Entrée en vigueur
 2012
 2008 A
 2008
-2010 A
-2009
-2009
-2010
-2013
 
+26 octobre
+28 janvier
+12 juillet
+18 août
+26 septembre
 5 mai
 7 mai
 9 novembre
@@ -2308,12 +2311,12 @@ Entrée en vigueur
 25 octobre
 14 janvier
 3 mai
-28 novembre
-30 août
-1er novembre
-3 novembre
-17 août
 
+2011
+2012
+2015
+2010
+2009
 2010
 2008
 2012
@@ -2354,11 +2357,6 @@ Entrée en vigueur
 2012
 2009
 2008
-2010
-2009
-2009
-2010
-2013
 
 0.109
 
@@ -2369,6 +2367,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Saint-Vincent-et-les Grenadines
+Serbie
+Seychelles
+Sierra Leone
+Singapour*
 Slovaquie* **
 Slovénie
 Soudan
@@ -2378,8 +2381,9 @@ Swaziland
 Syrie*
 Sénégal
 Tanzanie
-Thaïlande*
+Thaïlande
 Togo
+Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
@@ -2389,10 +2393,16 @@ Union européenne*
 Uruguay
 Vanuatu
 Venezuela*
+Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+29 octobre
+31 juillet
+2 octobre
+4 octobre
+18 juillet
 26 mai
 24 avril
 24 avril
@@ -2404,6 +2414,7 @@ Zimbabwe
 10 novembre
 29 juillet
 1er mars
+25 juin
 2 avril
 4 septembre
 28 septembre
@@ -2413,17 +2424,18 @@ Zimbabwe
 11 février
 23 octobre
 24 septembre
+5 février
 26 mars
 1er février
 23 septembre
 
-*
-**
-
-a
-
 Entrée en vigueur
 
+2010 A
+2009
+2009
+2010
+2013
 2010
 2008
 2009
@@ -2435,6 +2447,7 @@ Entrée en vigueur
 2009
 2008
 2011
+2015
 2008
 2008 A
 2009
@@ -2444,10 +2457,16 @@ Entrée en vigueur
 2009
 2008
 2013 A
+2015
 2009
 2010
 2013 A
 
+28 novembre
+30 août
+1er novembre
+3 novembre
+17 août
 25 juin
 24 mai
 24 mai
@@ -2459,6 +2478,7 @@ Entrée en vigueur
 10 décembre
 28 août
 31 mars
+25 juillet
 3 mai
 4 octobre
 28 octobre
@@ -2468,10 +2488,16 @@ Entrée en vigueur
 13 mars
 22 novembre
 24 octobre
+7 mars
 25 avril
 3 mars
 23 octobre
 
+2010
+2009
+2009
+2010
+2013
 2010
 2008
 2009
@@ -2483,6 +2509,7 @@ Entrée en vigueur
 2009
 2008
 2011
+2015
 2008
 2008
 2009
@@ -2492,17 +2519,23 @@ Entrée en vigueur
 2009
 2008
 2013
+2015
 2009
 2010
 2013
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de
-celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse
-du site Internet des Nations Unies : http://treaties.un.org ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-La Convention ne s’applique pas aux Tokélaou.
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de celles
+de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
+Internet des Nations Unies : http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La Convention ne s’applique pas aux Tokélaou.
+
+31
+
+0.109
+
+Droits de l’homme et libertés fondamentales
 
 Objections
 Suisse
@@ -2513,13 +2546,6 @@ signature et confirmée lors de la ratification:
 «Le Conseil fédéral suisse a examiné la réserve formulée par le Gouvernement de la
 République d’El Salvador lors de la ratification de la Convention relative aux droits
 des personnes handicapées.
-
-31
-
-0.109
-
-Droits de l’homme et libertés fondamentales
-
 Le Conseil fédéral suisse estime que la réserve émise donne prééminence à la Constitution de la République d’El Salvador sur la Convention. Le Conseil fédéral suisse
 est d’avis que ladite réserve ne précise pas clairement la portée de la dérogation. En
 conséquence la réserve est incompatible avec l’objet et le but de la Convention et
@@ -2549,6 +2575,13 @@ En conséquence, la réserve est incompatible avec l’objet et le but de la Con
 et dès lors inadmissible conformément à l’art. 46, par. 1, de la Convention.
 II est dans l’intérêt commun des Etats que les instruments auxquels ils ont choisi de
 devenir parties soient respectés dans leur objet et dans leur but par toutes les parties
+
+32
+
+Droits des personnes handicapées. Conv.
+
+0.109
+
 et que les Etats soient prêts à modifier leur législation pour s’acquitter de leurs
 obligations conventionnelles.
 Le Conseil fédéral suisse fait objection à la réserve de la République islamique
@@ -2558,13 +2591,7 @@ dans son intégralité, entre la République islamique d’Iran et la Suisse.»
 «Le Conseil fédéral suisse a examiné la réserve formulée par le Gouvernement de la
 Malaisie lors de la ratification de la Convention sur les droits des personnes handicapées.
 Le Conseil fédéral suisse considère que la réserve spécifique relative à l’art. 15
-touche à une garantie juridique fondamentale dont bénéficient les personnes handi32
-
-Droits des personnes handicapées. Conv.
-
-0.109
-
-capées. En conséquence la réserve à l’art. 15 est incompatible avec l’objet et le but
+touche à une garantie juridique fondamentale dont bénéficient les personnes handicapées. En conséquence la réserve à l’art. 15 est incompatible avec l’objet et le but
 de la Convention et dès lors inadmissible conformément à l’art. 46, par. 1, de la
 Convention.
 II est dans l’intérêt commun des Etats que les instruments auxquels ils ont choisi de
