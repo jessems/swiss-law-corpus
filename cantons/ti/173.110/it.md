@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/107005/it"
+version: "2015-09-04"
+source: "https://www.lexfind.ch/tolv/107007/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -397,11 +397,20 @@ e 48 LORD devono essere comunicati tempestivamente al proprio funzionario dirige
 direttore dell’istituto scolastico.
 B. In particolare
 I. Affari sindacali
+2
+1Per gli impiegati i congedi per affari o per formazione sindacale riconosciuti sono
 Art. 33
-I congedi per affari o per formazione sindacale riconosciuti sono concessi nel seguente
-modo:
+concessi nel seguente modo:
 a) per i membri di comitato fino a 12 giorni all’anno;
-b) per gli altri affiliati fino a 5 giorni all’anno.
+b) per gli affiliati ordinari fino a 5 giorni all’anno.
+2Per i docenti i congedi per affari o per formazione sindacale riconosciuti sono concessi nel
+seguente modo:
+a) per i membri di comitato: fino a 12 giorni all’anno se non vi è cumulo dei giorni di congedo. Se
+vi è cumulo dei giorni di congedo, fino ad un massimo del 20% di un’unità a tempo pieno
+attribuibile annualmente ad una persona per sindacato; la percentuale viene stabilita in base
+al numero di affiliati docenti cantonali e comunali attivi il 1° marzo dell’anno che precede
+l’anno scolastico per il quale è chiesto il congedo.
+b) per gli affiliati ordinari fino a 2 giorni all’anno.
 II. Volontariato o volontariato svolto nelle colonie
 Art. 34
 Per volontariato sociale s’intende:
@@ -438,7 +447,12 @@ Gratifica per anzianità di servizio
 1Per gli impiegati e i docenti la gratifica corrisponde a un mese di congedo pagato ed è
 Art. 38
 pari a 20 giorni lavorativi.
+2
+
+Art. modificato dal R 2.9.2015; in vigore dal 4.9.2015 - BU 2015, 454.
+
 2Il diritto alla gratifica è ridotto proporzionalmente al grado d’occupazione del giorno in cui matura
+
 il diritto.
 3Per gli impiegati la gratifica deve essere consumata entro i quattro anni successivi all’anno in cui
 è maturata.
@@ -447,9 +461,7 @@ una settimana ed è da consumare entro i 5 anni successivi.
 5La decisione relativa alla concessione del congedo pagato compete ai servizi centrali.
 6Per gli impiegati la data e la durata della gratifica devono essere preventivamente autorizzate dal
 funzionario dirigente tenuto conto delle esigenze di servizio e dei desideri dell’interessato.
-
 7La gratifica per anzianità di servizio non può essere compensata in denaro riservati i casi di
-
 cessazione del rapporto d’impiego ove, per esigenze di servizio e senza colpa del dipendente, il
 diritto maturato e non ancora estinto, non ha potuto essere goduto.
 Congedi non pagati per aggiornamento
@@ -500,7 +512,9 @@ Congedo per dipendenti occupati a turni
 1I dipendenti occupati a turni hanno diritto almeno a 102 giorni di congedo all’anno
 Art. 44
 comprese le festività previste dall’art. 46 cpv. 3 LORD.
+
 2Le singole unità amministrative regolano, in modo autonomo, la compensazione dei congedi
+
 annuali, ritenuto che il dipendente goda di regola 8,5 giorni effettivi di congedo al mese equamente
 ripartiti.
 3Il dipendente che entra o che lascia il servizio nel corso dell’anno, ha diritto a un numero di giorni
@@ -508,7 +522,6 @@ di congedo annuale proporzionale alla durata del servizio prestato.
 4Il diritto ai congedi si estingue il 31 agosto dell’anno successivo.
 5I congedi sono ridotti in proporzione di un giorno ogni quattro di assenza.
 Recupero del lavoro straordinario
-
 1Il diritto al ricupero del lavoro straordinario per gli impiegati è riconosciuto dal
 Art. 45
 funzionario dirigente e comunicato dallo stesso ai servizi centrali, al più tardi entro 30 giorni dalla
@@ -516,7 +529,6 @@ prestazione che lo ha originato. Trascorso questo termine il diritto al ricupero
 2Il diritto al recupero decade dopo sei mesi dall’evento che lo ha originato.
 3Restano riservate le possibilità di pagamento delle ore di lavoro straordinario alle condizioni di cui
 agli articoli 71 cpv. 3 LORD e 17 LStip.
-
 Inchiesta disciplinare
 a) procedura
 1Le informazioni preliminari in materia disciplinare sono raccolte dal funzionario
@@ -561,7 +573,9 @@ Commissione conciliativa
 1La commissione è composta da cinque membri, due designati dal Consiglio di Stato,
 Art. 49
 due designati dalle Associazioni del personale e da un presidente designato di comune accordo.
+
 2La commissione resta in carica quattro anni. La sua elezione avviene entro il 31 dicembre
+
 dell’anno in cui è eletto il Consiglio di Stato e con effetto a contare dal 1° gennaio dell’anno
 successivo.
 3Il presidente è tenuto a indire entro un termine di 15 giorni, a decorrere dalla prospettazione di
@@ -570,7 +584,6 @@ hanno raggiunto un accordo.
 4In caso di mancata conciliazione il verbale d’udienza consegnato immediatamente alle parti vale
 quale formale comunicazione.
 Durata e calcolo del diritto allo stipendio
-
 1Il diritto allo stipendio e a eventuali indennità decorre dal giorno dell’entrata in funzione
 Art. 50
 e non dalla nomina o dal conferimento dell’incarico. I giorni festivi e i sabati all’inizio del mese
@@ -588,7 +601,6 @@ giorni di vacanza x 1.4 x stipendio mensile
 6Per i docenti le riduzioni di stipendio sono calcolate nel seguente modo:
 giorni di assenza x stipendio mensile lordo
 giorni dell’anno scolastico/12
-
 Conversione della tredicesima mensilità
 in tempo libero
 1L’impiegato può richiedere la conversione della tredicesima mensilità in un congedo
@@ -624,6 +636,7 @@ si applica l’art. 7 cpv. 3 della LStip.
 2Alle docenti e ai docenti di scuola elementare, speciale e media per l’assistenza alla refezione
 degli allievi è riconosciuto, oltre al pasto gratuito, un supplemento di stipendio di fr. 16.– per 1 ora
 effettiva di assistenza.
+
 Modalità di pagamento dello stipendio
 Art. 55
 Lo stipendio viene accreditato su di un conto corrente personale postale o bancario in
@@ -634,7 +647,6 @@ Art. 56
 del diritto di regresso segnatamente tramite l’immediata notifica all’Ufficio degli stipendi e delle
 assicurazioni dell’evento e dei fatti rilevanti quali il terzo responsabile e le circostanze
 dell’infortunio, il corretto adempimento degli obblighi di informazione nei confronti delle
-
 assicurazioni, il rifiuto di sottoscrivere transazioni di risarcimento senza il preventivo consenso
 scritto dell’Ufficio degli stipendi e delle assicurazioni e, se richiesto, la cessione dei propri diritti allo
 Stato fino a concorrenza dello stipendio ricevuto.
@@ -686,7 +698,9 @@ Art. 60
 sostituzione.
 2Per periodi superiori, la sostituzione può essere concessa dalla Sezione delle risorse umane su
 richiesta motivata e preavvisata dal rispettivo Direttore di Divisione e dei segretari generali.
+
 3Deroghe al cpv. 1 sono decise di volta in volta dalla Sezione delle risorse umane, sentito il
+
 rispettivo Direttore di divisione e dei segretari generali.
 Supplenze
 a) in generale
@@ -696,10 +710,8 @@ previste dalla propria funzione.
 2La supplenza degli impiegati è subordinata all’autorizzazione della Sezione delle risorse umane e
 l’indennità è concessa agli impiegati, a contare dal primo giorno, per supplenze effettive di durata
 superiore a 3 mesi.
-
 3Una funzione può essere supplita anche da più impiegati.
 4L’indennità per supplenza non è assicurabile ai fini della previdenza professionale e non crea
-
 diritti acquisiti.
 5Il conferimento dell’indennità di supplenza esclude la sostituzione del supplito e del supplente con
 personale ausiliario.
@@ -751,7 +763,10 @@ nella classe della nuova funzione con gli aumenti maturati maggiorati dell’ind
 calcolata come differenziale fra i massimi delle due classi. L’indennità d’uscita viene corrisposta
 giusta l’art. 18 LStip (indennità unica per dipendenti fino al 49° anno d’età; indennità ricorrente per
 i dipendenti dal 50° al 59° anno d’età compreso).
-3In caso di trasferimento a una funzione inferiore in seguito a incapacità, inadempienze e
+
+3In
+
+caso di trasferimento a una funzione inferiore in seguito a incapacità, inadempienze e
 mancanza di produttività, situazioni conflittuali, il titolare viene inserito nella classe della nuova
 funzione con gli aumenti maturati.
 Protezione giuridica
@@ -761,9 +776,7 @@ di atti o omissioni legati allo svolgimento delle proprie funzioni, lo Stato pu�
 concorrenza massima di fr. 20’000.- per singolo caso, la copertura delle spese necessarie per la
 difesa del dipendente. Questa disposizione si applica anche in caso di querela penale sporta da
 un pubblico dipendente per danni subiti nell’esercizio della sua funzione.
-
 2La prestazione di cui al cpv. 1 è sempre subordinata all’assenza di possibilità di copertura di tali
-
 spese da parte di terzi privati o assicurazioni, e in particolare dell’assicurazione RC dello Stato o
 della protezione giuridica privata; essa non è cedibile.
 3Le spese di cui al cpv. 1 vengono rimborsate integralmente al momento in cui sono cresciuti in
