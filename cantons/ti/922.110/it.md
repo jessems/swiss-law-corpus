@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.110"
 title: "Regolamento sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2015-08-15"
-source: "https://www.lexfind.ch/tolv/118333/it"
+version: "2015-09-04"
+source: "https://www.lexfind.ch/tolv/118339/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21482"
 format: "pdf"
 ---
@@ -799,7 +799,7 @@ nelle zone del piano l’utilizzo dei veicoli a motore e dei ciclomotori è cons
 32
 massimo di 50 m dalle strade cantonali;
 su tutte le strade normalmente aperte alla circolazione stradale dal 12 al 19 settembre e nei
-giorni 27 e 28 settembre al di fuori dei seguenti orari: dalle ore 06.00 alle ore 12.00 e dalle ore
+giorni 26 e 27 settembre al di fuori dei seguenti orari: dalle ore 6.00 alle ore 12.00 e dalle ore
 33
 17.30 alle ore 20.30.
 
@@ -845,12 +845,12 @@ c) sparare da veicoli a trazione fermi o in moto come pure portare armi cariche 
 d) effettuare tiri a distanze superiori ai 300 metri;
 e) l’uso delle funivie a eccezione della Verdasio-Rasa, delle teleferiche, delle funicolari e
 dell’elicottero per il trasporto di cacciatori, armi e munizioni fatta eccezione di quanto previsto
-all’art. 54;
+all’art. 54.
 32
 
 Lett. modificata dal R 8.7.2014; in vigore dal 15.8.2014 - BU 2014, 403.
-Lett. modificata dal R 8.7.2015; in vigore dal 15.8.2015 - BU 2015, 421; precedente modifica: BU
-2014, 403.
+Lett. modificata dal R 2.9.2015; in vigore dal 4.9.2015 - BU 2015, 453; precedenti modiche: BU 2014,
+403; BU 2015; 421.
 34
 Cpv. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
 35
@@ -862,14 +862,17 @@ Art. modificato dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precede
 
 f)
 
-usare apparecchi per l’intensificazione della luce residua per l’osservazione della selvaggina
+L’uso delle funivie, delle teleferiche e delle funicolari è comunque consentito dal 12 al 19
 37
+settembre e nei giorni 26 e 27 settembre;
+usare apparecchi per l’intensificazione della luce residua per l’osservazione della selvaggina
+38
 dal 26 agosto al 30 settembre e dal 10 novembre all’8 febbraio.
 
 Recupero della cacciagione
 1Per il recupero di caprioli, camosci, cervi e cinghiali è consentito l’uso di funivie, di
 Art. 54
-38
+39
 teleferiche, di funicolari e di veicoli a motore anche sulle strade non elencate agli art. 50 e 51.
 2Per i cervi e i cinghiali è pure concesso l’utilizzo dell’elicottero previa autorizzazione rilasciata da
 un guardacaccia o dall’Ufficio della caccia e della pesca.
@@ -919,14 +922,16 @@ avvisata immediatamente.
 2L’eventuale richiesta di attribuzione del capo di selvaggina va inoltrata all’Ufficio della caccia e
 della pesca.
 Capitolo V
-Danni causati dalla selvaggina
-Prevenzione danni
 37
+
+Lett. modificata dal R 2.9.2015; in vigore dal 4.9.2015 - BU 2015, 453.
+Lett. modificata dal R 8.7.2014; in vigore dal 15.8.2014 - BU 2014, 403.
+39
+Cpv. modificato dal R 10.7.2013; in vigore dal 31.8.2013 - BU 2013, 346.
 38
 
-Lett. modificata dal R 8.7.2014; in vigore dal 15.8.2014 - BU 2014, 403.
-Cpv. modificato dal R 10.7.2013; in vigore dal 31.8.2013 - BU 2013, 346.
-
+Danni causati dalla selvaggina
+Prevenzione danni
 (LCC art. 34)
 a) Autodifesa
 1I proprietari, gli affittuari o gli usufruttuari di boschi, colture agricole o animali da
@@ -970,7 +975,7 @@ b) non si è reso colpevole di un reato grave o di ripetute infrazioni di caccia
 Sussidi per l’acquisto di materiale protettivo
 a) Oggetto
 (LCC art. 34)
-39
+40
 1Lo Stato può assegnare un sussidio massimo pari all’80% della spesa d’acquisto di
 Art. 62
 materiale destinato all’esecuzione di opere necessarie alla protezione di colture e di animali di
@@ -988,15 +993,15 @@ b) Procedura
 1La domanda di sussidio deve essere presentata dal proprietario all’Ufficio della caccia
 Art. 63
 e della pesca mediante modulo ufficiale prima dell’inizio dei lavori.
-2L’Ufficio della caccia e della pesca è competente per i necessari accertamenti.
-3I sussidi sino a fr. 10'000.-- sono decisi dall’Ufficio della caccia e della pesca, quelli sino a fr.
-20'000.-- dalla Divisione.
-39
+40
 
 Art. modificato dal R 12.10.2010; in vigore dal 15.10.2010 - BU 2010, 419.
 
-4Contro le decisioni dell’Ufficio della caccia e della pesca e della Divisione è dato ricorso al
+2L’Ufficio della caccia e della pesca è competente per i necessari accertamenti.
+3I sussidi sino a fr. 10'000.-- sono decisi dall’Ufficio della caccia e della pesca, quelli sino a fr.
 
+20'000.-- dalla Divisione.
+4Contro le decisioni dell’Ufficio della caccia e della pesca e della Divisione è dato ricorso al
 Consiglio di Stato entro il termine di 15 giorni.
 Risarcimento danni
 Colture forestali
@@ -1017,13 +1022,13 @@ Art. 65
 contro i quali non sono ammesse misure di autodifesa, hanno diritto al risarcimento coloro che
 dichiarano un reddito agricolo.
 2Lo Stato accorda un risarcimento fino a un massimo dell’80% del danno; quest’ultimo è calcolato
-40
+41
 deducendo l’1% del reddito netto imponibile, ritenuta una deduzione minima di fr. 300.--.
 3Per i danni comprovati di orso, lupo e lince il risarcimento è del 100%.
 4Il risarcimento è rifiutato se la notifica tardiva o la modifica della situazione di fatto hanno
 ostacolato un accertamento attendibile del danno.
 c) Colture viticole
-41
+42
 Art. 65a 1Per i danni causati ai vigneti da parte di animali contro i quali non sono ammesse
 misure di autodifesa, hanno diritto al risarcimento coloro che dichiarano un reddito agricolo
 derivante dalla produzione di uva e dalla sua valorizzazione.
@@ -1031,7 +1036,7 @@ derivante dalla produzione di uva e dalla sua valorizzazione.
 accertamenti peritali).
 3Il risarcimento è rifiutato se la notifica tardiva o la modifica della situazione di fatto hanno
 ostacolato un accertamento attendibile del danno.
-42
+43
 
 d) Procedura
 1Le domande di risarcimento devono essere presentate dal proprietario o dal
@@ -1039,35 +1044,34 @@ Art. 66
 danneggiato all’Ufficio della caccia e della pesca. Il richiedente è tenuto a comprovare
 l’adempimento delle condizioni di risarcimento. In caso di mancata presentazione della
 documentazione richiesta entro i termini impartiti dall’Ufficio della caccia e della pesca, la
-43
+44
 domanda di risarcimento decade senza ulteriori formalità.
 2L’Ufficio della caccia e della pesca è competente per i necessari accertamenti. Il richiedente
 riceve seduta stante copia dell’esito dell’accertamento eseguito con possibilità di formulare
-44
+45
 osservazioni all’Ufficio della caccia e della pesca nel termine di 5 giorni.
 3I risarcimenti sino a fr. 10'000.-- sono decisi dall’Ufficio della caccia e della pesca, quelli sino a fr.
 50'000.-- alla Divisione e quelli di importo superiore dal Consiglio di Stato.
 4Contro le decisioni dell’Ufficio della caccia e della pesca e della Divisione è dato ricorso al
-45
+46
 Consiglio di Stato entro il termine di 30 giorni dalla notifica.
 Capitolo VI
 Norme penali
-(LCC art. 41)
-
-40
+41
 
 Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
 Art. introdotto dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
-42
-Nota marginale modificata dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
 43
-Cpv. modificato dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
+Nota marginale modificata dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
 44
-Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
+Cpv. modificato dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
 45
+Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
+46
 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
-41
+42
 
+(LCC art. 41)
 Art. 67
 Le infrazioni alle disposizioni del presente Regolamento, come pure alle prescrizioni
 emanate dal Dipartimento e dall’Ufficio della caccia e della pesca per la sua esecuzione, sono
