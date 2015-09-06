@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Ordinanza dell'Assemblea federale del 3 ottobre 2003 relativa alla legge sul Parlamento e all'amministrazione parlamentare (Ordinanza sull'amministrazione parlamentare, Oparl)"
 short: "Oparl"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20090701-it-pdf-a.pdf"
+version: "2015-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20150907/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-512-20150907-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e all’amministrazione parlamentare
 171.115
 
 (Ordinanza sull’amministrazione parlamentare, Oparl)
-del 3 ottobre 2003 (Stato 1° luglio 2009)
+del 3 ottobre 2003 (Stato 7 settembre 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 4 capoverso 1, 5 capoverso 2 e 70 capoverso 1 della legge
@@ -147,9 +147,9 @@ ai membri delle due Camere:4
 2
 
 Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2795 2796; FF 2008 7181 7189).
+(RU 2009 2795; FF 2008 7181 7189).
 
-Amministrazione parlamentare
+O sull’amministrazione parlamentare
 
 a.
 
@@ -200,12 +200,9 @@ omologa);
 
 c.
 
-ai competenti collaboratori dei Servizi del Parlamento.
+ai competenti collaboratori dei Servizi del Parlamento;
 
-d.
-
-…6
-
+d. 6 …
 3 Le commissioni e delegazioni di vigilanza disciplinano i diritti di accesso in mate-
 
 ria di alta vigilanza.
@@ -239,12 +236,12 @@ concernenti gli affari interni delle commissioni di cui all’articolo 10 numeri
 all’articolo 7 numeri 3–11 del Regolamento del Consiglio degli Stati del
 20 giugno 20039.
 
-Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008
-(RU 2008 47 48; FF 2006 6899 6907).
+Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47;
+FF 2006 6899 6907).
 Abrogata dal n. I dell’O dell’AF del 20 mar. 2009, con effetto dal 1° lug. 2009
-(RU 2009 2795 2796; FF 2008 7181 7189).
+(RU 2009 2795; FF 2008 7181 7189).
 Introdotto dal n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2795 2796; FF 2008 7181 7189).
+(RU 2009 2795; FF 2008 7181 7189).
 RS 171.13
 RS 171.14
 
@@ -315,9 +312,9 @@ elettronica.
 4
 
 Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008
-(RU 2008 47 48; FF 2006 6899 6907).
+(RU 2008 47; FF 2006 6899 6907).
 
-Amministrazione parlamentare
+O sull’amministrazione parlamentare
 
 Art. 9
 
@@ -454,7 +451,7 @@ i.
 
 fotografia.
 
-Amministrazione parlamentare
+O sull’amministrazione parlamentare
 
 171.115
 
@@ -538,7 +535,8 @@ fotografia.
 
 12
 
-Introdotta dal n. I dell’O dell’AF del 18 giu. 2004 (RU 2004 2993; FF 2004 1415 1421).
+Introdotta dal n. I dell’O dell’AF del 18 giu. 2004, in vigore dal 1° lug. 2004
+(RU 2004 2993; FF 2004 1415 1421).
 
 7
 
@@ -582,6 +580,80 @@ essere stati rilevati.
 accesso del personale dei Servizi del Parlamento sia impiegata per altri scopi, in
 particolare per la registrazione delle ore lavorative.
 
+Sezione 8:13
+Trattamento di dati personali derivanti dall’utilizzazione
+dell’infrastruttura elettronica
+Art. 16c
+
+Basi legali e competenze
+
+1 L’ordinanza del 22 febbraio 201214 sul trattamento di dati personali derivanti
+
+dall’utilizzazione dell’infrastruttura elettronica della Confederazione si applica per
+analogia anche ai membri dell’Assemblea federale e ai collaboratori delle segreterie
+dei gruppi parlamentari, salvo disposizioni contrarie della presente ordinanza.
+2 Le
+
+competenze che l’ordinanza sul trattamento di dati personali derivanti
+dall’utilizzazione dell’infrastruttura elettronica della Confederazione attribuisce al
+servizio previsto dal piano di protezione dei dati di un organo federale sono assunte,
+per quanto concerne l’Assemblea federale e le segreterie dei gruppi parlamentari,
+dall’incaricato della sicurezza dell’Assemblea federale.
+
+13
+14
+
+8
+
+Introdotta dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015
+(RU 2015 2889; FF 2015 913 923).
+RS 172.010.442
+
+O sull’amministrazione parlamentare
+
+Art. 16d
+
+171.115
+
+Analisi nominale in riferimento a persone a causa di abuso
+o sospetto di abuso
+
+1 Se una proposta di analisi nominale in riferimento a persone a causa di abuso o
+
+sospetto di abuso è presentata all’incaricato della sicurezza dell’Assemblea federale,
+questi ne informa per scritto la persona interessata e chiede il suo consenso
+all’analisi.
+2 Prima dell’analisi il delegato della Delegazione amministrativa verifica:
+
+a.
+
+che il sospetto concreto di abuso sia sufficientemente comprovato per scritto
+oppure che l’abuso sia documentato; e
+
+b.
+
+che la persona interessata sia stata informata per scritto dell’esistenza di un
+sospetto concreto di abuso o dell’abuso documentato.
+
+3 Se non vi è il consenso della persona interessata, l’analisi deve essere autorizzata:
+
+a.
+
+per i deputati: dalla Delegazione amministrativa;
+
+b.
+
+per i collaboratori delle segreterie dei gruppi parlamentari: dal presidente del
+gruppo interessato.
+
+4 L’incaricato della sicurezza dell’Assemblea federale incarica i Servizi del Parla-
+
+mento (gestore) di procedere a un’analisi nominale di dati amministrati o non amministrati concernenti la persona interessata.
+5 I Servizi del Parlamento trasmettono il risultato dell’analisi all’incaricato della
+
+sicurezza dell’Assemblea federale. Quest’ultimo ne informa la persona interessata e
+la Delegazione amministrativa o il presidente del gruppo parlamentare interessato.
+
 Capitolo 2: Amministrazione parlamentare
 Sezione 1: Compiti dei Servizi del Parlamento e collaborazione
 Art. 17
@@ -608,17 +680,17 @@ Confederazione nonché con altri enti incaricati di compiti federali.
 
 parlamentari, i Servizi del Parlamento possono avvalersi della collaborazione dei
 servizi competenti dell’amministrazione federale.
+
+9
+
+171.115
+
+Assemblea federale
+
 3 Per l’adempimento dei loro compiti, i Servizi del Parlamento possono chiedere
 
 informazioni tecniche e giuridiche ai dipartimenti e ai servizi dipartimentali.
-
-8
-
-Amministrazione parlamentare
-
 Art. 19
-
-171.115
 
 Collaborazione con terzi
 
@@ -694,13 +766,13 @@ Servizi del Parlamento e le sottopone proposte in merito.
 3 In casi urgenti in questioni di personale, il delegato può, dopo aver consultato il
 
 presidente, esercitare le pertinenti attribuzioni spettanti alla Delegazione.
+10
 
-9
+O sull’amministrazione parlamentare
 
-171.115
 Art. 22
 
-Assemblea federale
+171.115
 
 Segretario generale dell’Assemblea federale
 
@@ -718,17 +790,17 @@ Segretario del Consiglio degli Stati
 tario generale aggiunto dell’Assemblea federale.
 2 Assume la supplenza del segretario generale nell’Assemblea federale plenaria e
 
-nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.13
+nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.15
 Art. 24
 
 Direzione
 
 1 La composizione della Direzione è definita nel regolamento interno dei Servizi del
 
-Parlamento.14
+Parlamento.16
 2 La Direzione coadiuva il segretario generale dell’Assemblea federale nell’adem-
 
-pimento dei compiti seguenti:15
+pimento dei compiti seguenti:17
 a.
 
 emanazione del regolamento relativo all’organizzazione e ai compiti dei
@@ -756,29 +828,28 @@ Art. 25
 
 Principio
 
-Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 200016 sul
+Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 200018 sul
 personale federale. Sempre che la presente ordinanza non disponga altrimenti, sono
 pure applicabili le disposizioni emanate in esecuzione di tale legge.
-13
-14
 15
 16
+17
+18
 
-10
-
 Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di
-direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
 Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di
-direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
 Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di
-direzione), in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
+direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
 RS 172.220.1
 
-Amministrazione parlamentare
-
-Art. 26
+11
 
 171.115
+Art. 26
+
+Assemblea federale
 
 Segretario generale dell’Assemblea federale
 
@@ -799,16 +870,13 @@ Assunzione del personale dei Servizi del Parlamento
 1 La Delegazione amministrativa è competente per la costituzione, la modifica e la
 
 risoluzione dei rapporti di lavoro:
-a.
-
-...17
-
+a. 19 ...
 b.
 
 del segretario del Consiglio degli Stati; l’Ufficio del Consiglio degli Stati è
 previamente sentito;
 
-bbis.18 dei capisettore;
+bbis.20 dei capisettore;
 c.
 
 del segretario delle Commissioni della gestione e della Delegazione della
@@ -819,6 +887,8 @@ d.
 del segretario delle Commissioni delle finanze e della Delegazione delle
 finanze; l’assunzione dev’essere confermata dalla Delegazione delle finanze.
 
+1bis La Delegazione amministrativa nomina un incaricato della sicurezza dell’Assemblea federale. Questi è competente, in tutti i settori della sicurezza, della pianificazione e dell’organizzazione di misure di protezione per deputati e collaboratori dei
+Servizi del Parlamento.21
 2 Il segretario generale è competente per la costituzione, la modifica e la risoluzione
 dei rapporti di lavoro del personale rimanente.
 3 Prima di assumere i segretari delle commissioni e delle delegazioni, vanno sentiti i
@@ -833,34 +903,33 @@ Competenza per altre questioni in materia di personale
 articoli 26 e 27:
 a.
 
+19
+20
+21
+
+12
+
 il delegato della Delegazione amministrativa per le decisioni concernenti:
 1. il segretario generale dell’Assemblea federale,
 2. il personale la cui assunzione spetta alla Delegazione amministrativa;
+Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
+con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+Introdotta dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
+in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+Introdotto dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015
+(RU 2015 2889; FF 2015 913 923).
+
+O sull’amministrazione parlamentare
 
 b.
 
-il segretario generale dell’Assemblea federale per tutti gli altri casi.
-
-2 Nei casi in cui l’ordinanza del 3 luglio 200119 sul personale federale (Opers)
-
-subordini una decisione in materia di personale all’accordo o all’informazione del
-
-17
-18
-19
-
-Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
-con effetto dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
-Introdotta dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
-in vigore dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
-RS 172.220.111.3
-
-11
-
 171.115
 
-Assemblea federale
+il segretario generale dell’Assemblea federale per tutti gli altri casi.
 
+2 Nei casi in cui l’ordinanza del 3 luglio 200122 sul personale federale (Opers)
+
+subordini una decisione in materia di personale all’accordo o all’informazione del
 Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si
 rivolge, invece che al Dipartimento, alla Delegazione amministrativa.
 Art. 29
@@ -899,9 +968,10 @@ a.
 
 segretario generale dell’Assemblea federale;
 
-b.
+b. 23 ...
 
-...20
+22
+23
 
 c.
 
@@ -917,7 +987,16 @@ e.
 segretario delle Commissioni delle finanze e della Delegazione delle
 finanze.
 
+RS 172.220.111.3
+Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
+con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+
+13
+
+171.115
 Art. 32
+
+Assemblea federale
 
 Valutazione della funzione
 
@@ -927,19 +1006,7 @@ la assegna a una classe di stipendio.
 2 Il servizio competente in materia di personale elabora una raccomandazione in
 
 merito.
-
-20
-
-12
-
-Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione),
-con effetto dal 1° ago. 2007 (RU 2007 3475 3476; FF 2007 3917).
-
-Amministrazione parlamentare
-
-171.115
-
-3 Sono applicabili per analogia i criteri di valutazione di cui all’Opers21 e le direttive
+3 Sono applicabili per analogia i criteri di valutazione di cui all’Opers24 e le direttive
 
 del Dipartimento federale delle finanze. Possono essere consultati gli organi di
 valutazione competenti secondo l’articolo 53 lettere a e b Opers.
@@ -960,13 +1027,12 @@ Altre prestazioni del datore di lavoro
 
 Per le esigenze specifiche dei Servizi del Parlamento, il segretario generale
 dell’Assemblea federale può adeguare o completare le disposizioni esecutive del
-Dipartimento federale delle finanze concernenti le altre prestazioni del datore di
+Dipartimento federale delle finanze 1 I collaboratori dei Servizi del Parlamento che,
+nell’ambito dell’articolo 96 Opers25, concernenti le altre prestazioni del datore di
 lavoro.
 Art. 35
 
 Limitazione del diritto di sciopero
-
-1 I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers22,
 
 adempiono compiti essenziali per garantire il funzionamento delle commissioni e lo
 svolgimento delle sessioni dell’Assemblea federale non possono scioperare.
@@ -980,27 +1046,26 @@ Diritto applicabile
 
 Le regolamentazioni amministrative applicabili all’Amministrazione federale si
 applicano anche ai Servizi del Parlamento salvo diversa disposizione della Delegazione amministrativa.
+
+24
+25
+
+14
+
+RS 172.220.111.3
+RS 172.220.111.3
+
+O sull’amministrazione parlamentare
+
 Art. 37
+
+171.115
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Assemblea federale del 7 ottobre 198823 sui Servizi del Parlamento
+L’ordinanza dell’Assemblea federale del 7 ottobre 198826 sui Servizi del Parlamento
 è abrogata.
-
-21
-22
-23
-
-RS 172.220.111.3
-RS 172.220.111.3
-[RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
-
-13
-
-171.115
 Art. 38
-
-Assemblea federale
 
 Entrata in vigore
 
@@ -1008,12 +1073,20 @@ Eccettuato l’articolo 23 capoverso 2, la presente ordinanza entra in vigore il
 1° dicembre 2003. La Conferenza di coordinamento determina l’entrata in vigore
 dell’articolo 23 capoverso 2.
 
-Disposizione transitoria della modifica del 22 giugno 200724
+Disposizione transitoria della modifica del 22 giugno 200727
 Gli attuali segretari generali aggiunti conservano tale titolo sino alla risoluzione del
 rapporto di lavoro.
 
-24
+26
+27
 
-14
-
+[RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
 RU 2007 3475; FF 2007 3917
+
+15
+
+171.115
+
+16
+
+Assemblea federale
