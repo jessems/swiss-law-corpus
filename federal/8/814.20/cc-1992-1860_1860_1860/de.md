@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)"
 short: "GSchG"
 lang: "de"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20140601-de-pdf-a.pdf"
+version: "2015-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20150908/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20150908-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 814.20
 
 (Gewässerschutzgesetz, GSchG)
-vom 24. Januar 1991 (Stand am 1. Juni 2014)
+vom 24. Januar 1991 (Stand am 8. September 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 76 Absätze 2 und 3 der Bundesverfassung1,2
@@ -73,6 +73,7 @@ Sorgfaltspflicht
 
 Jedermann ist verpflichtet, alle nach den Umständen gebotene Sorgfalt anzuwenden,
 um nachteilige Einwirkungen auf die Gewässer zu vermeiden.
+
 AS 1992 1860
 1
 SR 101
@@ -1450,8 +1451,7 @@ Duldungs- und Schweigepflicht
 
 1 Die Behörden des Bundes und der Kantone können Erhebungen an privaten und
 
-öffentlichen Gewässern durchführen. Sie können die dazu notwendige Einrichtungen
-erstellen und Anlagen kontrollieren. Die Grundeigentümer und die Inhaber der
+öffentlichen Gewässern durchführen. Sie können die dazu notwendigen Einrichtungen erstellen und Anlagen kontrollieren. Die Grundeigentümer und die Inhaber der
 Anlagen müssen den damit betrauten Personen den Zutritt gewähren und ihnen die
 erforderlichen Auskünfte erteilen.
 2 Die mit dem Vollzug dieses Gesetzes beauftragten Personen sowie Experten und
@@ -2145,7 +2145,7 @@ Schutz des ökologischen Gleichgewichts
 1. Abschnitt:
 Beseitigung nicht verschmutzten Abwassers, Lagereinrichtungen
 für Hofdünger und Treibgut bei Stauanlagen
-Art. 76
+Art. 7683
 
 Beseitigung nicht verschmutzten Abwassers
 
@@ -2158,7 +2158,7 @@ Die Kantone legen die Frist zur Anpassung der Kapazität von Lagereinrichtungen 
 Hofdünger nach der Dringlichkeit des Einzelfalls fest. Sie sorgen dafür, dass innert
 15 Jahren nach Inkrafttreten dieses Gesetzes sämtliche Lagereinrichtungen saniert
 sind.
-Art. 78 und 7983
+Art. 78 und 7984
 
 2. Abschnitt: Wasserentnahmen
 Art. 80
@@ -2172,16 +2172,18 @@ werden, als dies ohne entschädigungsbegründende Eingriffe in bestehende Wasser
 2 Die Behörde ordnet weitergehende Sanierungsmassnahmen an, wenn es sich um
 
 Fliessgewässer in Landschaften oder Lebensräumen handelt, die in nationalen oder
-kantonalen Inventaren aufgeführt sind, oder wenn dies andere überwiegende öffentliche Interessen fordern. Das Verfahren für die Feststellung der Entschädigungspflicht und die Festsetzung der Entschädigung richtet sich nach dem Enteignungsgesetz vom 20. Juni 193084.
-3 Sind von der Anordnung weitergehender Sanierungsmassnahmen in inventarisier-
+kantonalen Inventaren aufgeführt sind, oder wenn dies andere überwiegende öffentliche Interessen fordern. Das Verfahren für die Feststellung der Entschädigungspflicht und die Festsetzung der Entschädigung richtet sich nach dem Enteignungsgesetz vom 20. Juni 193085.
 
-ten Gebieten nach Absatz 2 Kleinwasserkraftwerke oder andere Anlagen an Fliess82
+82
 83
 84
+85
 
 30
 
 Die Änderungen können unter AS 1992 1860 konsultiert werden.
+Die Berichtigung der RedK der BVers vom 8. Sept. 2015 betrifft nur den französischen
+Text (AS 2015 3021).
 Aufgehoben durch Ziff. II 33 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 SR 711
@@ -2190,8 +2192,10 @@ Gewässerschutzgesetz
 
 814.20
 
-gewässern, die einen denkmalschützerischen Wert aufweisen, betroffen, so wägt die
-Behörde zwischen den Interessen des Denkmal- und des Inventarschutzes ab.85
+3 Sind von der Anordnung weitergehender Sanierungsmassnahmen in inventarisier-
+
+ten Gebieten nach Absatz 2 Kleinwasserkraftwerke oder andere Anlagen an Fliessgewässern, die einen denkmalschützerischen Wert aufweisen, betroffen, so wägt die
+Behörde zwischen den Interessen des Denkmal- und des Inventarschutzes ab.86
 Art. 81
 
 Sanierungsfristen
@@ -2201,7 +2205,7 @@ Sanierungsfristen
 des Einzelfalls fest.
 2 Sie sorgt dafür, dass die Sanierungen bis spätestens Ende 2012 abgeschlossen
 
-sind.86
+sind.87
 Art. 82
 
 Grundlagen für die Sanierung
@@ -2242,13 +2246,10 @@ ses Gesetzes erteilt worden ist, muss der Schutz des Gewässers unterhalb der En
 als dies ohne entschädigungsbegründende Eingriffe in bestehende Wassernutzungsrechte möglich ist. Keine Entschädigungspflicht begründen Massnahmen nach Artikel 31 des Gesetzes, sofern die Konzession nach dem 1. Juni 1987 erteilt worden ist.
 2 Fordern überwiegende öffentliche Interessen einen weitergehenden Schutz, so ord-
 
-net die Behörde die notwendigen Massnahmen nach diesem Gesetz an. Das Verfahren für die Feststellung der Entschädigungspflicht und die Festsetzung der Entschädigung richtet sich nach dem Enteignungsgesetz vom 20. Juni 193087.
-3 Die Behörde ordnet die Massnahmen spätestens vor dem Beginn der Bauarbeiten
-
-für die Anlagen zur Wasserentnahme an.
-85
+net die Behörde die notwendigen Massnahmen nach diesem Gesetz an. Das Verfahren für die Feststellung der Entschädigungspflicht und die Festsetzung der Entschädigung richtet sich nach dem Enteignungsgesetz vom 20. Juni 193088.
 86
 87
+88
 
 Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
@@ -2262,7 +2263,11 @@ SR 711
 
 Schutz des ökologischen Gleichgewichts
 
-2bis. Abschnitt:88 Schwall und Sunk sowie Geschiebehaushalt
+3 Die Behörde ordnet die Massnahmen spätestens vor dem Beginn der Bauarbeiten
+
+für die Anlagen zur Wasserentnahme an.
+
+2bis. Abschnitt:89 Schwall und Sunk sowie Geschiebehaushalt
 Art. 83a
 
 Sanierungsmassnahmen
@@ -2276,7 +2281,7 @@ Planung und Berichterstattung
 
 1 Die Kantone planen die Massnahmen nach Artikel 83a und legen die Fristen zu
 
-deren Umsetzung fest. Die Planung umfasst auch die Massnahmen, die nach Artikel 10 des Bundesgesetzes vom 21. Juni 199189 über die Fischerei von den Inhabern
+deren Umsetzung fest. Die Planung umfasst auch die Massnahmen, die nach Artikel 10 des Bundesgesetzes vom 21. Juni 199190 über die Fischerei von den Inhabern
 von Wasserkraftwerken zu treffen sind.
 2 Die Kantone reichen die Planung bis zum 31. Dezember 2014 dem Bund ein.
 3 Sie erstatten dem Bund alle vier Jahre Bericht über die durchgeführten Massnah-
@@ -2288,16 +2293,13 @@ Art. 84
 1 Über Abgeltungsgesuche für Anlagen und Einrichtungen, mit deren Erstellung vor
 
 Inkrafttreten dieses Gesetzes begonnen wurde, wird nach dem bisherigen Recht entschieden. Die Abgeltung ist nach der im Zeitpunkt der Zusicherung geltenden Finanzkraft der Kantone zu bemessen.
-2 …90
+2 …91
 
 3. Kapitel: Referendum und Inkrafttreten
 Art. 85
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. November 199291
-
-88
 89
 90
 91
@@ -2309,23 +2311,24 @@ Eingefügt durch Ziff. I des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit
 SR 923.0
 Aufgehoben durch Ziff. I des BG vom 20. Juni 1997, mit Wirkung seit 1. Nov. 1997
 (AS 1997 2243; BBl 1996 IV 1217).
-BRB vom 5. Okt. 1992
 
 Gewässerschutzgesetz
 
 814.20
 
-Schlussbestimmung der Änderung vom 20. Juni 199792
+Datum des Inkrafttretens: 1. November 199292
+
+Schlussbestimmung der Änderung vom 20. Juni 199793
 1 Gesuche um Abgeltungen nach Artikel 61 Absatz 2 Buchstaben a, b, c, e und f des
 
-Gewässerschutzgesetzes in der Fassung vom 24. Januar 199193 werden nach diesem
+Gewässerschutzgesetzes in der Fassung vom 24. Januar 199194 werden nach diesem
 Recht beurteilt, wenn sie vor dem 1. Januar 1995 eingereicht wurden. An die Stelle
 der darin enthaltenen Bedingung, dass mit der Erstellung innerhalb von fünf Jahren
 nach Inkrafttreten des Gesetzes begonnen wird, tritt die Bedingung, dass der erstinstanzliche Entscheid über die Erstellung der Anlage vor dem 1. November 1997
 getroffen ist.
 2 Gesuche um Abgeltungen nach Artikel 61 Absatz 1 Buchstabe c des Gewässer-
 
-schutzgesetzes in der Fassung vom 18. März 199494 werden nach diesem Recht
+schutzgesetzes in der Fassung vom 18. März 199495 werden nach diesem Recht
 beurteilt, wenn sie vor dem 1. November 2002 eingereicht werden und die Massnahmen vor diesem Datum getroffen und abgerechnet sind.
 3 Gesuche um Abgeltungen nach Artikel 61 Absatz 2 des Gewässerschutzgesetzes in
 
@@ -2335,7 +2338,9 @@ wurden, werden nach dem neuen Recht beurteilt.
 92
 93
 94
+95
 
+BRB vom 5. Okt. 1992
 AS 1997 2243; BBl 1996 IV 1217
 AS 1992 1860
 AS 1994 1634
