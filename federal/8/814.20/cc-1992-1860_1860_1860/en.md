@@ -4,8 +4,8 @@ sr: "814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)"
 lang: "en"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20140601/en/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20140601-en-pdf-a.pdf"
+version: "2015-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20150908/en/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20150908-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,8 @@ provided for information purposes only and has no legal force.
 Federal Act
 on the Protection of Waters
 (Waters Protection Act, WPA)
-of 24 January 1991 (Status as of 1 June 2014)
+of 24 January 1991 (Status as of 8 September 2015)
 
-Please note: this translation does not yet include the amendments of 8.9.2015
 Please note: this translation does not yet include the amendments of 1.1.2016
 
 The Federal Assembly of the Swiss Confederation,
@@ -73,6 +72,7 @@ Art. 2
 Scope of application
 
 This Act applies to all surface and underground waters.
+
 AS 1992 1860
 1
 SR 101
@@ -416,7 +416,8 @@ fodder silos shall ensure that these are used, serviced and maintained in an app
 cally.
 Art. 16
 
-Federal Council regulations on waste water treatment and the inspection of installations
+Federal Council regulations on waste water treatment and the
+inspection of installations
 
 The Federal Council shall lay down the requirements for:
 
@@ -1790,7 +1791,8 @@ Waters Protection Act
 sive use of their lands. The agriculture budget as well as the related spending ceilings shall be increased for this purpose.
 Art. 62c57
 
-Planning the remediation of hydropeaking and of the bed load budget
+Planning the remediation of hydropeaking and of the bed load
+budget
 
 1 The Confederation shall within the limits of the approved credits grant the cantons
 
@@ -2142,7 +2144,7 @@ Chapter 2: Transitional Provisions
 Section 1:
 Disposal of Non-polluted Waste Water, Manure Storage Facilities and
 Flotsam at Dams
-Art. 76
+Art. 7683
 
 Disposal of non-polluted waste water
 
@@ -2157,7 +2159,7 @@ The cantonal authorities shall lay down the transitional period for the adjustme
 manure storage facility capacities according to the urgency of individual cases. They
 shall ensure that at the latest 15 years after the entry into force of this Act all such
 storage facilities are improved.
-Art. 78 and 7983
+Art. 78 and 7984
 
 Section 2:
 
@@ -2178,18 +2180,20 @@ concern watercourses situated in landscapes or including habitats which are list
 national or cantonal inventories, or in cases where overriding public interests require
 it. The procedures for ascertaining whether compensation must be paid and for
 fixing their amount shall be based on the procedures contained in the Compulsory
-Purchase Act of 20 June 193084.
+Purchase Act of 20 June 193085.
 3 If small hydro-electric power plants or other installations on waters of historic
 
 value are affected by the order for more extensive remediation measures in areas
-listed in inventories in terms of paragraph 2, the authority shall weigh up the interests of the protection of cultural heritage versus that of the listed areas.85
-
+listed in inventories in terms of paragraph 2, the authority shall weigh up the interests of the protection of cultural heritage versus that of the listed areas.86
 83
 84
 85
+86
 
 30
 
+The correction of 8 Sept. 2015 made by the Federal Assembly Drafting Committee
+concerns only the French text (AS 2015 3021).
 Repealed by No II 33 of the Federal Act of 20 March 2008 on the Formal Revision of
 Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 SR 711
@@ -2207,7 +2211,7 @@ Transitional periods for remediation
 1 The authorities shall lay down the latest date for the completion of remediation
 
 measures according to the urgency of individual cases.
-2 They shall ensure that remediation is completed by the end of 2012 at the latest .86
+2 They shall ensure that remediation is completed by the end of 2012 at the latest .87
 
 Art. 82
 
@@ -2256,17 +2260,15 @@ taken under Article 31 of this Act in cases where licenses were granted after Ju
 authorities shall require all necessary measures to be taken in accordance with this
 Act. The procedures for ascertaining whether compensation must be paid and fixing
 their amount shall be based on the procedures contained in the Compulsory Purchase
-Act of 20 June 193087.
+Act of 20 June 193088.
 3 The authorities shall require such measures to be taken at the latest before the
 commencement of the building work for the water withdrawal installation in question.
 
-86
-
 87
+88
 
 Amended by No I 11 of the Federal Act of 19 Dec. 2003 on the 2003 Budget Relief
-Programme, in force since 1 Jan. 2005 (AS 2004 1633 1647;
-BBl 2003 5615).
+Programme, in force since 1 Jan. 2005 (AS 2004 1633 1647; BBl 2003 5615).
 SR 711
 
 31
@@ -2275,7 +2277,7 @@ SR 711
 
 Protection of the Ecological Balance
 
-Section 2bis:88 Hydropeaking and Bed Load Budget
+Section 2bis:89 Hydropeaking and Bed Load Budget
 Art. 83a
 
 Remediation measures
@@ -2291,7 +2293,7 @@ Planning and reporting
 
 deadlines for their implementation. The planning also includes the measures that
 must be implemented by persons responsible for hydropower plants in accordance
-with Article 10 of the Federal Act of 21 June 199189 on Fishing.
+with Article 10 of the Federal Act of 21 June 199190 on Fishing.
 2 The cantons shall submit the plans to the Confederation by 31 December 2014.
 3 They shall report to the Confederation every four years on the measures that have
 
@@ -2308,7 +2310,7 @@ whose construction began before this Act comes into force shall be decided on in
 accordance with the previous law. The compensatory payment shall be calculated
 according to the financial resources of the canton at the time of the decision to make
 the payment.
-2 …90
+2 …91
 
 Chapter 3:
 
@@ -2317,14 +2319,14 @@ Referendum and Commencement
 Art. 85
 1This Act is subject to optional referendum.
 2The Federal Council shall determine the commencement date.
-91
+92
 
 Commencement date: 1 November 1992
 
-88
 89
 90
 91
+92
 
 32
 
@@ -2338,10 +2340,10 @@ Waters Protection Act
 
 814.20
 
-Final Provision of the Amendment of 20 June 199792
+Final Provision of the Amendment of 20 June 199793
 1 Applications for compensatory payments under Article 61 paragraph 2 letters a, b,
 
-c, e and f of the Waters Protection Act in its version of 24 January 199193 shall be
+c, e and f of the Waters Protection Act in its version of 24 January 199194 shall be
 assessed according to this law if they were submitted before 1 January 1995. The
 condition contained therein to the effect that construction work must be started
 within five years of the Act coming into force is replaced by the condition that the
@@ -2349,7 +2351,7 @@ decision in the first instance on the construction of the installation must be t
 before 1 November 1997.
 2 Applications for compensatory payments under Article 61 paragraph 1 letter c of
 
-the Waters Protection Act in its version of 18 March 199494 shall be assessed according to this law if they are submitted before 1 November 2002 and these
+the Waters Protection Act in its version of 18 March 199495 shall be assessed according to this law if they are submitted before 1 November 2002 and these
 measures are taken and brought to account before that date.
 3 Applications
 
@@ -2357,9 +2359,9 @@ for compensatory payments under Article 61 paragraph 2 of the
 Waters Protection Act in its version of 18 March 1994 that are submitted before this
 amendment comes into force shall be assessed according to the new law.
 
-92
 93
 94
+95
 
 AS 1997 2243; BBl 1996 IV 1217
 AS 1992 1860

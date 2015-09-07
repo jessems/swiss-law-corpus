@@ -4,8 +4,8 @@ sr: "814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)"
 lang: "rm"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20140601/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20140601-rm-pdf-a.pdf"
+version: "2015-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20150908/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20150908-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
