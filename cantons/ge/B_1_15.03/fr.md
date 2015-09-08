@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 15.03"
 title: "Règlement pour l’organisation du Conseil d’Etat de la République et canton de Genève"
 lang: "fr"
-version: "2014-02-05"
-source: "https://www.lexfind.ch/tolv/171795/fr"
+version: "2015-09-09"
+source: "https://www.lexfind.ch/tolv/171799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31071"
 format: "pdf"
 ---
@@ -21,13 +21,14 @@ du 25 août 2005
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 101 à 114 de la constitution de la République et canton de Genève, du 14 octobre 2012; (4)
-vu notamment la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993,
+vu notamment la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993;
+vu la loi sur la procédure administrative, du 12 septembre 1985, (5)
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 But
-Le présent règlement organise la procédure applicable au Conseil d’Etat pour l’exercice du pouvoir exécutif et administratif du canton, conformément à ses attributions conférées par la
-constitution et les lois.
+Art. 1 (5) But
+Le présent règlement organise la procédure applicable au Conseil d’Etat pour l’exercice du pouvoir exécutif, administratif et de juridiction administrative du canton, conformément à ses
+attributions conférées par la constitution et les lois.
 Art. 2 Principes généraux de l’action gouvernementale
 1 L’action gouvernementale du Conseil d’Etat s’inscrit dans l’impératif de répondre aux missions confiées à l’Etat dans une perspective durable et d’économie de moyens.
 2 Elle oriente politiquement l’action de l’administration, et la contrôle.
@@ -90,11 +91,11 @@ Art. 10 Communication gouvernementale
 1 Le président veille à la cohérence de la politique de communication du Conseil d’Etat.
 2 Il exprime l’avis du conseil sur les affaires de grande importance, préside les points presse et les conférences de presse du Conseil d’Etat.
 Art. 11(4)
+
 Art. 12 Surveillance de l’administration cantonale
 Le président veille à ce que le Conseil d’Etat organise et exerce efficacement la surveillance de l’administration cantonale.
-
 Art. 13 Signature
-Le président signe avec le chancelier les expéditions faites au nom du Conseil d’Etat, soit les lettres du Conseil d’Etat et les communications destinées au Grand Conseil, tels les
+Le président signe avec le chancelier d’Etat les expéditions faites au nom du Conseil d’Etat, soit les lettres du Conseil d’Etat et les communications destinées au Grand Conseil, tels les
 projets de loi et les rapports du Conseil d’Etat.
 Art. 14 Représentation du Conseil d’Etat
 Le président représente le Conseil d’Etat dans le canton et à l’extérieur de celui-ci. Il peut être secondé dans cette tâche par les autres membres du Conseil d’Etat, par le chancelier
@@ -107,13 +108,13 @@ Art. 16 Désignation
 Le chancelier d’Etat est nommé par le Conseil d’Etat lors de sa séance d’installation.
 Art. 17 Serment
 A son entrée en fonctions, le chancelier d’Etat prête au Conseil d’Etat le serment suivant :
-Je jure ou je promets solennellement :
+« Je jure ou je promets solennellement :
 d’être fidèle à la République et canton de Genève;
 de remplir avec dévouement les devoirs des fonctions auxquelles je suis appelé;
 de me conformer scrupuleusement à ce qu’exigent les lois et règlements qui les concernent;
 de suivre exactement les prescriptions relatives à mon office qui me seront transmises par le Conseil d’Etat et, en général, d’apporter à l’exécution des travaux qui me seront
 confiés, fidélité, zèle et exactitude;
-enfin, d’observer une sage et prudente discrétion relativement aux délibérations du Conseil d’Etat.
+enfin, d’observer une sage et prudente discrétion relativement aux délibérations du Conseil d’Etat. »
 Art. 18 Secrétariat du Conseil d’Etat
 1 Le chancelier d’Etat assiste le Conseil d’Etat dans l’exercice de ses fonctions exécutives et assure son secrétariat.
 2 Il assiste le président dans sa charge, notamment en matière de convocation du conseil, de planification et de coordination de l’activité gouvernementale.
@@ -176,9 +177,9 @@ Art. 24 Direction des débats
 1 Le président procède aux communications d’importance, dirige les débats et fait observer le règlement.
 2 Il veille à ce que chacun ne parle qu’à son tour, ne soit pas interrompu et ne s’écarte pas de l’objet traité.
 3 Il cherche à concilier les points de vue.
+
 Art. 25 Ordre de parole
 1 Les membres du conseil s’expriment dans l’ordre de la parole demandée et donnée par le président.
-
 2 En tous temps, le président peut procéder à un tour de table.
 Art. 26 Procédure de vote
 1 En règle générale, le conseil statue par consensus.
@@ -230,7 +231,8 @@ cantonale.
 2 Il est chargé de préparer les dossiers du Conseil d’Etat, afin de faciliter la prise de décision de ce dernier quant aux objets portés à l’ordre du jour de ses séances.
 3 Il prend en outre les décisions administratives dont la compétence lui est confiée par délégation du Conseil d’Etat.
 
-Chapitre VII Conseil d’Etat élu et installation du nouveau Conseil d’Etat
+Chapitre VII Conseil d’Etat élu et installation
+du nouveau Conseil d’Etat
 Art. 34 Organisation du Conseil d’Etat élu
 1 Les membres du Conseil d’Etat élu se réunissent à bref délai sous la présidence du doyen de fonction.
 2 Ils organisent la répartition des départements et des suppléances.
@@ -254,7 +256,7 @@ b) ils n'impliquent pas de nouvelles dépenses pour l'Etat de Genève qui, si el
 Compétence départementale et délégation
 
 3 Les départements peuvent conclure sans l'approbation du Conseil d'Etat les conventions qui ne contiennent aucune règle de droit et qui n'impliquent qu'une dépense unique ne
-dépassant pas 20 000 F.
+dépassant pas 20 000 francs.
 4 Pour le surplus, si la conclusion de l'accord relève de la seule compétence du Conseil d'Etat ou si une base légale formelle le prévoit, le Conseil d'Etat peut déléguer cette
 compétence au département par voie réglementaire aux conditions de l'article 2 de la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16
 septembre 1993.
@@ -263,7 +265,6 @@ Préavis de la chancellerie d'Etat
 5 La direction des affaires juridiques de la chancellerie d'Etat donne un préavis systématique quant à la soumission ou non des accords à l'approbation du Grand Conseil et, s'agissant
 des accords ne nécessitant pas l'approbation parlementaire, quant à la compétence du Conseil d'Etat ou du département de les conclure.
 6 Le préavis précité peut être sollicité dès le stade de la négociation, mais au plus tard 15 jours avant l'inscription de l'objet à l'ordre du jour de la séance du Conseil d'Etat,
-
 respectivement au plus tard 15 jours avant la signature pressentie en cas d'accord relevant de la compétence départementale.
 Art. 37(3) Négociation
 1 Le département rapporteur informe le Conseil d'Etat, en faisant inscrire le point à l'ordre du jour en politiques générales conformément à l'article 22, alinéa 1, chiffre 8, de l'intention
@@ -286,10 +287,30 @@ Art. 40(3) Directive transversale
 Une directive transversale définit de manière détaillée la procédure interne à observer pour la conclusion, la transmission et la publication des accords soumis aux dispositions du
 présent chapitre.
 
-Chapitre IX(3) Dispositions finales et transitoires
-Art. 41(3) Clause abrogatoire
-Le règlement pour le Conseil d’Etat de la République et canton de Genève, du 15 octobre 1929, est abrogé.
-Art. 42(3) Entrée en vigueur
+Chapitre IX(5) Recours au Conseil d’Etat
+Art. 41(5) Dépôt
+Tout recours adressé au Conseil d’Etat est déposé à la chancellerie d’Etat.
+Art. 42(5) Instruction
+1 La section des recours au Conseil d'Etat de la direction des affaires juridiques de la chancellerie d’Etat (ci-après : la section des recours) est chargée d’instruire les recours adressés
+au Conseil d’Etat.
+2 La section des recours ordonne toutes mesures utiles à l’établissement des faits, notamment la comparution personnelle des parties par devant elle.
+3 La section des recours peut procéder en tout temps à une tentative de conciliation.
+Art. 43(5) Avance de frais
+La section des recours invite le recourant à verser l’avance de frais visée à l’article 86 de la loi sur la procédure administrative, du 12 septembre 1985.
+Art. 44(5) Effet suspensif et mesures provisionnelles
+1 La section des recours instruit les demandes relatives à l’effet suspensif et les demandes de mesures provisionnelles.
+2 Le Conseil d’Etat statue sur les demandes relatives à l’effet suspensif.
+3 Le président du Conseil d’Etat statue sur les demandes de mesures provisionnelles.
+Art. 45(5) Publication
+1 La section des recours publie les décisions de principe du Conseil d’Etat statuant sur recours.
+2 La publication respecte les intérêts légitimes des parties.
+
+Chapitre X(5) Dispositions finales et transitoires
+Art. 46(5) Clause abrogatoire
+Sont abrogés :
+a) le règlement pour le Conseil d’Etat de la République et canton de Genève, du 15 octobre 1929;
+b) le règlement concernant les recours au Conseil d’Etat, du 28 mars 1956.
+Art. 47(5) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
@@ -318,6 +339,10 @@ Entrée en vigueur
 27.02.2013
 05.02.2014
 
+02.09.2015
+
+09.09.2015
+
 Modifications :
 1. n.t. : 22
 2. n. : 9/3, 9/4, 9A
@@ -326,3 +351,5 @@ Modifications :
 n.t. : 1°cons., 4/1, 9/1, 9/3, 19/1, 20/4,
 22/1 ch. 9, 32/1, 35;
 a. : 11
+5. n. : 3°cons., (d. : chap. IX >> chap. X) chap. IX, (d. : 41 >> 46) 41, ( d. : 42 >> 47) 42, 43, 44, 45;
+n.t. : 1, 46
