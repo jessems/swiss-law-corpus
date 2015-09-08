@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2015-05-20"
-source: "https://www.lexfind.ch/tolv/123911/it"
+version: "2015-09-09"
+source: "https://www.lexfind.ch/tolv/123914/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -555,6 +555,16 @@ DE conc. gli accordi tariffali sottoscritti tra l’Ente ospedaliero cantonale e
 per la riabilitazione stazionaria - 20 maggio 2015 (BU 2015, 378).
 DE conc. l’accordo tariffale sul valore del punto per le prestazioni dei fisioterapisti rappresentati da
 physioswiss, stipulato con tarifsuisse - 20 maggio 2015 (BU 2015, 379).
+DE conc. la convenzione e l’allegato 2 alla convenzione del 27 giugno 2007 sottoscritti tra la
+Clinica Luganese, Lugano e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per la
+retribuzione delle prestazioni per cure ambulatoriali ospedaliere ad eccezione di quanto previsto
+nel TarMed - 9 settembre 2015 (BU 2015, 481).
+DE conc. l’accordo tariffale sottoscritto tra la Clinica Fondazione Varini e gli assicuratori malattie 9 settembre 2015 (BU 2015, 482).
+DE conc. la convenzione sottoscritta tra i fisioterapisti rappresentati dall’Associazione svizzera dei
+fisioterapisti indipendenti (ASPI) e tarifsuisse - 9 settembre 2015 (BU 2015, 482).
+DE conc. la convenzione sottoscritta tra le levatrici rappresentate dalla Federazione svizzera delle
+levatrici, Sezione Ticino, e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) - 9 settembre
+2015 (BU 2015, 483).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
