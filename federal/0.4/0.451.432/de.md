@@ -4,13 +4,14 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2015-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150217-de-pdf-a.pdf"
+version: "2015-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150909/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150909-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.451.432
 Übersetzung1
+
+0.451.432
 
 Protokoll von Nagoya
 über den Zugang zu genetischen Ressourcen und die ausgewogene
@@ -21,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20142
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 17. Februar 2015)
+(Stand am 9. September 2015)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens über die biologische Vielfalt3, im Folgenden als «Übereinkommen» bezeichnet;
@@ -43,9 +44,11 @@ Nutzung ihrer Bestandteile sind;
 in Anerkennung des Beitrags, den der Zugang und die Aufteilung der Vorteile zur
 Erhaltung und nachhaltigen Nutzung der biologischen Vielfalt, zur Beseitigung der
 Armut und zu ökologischer Nachhaltigkeit und somit auch zur Erreichung der Millenniums-Entwicklungsziele leisten können;
+in Anerkennung des Zusammenhangs zwischen dem Zugang zu genetischen Ressourcen und der ausgewogenen und gerechten Aufteilung der sich aus der Nutzung
+dieser Ressourcen ergebenden Vorteile;
 AS 2014 3141; BBl 2013 3009
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 2014 2629
 3
@@ -57,8 +60,6 @@ SR 0.451.43
 
 Natur- und Heimatschutz
 
-in Anerkennung des Zusammenhangs zwischen dem Zugang zu genetischen Ressourcen und der ausgewogenen und gerechten Aufteilung der sich aus der Nutzung
-dieser Ressourcen ergebenden Vorteile;
 in Anerkennung der Tatsache, wie wichtig es ist, im Hinblick auf den Zugang zu
 genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus
 ihrer Nutzung ergebenden Vorteile Rechtssicherheit zu schaffen;
@@ -84,6 +85,8 @@ Krankheitserregern für Gesundheitsvorsorge- und Gesundheitsschutzmassnahmen zu
 gewährleisten;
 in Anerkennung der laufenden Arbeiten in anderen internationalen Gremien, die in
 Zusammenhang mit dem Zugang und der Aufteilung der Vorteile stehen;
+unter Hinweis auf das durch den im Einklang mit dem Übereinkommen entwickelten
+Internationalen Vertrag über pflanzengenetische Ressourcen für Ernährung und
 4
 5
 
@@ -97,8 +100,6 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-unter Hinweis auf das durch den im Einklang mit dem Übereinkommen entwickelten
-Internationalen Vertrag über pflanzengenetische Ressourcen für Ernährung und
 Landwirtschaft eingerichtete multilaterale System des Zugangs und der Aufteilung
 der Vorteile;
 in der Erkenntnis, dass sich die internationalen Regelungen, die in Zusammenhang
@@ -135,6 +136,7 @@ Nutzung der genetischen Ressourcen ergebenden Vorteile, insbesondere durch
 angemessenen Zugang zu genetischen Ressourcen und angemessene Weitergabe der
 einschlägigen Technologien unter Berücksichtigung aller Rechte an diesen Ressourcen und Technologien sowie durch angemessene Finanzierung, um so zur Erhaltung
 der biologischen Vielfalt und zur nachhaltigen Nutzung ihrer Bestandteile beizutragen.
+
 3
 
 0.451.432
@@ -494,8 +496,8 @@ nationalen Behörde(n) mit.
 Art. 14
 
 Die Informationsstelle für den Zugang und die Aufteilung der
-Vorteile (Access and Benefit-sharing Clearing-House)
-sowie Informationsaustausch
+Vorteile (Access and Benefit-sharing Clearing-House) sowie
+Informationsaustausch
 
 (1) Als Teil des Vermittlungsmechanismus nach Artikel 18 Absatz 3 des Übereinkommens wird eine Informationsstelle für den Zugang und die Aufteilung der Vorteile eingerichtet. Über sie werden Informationen, die im Zusammenhang mit dem
 Zugang und der Aufteilung der Vorteile stehen, ausgetauscht. Insbesondere macht
@@ -1305,13 +1307,14 @@ der sich aus ihrer Nutzung ergebenden Vorteile. Prot. von Nagoya
 
 0.451.432
 
-Geltungsbereich am 17. Februar 20156
+Geltungsbereich am 9. September 20156
 Vertragsstaaten
 
 Ratifikation
-Beitritt (B)
 
 Inkrafttreten
+
+Beitritt (B)
 
 Ägypten
 Albanien
@@ -1338,20 +1341,22 @@ Indien
 Indonesien
 Jordanien
 Kambodscha
+Kasachstan
 Kenia
+Kirgisistan
 Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
+Kroatien
+Kuba
 Laos
 Lesotho
+Liberia
 Madagaskar
 Malawi
 Marshallinseln
-Mauritius
-Mexiko
-Mikronesien
-Mongolei
-Mosambik
-Myanmar
+Mauretanien
+6
 
 28. Oktober
 2013
@@ -1396,31 +1401,32 @@ Myanmar
 2012
 19. Januar
 2015
+17. Juni
+2015 B
 7. April
 2014
+15. Juni
+2015 B
 28. Mai
 2013 B
+14. Mai
+2015
 4. Februar
 2015
+2. September 2015 B
+17. September 2015 B
 26. September 2012 B
 12. November 2014 B
+17. August
+2015 B
 3. Juli
 2014
 26. August
 2014 B
 10. Oktober
 2014 B
-17. Dezember 2012 B
-16. Mai
-2012
-30. Januar
-2013
-21. Mai
-2013
-7. Juli
-2014
-8. Januar
-2014 B
+18. August
+2015
 
 12. Oktober
 2014
@@ -1472,57 +1478,59 @@ Myanmar
 2014
 19. April
 2015
+15. September 2015
 12. Oktober
 2014
+13. September 2015
 12. Oktober
 2014
+12. August
+2015
 5. Mai
 2015
+1. Dezember 2015
+16. Dezember 2015
 12. Oktober
 2014
 10. Februar
 2015
+15. November 2015
 12. Oktober
 2014
 24. November 2014
 8. Januar
 2015
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
-12. Oktober
-2014
+16. November 2015
 
-6
-
-AS 2014 3141 und 2015 695. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2014 3141 2015 695 und 3839. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 25
 
 0.451.432
 
-Natur- und Heimatschutz
-
 Vertragsstaaten
 
+Natur- und Heimatschutz
+
 Ratifikation
-Beitritt (B)
 
 Inkrafttreten
 
+Beitritt (B)
+
+Mauritius
+Mexiko
+Mikronesien
+Mongolei
+Mosambik
+Myanmar
 Namibia
 Niger
 Norwegen
 Panama
 Peru
+Philippinen
 Ruanda
 Samoa
 Schweiz
@@ -1539,6 +1547,17 @@ Vanuatu
 Vereinigte Arabische Emirate
 Vietnam
 
+17. Dezember 2012 B
+16. Mai
+2012
+30. Januar
+2013
+21. Mai
+2013
+7. Juli
+2014
+8. Januar
+2014 B
 15. Mai
 2014 B
 2. Juli
@@ -1548,6 +1567,7 @@ Vietnam
 12. Dezember 2012
 8. Juli
 2014
+29. September 2015 B
 20. März
 2012
 20. Mai
@@ -1599,6 +1619,19 @@ Vietnam
 2014
 12. Oktober
 2014
+28. Dezember 2015
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
+12. Oktober
+2014
 12. Oktober
 2014
 12. Oktober
@@ -1618,9 +1651,9 @@ Vietnam
 2014
 
 * Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 a Das Protokoll gilt nicht für Grönland und die Färöer.
 
 26
