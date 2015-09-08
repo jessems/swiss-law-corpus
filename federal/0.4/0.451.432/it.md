@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2015-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150217-it-pdf-a.pdf"
+version: "2015-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20150909/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-532-20150909-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20142
 Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
 Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-(Stato 17 febbraio 2015)
+(Stato 9 settembre 2015)
 
 Le Parti del presente Protocollo,
 essendo Parti della Convenzione sulla diversità biologica3, qui di seguito denominata «la Convenzione»;
@@ -171,8 +171,7 @@ per «biotecnologia» si intende, così come definita nell’articolo 2 della Co
 
 e)
 
-per «derivato» si intende un composto biochimico esistente in natura che
-risulta dall’espressione genetica o dal metabolismo delle risorse genetiche o
+per «derivato» si intende un composto biochimico esistente in natura che risulta dall’espressione genetica o dal metabolismo delle risorse genetiche o
 biologiche, anche qualora non contenga unità funzionali ereditarie.
 
 Art. 3
@@ -243,11 +242,10 @@ subordinato al consenso informato preventivo della Parte che mette a disposizion
 tali risorse, vale a dire del Paese di origine delle risorse stesse oppure di una Parte
 che ha acquisito le risorse genetiche in accordo con la Convenzione, a meno che tale
 Parte non abbia deciso altrimenti.
-2. In accordo con la legge nazionale, ciascuna delle Parti è tenuta ad adottare
-misure, secondo quanto opportuno, allo scopo di garantire che venga ottenuto il
-consenso informato preventivo, oppure l’approvazione e la partecipazione delle
-comunità indigene e locali per poter accedere alle risorse genetiche, nei casi in cui
-queste detengano il diritto a concedere l’accesso a tali risorse.
+2. In accordo con la legge nazionale, ciascuna delle Parti è tenuta ad adottare misure, secondo quanto opportuno, allo scopo di garantire che venga ottenuto il consenso
+informato preventivo, oppure l’approvazione e la partecipazione delle comunità
+indigene e locali per poter accedere alle risorse genetiche, nei casi in cui queste
+detengano il diritto a concedere l’accesso a tali risorse.
 3. Ai sensi del comma 1 del presente articolo, ciascuna delle Parti che richiede il
 consenso informato preventivo è tenuta ad adottare le necessarie misure legislative,
 amministrative o di carattere politico, secondo quanto opportuno, al fine di:
@@ -273,9 +271,7 @@ fornire informazioni su come richiedere il consenso informato preventivo;
 
 d)
 
-fornire una decisione scritta, chiara e trasparente, emanata da un’autorità
-nazionale competente, secondo criteri di efficienza economica ed entro un
-periodo di tempo ragionevole;
+fornire una decisione scritta, chiara e trasparente, emanata da un’autorità nazionale competente, secondo criteri di efficienza economica ed entro un periodo di tempo ragionevole;
 
 e)
 
@@ -352,8 +348,8 @@ Le Parti sono tenute a incoraggiare utenti e fornitori a convogliare i benefici 
 biologica e l’uso sostenibile dei suoi componenti.
 Art. 10
 
-Meccanismo multilaterale di condivisione dei benefici
-a livello globale
+Meccanismo multilaterale di condivisione dei benefici a livello
+globale
 
 Le Parti sono tenute a considerare la necessità di adottare e di definire le modalità di
 un meccanismo multilaterale di condivisione dei benefici a livello globale per indirizzare la giusta ed equa condivisione dei benefici derivanti dall’utilizzazione delle
@@ -398,8 +394,7 @@ protocolli delle comunità in relazione all’accesso alle conoscenze tradiziona
 
 b)
 
-requisiti minimi delle condizioni reciprocamente concordate volte a garantire la giusta ed equa condivisione dei benefici derivanti dall’utilizzazione
-delle conoscenze tradizionali associate alle risorse genetiche; e
+requisiti minimi delle condizioni reciprocamente concordate volte a garantire la giusta ed equa condivisione dei benefici derivanti dall’utilizzazione delle conoscenze tradizionali associate alle risorse genetiche; e
 
 c)
 
@@ -579,8 +574,7 @@ i) i punti di controllo designati dovrebbero raccogliere o ricevere, secondo
 quanto opportuno, le informazioni che si riferiscono al consenso informato preventivo, alla fonte delle risorse genetiche, alla creazione di
 condizioni reciprocamente concordate e/o all’utilizzazione delle risorse
 genetiche, secondo quanto opportuno,
-ii) ciascuna delle Parti, secondo quanto opportuno e in funzione delle particolari caratteristiche di un punto di controllo designato, è tenuta a
-richiedere agli utenti delle risorse genetiche di fornire le informazioni
+ii) ciascuna delle Parti, secondo quanto opportuno e in funzione delle particolari caratteristiche di un punto di controllo designato, è tenuta a richiedere agli utenti delle risorse genetiche di fornire le informazioni
 specificate nel comma precedente a un punto di controllo designato.
 Ciascuna delle Parti è tenuta ad adottare misure appropriate, efficaci e
 adeguate a fare fronte a situazioni di non conformità,
@@ -758,13 +752,11 @@ l’istruzione e la formazione a utenti e fornitori di risorse genetiche e di co
 
 h)
 
-il coinvolgimento nell’attuazione del presente Protocollo delle comunità
-indigene e locali e dei relativi soggetti interessati; e
+il coinvolgimento nell’attuazione del presente Protocollo delle comunità indigene e locali e dei relativi soggetti interessati; e
 
 i)
 
-la sensibilizzazione relativamente ai protocolli e alle procedure collettivi
-delle comunità indigene e locali.
+la sensibilizzazione relativamente ai protocolli e alle procedure collettivi delle comunità indigene e locali.
 
 Art. 22
 
@@ -814,8 +806,7 @@ condivisione dei benefici; e
 
 d)
 
-la capacità da parte dei Paesi di sviluppare le loro potenzialità di ricerca
-endogena al fine di apportare valore aggiunto alle loro risorse genetiche.
+la capacità da parte dei Paesi di sviluppare le loro potenzialità di ricerca endogena al fine di apportare valore aggiunto alle loro risorse genetiche.
 
 5. Conformemente a quanto indicato nei precedenti commi 1–4 , tali misure possono includere, tra l’altro:
 a)
@@ -833,8 +824,7 @@ il monitoraggio e l’applicazione della conformità;
 
 d)
 
-l’impiego dei migliori strumenti e sistemi di comunicazione via Internet
-disponibili per le attività relative all’accesso e alla condivisione dei benefici;
+l’impiego dei migliori strumenti e sistemi di comunicazione via Internet disponibili per le attività relative all’accesso e alla condivisione dei benefici;
 
 e)
 
@@ -933,8 +923,8 @@ dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 bilaterali, regionali e multilaterali. I Paesi Parte in sviluppo e quelli con un’economia di transizione si potranno avvalere di tali risorse.
 Art. 26
 
-Conferenza delle Parti con funzione di riunione delle Parti
-per l’attuazione del presente Protocollo
+Conferenza delle Parti con funzione di riunione delle Parti per
+l’attuazione del presente Protocollo
 
 1. La Conferenza delle Parti dovrà fungere da riunione delle Parti per il presente
 Protocollo.
@@ -1058,8 +1048,8 @@ che funge da riunione tra di esse per l’attuazione del presente Protocollo in 
 alle misure che ha adottato per attuare il presente Protocollo.
 Art. 30
 
-Procedure e meccanismi per promuovere la conformità
-al presente Protocollo
+Procedure e meccanismi per promuovere la conformità al presente
+Protocollo
 
 La Conferenza delle Parti che funge da riunione delle Parti per l’attuazione del
 presente Protocollo, è tenuta, nel corso della sua prima riunione, a prendere in considerazione e approvare procedure di cooperazione e meccanismi istituzionali atti a
@@ -1246,8 +1236,7 @@ dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
 
 k)
 
-l’accesso a informazioni scientifiche relative alla conservazione e all’uso
-sostenibile della diversità biologica, incluse le informazioni d’archivio e gli
+l’accesso a informazioni scientifiche relative alla conservazione e all’uso sostenibile della diversità biologica, incluse le informazioni d’archivio e gli
 studi tassonomici in campo biologico;
 
 l)
@@ -1259,8 +1248,7 @@ alimentare, tenendo conto delle utilizzazioni nazionali delle risorse genetiche
 nella Parte che fornisce le risorse genetiche;
 n)
 
-la relazione istituzionale e professionale che può derivare da un accordo
-riguardante l’accesso e la condivisione dei benefici e dalle successive attività
+la relazione istituzionale e professionale che può derivare da un accordo riguardante l’accesso e la condivisione dei benefici e dalle successive attività
 di collaborazione;
 
 o)
@@ -1281,7 +1269,7 @@ la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 17 febbraio 20156
+Campo d’applicazione il 9 settembre 20156
 Stati partecipanti
 
 Ratifica
@@ -1296,14 +1284,18 @@ Burkina Faso
 Burundi
 Cambogia
 Comore
+Congo (Brazzaville)
 Congo (Kinshasa)
 Costa d’Avorio
+Croazia
+Cuba
 Danimarcaa
 Dominicana, Repubblica
 Egitto
 Emirati Arabi Uniti
 Etiopia
 Figi
+Filippine
 Gabon
 Gambia
 Giordania
@@ -1314,19 +1306,15 @@ Guyana
 Honduras
 India
 Indonesia
+Kazakistan
 Kenya
+Kirghizistan
 Laos
 Lesotho
+Liberia
 Madagascar
 Malawi
 Marshall, Isole
-Maurizio
-Messico
-Micronesia
-Mongolia
-Mozambico
-Myanmar
-Namibia
 
 29 gennaio
 22 gennaio
@@ -1337,14 +1325,18 @@ Namibia
 3 luglio
 19 gennaio
 28 maggio
+14 maggio
 4 febbraio
 24 settembre
+2 settembre
+17 settembre
 1° maggio
 13 novembre
 28 ottobre
 12 settembre
 16 novembre
 24 ottobre
+29 settembre
 11 novembre
 3 luglio
 10 gennaio
@@ -1355,19 +1347,15 @@ Namibia
 12 agosto
 9 ottobre
 24 settembre
+17 giugno
 7 aprile
+15 giugno
 26 settembre
 12 novembre
+17 agosto
 3 luglio
 26 agosto
 10 ottobre
-17 dicembre
-16 maggio
-30 gennaio
-21 maggio
-7 luglio
-8 gennaio
-15 maggio
 
 6
 
@@ -1385,13 +1373,17 @@ Entrata in vigore
 2015
 2013 A
 2015
+2015
 2013
+2015 A
+2015 A
 2014
 2014
 2013
 2014 A
 2012 A
 2012 A
+2015 A
 2011
 2014 A
 2012
@@ -1402,16 +1394,12 @@ Entrata in vigore
 2013
 2012
 2013
+2015 A
 2014
+2015 A
 2012 A
 2014 A
-2014
-2014 A
-2014 A
-2012 A
-2012
-2013
-2013
+2015 A
 2014
 2014 A
 2014 A
@@ -1425,14 +1413,18 @@ Entrata in vigore
 12 ottobre
 19 aprile
 12 ottobre
+12 agosto
 5 maggio
 12 ottobre
+1° dicembre
+16 dicembre
 12 ottobre
 11 febbraio
 12 ottobre
 11 dicembre
 12 ottobre
 12 ottobre
+28 dicembre
 12 ottobre
 12 ottobre
 12 ottobre
@@ -1443,21 +1435,17 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 12 ottobre
+15 settembre
 12 ottobre
+13 settembre
 12 ottobre
 10 febbraio
+15 novembre
 12 ottobre
 24 novembre
 8 gennaio
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
-12 ottobre
 
-RU 2014 3141 e 2015 695.
+Completa quelli in RU 2014 3141, 2015 695 e 3839.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1471,6 +1459,19 @@ DFAE (www.dfae.admin.ch/trattati).
 2015
 2014
 2015
+2015
+2014
+2015
+2015
+2014
+2015
+2014
+2014
+2014
+2014
+2015
+2014
+2014
 2014
 2014
 2015
@@ -1479,30 +1480,15 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2014
-2014
-2014
+2015
 2014
 2015
 2014
-2014
-2014
-2014
-2014
-2014
-2014
+2015
 2015
 2014
 2014
 2015
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-
-0.451.432
 
 Accesso alle risorse genetiche e giusta ed equa condivisione
 dei benefici derivanti dalla loro utilizzazione. Prot. di Nagoya
@@ -1512,6 +1498,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Mauritania
+Maurizio
+Messico
+Micronesia
+Mongolia
+Mozambico
+Myanmar
+Namibia
 Niger
 Norvegia
 Panama
@@ -1532,6 +1526,14 @@ Uruguay
 Vanuatu
 Vietnam
 
+18 agosto
+17 dicembre
+16 maggio
+30 gennaio
+21 maggio
+7 luglio
+8 gennaio
+15 maggio
 2 luglio
 1° ottobre
 12 dicembre
@@ -1552,8 +1554,18 @@ Vietnam
 1° luglio
 23 aprile
 
+0.451.432
+
 Entrata in vigore
 
+2015
+2012 A
+2012
+2013
+2013
+2014
+2014 A
+2014 A
 2014
 2013
 2012
@@ -1574,6 +1586,14 @@ Entrata in vigore
 2014
 2014 A
 
+16 novembre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
+12 ottobre
 12 ottobre
 12 ottobre
 12 ottobre
@@ -1594,6 +1614,14 @@ Entrata in vigore
 12 ottobre
 12 ottobre
 
+2015
+2014
+2014
+2014
+2014
+2014
+2014
+2014
 2014
 2014
 2014
@@ -1615,10 +1643,10 @@ Entrata in vigore
 2014
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU.
-I testi in francese e in inglese possono essere consultati sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese
+possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Il Prot. non si applica alla Groenlandia e alle Isole Faeröer.
 
 25
