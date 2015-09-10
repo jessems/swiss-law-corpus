@@ -1,170 +1,76 @@
 ---
 jurisdiction: "VS"
 number: "814.200"
-title: "Reglement betreffend das Verfahren über die Ausscheidung von Grundwasserschutzzonen und -arealen"
+title: "Reglement betreffend das Verfahren über die Ausscheidung von Grundwasserschutzzonen und -arealen sowie von oberirdischen Gewässerschutzbereichen"
 lang: "de"
-version: "1996-01-31"
-source: "https://www.lexfind.ch/tolv/97435/de"
+version: "2015-09-11"
+source: "https://lex.vs.ch/api/fr/texts_of_law/814.200/versions/2088/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19147"
-format: "pdf"
+format: "lexwork"
 ---
 
 814.200
--1-
 
-Reglement
-betreffend das Verfahren über die Ausscheidung
-von Grundwasserschutzzonen und -arealen
-vom 31. Januar 1996
+Reglement<br>betreffend das Verfahren über die Ausscheidung von Grundwasserschutzzonen und -arealen sowie von oberirdischen Gewässerschutzbereichen
+
+vom 02.09.2015 (Stand 11.09.2015)
+
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 19, 20 und 21 des Bundesgesetzes über den Schutz der
-Gewässer (GSchG) vom 24. Januar 1991;
-eingesehen die Artikel 3, Buchstabe b und 7, Absatz 1, Buchstabe e des
-kantonalen Gesetzes vom 16. November 1978 betreffend die Vollziehung des
-Bundesgesetzes vom 8. Oktober 1971 über den Schutz der Gewässer gegen
-Verunreinigung (GVGSchG);
-eingesehen den Beschluss vom 8. Januar 1969 betreffend die
-Trinkwasseranlagen;
-auf Antrag des Departementes für Umwelt und Raumplanung (DUR);
+
+eingesehen die Artikel 19, 20 und 21 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991 (GSchG) und dessen Ausführungsbestimmungen;
+
+eingesehen die Artikel 2 bis 4 und 30 und folgende des kantonalen Gewässerschutzgesetzes vom 16. Mai 2013 (kGSchG);
+
+auf Antrag des Departements für Verkehr, Bau und Umwelt,
+
 beschliesst:
-Art. 1
-Zweck
-Dieser Reglement regelt das Verfahren betreffend die Ausscheidung von
-Grundwasserschutzzonen und -arealen (nachstehend Zonen und Areale).
-Art. 2
-Aufgaben
-Die Erarbeitung von hydrogeologischen Aufnahmen und die Projektierung
-von Schutzzonen- und Schutzarealplänen, der Erwerb von dinglichen Rechten
-und
-Ausrichtung
-von
-allfälligen
-Entschädigungen
-von
-Eigentumsbeschränkungen obliegen den derzeitigen und späteren Inhabern
-von Grundwasserfassungen.
-Art. 3
-Karten der Schutzzonen und -areale
-1
-Schutzzonen und Schutzareale werden ausgeschieden und gemäss den
-Anforderungen des kantonalen Gesetzes und der kantonalen Richtlinien auf
-Karten übertragen.
-2
-Sie werden in die Zonennutzungspläne eingetragen. Die Verfahren sind zu
-koordinieren. Der Eintrag im Zonennutzungsplan hat nur indikativen
-Charakter.
-3
-Die vom DUR erarbeiteten Richtlinien enthalten die technischen
-Ausscheidungs- und Baubewirtschaftskriterien und -anforderungen sowie die
-Bodenbeurteilungs- und Bodennutzungsanweisungen für die Schutzzonen und
-Schutzareale.
-Art. 4
-Verfahren
-1
-Der Zonen- und Arealentwurf wird mit einem erläuternden Bericht, den
-hydrogeologischen
-Studien
-und
-Aufnahmen
-sowie
-einem
 
-814.200
--2Vorschriftenentwurf, in welchem die Eigentumsbeschränkungen festgelegt
-werden, der Gemeinde zugestellt, welche diesen der Dienststelle für
-Umweltschutz (DUS) unterbreitet.
-2
-Der Entwurf wird von der Gemeinde öffentlich aufgelegt, bei welcher
-Bemerkungen und begründete Einsprachen innert dreissig Tagen seit der
-Eröffnung im Amtsblatt eingereicht werden können. Die Gemeinde leitet den
-Entwurf mit den Bemerkungen und Einsprachen, soweit sie nicht geregelt
-werden konnten, und mit ihrer Stellungnahme an die DUS weiter.
-3
-Das DUR entscheidet in erster Instanz über die Einsprache und genehmigt
-die Zonen und Areale sowie die dazugehörenden Vorschriften.
-Art. 5
-Eigentumsbeschränkungen
-1
-Die
-durch
-die
-Schutzzonen
-und
-Schutzareale
-bedingten
-Eigentumsbeschränkungen werden im wesentlichen durch raumplanerische
-kommunale Regelung festgelegt. Sie sind, gestützt auf die eidgenössische
-Wegleitung, durch die den Zonen- und Arealentwürfen beigelegten
-Vorschriften zu präzisieren.
-2
-Die Eigentumsbeschränkungen sind nach Bedarf Gegenstand von
-punktuellen Verfügungen durch die Gemeinde. Das Verfahren wird durch das
-Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege
-(VVRG) geregelt.
-Art. 6
-Enteignung
-1
-Die Inhaber von Grundwasserfassungen können zwecks Erwerb der zum
-Schutz der Grundwasser erforderlichen dinglichen Rechte das
-Enteignungsrecht geltend machen.
-2
-Die kantonale Gesetzgebung über die Expropriation ist anwendbar.
-Art. 7
-Koordination
-1
-Falls das Gebiet mehrerer Gemeinden von einem Schutzzonen- oder
-Schutzarealprojekt betroffen wird, obliegt die Verfahrenskoordination der
-DUS.
-2
-Im Rahmen des Baubewilligungsverfahrens muss jedes innerhalb einer
-Schutzzone oder eines Schutzareals geplante Bauvorhaben Gegenstand einer
-Stellungnahme der DUS sein. Nach Bedarf ist ein vom Hydrogeologen
-erstellten Gutachten beizulegen.
-Art. 8
-Vorsorgliche Massnahmen
-1
-Das DUR kann im Sinne von Artikel 19, Absatz 2 GSchG Gebiete
-ausscheiden, wo Schutzzonen und -areale geplant sind.
-2
-In diesen Bereichen dürfen die Erstellung und die Änderung von Bauten und
-Anlagen sowie Grabungen, Erdbewegungen und ähnliche Arbeiten nur
-gestützt auf eine Bewilligung des DUR vorgenommen werden. Im
-Bedarfsfalle ist ein Gutachten eines Hydrogeologen einzuverlangen.
+###### Art. 1 Zweck
 
-814.200
--3Art. 9
-Ausführung durch Substitutionsrecht
-Falls der bisherige oder spätere Inhaber einer Grundwasserfassung oder die
-Gemeindebehörde ihren Aufgaben nicht nachkommt und das öffentliche
-Interesse dies rechtfertigt, erlässt das DUR die nötigen Massnahmen auf
-Kosten der Säumigen.
-Art. 10
-Kompetenzen
-1
-Die DUS ist die zuständige Behörde für die Durchführung des Verfahrens
-und die technische Begutachtung der Zonen- und Arealplanentwürfe. Das
-DUR übt alle Kompetenzen aus, die nicht ausdrücklich einer anderen Behörde
-zugeordnet werden.
-2
-Generell oder von Fall zu Fall kann der Vorsteher des DUR seine
-Kompetenzen delegieren.
-Art. 11
-Strafbestimmungen
-Die Übertretungen dieses Reglementes werden gemäss Artikel 39 ff.
-GVGSchG bestraft.
-Art. 12
-Schlussbestimmungen
-1
-Die bezeichneten Behörden werden mit der Ausführung des vorliegenden
-Reglementes betraut, welches nach dessen Veröffentlichung im Amtsblatt in
-Rechtskraft erwächst.
-2
-Die bestehenden Zonen und Areale, die weder öffentlich aufgelegt, noch im
-Rahmen des Revisionsverfahrens der kommunalen Zonennutzungspläne zur
-Genehmigung überwiesen wurden, werden dem Verfahren unterstellt, das in
-den Bestimmungen dieses Reglementes vorgesehen ist.
-So beschlossen im Staatsrat zu Sitten, den 31. Januar 1996.
-Der Präsident des Staatsrates: Dr. Bernard Bornet
-Der Staatskanzler. Henri v. Roten
+<sup>1</sup> Das vorliegende Reglement präzisiert das Verfahren für die Ausscheidung von Grundwasserschutzzonen und -arealen sowie Gewässerschutzbereichen (nachstehend: Schutzzonen, -areale und -bereiche) fest.
 
-Powered by TCPDF (www.tcpdf.org)
+###### Art. 2 Vollzugshilfe
+
+<sup>1</sup> Das zuständige Departement oder die für den Gewässerschutz zuständige Dienststelle (nachstehend: Dienststelle) kann Vollzugshilfen erlassen.
+
+###### Art. 3 Verfahren
+
+<sup>1</sup> Vor der öffentlichen Auflage sind der Entwurf des Plans im Massstab 1:10'000 der Schutzzonen, -areale und -bereiche sowie der Entwurf der Vorschriften über die zu treffenden Schutzvorkehrungen und die durchzusetzenden Eigentumsbeschränkungen der Dienststelle einzureichen, zusammen mit einem hydrogeologischen Bericht, der den einschlägigen kantonalen Anforderungen zu entsprechen hat.
+
+<sup>2</sup> Gleichzeitig sind der Dienststelle die Geodaten zum Planentwurf der Schutzzonen, -areale und -bereiche in dem von den kantonalen Bestimmungen über die Geoinformation festgelegten Format zu übermitteln.
+
+<sup>3</sup> Die Dienststelle nimmt die neuen Geodaten in die kantonale Gewässerschutzkarte auf; die entsprechenden Schutzzonen, -areale und -bereiche werden in der Gewässerschutzkarte mit einem provisorischen Rechtsstatus wiedergegeben.
+
+<sup>4</sup> Das Gesuch um öffentliche Auflage ist vom Inhaber der Wasserfassung bei der Gemeinde zu beantragen beziehungsweise bei all jenen Gemeinden gleichzeitig, deren Territorium tangiert ist. Bemerkungen und begründete Einsprachen können den Gemeindebehörden innert einer Frist von 30 Tagen ab Bekanntgabe der Auflage im Amtsblatt eingereicht werden. Nach Durchführung der Einspracheverhandlungen leitet die Gemeinde beziehungsweise leiten die betroffenen Gemeinden das Dossier mit den Einsprachen und Briefcouverts im Original, den Ergebnissen der Einspracheverhandlungen und ihrer beziehungsweise ihren Stellungnahmen an die Dienststelle weiter.
+
+<sup>5</sup> Das Departement, beziehungsweise falls mehrere Gemeinden betroffen sind der Staatsrat, entscheidet erstinstanzlich über die Einsprachen und die Planentwürfe der Schutzzonen, -areale und -bereiche sowie der zugehörigen Vorschriften.
+
+<sup>6</sup> Die Geodaten zu den genehmigten Plänen der Schutzzonen, -areale und -bereiche werden von der Dienststelle in die kantonale Gewässerschutzkarte übertragen.
+
+###### Art. 4 Koordination
+
+<sup>1</sup> Falls das Gebiet mehrerer Gemeinden von einem Planentwurf für Schutzzonen, -areale und -bereiche tangiert wird, sorgt die Dienststelle für die Koordination der Verfahren.
+
+<sup>2</sup> Die Schutzzonen, -areale und Bereiche werden von den Gemeinden als Hinweis in ihre Zonennutzungspläne (ZNP) eingetragen. Sie sorgen für die Anpassung ihres Bau- und Zonenreglements (GBZR) und gegebenenfalls ihres ZNP.
+
+###### Art. 5 Aufhebung
+
+<sup>1</sup> Das Reglement betreffend das Verfahren über die Ausscheidung von Grundwasserschutzzonen und -arealen vom 31. Januar 1996 ist aufgehoben.
+
+###### Art. 6 Schlussbestimmungen
+
+<sup>1</sup> Die bezeichneten Behörden sorgen für den Vollzug des vorliegenden Reglements, welches mit seinem Erscheinen im Amtsblatt in Kraft tritt.
+
+CSW BO/Abl. 37/2015
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 02.09.2015 | 11.09.2015 | Erlass | Erstfassung | BO/Abl. 37/2015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 02.09.2015 | 11.09.2015 | Erstfassung | BO/Abl. 37/2015 |
