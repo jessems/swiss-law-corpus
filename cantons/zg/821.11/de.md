@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.11"
 title: "Verordnung über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/102754/de"
+version: "2015-09-12"
+source: "https://www.lexfind.ch/tolv/102758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19877"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über das Gesundheitswesen im Kanton Zug
 (Gesundheitsverordnung, GesV)
-Vom 30. Juni 2009 (Stand 1. Januar 2015)
+Vom 30. Juni 2009 (Stand 12. September 2015)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf das Bundesgesetz über die universitären Medizinalberufe vom
@@ -203,18 +203,17 @@ Berufshaftpflichtversicherung im Sinne von § 18 GesG1) gedeckt sein.
 § 8
 Dienstleistungserbringerinnen und Dienstleistungserbringer
 1
-Ausländische Dienstleistungserbringerinnen und Dienstleistungserbringer
-im Sinne von § 7 Abs. 1 GesG2) haben der Gesundheitsdirektion die gemäss
-Art. 13 der Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen 3) erforderlichen Diplome und Bestätigungen sowie eine Kopie ihrer auch für die Schweiz gültigen
-Berufshaftpflichtversicherung beizubringen. Inländische Dienstleistungserbringerinnen und -erbringer haben eine Kopie der Berufsausübungsbewilligung, eine Unbedenklichkeitserklärung (Certificate of Good Standing) der
-Aufsichtsbehörde des Niederlassungskantons sowie eine Kopie ihrer Berufshaftpflichtversicherung einzureichen.
+Der Meldung nach § 7 Abs. 1 GesG2) ist ein Nachweis der Berufsausübungsbewilligung, eine aktuelle Unbedenklichkeitserklärung (Certificate
+of Good Standing) der Aufsichtsbehörde des Niederlassungskantons im Original sowie ein Nachweis der Berufshaftpflichtversicherung beizulegen. *
 2
-Zur Erbringung ihrer Dienstleistung sind sie berechtigt, sobald sie im Besitze der zustimmenden Kenntnisnahme der Gesundheitsdirektion sind. Die
-Meldung gilt pro Kalenderjahr.
+Die Dienstleistung darf erbracht werden, sobald die Gesundheitsdirektion
+mitgeteilt hat, dass der Erbringung der Dienstleistung nichts entgegensteht.
+Die Meldung ist zu erneuern für jedes weitere Kalenderjahr, in dem die
+Dienstleistung erbracht werden soll, sowie bei einer Änderung der gemeldeten Angaben. *
 § 9
 Verlängerung der Bewilligung
 1
-Zum Nachweis einer in physischer und psychischer Hinsicht einwandfreien Berufsausübung ist dem Gesuch um Verlängerung der Berufsausübungsbewilligung gemäss § 11 Abs. 2 GesG4) ein aktuelles vertrauensärztliches
+Zum Nachweis einer in physischer und psychischer Hinsicht einwandfreien Berufsausübung ist dem Gesuch um Verlängerung der Berufsausübungsbewilligung gemäss § 11 Abs. 2 GesG3) ein aktuelles vertrauensärztliches
 Zeugnis beizulegen.
 
 2.2. Unselbstständige Tätigkeit
@@ -223,22 +222,20 @@ Begriff
 1
 Unselbstständig Tätige arbeiten im Namen und auf Rechnung und unter
 der fachlichen Verantwortung der selbstständig tätigen Person.
+2
+Die Bewilligungen sind stets von der selbstständig tätigen Person einzuholen und können mit Einschränkungen in fachlicher, zeitlicher und räumlicher Hinsicht sowie mit Auflagen verbunden werden.
+
 1)
 2)
 3)
-4)
 
 BGS 821.1
 BGS 821.1
-SR 811.112.0
 BGS 821.1
 
 5
 
 821.11
-2
-
-Die Bewilligungen sind stets von der selbstständig tätigen Person einzuholen und können mit Einschränkungen in fachlicher, zeitlicher und räumlicher Hinsicht sowie mit Auflagen verbunden werden.
 § 11
 Assistenz
 1
@@ -251,6 +248,19 @@ Medizinalberufe1) zu erfüllen.
 3
 Angehörige anderer Berufe im Gesundheitswesen zur Assistenz bedürfen
 keiner Bewilligung. Sie benötigen jedoch das für die selbstständige Tätigkeit erforderliche Diplom.
+§ 11a *
+Medizinische Praxisassistentinnen und -assistenten (MPA)
+1
+Medizinische Praxisassistentinnen und -assistenten arbeiten im Namen
+und auf Rechnung ihrer Arbeitgeberin oder ihres Arbeitgebers und unter der
+Verantwortung einer Ärztin oder eines Arztes mit einer Berufsausübungsbewilligung gemäss § 6 GesG2).
+2
+Sie verfügen über eine abgeschlossene Berufsausbildung mit einem eidgenössischen Fähigkeitszeugnis oder einem als gleichwertig anerkannten Ausweis.
+3
+Die gemäss Abs. 1 verantwortliche Person darf Tätigkeiten an die medizinischen Praxisassistentinnen und -assistenten delegieren, soweit diese durch
+die abgeschlossene Berufsausbildung bzw. ergänzende Sachkundenachweise dazu befähigt sind. Die Delegation hat patientenspezifisch und schriftlich
+zu erfolgen. Die Erhebung von Befunden nach strukturierten und standardisierten Vorgaben ist delegierbar; nicht delegierbar sind die Diagnose- und
+die Indikationsstellung.
 § 12
 Ärztliche Praxisassistenz
 1
@@ -258,6 +268,16 @@ Hausärztinnen und Hausärzte, die sich bei der Weiterbildung ärztliche Praxisa
 Rahmen des Ausbildungsprogramms eine Lehrpraktikerbewilligung der Gesundheitsdirektion.
 2
 § 11 Abs. 1 kommt nicht zur Anwendung.
+
+1)
+2)
+
+6
+
+SR 811.11
+BGS 821.1
+
+821.11
 § 13
 Praktikantin / Praktikant
 1
@@ -273,19 +293,11 @@ kann sie verlängert werden.
 Aufsicht
 1
 Die selbstständig tätige Person beaufsichtigt die Tätigkeit ihrer Assistenzen und Praktikantinnen und Praktikanten.
-1)
-
-6
-
-SR 811.11
-
-821.11
 2
-
 Bei kurzzeitiger Abwesenheit gewährleistet sie ihre Erreichbarkeit.
+3
 Praktikantinnen und Praktikanten dürfen nur unter ständiger Aufsicht einer
 universitären Medizinalperson Tätigkeiten im Sinne von § 6 GesG1) vornehmen.
-3
 
 2.3. Rechte und Pflichten bei der Berufsausübung
 § 15
@@ -303,6 +315,13 @@ b) Ausübung der Tätigkeit an mehr als einem Standort;
 c) Namenswechsel;
 d) Änderungen betreffend der zur Assistenz bewilligten universitären
 Medizinalpersonen.
+1)
+
+BGS 821.1
+
+7
+
+821.11
 § 17
 Notfalldienst
 1
@@ -314,16 +333,7 @@ Auskündungen dürfen keinen rechtswidrigen Inhalt haben, nicht aufdringlich sei
 2
 Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel,
 die über akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden.
-
-1)
-
-BGS 821.1
-
-7
-
-821.11
 3
-
 Die Verwendung von Fachtiteln und die Bezeichnung als Spezialistin oder
 Spezialist sowie die Bezeichnung als Fach- oder Spezialpraxis für eine bestimmte Richtung setzen einen entsprechenden eidgenössischen oder eidgenössisch anerkannten ausländischen Weiterbildungstitel oder einen Weiterbildungstitel eines gesamtschweizerischen Berufsverbandes voraus.
 4
@@ -343,15 +353,6 @@ Berufe wird erteilt, sofern die persönlichen Voraussetzungen im Sinne von
 § 9 Abs. 1 Bst. b und c GesG1) und die folgenden fachlichen Voraussetzungen erfüllt sind:
 a) Akupunktur: Eidgenössisch oder kantonal anerkanntes Diplom oder
 ein als gleichwertig anerkanntes Diplom.
-b) Augenoptik:
-1.
-Eidgenössisches Fähigkeitszeugnis oder ein als gleichwertig anerkannter Ausweis, soweit sich die Tätigkeit auf Beratung, Anpassung und Verkauf von Sehhilfen nach Verordnung einer berechtigten Fachperson beschränkt;
-2.
-Bachelor of Science (FH) in Optometrie, sofern die Tätigkeit zusätzlich Funktionstests, Korrektionsbestimmungen oder Kontaktlinsenanpassungen umfasst.
-c) Dentalhygiene: Eidgenössisch anerkanntes Diplom einer höheren
-Fachschule oder ein als gleichwertig anerkanntes Diplom.
-d) Drogistin und Drogist: Eidgenössisch anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
-
 1)
 
 8
@@ -359,10 +360,19 @@ d) Drogistin und Drogist: Eidgenössisch anerkanntes Diplom einer höheren Fachs
 BGS 821.1
 
 821.11
-e)
+b)
 
-Ergotherapie: Eidgenössisches Diplom als Bachelor of Science (FH)
-in Ergotherapie oder ein als gleichwertig anerkanntes Diplom.
+Augenoptik:
+1.
+Eidgenössisches Fähigkeitszeugnis oder ein als gleichwertig anerkannter Ausweis, soweit sich die Tätigkeit auf Beratung, Anpassung und Verkauf von Sehhilfen nach Verordnung einer berechtigten Fachperson beschränkt;
+2. * Eidgenössisch anerkanntes Diplom als Bachelor of Science (FH)
+in Optometrie oder ein als gleichwertig anerkanntes Diplom, sofern die Tätigkeit zusätzlich Funktionstests, Korrektionsbestimmungen oder Kontaktlinsenanpassungen umfasst.
+c) Dentalhygiene: Eidgenössisch anerkanntes Diplom einer höheren
+Fachschule oder ein als gleichwertig anerkanntes Diplom.
+d) Drogistin und Drogist: Eidgenössisch anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
+e) * Ergotherapie: Eidgenössisch anerkanntes Diplom als Bachelor of
+Science (FH) in Ergotherapie oder ein als gleichwertig anerkanntes
+Diplom.
 f)
 Ernährungsberatung: Eidgenössisch anerkanntes Diplom als Bachelor
 of Science (FH) in Ernährungsberatung oder ein als gleichwertig anerkanntes Diplom.
@@ -378,24 +388,12 @@ oder eine als gleichwertig anerkannte Ausbildung.
 j)
 Medizinische Logopädie: Die Erfüllung der in Art. 50 der Verordnung
 über die Krankenversicherung1) genannten Anforderungen.
-k) Medizinische Massage: Eidgenössischer Fachausweis des Bundesamtes für Berufsbildung und Technologie (BBT) oder ein als gleichwertig anerkannter Ausweis.
+k) * Medizinische Massage: Eidgenössischer Fachausweis des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) oder ein als
+gleichwertig anerkannter Ausweis.
 l)
 Osteopathie: Interkantonales Diplom der Schweizerischen Konferenz
 der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) oder
 ein als gleichwertig anerkanntes Diplom.
-m) Pflege: Eidgenössisch anerkanntes Diplom einer höheren Fachschule
-oder ein eidgenössisch anerkanntes Diplom als Bachelor of Science
-(FH) in Pflege oder ein als gleichwertig anerkanntes Diplom.
-n) Physiotherapie: Eidgenössisch anerkanntes Diplom als Bachelor of
-Science (FH) in Physiotherapie oder ein als gleichwertig anerkanntes
-Diplom.
-o) Podologie: Höhere eidgenössische Fachausbildung oder ein als gleichwertig anerkannter Ausweis.
-p) Rettungssanität: Eidgenössisch anerkanntes Diplom einer höheren
-Fachschule oder ein als gleichwertig anerkanntes Diplom.
-2
-Sofern Zweifel bestehen, dass ein anderer gleichwertiger Ausweis vorliegt,
-kann die Gesundheitsdirektion die Bewilligung davon abhängig machen,
-dass die Gesuchstellerin oder der Gesuchsteller eine zusätzliche Prüfung ablegt.
 
 1)
 
@@ -404,17 +402,33 @@ SR 832.102
 9
 
 821.11
+m)
+
+Pflege: Eidgenössisch anerkanntes Diplom einer höheren Fachschule
+oder ein eidgenössisch anerkanntes Diplom als Bachelor of Science
+(FH) in Pflege oder ein als gleichwertig anerkanntes Diplom.
+n) Physiotherapie: Eidgenössisch anerkanntes Diplom als Bachelor of
+Science (FH) in Physiotherapie oder ein als gleichwertig anerkanntes
+Diplom.
+o) Podologie: Höhere eidgenössische Fachausbildung oder ein als gleichwertig anerkannter Ausweis.
+p) Rettungssanität: Eidgenössisch anerkanntes Diplom einer höheren
+Fachschule oder ein als gleichwertig anerkanntes Diplom.
+q) * Tierphysiotherapie: Eidgenössisches Diplom des Staatssekretariats für
+Bildung, Forschung und Innovation (SBFI) oder ein als gleichwertig
+anerkanntes Diplom.
+2
+Sofern Zweifel bestehen, dass ein anderer gleichwertiger Ausweis vorliegt,
+kann die Gesundheitsdirektion die Bewilligung davon abhängig machen,
+dass die Gesuchstellerin oder der Gesuchsteller eine zusätzliche Prüfung ablegt.
 § 20
 Gesuchstellung
 1
 Dem Gesuch sind folgende Unterlagen im Original beizufügen:
 a) Angaben über die Ausbildung und Berufserfahrung (Curriculum Vitae);
-b) Prüfungsausweise;
-c) Handlungsfähigkeitszeugnis der zuständigen Behörde am letzten
-Wohnsitz;
-d) Certificate of Good Standing von der zuständigen Aufsichtsbehörde
-am letzten Arbeitsort;
-e) Strafregisterauszug.
+b) * der Nachweis der abgeschlossenen Ausbildung;
+c) * ein aktuelles Handlungsfähigkeitszeugnis;
+d) * eine aktuelle Unbedenklichkeitserklärung (Certificate of Good Standing) der Aufsichtsbehörde am letzten Arbeitsort;
+e) * ein aktueller Strafregisterauszug.
 2
 Die Gesundheitsdirektion kann weitere Unterlagen einfordern.
 § 21
@@ -424,6 +438,10 @@ Bei Abwesenheit der selbstständig tätigen Person infolge Ferien, Krankheit und
 2
 Die selbstständig tätige Person hat hierzu bei der Gesundheitsdirektion
 eine entsprechende Bewilligung einzuholen. Die Bewilligung kann an Bedingungen und Auflagen geknüpft sowie befristet werden.
+
+10
+
+821.11
 § 22
 Dienstleistungserbringerinnen und Dienstleistungserbringer
 1
@@ -435,18 +453,10 @@ Binnenmarktgesetz1)
 Für die Erteilung der Berufsausübungsbewilligung gemäss Art. 3 Binnenmarktgesetz ist eine Kopie der gültigen Berufsausübungsbewilligung und
 eine aktuelle Unbedenklichkeitserklärung (Certificate of Good Standing)
 des bisherigen Niederlassungskantons sowie der Nachweis einer angemessenen Berufshaftpflichtversicherung auf den Zeitpunkt der Tätigkeitsaufnahme im Kanton Zug einzureichen. Die Gesundheitsdirektion kann im Einzelfall weitere Unterlagen einfordern.
-
-1)
-
-10
-
-SR 943.02
-
-821.11
 § 24
 Verlängerung der Bewilligung
 1
-Für die Verlängerung der Bewilligung im Sinne von § 11 Abs. 2 GesG1)
+Für die Verlängerung der Bewilligung im Sinne von § 11 Abs. 2 GesG2)
 kommt § 9 zur Anwendung.
 
 3.2. Psychologische Psychotherapie
@@ -454,7 +464,7 @@ kommt § 9 zur Anwendung.
 Bewilligung *
 1
 Die Bewilligung für die privatwirtschaftliche Ausübung der Psychotherapie in eigener fachlicher Verantwortung wird erteilt, sofern die Voraussetzungen gemäss dem Bundesgesetz über die Psychologieberufe (PsyG) vom
-18. März 20112) erfüllt sind. *
+18. März 20113) erfüllt sind. *
 a) * …
 b) * …
 c) * …
@@ -466,41 +476,35 @@ c) * …
 
 …
 
+1)
+2)
+3)
+
+SR 943.02
+BGS 821.1
+SR 935.81
+
+11
+
+821.11
 § 28
 Ergänzende Bestimmungen
 1
-Für die Gesuchstellung und Vertretung im Rahmen der selbstständigen Tätigkeit finden die §§ 20 f. analog Anwendung. Für die Verlängerung der Berufsausübungsbewilligung im Sinne von § 11 Abs. 2 GesG3) gilt § 9.
+Für die Gesuchstellung und Vertretung im Rahmen der selbstständigen Tätigkeit finden die §§ 20 f. analog Anwendung. Für die Verlängerung der Berufsausübungsbewilligung im Sinne von § 11 Abs. 2 GesG1) gilt § 9.
 2
 Für Dienstleistungserbringerinnen und Dienstleistungserbringer im Sinne
-von § 7 GesG4) und Gesuchstellende in Anwendung von Art. 3 Binnenmarktgesetz5) gelten §§ 22 f. sinngemäss.
+von § 7 GesG2) und Gesuchstellende in Anwendung von Art. 3 Binnenmarktgesetz3) gelten §§ 22 f. sinngemäss.
 
 3.3. Unselbstständige Tätigkeit
 § 29
 Assistenz
 1
 Assistenzen arbeiten im Namen und auf Rechnung und unter der Verantwortung der selbstständig tätigen Person.
-1)
-2)
-3)
-4)
-5)
-
-BGS 821.1
-SR 935.81
-BGS 821.1
-BGS 821.1
-SR 943.02
-
-11
-
-821.11
 2
-
 Sie verfügen über eine entsprechend abgeschlossene Berufsausbildung.
+3
 Es dürfen ihnen nur Tätigkeiten übertragen werden, zu deren Ausführung
 auch die selbstständig Tätigen berechtigt sind.
-3
-
 § 30
 Praktikantin / Praktikant
 1
@@ -515,6 +519,17 @@ Die selbstständig tätige Person hat die unter ihrer Verantwortung arbeitenden 
 2
 Die Gesundheitsdirektion kann die Zahl der unselbstständig Tätigen beschränken, sofern dies im Interesse einer sorgfältigen Berufsausübung geboten ist.
 
+1)
+2)
+3)
+
+12
+
+BGS 821.1
+BGS 821.1
+SR 943.02
+
+821.11
 3.4. Rechte und Pflichten bei der Berufsausübung
 § 32
 Art und Umfang der Berufsausübung
@@ -529,22 +544,14 @@ Der Beruf kann im eigenen Namen und auf eigene Rechnung oder eigenverantwortlich
 Wer die fachliche Verantwortung einem anderen überträgt, ist neben diesem für die Einhaltung der Vorschriften und für die Tätigkeit des Personals
 verantwortlich. Vertrauensunwürdigen Personen kann die Gesundheitsdirektion verbieten, medizinische Verrichtungen auf ihre Rechnung durch eine
 andere Person ausführen zu lassen.
-
-1)
-
-12
-
-BGS 821.1
-
-821.11
 § 34
 Heilmittel
 1
 Es dürfen von der selbstständig tätigen Person nur diejenigen nicht rezeptpflichtigen Heilmittel bezogen und angewendet werden, die üblicherweise
 zum Tätigkeitsbereich und zur sorgfältigen Berufsausübung im Sinne von
-§ 16 GesG1) gehören.
+§ 16 GesG2) gehören.
 2
-Fachpersonen im Sinne von Art. 27a Abs. 2 Arzneimittelverordnung2) sind
+Fachpersonen im Sinne von Art. 27a Abs. 2 Arzneimittelverordnung3) sind
 berechtigt, die in ihrem Beruf notwendigen rezeptpflichtigen Arzneimittel
 anzuwenden.
 § 35
@@ -553,54 +560,57 @@ Auskündung
 Das Täuschungsverbot im Sinne von § 18 Abs. 1 ist zu beachten. Insbesondere dürfen Firmenschilder, Inserate, Diplome und Berufsbezeichnungen
 keine Täuschungen über die Berechtigung und die Ausbildung bewirken.
 
+1)
+2)
+3)
+
+BGS 821.1
+BGS 821.1
+SR 812.212.21
+
+13
+
+821.11
 4. Bewilligungsfreie Tätigkeiten
 § 36
 Meldepflicht
 1
 Personen, die gewerbsmässig bewilligungsfreie Tätigkeiten im Sinne von
-§ 8 GesG3) ausüben, haben der Gesundheitsdirektion vor Aufnahme der Tätigkeit insbesondere folgende Unterlagen einzureichen:
+§ 8 GesG1) ausüben, haben der Gesundheitsdirektion vor Aufnahme der Tätigkeit insbesondere folgende Unterlagen einzureichen:
 a) Detaillierte Beschreibung der bisherigen und der vorgesehenen Tätigkeit;
 b) Nachweis über besuchte Kurse und autodidaktisch erworbene Kenntnisse.
 § 37
 Pflichten
 1
-Personen, die bewilligungsfreie Tätigkeiten im Sinnen von § 8 GesG4) ausüben, haben insbesondere folgende Pflichten zu beachten:
+Personen, die bewilligungsfreie Tätigkeiten im Sinnen von § 8 GesG2) ausüben, haben insbesondere folgende Pflichten zu beachten:
 a) Sie dürfen weder bewilligungspflichtige Tätigkeiten ausüben, noch
 dürfen sie auf medizinische Begriffe gestützte Diagnosen stellen;
 b) Es ist ihnen erlaubt, nicht rezeptpflichtige komplementärmedizinische
 Arzneimittel zu beziehen und anzuwenden sowie freiverkäufliche Arzneimittel der Kat. E abzugeben;
+c) Sie sind verpflichtet, die sie aufsuchenden Personen darüber zu informieren, dass sie nicht universitäre Medizinalpersonen sind und auch
+keinen bewilligungspflichtigen Gesundheitsberuf ausüben;
+d) Sie müssen alles unterlassen, was die sie aufsuchenden Personen davon abhalten könnte, die Hilfe einer universitären Medizinalperson
+oder einer Vertreterin oder eines Vertreters eines bewilligungspflichtigen Gesundheitsberufes in Anspruch zu nehmen;
+e) Sie haben die Kundschaft darüber zu informieren, dass sie keinen Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung
+erheben können.
+§ 38
+Auskündung
+1
+Personen, die bewilligungsfreie Tätigkeiten im Sinne von § 8 GesG3) anbieten, dürfen sich nur mit der Angabe von Kontaktdaten und dem Beschrieb ihrer Tätigkeit auskünden.
 
 1)
 2)
 3)
-4)
+
+14
 
 BGS 821.1
-SR 812.212.21
 BGS 821.1
 BGS 821.1
-
-13
 
 821.11
-c)
-
-Sie sind verpflichtet, die sie aufsuchenden Personen darüber zu informieren, dass sie nicht universitäre Medizinalpersonen sind und auch
-keinen bewilligungspflichtigen Gesundheitsberuf ausüben;
-Sie müssen alles unterlassen, was die sie aufsuchenden Personen davon abhalten könnte, die Hilfe einer universitären Medizinalperson
-oder einer Vertreterin oder eines Vertreters eines bewilligungspflichtigen Gesundheitsberufes in Anspruch zu nehmen;
-Sie haben die Kundschaft darüber zu informieren, dass sie keinen Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung
-erheben können.
-
-d)
-
-e)
-
-§ 38
-Auskündung
-1
-Personen, die bewilligungsfreie Tätigkeiten im Sinne von § 8 GesG1) anbieten, dürfen sich nur mit der Angabe von Kontaktdaten und dem Beschrieb ihrer Tätigkeit auskünden.
 2
+
 Nicht erlaubt sind täuschende Inhalte, medizinische Begriffe, auf medizinische Begriffe gestützte Diagnosen, Laienzeugnisse, Zuschriften sowie das
 Zusichern von Heilerfolgen und entsprechende bildliche Darstellungen.
 
@@ -622,20 +632,20 @@ a)
 b)
 
 c)
-1)
+d)
+e)
+f)
+g)
+h)
+i)
+k)
 
-14
+§ 41
 
 Leitbild sowie Betriebs- und Leistungskonzepte;
 Zweckmässige Führungsorganisation (insbesondere Organisationsreglemente, Organigramm, Funktionsdiagramme, Qualitätsmanagement,
 Dokumentation, Kommunikation, erforderliche Statistiken, Datenschutz, Haftpflicht, Katastrophenpläne);
 Operative Leitungsorgane und verantwortliche Personen;
-BGS 821.1
-
-821.11
-d)
-e)
-
 Nach Zahl und beruflicher Qualifikation erforderliches Personal;
 Vertretung und Aufsicht richten sich sinngemäss nach §§ 6 f. und 14
 sowie §§ 21 und 31;
@@ -646,28 +656,23 @@ und Dritten;
 Transparente Taxgestaltung;
 Organisatorische Vorgaben betreffend Sicherheitssystemen sowie
 Schutz des Personals.
-
-f)
-g)
-h)
-i)
-k)
-
-§ 41
-
 Infrastrukturelle Zulassungskriterien
 
 1
 
 a)
 b)
+
+Zweckmässige und sichere Verkehrswege;
+Zweckmässige Patientenzimmer (stationäre Institutionen);
+15
+
+821.11
 c)
 d)
 
 e)
 
-Zweckmässige und sichere Verkehrswege;
-Zweckmässige Patientenzimmer (stationäre Institutionen);
 Erforderliche Geräte, Anlagen und Hilfsmittel;
 Zweckmässige und entsprechend eingerichtete Funktionsräume
 (Administration, Technischer Dienst, Hauswirtschaft, Medizin, Pflege
@@ -688,14 +693,6 @@ Vertretungen unterstehen der Bewilligungspflicht im Sinne von § 21.
 3
 Die Gesundheitsdirektion kann einzelne Betriebe oder bestimmte Betriebsarten generell unter die spezielle Bewilligungspflicht stellen, sofern dies die
 sorgfältige und sichere Leistungserbringung erfordert.
-
-1)
-
-BGS 821.1
-
-15
-
-821.11
 § 43
 Richtlinien
 1
@@ -712,6 +709,13 @@ Unselbstständig Tätige
 Für die Beschäftigung von Assistenzen sowie Praktikantinnen und Praktikanten gelten die §§ 11 und 13 f. sowie §§ 29 ff. sinngemäss.
 2
 Spitäler, Kliniken sowie öffentliche Apotheken und tierärztliche Praxisbetriebe können Assistenzen sowie Praktikantinnen und Praktikanten ohne Bewilligung beschäftigen, §§ 11 Abs. 1 und 13 Abs. 2 und 3 finden keine Anwendung.
+1)
+
+16
+
+BGS 821.1
+
+821.11
 § 46
 Auskündung
 1
@@ -733,18 +737,8 @@ Transplantationen
 1
 Das Zuger Kantonsspital ist Koordinationsstelle im Kanton Zug im Sinne
 von Art. 56 Transplantationsgesetz2).
-1)
-2)
-
-16
-
-BGS 821.1
-SR 810.21
-
-821.11
 2
-
-Die unabhängige Instanz nach Art. 13 Abs. 2 Bst. i Transplantationsgesetz1) ist die Ethikkommission im Sinne von § 63 GesG2). Die begründeten
+Die unabhängige Instanz nach Art. 13 Abs. 2 Bst. i Transplantationsgesetz3) ist die Ethikkommission im Sinne von § 63 GesG4). Die begründeten
 Gesuche sind bei der Ethikkommission direkt einzureichen.
 
 7. Gesundheitsförderung, Prävention und weitere Aufgaben
@@ -753,8 +747,25 @@ Gesuche sind bei der Ethikkommission direkt einzureichen.
 Suchtprävention und Suchtberatung
 1
 Suchtprävention und Suchtberatung werden durch das Amt für Gesundheit sichergestellt. Die auf amtliche Anordnung besuchte Suchtberatung ist
-gebührenpflichtig (Ziff. 38 Verwaltungsgebührentarif3)). *
+gebührenpflichtig (Ziff. 38 Verwaltungsgebührentarif5)). *
+
+1)
+2)
+3)
+4)
+5)
+
+BGS 821.1
+SR 810.21
+SR 810.21
+BGS 821.1
+BGS 641.1
+
+17
+
+821.11
 2
+
 Soweit der Beizug einer Fachärztin oder eines Facharztes für Psychiatrie
 und Psychotherapie notwendig ist, wird diese Funktion durch die Ambulanten Psychiatrischen Dienste sichergestellt. Das Aufgabengebiet umfasst namentlich psychiatrisch-psychotherapeutische Abklärungen und Behandlungen sowie psychiatrische Begutachtungen. Diese Leistungen werden nach
 den gültigen Medizinaltarifen in Rechnung gestellt.
@@ -763,7 +774,7 @@ Das Amt für Gesundheit kann im Rahmen einer Suchtberatung bei den zuständigen 
 4
 Die Suchtberaterinnen und -berater des Amtes für Gesundheit unterliegen
 bei der Durchführung von Suchtberatungen der Dokumentationspflicht von
-§ 36 GesG4). *
+§ 36 GesG1). *
 § 50
 Nichtraucherschutz
 1
@@ -771,21 +782,7 @@ Der flächenmässige Anteil der rauchfreien Räume muss während der gesamten Ö
 2
 Die Betriebsorganisation ist so zu gestalten, dass die Kundschaft keinesfalls gezwungen ist, einen Raucherraum zu betreten. Dies gilt namentlich
 für Wirtschaftsflächen, Garderoben, Toiletten sowie Zahl- und Warenausgabestellen sowie deren Zugänge.
-1)
-2)
-3)
-4)
-
-SR 810.21
-BGS 821.1
-BGS 641.1
-BGS 821.1
-
-17
-
-821.11
 3
-
 Als geschlossen gilt jeder in allen Dimensionen rauchundurchlässig begrenzte Raum. Fenster, Türen, Lüftungsvorrichtungen und dergleichen werden nicht berücksichtigt. Diese sind so zu konstruieren und zu bedienen,
 dass möglichst kein Rauch in einen Nichtraucherraum gelangen kann.
 4
@@ -800,6 +797,13 @@ Für die Berechnung der Gesamtfläche werden alle ganz oder teilweise dem
 Betrieb dienenden geschlossenen Räume vollständig angerechnet, soweit sie
 den Gästen zugänglich sind. Dies sind namentlich Restaurationsflächen inklusive Bartresen, Garderoben, Toiletten sowie deren Zugänge.
 
+1)
+
+18
+
+BGS 821.1
+
+821.11
 7.2. Weitere Aufgaben
 § 52
 Rettungsdienst
@@ -820,9 +824,6 @@ Geburt oder in einem Geburtshaus sowie für die entsprechende Pflege der
 Wöchnerinnen im Wochenbett beträgt für frei praktizierende Hebammen
 und Entbindungspfleger je Fr. 400.–.
 
-18
-
-821.11
 8. Bäder und Badewasser
 § 54
 Geltungsbereich
@@ -839,6 +840,10 @@ Grundsatz
 1
 Bäder sind so anzulegen und zu betreiben, dass die Gesundheit der Benutzerinnen und Benutzer sowie des Personals nicht gefährdet wird, insbesondere nicht durch Krankheitserreger beziehungsweise durch mangelhafte
 Qualität des Badewassers oder des Hygienezustands der Einrichtungen.
+
+19
+
+821.11
 § 56
 Projektgenehmigung und Betriebsbewilligung
 1
@@ -858,12 +863,7 @@ Bei Bädern mit künstlichen Becken sind für den Bau und Betrieb sowie
 insbesondere für die Qualität des Bade- und Duschwassers die Norm 385/1
 des Schweizerischen Ingenieur- und Architektenvereins (SIA) über die Anforderungen an das Wasser und die Wasseraufbereitungsanlagen in
 Gemeinschaftsbädern und die Empfehlungen des Bundesamtes für Gesundheit (BAG) zum Schutz vor Legionellen massgebend.
-
-19
-
-821.11
 2
-
 Für öffentliche See- und Flussbäder gelten die Empfehlungen des BAG für
 die hygienische Beurteilung von See- und Flussbädern vom 21. Februar
 1990.
@@ -879,7 +879,12 @@ Mitwirkungs- und Meldepflicht
 1
 Die Betreiberinnen und Betreiber von öffentlichen Bädern sind verpflichtet, den Kontrollorganen Auskünfte zu erteilen, Einsicht in Unterlagen und
 Zutritt zu allen Einrichtungen zu gewähren sowie Probenahmen zu ermöglichen.
+
+20
+
+821.11
 2
+
 Sie haben ausserordentliche Vorkommnisse wie gehäuftes Auftreten von
 Haut- und Augenreizungen oder von asthmatischen Symptomen unverzüglich dem Amt für Verbraucherschutz zu melden.
 § 60
@@ -899,12 +904,7 @@ Massnahmen
 1
 Genügen das Badewasser oder die Einrichtungen den Anforderungen
 nicht, so ordnet das Amt für Verbraucherschutz die zur Behebung der Mängel notwendigen Massnahmen an.
-
-20
-
-821.11
 2
-
 Falls sich Mängel nicht auf andere Weise beheben lassen, kann das Amt
 für Verbraucherschutz im Fall einer möglichen Gesundheitsgefährdung die
 sofortige Schliessung eines Bades verfügen mit Meldung an die Gesundheitsdirektion und die Gesundheitsbehörde der Einwohnergemeinde.
@@ -922,9 +922,19 @@ Die Kosten für die periodischen Kontrollen des Badewassers von öffentlichen Se
 2
 Die Höhe der Gebühren des Amtes für Verbraucherschutz richtet sich nach
 dem Gebührentarif für die Lebensmittelkontrolle2).
+1)
+2)
+
+BGS 821.1 (§§ 5, 55 und 57)
+BGS 824.26
+
+21
+
+821.11
 3
+
 Im Übrigen richten sich die Gebühren nach Ziffer 20 und subsidiär nach
-Ziffer 38 des Verwaltungsgebührentarifs3).
+Ziffer 38 des Verwaltungsgebührentarifs1).
 
 9. Konsumentenschutz
 § 63
@@ -934,32 +944,33 @@ Die zusammenfassende Qualitätsbescheinigung über die lebensmittelrechtliche Si
 ordentlichen Kontrollen der Lebensmittelkontrollbehörde. Kontrollergebnisse, welche mehr als fünf Jahre oder mehr als drei ordentliche Kontrollen zurückliegen, werden nicht berücksichtigt. Finden auf begründetes Begehren
 des Betriebes hin ausserordentliche Kontrollen statt, so können deren
 Kontrollergebnisse für die Qualitätsbescheinigung berücksichtigt werden.
-
-1)
-2)
-3)
-
-BGS 821.1 (§§ 5, 55 und 57)
-BGS 824.26
-BGS 641.1
-
-21
-
-821.11
 2
-
-Die Qualitätsbescheinigung nennt namentlich den Betrieb und dessen gemäss Art. 3 Lebensmittel- und Gebrauchsgegenständeverordnung1) für die
+Die Qualitätsbescheinigung nennt namentlich den Betrieb und dessen gemäss Art. 3 Lebensmittel- und Gebrauchsgegenständeverordnung2) für die
 Produktesicherheit verantwortliche Person, das Ausstellungsdatum, die maximale Gültigkeitsdauer, das Datum der mit der aktuellen Qualitätsbescheinigung ausser Kraft gesetzten Vorgängerbescheinigung und die Gesamtbewertung. Es kann eine ergänzende Kurzbemerkung angebracht werden.
 3
 Eine Qualitätsbescheinigung wird denjenigen Betrieben mit Direktverkauf
-an Konsumentinnen und Konsumenten ausgestellt, die der Meldepflichtgemäss Art. 12 und 13 Lebensmittel- und Gebrauchsgegenständeverordnung 2)
+an Konsumentinnen und Konsumenten ausgestellt, die der Meldepflichtgemäss Art. 12 und 13 Lebensmittel- und Gebrauchsgegenständeverordnung 3)
 unterstehen. Davon sind Betriebe ausgenommen, die einzig von Dritten bezogene verpackte Lebensmittel abgeben, für die der Gesetzgeber kein Verbrauchsdatum vorgesehen hat. Weiter sind ausgenommen Gelegenheitsanlässe, Brennereien, Keltereien, Imkereien, Apotheken sowie Betriebe bzw.
 Betriebsteile, die gemäss § 5 Vollziehungsverordnung zum Bundesgesetz
-über Lebensmittel und Gebrauchsgegenstände3) der Kontrolle der Kantonstierärztin oder des Kantonstierarztes unterstehen.
+über Lebensmittel und Gebrauchsgegenstände4) der Kontrolle der Kantonstierärztin oder des Kantonstierarztes unterstehen.
 4
 Wer die Gesamtbewertung in der Werbung verwendet, muss die aktuelle
 Qualitätsbescheinigung gut lesbar im Kundenbereich des Betriebes und im
 allfälligen Internetauftritt zugänglich machen.
+
+1)
+2)
+3)
+4)
+
+22
+
+BGS 641.1
+SR 817.02
+SR 817.02
+BGS 824.2
+
+821.11
 § 64
 Bewertung und Rechtsmittel
 1
@@ -970,17 +981,6 @@ Abstufungen im Zusammenhang mit der Verarbeitungskomplexität der verschiedenen 
 Gegen die Qualitätsbescheinigung kann innert 20 Tagen bei der Kantonschemikerin bzw. dem Kantonschemiker Einsprache erhoben werden, soweit
 die Bewertung des letzten Kontrollergebnisses oder die daraus folgende Gesamtbewertung angefochten werden soll.
 
-1)
-2)
-3)
-
-22
-
-SR 817.02
-SR 817.02
-BGS 824.2
-
-821.11
 10. Übergangs- und Schlussbestimmungen
 10.1. Übergangsbestimmungen
 § 65
@@ -1001,7 +1001,31 @@ Während einer Übergangsfrist von fünf Jahren gelten als gleichwertig anerkann
 Voraussetzungen:
 a) Augenoptik: Höhere Fachprüfung, sofern die Tätigkeit zusätzlich
 Funktionstests, Korrektionsbestimmungen oder Kontaktlinsenanpassungen umfasst.
-b) Dentalhygiene: Prüfungsausweis des Schweizerischen Roten Kreuzes
+
+1)
+
+BGS 821.1
+
+23
+
+821.11
+b)
+
+c)
+d)
+e)
+
+f)
+g)
+h)
+
+i)
+
+1)
+
+24
+
+Dentalhygiene: Prüfungsausweis des Schweizerischen Roten Kreuzes
 bzw. ein vom Schweizerischen Roten Kreuz anerkannter Fachausweis
 mit dreijähriger Ausbildung sowie zweijährige fachlich unselbstständige praktische Tätigkeit oder Prüfungsausweis der Schweizerischen
 Zahnärztegesellschaft SSO bzw. ein vom Schweizerischen Roten
@@ -1009,22 +1033,11 @@ Kreuz anerkannter Fachausweis mit zweijähriger Ausbildung sowie
 eine fachlich unselbstständige praktische Tätigkeit zuzüglich eines
 Nachweises von 120 Stunden fachbezogener Fort- und Weiterbildung;
 Eidgenössisches Diplom oder ein anderer gleichwertiger Ausweis.
-c) Ergotherapie: Vom Schweizerischen Roten Kreuz anerkannter Ausbildungsabschluss oder ein als gleichwertig anerkannter Ausweis.
-d) Ernährungsberatung: Die Erfüllung der in Art. 50a der Verordnung
-über die Krankenversicherung2) genannten Anforderungen.
-e) Medizinische Massage: Diplom einer vom Schweizerischen Roten
+Ergotherapie: Vom Schweizerischen Roten Kreuz anerkannter Ausbildungsabschluss oder ein als gleichwertig anerkannter Ausweis.
+Ernährungsberatung: Die Erfüllung der in Art. 50a der Verordnung
+über die Krankenversicherung1) genannten Anforderungen.
+Medizinische Massage: Diplom einer vom Schweizerischen Roten
 Kreuz anerkannten Schule oder ein als gleichwertig anerkannter Ausweis.
-1)
-2)
-
-BGS 821.1
-SR 832.102
-
-23
-
-821.11
-f)
-
 Pflege: Diplom einer vom Schweizerischen Roten Kreuz anerkannten
 Schule oder ein anderer gleichwertiger Ausweis.
 Podologie: Eidgenössisches Fähigkeitszeugnis oder ein als gleichwertig anerkannter Ausweis.
@@ -1034,11 +1047,9 @@ praktische Berufserfahrung bei einer entsprechenden zur selbstständigen Berufsa
 Rettungssanität: Diplom einer vom Schweizerischen Roten Kreuz anerkannten oder vom Interverband für Rettungswesen anerkannten
 Schule bzw. ein von diesen als gleichwertig anerkanntes Diplom sowie eine mindestens zweijährige praktische Tätigkeit bei einem Rettungsdienst oder einer Notfallstation einer Krankenanstalt.
 
-g)
-h)
+SR 832.102
 
-i)
-
+821.11
 10.2. Schlussbestimmungen
 § 67
 
@@ -1058,45 +1069,37 @@ e) Psychotherapeutenverordnung vom 13. August 19906);
 f)
 Verordnung über die Beitragsleistung des Kantons an die Mütter- und
 Väterberatung vom 16. Mai 20007);
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-24
-
-Die Änderungen sind in den entsprechenden Erlassen publiziert.
-GS 22, 167 (BGS 821.11)
-GS 22, 153 (BGS 821.12)
-GS 22, 183 (BGS 821.13)
-GS 28, 109 (BGS 821.14)
-GS 23, 573 (BGS 821.31)
-GS 26, 663 (BGS 825.14)
-
-821.11
-g)
-h)
-
-Regierungsratsbeschluss betreffend Festsetzung des Wartegeldes für
-Hebammen vom 5. Juni 20011);
-Regierungsratsbeschluss über den Strahlenschutz vom 20. Dezember
-19772).
-
+g) Regierungsratsbeschluss betreffend Festsetzung des Wartegeldes für
+Hebammen vom 5. Juni 20018);
+h) Regierungsratsbeschluss über den Strahlenschutz vom 20. Dezember
+19779).
 § 69
 Inkrafttreten
 1
-Die Verordnung tritt am Tage nach der Publikation im Amtsblatt in Kraft3).
+Die Verordnung tritt am Tage nach der Publikation im Amtsblatt in
+Kraft10).
 
 1)
-2)
-3)
 
+Die Änderungen sind in den entsprechenden Erlassen publiziert.
+GS 22, 167 (BGS 821.11)
+3)
+GS 22, 153 (BGS 821.12)
+4)
+GS 22, 183 (BGS 821.13)
+5)
+GS 28, 109 (BGS 821.14)
+6)
+GS 23, 573 (BGS 821.31)
+7)
+GS 26, 663 (BGS 825.14)
+8)
 GS 27, 117 (BGS 822.3)
+9)
 GS 21, 77 (BGS 815.1)
+10)
 Inkrafttreten am 11. Juli 2009
+2)
 
 25
 
@@ -1122,6 +1125,17 @@ Beschluss
 01.04.2014
 01.04.2014
 01.04.2014
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
 
 26
 
@@ -1144,6 +1158,17 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
 
 Element
 Erlass
@@ -1164,6 +1189,17 @@ Ingress
 § 49 Abs. 1
 § 49 Abs. 3
 § 49 Abs. 4
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 11a
+§ 19 Abs. 1, b), 2.
+§ 19 Abs. 1, e)
+§ 19 Abs. 1, k)
+§ 19 Abs. 1, q)
+§ 20 Abs. 1, b)
+§ 20 Abs. 1, c)
+§ 20 Abs. 1, d)
+§ 20 Abs. 1, e)
 
 Änderung
 Erstfassung
@@ -1180,6 +1216,17 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1204,6 +1251,17 @@ GS 31, 687
 GS 2014/009
 GS 2014/009
 GS 2014/009
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
 
 821.11
 
@@ -1214,6 +1272,17 @@ Ingress
 § 5 Abs. 5
 § 5 Abs. 6
 § 5 Abs. 7
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 11a
+§ 19 Abs. 1, b), 2.
+§ 19 Abs. 1, e)
+§ 19 Abs. 1, k)
+§ 19 Abs. 1, q)
+§ 20 Abs. 1, b)
+§ 20 Abs. 1, c)
+§ 20 Abs. 1, d)
+§ 20 Abs. 1, e)
 § 25
 § 25 Abs. 1
 § 25 Abs. 1, a)
@@ -1234,6 +1303,17 @@ Beschluss
 12.04.2011
 12.04.2011
 12.04.2011
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
+08.09.2015
 06.11.2012
 06.11.2012
 06.11.2012
@@ -1254,6 +1334,17 @@ Inkrafttreten
 01.05.2011
 01.05.2011
 01.05.2011
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
+12.09.2015
 01.04.2013
 01.04.2013
 01.04.2013
@@ -1274,6 +1365,17 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -1294,6 +1396,17 @@ GS 2013/010
 GS 31, 111
 GS 31, 111
 GS 31, 111
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
+GS 2015/044
 GS 2013/010
 GS 2013/010
 GS 2013/010
