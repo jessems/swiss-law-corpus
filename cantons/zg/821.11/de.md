@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.11"
 title: "Verordnung über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.11/versions/1407/show_as_json"
+version: "2015-09-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.11/versions/1467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gesundheitswesen im Kanton Zug
 
 (Gesundheitsverordnung, GesV)
 
-Vom 30. Juni 2009 (Stand 1. Januar 2015)
+Vom 30. Juni 2009 (Stand 12. September 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -106,13 +106,13 @@ beschliesst:
 
 ###### § 8 Dienstleistungserbringerinnen und Dienstleistungserbringer
 
-<sup>1</sup> Ausländische Dienstleistungserbringerinnen und Dienstleistungserbringer im Sinne von § 7 Abs. 1 GesG[^14] haben der Gesundheitsdirektion die gemäss Art. 13 der Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen[^15] erforderlichen Diplome und Bestätigungen sowie eine Kopie ihrer auch für die Schweiz gültigen Berufshaftpflichtversicherung beizubringen. Inländische Dienstleistungserbringerinnen und -erbringer haben eine Kopie der Berufsausübungsbewilligung, eine Unbedenklichkeitserklärung (Certificate of Good Standing) der Aufsichtsbehörde des Niederlassungskantons sowie eine Kopie ihrer Berufshaftpflichtversicherung einzureichen.
+<sup>1</sup> Der Meldung nach § 7 Abs. 1 GesG[^14] ist ein Nachweis der Berufsausübungsbewilligung, eine aktuelle Unbedenklichkeitserklärung (Certificate of Good Standing) der Aufsichtsbehörde des Niederlassungskantons im Original sowie ein Nachweis der Berufshaftpflichtversicherung beizulegen. \*
 
-<sup>2</sup> Zur Erbringung ihrer Dienstleistung sind sie berechtigt, sobald sie im Besitze der zustimmenden Kenntnisnahme der Gesundheitsdirektion sind. Die Meldung gilt pro Kalenderjahr.
+<sup>2</sup> Die Dienstleistung darf erbracht werden, sobald die Gesundheitsdirektion mitgeteilt hat, dass der Erbringung der Dienstleistung nichts entgegensteht. Die Meldung ist zu erneuern für jedes weitere Kalenderjahr, in dem die Dienstleistung erbracht werden soll, sowie bei einer Änderung der gemeldeten Angaben. \*
 
 ###### § 9 Verlängerung der Bewilligung
 
-<sup>1</sup> Zum Nachweis einer in physischer und psychischer Hinsicht einwandfreien Berufsausübung ist dem Gesuch um Verlängerung der Berufsausübungsbewilligung gemäss § 11 Abs. 2 GesG[^16] ein aktuelles vertrauensärztliches Zeugnis beizulegen.
+<sup>1</sup> Zum Nachweis einer in physischer und psychischer Hinsicht einwandfreien Berufsausübung ist dem Gesuch um Verlängerung der Berufsausübungsbewilligung gemäss § 11 Abs. 2 GesG[^15] ein aktuelles vertrauensärztliches Zeugnis beizulegen.
 
 ## 2.2. Unselbstständige Tätigkeit
 
@@ -126,9 +126,17 @@ beschliesst:
 
 <sup>1</sup> Die Gesundheitsdirektion bewilligt einer selbstständig tätigen Person mit einem Vollzeitpensum universitäre Medizinalpersonen zur Assistenz im Umfang von höchstens 100 Stellenprozenten.
 
-<sup>2</sup> Die Assistenz hat Art. 15 und 36 Abs. 1 und 3 des Bundesgesetzes über die Medizinalberufe[^17] zu erfüllen.
+<sup>2</sup> Die Assistenz hat Art. 15 und 36 Abs. 1 und 3 des Bundesgesetzes über die Medizinalberufe[^16] zu erfüllen.
 
 <sup>3</sup> Angehörige anderer Berufe im Gesundheitswesen zur Assistenz bedürfen keiner Bewilligung. Sie benötigen jedoch das für die selbstständige Tätigkeit erforderliche Diplom.
+
+###### § 11a \* Medizinische Praxisassistentinnen und -assistenten (MPA)
+
+<sup>1</sup> Medizinische Praxisassistentinnen und -assistenten arbeiten im Namen und auf Rechnung ihrer Arbeitgeberin oder ihres Arbeitgebers und unter der Verantwortung einer Ärztin oder eines Arztes mit einer Berufsausübungsbewilligung gemäss § 6 GesG[^17].
+
+<sup>2</sup> Sie verfügen über eine abgeschlossene Berufsausbildung mit einem eidgenössischen Fähigkeitszeugnis oder einem als gleichwertig anerkannten Ausweis.
+
+<sup>3</sup> Die gemäss Abs. 1 verantwortliche Person darf Tätigkeiten an die medizinischen Praxisassistentinnen und -assistenten delegieren, soweit diese durch die abgeschlossene Berufsausbildung bzw. ergänzende Sachkundenachweise dazu befähigt sind. Die Delegation hat patientenspezifisch und schriftlich zu erfolgen. Die Erhebung von Befunden nach strukturierten und standardisierten Vorgaben ist delegierbar; nicht delegierbar sind die Diagnose- und die Indikationsstellung.
 
 ###### § 12 Ärztliche Praxisassistenz
 
@@ -194,21 +202,22 @@ beschliesst:
 - a) Akupunktur: Eidgenössisch oder kantonal anerkanntes Diplom oder ein als gleichwertig anerkanntes Diplom.
 - b) Augenoptik:
   -  Eidgenössisches Fähigkeitszeugnis oder ein als gleichwertig anerkannter Ausweis, soweit sich die Tätigkeit auf Beratung, Anpassung und Verkauf von Sehhilfen nach Verordnung einer berechtigten Fachperson beschränkt;
-  -  Bachelor of Science (FH) in Optometrie, sofern die Tätigkeit zusätzlich Funktionstests, Korrektionsbestimmungen oder Kontaktlinsenanpassungen umfasst.
+  -  Eidgenössisch anerkanntes Diplom als Bachelor of Science (FH) in Optometrie oder ein als gleichwertig anerkanntes Diplom, sofern die Tätigkeit zusätzlich Funktionstests, Korrektionsbestimmungen oder Kontaktlinsenanpassungen umfasst.
 - c) Dentalhygiene: Eidgenössisch anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
 - d) Drogistin und Drogist: Eidgenössisch anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
-- e) Ergotherapie: Eidgenössisches Diplom als Bachelor of Science (FH) in Ergotherapie oder ein als gleichwertig anerkanntes Diplom.
+- e) \* Ergotherapie: Eidgenössisch anerkanntes Diplom als Bachelor of Science (FH) in Ergotherapie oder ein als gleichwertig anerkanntes Diplom.
 - f) Ernährungsberatung: Eidgenössisch anerkanntes Diplom als Bachelor of Science (FH) in Ernährungsberatung oder ein als gleichwertig anerkanntes Diplom.
 - g) Geburtshilfe: Eidgenössisch anerkanntes Diplom als Bachelor of Science (FH) Hebamme bzw. Entbindungspfleger oder ein als gleichwertig anerkanntes Diplom.
 - h) Anerkannte Komplementär- und Alternativmedizin: Eidgenössisch oder kantonal anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
 - i) Leitung medizinisches Labor: Nachdiplomausbildung des Schweizerischen Verbandes der Leiter medizinisch-analytischer Laboratorien FAMH als Spezialistin oder Spezialist für labormedizinische Analytik oder eine als gleichwertig anerkannte Ausbildung.
 - j) Medizinische Logopädie: Die Erfüllung der in Art. 50 der Verordnung über die Krankenversicherung[^20] genannten Anforderungen.
-- k) Medizinische Massage: Eidgenössischer Fachausweis des Bundesamtes für Berufsbildung und Technologie (BBT) oder ein als gleichwertig anerkannter Ausweis.
+- k) \* Medizinische Massage: Eidgenössischer Fachausweis des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) oder ein als gleichwertig anerkannter Ausweis.
 - l) Osteopathie: Interkantonales Diplom der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) oder ein als gleichwertig anerkanntes Diplom.
 - m) Pflege: Eidgenössisch anerkanntes Diplom einer höheren Fachschule oder ein eidgenössisch anerkanntes Diplom als Bachelor of Science (FH) in Pflege oder ein als gleichwertig anerkanntes Diplom.
 - n) Physiotherapie: Eidgenössisch anerkanntes Diplom als Bachelor of Science (FH) in Physiotherapie oder ein als gleichwertig anerkanntes Diplom.
 - o) Podologie: Höhere eidgenössische Fachausbildung oder ein als gleichwertig anerkannter Ausweis.
 - p) Rettungssanität: Eidgenössisch anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
+- q) \* Tierphysiotherapie: Eidgenössisches Diplom des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) oder ein als gleichwertig anerkanntes Diplom.
 
 <sup>2</sup> Sofern Zweifel bestehen, dass ein anderer gleichwertiger Ausweis vorliegt, kann die Gesundheitsdirektion die Bewilligung davon abhängig machen, dass die Gesuchstellerin oder der Gesuchsteller eine zusätzliche Prüfung ablegt.
 
@@ -217,10 +226,10 @@ beschliesst:
 <sup>1</sup> Dem Gesuch sind folgende Unterlagen im Original beizufügen:
 
 - a) Angaben über die Ausbildung und Berufserfahrung (Curriculum Vitae);
-- b) Prüfungsausweise;
-- c) Handlungsfähigkeitszeugnis der zuständigen Behörde am letzten Wohnsitz;
-- d) Certificate of Good Standing von der zuständigen Aufsichtsbehörde am letzten Arbeitsort;
-- e) Strafregisterauszug.
+- b) \* der Nachweis der abgeschlossenen Ausbildung;
+- c) \* ein aktuelles Handlungsfähigkeitszeugnis;
+- d) \* eine aktuelle Unbedenklichkeitserklärung (Certificate of Good Standing) der Aufsichtsbehörde am letzten Arbeitsort;
+- e) \* ein aktueller Strafregisterauszug.
 
 <sup>2</sup> Die Gesundheitsdirektion kann weitere Unterlagen einfordern.
 
@@ -611,6 +620,17 @@ GS 30, 163
 | 01.04.2014 | 01.01.2015 | § 49 Abs. 1 | geändert | GS 2014/009 |
 | 01.04.2014 | 01.01.2015 | § 49 Abs. 3 | geändert | GS 2014/009 |
 | 01.04.2014 | 01.01.2015 | § 49 Abs. 4 | geändert | GS 2014/009 |
+| 08.09.2015 | 12.09.2015 | § 8 Abs. 1 | geändert | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 8 Abs. 2 | geändert | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 11a | eingefügt | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 19 Abs. 1, b), 2. | geändert | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 19 Abs. 1, e) | geändert | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 19 Abs. 1, k) | geändert | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 19 Abs. 1, q) | eingefügt | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 20 Abs. 1, b) | geändert | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 20 Abs. 1, c) | geändert | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 20 Abs. 1, d) | geändert | GS 2015/044 |
+| 08.09.2015 | 12.09.2015 | § 20 Abs. 1, e) | geändert | GS 2015/044 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -621,6 +641,17 @@ GS 30, 163
 | § 5 Abs. 5 | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
 | § 5 Abs. 6 | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
 | § 5 Abs. 7 | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
+| § 8 Abs. 1 | 08.09.2015 | 12.09.2015 | geändert | GS 2015/044 |
+| § 8 Abs. 2 | 08.09.2015 | 12.09.2015 | geändert | GS 2015/044 |
+| § 11a | 08.09.2015 | 12.09.2015 | eingefügt | GS 2015/044 |
+| § 19 Abs. 1, b), 2. | 08.09.2015 | 12.09.2015 | geändert | GS 2015/044 |
+| § 19 Abs. 1, e) | 08.09.2015 | 12.09.2015 | geändert | GS 2015/044 |
+| § 19 Abs. 1, k) | 08.09.2015 | 12.09.2015 | geändert | GS 2015/044 |
+| § 19 Abs. 1, q) | 08.09.2015 | 12.09.2015 | eingefügt | GS 2015/044 |
+| § 20 Abs. 1, b) | 08.09.2015 | 12.09.2015 | geändert | GS 2015/044 |
+| § 20 Abs. 1, c) | 08.09.2015 | 12.09.2015 | geändert | GS 2015/044 |
+| § 20 Abs. 1, d) | 08.09.2015 | 12.09.2015 | geändert | GS 2015/044 |
+| § 20 Abs. 1, e) | 08.09.2015 | 12.09.2015 | geändert | GS 2015/044 |
 | § 25 | 06.11.2012 | 01.04.2013 | Titel geändert | GS 2013/010 |
 | § 25 Abs. 1 | 06.11.2012 | 01.04.2013 | geändert | GS 2013/010 |
 | § 25 Abs. 1, a) | 06.11.2012 | 01.04.2013 | aufgehoben | GS 2013/010 |
@@ -649,9 +680,9 @@ GS 30, 163
 [^12]: BGS 821.1
 [^13]: BGS 821.1
 [^14]: BGS 821.1
-[^15]: SR 811.112.0
-[^16]: BGS 821.1
-[^17]: SR 811.11
+[^15]: BGS 821.1
+[^16]: SR 811.11
+[^17]: BGS 821.1
 [^18]: BGS 821.1
 [^19]: BGS 821.1
 [^20]: SR 832.102
