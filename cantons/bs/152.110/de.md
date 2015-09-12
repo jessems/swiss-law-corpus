@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/2386/show_as_json"
+version: "2015-09-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/3558/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 1. Februar 2013)
+Vom 29. Juni 2006 (Stand 13. September 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -129,7 +129,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Der Anspruch auf das Sitzungsgeld entfällt für Mitglieder, die bei Sitzungsbeginn nicht anwesend waren.
 
-<sup>2</sup> Er entfällt auch für Mitglieder, die bei der Feststellung der Beschlussfähigkeit gemäss § 23 Abs. 2 GO nicht anwesend sind.
+<sup>2</sup> Er entfällt auch für Mitglieder, die bei der Feststellung der Beschlussfähigkeit gemäss § 23 Abs. 2 GO oder nach Aufforderung den Saal zu verlassen gemäss § 21 Abs. 2 GO nicht anwesend sind. \*
 
 ###### § 14 \* Fraktionsentschädigungen
 
@@ -252,7 +252,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Falls die Abstimmungsanlage nicht verfügbar ist oder das Präsidium dies anordnet, erfolgt die Stimmabgabe durch Handerheben. Das Präsidium stellt fest, ob das Mehr unzweifelhaft ist oder ob eine Auszählung stattzufinden hat. Die Stimmen werden vom Ratssekretariat gezählt
 
-<sup>2</sup> Die Stimmen sind in jedem Fall auszuzählen, wenn ein Ratsmitglied es verlangt, bei Schlussabstimmungen über Vorlagen sowie bei Abstimmungen über Begnadigungen und über Bürgeraufnahmen.
+<sup>2</sup> Die Stimmen sind in jedem Fall auszuzählen, wenn ein Ratsmitglied es verlangt, bei Schlussabstimmungen über Vorlagen sowie bei Abstimmungen über Begnadigungen. \*
 
 <sup>3</sup> Eine namentliche Abstimmung ist durchzuführen, falls zehn Ratsmitglieder dies schriftlich verlangen
 
@@ -328,7 +328,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Bei ausserordentlichen Vorkommnissen kann eine dringliche Interpellation bis spätestens eine halbe Stunde vor Sitzungsbeginn beim Ratspräsidium schriftlich eingereicht werden.
 
-<sup>2</sup> Der Grosse Rat entscheidet bei der Behandlung der Tagesordnung ohne Diskussion mit Zweidrittelmehr, ob dem Dringlichkeitsbegehren stattgegeben wird.
+<sup>2</sup> Der Grosse Rat entscheidet bei der Behandlung der Tagesordnung ohne Diskussion mit zwei Dritteln der Stimmen, ob dem Dringlichkeitsbegehren stattgegeben wird. \*
 
 <sup>3</sup> Eine dringliche Interpellation muss in der gleichen Sitzung mündlich beantwortet werden.
 
@@ -406,7 +406,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>2</sup> Die Kommissionen sind berechtigt, vom Regierungsrat oder von einzelnen seiner Mitglieder sowie, unter Anzeige an das zuständige Mitglied des Regierungsrates, von Amtsstellen und Verwaltungsabteilungen nähere Aufschlüsse und Ergänzungen zu den Akten zu verlangen.
 
-###### § 46a \*
+###### § 46a \* Kommissionsmittel \*
 
 <sup>1</sup> Die Kommissionen verfügen zur Erfüllung ihres Auftrages über eigene Mittel.
 
@@ -466,9 +466,9 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>3</sup> Wer der Mehrheit angehört, beteiligt sich nicht an der Redaktion des Minderheitsberichtes, wer der Minderheit angehört, nicht an derjenigen des Mehrheitsberichtes.
 
-###### § 55 Orientierung der Öffentlichkeit
+###### § 55 \* Orientierung der Öffentlichkeit
 
-<sup>1</sup> Den Mitgliedern des Grossen Rates zugestellte Schluss- und Zwischenberichte können auf Beschluss der Kommission vor der Behandlung im Grossen Rat nach vorgängiger Information des Ratspräsidiums der Öffentlichkeit vorgestellt und erläutert werden.
+<sup>1</sup> Kommissionsberichte und Stellungnahmen zu aktuellen Themen in ihrem Zuständigkeitsbereich können auf Beschluss der Kommission nach vorgängiger Information des Ratspräsidiums der Öffentlichkeit vorgestellt und erläutert werden. Die Information soll gleichzeitig den Mitgliedern des Grossen Rates zugänglich gemacht werden.
 
 ###### § 56 Kommissionsakten
 
@@ -520,6 +520,11 @@ KB 05.07.2006
 | 17.10.2012 | 01.02.2013 | § 20 Abs. 1 | geändert | - |
 | 17.10.2012 | 01.02.2013 | § 26 Abs. 2 | geändert | - |
 | 17.10.2012 | 01.02.2013 | § 30 Abs. 2 | geändert | - |
+| 09.09.2015 | 13.09.2015 | § 13 Abs. 2 | geändert | - |
+| 09.09.2015 | 13.09.2015 | § 30a Abs. 2 | geändert | - |
+| 09.09.2015 | 13.09.2015 | § 40 Abs. 2 | geändert | - |
+| 09.09.2015 | 13.09.2015 | § 46a | Titel geändert | - |
+| 09.09.2015 | 13.09.2015 | § 55 | totalrevidiert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -536,6 +541,7 @@ KB 05.07.2006
 | § 11 | 07.12.2011 | 01.02.2012 | totalrevidiert | - |
 | § 12 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
 | § 13 | 07.12.2011 | 06.06.2012 | totalrevidiert | - |
+| § 13 Abs. 2 | 09.09.2015 | 13.09.2015 | geändert | - |
 | § 14 | 05.12.2007 | 01.02.2009 | totalrevidiert | - |
 | § 20 | 17.10.2012 | 01.02.2013 | Titel geändert | - |
 | § 20 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
@@ -546,12 +552,16 @@ KB 05.07.2006
 | § 30 | 07.12.2011 | 06.06.2012 | totalrevidiert | - |
 | § 30 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 30a | 07.12.2011 | 06.06.2012 | eingefügt | - |
+| § 30a Abs. 2 | 09.09.2015 | 13.09.2015 | geändert | - |
+| § 40 Abs. 2 | 09.09.2015 | 13.09.2015 | geändert | - |
 | § 42a | 12.11.2008 | 01.02.2009 | eingefügt | - |
 | § 43a | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 44 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 46a | 12.11.2008 | 01.02.2009 | eingefügt | - |
+| § 46a | 09.09.2015 | 13.09.2015 | Titel geändert | - |
 | § 47 Abs. 3 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 48 | 12.11.2008 | 01.02.2009 | aufgehoben | - |
 | § 54 Abs. 1 | 11.05.2011 | 01.02.2013 | geändert | - |
+| § 55 | 09.09.2015 | 13.09.2015 | totalrevidiert | - |
 
 [^1]: SG 152.100.
