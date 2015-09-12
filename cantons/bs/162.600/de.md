@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.600"
 title: "Verordnung betreffend Meldung von Missständen"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.600/versions/2698/show_as_json"
+version: "2015-09-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.600/versions/4767/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5168"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Meldung von Missständen
 
 (Whistleblowing-Verordnung)
 
-Vom 24. September 2013 (Stand 1. Oktober 2013)
+Vom 24. September 2013 (Stand 13. September 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -55,7 +55,11 @@ beschliesst:
 
 <sup>2</sup> Als Benachteiligung gelten insbesondere Kündigung, Zurücksetzung in der Hierarchie und alle weiteren Laufbahnhemmnisse sowie bewusste Beeinträchtigung psychischer Art und deren Duldung.
 
-<sup>3</sup> Wer aufgrund einer zulässigen Meldung von einer Benachteiligung betroffen ist, kann bei der Anstellungsbehörde beantragen, diese zu beseitigen. Der Rechtsweg richtet sich nach § 16 Personalgesetz, sofern keine Spezialbestimmung vorgeht.
+<sup>3</sup> Wer aufgrund einer zulässigen Meldung von einer Benachteiligung betroffen ist, kann bei der Anstellungsbehörde beantragen, diese zu beseitigen. Geht die Benachteiligung von der Anstellungsbehörde aus, kann die Beseitigung bei der jeweils vorgesetzten Stelle beantragt werden. Der Rechtsweg richtet sich nach § 16 Personalgesetz, sofern keine Spezialbestimmung vorgeht. \*
+
+<sup>4</sup> Von einer Benachteiligung betroffene Mitarbeitende können sich beim Care Management von HR Basel-Stadt[^2] unterstützen und beraten lassen. Die Anonymität der Mitarbeitenden wird gewahrt. \*
+
+<sup>5</sup> Die Ombudsstelle kann für Mitarbeitende, welche aufgrund einer zulässigen Meldung von einer Benachteiligung betroffen sind, bei der Regierungspräsidentin oder dem Regierungspräsidenten Kostengutsprache für eine externe Rechtsberatung im Betrag von maximal Fr. 800 beantragen. Die entsprechenden Kosten sind durch das betroffene Departement zu übernehmen. Für weitergehende Leistungen gilt § 15 Personalgesetz. \*
 
 *Schlussbestimmung*
 
@@ -68,11 +72,18 @@ Diese Verordnung ist zu publizieren. Sie wird am 1. Oktober 2013 wirksam.
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 24.09.2013 | 01.10.2013 | Erlass | Erstfassung | 28.09.2013 |
+| 08.09.2015 | 13.09.2015 | § 5 Abs. 3 | geändert | KB 12.09.2015 |
+| 08.09.2015 | 13.09.2015 | § 5 Abs. 4 | eingefügt | KB 12.09.2015 |
+| 08.09.2015 | 13.09.2015 | § 5 Abs. 5 | eingefügt | KB 12.09.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.09.2013 | 01.10.2013 | Erstfassung | 28.09.2013 |
+| § 5 Abs. 3 | 08.09.2015 | 13.09.2015 | geändert | KB 12.09.2015 |
+| § 5 Abs. 4 | 08.09.2015 | 13.09.2015 | eingefügt | KB 12.09.2015 |
+| § 5 Abs. 5 | 08.09.2015 | 13.09.2015 | eingefügt | KB 12.09.2015 |
 
 [^1]: SG 162.100.
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
