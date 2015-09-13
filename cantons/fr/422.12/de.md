@@ -1,515 +1,373 @@
 ---
 jurisdiction: "FR"
 number: "422.12"
-title: "Reglement über die Ausbildung an der Ba utechnischen Schule (BTS)"
+title: "Reglement über die Ausbildung zur Technikerin oder zum Techniker HF Bauführung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/32055/de"
+version: "2015-09-14"
+source: "https://www.lexfind.ch/tolv/32057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6583"
 format: "pdf"
 ---
 
 422.12
 Reglement
-vom 23. Dezember 1991
+vom 3. November 2015
 
-über die Ausbildung an der Bautechnischen Schule (BTS) 1)
-1) Erlass bis 31.12.2015 unter 426.32 eingeordnet.
+über die Ausbildung zur Technikerin oder zum Techniker
+HF Bauführung
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 58 des Bundesgesetzes vom 19. April 1978 über
-die Berufsbildung;
-gestützt
-auf
-die
-Verordnung
-des
-Eidgenössischen
-Volkswirtschaftsdepartementes vom 25. November 1982 über
-Mindestvorschriften für die Anerkennung von Technikerschulen;
-gestützt auf das Gesetz vom 14. Februar 1951 über den Mittelschul- und
-Sekundarunterricht;
-auf Antrag der Volkswirtschafts-, Verkehrs- und Energiedirektion,
+gestützt auf die Verordnung des Eidgenössischen Departements für
+Wirtschaft, Bildung und Forschung vom 11. März 2005 über
+Mindestvorschriften für die Anerkennung von Bildungsgängen und
+Nachdiplomstudien der höheren Fachschulen (MiVo-HF);
+gestützt auf die vom Bundesamt für Berufsbildung und Technologie am
+24. November 2010 genehmigten Rahmenlehrpläne;
+auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
-1. Allgemeine Bestimmungen
 Art. 1
-
-Anwendungsbereich
-
-1 Dieses Reglement regelt die Ausbildung an der Bautechnischen Schule
-
-(BTS), einer Einheit, die der Hochschule für Technik und Architektur
-Freiburg (HTA) untersteht.
-2 Es regelt die Zulassung zur BTS und die Ausbildung an dieser Schule
-sowie die Prüfungen, die zur Erlangung des Diploms als BauführerTechniker TS abzulegen sind.
+Geltungsbereich
+1 In diesem Reglement wird die Ausbildung an der Bautechnischen Schule
+(BTS), die der Hochschule für Technik und Architektur Freiburg (HTAFR) angegliedert ist, geregelt.
+2 Geregelt werden die Zulassung zur BTS und die Ausbildung an dieser
+Schule zur Erlangung des Diploms als Technikerin oder Techniker HF
+Bauführung.
 Art. 2
+Bedingungen für die Zulassung
+Wer in die BTS aufgenommen werden möchte, muss die folgenden
+Bedingungen erfüllen:
+a) die nach Artikel 3 erforderliche Vorbildung abgeschlossen haben;
+b) im Kalenderjahr, in dem die Ausbildung beginnt, das zwanzigste
+Altersjahr vollendet haben.
+Art. 3
+1
 
-Information
+Erforderliche Vorbildung
 
-Über dieses Reglement wird jeder Studierende grundsätzlich am Anfang
-seiner Ausbildung, spätestens jedoch vor seinen Prüfungen, informiert.
+Die erforderliche Vorbildung ist grundsätzlich eine mit
+eidgenössischen Fähigkeitszeugnis (EFZ) abgeschlossene Lehre als:
+
+dem
 
 1
 
-Ausbildung an der Bautechnischen Schule – R
+Ausbildung zum Techniker HF Bauführung – R
 
 422.12
 
-2. Aufnahme
-Art. 3
-Aufnahmebedingungen
-Wer in die BTS aufgenommen werden möchte, muss:
-a) die nach Artikel 4 erforderliche Vorbildung abgeschlossen haben;
-b) zu Beginn des Kalenderjahres, in dem die Ausbildung beginnt, das
-zwanzigste Altersjahr vollendet haben, und
-c) sofern er militärdienstpflichtig ist, die Rekrutenschule absolviert haben.
+a) Maurer/in EFZ, Betonwerker/in EFZ, Bauwerktrenner/in EFZ,
+Zimmerin/Zimmermann EFZ, Zeichner/in EFZ (Richtung Architektur
+oder Ingenieurbau);
+b) im Berufsfeld «Verkehrswegbau», Strassenbauer/in EFZ, Industrie- und
+Unterlagsbodenbauer/in EFZ, Grundbauer/in EFZ, Pflästerin/Pflästerer
+EFZ.
+2 Den Inhaberinnen und Inhabern eines EFZ nach Absatz 1 wird ein
+Praktikum in einem Bauunternehmen (Hoch- und/oder Tiefbau) vor Antritt
+der Ausbildung empfohlen. Davon ausgenommen sind Maurerinnen und
+Maurer sowie Strassenbauerinnen und Strassenbauer.
+3 Die Inhaberinnen und Inhaber anderer EFZ und anderer Abschlüsse auf
+der Sekundarstufe II werden zugelassen, wenn sie bei der
+Aufnahmeprüfung nachweisen können, dass sie über die erforderlichen
+Grundkenntnisse verfügen, und vor der Zulassung zur Ausbildung eine
+mindestens einjährige Berufserfahrung in einem Bauunternehmen (Hochund/oder Tiefbau) vorweisen können.
 Art. 4
-
-Vorbildung
-
-1
-
-Als Vorbildung wird grundsätzlich eine mit dem eidgenössischen
-Fähigkeitszeugnis abgeschlossene Lehre als Maurer, Zimmermann oder
-Strassenbauer verlangt.
-2 Die Ausbildung als Hoch- oder als Tiefbauzeichner kann ebenfalls
-akzeptiert werden, sofern sie mit dem eidgenössischen Fähigkeitszeugnis
-abgeschlossen und durch praktische Baustellenerfahrung während eines
-mindestens einjährigen Praktikums in einem Bauunternehmen ergänzt
-wurde.
-3 Eine Ausbildung in einem anderen Beruf der Baubranche, die mit dem
-eidgenössischen
-Fähigkeitszeugnis
-abgeschlossen
-wurde,
-kann
-ausnahmsweise ebenfalls angerechnet werden. In diesem Fall muss der
-Kandidat ein Vorpraktikum von mindestens einem Jahr absolvieren.
-Programm und Dauer des Praktikums werden von der Direktion der HTA
-festgelegt.
-Art. 5
-Entscheid über die Aufnahme
-1 Über die Aufnahme in die BTS entscheidet die Direktion der HTA
-aufgrund einer Prüfung.
+Zuständige Behörde
+1 Über die Aufnahme in die BTS entscheidet die Direktion der HTA-FR
+aufgrund einer Aufnahmeprüfung.
 2 Die Aufnahmeprüfung wird jedes Jahr durchgeführt; sie ist grundsätzlich
-nur für das folgende Schuljahr gültig.
-3 Die Anmeldung zur Aufnahmeprüfung muss innerhalb der von der
-Direktion der HTA festgelegten und veröffentlichten Fristen erfolgen. Die
-verlangten Unterlagen sind der Anmeldung beizulegen.
-4 Die Direktion der HTA kann Ausnahmen gestatten, vor allem für die
-Aufnahme in ein anderes Semester als das erste.
+nur für das folgende Studienjahr gültig.
+3 Die Kandidatinnen und Kandidaten müssen sich innerhalb der von der
+Direktion der HTA-FR festgelegten und veröffentlichten Fristen zur
+Aufnahmeprüfung anmelden. Die verlangten Unterlagen müssen der
+Anmeldung beigelegt werden.
+4 Die Direktion der HTA-FR kann Ausnahmen gestatten, insbesondere für
+die Aufnahme in ein anderes Studiensemester als das erste.
+Art. 5
+
+Organisation der Ausbildung
+
+1 Die Ausbildung an der BTS dauert drei Jahre. Sie besteht aus zwei Jahren
+
+Unterricht und einem Jahr Praktikum.
+2 Für das Studienprogramm des ersten Jahres verfügen die Studierenden
+über höchstens zwei Jahre und für den Abschluss des gesamten Programms
+über höchstens sechs Jahre.
+3 In gerechtfertigten Ausnahmefällen kann die Direktion auf Empfehlung
+der für den Studiengang verantwortlichen Person eine Überschreitung der
+Fristen nach Absatz 2 dieses Artikels bewilligen.
 
 2
 
-Ausbildung an der Bautechnischen Schule – R
+Ausbildung zum Techniker HF Bauführung – R
+
+Art. 6
 
 422.12
 
-3. Ausbildung
-Art. 6
-Ausbildungsdauer
-Die Ausbildung an der BTS dauert sechs Semester. Davon sind vier
-Semester Unterricht und zwei Semester Praktikum.
+Studienplan
+
+1
+
+Der Studienplan wird von der Direktion der HTA-FR nach den
+Bestimmungen des Bundes auf Antrag der für die BTS verantwortlichen
+Person und nach Anhörung der Expertinnen und Experten und der
+Lehrkräfte der BTS beschlossen.
+2 Der Studienplan enthält die Anzahl Wochenlektionen für jedes
+unterrichtete Fach, den Koeffizienten, mit dem die Kursnote bei der
+Berechnung des Moduldurchschnitts gemäss Artikel 9 multipliziert wird,
+sowie die Kurse, die bei den Schlussprüfungen geprüft werden.
 Art. 7
-
-Lehrplan
-
-Die Direktion der HTA erstellt den Lehrplan nach den Bestimmungen des
-Bundes und nach Anhören der Experten und der Lehrkräfte der BTS. Sie
-nennt darin die Anzahl Wochenlektionen für jedes unterrichtete Fach, den
-Koeffizienten, mit dem die Note jedes Faches bei der Berechnung des
-Durchschnitts multipliziert wird, sowie die Fächer, die bei den Prüfungen
-schriftlich und/oder mündlich geprüft werden.
+Lernkontrolle
+1 Die Studierenden müssen in allen Fächern des Studienplans regelmässig
+Lernkontrollen in Form von schriftlichen oder mündlichen Prüfungen
+absolvieren.
+2 Am Ende jedes Studienjahres erhalten sie ein Zeugnis.
 Art. 8
-Wissenskontrolle
-Die Studierenden werden in allen Fächern des Lehrplans regelmässig einer
-Wissenskontrolle in Form von schriftlichen oder mündlichen Prüfungen
-unterzogen; am Ende jedes Semesters erhalten sie ein Zeugnis.
-Art. 9
 
 Notenskala
 
-1 Es gilt folgende Notenskala: 6 (ausgezeichnet); 5 (gut); 4 (genügend); 3
-
-(ungenügend); 2 (sehr schwach); 1 (unbrauchbar, nicht ausgeführt).
-2 Die Noten werden in Zehntel unterteilt.
+Es gilt folgende Notenskala:
+6 ausgezeichnet
+5 gut
+4 genügend
+3 ungenügend
+2 sehr schwach
+1 unbrauchbar, nicht ausgeführt.
+Art. 9
+Organisation des Studienplans
+1 Der Studienplan ist in mehrere Module aufgeteilt, die einen oder mehrere
+Kurse umfassen. Er wird im Internet veröffentlicht und den Studierenden
+zu Beginn des Studienjahres abgegeben.
+2 Die Kurse können unterschiedliche Formen annehmen (Vorlesungen,
+praktische Arbeiten, Workshops, Projekte usw.) und dauern höchstens ein
+Semester.
+3 Für jeden Kurs wird eine Kursbeschreibung erstellt. Diese enthält die
+allgemeinen Lernziele (die angestrebten Kompetenzen), den Inhalt, die
+Unterrichtsformen sowie die Modalitäten der Lernkontrolle.
 Art. 10
 
-Berechnung des Durchschnitts
+Kurse, Lernkontrollen und Schlussprüfungen
 
-Der Gesamtnotendurchschnitt des Semesters wird berechnet, indem die
-Note jedes Faches mit dem Koeffizienten nach Lehrplan multipliziert wird.
-Art. 11
+1 Für jeden Kurs wird aufgrund der Lernkontrollen eine Note vergeben, die
 
-Promotionsbedingungen
-a) im Allgemeinen
-Über die Beförderung ins nächsthöhere Semester entscheidet die Direktion
-der HTA aufgrund der Semesterresultate des Studierenden oder seiner
-Ergebnisse bei den Vordiplomprüfungen.
-Art. 12
-b) ins zweite Semester
-1 Wer das erste Semester regelmässig besucht hat, wird ins zweite Semester
-befördert, wenn sein Gesamtnotendurchschnitt nicht unter 4 liegt. Unter
-besonderen Umständen wie Krankheit oder Unfall kann die Direktion der
-HTA eine Ausnahme von dieser Regel bewilligen.
-2 Wer nicht ins zweite Semester befördert wird, muss die BTS verlassen. Er
-kann die Aufnahmeprüfung noch einmal ablegen.
+auf eine Dezimalstelle gerundet wird.
+
 3
 
-Ausbildung an der Bautechnischen Schule – R
+Ausbildung zum Techniker HF Bauführung – R
+
+422.12
+
+2 Ein Kurs kann mit einer Schlussprüfung abschliessen. In diesem Fall ist
+
+die Schlussprüfung obligatorisch, und die Kursnote wird gemäss den
+Angaben in der Kursbeschreibung anhand der Resultate der Schlussprüfung
+und der Lernkontrollen berechnet.
+3 Die Noten von Kursen, die nicht mit einer Schlussprüfung abschliessen,
+werden vom Studiengangsrat genehmigt.
+4 Die Noten von Kursen, die mit einer Schlussprüfung abschliessen, werden
+von der Prüfungskommission genehmigt.
+5 Für die Schlussprüfungen gilt eine separate Richtlinie.
+Art. 11
+
+Fach, Fachnote, Prüfungserfolg
+
+1
+
+Ein Fach besteht aus zwei Kursen des gleichen Programmjahres, von
+denen der eine im Wintersemester und der andere im Sommersemester
+stattfindet. Die Kurse tragen die gleiche Bezeichnung, haben aber
+unterschiedliche Nummern. Ein Kurs, der nur während eines Semesters
+stattfindet, wird Semesterfach genannt.
+2 Die Fachnote ist das arithmetische Mittel der beiden Noten der Kurse, aus
+denen sich das Fach zusammensetzt.
+3 Ein Modul gilt als bestanden, wenn das gewichtete Mittel der Fachnoten
+mindestens 4,0 beträgt und keine Fachnote oder Semesterfachnote unter 3,0
+liegt. Die Gewichtungsfaktoren werden im Studienplan aufgeführt.
+4 Die Modulnote wird auf eine Dezimalstelle gerundet.
+Art. 12
+
+Beförderung ins dritte Studienjahr
+
+Für die Beförderung ins 3. Studienjahr müssen die Studierenden die
+folgenden Bedingungen erfüllen. Sie haben
+a) alle Module des Studienplans für das erste Studienjahr erfolgreich
+abgeschlossen;
+b) das in diesem Reglement beschriebene Praktikum vorschriftsgemäss
+absolviert;
+c) am Ende des Praktikums der für die BTS verantwortlichen Person einen
+schriftlichen Bericht über ihre Tätigkeit vorgelegt. Dieses Dokument
+muss von der Praktikumsleiterin oder vom Praktikumsleiter
+gegengezeichnet sein und zusammen mit einem von ihr oder ihm
+verfassten Arbeitszeugnis eingereicht werden.
+
+4
+
+Ausbildung zum Techniker HF Bauführung – R
 
 Art. 13
 
 422.12
 
-c) ins fünfte Semester
+Wiederholung
 
-Damit der Studierende ins fünfte Semester befördert werden kann, muss er:
-a) die Vordiplomprüfung am Ende des zweiten Semesters bestanden
-haben;
-b) das Praktikum nach den Artikeln 6, 14 und 15 dieses Reglements
-vorschriftsgemäss absolviert haben.
+1 Wird ein Modul nicht bestanden, so muss es baldmöglichst wiederholt
+
+werden. In diesem Fall müssen grundsätzlich nur die Fächer wiederholt
+werden, in denen die Note 4,0 nicht erreicht wurde.
+2 Ein nicht bestandenes Fach muss grundsätzlich innerhalb des folgenden
+Studienjahres wiederholt werden.
+3 Für die Bewilligung von Abweichungen von den Bestimmungen in den
+Absätzen 1 und 2 ist die für die BTS verantwortliche Person zuständig.
+4 Mit dem Einverständnis der für die BTS verantwortlichen Person können
+Studierende auch einen bestandenen Kurs wiederholen (Schlussnote von
+mindestens 4,0).
+5 Die für einen wiederholten Kurs vergebene Note ist die bei der
+Wiederholung erreichte Note.
+6 Wird ein Kurs wiederholt, so sind die Modalitäten anwendbar, die zum
+Zeitpunkt der Wiederholung gelten.
+7 Wurde ein zu wiederholender Kurs aus dem Modul gestrichen, so ersetzt
+ihn die für die BTS verantwortliche Person durch eine gleichwertige
+Bildungsaktivität.
 Art. 14
 
-Praktikum
-a) allgemeine Bedingungen
-1 Das dritte und das vierte Ausbildungssemester werden für ein Praktikum
-eingesetzt.
-2 Im Praktikum ist der Studierende Bauführer-Praktikant in einem Hochoder Tiefbauunternehmen. Das Praktikum dauert mindestens 40 effektive
-Arbeitswochen und kann mit der vorherigen Zustimmung der Direktion der
-HTA eine Zeit des Militärdienstes umfassen.
+Endgültiges Nichtbestehen eines Moduls
+
+1 Das Nichtbestehen eines Moduls ist endgültig, wenn die Resultate nach
+
+einer Wiederholung des Moduls weiterhin ungenügend sind.
+2 In diesem Fall kann erst nach einer vierjährigen Wartefrist ein neuer
+Zulassungsantrag bei der BTS gestellt werden.
+3 Bei einer erneuten Zulassung bestimmt die für die BTS verantwortliche
+Person, von welchen Kursen die studierende Person dispensiert ist.
 Art. 15
-b) Modalitäten
-1 Der Studierende muss seine Praktikumsstelle selbst suchen. Vor Ende des
-zweiten Semesters muss er der Direktion der HTA einen vom
-Praktikumsleiter ausgestellten und unterzeichneten Vertrag zur
-Genehmigung vorlegen.
-2 Am Ende des Praktikums muss der Studierende der Direktion der HTA
-einen schriftlichen Bericht über seine Tätigkeit vorlegen; dieses Dokument
-muss vom Praktikumsleiter gegengezeichnet sein und zusammen mit einem
-vom Praktikumsleiter verfassten Arbeitszeugnis eingereicht werden.
-4. Prüfungen
+Praktikum
+1 Das zweite Studienjahr besteht aus einem Praktikum in Bauführung.
+2 Das Bauführungspraktikum wird in einem Hoch- und/oder einem
+Tiefbauunternehmen absolviert.
+3 Es dauert mindestens 40 effektive Arbeitswochen und kann mit der
+vorgängigen Zustimmung der für die BTS verantwortlichen Person auch
+eine Militär- oder Zivildienstperiode beinhalten.
 Art. 16
-Grundsatz
-1 Die Prüfungen zur Erlangung des Diploms als Bauführer-Techniker TS
-umfassen eine Vordiplom- und eine Schlussprüfung.
-2 Die Vordiplomprüfung findet am Ende des zweiten, die Schlussprüfung
-am Ende des sechsten Ausbildungssemesters statt.
-3 Die Direktion der HTA legt die Prüfungsdaten fest.
-Art. 17
-Zulassung
-Zur Prüfung wird nur zugelassen, wer den Unterricht an der BTS
-regelmässig besucht hat.
 
-4
+Praktikumsplatz
 
-Ausbildung an der Bautechnischen Schule – R
-
-Art. 18
-
-422.12
-
-Prüfungskommission
-
-1
-
-Für die Prüfung wird eine Prüfungskommission gebildet. Der
-Abteilungsvorsteher der BTS hat den Vorsitz.
-2 Der Kommissionspräsident ist verantwortlich für die Bildung der
-Prüfungskommission und für die Organisation der Prüfungen.
-3 Das Sekretariat der Prüfungskommission wird von der Verwaltung der
-HTA geführt.
-4 Mitglieder der Prüfungskommission sind neben dem Präsidenten:
-a) der Direktor der HTA, vertreten gegebenenfalls durch den
-stellvertretenden Direktor;
-b) Lehrkräfte der BTS; sie sind soweit möglich Examinatoren in den
-Fächern, die sie unterrichtet haben;
-c) die aufgrund ihrer Fachkenntnisse im geprüften Gebiet für die
-verschiedenen Prüfungen bezeichneten Experten.
-5 Der Präsident der Prüfungskommission wählt die Experten ausserhalb des
-Lehrkörpers der BTS aus; er holt die Zustimmung der Direktion der HTA
-ein. Unter ihnen müssen mindestens sein: vier Inhaber des eidgenössischen
-Baumeisterdiploms oder des eidgenössischen Maurermeisterdiploms, zwei
-Architekten, die im Schweizerischen Register A oder B der Architekten
-eingetragen sind, und zwei Hoch- oder Tiefbauingenieure, die im
-Schweizer Register A oder B der Ingenieure eingetragen sind.
-Art. 19
-Ausstand eines Kommissionsmitglieds
-1 Ist ein Examinator oder ein Experte mit einem Kandidaten in direkter
-Linie unabhängig vom Grad und in der Seitenlinie bis und mit dem
-sechsten Grad verwandt oder verschwägert, so muss er in den Ausstand
-treten; lassen ernsthafte Gründe Zweifel aufkommen an der
-Unparteilichkeit eines Examinators oder eines Experten, so entscheidet der
-Präsident der Prüfungskommission, ob der Betreffende seine Funktion
-ausüben kann.
-2 Tritt ein Examinator oder ein Experte in den Ausstand oder kann er seine
-Funktion
-nicht
-ausüben,
-so
-bestimmt
-der
-Präsident
-der
-Prüfungskommission einen Stellvertreter.
-Art. 20
-
-Schweigepflicht
-
-Die Mitglieder der Prüfungskommission sind für alles, was die Prüfungen
-betrifft, vor allem in bezug auf die Prüfungsfragen, die erteilten Noten und
-die Beratungen der Prüfungskommission, an das Amtsgeheimnis gebunden.
+1 Die Studierenden müssen ihre Praktikumsstelle selbst suchen.
 
 5
 
-Ausbildung an der Bautechnischen Schule – R
-
-Art. 21
+Ausbildung zum Techniker HF Bauführung – R
 
 422.12
 
-Zusammenkünfte der Prüfungskommission
+2
 
-Die Prüfungskommission tritt mindestens zweimal je Prüfungssession
-zusammen:
-a) das erste Mal mindestens einen Monat vor der ersten Prüfung, um die
-Prüfungsthemen auszuwählen, die Anwesenheit der Experten bei den
-verschiedenen
-Prüfungen
-zu
-regeln
-und
-organisatorische
-Bestimmungen, vor allem über die Prüfungsdauer, zu erlassen;
-b) das zweite Mal nach der letzten Prüfung, um die definitiven Noten
-festzusetzen und über Erfolg und Misserfolg zu entscheiden.
-Art. 22
+Vor Ende des ersten Studienjahres müssen sie der für die BTS
+verantwortlichen Person einen Vertrag zur Genehmigung vorlegen, der von
+der Praktikumsleiterin oder vom Praktikumsleiter ausgestellt und
+unterzeichnet wurde.
+Art. 17
+Diplomarbeit
+1 Das letzte Ausbildungsjahr beinhaltet ein Modul «Diplomarbeit».
+2 Zur Diplomarbeit wird nur zugelassen, wer alle Module des Studienplans
+des dritten Studienjahres erfolgreich absolviert hat.
+3 Die Bewertung stützt sich einerseits auf die ausgeführte Arbeit und den
+Bericht, den die oder der Studierende fristgerecht eingereicht hat, und
+andererseits auf die mündliche Verteidigung der Arbeit.
+4 Für die Diplomarbeit werden zusätzliche Weisungen aufgestellt.
+Art. 18
 
-Schriftliche Prüfungen
+Präsenz im Unterricht
 
-1 Bei der ersten Sitzung der Prüfungskommission legt jeder Examinator für
+Die Studierenden sind verpflichtet, den Unterricht und die anderen
+obligatorischen Aktivitäten zu besuchen.
+Art. 19
 
-die schriftlichen Prüfungen in seinem Fach eine Auswahl von Fragen vor.
-Die Prüfungskommission wählt unter den vorgeschlagenen Themen aus.
-2 Die Angaben, die zur Ausführung der Arbeit nötig sind, und die Liste der
-Unterlagen, die der Kandidat am Ende der Prüfung abliefern muss, erhält
-der Kandidat schriftlich.
-3 Der Examinator korrigiert die Arbeiten und legt im Einverständnis mit
-dem oder den für das Fach bezeichneten Experten die Note fest.
-Art. 23
-Mündliche Prüfungen
-1 Die Fragen für die mündlichen Prüfungen werden vom Examinator
-zusammengestellt; der Kandidat erhält seine Frage, indem er das Los zieht.
-2 Der Kandidat wird in Anwesenheit des oder der Experten des Faches vom
-Examinator geprüft.
-3 Der Examinator und die Experten können die Prüfung durch Fragen
-ergänzen, die sich auf den ganzen Prüfungsstoff erstrecken.
-4 Die Note für die mündliche Prüfung wird vom Examinator und den
-Experten gemeinsam festgesetzt.
-5 Über die mündliche Prüfung wird ein Protokoll geführt.
-Art. 24
-Prüfungsverlauf
-1 Während den Prüfungen müssen Ruhe und Ordnung herrschen; die
-Kandidaten dürfen ohne Erlaubnis des Examinators weder miteinander
-sprechen noch ihren Platz verlassen.
-2 Vor jeder Prüfung sagt der Examinator klar, welches Material und welche
-Unterlagen der Kandidat brauchen darf und wieviel Zeit ihm zur
-Ausführung der Arbeit zur Verfügung steht.
+Prüfungsabsenzen
 
+1
+
+Eine studierende Person, die an der Teilnahme an einer Prüfung
+verhindert ist, legt der betroffenen Lehrperson unverzüglich, jedoch
+spätestens innerhalb von drei Tagen nach der Prüfung, eine schriftliche
+Begründung vor. Bei einer Schlussprüfung (im Sinne von Art. 10 Abs. 2)
+muss die Absenzbegründung direkt an den akademischen Dienst gerichtet
+werden.
+2 Die zuständige Lehrperson oder der akademische Dienst entscheidet
+darüber, ob eine entschuldbare Absenz vorliegt.
+3 Falls die Absenz als entschuldbar anerkannt wird, entscheidet die
+betroffene Lehrperson oder der akademische Dienst nach Anhörung der für
+die BTS verantwortlichen Person, ob die versäumte Prüfung nachgeholt
+werden muss.
+4 Bei unentschuldigten oder nicht als entschuldbar anerkannten Absenzen
+wird für die versäumten Prüfungen die Note 1 vergeben.
+Art. 20
+
+Betrug und Gebrauch falscher Urkunden
+
+1 Jeder Betrug einschliesslich Plagiats oder versuchten Betrugs im Rahmen
+
+von Lernkontrollen, Prüfungen und der Abfassung der Diplomarbeit hat zur
+Folge, dass die Prüfung für nicht bestanden bzw. das Diplom für ungültig
+erklärt wird. Ausserdem kann eine Disziplinarmassnahme nach Artikel 21
+ausgesprochen werden.
 6
 
-Ausbildung an der Bautechnischen Schule – R
+Ausbildung zum Techniker HF Bauführung – R
 
 422.12
 
-3 Die schriftlichen Arbeiten sind auf Blättern mit dem Stempel der HTA
+2 Der Gebrauch falscher Titel oder Abschlüsse durch die Studierenden oder
 
-auszuführen; anderes Papier ist verboten.
-4 Die Protokolle und die schriftlichen Arbeiten werden nach Ende der
-Prüfungssession mindestens fünf Jahre lang aufbewahrt.
-Art. 25
+Kandidierenden führt zur Annullierung bereits erlassener Verfügungen und
+zum definitiven Ausschluss aus der BTS.
+Art. 21
 
-Anwesenheit bei den Prüfungen
+Disziplinarmassnahmen
 
-1 Der Kandidat erscheint nach dem angeschlagenen Plan zu den Prüfungen.
-2 Muss ein Kandidat aus wichtigen Gründen wie Unfall oder Krankheit vor
-oder während der Prüfungssession von den Prüfungen zurücktreten, so kann
-er zur nächsten ordentlichen Session erscheinen. Seine Teilergebnisse
-bleiben ein Jahr lang gültig. In ausserordentlichen Fällen, über die die
-Direktion der HTA entscheidet, kann eine unterbrochene Prüfung
-ausserhalb der Prüfungssession beendet werden.
-3 Die Weigerung, zu den Prüfungen zu erscheinen, und die Aufgabe
-während der Prüfungssession ohne gültigen Grund kommen einem
-Misserfolg gleich.
+1 Studierende, die gegen die Vorschriften verstossen, werden je nach Grad
 
-Art. 26
+des Verschuldens mit einer der folgenden Disziplinarmassnahmen belegt:
+a) Verwarnung;
+b) vorübergehender Ausschluss;
+c) Ausschluss aus der BTS.
+2 Die Disziplinarmassnahmen werden von der Direktion der HTA-FR
+ausgesprochen.
+3 Bevor eine Sanktion ausgesprochen wird, muss die oder der Studierende
+angehört werden.
+4 Die Verfügung wird der oder dem Studierenden schriftlich unter Angabe
+der Rechtsmittel eröffnet.
+Art. 22
 
-Öffentlichkeit der Prüfungen
+Titel
 
-1 Die Prüfungen sind nicht öffentlich.
-2 Nur die Mitglieder der Prüfungskommission und die Vertreter der
-Aufsichtsbehörden von Kanton und Bund können bei den Prüfungen
-anwesend sein.
-
-Art. 27
-Sanktionen
-1 Die Nichtbeachtung der Bestimmungen dieses Reglements durch den
-Kandidaten, vor allem Betrug oder versuchter Betrug, zieht eine Sanktion
-durch die Prüfungskommission nach sich.
-2 Mögliche Sanktionen sind:
-a) die Annullierung des Ergebnisses einiger Prüfungen und Verschiebung
-auf die folgende Prüfungssession,
-b) der Misserfolg des Kandidaten.
-Art. 28
-
-Fachnoten
-
-1 Für jedes Fach wird aufgrund der Semesternote und gegebenenfalls des
-
-Prüfungsergebnisses eine Note errechnet; berücksichtigt werden die Fächer,
-die für die letzten beiden Semester vor der Prüfung im Lehrplan stehen.
-2 Die Semesternote ist die Note, die im betreffenden Fach im letzten
-Semester, in dem das Fach unterrichtet wurde, erzielt wurde.
-
-7
-
-Ausbildung an der Bautechnischen Schule – R
-
-422.12
-
-3 Bei Fächern, die schriftlich und mündlich geprüft werden, zählen die Note
-
-jeder Prüfung und die Semesternote zu je einem Drittel.
-Bei Fächern, die schriftlich oder mündlich geprüft werden, zählt die
-Prüfungsnote zu zwei Dritteln und die Semesternote zu einem Drittel.
-5 In den andern Fächern wird nur die Semesternote berücksichtigt.
-4
-
-Art. 29
-
-Prüfungsdurchschnitt
-
-Für die Berechnung des Prüfungsdurchschnitts wird jede Fachnote mit dem
-Koeffizienten im Lehrplan multipliziert.
-Art. 30
-
-Bestandene Prüfung
-
-1
-
-Die Prüfung ist bestanden, wenn die beiden folgenden Bedingungen
-erfüllt sind:
-a) Der Prüfungsdurchschnitt liegt nicht unter 4.
-b) Die mit den für die Berechnung des Durchschnitts geltenden
-Koeffizienten gewichtete Summe der Minuspunkte (Differenz der
-ungenügenden Fachnoten zu 4) beträgt nicht mehr als drei Punkte.
-2 Ist die zweite Bedingung nicht erfüllt, so kann die Prüfungskommission
-die Prüfung ausnahmsweise als bestanden erklären, wenn die Summe der
-Minuspunkte weniger als vier Punkte beträgt oder wenn weniger als drei
-Fächer ungenügend sind.
-Art. 31
-
-Wiederholung einer Prüfung
-
-1
-
-Wer die Vordiplomprüfung nicht besteht, kann sie nur einmal
-wiederholen; er muss das erste Ausbildungsjahr wiederholen und die ganze
-Prüfung noch einmal ablegen.
-2 Wer die Schlussprüfung nicht besteht, kann sie nur einmal wiederholen.
-Er muss die Prüfung in allen Fächern, in denen er nicht mindestens die
-Note 5 hatte, noch einmal ablegen. Die Prüfungskommission kann ihm
-empfehlen, das dritte Ausbildungsjahr ganz oder teilweise zu wiederholen.
-3 Die Prüfung wird bei der nächsten ordentlichen Prüfungssession
-wiederholt, es sei denn, die Direktion der HTA bewillige eine Ausnahme.
-Art. 32
-Mitteilung der Ergebnisse
-1 Die Direktion der HTA teilt dem Kandidaten die Ergebnisse der
-Schlussprüfung bei der offiziellen Schlussveranstaltung mit.
-2 Die Ergebnisse der Vordiplomprüfung werden dem Kandidaten nach Ende
-der Prüfungssession schriftlich mitgeteilt.
-
-8
-
-Ausbildung an der Bautechnischen Schule – R
-
-Art. 33
-
-422.12
-
-Zeugnis
-
-1 Der Kandidat erhält ein vom Direktor der HTA unterzeichnetes Zeugnis
-
-mit den Fachnoten, dem Prüfungsdurchschnitt und dem Resultat: bestanden
-oder nicht bestanden.
-2 Das Zeugnis der Diplomprüfung enthält einen Schlussdiplomdurchschnitt,
-der aufgrund des Durchschnitts der Schlussprüfung, versehen mit dem
-Koeffizienten 3, und des Durchschnitts der Vordiplomprüfung, versehen
-mit dem Koeffizienten 1, berechnet wurde.
-Art. 34
-
-Diplom
-
-Wer die Schlussprüfung bestanden hat, darf die Bezeichnung «diplomierter
-Bauführer-Techniker TS» öffentlich führen. Die Volkswirtschaftsdirektion
-stellt das Diplom aus. Dieses wird vom Direktionsvorsteher und vom
-Direktor der HTA unterzeichnet.
-5. Rechtsmittel
-Art. 35
-
+Studierende, die alle Module des Studienplans einschliesslich der
+Diplomarbeit bestanden haben, erhalten den Titel Technikerin HF
+Bauführung bzw. Techniker HF Bauführung.
+Art. 23
 Einsprache
-
-1
-
-Gegen jede Entscheidung, die die Stellung eines Studierenden
-beeinträchtigt oder beeinträchtigen kann, kann der Studierende innerhalb
-von zehn Tagen eine schriftliche Einsprache an die Direktion der HTA
-richten.
-2 Gegen jede Entscheidung über die Schlussprüfung kann eine Einsprache
-an die Prüfungskommission gerichtet werden. Die schriftliche und
-begründete Einsprache ist innerhalb von fünf Tagen nach Mitteilung des
-Zeugnisses an den Präsidenten der Prüfungskommission zu richten.
-3…
-4 Abgesehen von besonderen Umständen, über die der Einsprecher zu
-informieren ist, entscheidet die Einsprachebehörde innerhalb von zwanzig
-Tagen.
-Art. 36
+Gegen Verfügungen über die Nichtzulassung oder gegen Entscheide,
+welche die Stellung einer studierenden Person beeinträchtigen oder
+beeinträchtigen können, kann innerhalb von zehn Tagen bei der Direktion
+der HTA-FR schriftlich Einsprache erhoben werden.
+Art. 24
 
 Beschwerde
 
-1 Gegen den Einspracheentscheid kann der Studierende innerhalb von zehn
+Gegen den Einspracheentscheid kann innerhalb von zehn Tagen eine
+Beschwerde an die Volkswirtschaftsdirektion gerichtet werden.
+Art. 25
 
-Tagen eine Beschwerde an die Volkswirtschaftsdirektion richten.
-2 Gegen den Entscheid der Direktion kann beim Kantonsgericht
-Beschwerde erhoben werden.
+Aufhebung bisherigen Rechts
 
-9
-
-Ausbildung an der Bautechnischen Schule – R
-
-Art. 37
-
-422.12
-
-Rechtsmittelbelehrung
-
-In jedem schriftlichen Entscheid, der die Stellung eines Studierenden
-beeinträchtigt oder beeinträchtigen kann, sind das Einsprache- oder
-Beschwerdeverfahren sowie die entsprechende Frist anzugeben.
-6. Schlussbestimmungen
-Art. 38
-Aufhebung
-Das Prüfungsreglement vom 9. Dezember 1974 für das Bauführerdiplom
-wird aufgehoben.
-Art. 39
+Das Reglement vom 23. Dezember 1991 über die Ausbildung an der
+Bautechnischen Schule (SGF 426.32) wird aufgehoben.
+Art. 26
 
 Inkrafttreten
 
-1 Dieses Reglement tritt am 1. Januar 1992 in Kraft.
-2
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+Dieses Reglement wird rückwirkend auf den 14. September 2015 in Kraft
+gesetzt.
 
-10
+7
