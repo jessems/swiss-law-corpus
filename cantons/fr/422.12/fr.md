@@ -1,485 +1,366 @@
 ---
 jurisdiction: "FR"
 number: "422.12"
-title: "Reglement über die Ausbildung an der Ba utechnischen Schule (BTS)"
+title: "Reglement über die Ausbildung zur Technikerin oder zum Techniker HF Bauführung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/32055/fr"
+version: "2015-09-14"
+source: "https://www.lexfind.ch/tolv/32057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6583"
 format: "pdf"
 ---
 
 422.12
 Règlement
-du 23 décembre 1991
+du 3 novembre 2015
 
-concernant les études à l’Ecole technique de la construction
-(ETC) 1)
-1) Acte classé sous 426.32 jusqu’au 31.12.2015.
+sur la formation de technicien ou technicienne ES en
+conduite de travaux
 
 Le Conseil d’Etat du canton de Fribourg
-Vu l’article 58 de la loi fédérale du 19 avril 1978 sur la formation
-professionnelle ;
-Vu l’ordonnance fédérale du 25 novembre 1982 concernant les conditions
-minimales de reconnaissance des écoles techniques ;
-Vu la loi du 14 février 1951 sur l’enseignement secondaire ;
-Sur la proposition de la Direction de l’économie, des transports et de
-l’énergie,
+Vu l’ordonnance du Département fédéral de l’économie, de la formation et
+de la recherche du 11 mars 2005 concernant les conditions minimales de
+reconnaissance des filières de formation et des études postdiplômes des
+écoles supérieures (OCM ES) ;
+Vu les Plans d’études cadres applicables (PEC) approuvés par l’Office
+fédéral de la formation professionnelle et de la technologie le 24 novembre
+2010 ;
+Sur la proposition de la Direction de l’économie et de l’emploi,
 
 Arrête :
-1. Dispositions générales
 Art. 1
+
 Champ d’application
-1 Le présent règlement régit les études à l’Ecole technique de la
-construction (ci-après : l’ETC), unité de formation placée sous la
-responsabilité de l’Ecole d’ingénieurs et d’architectes de Fribourg (ciaprès : l’Ecole d’ingénieurs).
-2 Il règle les admissions et le déroulement des études à l’ETC ainsi que les
-examens pour l’obtention du diplôme de conducteur de travaux-technicien
-ET.
-Art. 2
-
-Information
-
-Le présent règlement est porté à la connaissance de l’étudiant, en principe
-au début de ses études, mais au plus tard avant les examens.
 
 1
 
-Etudes à l'Ecole technique de la construction – R
+Le présent règlement régit les études à l’Ecole technique de la
+construction (ci-après : ETC) affiliée à la Haute Ecole d’ingénierie et
+d’architecture de Fribourg (ci-après : HEIA-FR).
+2 Il règle les admissions et le déroulement des études à l’ETC pour
+l’obtention du titre de technicien ou technicienne diplômé-e ES en conduite
+de travaux.
+Art. 2
+
+Conditions d’admission
+
+La candidature à l’ETC est soumise aux conditions cumulatives suivantes :
+a) bénéficier de la formation préalable requise, au sens de l’article 3 ;
+b) avoir 20 ans révolus dans l’année civile où commence la formation.
+Art. 3
+Formation préalable requise
+1 La formation préalable requise, sanctionnée par le certificat fédéral de
+capacité (CFC), est en principe celle de :
+
+1
+
+Formation de technicien ES en conduite de travaux – R
 
 422.12
 
-2. Admission
-Art. 3
-Conditions d’admission
-La candidature à l’ETC est soumise aux conditions suivantes :
-a) être au bénéfice de la formation préalable requise, au sens de l’article 4,
-b) être âgé de 20 ans révolus au début de l’année civile où commence la
-formation, et
-c) avoir accompli l’école de recrues, si l’on est astreint au service
-militaire.
+a) maçon CFC, constructeur d’éléments en béton préfabriqués CFC,
+opérateur de sciage d’édifice CFC, charpentier, dessinateur CFC
+(orientation architecture ou orientation génie civil) ;
+b) dans le champ professionnel « Construction de voies de
+communication », constructeur de routes CFC, constructeur de sols
+industriels et de chapes CFC, constructeur de fondations CFC, paveur
+CFC.
+2 Pour les titulaires d’un CFC susmentionné, excepté les maçons et les
+constructeurs de routes, un stage pratique préalable dans une entreprise de
+construction (bâtiment et/ou génie civil) est conseillé avant le début des
+études.
+3 Les titulaires d’autres CFC et d’autres diplômes du degré secondaire II
+sont admis s’ils peuvent attester, à l’examen d’admission, qu’ils possèdent
+les connaissances de base requises et justifier d’une expérience
+professionnelle dans le domaine d’au moins une année, accomplie dans une
+entreprise du gros œuvre (bâtiment et/ou génie civil) avant l’admission
+dans la filière de formation.
 Art. 4
-Formation préalable
-1 La formation préalable requise est, en principe, celle de maçon, de
-charpentier ou de constructeur de routes, sanctionnée par le certificat
-fédéral de capacité.
-2 La formation de dessinateur en bâtiment ou en génie civil peut également
-être acceptée à condition qu’elle soit sanctionnée par le certificat fédéral de
-capacité et complétée par une expérience pratique de chantier, acquise lors
-d’un stage d’une durée minimale d’un an dans une entreprise de
-construction.
-3 Une formation dans un autre métier de la construction et sanctionnée par
-le certificat fédéral de capacité peut, exceptionnellement, être prise en
-considération ; dans ce cas, le candidat doit effectuer un stage pratique
-préalable d’au moins un an, dont le programme et la durée sont fixés par la
-direction de l’Ecole d’ingénieurs.
-Art. 5
-Décision d’admission
-1 L’admission à l’ETC est prononcée par la direction de l’Ecole
-d’ingénieurs, sur la base d’un examen.
+
+Autorité compétente
+
+1 L’admission à l’ETC est prononcée par la direction de la HEIA-FR, sur la
+
+base d’un examen d’admission.
 2 L’examen d’admission est organisé chaque année et n’est, en principe,
-valable que pour l’année scolaire suivante.
+valable que pour l’année académique suivante.
 3 L’inscription à l’examen d’admission doit avoir lieu dans les délais fixés
-et publiés par la direction de l’Ecole d’ingénieurs ; elle doit être
-accompagnée des documents requis.
-4 La direction de l’Ecole d’ingénieurs est compétente pour accorder des
-dérogations, en particulier pour l’admission dans un semestre autre que le
-premier.
+et publiés par la direction de la HEIA-FR ; elle doit être accompagnée des
+documents requis.
+4 La direction de la HEIA-FR est compétente pour accorder des
+dérogations, en particulier pour l’admission dans un semestre d’études
+autre que le premier.
+Art. 5
+Organisation de la formation
+1 La formation à l’ETC dure trois ans, organisés en deux ans de cours et un
+an de stage pratique.
+2 L’étudiant ou l’étudiante dispose de deux ans au maximum pour réussir le
+programme de première année et de six ans au maximum pour réussir
+l’ensemble du programme.
+3 En cas de circonstances exceptionnelles dûment justifiées, le dépassement
+des durées maximales prévues à l’alinéa 2 peut être autorisé par la direction
+de la HEIA-FR, sur le préavis de la personne responsable de l’ETC.
 
 2
 
-Etudes à l'Ecole technique de la construction – R
+Formation de technicien ES en conduite de travaux – R
+
+Art. 6
 
 422.12
-
-3. Déroulement des études
-Art. 6
-Durée des études
-La formation à l’ETC dure six semestres, dont quatre semestres de cours et
-deux semestres de stage pratique.
-Art. 7
 
 Plan d’études
 
-Le plan d’études est établi par la direction de l’Ecole d’ingénieurs,
-conformément aux directives fédérales et après consultation des experts et
-des enseignants de l’ETC ; il indique le nombre de périodes hebdomadaires
-consacrées à l’enseignement de chaque discipline, le coefficient affectant
-chaque note de branche dans le calcul de la moyenne ainsi que les branches
-donnant lieu à une épreuve écrite et/ou orale lors des examens.
-Art. 8
+1
+
+Le plan d’études est arrêté par la direction de la HEIA-FR, sur la
+proposition de la personne responsable de l’ETC, conformément aux
+directives fédérales et après consultation des experts et expertes et des
+enseignants et enseignantes de l’ETC.
+2 Il indique le nombre de périodes hebdomadaires consacrées à
+l’enseignement de chaque discipline, le coefficient affectant chaque note de
+cours dans le calcul de la moyenne du module, au sens de l’article 9, ainsi
+que les cours soumis à examen de révision.
+Art. 7
 Contrôle des connaissances
-Les étudiants sont soumis à un contrôle régulier de leurs connaissances
-sous la forme d’interrogations écrites ou orales dans toutes les branches du
-plan d’études ; un bulletin de notes leur est délivré à la fin de chaque
-semestre.
-Art. 9
+1 Les étudiants et étudiantes sont soumis à un contrôle régulier de leurs
+connaissances (ci-après : contrôle continu), sous la forme d’évaluations
+écrites ou orales dans toutes les branches du plan d’études.
+2 Un bulletin de notes leur est délivré à la fin de chaque année.
+Art. 8
 
 Echelle des notes
 
-1 L’échelle des notes est la suivante : 6 (excellent) ; 5 (bien) ; 4 (suffisant) ;
-
-3 (insuffisant) ; 2 (très faible) ; 1 (nul, non exécuté).
-2 Les notes sont fractionnées en dixièmes de point.
+L’échelle des notes est la suivante :
+6 excellent
+5 bien
+4 suffisant
+3 insuffisant
+2 très faible
+1 nul, non exécuté.
+Art. 9
+Organisation du plan d’études
+1 Le plan d’études est subdivisé en plusieurs modules comprenant chacun
+un ou plusieurs cours. Il est publié sur Internet et transmis aux étudiants et
+étudiantes en début d’année.
+2 Chaque cours peut revêtir différentes formes (cours magistral, travaux
+pratiques, atelier, projets, etc.) et se déroule sur un semestre au maximum.
+3 Chaque cours fait l’objet d’un descriptif. Celui-ci précise les objectifs
+généraux d’apprentissage (compétences visées), les contenus et formes
+d’enseignement ainsi que les modalités d’évaluation.
 Art. 10
 
-Calcul de la moyenne
+Cours, évaluation et examen de révision
 
-La moyenne générale du semestre est calculée en affectant la note de
-chaque branche du coefficient figurant dans le plan d’études.
-Art. 11
+1 Chaque cours est sanctionné par une note de contrôle continu, arrondie au
 
-Conditions de promotion
-a) En général
-La promotion d’un semestre au suivant fait l’objet d’une décision de la
-direction de l’Ecole d’ingénieurs prise sur la base des résultats obtenus par
-l’étudiant durant le semestre ou lors de l’examen préalable de diplôme.
-Art. 12
+dixième de point.
 
-b) Au deuxième semestre
-
-1
-
-L’étudiant qui a suivi régulièrement le premier semestre d’études est
-promu au deuxième semestre lorsque la moyenne générale des notes de
-semestre n’est pas inférieure à 4 ; une dérogation à cette règle peut être
-accordée par la direction de l’Ecole d’ingénieurs en cas de circonstances
-particulières, par exemple la maladie ou l’accident.
 3
 
-Etudes à l'Ecole technique de la construction – R
+Formation de technicien ES en conduite de travaux – R
 
 422.12
 
-2 L’étudiant qui n’est pas promu au deuxième semestre doit quitter l’ETC ;
+2 Un cours peut faire l’objet d’un examen de révision. Dans ce cas, celui-ci
 
-il peut se présenter une nouvelle fois à l’examen d’admission.
-Art. 13
+est obligatoire, et la note finale du cours est établie en tenant compte du
+résultat de l’examen de révision et de la note de contrôle continu,
+conformément aux indications du descriptif de cours.
+3 Les notes des cours non soumis à examen de révision sont validées par le
+conseil de filière.
+4 Les notes des cours soumis à examen de révision sont validées par le jury
+d’examen.
+5 Les examens de révision font l’objet d’une directive séparée.
+Art. 11
 
-c) Au cinquième semestre
+Branche, note de branche, réussite
 
-Pour être promu au cinquième semestre, l’étudiant doit :
-a) avoir réussi l’examen préalable de diplôme au terme du deuxième
-semestre,
-b) avoir dûment accompli le stage pratique prévu aux articles 6, 14 et 15
-du présent règlement.
-Art. 14
+1 Une branche annuelle est formée de deux cours d’une même année de
 
-Stage pratique
-a) Conditions générales
-1 Les troisième et quatrième semestres d’études sont consacrés à un stage
-pratique.
-2 Le stage se déroule sous la forme d’une activité de stagiaire-conducteur
-de travaux dans une entreprise de construction du bâtiment ou de génie
-civil ; sa durée est d’au moins quarante semaines effectives et il peut
-comprendre une période de service militaire, moyennant l’accord préalable
-de la direction de l’Ecole d’ingénieurs.
-Art. 15
-
-b) Modalités
-
-1
-
-L’étudiant doit chercher lui-même sa place de stage. Avant la fin du
-deuxième semestre, il doit soumettre à la direction de l’Ecole d’ingénieurs,
-pour approbation, un contrat de stage établi et signé par le maître de stage.
-2 A la fin du stage, l’étudiant doit présenter à la direction de l’Ecole
-d’ingénieurs un rapport écrit sur son activité ; ce document doit être
-contresigné par le maître de stage et accompagné d’un certificat de travail
-établi par ce dernier.
-4. Examens
-Art. 16
-Principe
-1 Les examens pour l’obtention du diplôme de conducteur de travauxtechnicien ET comprennent un examen préalable et un examen final.
-2 L’examen préalable de diplôme a lieu à la fin du deuxième semestre,
-l’examen final à la fin du sixième semestre d’études.
-3 La direction de l’Ecole d’ingénieurs fixe les dates des examens.
+programme qui ont lieu l’un au semestre d’automne, l’autre au semestre de
+printemps, et qui portent le même nom avec un numéro différent. Un cours
+qui n’apparaît dans aucune branche annuelle est appelé branche
+semestrielle.
+2 La note d’une branche annuelle est la moyenne arithmétique des notes des
+deux cours de cette branche.
+3 Un module est réussi lorsque la moyenne pondérée des notes des cours
+qui le composent est d’au moins 4,0 et qu’aucune note de branche annuelle
+ou semestrielle n’est inférieure à 3,0. Les pondérations sont précisées dans
+le plan d’études.
+4 La moyenne d’un module est arrondie au dixième de point.
+Art. 12
+Promotion en troisième année
+Pour être promu-e en troisième année, l’étudiant ou l’étudiante doit
+cumulativement :
+a) avoir réussi l’ensemble des modules figurant au plan d’études de
+première année ;
+b) avoir dûment accompli le stage pratique décrit dans le présent
+règlement ;
+c) avoir remis à la personne responsable de l’ETC, à la fin du stage, un
+rapport écrit sur son activité ; ce document doit être contresigné par le
+maître ou la maîtresse de stage et accompagné d’un certificat de travail
+établi par ce dernier ou cette dernière.
 
 4
 
-Etudes à l'Ecole technique de la construction – R
+Formation de technicien ES en conduite de travaux – R
 
-Art. 17
+Art. 13
 
 422.12
 
-Admission
+Répétition
 
-Est admis aux examens l’étudiant qui a suivi régulièrement l’enseignement
-de l’ETC.
-Art. 18
+1 Lorsqu’un module n’est pas réussi, l’étudiant ou l’étudiante doit le répéter
 
-Jury d’examen
+dès que possible. Dans ce cas, la répétition porte en principe sur toutes les
+branches qui le composent dont la note est inférieure à 4,0.
+2 La répétition d’une branche doit être achevée en principe au plus tard à la
+fin de l’année académique qui suit l’échec.
+3 Les dérogations aux alinéas 1 et 2 sont accordées par la personne
+responsable de l’ETC.
+4 Sous réserve de l’accord de la personne responsable de l’ETC, l’étudiant
+ou l’étudiante peut choisir de répéter un cours déjà réussi (note finale d’au
+moins 4).
+5 La note attribuée pour un cours répété est la note obtenue lors de sa
+répétition.
+6 Lorsqu’un cours est répété, les modalités applicables sont celles qui sont
+en vigueur au moment de la répétition.
+7 Lorsqu’un cours qui doit être répété ne figure plus dans le module, la
+personne responsable de l’ETC le remplace par une activité de formation
+équivalente.
+Art. 14
 
-1 Il est constitué un jury d’examen, présidé par le doyen de l’ETC.
-2 Le président du jury est responsable de la constitution du jury et de
-l’organisation des examens.
-3 Le secrétariat du jury est assuré par l’administration de l’Ecole
-d’ingénieurs.
-4 Outre son président, le jury d’examen comprend les personnes suivantes :
-a) le directeur de l’Ecole d’ingénieurs, remplacé le cas échéant par le
-directeur adjoint ;
-b) les membres du corps enseignant de l’ETC, qui, dans la mesure du
-possible, fonctionnent comme examinateurs dans les branches dont ils
-ont assuré l’enseignement ;
-c) les experts désignés pour les différentes épreuves en fonction de leur
-compétence dans le domaine examiné.
-5 Les experts sont choisis hors du corps enseignant de l’ETC par le
-président du jury, en accord avec la direction de l’Ecole d’ingénieurs ;
-parmi eux, on compte au moins quatre titulaires du diplôme fédéral
-d’entrepreneur ou de la maîtrise fédérale de maçon, deux architectes
-inscrits au Registre suisse A ou B des architectes et deux ingénieurs en
-génie civil inscrits au Registre suisse A ou B des ingénieurs.
+Echec définitif à un module
 
-Art. 19
+1 L’échec à un module est définitif lorsque les résultats de l’étudiant ou de
 
-Récusation d’un membre du jury
+l’étudiante dans ce module restent insuffisants après répétition.
+2 Dans ce cas, un nouveau dossier d’admission à l’ETC ne peut être déposé
+qu’après un délai d’attente de quatre ans.
+3 En cas de réadmission, la personne responsable de l’ETC détermine les
+cours dont l’étudiant ou l’étudiante est dispensé-e.
+Art. 15
+Stage pratique
+1 La deuxième année d’études est consacrée à un stage pratique.
+2 Le stage se déroule sous la forme d’une activité de stagiaire-conducteur
+de travaux dans une entreprise de construction du bâtiment et/ou de génie
+civil.
+3 Sa durée est d’au moins quarante semaines effectives et il peut
+comprendre une période de service militaire ou civil, moyennant l’accord
+préalable de la personne responsable de l’ETC.
+Art. 16
 
-1 Lorsqu’un examinateur ou un expert est parent ou allié du candidat en
+Place de stage
 
-ligne directe à tous les degrés et en ligne collatérale jusqu’au sixième degré
-inclusivement, il doit se récuser ; lorsque des motifs sérieux rendent
-douteuse l’impartialité d’un examinateur ou d’un expert, le président du
-jury décide si celui-ci peut fonctionner.
-2 Si un examinateur ou un expert se récuse ou ne peut fonctionner, le
-président du jury désigne un remplaçant.
-Art. 20
-Devoir de discrétion
-Les membres du jury sont tenus de garder secret tout ce qui touche aux
-examens, en particulier les questions des épreuves, les notes attribuées et
-les délibérations du jury.
+1 L’étudiant ou l’étudiante doit chercher en personne sa place de stage.
 
 5
 
-Etudes à l'Ecole technique de la construction – R
+Formation de technicien ES en conduite de travaux – R
+
+422.12
+
+2 Avant la fin de la première année, il ou elle doit soumettre à la personne
+
+responsable de l’ETC, pour approbation, un contrat de stage établi et signé
+par le maître ou la maîtresse de stage.
+Art. 17
+
+Travail de diplôme
+
+1
+
+La dernière année de formation comprend un module « travail de
+diplôme ».
+2 L’accès au travail de diplôme est soumis à la réussite de l’ensemble des
+modules figurant au plan d’études de troisième année.
+3 L’évaluation se fonde, d’une part, sur le travail effectué et le rapport
+remis par l’étudiant ou l’étudiante dans les délais prescrits et, d’autre part,
+sur une défense orale.
+4 Le travail de diplôme fait l’objet de directives séparées.
+Art. 18
+
+Présence aux cours
+
+Les étudiants et étudiantes sont tenus de fréquenter les cours et autres
+activités obligatoires.
+Art. 19
+
+Absence à une évaluation
+
+1 En cas d’absence à une évaluation, l’étudiant ou l’étudiante fournit dès
+
+que possible, mais au plus tard trois jours suivant la survenue de
+l’événement, un justificatif écrit à l’enseignant ou l’enseignante concerné-e.
+Pour un examen de révision, au sens de l’article 10 al. 2, le justificatif
+d’absence doit être adressé directement au service académique.
+2 L’enseignant ou l’enseignante concerné-e, ou le service académique, juge
+de la validité d’une justification d’absence.
+3 Si l’absence est estimée fondée, l’enseignant ou l’enseignante concerné-e,
+ou le service académique, sur le préavis de la personne responsable de
+l’ETC, décide si l’épreuve manquée doit être remplacée.
+4 Lorsque la justification d’absence fait défaut ou n’est pas acceptée,
+l’étudiant ou l’étudiante reçoit la note 1 pour l’évaluation manquée.
+Art. 20
+Fraude et usage de faux
+1 Toute fraude, y compris le plagiat, ou la tentative de fraude dans les
+travaux d’évaluation, les examens et le travail de diplôme entraîne l’échec à
+l’épreuve, voire l’invalidation du titre, et peut faire l’objet d’une des
+sanctions prévues à l’article 21.
+2 L’usage de faux titres ou certificats par les étudiants et étudiantes ou par
+les candidats et candidates entraîne l’annulation des décisions antérieures et
+l’exclusion définitive de l’ETC.
+6
+
+Formation de technicien ES en conduite de travaux – R
 
 Art. 21
 
 422.12
 
-Réunions du jury
+Sanctions disciplinaires
 
-Le jury se réunit au moins deux fois par session :
-a) la première fois, un mois au moins avant la première épreuve, pour
-choisir les sujets d’examen, régler la présence des experts aux diverses
-épreuves et arrêter les dispositions d’organisation, notamment la durée
-des épreuves ;
-b) la seconde fois, après la dernière épreuve, pour fixer les notes
-définitives et décider des réussites et des échecs.
+1 L’étudiant ou l’étudiante qui enfreint les règles est passible des sanctions
+
+disciplinaires suivantes, selon le degré de gravité de la faute :
+a) l’avertissement ;
+b) l’exclusion temporaire ;
+c) l’exclusion de l’ETC.
+2 Les sanctions sont prononcées par la direction de la HEIA-FR.
+3 Avant le prononcé d’une sanction, l’étudiant ou l’étudiante doit être
+entendu-e.
+4 La décision lui est communiquée par écrit, avec la mention des voies de
+droit.
 Art. 22
-
-Epreuves écrites
-
-1 Chaque examinateur présente, à la première séance du jury, un choix de
-
-questions pour l’épreuve écrite de sa branche. Le jury choisit parmi les
-sujets proposés.
-2 Le candidat reçoit par écrit les données nécessaires à l’exécution du
-travail et la liste des documents qu’il doit fournir à la fin de l’épreuve.
-3 L’examinateur corrige les travaux et fixe la note d’entente avec le ou les
-experts désignés pour la branche.
+Titre
+L’étudiant ou l’étudiante qui a réussi tous les modules du plan d’études, y
+compris le travail de diplôme, obtient le titre de technicien ou technicienne
+diplômé-e ES en conduite de travaux.
 Art. 23
 
-Epreuves orales
-
-1 Les questions de chaque épreuve orale sont établies par l’examinateur ; le
-
-candidat tire au sort sa question.
-2 Le candidat est interrogé par l’examinateur, en présence du ou des experts
-désignés pour la branche.
-3 L’examinateur et les experts peuvent compléter l’interrogation par des
-questions portant sur toute la matière d’examen.
-4 La note de l’épreuve orale est fixée d’un commun accord par
-l’examinateur et les experts.
-5 L’examen oral donne lieu à un procès-verbal.
-Art. 24
-
-Déroulement des examens
-
-1
-
-Le silence et l’ordre doivent régner durant toutes les épreuves ; les
-candidats ne peuvent ni communiquer entre eux ni quitter leur place sans
-l’autorisation de l’examinateur.
-2 Avant chaque épreuve, l’examinateur précise quel matériel et quelle
-documentation le candidat peut utiliser ainsi que le temps dont il dispose
-pour exécuter le travail.
-3 Les travaux écrits sont exécutés sur des feuilles portant le sceau de
-l’Ecole d’ingénieurs ; l’emploi de tout autre papier est interdit.
-
-6
-
-Etudes à l'Ecole technique de la construction – R
-
-422.12
-
-4 Les procès-verbaux et travaux écrits sont conservés pendant cinq ans au
-
-moins après la fin de la session.
-Art. 25
-
-Présence aux examens
-
-1 Le candidat se présente aux examens selon l’horaire affiché.
-2
-
-Le candidat qui, pour des raisons majeures, accident ou maladie par
-exemple, doit se retirer avant ou en cours de session peut se présenter à la
-session ordinaire suivante. Les résultats partiels lui restent acquis durant
-une année. Dans des cas exceptionnels, laissés à l’appréciation de la
-direction de l’Ecole d’ingénieurs, un examen interrompu peut être terminé
-hors session.
-3 Le refus de se présenter aux examens et l’abandon sans raison valable en
-cours de session équivalent à un échec.
-Art. 26
-Publicité des examens
-1 Les examens ne sont pas publics.
-2 Seuls les membres du jury et les représentants des autorités de
-surveillance cantonale et fédérale peuvent assister aux examens.
-Art. 27
-Sanctions
-1 L’inobservation par le candidat des dispositions du présent règlement, en
-particulier la fraude et la tentative de fraude, entraîne une sanction
-prononcée par le jury d’examen.
-2 Les sanctions possibles sont :
-a) l’annulation du résultat de certaines épreuves, avec renvoi à la session
-suivante,
-b) l’échec du candidat.
-Art. 28
-
-Notes de branche
-
-1
-
-Pour chaque branche, une note est établie sur la base de la note de
-semestre et, le cas échéant, du résultat de l’examen ; les branches prises en
-considération sont celles qui figurent au plan d’études des deux semestres
-précédant l’examen.
-2 La note de semestre est la note obtenue dans la discipline considérée au
-terme du dernier semestre où la branche était enseignée.
-3 Pour les branches faisant l’objet d’une épreuve écrite et d’une épreuve
-orale, la note de chaque épreuve compte pour un tiers et la note de semestre
-pour un tiers.
-
-7
-
-Etudes à l'Ecole technique de la construction – R
-
-422.12
-
-4 Pour les branches faisant l’objet d’une seule épreuve, orale ou écrite, la
-
-note de l’épreuve compte pour deux tiers et la note de semestre pour un
-tiers.
-5 Pour les autres branches, la note de semestre est seule prise en
-considération.
-
-Art. 29
-Moyenne de l’examen
-La moyenne de l’examen est calculée en affectant chaque note de branche
-du coefficient figurant dans le plan d’études.
-Art. 30
-Réussite de l’examen
-1 L’examen est réussi lorsque les deux conditions suivantes sont réunies :
-a) la moyenne de l’examen n’est pas inférieure à 4 ;
-b) la somme, pondérée avec les mêmes coefficients que ceux qui
-interviennent dans le calcul de la moyenne, des écarts à 4 de toutes les
-notes de branches insuffisantes ne dépasse pas trois points.
-2 Lorsque la seconde condition n’est pas satisfaite, le jury peut, à titre
-exceptionnel, déclarer l’examen réussi si la somme des écarts est inférieure
-à quatre points ou s’il y a moins de trois branches insuffisantes.
-Art. 31
-Répétition de l’examen
-1 Le candidat qui échoue à l’examen préalable ne peut se représenter
-qu’une fois à cet examen ; il doit répéter la première année d’études et
-refaire l’examen dans son entier.
-2 Le candidat qui échoue à l’examen final ne peut se représenter qu’une fois
-à cet examen. Il doit subir une nouvelle fois les épreuves dans toutes les
-branches où il n’a pas obtenu au minimum la note 5. Le jury peut lui
-recommander de répéter, partiellement ou totalement, la troisième année
-d’études.
-3 Sauf dérogation accordée par la direction de l’Ecole d’ingénieurs, la
-répétition d’un examen a lieu lors de la session suivante.
-Art. 32
-Proclamation des résultats
-Les résultats de l’examen final sont communiqués au candidat par la
-direction de l’Ecole d’ingénieurs, lors de la séance officielle de clôture de
-la session.
-2 Les résultats de l’examen préalable sont communiqués par écrit au
-candidat après la fin de la session.
-1
-
-8
-
-Etudes à l'Ecole technique de la construction – R
-
-Art. 33
-
-422.12
-
-Bulletin de notes
-
-1
-
-Le candidat reçoit un bulletin, signé par le directeur de l’Ecole
-d’ingénieurs, sur lequel figurent les notes de branche, la moyenne de
-l’examen et le résultat : réussite ou échec.
-2 Le bulletin de l’examen de diplôme contient une moyenne finale de
-diplôme, établie à partir de la moyenne de l’examen final, affectée du
-coefficient 3, et de celle de l’examen préalable, affectée du coefficient 1.
-Art. 34
-
-Diplôme
-
-Le candidat qui a réussi l’examen final a le droit de porter publiquement le
-titre de conducteur de travaux diplômé-technicien ET. Le diplôme lui est
-délivré par la Direction de l’économie et de l’emploi et il est signé par le
-conseiller d’Etat-Directeur et par le directeur de l’Ecole d’ingénieurs.
-5. Voies de droit
-Art. 35
 Réclamation
-1 Toute décision affectant ou pouvant affecter le statut d’un étudiant peut,
-dans les dix jours, faire l’objet d’une réclamation écrite de l’étudiant à la
-direction de l’Ecole d’ingénieurs.
-2 Toute décision relative à l’examen final peut faire l’objet d’une
-réclamation au jury d’examen ; la réclamation, écrite et motivée, est
-adressée au président du jury, dans les cinq jours dès la communication du
-bulletin de notes.
-3…
-4 A moins de circonstances spéciales, dont le réclamant doit être avisé,
-l’autorité de réclamation statue dans un délai de vingt jours.
-Art. 36
+
+Toute décision de non-admission ou toute décision affectant ou pouvant
+affecter le statut d’un étudiant ou d’une étudiante peut, dans les dix jours,
+faire l’objet d’une réclamation écrite à la direction de la HEIA-FR.
+Art. 24
 
 Recours
 
-1 Toute décision prise sur réclamation peut, dans les dix jours, faire l’objet
+Toute décision prise sur réclamation peut, dans les dix jours, faire l’objet
+d’un recours à la Direction de l’économie et de l’emploi.
+Art. 25
 
-d’un recours de l’étudiant à la Direction de l’économie et de l’emploi.
-2 La décision de la direction peut faire l’objet d’un recours au Tribunal
-cantonal.
-Art. 37
-Indication des voies de droit
-Toute décision écrite affectant ou pouvant affecter le statut d’un étudiant
-doit indiquer la voie et le délai de réclamation ou de recours.
-
-9
-
-Etudes à l'Ecole technique de la construction – R
-
-422.12
-
-6. Dispositions finales
-Art. 38
 Abrogation
-Le règlement du 9 décembre 1974 des examens pour l’obtention du
-diplôme de chef de chantier est abrogé.
-Art. 39
+
+Le règlement du 23 décembre 1991 concernant les études à l’Ecole
+technique de la construction (RSF 426.32) est abrogé.
+Art. 26
 
 Entrée en vigueur
 
-1 Le présent règlement entre en vigueur le 1er janvier 1992.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+Le présent règlement entre en vigueur avec effet rétroactif au 14 septembre
+2015.
 
-imprimé en livrets.
-
-10
+7
