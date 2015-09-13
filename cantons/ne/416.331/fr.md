@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331"
 title: "Règlement du doctorat en faculté des sciences économiques"
 lang: "fr"
-version: "2014-09-15"
-source: "https://www.lexfind.ch/tolv/62966/fr"
+version: "2015-09-14"
+source: "https://www.lexfind.ch/tolv/62967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11970"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 du doctorat en faculté des sciences économiques
 
 Etat au
-15 septembre 2014
+14 septembre 2015
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du
@@ -33,7 +33,7 @@ a) doctorat en finance (PhD in Finance);
 b) doctorat en informatique (PhD in Computer Science);
 c) doctorat en science économique (PhD in Economics);
 d) doctorat en management (PhD in Management);
-e) doctorat en psychologie (PhD in Psychology);
+e) abrogée;
 f) doctorat en statistique (PhD in Statistics);
 g) doctorat en comptabilité financière (PhD in Financial Accounting);
 h) doctorat en journalisme et médias (PhD in Journalism and Media).
@@ -65,25 +65,27 @@ et les professeurs. L'immatriculation ne préjuge pas de l’acceptation de la
 candidature aux étapes ultérieures définies par le présent règlement, mais elle
 s’accompagne des droits et devoirs des étudiants régulièrement immatriculés à
 l’université.
-2
 
-Le candidat au doctorat doit être accepté par un directeur de thèse dans un
-délai qui ne peut excéder une année à compter de la date d’immatriculation. Le
-directeur de thèse en informe par écrit le décanat.
 o
 
 FO 2006 N 64
 1)
 RSN 416.10
 2)
-Teneur selon A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011 et A du
-25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
+Teneur selon A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011, A du 25
+mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du 26 mars 2015 (FO
+2015 N° 40) avec effet au 14 septembre 2015
 3)
 Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007
 
 1
 
 416.331
+2
+
+Le candidat au doctorat doit être accepté par un directeur de thèse dans un
+délai qui ne peut excéder une année à compter de la date d’immatriculation. Le
+directeur de thèse en informe par écrit le décanat.
 3
 
 Le candidat remet son curriculum vitae et l’exposé de son projet de thèse au
@@ -143,7 +145,6 @@ thèse
 Art. 7 En principe, la thèse est rédigée en français. Toutefois, sur accord
 entre le candidat et le directeur de thèse, elle peut être rédigée dans l’une des
 autres langues officielles suisses (allemand ou italien) ou en anglais.
-
 4)
 
 5)
@@ -177,12 +178,14 @@ Toutefois et pour autant que le directeur de thèse ne s’y oppose pas, un dél
 supplémentaire peut être accordé par le décanat.
 4
 
-Si le préavis est positif, dont le directeur de thèse, un autre membre au moins
-du corps professoral de la faculté (qui endosse la fonction de président du
-jury), et au moins deux experts externes reconnus dans le domaine sur lequel
-porte la thèse. En principe, les experts externes doivent être titulaires d’un
-doctorat. A titre exceptionnel, le Conseil des professeurs peut donner le droit à
-une personne qui n’est pas titulaire d’un doctorat d’être membre du jury.
+Si le préavis est positif, le directeur de thèse propose au Conseil des
+professeurs la composition du jury de thèse qui comprend quatre membres au
+moins, dont le directeur de thèse, un autre membre au moins du corps
+professoral de la faculté (qui endosse la fonction de président du jury), et au
+moins deux experts externes reconnus dans le domaine sur lequel porte la
+thèse. En principe, les experts externes doivent être titulaires d’un doctorat. A
+titre exceptionnel, le Conseil des professeurs peut donner le droit à une
+personne qui n’est pas titulaire d’un doctorat d’être membre du jury.
 Convocation et
 tâches du jury
 
@@ -201,8 +204,7 @@ Les membres du jury désignés rapporteurs font parvenir leur rapport au
 président du jury avant la soutenance.
 Soutenance de
 Art. 108) 1La soutenance de thèse est fixée seulement lorsque les rapports
-thèse, manuscrit et
-permettent de conclure qu’il n’y a pas de modifications majeures à apporter au
+thèse, manuscrit et permettent de conclure qu’il n’y a pas de modifications majeures à apporter au
 présentation
 manuscrit. Elle consiste en un examen oral, partant du manuscrit et s'étendant
 publique
@@ -222,17 +224,14 @@ relatif à la soutenance elle-même. Dans ce rapport, approuvé par tous les
 membres du jury, figure une appréciation du travail du candidat et de la
 soutenance de thèse. Le décanat autorise la présentation publique de la thèse,
 si le jury propose d’accepter le travail et considère la soutenance comme
-réussie. Si le jury juge la soutenance insuffisante, il peut demander au
-candidat de présenter des compléments au manuscrit. Le président du jury
-fixe, d’entente avec le directeur de thèse et le candidat, une date limite pour
 6)
 
 7)
 8)
 
-Teneur selon A du 24 février 2009 (FO 2009 N° 23), A du 24 mars 2011 (FO 2011 N° 40)
-avec effet au 20 septembre 2011 et A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15
-septembre 2014
+Teneur selon A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011, A du 25
+mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du 26 mars 2015 (FO
+2015 N° 40) avec effet au 14 septembre 2015
 Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
 Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du
 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014
@@ -240,6 +239,9 @@ Teneur selon A du 25 mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 
 3
 
 416.331
+réussie. Si le jury juge la soutenance insuffisante, il peut demander au
+candidat de présenter des compléments au manuscrit. Le président du jury
+fixe, d’entente avec le directeur de thèse et le candidat, une date limite pour
 soumettre le manuscrit modifié et veille à ce que cette limite soit respectée. A
 défaut, les dispositions de l’article 5, alinéa 3 s’appliquent.
 4
@@ -300,11 +302,7 @@ Le présent règlement abroge les articles 44 à 47 du règlement des examens
 dispositions
 de la faculté de droit et des sciences économiques, du 1er juillet 199912).
 transitoires et
-3
 publication
-
-Le présent règlement s’applique avec effet immédiat à tous les doctorants
-inscrits en faculté des sciences économiques.
 
 9)
 
@@ -313,22 +311,23 @@ avec effet au 15 septembre 2014
 10)
 Introduit par A du 24 février 2009 (FO 2009 N° 23)
 11)
-Teneur selon A du 15 mai 2007 (FO 2007 N° 79) avec effet au 18 septembre 2007, A du 24
-mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011 et A du 25 mars 2014 (FO
-2014 N° 52) avec effet au 15 septembre 2014
+Teneur selon A du 24 mars 2011 (FO 2011 N° 40) avec effet au 20 septembre 2011, A du 25
+mars 2014 (FO 2014 N° 52) avec effet au 15 septembre 2014 et A du 26 mars 2015 (FO
+2015 N° 40) avec effet au 14 septembre 2015
 12)
 FO 1999 N° 85
 
 4
 
 416.331
+3
+
+Le présent règlement s’applique avec effet immédiat à tous les doctorants
+inscrits en faculté des sciences économiques.
 3bis
 
-Les candidats immatriculés en doctorat en psychologie du travail à la
-rentrée académique 2011-2012 peuvent choisir d’obtenir l’ancien titre pour
-lequel ils étaient inscrits (doctorat en psychologie du travail) ou le nouveau titre
-conformément à l’article 1, alinéa 1, lettre e. Ils doivent informer la faculté de
-leur choix au plus tard à la date de la soutenance de thèse.
+Abrogé.
+
 3ter
 
 Les candidats immatriculés en doctorat en management avant la rentrée
@@ -350,5 +349,14 @@ Le présent règlement sera publié dans la Feuille officielle et inséré au Re
 de la législation neuchâteloise.
 
 Ratifié par le rectorat le 10 juillet 2006.
+
+Disposition transitoire à la modification du 26 mars 201513)
+Ce règlement s’applique aux doctorants en psychologie qui ont souhaité rester
+inscrits à la Faculté des sciences économiques et y obtenir le titre du doctorat
+en psychologie.
+
+13)
+
+FO 2015 N° 40
 
 5
