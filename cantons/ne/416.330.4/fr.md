@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.330.4"
 title: "Règlement d'études et d'examens du programme de formation continue en droit de la santé"
 lang: "fr"
-version: "2012-03-26"
-source: "https://www.lexfind.ch/tolv/64012/fr"
+version: "2015-09-14"
+source: "https://www.lexfind.ch/tolv/64014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12237"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'études et d'examens du programme de formation
 continue en droit de la santé
 
 Etat au
-26 mars 2012
+14 septembre 2015
 
 Le Conseil de la Faculté de droit,
 vu l’article 36, alinéa 2 de la loi sur l'Université, du 5 novembre 20021),
@@ -126,18 +126,19 @@ programme.
 Finance de
 participation
 
-Art. 6 1La finance de participation est fixée par le rectorat, sur la base d’un
+Art. 63) 1La finance de participation est fixée par le rectorat, sur la base d’un
 budget présenté par le ou la responsable du programme et de sa proposition.
 2
 
 Dès que la personne est admise à la formation, elle doit la totalité de la
-finance de participation. Sur demande de la personne admise, le ou la
-responsable du programme peut toutefois accepter des paiements partiels
-échelonnés sur tout ou partie de la durée d'études prévue.
+finance de participation, sous réserve de l’article 15, alinéa 3. Sur demande de
+la personne admise, le ou la responsable du programme peut toutefois
+accepter des paiements partiels échelonnés sur tout ou partie de la durée
+d'études prévue.
 Désistement
 
 Art. 7 1En cas de désistement plus de 30 jours avant le début de la formation,
-et quel que soit le motif, un montant de CHF 200.-- est retenu ou exigé.
+et quel que soit le motif, un montant de 200 francs suisses est retenu ou exigé.
 2
 
 En cas de désistement au cours des 30 jours précédant le début de la
@@ -146,12 +147,13 @@ formation, la moitié du montant de celle-ci est retenue ou exigée.
 
 Si le désistement a lieu à partir du premier jour de cours, le montant total du
 prix du cours est retenu ou exigé.
-
 2)
+3)
 
 2
 
 Teneur selon A du 28 février 2012 (FO 2012 N° 15) avec effet au 26 mars 212
+Teneur selon A du 11 décembre 2014 (FO 2015 N° 9) avec effet au 14 septembre 2015
 
 416.330.4
 Durée des études
@@ -169,7 +171,7 @@ au maximum pour le MAS et d’un semestre au maximum pour le DAS et le
 CAS.
 Plan d’études
 
-Art. 9 1Le ou la responsable du programme élabore un plan d’études qui
+Art. 94) 1Le ou la responsable du programme élabore un plan d’études qui
 définit l’intitulé et le nombre d’heures des enseignements, les professeurs et
 professeures responsables, la dotation en crédits ECTS des cours et des
 mémoires et le mode d'évaluation.
@@ -183,19 +185,29 @@ Le plan d’étude du MAS (60 ECTS) comprend trois modules de 15 ECTS et la
 rédaction d’un mémoire de 15 ECTS. Il prévoit la possibilité d’obtenir soit un
 DAS (35 ECTS) comprenant deux modules à choix de 15 ECTS et la rédaction
 d’un mémoire de 5 ECTS, soit un CAS comprenant un module à choix de 15
-ECTS. Entre un et trois ECTS par module peuvent être suivis dans un autre
-programme de formation reconnu par la SSPH+.
+ECTS.
 Equivalences
 
-Art. 10 1Sur proposition du ou de la responsable du programme, le décanat
+Art. 105) 1Sur proposition du ou de la responsable du programme, le décanat
 décide, dans le cadre du MAS, des équivalences à accorder pour des
 prestations d'études déjà effectuées auprès d'une institution d'enseignement
 supérieur suisse ou étrangère. Cette compétence appartient au ou à la
 responsable du programme dans le cadre des DAS et CAS.
 2
 
-Les équivalences sont limitées à 10 ECTS pour le MAS, à 5 ECTS pour le
-DAS et à 2 ECTS pour le CAS.
+Les équivalences accordées ne peuvent dépasser 10 ECTS pour un MAS, 5
+ECTS pour un DAS et 2 ECTS pour un CAS, sous réserve de l’alinéa suivant.
+3
+
+Dans le cadre d’un MAS en droit de la santé, l’étudiant ou l’étudiante peut
+demander la reconnaissance d’un CAS de 15 ECTS, obtenu dans un autre
+programme de formation continue reconnu par la Swiss School of Public
+Health+ (SSPH+) ou l'Ecole Romande de Santé Publique (ERSP). La
+personne responsable du programme tient une liste des formations reconnues.
+4
+
+Les crédits ECTS obtenus pour la rédaction d’un mémoire ne peuvent faire
+l’objet d’équivalences ni dans un DAS ni dans un MAS.
 Mémoire de MAS
 et de DAS
 
@@ -205,9 +217,19 @@ d’évaluer le mémoire. Le sujet doit être approuvé par le ou la responsable
 programme.
 2
 
-Sous réserve de l’article 8 al. 2, les mémoires de MAS et de DAS doivent être
-déposés au plus tard dix semaines avant la fin du dernier semestre d’étude. Le
-non-respect du délai entraîne l’échec du mémoire.
+Sous réserve de l’article 8, alinéa 2, les mémoires de MAS et de DAS doivent
+être déposés au plus tard dix semaines avant la fin du dernier semestre
+d’étude. Le non-respect du délai entraîne l’échec du mémoire.
+
+4)
+5)
+
+Teneur selon A du 11 décembre 2014 (FO 2015 N° 9) avec effet au 14 septembre 2015
+Teneur selon A du 11 décembre 2014 (FO 2015 N° 9) avec effet au 14 septembre 2015
+
+3
+
+416.330.4
 3
 
 Le mémoire est sanctionné par une note sur une échelle de 1 à 6, la note
@@ -228,10 +250,6 @@ d’évaluation prévu dans le plan d’études.
 
 Chaque évaluation est sanctionnée par une note sur une échelle de 1 à 6 (la
 note minimale de réussite étant 4 et la meilleure note étant 6) ou par un
-
-3
-
-416.330.4
 acquis. Seule la fraction 0.5 est admise. La note 0 est réservée pour les
 absences non justifiées à l’évaluation et pour les cas de fraude ou de tentative
 de fraude. Demeurent réservées dans ce cas les autres sanctions prévues par
@@ -282,33 +300,32 @@ Le ou la responsable du programme préavise sur la délivrance du diplôme.
 
 En cas d’échec, une attestation de participation aux cours suivis peut être
 délivrée.
-Obtention d’un titre Art. 15 1Sous réserve de l’article 5 alinéa 1 et avec l’accord du ou de la
+Obtention d’un titre Art. 156) 1Sous réserve de l’article 5, alinéa 1 et avec l’accord du ou de la
 supérieur
 responsable du programme, l’étudiant ou l’étudiante qui a effectué avec
 
-succès la formation correspondant à un DAS ou à un CAS a la possibilité
-d’opter pour l’obtention d’un titre supérieur. Il ou elle doit alors compléter la
-formation déjà suivie afin de répondre aux exigences du titre qu’il ou qu’elle
-souhaite obtenir. Si l’étudiant ou l’étudiante a déjà reçu le titre inférieur (DAS
-ou CAS), il ou elle ne peut plus s’en prévaloir.
-2
-
-Si l’étudiant ou l’étudiante qui souhaite obtenir un MAS a déjà rédigé un
-mémoire de DAS, il ou elle doit néanmoins rédiger et soutenir un mémoire de
-MAS de 15 ECTS.
-3
-
-Dans tous ces cas, les frais d’inscription correspondent à la différence entre
-les frais d’inscription de la formation supérieure et ceux déjà versés,
-augmentée de CHF 1'000.-.
+6)
 
 4
 
+Teneur selon A du 11 décembre 2014 (FO 2015 N° 9) avec effet au 14 septembre 2015
+
 416.330.4
+succès la formation correspondant à un DAS ou à un CAS a la possibilité
+d’opter pour l’obtention d’un titre supérieur.
+2
+
+Des équivalences peuvent lui être accordées au sens de l’article 10.
+
+3
+
+La finance d’inscription correspond à la différence entre la finance d’inscription
+à la formation supérieure et la finance d’inscription déjà payée pour la
+formation inférieure.
 Elimination
 
 Art. 16 Est éliminé définitivement le candidat ou la candidate:
-a) qui est en situation d'échec selon les articles 11 al. 4 ou 12 al. 6;
+a) qui est en situation d'échec selon les articles 11, alinéa 4 ou 12, alinéa 6;
 b) qui a dépassé la durée maximale des études.
 
 Recours
@@ -327,16 +344,14 @@ Dispositions
 finales et
 transitoires
 
-Art. 19 1Le présent règlement entre en vigueur dès sa ratification par le
+Art. 197) 1Le présent règlement entre en vigueur dès sa ratification par le
 Rectorat. Il abroge et remplace, dès son entrée en vigueur, le règlement
 d’études et d’examen du programme de formation continue en droit de la
-santé, du 29 octobre 20093).
+santé, du 29 octobre 20098).
 2
 
-Le délai de 10 semaines avant la fin du dernier semestre, prévu à l’art. 11
-al. 2, pour le dépôt du mémoire est ramené à huit semaines pour les étudiants
-et étudiantes inscrits en MAS ou en DAS au moment de l’entrée en vigueur du
-présent règlement.
+Abrogé.
+
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -344,8 +359,17 @@ neuchâteloise.
 
 Règlement ratifié par le Rectorat le 23 mai 2011.
 
-3)
+Disposition transitoire à la modification du 11 décembre 20149)
+La modification du 11 décembre 2014 s’applique à tous les étudiants et
+étudiantes qui étaient déjà inscrits en MAS, DAS ou CAS, au moment de son
+entrée en vigueur.
 
+7)
+8)
+9)
+
+Teneur selon A du 11 décembre 2014 (FO 2015 N° 9) avec effet au 14 septembre 2015
 FO 2010 N° 5
+FO 2015 N° 9
 
 5
