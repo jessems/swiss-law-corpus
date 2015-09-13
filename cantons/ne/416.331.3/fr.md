@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "416.331.3"
-title: "Règlement d'études et d'examens du Master of Arts en Journalisme (Master of Arts in Journalism)"
+title: "Règlement d'études et d'examens du Master of Arts en journalisme et communication (Master of Arts in Journalism and Communication)"
 lang: "fr"
-version: "2013-09-17"
-source: "https://www.lexfind.ch/tolv/63478/fr"
+version: "2015-09-14"
+source: "https://www.lexfind.ch/tolv/63480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12097"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ septembre
 2007
 
 Règlement
-d'études et d'examens du Master of Arts en Journalisme
-(Master of Arts in Journalism)1)
+d'études et d'examens du Master of Arts en journalisme et
+communication (Master of Arts in Journalism and
+Communication)1)
 
 Etat au
-17 septembre 2013
+14 septembre 2015
 
 Le Conseil de la faculté des sciences économiques,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l'Université (LU), du
@@ -28,12 +29,14 @@ arrête:
 
 CHAPITRE PREMIER
 Dispositions générales
-Champs
+Champ
 d'application
 
 Article premier3) Le présent règlement s'applique aux étudiants qui
-s'inscrivent au Master of Arts en journalisme (Master of Arts in Journalism, ciaprès: MAJ) de l'Académie de journalisme et des médias (ci-après: AJM) de la
-Faculté des sciences économiques de l'Université de Neuchâtel.
+s'inscrivent au Master of Arts en journalisme et communication (Master of Arts
+in Journalism and communication, ci-après: MAJ) de l'Académie de
+journalisme et des médias (ci-après: AJM) de la Faculté des sciences
+économiques de l'Université de Neuchâtel.
 
 Objet
 
@@ -66,18 +69,17 @@ suffisantes en français et en anglais.
 En outre, le dossier transmis par le candidat contient:
 
 a) une lettre de motivation (maximum 2 pages format A4);
-b) un curriculum vitae;
-c) la rédaction d’un article sur un sujet imposé (voir directive);
-
 1)
 
-Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) et A du 26 mars 2015 (FO 2015 N°
+40) avec effet au 14 septembre 2015
 o
 FO 2008 N 8
 2)
 RSN 416.10
 3)
-Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) et A du 26 mars 2015 (FO 2015 N°
+40) avec effet au 14 septembre 2015
 4)
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 7 septembre 2012 (FO 2012 N° 51)
 avec effet au 18 septembre 2012
@@ -85,6 +87,8 @@ avec effet au 18 septembre 2012
 1
 
 416.331.3
+b) un curriculum vitae;
+c) la rédaction d’un article sur un sujet imposé (voir directive);
 d) le cas échéant une demande d'équivalence, accompagnée des pièces
 justificatives;
 e) tout autre document que le candidat juge utile à sa demande d'admission.
@@ -146,11 +150,6 @@ durée d'études
 Art. 68) 1Le MAJ comporte 120 crédits ECTS répartis entre des cours,
 séminaires et ateliers rédactionnels, deux périodes de stages de huit semaines
 et un mémoire obligatoire.
-2
-
-Il se déroule en principe sur quatre semestres. Lorsqu'il existe de justes
-motifs, le doyen peut, sur demande motivée et sur préavis de la commission
-d'admission et des stages, autoriser des études à temps partiel. Les modalités
 
 5)
 6)
@@ -165,6 +164,11 @@ Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
 Teneur selon A du 24 mars 2011 (FO 2011 N° 28) avec effet au 20 septembre 2011
 
 416.331.3
+2
+
+Il se déroule en principe sur quatre semestres. Lorsqu'il existe de justes
+motifs, le doyen peut, sur demande motivée et sur préavis de la commission
+d'admission et des stages, autoriser des études à temps partiel. Les modalités
 sont réglées dans un contrat pédagogique entre le décanat et l’étudiant
 concerné.
 3
@@ -225,6 +229,10 @@ lesquelles une équivalence est demandée;
 e) une attestation officielle de l'université d'accueil certifiant les cours suivis,
 les modes d'évaluation appliqués ainsi que les notes et les crédits ECTS
 obtenus.
+
+3
+
+416.331.3
 3
 
 Le nombre de crédits ECTS obtenus dans le cadre de programmes de
@@ -233,9 +241,7 @@ mobilité ne peut pas dépasser 30.
 
 Le décanat décide, sur préavis de la commission d'admission et des stages,
 des équivalences conformément aux conventions de mobilité existantes.
-3
 
-416.331.3
 CHAPITRE 3
 Contrôle des connaissances
 Contrôle des
@@ -304,12 +310,6 @@ d'examens
 
 Art. 13 1Une fois inscrite, la personne candidate peut se retirer d'un examen
 non obligatoire de la session d’examens, moyennant un avis écrit qui doit
-parvenir au secrétariat de la faculté au plus tard quatorze jours avant le
-premier jour de la session.
-2
-
-L’inscription est alors caduque pour tous les examens non obligatoires de la
-session.
 9)
 
 RSN 416.101
@@ -321,6 +321,12 @@ Teneur selon A du 4 juillet 2013 (FO 2013 N° 35) avec effet au 17 septembre 201
 4
 
 416.331.3
+parvenir au secrétariat de la faculté au plus tard quatorze jours avant le
+premier jour de la session.
+2
+
+L’inscription est alors caduque pour tous les examens non obligatoires de la
+session.
 Retrait avant le
 premier examen
 
@@ -342,10 +348,13 @@ caduque.
 Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la
 personne concernée doit se présenter aux examens. A défaut, elle est réputée
 avoir échoué.
-Retrait en cours de Art. 15 1Lorsque la personne candidate se retire après avoir déjà passé un ou
+Retrait en cours de Art. 15
 session
-plusieurs examens, les notes obtenues pour chaque examen passé sont
 
+1
+
+Lorsque la personne candidate se retire après avoir déjà passé un ou
+plusieurs examens, les notes obtenues pour chaque examen passé sont
 maintenues, que le retrait soit admis ou non. Les modalités de poursuite des
 études sont déterminées par le directeur d'institut.
 2
@@ -394,16 +403,16 @@ dans laquelle l’enseignement a été dispensé.
 
 Les examens se déroulent sous la surveillance d'un membre du corps
 professoral ainsi que de collaborateurs de l'enseignement et de la recherche.
+
+5
+
+416.331.3
 4
 
 L’examen est évalué par un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d'empêchement de
 cette dernière, le doyen désigne un remplaçant et peut faire appel à un
 membre du corps professoral d'une autre université.
-
-5
-
-416.331.3
 Conditions de
 réussite
 
@@ -443,9 +452,8 @@ Les crédits supplémentaires acquis, non requis pour l’obtention du titre, ne
 comptent pas pour le calcul de la moyenne
 Stages
 
-Art. 1913) 1Les étudiants doivent accomplir deux stages de huit semaines
-dans des entreprises de médias. Chacun des stages fait l’objet d’un contrat
-entre les partenaires.
+Art. 1913) 1Les étudiants doivent accomplir deux stages dans des entreprises
+de médias. Chacun des stages fait l’objet d’un contrat entre les partenaires.
 2
 
 La commission d'admission et des stages coordonne l’attribution des places
@@ -453,9 +461,9 @@ de stages en entreprise aux étudiants.
 3
 
 Le plan d'études détermine le nombre de crédits ECTS à obtenir avant
-d'effectuer le stage, la période durant laquelle il doit être effectué, ses objectifs,
-les conditions de validation des crédits ECTS et les conséquences en cas
-d'échec.
+d'effectuer le stage, la durée du stage, la période durant laquelle il doit être
+effectué, ses objectifs, les conditions de validation des crédits ECTS et les
+conséquences en cas d'échec.
 4
 
 Les périodes de stages peuvent être acquises par équivalence si l'étudiant
@@ -463,38 +471,41 @@ peut justifier d'une expérience professionnelle dans le domaine correspondant.
 Mémoire de
 recherche
 
-Art. 20 1Le mémoire de recherche, dont le sujet aura préalablement été
+Art. 2014) 1Le mémoire de recherche, dont le sujet aura préalablement été
 approuvé par un professeur enseignant dans le programme concerné, est un
 travail personnel qui doit être déposé au plus tard 6 semaines avant le début
 de la dernière session d’examens.
 2
 
-Le mémoire de recherche qui obtient une note inférieure à 4 n’est pas validé.
-Le professeur responsable peut alors demander à l’étudiant une nouvelle
-version qui doit être rendue au plus tard 6 semaines avant la session
-d’examens suivant celle de la première présentation du mémoire. En cas
-d'échec de la nouvelle version du mémoire de recherche, l'étudiant est
-définitivement éliminé. En cas de fraude ou de plagiat, l'étudiant est réputé
-avoir échoué définitivement.
-3
-
-Seuls les étudiants ayant préalablement obtenu tous les crédits de cours sont
-autorisés à présenter leur mémoire de recherche.
+Le mémoire de recherche est évalué d’un commun accord par le professeur
+responsable et la direction de l’AJM. Le professeur responsable peut alors
+demander à l’étudiant une nouvelle version qui doit être rendue au plus tard 6
 12)
 
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 7 septembre 2012 (FO 2012 N° 51)
 avec effet au 18 septembre 2012
 13)
-Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) et A du 26 mars 2015 (FO 2015 N°
+40) avec effet au 14 septembre 2015
+14)
+Teneur selon A du 26 mars 2015 (FO 2015 N° 40) avec effet au 14 septembre 2015
 
 6
 
 416.331.3
+semaines avant la session d’examens suivant celle de la première
+présentation du mémoire. En cas d'échec de la nouvelle version du mémoire
+de recherche, l'étudiant est définitivement éliminé. En cas de fraude ou de
+plagiat, l'étudiant est réputé avoir échoué définitivement.
+3
+
+Abrogé.
+
 Procédure
 d’évaluation
 spéciale
 
-Art. 2114) 1A la fin de chaque session d'examens, le doyen organise une
+Art. 2115) 1A la fin de chaque session d'examens, le doyen organise une
 consultation afin d'apprécier, sur la base de l'ensemble des notes, les cas
 limites pour les personnes qui se trouvent en situation éliminatoire.
 2
@@ -514,17 +525,18 @@ des résultats,
 procès-verbal
 d’examens
 
-Art. 22 1Les résultats des examens ne sont pas communiqués avant la fin de
-la session.
+Art. 2216) 1Les résultats des examens ne sont pas communiqués avant la fin
+de la session.
 2
 
 Chaque étudiant reçoit communication de ses résultats par voie électronique.
 
 3
 
-Les décisions d'échec définitif sont communiquées sous forme de procèsverbal d'examens, au sens de l'article 26, alinéa 2. Sur demande de l'étudiant,
-les autres résultats peuvent aussi faire l'objet d'un procès-verbal d'examens au
-sens de l'article 26, alinéa 2.
+Les décisions d'échec définitif sont communiquées par courrier postal
+recommandé sous forme de procès-verbal d'examens, au sens de l'article 26,
+alinéa 2. Sur demande de l'étudiant, les autres résultats peuvent aussi faire
+l'objet d'un procès-verbal d'examens au sens de l'article 26, alinéa 2.
 Mention
 
 Art. 23 Tout titre délivré de maîtrise universitaire en journalisme porte la
@@ -543,25 +555,27 @@ c) qui a obtenu, à une évaluation, une note inférieure à 3.
 
 Echec définitif
 
-Art. 2515) Subit un échec définitif le candidat:
+Art. 2517) Subit un échec définitif le candidat:
 a) Abrogée
 b) qui a échoué deux fois à un enseignement obligatoire selon le plan
 d'études;
 c) qui a échoué définitivement à la présentation de son mémoire (art. 20);
 d) qui n’a pas obtenu les 120 crédits ECTS du programme dans la durée
 d’études maximale (art. 6);
-e) dont la moyenne pondérée par les crédits ECTS et calculée au centième
-sur l’ensemble de la formation est inférieure à 4.
-
-14)
 15)
 
 Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+Teneur selon A du 26 mars 2015 (FO 2015 N° 40) avec effet au 14 septembre 2015
+17)
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
+16)
 
 7
 
 416.331.3
+e) dont la moyenne pondérée par les crédits ECTS et calculée au centième
+sur l’ensemble de la formation est inférieure à 4.
+
 CHAPITRE 4
 Procédure et voies de recours
 Procédure
@@ -576,7 +590,7 @@ Les procès-verbaux d’examens valent décision dans tous les cas.
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197916).
+et la juridiction administratives (LPJA), du 27 juin 197918).
 Voies de recours
 
 Art. 27 Les décisions prises en application du présent règlement peuvent
@@ -590,10 +604,17 @@ Entrée en vigueur
 Art. 28 Le présent règlement entre en vigueur dès sa ratification par le
 rectorat.
 
-Règlement ratifié par le rectorat le 16 janvier 2008.
+Règlement ratifié par le rectorat, le 16 janvier 2008.
 
-16)
+Disposition transitoire à la modification du 26 mars 201519)
+Les candidats immatriculés au Master of Arts en journalisme avant la rentrée
+académique 2014-2015 peuvent choisir le nouveau titre conformément à
+l’article 1.
+
+18)
+19)
 
 8
 
 RSN 152.130
+FO 2015 N° 40
