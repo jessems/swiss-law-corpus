@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150701-de-pdf-a.pdf"
+version: "2015-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150915-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20011
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 2002
 Für die Schweiz in Kraft getreten am 1. Juli 2006
 
-(Stand am 1. Juli 2015)
+(Stand am 15. September 2015)
 
 In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 19802, im Folgenden
 «COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte
@@ -6103,27 +6103,25 @@ solcher in relevanten sektoralen Akkreditierungssystemen, erfüllt, um eine
 spezielle Konformitätsbewertungstätigkeit durchzuführen;
 ac) «Akkreditierungsstelle» die einzige Stelle in einem Vertragsstaat, die vom
 Staat dazu befugt wurde, Akkreditierungen durchzuführen;
+b)
 
 15
-
-b)
 
 «Bauartzulassung» die Erteilung einer Berechtigung, mit der die zuständige
 Behörde das Baumuster eines Eisenbahnfahrzeugs als Grundlage der
 Betriebszulassung für Fahrzeuge genehmigt, die diesem Baumuster entsprechen, was durch das Bauartzertifikat belegt wird;
 
-c)
-
-«Betriebszulassung» die Erteilung einer Berechtigung, mit der die zuständige Behörde für jedes einzelne Eisenbahnfahrzeug den Einsatz im internationalen Eisenbahnverkehr genehmigt;
-
 Fassung gemäss Beschluss des Revisionsausschusses vom 26. Juni 2014, in Kraft seit
-1. Juli 2015 (AS 2015 2131).
+1. Juli 2015 (AS 2015 2131). Die Berichtigung vom 15. Sept. 2015 betrifft nur den französischen und italienischen Text (AS 2015 3117).
 
 113
 
 0.742.403.12
+c)
 
 Eisenbahnen
+
+«Betriebszulassung» die Erteilung einer Berechtigung, mit der die zuständige Behörde für jedes einzelne Eisenbahnfahrzeug den Einsatz im internationalen Eisenbahnverkehr genehmigt;
 
 ca) «Betriebszertifikat» die von der zuständigen Behörde ausgestellte Bescheinigung der Betriebszulassung, einschliesslich der Zulassungsbedingungen;
 cb) «Prüfzertifikat» oder «Prüfbescheinigung» die von dem Prüforgan ausgestellte Bescheinigung über das positive Ergebnis der Prüfung;
@@ -6177,8 +6175,7 @@ l)
 Eisenbahnstrecken im Gebiet mindestens zweier Vertragsstaaten;
 
 m) «Untersuchung» ein zum Zweck der Verhütung von Unfällen und Störungen
-durchgeführtes Verfahren, das die Sammlung und Auswertung von Informationen, die Erarbeitung von Schlussfolgerungen einschliesslich der Feststellung der Ursachen (Handlungen, Unterlassungen, Ereignisse oder Bedingungen, oder eine Kombination davon, die zum Unfall oder zur Störung führten)
-und gegebenenfalls die Abgabe von Sicherheitsempfehlungen umfasst;
+durchgeführtes Verfahren, das die Sammlung und Auswertung von Informationen, die Erarbeitung von Schlussfolgerungen einschliesslich der Feststellung der Ursachen (Handlungen, Unterlassungen, Ereignisse oder Bedingun-
 
 114
 
@@ -6186,6 +6183,8 @@ und gegebenenfalls die Abgabe von Sicherheitsempfehlungen umfasst;
 
 0.742.403.12
 
+gen, oder eine Kombination davon, die zum Unfall oder zur Störung führten)
+und gegebenenfalls die Abgabe von Sicherheitsempfehlungen umfasst;
 n)
 
 «Halter» die Person oder Stelle, die als Eigentümerin oder sonst Verfügungsberechtigte das Fahrzeug als Beförderungsmittel wirtschaftlich nutzt
@@ -6243,7 +6242,6 @@ Akkreditierungsstelle ist, dass eine Stelle die geltenden Anforderungen
 erfüllt, oder
 2. die Akzeptanz einer zuständigen Behörde von Zertifikaten, Verfahrensdokumentationen oder Prüfergebnissen, die von einer Stelle in einem
 anderen Vertragsstaat ausgestellt wurden;
-
 115
 
 0.742.403.12
@@ -6997,7 +6995,7 @@ Die zuständige Behörde, welche die (erste) Betriebszulassung erteilt, ist daf�
 Fahrzeugregister (NVR) dieses Staates einzutragen.
 § 2 Der Fachausschuss für technische Fragen kann ein Zeichen festlegen, dass das
 Fahrzeug, auf dem es angebracht ist, gemäss diesen Einheitlichen Rechtsvorschriften
-zum Betrieb im internationalen Verkehr zugelassen. wurde
+zum Betrieb im internationalen Verkehr zugelassen wurde.
 § 3 Der Fachausschuss für technische Fragen kann die Übergangsfristen festlegen,
 innerhalb derer zum internationalen Verkehr zugelassene Eisenbahnfahrzeuge noch
 mit von §§ 1 und 2 abweichenden Anschriften und Zeichen verkehren dürfen.

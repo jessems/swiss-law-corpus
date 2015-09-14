@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150701-fr-pdf-a.pdf"
+version: "2015-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 14 décembre 20011
 Instrument de ratification suisse déposé le 7 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 1er juillet 2015)
+(Etat le 15 septembre 2015)
 
 En application des art. 6 et 19, par. 2 de la Convention relative aux transports internationaux ferroviaires2, signée à Berne, le 9 mai 1980, ci-après appelée «COTIF
 1980», la cinquième Assemblée générale de l’Organisation intergouvernementale
@@ -2026,7 +2026,7 @@ Appendice A à la Convention
 
 Règles uniformes
 concernant le contrat de transport
-internationalferroviaire des voyageurs
+international ferroviaire des voyageurs
 (CIV)
 
 Titre I
@@ -5040,14 +5040,13 @@ au service desquelles elles recourent pour l’exécution du contrat, lorsque ce
 ou ces autres personnes agissent dans l’exercice de leurs fonctions.
 § 2 Sauf convention contraire entre les parties au contrat, les gestionnaires de
 l’infrastructure, sur laquelle l’entreprise de transport ferroviaire utilise le véhicule en
-
+tant que moyen de transport, sont considérés comme des personnes au service desquelles l’entreprise de transport ferroviaire recourt.
 87
 
 0.742.403.12
 
 Chemin de fer
 
-tant que moyen de transport, sont considérés comme des personnes au service desquelles l’entreprise de transport ferroviaire recourt.
 § 3 Les par. 1 et 2 s’appliquent également en cas de subrogation conformément à
 l’art. 8.
 Art. 10
@@ -6290,7 +6289,8 @@ comme base d’admission à l’exploitation de véhicules répondant à ce type
 de construction, dont témoigne le certificat de type de conception;
 
 Nouvelle teneur selon la D de la Commission de révision du 26 juin 2014, en vigueur
-pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
+pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131). Mise à jour selon l’erratum du
+15 sept. 2015 (RO 2015 3149).
 
 Mod. de la COTIF. Prot. 1999
 
@@ -6312,7 +6312,7 @@ d)
 l’art. 13, § 1, let. f) de la Convention;
 
 da) «entité adjudicatrice» désigne toute entité, publique ou privée, qui commande la conception ou la construction, le renouvellement ou le réaménagement d’un sous-système. Cette entité peut être une entreprise de transport
-ferroviaire, un gestionnaire d’infrastructure ou un détenteur, ou bien le concessionnaire qui est chargé de la mise en œuvre d’un du projet;
+ferroviaire, un gestionnaire d’infrastructure ou un détenteur, ou bien le concessionnaire qui est chargé de la mise en œuvre d’un projet;
 e)
 
 «Etat partie» désigne tout Etat membre de l’Organisation n’ayant fait aucune
@@ -6409,8 +6409,9 @@ ferroviaire de marchandises et/ou de voyageurs, la traction devant obligatoireme
 u)
 
 «infrastructure ferroviaire» (ou juste «infrastructure») désigne l’ensemble
-des lignes ferroviaires et installations fixes dans la mesure où elles sont nécessaires à la compatibilité avec des véhicules ferroviaires admis conformément aux présentes Règles uniformes et à la circulation en toute sécurité de
-ces véhicules et d’autres matériels ferroviaires;
+des lignes ferroviaires et installations fixes dans la mesure où elles sont
+nécessaires à la compatibilité avec des véhicules ferroviaires admis conformément aux présentes Règles uniformes et à la circulation en toute sécurité
+de ces véhicules;
 
 v)
 
@@ -6524,8 +6525,7 @@ c)
 
 d)
 
-à condition que le véhicule ou d’autres matériels ferroviaires ne fassent pas
-l’objet d’une dérogation;
+à condition que le véhicule ne fasse pas l’objet d’une dérogation;
 
 e)
 
@@ -6535,23 +6535,21 @@ conditions d’admission ou l’autorisation de mise en service.
 Si les conditions a) à e) ne sont pas remplies, le véhicule ou l’autre matériel ferroviaire est régi par l’art. 6, § 4.
 § 2 Les véhicules ferroviaires ayant été admis à l’exploitation conformément aux
 présentes Règles uniformes, sont considérés comme admis à la mise en service dans
-
+les Etats membres de l’Union européenne et dans les Etats appliquant la législation
+communautaire par suite d’accords internationaux conclus avec l’Union européenne:
 114
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
-les Etats membres de l’Union européenne et dans les Etats appliquant la législation
-communautaire par suite d’accords internationaux conclus avec l’Union européenne:
 a)
 
 en cas d’équivalence pleine et entière entre les dispositions des PTU applicables et les STI correspondantes;
 
 b)
 
-à condition que la panoplie des PTU applicables, en vertu desquelles le véhicule ferroviaire ou d’autres matériels ferroviaires ont été autorisés, couvrent
-l’ensemble des aspects des sous-systèmes concernés qui font partie du véhicule;
+à condition que la panoplie des PTU applicables, en vertu desquelles le véhicule ferroviaire a été autorisé, couvre l’ensemble des aspects des soussystèmes concernés qui font partie du véhicule;
 
 c)
 
@@ -6559,8 +6557,7 @@ c)
 
 d)
 
-à condition que le véhicule ou d’autres matériels ferroviaires ne fassent pas
-l’objet d’une dérogation;
+à condition que le véhicule ne fasse pas l’objet d’une dérogation;
 
 e)
 
@@ -6592,14 +6589,6 @@ Procédure
 
 16
 
-Les exigences relatives à l’entité en charge de la maintenance sont énoncées à
-l’art. 15
-115
-
-0.742.403.12
-
-Chemin de fer
-
 a)
 
 soit, en une seule étape, en octroyant l’admission à l’exploitation à un véhicule individuel donné;
@@ -6608,18 +6597,29 @@ b)
 
 soit, en deux étapes successives, en octroyant:
 – l’admission de type de construction à un type de construction donné,
-– puis l’admission à l’exploitation aux véhicules individuels répondant à
+
+Les exigences relatives à l’entité en charge de la maintenance sont énoncées à
+l’art. 15
+115
+
+0.742.403.12
+
+Chemin de fer
+
+–
+
+puis l’admission à l’exploitation aux véhicules individuels répondant à
 ce type de construction par une procédure de confirmation de
 l’appartenance à ce type.
 Si le véhicule est admis en une seule étape, le type de construction du véhicule est admis en même temps.
-
 § 2 Tout véhicule ou élément de construction est évalué en vue de sa conformité
 aux dispositions des PTU et aux spécifications techniques nationales applicables.
+Les procédures d’évaluation et la teneur des certificats PTU sont énoncés dans les
+PTU concernées.
 La Commission d’experts techniques est compétente pour amender et révoquer les
 procédures d’évaluation et la teneur des certificats PTU.
 Les évaluations de la conformité d’un véhicule aux dispositions des PTU, sur lesquelles l’admission est fondée, peuvent être scindées en différentes parties ou contrôlées à certaines étapes par l’organisme d’évaluation, chacune attestée par une
-attestation de contrôle intermédiaire. Les modules d’évaluation et le modèle de la
-déclaration sont définis par la Commission d’experts techniques.
+attestation de contrôle intermédiaire.
 § 3 Les procédures d’admission technique de l’infrastructure ferroviaire sont régies
 par les dispositions en vigueur dans l’Etat partie en question.
 Art. 5
@@ -6657,17 +6657,16 @@ ou indirectement à la construction de matériels ferroviaires;
 y compris les filiales des précédentes entités, est prohibé.
 § 3 Pour être reconnus ou accrédités comme organismes d’évaluation mentionnés
 au § 2, les organismes doivent remplir les conditions suivantes:
+a)
 
 116
+
+L’organisme d’évaluation doit être indépendant dans son organisation, sa
+structure juridique et sa prise de décision de toute entreprise ferroviaire, gestionnaire d’infrastructure, demandeur ou entité de passation de marchés.
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-a)
-
-L’organisme d’évaluation doit être indépendant dans son organisation, sa
-structure juridique et sa prise de décision de toute entreprise ferroviaire, gestionnaire d’infrastructure, demandeur ou entité de passation de marchés.
 
 b)
 
@@ -6710,6 +6709,8 @@ couverts par ces certificats sur le territoire de ces autres Etats sont régies 
 conditions spécifiées dans le présent article.
 § 2 Une admission à l’exploitation permet aux entreprises de transport ferroviaire
 d’exploiter un véhicule uniquement sur les infrastructures compatibles avec ce
+véhicule conformément à ses spécifications et aux autres conditions d’admission; il
+incombe à l’entreprise de transport ferroviaire de s’en assurer.
 
 117
 
@@ -6717,8 +6718,6 @@ d’exploiter un véhicule uniquement sur les infrastructures compatibles avec c
 
 Chemin de fer
 
-véhicule conformément à ses spécifications et aux autres conditions d’admission; il
-incombe à l’entreprise de transport ferroviaire de s’en assurer.
 § 3 Sans préjudice de l’art. 3a, une admission à l’exploitation délivrée pour un
 véhicule conforme à l’ensemble des PTU applicables est valable sur le territoire
 d’autres Etats parties à condition que:
@@ -6755,15 +6754,15 @@ autorités compétentes ou organismes d’évaluation conformément aux PTU. Pou
 l’autre partie du véhicule, les autorités compétentes doivent prendre pleinement en
 compte le tableau d’équivalence prévu à l’art. 13 des Règles uniformes APTU.
 Le respect:
-a)
+–
 
 de dispositions identiques et de dispositions déclarées équivalentes;
 
-b)
+–
 
 de dispositions qui ne sont pas liées à un cas spécifique altérant la compatibilité technique avec le réseau de l’Etat partie concerné; et
 
-c)
+–
 
 de dispositions qui ne sont pas liées à la compatibilité technique avec l’infrastructure;
 
@@ -7246,7 +7245,7 @@ ces trains satisfont aux exigences essentielles et:
 a)
 
 veille à ce que les trains soient composés et préparés de manière correcte et
-sûre;
+sûre, ce qui inclut les contrôles effectués avant le départ;
 
 b)
 
