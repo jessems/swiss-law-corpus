@@ -4,8 +4,8 @@ sr: "813.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/473"
 title: "Ordinanza del DFI del 15 agosto 2014 concernente l'esecuzione dell'ordinanza sui biocidi (Ordinanza di esecuzione del DFI sui biocidi)"
 lang: "it"
-version: "2014-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/473/20140915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-473-20140915-it-pdf-a.pdf"
+version: "2015-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/473/20150915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-473-20150915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ concernente l’esecuzione dell’ordinanza sui biocidi
 813.121
 
 (Ordinanza di esecuzione del DFI sui biocidi)
-del 15 agosto 2014 (Stato 15 settembre 2014)
+del 15 agosto 2014 (Stato 15 settembre 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 d’intesa con il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni (DATEC) e con il Dipartimento federale dell’economia,
 della formazione e della ricerca (DEFR),
-visti gli articoli 15 capoverso 2 e 24 capoverso 3 dell’ordinanza del 18 maggio 20051
-sui biocidi (OBioc),
+visti gli articoli 15 capoverso 2, 24 capoverso 3 e 26 capoverso 10 dell’ordinanza
+del 18 maggio 20051 sui biocidi (OBioc),2
 ordina:
 
 Sezione 1: Oggetto, campo d’applicazione e definizioni
@@ -30,38 +30,36 @@ Art. 1
 
 Oggetto
 
-1 La presente ordinanza disciplina per l’organo di notifica, per i titolari di omologa-
+1 La presente ordinanza disciplina per l’organo di notifica, per i servizi di valuta-
 
-zioni e per gli importatori di biocidi e di famiglie di biocidi le procedure da seguire:
+zione, per i titolari di omologazioni e per gli importatori di biocidi e di famiglie di
+biocidi le procedure da seguire:3
 a.
 
 per l’omologazione di uno stesso biocida ai sensi dell’articolo 15 OBioc,
-tenuto conto del regolamento di esecuzione (UE) n. 414/20132;
+tenuto conto del regolamento di esecuzione (UE) n. 414/20134;
 
 b.
 
 per la modifica di un’omologazione ai sensi dell’articolo 24 OBioc e le
 modifiche dei biocidi non soggetti a omologazione ai sensi degli articoli 13c
-e 13d OBioc, tenuto conto del regolamento di esecuzione (UE) n. 354/20133.
-
-2 Per le procedure in vista di un’omologazione ON o OC non si tiene conto dei rego-
-
-lamenti di esecuzione (UE).
-Art. 2
-
-Esclusione dal campo d’applicazione
-
-La presente ordinanza non si applica alle omologazioni per situazioni eccezionali.
+e 13d OBioc, tenuto conto del regolamento di esecuzione (UE) n. 354/20135;
 
 RU 2014 2755
 1
 RS 813.12
 2
+Nuovo testo giusta il n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+3
+Nuovo testo giusta il n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+4
 Regolamento di esecuzione (UE) n. 414/2013 della Commissione, del 6 maggio 2013,
 che precisa la procedura di autorizzazione di uno stesso biocida, conformemente alle
 disposizioni del regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio,
 versione della GU L 125 del 7 maggio 2013, pag. 4.
-3
+5
 Regolamento di esecuzione (UE) n. 354/2013 della Commissione, del 18 aprile 2013,
 sulle modifiche dei biocidi autorizzati a norma del regolamento (UE) n. 528/2012
 del Parlamento europeo e del Consiglio, versione della GU L 109 del 19 aprile 2013,
@@ -70,9 +68,20 @@ pag. 4.
 1
 
 813.121
-Art. 3
 
 Prodotti chimici
+
+c.6 per la proroga dei riconoscimenti ai sensi dell’articolo 26 capoverso 10
+OBioc, tenuto conto del regolamento delegato (UE) n. 492/20147.
+2 Per le procedure in vista di un’omologazione ON o OC non si tiene conto dei rego-
+
+lamenti di esecuzione e dei regolamenti delegati dell’UE.8
+Art. 2
+
+Esclusione dal campo d’applicazione
+
+La presente ordinanza non si applica alle omologazioni per situazioni eccezionali.
+Art. 3
 
 Definizioni
 
@@ -114,11 +123,29 @@ Stesso biocida
 Per stesso biocida ai sensi dell’articolo 15 OBioc s’intende un biocida:
 a.
 
+6
+7
+
+8
+
+2
+
 che è identico a un prodotto di riferimento, ossia:
 1. a un biocida omologato o riconosciuto o a una famiglia di biocidi omologata o riconosciuta, o
 2. a un biocida o a una famiglia di biocidi per il quale o la quale è pendente una corrispondente domanda presso l’organo di notifica; o
+Introdotta dal n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+Regolamento delegato (UE) n. 492/2014 della Commissione, del 7 marzo 2014, che
+integra il regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio per
+quanto riguarda le norme per il rinnovo delle autorizzazioni di biocidi oggetto di riconoscimento reciproco, versione della GU L 139 del 14.5.2014, pag. 1.
+Nuovo testo giusta il n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+
+O di esecuzione del DFI sui biocidi
 
 b.
+
+813.121
 
 che presenta solo differenze amministrative (art. 11 cpv. 1) rispetto a un
 prodotto di riferimento.
@@ -130,47 +157,33 @@ Domanda
 1 La domanda di omologazione di uno stesso biocida deve contenere le seguenti
 
 informazioni:
-
-4
-
-2
-
 a.
 
 il numero di omologazione del prodotto di riferimento o, se la sua domanda
-è ancora pendente, la Chemical Product Identification (CPID)4 che l’organo
+è ancora pendente, la Chemical Product Identification (CPID)9 che l’organo
 di notifica ha assegnato alla domanda al momento di confermarne il ricevimento;
 
 b.
 
 l’indicazione delle differenze amministrative proposte, conformemente alle
 modifiche amministrative di cui all’articolo 11 capoverso 1, fra lo stesso
-
-Corrisponde al vecchio numero d’identificazione nel registro dei prodotti (SZID).
-
-O di esecuzione del DFI sui biocidi
-
-813.121
-
 biocida e il prodotto di riferimento nonché la prova che i prodotti siano identici in tutti gli altri aspetti;
+
 c.
 
 una lettera di accesso per i dati sui quali si basa l’omologazione del prodotto
 di riferimento, a condizione che questa sia necessaria ai sensi dell’articolo 27 capoverso 1 lettera a OBioc;
 
-d.
-
-un progetto di sommario delle caratteristiche dello stesso biocida (SPC5).
-
+d.10 un progetto di sommario delle caratteristiche dello stesso biocida (SPC11)
+compilato secondo l’articolo 20 capoverso 2 lettera b OBioc.
 2 Per le omologazioni ON e OC è sufficiente fornire dati sull’identità del prodotto e
 
 gli indirizzi di contatto, lo schizzo dell’etichetta nonché, se disponibile, la scheda
 tecnica. Per i prodotti che vengono utilizzati a titolo professionale o commerciale, è
 necessario fornire anche la scheda di dati di sicurezza, se deve essere redatta in
-conformità dell’articolo 52 dell’ordinanza del 18 maggio 20056 sulla protezione
+conformità dell’articolo 52 dell’ordinanza del 18 maggio 200512 sulla protezione
 contro le sostanze e i preparati pericolosi. L’organo di notifica mette a disposizione
-un apposito formulario sul suo sito Internet7.
-
+un apposito formulario sul suo sito Internet13.
 Art. 6
 
 Anticipo delle spese, convalida e valutazione
@@ -178,11 +191,34 @@ Anticipo delle spese, convalida e valutazione
 1 L’organo di notifica conferma di aver ricevuto la domanda e invita il richiedente a
 
 versare un anticipo delle spese per l’emolumento di cui all’allegato numero II/1.7
-dell’ordinanza del 18 maggio 20058 sugli emolumenti in materia di prodotti chimici
+dell’ordinanza del 18 maggio 200514 sugli emolumenti in materia di prodotti chimici
 (OEPChim) entro 30 giorni dal ricevimento della conferma.
 2 Se l’anticipo delle spese non è versato entro il termine stabilito, l’organo di notifica
 
 non entra nel merito della domanda e ne informa il richiedente.
+
+9
+10
+11
+12
+13
+14
+
+Corrisponde al vecchio numero d’identificazione nel registro dei prodotti (SZID).
+Nuovo testo giusta il n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+Summary of Products Characteristics
+RS 813.11
+www.ufsp.admin.ch>Temi> Prodotti chimici>Organizzazione della sicurezza ...>Organo
+di notifica
+RS 813.153.1
+
+3
+
+813.121
+
+Prodotti chimici
+
 3 In
 
 caso contrario, l’organo di notifica conferma il ricevimento puntuale
@@ -200,31 +236,13 @@ la verifica che le differenze proposte dal richiedente tra uno stesso biocida e
 il prodotto di riferimento siano solo divergenze che possono essere oggetto
 di una modifica amministrativa ai sensi dell’articolo 11 capoverso 1.
 
-5 L’organo di notifica provvede a che i servizi di valutazione valutino la domanda
-
-entro 60 giorni dalla conclusione della convalida. Per uno stesso biocida per il cui
-prodotto di riferimento è pendente una decisione di omologazione da parte dell’organo di notifica, il termine inizia a decorrere dall’omologazione del prodotto di
-riferimento.
+5 L’organo di notifica trasmette la domanda ai servizi di valutazione e si assicura che
+la domanda sia valutata entro 60 giorni dalla conclusione della convalida. Per uno
+stesso biocida per il cui prodotto di riferimento è pendente una decisione di omologazione da parte dell’organo di notifica, il termine inizia a decorrere dall’omologazione del prodotto di riferimento.15
 6 La convalida e la valutazione di un’omologazione ON o OC sono oggetto di una
 
 procedura sommaria.
-
-5
-6
-7
-8
-
-Summary of Products Characteristics
-RS 813.11
-www.bag.admin.ch/anmeldestelle/index.html?lang=it
-RS 813.153.1
-
-3
-
-813.121
 Art. 7
-
-Prodotti chimici
 
 Contenuto della decisione
 
@@ -250,10 +268,24 @@ Classificazione di una modifica e vigilanza
 in una delle categorie di procedure di cui all’articolo 24 capoverso 2 OBioc.
 2 A tal fine tiene conto dei criteri di cui all’allegato del regolamento di esecuzione
 
-(UE) n. 354/20139.
+(UE) n. 354/201316.
 3 Può in qualsiasi momento invitare il titolare di un’omologazione a fornirgli tutti i
 
 dati necessari all’applicazione della modifica pertinente.
+
+15
+16
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
+
+O di esecuzione del DFI sui biocidi
+
+813.121
+
 4 Le modifiche di un’omologazione ON o OC sono oggetto di una procedura somma-
 
 ria.
@@ -269,10 +301,6 @@ dell’omologazione, deve presentare una notifica o una domanda distinta per ogn
 modifica proposta.
 2 In deroga al capoverso 1, si applica quanto segue:
 
-9
-
-4
-
 a.
 
 una singola notifica può riguardare una serie di proposte di modifiche amministrative a condizione che:
@@ -286,41 +314,44 @@ stesso biocida se è soddisfatta una delle condizioni seguenti:
 1. una delle proposte di modifica riguardante il gruppo rappresenta una
 modifica dell’omologazione del biocida, sia maggiore o minore, e tutte
 le altre proposte di modifica riguardanti il gruppo sono diretta conseguenza della prima modifica,
-
-Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
-
-O di esecuzione del DFI sui biocidi
-
-2.
-
-3.
-
-Art. 10
-
-813.121
-
-tutte le modifiche riguardanti il gruppo sono conseguenza diretta di una
+2. tutte le modifiche riguardanti il gruppo sono conseguenza diretta di una
 nuova classificazione con riferimento a:
 – uno o più principi attivi contenuti nel biocida,
 – sostanze non attive, o
 – il biocida stesso,
-tutte le modifiche relative al gruppo sono conseguenza diretta di una
+3. tutte le modifiche relative al gruppo sono conseguenza diretta di una
 condizione specifica dell’omologazione.
+
+Art. 10
+
 Contenuto della notifica o della domanda
 
 Una notifica o una domanda presentata dal titolare di un’omologazione secondo
 l’articolo 9 deve comprendere:
-a.
-
-il modulo di domanda10, il quale contiene:
+a.17 il modulo di domanda18, il quale contiene:
 1. un elenco di tutte le omologazioni interessate dalle modifiche proposte,
-2. se del caso, un progetto di revisione di un SPC in almeno due lingue
-ufficiali; per un’omologazione basata su un riconoscimento l’SPC può
-essere anche solo in inglese;
-
+2. se del caso, un progetto di revisione di un SPC in una lingua della
+Confederazione; per un’omologazione basata su un riconoscimento
+l’SPC può essere anche solo in inglese;
 b.
 
+17
+18
+
 una descrizione di tutte le modifiche richieste;
+
+Nuovo testo giusta il n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+Questo è basato sul registro dei biocidi dell’Agenzia europea per i prodotti chimici
+(ECHA) e viene messo a disposizione dall’organo di notifica all’indirizzo
+www.ufsp.admin.ch>Temi> Prodotti chimici>Organizzazione della sicurezza ...>Organo
+di notifica
+
+5
+
+813.121
+
+Prodotti chimici
 
 c.
 
@@ -344,7 +375,7 @@ all’articolo 10, secondo le modalità seguenti:
 a.
 
 in caso di modifica di cui al titolo 1 sezione 1 dell’allegato al regolamento di
-esecuzione (UE) n. 354/201311: prima dell’applicazione della modifica;
+esecuzione (UE) n. 354/201319: prima dell’applicazione della modifica;
 
 b.
 
@@ -354,25 +385,7 @@ regolamento di esecuzione (UE) n. 354/2013: entro 12 mesi dall’applicazione de
 2 L’organo di notifica conferma di aver ricevuto la notifica e invita il richiedente a
 
 versare un anticipo delle spese per l’emolumento di cui all’allegato numero II/6.1.1
-OEPChim12 entro 30 giorni dal ricevimento della conferma.
-
-10
-
-11
-12
-
-Questo è basato sul registro dei biocidi dell’Agenzia europea per i prodotti chimici
-(ECHA) e viene messo a disposizione dall’organo di notifica all’indirizzo
-www.bag.admin.ch/anmeldestelle/index.html?lang=it.
-Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
-RS 813.153.1
-
-5
-
-813.121
-
-Prodotti chimici
-
+OEPChim20 entro 30 giorni dal ricevimento della conferma.
 3 Se l’anticipo delle spese non è versato entro il termine stabilito, l’organo di notifica
 
 non entra nel merito della notifica e ne informa il notificante.
@@ -393,11 +406,28 @@ Domanda di modifiche minori di un’omologazione
 1 Il titolare di un’omologazione secondo l’articolo 3 capoverso 2 deve presentare
 
 all’organo di notifica una domanda di modifica minore ai sensi del titolo 2
-dell’allegato al regolamento di esecuzione (UE) n. 354/201313.
+dell’allegato al regolamento di esecuzione (UE) n. 354/201321.
 2 L’organo di notifica conferma di aver ricevuto la domanda e invita il richiedente a
 
 versare un anticipo delle spese per l’emolumento di cui all’allegato numero II/6.1.2
-OEPChim14 entro 30 giorni dal ricevimento della conferma.
+OEPChim22 entro 30 giorni dal ricevimento della conferma.
+
+19
+20
+21
+22
+
+6
+
+Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
+RS 813.153.1
+Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
+RS 813.153.1
+
+O di esecuzione del DFI sui biocidi
+
+813.121
+
 3 Se l’anticipo delle spese non è versato entro il termine stabilito, l’organo di notifica
 
 non entra nel merito della domanda e ne informa il richiedente.
@@ -409,9 +439,9 @@ all’articolo 10 sono soddisfatti, esso convalida la domanda entro 30 giorni.
 
 notifica invita il richiedente a completarla entro 45 giorni pena il rigetto della
 domanda. Sono fatte salve le circostanze eccezionali che giustificano un prolungamento dei termini.
-6 L’organo di notifica valuta la domanda entro 90 giorni dalla conclusione della
+6 Al termine della convalida, l’organo di notifica trasmette la domanda ai servizi di
 
-convalida.
+valutazione e si assicura che la domanda sia valutata entro 90 giorni.23
 7 Qualora per effettuare la valutazione risultino necessarie informazioni supplemen-
 
 tari, esso concede al richiedente un termine di 45 giorni. Sono fatte salve le circostanze eccezionali che giustificano un prolungamento dei termini.
@@ -426,20 +456,7 @@ nella domanda, esso concede al richiedente il diritto di essere sentito.
 di notifica decide di modificare l’omologazione o di respingere la
 
 domanda.
-
-13
-14
-
-6
-
-Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
-RS 813.153.1
-
-O di esecuzione del DFI sui biocidi
-
 Art. 13
-
-813.121
 
 Domanda di modifiche minori di un riconoscimento
 
@@ -448,11 +465,11 @@ Domanda di modifiche minori di un riconoscimento
 che deve essere presentata allo Stato membro dell’Unione Europea (UE) o
 dell’Associazione europea di libero scambio (AELS) o all’Agenzia europea per i
 prodotti chimici (ECHA) secondo l’articolo 50 paragrafo 2 del regolamento (UE)
-n. 528/201215 e le relative disposizioni di esecuzione dell’UE.
+n. 528/201224 e le relative disposizioni di esecuzione dell’UE.
 2 L’organo di notifica conferma di aver ricevuto la domanda e invita il richiedente a
 
 versare un anticipo delle spese per l’emolumento di cui all’allegato numero II/6.1.2
-OEPChim16 entro 30 giorni dal ricevimento della conferma.
+OEPChim25 entro 30 giorni dal ricevimento della conferma.
 3 Dopo aver ricevuto il rapporto di valutazione e la revisione dell’SPC o, nel caso di
 
 un’omologazione dell’Unione, il parere dell’ECHA, il richiedente deve trasmettere
@@ -460,6 +477,26 @@ detti documenti all’organo di notifica.
 4 Se l’anticipo delle spese non è versato entro il termine stabilito, l’organo di notifica
 
 non entra nel merito della domanda e ne informa il titolare del riconoscimento.
+
+23
+24
+
+25
+
+Nuovo testo giusta il n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+Regolamento (UE) n. 528/2012 del Parlamento Europeo e del Consiglio,
+del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi,
+GU L 167 del 27 giugno 2012, pag. 1; modificato da ultimo dal regolamento (UE)
+n. 334/2014, GU L 103 del 5 aprile 2014, pag. 22.
+RS 813.153.1
+
+7
+
+813.121
+
+Prodotti chimici
+
 5 In caso contrario, l’organo di notifica conferma al richiedente il ricevimento pun-
 
 tuale dell’anticipo delle spese e l’accettazione della domanda non appena ha ricevuto
@@ -471,7 +508,7 @@ all’organo di notifica:
 a.
 
 la modifica concordata secondo l’articolo 7 paragrafo 7 del regolamento di
-esecuzione (UE) n. 354/201317; o
+esecuzione (UE) n. 354/201326; o
 
 b.
 
@@ -489,34 +526,11 @@ Domanda di modifiche maggiori di un’omologazione
 1 Il titolare di un’omologazione secondo l’articolo 3 capoverso 2 deve presentare
 
 all’organo di notifica una domanda di modifica maggiore ai sensi del titolo 3
-dell’allegato al regolamento di esecuzione (UE) n. 354/201318.
+dell’allegato al regolamento di esecuzione (UE) n. 354/201327.
 2 L’organo di notifica conferma di aver ricevuto la domanda e invita il richiedente a
 
 versare un anticipo delle spese per l’emolumento di cui all’allegato numero II/6.1.3
-OEPChim19 entro 30 giorni dal ricevimento della suddetta conferma.
-
-15
-
-16
-17
-18
-19
-
-Regolamento (UE) n. 528/2012 del Parlamento Europeo e del Consiglio,
-del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi,
-GU L 167 del 27 giugno 2012, pag. 1; modificato da ultimo dal regolamento (UE)
-n. 334/2014, GU L 103 del 5 aprile 2014, pag. 22.
-RS 813.153.1
-Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
-Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
-RS 813.153.1
-
-7
-
-813.121
-
-Prodotti chimici
-
+OEPChim28 entro 30 giorni dal ricevimento della suddetta conferma.
 3 Se l’anticipo delle spese non è versato entro il termine stabilito, l’organo di notifica
 
 non entra nel merito della domanda e ne informa il richiedente.
@@ -528,9 +542,9 @@ ai requisiti di cui all’articolo 10, esso convalida la domanda entro 30 giorni
 
 te a completarla entro 90 giorni pena il rigetto della domanda. Sono fatte salve le
 circostanze eccezionali che giustificano un prolungamento dei termini.
-6 L’organo di notifica valuta la domanda entro 180 giorni dalla conclusione della
+6 Al termine della convalida, l’organo di notifica trasmette la domanda ai servizi di
 
-convalida.
+valutazione e si assicura che la domanda sia valutata entro 180 giorni.29
 7 Qualora per effettuare la valutazione risultino necessarie informazioni supplemen-
 
 tari, esso concede al richiedente un termine di 90 giorni per trasmetterle. Sono fatte
@@ -541,11 +555,26 @@ so.
 9 Qualora l’organo di notifica non intenda omologare la modifica come richiesto
 
 nella domanda, esso concede al richiedente il diritto di essere sentito.
-10 L’organo
+26
+27
+28
+29
 
-di notifica decide di modificare l’omologazione o di respingere la
+8
 
+Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
+Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
+RS 813.153.1
+Nuovo testo giusta il n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+
+O di esecuzione del DFI sui biocidi
+
+813.121
+
+10 L’organo di notifica decide di modificare l’omologazione o di respingere la
 domanda.
+
 Art. 15
 
 Domanda di modifiche maggiori di un riconoscimento
@@ -553,12 +582,12 @@ Domanda di modifiche maggiori di un riconoscimento
 1 Il titolare di un riconoscimento deve presentare all’organo di notifica la domanda
 
 che deve essere presentata allo Stato membro dell’UE o dell’AELS o all’ECHA
-secondo l’articolo 50 paragrafo 2 del regolamento (UE) n. 528/201220 e le relative
+secondo l’articolo 50 paragrafo 2 del regolamento (UE) n. 528/201230 e le relative
 disposizioni di esecuzione dell’UE.
 2 L’organo di notifica conferma di aver ricevuto la domanda e invita il richiedente a
 
 versare un anticipo delle spese per l’emolumento di cui all’allegato numero II/6.1.3
-OEPChim21 entro 30 giorni dal ricevimento della suddetta conferma.
+OEPChim31 entro 30 giorni dal ricevimento della suddetta conferma.
 3 Dopo aver ricevuto il rapporto di valutazione e la revisione dell’SPC o, nel caso di
 
 un’omologazione dell’Unione, il parere dell’ECHA, il richiedente deve trasmettere
@@ -576,23 +605,10 @@ ricevuto i documenti di cui al capoverso 3.
 
 la decisione dell’autorità competente dell’UE, il richiedente trasmette
 all’organo di notifica:
-
-20
-21
-
-8
-
-Vedi nota a piè di pagina relativa all’art. 13 cpv. 1.
-RS 813.153.1
-
-O di esecuzione del DFI sui biocidi
-
-813.121
-
 a.
 
 la modifica concordata secondo l’articolo 8 paragrafo 7 del regolamento di
-esecuzione (UE) n. 354/201322; o
+esecuzione (UE) n. 354/201332; o
 
 b.
 
@@ -604,6 +620,225 @@ n. 354/2013.
 
 dell’autorità competente dell’UE. Sono fatte salve le modifiche di cui all’articolo 12
 capoverso 2 OBioc.
+Art. 15a33
+
+Liquidazione
+
+Se è autorizzata la modifica di un’omologazione, i biocidi che potevano essere
+immessi sul mercato in base all’omologazione precedente possono ancora essere:
+
+30
+31
+32
+33
+
+a.
+
+immessi sul mercato per 180 giorni a decorrere dall’autorizzazione della
+modifica; e
+
+b.
+
+consegnati a consumatori finali e impiegati a titolo professionale o commerciale per altri 180 giorni a decorrere dall’autorizzazione della modifica.
+
+Vedi nota a piè di pagina relativa all’art. 13 cpv. 1.
+RS 813.153.1
+Vedi nota a pié di pagina relativa all’art. 1 cpv. 1 lett. b.
+Introdotto dal n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+
+9
+
+813.121
+
+Prodotti chimici
+
+Sezione 3a:34 Procedura di proroga dei riconoscimenti
+Art. 15b
+
+Disposizioni generali
+
+1 I riconoscimenti di cui all’articolo 7 capoverso 1 lettera g OBioc possono essere
+
+prorogati secondo le disposizioni della presente sezione se al momento della domanda di proroga le condizioni e i termini coincidono con quelli delle omologazioni e, se
+del caso, dei riconoscimenti, a loro volta oggetto di una domanda di proroga, negli
+Stati membri dell’UE o dell’AELS.
+2 In deroga al capoverso 1 è possibile presentare una domanda di proroga di un
+
+riconoscimento anche se le condizioni o i termini differiscono per uno o più aspetti
+da quelli delle omologazioni e, se del caso, dei riconoscimenti negli Stati membri
+dell’UE o dell’AELS a causa di:
+a.
+
+modifiche amministrative secondo il titolo I dell’allegato del regolamento
+(UE) n. 354/201335;
+
+b.
+
+modifiche, accettate dal richiedente, secondo l’articolo 1 paragrafo 3 lettere b–d del regolamento delegato (UE) n. 492/201436 e secondo le disposizioni della direttiva 98/8/CE37 a cui rimanda il regolamento.
+
+Art. 15c
+
+Contenuto della domanda
+
+1 Per richiedere la proroga di un riconoscimento bisogna utilizzare il formulario
+
+previsto a tale scopo nel formato elettronico di cui all’articolo 14 capoverso 4 lettera a OBioc.
+2 La domanda deve contenere le seguenti informazioni:
+
+34
+35
+36
+37
+
+10
+
+a.
+
+il nome dello Stato membro dell’UE o dell’AELS che ha rilasciato l’omologazione e valuta la domanda di proroga o il nome dello Stato membro
+dell’UE o dell’AELS scelto dal richiedente unitamente a una conferma del
+fatto che tale Stato accetta di valutare la domanda (Stato di riferimento);
+
+b.
+
+un elenco degli Stati membri dell’UE e degli altri stati membri dell’AELS in
+cui è richiesta la proroga dell’omologazione o del riconoscimento unitamente ai numeri di omologazione concessi;
+
+c.
+
+una conferma del richiedente del fatto che tali omologazioni soddisfano i
+requisiti di cui all’articolo 15b;
+
+d.
+
+il progetto di SPC in una lingua ufficiale svizzera o in inglese; e
+
+e.
+
+se richiesti dall’organo di notifica:
+1. tutti i dati di cui all’articolo 26 capoverso 3 lettera a OBioc,
+Introdotta dal n. I dell’O del DFI del 31 ago. 2015, in vigore dal 15 set. 2015
+(RU 2015 3073).
+Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
+Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. c.
+Direttiva 98/8/CE del Parlamento europeo e del Consiglio del 16 febbraio 1998 relativa
+all’immissione sul mercato dei biocidi, GU L 123 del 24.4.1998, pag. 1; modificata da
+ultimo dalla direttiva 2013/44/UE, GU L 204 del 31.7.2013, pag. 49.
+
+O di esecuzione del DFI sui biocidi
+
+2.
+
+813.121
+
+la valutazione con cui il richiedente conferma o meno la validità delle
+conclusioni della valutazione del biocida unitamente a una revisione
+critica di tutte le informazioni notificate secondo l’articolo 21 OBioc,
+compresi gli eventuali elementi a sostegno di tale valutazione.
+
+3 I dati di cui al capoverso 2 lettera e numero 1 devono contenere le seguenti infor-
+
+mazioni:
+a.
+
+un elenco dei provvedimenti che competono al titolare dell’omologazione
+per soddisfare i termini o le condizioni cui è subordinata l’omologazione
+negli Stati membri dell’UE o negli altri Stati membri dell’AELS, nonché la
+conferma che tali provvedimenti sono stati adottati;
+
+b.
+
+un elenco delle decisioni relative a modifiche disposte da uno Stato membro
+dell’UE o da un altro Stato membro dell’AELS prima del 1° settembre 2013;
+
+c.
+
+un elenco delle decisioni relative a modifiche disposte da uno Stato membro
+dell’UE o da un altro Stato membro dell’AELS secondo il regolamento di
+esecuzione (UE) n. 354/201338; e
+
+d.
+
+un elenco delle notifiche o domande di modifica trasmesse a uno Stato
+membro dell’UE o a un altro Stato membro dell’AELS secondo il regolamento di esecuzione (UE) n. 354/2013, che sono ancora in sospeso al
+momento della presentazione della domanda di proroga.
+
+Art. 15d
+
+Anticipo delle spese ed esame
+
+1 La domanda di proroga di un riconoscimento deve essere presentata all’organo di
+
+notifica contestualmente alla domanda di proroga dell’omologazione nello Stato di
+riferimento.
+2 L’organo di notifica conferma di aver ricevuto la domanda e invita il richiedente a
+
+versare un anticipo delle spese per l’emolumento di cui all’allegato numero II 5.3
+OEPChim39 entro 30 giorni dal ricevimento della conferma.
+3 Se l’anticipo delle spese non è versato entro il termine stabilito, l’organo di notifica
+
+non entra nel merito della domanda e ne informa il richiedente.
+4 In caso contrario, l’organo di notifica conferma al richiedente il ricevimento pun-
+
+tuale dell’anticipo delle spese e l’accettazione della domanda, precisando la data
+dell’accettazione.
+5 Entro 30 giorni, l’organo di notifica verifica se sono soddisfatti i requisiti di cui
+
+all’articolo 15b.
+6 Se i requisiti di cui all’articolo 15b non sono soddisfatti, l’organo di notifica ne
+
+informa il richiedente entro 30 giorni dall’accettazione e, in assenza di reazione da
+parte del richiedente, considera la domanda come una domanda di proroga di
+un’omologazione secondo l’articolo 26 OBioc.
+
+38
+39
+
+Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. b.
+RS 813.153.1
+
+11
+
+813.121
+Art. 15e
+
+Prodotti chimici
+
+Decisione
+
+1 Il richiedente inoltra all’organo di notifica il rapporto di valutazione, che lo Stato
+
+di riferimento ha redatto nell’ambito della procedura di proroga dell’omologazione e
+il progetto di SPC dello Stato di riferimento non appena li riceve.
+2 L’organo
+
+di notifica comunica al richiedente entro quale termine questi deve
+prendere posizione sul rapporto di valutazione e, se del caso, sul progetto di SPC.
+
+3 L’organo di notifica decide in merito alla proroga del riconoscimento conforme-
+
+mente alla procedura di cui all’articolo 5 del regolamento delegato (UE) n.
+492/201440.
+4 L’organo di notifica decide conformemente all’articolo 53 capoverso 1 lettere a e b
+
+OBioc entro 120 giorni.
+5 La durata della proroga è retta dall’articolo 8 capoverso 1 lettera e OBioc.
+6 Se il termine di cui al capoverso 4 non può essere rispettato per motivi non impu-
+
+tabili al richiedente, l’organo di notifica proroga il riconoscimento esistente per il
+periodo necessario.
+Art. 15f
+
+Liquidazione
+
+Se non è concessa la proroga del riconoscimento, i biocidi possono ancora essere:
+a.
+
+immessi sul mercato per 180 giorni a decorrere dal rifiuto della proroga; e
+
+b.
+
+consegnati a consumatori finali e impiegati a titolo professionale o commerciale per altri 180 giorni a decorrere dal rifiuto della proroga.
 
 Sezione 4:
 Procedura di modifica per i biocidi non soggetti a omologazione
@@ -621,19 +856,24 @@ dalla modifica dell’omologazione da parte di uno Stato membro dell’UE o dell
 3 L’organo di notifica può in qualsiasi momento richiedere alla persona responsabile
 
 tutte le informazioni relative all’applicazione di una determinata modifica, in particolare riguardo alla classificazione e all’etichettatura.
+40
+
+12
+
+Vedi nota a piè di pagina relativa all’art. 1 cpv. 1 lett. c.
+
+O di esecuzione del DFI sui biocidi
+
+813.121
 
 Sezione 5: Entrata in vigore
 Art. 17
 La presente ordinanza entra in vigore il 15 settembre 2014.
 
-22
-
-Vedi nota a pié di pagina relativa all’art. 1 cpv. 1 lett. b.
-
-9
+13
 
 813.121
 
-10
+14
 
 Prodotti chimici
