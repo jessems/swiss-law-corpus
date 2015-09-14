@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150701-it-pdf-a.pdf"
+version: "2015-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 14 dicembre 20012
 Ratificato con strumenti depositati dalla Svizzera il 7 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 1° luglio 2015)
+(Stato 15 settembre 2015)
 
 In applicazione degli articoli 6 e 19 paragrafo 2 della Convenzione relativa ai trasporti internazionali ferroviari3, firmata a Berna il 9 maggio 1980, di seguito denominata «COTIF 1980», la quinta Assemblea generale dell’Organizzazione intergovernativa per i trasporti internazionali ferroviari (OTIF) si è tenuta a Vilnius dal
 26 maggio al 3 giugno 1999.
@@ -6134,7 +6134,8 @@ b)
 «ammissione del tipo di costruzione» designa la concessione del diritto – attestata dal certificato del tipo di costruzione – con il quale l’autorità competente autorizza il prototipo di un veicolo ferroviario come base di ammissione all’esercizio di veicoli conformi a questo prototipo;
 
 Nuovo testo giusta la Dec. della Commissione di revisione del 26 giu. 2014, in vigore per
-la Svizzera dal 1° lug. 2015 (RU 2015 2131).
+la Svizzera dal 1° lug. 2015 (RU 2015 2131). Aggiornato giusta la correzione del 15 sett.
+2015 (RU 2015 3149).
 
 109
 
@@ -6460,13 +6461,12 @@ Mod. della COTIF. Prot. 1999
 
 Se un veicolo ferroviario viene ammesso in una sola fase, è ammesso contemporaneamente anche il relativo tipo di costruzione.
 § 2 Ciascun veicolo o elemento di costruzione deve essere valutato in merito alla
-sua conformità alle PTU e alla legislazione nazionale.
+sua conformità alle PTU e alla legislazione nazionale. Le procedure di valutazione e
+il tenore dei certificati PTU sono esposti nelle relative PTU.
 La Commissione di esperti tecnici può modificare o abrogare le procedure di valutazione e il contenuto dei certificati PTU.
 La valutazione della conformità di un veicolo ferroviario alle PTU, sulle quali si
 basa l’ammissione dello stesso, può essere suddivisa in più parti o verificata in più
-fasi, per le quali viene emesso ogni volta un certificato intermedio. I moduli per la
-valutazione e il modello della dichiarazione sono definiti dalla Commissione di
-esperti tecnici.
+fasi, per le quali viene emesso ogni volta un certificato intermedio.
 § 3 Le procedure di ammissione tecnica dell’infrastruttura ferroviaria sono disciplinate dalle disposizioni in vigore nello Stato parte interessato.
 Art. 5
 
@@ -6596,19 +6596,18 @@ Per la parte del veicolo conforme a una PTU o a una parte di PTU, le autorità c
 organismi di controllo conformemente alle PTU. Per l’altra parte del veicolo, le
 autorità competenti devono tener conto, nella sua integralità, della tabella di equivalenza prevista all’articolo 13 delle Regole uniformi APTU.
 Il rispetto:
-a)
+–
 
 di disposizioni identiche e di disposizioni dichiarate equivalenti;
 
-b)
+–
 
 di disposizioni che non si riferiscono a un caso specifico che ha conseguenze
 sulla compatibilità tecnica con la rete dello Stato parte interessato; e
 
-c)
+–
 
-di disposizioni che non si riferiscono alla compatibilità tecnica con
-l’infrastruttura;
+di disposizioni che non si riferiscono alla compatibilità tecnica con l’infrastruttura;
 
 non va sottoposto nuovamente a valutazione.
 § 5 I paragrafi da 2 a 4 si applicano per analogia a una ammissione del tipo di
@@ -7096,7 +7095,8 @@ soddisfino i criteri di base. Deve in particolare:
 a)
 
 assicurare la formazione e preparazione sicura e corretta dei treni, tra l’altro
-mediante controlli prima della loro partenza;
+mediante controlli prima della loro partenza, compresi i controlli prima della
+loro partenza;
 
 b)
 
@@ -7143,7 +7143,6 @@ a stabilire le cause dell’incidente, dell’incidente tecnico o dell’avaria 
 § 1a Le misure previste al paragrafo 1 devono essere coordinate. Questo coordinamento spetta al gestore d’infrastruttura, salvo prescrizione contraria delle disposizioni vigenti nello Stato interessato. Oltre a imporre alle parti interessate l’obbligo di
 eseguire un’indagine, lo Stato parte può chiedere che venga effettuata un’indagine
 indipendente.
-
 126
 
 Mod. della COTIF. Prot. 1999
