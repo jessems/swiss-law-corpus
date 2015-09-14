@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "111.11"
 title: "Anmeldungs- und Registerverordnung"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/13359/de"
+version: "2015-09-15"
+source: "https://www.lexfind.ch/tolv/13361/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3244"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 111.11
 
 Anmeldungs- und Registerverordnung (ARV)
-Vom 13. Mai 2014 (Stand 1. Juli 2015)
+Vom 13. Mai 2014 (Stand 15. September 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -573,6 +573,16 @@ Inhalt geändert
 
 GS 2015.037
 
+15.09.2015
+
+15.09.2015
+
+Anhang II
+
+Inhalt geändert
+
+GS 2015.054
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
@@ -652,6 +662,16 @@ Inhalt geändert
 
 GS 2015.037
 
+Anhang II
+
+15.09.2015
+
+15.09.2015
+
+Inhalt geändert
+
+GS 2015.054
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.043
@@ -723,7 +743,7 @@ u. Todesdatum.
 
 1
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
 
 Anhang II:1 Abfragerechte
 A.
@@ -780,11 +800,11 @@ Protokollierung: vollständig
 
 1
 
-Stand 9. Juni 2015 (wg. GS 2015.037), in Kraft seit 1. Juli 2015.
+Stand 15. September 2015 (wg. GS 2015.054), in Kraft seit 15. September 2015.
 
 2
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
 
 A.1.4.3
 
@@ -840,7 +860,7 @@ Protokollierung: vollständig
 
 3
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
 
 A.1.7.2
 
@@ -866,6 +886,10 @@ Bau- und Umweltschutzdirektion
 A.4
 
 Sicherheitsdirektion
+
+A.4.1
+
+Polizei
 
 A.4.2
 
@@ -904,7 +928,7 @@ A.4.4.1
 
 A.4.4.2
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
 Amt für Migration
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
 Religionsgemeinschaften, alle Gemeinden
@@ -945,7 +969,7 @@ A.4.4.4
 
 A.4.4.5
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
 Ressort Recht/Aufsicht
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
 Religionsgemeinschaften, alle Gemeinden
@@ -984,7 +1008,7 @@ A.4.4.7
 
 A.4.4.8
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
 Abteilung Zivilstandsamt
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
 Religionsgemeinschaften, alle Gemeinden
@@ -1019,7 +1043,7 @@ Protokollierung: vollständig
 
 7
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
 
 A.4.10
 
@@ -1086,13 +1110,13 @@ A.5.9
 Schul- und Büromaterialverwaltung und Verlag des Kantons
 Basel-Landschaft
 
+8
+
+Anhang zu SGS 111.11, Stand 15.09.2015
+
 A.5.10
 
 Sportamt
-
-8
-
-Anhang zu SGS 111.11, Stand 09.06.2015
 
 A.5.10.1
 
@@ -1138,7 +1162,7 @@ C.1.2
 
 9
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
 
 D.
 
@@ -1174,7 +1198,7 @@ Team kantonale Familienausgleichskasse
 Zugängliche Datenbestände: Niedergelassene, alle Religionsgemeinschaften, alle Gemeinden
 Zugängliche Datenstände: der aktuelle und die vorangegangenen
 Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, e
-(ohne Allianzname, Aliasname und anderer Name), f, g (nur Wohnadresse), h (nur Geburtsdatum), j, r (nur W egzugsdatum) und u RHG
+(ohne Allianzname, Aliasname und anderer Name), f, g (nur W ohnadresse), h (nur Geburtsdatum), j, r (nur W egzugsdatum) und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
 
@@ -1182,7 +1206,7 @@ E.2
 
 10
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
 
 E.3
 
@@ -1207,6 +1231,13 @@ Krebsregister beider Basel
 G.
 
 Geschäftsstelle des Tarifverbundes Nordwestschweiz
+Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
+Religionsgemeinschaften, alle Gemeinden
+Zugänglicher Datenstand: der aktuelle
+Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben b, e
+(ohne Allianzname, Aliasname, Anderer Name), f, g, h (ohne Geburtsort), j, o, p, q, r, und u RHG
+Kantonaler Personenidentifikator: Bekanntgabe
+Protokollierung: vollständig
 
 H.
 H.1
@@ -1223,6 +1254,13 @@ Trennung und Haushaltsnummer) sowie § 2 Absatz 3 Buchstabe b
 ARG.
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
+
+11
+
+Anhang zu SGS 111.11, Stand 15.09.2015
+
+H.2
+
 Bereich Vermögens- und Schuldenverwaltung
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
 Religionsgemeinschaften, alle Gemeinden
@@ -1231,15 +1269,6 @@ Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, e,
 f, g, h (ohne das Merkmal Geburtsort), j, k (ohne die Merkmale Trennung und Auflösungsgrund), o, p, r und u RHG.
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-
-H.2
-
-11
-
-Anhang zu SGS 111.11, Stand 09.06.2015
-
-H.3
-
 Gemeindepolizei
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
 Religionsgemeinschaften, alle Gemeinden
@@ -1264,6 +1293,19 @@ Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben b, e, f, g,
 h (ohne das Merkmal Geburtsort), j, o und u RHG.
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
+
+H.3
+
+H.4
+
+H.5
+
+12
+
+Anhang zu SGS 111.11, Stand 15.09.2015
+
+H.6
+
 Bereich Friedhof und Bestattung
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
 Religionsgemeinschaften, alle Gemeinden
@@ -1272,19 +1314,6 @@ Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben b, e, f, g,
 h (ohne das Merkmal Geburtsort), j, o und u RHG.
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-
-H.4
-
-H.5
-
-H.6
-
-12
-
-Anhang zu SGS 111.11, Stand 09.06.2015
-
-H.7
-
 Bereich Hundehaltung
 Zugängliche Datenbestände: Niedergelassene, Aufenthalter, alle
 Religionsgemeinschaften, alle Gemeinden
@@ -1310,6 +1339,23 @@ d e, f, g, h (ohne Geburtsort), m, o, p, r und u RHG, Artikel 7 RHG
 (dabei nur das Merkmal Haushaltsnummer) sowie § 2 Absatz 3 Buchstabe b und Absatz 4 Buchstabe b ARG.
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
+
+H.7
+
+H.8
+
+H.9
+
+13
+H.10
+
+H.11
+
+H.12
+
+H.13
+
+Anhang zu SGS 111.11, Stand 15.09.2015
 Bereich Feuerwehr
 Zugängliche Datenbestände: Niedergelassene, alle Religionsgemeinschaften, alle Gemeinden
 Zugänglicher Datenstand: der aktuelle
@@ -1318,23 +1364,6 @@ d, e, f, g, h (ohne Geburtsort), j, m, n, o, p, q, r und u RHG sowie
 Artikel 7 RHG (dabei nur das Merkmal Haushaltsnummer).
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-
-H.8
-
-H.9
-
-H.10
-
-13
-H.11
-
-H.12
-
-H.13
-
-H bis .
-
-Anhang zu SGS 111.11, Stand 09.06.2015
 Bereich Musikschule
 Zugängliche Datenbestände: Niedergelassene, alle Religionsgemeinschaften, alle Gemeinden
 Zugänglicher Datenstand: der aktuelle
@@ -1360,13 +1389,16 @@ Zugängliche Daten: Merkmale gemäss Artikel 6 Buchstaben a, b, e,
 f, g, h (ohne das Merkmal Geburtsort), j, o, p, r und u RHG
 Kantonaler Personenidentifikator: keine Bekanntgabe
 Protokollierung: vollständig
-Verwaltungen der gemeinsamen Behörden, der Kindes- und
-Erwachsenenschutzbehörden sowie der Zweckverbände der
-Einwohnergemeinden
 
 14
 
-Anhang zu SGS 111.11, Stand 09.06.2015
+Anhang zu SGS 111.11, Stand 15.09.2015
+
+H bis .
+
+Verwaltungen der gemeinsamen Behörden, der Kindes- und
+Erwachsenenschutzbehörden sowie der Zweckverbände der
+Einwohnergemeinden
 
 H bis .3.1
 
