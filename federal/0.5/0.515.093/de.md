@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Übereinkommen vom 30. Mai 2008 über Streumunition"
 lang: "de"
-version: "2015-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150213-de-pdf-a.pdf"
+version: "2015-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150917/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150917-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 16. März 20122
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Juli 2012
 Für die Schweiz in Kraft getreten am 1. Januar 2013
 
-(Stand am 13. Februar 2015)
+(Stand am 17. September 2015)
 
 Die Vertragsstaaten dieses Übereinkommens,
 tief besorgt darüber, dass die Zivilbevölkerung und einzelne Zivilpersonen weiterhin die Hauptleidtragenden von bewaffneten Konflikten sind;
@@ -859,7 +859,7 @@ Schweiz: Depositar
 
 Streumunition. Übereink.
 
-Geltungsbereich am 13. Februar 201510
+Geltungsbereich am 17. September 201510
 Vertragsstaaten
 
 Ratifikation
@@ -883,7 +883,7 @@ Burundi
 Chile
 Cook-Inseln
 Costa Rica
-Côte d`Ivoire
+Côte d’Ivoire
 Deutschland
 Dominikanische Republik
 Dänemarka
@@ -901,11 +901,13 @@ Heiliger Stuhl*
 Honduras
 Irak
 Irland
+Island
 Italien
 Japan
 Kamerun
+Kanada*
 Kap Verde
-Komoren
+Kolumbien*
 
 8. September 2011
 16. Juni
@@ -963,15 +965,18 @@ Komoren
 14. Mai
 2013
 3. Dezember 2008
+31. August
+2015
 21. September 2011
 14. Juli
 2009
 12. Juli
 2012
+16. März
+2015
 19. Oktober
 2010
-28. Juli
-2010
+10. September 2015
 
 1. März
 2012
@@ -1034,20 +1039,23 @@ Komoren
 1. November 2013
 1. August
 2010
+1. Februar
+2016
 1. März
 2012
 1. August
 2010
 1. Januar
 2013
+1. September 2015
 1. Mai
 2011
-1. Januar
-2011
+1. März
+2016
 
 10
 
-AS 2012 5385, 2013 2093 und 2015 697. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2012 5385, 2013 2093, 2015 697 und 3841. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1062,6 +1070,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Komoren
 Kongo (Brazzaville)
 Kroatien
 Laos
@@ -1091,8 +1100,10 @@ Norwegen*
 Österreich
 Palästina
 Panama
+Paraguay
 Peru
 Portugal
+Ruanda
 Sambia
 Samoa
 San Marino
@@ -1101,12 +1112,12 @@ Schweiz*
 Senegal
 Seychellen
 Sierra Leone
+Slowakei
 Slowenien
-Spanien
-St. Kitts und Nevis
-St. Vincent und die Grenadinen
-Swasiland
+Somalia
 
+28. Juli
+2010
 2. September 2014
 17. August
 2009
@@ -1146,6 +1157,8 @@ Swasiland
 23. Februar
 2011
 
+1. Januar
+2011
 1. März
 2015
 1. August
@@ -1196,9 +1209,13 @@ Swasiland
 2. Januar
 2015 B
 29. November 2010
+12. März
+2015
 26. September 2012
 9. März
 2011
+25. August
+2015
 12. August
 2009
 28. April
@@ -1214,14 +1231,11 @@ Swasiland
 20. Mai
 2010
 3. Dezember 2008
+24. Juli
+2015 B
 19. August
 2009
-17. Juni
-2009
-13. September 2013 B
-29. Oktober
-2010
-13. September 2011 B
+30. September 2015
 
 1. August
 2011
@@ -1235,9 +1249,12 @@ Swasiland
 2015
 1. Mai
 2011
+1. September 2015
 1. März
 2013
 1. September 2011
+1. Februar
+2016
 1. August
 2010
 1. Oktober
@@ -1253,16 +1270,12 @@ Swasiland
 1. November 2010
 1. August
 2010
-1. August
-2010
+1. Januar
+2016
 1. August
 2010
 1. März
-2014
-1. Mai
-2011
-1. März
-2012
+2016
 
 22
 
@@ -1277,6 +1290,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Spanien
+St. Kitts und Nevis
+St. Vincent und die Grenadinen
+Südafrika
+Swasiland
 Togo
 Trinidad und Tobago
 Tschad
@@ -1287,6 +1305,14 @@ Uruguay
 Vereinigtes Königreich
 Insel Man
 
+17. Juni
+2009
+13. September 2013 B
+29. Oktober
+2010
+28. Mai
+2015
+13. September 2011 B
 22. Juni
 2012
 21. September 2011 B
@@ -1302,6 +1328,15 @@ Insel Man
 21. Februar
 2014
 
+1. August
+2010
+1. März
+2014
+1. Mai
+2011
+1. November 2015
+1. März
+2012
 1. Dezember 2012
 1. März
 2012
@@ -1318,18 +1353,12 @@ Insel Man
 21. Februar
 2014
 
-*
-
-a
-b
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für die Färöer.
-Das Übereinkommen gilt nicht für Tokelau.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereinkommen gilt nicht für die Färöer.
+b Das Übereinkommen gilt nicht für Tokelau.
 
 Erklärung
 Schweiz

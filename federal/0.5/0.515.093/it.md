@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convenzione del 30 maggio 2008 sulle munizioni a grappolo"
 lang: "it"
-version: "2015-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150213-it-pdf-a.pdf"
+version: "2015-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150917/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150917-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 16 marzo 20122
 Ratificata con strumenti depositati dalla Svizzera il 17 luglio 2012
 Entrata in vigore per la Svizzera il 1° gennaio 2013
 
-(Stato 13 febbraio 2015)
+(Stato 17 settembre 2015)
 
 Gli Stati Parte della presente Convenzione,
 profondamente preoccupati dal fatto che le popolazioni civili e i civili continuano a
@@ -878,7 +878,7 @@ I testi della presente Convenzione redatti nelle lingue inglese, araba, cinese, 
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d’applicazione il 13 febbraio 20156
+Campo d’applicazione il 17 settembre 20156
 Stati Parte
 
 Ratifica
@@ -899,10 +899,12 @@ Bulgaria
 Burkina Faso
 Burundi
 Camerun
+Canada*
 Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
+Colombia*
 Comore
 Congo (Brazzaville)
 Cook, Isole
@@ -921,8 +923,6 @@ Giappone
 Grenada
 Guatemala
 Guinea
-Guinea-Bissau
-Guyana
 
 8 settembre
 16 giugno
@@ -939,10 +939,12 @@ Guyana
 16 febbraio
 25 settembre
 12 luglio
+16 marzo
 19 ottobre
 22 settembre
 26 marzo
 16 dicembre
+10 settembre
 28 luglio
 2 settembre
 23 agosto
@@ -961,8 +963,6 @@ Guyana
 29 giugno
 3 novembre
 21 ottobre
-29 novembre
-31 ottobre
 
 6
 
@@ -985,10 +985,12 @@ Entrata in vigore
 2010
 2009
 2012
+2015
 2010
 2011
 2013
 2010
+2015
 2010
 2014
 2011
@@ -1007,8 +1009,6 @@ Entrata in vigore
 2011 A
 2010
 2014
-2010
-2014 A
 
 1° marzo
 2012
@@ -1037,6 +1037,7 @@ Entrata in vigore
 1° agosto
 2010
 1° gennaio 2013
+1° settembre 2015
 1° maggio
 2011
 1° marzo
@@ -1044,6 +1045,8 @@ Entrata in vigore
 1° settembre 2013
 1° giugno
 2011
+1° marzo
+2016
 1° gennaio 2011
 1° marzo
 2015
@@ -1074,12 +1077,8 @@ Entrata in vigore
 2011
 1° aprile
 2015
-1° maggio
-2011
-1° aprile
-2015
 
-RU 2012 5385, 2013 2093 e 2015 697.
+RU 2012 5385, 2013 2093, 2015 697 e 3841.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1094,9 +1093,12 @@ Adesione (A)
 
 Entrata in vigore
 
+Guinea-Bissau
+Guyana
 Honduras
 Iraq
 Irlanda
+Islanda
 Italia
 Laos
 Lesotho
@@ -1119,30 +1121,30 @@ Nicaragua
 Niger
 Norvegia*
 Nuova Zelandab
-Palestina
 Paesi Bassi
+Palestina
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Panama
+Paraguay
 Perù
 Portogallo
 Regno Unito
 Man, Isola di
+Ruanda
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
 San Marino
 Santa Sede*
 Seicelle
-Senegal
-Sierra Leone
-Slovenia
-Spagna
-Svezia
 
+29 novembre
+31 ottobre
 21 marzo
 14 maggio
 3 dicembre
+31 agosto
 21 settembre
 18 marzo
 28 maggio
@@ -1165,12 +1167,15 @@ Svezia
 2 giugno
 3 dicembre
 22 dicembre
-2 gennaio
 23 febbraio
+2 gennaio
 
+2010
+2014 A
 2012
 2013
 2008
+2015
 2011
 2009
 2010
@@ -1193,13 +1198,18 @@ Svezia
 2009
 2008
 2009
+2011
 2015 A
-2011
 
+1° maggio
+2011
+1° aprile
+2015
 1° settembre 2012
 1° novembre 2013
 1° agosto
 2010
+1° febbraio 2016
 1° marzo
 2012
 1° agosto
@@ -1239,57 +1249,53 @@ Svezia
 2010
 1° agosto
 2010
-1° luglio
-2015
 1° agosto
 2011
+1° luglio
+2015
 
 23 febbraio
 29 novembre
+12 marzo
 26 settembre
 9 marzo
 4 maggio
 21 febbraio
+25 agosto
 13 settembre
 29 ottobre
 28 aprile
 10 luglio
 3 dicembre
 20 maggio
-3 agosto
-3 dicembre
-19 agosto
-17 giugno
-23 aprile
 
 2011
 2010
+2015
 2012
 2011
 2010
 2014
+2015
 2013 A
 2010
 2010
 2009
 2008
 2010
-2011
-2008
-2009
-2009
-2012
 
 1° agosto
 2011
 1° maggio
 2011
+1° settembre 2015
 1° marzo
 2013
 1° settembre 2011
 1° novembre 2010
 21 febbraio
 2014
+1° febbraio 2016
 1° marzo
 2014
 1° maggio
@@ -1301,15 +1307,6 @@ Svezia
 1° agosto
 2010
 1° novembre 2010
-1° febbraio 2012
-1° agosto
-2010
-1° agosto
-2010
-1° agosto
-2010
-1° ottobre
-2012
 21
 
 0.515.093
@@ -1321,6 +1318,14 @@ Stati Parte
 Ratifica
 Adesione (A)
 
+Senegal
+Sierra Leone
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Sudafrica
+Svezia
 Svizzera*
 Swaziland
 Togo
@@ -1330,6 +1335,14 @@ Ungheria
 Uruguay
 Zambia
 
+3 agosto
+3 dicembre
+24 luglio
+19 agosto
+30 settembre
+17 giugno
+28 maggio
+23 aprile
 17 luglio
 13 settembre
 22 giugno
@@ -1346,31 +1359,48 @@ b
 
 Entrata in vigore
 
-2012
-2011 A
-2012
-2011 A
-2010
-2012
-2009
-2009
-
-1° gennaio
-1° marzo
-1° dicembre
-1° marzo
-1° marzo
-1° gennaio
-1° agosto
-1° agosto
-
-2013
-2012
-2012
-2012
 2011
-2013
+2008
+2015 A
+2009
+2015
+2009
+2015
+2012
+2012
+2011 A
+2012
+2011 A
 2010
+2012
+2009
+2009
+
+1° febbraio 2012
+1° agosto
+2010
+1° gennaio 2016
+1° agosto
+2010
+1° marzo
+2016
+1° agosto
+2010
+1° novembre 2015
+1° ottobre
+2012
+1° gennaio 2013
+1° marzo
+2012
+1° dicembre 2012
+1° marzo
+2012
+1° marzo
+2011
+1° gennaio 2013
+1° agosto
+2010
+1° agosto
 2010
 
 Riserve e dichiarazioni.
@@ -1378,7 +1408,7 @@ Le riserve e dichiarazioni non sono pubblicate RU, eccetto quelle della Svizzera
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. non si applica alle isole Faeröer.
+La Conv. non si applica alle isole Faeröer
 La Conv. non si applica a Tokelau.
 
 Dichiarazione
