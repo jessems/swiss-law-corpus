@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2015-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150828-fr-pdf-a.pdf"
+version: "2015-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150917/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150917-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 28 août 2015)
+du 2 octobre 2000 (Etat le 17 septembre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -25,8 +25,7 @@ arrête:
 
 Art. 14
 
-Interdiction de fournir de l’équipement militaire et des biens
-similaires
+Interdiction de fournir de l’équipement militaire et des biens similaires
 
 1 La
 
@@ -292,10 +291,9 @@ Annexe 229
 (art. 1, 3, al. 1 et 2, art. 4 et 4a)
 
 Personnes physiques visées par les sanctions financières, par
-l’interdiction d’entrée et de transit et par l’interdiction de
-fournir de l’équipement militaire, et personnes morales, groupes
-et entités visés par les sanctions financières et par l’interdiction
-de fournir de l’équipement militaire
+l’interdiction d’entrée et de transit et par l’interdiction de fournir de l’équipement militaire, et personnes morales, groupes et
+entités visés par les sanctions financières et par l’interdiction de
+fournir de l’équipement militaire
 
 29
 
@@ -303,7 +301,7 @@ de fournir de l’équipement militaire
 
 Cette annexe n’est pas publiée au RO (RO 2013 255 465 691 819 1217 1365 2069 2445
 2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053 3265 4417
-4687, 2015 373 637 801 983 1013 1143 1367 1679 2225 2723 2969).
+4687, 2015 373 637 801 983 1013 1143 1367 1679 2225 2723 2969 3713).
 Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne
 ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
 Sanctions / Embargos
