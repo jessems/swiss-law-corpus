@@ -4,8 +4,8 @@ sr: "0.515.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/617"
 title: "Convention du 30 mai 2008 sur les armes à sous-munitions"
 lang: "fr"
-version: "2015-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150213-fr-pdf-a.pdf"
+version: "2015-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/617/20150917/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-617-20150917-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 16 mars 20121
 Instrument de ratification déposé par la Suisse le 17 juillet 2012
 Entrée en vigueur pour la Suisse le 1er janvier 2013
 
-(Etat le 13 février 2015)
+(Etat le 17 septembre 2015)
 
 Les Etats parties à la présente Convention,
 profondément préoccupés par le fait que les populations civiles et les personnes
@@ -891,13 +891,14 @@ français et russe sont également authentiques.
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-Champ d’application le 13 février 20155
+Champ d’application le 17 septembre 20155
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afghanistan
+Afrique du Sud
 Albanie
 Allemagne
 Andorre
@@ -913,8 +914,10 @@ Bulgarie
 Burkina Faso
 Burundi
 Cameroun
+Canada*
 Cap-Vert
 Chili
+Colombie*
 Comores
 Congo (Brazzaville)
 Costa Rica
@@ -933,11 +936,9 @@ Guinée
 Guinée-Bissau
 Guyana
 Honduras
-Hongrie
-Iles Cook
-Iraq
 
 8 septembre
+28 mai
 16 juin
 8 juillet
 9 avril
@@ -953,8 +954,10 @@ Iraq
 16 février
 25 septembre
 12 juillet
+16 mars
 19 octobre
 16 décembre
+10 septembre
 28 juillet
 2 septembre
 28 avril
@@ -973,9 +976,6 @@ Iraq
 29 novembre
 31 octobre
 21 mars
-3 juillet
-23 août
-14 mai
 
 5
 
@@ -984,6 +984,7 @@ Iraq
 Entrée en vigueur
 
 2011
+2015
 2009
 2009
 2013 A
@@ -999,8 +1000,10 @@ Entrée en vigueur
 2010
 2009
 2012
+2015
 2010
 2010
+2015
 2010
 2014
 2011
@@ -1019,11 +1022,9 @@ Entrée en vigueur
 2010
 2014 A
 2012
-2012
-2011
-2013
 
 1er mars
+1er novembre
 1er août
 1er août
 1er octobre
@@ -1039,8 +1040,10 @@ Entrée en vigueur
 1er août
 1er août
 1er janvier
+1er septembre
 1er mai
 1er juin
+1er mars
 1er janvier
 1er mars
 1er octobre
@@ -1059,11 +1062,9 @@ Entrée en vigueur
 1er mai
 1er avril
 1er septembre
-1er janvier
-1er février
-1er novembre
 
 2012
+2015
 2010
 2010
 2013
@@ -1079,8 +1080,10 @@ Entrée en vigueur
 2010
 2010
 2013
+2015
 2011
 2011
+2016
 2011
 2015
 2011
@@ -1099,11 +1102,8 @@ Entrée en vigueur
 2011
 2015
 2012
-2013
-2012
-2013
 
-RO 2012 5385, 2013 2093, 2015 697.
+RO 2012 5385, 2013 2093, 2015 697 3841.
 Une version du champ d´application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1118,7 +1118,11 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Hongrie
+Iles Cook
+Iraq
 Irlande
+Islande
 Italie
 Japon
 Laos
@@ -1144,27 +1148,27 @@ Norvège*
 Nouvelle-Zélandeb
 Palestine
 Panama
+Paraguay
 Pays-Bas
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
-Ile de Man
 Pérou
 Portugal
 Royaume-Uni
+Ile de Man
 République dominicaine
 République tchèque
+Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
-Samoa
-Seychelles
-Sierra Leone
-Slovénie
-Suisse*
-Suède
 
+3 juillet
+23 août
+14 mai
 3 décembre
+31 août
 21 septembre
 14 juillet
 18 mars
@@ -1190,9 +1194,14 @@ Suède
 22 décembre
 2 janvier
 29 novembre
+12 mars
 23 février
 
+2012
+2011
+2013
 2008
+2015
 2011
 2009
 2009
@@ -1218,9 +1227,14 @@ Suède
 2009
 2015 A
 2010
+2015
 2011
 
+1er janvier
+1er février
+1er novembre
 1er août
+1er février
 1er mars
 1er août
 1er août
@@ -1246,9 +1260,14 @@ Suède
 1er août
 1er juillet
 1er mai
+1er septembre
 1er août
 
+2013
+2012
+2013
 2010
+2016
 2012
 2010
 2010
@@ -1274,79 +1293,60 @@ Suède
 2010
 2015
 2011
+2015
 2011
 
 23 février
-21 février
 26 septembre
 9 mars
 4 mai
+21 février
 20 décembre
 22 septembre
+25 août
 13 septembre
 10 juillet
 3 décembre
 29 octobre
-28 avril
-20 mai
-3 décembre
-19 août
-17 juillet
-23 avril
 
 2011
-2014
 2012
 2011
 2010
+2014
 2011
 2011
+2015
 2013 A
 2009
 2008
 2010
-2010
-2010
-2008
-2009
-2012
-2012
 
 1er août
-21 février
 1er mars
 1er septembre
 1er novembre
+21 février
 1er juin
 1er mars
+1er février
 1er mars
 1er août
 1er août
 1er mai
-1er octobre
-1er novembre
-1er août
-1er août
-1er janvier
-1er octobre
 
 2011
-2014
 2013
 2011
 2010
+2014
 2012
 2012
+2016
 2014
 2010
 2010
 2011
-2010
-2010
-2010
-2010
-2013
-2012
 21
 
 0.515.093
@@ -1358,6 +1358,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Samoa
+Seychelles
+Sierra Leone
+Slovaquie
+Slovénie
+Somalie
+Suisse*
+Suède
 Swaziland
 Sénégal
 Tchad
@@ -1367,6 +1375,14 @@ Tunisie
 Uruguay
 Zambie
 
+28 avril
+20 mai
+3 décembre
+24 juillet
+19 août
+30 septembre
+17 juillet
+23 avril
 13 septembre
 3 août
 26 mars
@@ -1378,6 +1394,14 @@ Zambie
 
 Entrée en vigueur
 
+2010
+2010
+2008
+2015 A
+2009
+2015
+2012
+2012
 2011 A
 2011
 2013
@@ -1387,6 +1411,14 @@ Entrée en vigueur
 2009
 2009
 
+1er octobre
+1er novembre
+1er août
+1er janvier
+1er août
+1er mars
+1er janvier
+1er octobre
 1er mars
 1er février
 1er septembre
@@ -1396,6 +1428,14 @@ Entrée en vigueur
 1er août
 1er août
 
+2010
+2010
+2010
+2016
+2010
+2016
+2013
+2012
 2012
 2012
 2013
@@ -1406,10 +1446,10 @@ Entrée en vigueur
 2010
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
-Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
-Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 a La Convention ne s’applique pas aux îles Féroé.
 b La Convention ne s’applique pas aux Tokélaou.
 
