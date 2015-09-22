@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.07"
 title: "Règlement fixant le nombre des juges assesseurs à élire au Tribunal administratif de première instance"
 lang: "fr"
-version: "2013-08-28"
-source: "https://www.lexfind.ch/tolv/178503/fr"
+version: "2015-09-23"
+source: "https://www.lexfind.ch/tolv/178504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31710"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Art. 1 Nombre de juges
 1 En application de l’article 114, alinéa 3, de la loi sur l’organisation judiciaire, du 26 septembre 2010, le nombre des juges assesseurs à élire au Tribunal administratif de première
 instance(1) est défini comme suit :
 a) 12 juges assesseurs spécialisés dans les affaires fiscales pour statuer en matière fiscale; (3)
-b) 14 juges assesseurs de formation juridique pour statuer en matière de police des étrangers;
+b) (4)
 c) 8 juges assesseurs spécialisés en matière de construction, d'urbanisme et d'hygiène publique pour statuer en matière de constructions;
 d) 12 juges assesseurs pour les causes relevant de l'application de la loi sur les démolitions, transformations et rénovations de maisons d'habitation (mesures de soutien en
 faveur des locataires et de l’emploi), du 25 janvier 1996, dont :
@@ -67,12 +67,15 @@ Entrée en vigueur
 
 25.04.2012
 21.08.2013
+16.09.2015
 
 02.05.2012
 28.08.2013
+23.09.2015
 
 Modifications :
 1. n. : rectification selon 7C/1, B 2 05 et 140, E 2 05 (cons.)
 n.t. : rectification selon 7C/1, B 2 05 et 140, E 2 05 (intitulé, 1 phr. 1)
 2. n. : 1/e, ( d. : 2 >> 3) 2
 3. n. : 4; n.t. : 1/1a
+4. a. : 1/1b
