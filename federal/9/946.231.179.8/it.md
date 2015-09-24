@@ -4,15 +4,15 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Ordinanza del 5 dicembre 2014 che istituisce provvedimenti nei confronti dello Yemen"
 lang: "it"
-version: "2015-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150612/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150612-it-pdf-a.pdf"
+version: "2015-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.179.8
 Ordinanza
 che istituisce provvedimenti nei confronti dello Yemen
-del 5 dicembre 2014 (Stato 12 giugno 2015)
+del 5 dicembre 2014 (Stato 25 settembre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -274,11 +274,10 @@ di fornire materiale d’armamento
 
 12
 
-Aggiornato dal n. II dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
-(RU 2015 2031). L’all. e le sue mod. non è pubblicato nella RU (RU 2014 4555, 2015
-1281). È possibile ordinare il contenuto dell’all presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+L’all. non è pubblicato nella RU (RU 2014 4555, 2015 1281 2031 e 3761). È possibile
+ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg
+36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
+Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 5
 
