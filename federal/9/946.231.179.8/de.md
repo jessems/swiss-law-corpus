@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Verordnung vom 5. Dezember 2014 über Massnahmen gegenüber Jemen"
 lang: "de"
-version: "2015-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150612-de-pdf-a.pdf"
+version: "2015-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.179.8
 
-vom 5. Dezember 2014 (Stand am 12. Juni 2015)
+vom 5. Dezember 2014 (Stand am 25. September 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -276,9 +276,9 @@ von Rüstungsgütern richten
 
 12
 
-Bereinigt gemäss Ziff. II der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
-(AS 2015 2031). Dieser Anhang und seine Änd. sind in der AS nicht veröffentlicht
-(AS 2014 4555, 2015 1281). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen >
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2014 4555,
+2015 1281 2031 3761). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen >
 Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 5
