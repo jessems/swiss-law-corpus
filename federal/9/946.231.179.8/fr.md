@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Ordonnance du 5 décembre 2014 instituant des mesures à l'encontre du Yémen"
 lang: "fr"
-version: "2015-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150612-fr-pdf-a.pdf"
+version: "2015-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150925-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Yémen
 
 946.231.179.8
 
-du 5 décembre 2014 (Etat le 12 juin 2015)
+du 5 décembre 2014 (Etat le 25 septembre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -285,11 +285,10 @@ par l’interdiction de fournir de l’équipement militaire
 
 12
 
-Mise à jour selon le ch. II de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015
-(RO 2015 2031). Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 4555,
-2015 1281 2031). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
-Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique
-économique extérieure > Sanctions/Embargos.
+Cette annexe n’est pas publiée au RO (RO 2014 4555, 2015 1281 2031 3761). Le texte de
+l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
+Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure
+> Sanctions/Embargos.
 
 5
 
