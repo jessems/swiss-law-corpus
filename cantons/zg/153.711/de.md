@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.711"
 title: "Verfügung über die Regelung der Zeichnungsberechtigung in der Direktion des Innern sowie Delegation von Kompetenzen der Direktion des Innern im Bereich des Personalwesens an die Amtsleiter"
 lang: "de"
-version: "2001-04-01"
-source: "https://www.lexfind.ch/tolv/110354/de"
+version: "2015-09-26"
+source: "https://www.lexfind.ch/tolv/110355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20630"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verfügung über die Regelung der Zeichnungsberechtigung
 in der Direktion des Innern sowie Delegation von
 Kompetenzen der Direktion des Innern im Bereich des
 Personalwesens an die Amtsleiter
-Vom 1. Mai 2000 (Stand 1. April 2001)
+Vom 1. Mai 2000 (Stand 26. September 2015)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -67,6 +67,8 @@ b) Verlängerung eines befristeten Arbeitsvertrages (§ 5 Abs. 2 PG);
 c) Anordnung der Massnahmen gemäss § 10 PG mit Ausnahme der Androhung der Entlassung und der Kündigung;
 d) Zustimmung zu einer Kündigung unter Kürzung der Kündigungsfrist,
 sofern die Anstellung durch das Amt erfolgte oder früher gemäss dieser Delegationsverfügung hätte erfolgen können (§ 9 Abs. 2 PG);
+d1) * Kündigung des Arbeitsverhältnisses während der Probezeit (§ 10 PG
+i.V.m. § 9 Abs. 1 PG);
 e) einvernehmliche Auflösung des Arbeitsverhältnisses (§ 19 PG), sofern
 die Anstellung durch das Amt erfolgte oder früher gemäss dieser Delegationsverfügung hätte erfolgen können und sofern keine Leistungen
 ausgerichtet werden, die über die Besoldung gemäss § 40 PG während
@@ -113,19 +115,27 @@ Diese Verfügung tritt am 1. Mai 2000 in Kraft.
 153.711
 
 Änderungstabelle - Nach Beschluss
+
+4
+
 Beschluss
 01.05.2000
 05.03.2001
-
-4
 
 Inkrafttreten
 01.05.2000
 01.04.2001
 
+21.09.2015
+
+26.09.2015
+
 Element
 Erlass
-Ziff. 3 Abs. 1, j)
+Ziff. 3 Abs.
+1, j)
+Ziff. 3 Abs.
+1, d1)
 
 Änderung
 Erstfassung
@@ -135,27 +145,42 @@ GS Fundstelle
 GS 26, 685
 GS 27, 73
 
+eingefügt
+
+GS 2015/051
+
 153.711
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-Ziff. 3 Abs. 1, j)
+Ziff. 3 Abs.
+1, d1)
+Ziff. 3 Abs.
+1, j)
 
 Beschluss
 01.05.2000
-05.03.2001
+21.09.2015
 
 Inkrafttreten
 01.05.2000
-01.04.2001
+26.09.2015
 
 Änderung
 Erstfassung
-geändert
+eingefügt
 
 GS Fundstelle
 GS 26, 685
+GS 2015/051
+
+05.03.2001
+
+01.04.2001
+
+geändert
+
 GS 27, 73
 
 5
