@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Legge federale del 16 dicembre 2005 sugli stranieri e la loro integrazione (LStrI)"
 short: "LStrI"
 lang: "it"
-version: "2015-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20150720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20150720-it-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20150929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20150929-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli stranieri
 142.20
 
 (LStr)
-del 16 dicembre 2005 (Stato 20 luglio 2015)
+del 16 dicembre 2005 (Stato 29 settembre 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 121 capoverso 1 della Costituzione federale1;
@@ -2191,10 +2191,6 @@ c.
 nonostante il divieto d’entrata accede al territorio svizzero e non può essere
 allontanato immediatamente;
 
-d.
-
-presenta domanda d’asilo dopo essere stato allontanato in seguito alla revoca, passata in giudicato, del permesso (art. 62 e 63) o alla mancata proroga
-
 Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925;
 FF 2009 7737).
@@ -2204,8 +2200,9 @@ direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011
 (RU 2010 5925; FF 2009 7737).
 RS 142.31
 Nuovo testo giusta il n. II della LF del 28 set. 2012 (Modifiche urgenti della legge
-sull’asilo), in vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889,
-2011 6503).
+sull’asilo), in vigore dal 29 set. 2012 fino al 28 set. 2015 (RU 2012 5359; FF 2010 3889,
+2011 6503) e prorogato fino al 28 set. 2019 giusta il n. II della LF del 26 set. 2014
+(RU 2015 2047; FF 2014 1869).
 
 31
 
@@ -2213,7 +2210,11 @@ sull’asilo), in vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF
 
 Migrazione
 
+d.
+
+presenta domanda d’asilo dopo essere stato allontanato in seguito alla revoca, passata in giudicato, del permesso (art. 62 e 63) o alla mancata proroga
 dello stesso per violazione o esposizione a pericolo dell’ordine e della sicurezza pubblici o per minaccia della sicurezza interna o esterna della Svizzera;
+
 e.
 
 presenta domanda d’asilo dopo essere stato espulso (art. 68);
@@ -2265,8 +2266,6 @@ incarcerare lo straniero se:
 2.82 ...
 3. indizi concreti fanno temere ch’egli intenda sottrarsi al rinvio coatto, in
 particolare perché non si attiene all’obbligo di collaborare secondo
-l’articolo 90 della presente legge e l’articolo 8 capoverso 1 lettera a o
-capoverso 4 LAsi,
 
 Introdotto dall’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della
@@ -2285,9 +2284,9 @@ Abrogato dal n. 1 dell’all. alla LF del 14 dic. 2012, con effetto dal 1° feb.
 
 Stranieri. LF
 
-4.
-
-il suo comportamento precedente indica ch’egli non si attiene alle disposizioni delle autorità,
+l’articolo 90 della presente legge e l’articolo 8 capoverso 1 lettera a o
+capoverso 4 LAsi,
+4. il suo comportamento precedente indica ch’egli non si attiene alle disposizioni delle autorità,
 5.83 la decisione d’allontanamento è notificata in un centro di registrazione
 o in un centro speciale di cui all’articolo 26 capoverso 1bis LAsi e l’esecuzione dell’allontanamento è presumibilmente attuabile.
 6.84 ...
@@ -2324,15 +2323,6 @@ lo Stato Dublino competente per la procedura d’asilo, se nella fattispecie:
 
 88
 
-a.
-
-indizi concreti fanno temere che lo straniero intenda sottrarsi all’esecuzione
-dell’allontanamento;
-
-b.
-
-la carcerazione è proporzionata; e
-
 Nuovo testo giusta il n. I 1 dell’all. al DF del 26 set. 2014 (Recepimento del regolamento
 [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato
 membro competente per l’esame di una domanda di protezione internazionale), in vigore
@@ -2364,9 +2354,19 @@ lug. 2015 (RU 2015 1841; FF 2014 2411).
 33
 
 142.20
-c.
 
 Migrazione
+
+a.
+
+indizi concreti fanno temere che lo straniero intenda sottrarsi all’esecuzione
+dell’allontanamento;
+
+b.
+
+la carcerazione è proporzionata; e
+
+c.
 
 non possono essere applicate efficacemente misure alternative meno coercitive (art. 28 par. 2 del regolamento [UE] n. 604/201389).
 
@@ -2419,18 +2419,24 @@ domanda d’asilo in tale Stato.
 
 3 Dall’ordine di carcerazione lo straniero può essere mantenuto in carcere o incarcerato per al massimo:
 
+a.
+
 89
 90
-91
 
 34
-
-a.
 
 sette settimane durante la preparazione della decisione inerente alla competenza per la domanda d’asilo; ciò comprende la presentazione all’altro Stato
 Dublino della richiesta di presa in carico, il termine entro il quale è attesa la
 risposta o l’accettazione implicita della richiesta, nonché l’allestimento della
 decisione e la sua notifica;
+
+Cfr. nota a piè di pagina relativa all’art. 64a cpv. 1.
+RS 142.31
+
+142.20
+
+Stranieri. LF
 
 b.
 
@@ -2439,19 +2445,9 @@ cinque settimane durante la procedura prevista dall’articolo 5 del regolamento
 c.
 
 sei settimane tra la notifica della decisione d’allontanamento o d’espulsione,
-o la fine dell’effetto sospensivo di un eventuale rimedio giuridico per l’imCfr. nota a piè di pagina relativa all’art. 64a cpv. 1.
-RS 142.31
-Regolamento (CE) n. 1560/2003 della Commissione, del 2 set. 2003, recante modalità di
-applicazione del regolamento (CE) n. 343/2003 del Consiglio che stabilisce i criteri e i
-meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un paese terzo,
-GU L 222 del 5.9.2003, pag. 3.
-
-142.20
-
-Stranieri. LF
-
-pugnazione di una decisione di prima istanza d’allontanamento o d’espulsione, e il trasferimento dello straniero nello Stato Dublino competente, al
+o la fine dell’effetto sospensivo di un eventuale rimedio giuridico per l’impugnazione di una decisione di prima istanza d’allontanamento o d’espulsione, e il trasferimento dello straniero nello Stato Dublino competente, al
 fine di garantire l’esecuzione della decisione.
+
 4 Se lo straniero si rifiuta di salire a bordo di un mezzo di trasporto in vista del-
 
 l’esecuzione del trasferimento nello Stato Dublino competente, o se con il proprio
@@ -2495,6 +2491,20 @@ Carcerazione cautelativa
 impartitogli e che con il suo comportamento personale rende impossibile l’esecuzione della decisione d’allontanamento o d’espulsione, passata in giudicato, può
 essere incarcerato per cautelare il successivo adempimento del suo obbligo di lasciare la Svizzera laddove non sia ammissibile una carcerazione in vista di rinvio coatto
 e risulti vana una misura più mite.
+
+91
+
+Regolamento (CE) n. 1560/2003 della Commissione, del 2 set. 2003, recante modalità di
+applicazione del regolamento (CE) n. 343/2003 del Consiglio che stabilisce i criteri e i
+meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un paese terzo,
+GU L 222 del 5.9.2003, pag. 3.
+
+35
+
+142.20
+
+Migrazione
+
 2 La carcerazione può essere ordinata per un mese. Con il consenso dell’autorità giu-
 
 diziaria cantonale, può essere prorogata di volta in volta di due mesi fintanto che lo
@@ -2503,18 +2513,6 @@ Svizzera. È fatto salvo l’articolo 79.92
 3 La carcerazione e la sua proroga sono ordinate dall’autorità del Cantone compe-
 
 tente per l’esecuzione dell’allontanamento o dell’espulsione. Lo straniero che si
-92
-
-Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925;
-FF 2009 7737).
-
-35
-
-142.20
-
-Migrazione
-
 trovi già in carcere in applicazione dell’articolo 75, 76 o 77 può esservi lasciato
 qualora siano adempite le condizioni di cui al capoverso 1.93
 4 Il primo ordine di carcerazione è esaminato entro 96 ore da un’autorità giudiziaria
@@ -2554,6 +2552,15 @@ sei mesi.
 
 razione può essere prorogata di un periodo determinato non superiore a 12 mesi o, se
 si tratta di minori tra i 15 e i 18 anni, non superiore a sei mesi se:
+
+92
+
+93
+
+94
+
+36
+
 a.
 
 l’interessato non coopera con l’autorità competente;
@@ -2562,6 +2569,21 @@ b.
 
 si verificano ritardi nella trasmissione dei documenti necessari alla partenza
 da parte di uno Stato che non è uno Stato Schengen.
+
+Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925;
+FF 2009 7737).
+Nuovo testo giusta il n. I 1 dell’all. al DF del 26 set. 2014 (Recepimento del regolamento
+[UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato
+membro competente per l’esame di una domanda di protezione internazionale), in vigore
+dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925;
+FF 2009 7737).
+
+142.20
+
+Stranieri. LF
 
 Art. 80
 
@@ -2572,28 +2594,6 @@ Ordine di carcerazione ed esame della carcerazione
 dell’allontanamento o dell’espulsione. Riguardo alle persone che soggiornano in un
 centro di registrazione o in un centro speciale di cui all’articolo 26 capoverso 1bis
 LAsi95, la competenza di ordinare la carcerazione preliminare (art. 75) spetta al
-
-93
-
-94
-
-95
-
-36
-
-Nuovo testo giusta il n. I 1 dell’all. al DF del 26 set. 2014 (Recepimento del regolamento
-[UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato
-membro competente per l’esame di una domanda di protezione internazionale), in vigore
-dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
-Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto
-svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925;
-FF 2009 7737).
-RS 142.31
-
-Stranieri. LF
-
-142.20
-
 Cantone in cui è ubicato il centro. Nei casi di cui all’articolo 76 capoverso 1 lettera b
 numero 5, la carcerazione è ordinata dalla SEM.96
 2 La legalità e l’adeguatezza della carcerazione sono esaminate da un’autorità giudi-
@@ -2620,6 +2620,7 @@ tare istanza di scarcerazione. L’autorità giudiziaria decide in merito entro 
 feriali, nell’ambito di un’udienza in procedura orale. Una nuova istanza di scarcerazione può essere presentata dopo un mese nel caso di carcerazione secondo l’articolo 75 e dopo due mesi nel caso di carcerazione secondo l’articolo 76.
 6 La carcerazione ha termine se:
 
+95
 96
 
 97
@@ -2628,22 +2629,11 @@ feriali, nell’ambito di un’udienza in procedura orale. Una nuova istanza di 
 
 99
 
-a.
-
-il motivo è venuto a mancare o si rivela che l’esecuzione dell’allontanamento o dell’espulsione è inattuabile per motivi giuridici o di fatto;
-
-b.
-
-è stata accolta un’istanza di scarcerazione;
-
-c.
-
-la persona incarcerata comincia a scontare una pena o misura privativa della
-libertà.
-
+RS 142.31
 Nuovo testo giusta il n. II della LF del 28 set. 2012 (Modifiche urgenti della legge
-sull’asilo), in vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889,
-2011 6503).
+sull’asilo), in vigore dal 29 set. 2012 fino al 28 set. 2015 (RU 2012 5359; FF 2010 3889,
+2011 6503) e prorogato fino al 28 set. 2019 giusta il n. II della LF del 26 set. 2014
+(RU 2015 2047; FF 2014 1869).
 Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925;
 FF 2009 7737).
@@ -2659,6 +2649,19 @@ Nuovo testo del per. giusta il n. I della LF del 26 set. 2014, in vigore dal 1°
 142.20
 
 Migrazione
+
+a.
+
+il motivo è venuto a mancare o si rivela che l’esecuzione dell’allontanamento o dell’espulsione è inattuabile per motivi giuridici o di fatto;
+
+b.
+
+è stata accolta un’istanza di scarcerazione;
+
+c.
+
+la persona incarcerata comincia a scontare una pena o misura privativa della
+libertà.
 
 Art. 80a100
 
@@ -2697,6 +2700,8 @@ all’articolo 17 capoverso 3 LAsi è informata preliminarmente dell’incarcera
 un minore non accompagnato.
 7 La carcerazione ha termine se:
 
+100
+
 a.
 
 il motivo è venuto a mancare o si rivela che l’esecuzione dell’allontanamento o dell’espulsione è inattuabile per motivi giuridici o di fatto;
@@ -2710,12 +2715,6 @@ c.
 lo straniero incarcerato comincia a scontare una pena o misura privativa della
 libertà.
 
-8 Nell’esaminare l’ordine di carcerazione, nonché la decisione di mantenimento o
-revoca di quest’ultima, l’autorità giudiziaria tiene parimenti conto della situazione
-familiare dello straniero e delle circostanze in cui la carcerazione è eseguita.
-
-100
-
 Introdotto dal n. I 1 dell’all. al DF del 26 set. 2014 (Recepimento del regolamento [UE]
 n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro
 competente per l’esame di una domanda di protezione internazionale), in vigore dal 1°
@@ -2727,6 +2726,10 @@ lug. 2015 (RU 2015 1841; FF 2014 2411).
 142.20
 
 Stranieri. LF
+
+8 Nell’esaminare l’ordine di carcerazione, nonché la decisione di mantenimento o
+revoca di quest’ultima, l’autorità giudiziaria tiene parimenti conto della situazione
+familiare dello straniero e delle circostanze in cui la carcerazione è eseguita.
 
 Art. 81102
 
@@ -2767,9 +2770,6 @@ Finanziamento da parte della Confederazione
 l’equipaggiamento degli stabilimenti carcerari cantonali di una determinata dimensione destinati esclusivamente all’esecuzione della carcerazione preliminare, della
 carcerazione in vista di rinvio coatto e della carcerazione cautelativa, nonché del
 fermo di breve durata. Al calcolo dei contributi e alla procedura si applicano per
-analogia le disposizioni delle sezioni 2 e 6 della legge federale del 5 ottobre 1984109
-sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle
-misure.
 102
 
 103
@@ -2781,7 +2781,6 @@ misure.
 107
 
 108
-109
 
 Nuovo testo giusta l’art. 2 n. 1 del DF del 18 giu. 2010 che approva e traspone nel diritto
 svizzero lo scambio di note tra la Svizzera e la CE concernente il recepimento della direttiva CE sul rimpatrio (direttiva 2008/115/CE), in vigore dal 1° gen. 2011 (RU 2010 5925;
@@ -2802,7 +2801,6 @@ competente per l’esame di una domanda di protezione internazionale), in vigore
 lug. 2015 (RU 2015 1841; FF 2014 2411).
 Nuovo testo giusta il n. 1 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° feb. 2014
 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-RS 341
 
 39
 
@@ -2810,6 +2808,9 @@ RS 341
 
 Migrazione
 
+analogia le disposizioni delle sezioni 2 e 6 della legge federale del 5 ottobre 1984109
+sulle prestazioni della Confederazione nel campo dell’esecuzione delle pene e delle
+misure.
 2 La
 
 Confederazione partecipa con una somma forfettaria giornaliera alle spese
@@ -2859,28 +2860,27 @@ medica.
 Stati nei quali il ritorno è ragionevolmente esigibile. Se gli stranieri allontanati o
 espulsi provengono da uno di tali Stati o da uno Stato membro dell’UE o dell’AELS,
 si ritiene che l’esecuzione dell’allontanamento o dell’espulsione sia di norma ragionevolmente esigibile.111
-5bis Il Consiglio federale verifica periodicamente la decisione di cui al capover-
 
-so 5.112
-6 L’ammissione provvisoria può essere proposta dalle autorità cantonali.
-
+109
 110
 111
 
+40
+
+RS 341
 RS 142.31
 Nuovo testo giusta il n. 1 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° feb. 2014
 (RU 2013 4375 5357; FF 2010 3889, 2011 6503). Vedi anche le disp. trans. di detta mod.
 alla fine del presente testo.
-112 Introdotto dal n. 1 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
-4375 5357; FF 2010 3889, 2011 6503). Vedi anche le disp. trans. di detta mod. alla fine
-del presente testo.
-
-40
 
 142.20
 
 Stranieri. LF
 
+5bis Il Consiglio federale verifica periodicamente la decisione di cui al capover-
+
+so 5.112
+6 L’ammissione provvisoria può essere proposta dalle autorità cantonali.
 7 L’ammissione provvisoria secondo i capoversi 2 e 4 è esclusa se lo straniero allon-
 
 tanato o espulso:
@@ -2923,7 +2923,32 @@ di soggiorno all’estero di oltre due mesi senza autorizzazione o al momento de
 provvisoriamente che si trovano in Svizzera da oltre cinque anni sono esaminate
 approfonditamente considerandone il grado d’integrazione, la situazione familiare e
 la ragionevolezza di un rientro nello Stato di provenienza.
+
+112
+
+113
+114
+115
+
+116
+
+Introdotto dal n. 1 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
+4375 5357; FF 2010 3889, 2011 6503). Vedi anche le disp. trans. di detta mod. alla fine
+del presente testo.
+RS 311.0
+RS 142.31
+Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi
+e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+Nuovo testo giusta il n. 1 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° feb. 2014
+(RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+
+41
+
+142.20
 Art. 85
+
+Migrazione
 
 Regolamentazione dell’ammissione provvisoria
 
@@ -2932,24 +2957,6 @@ Regolamentazione dell’ammissione provvisoria
 carta di soggiorno per lo straniero ammesso provvisoriamente in Svizzera
 (art. 41 cpv. 2) è rilasciata a fini di controllo, per una durata di 12 mesi al massimo,
 dal Cantone di soggiorno ed è, se del caso, da questo prorogata fatto salvo l’articolo 84.
-
-113
-114
-115
-
-RS 311.0
-RS 142.31
-Nuovo testo giusta il n. I 2 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi
-e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-116 Nuovo testo giusta il n. 1 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° feb. 2014
-(RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-
-41
-
-142.20
-
-Migrazione
 
 2 Per la ripartizione delle persone ammesse provvisoriamente si applica per analogia
 
@@ -3002,11 +3009,6 @@ Aiuto sociale e assicurazione malattie
 1 I Cantoni disciplinano la determinazione e il versamento delle prestazioni di aiuto
 
 sociale e del soccorso d’emergenza per gli stranieri ammessi provvisoriamente. Sono
-applicabili le disposizioni degli articoli 80–84 LAsi121 concernenti i richiedenti
-l’asilo. Per quanto concerne gli standard dell’aiuto sociale, per i rifugiati ammessi
-provvisoriamente si applicano le condizioni valide per i rifugiati cui la Svizzera ha
-concesso asilo.
-
 117
 118
 
@@ -3016,7 +3018,6 @@ Per. introdotto dal n. 1 dell’all. alla LF del 14 dic. 2012, in vigore dal 1°
 119 RS 210
 120 Introdotto dal n. I 1 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in
 vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-121 RS 142.31
 
 42
 
@@ -3024,6 +3025,10 @@ vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
 
 Stranieri. LF
 
+applicabili le disposizioni degli articoli 80–84 LAsi121 concernenti i richiedenti
+l’asilo. Per quanto concerne gli standard dell’aiuto sociale, per i rifugiati ammessi
+provvisoriamente si applicano le condizioni valide per i rifugiati cui la Svizzera ha
+concesso asilo.
 2 Per quanto concerne l’assicurazione obbligatoria malattie per gli stranieri ammessi
 provvisoriamente, si applicano le corrispondenti disposizioni per i richiedenti l’asilo
 della LAsi e della legge federale del 18 marzo 1994122 sull’assicurazione malattie.
@@ -3060,6 +3065,7 @@ Unione domestica registrata
 Le disposizioni del presente capitolo concernenti il coniuge straniero si applicano
 per analogia in caso di unione domestica registrata di coppie omosessuali.
 
+121
 122
 123
 124
@@ -3068,6 +3074,7 @@ per analogia in caso di unione domestica registrata di coppie omosessuali.
 127
 128
 
+RS 142.31
 RS 832.10
 Nuovo testo giusta il n. 1 dell’all. alla LF del 14 dic. 2012, in vigore dal 1° gen. 2014
 (RU 2013 4375 5357; FF 2010 3889 6503).
