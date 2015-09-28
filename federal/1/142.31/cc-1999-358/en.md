@@ -4,8 +4,8 @@ sr: "142.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Asylgesetz vom 26. Juni 1998 (AsylG)"
 lang: "en"
-version: "2015-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150720/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150720-en-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150929/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150929-en-pdf-a.pdf"
 format: "pdf"
 ---
 
