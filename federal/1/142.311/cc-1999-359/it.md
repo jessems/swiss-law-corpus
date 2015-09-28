@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20150701-it-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20150929/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20150929-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’asilo relativa a questioni procedurali
 142.311
 
 (Ordinanza 1 sull’asilo, OAsi 1)
-dell’11 agosto 1999 (Stato 1° luglio 2015)
+dell’11 agosto 1999 (Stato 29 settembre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi2),
@@ -288,9 +288,9 @@ contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L
 della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Nuovo testo giusta il n. 1 dell’O del 24 ott. 2007, in vigore dal 1°
 gen. 2008 (RU 2007 5577).
 Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
-28 set. 2015 (RU 2013 3065).
+28 set. 2015 (RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
-28 set. 2015 (RU 2013 3065).
+28 set. 2015 (RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 
 142.311
 
@@ -425,7 +425,7 @@ all’aeroporto, segnatamente il luogo di soggiorno dei richiedenti l’asilo pr
 6
 
 Abrogati dal n. I dell’O del 4 set. 2013, con effetto dal 1° ott. 2013 fino al 28 set. 2015
-(RU 2013 3065).
+(RU 2013 3065) e prorogati sino al 28 set. 2019 (vedi art. 56 cpv. 4).
 Abrogato dal n. I 4 dell’O del 22 ott. 2008 (Schengen/Dublino), con effetto dal
 12 dic. 2008 (RU 2008 5421).
 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
@@ -498,7 +498,7 @@ centro di registrazione. Essa tiene conto del principio dell’unità della fami
 43
 
 Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
-28 set. 2015 (RU 2013 3065).
+28 set. 2015 (RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1653).
@@ -506,7 +506,7 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 201
 (RU 2010 5773).
 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
 Introdotto dal n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al 28 set. 2015
-(RU 2013 3065).
+(RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 
 7
 
@@ -573,7 +573,7 @@ Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2015 sull’adeguamento di ord
 seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
 (RU 2015 1849).
 Introdotto dal n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al 28 set. 2015
-(RU 2013 3065).
+(RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 4).
 
 142.311
 
@@ -629,15 +629,15 @@ il colloquio preliminare consultivo è svolto immediatamente prima dell’audizi
 52
 
 Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
-28 set. 2015 (RU 2013 3065).
+28 set. 2015 (RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
-28 set. 2015 (RU 2013 3065).
+28 set. 2015 (RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5577).
 Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
-28 set. 2015 (RU 2013 3065).
+28 set. 2015 (RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
-28 set. 2015 (RU 2013 3065).
+28 set. 2015 (RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
 (RU 2013 5347).
 
@@ -747,9 +747,10 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 13 dic. 1999, in vigore dal 1° gen. 2000
 (RU 2000 64). Vedi anche la disp. fin. del 13 dic. 1999 alla fine del presente testo.
 Abrogato dal n. I dell’O del 4 set. 2013, con effetto dal 1° ott. 2013 fino al 28 set. 2015
-(RU 2013 3065).
+(RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 4).
 Introdotto dal n. I dell’O del 24 mar. 2004 (RU 2004 1653). Nuovo testo giusta il n. I
-dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al 28 set. 2015 (RU 2013 3065).
+dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al 28 set. 2015 (RU 2013 3065) e
+prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 
 142.311
 
@@ -822,7 +823,7 @@ d’aiuto ai rifugiati o a un servizio da questa designato.
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1653).
 Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
-28 set. 2015 (RU 2013 3065).
+28 set. 2015 (RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
 
 11
@@ -1352,17 +1353,18 @@ Disposizione transitoria della modifica del 4 settembre 2013
 
 A tutte le domande d’asilo presentate presso una rappresentanza svizzera all’estero
 prima del 29 settembre 2012, si applica l’articolo 10 nel tenore del 12 dicembre 200897.
-Art. 56
+Art. 5698
 
-Entrata in vigore
+Entrata in vigore e durata di validità99
 
 1 La presente ordinanza entra in vigore, eccettuato l’articolo 21, il 1° ottobre 1999.
 2 L’articolo 21 entra in vigore il 1° gennaio 2000.
-
 94
 95
 96
 97
+98
+99
 
 20
 
@@ -1370,20 +1372,38 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 (RU 2007 5577).
 [RU 1991 1138, 1992 1618, 1995 5043, 1997 2775]
 Introdotto dal n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al 28 set. 2015
-(RU 2013 3065).
+(RU 2013 3065) e prorogato sino al 28 set. 2019 (vedi art. 56 cpv. 3).
 RU 2008 5421
+Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015
+(RU 2015 2049).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015
+(RU 2015 2049).
 
 O 1 sull’asilo
 
 142.311
 
-Disposizione finale della modifica del 13 dicembre 199998
+3 La durata di validità dei seguenti articoli, limitata al 28 settembre 2015100 secondo
+
+il diritto anteriore, è prorogata sino al 28 settembre 2019: articoli 7a capoversi 2 e 3,
+12 capoverso 2, 16b, 16c, 17, 18, 19 capoverso 1, 21 capoverso 3, 23 e 55bis. 101
+4 L’abrogazione degli articoli 9, 10 e 21 capoverso 2, valida sino al 28 settembre
+
+2015 secondo il diritto anteriore, è prorogata sino al 28 settembre 2019. 102
+
+Disposizione finale della modifica del 13 dicembre 1999103
 Nel 2000 il 5,4 per cento e l’8,6 per cento dei richiedenti l’asilo registrati nei centri
 di registrazione o negli aeroporti svizzeri sono assegnati rispettivamente al Cantone
 di Ginevra e al Cantone di Vaud.
 
-98
+100
+101
+102
+103
 
+RU 2013 3065
+Introdotto dal n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+Introdotto dal n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
 RU 2000 64
 
 21
@@ -1392,42 +1412,42 @@ RU 2000 64
 
 Migrazione
 
-Allegato 199
+Allegato 1104
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Dublino
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-99
-100
-101
-102
-103
+104
+105
+106
+107
+108
 
 22
 
 a.
 
-Accordo del 26 ottobre 2004100 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
+Accordo del 26 ottobre 2004105 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
 lo Stato competente per l’esame di una domanda di asilo introdotta in uno
 degli Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 2004101 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004106 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 2008102 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 2008107 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 2008103 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 2008108 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
@@ -1444,7 +1464,7 @@ RS 0.142.395.141
 
 O 1 sull’asilo
 
-Allegato 2104
+Allegato 2109
 (art. 2)
 
 Stati d’origine o di provenienza sicuri da persecuzioni
@@ -1476,7 +1496,7 @@ Lussemburgo
 Macedonia
 Malta
 
-104
+109
 
 Moldova (Transnistria esclusa)
 Mongolia
