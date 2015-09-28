@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Ordonnance du 4 septembre 2013 sur la réalisation de phases de test relatives aux mesures d'accélération dans le domaine de l'asile (Ordonnance sur les phases de test, OTest)"
 short: "OTest"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150701-fr-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la réalisation de phases de test relatives aux mesures
 d’accélération dans le domaine de l’asile
 (Ordonnance sur les phases de test, OTest)
-du 4 septembre 2013 (Etat le 1er juillet 2015)
+du 4 septembre 2013 (Etat le 29 septembre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 112b, al. 2, de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -564,6 +564,8 @@ de réaliser la procédure hors phases de test.
 nique au requérant d’asile qu’il n’est pas disposé à déposer un recours parce que
 celui-ci serait voué à l’échec. Cette communication doit intervenir aussi rapidement
 que possible après la notification de la décision d’asile négative.
+5 Les tâches du représentant légal sont régies par l’art. 28, al. 1 et 2.
+
 18
 
 8
@@ -574,11 +576,9 @@ raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depu
 
 O sur les phases de test
 
-142.318.1
-
-5 Les tâches du représentant légal sont régies par l’art. 28, al. 1 et 2.
-
 Art. 26
+
+142.318.1
 
 Tâches du prestataire
 
@@ -645,14 +645,14 @@ défense des intérêts de requérants d’asile mineurs non accompagnés en qua
 
 phases de test, une indemnisation est versée pour les prestations d’information et de
 conseil fournies jusque-là au requérant, ainsi que pour la participation au premier
+entretien dans la phase préparatoire et à l’audition sur les motifs d’asile dans le
+centre de la Confédération.
 9
 
 142.318.1
 
 Migration
 
-entretien dans la phase préparatoire et à l’audition sur les motifs d’asile dans le
-centre de la Confédération.
 3 Le SEM verse au prestataire des contributions fédérales par contrat et sur la base
 
 de solutions financièrement avantageuses visant à:
@@ -710,6 +710,8 @@ des tiers.
 2 Le SEM indemnise, sur la base d’un contrat, les tiers mandatés pour les frais
 
 administratifs, les dépenses de personnel et les frais restants engagés lors de
+l’accomplissement des tâches visées à l’al. 1. Cette indemnisation peut être versée
+sous forme de forfaits.
 
 10
 
@@ -717,8 +719,6 @@ O sur les phases de test
 
 142.318.1
 
-l’accomplissement des tâches visées à l’al. 1. Cette indemnisation peut être versée
-sous forme de forfaits.
 3 Le SEM peut convenir avec le canton abritant un centre qu’il conclue une assurance-maladie obligatoire. Le SEM lui verse une indemnité forfaitaire pour les
 primes d’assurance-maladie, les participations et les franchises.
 4 Le canton abritant un centre de la Confédération organise l’enseignement de base
@@ -765,6 +765,13 @@ Suisse est exécutoire.
 3 Le SEM peut confier les tâches visées à l’al. 1 aux services-conseils cantonaux en
 vue du retour ou à des tiers.
 
+Art. 35
+
+Indemnisation pour le conseil en vue du retour
+
+Le SEM verse, sur la base d’un contrat, des contributions fédérales aux prestataires
+des services-conseils en vue du retour visés à l’art. 34, al. 3, pour les indemniser des
+
 19
 
 RS 142.312
@@ -772,14 +779,9 @@ RS 142.312
 11
 
 142.318.1
-Art. 35
 
 Migration
 
-Indemnisation pour le conseil en vue du retour
-
-Le SEM verse, sur la base d’un contrat, des contributions fédérales aux prestataires
-des services-conseils en vue du retour visés à l’art. 34, al. 3, pour les indemniser des
 frais administratifs et des dépenses de personnel engagés. Cette indemnisation peut
 être versée sous forme de forfaits.
 Art. 36
@@ -914,6 +916,15 @@ Introduit par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév.
 
 142.318.1
 
+Migration
+
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 28 sep-
+
+tembre 2019.27
+
+27
+
 14
 
-Migration
+Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
+(RO 2015 2055).
