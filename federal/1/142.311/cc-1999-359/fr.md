@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20150701-fr-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20150929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20150929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’asile relative à la procédure
 142.311
 
 (Ordonnance 1 sur l’asile, OA 1)
-du 11 août 1999 (Etat le 1er juillet 2015)
+du 11 août 1999 (Etat le 29 septembre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi2),
@@ -287,7 +287,7 @@ Introduit par le ch. I 1 de l’O du 8 nov. 2006 (Entrée en vigueur partielle d
 l’assurance-vieillesse et survivants; RO 2006 4739). Nouvelle teneur selon le ch. I de l’O
 du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5577).
 Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065).
+28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
 
 142.311
 
@@ -356,7 +356,7 @@ c.
 lui délivre un laissez-passer.
 
 Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065).
+28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -422,7 +422,7 @@ n° 604/2013 n’est pas établie.35
 6
 
 Abrogés par le ch. I de l’O du 4 sept. 2013, avec effet du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065).
+(RO 2013 3065) et prorogés au 28 sept. 2019 (voir art. 53 al. 4).
 Abrogé par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), avec effet au
 12 déc. 2008 (RO 2008 5421).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -499,7 +499,7 @@ pas possible d’y déposer une demande d’asile.
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
 Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065).
+28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
 Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
 Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1653).
@@ -572,7 +572,7 @@ cadre d’un recours contre la décision finale.
 8
 
 Introduit par le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065).
+(RO 2013 3065) et prorogés au 28 sept. 2019 (voir art. 53 al. 3).
 RS 142.20
 Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en
 raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
@@ -634,17 +634,17 @@ l’audition sur les motifs d’asile au sens de l’art. 29 LAsi.
 50
 
 Introduit par le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065).
+(RO 2013 3065) et prorogé au 28 sept. 2019 (voir art. 53 al. 3).
 Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065).
+28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
 Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065).
+28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
 Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065).
+28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
 Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065).
+28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
 
 9
 
@@ -809,21 +809,22 @@ Art. 24
 
 au moment de l’entrée en vigueur de la présente ordonnance sont considérées
 comme autorisées.
-
 55
 56
+
 57
 58
 59
 
 Abrogé par le ch. I de l’O du 4 sept. 2013, avec effet du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065).
+(RO 2013 3065) et prorogé au 28 sept. 2019 (voir art. 53 al. 4).
 Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1653). Nouvelle teneur selon le
-ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015 (RO 2013 3065).
+ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015 (RO 2013 3065)
+et prorogé au 28 sept. 2019 (voir art. 53 al. 3).
 Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1653).
 Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3065).
+28 sept. 2015 (RO 2013 3065) et prorogée au 28 sept. 2019 (voir art. 53 al. 3).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
 
@@ -1395,18 +1396,17 @@ l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa ten
 12 décembre 200894.
 Art. 56
 
-Entrée en vigueur
+Entrée en vigueur et durée de validité95
 
 1 La présente ordonnance, à l’exception de l’art. 21, entre en vigueur le 1er octobre
-
 1999.
 2 L’art. 21 entre en vigueur le 1er janvier 2000.
-
 90
 91
 92
 93
 94
+95
 
 20
 
@@ -1416,20 +1416,38 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 (RO 2007 5577).
 [RO 1991 1138, 1992 1618, 1995 5043, 1997 2775]
 Introduit par le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
-(RO 2013 3065).
+(RO 2013 3065) et prorogé au 28 sept. 2019 (voir art. 53 al. 3).
 RO 2008 5421
+Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
+(RO 2015 2049).
 
 O 1 sur l’asile
 
 142.311
 
-Dispositions finales de la modification du 13 décembre 199995
+3 La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre
+
+201596, est prolongée jusqu’au 28 septembre 2019: art. 7a, al. 2 et 3, 12, al. 2, 16b,
+16c, 17, 18, 19, al. 1, 21, al. 3, 23 et 55bis.97
+4 La durée de validité de l’abrogation des art. 9, 10 et 21, al. 2, limitée jusqu’ici au
+
+28 septembre 2015, est prolongée jusqu’au 28 septembre 2019.98
+
+Dispositions finales de la modification du 13 décembre 199999
 En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud
 8,6 % des requérants d’asile qui sont enregistrés dans les centres d’enregistrement
 ou dans les aéroports suisses.
 
-95
+96
+97
+98
+99
 
+RO 2013 3065
+Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
+(RO 2015 2049).
+Introduit par le ch. I de l’O du 5 juin 2015, en vigueur depuis le 29 sept. 2015
+(RO 2015 2049).
 RO 2000 64
 
 21
@@ -1438,20 +1456,26 @@ RO 2000 64
 
 Migration
 
-Annexe 196
+Annexe 1100
 (art. 1, al. 2)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-96
+100
+101
+102
+103
+104
+
+22
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)97;
+Etat membre ou en Suisse (AAD)101;
 
 b.
 
@@ -1459,39 +1483,34 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège98;
+d’asile introduite en Suisse, en Islande ou en Norvège102;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse99;
+présentée dans un Etat membre ou en Suisse103;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse100.
+Membre ou en Suisse104.
 
 Anciennement annexe. Introduite par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et
 Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-97
 RS 0.142.392.68
-98
 RS 0.362.32
-99
 RS 0.142.393.141
-100 RS 0.142.395.141
-
-22
+RS 0.142.395.141
 
 142.311
 
 O 1 sur l’asile
 
-Annexe 2101
+Annexe 2105
 (art. 2)
 
 Etats d’origine ou de provenance exempts de persécutions
@@ -1523,7 +1542,7 @@ Liechtenstein
 Lituanie
 Luxembourg
 
-101
+105
 
 Macédoine
 Malte
