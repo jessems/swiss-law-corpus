@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Verordnung vom 4. September 2013 über die Durchführung von Testphasen zu den Beschleunigungsmassnahmen im Asylbereich (Testphasenverordnung, TestV)"
 short: "TestV"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150701-de-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150929/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150929-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Durchführung von Testphasen
 zu den Beschleunigungsmassnahmen im Asylbereich
 (Testphasenverordnung, TestV)
-vom 4. September 2013 (Stand am 1. Juli 2015)
+vom 4. September 2013 (Stand am 29. September 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 112b Absatz 2 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -854,10 +854,16 @@ ber 2015.
 2 Die Änderung vom 13. Dezember 2013 tritt am 1. Februar 2014 in Kraft und gilt
 
 bis zum 28. September 2015.25
+3 Die Geltungsdauer dieser Verordnung wird bis zum 28. September 2019 verlän-
+
+gert.26
 
 25
+26
 
 14
 
 Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
 (AS 2013 5363).
+Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015
+(AS 2015 2055).
