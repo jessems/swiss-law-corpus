@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20150701-de-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20150929/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20150929-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1
 142.311
 
 (Asylverordnung 1, AsylV 1)
-vom 11. August 1999 (Stand am 1. Juli 2015)
+vom 11. August 1999 (Stand am 29. September 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG2),
@@ -321,18 +321,10 @@ herangezogen werden.
 
 mungen der Allgemeinen Gebührenverordnung vom 8. September 200429.
 
-2. Abschnitt: Asylgesuch und Einreise
-Art. 8
-
-Einreichung
-(Art. 19 Abs. 1 AsylG)
-
-1 Meldet sich eine ausländische Person bei einer kantonalen oder eidgenössischen
-
-Behörde, so:
-
 23
+
 24
+
 25
 26
 27
@@ -340,9 +332,11 @@ Behörde, so:
 29
 
 Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
 Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -359,6 +353,15 @@ SR 172.041.1
 
 Migration
 
+2. Abschnitt: Asylgesuch und Einreise
+Art. 8
+
+Einreichung
+(Art. 19 Abs. 1 AsylG)
+
+1 Meldet sich eine ausländische Person bei einer kantonalen oder eidgenössischen
+
+Behörde, so:
 a.
 
 nimmt diese deren vollständige Personalien auf;
@@ -399,21 +402,19 @@ Schweiz leben; oder
 
 b.33 die Schweiz für die Durchführung des Asylverfahrens aufgrund der Verordnung (EU) Nr. 604/201334 zuständig ist und die asylsuchende Person nicht
 direkt aus ihrem Heimat- oder Herkunftsstaat an die Schweizer Grenze gelangt ist, aber glaubhaft macht, dass sie diesen Staat aus einem Grund nach
-Artikel 3 Absatz 1 AsylG verlassen hat und ohne Verzug an die Schweizer
-Grenze gelangt ist.35
-
 30
+
 31
 32
 33
 
 34
-35
 
 6
 
 Aufgehoben durch Ziff. I der V vom 4. Sept. 2013, mit Wirkung vom 1. Okt. 2013 bis
-zum 28. Sept. 2015 (AS 2013 3065).
+zum 28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 4).
 Aufgehoben durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin),
 mit Wirkung seit 12. Dez. 2008 (AS 2008 5421).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -422,13 +423,13 @@ Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verord
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 1. Juli 2015 (AS 2015 1849).
 Siehe Fussnote zu Art. 1a Bst. e.
-Fassung gemäss Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
 
 Asylverordnung 1
 
 142.311
 
+Artikel 3 Absatz 1 AsylG verlassen hat und ohne Verzug an die Schweizer
+Grenze gelangt ist.35
 3 Das SEM kann eine Einreise aus humanitären Gründen bewilligen; dies gilt auch
 
 dann, wenn die Zuständigkeit der Schweiz für die Durchführung des Asylverfahrens
@@ -460,27 +461,27 @@ Aufenthalt in der Empfangsstelle
 1 Die asylsuchende Person hat sich in der Empfangsstelle den Behörden zur Verfü-
 
 gung zu halten.
-2 Die Dauer des Aufenthalts beträgt höchstens 90 Tage. Liegen triftige Gründe vor,
-
-so kann der Aufenthalt um einige Tage verlängert werden.42
-
+35
 36
 
 37
 38
+
 39
 
 40
 41
-42
 
+Fassung gemäss Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
 Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin
 (AS 2008 5421). Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung
 von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
 Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
 Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 1. Juli 2015 (AS 2015 1849).
@@ -488,15 +489,17 @@ Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5577).
 Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
 (AS 2004 1653).
-Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5773).
 
 7
 
 142.311
-Art. 16a43
 
 Migration
+
+2 Die Dauer des Aufenthalts beträgt höchstens 90 Tage. Liegen triftige Gründe vor,
+
+so kann der Aufenthalt um einige Tage verlängert werden.42
+Art. 16a43
 
 Unterbringung in Aussenstellen bei besonderen Situationen
 (Art. 26 Abs. 1 AsylG)
@@ -526,6 +529,13 @@ und Ordnung führt.
 3 Eine erhebliche Störung des Betriebs einer Empfangsstelle liegt insbesondere vor,
 
 wenn die asylsuchende Person:
+
+42
+43
+44
+
+8
+
 a.
 
 die Hausordnung der Empfangsstelle grob verletzt, insbesondere weil sie
@@ -541,30 +551,22 @@ c.
 wiederholt den ordentlichen Betrieb der Empfangsstelle behindert, insbesondere durch die Verweigerung von Hausarbeiten oder die Missachtung der
 Nachtruhe.
 
-4 Das SEM informiert die für die Anordnung einer Ein- oder Ausgrenzung nach
-
-Artikel 74 AuG45 zuständige kantonale Behörde unverzüglich über die Gründe der
-Zuweisung in ein besonderes Zentrum.46
-43
-44
-45
-46
-
-8
-
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5773).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
 Eingefügt durch Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
-SR 142.20
-Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-1. Juli 2015 (AS 2015 1849).
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
 
 Asylverordnung 1
 
 142.311
 
+4 Das SEM informiert die für die Anordnung einer Ein- oder Ausgrenzung nach
+
+Artikel 74 AuG45 zuständige kantonale Behörde unverzüglich über die Gründe der
+Zuweisung in ein besonderes Zentrum.46
 5 Das SEM ist verpflichtet, der zuständigen kantonalen Behörde unverzüglich mitzuteilen, wenn nach seiner Auffassung die Voraussetzungen für die Anordnung einer
 Ein- oder Ausgrenzung nach Artikel 74 AuG erfüllt sein könnten.
 6 Der Entscheid über die Zuweisung in ein besonderes Zentrum kann nur durch
@@ -601,7 +603,36 @@ Das Departement erlässt in einer Verordnung Bestimmungen über den Betrieb der
 Empfangsstellen, der besonderen Zentren nach Artikel 26 Absatz 1bis AsylG und der
 Aussenstellen, insbesondere über die Öffnungszeiten, das Zutrittsrecht, die Ein- und
 Austrittsbedingungen und die Verwahrung von Gegenständen der Asylsuchenden.
+
+45
+46
+
+47
+
+48
+
+49
+
+SR 142.20
+Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
+Eingefügt durch Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
+
+9
+
+142.311
 Art. 1950
+
+Migration
 
 Überprüfung der Identität und summarische Befragung
 (Art. 26 Abs. 1ter und 2 AsylG)51
@@ -609,32 +640,6 @@ Art. 1950
 1 Zur Überprüfung der Identität der asylsuchenden Person können in den Empfangs-
 
 stellen, den besonderen Zentren oder den Aussenstellen weitere Abklärungen durchgeführt werden.52
-47
-48
-49
-50
-51
-52
-
-Eingefügt durch Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
-Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
-Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
-Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
-
-9
-
-142.311
-
-Migration
-
 2 Für die summarische Befragung wird sofern notwendig eine Dolmetscherin oder
 
 ein Dolmetscher beigezogen. Das Befragungsprotokoll wird der asylsuchenden
@@ -667,6 +672,36 @@ gesundheitlichen Beeinträchtigungen.
 SEM erlässt unter Einbezug des Bundesamtes für Gesundheit (BAG) die
 notwendigen Weisungen über die Abgrenzung der Untersuchung nach Artikel 26bis
 Absatz 2 AsylG zu den grenzsanitarischen Massnamen auf der Grundlage des Bundesgesetzes vom 18. Dezember 197055 über die Bekämpfung übertragbarer Krankheiten.
+
+50
+51
+
+52
+
+53
+54
+55
+
+10
+
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5347).
+Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5347).
+SR 818.101
+
+142.311
+
+Asylverordnung 1
+
 Art. 21
 
 Verteilung auf die Kantone
@@ -684,12 +719,12 @@ Uri
 Schwyz
 Obwalden
 Nidwalden
-53
-54
-55
-56
-
-10
+Glarus
+Zug
+Freiburg
+Solothurn
+Basel-Stadt
+Basel-Landschaft
 
 17,0
 13,5
@@ -698,6 +733,12 @@ Nidwalden
 1,8
 0,5
 0,5
+0,6
+1,4
+3,3
+3,5
+2,3
+3,7
 
 in Prozent
 
@@ -708,6 +749,12 @@ St. Gallen
 Graubünden
 Aargau
 Thurgau
+Tessin
+Waadt
+Wallis
+Neuenburg
+Genf
+Jura
 
 1,1
 0,8
@@ -716,44 +763,6 @@ Thurgau
 2,7
 7,7
 2,8
-
-Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
-(AS 2013 5347).
-Eingefügt durch Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
-(AS 2013 5347).
-SR 818.101
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-
-142.311
-
-Asylverordnung 1
-
-in Prozent
-
-Glarus
-Zug
-Freiburg
-Solothurn
-Basel-Stadt
-Basel-Landschaft
-
-0,6
-1,4
-3,3
-3,5
-2,3
-3,7
-
-in Prozent
-
-Tessin
-Waadt
-Wallis
-Neuenburg
-Genf
-Jura
-
 3,9
 8,4
 3,9
@@ -780,7 +789,34 @@ betreuungsintensiver Fälle möglichst gleichmässig auf die Kantone.
 2 Ein Kantonswechsel wird vom SEM nur bei Zustimmung beider Kantone, bei
 
 Anspruch auf Einheit der Familie oder bei schwerwiegender Gefährdung der asylsuchenden Person oder anderer Personen verfügt.
+
+56
+57
+58
+
+59
+
+60
+
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+Fassung gemäss Ziff. I der V vom 13. Dez. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 64).
+Siehe dazu die SchlB am Ende des Textes.
+Aufgehoben durch Ziff. I der V vom 4. Sept. 2013, mit Wirkung vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3065) ) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 4).
+Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1653). Fassung gemäss
+Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum 28. Sept. 2015
+(AS 2013 3065) und verlängert bis zum 28. Sept. 2019 (siehe Art. 56 Abs. 3).
+Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1653).
+
+11
+
+142.311
 Art. 2361
+
+Migration
 
 Meldung im Kanton
 (Art. 22 Abs. 6, 23 Abs. 2 und 27 AsylG)
@@ -794,34 +830,6 @@ Anhörung zu den Asylgründen
 (Art. 29 Abs. 4 AsylG)
 
 Das SEM kann mit den Kantonen Absprachen über die Durchführung von Anhörungen zu den Asylgründen treffen, insbesondere:
-57
-58
-59
-
-60
-61
-62
-
-Fassung gemäss Ziff. I der V vom 13. Dez. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 64).
-Siehe dazu die SchlB am Ende des Textes.
-Aufgehoben durch Ziff. I der V vom 4. Sept. 2013, mit Wirkung vom 1. Okt. 2013 bis
-zum 28. Sept. 2015 (AS 2013 3065).
-Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1653). Fassung gemäss
-Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum 28. Sept. 2015
-(AS 2013 3065).
-Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
-(AS 2004 1653).
-Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-
-11
-
-142.311
-
-Migration
-
 a.
 
 zum Zeitpunkt, ab welchem die kantonalen Behörden Anhörungen durchführen;
@@ -863,6 +871,23 @@ Mitwirkung der Vertretung der Hilfswerke bei der Anhörung
 1 Die Vertretung der Hilfswerke hat die Möglichkeit, in der Regel zwei Stunden vor
 
 der Anhörung vom Inhalt der bereits erstellten Befragungs- oder Anhörungsprotokolle Kenntnis zu nehmen.
+
+61
+
+62
+
+12
+
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+
+Asylverordnung 1
+
+142.311
+
 2 Sie kann sich über ihre Beobachtungen während der Anhörung handschriftlich
 
 Notizen machen. Diese dürfen der asylsuchenden Person erst nach Abschluss des erstinstanzlichen Verfahrens ausgehändigt werden. Aushändigungen an eine allfällige
@@ -877,14 +902,7 @@ kann zum Vorfall Stellung nehmen.
 
 Anhörung ohne deren Anwesenheit zu Ende geführt werden. Die Anhörung entfaltet
 volle Rechtswirkung.
-
-12
-
-Asylverordnung 1
-
 Art. 27
-
-142.311
 
 Vorbereitung von Asylentscheiden durch die Kantone
 (Art. 31 AsylG)
@@ -911,21 +929,10 @@ Stellungnahme des UNHCR
 Zur Abklärung von Asylgesuchen kann das SEM die Stellungnahme des UNHCR
 einholen.
 Art. 28a65
-Art. 28b66
-
-Zusammenarbeit bei der Ermittlung des Sachverhalts
-(Art. 29a AsylG)67
-
-Vereinbarungen über die Zusammenarbeit bei der Ermittlung des Sachverhaltes
-gewährleisten die Einhaltung von Artikel 98 AsylG.
-Art. 2968
 
 63
 64
 65
-66
-67
-68
 
 Fassung gemäss Ziff. II 4 der V über die Anpassung von Bundesratsverordnungen an die
 Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
@@ -933,19 +940,21 @@ Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1873).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5577). Aufgehoben durch
 Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014 (AS 2013 5347).
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
-(AS 2013 5347).
-Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014
-(AS 2013 5347).
 
 13
 
 142.311
-Art. 29a69
+Art. 28b66
 
 Migration
+
+Zusammenarbeit bei der Ermittlung des Sachverhalts
+(Art. 29a AsylG)67
+
+Vereinbarungen über die Zusammenarbeit bei der Ermittlung des Sachverhaltes
+gewährleisten die Einhaltung von Artikel 98 AsylG.
+Art. 2968
+Art. 29a69
 
 Zuständigkeitsprüfung nach Dublin
 (Art. 31a Absatz 1 Bst. b AsylG)70
@@ -963,20 +972,10 @@ die Prüfung ergeben hat, dass ein anderer Staat dafür zuständig ist.
 
 durch den zuständigen Staat richtet sich nach der Verordnung (EG) Nr.
 1560/200373.74
-Art. 29b75
 
-Wiederaufnahme des Asylverfahrens aufgrund der Zuständigkeit
-nach Dublin
-(Art. 35a AsylG)
-
-1 Die Wiederaufnahme des Asylverfahrens ist in einer Zwischenverfügung festzu-
-
-stellen.
-2 Wurde eine asylsuchende Person bei einem früheren Asylverfahren bereits einem
-
-Kanton zugewiesen, so bleibt dieser bei einer Wiederaufnahme des Asylverfahrens
-weiterhin zuständig.
-
+66
+67
+68
 69
 70
 71
@@ -986,10 +985,14 @@ weiterhin zuständig.
 
 74
 
-75
-
 14
 
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
+(AS 2013 5347).
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014
+(AS 2013 5347).
 Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
@@ -1006,15 +1009,25 @@ ABl. L 39 vom 8.2.2014, S. 1.
 Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 1. Juli 2015 (AS 2015 1849).
-Eingefügt durch Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-1. Juli 2015 (AS 2015 1849).
 
 Asylverordnung 1
 
-Art. 29c76
+Art. 29b75
 
 142.311
+
+Wiederaufnahme des Asylverfahrens aufgrund der Zuständigkeit
+nach Dublin
+(Art. 35a AsylG)
+
+1 Die Wiederaufnahme des Asylverfahrens ist in einer Zwischenverfügung festzu-
+
+stellen.
+2 Wurde eine asylsuchende Person bei einem früheren Asylverfahren bereits einem
+
+Kanton zugewiesen, so bleibt dieser bei einer Wiederaufnahme des Asylverfahrens
+weiterhin zuständig.
+Art. 29c76
 
 Anerkennung von Asyl- und Wegweisungsentscheiden
 (Art. 31a Abs. 1 Bst. f und Art. 31b AsylG)
@@ -1045,15 +1058,8 @@ Art. 30
 sichtlich in der Schweiz aufhalten, so stellt ihr die kantonale Behörde einen auf
 höchstens sechs Monate befristeten und verlängerbaren Ausweis N aus. Dieser
 bescheinigt ausschliesslich die Einreichung des Asylgesuchs und gilt gegenüber
-allen eidgenössischen und kantonalen Behörden als Ausweispapier. Er berechtigt
-nicht zum Grenzübertritt.
-2 Aus der Gültigkeitsdauer des Ausweises N kann kein Anwesenheitsrecht abgeleitet
 
-werden.
-3 Der Ausweis N wird eingezogen, wenn die ausländische Person die Schweiz ver-
-
-lassen muss oder verlässt oder wenn ihr Anwesenheitsverhältnis fremdenpolizeilich
-geregelt wird.
+75
 
 76
 
@@ -1061,6 +1067,9 @@ geregelt wird.
 
 78
 
+Eingefügt durch Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
 Eingefügt durch Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 1. Juli 2015 (AS 2015 1849).
@@ -1077,6 +1086,16 @@ vom 27.2.2004, S. 55.
 142.311
 
 Migration
+
+allen eidgenössischen und kantonalen Behörden als Ausweispapier. Er berechtigt
+nicht zum Grenzübertritt.
+2 Aus der Gültigkeitsdauer des Ausweises N kann kein Anwesenheitsrecht abgeleitet
+
+werden.
+3 Der Ausweis N wird eingezogen, wenn die ausländische Person die Schweiz ver-
+
+lassen muss oder verlässt oder wenn ihr Anwesenheitsverhältnis fremdenpolizeilich
+geregelt wird.
 
 5. Abschnitt: Wegweisung
 Art. 3179
@@ -1109,22 +1128,11 @@ gung betroffen sind, die Ausreisefrist unbenutzt verstreichen, so kann die Wegwe
 2 Die kantonale Behörde meldet dem SEM den Vollzug der Wegweisung, die kon-
 
 trollierte Ausreise, das Feststellen des Untertauchens oder die Regelung des Anwesenheitsverhältnisses innerhalb von 14 Tagen.
-Art. 35
-
-Ausschreibung im automatisierten Polizeifahndungssystem
-(RIPOL)84
-(Art. 47 AsylG)
-
-Die Kantone richten ihre Gesuche um polizeiliche Ausschreibung direkt an das
-Bundesamt für Polizeiwesen.
-
 79
 80
 81
 82
 83
-
-84
 
 16
 
@@ -1138,12 +1146,19 @@ Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 Eingefügt durch Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
 Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
 1. Jan. 2007 (AS 2006 4869).
-Fassung gemäss Ziff. I 5 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
-(AS 2008 4943).
 
 Asylverordnung 1
 
+Art. 35
+
 142.311
+
+Ausschreibung im automatisierten Polizeifahndungssystem
+(RIPOL)84
+(Art. 47 AsylG)
+
+Die Kantone richten ihre Gesuche um polizeiliche Ausschreibung direkt an das
+Bundesamt für Polizeiwesen.
 
 3. Kapitel: Asylgewährung und Rechtsstellung der Flüchtlinge
 1. Abschnitt: Asylgewährung
@@ -1173,6 +1188,30 @@ dass die einzubeziehende Person die Flüchtlingseigenschaft nicht selbstständig
 Artikel 3 AsylG erfüllt.
 Art. 3886
 Art. 3987
+
+84
+
+85
+
+86
+87
+
+Fassung gemäss Ziff. I 5 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
+Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
+1. Jan. 2007 (AS 2006 4869).
+Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014
+(AS 2013 5347).
+Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, mit Wirkung seit 1. Jan. 2007 (AS 2006 4739).
+
+17
+
+142.311
+
+Migration
+
 Art. 4088
 
 2. Abschnitt: Rechtsstellung der Flüchtlinge
@@ -1184,29 +1223,6 @@ Regelung der Anwesenheit
 1 Die Anwesenheit einer Person, der die Schweiz Asyl gewährt hat, wird von dem
 
 Kanton geregelt, dem sie als asylsuchende Person nach ihrer Einreise zugewiesen
-85
-
-86
-87
-
-88
-
-Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
-Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
-1. Jan. 2007 (AS 2006 4869).
-Aufgehoben durch Ziff. I der V vom 13. Dez. 2013, mit Wirkung seit 1. Febr. 2014
-(AS 2013 5347).
-Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV, mit Wirkung seit 1. Jan. 2007 (AS 2006 4739).
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5577).
-
-17
-
-142.311
-
-Migration
-
 wurde. Wurde sie während des Asylverfahrens vom SEM nach Artikel 22 Absatz 2
 einem anderen Kanton zugewiesen, so ist dieser Kanton zuständig.
 2 …89
@@ -1229,6 +1245,25 @@ Art. 43
 
 lichen Landesverweisung beim SEM eine Stellungnahme zu allfälligen Vollzugshindernissen einholen.
 
+88
+89
+90
+91
+
+18
+
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5577).
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5577).
+[AS 1982 563, 1995 4367, 1999 2643. AS 2008 6007 Anhang 1 Ziff. 1]. Siehe heute: die
+V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
+[AS 1979 1298. AS 2008 6007 Anhang 1 Ziff. 9]. Siehe heute: die V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
+
+Asylverordnung 1
+
+142.311
+
 4. Kapitel: Gewährung vorübergehenden Schutzes an Schutzbedürftige
 1. Abschnitt: Verfahren
 Art. 44
@@ -1239,22 +1274,6 @@ AsylG vorübergehender Schutz gewährt wurde, werden gemäss Verteilschlüssel
 nach Artikel 21 Absatz 1 auf die Kantone verteilt. Die Verteilung erfolgt getrennt
 von jener der Asylsuchenden. Die Verteilung und ein allfälliger Kantonswechsel
 richten sich sinngemäss nach Artikel 22.
-
-89
-90
-91
-
-18
-
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5577).
-[AS 1982 563, 1995 4367, 1999 2643. AS 2008 6007 Anhang 1 Ziff. 1]. Siehe heute: die
-V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
-[AS 1979 1298. AS 2008 6007 Anhang 1 Ziff. 9]. Siehe heute: die V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
-
-Asylverordnung 1
-
-142.311
 
 2. Abschnitt: Rechtsstellung
 Art. 45
@@ -1289,6 +1308,20 @@ vorübergehenden Schutzes festlegt.
 
 sung richtet sich sinngemäss nach den Artikeln 42 und 43 AsylG.
 
+92
+93
+
+SR 142.20
+Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
+
+19
+
+142.311
+
+Migration
+
 3. Abschnitt: Beendigung des vorübergehenden Schutzes
 Art. 47
 
@@ -1304,21 +1337,7 @@ des vorübergehenden Schutzes
 (Art. 35 und 76 Abs. 2 AsylG)
 
 Die Gewährung des rechtlichen Gehörs erfolgt in der Regel schriftlich.
-
-92
-93
-
-SR 142.20
-Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-1. Juli 2015 (AS 2015 1849).
-
-19
-
-142.311
 Art. 49
-
-Migration
 
 Abschreibung des hängigen Verfahrens um Anerkennung
 als Flüchtling
@@ -1350,6 +1369,12 @@ Schutzes nach den Artikeln 29 und 30 AsylG angehört, so wird ihr an Stelle eine
 weiteren Anhörung das rechtliche Gehör gewährt. Die Gewährung des rechtlichen
 Gehörs erfolgt in der Regel schriftlich.
 
+20
+
+Asylverordnung 1
+
+142.311
+
 5. Kapitel:94 Beschwerdefrist
 Art. 53
 
@@ -1366,17 +1391,6 @@ minderjährige Asylsuchende
 
 Verfügt die unbegleitete minderjährige asylsuchende Person nicht über einen Vormund, eine Beistandschaft oder Rechtsvertretung, so ist die erstinstanzliche Verfügung der minderjährigen Person sowie der Vertrauensperson zu eröffnen. Die Beschwerdefrist beginnt an dem auf die spätere Eröffnung dieser Verfügung folgenden
 Tag zu laufen.
-
-94
-
-20
-
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-
-Asylverordnung 1
-
-142.311
 
 6. Kapitel: Schlussbestimmungen
 Art. 54
@@ -1399,26 +1413,26 @@ Vertretung im Ausland eingereicht wurden gilt Artikel 10 in der Fassung vom
 12. Dezember 200897.
 Art. 56
 
-Inkrafttreten
+Inkrafttreten und Geltungsdauer98
 
 1 Diese Verordnung tritt mit Ausnahme von Artikel 21 am 1. Oktober 1999 in Kraft.
 2 Artikel 21 tritt am 1. Januar 2000 in Kraft.
-
-Schlussbestimmung zur Änderung vom 13. Dezember 199998
-Im Jahr 2000 werden dem Kanton Genf 5,4 Prozent und dem Kanton Waadt
-8,6 Prozent der in Empfangsstellen oder in schweizerischen Flughäfen registrierten
-Asylsuchenden zugeteilt.
-
+94
 95
 96
+
 97
 98
 
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
 [AS 1991 1138, 1992 1618, 1995 5043, 1997 2775]
 Eingefügt durch Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
-28. Sept. 2015 (AS 2013 3065).
+28. Sept. 2015 (AS 2013 3065) und verlängert bis zum 28. Sept. 2019
+(siehe Art. 56 Abs. 3).
 AS 2008 5421
-AS 2000 64
+Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015
+(AS 2015 2049).
 
 21
 
@@ -1426,42 +1440,68 @@ AS 2000 64
 
 Migration
 
-Anhang 199
+3 Die Geltungsdauer der folgenden, bisher bis zum 28. September 201599 befristeten
+
+Artikel wird bis zum 28. September 2019 verlängert: die Artikel 7a Absätze 2 und 3,
+12 Absatz 2, 16b, 16c, 17, 18, 19 Absatz 1, 21 Absatz 3, 23 und 55bis.100
+4 Die bisher bis zum 28. September 2015 gültige Aufhebung der Artikel 9, 10 und 21
+
+Absatz 2 wird bis zum 28. September 2019 verlängert.101
+
+Schlussbestimmung zur Änderung vom 13. Dezember 1999102
+Im Jahr 2000 werden dem Kanton Genf 5,4 Prozent und dem Kanton Waadt
+8,6 Prozent der in Empfangsstellen oder in schweizerischen Flughäfen registrierten
+Asylsuchenden zugeteilt.
+
+99
+100
+
+AS 2013 3065
+Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015
+(AS 2015 2049).
+101 Eingefügt durch Ziff. I der V vom 5. Juni 2015, in Kraft seit 29. Sept. 2015
+(AS 2015 2049).
+102 AS 2000 64
+
+22
+
+Asylverordnung 1
+
+142.311
+Anhang 1103
 (Art. 1 Abs. 2)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-99
-100
-101
-102
 103
-
-22
+104
+105
+106
+107
 
 a.
 
-Abkommen vom 26. Oktober 2004100 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 2004104 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 2004101 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004105 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 2008102 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
+Protokoll vom 28. Februar 2008106 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
 Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 2008103 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
+Protokoll vom 28. Februar 2008107 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
@@ -1473,11 +1513,13 @@ SR 0.362.32
 SR 0.142.393.141
 SR 0.142.395.141
 
+23
+
 142.311
 
-Asylverordnung 1
+Migration
 
-Anhang 2104
+Anhang 2108
 (Art. 2)
 
 Verfolgungssichere Heimat- oder Herkunftsstaaten
@@ -1509,7 +1551,9 @@ Mazedonien
 Moldova
 Mongolei
 
-104
+108
+
+24
 
 Montenegro
 Niederlande
@@ -1531,11 +1575,3 @@ Zypern
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1873).
-
-23
-
-142.311
-
-24
-
-Migration
