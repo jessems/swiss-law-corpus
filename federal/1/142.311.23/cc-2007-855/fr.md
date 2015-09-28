@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/855"
 title: "Ordonnance du DFJP du 24 novembre 2007 relative à l'exploitation des logements de la Confédération dans le domaine de l'asile"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/855/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-855-20131001-fr-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/855/20150929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-855-20150929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFJP
 relative à l’exploitation des logements de la Confédération
 dans le domaine de l’asile
-du 24 novembre 2007 (Etat le 1er octobre 2013)
+du 24 novembre 2007 (Etat le 29 septembre 2015)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 26, al. 3, et 112b, al. 2, de la loi du 26 juin 1998 sur l’asile (LAsi)1,2
@@ -46,19 +46,21 @@ Saisie d’objets
 1 Le personnel chargé de la sécurité est habilité à fouiller les requérants d’asile et les
 
 personnes à protéger, de même que leurs effets personnels; il peut saisir les documents de voyage et les pièces d’identité, les objets dangereux, les valeurs patrimoniales au sens de l’art. 87, al. 2, let. c, LAsi et de l’art. 16, al. 4, de l’ordonnance 2
-du 11 août 1999 sur l’asile relative au financement (OA 2)5, les appareils électroniques susceptibles de perturber la tranquillité, les boissons alcoolisées, les stupéfiants et les denrées alimentaires. Les armes prohibées et les stupéfiants sont remis
-immédiatement à la police.
+du 11 août 1999 sur l’asile relative au financement (OA 2)5, les appareils électroniques susceptibles de perturber la tranquillité, les boissons alcoolisées, les stupé-
+
 RO 2007 6621
 1
 RS 142.31
 2
 Nouvelle teneur selon le ch. I de l’O du DFJP du 28 août 2013, en vigueur du
-1er oct. 2013 au 28 sept. 2015 (RO 2013 3071).
+1er oct. 2013 au 28 sept. 2015 (RO 2013 3071) et prorogée au 28 sept. 2019
+(voir art. 18 al. 2).
 3
 RS 142.311
 4
 Nouvelle teneur selon le ch. I de l’O du DFJP du 28 août 2013, en vigueur du
-1er oct. 2013 au 28 sept. 2015 (RO 2013 3071).
+1er oct. 2013 au 28 sept. 2015 (RO 2013 3071) et prorogée au 28 sept. 2019
+(voir art. 18 al. 2).
 5
 RS 142.312
 
@@ -66,13 +68,15 @@ RS 142.312
 
 142.311.23
 
-Droit de cité. Etablissement. Séjour
+Migration
 
+fiants et les denrées alimentaires. Les armes prohibées et les stupéfiants sont remis
+immédiatement à la police.
 2 Les requérants d’asile et les personnes à protéger ne sont fouillés que par des
 personnes du même sexe.
-3 L’Office fédéral des migrations (ODM) verse au dossier de l’intéressé les docu-
+3 Le Secrétariat d’Etat aux migrations (SEM)6 verse au dossier de l’intéressé les
 
-ments de voyage et les pièces d’identité saisis.
+documents de voyage et les pièces d’identité saisis.
 4 Les objets saisis sont restitués à leur propriétaire à son départ.
 5 Les valeurs patrimoniales au sens de l’art. 87, al. 2, let. c, LAsi et de l’art. 16, al. 4,
 
@@ -94,13 +98,13 @@ Soins médicaux
 Les requérants d’asile et les personnes à protéger peuvent accéder à tous les soins
 médicaux et dentaires nécessaires, qu’il s’agisse de soins de base ou de soins
 d’urgence.
-Art. 66
+Art. 67
 
 Travaux domestiques
 
 Les requérants d’asile et les personnes à protéger sont tenus, sur ordre du personnel
 chargé de l’encadrement, de participer aux travaux domestiques.
-Art. 6a7
+Art. 6a8
 
 Programmes d’occupation
 
@@ -112,40 +116,45 @@ facilitent ainsi la cohabitation.
 
 de l’offre, les places sont distribuées selon le principe de rotation des participants.
 Aucun programme d’occupation n’est disponible dans les zones de transit des aéroports internationaux de Genève-Cointrin et de Zurich-Kloten.
+6
+
+7
+8
+
+2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du DFJP du 20 mai 2015, en vigueur depuis le
+29 sept. 2015 (RO 2015 2051).
+Introduit par le ch. I de l’O du DFJP du 28 août 2013, en vigueur du 1er oct. 2013 au
+28 sept. 2015 (RO 2013 3071) et prorogé au 28 sept. 2019 (voir art. 18 al. 2).
+
+Exploitation des logements de la Confédération dans le domaine de l’asile.
+O du DFJP
+
+142.311.23
+
 3 Les programmes d’occupation doivent répondre à un intérêt général local ou régio-
 
 nal du canton ou de la commune, ou favoriser une meilleure cohabitation avec la
 population résidante. Ils ne peuvent pas concurrencer le secteur privé.
-
-6
-7
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du DFJP du 28 août 2013, en vigueur du
-1er oct. 2013 au 28 sept. 2015 (RO 2013 3071).
-Introduit par le ch. I de l’O du DFJP du 28 août 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3071).
-
-Logements de la Confédération dans le domaine de l’asile
-
-142.311.23
-
 4 Une allocation de motivation peut être versée au requérant d’asile ou à la personne
 
 à protéger. Les personnes séjournant dans un centre spécifique ne reçoivent l’allocation de motivation que sous forme de prestations en nature.
 5 La participation du requérant d’asile ou de la personne à protéger à un programme
 
 d’occupation ne peut empêcher l’accomplissement d’une phase nécessaire à la procédure.
-6 L’ODM peut octroyer des contributions destinées à la réalisation de programmes
+6 Le SEM peut octroyer des contributions destinées à la réalisation de programmes
 
 d’occupation dans les limites du montant annuel maximal prévu à cet effet et fixé
 par la voie budgétaire.
-Art. 6b8
+Art. 6b9
 
 Convention relative à un programme d’occupation
 
-1 L’ODM conclut avec le canton ou la commune abritant un centre, ou un tiers
+1 Le SEM conclut avec le canton ou la commune abritant un centre, ou un tiers
 
 mandaté, une convention de prestations qui prévoit notamment:
 a.
@@ -170,8 +179,7 @@ participant.
 
 ment, d’un centre spécifique, d’un centre de la Confédération exploité dans le cadre
 de phases de test ou d’un site délocalisé est responsable de la mise en œuvre des
-programmes d’occupation convenus par l’ODM. Elle agit sous la direction de
-l’ODM.
+programmes d’occupation convenus par le SEM. Elle agit sous la direction du SEM.
 Art. 7
 
 Contacts
@@ -189,19 +197,19 @@ communications émanant des conseillers juridiques ou des représentants
 légaux, de même que le courrier postal sont transmis aux requérants d’asile et aux
 personnes à protéger.
 
-8
+9
 
 Introduit par le ch. I de l’O du DFJP du 28 août 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3071).
+28 sept. 2015 (RO 2013 3071) et prorogé au 28 sept. 2019 (voir art. 18 al. 2).
 
 3
 
 142.311.23
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Section 2
-Centres d’enregistrement, centres spécifiques et sites délocalisés9
+Centres d’enregistrement, centres spécifiques et sites délocalisés10
 Art. 8
 
 Heures d’ouverture
@@ -237,7 +245,7 @@ Visites
 sonnel, recevoir des visites. Les visiteurs ne sont admis que s’ils parviennent à
 rendre vraisemblable l’existence de liens avec le requérant d’asile ou la personne à
 protéger.
-2 Les visites sont autorisées tous les jours de 14 heures à 16 heures 30. L’ODM peut
+2 Les visites sont autorisées tous les jours de 14 heures à 16 heures 30. Le SEM peut
 
 modifier les horaires pour des raisons d’organisation.
 3 Les visiteurs se présentent à la loge à leur arrivée et à leur départ et déclinent leur
@@ -258,27 +266,29 @@ de sortie écrite.
 2 Le requérant d’asile ou la personne à protéger titulaire d’une telle autorisation peut,
 
 en principe, quitter le centre d’enregistrement ou le site délocalisé:
-a.
-9
+10
 
 4
 
-du lundi au vendredi de 9 heures à 17 heures;
 Nouvelle teneur selon le ch. I de l’O du DFJP du 28 août 2013, en vigueur du
-1er oct. 2013 au 28 sept. 2015 (RO 2013 3071).
+1er oct. 2013 au 28 sept. 2015 (RO 2013 3071) et prorogée au 28 sept. 2019
+(voir art. 18 al. 2).
 
-Logements de la Confédération dans le domaine de l’asile
-
-b.
+Exploitation des logements de la Confédération dans le domaine de l’asile.
+O du DFJP
 
 142.311.23
 
+a.
+
+du lundi au vendredi de 9 heures à 17 heures;
+
+b.
+
 en fin de semaine, du vendredi à 9 heures au dimanche à 19 heures.
 
-2bis Le requérant d’asile ou la personne à protéger séjournant dans un centre spéci-
-
-fique peut, sur autorisation, quitter le centre du lundi au dimanche de 9 heures à
-17 heures.10
+2bis Le requérant d’asile ou la personne à protéger séjournant dans un centre spécifique peut, sur autorisation, quitter le centre du lundi au dimanche de 9 heures à
+17 heures.11
 3 Les
 
 dispositions valables en fin de semaine s’appliquent également aux jours
@@ -325,16 +335,16 @@ durée maximale de 24 heures.
 
 décision.
 
-10
+11
 
 Introduit par le ch. I de l’O du DFJP du 28 août 2013, en vigueur du 1er oct. 2013 au
-28 sept. 2015 (RO 2013 3071).
+28 sept. 2015 (RO 2013 3071) et prorogé au 28 sept. 2019 (voir art. 18 al. 2).
 
 5
 
 142.311.23
 
-Droit de cité. Etablissement. Séjour
+Migration
 
 Section 3
 Logements dans les aéroports internationaux de Genève-Cointrin
@@ -379,15 +389,26 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFJP du 14 mars 2001 relative à l’exploitation des centres d’enregistrement11 est abrogée.
+L’ordonnance du DFJP du 14 mars 2001 relative à l’exploitation des centres d’enregistrement12 est abrogée.
 Art. 18
 
-Entrée en vigueur
+Entrée en vigueur et durée de validité13
 
-La présente ordonnance entre en vigueur le 1er janvier 2008.
+1 La présente ordonnance entre en vigueur le 1er janvier 2008.
+2 La durée de validité des dispositions suivantes, limitée jusqu’ici au 28 septembre
 
-11
+201514, est prolongée jusqu’au 28 septembre 2019: art. 1, 6a, 6b et 11, al. 2bis.15
+
+12
+13
+14
+15
 
 6
 
 [RO 2001 891, 2004 1655, 2006 5609]
+Nouvelle teneur selon le ch. I de l’O du DFJP du 20 mai 2015, en vigueur depuis le
+29 sept. 2015 (RO 2015 2051).
+RO 2013 3071
+Introduit par le ch. I de l’O du DFJP du 20 mai 2015, en vigueur depuis le 29 sept. 2015
+(RO 2015 2051).

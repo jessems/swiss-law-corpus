@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/855"
 title: "Verordnung des EJPD vom 24. November 2007 über den Betrieb von Unterkünften des Bundes im Asylbereich"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/855/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-855-20131001-de-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/855/20150929/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-855-20150929-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -41,25 +41,27 @@ Art. 3
 
 Abnahme von Gegenständen
 
-1 Das
+1 Das Sicherheitspersonal darf Asylsuchende und Schutzbedürftige sowie deren mit-
 
-Sicherheitspersonal darf Asylsuchende und Schutzbedürftige sowie deren
-mitgeführte Sachen auf Reise- und Identitätspapiere, gefährliche Gegenstände,
-Vermögenswerte im Sinne von Artikel 87 Absatz 2 Buchstabe c AsylG und Artikel 16 Absatz 4 der Asylverordnung 2 vom 11. August 19996 über Finanzierungsfragen (AsylV 2), elektronische Geräte, welche die Ruhe stören, alkoholische Getränke, Betäubungsmittel sowie Lebensmittel hin durchsuchen und diese
+geführte Sachen auf Reise- und Identitätspapiere, gefährliche Gegenstände, Vermögenswerte im Sinne von Artikel 87 Absatz 2 Buchstabe c AsylG und Artikel 16
+Absatz 4 der Asylverordnung 2 vom 11. August 19996 über Finanzierungsfragen
 AS 2007 6621
 1
 Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
-zum 28. Sept. 2015 (AS 2013 3071).
+zum 28. Sept. 2015 (AS 2013 3071) und verlängert bis zum 28. Sept. 2019 (siehe Art. 18
+Abs. 2).
 2
 SR 142.31
 3
 Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
-zum 28. Sept. 2015 (AS 2013 3071).
+zum 28. Sept. 2015 (AS 2013 3071) und verlängert bis zum 28. Sept. 2019 (siehe Art. 18
+Abs. 2).
 4
 SR 142.311
 5
 Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
-zum 28. Sept. 2015 (AS 2013 3071).
+zum 28. Sept. 2015 (AS 2013 3071) und verlängert bis zum 28. Sept. 2019 (siehe Art. 18
+Abs. 2).
 6
 SR 142.312
 
@@ -67,20 +69,20 @@ SR 142.312
 
 142.311.23
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Migration
 
-sicherstellen. Verbotene Waffen und Betäubungsmittel werden umgehend der Polizei übergeben.
+(AsylV 2), elektronische Geräte, welche die Ruhe stören, alkoholische Getränke,
+Betäubungsmittel sowie Lebensmittel hin durchsuchen und diese sicherstellen.
+Verbotene Waffen und Betäubungsmittel werden umgehend der Polizei übergeben.
 2 Asylsuchende und Schutzbedürftige dürfen nur von Personen gleichen Geschlechts
 
 durchsucht werden.
-3 Das Bundesamt für Migration (BFM) nimmt die Reisepapiere und Identitätsaus-
+3 Das Staatssekretariat für Migration (SEM)7 nimmt die Reisepapiere und Identitäts-
 
-weise zu den Akten.
-4 Beim
+ausweise zu den Akten.
+4 Beim Austritt aus den Unterkünften des Bundes werden die sichergestellten Ge-
 
-Austritt aus den Unterkünften des Bundes werden die sichergestellten
-Gegenstände zurückgegeben.
-
+genstände zurückgegeben.
 5 Vermögenswerte im Sinne von Artikel 87 Absatz 2 Buchstabe c AsylG und Arti-
 
 kel 16 Absatz 4 AsylV 2, die den Wert von 1000 Franken übersteigen, werden gegen
@@ -107,7 +109,7 @@ Art. 6
 Hausarbeiten
 
 Asylsuchende und Schutzbedürftige sind verpflichtet, auf Anordnung des Betreuungspersonals bei Hausarbeiten mitzuhelfen.
-Art. 6a7
+Art. 6a8
 
 Beschäftigungsprogramme
 
@@ -117,20 +119,27 @@ Beschäftigungsprogrammen teilnehmen, die eine Tagesstruktur schaffen und damit
 das Zusammenleben erleichtern.
 2 Ein Anspruch auf Teilnahme an Beschäftigungsprogrammen besteht nicht. Bei
 
-Knappheit werden die Plätze nach dem Rotationsprinzip vergeben. In den Transitbereichen der internationalen Flughäfen Genf-Cointrin und Zürich-Kloten werden
-keine Beschäftigungsprogramme angeboten.
+Knappheit werden die Plätze nach dem Rotationsprinzip vergeben. In den Transit-
 
 7
 
+8
+
 2
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 Eingefügt durch Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
-zum 28. Sept. 2015 (AS 2013 3071).
+zum 28. Sept. 2015 (AS 2013 3071) und verlängert bis zum 28. Sept. 2019 (siehe Art. 18
+Abs. 2).
 
-Betrieb von Unterkünften des Bundes im Asylbereich
+Betrieb von Unterkünften des Bundes im Asylbereich. V des EJPD
 
 142.311.23
 
+bereichen der internationalen Flughäfen Genf-Cointrin und Zürich-Kloten werden
+keine Beschäftigungsprogramme angeboten.
 3 Die Beschäftigungsprogramme müssen einem allgemeinen lokalen oder regionalen
 
 Interesse des Kantons oder der Gemeinde entsprechen oder ein besseres Zusammenleben mit der ansässigen Wohnbevölkerung fördern. Sie dürfen die Privatwirtschaft
@@ -139,22 +148,20 @@ nicht konkurrenzieren.
 
 schädigung ausgerichtet werden. Personen, die sich in einem besonderen Zentrum
 aufhalten, erhalten die Motivationsentschädigung nur in Form von Sachleistungen.
-5 Die
+5 Die Teilnahme der asylsuchenden oder schutzbedürftigen Personen an den Be-
 
-Teilnahme der asylsuchenden oder schutzbedürftigen Personen an den
-Beschäftigungsprogrammen darf notwendige Verfahrensschritte nicht behindern.
-
-6 Das BFM kann Beiträge für die Durchführung von Beschäftigungsprogrammen
+schäftigungsprogrammen darf notwendige Verfahrensschritte nicht behindern.
+6 Das SEM kann Beiträge für die Durchführung von Beschäftigungsprogrammen
 
 ausrichten bis zu dem dafür vorgesehenen und im Budget festgelegten jährlichen
 Höchstbetrag.
-Art. 6b8
+Art. 6b9
 
 Vereinbarung über ein Beschäftigungsprogramm
 
 1 Das
 
-BFM schliesst mit dem Standortkanton, der Standortgemeine oder einem
+SEM schliesst mit dem Standortkanton, der Standortgemeine oder einem
 beauftragten Dritten eine Leistungsvereinbarung mit namentlich dem folgenden
 Inhalt ab:
 a.
@@ -180,8 +187,8 @@ Teilnehmerin oder Teilnehmer.
 
 rums, eines im Rahmen von Testphasen betriebenen Zentrums des Bundes oder
 einer Aussenstelle sicherstellt, ist verantwortlich für die Umsetzung der mit dem
-BFM vereinbarten Beschäftigungsprogramme. Das Unternehmen handelt unter der
-Leitung des BFM.
+SEM vereinbarten Beschäftigungsprogramme. Das Unternehmen handelt unter der
+Leitung des SEM.
 Art. 7
 
 Kommunikationsmöglichkeiten
@@ -191,24 +198,27 @@ Kommunikationsmöglichkeiten
 gung. Ebenso steht ihnen die Nutzung von Telefaxgeräten zur Verfügung, sofern
 dies für die Kontaktaufnahme mit einer Rechtsberatungsstelle oder Rechtsvertretung
 erforderlich ist.
+
+9
+
+Eingefügt durch Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3071) und verlängert bis zum 28. Sept. 2019 (siehe Art. 18
+Abs. 2).
+
+3
+
+142.311.23
+
+Migration
+
 2 In den Unterkünften des Bundes sind Listen mit Adressen von Rechtsberatungs-
 
 stellen und Rechtsvertretungen frei zugänglich.
 3 Mitteilungen von Rechtsberatungsstellen sowie Rechtsvertretungen und Postsen-
 
 dungen für Asylsuchende und Schutzbedürftige werden weitergeleitet.
-8
 
-Eingefügt durch Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
-zum 28. Sept. 2015 (AS 2013 3071).
-
-3
-
-142.311.23
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-2. Abschnitt: Empfangsstellen, besondere Zentren und Aussenstellen9
+2. Abschnitt: Empfangsstellen, besondere Zentren und Aussenstellen10
 Art. 8
 
 Öffnungszeiten
@@ -242,7 +252,7 @@ Besuch
 Besucherinnen und Besucher empfangen. Voraussetzung für die Zustimmung ist,
 dass die Besucherinnen und Besucher das Bestehen einer Beziehung zu bestimmten
 Asylsuchenden oder Schutzbedürftigen glaubhaft machen können.
-2 Die Besuchszeiten dauern täglich von 14.00 bis 16.30 Uhr. Das BFM kann die
+2 Die Besuchszeiten dauern täglich von 14.00 bis 16.30 Uhr. Das SEM kann die
 
 Besuchszeiten aus organisatorischen Gründen abändern.
 3 Besucherinnen und Besucher melden sich bei der Loge an und ab und weisen sich
@@ -252,7 +262,19 @@ durchsuchen und solche Gegenstände und Alkohol bis zum Verlassen der Unterkünf
 übergeben.
 4 Der Besuch findet nur in den dafür bezeichneten Räumen statt.
 
+10
+
+4
+
+Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3071) und verlängert bis zum 28. Sept. 2019 (siehe Art. 18
+Abs. 2).
+
+Betrieb von Unterkünften des Bundes im Asylbereich. V des EJPD
+
 Art. 11
+
+142.311.23
 
 Ausgangsbewilligung
 
@@ -262,17 +284,6 @@ nal den Asylsuchenden und Schutzbedürftigen eine schriftliche Ausgangsbewilligu
 2 Mit der Bewilligung können Asylsuchende und Schutzbedürftige die Empfangs-
 
 und Aussenstellen in der Regel wie folgt verlassen:
-9
-
-4
-
-Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
-zum 28. Sept. 2015 (AS 2013 3071).
-
-Betrieb von Unterkünften des Bundes im Asylbereich
-
-142.311.23
-
 a.
 
 von Montag bis Freitag von 09.00 bis 17.00 Uhr;
@@ -282,7 +293,7 @@ b.
 an Wochenenden von Freitag um 09.00 Uhr bis Sonntag um 19.00 Uhr.
 
 2bis Asylsuchende und Schutzbedürftige, die in einem besonderen Zentrum untergebracht sind, können mit Bewilligung das Zentrum von Montag bis Sonntag von
-09.00 bis 17.00 Uhr verlassen.10
+09.00 bis 17.00 Uhr verlassen.11
 3 Dieselben Bestimmungen wie an Wochenenden gelten an den anerkannten Feier-
 
 tagen ab 09.00 Uhr des letzten vorangehenden Arbeitstages.
@@ -324,16 +335,17 @@ Anordnungen des Personals zu befolgen, können für maximal 24 Stunden aus den
 Empfangs- und Aussenstellen ausgeschlossen werden.
 2 Der Ausschluss aus den Empfangs- und Aussenstellen erfolgt mit einer Verfügung.
 
-10
+11
 
 Eingefügt durch Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
-zum 28. Sept. 2015 (AS 2013 3071).
+zum 28. Sept. 2015 (AS 2013 3071) und verlängert bis zum 28. Sept. 2019 (siehe Art. 18
+Abs. 2).
 
 5
 
 142.311.23
 
-Bürgerrecht. Niederlassung. Aufenthalt
+Migration
 
 3. Abschnitt:
 Unterkünfte an den internationalen Flughäfen Genf-Cointrin und
@@ -373,16 +385,28 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EJPD vom 14. März 200111 zum Betrieb von Empfangsstellen
+Die Verordnung des EJPD vom 14. März 200112 zum Betrieb von Empfangsstellen
 wird aufgehoben.
 Art. 18
 
-Inkrafttreten
+Inkrafttreten und Geltungsdauer13
 
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+1 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+2 Die Geltungsdauer der folgenden, bisher bis zum 28. September 201514 befristeten
 
-11
+Artikel wird bis zum 28. September 2019 verlängert: die Artikel 1, 6a und 6b sowie
+11 Absatz 2bis.15
+
+12
+13
+14
+15
 
 6
 
 [AS 2001 891, 2004 1655, 2006 5609]
+Fassung gemäss Ziff. I der V des EJPD vom 20. Mai 2015, in Kraft seit 29. Sept. 2015
+(AS 2015 2051).
+AS 2013 3071
+Eingefügt durch Ziff. I der V des EJPD vom 20. Mai 2015, in Kraft seit 29. Sept. 2015
+(AS 2015 2051).
