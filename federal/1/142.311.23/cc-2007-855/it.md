@@ -4,8 +4,8 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/855"
 title: "Ordinanza del DFGP del 24 novembre 2007 sulla gestione degli alloggi della Confederazione nel settore dell'asilo"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/855/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-855-20131001-it-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/855/20150929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-855-20150929-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nel settore dell’asilo
 
 142.311.23
 
-del 24 novembre 2007 (Stato 1° ottobre 2013)
+del 24 novembre 2007 (Stato 29 settembre 2015)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 26 capoverso 3 e 112b capoverso 2 della legge del 26 giugno 19981
@@ -53,13 +53,14 @@ RU 2007 6621
 1
 RS 142.31
 2
-Nuovo testo del comma giusta il n. I dell’O del DFGP del 28 ago. 2013, in vigore dal 1°
-ott. 2013 al 28 set. 2015 (RU 2013 3071).
+Nuovo testo del comma giusta il n. I dell’O del DFGP del 28 ago. 2013, in vigore dal
+1° ott. 2013 al 28 set. 2015 (RU 2013 3071) e prorogato sino al 28 set. 2019 (vedi art. 18
+cpv. 2).
 3
 RS 142.311
 4
 Nuovo testo giusta il n. I dell’O del DFGP del 28 ago. 2013, in vigore dal 1° ott. 2013 al
-28 set. 2015 (RU 2013 3071).
+28 set. 2015 (RU 2013 3071) e prorogato sino al 28 set. 2019 (vedi art. 18 cpv. 2).
 5
 RS 142.312
 
@@ -67,7 +68,7 @@ RS 142.312
 
 142.311.23
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 chi elettronici che potrebbero turbare la quiete altrui, bevande alcoliche, stupefacenti
 o generi alimentari e a metterli al sicuro. Le armi vietate e gli stupefacenti sono
@@ -75,7 +76,7 @@ immediatamente consegnati alla polizia.
 2 La perquisizione di richiedenti l’asilo e di persone bisognose di protezione può
 
 essere effettuata soltanto da una persona dello stesso sesso.
-3 L’Ufficio federale della migrazione (UFM) versa i documenti di viaggio e di
+3 La Segreteria di Stato della migrazione (SEM)6 versa i documenti di viaggio e di
 
 legittimazione agli atti.
 4 Gli oggetti ritirati sono restituiti al momento di lasciare l’alloggio della Confedera-
@@ -107,7 +108,7 @@ Lavori domestici
 
 Su ordine del personale addetto all’assistenza, i richiedenti l’asilo e le persone
 bisognose di protezione sono tenuti a collaborare ai lavori domestici.
-Art. 6a6
+Art. 6a7
 
 Programmi d’occupazione
 
@@ -123,19 +124,25 @@ di Zurigo-Kloten non sono offerti programmi d’occupazione.
 3 I programmi d’occupazione devono rispondere a un interesse generale locale o
 
 regionale del Cantone o del Comune, oppure favorire una migliore convivenza con
-la popolazione residente. Essi non devono entrare in concorrenza con il settore
-privato.
 6
+
+7
 
 2
 
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O del DFGP del 28 ago. 2013, in vigore dal 1° ott. 2013 al
-28 set. 2015 (RU 2013 3071).
+28 set. 2015 (RU 2013 3071) e prorogato sino al 28 set. 2019 (vedi art. 18 cpv. 2).
 
-Gestione degli alloggi della Confederazione nel settore dell’asilo
+Gestione degli alloggi della Confederazione nel settore dell’asilo.
+O del DFGP
 
 142.311.23
 
+la popolazione residente. Essi non devono entrare in concorrenza con il settore
+privato.
 4 Il richiedente l’asilo o la persona bisognosa di protezione può beneficiare di un
 assegno di motivazione. Alle persone che soggiornano in un centro speciale,
 l’assegno di motivazione è corrisposto esclusivamente sotto forma di prestazioni in
@@ -144,14 +151,14 @@ natura.
 
 un programma d’occupazione non deve ostacolare l’espletamento delle necessarie
 fasi procedurali.
-6 L’UFM può versare sussidi per lo svolgimento di programmi d’occupazione entro i
+6 La SEM può versare sussidi per lo svolgimento di programmi d’occupazione entro
 
-limiti dell’importo annuo massimo previsto a tale scopo e fissato nel preventivo.
-Art. 6b7
+i limiti dell’importo annuo massimo previsto a tale scopo e fissato nel preventivo.
+Art. 6b8
 
 Convenzione per un programma d’occupazione
 
-1 L’UFM stipula con il Cantone d’ubicazione, il Comune d’ubicazione o un terzo
+1 La SEM stipula con il Cantone d’ubicazione, il Comune d’ubicazione o un terzo
 
 incaricato una convenzione di prestazioni dal contenuto seguente:
 a.
@@ -174,7 +181,7 @@ importo dell’eventuale assegno di motivazione, per giorno o ora e partecipante
 2 L’impresa chiamata ad assicurare l’esercizio di un centro di registrazione, di un
 
 centro speciale, di un centro della Confederazione gestito nelle fasi di test o di un
-centro esterno è responsabile dell’attuazione dei programmi d’occupazione convenuti con l’UFM. Essa opera sotto la direzione dell’UFM.
+centro esterno è responsabile dell’attuazione dei programmi d’occupazione convenuti con la SEM. Essa opera sotto la direzione della SEM.
 Art. 7
 
 Contatti
@@ -190,18 +197,18 @@ giuridica e patrocinatori con i loro indirizzi.
 postali per richiedenti l’asilo e persone bisognose di protezione sono recapitati ai
 destinatari.
 
-7
+8
 
 Introdotto dal n. I dell’O del DFGP del 28 ago. 2013, in vigore dal 1° ott. 2013 al
-28 set. 2015 (RU 2013 3071).
+28 set. 2015 (RU 2013 3071) e prorogato sino al 28 set. 2019 (vedi art. 18 cpv. 2).
 
 3
 
 142.311.23
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
-Sezione 2: Centri di registrazione, centri speciali e centri esterni8
+Sezione 2: Centri di registrazione, centri speciali e centri esterni9
 Art. 8
 
 Orario d’apertura
@@ -234,9 +241,9 @@ Visite
 previo consenso del personale. Condizione per il consenso è che il visitatore possa
 rendere verosimile l’esistenza di un legame con determinati richiedenti l’asilo o
 persone bisognose di protezione.
-2 L’orario delle visite è dalle 14.00 alle 16.30 di ogni giorno. L’UFM può modificare
+2 L’orario delle visite è dalle 14.00 alle 16.30 di ogni giorno. La SEM può modifica-
 
-per ragioni organizzative l’orario delle visite.
+re per ragioni organizzative l’orario delle visite.
 3 I visitatori devono annunciarsi in portineria al momento dell’entrata e dell’uscita e
 
 presentare un documento di legittimazione. Il personale addetto alla sicurezza può
@@ -255,28 +262,29 @@ d’uscita scritto.
 2 Il permesso autorizza i richiedenti l’asilo e le persone bisognose di protezione a
 
 lasciare i centri di registrazione e i centri esterni di norma come segue:
+a.
 
-8
+9
 
 4
 
-a.
-
 da lunedì a venerdì dalle 09.00 alle 17.00;
+
+Nuovo testo giusta il n. I dell’O del DFGP del 28 ago. 2013, in vigore dal 1° ott. 2013 al
+28 set. 2015 (RU 2013 3071) e prorogato sino al 28 set. 2019 (vedi art. 18 cpv. 2).
+
+Gestione degli alloggi della Confederazione nel settore dell’asilo.
+O del DFGP
 
 b.
 
-la fine settimana, di norma, da venerdì dalle 09.00 a domenica alle 19.00.
-
-Nuovo testo giusta il n. I dell’O del DFGP del 28 ago. 2013, in vigore dal 1° ott. 2013 al
-28 set. 2015 (RU 2013 3071).
-
-Gestione degli alloggi della Confederazione nel settore dell’asilo
-
 142.311.23
 
+la fine settimana, di norma, da venerdì dalle 09.00 a domenica alle 19.00.
+
 2bis Il richiedente l’asilo o la persona bisognosa di protezione che alloggia presso un
-centro speciale può, previo permesso d’uscita, lasciare il centro da lunedì a domenica dalle 09.00 alle 17.00.9
+
+centro speciale può, previo permesso d’uscita, lasciare il centro da lunedì a domenica dalle 09.00 alle 17.00.10
 3 Le disposizioni concernenti la fine settimana valgono anche per i giorni festivi
 
 riconosciuti a partire dalle 09.00 della vigilia.
@@ -322,16 +330,16 @@ possono essere esclusi dai centri di registrazione e dai centri esterni al massi
 
 decisione.
 
-9
+10
 
 Introdotto dal n. I dell’O del DFGP del 28 ago. 2013, in vigore dal 1° ott. 2013 al
-28 set. 2015 (RU 2013 3071).
+28 set. 2015 (RU 2013 3071) e prorogato sino al 28 set. 2019 (vedi art. 18 cpv. 2).
 
 5
 
 142.311.23
 
-Cittadinanza. Domicilio. Dimora
+Migrazione
 
 Sezione 3:
 Alloggi presso gli aeroporti internazionali di Ginevra-Cointrin e
@@ -370,16 +378,28 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFGP del 14 marzo 200110 sulla gestione dei centri di registrazione
+L’ordinanza del DFGP del 14 marzo 200111 sulla gestione dei centri di registrazione
 è abrogata.
 Art. 18
 
-Entrata in vigore
+Entrata in vigore e durata di validità12
 
-La presente ordinanza entra in vigore il 1° gennaio 2008.
+1 La presente ordinanza entra in vigore il 1° gennaio 2008.
+2 La durata di validità dei seguenti articoli, limitata al 28 settembre 201513 secondo
 
-10
+il diritto anteriore, è prorogata sino al 28 settembre 2019: articoli 1, 6a, 6b e 11
+capoverso 2bis.14
+
+11
+12
+13
+14
 
 6
 
 [RU 2001 891, 2004 1655, 2006 5609]
+Nuovo testo giusta il n. I dell’O del DFGP del 20 mag. 2015, in vigore dal 29 set. 2015
+(RU 2015 2051).
+RU 2013 3071
+Introdotto dal n. I dell’O del DFGP del 20 mag. 2015, in vigore dal 29 set. 2015
+(RU 2015 2051).
