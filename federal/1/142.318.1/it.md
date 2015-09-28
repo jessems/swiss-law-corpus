@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Ordinanza del 4 settembre 2013 sullo svolgimento di fasi di test relative alle misure di accelerazione nel settore dell'asilo (Ordinanza sulle fasi di test, OTest)"
 short: "OTest"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150701-it-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150929-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di accelerazione nel settore dell’asilo
 142.318.1
 
 (Ordinanza sulle fasi di test, OTest)
-del 4 settembre 2013 (Stato 1° luglio 2015)
+del 4 settembre 2013 (Stato 29 settembre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 112b capoverso 2 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -866,7 +866,9 @@ tembre 2015.
 2 La modifica del 13 dicembre 2013 entra in vigore il 1° febbraio 2014 e ha effetto
 
 fino al 28 settembre 2015.27
+3 La durata di validità della presente ordinanza è prorogata fino al 28 settembre
 
+2019.28
 22
 
 23
@@ -875,6 +877,7 @@ fino al 28 settembre 2015.27
 25
 26
 27
+28
 
 Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
 seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
@@ -886,6 +889,7 @@ seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1
 RS 142.20
 RS 142.281
 Introdotto dal n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5363).
+Introdotto dal n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2055).
 
 13
 
