@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Loi du 26 juin 1998 sur l'asile (LAsi)"
 short: "LAsi"
 lang: "fr"
-version: "2015-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150720-fr-pdf-a.pdf"
+version: "2015-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’asile
 142.31
 
 (LAsi)
-du 26 juin 1998 (Etat le 20 juillet 2015)
+du 26 juin 1998 (Etat le 29 septembre 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,2
@@ -134,8 +134,9 @@ administrative9 (loi fédérale sur la procédure administrative), par la loi du
 
 RS 0.142.30
 Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
-vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
 RS 0.142.30
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
@@ -345,10 +346,7 @@ bal. Le requérant en reçoit un extrait.
 la frontière ou au poste de contrôle d’un aéroport suisse (art. 21 à 23) les décisions
 signées qui leur ont été transmises par télécopie. Le requérant en confirme la réception par écrit; à défaut, l’autorité compétente enregistre la réception. L’art. 11, al. 3,
 de la loi fédérale sur la procédure administrative23 n’est pas applicable. La notification est communiquée au mandataire.
-4 Dans d’autres cas urgents, le SEM peut habiliter soit une autorité cantonale, soit
 
-une mission diplomatique suisse ou un poste consulaire à l’étranger (représentation
-suisse) à notifier des décisions signées qui leur ont été transmises par télécopie.
 21
 22
 
@@ -358,8 +356,10 @@ Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv.
 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Introduit par le ch. 4 de l’annexe à la LF du 17 juin 2005 sur le TAF (RO 2006 2197
 1069; FF 2001 4000). Abrogé par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la
-LF sur l’asile), avec effet au 29 sept. 2012 jusqu’au 28 sept. 2015. Voir aussi la disp.
-trans. de cette mod. à la fin du texte.
+LF sur l’asile), avec effet du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359;
+FF 2010 4035, 2011 6735) et prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept.
+2014 (RO 2015 2047; FF 2014 2013). Voir aussi la disp. trans. de la mod. du
+28 sept. 2012 à la fin du texte.
 RS 172.021
 
 5
@@ -368,6 +368,10 @@ RS 172.021
 
 Migration
 
+4 Dans d’autres cas urgents, le SEM peut habiliter soit une autorité cantonale, soit
+
+une mission diplomatique suisse ou un poste consulaire à l’étranger (représentation
+suisse) à notifier des décisions signées qui leur ont été transmises par télécopie.
 5 Le SEM peut notifier au requérant représenté une décision de non-entrée en ma-
 
 tière au sens de l’art. 31a, al. 1, let. b. La notification est immédiatement communiquée au mandataire.24
@@ -616,7 +620,6 @@ d’entrée illégale, ou encore en Suisse, à un centre d’enregistrement et d
 2 Le SEM examine si, en vertu des dispositions des accords d’association à Dublin,
 
 il est compétent pour mener la procédure d’asile.
-3 Les accords d’association à Dublin sont mentionnés à l’annexe 1.
 
 41
 42
@@ -624,22 +627,27 @@ il est compétent pour mener la procédure d’asile.
 43
 
 44
+
 45
 
 46
 
 Voir aussi la disp. trans. de la mod. du 28 sept. 2012 à la fin du texte.
 Nouvelle teneur selon ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile),
-en vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+en vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735)
+et prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
 Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
-vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
 Abrogé par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), avec
-effet au 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735).
-Abrogé par le ch. I et III de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile),
-avec effet au 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011
-6735). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+effet du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
+Abrogé par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), avec
+effet du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013). Voir aussi la disp. trans. de la mod. du 28 sept. 2012 à la fin du texte.
 Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 13 juin 2008 (Compléments apportés dans le cadre de la mise en œuvre des accords d’association à Schengen et à Dublin),
 en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
 
@@ -648,6 +656,8 @@ en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 744
 142.31
 
 Migration
+
+3 Les accords d’association à Dublin sont mentionnés à l’annexe 1.
 
 Art. 2247
 
@@ -683,7 +693,6 @@ vues à l’al. 1 et des vérifications de l’al. 1bis, que les conditions d’
 d’entrée énoncées à l’al. 1ter sont remplies, l’entrée est provisoirement refusée.53
 2bis Afin d’éviter des cas de rigueur, le Conseil fédéral peut décider dans quels autres
 cas il autorise l’entrée en Suisse.54
-
 47
 48
 
@@ -818,7 +827,6 @@ dure au plus trois semaines.64
 rant; en règle générale, il relève ses empreintes digitales et le photographie. Il peut
 aussi saisir d’autres données biométriques le concernant, établir une expertise visant
 à déterminer son âge (art. 17, al. 3bis), vérifier les moyens de preuve, les documents
-de voyage ainsi que les papiers d’identité et effectuer des recherches concernant la
 59
 60
 61
@@ -837,11 +845,13 @@ Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév.
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
 Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
-vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
 Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
-vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
 
@@ -849,6 +859,7 @@ Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév.
 
 Asile. L
 
+de voyage ainsi que les papiers d’identité et effectuer des recherches concernant la
 provenance et l’identité du requérant. Il peut, dans le cadre d’une audition, interroger
 le requérant sur son identité, sur l’itinéraire emprunté et, sommairement, sur les
 motifs qui l’ont poussé à quitter son pays.65
@@ -901,8 +912,9 @@ Introduit par le ch. I de la LF du 16 déc. 2005 (RO 2006 4745, 2007 5573;
 FF 2002 6359). Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis
 le 1er fév. 2014 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
 Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
-vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
 Nouvelle expression selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le
 1er fév. 2014 (RO 2013 4375 5357; FF 2010 4035, 2011 6735). Il a été tenu compte de
 cette mod. dans tout le texte.
@@ -987,8 +999,9 @@ c.73 …74
 14
 
 Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
-vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
 Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2003 sur le programme d’allégement
 budgétaire 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1633; FF 2003 5091).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
@@ -1687,14 +1700,14 @@ Décision
 
 fédéral. Lorsqu’il s’agit de petits groupes, la décision est prise par le DFJP.
 2 Le SEM désigne les groupes de réfugiés.
-
 127
 
 Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008 (RO 2006 4745,
 2007 5573; FF 2002 6359).
 128 Abrogé par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), avec
-effet au 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735).
-Voir aussi la disp. trans. de cette mod. à la fin du texte.
+effet du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).Voir aussi la disp. trans. de la mod. du 28 sept. 2012 à la fin du texte.
 
 24
 
@@ -1908,8 +1921,9 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
 142 RS 142.20
 143 Abrogé par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), avec
-effet du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735). Voir
-aussi la disp. trans. de cette mod. à la fin du texte.
+effet du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013). Voir aussi la disp. trans. de la mod. du 28 sept. 2012 à la fin du texte.
 
 27
 
@@ -2668,13 +2682,15 @@ Abrogés par le ch. I de la LF du 16 déc. 2005, avec effet au 1er janv. 2008
 Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
-vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
 Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er janv. 2014 (RO 2013 4375,
 5357; FF 2010 4035, 2011 6735).
 Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
-vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013).
 
 142.31
 
@@ -3733,7 +3749,6 @@ interjeté.257
 déposée si elle parvient au Tribunal administratif fédéral dans les délais et que
 l’original signé lui parvient conformément aux règles prévues à l’art. 52, al. 2 et 3,
 de la loi fédérale du 20 décembre 1968 sur la procédure administrative258.259
-
 253
 
 254
@@ -3753,8 +3768,9 @@ vigueur depuis le 1er juil. 2015 (RO 2015 1841; FF 2014 2587).
 Nouvelle teneur selon les ch. I et IV 1 de la LF du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur
-l’asile), en vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359;
-FF 2010 4035, 2011 6735).
+l’asile), en vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
+2011 6735) et prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014
+(RO 2015 2047; FF 2014 2013).
 RS 142.20
 Nouvelle teneur selon le ch. I 2 de l’AF du 26 sept. 2014 (reprise du R [UE] no 604/2013
 établissant les critères et mécanismes de détermination de l’Etat membre responsable de
@@ -3822,8 +3838,9 @@ Nouvelle teneur selon le ch. I 3 de l’O de l’Ass. fed. du 20 déc. 2006 conc
 l’adaptation d’actes législatifs aux disp. de la LF sur le TF et de la LF sur le TAF, en
 vigueur depuis le 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur
-l’asile), en vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359;
-FF 2010 4035, 2011 6735).
+l’asile), en vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
+2011 6735) et prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014
+(RO 2015 2047; FF 2014 2013).
 Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
 5357; FF 2010 4035, 2011 6735).
 RS 142.20
@@ -4117,7 +4134,6 @@ Art. 112b290
 procédures lorsque celles-ci exigent qu’une phase de test ait lieu avant l’adoption
 d’une modification de loi en raison de mesures organisationnelles et techniques
 complexes.
-
 286
 287
 288
@@ -4136,9 +4152,10 @@ Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
 Introduit par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
-Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile), en
-vigueur depuis le 29 sept. 2012 jusqu’au 28 sept. 2015 (RO 2012 5359; FF 2010 4035,
-2011 6735).
+Introduit par le ch. I de la LF du 28 sept. 2012 (Mod. urgentes de la LF sur l’asile) en
+vigueur du 29 sept. 2012 au 28 sept. 2015 (RO 2012 5359; FF 2010 4035, 2011 6735) et
+prorogé au 28 sept. 2019 selon le ch. II de la LF du 26 sept. 2014 (RO 2015 2047;
+FF 2014 2013). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
 5357; FF 2010 4035, 2011 6735).
 
@@ -4444,18 +4461,6 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er octobre 1999314
 
-313
-314
-
-RO 1995 146 151
-ACF du 11 août 1999
-
-63
-
-142.31
-
-Migration
-
 Dispositions transitoires relatives à la modification du
 19 décembre 2003315
 1 Le délai de traitement des demandes d’asile déposées avant l’entrée en vigueur de
@@ -4469,9 +4474,7 @@ modification est régi par l’art. 50 de la loi fédérale sur la procédure ad
 
 modification contre des décisions de non-entrée en matière prises en vertu des art. 32
 à 34 est régi par l’art. 109 de l’ancien droit.
-4 Les art. 44a et 88, al. 1bis, s’appliquent aussi aux décisions de non-entrée en ma-
-
-tière prises en vertu des art. 32 à 34 et devenues exécutoires avant l’entrée en vigueur de la présente modification. Les cantons reçoivent un soutien en vertu de
+4 Les art. 44a et 88, al. 1bis, s’appliquent aussi aux décisions de non-entrée en matière prises en vertu des art. 32 à 34 et devenues exécutoires avant l’entrée en vigueur de la présente modification. Les cantons reçoivent un soutien en vertu de
 l’art. 88, al. 1, pendant neuf mois au maximum à compter de l’entrée en vigueur de
 la présente modification si le SEM a fourni aux cantons un soutien en matière
 d’exécution du renvoi jusqu’à l’entrée en vigueur de la présente modification.
@@ -4484,6 +4487,26 @@ sont régies par le nouveau droit.
 2 Si une raison de procéder au décompte final en vertu de l’art. 87 de la présente loi
 
 dans sa version du 26 juin 1998318 apparaît avant l’entrée en vigueur de la présente
+313
+314
+315
+316
+317
+
+RO 1995 146 151
+ACF du 11 août 1999
+RO 2004 1633; FF 2003 5091
+RS 172.021
+RO 2006 4745 2007 5573; FF 2002 6359. Al. 1 en vigueur depuis le 1er janv. 2007,
+al. 2 à 4 en vigueur depuis le 1er janv. 2008.
+318 RO 1999 2262
+
+63
+
+142.31
+
+Migration
+
 modification de loi, le décompte et la liquidation du compte seront effectués selon
 l’ancien droit.
 3 S’agissant de personnes qui exerçaient une activité lucrative avant l’entrée en
@@ -4497,22 +4520,6 @@ la saisie des valeurs patrimoniales.
 
 devenue exécutoire avant l’entrée en vigueur de la présente modification, la Confédération verse aux cantons une somme forfaitaire unique de 15 000 francs, pour
 autant qu’elles n’aient pas encore quitté le territoire suisse.
-
-315
-316
-317
-
-RO 2004 1633; FF 2003 5091
-RS 172.021
-RO 2006 4745 2007 5573; FF 2002 6359. Al. 1 en vigueur depuis le 1er janv. 2007,
-al. 2 à 4 en vigueur depuis le 1er janv. 2008.
-318 RO 1999 2262
-
-64
-
-Asile. L
-
-142.31
 
 Disposition transitoire de la modification du 28 septembre 2012319
 Les demandes d’asile qui ont été déposées à l’étranger avant l’entrée en vigueur de
@@ -4545,8 +4552,41 @@ personnes qui ont été reconnues comme réfugiés selon l’art. 51 de l’anci
 319
 320
 
+64
+
 RO 2012 5359; FF 2010 4035, 2011 6735
 RO 2013 4375 5357; FF 2010 4035, 2011 6735
+
+142.31
+
+Asile. L
+
+Dispositions transitoires relatives à la modification du
+26 septembre 2014321
+1 Au terme des phases de test, le Conseil fédéral peut continuer d’appliquer les
+
+dispositions d’exécution testées conformément à l’art. 112b, al. 2, si les procédures
+testées remplissent les conditions suivantes:
+a.
+
+elles peuvent être considérées comme appropriées sur la base d’une évaluation;
+
+b.
+
+elles sont intégrées dans un projet de loi au sens de l’art. 112b, al. 1.
+
+2 Le Conseil fédéral peut, eu égard aux résultats de l’évaluation, procéder à de
+
+légères adaptations des dispositions d’exécution testées conformément à l’art. 112b,
+al. 2.
+3 L’application des dispositions d’exécution testées cesse le jour où la modification
+
+de loi visée à l’art. 112b, al. 1, entre en vigueur, mais au plus tard le 28 septembre
+2019.
+
+321
+
+RO 2015 2047; FF 2014 2013
 
 65
 
@@ -4554,18 +4594,18 @@ RO 2013 4375 5357; FF 2010 4035, 2011 6735
 
 Migration
 
-Annexe 1321
+Annexe 1322
 (art. 21, al. 3)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-321
-
 322
+
 323
 324
 325
+326
 
 66
 
@@ -4574,7 +4614,7 @@ a.
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)322;
+Etat membre ou en Suisse (AAD)323;
 
 b.
 
@@ -4582,21 +4622,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège323;
+d’asile introduite en Suisse, en Islande ou en Norvège324;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse324;
+présentée dans un Etat membre ou en Suisse325;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentée dans un Etat
-Membre ou en Suisse325.
+Membre ou en Suisse326.
 
 Introduite par le ch. 1 de l’annexe à la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
@@ -4609,13 +4649,13 @@ RS 0.142.395.141
 Asile. L
 
 142.31
-Annexe 2326
+Annexe 2327
 
 Modification du droit en vigueur
-…327
+…328
 
-326
 327
+328
 
 Anciennement annexe.
 Les mod. peuvent être consultées au RO 1999 2262.
