@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "152.511.21"
-title: "Arrêté concernant l'évolution des traitements et l'allocation de renchérissement des titulaires de fonctions publiques ainsi que des membres de la magistrature de l'ordre judiciaire pour l'année 2015"
+title: "Arrêté concernant l'évolution des traitements et l'allocation de renchérissement des titulaires de fonctions publiques ainsi que des membres de la magistrature de l'ordre judiciaire pour l'année 2019"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/64574/fr"
+version: "2015-09-30"
+source: "https://www.lexfind.ch/tolv/64576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12399"
 format: "pdf"
 ---
@@ -21,8 +21,7 @@ ainsi que des membres de la magistrature de l'ordre
 judiciaire pour l'année 2015
 
 Etat au
-er
-1 janvier 2015
+30 septembre 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu les articles 53 et 56 de la loi sur le statut de la fonction publique (LSt), du 28
@@ -43,16 +42,17 @@ sécurité et de la culture, et de la conseillère d'Etat, cheffe du Départemen
 l'éducation et de la famille,
 arrête:
 
-Article premier 1L'augmentation annuelle automatique de traitement à
+Article premier3) 1L'augmentation annuelle automatique de traitement à
 laquelle ont droit en 2015, s'ils n'ont pas déjà atteint le maximum de leur classe
 de traitement, les fonctionnaires au sens de l'article 6 du règlement concernant
-les traitements de la fonction publique (RTFP), du 9 mars 20053), et les
+les traitements de la fonction publique (RTFP), du 9 mars 20054), et les
 membres de la magistrature de l'ordre judiciaire est de 0,5%.
 2
 
-En cas de nomination d'un fonctionnaire, son traitement est augmenté en
-principe de 1% si la période probatoire a duré plus de 12 mois, et de 0,5%
-dans les autres cas.
+En cas de nomination d'un fonctionnaire, son traitement est augmenté de
+0.5% pour chaque échéance d'augmentation ordinaire écoulée durant la
+période d'engagement provisoire (à l'exclusion des six premiers mois)
+précédant la nomination.
 3
 
 Il n'est attribué aucun échelon, ou autre mode d'augmentation automatique ou
@@ -62,7 +62,6 @@ complémentaire du traitement.
 La somme des rétributions spéciales que le Conseil d'Etat peut accorder
 individuellement ou collectivement (art. 40 RTFP) est fixée à 0,1% de la masse
 salariale brute concernée au 1er janvier 2015.
-
 o
 
 FO 2014 N 51
@@ -71,6 +70,8 @@ RSN 152.510
 2)
 RSN 162.7
 3)
+Teneur selon A du 16 septembre 2015 (FO 2015 N° 37) avec effet au 30 septembre 2015
+4)
 RSN 152.511.10
 
 1
