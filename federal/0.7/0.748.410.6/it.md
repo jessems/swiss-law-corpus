@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protocollo di Montreal n. 4 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929, emendata dal Protocollo fatto all'Aja il 28 settembre 1955"
 lang: "it"
-version: "2011-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20111115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20111115-it-pdf-a.pdf"
+version: "2015-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20150930/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20150930-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 giugno 19872
 Ratificato con strumenti depositati dalla Svizzera il 9 dicembre 1987
 Entrato in vigore per la Svizzera il 14 giugno 1998
 
-(Stato 15 novembre 2011)
+(Stato 30 settembre 2015)
 
 I Governi sottoscritti,
 considerando che è auspicabile emendare la Convenzione per l’unificazione di
@@ -30,7 +30,7 @@ alcune norme relative al trasporto aereo internazionale firmata a Varsavia il
 12 ottobre 19293, emendata dal Protocollo fatto all’Aja il 28 settembre 19554,
 hanno convenuto quanto segue:
 
-Capitolo I
+Capitolo I:
 Emendamenti alla Convenzione
 Art. I
 La Convenzione modificata dalle disposizioni del presente capitolo è la Convenzione di Varsavia emendata all’Aja nel 1955.
@@ -45,8 +45,7 @@ comma 2, non si applicano al trasporto delle spedizioni postali.»
 
 RU 2003 172; FF 1986 III 634
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta
+Dal testo originale francese.
 2
 RU 2003 171
 3
@@ -389,7 +388,7 @@ Le disposizioni degli articoli 3, 4, 5, 6, 7 e 8 relativi ai titoli di trasporto
 applicabili al trasporto effettuato in circostanze straordinarie al di fuori di ogni
 normale operazione di utilizzazione di spazio aereo.»
 
-Capitolo II
+Capitolo II:
 Campo di applicazione della Convenzione emendata
 Art. XIV
 La Convenzione di Varsavia emendata all’Aja nel 1955 nonché dal presente Protocollo si applica al trasporto internazionale definito all’articolo I della Convenzione
@@ -397,7 +396,7 @@ sia che i punti di partenza e di destinazione siano situati sul territorio di du
 parti del presente Protocollo, sia sul territorio di un solo Stato parte del presente
 Protocollo ove sia previsto uno scalo sul territorio di un altro Stato.
 
-Capitolo III
+Capitolo III:
 Disposizioni protocollari
 Art. XV
 Fra le Parti del presente Protocollo, la Convenzione di Varsavia emendata all’Aja
@@ -544,7 +543,7 @@ Prot. di Montreal n. 4
 
 0.748.410.6
 
-Campo d'applicazione il 15 novembre 20118
+Campo d’applicazione il 30 settembre 20158
 Stati partecipanti
 
 Ratifica
@@ -588,6 +587,7 @@ Libano
 Lussemburgo
 Macedonia
 Malaysia
+Maurizio
 
 14 marzo
 13 gennaio
@@ -625,6 +625,7 @@ Malaysia
 25 settembre
 1° settembre
 18 gennaio
+14 giugno
 
 8
 
@@ -666,6 +667,7 @@ Entrata in vigore
 2008 A
 1994 S
 2008 A
+1998 A
 
 14 giugno
 14 giugno
@@ -703,6 +705,7 @@ Entrata in vigore
 24 dicembre
 14 giugno
 17 aprile
+12 settembre
 
 1998
 1998
@@ -740,8 +743,9 @@ Entrata in vigore
 2008
 1998
 2008
+1998
 
-RU 2003 184, 2007 4455 e 2012 393.
+RU 2003 184, 2007 445, 2012 393 e 2015 3845.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -758,8 +762,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Maurizio
-14 giugno
 Montenegro
 1° aprile
 Nauru
@@ -806,8 +808,9 @@ Isola di Man
 5 luglio
 Isole Caimane
 5 luglio
-Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
-del Sud)
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
 5 luglio
 Isole Turche e Caicos
 5 luglio
@@ -817,13 +820,16 @@ Jersey
 5 luglio
 Montserrat
 5 luglio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+Sant’Elena e dipendenze
+(Ascension e Tristan da Cunha)
 5 luglio
 Terra antartica britannica
 5 luglio
-Territorio britannico dell'Oceano
+Territorio britannico dell’Oceano
 Indiano
 5 luglio
+Seicelle
+28 febbraio
 Serbia
 18 luglio
 Singapore
@@ -841,7 +847,6 @@ Svezia
 
 Entrata in vigore
 
-1998 A
 2008 S
 1998 A
 1998 A
@@ -853,7 +858,6 @@ Entrata in vigore
 1983
 1983
 
-12 settembre
 3 giugno
 12 settembre
 12 settembre
@@ -865,7 +869,6 @@ Entrata in vigore
 14 giugno
 14 giugno
 
-1998
 2006
 1998
 1998
@@ -947,6 +950,7 @@ Entrata in vigore
 1998
 
 1984
+2012 A
 2001 S
 1998 A
 1998 S
@@ -955,6 +959,7 @@ Entrata in vigore
 1988
 
 14 giugno
+28 maggio
 14 giugno
 12 settembre
 14 giugno
@@ -963,6 +968,7 @@ Entrata in vigore
 14 giugno
 
 1998
+2012
 1998
 1998
 1998
@@ -992,8 +998,6 @@ Uzbekistan
 30 giugno
 14 giugno
 
-*
-
 0.748.410.6
 
 Entrata in vigore
@@ -1016,7 +1020,7 @@ Entrata in vigore
 1998
 1998
 
-Riserve e dichiarazioni, vedi qui appresso.
+* Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
 Canada
@@ -1025,8 +1029,12 @@ Governo del Canada dichiara che la Convenzione di Varsavia emendata dal Protocol
 di persone, merci e bagagli effettuato per le autorità militari del Governo canadese a
 bordo di aeromobili immatricolati nel Canada e la cui intera capacità è stata riservata
 da queste autorità o per conto loro.
-Svizzera
+Svizzera9
 Il Protocollo è stato ratificato con la riserva prevista nell’articolo XXI paragrafo 1 b).
+
+9
+
+Art. 1 cpv. 2 del DF del 19 giu. 1987 (RU 2003 171).
 
 15
 

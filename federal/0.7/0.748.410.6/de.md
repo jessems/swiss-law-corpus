@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protokoll von Montreal Nr. 4 vom 25. September 1975 zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr in der Fassung des Haager Protokolls vom 28. September 1955"
 lang: "de"
-version: "2011-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20111115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20111115-de-pdf-a.pdf"
+version: "2015-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20150930/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20150930-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19872
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Dezember 1987
 In Kraft getreten für die Schweiz am 14. Juni 1998
 
-(Stand am 15. November 2011)
+(Stand am 30. September 2015)
 
 Die Unterzeichnerregierungen,
 in der Erwägung, dass es wünschenswert ist, das am 12. Oktober 19293 in Warschau
@@ -44,8 +44,7 @@ Artikel 2 Absatz 2 des Abkommens wird durch folgende Absätze 2 und 3 ersetzt:
 
 AS 2003 172; BBl 1986 III 804
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 2003 171
 3
@@ -517,7 +516,7 @@ der Wortlaut in französischer Sprache, in der auch das Warschauer Abkommen vom
 Vereinheitlichung von Regeln über die Beförderung
 im internationalen Luftverkehr. Prot. von Montreal Nr. 4
 
-Geltungsbereich am 15. November 20118
+Geltungsbereich am 30. September 20158
 Vertragsstaaten
 
 Ratifikation
@@ -703,8 +702,9 @@ Nauru
 
 8
 
-AS 2003 184, 2007 4455 und 2012 393. Eine aktualisierte Fassung des Geltungsbereichs
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2003 184, 2007 4455, 2012 393 und 2015 3845. Eine aktualisierte Fassung des
+Geltungsbereichs findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 13
 
@@ -720,8 +720,7 @@ Nachfolgeerklärung
 (N)
 
 Neuseeland
-1. Januar
-1000
+3. Dezember 1999
 Tokelau
 3. Dezember 1999 B
 Niederlande
@@ -758,6 +757,9 @@ Schweiz*
 Serbien
 18. Juli
 2001
+Seychellen
+28. Februar
+2012 B
 Singapur
 14. Juni
 1998 B
@@ -805,7 +807,8 @@ Britisches Territorium im Indischen Ozean
 5. Juli
 1984
 Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
+Gebiete (Südgeorgien und
+Südliche Sandwich-Inseln)
 5. Juli
 1984
 Gibraltar
@@ -831,10 +834,10 @@ Montserrat
 
 Inkrafttreten
 
-1. Januar
+2. März
 2. März
 
-1000
+2000
 2000
 
 14. Juni
@@ -859,6 +862,8 @@ Inkrafttreten
 1998
 14. Juni
 1998
+28. Mai
+2012
 12. September 1998
 14. Juni
 1998
