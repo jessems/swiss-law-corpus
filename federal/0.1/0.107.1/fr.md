@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2014-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20140521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20140521-fr-pdf-a.pdf"
+version: "2015-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20150930/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20150930-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 21 mai 2014)
+(Etat le 30 septembre 2015)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -269,7 +269,7 @@ tous les Etats qui ont signé la Convention.
 
 Implication d’enfants dans les conflits armés. Prot. facultatif
 
-Champ d’application le 21 mai 20146
+Champ d’application le 30 septembre 20156
 Etats parties
 
 Ratification
@@ -285,12 +285,12 @@ Allemagne* **
 Andorre*
 Angola*
 Arabie Saoudite*
-Malawi*
 Argentine*
 Arménie*
 Australie*
 Autriche*
 Azerbaïdjan*
+Bahamas*
 Bahreïn*
 Bangladesh*
 Bélarus*
@@ -323,12 +323,12 @@ Chypre* **
 30 avril
 11 octobre
 10 juin
-21 septembre
 10 septembre
 30 septembre
 26 septembre
 1er février
 3 juillet
+28 septembre
 21 septembre
 6 septembre
 25 janvier
@@ -365,12 +365,12 @@ Entrée en vigueur
 2001
 2007 A
 2011 A
-2010
 2002
 2005
 2006
 2002
 2002
+2015 A
 2004 A
 2000
 2006 A
@@ -403,12 +403,12 @@ Entrée en vigueur
 12 février
 11 novembre
 10 juillet
-21 octobre
 10 octobre
 30 octobre
 26 octobre
 12 février
 3 août
+28 octobre
 21 octobre
 12 février
 25 février
@@ -441,12 +441,12 @@ Entrée en vigueur
 2002
 2007
 2011
-2010
 2002
 2005
 2006
 2002
 2002
+2015
 2004
 2002
 2006
@@ -472,7 +472,7 @@ Entrée en vigueur
 2010
 
 RO 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 6031, 2014 1313.
+2009 1291, 2010 4523, 2012 405 6031, 2014 1313, 2015 4197.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -514,9 +514,11 @@ Finlande* **
 France*
 Gabon*
 Géorgie*
+Ghana*
 Grèce*
 Grenade*
 Guatemala*
+Guinée-Bissau*
 Guyana*
 Honduras*
 Hongrie* **
@@ -530,8 +532,6 @@ Italie*
 Jamaïque*
 Japon*
 Jordanie*
-Kazakhstan*
-Kenya*
 
 25 mai
 24 septembre
@@ -558,9 +558,11 @@ Kenya*
 5 février
 21 septembre
 3 août
+9 décembre
 22 octobre
 6 février
 9 mai
+24 septembre
 11 août
 14 août
 24 février
@@ -574,8 +576,6 @@ Kenya*
 9 mai
 2 août
 23 mai
-10 avril
-28 janvier
 
 8
 
@@ -606,9 +606,11 @@ Entrée en vigueur
 2003
 2010
 2010 A
+2014
 2003
 2012 A
 2002
+2014
 2010 A
 2002 A
 2010
@@ -622,8 +624,6 @@ Entrée en vigueur
 2002
 2004
 2007
-2003
-2002
 
 25 juin
 24 octobre
@@ -650,9 +650,11 @@ Entrée en vigueur
 5 mars
 21 octobre
 3 septembre
+9 janvier
 22 novembre
 6 mars
 9 juin
+24 octobre
 11 septembre
 14 septembre
 24 mars
@@ -666,8 +668,6 @@ Entrée en vigueur
 9 juin
 2 septembre
 23 juin
-10 mai
-12 février
 
 2005
 2010
@@ -694,9 +694,11 @@ Entrée en vigueur
 2003
 2010
 2010
+2015
 2003
 2012
 2002
+2014
 2010
 2002
 2010
@@ -710,8 +712,6 @@ Entrée en vigueur
 2002
 2004
 2007
-2003
-2002
 
 0.107.1
 
@@ -724,7 +724,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kazakhstan*
+Kenya*
 Kirghizistan*
+Kiribati*
 Koweït*
 Laos*
 Lesotho*
@@ -736,6 +739,7 @@ Luxembourg*
 Macédoine*
 Madagascar*
 Malaisie*
+Malawi*
 Maldives*
 Mali*
 Malte*
@@ -763,12 +767,11 @@ Paraguay*
 Pays-Bas*
 Pérou*
 Philippines*
-Pologne* **
-Portugal*
-Qatar*
-République tchèque*
 
+10 avril
+28 janvier
 13 août
+16 septembre
 26 août
 20 septembre
 24 septembre
@@ -780,6 +783,7 @@ République tchèque*
 12 janvier
 22 septembre
 12 avril
+21 septembre
 29 décembre
 16 mai
 9 mai
@@ -807,14 +811,13 @@ République tchèque*
 24 septembre
 8 mai
 26 août
-7 avril
-19 août
-25 juillet
-30 novembre
 
 Entrée en vigueur
 
+2003
+2002
 2003 A
+2015 A
 2004 A
 2006 A
 2003
@@ -826,6 +829,7 @@ Entrée en vigueur
 2004
 2004
 2012 A
+2010
 2004
 2002
 2002
@@ -853,12 +857,11 @@ Entrée en vigueur
 2009
 2002
 2003
-2005
-2003
-2002 A
-2001
 
+10 mai
+12 février
 13 septembre
+16 octobre
 26 septembre
 20 octobre
 24 octobre
@@ -870,6 +873,7 @@ Entrée en vigueur
 12 février
 22 octobre
 12 mai
+21 octobre
 29 janvier
 16 juin
 9 juin
@@ -897,12 +901,11 @@ Entrée en vigueur
 24 octobre
 8 juin
 26 septembre
-7 mai
-19 septembre
-25 août
-12 février
 
 2003
+2002
+2003
+2015
 2004
 2006
 2003
@@ -914,6 +917,7 @@ Entrée en vigueur
 2004
 2004
 2012
+2010
 2005
 2002
 2002
@@ -941,10 +945,6 @@ Entrée en vigueur
 2009
 2002
 2003
-2005
-2003
-2002
-2002
 
 9
 
@@ -959,6 +959,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pologne* **
+Portugal*
+Qatar*
+République dominicaine*
+République tchèque*
 Roumanie*
 Royaume-Uni* **
 Jersey
@@ -998,6 +1003,11 @@ Vietnam*
 Yémen*
 Zimbabwe*
 
+7 avril
+19 août
+25 juillet
+14 octobre
+30 novembre
 10 novembre
 24 juin
 29 avril
@@ -1037,13 +1047,15 @@ Zimbabwe*
 2 mars
 22 mai
 
-*
-**
-
 10
 
 Entrée en vigueur
 
+2005
+2003
+2002 A
+2014
+2001
 2001
 2003
 2014
@@ -1083,6 +1095,11 @@ Entrée en vigueur
 2007 A
 2013 A
 
+7 mai
+19 septembre
+25 août
+14 novembre
+12 février
 12 février
 24 juillet
 29 avril
@@ -1122,6 +1139,11 @@ Entrée en vigueur
 2 avril
 22 juin
 
+2005
+2003
+2002
+2014
+2002
 2002
 2003
 2014
@@ -1161,21 +1183,11 @@ Entrée en vigueur
 2007
 2013
 
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
-site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-
 0.107.1
 
 Implication d’enfants dans les conflits armés. Prot. facultatif
 
 Etats parties
-
-a
-b
 
 Ratification
 Adhésion (A)
@@ -1184,9 +1196,14 @@ succession (S)
 
 Entrée en vigueur
 
-Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
+site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
 Communauté française, la Communauté flamande et la Communauté germanophone.
-La présente acceptation ne s’appliquera aux Tokélaou que lorsque le Gouvernement
+b La présente acceptation ne s’appliquera aux Tokélaou que lorsque le Gouvernement
 néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire.
 
 Réserves et déclarations
