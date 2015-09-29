@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati"
 lang: "it"
-version: "2014-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20140521/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20140521-it-pdf-a.pdf"
+version: "2015-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20150930/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20150930-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 12 giugno 20022
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002
 Entrato in vigore per la Svizzera il 26 luglio 2002
 
-(Stato 21 maggio 2014)
+(Stato 30 settembre 2015)
 
 Gli Stati parte al presente Protocollo,
 incoraggiati dal grande sostegno raccolto dalla Convenzione sui diritti del fanciullo3,
@@ -47,8 +47,7 @@ della legislazione applicabile,
 
 RU 2002 3579; FF 2001 5595
 1
-Il testo originale francese é pubblicato, sotto lo stesso numero, nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 12 giu. 2002 (RU 2002 3578).
 3
@@ -272,7 +271,7 @@ gli Stati che hanno firmato la Convenzione.
 
 Partecipazione di fanciulli a conflitti armati. Prot. facoltativo
 
-Campo d’applicazione il 21 maggio 20147
+Campo d’applicazione il 30 settembre 20157
 Stati partecipanti
 
 Ratifica
@@ -290,6 +289,7 @@ Armenia*
 Australia*
 Austria*
 Azerbaigian*
+Bahama*
 Bahrein*
 Bangladesh*
 Belarus*
@@ -314,7 +314,6 @@ Cile*
 Cina*
 Hong Kong
 Macao
-Cipro* **
 
 24 settembre
 9 dicembre
@@ -327,6 +326,7 @@ Cipro* **
 26 settembre
 1° febbraio
 3 luglio
+28 settembre
 21 settembre
 6 settembre
 25 gennaio
@@ -351,7 +351,6 @@ Cipro* **
 20 febbraio
 20 febbraio
 20 febbraio
-2 luglio
 
 7
 
@@ -368,6 +367,7 @@ Entrata in vigore
 2006
 2002
 2002
+2015 A
 2004 A
 2000
 2006 A
@@ -392,7 +392,6 @@ Entrata in vigore
 2008
 2008
 2008
-2010
 
 24 ottobre
 9 gennaio
@@ -405,6 +404,7 @@ Entrata in vigore
 26 ottobre
 12 febbraio
 3 agosto
+28 ottobre
 21 ottobre
 12 febbraio
 25 febbraio
@@ -429,7 +429,6 @@ Entrata in vigore
 20 marzo
 20 marzo
 20 marzo
-2 agosto
 
 2003
 2009
@@ -442,6 +441,7 @@ Entrata in vigore
 2006
 2002
 2002
+2015
 2004
 2002
 2006
@@ -466,10 +466,9 @@ Entrata in vigore
 2008
 2008
 2008
-2010
 
 RU 2002 3579, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 6031 e 2014 1313.
+2009 1291, 2010 4523, 2012 405 6031, 2014 1313 e 2015 4197.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -487,9 +486,10 @@ Successione (S)
 
 Entrata in vigore
 
+Cipro* **
 Colombia*
-Congo (Brazzaville)*
-Congo (Kinshasa)*
+Congo (Brazzaville) *
+Congo (Kinshasa) *
 Corea (Sud)*
 Costa d’Avorio*
 Costa Rica*
@@ -499,6 +499,7 @@ Danimarca*
 Groenlandia
 Isole Faeröer
 Dominica*
+Dominicana, Repubblica*
 Ecuador*
 Egitto*
 El Salvador*
@@ -511,6 +512,7 @@ Francia*
 Gabon*
 Georgia*
 Germania* **
+Ghana*
 Giamaica*
 Giappone*
 Gibuti*
@@ -518,18 +520,16 @@ Giordania*
 Grecia*
 Grenada*
 Guatemala*
+Guinea-Bissau*
 Guyana*
 Honduras*
 India*
 Indonesia*
 Iraq*
 Irlanda*
-Islanda*
-Israele*
-Italia*
-Kazakistan*
-Kenya*
 
+2 luglio
+2010
 25 maggio
 2005
 24 settembre 2010 A
@@ -549,6 +549,8 @@ Kenya*
 23 ottobre
 2004
 20 settembre 2002 A
+14 ottobre
+2014
 7 giugno
 2004
 6 febbraio
@@ -571,6 +573,7 @@ Kenya*
 3 agosto
 2010 A
 13 dicembre 2004
+9 dicembre 2014
 9 maggio
 2002
 2 agosto
@@ -585,6 +588,7 @@ Kenya*
 2012 A
 9 maggio
 2002
+24 settembre 2014
 11 agosto
 2010 A
 14 agosto
@@ -594,17 +598,8 @@ Kenya*
 24 giugno
 2008 A
 18 novembre 2002
-1° ottobre
-2001
-18 luglio
-2005
-9 maggio
-2002
-10 aprile
-2003
-28 gennaio
-2002
 
+2 agosto
 25 giugno
 24 ottobre
 12 febbraio
@@ -617,6 +612,7 @@ Kenya*
 23 novembre
 23 novembre
 20 ottobre
+14 novembre
 7 luglio
 6 marzo
 18 maggio
@@ -629,6 +625,7 @@ Kenya*
 21 ottobre
 3 settembre
 13 gennaio
+9 gennaio
 9 giugno
 2 settembre
 27 maggio
@@ -636,20 +633,17 @@ Kenya*
 22 novembre
 6 marzo
 9 giugno
+24 ottobre
 11 settembre
 14 settembre
 30 dicembre
 24 ottobre
 24 luglio
 18 dicembre
-12 febbraio
-18 agosto
-9 giugno
-10 maggio
-12 febbraio
 
 8
 
+2010
 2005
 2010
 2002
@@ -662,6 +656,7 @@ Kenya*
 2004
 2004
 2002
+2014
 2004
 2007
 2002
@@ -674,6 +669,7 @@ Kenya*
 2010
 2010
 2005
+2015
 2002
 2004
 2011
@@ -681,16 +677,12 @@ Kenya*
 2003
 2012
 2002
+2014
 2010
 2002
 2005
 2012
 2008
-2002
-2002
-2005
-2002
-2003
 2002
 
 0.107.1
@@ -703,7 +695,13 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Islanda*
+Israele*
+Italia*
+Kazakistan*
+Kenya*
 Kirghizistan*
+Kiribati*
 Kuwait*
 Laos*
 Lesotho*
@@ -738,15 +736,14 @@ Oman*
 Paesi Bassi*
 Palestina*
 Panama*
-Paraguay*
-Perù*
-Polonia* **
-Portogallo*
-Qatar*
-Regno Unito* **
-Jersey
 
+1° ottobre
+18 luglio
+9 maggio
+10 aprile
+28 gennaio
 13 agosto
+16 settembre
 26 agosto
 20 settembre
 24 settembre
@@ -781,17 +778,16 @@ Jersey
 24 settembre
 7 aprile
 8 agosto
-27 settembre
-8 maggio
-7 aprile
-19 agosto
-25 luglio
-24 giugno
-29 aprile
 
 Entrata in vigore
 
+2001
+2005
+2002
+2003
+2002
 2003 A
+2015 A
 2004 A
 2006 A
 2003
@@ -826,15 +822,14 @@ Entrata in vigore
 2009
 2014 A
 2001
-2002
-2002
-2005
-2003
-2002 A
-2003
-2014
 
+12 febbraio
+18 agosto
+9 giugno
+10 maggio
+12 febbraio
 13 settembre
+16 ottobre
 26 settembre
 20 ottobre
 24 ottobre
@@ -869,15 +864,14 @@ Entrata in vigore
 24 ottobre
 7 maggio
 12 febbraio
-27 ottobre
-8 giugno
-7 maggio
-19 settembre
-25 agosto
-24 luglio
-29 aprile
 
+2002
+2005
+2002
 2003
+2002
+2003
+2015
 2004
 2006
 2003
@@ -912,13 +906,6 @@ Entrata in vigore
 2009
 2014
 2002
-2002
-2002
-2005
-2003
-2002
-2003
-2014
 
 9
 
@@ -932,6 +919,13 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Paraguay*
+Perù*
+Polonia* **
+Portogallo*
+Qatar*
+Regno Unito* **
+Jersey
 Romania*
 Ruanda*
 Russia*
@@ -966,12 +960,14 @@ Turkmenistan*
 Ucraina*
 Uganda*
 Ungheria* **
-Uruguay*
-Uzbekistan*
-Vanuatu*
-Venezuela*
-Vietnam*
 
+27 settembre
+8 maggio
+7 aprile
+19 agosto
+25 luglio
+24 giugno
+29 aprile
 10 novembre
 23 aprile
 24 settembre
@@ -1006,16 +1002,18 @@ Vietnam*
 11 luglio
 6 maggio
 24 febbraio
-9 settembre
-23 dicembre
-26 settembre
-23 settembre
-20 dicembre
 
 10
 
 Entrata in vigore
 
+2002
+2002
+2005
+2003
+2002 A
+2003
+2014
 2001
 2002 A
 2008
@@ -1050,12 +1048,14 @@ Entrata in vigore
 2005
 2002 A
 2010
-2003
-2008 A
-2007
-2003
-2001
 
+27 ottobre
+8 giugno
+7 maggio
+19 settembre
+25 agosto
+24 luglio
+29 aprile
 12 febbraio
 23 maggio
 24 ottobre
@@ -1090,12 +1090,14 @@ Entrata in vigore
 11 agosto
 6 giugno
 24 marzo
-9 ottobre
-23 gennaio
-26 ottobre
-23 ottobre
-12 febbraio
 
+2002
+2002
+2005
+2003
+2002
+2003
+2014
 2002
 2002
 2008
@@ -1130,11 +1132,6 @@ Entrata in vigore
 2005
 2002
 2010
-2003
-2009
-2007
-2003
-2002
 
 0.107.1
 
@@ -1146,41 +1143,59 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Uruguay*
+Uzbekistan*
+Vanuatu*
+Venezuela*
+Vietnam*
 Yemen*
 Zimbabwe*
 
+9 settembre
+23 dicembre
+26 settembre
+23 settembre
+20 dicembre
 2 marzo
 22 maggio
 
-*
-**
-
-a
-b
-
 Entrata in vigore
 
+2003
+2008 A
+2007
+2003
+2001
 2007 A
 2013 A
 
+9 ottobre
+23 gennaio
+26 ottobre
+23 ottobre
+12 febbraio
 2 aprile
 22 giugno
 
+2003
+2009
+2007
+2003
+2002
 2007
 2013
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve e le dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto quelle della
 Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
 dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
 Berna.
-La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese,
+a La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese,
 fiamminga e germanofona.
-La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il
-Governo neozelandese a tal proposito avrà depositato una dichiarazione presso il
-depositario.
+b La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il
+Governo neozelandese a tal proposito avrà depositato una dichiarazione presso il depositario.
 
 Riserve e dichiarazioni
 Svizzera8
@@ -1190,7 +1205,7 @@ nazionali è di 18 anni. Tale età è prevista dall’ordinamento giuridico sviz
 
 8
 
-Art. 1 cpv. 3 del DF del 12 giug. 2002 (RU 2002 3578).
+Art. 1 cpv. 3 del DF del 12 giu. 2002 (RU 2002 3578).
 
 11
 

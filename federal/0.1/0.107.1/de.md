@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2014-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20140521/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20140521-de-pdf-a.pdf"
+version: "2015-09-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20150930/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20150930-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 21. Mai 2014)
+(Stand am 30. September 2015)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -114,6 +114,7 @@ dazu anregend, dass die Gemeinschaft, insbesondere Kinder und kindliche Opfer, a
 der Verbreitung von Informations- und Aufklärungsprogrammen betreffend die
 Durchführung des Protokolls mitwirken,
 haben Folgendes vereinbart:
+
 Art. 1
 Die Vertragsstaaten treffen alle durchführbaren Massnahmen um sicherzustellen,
 dass Angehörige ihrer Streitkräfte, die das 18. Lebensjahr noch nicht vollendet
@@ -153,14 +154,14 @@ d)
 die Person vor Aufnahme in den staatlichen Militärdienst einen verlässlichen
 Altersnachweis erbringt.
 
-4. Jeder Vertragsstaat kann seine Erklärung jederzeit verschärfen, indem er eine
-entsprechende Notifikation an den Generalsekretär der Vereinten Nationen richtet,
 3
 
 0.107.1
 
 Menschenrechte und Grundfreiheiten
 
+4. Jeder Vertragsstaat kann seine Erklärung jederzeit verschärfen, indem er eine
+entsprechende Notifikation an den Generalsekretär der Vereinten Nationen richtet,
 der alle Vertragsstaaten davon in Kenntnis setzt. Die Notifikation wird mit dem Tag
 ihres Eingangs beim Generalsekretär wirksam.
 5. Die in Absatz 1 vorgesehene Verpflichtung zur Anhebung des Mindestalters gilt
@@ -286,7 +287,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 21. Mai 20148
+Geltungsbereich am 30. September 20158
 Vertragsstaaten
 
 Ratifikation
@@ -306,6 +307,7 @@ Armenien*
 Aserbaidschan*
 Äthiopien*
 Australien*
+Bahamas*
 Bahrain*
 Bangladesch*
 Belarus*
@@ -330,6 +332,7 @@ Dänemark*
 Färöer
 Grönland
 Deutschland* **
+Dominica*
 
 24. September 2003 B
 6. Februar
@@ -348,6 +351,7 @@ Deutschland* **
 14. Mai
 2014
 26. September 2006
+28. September 2015 B
 21. September 2004 B
 6. September 2000
 25. Januar
@@ -390,6 +394,7 @@ Deutschland* **
 23. Oktober
 2004
 13. Dezember 2004
+20. September 2002 B
 
 24. Oktober
 2003
@@ -412,6 +417,8 @@ Deutschland* **
 2014
 26. Oktober
 2006
+28. Oktober
+2015
 21. Oktober
 2004
 12. Februar
@@ -455,13 +462,15 @@ Deutschland* **
 23. November 2004
 13. Januar
 2005
+20. Oktober
+2002
 
 8
 
 8
 
 AS 2002 3579, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291, 2010 4523, 2012 405 6031 und 2014 1313.
+2009 1291, 2010 4523, 2012 405 6031, 2014 1313 und 2015 4197.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -477,7 +486,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Dominica*
+Dominikanische Republik*
 Dschibuti*
 Ecuador*
 El Salvador*
@@ -487,9 +496,11 @@ Finnland* **
 Frankreich*
 Gabun*
 Georgien*
+Ghana*
 Grenada*
 Griechenland*
 Guatemala*
+Guinea-Bissau*
 Guyana*
 Heiliger Stuhl*
 Honduras*
@@ -512,15 +523,15 @@ Kasachstan*
 Katar*
 Kenia*
 Kirgisistan*
+Kiribati*
 Kolumbien*
 Kongo (Brazzaville)*
 Kongo (Kinshasa)*
 Korea (Süd-)*
 Kroatien*
-Kuba*
-Kuwait*
 
-20. September 2002 B
+14. Oktober
+2014
 27. April
 2011
 7. Juni
@@ -538,12 +549,14 @@ Kuwait*
 21. September 2010
 3. August
 2010 B
+9. Dezember 2014
 6. Februar
 2012 B
 22. Oktober
 2003
 9. Mai
 2002
+24. September 2014
 11. August
 2010 B
 24. Oktober
@@ -585,19 +598,15 @@ Kuwait*
 2002
 13. August
 2003 B
+16. September 2015 B
 25. Mai
 2005
 24. September 2010 B
 11. November 2001
 24. September 2004
 1. November 2002
-9. Februar
-2007
-26. August
-2004 B
 
-20. Oktober
-2002
+14. November 2014
 27. Mai
 2011
 7. Juli
@@ -615,11 +624,15 @@ Kuwait*
 21. Oktober
 2010
 3. September 2010
+9. Januar
+2015
 6. März
 2012
 22. November 2003
 9. Juni
 2002
+24. Oktober
+2014
 11. September 2010
 12. Februar
 2002
@@ -658,6 +671,8 @@ Kuwait*
 12. Februar
 2002
 13. September 2003
+16. Oktober
+2015
 25. Juni
 2005
 24. Oktober
@@ -667,9 +682,6 @@ Kuwait*
 24. Oktober
 2004
 1. Dezember 2002
-9. März
-2007
-26. September 2004
 
 9
 
@@ -685,6 +697,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kuba*
+Kuwait*
 Laos*
 Lesotho*
 Lettland*
@@ -725,9 +739,11 @@ Philippinen*
 Polen* **
 Portugal*
 Ruanda*
-Rumänien*
-Russland*
 
+9. Februar
+2007
+26. August
+2004 B
 20. September 2006 B
 24. September 2003
 19. Dezember 2005
@@ -795,9 +811,10 @@ Russland*
 2003
 23. April
 2002 B
-10. November 2001
-24. September 2008
 
+9. März
+2007
+26. September 2004
 20. Oktober
 2006
 24. Oktober
@@ -872,10 +889,6 @@ Russland*
 19. September 2003
 23. Mai
 2002
-12. Februar
-2002
-24. Oktober
-2008
 
 10
 
@@ -891,6 +904,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Rumänien*
+Russland*
 San Marino*
 Saudi-Arabien*
 Schweden* **
@@ -932,6 +947,8 @@ Vereinigte Staaten*
 Vereinigtes Königreich* **
 Jersey
 
+10. November 2001
+24. September 2008
 26. September 2011
 10. Juni
 2011 B
@@ -999,6 +1016,10 @@ Jersey
 29. April
 2014
 
+12. Februar
+2002
+24. Oktober
+2008
 26. Oktober
 2011
 10. Juli
@@ -1097,26 +1118,18 @@ Zypern* **
 12. Februar
 2. August
 
-*
-**
-
-a
-
-b
-
 2002
 2010
 
-Vorbehalte und Erklärungen.
-Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
 gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige
 Gemeinschaft.
-Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
+b Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
 beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
 
 Vorbehalte und Erklärungen
