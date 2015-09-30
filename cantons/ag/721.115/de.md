@@ -1,20 +1,18 @@
 ---
 jurisdiction: "AG"
 number: "721.115"
-title: "Verordnung über die Führung des informatisierten Grundbuchs"
+title: "Kantonale Grundbuchverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/5308/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/5309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1418"
 format: "pdf"
 ---
 
 721.115
 
-Verordnung
-über die Führung des informatisierten Grundbuchs
-(i-GBV)
-Vom 18. März 2009 (Stand 1. Januar 2015)
+Kantonale Grundbuchverordnung * (KGBV)
+Vom 18. März 2009 (Stand 1. Oktober 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 136, 145 und 170 des Einführungsgesetzes zum Schweizerischen
@@ -26,11 +24,37 @@ beschliesst:
 Grundsatz
 1
 Der Kanton Aargau führt das Grundbuch und seine Hilfsregister mittels Informatik.
+§ 1a * Zuständigkeit Grundbuchämter
+1
+Die Grundbuchkreise werden wie folgt den Grundbuchämtern zugeteilt:
+a)
+Grundbuchamt Baden: Gemeinden der Bezirke Baden und Zurzach,
+b)
+Grundbuchamt Laufenburg: Gemeinden der Bezirke Brugg, Laufenburg und
+Rheinfelden,
+c)
+Grundbuchamt Wohlen: Gemeinden der Bezirke Bremgarten, Lenzburg und
+Muri,
+d)
+Grundbuchamt Zofingen: Gemeinden der Bezirke Aarau, Kulm und Zofingen.
 § 2
 Elektronische Einsichtnahme
 1
 Die Daten des Grundbuchs sind im Internet abrufbar, soweit es das Bundesrecht
 vorsieht. *
+
+1)
+2)
+
+SAR 210.100
+SAR 271.200
+
+* Änderungstabellen am Schluss des Erlasses
+AGS 2009 S. 126
+
+1
+
+721.115
 § 3
 Datenzugriff im Abrufverfahren
 1
@@ -40,30 +64,15 @@ Behörden gemäss Art. 28 Abs. 1 der Grundbuchverordnung (GBV) vom 23. September
 Das Departement Volkswirtschaft und Inneres ist zuständig für den Abschluss von
 Vereinbarungen über den Datenzugriff und den Entzug der Zugriffsberechtigung bei
 Missbrauch.
-
-1)
-2)
-3)
-
-SAR 210.100
-SAR 271.200
-SR 211.432.1
-
-* Änderungstabellen am Schluss des Erlasses
-AGS 2009 S. 126
-
-1
-
-721.115
 § 3a * Elektronischer Geschäftsverkehr
+1
 Der elektronische Geschäftsverkehr gemäss Art. 39 ff. GBV ist für die Grundbuchämter zugelassen.
 2
-Eingaben an das Grundbuchamt sind entweder vollständig in Papierform oder vollständig elektronisch einzureichen.
+Eingaben an das Grundbuchamt sind entweder vollständig in Papierform oder
+vollständig elektronisch einzureichen.
 3
 Zu einer elektronischen Eingabe gehörende Papierschuldbriefe sind unter Angabe
 der elektronischen Referenznummer innert zehn Tagen nachzureichen.
-1
-
 § 4
 Personendaten
 1
@@ -88,8 +97,17 @@ Die Grundbuchverwalterin und der Grundbuchverwalter kann ihre beziehungsweise se
 Weisungen
 1
 Das Departement Volkswirtschaft und Inneres erlässt Weisungen für die einheitliche Anwendung dieser Verordnung.
+
+3)
+
+2
+
+SR 211.432.1
+
+721.115
 § 9
 Übergangsbestimmungen
+1
 Die Grundbuchämter überführen die Daten des Grundbuchs auf Papier und seiner
 Hilfsregister in das informatisierte Grundbuch.
 2
@@ -97,16 +115,10 @@ Die Überführung erfolgt schrittweise mit der Gültigerklärung von ersterfasst
 Grundbuchdaten durch die Grundbuchverwalterin oder den Grundbuchverwalter.
 3
 Der in dieser Verordnung verwendete Begriff Grundbuch umfasst auch das Interimregister.
-1
-
-2
-
-721.115
-
 § 10
 Publikation und Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt unter Vorbehalt der Genehmigung durch den Bund am 1. Juli 2009 in Kraft.
 1
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt unter Vorbehalt der Genehmigung durch den Bund am 1. Juli 2009 in Kraft.
 
 Aarau, 18. März 2009
 
@@ -130,6 +142,8 @@ Beschluss
 26.10.2011
 29.10.2014
 29.10.2014
+06.05.2015
+06.05.2015
 
 4
 
@@ -140,6 +154,8 @@ Inkrafttreten
 01.01.2012
 01.01.2015
 01.01.2015
+01.10.2015
+01.10.2015
 
 Element
 § 2 Abs. 1
@@ -148,12 +164,16 @@ Element
 §5
 Ingress
 § 3a
+Erlasstitel
+§ 1a
 
 Änderung
 geändert
 geändert
 geändert
 aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -164,12 +184,16 @@ AGS 2011/6-16
 AGS 2011/6-16
 AGS 2014/6-11
 AGS 2014/6-11
+AGS 2015/4-1
+AGS 2015/4-1
 
 721.115
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlasstitel
 Ingress
+§ 1a
 § 2 Abs. 1
 § 3 Abs. 1
 § 3a
@@ -177,7 +201,9 @@ Ingress
 §5
 
 Beschluss
+06.05.2015
 29.10.2014
+06.05.2015
 26.10.2011
 26.10.2011
 29.10.2014
@@ -185,7 +211,9 @@ Beschluss
 26.10.2011
 
 Inkrafttreten
+01.10.2015
 01.01.2015
+01.10.2015
 01.01.2012
 01.01.2012
 01.01.2015
@@ -195,13 +223,17 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
 aufgehoben
 
 AGS Fundstelle
+AGS 2015/4-1
 AGS 2014/6-11
+AGS 2015/4-1
 AGS 2011/6-16
 AGS 2011/6-16
 AGS 2014/6-11
