@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordonnance du 25 octobre 2006 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2014-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20140812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20140812-fr-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20151001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 populaire démocratique de Corée
-du 25 octobre 2006 (Etat le 12 août 2014)
+du 25 octobre 2006 (Etat le 1er octobre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1;
@@ -27,8 +27,8 @@ Mesures de coercition
 
 Art. 1
 
-Interdiction de fournir et d'acquérir des biens
-d’équipement militaires et des armes de destruction massive
+Interdiction de fournir et d'acquérir des biens d’équipement
+militaires et des armes de destruction massive
 
 1 La fourniture, la vente et le transit à destination de la République populaire démo-
 
@@ -144,7 +144,7 @@ RS 514.51
 Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
 
-Mesures à l’encontre de la République démocratique de Corée. O
+Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
 
@@ -156,10 +156,11 @@ d.
 
 de protéger des intérêts suisses.
 
-5 Il autorise les dérogations prévues à l’al. 3, après avoir consulté les offices compé-
+5 Il autorise les dérogations prévues à l’al. 4, après avoir consulté les services com-
 
-tents du DFAE et du Département fédéral des finances, et conformément aux résolutions pertinentes du Conseil de sécurité de l’ONU.
-Art. 3a11
+pétents du DFAE et du Département fédéral des finances, et conformément aux
+résolutions pertinentes du Conseil de sécurité de l’ONU.11
+Art. 3a12
 
 Interdiction de certains types de services financiers et de transferts
 de fonds
@@ -176,16 +177,17 @@ Définitions
 Au sens de la présente ordonnance, on entend par:
 
 11
+12
 
 a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et
+titres de dette, les certificats de titres, les obligations, les titres de créances,
+les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaisse-ments, les contrats d’assurance, les documents de titrisation de parts à
+des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 
 b.
 
@@ -202,6 +204,8 @@ d.
 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
 que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015
+(RO 2015 3119).
 Introduit par le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
 
@@ -228,13 +232,12 @@ personnes physiques, entreprises et entités citées à l’annexe 3;
 c.
 
 aux personnes physiques qui violent la présente ordonnance ou les résolutions pertinentes du Conseil de sécurité de l’ONU ou qui apportent une aide
-à autrui pour les contourner.12
+à autrui pour les contourner.13
 
-2 L’Office fédéral des migrations (ODM) peut accorder des dérogations en confor-
+2 Le Secrétariat d’Etat aux migrations (SEM)14 peut accorder des dérogations en
 
-mité avec les décisions du comité compétent du Conseil de sécurité des Nations
-Unies ou si la protection d’intérêts suisses l’exige.
-Art. 5a13
+conformité avec les décisions du comité compétent du Conseil de sécurité des Nations Unies ou si la protection d’intérêts suisses l’exige.
+Art. 5a15
 
 Restrictions au soutien financier des échanges commerciaux
 
@@ -250,7 +253,7 @@ présente ordonnance.
 
 merciaux à des fins humanitaires ne sont pas concernés par les restrictions au soutien
 financier des échanges commerciaux citées à l’al. 1.
-Art. 5b14
+Art. 5b16
 
 Interdiction d’honorer certaines créances
 
@@ -258,9 +261,11 @@ Il est interdit d’honorer les créances des personnes physiques, entreprises e
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée directement ou indirectement par des mesures
 imposées par la présente ordonnance:
 
-12
 13
 14
+
+15
+16
 
 4
 
@@ -277,19 +282,24 @@ c.
 
 les personnes physiques, entreprises et entités citées à l’annexe 3;
 
+Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
+(RO 2013 2357).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
+(RO 2013 2357).
+Introduit par le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
+(RO 2013 2357).
+
+Mesures à l’encontre de la République populaire démocratique de Corée. O
+
 d.
+
+946.231.127.6
 
 les personnes physiques, entreprises et entités agissant au nom ou selon les
 instructions des personnes ou entités visées aux let. a à c.
-
-Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
-(RO 2013 2357).
-Introduit par le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
-(RO 2013 2357).
-Introduit par le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
-(RO 2013 2357).
-
-Mesures à l’encontre de la République démocratique de Corée. O
 
 Section 2
 
@@ -299,16 +309,14 @@ Art. 6
 
 Contrôle et exécution
 
-946.231.127.6
-
 1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 2 à 3a,
 
-5a et 5b.15
-2 L’ODM
+5a et 5b.17
+2 Le
 
-surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-
+SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 5.
+
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instructions du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -321,8 +329,8 @@ Déclaration obligatoire
 1 Les personnes ou les institutions qui détiennent ou gèrent des fonds ou qui ont
 
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
-coup du gel des fonds prévu à l’art. 3, al. 1 ou 1bis, doivent les déclarer sans délai au
-SECO.16
+coup du gel des fonds prévu à l’art. 3, al. 1 ou 2, doivent les déclarer sans délai au
+SECO.18
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
@@ -330,23 +338,23 @@ Art. 8
 
 Dispositions pénales
 
-1 Quiconque enfreint les dispositions des art. 1, 2, 3, 3a, 5, 5a ou 5b est puni
+1 Quiconque enfreint les dispositions des art. 1, 2, 3, 3a, 5, 5a ou 5b est puni con-
 
-conformément à l’art. 9 LEmb.17
+formément à l’art. 9 LEmb.19
 2 Quiconque viole les dispositions de l’art. 7 est puni conformément à l’art. 10
 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
 ordonner des saisies ou des confiscations.
 
-15
-16
 17
+18
+19
 
 Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
-Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
-(RO 2013 2357).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015
+(RO 2015 3119).
 Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
 
@@ -358,9 +366,9 @@ Commerce extérieur
 
 Section 3
 
-Publication et entrée en vigueur18
+Publication et entrée en vigueur20
 
-Art. 8a19
+Art. 8a21
 
 Publication
 
@@ -368,13 +376,13 @@ Le texte de l’annexe 3 n’est publié ni au Recueil officiel du droit fédér
 Recueil systématique du droit fédéral (RS).
 Art. 9
 
-Entrée en vigueur20
+Entrée en vigueur22
 
 La présente ordonnance entre en vigueur le 26 octobre 2006.
 
-18
-19
 20
+21
+22
 
 6
 
@@ -385,10 +393,10 @@ O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 Introduit par le ch. I 11 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
 O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
 
-Mesures à l’encontre de la République démocratique de Corée. O
+Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
-Annexe 121
+Annexe 123
 (art. 1, al. 2)
 
 Biens, y compris les technologies et les logiciels,
@@ -396,7 +404,7 @@ visés par les interdictions prévues à l’art. 1, al. 2 et 3
 1.
 
 Biens cités à l’annexe 2, partie 1, de l’ordonnance du 25 juin 1997 sur le
-contrôle des biens (OCB)22.
+contrôle des biens (OCB)24.
 
 2.
 
@@ -405,7 +413,7 @@ Biens cités à l’annexe 2, partie 2, OCB; les numéros de contrôle à l’ex
 3.
 
 Matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre 2004
-sur l’énergie nucléaire23.
+sur l’énergie nucléaire25.
 
 4.
 
@@ -415,7 +423,7 @@ sont pas cités à l’art. 1, al. 1, y compris leurs sous-systèmes complets.
 5.
 
 Tous les autres biens cités à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou
-à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre24
+à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre26
 pouvant être utilisés en relation avec des systèmes de fusées et de véhicules
 aériens sans pilote et des programmes d’armes de destruction massive.
 
@@ -448,10 +456,10 @@ c. pour les blocs: 120 mm x 120 mm x 50 mm.
 12. Vannes pyrotechniques.
 13. Appareils de mesure et de contrôle pour soufflerie (équilibrage, mesure du
 flux thermique, régulation du débit).
-21
-22
 23
 24
+25
+26
 
 Nouvelle teneur selon le ch. II de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
@@ -472,10 +480,10 @@ surfaces en contact direct avec les substances chimiques traitées sont fabriqu�
 
 8
 
-Mesures à l’encontre de la République démocratique de Corée. O
+Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
-Annexe 225
+Annexe 227
 (art. 2)
 
 Articles de luxe
@@ -534,7 +542,7 @@ d’équitation et de sports nautiques)
 22. Articles et équipements pour les billards, les jeux de quilles automatiques
 (p. ex. bowlings), les jeux de casino et les jeux fonctionnant par l’introduction d’une pièce de monnaie ou d’un billet de banque
 
-25
+27
 
 Nouvelle teneur selon le ch. II de l’O du 3 juil. 2013, en vigueur depuis le 4 juil. 2013
 (RO 2013 2357).
@@ -550,21 +558,22 @@ sportives à caractère de luxe (p. ex. domaines skiables et installations nauti
 
 10
 
-Mesures à l’encontre de la République démocratique de Corée. O
+Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
-Annexe 326
+
+Annexe 328
 (art. 3, al. 1 et 5, al. 1)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-26
+28
 
-Non publiée au RO (voir RO 2013 255 469 953, 2014 2511). Le texte de l’annexe peut
-être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
-sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
+Non publiée au RO (RO 2013 255 469 953, 2014 2511). Le texte de l’annexe peut être
+commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure >
 Sanctions/Embargos.
 
 11
@@ -573,10 +582,10 @@ Sanctions/Embargos.
 
 Commerce extérieur
 
-Annexe 427
+Annexe 429
 (art. 5, al. 1)
 
-27
+29
 
 12
 
