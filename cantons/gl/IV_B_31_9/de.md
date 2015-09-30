@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IV B/31/9"
 title: "Verordnung über die Sportschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/38351/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/38355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7533"
 format: "pdf"
 ---
 
 IV B/31/9
 Verordnung über die Sportschule
-Vom 22. Januar 2008 (Stand 1. Januar 2012)
+Vom 22. Januar 2008 (Stand 1. Oktober 2015)
 
 Der Regierungsrat,
 gestützt auf Artikel 22a Absatz 4 des Gesetzes über Schule und Bildung (Bildungsgesetz)1),
@@ -22,29 +22,27 @@ Art. 1
 
 Gegenstand
 
+Diese Verordnung regelt die Organisation, den Betrieb und die Finanzierung der Sportschule gemäss Artikel 22a des Bildungsgesetzes.
 1
 
-Diese Verordnung regelt die Organisation, den Betrieb und die Finanzierung der Sportschule gemäss Artikel 22a des Bildungsgesetzes.
 Art. 2
 
 Verweisung auf übergeordnetes Recht
 
+Vorbehältlich der nachfolgenden Abweichungen gelten sinngemäss die Bestimmungen des Bildungsgesetzes.
 1
 
-Vorbehältlich der nachfolgenden Abweichungen gelten sinngemäss die Bestimmungen des Bildungsgesetzes.
 Art. 3
 1
 
 Standort
 
-Der Standort der Sportschule ist in Netstal.
+Der Standort der Sportschule ist in Glarus. *
 
 2. Organisation
 Art. 4
 
 Schulrat
-
-1
 
 Der Schulrat besteht aus dem Präsidenten oder der Präsidentin und vier
 bis acht Mitgliedern.
@@ -59,16 +57,18 @@ Sitzungen des Schulrates mit beratender Stimme teil.
 5
 Die Mitglieder des Schulrates erhalten Sitzungsgelder analog der Regelung
 für die Mitglieder des Landrates.
+1
+
 Art. 5
 
 Aufgaben des Schulrates
-
-1
 
 Der Schulrat:
 a.
 sorgt für die Entwicklung und Überprüfung der strategischen Ziele der
 Schule und legt wesentliche Anpassungen dem Regierungsrat zur Genehmigung vor,
+1
+
 1)
 
 GS IV B/1/3
@@ -105,15 +105,13 @@ Art. 6
 
 Die Schulleitung
 
-1
-
 Die Wahl der Schulleitung erfolgt durch den Regierungsrat auf Antrag des
 Schulrates.
+1
+
 Art. 7
 
 Aufgaben der Schulleitung
-
-1
 
 Die Schulleitung ist für die operative und pädagogische Führung der Sportschule verantwortlich und vertritt die Schule nach aussen.
 2
@@ -130,33 +128,33 @@ e.
 die Beurteilung der Leistung der Lehrpersonen und des weiteren Personals,
 f.
 weitere Aufgaben gemäss Pflichtenheft.
-Art. 8
 1
+
+Art. 8
 
 Aufsicht
 
 Die Sportschule steht grundsätzlich unter der Aufsicht des Departements
 Bildung und Kultur; in schulischer Hinsicht wird die Aufsicht von der Abteilung Volksschule wahrgenommen.
+1
 
 2
 
 IV B/31/9
 3. Schulbetrieb
 Art. 9
-1
-
 Für den Schulbetrieb gelten grundsätzlich die gleichen Bestimmungen, wie
 für die ordentliche Sekundarstufe I. Abweichungen davon können vom Departement bewilligt werden, wenn dies für die Schule aus betrieblichen
 Gründen nötig ist.
+1
 
 4. Finanzielles
 Art. 10
 
 Finanzierung
 
-1
-
-Die Sportschule finanziert sich über einen Grundbeitrag des Kantons, Gemeindebeiträge, Beiträge der Erziehungsberechtigten und über Zuwendungen Dritter.
+Die Sportschule finanziert sich über einen Grundbeitrag des Kantons,
+Gemeindebeiträge, Beiträge der Erziehungsberechtigten und über Zuwendungen Dritter.
 2
 Der Gemeindebeitrag beträgt pro Jahr für jeden Glarner Schüler und jede
 Glarner Schülerin 12 000 Franken, bei stipendienrechtlichem Wohnsitz ausserhalb des Kantons beträgt der Beitrag 15 000 Franken. Der Beitrag der Erziehungsberechtigten beträgt 2000 Franken pro Jahr. *
@@ -167,14 +165,15 @@ abgedeckt werden können.
 4
 Die sportbedingten Zusatzkosten sind mit Zuwendungen von Dritten
 (Spenden, Sponsoring usw.) zu decken.
+1
+
 Art. 11
 
 Rechnungsführung *
 
-1
-
 Für die Schule wird eine eigene Rechnung geführt. *
 Die Rechnung wird jährlich durch die Finanzkontrolle revidiert, welche jeweils zuhanden des Departements einen Revisionsbericht erstellt. *
+1
 2
 
 5. Inkrafttreten
@@ -187,11 +186,10 @@ Art. 13 *
 
 Übergangsbestimmung
 
-1
-
 Die Anpassung der Beiträge gemäss Artikel 10 Absatz 2 erfolgt für Glarner
 Lernende auf den 1. Januar 2012, für ausserkantonale auf den Zeitpunkt der
 Änderung der sie betreffenden interkantonalen Vereinbarung.
+1
 
 3
 
@@ -258,6 +256,16 @@ eingefügt
 
 SBE XII/3 209
 
+17.03.2015
+
+01.10.2015
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2015 06
+
 4
 
 IV B/31/9
@@ -272,6 +280,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 3 Abs. 1
+
+17.03.2015
+
+01.10.2015
+
+geändert
+
+SBE 2015 06
 
 Art. 10 Abs. 2
 
