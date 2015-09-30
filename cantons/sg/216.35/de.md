@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.35"
 title: "Reglement für den Master of Advanced Studies in Bildungsmanagement"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/84259/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/84262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17055"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Reglement
 für den Master of Advanced Studies in Bildungsmanagement
-vom 23. September 2011 (Stand 1. Oktober 2011)
+vom 23. September 2011 (Stand 1. Oktober 2015)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -461,8 +461,8 @@ Art. 29
 
 Prüfungskonferenz
 
-Die Prüfungskonferenz für den MAS-Lehrgang setzt sich zusammen aus der Studienleitung, der Prorektorin oder dem Prorektor Weiterbildung oder einer durch
-sie bzw. ihn bestimmten Vertretung. Ein Mitglied der Studienleitung leitet die Prüfungskonferenz.
+Die Prüfungskonferenz für den MAS-Lehrgang setzt sich zusammen aus der Studienleitung, der zuständigen Prorektorin oder dem zuständigen Prorektor oder einer durch sie bzw. ihn bestimmten Vertretung. Ein Mitglied der Studienleitung
+leitet die Prüfungskonferenz.*
 1
 
 2
@@ -578,17 +578,9 @@ Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädago
 nichts anderes bestimmt.
 1
 
-Art. 38
+Art. 38*
 
-Anfechtbare Entscheide
-
-Mit Rekurs beim Rektor können Verfügungen der Studienleitung nach
-Art. 5 Abs. 2 Bst. l angefochten werden.
-1
-
-Der Rekurs hat schriftlich und begründet zu erfolgen. Die Rekursfrist beträgt
-14 Tage ab Eröffnung des Entscheids.
-2
+…
 
 VII. Schlussbestimmungen
 Art. 39
@@ -611,29 +603,53 @@ sGS 216.0.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 29, Abs. 1
+Art. 38
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
 
 nGS-Fundstelle
 47–41
+2015-080
+2015-080
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 23.09.2011
+24.06.2015
+24.06.2015
+
+Vollzugsbeginn
 01.10.2011
+01.10.2015
+01.10.2015
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+
+nGS-Fundstelle
+47–41
+2015-080
+2015-080
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 23.09.2011
+24.06.2015
+24.06.2015
+
+Vollzugsbeginn
 01.10.2011
+01.10.2015
+01.10.2015
 
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-47–41
+Art. 29, Abs. 1
+Art. 38
 
 11
