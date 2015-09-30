@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/15449/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/15450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Polizeigesetz
-Vom 9. Februar 1999 (Stand 1. Januar 2015)
+Vom 9. Februar 1999 (Stand 1. Oktober 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft, *
@@ -183,6 +183,7 @@ Folgende Gemeinden verfügen über die Kompetenz zur Kontrolle des ruhenden Verk
 Aesch,
 2.
 Allschwil,
+2a. * Arisdorf,
 3.
 Arlesheim,
 4.
@@ -217,7 +218,6 @@ Frenkendorf,
 27. Waldenburg,
 28. Zunzgen,
 29. Zwingen.
-
 1) GS 34.0137, SGS 145.35
 2) GS 32.778, SGS 700
 
@@ -471,8 +471,9 @@ GS 33.0605
 
 2
 
-Die Grundausbildungskosten setzen sich zusammen aus einem Teil der während der Grundausbildung ausgerichteten Besoldung sowie den Aufwendungen für Lehrkräfte und Ausbildungsmaterial. Die Leitung der Dienststelle setzt
-den massgeblichen Betrag jährlich fest. *
+Die Grundausbildungskosten setzen sich zusammen aus einem Teil der
+während der Grundausbildung ausgerichteten Besoldung sowie den Aufwendungen für Lehrkräfte und Ausbildungsmaterial. Die Leitung der Dienststelle
+setzt den massgeblichen Betrag jährlich fest. *
 3
 In Härtefällen kann die Anstellungsbehörde auf eine Rückforderung ganz oder
 teilweise verzichten. *
@@ -2058,6 +2059,16 @@ aufgehoben
 
 GS 2014.107
 
+18.08.2015
+
+01.10.2015
+
+§ 6c Abs. 1, lit. 2a.
+
+eingefügt
+
+GS 2015.048
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
@@ -2664,6 +2675,16 @@ eingefügt
 
 GS 2014.107
 
+§ 6c Abs. 1, lit. 2a.
+
+18.08.2015
+
+01.10.2015
+
+eingefügt
+
+GS 2015.048
+
 § 6d
 
 28.10.2014
@@ -2874,16 +2895,6 @@ aufgehoben
 
 GS 2014.107
 
-§ 21
-
-28.10.2014
-
-01.01.2015
-
-aufgehoben
-
-GS 2014.107
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
@@ -2900,6 +2911,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 21
+
+28.10.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.107
 
 § 21 Abs. 2
 
@@ -3301,16 +3322,6 @@ eingefügt
 
 GS 2014.107
 
-§ 36 Abs. 3
-
-28.10.2014
-
-01.01.2015
-
-eingefügt
-
-GS 2014.107
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
@@ -3327,6 +3338,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 36 Abs. 3
+
+28.10.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.107
 
 § 36 Abs. 4
 
