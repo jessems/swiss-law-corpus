@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Ordinanza del DFI del 20 dicembre 2002 sulla promozione cinematografica (OPCin)"
 short: "OPCin"
 lang: "it"
-version: "2013-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20131203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20131203-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del DFI sulla promozione cinematografica
 443.113
 
 (OPCin)
-del 20 dicembre 2002 (Stato 3 dicembre 2013)
+del 20 dicembre 2002 (Stato 1° ottobre 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 8, 11 capoverso 1 e 12 capoverso 3 della legge federale del
@@ -607,14 +607,10 @@ Commissione di esperti e coinvolgimento di esperti
 1 Una commissione di esperti esamina le richieste di aiuti finanziari e garantisce il
 
 monitoraggio delle misure di promozione. Essa si compone dei comitati seguenti:
-a.
 
 32
 33
 34
-
-«film di fiction» per l’esame delle richieste di contributi di promozione
-selettiva alla preparazione o alla realizzazione di un film di fiction;
 
 Abrogato dal n. I dell’O del DFI del 22 giu. 2006, con effetto dal 1° lug. 2006
 (RU 2006 2643).
@@ -628,6 +624,11 @@ Nuovo testo giusta il n. I dell’O del DFI del 12 dic. 2011, in vigore dal 1° 
 443.113
 
 Cinematografia
+
+a.
+
+«film di fiction» per l’esame delle richieste di contributi di promozione
+selettiva alla preparazione o alla realizzazione di un film di fiction;
 
 b.
 
@@ -693,9 +694,7 @@ vantano competenze specialistiche ed esperienza in materia di commercializzazion
 a livello nazionale e internazionale.
 4 Il comitato «tecnica» è composto di sette membri permanenti. Essi vantano compe-
 
-tenze specialistiche ed esperienza in materia di produzione, regia, tecnica e commercializzazione, dispongono di competenze sociali e garantiscono la rappresentanza
-dei principali gruppi d’interesse.
-35
+tenze specialistiche ed esperienza in materia di produzione, regia, tecnica e commer35
 
 10
 
@@ -704,9 +703,11 @@ Nuovo testo giusta il n. I dell’O del DFI del 12 dic. 2011, in vigore dal 1° 
 
 Promozione cinematografica. O del DFI
 
-Art. 23
-
 443.113
+
+cializzazione, dispongono di competenze sociali e garantiscono la rappresentanza
+dei principali gruppi d’interesse.
+Art. 23
 
 Modalità di lavoro
 
@@ -824,10 +825,7 @@ Rifiuto o approvazione parziale della richiesta
 1 Se l’UFC approva solo in parte o rifiuta la richiesta, il richiedente può esigere una
 
 decisione motivata e impugnabile entro 30 giorni dal ricevimento della comunicazione.
-2 Oltre al rifiuto o all’approvazione parziale, l’UFC comunica alla persona richie-
 
-dente la proposta e la motivazione del comitato o della persona incaricata in qualità
-di esperta.43
 40
 41
 42
@@ -844,6 +842,10 @@ Promozione cinematografica. O del DFI
 
 443.113
 
+2 Oltre al rifiuto o all’approvazione parziale, l’UFC comunica alla persona richie-
+
+dente la proposta e la motivazione del comitato o della persona incaricata in qualità
+di esperta.43
 3 Se una richiesta è stata respinta, può essere presentata una seconda volta a con-
 
 dizione che il progetto e segnatamente i punti criticati siano stati rielaborati sostanzialmente. La richiesta deve essere inoltrata entro 12 mesi dalla notifica.44
@@ -1775,7 +1777,7 @@ Entrata in vigore
 
 1 La presente ordinanza entra in vigore il 1° gennaio 2003.
 2 L’allegato ha effetto fino al 31 dicembre 2015.64
-3 ...65
+3 La durata di validità dell’allegato è prorogata fino al 30 giugno 2016.65
 
 61
 62
@@ -1791,8 +1793,8 @@ RU 2003 305, 2009 4719
 RU 2006 2643
 Nuovo testo giusta il n. I dell’O del DFI del 12 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6431).
-Introdotto dal n. I dell’O del DFI dell’8 dic. 2005 (RU 2005 5725). Abrogato dal n. I
-dell’O del DFI del 12 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6431).
+Introdotto dal n. I dell’O del DFI dell’8 dic. 2005 (RU 2005 5725). Nuovo testo giusta il
+n. I dell’O del DFI del 24 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 2939).
 
 Promozione cinematografica. O del DFI
 
@@ -1838,9 +1840,11 @@ g. promozione dell’esportazione.
 
 2.
 
-66
-
 Ambito pluralità dell’offerta
+La Confederazione promuove la pluralità dell’offerta nei cinema svizzeri
+mediante aiuti finanziari alle società di proiezione e distribuzione cinematografica che contribuiscono in maniera importante a una programmazione
+
+66
 
 Nuovo testo giusta il n. I dell’O del DFI del 12 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6431).
@@ -1851,8 +1855,6 @@ Nuovo testo giusta il n. I dell’O del DFI del 12 dic. 2011, in vigore dal 1° 
 
 Cinematografia
 
-La Confederazione promuove la pluralità dell’offerta nei cinema svizzeri
-mediante aiuti finanziari alle società di proiezione e distribuzione cinematografica che contribuiscono in maniera importante a una programmazione
 cinematografica variata. Questo ambito comprende in particolare i seguenti
 strumenti di promozione selettiva:
 a. promozione di cinema d’art et d’essai;
@@ -2098,6 +2100,8 @@ di cinema promossi che hanno realizzato la conversione.
 E. Obiettivi nell’ambito della cultura cinematografica
 1.
 
+32
+
 La promozione della cultura cinematografica persegue i seguenti obiettivi:
 1.1 Rendere facilmente accessibili in forma coordinata le informazioni sulla
 produzione cinematografica svizzera e sulle attività di cultura cinematografica.
@@ -2118,8 +2122,6 @@ Gli indicatori per il raggiungimento di questo obiettivo sono i seguenti:
 1.3 Consentire alla popolazione di accedere a un’offerta cinematografica
 variata e di alta qualità nell’ambito di festival.
 Gli indicatori per il raggiungimento di questo obiettivo sono i seguenti:
-
-32
 
 Promozione cinematografica. O del DFI
 
@@ -2254,8 +2256,7 @@ c. reciprocità nell’ambito dei cofinanziamenti con il Paese in questione.
 3.3 Nell’ambito dei film di fiction, la promozione della realizzazione di film
 si limita a cortometraggi o lungometraggi destinati alla prima diffusione
 nelle sale o a festival (art. 9). Sono esclusi dalla promozione gli altri
-film di cui all’articolo 10. Nella promozione di progetti di film di
-fiction sono determinanti in particolare i seguenti criteri:
+film di cui all’articolo 10. Nella promozione di progetti di film di fiction sono determinanti in particolare i seguenti criteri:
 35
 
 443.113
@@ -2516,12 +2517,12 @@ non pecuniarie come consulenza, raccomandazioni o patronati (art. 13 cpv. 2
 LCin).
 4.
 
-Premio del cinema svizzero: l’UFC assegna premi in denaro e premi onorifici per i migliori film e cineasti conformemente alle disposizioni dell’ordinanza del DFI del 30 settembre 200467 concernente il Premio del cinema
-svizzero.
-
 VII.
 
 67
+
+Premio del cinema svizzero: l’UFC assegna premi in denaro e premi onorifici per i migliori film e cineasti conformemente alle disposizioni dell’ordinanza del DFI del 30 settembre 200467 concernente il Premio del cinema
+svizzero.
 
 Strumenti di promozione e criteri nell’ambito
 del perfezionamento professionale
