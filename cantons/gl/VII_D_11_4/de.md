@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/4"
 title: "Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben"
 lang: "de"
-version: "2006-05-07"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/4/versions/1208/show_as_json"
+version: "2015-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/4/versions/1812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII D/11/4
 
 Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben \*
 
-Vom 16.12.1985 (Stand 07.05.2006)
+Vom 16.12.1985 (Stand 01.10.2015)
 
 Der Regierungsrat,
 
@@ -185,6 +185,14 @@ beschliesst:
 
 <sup>2</sup> Die von diesen Versicherungen Gebrauch machenden Privatpersonen haben dem Kanton eine entsprechende Prämie zu vergüten.
 
+# 5a. Datenbearbeitung \*
+
+###### Art. 28a \* Verknüpfung von Informationssystemen
+
+<sup>1</sup> Das Informationssystem CARI des Strassenverkehrs- und Schifffahrtsamtes darf zum Zweck einer vollständigen und aktuellen Datenhaltung mittels automatischem Abgleichverfahren mit der kantonalen Datenplattform der Einwohnerregister verknüpft werden.
+
+<sup>2</sup> Der automatisierte Zugriff und Abgleich betrifft die Personendaten der Merkmalsgruppen 1, 3 und 4 gemäss Anhang 2 der Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz.
+
 # 6. Inkrafttreten \*
 
 ###### Art. 29
@@ -219,6 +227,8 @@ SBE II/10 468
 | 21.03.2006 | 07.05.2006 | Art. 28 Abs. 1 | geändert | SBE IX/7 376 |
 | 21.03.2006 | 07.05.2006 | Titel 6. | eingefügt | SBE IX/7 376 |
 | 21.03.2006 | 07.05.2006 | Art. 29 Abs. 1 | geändert | SBE IX/7 376 |
+| 15.09.2015 | 01.10.2015 | Titel 5a. | eingefügt | SBE 2015 39 |
+| 15.09.2015 | 01.10.2015 | Art. 28a | eingefügt | SBE 2015 39 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -242,6 +252,8 @@ SBE II/10 468
 | Art. 25 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 376 |
 | Titel 5. | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
 | Art. 28 Abs. 1 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
+| Titel 5a. | 15.09.2015 | 01.10.2015 | eingefügt | SBE 2015 39 |
+| Art. 28a | 15.09.2015 | 01.10.2015 | eingefügt | SBE 2015 39 |
 | Titel 6. | 21.03.2006 | 07.05.2006 | eingefügt | SBE IX/7 376 |
 | Art. 29 Abs. 1 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 376 |
 
