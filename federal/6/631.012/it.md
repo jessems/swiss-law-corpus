@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150901-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° settembre 2015)
+del 4 aprile 2007 (Stato 1° ottobre 2015)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -723,7 +723,8 @@ del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del 21 ago. 20
 19 dic. 2014 (RU 2015 21), dell’O del DFF del 19 gen. 2015, in vigore 1° feb. 2015 (RU
 2015 309), della DGD del 22 gen. 2015 (RU 2015 363), del 27 mar. 2015 (RU 2015 995)
 del 23 apr. 2015 (RU 2015 1247), del 26 mag. 2015 (RU 2015 1641), del 25 giu. 2015
-(RU 2015 2257) e del 19 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2945).
+(RU 2015 2257), del 19 ago. 2015 (RU 2015 2945) e del 24 set. 2015, in vigore dal
+1° ott. 2015 (RU 2015 3757).
 
 11
 
@@ -1611,7 +1612,7 @@ l’alimentazione umana
 ––.20
 
 10.—
-15.00
+13.80
 
 10.—
 10.—

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150901-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. September 2015)
+vom 4. April 2007 (Stand am 1. Oktober 2015)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -715,8 +715,9 @@ vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
 Sept. 2014 (AS 2014 3125), vom 24. Okt. 2014 (AS 2014 3681), vom 19. Dez. 2014 (AS
 2015 21), der V des EFD vom 19. Jan. 2015 (AS 2015 309), der V des OZD vom 22. Jan.
 2015 (AS 2015 363), vom 27. März 2015 (AS 2015 995), vom 23. April 2015 (AS 2015
-1247), vom 26. Mai 2015 (AS 2015 1641), vom 25. Juni 2015 (AS 2015 2257) und vom
-19. Aug. 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2945).
+1247), vom 26. Mai 2015 (AS 2015 1641), vom 25. Juni 2015 (AS 2015 2257), vom 19.
+Aug. 2015 (AS 2015 2945), vom 24. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015
+3757).
 
 631.012
 
@@ -1520,7 +1521,7 @@ Futtermittelanfall
 40.—
 ––.35
 10.—
-15.00
+13.80
 10. —
 
 17
@@ -2096,6 +2097,8 @@ und -fetten
 (Die Nachraffination
 umfasst eine oder mehrere der folgenden Stufen
 der Raffination: Entsäuern, Entfärben, Desodorieren.)
+zur Herstellung von
+Speiseölen und -fetten
 
 ––.10
 
@@ -2135,6 +2138,14 @@ mit einem Schmelzpunkt, der über
 demjenigen
 des Palmöls liegt
 
+1511.
+
+Fraktionen von Palmöl, nicht
+90 18 chemisch modifiziert, mit einem
+Schmelzpunkt, der über demjenigen
+des Palmöls liegt,
+raffiniert
+
 Zollansatz
 Fr. je 100 kg
 brutto
@@ -2145,51 +2156,18 @@ brutto
 
 140.90
 
+144.90
+
 23
 
 631.012
 
-Zollordnung im Allgemeinen
-
 Tarifnummer16 Warenbezeichnung
+
+Zollordnung im Allgemeinen
 
 Verwendung
 
-1511.
-
-zur Herstellung von
-Speiseölen und -fetten
-
-144.90
-
-zur Herstellung von
-Speiseölen und -fetten
-
-146.15
-
-zur Herstellung von
-Produkten der Tarifnummer 2104.1000
-zur Nachraffination und
-anschliessenden Herstellung von Produkten
-der Tarifnummer
-2104.1000
-(Die Nachraffination
-umfasst eine oder mehrere der folgende Stufen
-der Raffination: Entsäuern, Entfärben, Desodorieren.)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder mehrere der folgenden Stufen
-der Raffination: Entsäuern, Entfärben, Desodorieren.)
-
-10.––
-
-Fraktionen von Palmöl, nicht
-90 18 chemisch modifiziert, mit einem
-Schmelzpunkt, der über demjenigen
-des Palmöls liegt,
-raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur
 gewährt, wenn die Fraktionen durch
@@ -2197,8 +2175,10 @@ Vermischen mit andern Rohstoffen
 und Materialien einen Fabrikationsprozess durchmachen. Das blosse
 Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für den
 Einzelverkauf genügt nicht.
+zur Herstellung von
 1511.
 Fraktionen von Palmöl, nicht
+Speiseölen und -fetten
 90 19 chemisch modifiziert, mit einem
 Schmelzpunkt, der über demjenigen
 des Palmöls liegt,
@@ -2212,28 +2192,50 @@ Umschmelzen in kleinere Behältnisse oder in bestimmte Formen für den
 Einzelverkauf genügt nicht.
 1511.
 Fraktionen des Palmöls
+zur Herstellung von
 90 18
+Produkten der Tarifnummer 2104.1000
 1511.
-
-1511.
-
-24
-
-90 18
-
 Fraktionen des Palmöls
-
+zur Nachraffination und
+90 18
+anschliessenden Herstellung von Produkten
+der Tarifnummer
+2104.1000
+(Die Nachraffination
+umfasst eine oder mehrere der folgende Stufen
+der Raffination: Entsäuern, Entfärben, Desodorieren.)
+1511.
 Palmöl und seine Fraktionen,
-90 98 auch raffiniert, aber nicht chemisch
-modifiziert
+zur Nachraffination und
+90 98 auch raffiniert, aber nicht chemisch anschliessenden Hermodifiziert
+stellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder mehrere der folgenden Stufen
+der Raffination: Entsäuern, Entfärben, Desodorieren.)
+1511.
+Palmöl, anderes als rohes
+zur Herstellung von
+90 98
+Produkten der Tarifnummer 2104.1000
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
+.
+
+24
+
+146.15
+
+10.––
 ––.10
 
 140.20
+
+10.––
 
 631.012
 
@@ -2245,8 +2247,6 @@ Verwendung
 
 1511.
 
-zur Herstellung von
-Produkten der Tarifnummer 2104.1000
 zur Nachraffination und
 anschliessenden Herstellung von Produkten
 der Tarifnummer
@@ -2257,7 +2257,7 @@ der Raffination: Entsäuern, Entfärben, Desodorieren.)
 zu technischen
 Zwecken
 
-10.––
+––.10
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
@@ -2280,11 +2280,8 @@ der Raffination: Entsäuern, Entfärben, Desodorieren.)
 
 140.20
 
-1511.
-
 1512.
 
-90 98
 9098
 
 11 90
@@ -2296,7 +2293,6 @@ der Raffination: Entsäuern, Entfärben, Desodorieren.)
 29 91
 29 99
 
-Palmöl, anderes als rohes
 Palmöl, anderes als rohes
 
 Sonnenblumenöl, Safloröl oder
@@ -2332,8 +2328,6 @@ liegt
 Zollansatz
 Fr. je 100 kg
 brutto
-
-––.10
 
 1.—
 
@@ -4164,6 +4158,10 @@ zur Verwendung in Spitälern und Kliniken
 
 ––.10
 
+––.10
+
+40.––
+
 zur Verwendung in Spitälern und Kliniken
 
 40.––
@@ -4197,10 +4195,6 @@ Wiedergewinnung von
 Edelmetallen
 
 8.––
-
-––.10
-
-40.––
 
 27.—
 
