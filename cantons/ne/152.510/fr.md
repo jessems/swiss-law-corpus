@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/60940/fr"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/60941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le statut de la fonction publique (LSt)
 
 Etat au
 er
-1 janvier 2015
+1 octobre 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -395,7 +395,7 @@ la communication de renseignements ou de documents à l'intérieur des
 départements et des services, ainsi qu'à des tiers.
 2
 
-Abrogé
+Abrogé.
 
 Dénonciation
 
@@ -641,55 +641,66 @@ versement de leur rente de vieillesse, les femmes sont admises à poursuivre
 leur activité jusqu'à la fin du mois au cours duquel elles atteignent l'âge de 65
 ans.
 b) directeurs et
-Art. 39 1Les directeurs et les membres du personnel enseignant ou
 membres du
-administratif des établissements d'enseignement public sont mis d'office à la
 personnel
-retraite à la clôture de l'année scolaire qui se termine durant l'année civile au
 enseignant et
-cours de laquelle ils atteignent l'âge indiqué à l'article précédent.
-administratif
-des établisse- 2
-ments d'enseig- L'article 38, alinéa 2, est applicable par analogie.
-nement public
-c) professions
-pénibles
+administratif des
+établissements
+d'enseignement
+public
 
-Art. 40 1Les titulaires de fonctions publiques exerçant une activité
-particulièrement pénible, selon la liste établie par le Conseil d'Etat, ont droit à
-la retraite à la fin du mois au cours duquel ils atteignent l'âge de 60 ans.
+c) catégories
+particulières
+
+Art. 39 1Les directeurs et les membres du personnel enseignant ou
+administratif des établissements d'enseignement public sont mis d'office à la
+retraite à la clôture de l'année scolaire qui se termine durant l'année civile au
+cours de laquelle ils atteignent l'âge indiqué à l'article précédent.
 2
 
-Ils peuvent prendre une retraite anticipée dès la fin du mois au cours duquel
-ils atteignent l'âge de 58 ans.
+L'article 38, alinéa 2, est applicable par analogie.
+
+Art. 4014) 1Le Conseil d'Etat peut fixer un âge de la retraite inférieur à celui
+découlant de l'article 38 pour des catégories particulières de titulaires de
+fonctions publiques.
+2
+
+Abrogé.
+
 Retraite anticipée
 décidée par
 l'autorité de
 nomination
 
-Art. 4114) 1L'autorité de nomination peut mettre à la retraite anticipée, totale
-ou partielle, dès la fin du mois au cours duquel ils atteignent l'âge de 55 ans,
+Art. 4115) 1L'autorité de nomination peut mettre à la retraite anticipée, totale
+ou partielle, dès la fin du mois au cours duquel ils atteignent l'âge de 58 ans,
 les titulaires de fonctions publiques qui, sans être invalides au sens de la loi
-concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars 199015),
-ne sont plus à même de remplir convenablement leurs fonctions, sans qu'il y
-ait faute de leur part.
-2
+fédérale sur l'assurance-invalidité (LAI), du 19 juin 195916), ne sont plus à
+même de remplir convenablement leurs fonctions, sans qu'il y ait faute de leur
+part.
 
-Pour les directeurs et les membres du personnel enseignant ou administratif
-des établissements communaux ou intercommunaux d’enseignement public, la
 12)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
 RS 831.10
 14)
-Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
+er
+Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
 15)
-RSN 152.551
+Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 26 mai 2015 (FO 2015 N° 23) avec
+er
+effet au 1 octobre 2015
+16)
+RS 831.20
 13)
 
 8
 
 152.510
+2
+
+Pour les directeurs et les membres du personnel enseignant ou administratif
+des établissements communaux ou intercommunaux d’enseignement public, la
 décision appartient au Conseil d’Etat sur préavis des Conseils communaux,
 des comités scolaires ou des comités scolaires régionaux concernés.
 Invalidité
@@ -704,7 +715,7 @@ l'autorité de nomination peut prolonger les rapports de service.
 3
 
 L'octroi d'une rente entière d'invalidité en application de la loi fédérale sur
-l'assurance-invalidité (LAI), du 19 juin 195916), met toutefois toujours fin aux
+l'assurance-invalidité (LAI), du 19 juin 1959, met toutefois toujours fin aux
 rapports de service.
 Démission et
 Art. 43 1En cas de démission ou de départ anticipé à la retraite, les titulaires
@@ -755,10 +766,8 @@ offert, une indemnité supplémentaire égale à un mois de traitement par tranc
 de cinq années de service ininterrompu lui est allouée en sus de l'indemnité
 prévue à l'alinéa 3.
 
-16)
 17)
 
-RS 831.20
 Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
 
 9
@@ -1110,17 +1119,17 @@ Section 4: Assurances
 Prévoyance
 professionnelle
 
-Art. 62 Les titulaires de fonctions publiques sont assurés contre les
+Art. 6224) Les titulaires de fonctions publiques sont assurés contre les
 conséquences économiques de la retraite, du décès et de l'invalidité
-conformément à la loi concernant la Caisse de pensions de l'Etat de Neuchâtel
-(LCP), du 19 mars 199024).
+conformément à la loi sur la Caisse de pensions pour la fonction publique du
+canton de Neuchâtel (LCPFPub), du 24 juin 200825).
 
 Accidents
 
 Art. 63 1Les titulaires de fonctions publiques sont assurés contre les
 accidents professionnels et non professionnels et contre les maladies
 professionnelles conformément aux prescriptions de la loi fédérale sur
-l'assurance-accidents (LAA), du 20 mars 198125).
+l'assurance-accidents (LAA), du 20 mars 198126).
 2
 
 Les primes de l'assurance contre les accidents non professionnels sont à leur
@@ -1140,80 +1149,69 @@ Art. 65 Les frais de remplacement des directeurs et du personnel enseignant
 des établissements d'enseignement public en cas de maladie, d'accident ou de
 maternité sont couverts en principe par la caisse régie par la loi sur la Caisse
 cantonale de remplacement du personnel des établissements d'enseignement
-public, du 2 octobre 196826).
+public, du 2 octobre 196827).
 
-CHAPITRE 5
+CHAPITRE 528)
 Pension de retraite
 En général
 
-Art. 66 Lorsqu'ils sont mis d'office à la retraite (art. 38 et 39), les titulaires de
-fonctions publiques ont droit à la pension de retraite ordinaire prévue par la loi
-concernant la Caisse de pensions de l'Etat de Neuchâtel.
+Art. 6629)
 
 Professions
 pénibles
 
-Art. 67 1Lorsqu'ils font valoir le droit à la retraite que leur confère l'article 40,
-les titulaires de fonctions publiques exerçant une activité particulièrement
-pénible ont droit à la pension de retraite ordinaire prévue par la loi concernant
-la Caisse de pensions de l'Etat de Neuchâtel. Ils reçoivent en outre un
-supplément temporaire selon les modalités fixées par le Conseil d'Etat.
-2
+Art. 6730)
 
-S'ils prennent une retraite anticipée, ils ont droit à la pension de retraite
-anticipée. Ils ne peuvent en revanche prétendre au supplément temporaire
-prévu à l'alinéa 1 avant d'avoir atteint l'âge de 60 ans.
+En cas de départ
+anticipé à la
+retraite
+
+Art. 6831)
 
 24)
 
-RSN 152.551
-RS 832.20
+er
+
+Teneur selon L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+RSN 152.550
 26)
+RS 832.20
+27)
 RSN 410.423.1
+28)
+er
+Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+29)
+er
+Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+30)
+er
+Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+31)
+er
+Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
 25)
 
 14
 
 152.510
-3
-
-Le surplus de dépense qui en résulte pour la Caisse de pensions est financé
-par l'Etat.
-En cas de départ
-anticipé à la
-retraite
-
-Art. 68 Les titulaires de fonctions publiques qui prennent une retraite
-anticipée ont droit à la pension de retraite anticipée ou, s'ils en remplissent
-déjà les conditions, à la pension de retraite ordinaire prévue par la loi
-concernant la Caisse de pensions de l'Etat de Neuchâtel.
-
 En cas de retraite
 anticipée décidée
 par l'autorité de
 nomination
 
-Art. 69 1En cas de retraite anticipée décidée par l'autorité de nomination,
-conformément à l'article 41, les titulaires de fonctions publiques ont droit:
-a) à la pension de retraite anticipée ou, s'ils en remplissent déjà les conditions,
-à la pension de retraite ordinaire prévue par la loi concernant la Caisse de
-pensions de l'Etat de Neuchâtel, lorsque la mise à la retraite intervient après
-l'âge de 60 ans;
-b) à la pension de retraite fixée par le Conseil d'Etat, lorsque la mise à la
-retraite intervient plus tôt.
-2
+Art. 6932)
 
-Dans ce dernier cas, le surplus de dépense qui en résulte pour la Caisse de
-pensions est financé par l'Etat.
-
-CHAPITRE 6
-Autres droits
 Vacances
 a) en général
 
 Art. 70 1Les titulaires de fonctions publiques ont droit à des vacances
 annuelles, dont la durée est fixée par le Conseil d'Etat en fonction de l'âge et
 du nombre d'années de service.
+
+CHAPITRE 6
+Autres droits
+
 2
 
 Cette durée est au moins équivalente à la durée fixée par le droit privé.
@@ -1249,10 +1247,6 @@ L'autorité qui a nommé décide dans chaque cas la mesure dans laquelle:
 a) le traitement continuera à être versé;
 b) certains jours de congé ou tout ou partie des vacances seront supprimés;
 c) le congé comptera comme temps de service;
-
-15
-
-152.510
 3
 
 Toute décision prise en vertu du présent article doit être approuvée par le
@@ -1267,7 +1261,7 @@ Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra êtr
 partagé avec le père pour autant que la mère y consente.
 d) parental
 
-Art. 74a27) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
+Art. 74a33) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
 la chef-fe de service un congé parental non payé d’une durée maximale de
 trois mois.
 2
@@ -1275,14 +1269,26 @@ trois mois.
 D’entente avec le ou la chef-fe de service, le ou la titulaire de fonction
 publique peut continuer d’occuper son poste à un taux d’activité réduit pendant
 son congé parental.
+
+32)
+33)
+
+er
+
+Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+Introduit par L du 19 février 2008 (FO 2008 N° 16)
+
+15
+
+152.510
 e) d'adoption
 
-Art. 7528) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
+Art. 7534) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
 congé de quatre mois avec maintien du traitement est accordé à la mère ou au
 père. Lorsqu’il s’agit d’un couple relevant du budget de l’Etat, le congé peut, le
 cas échéant, être partagé entre les conjoints.
 
-f) sabbatique pour Art. 75a29) 1Après cinq années d'activité ininterrompue, les membres de la
+f) sabbatique pour Art. 75a35) 1Après cinq années d'activité ininterrompue, les membres de la
 les membres de direction et du personnel enseignant d'un établissement d'enseignement public
 la direction et
 ont le droit d'obtenir de l'autorité de nomination dont ils dépendent directement
@@ -1308,7 +1314,7 @@ réglementaire.
 Temps consacré à
 l'allaitement
 
-Art. 75b30) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
+Art. 75b36) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
 temps consacré à l'allaitement est réputé temps de travail.
 2
 
@@ -1318,28 +1324,11 @@ Conséquences
 d’un congé longue
 durée
 
-Art. 75c31) Les mesures nécessaires pour pallier les conséquences du congé
+Art. 75c37) Les mesures nécessaires pour pallier les conséquences du congé
 non payé dans le domaine des assurances sociales et de la prévoyance
 professionnelle incombent au ou à la titulaire de fonction publique, qui en
 assume également les coûts.
 
-27)
-
-Introduit par L du 19 février 2008 (FO 2008 N° 16)
-Teneur selon L du 19 février 2008 (FO 2008 N° 16)
-29)
-er
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1 janvier 2006 et
-modifié par L du 19 février 2008 (FO 2008 N° 16)
-30)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-31)
-Introduit par L du 19 février 2008 (FO 2008 N° 16)
-28)
-
-16
-
-152.510
 Certificat de travail Art. 76
 
 1
@@ -1364,6 +1353,22 @@ après avoir sollicité les avis prévus par cette dernière.
 
 Il peut déléguer une partie de ses attributions et permettre d'en faire de même
 aux autres autorités chargées de l'application de la présente loi.
+
+34)
+
+Teneur selon L du 19 février 2008 (FO 2008 N° 16)
+er
+Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1 janvier 2006 et
+modifié par L du 19 février 2008 (FO 2008 N° 16)
+36)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+37)
+Introduit par L du 19 février 2008 (FO 2008 N° 16)
+35)
+
+16
+
+152.510
 Service du
 personnel
 
@@ -1419,15 +1424,13 @@ b) par l'autorité de nomination, dans les autres cas.
 b) chef du service
 du personnel
 
-17
-
-152.510
 Art. 81 Le chef du service du personnel est habilité à prendre toutes les
 décisions d'application de la présente loi qui ne sont pas de la compétence
 d'une autre autorité.
+
 Recours
 
-Art. 8232) 1Toute décision prise en vertu de la présente loi par une autorité
+Art. 8238) 1Toute décision prise en vertu de la présente loi par une autorité
 subordonnée ou par un chef de service concernant la situation d'un titulaire de
 fonction publique peut faire l'objet d'un recours au département compétent,
 puis au Tribunal cantonal conformément à la LPJA et à la loi sur l'organisation
@@ -1442,11 +1445,21 @@ Les décisions du Conseil d'Etat relatives à la retraite anticipée (art. 41), 
 fin des rapports de service suite à une suppression de poste (art. 44), au
 renvoi pour justes motifs ou raisons graves (art. 45), au blâme et au
 déplacement dans un autre poste ou une autre fonction (art. 48) et à la
+
+38)
+
+Teneur selon L du 5 novembre 2008 (FO 2008 N° 52) et L du 27 janvier 2010 (FO 2010 N°
+er
+5) avec effet au 1 janvier 2011
+
+17
+
+152.510
 suspension provisoire (art. 51) peuvent faire l'objet d'un recours au Tribunal
 cantonal.
 Procédure
 
-Art. 8333) Sous réserve des dispositions particulières de la présente loi, la
+Art. 8339) Sous réserve des dispositions particulières de la présente loi, la
 LPJA est applicable.
 
 TITRE IV
@@ -1454,26 +1467,38 @@ Dispositions transitoires et finales
 Anciens rapports
 de service
 
-Art. 8434) 1Dès l'entrée en vigueur de la présente loi, les rapports de service
+Art. 8440) 1Dès l'entrée en vigueur de la présente loi, les rapports de service
 existants se poursuivent conformément au nouveau droit.
 2
 
-Abrogé
+Abrogé.
 
 3
 
-Abrogé
+Abrogé.
 
-Art. 8535)
+Art. 8541)
 Ancienne
 allocation de
 ménage
 
-Art. 8636)
+Art. 8642)
 
 1
 
-Abrogé
+Disposition
+transitoire relative
+à la modification
+du 26 mai 2015
+
+Art. 8743) Pour les titulaires de fonctions publiques prenant leur retraite entre
+le 1er janvier 2014 et l'entrée en vigueur de la présente modification, le report
+de l'âge ordinaire de retraite de 62 à 64 ans (art. 32b LCPFPub introduit par la
+loi du 26 juin 2013, avec effet au 1er janvier 2014) n'est pas pris en
+considération s'il mène à une amélioration des conditions de retraite de
+l'intéressé.
+
+Abrogé.
 
 2
 
@@ -1481,39 +1506,11 @@ Les titulaires de fonctions publiques ayant un seul enfant à charge lors de
 l'entrée en vigueur de la présente loi recevront, en sus de l'allocation
 complémentaire mentionnée à l'article 58, l'allocation mensuelle prévue à
 l'alinéa 1 du présent article.
-Art. 8737)
-Art. 8838)
 
-32)
-
-Teneur selon L du 5 novembre 2008 (FO 2008 N° 52) et L du 27 janvier 2010 (FO 2010 N°
-er
-5) avec effet au 1 janvier 2011
-33)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-34)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-35)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-36)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-37)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-38)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-
-18
-
-152.510
+Art. 8844)
 Abrogation du droit Art. 89 La loi concernant le statut général du personnel relevant du budget de
 antérieur
-l'Etat, du 4 février 198139), est abrogée.
+l'Etat, du 4 février 198145), est abrogée.
 Référendum
 
 Art. 90 La présente loi est soumise au référendum facultatif.
@@ -1528,6 +1525,32 @@ l'exécution de la présente loi.
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 18 décembre 1995.
+39)
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+41)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+42)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+43)
+er
+Introduit par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+44)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+45)
+RLN VII 984
+40)
+
+18
+
+152.510
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996, sous réserve des
 articles 34, 40, 52 à 55, 67 et 87.
 Conformément à l'article 89, la loi concernant le statut général du personnel
@@ -1536,14 +1559,10 @@ articles 27, 49 à 68a, 75 à 78, 104b et 104f, alinéa 2.
 Par arrêté du 18 décembre 1996, le Conseil d'Etat a fixé au 1er janvier 1997
 l'entrée en vigueur des articles 34, 40, 52 à 55, 67 et 87 (FO 1996 N° 97).
 
-39)
-
-RLN VII 984
-
 19
 
 152.510
-Tableau des traitements versés par l'Etat40)
+Tableau des traitements versés par l'Etat46)
 aux titulaires de fonctions publiques
 (art. 53 de la loi sur le statut de la fonction publique)
 
@@ -1557,7 +1576,7 @@ Traitements annuels de base au 1er janvier 2013
 – professeur à l'Université
 5. Supplément extraordinaire ..............................
 
-40)
+46)
 
 20
 
@@ -1718,46 +1737,18 @@ Autres dispositions ............................................................
 
 Section 2
 
-60
-61
-
-62
-63
-64
-65
-
-66
-67
-68
-69
-
-Autres droits
-
-Vacances
-a) en général .....................................................................................
-b) pour les membres de direction et du personnel enseignant des
-établissements d'enseignement public ...........................................
-Congés
-22
+52
+53
+54
+55
 
 56
 57
 58
 59
 
-Pension de retraite
-
-En général ..........................................................................................
-Professions pénibles ..........................................................................
-En cas de départ anticipé à la retraite ................................................
-En cas de retraite anticipée décidée par l'autorité de nomination .......
-
-CHAPITRE 6
-
-52
-53
-54
-55
+60
+61
 
 Assurances
 
@@ -1802,13 +1793,36 @@ Section 3
 
 38
 
-70
-71
+62
+63
+64
+65
 
-152.510
+Pension de retraite
+
+Abrogés ..............................................................................................66 à 69
+
+CHAPITRE 6
+
+Autres droits
+
+Vacances
+a) en général .....................................................................................
+b) pour les membres de direction et du personnel enseignant des
+établissements d'enseignement public ...........................................
+Congés
 a) de courte durée .............................................................................
 b) de longue durée .............................................................................
 c) de maternité ..................................................................................
+22
+
+70
+71
+72
+73
+74
+
+152.510
 d) parental .........................................................................................
 e) d'adoption ......................................................................................
 f) sabbatique pour les membres de la direction et du personnel
@@ -1837,9 +1851,6 @@ Procédure .....................................................................
 
 TITRE IV
 
-72
-73
-74
 74a
 75
 
@@ -1856,7 +1867,7 @@ Dispositions transitoires et finales
 Anciens rapports de service ...............................................................
 Abrogé ................................................................................................
 Ancienne allocation de ménage .........................................................
-Abrogé ................................................................................................
+Disposition transitoire relative à la modification du 26 mai 2015 ..........
 Abrogé ................................................................................................
 Abrogation du droit antérieur ..............................................................
 Référendum .......................................................................................
