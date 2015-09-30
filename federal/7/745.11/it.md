@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Ordinanza del 4 novembre 2009 sul trasporto di viaggiatori (OTV)"
 short: "OTV"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20130701-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasporto di viaggiatori
 745.11
 
 (OTV)
-del 4 novembre 2009 (Stato 1° luglio 2013)
+del 4 novembre 2009 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 63 capoverso 1 della legge del 20 marzo 20091 sul trasporto
@@ -144,9 +144,9 @@ collegamento;
 
 RS 700
 
-745.11
+Trasporto di viaggiatori. O
 
-Ordinanza
+745.11
 
 b.
 
@@ -302,9 +302,9 @@ economicamente sostenibile, in particolare soltanto se interessi essenziali in
 materia di pianificazione del territorio e di protezione dell’ambiente non vi si
 oppongono;
 
-745.11
+Trasporto di viaggiatori. O
 
-Ordinanza
+745.11
 
 b.
 
@@ -412,10 +412,8 @@ una messa a concorso prevede una durata di validità inferiore.
 
 sione può essere rilasciata o rinnovata per un periodo più lungo, ma non superiore a
 25 anni.
-4 La durata della concessione per gli impianti di trasporto a fune è di 25 anni. La
+4 ...9
 
-concessione può essere rilasciata o rinnovata per una durata inferiore se l’impresa di
-trasporto lo richiede.
 Art. 16
 
 Rinnovo della concessione
@@ -427,11 +425,13 @@ Art. 17
 
 Modifica della concessione
 
-1 L’UFT può modificare la concessione durante il suo periodo di validità.9
+1 L’UFT può modificare la concessione durante il suo periodo di validità.10
+
 6
 7
 8
 9
+10
 
 6
 
@@ -441,12 +441,13 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 201
 (RU 2013 1695).
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1695).
+Abrogato dal n. III dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1695).
 
-745.11
+Trasporto di viaggiatori. O
 
-Ordinanza
+745.11
 
 2 Le deroghe alla concessione di lieve entità, in particolare per quanto concerne la
 
@@ -478,7 +479,7 @@ derazione per quanto concerne l’adempimento degli obblighi.
 
 pubblico mediante contributi d’esercizio o d’investimento, l’impresa concessionaria
 garantisce l’osservanza delle prescrizioni relative alla presentazione dei conti di cui
-all’articolo 35 LTV.10
+all’articolo 35 LTV.11
 4 I contratti d’esercizio sono inviati all’UFT per informazione.
 
 Art. 20
@@ -494,15 +495,15 @@ Ritiro della concessione
 Se intende rinunciare alla sua attività, il titolare della concessione deve presentare
 una domanda di ritiro all’UFT. Esso non può cessare l’esercizio prima del ritiro
 della concessione.
-Art. 2211
+Art. 2212
 
 Revoca della concessione
 (art. 9 cpv. 3 e 4 LTV)
 
 L’UFT revoca la concessione interamente o parzialmente se non sono più soddisfatte
 le condizioni per il rilascio.
-10
 11
+12
 
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1695).
@@ -536,7 +537,7 @@ immatricolazione cantonali o alle aziende e organizzazioni da queste abilitate e
 garantiscono un’esecuzione conforme alle prescrizioni. Esse rendono conto all’UFT
 delle verifiche effettuate.
 
-Art. 2512
+Art. 2513
 
 Immatricolazione dei veicoli
 
@@ -567,18 +568,18 @@ che e degli esami eccezionali dei veicoli stradali dopo la loro immatricolazione
 
 battelli dopo la loro immatricolazione.
 
-12
+13
 
 8
 
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1695).
 
-745.11
-
-Ordinanza
+Trasporto di viaggiatori. O
 
 Art. 28
+
+745.11
 
 Sostituzione, trasformazione e non conformità dei veicoli
 
@@ -615,7 +616,7 @@ d.
 
 l’impresa garantisce il rispetto delle disposizioni legali.
 
-Art. 30a13
+Art. 30a14
 
 Esonerazione dagli obblighi fondamentali
 (art. 7 cpv. 3 LTV)
@@ -635,7 +636,7 @@ Modifica e trasferimento dell’autorizzazione
 
 L’autorizzazione può essere modificata o trasferita su domanda del titolare.
 
-13
+14
 
 Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
 
@@ -714,11 +715,11 @@ c.
 le corse analoghe al servizio di linea, in particolare il trasporto su richiesta e
 le corse collettive.
 
-745.11
-
-Ordinanza
+Trasporto di viaggiatori. O
 
 Art. 39
+
+745.11
 
 Deroghe alla privativa sul trasporto di viaggiatori
 (art. 5 LTV)
@@ -867,7 +868,7 @@ sono fatte salve le deroghe previste dagli accordi internazionali;
 
 g.
 
-tutte le imprese partecipanti dispongono di un’assicurazione minima conformemente all’articolo 3 dell’ordinanza del 20 novembre 195914 sull’assicurazione dei veicoli, che si applica in tutti gli Stati interessati;
+tutte le imprese partecipanti dispongono di un’assicurazione minima conformemente all’articolo 3 dell’ordinanza del 20 novembre 195915 sull’assicurazione dei veicoli, che si applica in tutti gli Stati interessati;
 
 h.
 
@@ -882,15 +883,15 @@ disposizioni concernenti i tempi di guida e di riposo dei conducenti.
 2 L’autorizzazione può essere rilasciata soltanto se è stata approvata da tutti gli Stati
 
 interessati.
-14
+15
 
 12
 
 RS 741.31
 
-745.11
+Trasporto di viaggiatori. O
 
-Ordinanza
+745.11
 
 3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
 
@@ -1052,11 +1053,11 @@ Informazioni ai passeggeri
 
 14
 
-745.11
-
-Ordinanza
+Trasporto di viaggiatori. O
 
 Art. 53
+
+745.11
 
 Veicoli
 
@@ -1085,7 +1086,7 @@ Capitolo 4: Contratto di trasporto
 Sezione 1:
 Trasporto di viaggiatori nel traffico concessionario e nel trasporto
 internazionale autorizzato
-Art. 55a15
+Art. 55a16
 
 Obblighi relativi alle tariffe
 (art. 15 LTV)
@@ -1100,7 +1101,7 @@ ed equilibrare i gradi di utilizzo dei veicoli e dell’infrastruttura.
 
 più corse, dev’essere possibile modificarne la validità mediante il pagamento di un
 adeguato supplemento.
-Art. 5616
+Art. 5617
 
 Trasporto diretto nel traffico concessionario
 (art. 16 LTV)
@@ -1110,8 +1111,8 @@ Trasporto diretto nel traffico concessionario
 singoli agglomerati e regioni all’interno e all’esterno di organizzazioni ai sensi
 dell’articolo 17 LTV.
 
-15
 16
+17
 
 Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
@@ -1194,22 +1195,22 @@ le condizioni contrattuali che, per quanto ammissibile, derogano alle disposizio
 
 2 Sono fatte salve le deroghe previste dagli accordi internazionali.
 
+16
+
+Trasporto di viaggiatori. O
+
 Art. 59
 
+745.11
+
 Esclusione dal trasporto in generale
-(art. 22 cpv. 1 LTV)
+(art. 12 cpv. 2 LTV)18
 
 1 L’impresa può escludere dal trasporto le persone che:
 
 a.
 
-16
-
 sono in stato di ebrietà oppure sotto l’influsso di stupefacenti;
-
-745.11
-
-Ordinanza
 
 b.
 
@@ -1267,6 +1268,9 @@ Mancata coincidenza nel traffico concessionario
 1 Se il ritardo o la soppressione di una corsa nel traffico concessionario impedisce
 
 loro di proseguire il viaggio con la corsa prevista nell’orario, i viaggiatori possono:
+
+18
+
 a.
 
 rinunciare al proseguimento del viaggio e chiedere il rimborso del prezzo del
@@ -1275,6 +1279,15 @@ viaggio e del trasporto dei bagagli per il percorso non effettuato;
 b.
 
 chiedere il trasporto gratuito per sé e per i bagagli fino alla stazione di partenza con la prima corsa adatta come pure il rimborso degli importi pagati;
+
+Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
+sulle pubblicazioni ufficiali (RS 170.512)
+
+17
+
+745.11
+
+Trasporto di viaggiatori
 
 c.
 
@@ -1291,12 +1304,6 @@ acconsentire al proseguimento del viaggio con un altro vettore di trasporto.
 
 borso delle spese supplementari, al massimo tuttavia per un pernottamento e una
 prima colazione.
-17
-
-745.11
-
-Trasporto di viaggiatori
-
 3 I viaggiatori devono annunciare le loro pretese senza indugio, altrimenti ne per-
 
 dono il diritto.
@@ -1316,8 +1323,8 @@ Bagagli a mano esclusi
 a.
 
 le materie e gli oggetti il cui trasporto è vietato, in particolare in base
-all’ordinanza del 29 novembre 200217 concernente il trasporto di merci pericolose su strada (SDR) oppure alle disposizioni d’esecuzione emanate dal
-DATEC in virtù dell’articolo 1 dell’ordinanza del 4 novembre 200918 sul
+all’ordinanza del 29 novembre 200219 concernente il trasporto di merci pericolose su strada (SDR) oppure alle disposizioni d’esecuzione emanate dal
+DATEC in virtù dell’articolo 1 dell’ordinanza del 4 novembre 200920 sul
 trasporto di merci (OTM);
 
 b.
@@ -1341,6 +1348,18 @@ l’impresa può ispezionare il contenuto del bagaglio a mano in presenza del vi
 
 Esse determinano se e per quali animali deve essere pagato un prezzo di trasporto.
 
+19
+20
+
+18
+
+RS 741.621
+RS 742.411
+
+Trasporto di viaggiatori. O
+
+745.11
+
 Sezione 2: Trasporto di bagagli
 Art. 64
 
@@ -1348,18 +1367,11 @@ Bagagli esclusi dal trasporto nel traffico concessionario
 
 1 Non possono essere inviati come bagagli:
 
-17
-18
-19
-20
-
-18
-
 a.
 
 le materie e gli oggetti il cui trasporto è vietato, in particolare in base alla
-SDR19 oppure alle disposizioni d’esecuzione emanate dal DATEC in virtù
-dell’articolo 1 OTM20;
+SDR21 oppure alle disposizioni d’esecuzione emanate dal DATEC in virtù
+dell’articolo 1 OTM22;
 
 b.
 
@@ -1369,18 +1381,10 @@ imballaggio;
 c.
 
 animali viventi.
-RS 741.621
-RS 742.411
-RS 741.621
-RS 742.411
-
-745.11
-
-Ordinanza
 
 2 Se vi è il sospetto che siano trasportate cose escluse dal trasporto, l’impresa può
-ispezionare i bagagli.
 
+ispezionare i bagagli.
 Art. 65
 
 Trasporto di bagagli nel traffico concessionario
@@ -1420,7 +1424,18 @@ Termine di riconsegna nel traffico concessionario
 per la riconsegna a partire dalle 9.00 del secondo giorno successivo.
 2 I bagagli depositati dopo le 19.00 sono considerati depositati il giorno successivo.
 
+21
+22
+
+RS 741.621
+RS 742.411
+
+19
+
+745.11
 Art. 68
+
+Trasporto di viaggiatori
 
 Riconsegna nel traffico concessionario
 
@@ -1439,13 +1454,7 @@ Termine di ritiro nel traffico concessionario
 (art. 26 cpv. 3 LTV)
 
 Nel traffico concessionario, le tariffe disciplinano il termine per il ritiro.
-
-19
-
-745.11
 Art. 70
-
-Trasporto di viaggiatori
 
 Vendita dei bagagli non ritirati nel traffico concessionario
 (art. 26 cpv. 3 e sezione 9 LTV)
@@ -1497,6 +1506,12 @@ anno dopo la domanda di riconsegna, l’impresa deve avvisarne l’avente diritt
 2 L’avente diritto può esigere, entro 30 giorni dall’avviso, che i bagagli gli siano
 
 riconsegnati gratuitamente in una stazione svizzera opportuna. In questo caso, egli
+20
+
+Trasporto di viaggiatori. O
+
+745.11
+
 ha diritto a un’indennità per la riconsegna ritardata. Deve però restituire l’indennità
 per la perdita, previa deduzione delle eventuali spese di cui all’articolo 71 capoverso 3 lettera b.
 3 L’impresa dispone dei bagagli di cui non è chiesta la riconsegna o che sono ritro-
@@ -1511,13 +1526,8 @@ Danneggiamento e perdita parziale nel traffico concessionario
 
 una perdita parziale:
 a.
-20
 
 sono stati da essa scoperti o presunti;
-
-745.11
-
-Ordinanza
 
 b.
 
@@ -1566,6 +1576,13 @@ Cause particolari di danno nel traffico concessionario
 (art. 27 cpv. 3 secondo periodo LTV)
 
 Nel traffico concessionario, si presume una causa di danno diversa dal trasporto se:
+
+21
+
+745.11
+
+Trasporto di viaggiatori
+
 a.
 
 i bagagli, per loro stessa natura, sono esposti al rischio di rottura, ruggine,
@@ -1588,12 +1605,7 @@ e.
 
 il mittente ha violato una disposizione sull’ammissione di bagagli al trasporto.
 
-21
-
-745.11
 Art. 76
-
-Trasporto di viaggiatori
 
 Veicoli a motore accompagnati (carico di autoveicoli)
 (art. 27 LTV)
@@ -1625,6 +1637,12 @@ valore attuale non supera i 50 franchi possono essere vendute all’incanto o a 
 
 rapido deterioramento possono essere vendute immediatamente. Il ricavo della vendita sostituisce la cosa.
 
+22
+
+Trasporto di viaggiatori. O
+
+745.11
+
 Capitolo 5: Controlli, obblighi di collaborazione e trattamento di dati
 Art. 78
 
@@ -1644,12 +1662,6 @@ l’accesso a impianti, installazioni e veicoli.
 siano effettuati correttamente, in particolare per quanto riguarda i tempi di guida e di
 riposo dei conducenti. Nell’ambito di questi controlli, le persone autorizzate possono
 in particolare:
-22
-
-745.11
-
-Ordinanza
-
 a.
 
 verificare i libri contabili e altri documenti aziendali dell’impresa;
@@ -1662,7 +1674,7 @@ procurarsi in loco copie o estratti dei libri contabili e dei documenti.
 
 o incidenti, devono essere annunciate immediatamente all’UFT e alla clientela
 interessata.
-5 Per il resto, si applica l’ordinanza del 28 giugno 200021 concernente le inchieste
+5 Per il resto, si applica l’ordinanza del 28 giugno 200023 concernente le inchieste
 sugli infortuni.
 
 Art. 79
@@ -1702,6 +1714,17 @@ ripartizione territoriale degli abbonamenti.
 2 I dati possono essere utilizzati anche da altri Uffici federali e dai Cantoni a fini
 
 statistici e di studio.
+
+23
+
+RS 742.161
+
+23
+
+745.11
+
+Trasporto di viaggiatori
+
 Art. 80
 
 Elenchi
@@ -1721,16 +1744,6 @@ Art. 81
 giatori o le disposizioni della concessione o dell’autorizzazione, l’UFT concede
 all’impresa un termine entro il quale conformarsi ai suoi obblighi, avvertendola che,
 in caso di mancato adempimento, saranno disposte sanzioni amministrative.
-21
-
-RS 742.161
-
-23
-
-745.11
-
-Trasporto di viaggiatori
-
 2 L’UFT può disporre sanzioni amministrative quando:
 
 a.
@@ -1766,19 +1779,32 @@ Art. 82
 Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
+
+24
+25
+
+24
+
 1.
 
-ordinanza del 25 novembre 199822 sulla concessione per il trasporto di viaggiatori,
+ordinanza del 25 novembre 199824 sulla concessione per il trasporto di viaggiatori,
 
 2.
 
-ordinanza del 5 novembre 198623 sul trasporto pubblico.
+ordinanza del 5 novembre 198625 sul trasporto pubblico.
+
+[RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547]
+[RU 1986 1991, 1994 1848 2714, 1996 3035, 1999 719, 2004 2697]
+
+Trasporto di viaggiatori. O
 
 Art. 83
 
+745.11
+
 Modifica del diritto vigente
 
-…24
+…26
 Art. 84
 
 Disposizioni transitorie
@@ -1797,21 +1823,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-22
-23
-24
+26
 
-24
-
-[RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547]
-[RU 1986 1991, 1994 1848 2714, 1996 3035, 1999 719, 2004 2697]
 La mod. può essere consultata alla RU 2009 6027.
+
+25
 
 745.11
 
-Ordinanza
+Trasporto di viaggiatori
 
-Allegato25
+Allegato27
 (art. 12 cpv. 2 e 48 cpv. 2)
 I
 Tutte le domande di concessione devono contenere:
@@ -1876,7 +1898,9 @@ informazioni sulle condizioni di lavoro e sui contratti collettivi di lavoro.
 II
 Le domande di concessione per autobus devono contenere, oltre a quanto menzionato nel numero I:
 
-25
+27
+
+26
 
 a.
 
@@ -1890,11 +1914,9 @@ strada.
 
 Aggiornato dal n. II dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
 
-25
+Trasporto di viaggiatori. O
 
 745.11
-
-Trasporto di viaggiatori
 
 III
 Le domande di concessione per le imprese filoviarie devono contenere, oltre a
@@ -1919,7 +1941,7 @@ V
 Le domande di concessione per le ferrovie devono contenere, oltre a quanto menzionato nel numero I:
 a.
 
-l’attestazione del diritto di utilizzare l’infrastruttura ferroviaria conformemente all’articolo 5 della legge federale del 20 dicembre 195726 sulle ferrovie o all’articolo 3 dell’ordinanza del 25 novembre 199827 concernente
+l’attestazione del diritto di utilizzare l’infrastruttura ferroviaria conformemente all’articolo 5 della legge federale del 20 dicembre 195728 sulle ferrovie o all’articolo 3 dell’ordinanza del 25 novembre 199829 concernente
 l’accesso alla rete ferroviaria;
 
 b.
@@ -1931,10 +1953,8 @@ del 25 novembre 1998 concernente l’accesso alla rete ferroviaria.
 VI
 1. Le domande di autorizzazione federale devono contenere:
 
-26
-27
-
-26
+28
+29
 
 a.
 
@@ -1954,13 +1974,6 @@ d.
 
 la durata (tutto l’anno o stagionale) del servizio di trasporto;
 
-RS 742.101
-RS 742.122
-
-Ordinanza
-
-745.11
-
 e.
 
 la frequenza del servizio di trasporto;
@@ -1968,6 +1981,14 @@ la frequenza del servizio di trasporto;
 f.
 
 l’orario;
+RS 742.101
+RS 742.122
+
+27
+
+745.11
+
+Trasporto di viaggiatori
 
 g.
 
@@ -2010,10 +2031,4 @@ nel traffico internazionale di battelli, i dati secondo il numero IV e nel traff
 
 2. Si devono utilizzare i moduli disponibili presso l’UFT.
 
-27
-
-745.11
-
 28
-
-Trasporto di viaggiatori

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Verordnung vom 4. November 2009 über die Personenbeförderung (VPB)"
 short: "VPB"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20130701-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 745.11
 
 (VPB)
-vom 4. November 2009 (Stand am 1. Juli 2013)
+vom 4. November 2009 (Stand am 1. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 63 Absatz 1 des Personenbeförderungsgesetzes
@@ -100,8 +100,8 @@ Personenbeförderung erfolgt.
 Auflagen verbunden werden.
 
 2. Kapitel:
-Konzessionen und Bewilligungen für die Personenbeförderung
-im Binnenverkehr
+Konzessionen und Bewilligungen für die Personenbeförderung im
+Binnenverkehr
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 5
 
@@ -140,13 +140,14 @@ a.
 2
 
 die fahrplanmässigen Verkehrsverbindungen zwischen bestimmten Ausgangs- und Endpunkten, wobei die Fahrgäste an im Fahrplan festgelegten
-Haltestellen aufgenommen und abgesetzt werden (Linienverkehr), mit Erschliessungsfunktion;
+Haltestellen aufgenommen und abgesetzt werden (Linienverkehr), mit
+Erschliessungsfunktion;
 
 SR 700
 
-745.11
+Personenbeförderung. V
 
-Verordnung
+745.11
 
 b.
 
@@ -229,7 +230,8 @@ Personenbeförderung
 
 e.
 
-Fahrten, mit denen vorab gebildete Fahrgastgruppen von einem gemeinsamen Ausgangspunkt zu einem gemeinsamen Reiseziel befördert werden, sofern die Beförderung im Rahmen eines Pauschalreiseangebots erfolgt;
+Fahrten, mit denen vorab gebildete Fahrgastgruppen von einem gemeinsamen Ausgangspunkt zu einem gemeinsamen Reiseziel befördert werden,
+sofern die Beförderung im Rahmen eines Pauschalreiseangebots erfolgt;
 
 f.
 
@@ -256,8 +258,8 @@ Konzessionen und Bewilligungen für Linien
 stimmten Linien erteilt.
 2 Als Linie gelten alle durchgehenden Fahrten von Kursen mit gleichen Anfangs-
 
-und Endpunkten, einschliesslich Verstärkungs-, Früh- und Spätkursen auf Teilstrecken. Als Anfangs- und Endpunkte können auch Knotenpunkte gelten und Punkte,
-an denen die Erschliessungsfunktion ändert.
+und Endpunkten, einschliesslich Verstärkungs-, Früh- und Spätkursen auf Teilstrecken. Als Anfangs- und Endpunkte können auch Knotenpunkte gelten und
+Punkte, an denen die Erschliessungsfunktion ändert.
 3 Angebote
 
 mit unterschiedlicher Erschliessungsfunktion auf derselben Strecke
@@ -291,9 +293,9 @@ Voraussetzungen der Erteilung
 
 4
 
-745.11
+Personenbeförderung. V
 
-Verordnung
+745.11
 
 a.
 
@@ -397,10 +399,8 @@ eine Ausschreibung eine kürzere Geltungsdauer vorgesehen hat.
 3 Bei längerer Amortisationsdauer der Betriebsmittel kann die Konzession für eine
 
 längere Dauer, jedoch höchstens für 25 Jahre erteilt oder erneuert werden.
-4 Bei Seilbahnen beträgt die Dauer der Konzession 25 Jahre. Sie kann für eine
+4 …9
 
-kürzere Dauer erteilt oder erneuert werden, wenn das Transportunternehmen dies
-beantragt.
 Art. 16
 
 Erneuerung der Konzession
@@ -412,12 +412,13 @@ Art. 17
 
 Änderung der Konzession
 
-1 Das BAV kann die Konzession während ihrer Dauer ändern.9
+1 Das BAV kann die Konzession während ihrer Dauer ändern.10
 
 6
 7
 8
 9
+10
 
 6
 
@@ -427,12 +428,14 @@ Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1695).
 Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1695).
+Aufgehoben durch Ziff. III der V vom 2. Sept. 2015, mit Wirkung seit 1. Okt. 2015
+(AS 2015 3167).
 Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1695).
 
-745.11
+Personenbeförderung. V
 
-Verordnung
+745.11
 
 2 Geringfügige
 
@@ -467,7 +470,7 @@ Erfüllung der Pflichten verantwortlich.
 3 Werden Rechte und Pflichten eines von der öffentlichen Hand durch Betriebs- oder
 
 Investitionsbeiträge mitfinanzierten Verkehrsangebotes übertragen, so stellt das
-konzessionierte Unternehmen sicher, dass für das übertragene Angebot die Vorschriften über die Rechnungslegung nach Artikel 35 PBG eingehalten werden.10
+konzessionierte Unternehmen sicher, dass für das übertragene Angebot die Vorschriften über die Rechnungslegung nach Artikel 35 PBG eingehalten werden.11
 4 Die Betriebsverträge sind dem BAV zur Kenntnisnahme zuzustellen.
 
 Art. 20
@@ -484,7 +487,7 @@ Will die Inhaberin der Konzession ihre Tätigkeit aufgeben, so muss sie beim BAV
 ein Gesuch um Aufhebung der Konzession stellen. Sie darf vor der Aufhebung der
 Konzession den Betrieb nicht einstellen.
 
-10
+11
 
 Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1695).
@@ -492,7 +495,7 @@ Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 7
 
 745.11
-Art. 2211
+Art. 2212
 
 Personenbeförderung
 
@@ -523,7 +526,7 @@ Strassen- und Schiffsverkehr.
 Zulassungsbehörden oder den von diesen autorisierten Betrieben und Organisationen
 übertragen, wenn sie für die vorschriftsgemässe Durchführung Gewähr bieten. Sie
 erstatten dem BAV Bericht über die vorgenommenen Prüfungen.
-Art. 2512
+Art. 2513
 
 Zulassung der Fahrzeuge
 
@@ -543,8 +546,8 @@ Konzession erforderlichen Strassenfahrzeuge und Schiffe in ständiger Einsatzber
 
 zen.
 
-11
 12
+13
 
 8
 
@@ -553,11 +556,11 @@ Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1695).
 
-745.11
-
-Verordnung
+Personenbeförderung. V
 
 Art. 27
+
+745.11
 
 Prüfung nach der Zulassung
 
@@ -591,11 +594,13 @@ Voraussetzungen der Erteilung
 Eine Bewilligung darf nur erteilt werden, wenn:
 a.
 
-keine bestehenden Angebote des öffentlichen Verkehrs in ihrem Bestand gefährdet werden;
+keine bestehenden Angebote des öffentlichen Verkehrs in ihrem Bestand
+gefährdet werden;
 
 b.
 
-keine bestehenden und von der öffentlichen Hand durch Betriebs- oder Investitionsbeiträge mitfinanzierten Verkehrsangebote wesentlich konkurrenziert werden;
+keine bestehenden und von der öffentlichen Hand durch Betriebs- oder
+Investitionsbeiträge mitfinanzierten Verkehrsangebote wesentlich konkurrenziert werden;
 
 c.
 
@@ -606,7 +611,7 @@ d.
 
 das Unternehmen für die Einhaltung der gesetzlichen Bestimmungen Gewähr bietet.
 
-Art. 30a13
+Art. 30a14
 
 Befreiung von den Grundpflichten
 (Art. 7 Abs. 3 PBG)
@@ -614,7 +619,7 @@ Befreiung von den Grundpflichten
 Für die Personenbeförderung von geringer Bedeutung nach Artikel 7 PBG ist das
 Unternehmen von den Grundpflichten nach den Artikeln 12–16 PBG befreit.
 
-13
+14
 
 Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1695).
@@ -685,11 +690,11 @@ im grenzüberschreitenden Verkehr befördert werden.
 innerhalb der Schweiz befördert werden (Kabotageverbot).
 10
 
-745.11
-
-Verordnung
+Personenbeförderung. V
 
 Art. 38
+
+745.11
 
 Personenbeförderungen mit eidgenössischer Bewilligung
 
@@ -740,7 +745,8 @@ f.
 
 Fahrten des touristischen Verkehrs, mit denen vorab gebildete Reisegruppen
 an einem gemeinsamen Reiseziel abgesetzt und von dort mit einer späteren
-Fahrt des gleichen Unternehmens an den gemeinsamen Ausgangspunkt zurückgeführt werden, sofern für die Fahrgäste neben der Beförderungsleistung im Rahmen eines Angebotspaketes die Unterbringung am Zielort vorgesehen ist (Pendelfahrten mit Unterbringung);
+Fahrt des gleichen Unternehmens an den gemeinsamen Ausgangspunkt
+zurückgeführt werden, sofern für die Fahrgäste neben der Beförderungsleistung im Rahmen eines Angebotspaketes die Unterbringung am Zielort vorgesehen ist (Pendelfahrten mit Unterbringung);
 
 g.
 
@@ -837,12 +843,14 @@ die Unternehmen für die Einhaltung der gesetzlichen Bestimmungen Gewähr bieten
 
 b.
 
-keine bewilligten Verkehrsangebote auf der Strasse in ihrem Bestand wesentlich gefährdet werden, ausser wenn auf einer bestimmten Linie nur ein
-einziges Verkehrsangebot besteht;
+keine bewilligten Verkehrsangebote auf der Strasse in ihrem Bestand
+wesentlich gefährdet werden, ausser wenn auf einer bestimmten Linie nur
+ein einziges Verkehrsangebot besteht;
 
 c.
 
-das vergleichbare Verkehrsangebot auf der Schiene auf entsprechenden Linien oder Linienabschnitten nicht wesentlich konkurrenziert wird;
+das vergleichbare Verkehrsangebot auf der Schiene auf entsprechenden
+Linien oder Linienabschnitten nicht wesentlich konkurrenziert wird;
 
 d.
 
@@ -852,9 +860,9 @@ e.
 
 die Fahrten mit Fahrzeugen durchgeführt werden, die dem Transportunternehmen unmittelbar zur Verfügung stehen;
 
-745.11
+Personenbeförderung. V
 
-Verordnung
+745.11
 
 f.
 
@@ -864,7 +872,8 @@ internationalen Abkommen;
 
 g.
 
-sämtliche beteiligten Unternehmen über eine Mindestversicherung nach Artikel 3 der Verkehrsversicherungsverordnung vom 20. November 195914
+sämtliche beteiligten Unternehmen über eine Mindestversicherung nach
+Artikel 3 der Verkehrsversicherungsverordnung vom 20. November 195915
 verfügen, die in sämtlichen betroffenen Staaten gilt;
 
 h.
@@ -902,9 +911,9 @@ Verzicht auf die Bewilligung
 1 Die Bewilligungsinhaberin kann jederzeit auf die Bewilligung verzichten. Sie muss
 
 den Verzicht begründen.
-2 Der Verzicht wird drei Monate, nachdem die Bewilligungsbehörde die Verzichter-
+2 Der Verzicht wird drei Monate, nachdem die Bewilligungsbehörde die Verzicht-
 
-klärung erhalten hat, wirksam.
+erklärung erhalten hat, wirksam.
 3 Wird der Verzicht mit fehlender Nachfrage begründet, so beträgt die Frist einen
 
 Monat.
@@ -912,7 +921,7 @@ Monat.
 
 Kunden sowie der Öffentlichkeit bekannt zu machen.
 
-14
+15
 
 SR 741.31
 
@@ -1004,9 +1013,7 @@ a.
 
 die beteiligten Unternehmen;
 
-745.11
-
-Verordnung
+Personenbeförderung. V
 
 b.
 
@@ -1023,6 +1030,8 @@ die Bewilligungsnummer;
 e.
 
 das Abfahrts- und das Ankunftsdatum;
+
+745.11
 
 f.
 
@@ -1046,9 +1055,12 @@ Art. 53
 
 Fahrzeuge
 
-1 Die Fahrten dürfen nur mit Fahrzeugen durchgeführt werden, die auf in der Bewil-
+1 Die
 
-ligung genannte Unternehmen zugelassen sind. In einer vorübergehenden, aussergewöhnlichen und unvorhersehbaren Situation, ausgenommen bei Kapazitätsengpässen, dürfen Fahrzeuge von anderen Unternehmen eingesetzt werden.
+Fahrten dürfen nur mit Fahrzeugen durchgeführt werden, die auf in der
+Bewilligung genannte Unternehmen zugelassen sind. In einer vorübergehenden,
+aussergewöhnlichen und unvorhersehbaren Situation, ausgenommen bei Kapazitätsengpässen, dürfen Fahrzeuge von anderen Unternehmen eingesetzt werden.
+
 2 Die eingesetzten Fahrzeuge sind am Sitz der Bewilligungsinhaberin zu immatriku-
 
 lieren.
@@ -1063,19 +1075,6 @@ Zuständigkeit
 
 Für die Erteilung und den Widerruf von Bewilligungen ist das UVEK zuständig. Das
 BAV ist zuständig für die Erneuerung und die Änderung der Bewilligungen.
-Art. 55a15
-
-Tarifpflicht
-(Art. 15 PBG)
-
-1 Für die Bestimmung der Tarifhöhe sind insbesondere die Reisedistanz, der Kom-
-
-fort der Fahrzeuge sowie die Attraktivität des Angebotes und der Anschlussverbindungen massgebend.
-
-15
-
-Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
 
 15
 
@@ -1083,6 +1082,18 @@ Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
 
 Personenbeförderung
 
+4. Kapitel: Transportvertrag
+1. Abschnitt:
+Personentransport im konzessionierten Verkehr und im bewilligten
+grenzüberschreitenden Verkehr
+Art. 55a16
+
+Tarifpflicht
+(Art. 15 PBG)
+
+1 Für die Bestimmung der Tarifhöhe sind insbesondere die Reisedistanz, der Kom-
+
+fort der Fahrzeuge sowie die Attraktivität des Angebotes und der Anschlussverbindungen massgebend.
 2 Die Unternehmen stimmen ihre Tarifgestaltungen zur Dämpfung der Nachfrage-
 
 spitzen sowie zur Glättung der Auslastung der Fahrzeuge und der Infrastruktur
@@ -1091,12 +1102,7 @@ untereinander ab.
 
 sind, muss die Bindung durch einen angemessenen Aufpreis aufgehoben werden
 können.
-
-4. Kapitel: Transportvertrag
-1. Abschnitt:
-Personentransport im konzessionierten Verkehr und
-im bewilligten grenzüberschreitenden Verkehr
-Art. 5616
+Art. 5617
 
 Direkter Verkehr im konzessionierten Verkehr
 (Art. 16 PBG)
@@ -1131,22 +1137,26 @@ Fahrausweis
 1 Die Reisenden müssen gültige Fahrausweise besitzen. Sie müssen sie für die Dauer
 
 der Fahrt aufbewahren und auf Verlangen den Kontrollberechtigten vorweisen.
+
+16
+17
+
+16
+
+Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1695).
+
+Personenbeförderung. V
+
+745.11
+
 2 Die Tarife können die Reisenden verpflichten, ihre Fahrausweise zu entwerten.
 
 Diese Pflicht ist an den Stationen bekannt zu machen und, soweit möglich, an den
 Fahrzeugen anzuzeigen.
 3 Ein auf den Namen lautender Fahrausweis ist nicht übertragbar.
-
-16
-
-16
-
-Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1695).
-
-745.11
-
-Verordnung
 
 Art. 58
 
@@ -1191,7 +1201,8 @@ die Vertragsbedingungen, die, soweit zulässig, von den gesetzlichen Bestimmunge
 Art. 59
 
 Ausschluss vom Transport im Allgemeinen
-(Art. 22 Abs. 1 PBG)
+
+(Art. 12 Abs. 2 PBG)18
 
 1 Das Unternehmen kann Personen vom Transport ausschliessen, die:
 
@@ -1205,16 +1216,29 @@ sich ungebührlich benehmen;
 
 c.
 
-die Benützungs- und Verhaltensvorschriften oder die darauf gestützten Anordnungen des Personals nicht befolgen.
+die Benützungs- und Verhaltensvorschriften oder die darauf gestützten
+Anordnungen des Personals nicht befolgen.
 
 2 Kinder können aus Sicherheitsgründen vom Transport mit gewissen Verkehrsmit-
 
 teln ausgeschlossen werden, unabhängig davon, ob sie von Erwachsenen begleitet
 sind oder nicht.
+
+18
+
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+
+17
+
+745.11
+
+Personenbeförderung
+
 Art. 60
 
-Ausschluss vom Transport im konzessionierten Verkehr
-zur Ausübung eines Sports
+Ausschluss vom Transport im konzessionierten Verkehr zur
+Ausübung eines Sports
 (Art. 12 Abs. 2 PBG)
 
 1 Im konzessionierten Verkehr kann das Unternehmen Personen vom Transport zur
@@ -1227,12 +1251,6 @@ Transport zur Ausübung eines Sports ausschliessen und ihr im Wiederholungsfall
 oder in schwerwiegenden Fällen den Fahrausweis entziehen kann, wenn die betreffende Person im Gebiet, das vom Unternehmen bedient wird, unmittelbar vor dem
 beabsichtigten Transport Dritte gefährdet hat und Grund zur Annahme besteht, dass
 sie weiterhin Dritte gefährden wird.
-
-17
-
-745.11
-
-Personenbeförderung
 
 3 Eine Gefährdung Dritter kann namentlich darin bestehen, dass die betreffende
 
@@ -1269,11 +1287,13 @@ auf die Weiterreise verzichten und den Preis der Fahrt und des Gepäcktransports
 
 b.
 
-die unentgeltliche Rückreise und Rückbeförderung des Gepäcks zur Ausgangsstation mit dem nächsten geeigneten Kurs sowie die Erstattung der bezahlten Beträge verlangen;
+die unentgeltliche Rückreise und Rückbeförderung des Gepäcks zur Ausgangsstation mit dem nächsten geeigneten Kurs sowie die Erstattung der
+bezahlten Beträge verlangen;
 
 c.
 
-die Weiterreise mit dem nächsten geeigneten Kurs antreten; das Unternehmen muss den Fahrausweis wenn nötig ändern (Verlängerung der Geltungsdauer, Streckenwechsel, Gültigkeitsvermerk für eine höhere Klasse oder eine andere Fahrzeuggattung), ohne einen Preiszuschlag zu verlangen;
+die Weiterreise mit dem nächsten geeigneten Kurs antreten; das Unternehmen muss den Fahrausweis wenn nötig ändern (Verlängerung der Geltungsdauer, Streckenwechsel, Gültigkeitsvermerk für eine höhere Klasse oder
+eine andere Fahrzeuggattung), ohne einen Preiszuschlag zu verlangen;
 
 d.
 
@@ -1285,7 +1305,14 @@ Unkosten, höchstens jedoch für eine Übernachtung mit Frühstück.
 3 Die Reisenden müssen ihre Ansprüche unverzüglich anmelden, sonst verlieren sie
 
 sie.
+
+18
+
+Personenbeförderung. V
+
 Art. 62
+
+745.11
 
 Handgepäck
 (Art. 23 Abs. 1 PBG)
@@ -1301,19 +1328,10 @@ Von der Mitnahme ausgeschlossenes Handgepäck
 
 a.
 
-17
-
-18
-
 Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der
-Verordnung vom 29. November 200217 über die Beförderung gefährlicher
-Güter auf der Strasse (SDR) oder nach den gestützt auf Artikel 1 der GüterSR 741.621
+Verordnung vom 29. November 200219 über die Beförderung gefährlicher
+Güter auf der Strasse (SDR) oder nach den gestützt auf Artikel 1 der Gütertransportverordnung vom 4. November 200920 (GüTV) vom UVEK erlassenen Ausführungsbestimmungen;
 
-745.11
-
-Verordnung
-
-transportverordnung vom 4. November 200918 (GüTV) vom UVEK erlassenen Ausführungsbestimmungen;
 b.
 
 Sachen, die den Tarifbestimmungen über Masse, Umfang und Verpackung
@@ -1346,10 +1364,15 @@ im konzessionierten Verkehr
 
 1 Als Reisegepäck dürfen nicht gesendet werden:
 
+19
+20
+21
+22
+
 a.
 
 Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der
-SDR19 oder gestützt auf Artikel 1 GüTV20 vom UVEK erlassenen Ausführungsbestimmungen;
+SDR21 oder gestützt auf Artikel 1 GüTV22 vom UVEK erlassenen Ausführungsbestimmungen;
 
 b.
 
@@ -1359,6 +1382,17 @@ nicht entsprechen;
 c.
 
 lebende Tiere.
+
+SR 741.621
+SR 742.411
+SR 741.621
+SR 742.411
+
+19
+
+745.11
+
+Personenbeförderung
 
 2 Besteht der Verdacht, dass Sachen transportiert werden, die vom Transport ausge-
 
@@ -1373,21 +1407,7 @@ port oder nach einer Umladung mit dem nächsten geeigneten Kurs transportiert.
 2 Das Unternehmen kann den Transport von Reisegepäck mit bestimmten Kursen
 
 ausschliessen.
-
-18
-19
-20
-
-SR 742.411
-SR 741.621
-SR 742.411
-
-19
-
-745.11
 Art. 66
-
-Personenbeförderung
 
 Transport von Gepäck im grenzüberschreitenden Linienbusverkehr
 
@@ -1436,7 +1456,14 @@ Abholfrist im konzessionierten Verkehr
 (Art. 26 Abs. 3 PBG)
 
 Im konzessionierten Verkehr regeln die Tarife die Abholfrist.
+
+20
+
+Personenbeförderung. V
+
 Art. 70
+
+745.11
 
 Verkauf von nicht abgeholtem Reisegepäck
 im konzessionierten Verkehr
@@ -1450,12 +1477,6 @@ dem Ablauf der Abholfrist verkauft werden.
 mit äusserlich erkennbar leichtverderblichem Inhalt oder solches,
 dessen Wert die Lagerkosten nicht deckt, kann sofort nach Ablauf der Abholfrist
 verkauft werden.
-
-20
-
-745.11
-
-Verordnung
 
 3 Die berechtigte Person muss mindestens fünf Tage vor dem Verkauf benachrichtigt
 
@@ -1480,7 +1501,8 @@ gen, dass ihr bescheinigt wird, wann sie die Ablieferung verlangt hat.
 ausschliesslich Ersatz für:
 a.
 
-den nachgewiesenen Sachschaden, jedoch höchstens 2000 Franken je Gepäckstück und höchstens 10 000 Franken je Sendung; und
+den nachgewiesenen Sachschaden, jedoch höchstens 2000 Franken je
+Gepäckstück und höchstens 10 000 Franken je Sendung; und
 
 b.
 
@@ -1502,7 +1524,13 @@ wird. In diesem Fall hat sie Anspruch auf die Entschädigung für verspätete Ab
 3 Das Unternehmen verfügt über Reisegepäck, das nicht zurückverlangt oder erst
 
 nach Ablauf der Frist aufgefunden wird.
+
+21
+
+745.11
 Art. 73
+
+Personenbeförderung
 
 Beschädigung und teilweiser Verlust im konzessionierten Verkehr
 (Art. 27 und 9. Abschnitt PBG)
@@ -1519,12 +1547,6 @@ b.
 von der berechtigten Person entweder bei der Ablieferung oder, falls der
 Schaden äusserlich nicht erkennbar war, binnen drei Tagen nach der Ablieferung gemeldet wird.
 
-21
-
-745.11
-
-Personenbeförderung
-
 2 Die Tatbestandsaufnahme enthält die Masse und den Zustand des Reisegepäcks
 
 und, soweit möglich, das Ausmass und die Ursache des Schadens sowie den Zeitpunkt seines Entstehens. Sie wird wenn möglich in Gegenwart der berechtigten
@@ -1539,7 +1561,8 @@ senen Sachschaden entsprechende Entschädigung zahlen.
 
 a.
 
-bei vollständiger Beschädigung: den Betrag, der bei ganzem Verlust zu bezahlen wäre;
+bei vollständiger Beschädigung: den Betrag, der bei ganzem Verlust zu
+bezahlen wäre;
 
 b.
 
@@ -1570,13 +1593,16 @@ Besondere Schadenursachen im konzessionierten Verkehr
 
 Im konzessionierten Verkehr wird eine andere Schadenursache als der Transport
 vermutet, wenn:
+a.
 
 22
 
-a.
-
 das Reisegepäck seiner Natur nach Bruch, Rost, innerem Verderb, Frost,
 Hitze, Austrocknen oder Verstreuen ausgesetzt ist;
+
+Personenbeförderung. V
+
+745.11
 
 b.
 
@@ -1596,10 +1622,6 @@ e.
 
 die Absenderin oder der Absender eine Bestimmung über die Zulassung zum
 Reisegepäcktransport missachtet hat.
-
-745.11
-
-Verordnung
 
 Art. 76
 
@@ -1641,6 +1663,12 @@ versteigert oder freihändig verkauft werden. Der Erlös tritt an die Stelle der
 ausgesetzt sind, können sofort verkauft werden. Der Erlös tritt an die Stelle der
 Sache.
 
+23
+
+745.11
+
+Personenbeförderung
+
 5. Kapitel: Kontrollen, Mitwirkungspflichten, Datenbearbeitung
 Art. 78
 
@@ -1661,12 +1689,6 @@ Anlagen, Einrichtungen und Fahrzeugen gewähren.
 
 Unternehmen lassen Kontrollen zur Feststellung der ordnungsgemässen
 Durchführung der Beförderungen, insbesondere der Lenk- und Ruhezeiten der
-23
-
-745.11
-
-Personenbeförderung
-
 Fahrerinnen und Fahrer, zu. Im Rahmen dieser Kontrollen können die Kontrollberechtigten insbesondere:
 a.
 
@@ -1676,11 +1698,13 @@ b.
 
 an Ort und Stelle Kopien oder Auszüge der Bücher und Unterlagen anfertigen.
 
-4 Muss der Betrieb wegen unvorhergesehener Ereignisse, insbesondere wegen Na-
+4 Muss
 
-turereignissen oder Unfällen, unterbrochen werden, so muss das Unternehmen dies
-unverzüglich dem BAV sowie den betroffenen Kundinnen und Kunden mitteilen.
-5 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200021.
+der Betrieb wegen unvorhergesehener Ereignisse, insbesondere wegen
+Naturereignissen oder Unfällen, unterbrochen werden, so muss das Unternehmen
+dies unverzüglich dem BAV sowie den betroffenen Kundinnen und Kunden mitteilen.
+
+5 Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 200023.
 
 Art. 79
 
@@ -1717,7 +1741,18 @@ räumliche Verteilung der Abonnemente.
 2 Die Daten dürfen auch von anderen Ämtern des Bundes und von den Kantonen für
 
 eigene Studien und Statistiken verwendet werden.
+
+23
+
+24
+
+SR 742.161
+
+Personenbeförderung. V
+
 Art. 80
+
+745.11
 
 Verzeichnisse
 
@@ -1729,16 +1764,6 @@ zeichnisse der kantonalen Bewilligungen sind öffentlich.
 Verzeichnisse enthalten Namen und Adressen der Konzessionärinnen und
 Bewilligungsinhaberinnen sowie Inhalt und Dauer der jeweiligen Konzession oder
 Bewilligung.
-
-21
-
-24
-
-SR 742.161
-
-745.11
-
-Verordnung
 
 6. Kapitel: Verwaltungsmassnahmen
 Art. 81
@@ -1783,35 +1808,33 @@ Art. 82
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
+
+24
+25
+
 1.
 
-Verordnung vom 25. November 199822 über die Personenbeförderungskonzession;
+Verordnung vom 25. November 199824 über die Personenbeförderungskonzession;
 
 2.
 
-Verordnung vom 5. November 198623 über den Transport im öffentlichen
+Verordnung vom 5. November 198625 über den Transport im öffentlichen
 Verkehr.
-
-Art. 83
-
-Änderung bisherigen Rechts
-
-...24
-
-22
-23
-24
 
 [AS 1999 721, 2000 2103 Anhang Ziff. II 5, 2005 1167 Anhang Ziff. II 5, 2008 3547]
 [AS 1986 1991, 1994 1848 2714, 1996 3035, 1999 719, 2004 2697]
-Die Änderung kann unter AS 2009 6027 konsultiert werden.
 
 25
 
 745.11
-Art. 84
+Art. 83
 
 Personenbeförderung
+
+Änderung bisherigen Rechts
+
+…26
+Art. 84
 
 Übergangsbestimmungen
 
@@ -1831,17 +1854,22 @@ Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
 26
 
+26
+
+Die Änderung kann unter AS 2009 6027 konsultiert werden.
+
 745.11
 
-Verordnung
+Personenbeförderung. V
 
-Anhang25
+Anhang27
 (Art. 12 Abs. 2 und 48 Abs. 2)
 I
 Alle Konzessionsgesuche müssen enthalten:
 a.
 
-Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse der Gesuchstellerin oder des Gesuchstellers;
+Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse der
+Gesuchstellerin oder des Gesuchstellers;
 
 b.
 
@@ -1887,7 +1915,8 @@ die Eigentumsverhältnisse bei den Fahrzeugen und die Betriebszugehörigkeit des
 
 l.
 
-Angaben, wie weit die Bedürfnisse von Menschen mit Behinderungen berücksichtigt sind;
+Angaben, wie weit die Bedürfnisse von Menschen mit Behinderungen
+berücksichtigt sind;
 
 m. bei Konzessionen für Flughafentransfers: das schriftliche Einverständnis der
 berührten Eigentümerinnen und Eigentümer für die Benutzung der bedienten
@@ -1899,7 +1928,7 @@ Angaben über die Arbeitsbedingungen und Gesamtarbeitsverträge.
 II
 Konzessionsgesuche für Busse müssen zusätzlich zu Ziffer I enthalten:
 
-25
+27
 
 a.
 
@@ -1943,7 +1972,7 @@ Konzessionsgesuche für Eisenbahnen müssen zusätzlich zu Ziffer I enthalten:
 a.
 
 den Nachweis des Rechts zur Benützung der Eisenbahninfrastruktur nach
-Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195726 oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 199827;
+Artikel 5 des Eisenbahngesetzes vom 20. Dezember 195728 oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 199829;
 
 b.
 
@@ -1953,15 +1982,15 @@ den Umsatzanteil, den das Unternehmen als Deckungsbeitrag nach Artikel 20 Absatz
 VI
 1. Gesuche um eidgenössische Bewilligungen müssen enthalten:
 
-26
-27
+28
+29
 
 28
 
 a.
 
-Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse der Gesuchstellerin oder des Gesuchstellers sowie sämtlicher Kooperationspartner
-und Unterauftragnehmer;
+Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse der
+Gesuchstellerin oder des Gesuchstellers sowie sämtlicher Kooperationspartner und Unterauftragnehmer;
 
 b.
 
@@ -1984,20 +2013,21 @@ f.
 
 den Fahrplan;
 
-SR 742.101
-SR 742.122
-
-Verordnung
-
-745.11
-
 g.
 
-ein Haltestellenverzeichnis mit der genauen Anschrift oder eindeutigen Bezeichnung der Haltestellen;
+ein Haltestellenverzeichnis mit der genauen Anschrift oder eindeutigen
+Bezeichnung der Haltestellen;
 
 h.
 
 die Fahrpreistabelle;
+
+SR 742.101
+SR 742.122
+
+Personenbeförderung. V
+
+745.11
 
 i.
 
