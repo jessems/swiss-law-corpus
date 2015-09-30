@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.153"
 title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht"
 lang: "de"
-version: "2003-08-20"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.153/versions/2932/show_as_json"
+version: "2015-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.153/versions/2933/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18487"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht
 
-vom 20.08.2003 (Stand 20.08.2003)
+vom 20.08.2003 (Stand 01.10.2015)
 
 Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau[^1].
 
@@ -21,13 +21,13 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Wo die Evangelische Landeskirche des Kantons Thurgau keine eigenen Regelungen trifft, gelten die entsprechenden kantonalen Bestimmungen zum Stimm- und Wahlrecht, insbesondere das kantonale Gesetz über das Stimm- und Wahlrecht vom 15. März 1995[^2], die Verordnung des Regierungsrates zum Gesetz über das Stimm- und Wahlrecht vom 27. Juni 1995[^3] und das Gesetz über die Gemeinden vom 5. Mai 1999[^4] sinngemäss.
+<sup>1</sup> Wo die Evangelische Landeskirche des Kantons Thurgau keine eigenen Regelungen trifft, gelten die entsprechenden kantonalen Bestimmungen zum Stimm- und Wahlrecht, insbesondere das kantonale Gesetz über das Stimm- und Wahlrecht vom 12. Februar 2014[^2], die Verordnung des Regierungsrates zum Gesetz über das Stimm- und Wahlrecht vom 24. Juni 2014[^3] und das Gesetz über die Gemeinden vom 5. Mai 1999[^4] sinngemäss. \*
 
 <sup>2</sup> Diese Verordnung regelt alle Abstimmungen und Behördewahlen in den Kirchgemeinden sowie die Wahl der Pfarrer und Pfarrerinnen und der Diakone und Diakoninnen.
 
 ###### § 2 Stimm- und Wahlrecht
 
-<sup>1</sup> Das Stimm- und Wahlrecht in Angelegenheiten der Landeskirche und der Kirchgemeinde steht den Mitgliedern der Evangelischen Landeskirche zu, die das 16. Altersjahr vollendet haben und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind.
+<sup>1</sup> Das Stimm- und Wahlrecht in Angelegenheiten der Landeskirche und der Kirchgemeinde steht den Mitgliedern der Evangelischen Landeskirche zu, die das 16. Altersjahr vollendet haben und die nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. \*
 
 <sup>2</sup> Ausländische Mitglieder der Landeskirche erhalten das Stimm- und Wahlrecht mit der Niederlassungsbewilligung automatisch.
 
@@ -73,13 +73,13 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 ###### § 8 Stimmregister
 
-<sup>1</sup> Die Kirchenvorsteherschaft ist für die Führung des Stimmregisters verantwortlich. Gemäss § 3 Absatz 3 der Verordnung des Regierungsrates zum Gesetz über das Stimm- und Wahlrecht[^5] kann die politische Gemeinde die Führung der Stimmregister übernehmen.
+<sup>1</sup> Die Kirchenvorsteherschaft ist für die Führung des Stimmregisters verantwortlich. Gemäss § 7 Absatz 2 des kantonalen Gesetzes über das Stimm- und Wahlrecht vom 12. Februar 2014[^5] kann die politische Gemeinde die Führung der Stimmregister übernehmen. \*
 
 ###### § 9 Stimmrechts-Ausweis
 
 <sup>1</sup> Mit der Einladung zur Gemeindeversammlung sowie zu allen Urnengängen der Landeskirche oder der Kirchgemeinde ist den Stimmberechtigten als Teil des Stimm- oder Wahlmaterials ein Stimmrechtsausweis zuzustellen.
 
-<sup>2</sup> Gemäss § 8 der Verordnung des Regierungsrates zum Gesetz über das Stimm- und Wahlrecht können die Stimmrechtsausweise der politischen Gemeinde auch für Wahlen und Abstimmungen der Kirchgemeinde verwendet werden.
+<sup>2</sup> Gemäss § 6 der Verordnung des Regierungsrates zum Gesetz über das Stimm- und Wahlrecht vom 24. Juni 2014[^6] können die Stimmrechtsausweise der politischen Gemeinde auch für Wahlen und Abstimmungen der Kirchgemeinde verwendet werden. \*
 
 # 3. Wahlen und Abstimmungen an der Urne
 
@@ -87,7 +87,7 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 ###### § 10 Stimm- oder Wahlmaterial
 
-<sup>1</sup> Das Stimmmaterial umfasst den Stimmrechtsausweis, die Stimmzettel, ein Stimmzettelcouvert und die Vorlagen mit Botschaften; zum Wahlmaterial gehören der Stimmrechtsausweis, die leeren Wahlzettel, ein Stimmzettelcouvert sowie allfällige Namenlisten.
+<sup>1</sup> Das Stimmmaterial umfasst den Stimmrechtsausweis, die Stimmzettel, ein Stimmzettelcouvert und die Vorlagen mit Botschaften; zum Wahlmaterial gehören der Stimmrechtsausweis, die leeren Wahlzettel, ein Stimmzettelcouvert sowie bei ersten Wahlgängen eine Namenliste. \*
 
 <sup>2</sup> Bei kantonalen Abstimmungen ist die Kirchenratskanzlei für die Herstellung und die Verteilung der Stimmzettel, Vorlagen und Botschaften an die Kirchgemeinden sowie für die Veröffentlichungen im Amtsblatt des Kantons Thurgau besorgt.
 
@@ -173,9 +173,9 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 ###### § 23 Annahme der Wahl
 
-<sup>1</sup> Ist eine gewählte Person an der Gemeindeversammlung anwesend, hat sie sich unmittelbar nach der Wahl darüber auszusprechen, ob sie die Wahl annimmt.
+<sup>1</sup> Ist eine gewählte Person an der Gemeindeversammlung anwesend, hat sie unmittelbar nach der Wahl zu erklären, ob sie die Wahl annimmt. \*
 
-<sup>2</sup> Lehnt sie die Wahl ab, erfolgt sofort eine weitere Wahl, sofern die Versammlung nicht deren Verschiebung beschliesst. In dieser Wahl ist die Person mit den meisten Stimmen gewählt.
+<sup>2</sup> Bei Ablehnung der Wahl wird der zweite beziehungsweise der weitere Wahlgang sofort durchgeführt, sofern die Versammlung nicht dessen Verschiebung beschliesst. In dieser Wahl ist die Person mit den meisten Stimmen gewählt. \*
 
 <sup>3</sup> Ist eine gewählte Person an der Gemeindeversammlung nicht anwesend, so kann sie die Wahl innert fünf Tagen nach Kenntnisnahme ablehnen.
 
@@ -189,7 +189,7 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 ###### § 24 Formelle Vorprüfung
 
-<sup>1</sup> Für die formelle Vorprüfung einer Volksinitiative nach § 56 des kantonalen Gesetzes über das Stimm- und Wahlrecht vom 15. März 1995[^6] ist die Kirchenratskanzlei zuständig.
+<sup>1</sup> Für die formelle Vorprüfung einer Volksinitiative nach § 72 des kantonalen Gesetzes über das Stimm- und Wahlrecht vom 12. Februar 2014[^7] ist die Kirchenratskanzlei zuständig. \*
 
 ###### § 25 Stimmrechtsbescheinigung
 
@@ -265,11 +265,11 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 ###### § 40 Initiative
 
-<sup>1</sup> Das Organisationsreglement der Kirchgemeinde kann ein Initiativrecht vorsehen.
+<sup>1</sup> Die Gemeindeordnung der Kirchgemeinde kann ein Initiativrecht vorsehen. \*
 
 ###### § 41 Begehren um Einberufung einer Gemeindeversammlung
 
-<sup>1</sup> Ein Fünftel oder ein im Organisationsreglement der Kirchgemeinde bestimmter kleinerer Teil der Stimmberechtigten kann bei der Kirchenvorsteherschaft schriftlich und unter Angabe der Gründe die Einberufung einer Gemeindeversammlung beantragen.
+<sup>1</sup> Ein Fünftel oder ein in der Gemeindeordnung der Kirchgemeinde bestimmter kleinerer Teil der Stimmberechtigten kann bei der Kirchenvorsteherschaft schriftlich und unter Angabe der Gründe die Einberufung einer Gemeindeversammlung beantragen. \*
 
 <sup>2</sup> Kommt ein solches Begehren zustande, ist die Gemeindeversammlung spätestens zwei Monate nach Einreichung der Unterschriftenlisten durchzuführen.
 
@@ -295,7 +295,7 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 
 <sup>1</sup> Das Ergebnis einer Abstimmung oder Wahl ist aufzuheben, wenn die gerügten Rechtsverletzungen nach Art und Umfang geeignet waren, das Resultat entscheidend zu beeinflussen.
 
-<sup>2</sup> Rechtsverletzungen, die das Ergebnis nicht entscheidend beeinflusst haben, sind festzustellen und nötigenfalls zu ahnden.
+<sup>2</sup> Rechtsverletzungen, die das Ergebnis nicht entscheidend beeinflusst haben, sind formell festzustellen. \*
 
 # 7. Schlussbestimmungen
 
@@ -314,10 +314,22 @@ Erlassen vom Kirchenrat gestützt auf § 5 Abs. 2 der Verfassung der Evangelisch
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 20.08.2003 | 20.08.2003 | Erstfassung | 34/2003 |
+| § 1 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 2 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 8 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 9 Abs. 2 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 10 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 23 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 23 Abs. 2 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 24 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 40 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 41 Abs. 1 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
+| § 44 Abs. 2 | 09.09.2015 | 01.10.2015 | geändert | 38/2015 |
 
 [^1]: RB 187.11
 [^2]: 161.1
 [^3]: 161.11
 [^4]: 131.1
-[^5]: 161.11
-[^6]: 161.1
+[^5]: 161.1
+[^6]: 161.11
+[^7]: 161.1
