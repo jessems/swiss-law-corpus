@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/700.11/versions/972/show_as_json"
+version: "2015-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/700.11/versions/1329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Polizeigesetz
 
-Vom 09.02.1999 (Stand 01.01.2015)
+Vom 09.02.1999 (Stand 01.10.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -125,6 +125,7 @@ beschliesst:
 
 - 1. Aesch,
 - 2. Allschwil,
+- 2a. \* Arisdorf,
 - 3. Arlesheim,
 - 4. Augst,
 - 5. Binningen,
@@ -568,6 +569,7 @@ GS 33.0605
 | 28.10.2014 | 01.01.2015 | § 37 Abs. 1 | geändert | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 37 Abs. 2 | aufgehoben | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 38 | aufgehoben | GS 2014.107 |
+| 18.08.2015 | 01.10.2015 | § 6c Abs. 1, Bst. 2a. | eingefügt | GS 2015.048 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -630,6 +632,7 @@ GS 33.0605
 | § 6a | 28.10.2014 | 01.01.2015 | eingefügt | GS 2014.107 |
 | § 6b | 28.10.2014 | 01.01.2015 | eingefügt | GS 2014.107 |
 | § 6c | 28.10.2014 | 01.01.2015 | eingefügt | GS 2014.107 |
+| § 6c Abs. 1, Bst. 2a. | 18.08.2015 | 01.10.2015 | eingefügt | GS 2015.048 |
 | § 6d | 28.10.2014 | 01.01.2015 | eingefügt | GS 2014.107 |
 | § 7 | 28.10.2014 | 01.01.2015 | Titel geändert | GS 2014.107 |
 | § 7 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
