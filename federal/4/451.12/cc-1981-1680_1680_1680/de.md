@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680"
 title: "Verordnung vom 9. September 1981 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS)"
 short: "VISOS"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20140801-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der schützenswerten Ortsbilder der Schweiz
 451.12
 
 (VISOS)
-vom 9. September 1981 (Stand am 1. August 2014)
+vom 9. September 1981 (Stand am 1. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 5 des Bundesgesetzes vom 1. Juli 19661 über den Natur- und
@@ -83,7 +83,8 @@ Dürstelen als Weiler
 Eglisau als Kleinstadt
 Elgg mit Schloss als Kleinstadt
 Ellikon am Rhein als Weiler
-Feldbach/Schirmensee (Hombrechtikon) als Spezialfall
+Feldbach/Schirmensee (Hombrechtikon)
+als Spezialfall
 Feuerthalen als verstädtertes Dorf
 Freudwil als Weiler
 Girsberg mit Schloss als Weiler
@@ -102,16 +103,16 @@ Husertal (Hausen am Albis) als Weiler
 Kappel/Näfenhüser (Kappel am Albis) als Spezialfall
 Kirchinhard als Dorf
 Kyburg als Dorf
-Laufen, Schloss als Spezialfall
 
-Bereinigt gemäss Ziff. I der V vom 18. Jan. 1984 (AS 1984 175), 16. Dez. 1985 (AS 1986
-77), 2. März 1987 (AS 1987 622), 25. Mai 1988 (AS 1988 934), 24. April 1991 (AS 1991
-1044), 19. Febr. 1992 (AS 1992 488), 21. Okt. 1992 (AS 1992 1976), 9. Nov. 1994 (AS
-1994 2726), 24. Mai 1995 (AS 1995 2612), 25. Juni 1997 (AS 1997 1628), 19. April 2000
-(AS 2000 1383), 2. Nov. 2005 (AS 2005 5023), 25. Febr. 2009 (AS 2009 1015), 31. März
-2010 (AS 2010 1477), 20. April 2011 (AS 2011 1659), 4. April 2012 (AS 2012 1789),
-7. Nov. 2012 (AS 2012 6081), 8. Mai 2013 (AS 2013 1339) und vom 25. Juni 2014,
-in Kraft seit 1. Aug. 2014 (AS 2014 2301).
+Bereinigt gemäss Ziff. I der V vom 18. Jan. 1984 (AS 1984 175), 16. Dez. 1985
+(AS 1986 77), 2. März 1987 (AS 1987 622), 25. Mai 1988 (AS 1988 934), 24. April 1991
+(AS 1991 1044), 19. Febr. 1992 (AS 1992 488), 21. Okt. 1992 (AS 1992 1976),
+9. Nov. 1994 (AS 1994 2726), 24. Mai 1995 (AS 1995 2612), 25. Juni 1997
+(AS 1997 1628), 19. April 2000 (AS 2000 1383), 2. Nov. 2005 (AS 2005 5023),
+25. Febr. 2009 (AS 2009 1015), 31. März 2010 (AS 2010 1477), 20. April 2011
+(AS 2011 1659), 4. April 2012 (AS 2012 1789), 7. Nov. 2012 (AS 2012 6081), 8. Mai
+2013 (AS 2013 1339), 25. Juni 2014, (AS 2014 2301) und vom 11. Sept. 2015,
+in Kraft seit 1. Okt. 2015 (AS 2015 3165).
 
 3
 
@@ -119,6 +120,7 @@ in Kraft seit 1. Aug. 2014 (AS 2014 2301).
 
 Natur- und Heimatschutz
 
+Laufen, Schloss als Spezialfall
 Lützelsee (Hombrechtikon) als Weiler
 Marthalen als Dorf
 Maschwanden als Dorf
@@ -140,7 +142,8 @@ Rheinsfelden, Kraftwerk Eglisau-Glattfelden
 Richterswil als verstädtertes Dorf
 Rudolfingen als Dorf
 Rüti mit Untertann (Rüti, Dürnten)
-Schipf, Landgut mit Seeuferhang (Herrliberg, Erlenbach) als Spezialfall
+Schipf, Landgut mit Seeuferhang (Herrliberg,
+Erlenbach) als Spezialfall
 Schlieren, Gaswerk (Schlieren) als Spezialfall
 Seegräben als Spezialfall
 Stadel als Dorf
@@ -170,12 +173,12 @@ Blumenstein Kirche/Wäsemli/Eschli (Blumenstein)
 als Weiler
 Boltigen als Dorf
 Bönigen als Dorf
-Brienz als verstädtertes Dorf
 
 Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Brienz als verstädtertes Dorf
 Brienzwiler als Dorf
 Brünigen (Meiringen) als Weiler
 Därstetten Kirche/Moos als Spezialfall
@@ -224,13 +227,13 @@ Bümpliz-Bethlehem (Bern) als verstädtertes Dorf
 Büren zum Hof als Dorf
 Burgdorf als Stadt
 Bütikofen (Kirchberg) als Weiler
-Chlyrot (Untersteckholz) als Weiler
 5
 
 451.12
 
 Natur- und Heimatschutz
 
+Chlyrot (Untersteckholz) als Weiler
 Deisswil bei Münchenbuchsee als Weiler
 Dürrenroth als Dorf
 Elisried (Wahlern) als Weiler
@@ -277,13 +280,13 @@ Niederösch als Dorf
 Oberbipp als Dorf
 Oberbütschel (Rüeggisberg) als Weiler
 Oberdettigen (Wohlen) als Weiler
-Oberdiessbach als verstädtertes Dorf
 6
 
 Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Oberdiessbach als verstädtertes Dorf
 Oberösch als Weiler
 Ochlenberg als Weiler
 Ranflüh (Rüderswil/Lützelflüh) als Dorf
@@ -332,13 +335,13 @@ Gäserz (Brüttelen) als Weiler
 Gals als Dorf
 Gottstatt (Orpund) als Spezialfall
 Ins als Dorf
-Jolimontgut (Gals) als Spezialfall
 7
 
 451.12
 
 Natur- und Heimatschutz
 
+Jolimontgut (Gals) als Spezialfall
 Leuzigen als Dorf
 Ligerz als Dorf
 Meienried als Spezialfall
@@ -390,7 +393,6 @@ Beromünster als Kleinstadt/Flecken
 Blatten (Malters) als Weiler
 Buttisholz als Dorf
 Dierikon als Weiler
-Dottenberg (Adligenswil) als Weiler
 
 8
 
@@ -398,6 +400,7 @@ Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Dottenberg (Adligenswil) als Weiler
 Ermensee als Dorf
 Escholzmatt als Dorf
 Geiss (Menznau) als Weiler
@@ -449,13 +452,13 @@ Ecce Homo (Sattel) als Weiler
 Einsiedeln als Kleinstadt
 Etzelpass/St. Meinrad (Einsiedeln) als Spezialfall
 Gersau als Dorf
-Grinau (Tuggen) als Spezialfall
 9
 
 451.12
 
 Natur- und Heimatschutz
 
+Grinau (Tuggen) als Spezialfall
 Küssnacht am Rigi als Kleinstadt
 Lachen als Kleinstadt
 Merlischachen als Weiler
@@ -512,7 +515,6 @@ Lorzenweid, Fabrikanlage (Cham) als
 Spezialfall
 Meisterswil/Talacher (Hünenberg) als Weiler
 Neuägeri (Unterägeri) als Spezialfall
-Niederwil (Cham) als Dorf
 
 10
 
@@ -520,6 +522,7 @@ Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Niederwil (Cham) als Dorf
 Schönfels/Felsenegg, ehem. Hotelanlagen (Zug) als
 Spezialfall
 Spinnerei an der Lorze (Baar) als Spezialfall
@@ -576,13 +579,13 @@ Fribourg/Freiburg considéré en tant que ville
 Grandvillard considéré en tant que village
 Granges-sur-Marly (Pierrafortscha) considéré en tant
 que hameau
-Gruyères considéré en tant que petite ville
 11
 
 451.12
 
 Natur- und Heimatschutz
 
+Gruyères considéré en tant que petite ville
 Hauterive (Posieux) considéré en tant que cas
 particulier
 Jaun als Dorf
@@ -633,12 +636,12 @@ Kyburg-Buchegg als Spezialfall
 Lüsslingen als Dorf
 Mariastein (Metzerlen) als Spezialfall
 Meltingen als Dorf
-Messen als Dorf
 
 Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Messen als Dorf
 Metzerlen als Dorf
 Mühledorf als Dorf
 Nennigkofen als Dorf
@@ -690,13 +693,13 @@ Röserental, Kulturlandschaft (Frenkendorf,
 Liestal, Pratteln) als Spezialfall
 Wildenstein, Schlossanlage (Bubendorf)
 als Spezialfall
-Muttenz als verstädtertes Dorf
 13
 
 451.12
 
 Natur- und Heimatschutz
 
+Muttenz als verstädtertes Dorf
 Oltingen als Dorf
 Pratteln als verstädtertes Dorf
 Rothenfluh als Dorf
@@ -755,7 +758,6 @@ Balgach/Heerbrugg (Balgach u.a.) als verstädtertes
 Dorf
 Bäbikon (Kirchberg) als Weiler
 Berg/Mörschwil, Schlosslandschaft als Spezialfall
-Berneck als verstädtertes Dorf
 
 14
 
@@ -763,6 +765,7 @@ Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Berneck als verstädtertes Dorf
 Bollingen (Rapperswil-Jona) als Spezialfall
 Bruggen/Sittertal (St. Gallen) als Spezialfall
 Buechberg/Buechstig, Kulturlandschaft (Thal) als
@@ -808,13 +811,13 @@ Sargans als Kleinstadt/Flecken
 Schänis als Dorf
 Schmerikon als Dorf
 Spreitenbach/Furth (Neckertal) als Spezialfall
-St. Gallen als Stadt
 15
 
 451.12
 
 Natur- und Heimatschutz
 
+St. Gallen als Stadt
 St. Georgen (St. Gallen) als verstädtertes Dorf
 St. Scholastika (Tübach) als Spezialfall
 Sulzberg (Untereggen) als Spezialfall
@@ -871,7 +874,6 @@ Sarn als Dorf
 Scharans als Dorf
 Sils im Domleschg als Spezialfall
 Splügen als Dorf
-Tamins als Dorf
 
 16
 
@@ -879,6 +881,7 @@ Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Tamins als Dorf
 Tumegl/Tomils-Ortenstein als Spezialfall
 Zillis (Zillis-Reischen) als Dorf
 (parts dal chantun:
@@ -938,13 +941,13 @@ Bodio/Cauco (Cauco) come villaggio
 Braggio: Aira/Mezzana/Miaddi/Oer/Refontana/
 Stabbio come villaggio
 Grono con Pont del Ram e San Clemente come
-villaggio
 17
 
 451.12
 
 Natur- und Heimatschutz
 
+villaggio
 Landarenca (Arvigo) come frazione
 Mesocco come villaggio
 Rossa come villaggio
@@ -996,7 +999,6 @@ Aarau als Stadt
 Aarburg als Kleinstadt
 Baden/Ennetbaden als Stadt
 Bad Schinznach (Schinznach Bad) als Spezialfall
-Biberstein als Spezialfall
 
 18
 
@@ -1004,6 +1006,7 @@ Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Biberstein als Spezialfall
 Boswil als Dorf
 Böttstein als Spezialfall
 Bremgarten als Kleinstadt
@@ -1050,13 +1053,13 @@ Unterendingen als Dorf
 Veltheim als Dorf
 Villigen als Dorf
 Vogelsang (Lengnau) als Weiler
-Wallbach als Dorf
 19
 
 451.12
 
 Natur- und Heimatschutz
 
+Wallbach als Dorf
 Wegenstetten als Dorf
 Wettingen Limmatknie (Wettingen) als Spezialfall
 Wiggwil (Beinwil) als Weiler
@@ -1107,12 +1110,12 @@ Kartause Ittingen (Warth-Weiningen) als Spezialfall
 Kehlhof (Berg) als Weiler
 Kesswil als Dorf
 Liebenfels (Herdern) als Spezialfall
-Lütmerken (Griesenberg) als Weiler
 
 Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Lütmerken (Griesenberg) als Weiler
 Lustdorf als Dorf
 Märstetten als Dorf
 Mammern als Spezialfall
@@ -1162,13 +1165,13 @@ Aurigeno come villaggio
 Avegno chiesa e di dentro (Avegno) come villaggio
 Avegno di fuori (Avegno) come villaggio
 Barbengo come villaggio
-Bedigliora come villaggio
 21
 
 451.12
 
 Natur- und Heimatschutz
 
+Bedigliora come villaggio
 Bedretto come villaggio
 Bellinzona come città
 Berzona come villaggio
@@ -1215,13 +1218,13 @@ Costa (Borgnone) come villaggio
 Curio come villaggio
 Dangio (Aquila) come villaggio
 Dongio come villaggio
-Faido come villaggio urbanizzato
 22
 
 Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Faido come villaggio urbanizzato
 Figgione (Rossura) come frazione (casale)
 Fontana (Airolo) come villaggio
 Fusio come villaggio
@@ -1268,13 +1271,13 @@ Primadengo (Calpiogna) come frazione (casale)
 Quinto come villaggio
 Rancate come villaggio
 Rasa (Intragna) come villaggio
-Riva San Vitale come borgo
 23
 
 451.12
 
 Natur- und Heimatschutz
 
+Riva San Vitale come borgo
 Ronco (Quinto) come villaggio
 Rossura come villaggio
 Rovio come villaggio
@@ -1325,12 +1328,13 @@ Baulmes en tant que village
 Begnins considéré en tant que village
 Le Bévieux (Bex) considéré en tant que cas
 particulier
-Bofflens en tant que village
 
 Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Bex en tant que petite ville/bourg
+Bofflens en tant que village
 Bonvillars en tant que village
 Bougy-Villars considéré en tant que village
 Bugnaux (Essertines-sur-Rolle) considéré en tant que
@@ -1343,6 +1347,7 @@ Champagne en tant que village
 Champvent en tant que cas particulier
 Château de Chillon (Veytaux) considéré en tant que
 cas particulier
+Château-d’Oex en tant que village urbanisé
 Châtelard (Lutry) considéré en tant que hameau
 Chaux, La (Cossonay) en tant que village
 Chaux, La (Sainte-Croix) en tant que hameau
@@ -1356,6 +1361,7 @@ Combremont-le-Petit (Valbroye) en tant que village
 Concise en tant que village
 Coppet considéré en tant que petite ville
 Corcelles-près-Concise en tant que village
+Corsier-sur-Vevey en tant que village
 Cossonay en tant que petite ville
 Cotterd (Vully-les-Lacs) en tant que cas particulier
 Cronay en tant que village
@@ -1371,19 +1377,18 @@ L’ Etivaz (Château-d’Oex) considéré en tant que
 hameau
 Féchy considéré en tant que village
 Fiez en tant que village
-Flendruz (Rougemont) considéré en tant que hameau
 Fontaines-sur-Grandson en tant que village
 La Forclaz (Ormont-Dessous) considéré en tant que
 village
-Giez en tant que cas particulier
-Givrins considéré en tant que village
-Grandcour en tant que village
 25
 
 451.12
 
 Natur- und Heimatschutz
 
+Giez en tant que cas particulier
+Givrins considéré en tant que village
+Grandcour en tant que village
 Grandson en tant que petite ville
 Granges-près-Marnand (Valbroye) en tant que
 village urbanisé
@@ -1396,7 +1401,6 @@ Jouxtens-Mézery en tant que cas particulier
 Lance, La (Concise) en tant que cas particulier
 Lausanne en tant que ville
 Lavigny en tant que village
-Leysin considéré en tant que village urbanisé
 Le Lieu considéré en tant que village
 Lignerolle en tant que village
 Lovatens en tant que village
@@ -1429,14 +1433,14 @@ Prangins considéré en tant que village
 Poudrerie fédérale (Aubonne) en tant que cas spécial
 Prahins en tant que village
 Provence en tant que village
-Rances en tant que village
-Riex (Bourg-en-Lavaux) en tant que village
 26
 
 Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
+Rances en tant que village
+Riex (Bourg-en-Lavaux) en tant que village
 Rivaz considéré en tant que village
 Rolle considéré en tant que petite ville
 Romainmôtier (Romainmôtier-Envy) en tant que
@@ -1451,6 +1455,7 @@ Saint-Prex en tant que petite ville
 Saint-Saphorin considéré en tant que village
 Saint-Saphorin-sur-Morges (Echichens) en tant que
 village
+Saint-Triphon (Ollon) en tant que village
 Sainte-Croix en tant que village urbanisé
 Sarraz, La, en tant que petite ville
 Sassel (Valbroye) en tant que village
@@ -1463,8 +1468,6 @@ Tartegnin (Tartegnin, Essertines-sur-Rolle) en tant
 que hameau
 Taveyanne (Gryon) considéré en tant que cas
 particulier
-Territet/Veytaux (Montreux et Veytaux) considéré en
-tant que village urbanisé
 Trey en tant que village
 Treytorrens en tant que village
 Treytorrens (Puidoux) considéré en tant que hameau
@@ -1474,27 +1477,25 @@ Vaugondry en tant que hameau
 Vaulion en tant que village urbanisé
 Vernand-Dessus (Lausanne) en tant que cas
 particulier
-Vers-l’Eglise (Ormont-Dessus) considéré en tant que
-village
+Vers-l’Eglise (Ormont-Dessus) en tant que hameau
 Vevey considéré en tant que ville
 Veyges (Leysin) considéré en tant que hameau
 Villarzel en tant que village
 Villas Dubochet (Montreux) considéré en tant que
 cas particulier
-La Ville (Ormont-Dessus) considéré en tant que
-hameau
 Villeneuve considéré en tant que petite ville
+Vinzel considéré en tant que hameau
+Vufflens-la-Ville en tant que village
 27
 
 451.12
 
 Natur- und Heimatschutz
 
-Vinzel considéré en tant que hameau
-Vufflens-la-Ville en tant que village
 Vufflens-le-Château en tant que cas particulier
 Vullierens en tant que village
-Yens en tant que village Yvorne/Vers Morey considéré en tant que village
+Yens en tant que village Yvorne/Vers Morey
+considéré en tant que village
 Yverdon-les-Bains en tant que ville
 Kanton Wallis/
 Canton du Valais
@@ -1541,13 +1542,13 @@ Geschinen als Dorf
 Gletsch (Oberwald) als Spezialfall
 Gluringen als Dorf
 Goppisberg als Dorf
+Grand St-Bernard (Bourg-St-Pierre) considéré en
+tant que cas particulier
 
 Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
-Grand St-Bernard (Bourg-St-Pierre) considéré en
-tant que cas particulier
 Greich als Dorf
 Grengiols als Dorf
 Grimentz als Dorf
@@ -1593,14 +1594,14 @@ Saint-Pierre-de-Clages (Chamoson) considéré en tant
 que village
 Sarreyer (Bagnes) considéré en tant que village
 Schmidigehischere (Binn) als Dorf
+Selkingen als Dorf
+Sembrancher considéré en tant que petite ville
 29
 
 451.12
 
 Natur- und Heimatschutz
 
-Selkingen als Dorf
-Sembrancher considéré en tant que petite ville
 Sierre considéré en tant que cas particulier
 Simplon-Dorf (Simplon) als Dorf
 Simplon-Pass (Simplon) als Spezialfall
@@ -1651,13 +1652,13 @@ Fleurier considéré en tant que village urbanisé
 Grandchamp (Boudry) considéré en tant que cas
 particulier
 Le Landeron considéré en tant que petite ville
+Le Locle considéré en tant que ville
+Montmirail (Thielle-Wavre) en tant que cas
 
 Bundesinventar der schützenswerten Ortsbilder der Schweiz. V
 
 451.12
 
-Le Locle considéré en tant que ville
-Montmirail (Thielle-Wavre) en tant que cas
 particulier
 Môtiers considéré en tant que village
 Neuchâtel considéré en tant que ville
@@ -1709,6 +1710,8 @@ Charmoille (La Baroche) considéré en tant que
 village
 La Chaux-des-Breuleux considéré en tant que
 hameau
+Chevenez considéré en tant que village
+Choindez (Courrendlin) considéré en tant que cas
 
 Jura:
 
@@ -1718,8 +1721,6 @@ Jura:
 
 Natur- und Heimatschutz
 
-Chevenez considéré en tant que village
-Choindez (Courrendlin) considéré en tant que cas
 particulier
 Coeuve considéré en tant que village
 Cornol considéré en tant que village
