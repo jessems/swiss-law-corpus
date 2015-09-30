@@ -4,8 +4,8 @@ sr: "443.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/308"
 title: "Ordonnance du DFI du 16 juin 2014 sur les mesures compensatoires MEDIA (Ordonnance sur les mesures compensatoires MEDIA)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/308/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-308-20140101-fr-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/308/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-308-20151001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les mesures compensatoires MEDIA
 443.122
 
 (Ordonnance sur les mesures compensatoires MEDIA)
-du 16 juin 2014 (Etat le 1er janvier 2014)
+du 16 juin 2014 (Etat le 1er octobre 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 8 et 11, al. 1, de la loi du 14 décembre 2001 sur le cinéma (LCin)1,
@@ -267,8 +267,7 @@ réalisation.
 
 Art. 9
 
-Conditions particulières en cas de cumul des instruments
-de soutien
+Conditions particulières en cas de cumul des instruments de soutien
 
 Si un projet cumule des instruments de soutien de l’OFC, il convient d’annexer un
 budget global et un plan de financement global au budget et au plan de financement
@@ -620,8 +619,8 @@ Règles 2014-2015 – Programme de soutien à la distribution du 19 mars 2014; c
 peuvent être téléchargées gratuitement sur le site du Conseil de l’Europe à l’adresse suivante: http://hub.coe.int > Organisations > Eurimages > Distribution > Regulations for the
 New Distributions Support Programm
 Lignes directrices sur le soutien automatique à la distribution MEDIA 2007 (the «automatic» scheme, permanent guidelines 2011-2013, version 3, décembre 2012) en vertu de la
-décision no 1718/2006/CE du Parlement européen et du Conseil du 15 novembre 2006
-portant sur la mise en œuvre d’un programme de soutien au secteur audiovisuel européen
+D no 1718/2006/CE du Parlement européen et du Conseil du 15 novembre 2006 portant
+sur la mise en œuvre d’un programme de soutien au secteur audiovisuel européen
 (MEDIA 2007), version du JO L 327 du 24.11.2006; ces lignes directrices peuvent être
 téléchargées gratuitement sur le site de l’OFC à l’adresse suivante: www.bak.admin.ch >
 Français > Création culturelle > Cinéma > Collaboration internationale > MEDIA.
@@ -765,7 +764,8 @@ Calcul et attribution des bonifications
 
 1 Les bonifications se calculent par année civile sur la base des entrées payées pour
 
-un film éligible dans des cinémas enregistrés de Suisse. Sont déterminants les nombres d’entrées validés par l’Office fédéral de la statistique.
+un film éligible dans des cinémas enregistrés de Suisse. Sont déterminants les
+nombres d’entrées validés par l’Office fédéral de la statistique.
 10
 
 443.122
@@ -860,8 +860,7 @@ les coûts supérieurs à 5000 francs et ayant été payés après le 1er janvie
 
 b.
 
-les engagements pour un montant supérieur à 5000 francs et ayant été
-contractés après le 1er janvier 2014.
+les engagements pour un montant supérieur à 5000 francs et ayant été contractés après le 1er janvier 2014.
 
 RS 443.113
 
@@ -1062,17 +1061,17 @@ Points
 
 Pertinence du contenu en fonction des tendances et des besoins de
 l’industrie, dimension internationale, innovation en comparaison
-avec d’autres offres européennes, partenariats
 30
+avec d’autres offres européennes, partenariats
 Qualité du contenu, méthodologie (format, groupes cibles,
 savoir-faire, efficience de l’offre)
 40
 Diffusion des résultats, impact (sur les participants, les projets, les
 entreprises, le secteur audiovisuel, l’accès aux réseaux et aux marchés
-internationaux
+internationaux pour les participants), effet structurant, durabilité
 10
-pour les participants), effet structurant, durabilité
-Qualité de l’équipe (expertise technique et pédagogique internationale)
+Qualité de l’équipe (expertise technique et pédagogique
+internationale)
 20
 3 Les projets atteignant 50 points peuvent recevoir un soutien.
 4 Si
@@ -1535,10 +1534,17 @@ Section 8
 Entrée en vigueur et durée de validité
 
 Art. 47
-La présente ordonnance entre en vigueur avec effet rétroactif le 1er janvier 2014 et a
-effet jusqu’au 31 décembre 2015.
+1 La présente ordonnance entre en vigueur avec effet rétroactif le 1er janvier 2014 et
+
+a effet jusqu’au 31 décembre 2015.
+2 La durée de validité de l’ordonnance est prolongée jusqu’au 30 juin 2016.15
+
+15
 
 20
+
+Introduit par le ch. I de l’O du DFI du 24 août 2015, en vigueur depuis le 1er oct. 2015
+(RO 2015 2941).
 
 O sur les mesures compensatoires MEDIA
 

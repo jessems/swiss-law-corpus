@@ -4,8 +4,8 @@ sr: "443.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/308"
 title: "Ordinanza del DFI del 16 giugno 2014 sulle misure compensative MEDIA (Ordinanza sulle misure compensative MEDIA)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/308/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-308-20140101-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/308/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-308-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle misure compensative MEDIA
 443.122
 
 (Ordinanza sulle misure compensative MEDIA)
-del 16 giugno 2014 (Stato 1° gennaio 2014)
+del 16 giugno 2014 (Stato 1° ottobre 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 8 e 11 capoverso 1 della legge del 14 dicembre 20011
@@ -53,8 +53,10 @@ RU 2014 1429
 1
 RS 443.1
 2
-Regolamento (UE) n. 1295/2013 del Parlamento europeo e del Consiglio, dell’11 dicembre 2013, che istituisce il programma Europa creativa (2014–2020) e che abroga le decisioni n. 1718/2006/CE, n. 1855/2006/CE e n. 1041/2009/CE, versione GU L 347
-del 20.12.2013, pag. 221–237.
+Regolamento (UE) n. 1295/2013 del Parlamento europeo e del Consiglio,
+dell’11 dicembre 2013, che istituisce il programma Europa creativa (2014–2020) e che
+abroga le decisioni n. 1718/2006/CE, n. 1855/2006/CE e n. 1041/2009/CE, versione GU
+L 347 del 20.12.2013, pag. 221–237.
 3
 RS 443.113
 
@@ -340,8 +342,8 @@ Qualità della strategia di finanziamento e fattibilità del progetto
 Progetti destinati a un pubblico giovane (meno di 16 anni)
 10
 Coproduzioni con Paesi partecipanti a MEDIA in cui si parlano
-5
 altre lingue
+5
 3 Possono beneficiare di un sostegno i progetti che raggiungono 70 punti.
 4 Se i progetti che possono beneficiare di un sostegno eccedono i crediti disponibili
 
@@ -404,9 +406,8 @@ Modalità di versamento
 
 prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento del
 contributo autorizzato.
-2
+2 La seconda rata è versata dopo che sono stati presentati il rendiconto definitivo e
 
-La seconda rata è versata dopo che sono stati presentati il rendiconto definitivo e
 un breve rapporto sullo stato dei lavori e sul loro seguito.
 
 Sezione 3:
@@ -622,8 +623,7 @@ scheme, permanent guidelines 2011–2013, versione 3, dicembre 2012) in virtù d
 decisione n. 1718/2006/CE del Parlamento europeo e del Consiglio del 15 novembre 2006
 relativa all’attuazione di un programma di sostegno al settore audiovisivo europeo
 (MEDIA 2007), versione GU L 327 del 24.11.2006, scaricabili gratuitamente da Internet
-all’indirizzo: http://www.bak.admin.ch/film/index.html?lang=it > Produzione culturale >
-Cinema > Collaborazione internazionale > MEDIA.
+all’indirizzo: www.bak.admin.ch/film/index.html?lang=it > Produzione culturale > Cinema > Collaborazione internazionale > MEDIA.
 
 O sulle misure compensative MEDIA
 
@@ -880,8 +880,8 @@ Acquisto dei diritti di commercializzazione (garanzia minima) dopo la fine
 delle riprese
 40 %
 Promozione di film europei
-(spese per l’uscita nelle sale cinemato- 50 %
-grafiche)
+(spese per l’uscita nelle sale cinematografiche)
+50 %
 Art. 25
 
 Germania,
@@ -1041,8 +1041,8 @@ Punti
 
 Rilevanza del contenuto in funzione delle tendenze e dei bisogni
 dell’industria, dimensione internazionale, innovazione rispetto ad altre
-offerte europee, partenariati
 30
+offerte europee, partenariati
 Qualità del contenuto, metodologia (formato, gruppo di destinatari,
 know-how, efficienza dell’offerta)
 40
@@ -1076,9 +1076,8 @@ Modalità di versamento
 
 la prova del finanziamento residuo. Essa ammonta al massimo al 60 per cento del
 contributo autorizzato.
-2
+2 La seconda rata è versata dopo che sono stati presentati il rendiconto definitivo e
 
-La seconda rata è versata dopo che sono stati presentati il rendiconto definitivo e
 un breve rapporto finale.
 
 14
@@ -1497,10 +1496,17 @@ esigere il rimborso parziale o integrale della prima rata già versata.
 
 Sezione 8: Entrata in vigore e durata di validità
 Art. 47
-La presente ordinanza entra retroattivamente in vigore il 1° gennaio 2014 con effetto
-sino al 31 dicembre 2015.
+1 La presente ordinanza entra retroattivamente in vigore il 1° gennaio 2014 con
+
+effetto sino al 31 dicembre 2015.
+2 La durata di validità dell’ordinanza è prorogata fino al 30 giugno 2016.15
+
+15
 
 20
+
+Introdotto dal n. I dell’O del DFI del 24 ago. 2015, in vigore dal 1° ott. 2015
+(RU 2015 2941).
 
 O sulle misure compensative MEDIA
 
