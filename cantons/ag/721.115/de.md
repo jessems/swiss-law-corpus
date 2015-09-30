@@ -1,21 +1,21 @@
 ---
 jurisdiction: "AG"
 number: "721.115"
-title: "Verordnung über die Führung des informatisierten Grundbuchs"
+title: "Kantonale Grundbuchverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/721.115/versions/2040/show_as_json"
+version: "2015-10-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/721.115/versions/2137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1418"
 format: "lexwork"
 ---
 
 721.115
 
-Verordnung<br>über die Führung des informatisierten Grundbuchs
+Kantonale Grundbuchverordnung \*
 
-(i-GBV)
+(KGBV)
 
-Vom 18.03.2009 (Stand 01.01.2015)
+Vom 18.03.2009 (Stand 01.10.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -26,6 +26,15 @@ beschliesst:
 ###### § 1 Grundsatz
 
 <sup>1</sup> Der Kanton Aargau führt das Grundbuch und seine Hilfsregister mittels Informatik.
+
+###### § 1a \* Zuständigkeit Grundbuchämter
+
+<sup>1</sup> Die Grundbuchkreise werden wie folgt den Grundbuchämtern zugeteilt:
+
+- a) Grundbuchamt Baden: Gemeinden der Bezirke Baden und Zurzach,
+- b) Grundbuchamt Laufenburg: Gemeinden der Bezirke Brugg, Laufenburg und Rheinfelden,
+- c) Grundbuchamt Wohlen: Gemeinden der Bezirke Bremgarten, Lenzburg und Muri,
+- d) Grundbuchamt Zofingen: Gemeinden der Bezirke Aarau, Kulm und Zofingen.
 
 ###### § 2 Elektronische Einsichtnahme
 
@@ -104,13 +113,17 @@ Dr. Grünenfelder
 | 26.10.2011 | 01.01.2012 | § 5 | aufgehoben | 2011/6-16 |
 | 29.10.2014 | 01.01.2015 | Ingress | geändert | 2014/6-11 |
 | 29.10.2014 | 01.01.2015 | § 3a | eingefügt | 2014/6-11 |
+| 06.05.2015 | 01.10.2015 | Erlasstitel | geändert | 2015/4-01 |
+| 06.05.2015 | 01.10.2015 | § 1a | eingefügt | 2015/4-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.03.2009 | 01.07.2009 | Erstfassung | 2009 S. 126 |
+| Erlasstitel | 06.05.2015 | 01.10.2015 | geändert | 2015/4-01 |
 | Ingress | 29.10.2014 | 01.01.2015 | geändert | 2014/6-11 |
+| § 1a | 06.05.2015 | 01.10.2015 | eingefügt | 2015/4-01 |
 | § 2 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
 | § 3 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
 | § 3a | 29.10.2014 | 01.01.2015 | eingefügt | 2014/6-11 |
