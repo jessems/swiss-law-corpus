@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680"
 title: "Ordinanza del 9 settembre 1981 riguardante l'inventario degli insediamenti svizzeri da proteggere (OISOS)"
 short: "OISOS"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20140801-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ da proteggere1
 451.12
 
 (OISOS)
-del 9 settembre 1981 (Stato 1° agosto 2014)
+del 9 settembre 1981 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 della legge federale del 1° luglio 19662 sulla protezione della natura
@@ -66,7 +66,7 @@ Introdotto dal n. 3 dell’all. all’O del 14 apr. 2010 riguardante l’inventa
 vie di comunicazione storiche della Svizzera, in vigore dal 1° lug. 2010 (RU 2010 1593).
 RS 700
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 Appendice5
@@ -90,7 +90,8 @@ Dürstelen als Weiler
 Eglisau als Kleinstadt
 Elgg mit Schloss als Kleinstadt
 Ellikon am Rhein als Weiler
-Feldbach/Schirmensee (Hombrechtikon) als Spezialfall
+Feldbach/Schirmensee (Hombrechtikon)
+als Spezialfall
 Feuerthalen als verstädtertes Dorf
 Freudwil als Weiler
 Girsberg mit Schloss als Weiler
@@ -117,8 +118,8 @@ del 24 apr. 1991 (RU 1991 1044), del 19 feb. 1992 (RU 1992 488), del 21 ott. 199
 del 25 giu. 1997 (RU 1997 1628), del 19 apr. 2000 (RU 2000 1383), del 2 nov. 2005
 (RU 2005 5023), del 25 feb. 2009 (RU 2009 1015), del 31 mar. 2010 (RU 2010 1477), del
 20 apr. 2011 (RU 2011 1659), del 4 apr. 2012 (RU 2012 1789), del 7 nov. 2012 (RU 2012
-6081), dell’8 mag. 2013 (RU 2013 1339) e del 25 giu. 2014, in vigore dal 1° ago. 2014
-(RU 2014 2301).
+6081), dell’8 mag. 2013 (RU 2013 1339), del 25 giu. 2014 (RU 2014 2301) e dell’11 set.
+2015, in vigore dal 1° ott. 2015 (RU 2015 3165).
 
 3
 
@@ -147,7 +148,8 @@ Rheinsfelden, Kraftwerk Eglisau-Glattfelden
 Richterswil als verstädtertes Dorf
 Rudolfingen als Dorf
 Rüti mit Untertann (Rüti, Dürnten)
-Schipf, Landgut mit Seeuferhang (Herrliberg, Erlenbach) als Spezialfall
+Schipf, Landgut mit Seeuferhang (Herrliberg,
+Erlenbach) als Spezialfall
 Schlieren, Gaswerk (Schlieren) als Spezialfall
 Seegräben als Spezialfall
 Stadel als Dorf
@@ -175,7 +177,7 @@ Bönigen als Dorf
 Brienz als verstädtertes Dorf
 4
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -283,7 +285,7 @@ Oberdettigen (Wohlen) als Weiler
 Oberdiessbach als verstädtertes Dorf
 6
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -397,7 +399,7 @@ Dottenberg (Adligenswil) als Weiler
 
 8
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -519,7 +521,7 @@ als Spezialfall
 
 10
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -636,7 +638,7 @@ Messen als Dorf
 Metzerlen als Dorf
 Mühledorf als Dorf
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -760,7 +762,7 @@ Bruggen/Sittertal (St. Gallen) als Spezialfall
 
 14
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -876,7 +878,7 @@ Zillis (Zillis-Reischen) als Dorf
 
 16
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -1001,7 +1003,7 @@ Böttstein als Spezialfall
 
 18
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -1110,7 +1112,7 @@ Lütmerken (Griesenberg) als Weiler
 Lustdorf als Dorf
 Märstetten als Dorf
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -1219,7 +1221,7 @@ Figgione (Rossura) come frazione (casale)
 Fontana (Airolo) come villaggio
 22
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -1322,16 +1324,17 @@ Aubonne considéré en tant que petite ville
 Avenches en tant que petite ville
 Baulmes en tant que village
 Begnins considéré en tant que village
+Bex en tant que petite ville/bourg
 Bofflens en tant que village
 Bonvillars en tant que village
 Bougy-Villars considéré en tant que village
-Bugnaux (Essertines-sur-Rolle) considéré en tant que
-hameau
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
+Bugnaux (Essertines-sur-Rolle) considéré en tant que
+hameau
 Bursins considéré en tant que village
 Burtigny considéré en tant que village
 Caux (Montreux) considéré en tant que cas
@@ -1340,6 +1343,7 @@ Champagne en tant que village
 Champvent en tant que cas particulier
 Château de Chillon (Veytaux) considéré en tant que
 cas particulier
+Château-d’Oex en tant que village urbanisé
 Châtelard (Lutry) considéré en tant que hameau
 Chaux, La (Cossonay) en tant que village
 Chaux, La (Sainte-Croix) en tant que hameau
@@ -1353,6 +1357,7 @@ Combremont-le-Petit (Valbroye) en tant que village
 Concise en tant que village
 Coppet considéré en tant que petite ville
 Corcelles-près-Concise en tant que village
+Corsier-sur-Vevey en tant que village
 Cossonay en tant que petite ville
 Cotterd (Vully-les-Lacs) en tant que cas particulier
 Cronay en tant que village
@@ -1366,7 +1371,6 @@ Essertines-sur-Yverdon en tant que village
 Etoy en tant que village
 Féchy considéré en tant que village
 Fiez en tant que village
-Flendruz (Rougemont) considéré en tant que hameau
 Fontaines-sur-Grandson en tant que village
 Giez en tant que cas particulier
 Givrins considéré en tant que village
@@ -1376,22 +1380,20 @@ Grandvaux (Bourg-en-Lavaux) en tant que village
 Granges-près-Marnand (Valbroye) en tant que
 village urbanisé
 Gryon considéré en tant que village urbanisé
-Haras fédéral (Avenches) en tant que cas particulier
-Huémoz (Ollon) considéré en tant que village
-Jouxtens-Mézery en tant que cas particulier
 25
 
 451.12
 
 Protezione della natura e del paesaggio
 
+Haras fédéral (Avenches) en tant que cas particulier
+Huémoz (Ollon) considéré en tant que village
+Jouxtens-Mézery en tant que cas particulier
 L’Etivaz (Château-d’Oex) considéré en tant que
 hameau
 L’Isle en tant que cas particulier
 La Forclaz (Ormont-Dessous) considéré en tant que
 village
-La Ville (Ormont-Dessus) considéré en tant que
-hameau
 Lance, La (Concise) en tant que cas particulier
 Lausanne en tant que ville
 Lavigny en tant que village
@@ -1403,7 +1405,6 @@ Le Séchey (Le Lieu) considéré en tant que hameau
 Le Sentier (Le Chenit) considéré en tant que village
 urbanisé
 Les Posses (Bex) considéré en tant que village
-Leysin considéré en tant que village urbanisé
 Lignerolle en tant que village
 Lovatens en tant que village
 Lucens en tant que petite ville
@@ -1434,7 +1435,7 @@ Prahins en tant que village
 Prangins considéré en tant que village
 26
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
@@ -1456,6 +1457,7 @@ Saint-Prex en tant que petite ville
 Saint-Saphorin considéré en tant que village
 Saint-Saphorin-sur-Morges (Echichens) en tant que
 village
+Saint-Triphon (Ollon) en tant que village
 Sarraz, La, en tant que petite ville
 Sassel (Valbroye) en tant que village
 Savuit (Lutry) considéré en tant que hameau
@@ -1464,8 +1466,6 @@ Tartegnin (Tartegnin, Essertines-sur-Rolle) en tant
 que hameau
 Taveyanne (Gryon) considéré en tant que cas
 particulier
-Territet/Veytaux (Montreux et Veytaux) considéré en
-tant que village urbanisé
 Trey en tant que village
 Treytorrens (Puidoux) considéré en tant que hameau
 Treytorrens en tant que village
@@ -1475,8 +1475,7 @@ Vaugondry en tant que hameau
 Vaulion en tant que village urbanisé
 Vernand-Dessus (Lausanne) en tant que cas
 particulier
-Vers-l’Eglise (Ormont-Dessus) considéré en tant que
-village
+Vers-l’Eglise (Ormont-Dessus) en tant que hameau
 Vevey considéré en tant que ville
 Veyges (Leysin) considéré en tant que hameau
 Villarzel en tant que village
@@ -1485,14 +1484,14 @@ cas particulier
 Villeneuve considéré en tant que petite ville
 Vinzel considéré en tant que hameau
 Vufflens-la-Ville en tant que village
+Vufflens-le-Château en tant que cas particulier
+Vullierens en tant que village
 27
 
 451.12
 
 Protezione della natura e del paesaggio
 
-Vufflens-le-Château en tant que cas particulier
-Vullierens en tant que village
 Yens en tant que village
 Yverdon-les-Bains en tant que ville
 Yvorne/Vers Morey considéré en tant que village
@@ -1543,13 +1542,13 @@ Gluringen als Dorf
 Goppisberg als Dorf
 Grand St-Bernard (Bourg-St-Pierre) considéré en
 tant que cas particulier
+Greich als Dorf
+Grengiols als Dorf
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
-Greich als Dorf
-Grengiols als Dorf
 Grimentz als Dorf
 Haudères, Les (Evolène) considéré en tant que
 village
@@ -1595,14 +1594,14 @@ Sarreyer (Bagnes) considéré en tant que village
 Schmidigehischere (Binn) als Dorf
 Selkingen als Dorf
 Sembrancher considéré en tant que petite ville
+Sierre considéré en tant que cas particulier
+Simplon-Dorf (Simplon) als Dorf
 29
 
 451.12
 
 Protezione della natura e del paesaggio
 
-Sierre considéré en tant que cas particulier
-Simplon-Dorf (Simplon) als Dorf
 Simplon-Pass (Simplon) als Spezialfall
 Sion considéré en tant que ville
 Stalden als Dorf
@@ -1653,13 +1652,13 @@ Grandchamp (Boudry) considéré en tant que cas
 particulier
 Le Landeron considéré en tant que petite ville
 Le Locle considéré en tant que ville
+Montmirail (Thielle-Wavre) en tant que cas
+particulier
 
-Inventario federale degli abitati meritevoli di protezione. O
+Inventario degli insediamenti svizzeri da proteggere. O
 
 451.12
 
-Montmirail (Thielle-Wavre) en tant que cas
-particulier
 Môtiers considéré en tant que village
 Neuchâtel considéré en tant que ville
 Préfargier (Marin-Epagnier) en tant que cas
@@ -1712,14 +1711,14 @@ particulier
 Cluses d’Undervelier (Undervelier) considéré en tant
 que cas particulier
 Coeuve considéré en tant que village
+Cornol considéré en tant que village
+Courcelon (Courroux) considéré en tant que hameau
 31
 
 451.12
 
 Protezione della natura e del paesaggio
 
-Cornol considéré en tant que village
-Courcelon (Courroux) considéré en tant que hameau
 Delémont considéré en tant que ville
 Fahy considéré en tant que village
 La Bosse (Le Bémont) considéré en tant que hameau
