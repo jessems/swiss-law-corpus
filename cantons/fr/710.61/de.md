@@ -1,109 +1,289 @@
 ---
 jurisdiction: "FR"
 number: "710.61"
-title: "Verordnung über den Tarif und die Modalitäten der finanziellen Sicherheiten für Materialausbeutungen und Deponien"
+title: "Verordnung über die finanziellen Sicherheiten für Materialausbeutungen und Deponien"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31469/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/31474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6486"
 format: "pdf"
 ---
 
 710.61
-Verordnung
-vom 22. November 2011
+Verordnung über die finanziellen Sicherheiten für
+Materialausbeutungen und Deponien (FSV)
+vom 22.09.2015 (Fassung in Kraft getreten am 01.10.2015)
 
-über den Tarif und die Modalitäten der finanziellen
-Sicherheiten für Materialausbeutungen und Deponien
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 158 und 159 des Raumplanungs- und Baugesetzes
 vom 2. Dezember 2008 (RPBG);
-gestützt auf die Artikel 107 Abs. 2 und 108 des Ausführungsreglements
-vom 1. Dezember 2009 zum Raumplanungs- und Baugesetz (RPBR);
+gestützt auf die Artikel 107 Abs. 2 und 108 des Ausführungsreglements vom
+1. Dezember 2009 zum Raumplanungs- und Baugesetz (RPBR);
 auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
-Art. 1
-1 Die Raumplanungs-, Umwelt- und Baudirektion (die Direktion) verlangt
-für sich und im Namen der Direktion der Institutionen und der Land- und
-Forstwirtschaft von der Betreiberin oder vom Betreiber die Gesamtheit aller
-finanziellen Sicherheiten, die nötig sind, um die Wiederherstellung des
-Geländes nach dem Abbau zu gewährleisten.
-2 Sämtliche Sicherheiten und deren Gesamtbetrag werden in einem einzigen
-Vertrag festgelegt.
-Art. 2
-Die Höhe der Sicherheiten wird unter Berücksichtigung der spezifischen
-Bedürfnisse der betroffenen Dienststellen berechnet, nämlich:
-a) des Bau- und Raumplanungsamts (BRPA) für die Sicherung des
-Standorts, den Abbau und Abtransport der Anlagen sowie die
-Auffüllung gemäss den bewilligten Profilen;
+1
 
+Allgemeine Bestimmungen
+
+Art. 1
+Gegenstand
+1
+In dieser Verordnung werden die Modalitäten für die finanziellen Sicherheiten bestimmt und gemäss Artikel 158 Abs. 3 des Raumplanungs- und
+Baugesetzes vom 2. Dezember 2008 (RPBG) der Tarif für die Garantien
+festgelegt.
+Art. 2
+Geltungsbereich
+1
+Diese Verordnung gilt für Vorhaben, für die eine Abbaubewilligung nach
+Artikel 155 RPBG erforderlich ist.
+2
+Reststoffdeponien und Reaktordeponien nach Artikel 22 Bst. b und c der
+Technischen Verordnung des Bundes vom 10. Dezember 1990 über Abfälle
+(TVA) fallen nicht in den Geltungsbereich dieser Verordnung.
+2
+
+Organisation
+
+Art. 3
+Raumplanungs-, Umwelt- und Baudirektion
+1
+Die Raumplanungs-, Umwelt- und Baudirektion (RUBD):
+a) verlangt die in dieser Verordnung vorgesehenen finanziellen Sicherheiten und verwaltet diese für den Staat;
 1
 
 Materialausbeutungen und Deponien, finanzielle Sicherheiten – V
 
+b)
+
+c)
+d)
+e)
+
+f)
+
 710.61
 
-b) des Amts für Umwelt (AfU) für die Vorgaben der
-Umweltschutzgesetzgebung,
-insbesondere
-Artikel
-5
-der
-Bundesverordnung vom 26. August 1998 über die Sanierung von
-belasteten Standorten und Artikel 28 der Technischen Verordnung des
-Bundes vom 10. Dezember 1990 über Abfälle;
-c) des Amts für Landwirtschaft (LwA) für die Wiederherstellung der
-landwirtschaftlichen Nutzbarkeit des Bodens sowie gegebenenfalls
-d) des Amts für Wald, Wild und Fischerei (WaldA) für die Herstellung der
-forstwirtschaftlichen
-Nutzbarkeit
-des
-Bodens
-und
-die
-Ausgleichsaufforstung nach einer Rodung.
-Art. 3
-1 Für die Aspekte der Wiederherstellung, die in den Kompetenzbereich des
-BRPA und AfU fallen, wird eine Sicherheit von 3 Franken pro m2 und 20
-Rappen pro m3 verlangt.
-2 Für die Aspekte der Wiederherstellung, die in den Kompetenzbereich des
-LwA und WaldA fallen, wird eine Sicherheit von 13 Franken pro m2
-verlangt.
-3 Die massgebende Fläche für die Berechnung der Sicherheit ist die Fläche
-der Abbauetappe oder Abbauetappen, für die eine Abbaubewilligung nach
-Artikel 155 RPBG erforderlich ist. Dieser Betrag wird zu den finanziellen
-Sicherheiten für die zuvor bewilligten Etappen addiert.
-4 Das massgebende Volumen für die Berechnung der Sicherheit ist das
-Volumen der grössten vorgesehenen Etappe oder Etappen laut
-Abbauprogramm im Baubewilligungsdossier.
-Art. 4
-1 Die Direktion kann die Sicherheiten erst dann freigeben, wenn sich die
+gibt die finanziellen Sicherheiten frei, nachdem sie sich mit adäquaten
+Kontrollen vergewissert hat, dass das Gelände vorschriftsgemäss instand gesetzt wurde;
+koordiniert die verschiedenen Tätigkeiten und verteilt die Kontrollaufgaben unter den betroffenen Verwaltungsorganen;
+trifft alle Massnahmen, die nötig sind, um die Berücksichtigung der
+öffentlichen Interessen sicherzustellen;
+erlässt Richtlinien über das Verfahren für die Wiederinstandsetzung
+des Geländes und deren Kontrolle sowie das Verfahren für die Freigabe der finanziellen Sicherheiten;
+nimmt alle anderen Aufgaben wahr, die sich aus der Umsetzung dieser
+Verordnung ergeben und nicht ausdrücklich einer anderen Behörde zugewiesen werden.
 
-zuständigen Dienststellen vergewissert haben, dass die Wiederherstellung
-für sämtliche in der Baubewilligung vorgesehenen Etappen erfolgt ist. Die
-Freigabe erfolgt frühstens:
-– für das BRPA und das AfU: 1 Jahr nach der Feststellung des
-Bodenauftrags (A- und B-Horizont); bei Inertstoffdeponien (ID) beträgt
-diese Frist in Übereinstimmung mit Artikel 28 TVA 5 Jahre;
-– für das LwA: 5 Jahre nach der Feststellung des Bodenauftrags (A- und
-B-Horizont);
-– für das WaldA: 5 Jahre nach der Feststellung der
-Ausgleichsaufforstung.
+Art. 4
+Bau- und Raumplanungsamt
+1
+Das Bau- und Raumplanungsamt (BRPA) ist zuständig für die Vorberei tung und Begleitung der Dossiers für die RUBD.
+2
+Es kann von der RUBD mit allgemeinen Vollzugsaufgaben beauftragt wer den. Es berät und unterstützt die anderen betroffenen Verwaltungsorgane
+und arbeitet mit diesen zusammen.
+3
+Es trifft alle Massnahmen, für die keine formelle Verfügung nötig ist.
+3
+
+Spezifische Bestimmungen
+
+Art. 5
+Verwendung (Art. 158 RPBG)
+1
+Mit den finanziellen Sicherheiten, mit denen gewährleistet wird, dass die
+Betreiberinnen und Betreiber ihre Verpflichtungen erfüllen und namentlich
+das Gelände nach dem Abbau instand setzen, werden folgende Ziele verfolgt:
+a) Sicherung des Standorts, insbesondere bei einer plötzlichen Beendigung des Abbaus, und Massnahmen im Zusammenhang mit den Verkehrswegen, mit Ausnahme der Massnahmen wegen eines gesteigerten
+Gemeingebrauchs von Gemeinde- und Kantonsstrassen;
+b) Rückbau und Abtransport der Einrichtungen und Anlagen;
+c) Kosten für eine allfällige vorgängige historische und technische Untersuchung, um die Sanierungs- und Überwachungsbedürftigkeit zu bestimmen;
 
 2
 
 Materialausbeutungen und Deponien, finanzielle Sicherheiten – V
 
+d)
+
+e)
+
+f)
+
+g)
+
 710.61
 
-Nach Ablauf der Fristen nach Absatz 1 informiert die Direktion die
-Gesellschaft, die die Sicherheit leistet, über die Beträge, die freigegeben
-werden können, worauf diese den Vertrag über die finanziellen
-Sicherheiten entsprechend anpasst.
-2
+Überwachungsmassnahmen nach der Einstellung des Betriebs einer
+Inertstoffdeponie, in der nicht ausschliesslich unverschmutztes Material nach Anhang 3 TVA abgelagert wurde; darunter fällt insbesondere
+die Überwachung der Oberflächengewässer, des Grundwassers und der
+Eluate;
+Wiederherstellung der landwirtschaftlichen Nutzbarkeit des Bodens
+gemäss den Richtlinien des Fachverbands der Schweizerischen Kiesund Betonindustrie und den Empfehlungen der Berichte, die für die
+Wiederherstellung der Bodenfruchtbarkeit und die allfällige Wiederbewirtschaftung verlangt werden;
+Realersatz infolge einer Rodung wie etwa Aufforstungen oder andere
+waldwirtschaftliche Massnahmen sowie Massnahmen zugunsten von
+Umwelt und Landschaft;
+Schutz- und Ausbaumassnahmen zugunsten der Biodiversität.
 
-Art. 5
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+Art. 6
+Form und Verwaltung (Art. 108 RPBR)
+1
+Der Gesamtbetrag der finanziellen Sicherheiten, die gemäss dieser Verordnung verlangt werden, wird in einem Gesamtvertrag zugunsten der RUBD,
+den die RUBD für sich selber und für die Direktion der Institutionen und
+der Land- und Forstwirtschaft verwaltet, geregelt.
+Art. 7
+Kategorien
+1
+Die finanziellen Sicherheiten setzen sich zusammen aus:
+a) Pauschalbeträgen, die unabhängig von der Bezugsfläche berechnet
+werden;
+b) variablen Beträgen, die in Abhängigkeit von der Bezugsfläche festge legt werden.
+4
+
+Bemessung und Erhebung
+
+Art. 8
+Tarif – Pauschalbeträge
+1
+Bei der Erteilung der Abbaubewilligung müssen folgende Pauschalbeträge
+hinterlegt werden:
+a) 50'000 Franken zur Deckung der Massnahmen nach Artikel 5 Bst. a
+und b;
+b) 50'000 Franken zur Deckung der Massnahmen nach Artikel 5 Bst. c;
+c) 50'000 Franken zur Deckung der Massnahmen nach Artikel 5 Bst. d.
+2
+Die Beträge nach Absatz 1 können kumuliert werden.
 
 3
+
+Materialausbeutungen und Deponien, finanzielle Sicherheiten – V
+
+710.61
+
+Art. 9
+Tarif – Variable Beträge
+1
+Zur Deckung der Massnahmen nach Artikel 5 Bst. e–g müssen 13 Franken
+pro Quadratmeter Bezugsfläche hinterlegt werden.
+2
+Die Bezugsfläche ist die Summe aller bewilligten Abbauflächen, die bei
+der Erteilung der ersten Abbaubewilligung und bei jeder Erneuerung dieser
+Bewilligung berechnet wird.
+Art. 10
+Dauer der Deckung
+1
+Die Beträge nach Artikel 8 müssen für die gesamte Dauer des Abbaus ga rantiert sein. Somit können sie nicht vor der Wiederinstandsetzung der letz ten Etappe freigegeben werden, ausser wenn der Abbautyp geändert wird.
+2
+Die Beträge nach Artikel 9 ändern sich aufgrund des Abbauprogramms.
+Sie werden mit dem Fortschreiten der Wiederinstandsetzung des Geländes
+gemäss den nachfolgend festgelegten Bedingungen und Modalitäten freigegeben.
+5
+
+Überprüfung und Freigabe
+
+Art. 11
+Überprüfung (Art. 159 Abs. 1 RPBG)
+1
+Die Überprüfung der Höhe der finanziellen Sicherheiten wird mit der Erneuerung der Abbaubewilligung koordiniert.
+2
+Sie erfolgt frühestens, nachdem die Wiederinstandsetzung der bewilligten
+Etappe oder Etappen festgestellt wurde, spätestens aber nach Ablauf der Bewilligung gemäss Artikel 106 RPBR.
+Art. 12
+Freigabe (Art. 159 Abs. 2 RPBG) – Bedingungen
+1
+Freigabegesuche müssen von der Betreiberin oder vom Betreiber an die
+RUBD gerichtet werden.
+2
+Um die Freigabe der variablen Beträge zu erreichen, muss die Betreiberin
+oder der Betreiber nachweisen, dass:
+a) die Wiederinstandsetzung der Fläche einer oder mehrerer Etappen gemäss Abbauprogramm entspricht;
+b) die Karenzfrist nach Artikel 164 Abs. 2 RPBG eingehalten wurde;
+c) die Arbeiten für die Wiederinstandsetzung ordnungsgemäss ausgeführt
+und insbesondere die in den kantonalen Bewilligungen festgelegten
+Bedingungen erfüllt wurden.
+3
+Voraussetzung für die Freigabe der Pauschalbeträge ist die Freigabe der
+variablen Beträge für die Bezugsfläche der letzten Etappe.
+
+4
+
+Materialausbeutungen und Deponien, finanzielle Sicherheiten – V
+
+710.61
+
+Art. 13
+Freigabe (Art. 159 Abs. 2 RPBG) – Modalitäten
+1
+Die variablen Beträge für die Fläche einer oder mehrerer instand gesetzten
+Etappen werden wie folgt freigegeben:
+a) für die Zwischenetappe oder -etappen frühestens drei Jahre nach der
+Wiederbewirtschaftung;
+b) für die letzte Etappe frühestens fünf Jahre nach der Wiederbewirt schaftung.
+2
+Die gesamten Pauschalbeträge werden gleichzeitig mit den variablen Beträgen für die Bezugsfläche der letzten Etappe freigegeben.
+Art. 14
+Freigabe (Art. 159 Abs. 2 RPBG) – Verfahren
+1
+Nachdem die RUBD die erforderlichen Kontrollen vorgenommen hat,
+stellt sie fest, ob die Bedingungen für die Freigabe der finanziellen Sicher heiten erfüllt sind. Sind die Bedingungen erfüllt, so erfolgt die Freigabe gemäss den Artikeln 11 und 13.
+2
+Vor ihrem Entscheid hört die RUBD alle betroffenen Dienststellen, Organe, Gemeinwesen und Personen, namentlich die betroffenen Gemeinden,
+Eigentümerinnen und Eigentümer, Bewirtschafterinnen und Bewirtschafter,
+sowie betroffene Dritte an.
+3
+Sofern unter den Parteien Einigkeit herrscht, eröffnet die RUBD ihren Ent scheid mündlich und ohne Begründung. Im Streitfall erlässt die RUBD eine
+schriftliche und begründete Verfügung.
+6
+
+Rechtsmittel
+
+Art. 15
+1
+Gegen Verfügungen, die in Anwendung dieser Verordnung erlassen werden, kann gemäss Gesetz über die Verwaltungsrechtspflege Beschwerde geführt werden.
+7
+
+Schlussbestimmungen
+
+Art. 16
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 22. November 2011 über den Tarif und die Modalitäten der finanziellen Sicherheiten für Materialausbeutungen und Deponien
+(SGF 710.61) wird aufgehoben.
+Art. 17
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Oktober 2015 in Kraft.
+5
+
+Materialausbeutungen und Deponien, finanzielle Sicherheiten – V
+
+710.61
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+22.09.2015
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.10.2015
+2015_094
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+22.09.2015
+
+6
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.10.2015
+2015_094
