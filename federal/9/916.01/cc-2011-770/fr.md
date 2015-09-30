@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150901-fr-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20151001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er septembre 2015)
+du 26 octobre 2011 (Etat le 1er octobre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -89,7 +89,9 @@ qu’elles sont incomplètes, l’OFAG accorde au requérant un délai suppléme
 trois jours ouvrables pour les corriger ou les compléter.
 
 Chapitre 2
+
 Droits de douane dérogeant au tarif général et prix-seuils
+
 Art. 45
 
 Droits de douane
@@ -140,13 +142,10 @@ Art. 6
 
 916.01
 
-Droits de douane applicables aux céréales pour l’alimentation
-humaine
+Droits de douane applicables aux céréales pour l’alimentation humaine
 
-1 Le droit de douane applicable aux céréales du contingent tarifaire no 27, des nu-
-
-méros tarifaires 1001.9921, 1002.9021, 1007.9021, 1008.1021, 1008.2921,
-1008.4021, 1008.5021, 1008.6031 et 1008.9023, est fixé par l’OFAG.10
+1 Le droit de douane applicable aux céréales du contingent tarifaire no 27, des numéros tarifaires 1001.9921, 1002.9021, 1007.9021, 1008.1021, 1008.2921, 1008.4021,
+1008.5021, 1008.6031 et 1008.9023, est fixé par l’OFAG.10
 2 L’OFAG fixe le droit de douane aux 1er janvier, 1er avril, 1er juillet et 1er octobre,
 
 en veillant à ce que le prix des céréales importées destinées à l’alimentation humaine, majoré du droit de douane et de la contribution au fonds de garantie (art. 10
@@ -172,9 +171,9 @@ que les droits de douane des aliments pour animaux avec prix-seuils concernés o
 6 Les droits de douane applicables aux céréales transformées destinées à l’alimen-
 
 tation humaine des numéros tarifaires 1101, 1102, 1103, 1104 et 1107 sont fixés par
-l’OFAG. Ils sont calculés au moyen des valeurs de rendement, sur la base des
-prélèvements à la frontière appliqués aux matières premières correspondantes des
-contingents tarifaires no 27 et 28, et majorés d’un supplément d’un montant maximum de 20 francs par 100 kilogrammes. Les droits de douane des matières premières et ceux des produits transformés sont adaptés en même temps.14
+l’OFAG. Ils sont calculés au moyen des valeurs de rendement, sur la base des prélèvements à la frontière appliqués aux matières premières correspondantes des contingents tarifaires no 27 et 28, et majorés d’un supplément d’un montant maximum de
+20 francs par 100 kilogrammes. Les droits de douane des matières premières et ceux
+des produits transformés sont adaptés en même temps.14
 
 10
 11
@@ -239,15 +238,14 @@ Dispositions générales
 
 Art. 10
 
-Contingents tarifaires, contingents tarifaires partiels et
-quantités indicatives
+Contingents tarifaires, contingents tarifaires partiels et quantités
+indicatives
 
 Les contingents tarifaires, les contingents tarifaires partiels et les quantités indicatives sont fixés dans l’annexe 3. L’annexe 1 indique à quel contingent tarifaire ou
 contingent tarifaire partiel un numéro tarifaire appartient.
 Art. 11
 
-Période contingentaire et utilisation de parts d’un contingent
-tarifaire
+Période contingentaire et utilisation de parts d’un contingent tarifaire
 
 1 La période contingentaire coïncide avec l’année civile.
 2 Une part d’un contingent ne peut être utilisée qu’au cours de la période contingen-
@@ -258,6 +256,7 @@ taire ou de la période de l’année durant laquelle l’importation de parts d
 2003 sur le bétail de boucherie17.
 15
 16
+17
 
 4
 
@@ -265,6 +264,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 (RO 2013 3931).
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3931).
+RS 916.341
 
 O sur les importations agricoles
 
@@ -283,8 +283,7 @@ requises pour l’attribution d’une part d’un contingent.
 d’un contingent tarifaire ou d’un contingent tarifaire partiel a été attribuée.
 Art. 13
 
-Conditions générales pour l’attribution d’une part
-d’un contingent
+Conditions générales pour l’attribution d’une part d’un contingent
 
 1 Les personnes qui répondent aux conditions suivantes peuvent obtenir une part
 
@@ -298,8 +297,8 @@ b.
 détenir un PGI.
 
 2 Les cas dans lesquels l’attribution d’une part d’un contingent tarifaire ne requiert
-
 aucun PGI sont définis au chap. 4, dans l’annexe 1 ou dans les ordonnances spécifiques par produit relatives à l’organisation du marché.
+
 Art. 14
 
 Entente sur l’utilisation d’une part d’un contingent
@@ -328,17 +327,6 @@ la part des contingents.
 6 La déclaration en douane doit indiquer le numéro du PGI de la personne autorisée
 
 à utiliser la part du contingent.
-
-17
-
-RS 916.341
-
-5
-
-916.01
-
-Production agricole
-
 Art. 15
 
 Publication
@@ -346,6 +334,12 @@ Publication
 1 Les importations sous contingents sont publiées dans le rapport sur les mesures
 
 tarifaires.
+5
+
+916.01
+
+Production agricole
+
 2 Le rapport contient les indications suivantes:
 
 a.
@@ -563,9 +557,9 @@ le passeport équin au sens de l’art. 15c de l’ordonnance du 27 juin 1995 su
 les épizooties20 qui est présenté atteste que le poulain accompagne sa mère.
 
 Section 2
-Importation de céréales, de matières fourragères, de paille
-et de marchandises dont les sous-produits de transformation servent
-à l’alimentation des animaux
+Importation de céréales, de matières fourragères, de paille et de
+marchandises dont les sous-produits de transformation servent à
+l’alimentation des animaux
 Art. 28
 
 Détermination des droits de douane
@@ -619,8 +613,7 @@ fixés selon des recettes standard.
 niveau le plus élevé des droits de douane pour les céréales fourragères.
 Art. 29
 
-Importation de céréales secondaires pour l’alimentation
-humaine
+Importation de céréales secondaires pour l’alimentation humaine
 
 1 L’attribution du contingent tarifaire no 28 (céréales secondaires pour l’alimentation
 
@@ -671,6 +664,7 @@ comme semoule de cuisine pour l’alimentation humaine ou comme fins finots pour
 la fabrication de pâtes alimentaires; en moyenne, au moins 96 % des fins finots
 fabriqués sur un trimestre civil doivent être utilisés pour la confection de pâtes
 alimentaires.
+
 23
 
 10
@@ -744,8 +738,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1e
 Production agricole
 
 Section 3
-Importation de lait et de produits laitiers, de caséines
-et de caséinates
+Importation de lait et de produits laitiers, de caséines et de caséinates
 Art. 34
 
 Champ d’application
@@ -846,8 +839,8 @@ produits finis.
 dans l’annexe 1, ch. 9.
 Art. 38
 
-Répartition des contingents tarifaires partiels entre les catégories
-de marchandises; libération des importations
+Répartition des contingents tarifaires partiels entre les catégories de
+marchandises; libération des importations
 
 1 L’OFAG répartit la quantité totale des deux contingents tarifaires partiels entre les
 
@@ -1122,12 +1115,10 @@ Production agricole
 Annexe 133
 (art. 1, al. 1, 4, 5, al. 1, 7, 10, 13, al. 2, 27, al. 1, 32, al. 1, 34 et 37, al. 3)
 
-Liste des droits de douane applicables lors de l’importation
-des produits agricoles, avec indication du régime du PGI,
-des valeurs indicatives d’importation,
-des dispositions spécifiques aux marchés,
-des groupes de prix-seuil et des contingents tarifaires
-ou des contingents tarifaires partiels
+Liste des droits de douane applicables lors de l’importation des
+produits agricoles, avec indication du régime du PGI, des valeurs
+indicatives d’importation, des dispositions spécifiques aux marchés, des groupes de prix-seuil et des contingents tarifaires ou
+des contingents tarifaires partiels
 1. Marché des équidés
 L’importation des équidés mentionnés ci-après ne requiert pas de PGI.
 Les dispositions spécifiques au marché sont réglées à l’art. 27.
@@ -1173,7 +1164,8 @@ semences de bovins
 L’importation des animaux mentionnés ci-après et de sperme de taureau requiert un
 PGI. Les dérogations sont réglées à l’art. 31 de l’ordonnance du 31 octobre 2012 sur
 l’élevage (OE; RS 916.310).
-
+Les dispositions spécifiques au marché, telles que l’attribution des contingents
+tarifaires, sont réglées dans l’ordonnance précitée.
 33
 
 18
@@ -1187,8 +1179,6 @@ l’OFAG du 19 janv. 2015, en vigueur depuis le 1er fév. 2015 (RO 2015 323).
 
 O sur les importations agricoles
 
-Les dispositions spécifiques au marché, telles que l’attribution des contingents
-tarifaires, sont réglées dans l’ordonnance précitée.
 [1]
 
 Seuls les droits de douanes qui dérogent au tarif général sont indiqués.
@@ -1289,6 +1279,7 @@ L’ordonnance précitée ne s’applique pas à la viande de sanglier, aux prod
 de viande de sanglier, aux aliments diététiques et aux aliments pour enfants. Ces
 produits ne sont pas soumis au régime du PGI et leur importation n’est pas imputée
 au contingent tarifaire. Les mentions [3-3] et [3-4] figurant dans la colonne 5 indique les numéros tarifaires sous lesquels ils peuvent être classés.
+
 19
 
 916.01
@@ -3035,8 +3026,7 @@ tarifaire [8-1]
 
 13
 
-Informations
-complémentaires
+Informations complémentaires
 
 à partir du 01.01.2013
 à partir du 01.01.2014
@@ -3112,8 +3102,7 @@ tarifaire [8-1]
 13
 13
 
-Informations
-complémentaires
+Informations complémentaires
 
 à partir du 01.01.2015
 à partir du 01.01.2016
@@ -3135,8 +3124,8 @@ complémentaires
 à partir du 01.01.2016
 à partir du 01.01.2017
 
-9. Marché des pommes de terre, y compris pommes
-de terre de semence et produits à base de pommes de terre
+9. Marché des pommes de terre, y compris pommes de terre de semence
+et produits à base de pommes de terre
 L’importation des produits mentionnés ci-après sous le contingent tarifaire requiert
 un PGI. L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
@@ -3334,9 +3323,9 @@ brut [1]
 0702.0021
 ex0702.0021
 
-Nombre de kg brut Numéro
+Nombre de kg brut Numéro du
 non soumis au
-du contingent
+contingent
 régime du PGI
 tarifaire
 
@@ -3569,9 +3558,9 @@ brut [1]
 100.00
 400.00
 
-Nombre de kg brut Numéro
+Nombre de kg brut Numéro du
 non soumis au
-du contingent
+contingent
 régime du PGI
 tarifaire
 
@@ -3699,9 +3688,9 @@ par 100 kg
 brut [1]
 (CHF)
 
-Nombre de kg brut Numéro
+Nombre de kg brut Numéro du
 non soumis au
-du contingent
+contingent
 régime du PGI
 tarifaire
 
@@ -3960,9 +3949,9 @@ ex0706.9090
 
 200.00
 
-Nombre de kg brut Numéro
+Nombre de kg brut Numéro du
 non soumis au
-du contingent
+contingent
 régime du PGI
 tarifaire
 
@@ -4107,9 +4096,9 @@ par 100 kg
 brut [1]
 (CHF)
 
-Nombre de kg brut Numéro
+Nombre de kg brut Numéro du
 non soumis au
-du contingent
+contingent
 régime du PGI
 tarifaire
 
@@ -4295,9 +4284,9 @@ par 100 kg
 brut [1]
 (CHF)
 
-Nombre de kg brut Numéro
+Nombre de kg brut Numéro du
 non soumis au
-du contingent
+contingent
 régime du PGI
 tarifaire
 
@@ -4488,11 +4477,10 @@ douane par
 
 3.00
 
-Nombre de kg brut
-No du
+Nombre de kg brut non No du
 Informations complémentaires
-non soumis au régime contingent
-du PGI
+soumis au régime du contingent
+PGI
 tarifaire
 
 20
@@ -4624,11 +4612,10 @@ douane par
 0810.3022
 0810.3029
 
-Nombre de kg brut
-No du
+Nombre de kg brut non No du
 Informations complémentaires
-non soumis au régime contingent
-du PGI
+soumis au régime du contingent
+PGI
 tarifaire
 
 10.00 non soumis au
@@ -4838,8 +4825,8 @@ complémentaires
 21, 31
 21, 31
 
-14. Marchés des semences de céréales, des aliments pour animaux,
-des oléagineux et des marchandises dont les sous-produits de
+14. Marchés des semences de céréales, des aliments pour animaux, des
+oléagineux et des marchandises dont les sous-produits de
 transformation servent à l’alimentation des animaux
 Les dispositions spécifiques à ces marchés sont réglées aux art. 28 à 33. L’importation à partir de zones franches conformément au règlement du 22 décembre 1933
 concernant les importations en Suisse des produits des zones franches
@@ -4859,8 +4846,7 @@ Groupe 6
 pour l’alimentation des animaux)
 1003.1000 (orge, pour le semis)
 1003.9059 (orge, pour l’alimentation des animaux)
-1201.9010 (fèves de soja, pour l’alimentation
-des animaux)
+1201.9010 (fèves de soja, pour l’alimentation des animaux)
 1214.1010 (farine et agglomérés sous forme de pellets,
 de luzerne, pour l’alimentation des animaux)
 1501.1011 (saindoux de porc bruts, pour l’alimentation
@@ -4892,8 +4878,8 @@ animaux)
 l’alimentation des animaux)
 2304.0010 (tourteaux [pression et extraction] de soja,
 pour l’alimentation des animaux)
-3505.1010 (dextrine et autres amidons modifiés,
-pour l’alimentation des animaux)
+3505.1010 (dextrine et autres amidons modifiés, pour
+l’alimentation des animaux)
 
 40.00
 49.00
@@ -7886,9 +7872,9 @@ L’importation des produits mentionnés ci-après requiert un PGI. Les dérogat
 sont signalées dans les colonnes 2 et 3.
 Numéro tarifaire
 
-Nombre de kg
-brut non soumis au
-régime du PGI
+Nombre de kg brut non Informations complémentaires
+soumis au régime du
+PGI
 
 0105.1100
 0105.1200
@@ -7897,8 +7883,6 @@ régime du PGI
 20
 20
 20
-
-Informations complémentaires
 
 Les poules dont le poids dépasse 2000 g ne sont
 pas soumises au régime du PGI
@@ -7913,10 +7897,10 @@ Annexe 234
 (art. 4 et 28)
 
 Droits de douane applicables aux marchés des semences
-des céréales, des aliments pour animaux, des oléagineux,
-des marchandises dont les sous-produits de transformation
-servent à l’alimentation des animaux et des céréales secondaires
-pour l’alimentation humaine
+des céréales, des aliments pour animaux, des oléagineux, des
+marchandises dont les sous-produits de transformation servent à
+l’alimentation des animaux et des céréales secondaires pour
+l’alimentation humaine
 Numéro
 tarifaire
 
@@ -7970,42 +7954,42 @@ douane par tarifaire
 
 4.70
 3.70
-12.00 *
-1.20 *
-11.00 *
 11.00 *
 1.10 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
 11.00 *
-11.00 *
-1.10 *
-12.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.60 *
-1.60 *
-1.50 *
-3.90
+1.60
+1.60
+1.40 *
+3.45 *
 42.00
-0.50 *
-14.00 *
-17.00 *
-17.00 *
+0.50
+15.00 *
+16.00 *
+16.00 *
 0.20
-17.00 *
+16.00 *
 3.00
-0.50 *
+0.50
 57.00
-17.00 *
-18.00 *
+16.00 *
+18.00
+19.00 *
+21.00
 20.00 *
-21.00 *
-21.00 *
-23.00 *
-17.70 *
+23.00
+17.70
 
 0508.0091
 0708.9010
@@ -8053,16 +8037,16 @@ douane par tarifaire
 [1]
 
 4.70
-11.00 *
-1.20 *
-12.00 *
-11.00 *
+10.00 *
 1.10 *
 11.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
 11.00 *
-1.10 *
-11.00 *
-12.00 *
 0.00
 0.00
 0.00
@@ -8072,24 +8056,24 @@ douane par tarifaire
 40.00
 55.00
 51.50
-17.00 *
-0.35 *
+16.00 *
+0.35
 43.00
-1.40 *
+1.50 *
 0.00
-0.00 *
-17.00 *
+0.00
+16.00 *
 0.00
 0.10
-17.00 *
-17.00 *
 16.00 *
-25.00 *
-18.00 *
-21.00 *
-14.70 *
-21.00 *
-20.60 *
+16.00 *
+16.00
+25.35 *
+17.00 *
+21.00
+14.70
+21.00
+20.60
 
 0511.9110
 0709.9991
@@ -8132,48 +8116,48 @@ douane par tarifaire
 
 Droit de Numéro
 douane par tarifaire
-100 kg
-brut (CHF)
+100 kg brut
+(CHF)
 [1]
 
 0.00
-14.00 *
-12.00 *
+15.00 *
+11.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
 11.00 *
 1.10 *
-11.00 *
-11.00 *
-1.10 *
-11.00 *
-12.00 *
-1.20 *
 0.00
 0.00
 0.00
 0.00
 0.00
-17.00 *
-17.00 *
-17.00 *
-8.50
-17.00
-17.00 *
-3.50 *
-17.00 *
-17.00 *
-17.00 *
+16.00 *
+16.00 *
+16.00 *
+7.50 *
+15.00 *
+16.00 *
+3.75 *
+16.00 *
+16.00 *
+16.00 *
 3.00
 0.00
-17.00 *
 16.00 *
 16.00
-0.50 *
-16.00 *
+16.00
+0.50
+17.00 *
 1.70
-19.00 *
-20.55 *
-21.00 *
-21.00 *
+20.00 *
+20.55
+20.00 *
+21.00
 
 0511.9911
 0712.9070
@@ -8221,46 +8205,46 @@ douane par
 [1]
 
 3.70
-14.00 *
-12.00 *
+15.00 *
+11.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
 1.10 *
 11.00 *
-11.00 *
-1.10 *
-11.00 *
-11.00 *
-1.20 *
-12.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
+16.00
+16.00
+14.00 *
+0.45 *
+2.25 *
+2.00
 16.00 *
-16.00 *
-15.00 *
-0.50
-2.55
-2.00 *
-17.00 *
 0.00
-0.00 *
+0.00
 7.00
 0.10
-17.00 *
 16.00 *
-0.50 *
+16.00
+0.50
 1.60
-21.00 *
+21.00
 19.00
-21.00 *
-27.00 *
+21.00
+27.50 *
 0.00
+23.00
 23.00 *
-25.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 août 2015, en vigueur depuis le
-1er sept. 2015 (RO 2015 2819).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 21 sept. 2015, en vigueur depuis le
+1er oct. 2015 (RO 2015 3709).
 
 916.01
 
@@ -8330,16 +8314,16 @@ douane par tarifaire
 (CHF)
 [1]
 
-25.55
+24.95 *
 7.00
-25.55
+24.95 *
 2.70
-14.70 *
+13.70 *
 2.70
 0.00
 3.70
 24.35
-0.00 *
+0.00
 43.75
 0.10
 0.10
@@ -8446,9 +8430,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-27.00 *
-29.70 *
-25.00
+27.00
+30.40 *
+23.00 *
 0.00
 0.00
 3.70
@@ -8558,18 +8542,18 @@ douane par tarifaire
 
 Droit de Numéro
 douane par tarifaire
-100 kg
-brut (CHF)
+100 kg brut
+(CHF)
 [1]
 
-20.55 *
-20.00 *
-26.00 *
+20.55
+20.00
+26.00
 8.70
 9.70
 4.70
 1.70
-0.00 *
+0.00
 0.10
 0.10
 0.10
@@ -8678,7 +8662,7 @@ douane par
 (CHF)
 [1]
 
-17.70 *
+17.70
 0.70
 2.70
 10.70
@@ -8829,12 +8813,12 @@ douane par tarifaire
 8.70
 0.00
 0.00
-6.00 *
+4.00 *
 0.00
 0.00
 0.00
 7.00
-161.45 *
+161.45
 11.70
 0.00
 
@@ -8860,8 +8844,8 @@ douane par tarifaire
 
 Droit de Numéro
 douane par tarifaire
-100 kg
-brut (CHF)
+100 kg brut
+(CHF)
 [1]
 
 0.00
@@ -8876,12 +8860,12 @@ brut (CHF)
 0.00
 6.00
 0.00
-1.00
+0.00 *
 0.00
 0.00
 2.70
 3.00
-10.25 *
+10.00 *
 17.70
 
 1513.2991
@@ -8921,13 +8905,13 @@ douane par
 0.00
 0.00
 10.00
-15.00 *
+15.00
 0.00
 0.00
-5.00
+7.00 *
 0.00
-10.25 *
-10.25 *
+10.00 *
+10.00 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -8966,8 +8950,8 @@ Contingent tarifaire
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
-2. Marché des animaux reproducteurs, des animaux de rente
-et des semences de bovins
+2. Marché des animaux reproducteurs, des animaux de rente et des
+semences de bovins
 Numéro du contingent tarifaire
 [1]
 
@@ -9017,10 +9001,10 @@ Contingent tarifaire
 
 36
 
-Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. II al. 3 de l’O du
-23 oct. 2013 (RO 2013 3931), le ch. I de l’O de l’OFAG du 27 avr. 2015
-(RO 2015 1209) et le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1759).
+Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I de l’O de
+l’OFAG du 27 avr. 2015 (RO 2015 1209), le ch. I de l’O du 20 mai 2015 (RO 2015 1759)
+et le ch. I de l’O de l’OFAG du 10 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO
+2015 3625).
 Applicable à partir du 1er juil. 2012.
 
 63
@@ -9029,9 +9013,8 @@ Applicable à partir du 1er juil. 2012.
 
 Production agricole
 
-3. Marché des animaux de boucherie
-et de la viande des espèces bovine, chevaline, ovine,
-caprine et porcine et de la volaille
+3. Marché des animaux de boucherie et de la viande des espèces bovine,
+chevaline, ovine, caprine et porcine et de la volaille
 Numéro du
 Désignation de la marchandise
 contingent tarifaire
@@ -9061,12 +9044,13 @@ contingent tarifaire
 06.1
 
 06.2
+06.3
 
 64
 
-Animaux de boucherie, viande des espèces
-bovine, chevaline, ovine et caprine, nourris principalement à
-base de fourrages grossiers:
+Animaux de boucherie, viande des espèces bovine, chevaline,
+ovine et caprine, nourris principalement à base de fourrages
+grossiers:
 Viande séchée à l’air
 Compris dans le contingent préférentiel 102 de 200 t net selon
 l’ordonnance du 18 juin 2008 sur le libre échange 1
@@ -9076,35 +9060,34 @@ Viande kascher de l’espèce bovine
 Viande kasher de l’espèce ovine
 Viande halal de l’espèce bovine
 Viande halal de l’espèce ovine
-Autre viande des espèces bovine,
-chevaline, ovine et caprine, nourris principalement
-à base de fourrages grossiers
-dont la viande de bœuf des numéros tarifaires compris
-dans les contingents partiels no 05.711, 05.712 et 05.713
-(annexe 1):
-[a] engagement résultant du cycle de Tokyo du GATT,
-au sens d’une quantité minimale; voir à ce sujet
-l’annexe 19 du Protocole de Genève (1979),
-RS 0.632.231.53
+Autre viande des espèces bovine, chevaline, ovine et caprine, nourris principalement à base de fourrages grossiers
+dont la viande de bœuf des numéros tarifaires compris dans les
+contingents partiels no 05.711, 05.712 et 05.713 (annexe 1):
+[a] engagement résultant du cycle de Tokyo du GATT, au sens
+d’une quantité minimale; voir à ce sujet l’annexe 19 du Protocole de Genève (1979), RS 0.632.231.53
 dont US-Style-Beef:
 [b] au sens d’une quantité minimale
 dont la viande de bœuf de la qualité «high grade» conformément aux dispositions de l’OFAG des numéros tarifaires
 compris dans le contingent partiel no 05.712:
 [c] au sens d’une quantité minimale
-dont solde des numéros tarifaires compris dans
-le contingent partiel no 05.713:
+dont solde des numéros tarifaires compris dans le contingent
+partiel no 05.713:
 dont la viande de mouton des numéros tarifaires compris dans
 le contingent partiel no 05.72:
 [d] au sens d’une quantité minimale
 dont la viande de cheval du numéro tarifaire compris dans le
 contingent partiel no 05.73:
 [e] au sens d’une quantité minimale
-Animaux de boucherie, viande produite principalement
-à base d’aliments concentrés:
+Animaux de boucherie, viande produite principalement à base
+d’aliments concentrés:
 Jambon séché à l’air
 Compris dans le contingent préférentiel 101 de 1000 t net selon
 l’ordonnance du 18 juin 2008 sur le libre échange 1
 Jambon en boîte et jambon cuit
+Produits de charcuterie, y compris coppa, jambon en vessie
+et jambon saumoné
+Compris dans le contingent préférentiel 301 de 3715 t net selon
+l’ordonnance du 18 juin 2008 sur le libre échange 1
 
 Contingent tarifaire
 (en tonnes)
@@ -9121,7 +9104,6 @@ Contingent tarifaire
 20 703
 2000
 [a]
-
 700
 [b]
 500
@@ -9135,8 +9117,7 @@ Contingent tarifaire
 583
 
 71
-
-916.01
+3148
 
 O sur les importations agricoles
 
@@ -9146,27 +9127,20 @@ contingent tarifaire
 [1]
 [1]
 
-06.3
-
 06.4
+
+Autre viande d’animaux, nourris principalement à base
+d’aliments concentrés:
+de volaille, y compris volaille en conserves et abats de
+volaille
+de porc, y compris pâté, granulés pour la fabrication de
+soupes et porcs de boucherie provenant des zones franches
+
+916.01
 
 Contingent tarifaire
 (en tonnes)
 [1]
-
-Produits de charcuterie, y compris coppa, jambon en vessie
-et jambon saumoné
-Compris dans le contingent préférentiel 301 de 3715 t net selon
-l’ordonnance du 18 juin 2008 sur le libre échange 1
-Autre viande d’animaux, nourris principalement
-à base d’aliments concentrés:
-de volaille, y compris volaille en conserves
-et abats de volaille
-de porc, y compris pâté, granulés pour la fabrication
-de soupes et porcs de boucherie provenant des zones
-franches
-
-3148
 
 50 698
 42 200
@@ -9189,8 +9163,7 @@ Désignation de la marchandise
 07
 
 Lait et produits laitiers des sous-chapitres 0401 à 0406 du
-tarif général [2], en équivalents lait
-dont:
+tarif général [2], en équivalents lait dont:
 
 [1]
 
@@ -9204,6 +9177,10 @@ Contingent tarifaire
 07.1
 
 Lait provenant des zones franches
+
+62 128
+[3]
+(tonnes)
 
 07.2
 07.3
@@ -9221,10 +9198,6 @@ Beurre et autres matières grasses du lait
 Autres produits laitiers
 Caséine
 
-62 128
-[3]
-(tonnes)
-
 300
 200
 100
@@ -9235,30 +9208,19 @@ Caséine
 [5]
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-[2] sans 0401.1090, 0401.2090, 0402.2119, 0402.2919, 0403.1010
-(LF du 13 déc. 1974 sur l’importation et l’exportation de produits agricoles transformés;
-RS 632.111.72), 0403.1099, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019,
-0405.1099, 0405.2091, 0405.2099, 0405.9090
+[2] sans 0401.1090, 0401.2090, 0402.2119, 0402.2919, 0403.1010 (LF du 13 déc. 1974 sur
+l’importation et l’exportation de produits agricoles transformés; RS 632.111.72),
+0403.1099, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019, 0405.1099,
+0405.2091, 0405.2099, 0405.9090
+[3] En équivalents de lait: 23 360 tonnes par an
+[4] En équivalents de lait: 26 240 tonnes
+[5] Le contingent tarifaire peut être dépassé.
 
 65
 
 916.01
 
-Numéro du contingent tarifaire
-[1]
-
 Production agricole
-
-Désignation de la marchandise
-[1]
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
-[3] En équivalents de lait: 23 360 tonnes par an
-[4] En équivalents de lait: 26 240 tonnes
-[5] Le contingent tarifaire peut être dépassé.
 
 5. Marché des œufs et des produits à base d’œufs
 Numéro du contingent tarifaire
@@ -9274,10 +9236,8 @@ Désignation de la marchandise
 
 Œufs d’oiseaux, en coquille, dont:
 Œufs de consommation
-Augmentation temporaire
-du contingent tarifaire pour 2015
-Augmentation temporaire
-du contingent tarifaire pour 2016
+Augmentation temporaire du contingent tarifaire pour 2015
+Augmentation temporaire du contingent tarifaire pour 2016
 Œufs de fabrication destinés à l’industrie alimentaire
 
 10
@@ -9323,20 +9283,14 @@ Désignation de la marchandise
 
 Fleurs coupées
 
-66
-
 Contingent tarifaire
 (en tonnes)
 
 4590
 [1]
 
-O sur les importations agricoles
-
-916.01
-
-7. Marché des pommes de terre, y compris
-pommes de terre de semence et produits à base de pommes de terre
+7. Marché des pommes de terre, y compris pommes de terre de semence
+et produits à base de pommes de terre
 Numéro du contingent tarifaire
 [1]
 
@@ -9344,16 +9298,20 @@ Désignation de la marchandise
 
 14
 
-Pommes de terre, y compris pommes de terre de
-semence et produits à base de pommes de terre, dont:
+Pommes de terre, y compris pommes de terre de semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
+Augmentation temporaire du contingent tarifaire pour
+2015: au 15 mai
 Augmentation temporaire du contingent tarifaire
-pour 2015: au 15 mai
+pour 2015: au 1er octobre
 Produits à base de pommes de terre
 
 14.1
 14.1.1
+14.1.2
 14.2
+
+66
 
 [1]
 
@@ -9364,7 +9322,22 @@ Contingent tarifaire
 22 250
 18 250
 2 000
+1 500
 4 000
+
+O sur les importations agricoles
+
+Numéro du contingent tarifaire
+[1]
+
+Désignation de la marchandise
+[1]
+
+916.01
+
+Contingent tarifaire
+(en tonnes)
+[1]
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du
@@ -9394,8 +9367,7 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 [2] Le contingent tarifaire peut être dépassé.
 
 9. Marché des légumes congelés
-Numéro du
-contingent tarifaire
+Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
@@ -9413,23 +9385,35 @@ Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
-Contingent tarifaire
-(en tonnes)
-[1]
-
 17
 
 Pommes, poires et coings, frais
 
-15 800
-[2]
-
 18
 
-Abricots, cerises, prunes et prunelles
-(y compris quetsches), frais
+Abricots, cerises, prunes et prunelles (y compris quetsches),
+frais
 
+19
+
+Autres fruits, frais
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+15 800
+[2]
 16 340
+[2]
+13 360
+[2] [3]
+
+[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
+L’importation à partir de zones franches conformément au règlement du
+22 décembre 1933 concernant les importations en Suisse des produits des zones
+franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
+[2] Le contingent tarifaire peut être dépassé.
 
 67
 
@@ -9445,19 +9429,6 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
-[2]
-19
-
-Autres fruits, frais
-
-13 360
-[2] [3]
-
-[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-L’importation à partir de zones franches conformément au règlement du
-22 décembre 1933 concernant les importations en Suisse des produits des zones
-franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
-[2] Le contingent tarifaire peut être dépassé.
 [3] Sans les produits destinés à une transformation industrielle
 
 11. Marché des fruits à cidre et des produits de fruits
@@ -9482,8 +9453,7 @@ Produits à base de fruits à pépins
 31
 
 Produits à base de fruits à pépins
-(en équivalents de fruits à pépins)
-contingent tarifaire autonome
+(en équivalents de fruits à pépins) contingent tarifaire autonome
 
 3100
 
@@ -9495,8 +9465,8 @@ Contingent tarifaire
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
-12. Marchés du blé dur, du blé panifiable et des
-céréales secondaires destinés à l’alimentation humaine
+12. Marchés du blé dur, du blé panifiable et des céréales secondaires
+destinés à l’alimentation humaine
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
@@ -9517,8 +9487,8 @@ Céréales panifiables
 
 27.1
 
-Augmentation temporaire
-du contingent tarifaire pour 2015
+Augmentation temporaire du contingent tarifaire
+pour 2015
 Céréales secondaire destinées à l’alimentation humaine
 
 28
@@ -9535,22 +9505,13 @@ Contingent tarifaire
 L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
+[2] Le contingent tarifaire peut être dépassé.
 
 68
 
 O sur les importations agricoles
 
-Numéro du contingent tarifaire
-
-Désignation de la marchandise
-
 916.01
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
-[2] Le contingent tarifaire peut être dépassé.
 
 13. Marché du vin, du jus de raisin et du moût de raisin
 Numéro du contingent tarifaire
@@ -9637,15 +9598,14 @@ Groupes de marchandises
 
 a. Fruits et légumes, y compris légumes congelés et oignons à planter
 b. Fruits pour la cidrerie et la distillation, y compris les produits de fruits
-c. Pommes de terre, y compris pommes de terre de semence et produits
-à base de pommes de terre
+c. Pommes de terre, y compris pommes de terre de semence et produits à
+base de pommes de terre
 d. Fleurs coupées
 e. Produits laitiers (sauf le fromage et le séré)
 f. Volaille, viande de volaille, y compris les préparations de volaille
-g. Animaux vivants des espèces bovine, porcine, ovine et caprine
-semences d’animaux de l’espèce bovine, viande et produits
-de boucherie, charcuterie et produits similaires, y compris viande séchée,
-conserves de viande, etc.
+g. Animaux vivants des espèces bovine, porcine, ovine et caprine semences
+d’animaux de l’espèce bovine, viande et produits de boucherie, charcuterie et produits similaires, y compris viande séchée, conserves de viande,
+etc.
 h. Vin blanc, vin rouge et jus de raisin
 
 72
