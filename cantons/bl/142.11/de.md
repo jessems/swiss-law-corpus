@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/12838/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/12842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Finanz- und Kirchendirektion
-Vom 21. Dezember 1999 (Stand 1. Januar 2015)
-
+Vom 21. Dezember 1999 (Stand 1. Oktober 2015)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 6 des Dekrets vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz,
 beschliesst:
@@ -174,7 +173,8 @@ Personalamt,
 e. * ...
 f.
 Statistisches Amt,
-g. * Kantonales Sozialamt.
+g. * Kantonales Sozialamt,
+h. * Zentrale Informatik.
 2
 Die Direktion umfasst folgende Fachstellen: *
 a. * Unter dem Namen «Gleichstellung für Frauen und Männer Kanton BaselLandschaft» die Fachstelle für Gleichstellung von Frau und Mann;
@@ -202,9 +202,7 @@ Sie bzw. er kann Pflichtenhefte für die Dienstellenleiterinnen und Dienststelle
 Die Dienststellenleiterinnen und Dienststellenleiter können Pflichtenhefte für
 die Leiterinnen und Leiter der Einheiten erlassen und den Aufgabenkreis der
 Einheiten umschreiben. Pflichtenhefte und Umschreibungen des Aufgabenkreises bedürfen der Genehmigung der Direktion.
-4
-Die Stellvertretung der Direktionsvorsteherin oder des Direktionsvorstehers in
-Verwaltungsbelangen wird von der Generalsekretärin oder dem Generalsekretär wahrgenommen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
@@ -212,6 +210,10 @@ GS 33.0996
 4
 
 142.11
+
+Die Stellvertretung der Direktionsvorsteherin oder des Direktionsvorstehers in
+Verwaltungsbelangen wird von der Generalsekretärin oder dem Generalsekretär wahrgenommen. *
+4
 
 § 4
 Verfügungskompetenz
@@ -251,13 +253,8 @@ für Personen mit Lehrverträgen: die Leiterin oder der Leiter und eine Mitarbei
 Generalsekretariat;
 f.
 für die Personen mit Praktikumsverträgen gilt Regelung gemäss Buchstaben b und c.
-2
-Zur 2. Führungsstufe gehören diejenigen Mitarbeitenden, die direkt einer Person unterstellt sind, deren Anstellungsbehörde der Regierungsrat ist. *
-3
-Anstellungsverträge werden in der Regel zuerst durch die Mitarbeiterin oder
-den Mitarbeiter unterzeichnet.
 
-1) SGS 150.11, GS 33.1471
+1) GS 33.1471, SGS 150.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -267,6 +264,12 @@ GS 33.0996
 
 142.11
 
+Zur 2. Führungsstufe gehören diejenigen Mitarbeitenden, die direkt einer Person unterstellt sind, deren Anstellungsbehörde der Regierungsrat ist. *
+3
+Anstellungsverträge werden in der Regel zuerst durch die Mitarbeiterin oder
+den Mitarbeiter unterzeichnet.
+2
+
 2 Organisation der Dienststellen
 § 7*
 Generalsekretariat
@@ -274,10 +277,10 @@ Generalsekretariat
 Das Generalsekretariat ist in folgende Einheiten gegliedert:
 a.
 Stabsaufgaben,
+*
 b.
-Zentrale Informatikdienste,
-c.
-Informatikplanung und -koordination (IPK),
+…
+c. * …
 d.
 HR-Beratung,
 e.
@@ -301,9 +304,7 @@ a.
 Zentrales Finanz- und Rechnungswesen,
 b.
 Finanzplanung und Controlling,
-*
-c.
-Finanz- und Volkswirtschaft.
+c. * Finanz- und Volkswirtschaft.
 2
 Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen aus. *
 § 9
@@ -314,6 +315,16 @@ a.
 Natürliche Personen 1:
 1.
 Selbständigerwerbende I,
+1) GS 33.0091, SGS 108
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0996
+
+142.11
+
+6
+
 2.
 Selbständigerwerbende II,
 3.
@@ -324,27 +335,13 @@ c.
 Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern);
 d.
 Juristische Personen;
-1) SGS 108, GS 33.0091
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
-
-142.11
-
-6
 e.
-f.
-
 Revisorat;
-Logistik:
-1.
-Kanzlei,
-2.
-Adresszentrale,
-3.
-Registraturen,
-4. * Fachbereich NEST;
+f. * Logistik und Projekte;
+1. * …
+2. * …
+3. * …
+4. * …
 g.
 Spezialsteuern;
 h. * Steuerbezug:
@@ -356,7 +353,9 @@ Inkasso,
 Buchhaltung,
 4.
 Verlustscheinbewirtschaftung,
-5. * Erlasswesen;
+*
+5.
+Erlasswesen;
 i.
 Quellensteuer.
 2
@@ -386,6 +385,14 @@ Personalsysteme.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0996
+
+7
+
+142.11
+
 § 12 *
 Statistisches Amt
 1
@@ -400,17 +407,7 @@ Projekt-Management,
 Informatik,
 4.
 Informations-Management;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
-
-142.11
-
-7
 b.
-
-c.
-
 Gemeindefinanzen:
 1.
 Passation von Voranschlägen und Rechnungen,
@@ -418,8 +415,8 @@ Passation von Voranschlägen und Rechnungen,
 Berechnung und Durchführung des Finanzausgleichs,
 3.
 Vollzug des Ausgleichsfonds;
+c.
 Registerwesen: Fachstelle kantonales Personenregister.
-
 § 13 *
 Kantonales Sozialamt
 1
@@ -432,12 +429,37 @@ d.
 Rechtsdienst,
 e.
 Finanz- und Rechnungswesen.
+§ 13a * Zentrale Informatik
+1
+Die Zentrale Informatik ist wie folgt gegliedert:
+a.
+Leitung,
+b.
+Informatikplanung und -koordination (IPK),
+c.
+Application Management,
+d.
+Infrastructure Management,
+e.
+Customer Services.
 
 3 Schlussbestimmungen
 § 14
 Änderung bisherigen Rechts
 1
-Die Verordnung vom 17. Januar 1989 1) über die verfahrensleitenden Instanzen im Beschwerdeverfahren wird wie folgt geändert: ...2)
+Die Verordnung vom 17. Januar 1989 1) über die verfahrensleitenden Instanzen im Beschwerdeverfahren wird wie folgt geändert: ... 2)
+
+1) GS 30.6, SGS 175.15
+2) GS 33.1001
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0996
+
+8
+
+142.11
+
 § 15
 Aufhebung bisherigen Rechts
 1
@@ -448,8 +470,6 @@ Inkrafttreten
 1
 Dieses Dienstordnung tritt am 1. Januar 2000 in Kraft.
 
-1) SGS 175.15, GS 30.6
-2) GS 33.1001
 3) GS 28.718, SGS 142.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -458,7 +478,7 @@ GS 33.0996
 
 142.11
 
-8
+9
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -857,7 +877,7 @@ GS 33.0996
 
 142.11
 
-9
+10
 Beschluss
 
 Inkraft seit
@@ -1008,13 +1028,113 @@ eingefügt
 
 GS 2014.125
 
+15.09.2015
+
+01.10.2015
+
+§ 2 Abs. 1, lit. g.
+
+geändert
+
+GS 2015.055
+
+15.09.2015
+
+01.10.2015
+
+§ 2 Abs. 1, lit. h.
+
+eingefügt
+
+GS 2015.055
+
+15.09.2015
+
+01.10.2015
+
+§ 7 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2015.055
+
+15.09.2015
+
+01.10.2015
+
+§ 7 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2015.055
+
+15.09.2015
+
+01.10.2015
+
+§ 9 Abs. 1, lit. f.
+
+geändert
+
+GS 2015.055
+
+15.09.2015
+
+01.10.2015
+
+§ 9 Abs. 1, lit. f., 1.
+
+aufgehoben
+
+GS 2015.055
+
+15.09.2015
+
+01.10.2015
+
+§ 9 Abs. 1, lit. f., 2.
+
+aufgehoben
+
+GS 2015.055
+
+15.09.2015
+
+01.10.2015
+
+§ 9 Abs. 1, lit. f., 3.
+
+aufgehoben
+
+GS 2015.055
+
+15.09.2015
+
+01.10.2015
+
+§ 9 Abs. 1, lit. f., 4.
+
+aufgehoben
+
+GS 2015.055
+
+15.09.2015
+
+01.10.2015
+
+§ 13a
+
+eingefügt
+
+GS 2015.055
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
 
 142.11
 
-10
+11
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1217,6 +1337,26 @@ geändert
 
 GS 34.271
 
+§ 2 Abs. 1, lit. g.
+
+15.09.2015
+
+01.10.2015
+
+geändert
+
+GS 2015.055
+
+§ 2 Abs. 1, lit. h.
+
+15.09.2015
+
+01.10.2015
+
+eingefügt
+
+GS 2015.055
+
 § 2 Abs. 2
 
 11.04.2006
@@ -1337,6 +1477,26 @@ totalrevidiert
 
 GS 38.295
 
+§ 7 Abs. 1, lit. b.
+
+15.09.2015
+
+01.10.2015
+
+aufgehoben
+
+GS 2015.055
+
+§ 7 Abs. 1, lit. c.
+
+15.09.2015
+
+01.10.2015
+
+aufgehoben
+
+GS 2015.055
+
 § 7a
 
 19.06.2012
@@ -1366,6 +1526,23 @@ GS 2014.125
 eingefügt
 
 GS 2014.125
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0996
+
+142.11
+
+12
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 7a Abs. 3
 
@@ -1407,23 +1584,6 @@ eingefügt
 
 GS 36.1140
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0996
-
-142.11
-
-11
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 9 Abs. 1
 
 11.04.2006
@@ -1454,6 +1614,46 @@ geändert
 
 GS 37.969
 
+§ 9 Abs. 1, lit. f.
+
+15.09.2015
+
+01.10.2015
+
+geändert
+
+GS 2015.055
+
+§ 9 Abs. 1, lit. f., 1.
+
+15.09.2015
+
+01.10.2015
+
+aufgehoben
+
+GS 2015.055
+
+§ 9 Abs. 1, lit. f., 2.
+
+15.09.2015
+
+01.10.2015
+
+aufgehoben
+
+GS 2015.055
+
+§ 9 Abs. 1, lit. f., 3.
+
+15.09.2015
+
+01.10.2015
+
+aufgehoben
+
+GS 2015.055
+
 § 9 Abs. 1, lit. f., 4.
 
 05.11.2013
@@ -1463,6 +1663,16 @@ GS 37.969
 geändert
 
 GS 38.295
+
+§ 9 Abs. 1, lit. f., 4.
+
+15.09.2015
+
+01.10.2015
+
+aufgehoben
+
+GS 2015.055
 
 § 9 Abs. 1, lit. h.
 
@@ -1563,6 +1773,16 @@ GS 37.238
 geändert
 
 GS 37.238
+
+§ 13a
+
+15.09.2015
+
+01.10.2015
+
+eingefügt
+
+GS 2015.055
 
 * Änderungstabellen am Schluss des Erlasses
 
