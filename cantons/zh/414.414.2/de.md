@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.414.2"
 title: "Reglement betreffend Ergänzungsstudien an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/414.414.2-075.html"
+version: "2015-10-01"
+source: "https://zh.odat.ch/cc/414.414.2-090.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23624"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -52,15 +52,9 @@ Die Angebote werden regelmässig publiziert.
 
 Ein Ergänzungsstudium für ein bestimmtes Fach wird durchgeführt, wenn genügend Anmeldungen vorliegen. Über die Durchführung entscheidet die zuständige Abteilungsleitung.
 
-###### § 8 Kosten
+###### § 8[^5] Kosten
 
-<sup>1</sup> Mit der Anmeldung wird eine Bearbeitungsgebühr von Fr. 100 fällig.[^5]
-
-<sup>2</sup> Die Studiengebühr richtet sich nach der Semestergebühr gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule[^6]. Sie wird semesterweise erhoben.[^1]
-
-<sup>3</sup> ...[^7]
-
-<sup>4</sup> Für Lehrpersonen, die ein kantonales Ergänzungsstudium absolvieren wollen, ohne an der Volksschule des Kantons Zürich zu unterrichten, kann die Studiengebühr erhöht werden.[^1]
+Die Gebühren richten sich nach der Weisung zu den Gebühren an der Pädagogischen Hochschule Zürich[^6].
 
 # B. Aufbau und Organisation des Studiums
 
@@ -96,7 +90,7 @@ Die Prorektoratsleitung Ausbildung bestimmt auf Antrag der zuständigen Abteilun
 
 <sup>1</sup> Die zu erreichenden Ziele sowie die Prüfungsanforderungen und Bewertungsgrundsätze entsprechen denjenigen des entsprechenden Regelstudiengangs.
 
-<sup>2</sup> Die Prorektoratsleitung Ausbildung entscheidet über mögliche Abweichungen für kantonale Ergänzungsstudien.[^8]
+<sup>2</sup> Die Prorektoratsleitung Ausbildung entscheidet über mögliche Abweichungen für kantonale Ergänzungsstudien.[^7]
 
 ###### § 14[^1] Auflagen
 
@@ -123,16 +117,17 @@ Sofern das Fach, für das eine zusätzliche Lehrbefähigung erworben wird, währ
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt mit Ausnahme von § 8 Abs. 2 und 4 nach der Genehmigung durch den Schulrat[^9] auf das Herbstsemester 2007 in Kraft und wird in der kantonalen Gesetzessammlung und im Internet publiziert.
+<sup>1</sup> Dieses Reglement tritt mit Ausnahme von § 8 Abs. 2 und 4 nach der Genehmigung durch den Schulrat[^8] auf das Herbstsemester 2007 in Kraft und wird in der kantonalen Gesetzessammlung und im Internet publiziert.
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> ...[^9]
 
 [^1]: Fassung gemäss B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
 [^2]: OS 64, 71.
 [^3]: LS 414.10.
 [^4]: Fassung gemäss B vom 7. September 2009 (OS 64, 573). In Kraft seit 1. Oktober 2009.
-[^5]: Fassung gemäss B vom 1. Dezember 2008 (OS 64, 74). In Kraft seit 1. Januar 2009.
-[^6]: LS 414.20.
-[^7]: Aufgehoben durch B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
-[^8]: Eingefügt durch B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
-[^9]: Vom Schulrat genehmigt am 28. Juni 2007.
+[^5]: Fassung gemäss B vom 3. Juni 2015 (OS 70, 285; ABl 2015-07-17). In Kraft seit 1. Oktober 2015.
+[^6]: LS 414.410.5.
+[^7]: Eingefügt durch B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
+[^8]: Vom Schulrat genehmigt am 28. Juni 2007.
+[^9]: Aufgehoben durch B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In Kraft seit 1. Januar 2012.
+[^10]: Fassung gemäss B vom 1. Dezember 2008 (OS 64, 74). In Kraft seit 1. Januar 2009.
