@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Verordnung vom 27. Juni 1990 über die Bezeichnung der im Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen (VBO)"
 short: "VBO"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20110101-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 des Umweltschutzes sowie des Natur- und Heimatschutzes
 beschwerdeberechtigten Organisationen
 (VBO)1
-vom 27. Juni 1990 (Stand am 1. Januar 2011)
+vom 27. Juni 1990 (Stand am 1. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 55 Absatz 3 und 55f Absatz 2 des Umweltschutzgesetzes
@@ -25,6 +25,7 @@ auf Artikel 28 Absatz 2 des Gentechnikgesetzes vom 21. März 20033 (GTG)
 und auf Artikel 12 Absatz 3 des Bundesgesetzes vom 1. Juli 19664 über den
 Natur- und Heimatschutz (NHG),5
 verordnet:
+
 Art. 16
 
 Beschwerdeberechtigte Umweltschutzorganisationen
@@ -43,12 +44,12 @@ Rechtsform oder ihre Bezeichnung, so müssen sie dies dem Eidgenössischen Depar
 2 Das Departement kontrolliert, ob die beschwerdeberechtigten Organisationen die
 
 Voraussetzungen für das Beschwerderecht noch erfüllen. Es kann in die für die
-Beurteilung notwendigen Unterlagen Einsicht nehmen. Stellt es fest, dass eine Organisation die Voraussetzungen nicht mehr erfüllt, so beantragt es dem Bundesrat, den
-Anhang entsprechend zu ändern.8
+Beurteilung notwendigen Unterlagen Einsicht nehmen. Stellt es fest, dass eine Orga-
 
 AS 1990 1086
 1
-Fassung des Tit. gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
+Fassung des Tit. gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Juli 1998
+(AS 1998 1570).
 2
 SR 814.01
 3
@@ -62,17 +63,18 @@ in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 Fassung gemäss Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008,
 in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 7
-Fassung gemäss Ziff. I der V vom 15. Juni 1998 (AS 1998 1570).
-8
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
-(AS 2008 4635).
+Fassung gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Juli 1998
+(AS 1998 1570).
 
 1
 
 814.076
-Art. 3
 
 Schutz des ökologischen Gleichgewichts
+
+nisation die Voraussetzungen nicht mehr erfüllt, so beantragt es dem Bundesrat, den
+Anhang entsprechend zu ändern.8
+Art. 3
 
 Gesuche weiterer Organisationen
 
@@ -114,6 +116,15 @@ zugänglich.
 2 Die Organisation muss in ihrer Statistik unter Angabe der zuständigen Behörde
 
 aufzeigen, in wie vielen im vergangenen Jahr abgeschlossenen Fällen:
+
+8
+9
+10
+11
+12
+
+2
+
 a.
 
 ihre Beschwerden gutgeheissen, teilweise gutgeheissen, abgelehnt oder
@@ -128,19 +139,8 @@ Beschwerde in diesem Zusammenhang zurückgezogen hat;
 c.
 
 sie ihre Beschwerde ohne Vereinbarung zurückgezogen hat.
-
-3 Das BAFU bestimmt, in welcher Form ihm die Daten nach Absatz 2 zur Verfügung
-
-zu stellen sind. Es erstellt eine Gesamtstatistik über diese Daten und veröffentlicht
-sie.
-
-9
-10
-11
-12
-
-2
-
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4635).
 Fassung gemäss Anhang 5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008,
 in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
@@ -150,10 +150,14 @@ Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Juli 2010
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4635).
 
-Bezeichnung der beschwerdeberechtigten Umweltschutzorganisationen
+Bezeichnung der im Bereich des Umweltschutzes sowie des Naturund Heimatschutzes beschwerdeberechtigten Organisationen. V
 
 814.076
 
+3 Das BAFU bestimmt, in welcher Form ihm die Daten nach Absatz 2 zur Verfügung
+
+zu stellen sind. Es erstellt eine Gesamtstatistik über diese Daten und veröffentlicht
+sie.
 4 Die Organisationen informieren das BAFU jährlich bis Ende April über die Höhe
 ihrer Einnahmen im vergangenen Jahr, die in Zusammenhang mit der Ausübung des
 Beschwerderechts stehen.
@@ -184,8 +188,7 @@ Verzeichnis der nach dem USG, dem GTG oder dem NHG
 beschwerdeberechtigten Organisationen
 Organisationen
 
-1. Rheinaubund (Schweizerische Arbeitsgemeinschaft
-für Natur u. Heimat)
+1. Aqua Viva
 2. Schweizerische Vereinigung für Landesplanung
 (VLP-ASPAN)
 3. WWF Schweiz
@@ -197,14 +200,13 @@ für Natur u. Heimat)
 9. Helvetia Nostra
 10. Schweizerische Vereinigung für Gesundheitsschutz
 und Umwelttechnik (SVG)
-11. …
+11. Bodenkundliche Gesellschaft der Schweiz (BGS)
 12. Stiftung PUSCH – Praktischer Umweltschutz Schweiz
 13. Stiftung Landschaftsschutz Schweiz (SL)
 14. Schweizerische Energie-Stiftung (SES)
 15. Naturfreunde Schweiz (NFS)
 16. Verband Schweizer Abwasser- und Gewässerschutzfachleute (VSA)
-17. Aqua Viva (Schweizerische Aktionsgemeinschaft zum
-Schutze der Flüsse und Seen)
+17. …
 18. Schweizerischer Fischerei-Verband (SFV)
 19. …
 20. Verkehrs-Club der Schweiz (VCS)
@@ -227,25 +229,17 @@ b
 
 4
 
-beschwerdeberech- beschwerdeberechtigt nach USG/GTGa tigt nach NHGb
+beschwerdeberechtigtbeschwerdeberechtigt
+nach USG/GTGa
+nach NHGb
 
 x
-
-x
-
-x
-
 x
 
 x
 x
-x
-x
-x
-x
-x
-x
 
+x
 x
 x
 x
@@ -259,29 +253,12 @@ x
 x
 x
 x
-
-x
-x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
 x
 x
 
 x
 x
 x
-
-x
-
 x
 x
 x
@@ -289,15 +266,38 @@ x
 x
 x
 x
-
 x
 x
 
-Die mit x bezeichneten Organisationen sind nach den Artikeln 55 und 55f USG sowie
-28 GTG beschwerdeberechtigt.
+x
+
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+Die mit x bezeichneten Organisationen sind nach den Artikeln 55 und 55f USG
+sowie 28 GTG beschwerdeberechtigt.
 Die mit x bezeichneten Organisationen sind nach Artikel 12 NHG beschwerdeberechtigt.
 
 Fassung gemäss Ziff. II der V vom 15. Juni 1998 (AS 1998 1570). Bereinigt gemäss Ziff.
 I der V vom 18. Okt. 2000 (AS 2000 2671), vom 16. April 2003 (AS 2003 1142), Anhang
-5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008 (AS 2008 4377) und Ziff. I der
-V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5077).
+5 Ziff. 5 der Freisetzungsverordnung vom 10. Sept. 2008 (AS 2008 4377), Ziff. I der V
+vom 27. Okt. 2010 (AS 2010 5077) und Ziff. III 1 der V vom 12. Aug. 2015, in Kraft seit
+1. Okt. 2015 (AS 2015 2903).

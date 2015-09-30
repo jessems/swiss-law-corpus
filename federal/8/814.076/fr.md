@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordonnance du 27 juin 1990 relative à la désignation des organisations habilitées à recourir dans les domaines de la protection de l'environnement ainsi que de la protection de la nature et du paysage (ODO)"
 short: "ODO"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20110101-fr-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20151001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ relative à la désignation des organisations habilitées à recourir
 dans les domaines de la protection de l’environnement
 ainsi que de la protection de la nature et du paysage
 (ODO)1
-du 27 juin 1990 (Etat le 1er janvier 2011)
+du 27 juin 1990 (Etat le 1er octobre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 55, al. 3, et 55f, al. 2, de la loi du 7 octobre 1983 sur la protection de
@@ -27,6 +27,7 @@ vu l’art. 28, al. 2, de la loi du 21 mars 2003 sur le génie génétique (LGG)
 vu l’art. 12, al. 3, de la loi fédérale du 1er juillet 1966 sur la protection de la nature et
 du paysage (LPN)4,5
 arrête:
+
 Art. 16
 
 Organisations habilitées à recourir
@@ -46,10 +47,10 @@ de l’environnement, des transports, de l’énergie et de la communication (D�
 jours les conditions régissant le droit de recours. Il peut pour cela prendre connaissance des documents nécessaires à cette évaluation. S’il constate qu’une organisation
 ne remplit plus les conditions requises, il demande au Conseil fédéral de modifier
 l’annexe en conséquence.8
-
 RO 1990 1086
 1
-Nouvelle teneur du titre selon le ch. I de l’O du 15 juin 1998 (RO 1998 1570).
+Nouvelle teneur du titre selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le
+1er juil. 1998 (RO 1998 1570).
 2
 RS 814.01
 3
@@ -63,7 +64,8 @@ dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 Nouvelle teneur selon le ch. 5 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 7
-Nouvelle teneur selon le ch. I de l’O du 15 juin 1998 (RO 1998 1570).
+Nouvelle teneur selon le ch. I de l’O du 15 juin 1998, en vigueur depuis le 1er juillet 1998
+(RO 1998 1570).
 8
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4635).
@@ -155,7 +157,9 @@ Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er juill
 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er déc. 2008
 (RO 2008 4635).
 
-Organisations de protection de l'environnement habilitées à recourir
+Désignation des organisations habilitées à recourir
+dans les domaines de la protection de l’environnement
+ainsi que de la protection de la nature et du paysage. O
 
 814.076
 
@@ -180,8 +184,7 @@ Liste des organisations habilitées à recourir conformément à la
 LPE, à la LGG ou à la LPN
 Organisations
 
-1. Rheinaubund (Schweizerische Arbeitsgemeinschaft für
-Natur und Heimat)
+1. Aqua Viva
 2. Association suisse pour l’aménagement national
 (VLP-ASPAN)
 3. WWF Suisse
@@ -192,69 +195,49 @@ BirdLife Suisse
 7. Club alpin suisse (CAS)
 8. Equiterre, Partenaire pour le développement durable
 9. Helvetia Nostra
-10. Association Suisse pour la protection de santé et
-de technique de l’environnement (ASTE)
-11. ...
+10. Association Suisse pour la protection de santé et de
+technique de l’environnement (ASTE)
+11. Société suisse de pédologie (SSP)
 12. Fondation pour la pratique environnementale en Suisse
 13. Fondation suisse pour la protection et l’aménagement du
 paysage (FP)
 14. Fondation suisse pour l’énergie (FSE)
 15. Fédération suisse des amis de la nature (FSAN)
-16. Association suisse des professionnels de la protection
-des eaux (VSA)
-17. Aqua Viva (Communauté suisse d’action
-pour la protection des cours d’eau et des lacs)
+16. Association suisse des professionnels de la protection des
+eaux (VSA)
+17. …
 18. Fédération suisse de pêche et de pisciculture (FSPP)
-19. ...
+19. …
 20. Association transports et environnement (ATE)
 21. Fédération suisse de tourisme pédestre
 22. Archéologie Suisse
 23. Greenpeace Suisse
-24. ...
+24. …
 25. Fondation suisse de la Greina (FSG)
 26. ChasseSuisse
 27. Société suisse de spéléologie (SSS)
 28. Société d’histoire de l’art en Suisse (SHAS)
 29. Médecins en faveur de l’environnement
+30. Initiative des Alpes
+31. Mountain Wilderness
+a
+b
 
 14
 
 4
 
 Organisations
-habilitées à
-recourir au sens
-de la LPE/LGGa
-
 Organisations
 habilitées à
-recourir au sens
+habilitées à
+recourir au sens de recourir au sens
 de la LPNb
-
-x
-
-x
-
-x
-
-x
+la LPE/LGGa
 
 x
 x
 
-x
-x
-
-x
-x
-x
-x
-x
-x
-
-x
-x
-x
 x
 x
 
@@ -267,16 +250,8 @@ x
 x
 x
 x
-
 x
 x
-
-x
-
-x
-
-x
-
 x
 
 x
@@ -288,52 +263,46 @@ x
 x
 x
 x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+
+x
+
+x
+
 x
 x
 x
 x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+Les organisations signalées par x sont habilitées à recourir conformément aux art. 55,
+55f LPE et 28 LGG.
+Les organisations signalées par x sont habilitées à recourir conformément à l’art. 12 LPN.
 
 Nouvelle teneur selon le ch. II de l’O du 15 juin 1998 (RO 1998 1570). Mise à jour selon
 le ch. I des O du 18 oct. 2000 (RO 2000 2671), du 16 avril 2003 (RO 2003 1142), le
 ch. 5 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans l’environnement,
-(RO 2008 4377) et le ch. I de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5077).
-
-814.076
-
-Organisations de protection de l'environnement habilitées à recourir
-
-Organisations
-
-30. Initiative des Alpes
-31. Mountain Wilderness
-a
-b
-
-Organisations
-habilitées à
-recourir au sens
-de la LPE/LGGa
-
-Organisations
-habilitées à
-recourir au sens
-de la LPNb
-
-x
-x
-
-x
-x
-
-Les organisations signalées par x sont habilitées à recourir conformément aux art. 55, 55f
-LPE et 28 LGG.
-Les organisations signalées par x sont habilitées à recourir conformément à l’art. 12 LPN.
-
-5
-
-814.076
-
-6
-
-Protection de l’équilibre écologique
+(RO 2008 4377), le ch. I de l’O du 27 oct. 2010 (RO 2010 5077) et le ch. III 1 de l’O du
+12 août 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 2903).
