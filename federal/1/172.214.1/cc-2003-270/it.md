@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20150301-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 7 marzo 2003 (Stato 1° marzo 2015)
+del 7 marzo 2003 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -95,18 +95,11 @@ federale delle finanze in questioni concernenti la sicurezza interna e coopera
 in questo ambito con i Cantoni e i Comuni;
 d.
 
-Art. 3
+Art. 36
 
 coopera con il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni per quanto attiene alla salvaguardia della sovranità
 sullo spazio aereo.
-Obiettivi delle unità amministrative
-
-Gli obiettivi di cui agli articoli 5–15 costituiscono, per le unità amministrative del
-DDPS, le linee direttive per l’esecuzione dei compiti e l’esercizio delle competenze
-stabilite dalla legislazione federale.
-Art. 4
-
 Competenze particolari
 
 1 Il DDPS esercita i diritti spettanti alla Confederazione quale azionista nella società
@@ -115,7 +108,39 @@ di partecipazione delle imprese d’armamento della Confederazione.
 2 Il
 
 DDPS emana prescrizioni per la tutela del segreto militare e per garantire
-l’equipaggiamento dell’esercito.6
+l’equipaggiamento dell’esercito.7
+
+Art. 48
+
+Disposizioni comuni a tutte le unità amministrative
+
+1 Gli obiettivi di cui agli articoli 5–15 costituiscono, per le unità amministrative del
+
+DDPS, le linee direttive per l’esecuzione dei compiti e l’esercizio delle competenze
+stabilite dalla legislazione federale.
+2 I capi delle unità amministrative del DDPS menzionate nel capitolo 2 che sono
+
+subordinati direttamente al capodipartimento hanno diritto, nel proprio ambito di
+competenza, di interporre ricorso presso il Tribunale federale.
+
+5
+6
+7
+8
+
+2
+
+Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6401).
+Originario art. 4. L’originario art. 3 è privo d’oggetto.
+Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Nuovo testo giusta il n. I dell’O
+del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5965).
+Nuovo testo giusta il n. I dell’O del 12 ago. 2015, in vigore dal 1° ott. 2015
+(RU 2015 2893).
+
+Organizzazione del DDPS. O
+
+172.214.1
 
 Capitolo 2: Aggruppamenti, uffici e altre unità amministrative
 Sezione 1: La Segreteria generale
@@ -127,24 +152,11 @@ La Segreteria generale esercita le funzioni di cui all’articolo 42 LOGA e assu
 livello dipartimentale le funzioni principali seguenti:
 a.
 
-5
-6
-
-2
-
 assiste il capodipartimento nel suo ruolo di membro del Consiglio federale e
 nella direzione del DDPS;
-Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6401).
-Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Nuovo testo giusta il n. I dell’O
-del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5965).
 
-Organizzazione del DDPS. O
-
-172.214.1
-
-b.7 è incaricata della strategia e della revisione interna;
-bbis.8 avvia, pianifica, coordina e controlla gli affari del Dipartimento e segue in
+b.9 è incaricata della strategia e della revisione interna;
+bbis.10 avvia, pianifica, coordina e controlla gli affari del Dipartimento e segue in
 particolare i principali affari sovradipartimentali;
 c.
 
@@ -152,7 +164,7 @@ attua gli obiettivi strategici del Consiglio federale e del capodipartimento,
 formula le pertinenti opzioni politiche e ne coordina l’attuazione da parte
 degli aggruppamenti e degli uffici del DDPS;
 
-cbis.9 assiste il capodipartimento nell’elaborazione e nella concretizzazione della
+cbis.11 assiste il capodipartimento nell’elaborazione e nella concretizzazione della
 politica di sicurezza e di difesa;
 d.
 
@@ -162,14 +174,14 @@ e.
 
 provvede alla raccolta di informazioni e di documentazione, alla pianificazione dell’informazione e alla comunicazione;
 
-f.10 gestisce gli ambiti delle biblioteche, della documentazione e degli archivi nel
+f.12 gestisce gli ambiti delle biblioteche, della documentazione e degli archivi nel
 DDPS e nell’esercito;
 g.
 
 provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica;
 
-h.11 …
-Art. 5a12
+h.13 …
+Art. 5a14
 
 Gestione delle biblioteche dell’Amministrazione federale
 
@@ -179,20 +191,13 @@ federale.
 2 Provvede alla collaborazione in seno all’Amministrazione federale nel campo della
 
 tutela e della messa a disposizione di informazioni e documentazioni.
-Art. 5b13
 
-Disposizione particolare
-
-L’Organo di mediazione del DDPS è aggregato amministrativamente alla Segreteria
-generale.
-
-7
-8
 9
 10
 11
 12
 13
+14
 
 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5965).
@@ -203,28 +208,32 @@ Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 200
 Introdotta dal n. I dell’O del 12 dic. 2008 (RU 2008 6405). Abrogata dal n. I dell’O del
 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5965).
 Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6405).
-Introdotto dal n. II dell’O del 13 set. 2013, in vigore dal 1° gen. 2014 (RU 2013 3209).
 
 3
 
 172.214.1
+Art. 5b15
 
 Consiglio federale e Amministrazione federale
 
-Art. 614
-Art. 6a15
+Disposizione particolare
+
+L’Organo di mediazione del DDPS è aggregato amministrativamente alla Segreteria
+generale.
+Art. 616
+Art. 6a17
 
 Sezione 2: …
-Art. 716
+Art. 718
 
-Sezione 3:17 Servizio informazioni civile
-Art. 818
+Sezione 3:19 Servizio informazioni civile
+Art. 820
 
 Servizio delle attività informative della Confederazione
 
 1 Il Servizio delle attività informative della Confederazione (SIC) adempie i compiti
 
-secondo l’articolo 1 della legge federale del 3 ottobre 200819 sul servizio informazioni civile e secondo l’ordinanza del 4 dicembre 200920 sul Servizio delle attività
+secondo l’articolo 1 della legge federale del 3 ottobre 200821 sul servizio informazioni civile e secondo l’ordinanza del 4 dicembre 200922 sul Servizio delle attività
 informative della Confederazione.
 2 Il SIC assicura il servizio informazioni interno e concernente l’estero conforme-
 
@@ -250,27 +259,18 @@ Cantoni ed è responsabile della rete informativa integrata svizzera.
 
 4 Per perseguire tali obiettivi assume le funzioni seguenti:
 
-14
 15
 16
 17
 18
 19
 20
+21
+22
 
 4
 
-a.
-
-raccoglie informazioni concernenti l’estero rilevanti per la politica di sicurezza;
-
-b.
-
-assume compiti per la salvaguardia della sicurezza interna;
-
-c.
-
-gestisce il Centro federale di situazione e provvede in tal modo a una valutazione globale e alla rappresentazione della situazione di minaccia mediante;
+Introdotto dal n. II dell’O del 13 set. 2013, in vigore dal 1° gen. 2014 (RU 2013 3209).
 Abrogato dal n. I dell’O del 24 ago. 2011, con effetto dal 1° ott. 2011 (RU 2011 4327).
 Introdotto dal n. I dell’O del 12 dic. 2008 (RU 2008 6405). Abrogato dal n. I dell’O del
 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5965).
@@ -285,6 +285,18 @@ RS 121.1
 Organizzazione del DDPS. O
 
 172.214.1
+
+a.
+
+raccoglie informazioni concernenti l’estero rilevanti per la politica di sicurezza;
+
+b.
+
+assume compiti per la salvaguardia della sicurezza interna;
+
+c.
+
+gestisce il Centro federale di situazione e provvede in tal modo a una valutazione globale e alla rappresentazione della situazione di minaccia mediante;
 
 d.
 
@@ -303,7 +315,7 @@ occasione di eventi intercantonali, nazionali e internazionali, alla rappresenta
 
 5 In quanto ufficio federale, è subordinato al capo del Dipartimento.
 
-Art. 8a21
+Art. 8a23
 
 Sezione 4: Ufficio dell’uditore in capo
 Art. 9
@@ -321,6 +333,8 @@ militari.
 
 2 Per perseguire gli obiettivi di cui al capoverso 1, l’Ufficio dell’uditore in capo
 assume le funzioni seguenti:
+
+23
 
 a.
 
@@ -341,16 +355,6 @@ d.
 
 assume compiti amministrativi e organizzativi per la Giustizia militare.
 
-Sezione 5: Aggruppamento Difesa
-Art. 10
-
-Obiettivi e funzioni
-
-1 L’Aggruppamento Difesa è diretto dal capo dell’esercito.
-2 Persegue, in sintonia con le opzioni politiche, gli obiettivi seguenti:
-
-21
-
 Abrogato dal n. II 10 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative
 della Confederazione, con effetto dal 1° gen. 2010 (RU 2009 6937).
 
@@ -359,6 +363,14 @@ della Confederazione, con effetto dal 1° gen. 2010 (RU 2009 6937).
 172.214.1
 
 Consiglio federale e Amministrazione federale
+
+Sezione 5: Aggruppamento Difesa
+Art. 10
+
+Obiettivi e funzioni
+
+1 L’Aggruppamento Difesa è diretto dal capo dell’esercito.
+2 Persegue, in sintonia con le opzioni politiche, gli obiettivi seguenti:
 
 a.
 
@@ -403,15 +415,15 @@ Art. 11
 Unità amministrative subordinate e loro funzioni
 
 All’Aggruppamento Difesa sono subordinati con le funzioni seguenti:
-a.22 lo Stato maggiore dell’esercito:
+a.24 lo Stato maggiore dell’esercito:
 1. assiste il capo dell’esercito nella direzione dell’Aggruppamento Difesa,
 2. elabora la pianificazione strategica e militare generale, la dottrina militare e le basi per lo sviluppo dell’Aggruppamento Difesa e dell’esercito,
-3.23 è responsabile della gestione della sicurezza del DDPS e dell’esercito;
-b.24 …
+3.25 è responsabile della gestione della sicurezza del DDPS e dell’esercito;
+b.26 …
 
-22
-23
 24
+25
+26
 
 6
 
@@ -427,6 +439,15 @@ d.
 l’Istruzione superiore dei quadri dell’esercito:
 è responsabile della formazione e del perfezionamento dei militari di professione e degli ufficiali di milizia;
 
+Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 3131).
+Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5965).
+Abrogata dal n. I dell’O del 24 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 3131).
+
+Organizzazione del DDPS. O
+
+172.214.1
+
 e.
 
 le Forze terrestri:
@@ -438,67 +459,50 @@ f.
 le Forze aeree:
 assicurano la prontezza di base e la prontezza d’impiego delle formazioni
 subordinate;
-Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 3131).
-Introdotto dal n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5965).
-Abrogata dal n. I dell’O del 24 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 3131).
-
-Organizzazione del DDPS. O
 
 g.
-
-172.214.1
 
 la Base logistica dell’esercito:
 adempie compiti trasversali delle Forze terrestri e delle Forze aeree e le
 appoggia nell’istruzione e nell’impiego;
 
-h.25 la Base d’aiuto alla condotta:
+h.27 la Base d’aiuto alla condotta:
 fornisce, per l’insieme dell’aiuto alla condotta dell’esercito e per l’appoggio
 tecnico alla gestione delle crisi a livello nazionale, prestazioni negli ambiti
 delle tecnologie dell’informazione e della comunicazione (TIC), dell’infrastruttura di condotta, dei metodi di condotta, della condotta della guerra elettronica, della crittologia e delle reti radio d’ambasciata; fornisce parimenti
 prestazioni di base nell’ambito delle TIC a favore dell’ amministrazione del
 DDPS.
-Art. 11a26
+Art. 11a28
 
-Sicurezza delle informazioni e degli oggetti27
+Sicurezza delle informazioni e degli oggetti29
 
 1 La Sicurezza delle informazioni e degli oggetti (SIO) in seno allo Stato maggiore
 
 dell’esercito dirige la gestione della sicurezza del DDPS e dell’esercito in settori scelti
 quali le informazioni, le persone, i beni materiali e la sicurezza ambientale ai sensi
-dell’articolo 10 della legge del 7 ottobre 198328 sulla protezione dell’ambiente.29
-2 Adempie i compiti giusta l’articolo 2 dell’ordinanza del 14 dicembre 199830 sulla
+dell’articolo 10 della legge del 7 ottobre 198330 sulla protezione dell’ambiente.31
+2 Adempie i compiti giusta l’articolo 2 dell’ordinanza del 14 dicembre 199832 sulla
 
 sicurezza militare.
 3 Assume inoltre i compiti sovradipartimentali seguenti:
 
-a.
-
-i compiti giusta l’articolo 20a dell’ordinanza del 4 luglio 200731 sulla protezione delle informazioni della Confederazione;
-
-b.
-
-i compiti giusta l’ordinanza del 19 dicembre 200132 sui controlli di sicurezza
-relativi alle persone;
-
-c.
-
-i compiti giusta l’ordinanza del 9 giugno 200633 sui controlli di sicurezza
-relativi alle persone nell’ambito degli impianti nucleari.
-
-4 Emana istruzioni e direttive nei settori di cui al capoverso 1.
-
-25
-26
 27
 28
 29
 30
 31
 32
-
 33
+34
+
+a.
+
+i compiti giusta l’articolo 20a dell’ordinanza del 4 luglio 200733 sulla protezione delle informazioni della Confederazione;
+
+b.
+
+i compiti giusta l’ordinanza del 19 dicembre 200134 sui controlli di sicurezza
+relativi alle persone;
 
 Introdotta dal n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5257).
 Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Nuovo testo giusta il n. I dell’O
@@ -513,14 +517,21 @@ RS 510.411
 [RU 2002 377, 2005 4571, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all. n. 2,
 2009 6937 all. 4 n. II 2. RU 2011 1031 art. 31 cpv. 1]. Vedi ora l’O del 4 mar. 2011
 (RS 120.4).
-RS 732.143.3
 
 7
 
 172.214.1
-Art. 11b34
 
 Consiglio federale e Amministrazione federale
+
+i compiti giusta l’ordinanza del 9 giugno 200635 sui controlli di sicurezza
+relativi alle persone nell’ambito degli impianti nucleari.
+
+c.
+
+4 Emana istruzioni e direttive nei settori di cui al capoverso 1.
+
+Art. 11b36
 
 Medico in capo dell’esercito
 
@@ -544,7 +555,7 @@ nautica.
 nonché di altre persone, nella misura in cui un simile apprezzamento sia prescritto o
 previsto.
 
-Sezione 6:35 Ufficio federale dell’armamento
+Sezione 6:37 Ufficio federale dell’armamento
 Art. 12
 1 In quanto centro per i sistemi militari e civili, l’Ufficio federale dell’armamento
 
@@ -554,13 +565,14 @@ orientato alla sostenibilità con prodotti e prestazioni nei settori dei sistemi
 sistemi informatici e del materiale.
 2 Per perseguire gli obiettivi di cui al capoverso 1, armasuisse adempie, in quanto
 
-servizio centrale d’acquisto conformemente all’ordinanza del 24 ottobre 2012 36
+servizio centrale d’acquisto conformemente all’ordinanza del 24 ottobre 2012 38
 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale
 (OOAPub), i compiti seguenti:
 
-34
 35
 36
+37
+38
 
 8
 
@@ -579,6 +591,16 @@ c.
 acquista per l’intera Amministrazione federale beni e prestazioni di servizi
 secondo l’allegato dell’OOAPub. Gestisce un centro di competenza per gare
 d’appalto OMC;
+RS 732.143.3
+Introdotto dal n. 1 dell’all. 2 all’O del 14 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6493).
+Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
+(RU 2015 423).
+RS 172.056.15
+
+Organizzazione del DDPS. O
+
+172.214.1
 
 d.
 
@@ -589,17 +611,7 @@ e.
 
 liquida i sistemi e il materiale radiati dall’inventario militare.
 
-Introdotto dal n. 1 dell’all. 2 all’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493).
-Nuovo testo giusta il n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
-(RU 2015 423).
-RS 172.056.15
-
-Organizzazione del DDPS. O
-
 Art. 12a
-
-172.214.1
 
 Unità subordinate e loro compiti
 
@@ -623,18 +635,18 @@ della difesa e della sicurezza.
 
 3 Armasuisse Immobili assume per il portafoglio immobiliare del DDPS il ruolo di
 
-organo della costruzione e degli immobili conformemente all’ordinanza del 5 dicembre 200837 sulla gestione immobiliare e la logistica della Confederazione.
+organo della costruzione e degli immobili conformemente all’ordinanza del 5 dicembre 200839 sulla gestione immobiliare e la logistica della Confederazione.
 
-Sezione 6a: Ufficio federale di topografia38
+Sezione 6a: Ufficio federale di topografia40
 Art. 13
 1 L’Ufficio federale di topografia (swisstopo) è, conformemente alle opzioni politi-
 
 che, il centro di competenza nazionale della Confederazione Svizzera per la descrizione, la rappresentazione e l’archiviazione di dati georeferenziati (geoinformazione).
-2 Per perseguire gli obiettivi secondo la legge del 5 ottobre 200739 sulla geoinformazione (LGI), swisstopo assume in particolare i compiti seguenti:
+2 Per perseguire gli obiettivi secondo la legge del 5 ottobre 200741 sulla geoinformazione (LGI), swisstopo assume in particolare i compiti seguenti:
 
-37
-38
 39
+40
+41
 
 a.
 
@@ -657,11 +669,6 @@ d.
 allestisce le basi geologiche per la gestione del sottosuolo e garantisce
 l’esercizio del laboratorio di ricerca del Mont Terri;
 
-e.
-
-è fornitore di prestazioni all’interno dell’Amministrazione federale nei settori
-della geoinformatica e della geoinformazione;
-
 RS 172.010.21
 Introdotto dal n. I dal n. I dell’O del 28 gen. 2015, in vigore dal 1° mar. 2015
 (RU 2015 423).
@@ -672,6 +679,11 @@ RS 510.62
 172.214.1
 
 Consiglio federale e Amministrazione federale
+
+e.
+
+è fornitore di prestazioni all’interno dell’Amministrazione federale nei settori
+della geoinformatica e della geoinformazione;
 
 f.
 
@@ -730,10 +742,9 @@ d.
 sorveglia l’esecuzione da parte dei Cantoni delle prescrizioni federali concernenti la protezione civile e fornisce loro assistenza nell’istruzione e
 nell’impiego delle organizzazioni della protezione della popolazione;
 
-e.40 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
+e.42 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
 funzionamento dei mezzi civili ordinari.
-
-40
+42
 
 10
 
@@ -745,7 +756,7 @@ Organizzazione del DDPS. O
 172.214.1
 
 Sezione 8: Ufficio federale dello sport
-Art. 1541
+Art. 1543
 1 L’Ufficio federale dello sport è il centro nazionale di competenza della Confe-
 
 derazione per le questioni inerenti allo sport. Promuove, conformemente alle opzioni
@@ -815,7 +826,7 @@ gestisce un centro di documentazione nel campo dello sport;
 m. fornisce prestazioni commerciali nel suo settore d’attività;
 n.
 
-41
+43
 
 coordina le proprie misure con quelle di Cantoni, Comuni e organizzazioni
 sportive e collabora con essi.
@@ -839,7 +850,7 @@ Art. 17
 
 Diritto previgente: abrogazione e modifica
 
-1 L’ordinanza del 13 dicembre 199942 sull’organizzazione del DDPS è abrogata.
+1 L’ordinanza del 13 dicembre 199944 sull’organizzazione del DDPS è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
 
 Art. 18
@@ -848,7 +859,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-42
+44
 
 12
 
@@ -861,9 +872,9 @@ Allegato
 (art. 17 cpv. 2)
 
 Modifica del diritto vigente
-…43
+…45
 
-43
+45
 
 La mod. può essere consultata alla RU 2003 1808.
 
