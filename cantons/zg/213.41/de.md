@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "213.41"
 title: "Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/213.41/versions/1109/show_as_json"
+version: "2015-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/213.41/versions/1461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20419"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Aufnahme von Kindern zur Pflege und zur Adoption \*
 
 (Pflege- und Adoptionskinderverordnung, PAKV)
 
-Vom 7. Mai 1985 (Stand 1. Januar 2013)
+Vom 7. Mai 1985 (Stand 1. Oktober 2015)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf Art. 316 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 (ZGB)[^1], Art. 26 des Bundesgesetzes vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ)[^2], die eidgenössische Verordnung vom 29. Juni 2011 über die Adoption (Adoptionsverordnung, AdoV)[^3], die eidgenössische Verordnung vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^4], §§ 5 Abs. 1 Ziff. 5, 8 Abs. 1 Ziff. 4 und 40 Abs. 1 und 2 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 1911 (EG ZGB)[^5] und §§ 5 Abs. 2 und 3, 6 Abs. 1 und 2 sowie 8 des Gesetzes über soziale Einrichtungen vom 26. August 2010 (SEG)[^6], \*
+gestützt auf Art. 316 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^1], Art. 30 Abs. 1 lit. c des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005[^2], Art. 15 Abs. 3 und Art. 26 des Bundesgesetzes zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ) vom 22. Juni 2001[^3], Art. 9 des Übereinkommens über die Rechte des Kindes vom 20. November 1989[^4], die eidgenössische Verordnung über die Adoption (Adoptionsverordnung, AdoV) vom 29. Juni 2011[^5], die eidgenössische Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^6], §§ 5 Abs. 1 Ziff. 5, 8 Abs. 1 Ziff. 4 und 40 Abs. 1 und 2 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug (EG ZGB) vom 17. August 1911[^7] und §§ 5 Abs. 2 und 3, 6 Abs. 1 und 2 sowie 8 des Gesetzes über soziale Einrichtungen (SEG) vom 26. August 2010[^8], \*
 
 beschliesst:
 
@@ -27,16 +27,16 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Soweit diese Verordnung nichts Abweichendes bestimmt, gilt für die Aufnahme von Minderjährigen ausserhalb des Elternhauses die AdoV[^7] und die PAVO[^8]. \*
+<sup>1</sup> Diese Verordnung gilt für die Aufnahme von Minderjährigen ausserhalb des Elternhauses. Die Bestimmungen der PAVO[^9] und der AdoV[^10] bleiben vorbehalten. \*
 
 ###### § 2 Organe
 
-<sup>1</sup> Der Vollzug der Pflegekinderaufsicht gemäss Art. 316 ZGB[^9] obliegt folgenden Organen: \*
+<sup>1</sup> Der Vollzug der Pflegekinderaufsicht gemäss Art. 316 ZGB[^11] obliegt folgenden Organen: \*
 
-- a) \* Der Direktion des Innern betreffend Adoptionen und stationäre Einrichtungen für Minderjährige (§§ 3 Abs. 1 Bst. a und 5 Abs. 2 SEG[^10]);
-- b) \* Der Direktion für Bildung und Kultur betreffend Bewilligung des Wohnbereichs von Sonder- und Privatschulen (§ 5 Abs. 3 SEG[^11]);
-- c) \* Der Kindes- und Erwachsenenschutzbehörde (KESB) betreffend Familienpflege (§ 40 Abs. 1 EG ZGB[^12]) und Dienstleistungsangebote in der Familienpflege sowie
-- d) \* Dem Gemeinderat betreffend die Tagesbetreuung (§ 8 Abs. 1 Ziff. 4 EG ZGB und §§ 2 und 4 des Gesetzes über die familienergänzende Kinderbetreuung, Kinderbetreuungsgesetz[^13]).
+- a) \* Der Direktion des Innern betreffend Adoptionen, stationäre Einrichtungen für Minderjährige (§§ 3 Abs. 1 Bst. a und 5 Abs. 2 SEG[^12]) sowie betreffend die Bewilligung von Dienstleistungsangeboten in der Familienpflege, namentlich von Familienplatzierungsorganisationen, und die Aufsicht darüber (Art. 2 lit. b und Art. 20a ff. PAVO[^13])
+- b) \* Der Direktion für Bildung und Kultur betreffend Bewilligung des Wohnbereichs von Sonder- und Privatschulen (§ 5 Abs. 3 SEG[^14]);
+- c) \* Der Kindes- und Erwachsenenschutzbehörde (KESB) betreffend Familienpflege (§ 40 Abs. 1 EG ZGB[^15]);
+- d) \* Dem Gemeinderat betreffend die Tagesbetreuung (§ 8 Abs. 1 Ziff. 4 EG ZGB und §§ 2 und 4 des Gesetzes über die familienergänzende Kinderbetreuung, Kinderbetreuungsgesetz[^16]).
 
 ###### § 3 \* …
 
@@ -44,10 +44,10 @@ beschliesst:
 
 <sup>1</sup> Die Direktion des Innern ist: \*
 
-- a) \* Die zuständige kantonale Stelle für den Vollzug der AdoV[^14];
-- b) \* Mit der Erfüllung der Aufgaben betraut, die der gemäss Art. 316 Abs. 1<sup>bis</sup> ZGB[^15] bezeichneten Behörde zugewiesen sind;
-- c) \* Die Verbindungsstelle zur kantonalen Migrationsbehörde (Art. 8 AdoV[^16]) und
-- d) \* Im Bereich der Aufnahme eines Kindes nach dem Haager Adoptionsübereinkommen die kantonale zentrale Behörde (Art. 3 Abs. 1 BG-HAÜ[^17]).
+- a) \* Die zuständige kantonale Stelle für den Vollzug der AdoV[^17];
+- b) \* Mit der Erfüllung der Aufgaben betraut, die der gemäss Art. 316 Abs. 1<sup>bis</sup> ZGB[^18] bezeichneten Behörde zugewiesen sind;
+- c) \* Die Verbindungsstelle zur kantonalen Migrationsbehörde (Art. 8 AdoV[^19]) und
+- d) \* Im Bereich der Aufnahme eines Kindes nach dem Haager Adoptionsübereinkommen die kantonale zentrale Behörde (Art. 3 Abs. 1 BG-HAÜ[^20]).
 
 <sup>2</sup> … \*
 
@@ -79,8 +79,8 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung sind aufgehoben:
 
-- a) die Verordnung über das Pflegekinderwesen vom 16. November 1951[^18];
-- b) die Verordnung betreffend die Aufsicht über die Kinderheime vom 31. Dezember 1970[^19].
+- a) die Verordnung über das Pflegekinderwesen vom 16. November 1951[^21];
+- b) die Verordnung betreffend die Aufsicht über die Kinderheime vom 31. Dezember 1970[^22].
 
 ###### § 11 \* ...
 
@@ -134,6 +134,10 @@ GS 22, 675
 | 27.11.2012 | 01.01.2013 | § 6 | aufgehoben | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 6a | aufgehoben | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 7 | aufgehoben | GS 31, 687 |
+| 01.09.2015 | 01.10.2015 | Ingress | geändert | GS 2015/040 |
+| 01.09.2015 | 01.10.2015 | § 1 Abs. 1 | geändert | GS 2015/040 |
+| 01.09.2015 | 01.10.2015 | § 2 Abs. 1, a) | geändert | GS 2015/040 |
+| 01.09.2015 | 01.10.2015 | § 2 Abs. 1, c) | geändert | GS 2015/040 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -143,12 +147,16 @@ GS 22, 675
 | Erlasstitel | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | Ingress | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | Ingress | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| Ingress | 01.09.2015 | 01.10.2015 | geändert | GS 2015/040 |
 | § 1 Abs. 1 | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
 | § 1 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 1 Abs. 1 | 01.09.2015 | 01.10.2015 | geändert | GS 2015/040 |
 | § 2 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 2 Abs. 1, a) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 2 Abs. 1, a) | 01.09.2015 | 01.10.2015 | geändert | GS 2015/040 |
 | § 2 Abs. 1, b) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 2 Abs. 1, c) | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
+| § 2 Abs. 1, c) | 01.09.2015 | 01.10.2015 | geändert | GS 2015/040 |
 | § 2 Abs. 1, d) | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
 | § 3 | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
 | § 3 Abs. 1, a) | 13.05.2003 | 01.01.2003 | geändert | GS 27, 767 |
@@ -181,21 +189,24 @@ GS 22, 675
 | § 11 | 16.11.2010 | 01.01.2011 | aufgehoben | GS 30, 691 |
 
 [^1]: SR 210
-[^2]: SR 211.221.31
-[^3]: SR 211.221.36
-[^4]: SR 211.222.338
-[^5]: BGS 211.1
-[^6]: BGS 861.5
-[^7]: SR 211.221.36
-[^8]: SR 211.222.338
-[^9]: SR 210
-[^10]: BGS 861.5
-[^11]: BGS 861.5
-[^12]: BGS 211.1
-[^13]: BGS 213.4
-[^14]: SR 211.221.36
-[^15]: SR 210
-[^16]: SR 211.221.36
-[^17]: SR 211.221.31
-[^18]: GS 16, 547
-[^19]: GS 19, 819
+[^2]: SR 142.20
+[^3]: SR 211.221.31
+[^4]: SR 0.137
+[^5]: SR 211.221.36
+[^6]: SR 211.222.338
+[^7]: BGS 211.1
+[^8]: BGS 861.5
+[^9]: SR 211.222.338
+[^10]: SR 211.221.36
+[^11]: SR 210
+[^12]: BGS 861.5
+[^13]: SR 211.222.338
+[^14]: BGS 861.5
+[^15]: BGS 211.1
+[^16]: BGS 213.4
+[^17]: SR 211.221.36
+[^18]: SR 210
+[^19]: SR 211.221.36
+[^20]: SR 211.221.31
+[^21]: GS 16, 547
+[^22]: GS 19, 819
