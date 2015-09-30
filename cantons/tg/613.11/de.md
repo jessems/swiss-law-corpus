@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "613.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzausgleich der Politischen Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/88491/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/88493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17914"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über den
 Finanzausgleich der Politischen Gemeinden
-vom 4. März 2003 (Stand 1. Januar 2014)
+vom 4. März 2003 (Stand 1. Oktober 2015)
 
 1. Zweck und Gegenstand
 § 1*
@@ -34,7 +34,8 @@ Steuerkraft, statistische Grundlagen *
 2 Für die Ermittlung der Einwohnerzahl ist die Statistik «Wohnbevölkerung der
 Gemeinden am 31. Dezember» massgebend. *
 3 Massgebend für die Sozialhilfekosten ist die kantonale Statistik «Öffentliche Sozialhilfe der Gemeinden».
-4 Für die Berechnung des strukturellen Lastenausgleichs wird die Landfläche gemäss Arealstatistik des Bundesamtes für Statistik verwendet. *
+4 Für die Berechnung des strukturellen Lastenausgleichs wird die Landfläche
+gemäss Arealstatistik des Bundesamtes für Statistik verwendet. *
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -53,9 +54,10 @@ fest (Anhang). *
 § 5*
 Besondere Belastungsfaktoren
 1 Als besondere Belastungsfaktoren im Sinne von § 8 Absatz 4 des Gesetzes 1) gelten
-insbesondere hohe Aufwendungen aus der Korrektion und dem Unterhalt von Bächen, der Erstellung, dem Unterhalt und der Sanierung von Strassen, der Erstellung
-der amtlichen Vermessung, dem Erhalt und der Pflege von Kultur-, Natur- und Landschaftsschutzobjekten, der Beseitigung von Folgen eines Naturereignisses oder eines
-anderen aussergewöhnlichen Schadensereignisses.
+insbesondere hohe Aufwendungen aus der Korrektion und dem Unterhalt von
+Bächen, der Erstellung, dem Unterhalt und der Sanierung von Strassen, der Erstel lung der amtlichen Vermessung, dem Erhalt und der Pflege von Kultur-, Natur- und
+Landschaftsschutzobjekten, der Beseitigung von Folgen eines Naturereignisses oder
+eines anderen aussergewöhnlichen Schadensereignisses.
 2 Beiträge können nur Gemeinden mit einer überdurchschnittlichen Steuerbelastung
 geltend machen. Zur Beitragsbemessung werden insbesondere die Entwicklung der
 Gemeindefinanzkennzahlen im Vergleich zu den Mittelwerten aller Gemeinden sowie die finanziellen Aussichten beigezogen.
@@ -102,7 +104,7 @@ Die Auszahlungen an die Gemeinden erfolgen in der Regel spätestens bis Ende No 
 § 8*
 Ausserordentliche Beiträge
 1 Gesuche für ausserordentliche Beiträge im Sinne von § 8 Absatz 4 des Gesetzes
-sind bis Ende Juli bei der Finanzkontrolle einzureichen. Die Gesuche sind zu begründen und die Belastungen sind zu belegen.
+sind bis Ende Juli bei der Finanzverwaltung einzureichen. Die Gesuche sind zu begründen und die Belastungen sind zu belegen. *
 2 Das Departement entscheidet bis spätestens Ende November.
 § 9*
 
@@ -110,8 +112,8 @@ sind bis Ende Juli bei der Finanzkontrolle einzureichen. Die Gesuche sind zu beg
 
 § 10
 Gemeindefinanzstatistik
-1 Die Gemeinden reichen der Finanzkontrolle des Kantons Thurgau bis spätestens
-Ende Juli die vollständigen Jahresrechnungen des Vorjahres sowie die daraus resultierenden Kennzahlen ein.
+1 Die Gemeinden reichen der Finanzverwaltung des Kantons Thurgau bis spätestens
+Ende Juli die vollständigen Jahresrechnungen des Vorjahres sowie die daraus resultierenden Kennzahlen ein. *
 
 3
 
@@ -170,7 +172,9 @@ Titel 2.
 § 6a
 § 7 Abs. 1
 §8
+§ 8 Abs. 1
 §9
+§ 10 Abs. 1
 § 10 Abs. 2
 § 11
 § 12
@@ -193,7 +197,9 @@ Beschluss
 17.09.2013
 17.09.2013
 13.11.2007
+29.09.2015
 13.11.2007
+29.09.2015
 13.11.2007
 25.04.2007
 13.11.2007
@@ -216,11 +222,19 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2008
+01.10.2015
 01.01.2008
+01.10.2015
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2014
+
+Anhang 1
+
+29.09.2015
+
+01.10.2015
 
 Änderung
 Erstfassung
@@ -239,12 +253,15 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 
 Amtsblatt
 9/20003
@@ -263,19 +280,19 @@ Amtsblatt
 38/2013
 38/2013
 46/2007
+40/2015
 46/2007
+40/2015
 46/2007
 46/2007
 46/2007
 38/2013
+40/2015
 
 5
 
 613.11
-1)
-
-Anhang
-
+Anhang1)
 1. Mindestausstattung ab Beitragsjahr 2014
 (§ 4 Finanzausgleichsgesetz; FAG)
 Die Mindestausstattung nach § 4 FAG wird auf 82 % belassen.
@@ -308,7 +325,7 @@ Abschöpfung in % der Überschreitung des Durchschnitts
 Massgebend ist der Durchschnitt der Steuerkraft der letzten drei Jahre. Die Steuerkräfte werden in den Berechnungstabellen gerundet ausgewiesen. Die Berechnungen
 basieren indessen auf den effektiven (ungerundeten) Werten.
 
-1) Fassung gemäss RRB vom 17. September 2013, in Kraft getreten auf den 1. Januar 2014.
+1) Fassung gemäss RRB vom 29. September 2015, in Kraft gesetzt auf den 1. Oktober 2015.
 
 1
 
@@ -410,7 +427,6 @@ Beitrag an Gemeinde in %
 613.11
 
 5. Indexierung Sozialhilfekosten (§ 9 FAG) ab Beitragsjahr 2011
-
 Indexierung der Sozialhilfekosten
 Basis: Durchschnitt von drei Jahren (§ 9 FAG)
 
@@ -463,3 +479,40 @@ jährlich aufgrund der aktuellen Zahlen auf zwei Kommastellen berechnet in den
 Index für die Berechnung der aktuellen Beiträge aufgenommen.
 
 4
+
+613.11
+
+6. Index für Verzichtsausgleich (§ 2 Absatz 3 FAG)
+
+bis
+ab
+
+Steuerfuss
+Durchschnitt von drei Jahren
+50.50
+50.51
+51.51
+52.51
+53.51
+54.51
+55.51
+56.51
+57.51
+58.51
+59.51
+
+Gewichtung
+Beitrag Verzichtsausgleich in %
+50
+55
+60
+65
+70
+75
+80
+85
+90
+95
+100
+
+5
