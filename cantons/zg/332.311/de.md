@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "332.311"
 title: "Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel"
 lang: "de"
-version: "2001-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/332.311/versions/415/show_as_json"
+version: "2015-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/332.311/versions/1444/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20421"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel
 
-Vom 28. November 2000 (Stand 1. Januar 2001)
+Vom 28. November 2000 (Stand 1. Oktober 2015)
 
 Die Regierungen der Kantone Basel-Stadt und Zug,
 
@@ -121,7 +121,15 @@ beschliessen:
 
 <sup>1</sup> Die Fürsorge für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel bei Unfall und Krankheit und die Leistungen, die das Personal dafür aufzubringen hat, richten sich sinngemäss nach den Vorschriften des Gesetzes betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit vom 29. April 1992.
 
-<sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel sind bei der Pensionskasse des Basler Staatspersonals versichert. Sie leisten die gesetzlichen Einkaufssumme, Beiträge und Nachzahlungen.
+<sup>2</sup> … \*
+
+###### § 15a \* Berufliche Vorsorge
+
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel sind bei der Pensionskasse Basel-Stadt im Vorsorgewerk Bereich Staat gemäss dem für die Mitarbeitenden des Bereichs Staat massgebenden Vorsorgeplan versichert.
+
+<sup>2</sup> Die Höhe der Beiträge der Strafanstalt Bostadel und ihrer Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Vorsorgeplan des Vorsorgewerks Bereich Staat.
+
+<sup>3</sup> Die Strafanstalt Bostadel und ihre Mitarbeiterinnen und Mitarbeiter leisten Sanierungsbeiträge, Stabilisierungsbeiträge oder anderweitige ausserplanmässige Beiträge oder Einlagen nach denselben Regeln wie der Bereich Staat.
 
 # 2. Lohnbestimmungen
 
@@ -178,11 +186,15 @@ GS 26, 883
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 28.11.2000 | 01.01.2001 | Erlass | Erstfassung | GS 26, 883 |
+| 30.06.2015 | 01.10.2015 | § 15 Abs. 2 | aufgehoben | GS 2015/031 |
+| 30.06.2015 | 01.10.2015 | § 15a | eingefügt | GS 2015/031 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.11.2000 | 01.01.2001 | Erstfassung | GS 26, 883 |
+| § 15 Abs. 2 | 30.06.2015 | 01.10.2015 | aufgehoben | GS 2015/031 |
+| § 15a | 30.06.2015 | 01.10.2015 | eingefügt | GS 2015/031 |
 
 [^1]: BGS 332.31
