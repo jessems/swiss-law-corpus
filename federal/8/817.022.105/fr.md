@@ -4,15 +4,15 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les huiles et graisses comestibles et leurs dérivés"
 lang: "fr"
-version: "2015-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20150409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20150409-fr-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20151001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 817.022.105
 Ordonnance du DFI
 sur les huiles et graisses comestibles et leurs dérivés
-du 23 novembre 2005 (Etat le 9 avril 2015)
+du 23 novembre 2005 (Etat le 1er octobre 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -1050,12 +1050,19 @@ l’ancien droit jusqu’au 31 décembre 2015.
 
 ment des stocks.
 
+Dispositions transitoires de la modification du 14 septembre 201531
+1 Les huiles et graisses comestibles et leurs dérivés qui ne sont pas conformes à la
+
+modification du 14 septembre 2015 peuvent encore être fabriqués, importés, étiquetés ou promus selon l’ancien droit jusqu’au 30 septembre 2016.
+2 Ils peuvent encore être remis au consommateur jusqu’à épuisement des stocks.
+
 27
 28
 
 29
 
 30
+31
 
 16
 
@@ -1072,12 +1079,13 @@ européen et du Conseil, portant dérogation au R (CE) no 852/2004 du Parlement 
 et du Conseil et modifiant les R (CE) no 853/2004 et (CE) no 854/2004, JO L 338 du
 22.12.2005, p. 27.
 RO 2013 4943
+RO 2015 3403
 
 Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
 
-Annexe 131
+Annexe 132
 (art. 2b, al. 1, let. d, et 3a, al. 1)
 
 Exigences applicables aux huiles d’olive, partie I
@@ -1137,7 +1145,7 @@ lampante
 
 Catégorie
 
-31
+32
 
 17
 
@@ -1656,7 +1664,50 @@ Delta-7stigmastérol
 
 Huiles et graisses comestibles et leurs dérivés. O du DFI
 
+Catégorie
+
 817.022.105
+
+Teneur en acides (1)
+
+MyrisLitique (%) nolénique (%)
+
+Sommes Sommes Composition des stérols
+des
+des
+Isomères Isomères
+tranTranslisoléiques no(%)
+léiques+
+translinoléniques
+(%)
+Arachidique
+(%)
+
+Eicoseno Béhéniïque (%) que (%)
+
+Lignocériqu
+e (%)
+
+Cholés- Brassitérol (%) castérol
+(%)
+
+CamStigpestérolo mastérol
+(%)
+(%)
+
+Stérols
+totaux
+(mg/kg)
+
+Betasitostérol
+(%) (2)
+
+Erythrodiol et
+uvaol (%)
+(**)
+
+Delta-7stigmastérol
+(%)
 
 (1) Teneur en autres acides gras (%): palmitique: 7,5–20,0; palmitoléique: 0,3–3,5; heptadécanoïque: ≤ 0,3; heptadécénoïque: ≤ 0,3; stéarique: 0,5–5,0;
 oléique: 55,0–83,0; linoléique: 3,5–21,0
@@ -1683,32 +1734,37 @@ limites y relatives peuvent ne pas être simultanément respectées.
 
 Denrées alimentaires et objets usuels
 
-Annexe 232
-(art. 7, al. 4, et art. 9, al. 1)
+Annexe 233
+(art. 7, al. 4, et 9, al. 1)
 
 Exigences s’appliquant aux graisses animales
 Ruminants
 
 Porcins
 
-Suif comestible
-
-Premier
-jus a
+Suif
+comestible
 
 Suif à
 raffiner
 
-Autres
+Premier jus Autres
+
+a
 
 Autres graisses
 animales
 
-Graisses comestibles
+Graisses
+comestibles
 
 Saindoux
 
 Autres
+
+0,75
+
+1,25
 
 Saindoux
 et autres
@@ -1723,6 +1779,10 @@ tibles
 de graisses
 comestibles)
 
+2,0
+
+1,25
+
 FFA b
 0,75
 (m/m % acide
@@ -1731,43 +1791,13 @@ maximal
 
 1,25
 
-3,0
-
-0,75
-
-1,25
-
-2,0
-
-1,25
-
-3,0
-
 Peroxyde c
 maximal
 
 4
 meq/kg
 
-4
-meq/kg
-
-6
-meq/kg
-
-4
-meq/kg
-
-4
-meq/kg
-
-6
-meq/kg
-
-4
-meq/kg
-
-10
+4 meq/kg 6 meq/kg 4 meq/kg 4 meq/kg 6 meq/kg 4 meq/kg 10
 meq/kg
 
 Impuretés
@@ -1797,9 +1827,13 @@ a
 b
 c
 
-32
+33
 
 22
+
+3,0
+
+3,0
 
 Graisses animales comestibles fondues obtenues par la fonte à basse température de
 graisses fraîches du coeur, de la crépine et des reins des bovins et de graisses provenant
@@ -1810,21 +1844,25 @@ Indice de peroxyde (meq O2/kg)
 Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4941).
 
+817.022.105
+
 Huiles et graisses comestibles et leurs dérivés. O du DFI
 
-817.022.105
-Annexe 333
-(art. 5c)
+Annexe 334
+(art. 5c, al. 2 et 3)
 
 Extrait lipidique de krill de l’Antarctique Euphausia superba
-1 Exigences
+1
+
+Exigences
+
 Critère
 
 Teneur
 
 Indice de saponification
-Indice de peroxyde (IP)
-Humidité et matières volatiles
+Indice de peroxyde (IP)35
+Humidité et volatilité
 Phospholipides
 Acides gras trans
 EPA (acide eicosapentaénoïque)
@@ -1838,7 +1876,10 @@ Au maximum 1 %
 Au moins 15 %
 Au moins 7 %
 
-2 Utilisations et teneurs maximales
+2
+
+Utilisations et teneurs maximales
+
 Catégorie de denrées alimentaires
 
 Teneur maximale de la combinaison DHA et EPA
@@ -1846,21 +1887,16 @@ Teneur maximale de la combinaison DHA et EPA
 Produits laitiers, à l’exception des boissons à base de lait
 Substituts laitiers, à l’exception des
 boissons
-Matières grasses à tartiner,
-assaisonnements pour salade
-Céréales pour petit déjeuner
+Matières grasses à tartiner, assaisonnements pour salade
+Céréales de petit déjeuner, barres de
+céréales
 Compléments alimentaires et aliments
 d’appoint
-Aliments diététiques destinés à des fins
-médicales spéciales
+Aliments diététiques destinés à des
+usages médicaux particuliers
 Denrées alimentaires pour régimes
 hypocaloriques destinés à la perte de
 poids
-Produits de boulangerie (pains et petits
-pains)
-Boissons non alcoolisées, boissons à
-base de lait, boissons analogues aux
-boissons lactées
 
 200 mg/100 g ou 600 mg/100 g pour les
 produits fromagers
@@ -1868,18 +1904,22 @@ produits fromagers
 substituts des produits fromagers
 600 mg/100 g
 
-33
+34
+
+35
 
 500 mg/100 g
-500 mg par ration quotidienne
+500 mg par ration journalière
 Selon les besoins nutritionnels particuliers
 des personnes auxquelles ils sont destinés
 200 mg/substitut de repas
-200 mg/100g
-60 mg /100 g
 
-Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4943).
+Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013 (RO 2013 4943). Nouvelle
+teneur selon le ch. I de l’O de l’OSAV du 14 sept. 2015, en vigueur depuis le
+1er oct. 2015 (RO 2015 3403).
+S’agissant de l’indice de peroxyde, les résultats situés en dessous de la limite de
+quantification, obtenus soit avec la méthode ISO 3960:2007, soit avec la méthode AOCS
+Cd 8b-90, sont considérés comme équivalents.
 
 23
 
@@ -1887,11 +1927,35 @@ Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depui
 
 Denrées alimentaires et objets usuels
 
-Annexe 434
-(art. 5d)
+Catégorie de denrées alimentaires
+
+Teneur maximale de la combinaison DHA et EPA
+
+Produits de boulangerie (pains et petits
+pains)
+Boissons non alcoolisées, boissons à
+base de lait, boissons succédanées des
+boissons lactées
+
+200 mg/100 g
+
+24
+
+60 mg /100 g
+
+817.022.105
+
+Huiles et graisses comestibles et leurs dérivés. O du DFI
+
+Annexe 436
+(art. 5d, al. 2 et 3)
 
 Huile extraite de la microalgue Schizochytrium sp.
-1 Exigences applicables à l’huile à teneur élevée en DHA
+1
+
+Exigences applicables à l’huile à teneur élevée en acide
+docosahexaénoïque (DHA)
+
 Critère
 
 Teneur
@@ -1904,75 +1968,91 @@ Acides gras trans
 Teneur en DHA
 
 Au maximum 0,5 mg de KOH/g
-Au maximum 5,0 méq O2/kg d’huile
+Au maximum 5,0 meq O2/kg d’huile
 Au maximum 0,05 %
 Au maximum 4,5 %
 Au maximum 1 %
 Au moins 32,0 %
 
-2 Utilisations des huiles à teneur élevée en DHA et teneurs maximales
+2
+
+Utilisations des huiles à teneur élevée en DHA et teneurs
+maximales
+
 Catégorie de denrées alimentaires
 
-Teneur maximale pour l’utilisation de DHA en DHA
+Teneur maximale pour l’utilisation de DHA
 
-Produits laitiers à l’exception des boissons à base de lait
+Produits laitiers à l’exception des
+boissons à base de lait
 Substituts laitiers à l’exception des
 boissons
-Matières grasses à tartiner,
-assaisonnements pour salade
+Matières grasses à tartiner, assaisonnements pour salade
 Céréales de petit déjeuner, barres de
 céréales
 Compléments alimentaires et aliments
 d’appoint
 
-200 mg/100 g ou 600 mg/100g pour les
+200 mg/100 g ou 600 mg/100 g pour les
 produits fromagers
 200 mg/100 g ou 600 mg/100 g pour les
 substituts des produits fromagers
 600 mg/100 g
-
-Aliments diététiques destinés à des
-usages médicaux particuliers
-Denrées alimentaires destinées à être
-utilisées dans les régimes hypocaloriques
-destinés à la perte de poids
-
-34
-35
-
-24
-
 500 mg/100 g
-200 mg par ration journalière recommandée par le fabricant ou selon l’annexe 3 de
-l’ordonnance du 23 novembre 2005 sur
-l’addition de substances essentielles ou
-physiologiquement utiles aux denrées
-alimentaires35
+
+250 mg DHA/ration journalière recommandée par le fabricant pour la population
+moyenne
+450 mg DHA/ration journalière recommandée par le fabricant pour les femmes
+enceintes ou qui allaitent
+Aliments diététiques destinés à des
 Selon les besoins nutritionnels particuliers
+usages médicaux particuliers
 des personnes auxquelles ils sont destinés
-200 mg/substitut de repas
+Denrées alimentaires pour régimes hypo- 200 mg/substitut de repas
+caloriques destinés à la perte de poids
+36
 
-Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4943).
-RS 817.022.32
+Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013 (RO 2013 4943). Nouvelle
+teneur selon le ch. I de l’O de l’OSAV du 14 sept. 2015, en vigueur depuis le
+1er oct. 2015 (RO 2015 3403).
 
-Huiles et graisses comestibles et leurs dérivés. O du DFI
+25
 
 817.022.105
 
+Denrées alimentaires et objets usuels
+
 Catégorie de denrées alimentaires
 
-Teneur maximale pour l’utilisation de DHA en DHA
+Teneur maximale pour l’utilisation de DHA
+
+Autres denrées alimentaires destinées
+à une alimentation particulière au sens
+de la directive 2009/39/CE37, hormis
+les préparations pour nourrissons et
+les préparations de suite
+
+200 mg/100 g
 
 Produits de boulangerie
 (pains et petits pains)
-Boissons non alcoolisées
-(y c. boissons à base de lait)
+Barres de céréales
+Graisses comestibles
+Boissons non alcoolisées (y c. les
+boissons succédanées des boissons
+lactées et les boissons à base de lait)
 
 200 mg/100 g
-60 mg/100 ml
 
-3 Exigences applicables à l’huile à teneur élevée en EPA et DHA
+3
+
+500 mg/100 g
+360 mg/100 g
+80 mg/100 ml
+
+Exigences applicables à l’huile à teneur élevée en acide
+eicosapentaénoïque (EPA) et DHA
+
 Critère
 
 Teneur
@@ -1986,77 +2066,94 @@ Teneur en DHA
 Teneur en EPA
 
 Au maximum 0,5 mg de KOH/g
-Au maximum 5,0 méq O2/kg d’huile
+Au maximum 5,0 meq O2/kg d’huile
 Au maximum 0,05 %
 Au maximum 4,5 %
 Au maximum 1 %
 Au moins 22,5 %
 Au moins 10 %
 
-4 Utilisations des huiles à teneur élevée en EPA et DHA
+4
+
+Utilisations des huiles à teneur élevée en EPA et DHA
+
 Catégorie de denrées alimentaires
 
-Teneur maximale pour l’utilisation de DHA
+Teneur maximale pour l’utilisation d’EPA et de DHA
 
 Produits laitiers à l’exception des
 boissons à base de lait
 Substituts laitiers, y c. à base de lait de
 soja, à l’exception des boissons
-Matières grasses à tartiner,
-assaisonnements pour salade
+Matières grasses à tartiner, assaisonnements pour salade
 Graisses comestibles
-Céréales de petit déjeuner, barres de
-céréales
-Produits de boulangerie
-(pains, petits pains et biscuits)
-Boissons non alcoolisées
-(y c. boissons à base de lait)
-Compléments alimentaires et aliments
-d’appoint
 
-200 mg/100 g ou 600 mg/100g pour les
+200 mg/100 g ou 600 mg/100 g pour les
 fromages affinés
 200 mg/100 g ou 600 mg/100 g pour les
 substituts des produits fromagers
 600 mg/100 g
-360 mg/100 g
-500 mg/100 g
-200 mg/100 g
-80 mg/100 ml
-500 mg par ration journalière recommandée par le fabricant ou selon l’annexe 3 de
-l’ordonnance sur l’addition de substances
-essentielles ou physiologiquement utiles
-aux denrées alimentaires
 
-25
+37
+
+26
+
+360 mg/100 g
+
+Directive 2009/39/CE du Parlement européen et du Conseil du 6 mai 2009 relative aux
+denrées alimentaires destinées à une alimentation particulière (refonte), JO L 124 du
+20.5.2009, p. 21
+
+Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
 
 Catégorie de denrées alimentaires
 
-Denrées alimentaires et objets usuels
+Teneur maximale pour l’utilisation d’EPA et de DHA
 
-Teneur maximale pour l’utilisation de DHA
+Céréales de petit déjeuner, barres de
+céréales
+Produits de boulangerie (pains, petits
+pains et biscuits)
+Boissons non alcoolisées
+(y c. boissons à base de lait)
+Compléments alimentaires et aliments
+d’appoint
 
+500 mg/100 g
+200 mg/100 g
+80 mg/100 ml
+
+500 mg par ration journalière recommandée par le fabricant ou selon l’annexe 3 de
+l’ordonnance du DFI du 23 novembre
+2005 sur l’addition de substances essentielles ou physiologiquement utiles aux
+denrées alimentaires38
 Aliments diététiques destinés à des
 Selon les besoins nutritionnels particuliers
 usages médicaux particuliers
 des personnes auxquelles ils sont destinés
-Denrées alimentaires destinées à être
-250 mg/substitut de repas
-utilisées dans les régimes hypocaloriques
-destinés à la perte de poids
+Denrées alimentaires pour régimes hypo- 250 mg/substitut de repas
+caloriques destinés à la perte de poids
 Autres denrées alimentaires destinées à 200 mg/100 g
 une alimentation particulière (directive
-2009/39) hormis les préparations pour
-nourrissons et les préparations de suite
+2009/39/CE39), hormis les préparations
+pour nourrissons et les préparations de
+suite
 
-26
+38
+39
 
-Huiles et graisses comestibles et leurs dérivés. O du DFI
+RS 817.022.32
+Voir note de bas de page relative au ch. 2
+
+27
 
 817.022.105
-Annexe 536
+
+Denrées alimentaires et objets usuels
+
+Annexe 540
 (art. 5e)
 
 Huile d’Echium raffinée
@@ -2112,18 +2209,17 @@ Denrées alimentaires destinées à être
 utilisées dans les régimes hypocaloriques
 destinés à la perte de poids
 
-36
+40
+
+28
 
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 
-27
+Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
-
-Denrées alimentaires et objets usuels
-
-Annexe 637
+Annexe 641
 (art. 5f)
 
 Huile d’Allanblackia raffinée
@@ -2164,17 +2260,18 @@ Moins de 46 g/100 g
 Au maximum 0,1 %
 185–198 mg KOH/g
 
-37
-
-28
+41
 
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 
-Huiles et graisses comestibles et leurs dérivés. O du DFI
+29
 
 817.022.105
-Annexe 738
+
+Denrées alimentaires et objets usuels
+
+Annexe 742
 (art. 5g)
 
 Huile de colza concentrée en insaponifiable
@@ -2220,18 +2317,17 @@ Moins de 1000 μg/kg
 Moins de 100 μg/kg
 Moins de 2 μg/kg
 
-38
+42
+
+30
 
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 
-29
+Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
-
-Denrées alimentaires et objets usuels
-
-Annexe 839
+Annexe 843
 (art. 5h)
 
 Huile extraite de la microalgue Ulkenia sp.
@@ -2281,10 +2377,8 @@ usages médicaux particuliers
 Denrées alimentaires destinées à être
 utilisées dans les régimes hypocaloriques
 destinés à la perte de poids
-39
-40
-
-30
+43
+44
 
 500 mg/100 g
 200 mg par ration journalière
@@ -2293,7 +2387,7 @@ l’annexe 3 de l’ordonnance du DFI du 23
 novembre 2005 sur l’addition de
 substances essentielles ou
 physiologiquement utiles aux denrées
-alimentaires40
+alimentaires44
 Selon les besoins nutritionnels particuliers
 des personnes auxquelles ils sont destinés
 200 mg/substitut de repas
@@ -2302,9 +2396,11 @@ Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depui
 1er janv. 2014 (RO 2013 4943).
 RS 817.022.32
 
-Huiles et graisses comestibles et leurs dérivés. O du DFI
+31
 
 817.022.105
+
+Denrées alimentaires et objets usuels
 
 Catégorie de denrées alimentaires
 
@@ -2316,15 +2412,15 @@ Boissons non alcoolisées
 (y compris boissons à base de lait)
 
 200 mg/100 g
+
+32
+
 60 mg/100 ml
 
-31
+Huiles et graisses comestibles et leurs dérivés. O du DFI
 
 817.022.105
-
-Denrées alimentaires et objets usuels
-
-Annexe 941
+Annexe 945
 (art. 5i)
 
 Huile de germe de maïs concentrée en insaponifiable
@@ -2361,9 +2457,7 @@ Moins de 3 %
 Moins de 7 %
 Plus de 6,5g/100 g
 
-41
-
-32
+45
 
 10–20 %
 Moins de 3,3 %
@@ -2379,10 +2473,13 @@ Moins de 2 μg/kg
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 
-Huiles et graisses comestibles et leurs dérivés. O du DFI
+33
 
 817.022.105
-Annexe 1042
+
+Denrées alimentaires et objets usuels
+
+Annexe 1046
 (art. 5j)
 
 Huile fongique de Mortierella alpina
@@ -2398,9 +2495,9 @@ Indice d’anisidine
 Acides gras libres
 Composés insaponifiables
 Couleur (procédé Lovibond, cuve de
-50,8 mm): jaune43
+50,8 mm): jaune47
 Couleur (procédé Lovibond, cuve de
-50,8 mm): rouge44
+50,8 mm): rouge48
 
 Au moins 38 %
 Au maximum 5 meq O2/kg
@@ -2410,32 +2507,26 @@ Au maximum 0,4 %
 Au maximum 3,5 %
 Au maximum 50
 
-42
-43
+46
+47
 
-44
+48
+
+34
 
 Au maximum 10
 
 Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 4943).
 Les dispositions relatives à la couleur s’appliquent uniquement à l’huile fongique de
-Mortierella alpina au sens de la décision 2008/968/CE de la Commission du 12 déc. 2008
-autorisant la mise sur le marché d’huile riche en acide arachidonique extraite du
-champignon Mortierella alpina en tant que nouvel ingrédient alimentaire en application
-du R (CE) no 258/97 du Parlement européen et du Conseil, JO L 344 du 20.12.2008,
-p. 123.
+Mortierella alpina au sens de la décision 2008/968/CE de la Commission du
+12 décembre 2008 autorisant la mise sur le marché d’huile riche en acide arachidonique
+extraite du champignon Mortierella alpina en tant que nouvel ingrédient alimentaire en
+application du R (CE) no 258/97 du Parlement européen et du Conseil, JO L 344 du
+20.12.2008, p. 123.
 Les dispositions relatives à la couleur s’appliquent uniquement à l’huile fongique de
-Mortierella alpina au sens de la décision 2008/968/CE de la Commission du 12 décembre
-2008 autorisant la mise sur le marché d’huile riche en acide arachidonique extraite du
-champignon Mortierella alpina en tant que nouvel ingrédient alimentaire en application
-du R (CE) no 258/97 du Parlement européen et du Conseil, JO L 344 du 20.12.2008,
-p. 123.
-
-33
-
-817.022.105
-
-34
-
-Denrées alimentaires et objets usuels
+Mortierella alpina au sens de la décision 2008/968/CE de la Commission du
+12 décembre 2008 autorisant la mise sur le marché d’huile riche en acide arachidonique
+extraite du champignon Mortierella alpina en tant que nouvel ingrédient alimentaire en
+application du R (CE) no 258/97 du Parlement européen et du Conseil, JO L 344 du
+20.12.2008, p. 123.
