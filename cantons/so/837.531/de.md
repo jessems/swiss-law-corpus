@@ -3,18 +3,18 @@ jurisdiction: "SO"
 number: "837.531"
 title: "Verwaltungsreglement Adolf-Schläfli-Fonds"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/80613/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/80614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16316"
 format: "pdf"
 ---
 
 837.531
 Verwaltungsreglement Adolf-SchläfliFonds
-Vom 3. Mai 1993 (Stand 1. Juli 2001)
+Vom 3. Mai 1993 (Stand 1. Oktober 2015)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Ziffer 10 des RRB Nr. 1501 vom 28. April 1992 über die Neuor ganisation der "Schläfli-Stiftung" und der Verordnung über die Jugendförderung vom 24. März 1992
+gestützt auf Ziffer 10 des RRB Nr. 1501 vom 28. April 1992 über die Neuorganisation der "Schläfli-Stiftung" und der Verordnung über die Jugendförderung vom 24. März 1992
 beschliesst
 § 1
 Zweck
@@ -27,9 +27,8 @@ keine andern finanziellen Mittel zur Verfügung stehen.
 3
 Finanzielle Leistungen dürfen nicht gewährt werden, um öffentlich rechtliche Verpflichtungen zu erfüllen.
 4
-Der Zinsertrag aus der Liegenschaft "Villa Schläfli" in Selzach ist in der
-Regel nur dafür zu verwenden, die Liegenschaft zu sanieren, deren Wert
-zu erhalten oder einen möglichen Umbau vorzufinanzieren.
+Der Zinsertrag aus der Liegenschaft "Villa Schläfli" in Selzach ist in der Regel nur dafür zu verwenden, die Liegenschaft zu sanieren, deren Wert zu
+erhalten oder einen möglichen Umbau vorzufinanzieren.
 § 2
 Grundsätze
 1
@@ -147,15 +146,15 @@ Streitige Beiträge und jährlich einmalige Beiträge, die 50'000 Franken
 wiederkehrende Beiträge, die 5'000 Franken übersteigen, jedoch höchstens
 200'000 Franken im Einzelfall, bewilligt der Regierungsrat.
 5
-Kontrollstelle für die Rechnungsprüfung ist die kantonale Finanzkontrolle.
+Die kantonale Finanzkontrolle prüft den Fonds jeweils im Rahmen der Revision der Staatsrechnung.*
 § 7
 Zusicherung und Auszahlung
 1
 Die finanziellen Leistungen werden aufgrund der Gesuchsunterlagen und
 des eingereichten Voranschlages provisorisch zugesichert.
 2
-Liegt die Schlussabrechnung vor, wird die Leistung von der Koordinationsstelle Jugend definitiv festgelegt und ausbezahlt. Höhere Leistungen
-als die zugesicherten werden jedoch nicht gewährt.
+Liegt die Schlussabrechnung vor, wird die Leistung von der Koordinationsstelle Jugend definitiv festgelegt und ausbezahlt. Höhere Leistungen als
+die zugesicherten werden jedoch nicht gewährt.
 3
 In besondern Fällen können Vorschüsse geleistet werden.
 § 8
@@ -163,7 +162,8 @@ Rückforderung bei Gewinn und Missbrauch
 1
 Die erbrachten Leistungen werden ganz oder teilweise widerrufen oder
 zurückgefordert, wenn das subventionierte Projekt Gewinn erbringt oder
-die finanziellen Leistungen unrechtmässig bezogen oder zu andern Zwecken missbraucht, wurden.
+die finanziellen Leistungen unrechtmässig bezogen oder zu andern
+Zwecken missbraucht, wurden.
 2
 Der Rückforderungsanspruch verjährt 10 Jahre, nachdem die Beiträge
 ausgerichtet wurden.
@@ -173,39 +173,47 @@ Werden Strafbestimmungen verletzt, bleibt die Strafanzeige vorbehalten.
 3
 
 837.531
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 03.07.2001
+25.08.2015
 
 4
 
 Inkrafttreten
 01.07.2001
+01.10.2015
 
 Element
 §6
+§ 6 Abs. 5
 
 Änderung
 totalrevidiert
+geändert
 
 GS Fundstelle
--
+GS 2015, 32
 
 837.531
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §6
+§ 6 Abs. 5
 
 Beschluss
 03.07.2001
+25.08.2015
 
 Inkrafttreten
 01.07.2001
+01.10.2015
 
 Änderung
 totalrevidiert
+geändert
 
 GS Fundstelle
--
+GS 2015, 32
 
 5
