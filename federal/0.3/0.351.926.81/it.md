@@ -4,8 +4,8 @@ sr: "0.351.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/211"
 title: "Accordo del 26 ottobre 2004 di cooperazione fra la Confederazione Svizzera, da un lato, e la Comunità europea e i suoi Stati membri dall'altro, per lottare contro la frode e ogni altra attività illecita che leda i loro interessi finanziari (con Atto finale)"
 lang: "it"
-version: "2011-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20110110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20110110-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Concluso il 26 ottobre 2004
 Approvato dall’Assemblea federale il 17 dicembre 20041
 Applicato provvisoriamente dall’8 aprile 20092
 
-(Stato 10 gennaio 2011)
+(Stato 1° ottobre 2015)
 
 La Confederazione Svizzera,
 da un lato,
@@ -80,7 +80,7 @@ accise,
 riconoscendo l’importanza della lotta contro il riciclaggio di denaro,
 hanno deciso di concludere il seguente accordo:
 
-Titolo I
+Titolo I:
 Disposizioni generali
 Art. 1
 
@@ -188,9 +188,9 @@ che la domanda e il suo contenuto restino riservati, nella misura in cui ciò si
 rispettare le esigenze di riservatezza, ne informa precedentemente l’autorità della
 Parte contraente richiedente.
 
-Titolo II
+Titolo II:
 Assistenza amministrativa
-Capo 1
+Capo 1:
 Disposizioni generali
 Art. 7
 
@@ -283,7 +283,7 @@ ogni azione che si avvalga di tale cooperazione diretta.
 4. Le Parti contraenti comunicano, in occasione della notificazione di cui all’articolo 44, paragrafo 2, quali sono le autorità competenti considerate servizi centrali ai
 fini del presente articolo.
 
-Capo 2
+Capo 2:
 Assistenza su richiesta
 Art. 12
 
@@ -452,7 +452,7 @@ disponibili gli stessi mezzi di assistenza. L’autorità competente della Parte
 azioni penali promossi dinanzi a un organo giurisdizionale, le Parti contraenti possono utilizzare come prova le informazioni ottenute e i documenti consultati secondo
 le disposizioni del presente accordo.
 
-Capo 3
+Capo 3:
 Assistenza spontanea
 Art. 20
 
@@ -464,7 +464,7 @@ senza domanda preliminare di un’altra Parte contraente.
 dell’autorità della Parte contraente destinataria.
 3. Tutte le autorità delle Parti contraenti sono vincolate da tali condizioni.
 
-Capo 4
+Capo 4:
 Forme particolari di cooperazione
 Art. 21
 
@@ -536,7 +536,7 @@ che leda gli interessi finanziari. Acc. con la CE
 
 0.351.926.81
 
-Capo 5
+Capo 5:
 Recupero
 Art. 24
 
@@ -558,7 +558,7 @@ amministrative sostenute.
 5. In deroga al paragrafo 1, i crediti da recuperare non godono necessariamente del
 grado di prelazione dei crediti analoghi sorti nella Parte contraente richiesta.
 
-Titolo III
+Titolo III:
 Assistenza giudiziaria
 Art. 25
 
@@ -800,8 +800,7 @@ Parte contraente richiedente. Quest’ultima autorità illustra le ragioni per c
 indicato un determinato termine.
 2. Qualora alla domanda non possa essere data esecuzione, in tutto o in parte,
 secondo i requisiti stabiliti dall’autorità della Parte contraente richiedente, l’autorità
-della Parte contraente richiesta ne informa prontamente l’autorità della Parte contraente richiedente, indicando le condizioni alle quali potrebbe essere data esecuzione
-alla domanda. Le due autorità possono successivamente accordarsi sul seguito da
+della Parte contraente richiesta ne informa prontamente l’autorità della Parte contraente richiedente, indicando le condizioni alle quali potrebbe essere data esecuzione alla domanda. Le due autorità possono successivamente accordarsi sul seguito da
 
 15
 
@@ -870,7 +869,7 @@ che leda gli interessi finanziari. Acc. con la CE
 
 0.351.926.81
 
-Titolo IV
+Titolo IV:
 Disposizioni finali
 Art. 39
 
@@ -1128,9 +1127,9 @@ un elenco indicativo dei territori in cui il presente accordo trova applicazione
 
 Assistenza giudiziaria
 
-Stato delle ratifiche e
-dell’applicazione provvisoria dell’Accordo fra la Svizzera e
-la Comunità europea e i suoi Stati membri (art. 44 par. 3), il 10 gennaio 20116
+Stato delle ratifiche e dell’applicazione provvisoria dell’Accordo
+fra la Svizzera e la Comunità europea e i suoi Stati membri
+(art. 44 par. 3), il 1° ottobre 20156
 Stati membri
 
 Ratifica
@@ -1138,6 +1137,7 @@ Ratifica
 Austria
 Belgio
 Bulgaria
+Ceca, Repubblica
 Cipro
 Comunità europea
 Danimarca
@@ -1156,7 +1156,6 @@ Paesi Bassi
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
 Romania
 Slovacchia
 Slovenia
@@ -1168,6 +1167,7 @@ Ungheria
 23.06.2006
 02.06.2008
 13.10.2008
+25.07.2006
 25.01.2008
 19.12.2008
 08.11.2006
@@ -1180,7 +1180,7 @@ Ungheria
 
 24
 
-RU 2011 693
+RU 2015 4067
 
 20.04.2010
 09.06.2005
@@ -1191,7 +1191,6 @@ RU 2011 693
 06.09.2006
 11.06.2008
 27.04.2006
-25.07.2006
 03.04.2008
 04.05.2007
 21.12.2005
@@ -1202,7 +1201,9 @@ RU 2011 693
 
 Applicazione provvisoria dal:
 
+28.09.2011
 08.04.2009
+
 08.04.2009
 06.01.2011
 15.04.2009
@@ -1214,6 +1215,7 @@ Applicazione provvisoria dal:
 19.01.2010
 20.04.2009
 08.04.2009
+22.04.2012
 
 08.04.2009
 08.04.2009
