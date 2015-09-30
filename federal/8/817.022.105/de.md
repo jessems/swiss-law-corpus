@@ -4,8 +4,8 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Verordnung des EDI vom 23. November 2005 über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse"
 lang: "de"
-version: "2015-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20150409/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20150409-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über Speiseöl, Speisefett und daraus hergestellte
 Erzeugnisse
-vom 23. November 2005 (Stand am 9. April 2015)
+vom 23. November 2005 (Stand am 1. Oktober 2015)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -97,6 +97,10 @@ aromatisiert werden.
 der Säuregrad je 100 g Öl 10 ml NaOH (1 mol/l) nicht übersteigen.
 3 Herkömmliches Speiseöl, mit Ausnahme von Olivenöl und Oliventresteröl, gilt als:
 
+6
+
+2
+
 a.
 
 «kaltgepresst» (bzw. «kaltgeschlagen», «nativ», «nativ extra», «naturbelassen» oder «unraffiniert»), wenn:
@@ -123,7 +127,14 @@ d.
 «schonend raffiniert», wenn das Öl unter milden Bedingungen raffiniert
 wurde.
 
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4943).
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
+
 Art. 2b
+
+817.022.105
 
 Olivenöl und Oliventresteröl: Definitionen, Herstellungsverfahren,
 Güteklassen, zur Abgabe an Konsumentinnen und Konsumenten
@@ -132,17 +143,8 @@ zugelassene Kategorien
 1 In dieser Verordnung bedeuten:
 
 a.
-6
-
-2
 
 natives Olivenöl: aus der Frucht des Ölbaums gewonnenes Öl;
-Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4943).
-
-Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
-
-817.022.105
 
 b.
 
@@ -155,12 +157,8 @@ Olivenöl: Verschnitt von nativem und raffiniertem Olivenöl, ausser Lampantöl;
 
 d.
 
-rohes Oliventresteröl: Öl aus Oliventrester, das den für diese Kategorie vorgesehenen Merkmalen nach Anhang 1 entspricht und entweder durch
-Behandlung mit Lösungsmitteln oder auf physikalische Weise gewonnen
-wurde oder das, mit Ausnahme bestimmter Anforderungen nach Anhang 1
-Lampantöl entspricht; nicht als rohes Oliventresteröl gilt Öl, das durch
-Wiederveresterungsverfahren oder durch Mischung mit Ölen anderer Art
-gewonnen wurde;
+rohes Oliventresteröl: Öl aus Oliventrester, das den für diese Kategorie vorgesehenen Merkmalen nach Anhang 1 entspricht und entweder durch Behandlung mit Lösungsmitteln oder auf physikalische Weise gewonnen wurde oder das, mit Ausnahme bestimmter Anforderungen nach Anhang 1
+Lampantöl entspricht; nicht als rohes Oliventresteröl gilt Öl, das durch Wiederveresterungsverfahren oder durch Mischung mit Ölen anderer Art gewonnen wurde;
 
 e.
 
@@ -171,15 +169,12 @@ f.
 Oliventresteröl: Verschnitt von raffiniertem Oliventresteröl mit nativem
 Olivenöl, ausser Lampantöl.
 
-2 Zur
+2 Zur Herstellung und Gewinnung von nativem Olivenöl sind ausschliesslich me-
 
-Herstellung und Gewinnung von nativem Olivenöl sind ausschliesslich
-mechanische oder sonstige physikalische Verfahren unter Bedingungen zulässig, die
+chanische oder sonstige physikalische Verfahren unter Bedingungen zulässig, die
 nicht zu einer Verschlechterung des Öls führen. Zur Reinigung und Abtrennung sind
-Waschen, Dekantieren, Zentrifugieren und Filtrieren zulässig. Öl, das mittels
-Lösungsmitteln, chemischen oder biochemischen Hilfsmitteln oder durch Wiederveresterungsverfahren gewonnen wurde, sowie jede Mischung mit Ölen anderer Art
+Waschen, Dekantieren, Zentrifugieren und Filtrieren zulässig. Öl, das mittels Lösungsmitteln, chemischen oder biochemischen Hilfsmitteln oder durch Wiederveresterungsverfahren gewonnen wurde, sowie jede Mischung mit Ölen anderer Art
 gilt nicht als natives Olivenöl.
-
 3 Natives Olivenöl wird in folgende Güteklassen eingeteilt:
 
 a.
@@ -218,7 +213,6 @@ Anforderungen an herkömmliche Speiseöle im Allgemeinen
 
 Die Summe der Trans-Fettsäuren darf 2 g pro 100 g pflanzliches herkömmliches
 Speiseöl nicht überschreiten.
-
 3
 
 817.022.105
@@ -274,6 +268,7 @@ Hygieneverordnung des EDI vom 23. November 20058 gelagert werden.
 7
 
 8
+9
 
 4
 
@@ -290,21 +285,26 @@ c.
 
 die Frischekriterien eingehalten werden; und
 
+d.
+
+die unverarbeiteten Fischereierzeugnisse die Grenzwerte für flüchtige Basenstickstoffe (TVB-N) gemäss Anhang II Abschnitt II Kapitel I Ziffer 1 der
+Verordnung (EG) Nr. 2074/20059 nicht überschreiten.
+
 Verordnung (EWG) Nr. 2568/91 der Kommission vom 11. Juli 1991 über die Merkmale
 von Olivenölen und Oliventresterölen sowie die Verfahren zu ihrer Bestimmung,
 ABl. L 248 vom 5.9.1991, S.1; zuletzt geändert durch Verordnung (EU) Nr. 61/2011,
 ABl. L 23 vom 27.1.2011, S. 1.
 SR 817.024.1
+Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dez. 2005 zur Festlegung von
+Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des
+Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG)
+Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen
+Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen
+Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und
 
 Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
 
-d.
-
 817.022.105
-
-die unverarbeiteten Fischereierzeugnisse die Grenzwerte für flüchtige
-Basenstickstoffe (TVB-N) gemäss Anhang II Abschnitt II Kapitel I Ziffer 1
-der Verordnung (EG) Nr. 2074/20059 nicht überschreiten.
 
 3 Beim Verfahren zur Herstellung von rohem Fischöl muss gewährleistet sein, dass
 
@@ -314,8 +314,7 @@ den Verkehr gebracht wird.
 4 Entsprechen die Rohstoffe und die Herstellungsverfahren den Anforderungen an
 
 Fischöl für den menschlichen Verzehr, so können im selben Betrieb sowohl Fischöl
-für den menschlichen Verzehr als auch nicht für den menschlichen Verzehr
-bestimmtes Fischöl hergestellt und gelagert werden.
+für den menschlichen Verzehr als auch nicht für den menschlichen Verzehr bestimmtes Fischöl hergestellt und gelagert werden.
 Art. 4
 
 Sachbezeichnung für herkömmliche Speiseöle mit Ausnahme von
@@ -354,22 +353,6 @@ Absätze 1 und 3 aufgeführten Bezeichnungen verwendet werden.
 bei Mischungen von Pflanzenölen mit Olivenöl, nativem Olivenöl oder
 nativem Olivenöl extra durch Text, Bild oder grafische Darstellung auf den Olivenölgehalt hingewiesen, so muss die Sachbezeichnung «Mischung von Pflanzenölen mit Olivenöl» lauten.
 
-9
-
-Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dez. 2005 zur Festlegung von
-Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des
-Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG)
-Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen
-Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen
-Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und
-(EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27; zuletzt geändert durch Verordnung (EG) Nr. 1022/2008, ABl. L 277 vom 18.10.2008, S. 18.
-
-5
-
-817.022.105
-
-Lebensmittel und Gebrauchsgegenstände
-
 3 Wird einer Mischung Oliventresteröl beigegeben, so muss die Bezeichnung «Oli-
 
 ventresteröl» verwendet werden.
@@ -380,7 +363,15 @@ und Oliventresteröl
 
 1 Herkömmliches Speiseöl, mit Ausnahme von Olivenöl und Oliventresteröl, darf als
 
-«kaltgepresst», «kaltgeschlagen», «nativ», «nativ extra», «naturbelassen», «unraffiniert» gekennzeichnet werden, wenn es die entsprechenden Anforderungen nach
+«kaltgepresst», «kaltgeschlagen», «nativ», «nativ extra», «naturbelassen», «unraffi(EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27; zuletzt geändert durch Verordnung (EG) Nr. 1022/2008, ABl. L 277 vom 18.10.2008, S. 18.
+
+5
+
+817.022.105
+
+Lebensmittel und Gebrauchsgegenstände
+
+niert» gekennzeichnet werden, wenn es die entsprechenden Anforderungen nach
 Artikel 2a erfüllt.
 2 Ganz oder teilweise gehärtetes Öl, mit Ausnahme von Olivenöl und Oliventresteröl, muss als solches bezeichnet werden (z.B. «Sonnenblumenöl gehärtet»
 oder «Speiseöl, teilweise gehärtet»).
@@ -429,9 +420,15 @@ Oliven gewonnenes Öl».10
 
 bei nativem Olivenöl extra und nativem Olivenöl hingewiesen werden. Die Begriffe
 nach Anhang XII Ziffer 3.3 der Verordnung (EWG) Nr. 2568/9111 dürfen nur zur
-Kennzeichnung verwendet werden, wenn sie auf den Ergebnissen einer in
-Anhang XII der Verordnung (EWG) Nr. 2568/91 vorgesehenen organoleptischen
+Kennzeichnung verwendet werden, wenn sie auf den Ergebnissen einer in Anhang XII der Verordnung (EWG) Nr. 2568/91 vorgesehenen organoleptischen
 Prüfung basieren.
+3 Die Angabe des Säuregehalts beziehungsweise des Säurehöchstgehalts bei Oli-
+
+venöl, nativem Olivenöl, nativem Olivenöl extra und Oliventresteröl ist nur zulässig,
+wenn zusätzlich die nach den Anhängen III, IX und XX der Verordnung (EWG)
+Nr. 2568/91 bestimmten Werte der Peroxidzahl, des Wachsgehalts und der Absorption im Ultraviolettbereich in gleicher Schriftgrösse und im gleichen Sichtfeld
+angeführt werden.
+
 10
 11
 
@@ -444,12 +441,6 @@ Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
 
 817.022.105
 
-3 Die Angabe des Säuregehalts beziehungsweise des Säurehöchstgehalts bei Oli-
-
-venöl, nativem Olivenöl, nativem Olivenöl extra und Oliventresteröl ist nur zulässig,
-wenn zusätzlich die nach den Anhängen III, IX und XX der Verordnung (EWG)
-Nr. 2568/91 bestimmten Werte der Peroxidzahl, des Wachsgehalts und der Absorption im Ultraviolettbereich in gleicher Schriftgrösse und im gleichen Sichtfeld
-angeführt werden.
 4 Bei Mischungen nach Artikel 4a Absatz 2 darf durch Bilder oder grafische Darstellungen in der Etikettierung auf den Olivenölgehalt nur dann hingewiesen werden,
 wenn dieser mehr als 50 Prozent beträgt.
 5 Wird bei anderen Lebensmitteln als nach Artikel 4a Absatz 2 im Rahmen der
@@ -477,30 +468,15 @@ Art. 5c
 
 Krillöl
 
-1 Krillöl
+1 Krillöl ist ein Lipidextrakt aus antarktischem Krill Euphausia superba. Zur Ge-
 
-ist ein Lipidextrakt aus antarktischem Krill Euphausia superba. Zur
-Gewinnung wird tiefgefrorener antarktischer Krill zerdrückt und einer Acetonextraktion, Alkoholextraktion oder einem anderen geeigneten Verfahren unterzogen.
-Eiweisse und Krillmaterial werden durch Filtrierung vom Lipidextrakt entfernt.
+winnung wird tiefgefrorener antarktischer Krill zerdrückt und einer Acetonextraktion, Alkoholextraktion oder einem anderen geeigneten Verfahren unterzogen. Eiweisse und Krillmaterial werden durch Filtrierung vom Lipidextrakt entfernt.
 Allfällige Lösungsmittel- und Wasserrückstände werden durch Verdampfung entfernt.
-
 2 Krillöl muss die Anforderungen nach Anhang 3 erfüllen.
 3 Es darf ausschliesslich zu den in Anhang 3 aufgeführten Verwendungszwecken
 
 und in den dort angegebenen Höchstmengen in Lebensmitteln in Verkehr gebracht
 werden.
-
-12
-
-Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit
-1. Jan. 2014 (AS 2013 4943).
-
-7
-
-817.022.105
-
-Lebensmittel und Gebrauchsgegenstände
-
 4 Die Sachbezeichnung lautet «Lipidextrakt aus dem Krebstier antarktischer Krill
 
 Euphausia superba».
@@ -512,6 +488,17 @@ Art. 5d
 
 hat einen hohen Gehalt an Docosahexaensäure (DHA) oder an Eicosapentaensäure
 (EPA) und DHA.
+12
+
+Eingefügt durch Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit
+1. Jan. 2014 (AS 2013 4943).
+
+7
+
+817.022.105
+
+Lebensmittel und Gebrauchsgegenstände
+
 2 Es muss die Anforderungen nach Anhang 4 erfüllen.
 3 Es darf ausschliesslich als Lebensmittelzutat für die in Anhang 4 aufgeführten
 
@@ -559,13 +546,6 @@ Rapsöl mit hohem Anteil an unverseifbaren Bestandteilen
 destillation hergestellt. Es unterscheidet sich von raffiniertem Rapsöl in der höheren
 Konzentration des unverseifbaren Anteils (1 g/100 g bei raffiniertem Rapsöl und
 9 g/100 g bei Rapsöl mit hohem Anteil an unverseifbaren Bestandteilen).
-
-8
-
-Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
-
-817.022.105
-
 2 Es muss einer Behandlung mit Aktivkohle unterzogen werden, um zu gewährleis-
 
 ten, dass bei der Herstellung keine polyzyklischen aromatischen Kohlenwasserstoffe
@@ -577,6 +557,13 @@ zungsmitteln und Ergänzungsnahrung in den Verkehr gebracht werden.
 5 Die maximale Menge an Rapsöl mit hohem Anteil an unverseifbaren Bestandteilen
 
 in einer Tagesration gemäss Anhang 3 der Verordnung des EDI vom 23. November
+
+8
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
+
+817.022.105
+
 200513 über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln darf höchstens 1,5 g betragen.
 6 Die Sachbezeichnung lautet «Rapsölauszug».
 
@@ -615,18 +602,7 @@ teilen in einer Tagesration gemäss Anhang 3 der Verordnung des EDI vom
 Stoffe zu Lebensmitteln darf höchstens 2 g betragen.
 6 Die Sachbezeichnung lautet «Maiskeimölauszug».
 
-13
-14
-
-SR 817.022.32
-SR 817.022.32
-
-9
-
-817.022.105
 Art. 5j
-
-Lebensmittel und Gebrauchsgegenstände
 
 Pilzöl aus Mortierella alpina
 
@@ -638,11 +614,26 @@ alpina gewonnen und ist reich an Arachidonsäure.
 
 darf ausschliesslich als Lebensmittelzutat zur Verwendung in Säuglingsanfangsnahrung und Folgenahrung gemäss den Artikeln 17–19 der Verordnung des
 EDI vom 23. November 200515 über Speziallebensmittel in Verkehr gebracht werden.
+
+13
+14
+
+15
+
+SR 817.022.32
+SR 817.022.32
+SR 817.022.104
+
+9
+
+817.022.105
+
+Lebensmittel und Gebrauchsgegenstände
+
 4 Die Hinzufügung von Pilzöl aus Mortierella alpina zu Säuglingsanfangsnahrung
 
 und Folgenahrung wird durch seinen Gehalt an Arachidonsäure gemäss Anhang 2
-der Verordnung des EDI vom 23. November 2005 über Speziallebensmittel
-beschränkt.
+der Verordnung des EDI vom 23. November 2005 über Speziallebensmittel beschränkt.
 5 Die Sachbezeichnung lautet «Öl aus Mortierella alpina».
 
 3. Abschnitt: Speisefette und Grieben
@@ -670,11 +661,6 @@ Anforderungen
 NaOH (1 mol/l) je 100 g Fett nicht übersteigen.
 2 Die Rohmaterialien für tierische Fette und Grieben müssen:
 
-15
-16
-
-10
-
 a.
 
 von Tieren stammen, die in einem zugelassenen Schlachthof geschlachtet
@@ -685,14 +671,6 @@ b.
 
 aus Fettgewebe oder Knochen bestehen, die möglichst frei von Blutspuren
 und Verunreinigungen sind.
-
-SR 817.022.104
-Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4943).
-
-Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
-
-817.022.105
 
 3 Beim Ausschmelzen der tierischen Fette ist der Gebrauch von Lösungsmitteln
 
@@ -706,7 +684,24 @@ sowie mit Aromen aromatisiert werden.
 6 Die Summe der Trans-Fettsäuren darf 2 g pro 100 g pflanzliches Speisefett nicht
 
 überschreiten.18
+16
+17
+18
+
+10
+
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4943).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 993).
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 993).
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
+
 Art. 8
+
+817.022.105
 
 Sachbezeichnung
 
@@ -745,21 +740,7 @@ haltige Mischungen von pflanzlichen oder tierischen Speisefetten oder Speiseöle
 2 Sie können weitere Zutaten enthalten wie Milch, Milchfett oder Milchprodukte
 
 (gegebenenfalls durch Milchsäurebakterien angesäuert), Eiprodukte, Proteine, Stärke, Speisesalz oder Zuckerarten.
-
-17
-18
-
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 993).
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 993).
-
-11
-
-817.022.105
 Art. 11
-
-Lebensmittel und Gebrauchsgegenstände
 
 Anforderungen
 
@@ -784,6 +765,12 @@ in Streichfetten:
 1. mehr als 100 und weniger als 390 g pro Kilogramm,
 2. mehr als 410 und weniger als 600 g pro Kilogramm, oder
 3. mehr als 620 und weniger als 800 g pro Kilogramm.
+
+11
+
+817.022.105
+
+Lebensmittel und Gebrauchsgegenstände
 
 2 Der Säuregrad des Fettes darf höchstens 5 ml NaOH (1 mol/l) je 100 g Fett betragen.
 3 Der Anteil an Speisesalz darf, ausser bei gesalzener Margarine, Minarine und
@@ -827,16 +814,6 @@ zu den Angaben nach Artikel 2 der Verordnung des EDI vom
 23. November 200519 über die Kennzeichnung und Anpreisung von Lebensmitteln
 ist der Fettgehalt in Prozenten anzugeben.
 
-19
-
-12
-
-SR 817.022.21
-
-Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
-
-817.022.105
-
 2 Auf die Zugabe eines bestimmten Fettes oder Öles (z.B. Sonnenblumenöl) darf nur
 
 hingewiesen werden, wenn dieses weder gehärtet noch umgeestert ist.
@@ -853,7 +830,17 @@ Definition
 Mayonnaise und Salatmayonnaise sind Zubereitungen aus Speiseöl, Hühnereiern
 (Vollei oder Eigelb) und Gärungsessig; ihnen können Speisesalz, Gewürze, Senf,
 und andere Zutaten wie Zuckerarten oder Zitronensaft zugegeben werden.
+19
+
+12
+
+SR 817.022.21
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
+
 Art. 15
+
+817.022.105
 
 Anforderungen
 
@@ -885,12 +872,6 @@ Anforderungen
 
 Salatsaucen müssen mindestens 1 Massenprozent Essigsäure in Form von Gärungsessig oder mindestens 1 Massenprozent organische Säuren (Weinsäure, Zitronensäure, Milchsäure), bezogen auf die wässrige Phase, enthalten.
 
-13
-
-817.022.105
-
-Lebensmittel und Gebrauchsgegenstände
-
 6a. Abschnitt:20 Milch- und Rahmanaloge
 Art. 17a
 
@@ -910,6 +891,17 @@ Kennzeichnung
 
 Die Sachbezeichnung ist entsprechend der Zweckbestimmung und der Herstellungsart zu wählen.
 
+20
+
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 993).
+
+13
+
+817.022.105
+
+Lebensmittel und Gebrauchsgegenstände
+
 7. Abschnitt: Anpassung der Anhänge
 Art. 1821
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen passt die Anhänge
@@ -924,27 +916,19 @@ Schlussbestimmung der Änderungen vom 15. Nov. 200622
 Die von den Änderungen nach Ziffer I betroffenen Lebensmittel dürfen noch bis
 zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-20
-21
-22
-
-14
-
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
-(AS 2008 993).
-Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4943).
-AS 2006 4941
-
-Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
-
-817.022.105
-
 Übergangsbestimmungen der Änderung vom 7. März 200823
 1 Lebensmittel, die den Änderungen vom 7. März 2008 dieser Verordnung nicht
 
 entsprechen, dürfen noch bis zum 31. März 2009 nach bisherigem Recht abgegeben
 werden. Hinsichtlich der Artikel 3 Absatz 5 und 7 Absatz 6 gilt für diese Lebensmittel Folgendes:
+
+21
+22
+23
+24
+
+14
+
 a.
 
 Pflanzliches Speiseöl und pflanzliches Speisefett darf noch bis zum 31. März
@@ -958,6 +942,17 @@ Artikel 3 Absatz 5 beziehungsweise Artikel 7 Absatz 6 nicht erfüllt, dürfen
 auch nach diesem Datum noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden. Bei nach diesem Datum
 hergestellten Lebensmitteln darf der Trans-Fettsäuren-Gehalt im Gesamtanteil der pflanzlichen Speiseöle oder Speisefette des Endprodukts die
 Summe von 2 g pro 100 g pflanzliches Speiseöl oder Speisefett nicht überschreiten.24
+
+Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4943).
+AS 2006 4941
+AS 2008 993
+Fassung gemäss Ziff. I der V des EDI vom 5. März 2009, in Kraft seit 22. März 2009
+(AS 2009 1023).
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
+
+817.022.105
 
 2 Fischöl, das der Änderung vom 7. März 2008 dieser Verordnung nicht entspricht,
 
@@ -976,33 +971,6 @@ Zweck zugelassen wurden.
 
 noch bis zum 30. Juni 2009 mit Bescheinigungen eingeführt werden, die deren
 nationalen Bestimmungen vor Inkrafttreten der Verordnung (EG) Nr. 2074/200528
-23
-24
-25
-26
-27
-
-28
-
-AS 2008 993
-Fassung gemäss Ziff. I der V des EDI vom 5. März 2009, in Kraft seit 22. März 2009
-(AS 2009 1023).
-ABl L 320 vom 18.11.2006, S. 13
-AS 2009 1023
-Verordnung (EG) Nr. 1664/2006 der Kommission vom 6. Nov. 2006 zur Änderung der
-Verordnung (EG) Nr. 2074/2005 hinsichtlich der Durchführungsmassnahmen für gewisse
-zum Verzehr bestimmte Erzeugnisse tierischen Ursprungs und zur Aufhebung bestimmter
-Durchführungsmassnahmen, ABl. L 320 vom 18.11.2006, S. 13.
-Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dez. 2005 zur Festlegung von
-Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des
-Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den
-
-15
-
-817.022.105
-
-Lebensmittel und Gebrauchsgegenstände
-
 entsprechen, sofern diese Bescheinigungen vor dem 30. April 2009 ordnungsgemäss
 ausgefüllt und unterzeichnet werden.
 
@@ -1015,10 +983,23 @@ eingeführt und gekennzeichnet werden.
 
 Konsumentinnen und Konsumenten abgegeben werden.
 
+25
+26
+27
+
+28
+
 29
 
-16
-
+ABl L 320 vom 18.11.2006, S. 13
+AS 2009 1023
+Verordnung (EG) Nr. 1664/2006 der Kommission vom 6. Nov. 2006 zur Änderung der
+Verordnung (EG) Nr. 2074/2005 hinsichtlich der Durchführungsmassnahmen für gewisse
+zum Verzehr bestimmte Erzeugnisse tierischen Ursprungs und zur Aufhebung bestimmter
+Durchführungsmassnahmen, ABl. L 320 vom 18.11.2006, S. 13.
+Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dez. 2005 zur Festlegung von
+Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des
+Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den
 Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG)
 Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen
 Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen
@@ -1026,11 +1007,33 @@ Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 un
 (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27.
 AS 2013 4943
 
+15
+
+817.022.105
+
+Lebensmittel und Gebrauchsgegenstände
+
+Übergangsbestimmungen zur Änderung vom 14. September 201530
+1 Speiseöl, Speisefett und daraus hergestellte Erzeugnisse, die der Änderung vom
+
+14. September 2015 nicht entsprechen, dürfen noch bis zum 30. September 2016
+nach bisherigem Recht eingeführt, hergestellt, gekennzeichnet und angepriesen
+werden.
+2 Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Kon-
+
+sumenten abgegeben werden.
+
+30
+
+16
+
+AS 2015 3403
+
 817.022.105
 
 Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
 
-Anhang 130
+Anhang 131
 (Art. 2b Abs. 1 Bst. d und 3a Abs. 1)
 
 Anforderungen an Olivenöle Teil 1
@@ -1065,7 +1068,7 @@ Olivenöl
 
 ≤ 250
 
-30
+31
 
 17
 
@@ -1350,12 +1353,10 @@ höchstens 350 mg/kg oder der Gehalt an Erytrodiol und Uvaol über 3,5 % beträg
 Anmerkungen:
 a. Die Analyseergebnisse müssen bis auf die gleiche Anzahl Dezimalstellen angegeben werden wie die für jedes Merkmal vorgesehenen Werte. Beträgt die
 nächstfolgende Dezimalstelle über 4, so ist die angegebene letzte Stelle hinter dem Komma aufzurunden.
-b. Stimmt ein einziges Merkmal nicht mit dem vorgesehenen Grenzwert überein, so muss das Öl einer anderen Kategorie zugeordnet werden oder als nicht
-seinen Reinheitskriterien entsprechend erklärt werden.
+b. Stimmt ein einziges Merkmal nicht mit dem vorgesehenen Grenzwert überein, so muss das Öl einer anderen Kategorie zugeordnet werden oder als nicht seinen Reinheitskriterien entsprechend erklärt werden.
 c. Die mit einem Stern (*) gekennzeichneten Ölqualitätsmerkmale bedeuten:
 – im Falle von Lampantöl, dass die betreffenden Grenzwerte nicht alle gleichzeitig erfüllt werden müssen;
-– im Falle nativer Olivenöle, dass die Nichterfüllung des Grenzwerts auch nur eines einzigen Merkmals eine Umstufung innerhalb der Kategorie der
-nativen Olivenöle zur Folge hat.
+– im Falle nativer Olivenöle, dass die Nichterfüllung des Grenzwerts auch nur eines einzigen Merkmals eine Umstufung innerhalb der Kategorie der nativen Olivenöle zur Folge hat.
 d. Die mit zwei Sternen (**) gekennzeichneten Ölqualitätsmerkmale bedeuten im Fall der betreffenden Oliventresteröle, dass die jeweiligen Grenzwerte nicht
 alle gleichzeitig erfüllt werden müssen.
 
@@ -1608,8 +1609,7 @@ b. Auch wenn nur ein einziges Merkmal nicht mit dem vorgesehenen Grenzwert über
 als nicht seinen Reinheitskriterien entsprechend erklärt werden.
 c. Die mit einem Stern (*) gekennzeichneten Ölqualitätsmerkmale bedeuten:
 – im Falle von Lampantöl, dass die betreffenden Grenzwerte nicht alle gleichzeitig erfüllt werden müssen;
-– im Falle nativer Olivenöle, dass die Nichterfüllung des Grenzwerts auch nur eines einzigen Merkmals eine Umstufung innerhalb der Kategorie der
-nativen Olivenöle zur Folge hat.
+– im Falle nativer Olivenöle, dass die Nichterfüllung des Grenzwerts auch nur eines einzigen Merkmals eine Umstufung innerhalb der Kategorie der nativen Olivenöle zur Folge hat.
 d. Die mit zwei Sternen (**) gekennzeichneten Ölqualitätsmerkmale bedeuten im Fall der betreffenden Oliventresteröle, dass die jeweiligen Grenzwerte nicht
 alle gleichzeitig erfüllt werden müssen.
 
@@ -1619,7 +1619,7 @@ alle gleichzeitig erfüllt werden müssen.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 231
+Anhang 232
 (Art. 7 Abs. 4 und 9 Abs. 1)
 
 Anforderungen an tierische Fette
@@ -1721,7 +1721,7 @@ Normal
 2
 3
 
-31
+32
 
 22
 
@@ -1736,20 +1736,24 @@ Peroxidzahl in meq O2/kg
 Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4941).
 
+817.022.105
+
 Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
 
-817.022.105
-Anhang 332
-(Art. 5c)
+Anhang 333
+(Art. 5c Abs. 2 und 3)
 
 Lipidextrakt aus antarktischem Krill Euphausia Superba
-1 Anforderungen
+1
+
+Anforderungen
+
 Kriterium
 
 Gehalt
 
 Verseifungszahl
-Peroxidzahl (PV)
+Peroxidzahl (PV)34
 Feuchtigkeit und flüchtige Stoffe
 Phospholipide
 Trans-Fettsäuren
@@ -1764,7 +1768,10 @@ höchstens 1 %
 mindestens 15 %
 mindestens 7 %
 
-2 Verwendungszwecke und Höchstmengen
+2
+
+Verwendungszwecke und Höchstmengen
+
 Lebensmittelkategorie
 
 Höchstmenge für die Summe aus DHA und EPA
@@ -1786,34 +1793,56 @@ für Käseersatzerzeugnisse 600 mg/100 g
 600 mg/100 g
 500 mg/100 g
 500 mg/Tagesration
+
+Lebensmittel für eine
+gewichtskontrollierende Ernährung
+
+33
+
+34
+
 Entsprechend den besonderen Ernährungsbedürfnissen des Personenkreises,
 für den die Produkte bestimmt sind
 200 mg/Mahlzeitersatz
 
-Lebensmittel für eine
-gewichtskontrollierende Ernährung
-Backwaren (Brot und Brötchten)
-200 mg/100 g
-Nichtalkoholische Getränke, Getränke
-60 mg/100 g
-auf der Basis von Milch und Milchersatzprodukten
-
-32
-
-Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
-1. Jan. 2014 (AS 2013 4943).
+Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013 (AS 2013 4943).
+Fassung gemäss Ziff. I der V des BLV vom 14. Sept. 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 3403).
+In Bezug auf die Peroxidzahl gelten Resultate unter der Bestimmungsgrenze, die
+entweder mit der Methode ISO 3960:2007 oder AOCS Cd 8b-90 erzielt wurden, als
+gleichwertig.
 
 23
 
 817.022.105
 
+Lebensmittelkategorie
+
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 433
-(Art. 5d)
+Höchstmenge für die Summe aus DHA und EPA
+
+Backwaren (Brot und Brötchen)
+200 mg/100 g
+Nichtalkoholische Getränke, Getränke
+60 mg/100 g
+auf der Basis von Milch und Milchersatzprodukten
+
+24
+
+817.022.105
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
+
+Anhang 435
+(Art. 5d Abs. 2 und 3)
 
 Öl der Mikroalge Schizochytrium sp.
-1 Anforderungen an Öl mit hohem Gehalt an DHA
+1
+
+Anforderungen an Öl mit hohem Gehalt an Docosahexaensäure
+(DHA)
+
 Kriterium
 
 Gehalt
@@ -1832,8 +1861,11 @@ höchstens 4,5 %
 höchstens 1 %
 mindestens 32,0 %
 
-2 Verwendungszwecke und Höchstmengen für Öle mit
-hohem Gehalt an DHA
+2
+
+Verwendungszwecke und Höchstmengen für Öle
+mit hohem Gehalt an DHA
+
 Lebensmittelkategorie
 
 Höchstmenge für die Verwendung von DHA
@@ -1852,38 +1884,55 @@ bei Käseerzeugnissen 600 mg/100 g
 Käseersatzerzeugnissen 600 mg/100 g
 600 mg/100 g
 500 mg/100 g
-200 mg/Tagesration gemäss Herstellerempfehlung oder Anhang 3 der Verordnung vom 23. November 200534 über den
-Zusatz essenzieller oder physiologisch
-nützlicher Stoffe
+250 mg DHA/Tagesration gemäss Herstellerempfehlung für die Durchnittsbevölkerung
+450 mg DHA/Tagesration gemäss Herstellerempfehlung für schwangere und
+stillende Frauen
 Gemäss den besonderen Ernährungsanforderungen derjenigen, für die die
 Produkte bestimmt sind
-200 mg/Mahlzeitenersatz
+250 mg/Mahlzeitenersatz
 
 Diätetische Lebensmittel für besondere
 medizinische Zwecke
 (bilanzierte Diäten)
 Lebensmittel für eine
 gewichtskontrollierende Ernährung
-Backwaren (Brote und Brötchen)
-200 mg/100 g
-Nicht alkoholische Getränke
-60 mg/100 ml
-(einschliesslich Getränke auf Milchbasis)
+35
 
-33
-34
+Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013 (AS 2013 4943).
+Fassung gemäss Ziff. I der V des BLV vom 14. Sept. 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 3403).
 
-24
-
-Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
-1. Jan. 2014 (AS 2013 4943).
-SR 817.022.32
-
-Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
+25
 
 817.022.105
 
-3 Anforderungen an Öl mit hohem Gehalt an EPA und DHA
+Lebensmittel und Gebrauchsgegenstände
+
+Lebensmittelkategorie
+
+Höchstmenge für die Verwendung von DHA
+
+Andere Lebensmittel für eine besondere
+Ernährung im Sinne der Richtlinie
+2009/39/EG36, ohne Säuglingsanfangsund Folgenahrung
+Backwaren (Brote und Brötchen)
+Getreideriegel
+Speisefette
+Nichtalkoholische Getränke (einschliesslich Milchersatzgetränke und Getränke
+auf Milchbasis)
+
+200 mg/100 g
+
+3
+
+200 mg/100 g
+500 mg/100 g
+360 mg/100 g
+80 mg/100 ml
+
+Anforderungen an Öl mit hohem Gehalt an Eicosapentaensäure
+(EPA) und DHA
+
 Kriterium
 
 Gehalt
@@ -1904,10 +1953,14 @@ höchstens 1 %
 mindestens 22.5 %
 mindestens 10 %
 
-4 Verwendungszwecke für Öle mit hohem Gehalt an EPA und DHA
+4
+
+Verwendungszwecke für Öle mit hohem Gehalt an EPA
+und DHA
+
 Lebensmittelkategorie
 
-Höchstmenge für die Verwendung von DHA
+Höchstmenge für die Verwendung von EPA und DHA
 
 Milchprodukte, ausgenommen Getränke
 auf Milchbasis
@@ -1916,10 +1969,6 @@ ausgenommen Getränke
 Streichfett und Salatsaucen
 Speisefette
 Frühstückscerealien, Getreideriegel
-Backwaren (Brote, Brötchen und Kekse)
-Nicht alkoholische Getränke
-(einschliesslich Getränke auf Milchbasis)
-Nahrungsergänzungsmittel und Ergänzungsnahrung
 
 200 mg/100 g oder
 bei gereiftem Käse 600 mg/100 g
@@ -1928,11 +1977,34 @@ bei Käseersatzprodukten 600 mg/100 g
 600 mg/100 g
 360 mg/100 g
 500 mg/100 g
+
+36
+
+26
+
+Richtlinie 2009/39/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über
+Lebensmittel, die für eine besondere Ernährung bestimmt sind (Neufassung), Fassung
+gemäss ABl. L 124 vom 20.5.2009, S. 21.
+
+Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
+
+817.022.105
+
+Lebensmittelkategorie
+
+Höchstmenge für die Verwendung von EPA und DHA
+
+Backwaren (Brote, Brötchen und Kekse)
+Nicht alkoholische Getränke
+(einschliesslich Getränke auf Milchbasis)
+Nahrungsergänzungsmittel und Ergänzungsnahrung
+
 200 mg/100 g
 80 mg/100 ml
-500 mg/Tagesration gemäss Herstellerempfehlung oder Anhang 3 der Verordnung über den Zusatz essenzieller oder
-physiologisch nützlicher Stoffe
-Gemäss den besonderen Ernährungsanfor-derungen derjenigen, für die die
+500 mg/Tagesration gemäss Herstellerempfehlung oder Anhang 3 der Verordnung vom 23. November 200537 über den
+Zusatz essenzieller oder physiologisch
+nützlicher Stoffe
+Gemäss den besonderen Ernährungsanforderungen derjenigen, für die die
 Produkte bestimmt sind
 250 mg/Mahlzeitenersatz
 
@@ -1942,15 +2014,22 @@ medizinische Zwecke
 Lebensmittel für eine
 gewichtskontrollierende Ernährung
 Andere Lebensmittel für eine besondere 200 mg/100 g
-Ernährung (RL 2009/39) ohne Säuglingsanfangs- und Folgenahrung
+Ernährung (Richtlinie 2009/39/EG38) ohne
+Säuglingsanfangs- und Folgenahrung
 
-25
+37
+38
+
+SR 817.022.32
+Siehe Fussnote zu Ziff. 2.
+
+27
 
 817.022.105
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 535
+Anhang 539
 (Art. 5e)
 
 Raffiniertes Echiumöl
@@ -1996,9 +2075,9 @@ medizinische Zwecke
 Lebensmittel für eine
 gewichtskontrollierende Ernährung
 
-35
+39
 
-26
+28
 
 750 mg/100 g
 750 mg/100 g
@@ -2014,7 +2093,7 @@ Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
 Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
 
 817.022.105
-Anhang 636
+Anhang 640
 (Art. 5f)
 
 Raffiniertes Allanblackia-Saatöl
@@ -2055,18 +2134,18 @@ weniger als 46 g/100 g
 höchstens 0,1 %
 185–198 mg KOH/g
 
-36
+40
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4943).
 
-27
+29
 
 817.022.105
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 737
+Anhang 741
 (Art. 5g)
 
 Rapsöl mit hohem Anteil an unverseifbaren Bestandteilen
@@ -2109,9 +2188,9 @@ weniger als 100 μg/kg
 Polyzyklische aromatische Kohlenweniger als 2 μg/kg
 wasserstoffe (PAH) Benzo(a)pyren
 
-37
+41
 
-28
+30
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4943).
@@ -2119,7 +2198,7 @@ Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
 Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
 
 817.022.105
-Anhang 838
+Anhang 842
 (Art. 5h)
 
 Öl aus der Mikroalge Ulkenia sp.
@@ -2161,7 +2240,7 @@ bei Käseerzeugnissen 600 mg/100 g
 bei Käseersatzerzeugnissen 600 mg/100 g
 600 mg/100 g
 500 mg/100 g
-200 mg/Tagesration gemäss Herstellerempfehlung oder Anhang 3 der Verordnung vom 23. November 200539 über den
+200 mg/Tagesration gemäss Herstellerempfehlung oder Anhang 3 der Verordnung vom 23. November 200543 über den
 Zusatz essenzieller oder physiologisch
 nützlicher Stoffe
 Gemäss den besonderen Ernährungsanforderungen derjenigen, für die die
@@ -2179,20 +2258,20 @@ Nicht alkoholische Getränke
 60 mg/100 ml
 (einschliesslich Getränke auf Milchbasis)
 
-38
-39
+42
+43
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4943).
 SR 817.022.32
 
-29
+31
 
 817.022.105
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 940
+Anhang 944
 (Art. 5i)
 
 Maiskeimöl mit hohem Anteil an unverseifbaren Bestandteilen
@@ -2235,9 +2314,9 @@ weniger als 100 μg/kg
 Polyzyklische aromatische Kohlenweniger als 2 μg/kg
 wasserstoffe (PAH) Benzo(a)pyren
 
-40
+44
 
-30
+32
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4943).
@@ -2245,7 +2324,7 @@ Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
 Speiseöl, Speisefett und daraus hergestellte Erzeugnisse. V des EDI
 
 817.022.105
-Anhang 1041
+Anhang 1045
 (Art. 5j)
 
 Pilzöl aus Mortierella alpina
@@ -2260,8 +2339,8 @@ Säurezahl
 Anisidinzahl
 Freie Fettsäuren
 Unverseifbare Bestandteile
-Farbe (Lovibond, 50,8 mm-Zelle): gelb42
-Farbe (Lovibond, 50,8 mm-Zelle): rot43
+Farbe (Lovibond, 50,8 mm-Zelle): gelb46
+Farbe (Lovibond, 50,8 mm-Zelle): rot47
 
 mindestens 38 %
 höchstens 5 meq O2/kg
@@ -2272,10 +2351,10 @@ höchstens 3.5 %
 höchstens 50
 höchstens 10
 
-41
-42
+45
+46
 
-43
+47
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 25. Nov. 2013, in Kraft seit
 1. Jan. 2014 (AS 2013 4943).
@@ -2286,10 +2365,10 @@ Die Bestimmungen zur Farbe gelten nur für Pilzöl aus Mortierella alpina gemäs
 Inverkehrbringens von arachidonsäurereichem Öl aus Mortierella alpina als neuartige Lebensmittelzutat im Sinne der Verordnung (EG) Nr. 258/97 des Europäischen Parlaments
 und des Rates, ABl. L 344 vom 20.12.2008, S. 123.
 
-31
+33
 
 817.022.105
 
-32
+34
 
 Lebensmittel und Gebrauchsgegenstände
