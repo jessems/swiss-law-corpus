@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordinanza del 27 giugno 1990 che designa le organizzazioni di protezione dell'ambiente nonché di protezione della natura e del paesaggio legittimate a ricorrere (ODO)"
 short: "ODO"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20110101-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e del paesaggio legittimate a ricorrere
 814.076
 
 (ODO)1
-del 27 giugno 1990 (Stato 1° gennaio 2011)
+del 27 giugno 1990 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 55 capoverso 3 e 55f capoverso 2 della legge 7 ottobre 19832
@@ -28,6 +28,7 @@ genetica (LIG);
 visto l’articolo 12 capoverso 3 della legge federale del 1° luglio 19664
 sulla protezione della natura e del paesaggio (LPN),5
 ordina:
+
 Art. 16
 
 Organizzazioni legittimate a ricorrere
@@ -45,12 +46,11 @@ Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle com
 2 Il Dipartimento verifica se le organizzazioni legittimate a ricorrere adempiono
 
 ancora alle condizioni per il diritto di ricorso. Esso può consultare i documenti
-necessari per la valutazione. Se accerta che un’organizzazione non adempie più a tali
-condizioni, chiede al Consiglio federale le pertinenti modifiche dell’allegato.8
 
 RU 1990 1086
 1
-Nuovo testo del tit. giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
+Nuovo testo del tit. giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° lug. 1998
+(RU 1998 1570).
 2
 RS 814.01
 3
@@ -64,17 +64,18 @@ nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 Nuovo testo giusta il n. 5 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 7
-Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
-8
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
-(RU 2008 4635).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° lug. 1998
+(RU 1998 1570).
 
 1
 
 814.076
-Art. 3
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
+
+necessari per la valutazione. Se accerta che un’organizzazione non adempie più a tali
+condizioni, chiede al Consiglio federale le pertinenti modifiche dell’allegato.8
+Art. 3
 
 Richiesta di altre organizzazioni
 
@@ -119,6 +120,16 @@ dell’ambiente (UFAM) entro la fine di aprile e rendono pubbliche tali informaz
 2 L’organizzazione deve mostrare nella sua statistica, indicando l’autorità competen-
 
 te, in quanti casi conclusi nell’anno precedente:
+
+8
+9
+10
+11
+12
+13
+
+2
+
 a.
 
 i suoi ricorsi sono stati accolti, interamente o parzialmente, respinti o sono
@@ -133,6 +144,22 @@ c.
 
 ha ritirato il proprio ricorso senza stipulare un accordo.
 
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
+(RU 2008 4635).
+Nuovo testo giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° lug. 1998
+(RU 1998 1570).
+Nuovo testo giusta il n. 5 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
+Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° lug. 2010 (RU 2008 4635).
+Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008
+(RU 2008 4635).
+
+Designazione delle organizzazioni di protezione dell’ambiente
+nonché di protezione della natura e del paesaggio legittimate a ricorrere. O
+
+814.076
+
 3 L’UFAM determina in quale forma devono essergli forniti i dati di cui al capo-
 
 verso 2. Tiene una statistica globale di tali dati e la pubblica.
@@ -141,28 +168,7 @@ verso 2. Tiene una statistica globale di tali dati e la pubblica.
 organizzazioni informano l’UFAM entro la fine di aprile di ogni anno
 sull’ammontare delle loro entrate dell’anno precedente in relazione all’esercizio del
 diritto di ricorso.
-
-9
-10
-11
-12
-13
-
-2
-
-Nuovo testo giusta il n. I dell’O del 15 giu. 1998 (RU 1998 1570).
-Nuovo testo giusta il n. 5 all’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
-Introdotto dal n. I dell'O del 19 set. 2008, in vigore dal 1° lug. 2010 (RU 2008 4635).
-Nuovo testo giusta il n. I dell'O del 19 set. 2008, in vigore dal 1° dic. 2008
-(RU 2008 4635).
-
-Organizzazioni di protezione dell'ambiente legittimate a ricorrere
-
 Art. 5
-
-814.076
 
 Entrata in vigore
 
@@ -180,7 +186,7 @@ RU 2008 4635
 
 814.076
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Allegato15
 (art. 1)
@@ -189,8 +195,7 @@ Elenco delle organizzazioni legittimate a ricorrere ai sensi della
 LPAmb, della LIG o della LPN
 Associazioni
 
-1. Rheinaubund (Comunità svizzera di lavoro
-per la natura e il paesaggio)
+1. Aqua Viva
 2. Associazione svizzera per il piano di sistemazione
 nazionale (VLP-ASPAN)
 3. WWF Svizzera
@@ -203,7 +208,7 @@ ASPU / BirdLife Svizzera
 9. Helvetia Nostra
 10. Associazione Svizzera per la protezione della salute e di
 tecnica ambientale (ASTA)
-11. …
+11. Società svizzera di pedologia (SSP)
 12. Fondazione per la pratica della protezione dell’ambiente
 in Svizzera
 13. Fondazione svizzera per la tutela
@@ -213,21 +218,19 @@ del paesaggio (FP)
 (FSAN)
 16. Associazione svizzera dei professionisti della
 protezione delle acque (VSA)
-17. Aqua Viva (Comunità svizzera per la protezione dei
-fiumi e dei laghi)
+17. ...
 18. Federazione svizzera di pesca e piscicoltura (FSPP)
-19. …
+19. ...
 20. Associazione svizzera dei trasporti (AST)
 21. Federazione svizzera per i sentieri (FSS)
 22. Archeologia Svizzera
 23. Greenpeace Svizzera
-24. …
+24. ...
 25. Fondazione svizzera della Greina (FSG)
 26. CacciaSvizzera
 27. Società Svizzera di Speleologia
 28. Società di storia dell’arte in Svizzera (SSAS)
 29. Medici per l’ambiente
-30. Iniziativa delle Alpi
 
 15
 
@@ -241,11 +244,6 @@ a
 della LPAmb/ LIG della LPNb
 
 x
-
-x
-
-x
-
 x
 
 x
@@ -256,6 +254,9 @@ x
 
 x
 x
+
+x
+x
 x
 x
 x
@@ -264,17 +265,6 @@ x
 x
 x
 x
-x
-x
-
-x
-
-x
-
-x
-
-x
-
 x
 x
 
@@ -289,7 +279,12 @@ x
 x
 
 x
+x
 
+x
+x
+
+x
 x
 x
 x
@@ -308,18 +303,21 @@ x
 
 Nuovo testo giusta il n. II dell’O del 15 giu. 1998 (RU 1998 1570). Aggiornato dal n. I
 delle O del 18 ott. 2000 (RU 2000 2671), del 16 apr. 2003 (RU 2003 1142), dal n. 5
-dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente (RU 2008 4377) e
-dal n. I dell'O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5077).
+dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata nell’ambiente (RU 2008 4377),
+dal n. I dell’O del 27 ott. 2010 (RU 2010 5077) e dal n. III 1 dell’O del 12 ago. 2015, in
+vigore dal 1° ott. 2015 (RU 2015 2903).
 
-814.076
-
-Organizzazioni di protezione dell'ambiente legittimate a ricorrere
+Designazione delle organizzazioni di protezione dell’ambiente
+nonché di protezione della natura e del paesaggio legittimate a ricorrere. O
 
 Associazioni
 
+30. Iniziativa delle Alpi
 31. Mountain Wilderness
 a
 b
+
+814.076
 
 Legittimate a
 Legittimate a
@@ -328,7 +326,9 @@ ricorrere ai sensi
 della LPAmb/ LIGa della LPNb
 
 x
+x
 
+x
 x
 
 Le associazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi degli
@@ -342,4 +342,4 @@ LPN.
 
 6
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
