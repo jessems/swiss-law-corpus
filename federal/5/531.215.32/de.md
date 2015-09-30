@@ -1,0 +1,488 @@
+---
+jurisdiction: "CH"
+sr: "531.215.32"
+eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
+title: "Verordnung vom 12. August 2015 über die Meldestelle für lebenswichtige Humanarzneimittel"
+lang: "de"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20151001-de-pdf-a.pdf"
+format: "pdf"
+---
+
+531.215.32
+Verordnung
+über die Meldestelle für lebenswichtige Humanarzneimittel
+vom 12. August 2015 (Stand am 1. Oktober 2015)
+
+Der Schweizerische Bundesrat,
+gestützt auf Artikel 52 Absatz 1 des Landesversorgungsgesetzes
+vom 8. Oktober 19821,
+verordnet:
+
+Art. 1
+
+Grundsätze
+
+1 Zur Sicherstellung der Versorgung des Landes mit lebenswichtigen Humanarznei-
+
+mitteln führt der Bereich Heilmittel der Organisation wirtschaftliche Landesversorgung eine Meldestelle.
+2 Als
+
+lebenswichtig gelten vom Schweizerischen Heilmittelinstitut zugelassene
+Humanarzneimittel:
+a.
+
+die nicht oder nur eingeschränkt ersetzbar sind; und
+
+b.
+
+deren Fehlen über längere Zeit gravierende gesundheitliche Folgen hätte.
+
+3 Die Meldestelle arbeitet mit den Gesundheitsbehörden des Bundes und der Kan-
+
+tone zusammen.
+Art. 2
+
+Aufgaben der Meldestelle
+
+1 Die Meldestelle nimmt folgende Aufgaben wahr:
+
+a.
+
+Sie führt ein Datenbearbeitungssystem über zu meldende Versorgungsengpässe und Lieferunterbrüche von lebenswichtigen Humanarzneimitteln.
+
+b.
+
+Sie nimmt die Meldungen der Meldepflichtigen entgegen und bearbeitet sie.
+
+c.
+
+Sie wertet die Daten aus und erstattet dem Bundesrat regelmässig Bericht.
+
+d.
+
+Sie informiert die Gesundheitsbehörden der Kantone und des Bundes sowie
+die folgenden Leistungserbringer nach Artikel 35 Absatz 2 des Bundesgesetzes vom 18. März 19942 über die Krankenversicherung:
+1. Ärzte und Ärztinnen,
+2. Apotheker und Apothekerinnen,
+3. Hebammen,
+
+AS 2015 2895
+1
+SR 531
+2
+SR 832.10
+
+1
+
+531.215.32
+
+Wirtschaftliche Landesversorgung
+
+4.
+
+Personen, die auf Anordnung oder im Auftrag eines Arztes oder einer
+Ärztin Leistungen erbringen, und Organisationen, die solche Personen
+beschäftigen,
+Spitäler,
+Geburtshäuser,
+Pflegeheime,
+Einrichtungen, die der ambulanten Krankenpflege durch Ärzte und
+Ärztinnen dienen.
+
+5.
+6.
+7.
+8.
+e.
+
+Sie kann Versorgungsengpässe und Lieferunterbrüche untersuchen.
+
+2 Der Bereich Heilmittel analysiert die eingegangenen Meldungen zu Versorgungs-
+
+engpässen und Lieferunterbrüchen.
+3 Er unterstützt die Gesundheitsbehörden der Kantone und des Bundes sowie die
+
+betroffenen Leistungserbringer, indem er:
+a.
+
+sie über alternative Wirkstoffe und Ersatzmöglichkeiten informiert;
+
+b.
+
+Empfehlungen abgibt:
+1. zur Beschränkung des Einsatzes von Humanarzneimitteln bei bestimmten Indikationen oder für bestimmte Patientenpopulationen,
+2. zur Einfuhr von Humanarzneimitteln, die in der Schweiz nicht zugelassen sind, aus einem Land mit vergleichbarer Arzneimittelkontrolle.
+
+4 Er unterstützt das Schweizerische Heilmittelinstitut, indem er Empfehlungen zur
+
+Genehmigung von Gesuchen der Zulassungsinhaberinnen um befristetes Inverkehrbringen identischer Humanarzneimittel in ausländischer Aufmachung abgibt.
+5 Er kann zur Wahrnehmung der Aufgaben nach den Absätzen 2–4 Fachausschüsse
+
+bilden.
+Art. 3
+
+Meldepflicht
+
+1 Meldepflichtig sind Zulassungsinhaberinnen, die Humanarzneimittel in Verkehr
+
+bringen, die einen im Anhang aufgeführten Wirkstoff enthalten.
+2 Der Meldestelle ist Folgendes zu melden:
+
+a.
+
+Versorgungsengpässe oder Lieferunterbrüche für eine bestimmte Dosierungsstärke einer Darreichungsform, die voraussichtlich mehr als vierzehn
+Tage dauern;
+
+b.
+
+voraussehbare Versorgungsengpässe oder geplante Lieferunterbrüche für
+eine bestimmte Dosierungsstärke einer Darreichungsform, die mehr als vierzehn Tagen dauern.
+
+3 Mit
+
+der Meldung eines Versorgungsengpasses oder Lieferunterbruchs ist auch
+mitzuteilen, wann die betroffenen Dosierungsstärken wieder lieferbar sind oder
+voraussichtlich wieder lieferbar sein werden.
+
+4 Nicht zu melden sind Versorgungsengpässe oder Lieferunterbrüche, wenn lediglich
+
+die Packungsgrösse einer bestimmten Darreichungsform betroffen ist und diese
+durch eine andere Packungsgrösse ersetzt werden kann.
+2
+
+Meldestelle für lebenswichtige Humanarzneimittel. V
+
+531.215.32
+
+5 Die Meldungen müssen innerhalb von fünf Arbeitstagen nach Kenntnis des Ver-
+
+sorgungsengpasses oder Lieferunterbruchs erfolgen.
+6 Stellen die Kantone, Spitäler, Ärzte und Ärztinnen, Apotheker und Apothekerinnen
+
+oder Grosshändler einen Versorgungsengpass oder Lieferunterbruch fest, so können
+sie die Meldestelle darüber informieren. Die betroffene Zulassungsinhaberin muss
+den Versorgungsengpass oder Lieferunterbruch vorgängig bestätigen.
+Art. 4
+
+Inhalt und Form der Meldung
+
+1 Die
+
+Meldungen müssen die für die Beurteilung des Engpasses erforderlichen
+Informationen enthalten.
+
+2 Gemeldet werden müssen insbesondere:
+
+a.
+
+Name und Adresse des oder der Meldepflichtigen nach Artikel 3 Absatz 1
+sowie die Ansprechperson;
+
+b.
+
+die Zulassungsnummer und die weltweit geltende Handelsnummer (Global
+Trade Item Number, GTIN) des Humanarzneimittels;
+
+c.
+
+die genaue Bezeichnung des Humanarzneimittels, einschliesslich Wirkstoff,
+galenische Form, Dosierung und Packungsgrösse;
+
+d.
+
+eine möglichst genaue Beschreibung des Sachverhalts, einschliesslich
+Ursachen, betroffene Stellen im In- und Ausland, aktuelle Lagerbestände
+und erwartete Absätze;
+
+e.
+
+die Angabe, ob eine gleichwertige Alternative im In- oder Ausland vorhanden ist;
+
+f.
+
+der Beginn, die voraussichtliche Dauer und das wahrscheinliche Ausmass
+des Versorgungsengpasses oder Lieferunterbruchs;
+
+g.
+
+eine vollständige Beschreibung der von der jeweiligen Zulassungsinhaberin
+getroffenen und geplanten Massnahmen.
+
+3 Es ist das von der Meldestelle zur Verfügung gestellte Meldeformular zu verwen-
+
+den.
+Art. 5
+
+Zugriff auf das Datenbearbeitungssystem
+
+Zugriff im Abrufverfahren auf das Datenbearbeitungssystem der Meldestelle haben:
+a.
+
+die Organe des Bereichs Heilmittel;
+
+b.
+
+der Datenschutzberater oder die Datenschutzberaterin des Bundesamtes für
+wirtschaftliche Landesversorgung zur Erfüllung seiner beziehungsweise ihrer Kontrollfunktion;
+
+c.
+
+die für den Betrieb und den Unterhalt des Systems zuständigen Personen.
+
+3
+
+531.215.32
+Art. 6
+
+Wirtschaftliche Landesversorgung
+
+Weitergabe von Daten
+
+1 Die Weitergabe von Daten ist nicht zulässig; die Absätze 2 und 3 bleiben vorbehal-
+
+ten.
+2 Die Meldestelle kann Daten an eine Gesundheitsbehörde der Kantone oder des
+
+Bundes weiterleiten, wenn diese die Daten für die Erfüllung ihres gesetzlichen
+Auftrags benötigt.
+3 Sie kann Daten an Dritte weiterleiten, wenn die Daten ausschliesslich zu wissen-
+
+schaftlichen Zwecken verwendet werden.
+4 Sie anonymisiert die Daten vor der Weiterleitung an Dritte und stellt sicher, dass
+
+die Daten keine Rückschlüsse auf ein Fabrikations- oder Geschäftsgeheimnis ermöglichen.
+Art. 7
+
+Aufbewahrungsdauer und Vernichtung der Daten
+
+Die im Datenbearbeitungssystem erfassten Daten werden ab dem Zeitpunkt der
+Erfassung während mindestens zehn Jahren aufbewahrt. Die Einträge werden spätestens 15 Jahre nach der Erfassung einzeln vernichtet.
+Art. 8
+
+Datensicherheit
+
+1 Der Bereich Heilmittel regelt in einem Datenbearbeitungsreglement die organisato-
+
+rischen und technischen Massnahmen, die nötig sind, um die unbefugte Bearbeitung
+der Daten zu verhindern und die automatische Protokollierung der Datenbearbeitung
+sicherzustellen.
+2 Im Übrigen gelten die Verordnung vom 14. Juni 19933 zum Bundesgesetz über den
+Datenschutz und die Bundesinformatikverordnung vom 9. Dezember 20114.
+
+Art. 9
+
+Finanzierung
+
+Der Bund finanziert die Meldestelle.
+Art. 10
+
+Vollzug
+
+1 Der Bereich Heilmittel vollzieht diese Verordnung.
+2 Der Koordinierte Sanitätsdienst betreibt das Datenbearbeitungssystem und sorgt
+
+für dessen Unterhalt. Das Datenbearbeitungssystem ist Teil des Informations- und
+Einsatzsystems des Koordinierten Sanitätsdienstes. Der Bereich Heilmittel erlässt
+ein Bearbeitungsreglement sowie Weisungen über die Überwachung des Datenbearbeitungssystems.
+
+3
+4
+
+4
+
+SR 235.11
+SR 172.010.58
+
+Meldestelle für lebenswichtige Humanarzneimittel. V
+
+Art. 11
+
+531.215.32
+
+Änderung des Anhangs
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung kann den
+Anhang nach Anhörung der Kantone, der beteiligten Wirtschaftskreise und der
+Gesundheitsinstitutionen ändern.
+Art. 12
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Oktober 2015 in Kraft.
+
+5
+
+531.215.32
+
+Wirtschaftliche Landesversorgung
+
+Anhang
+(Art. 3 Abs. 1)
+
+Wirkstoffliste
+ATC-Code5
+
+Wirkstoff
+
+A12AA02
+B05XA05
+C01CA02
+C01CA24
+C07AB02
+C07AG01
+C08CA05
+G02CA
+H01AA02
+H01BB02
+H01BB03
+J01AA02
+J01CR02
+J01DD14
+J01DE01
+J01DF01
+J01FF01
+J01MA02
+J04AB02
+J04AC01
+J05AD01
+J06BB04
+J07
+
+Calcium
+parenterale Formen
+Magnesiumsulfat
+Isoprenalin
+Adrenalin
+Metoprolol
+parenterale Formen
+Labetalol
+Nifedipin
+Hexoprenalin
+Tetracosactid
+Oxytocin
+parenterale Formen
+Carbetocin
+Doxycyclin
+Co-Amoxicillin
+parenterale Formen
+Ceftibuten
+Cefepim
+Aztreonam
+Clindamycin
+parenterale Formen
+Ciprofloxacin
+parenterale Formen
+Rifampicin
+Isoniazid
+Foscarnet
+Immunoglobulin Hepatitis B
+Alle in Impfstoffen enthaltenen aktiven
+Substanzen
+Chlorambucil
+Melphalan
+Dacarbazin
+Methotrexat
+Mercaptopurin
+Tioguanin
+
+L01AA02
+L01AA03
+L01AX04
+L01BA01
+L01BB02
+L01BB03
+5
+
+6
+
+Bemerkung
+
+Der ATC-Code (Code des Wirkstoffs im «Anatomical Therapeutic Chemical Classification System») kann in der offiziellen englischen Fassung auf der Website des «Collaborating Centre for Drug Statistics Methodology» der Weltgesundheitsorganisation (WHO)
+unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index. Die Zuteilung der Produkte folgt der ATC-Einteilung des Schweizerischen Heilmittelinstituts.
+
+531.215.32
+
+Meldestelle für lebenswichtige Humanarzneimittel. V
+
+ATC-Code
+
+Wirkstoff
+
+L01BB05
+L01BC01
+L01BC05
+L01DB01
+L01DB03
+L01DB07
+L01DC01
+L01XA01
+L01XA02
+L01XX01
+L01XX19
+L04AA04
+L04AB06
+L04AX01
+M03CA01
+N01AB07
+N01AX03
+N01AF03
+N01BB02
+N01BB03
+N01BB04
+N03AX18
+N05BA01
+
+Fludarabin
+Cytarabin
+Gemcitabin
+Doxorubicin
+Epirubicin
+Mitoxantron
+Bleomycin
+Cisplatin
+Carboplatin
+Amsacrin
+Irinotecan
+Immunoglobulin
+Golimumab
+Azathioprin
+Dantrolen
+Desfluran
+Ketamin
+Thiopental
+Lidocain
+Mepivacain
+Prilocain
+Lacosamid
+Diazepam
+
+N05BA06
+S01JA01
+V03AB14
+V03AF03
+V08AB05
+V08CA02
+
+Lorazepam
+Fluorescin
+Protamin
+Calciumfolinat/Folinsäure
+Iopromid
+Gadotersäure
+
+Bemerkung
+
+parenterale Formen
+
+parenterale Formen und
+Tropfen
+parenterale Formen
+
+7
+
+531.215.32
+
+8
+
+Wirtschaftliche Landesversorgung
