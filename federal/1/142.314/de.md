@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2015-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150720/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150720-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3
 142.314
 
 (Asylverordnung 3, AsylV 3)
-vom 11. August 1999 (Stand am 20. Juli 2015)
+vom 11. August 1999 (Stand am 1. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -903,7 +903,7 @@ SR 0.142.395.141
 Migration
 
 Anhang 552
-(Art. 1i)
+(Art. 1i Abs. 2)
 
 Umfang des Zugriffs und Berechtigung zur Datenbearbeitung
 im Informationssystem MIDES
@@ -982,8 +982,10 @@ Externe Mitarbeitende Bereich Sicherheit
 
 16
 
-Eingefügt durch Ziff. II der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5775).
+Eingefügt durch Ziff. II der V vom 24. Nov. 2010 (AS 2010 5775). Bereinigt gemäss
+Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von
+Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Okt. 2015
+(AS 2015 1849).
 
 142.314
 
@@ -991,27 +993,6 @@ Asylverordnung 3
 
 Datenkatalog MIDES
 MIDES-Datenfelder
-
-1. Stammdaten
-Name
-Vorname
-ZEMIS-Nummer
-MIDES-Personennummer
-Asyl-Dossiernummer
-Asylkategorie - Status
-Persönliche Kontrollnummer (PCN)
-Identifikationsart
-Dublin-Code
-Geburtsdatum
-Geschlecht
-Nationalität
-Sprache
-zweite Sprache
-Zivilstand
-Rechtsvertreter/in
-Vertrauensperson
-Personenart (Hauptperson/Nebenperson)
-17
 
 SEM
 
@@ -1031,12 +1012,12 @@ VI
 
 B
 B
+B
 A
 A
 A
 B
 A
-B
 B
 B
 B
@@ -1050,6 +1031,7 @@ B
 
 B
 B
+B
 A
 A
 A
@@ -1065,26 +1047,6 @@ B
 B
 B
 B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
 A
 A
@@ -1124,6 +1086,26 @@ A
 A
 A
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
 B
 B
 A
@@ -1139,7 +1121,6 @@ B
 B
 B
 B
-A
 A
 A
 
@@ -1153,83 +1134,105 @@ Sicherheit
 
 Betreuung
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+A
+A
+B
+A
+B
+A
+B
+B
+B
+B
+B
+B
+A
+A
+
+B
+B
+B
+A
+A
+A
+B
+A
+A
+A
+B
+B
+B
+B
+B
+B
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
 AFIS
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+1. Stammdaten
 
-B
-B
-A
-A
-A
-B
-A
-B
-A
-B
-B
-B
-B
-B
-B
-A
-A
-A
-
-B
-B
-A
-A
-A
-B
-A
-A
-A
-B
-B
-B
-B
-B
-B
-A
-A
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+Name
+Vorname
+Datum und Uhrzeit der Einreichung des Asylgesuchs
+ZEMIS-Nummer
+MIDES-Personennummer
+Asyl-Dossiernummer
+Asylkategorie – Status
+Persönliche Kontrollnummer (PCN)
+Identifikationsart
+Dublin-Code
+Geburtsdatum
+Geschlecht
+Nationalität
+Sprache
+Zweite Sprache
+Zivilstand
+Rechtsvertreter/in
+Vertrauensperson
+17
 
 A
 A
@@ -1276,22 +1279,15 @@ B
 B
 B
 B
+B
 
 B
 B
 B
 B
+B
 
 A
-A
-A
-A
-
-A
-A
-A
-A
-
 A
 A
 A
@@ -1301,8 +1297,20 @@ A
 A
 A
 A
+A
 
-Voreintritt
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
 Voreintrittsdatum
 Rückmeldedatum bei Voreintritt
 
@@ -1351,16 +1359,16 @@ B
 B
 B
 
-Ankunftsdatum Transfer
+A
+A
+A
+A
 
-B
-
-B
-
+Personenart (Hauptperson/Nebenperson)
 Beziehungsart
 Personenstatus
-Status Daktyloskopierung
-Status Grenzsanitarische Massnahmen
+Status der Daktyloskopierung
+Status grenzsanitarische Massnahmen
 
 VII
 
@@ -1372,110 +1380,99 @@ Sicherheit
 
 Betreuung
 
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+A
+B
+B
+
+A
+A
+A
+A
+B
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+2. Unterbringung
+Voreintritt
+
+18
+
 AFIS
 
 A
 A
 A
-A
-
-A
-A
-A
-A
-
 B
 A
-B
-B
-
-A
-A
-A
-B
-
-A
-A
-B
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-2. Unterbringung
-
-18
 
 142.314
 
@@ -1493,10 +1490,13 @@ II
 
 III
 
+Ankunftsdatum Transfer
 Bemerkung Transfer
 
 B
+B
 
+B
 B
 
 Verschwinden
@@ -1520,7 +1520,6 @@ Synchronisierung ZEMIS
 Mögliches ZEMIS-Geschäft
 Ereignisdatum (Interview)
 Erledigungsart
-Erledigungsdatum
 19
 
 IV
@@ -1530,7 +1529,9 @@ V
 VI
 
 A
+A
 
+A
 A
 
 B
@@ -1547,7 +1548,6 @@ B
 B
 B
 
-B
 B
 B
 B
@@ -1569,7 +1569,55 @@ Sicherheit
 Betreuung
 
 A
+A
 
+A
+A
+
+B
+B
+
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
 A
 
 B
@@ -1582,50 +1630,6 @@ A
 
 A
 
-B
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
@@ -1638,19 +1642,7 @@ B
 B
 B
 B
-B
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
 A
 A
 A
@@ -1668,9 +1660,16 @@ A
 A
 A
 A
-A
 
 A
+A
+A
+A
+A
+A
+A
+A
+
 A
 A
 A
@@ -1698,6 +1697,7 @@ II
 
 III
 
+Erledigungsdatum
 Aufhebungsart
 Aufhebungsdatum
 Inaktivierung der Aufhebung
@@ -1713,15 +1713,18 @@ B
 B
 B
 B
-
-B
-B
-B
-B
-B
-B
 B
 
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
 A
 A
 A
@@ -1759,21 +1762,17 @@ Eröffnungsdatum Nichteintretensentscheid
 Letzter Beschwerdetermin
 Datum des Verschwindens
 Beschwerdeeingang beim Bundesverwaltungsgericht (BVGer)
-Termin für Urteil BVGer
 
 B
 B
 B
 B
-B
 
 B
 B
 B
 B
-B
 
-A
 A
 A
 A
@@ -1794,7 +1793,9 @@ A
 A
 A
 A
+A
 
+A
 A
 A
 A
@@ -1810,9 +1811,7 @@ A
 A
 A
 A
-A
 
-A
 A
 A
 A
@@ -1843,15 +1842,15 @@ A
 A
 A
 A
-
-B
-B
-B
-
-B
-B
-B
 A
+
+B
+B
+B
+
+B
+B
+B
 A
 A
 A
@@ -1875,10 +1874,13 @@ II
 
 III
 
+Termin für Urteil BVGer
 Rechtskraft Urteil BVGer
 
 B
+B
 
+B
 B
 
 7. Protokoll Befragung zur Person
@@ -1907,9 +1909,7 @@ Herkunftscode
 Zivilstand seit:
 Angaben zum Partner/zur Partnerin
 Religion
-Nebenidentität
 
-B
 B
 B
 B
@@ -1936,17 +1936,14 @@ VIII IX
 Flupo
 
 A
-
-A
-
-A
-
 A
 
 A
 A
+
 A
 A
+
 A
 A
 
@@ -1964,6 +1961,13 @@ A
 A
 A
 
+A
+A
+A
+A
+A
+A
+
 B
 B
 B
@@ -1978,19 +1982,6 @@ B
 B
 B
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
 A
 A
 A
@@ -2012,6 +2003,16 @@ A
 A
 A
 A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
 A
 
 B
@@ -2024,9 +2025,7 @@ B
 B
 B
 B
-B
 
-B
 B
 B
 B
@@ -2060,6 +2059,7 @@ II
 
 III
 
+Nebenidentität
 Angaben zum Vater
 Angaben zur Mutter
 Weitere Sprachen genügend für die Anhörung
@@ -2081,7 +2081,9 @@ B
 B
 B
 B
+B
 
+A
 A
 A
 A
@@ -2139,18 +2141,21 @@ A
 A
 A
 A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
 A
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
 B
 B
 B
@@ -2162,6 +2167,7 @@ B
 B
 B
 
+B
 B
 B
 B
