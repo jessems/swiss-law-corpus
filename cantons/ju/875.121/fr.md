@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "875.121"
 title: "Ordonnance concernant les centres de renfort"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/48853/fr"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/48855/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9217"
 format: "pdf"
 ---
@@ -41,10 +41,10 @@ renfort
 
 Art. 3 1 Il est créé deux centres de renfort intégrés l'un au SIS de Delémont
 l'autre au SIS de Porrentruy.
-2
+2 Chaque centre de renfort intervient dans le secteur qui lui est attribué par le
 
-Chaque centre de renfort intervient dans le secteur qui lui est attribué par le
-Département auquel est rattachée l'Assurance immobilière du Jura.
+Département auquel est rattachée l'Etablissement cantonal d'assurance
+immobilière et de prévention.
 3
 
 Les communes du district des Franches-Montagnes sont rattachées aux
@@ -81,9 +81,8 @@ que dommages dus aux éléments naturels, aux hydrocarbures, aux produits
 chimiques, aux radiations ou lors d'accidents routiers, ferroviaires, aériens, de
 travail, etc., les centres de renfort interviennent spontanément en appui des
 SIS.
-2
+2 Par conventions particulières, certaines tâches sont confiées exclusivement
 
-Par conventions particulières, certaines tâches sont confiées exclusivement
 aux centres de renfort, notamment les interventions sur les routes nationales
 et le secours routier.
 Engagement
@@ -106,9 +105,8 @@ de l'intervention
 Art. 9 1 Le chef d'intervention du SIS communal, régional ou d'entreprise
 assure le commandement de l'intervention. En l'absence de ce dernier, cette
 responsabilité incombe au chef d'intervention du centre de renfort.
-2
+2 Le commandement de l'intervention peut être délégué au chef d'intervention
 
-Le commandement de l'intervention peut être délégué au chef d'intervention
 du centre de renfort.
 Repli
 
@@ -121,7 +119,7 @@ réservées
 
 Art. 11 Lors d'événements impliquant des matières dangereuses, les
 dispositions de l'ordonnance sur les mesures de protection à prendre en cas
-d'événements impliquant des matières dangereuses2) réglant l'intervention
+d'événements impliquant des matières dangereuses 2) réglant l'intervention
 des SIS, des centres de renfort et du groupe d'intervention atomique et
 chimique (GIAC) demeurent réservées.
 
@@ -151,47 +149,50 @@ Financement
 
 Art. 15 1 Le financement des centres de renfort est régi par les articles 23 et
 24 de la loi.
-2
+2 Les communes peuvent régler, par voie
 
-Les communes peuvent régler, par voie de convention, la répartition des
+de convention, la répartition des
 frais d'investissement et d'exploitation du centre de renfort auquel elles sont
 rattachées. A défaut de convention, les frais sont répartis conformément aux
 articles 16 à 21 ci-après. L'article 13 de l'ordonnance sur les mesures de
 protection à prendre en cas d'événement impliquant des matières
 dangereuses demeure réservé.
-3
+3 Lorsque des communes sont rattachées au centre de renfort d'un canton
 
-Lorsque des communes sont rattachées au centre de renfort d'un canton
 voisin en vertu d'une convention conclue par le Gouvernement, la convention
-prévue à l'alinéa 2 est conclue entre ces communes et l'Assurance
-immobilière du Jura (dénommée ci-après : "AIJ"). A défaut de convention, les
-frais sont répartis conformément à l'article 22 ci-après.
-4
+prévue à l'alinéa 2 est conclue entre ces communes et l'Etablissement
+cantonal d'assurance immobilière et de prévention (dénommé ci-après : "ECA
+Jura"). A défaut de convention, les frais sont répartis conformément à l'article
+22 ci-après.
+4 L'ECA Jura prend en charge les frais d'intervention des centres de renfort
 
-L'AIJ prend en charge les frais d'intervention des centres de renfort
 intervenant hors du territoire de leur commune dans la mesure où
 l'intervention concerne des biens assurés auprès d'elle.
 5
 
-Pour les biens publics et privés non assurés auprès de l'AIJ, notamment les
-forêts, les décharges, les véhicules, etc., les frais d'intervention des centres
-de renfort ne sont pas facturés aux communes; les alinéas 2, 4, 2ème phrase,
-et 5 de l'article 24 de la loi demeurent réservés.
+Pour les biens publics et privés non assurés auprès de l'ECA Jura,
+notamment les forêts, les décharges, les véhicules, etc., les frais
+d'intervention des centres de renfort ne sont pas facturés aux communes; les
+alinéas 2, 4, 2ème phrase, et 5 de l'article 24 de la loi demeurent réservés.
 
 3
 
 875.121
+
 2. A défaut de
 convention
 a) Tenue des
 comptes
 
-Art. 16 Les comptes du centre de renfort sont tenus de manière distincte de
-ceux du SIS auquel le centre de renfort est rattaché. Ils font apparaître
-clairement les frais d'investissement et d'exploitation soumis à répartition
-entre les communes du secteur attribué au centre de renfort, ainsi que les
-frais d'intervention, les subventions et les indemnités.
+Art. 164) 1 Les comptes du centre de renfort sont tenus en principe de
+manière distincte de ceux du SIS auquel le centre de renfort est rattaché. Ils
+font apparaître clairement les frais d'investissement et d'exploitation soumis à
+répartition entre les communes du secteur attribué au centre de renfort, ainsi
+que les frais d'intervention, les subventions et les indemnités.
+2 Dans l'impossibilité de tenir des comptes séparés, un décompte annuel est
 
+élaboré selon des clés de répartition clairement définies entre les autorités de
+surveillance.
 b) Investissements
 
 Art. 17 1 Les investissements tels que l'acquisition de véhicules ou
@@ -200,18 +201,17 @@ siège du centre de renfort, sous réserve de l'article 21, alinéa 2, lettre b,
 2
 
 Les investissements et les charges financières qui en découlent ne sont
-admis à la répartition que dans la mesure où l'AIJ en reconnaît le bien-fondé.
+admis à la répartition que dans la mesure où l'ECA Jura en reconnaît le bienfondé.
 c) Clé de
 répartition
 
 Art. 18 1 Après déduction des subventions et indemnités, le solde des frais
 d'investissement et d'exploitation admis à la répartition est supporté à raison
 de 20 % par la commune du siège du centre de renfort.
-2
+2 Le montant restant est réparti entre toutes les communes du secteur attribué
 
-Le montant restant est réparti entre toutes les communes du secteur attribué
 au centre de renfort, y compris la commune du siège, proportionnellement au
-capital assuré dans chaque commune auprès de l'AIJ.
+capital assuré dans chaque commune auprès de l'ECA Jura.
 d) Bases de
 calcul
 
@@ -222,6 +222,10 @@ e) Perception
 
 Art. 20 La commune du siège du centre de renfort pourvoit à la perception
 des contributions auprès des communes.
+
+4
+
+875.121
 
 f) Commission
 de surveillance
@@ -237,20 +241,16 @@ c) un représentant de l'état-major du centre de renfort;
 d) deux représentants des états-majors des SIS rattachés au centre de
 renfort;
 e) l'inspecteur d'arrondissement auquel est attribué le centre de renfort.
-2
-
-La commission a les attributions suivantes :
+2 La commission a les attributions suivantes :
 
 a) elle préavise le budget du centre de renfort;
 b) elle approuve les investissements du centre de renfort;
-
-4
-
-875.121
 c) elle veille à la constitution de réserves destinées au financement des
 investissements futurs;
-d) elle vérifie les comptes du centre de renfort après leur clôture et fixe le
-montant à répartir entre les communes;
+4)
+d) elle vérifie les comptes ou, le cas échéant, le décompte annuel du centre
+de renfort après leur clôture et fixe le montant à répartir entre les
+communes;
 e) elle détermine la contribution de chaque commune;
 f) elle établit un rapport d'activité à l'intention des communes.
 g) Communes
@@ -260,15 +260,15 @@ d'un canton
 voisin
 
 Art. 22 Pour les communes rattachées au centre de renfort d'un canton
-voisin, les frais découlant de la convention conclue entre le centre de renfort
-et le Gouvernement, à l'exclusion des frais d'intervention, sont répartis par
-l'AIJ, proportionnellement au capital assuré dans chaque commune auprès
+voisin, les frais découlant de la convention conclue entre le centre de renfort et
+le Gouvernement, à l'exclusion des frais d'intervention, sont répartis par l'ECA
+Jura, proportionnellement au capital assuré dans chaque commune auprès
 d'elle.
 
 3. Directives du
 Département
 
-Art. 23 Le département auquel est rattaché l'AIJ édicte au besoin les
+Art. 23 Le département auquel est rattaché l'ECA Jura édicte au besoin les
 directives nécessaires à l'application des articles 15 à 22 ci-dessus.
 SECTION 5 : Dispositions finales
 
@@ -283,11 +283,15 @@ Art. 25
 L'ordonnance du 6 décembre 1978 concernant les centres
 d'intervention est abrogée.
 
+5
+
+875.121
+
 Entrée en
 vigueur
 
-Art. 26 La présente ordonnance entre en vigueur le 1er janvier 2002, à
-l'exception des articles 16 à 22 qui entrent en vigueur le 1er janvier 2003.
+Art. 26 La présente ordonnance entre en vigueur le 1 er janvier 2002, à
+l'exception des articles 16 à 22 qui entrent en vigueur le 1 er janvier 2003.
 Delémont, le 13 novembre 2001
 
 AU NOM DU GOUVERNEMENT DE LA
@@ -298,9 +302,12 @@ Le chancelier : Sigismond Jacquod
 1)
 2)
 3)
+4)
 
 RSJU 875.1
 RSJU 814.22
 RSJU 875.11
+Nouvelle teneur selon le ch. I de l'ordonnance du 18 août 2015, en vigueur depuis le
+1er octobre 2015
 
-5
+6
