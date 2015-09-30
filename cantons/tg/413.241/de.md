@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.241"
 title: "Verordnung des Regierungsrates über die Ausbildung an der Handelsmittelschule der Kantonsschule Frauenfeld"
 lang: "de"
-version: "2012-10-06"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.241/versions/580/show_as_json"
+version: "2015-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.241/versions/2377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17602"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Ausbildung an der Handelsmittelschule der Kantonsschule Frauenfeld
 
-vom 03.05.2011 (Stand 06.10.2012)
+vom 03.05.2011 (Stand 01.10.2015)
 
 # 1. Allgemeines
 
@@ -35,13 +35,34 @@ vom 03.05.2011 (Stand 06.10.2012)
 
 <sup>1</sup> Die Aufnahmevoraussetzungen richten sich nach der Verordnung des Regierungsrates über die Aufnahme in die Maturitätsschulen sowie in die Fach- und Handelsmittelschule[^1].
 
-###### § 4a \* Provisorische Beförderung
+###### § 4a \* Promotion \*
 
-<sup>1</sup> Wer die Promotionsvoraussetzungen gemäss übergeordnetem Bundesrecht nicht erfüllt, wird provisorisch befördert. Während der gesamten Ausbildungsdauer kann die Schülerin oder der Schüler einmal provisorisch befördert werden.
+<sup>1</sup> Die Promotionsbestimmungen für die BM-Fächer richten sich nach Bundesrecht. \*
 
-<sup>2</sup> Werden die Promotionsbedingungen im Verlaufe der Ausbildung ein zweites Mal nicht erfüllt, besteht die Möglichkeit, die letzten beiden Semester einmal zu wiederholen.
+<sup>2</sup> Die Promotionsfächer des EFZ-Bereichs und der zusätzlichen Allgemeinbildung ergeben sich aus der Stundentafel. \*
 
-###### § 4b \* Ausnahmsweise Promotion
+<sup>3</sup> Die Leistungen werden in jedem Fach auf halbe oder ganze Noten gerundet und gemäss folgender Skala bewertet: \*
+
+- 1. Note 6: sehr gut;
+- 2. Note 5: gut;
+- 3. Note 4: genügend;
+- 4. Note 3: ungenügend;
+- 5. Note 2: schwach;
+- 6. Note 1: sehr schwach.
+
+<sup>4</sup> Die definitive Promotion erfolgt, wenn \*
+
+- 1. der Notendurchschnitt in allen Promotionsfächern mindestens 4 beträgt;
+- 2. höchstens zwei Promotionsnoten ungenügend sind und
+- 3. die Summe der Differenzen der ungenügenden Promotionsnoten zur Note 4 den Wert 2 nicht übersteigt.
+
+###### § 4b \* Provisorische Beförderung und Nichtpromotion \*
+
+<sup>1</sup> Wer die Promotionsvoraussetzungen nicht erfüllt, wird provisorisch befördert. Während der gesamten Ausbildungsdauer kann die Schülerin oder der Schüler einmal provisorisch befördert werden. \*
+
+<sup>2</sup> Werden die Promotionsbedingungen im Verlaufe der Ausbildung ein zweites Mal nicht erfüllt, besteht die Möglichkeit, die letzten beiden Semester einmal zu wiederholen. \*
+
+###### § 4c \* Ausnahmsweise Promotion
 
 <sup>1</sup> Ausnahmsweise kann der Konvent aus wichtigen Gründen zugunsten der Schülerin oder des Schülers von den Promotionsbestimmungen abweichen.
 
@@ -157,8 +178,17 @@ ABl. 18/2011
 |---|---|---|---|---|
 | Erlass | 03.05.2011 | 01.05.2011 | Erstfassung | ABl. 18/2011 |
 | § 4a | 02.10.2012 | 06.10.2012 | eingefügt | 40/2012 |
+| § 4a | 29.09.2015 | 01.10.2015 | Titel geändert | 40/2015 |
+| § 4a Abs. 1 | 29.09.2015 | 01.10.2015 | geändert | 40/2015 |
+| § 4a Abs. 2 | 29.09.2015 | 01.10.2015 | geändert | 40/2015 |
+| § 4a Abs. 3 | 29.09.2015 | 01.10.2015 | eingefügt | 40/2015 |
+| § 4a Abs. 4 | 29.09.2015 | 01.10.2015 | eingefügt | 40/2015 |
 | § 4b | 02.10.2012 | 06.10.2012 | eingefügt | 40/2012 |
+| § 4b | 29.09.2015 | 01.10.2015 | Titel geändert | 40/2015 |
+| § 4b Abs. 1 | 29.09.2015 | 01.10.2015 | geändert | 40/2015 |
+| § 4b Abs. 2 | 29.09.2015 | 01.10.2015 | eingefügt | 40/2015 |
+| § 4c | 29.09.2015 | 01.10.2015 | eingefügt | 40/2015 |
 
-[^1]: 413.223
-[^2]: 413.11
-[^3]: 412.211
+[^1]: RB 413.223
+[^2]: RB 413.11
+[^3]: RB 412.211
