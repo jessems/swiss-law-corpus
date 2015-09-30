@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "453.51"
 title: "Verordnung zur Bundesgesetzgebung über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.51/versions/1063/show_as_json"
+version: "2015-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.51/versions/1938/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15871"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Bundesgesetzgebung über die Ausländerinnen und Ausländer
 
-vom 18.12.2007 (Stand 01.01.2013)
+vom 18.12.2007 (Stand 01.10.2015)
 
 Die Regierung des Kantons St.Gallen
 
@@ -56,10 +56,10 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Kantonspolizei:
 
-- a) kann ausserhalb der Bürozeiten des Migrationsamtes die Wegweisung und die Ausschaffungshaft anordnen;
+- a)\* kann ausserhalb der Bürozeiten des Migrationsamtes die Wegweisung, die Ein- oder Ausgrenzung und die Ausschaffungshaft anordnen;
 - b) nimmt die Meldung ausländischer Gäste durch die gewerbsmässigen Beherbergerinnen und Beherberger entgegen.[^7]
 
-<sup>2</sup> Das Migrationsamt erlässt Weisungen über die Anordnung der Wegweisung und der Ausschaffungshaft durch die Kantonspolizei nach Abs. 1 Bst. a dieser Bestimmung.
+<sup>2</sup> Das Migrationsamt erlässt Weisungen über die Anordnung der Wegweisung, der Ein- oder Ausgrenzung und der Ausschaffungshaft durch die Kantonspolizei nach Abs. 1 Bst. a dieser Bestimmung.\*
 
 # (2.) II. Verfahren
 
@@ -94,6 +94,8 @@ nGS 43–21
 | Art. 2 | geändert | 48–60 | 22.01.2013 | 01.01.2013 |
 | Art. 4 | geändert | 46–60 | 11.01.2011 | *keine Angabe* |
 | Art. 5 | geändert | 46–60 | 11.01.2011 | *keine Angabe* |
+| Art. 5, Abs. 1, a) | geändert | 2015-069 | 30.06.2015 | 01.10.2015 |
+| Art. 5, Abs. 2 | geändert | 2015-069 | 30.06.2015 | 01.10.2015 |
 | Art. 6 | geändert | 46–60 | 11.01.2011 | *keine Angabe* |
 | Art. 7 | geändert | 46–60 | 11.01.2011 | *keine Angabe* |
 
@@ -108,6 +110,8 @@ nGS 43–21
 | 11.01.2011 | *keine Angabe* | Art. 6 | geändert | 46–60 |
 | 11.01.2011 | *keine Angabe* | Art. 7 | geändert | 46–60 |
 | 22.01.2013 | 01.01.2013 | Art. 2 | geändert | 48–60 |
+| 30.06.2015 | 01.10.2015 | Art. 5, Abs. 1, a) | geändert | 2015-069 |
+| 30.06.2015 | 01.10.2015 | Art. 5, Abs. 2 | geändert | 2015-069 |
 
 [^1]: Ausländer, SR 142.2.
 [^2]: Im Amtsblatt veröffentlicht am 7. Januar 2008, ABl 2008, 41 f.; in Vollzug ab 1. Januar 2008.
