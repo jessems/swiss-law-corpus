@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20150701-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.513.8
 Ordinanza
 concernente l’immissione in commercio di prodotti
-fabbricati conformemente a prescrizioni tecniche estere e
-la loro sorveglianza sul mercato
+fabbricati conformemente a prescrizioni tecniche estere
+e la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° luglio 2015)
+del 19 maggio 2010 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -49,8 +49,8 @@ Sezione 2:
 Deroghe al principio di cui all’articolo 16a capoverso 1 LOTC
 Art. 2
 
-Elenco delle deroghe secondo l’articolo 16a capoverso 2
-lettera e LOTC
+Elenco delle deroghe secondo l’articolo 16a capoverso 2 lettera e
+LOTC
 
 Costituiscono deroghe al principio di cui all’articolo 16a capoverso 1 LOTC:
 a.
@@ -270,12 +270,27 @@ soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–
 requisiti di cui all’allegato 4 numero 3 OIAt,
 8.30 pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre
 201231 sulla dichiarazione delle pellicce, non conformi alle prescrizioni
-di cui agli articoli 3–7 dell’ordinanza suddetta, relative alla dichiarazione.
+di cui agli articoli 3–7 dell’ordinanza suddetta, relative alla dichiarazione,
+9.32 i contatori d’elettricità diversi dai contatori di energia attiva per i quali
+il Dipartimento federale di giustizia e polizia ha emanato disposizioni in
+virtù dell’articolo 33 dell’ordinanza del 15 febbraio 200633 sugli strumenti di misurazione, segnatamente i contatori d’elettricità per la misurazione dell’energia reattiva, la misurazione della potenza e la creazione
+del profilo di carico.
 Art. 3
 
 Controllo delle deroghe di cui all’articolo 2
 
 Le deroghe di cui all’articolo 2 sono controllate:
+
+26
+27
+28
+29
+30
+31
+32
+33
+34
+
 a.
 
 dal Dipartimento competente per la corrispondente prescrizione tecnica
@@ -285,27 +300,7 @@ nei settori menzionati all’articolo 2 o modifica quelle esistenti;
 b.
 
 dal Consiglio federale su richiesta del Dipartimento federale dell’economia,
-della formazione e della ricerca (DEFR)32, ogni cinque anni.
-
-Sezione 3: Derrate alimentari
-Art. 4
-
-Domanda di autorizzazione
-
-1 Possono presentare una domanda di autorizzazione secondo l’articolo 16c LOTC:
-
-a.
-
-26
-27
-28
-29
-30
-31
-32
-
-i cittadini svizzeri e stranieri che commerciano derrate alimentari alle quali
-si applica l’articolo 16a capoverso 1 LOTC;
+della formazione e della ricerca (DEFR)34, ogni cinque anni.
 
 Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e
 i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
@@ -316,6 +311,8 @@ RS 814.318.142.1
 Introdotto dall’art. 13 dell’O del 7 dic. 2012 sulla dichiarazione delle pellicce, in vigore
 dal 1° mar. 2013 (RU 2013 579).
 RS 944.022
+Introdotto dal n. I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 3121).
+RS 941.210
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
@@ -325,6 +322,18 @@ con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il present
 946.513.8
 
 Commercio con l’estero
+
+Sezione 3: Derrate alimentari
+Art. 4
+
+Domanda di autorizzazione
+
+1 Possono presentare una domanda di autorizzazione secondo l’articolo 16c LOTC:
+
+a.
+
+i cittadini svizzeri e stranieri che commerciano derrate alimentari alle quali
+si applica l’articolo 16a capoverso 1 LOTC;
 
 b.
 
@@ -381,18 +390,8 @@ dente secondo cui la derrata alimentare è conforme alle prescrizioni tecniche d
 4 La domanda è redatta in una lingua ufficiale della Confederazione. I dati e la
 
 documentazione possono essere redatti in inglese ed essere presentati su supporto
-elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)33 può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
-Art. 5
-
-Verifica della completezza
-
-1 L’USAV verifica se la domanda è completa.
-2 L’USAV
-
-conferma senza indugio e per scritto la ricezione della domanda e
-concede, se necessario, un termine supplementare adeguato per completarla. Fino
-
-33
+elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)35 può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
+35
 
 6
 
@@ -403,9 +402,19 @@ dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
+Art. 5
+
 946.513.8
 
+Verifica della completezza
+
+1 L’USAV verifica se la domanda è completa.
+2 L’USAV
+
+conferma senza indugio e per scritto la ricezione della domanda e
+concede, se necessario, un termine supplementare adeguato per completarla. Fino
 alla presentazione dei complementi richiesti, il termine di cui all’articolo 16d capoverso 4 LOTC è sospeso.
+
 3 Se le indicazioni necessarie non sono presentate entro il termine stabilito, l’USAV
 
 non entra nel merito della domanda.
@@ -426,12 +435,12 @@ la salute delle persone.
 a.
 
 le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del
-28 agosto 199234 sulla protezione dei marchi;
+28 agosto 199236 sulla protezione dei marchi;
 
 b.
 
 le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati
-secondo l’ordinanza DOP/IGP del 28 maggio 199735.
+secondo l’ordinanza DOP/IGP del 28 maggio 199737.
 
 Art. 7
 
@@ -449,20 +458,12 @@ portata generale e al suo passaggio in giudicato.
 SECO viene informata in merito.
 5 Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del
 
-20 dicembre 196836 sulla procedura amministrativa.
-Art. 8
+20 dicembre 196838 sulla procedura amministrativa.
 
-Contenuto delle decisioni di portata generale
-
-1 Le decisioni di portata generale di cui all’articolo 16d capoverso 2 LOTC inclu-
-
-dono:
-a.
-34
-35
 36
+37
+38
 
-una descrizione che permetta di identificare la derrata alimentare;
 RS 232.11
 RS 910.12
 RS 172.021
@@ -470,8 +471,18 @@ RS 172.021
 7
 
 946.513.8
+Art. 8
 
 Commercio con l’estero
+
+Contenuto delle decisioni di portata generale
+
+1 Le decisioni di portata generale di cui all’articolo 16d capoverso 2 LOTC inclu-
+
+dono:
+a.
+
+una descrizione che permetta di identificare la derrata alimentare;
 
 b.
 
@@ -536,7 +547,7 @@ decisione.
 O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
-Art. 10a37
+Art. 10a39
 
 946.513.8
 
@@ -546,18 +557,18 @@ Ai produttori in Svizzera non è rilasciata un’autorizzazione secondo l’arti
 LOTC per i seguenti prodotti agricoli:
 a.
 
-prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201138 sulle designazioni
+prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201140 sulle designazioni
 «montagna» e «alpe»;
 
 b.
 
-vini sottostanti all’ordinanza del DFI del 23 novembre 200539 sulle bevande
+vini sottostanti all’ordinanza del DFI del 23 novembre 200541 sulle bevande
 alcoliche;
 
 c.
 
 prodotti e derrate alimentari, recanti una designazione conformemente
-all’ordinanza del 22 settembre 199740 sull’agricoltura biologica.
+all’ordinanza del 22 settembre 199742 sull’agricoltura biologica.
 
 Art. 11
 
@@ -593,10 +604,10 @@ colo 16a capoverso 1 LOTC sono adottate sotto forma di una decisione di portata
 generale secondo gli articoli 19 capoverso 7 e 20 capoverso 5 LOTC. Se riguarda
 unicamente alcuni esemplari o una serie di un prodotto, una misura può essere
 adottata sotto forma di decisione individuale.
-37
-38
 39
 40
+41
+42
 
 Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
 RS 910.19
@@ -721,19 +732,19 @@ Disposizioni transitorie
 1 Le indicazioni sulla salute per le derrate alimentari immesse in commercio con-
 
 formemente all’articolo 16a capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
-1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.41
-1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.42
-1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.43
+1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.43
+1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.44
+1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.45
 1quinquies La
 
 durata di validità del capoverso 1 è prorogata fino al 31 dicembre
 
-2015.44
+2015.46
 
-41
-42
 43
 44
+45
+46
 
 Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
 Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
@@ -749,7 +760,7 @@ Commercio con l’estero
 2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
 
 elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
-375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199845 sull’energia.
+375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199847 sull’energia.
 Art. 20
 
 Entrata in vigore
@@ -757,7 +768,7 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2010.
 2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
 
-45
+47
 
 12
 
@@ -773,9 +784,9 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…46
+…48
 
-46
+48
 
 Le mod. possono essere consultate alla RU 2010 2631.
 
