@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "921.117"
 title: "Ausführungsbestimmungen über die kontrollierte Ursprungsbezeichnung für Weine"
 lang: "de"
-version: "2010-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/921.117/versions/956/show_as_json"
+version: "2015-10-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.117/versions/1002/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13684"
 format: "lexwork"
 ---
@@ -13,19 +13,19 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die kontrollierte Ursprungsbezeichnung für Weine
 
-vom 04.03.2008 (Stand 01.05.2010)
+vom 04.03.2008 (Stand 01.10.2015)
 
 Der Regierungsrat des Kantons Obwalden,
 
-in Ausführung von Artikel 178 des Landwirtschaftsgesetzes vom 29. April 1998[^1] sowie Artikel 21 der Weinverordnung vom 14. November 2007[^2],
+in Ausführung von Artikel 178 des Landwirtschaftsgesetzes vom 29. April 1998[^1], der Weinverordnung vom 14. November 2007 sowie der Verordnung des EDI über alkoholische Getränke vom 29. November 2013[^2],
 
-gestützt auf Artikel 3 Absatz 1 Buchstabe h des kantonalen Landwirtschaftsgesetzes vom 25. Januar 2008[^3],
+gestützt auf Artikel 3 Absatz 1 Buchstabe h des kantonalen Landwirtschaftsgesetzes vom 25. Januar 2008[^3], \*
 
 beschliesst:
 
 ###### Art. 1 Kontrollierte Ursprungsbezeichnung
 
-<sup>1</sup> Weinproduzierende Betriebe beziehungsweise Kelterungsbetriebe, die für ihre Weine die „Kontrollierte Ursprungsbezeichnung“ (KUB) oder „Appellation d’Origine Contrôllée“ (AOC) verwenden, müssen die Vorschriften dieser Ausführungsbestimmungen und des AOC-Reglements des Zentralschweizer Weinbauvereins[^4] erfüllen.
+<sup>1</sup> Weinproduzierende Betriebe beziehungsweise Kelterungsbetriebe, die für ihre Weine die „Kontrollierte Ursprungsbezeichnung“ (KUB) oder „Appellation d’Origine Contrôllée“ (AOC) verwenden, müssen die Vorschriften dieser Ausführungsbestimmungen und die Vorgaben des AOC-Reglements des Zentralschweizer Weinbauvereins[^4] bezüglich der analytischen und sensorischen Prüfung erfüllen. \*
 
 ###### Art. 2 Produktionsgebiet und Lagen
 
@@ -35,49 +35,63 @@ beschliesst:
 
 <sup>3</sup> Produktionsgebiete und Lagen müssen im kantonalen Rebbaukataster enthalten sein.
 
-###### Art. 3 Bezeichnungen
+###### Art. 3 Weinbezeichnungen und Verschnitt \*
 
-<sup>1</sup> Weine aus Traubengut, das vollumfänglich aus Obwalden stammt, dürfen die Bezeichnung „Obwalden AOC“ beziehungsweise „AOC Obwalden“ tragen. Vorbehalten bleiben die Bestimmungen von Art. 13 der Verordnung des EDI über alkoholische Getränke[^5]. \*
+<sup>1</sup> Weine aus Traubengut, das vollumfänglich aus Obwalden stammt, dürfen die Bezeichnung „Obwalden KUB/AOC“ beziehungsweise „KUB/AOC Obwalden“ tragen. Vorbehalten bleiben die Bestimmungen von Art. 8 der Verordnung des EDI über alkoholische Getränke[^5]. \*
 
-<sup>2</sup> Weine aus Traubengut, das vollumfänglich aus einer Gemeinde oder Lage stammt, darf zusätzlich mit der Bezeichnung der jeweiligen Gemeinde beziehungsweise Lage gekennzeichnet werden. Vorbehalten bleiben die Bestimmungen von Art. 13 der Verordnung des EDI über alkoholische Getränke.
+<sup>2</sup> Weine aus Traubengut, das vollumfänglich aus einer Gemeinde oder Lage stammt, darf zusätzlich mit der Bezeichnung der jeweiligen Gemeinde beziehungsweise Lage gekennzeichnet werden. Der Verschnitt von Weinen aus Lagen, die sich innerhalb desselben Gemeindegebietes befinden, ist zulässig und die Weine dürfen mit der Lage bezeichnet werden, sofern mindestens 60 Prozent des Traubengutes aus der bezeichneten Lage stammen. \*
 
-<sup>3</sup> Die AOC-Bezeichnung muss auf der Hauptetikette zusammen mit den anderen vom Gesetzgeber vorgesehenen Daten aufgeführt werden.
+<sup>3</sup> Roséwein ist ein Wein, der aus blauen Trauben gewonnen wird. Er darf mit höchstens 10 Prozent Weisswein verschnitten sein. \*
 
-<sup>4</sup> Die Zusatzbezeichnungen nach Absatz 2 sowie allenfalls der Kanton als Zusatzbezeichnung sind oberhalb der AOC-Bezeichnung aufzuführen. \*
+<sup>4–5</sup> … \*
 
-<sup>5</sup> Als Auslese/Sélection/Selezione kann ein AOC-Wein bezeichnet werden, der aus Trauben überdurchschnittlicher Qualität stammt oder einem speziellen Kelterungsverfahren unterzogen wurde. Je Sorte, Jahrgang und Ursprungsbezeichnung darf nur ein Los als Auslese/Sélection/Selezione bezeichnet werden. Es muss nach nachvollziehbaren und rückverfolgbaren Kriterien von anderen unterschieden werden können. Die Qualitätskriterien sind schriftlich festzuhalten und die Einhaltung ist von den Produzierenden zu dokumentieren. Sie unterliegen der Zustimmung des Amtes für Landwirtschaft und Umwelt. \*
+###### Art. 3a \* Weinspezifische Begriffe
+
+<sup>1</sup> Mit Auslese/Sélection/Selezione darf ein KUB-/AOC-Wein bezeichnet werden, der aus Trauben überdurchschnittlicher Qualität stammt oder einem speziellen Kelterungsverfahren unterzogen wurde. Je Sorte, Jahrgang und Ursprungsbezeichnung darf nur ein Los als Auslese/Sélection/Selezione bezeichnet werden. Es muss nach nachvollziehbaren und rückverfolgbaren Kriterien von anderen unterschieden werden können. Die Qualitätskriterien sind schriftlich festzuhalten und die Einhaltung ist von den Produzierenden zu dokumentieren. Sie unterliegen der Genehmigung des Amtes für Landwirtschaft und Umwelt.
+
+<sup>2</sup> Mit Reserve/Riserva darf ein KUB-/AOC-Rotwein bezeichnet sein, der nach einem Reifungsprozess von mindestens 18 Monaten ab dem 1. Oktober des Erntejahres auf den Markt gelangt. Mit Reserve/Riserva darf ein KUB-/AOC-Weisswein bezeichnet werden, der nach einem Reifungsprozess von mindestens 12 Monaten ab dem 1. Oktober des Erntejahres auf den Markt gelangt.
+
+<sup>3</sup> Als Spätlese gilt ein KUB-/AOC-Wein aus Trauben, dessen natürliches Mostgewicht mindestens 3 Grad Öchsle über dem Betriebsdurchschnitt des bezeichneten Gebietes (Weinbezeichnung) und der verwendeten Rebsorten liegt.
+
+<sup>4</sup> Als Beerenauslese gilt ein KUB-/AOC-Wein aus Trauben mit Edelfäulebefall und einem natürlichen Mindestzuckergehalt von mindestens 110 Grad Öchsle, ohne Anreicherung bzw. Konzentration.
+
+<sup>5</sup> Als Strohwein darf ein KUB-/AOC-Wein aus weissen oder roten auf Stroh, Horden, Lattenkisten oder nach einer anderen geeigneten Methode getrockneten Trauben, ohne Anreicherung bzw. Konzentration bezeichnet werden.
 
 ###### Art. 4 Rebsorten
 
-<sup>1</sup> AOC-Weine müssen aus den Rebsorten, welche in der Verordnung des Bundesamtes für Landwirtschaft über die Liste von Rebsorten zur Anerkennung und zur Produktion von Standardmaterial und das Rebsortenverzeichnis (Rebsortenverordnung)[^6] aufgeführt sind, sowie aus deren Mischungen hergestellt werden.
+<sup>1</sup> KUB-/AOC-Weine müssen aus folgenden Rebsorten oder deren Mischungen hergestellt werden: Blauburgunder bzw. Pinot noir, Cabernet jura, Chardonnay, Divico, Johanniter, Regent und Solaris. Das Volkswirtschaftsdepartement kann, bei Nachweis der Eignung für das Kantonsgebiet, weitere Rebsorten bewilligen. \*
+
+<sup>2</sup> Die verarbeiteten Rebsorten sind in mengenmässig absteigender Reihenfolge auf der Etikette anzugeben, wenn mindestens 85 Prozent des Weins von diesen Sorten stammt. \*
 
 ###### Art. 5 \* Anbaumethoden
 
-<sup>1</sup> Traubengut, das für die Herstellung von AOC-Weinen verwendet wird, muss aus Rebflächen stammen, die nach einer der folgenden Anbaumethoden bewirtschaftet werden: Stickelbau, Drahtbau im Direktzug, Drahtbau in Querterrassenlagen.
+<sup>1</sup> Traubengut, das für die Herstellung von KUB-/AOC-Weinen verwendet wird, muss aus Rebflächen stammen, die nach einer der folgenden Anbaumethoden bewirtschaftet werden: Stickelbau, Drahtbau im Direktzug, Drahtbau in Querterrassenlagen. \*
 
 ###### Art. 6 Natürlicher Mindestzuckergehalt
 
-<sup>1</sup> Für AOC-Weine gilt der vom Volkswirtschaftsdepartement in Übereinstimmung mit den Zentralschweizer Kantonen jährlich festgelegte Mindestzuckergehalt, welcher den bundesrechtlichen Mindestwert der AOC-Weine gemäss Art. 21 Abs. 5 der Weinverordnung übersteigt.
+<sup>1</sup> Das Volkswirtschaftsdepartement legt, in Übereinstimmung mit den Zentralschweizer Kantonen, den für KUB-/AOC-Weine geltenden Mindestzuckergehalt fest, welcher den bundesrechtlichen Mindestwert der KUB-/AOC-Weine gemäss Art. 21 Abs. 5 der Weinverordnung übersteigt. \*
 
 ###### Art. 7 Höchstertrag pro Flächeneinheit
 
-<sup>1</sup> Für AOC-Weine gilt der vom Volkswirtschaftsdepartement in Übereinstimmung mit den Zentralschweizer Kantonen jährlich festgelegte maximale Flächenertrag, welcher den bundesrechtlichen Höchstwert der AOC-Weine gemäss Art. 21 Abs. 6 der Weinverordnung unterschreitet.
+<sup>1</sup> Das Volkswirtschaftsdepartement legt, in Übereinstimmung mit den Zentralschweizer Kantonen, den für KUB-/AOC-Weine geltenden maximalen Flächenertrag fest, welcher den bundesrechtlichen Höchstwert der KUB-/AOC-Weine gemäss Art. 21 Abs. 6 der Weinverordnung unterschreitet. \*
 
-<sup>2</sup> Als Flächeneinheit gilt die tatsächliche bestockte Fläche. Unbestockte Flächen, die zur Bewirtschaftung nötig sind, können bis höchstens 10 Prozent der bestockten Fläche angerechnet werden.
+<sup>2</sup> … \*
 
 ###### Art. 8 Methoden der Weinbereitung
 
-<sup>1</sup> Die Weine mit kontrollierter Ursprungsbezeichnung müssen nach den anerkannten Methoden der guten önologischen Herstellungspraxis gemäss Anhang 1 der Verordnung des EDI über alkoholische Getränke hergestellt werden.
+<sup>1</sup> Die Weine mit kontrollierter Ursprungsbezeichnung müssen nach den in Art. 7 der Verordnung des EDI über alkoholische Getränke aufgeführten önologischen Verfahren und Behandlungen erzeugt sein und es müssen dabei die dafür geltenden Grenzen und Bedingungen gemäss Anhang 2 der Verordnung des EDI über alkoholische Getränke eingehalten werden. \*
+
+<sup>2</sup> Die Anreicherungsverfahren dürfen keine Anhebung des Gesamtalkohols der frischen Weintrauben, des Traubenmostes, des teilweise vergorenen Traubenmostes, des Jungweins oder des Weins auf über 15 Volumenprozente zur Folge haben. \*
 
 ###### Art. 9 Analyse und sensorische Prüfung
 
 <sup>1</sup> Das Volkswirtschaftsdepartement kann die Durchführung der Analyse und sensorischen Prüfung für Weine mit kontrollierter Ursprungsbezeichnung dem Zentralschweizer Weinbauverein übertragen und eine entsprechende Vereinbarung abschliessen.
 
-<sup>2</sup> Die Weinproduzierenden sind verpflichtet, Stichproben ihrer AOC-Weine kostenlos für die Analyse und sensorische Prüfung zur Verfügung zu stellen. Die Weine müssen verkaufsfertig abgefüllt sein.
+<sup>2</sup> Die Weinproduzierenden sind verpflichtet, Stichproben ihrer KUB-/AOC-Weine kostenlos für die Analyse und sensorische Prüfung zur Verfügung zu stellen. Die Weine müssen verkaufsfertig abgefüllt sein. \*
 
 <sup>3</sup> Die analytische Prüfung umfasst mindestens die Kriterien Alkoholgehalt und gesamte schweflige Säure.
 
-<sup>4</sup> Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und Gesamteindruck.
+<sup>4</sup> Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und Gesamteindruck und wird nach einem anerkannten Beurteilungsschema der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW)[^6] vorgenommen. \*
 
 ###### Art. 10 Kosten
 
@@ -93,7 +107,8 @@ Ursprüngliche Fundstelle: OGS 2008, 27
 
 geändert durch
 
-- Nachtrag vom 27. April 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 27)
+- Nachtrag vom 27. April 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 27),
+- Nachtrag vom 22. September 2015, in Kraft seit 1. Oktober 2015 (OGS 2015, 48)
 
 OGS 2008, 27
 
@@ -106,20 +121,58 @@ OGS 2008, 27
 | 27.04.2010 | 01.05.2010 | Art. 3 Abs. 4 | geändert | OGS 2010, 27 |
 | 27.04.2010 | 01.05.2010 | Art. 3 Abs. 5 | geändert | OGS 2010, 27 |
 | 27.04.2010 | 01.05.2010 | Art. 5 | totalrevidiert | OGS 2010, 27 |
+| 22.09.2015 | 01.10.2015 | Ingress | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 1 Abs. 1 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 3 | Titel geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 3 Abs. 1 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 3 Abs. 2 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 3 Abs. 3 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 3 Abs. 4 | aufgehoben | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 3 Abs. 5 | aufgehoben | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 3a | eingefügt | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 4 Abs. 1 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 4 Abs. 2 | eingefügt | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 5 Abs. 1 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 6 Abs. 1 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 7 Abs. 1 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 7 Abs. 2 | aufgehoben | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 8 Abs. 1 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 8 Abs. 2 | eingefügt | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 9 Abs. 2 | geändert | OGS 2015, 48 |
+| 22.09.2015 | 01.10.2015 | Art. 9 Abs. 4 | geändert | OGS 2015, 48 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.03.2008 | 01.03.2008 | Erstfassung | OGS 2008, 27 |
+| Ingress | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 1 Abs. 1 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 3 | 22.09.2015 | 01.10.2015 | Titel geändert | OGS 2015, 48 |
 | Art. 3 Abs. 1 | 27.04.2010 | 01.05.2010 | geändert | OGS 2010, 27 |
+| Art. 3 Abs. 1 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 3 Abs. 2 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 3 Abs. 3 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
 | Art. 3 Abs. 4 | 27.04.2010 | 01.05.2010 | geändert | OGS 2010, 27 |
+| Art. 3 Abs. 4 | 22.09.2015 | 01.10.2015 | aufgehoben | OGS 2015, 48 |
 | Art. 3 Abs. 5 | 27.04.2010 | 01.05.2010 | geändert | OGS 2010, 27 |
+| Art. 3 Abs. 5 | 22.09.2015 | 01.10.2015 | aufgehoben | OGS 2015, 48 |
+| Art. 3a | 22.09.2015 | 01.10.2015 | eingefügt | OGS 2015, 48 |
+| Art. 4 Abs. 1 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 4 Abs. 2 | 22.09.2015 | 01.10.2015 | eingefügt | OGS 2015, 48 |
 | Art. 5 | 27.04.2010 | 01.05.2010 | totalrevidiert | OGS 2010, 27 |
+| Art. 5 Abs. 1 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 6 Abs. 1 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 7 Abs. 1 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 7 Abs. 2 | 22.09.2015 | 01.10.2015 | aufgehoben | OGS 2015, 48 |
+| Art. 8 Abs. 1 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 8 Abs. 2 | 22.09.2015 | 01.10.2015 | eingefügt | OGS 2015, 48 |
+| Art. 9 Abs. 2 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
+| Art. 9 Abs. 4 | 22.09.2015 | 01.10.2015 | geändert | OGS 2015, 48 |
 
 [^1]: SR 910.1
-[^2]: SR 916.140
+[^2]: SR 817.022.110
 [^3]: GDB 921.1
 [^4]: Bezugsquelle: Zentralschweizer Weinbauverein, Tellenstrasse 41, 6056 Kägiswil
 [^5]: SR 817.022.110
-[^6]: SR 916.151.7
+[^6]: Bezugsquelle: Zürcher Hochschule für Angewandte Wissenschaften (ZHAW), Grüental, Postfach, 8820 Wädenswil
