@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/9"
 title: "Verordnung über die Sportschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/9/versions/615/show_as_json"
+version: "2015-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/31/9/versions/1752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7533"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/31/9
 
 Verordnung über die Sportschule
 
-Vom 22.01.2008 (Stand 01.01.2012)
+Vom 22.01.2008 (Stand 01.10.2015)
 
 Der Regierungsrat,
 
@@ -33,7 +33,7 @@ verordnet:
 
 ###### Art. 3 Standort
 
-<sup>1</sup> Der Standort der Sportschule ist in Netstal.
+<sup>1</sup> Der Standort der Sportschule ist in Glarus. \*
 
 # 2. Organisation
 
@@ -131,12 +131,14 @@ SBE X/7 437
 | 22.11.2011 | 01.01.2012 | Art. 11 Abs. 1 | geändert | SBE XII/3 209 |
 | 22.11.2011 | 01.01.2012 | Art. 11 Abs. 2 | geändert | SBE XII/3 209 |
 | 22.11.2011 | 01.01.2012 | Art. 13 | eingefügt | SBE XII/3 209 |
+| 17.03.2015 | 01.10.2015 | Art. 3 Abs. 1 | geändert | SBE 2015 06 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.01.2008 | 01.08.2008 | Erstfassung | SBE X/7 437 |
+| Art. 3 Abs. 1 | 17.03.2015 | 01.10.2015 | geändert | SBE 2015 06 |
 | Art. 10 Abs. 2 | 22.11.2011 | 01.01.2012 | geändert | SBE XII/3 209 |
 | Art. 11 | 22.11.2011 | 01.01.2012 | Sachüberschrift geänd. | SBE XII/3 209 |
 | Art. 11 Abs. 1 | 22.11.2011 | 01.01.2012 | geändert | SBE XII/3 209 |
