@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2015-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150720/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150720-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa al trattamento di dati personali
 142.314
 
 (Ordinanza 3 sull’asilo, OAsi 3)
-dell’11 agosto 1999 (Stato 20 luglio 2015)
+dell’11 agosto 1999 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -668,8 +668,8 @@ Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ord
 seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
 (RU 2015 1849).
 Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
-innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU
-2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
+(RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
 
 9
 
@@ -730,12 +730,12 @@ b.
 dal capitolo dell’ordinanza del 9 dicembre 201142 sull’informatica nell’Amministrazione federale concernente la sicurezza informatica;
 
 Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
-innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU
-2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
+(RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
 RS 170.32
 Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
-innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU
-2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
+(RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
 Regolamento (UE) 603/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013,
 che istituisce l’«Eurodac» per il confronto delle impronte digitali per l’efficace applicazione del regolamento (UE) 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un
 apolide e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, e che modifica il regolamento
@@ -875,7 +875,7 @@ RS 0.142.395.141
 O 3 sull’asilo
 
 Allegato 552
-(art. 1i)
+(art. 1i cpv. 2)
 
 Livelli d’accesso e autorizzazioni per il trattamento
 dei dati nel sistema d’informazione MIDES
@@ -952,8 +952,9 @@ Collaboratori esterni settore Sicurezza
 
 52
 
-Introdotto dal n. II dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5775).
+Introdotto dal n. II dell’O del 24 nov. 2010 (RU 2010 5775). Aggiornato dal n. I 4 dell’O
+del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti
+l’acquis di Dublino/Eurodac, in vigore dal 1° ott. 2015 (RU 2015 1849).
 
 15
 
@@ -967,6 +968,7 @@ Campi dati MIDES
 1. Dati di base
 Cognome
 Nome
+Data e ora del deposito della domanda d’asilo
 N. SIMIC
 N. personale MIDES
 Numero d’incarto Asilo
@@ -982,6 +984,11 @@ Seconda lingua
 Stato civile
 Rappresentante legale
 Persona di fiducia
+Tipo di persona (principale/secondaria)
+Tipo di relazione
+Statuto della persona
+Statuto della dattiloscopia
+Statuto provvedimenti sanitari di confine
 
 16
 
@@ -1003,29 +1010,17 @@ VI
 
 B
 B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
 B
 A
 A
 A
 B
 A
+B
+B
+B
+B
+B
 B
 B
 B
@@ -1037,23 +1032,29 @@ B
 B
 B
 
+B
+B
+B
 A
 A
 A
+B
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
 A
 A
@@ -1072,6 +1073,36 @@ A
 A
 A
 A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 A
 A
@@ -1090,48 +1121,40 @@ A
 A
 A
 A
+A
+A
+A
+A
+A
+A
 
 B
 B
+B
+A
+A
+A
+B
+A
+B
+B
+B
+B
+B
+B
+B
+B
 A
 A
 A
-B
 A
-B
-B
-B
-B
-B
-B
-B
-B
+A
 A
 A
 
 VII
 
-VIII
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-IX
+VIII IX
 
 PolAer
 
@@ -1141,42 +1164,12 @@ Assistenza
 
 AFIS
 
-B
-B
 A
 A
 A
-B
-A
-B
-A
-B
-B
-B
-B
-B
-B
-A
-A
-
-B
-B
 A
 A
 A
-B
-A
-A
-A
-B
-B
-B
-B
-B
-B
-A
-A
-
 A
 A
 A
@@ -1195,6 +1188,54 @@ A
 A
 A
 
+B
+B
+B
+A
+A
+A
+B
+A
+B
+A
+B
+B
+B
+B
+B
+B
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+A
+A
+A
+B
+A
+A
+A
+B
+B
+B
+B
+B
+B
+A
+A
+B
+B
+A
+B
+B
+
 A
 A
 A
@@ -1211,66 +1252,43 @@ A
 A
 A
 A
+A
+A
+A
+A
+A
+A
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+B
 A
 
 142.314
 
 O 3 sull’asilo
 
-Campi dati MIDES
-
-SEM
-
-Partner SEM
-
-I
-
-II
-
-III
-
-IV
-
-V
-
-VI
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
+2. Alloggio
 Pre-registrazione
 Data della pre-registrazione
 Data di conferma della pre-registrazione
@@ -1283,6 +1301,18 @@ B
 
 A
 A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
 
 A
 A
@@ -1304,123 +1334,42 @@ A
 A
 A
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
 Trasferimento
 Data prevista per il trasferimento
 Trasferimento eseguito
 Luogo prima del trasferimento
 Data del trasferimento
 Data d’arrivo del trasferimento
+Osservazione trasferimento
 
 B
 B
 B
 B
 B
-
-B
-B
-B
-B
 B
 
-A
-A
-A
-A
-A
-
-Tipo di persona (principale/secondaria)
-Tipo di relazione
-Statuto della persona
-Statuto della dattiloscopia
-Statuto provvedimenti sanitari di confine
-
-VII
-
-VIII
-
-PolAer
-
-Sicurezza
-
-Assistenza
-
-AFIS
-
-A
-A
-A
-A
-A
-
 B
-B
-A
-B
-B
-
-A
-A
-A
-A
-B
-
-A
-A
-A
-B
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
 B
 B
 B
@@ -1432,16 +1381,89 @@ A
 A
 A
 A
+A
+
+A
+A
+A
+A
+A
+A
 
 A
 A
 A
 A
 A
+A
 
-IX
+A
+A
+A
+A
+A
+A
 
-2. Alloggio
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+Disparizione
+Data della disparizione
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+Partenza
+Data della partenza
+Osservazione al Cantone
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
 
 17
 
@@ -1449,32 +1471,6 @@ IX
 
 Migrazione
 
-Campi dati MIDES
-
-SEM
-
-Partner SEM
-
-I
-
-II
-
-III
-
-Osservazione trasferimento
-
-B
-
-B
-
-Disparizione
-Data della disparizione
-
-B
-
-Partenza
-Data della partenza
-Osservazione al Cantone
 Cantone di partenza
 Ora d’arrivo nel Cantone
 3. Pratiche
@@ -1489,181 +1485,6 @@ Possibile pratica SIMIC
 Data dell’evento (audizione)
 Tipo di disbrigo
 Data del disbrigo
-18
-
-IV
-
-V
-
-VI
-
-A
-
-A
-
-B
-
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-VII
-
-VIII
-
-IX
-
-PolAer
-
-Sicurezza
-
-Assistenza
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-AFIS
-
-142.314
-
-O 3 sull’asilo
-
-Campi dati MIDES
-
-SEM
-
-Partner SEM
-
-I
-
-II
-
-III
-
 Tipo di annullamento
 Data di annullamento
 Disattivazione dell’annullamento
@@ -1672,6 +1493,47 @@ Osservazione sulla pratica
 Data dell’osservazione
 Titolo dell’osservazione
 
+18
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
 B
 B
 B
@@ -1687,6 +1549,15 @@ B
 B
 B
 B
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
 A
 A
@@ -1695,6 +1566,76 @@ A
 A
 A
 A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+
+A
+A
+
+142.314
+
+O 3 sull’asilo
 
 4. Dati di riferimento
 Dati di riferimento
@@ -1720,6 +1661,81 @@ A
 A
 A
 
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
 6. Decisioni di non entrata nel merito/gestione dei termini
 Data di notifica NEM
 B
@@ -1730,121 +1746,10 @@ B
 Data d’entrata del ricorso al Tribunale
 B
 amministrativo federale (TAF)
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-19
-
-IV
-
-V
-
-VI
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-VII
-
-VIII
-
-IX
-
-PolAer
-
-Sicurezza
-
-Assistenza
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-A
-A
-A
-A
-
-AFIS
-
-142.314
-
-Migrazione
-
-Campi dati MIDES
-
-SEM
-
-Partner SEM
-
-I
-
-II
-
-III
-
 Termine per la sentenza del TAF
+B
 Passaggio in giudicato della sentenza del TAF
-
 B
-B
-
-B
-B
-
 7. Verbale dell’audizione sulla persona
 Incaricato dell’audizione
 Data dell’audizione
@@ -1852,6 +1757,7 @@ Lingua dell’audizione
 Inidicazioni sul foglio informativo
 Dati relativi alla rappresentanza legale
 Dati relativi all’interprete
+19
 
 B
 B
@@ -1859,6 +1765,30 @@ B
 B
 B
 B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+142.314
+
+Migrazione
 
 1. Identità
 Stirpe/tribù/casta
@@ -1871,148 +1801,6 @@ Codice d’origine
 Stato civile dal:
 Dati relativi al partner
 Religione
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-20
-
-IV
-
-V
-
-VI
-
-VII
-
-VIII
-
-IX
-
-PolAer
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-Sicurezza
-
-Assistenza
-
-AFIS
-
-142.314
-
-O 3 sull’asilo
-
-Campi dati MIDES
-
 Identità secondaria
 Dati relativi al padre
 Dati relativi alla madre
@@ -2024,6 +1812,145 @@ Livello scolastico/formazione, mestiere
 Ultima attività svolta
 Mezzi disponibili in franchi svizzeri
 Mezzi disponibili in valute estere
+
+20
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+142.314
+
+O 3 sull’asilo
+
 2. Soggiorni
 Ultimo domicilio nello Stato d’origine
 Ultimo indirizzo ufficiale nello Stato d’origine
@@ -2034,105 +1961,6 @@ rappresentanza Stato terzo
 Domanda d’asilo anteriore in Svizzera/rappresentanza
 svizzera
 
-21
-
-SEM
-
-Partner SEM
-
-I
-
-II
-
-III
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-IV
-
-V
-
-VI
-
-VII
-
-VIII
-
-IX
-
-PolAer
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
 B
 B
 B
@@ -2169,6 +1997,8 @@ B
 B
 B
 
+B
+
 A
 
 A
@@ -2178,28 +2008,6 @@ A
 B
 
 B
-
-Sicurezza
-
-Assistenza
-
-AFIS
-
-142.314
-
-Migrazione
-
-Campi dati MIDES
-
-SEM
-
-Partner SEM
-
-I
-
-II
-
-III
 
 3. Relazioni
 Nello Stato d’origine
@@ -2226,18 +2034,98 @@ A
 A
 A
 
-4. Itinerari
-Data di partenza dallo Stato d’origine
-Viaggio dallo Stato d’origine in Svizzera
-Data dell’entrata in Svizzera
-Tipo d’entrata
-Luogo del deposito della domanda
-Questioni relative al Paese di provenienza
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
 
 B
 B
 B
 B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+4. Itinerari
+Data di partenza dallo Stato d’origine
+Viaggio dallo Stato d’origine in Svizzera
+Data dell’entrata in Svizzera
+Tipo d’entrata
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+21
+
+142.314
+
+Migrazione
+
+Luogo del deposito della domanda
+Questioni relative al Paese di provenienza
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
 B
 B
 
@@ -2250,89 +2138,6 @@ B
 B
 B
 
-22
-
-IV
-
-V
-
-VI
-
-VII
-
-VIII
-
-IX
-
-PolAer
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
 A
 A
 A
@@ -2352,18 +2157,6 @@ B
 B
 B
 B
-
-Sicurezza
-
-Assistenza
-
-AFIS
-
-142.314
-
-O 3 sull’asilo
-
-Campi dati MIDES
 
 6. Altre questioni
 Osservazioni complementari del richiedente
@@ -2372,73 +2165,49 @@ Durata dell’audizione
 Categoria d’identità
 Ritraduzione del verbale, lingua dell’audizione
 
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+22
+
+O 3 sull’asilo
+
+142.314
+
 23
-
-SEM
-
-Partner SEM
-
-I
-
-II
-
-III
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-IV
-
-V
-
-VI
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-VII
-
-VIII
-
-IX
-
-PolAer
-
-B
-B
-B
-B
-B
-
-Sicurezza
-
-Assistenza
-
-AFIS
 
 142.314
 
