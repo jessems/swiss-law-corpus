@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20150101-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302.3
 
 (Ordinanza sui revisori, OSRev)1
-del 22 agosto 2007 (Stato 1° gennaio 2015)
+del 22 agosto 2007 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 2, 15 capoverso 2, 21 capoverso 3, 33 capoverso 2,
@@ -63,12 +63,12 @@ RS 220
 4
 RS 172.010
 5
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
 dal 1° gen. 2015 (RU 2014 4295).
 6
 RS 956.1
 7
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
 dal 1° gen. 2015 (RU 2014 4295).
 
 1
@@ -199,7 +199,7 @@ controllo da parte di professionisti di pari grado.13
 
 Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
 (RU 2010 5171).
-Nuovo testo giusta il n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari,
+Nuovo testo giusta il n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in
 vigore dal 1° gen. 2015 (RU 2014 4295).
 Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
 (RU 2012 6071).
@@ -209,9 +209,29 @@ Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 201
 3
 
 221.302.3
-Art. 10
+Art. 9a14
 
 Disposizioni di complemento e d’applicazione del CO
+
+Abilitazione di imprese di revisione con sede all’estero
+
+1 Le imprese di revisione con sede all’estero sono abilitate quali imprese di revisione
+
+sotto sorveglianza statale se:
+a.
+
+soddisfano le condizioni di cui all’articolo 9 LSR o condizioni equivalenti; e
+
+b.
+
+garantiscono l’adempimento degli obblighi d’informazione e di notificazione
+nonché l’accesso ai propri locali all’autorità di sorveglianza svizzera.
+
+2 Le imprese di revisione estere che forniscono servizi di revisione in base al diritto
+
+svizzero a società svizzere di interesse pubblico sottostanno alla sorveglianza
+dell’autorità svizzera.
+Art. 1015
 
 Riconoscimento di autorità di sorveglianza estere
 
@@ -219,9 +239,52 @@ Riconoscimento di autorità di sorveglianza estere
 
 sul riconoscimento concesso da altri Stati o da organi internazionali e sulla garanzia di
 reciprocità.
-2 Le imprese di revisione estere che forniscono servizi di revisione in base al diritto
+2 Le autorità estere di sorveglianza dei revisori riconosciute secondo l’articolo 8
 
-svizzero a società di interesse pubblico14 sottostanno alla sorveglianza svizzera.
+capoverso 2 LSR sono elencate nell’allegato 2.
+3 Per motivi gravi, l’autorità di sorveglianza può collaborare con l’autorità di sorve-
+
+glianza estera riconosciuta anche quando per l’impresa di revisione estera l’obbligo
+d’abilitazione viene a cadere secondo l’articolo 8 capoverso 2 LSR.
+Art. 10a16
+
+Imprese di revisione per le quali l’obbligo d’abilitazione viene a
+cadere secondo l’articolo 8 capoverso 2 LSR
+
+1 Le imprese di revisione con sede all’estero che forniscono servizi di revisione a
+
+società di cui all’articolo 8 capoverso 1 lettera a LSR e sottostanno ad un’autorità di
+sorveglianza estera riconosciuta dal Consiglio federale devono annunciarsi all’autorità di sorveglianza svizzera immediatamente dopo la quotazione del titolo di partecipazione in una borsa svizzera.
+2 L’autorità di sorveglianza pubblica un elenco delle imprese di revisione che si sono
+annunciate indicando:
+
+a.
+
+nome e indirizzo della competente autorità di sorveglianza estera;
+
+b.
+
+eventualmente il numero estero di abilitazione o di registrazione.
+
+3 Non appena l’abilitazione estera viene a cadere, l’impresa di revisione lo notifica
+
+all’autorità di sorveglianza. L’impresa di revisione necessita di un’abilitazione in
+Svizzera ed è cancellata dall’elenco di cui al capoverso 2.
+
+14
+15
+16
+
+4
+
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
+Introdotto dal n. 1 dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
+
+221.302.3
+
+O sui revisori
+
 Art. 11
 
 Sufficiente assicurazione contro i rischi di responsabilità
@@ -265,20 +328,7 @@ da considerare equivalenti ai sensi del capoverso 1.
 
 all’autorità di sorveglianza ogni modifica del contratto di assicurazione. L’obbligo di
 comunicazione vale per analogia anche per le garanzie finanziarie equivalenti.
-
-14
-
-4
-
-Nuova espr. giusta il n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari,
-vigore dal 1° gen. 2015 (RU 2014 4295). Di detta mod. é tenuto conto in tutto il presente
-testo.
-
-221.302.3
-
-O sui revisori
-
-Art. 11a15
+Art. 11a17
 
 Abilitazione ad eseguire verifiche conformemente alle leggi sui
 mercati finanziari
@@ -287,48 +337,58 @@ mercati finanziari
 
 glianza statale nonché ad auditor responsabili per eseguire verifiche conformemente
 alle leggi sui mercati finanziari negli ambiti di vigilanza seguenti:
+
+17
+18
+19
+20
+21
+
 a.
 
-banche secondo la legge dell’8 novembre 1934 16 sulle banche, borse e
-commercianti di valori mobiliari secondo la legge del 24 marzo 199517 sulle
-borse, e centrali d’emissione di obbligazioni fondiarie secondo la legge del 25
-giugno 193018 sulle obbligazioni fondiarie;
+banche secondo la legge dell’8 novembre 1934 18 sulle banche, borse e
+commercianti di valori mobiliari secondo la legge del 24 marzo 199519 sulle
+borse, e centrali d’emissione di obbligazioni fondiarie secondo la legge del
+25 giugno 193020 sulle obbligazioni fondiarie;
 
 b.
 
-imprese di assicurazione secondo la legge del 17 dicembre 200419 sulla sorveglianza degli assicuratori;
+imprese di assicurazione secondo la legge del 17 dicembre 200421 sulla sorveglianza degli assicuratori;
+
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+RS 952.0
+RS 954.1
+RS 211.423.4
+RS 961.01
+
+5
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
 
 c.
 
 direzioni dei fondi, fondi di investimento, SICAV, società in accomandita per
 investimenti collettivi di capitale, SICAF, gestori patrimoniali di investimenti
-collettivi di capitale nonché rappresentanti di investimenti collettivi di capitale esteri secondo la legge del 23 giugno 200620 sugli investimenti collettivi;
+collettivi di capitale nonché rappresentanti di investimenti collettivi di capitale esteri secondo la legge del 23 giugno 200622 sugli investimenti collettivi;
 
 d.
 
-intermediari finanziari direttamente sottoposti all’Autorità federale di vigilanza sui mercati finanziari (FINMA) secondo la legge del 10 ottobre 199721
+intermediari finanziari direttamente sottoposti all’Autorità federale di vigilanza sui mercati finanziari (FINMA) secondo la legge del 10 ottobre 199723
 sul riciclaggio di denaro (LRD).
 
 2 Gli organismi di autodisciplina secondo la LRD rilasciano abilitazioni a società di
 
 audit nonché ad auditor responsabili che controllano esclusivamente intermediari
 finanziari affiliati all’organismo di autodisciplina.
-Art. 11b22
+Art. 11b24
 
 Organizzazione sufficiente
 
 Un’impresa di revisione è organizzata in modo sufficiente per eseguire verifiche
 conformemente alle leggi sui mercati finanziari (art. 9a cpv. 1 lett. b LSR) se:
-
-15
-16
-17
-18
-19
-20
-21
-22
-
 a.
 
 dispone di almeno due auditor responsabili abilitati per l’ambito di vigilanza
@@ -345,24 +405,7 @@ c.
 a prescindere dalla sua forma giuridica, rispetta le disposizioni riguardanti
 la documentazione e la conservazione dei documenti secondo l’articolo 730c CO.
 
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-RS 952.0
-RS 954.1
-RS 211.423.4
-RS 961.01
-RS 951.31
-RS 955.0
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-
-5
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del CO
-
-Art. 11c23
+Art. 11c25
 
 Incompatibilità con l’esercizio di un’attività che sottostà all’obbligo
 di autorizzazione conformemente alle leggi sui mercati finanziari
@@ -371,6 +414,14 @@ L’attività che sottostà all’obbligo di autorizzazione conformemente alle l
 mercati finanziari (art. 9a cpv. 1 lett. c LSR) non è compatibile con l’abilitazione
 quale società di audit per eseguire verifiche ai sensi dell’articolo 2 lettera a numero 2
 LSR se esercitata dalle seguenti persone:
+
+22
+23
+24
+25
+
+6
+
 a.
 
 le società poste sotto una direzione unica con la società di audit;
@@ -381,7 +432,18 @@ le persone fisiche che partecipano in modo diretto o indiretto a una società di
 cui alla lettera a almeno con il 10 per cento del capitale o dei diritti di voto o
 che possono influenzare in un altro modo determinante la sua gestione.
 
-Art. 11d24
+RS 951.31
+RS 955.0
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+
+O sui revisori
+
+221.302.3
+
+Art. 11d26
 
 Conoscenze specialistiche ed esperienza professionale per la verifica
 di banche, borse, commercianti di valori mobiliari e centrali
@@ -419,7 +481,7 @@ b.
 
 24 ore di perfezionamento all’anno negli ambiti di vigilanza del presente articolo.
 
-Art. 11e25
+Art. 11e27
 
 Conoscenze specialistiche ed esperienza professionale per la verifica
 di imprese di assicurazione
@@ -427,23 +489,6 @@ di imprese di assicurazione
 1 L’auditor responsabile dispone delle conoscenze specialistiche e dell’esperienza
 
 professionale necessarie per essere abilitato a eseguire verifiche di imprese di assicurazione (art. 11a lett. b) se può dimostrare di soddisfare i seguenti requisiti:
-23
-24
-25
-
-6
-
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-
-221.302.3
-
-O sui revisori
-
 a.
 
 esperienza professionale di otto anni nella prestazione di servizi di revisione
@@ -462,6 +507,10 @@ nell’anno precedente la presentazione della domanda di abilitazione.
 
 specialistiche e dell’esperienza professionale necessarie per eseguire verifiche ai sensi
 del presente articolo se può dimostrare di soddisfare i seguenti requisiti:
+
+26
+27
+
 a.
 
 100 ore di verifica nell’ambito di vigilanza del presente articolo, negli ultimi
@@ -471,7 +520,18 @@ b.
 
 16 ore di perfezionamento all’anno nell’ambito di vigilanza del presente articolo.
 
-Art. 11f26
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+
+7
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
+
+Art. 11f28
 
 Conoscenze specialistiche ed esperienza professionale per la verifica
 di direzioni dei fondi, fondi di investimento, SICAV, società in
@@ -517,19 +577,7 @@ presente articolo.
 3 Le ore svolte presso banche depositarie sono considerate svolte negli ambiti di
 
 vigilanza del presente articolo.
-
-26
-
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-
-7
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del CO
-
-Art. 11g27
+Art. 11g29
 
 Conoscenze specialistiche ed esperienza professionale per la verifica
 degli intermediari finanziari direttamente sottoposti alla FINMA
@@ -539,6 +587,12 @@ degli intermediari finanziari direttamente sottoposti alla FINMA
 professionale necessarie per essere abilitato a eseguire verifiche di intermediari
 finanziari direttamente sottoposti alla FINMA (art. 11a lett. d) se può dimostrare di
 soddisfare i seguenti requisiti:
+
+28
+29
+
+8
+
 a.
 
 esperienza professionale di cinque anni nella prestazione di servizi di revisione (art. 2 lett. a LSR), acquisita in Svizzera o in maniera equivalente
@@ -552,6 +606,14 @@ c.
 
 quattro ore di perfezionamento nell’ambito di vigilanza del presente articolo,
 nell’anno precedente la presentazione della domanda di abilitazione.
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+
+221.302.3
+
+O sui revisori
 
 2 Dopo l’abilitazione, l’auditor responsabile continua a disporre delle conoscenze
 
@@ -567,7 +629,7 @@ b.
 quattro ore di perfezionamento all’anno nell’ambito di vigilanza del presente
 articolo.
 
-Art. 11h28
+Art. 11h30
 
 Perfezionamento
 
@@ -578,7 +640,7 @@ almeno i seguenti criteri:
 a.
 
 il perfezionamento comprende gli ambiti di verifica definiti per ogni ambito di
-vigilanza ai sensi dell’articolo 3 dell’ordinanza del 5 novembre 201429 sugli
+vigilanza ai sensi dell’articolo 3 dell’ordinanza del 5 novembre 201431 sugli
 audit dei mercati finanziari (OA-FINMA);
 
 b.
@@ -595,23 +657,7 @@ specialistiche sono considerate computando il doppio della durata della relazion
 della lezione.
 3 Lo studio autodidattico non è considerato perfezionamento.
 
-27
-28
-29
-
-8
-
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-RS 956.161
-
-221.302.3
-
-O sui revisori
-
-Art. 11i30
+Art. 11i32
 
 Condizioni agevolate per l’abilitazione alla verifica degli
 intermediari finanziari direttamente sottoposti alla FINMA
@@ -627,7 +673,7 @@ quale revisore;
 
 b.
 
-la loro copertura assicurativa in caso di danni patrimonali ammonta almeno a
+la loro copertura assicurativa in caso di danni patrimoniali ammonta almeno a
 250 000 franchi;
 
 c.
@@ -640,18 +686,32 @@ persone fisiche sono abilitate quali auditor responsabili alla verifica degli
 intermediari finanziari direttamente sottoposti alla FINMA (art. 11a lett. d) se:
 a.
 
+30
+31
+32
+
 in luogo di un’abilitazione quale perito revisore dispongono di un’abilitazione
 quale revisore;
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+RS 956.161
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
 
+9
+
+221.302.3
 b.
+
+Disposizioni di complemento e d’applicazione del CO
 
 soddisfano le altre condizioni richieste per l’abilitazione degli auditor
 responsabili.
 
-Art. 11j31
+Art. 11j33
 
 Abilitazione alla verifica degli intermediari finanziari affiliati
-a un organismo di autodisciplina ai sensi della LRD32
+a un organismo di autodisciplina ai sensi della LRD34
 
 1 Ai fini della dimostrazione richiesta all’articolo 11g capoverso 1 lettere a e b nonché
 2 lettera a, gli auditor responsabili che controllano esclusivamente intermediari
@@ -659,9 +719,9 @@ finanziari affiliati a un organismo di autodisciplina possono computare l’espe
 professionale e le ore di verifica presso tali intermediari finanziari.
 2 Le ore di perfezionamento devono riguardare l’ambito della LRD.
 
-Art. 11k33
+Art. 11k35
 
-Abilitazione alla verifica di avvocati e notai ai sensi della LRD34
+Abilitazione alla verifica di avvocati e notai ai sensi della LRD36
 
 1 Un
 
@@ -673,33 +733,11 @@ soddisfa le condizioni di cui agli articoli 11g e 11j.
 
 possono svolgere i controlli a titolo indipendente, in deroga all’articolo 8 capoverso 1,
 senza essere iscritte nel registro di commercio quale impresa individuale abilitata.
-
-30
-31
-32
-33
-34
-
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-RS 955.0
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-RS 955.0
-
-9
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del CO
-
 3 Le persone abilitate alla verifica di avvocati e notai ai sensi della LRD sono consi-
 
 derate indipendenti dal membro oggetto della verifica se osservano le prescrizioni di
 cui agli articoli 11 LSR e 728 CO.
-Art. 11l35
+Art. 11l37
 
 Indipendenza nella verifica ai sensi delle leggi sui mercati finanziari
 
@@ -718,55 +756,42 @@ l’autorità di sorveglianza ha emanato una decisione di abilitazione.
 statale e di perito revisore comprende anche l’abilitazione a fornire servizi di revisione per i quali il diritto federale prevede requisiti specialistici meno severi.
 2bis L’abilitazione di un’impresa di revisione o di un auditor responsabile rilasciata per
 un determinato ambito di vigilanza non autorizza allo svolgimento di una verifica ai
-sensi dell’articolo 24 capoverso 1 lettera a della legge del 22 giugno 200736 sulla
-vigilanza dei mercati finanziari in un altro ambito di vigilanza.37
-2ter L’abilitazione rilasciata per la verifica in un ambito di vigilanza ai sensi dell’arti-
-
-colo 11a lettere a–c autorizza anche alla verifica dell’osservanza delle disposizioni
-della LRD38 nell’ambito di vigilanza interessato.39
-3 Prima della decisione di abilitazione non è permesso utilizzare denominazioni quali
-«revisore abilitato», «perito revisore abilitato», «auditor responsabile abilitato»,
-«impresa di revisione abilitata», «impresa di revisione sotto sorveglianza statale» o
-«società di audit abilitata».40
-
-Art. 13
-
-Obbligo di notificazione
-
-1 ...41
-2 Le imprese di revisione che sottostanno a un’autorità estera di sorveglianza dei
-
-revisori riconosciuta devono annunciare immediatamente all’autorità svizzera di
-
+33
+34
 35
 36
 37
-38
-39
-40
-41
 
 10
 
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-RS 956.1
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
 dal 1° gen. 2015 (RU 2014 4295).
 RS 955.0
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
 dal 1° gen. 2015 (RU 2014 4295).
-Nuovo testo giusta il n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari,
-vigore dal 1° gen. 2015 (RU 2014 4295).
-Abrogato dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2015 (RU 2014 4295).
+RS 955.0
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
 
 221.302.3
 
 O sui revisori
 
-sorveglianza la revoca a tempo determinato o indeterminato della loro abilitazione
-estera.
+sensi dell’articolo 24 capoverso 1 lettera a della legge del 22 giugno 200738 sulla
+vigilanza dei mercati finanziari in un altro ambito di vigilanza.39
+2ter L’abilitazione rilasciata per la verifica in un ambito di vigilanza ai sensi dell’arti-
+
+colo 11a lettere a–c autorizza anche alla verifica dell’osservanza delle disposizioni
+della LRD40 nell’ambito di vigilanza interessato.41
+3 Prima della decisione di abilitazione non è permesso utilizzare denominazioni quali
+«revisore abilitato», «perito revisore abilitato», «auditor responsabile abilitato»,
+«impresa di revisione abilitata», «impresa di revisione sotto sorveglianza statale» o
+«società di audit abilitata».42
+
+Art. 13
+1 ...43
+2 ...44
+
 Art. 14
 
 Obbligo di cooperazione
@@ -779,13 +804,38 @@ Art. 15
 
 Comunicazione in caso di revoca dell’abilitazione
 
-Se l’autorità di sorveglianza revoca a tempo determinato o indeterminato
-l’abilitazione a una persona fisica o a un’impresa di revisione, ne informa gli uffici
-competenti del registro di commercio e, se del caso, la borsa e le autorità di sorveglianza che, secondo l’iscrizione nel registro di commercio, hanno concesso
-un’abilitazione fondata su una legge speciale.
+Se l’autorità di sorveglianza revoca a tempo determinato o indeterminato l’abilitazione a una persona fisica o a un’impresa di revisione, ne informa gli uffici competenti del registro di commercio e, se del caso, la borsa e le autorità di sorveglianza
+che, secondo l’iscrizione nel registro di commercio, hanno concesso un’abilitazione
+fondata su una legge speciale.
+
+38
+39
+40
+41
+42
+43
+44
+
+RS 956.1
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+RS 955.0
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+Nuovo testo giusta il n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in
+vigore dal 1° gen. 2015 (RU 2014 4295).
+Abrogato dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2015 (RU 2014 4295).
+Abrogato dal n. I dell’O del 1° lug. 2015, con effetto dal 1° ott. 2015 (RU 2015 2439).
+
+11
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
 
 Sezione 2: Registro dei revisori
-Art. 1642
+Art. 1645
 Art. 17
 
 Esigenze relative al registro
@@ -801,12 +851,10 @@ Art. 18
 Pubblicità
 
 1 Le iscrizioni nel registro sono pubbliche e accessibili gratuitamente in Internet.
-2 Su
+2 Su richiesta, l’autorità di sorveglianza attesta per scritto che una persona o un’im-
 
-richiesta, l’autorità di sorveglianza attesta per scritto che una persona o
-un’impresa sono state abilitate e iscritte nel registro. Per tale attestato l’autorità
-riscuote un emolumento di 50 franchi.
-
+presa sono state abilitate e iscritte nel registro. Per tale attestato l’autorità riscuote un
+emolumento di 50 franchi.
 3 La domanda di abilitazione, la corrispondenza relativa a un’abilitazione, la docu-
 
 mentazione prodotta e la decisione di abilitazione non sono pubbliche.
@@ -815,9 +863,6 @@ Art. 19
 Persone fisiche
 
 L’iscrizione concernente una persona fisica contiene i dati seguenti:
-
-42
-
 a.
 
 numero di registrazione personale;
@@ -825,15 +870,6 @@ numero di registrazione personale;
 b.
 
 cognome e nome;
-
-Abrogato dal n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5363).
-
-11
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del CO
 
 c.
 
@@ -851,7 +887,7 @@ f.
 
 l’eventuale menzione di un’abilitazione provvisoria;
 
-g.43 se del caso le funzioni della persona, la ditta o il nome secondo il registro di
+g.46 se del caso le funzioni della persona, la ditta o il nome secondo il registro di
 commercio, indirizzo e numero d’identificazione delle imprese attribuito
 all’impresa di revisione:
 1. di cui la persona è titolare o socio,
@@ -860,8 +896,21 @@ organo di gestione la persona siede,
 3. di cui la persona è dipendente, o
 4. a cui la persona è legata in forma analoga al numero 3.
 h.
+45
+46
+
+12
 
 l’eventuale menzione dell’appartenenza a un’associazione professionale;
+
+Abrogato dal n. 5 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+
+221.302.3
+
+O sui revisori
 
 i.
 
@@ -872,16 +921,13 @@ Art. 20
 Imprese di revisione
 
 L’iscrizione concernente un’impresa di revisione contiene i dati seguenti:
-a.44 numero d’identificazione delle imprese;
+a.47 numero d’identificazione delle imprese;
 b.
 
 ditta o nome e forma giuridica secondo iscrizione nel registro di commercio;
 
-c.45
-
-indirizzo e sede e, per quanto concerne le succursali di imprese di revisione
+c.48 indirizzo e sede e, per quanto concerne le succursali di imprese di revisione
 con sede all’estero, l’indicazione della sede principale;
-
 d.
 
 data dell’abilitazione;
@@ -894,51 +940,22 @@ f.
 
 l’eventuale menzione di un’abilitazione provvisoria;
 
-fbis.46 la normativa tecnica per l’esercizio del sistema interno di assicurazione della
+fbis.49 la normativa tecnica per l’esercizio del sistema interno di assicurazione della
 qualità o l’indicazione che non vi è un tale sistema (art. 49 cpv. 2);
-fter.47 il genere di assicurazione esterna della qualità o l’indicazione che non vi è
+fter.50 il genere di assicurazione esterna della qualità o l’indicazione che non vi è
 assicurazione esterna della qualità;
-g.48 numero d’identificazione delle imprese, indirizzo e sede di tutte le succursali
+g.51 numero d’identificazione delle imprese, indirizzo e sede di tutte le succursali
 in Svizzera iscritte nel registro di commercio;
-43
-44
-45
-46
-47
-48
-
-12
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
-Nuovo testo giusta il n. 2 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
-imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
-Introdotta dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
-Introdotta dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
-
-221.302.3
-
-O sui revisori
-
-gbis.49 se del caso indicazioni per garantire la tracciabilità delle iscrizioni, in particolare in caso di ristrutturazioni;
+gbis.52 se del caso indicazioni per garantire la tracciabilità delle iscrizioni, in particolare in caso di ristrutturazioni;
 h.
 
 l’eventuale menzione dell’appartenenza a un’associazione professionale;
 
 i.
 
-eventuali abilitazioni fondate su leggi speciali nell’ambito del sistema svizzero dei controlli, compresi il nome e l’indirizzo dell’autorità di abilitazione;
+eventuali abilitazioni fondate su leggi speciali nell’ambito del sistema svizzero dei controlli, compresi il nome e l’indirizzo dell’autorità di abilitazione.
 
-j.
-
-nome e indirizzo dell’autorità di sorveglianza estera e del numero estero di
-abilitazione e di registrazione, se l’impresa sottostà a un’autorità estera di
-sorveglianza riconosciuta.
-
+j.53 ...
 Art. 21
 
 Abilitazioni fondate su leggi speciali
@@ -948,17 +965,42 @@ Abilitazioni fondate su leggi speciali
 autorità di sorveglianza istituite da una legge speciale si basano sulle abilitazioni
 concesse dall’autorità di sorveglianza. Se l’autorità di sorveglianza revoca
 un’abilitazione, anche le autorità di sorveglianza istituite da una legge speciale revocano l’abilitazione speciale da loro concessa.
+47
+48
+49
+50
+51
+52
+53
+
+Nuovo testo giusta il n. 2 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Introdotta dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+Introdotta dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Introdotta dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+Abrogata dal n. I dell’O del 1° lug. 2015, con effetto dal 1° ott. 2015 (RU 2015 2439).
+
+13
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
+
 2 Le autorità di sorveglianza istituite da una legge speciale iscrivono, modificano e
 
 cancellano direttamente online nel registro dell’autorità di sorveglianza l’abilitazione
 concessa secondo una legge speciale a persone e imprese. L’autorità di sorveglianza
-regola i dettagli dell’accesso al registro in un’ordinanza.50
-3 …51
+regola i dettagli dell’accesso al registro in un’ordinanza.54
+3 …55
 4 Le autorità di sorveglianza istituite da una legge speciale e l’autorità di sorveglianza
 si comunicano reciprocamente la revoca a tempo determinato o indeterminato e ogni
 altra modifica di un’abilitazione.
 
-Art. 21a52
+Art. 21a56
 
 Trasferimento dell’abilitazione
 
@@ -982,24 +1024,6 @@ Art. 22
 Cancellazione dell’iscrizione
 
 L’autorità di sorveglianza cancella dal registro l’iscrizione di un’abilitazione se:
-
-49
-50
-51
-52
-
-Introdotta dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
-Abrogato dal n. I dell’O del 14 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6071).
-Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
-
-13
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del CO
-
 a.
 
 la persona abilitata è deceduta;
@@ -1017,8 +1041,8 @@ d.
 
 la persona o l’impresa abilitata ne fa richiesta;
 
-e.53 la durata di validità dell’abilitazione dell’impresa di revisione è scaduta.
-Art. 22a54
+e.57 la durata di validità dell’abilitazione dell’impresa di revisione è scaduta.
+Art. 22a58
 
 Rettifica del registro
 
@@ -1030,6 +1054,26 @@ fatti o alla situazione giuridica e se le persone o le imprese di revisione con 
 comunicazione (art. 15 cpv. 3 LSR) non hanno eseguito esse stesse la rettifica o la
 relativa comunicazione.
 
+54
+55
+56
+57
+58
+
+14
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Abrogato dal n. I dell’O del 14 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6071).
+Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+Introdotta dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+
+221.302.3
+
+O sui revisori
+
 2 A tal scopo, essa invita le persone o le imprese di revisione tenute a eseguire la
 
 rettifica del registro a provvedervi entro 30 giorni o a dimostrare che non occorre
@@ -1040,7 +1084,7 @@ federale.
 4 Se le persone o le imprese di revisione tenute a eseguire la rettifica del registro non
 
 vi provvedono, l’autorità di sorveglianza prende una decisione che ordina la rettifica.
-Art. 2355
+Art. 2359
 
 Conservazione e archiviazione degli atti
 
@@ -1064,23 +1108,6 @@ Art. 24
 Conservazione elettronica
 
 1 L’autorità di sorveglianza può riprodurre e conservare gli atti in forma elettronica.
-
-53
-54
-55
-
-14
-
-Introdotta dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
-
-221.302.3
-
-O sui revisori
-
 2 Gli atti in forma cartacea riprodotti e conservati elettronicamente possono essere
 
 distrutti. Gli originali sono rispediti al mittente.
@@ -1092,6 +1119,9 @@ e sicurezza dei dati
 1 I sistemi elettronici impiegati per il registro e per la conservazione degli atti devono
 
 soddisfare le condizioni seguenti:
+
+59
+
 a.
 
 l’entità e la qualità dei dati rilevati devono essere mantenute intatte a lungo
@@ -1110,6 +1140,15 @@ lo stato attuale della tecnica;
 d.
 
 deve essere allestita una documentazione relativa al programma e al formato.
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+
+15
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
 
 2 L’autorità di sorveglianza disciplina in un’ordinanza l’autorizzazione ad accedere ai
 
@@ -1163,15 +1202,9 @@ Al fine di applicare le disposizioni del CO, della LSR e delle rispettive norme 
 esecuzione, l’autorità di sorveglianza può collaborare e scambiare dati con le autorità
 del registro di commercio.
 
-15
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del CO
-
 Sezione 3:
 Controllo delle imprese di revisione sotto sorveglianza statale
-Art. 2856
+Art. 2860
 Art. 29
 
 Capi revisori
@@ -1183,11 +1216,22 @@ responsabile (capo revisore) per ogni servizio di revisione fornito.
 
 impartire istruzioni e che conoscono la loro organizzazione, le loro procedure e la loro
 strategia.
+60
+
+16
+
+Abrogato dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2015 (RU 2014 4295).
+
+221.302.3
+
+O sui revisori
+
 3 Il capo revisore firma il rapporto di revisione o l’attestato di prova.
 4 L’impresa di revisione annuncia immediatamente all’autorità di sorveglianza ogni
 
 sostituzione di un capo revisore, indicandone i motivi.
-Art. 3057
+Art. 3061
 
 Rapporto
 
@@ -1217,22 +1261,7 @@ imprese di revisione sotto sorveglianza statale.
 3 Può effettuare i controlli in comune con autorità di sorveglianza istituite da una
 
 legge speciale.
-
-56
-57
-
-16
-
-Abrogato dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2015 (RU 2014 4295).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
-
-221.302.3
-
-O sui revisori
-
-Art. 3358
+Art. 3362
 
 Controllo di imprese di revisione che si sono sottoposte
 spontaneamente a sorveglianza
@@ -1247,8 +1276,22 @@ numero 1 LSR.
 sui mercati finanziari non possono sottoporsi spontaneamente alla sorveglianza statale
 a partire dal momento in cui soddisfano i requisiti di cui all’articolo 11b lettera b.
 
+61
+62
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Nuovo testo giusta il n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in
+vigore dal 1° gen. 2015 (RU 2014 4295).
+
+17
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
+
 Sezione 4: Autorità di sorveglianza
-Art. 3459
+Art. 3463
 
 Riconoscimento di regolamenti di esame
 
@@ -1279,7 +1322,7 @@ Conflitti d’interesse
 1 Il direttore e il personale dell’autorità di sorveglianza devono essere indipendenti dal
 
 ramo professionale della revisione.
-2 ...60
+2 ...64
 
 Art. 36
 
@@ -1289,24 +1332,6 @@ Organo paritetico dell’istituto di previdenza
 
 l’organizzazione dell’organo paritetico dell’istituto di previdenza dell’autorità di
 sorveglianza. In caso di organi paritetici comuni, i datori di lavoro emanano regolamentazioni in comune.
-
-58
-59
-60
-
-Nuovo testo giusta il n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari,
-vigore dal 1° gen. 2015 (RU 2014 4295).
-Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
-(RU 2010 5171).
-Abrogato dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2015 (RU 2014 4295).
-
-17
-
-221.302.3
-
-Disposizioni di complemento e d’applicazione del CO
-
 2 Possono essere scelte come membri dell’organo paritetico soltanto persone com-
 
 petenti e adatte a svolgere funzioni direttive. Nel limite del possibile, i sessi come
@@ -1323,11 +1348,26 @@ Principio
 1 L’autorità di sorveglianza riscuote emolumenti per le sue decisioni, controlli e
 
 prestazioni.
+
+63
+64
+
+18
+
+Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
+(RU 2010 5171).
+Abrogato dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2015 (RU 2014 4295).
+
+221.302.3
+
+O sui revisori
+
 2 Nella misura in cui la presente ordinanza non prevede una regolamentazione parti-
 
 colare, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
-200461 sugli emolumenti.
-Art. 3862
+200465 sugli emolumenti.
+Art. 3866
 
 Abilitazione
 
@@ -1349,7 +1389,7 @@ d.
 
 il trasferimento dell’abilitazione (art. 21a).
 
-2 Per ogni abilitazione, l’emolumento ammonta a:63
+2 Per ogni abilitazione, l’emolumento ammonta a:67
 
 a.
 
@@ -1362,7 +1402,7 @@ b.
 3 L’emolumento per la prima abilitazione di un’impresa individuale in cui soltanto il
 
 titolare fornisce servizi di revisione è considerato pagato con l’emolumento per
-l’abilitazione del titolare. In caso di rinnovo della loro abilitazione. è riscosso dalle
+l’abilitazione del titolare. In caso di rinnovo della loro abilitazione, è riscosso dalle
 imprese individuali l’emolumento per l’abilitazione di una persona fisica.
 4 In caso di oneri straordinari, viene riscosso un emolumento doppio. Le spese
 
@@ -1371,29 +1411,13 @@ vengono contabilizzate separatamente.
 
 funzione del tempo impiegato. La tariffa oraria ammonta a 250 franchi. L’emolumento ammonta al minimo a 5000 franchi. Anche le imprese che si sottopongono
 volontariamente alla sorveglianza sono soggette al pagamento dell’emolumento.
-61
-62
-63
-
-18
-
-RS 172.041.1
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
-Nuovo testo giusta il n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari,
-vigore dal 1° gen. 2015 (RU 2014 4295).
-
-221.302.3
-
-O sui revisori
-
 6 Se un’impresa di revisione sotto sorveglianza statale presenta contemporaneamente
 più domande di abilitazione, gli emolumenti sono riscossi in funzione del dispendio
-effettivo.64
+effettivo.68
 7 Se un’impresa di revisione sotto sorveglianza statale controlla unicamente inter-
 
 mediari finanziari direttamente sottoposti alla FINMA (art. 11a lett. d), l’emolumento
-ammonta a 1500 franchi.65
+ammonta a 1500 franchi.69
 Art. 39
 
 Controllo di imprese di revisione sotto sorveglianza statale
@@ -1401,6 +1425,28 @@ Controllo di imprese di revisione sotto sorveglianza statale
 1 Per il controllo di imprese sotto sorveglianza statale è riscosso un emolumento in
 
 funzione del tempo impiegato.
+65
+66
+67
+68
+69
+
+RS 172.041.1
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Nuovo testo giusta il n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in
+vigore dal 1° gen. 2015 (RU 2014 4295).
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+
+19
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
+
 2 La tariffa giornaliera per il personale dell’autorità di sorveglianza ammonta, a
 
 seconda delle conoscenze richieste, a un importo compreso tra 1000 e 2500 franchi
@@ -1413,7 +1459,7 @@ Altre decisioni e servizi
 1 Per altre decisioni e servizi è riscosso un emolumento in funzione del tempo
 
 impiegato. La tariffa è di 250 franchi all’ora.
-2 …66
+2 …70
 
 Art. 41
 
@@ -1433,28 +1479,10 @@ singola impresa di revisione e la somma di tutti gli onorari contabilizzati dall
 di revisione sotto sorveglianza statale. Essa ammonta almeno a 10 000 franchi.
 2bis La tassa di sorveglianza per le imprese di revisione sotto sorveglianza statale che
 controllano unicamente intermediari finanziari direttamente sottoposti alla FINMA
-(art. 11a lett. d) ammonta almeno a 2500 franchi.67
+(art. 11a lett. d) ammonta almeno a 2500 franchi.71
 3 Sono determinanti gli onorari ai sensi dell’articolo 11 capoverso 3.
 
-64
-65
-66
-67
-
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-Abrogato dal n. I dell’O del 14 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6071).
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-
-19
-
-221.302.3
 Art. 43
-
-Disposizioni di complemento e d’applicazione del CO
 
 Durata dell’obbligo di pagare la tassa
 
@@ -1475,27 +1503,37 @@ conteggio finale vengono riportate sull’acconto dell’anno successivo.
 
 impugnabile.
 
+70
+71
+
+20
+
+Abrogato dal n. I dell’O del 14 nov. 2012, con effetto dal 1° dic. 2012 (RU 2012 6071).
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+
+221.302.3
+
+O sui revisori
+
 Sezione 6: Contravvenzioni
 Art. 45
-1 È punito con una multa fino a 100 000 franchi chiunque intenzionalmente:68
+1 È punito con una multa fino a 100 000 franchi chiunque intenzionalmente:72
 
 a.
 
 fornisce informazioni false nella domanda di abilitazione;
 
-b.69
-
-utilizza designazioni quali «revisore abilitato», «perito revisore abilitato»,
+b.73 utilizza designazioni quali «revisore abilitato», «perito revisore abilitato»,
 «auditor responsabile abilitato», «impresa di revisione abilitata», «impresa di
 revisione sotto sorveglianza statale» o «società di audit abilitata» (art. 12
 cpv. 3) senza disporre della relativa abilitazione;
-
 c.
 
 viola l’obbligo di notificazione previsto all’articolo 13 o, nonostante previo
 avvertimento, viola l’obbligo di cooperazione previsto all’articolo 14.
 
-2 Se l’autore ha agito per negligenza, la pena è la multa fino a 50 000 franchi.70
+2 Se l’autore ha agito per negligenza, la pena è la multa fino a 50 000 franchi.74
 
 Sezione 7: Disposizioni transitorie e finali
 Art. 46
@@ -1503,23 +1541,6 @@ Art. 46
 Abrogazione e modifica del diritto vigente
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
-
-68
-69
-70
-
-20
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
-
-221.302.3
-
-O sui revisori
-
 Art. 47
 
 Abilitazione provvisoria
@@ -1542,6 +1563,23 @@ sorveglianza statale.
 5 L’autorità di sorveglianza impartisce alle persone e imprese con abilitazione provvisoria un termine ragionevole entro cui trasmettere la documentazione relativa alla
 domanda. Nel contempo commina la revoca dell’abilitazione provvisoria nel caso in
 cui la documentazione non fosse prodotta entro il termine impartito. Per motivi gravi e
+
+72
+73
+74
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+Introdotto dal n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+
+21
+
+221.302.3
+
+Disposizioni di complemento e d’applicazione del CO
+
 su richiesta scritta, l’autorità di sorveglianza può prolungare il termine in misura
 adeguata.
 6 Se il termine di cui al capoverso 5 non è rispettato, l’autorità di sorveglianza revoca
@@ -1570,13 +1608,7 @@ un esame per dimostrare di possedere le conoscenze necessarie del diritto svizze
 nei tre anni prima della presentazione della domanda, hanno lavorato principalmente
 per un’impresa di revisione con sede in Svizzera e hanno prevalentemente fornito
 servizi di revisione sulla base del diritto svizzero.
-
-21
-
-221.302.3
-Art. 4971
-
-Disposizioni di complemento e d’applicazione del CO
+Art. 4975
 
 Sistema di assicurazione della qualità
 
@@ -1598,10 +1630,22 @@ anteriore
 1 Le persone fisiche possono essere abilitate in qualità di periti revisori o di revisori in
 
 applicazione dell’articolo 43 capoverso 6 LSR, se dimostrano che:
+
+75
+
+22
+
+Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
+(RU 2012 6071).
+
+221.302.3
+
+O sui revisori
+
 a.
 
 entro il 1° luglio 1992 hanno potuto seguire una delle formazioni e la relativa
-pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199272
+pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199276
 sui requisiti professionali dei revisori particolarmente qualificati;
 
 b.
@@ -1617,76 +1661,255 @@ Art. 51
 Obbligo di rotazione
 
 Il termine di sette anni per la rotazione dei capi revisori (art. 730a cpv. 2 CO) decorre
-dall’entrata in vigore della modifica del 16 dicembre 200573 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
+dall’entrata in vigore della modifica del 16 dicembre 200577 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
 annuali al massimo.
-Art. 51a74
+Art. 51a78
 
 Disposizione transitoria della modifica del 5 novembre 2014
 
 1 Le società di audit che controllano esclusivamente intermediari finanziari affiliati a
 
-un organismo di autodisciplina ai sensi della LRD75 (art. 11a cpv. 2) devono soddisfare le condizioni di abilitazione di cui all’articolo 11b lettera a entro due anni
+un organismo di autodisciplina ai sensi della LRD79 (art. 11a cpv. 2) devono soddisfare le condizioni di abilitazione di cui all’articolo 11b lettera a entro due anni
 dall’entrata in vigore della presente modifica.
 2 Gli auditor responsabili che alla data dell’entrata in vigore della presente modifica
 
-dispongono di un’abilitazione rilasciata dalla FINMA oppure operano per un organismo di autodisciplina ai sensi della LRD devono soddisfare le condizioni riguar71
-72
-73
-74
-75
-
-22
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
-[RU 1992 1210]
-RU 2007 4751
-Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, vigore
-dal 1° gen. 2015 (RU 2014 4295).
-RS 955.0
-
-221.302.3
-
-O sui revisori
-
-danti le ore di verifica negli ambiti di vigilanza degli articoli 11d capoverso 2 lettera a, 11e capoverso 2 lettera a, 11f capoverso 2 lettera a, 11g capoverso 2 lettera a e
+dispongono di un’abilitazione rilasciata dalla FINMA oppure operano per un organismo di autodisciplina ai sensi della LRD devono soddisfare le condizioni riguardanti le ore di verifica negli ambiti di vigilanza degli articoli 11d capoverso 2 lettera a, 11e capoverso 2 lettera a, 11f capoverso 2 lettera a, 11g capoverso 2 lettera a e
 11j entro due anni dall’entrata in vigore della presente modifica.
 3 Le domande di abilitazione delle società di audit e degli auditor responsabili che al
 
 momento dell’entrata in vigore della presente modifica non sono ancora state oggetto
 di una decisione della FINMA sono giudicate dall’autorità di sorveglianza secondo il
 nuovo diritto.
+Art. 51b80
+
+Disposizione transitoria della modifica del 1° luglio 2015
+
+Le imprese di revisione che forniscono servizi di revisione a società di cui
+all’articolo 8 capoverso 1 lettera a LSR i cui titoli di partecipazione sono quotati in
+una borsa svizzera al momento dell’entrata in vigore della modifica del 1° luglio 2015
+e per le quali l’obbligo d’abilitazione viene a cadere devono annunciarsi all’autorità di
+sorveglianza entro tre mesi dall’entrata in vigore della modifica del 1° luglio 2015.
+
+76
+77
+78
+79
+80
+
+[RU 1992 1210]
+RU 2007 4751
+Introdotto dal n. 1 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore
+dal 1° gen. 2015 (RU 2014 4295).
+RS 955.0
+Introdotto dal n. 1 dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
+
+23
+
+221.302.3
 Art. 52
+
+Disposizioni di complemento e d’applicazione del CO
 
 Entrata in vigore
 
 1 Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° settembre 2007.
-2 Gli articoli 10 capoverso 1, 13 capoverso 2 e 20 lettera j entrano in vigore con-
+2 L’articolo 10 capoverso 1 entra in vigore il 1° ottobre 2015. L’articolo 13 capo-
 
-temporaneamente all’articolo 8 LSR.
+verso 2 e l’articolo 20 lettera j della versione del 22 agosto 200781 non entrano in
+vigore.82
 3 L’articolo 21 entra in vigore il 1° settembre 2009.
 4 I numeri II/7, II/8 e II/9 dell’allegato entrano in vigore il 1° gennaio 2008.
 
-23
+81
+82
+
+24
+
+RU 2007 3989
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
+
+O sui revisori
+
+221.302.3
+Allegato 183
+(art. 46)
+
+Abrogazione e modifica del diritto vigente
+I
+L’ordinanza del 15 giugno 199284 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
+II
+Le seguenti ordinanze sono modificate come segue:
+…85
+
+83
+84
+85
+
+Originario: allegato.
+[RU 1992 1210]
+Le mod. possono essere consultate alla RU 2007 3989.
+
+25
 
 221.302.3
 
 Disposizioni di complemento e d’applicazione del CO
 
-Allegato
-(art. 46)
+Allegato 286
+(art. 10 cpv. 2)
 
-Abrogazione e modifica del diritto vigente
-I
-L’ordinanza del 15 giugno 199276 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
-II
-Le seguenti ordinanze sono modificate come segue:
-…77
+Elenco delle autorità estere di sorveglianza dei revisori
+riconosciute
+Chambre de renvoi et de mise en état (CRME/KVI)
 
-76
-77
+Belgio
 
-24
+Commission for Public Oversight of Statutory Auditors (CPOSA)
 
-[RU 1992 1210]
-Le mod. possono essere consultate alla RU 2007 3989.
+Bulgaria
+
+Danish Business Authority (DBA) incl., Danish Supervisory
+Authority on Audit (DSAA) and Danish Disciplinary Board on
+Auditors (DDBA)
+
+Danimarca
+
+Abschlussprüferaufsichtskommission (APAK)
+
+Germania
+
+Auditing Board of the Central Chamber of Commerce (AB3C)
+
+Finlandia
+
+Haut Conseil du commissariat aux comptes (H3C)
+
+Francia
+
+Financial Reporting Council (FRC)
+
+Gran Bretagna
+
+Irish Auditing & Accounting Supervisory Authority (IAASA)
+
+Irlanda
+
+Public Auditors Oversight Board (PAOB)
+
+Islanda
+
+Commissione Nazionale per le Società e la Borsa (CONSOB)
+
+Italia
+
+Certified Public Accountants and Auditing Oversight Board
+(CPAAOB)
+
+Giappone
+
+Canadian Public Accountability Board (CPAB)
+
+Canada
+
+Croatian Audit Public Oversight Committee
+
+Croazia
+
+Ministry of Finance, Department of Taxes Administration and
+Accounting Policy, Audit Oversight Commission
+
+Lettonia
+
+Financial Market Authority Liechtenstein (FMA)
+
+Liechtenstein
+
+Authority of Audit and Accounting (AAA)
+
+Lituania
+
+Commission de Surveillance du Secteur Financier (CSSF)
+
+Lussemburgo
+
+Ministry of Finance, The Economy & Investment
+
+Malta
+
+Netherlands Authority For the Financial Markets (AFM)
+
+Paesi Bassi
+
+Finanstilsynet
+
+Norvegia
+
+Qualitätskontrollbehörde für Abschlussprüfer und
+Prüfungsgesellschaften (QKB)
+
+Austria
+
+Audit Oversight Commission (AOC)
+
+Polonia
+
+Conselho Nacional de Supervisao de Auditoria (CNSA)
+
+Portogallo
+
+Consiliul Pentru Supravegherea În Interes Public A Profesiei
+Contabile (CSIPPC)
+
+Romania
+
+86
+
+26
+
+Introdotto dal n. II dell’O del 1° lug. 2015, in vigore dal 1° ott. 2015 (RU 2015 2439).
+
+O sui revisori
+
+221.302.3
+
+Supervisory Board of Public Accountants
+
+Svezia
+
+Agency for Public Oversight of Auditing
+
+Slovenia
+
+Úrad pre dohľad nad výkonom auditu (UDVA)
+
+Slovacchia
+
+Instituto de Contabilidad y Auditoria de Cuentas (ICAC)
+
+Spagna
+
+Independent Regulatory Board for Auditors (IRBA)
+
+Sudafrica
+
+Audit Public Oversight Council
+
+Repubblica
+Ceca
+
+Auditors’ Public Oversight Committee
+
+Ungheria
+
+Public Company Accounting Oversight Board (PCAOB)
+
+Stati Uniti
+d’America
+
+27
+
+221.302.3
+
+28
+
+Disposizioni di complemento e d’applicazione del CO
