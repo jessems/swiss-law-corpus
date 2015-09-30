@@ -4,8 +4,8 @@ sr: "0.351.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/211"
 title: "Abkommen vom 26. Oktober 2004 über die Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits zur Bekämpfung von Betrug und sonstigen rechtswidrigen Handlungen, die ihre finanziellen Interessen beeinträchtigen (mit Schlussakte)"
 lang: "de"
-version: "2011-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20110110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20110110-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Abgeschlossen am 26. Oktober 2004
 Von der Bundesversammlung genehmigt am 17. Dezember 20041
 Provisorisch angewendet ab 8. April 20092
 
-(Stand am 10. Januar 2011)
+(Stand am 1. Oktober 2015)
 
 Die Schweizerische Eidgenossenschaft
 einerseits
@@ -107,8 +107,7 @@ in Bezug auf:
 – den Warenverkehr, der gegen zoll- und agrarrechtliche Vorschriften
 verstösst,
 – den Waren- und Dienstleistungsverkehr, der gegen steuerrechtliche
-Vorschriften auf dem Gebiet der Mehrwertsteuer, der besonderen
-Verbrauchssteuern und der Verbrauchssteuern verstösst,
+Vorschriften auf dem Gebiet der Mehrwertsteuer, der besonderen Verbrauchssteuern und der Verbrauchssteuern verstösst,
 
 Schweizerischer Sprachgebrauch: «Geldwäscherei».
 
@@ -1041,13 +1040,15 @@ der Europäischen Gemeinschaft
 andererseits,
 die am 26. Oktober 2004 in Luxemburg zur Unterzeichnung des Abkommens über
 die Zusammenarbeit zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits zur
-Bekämpfung von Betrug und sonstigen rechtswidrigen Handlungen, die ihre finanziellen Interessen beeinträchtigen, zusammengekommen sind, haben die nachstehend aufgeführten, dieser Schlussakte beigefügten gemeinsamen Erklärungen angenommen:
+Bekämpfung von Betrug und sonstigen rechtswidrigen Handlungen, die ihre finanziellen Interessen beeinträchtigen, zusammengekommen sind, haben die nachstehend
+
 21
 
 0.351.926.81
 
 Rechtshilfe
 
+aufgeführten, dieser Schlussakte beigefügten gemeinsamen Erklärungen angenommen:
 1.
 
 Gemeinsame Erklärung über die Geldwäsche10;
@@ -1151,11 +1152,13 @@ Abk. mit der EG
 
 Stand des Ratifikationsprozesses und
 Stand der vorläufigen Anwendung des Abkommens zwischen
-der Schweiz und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
-(Art. 44 Abs. 3), am 10. Januar 201113
+der Schweiz und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten (Art. 44 Abs. 3), am 1. Oktober 201513
 Mitgliedstaat
 
 Ratifikation
+
+Vorläufig angewendet ab:
 
 Belgien
 Bulgarien
@@ -1196,6 +1199,9 @@ Zypern
 15.01.2009
 12.04.2007
 
+28.09.2011
+08.04.2009
+
 13
 
 20.04.2010
@@ -1218,9 +1224,6 @@ Zypern
 27.04.2006
 25.01.2008
 
-Vorläufig angewendet ab:
-
-08.04.2009
 09.04.2009
 08.04.2009
 06.01.2011
@@ -1233,10 +1236,11 @@ Vorläufig angewendet ab:
 08.04.2009
 08.04.2009
 08.04.2009
+22.04.2012
 
 20.04.2009
 
-AS 2011 693
+AS 2015 4067
 
 25
 

@@ -4,8 +4,8 @@ sr: "0.351.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/211"
 title: "Accord de coopération du 26 octobre 2004 entre la Confédération suisse, d'une part, et la Communauté européenne et ses États membres, d'autre part, pour lutter contre la fraude et toute autre activité illégale portant atteinte à leurs intérêts financiers (avec acte final)"
 lang: "fr"
-version: "2011-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20110110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20110110-fr-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20151001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu le 26 octobre 2004
 Approuvé par l’Assemblée fédérale le 17 décembre 20041
 Appliqué provisoirement dès le 8 avril 20092
 
-(Etat le 10 janvier 2011)
+(Etat le 1er octobre 2015)
 
 La Confédération suisse,
 d’une part,
@@ -80,7 +80,9 @@ reconnaissant l’importance de la lutte contre le blanchiment d’argent,
 sont convenus de conclure l’accord suivant:
 
 Titre I
+
 Dispositions générales
+
 Art. 1
 
 Objet
@@ -99,8 +101,7 @@ a)
 2
 
 la prévention, la détection, l’investigation, la poursuite et la répression
-administratives et pénales de la fraude et de toute autre activité illégale portant atteinte aux intérêts financiers respectifs des parties contractantes,
-concernant:
+administratives et pénales de la fraude et de toute autre activité illégale portant atteinte aux intérêts financiers respectifs des parties contractantes, concernant:
 – les échanges de marchandises en violation de la législation douanière et
 agricole,
 – les échanges en violation de la législation fiscale en matière de taxe sur
@@ -111,16 +112,14 @@ des fins autres que celles pour lesquelles ils ont été initialement
 octroyés – provenant du budget des parties contractantes ou des budgets
 gérés par celles-ci ou pour leur compte, telles que les subventions et les
 restitutions,
+– les procédures de passation de contrats attribués par les parties contractantes;
 
 Lutte contre la fraude et toute autre activité illégale portant atteinte
 aux intérêts financiers. Ac. avec la CE
 
-–
 b)
 
 0.351.926.81
-
-les procédures de passation de contrats attribués par les parties contractantes;
 
 la saisie et le recouvrement des montants dus ou indûment perçus résultant
 des activités illégales mentionnées à la let. a).
@@ -164,15 +163,14 @@ Transmission d’informations et d’éléments de preuve
 présent accord, sous quelque forme que ce soit, sont couverts par le secret officiel et
 bénéficient de la protection accordée aux informations analogues par la loi nationale
 de la partie contractante qui les a reçus et par les dispositions correspondantes applicables aux institutions communautaires.
-
+Ces informations et ces éléments de preuve ne peuvent notamment être communiqués à des personnes autres que celles qui, au sein des institutions communautaires,
+des Etats membres ou de la Confédération suisse, sont, par leurs fonctions, appelées
 3
 
 0.351.926.81
 
 Entraide judiciaire
 
-Ces informations et ces éléments de preuve ne peuvent notamment être communiqués à des personnes autres que celles qui, au sein des institutions communautaires,
-des Etats membres ou de la Confédération suisse, sont, par leurs fonctions, appelées
 à en connaître, ni être utilisés par celles-ci à des fins autres que celles tombant sous
 le champ d’application du présent accord.
 2. Les informations et les éléments de preuve obtenus par la partie contractante
@@ -200,9 +198,11 @@ requise ne peut pas se conformer aux impératifs de la confidentialité, elle en
 au préalable l’autorité de la partie contractante requérante.
 
 Titre II
-Assistance administrative
 Chapitre 1
+
+Assistance administrative
 Dispositions générales
+
 Art. 7
 
 Rapport avec d’autres accords
@@ -210,18 +210,22 @@ Rapport avec d’autres accords
 Le présent titre n’affecte ni les dispositions applicables à l’entraide judiciaire en
 matière pénale, ni les obligations plus étendues dans le domaine de l’assistance
 administrative ou les dispositions plus avantageuses d’arrangements bilatéraux ou
+multilatéraux de coopération entre les parties contractantes, notamment le Protocole
+additionnel relatif à l’assistance administrative mutuelle en matière douanière du
+9 juin 19973.
+
+3
 
 4
+
+RS 0.632.401.02
 
 Lutte contre la fraude et toute autre activité illégale portant atteinte
 aux intérêts financiers. Ac. avec la CE
 
-0.351.926.81
-
-multilatéraux de coopération entre les parties contractantes, notamment le Protocole
-additionnel relatif à l’assistance administrative mutuelle en matière douanière du
-9 juin 19973.
 Art. 8
+
+0.351.926.81
 
 Portée
 
@@ -256,9 +260,6 @@ Proportionnalité
 
 L’autorité de la partie contractante requise peut refuser une demande de coopération
 lorsqu’il résulte de manière évidente que:
-
-3
-
 a)
 
 le nombre et la nature des demandes introduites par la partie contractante
@@ -267,23 +268,21 @@ requérante au cours d’une période donnée impose des charges administratives
 b)
 
 l’autorité de la partie contractante requérante n’a pas épuisé les sources habituelles d’information qu’elle aurait pu, selon les circonstances, utiliser pour
-
-RS 0.632.401.02
-
-5
-
-0.351.926.81
-
-Entraide judiciaire
-
 obtenir les informations demandées sans risquer de nuire à l’obtention du
 résultat recherché.
+
 Art. 11
 
 Services centraux
 
 1. Chaque partie contractante désigne le ou les services centraux compétents pour
 traiter les demandes d’assistance administrative au sens du présent titre.
+5
+
+0.351.926.81
+
+Entraide judiciaire
+
 Ces services font appel à toute autorité administrative compétente pour l’exécution
 de l’assistance demandée.
 2. Les services centraux communiquent directement entre eux.
@@ -296,7 +295,9 @@ par. 2, quelles sont les autorités considérées comme services centraux aux fi
 article.
 
 Chapitre 2
+
 Assistance sur demande
+
 Art. 12
 
 Demandes de renseignements
@@ -318,22 +319,22 @@ requise, aux documents et aux renseignements au sens du par. 1 en possession des
 autorités de cette partie contractante qui se réfèrent à des activités illégales précises
 tombant dans le champ d’application du présent accord. Ces agents sont autorisés à
 prendre des copies de ladite documentation.
+Art. 13
+
+Demandes de surveillance
+
+A la demande de l’autorité de la partie contractante requérante, l’autorité de la partie
+contractante requise exerce dans toute la mesure du possible une surveillance concernant les échanges de marchandises en violation de la réglementation visée à
+l’art. 2. Cette surveillance pourra porter sur les personnes soupçonnées de manière
+fondée d’avoir participé ou de participer à la commission de ces activités illégales ou
+
 6
 
 Lutte contre la fraude et toute autre activité illégale portant atteinte
 aux intérêts financiers. Ac. avec la CE
 
-Art. 13
-
 0.351.926.81
 
-Demandes de surveillance
-
-A la demande de l’autorité de la partie contractante requérante, l’autorité de la partie
-contractante requise exerce dans toute la mesure du possible une surveillance
-concernant les échanges de marchandises en violation de la réglementation visée à
-l’art. 2. Cette surveillance pourra porter sur les personnes soupçonnées de manière
-fondée d’avoir participé ou de participer à la commission de ces activités illégales ou
 d’accomplir des actes préparatoires en vue de les commettre, ainsi que sur les lieux,
 les moyens de transport et les marchandises en rapport avec ces activités.
 Art. 14
@@ -359,22 +360,14 @@ Art. 15
 Demandes d’enquêtes
 
 1. Sur demande de la partie contractante requérante, la partie contractante requise
-procède ou fait procéder aux enquêtes utiles concernant des opérations ou des
-conduites qui constituent des activités illégales visées par le présent accord, ou qui
-font naître, auprès de l’autorité de la partie contractante requérante, le soupçon fondé
-que de telles activités illégales ont été commises.
+procède ou fait procéder aux enquêtes utiles concernant des opérations ou des conduites qui constituent des activités illégales visées par le présent accord, ou qui font
+naître, auprès de l’autorité de la partie contractante requérante, le soupçon fondé que
+de telles activités illégales ont été commises.
 2. La partie contractante requise fait recours à tout moyen d’enquête disponible
 dans son ordre juridique dans les conditions dans lesquelles elle pourrait avoir
 recours à ces moyens si elle agissait pour son propre compte ou à la demande d’une
 autre autorité interne, y compris par l’intervention ou avec l’autorisation si nécessaire des autorités judiciaires.
 Cette disposition est sans préjudice du devoir de collaboration des opérateurs économiques en vertu de l’art. 17.
-
-7
-
-0.351.926.81
-
-Entraide judiciaire
-
 L’autorité de la partie contractante requise communique les résultats de ces enquêtes
 à l’autorité de la partie contractante requérante. L’art. 12, par. 2, s’applique mutatis
 mutandis.
@@ -382,7 +375,12 @@ mutandis.
 demande d’assistance, sans qu’une demande complémentaire soit nécessaire. En cas
 de doute, l’autorité de la partie contractante requise prend d’abord contact avec
 l’autorité de la partie contractante requérante.
+7
+
+0.351.926.81
 Art. 16
+
+Entraide judiciaire
 
 Présence d’agents mandatés par l’autorité de la partie contractante
 requérante
@@ -414,17 +412,11 @@ Forme et contenu des demandes d’assistance
 
 1. Les demandes d’assistance sont formulées par écrit. Elles sont accompagnées des
 documents nécessaires pour y répondre.
-En cas d’urgence, les demandes orales sont acceptées, mais elles doivent être
-confirmées par écrit dès que possible.
+En cas d’urgence, les demandes orales sont acceptées, mais elles doivent être confirmées par écrit dès que possible.
+2. Les demandes sont accompagnées des renseignements suivants:
 
 8
 
-Lutte contre la fraude et toute autre activité illégale portant atteinte
-aux intérêts financiers. Ac. avec la CE
-
-0.351.926.81
-
-2. Les demandes sont accompagnées des renseignements suivants:
 a)
 
 l’autorité requérante;
@@ -451,6 +443,11 @@ f)
 un résumé des faits pertinents et des enquêtes déjà effectuées, sauf dans les
 cas prévus à l’art. 14.
 
+Lutte contre la fraude et toute autre activité illégale portant atteinte
+aux intérêts financiers. Ac. avec la CE
+
+0.351.926.81
+
 3. Les demandes sont établies dans une langue officielle de la partie contractante
 requise ou dans une langue acceptable pour cette partie contractante.
 4. Les demandes incorrectes ou incomplètes peuvent être corrigées ou complétées.
@@ -474,26 +471,23 @@ devant les tribunaux, des renseignements recueillis et des documents consultés
 conformément aux dispositions du présent accord.
 
 Chapitre 3
+
 Assistance spontanée
+
 Art. 20
 
 Assistance spontanée
 
 1. Les formes de coopération établies dans le chapitre précédent peuvent avoir lieu
 sans demande préalable d’une autre partie contractante.
-
-9
-
-0.351.926.81
-
-Entraide judiciaire
-
 2. L’autorité de la partie contractante qui transmet les informations peut, conformément au droit interne, assortir de conditions l’utilisation de ces informations par
 l’autorité de la partie contractante destinataire.
 3. Toutes les autorités des parties contractantes sont liées par ces conditions.
 
 Chapitre 4
+
 Formes particulières de coopération
+
 Art. 21
 
 Opérations communes
@@ -502,6 +496,13 @@ Opérations communes
 volume des transactions et les risques qui en résultent du point de vue des taxes et
 subventions en jeu sont susceptibles d’engendrer d’importantes pertes pour le budget
 des parties contractantes, celles-ci peuvent s’entendre pour effectuer des opérations
+
+9
+
+0.351.926.81
+
+Entraide judiciaire
+
 transfrontalières communes en vue de la prévention et de la poursuite des activités
 illégales tombant dans le champ d’application du présent accord.
 2. La coordination et la planification des opérations transfrontalières relèvent de la
@@ -528,9 +529,6 @@ vue de s’accorder un soutien mutuel dans l’exécution de l’assistance admi
 pouvoir autonome d’intervention sur le territoire de la partie contractante d’accueil.
 Ils peuvent, avec l’accord ou à la demande des autorités compétentes des parties
 contractantes:
-
-10
-
 a)
 
 faciliter et accélérer l’échange d’informations;
@@ -542,11 +540,6 @@ prêter assistance pour les enquêtes;
 c)
 
 participer au traitement des demandes d’assistance;
-
-Lutte contre la fraude et toute autre activité illégale portant atteinte
-aux intérêts financiers. Ac. avec la CE
-
-0.351.926.81
 
 d)
 
@@ -562,11 +555,20 @@ entre elles.
 4. Les agents de liaison peuvent représenter les intérêts d’une ou de plusieurs parties
 contractantes.
 
+10
+
+Lutte contre la fraude et toute autre activité illégale portant atteinte
+aux intérêts financiers. Ac. avec la CE
+
 Chapitre 5
+
 Recouvrement
+
 Art. 24
 
 Recouvrement
+
+0.351.926.81
 
 1. A la demande de la partie contractante requérante, la partie contractante requise
 procède au recouvrement des créances tombant dans le champ d’application du
@@ -584,7 +586,9 @@ aux frais administratifs qu’elle a encourus.
 nécessairement des privilèges des créances analogues nées dans la partie contractante requise.
 
 Titre III
+
 Entraide judiciaire
+
 Art. 25
 
 Rapport avec d’autres accords
@@ -592,17 +596,6 @@ Rapport avec d’autres accords
 1. Les dispositions de ce titre visent à compléter la Convention européenne
 d’entraide judiciaire en matière pénale du 20 avril 19594, ainsi que la Convention
 relative au blanchiment, au dépistage, à la saisie et à la confiscation des produits du
-
-4
-
-RS 0.351.1
-
-11
-
-0.351.926.81
-
-Entraide judiciaire
-
 crime du 8 novembre 19905 et doivent faciliter leur application entre les parties
 contractantes.
 2. Les dispositions plus favorables découlant d’accords bilatéraux ou multilatéraux
@@ -614,9 +607,21 @@ Procédures dans lesquelles l’entraide est également accordée
 1. L’entraide judiciaire est également accordée:
 a)
 
+4
+5
+
 dans des procédures pour des faits qui sont punissables selon le droit national d’une des deux parties contractantes ou des deux parties contractantes au
 titre d’infractions aux règlements poursuivies par des autorités administratives dont la décision peut donner lieu à un recours devant une juridiction
 compétente notamment en matière pénale;
+
+RS 0.351.1
+RS 0.311.53
+
+11
+
+0.351.926.81
+
+Entraide judiciaire
 
 b)
 
@@ -648,18 +653,6 @@ pour accorder l’entraide, elle la transmet sans délai à l’autorité compé
 elles contiennent les éléments essentiels pour être satisfaites, sans préjudice de leur
 régularisation postérieure par l’autorité de la partie contractante requérante. L’autorité de la partie contractante requise avertit de ces défauts l’autorité de la partie
 contractante requérante et lui accorde un délai pour la régularisation.
-
-5
-
-12
-
-RS 0.311.53
-
-Lutte contre la fraude et toute autre activité illégale portant atteinte
-aux intérêts financiers. Ac. avec la CE
-
-0.351.926.81
-
 L’autorité de la partie contractante requise transmet sans délai à l’autorité de la
 partie contractante requérante toute autre indication susceptible de permettre à cette
 dernière de compléter sa demande ou de l’élargir à d’autres mesures.
@@ -677,6 +670,14 @@ contractante, dans les procédures pour les activités illégales visées au pr�
 des raisons de considérer, que le destinataire ne connaît qu’une autre langue, les
 documents, ou au moins les passages les plus importants de ceux-ci, doivent être
 accompagnés d’une traduction dans cette autre langue.
+
+12
+
+Lutte contre la fraude et toute autre activité illégale portant atteinte
+aux intérêts financiers. Ac. avec la CE
+
+0.351.926.81
+
 3. L’autorité de la partie contractante expéditrice avertit le destinataire qu’aucune
 mesure de contrainte ou de sanction ne pourra être exécutée directement par celle-ci
 sur le territoire de l’autre partie contractante.
@@ -706,13 +707,6 @@ requérante, les représentants des autorités de cette dernière à assister à
 la demande d’entraide judiciaire. Cette présence n’est pas soumise au consentement
 de la personne concernée par la mesure.
 L’autorisation peut être assortie de conditions.
-
-13
-
-0.351.926.81
-
-Entraide judiciaire
-
 2. Les personnes présentes ont accès aux mêmes locaux et aux mêmes documents
 que les représentants de l’autorité de la partie contractante requise, par leur intermédiaire et pour les seuls besoins de l’exécution de la demande d’entraide judiciaire.
 Elles peuvent en particulier être autorisées à poser ou à proposer des questions et
@@ -729,6 +723,12 @@ Perquisitions et saisies
 1. Les parties contractantes ne subordonnent pas la recevabilité de commissions
 rogatoires aux fins de perquisition et de saisie à des conditions autres que celles
 ci-après:
+13
+
+0.351.926.81
+
+Entraide judiciaire
+
 a)
 
 le fait qui a donné lieu à la commission rogatoire est punissable selon le
@@ -755,9 +755,6 @@ Demande de renseignements bancaires et financiers
 1. Si les conditions de l’art. 31 sont remplies, la partie contractante requise exécute
 les demandes d’entraide concernant l’obtention et la transmission de renseignements
 bancaires et financiers, y compris:
-
-14
-
 a)
 
 l’identification et les informations concernant les comptes bancaires ouverts
@@ -769,11 +766,6 @@ b)
 l’identification et toutes les informations concernant des transactions et des
 opérations bancaires opérées à partir, à destination de ou à travers un ou plusieurs comptes bancaires ou par des personnes déterminées dans une période
 spécifiée.
-
-Lutte contre la fraude et toute autre activité illégale portant atteinte
-aux intérêts financiers. Ac. avec la CE
-
-0.351.926.81
 
 2. Dans la mesure de ce qui est autorisé en vertu de son droit de procédure pénale
 pour des cas internes analogues, la partie contractante requise peut ordonner la
@@ -789,6 +781,14 @@ des mesures sont exécutées à la demande de la partie contractante requérante
 qu’une enquête est en cours, pendant une période limitée à ce qui est nécessaire pour
 ne pas en compromettre le résultat.
 4. L’autorité de la partie contractante dont émane la demande:
+
+14
+
+Lutte contre la fraude et toute autre activité illégale portant atteinte
+aux intérêts financiers. Ac. avec la CE
+
+0.351.926.81
+
 a)
 
 indique les raisons pour lesquelles elle considère que les informations
@@ -823,13 +823,7 @@ respect de son droit national.
 3. Les livraisons surveillées se déroulent conformément aux procédures prévues par
 le droit de la partie contractante requise. Le pouvoir d’agir, la direction et le contrôle
 de l’opération appartiennent aux autorités compétentes de cette dernière.
-
-15
-
-0.351.926.81
 Art. 34
-
-Entraide judiciaire
 
 Remise en vue de confiscation ou restitution
 
@@ -849,6 +843,12 @@ explique les raisons de ces échéances.
 2. Lorsque la demande ne peut pas être exécutée, ou ne peut pas être exécutée
 entièrement, conformément aux exigences de l’autorité de la partie contractante
 requérante, l’autorité de la partie contractante requise en informe sans délai
+15
+
+0.351.926.81
+
+Entraide judiciaire
+
 l’autorité de la partie contractante requérante et indique les conditions dans lesquelles la demande pourrait être exécutée. Les deux autorités peuvent ultérieurement
 s’accorder sur la suite à réserver à la demande, le cas échéant en la subordonnant au
 respect desdites conditions.
@@ -866,9 +866,6 @@ Usage des informations et moyens de preuve
 Les informations et moyens de preuve transmis dans le cadre de la procédure
 d’entraide pourront être utilisés, outre aux fins de la procédure pour laquelle
 l’entraide a été fournie:
-
-16
-
 a)
 
 dans une procédure pénale dans la partie contractante requérante dirigée
@@ -887,25 +884,28 @@ des infractions pour lesquelles l’entraide devrait être accordée et dans les
 procédures pour dommages et intérêts dérivés des faits pour lesquels
 l’entraide avait été accordée.
 
-Lutte contre la fraude et toute autre activité illégale portant atteinte
-aux intérêts financiers. Ac. avec la CE
-
 Art. 37
-
-0.351.926.81
 
 Transmission spontanée
 
 1. Dans les limites de leur droit interne et de leurs compétences, les autorités judiciaires d’une partie contractante peuvent transmettre spontanément des informations
 et des moyens de preuve à une autorité judiciaire d’une autre partie contractante
-lorsqu’elles estiment que ceux-ci pourraient être utiles à l’autorité de la partie
-contractante destinataire pour engager ou mener à bien des enquêtes ou des procédures ou que ces informations et moyens de preuve peuvent conduire ladite autorité à
+lorsqu’elles estiment que ceux-ci pourraient être utiles à l’autorité de la partie contractante destinataire pour engager ou mener à bien des enquêtes ou des procédures
+ou que ces informations et moyens de preuve peuvent conduire ladite autorité à
 présenter une demande d’entraide judiciaire.
 2. L’autorité de la partie contractante qui transmet les informations et moyens de
 preuve peut, conformément à son droit interne, assortir de conditions l’utilisation de
 ces informations et moyens de preuve par l’autorité de la partie contractante destinataire.
 3. Toutes les autorités des parties contractantes sont liées par ces conditions.
+
+16
+
+Lutte contre la fraude et toute autre activité illégale portant atteinte
+aux intérêts financiers. Ac. avec la CE
+
 Art. 38
+
+0.351.926.81
 
 Procédures dans la partie contractante requise
 
@@ -914,7 +914,9 @@ judiciaires pénales internes initiées devant les autorités de la partie contr
 requise.
 
 Titre IV
+
 Dispositions finales
+
 Art. 39
 
 Comité mixte
@@ -936,12 +938,6 @@ Règlement des différends
 1. Chaque partie contractante peut soumettre au comité mixte un différend relatif à
 l’interprétation ou à l’application du présent accord, notamment lorsqu’elle considère qu’une autre partie contractante ne donne pas suite d’une manière répétée aux
 demandes de coopération qui lui sont adressées.
-17
-
-0.351.926.81
-
-Entraide judiciaire
-
 2. Le comité mixte s’efforce de régler le différend dans les meilleurs délais. Tous
 les éléments d’information utiles pour permettre un examen approfondi de la situation en vue de trouver une solution acceptable sont fournis au comité mixte. A cet
 effet, le comité mixte examine toutes les possibilités permettant de maintenir le bon
@@ -954,7 +950,13 @@ Réciprocité
 une demande de coopération dans des cas similaires.
 2. Avant de refuser une demande de coopération sur base de réciprocité le comité
 mixte est informé afin de lui donner l’occasion de se prononcer sur la question.
+
+17
+
+0.351.926.81
 Art. 42
+
+Entraide judiciaire
 
 Révision
 
@@ -987,15 +989,7 @@ Dénonciation
 La Communauté européenne ou la Confédération suisse peut dénoncer le présent
 accord en notifiant sa décision à l’autre partie contractante. La dénonciation prend
 effet six mois après la date de la réception de la notification de dénonciation.
-
-18
-
-Lutte contre la fraude et toute autre activité illégale portant atteinte
-aux intérêts financiers. Ac. avec la CE
-
 Art. 46
-
-0.351.926.81
 
 Application dans le temps
 
@@ -1015,30 +1009,32 @@ entre la Communauté européenne et la Confédération suisse. Il vaudra comme t
 authentique au sens de l’art. 48.
 3. Le présent accord entre en vigueur à l’égard de tout nouvel Etat membre de
 l’Union européenne qui y adhère quatre-vingt-dix jours après la réception de la
+18
+
+Lutte contre la fraude et toute autre activité illégale portant atteinte
+aux intérêts financiers. Ac. avec la CE
+
+0.351.926.81
+
 notification de son instrument d’adhésion, ou à la date d’entrée en vigueur de
 l’accord si celui-ci n’est pas encore entré en vigueur à l’expiration de ladite période
 de quatre-vingt-dix jours.
 4. Lorsque le présent accord n’est pas encore entré en vigueur lors de la notification
-de leur instrument d’adhésion, l’art. 44, par. 3, s’applique aux nouveaux Etats membres adhérants.
+de leur instrument d’adhésion, l’art. 44, par. 3, s’applique aux nouveaux Etats
+membres adhérants.
 Art. 48
 
 Langues
 
-1. Le présent accord est rédigé en double exemplaire en langues allemande, anglaise, danoise, espagnole, estonienne, finnoise, française, grecque, hongroise, italienne,
-lettone, lituanienne, néerlandaise, polonaise, portugaise, slovaque, slovène, suédoise
-et tchèque, chacun de ces textes faisant également foi.
-2. La version maltaise du présent accord sera authentifiée par les parties contractantes sur la base d’un échange de lettres. Elle fera également foi, au même titre que les
-langues visées au par. 1.
+1. Le présent accord est rédigé en double exemplaire en langues allemande, anglaise, danoise, espagnole, estonienne, finnoise, française, grecque, hongroise,
+italienne, lettone, lituanienne, néerlandaise, polonaise, portugaise, slovaque, slovène,
+suédoise et tchèque, chacun de ces textes faisant également foi.
+2. La version maltaise du présent accord sera authentifiée par les parties contractantes sur la base d’un échange de lettres. Elle fera également foi, au même titre que
+les langues visées au par. 1.
 En foi de quoi, les plénipotentiaires soussignés ont apposé leur signature au bas du
 présent accord.
 Fait à Luxembourg, le 26 octobre 2004.
 (Suivent les signatures)
-
-19
-
-0.351.926.81
-
-Entraide judiciaire
 
 Acte final
 
@@ -1046,6 +1042,13 @@ Les plénipotentiaires
 de la Confédération suisse,
 d’une part,
 et
+
+19
+
+0.351.926.81
+
+Entraide judiciaire
+
 du Royaume de Belgique,
 de la République Tchèque,
 du Royaume de Danemark,
@@ -1075,9 +1078,6 @@ de la Communauté européenne,
 d’autre part,
 réunis à Luxembourg, le 26 octobre 2004 pour la signature de l’accord de coopération entre la Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, pour lutter contre la fraude et toute autre activité illégale portant atteinte à leurs intérêts financiers, ont adopté les déclarations communes
 mentionnées ci-après et jointes au présent acte final:
-
-20
-
 1.
 
 Déclaration commune relative au blanchiment;
@@ -1087,17 +1087,24 @@ Déclaration commune relative au blanchiment;
 Déclaration commune concernant la coopération de la Confédération suisse
 à Eurojust et, si possible, au Réseau judiciaire européen.
 
-Lutte contre la fraude et toute autre activité illégale portant atteinte
-aux intérêts financiers. Ac. avec la CE
-
-0.351.926.81
-
 En outre, les plénipotentiaires des Etats membres de l’Union européenne et ceux de
 la Communauté ainsi que les plénipotentiaires de la Confédération suisse ont adopté
 le procès-verbal agréé des négociations qui est annexé au présent acte final. Le
 procès-verbal agréé a force contraignante.
 Fait à Luxembourg, le 26 octobre 2004.
 (Suivent les signatures)
+20
+
+Lutte contre la fraude et toute autre activité illégale portant atteinte
+aux intérêts financiers. Ac. avec la CE
+
+0.351.926.81
+
+21
+
+0.351.926.81
+
+Entraide judiciaire
 
 Déclaration commune
 relative au blanchiment
@@ -1108,8 +1115,8 @@ peuvent être utilisées dans des procédures pour blanchiment, sauf dans des pr
 exclusivement commis en Suisse.
 
 Déclaration commune
-concernant la coopération de la Confédération suisse à Eurojust et,
-si possible, au Réseau judiciaire européen
+concernant la coopération de la Confédération suisse à Eurojust et, si
+possible, au Réseau judiciaire européen
 Les parties contractantes prennent note du souhait de la Confédération suisse de
 pouvoir sonder la possibilité d’une coopération de la Confédération suisse aux
 travaux d’Eurojust et, si possible, du Réseau judiciaire européen.
@@ -1121,15 +1128,8 @@ ses Etats membres, d’autre part, pour lutter contre la fraude et toute
 autre activité illégale portant atteinte à leurs intérêts financiers
 Les parties contractantes sont convenues de ce qui suit:
 Ad art. 2, par. 1, let. a)
-Les termes «fraude et toute autre activité illégale» comprennent aussi la contrebande, la corruption et le blanchiment du produit des activités couvertes par le présent
-accord, sous réserve de l’art. 2, par. 3.
-
-21
-
-0.351.926.81
-
-Entraide judiciaire
-
+Les termes «fraude et toute autre activité illégale» comprennent aussi la contrebande, la corruption et le blanchiment du produit des activités couvertes par le
+présent accord, sous réserve de l’art. 2, par. 3.
 Les termes «échanges de marchandises en violation de la législation douanière et
 agricole» sont entendus indépendamment du passage (départ, destination ou transit)
 ou non de la marchandise par le territoire de l’autre partie contractante.
@@ -1141,6 +1141,14 @@ Ad art. 15, par. 2
 Le terme «moyen d’enquête» comprend les auditions de personnes, les visites et les
 perquisitions dans des locaux et des moyens de transport, la copie de documents, la
 demande de renseignements et la saisie d’objets, de documents et de valeurs.
+
+22
+
+Lutte contre la fraude et toute autre activité illégale portant atteinte
+aux intérêts financiers. Ac. avec la CE
+
+0.351.926.81
+
 Ad art. 16, par. 2, al. 2
 Le présent alinéa inclut notamment que les personnes présentes peuvent être autorisées à poser des questions et proposer des actes d’enquête.
 Ad art. 25, par. 2
@@ -1156,17 +1164,16 @@ La Commission européenne communiquera, au plus tard au moment de la signature
 de l’accord, une liste indicative des territoires auxquels le présent accord trouve
 application.
 
-22
-
-Lutte contre la fraude et toute autre activité illégale portant atteinte
-aux intérêts financiers. Ac. avec la CE
+23
 
 0.351.926.81
 
-Etat des ratifications et
-de l’application provisoire de l’Accord entre
-la Suisse et la Communauté européenne et ses Etats membres
-(art. 44, al. 3), le 10 janvier 20116
+Entraide judiciaire
+
+Etat des ratifications
+et de l’application provisoire de l’Accord entre la Suisse et la
+Communauté européenne et ses Etats membres (art. 44, al. 3),
+le 1er octobre 20156
 Etats membres
 
 Ratification
@@ -1219,6 +1226,11 @@ Slovénie
 
 6
 
+24
+
+RO 2015 4067
+
+28.09.2011
 08.04.2009
 08.04.2009
 
@@ -1250,13 +1262,4 @@ Slovénie
 20.04.2009
 08.04.2009
 08.04.2009
-
-RO 2011 693
-
-23
-
-0.351.926.81
-
-24
-
-Entraide judiciaire
+22.04.2012
