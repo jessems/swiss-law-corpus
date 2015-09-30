@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)"
 short: "OTV"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20130701-fr-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-739-20151001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transport de voyageurs
 745.11
 
 (OTV)
-du 4 novembre 2009 (Etat le 1er juillet 2013)
+du 4 novembre 2009 (Etat le 1er octobre 2015)
 
 Le Conseil fédéral Suisse,
 vu l’art. 63, al. 1, de la loi du 20 mars 2009 sur le transport de voyageurs (LTV)1,
@@ -96,13 +96,14 @@ des personnes morales.
 2 La concession ou l’autorisation fixe les moyens autorisés pour le transport des
 
 voyageurs.
-3 Les concessions et autorisations peuvent être liées à des conditions ou à des char-
+3 Les
 
-ges.
+concessions et autorisations peuvent être liées à des conditions ou à des
+charges.
 
 Chapitre 2
-Concessions et autorisations pour le transport de voyageurs en trafic
-intérieur
+Concessions et autorisations pour le transport de voyageurs
+en trafic intérieur
 Section 1
 Dispositions générales
 Art. 5
@@ -151,9 +152,9 @@ RS 700
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1695).
 
-745.11
+Transport de voyageurs. O
 
-O
+745.11
 
 b.
 
@@ -317,11 +318,11 @@ si la prestation de transport prévue peut être fournie de façon appropriée e
 économique, notamment sans être contraire à des intérêts essentiels de
 l’aménagement du territoire et de la protection de l’environnement;
 
-745.11
-
-O
+Transport de voyageurs. O
 
 b.
+
+745.11
 
 si elle ne crée pas, du point de vue de l’économie nationale, une concurrence
 préjudiciable à l’offre des autres entreprises de transports, notamment:
@@ -421,10 +422,8 @@ si une mise au concours a prévu une durée de concession plus brève.
 3 Elle peut être octroyée pour une plus longue durée, mais pour 25 ans au plus, si
 
 l’amortissement des moyens d’exploitation l’exige.
-4 Elle est d’une durée de 25 ans pour les installations de transport à câbles. Sur
+4 …11
 
-demande de l’entreprise de transport, elle peut être octroyée ou renouvelée pour une
-durée plus brève.
 Art. 16
 
 Renouvellement de la concession
@@ -436,11 +435,13 @@ Art. 17
 
 Modification de la concession
 
-1 L’OFT peut modifier la concession pendant sa durée de validité.11
+1 L’OFT peut modifier la concession pendant sa durée de validité.12
+
 8
 9
 10
 11
+12
 
 6
 
@@ -450,18 +451,17 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er
 (RO 2013 1695).
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1695).
+Abrogé par le ch. III de l’O du 2 sept. 2015, avec effet au 1er oct. 2015 (RO 2015 3167).
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1695).
 
+Transport de voyageurs. O
+
 745.11
 
-O
+2 Les dérogations minimes par rapport à la concession, notamment celles qui con-
 
-2 Les
-
-dérogations minimes par rapport à la concession, notamment celles qui
-concernent la désignation de la ligne, ne requièrent pas la modification de la concession.
-
+cernent la désignation de la ligne, ne requièrent pas la modification de la concession.
 3 L’entreprise concessionnaire qui souhaite déroger à la concession doit l’annoncer à
 
 l’OFT au moins trois mois à l’avance. Si une modification de la concession est
@@ -490,7 +490,7 @@ tion des obligations.
 
 les pouvoirs publics au moyen de contributions d’exploitation ou d’investissement
 font l’objet d’un transfert, l’entreprise concessionnaire veille à ce que les dispositions de l’art. 35 LTV concernant la présentation des comptes soient respectées pour
-l’offre transférée.12
+l’offre transférée.13
 4 Les contrats d’exploitation sont envoyés à l’OFT pour son information.
 
 Art. 20
@@ -507,7 +507,7 @@ Si le titulaire de la concession souhaite cesser ses activités, il doit soumett
 une demande d’annulation de la concession. Il ne peut pas cesser l’exploitation avant
 l’annulation de la concession.
 
-12
+13
 
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1695).
@@ -515,15 +515,14 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er
 7
 
 745.11
-Art. 2213
+Art. 2214
 
 Transport de voyageurs
 
 Révocation de la concession
 (art. 9, al. 3 et 4 LTV)
 
-L’OFT révoque la concession en tout ou partie si les conditions d’octroi de la
-concession ne sont plus remplies.
+L’OFT révoque la concession en tout ou partie si les conditions d’octroi de la concession ne sont plus remplies.
 Art. 23
 
 Désignation officielle
@@ -533,8 +532,8 @@ dernière. La désignation officielle et le sigle sont contraignants pour la pub
 des horaires et des tarifs.
 
 Section 3
-Immatriculation de véhicules pour les offres de transport
-relevant de la concession
+Immatriculation de véhicules pour les offres de transport relevant
+de la concession
 Art. 24
 
 Examen des véhicules avant l’immatriculation
@@ -546,7 +545,7 @@ l’admission à la circulation routière et à la navigation.
 2 L’OFT peut confier l’examen des véhicules aux autorités d’immatriculation cantonales ou aux entreprises et organisations agréées par celles-ci si elles garantissent
 une exécution conforme aux prescriptions. Elles font rapport à l’OFT sur les examens effectués.
 
-Art. 2514
+Art. 2515
 
 Immatriculation des véhicules
 
@@ -567,8 +566,8 @@ teaux opérationnels nécessaires à l’exécution des obligations découlant d
 
 réserve.
 
-13
 14
+15
 
 8
 
@@ -577,11 +576,11 @@ Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1695).
 
-745.11
-
-O
+Transport de voyageurs. O
 
 Art. 27
+
+745.11
 
 Contrôle après l’immatriculation
 
@@ -607,9 +606,11 @@ L’autorité compétente peut ordonner que des véhicules routiers et des batea
 sécurité du trafic ou d’autres justes motifs l’imposent.
 
 Section 4
-Art. 30
 
 Autorisations cantonales
+
+Art. 30
+
 Conditions d’octroi
 (art. 9, al. 1 et 2, LTV)
 
@@ -632,7 +633,7 @@ d.
 
 si l’entreprise garantit le respect des dispositions légales.
 
-Art. 30a15
+Art. 30a16
 
 Dispense des obligations fondamentales
 (art. 7, al. 3, LTV)
@@ -640,7 +641,7 @@ Dispense des obligations fondamentales
 Les entreprises sont dispensées des obligations fondamentales visées aux art. 12 à 16
 LTV en ce qui concerne les transports de moindre importance de voyageurs conformément à l’art. 7 LTV.
 
-15
+16
 
 Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1695).
@@ -711,11 +712,11 @@ voyageurs exclusivement à l’intérieur des frontières suisses (interdiction 
 
 10
 
-745.11
-
-O
+Transport de voyageurs. O
 
 Art. 38
+
+745.11
 
 Transports de voyageurs soumis à autorisation fédérale
 
@@ -878,9 +879,9 @@ si le service de transport ne concurrence pas de manière essentielle une offre
 de transport ferroviaire comparable sur les lignes ou les sections de ligne
 concernées;
 
-745.11
+Transport de voyageurs. O
 
-O
+745.11
 
 d.
 
@@ -899,7 +900,7 @@ des accords internationaux sont réservées.
 g.
 
 si les entreprises participantes disposent d’une assurance minimale conforme
-à l’art. 3 de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules16, valable dans tous les Etats concernés;
+à l’art. 3 de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules17, valable dans tous les Etats concernés;
 
 h.
 
@@ -915,8 +916,8 @@ relatives aux temps de conduite et de repos des conducteurs.
 
 communication (DETEC) peut exiger de chaque entreprise participante une garantie
 bancaire d’un montant de 15 000 francs pour la première autorisation et de 5000
-francs pour chacune des autorisations suivantes. Celle-ci sert à couvrir les éventuelles prétentions des autorités suisses, notamment en rapport avec des infractions aux
-dispositions légales sur les transports et la sécurité dans la circulation routière.
+francs pour chacune des autorisations suivantes. Celle-ci sert à couvrir les éventuelles prétentions des autorités suisses, notamment en rapport avec des infractions
+aux dispositions légales sur les transports et la sécurité dans la circulation routière.
 4 Le canton d’établissement de l’entreprise gestionnaire est compétent pour la vérifi-
 
 cation du respect des dispositions sur le temps de conduite et de repos des conducteurs, notamment lors de la remise des tableaux de service.
@@ -944,7 +945,7 @@ demande.
 
 transport.
 
-16
+17
 
 RS 741.31
 
@@ -1039,9 +1040,9 @@ bord pour chaque course.
 
 14
 
-745.11
+Transport de voyageurs. O
 
-O
+745.11
 
 2 La liste contient au minimum les indications suivantes:
 
@@ -1107,19 +1108,6 @@ Compétence
 
 Le DETEC est compétent pour l’octroi et la révocation des autorisations. L’OFT est
 compétent pour leur renouvellement et leur modification.
-Art. 55a17
-
-Obligation d’établir des tarifs
-(art. 15 LTV)
-
-1 Les tarifs sont déterminés notamment en fonction de la distance de voyage, du
-
-confort des véhicules, de l’attrait de l’offre de transport et des correspondances.
-
-17
-
-Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1695).
 
 15
 
@@ -1127,17 +1115,25 @@ Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2
 
 Transport de voyageurs
 
-2 Les entreprises se concertent sur leur tarification destinée à l’atténuation des pics
-de demande et à l’équilibrage du taux d’utilisation des véhicules et de l’infrastructure.
-3 Lorsque les titres de transports sont liés à un itinéraire précis et à une ou plusieurs
-
-courses, ce lien doit pouvoir être annulé moyennant un supplément adéquat.
-
 Chapitre 4 Contrat de transport
 Section 1
 Transport de voyageurs dans le trafic relevant de la concession et
 transport international autorisé
-Art. 5618
+Art. 55a18
+
+Obligation d’établir des tarifs
+(art. 15 LTV)
+
+1 Les tarifs sont déterminés notamment en fonction de la distance de voyage, du
+
+confort des véhicules, de l’attrait de l’offre de transport et des correspondances.
+2 Les entreprises se concertent sur leur tarification destinée à l’atténuation des pics
+
+de demande et à l’équilibrage du taux d’utilisation des véhicules et de l’infrastructure.
+3 Lorsque les titres de transports sont liés à un itinéraire précis et à une ou plusieurs
+
+courses, ce lien doit pouvoir être annulé moyennant un supplément adéquat.
+Art. 5619
 
 Service direct en trafic relevant de la concession
 (art. 16 LTV)
@@ -1171,23 +1167,26 @@ Titre de transport
 
 1 Les voyageurs doivent être munis de titres de transport valables. Ils les conservent
 
-pendant la durée du voyage et les présentent sur demande à l’agent chargé du
-contrôle.
+pendant la durée du voyage et les présentent sur demande à l’agent chargé du contrôle.
+
+18
+19
+
+16
+
+Introduit par le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1695).
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1695).
+
+Transport de voyageurs. O
+
+745.11
+
 2 Les tarifs peuvent prévoir l’obligation pour le voyageur d’oblitérer son billet. Cette
 
 obligation doit être signalée au public dans les stations et si possible sur les véhicules.
 3 Un billet nominatif n’est pas transmissible.
-
-18
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1695).
-
-745.11
-
-O
 
 Art. 58
 
@@ -1232,7 +1231,8 @@ dérogent aux dispositions légales.
 Art. 59
 
 Exclusion du transport en général
-(art. 22, al. 1, LTV)
+
+(art. 12, al. 2, LTV)20
 
 1 Une entreprise peut refuser de transporter une personne qui:
 
@@ -1255,14 +1255,25 @@ personnel fondées sur celles-ci.
 transport, qu’ils soient accompagnés ou non d’un adulte.
 Art. 60
 
-Refus de transporter une personne souhaitant pratiquer un sport
-dans le cadre du trafic relevant de la concession
+Refus de transporter une personne souhaitant pratiquer un sport dans
+le cadre du trafic relevant de la concession
 (art. 12, al. 2, LTV)
 
 1 En trafic relevant de la concession, l’entreprise peut refuser de transporter les
 
 personnes équipées pour pratiquer un sport lorsque les conditions météorologiques
 sont défavorables à la pratique de ce sport, notamment en cas de risque d’avalanche.
+20
+
+Le renvoi a été adapté en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les
+publications officielles (RS 170.512).
+
+17
+
+745.11
+
+Transport de voyageurs
+
 2 Le contrat de transport peut stipuler que l’entreprise a le droit de refuser de trans-
 
 porter une personne souhaitant pratiquer un sport et, en cas de récidive et dans les
@@ -1274,11 +1285,6 @@ continuera de le faire.
 a.
 
 a eu un comportement sans égard;
-17
-
-745.11
-
-Transport de voyageurs
 
 b.
 
@@ -1337,7 +1343,14 @@ Bagages à main
 (art. 23, al. 1, LTV)
 
 Les tarifs fixent les objets qui peuvent être emportés comme bagages à main.
+
+18
+
+Transport de voyageurs. O
+
 Art. 63
+
+745.11
 
 Bagages à main exclus du transport
 (art. 23, al. 1, LTV)
@@ -1346,22 +1359,11 @@ Bagages à main exclus du transport
 
 a.
 
-19
-20
-
-18
-
 les matières et les objets dont le transport est interdit, notamment par
 l’ordonnance du 29 novembre 2002 relative au transport de marchandises
-dangereuses par route (SDR)19 ou par les dispositions d’exécution édictées
+dangereuses par route (SDR)21 ou par les dispositions d’exécution édictées
 par le DETEC en vertu de l’art. 1 de l’ordonnance du 4 novembre 2009 sur
-le transport de marchandises (OTM)20;
-RS 741.621
-RS 742.411
-
-745.11
-
-O
+le transport de marchandises (OTM)22;
 
 b.
 
@@ -1396,8 +1398,8 @@ Bagages exclus du transport relevant de la concession
 a.
 
 les matières et les objets dont le transport est interdit, notamment par la
-SDR21 ou par les dispositions d’exécution édictées par le DETEC en vertu
-de l’art. 1, OTM22;
+SDR23 ou par les dispositions d’exécution édictées par le DETEC en vertu
+de l’art. 1, OTM24;
 
 b.
 
@@ -1420,7 +1422,22 @@ Transport de bagages en trafic relevant de la concession
 mière course appropriée qui suit l’enregistrement ou un transbordement.
 2 L’entreprise peut exclure le transport des bagages de certaines courses.
 
+21
+22
+23
+24
+
+RS 741.621
+RS 742.411
+RS 741.621
+RS 742.411
+
+19
+
+745.11
 Art. 66
+
+Transport de voyageurs
 
 Transport de bagages en trafic transfrontalier par bus de ligne
 
@@ -1433,19 +1450,6 @@ univoque de chaque bagage et contenir le nom et l’adresse de l’entreprise.
 3 Le transport de bagages dans le compartiment voyageurs est interdit. Le comparti-
 
 ment à bagages transporte uniquement des bagages.
-
-21
-22
-
-RS 741.621
-RS 742.411
-
-19
-
-745.11
-
-Transport de voyageurs
-
 4 Chaque passager a droit au transport d’au moins un bagage de volume et de poids
 
 appropriés.
@@ -1496,7 +1500,14 @@ marchandise le permet.
 4 L’entreprise a les droits et les obligations du mandataire de l’ayant droit. Elle
 
 répond des dommages à concurrence de la valeur du bagage.
+
+20
+
+Transport de voyageurs. O
+
 Art. 71
+
+745.11
 
 Perte en trafic relevant de la concession
 (art. 27 et section 9 LTV)
@@ -1508,13 +1519,6 @@ délai de livraison.
 2 Si le bagage n’est pas livré, l’ayant droit peut exiger que le moment où il a
 
 demandé la livraison soit consigné dans une attestation.
-
-20
-
-745.11
-
-O
-
 3 En cas de perte totale ou partielle du bagage, l’entreprise dédommage le lésé
 
 exclusivement:
@@ -1560,9 +1564,9 @@ b.
 lorsque l’ayant droit allègue une avarie ou une perte partielle soit à la livraison, soit en cas de dommages non apparents, au plus tard trois jours après la
 livraison.
 
-2 Le procès-verbal indique la masse et l’état du bagage et, dans la mesure du possi-
+2 Le procès-verbal indique la masse et l’état du bagage et, dans la mesure du pos-
 
-ble, l’importance du dommage, sa cause et le moment où il s’est produit. Dans la
+sible, l’importance du dommage, sa cause et le moment où il s’est produit. Dans la
 mesure du possible, il est établi en présence de l’ayant droit.
 3 Une copie du procès-verbal est remise gratuitement à l’ayant droit. Celui-ci peut
 
@@ -1570,6 +1574,13 @@ exiger une constatation judiciaire.
 4 Si le bagage est endommagé, l’entreprise doit payer une indemnité correspondant
 
 au dommage prouvé.
+
+21
+
+745.11
+
+Transport de voyageurs
+
 5 L’indemnité ne peut toutefois excéder:
 
 a.
@@ -1580,12 +1591,6 @@ b.
 
 en cas d’avarie partielle, le montant qu’elle aurait atteint en cas de perte de
 la partie dépréciée.
-
-21
-
-745.11
-
-Transport de voyageurs
 
 Art. 74
 
@@ -1647,7 +1652,13 @@ port à concurrence de 8 000 francs par véhicule.
 véhicule ou de la perte de ceux-ci. Pour les objets laissés à bord du véhicule, elle ne
 répond que du dommage ou de la perte causés par sa faute.
 
+22
+
+Transport de voyageurs. O
+
 Section 3
+
+745.11
 
 Objets trouvés
 
@@ -1655,12 +1666,6 @@ Art. 77
 1 Quiconque trouve un objet perdu sur le domaine d’une entreprise ou à bord d’un
 
 véhicule est tenu de le remettre sans retard au personnel.
-22
-
-745.11
-
-O
-
 2 L’entreprise est considérée comme ayant trouvé l’objet, mais ne peut réclamer
 
 aucune récompense.
@@ -1677,9 +1682,11 @@ mois. Le prix de la vente remplace l’objet.
 vendus sans délai. Le prix de vente remplace l’objet.
 
 Chapitre 5
-Art. 78
 
 Contrôles, obligation de coopérer, traitement des données
+
+Art. 78
+
 Contrôles et obligation de coopérer et contrôles
 (art. 52 LTV)
 
@@ -1687,14 +1694,13 @@ Contrôles et obligation de coopérer et contrôles
 
 afin qu’il puisse accomplir ses tâches. Elles doivent établir les documents financiers
 et statistiques d’après les directives de l’OFT et les lui soumettre.
-2 Elles doivent accueillir gratuitement les collaborateurs de l’OFT à bord des véhicu-
+2 Elles doivent accueillir gratuitement les collaborateurs de l’OFT à bord des véhi-
 
-les à des fins officielles et leur donner accès à tout moment aux installations, aux
+cules à des fins officielles et leur donner accès à tout moment aux installations, aux
 équipements et aux véhicules.
 3 Elles autorisent les contrôles destinés à constater l’exécution réglementaire des
 
-transports, notamment les temps de conduite et de repos des conducteurs. Les
-contrôleurs peuvent notamment:
+transports, notamment les temps de conduite et de repos des conducteurs. Les contrôleurs peuvent notamment:
 a.
 
 examiner les livres et autres documents commerciaux de l’entreprise;
@@ -1708,7 +1714,18 @@ effectuer sur place des copies ou des extraits des livres et des documents.
 ment de phénomènes naturels ou d’accidents, l’entreprise en informe immédiatement l’OFT ainsi que les clients concernés.
 5 Au surplus, l’ordonnance du 28 juin 2000 sur les enquêtes en cas d’accident des
 
-transports publics23 est applicable.
+transports publics25 est applicable.
+
+25
+
+RS 742.161
+
+23
+
+745.11
+
+Transport de voyageurs
+
 Art. 79
 
 Traitement des données par l’OFT
@@ -1719,18 +1736,9 @@ Traitement des données par l’OFT
 données suivantes relatives aux lignes, sections de ligne et zones:
 a.
 
-23
-
 les nombres de passagers du trafic journalier moyen, du trafic aux jours
 ouvrables moyen, des heures de pointe du matin pour chaque direction, des
 heures de pointe du soir pour chaque direction;
-RS 742.161
-
-23
-
-745.11
-
-Transport de voyageurs
 
 b.
 
@@ -1762,9 +1770,9 @@ Répertoires
 1 Le répertoire des concessions et des autorisations de la Confédération et les réper-
 
 toires des autorisations cantonales sont publics.
-2 Les répertoires contiennent le nom et l’adresse des concessionnaires et des titulai-
+2 Les répertoires contiennent le nom et l’adresse des concessionnaires et des titu-
 
-res de l’autorisation, le contenu et la durée de la concession ou de l’autorisation.
+laires de l’autorisation, le contenu et la durée de la concession ou de l’autorisation.
 
 Chapitre 6
 
@@ -1789,6 +1797,8 @@ les dispositions applicables ont été enfreintes gravement ou à plusieurs repr
 
 3 Il peut notamment:
 
+24
+
 a.
 
 interdire l’entrée de véhicules en Suisse;
@@ -1801,13 +1811,11 @@ c.
 
 interdire la prise en charge de passagers.
 
-4 Si, en sus, la sécurité des transports est mise en danger, il peut saisir des véhicules.
-
-24
+Transport de voyageurs. O
 
 745.11
 
-O
+4 Si, en sus, la sécurité des transports est mise en danger, il peut saisir des véhicules.
 
 Chapitre 7
 
@@ -1821,17 +1829,17 @@ Les ordonnances suivantes sont abrogées:
 1.
 
 ordonnance du 25 novembre 1998 sur les concessions pour le transport des
-voyageurs24;
+voyageurs26;
 
 2.
 
-ordonnance du 5 novembre 1986 sur le transport public25.
+ordonnance du 5 novembre 1986 sur le transport public27.
 
 Art. 83
 
 Modification du droit en vigueur
 
-…26
+…28
 Art. 84
 
 Dispositions transitoires
@@ -1852,9 +1860,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-24
-25
 26
+27
+28
 
 [RO 1999 721, 2000 2103 annexe ch. II 5, 2005 1167 annexe ch. II 5, 2008 3547]
 [RO 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697]
@@ -1866,7 +1874,7 @@ La mod. peut être consultée au RO 2009 6027.
 
 Transport de voyageurs
 
-Annexe27
+Annexe29
 (art. 12, al. 2, et 48, al. 2)
 I
 Les demandes de concession doivent contenir:
@@ -1933,7 +1941,7 @@ II
 Les demandes de concession pour bus doivent contenir, en plus des points énumérés
 au ch. I:
 
-27
+29
 
 26
 
@@ -1950,9 +1958,9 @@ une copie de la licence de l’entreprise de transport par route.
 Mise à jour selon selon le ch. II de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1695).
 
-745.11
+Transport de voyageurs. O
 
-O
+745.11
 
 III
 Les demandes de concession pour trolleybus doivent contenir, en plus des points
@@ -1981,8 +1989,8 @@ points énumérés au ch. I:
 a.
 
 l’attestation du droit d’utiliser l’infrastructure ferroviaire conformément à
-l’art. 5 de la loi fédérale du 20 décembre 1957 sur les chemins de fer28 ou à
-l’art. 3 de l’ordonnance du 25 novembre 1998 sur l’accès au réseau ferroviaire29;
+l’art. 5 de la loi fédérale du 20 décembre 1957 sur les chemins de fer30 ou à
+l’art. 3 de l’ordonnance du 25 novembre 1998 sur l’accès au réseau ferroviaire31;
 
 b.
 
@@ -1993,8 +2001,8 @@ contribution de couverture d’après l’art. 20, al. 2, let. b de l’ordonnan
 VI
 1. Les demandes d’autorisation fédérale doivent contenir:
 
-28
-29
+30
+31
 
 a.
 
@@ -2021,6 +2029,12 @@ la fréquence du service de transport;
 f.
 
 l’horaire;
+
+g.
+
+un répertoire des arrêts avec la mention exacte ou la désignation univoque
+des arrêts;
+
 RS 742.101
 RS 742.122
 
@@ -2029,11 +2043,6 @@ RS 742.122
 745.11
 
 Transport de voyageurs
-
-g.
-
-un répertoire des arrêts avec la mention exacte ou la désignation univoque
-des arrêts;
 
 h.
 
