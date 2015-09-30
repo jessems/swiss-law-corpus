@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20150701-fr-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20151001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er juillet 2015)
+du 9 novembre 2001 (Etat le 1er octobre 2015)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -56,7 +56,7 @@ complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
 Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 8 mai 2015, en vigueur
-depuis le 1er juil. 2015 (RO 2015 1591).
+depuis le 1er oct. 2015 (RO 2015 2195).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
@@ -73,8 +73,8 @@ b.
 
 Substances thérapeutiques
 
-la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012 et le
-supplément 11.1 à la Pharmacopoea Helvetica de juin 2013.
+la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012, supplément 11.1 à la Pharmacopoea Helvetica de juin 2013 et supplément 11.2
+à la Pharmacopoea Helvetica de mai 2015.
 
 Art. 1a9
 
