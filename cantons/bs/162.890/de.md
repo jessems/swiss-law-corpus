@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.890"
 title: "Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.890/versions/3233/show_as_json"
+version: "2015-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.890/versions/3507/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3146"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel
 
-Vom 28. November 2000 (Stand 1. Januar 2009)
+Vom 28. November 2000 (Stand 1. Oktober 2015)
 
 Die Regierungen der Kantone Basel-Stadt und Zug,
 
@@ -121,7 +121,15 @@ beschliessen:
 
 <sup>1</sup> Die Fürsorge für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel bei Unfall und Krankheit und die Leistungen, die das Personal dafür aufzubringen hat, richten sich sinngemäss nach den Vorschriften des Gesetzes betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit vom 29. April 1992.
 
-<sup>2</sup> Die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel sind bei der Pensionskasse des Basler Staatspersonals versichert. Sie leisten die gesetzlichen Einkaufssumme, Beiträge und Nachzahlungen.
+<sup>2</sup> … \*
+
+###### § 15a \* Berufliche Vorsorge
+
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel sind bei der Pensionskasse Basel-Stadt im Vorsorgewerk Bereich Staat gemäss dem für die Mitarbeitenden des Bereichs Staat massgebenden Vorsorgeplan versichert.
+
+<sup>2</sup> Die Höhe der Beiträge der Strafanstalt Bostadel und ihrer Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Vorsorgeplan des Vorsorgewerkes Bereich Staat.
+
+<sup>3</sup> Die Strafanstalt Bostadel und ihre Mitarbeiterinnen und Mitarbeiter leisten Sanierungsbeiträge, Stabilisierungsbeiträge oder anderweitige ausserplanmässige Beiträge oder Einlagen nach denselben Regeln wie der Bereich Staat.
 
 # B. Lohnbestimmungen
 
@@ -180,12 +188,16 @@ KB 20.12.2000
 | 28.11.2000 | 01.01.2001 | Erlass | Erstfassung | KB 20.12.2000 |
 | 09.12.2008 | 01.01.2009 | § 16 Abs. 1 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 16 Abs. 2 | geändert | - |
+| 30.06.2015 | 01.10.2015 | § 15 Abs. 2 | aufgehoben | KB 08.07.2015 |
+| 30.06.2015 | 01.10.2015 | § 15a | eingefügt | KB 08.07.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.11.2000 | 01.01.2001 | Erstfassung | KB 20.12.2000 |
+| § 15 Abs. 2 | 30.06.2015 | 01.10.2015 | aufgehoben | KB 08.07.2015 |
+| § 15a | 30.06.2015 | 01.10.2015 | eingefügt | KB 08.07.2015 |
 | § 16 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 16 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
 
