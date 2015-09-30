@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "837.535"
 title: "Verwaltungsreglement Max-Müller-Fonds"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/81233/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/81234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16444"
 format: "pdf"
 ---
 
 837.535
 Verwaltungsreglement Max-MüllerFonds
-Vom 13. Dezember 2011 (Stand 1. Januar 2012)
+Vom 13. Dezember 2011 (Stand 1. Oktober 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Ziffer 2.2 des RRB Nr. 2011/2603 vom 13. Dezember 2011
@@ -36,7 +36,8 @@ Es besteht kein Rechtsanspruch auf finanzielle Leistungen.
 2
 Finanzielle Leistungen entsprechen höchstens 80% der Projektkosten.
 Ausnahmsweise können jährlich wiederkehrende Beiträge zugesprochen
-werden. Sie sind auf 10'000 Franken und eine Dauer von maximal vier Jahren beschränkt.
+werden. Sie sind auf 10'000 Franken und eine Dauer von maximal vier
+Jahren beschränkt.
 3
 Die finanziellen Leistungen werden subsidiär geleistet. Es muss nachgewiesen werden, dass keine andere Möglichkeit besteht, das Projekt voll zu
 finanzieren.
@@ -133,8 +134,7 @@ Anlage und Verzinsung des Kapitals obliegen dem Finanzdepartement.
 837.535
 3
 
-Die kantonale Finanzkontrolle nimmt die Finanzaufsicht wahr.
-
+Die kantonale Finanzkontrolle prüft den Fonds jeweils im Rahmen der Revision der Staatsrechnung.*
 § 7
 Finanzielle Kompetenzen
 1
@@ -156,7 +156,8 @@ Rückforderung bei Gewinn und Missbrauch
 1
 Die erbrachten Leistungen werden ganz oder teilweise widerrufen oder
 zurückgefordert, wenn das subventionierte Projekt Gewinn erbringt oder
-die finanziellen Leistungen unrechtmässig bezogen oder zu anderen Zwecken missbraucht wurden.
+die finanziellen Leistungen unrechtmässig bezogen oder zu anderen
+Zwecken missbraucht wurden.
 2
 Der Rückforderungsanspruch verjährt 10 Jahre, nachdem die Beiträge
 ausgerichtet wurden.
@@ -167,3 +168,41 @@ Inkrafttreten am 1. Januar 2012.
 Publiziert im Amtsblatt vom 23. Dezember 2011.
 
 3
+
+837.535
+* Änderungstabelle - Nach Beschluss
+Beschluss
+25.08.2015
+
+4
+
+Inkrafttreten
+01.10.2015
+
+Element
+§ 6 Abs. 3
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2015, 32
+
+837.535
+* Änderungstabelle - Nach Artikel
+Element
+§ 6 Abs. 3
+
+Beschluss
+25.08.2015
+
+Inkrafttreten
+01.10.2015
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2015, 32
+
+5
