@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20150701-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 1. Juli 2015)
+vom 22. Oktober 2008 (Stand am 1. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -41,8 +41,7 @@ Einreisevoraussetzungen
 1 Die Einreisevoraussetzungen für einen Aufenthalt von höchstens 90 Tagen oder für
 
 einen Transit richten sich nach Artikel 5 der Verordnung (EG) Nr. 562/2006 des
-Europäischen Parlaments und des Rates vom 15. März 20062 über einen Gemeinschaftskodex für das Überschreiten der Grenzen durch Personen (Schengener
-Grenzkodex).3
+Europäischen Parlaments und des Rates vom 15. März 20062 über einen Gemeinschaftskodex für das Überschreiten der Grenzen durch Personen (Schengener Grenzkodex).3
 2 Die finanziellen Mittel im Sinne von Artikel 5 Absatz 1 Buchstabe c des Schenge-
 
 ner Grenzkodex gelten insbesondere als ausreichend, wenn sichergestellt ist, dass
@@ -198,10 +197,6 @@ d.
 
 Inhaberinnen und Inhaber von Laissez-passer der Vereinten Nationen;
 
-e.
-
-Schülerinnen und Schüler von Nichtmitgliedstaaten der Europäischen Union
-(EU) und der Europäischen Freihandelsassoziation (EFTA) mit Wohnsitz in
 SR 0.748.0
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
@@ -221,9 +216,14 @@ Siehe Fussnote zu Art. 2 Abs. 1.
 
 Migration
 
+e.
+
+Schülerinnen und Schüler von Nichtmitgliedstaaten der Europäischen Union
+(EU) und der Europäischen Freihandelsassoziation (EFTA) mit Wohnsitz in
 einem EU- oder EFTA-Mitgliedstaat, sofern ihr Name auf einer Schülerliste
 steht, die von der zuständigen Behörde des betreffenden Staats nach dem
 Beschluss 94/795/JI18 ausgestellt beziehungsweise beglaubigt wurde;
+
 f.
 
 Inhaberinnen und Inhaber eines Reiseausweises für Flüchtlinge, der von einem EU- oder EFTA-Mitgliedstaat nach dem Abkommen vom 15. Oktober
@@ -251,11 +251,8 @@ b.24 Angehörige der in Anhang 3 aufgeführten Staaten und Gebietskörperschafte
 Tage innerhalb eines Kalenderjahres ausgeübt wird. Üben diese Personen
 eine Tätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im
 Reinigungsgewerbe, in Betrieben oder Haushalten, im Überwachungs- und
-Sicherheitsdienst oder im Erotikgewerbe aus, so unterstehen sie ab dem
-ersten Tag der Visumpflicht.
-c.25 Britische Bürger, die nicht Staatsangehörige des Vereinigten Königreichs
-Grossbritannien und Nordirland sind (British Nationals Overseas, British
-Overseas Territories Citizens, British Overseas Citizens, British Subjects
+Sicherheitsdienst oder im Erotikgewerbe aus, so unterstehen sie ab dem ersten Tag der Visumpflicht.
+
 18
 
 19
@@ -264,7 +261,6 @@ Overseas Territories Citizens, British Overseas Citizens, British Subjects
 22
 23
 24
-25
 
 4
 
@@ -280,13 +276,14 @@ Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1867).
 Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1867).
-Eingefügt durch Ziff. I der V vom 6. Juni 2014, in Kraft seit 9. Juni 2014
-(AS 2014 1393).
 
 Einreise und Visumerteilung. V
 
 142.204
 
+c.25 Britische Bürger, die nicht Staatsangehörige des Vereinigten Königreichs
+Grossbritannien und Nordirland sind (British Nationals Overseas, British
+Overseas Territories Citizens, British Overseas Citizens, British Subjects
 sowie British Protected Persons), unterstehen der Visumpflicht, sofern die
 Erwerbstätigkeit länger als acht Tage innerhalb eines Kalenderjahres ausgeübt wird. Üben diese Personen eine Tätigkeit im Bauhaupt- oder Baunebengewerbe, im Gastgewerbe, im Reinigungsgewerbe, in Betrieben oder Haushalten, im Überwachungs- und Sicherheitsdienst oder im Erotikgewerbe aus,
 so unterstehen sie ab dem ersten Tag der Visumpflicht.
@@ -312,13 +309,16 @@ Bestimmungen für den Flughafentransit28
 1 Flugpassagiere, die ein gültiges Reisedokument besitzen, benötigen kein Visum,
 
 sofern sie:29
-a.
+a.30 die internationale Transitzone des Flughafens nicht verlassen;
+b.31 …
 
-den Transitraum nicht verlassen;
-
-b.30
-
-…
+25
+26
+27
+28
+29
+30
+31
 
 c.
 
@@ -333,19 +333,8 @@ e.
 
 vor ihrer Einreise den Weiterflug gebucht haben.
 
-2 In Abweichung von Absatz 1 sind nach Artikel 3 Absatz 1 und Anhang IV des
-
-EG-Visakodex31 Staatsangehörige folgender Staaten visumpflichtig: Afghanistan,
-Äthiopien, Bangladesch, Eritrea, Ghana, Irak, Iran, Demokratische Republik Kongo,
-Nigeria, Pakistan, Somalia und Sri Lanka.32
-26
-27
-28
-29
-30
-31
-32
-
+Eingefügt durch Ziff. I der V vom 6. Juni 2014, in Kraft seit 9. Juni 2014
+(AS 2014 1393).
 Eingefügt durch Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1867).
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
@@ -354,10 +343,9 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
+Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 3035).
 Aufgehoben durch Ziff. I der V vom 14. Sept. 2012, mit Wirkung seit 1. Okt. 2012
-(AS 2012 4891).
-Siehe Fussnote zu Art. 3 Abs. 2.
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 
 5
@@ -366,25 +354,31 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 
 Migration
 
+2 In Abweichung von Absatz 1 sind nach Artikel 3 Absatz 1 und Anhang IV des
+
+EG-Visakodex32 Staatsangehörige folgender Staaten visumpflichtig: Afghanistan,
+Äthiopien, Bangladesch, Eritrea, Ghana, Irak, Iran, Demokratische Republik Kongo,
+Nigeria, Pakistan, Somalia und Sri Lanka.33
 2bis Gelangen Staatsangehörige bestimmter Staaten als Flugpassagiere im Transit in
 grosser Zahl illegal in die Schweiz, so kann das EJPD nach Artikel 3 Absatz 2 des
-EG-Visakodex eine Visumpflicht einführen.33
+EG-Visakodex eine Visumpflicht einführen.34
 3 Gestützt auf Artikel 3 Absatz 5 und die Anhänge IV und V des EG-Visakodex sind
 
-folgende Personen von der Visumpflicht nach den Absätzen 2 und 2bis ausgenommen:34
-a.35 Inhaberinnen und Inhaber eines von einem EU- oder EFTA-Mitgliedstaat
+folgende Personen von der Visumpflicht nach den Absätzen 2 und 2bis ausgenommen:35
+a.36 Inhaberinnen und Inhaber eines von einem EU- oder EFTA-Mitgliedstaat
 erteilten gültigen Aufenthaltstitels;
-b.36 Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA, die über
+b.37 Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA, die über
 einen von Andorra, Japan, Kanada, San Marino oder den Vereinigten Staaten erteilten gültigen Aufenthaltstitel nach der Liste in Anhang V des EGVisakodex verfügen;
-c.37 Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA, die über
+c.38 Staatsangehörige von Nichtmitgliedstaaten der EU und der EFTA, die über
 ein gültiges Visum für einen EU- oder EFTA-Mitgliedstaat, für Japan, Kanada oder die Vereinigten Staaten verfügen; treten diese Staatsangehörigen
 die Rückreise nach Ablauf des Visums an, so gilt die Befreiung von der Visumpflicht nur, wenn sie aus dem Land zurückkehren, welches das Visum
 erteilt hat;
-d.38 Familienangehörige von Staatsangehörigen eines EU-Mitgliedstaates nach
-Anhang I Artikel 3 des Abkommens vom 21. Juni 199939 zwischen der
+d.39 Familienangehörige von Staatsangehörigen eines EU-Mitgliedstaates nach
+Anhang I Artikel 3 des Abkommens vom 21. Juni 199940 zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit
 (Freizügigkeitsabkommen);
 
+32
 33
 34
 35
@@ -393,20 +387,12 @@ Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft 
 38
 39
 40
-41
 
 6
 
-e.
-
-Inhaberinnen und Inhaber eines gültigen Diplomatenpasses, der von einem
-der in Absatz 2 genannten Staaten ausgestellt wurde;
-
-f.
-
-Flugbesatzungsmitglieder, die Staatsangehörige eines Vertragsstaats des
-Übereinkommens vom 7. Dezember 194440 über die internationale Zivilluftfahrt sind.41
-
+Siehe Fussnote zu Art. 3 Abs. 2.
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
 Eingefügt durch Ziff. I der V vom 12. März 2010 (AS 2010 1205). Fassung gemäss Ziff. I
 der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1867).
 Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 23. Juli 2012
@@ -420,17 +406,24 @@ Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 23. Juli 2012
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 SR 0.142.112.681
-SR 0.748.0
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
-(AS 2010 1205).
 
 Einreise und Visumerteilung. V
 
 142.204
 
+e.
+
+Inhaberinnen und Inhaber eines gültigen Diplomatenpasses, der von einem
+der in Absatz 2 genannten Staaten ausgestellt wurde;
+
+f.
+
+Flugbesatzungsmitglieder, die Staatsangehörige eines Vertragsstaats des
+Übereinkommens vom 7. Dezember 194441 über die internationale Zivilluftfahrt sind.42
+
 3. Abschnitt:
 Verpflichtungserklärung, Reisekrankenversicherung und
-andere Sicherheiten42
+andere Sicherheiten43
 Art. 7
 
 Verpflichtungserklärung
@@ -440,11 +433,11 @@ Verpflichtungserklärung
 ständigen Bewilligungsbehörden von einer Ausländerin oder einem Ausländer die
 Verpflichtungserklärung einer zahlungsfähigen natürlichen oder juristischen Person
 mit Wohnsitz oder Sitz in der Schweiz verlangen. Ist die natürliche Person verheiratet, so ist die schriftliche Zustimmung der Ehegattin oder des Ehegatten erforderlich.
-Die gleiche Regelung gilt bei eingetragenen Partnerschaften.43
+Die gleiche Regelung gilt bei eingetragenen Partnerschaften.44
 2 Bei
 
-Ausländerinnen und Ausländern, die sich nicht auf das Freizügigkeitsabkommen vom 21. Juni 199944 berufen können, dürfen die Grenzkontrollorgane die
-Verpflichtungserklärung verlangen.45
+Ausländerinnen und Ausländern, die sich nicht auf das Freizügigkeitsabkommen vom 21. Juni 199945 berufen können, dürfen die Grenzkontrollorgane die
+Verpflichtungserklärung verlangen.46
 3 Eine Verpflichtungserklärung abgeben können:
 
 a.
@@ -459,21 +452,11 @@ c.
 
 im Handelsregister eingetragene juristische Personen.
 
-4 Das SEM stellt die nach Artikel 14 Absatz 4 des EG-Visakodex46 erforderlichen
+4 Das SEM stellt die nach Artikel 14 Absatz 4 des EG-Visakodex47 erforderlichen
 
-Formulare zur Verfügung.47
-Art. 8
+Formulare zur Verfügung.48
 
-Umfang der Verpflichtungserklärung
-
-1 Die
-
-Verpflichtungserklärung umfasst die ungedeckten Kosten für den Lebensunterhalt, einschliesslich Unfall und Krankheit, sowie für die Rückreise, die dem
-Gemeinwesen oder einem privaten Erbringer von medizinischen Dienstleistungen
-durch den Aufenthalt der Ausländerin oder des Ausländers in der Schweiz entstehen.48
-
-2 Die Verpflichtungserklärung ist unwiderruflich.
-
+41
 42
 43
 44
@@ -482,6 +465,9 @@ durch den Aufenthalt der Ausländerin oder des Ausländers in der Schweiz entste
 47
 48
 
+SR 0.748.0
+Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
+(AS 2010 1205).
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 (AS 2010 1205).
 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
@@ -492,19 +478,27 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 (AS 2010 1205).
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
-(AS 2010 1205).
 
 7
 
 142.204
+Art. 8
 
 Migration
 
+Umfang der Verpflichtungserklärung
+
+1 Die
+
+Verpflichtungserklärung umfasst die ungedeckten Kosten für den Lebensunterhalt, einschliesslich Unfall und Krankheit, sowie für die Rückreise, die dem
+Gemeinwesen oder einem privaten Erbringer von medizinischen Dienstleistungen
+durch den Aufenthalt der Ausländerin oder des Ausländers in der Schweiz entstehen.49
+
+2 Die Verpflichtungserklärung ist unwiderruflich.
 3 Die Verpflichtung wird wirksam mit dem Datum der Einreise in den Schengen-
 
-Raum und endet zwölf Monate nach diesem Datum.49
-3bis …50
+Raum und endet zwölf Monate nach diesem Datum.50
+3bis …51
 4 Die während der Dauer der Verpflichtung entstandenen ungedeckten Kosten kön-
 
 nen während fünf Jahren geltend gemacht werden.
@@ -523,15 +517,25 @@ tungserklärung.
 
 kann den interessierten Behörden, namentlich den Sozialhilfebehörden, in
 begründeten Einzelfällen Daten über die Verpflichtungserklärung bekannt geben.
-Art. 1051
+Art. 1052
 
 Reisekrankenversicherung
 
 1 Wer ein Visum beantragt, muss nachweisen, dass sie oder er eine zweckmässige
 
-und gültige Reisekrankenversicherung im Sinne von Artikel 15 des EG-Visakodex52
+und gültige Reisekrankenversicherung im Sinne von Artikel 15 des EG-Visakodex53
 abgeschlossen hat.
 2 Von der Pflicht zum Abschluss einer Reisekrankenversicherung sind befreit:
+
+49
+50
+
+51
+
+52
+53
+
+8
 
 a.
 
@@ -541,21 +545,8 @@ b.
 
 Personen, die bereits eine berufliche Reisekrankenversicherung haben;
 
-c.53 Inhaberinnen und Inhaber eines Diplomatenpasses.
-3 Beantragt eine Ausländerin oder ein Ausländer ein Visum an einer Schengener
-
-Aussengrenze, so kann sie oder er von der Pflicht zum Abschluss einer Reisekrankenversicherung befreit werden, wenn:
-
-49
-
-50
-
-51
-52
-53
-
-8
-
+Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
+(AS 2010 1205).
 Fassung gemäss Ziff. I 2 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 1. Juli 2015 (AS 2015 1849).
@@ -566,13 +557,15 @@ Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, mit Wirkung seit
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 (AS 2010 1205).
 Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
 
 Einreise und Visumerteilung. V
 
 142.204
 
+c.54 Inhaberinnen und Inhaber eines Diplomatenpasses.
+3 Beantragt eine Ausländerin oder ein Ausländer ein Visum an einer Schengener
+
+Aussengrenze, so kann sie oder er von der Pflicht zum Abschluss einer Reisekrankenversicherung befreit werden, wenn:
 a.
 
 eine solche Versicherung an der betreffenden Grenzübergangsstelle nicht
@@ -580,7 +573,7 @@ abgeschlossen werden kann; oder
 
 b.
 
-humanitäre Gründe vorliegen.54
+humanitäre Gründe vorliegen.55
 
 Art. 11
 
@@ -591,8 +584,8 @@ und Ausländer den Nachweis ausreichender finanzieller Mittel (Art. 2 Abs. 2) mi
 einer Bankgarantie einer schweizerischen Bank oder mit anderen vergleichbaren
 Sicherheiten erbringen.
 
-4. Abschnitt: Visumerteilung und Widerruf55
-Art. 11a56
+4. Abschnitt: Visumerteilung und Widerruf56
+Art. 11a57
 
 Visumkategorien
 
@@ -617,13 +610,21 @@ e.
 
 nationales Visum für einen Aufenthalt von mehr als 90 Tagen (Kategorie D).
 
-Art. 11b57
+Art. 11b58
 
 Zulässigkeit des Visumgesuchs
 
-1 Die Artikel 19 und 20 des EG-Visakodex58 regeln die Zulässigkeit eines Visum-
+1 Die Artikel 19 und 20 des EG-Visakodex59 regeln die Zulässigkeit eines Visum-
 
 gesuchs. Ein Visumgesuch ist zulässig, wenn:
+
+54
+55
+56
+57
+58
+59
+
 a.
 
 die Fristen für die Gesuchstellung eingehalten wurden;
@@ -631,6 +632,23 @@ die Fristen für die Gesuchstellung eingehalten wurden;
 b.
 
 die notwendigen Unterlagen beigefügt sind;
+
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+Ursprünglich vor Art. 12.
+Eingefügt durch Ziff. I der V vom 12. März 2010 (AS 2010 1205). Fassung gemäss Ziff. I
+der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 4891).
+Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+Siehe Fussnote zu Art. 3 Abs. 2.
+
+9
+
+142.204
+
+Migration
 
 c.
 
@@ -644,37 +662,17 @@ die biometrischen Daten der Gesuchstellerin oder des Gesuchstellers erhoben wurd
 
 nicht erfüllt, aus humanitären Gründen oder zur Wahrung nationaler Interessen als
 zulässig betrachtet werden.
-54
-55
-56
-57
-58
-
-Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-Ursprünglich vor Art. 12.
-Eingefügt durch Ziff. I der V vom 12. März 2010 (AS 2010 1205). Fassung gemäss Ziff. I
-der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 4891).
-Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-Siehe Fussnote zu Art. 3 Abs. 2.
-
-9
-
-142.204
 Art. 12
 
-Migration
-
 Voraussetzungen für die Visumerteilung und Verweigerung
-des Visums59
+des Visums60
 
 1 Ein Visum kann Ausländerinnen und Ausländern erteilt werden, wenn sie die
 
 Einreisevoraussetzungen nach Artikel 2 erfüllen.
 2 Das Visum wird verweigert, wenn:
 
-a.60 …
+a.61 …
 b.
 
 unwahre Angaben gemacht oder falsche oder verfälschte Belege eingereicht
@@ -684,22 +682,17 @@ c.
 
 begründete Zweifel an der Identität der Gesuchstellerin oder des Gesuchstellers oder am Aufenthaltszweck bestehen;
 
-d.61 die Gültigkeitsdauer des Reisedokuments kürzer ist als der geplante Aufenthalt, einschliesslich der für die Rückreise benötigten Zeit; vorbehalten bleibt
+d.62 die Gültigkeitsdauer des Reisedokuments kürzer ist als der geplante Aufenthalt, einschliesslich der für die Rückreise benötigten Zeit; vorbehalten bleibt
 ein gestützt auf Artikel 2 Absatz 4 ausgestelltes Ausnahmevisum;
-e.62 ein Schengen-Staat im Rahmen des Konsultationsverfahrens nach Artikel 22
-des EG-Visakodex63 Einwände gegen eine Visumerteilung vorbringt;
-f.64 ein Reisedokument vorgewiesen wird, das nicht in allen Schengen-Staaten
+e.63 ein Schengen-Staat im Rahmen des Konsultationsverfahrens nach Artikel 22
+des EG-Visakodex64 Einwände gegen eine Visumerteilung vorbringt;
+f.65 ein Reisedokument vorgewiesen wird, das nicht in allen Schengen-Staaten
 zur Einreise anerkannt wird;
-g.65 der Zweck des geplanten Aufenthalts nicht begründet wird;
-h.66 sich die Gesuchstellerin oder der Gesuchsteller innerhalb eines Zeitraums
+g.66 der Zweck des geplanten Aufenthalts nicht begründet wird;
+h.67 sich die Gesuchstellerin oder der Gesuchsteller innerhalb eines Zeitraums
 von 180 Tagen bereits 90 Tage mit einem Schengen-Visum oder einem
 räumlich beschränkten Visum in einem Schengen-Staat aufgehalten hat;
-i.67 der Nachweis über das Vorhandensein einer gültigen Reisekrankenversicherung nicht erbracht wird.
-3 Wird ein Visum verweigert, so erlässt die zuständige Behörde eine Verfügung.68
-4 Das EDA und das SEM können im Rahmen ihrer Zuständigkeiten in Fällen nach
 
-Absatz 2 Buchstaben e, f und h im Einzelfall ein räumlich beschränktes Visum
-59
 60
 61
 62
@@ -708,7 +701,6 @@ Absatz 2 Buchstaben e, f und h im Einzelfall ein räumlich beschränktes Visum
 65
 66
 67
-68
 
 10
 
@@ -727,18 +719,19 @@ Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 (AS 2010 1205).
 Eingefügt durch Ziff. I der V vom 12. März 2010 (AS 2010 1205). Fassung gemäss Ziff. I
 der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013 (AS 2013 2733).
-Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
-(AS 2010 1205).
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
 
 Einreise und Visumerteilung. V
 
 142.204
 
+i.68 der Nachweis über das Vorhandensein einer gültigen Reisekrankenversicherung nicht erbracht wird.
+3 Wird ein Visum verweigert, so erlässt die zuständige Behörde eine Verfügung.69
+4 Das EDA und das SEM können im Rahmen ihrer Zuständigkeiten in Fällen nach
+
+Absatz 2 Buchstaben e, f und h im Einzelfall ein räumlich beschränktes Visum
 (Art. 11a Bst. c) für einen Aufenthalt in der Schweiz von höchstens 90 Tagen aus
 humanitären Gründen oder zur Wahrung nationaler Interessen oder internationaler
-Verpflichtungen ausstellen.69
+Verpflichtungen ausstellen.70
 5 Ein Flughafentransitvisum (Art. 11a Bst. a) kann Ausländerinnen und Ausländern
 erteilt werden, die:
 
@@ -748,32 +741,22 @@ Unterlagen zum Nachweis der Weiterreise zum Endbestimmungsland vorlegen;
 
 b.
 
-glaubhaft darlegen, nicht in das Hoheitsgebiet eines Schengen-Staates einreisen zu wollen.70
+glaubhaft darlegen, nicht in das Hoheitsgebiet eines Schengen-Staates einreisen zu wollen.71
 
 Art. 13
 
-Ausgestaltung der Visa71
+Ausgestaltung der Visa72
 
-1 …72
+1 …73
 2 Das Ausfüllen des Visums richtet sich nach Artikel 27 und Anhang VII des EG-
 
-Visakodex73.74
+Visakodex74.75
 3 Das
 
-SEM stellt die nach der Verordnung (EG) Nr. 333/200275 erforderlichen
+SEM stellt die nach der Verordnung (EG) Nr. 333/200276 erforderlichen
 Formblätter zur Verfügung.
-Art. 13a76
 
-Gültigkeitsdauer der Visa
-
-1 Die Gültigkeitsdauer des Visums wird nach den Bedürfnissen der Gesuchstellerin
-
-oder des Gesuchstellers und in Abhängigkeit von der Gültigkeit des Reisedokuments
-festgelegt. Sie richtet sich nach den Artikeln 24 und 26 Absätze 2 und 3 des EGVisakodex77 und beträgt bei der erstmaligen Visumerteilung, von begründeten
-Fällen abgesehen, höchstens 180 Tagen78.
-2 Die maximale Gültigkeitsdauer eines Visums beträgt fünf Jahre.
-3 Ein Visum kann für eine oder mehrere Einreisen erteilt werden.
-
+68
 69
 70
 71
@@ -781,11 +764,12 @@ Fällen abgesehen, höchstens 180 Tagen78.
 73
 74
 75
-
 76
-77
-78
 
+Eingefügt durch Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
+(AS 2010 1205).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
 Eingefügt durch Ziff. III der V vom 12. Dez. 2008 (AS 2008 6273). Fassung gemäss
 Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 4891).
 Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
@@ -798,22 +782,27 @@ Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 (AS 2010 1205).
 Verordnung (EG) Nr. 333/2002 des Rates vom 18. Febr. 2002 über die einheitliche Gestaltung des Formblatts für die Anbringung eines Visums, das die Mitgliedstaaten den Inhabern eines von dem betreffenden Mitgliedstaat nicht anerkannten Reisedokuments erteilen (ABl. L 53 vom 23.2.2002, S. 4).
-Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-Siehe Fussnote zu Art. 3 Abs. 2.
-Ausdruck gemäss Ziff. I der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013
-(AS 2013 2733). Diese Änderung wurde im ganzen Erlass berücksichtigt.
 
 11
 
 142.204
+Art. 13a77
 
 Migration
 
+Gültigkeitsdauer der Visa
+
+1 Die Gültigkeitsdauer des Visums wird nach den Bedürfnissen der Gesuchstellerin
+
+oder des Gesuchstellers und in Abhängigkeit von der Gültigkeit des Reisedokuments
+festgelegt. Sie richtet sich nach den Artikeln 24 und 26 Absätze 2 und 3 des EGVisakodex78 und beträgt bei der erstmaligen Visumerteilung, von begründeten
+Fällen abgesehen, höchstens 180 Tagen79.
+2 Die maximale Gültigkeitsdauer eines Visums beträgt fünf Jahre.
+3 Ein Visum kann für eine oder mehrere Einreisen erteilt werden.
 4 Bei einem Flughafentransitvisum entspricht die Gültigkeitsdauer der für die Durch-
 
 reise benötigten Zeit, jedoch höchstens 180 Tage.
-Art. 13b79
+Art. 13b80
 
 Visumverlängerung
 
@@ -826,20 +815,13 @@ Visumverfahren
 
 Das Verfahren für die Erteilung eines Visums und die Festlegung der Zuständigkeit
 zur Ausstellung des Visums richten sich nach:
-a.80 den Artikeln 18 und 25 des Übereinkommens vom 19. Juni 199081 zur
+a.81 den Artikeln 18 und 25 des Übereinkommens vom 19. Juni 199082 zur
 Durchführung des Übereinkommens von Schengen zwischen den Regierungen der Staaten der Benelux-Wirtschaftsunion, der Bundesrepublik Deutschland und der Französischen Republik betreffend den schrittweisen Abbau
 der Kontrollen an den gemeinsamen Grenzen;
-b.82 den Artikeln 4–36 des EG-Visakodex83;
-c.84 Artikel 5 Absatz 4 Buchstabe b des Schengener Grenzkodex85;
-d.86 …
-e.87 den Artikeln 12–18 und 27–35 dieser Verordnung.
-Art. 1588
-
-Annullierung und Aufhebung eines Visums
-
-1 Die für die Kontrolle der Einreisevoraussetzungen zuständigen Behörden annullie-
-
-ren gestützt auf Artikel 34 Absatz 1 des EG-Visakodex89 ein Visum, wenn sich
+b.83 den Artikeln 4–36 des EG-Visakodex84;
+c.85 Artikel 5 Absatz 4 Buchstabe b des Schengener Grenzkodex86;
+77
+78
 79
 80
 81
@@ -848,12 +830,14 @@ ren gestützt auf Artikel 34 Absatz 1 des EG-Visakodex89 ein Visum, wenn sich
 84
 85
 86
-87
-88
-89
 
 12
 
+Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+Siehe Fussnote zu Art. 3 Abs. 2.
+Ausdruck gemäss Ziff. I der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013
+(AS 2013 2733). Diese Änderung wurde im ganzen Erlass berücksichtigt.
 Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
 Fassung gemäss Ziff. I der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013
@@ -866,18 +850,20 @@ Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 (AS 2010 1205).
 Siehe Fussnote zu Art. 2 Abs. 1.
-Aufgehoben durch Ziff. I der V vom 12. März 2010, mit Wirkung seit 5. April 2010
-(AS 2010 1205).
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-Siehe Fussnote zu Art. 3 Abs. 2.
 
 Einreise und Visumerteilung. V
 
 142.204
 
+d.87 …
+e.88 den Artikeln 12–18 und 27–35 dieser Verordnung.
+Art. 1589
+
+Annullierung und Aufhebung eines Visums
+
+1 Die für die Kontrolle der Einreisevoraussetzungen zuständigen Behörden annullie-
+
+ren gestützt auf Artikel 34 Absatz 1 des EG-Visakodex90 ein Visum, wenn sich
 nachträglich herausstellt, dass die Voraussetzungen für seine Erteilung (Art. 12) bei
 der Ausstellung nicht erfüllt waren.
 2 Die für die Kontrolle der Einreisevoraussetzungen zuständigen Behörden heben
@@ -890,23 +876,27 @@ aufgehoben werden (Art. 34 Abs. 3 EG-Visakodex).
 
 so unterrichtet das SEM den ausstellenden Schengen-Staat über die Annullierung
 beziehungsweise Aufhebung (Art. 34 Abs. 1 und 2 EG-Visakodex).
-Art. 15a90
+Art. 15a91
 
 Übertragung von Aufgaben im Rahmen des Visumverfahrens
-
 (Art. 98b AuG)
+
 1 Das EDA und das SEM stellen sicher, dass eine Aufgabenübertragung nur an
 
 externe Dienstleistungserbringer erfolgt, die ein angemessenes Datenschutzniveau
-garantieren.91
+garantieren.92
 2 Das EDA schliesst mit den Dienstleistungserbringern, die mit der Erfüllung be-
 
-stimmter Aufgaben im Rahmen des Visumverfahrens beauftragt werden, eine Vereinbarung nach Artikel 43 Absatz 2 und Anhang X des EG-Visakodex92 ab.
+stimmter Aufgaben im Rahmen des Visumverfahrens beauftragt werden, eine Vereinbarung nach Artikel 43 Absatz 2 und Anhang X des EG-Visakodex93 ab.
 3 Das EDA muss:
 
+87
+88
+89
 90
 91
 92
+93
 
 a.
 
@@ -916,6 +906,27 @@ prüfen;
 b.
 
 die Einhaltung der in der Vereinbarung nach Absatz 2 festgehaltenen Bedingungen und Modalitäten prüfen;
+
+Aufgehoben durch Ziff. I der V vom 12. März 2010, mit Wirkung seit 5. April 2010
+(AS 2010 1205).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+Siehe Fussnote zu Art. 3 Abs. 2.
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5767).
+Fassung gemäss Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3317).
+Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom
+13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), Fassung gemäss
+ABl. L 243 vom 15.9.2009, S. 1.
+
+13
+
+142.204
+
+Migration
 
 c.
 
@@ -934,20 +945,6 @@ sicherstellen, dass die elektronisch an die schweizerischen Vertretungen
 übermittelten Daten im Sinne von Artikel 44 des EG-Visakodex gesichert
 sind.
 
-Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5767).
-Fassung gemäss Ziff. I der V vom 6. Juli 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3317).
-Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom
-13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), Fassung gemäss
-ABl. L 243 vom 15.9.2009, S. 1.
-
-13
-
-142.204
-
-Migration
-
 4 Die schweizerischen Vertretungen können in Zusammenarbeit mit anderen Vertre-
 
 tungen der Schengen-Staaten denselben Dienstleistungserbringer teilen. In diesem
@@ -965,13 +962,13 @@ Art. 16
 Festgelegter Aufenthaltszweck
 
 Die Ausländerin oder der Ausländer ist an den im Visum festgelegten Aufenthaltszweck gebunden.
-Art. 1793
+Art. 1794
 
 Aufenthaltsdauer
 
 Personen mit einem Schengen-Visum dürfen sich nach Artikel 5 Absätze 1 und 1a
-Schengener Grenzkodex94 höchstens 90 Tage je Zeitraum von 180 Tagen im Hoheitsgebiet der Schengen-Staaten aufhalten.
-Art. 1895
+Schengener Grenzkodex95 höchstens 90 Tage je Zeitraum von 180 Tagen im Hoheitsgebiet der Schengen-Staaten aufhalten.
+Art. 1896
 
 Rückreisevisa
 
@@ -979,19 +976,26 @@ Das SEM sowie auf dessen Weisung die zuständigen kantonalen Ausländerbehörden
 können Ausländerinnen und Ausländern, deren Anwesenheit in der Schweiz nicht
 durch eine Aufenthalts- oder Niederlassungsbewilligung geregelt ist, Rückreisevisa
 erteilen, wenn:
+a.
 
-93
 94
 95
 96
 
 14
 
-a.
-
 die Ausländerinnen und Ausländer die Voraussetzungen für den Aufenthalt
 in der Schweiz erfüllen, aber vorläufig noch über keine Aufenthalts- oder
 Niederlassungsbewilligung verfügen;
+Fassung gemäss Ziff. I der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013
+(AS 2013 2733).
+Siehe Fussnote zu Art. 2 Abs. 1.
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+
+Einreise und Visumerteilung. V
+
+142.204
 
 b.
 
@@ -999,30 +1003,18 @@ den Ausländerinnen und Ausländern der Aufenthalt im Verlauf des Bewilligungsve
 
 c.
 
-die Voraussetzungen nach Artikel 4 der Verordnung vom 20. Januar 201096
+die Voraussetzungen nach Artikel 4 der Verordnung vom 20. Januar 201097
 über die Ausstellung von Reisedokumenten für ausländische Personen erfüllt
 sind.
 
-Fassung gemäss Ziff. I der V vom 14. Aug. 2013, in Kraft seit 18. Okt. 2013
-(AS 2013 2733).
-Siehe Fussnote zu Art. 2 Abs. 1.
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-SR 143.5
-
-Einreise und Visumerteilung. V
-
-142.204
-
-Art. 1997
+Art. 1998
 
 5. Abschnitt: Verfahren an der Grenze
 Art. 20
 
 Überschreiten der Grenze
 
-Die Regelung der Ein- und der Ausreise richtet sich nach dem Schengener Grenzkodex98.99 Vorbehalten bleiben die zollrechtlichen Vorschriften nach dem Zollgesetz
-vom 18. März 2005100 und die entsprechenden Ausführungsbestimmungen.
+Die Regelung der Ein- und der Ausreise richtet sich nach dem Schengener Grenzkodex99.100 Vorbehalten bleiben die zollrechtlichen Vorschriften nach dem Zollgesetz vom 18. März 2005101 und die entsprechenden Ausführungsbestimmungen.
 Art. 21
 
 Schengener Aussengrenzen
@@ -1033,7 +1025,7 @@ für die Personenkontrollen zuständigen Behörden des Bundes und der Kantone so
 dem Bundesamt für Zivilluftfahrt die Schengener Aussengrenzen der Schweiz fest.
 2 Die Regelung der Personenkontrollen an den Schengener Aussengrenzen bei der
 
-Ein- und Ausreise auf dem Land- und Luftweg richtet sich nach Anhang VI Ziffern 1 und 2 des Schengener Grenzkodex101.102
+Ein- und Ausreise auf dem Land- und Luftweg richtet sich nach Anhang VI Ziffern 1 und 2 des Schengener Grenzkodex102.103
 3 Für Einreisen an Flugplätzen, die nicht zu den Schengener Aussengrenzen gehö-
 
 ren, wird eine vorgängige Bewilligung der für die Personenkontrollen am Landeort
@@ -1042,18 +1034,10 @@ Art. 22
 
 Wiedereinführung von Grenzkontrollen an den Binnengrenzen
 
-1 Sind die nach Artikel 23 Absatz 1 des Schengener Grenzkodex103 vorgesehenen
+1 Sind die nach Artikel 23 Absatz 1 des Schengener Grenzkodex104 vorgesehenen
 
 Voraussetzungen erfüllt, so entscheidet der Bundesrat über die Wiedereinführung
-der Grenzkontrollen an den Binnengrenzen.104
-2 In dringenden Fällen ordnet das EJPD kurzfristig die sofort notwendigen Mass-
-
-nahmen zur Wiedereinführung von Grenzkontrollen an. Es unterrichtet den Bundesrat umgehend darüber.105
-3 Die
-
-Grenzkontrollen an den Binnengrenzen werden vom Grenzwachtkorps im
-Einvernehmen mit den Grenzkantonen durchgeführt.
-
+der Grenzkontrollen an den Binnengrenzen.105
 97
 98
 99
@@ -1064,6 +1048,7 @@ Einvernehmen mit den Grenzkantonen durchgeführt.
 104
 105
 
+SR 143.5
 Aufgehoben durch Ziff. I der V vom 14. Sept. 2012, mit Wirkung seit 1. Okt. 2012
 (AS 2012 4891).
 Siehe Fussnote zu Art. 2 Abs. 1.
@@ -1076,15 +1061,21 @@ Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 Siehe Fussnote zu Art. 2 Abs. 1.
 Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5763).
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
-(AS 2010 1205).
 
 15
 
 142.204
-Art. 23
 
 Migration
+
+2 In dringenden Fällen ordnet das EJPD kurzfristig die sofort notwendigen Mass-
+
+nahmen zur Wiedereinführung von Grenzkontrollen an. Es unterrichtet den Bundesrat umgehend darüber.106
+3 Die
+
+Grenzkontrollen an den Binnengrenzen werden vom Grenzwachtkorps im
+Einvernehmen mit den Grenzkantonen durchgeführt.
+Art. 23
 
 Zuständigkeit für die Personenkontrollen
 
@@ -1094,74 +1085,106 @@ Binnengrenzen.
 2 Das Grenzwachtkorps erledigt die Personenkontrollen an der Grenze sowohl im
 
 Rahmen seiner ordentlichen Aufgaben als auch gemäss den Vereinbarungen zwischen dem Eidgenössischen Finanzdepartement und den Kantonen (Art. 9 Abs. 2
-AuG und Art. 97 des Zollgesetzes vom 18. März 2005106).
+AuG und Art. 97 des Zollgesetzes vom 18. März 2005107).
 3 Das SEM kann die Grenzkontrollorgane ermächtigen, die Einreiseverweigerung
 
 nach Artikel 65 Absatz 2 AuG auszufertigen und zu eröffnen.
 4 Die
 
 Kantone können das Grenzwachtkorps ermächtigen, die Wegweisungsverfügung nach Artikel 64 Absatz 1 Buchstaben a und b AuG auszufertigen und zu
-eröffnen.107
+eröffnen.108
 
-Art. 24108
+Art. 24109
 
-6. Abschnitt:
-Sorgfalts- und Betreuungspflicht der Beförderungsunternehmen
+6. Abschnitt:110
+Sorgfalts- und Betreuungspflicht der Luftverkehrsunternehmen
 Art. 25
 
 Umfang der Sorgfaltspflicht
 
-1 Als zumutbare Vorkehren für Luftverkehrs-, Strassentransport- und Schifffahrts-
+1 Als zumutbare Vorkehren für Luftverkehrsunternehmen nach Artikel 92 Absatz 1
 
-unternehmen (Beförderungsunternehmen) nach Artikel 92 Absatz 2 AuG gelten:
+AuG gelten die folgenden Massnahmen:
+
+106
+107
+108
+109
+110
+
+16
+
 a.
 
-die Kontrolle der Gültigkeit der Reisedokumente und Visa vor der Abreise;
+sorgfältige Auswahl, Instruktion und Überwachung des Personals;
 
 b.
 
-das Erkennen von Fälschungen unter Einsatz einfacher und zweckmässiger
-Hilfsmittel, sofern dem Beförderungsunternehmen die Fälschungsmerkmale
-mitgeteilt wurden.
+zweckmässige Organisation des Check-in und der Einsteigekontrolle und
+Bereitstellung der erforderlichen technischen Ausstattung.
 
-2 Das
+Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
+(AS 2010 1205).
+SR 631.0
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+Aufgehoben durch Ziff. I der V vom 14. Sept. 2012, mit Wirkung seit 1. Okt. 2012
+(AS 2012 4891).
+Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 3035).
 
-SEM kann von den Beförderungsunternehmen zusätzliche Massnahmen
-verlangen, wenn:
+Einreise und Visumerteilung. V
+
+142.204
+
+2 Mit den Massnahmen nach Absatz 1 ist sicherzustellen, dass:
+
+a.
+
+die erforderlichen Reisedokumente, Visa und Aufenthaltstitel vor der Abreise hinsichtlich Gültigkeit für die Einreise in den Schengen-Raum oder für
+die Durchreise durch die internationalen Transitzonen der Flughäfen kontrolliert werden;
+
+b.
+
+Fälschungen oder Verfälschungen von Reisedokumenten, Visa oder Aufenthaltstiteln, die für geschulte Personen mit durchschnittlichem Sehvermögen
+von blossem Auge erkennbar sind, erkannt werden;
+
+c.
+
+erkannt wird, wenn ein Reisedokument, Visum oder Aufenthaltstitel offensichtlich nicht der zu befördernden Person zusteht;
+
+d.
+
+sich die zulässigen Aufenthaltstage oder Einreisen aufgrund der Stempelungen des Reisedokuments ermitteln lassen.
+
+3 Das SEM kann von den Luftverkehrsunternehmen zusätzliche Massnahmen ver-
+
+langen, wenn:
 a.
 
 bei bestimmten Verkehrsverbindungen ein erhebliches Migrationsrisiko besteht; oder
 
 b.
 
-die Anzahl der Personen, die nicht über die für die Durch-, Ein- oder Ausreise erforderlichen Reisedokumente und Visa verfügen, stark ansteigt.
+die Anzahl der Personen stark ansteigt, die nicht über die für die Einreise in
+den Schengen-Raum oder für die Durchreise durch die internationalen Transitzonen der Flughäfen erforderlichen Reisedokumente, Visa und Aufenthaltstitel verfügen.
 
+4 Als zusätzliche Massnahme gilt insbesondere das Erstellen von Kopien von Reise-
+
+dokumenten, Visa oder Aufenthaltstiteln vor dem Abflug.
 Art. 26
 
-Vereinbarungen mit Beförderungsunternehmen
+Modalitäten der Zusammenarbeit
 
-1 Das SEM kann mit Beförderungsunternehmen Vereinbarungen abschliessen über:
+1 Die Modalitäten der Zusammenarbeit nach Artikel 94 Absatz 1 AuG umfassen
 
-106
-107
-
-SR 631.0
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-108 Aufgehoben durch Ziff. I der V vom 14. Sept. 2012, mit Wirkung seit 1. Okt. 2012
-(AS 2012 4891).
-
-16
-
-Einreise und Visumerteilung. V
-
-142.204
-
+namentlich:
 a.
 
 die Mitwirkung des SEM bei der beruflichen Aus- und Weiterbildung auf
 dem Gebiet der einschlägigen Rechtsvorschriften sowie der Methoden zur
-Verhinderung der Einreise von Personen ohne die erforderlichen Reisedokumente und Visa;
+Verhinderung der Einreise von Personen, die nicht über die erforderlichen
+Reisedokumente, Visa und Aufenthaltstitel verfügen;
 
 b.
 
@@ -1169,31 +1192,23 @@ die Beratung durch das SEM im Hinblick auf die Prävention und die Erkennung von
 
 c.
 
-die Sorgfaltspflicht der Beförderungsunternehmen nach Artikel 92 AuG und
-die Zusammenarbeit mit den Behörden bei der Kontrolle der Reisedokumente und Visa;
+die Durchführung des Rückweisungsverfahrens und die Umsetzung der Betreuungs- und Rückbeförderungspflicht der Luftverkehrsunternehmen bei
+Passagieren, denen die Ein- oder Durchreise verweigert wurde;
 
 d.
 
-das Rückweisungsverfahren und die Betreuungs- und Rückbeförderungspflicht der Beförderungsunternehmen bei Passagieren, denen die Ein- oder
-Durchreise verweigert wurde;
+die Zusammenarbeit der Luftverkehrsunternehmen mit den Behörden betreffend die Ausschaffung von Personen in ihren Heimat- oder Herkunftsstaat
+oder in einen Drittstaat.
 
-e.
+2 Wurden kostendeckende Pauschalen nach Artikel 94 Absatz 2 Buchstabe b AuG
 
-die Einführung von kostendeckenden Pauschalen anstelle der Lebenshaltungs- und Betreuungskosten nach Artikel 93 AuG;
+vereinbart, so übernimmt das SEM die Lebenshaltungs- und Betreuungskosten der
+Passagiere nach Artikel 93 AuG.
+17
 
-f.
+142.204
 
-die Zusammenarbeit der Beförderungsunternehmen mit den Behörden betreffend die Ausschaffung von Personen in ihren Heimat- oder Herkunftsstaat oder in einen Drittstaat;
-
-g.
-
-das Vorgehen bei Streitigkeiten.
-
-2 Wurden kostendeckende Pauschalen nach Absatz 1 Buchstabe e vereinbart, so
-
-übernimmt das SEM die Lebenshaltungs- und Betreuungskosten der Passagiere nach
-Artikel 93 AuG. Bei einer leichten Sorgfaltspflichtverletzung durch das Beförderungsunternehmen ist die Busse nach Artikel 120a AuG in der Pauschale nach
-Absatz 1 Buchstabe e enthalten.
+Migration
 
 7. Abschnitt: Zuständige Behörden
 Art. 27
@@ -1218,24 +1233,19 @@ tik.
 5 Es ist für alle weiteren Aufgaben zuständig, die keiner anderen Bundesbehörde
 
 zugewiesen werden.
-17
-
-142.204
 Art. 28
-
-Migration
 
 Auslandvertretungen
 
 1 Die Auslandvertretungen können unter Vorbehalt von Absatz 2 und Artikel 30 das
 
 Visum für einen höchstens 90 Tagen dauernden bewilligungsfreien Aufenthalt
-ausstellen.109
+ausstellen.111
 2 Zur Koordination der Praxis im Visumverfahren, insbesondere zur Wahrung der
 
 öffentlichen Sicherheit und Ordnung und zur Wahrung der inneren und äusseren
-Sicherheit der Schweiz, kann das SEM in Weisungen bestimmen, welche Visumgesuche die Auslandvertretungen den zuständigen Behörden zum Entscheid unterbreiten müssen.110
-Art. 29111
+Sicherheit der Schweiz, kann das SEM in Weisungen bestimmen, welche Visumgesuche die Auslandvertretungen den zuständigen Behörden zum Entscheid unterbreiten müssen.112
+Art. 29113
 
 Für die Kontrolle der Einreisevoraussetzungen zuständige Behörden
 
@@ -1245,7 +1255,23 @@ Ausländerinnen und Ausländern ausnahmsweise ein Visum an den Schengener
 Aussengrenzen ausstellen, wenn:
 a.
 
-die Ausländerinnen und Ausländer die Einreisevoraussetzungen nach Artikel 5 Absatz 1 Buchstaben a und c‒e des Schengener Grenzkodex112 erfüllen;
+111
+
+die Ausländerinnen und Ausländer die Einreisevoraussetzungen nach Artikel 5 Absatz 1 Buchstaben a und c‒e des Schengener Grenzkodex114 erfüllen;
+
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+112 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
+(AS 2010 1205).
+113 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+114 Siehe Fussnote zu Art. 2 Abs. 1.
+
+18
+
+Einreise und Visumerteilung. V
+
+142.204
 
 b.
 
@@ -1266,7 +1292,7 @@ wird.
 Seeleuten, die sich auf der Durchreise befinden und ein Visum benötigen, an den
 Schengener Aussengrenzen ein Visum zum Zwecke der Durchreise ausstellen, wenn
 die Seeleute die Voraussetzungen nach Absatz 1 erfüllen. Die Behörden stellen vor
-der Visumausstellung sicher, dass die erforderlichen Informationen über die betreffenden Seeleute anhand des Formulars nach Anhang IX Teil 2 des EG-Visakodex113
+der Visumausstellung sicher, dass die erforderlichen Informationen über die betreffenden Seeleute anhand des Formulars nach Anhang IX Teil 2 des EG-Visakodex115
 ausgetauscht wurden.
 4 Die für die Kontrolle der Einreisevoraussetzungen zuständigen Behörden können
 
@@ -1274,29 +1300,7 @@ Belege zum Nachweis der geltend gemachten unvorhersehbaren zwingenden Einreisegr
 5 Wird ein Visum verweigert, so erlässt die für die Kontrolle der Einreisevorausset-
 
 zungen zuständige Behörde eine Verfügung.
-
-109
-110
-111
-112
-113
-
-18
-
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
-(AS 2010 1205).
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-Siehe Fussnote zu Art. 2 Abs. 1.
-Siehe Fussnote zu Art. 3 Abs. 2.
-
-Einreise und Visumerteilung. V
-
 Art. 30
-
-142.204
 
 EDA
 
@@ -1312,15 +1316,30 @@ in die Schweiz einreisen oder durch die Schweiz durchreisen;
 
 c.
 
-Personen, die aufgrund des Völkerrechts oder aufgrund von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007114 Vorrechte, Immunitäten
+Personen, die aufgrund des Völkerrechts oder aufgrund von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007116 Vorrechte, Immunitäten
 und Erleichterungen geniessen.
 
-Art. 31115
+Art. 31117
 
 Aufsicht
 
 1 Das EDA und das EJPD beaufsichtigen den Vollzug der Visumbestimmungen.
 2 Das EJPD beaufsichtigt den Vollzug der übrigen Einreisebestimmungen.
+
+115
+116
+117
+
+Siehe Fussnote zu Art. 3 Abs. 2.
+SR 192.12
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+
+19
+
+142.204
+
+Migration
 
 8. Abschnitt: Zusammenarbeit der Behörden
 Art. 32
@@ -1346,24 +1365,37 @@ d.
 
 den kantonalen Ausländerbehörden;
 
-e.116 dem Nachrichtendienst des Bundes.
-2 Verlangt ein Schengen-Staat eine Konsultation (Art. 22 EG-Visakodex117), so
+e.118 dem Nachrichtendienst des Bundes.
+2 Verlangt ein Schengen-Staat eine Konsultation (Art. 22 EG-Visakodex119), so
 leitet die zuständige Auslandvertretung das Visumgesuch an das SEM weiter. Dieses
 übermittelt es an die zuständige ausländische Behörde. Das Verfahren richtet sich
-nach Artikel 22 des EG-Visakodex.118
+nach Artikel 22 des EG-Visakodex.120
 3 Das SEM unterrichtet in den nach den Artikeln 31 und 34 des EG-Visakodex
 
-vorgesehenen Fällen die anderen Schengen-Staaten.119
-114
-115
-116
-117
+vorgesehenen Fällen die anderen Schengen-Staaten.121
+Art. 33
+
+Stellvertretung im Visumverfahren
+
+1 Für die Regelung der Stellvertretung im Visumverfahren zwischen den Ausland-
+
+vertretungen der Schengen-Staaten gelten die Artikel 5 Absatz 4 und 8 des EGVisakodex122. Vorbehalten bleiben besondere bilaterale Abkommen.123
+2 Das EDA kann im Einvernehmen mit dem EJPD mit den Schengen-Staaten Ver-
+
+träge über die gegenseitige Stellvertretung im Visumverfahren abschliessen. Es
+berücksichtigt dabei die völkerrechtlichen Verpflichtungen sowie die Gesamtheit der
+Beziehungen der Schweiz zu den betroffenen Staaten.124
+
 118
 119
+120
+121
+122
+123
+124
 
-SR 192.12
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
+20
+
 Eingefügt durch Anhang 4 Ziff. II 6 der V vom 4. Dez. 2009 über den Nachrichtendienst
 des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
@@ -1371,30 +1403,22 @@ Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 (AS 2010 1205).
 Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
 (AS 2010 1205).
+Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
+Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
+(AS 2010 1205).
+Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5097).
 
-19
+Einreise und Visumerteilung. V
+
+Art. 34125
 
 142.204
-Art. 33
-
-Migration
-
-Stellvertretung im Visumverfahren
-
-1 Für die Regelung der Stellvertretung im Visumverfahren zwischen den Ausland-
-
-vertretungen der Schengen-Staaten gelten die Artikel 5 Absatz 4 und 8 des EGVisakodex120. Vorbehalten bleiben besondere bilaterale Abkommen.121
-2 Das EDA kann im Einvernehmen mit dem EJPD mit den Schengen-Staaten Ver-
-
-träge über die gegenseitige Stellvertretung im Visumverfahren abschliessen. Es
-berücksichtigt dabei die völkerrechtlichen Verpflichtungen sowie die Gesamtheit der
-Beziehungen der Schweiz zu den betroffenen Staaten.122
-Art. 34123
 
 Konsularische Zusammenarbeit vor Ort
 
 Für die Zusammenarbeit im Visumverfahren zwischen den Auslandvertretungen der
-Schengen-Staaten gilt Artikel 48 des EG-Visakodex124.
+Schengen-Staaten gilt Artikel 48 des EG-Visakodex126.
 Art. 35
 
 Innerstaatliche Zusammenarbeit der Behörden
@@ -1415,16 +1439,6 @@ Aussengrenzen am Flughafen eine automatisierte Grenzkontrolle durchführen, um
 die Personenkontrollen zu vereinfachen.
 2 Bei der automatisierten Grenzkontrolle werden:
 
-120
-121
-122
-123
-124
-125
-126
-
-20
-
 a.
 
 die biometrischen Daten, die in der Teilnehmerkarte oder dem biometrischen
@@ -1433,24 +1447,9 @@ reisenden Person abgeglichen; und
 
 b.
 
-die Personendaten im automatisierten Fahndungssystem (RIPOL) nach Artikel 1 der RIPOL-Verordnung vom 15. Oktober 2008125 und im Schengener
-Informationssystem (SIS) nach der N-SIS-Verordnung vom 7. Mai 2008126
+die Personendaten im automatisierten Fahndungssystem (RIPOL) nach Artikel 1 der RIPOL-Verordnung vom 15. Oktober 2008127 und im Schengener
+Informationssystem (SIS) nach der N-SIS-Verordnung vom 7. Mai 2008128
 überprüft.
-
-Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
-(AS 2010 1205).
-Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Dez. 2009
-(AS 2009 5097).
-Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
-(AS 2010 1205).
-Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
-SR 361.0
-SR 362.0
-
-Einreise und Visumerteilung. V
-
-142.204
 
 3 Ist eine Person im RIPOL oder im SIS verzeichnet, so ist die Ein- oder Ausreise
 
@@ -1464,7 +1463,29 @@ Teilnahme an der automatisierten Grenzkontrolle
 1 An der automatisierten Grenzkontrolle können ausschliesslich Personen teilneh-
 
 men, die:
-a.127 die Schweizer Staatsangehörigkeit haben oder sich auf das Freizügigkeitsabkommen vom 21. Juni 1999128 berufen können;
+a.129 die Schweizer Staatsangehörigkeit haben oder sich auf das Freizügigkeitsabkommen vom 21. Juni 1999130 berufen können;
+125
+126
+127
+128
+129
+130
+
+Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 5. April 2010
+(AS 2010 1205).
+Siehe Fussnote zu Art. 5 Abs. 1 Bst. a.
+SR 361.0
+SR 362.0
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+SR 0.142.112.681
+
+21
+
+142.204
+
+Migration
+
 b.
 
 volljährig sind;
@@ -1508,19 +1529,7 @@ schen Daten mehr aufbewahrt.
 4 Der Inhalt des Datenchips der Teilnehmerkarte ist durch geeignete Massnahmen zu
 
 schützen.
-
-127
-
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-128 SR 0.142.112.681
-
-21
-
-142.204
 Art. 39
-
-Migration
 
 Informationssystem
 
@@ -1529,6 +1538,8 @@ Informationssystem
 system zur Bearbeitung von Daten der Personen, die sich für die automatisierte
 Grenzkontrolle registrieren lassen.
 2 Im Informationssystem können die folgenden Daten bearbeitet werden:
+
+22
 
 a.
 
@@ -1554,6 +1565,8 @@ f.
 
 Nationalität;
 
+Einreise und Visumerteilung. V
+
 g.
 
 Zivilstand;
@@ -1573,6 +1586,8 @@ Registrierungs- und Erfassungsdatum;
 k.
 
 Berechtigung zur Teilnahme an der automatisierten Grenzkontrolle.
+
+142.204
 
 3 Im Informationssystem werden zudem Journale geführt über die bei der Registrie-
 
@@ -1606,16 +1621,10 @@ im Informationssystem erfassten Daten einer Person werden unverzüglich
 gelöscht, wenn:
 a.
 
-22
-
 die Person auf die weitere Teilnahme an der automatisierten Grenzkontrolle
 verzichtet;
 
-Einreise und Visumerteilung. V
-
 b.
-
-142.204
 
 bekannt wird, dass die Teilnahmevoraussetzungen nach Artikel 37 Absatz 1
 nicht mehr erfüllt sind.
@@ -1631,11 +1640,19 @@ Rechte der Betroffenen
 sich die Rechte der Betroffenen, namentlich das Auskunftsrecht und das Recht,
 Daten berichtigen oder löschen zu lassen, nach dem für den Flughafen geltenden
 kantonalen Datenschutzgesetz.
+
+23
+
+142.204
+
+Migration
+
 2 Soweit
 
 die kantonalen Datenschutzvorschriften keinen angemessenen Schutz
-gewährleisten, findet das Bundesgesetz vom 19. Juni 1992129 über den Datenschutz
+gewährleisten, findet das Bundesgesetz vom 19. Juni 1992131 über den Datenschutz
 Anwendung.
+
 3 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei der für die Grenzkontrollen zuständigen Behörde einzureichen.
 
 Art. 43
@@ -1649,9 +1666,9 @@ sich die Datensicherheit nach dem für den Flughafen geltenden kantonalen Datens
 
 die kantonalen Datenschutzvorschriften keinen angemessenen Schutz
 gewährleisten, richtet sich die Datensicherheit nach der Verordnung vom 14. Juni
-1993130 zum Bundesgesetz über den Datenschutz, nach dem Abschnitt über die
+1993132 zum Bundesgesetz über den Datenschutz, nach dem Abschnitt über die
 Informatiksicherheit in der Bundesinformatikverordnung vom 26. September
-2003131 sowie nach den Empfehlungen des Informatikstrategieorgans des Bundes.
+2003133 sowie nach den Empfehlungen des Informatikstrategieorgans des Bundes.
 3 Die zuständigen Behörden treffen in ihrem Bereich die angemessenen organisatori-
 
 schen und technischen Massnahmen zur Sicherung der Personendaten.
@@ -1666,25 +1683,8 @@ Flughafen geltenden kantonalen Datenschutzgesetz.
 2 Soweit
 
 die kantonalen Datenschutzvorschriften keinen angemessenen Schutz
-gewährleisten, findet das Bundesgesetz vom 19. Juni 1992132 über den Datenschutz
+gewährleisten, findet das Bundesgesetz vom 19. Juni 1992134 über den Datenschutz
 Anwendung.
-
-129
-130
-131
-
-SR 235.1
-SR 235.11
-[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
-AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
-9. Dez. 2011 (SR 172.010.58).
-132 SR 235.1
-
-23
-
-142.204
-
-Migration
 
 3 Die Daten müssen so bearbeitet werden, dass jegliche Zuordnung zu den betroffe-
 
@@ -1697,7 +1697,24 @@ Gesichtserkennungssystem
 
 Die für die Grenzkontrollen zuständigen Behörden können als technisches Erkennungsverfahren nach Artikel 103 Absatz 1 AuG ein Gesichtserkennungssystem
 betreiben. Es beruht auf einem biometrischen Verfahren zur Vermessung der Gesichter ankommender Personen am Flughafen.
+131
+132
+133
+
+SR 235.1
+SR 235.11
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
+AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
+9. Dez. 2011 (SR 172.010.58).
+134 SR 235.1
+
+24
+
+Einreise und Visumerteilung. V
+
 Art. 46
+
+142.204
 
 Inhalt des Gesichtserkennungssystems
 
@@ -1757,13 +1774,6 @@ Voraussetzungen für die Datenabfrage
 
 Die im Gesichtserkennungssystem gespeicherten Daten dürfen abgefragt werden zur
 Feststellung der Identität oder der Herkunft einer Person, die:
-
-24
-
-Einreise und Visumerteilung. V
-
-142.204
-
 a.
 
 im Transitbereich des Flughafens polizeilich kontrolliert wird, dort ein
@@ -1778,14 +1788,20 @@ Art. 49
 
 Vorgehen bei der Datenabfrage
 
-1 Sind die Voraussetzungen nach den Artikeln 47 und 48 erfüllt, so wird eine Ein-
+1 Sind die Voraussetzungen nach den Artikeln 47 und 48 erfüllt, so wird eine vom
 
-zelbildaufnahme vom Gesicht der betreffenden Person erstellt. Das Gesichtserkennungssystem vermisst die Einzelbildaufnahme und vergleicht die daraus gewonnenen Daten mit den im Gesichtserkennungssystem gespeicherten biometrischen
-Daten.
+Gesicht der betreffenden Person erstellt. Das Gesichtserkennungssystem vermisst
+die Einzelbildaufnahme und vergleicht die daraus gewonnenen Daten mit den im
+Gesichtserkennungssystem gespeicherten biometrischen Daten.
 2 Stimmen die biometrischen Daten überein, so zeigt das Gesichtserkennungssystem
 
 die Daten nach Artikel 46 Absatz 1 an.
+25
+
+142.204
 Art. 50
+
+Migration
 
 Datenbekanntgabe
 
@@ -1833,33 +1849,39 @@ Rechte der Betroffenen, Datensicherheit, Statistik und Auswertung
 Die Rechte der Betroffenen, die Datensicherheit, die Statistik und die Auswertung
 richten sich sinngemäss nach den Artikeln 41 Absatz 3 und 4244.
 
-25
-
-142.204
-
-Migration
-
-10a. Abschnitt:133 Dokumentenberaterinnen und -berater
+10a. Abschnitt:135 Dokumentenberaterinnen und -berater
 Art. 53a
 
-Abkommen über den Einsatz von Dokumentenberaterinnen
-und -beratern
+Abkommen über den Einsatz von Dokumentenberaterinnen und
+-beratern
 
 1 Das EJPD kann im Einvernehmen mit dem EDA, dem Eidgenössischen Finanz-
 
 departement (EFD) und den zuständigen Grenzkontrollbehörden mit ausländischen
 Staaten Abkommen über den Einsatz von Dokumentenberaterinnen und -beratern
 (Art. 100a Abs. 3 AuG) abschliessen.
+
+135
+
+26
+
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5763).
+
+Einreise und Visumerteilung. V
+
+142.204
+
 2 In den Abkommen nach Absatz 1 ist namentlich festzulegen, welchen Tätigkeiten
 
 die Dokumentenberaterinnen und -berater im Hoheitsgebiet des anderen Staates
 nachgehen dürfen, wie sie sich anmelden müssen und welchen Status sie innehaben.
 Art. 53b
 
-Zusammenarbeit134
+Zusammenarbeit136
 
 Das SEM, die entsendenden Grenzkontrollbehörden und die konsularische Direktion
-des EDA (KD) regeln ihre Zusammenarbeit, insbesondere:135
+des EDA (KD) regeln ihre Zusammenarbeit, insbesondere:137
 a.
 
 die Modalitäten für die Entsendung der schweizerischen Dokumentenberaterinnen und -berater;
@@ -1873,7 +1895,7 @@ c.
 die Modalitäten für den Einsatz der ausländischen Dokumentenberaterinnen
 und -berater in der Schweiz.
 
-Art. 53c136
+Art. 53c138
 
 Einsatz schweizerischer Dokumentenberaterinnen und -berater
 im Ausland
@@ -1889,9 +1911,6 @@ Grenzkontrollbehörden und der KD.
 trollbehörde mit ausländischen Entsendungsbehörden Vereinbarungen über die
 operative Zusammenarbeit am Einsatzort abschliessen. Die Vereinbarungen können
 namentlich beinhalten:
-
-133
-
 a.
 
 die Festlegung gemeinsamer Ziele;
@@ -1900,29 +1919,29 @@ b.
 
 die Regelung des Informationsaustausches unter den Dokumentenberaterinnen und -beratern;
 
-Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5763).
-134 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-135 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-136 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-
-26
-
-Einreise und Visumerteilung. V
-
 c.
-
-142.204
 
 die Regelung von gegenseitigen Ausbildungen am Einsatzort.
 
 3 Die entsendenden Grenzkontrollbehörden sind für die operative Umsetzung der
 
 Einsätze der Dokumentenberaterinnen und -berater zuständig.
-Art. 53d137
+
+136
+
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+137 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+138 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+
+27
+
+142.204
+Art. 53d139
+
+Migration
 
 Einsatz ausländischer Dokumentenberaterinnen und -berater
 in der Schweiz
@@ -1957,43 +1976,48 @@ Art. 54
 1 Die Verfügungen nach den Artikeln 12 Absatz 3, 15 Absätze 1 und 2 und 29
 
 Absatz 5 werden im Namen des SEM (Art. 27) oder des EDA (Art. 30) mit dem
-Standardformular nach Anhang VI des EG-Visakodex138 erlassen.139
+Standardformular nach Anhang VI des EG-Visakodex140 erlassen.141
 2 Wird einer Ausländerin oder einem Ausländer im Rahmen einer Kontrolle der
 
 Einreisevoraussetzungen am Flughafen die Einreise in die Schweiz verweigert, so
 erlässt das SEM eine beschwerdefähige Verfügung nach Artikel 65 Absatz 2 AuG.
 3 Gegen Verfügungen der kantonalen Ausländerbehörden nach Artikel 13b stehen
 
-die kantonalen Rechtswege offen.140
-
-137
-
-Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-138 Siehe Fussnote zu Art. 3 Abs. 2.
-139 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-140 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-
-27
-
-142.204
-
-Migration
+die kantonalen Rechtswege offen.142
 
 12. Abschnitt: Schlussbestimmungen
 Art. 55
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Oktober 2007141 über das Einreise- und Visumverfahren
+Die Verordnung vom 24. Oktober 2007143 über das Einreise- und Visumverfahren
 wird aufgehoben.
+139
+140
+141
+142
+143
+
+28
+
+Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+Siehe Fussnote zu Art. 3 Abs. 2.
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+[AS 2007 5537 6657 Anhang Ziff. 3]
+
+Einreise und Visumerteilung. V
+
 Art. 56
+
+142.204
 
 Änderung des bisherigen Rechts
 
-…142
+…144
 Art. 57
 
 Übergangsbestimmung
@@ -2006,54 +2030,55 @@ Inkrafttreten
 
 Diese Verordnung tritt am 12. Dezember 2008 in Kraft.
 
-141
-142
+144
 
-28
-
-[AS 2007 5537 6657 Anhang Ziff. 3]
 Die Änderung kann unter AS 2008 5441 konsultiert werden.
 
-Einreise und Visumerteilung. V
+29
 
 142.204
+
+Migration
+
 Anhang 1
 (Art. 1 Abs. 2)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-143
-144
 145
 146
 147
+148
+149
+
+30
 
 a.
 
-Abkommen vom 26. Oktober 2004143 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 2004145 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 2004144 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 2004146 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 2004145 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004147 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 2005146 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 2005148 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 2008147 zwischen der Europäischen Union, der
+Protokoll vom 28. Februar 2008149 zwischen der Europäischen Union, der
 Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
 Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
@@ -2064,13 +2089,11 @@ SR 0.362.32
 SR 0.362.33
 SR 0.362.311
 
-29
-
 142.204
 
-Migration
+Einreise und Visumerteilung. V
 
-Anhang 2148
+Anhang 2150
 (Art. 4 Bst. a)
 
 Staaten, deren Staatsangehörige ab dem ersten Tag der
@@ -2083,18 +2106,18 @@ Montenegro
 Serbien
 Taiwan (Chinesisches Taipei)
 
-148
-
-30
+150
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1867).
 
+31
+
 142.204
 
-Einreise und Visumerteilung. V
+Migration
 
-Anhang 3149
+Anhang 3151
 (Art. 4 Bst. b)
 
 Staaten und Gebietskörperschaften, deren Angehörige ab dem
@@ -2163,15 +2186,9 @@ Nicaragua
 Panama
 Paraguay
 Republik Korea
-149
-
-Eingefügt durch Ziff. II der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1867).
-
-31
-
-142.204
+151
 
 32
 
-Migration
+Eingefügt durch Ziff. II der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1867).
