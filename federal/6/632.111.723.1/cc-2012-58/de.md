@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20150701-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Juli 2015)
+vom 9. Januar 2012 (Stand am 1. Oktober 2015)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -131,8 +131,11 @@ Preisunterschied
 Schweiz – EU
 Fr./100 kg
 
-Kürzungs- Preisunterschied
-faktor in % nach Kürzung
+Kürzungsfaktor
+in %
+
+Preisunterschied
+nach Kürzung
 
 Maximaler PreisMassgebender Preisunterunterschied gemäss schied Schweiz – EU
 6
@@ -143,27 +146,27 @@ MMP
 VMP
 BUT
 
-216.60
-340.45
-728.15
+231.60
+384.30
+747.05
 
-35
-35
-35
+15
+15
+15
+
+196.85
+326.65
+635.00
 
 79.30
 255.55
 665.70
 
-140.80
-221.30
-473.30
-
  
 
 79.30
-221.30
-473.30
+255.55
+635.00
 
 2.2 Ausfuhren in andere Länder
 Kurzbezeichnung
@@ -186,13 +189,13 @@ Fr./100 kg
 Kürzungs- Preisunterschied
 faktor in % nach Kürzung
 
-216.25
-375.40
-739.80
+241.45
+422.00
+781.80
 
-35
-35
-35
+15
+15
+15
 
 Massgebender Preisunterschied Schweiz –
 andere Länder
@@ -201,17 +204,18 @@ andere Länder
 
 Fr./100 kg cWelt
 
-140.55
-244.00
-480.85
+205.25
+358.70
+664.55
 
-140.55
-244.00
-480.85
+205.25
+358.70
+664.55
 
-Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2343).
+Fassung gemäss Ziff. I der V des EFD vom 2. Juni 2014 (AS 2014 1395). Bereinigt gemäss Ziff. I der V des EFD vom 2. Okt. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3809).
 SR 632.10 Anhang
-Prot. Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2).
+Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse
+vom 22. Juli 1972 (SR 0.632.401.2).
 
 632.111.723.1
 
@@ -246,11 +250,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-634.40
+767.50
 
 =
 
-225.40
+224.00
 
 3.2 Ausfuhren in andere Länder, unter Vorbehalt von Artikel 2 Absatz 2
 Ansatz in
@@ -279,11 +283,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-548.70
+810.50
 
 =
 
-405.30
+591.90
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -314,11 +318,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-573.70
+771.70
 
 =
 
-288.60
+219.60
 
 3
 
@@ -351,11 +355,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-581.90
+803.10
 
 =
 
-370.80
+599.60
 
 5. Abweichend von den Ziffern 3 und 4 gelten für die nachstehend genannten
 Milchgrundstoffe folgende Ansatz-Kürzungen, sofern das verarbeitete Landwirtschaftsprodukt einen Wassergehalt von mehr als 60 Gewichtsprozent aufweist:
@@ -375,18 +379,17 @@ Grundstoffbezeichnung
 Frischmilch
 Frischrahm
 
-Die Ansätze gemäss den Ziffern 3 und 4 werden wie
-folgt reduziert:
-Für Ausfuhren in
-EU-Mitgliedstaaten
+Die Ansätze gemäss den Ziffern 3 und 4 werden wie folgt reduziert:
+Für Ausfuhren
+in EU-Mitgliedstaaten
 
-Für Ausfuhren in
-andere Länder
+Für Ausfuhren
+in andere Länder
 
-43 %
+33 %
 15 %
 
-46 %
+50 %
 15 %
 
 Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe. V des EFD
@@ -420,11 +423,11 @@ c
 8
 
 Ansatz in Fr. je 100 kg
-Für Ausfuhren in
-EU-Mitgliedstaaten
+Für Ausfuhren
+in EU-Mitgliedstaaten
 
-Für Ausfuhren in
-andere Länder
+Für Ausfuhren
+in andere Länder
 
 48.15a
 48.15a
@@ -436,14 +439,14 @@ andere Länder
 48.15a
 28.80c
 
-53.25b
-53.25b
-53.25b
-53.25b
-53.25b
-53.25b
-53.25b
-53.25b
+52.65b
+52.65b
+52.65b
+52.65b
+52.65b
+52.65b
+52.65b
+52.65b
 28.80c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz
