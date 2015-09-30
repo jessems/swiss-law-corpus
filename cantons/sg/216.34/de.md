@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.34"
 title: "Reglement für den Master of Advanced Studies in Supervision und/oder Organisationsberatung"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/83647/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/83651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16937"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Reglement
 für den Master of Advanced Studies in Supervision und/oder
 Organisationsberatung
-vom 19. Februar 2010 (Stand 1. März 2010)
+vom 19. Februar 2010 (Stand 1. Oktober 2015)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -88,6 +88,7 @@ b) Beratung der Interessentinnen und Interessenten;
 c) Orientierung interessierter Institutionen und Personen;
 d) Durchführung der Eignungsabklärung;
 e) Organisation, Begleitung und Betreuung der einzelnen Kurseinheiten;
+ebis)* Formulierung der Kompetenznachweise einschliesslich Kriterienkatalog;
 f) Organisation und Abnahme der Leistungsnachweise und der Prüfungen;
 g) Vorbereitung der Reglemente zuhanden der Vereinbarungspartner;
 h) Qualitätssicherung und Qualitätsentwicklung;
@@ -107,13 +108,13 @@ Die Kursleitung wird von der Studienleitung bestimmt.
 
 Die Kursleitung erfüllt insbesondere folgende Aufgaben:
 a) Planung der Kurstage aufgrund der konzeptionellen Vorgaben;
-b) Durchführung der Kursteile;
 2
 
 2
 
 216.34
-c) Formulierung der Kompetenznachweise einschliesslich Kriterienkatalog;
+b) Durchführung der Kursteile;
+c)* …
 d) Mitarbeit bei der Beurteilung der Kompetenznachweise;
 e) Auswertung der Kursteile aufgrund der Vorgaben der Studienleitung.
 Art. 7
@@ -358,11 +359,11 @@ ein Diplom über den erfolgreichen Abschluss des Diplomlehrgangs.
 1
 
 Sie oder er ist je nach Diplomlehrgang3 berechtigt, folgenden Titel zu führen:
-a) mit DAS Supervision und Coaching: «Diploma of Advanced Studies PHSG in
-Supervision (DAS PHSG)»;
+a)* mit DAS Supervision und Coaching: «Diploma of Advanced Studies PHSG in
+Supervision und Coaching (DAS PHSG)»;
 b) mit DAS Organisationsberatung: «Diploma of Advanced Studies PHSG in Organisationsberatung (DAS PHSG)»;
-c) mit DAS Supervision, Coaching und Organisationberatung: «Diploma of Advanced Studies PHSG in Supervision und Organisationsberatung (DAS
-PHSG)».
+c)* mit DAS Supervision, Coaching und Organisationberatung: «Diploma of Advanced Studies PHSG in Supervision, Coaching und Organisationsberatung
+(DAS PHSG)».
 2
 
 Art. 23
@@ -415,8 +416,7 @@ Angebotene Zertifikatslehrgänge
 
 Es werden folgende Zertifikatslehrgänge angeboten:
 a) CAS I: Grundlagen der Beratung (12 ECTS-Punkte);
-b) CAS II: Beratung von Gruppen und Teams, Führungscoaching, Einzelberatung als Unterstützung von beruflichen Rollen (Wahl von zwei aus drei
-Schwerpunkten, 15 ECTS-Punkte);
+b)* CAS II: Beratung von Gruppen und Teams, Führungscoaching, Einzelberatung als Unterstützung von beruflichen Rollen (15 ECTS-Punkte);
 c) CAS III: Organisationsberatung und Change Management (15 ECTS-Punkte);
 d) CAS IV: Beratungsansätze (15 ECTS-Punkte).
 1
@@ -504,8 +504,9 @@ Art. 32
 
 Prüfungskonferenz
 
-Die Prüfungskonferenz für die Diplomlehrgänge und den MS-Lehrgang setzt sich
-zusammen aus der Studienleitung, der Prorektorin oder dem Prorektor Weiterbildung oder einer durch sie oder ihn bestimmten Vertretung. Ein Mitglied der Studienleitung leitet die Prüfungskonferenz.
+Die Prüfungskonferenz für die Diplomlehrgänge und den MAS-Lehrgang setzt
+sich zusammen aus der Studienleitung, der zuständigen Prorektorin oder dem zuständigen Prorektor oder einer durch sie oder ihn bestimmten Vertretung. Ein
+Mitglied der Studienleitung leitet die Prüfungskonferenz.*
 1
 
 2
@@ -671,18 +672,15 @@ wird mit «bestanden» bzw. «nicht bestanden» bescheinigt.
 Das MAS-Kolloquium kann mit Kostenfolge einmal wiederholt werden.
 
 VI. Aufsicht und Rechtspflege
-Art. 44
+Art. 44*
 
-(6.)
-
-Aufsicht
-
-Die Aufsicht über den MAS-Lehrgang nimmt der Rat der Pädagogischen Hochschule des Kantons St.Gallen wahr.
-1
+…
 
 Art. 45
 
 Rechtspflege
+
+(6.)
 
 Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule des Kantons St.Gallen vom 1. April 2006 5, soweit dieser Erlass
 nichts anderes bestimmt.
@@ -721,29 +719,103 @@ sGS 216.0.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 5, Abs. 2, ebis)
+Art. 6, Abs. 2, c)
+Art. 22, Abs. 2, a)
+Art. 22, Abs. 2, c)
+Art. 25, Abs. 1, b)
+Art. 32, Abs. 1
+Art. 44
 
 Änderungstyp
 Grunderlass
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 nGS-Fundstelle
 45–25
+2015-079
+2015-079
+2015-079
+2015-079
+2015-079
+2015-079
+2015-079
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.02.2010
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+
+Vollzugsbeginn
 01.03.2010
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+
+Änderungstyp
+Grunderlass
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+45–25
+2015-079
+2015-079
+2015-079
+2015-079
+2015-079
+2015-079
+2015-079
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.02.2010
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+
+Vollzugsbeginn
 01.03.2010
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
 
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-45–25
+Art. 5, Abs. 2, ebis)
+Art. 6, Abs. 2, c)
+Art. 22, Abs. 2, a)
+Art. 22, Abs. 2, c)
+Art. 25, Abs. 1, b)
+Art. 32, Abs. 1
+Art. 44
 
 13
