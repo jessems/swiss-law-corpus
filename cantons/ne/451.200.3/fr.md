@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.3"
 title: "Règlement définissant les écolages et les émoluments du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/63405/fr"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/63407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12081"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ définissant les écolages et les émoluments du
 Conservatoire de musique neuchâtelois
 
 Etat au
-17 août 2015
+er
+1 octobre 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 4 de la loi sur le Conservatoire de musique neuchâtelois (LCMN), du
@@ -98,7 +99,7 @@ Les finances d’examen sont payables d’avance.
 Ecolages
 1. Fixation
 
-Art. 4 1Les écolages de base semestriels sont définis dans le chapitre
+Art. 44) 1Les écolages de base semestriels sont définis dans le chapitre
 premier de l’annexe au présent règlement.
 2
 
@@ -144,6 +145,7 @@ progressive et linéaire, en fonction des éléments suivants:
 Capacité contributive
 
 3)
+4)
 
 2
 
@@ -164,6 +166,8 @@ proportionnellement
 Ecolage de base x 2
 
 RSN 451.200.2
+er
+Teneur selon A du 28 septembre 2015 (FO 2015 N° 39) avec effet au 1 octobre 2015
 
 451.200.3
 6
@@ -182,7 +186,7 @@ et qui ne sont pas en mesure de fournir une taxation fiscale récente sont mis
 au bénéfice de l’écolage de base pendant une année.
 9
 
-Lorsque la taxation fiscale n'est pas transmise dans le délai requis, l'écolage
+Lorsque la taxation fiscale n'est pas disponible dans le délai requis, l'écolage
 concerné est soumis à l’indexation maximale pendant une année au moins.
 10
 
@@ -191,6 +195,11 @@ sont soumis à un écolage correspondant au coût effectif de l’enseignement
 établi au début de chaque année scolaire par le CMNE et validé par le service
 de l'enseignement obligatoire sur la base d'une moyenne des deux années
 précédentes.
+11
+
+Le Conservatoire est autorisé à consulter la base de données du système
+intégré des personnes physiques (SIPP) dans la mesure nécessaire à
+l'établissement de la facturation de ses écolages.
 2. Réductions
 
 Art. 5 1Lorsque plusieurs élèves, à la charge des mêmes parents, suivent
@@ -219,7 +228,7 @@ Abrogation
 
 Art. 7 Le règlement concernant les frais d’immatriculation, les émoluments
 administratifs et les écolages du Conservatoire de musique neuchâtelois, du
-27 juin 20114), est abrogé.
+27 juin 20115), est abrogé.
 
 Disposition
 transitoire
@@ -242,8 +251,7 @@ Le présent règlement entre en vigueur au 17 août 2015.
 
 Il est publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
-
-4)
+5)
 
 FO 2011 N° 26
 
