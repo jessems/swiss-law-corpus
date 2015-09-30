@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2015-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150720-fr-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20151001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au traitement de données personnelles
 142.314
 
 (Ordonnance 3 sur l’asile, OA 3)
-du 11 août 1999 (Etat le 20 juillet 2015)
+du 11 août 1999 (Etat le 1er octobre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -729,7 +729,7 @@ articles.
 
 Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
 nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015
-(RO 2015 1849). Eerratum du 7 juil. 2015, ne concerne que le texte italien
+(RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien
 (RO 2015 2237).
 RS 170.32
 Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
@@ -899,7 +899,7 @@ RS 0.142.395.141
 O 3 sur l’asile
 
 Annexe 552
-(art. 1i)
+(art. 1i al. 2)
 
 Niveaux d’accès et autorisations de traitement des données dans
 le système d’information MIDES
@@ -970,8 +970,9 @@ Domaine Analyses linguistiques
 
 52
 
-Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5775).
+Introduite par le ch. II de l’O du 24 nov. 2010 (RO 2010 5775). Mise à jour selon le
+ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien
+avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er oct. 2015 (RO 2015 1849).
 
 15
 
@@ -985,6 +986,7 @@ Champs de données MIDES
 1. Données de base
 Nom
 Prénom
+Date et heure du dépôt de la demande d’asile
 No SYMIC
 No personnel MIDES
 No de dossier Asile
@@ -999,7 +1001,6 @@ Langue
 Deuxième langue
 Etat civil
 Représentant légal
-Personne de confiance
 
 16
 
@@ -1021,111 +1022,21 @@ VI
 
 B
 B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
 
-B
-B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
 B
 B
 
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+
 A
 A
 
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
 B
 B
-A
-A
-A
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-A
-A
 
 VII
 
@@ -1141,92 +1052,347 @@ AFIS
 
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 
 B
 B
-A
-A
-A
-B
-A
-B
-A
-B
-B
-B
-B
-B
-B
-A
-A
 
 B
 B
-A
-A
-A
-B
-A
-A
-A
-B
-B
-B
-B
-B
-B
+
 A
 A
 
 A
 A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
+
+B
+
+B
+
 A
 
 A
+
 A
+
+B
+
 A
+
+B
+
+B
+
 A
+
 A
+
 A
+
 A
+
 A
+
 A
+
 A
+
 A
+
 A
+
 A
+
 A
+
 A
+
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 142.314
@@ -1236,11 +1402,9 @@ O 3 sur l’asile
 Champs de données MIDES
 
 SEM
-
-Partenaires du SEM
-
 I
 
+Partenaires du SEM
 II
 
 III
@@ -1251,40 +1415,148 @@ V
 
 VI
 
-B
-B
-B
-B
+VII
+
+VIII IX
+
+Flupo
+
+Sécurité
+
+Encadrement
+
+AFIS
+
 B
 
 B
-B
-B
-B
-B
 
-A
-A
-A
-A
 A
 
 A
-A
-A
-A
+
 A
 
 A
-A
-A
-A
+
 A
 
 A
+
 A
+
 A
+
 A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
 A
 
 Pré-enregistrement
@@ -1299,6 +1571,18 @@ B
 
 A
 A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
 
 A
 A
@@ -1320,20 +1604,37 @@ A
 A
 A
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+A
+
 Transfert
 Date prévue pour le transfert
 Transfert effectué
 Lieu avant transfert
 Date du transfert
-Date d’arrivée du transfert
 
 B
 B
 B
 B
-B
 
-B
 B
 B
 B
@@ -1343,118 +1644,38 @@ A
 A
 A
 A
+
+A
+A
+A
 A
 
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+Personne de confiance
 Type de personne (personne principale/personne secondaire)
 Type de relation
 Statut de la personne
 Statut de la dactyloscopie
 Statut mesures sanitaires à la frontière
-
-VII
-
-VIII IX
-
-Flupo
-
-Sécurité
-
-Encadrement
-
-AFIS
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-B
-A
-B
-B
-
-A
-A
-A
-A
-B
-
-A
-A
-A
-B
-A
-
-A
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
 2. Hébergement
 
 17
@@ -1475,10 +1696,13 @@ II
 
 III
 
+Date d’arrivée du transfert
 Remarque transfert
 
 B
+B
 
+B
 B
 
 Disparition
@@ -1502,7 +1726,6 @@ Synchronisation SYMIC
 Possible affaire SYMIC
 Date de l’événement (audition)
 Genre de règlement
-Date du règlement
 18
 
 IV
@@ -1512,7 +1735,9 @@ V
 VI
 
 A
+A
 
+A
 A
 
 B
@@ -1529,7 +1754,6 @@ B
 B
 B
 
-B
 B
 B
 B
@@ -1551,7 +1775,55 @@ Sécurité
 Encadrement
 
 A
+A
 
+A
+A
+
+B
+B
+
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
 A
 
 B
@@ -1564,50 +1836,6 @@ A
 
 A
 
-B
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
@@ -1620,19 +1848,7 @@ B
 B
 B
 B
-B
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
 A
 A
 A
@@ -1650,9 +1866,16 @@ A
 A
 A
 A
-A
 
 A
+A
+A
+A
+A
+A
+A
+A
+
 A
 A
 A
@@ -1680,6 +1903,7 @@ II
 
 III
 
+Date du règlement
 Type d’annulation
 Date de l’annulation
 Désactivation de l’annulation
@@ -1695,15 +1919,18 @@ B
 B
 B
 B
-
-B
-B
-B
-B
-B
-B
 B
 
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
 A
 A
 A
@@ -1736,27 +1963,26 @@ A
 A
 A
 
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
 6. Décisions de non-entrée en matière/Gestion des délais
 Date de notification NEM
 Ultime délai de recours
 Date de la disparition
 Date d’entrée du recours au Tribunal administratif fédéral
-(TAF)
+
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
 
 19
 
@@ -1773,7 +1999,9 @@ A
 A
 A
 A
+A
 
+A
 A
 A
 A
@@ -1820,6 +2048,7 @@ A
 A
 A
 A
+A
 
 B
 B
@@ -1851,6 +2080,7 @@ II
 
 III
 
+(TAF)
 Date pour l’arrêt du TAF
 Entrée en force de l’arrêt du TAF
 
@@ -1885,9 +2115,7 @@ Nationalité à la naissance
 Code de provenance
 Etat civil depuis:
 Indications sur le partenaire
-Religion
 
-B
 B
 B
 B
@@ -1968,7 +2196,6 @@ A
 A
 A
 A
-A
 
 A
 A
@@ -1979,9 +2206,7 @@ A
 A
 A
 A
-A
 
-A
 A
 A
 A
@@ -2001,9 +2226,7 @@ B
 B
 B
 B
-B
 
-B
 B
 B
 B
@@ -2026,6 +2249,7 @@ O 3 sur l’asile
 
 Champs de données MIDES
 
+Religion
 Identité secondaire
 Indications sur le père
 Indications sur la mère
@@ -2069,7 +2293,9 @@ B
 B
 B
 B
+B
 
+A
 A
 A
 A
@@ -2112,19 +2338,22 @@ A
 A
 A
 A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
 A
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
 B
 B
 B
@@ -2137,6 +2366,7 @@ B
 B
 B
 
+B
 B
 B
 B
