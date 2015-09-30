@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.414.2"
 title: "Reglement betreffend Ergänzungsstudien an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132622/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/132625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23624"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Publikation
 § 7.8 Ein Ergänzungsstudium für ein bestimmtes Fach wird durch- Durchführung
 geführt, wenn genügend Anmeldungen vorliegen. Über die Durchführung entscheidet die zuständige Abteilungsleitung.
 
-1. 1. 12 - 75
+1. 10. 15 - 90
 
 1
 
@@ -55,13 +55,7 @@ Kosten
 
 Ergänzungsstudien an der PHZH – Reglement
 
-§ 8. 1 Mit der Anmeldung wird eine Bearbeitungsgebühr von
-Fr. 100 fällig.5
-2 Die Studiengebühr richtet sich nach der Semestergebühr gemäss
-Verordnung über die Studiengebühren an der Zürcher Fachhochschule4.
-Sie wird semesterweise erhoben.8
-3 . . .9
-4 Für Lehrpersonen, die ein kantonales Ergänzungsstudium absolvieren wollen, ohne an der Volksschule des Kantons Zürich zu unterrichten, kann die Studiengebühr erhöht werden.8
+§ 8.10 Die Gebühren richten sich nach der Weisung zu den Gebühren an der Pädagogischen Hochschule Zürich4.
 
 B. Aufbau und Organisation des Studiums
 Zulassung
@@ -96,15 +90,14 @@ Kreditpunkte und legt fest, wie die Diplomnote zustande kommt.
 Vorleistungen
 
 § 12. 1 Auf Tertiärstufe erworbene Vorleistungen können angerechnet werden.
+2 Die Anrechnung von Vorleistungen kann ganz oder teilweise rückgängig gemacht werden, wenn darauf aufbauende Leistungen im Ergänzungsstudium6 ungenügend sind.
+3 Im Einzelfall entscheidet die zuständige Abteilungsleitung.8
 
 2
 
 Ergänzungsstudien an der PHZH – Reglement
 
 414.414.2
-
-2 Die Anrechnung von Vorleistungen kann ganz oder teilweise rückgängig gemacht werden, wenn darauf aufbauende Leistungen im Ergänzungsstudium6 ungenügend sind.
-3 Im Einzelfall entscheidet die zuständige Abteilungsleitung.8
 
 § 13. 1 Die zu erreichenden Ziele sowie die Prüfungsanforderun- Anforderungen,
 gen und Bewertungsgrundsätze entsprechen denjenigen des entspre- Prüfungen und
@@ -134,7 +127,7 @@ Zürich.
 5 Die Aushändigung der Diplomurkunde setzt die Begleichung der
 vollständigen Studiengebühr voraus.
 
-1. 1. 12 - 75
+1. 10. 15 - 90
 
 3
 
@@ -156,7 +149,7 @@ Internet publiziert.
 OS 64, 71.
 Vom Schulrat genehmigt am 28. Juni 2007.
 3 LS 414.10.
-4 LS 414.20.
+4 LS 414.410.5.
 5 Fassung gemäss B vom 1. Dezember 2008 (OS 64, 74). In Kraft seit 1. Januar
 2009.
 6 Fassung gemäss B vom 7. September 2009 (OS 64, 573). In Kraft seit 1. Oktober 2009.
@@ -166,6 +159,8 @@ seit 1. Januar 2012.
 seit 1. Januar 2012.
 9 Aufgehoben durch B vom 10. Oktober 2011 (OS 66, 912; ABl 2011, 3110). In
 Kraft seit 1. Januar 2012.
+10 Fassung gemäss B vom 3. Juni 2015 (OS 70, 285; ABl 2015-07-17). In Kraft seit
+1. Oktober 2015.
 2
 
 4
