@@ -4,8 +4,8 @@ sr: "817.022.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/798"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'olio e il grasso commestibili nonché i prodotti da essi ottenuti"
 lang: "it"
-version: "2015-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20150409/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20150409-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/798/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-798-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nonché i prodotti da essi ottenuti
 
 817.022.105
 
-del 23 novembre 2005 (Stato 9 aprile 2015)
+del 23 novembre 2005 (Stato 1° ottobre 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -97,6 +97,10 @@ d’oliva, il grado di acidità per 100 g di olio non deve superare 10 ml NaOH
 3 L’olio commestibile tradizionale, fatti salvi l’olio d’oliva e l’olio di sansa d’oliva,
 è considerato:
 
+6
+
+2
+
 a.
 
 «spremuto a freddo» (rispettivamente «lavato a freddo», «vergine», «vergine
@@ -121,7 +125,14 @@ d.
 
 «raffinato cautamente», se l’olio è stato raffinato in condizioni miti.
 
+Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4943).
+
+Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
+
 Art. 2b
+
+817.022.105
 
 Olio d’oliva e olio di sansa d’oliva: definizioni, processi di
 produzione, classificazione, categorie autorizzate per la consegna
@@ -130,17 +141,8 @@ ai consumatori
 1 Nella presente ordinanza s’intende per:
 
 a.
-6
-
-2
 
 olio d’oliva vergine: olio ottenuto dal frutto dell’olivo;
-Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4943).
-
-Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
-
-817.022.105
 
 b.
 
@@ -265,6 +267,7 @@ igienici.
 7
 
 8
+9
 
 4
 
@@ -282,21 +285,24 @@ c.
 
 sono soddisfatti i criteri di freschezza; e
 
+d.
+
+i prodotti della pesca non trasformati non superano i valori limite dell’azoto
+basico totale (ABVT) di cui all’allegato II sezione II capitolo I punto 1 del
+regolamento (CE) n. 2074/20059.
+
 Regolamento (CEE) n. 2568/91 della Commissione dell’11 luglio 1991 relativo alle
 caratteristiche degli oli d’oliva e degli oli di sansa d’oliva nonché ai metodi ad essi
 attinenti, GU L 248 del 5.9.1991, pag.1; modificato da ultimo dal regolamento (UE)
 n. 61/2011, GU L 23 del 27.1.2011, pag. 1.
 RS 817.024.1
+Regolamento (CE) n. 2074/2005 della Commissione, del 5 dic. 2005, recante modalità
+di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei
+regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE)
 
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
-d.
-
 817.022.105
-
-i prodotti della pesca non trasformati non superano i valori limite dell’azoto
-basico totale (ABVT) di cui all’allegato II sezione II capitolo I punto 1 del
-regolamento (CE) n. 2074/20059.
 
 3 Occorre garantire che, nel processo di produzione dell’olio di pesce, tutta la mate-
 
@@ -344,13 +350,11 @@ dell’olio di sansa d’oliva e delle miscele di questi oli
 1 Come denominazione specifica dell’olio d’oliva e dell’olio di sansa d’oliva si
 devono utilizzare le designazioni di cui all’articolo 2b capoversi 1 e 3.
 2 Se nelle miscele di oli vegetali con olio d’oliva, olio d’oliva vergine oppure olio
-d’oliva vergine extra il tenore dell’olio d’oliva è indicato attraverso un testo, imma-
+d’oliva vergine extra il tenore dell’olio d’oliva è indicato attraverso un testo, immagini o simboli grafici si deve utilizzare le denominazione specifica «miscela di oli
+vegetali con olio d’oliva».
+3 Nel caso di aggiunta di olio di sansa d’oliva alle miscele, occorre utilizzare la
+designazione «olio di sansa d’oliva».
 
-9
-
-Regolamento (CE) n. 2074/2005 della Commissione, del 5 dic. 2005, recante modalità
-di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei
-regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE)
 n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del
 Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338
 del 22.12.2005, pag. 27; modificato l’ultima volta dal regolamento (CE) n. 1022/2008,
@@ -359,15 +363,9 @@ GU L 277 del 18.10.2008, pag. 18.
 5
 
 817.022.105
+Art. 5
 
 Derrate alimentari e oggetti d'uso
-
-gini o simboli grafici si deve utilizzare le denominazione specifica «miscela di oli
-vegetali con olio d’oliva».
-3 Nel caso di aggiunta di olio di sansa d’oliva alle miscele, occorre utilizzare la
-designazione «olio di sansa d’oliva».
-
-Art. 5
 
 Ulteriore caratterizzazione di oli commestibili, fatti salvi l’olio
 d’oliva e l’olio di sansa d’oliva
@@ -424,21 +422,23 @@ oli ottenuti direttamente dalle olive».10
 
 2 Le indicazioni delle caratteristiche organolettiche relative al sapore o all’odore
 possono figurare unicamente per gli oli d’oliva vergini extra e per gli oli d’oliva
+vergini. I termini di cui all’allegato XII punto 3.3 del regolamento (CEE) n.
+2568/9111 possono essere utilizzati per la caratterizzazione unicamente se sono
+fondati sui risultati di una valutazione organolettica prevista all’allegato XII del
+regolamento (CEE) n. 2568/91.
 
 10
+11
 
 6
 
 Correzione del 9 apr. 2015 (RU 2015 1033).
+Vedi nota a pié di pagina dell’art. 3a cpv. 1.
 
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
 
-vergini. I termini di cui all’allegato XII punto 3.3 del regolamento (CEE) n.
-2568/9111 possono essere utilizzati per la caratterizzazione unicamente se sono
-fondati sui risultati di una valutazione organolettica prevista all’allegato XII del
-regolamento (CEE) n. 2568/91.
 3 Per l’olio d’oliva, l’olio d’oliva vergine, l’olio d’oliva vergine extra e l’olio di
 
 sansa d’oliva l’indicazione dell’acidità o dell’acidità massima può figurare unicamente se accompagnata dalla menzione, in caratteri delle stesse dimensioni e nello
@@ -483,20 +483,6 @@ con acetone, un’estrazione con alcol o un’altra procedura adeguata. Le prote
 sostanze del krill vengono rimosse dall’estratto lipidico tramite filtrazione. Eventuali
 residui di solventi e acqua sono rimossi tramite evaporazione.
 2 L’olio di Krill deve soddisfare i requisiti di cui all’allegato 3.
-
-11
-12
-
-Vedi nota a pié di pagina dell’art. 3a cpv. 1.
-Introdotta dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4943).
-
-7
-
-817.022.105
-
-Derrate alimentari e oggetti d'uso
-
 3 L’olio di Krill può essere immesso sul mercato esclusivamente per gli usi di cui
 
 all’allegato 3 e secondo i livelli massimi nelle derrate alimentari ivi indicati.
@@ -504,7 +490,18 @@ all’allegato 3 e secondo i livelli massimi nelle derrate alimentari ivi indica
 
 denominazione specifica è «estratto lipidico del crostaceo krill antartico
 Euphausia superba».
+
+12
+
+Introdotta dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4943).
+
+7
+
+817.022.105
 Art. 5d
+
+Derrate alimentari e oggetti d'uso
 
 Olio derivato dalla microalga Schizochtryum sp.
 
@@ -554,13 +551,7 @@ all’allegato 6.
 3 L’olio di semi di Allanblackia raffinato può essere immesso sul mercato esclusivamente quale ingrediente alimentare per l’uso nelle margarine e nelle creme spalmabili a base di panna.
 4 La denominazione specifica è «olio di semi di Allanblackia».
 
-8
-
-Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
-
 Art. 5g
-
-817.022.105
 
 Olio di colza ad alto tenore di insaponificabili
 
@@ -569,6 +560,13 @@ Olio di colza ad alto tenore di insaponificabili
 vuoto. Si differenzia dall’olio di colza raffinato per la maggiore concentrazione della
 frazione insaponificabile (1 g/100 g nell’olio di colza raffinato e 9 g/100 g nell’olio
 di colza ad alto tenore di insaponificabili).
+
+8
+
+Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
+
+817.022.105
+
 2 L’olio di colza ad alto tenore di insaponificabili deve essere sottoposto a un tratta-
 
 mento con carbone attivo per evitare l’accumulo di idrocarburi policiclici aromatici
@@ -618,6 +616,12 @@ insaponificabili).
 
 posto a un trattamento con carbone attivo per evitare l’accumulo di idrocarburi
 policiclici aromatici (IPA) nella sua produzione.
+3 L’olio di germi di granturco ad alto tenore di insaponificabili deve soddisfare i
+
+requisiti di cui all’allegato 9.
+4 L’olio di germi di granturco ad alto tenore di insaponificabili può essere immesso
+
+sul mercato esclusivamente quale ingrediente alimentare da utilizzare negli integratori alimentari e negli alimenti di complemento.
 
 13
 
@@ -629,12 +633,6 @@ RS 817.022.32
 
 Derrate alimentari e oggetti d'uso
 
-3 L’olio di germi di granturco ad alto tenore di insaponificabili deve soddisfare i
-
-requisiti di cui all’allegato 9.
-4 L’olio di germi di granturco ad alto tenore di insaponificabili può essere immesso
-
-sul mercato esclusivamente quale ingrediente alimentare da utilizzare negli integratori alimentari e negli alimenti di complemento.
 5 Conformemente all’allegato 3 dell’ordinanza del DFI del 23 novembre 200514
 
 sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari la
@@ -679,6 +677,13 @@ dalla carne, comprese le ossa.
 3 I ciccioli sono residui proteici della fusione, previa separazione parziale di grassi e
 
 acqua.
+Art. 7
+
+Requisiti
+
+1 Per il grasso di noce di cocco, di palmisti e per i grassi induriti il grado di acidità
+
+non deve superare 2 ml NaOH (1 mole/l) per 100 g di grasso.
 14
 15
 16
@@ -692,15 +697,8 @@ Nuovo testo giusta il n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° 
 
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
-Art. 7
-
 817.022.105
 
-Requisiti
-
-1 Per il grasso di noce di cocco, di palmisti e per i grassi induriti il grado di acidità
-
-non deve superare 2 ml NaOH (1 mole/l) per 100 g di grasso.
 2 Le materie prime per grassi animali e ciccioli devono:
 
 a.
@@ -753,6 +751,7 @@ essere caratterizzato nel modo corrispondente.
 3 Per quanto concerne il grasso utilizzato come ingrediente, sono applicabili per
 
 analogia i capoversi 1 e 2.
+
 17
 18
 19
@@ -995,16 +994,29 @@ n. 1664/2006 della Commissione, del 6 novembre 200626, che modifica il regolamen
 prodotti di origine animale destinati al consumo umano e che abroga talune misure
 di attuazione.
 
+Disposizioni transitorie della modifica del 5 marzo 200927
+1 L’olio di pesce può essere importato sino al 30 aprile 2009 da aziende ubicate in
+
+Paesi al di fuori dell’UE e dello Spazio economico europeo autorizzate a tale scopo
+dalla Commissione UE prima dell’entrata in vigore del regolamento (CE)
+n. 1664/200628.
 23
 24
 25
 26
+27
+28
 
 RU 2006 4941
 RU 2008 993
 Nuovo testo giusta il n. I dell’O del DFI del 5 mar. 2009, in vigore dal 22 mar. 2009
 (RU 2009 1023).
 GU L 320 del 18.11.2006, pag. 13
+RU 2009 1023
+Regolamento (CE) n. 1664/2006 della Commissione, del 6 nov. 2006, che modifica il
+regolamento (CE) n. 2074/2005 per quanto riguarda le misure di attuazione per taluni
+prodotti di origine animale destinati al consumo umano e che abroga talune misure di
+attuazione, GU L 320 del 18.11.2006, pag. 13.
 
 15
 
@@ -1012,12 +1024,6 @@ GU L 320 del 18.11.2006, pag. 13
 
 Derrate alimentari e oggetti d'uso
 
-Disposizioni transitorie della modifica del 5 marzo 200927
-1 L’olio di pesce può essere importato sino al 30 aprile 2009 da aziende ubicate in
-
-Paesi al di fuori dell’UE e dello Spazio economico europeo autorizzate a tale scopo
-dalla Commissione UE prima dell’entrata in vigore del regolamento (CE)
-n. 1664/200628.
 2 Da Stati membri dell’UE o dello Spazio economico europeo l’olio di pesce può
 
 essere importato sino al 30 giugno 2009 corredato da certificati conformi alle disposizioni nazionali di tali Stati prima dell’entrata in vigore del regolamento (CE)
@@ -1035,32 +1041,33 @@ diritto anteriore fino al 31 dicembre 2015.
 
 secondo il diritto anteriore.
 
-27
-28
+Disposizioni transitorie della modifica del 14 settembre 201531
+1 L’olio e il grasso commestibili nonché i prodotti da essi ottenuti che non corri-
+
+spondono alla modifica del 14 settembre 2015 possono essere importati, fabbricati,
+caratterizzati e pubblicizzati secondo il diritto anteriore fino al 30 settembre 2016.
+2 Essi possono essere consegnati ai consumatori fino ad esaurimento delle scorte.
 
 29
 
 30
+31
 
 16
 
-RU 2009 1023
-Regolamento (CE) n. 1664/2006 della Commissione, del 6 nov. 2006, che modifica il
-regolamento (CE) n. 2074/2005 per quanto riguarda le misure di attuazione per taluni
-prodotti di origine animale destinati al consumo umano e che abroga talune misure di
-attuazione, GU L 320 del 18.11.2006, pag. 13.
 Regolamento (CE) n. 2074/2005 della Commissione, del 5 dic. 2005, recante modalità
 di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004,
 deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e
 modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del
 22.12.2005, pag. 27.
 RU 2013 4943
+RU 2015 3403
 
 817.022.105
 
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
-Allegato 131
+Allegato 132
 (art. 2b cpv 1 lett. d e 3a cpv. 1)
 
 Requisiti per gli oli d’oliva: parte 1
@@ -1101,7 +1108,7 @@ raffinato
 
 ≤5
 
-31
+32
 
 17
 
@@ -1318,25 +1325,25 @@ palmitico totale
 (2) O quando la mediana del difetto è inferiore o uguale a 3,5 e la mediana del fruttato è uguale a 0.
 (3) Gli oli con un tenore di cera compreso tra 300 mg/kg e 350 mg/kg sono considerati olio di oliva lampante se gli alcoli alifatici totali sono pari o inferiori a
 350 mg/kg o se la percentuale di eritrodiolo e uvaolo è pari o inferiore a 3,5 %.
-(4) Gli oli con un tenore di cera compreso tra 300 mg/kg e 350 mg/kg sono considerati olio di sansa di oliva greggio se gli alcoli alifatici totali pari o inferiori a
-350 mg/kg e se la percentuale di eritrodiolo e uvaolo è superiore a 3,5 %.
-
-18
-
-Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
+(4) Gli oli con un tenore di cera compreso tra 300 mg/kg e 350 mg/kg sono considerati olio di sansa di oliva greggio se gli alcoli alifatici totali pari o inferiori a 350
+mg/kg e se la percentuale di eritrodiolo e uvaolo è superiore a 3,5 %.
 
 Note:
 a.
+
+18
+
+I risultati delle analisi devono essere espressi con un numero di decimali uguale a quello previsto per ogni caratteristica. L’ultima cifra deve essere aumentata di una unità se la cifra successiva è superiore a 4.
+
+817.022.105
+
+Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
+
 b.
 c.
 
 d.
 
-19
-
-817.022.105
-
-I risultati delle analisi devono essere espressi con un numero di decimali uguale a quello previsto per ogni caratteristica. L’ultima cifra deve essere aumentata di una unità se la cifra successiva è superiore a 4.
 È sufficiente che una sola caratteristica non sia conforme ai valori indicati perché l’olio venga cambiato di categoria o dichiarato non conforme riguardo alla
 sua purezza.
 Le caratteristiche contrassegnate con un asterisco (*) e riguardanti le qualità dell’olio implicano che:
@@ -1344,10 +1351,6 @@ Le caratteristiche contrassegnate con un asterisco (*) e riguardanti le qualità
 – per gli oli di oliva vergini, l’inosservanza di almeno uno di questi valori limite comporta il cambiamento di categoria, pur rimanendo classificati in una
 delle categorie degli oli di oliva vergini
 Le caratteristiche contrassegnate con due asterischi (**) e riguardanti la qualità dell’olio implicano che per tutti gli oli di sansa di oliva i corrispondenti valori limite possono non essere rispettati simultaneamente.
-
-817.022.105
-
-Derrate alimentari e oggetti d'uso
 
 Requisiti per gli oli d’oliva: parte 2
 Categoria
@@ -1361,17 +1364,8 @@ lampante
 4. Olio di oliva
 raffinato
 5. Olio di oliva
-composto di oli di
-oliva raffinati e di
-oli di oliva vergini
-6. Olio di sansa di
-oliva greggio
-7. Olio di sansa di
-oliva raffinato
-8. Olio di sansa di
-oliva
 
-20
+19
 
 Tenore in acidi grassi (1)
 
@@ -1526,6 +1520,20 @@ stigma(%) (2) stenolo
 
 ≤ 4,5
 
+817.022.105
+
+Derrate alimentari e oggetti d'uso
+
+composto di oli di
+oliva raffinati e di
+oli di oliva vergini
+6. Olio di sansa di
+oliva greggio
+7. Olio di sansa di
+oliva raffinato
+8. Olio di sansa di
+oliva
+
 ≤ 0,05 ≤ 1,0
 
 ≤ 0,6
@@ -1594,12 +1602,8 @@ stigma(%) (2) stenolo
 
 > 4,5
 
-Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
-
-817.022.105
-
 (1) Tenore di altri acidi grassi (%): palmitico: 7,5–20,0; palmitoleico: 0,3–3,5; eptadecanoico: ≤ 0,3; eptadecenoico: ≤ 0,3; stearico: 0,5–5,0; oleico: 55,0–83,0;
-linoleico: 3,5–21,0
+linoleico: 3,5–21,0.
 (2) Somma di: delta-5,23-stigmastadienolo+clerosterolo+beta-sitosterolo+sitostanolo+delta-5-avenasterolo+delta-5,24- stigmastadienolo.
 (3) Gli oli con un tenore di cera compreso tra 300 mg/kg e 350 mg/kg sono considerati olio di oliva lampante se gli alcoli alifatici totali sono pari o inferiori a
 350 mg/kg o se la percentuale di eritrodiolo e uvaolo è pari o inferiore a 3,5.
@@ -1612,7 +1616,7 @@ c.
 
 d.
 
-21
+20
 
 I risultati delle analisi devono essere espressi con un numero di decimali uguale a quello previsto per ogni caratteristica. L’ultima cifra deve essere aumentata di una unità se la cifra successiva è superiore a 4.
 È sufficiente che una sola caratteristica non sia conforme ai valori indicati perché l’olio venga cambiato di categoria o dichiarato non conforme riguardo la
@@ -1627,20 +1631,22 @@ corrispondenti valori limite possono non essere rispettati simultaneamente.
 
 817.022.105
 
-Derrate alimentari e oggetti d'uso
+Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
-Allegato 232
+Allegato 233
 (art. 7 cpv. 4 e 9 cpv. 1)
 
 Requisiti posti ai grassi di origine animale
 Grasso di ruminanti
-Sego commestibile
+Sego
+commestibile
 
 Grasso di suini
 Sego da
 raffinare
 
-Grasso commestibile
+Grasso
+commestibile
 
 Altri grassi di origine
 animale
@@ -1661,6 +1667,10 @@ spremitura1
 
 Altro
 
+Strutto
+
+Altro
+
 AGL2 (m/m
 in % acido
 oleico)
@@ -1670,6 +1680,18 @@ massimo
 
 1,25
 
+3,0
+
+0,75
+
+1,25
+
+2,0
+
+1,25
+
+3,0
+
 Perossido3
 massimo
 
@@ -1677,6 +1699,24 @@ massimo
 meq/kg
 
 4
+meq/kg
+
+6
+meq/kg
+
+4
+meq/kg
+
+4
+meq/kg
+
+6
+meq/kg
+
+4
+meq/kg
+
+10
 meq/kg
 
 Impurità
@@ -1702,70 +1742,37 @@ Normale
 
 1
 
-2
-3
-
-32
-
-22
-
-Strutto
-
-Altro
-
-3,0
-
-0,75
-
-1,25
-
-2,0
-
-1,25
-
-3,0
-
-6
-meq/kg
-
-4
-meq/kg
-
-4
-meq/kg
-
-6
-meq/kg
-
-4
-meq/kg
-
-10
-meq/kg
-
 Grassi commestibili di origine animale ottenuti mediante fusione a bassa temperatura di
 grasso fresco di cuore, omento e reni di bovini, nonché di grassi provenienti dalle sale di
 taglio.
-Acidi grassi liberi
-Numero di perossidi in meq O2/kg
+2 Acidi grassi liberi.
+3 Numero di perossidi in meq O2/kg.
+
+33
 
 Nuovo testo giusta il n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4941).
 
-Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
+21
 
 817.022.105
-Allegato 333
-(art. 5c)
+
+Derrate alimentari e oggetti d'uso
+
+Allegato 334
+(art. 5c cpv. 2 e 3)
 
 Estratto lipidico ottenuto dal krill antartico Euphausia superba
-1 Requisiti
+1
+
+Requisiti
+
 Criterio
 
 Tenore
 
 Indice di saponificazione
-Indice di perossido (PV)
+Indice di perossido (PV)35
 Umidità e sostanze volatili
 Fosfolipidi
 Acidi grassi trans
@@ -1773,14 +1780,17 @@ EPA (acido eicosapentaenoico)
 DHA (acido docosaesaenoico)
 
 Non superiore a 185 mg KOH/g
-Non superiore a 0,2 meq O2 /kg di olio
+Non superiore a 0,2 meq O2/kg di olio
 Non superiore allo 0,9 %
 Non superiore al 50 %
 Non superiore all’1 %
 Non inferiore al 15 %
 Non inferiore al 7 %
 
-2 Usi e livelli massimi
+2
+
+Usi e livelli massimi
+
 Categoria di derrate alimentari
 
 Livello massimo di EPA e DHA combinati
@@ -1809,28 +1819,37 @@ dei prodotti caseari 600 mg/100 g
 600 mg/100 g
 500 mg/100 g
 
-33
+34
+
+35
+
+22
 
 500 mg per dose giornaliera
 Secondo le particolari esigenze nutrizionali delle persone cui sono destinati
 200 mg/pasto sostitutivo
-200 mg/100g
-60 mg/100 ml
+200 mg/100 g
+60 mg/100 g
 
-Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4943).
-
-23
+Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013 (RU 2013 4943). Nuovo testo
+giusta il n. I dell’O dell’USAV del 14 set. 2015, in vigore dal 1° ott. 2015 (RU 2015
+3403).
+Per quanto riguarda l’indice di perossido i risultati al di sotto del valore di determinazione
+ottenuti con il metodo ISO 3960:2007 o AOCS Cd 8b-90 sono considerati equivalenti.
 
 817.022.105
 
-Derrate alimentari e oggetti d'uso
+Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
-Allegato 434
-(art. 5d)
+Allegato 436
+(art. 5d cpv. 2 e 3)
 
 Olio derivato dalla microalga Schizochytrium sp.
-1 Requisiti per l’olio ad alto tenore di DHA
+1
+
+Requisiti per l’olio ad alto tenore di acido docosaesaenoico
+(DHA)
+
 Criterio
 
 Tenore
@@ -1849,7 +1868,10 @@ Non superiore al 4,5 %
 Non superiore all’1 %
 Non inferiore al 32,0 %
 
-2 Usi e livelli massimi per gli oli ad alto tenore di DHA
+2
+
+Usi e livelli massimi per gli oli ad alto tenore di DHA
+
 Categoria di derrate alimentari
 
 Livello massimo di utilizzazione di DHA
@@ -1868,36 +1890,58 @@ Integratori alimentari e alimenti di complemento
 dei formaggi 600 mg/100 g
 600 mg/100 g
 500 mg/100 g
-200 mg per dose giornaliera secondo le
-indicazioni del fabbricante o dell’allegato 3 dell’ordinanza del DFI del
-23 novembre 200535 sull’aggiunta di
-sostanze essenziali o fisiologicamente
-utili a derrate alimentari
+250 mg di DHA per dose giornaliera
+secondo le indicazioni del fabbricante per
+la popolazione media
+450 mg di DHA per dose giornaliera
+secondo le indicazioni del fabbricante per
+le donne incinte e che allattano
 Alimenti dietetici per fini medici speciali Conformemente ai particolari requisiti
 (diete bilanciate)
 nutrizionali delle persone cui sono destinati
 Alimenti destinati a diete dimagranti
-200 mg/pasto sostitutivo
+250 mg/pasto sostitutivo
 ipocaloriche
-Articoli di panetteria (pane e panini)
-200 mg/100 g
-Bevande analcoliche (incluse le bevande 60 mg/100 ml
-a base di latte)
 
-34
-35
+36
 
-24
+Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013 (RU 2013 4943). Nuovo testo
+giusta il n. I dell’O dell’USAV del 14 set. 2015, in vigore dal 1° ott. 2015 (RU 2015
+3403).
 
-Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4943).
-RS 817.022.32
-
-Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
+23
 
 817.022.105
 
-3 Requisiti per l’olio ad alto tenore di EPA e DHA
+Derrate alimentari e oggetti d'uso
+
+Categoria di derrate alimentari
+
+Livello massimo di utilizzazione di DHA
+
+Altri alimenti per un’alimentazione
+particolare ai sensi della direttiva
+2009/39/CE37, esclusi gli alimenti per
+lattanti e gli alimenti di proseguimento
+Articoli di panetteria (pane e panini)
+Barrette di cereali
+Grassi commestibili
+Bevande analcoliche (incluse le bevande
+di prodotti sostitutivi del latte e le
+bevande a base di latte)
+
+200 mg/100 g
+
+3
+
+200 mg/100 g
+500 mg/100 g
+360 mg/100 g
+80 mg/100 ml
+
+Requisiti per l’olio ad alto tenore di acido eicosapentaenoico
+(EPA) e DHA
+
 Criterio
 
 Tenore
@@ -1918,10 +1962,13 @@ Non superiore all’1 %
 Non inferiore al 22,5 %
 Non inferiore al 10 %
 
-4 Usi per gli oli ad alto tenore di EPA e DHA
+4
+
+Usi per gli oli ad alto tenore di EPA e DHA
+
 Categoria di derrate alimentari
 
-Livello massimo di utilizzazione di DHA
+Livello massimo di utilizzazione di EPA e di DHA
 
 Prodotti di latte, escluse le bevande a
 200 mg/100 g o
@@ -1936,16 +1983,37 @@ Grasso spalmabile e salse per insalata
 Grassi commestibili
 360 mg/100 g
 Cereali per la colazione, barrette di cereali 500 mg/100 g
+
+37
+
+24
+
+Direttiva 2009/39/CE del Parlamento europeo e del Consiglio, del 6 maggio 2009,
+relativa ai prodotti alimentari destinati ad un’alimentazione particolare (rifusione), GU L
+124 del 20.5.2009, pag. 21.
+
+Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
+
+817.022.105
+
+Categoria di derrate alimentari
+
+Livello massimo di utilizzazione di EPA e di DHA
+
 Articoli di panetteria (pane, panini e
-200 mg/100 g
 biscotti)
-Bevande analcoliche (incluse le bevande 80 mg/100 ml
+Bevande analcoliche (incluse le bevande
 a base di latte)
-Integratori alimentari e alimenti di com- 500 mg per dose giornaliera secondo le
-plemento
-indicazioni del fabbricante o dell’allegato 3 dell’ordinanza del DFI
-sull’aggiunta di sostanze essenziali o
-fisiologicamente utili a derrate alimentari
+Integratori alimentari e alimenti di complemento
+
+200 mg/100 g
+80 mg/100 ml
+
+500 mg per dose giornaliera secondo le
+indicazioni del fabbricante o dell’allegato 3 dell’ordinanza del DFI del
+23 novembre 200538 sull’aggiunta di
+sostanze essenziali o fisiologicamente
+utili a derrate alimentari
 Alimenti dietetici per fini medici speciali Conformemente ai particolari requisiti
 (diete bilanciate)
 nutrizionali delle persone cui sono destinati
@@ -1953,8 +2021,14 @@ Alimenti destinati a diete dimagranti
 250 mg/pasto sostitutivo
 ipocaloriche
 Altri alimenti per un’alimentazione parti- 200 mg/100 g
-colare (Dir. 2009/39), esclusi gli alimenti
-per lattanti e gli alimenti di proseguimento
+colare (Direttiva 2009/39/CE39), esclusi gli
+alimenti per lattanti e gli alimenti di proseguimento
+
+38
+39
+
+RS 817.022.32
+Cfr. nota a piè di pagina relativa al n. 2.
 
 25
 
@@ -1962,7 +2036,7 @@ per lattanti e gli alimenti di proseguimento
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 536
+Allegato 540
 (art. 5e)
 
 Olio di Echium raffinato
@@ -2011,7 +2085,7 @@ medici speciali
 Alimenti destinati a diete dimagranti
 ipocaloriche
 
-36
+40
 
 26
 
@@ -2030,7 +2104,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1°
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
-Allegato 637
+Allegato 641
 (art. 5f)
 
 Olio di semi di Allanblackia raffinato
@@ -2071,7 +2145,7 @@ Meno di 46 g/100 g
 Non superiore allo 0,1 %
 185–198 mg KOH/g
 
-37
+41
 
 Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4943).
@@ -2082,7 +2156,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1°
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 738
+Allegato 742
 (art. 5g)
 
 Olio di colza ad alto tenore di parti non saponificabili
@@ -2128,7 +2202,7 @@ Meno di 1000 μg/kg
 Meno di 100 μg/k
 Meno di 2 μg/kg
 
-38
+42
 
 28
 
@@ -2138,7 +2212,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1°
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
-Allegato 839
+Allegato 843
 (art. 5h)
 
 Olio derivato dalla microalga Ulkenia sp.
@@ -2189,12 +2263,12 @@ ipocaloriche
 Articoli di panetteria (pane e panini)
 Bevande analcoliche
 (incluse le bevande a base di latte)
-39
-40
+43
+44
 
 200 mg per dose giornaliera secondo le
 indicazioni del fabbricante o dell’allegato 3 dell’ordinanza del DFI del
-23 novembre 200540 sull’aggiunta di
+23 novembre 200544 sull’aggiunta di
 sostanze essenziali o fisiologicamente
 utili a derrate alimentari
 Conformemente ai particolari requisiti
@@ -2213,7 +2287,7 @@ RS 817.022.32
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 941
+Allegato 945
 (art. 5i)
 
 Olio di germi di granturco ad alto tenore di parti
@@ -2260,7 +2334,7 @@ Meno di 1500 μg/kg
 Meno di 100 μg/kg
 Meno di 2 μg/kg
 
-41
+45
 
 30
 
@@ -2270,7 +2344,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1°
 Olio e grasso commestibili nonché prodotti da essi ottenuti. O del DFI
 
 817.022.105
-Allegato 1042
+Allegato 1046
 (art. 5j)
 
 Olio fungino estratto da Mortierella alpina
@@ -2285,8 +2359,8 @@ Indice d’acidità
 Indice d’anisidina
 Acidi grassi liberi
 Parti non saponificabili
-Colore (lovibond 50,8 mm per cella) giallo43
-Colore (lovibond 50,8 mm per cella) rosso44
+Colore (lovibond 50,8 mm per cella) giallo47
+Colore (lovibond 50,8 mm per cella) rosso48
 
 Non inferiore al 38 %
 Non superiore a 5 meq O2//kg
@@ -2297,10 +2371,10 @@ Non superiore al 3,5 %
 Non superiore a 50
 Non superiore a 10
 
-42
-43
+46
+47
 
-44
+48
 
 Introdotto dal n. II cpv. 2 dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4943).
