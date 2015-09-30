@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2014-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20140812/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20140812-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 25 ottobre 2006 (Stato 12 agosto 2014)
+del 25 ottobre 2006 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -50,7 +50,7 @@ RU 2006 4237
 RS 946.231
 2
 I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono disponibili sul
-sito: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
+sito: www.un.org > Peace and Security > Security Council > Documents > Resolutions
 3
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
@@ -115,6 +115,14 @@ sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indire
 
 prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la
 liberazione delle risorse economiche bloccate per:
+
+7
+8
+9
+10
+
+2
+
 a.
 
 prevenire casi di rigore;
@@ -131,28 +139,21 @@ d.
 
 tutelare interessi svizzeri.
 
-5 Essa autorizza le attività di cui al capoverso 3 d’intesa con gli uffici competenti del
-
-Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze e
-secondo le risoluzioni pertinenti del Consiglio di sicurezza dell’ONU.
-7
-8
-9
-10
-
-2
-
 Introdotto dal n. I dell’O del 1° lug. 2009, in vigore dal 2 lug. 2009 (RU 2009 3179).
 RS 946.202
 RS 514.51
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
 
-Provvedimenti nei confronti della Repubblica popolare democratica di. O
-
-Art. 3a11
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
 
 946.231.127.6
+
+5 Essa autorizza le deroghe di cui al capoverso 4 d’intesa con gli uffici competenti
+
+del DFAE e del Dipartimento federale delle finanze e secondo le risoluzioni pertinenti del Consiglio di sicurezza dell’ONU.11
+Art. 3a12
 
 Divieto per determinati servizi finanziari e trasferimenti di averi
 
@@ -199,6 +200,9 @@ Divieto di entrata e di transito
 
 1 L’entrata in Svizzera o il transito in Svizzera sono vietati:
 
+11
+12
+
 a.
 
 alle persone fisiche di cui all’allegato 3;
@@ -208,29 +212,25 @@ b.
 alle persone che agiscono in nome o per conto delle persone fisiche, delle
 imprese e delle organizzazioni di cui all’allegato 3;
 
-c.
-
-alle persone che violano la presente ordinanza o le risoluzioni pertinenti del
-Consiglio di sicurezza dell’ONU o che forniscono aiuti per eluderle.12
-
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe in conformità
-
-alle decisioni del competente Comitato del Consiglio di sicurezza delle Nazioni
-Unite oppure per tutelare interessi svizzeri.
-
-11
-12
-
+Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015
+(RU 2015 3119).
 Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013 (RU 2013 2357).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
-(RU 2013 2357).
 
 3
 
 946.231.127.6
-Art. 5a13
+c.
 
 Commercio con l’estero
+
+alle persone che violano la presente ordinanza o le risoluzioni pertinenti del
+Consiglio di sicurezza dell’ONU o che forniscono aiuti per eluderle.13
+
+2 La Segreteria di Stato della migrazione (SEM)14 può concedere deroghe in con-
+
+formità alle decisioni del competente Comitato del Consiglio di sicurezza delle
+Nazioni Unite oppure per tutelare interessi svizzeri.
+Art. 5a15
 
 Restrizione al sostegno finanziario del commercio
 
@@ -242,7 +242,7 @@ potrebbero contribuire ad eludere tali divieti.
 
 applica ai prodotti alimentari, ai farmaci e alle attrezzature mediche né al commercio
 a scopi umanitari.
-Art. 5b14
+Art. 5b16
 
 Divieto di soddisfare determinati crediti
 
@@ -275,8 +275,32 @@ Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 2–3a,
 
-5a e 5b.15
-2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
+5a e 5b.17
+13
+14
+
+15
+16
+17
+
+4
+
+Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
+(RU 2013 2357).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013 (RU 2013 2357).
+Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013 (RU 2013 2357).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
+(RU 2013 2357).
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
+
+946.231.127.6
+
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 5.
 3 Il
@@ -287,29 +311,14 @@ dogane.
 4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
 beni di lusso.
 
-13
-14
-15
-
-4
-
-Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013 (RU 2013 2357).
-Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013 (RU 2013 2357).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
-(RU 2013 2357).
-
-Provvedimenti nei confronti della Repubblica popolare democratica di. O
-
 Art. 7
-
-946.231.127.6
 
 Dichiarazioni obbligatorie
 
 1 Le persone e le istituzioni che detengono o amministrano averi, oppure sono a
 
-conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 o 1bis, li dichiarano senza indugio
-alla SECO.16
+conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 o 2, li dichiarano senza indugio alla
+SECO.18
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
@@ -319,7 +328,7 @@ Disposizioni penali
 
 1 Chiunque viola gli articoli 1, 2, 3, 3a, 5, 5a o 5b della presente ordinanza è punito
 
-conformemente all’articolo 9 LEmb.17
+conformemente all’articolo 9 LEmb.19
 2 Chiunque
 
 viola l’articolo 7 della presente ordinanza è punito conformemente
@@ -329,50 +338,59 @@ all’articolo 10 LEmb.
 
 SECO; essa può ordinare sequestri e confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore18
-Art. 8a19
+Sezione 3: Pubblicazione ed entrata in vigore20
+Art. 8a21
 
 Pubblicazione
 
 Il contenuto dell’allegato 3 non è pubblicato né nella Raccolta ufficiale delle leggi
 federali (RU) né nella Raccolta sistematica del diritto federale (RS).
-Art. 9
 
-Entrata in vigore20
-
-La presente ordinanza entra in vigore il 26 ottobre 2006.
-
-16
-17
 18
 19
 20
+21
 
-Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
-(RU 2013 2357).
+Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015
+(RU 2015 3119).
 Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
 Nuovo testo giusta il n. I 11 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 Introdotto dal n. I 11 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
 allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-Introdotta dal n. I 11 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
-allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 
 5
 
 946.231.127.6
+Art. 9
 
 Commercio con l’estero
 
-Allegato 121
+Entrata in vigore22
+
+La presente ordinanza entra in vigore il 26 ottobre 2006.
+
+22
+
+6
+
+Introdotta dal n. I 11 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
+allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
+
+946.231.127.6
+
+Allegato 123
 (art. 1 cpv. 2)
 
 Beni, compresi tecnologie e software, ai quali si applica il divieto
 di cui all’articolo 1 capoversi 2 e 3
 1.
 
-I beni di cui all’allegato 2, parte 1 dell’ordinanza del 25 giugno 199722 sul
+I beni di cui all’allegato 2, parte 1 dell’ordinanza del 25 giugno 199724 sul
 controllo dei beni a duplice impiego (OBDI).
 
 2.
@@ -382,7 +400,7 @@ all’esportazione recanti i codici 001-099.
 
 3.
 
-Materiali nucleari giusta l’articolo 1 dell’ordinanza del 10 dicembre 200423
+Materiali nucleari giusta l’articolo 1 dell’ordinanza del 10 dicembre 200425
 sull’energia nucleare.
 
 4.
@@ -396,7 +414,7 @@ Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
 di razzi e con aeromobili senza pilota nonché con programmi di produzione
 di armi di distruzione di massa e quelli contemplati dall’allegato 2, parte 2
 OBDI, dall’allegato 3 OBDI o dall’allegato 1 dell’ordinanza del 25 febbraio
-199824 concernente il materiale bellico (OMB).
+199826 concernente il materiale bellico (OMB).
 
 6.
 
@@ -426,12 +444,10 @@ b. per i tubi: 65 mm di diametro interno, 25 mm di spessore della parete e
 c. per i blocchi: 120 mm x 120 mm x 50 mm.
 12. Valvole ad azionamento pirotecnico.
 
-21
-22
 23
 24
-
-6
+25
+26
 
 Nuovo testo giusta il n. II dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
@@ -439,9 +455,11 @@ RS 946.202.1
 RS 732.11
 RS 514.511
 
-Provvedimenti nei confronti della Repubblica popolare democratica di. O
+7
 
 946.231.127.6
+
+Commercio con l’estero
 
 13. Attrezzatura di misurazione e di controllo adeguata per le gallerie del vento
 (bilance, calcolo del flusso termico, controllo della corrente).
@@ -451,13 +469,14 @@ costruttore superiore a 1 m3/h (in condizioni standard) e involucri preformati
 per tali pompe, rivestimenti preformati degli involucri, giranti, rotori e ugelli
 in cui tutte le superfici a diretto contatto sono interamente costituite da materiali che sottostanno alle restrizioni.
 
-7
+8
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
 
 946.231.127.6
 
-Commercio con l’estero
-
-Allegato 225
+Allegato 227
 (art. 2)
 
 Beni di lusso
@@ -515,31 +534,10 @@ e sport acquatici)
 22. Articoli e attrezzatura per giochi al biliardo, impianti automatici per birilli
 (p. es. piste da bowling), giochi d’azzardo e giochi a monete o a banconote
 23. Infrastrutture e attrezzature per impianti sportivi di lusso (p. es. stazioni sciistiche e piscine)
-
-25
-
-8
+27
 
 Nuovo testo giusta il n. II dell’O del 3 lug. 2013, in vigore dal 4 lug. 2013
 (RU 2013 2357).
-
-Provvedimenti nei confronti della Repubblica popolare democratica di. O
-
-946.231.127.6
-
-Allegato 326
-(art. 3 cpv. 1 e 5 cpv. 1)
-
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di entrata e di transito nonché imprese e
-organizzazioni interessate dal le sanzioni finanziarie
-
-26
-
-Non pubblicato nella RU (vedi RU 2013 255 469 953 e 2014 2511). È possibile ordinare
-il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
-Politica economica esterna > Sanzioni / Embarghi.
 
 9
 
@@ -547,11 +545,38 @@ Politica economica esterna > Sanzioni / Embarghi.
 
 Commercio con l’estero
 
-Allegato 427
+Allegato 328
+(art. 3 cpv. 1 e 5 cpv. 1)
 
-27
+Persone fisiche interessate dalle sanzioni finanziarie e
+dal divieto di entrata e di transito nonché imprese e
+organizzazioni interessate dal le sanzioni finanziarie
+
+28
 
 10
 
+Non pubblicato nella RU (RU 2013 255 469 953 e 2014 2511). È possibile ordinare il
+contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
+Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
+Politica economica esterna > Sanzioni / Embarghi.
+
+Provvedimenti nei confronti della Repubblica popolare
+democratica di Corea. O
+
+946.231.127.6
+
+Allegato 429
+
+29
+
 Abrogato dal n. I 11 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
 allegati alle ordinanze sugli embarghi, con effetto dal 1° feb. 2013 (RU 2013 255).
+
+11
+
+946.231.127.6
+
+12
+
+Commercio con l’estero
