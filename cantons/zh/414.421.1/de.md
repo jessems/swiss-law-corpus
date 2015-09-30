@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.421.1"
 title: "Diplomreglement zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsmanagement sowie zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/132135/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/132138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23533"
 format: "pdf"
 ---
@@ -33,16 +33,17 @@ Zürich in Bildungsinnovation» (MAS-Studiengänge) und bildet den
 Anhang zur Rahmenstudienordnung für Nachdiplomstudien der Zürcher Fachhochschule vom 22. November 2005.
 § 2. 1 Das Prorektorat Weiterbildung und Forschung erlässt für Anwendbares
 Recht
-die MAS-Studiengänge einen Studienplan.5
+die MAS-Studiengänge einen Studienplan.6
 2 Wo dieses Reglement sowie der Studienplan keine besonderen
 Regelungen treffen, kommen die Vorschriften zu den Zertifikatslehrgängen / Certificate of Advanced Studies (ZLG/CAS) der Weisung zu
 Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich
 in ihrer jeweils geltenden Fassung zur Anwendung.
 § 3. Die Teilnehmenden der MAS-Studiengänge werden für das Rechtsstellung
-Diplomstudium immatrikuliert und gelten als Studierende in der Wei- der Studierenden
+Diplomstudium immatrikuliert und gelten als Studierende in der Wei- der
+Studierenden
 terbildung gemäss der Verordnung zum Fachhochschulgesetz2.
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 1
 
@@ -82,7 +83,7 @@ Maximale
 Studiendauer
 
 § 7. 1 Die Dauer des MAS-Studiengangs ist auf maximal sieben
-Jahre beschränkt. Die Abteilungs- und Zentrumsleitung kann auf Gesuch hin eine Verlängerung aus triftigen und belegten Gründen zulassen. Sie kann den Entscheid delegieren.5
+Jahre beschränkt. Die Abteilungs- und Zentrumsleitung kann auf Gesuch hin eine Verlängerung aus triftigen und belegten Gründen zulassen. Sie kann den Entscheid delegieren.6
 2 Für die Berechnung der maximalen Studiendauer gemäss Abs. 1
 fällt der Beginn des MAS-Studiengangs auf das Datum des Zertifikats,
 das als Abschluss des ersten anrechenbaren ZLG/CAS erworben
@@ -94,11 +95,12 @@ MAS PHZH in Bildungsmanagement und in Bildungsinnovation
 
 414.421.1
 
-§ 8. 1 Die Studierenden entrichten neben dem jeweiligen Kurs- Gebühren
-geld für die ZLG/CAS eine Gebühr für das Diplomstudium in der
-Höhe von Fr. 4500 für Personen mit Wohn- oder Arbeitsort im Kanton
-Zürich und Fr. 5500 für Ausserkantonale. Die Gebühr wird bei der Immatrikulation in Rechnung gestellt.
-2 Die Nichtbezahlung der Gebühr trotz Mahnung hat den Ausschluss aus dem Diplomstudium zur Folge.
+§ 8.7 1 Für jeden ZLG/CAS wird eine Gebühr erhoben. Daneben Gebühren
+entrichten die Studierenden eine Diplomstudiengebühr. Die Gebühren richten sich nach der Weisung zu den Gebühren der Pädagogischen
+Hochschule Zürich4 in ihrer jeweils geltenden Fassung; die Gebühr für
+das Diplomstudium wird bei der Immatrikulation in Rechnung gestellt.
+2 Die Nichtbezahlung der Gebühr hat den Ausschluss aus dem
+Diplomstudium zur Folge.
 
 C. Immatrikulation zum Diplomstudium
 § 9. Die Anmeldung zum Diplomstudium erfolgt jeweils im Anmeldung
@@ -114,14 +116,14 @@ Anmeldung durch die PHZH.
 § 11. Der Bezug von Leistungen der PHZH in Zusammenhang Bezug von
 Leistungen
 mit dem Diplomstudium setzt die Immatrikulation voraus.
-§ 11 a.4 1 Studierenden, die aus wichtigen Gründen wie unvorher- Studiensehbare Belastung aus gesundheitlichen Gründen oder aufgrund beruf- unterbruch
+§ 11 a.5 1 Studierenden, die aus wichtigen Gründen wie unvorher- Studiensehbare Belastung aus gesundheitlichen Gründen oder aufgrund beruf- unterbruch
 licher oder familiärer Veränderungen das Diplomstudium unterbrechen
 müssen, kann im Rahmen der maximalen Studiendauer während längstens zwei Semestern Urlaub gewährt werden.
 2 Das Gesuch ist schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich einzureichen. Die Abteilungs- oder Zentrumsleitung entscheidet über Urlaubsgesuche. Sie kann den Entscheid delegieren.
 3 Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert. Leistungen der PHZH in Zusammenhang
 mit dem Diplomstudium dürfen nicht bezogen werden.
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 3
 
@@ -140,7 +142,7 @@ Masterarbeit
 § 13. 1 Der Beginn der Masterarbeit setzt die Immatrikulation
 voraus und hat im Rahmen des ersten Diplommoduls zu erfolgen. Die
 Masterarbeit muss innerhalb von zwölf Monaten nach der Auftragserteilung eingereicht werden, vorbehältlich eines Studienunterbruchs.
-Die Studiengangsleitung legt den Abgabetermin fest.5
+Die Studiengangsleitung legt den Abgabetermin fest.6
 2 Die Studiengangsleitung beauftragt eine Gutachterin oder einen
 Gutachter aus dem Kreis der Dozierenden und wissenschaftlichen
 Mitarbeitenden oder eine externe Fachperson mit der Betreuung und
@@ -181,8 +183,9 @@ Stichentscheid. Ansonsten kommen die gleichen Bedingungen für die
 Organisation und Durchführung wie beim ersten Versuch zur Anwendung.
 3 Bei Missachtung der Fristen oder wiederholt ungenügender Leistung in beiden oder einem der beiden Teile der Diplomprüfung erfolgt
 der Ausschluss vom Studiengang.
-4 Die Wiederholung der Masterarbeit oder des Kolloquiums ist
-gebührenpflichtig. Die Wiederholungsgebühr beträgt Fr. 750.
+4 Die Wiederholung der Masterarbeit oder des Kolloquiums ist kostenpflichtig. Die Gebühr richtet sich nach der Weisung zu den Gebühren der Pädagogischen Hochschule Zürich4 in ihrer jeweils geltenden
+Fassung und wird bei der Anmeldung zur Wiederholung in Rechnung
+gestellt.7
 
 E. Titel und Diplomurkunde
 § 17. 1 Der Titel «Master of Advanced Studies Pädagogische Titel
@@ -190,18 +193,25 @@ Hochschule Zürich in Bildungsmanagement» oder «Master of Advanced Studies Pä
 wird verliehen, wenn alle Bedingungen gemäss diesem Reglement
 erfüllt sind.
 2 Studierende, die einen oder beide Teile der Diplomprüfung definitiv nicht bestanden haben, erhalten einen Nachweis über die erzielten Leistungen.
+a.
+b.
+c.
+
+d.
+
+e.
+
 § 18. Die Diplomurkunde enthält die folgenden Angaben:
 Diplomurkunde
-a. die Bezeichnung «Pädagogische Hochschule Zürich» und «Abteilung Weiterbildung und Nachdiplomstudien»,
-b. die Personalien der oder des Diplomierten,
-c. den Titel «Master of Advanced Studies Pädagogische Hochschule
+die Bezeichnung «Pädagogische Hochschule Zürich» und «Abteilung Weiterbildung und Nachdiplomstudien»,
+die Personalien der oder des Diplomierten,
+den Titel «Master of Advanced Studies Pädagogische Hochschule
 Zürich in Bildungsmanagement» oder «Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation»,
-d. die ZLG/CAS und Diplommodule, für die sie ausgestellt ist, den
+die ZLG/CAS und Diplommodule, für die sie ausgestellt ist, den
 Titel der Masterarbeit sowie die mit der Masterarbeit und im Prüfungskolloquium erzielten Noten,
-e. die Unterschrift der Rektorin oder des Rektors sowie der Prorektorin oder des Prorektors Weiterbildung und Forschung der Pädagogischen Hochschule Zürich,
-f. den Ort und das Datum der Erstellung der Urkunde,
+die Unterschrift der Rektorin oder des Rektors sowie der Prorektorin oder des Prorektors Weiterbildung und Forschung der Pädagogischen Hochschule Zürich,
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 5
 
@@ -209,6 +219,7 @@ f. den Ort und das Datum der Erstellung der Urkunde,
 
 MAS PHZH in Bildungsmanagement und in Bildungsinnovation
 
+f. den Ort und das Datum der Erstellung der Urkunde,
 g. den Vermerk: «Das Diplom ist schweizerisch anerkannt (Beschluss
 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 17. Juni 2008)».
 Diploma
@@ -242,10 +253,23 @@ Diplomreglements zum Master of Advanced Studies (MAS) Pädagogische Hochschule Z
 OS 68, 117; Begründung siehe ABl 2013-01-18.
 LS 414.101.
 3 LS 414.410.2.
-4 Eingefügt durch B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
-Kraft seit 1. Januar 2015.
-5 Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
-Kraft seit 1. Januar 2015.
+4 LS 414.410.5.
 2
 
 6
+
+MAS PHZH in Bildungsmanagement und in Bildungsinnovation
+
+414.421.1
+
+5
+
+Eingefügt durch B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
+Kraft seit 1. Januar 2015.
+6 Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
+Kraft seit 1. Januar 2015.
+7 Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
+Kraft seit 1. Oktober 2015 (OS 70, 273).
+1. 10. 15 - 90
+
+7
