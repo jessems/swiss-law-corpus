@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "837.531"
 title: "Verwaltungsreglement Adolf-Schläfli-Fonds"
 lang: "de"
-version: "2001-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/837.531/versions/3650/show_as_json"
+version: "2015-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/837.531/versions/4415/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16316"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verwaltungsreglement Adolf-Schläfli-Fonds
 
-Vom 03.05.1993 (Stand 01.07.2001)
+Vom 03.05.1993 (Stand 01.10.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -102,7 +102,7 @@ beschliesst
 
 <sup>4</sup> Streitige Beiträge und jährlich einmalige Beiträge, die 50'000 Franken übersteigen, höchstens jedoch 200'000 Franken im Einzelfall sowie jährlich wiederkehrende Beiträge, die 5'000 Franken übersteigen, jedoch höchstens 200'000 Franken im Einzelfall, bewilligt der Regierungsrat.
 
-<sup>5</sup> Kontrollstelle für die Rechnungsprüfung ist die kantonale Finanzkontrolle.
+<sup>5</sup> Die kantonale Finanzkontrolle prüft den Fonds jeweils im Rahmen der Revision der Staatsrechnung.\*
 
 ###### § 7 Zusicherung und Auszahlung
 
@@ -128,6 +128,7 @@ In der GS nicht publiziert.
 |---|---|---|---|---|
 | 03.05.1993 | 03.05.1993 | Erlass | Erstfassung | In der GS nicht publiziert. |
 | 03.07.2001 | 01.07.2001 | § 6 | totalrevidiert | - |
+| 25.08.2015 | 01.10.2015 | § 6 Abs. 5 | geändert | GS 2015, 32 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -135,3 +136,4 @@ In der GS nicht publiziert.
 |---|---|---|---|---|
 | Erlass | 03.05.1993 | 03.05.1993 | Erstfassung | In der GS nicht publiziert. |
 | § 6 | 03.07.2001 | 01.07.2001 | totalrevidiert | - |
+| § 6 Abs. 5 | 25.08.2015 | 01.10.2015 | geändert | GS 2015, 32 |
