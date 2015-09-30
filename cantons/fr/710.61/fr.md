@@ -1,102 +1,177 @@
 ---
 jurisdiction: "FR"
 number: "710.61"
-title: "Verordnung über den Tarif und die Modalitäten der finanziellen Sicherheiten für Materialausbeutungen und Deponien"
+title: "Verordnung über die finanziellen Sicherheiten für Materialausbeutungen und Deponien"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31469/fr"
+version: "2015-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.61/versions/5342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6486"
-format: "pdf"
+format: "lexwork"
 ---
 
 710.61
-Ordonnance
-du 22 novembre 2011
 
-fixant le tarif et les modalités des garanties financières à
-fournir pour les exploitations de matériaux et les décharges
-Le Conseil d’Etat du canton de Fribourg
-Vu les articles 158 et 159 de la loi du 2 décembre 2008 sur l’aménagement
-du territoire et les constructions (LATeC) ;
-Vu les articles 107 al. 2 et 108 du règlement du 1er décembre 2009
-d’exécution de la loi sur l’aménagement du territoire et les constructions
-(ReLATeC) ;
-Sur la proposition de la Direction de l’aménagement, de l’environnement et
-des constructions,
+Ordonnance relative aux garanties financières à fournir pour les exploitations de matériaux et les décharges
 
-Arrête :
-Art. 1
-1 La Direction de l’aménagement, de l’environnement et des constructions
-(ci-après : la Direction) est chargée, pour son compte et pour celui de la
-Direction des institutions, de l’agriculture et des forêts, d’exiger de
-l’exploitant ou de l’exploitante le montant global des garanties à déposer en
-sa faveur pour assurer la remise en état des terrains après exploitation.
-2 L’ensemble des garanties demandées fait l’objet d’un unique contrat de
-garantie portant sur le montant global.
+(OGF)
 
-Art. 2
-Le montant des garanties est calculé suivant les besoins spécifiques des
-services concernés, à savoir :
-a) le Service des constructions et de l’aménagement (SeCA), pour la
-sécurisation du site, le démantèlement et l’évacuation des installations
-et le remblayage selon les profils de restitution autorisés ;
-b) le Service de l’environnement (SEn), pour les exigences liées à la
-législation sur la protection de l’environnement, notamment l’article 5
-de l’ordonnance fédérale du 26 août 1998 sur les sites contaminés et
+du 22.09.2015 (version entrée en vigueur le 01.10.2015)
 
-1
+Le Conseil d'Etat du canton de Fribourg
 
-Exploitations de matériaux et décharges, garanties financières – O
+Vu les articles 158 et 159 de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC);
 
-710.61
+Vu les articles 107 al. 2 et 108 du règlement du 1er décembre 2009 d'exécution de la loi sur l'aménagement du territoire et les constructions (ReLATeC);
 
-l’article 28 de l’ordonnance fédérale du 10 décembre 1990 sur le
-traitement des déchets ;
-c) le Service de l’agriculture (SAgri), pour la remise en place de sols de
-qualité suffisante pour l’agriculture et, le cas échéant,
-d) le Service des forêts et de la faune (SFF), pour la mise en place de sols
-de qualité suffisante pour la sylviculture et la réalisation du reboisement
-de compensation à la suite d’un défrichement.
-Art. 3
-1 Pour couvrir les aspects de la remise en état qui relèvent des compétences
-du SeCA et du SEn, un montant de 3 francs par mètre carré et de 20
-centimes par mètre cube est exigé.
-2 Pour couvrir les aspects de la remise en état qui relèvent des compétences
-du SAgri et du SFF, un montant de 13 francs par mètre carré est exigé.
-3 La surface de référence pour le calcul du montant des garanties est celle
-qui correspond à l’étape ou aux étapes d’exploitation pour lesquelles une
-autorisation d’exploitation selon l’article 155 LATeC est demandée. Ce
-montant s’ajoute au montant de garanties fixé pour les étapes autorisées
-antérieurement.
-4 Le volume de référence pour le calcul du montant des garanties est celui
-qui correspond à la plus grande étape ou aux plus grandes étapes prévues
-dans le programme d’exploitation figurant dans la demande de permis de
-construire.
-Art. 4
-1 La Direction ne peut libérer les garanties qu’après constatation, par les
-services compétents, de la remise en état de l’ensemble des étapes
-autorisées dans le permis de construire ; cette libération se fait au plus tôt :
-– pour le SeCA et le SEn : un an après la constatation de la remise en
-place du sol (horizons A et B) ; ce délai est porté à cinq ans pour les
-décharges contrôlées pour matériaux inertes (DCMI) (art. 28 OTD) ;
-– pour le SAgri : cinq ans après la constatation de la remise en place du
-sol (horizons A et B) ;
-–
+Sur la proposition de la Direction de l'aménagement, de l'environnement et des constructions,
 
-pour le SFF : cinq ans après la constatation du reboisement.
+Arrête:
 
-2 Au terme des délais fixés à l’alinéa 1, la Direction informe la société
+# 1 Dispositions générales
 
-garante des montants pouvant être libérés ; celle-ci adapte le contrat de
-garantie en conséquence.
+###### Art. 1 Objet
 
-2
+<sup>1</sup> La présente ordonnance précise les modalités d'application du régime de garanties et fixe le tarif de celles-ci conformément à l'article 158 al. 3 de la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC).
 
-Exploitations de matériaux et décharges, garanties financières – O
+###### Art. 2 Champ d'application
 
-710.61
+<sup>1</sup> La présente ordonnance s'applique aux objets soumis à une autorisation d'exploitation conformément à l'article 155 LATeC.
 
-Art. 5
-Cette ordonnance entre en vigueur le 1er janvier 2012.
+<sup>2</sup> Sont exclues du champ d'application de la présente ordonnance les décharges contrôlées pour résidus stabilisés et les décharges contrôlées bioactives, au sens de l'article 22 let. b et c de l'ordonnance fédérale du 10 décembre 1990 sur le traitement des déchets (OTD).
 
-3
+# 2 Organisation
+
+###### Art. 3 Direction de l'aménagement, de l'environnement et des constructions
+
+<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions (ci-après: la DAEC) est l'autorité compétente pour accomplir toutes les tâches relatives à l'exécution de la présente ordonnance, à savoir:
+
+- a) exiger les garanties prévues par la présente ordonnance et assurer leur gestion pour le compte de l'Etat;
+- b) libérer les garanties après avoir procédé aux contrôles suffisants pour s'assurer de la bonne remise en état des terrains;
+- c) coordonner les activités et répartir les tâches de contrôle entre les organes administratifs concernés;
+- d) prendre toute mesure nécessaire à garantir la prise en compte des intérêts publics en jeu;
+- e) édicter des directives portant sur le processus de remise en état des terrains, notamment en matière de contrôle, et sur celui de libération des garanties;
+- f) exercer toutes les autres tâches qui découlent de l'exécution de la présente ordonnance et qui ne sont pas expressément attribuées à une autre autorité.
+
+###### Art. 4 Service des constructions et de l'aménagement
+
+<sup>1</sup> Le Service des constructions et de l'aménagement (ci-après: le SeCA) est l'unité administrative chargée de la préparation et du suivi des dossiers à l'intention de la DAEC.
+
+<sup>2</sup> Il peut être chargé par la DAEC de l'exécution générale de ses tâches. Il fournit des conseils, prête son concours et collabore avec les autres organes administratifs concernés.
+
+<sup>3</sup> Il est compétent pour prendre toutes les mesures qui ne nécessitent pas de décision formelle.
+
+# 3 Dispositions spécifiques
+
+###### Art. 5 Affectations (art. 158 LATeC)
+
+<sup>1</sup> Les garanties destinées à assurer le respect des obligations par l'exploitant ou l'exploitante, en particulier celles qui ont trait à la remise en état des terrains exploités, visent les éléments suivants:
+
+- a) la sécurisation du site, en particulier lors de la cessation soudaine de l'exploitation, ainsi que les mesures en lien avec les voies publiques, à l'exception de celles qui sont relatives à l'usage accru des routes communales et cantonales;
+- b) le démantèlement des installations et leur évacuation;
+- c) les exigences liées à une éventuelle investigation historique et technique préliminaire aux fins de déterminer les besoins d'assainissement et de surveillance;
+- d) les mesures de surveillance, en cas de fermeture d'une décharge contrôlée pour matériaux inertes qui n'est pas exclusivement réservée à la réception de matériaux non pollués au sens de l'annexe 3 OTD, notamment celles qui portent sur les eaux superficielles, les eaux souterraines et les lixiviats;
+- e) la reconstitution du sol agricole conformément aux directives de l'Association suisse des sables et graviers ainsi qu'aux recommandations de tout rapport exigé aux fins d'assurer la restitution de sa fertilité et, le cas échéant, une remise en culture;
+- f) la réalisation des mesures de compensation en nature à la suite d'un défrichement, notamment un reboisement ou d'autres mesures sylvicoles ou en faveur de la nature et du paysage;
+- g) les mesures de protection ou d'aménagement en faveur de la biodiversité.
+
+###### Art. 6 Forme et gestion (art. 108 ReLATeC)
+
+<sup>1</sup> Le montant global des garanties exigé dans la présente ordonnance prend la forme d'un contrat unique de garantie, établie en faveur de la DAEC qui en assure la gestion pour son propre compte et pour celui de la Direction des institutions, de l'agriculture et des forêts.
+
+###### Art. 7 Catégories
+
+<sup>1</sup> Le système des garanties financières se compose de:
+
+- a) montants fixes, calculés de manière forfaitaire, indépendamment de la surface de référence;
+- b) montants variables, calculés de manière évolutive, selon la surface de référence.
+
+# 4 Calcul et perception
+
+###### Art. 8 Tarif – Montants fixes
+
+<sup>1</sup> Les montants perçus par la DAEC lors de la délivrance de l'autorisation d'exploitation sont fixés comme il suit:
+
+- a) 50'000 francs destinés à couvrir les aspects prévus à l'article 5 let. a et b;
+- b) 50'000 francs destinés à couvrir les aspects prévus à l'article 5 let. c;
+- c) 50'000 francs destinés à couvrir les aspects prévus à l'article 5 let. d.
+
+<sup>2</sup> Les montants de l'alinéa 1 peuvent être perçus cumulativement.
+
+###### Art. 9 Tarif – Montants variables
+
+<sup>1</sup> Un montant destiné à couvrir les aspects prévus par l'article 5 let. e à g est fixé à 13 francs par mètre carré de surface de référence.
+
+<sup>2</sup> La surface de référence correspond à toutes les surfaces autorisées exploitables, calculées lors de la délivrance de la première autorisation d'exploitation puis lors de chaque renouvellement.
+
+###### Art. 10 Durée de la couverture des garanties
+
+<sup>1</sup> Dans les cas visés à l'article 8, les montants doivent être garantis durant toute la durée de l'exploitation. Partant, sauf changement de type d'exploitation, ils ne peuvent pas être libérés avant la remise en état de l'étape finale.
+
+<sup>2</sup> Dans les cas visés à l'article 9, les montants évoluent sur la base du programme d'exploitation. Ils sont libérés au fur et à mesure de l'avancement de la remise en état des surfaces exploitées, sous respect des conditions et modalités fixées ci-après.
+
+# 5 Réexamen et libération
+
+###### Art. 11 Réexamen (art. 159 al. 1 LATeC)
+
+<sup>1</sup> Tout réexamen des montants de la garantie se déroule de manière coordonnée avec le renouvellement de l'autorisation d'exploitation.
+
+<sup>2</sup> Il peut avoir lieu au plus tôt après la constatation de remise en état de l'étape ou des étapes autorisées, mais au plus tard à l'échéance de la durée de validité de l'autorisation conformément à l'article 106 ReLATeC.
+
+###### Art. 12 Libération (art. 159 al. 2 LATeC) – Conditions
+
+<sup>1</sup> Toute demande de libération doit être adressée par l'exploitant ou l'exploitante à la DAEC.
+
+<sup>2</sup> Pour obtenir la libération des montants variables, l'exploitant ou l'exploitante doit:
+
+- a) démontrer que la remise en état correspond à la surface d'une ou de plusieurs étapes, fondées sur le programme d'exploitation;
+- b) prouver que le délai prévu par l'article 164 al. 2 LATeC a été observé;
+- c) attester la conformité des travaux de remise en état réalisés, notamment en démontrant que ceux-ci remplissent les conditions fixées dans les autorisations cantonales.
+
+<sup>3</sup> La libération des montants fixes est conditionnée à la libération des montants variables correspondant à la surface de référence de l'étape finale.
+
+###### Art. 13 Libération (art. 159 al. 2 LATeC) – Modalités
+
+<sup>1</sup> Le montant des garanties variables correspondant à la surface d'une ou de plusieurs étapes remises en état est libéré comme il suit:
+
+- a) pour l'étape ou les étapes intermédiaires, au plus tôt à l'échéance d'un délai de carence de trois ans après la remise en culture;
+- b) pour l'étape finale, au plus tôt à l'échéance d'un délai de carence de cinq ans après la remise en culture.
+
+<sup>2</sup> Le montant des garanties fixes est libéré dans sa totalité simultanément à la libération des montants variables correspondant à la surface de référence de l'étape finale.
+
+###### Art. 14 Libération (art. 159 al. 2 LATeC) – Procédure
+
+<sup>1</sup> Après avoir effectué les contrôles nécessaires, la DAEC constate si les conditions donnant lieu à une libération des garanties sont remplies. Dans la positive, la libération a lieu conformément aux articles 11 et 13.
+
+<sup>2</sup> Avant de se prononcer, la DAEC prend l'avis de tous les services et organes, des collectivités et des personnes intéressées, notamment la ou les communes, le ou les propriétaires, le ou les exploitants agricoles et fermiers concernés, ainsi que de tout autre tiers.
+
+<sup>3</sup> En cas d'accord, la DAEC notifie sa décision verbalement et renonce à toute motivation. En cas de litige uniquement, elle rend une décision par écrit et motivée.
+
+# 6 Voies de droit
+
+###### Art. 15
+
+<sup>1</sup> Les décisions prises en application de la présente ordonnance sont sujettes à recours conformément au code de procédure et de juridiction administrative.
+
+# 7 Dispositions finales
+
+###### Art. 16 Abrogation
+
+<sup>1</sup> L'ordonnance du 22 novembre 2011 fixant le tarif et les modalités des garanties financières à fournir pour les exploitations de matériaux et les décharges (RSF 710.61) est abrogée.
+
+###### Art. 17 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2015.
+
+2015_094
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 22.09.2015 | Acte | acte de base | 01.10.2015 | 2015_094 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 22.09.2015 | 01.10.2015 | 2015_094 |
