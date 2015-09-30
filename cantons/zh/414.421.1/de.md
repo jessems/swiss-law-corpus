@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.421.1"
 title: "Diplomreglement zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsmanagement sowie zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/414.421.1-087.html"
+version: "2015-10-01"
+source: "https://zh.odat.ch/cc/414.421.1-090.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23533"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,7 +30,7 @@ Dieses Diplomreglement regelt die Studiengänge «Master of Advanced Studies Pä
 
 <sup>1</sup> Das Prorektorat Weiterbildung und Forschung erlässt für die MAS-Studiengänge einen Studienplan.[^2]
 
-<sup>2</sup> Wo dieses Reglement sowie der Studienplan keine besonderen Regelungen treffen, kommen die Vorschriften zu den Zertifikatslehrgängen /Certificate of Advanced Studies (ZLG/CAS) der Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich in ihrer jeweils geltenden Fassung zur Anwendung.
+<sup>2</sup> Wo dieses Reglement sowie der Studienplan keine besonderen Regelungen treffen, kommen die Vorschriften zu den Zertifikatslehrgängen / Certificate of Advanced Studies (ZLG/CAS) der Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich in ihrer jeweils geltenden Fassung zur Anwendung.
 
 ###### § 3 Rechtsstellung der Studierenden
 
@@ -67,11 +67,11 @@ Für den Abschluss des MAS-Studiengangs müssen die Studierenden an der PHZH min
 
 <sup>2</sup> Für die Berechnung der maximalen Studiendauer gemäss Abs. 1 fällt der Beginn des MAS-Studiengangs auf das Datum des Zertifikats, das als Abschluss des ersten anrechenbaren ZLG/CAS erworben wurde.
 
-###### § 8 Gebühren
+###### § 8[^5] Gebühren
 
-<sup>1</sup> Die Studierenden entrichten neben dem jeweiligen Kursgeld für die ZLG/CAS eine Gebühr für das Diplomstudium in der Höhe von Fr. 4500 für Personen mit Wohn- oder Arbeitsort im Kanton Zürich und Fr. 5500 für Ausserkantonale. Die Gebühr wird bei der Immatrikulation in Rechnung gestellt.
+<sup>1</sup> Für jeden ZLG/CAS wird eine Gebühr erhoben. Daneben entrichten die Studierenden eine Diplomstudiengebühr. Die Gebühren richten sich nach der Weisung zu den Gebühren der Pädagogischen Hochschule Zürich[^6] in ihrer jeweils geltenden Fassung; die Gebühr für das Diplomstudium wird bei der Immatrikulation in Rechnung gestellt.
 
-<sup>2</sup> Die Nichtbezahlung der Gebühr trotz Mahnung hat den Ausschluss aus dem Diplomstudium zur Folge.
+<sup>2</sup> Die Nichtbezahlung der Gebühr hat den Ausschluss aus dem Diplomstudium zur Folge.
 
 # C. Immatrikulation zum Diplomstudium
 
@@ -91,7 +91,7 @@ Die Anmeldung zum Diplomstudium erfolgt jeweils im Herbstsemester während oder 
 
 Der Bezug von Leistungen der PHZH in Zusammenhang mit dem Diplomstudium setzt die Immatrikulation voraus.
 
-###### § 11a[^5] Studienunterbruch
+###### § 11a[^7] Studienunterbruch
 
 <sup>1</sup> Studierenden, die aus wichtigen Gründen wie unvorhersehbare Belastung aus gesundheitlichen Gründen oder aufgrund beruflicher oder familiärer Veränderungen das Diplomstudium unterbrechen müssen, kann im Rahmen der maximalen Studiendauer während längstens zwei Semestern Urlaub gewährt werden.
 
@@ -131,7 +131,7 @@ Die Diplomprüfung besteht aus einer Masterarbeit und dem Prüfungskolloquium.
 
 <sup>3</sup> Bei Missachtung der Fristen oder wiederholt ungenügender Leistung in beiden oder einem der beiden Teile der Diplomprüfung erfolgt der Ausschluss vom Studiengang.
 
-<sup>4</sup> Die Wiederholung der Masterarbeit oder des Kolloquiums ist gebührenpflichtig. Die Wiederholungsgebühr beträgt Fr. 750.
+<sup>4</sup> Die Wiederholung der Masterarbeit oder des Kolloquiums ist kostenpflichtig. Die Gebühr richtet sich nach der Weisung zu den Gebühren der Pädagogischen Hochschule Zürich[^6] in ihrer jeweils geltenden Fassung und wird bei der Anmeldung zur Wiederholung in Rechnung gestellt.[^5]
 
 # E. Titel und Diplomurkunde
 
@@ -171,4 +171,6 @@ Für Studierende, die das Diplomstudium vor dem 1. Januar 2013 begonnen haben, b
 [^2]: Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
 [^3]: LS 414.101.
 [^4]: LS 414.410.2.
-[^5]: Eingefügt durch B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
+[^5]: Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In Kraft seit 1. Oktober 2015 (OS 70, 273).
+[^6]: LS 414.410.5.
+[^7]: Eingefügt durch B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
