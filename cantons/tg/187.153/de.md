@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.153"
 title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht"
 lang: "de"
-version: "2003-08-20"
-source: "https://www.lexfind.ch/tolv/92582/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/92585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18487"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Evangelischen Kirchenrates des Kantons
 Thurgau zum kirchlichen Stimm- und Wahlrecht
-vom 20. August 2003 (Stand 20. August 2003)
+vom 20. August 2003 (Stand 1. Oktober 2015)
 
 Gestützt auf § 5 Absatz 2 der Verfassung der Evangelischen Landeskirche des
 Kantons Thurgau vom 27. November 20001) erlässt der Kirchenrat die folgende Verordnung:
@@ -23,17 +23,17 @@ Kantons Thurgau vom 27. November 20001) erlässt der Kirchenrat die folgende Ver
 Geltungsbereich
 1 Wo die Evangelische Landeskirche des Kantons Thurgau keine eigenen Regelungen trifft, gelten die entsprechenden kantonalen Bestimmungen zum Stimm- und
 Wahlrecht, insbesondere das kantonale Gesetz über das Stimm- und Wahlrecht vom
-15. März 19952), die Verordnung des Regierungsrates zum Gesetz über das Stimmund Wahlrecht vom 27. Juni 19953) und das Gesetz über die Gemeinden vom
-5. Mai 19994) sinngemäss.
+12. Februar 20142), die Verordnung des Regierungsrates zum Gesetz über das
+Stimm- und Wahlrecht vom 24. Juni 20143) und das Gesetz über die Gemeinden vom
+5. Mai 19994) sinngemäss. *
 2 Diese Verordnung regelt alle Abstimmungen und Behördewahlen in den Kirchgemeinden sowie die Wahl der Pfarrer und Pfarrerinnen und der Diakone und Diakon innen.
 § 2
 Stimm- und Wahlrecht
-1 Das Stimm- und Wahlrecht in Angelegenheiten der Landeskirche und der Kirchge meinde steht den Mitgliedern der Evangelischen Landeskirche zu, die das 16. Altersjahr vollendet haben und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind.
+1 Das Stimm- und Wahlrecht in Angelegenheiten der Landeskirche und der Kirchge meinde steht den Mitgliedern der Evangelischen Landeskirche zu, die das 16. Altersjahr vollendet haben und die nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten
+werden. *
 2 Ausländische Mitglieder der Landeskirche erhalten das Stimm- und Wahlrecht mit
 der Niederlassungsbewilligung automatisch.
-3 Ausländische Mitglieder der Landeskirche ohne Niederlassungsbewilligung aber
-mit zivilrechtlichem Wohnsitz im Kanton können durch eine persönliche Erklärung
-bei der Kirchenvorsteherschaft die Eintragung ins Stimmregister verlangen.
+
 1)
 2)
 3)
@@ -51,6 +51,11 @@ bei der Kirchenvorsteherschaft die Eintragung ins Stimmregister verlangen.
 187.153
 
 V des Evang. Kirchenrates - Kirchliches Stimm- und Wahlrecht
+
+Ausländische Mitglieder der Landeskirche ohne Niederlassungsbewilligung aber
+mit zivilrechtlichem Wohnsitz im Kanton können durch eine persönliche Erklärung
+bei der Kirchenvorsteherschaft die Eintragung ins Stimmregister verlangen.
+3
 
 § 3
 Wohnsitzpflicht
@@ -83,9 +88,6 @@ Majorzprinzip.
 § 7
 Wahlen und Abstimmungen in der Kirchgemeinde
 1 Wahlen und Abstimmungen der Kirchgemeinde können in der Gemeindeversammlung oder durch die Urne vorgenommen werden.
-2 Die Abgeordneten in die Evangelische Synode, Behördemitglieder, Pfarrer oder
-Pfarrerinnen sowie weitere durch die Gemeinde zu wählende Beauftragte, für welche weder das Organisationsreglement der Gemeinde noch Gemeindebeschlüsse die
-Urnenwahl vorsehen, werden in der Gemeindeversammlung gewählt.
 
 2
 
@@ -93,39 +95,41 @@ V des Evang. Kirchenrates - Kirchliches Stimm- und Wahlrecht
 
 187.153
 
-Ersatzwahlen während der Amtsdauer erfolgen nach demselben Wahlmodus und
+Die Abgeordneten in die Evangelische Synode, Behördemitglieder, Pfarrer oder
+Pfarrerinnen sowie weitere durch die Gemeinde zu wählende Beauftragte, für welche weder das Organisationsreglement der Gemeinde noch Gemeindebeschlüsse die
+Urnenwahl vorsehen, werden in der Gemeindeversammlung gewählt.
+3 Ersatzwahlen während der Amtsdauer erfolgen nach demselben Wahlmodus und
 Verfahren wie für Gesamterneuerungswahlen.
-3
+2
 
 2. Stimmregister und Stimmrechtsausweis
 § 8
 Stimmregister
 1 Die Kirchenvorsteherschaft ist für die Führung des Stimmregisters verantwortlich.
-Gemäss § 3 Absatz 3 der Verordnung des Regierungsrates zum Gesetz über das
-Stimm- und Wahlrecht1) kann die politische Gemeinde die Führung der Stimmregister übernehmen.
+Gemäss § 7 Absatz 2 des kantonalen Gesetzes über das Stimm- und Wahlrecht vom
+12. Februar 20141) kann die politische Gemeinde die Führung der Stimmregister
+übernehmen. *
 § 9
 Stimmrechts-Ausweis
 1 Mit der Einladung zur Gemeindeversammlung sowie zu allen Urnengängen der
 Landeskirche oder der Kirchgemeinde ist den Stimmberechtigten als Teil des
 Stimm- oder Wahlmaterials ein Stimmrechtsausweis zuzustellen.
-2 Gemäss § 8 der Verordnung des Regierungsrates zum Gesetz über das Stimm- und
-Wahlrecht können die Stimmrechtsausweise der politischen Gemeinde auch für
-Wahlen und Abstimmungen der Kirchgemeinde verwendet werden.
+2 Gemäss § 6 der Verordnung des Regierungsrates zum Gesetz über das Stimm- und
+Wahlrecht vom 24. Juni 2014 2) können die Stimmrechtsausweise der politischen
+Gemeinde auch für Wahlen und Abstimmungen der Kirchgemeinde verwendet werden. *
 
 3. Wahlen und Abstimmungen an der Urne
 3.1. Vorbereitung
 § 10
 Stimm- oder Wahlmaterial
 1 Das Stimmmaterial umfasst den Stimmrechtsausweis, die Stimmzettel, ein Stimmzettelcouvert und die Vorlagen mit Botschaften; zum Wahlmaterial gehören der
-Stimmrechtsausweis, die leeren Wahlzettel, ein Stimmzettelcouvert sowie allfällige
-Namenlisten.
-2 Bei kantonalen Abstimmungen ist die Kirchenratskanzlei für die Herstellung und
-die Verteilung der Stimmzettel, Vorlagen und Botschaften an die Kirchgemeinden
-sowie für die Veröffentlichungen im Amtsblatt des Kantons Thurgau besorgt.
-3 Sie stellt den Kirchgemeinden die Unterlagen spätestens acht Wochen vor dem Abstimmungstag zu.
-4 In Gemeindeangelegenheiten und bei den Synodalwahlen obliegt die Verantwortung für die Herstellung des Stimm- oder Wahlmaterials der Kirchenvorsteherschaft.
-1)
+Stimmrechtsausweis, die leeren Wahlzettel, ein Stimmzettelcouvert sowie bei ersten
+Wahlgängen eine Namenliste. *
 
+1)
+2)
+
+161.1
 161.11
 
 3
@@ -133,6 +137,13 @@ sowie für die Veröffentlichungen im Amtsblatt des Kantons Thurgau besorgt.
 187.153
 
 V des Evang. Kirchenrates - Kirchliches Stimm- und Wahlrecht
+
+Bei kantonalen Abstimmungen ist die Kirchenratskanzlei für die Herstellung und
+die Verteilung der Stimmzettel, Vorlagen und Botschaften an die Kirchgemeinden
+sowie für die Veröffentlichungen im Amtsblatt des Kantons Thurgau besorgt.
+3 Sie stellt den Kirchgemeinden die Unterlagen spätestens acht Wochen vor dem Abstimmungstag zu.
+4 In Gemeindeangelegenheiten und bei den Synodalwahlen obliegt die Verantwortung für die Herstellung des Stimm- oder Wahlmaterials der Kirchenvorsteherschaft.
+2
 
 § 11
 Zustellung
@@ -159,6 +170,12 @@ Urnenoffizianten
 1 Als Urnenoffizianten und Urnenoffiziantinnen amten Mitglieder des kirchlichen
 Wahlbüros. Ihre Aufgabe kann im Einverständnis mit den Behörden den Urnenoffizianten der politischen Gemeinde übertragen werden.
 
+4
+
+V des Evang. Kirchenrates - Kirchliches Stimm- und Wahlrecht
+
+187.153
+
 3.3. Ermittlung der Ergebnisse
 § 15
 Wahlbüro
@@ -168,18 +185,9 @@ Kirchenvorsteherschaft, das Sekretariat der Aktuarin oder dem Aktuar der Kirchen
 2 Das Wahlbüro muss mehrheitlich aus stimmberechtigten Mitgliedern bestehen, die
 nicht der Kirchenvorsteherschaft angehören.
 3 Sieht das Organisationsreglement der Kirchgemeinde nichts Anderes vor, so besteht das Wahlbüro aus fünf Mitgliedern.
-
-4
-
-V des Evang. Kirchenrates - Kirchliches Stimm- und Wahlrecht
-
-187.153
-
-Die Wahl des Wahlbüros findet zusammen mit jener der Kirchenvorsteherschaft
+4 Die Wahl des Wahlbüros findet zusammen mit jener der Kirchenvorsteherschaft
 statt.
 5 Das Wahlprotokoll ist der Kirchenratskanzlei zuzustellen.
-4
-
 § 16
 Meldung
 1 Die Ergebnisse von kantonalen Abstimmungen und Synodalwahlen sind unmittelbar nach der Ermittlung weisungsgemäss der Kirchenratskanzlei zuzustellen.
@@ -200,10 +208,6 @@ Stimm- oder Wahlmaterial
 1 Das Stimm- und Wahlmaterial umfasst die Einladung mit der Traktandenliste, den
 Stimmrechtsausweis, und in der Regel die Vorlagen mit Botschaften und die Anträge
 der Gemeindebehörde.
-§ 20
-Zustellung
-1 Die Kirchenvorsteherschaft ist für die rechtzeitige Einladung zur Gemeindeversammlung verantwortlich.
-2 Der Versand erfolgt nach den Vorschriften des Organisationsreglementes der Kirchgemeinde, jedoch mindestens 14 Tage vor der Versammlung.
 
 5
 
@@ -211,6 +215,10 @@ Zustellung
 
 V des Evang. Kirchenrates - Kirchliches Stimm- und Wahlrecht
 
+§ 20
+Zustellung
+1 Die Kirchenvorsteherschaft ist für die rechtzeitige Einladung zur Gemeindeversammlung verantwortlich.
+2 Der Versand erfolgt nach den Vorschriften des Organisationsreglementes der Kirchgemeinde, jedoch mindestens 14 Tage vor der Versammlung.
 § 21
 Abstimmungen
 1 Abstimmungen sind offen durchzuführen, sofern nicht das Organisationsreglement
@@ -229,10 +237,10 @@ sind geheim durchzuführen. Die übrigen Wahlen erfolgen offen, wenn nicht das O
 diesen Antrag darf nicht diskutiert werden.
 § 23
 Annahme der Wahl
-1 Ist eine gewählte Person an der Gemeindeversammlung anwesend, hat sie sich unmittelbar nach der Wahl darüber auszusprechen, ob sie die Wahl annimmt.
-2 Lehnt sie die Wahl ab, erfolgt sofort eine weitere Wahl, sofern die Versammlung
-nicht deren Verschiebung beschliesst. In dieser Wahl ist die Person mit den meisten
-Stimmen gewählt.
+1 Ist eine gewählte Person an der Gemeindeversammlung anwesend, hat sie unmittelbar nach der Wahl zu erklären, ob sie die Wahl annimmt. *
+2 Bei Ablehnung der Wahl wird der zweite beziehungsweise der weitere Wahlgang
+sofort durchgeführt, sofern die Versammlung nicht dessen Verschiebung beschliesst.
+In dieser Wahl ist die Person mit den meisten Stimmen gewählt. *
 3 Ist eine gewählte Person an der Gemeindeversammlung nicht anwesend, so kann
 sie die Wahl innert fünf Tagen nach Kenntnisnahme ablehnen.
 4 In diesem Fall ist der vakant gebliebene Sitz an der nächsten Gemeindeversammlung zu besetzen.
@@ -248,8 +256,7 @@ V des Evang. Kirchenrates - Kirchliches Stimm- und Wahlrecht
 5.1.1. Volksinitiative
 § 24
 Formelle Vorprüfung
-1 Für die formelle Vorprüfung einer Volksinitiative nach § 56 des kantonalen Gesetzes über das Stimm- und Wahlrecht vom 15. März 19951) ist die Kirchenratskanzlei
-zuständig.
+1 Für die formelle Vorprüfung einer Volksinitiative nach § 72 des kantonalen Gesetzes über das Stimm- und Wahlrecht vom 12. Februar 2014 1) ist die Kirchenratskanzlei zuständig. *
 § 25
 Stimmrechtsbescheinigung
 1 Die Kirchgemeinden sorgen für die Stimmrechtsbescheinigung bei Volksinitiativen.
@@ -337,12 +344,11 @@ die Durchführung einer evangelisch-konfessionellen Volksabstimmung an.
 5.2. Volksbegehren in der Gemeinde
 § 40
 Initiative
-1 Das Organisationsreglement der Kirchgemeinde kann ein Initiativrecht vorsehen.
+1 Die Gemeindeordnung der Kirchgemeinde kann ein Initiativrecht vorsehen. *
 § 41
 Begehren um Einberufung einer Gemeindeversammlung
-1 Ein Fünftel oder ein im Organisationsreglement der Kirchgemeinde bestimmter
-kleinerer Teil der Stimmberechtigten kann bei der Kirchenvorsteherschaft schriftlich
-und unter Angabe der Gründe die Einberufung einer Gemeindeversammlung beantragen.
+1 Ein Fünftel oder ein in der Gemeindeordnung der Kirchgemeinde bestimmter kleinerer Teil der Stimmberechtigten kann bei der Kirchenvorsteherschaft schriftlich
+und unter Angabe der Gründe die Einberufung einer Gemeindeversammlung beantragen. *
 2 Kommt ein solches Begehren zustande, ist die Gemeindeversammlung spätestens
 zwei Monate nach Einreichung der Unterschriftenlisten durchzuführen.
 
@@ -378,7 +384,7 @@ Sanktionen
 Rechtsverletzungen nach Art und Umfang geeignet waren, das Resultat entscheidend
 zu beeinflussen.
 2 Rechtsverletzungen, die das Ergebnis nicht entscheidend beeinflusst haben, sind
-festzustellen und nötigenfalls zu ahnden.
+formell festzustellen. *
 
 7. Schlussbestimmungen
 § 45
@@ -397,17 +403,72 @@ V des Evang. Kirchenrates - Kirchliches Stimm- und Wahlrecht
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 1 Abs. 1
+§ 2 Abs. 1
+§ 8 Abs. 1
+§ 9 Abs. 2
+§ 10 Abs. 1
+§ 23 Abs. 1
+§ 23 Abs. 2
+§ 24 Abs. 1
+§ 40 Abs. 1
+§ 41 Abs. 1
+§ 44 Abs. 2
 
 Beschluss
 20.08.2003
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
+09.09.2015
 
 Inkrafttreten
 20.08.2003
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
+01.10.2015
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Amtsblatt
 34/2003
+38/2015
+38/2015
+38/2015
+38/2015
+38/2015
+38/2015
+38/2015
+38/2015
+38/2015
+38/2015
+38/2015
 
 11
