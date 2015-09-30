@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "837.532"
 title: "Verwaltungsreglement Olga Ziegler-Fonds"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/76322/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/76323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15274"
 format: "pdf"
 ---
 
 837.532
 Verwaltungsreglement Olga ZieglerFonds
-Vom 18. November 2003 (Stand 1. Januar 2004)
+Vom 18. November 2003 (Stand 1. Oktober 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Ziffer 3.2 des RRB Nr. 230 vom 18 Februar 2003
@@ -143,7 +143,7 @@ soziale Sicherheit.
 2
 Anlage und Verzinsung des Kapitals obliegen dem Finanzdepartement.
 3
-Kontrollstelle für die Rechnungsprüfung ist die kantonale Finanzkontrolle.
+Die kantonale Finanzkontrolle prüft den Fonds jeweils im Rahmen der Revision der Staatsrechnung.*
 § 7
 Finanzielle Kompetenzen
 1
@@ -167,7 +167,8 @@ Rückforderung bei Gewinn und Missbrauch
 1
 Die erbrachten Leistungen werden ganz oder teilweise widerrufen oder
 zurückgefordert, wenn das subventionierte Projekt Gewinn erbringt oder
-die finanziellen Leistungen unrechtmässig bezogen oder zu andern Zwecken missbraucht wurden.
+die finanziellen Leistungen unrechtmässig bezogen oder zu andern
+Zwecken missbraucht wurden.
 2
 Der Rückforderungsanspruch verjährt 10 Jahre, nachdem die Beiträge
 ausgerichtet wurden.
@@ -180,3 +181,41 @@ Dieses Reglement tritt am 1. Januar 2004 in Kraft.
 Publiziert im Amtsblatt vom 28. November 2003.
 
 3
+
+837.532
+* Änderungstabelle - Nach Beschluss
+Beschluss
+25.08.2015
+
+4
+
+Inkrafttreten
+01.10.2015
+
+Element
+§ 6 Abs. 3
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2015, 32
+
+837.532
+* Änderungstabelle - Nach Artikel
+Element
+§ 6 Abs. 3
+
+Beschluss
+25.08.2015
+
+Inkrafttreten
+01.10.2015
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2015, 32
+
+5
