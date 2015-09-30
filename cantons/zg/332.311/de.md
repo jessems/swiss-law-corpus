@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "332.311"
 title: "Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/108269/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/108274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20421"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Personalverordnung für die Mitarbeiterinnen und
 Mitarbeiter der Strafanstalt Bostadel
-Vom 28. November 2000 (Stand 1. Januar 2001)
+Vom 28. November 2000 (Stand 1. Oktober 2015)
 
 Die Regierungen der Kantone Basel-Stadt und Zug,
 gestützt auf Art. 15 des Vertrages zwischen den Kantonen Basel-Stadt und
@@ -30,7 +30,8 @@ Diese Verordnung regelt die Anstellungsbedingungen, Löhne und Versicherungsfrag
 Strafanstalt Bostadel.
 2
 Soweit diese Verordnung nichts anderes bestimmt, gelangen subsidiär das
-baselstädtische Personalgesetz, das baselstädtische Lohngesetz und das baselstädtische Pensionskassengesetz mit den dazugehörigen Verordnungen,
+baselstädtische Personalgesetz, das baselstädtische Lohngesetz und das
+baselstädtische Pensionskassengesetz mit den dazugehörigen Verordnungen,
 Beschlüssen und Weisungen zur Anwendung. Die in Klammern angegebenen §§ beziehen sich im Teil 1 auf das baselstädtische Personalgesetz, im
 Teil 2 auf das baselstädtische Lohngesetz.
 
@@ -131,9 +132,7 @@ Arbeitskleidung in einem besonderen Reglement fest.
 § 12
 Haftbarkeit der Mitarbeiterinnen und Mitarbeiter
 1
-Hinsichtlich der Haftbarkeit der Mitarbeiterinnen und Mitarbeiter gegenüber Privaten gilt Art. 16 des Vertrages zwischen den Kantonen Basel-Stadt
-und Zug zur Errichtung einer gemeinsamen Strafanstalt im Bostadel vom
-27. Februar 1973 / 19. März 1973.
+Hinsichtlich der Haftbarkeit der Mitarbeiterinnen und Mitarbeiter gegenüber Privaten gilt Art. 16 des Vertrages zwischen den Kantonen Basel-Stadt und Zug zur Errichtung einer gemeinsamen Strafanstalt im Bostadel vom 27. Februar 1973 / 19. März 1973.
 2
 Die Haftbarkeit der Mitarbeiterinnen und Mitarbeiter gegenüber der Anstalt und gegenüber Insassen richtet sich ebenfalls nach den Bestimmungen
 des Art. 16 des Vertrages.
@@ -168,8 +167,21 @@ Kantons Basel-Stadt bei Unfall und Krankheit vom 29. April 1992.
 332.311
 2
 
+…*
+
+§ 15a *
+Berufliche Vorsorge
+1
 Die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel sind bei der
-Pensionskasse des Basler Staatspersonals versichert. Sie leisten die gesetzlichen Einkaufssumme, Beiträge und Nachzahlungen.
+Pensionskasse Basel-Stadt im Vorsorgewerk Bereich Staat gemäss dem für
+die Mitarbeitenden des Bereichs Staat massgebenden Vorsorgeplan versichert.
+2
+Die Höhe der Beiträge der Strafanstalt Bostadel und ihrer Mitarbeiterinnen
+und Mitarbeiter richtet sich nach dem Vorsorgeplan des Vorsorgewerks Bereich Staat.
+3
+Die Strafanstalt Bostadel und ihre Mitarbeiterinnen und Mitarbeiter leisten
+Sanierungsbeiträge, Stabilisierungsbeiträge oder anderweitige ausserplanmässige Beiträge oder Einlagen nach denselben Regeln wie der Bereich
+Staat.
 
 2. Lohnbestimmungen
 2.1. Allgemeines (§§ 1–25 Lohngesetz)
@@ -189,7 +201,12 @@ Neueinreihung (§ 7 Lohngesetz)
 1
 Hat sich infolge Veränderung der bisherigen Struktur einer Organisationseinheit oder infolge einer Funktionsveränderung der Schwierigkeitsgrad einer Stelle erheblich geändert, so nimmt die Paritätische Aufsichtskommission die Neueinreihung gemäss § 5 des baselstädtischen Lohngesetzes und
 § 17 Abs. 2 dieser Verordnung vor.
+
+5
+
+332.311
 2
+
 Die Einreihungsverfügung kann innert 30 Tagen von der Stelleninhaberin
 bzw. vom Stelleninhaber oder einer/einem Vorgesetzten durch Einsprache
 bei der Paritätischen Aufsichtskommission angefochten werden. Die Paritätische Aufsichtskommission entscheidet nach Anhören der baselstädtischen
@@ -198,10 +215,6 @@ Neueinreihung durchzuführen, der Entscheid der Paritätischen Aufsichtskommissi
 3
 Für den Weiterzug des Entscheides der Paritätischen Aufsichtskommission
 ist das baselstädtische Verwaltungsrechtspflegegesetz massgebend.
-
-5
-
-332.311
 § 18
 
 Ausserordentliche Einreihung ad personam, Abweichung beim
@@ -210,7 +223,8 @@ Stufenanstieg, Anerkennungsprämien, weitere Zulagen (§§ 9–
 1
 Für die Vornahme von ausserordentlichen Einreihungen, Abweichungen
 vom Stufenanstieg sowie weiterer Zulagen gelten sinngemäss ebenfalls die
-Bestimmungen des baselstädtischen Lohngesetzes, wobei als zuständige Behörde die Paritätische Aufsichtskommission fungiert.
+Bestimmungen des baselstädtischen Lohngesetzes, wobei als zuständige
+Behörde die Paritätische Aufsichtskommission fungiert.
 § 19
 Dienstwohnung
 1
@@ -224,6 +238,9 @@ Mitabeiterinnen und Mitarbeiter, die in der Anstalt verpflegt werden, haben hier
 2
 In einem Reglement erlässt die Paritätische Aufsichtskommission die erforderlichen Bestimmungen.
 
+6
+
+332.311
 2.2. Übergangs- und Schlussbestimmungen (§§ 26–34 Lohngesetz
 und §§ 44–47 Personalgesetz)
 § 21
@@ -242,44 +259,65 @@ Diese Personalverordnung ist zu publizieren; sie wird per 1. Januar 2001
 wirksam. Auf den gleichen Zeitpunkt wird die Personalverordnung für die
 Beamtinnen, Beamten und Angestellten der Strafanstalt Bostadel vom
 29. Oktober / 19. November 1996 aufgehoben.
-6
+
+7
 
 332.311
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 28.11.2000
+30.06.2015
+30.06.2015
+
+8
 
 Inkrafttreten
 01.01.2001
+01.10.2015
+01.10.2015
 
 Element
 Erlass
+§ 15 Abs. 2
+§ 15a
 
 Änderung
 Erstfassung
+aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 26, 883
-
-7
+GS 2015/031
+GS 2015/031
 
 332.311
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-8
+§ 15 Abs. 2
+§ 15a
 
 Beschluss
 28.11.2000
+30.06.2015
+30.06.2015
 
 Inkrafttreten
 01.01.2001
+01.10.2015
+01.10.2015
 
 Änderung
 Erstfassung
+aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 26, 883
+GS 2015/031
+GS 2015/031
+
+9
