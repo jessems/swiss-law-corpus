@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150901-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. September 2015)
+vom 26. Oktober 2011 (Stand am 1. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -78,7 +78,8 @@ druck der Übermittlungszeit auf dem Fax beziehungsweise die Eingangszeit der
 Interneteingabe.
 3 Sind Gesuche, Meldungen und Steigerungsgebote nicht korrekt ausgefüllt oder
 
-unvollständig übermittelt worden, so räumt das BLW eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
+unvollständig übermittelt worden, so räumt das BLW eine Nachfrist von drei
+Arbeitstagen zur Verbesserung ein.
 
 2. Kapitel:
 Zollansätze, die vom Generaltarif abweichen, und Schwellenpreise
@@ -623,12 +624,14 @@ Zollkontingent Hartweizen
 1 Beim Zollkontingent Nr. 26 (Hartweizen) wird auf eine Regelung zur Verteilung
 
 verzichtet.
-2 Aus dem zum KZA eingeführten Hartweizen müssen im Durchschnitt eines Ka-
+2 Aus
 
-lenderquartals mindestens zu 64 Prozent Mahlprodukte hergestellt werden. Die
+dem zum KZA eingeführten Hartweizen müssen im Durchschnitt eines
+Kalenderquartals mindestens zu 64 Prozent Mahlprodukte hergestellt werden. Die
 Mahlprodukte müssen als Kochgriess zur menschlichen Ernährung oder als Dunst
 zur Herstellung von Teigwaren verwendet werden; der Dunst muss im Durchschnitt
 eines Kalenderquartals zu mindestens 96 Prozent zur Teigwarenherstellung verwendet werden.
+
 3 Die Importeure und alle Abnehmer dürfen zum KZA eingeführten Hartweizen nur
 
 an Personen weiter liefern, die sich gegenüber der Eidgenössischen Zollverwaltung
@@ -752,7 +755,8 @@ Art. 36
 Erhöhung von Teilzollkontingenten
 
 Das BLW kann die Teilzollkontingente Nr. 07.2 und Nr. 07.4 bei ungenügender
-Versorgung des inländischen Markts nach Anhörung der interessierten Kreise vorübergehend erhöhen.
+Versorgung des inländischen Markts nach Anhörung der interessierten Kreise
+vorübergehend erhöhen.
 
 25
 
@@ -784,9 +788,9 @@ c.
 
 Veredelungskartoffeln.
 
-2 Das Teilzollkontingent Nr. 14.2 (Kartoffelprodukte) wird in folgende Warenkate-
+2 Das
 
-gorien aufgeteilt:
+Teilzollkontingent Nr. 14.2 (Kartoffelprodukte) wird in folgende Warenkategorien aufgeteilt:
 a.
 
 Halbfabrikate zur Herstellung von Produkten der Tarifnummern 2103.9000
@@ -800,9 +804,10 @@ c.
 
 Fertigprodukte.
 
-3 Die Zuordnung der Tarifnummern zu den einzelnen Warenkategorien ist in An-
+3 Die
 
-hang 1 Ziffer 9 geregelt.
+Zuordnung der Tarifnummern zu den einzelnen Warenkategorien ist in
+Anhang 1 Ziffer 9 geregelt.
 Art. 38
 
 Aufteilung der Teilzollkontingente auf die Warenkategorien;
@@ -953,9 +958,10 @@ Art. 49
 
 Erhebung notwendiger Daten
 
-1 Soweit es für die Durchführung der Einfuhrregelung für landwirtschaftliche Er-
+1 Soweit
 
-zeugnisse oder für die Einhaltung internationaler Verpflichtungen notwendig ist,
+es für die Durchführung der Einfuhrregelung für landwirtschaftliche
+Erzeugnisse oder für die Einhaltung internationaler Verpflichtungen notwendig ist,
 können unter anderem die Produzenten, Verlader, Lagerhalter, Verarbeiter, Händler,
 Grossisten, Detaillisten, Importeure, Spediteure und deren jeweilige Organisationen
 sowie Zentralstellen zur Erhebung und Meldung von Daten über die Marktlage beigezogen werden.
@@ -993,7 +999,8 @@ Schutzmassnahmen
 1 Das WBF trifft im Einvernehmen mit dem Eidgenössischen Finanzdepartement
 
 (EZV) die erforderlichen organisatorischen Massnahmen für eine rechtzeitige und
-wirksame Anwendung der Schutzklauseln aus internationalen Abkommen im Agrarbereich.
+wirksame Anwendung der Schutzklauseln aus internationalen Abkommen im
+Agrarbereich.
 2 Fällt aus Gründen der zeitlichen Dringlichkeit die Einholung des Entscheids des
 
 Bundesrats ausser Betracht, so entscheidet das WBF über die Anwendung.
@@ -8112,56 +8119,56 @@ brutto
 
 4.70
 3.70
-12.00 *
-1.20 *
-11.00 *
 11.00 *
 1.10 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
 11.00 *
-11.00 *
-1.10 *
-12.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.60 *
-1.60 *
-1.50 *
-3.90
+1.60
+1.60
+1.40 *
+3.45 *
 42.00
-0.50 *
-14.00 *
-17.00 *
-17.00 *
+0.50
+15.00 *
+16.00 *
+16.00 *
 0.20
-17.00 *
+16.00 *
 3.00
-0.50 *
+0.50
 57.00
-17.00 *
-18.00 *
+16.00 *
+18.00
+19.00 *
+21.00
 20.00 *
-21.00 *
-21.00 *
-23.00 *
-17.70 *
-25.55
+23.00
+17.70
+24.95 *
 7.00
 
 4.70
-11.00 *
-1.20 *
-12.00 *
-11.00 *
+10.00 *
 1.10 *
 11.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
 11.00 *
-1.10 *
-11.00 *
-12.00 *
 0.00
 0.00
 0.00
@@ -8171,111 +8178,111 @@ brutto
 40.00
 55.00
 51.50
-17.00 *
-0.35 *
+16.00 *
+0.35
 43.00
-1.40 *
+1.50 *
 0.00
-0.00 *
-17.00 *
+0.00
+16.00 *
 0.00
 0.10
-17.00 *
-17.00 *
 16.00 *
-25.00 *
-18.00 *
-21.00 *
-14.70 *
-21.00 *
-20.60 *
-27.00 *
-29.70 *
-
-0.00
-14.00 *
-12.00 *
-11.00 *
-1.10 *
-11.00 *
-11.00 *
-1.10 *
-11.00 *
-12.00 *
-1.20 *
-0.00
-0.00
-0.00
-0.00
-0.00
-17.00 *
-17.00 *
-17.00 *
-8.50
-17.00
-17.00 *
-3.50 *
-17.00 *
-17.00 *
-17.00 *
-3.00
-0.00
-17.00 *
 16.00 *
 16.00
-0.50 *
+25.35 *
+17.00 *
+21.00
+14.70
+21.00
+20.60
+27.00
+30.40 *
+
+0.00
+15.00 *
+11.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+11.00 *
+1.10 *
+0.00
+0.00
+0.00
+0.00
+0.00
 16.00 *
+16.00 *
+16.00 *
+7.50 *
+15.00 *
+16.00 *
+3.75 *
+16.00 *
+16.00 *
+16.00 *
+3.00
+0.00
+16.00 *
+16.00
+16.00
+0.50
+17.00 *
 1.70
-19.00 *
-20.55 *
-21.00 *
-21.00 *
-20.55 *
 20.00 *
+20.55
+20.00 *
+21.00
+20.55
+20.00
 
 3.70
-14.00 *
-12.00 *
+15.00 *
+11.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
 1.10 *
 11.00 *
-11.00 *
-1.10 *
-11.00 *
-11.00 *
-1.20 *
-12.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
+16.00
+16.00
+14.00 *
+0.45 *
+2.25 *
+2.00
 16.00 *
-16.00 *
-15.00 *
-0.50
-2.55
-2.00 *
-17.00 *
 0.00
-0.00 *
+0.00
 7.00
 0.10
-17.00 *
 16.00 *
-0.50 *
+16.00
+0.50
 1.60
-21.00 *
+21.00
 19.00
-21.00 *
-27.00 *
+21.00
+27.50 *
 0.00
+23.00
 23.00 *
-25.00
-17.70 *
+17.70
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 17. Aug. 2015, in Kraft seit 1. Sept. 2015
-(AS 2015 2819).
+Fassung gemäss Ziff. I der V des BLW vom 21. Sept. 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 3709).
 
 916.01
 
@@ -8525,14 +8532,14 @@ brutto
 1513.2991
 1514.9910
 
-25.55
+24.95 *
 2.70
-14.70 *
+13.70 *
 2.70
 0.00
 3.70
 24.35
-0.00 *
+0.00
 43.75
 0.10
 0.10
@@ -8580,7 +8587,7 @@ brutto
 0.00
 0.00
 
-25.00
+23.00 *
 0.00
 0.00
 3.70
@@ -8635,12 +8642,12 @@ brutto
 0.00
 0.00
 
-26.00 *
+26.00
 8.70
 9.70
 4.70
 1.70
-0.00 *
+0.00
 0.10
 0.10
 0.10
@@ -8878,12 +8885,12 @@ brutto
 8.70
 0.00
 0.00
-6.00 *
+4.00 *
 0.00
 0.00
 0.00
 7.00
-161.45 *
+161.45
 11.70
 0.00
 
@@ -8897,12 +8904,12 @@ brutto
 0.00
 6.00
 0.00
-1.00
+0.00 *
 0.00
 0.00
 2.70
 3.00
-10.25 *
+10.00 *
 17.70
 
 0.00
@@ -8914,13 +8921,13 @@ brutto
 0.00
 0.00
 10.00
-15.00 *
+15.00
 0.00
 0.00
-5.00
+7.00 *
 0.00
-10.25 *
-10.25 *
+10.00 *
+10.00 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -9032,9 +9039,9 @@ Umfang des Zollkontingents (Tonnen)
 22 500
 187
 
-Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), Ziff. II 3 der V vom
-23. Okt. 2013 (AS 2013 3931), Ziff. I der V des BLW und vom 27. April 2015
-(AS 2015 1209) und vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1759).
+Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), Ziff. I der V des BLW
+vom 27. April 2015 (AS 2015 1209), Ziff. I der V vom 20. Mai 2015 (AS 2015 1759) und
+der V vdes BLW vom 10. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3625).
 gültig ab 1. Juli 2012
 
 61
@@ -9340,10 +9347,13 @@ sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 Vorübergehende Erhöhung des Zollkontingents
 für 2015: auf 15. Mai
+Vorübergehende Erhöhung des Zollkontingents
+für 2015: auf 1. Oktober
 Kartoffelprodukte
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 Umfang des Zollkontingents (Tonnen)
@@ -9352,6 +9362,7 @@ Umfang des Zollkontingents (Tonnen)
 22 250
 18 250
 2 000
+1 500
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
@@ -9446,10 +9457,6 @@ Erzeugnis
 
 Obst zu Most- und Brennzwecken
 
-21
-
-Erzeugnisse aus Kernobst
-
 [1]
 
 Umfang des Zollkontingents (Tonnen)
@@ -9465,8 +9472,6 @@ Nummer des
 Zollkontingents
 [1]
 
-31
-
 Landwirtschaftliche Produktion
 
 Erzeugnis
@@ -9475,9 +9480,14 @@ Erzeugnis
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+21
+
+Erzeugnisse aus Kernobst
 (in Kernobstäquivalenten)
 
 244
+
+31
 
 Erzeugnisse aus Kernobst
 (in Kernobstäquivalenten)

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150901-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° settembre 2015)
+del 26 ottobre 2011 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -8295,79 +8295,80 @@ tariffa
 1103.1993
 1104.1220
 1104.1929
-1104.2320
 34
 
 Aliquota di Voce di
 dazio per tariffa
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
 Aliquota di Voce di
 dazio per tariffa
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
 Aliquota di Voce di
 dazio per tariffa
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
 4.70
 3.70
-12.00 *
-1.20 *
-11.00 *
 11.00 *
 1.10 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
 11.00 *
-11.00 *
-1.10 *
-12.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.60 *
-1.60 *
-1.50 *
-3.90
+1.60
+1.60
+1.40 *
+3.45 *
 42.00
-0.50 *
-14.00 *
-17.00 *
-17.00 *
+0.50
+15.00 *
+16.00 *
+16.00 *
 0.20
-17.00 *
+16.00 *
 3.00
-0.50 *
+0.50
 57.00
-17.00 *
-18.00 *
+16.00 *
+18.00
+19.00 *
+21.00
 20.00 *
-21.00 *
-21.00 *
-23.00 *
-17.70 *
-25.55
-7.00
+23.00
+17.70
+24.95 *
 
 4.70
-11.00 *
-1.20 *
-12.00 *
-11.00 *
+10.00 *
 1.10 *
 11.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
 11.00 *
-1.10 *
-11.00 *
-12.00 *
 0.00
 0.00
 0.00
@@ -8377,67 +8378,65 @@ lordi (CHF)
 40.00
 55.00
 51.50
-17.00 *
-0.35 *
+16.00 *
+0.35
 43.00
-1.40 *
+1.50 *
 0.00
-0.00 *
-17.00 *
+0.00
+16.00 *
 0.00
 0.10
-17.00 *
-17.00 *
 16.00 *
-25.00 *
-18.00 *
-21.00 *
-14.70 *
-21.00 *
-20.60 *
-27.00 *
-29.70 *
-
-0.00
-14.00 *
-12.00 *
-11.00 *
-1.10 *
-11.00 *
-11.00 *
-1.10 *
-11.00 *
-12.00 *
-1.20 *
-0.00
-0.00
-0.00
-0.00
-0.00
-17.00 *
-17.00 *
-17.00 *
-8.50
-17.00
-17.00 *
-3.50 *
-17.00 *
-17.00 *
-17.00 *
-3.00
-0.00
-17.00 *
 16.00 *
 16.00
-0.50 *
+25.35 *
+17.00 *
+21.00
+14.70
+21.00
+20.60
+27.00
+
+0.00
+15.00 *
+11.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+11.00 *
+1.10 *
+0.00
+0.00
+0.00
+0.00
+0.00
 16.00 *
+16.00 *
+16.00 *
+7.50 *
+15.00 *
+16.00 *
+3.75 *
+16.00 *
+16.00 *
+16.00 *
+3.00
+0.00
+16.00 *
+16.00
+16.00
+0.50
+17.00 *
 1.70
-19.00 *
-20.55 *
-21.00 *
-21.00 *
-20.55 *
 20.00 *
+20.55
+20.00 *
+21.00
+20.55
 
 0508.0091
 0708.9010
@@ -8478,7 +8477,6 @@ lordi (CHF)
 1103.2012
 1104.1290
 1104.1993
-1104.2390
 
 0511.9110
 0709.9991
@@ -8519,7 +8517,6 @@ lordi (CHF)
 1103.2022
 1104.1912
 1104.2220
-1104.2912
 
 0511.9911
 0712.9070
@@ -8560,57 +8557,56 @@ lordi (CHF)
 1103.2092
 1104.1922
 1104.2230
-1104.2923
 
 Aliquota di
 dazio per
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
 3.70
-14.00 *
-12.00 *
+15.00 *
+11.00 *
+1.00 *
+10.00 *
+10.00 *
+1.00 *
+10.00 *
+10.00 *
 1.10 *
 11.00 *
-11.00 *
-1.10 *
-11.00 *
-11.00 *
-1.20 *
-12.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
+16.00
+16.00
+14.00 *
+0.45 *
+2.25 *
+2.00
 16.00 *
-16.00 *
-15.00 *
-0.50
-2.55
-2.00 *
-17.00 *
 0.00
-0.00 *
+0.00
 7.00
 0.10
-17.00 *
 16.00 *
-0.50 *
+16.00
+0.50
 1.60
-21.00 *
+21.00
 19.00
-21.00 *
-27.00 *
+21.00
+27.50 *
 0.00
+23.00
 23.00 *
-25.00
-17.70 *
-0.70
+17.70
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 17 ago. 2015, in vigore dal 1° set. 2015
-(RU 2015 2819).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 21 set. 2015, in vigore dal 1° ott. 2015
+(RU 2015 3709).
 
 61
 
@@ -8619,6 +8615,7 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 17 ago. 2015, in vigore dal 
 Voce di
 tariffa
 
+1104.2320
 1104.2932
 1104.3081
 1106.1010
@@ -8671,8 +8668,6 @@ tariffa
 1509.9010
 1511.9091
 1512.2110
-1513.1991
-1514.1110
 
 62
 
@@ -8681,17 +8676,26 @@ Produzione agricola
 Aliquota di Voce di
 dazio per tariffa
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
-25.55
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+7.00
+24.95 *
 2.70
-14.70 *
+13.70 *
 2.70
 0.00
 3.70
 24.35
-0.00 *
+0.00
 43.75
 0.10
 0.10
@@ -8736,9 +8740,62 @@ lordi (CHF)
 0.00
 0.00
 0.00
+
+30.40 *
+23.00 *
+0.00
+0.00
+3.70
+0.00
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+0.00
+0.10
+60.00
+0.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
+0.00
+0.65
+2.70
+9.70
+3.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 
+1104.2390
 1104.2933
 1104.3093
 1106.2010
@@ -8791,70 +8848,8 @@ lordi (CHF)
 1510.0010
 1512.1110
 1512.2910
-1513.2110
-1514.1910
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi (CHF)
-[1]
-
-25.00
-0.00
-0.00
-3.70
-0.00
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-0.00
-0.10
-60.00
-0.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
-0.00
-0.65
-2.70
-9.70
-3.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
+1104.2912
 1104.2993
 1105.1021
 1106.3010
@@ -8907,21 +8902,21 @@ lordi (CHF)
 1511.1010
 1512.1911
 1513.1110
-1513.2911
-1514.9110
 
 Aliquota di Voce di
 dazio per tariffa
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
-26.00 *
+20.00
+26.00
 8.70
 9.70
 4.70
 1.70
-0.00 *
+0.00
 0.10
 0.10
 0.10
@@ -8968,9 +8963,8 @@ lordi (CHF)
 0.00
 0.00
 0.00
-0.00
-0.00
 
+1104.2923
 1104.3070
 1105.2021
 1107.1013
@@ -9023,15 +9017,15 @@ lordi (CHF)
 1511.9011
 1512.1991
 1513.1911
-1513.2991
-1514.9910
 
 Aliquota di
 dazio per
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
+0.70
 2.70
 10.70
 1.70
@@ -9084,8 +9078,6 @@ lordi (CHF)
 0.00
 0.00
 0.00
-0.00
-0.00
 
 916.01
 
@@ -9094,6 +9086,8 @@ O sulle importazioni agricole
 Voce di
 tariffa
 
+1513.1991
+1514.1110
 1515.1110
 1515.3010
 1515.9021
@@ -9116,9 +9110,12 @@ tariffa
 Aliquota di Voce di
 dazio per tariffa
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -9138,6 +9135,8 @@ lordi (CHF)
 0.00
 3.70
 
+1513.2110
+1514.1910
 1515.1910
 1515.5011
 1515.9031
@@ -9160,9 +9159,12 @@ lordi (CHF)
 Aliquota di Voce di
 dazio per tariffa
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -9173,15 +9175,17 @@ lordi (CHF)
 8.70
 0.00
 0.00
-6.00 *
+4.00 *
 0.00
 0.00
 0.00
 7.00
-161.45 *
+161.45
 11.70
 0.00
 
+1513.2911
+1514.9110
 1515.2110
 1515.5020
 1515.9091
@@ -9203,7 +9207,8 @@ lordi (CHF)
 Aliquota di Voce di
 dazio per tariffa
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
 0.00
@@ -9214,16 +9219,20 @@ lordi (CHF)
 0.00
 0.00
 0.00
+0.00
+0.00
 6.00
 0.00
-1.00
+0.00 *
 0.00
 0.00
 2.70
 3.00
-10.25 *
+10.00 *
 17.70
 
+1513.2991
+1514.9910
 1515.2910
 1515.9011
 1516.1010
@@ -9245,9 +9254,12 @@ lordi (CHF)
 Aliquota di
 dazio per
 100 kg
-lordi (CHF)
+lordi
+(CHF)
 [1]
 
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -9257,13 +9269,13 @@ lordi (CHF)
 0.00
 0.00
 10.00
-15.00 *
+15.00
 0.00
 0.00
-5.00
+7.00 *
 0.00
-10.25 *
-10.25 *
+10.00 *
+10.00 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9351,9 +9363,9 @@ Sperma di toro (dosi/unità di applicazione)
 
 64
 
-Aggiornato dal n. I dell’O del 23 mag. 2012 (RU 2012 3437), dal n. II cpv. 3 dell’O del
-23 ott. 2013 (RU 2013 3931), dal n. I dell’O dell’UFAG e del 27 apr. 2015 (RU 2015
-1209) e dal n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1759).
+Aggiornato dal n. I dell’O del 23 mag. 2012 (RU 2012 3437), dal n. I dell’O dell’UFAG
+del 27 apr. 2015 (RU 2015 1209), dell’O del 20 mag. 2015 (RU 2015 1759) e dell’O
+dell’UFAG del 10 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3625).
 con effetto dal 1° lug. 2012
 
 O sulle importazioni agricole
@@ -9699,10 +9711,13 @@ di patate, di cui:
 Patate, patate da semina comprese
 Aumento temporaneo del contingente doganale
 per il 2015: 15 maggio
+Aumento temporaneo del contingente doganale per
+il 2015: 1° ottobre
 Prodotti a base di patate
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 Volume del
@@ -9713,6 +9728,7 @@ contingente doganale
 22 250
 18 250
 2 000
+1 500
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
