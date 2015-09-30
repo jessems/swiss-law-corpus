@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/4"
 title: "Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/34878/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/34880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7028"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VII D/11/4
 Verordnung zum Strassenverkehrsrecht und zu den
 Strassenverkehrsabgaben *
-Vom 16. Dezember 1985 (Stand 7. Mai 2006)
+Vom 16. Dezember 1985 (Stand 1. Oktober 2015)
 
 Der Regierungsrat,
 gestützt auf das Einführungsgesetz vom 5. Mai 1985 zum Bundesgesetz
@@ -26,7 +26,8 @@ Strassenverkehrs- und Schifffahrtsamt
 
 1
 
-Das Strassenverkehrs- und Schifffahrtsamt (Amt) ist die kantonale Strassenverkehrsbehörde.
+Das Strassenverkehrs- und Schifffahrtsamt (Amt) ist die kantonale
+Strassenverkehrsbehörde.
 Art. 1b *
 
 Kantonspolizei als Ausnahmebewilligungsbehörde
@@ -90,7 +91,7 @@ Fälligkeit der Verkehrssteuer, Ausserbetriebsetzung
 Für Fahrzeuge, die auf Jahresende nicht ausser Verkehr gesetzt werden,
 wird die Steuer am 1. Januar fällig. Die Zahlungsfrist beträgt 30 Tage.
 2
-Setzt der Halter sein Fahrzeug ausser Verkehr, so hat er die Verkehrsabgabe noch für den Tag zu entrichten, an dem er die Kontrollschilder zurück gibt.
+Setzt der Halter sein Fahrzeug ausser Verkehr, so hat er die Verkehrsabga be noch für den Tag zu entrichten, an dem er die Kontrollschilder zurück gibt.
 3
 Bei vorzeitiger Rückgabe der Kontrollschilder wird dem Halter die Verkehrssteuer für diejenigen Tage, an denen das Fahrzeug nicht mehr im Verkehr steht, auf Verlangen zurückerstattet.
 Art. 6
@@ -186,7 +187,8 @@ Kaution
 Ausländer, die ein Motorfahrzeug im Kanton Glarus immatrikulieren und
 noch keine Niederlassung besitzen, haben für den Bezug der Schilder eine
 Kaution zu entrichten. Diese wird bei einer Deponierung der Kontrollschilder
-oder bei der Erteilung der Niederlassung auf entsprechendes Gesuch hin zurückerstattet.
+oder bei der Erteilung der Niederlassung auf entsprechendes Gesuch hin
+zurückerstattet.
 Art. 13
 1
 
@@ -241,7 +243,8 @@ Erlöschen der Haftpflicht
 
 1
 
-Meldet die Haftpflichtversicherung dem Amt das Erlöschen einer Versicherung, müssen die Kontrollschilder und der Fahrzeugausweis gemäss Artikel 7 der Verkehrsversicherungsverordnung konfisziert werden.
+Meldet die Haftpflichtversicherung dem Amt das Erlöschen einer Versicherung, müssen die Kontrollschilder und der Fahrzeugausweis gemäss
+Artikel 7 der Verkehrsversicherungsverordnung konfisziert werden.
 Art. 20
 1
 
@@ -342,6 +345,21 @@ Fahrzeuge gemäss Artikel 35 der Verkehrsversicherungsverordnung.
 2
 Die von diesen Versicherungen Gebrauch machenden Privatpersonen haben dem Kanton eine entsprechende Prämie zu vergüten.
 
+5a. Datenbearbeitung *
+Art. 28a * Verknüpfung von Informationssystemen
+1
+
+Das Informationssystem CARI des Strassenverkehrs- und Schifffahrtsamtes darf zum Zweck einer vollständigen und aktuellen Datenhaltung mittels
+automatischem Abgleichverfahren mit der kantonalen Datenplattform der
+Einwohnerregister verknüpft werden.
+2
+Der automatisierte Zugriff und Abgleich betrifft die Personendaten der
+Merkmalsgruppen 1, 3 und 4 gemäss Anhang 2 der Verordnung zum Betrieb
+einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz.
+
+6
+
+VII D/11/4
 6. Inkrafttreten *
 Art. 29
 1
@@ -350,7 +368,7 @@ Diese Verordnung tritt am 1. Januar 1986 in Kraft. *
 Der Beschluss vom 7. Juli 1975 über die Erteilung von Ausnahmebewilligungen bei Verkehrsbeschränkungen wird damit aufgehoben.
 2
 
-6
+7
 
 VII D/11/4
 
@@ -555,7 +573,27 @@ geändert
 
 SBE IX/7 376
 
-7
+15.09.2015
+
+01.10.2015
+
+Titel 5a.
+
+eingefügt
+
+SBE 2015 39
+
+15.09.2015
+
+01.10.2015
+
+Art. 28a
+
+eingefügt
+
+SBE 2015 39
+
+8
 
 VII D/11/4
 
@@ -740,6 +778,26 @@ geändert
 
 SBE IX/7 376
 
+Titel 5a.
+
+15.09.2015
+
+01.10.2015
+
+eingefügt
+
+SBE 2015 39
+
+Art. 28a
+
+15.09.2015
+
+01.10.2015
+
+eingefügt
+
+SBE 2015 39
+
 Titel 6.
 
 21.03.2006
@@ -760,4 +818,4 @@ geändert
 
 SBE IX/7 376
 
-8
+9
