@@ -4,8 +4,8 @@ sr: "443.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/308"
 title: "Verordnung des EDI vom 16. Juni 2014 über die MEDIA-Ersatz-Massnahmen (MEDIA-Ersatz-Verordnung)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/308/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-308-20140101-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/308/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-308-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 443.122
 
 (MEDIA-Ersatz-Verordnung)
-vom 16. Juni 2014 (Stand am 1. Januar 2014)
+vom 16. Juni 2014 (Stand am 1. Oktober 2015)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 8 und 11 Absatz 1 des Filmgesetzes
@@ -80,8 +80,9 @@ Finanzhilfen der selektiven Filmförderung für die Entwicklung von audiovisuell
 b.
 
 Finanzhilfen der selektiven Filmförderung für den Verleih von europäischen
-Filmen in der Schweiz durch registrierte Verleihunternehmen, soweit die Tätigkeit nicht bereits vom BAK nach Artikel 45d oder 48 FiFV4 oder aus dem
-Filmförderungsfonds des Europarats «EURIMAGES»5 gefördert wird;
+Filmen in der Schweiz durch registrierte Verleihunternehmen, soweit die
+Tätigkeit nicht bereits vom BAK nach Artikel 45d oder 48 FiFV4 oder aus
+dem Filmförderungsfonds des Europarats «EURIMAGES»5 gefördert wird;
 
 c.
 
@@ -154,10 +155,11 @@ d.
 
 Vorprüfung der Endabrechnungen und der Einhaltung weiterer subventionsrechtlicher Verpflichtungen.
 
-4 Der Umfang der Aufgaben, die Entschädigung sowie die Art und Weise der Zu-
+4 Der
 
-sammenarbeit und der staatlichen Kontrolle werden in einer Leistungsvereinbarung
-zwischen dem Verein «MEDIA Desk Suisse» und dem BAK geregelt.
+Umfang der Aufgaben, die Entschädigung sowie die Art und Weise der
+Zusammenarbeit und der staatlichen Kontrolle werden in einer Leistungsvereinbarung zwischen dem Verein «MEDIA Desk Suisse» und dem BAK geregelt.
+
 5 Im Übrigen sind die Artikel 17–20 und 25–35 FiFV6 sinngemäss anwendbar.
 
 2. Abschnitt:
@@ -184,7 +186,8 @@ dem Jahr der Gesuchseinreichung kommerziell vertrieben wurde;
 
 d.
 
-die Mehrheit der Rechte für das Werk innehat, um dessen Förderung sie ersucht.
+die Mehrheit der Rechte für das Werk innehat, um dessen Förderung sie
+ersucht.
 
 Art. 8
 
@@ -499,9 +502,7 @@ Filme aus MEDIA-Ländern mit einer starken Filmproduktion wie Deutschland, Frank
 
 c.
 
-Filme, deren Schweizer Kinostart bereits mehr als sechs Monate vor
-Gesuchseinreichung stattfand oder erst nach dem nächsten Eingabetermin
-stattfinden soll;
+Filme, deren Schweizer Kinostart bereits mehr als sechs Monate vor Gesuchseinreichung stattfand oder erst nach dem nächsten Eingabetermin stattfinden soll;
 
 d.
 
@@ -994,9 +995,9 @@ Art. 28
 
 Besondere Anforderungen bei Kumulierung von Förderinstrumenten
 
-Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit Finanzhilfen nach der FiFV12 gefördert, so ist zum Budget und zum Finanzierungsplan
-für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget und
-ein Gesamtfinanzierungsplan einzureichen.
+Wird ein Projekt oder eine gesuchstellende Organisation vom BAK auch mit
+Finanzhilfen nach der FiFV12 gefördert, so ist zum Budget und zum Finanzierungsplan für das nach dieser Verordnung beantragte Projekt zusätzlich ein Gesamtbudget
+und ein Gesamtfinanzierungsplan einzureichen.
 Art. 29
 
 Anrechenbare Kosten
@@ -1478,6 +1479,7 @@ Auszahlungsmodalitäten
 
 Restfinanzierung nachgewiesen ist. Sie beträgt höchstens 60 Prozent des bewilligten
 Beitrags.
+
 19
 
 443.122
@@ -1503,10 +1505,17 @@ nachträgliche Erhöhung des zugesicherten Förderungsbeitrags ist ausgeschlosse
 
 8. Abschnitt: Inkrafttreten und Geltungsdauer
 Art. 47
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2014 in Kraft und gilt bis zum
-31. Dezember 2015.
+1 Diese Verordnung tritt rückwirkend auf den 1. Januar 2014 in Kraft und gilt bis
+
+zum 31. Dezember 2015.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2016 verlängert.15
+
+15
 
 20
+
+Eingefügt durch Ziff. I der V des EDI vom 24. Aug. 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 2941).
 
 MEDIA-Ersatz-Verordnung
 
