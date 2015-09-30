@@ -5,684 +5,375 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553"
 title: "Verordnung 3 vom 18. August 1993 zum Arbeitsgesetz (ArGV 3) (Gesundheitsschutz)"
 short: "ArGV 3"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20100501-de-pdf-a.pdf"
-format: "pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20151001/de/xml/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20151001-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung 3
-zum Arbeitsgesetz
-
 822.113
 
-(Gesundheitsvorsorge, ArGV 3)
-vom 18. August 1993 (Stand am 1. Mai 2010)
+Verordnung 3 <br>zum Arbeitsgesetz<br>(ArGV 3)
+
+(Gesundheitsschutz)<sup>[^1]</sup>
+
+vom 18. August 1993 (Stand am 1. Oktober 2015)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 6 Absatz 4 und 40 des Arbeitsgesetzes vom 13. März 19641
-(nachstehend «Gesetz»),
+
+gestützt auf die Artikel 6 Absatz 4 und 40 des Arbeitsgesetzes vom 13. März 1964[^2] (nachstehend «Gesetz»),
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt die Massnahmen, die in allen dem Gesetz unterstehenden
+<sup>1</sup> Diese Verordnung regelt die Massnahmen, die in allen dem Gesetz unterstehenden Betrieben für den Gesundheitsschutz[^3] zu treffen sind.
 
-Betrieben für die Gesundheitsvorsorge zu treffen sind.
-2 Nicht in den Bereich der Gesundheitsvorsorge im Sinn dieser Verordnung fallen
+<sup>2</sup> Nicht in den Bereich des Gesundheitsschutzes im Sinn dieser Verordnung fallen die Massnahmen zur Verhütung von Berufsunfällen und Berufskrankheiten nach Artikel 82 des Unfallversicherungsgesetzes vom 20. März 1981[^4].
 
-die Massnahmen zur Verhütung von Berufsunfällen und Berufskrankheiten nach
-Artikel 82 des Unfallversicherungsgesetzes vom 20. März 19812.
-Art. 2
+###### Art. 2 Grundsatz
 
-Grundsatz
+<sup>1</sup>
 
-1 Der Arbeitgeber muss alle Massnahmen treffen, die nötig sind, um den Gesund-
+Der Arbeitgeber muss alle Anordnungen erteilen und alle Massnahmen treffen, die nötig sind, um den Schutz der physischen und psychischen Gesundheit zu wahren und zu verbessern. Insbesondere muss er dafür sorgen, dass:[^5]
 
-heitsschutz zu wahren und zu verbessern und die physische und psychische Gesundheit der Arbeitnehmer zu gewährleisten. Insbesondere muss er dafür sorgen, dass:
-a.
+- a. ergonomisch und hygienisch gute Arbeitsbedingungen herrschen;
+- b.[^6] die Gesundheit nicht durch physikalische, chemische und biologische Einflüsse beeinträchtigt wird;
+- c. eine übermässig starke oder allzu einseitige Beanspruchung vermieden wird;
+- d. die Arbeit geeignet organisiert wird.
 
-ergonomisch und hygienisch gute Arbeitsbedingungen herrschen;
+<sup>2</sup> Die Massnahmen, welche die Behörde vom Arbeitgeber zum Gesundheitsschutz verlangt, müssen im Hinblick auf ihre baulichen und organisatorischen Auswirkungen verhältnismässig sein.
 
-b.
+###### Art. 3 Besondere Pflichten des Arbeitgebers
 
-die Gesundheit nicht durch schädliche und belästigende physikalische, chemische und biologische Einflüsse beeinträchtigt wird;
+<sup>1</sup> Der Arbeitgeber muss dafür sorgen, dass die Massnahmen des Gesundheitsschutzes in ihrer Wirksamkeit nicht beeinträchtigt werden; er hat sie in angemessenen Zeitabständen zu überprüfen.
 
-c.
+<sup>2</sup> Werden Bauten, Gebäudeteile, Arbeitsmittel (Maschinen, Apparate, Werkzeuge und Anlagen, die bei der Arbeit benutzt werden) oder Arbeitsverfahren geändert oder werden im Betrieb neue Stoffe verwendet, so muss der Arbeitgeber die Massnahmen des Gesundheitsschutzes den neuen Verhältnissen anpassen.[^7]
 
-eine übermässig starke oder allzu einseitige Beanspruchung vermieden wird;
+<sup>3</sup> Liegen Hinweise vor, dass die Gesundheit eines Arbeitnehmers durch die von ihm ausgeübte Tätigkeit beeinträchtigt wird, so ist eine arbeitsmedizinische Abklärung durchzuführen.[^8]
 
-d.
+###### Art. 4[^9] Fachtechnisches Gutachten
 
-die Arbeit geeignet organisiert wird.
+Der Arbeitgeber hat auf Verlangen der Behörde ein fachtechnisches Gutachten beizubringen, wenn Zweifel bestehen, ob die Anforderungen des Gesundheitsschutzes erfüllt sind.
 
-2 Die Massnahmen, welche die Behörde vom Arbeitgeber zur Gesundheitsvorsorge
+###### Art. 5 Information und Anleitung der Arbeitnehmer
 
-verlangt, müssen im Hinblick auf ihre baulichen und organisatorischen Auswirkungen verhältnismässig sein.
+<sup>1</sup> Der Arbeitgeber sorgt dafür, dass alle in seinem Betrieb beschäftigten Arbeitnehmer, einschliesslich der dort tätigen Arbeitnehmer eines anderen Betriebes, ausreichend und angemessen informiert und angeleitet werden über die bei ihren Tätigkeiten möglichen physischen und psychischen Gefährdungen sowie über die Massnahmen des Gesundheitsschutzes. Diese Information und Anleitung haben im Zeitpunkt des Stellenantritts und bei jeder wesentlichen Änderung der Arbeitsbedingungen zu erfolgen und sind nötigenfalls zu wiederholen.[^10]
 
-AS 1993 2553
-1
-SR 822.11
-2
-SR 832.20
+<sup>2</sup> Der Arbeitgeber sorgt dafür, dass die Arbeitnehmer die Massnahmen des Gesundheitsschutzes einhalten.[^11]
 
-1
+<sup>3</sup> Die Information und die Anleitung müssen während der Arbeitszeit erfolgen und dürfen nicht zu Lasten der Arbeitnehmer gehen.
 
-822.113
-Art. 3
+###### Art. 6[^12] Anhörung der Arbeitnehmer
 
-Arbeitnehmerschutz
+<sup>1</sup> Die Arbeitnehmer oder ihre Vertretung im Betrieb müssen über alle Fragen, welche den Gesundheitsschutz betreffen, frühzeitig und umfassend angehört werden.
 
-Besondere Pflichten des Arbeitgebers
+<sup>2</sup> Sie haben das Recht, Vorschläge zu unterbreiten, bevor der Arbeitgeber einen Entscheid trifft. Der Arbeitgeber begründet seinen Entscheid, wenn er den Einwänden und Vorschlägen der Arbeitnehmer oder von deren Vertretung im Betrieb nicht oder nur teilweise Rechnung trägt.
 
-1 Der Arbeitgeber muss dafür sorgen, dass die Massnahmen der Gesundheitsvor-
+<sup>3</sup> Die Arbeitnehmer oder ihre Vertretung im Betrieb müssen in geeigneter Form zu Abklärungen und Betriebsbesuchen der Behörden beigezogen werden. Der Arbeitgeber muss die Arbeitnehmer oder ihre Vertretung im Betrieb über Anordnungen der Behörden informieren.
 
-sorge in ihrer Wirksamkeit nicht beeinträchtigt werden; er hat sie in angemessenen
-Zeitabständen zu überprüfen.
-2 Werden Bauten, Gebäudeteile, technische Einrichtungen und Geräte oder Arbeits-
+###### Art. 7 Zuständigkeiten für den Gesundheitsschutz
 
-verfahren geändert oder im Betrieb neue Stoffe verwendet, so muss der Arbeitgeber
-die Massnahmen den neuen Verhältnissen anpassen.
-3 Liegen Hinweise vor, dass die Gesundheit eines Arbeitnehmers durch die von ihm
+<sup>1</sup> Der Arbeitgeber regelt die Zuständigkeiten für den Gesundheitsschutz in seinem Betrieb. Wenn nötig überträgt er geeigneten Arbeitnehmern besondere Aufgaben des Gesundheitsschutzes. Diesen Arbeitnehmern dürfen aus der entsprechenden Tätigkeit keine Nachteile erwachsen.
 
-ausgeübte Tätigkeit geschädigt wird, so ist eine arbeitsmedizinische Abklärung
-durchzuführen.
-Art. 4
+<sup>2</sup> Hat der Arbeitgeber einen Arbeitnehmer mit bestimmten Aufgaben des Gesundheitsschutzes betraut, so muss er ihn in zweckmässiger Weise aus- und weiterbilden und ihm klare Weisungen und Kompetenzen erteilen. Die für die Aus- und Weiterbildung benötigte Zeit gilt in der Regel als Arbeitszeit.
 
-Fachtechnisches Gutachten
+<sup>2bis</sup> Die Übertragung solcher Aufgaben an einen Arbeitnehmer entbindet den Arbeitgeber nicht von seinen Verpflichtungen zur Gewährleistung des Gesundheitsschutzes.[^13]
 
-Der Arbeitgeber hat auf Verlangen der Behörde ein fachtechnisches Gutachten beizubringen, wenn begründete Zweifel bestehen, ob die Anforderungen der Gesundheitsvorsorge erfüllt sind.
-Art. 5
+<sup>3</sup> Werden Spezialisten der Arbeitssicherheit nach den Ausführungsvorschriften zu Artikel 83 Absatz 2 des Unfallversicherungsgesetzes vom 20. März 1981[^14] beigezogen, so beziehen sie bei ihrer Tätigkeit auch die Anforderungen des Gesundheitsschutzes mit ein.
 
-Information und Anleitung der Arbeitnehmer
+<sup>4</sup> …[^15]
 
-1 Der Arbeitgeber muss dafür sorgen, dass alle in seinem Betrieb beschäftigten
+###### Art. 8 Zusammenwirken mehrerer Betriebe
 
-Arbeitnehmer, einschliesslich der dort tätigen Arbeitnehmer eines anderen Betriebes,
-ausreichend und angemessen informiert und angeleitet werden über die bei ihren
-Tätigkeiten auftretenden Gefahren sowie über die Massnahmen der Gesundheitsvorsorge zu deren Verhütung. Diese Anleitung hat im Zeitpunkt des Stellenantritts und
-bei jeder Änderung der Arbeitsbedingungen zu erfolgen und ist nötigenfalls zu wiederholen.
-2 Der Arbeitgeber sorgt dafür, dass die Arbeitnehmer die Massnahmen der Gesund-
+<sup>1</sup> Sind an einem Arbeitsplatz Arbeitnehmer mehrerer Betriebe tätig, so haben deren Arbeitgeber die zur Wahrung des Gesundheitsschutzes erforderlichen Absprachen zu treffen und die notwendigen Massnahmen anzuordnen. Sie haben sich gegenseitig und ihre jeweiligen Arbeitnehmer über die Gefahren und die Massnahmen zu deren Behebung zu informieren.
 
-heitsvorsorge einhalten.
-3 Die Information und die Anleitung müssen während der Arbeitszeit erfolgen und
+<sup>2</sup>
 
-dürfen nicht zu Lasten der Arbeitnehmer gehen.
-Art. 6
+Der Arbeitgeber muss einen Dritten auf die Anforderungen des Gesundheitsschutzes in seinem Betrieb ausdrücklich aufmerksam machen, wenn er ihm den Auftrag erteilt, für seinen Betrieb:
 
-Anhörung der Arbeitnehmer
+- a. Arbeitsmittel sowie Gebäude und andere Konstruktionen zu planen, herzustellen, zu ändern oder instand zu halten;
+- b. Arbeitsmittel oder gesundheitsgefährdende Stoffe zu liefern;
+- c. Arbeitsverfahren zu planen oder zu gestalten.[^16]
 
-1 Die Arbeitnehmer oder ihre Vertretung im Betrieb müssen über alle Fragen, wel-
+###### Art. 9 Personalverleih
 
-che die Gesundheitsvorsorge betreffen, frühzeitig und umfassend angehört werden.
-Sie haben das Recht, Vorschläge zu unterbreiten.
-2 Die Arbeitnehmer oder ihre Vertretung im Betrieb sind auf ihren Wunsch in geeig-
+Der Arbeitgeber, der in seinem Betrieb Arbeitskräfte beschäftigt, die er von einem anderen Arbeitgeber ausleiht, hat hinsichtlich des Gesundheitsschutzes gegenüber diesen die gleichen Pflichten wie gegenüber den eigenen Arbeitnehmern.
 
-neter Form zu Abklärungen und Betriebsbesuchen der Behörden beizuziehen. Der
-Arbeitgeber hat ihnen von Anordnungen der Behörden Kenntnis zu geben.
-Art. 7
+###### Art. 10 Pflichten der Arbeitnehmer
 
-Zuständigkeiten für die Gesundheitsvorsorge
+<sup>1</sup> Der Arbeitnehmer muss die Weisungen des Arbeitgebers in Bezug auf den Gesundheitsschutz befolgen und die allgemein anerkannten Regeln berücksichtigen. Er muss insbesondere die persönlichen Schutzausrüstungen benützen und darf die Wirksamkeit der Schutzeinrichtungen nicht beeinträchtigen.
 
-1 Der Arbeitgeber regelt die Zuständigkeiten für die Gesundheitsvorsorge in seinem
+<sup>2</sup> Stellt ein Arbeitnehmer Mängel fest, welche den Gesundheitsschutz beeinträchtigen, so muss er sie unverzüglich beseitigen. Ist er dazu nicht befugt oder nicht in der Lage, so muss er den Mangel unverzüglich dem Arbeitgeber melden.[^17]
 
-Betrieb. Wenn nötig überträgt er geeigneten Arbeitnehmern besondere Aufgaben der
-Gesundheitsvorsorge. Diesen Arbeitnehmern dürfen aus der entsprechenden Tätigkeit keine Nachteile erwachsen.
-2
+# 2. Kapitel: Besondere Anforderungen des Gesundheitsschutzes
 
-Gesundheitsvorsorge
+## 1. Abschnitt: Gebäude und Räume
 
-822.113
+###### Art. 11 Bauweise
 
-2 Hat der Arbeitgeber einen Arbeitnehmer mit bestimmten Aufgaben der Gesund-
+<sup>1</sup> Aussenwände und Bedachung müssen ausreichenden Schutz gegen Witterungseinflüsse gewähren. Innenwände und Böden sind nötigenfalls gegen Feuchtigkeit und Kälte zu isolieren.
 
-heitsvorsorge betraut, so muss er ihn in zweckmässiger Weise aus- und weiterbilden
-und ihm klare Weisungen und Kompetenzen erteilen. Die für die Aus- und Weiterbildung benötigte Zeit gilt in der Regel als Arbeitszeit.
-3 Werden Spezialisten der Arbeitssicherheit nach den Ausführungsvorschriften zu
+<sup>2</sup> Es sind Baumaterialien zu verwenden, die nicht zu Gesundheitsbeeinträchtigungen führen.
 
-Artikel 83 Absatz 2 des Unfallversicherungsgesetzes vom 20. März 19813 beigezogen, so beziehen sie bei ihrer Tätigkeit auch die Anforderungen der Gesundheitsvorsorge mit ein.
-4 Die Regelung der Zuständigkeiten im Betrieb entbindet den Arbeitgeber nicht von
+###### Art. 12 Luftraum
 
-seiner Verantwortung für die Gesundheitsvorsorge.
-Art. 8
+<sup>1</sup> In Arbeitsräumen muss auf jeden darin beschäftigten Arbeitnehmer ein Luftraum von wenigstens 12 m<sup>3</sup>, bei ausreichender künstlicher Lüftung von wenigstens 10 m<sup>3</sup>, entfallen.
 
-Zusammenwirken mehrerer Betriebe
+<sup>2</sup> Die Behörde schreibt einen grösseren Luftraum vor, wenn es der Gesundheitsschutz erfordert.
 
-1 Sind an einem Arbeitsplatz Arbeitnehmer mehrerer Betriebe tätig, so haben deren
+###### Art. 13 Decken und Wände
 
-Arbeitgeber die zur Wahrung der Gesundheitsvorsorge erforderlichen Absprachen
-zu treffen und die notwendigen Massnahmen anzuordnen. Sie haben sich gegenseitig
-und ihre jeweiligen Arbeitnehmer über die Gefahren und die Massnahmen zu deren
-Behebung zu informieren.
-2 Der Arbeitgeber muss einen Dritten auf die Anforderungen der Gesundheitsvor-
+Decken und Wände im Innern der Gebäude sollen so beschaffen sein, dass sie leicht gereinigt werden können und sich möglichst wenig Staub und Schmutz darauf ablagern.
 
-sorge ausdrücklich aufmerksam machen, wenn er ihm den Auftrag erteilt, für seinen
-Betrieb:
-a.
+###### Art. 14 Böden
 
-Einrichtungen zu planen, herzustellen, zu ändern oder instand zu setzen;
+<sup>1</sup> Bodenbeläge sollen so beschaffen sein, dass sie wenig Staub bilden, wenig Schmutzstoffe aufnehmen und leicht gereinigt werden können. Gelangt erfahrungsgemäss Flüssigkeit auf den Boden, so ist für raschen Ablauf und wenn möglich für trockene Standorte für die Arbeitnehmer zu sorgen.
 
-b.
+<sup>2</sup> Soweit die produktionstechnischen Bedingungen es gestatten, müssen die Bodenbeläge aus einem die Wärme schlecht leitenden Material bestehen. Wird nur an bestimmten Plätzen dauernd gearbeitet, so müssen nur dort solche Beläge vorhanden sein.
 
-technische Einrichtungen und Geräte oder gesundheitsgefährdende Stoffe zu
-liefern;
+<sup>3</sup> Bodenkonstruktionen sind wärmeisolierend auszuführen, wenn unter dem Boden wesentlich niedrigere oder höhere Temperaturen als im Arbeitsraum auftreten können.
 
-c.
+## 2. Abschnitt: Beleuchtung, Raumklima, Lärm und Vibrationen[^18]
 
-Arbeitsverfahren zu planen oder zu gestalten.
+###### Art. 15 Beleuchtung[^19]
 
-Art. 9
+<sup>1</sup> Räume, Arbeitsplätze und Verkehrswege innerhalb und ausserhalb der Gebäude müssen entsprechend ihrer Verwendung ausreichend natürlich oder künstlich beleuchtet sein.[^20]
 
-Personalverleih
+<sup>2</sup> In den Arbeitsräumen soll Tageslicht vorhanden sein sowie eine künstliche Beleuchtung, welche der Art und den Anforderungen der Arbeit angepasste Sehverhältnisse (Gleichmässigkeit, Blendung, Lichtfarbe, Farbspektrum) gewährleistet.
 
-Der Arbeitgeber, der in seinem Betrieb Arbeitskräfte beschäftigt, die er von einem
-anderen Arbeitgeber ausleiht, hat hinsichtlich der Gesundheitsvorsorge gegenüber
-diesen die gleichen Pflichten wie gegenüber den eigenen Arbeitnehmern.
-Art. 10
+<sup>3</sup> Räume ohne natürliche Beleuchtung dürfen nur dann als Arbeitsräume benützt werden, wenn durch besondere bauliche oder organisatorische Massnahmen sichergestellt ist, dass den Anforderungen des Gesundheitsschutzes insgesamt Genüge getan ist.
 
-Pflichten der Arbeitnehmer
+###### Art. 16 Raumklima
 
-1 Der Arbeitnehmer muss die Weisungen des Arbeitgebers in Bezug auf die Gesund-
+Sämtliche Räume sind ihrem Verwendungszweck entsprechend ausreichend natürlich oder künstlich zu lüften. Raumtemperatur, Luftgeschwindigkeit und relative Luftfeuchtigkeit sind so zu bemessen und aufeinander abzustimmen, dass ein der Gesundheit nicht abträgliches und der Art der Arbeit angemessenes Raumklima gewährleistet ist.
 
-heitsvorsorge befolgen und die allgemein anerkannten Regeln berücksichtigen. Er
-muss insbesondere die persönlichen Schutzausrüstungen benützen und darf die
-Wirksamkeit der Schutzeinrichtungen nicht beeinträchtigen.
-2 Stellt ein Arbeitnehmer Mängel fest, welche die Gesundheitsvorsorge beeinträchti-
+###### Art. 17 Lüftung
 
-gen, so muss er sie beseitigen. Ist er dazu nicht befugt oder nicht in der Lage, so
-muss er den Mangel dem Arbeitgeber melden.
+<sup>1</sup> Bei natürlicher Lüftung sind Fassadenfenster und Dachlichter sowohl für eine schwache Dauerlüftung als auch für eine rasche Durchlüftung einzurichten.
 
-3
+<sup>2</sup> Bei künstlicher Lüftung sind Zufuhr und Abfuhr der Luft aufeinander abzustimmen und der Art der Arbeit sowie der Art des Betriebes anzupassen. Belästigende Zugerscheinungen sind zu vermeiden.
 
-SR 832.20
+<sup>3</sup> Wenn es mit Rücksicht auf die Gesundheit der Arbeitnehmer erforderlich ist, müssen Lüftungsanlagen mit einer Warneinrichtung versehen sein, die Störungen anzeigt.
 
-3
+<sup>4</sup> Ablagerungen und Verunreinigungen, die zu einer Verschmutzung der Raumluft führen können, müssen beseitigt werden.[^21]
 
-822.113
+<sup>5</sup> Lüftungskanäle müssen mit gut zugänglichen Kontroll- und Reinigungsöffnungen sowie allenfalls mit Spülwasseranschlüssen und -ableitungen ausgestattet sein.
 
-Arbeitnehmerschutz
+###### Art. 18 Luftverunreinigung
 
-2. Kapitel: Besondere Anforderungen der Gesundheitsvorsorge
-1. Abschnitt: Gebäude und Räume
-Art. 11
+<sup>1</sup> Luft, die durch Gerüche, Gase, Dämpfe, Nebel, Rauch, Staub, Späne und dergleichen in einer die Gesundheit beeinträchtigenden Weise verunreinigt wird, ist so nahe wie möglich an der Stelle, wo sie verunreinigt wird, wirksam abzusaugen. Nötigenfalls ist die Verunreinigungsquelle räumlich abzutrennen.
 
-Bauweise
+<sup>2</sup> Soweit erforderlich, ist die abgesaugte Luft durch Frischluft zu ersetzen; diese ist nötigenfalls ausreichend zu erwärmen und zu befeuchten.
 
-1 Aussenwände und Bedachung müssen ausreichenden Schutz gegen Witterungsein-
+<sup>3</sup> Abgesaugte Luft darf nur in die Räume zurückgeführt werden, wenn dadurch keine Gesundheitsbeeinträchtigung der Arbeitnehmer entsteht.
 
-flüsse gewähren. Innenwände und Böden sind nötigenfalls gegen Feuchtigkeit und
-Kälte zu isolieren.
-2 Es sind Baumaterialien zu verwenden, die nicht zu Gesundheitsbeeinträchtigungen
+###### Art. 19[^22]
 
-führen.
-Art. 12
+###### Art. 20 Sonneneinwirkung und Wärmestrahlung
 
-Luftraum
+Die Arbeitnehmer sind vor übermässiger Sonneneinwirkung sowie vor übermässiger Wärmestrahlung, die durch Betriebseinrichtungen und Arbeitsvorgänge verursacht wird, zu schützen.
 
-1 In Arbeitsräumen muss auf jeden darin beschäftigten Arbeitnehmer ein Luftraum
+###### Art. 21 Arbeit in ungeheizten Räumen oder im Freien
 
-von wenigstens 12 m3, bei ausreichender künstlicher Lüftung von wenigstens 10 m3,
-entfallen.
-2 Die Behörde schreibt einen grösseren Luftraum vor, wenn es die Gesundheitsvor-
+Muss in ungeheizten Räumen, in nicht vollumwandeten Bauten oder im Freien gearbeitet werden, so sind die erforderlichen Massnahmen zum Schutz der Arbeitnehmer vor Kälte- und Witterungseinflüssen zu treffen. Soweit möglich ist insbesondere dafür zu sorgen, dass sich die Arbeitnehmer an den einzelnen Arbeitsplätzen erwärmen können.
 
-sorge erfordert.
-Art. 13
+###### Art. 22 Lärm und Vibrationen[^23]
 
-Decken und Wände
+<sup>1</sup> Lärm und Vibrationen sind zu vermeiden oder zu bekämpfen.[^24]
 
-Decken und Wände im Innern der Gebäude sollen so beschaffen sein, dass sie leicht
-gereinigt werden können und sich möglichst wenig Staub und Schmutz darauf ablagern.
-Art. 14
+<sup>2</sup>
 
-Böden
+Zum Schutz der Arbeitnehmer sind insbesondere folgende Vorkehrungen zu treffen:
 
-1 Bodenbeläge
+- a. bauliche Massnahmen;
+- b. Massnahmen an Betriebseinrichtungen;
+- c. Isolation oder örtliche Abtrennung der Lärmquelle;
+- d. Massnahmen der Arbeitsorganisation.
 
-sollen so beschaffen sein, dass sie wenig Staub bilden, wenig
-Schmutzstoffe aufnehmen und leicht gereinigt werden können. Gelangt erfahrungsgemäss Flüssigkeit auf den Boden, so ist für raschen Ablauf und wenn möglich für
-trockene Standorte für die Arbeitnehmer zu sorgen.
+## 3. Abschnitt: Arbeitsplätze
 
-2 Soweit die produktionstechnischen Bedingungen es gestatten, müssen die Boden-
+###### Art. 23[^25] Allgemeine Anforderungen
 
-beläge aus einem die Wärme schlecht leitenden Material bestehen. Wird nur an
-bestimmten Plätzen dauernd gearbeitet, so müssen nur dort solche Beläge vorhanden
-sein.
-3 Bodenkonstruktionen sind wärmeisolierend auszuführen, wenn unter dem Boden
+Arbeitsplätze und Arbeitsmittel sind nach ergonomischen Gesichtspunkten zu gestalten und einzurichten. Arbeitgeber und Arbeitnehmer sorgen für ihre sachgerechte Benutzung.
 
-wesentlich niedrigere oder höhere Temperaturen als im Arbeitsraum auftreten können.
+###### Art. 24 Besondere Anforderungen
 
-4
+<sup>1</sup> Bei den Arbeitsplätzen muss so viel freier Raum vorhanden sein, dass sich die Arbeitnehmer bei ihrer Tätigkeit unbehindert bewegen können.
 
-Gesundheitsvorsorge
+<sup>2</sup> Ständige Arbeitsplätze sind so zu gestalten, dass in zwangsloser Körperhaltung gearbeitet werden kann. Sitze müssen bequem und der auszuführenden Arbeit sowie dem Arbeitnehmer angepasst sein; nötigenfalls sind Arm- und Fussstützen anzubringen.
 
-822.113
+<sup>3</sup> Die Arbeitsplätze sind so einzurichten, dass, wenn möglich, sitzend oder wechselweise sitzend und stehend gearbeitet werden kann. Kann die Arbeit nur stehend verrichtet werden, so sind Sitzgelegenheiten zur zeitweisen Benützung bereitzustellen.
 
-2. Abschnitt: Licht, Raumklima, Lärm und Erschütterungen
-Art. 15
+<sup>4</sup> Arbeitsplätze sind durch geeignete Massnahmen, wie Schutzwände oder räumliche Trennung, so einzurichten, dass die Arbeitnehmer vor Gesundheitsbeeinträchtigungen durch benachbarte Betriebseinrichtungen oder Lager geschützt sind.
 
-Licht
+<sup>5</sup> Von ständigen Arbeitsplätzen aus muss die Sicht ins Freie vorhanden sein. In Räumen ohne Fassadenfenster sind ständige Arbeitsplätze nur zulässig, wenn durch besondere bauliche oder organisatorische Massnahmen sichergestellt ist, dass den Anforderungen des Gesundheitsschutzes insgesamt Genüge getan ist.
 
-1 Sämtliche Räume, Arbeitsplätze und Verkehrswege innerhalb und ausserhalb der
+## 4. Abschnitt: Lasten
 
-Gebäude müssen entsprechend ihrer Verwendung ausreichend natürlich oder künstlich beleuchtet sein.
-2 In
+###### Art. 25[^26]
 
-den Arbeitsräumen soll Tageslicht vorhanden sein sowie eine künstliche
-Beleuchtung, welche der Art und den Anforderungen der Arbeit angepasste Sehverhältnisse (Gleichmässigkeit, Blendung, Lichtfarbe, Farbspektrum) gewährleistet.
+<sup>1</sup> Um zu vermeiden, dass die Arbeitnehmer Lasten manuell handhaben müssen, trifft der Arbeitgeber die geeigneten organisatorischen Massnahmen und stellt den Arbeitnehmern die geeigneten Arbeitsmittel, insbesondere mechanische Ausrüstungen, zur Verfügung.
 
-3 Räume ohne natürliche Beleuchtung dürfen nur dann als Arbeitsräume benützt
+<sup>2</sup> Lässt sich die manuelle Handhabung von Lasten nicht vermeiden, so sind zum Heben, Tragen und Bewegen schwerer oder unhandlicher Lasten geeignete Arbeitsmittel zur Verfügung zu stellen und zu benützen, um eine sichere und gesundheitsschonende Handhabung zu ermöglichen.
 
-werden, wenn durch besondere bauliche oder organisatorische Massnahmen sichergestellt ist, dass den Anforderungen der Gesundheitsvorsorge insgesamt Genüge
-getan ist.
-Art. 16
+<sup>3</sup> Der Arbeitgeber muss die Arbeitnehmer darüber informieren, welche Gefahren bei der Handhabung schwerer und unhandlicher Lasten bestehen, und sie anleiten, wie solche Lasten richtig gehoben, getragen und bewegt werden können.
 
-Raumklima
+<sup>4</sup> Er muss die Arbeitnehmer über Gewicht und Gewichtsverteilung der Lasten informieren.
 
-Sämtliche Räume sind ihrem Verwendungszweck entsprechend ausreichend natürlich oder künstlich zu lüften. Raumtemperatur, Luftgeschwindigkeit und relative
-Luftfeuchtigkeit sind so zu bemessen und aufeinander abzustimmen, dass ein der
-Gesundheit nicht abträgliches und der Art der Arbeit angemessenes Raumklima
-gewährleistet ist.
-Art. 17
+## 5. Abschnitt: Überwachung der Arbeitnehmer
 
-Lüftung
+###### Art. 26
 
-1 Bei
+<sup>1</sup> Überwachungs- und Kontrollsysteme, die das Verhalten der Arbeitnehmer am Arbeitsplatz überwachen sollen, dürfen nicht eingesetzt werden.
 
-natürlicher Lüftung sind Fassadenfenster und Dachlichter sowohl für eine
-schwache Dauerlüftung als auch für eine rasche Durchlüftung einzurichten.
+<sup>2</sup> Sind Überwachungs- oder Kontrollsysteme aus andern Gründen erforderlich, sind sie insbesondere so zu gestalten und anzuordnen, dass die Gesundheit und die Bewegungsfreiheit der Arbeitnehmer dadurch nicht beeinträchtigt werden.
 
-2 Bei künstlicher Lüftung sind Zufuhr und Abfuhr der Luft aufeinander abzustimmen
+## 6. Abschnitt: Persönliche Schutzausrüstung und Arbeitskleidung
 
-und der Art der Arbeit sowie der Art des Betriebes anzupassen. Belästigende Zugerscheinungen sind zu vermeiden.
-3 Wenn es mit Rücksicht auf die Gesundheit der Arbeitnehmer erforderlich ist, müs-
+###### Art. 27 Persönliche Schutzausrüstung
 
-sen Lüftungsanlagen mit einer Warneinrichtung versehen sein, die Störungen
-anzeigt.
-4 Ablagerungen
+<sup>1</sup> Können Gesundheitsbeeinträchtigungen durch technische oder organisatorische Massnahmen nicht oder nicht vollständig ausgeschlossen werden, so muss der Arbeitgeber den Arbeitnehmern zumutbare und wirksame persönliche Schutzausrüstungen zur Verfügung stellen. Er muss dafür sorgen, dass diese jederzeit bestimmungsgemäss verwendet werden können.[^27]
 
-und Verunreinigungen, die zu einer unmittelbaren Gesundheitsgefährdung der Arbeitnehmer durch Verschmutzung der Raumluft führen können,
-müssen rasch beseitigt werden.
+<sup>2</sup> Grundsätzlich ist eine persönliche Schutzausrüstung für den persönlichen Gebrauch bestimmt. Erfordern die Umstände, dass eine persönliche Schutzausrüstung von mehreren Personen benutzt wird, so muss der Arbeitgeber entsprechende Massnahmen treffen, damit sich dadurch für die verschiedenen Benutzer keine Gesundheits- und Hygieneprobleme ergeben.
 
-5 Lüftungskanäle müssen mit gut zugänglichen Kontroll- und Reinigungsöffnungen
+<sup>3</sup> Ist der gleichzeitige Einsatz mehrerer persönlicher Schutzausrüstungen notwendig, so muss der Arbeitgeber dafür sorgen, dass diese aufeinander abgestimmt werden und ihre Wirksamkeit nicht beeinträchtigt wird.
 
-sowie allenfalls mit Spülwasseranschlüssen und -ableitungen ausgestattet sein.
-Art. 18
+###### Art. 28 Arbeitskleidung
 
-Luftverunreinigung
+Wird die Arbeitskleidung durch übelriechende oder sonstige im Betrieb verwendete Stoffe stark verunreinigt, so hat der Arbeitgeber in angemessenen Zeitabständen für ihre Reinigung zu sorgen.
 
-1 Luft, die durch Gerüche, Gase, Dämpfe, Nebel, Rauch, Staub, Späne und derglei-
+## 7. Abschnitt: Garderoben, Waschanlagen, Toiletten, Ess- und Aufenthaltsräume, Erste Hilfe
 
-chen in einer die Gesundheit beeinträchtigenden Weise verunreinigt wird, ist so nahe
-wie möglich an der Stelle, wo sie verunreinigt wird, wirksam abzusaugen. Nötigenfalls ist die Verunreinigungsquelle räumlich abzutrennen.
+###### Art. 29 Allgemeine Anforderungen
 
-5
+<sup>1</sup> Die Bestimmungen über die Gestaltung und Benutzung der Arbeitsräume gelten sinngemäss auch für Garderoben, Waschanlagen, Toiletten, Ess- und Aufenthaltsräume sowie Sanitätsräume.
 
-822.113
+<sup>2</sup> Alle Anlagen nach Absatz 1 müssen in hygienisch einwandfreiem Zustand gehalten werden.
 
-Arbeitnehmerschutz
+<sup>3</sup> Für Frauen und Männer sind getrennte Garderoben, Waschanlagen und Toiletten oder zumindest eine getrennte Benutzung dieser Einrichtungen vorzusehen.
 
-2 Soweit erforderlich, ist die abgesaugte Luft durch Frischluft zu ersetzen; diese ist
+###### Art. 30 Garderoben
 
-nötigenfalls ausreichend zu erwärmen und zu befeuchten.
-3 Abgesaugte Luft darf nur in die Räume zurückgeführt werden, wenn dadurch keine
+<sup>1</sup> Den Arbeitnehmern sind ausreichende und den Verhältnissen angemessene Garderoben zum Wechseln und zur Aufbewahrung der Kleider zur Verfügung zu stellen, die wenn möglich in ausreichend belüftbaren, keinem andern Zwecke dienenden Räumen unterzubringen sind.
 
-Gesundheitsbeeinträchtigung der Arbeitnehmer entsteht.
-Art. 194
-Art. 20
+<sup>2</sup> Jedem Arbeitnehmer ist ein genügend grosser und lüftbarer Kleiderkasten oder eine offene Einrichtung zum Aufbewahren der Kleider und ein abschliessbares Fach zur Verfügung zu stellen. Nötigenfalls muss die Arbeitskleidung getrocknet und getrennt von der Strassenkleidung aufbewahrt werden können.
 
-Sonneneinwirkung und Wärmestrahlung
+###### Art. 31 Waschanlagen
 
-Die Arbeitnehmer sind vor übermässiger Sonneneinwirkung sowie vor übermässiger
-Wärmestrahlung, die durch Betriebseinrichtungen und Arbeitsvorgänge verursacht
-wird, zu schützen.
-Art. 21
+<sup>1</sup> Den Arbeitnehmern sind in der Nähe des Arbeitsplatzes und der Garderoben zweckmässige Waschgelegenheiten, in der Regel mit kaltem und warmem Wasser, und geeignete Reinigungsmittel zur Verfügung zu stellen.
 
-Arbeit in ungeheizten Räumen oder im Freien
+<sup>2</sup> Bringt die Arbeit eine erhebliche Beschmutzung oder Verunreinigung mit sich, oder sind die Arbeitnehmer grosser Hitze ausgesetzt, so sind in der Nähe der Garderoben zweckmässige Duschen mit kaltem und warmem Wasser in genügender Zahl einzurichten.
 
-Muss in ungeheizten Räumen, in nicht vollumwandeten Bauten oder im Freien gearbeitet werden, so sind die erforderlichen Massnahmen zum Schutz der Arbeitnehmer
-vor Kälte- und Witterungseinflüssen zu treffen. Soweit möglich ist insbesondere
-dafür zu sorgen, dass sich die Arbeitnehmer an den einzelnen Arbeitsplätzen erwärmen können.
-Art. 22
+<sup>3</sup> Duschen oder Waschgelegenheiten und Umkleideräume, die voneinander getrennt sind, müssen untereinander leicht erreichbar sein.
 
-Lärm und Erschütterungen
+###### Art. 32 Toiletten
 
-1 Lärm und Erschütterungen sind zu vermeiden oder zu bekämpfen.
-2 Zum Schutz der Arbeitnehmer sind insbesondere folgende Vorkehrungen zu tref-
+<sup>1</sup> In der Nähe der Arbeitsplätze, Pausenräume, Umkleideräume und Duschen oder Waschgelegenheiten sind Toiletten in ausreichender Zahl zur Verfügung zu stellen.
 
-fen:
-a.
+<sup>2</sup> Die Zahl der Toiletten richtet sich nach der Zahl der gleichzeitig im Betrieb beschäftigten Arbeitnehmer.
 
-bauliche Massnahmen;
+<sup>3</sup> Toiletten sind von den Arbeitsräumen durch lüftbare Vorräume zu trennen und ausreichend zu lüften.
 
-b.
+<sup>4</sup> In der Nähe der Toiletten müssen zweckmässige Einrichtungen und Mittel zum Waschen und Trocknen der Hände vorhanden sein.
 
-Massnahmen an Betriebseinrichtungen;
+###### Art. 33 Ess- und Aufenthaltsgelegenheiten
 
-c.
+<sup>1</sup> Soweit ein Bedürfnis besteht, insbesondere bei Nacht- und Schichtarbeit, sind den Arbeitnehmern von den Arbeitsplätzen getrennte zweckmässige, ruhige und möglichst natürlich beleuchtete Ess- und Aufenthaltsgelegenheiten mit Blick ins Freie zur Verfügung zu stellen.
 
-Isolation oder örtliche Abtrennung der Lärmquelle;
+<sup>2</sup> Erfordert der Arbeitsablauf die Anwesenheit von Arbeitnehmern in Arbeitsräumen auch während der Pausen, so müssen zweckmässige Sitzplätze zur Verfügung stehen.
 
-d.
+<sup>3</sup> Nötigenfalls sind Ruhegelegenheiten einzurichten.
 
-Massnahmen der Arbeitsorganisation.
+<sup>4</sup> Stehen die Arbeitnehmer während der Arbeitszeit regelmässig und häufig in Arbeitsbereitschaft und sind keine Pausenräume vorhanden, so sind andere Räume zur Verfügung zu stellen, in denen sie sich aufhalten können.
 
-3. Abschnitt: Arbeitsplätze
-Art. 23
+###### Art. 34 Schutz der schwangeren Frauen und stillenden Mütter
 
-Allgemeine Anforderungen
+Schwangere Frauen und stillende Mütter müssen sich unter geeigneten Bedingungen hinlegen und ausruhen können.
 
-Arbeitsplätze, Arbeitsgeräte und Hilfsmittel sind nach ergonomischen Gesichtspunkten zu gestalten und einzurichten. Arbeitgeber und Arbeitnehmer sorgen für
-ihre sachgerechte Benutzung.
+###### Art. 35 Trinkwasser und andere Getränke
 
-4
+<sup>1</sup> In der Nähe der Arbeitsplätze muss Trinkwasser zur Verfügung stehen. Soweit es die Arbeit erfordert, sollen ausserdem andere alkoholfreie Getränke erhältlich sein.
 
-6
+<sup>2</sup> Trinkwasser und andere Getränke sind in hygienisch einwandfreier Weise abzugeben.
 
-Aufgehoben gemäss Art. 8 der V vom 28. Okt. 2009 zum Schutz vor Passivrauchen, mit
-Wirkung seit 1. Mai 2010 (AS 2009 6289).
+<sup>3</sup> Der Arbeitgeber kann den Genuss alkoholischer Getränke einschränken oder verbieten.
 
-Gesundheitsvorsorge
+###### Art. 36 Erste Hilfe
 
-Art. 24
+<sup>1</sup> Für die Erste Hilfe müssen entsprechend den Betriebsgefahren, der Grösse und der örtlichen Lage des Betriebs stets die erforderlichen Mittel verfügbar sein. Die Erste-Hilfe-Ausstattung muss gut erreichbar sein und überall dort aufbewahrt werden, wo die Arbeitsbedingungen dies erfordern.
 
-822.113
+<sup>2</sup> Nötigenfalls müssen zweckmässig gelegene und eingerichtete Sanitätsräume und im Sanitätsdienst ausgebildetes Personal zur Verfügung stehen. Die Sanitätsräume müssen mit Tragbahren leicht zugänglich sein.
 
-Besondere Anforderungen
+<sup>3</sup> Die Sanitätsräume und die Aufbewahrungsstellen für die Erste-Hilfe-Ausstattung sind gut sichtbar zu kennzeichnen.
 
-1 Bei den Arbeitsplätzen muss so viel freier Raum vorhanden sein, dass sich die
+## 8. Abschnitt:[^28] Instandhaltung und Reinigung
 
-Arbeitnehmer bei ihrer Tätigkeit unbehindert bewegen können.
-2 Ständige Arbeitsplätze sind so zu gestalten, dass in zwangsloser Körperhaltung
+###### Art. 37
 
-gearbeitet werden kann. Sitze müssen bequem und der auszuführenden Arbeit sowie
-dem Arbeitnehmer angepasst sein; nötigenfalls sind Arm- und Fussstützen anzubringen.
-3 Die Arbeitsplätze sind so einzurichten, dass, wenn möglich, sitzend oder wechsel-
+<sup>1</sup> Gebäude, Räume, Lager, Verkehrswege, Beleuchtungsanlagen, Absaugungs- und Lüftungsanlagen, Arbeitsplätze, Betriebseinrichtungen, Schutzausrüstungen und sanitäre Einrichtungen sind sauber und in gutem, funktionstüchtigem Zustand zu halten.
 
-weise sitzend und stehend gearbeitet werden kann. Kann die Arbeit nur stehend verrichtet werden, so sind Sitzgelegenheiten zur zeitweisen Benützung bereitzustellen.
-4 Arbeitsplätze sind durch geeignete Massnahmen, wie Schutzwände oder räumliche
+<sup>2</sup> Die für die Instandhaltung und Reinigung erforderlichen Einrichtungen, Apparate, Geräte und Mittel müssen zur Verfügung stehen.
 
-Trennung, so einzurichten, dass die Arbeitnehmer vor Gesundheitsbeeinträchtigungen durch benachbarte Betriebseinrichtungen oder Lager geschützt sind.
-5 Von ständigen Arbeitsplätzen aus muss die Sicht ins Freie vorhanden sein. In
+# 3. Kapitel: Schlussbestimmungen
 
-Räumen ohne Fassadenfenster sind ständige Arbeitsplätze nur zulässig, wenn durch
-besondere bauliche oder organisatorische Massnahmen sichergestellt ist, dass den
-Anforderungen der Gesundheitsvorsorge insgesamt Genüge getan ist.
+###### Art. 38 Richtlinien
 
-4. Abschnitt: Lasten
-Art. 25
-1 Um zu vermeiden, dass die Arbeitnehmer Lasten manuell handhaben müssen, sind
+<sup>1</sup> Das Staatssekretariat für Wirtschaft (SECO)[^29] kann Richtlinien über die Anforderungen des Gesundheitsschutzes aufstellen.
 
-die geeigneten organisatorischen Massnahmen zu treffen und die geeigneten Mittel,
-insbesondere mechanische Ausrüstungen, zur Verfügung zu stellen.
-2 Lässt sich die manuelle Handhabung von Lasten nicht vermeiden, so sind die
+<sup>2</sup> Vor Erlass der Richtlinien sind die Eidgenössische Arbeitskommission, die kantonalen Behörden, die Eidgenössische Koordinationskommission für Arbeitssicherheit sowie weitere interessierte Organisationen anzuhören.
 
-geeigneten Arbeitsmittel zum Heben, Tragen und Bewegen schwerer oder unhandlicher Lasten zur Verfügung zu stellen, um die Gefährdung der Arbeitnehmer bei
-deren manuellen Handhabung möglichst gering zu halten.
-3 Die Arbeitnehmer sind über die mit dem Handhaben von Lasten verbundenen
+<sup>3</sup> Werden vom Arbeitgeber die Richtlinien befolgt, so wird vermutet, dass er seinen Verpflichtungen hinsichtlich des Gesundheitsschutzes nachgekommen ist. Der Arbeitgeber kann diesen Verpflichtungen auf andere Weise nachkommen, wenn er nachweist, dass der Gesundheitsschutz gewährleistet ist.
 
-Gesundheitsgefahren zu informieren und über das richtige Heben und Tragen von
-Lasten anzuleiten.
-4 Die Arbeitnehmer sind über Gewicht und Gewichtsverteilung der Lasten zu infor-
+###### Art. 39 Ausnahmebewilligungen
 
-mieren.
+<sup>1</sup>
 
-5. Abschnitt: Überwachung der Arbeitnehmer
-Art. 26
-1 Überwachungs-
+Die Behörden können auf schriftlichen Antrag des Arbeitgebers im Einzelfall Ausnahmen von den Vorschriften dieser Verordnung bewilligen, wenn:[^30]
 
-und Kontrollsysteme, die das Verhalten der Arbeitnehmer am
-Arbeitsplatz überwachen sollen, dürfen nicht eingesetzt werden.
+- a. der Arbeitgeber eine andere, ebenso wirksame Massnahme trifft, oder
+- b. die Durchführung der Vorschrift zu einer unverhältnismässigen Härte führen würde und die Ausnahme mit dem Schutz der Arbeitnehmer vereinbar ist.
 
-7
+<sup>2</sup> Bevor der Arbeitgeber den Antrag stellt, muss er den betroffenen Arbeitnehmern oder deren Vertretung im Betrieb Gelegenheit geben, sich dazu zu äussern und der Behörde das Ergebnis dieser Anhörung mitteilen.
 
-822.113
+###### Art. 40[^31]
 
-Arbeitnehmerschutz
+###### Art. 41 Aufhebung bisherigen Rechts und Inkrafttreten
 
-2 Sind Überwachungs- oder Kontrollsysteme aus andern Gründen erforderlich, sind
+<sup>1</sup> Die Verordnung III vom 26. März 1969[^32] zum Arbeitsgesetz (Gesundheitsvorsorge und Unfallverhütung in industriellen Betrieben) wird aufgehoben.
 
-sie insbesondere so zu gestalten und anzuordnen, dass die Gesundheit und die
-Bewegungsfreiheit der Arbeitnehmer dadurch nicht beeinträchtigt werden.
+<sup>2</sup> Diese Verordnung tritt am 1. Oktober 1993 in Kraft.
 
-6. Abschnitt: Persönliche Schutzausrüstung und Arbeitskleidung
-Art. 27
-
-Persönliche Schutzausrüstung
-
-1 Können
-
-Gesundheitsbeeinträchtigungen durch technische oder organisatorische
-Massnahmen nicht oder nicht vollständig ausgeschlossen werden, so muss der
-Arbeitgeber den Arbeitnehmern zumutbare und wirksame persönliche Schutzausrüstungen zur Verfügung stellen.
-
-2 Grundsätzlich
-
-ist eine persönliche Schutzausrüstung für den persönlichen
-Gebrauch bestimmt. Erfordern die Umstände, dass eine persönliche Schutzausrüstung von mehreren Personen benutzt wird, so muss der Arbeitgeber entsprechende
-Massnahmen treffen, damit sich dadurch für die verschiedenen Benutzer keine
-Gesundheits- und Hygieneprobleme ergeben.
-
-3 Ist der gleichzeitige Einsatz mehrerer persönlicher Schutzausrüstungen notwendig,
-
-so muss der Arbeitgeber dafür sorgen, dass diese aufeinander abgestimmt werden
-und ihre Wirksamkeit nicht beeinträchtigt wird.
-Art. 28
-
-Arbeitskleidung
-
-Wird die Arbeitskleidung durch übelriechende oder sonstige im Betrieb verwendete
-Stoffe stark verunreinigt, so hat der Arbeitgeber in angemessenen Zeitabständen für
-ihre Reinigung zu sorgen.
-
-7. Abschnitt:
-Garderoben, Waschanlagen, Toiletten, Ess- und Aufenthaltsräume,
-Erste Hilfe
-Art. 29
-
-Allgemeine Anforderungen
-
-1 Die Bestimmungen über die Gestaltung und Benutzung der Arbeitsräume gelten
-
-sinngemäss auch für Garderoben, Waschanlagen, Toiletten, Ess- und Aufenthaltsräume sowie Sanitätsräume.
-2 Alle Anlagen nach Absatz 1 müssen in hygienisch einwandfreiem Zustand gehal-
-
-ten werden.
-3 Für Frauen und Männer sind getrennte Garderoben, Waschanlagen und Toiletten
-
-oder zumindest eine getrennte Benutzung dieser Einrichtungen vorzusehen.
-
-8
-
-Gesundheitsvorsorge
-
-Art. 30
-
-822.113
-
-Garderoben
-
-1 Den Arbeitnehmern sind ausreichende und den Verhältnissen angemessene Garde-
-
-roben zum Wechseln und zur Aufbewahrung der Kleider zur Verfügung zu stellen,
-die wenn möglich in ausreichend belüftbaren, keinem andern Zwecke dienenden
-Räumen unterzubringen sind.
-2 Jedem Arbeitnehmer ist ein genügend grosser und lüftbarer Kleiderkasten oder
-
-eine offene Einrichtung zum Aufbewahren der Kleider und ein abschliessbares Fach
-zur Verfügung zu stellen. Nötigenfalls muss die Arbeitskleidung getrocknet und
-getrennt von der Strassenkleidung aufbewahrt werden können.
-Art. 31
-
-Waschanlagen
-
-1 Den
-
-Arbeitnehmern sind in der Nähe des Arbeitsplatzes und der Garderoben
-zweckmässige Waschgelegenheiten, in der Regel mit kaltem und warmem Wasser,
-und geeignete Reinigungsmittel zur Verfügung zu stellen.
-
-2 Bringt die Arbeit eine erhebliche Beschmutzung oder Verunreinigung mit sich,
-
-oder sind die Arbeitnehmer grosser Hitze ausgesetzt, so sind in der Nähe der Garderoben zweckmässige Duschen mit kaltem und warmem Wasser in genügender Zahl
-einzurichten.
-3 Duschen oder Waschgelegenheiten und Umkleideräume, die voneinander getrennt
-
-sind, müssen untereinander leicht erreichbar sein.
-Art. 32
-
-Toiletten
-
-1 In der Nähe der Arbeitsplätze, Pausenräume, Umkleideräume und Duschen oder
-
-Waschgelegenheiten sind Toiletten in ausreichender Zahl zur Verfügung zu stellen.
-2 Die
-
-Zahl der Toiletten richtet sich nach der Zahl der gleichzeitig im Betrieb
-beschäftigten Arbeitnehmer.
-3 Toiletten sind von den Arbeitsräumen durch lüftbare Vorräume zu trennen und
-
-ausreichend zu lüften.
-4 In der Nähe der Toiletten müssen zweckmässige Einrichtungen und Mittel zum
-
-Waschen und Trocknen der Hände vorhanden sein.
-Art. 33
-
-Ess- und Aufenthaltsgelegenheiten
-
-1 Soweit ein Bedürfnis besteht, insbesondere bei Nacht- und Schichtarbeit, sind den
-
-Arbeitnehmern von den Arbeitsplätzen getrennte zweckmässige, ruhige und möglichst natürlich beleuchtete Ess- und Aufenthaltsgelegenheiten mit Blick ins Freie
-zur Verfügung zu stellen.
-2 Erfordert der Arbeitsablauf die Anwesenheit von Arbeitnehmern in Arbeitsräumen
-
-auch während der Pausen, so müssen zweckmässige Sitzplätze zur Verfügung stehen.
-3 Nötigenfalls sind Ruhegelegenheiten einzurichten.
-
-9
-
-822.113
-
-Arbeitnehmerschutz
-
-4 Stehen
-
-die Arbeitnehmer während der Arbeitszeit regelmässig und häufig in
-Arbeitsbereitschaft und sind keine Pausenräume vorhanden, so sind andere Räume
-zur Verfügung zu stellen, in denen sie sich aufhalten können.
-Art. 34
-
-Schutz der schwangeren Frauen und stillenden Mütter
-
-Schwangere Frauen und stillende Mütter müssen sich unter geeigneten Bedingungen
-hinlegen und ausruhen können.
-Art. 35
-
-Trinkwasser und andere Getränke
-
-1 In der Nähe der Arbeitsplätze muss Trinkwasser zur Verfügung stehen. Soweit es
-
-die Arbeit erfordert, sollen ausserdem andere alkoholfreie Getränke erhältlich sein.
-2 Trinkwasser und andere Getränke sind in hygienisch einwandfreier Weise abzuge-
-
-ben.
-3 Der Arbeitgeber kann den Genuss alkoholischer Getränke einschränken oder ver-
-
-bieten.
-Art. 36
-
-Erste Hilfe
-
-1 Für die Erste Hilfe müssen entsprechend den Betriebsgefahren, der Grösse und der
-
-örtlichen Lage des Betriebs stets die erforderlichen Mittel verfügbar sein. Die ErsteHilfe-Ausstattung muss gut erreichbar sein und überall dort aufbewahrt werden, wo
-die Arbeitsbedingungen dies erfordern.
-2 Nötigenfalls müssen zweckmässig gelegene und eingerichtete Sanitätsräume und
-
-im Sanitätsdienst ausgebildetes Personal zur Verfügung stehen. Die Sanitätsräume
-müssen mit Tragbahren leicht zugänglich sein.
-3 Die Sanitätsräume und die Aufbewahrungsstellen für die Erste-Hilfe-Ausstattung
-
-sind gut sichtbar zu kennzeichnen.
-
-8. Abschnitt: Unterhalt und Reinigung
-Art. 37
-1 Gebäude, Räume, Lager, Verkehrswege, Beleuchtungsanlagen, Absaugungs- und
-
-Lüftungsanlagen, Arbeitsplätze, Betriebseinrichtungen, Schutzausrüstungen und
-sanitäre Einrichtungen sind sauber und in gutem, betriebssicherem Zustand zu halten.
-2 Die für Unterhalt und Reinigung erforderlichen Einrichtungen, Apparate, Geräte
-
-und Mittel müssen zur Verfügung stehen.
-
-10
-
-Gesundheitsvorsorge
-
-822.113
-
-3. Kapitel: Schlussbestimmungen
-Art. 38
-
-Richtlinien
-
-1 Das Staatssekretariat für Wirtschaft (SECO)5 kann Richtlinien über die Anforde-
-
-rungen der Gesundheitsvorsorge aufstellen.
-2 Vor Erlass der Richtlinien sind die Eidgenössische Arbeitskommission, die kanto-
-
-nalen Behörden, die Eidgenössische Koordinationskommission für Arbeitssicherheit
-sowie weitere interessierte Organisationen anzuhören.
-3 Werden vom Arbeitgeber die Richtlinien befolgt, so wird vermutet, dass er seinen
-
-Verpflichtungen hinsichtlich der Gesundheitsvorsorge nachgekommen ist. Der
-Arbeitgeber kann diesen Verpflichtungen auf andere Weise nachkommen, wenn er
-nachweist, dass die Gesundheitsvorsorge gewährleistet ist.
-Art. 39
-
-Ausnahmebewilligungen
-
-1 Die Behörden können auf Antrag des Arbeitgebers im Einzelfall Ausnahmen von
-
-den Vorschriften dieser Verordnung bewilligen, wenn:
-a.
-
-der Arbeitgeber eine andere, ebenso wirksame Massnahme trifft, oder
-
-b.
-
-die Durchführung der Vorschrift zu einer unverhältnismässigen Härte führen
-würde und die Ausnahme mit dem Schutz der Arbeitnehmer vereinbar ist.
-
-2 Bevor der Arbeitgeber den Antrag stellt, muss er den betroffenen Arbeitnehmern
-
-oder deren Vertretung im Betrieb Gelegenheit geben, sich dazu zu äussern und der
-Behörde das Ergebnis dieser Anhörung mitteilen.
-Art. 406
-Art. 41
-
-Aufhebung bisherigen Rechts und Inkrafttreten
-
-1 Die Verordnung III vom 26. März 19697 zum Arbeitsgesetz (Gesundheitsvorsorge
-
-und Unfallverhütung in industriellen Betrieben) wird aufgehoben.
-2 Diese Verordnung tritt am 1. Oktober 1993 in Kraft.
-
-5
-6
-7
-
-Ausdruck gemäss Art. 22 Abs. 1 Ziff. 9 der V vom 17. Nov. 1999, in Kraft seit
-1. Juli 1999 (AS 2000 187).
-Aufgehoben durch Ziff. IV 39 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[AS 1969 561, 1983 1968 Art. 107 Bst. a]
-
-11
-
-822.113
-
-12
-
-Arbeitnehmerschutz
+[^1]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^2]: SR 822.11
+[^3]: Ausdruck gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079). Die Anpassung wurde im ganzen Erlass berücksichtigt.
+[^4]: SR 832.20
+[^5]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^6]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^7]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^8]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^9]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^10]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^11]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^12]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^13]: Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^14]: SR 832.20
+[^15]: Aufgehoben durch Ziff. I der V vom 1. April 2015, mit Wirkung seit 1. Okt. 2015 (AS 2015 1079).
+[^16]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^17]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^18]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^19]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^20]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^21]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^22]: Aufgehoben gemäss Art. 8 der V vom 28. Okt. 2009 zum Schutz vor Passivrauchen, mit Wirkung seit 1. Mai 2010 (AS 2009 6289).
+[^23]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^24]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^25]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^26]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^27]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^28]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^29]: Ausdruck gemäss Art. 22 Abs. 1 Ziff. 9 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187).
+[^30]: Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1079).
+[^31]: Aufgehoben durch Ziff. IV 39 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^32]: [AS 1969 561, 1983 1968 Art. 107 Bst. a]
