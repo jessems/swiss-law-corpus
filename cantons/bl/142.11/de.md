@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/1341/show_as_json"
+version: "2015-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/2075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Finanz- und Kirchendirektion
 
-Vom 21.12.1999 (Stand 01.01.2015)
+Vom 21.12.1999 (Stand 01.10.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -92,7 +92,8 @@ beschliesst:
 - d. Personalamt,
 - e. \* ...
 - f. Statistisches Amt,
-- g. \* Kantonales Sozialamt.
+- g. \* Kantonales Sozialamt,
+- h. \* Zentrale Informatik.
 
 <sup>2</sup> Die Direktion umfasst folgende Fachstellen: \*
 
@@ -152,8 +153,8 @@ beschliesst:
 <sup>1</sup> Das Generalsekretariat ist in folgende Einheiten gegliedert:
 
 - a. Stabsaufgaben,
-- b. Zentrale Informatikdienste,
-- c. Informatikplanung und -koordination (IPK),
+- b. \* …
+- c. \* …
 - d. HR-Beratung,
 - e. Stabsstelle Gemeinden.
 
@@ -188,11 +189,11 @@ beschliesst:
 - c. Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern);
 - d. Juristische Personen;
 - e. Revisorat;
-- f. Logistik:
-  -  Kanzlei,
-  -  Adresszentrale,
-  -  Registraturen,
-  -  Fachbereich NEST;
+- f. \* Logistik und Projekte;
+  -  …
+  -  …
+  -  …
+  -  …
 - g. Spezialsteuern;
 - h. \* Steuerbezug:
   -  Service Center,
@@ -244,6 +245,16 @@ beschliesst:
 - c. Koordination Asyl,
 - d. Rechtsdienst,
 - e. Finanz- und Rechnungswesen.
+
+###### § 13a \* Zentrale Informatik
+
+<sup>1</sup> Die Zentrale Informatik ist wie folgt gegliedert:
+
+- a. Leitung,
+- b. Informatikplanung und -koordination (IPK),
+- c. Application Management,
+- d. Infrastructure Management,
+- e. Customer Services.
 
 # 3 Schlussbestimmungen
 
@@ -317,6 +328,16 @@ GS 33.0996
 | 16.12.2014 | 01.01.2015 | § 7a Abs. 1 | geändert | GS 2014.125 |
 | 16.12.2014 | 01.01.2015 | § 7a Abs. 2 | eingefügt | GS 2014.125 |
 | 16.12.2014 | 01.01.2015 | § 7a Abs. 3 | eingefügt | GS 2014.125 |
+| 15.09.2015 | 01.10.2015 | § 2 Abs. 1, Bst. g. | geändert | GS 2015.055 |
+| 15.09.2015 | 01.10.2015 | § 2 Abs. 1, Bst. h. | eingefügt | GS 2015.055 |
+| 15.09.2015 | 01.10.2015 | § 7 Abs. 1, Bst. b. | aufgehoben | GS 2015.055 |
+| 15.09.2015 | 01.10.2015 | § 7 Abs. 1, Bst. c. | aufgehoben | GS 2015.055 |
+| 15.09.2015 | 01.10.2015 | § 9 Abs. 1, Bst. f. | geändert | GS 2015.055 |
+| 15.09.2015 | 01.10.2015 | § 9 Abs. 1, Bst. f., 1. | aufgehoben | GS 2015.055 |
+| 15.09.2015 | 01.10.2015 | § 9 Abs. 1, Bst. f., 2. | aufgehoben | GS 2015.055 |
+| 15.09.2015 | 01.10.2015 | § 9 Abs. 1, Bst. f., 3. | aufgehoben | GS 2015.055 |
+| 15.09.2015 | 01.10.2015 | § 9 Abs. 1, Bst. f., 4. | aufgehoben | GS 2015.055 |
+| 15.09.2015 | 01.10.2015 | § 13a | eingefügt | GS 2015.055 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -341,6 +362,8 @@ GS 33.0996
 | § 2 Abs. 1, Bst. a. | 20.08.2002 | 01.10.2002 | geändert | GS 34.587 |
 | § 2 Abs. 1, Bst. e. | 20.08.2002 | 01.10.2002 | aufgehoben | GS 34.587 |
 | § 2 Abs. 1, Bst. g. | 25.09.2001 | 01.01.2002 | geändert | GS 34.271 |
+| § 2 Abs. 1, Bst. g. | 15.09.2015 | 01.10.2015 | geändert | GS 2015.055 |
+| § 2 Abs. 1, Bst. h. | 15.09.2015 | 01.10.2015 | eingefügt | GS 2015.055 |
 | § 2 Abs. 2 | 11.04.2006 | 01.04.2006 | geändert | GS 35.920 |
 | § 2 Abs. 2, Bst. a. | 16.12.2014 | 01.01.2015 | geändert | GS 2014.125 |
 | § 2 Abs. 2, Bst. b. | 23.09.2008 | 01.07.2008 | aufgehoben | GS 36.781 |
@@ -353,6 +376,8 @@ GS 33.0996
 | § 6 Abs. 1, Bst. d. | 05.11.2013 | 01.01.2014 | geändert | GS 38.295 |
 | § 6 Abs. 2 | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
 | § 7 | 05.11.2013 | 01.01.2014 | totalrevidiert | GS 38.295 |
+| § 7 Abs. 1, Bst. b. | 15.09.2015 | 01.10.2015 | aufgehoben | GS 2015.055 |
+| § 7 Abs. 1, Bst. c. | 15.09.2015 | 01.10.2015 | aufgehoben | GS 2015.055 |
 | § 7a | 19.06.2012 | 01.07.2012 | eingefügt | GS 37.969 |
 | § 7a Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.125 |
 | § 7a Abs. 2 | 16.12.2014 | 01.01.2015 | eingefügt | GS 2014.125 |
@@ -363,7 +388,12 @@ GS 33.0996
 | § 9 Abs. 1 | 11.04.2006 | 01.04.2006 | geändert | GS 35.920 |
 | § 9 Abs. 1, Bst. a., 4. | 19.06.2012 | 01.07.2012 | eingefügt | GS 37.969 |
 | § 9 Abs. 1, Bst. b. | 19.06.2012 | 01.07.2012 | geändert | GS 37.969 |
+| § 9 Abs. 1, Bst. f. | 15.09.2015 | 01.10.2015 | geändert | GS 2015.055 |
+| § 9 Abs. 1, Bst. f., 1. | 15.09.2015 | 01.10.2015 | aufgehoben | GS 2015.055 |
+| § 9 Abs. 1, Bst. f., 2. | 15.09.2015 | 01.10.2015 | aufgehoben | GS 2015.055 |
+| § 9 Abs. 1, Bst. f., 3. | 15.09.2015 | 01.10.2015 | aufgehoben | GS 2015.055 |
 | § 9 Abs. 1, Bst. f., 4. | 05.11.2013 | 01.01.2014 | geändert | GS 38.295 |
+| § 9 Abs. 1, Bst. f., 4. | 15.09.2015 | 01.10.2015 | aufgehoben | GS 2015.055 |
 | § 9 Abs. 1, Bst. h. | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
 | § 9 Abs. 1, Bst. h., 5. | 05.11.2013 | 01.01.2014 | eingefügt | GS 38.295 |
 | § 9 Abs. 2 | 19.06.2012 | 01.07.2012 | geändert | GS 37.969 |
@@ -374,10 +404,11 @@ GS 33.0996
 | § 13 | 25.09.2001 | 01.01.2002 | totalrevidiert | GS 34.271 |
 | § 13 Abs. 1, Bst. a. | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
 | § 13 Abs. 1, Bst. b. | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
+| § 13a | 15.09.2015 | 01.10.2015 | eingefügt | GS 2015.055 |
 
 [^1]: SGS 140.1, GS 28.448
-[^2]: SGS 150.11, GS 33.1471
-[^3]: SGS 108, GS 33.0091
-[^4]: SGS 175.15, GS 30.6
+[^2]: GS 33.1471, SGS 150.11
+[^3]: GS 33.0091, SGS 108
+[^4]: GS 30.6, SGS 175.15
 [^5]: GS 33.1001
 [^6]: GS 28.718, SGS 142.11
