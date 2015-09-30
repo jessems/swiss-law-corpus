@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/776"
 title: "Ordinanza del 23 novembre 2005 sugli emolumenti di verificazione e di controllo in materia di metrologia (Ordinanza sugli emolumenti di verificazione, OEm-V)"
 short: "OEm-V"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20130101-it-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20151001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ materia di metrologia
 941.298.1
 
 (Ordinanza sugli emolumenti di verificazione, OEm-V1)
-del 23 novembre 2005 (Stato 1° gennaio 2013)
+del 23 novembre 2005 (Stato 1° ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 19 della legge federale del 17 giugno 20112 sulla metrologia
 (LMetr),3
 ordina:
+
 Art. 14
 
 Oggetto
@@ -62,15 +63,15 @@ misurazione;
 
 RU 2005 5655
 1
-Abbreviazione introdotta dal n. I dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011
+Abbreviazione introdotta dal n. I dell’O dell’11 set. 2009, in vigore dal 1° gen. 2011
 (RU 2009 4787).
 2
 RS 941.20
 3
-Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7243).
 4
-Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7243).
 5
 RS 941.206
@@ -99,9 +100,9 @@ Art. 3
 
 Determinazione degli emolumenti
 
-1 Gli emolumenti sono riscossi per pezzo o in ragione in ragione del tempo impiega-
+1 Gli emolumenti sono riscossi per pezzo o in ragione del tempo impiegato per il
 
-to per il lavoro.
+lavoro.
 2 Gli emolumenti per pezzo e l’indennità oraria sono stabiliti nell’allegato.
 3 Quando
 
@@ -141,16 +142,16 @@ orari di lavoro usuali può essere riscosso un supplemento.
 
 2
 
-Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7243).
-Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7243).
 RS 941.204
-Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7243).
-Introdotto dal n. I dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4787).
+Introdotto dal n. I dell’O dell’11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4787).
 
-Ordinanza sugli emolumenti di verificazione
+O sugli emolumenti di verificazione
 
 941.298.1
 
@@ -301,11 +302,11 @@ valere presso l’assoggettato.
 
 4
 
-Nuovo testo giusta il n. I dell'O del 7 dic. 2012, in vigore dal 1° gen. 2013
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 7243).
-Introdotto dal n. I dell'O dell'11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4787).
+Introdotto dal n. I dell’O dell’11 set. 2009, in vigore dal 1° gen. 2011 (RU 2009 4787).
 
-Ordinanza sugli emolumenti di verificazione
+O sugli emolumenti di verificazione
 
 Art. 13
 
@@ -392,6 +393,9 @@ e facenti parte della stessa commissione:
 da 11 a 20 pezzi
 a partire da 21 pezzi
 
+10 %
+15 %
+
 2
 
 Botti e serbatoi
@@ -410,52 +414,41 @@ Emolumento di base
 
 2.2.2
 
-in base al tempo impiegato
-per commissione
-
-fino a
-oltre 50 fino a
-oltre 100 fino a
-oltre 200 fino a
-oltre 300 fino a
-
-6
-
-fr. 94.60
-
 Emolumento supplementare:
 categoria in dm3
 
+fino a 50
+oltre 50 fino a 100
+oltre 100 fino a 200
+
 15
 
-10 per cento
-15 per cento
+6
 
+in base al tempo impiegato
+per commissione
+
+fr. 94.60
 il pezzo fr.
-
-50
-100
-200
-300
-400
 
 9.90
 13.––
 17.30
-21.60
-25.90
 
-Nuovo testo giusta il n. II dell'O dell'11 set. 2009 (RU 2009 4787). Aggiornato dal n. I
-dell'O del 4 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2191).
+Nuovo testo giusta il n. II dell’O dell’11 set. 2009 (RU 2009 4787). Aggiornato dai n. I
+delle O del 4 mag. 2011 (RU 2011 2191) e del 26 ago. 2015, in vigore dal 1° ott. 2015
+(RU 2015 3111).
 
 941.298.1
 
-Ordinanza sugli emolumenti di verificazione
+O sugli emolumenti di verificazione
 
 categoria in dm3
 
 il pezzo fr.
 
+oltre 200 fino a 300
+oltre 300 fino a 400
 oltre 400 fino a 500
 oltre 500 fino a 600
 oltre 600 fino a 700
@@ -464,6 +457,8 @@ oltre 800 fino a 900
 oltre 900 fino a 1000
 Per ogni metro cubo o frazione di metro cubo in più
 
+21.60
+25.90
 30.10
 34.50
 38.80
@@ -537,9 +532,6 @@ fr. 146.30
 – più di 1000 L/min
 per contatore
 fr. 192.50
-Impianti di misurazione per
-l’approvvigionamento di aerei
-in base al tempo impiegato
 
 7
 
@@ -547,9 +539,13 @@ in base al tempo impiegato
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
+Impianti di misurazione per
+l’approvvigionamento di aerei
+in base al tempo impiegato
 Supplemento per conversione della quantità
 con sonda della temperatura,
 per ogni prodotto controllato
+fr. 19.80
 3.2.3.2 Impianti di misurazione per altri liquidi
 (latte escluso)
 3.2.4 Impianti di misurazione per il latte
@@ -569,6 +565,9 @@ per il trasporto
 registrazione dei risultati della misurazione
 
 in base al tempo impiegato
+in base al tempo impiegato
+
+3.3
 
 Supplementi per impianti servisol con colonne di distribuzione
 di carburante:
@@ -580,6 +579,7 @@ per cliente
 per automatico
 in più per totalizzatore
 
+3.3.2
 3.3.3
 
 3.3.4
@@ -592,14 +592,6 @@ supplemento
 
 fr. 184.80
 fr. 246.40
-
-in base al tempo impiegato
-
-3.3
-
-3.3.2
-
-fr. 19.80
 
 fr. 30.80
 fr. 4.10
@@ -656,7 +648,7 @@ il pezzo fr.
 
 941.298.1
 
-Ordinanza sugli emolumenti di verificazione
+O sugli emolumenti di verificazione
 
 il pezzo fr.
 
@@ -940,7 +932,7 @@ il pezzo fr.
 
 941.298.1
 
-Ordinanza sugli emolumenti di verificazione
+O sugli emolumenti di verificazione
 
 7.1.2
 
@@ -1018,416 +1010,374 @@ di verificazione
 
 Strumenti di misurazione dell’energia e della potenza elettriche
 
-in base al tempo impiegato
-
-L’ammontare dell’emolumento riscosso dal laboratorio di verificazione
-per la prima verificazione o per quelle successive dipende dal numero di
-funzioni da controllare e si compone dell’emolumento di base, dei supplementi e delle deduzioni.
 8.1
 
-Contatori
+Verificazione dei contatori d’elettricità
 
+in base al tempo impiegato
+
+L’ammontare dell’emolumento per la verificazione riscosso dai laboratori di
+verificazione dipende dal numero di funzioni da controllare e si compone
+dell’emolumento di base e dei supplementi. I laboratori di verificazione
+segnalano al METAS i supplementi calcolati in base al tempo impiegato,
+corredati di una breve descrizione della verificazione effettuata.
 8.1.1
 
-Emolumento di base per tutti i tipi di contatori
+Emolumento di base
 
 8.1.2
 
-Supplementi per tutti i tipi di contatori
+Supplementi
+
+fr. 31.60
+
 I seguenti supplementi, espressi in percentuale dell’emolumento di base di
-cui alla cifra 8.1.1, vanno cumulati e aggiunti all’emolumento di base:
+cui alla cifra 8.1.1 o calcolati in base al tempo impiegato, sono cumulati e
+aggiunti all’emolumento di base:
+Supplemento
 
-il pezzo fr. 45.10
+8.1.2.1 Contatori bifase
+8.1.2.2 Contatori trifase
 
+40
+70
 11
 
 941.298.1
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-n=1
+Supplemento
 
-8.1.2.1 Contatori d’energia attiva A±
-A minuteria doppia e multipla (senza valori
-antecedenti), per ogni minuteria in più
-8.1.2.2 Contatori d’energia reattiva R±
-A minuteria doppia e multipla (senza valori
-antecedenti), per ogni minuteria in più
-8.1.2.3 Contatori combinati (A±, R±, Qn)
-Per tipo (attiva o reattiva) o passaggio
-addizionale di energia
-A minuteria doppia e multipla (senza valori
-antecedenti), per ogni minuteria in più
-8.1.2.4 Per tutti i tipi di contatori:
-indicazione del massimo con periodo
-di registrazione fino a 15 minuti
-per ogni periodo di 15 minuti in più
-contatori su trasformatori di misura
-contatori di precisione (1 % o meglio)
-corrente massima oltre 80 A
-
-supplemento in %
-per n sistemi di misurazione
-n=2
-n=3
-
-0
-
-30
-
-50
-
-20
-20
-
-20
-50
-
-20
-70
-
-20
-0
-
-20
-30
-
-20
-50
-
-60
-
-60
-
-60
-
-20
-
-20
-
-20
-
-100
-
-100
-
-100
-
-20
-30
-50
-20
-
-20
-40
-60
-20
-
-20
-50
-70
-20
-
+8.1.2.3 Primo tipo di energia (attiva o reattiva), primo passaggio
+di energia o primo quadrante
+8.1.2.4 Per ogni altro tipo di energia (attiva o reattiva), altro
+passaggio di energia o altro quadrante
+8.1.2.5 Profili di carico, verificabili contemporaneamente, con
+periodi di misurazione fino a 15 minuti
+8.1.2.6 Profili di carico, verificabili contemporaneamente, con
+periodi di misurazione superiori a 15 minuti, per ogni
+15 minuti in più
+8.1.2.7 Per tipo di potenza (attiva o reattiva),
+passaggio di potenza o quadrante
+8.1.2.8 Per ogni minuteria supplementare
+8.1.2.9 Classe di accuratezza B
+8.1.2.10 Classe di accuratezza C
+8.1.2.11 Corrente massima oltre 80 A
+8.1.2.12 Misurazioni superiori alla media
 8.1.3
 
-Detrazione per i contatori elettronici e i contatori che non necessitano di
-rettifica per motivi di costruzione: 30 % dell’emolumento di base di cui alla
-cifra 8.1.1.
-
-8.1.4
+0
+85
+140
+30
+85
+30
+90
+120
+30
+in base al tempo
+impiegato
 
 Calcolo dell’emolumento totale di una commissione
-L’emolumento totale per i contatori di uguale costruzione e con gli stessi
-dati nominali compresi nella stessa commissione si compone
-dell’emolumento iniziale addizionato al prodotto del numero di pezzi moltiplicato per l’emolumento per pezzo.
-per il controllo di
+Per commissione si intende la verificazione di contatori dello stesso tipo
+eseguita in un medesimo luogo, in tempi ravvicinati e per lo stesso mandante. L’emolumento totale per una commissione si compone di un emolumento iniziale e di un emolumento per pezzo riscosso per ogni contatore verificato. L’emolumento iniziale e l’emolumento per pezzo sono espressi in
+percentuale dell’emolumento cumulato di cui alle cifre 8.1.1 e 8.1.2.
+numero di contatori per commissione
 
-1 fino a 2 pezzi
-3 fino a 10 pezzi
-11 fino a 20 pezzi
-21 fino a 40 pezzi
-più di 40 pezzi
-
-emolumento iniziale in %
-dell’emolumento cumulato
-di cui alle cifre 8.1.1–8.1.3
-
-emolumento per pezzo in %
-dell’emolumento cumulato
-di cui alle cifre 8.1.1–8.1.3
-
-60 %
-200 %
-300 %
-500 %
-700 %
-
-140 %
-80 %
-70 %
-60 %
-55 %
-
+1 fino a
+3 fino a
+11 fino a
+21 fino a
+più di
 8.2
 
-Trasformatori
+2
+10
+20
+40
+40
+
+emolumento iniziale
+
+emolumento per pezzo
+
+60
+200
+300
+500
+700
+
+140
+80
+70
+60
+55
+
+Verificazione dei trasformatori di misura induttivi a nucleo indivisibile
+L’ammontare dell’emolumento per la verificazione riscosso dai laboratori
+di verificazione dipende dal numero di funzioni da controllare e si compone
+dell’emolumento di base e dei supplementi. I laboratori di verificazione
+segnalano al METAS i supplementi calcolati in base al tempo impiegato,
+corredati di una breve descrizione della verificazione effettuata.
 
 8.2.1
 
-Emolumento di base per tutti i tipi di trasformatori
+Emolumento di base
 
 8.2.2
 
-Supplementi per trasformatori
-I seguenti supplementi, in percentuale dell’emolumento di base, sono applicati ai trasformatori a frequenza nominale di 50 Hz, nonché a tensioni e
-correnti secondarie normalizzati. I supplementi vanno cumulati e aggiunti
-all’emolumento di base.
+Supplementi
 
+fr. 89.10
+
+I seguenti supplementi, espressi in percentuale dell’emolumento di base di
+cui alla cifra 8.2.1 o calcolati in base al tempo impiegato, sono cumulati e
+aggiunti all’emolumento di base:
 12
-
-il pezzo fr. 89.10
 
 941.298.1
 
-Ordinanza sugli emolumenti di verificazione
+O sugli emolumenti di verificazione
 
-8.2.2.1 Prova d’isolazione (tutti i trasformatori)
-con installazioni di prova del
-laboratorio di verificazione
-
-tensione di servizio massima
+8.2.2.1 Prova d’isolazione
+tensione massima del materiale elettrico
 
 oltre
 oltre
-oltre
-oltre
-oltre
-oltre
 
-1,2 kV
-36 kV
-72,5 kV
-170 kV
-300 kV
-420 kV
+con installazioni di prova
+del laboratorio di
+verificazione
 
-fino a
-fino a
-fino a
-fino a
-fino a
-fino a
+con installazioni
+di prova del cliente
 
-1,2 kV
-36 kV
-72,5 kV
-170 kV
-300 kV
-420 kV
+35
+100
+200
 
-con installazioni di
-prova del cliente
+20
+35
+90
 
-35 %
-20 %
-100 %
-35 %
-200 %
-90 %
-350 %
-210 %
-700 %
-450 %
-900 %
-700 %
-in base al tempo impiegato
+trasformatori di corrente e
+di tensione per il primo
+campo di misurazione
+
+trasformatori di tensione
+per ogni campo di
+misurazione supplementare
+
+0
+60
+180
+
+20
+30
+55
+
+per il primo nucleo
+
+per ogni nucleo in più
+
+0
+70
+250
+
+20
+35
+70
+
+fino a 1,2 kV
+1,2 kV fino a 36 kV
+36 kV fino a 52 kV
 
 8.2.2.2 Misurazione del rapporto di trasformazione
-tutti i trasformatori
-trasformatori di tensione
-per il primo campo di per ogni campo di misuraziomisurazione
-ne supplementare
-
-tensione di servizio massima
+tensione massima del materiale elettrico
 
 oltre
 oltre
+
+fino a 1,2 kV
+1,2 kV fino a 36 kV
+36 kV fino a 52 kV
+
+8.2.2.3 Supplemento per trasformatori di corrente
+intensità di corrente primaria nominale
+
 oltre
 oltre
-oltre
-oltre
-oltre
-
-1,2 kV
-36 kV
-72,5 kV
-170 kV
-300 kV
-420 kV
-
-fino a
-fino a
-fino a
-fino a
-fino a
-fino a
-
-1,2 kV
-36 kV
-72,5 kV
-170 kV
-300 kV
-420 kV
-
-0%
-20 %
-60 %
-30 %
-180 %
-55 %
-320 %
-85 %
-500 %
-120 %
-670 %
-155 %
-in base al tempo impiegato
-
-Supplemento per trasformatori di corrente
-corrente nominale
-
-oltre 800 A
-oltre 2000 A
-oltre 5000 A
-8.2.3
-
-per il primo
-nucleo
 
 fino a 800 A
-fino a 2000 A
-fino a 5000 A
+800 A fino a 2000 A
+2000 A fino a 5000 A
 
-per ogni nucleo
-successivo in più
+8.2.2.4 Grandezze nominali secondarie divergenti dai
+valori normati convenzionali
+8.2.3
 
-0%
-20 %
-70 %
-35 %
-250 %
-70 %
-in base al tempo impiegato
+in base al tempo
+impiegato
 
 Calcolo dell’emolumento totale di una commissione
-L’emolumento totale per i contatori di uguale costruzione e con gli stessi
-dati nominali compresi nella stessa commissione si compone
-dell’emolumento iniziale addizionato al prodotto del numero di pezzi
-moltiplicato per l’emolumento per pezzo.
-per il controllo
-di un totale di
+Per commissione si intende la verificazione di contatori dello stesso tipo
+eseguita in un medesimo luogo, in tempi ravvicinati e per lo stesso mandante. L’emolumento totale per una commissione si compone di un emolumento iniziale e di un emolumento per pezzo riscosso per ogni contatore verificato. L’emolumento iniziale e l’emolumento per pezzo sono espressi in
+percentuale dell’emolumento cumulato di cui alle cifre 8.2.1 e 8.2.2.
+numero di trasformatori per commissione
 
-1 a 3 pezzi
-4 a 9 pezzi
-10 a 18 pezzi
-più di 18 pezzi
+emolumento iniziale
 
-emolumento iniziale in %
-dell’emolumento cumulato
-di cui alle cifre 8.2.1–8.2.2.2
+emolumento per pezzo
 
-emolumento per pezzo in %
-dell’emolumento cumulato
-di cui alle cifre 8.2.1–8.2.2.2
+0
+50
+200
+550
 
-0%
-50 %
-200 %
-550 %
+100
+85
+70
+50
 
-100 %
-85 %
-70 %
-50 %
-
+1 a
+3
+4 a
+9
+10 a
+18
+più di 18
 8.3
 
-Metodo di controllo statistico per contatori
+Verificazione di altri trasformatori di misura
+L’emolumento per la verificazione di trasformatori diversi da quelli di cui
+alla cifra 8.2 è riscosso in base al tempo impiegato.
 
-8.3.1
+8.4
 
-Principio
-Per le formalità amministrative e per la misurazione dei campioni, il mandante deve pagare un emolumento al laboratorio. L’emolumento è dovuto
-ogni qualvolta la partita in questione è sottoposta al controllo per campionatura, a prescindere dal risultato del controllo.
+Procedura di controllo statistico per i contatori d’elettricità
+
+8.4.1
+
+Controllo dei campioni di un lotto
+L’emolumento per il controllo dei campioni di un lotto è calcolato in base
+agli emolumenti di cui alla cifra 8.1. Se un lotto comprende contatori di
+diversi utilizzatori, l’emolumento per il controllo dei campioni è ripartito
+tra gli utilizzatori in base alla rispettiva quota della lotto.
 13
 
 941.298.1
 
+8.4.2
+
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-L’ammontare dell’emolumento dipende dal numero di contatori di un mandante in una partita e si compone del relativo emolumento iniziale e degli
-emolumenti per pezzo secondo la tabella qui appresso.
-8.3.2
+Formalità amministrative
+L’emolumento per utilizzatore per le formalità amministrative si compone
+dell’emolumento di base e di supplementi. Tale emolumento è dovuto ogni
+qualvolta è controllato un campione del lotto, a prescindere dal risultato del
+controllo.
 
-Emolumento per committente e partita
-numero di contatori
-per committente
-nella partita
+8.4.2.1 Emolumento di base per le formalità amministrative
 
-emolumento iniziale in %
-dell’emolumento di base
-di cui alla cifra 8.1.1
+fr. 32.00
 
-emolumento per pezzo in %
-dell’emolumento di base
-di cui alla cifra 8.1.1
+Se il METAS ordina o approva altre procedure almeno
+equivalenti sul piano statistico, in singoli casi esso può
+fissare un emolumento di base più basso.
+8.4.2.2 Supplementi
+I seguenti supplementi, espressi in percentuale dell’emolumento di base di
+cui alla cifra 8.4.1, sono cumulati e aggiunti all’emolumento di base:
+8.4.2.2.1 Primo tipo di energia (attiva o reattiva) o primo passaggio
+di energia
+0
+8.4.2.2.2 Per ogni altro tipo di energia (attiva o reattiva), altro
+passaggio di energia o altro quadrante
+60
+8.4.2.2.3 Profilo di carico
+60
+8.4.2.2.4 Per tipo di potenza (attiva o reattiva),
+passaggio di potenza o quadrante
+60
+8.4.2.3 Calcolo dell’emolumento totale per utilizzatore e lotto
+L’emolumento totale per utilizzatore e lotto si compone dell’emolumento
+iniziale e dell’emolumento per pezzo riscosso in funzione del numero di
+contatori per utilizzatore nel lotto. L’emolumento iniziale e l’emolumento
+per pezzo sono espressi in percentuale dell’emolumento cumulato di cui
+alle cifre 8.4.2.1 e 8.4.2.2.
+numero di contatori per utilizzatore nella partita
 
-50 %
-150 %
-750 %
-6700 %
+1
+7
 
-25 %
-20 %
-14 %
-8%
+fino a 6
+fino a 72
+più di 72
 
-1 fino a 20
-21 fino a 100
-101 fino a 1000
-più di 1000
-8.4
+emolumento iniziale
+
+emolumento per pezzo
+
+600
+0
+6500
+
+0
+100
+10
+
+8.5
 
 Parte dell’emolumento da devolvere al METAS
 
-8.4.1
+8.5.1
 
-Parte dell’emolumento per contatori
-per ogni verificazione
+per i contatori d’elettricità, per ogni
+verificazione
 
-8.4.2
+8.5.2
 
-Parte dell’emolumento per trasformatori per pezzo 17 % dell’emolumento
-per ogni verificazione
-di base di cui alla cifra 8.2.1.
+per i trasformatori di misura induttivi a nucleo indivisi- per pezzo: 17 %
+bile, per ogni verificazione
+dell’emolumento
+di base di cui alla
+cifra 8.2.1
 
-8.4.3
+14
 
-Parte dell’emolumento per contatori nel metodo di controllo statistico
-Per ogni controllo per campionatura di una partita, a prescindere dal
-risultato del controllo, per ogni contatore della partita va devoluto il 4 per
-cento dell’emolumento di base di cui alla cifra 8.1.1.
-Fintanto che i contatori rimangono sottoposti al controllo statistico, METAS
-non riceve altri importi per le successive verificazioni.
+per pezzo: 17 %
+dell’emolumento
+di base di cui alla
+cifra 8.1.1
 
+941.298.1
+
+O sugli emolumenti di verificazione
+
+8.5.3
+
+per trasformatori di misura diversi da quelli di cui alla
+cifra 8.5.2, per ogni verificazione
+
+8.5.4
+
+Per i contatori d’elettricità verificati secondo la procedura di controllo
+statistico
+
+per pezzo: 17 %
+dell’emolumento
+in base al tempo
+impiegato (cifra 8.3)
+
+8.5.4.1 Controllo dei campioni di un lotto, parte dell’emolumento da devolvere di
+cui alla cifra 8.5.1
+8.5.4.2 Formalità amministrative, a prescindere dal risultato del controllo: 5,5 per
+cento dell’emolumento cumulato di cui alle cifre 8.4.2.1 e 8.4.2.2.
 9
 
 Misuratori di energia termica
-
-per pezzo 12 % dell’emolumento
-di base di cui alla cifra 8.1.1.
-
 Gli emolumenti di verificazione sono stabiliti come segue:
+
 9.1
 
 il pezzo fr.
@@ -1451,8 +1401,6 @@ e posizione di montaggio uguali
 17 %
 a partire da 20 pezzi
 26 %
-il pezzo fr.
-
 9.2
 
 Calcolatori di calore e di freddo
@@ -1469,12 +1417,6 @@ Sonde di temperatura, il paio
 
 L’emolumento per un misuratore di energia termica completo è pari alla
 somma dei relativi emolumenti di cui alle cifre 9.1–9.3.
-
-14
-
-941.298.1
-
-Ordinanza sugli emolumenti di verificazione
 
 9.5
 
@@ -1499,6 +1441,12 @@ Contatori di calore del vapore surriscaldato
 
 in base al tempo impiegato
 
+15
+
+941.298.1
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 9.7
 
 La parte da devolvere al METAS per i
@@ -1515,8 +1463,6 @@ Gli emolumenti di verificazione sono stabiliti come segue:
 10.1
 
 10.2
-
-10.3
 
 Strumenti di misurazione per il controllo
 di dispositivi di radiodiagnostica
@@ -1555,6 +1501,8 @@ il pezzo fr.
 
 330.—
 
+10.3
+
 Strumenti di misurazione delle contaminazione superficiale
 strumenti portatili, monitor per il suolo, monitor
 per mani e piedi fino a 4 nuclidi
@@ -1564,13 +1512,7 @@ mani e piedi e con più di 4 nuclidi, monitor per
 indumenti, monitor per il corpo)
 330.—
 
-15
-
-941.298.1
-
 10.4
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Strumenti di misurazione elettronici della concentrazione di radon
 il pezzo fr.
@@ -1589,7 +1531,15 @@ Strumenti per misurare l’attività
 misurazione di controllo con fino a cinque
 diversi nuclidi e le relative impostazioni
 
+16
+
 1177.—
+
+941.298.1
+
+O sugli emolumenti di verificazione
+
+il pezzo fr.
 
 10.5.2 verificazione di sorgenti di radiazioni gamma e
 beta, misurazione di controllo con fino a cinque
@@ -1691,18 +1641,6 @@ Sonometri con funzioni più ampie
 616.—
 731.50
 
-16
-
-941.298.1
-
-Ordinanza sugli emolumenti di verificazione
-
-prima verificazione
-fr.
-
-verificazione
-successiva fr.
-
 12.4
 
 Taratori
@@ -1749,14 +1687,20 @@ Impianti audiometrici
 
 539.—
 
+17
+
+941.298.1
+
 12.9
+
+13
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Parte dell’emolumento da devolvere al METAS:
 Parte per il controllo annuale, per laboratorio
 di verificazione e per anno
 Parte per ogni strumento verificato
-
-13
 
 fr. 1500.—
 7,5 % dell’emolumento
@@ -1832,20 +1776,10 @@ Gli emolumenti di verificazione sono stabiliti come segue:
 
 14.1
 
+18
+
 Prova generale
 Controllo dell’ermeticità
-
-per ogni prova
-effettuata fr.
-
-42.—
-9.—
-17
-
-941.298.1
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
-
 Termometro per i gas di scarico
 Termometro per l’aria di combustione
 Volume campione per la determinazione dell’indice di
@@ -1855,12 +1789,12 @@ CO
 NO
 CO/H2
 NO2
-14.2
 
-18
+per ogni prova
+effettuata fr.
 
-Parte da devolvere al METAS
-
+42.—
+9.—
 28.—
 23.—
 23.—
@@ -1870,5 +1804,21 @@ Parte da devolvere al METAS
 19.—
 19.—
 
+O sugli emolumenti di verificazione
+
+14.2
+
+Parte da devolvere al METAS
+
+941.298.1
+
 10 % dell’emolumento
 di verificazione
+
+19
+
+941.298.1
+
+20
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi

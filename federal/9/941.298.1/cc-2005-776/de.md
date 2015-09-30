@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/776"
 title: "Verordnung vom 23. November 2005 über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV)"
 short: "EichGebV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20130101-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,12 @@ format: "pdf"
 Verordnung
 über die Eich- und Kontrollgebühren im Messwesen
 (Eichgebührenverordnung, EichGebV1)
-vom 23. November 2005 (Stand am 1. Januar 2013)
+vom 23. November 2005 (Stand am 1. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 des Messgesetzes vom 17. Juni 20112 (MessG),3
 verordnet:
+
 Art. 14
 
 Gegenstand
@@ -57,7 +58,7 @@ für Kontrollen im Rahmen der Prüfung der Messbeständigkeit von Messmitteln;
 
 c.7 für die nachträgliche Kontrolle nach Artikel 12 MessG bei Verstössen gegen
 die Vorschriften;
-d.8 für die Kontrollen nach den Artikeln 35 und 36 der Mengenangabeverordnung vom 5. September 20129 (MeAV) bei Verstössen gegen die Vorschriften.
+
 AS 2005 5655
 1
 Abkürzung eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011
@@ -74,10 +75,6 @@ SR 941.206
 SR 941.298.2
 7
 Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
-8
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
-9
-SR 941.204
 
 1
 
@@ -85,6 +82,7 @@ SR 941.204
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+d.8 für die Kontrollen nach den Artikeln 35 und 36 der Mengenangabeverordnung vom 5. September 2012 9 (MeAV) bei Verstössen gegen die Vorschriften.
 2 Gebühren haben zu entrichten:
 
 a.
@@ -132,28 +130,32 @@ ausserhalb der ortsüblichen Arbeitszeit durchgeführt werden, kann ein Überzei
 
 a.
 
+8
+9
+10
+11
+
+2
+
 25 Prozent der Gebühr für Arbeiten, die von 6 Uhr bis zum ortsüblichen Arbeitsbeginn und vom ortsüblichen Arbeitsschluss bis 20 Uhr ausgeführt werden;
 
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
+SR 941.204
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
+
+Eichgebührenverordnung
+
 b.
+
+941.298.1
 
 50 Prozent der Gebühr für Arbeiten, die an Werktagen zwischen 20 Uhr und
 6 Uhr sowie an Sonn- und allgemeinen Feiertagen ausgeführt werden.
 
 3 Er wird gesondert ausgewiesen.
 
-10
-11
-
-2
-
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
-Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
-
-Eichgebührenverordnung
-
 Art. 6
-
-941.298.1
 
 Auslagen
 
@@ -221,7 +223,13 @@ Kann eine Eichung, eine Kontrolle oder die Nachschau nicht erfolgreich durchgef�
 werden, weil das Messmittel oder die Fertigpackungen nicht den Vorschriften entsprechen oder weil andere von der gebührenpflichtigen Person zu verantwortende
 Gründe vorliegen, so können eine Gebühr nach Zeitaufwand, gegebenenfalls ein
 Überzeitzuschlag und Auslagen verrechnet werden.
+
+3
+
+941.298.1
 Art. 8
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Abgeltungen für die Kantone und das METAS12
 
@@ -229,18 +237,9 @@ Abgeltungen für die Kantone und das METAS12
 
 a.
 
-12
-
 5 Prozent an den Kanton für die Amortisation der vom METAS vorgeschriebenen Ausrüstung und weiterer für die Arbeit benötigter Mittel, insbesondere der EDV-Ausrüstung;
 
-Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
-
-3
-
-941.298.1
 b.
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 5 Prozent an das METAS13 als Abgeltung für die Leistungen, die dieses zu
 Gunsten der von den Eichämtern weiterverrechenbaren Tätigkeiten erbringt.
@@ -286,29 +285,27 @@ Verjährung
 
 Gebührenforderung bei der gebührenpflichtigen Person geltend gemacht wird.
 3 Mit der Unterbrechung beginnt die Verjährung von neuem.
+12
+13
+14
+
+4
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
+Ausdruck gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7243). Die Änd. wurde im ganzen Text vorgenommen.
+Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
+
+Eichgebührenverordnung
 
 Art. 13
+
+941.298.1
 
 Aufhebung bisherigen Rechts
 
 Die Eichgebühren-Verordnung vom 30. Oktober 198515 wird aufgehoben.
-
-13
-14
-15
-
-4
-
-Ausdruck gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 7243). Die Änd. wurde im ganzen Text vorgenommen.
-Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
-[AS 1985 1740, 1993 134, 1999 133, 2003 3531]
-
-Eichgebührenverordnung
-
 Art. 14
-
-941.298.1
 
 Übergangsbestimmung
 
@@ -319,6 +316,10 @@ Art. 15
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
+
+15
+
+[AS 1985 1740, 1993 134, 1999 133, 2003 3531]
 
 5
 
@@ -411,7 +412,6 @@ Inhaltskategorie in dm3
 über
 über
 über
-über
 16
 
 6
@@ -421,12 +421,10 @@ Inhaltskategorie in dm3
 200
 300
 400
-500
 
 10 Prozent
 15 Prozent
 
-bis
 bis
 bis
 bis
@@ -443,7 +441,6 @@ je Stück Fr.
 300
 400
 500
-600
 
 9.90
 13.––
@@ -451,45 +448,39 @@ je Stück Fr.
 21.60
 25.90
 30.10
-34.50
 
-Fassung gemäss Ziff. II der V vom 11. Sept. 2009 (AS 2009 4787). Bereinigt gemäss Ziff.
-I der V vom 4. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2191).
+Fassung gemäss Ziff. II der V vom 11. Sept. 2009 (AS 2009 4787). Bereinigt gemäss
+Ziff. I der V vom 4. Mai 2011 (AS 2011 2191) und vom 26. Aug. 2015, in Kraft seit
+1. Okt. 2015 (AS 2015 3111).
 
 941.298.1
 
 Eichgebührenverordnung
 
-über
-
-600 bis
-
-700
-
-38.80
-
-Inhaltskategorie in dm3
-
-je Stück Fr.
-
+über 500 bis 600
+über 600 bis 700
 über 700 bis 800
 über 800 bis 900
 über 900 bis 1000
 für jeden weiteren angefangenen oder ganzen Kubikmeter
-2.2.3
 
-3
-
+34.50
+38.80
 43.10
 47.40
 51.70
 40.50
+
+2.2.3
 
 Eichungen in Betrieben
 Für Eichungen in Betrieben (Brauereien, Mostereien usw.) mit zweckdienlichen Einrichtungen und bei Beanspruchung von Hilfskräften aus dem
 Betrieb werden die Gebühren nach den Ziffern 2.2.1 und 2.2.2, dem
 geringeren Aufwand des Eichmeisters oder der Eichmeisterin entsprechend,
 bis zu 50 Prozent reduziert.
+
+3
+
 Messanlagen für Flüssigkeiten
 Die Eichgebühren betragen für:
 
@@ -542,8 +533,7 @@ mit Temperaturfühler
 je geprüftes Produkt
 Fr. 19.80
 3.2.3.2 Messanlagen für andere Flüssigkeiten (ohne Milch)
-3.2.4
-Milchmessanlagen
+3.2.4 Milchmessanlagen
 
 nach Zeitaufwand
 
@@ -885,34 +875,25 @@ Die Eichgebühren betragen für:
 7.1
 7.1.1
 
+7.1.2
+
 Zähler
 Gaszähler mit verformbaren Trennwänden
 Nenndurchfluss in m3/h
 
-bis
-über 6 bis
-über 10 bis
-über 16 bis
-über 25 bis
-über 40 bis
-über 65 bis
-über 100 bis
-über 160 bis
-über 250 bis
-7.1.2
-
-6
-10
-16
-25
-40
-65
-100
-160
-250
-400
-
 je Stück Fr.
+
+bis
+6
+über 6 bis 10
+über 10 bis 16
+über 16 bis 25
+über 25 bis 40
+über 40 bis 65
+über 65 bis 100
+über 100 bis 160
+über 160 bis 250
+über 250 bis 400
 
 20.—
 25.30
@@ -930,16 +911,13 @@ Nenndurchfluss in m3/h
 
 je Stück Fr.
 
-bis
-100
+bis 100
 466.40
 über
-100 bis
-250
+100 bis 250
 492.80
 über
-250 bis
-400
+250 bis 400
 558.80
 über
 400 bis 1000
@@ -991,384 +969,383 @@ Eichgebührenverordnung
 
 8
 
-Messgeräte für elektrische Energie und Leistung
-Die Höhe der durch die Eichstellen erhobenen Gebühr für die Erst- oder
-Nacheichung hängt von der Anzahl der zu prüfenden Funktionen ab und setzt
-sich aus Grundgebühr, Zuschlägen und Abzügen zusammen.
+Messmittel für elektrische Energie und Leistung
 
 8.1
 
-Zähler
+Eichung von Elektrizitätszählern
+Die Höhe der durch die Eichstellen erhobenen Gebühr für die Eichung hängt
+von der Anzahl der zu prüfenden Funktionen ab und setzt sich aus Grundgebühr und Zuschlägen zusammen. Werden Zuschläge nach Zeitaufwand
+berechnet, so melden die Eichstellen die so berechneten Zuschläge mit einer
+Kurzbeschreibung der durchgeführten Eichung dem METAS.
 
 8.1.1
 
-Grundgebühr für alle Zählerarten
+Grundgebühr
 
 8.1.2
 
-Zuschläge für alle Zählerarten
-Folgende Zuschläge in Prozent der Grundgebühr nach Ziffer 8.1.1 sind zu
-kumulieren und gesamthaft der Grundgebühr zuzuschlagen:
+Zuschläge
 
-je Stück Fr. 45.10
+Fr. 31.60
 
-Zuschlag in % bei n Messsystemen
-n=1
-n=2
-n=3
+Folgende Zuschläge, ausgedrückt in Prozent der Grundgebühr nach Ziffer
+8.1.1 oder berechnet nach Zeitaufwand, sind zu kumulieren und gesamthaft
+der Grundgebühr zuzuschlagen:
+Zuschlag
 
-8.1.2.1 Für Wirkenergiezähler A±
-Doppel- und Mehrfachtarife (ohne
-Vorwertregister), je zusätzlicher Tarif
-8.1.2.2 Für Blindenergiezähler R±
-Doppel- und Mehrfachtarife, (ohne
-Vorwertregister), je zusätzlicher Tarif
-8.1.2.3 Für Mehrfunktionale Energiezähler (A±, R±, Qn)
-je weitere Energieart (Wirk- oder Blindenergie)
-bzw. Energierichtung
-Doppel- und Mehrfachtarife, (ohne
-Vorwertregister), je zusätzlicher Tarif
-8.1.2.4 Für alle Zählerarten
-Maximumzählwerk bis 15 Min. Registrierperiode
-je zusätzliche 15 Minuten Registrierperiode
-Messwandlerzähler
-Präzisionszähler (1 % oder besser)
-Maximalstrom über 80 A
-
-0
-
-30
-
-50
-
-20
-20
-
-20
-50
-
-20
-70
-
-20
-0
-
-20
-30
-
-20
-50
-
-60
-
-60
-
-60
-
-20
-
-20
-
-20
-
-100
-20
-30
-50
-20
-
-100
-20
-40
-60
-20
-
-100
-20
-50
-70
-20
-
+8.1.2.1 Zweiphasenzähler
+8.1.2.2 Dreiphasenzähler
+8.1.2.3 Erste Energieart (Wirk- oder Blindenergie),
+erste Energierichtung oder erster Quadrant
+8.1.2.4 Je weitere Energieart (Wirk- oder Blindenergie),
+weitere Energierichtung oder weiterer Quadrant
+8.1.2.5 Gleichzeitig prüfbare Lastgänge mit Messperioden
+von höchstens 15 Minuten Länge
+8.1.2.6 Gleichzeitig prüfbare Lastgänge mit Messperioden von
+mehr als 15 Minuten Länge, je zusätzliche 15 Minuten
+8.1.2.7 Je Leistungsart (Wirk- oder Blindleistung),
+Leistungsrichtung oder Quadrant
+8.1.2.8 Je zusätzlicher Tarif
+8.1.2.9 Genauigkeitsklasse B
+8.1.2.10 Genauigkeitsklasse C
+8.1.2.11 Maximalstrom über 80 A
+8.1.2.12 Bei überdurchschnittlich langen Messungen
 8.1.3
 
-Abzug für elektronische Zähler und Zähler, bei denen die Justierung aus
-konstruktiven Gründen entfällt:
-30 % der Grundgebühr nach Ziffer 8.1.1
+40
+70
+0
+85
+140
+30
+85
+30
+90
+120
+30
+nach Zeitaufwand
 
-8.1.4
+Berechnung der Gesamtgebühr für einen Auftrag
+Als Auftrag gilt die Eichung von Zählern gleicher Bauart, die an ein und
+demselben Ort und in engem zeitlichem Zusammenhang für denselben
+Auftraggeber erfolgt. Die Gesamtgebühr für einen Auftrag setzt sich zusammen aus der Sockelgebühr und der pro geeichten Zähler erhobenen
+Stückgebühr. Die Sockelgebühr und die Stückgebühr werden in Prozent der
+kumulierten Gebühr nach den Ziffern 8.1.1 und 8.1.2 ausgedrückt.
+Anzahl Zähler pro Auftrag
 
-Berechnung der totalen Gebühr für einen Auftrag
-Die totale Gebühr für alle Zähler gleicher Bauart und gleicher Nenndaten des
-gleichen Auftrags setzt sich zusammen aus der Sockelgebühr plus dem
-Produkt aus Stückzahl mal Stückgebühr.
-Bei der Prüfung
-von total
+1
+3
+11
 
-1 bis 2 Stück
-3 bis 10 Stück
-11 bis 20 Stück
-21 bis 40 Stück
-über 40 Stück
+bis
+bis
+bis
 
-Sockelgebühr in % der kumulierten
-Gebühr nach den Ziffern 8.1.1–8.1.3
+2
+10
+20
 
-Stückgebühr in % der kumulierten
-Gebühr nach den Ziffern 8.1.1–8.1.3
+Sockelgebühr
 
-60 %
-200 %
-300 %
-500 %
-700 %
+Stückgebühr
 
-140 %
-80 %
-70 %
-60 %
-55 %
+60
+200
+300
 
+140
+80
+70
 11
 
 941.298.1
+21
+8.2
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-8.2
+bis 40
+über 40
 
-Wandler
+500
+700
+
+60
+55
+
+Eichung von induktiven Messwandlern mit unteilbarem Kern
+Die Höhe der durch die Eichstellen erhobenen Gebühr für die Eichung hängt
+von der Anzahl der zu prüfenden Funktionen ab und setzt sich aus Grundgebühr und Zuschlägen zusammen. Werden Zuschläge nach Zeitaufwand
+berechnet, so melden die Eichstellen die so berechneten Zuschläge mit einer
+Kurzbeschreibung der durchgeführten Eichung dem METAS.
 
 8.2.1
 
-Grundgebühr für alle Wandlerarten
+Grundgebühr
 
 8.2.2
 
-Zuschläge für Wandler
-Für Wandler mit einer Nennfrequenz von 50 Hz und genormten Sekundärspannungen und Sekundärströmen gelten die nachstehenden Zuschläge in
-Prozent der Grundgebühr. Die Zuschläge sind zu kumulieren und gesamthaft
-der Grundgebühr zuzuschlagen.
+Zuschläge
 
-8.2.2.1 Isolationsprüfung (alle Wandler)
-Maximale Betriebsspannung
+Fr. 89.10
 
-über
-über
-über
-über
+Folgende Zuschläge, ausgedrückt in Prozent der Grundgebühr nach
+Ziffer 8.2.1 oder berechnet nach Zeitaufwand, sind zu kumulieren und
+gesamthaft der Grundgebühr zuzuschlagen:
+8.2.2.1 Isolationsprüfung
+Höchste Spannung für Betriebsmittel
+
 über
 über
 
 bis
 1,2 kV bis
 36 kV bis
-72,5 kV bis
-170 kV bis
-300 kV bis
-420 kV
-
-je Stück Fr. 89.10
 
 mit Prüfeinrichtungen
 der Eichstelle
 
-mit Prüfeinrichtungen
-des Kunden
+mit Prüfeinrichtungen des
+Kunden
 
-35 %
-100 %
-200 %
-350 %
-700 %
-900 %
+35
+100
+200
 
-20 %
-35 %
-90 %
-210 %
-450 %
-700 %
-nach Zeitaufwand
+20
+35
+90
 
 1,2 kV
 36 kV
-72,5 kV
-170 kV
-300 kV
-420 kV
+52 kV
 
 8.2.2.2 Übersetzungsmessung
-Strom und Spannungswandler,
-für die erste Messwicklung
+Höchste Spannung für Betriebsmittel
 
-Maximale Betriebsspannung
+0
+60
+180
 
-über
-über
-über
-über
+20
+30
+55
+
+für den ersten Kern
+
+für jeden weiteren
+Kern zusätzlich
+
+0
+70
+250
+
+20
+35
+70
+
+8.2.2.4 Von den konventionellen Normwerten abweichende
+sekundäre Nenngrössen
+
+nach Zeitaufwand
+
 über
 über
 
 bis
 1,2 kV bis
 36 kV bis
-72,5 kV bis
-170 kV bis
-300 kV bis
-420 kV
+
+Strom- und Spannungswandler,nur Spannungswandler, für jede
+für die erste Messwicklung
+weitere Messwicklung
+zusätzlich
 
 1,2 kV
 36 kV
-72,5 kV
-170 kV
-300 kV
-420 kV
+52 kV
 
-0%
-60 %
-180 %
-320 %
-500 %
-670 %
+8.2.2.3 Zusätzlich für Stromwandler
+Bemessungs-Primärstromstärke
 
-Zusätzlich für Stromwandler
-Nennstrom
+über
+über
 
-für den ersten Kern
-
-bis 800 A
-über 800 A bis 2000 A
-über 2000 A bis 5000 A
-über 5000 A
 8.2.3
 
-20 %
-30 %
-55 %
-85 %
-120 %
-155 %
-nach Zeitaufwand
-für jeden weiteren
-Kern zusätzlich
+bis
+800 A bis
+2000 A bis
 
-20 %
-35 %
-70 %
-nach Zeitaufwand
+800 A
+2000 A
+5000 A
 
-Berechnung der totalen Gebühr für einen Auftrag
-Die totale Gebühr für alle Wandler gleicher Bauart und gleicher Nenndaten
-des gleichen Auftrags setzt sich zusammen aus der Sockelgebühr plus dem
-Produkt aus Stückzahl mal Stückgebühr.
-Bei der Prüfung von
-total
+Berechnung der Gesamtgebühr für einen Auftrag
+Als Auftrag gilt die Eichung von Wandlern gleicher Bauart, die an ein und
+demselben Ort und in engem zeitlichem Zusammenhang für denselben
+Auftraggeber erfolgt. Die Gesamtgebühr für einen Auftrag setzt sich zusammen aus der Sockelgebühr und der pro geeichten Wandler erhobenen
+Stückgebühr. Die Sockelgebühr und die Stückgebühr werden in Prozent der
+kumulierten Gebühr nach den Ziffern 8.2.1 und 8.2.2 ausgedrückt.
+Anzahl Wandler pro Auftrag
 
-1 bis 3 Stück
-4 bis 9 Stück
-10 bis 18 Stück
-über 18 Stück
-
+1
 12
 
-0%
-70 %
-250 %
+bis
 
-nur Spannungswandler,
-für jede weitere Messwicklung zusätzlich
+3
 
-Sockelgebühr in % der kumulierten
-Stückgebühr in % der kumulierten
-Gebühr nach den Ziffern 8.2.1–8.2.2.2. Gebühr nach den Ziffern 8.2.1–8.2.2.2
+Sockelgebühr
 
-0%
-50 %
-200 %
-550 %
+Stückgebühr
 
-100 %
-85 %
-70 %
-50 %
+0
+
+100
 
 941.298.1
 
 Eichgebührenverordnung
 
+4
+10
 8.3
 
-Statistisches Prüfverfahren für Zähler
+bis 9
+bis 18
+über 18
 
-8.3.1
+50
+200
+550
 
-Grundsatz
-Für die administrative Betreuung und für die Messung der Stichproben hat
-der Auftraggeber der Eichstelle eine Gebühr zu entrichten. Diese Gebühr
-wird jedes Mal fällig, wenn das entsprechende Los einer Stichprobenprüfung
-unterzogen wird und ist unabhängig vom Resultat der Prüfung.
-Die Höhe der Gebühr richtet sich nach der Anzahl Zähler eines Auftraggebers in einem Los. Sie setzt sich zusammen aus der entsprechenden
-Sockelgebühr plus dem Produkt aus Stückzahl mal Stückgebühr nach
-untenstehender Tabelle.
+85
+70
+50
 
-8.3.2
-
-Gebühr pro Auftraggeber und Los
-Anzahl Zähler pro
-Auftraggeber im Los
-
-Sockelgebühr in % der
-Grundgebühr nach Ziffer 8.1.1.
-
-Gebühr pro Stück in % der
-Grundgebühr nach Ziffer 8.1.1
-
-1 bis 20
-21 bis 100
-101 bis 1000
-über 1000
-
-50 %
-150 %
-750 %
-6700 %
-
-25 %
-20 %
-14 %
-8%
+Eichung von anderen Messwandlern
+Die Gebühr für die Eichung von anderen Wandlern als jenen nach Ziffer 8.2
+wird nach Zeitaufwand erhoben.
 
 8.4
 
-Gebührenanteile für das METAS
+Statistisches Prüfverfahren für Elektrizitätszähler
 
 8.4.1
 
-Gebührenanteile für Zähler
-anlässlich jeder Eichung
-
-pro Stück 12 % der Grundgebühr
-nach Ziffer 8.1.1
+Prüfung der Stichproben eines Loses
+Für die Gebühr für die Prüfung der Stichproben eines Loses gelten die
+Ansätze nach Ziffer 8.1. Enthält ein Los Zähler verschiedener Verwenderinnen, so wird die Gebühr für die Prüfung der Stichproben entsprechend
+dem jeweiligen Anteil am Los auf die Verwenderinnen aufgeteilt.
 
 8.4.2
 
-Gebührenanteile für Wandler
+Administrative Betreuung
+Die Gebühr für die administrative Betreuung setzt sich pro Verwenderin aus
+einer Grundgebühr und Zuschlägen zusammen. Sie wird jedes Mal fällig,
+wenn eine Stichprobe des Loses geprüft wird, und ist unabhängig vom
+Resultat der Prüfung.
+
+8.4.2.1 Grundgebühr für die administrative Betreuung
+
+Fr. 32.00
+
+Werden vom METAS andere, statistisch mindestens
+gleichwertige Verfahren angeordnet oder bewilligt, so
+kann es im Einzelfall eine tiefere Grundgebühr festlegen.
+8.4.2.2 Zuschläge
+Folgende Zuschläge, ausgedrückt in Prozent der Grundgebühr nach
+Ziffer 8.4.1, sind zu kumulieren und gesamthaft der Grundgebühr zuzuschlagen:
+8.4.2.2. Erste Energieart (Wirk- oder Blindenergie) oder erste
+1
+Energierichtung
+0
+8.4.2.2. Je weitere Energieart (Wirk- oder Blindenergie),
+2
+weitere Energierichtung oder weiterer Quadrant
+60
+8.4.2.2. Lastgang
+60
+3
+8.4.2.2. Je Leistungsart (Wirk- oder Blindleistung),
+4
+Leistungsrichtung oder Quadrant
+60
+8.4.2.3 Berechnung der Gesamtgebühr pro Verwenderin und Los
+Die Gesamtgebühr pro Verwenderin und Los setzt sich aus der Sockelgebühr
+und der pro Zähler der Verwenderin im Los erhobenen Stückgebühr zusammen. Die Sockelgebühr und die Stückgebühr werden in Prozent der
+kumulierten Gebühr nach den Ziffern 8.4.2.1 und 8.4.2.2 ausgedrückt.
+Anzahl Zähler einer Verwenderin im Los
+
+1
+7
+
+bis
+bis
+
+6
+72
+
+Sockelgebühr
+
+Stückgebühr
+
+600
+0
+
+0
+100
+13
+
+941.298.1
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+über 72
+
+6500
+
+10
+
+8.5
+
+Gebührenanteile für das METAS
+
+8.5.1
+
+Für Elektrizitätszähler anlässlich jeder Eichung
+
+pro Stück: 17 %
+der Grundgebühr
+nach Ziffer 8.1.1
+
+8.5.2
+
+Für induktive Messwandler mit unteilbarem Kern
 anlässlich jeder Eichung
 
-pro Stück 17 % der Grundgebühr
+pro Stück: 17 %
+der Grundgebühr
 nach Ziffer 8.2.1
 
-8.4.3
+8.5.3
 
-Gebührenanteile für Zähler im statistischen Prüfverfahren
-Bei jeder Stichprobenprüfung eines Loses ist für jeden im Los enthaltenen
-Zähler, unabhängig vom Resultat der Prüfung, ein Anteil von 4 Prozent der
-Grundgebühr nach Ziffer 8.1.1 zu entrichten.
-Solange Zähler dem statistischen Prüfverfahren unterstellt bleiben, sind für
-die Nacheichung dieser Zähler keine weiteren Anteile an das METAS
-abzuliefern.
+Für andere Messwandler als jene nach Ziffer 8.5.2
+anlässlich jeder Eichung
 
+pro Stück: 17 %
+der nach Zeitaufwand berechneten
+Gebühr (Ziff. 8.3)
+
+8.5.4
+
+Für Elektrizitätszähler im statistischen Prüfverfahren
+
+8.5.4.1 Prüfung der Stichproben eines Loses: Gebührenanteil nach Ziffer 8.5.1
+8.5.4.2 Administrative Betreuung, unabhängig vom Resultat der Prüfung:
+5,5 % der kumulierten Gebühr nach den Ziffern 8.4.2.1 und 8.4.2.2
 9
 
 Messgeräte für thermische Energie
@@ -1398,12 +1375,6 @@ demselben Auftrag, gleichem Anschluss und gleicher Einbaulage
 ab 20 Stück
 26 %
 je Stück Fr.
-
-13
-
-941.298.1
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 9.2
 
@@ -1444,6 +1415,14 @@ Der Mengenrabatt richtet sich nach Ziffer 9.1.
 
 Wärmezähler für überhitzten Dampf
 
+14
+
+nach Zeitaufwand
+
+941.298.1
+
+Eichgebührenverordnung
+
 9.7
 
 Gebührenanteile der Messgeräte nach Ziffer 9 für
@@ -1453,7 +1432,14 @@ das METAS
 
 Strahlenschutzmessgeräte
 
+15 % der Eichgebühr
+
+Die Eichgebühren betragen für:
 10.1
+
+10.2
+
+10.3
 
 Messgeräte zur Überprüfung
 röntgendiagnostischer Einrichtungen
@@ -1468,18 +1454,6 @@ Expositionszeitmesser
 Sensitometer
 Densitometer
 Photometer, Luxmeter
-
-nach Zeitaufwand
-15 % der Eichgebühr
-
-Die Eichgebühren betragen für:
-
-10.2
-
-10.3
-
-14
-
 Strahlenschutzmessgeräte für externe Strahlung
 Geräte mit bis zu 10 Messpunkten
 Prüfungen komplexer Einrichtungen wie Geräten
@@ -1512,10 +1486,6 @@ je Stück Fr.
 165.—
 330.—
 
-941.298.1
-
-Eichgebührenverordnung
-
 10.4
 
 Elektronische Radongasmessgeräte
@@ -1530,28 +1500,45 @@ nach Zeitaufwand
 Aktivitätsmessgeräte
 (Prinzip Schachtionisationskammer)
 
-10.5.1 Eichung für Gamma-Strahler, Kontrollmessungen
+10.5.1
+
+Eichung für Gamma-Strahler, Kontrollmessungen
 in bis zu fünf Nuklideinstellungen
 
 1177.—
 
-10.5.2 Eichung für Gamma- und Beta-Strahler, Kontrollmessungen in bis zu fünf Nuklideinstellungen
+10.5.2
+
+Eichung für Gamma- und Beta-Strahler, Kontrollmessungen in bis zu fünf Nuklideinstellungen
 
 1342.—
 
-10.5.3 Kontrollmessung pro weitere Nuklideinstellung
+10.5.3
+
+Kontrollmessung pro weitere Nuklideinstellung
 
 22.—
 
-10.5.4 Vergleichsmessung Typ A mit Tc-99m
+10.5.4
+
+Vergleichsmessung Typ A mit Tc-99m
 
 495.—
+15
 
-10.5.5 Vergleichsmessung Typ A mit I-131
+941.298.1
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+10.5.5
+
+Vergleichsmessung Typ A mit I-131
 
 660.—
 
-10.5.6 Vergleichsmessung Typ B
+10.5.6
+
+Vergleichsmessung Typ B
 
 330.—
 
@@ -1559,11 +1546,15 @@ in bis zu fünf Nuklideinstellungen
 
 Gebührenanteile für das METAS
 
-10.6.1 Messgeräte nach den Ziffern 10.1 – 10.5.2
+10.6.1
+
+Messgeräte nach den Ziffern 10.1 – 10.5.2
 
 10 % der Eichgebühr
 
-10.6.2 Messgeräte nach den Ziffern 10.5.4 – 10.5.6
+10.6.2
+
+Messgeräte nach den Ziffern 10.5.4 – 10.5.6
 
 15 % der Eichgebühr
 
@@ -1584,11 +1575,12 @@ Gebührenanteil für das METAS
 12
 
 Akustische Messgeräte
-Die Eichgebühren je Gerät betragen für:
 
 je geeichtes Gerät
 
 Fr. 110.—
+
+Die Eichgebühren je Gerät betragen für:
 
 Ersteichung Fr.
 
@@ -1665,12 +1657,6 @@ Audiometrische Anlagen
 
 539.—
 
-15
-
-941.298.1
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
 12.9
 
 Gebührenanteile für das METAS
@@ -1718,7 +1704,13 @@ für jeden weiteren Fahrstreifen am gleichen Standort
 660.—
 385.—
 
+16
+
+Eichgebührenverordnung
+
 13.6
+
+941.298.1
 
 Prüfmittel für die Kalibrierung von Erfassungsgeräten für die
 Ermittlung der leistungsabhängigen Schwerverkehrsabgabe (LSVA)
@@ -1731,16 +1723,25 @@ erweiterte Prüfsysteme
 
 Gebührenanteile für das METAS
 
-13.7.1 Messgeräte nach den Ziffern 13.1 – 13.5
+13.7.1
+
+Messgeräte nach den Ziffern 13.1 – 13.5
 Anteil für die jährliche Kontrolle pro Eichstelle und Jahr
 Fr. 1500.—
 Anteil für jedes geeichte Gerät
 7,5 % der Eichgebühr
-13.7.2 Prüfmittel nach Ziffer 13.6
+
+13.7.2
+
+Prüfmittel nach Ziffer 13.6
 Anteil für jedes geeichte Gerät
+
 14
 
+10 % der Eichgebühr
+
 Abgasmessmittel für Feuerungsanlagen
+Die Eichgebühren betragen für:
 
 14.1
 
@@ -1759,12 +1760,6 @@ NO2
 
 Gebührenanteile für das METAS
 
-Die Eichgebühren betragen für:
-
-16
-
-10 % der Eichgebühr
-
 je Prüfung Fr.
 
 42.—
@@ -1778,3 +1773,11 @@ je Prüfung Fr.
 19.—
 19.—
 10 % der Eichgebühr
+
+17
+
+941.298.1
+
+18
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
