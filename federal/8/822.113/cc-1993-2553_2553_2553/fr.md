@@ -5,696 +5,372 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553"
 title: "Ordonnance 3 du 18 août 1993 relative à la loi sur le travail (OLT 3) (Protection de la santé)"
 short: "OLT 3"
 lang: "fr"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20100501-fr-pdf-a.pdf"
-format: "pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20151001/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20151001-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance 3
-relative à la loi sur le travail
-
 822.113
 
-(Hygiène, OLT 3)
-du 18 août 1993 (Etat le 1er mai 2010)
+Ordonnance 3 <br>relative à la loi sur le travail<br>(OLT 3)
+
+(Protection de la santé)[^1]
+
+du 18 août 1993 (État le 1<sup>er</sup> octobre 2015)
 
 Le Conseil fédéral suisse,
-vu les art. 6, al. 4, et 40 de la loi du 13 mars 19641 sur le travail (loi),
+
+vu les art. 6, al. 4, et 40 de la loi du 13 mars 1964[^2] sur le travail (loi),
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet et champ d’application
 
-Art. 1
+<sup>1</sup> La présente ordonnance détermine les mesures de protection de la santé[^3] qui doivent être prises dans toutes les entreprises soumises à la loi.
 
-Objet et champ d’application
+<sup>2</sup> Les mesures de prévention des accidents et des maladies professionnels visées à l’art. 82 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^4] ne tombent pas dans le champ d’application de la présente ordonnance.
 
-1 La présente ordonnance détermine les mesures d’hygiène qui doivent être prises
+###### Art. 2 Principe
 
-dans toutes les entreprises soumises à la loi.
-2 Les mesures de prévention des accidents et des maladies professionnels visées à
+<sup>1</sup>
 
-l’art. 82 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents2 ne tombent pas
-dans le champ d’application de la présente ordonnance.
-Art. 2
+L’employeur est tenu de donner toutes les directives et de prendre toutes les mesures nécessaires afin d’assurer et d’améliorer la protection de la santé physique et psychique. Il doit en particulier faire en sorte que:[^5]
 
-Principe
+- a. en matière d’ergonomie et de protection de la santé, les conditions de travail soient bonnes;
+- b.[^6] la santé ne subisse pas d’atteintes dues à des influences physiques, chimiques ou biologiques;
+- c. des efforts excessifs ou trop répétitifs soient évités;
+- d. le travail soit organisé d’une façon appropriée.
 
-1 L’employeur est tenu de prendre toutes les mesures nécessaires afin d’assurer et
+<sup>2</sup> Les mesures de la protection de la santé que les autorités exigent de l’employeur doivent être proportionnelles au regard des répercussions qu’elles ont sur la conception du bâtiment et sur l’organisation de l’entreprise.
 
-d’améliorer la protection de la santé et de garantir la santé physique et psychique des
-travailleurs. Il doit en particulier faire en sorte que:
-a.
+###### Art. 3 Obligations particulières de l’employeur
 
-en matière d’ergonomie et d’hygiène, les conditions de travail soient bonnes;
+<sup>1</sup> L’employeur doit veiller à ce que l’efficacité des mesures de la protection de la santé ne soit pas compromise. Il contrôlera ces dernières à intervalles appropriés.
 
-b.
+<sup>2</sup> L’employeur doit adapter les mesures de la protection de la santé aux nouvelles conditions de travail en cas de modification de constructions, de parties de bâtiments, d’équipements de travail (machines, appareils, outils et installations utilisés au travail) ou de procédés de travail, ou en cas d’utilisation de nouvelles matières dans l’entreprise.[^7]
 
-la santé ne subisse pas d’atteintes dues à des influences physiques, chimiques ou biologiques;
+<sup>3</sup> Lorsque des éléments font apparaître que l’activité exercée par un travailleur porte atteinte à sa santé, une enquête relevant de la médecine du travail doit être menée.[^8]
 
-c.
+###### Art. 4[^9] Rapport d’expertise technique
 
-des efforts excessifs ou trop répétitifs soient évités;
+Les autorités peuvent demander à l’employeur de présenter un rapport d’expertise technique lorsqu’il existe des doutes que les exigences en matière de protection de la santé soient respectées.
 
-d.
+###### Art. 5 Information et instruction des travailleurs
 
-le travail soit organisé d’une façon appropriée.
+<sup>1</sup> L’employeur veille à ce que tous les travailleurs occupés dans son entreprise, y compris ceux provenant d’une entreprise tierce, soient informés de manière suffisante et appropriée des risques physiques et psychiques potentiels auxquels ils sont exposés dans l’exercice de leur activité et instruits des mesures de protection de la santé. Cette information et cette instruction doivent être dispensées lors de l’entrée en service ainsi qu’à chaque modification importante des conditions de travail; elles doivent être répétées si nécessaire.[^10]
 
-2 Les mesures d’hygiène que les autorités exigent de l’employeur doivent être pro-
+<sup>2</sup> L’employeur veille à ce que les travailleurs observent les mesures de protection de la santé.[^11]
 
-portionnelles au regard des répercussions qu’elles ont sur la conception du bâtiment
-et sur l’organisation de l’entreprise.
-Art. 3
+<sup>3</sup> L’information et l’instruction doivent se dérouler pendant les heures de travail et ne peuvent être mises à la charge des travailleurs.
 
-Obligations particulières de l’employeur
+###### Art. 6[^12] Consultation des travailleurs
 
-1 L’employeur doit veiller à ce que l’efficacité des mesures d’hygiène ne soit pas
+<sup>1</sup> Les travailleurs, ou leurs représentants au sein de l’entreprise, doivent être consultés suffisamment tôt et de manière globale sur toutes les questions concernant la protection de la santé.
 
-compromise. Il contrôlera ces dernières à intervalles appropriés.
+<sup>2</sup> Ils ont le droit de faire des propositions avant que l’employeur ne prenne une décision. L’employeur doit justifier sa décision lorsqu’il ne tient pas compte ou ne tient compte qu’en partie des objections et propositions des travailleurs ou de leurs représentants dans l’entreprise.
 
-RO 1993 2553
-1
-RS 822.11
-2
-RS 832.20
+<sup>3</sup> Les travailleurs, ou leurs représentants au sein de l’entreprise, doivent être associés d’une manière appropriée aux investigations et aux visites faites par les autorités. L’employeur doit les informer des exigences formulées par ces dernières.
 
-1
+###### Art. 7 Compétences en matière de protection de la santé
 
-822.113
+<sup>1</sup> L’employeur règle les compétences en matière de protection de la santé dans son entreprise. Il confie, si nécessaire, des tâches spécifiques en matière de protection de la santé à des travailleurs capables. Ces travailleurs ne doivent pas subir de préjudices dus aux activités concernées.
 
-Protection des travailleurs
+<sup>2</sup> Lorsque l’employeur confie à un travailleur certaines tâches en matière de protection de la santé, il doit le former de manière appropriée, assurer son perfectionnement, lui attribuer des compétences précises et lui donner des instructions claires. Le temps nécessaire à la formation et au perfectionnement est en principe considéré comme temps de travail.
 
-2 L’employeur doit adapter les mesures aux nouvelles conditions de travail en cas de
+<sup>2bis</sup> Le fait de confier de telles tâches à un travailleur ne libère pas l’employeur de ses obligations d’assurer la protection de la santé.[^13]
 
-modification de constructions, de parties de bâtiments, d’installations et d’appareils
-techniques ou de procédés de travail, ou en cas d’utilisation de nouveaux produits
-dans l’entreprise.
-3 Lorsque des éléments font apparaître que l’activité exercée par un travailleur porte
+<sup>3</sup> Lorsque des spécialistes de la sécurité au travail au sens des prescriptions d’exécution de l’art. 83, al. 2, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^14] interviennent, ils doivent également veiller au respect des prescriptions de protection de la santé dans le cadre de leur activité.
 
-atteinte à sa santé, une enquête relevant de la médecine du travail doit être menée.
-Art. 4
+<sup>4</sup> …[^15]
 
-Expertise technique
+###### Art. 8 Coopération de plusieurs entreprises
 
-Les autorités peuvent demander à l’employeur de présenter un rapport d’expertise
-technique lorsqu’il existe de sérieux motifs de douter que les exigences en matière
-d’hygiène soient respectées.
-Art. 5
+<sup>1</sup> Lorsque des travailleurs de plusieurs entreprises sont occupés sur un même lieu de travail, leurs employeurs doivent convenir des arrangements propres à assurer le respect des prescriptions de la protection de la santé et ordonner les mesures nécessaires. Ils sont tenus de s’informer réciproquement et d’informer leurs travailleurs respectifs des risques et des mesures prises pour prévenir ces derniers.
 
-Information et instruction des travailleurs
+<sup>2</sup>
 
-1 L’employeur doit veiller à ce que tous les travailleurs occupés dans l’entreprise, y
+L’employeur doit expressément attirer l’attention d’un tiers sur les exigences de la protection de la santé au sein de l’entreprise lorsqu’il lui donne mandat, pour son entreprise:
 
-compris ceux provenant d’une entreprise tierce, soient informés et instruits de
-manière suffisante et adéquate des risques auxquels ils sont exposés dans l’exercice
-de leur activité, mais aussi des mesures d’hygiène à prendre pour les prévenir. Cette
-instruction doit être dispensée lors de l’entrée en service ainsi qu’à chaque modification des conditions de travail; elle doit être répétée si nécessaire.
-2 L’employeur doit veiller à ce que les travailleurs observent les mesures d’hygiène.
-3 L’information et l’instruction doivent se dérouler pendant les heures de travail et
+- a. de concevoir, de construire, de modifier ou d’entretenir des équipements de travail, des bâtiments et d’autres constructions;
+- b. de livrer des équipements de travail ou des matières dangereuses pour la santé;
+- c. de planifier ou de concevoir des procédés de travail.[^16]
 
-ne peuvent être mises à la charge des travailleurs.
-Art. 6
+###### Art. 9 Location de services
 
-Consultation des travailleurs
+Lorsque l’employeur occupe dans son entreprise des travailleurs dont il loue les services à un autre employeur, il a envers eux les mêmes obligations en matière de protection de la santé qu’envers ses propres travailleurs.
 
-1 Les travailleurs, ou leurs représentants au sein de l’entreprise, doivent être consul-
+###### Art. 10 Obligations des travailleurs
 
-tés suffisamment tôt et de manière globale sur toutes les questions concernant
-l’hygiène. Ils ont le droit de faire des propositions.
-2 A leur demande, les travailleurs, ou leurs représentants au sein de l’entreprise, doi-
+<sup>1</sup> Le travailleur est tenu de suivre les directives de l’employeur en matière de protection de la santé et d’observer les règles généralement reconnues. Il doit en particulier utiliser les équipements individuels de protection et s’abstenir de compromettre l’efficacité des moyens de protection.
 
-vent être associés d’une manière appropriée aux investigations et aux visites de
-l’entreprise faites par les autorités. L’employeur doit les informer des exigences
-formulées par ces dernières.
-Art. 7
+<sup>2</sup> Lorsqu’un travailleur constate des défauts qui compromettent la protection de la santé, il doit immédiatement les éliminer. S’il n’est pas en mesure de le faire ou s’il n’y est pas autorisé, il doit aviser l’employeur sans délai.[^17]
 
-Compétences en matière d’hygiène
+# Chapitre 2 Exigences particulières en matière de protection de la santé
 
-1 L’employeur règle les compétences en matière d’hygiène dans son entreprise. Il
+## Section 1 Bâtiments et locaux
 
-confie, si nécessaire, des tâches spécifiques en matière d’hygiène à des travailleurs
-capables. Ces travailleurs ne doivent pas subir de préjudices dus aux activités
-concernées.
-2 Lorsque l’employeur confie à un travailleur certaines tâches en matière d’hygiène,
+###### Art. 11 Mode de construction
 
-il doit le former de manière appropriée, assurer son perfectionnement, lui attribuer
-des compétences précises et lui donner des instructions claires. Le temps nécessaire
-à la formation et au perfectionnement est en principe considéré comme temps de
-travail.
-2
+<sup>1</sup> Les parois extérieures et la toiture doivent assurer une protection suffisante contre les intempéries. Au besoin, parois intérieures et sols seront isolés contre l’humidité et le froid.
 
-822.113
+<sup>2</sup> Les matériaux de construction à utiliser ne doivent pas être préjudiciables à la santé.
 
-Hygiène – OLT 3
+###### Art. 12 Volume d’air
 
-3 Lorsque des spécialistes de la sécurité au travail au sens des prescriptions d’exécu-
+<sup>1</sup> Tout travailleur occupé dans des locaux de travail doit y disposer d’un volume d’air minimum de 12 m<sup>3</sup>; ce volume d’air sera d’au moins 10 m<sup>3</sup> lorsque la ventilation artificielle est suffisante.
 
-tion de l’art. 83, al. 2, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents3
-interviennent, ils doivent également veiller au respect des prescriptions d’hygiène
-dans le cadre de leur activité.
-4 L’attribution de compétences dans l’entreprise ne décharge pas l’employeur de sa
+<sup>2</sup> Les autorités prescrivent un volume d’air supérieur lorsque l’hygiène l’exige.
 
-responsabilité en matière d’hygiène.
-Art. 8
+###### Art. 13 Plafonds et parois
 
-Coopération de plusieurs entreprises
+A l’intérieur des bâtiments, plafonds et parois doivent être construits de telle sorte qu’ils soient faciles à nettoyer et que la poussière et la saleté s’y déposent le moins possible.
 
-1 Lorsque des travailleurs de plusieurs entreprises sont occupés sur un même lieu de
+###### Art. 14 Sols
 
-travail, leurs employeurs doivent convenir des arrangements propres à assurer le respect des prescriptions d’hygiène et ordonner les mesures nécessaires. Ils sont tenus
-de s’informer réciproquement et d’informer leurs travailleurs respectifs des risques
-et des mesures prises pour prévenir ces derniers.
-2 L’employeur doit expressément attirer l’attention d’un tiers sur les exigences en
+<sup>1</sup> Les revêtements des sols doivent produire peu de poussière, être peu salissants et faciles à nettoyer. Si l’expérience montre que des liquides peuvent s’y répandre, leur écoulement rapide doit être assuré et des emplacements secs seront si possible aménagés pour les travailleurs.
 
-matière d’hygiène lorsqu’il lui donne mandat, pour son entreprise
-a.
+<sup>2</sup> Lorsque les conditions techniques de production le permettent, les revêtements des sols doivent être constitués de matériaux mauvais conducteurs de chaleur. Lorsque seuls certains postes de travail sont occupés en permanence, ce type de revêtement ne doit être installé qu’à ces endroits.
 
-de concevoir, de construire, de modifier ou de remettre en état des installations;
+<sup>3</sup> Le sol devra être isolé thermiquement lorsque la température régnant au-dessous du local de travail peut être sensiblement plus basse ou plus élevée que dans ce local.
 
-b.
+## Section 2 Eclairage, climat des locaux, bruits et vibrations
 
-de livrer des installations et des appareils techniques ou des matières dangereuses pour la santé;
+###### Art. 15 Eclairage
 
-c.
+<sup>1</sup> Les locaux, postes de travail et passages à l’intérieur et à l’extérieur des bâtiments doivent avoir un éclairage naturel ou artificiel suffisant, adapté à leur utilisation.[^18]
 
-de planifier ou de concevoir des procédés de travail.
+<sup>2</sup> Les locaux de travail doivent être éclairés naturellement et être dotés d’un éclairage artificiel garantissant des conditions de visibilité (uniformité, éblouissement, couleur de la lumière, spectre de couleurs) adaptées à la nature et aux exigences du travail.
 
-Art. 9
+<sup>3</sup> Les locaux sans éclairage naturel ne peuvent être utilisés comme locaux de travail que si des mesures de construction ou d’organisation particulières assurent, dans l’ensemble, le respect des exigences en matière de protection de la santé.
 
-Location de services
+###### Art. 16 Climat des locaux
 
-Lorsque l’employeur occupe dans son entreprise des travailleurs dont il loue les
-services à un autre employeur, il a envers eux les mêmes obligations en matière
-d’hygiène qu’envers ses propres travailleurs.
-Art. 10
+Tous les locaux doivent être suffisamment ventilés, naturellement ou artificiellement, en fonction de leur utilisation. La température des locaux, la vitesse et l’humidité relative de l’air doivent être calculées et réglées les unes par rapport aux autres de telle façon que le climat des locaux soit adapté à la nature du travail et ne soit pas préjudiciable à la santé.
 
-Obligations des travailleurs
+###### Art. 17 Ventilation
 
-1 Le travailleur est tenu de suivre les directives de l’employeur en matière d’hygiène
+<sup>1</sup> Dans les locaux ventilés naturellement, les fenêtres en façade et les jours zénithaux doivent être disposés de façon à permettre une légère ventilation permanente ainsi qu’un renouvellement rapide de l’air.
 
-et d’observer les règles généralement reconnues. Il doit en particulier utiliser les
-équipements individuels de protection et s’abstenir de compromettre l’efficacité des
-moyens de protection.
-2 Lorsqu’un travailleur constate des défauts qui compromettent l’hygiène, il doit les
+<sup>2</sup> Dans les locaux ventilés artificiellement, l’adduction et l’évacuation d’air doivent être réglées l’une par rapport à l’autre et adaptées à la nature du travail et au genre d’exploitation. Il importera d’éviter les courants d’air incommodants.
 
-supprimer. S’il n’est pas en mesure de le faire ou s’il n’y est pas autorisé, il doit
-signaler les défauts à l’employeur.
+<sup>3</sup> Lorsque la santé des travailleurs l’exige, les installations de ventilation doivent être munies d’un système d’alarme signalant toute panne.
 
-3
+<sup>4</sup> Tout dépôt ou toute souillure susceptible de provoquer une pollution de l’air doivent être éliminés.[^19]
 
-RS 832.20
+<sup>5</sup> Les canaux de ventilation doivent être munis d’ouvertures de contrôle et de nettoyage facilement accessibles ainsi que, au besoin, de raccords d’amenée et d’évacuation d’eau de rinçage.
 
-3
+###### Art. 18 Pollution de l’air
 
-822.113
+<sup>1</sup> Lorsque l’air contient des odeurs, des gaz, des vapeurs, des brouillards, des fumées, des poussières, des copeaux ou d’autres polluants analogues dans des proportions qui le rendent préjudiciable à la santé, il doit être aspiré efficacement le plus près possible de la source de pollution. Si nécessaire, cette source sera placée dans un local séparé.
 
-Protection des travailleurs
+<sup>2</sup> Si nécessaire, l’air évacué par aspiration sera remplacé par de l’air frais. Celui-ci devra être, au besoin, suffisamment réchauffé et humidifié.
 
-Chapitre 2
-Section 1
+<sup>3</sup> L’air évacué par aspiration ne peut être réintroduit dans les locaux que si cette opération n’est pas préjudiciable à la santé des travailleurs.
 
-Exigences particulières en matière d’hygiène
-Bâtiments et locaux
+###### Art. 19[^20]
 
-Art. 11
+###### Art. 20 Ensoleillement et rayonnement calorifique
 
-Mode de construction
+Les travailleurs doivent être protégés contre tout ensoleillement excessif et contre tout rayonnement calorifique excessif provoqué par des installations d’exploitation ou des procédés de travail.
 
-1 Les parois extérieures et la toiture doivent assurer une protection suffisante contre
+###### Art. 21 Travail dans des locaux non chauffés ou en plein air
 
-les intempéries. Au besoin, parois intérieures et sols seront isolés contre l’humidité
-et le froid.
-2 Les matériaux de construction à utiliser ne doivent pas être préjudiciables à la
+Lorsqu’un travail doit être effectué dans des locaux non chauffés, dans des bâtiments partiellement ouverts ou en plein air, les mesures indispensables pour la protection des travailleurs contre le froid et les intempéries doivent être prises. En particulier, il importe autant que possible de veiller à ce que chaque travailleur puisse se réchauffer à son poste de travail.
 
-santé.
-Art. 12
+###### Art. 22 Bruit et vibrations
 
-Volume d’air
+<sup>1</sup> Le bruit et les vibrations doivent être évités ou combattus.
 
-1 Tout travailleur occupé dans des locaux de travail doit y disposer d’un volume
+<sup>2</sup>
 
-d’air minimum de 12 m3; ce volume d’air sera d’au moins 10 m3 lorsque la ventilation artificielle est suffisante.
-2 Les autorités prescrivent un volume d’air supérieur lorsque l’hygiène l’exige.
+Pour la protection des travailleurs, il importe en particulier:
 
-Art. 13
+- a. de prendre des mesures en matière de construction des bâtiments;
+- b. de prendre des mesures concernant les installations d’exploitation;
+- c. de procéder à l’isolation acoustique ou à l’isolement des sources de bruit;
+- d. de prendre des mesures concernant l’organisation du travail.
 
-Plafonds et parois
+## Section 3 Postes de travail
 
-A l’intérieur des bâtiments, plafonds et parois doivent être construits de telle sorte
-qu’ils soient faciles à nettoyer et que la poussière et la saleté s’y déposent le moins
-possible.
-Art. 14
+###### Art. 23[^21] Exigences générales
 
-Sols
+Les postes de travail et les équipements doivent être conçus et aménagés conformément aux principes de l’ergonomie. L’employeur et les travailleurs veillent à ce qu’ils soient utilisés de manière appropriée.
 
-1 Les revêtements des sols doivent produire peu de poussière, être peu salissants et
+###### Art. 24 Exigences particulières
 
-faciles à nettoyer. Si l’expérience montre que des liquides peuvent s’y répandre, leur
-écoulement rapide doit être assuré et des emplacements secs seront si possible aménagés pour les travailleurs.
-2 Lorsque les conditions techniques de production le permettent, les revêtements des
+<sup>1</sup> L’espace libre autour des postes de travail doit être suffisant pour permettre aux travailleurs de se mouvoir librement durant leurs activités.
 
-sols doivent être constitués de matériaux mauvais conducteurs de chaleur. Lorsque
-seuls certains postes de travail sont occupés en permanence, ce type de revêtement
-ne doit être installé qu’à ces endroits.
-3 Le sol devra être isolé thermiquement lorsque la température régnant au-dessous
+<sup>2</sup> Les postes de travail permanents doivent être conçus de façon à permettre aux travailleurs d’adopter une position naturelle du corps. Les sièges doivent être confortables et adaptés au travail à effectuer ainsi qu’au travailleur. Au besoin, des accoudoirs et des repose-pieds seront installés.
 
-du local de travail peut être sensiblement plus basse ou plus élevée que dans ce
-local.
+<sup>3</sup> Les postes de travail doivent être aménagés de manière à permettre aux travailleurs de travailler, si possible, assis ou alternativement assis et debout. Les personnes devant travailler debout disposeront de sièges qu’elles pourront utiliser de temps à autre.
 
-Section 2
+<sup>4</sup> Les postes de travail doivent être aménagés de façon à ce que les installations d’exploitation ou les dépôts voisins ne soient pas préjudiciables à la santé des travailleurs; à cet effet, il conviendra de prendre des mesures appropriées telles que l’installation de parois de protection ou l’aménagement des postes de travail dans des locaux séparés.
 
-Eclairage, climat des locaux, bruits et vibrations
+<sup>5</sup> Les travailleurs doivent pouvoir bénéficier de la vue sur l’extérieur depuis leur poste de travail permanent. Dans les locaux sans fenêtres en façade, l’aménagement de postes de travail permanents n’est autorisé que si des mesures particulières de construction ou d’organisation garantissent que les exigences en matière de protection de la santé sont globalement respectées.
 
-Art. 15
+## Section 4 Charges
 
-Eclairage
+###### Art. 25[^22]
 
-1 Tous les locaux, postes de travail et passages à l’intérieur et à l’extérieur des bâti-
+<sup>1</sup> L’employeur prend les mesures d’organisation appropriées et met à disposition les équipements adéquats, notamment les dispositifs mécaniques, pour éviter que les travailleurs ne doivent déplacer des charges manuellement.
 
-ments doivent avoir un éclairage naturel ou artificiel suffisant, adapté à leur utilisation.
-4
+<sup>2</sup> Lorsque le déplacement de charges ne peut être effectué que manuellement, des moyens appropriés doivent être mis à disposition et utilisés pour le levage, le port et le déplacement des charges lourdes ou encombrantes en vue de permettre une manipulation qui soit sûre et qui préserve la santé.
 
-822.113
+<sup>3</sup> L’employeur doit informer les travailleurs des risques liés au déplacement de charges lourdes ou encombrantes et de la manière de lever, de porter et de déplacer correctement des charges.
 
-Hygiène – OLT 3
+<sup>4</sup> Il doit informer les travailleurs du poids des charges et de sa répartition.
 
-2 Les locaux de travail doivent être éclairés naturellement et être dotés d’un éclai-
+## Section 5 Surveillance des travailleurs
 
-rage artificiel garantissant des conditions de visibilité (uniformité, éblouissement,
-couleur de la lumière, spectre de couleurs) adaptées à la nature et aux exigences du
-travail.
-3 Les locaux sans éclairage naturel ne peuvent être utilisés comme locaux de travail
+###### Art. 26
 
-que si des mesures de construction ou d’organisation particulières assurent, dans
-l’ensemble, le respect des exigences en matière d’hygiène.
-Art. 16
+<sup>1</sup> Il est interdit d’utiliser des systèmes de surveillance ou de contrôle destinés à surveiller le comportement des travailleurs à leur poste de travail.
 
-Climat des locaux
+<sup>2</sup> Lorsque des systèmes de surveillance ou de contrôle sont nécessaires pour d’autres raisons, ils doivent notamment être conçus et disposés de façon à ne pas porter atteinte à la santé et à la liberté de mouvement des travailleurs.
 
-Tous les locaux doivent être suffisamment ventilés, naturellement ou artificiellement, en fonction de leur utilisation. La température des locaux, la vitesse et
-l’humidité relative de l’air doivent être calculées et réglées les unes par rapport aux
-autres de telle façon que le climat des locaux soit adapté à la nature du travail et ne
-soit pas préjudiciable à la santé.
-Art. 17
+## Section 6 Equipements individuels de protection et vêtements de travail
 
-Ventilation
+###### Art. 27 Equipements individuels de protection
 
-1 Dans les locaux ventilés naturellement, les fenêtres en façade et les jours zénithaux
+<sup>1</sup> Si des mesures d’ordre technique ou organisationnel ne permettent pas, ou que partiellement, d’éviter toute atteinte à la santé, l’employeur doit mettre à la disposition des travailleurs des équipements individuels de protection qui doivent être efficaces et dont le port peut être raisonnablement exigé des travailleurs. Il doit veiller à ce qu’ils puissent en tout temps être utilisés conformément à l’usage prévu.[^23]
 
-doivent être disposés de façon à permettre une légère ventilation permanente ainsi
-qu’un renouvellement rapide de l’air.
-2 Dans les locaux ventilés artificiellement, l’adduction et l’évacuation d’air doivent
+<sup>2</sup> Les équipements individuels de protection sont en principe destinés à un usage personnel. Si les circonstances exigent l’utilisation d’un équipement individuel de protection par plusieurs personnes, l’employeur doit prendre les mesures nécessaires afin d’assurer le maintien de la protection de la santé.
 
-être réglées l’une par rapport à l’autre et adaptées à la nature du travail et au genre
-d’exploitation. Il importera d’éviter les courants d’air incommodants.
-3 Lorsque la santé des travailleurs l’exige, les installations de ventilation doivent être
-munies d’un système d’alarme signalant toute panne.
-4 Tout dépôt ou toute souillure provoquant une pollution de l’air susceptible de met-
+<sup>3</sup> Lorsque plusieurs équipements individuels de protection sont nécessaires simultanément, l’employeur veillera à ce qu’ils soient compatibles et que leur efficacité ne soit pas compromise.
 
-tre en danger directement la santé des travailleurs doivent être éliminés rapidement.
-5 Les canaux de ventilation doivent être munis d’ouvertures de contrôle et de net-
+###### Art. 28 Vêtements de travail
 
-toyage facilement accessibles ainsi que, au besoin, de raccords d’amenée et d’évacuation d’eau de rinçage.
-Art. 18
+Lorsque des vêtements de travail sont fortement souillés par des matières nauséabondes ou par d’autres matières utilisées dans l’entreprise, l’employeur se chargera de leur nettoyage à intervalles appropriés.
 
-Pollution de l’air
+## Section 7 Vestiaires, douches, lavabos, toilettes, réfectoires, locaux de séjour <br>et premiers secours
 
-1 Lorsque
+###### Art. 29 Exigences générales
 
-l’air contient des odeurs, des gaz, des vapeurs, des brouillards, des
-fumées, des poussières, des copeaux ou d’autres polluants analogues dans des proportions qui le rendent préjudiciable à la santé, il doit être aspiré efficacement le plus
-près possible de la source de pollution. Si nécessaire, cette source sera placée dans
-un local séparé.
+<sup>1</sup> Les dispositions applicables à l’aménagement et à l’utilisation des locaux de travail le sont aussi, par analogie, aux vestiaires, aux douches, aux lavabos, aux toilettes, aux réfectoires, aux locaux de séjour et aux infirmeries.
 
-2 Si nécessaire, l’air évacué par aspiration sera remplacé par de l’air frais. Celui-ci
+<sup>2</sup> Toutes les installations mentionnées à l’al. 1 doivent être maintenues dans des conditions de la protection de la santé irréprochables.
 
-devra être, au besoin, suffisamment réchauffé et humidifié.
-3 L’air évacué par aspiration ne peut être réintroduit dans les locaux que si cette opé-
+<sup>3</sup> Les vestiaires, les lavabos, les douches et les toilettes seront aménagés séparément pour les hommes et pour les femmes. A tout le moins, une utilisation séparée de ces installations sera prévue.
 
-ration n’est pas préjudiciable à la santé des travailleurs.
+###### Art. 30 Vestiaires
 
-5
+<sup>1</sup> Des installations en nombre suffisant et adaptées aux circonstances seront mises à la disposition des travailleurs pour qu’ils puissent s’y changer et y déposer leurs vêtements. Ces vestiaires seront aménagés dans des locaux réservés exclusivement à cet usage et, si possible, suffisamment aérés.
 
-822.113
+<sup>2</sup> Tout travailleur disposera soit d’une armoire à vêtements suffisamment spacieuse et aérée, soit d’une penderie ouverte et d’un casier pouvant être fermé à clé. Au besoin, les vêtements de travail devront pouvoir être séchés et rangés de manière à être séparés des vêtements de ville.
 
-Protection des travailleurs
+###### Art. 31 Lavabos et douches
 
-Art. 194
-Art. 20
+<sup>1</sup> Des lavabos appropriés, pourvus en règle générale d’eau chaude et d’eau froide, ainsi que des produits de nettoyage adéquats seront mis à la disposition des travailleurs à proximité des postes de travail et des vestiaires.
 
-Ensoleillement et rayonnement calorifique
+<sup>2</sup> Des douches appropriées avec eau chaude et eau froide doivent être installées en nombre suffisant à proximité des vestiaires lorsque les travailleurs exécutent des travaux salissants ou sont exposés à une forte chaleur.
 
-Les travailleurs doivent être protégés contre tout ensoleillement excessif et contre
-tout rayonnement calorifique excessif provoqué par des installations d’exploitation
-ou des procédés de travail.
-Art. 21
+<sup>3</sup> Si les douches ou les lavabos sont séparés des vestiaires, ces locaux doivent aisément communiquer entre eux.
 
-Travail dans des locaux non chauffés ou en plein air
+###### Art. 32 Toilettes
 
-Lorsqu’un travail doit être effectué dans des locaux non chauffés, dans des bâtiments
-partiellement ouverts ou en plein air, les mesures indispensables pour la protection
-des travailleurs contre le froid et les intempéries doivent être prises. En particulier, il
-importe autant que possible de veiller à ce que chaque travailleur puisse se réchauffer à son poste de travail.
-Art. 22
+<sup>1</sup> Les travailleurs doivent disposer d’un nombre suffisant de toilettes à proximité des postes de travail, des locaux de repos, des vestiaires et des douches ou des lavabos.
 
-Bruit et vibrations
+<sup>2</sup> Le nombre de toilettes est fonction du nombre de travailleurs occupés simultanément dans l’entreprise.
 
-1 Le bruit et les vibrations doivent être évités ou combattus.
-2 Pour la protection des travailleurs, il importe en particulier:
+<sup>3</sup> Les toilettes seront suffisamment ventilées et seront séparées des locaux de travail par des vestibules aérés.
 
-a.
+<sup>4</sup> Des installations et du matériel appropriés pour se laver et se sécher les mains doivent se trouver à proximité des toilettes.
 
-de prendre des mesures en matière de construction des bâtiments;
+###### Art. 33 Réfectoires et locaux de séjour
 
-b.
+<sup>1</sup> En cas de besoin, notamment lorsqu’ils travaillent de nuit ou par équipes, les travailleurs doivent pouvoir disposer de réfectoires et de locaux de séjour adéquats et calmes; ceux-ci doivent si possible être éclairés naturellement, donner sur l’extérieur et être séparés des postes de travail.
 
-de prendre des mesures concernant les installations d’exploitation;
+<sup>2</sup> Si le déroulement du travail requiert la présence des travailleurs dans les locaux de travail aussi pendant les pauses, des sièges adéquats doivent être mis à leur disposition.
 
-c.
+<sup>3</sup> Au besoin, des places de repos doivent être aménagées.
 
-de procéder à l’isolation acoustique ou à l’isolement des sources de bruit;
+<sup>4</sup> Lorsque les travailleurs doivent régulièrement et fréquemment assurer un service de permanence et qu’il n’existe pas de locaux de repos, d’autres salles doivent être mises à leur disposition pour qu’ils puissent y séjourner.
 
-d.
-
-de prendre des mesures concernant l’organisation du travail.
-
-Section 3
-
-Postes de travail
-
-Art. 23
-
-Exigences générales
-
-Les postes de travail, les appareils et les moyens auxiliaires doivent être conçus et
-aménagés conformément aux principes de l’ergonomie. L’employeur et les travailleurs veilleront à ce qu’ils soient utilisés de manière appropriée.
-Art. 24
-
-Exigences particulières
-
-1 L’espace libre autour des postes de travail doit être suffisant pour permettre aux
-
-travailleurs de se mouvoir librement durant leurs activités.
-2 Les postes de travail permanents doivent être conçus de façon à permettre aux tra-
-
-vailleurs d’adopter une position naturelle du corps. Les sièges doivent être confortables et adaptés au travail à effectuer ainsi qu’au travailleur. Au besoin, des accoudoirs et des repose-pieds seront installés.
-
-4
-
-6
-
-Abrogé par l’art. 8 de l’O du 28 oct. 2009 concernant le tabagisme passif, avec effet au
-1er mai 2010 (RO 2009 6289).
-
-822.113
-
-Hygiène – OLT 3
-
-3 Les postes de travail doivent être aménagés de manière à permettre aux travailleurs
-
-de travailler, si possible, assis ou alternativement assis et debout. Les personnes
-devant travailler debout disposeront de sièges qu’elles pourront utiliser de temps à
-autre.
-4 Les postes de travail doivent être aménagés de façon à ce que les installations
-d’exploitation ou les dépôts voisins ne soient pas préjudiciables à la santé des travailleurs; à cet effet, il conviendra de prendre des mesures appropriées telles que
-l’installation de parois de protection ou l’aménagement des postes de travail dans
-des locaux séparés.
-5 Les travailleurs doivent pouvoir bénéficier de la vue sur l’extérieur depuis leur
-
-poste de travail permanent. Dans les locaux sans fenêtres en façade, l’aménagement
-de postes de travail permanents n’est autorisé que si des mesures particulières de
-construction ou d’organisation garantissent que les exigences en matière d’hygiène
-sont globalement respectées.
-
-Section 4
-
-Charges
-
-Art. 25
-1 Les mesures d’organisation appropriées doivent être prises et les moyens adéquats,
-
-notamment les équipements mécaniques, mis à disposition pour éviter que les travailleurs ne doivent déplacer des charges manuellement.
-2 Lorsque le déplacement de charges ne peut être effectué que manuellement, des
-
-moyens appropriés doivent être mis à disposition pour le levage, le port et le déplacement des charges lourdes ou encombrantes en vue de réduire, autant que possible,
-le risque encouru par les travailleurs lors de ces opérations.
-3 Les travailleurs doivent être informés des risques pour la santé liés au déplacement
-
-de charges et ils doivent recevoir des explications sur la manière de lever et de
-déplacer correctement des charges.
-4 Les travailleurs doivent recevoir des indications sur le poids des charges et sur la
-
-manière dont il est réparti.
-
-Section 5
-
-Surveillance des travailleurs
-
-Art. 26
-1 Il est interdit d’utiliser des systèmes de surveillance ou de contrôle destinés à sur-
-
-veiller le comportement des travailleurs à leur poste de travail.
-2 Lorsque des systèmes de surveillance ou de contrôle sont nécessaires pour d’autres
-
-raisons, ils doivent notamment être conçus et disposés de façon à ne pas porter
-atteinte à la santé et à la liberté de mouvement des travailleurs.
-
-7
-
-822.113
-
-Protection des travailleurs
-
-Section 6
-Equipements individuels de protection et vêtements de travail
-Art. 27
-
-Equipements individuels de protection
-
-1 Si des mesures d’ordre technique ou organisationnel ne permettent pas, ou que
-
-partiellement, d’éviter toute atteinte à la santé, l’employeur doit mettre à la disposition des travailleurs des équipements individuels de protection qui doivent être efficaces et dont le port peut être raisonnablement exigé des travailleurs.
-2 Les équipements individuels de protection sont en principe destinés à un usage
-
-personnel. Si les circonstances exigent l’utilisation d’un équipement individuel de
-protection par plusieurs personnes, l’employeur doit prendre les mesures nécessaires
-afin d’assurer le maintien de l’hygiène.
-3 Lorsque plusieurs équipements individuels de protection sont nécessaires simultanément, l’employeur veillera à ce qu’ils soient compatibles et que leur efficacité ne
-soit pas compromise.
-
-Art. 28
-
-Vêtements de travail
-
-Lorsque des vêtements de travail sont fortement souillés par des matières nauséabondes ou par d’autres matières utilisées dans l’entreprise, l’employeur se chargera
-de leur nettoyage à intervalles appropriés.
-
-Section 7
-Vestiaires, douches, lavabos, toilettes, réfectoires, locaux de séjour
-et premiers secours
-Art. 29
-
-Exigences générales
-
-1 Les dispositions applicables à l’aménagement et à l’utilisation des locaux de travail
-
-le sont aussi, par analogie, aux vestiaires, aux douches, aux lavabos, aux toilettes,
-aux réfectoires, aux locaux de séjour et aux infirmeries.
-2 Toutes les installations mentionnées à l’al. 1 doivent être maintenues dans des
-
-conditions d’hygiène irréprochables.
-3 Les vestiaires, les lavabos, les douches et les toilettes seront aménagés séparément
-
-pour les hommes et pour les femmes. A tout le moins, une utilisation séparée de ces
-installations sera prévue.
-Art. 30
-
-Vestiaires
-
-1 Des installations en nombre suffisant et adaptées aux circonstances seront mises à
-
-la disposition des travailleurs pour qu’ils puissent s’y changer et y déposer leurs
-vêtements. Ces vestiaires seront aménagés dans des locaux réservés exclusivement à
-cet usage et, si possible, suffisamment aérés.
-
-8
-
-822.113
-
-Hygiène – OLT 3
-
-2 Tout travailleur disposera soit d’une armoire à vêtements suffisamment spacieuse
-
-et aérée, soit d’une penderie ouverte et d’un casier pouvant être fermé à clé. Au
-besoin, les vêtements de travail devront pouvoir être séchés et rangés de manière à
-être séparés des vêtements de ville.
-Art. 31
-
-Lavabos et douches
-
-1 Des lavabos appropriés, pourvus en règle générale d’eau chaude et d’eau froide,
-
-ainsi que des produits de nettoyage adéquats seront mis à la disposition des travailleurs à proximité des postes de travail et des vestiaires.
-2 Des douches appropriées avec eau chaude et eau froide doivent être installées en
-
-nombre suffisant à proximité des vestiaires lorsque les travailleurs exécutent des travaux salissants ou sont exposés à une forte chaleur.
-3 Si les douches ou les lavabos sont séparés des vestiaires, ces locaux doivent aisé-
-
-ment communiquer entre eux.
-Art. 32
-
-Toilettes
-
-1 Les travailleurs doivent disposer d’un nombre suffisant de toilettes à proximité des
-
-postes de travail, des locaux de repos, des vestiaires et des douches ou des lavabos.
-2 Le nombre de toilettes est fonction du nombre de travailleurs occupés simultané-
-
-ment dans l’entreprise.
-3 Les toilettes seront suffisamment ventilées et seront séparées des locaux de travail
-
-par des vestibules aérés.
-4 Des installations et du matériel appropriés pour se laver et se sécher les mains doi-
-
-vent se trouver à proximité des toilettes.
-Art. 33
-
-Réfectoires et locaux de séjour
-
-1 En cas de besoin, notamment lorsqu’ils travaillent de nuit ou par équipes, les tra-
-
-vailleurs doivent pouvoir disposer de réfectoires et de locaux de séjour adéquats et
-calmes; ceux-ci doivent si possible être éclairés naturellement, donner sur l’extérieur
-et être séparés des postes de travail.
-2 Si le déroulement du travail requiert la présence des travailleurs dans les locaux de
-
-travail aussi pendant les pauses, des sièges adéquats doivent être mis à leur disposition.
-3 Au besoin, des places de repos doivent être aménagées.
-4 Lorsque les travailleurs doivent régulièrement et fréquemment assurer un service
-
-de permanence et qu’il n’existe pas de locaux de repos, d’autres salles doivent être
-mises à leur disposition pour qu’ils puissent y séjourner.
-Art. 34
-
-Protection des femmes enceintes et des mères allaitantes
+###### Art. 34 Protection des femmes enceintes et des mères allaitantes
 
 Les femmes enceintes et les mères allaitantes doivent pouvoir s’allonger et se reposer dans des conditions adéquates.
-9
 
-822.113
-Art. 35
+###### Art. 35 Eau potable et autres boissons
 
-Protection des travailleurs
+<sup>1</sup> De l’eau potable sera disponible à proximité des postes de travail. Lorsque les conditions de travail l’exigent, les travailleurs doivent en outre pouvoir se procurer d’autres boissons sans alcool.
 
-Eau potable et autres boissons
+<sup>2</sup> L’eau potable et les autres boissons seront distribuées conformément aux règles de la protection de la santé.
 
-1 De l’eau potable sera disponible à proximité des postes de travail. Lorsque les
+<sup>3</sup> L’employeur peut limiter ou interdire la consommation de boissons alcoolisées.
 
-conditions de travail l’exigent, les travailleurs doivent en outre pouvoir se procurer
-d’autres boissons sans alcool.
-2 L’eau potable et les autres boissons seront distribuées conformément aux règles de
-l’hygiène.
-3 L’employeur peut limiter ou interdire la consommation de boissons alcoolisées.
+###### Art. 36 Premiers secours
 
-Art. 36
+<sup>1</sup> Les moyens nécessaires pour les premiers secours doivent être disponibles en permanence, compte tenu des dangers résultant de l’exploitation, de l’importance et de l’emplacement de l’entreprise. Le matériel de premiers secours doit être facilement accessible et être disponible dans tous les endroits où les conditions de travail le requièrent.[^24]
 
-Premiers secours
+<sup>2</sup> Au besoin, des infirmeries convenablement situées et équipées seront mises à disposition, ainsi que du personnel ayant reçu une formation sanitaire. Les locaux destinés à l’infirmerie doivent être facilement accessibles avec des brancards.
 
-1 Les moyens nécessaires pour les premiers secours seront disponibles en perma-
+<sup>3</sup> L’infirmerie et les emplacements où se trouve le matériel de premiers secours doivent être clairement signalés.
 
-nence, compte tenu des dangers résultant de l’exploitation, de l’importance et de
-l’emplacement de l’entreprise. Le matériel de premiers secours doit être facilement
-accessible et être disponible dans tous les endroits où les conditions de travail le
-requièrent.
-2 Au besoin, des infirmeries convenablement situées et équipées seront mises à dis-
+## Section 8 Entretien et nettoyage
 
-position, ainsi que du personnel ayant reçu une formation sanitaire. Les locaux destinés à l’infirmerie doivent être facilement accessibles avec des brancards.
-3 L’infirmerie et les emplacements où se trouve le matériel de premiers secours doi-
+###### Art. 37[^25]
 
-vent être clairement signalés.
+<sup>1</sup> Les bâtiments, les locaux, les entrepôts, les passages, les installations d’éclairage, d’aspiration et de ventilation, les postes de travail, les installations d’exploitation, les équipements de protection et les installations sanitaires doivent être maintenus propres et en bon état de marche.
 
-Section 8
+<sup>2</sup> Les installations, les appareils, les outils et les autres moyens nécessaires au nettoyage et à l’entretien doivent être disponibles.
 
-Entretien et nettoyage
+# Chapitre 3 Dispositions finales
 
-Art. 37
-1 Les bâtiments, les locaux, les entrepôts, les passages, les installations d’éclairage,
+###### Art. 38 Directives
 
-d’aspiration et de ventilation, les postes de travail, les installations d’exploitation, les
-équipements de protection et les installations sanitaires doivent être maintenus propres et en bon état de fonctionnement.
-2 Les installations, les appareils, les outils et les autres moyens nécessaires au net-
+<sup>1</sup> Le Secrétariat d’Etat à l’économie[^26] peut élaborer des directives concernant les exigences en matière de protection de la santé.
 
-toyage et à l’entretien doivent être disponibles.
+<sup>2</sup> Avant d’édicter des directives, il consultera la Commission fédérale du travail, les autorités cantonales, la Commission fédérale de coordination pour la sécurité au travail ainsi que d’autres organisations intéressées.
 
-10
+<sup>3</sup> S’il se conforme aux directives, l’employeur est présumé avoir satisfait à ses obligations en matière de protection de la santé. Il peut toutefois y satisfaire d’une autre manière s’il prouve que la protection de la santé au travail est garantie.
 
-822.113
+###### Art. 39 Autorisations de déroger aux prescriptions
 
-Hygiène – OLT 3
+<sup>1</sup>
 
-Chapitre 3
+Les autorités peuvent, à la demande écrite de l’employeur, autoriser, dans chaque cas d’espèce, des dérogations aux prescriptions de la présente ordonnance lorsque:[^27]
 
-Dispositions finales
+- a. l’employeur prend une autre mesure aussi efficace; ou
+- b. l’application de la prescription conduirait à une rigueur excessive et que la dérogation ne compromet pas la protection des travailleurs.
 
-Art. 38
+<sup>2</sup> Avant de présenter sa demande, l’employeur doit donner la possibilité aux travailleurs concernés ou à leurs représentants au sein de l’entreprise de s’exprimer sur ce sujet. Il doit communiquer le résultat de cette consultation à l’autorité.
 
-Directives
+###### Art. 40[^28]
 
-1 Le Secrétariat d’Etat à l’économie5 peut élaborer des directives concernant les exi-
+###### Art. 41 Abrogation du droit en vigueur et entrée en vigueur
 
-gences en matière d’hygiène.
-2 Avant d’édicter des directives, il consultera la Commission fédérale du travail, les
+<sup>1</sup> L’ordonnance III du 26 mars 1969[^29] concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (Hygiène et prévention des accidents dans les entreprises industrielles) est abrogée.
 
-autorités cantonales, la Commission fédérale de coordination pour la sécurité au travail ainsi que d’autres organisations intéressées.
-3 S’il se conforme aux directives, l’employeur est présumé avoir satisfait à ses obli-
+<sup>2</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1993.
 
-gations en matière d’hygiène. Il peut toutefois y satisfaire d’une autre manière s’il
-prouve que l’hygiène au travail est garantie.
-Art. 39
-
-Autorisations de déroger aux prescriptions
-
-1 Les autorités peuvent, à la demande de l’employeur, autoriser, dans chaque cas
-
-d’espèce, des dérogations aux prescriptions de la présente ordonnance lorsque:
-a.
-
-l’employeur prend une autre mesure aussi efficace, ou
-
-b.
-
-l’application de la prescription conduirait à une rigueur excessive et que la
-dérogation ne compromet pas la protection des travailleurs.
-
-2 Avant de présenter sa demande, l’employeur doit donner la possibilité aux tra-
-
-vailleurs concernés ou à leurs représentants au sein de l’entreprise de s’exprimer sur
-ce sujet. Il doit communiquer le résultat de cette consultation à l’autorité.
-Art. 406
-Art. 41
-
-Abrogation du droit en vigueur et entrée en vigueur
-
-1 L’ordonnance III du 26 mars 19697 concernant l’exécution de la loi fédérale sur le
-
-travail dans l’industrie, l’artisanat et le commerce (Hygiène et prévention des accidents dans les entreprises industrielles) est abrogée.
-2 La présente ordonnance entre en vigueur le 1er octobre 1993.
-
-5
-6
-7
-
-Nouvelle dénomination selon l’art. 22, al. 1, ch. 9, de l’O du 17 nov. 1999, en vigueur
-depuis le 1er juil. 1999 (RO 2000 187).
-Abrogé par le ch. IV 39 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[RO 1969 569, 1983 1968, art. 107, let. a]
-
-11
-
-822.113
-
-12
-
-Protection des travailleurs
+[^1]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^2]: RS 822.11
+[^3]: Nouvelle expression selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: RS 832.20
+[^5]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^13]: Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^14]: RS 832.20
+[^15]: Abrogé par le ch. I de l’O du 1er avr. 2015, avec effet au 1er oct. 2015 (RO 2015 1079).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^20]: Abrogé par l’art. 8 de l’O du 28 oct. 2009 concernant le tabagisme passif, avec effet au 1er mai 2010 (RO 2009 6289).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^26]: Nouvelle dénomination selon l’art. 22, al. 1, ch. 9, de l’O du 17 nov. 1999, en vigueur depuis le 1er juil. 1999 (RO 2000 187).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 1079).
+[^28]: Abrogé par le ch. IV 39 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^29]: [RO 1969 569, 1983 1968, art. 107, let. a]
