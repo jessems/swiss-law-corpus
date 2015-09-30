@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2014-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20140812/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20140812-de-pdf-a.pdf"
+version: "2015-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20151001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 25. Oktober 2006 (Stand am 12. August 2014)
+vom 25. Oktober 2006 (Stand am 1. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -48,6 +48,8 @@ der Beschaffung, der Herstellung, dem Unterhalt oder der Verwendung von Gütern
 nach den Absätzen 1 und 2 sind verboten.5
 4bis Die Gewährung und die Entgegennahme von Finanzmitteln im Zusammenhang
 mit der Lieferung, dem Verkauf, der Durchfuhr, der Beschaffung, der Herstellung,
+dem Unterhalt oder der Verwendung von Gütern nach den Absätzen 1 und 2 sind
+verboten.6
 
 AS 2006 4237
 1
@@ -62,6 +64,8 @@ Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2
 Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
 5
 Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
+6
+Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
 
 1
 
@@ -69,8 +73,6 @@ Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2
 
 Aussenhandel
 
-dem Unterhalt oder der Verwendung von Gütern nach den Absätzen 1 und 2 sind
-verboten.6
 4ter Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
 
 zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates für Kleinwaffen und leichte Waffen sowie dazugehöriges Material Ausnahmen
@@ -119,7 +121,6 @@ Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter
 Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
 
-6
 7
 8
 9
@@ -135,16 +136,6 @@ b.
 
 Erfüllung bestehender Verträge;
 
-Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
-Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
-SR 946.202
-SR 514.51
-Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
-
-Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
-
-946.231.127.6
-
 c.
 
 Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung
@@ -154,12 +145,21 @@ d.
 
 Wahrung schweizerischer Interessen.
 
-5 Es bewilligt Ausnahmen nach Absatz 3 nach Rücksprache mit den zuständigen
+Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 2. Juli 2009 (AS 2009 3179).
+SR 946.202
+SR 514.51
+Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
+
+Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
+
+946.231.127.6
+
+5 Es bewilligt Ausnahmen nach Absatz 4 nach Rücksprache mit den zuständigen
 
 Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des
 Eidgenössischen Finanzdepartements sowie gemäss den massgeblichen Resolutionen
-des UNO-Sicherheitsrats.
-Art. 3a11
+des UNO-Sicherheitsrats.11
+Art. 3a12
 
 Verbot bestimmter Finanzdienstleistungen und Geldtransfers
 
@@ -205,8 +205,14 @@ Ein- und Durchreiseverbot
 
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist verboten für:
 
-11
+a.
 
+11
+12
+
+die natürlichen Personen nach Anhang 3;
+
+Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3119).
 Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 
 3
@@ -215,25 +221,20 @@ Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 
 
 Aussenhandel
 
-a.
-
-die natürlichen Personen nach Anhang 3;
-
 b.
 
-Personen, die im Namen oder auf Anweisung der natürlichen Personen,
-Unternehmen und Organisationen nach Anhang 3 handeln;
+Personen, die im Namen oder auf Anweisung der natürlichen Personen, Unternehmen und Organisationen nach Anhang 3 handeln;
 
 c.
 
 Personen, welche diese Verordnung oder die massgeblichen Resolutionen des
-UNO-Sicherheitsrats verletzen oder Beihilfe zur Umgehung leisten.12
+UNO-Sicherheitsrats verletzen oder Beihilfe zur Umgehung leisten.13
 
-2 Das
+2 Das Staatssekretariat für Migration (SEM) 14 kann in Übereinstimmung mit den
 
-Bundesamt für Migration (BFM) kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates oder zur Wahrung
+Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates oder zur Wahrung
 schweizerischer Interessen Ausnahmen gewähren.
-Art. 5a13
+Art. 5a15
 
 Beschränkung der finanziellen Unterstützung des Handels
 
@@ -248,7 +249,7 @@ oder anderen nach dieser Verordnung untersagten Aktivitäten oder zu deren Umgeh
 
 ausgenommen sind Lebensmittel, Medikamente und medizinische Ausrüstung sowie
 Handel zu humanitären Zwecken.
-Art. 5b14
+Art. 5b16
 
 Verbot der Erfüllung bestimmter Forderungen
 
@@ -256,9 +257,11 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach
 dieser Verordnung verhindert oder beeinträchtigt wurde:
 
-12
 13
 14
+
+15
+16
 
 4
 
@@ -281,6 +284,9 @@ oder auf Anweisung von unter den Buchstaben a–c erwähnten Personen oder
 Organisationen handeln.
 
 Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 
@@ -295,8 +301,8 @@ Kontrolle und Vollzug
 
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1,
 
-2–3a, 5a und 5b.15
-2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 5.
+2–3a, 5a und 5b.17
+2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 5.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung
 
@@ -310,8 +316,7 @@ Meldepflichten
 1 Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaft-
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
-nach Artikel 3 Absatz 1 oder 1bis fallen, müssen dies dem SECO unverzüglich
-melden.16
+nach Artikel 3 Absatz 1 oder 2 fallen, müssen dies dem SECO unverzüglich melden.18
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
@@ -321,28 +326,28 @@ Strafbestimmungen
 
 1 Wer gegen Artikel 1, 2, 3, 3a, 5, 5a oder 5b verstösst, wird nach Artikel 9 EmbG
 
-bestraft.17
+bestraft.19
 2 Wer gegen Artikel 7 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Veröffentlichung und Inkrafttreten18
-Art. 8a19
+3. Abschnitt: Veröffentlichung und Inkrafttreten20
+Art. 8a21
 
 Veröffentlichung
 
 Der Inhalt von Anhang 3 wird in der Amtlichen Sammlung des Bundesrechts (AS)
 und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
 
-15
-16
 17
 18
 19
+20
+21
 
 Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
-Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
+Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3119).
 Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 Fassung gemäss Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der
 Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
@@ -356,11 +361,11 @@ Art. 9
 
 Aussenhandel
 
-Inkrafttreten20
+Inkrafttreten22
 
 Diese Verordnung tritt am 26. Oktober 2006 in Kraft.
 
-20
+22
 
 6
 
@@ -370,7 +375,7 @@ Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
 
 946.231.127.6
-Anhang 121
+Anhang 123
 (Art. 1 Abs. 2)
 
 Güter, einschliesslich Technologien und Software, die von den
@@ -378,7 +383,7 @@ Verboten nach Artikel 1 Absätze 2 und 3 erfasst werden
 1.
 
 Güter nach Anhang 2 Teil 1 der Güterkontrollverordnung vom 25. Juni
-199722 (GKV).
+199724 (GKV).
 
 2.
 
@@ -386,7 +391,7 @@ Güter nach Anhang 2 Teil 2 GKV; ausgenommen sind die Exportkontrollnummern mit 
 
 3.
 
-Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200423.
+Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200425.
 
 4.
 
@@ -398,7 +403,7 @@ hierfür.
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen sowie Massenvernichtungswaffenprogrammen verwendet werden können und die von Anhang 2 Teil 2 GKV, Anhang 3 GKV
-oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199824 erfasst
+oder Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199826 erfasst
 werden.
 
 6.
@@ -421,18 +426,17 @@ Gegen Korrosion durch Uranhexafluorid (UF6) beständige Faltenbalgventile.
 rot rauchende Salpetersäure (IRFNA) oder Salpetersäure beständig sind, wie
 stickstofflegierter Duplexstahl (N-DSS)..
 11. Ultrahochtemperaturbeständige keramische Verbundwerkstoffe in fester
-Form (wie Blöcke, Zylinder, Rohre oder Barren), sofern die Masse die
-folgenden Werte überschreiten:
+Form (wie Blöcke, Zylinder, Rohre oder Barren), sofern die Masse die folgenden Werte überschreiten:
 a. bei Zylindern: 120 mm Durchmesser und 50 mm Länge;
 b. bei Rohren: 65 mm Innendurchmesser, 25 mm Wandstärke und 50 mm
 Länge;
 c. bei Blöcken: 120 mm x 120 mm x 50 mm.
 12. Pyrotechnisch betätigte Ventile.
 
-21
-22
 23
 24
+25
+26
 
 Fassung gemäss Ziff. II der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 SR 946.202.1
@@ -449,16 +453,14 @@ Aussenhandel
 14. Natriumperchlorat.
 15. Vakuumpumpen mit einem vom Hersteller angegebenen maximalen Saugvermögen von mehr als 1 m3/h (unter Normbedingungen) sowie für solche
 Pumpen konstruierte Pumpengehäuse, vorgeformte Gehäusekleidungen,
-Laufräder, Rotoren und Treibdüsen, bei denen die medienberührenden
-Flächen ganz aus den den Beschränkungen unterliegenden Materialien
-bestehen.
+Laufräder, Rotoren und Treibdüsen, bei denen die medienberührenden Flächen ganz aus den den Beschränkungen unterliegenden Materialien bestehen.
 
 8
 
 Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
 
 946.231.127.6
-Anhang 225
+Anhang 227
 (Art. 2)
 
 Luxusgüter
@@ -515,10 +517,9 @@ Wassersport)
 22. Artikel und Ausrüstung für Billardspiele, automatische Kegelanlagen (z.B.
 Bowlingbahnen), Glücksspiele und mit Münzen oder Banknoten betriebene
 Spiele
-23. Infrastrukturinstallationen und Ausrüstungsgüter für Sportanlagen mit
-Luxuscharakter (z.B. Skigebiete und Schwimmbadanlagen)
+23. Infrastrukturinstallationen und Ausrüstungsgüter für Sportanlagen mit Luxuscharakter (z.B. Skigebiete und Schwimmbadanlagen)
 
-25
+27
 
 Fassung gemäss Ziff. II der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 2013 2357).
 
@@ -528,7 +529,7 @@ Fassung gemäss Ziff. II der V vom 3. Juli 2013, in Kraft seit 4. Juli 2013 (AS 
 
 Aussenhandel
 
-Anhang 326
+Anhang 328
 (Art. 3 Abs. 1)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -536,29 +537,10 @@ das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-26
+28
 
 10
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 469 953, 2014 2511). Der Inhalt des
-Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
-oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos
-eingesehen werden.
-
-Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
-
-946.231.127.6
-Anhang 427
-
-27
-
-Aufgehoben durch Ziff. I 11 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, mit Wirkung seit 1. Febr. 2013 (AS 2013 255).
-
-11
-
-946.231.127.6
-
-12
-
-Aussenhandel
+Dieser Anhang ist in der AS nicht veröffentlicht (AS 2013 255 469 953, 2014 2511). Der
+Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern
+bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
