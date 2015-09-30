@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/36874/de"
+version: "2015-10-01"
+source: "https://www.lexfind.ch/tolv/36876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7328"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ I C/21/3
 Verordnung zum Betrieb einer kantonalen
 Datenplattform gemäss dem Einführungsgesetz zum
 Registerharmonisierungsgesetz
-Vom 12. August 2014 (Stand 1. September 2014)
+Vom 12. August 2014 (Stand 1. Oktober 2015)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und Artikel 14
@@ -123,6 +123,56 @@ Die Leitung der zum Datenbezug berechtigten Verwaltungsstelle überwacht die kor
 
 2
 
+I C/21/3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.09.2015
+
+01.10.2015
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2015 40
+
+3
+
+I C/21/3
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Anhang Anhang 1
+
+22.09.2015
+
+01.10.2015
+
+Inhalt geändert
+
+SBE 2015 40
+
+4
+
 Anhang
 1. Merkmalsgruppen der Personendaten nach Artikel 6 RHG
 und Artikel 5b BPRAS1 sowie Artikel 4a Abstimmungsgesetz2
@@ -196,14 +246,6 @@ Bundesgesetz über die politischen Rechte der Auslandschweizer (SR 161.5)
 Gesetz über die Wahlen und Abstimmungen an der Urne (GS I D/22/2)
 
 3
-
-x
-
-x
-
-x
-
-x
 
 x
 
@@ -319,8 +361,8 @@ Abteilung Kindes- und
 Erwachsenenschutz
 Volkswirtschaft und Inneres
 Abteilung Soziale Dienste
-Sicherheit und Justiz
-Justizvollzug
+Volkswirtschaft und Inneres
+Abteilung Landwirtschaft
 
 Personendaten 1
 
@@ -347,6 +389,18 @@ x
 x
 
 x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 x
 
 x
@@ -433,8 +487,6 @@ x
 x
 
 x
-x
-x
 
 x
 
@@ -448,6 +500,17 @@ x
 
 x
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
 x
 
 x
@@ -527,7 +590,6 @@ x
 x
 
 x
-x
 
 x
 
@@ -536,6 +598,7 @@ x
 x
 
 x
+
 x
 
 x
@@ -544,7 +607,11 @@ x
 
 Automatisiert
 
+x
+
 Export
+
+x
 
 Historie
 
@@ -570,6 +637,8 @@ Personendaten 1
 
 Verwaltungsstellen
 Sicherheit und Justiz
+Justizvollzug
+Sicherheit und Justiz
 Abteilung Verwaltungspolizei
 Sicherheit und Justiz
 Betreibungs- und Konkursamt
@@ -586,4 +655,30 @@ Schifffahrtsamt
 Sicherheit und Justiz
 Zivilschutz
 Sicherheit und Justiz
-Staatsanwaltschaft
+Hauptabteilung Staats- und
+Jugendanwaltschaft
+Sicherheit und Justiz
+Sachversicherung,
+Bereich Brandschutz und
+Feuerwehrwesen
+
+x
+
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
