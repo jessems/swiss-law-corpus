@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2015-09-04"
-source: "https://www.lexfind.ch/tolv/107007/it"
+version: "2015-10-02"
+source: "https://www.lexfind.ch/tolv/107012/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -95,17 +95,17 @@ europea o all’Associazione europea di libero scambio.
 5Per quanto riguarda il criterio dell’abilitazione non ottenuta in Ticino, l’autorizzazione è
 subordinata a una buona conoscenza della lingua italiana.
 Documentazione
-1Il bando di concorso definisce le condizioni necessarie per la presentazione della
+1
+1Il bando di concorso definisce le condizioni di partecipazione e di assunzione, le
 Art. 6
-candidatura.
-2Le autocertificazioni devono essere firmate in originale, mentre gli altri documenti allegati
-possono essere presentati in fotocopia.
-3I servizi centrali possono richiedere in ogni tempo la presentazione dei documenti originali, che al
-termine della procedura verranno restituiti al concorrente.
-4Al termine della procedura di concorso e specificatamente alla crescita in giudicato della
-decisione, i documenti fotocopiati giusta il cpv. 2 prodotti dai concorrenti non assunti, vengono
-distrutti; è data facoltà ai non assunti di chiedere la restituzione di detta documentazione entro i
-termini di ricorso.
+modalità di presentazione della candidatura e i documenti richiesti.
+2Quando il bando stabilisce la presentazione della candidatura in forma elettronica, la stessa va
+sottoposta tramite l’apposito sistema informatico.
+3Le autocertificazioni richieste dai Servizi centrali del personale devono essere firmate in originale;
+possono essere trasmesse dal candidato, in forma elettronica, sotto forma di scansione oppure
+immagine.
+4I servizi centrali possono richiedere in ogni tempo la presentazione dei documenti originali, che in
+tal caso saranno restituiti al concorrente.
 Preavviso medico
 Art. 7
 In caso d’inidoneità di candidati dal profilo medico, il servizio medico del personale
@@ -132,6 +132,9 @@ funzioni.
 4Il domicilio civile diverso dalla sede di servizio non conferisce alcun diritto a facilitazioni d’orario, a
 indennità o ad altre agevolazioni.
 5La modifica della sede di servizio è di competenza del funzionario dirigente.
+1
+
+Art. modificato dal R 30.9.2015; in vigore dal 2.10.2015 - BU 2015, 470.
 
 Descrizione della funzione
 1Il funzionario dirigente è responsabile dell’allestimento della descrizione della
@@ -192,13 +195,14 @@ e a quello incaricato.
 2Ai docenti si applicano le disposizioni per i loro rispettivi ordini di scuola.
 Occupazione accessoria
 a) Per gli impiegati
+
 1L’autorizzazione per l’esercizio di un’occupazione accessoria è di competenza del
 Art. 16
 Direttore di divisione o del Segretario generale, sentito il rispettivo funzionario dirigente. È
-
 riservata la facoltà dell’Autorità di nomina di revocare in ogni tempo l’autorizzazione se dovessero
 manifestarsi ragioni di opportunità contrarie.
 2L’autorizzazione deve essere trasmessa ai servizi centrali.
+
 b) Per i docenti
 1Per i docenti cantonali l’autorizzazione è di competenza del servizio centrale, sentiti i
 Art. 17
@@ -255,15 +259,14 @@ modificare o estinguere il diritto alla percezione. Le indennità indebitamente 
 compensate sullo stipendio, riservate le eventuali sanzioni disciplinari.
 3I beneficiari di indennità che omettono la notifica, perdono il diritto al rimborso trascorsi sei mesi
 dalla fine del mese in cui si è verificato l’evento.
-Fumo
 
+Fumo
 1All’interno dell’Amministrazione cantonale e nei veicoli dello Stato è vietato fumare.
 Art. 23
 2È permesso fumare solo negli appositi spazi fumatori, separati fisicamente dal resto
 dell’ambiente, debitamente contrassegnati e adeguatamente ventilati.
 3Il divieto non si applica ai locali e uffici non frequentati dall’utenza che hanno carattere
 esclusivamente o prevalentemente individuale.
-
 Assenze e presenze
 1I funzionari dirigenti sono responsabili del controllo delle presenze/assenze dei loro
 Art. 24
@@ -294,7 +297,7 @@ parziale) usufruendo dei propri giorni di vacanza o di gratifica, previa autoriz
 medico curante e per i casi d’infortunio anche dell’assicurazione LAINF, in ogni caso con
 comunicazione al servizio medico del personale; i giorni di assenza per il periodo di vacanza
 sono computati quali giorni interi, di vacanza o di gratifica, anche in caso di inabilità lavorativa
-1
+2
 parziale;
 d) deve, se l’assenza supera tre giorni consecutivi (festivi compresi), esibire un certificato
 d’inabilità lavorativa su modulo ufficiale redatto da un medico autorizzato a esercitare in
@@ -317,12 +320,12 @@ a) autorizza eccezioni ai divieti prescritti all’art. 26 cpv. 1 lett. b;
 b) autorizza preventivamente la fisioterapia e le altre cure mediche riconosciute
 dall’assicurazione di base contro le malattie (LAMal); la domanda va presentata con la
 necessaria documentazione medica almeno 15 giorni prima dell’inizio delle stesse;
-c) decide previa richiesta scritta, con l’allegazione di un certificato medico dal primo giorno della
-presa a carico, il recupero di vacanze o di congedi per gratifica sensibilmente turbati da
-1
+2
 
 Lett. modificata dal R 13.5.2015; in vigore dal 1.6.2015 - BU 2015, 243.
 
+decide previa richiesta scritta, con l’allegazione di un certificato medico dal primo giorno della
+presa a carico, il recupero di vacanze o di congedi per gratifica sensibilmente turbati da
 malattia o da infortunio del dipendente, ammesso che ciò abbia causato il rientro anticipato al
 domicilio per problemi di salute o l’ospedalizzazione. Per i docenti il recupero è limitato ai
 congedi per gratifica;
@@ -336,6 +339,8 @@ sua abilità lavorativa.
 3L’assenza per malattia del dipendente che per decisione del Medico del personale non è
 giustificata è considerata arbitraria. Resta riservata la procedura disciplinare.
 4Il Consiglio di Stato può designare, a sostegno del Medico del personale, dei medici di fiducia.
+c)
+
 Assenze per visita medica o simili
 1Le assenze programmabili di visite mediche, fisioterapia e simili devono tenere conto
 Art. 28
@@ -382,8 +387,8 @@ Art. 32
 inizia l’evento.
 2La richiesta dei congedi di cui all’art. 46 cpv. 1 lett. a), b), c), d) LORD deve essere sottoposta
 con ragionevole anticipo al proprio funzionario dirigente, accompagnata dalla relativa attestazione.
-3Il congedo è concesso nella misura in cui sia compatibile con le esigenze di servizio.
 
+3Il congedo è concesso nella misura in cui sia compatibile con le esigenze di servizio.
 4Per gli impiegati i congedi pagati vengono decisi dal servizio centrale su preavviso dei funzionari
 
 dirigenti.
@@ -397,7 +402,7 @@ e 48 LORD devono essere comunicati tempestivamente al proprio funzionario dirige
 direttore dell’istituto scolastico.
 B. In particolare
 I. Affari sindacali
-2
+3
 1Per gli impiegati i congedi per affari o per formazione sindacale riconosciuti sono
 Art. 33
 concessi nel seguente modo:
@@ -447,7 +452,7 @@ Gratifica per anzianità di servizio
 1Per gli impiegati e i docenti la gratifica corrisponde a un mese di congedo pagato ed è
 Art. 38
 pari a 20 giorni lavorativi.
-2
+3
 
 Art. modificato dal R 2.9.2015; in vigore dal 4.9.2015 - BU 2015, 454.
 
