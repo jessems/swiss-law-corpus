@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/17105/de"
+version: "2015-10-04"
+source: "https://www.lexfind.ch/tolv/17109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bau- und Planungsverordnung
 730.110
 
 Bau- und Planungsverordnung 1) (BPV)
-Vom 19. Dezember 2000 (Stand 1. Juli 2014)
+Vom 19. Dezember 2000 (Stand 4. Oktober 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November
 1999 2),
@@ -589,9 +589,11 @@ der Bauten und Anlagen sowie die Wahrung der Rechte Dritter ermöglicht.
 
 Hochbauten
 
-c)
+c) 31)
 
-Bauvorhaben, bei denen ein schutzwürdiges Interesse an einer vorgängigen Kontrolle nicht besteht. Das Bauinspektorat 31) führt eine Liste von Bauvorhaben, die dieser Anforderung genügen.
+Bauvorhaben, bei denen ein schutzwürdiges Interesse an einer vorgängigen Kontrolle nicht besteht, insbesondere Bauten und Anlagen, die insgesamt nicht länger als zwei Wochen
+pro Jahr auf der gleichen Parzelle aufgestellt werden. Das
+Bau- und Gastgewerbeinspektorat führt eine Liste von weiteren Bauvorhaben, die dieser Anforderung genügen.
 2
 Die Befreiung von der Bewilligungspflicht entbindet nicht von der
 Pflicht, die Vorschriften des materiellen Rechts einzuhalten.
@@ -622,8 +624,10 @@ Anforderung genügen. Es legt fest, welche Unterlagen einzureichen
 sind.
 1
 
-§ 28 Abs. 1 lit. c: Jetzt: Bau- und Gastgewerbeinspektorat.
+Fassung vom 29. September 2015, wirksam seit 4. Oktober 2015 (KB
+03.10.2015)
 § 29 Abs. 1 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+33)
 § 30 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 34)
 § 30: Jetzt: Bau- und Gastgewerbeinspektorat.
@@ -632,8 +636,8 @@ sind.
 36)
 § 31: Jetzt: Bau- und Gastgewerbeinspektorat.
 31)
+
 32)
-33)
 
 12
 
@@ -1263,8 +1267,7 @@ Bei offensichtlicher Gesetzwidrigkeit verfügt das Bau- und Gastgewerbeinspektor
 
 § 63 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 64: Jetzt: Bau- und Gastgewerbeinspektorat.
-Titel (5. B. III.)2 in der Fassung von § 11 Ziff. 1 der Verordnung über den Ab bruch und die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014
-(wirksam seit 1. 7. 2014, SG 730.400).
+Fassung vom 17. Juni 2014, wirksam seit 1. Juli 2014 (KB 21.06.2014)
 105)
 § 65 in der Fassung von § 11 Ziff. 1 der Verordnung über den Abbruch und
 die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014 (wirksam
@@ -1303,8 +1306,8 @@ Das Bauinspektorat 111) kann Ausführungsbestimmungen zu den Vorschriften über 
 
 § 66 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 66 Abs. 1 lit. a: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 66 Abs. 1 lit. b: Diese O ist aufgehoben. Massgebend sind jetzt die StPO
-vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
+§ 66 Abs. 1 lit. b in der Fassung von § 11 Ziff. 1 der Verordnung über den Ab bruch und die Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014
+(wirksam seit 1. 7. 2014, SG 730.400).
 109)
 § 66 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 110)
@@ -1637,12 +1640,6 @@ Ist die Festsetzungsverfügung bei Baubeginn noch nicht rechtskräftig, sind die
 1
 2
 
-33
-
-730.110
-
-Hochbauten
-
 (2.C.I.)5. Bezug
 § 85.
 Das Bauinspektorat 124) orientiert die für den Bezug der Abgabe zuständigen Stelle des Bau- und Verkehrsdepartements oder der
@@ -1678,6 +1675,18 @@ Kreditbegehren für Grünanlagen über die zur Verfügung stehenden
 zweckgebundenen Mittel.
 1
 
+124)
+125)
+
+§ 85 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 86 Abs. 1 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+33
+
+730.110
+
+Hochbauten
+
 (2.C.)II. Minderwertentschädigung (§§ 125f. BPG)
 § 87.
 Entschädigungen für Eigentumsbeschränkungen kantonaler Behörden sind beim Bau- und Verkehrsdepartement und für Eigentumsbeschränkungen kommunaler Behörden beim zuständigen Gemeinderat
@@ -1686,18 +1695,6 @@ zu beantragen.
 Das Bau- und Verkehrsdepartement oder der Gemeinderat entscheidet über die Anerkennung der Begehren oder bestimmt, wer an seiner
 Stelle zu entscheiden hat.
 1
-
-124)
-125)
-
-§ 85 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 86 Abs. 1 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
-34
-
-Bau- und Planungsverordnung
-
-730.110
 
 (2.C.)III. Heimschlag (§ 127 BPG)
 (2.C.III.)1. Zuständigkeit
@@ -1727,6 +1724,12 @@ für bebaute Grundstücke.
 Die für Teile öffentlicher Strassen oder Wege unter Arkaden benötigten Rechte sind zu erwerben, wenn der dafür bestimmte Raum freigelegt ist.
 1
 
+34
+
+Bau- und Planungsverordnung
+
+730.110
+
 (2.C.III.2.)b) Grundstücke ausserhalb der Bauzonen
 § 90.
 Das Heimschlagsrecht für Grundstücke und Grundstückteile ausserhalb der Bauzonen ist auf die zu beseitigenden Bauten und Anlagen
@@ -1735,12 +1738,6 @@ und ihren nicht selbständig verwertbaren Umschwung beschränkt.
 
 (2.)2. Kapitel: Bodenordnung
 (2.)1. Gesuche um Verfahrenseinleitung (§ 129 BPG)
-35
-
-730.110
-
-Hochbauten
-
 § 91.
 Gesuche um Einleitung von Umlegungsverfahren sind an den Regierungsrat oder an den zuständigen Gemeinderat zu richten. Sie sind
 schriftlich zu begründen.
@@ -1771,9 +1768,16 @@ Verkehrswerte nicht einigen können, ordnet die Umlegungskommission die amtliche
 Gegen Entscheide der Umlegungskommission über die Zulässigkeit
 von Verfügungen über Grundstücke, die dem Umlegungsbann unterstehen, kann beim Regierungsrat oder beim zuständigen Gemeinderat
 Rekurs erhoben werden.
-2
-… 126)
 1
+
+35
+
+730.110
+2
+
+Hochbauten
+
+… 126)
 
 (2.)4. Kosten (§ 146 BPG)
 § 94.
@@ -1786,24 +1790,12 @@ die Kosten für das Abstecken, Verpflocken und Vermarken
 der Grundstücke;
 c)
 die Kosten für die Beseitigung von Grundstückbestandteilen;
-1
-
-126)
-
-§ 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
-36
-
-Bau- und Planungsverordnung
-
 d)
-e)
-
-730.110
-
 die Kosten von Streitigkeiten, die der Umlegungsgenossenschaft auferlegt werden;
+e)
 die Kosten des grundbuchlichen Vollzugs und die Eintragung
 in die Planwerke der amtlichen Vermessung.
+1
 
 (2.)5. Ausnahmen von der Zugangspflicht (§ 152 Abs. 3 BPG)
 § 94 a. 127)
@@ -1822,6 +1814,20 @@ In Bettingen: Strassenzug Hauptstrasse–Chrischonarain–
 Hohe Strasse (ohne Abzweigung nach St. Chrischona).
 1
 
+§ 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 94a eingefügt durch § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+128)
+§ 95 lit. a in der Fassung des RRB vom 15. 4. 2014 (wirksam seit 25. 4. 2014).
+Berichtigung publiziert im KtBl 2014 II 1413.
+126)
+127)
+
+36
+
+Bau- und Planungsverordnung
+
+730.110
+
 (2.3.)II. Rechtserwerb und Impropriation (§ 158 BPG)
 (2.3.II.)1. Landabtretungsbeschlüsse
 § 96.
@@ -1832,20 +1838,6 @@ Die Verwaltung kann die Entschädigungen nach den Regeln über die
 Verteilung (§ 43ff. des Enteignungsgesetzes) selbst auszahlen oder
 dem Betreibungs- und Konkursamt zur Verteilung überweisen.
 1
-
-127)
-
-128)
-
-§ 94a eingefügt durch § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-§ 95 lit. a in der Fassung des RRB vom 15. 4. 2014 (wirksam seit 25. 4. 2014).
-Berichtigung publiziert im KtBl 2014 II 1413.
-
-37
-
-730.110
-
-Hochbauten
 
 (2.3.II.)2. Verträge
 § 97.
@@ -1872,31 +1864,27 @@ Als Strassenbreite gilt der Abstand der Strassenlinien
 Die weiteren kostenbestimmenden Eigenschaften des Vergleichsprojekts wie Fahrbahn- und Trottoirbreiten, Unterbau, Beläge, Trottoirrandsteine, Strassenentwässerung, Strassenbeleuchtung, Parkbuchten
 und Grünstreifen werden im Einzelfall festgelegt. Massgebend ist der
 quartierübliche Ausbaustandard oder jener der neuen Strasse.
-4
+1
+
+37
+
+730.110
+
+Hochbauten
+
 Durch Verordnung festgelegte pauschale Beitragssätze sind vor ihrer
 Anwendung zu überprüfen und nötigenfalls anzupassen, wenn sich die
 Berechnungsgrundlagen wesentlich geändert haben. 129)
-1
+4
 
 (2.3.III.1.)b) Verteilung des Ertrags
 § 99.
 Wenn die IWB die Kosten der öffentlichen Beleuchtungsanlagen tragen, ist ihnen der darauf entfallende Anteil am Ertrag der Beiträge
 gutzuschreiben.
-1
-
-129)
-
-§ 98 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
-38
-
-Bau- und Planungsverordnung
-
-730.110
-
+2
 Soweit die Gemeinden Bettingen und Riehen die Kosten von Anlagen der öffentlichen Beleuchtung und der Entwässerung von Kantonsstrassen tragen, ist der darauf entfallende Anteil am Ertrag der
 Beiträge ihnen gutzuschreiben.
-2
+1
 
 (2.3.III.)2. Zuständigkeit
 § 100.
@@ -1921,7 +1909,20 @@ Berechnungsgrundlagen wesentlich geändert haben. 130)
 § 102.
 Vereinreinigungen auf Strassen und Wegen hat zu beseitigen, wer sie
 verursacht hat.
-2
+1
+
+129)
+130)
+
+§ 98 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 101 Abs. 2 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+38
+
+Bau- und Planungsverordnung
+
+730.110
+
 Als Verunreinigungen gelten auch Bemalungen, liegen gelassene
 oder weggeworfene Gegenstände, Scherben, Streumittelresten und
 dergleichen.
@@ -1931,17 +1932,7 @@ anbietet oder verteilt und damit rechnen muss, dass dies Verunreinigungen zur Fo
 4
 Vorbehalten bleibt die Pflicht zur Beseitigung von Verunreinigungen
 nach der Gesetzgebung über den Strassenverkehr.
-1
-
-130)
-
-§ 101 Abs. 2 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
-39
-
-730.110
-
-Hochbauten
+2
 
 (2.3.IV.)2. Winterdienst für den Fussgängerverkehr
 § 103.
@@ -1966,18 +1957,18 @@ Bis zum Ende der Amtsperiode 1997–2001 führt die Kantonsbaumeisterin oder der
 der Stadtbildkommission.
 1
 
+39
+
+730.110
+
+Hochbauten
+
 (3.I.)2. Vorzeitig entrichtete Beiträge (§ 182 BPG)
 § 105.
 Das Tiefbauamt ist für die Rückzahlung vorzeitig entrichteter Beiträge für die Korrektion von Kantonsstrassen und von Strassen in der
 Stadt Basel zuständig, die nicht mehr erhoben werden können. Es
 macht das Rückforderungsrecht öffentlich bekannt.
 1
-
-40
-
-Bau- und Planungsverordnung
-
-730.110
 
 (3.I.)3. Altrechtliche Eintragungen und Anmerkungen im
 Grundbuch
@@ -2011,6 +2002,23 @@ Das Tiefbauamt oder der zuständige Gemeinderat veranlasst die Löschung von Haf
 nicht mehr erhoben werden können.
 1
 
+§ 106: Abs. 4 eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002);
+da¬durch wurden die bisherigen Abs. 4 und 5 zu Abs. 5 und 6; Abs. 6 (bisher
+Abs. 5) in der Fassung des vorgenannten RRB.
+132)
+§ 106 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+133)
+§ 106 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+134)
+§ 106 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
+131)
+
+40
+
+Bau- und Planungsverordnung
+
+730.110
+
 (3.Teil)II. Aufgehobene Erlasse
 § 107.
 1
@@ -2026,53 +2034,35 @@ Verordnung zum Strassengesetz vom 16. Januar 1979.
 Verordnung über die Baupolizei vom 22. März 1882.
 4.
 Verordnung betreffend Strassenreinigung und Kehrichtabfuhr in der Stadt vom 24. Dezember 1891.
-
-§ 106: Abs. 4 eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002);
-da¬durch wurden die bisherigen Abs. 4 und 5 zu Abs. 5 und 6; Abs. 6 (bisher
-Abs. 5) in der Fassung des vorgenannten RRB.
-132)
-§ 106 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-133)
-§ 106 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-134)
-§ 106 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
-131)
+5.
+Ausführungsbestimmungen zur Bauverordnung vom 26. Januar 1996.
+6.
+Verordnung betreffend den Entwurf und die Berechnung von
+Baukonstruktionen vom 19. April 1994.
+7.
+Bekanntmachung betreffend Zulassung von Durisol-Mauerwerk vom 31. Dezember 1970.
+8.
+Verordnung über Blitzschutzanlagen vom 31. August 1993.
+9.
+Kaminfegerordnung vom 20. Juni 1972.
+10.
+Verordnung über Hausnummern vom 11. März 1980.
+11.
+Verordnung über die Mehrwertabgaben gemäss § 8a des
+Hochbautengesetzes vom 9. Januar 1996.
+12.
+Verordnung betreffend die Entschädigung der Eigentümer
+von Liegenschaften in der Grünzone vom 28. Mai 1963.
+13.
+Verordnung betreffend Aufstellen von Wohnwagen und Autos auf privatem Grund vom 29. März 1966.
+14.
+Verordnung betreffend den Arbeiterschutz und die Unfallverhütung bei Bauten vom 27. Juni 1914
 
 41
 
 730.110
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-
-42
 
 Hochbauten
-
-Ausführungsbestimmungen zur Bauverordnung vom 26. Januar 1996.
-Verordnung betreffend den Entwurf und die Berechnung von
-Baukonstruktionen vom 19. April 1994.
-Bekanntmachung betreffend Zulassung von Durisol-Mauerwerk vom 31. Dezember 1970.
-Verordnung über Blitzschutzanlagen vom 31. August 1993.
-Kaminfegerordnung vom 20. Juni 1972.
-Verordnung über Hausnummern vom 11. März 1980.
-Verordnung über die Mehrwertabgaben gemäss § 8a des
-Hochbautengesetzes vom 9. Januar 1996.
-Verordnung betreffend die Entschädigung der Eigentümer
-von Liegenschaften in der Grünzone vom 28. Mai 1963.
-Verordnung betreffend Aufstellen von Wohnwagen und Autos auf privatem Grund vom 29. März 1966.
-Verordnung betreffend den Arbeiterschutz und die Unfallverhütung bei Bauten vom 27. Juni 1914
-
-Bau- und Planungsverordnung
-
-730.110
 
 (3.Teil)III. Geänderte Erlasse
 § 108. 135)
@@ -2108,11 +2098,11 @@ Bau- und Planungsverordnung
 
 136)
 
-43
+42
+
+Bau- und Planungsverordnung
 
 730.110
-
-Hochbauten
 
 § 118. 145)
 
@@ -2122,4 +2112,4 @@ Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2001 wirksam.
 
 § 118 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 
-44
+43
