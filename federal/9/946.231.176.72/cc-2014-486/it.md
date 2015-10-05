@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150701-it-pdf-a.pdf"
+version: "2015-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20151006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20151006-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire l’aggiramento
 delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 1° luglio 2015)
+del 27 agosto 2014 (Stato 6 ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -77,7 +77,8 @@ Art. 1a7
 
 Commercio con l’estero
 
-Importazione di armi da fuoco, munizioni, esplosivi, pezzi pirotecnici e polvere da fuoco dalla Russia e dall’Ucraina
+Importazione di armi da fuoco, munizioni, esplosivi, pezzi
+pirotecnici e polvere da fuoco dalla Russia e dall’Ucraina
 
 1 È vietato importare dalla Russia e dall’Ucraina:
 
@@ -1547,9 +1548,8 @@ alle misure finanziarie
 
 22
 
-L’all. e le sue mod. non sono pubblicati nella RU (RU 2014 4059 4701, 2015 809 e
-1015).
-È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
+L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 e 3821).
+È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
 Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
 
