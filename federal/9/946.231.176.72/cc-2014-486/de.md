@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150701-de-pdf-a.pdf"
+version: "2015-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20151006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20151006-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen zur Vermeidung der Umgehung
 internationaler Sanktionen im Zusammenhang
 mit der Situation in der Ukraine
-vom 27. August 2014 (Stand am 1. Juli 2015)
+vom 27. August 2014 (Stand am 6. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1
@@ -1286,7 +1286,8 @@ gegen die sich die Finanzmassnahmen richten
 22
 
 Der Anhang und seine Änd. werden in der AS nicht veröffentlicht (AS 2014 4059 4701,
-2015 809 1015). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+2015 809 1015 3821). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 Massnahmen zur Vermeidung der Umgehung internationaler
 Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
