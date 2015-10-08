@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2015-08-28"
-source: "https://www.lexfind.ch/tolv/123372/it"
+version: "2015-10-09"
+source: "https://www.lexfind.ch/tolv/123374/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -731,7 +731,7 @@ NO
 aggiudicazione mandati di prestazione per progettazione CdS
 
 fino a fr. 10’000.–
-SL/Area di program./
+SL / Area di program./
 capi progetto
 fino a fr. 30’000.– SL
 fino a fr. 50’000.– DR
@@ -1993,20 +1993,6 @@ L
 
 2.5.4.1
 
-80 cpv. 2
-
-deroghe durata ore-lezione
-
-CdS
-
-DECS
-
-NO
-
-L
-
-2.5.4.1
-
 34
 
 calcolo sussidi ai comuni sugli stipendi dei docenti
@@ -2016,6 +2002,20 @@ CdS
 DS
 
 SI
+
+L
+
+2.5.4.1
+
+80 cpv. 2
+
+deroghe durata ore-lezione
+
+CdS
+
+DECS
+
+NO
 
 VOLUME 5
 Atto
@@ -2136,7 +2136,7 @@ Oggetto
 
 Competenza
 originaria
-la responsabilità per l’assunzione, la gestione e la firma di SL/SRU
+la responsabilità per l’assunzione, la gestione e la firma di SL / SRU
 tutti i rapporti contrattuali di lavoro con il personale di
 pulizia
 
@@ -2144,7 +2144,7 @@ Delega a
 
 Reclamo
 
-Sezione della logistica/
+Sezione della logistica /
 Sezione delle risorse umane
 
 NO
@@ -2337,7 +2337,8 @@ L
 
 6.1.1.1
 
-23 cpv. 1, revoca delle autorizzazioni al libero esercizio di una
+23 cpv. 1
+revoca delle autorizzazioni al libero esercizio di una
 Legge
 professione medica universitaria per mancanza requisiti
 sanitaria in
@@ -2356,14 +2357,21 @@ L
 
 6.1.1.1
 
-L
-
-6.1.1.1
-
 23 cpv. 1 in vigilanza sulle persone che esercitano liberamente una
 combinazio professione medica universitaria
 ne con 41
 LPMed
+
+DSS
+
+Medico cantonale
+
+NO
+
+L
+
+6.1.1.1
+
 23 cpv. 1
 riceve le segnalazioni di fatti che potrebbero costituire una
 Legge
@@ -2375,12 +2383,6 @@ LPMed
 
 DSS
 
-Medico cantonale
-
-NO
-
-DSS
-
 Ufficio di sanità
 
 NO
@@ -2389,17 +2391,18 @@ L
 
 6.1.1.1
 
+23 cpv. 1
+misure disciplinari per violazione degli obblighi professionali DSS
+Legge
+da parte di un operatore esercitante una professione
+sanitaria in medica universitaria
+
 DSS, sentito il preavviso della
 Commissione di vigilanza sanitaria
 
 NO
 
-23 cpv. 1, misure disciplinari per violazione degli obblighi professionali DSS
-Legge
-da parte di un operatore esercitante una professione
-sanitaria in medica universitaria
 combinazio
-
 ne con 43
 LPMed
 L
@@ -2500,20 +2503,14 @@ trapianti
 
 Autorità di vigilanza sulle tutele
 
+NO
+
 L
 
 6.1.1.1
 
 23 cpv. 1
-
-Ufficio di sanità coadiuvato dal Medico NO
-
 perseguimento penale
-
-DSS
-
-NO
-
 Legge
 sanitaria in
 combinazio
@@ -2521,9 +2518,7 @@ ne con 70
 Legge sui
 trapianti
 
-cantonale, salvo i casi di particolare
-gravità, di competenza del Ministero
-pubblico
+DSS
 
 L
 
@@ -2604,15 +2599,21 @@ L
 6.1.1.1
 
 23 cpv. 1
-determinazione delle misure di risanamento da adottare per DSS
 Legge
-i locali in cui il valore limite è superato
-sanitaria in
 
 Ufficio di sanità
 
 NO
 
+determinazione delle misure di risanamento da adottare per DSS
+i locali in cui il valore limite è superato
+
+Ufficio di sanità coadiuvato dal Medico NO
+cantonale, salvo i casi di particolare
+gravità, di competenza del Ministero
+pubblico
+
+sanitaria in
 combinazio
 ne con 116
 cpv. 1
@@ -2742,7 +2743,7 @@ L
 6.1.1.1
 
 59 cpv. 2
-lett. c)
+lett. c
 
 verifica delle violazioni delle norme deontologiche
 
@@ -2786,6 +2787,9 @@ L
 
 63 cpv. 2
 
+concessione autorizzazioni d’esercizio terapisti
+complementari
+
 DSS
 
 Ufficio di sanità
@@ -2798,8 +2802,6 @@ L
 
 63a cpv. 2
 
-concessione autorizzazioni d’esercizio terapisti
-complementari
 ricezione documentazione e tipo di attività e attrezzature
 terapisti complementari
 
@@ -2916,6 +2918,8 @@ altri requisiti amministrativi
 
 Ufficio di sanità
 
+NO
+
 L
 
 6.1.1.1
@@ -3007,8 +3011,8 @@ L
 90 Legge
 autorizzazione a fabbricare medicamenti secondo la
 sanitaria in formula magistralis, la formula officinalis o una propria
-combinaformula
-zione con 9
+combinazio formula
+ne con 9
 LATer e 6
 OAM
 
@@ -3025,6 +3029,11 @@ L
 90 Legge
 autorizzazione delle persone di cui all’art. 25 cpv. 1 lett. c
 sanitaria in LATer a utilizzare determinati medicamenti soggetti a
+combinazio prescrizione medica
+ne con 24
+cpv. 3
+LATer e 27a
+OM
 
 CdS
 
@@ -3032,11 +3041,6 @@ Ufficio di sanità
 
 NO
 
-combinazio prescrizione medica
-ne con 24
-cpv. 3
-LATer e 27a
-OM
 L
 
 6.1.1.1
@@ -3044,9 +3048,10 @@ L
 90 Legge
 autorizzazione alla vendita per corrispondenza di
 sanitaria in medicamenti
-combinazione
-con 27 cpv.
-4 LATer, art.
+combinazio
+ne con 27
+cpv. 4
+LATer, art.
 29 OM
 
 CdS
@@ -3061,9 +3066,10 @@ L
 
 90 Legge
 autorizzazione a immagazzinare sangue
-sani-taria in
-combinazione con
-34 LATer
+sanitaria in
+combinazio
+ne con 34
+LATer
 
 CdS
 
@@ -3113,10 +3119,9 @@ L
 
 90 Legge
 adozione di provvedimenti amministrativi in caso di pericolo CdS
-sani-taria in grave e immediato per la salute
-combinazione con
-58 cpv. 5
-LATer
+sanitaria in grave e immediato per la salute
+combinazio
+ne con 58
 
 Farmacista cantonale
 
@@ -3127,17 +3132,20 @@ smercio, della dispensazione e della pubblicità di agenti
 terapeutici; diritto di ottenere prelievi gratuiti; notificazione
 all’Istituto
 
+cpv. 5
+LATer
 L
 
 6.1.1.1
 
 90 Legge
 presentare reclami e fissare un termine adeguato per il
-sani-taria in ripristino della situazione conforme al diritto
-combinazione con
-66 cpv. 2
-lett. a e cpv.
-3 LATer
+sanitaria in ripristino della situazione conforme al diritto
+combinazio
+ne con 66
+cpv. 2 lett. a
+e cpv. 3
+LATer
 
 L
 
@@ -3145,7 +3153,9 @@ L
 
 L
 
-Farmacista cantonale;
+CdS
+
+Farmacista cantonale /
 Ufficio di sanità
 
 NO
@@ -3170,7 +3180,7 @@ NO
 90 Legge
 ordine di distruzione di agenti terapeutici pericolosi per la
 CdS
-sani-taria in salute o non conformi alle disposizioni della presente legge
+sanitaria in salute o non conformi alle disposizioni della presente legge
 combinazio
 ne con 66
 cpv. 2 lett. d
@@ -3188,14 +3198,14 @@ L
 90 Legge
 divieto della dispensazione di agenti terapeutici, la loro
 CdS
-sani-taria in importazione ed esportazione e ordine di ritiro immediato di
+sanitaria in importazione ed esportazione e ordine di ritiro immediato di
 combinazio agenti terapeutici dal mercato o la diffusione di
 ne con 66 raccomandazioni concernenti il comportamento da
 cpv. 2 lett. e assumere al fine di prevenire danni
 e cpv. 3
 LATer
 
-Farmacista cantonale;
+Farmacista cantonale /
 Ufficio di sanità
 
 NO
@@ -3206,13 +3216,11 @@ L
 
 90 Legge
 perseguimento penale
-sani-taria in
+sanitaria in
 combinazio
 ne con 90
 cpv. 2, 3
 LATer
-
-CdS
 
 Ufficio di sanità coadiuvato dal
 NO
@@ -3220,45 +3228,42 @@ Farmacista cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
+CdS
+
 L
 
 6.1.1.1
 
 90 Legge
+autorizzazione a dispensare la «pillola del giorno dopo»
+sanitaria in
+combinazio
+ne con 25c
+OM
 
 CdS
 
 Ufficio di sanità
 
-autorizzazione a dispensare la «pillola del giorno dopo»
-
-CdS
-
 NO
 
-sanitaria in
-combinazio
-ne con 25c
-OM
 L
 
 6.1.1.1
 
 95 cpv. 4
 
-L
-L
-
-6.1.1.1
-6.1.1.1
-
-L
-
 CdS
 
 Ufficio di sanità
 
 NO
+
+L
+L
+
+6.1.1.1
+6.1.1.1
 
 96 cpv. 1
 confisca e altre misure
@@ -3269,6 +3274,8 @@ DSS
 Ufficio di sanità
 
 NO
+
+L
 
 6.1.1.1
 
@@ -3288,7 +3295,7 @@ R
 
 12c
 
-Accreditamento dei fornitori di prestazioni per il
+accreditamento dei fornitori di prestazioni per il
 Programma di screening mammografico
 
 CdS
@@ -3323,6 +3330,11 @@ DL
 promuovere l’incasso e le procedure esecutive delle
 fatture impagate
 
+Istituto
+cantonale di
+anatomia
+patologica
+
 Ufficio esazione e condoni
 
 NO
@@ -3336,10 +3348,6 @@ L
 sussidi alle Associazioni che svolgono delle attività di
 aiuto ai genitori
 
-Istituto
-cantonale di
-anatomia
-patologica
 CdS
 
 Sezione istituti e aiuto domiciliare
@@ -3431,10 +3439,9 @@ Ufficio dell’abitazione
 
 NO
 
-VOLUME 8
-
 multe
 
+VOLUME 8
 Atto
 
 No.
@@ -3463,9 +3470,33 @@ Ufficio del veterinario cantonale
 
 NO
 
+Competenza
+originaria
+CdS
+
 Delega a
 
 Reclamo
+
+Sezione circolazione fino a fr.
+30'000.–
+Segreteria generale fino a fr.
+50'000.–
+Dipartimento fino a fr. 100'000.–
+
+NO
+
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
+fino a fr. 30’000.– DI oltre CdS
+
+NO
 
 DIPARTIMENTO DELLE ISTITUZIONI (DI)
 Atto
@@ -3479,14 +3510,6 @@ acquisto, manutenzione, sostituzione attrezzature
 tecniche dell’Ufficio tecnico della Sezione della
 circolazione
 
-Competenza
-originaria
-CdS
-
-Sezione circolazione fino a fr. 30'000.– NO
-Segreteria generale fino a fr. 50'000.–
-dipartimento fino a fr. 100'000.–
-
 VOLUME 1
 Atto
 
@@ -3495,14 +3518,6 @@ No.
 Art.
 
 Oggetto
-
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
 
 R
 
@@ -3513,10 +3528,6 @@ R
 concessione di sussidi a favore di progetti di
 integrazione, di prevenzione della discriminazione e di
 lotta al razzismo
-
-fino a fr. 30 000.– DI oltre CdS
-
-NO
 
 L
 
@@ -3573,8 +3584,8 @@ ogni spesa concernente la scuola aspiranti gendarmi
 
 CdS
 
-Ufficiale e caposervizio fino a
-fr. 10'000.–
+Ufficiale e caposervizio fino a fr.
+10'000.–
 Comandante fino a fr. 30'000.–
 Dipartimento oltre
 
@@ -3592,8 +3603,8 @@ traslochi, spese varie
 
 CdS
 
-Ufficiale e caposervizio fino a
-fr. 10'000.–
+Ufficiale e caposervizio fino a fr.
+10'000.–
 Comandante fino a fr. 30'000.–
 Dipartimento oltre
 
@@ -3611,8 +3622,8 @@ manutenzione veicoli, apparecchi radio e armi
 
 CdS
 
-Ufficiale e caposervizio fino a
-fr. 10'000.–
+Ufficiale e caposervizio fino a fr.
+10'000.–
 Comandante fino a fr. 30'000.–
 Dipartimento oltre
 
@@ -3630,8 +3641,8 @@ sorveglianza strade nazionali, indennità a interpreti,
 abbonamento e spese rete radioelettrica, partecipazione
 servizio informatica polizia intercantonale
 
-Ufficiale e caposervizio fino a
-fr. 10'000.–
+Ufficiale e caposervizio fino a fr.
+10'000.–
 Comandante fino a fr. 30'000.–
 Dipartimento oltre
 
@@ -3640,6 +3651,9 @@ NO
 L
 
 1.5.4.1
+
+10 cpv. 1, 2
+e3
 
 incorporazione dei militi
 
@@ -3653,8 +3667,6 @@ L
 
 1.5.4.1
 
-10 cpv. 1, 2
-e3
 10 cpv. 4
 
 istituzione delle formazioni specialistiche
@@ -4323,8 +4335,7 @@ L
 
 2.1.1.2
 
-193
-cpv. 3
+193 cpv. 3
 
 approvazione delle convenzioni
 
@@ -4375,7 +4386,7 @@ fideiussione solidale
 
 CdS
 
-DI fino a fr. 200 000.–
+DI fino a fr. 200’000.–
 
 NO
 
@@ -4397,8 +4408,8 @@ L
 
 2.1.2.3
 
-4 5 cpv. 1 6
-cpv. 1
+4, 5 cpv. 1
+6 cpv. 1
 
 calcolo del contributo di livellamento
 
@@ -4412,8 +4423,10 @@ L
 
 2.1.2.3
 
-5 cpv. 2 e 3 6 ripresa del contributo di livellamento e riduzione del
-cpv. 2
+5 cpv. 2 e 3
+6 cpv. 2
+
+ripresa del contributo di livellamento e riduzione del
 moltiplicatore politico
 
 CdS
@@ -4468,7 +4481,7 @@ NO
 
 L
 
-2.1.4.2.
+2.1.4.2
 
 7 cpv. 4
 8 cpv. 1
@@ -4485,7 +4498,7 @@ NO
 
 L
 
-2.1.4.2.
+2.1.4.2
 
 31 cpv. 2 e 3 introduzione nuovo piano contabile armonizzato;
 CdS
@@ -4498,9 +4511,12 @@ NO
 
 L
 
-2.1.4.2.
+2.1.4.2
 
-37 cpv. 3 38 ratifica regolamenti consortili, convenzioni, mandati di
+37 cpv. 3
+38
+
+ratifica regolamenti consortili, convenzioni, mandati di
 prestazione e relative modifiche
 
 CdS
@@ -4511,8 +4527,8 @@ NO
 
 L
 
-2.1.4.2.
-2.1.4.3.
+2.1.4.2
+2.1.4.3
 
 42
 18
@@ -4528,7 +4544,7 @@ NO
 
 L
 
-2.1.4.2.
+2.1.4.2
 
 47 cpv. 7
 
@@ -4543,7 +4559,7 @@ NO
 
 R
 
-2.1.4.2.1.
+2.1.4.2.1
 
 6
 
@@ -4556,7 +4572,7 @@ NO
 
 R
 
-2.1.4.2.1.
+2.1.4.2.1
 
 7
 
@@ -4570,7 +4586,7 @@ CdS
 
 R
 
-2.1.4.2.1.
+2.1.4.2.1
 
 9 cpv. 3
 
@@ -4678,9 +4694,11 @@ Reclamo
 
 Ufficio dell’incasso e delle pene
 alternative per la dilazione e la
-sospensione
+sospensione senza limitazione di
+importo e per il condono fino a fr.
+10’000.–
 Divisione della giustizia per il
-condono fino a fr. 10 000.–
+condono fino a fr. 30’000.–
 
 NO
 
@@ -4716,26 +4734,21 @@ Divisione della giustizia
 
 NO
 
+Art.
+
+Oggetto
+
 Competenza
 originaria
-CdS
 
 Delega a
 
 Reclamo
 
-Divisione della giustizia
-
-NO
-
 VOLUME 4
 Atto
 
 No.
-
-Art.
-
-Oggetto
 
 L
 
@@ -4745,6 +4758,12 @@ L
 
 determinazione dell’ordine di introduzione dei registri
 fondiari definitivi
+
+CdS
+
+Divisione della giustizia
+
+NO
 
 L
 
@@ -4840,6 +4859,8 @@ L
 
 autorità che infligge la multa
 
+DI
+
 Divisione della giustizia
 
 NO
@@ -4851,6 +4872,8 @@ L
 2
 
 applicazione della legge sul credito al consumo
+
+CdS
 
 Divisione della giustizia
 
@@ -4879,9 +4902,6 @@ Reclamo
 Sezione degli enti locali
 
 NO
-
-DI
-CdS
 
 VOLUME 7
 Atto
@@ -4916,7 +4936,7 @@ L
 25
 
 approvazione del regolamento organico speciale per i
-consorzi di sistemazione delle acque, ecc.
+consorzi di sistemazione delle acque, ecc
 
 DIPARTIMENTO DEL TERRITORIO (DT)
 VOLUME 2
@@ -4958,7 +4978,7 @@ progettazione
 
 CdS
 
-DC fino a fr. 50 000.–
+DC fino a fr. 50’000.–
 
 NO
 
@@ -4969,7 +4989,7 @@ L
 26
 
 inizio immediato dei lavori per singole opere a carattere
-urgente come valanghe, frane, alluvioni.
+urgente come valanghe, frane, alluvioni
 
 CdS
 
@@ -4987,8 +5007,8 @@ alienazione di beni immobili patrimoniali
 
 CdS
 
-SAI fino a fr. 50’000.–;
-Servizi generali fino a fr. 100’000.--
+SAI fino a fr. 50’000.–
+Servizi generali fino a fr. 100’000.–
 
 NO
 
@@ -5243,7 +5263,7 @@ L
 7.2.1.2
 7.3.1.1
 
-4, 26
+4, 26,
 39, 43
 
 accordi bonali, RT ed espropriativi per fondi e diritti
@@ -5279,12 +5299,6 @@ L
 
 autorizzazione al deposito e all’abbandono del materiale; DT
 per altri casi speciali
-DT
-
-Area dell’esercizio e della
-manutenzione; DC
-
-NO
 
 L
 
@@ -5296,11 +5310,6 @@ chiusura strade periodo invernale
 
 CdS
 
-Area dell’esercizio e della
-manutenzione
-
-NO
-
 L
 
 7.2.1.2
@@ -5311,7 +5320,17 @@ chiusura strade per lavori
 
 DT
 
+Area dell’esercizio e della
+manutenzione
 DC
+Area dell’esercizio e della
+manutenzione
+
+NO
+
+DC
+
+NO
 
 NO
 
@@ -5349,7 +5368,7 @@ L
 
 7.2.1.4
 
-8 cpv. 1
+8 cpv. 1,
 9 cpv. 1
 
 allestimento del piano cantonale dei sentieri e
@@ -5435,6 +5454,9 @@ L
 
 22
 
+accordi per acquisizione fondi nell’ambito del
+raggruppamento terreni
+
 CdS
 
 SAI fino a fr. 50’000.–
@@ -5446,8 +5468,10 @@ L
 
 7.4.1.1
 
-11 cpv. 1, 17 autorizzazione ad intimare l’offerta di trasporto ed il
-e 44
+11 cpv. 1,
+17 e 44
+
+autorizzazione ad intimare l’offerta di trasporto ed il
 progetto di Comunità tariffale
 
 CdS
@@ -5460,8 +5484,10 @@ L
 
 7.4.1.1
 
-16 e 17 cpv. autorizzazione a stipulare mandati di prestazione e
-4
+16 e
+17 cpv. 4
+
+autorizzazione a stipulare mandati di prestazione e
 contratti per Comunità tariffali, secondo modalità e
 importi dei relativi Decreti legislativi (art. 12 cpv. 1) o
 delle risoluzioni governative (art. 12 cpv. 2)
@@ -5496,9 +5522,6 @@ Sezione forestale
 NO
 
 VOLUME 8
-
-accordi per acquisizione fondi nell’ambito del
-raggruppamento terreni
 
 multe per infrazioni alla legge sulle funi metalliche sino a CdS
 fr. 500.– (1000.– per la recidiva)
@@ -5594,7 +5617,9 @@ L
 
 8 cpv. 2
 
-revoca della patente ottenuta in contrasto all’art. 8 L CC DT
+revoca della patente ottenuta in contrasto all’art. 8 LCC
+
+DT
 
 Ufficio caccia e pesca
 
@@ -5607,6 +5632,8 @@ L
 17 lett. a
 
 estensione provvisoria dei periodi di caccia
+
+CdS
 
 DA
 
@@ -5686,25 +5713,33 @@ L
 
 8.5.1.1
 
-DT
+40 cpv. 1
+lett. a, d, e
 
-8.5.1.1
+concessione contributi e sussidi dal fondo d’intervento
 
 DT
 
 Ufficio caccia e pesca fino a fr.
-10’000.– DA sino a fr. 50’000.–
-DA
+10’000.–
+DA sino a fr. 50’000.–
 
 NO
 
 L
 
-40 cpv. 1 lett. concessione contributi e sussidi dal fondo d’intervento
-a, d, e
+8.5.1.1
+
 41 e seg.
+
 ammonimenti o multe in materia di caccia sino a fr.
 20’000.–
+
+DT
+
+DA
+
+NO
 
 L
 
@@ -5712,16 +5747,12 @@ L
 
 45 cpv. 3
 
-DT
-
-Ufficio caccia e pesca
-
-NO
-
 richiesta di risarcimento dei danni al patrimonio
 faunistico in assenza di procedura contravvenzionale
 
-CdS
+DT
+
+Ufficio caccia e pesca
 
 NO
 
@@ -5808,7 +5839,7 @@ DE
 9.1.1.2
 9.1.2.1.1
 
-36
+36,
 2
 
 approvazione piani di protezione delle captazioni acqua DT
@@ -6032,8 +6063,8 @@ piani di protezione delle captazioni di acqua potabile
 
 CdS
 
-Sez. protezione aria acqua e suolo
-fino a fr. 30’000.–
+Sezione protezione aria acqua e
+suolo fino a fr. 30’000.–
 DA fino a fr. 100’000.–
 
 NO
@@ -6048,8 +6079,8 @@ provvedimenti coattivi
 
 DT
 
-Sez. protezione aria acqua e suolo
-fino a fr. 10’000.–
+Sezione protezione aria acqua e
+suolo fino a fr. 10’000.–
 DA fino a fr. 50’000.–
 
 NO
@@ -6064,8 +6095,8 @@ esecuzione a spese dell’obbligato
 
 CdS
 
-Sez. protezione aria acqua e suolo
-fino a fr. 10’000.–
+Sezione protezione aria acqua e
+suolo fino a fr. 10’000.–
 DA fino a fr. 50’000.–
 
 NO
@@ -6076,7 +6107,7 @@ DL
 9.1.1.2
 9.2.1.7
 
-130
+130,
 8
 
 multe in materia di protezione aria e acqua
@@ -6180,7 +6211,7 @@ autorizzazione alla cessione di terreni bonificati
 
 CdS
 
-SAI fino a fr. 50’000.–;
+SAI fino a fr. 50’000.–
 SG fino a fr. 100’000.–
 
 NO
@@ -6345,5 +6376,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 155; BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011,
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
-BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449.
-L’allegato è aggiornato al 28 agosto 2015.
+BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472.
+L’allegato è aggiornato al 9 ottobre 2015.
