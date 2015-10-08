@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "921.110"
 title: "Regolamento della Legge cantonale sulle foreste"
 lang: "it"
-version: "2012-07-03"
-source: "https://www.lexfind.ch/tolv/115436/it"
+version: "2015-10-09"
+source: "https://www.lexfind.ch/tolv/115439/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21144"
 format: "pdf"
 ---
@@ -616,27 +616,53 @@ rinnovazione del bosco, specialmente di quello con particolare funzione protetti
 concetti regionali di prevenzione dei danni causati dagli ungulati selvatici.
 CAPITOLO V
 Provvedimenti promozionali
-A. Formazione obbligatoria (art. 26 LCFo)
-1La frequentazione di un corso di abilitazione riconosciuto dalla Sezione ed il relativo
-Art. 48
-superamento dell’esame sono obbligatori per chi svolge lavori di taglio ed esbosco a titolo
-professionale e per chi svolge lavori di taglio ed esbosco di oltre 15 m3 all’anno per il proprio
 12
-fabbisogno personale o per quello di terzi.
-2La Sezione, nell’ambito delle offerte annuali di postformazione, organizza i corsi di abilitazione e i
+
+A. Formazione obbligatoria (art. 26 cpv. 2 LCFo)
 13
-relativi esami in collaborazione con le associazioni professionali e gli enti interessati.
-3Sono esonerati dal corso di abilitazione:
-a) i titolari di un attestato di tirocinio pratico di selvicoltore qualora lo stesso abiliti ai lavori di
-taglio e di esbosco;
-b) i titolari di un attestato di frequenza a corsi di taglio ed esbosco equivalenti e riconosciuti;
-c) i titolari di una documentazione che comprovi una pratica professionale nei lavori di taglio ed
-esbosco superiore ai 24 mesi e che hanno superato un esame di idoneità.
-4La Sezione esamina le domande di esonero e rilascia l’attestato di abilitazione.
-5La Sezione verifica il rispetto delle disposizioni riguardanti l’abilitazione. In caso di provata
-inadempienza può essere disposta la sospensione del lavoro.
-6La necessità di un attestato di abilitazione per lavori di taglio ed esbosco deve essere menzionata
-negli atti di appalto.
+1La Sezione, nell’ambito delle proposte annuali di formazione continua, coordina le
+Art. 48
+domande e le offerte e organizza i corsi obbligatori e gli esami di competenza allo scopo di
+prevenire gli infortuni e aumentare la sicurezza degli addetti all’abbattimento di alberi, in
+collaborazione con le organizzazioni forestali e gli enti formatori certificati.
+2I corsi vertono su aspetti tecnici e di sicurezza sul lavoro, secondo le raccomandazioni del gruppo
+di lavoro della divisione foreste dell’Ufficio federale dell’ambiente (UFAM), della Sezione
+concernente la sicurezza sul lavoro della SUVA, dell’Economia forestale Svizzera (EFS) di Soletta
+e del Centro di competenza SPIA e agriss per il mantenimento e la protezione della salute, la
+sicurezza sul lavoro e la prevenzione degli infortuni nell’agricoltura e nei settori affini.
+3Gli enti formatori devono essere certificati “Eduqua” e accreditati, con i capicorso e gli istruttori
+dei corsi, dagli organi della Commissione per il controllo della qualità nel settore forestale (CQF).
+4La Confederazione e il Cantone accordano aiuti finanziari unicamente se i responsabili dei corsi
+sono riconosciuti dalla Commissione per il controllo della qualità nel settore forestale.
+5Sono offerti i seguenti corsi modulari:
+a) corso di taglio E28 con esami di competenza;
+b) corso di taglio E29 con esami di competenza.
+6A dipendenza delle necessità la Sezione o enti formatori certificati possono organizzare altri corsi
+riguardanti la sicurezza sul lavoro.
+7La partecipazione ai corsi di abilitazione E28 e E29 (e/o il superamento dei relativi esami di
+competenza) è obbligatoria per le seguenti categorie di persone:
+a) coloro che svolgono lavori di abbattimento alberi a titolo professionale in aziende o imprese
+forestali (E28 e E29);
+b) coloro che svolgono occasionalmente lavori di abbattimento alberi a titolo professionale in
+altre aziende (E28);
+c) coloro che svolgono lavori di abbattimento alberi per il proprio fabbisogno o per quello di terzi,
+per quantitativi superiori ai 15 m³ all’anno (E28).
+8Sono esonerati dalla procedura di abilitazione:
+a) i titolari di una qualifica professionale federale di selvicoltore AFC o di addetto selvicoltore
+CFP;
+b) i titolari di un corso interaziendale di abbattimento alberi CIA o CIB;
+c) i titolari di un certificato di competenza conseguito negli ultimi 5 anni in corsi equivalenti
+riconosciuti dalla Sezione forestale;
+d) i titolari di una documentazione che comprovi una pratica professionale nei lavori di
+abbattimento alberi svolta negli ultimi 5 anni, pari a 100 giorni lavorativi oppure 250 m ³ di
+legname tagliato e lavorato.
+9La Sezione preavvisa le domande di esonero all’attenzione della Commissione per il controllo
+della qualità nel settore forestale che rilascia i certificati di competenza.
+10La Sezione verifica il rispetto delle disposizioni riguardanti i certificati di competenza per
+l’abilitazione a lavori di abbattimento alberi. In caso di provata inadempienza può essere disposta
+la sospensione dal lavoro.
+11La necessità di un certificato di competenza per l’abilitazione a lavori di abbattimento deve
+essere menzionata negli atti di appalto.
 B. Indagine, ricerca e informazione (art. 27 LCFo)
 1La Sezione coordina e pianifica i rilievi cantonali e regionali riguardanti lo stato del
 Art. 49
@@ -645,6 +671,13 @@ bosco ticinese e ne decide la periodicità.
 sia comprovato un interesse specifico per il bosco ticinese.
 3La Sezione, nell’ambito delle sue competenze, realizza e promuove progetti di informazione
 destinati alla popolazione, ai proprietari di bosco, alle scuole e alle autorità.
+
+12
+13
+
+Nota marginale modificata dal R 14.9.2015; in vigore dal 9.10.2015 - BU 2015, 473.
+Art. modificato dal R 14.9.2015; in vigore dal 9.10.2015 - BU 2015, 473.
+
 C. Uso del legno (art. 28 LCFo)
 Art. 50
 Nell’ambito della promozione e dell’utilizzazione del legno indigeno, la Sezione
@@ -671,29 +704,14 @@ a) Accessibilità al bosco:
 - le infrastrutture di accesso per la produzione di legname, incluso il miglioramento e il
 potenziamento dell’infrastruttura forestale esistente;
 - il montaggio, lo spostamento e lo smontaggio di impianti di teleferica per l’esbosco.
-12
-
-Cpv. modificato dal R 23.12.2008; in vigore dal 9.1.2008 - BU 2009, 13.
-Cpv. modificato dal R 23.12.2008; in vigore dal 9.1.2008 - BU 2009, 13.
-14
-Nota marginale modificata dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
-15
-Art. modificato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
-13
-
-b)
-
-c)
-
-Gestione dei boschi di svago:
+b) Gestione dei boschi di svago:
 - i provvedimenti selvicolturali volti alla creazione e al mantenimento dei boschi di svago;
 - la realizzazione di infrastrutture per l’escursionismo e lo svago in bosco.
-Provvedimenti previsti dal Piano forestale cantonale:
+c) Provvedimenti previsti dal Piano forestale cantonale:
 - gli impianti a scopo energetico che utilizzano legna indigena;
 - la promozione dell’utilizzo del legno da parte di associazioni di categoria;
 - la copertura del deficit di tagli di produzione;
 - i piani di gestione forestale.
-
 F. Mutuo di investimento (art. 31 LCFo)
 1La Sezione decide e coordina la concessione dei crediti forestali d’investimento della
 Art. 53
@@ -720,7 +738,14 @@ Entrata in vigore
 1Il presente regolamento viene pubblicato nel Bollettino ufficiale delle leggi e degli atti
 Art. 56
 esecutivi ed entra in vigore in data 1° gennaio 2003.
+14
+15
+
+Nota marginale modificata dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
+Art. modificato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 730.
+
 2L’entrata in vigore degli articoli 21 e 22 (utilizzazioni dannose) come pure degli articoli 41 (piano
+
 forestale cantonale) e 42 (piano di gestione) del Regolamento della Legge cantonale sulle foreste
 è sospesa fino all’ottenimento dell’approvazione del Dipartimento federale dell’ambiente, dei
 16
