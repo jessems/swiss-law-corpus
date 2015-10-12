@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2015-09-09"
-source: "https://www.lexfind.ch/tolv/123914/it"
+version: "2015-10-13"
+source: "https://www.lexfind.ch/tolv/123919/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -565,6 +565,8 @@ fisioterapisti indipendenti (ASPI) e tarifsuisse - 9 settembre 2015 (BU 2015, 48
 DE conc. la convenzione sottoscritta tra le levatrici rappresentate dalla Federazione svizzera delle
 levatrici, Sezione Ticino, e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) - 9 settembre
 2015 (BU 2015, 483).
+DE conc. gli accordi sul valore del punto TarMed per la remunerazione delle prestazioni
+ambulatoriali presso istituti ospedalieri privati - 13 ottobre 2015 (BU 2015, 527).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
