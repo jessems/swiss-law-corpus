@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2015-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150903/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150903-de-pdf-a.pdf"
+version: "2015-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20151014/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20151014-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 3. September 2015)
+vom 21. Oktober 2014 (Stand am 14. Oktober 2015)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -186,13 +186,10 @@ Afrikanischen Schweinepest infizierten Wildschweinpopulation
 Estland
 
 Die folgenden Gebiete in Estland:
-–
 
 8
 
 4
-
-Kallaste linn;
 
 –
 
@@ -208,19 +205,11 @@ Pärnu linn;
 
 –
 
-Tartu linn;
-
-–
-
 Harjumaa maakond;
 
 –
 
 Läänemaa maakond;
-
-–
-
-Alatskivi vald;
 
 –
 
@@ -232,23 +221,11 @@ Audru vald;
 
 –
 
-Haaslava vald;
-
-–
-
 Halinga vald;
 
 –
 
 Haljala vald;
-
-–
-
-Kambja vald;
-
-–
-
-Kasepää vald;
 
 –
 
@@ -264,49 +241,11 @@ Lavassaare vald;
 
 –
 
-Luunja vald;
-
-–
-
-Mäksa vald;
-
-–
-
-Meeksi vald;
-
-–
-
 Paikuse vald;
 
 –
 
-Pala vald;
-
-–
-
-der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Palamuse vald;
-
-Fassung gemäss Ziff. I der V des BLV vom 1. Sept. 2015, in Kraft seit 3. Sept. 2015
-(AS 2015 2955).
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-–
-
-Peipsiääre vald;
-
-–
-
-Piirissaare vald;
-
-–
-
 Rägavere vald;
-
-–
-
-Saare vald;
 
 –
 
@@ -324,19 +263,9 @@ Sõmeru vald;
 
 Surju vald;
 
-916.443.107
-
-–
-
-der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tabivere vald;
-
 –
 
 Tahkuranna vald;
-
-–
-
-der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tartu vald;
 
 –
 
@@ -352,15 +281,17 @@ Tõstamaa vald;
 
 –
 
-Vara vald;
-
-–
-
 Varbla vald;
 
 –
 
 Vihula vald;
+
+Fassung gemäss Ziff. I der V des BLV vom 12. Okt. 2015, in Kraft seit 14. Okt. 2015
+(AS 2015 3943).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -368,13 +299,11 @@ Vinni vald;
 
 –
 
-Viru-Nigula vald;
-
-–
-
-Võnnu vald.
+Viru-Nigula vald.
 
 1.2
+
+916.443.107
 
 Lettland
 
@@ -415,9 +344,6 @@ Jaunjelgavas novads;
 
 Ķeguma novads;
 
-5
-
-916.443.107
 –
 
 Lielvārdes novads;
@@ -460,8 +386,6 @@ Viesītes novads.
 
 1.3
 
-Landwirtschaftliche Produktion
-
 Litauen
 
 Die folgenden Gebiete in Litauen:
@@ -478,6 +402,11 @@ Pakruojo;
 –
 
 im Panevežys rajono savivaldybė die seniūnijos Krekenavos, Upytės, Naujamiesčio und Smilgių;
+5
+
+916.443.107
+
+Landwirtschaftliche Produktion
 
 –
 
@@ -518,14 +447,9 @@ Marijampolė savivaldybė.
 Polen
 
 Die folgenden Gebiete in Polen:
-In der Woiwodschaft Podlachien (Podlaskie):
+In der województwo podlaskie:
 
 6
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.107
 
 –
 
@@ -585,8 +509,13 @@ powiat M. Suwałki;
 
 powiat moniecki.
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 2
 2.1
+
+916.443.107
 
 Risiko hervorgerufen durch die mit dem Virus der
 Afrikanischen Schweinepest infizierte Wildschweinpopulation
@@ -595,7 +524,15 @@ Estland
 Die folgenden Gebiete in Estland:
 –
 
+Kallaste linn;
+
+–
+
 Rakvere linn;
+
+–
+
+Tartu linn;
 
 –
 
@@ -619,17 +556,27 @@ Raplamaa maakond;
 
 –
 
+der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Palamuse vald;
+
+–
+
+der westlich der Strasse Nr. 24126 gelegene Teil der Pärsti vald;
+
+–
+
 der westlich der Strasse Nr. 49 gelegene Teil der Suure-Jaani vald;
+
+–
+
+der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tabivere vald;
 
 –
 
 der nordöstlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tamsalu vald;
 
-7
+–
 
-916.443.107
-
-Landwirtschaftliche Produktion
+der östlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tartu vald;
 
 –
 
@@ -641,6 +588,10 @@ Nr. 24156, dann die Strasse Nr. 24156 bis zur Querung des Flusses Verilaske, dan
 –
 
 Abja vald;
+
+–
+
+Alatskivi vald;
 
 –
 
@@ -656,7 +607,15 @@ Kadrina vald;
 
 –
 
+Kambja vald;
+
+–
+
 Karksi vald;
+
+–
+
+Kasepää vald;
 
 –
 
@@ -664,7 +623,30 @@ Kõpu vald;
 
 –
 
-Pärsti vald;
+Luunja vald;
+
+–
+
+Mäksa vald;
+
+7
+
+916.443.107
+–
+
+Meeksi vald;
+
+–
+
+Pala vald;
+
+–
+
+Peipsiääre vald;
+
+–
+
+Piirissaare vald;
 
 –
 
@@ -676,13 +658,27 @@ Saarde vald;
 
 –
 
+Saare vald;
+
+–
+
 Tapa vald;
 
 –
 
-Vändra vald.
+Vändra vald;
+
+–
+
+Vara vald;
+
+–
+
+Võnnu vald.
 
 2.2
+
+Landwirtschaftliche Produktion
 
 Lettland
 
@@ -754,9 +750,6 @@ Ilūkstes novads;
 
 Jaunpiebalgas novads;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Jēkabpils novads;
@@ -772,6 +765,9 @@ Kokneses novads;
 –
 
 Krustpils novads;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -849,7 +845,8 @@ im Jonava rajono savivaldybė die seniūnijos Šilų und Bukonių, in der seniū
 –
 
 im Kaišiadorys rajono savivaldybė die seniūnijos Kaišiadorių apylinkės,
-Kruonio, Nemaitonių, Paparčių, Žąslių, Žiežmarių, Žiežmarių apylinkės sowie der südlich der Strasse N. A1 gelegene Teil der seniūnija Rumšiškių;
+Kruonio, Nemaitonių, Paparčių, Žąslių, Žiežmarių, Žiežmarių apylinkės
+sowie der südlich der Strasse N. A1 gelegene Teil der seniūnija Rumšiškių;
 
 –
 
@@ -857,12 +854,6 @@ im Kaunas rajono savivaldybė die seniūnijos Akademijos, Alšėnų, Babtų,
 Batniavos, Čekiškės, Domeikavos, Ežerėlio, Garliavos, Garliavos apylinkių,
 Kačerginės, Kulautuvos, Linksmakalnio, Raudondvario, Ringaudų, Rokų,
 Samylų, Taurakiemio, Užliedžių, Vilkijos, Vilkijos apylinkių und Zapyškio;
-
-9
-
-916.443.107
-
-Landwirtschaftliche Produktion
 
 –
 
@@ -873,6 +864,12 @@ Kėdainių miesto;
 
 im Panevėžys rajono savivaldybė die seniūnijos Karsakiškio, Miežiškių,
 Paįstrio, Panevėžio, Ramygalos, Raguvos, Vadoklių und Velžio;
+
+9
+
+916.443.107
+
+Landwirtschaftliche Produktion
 
 –
 
@@ -948,7 +945,7 @@ Elektrėnai savivaldybė.
 Polen
 
 Die folgenden Gebiete in Polen:
-In der Woiwodschaft Podlachien (Podlaskie):
+In der województwo podlaskie:
 
 10
 
@@ -968,11 +965,6 @@ und Sidra;
 
 im powiat sejnénski die gminy Giby und Sejny mit der Stadt Sejny;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.107
-
 –
 
 im powiat augustowski die gminy Lipsk und Płaska;
@@ -981,14 +973,19 @@ im powiat augustowski die gminy Lipsk und Płaska;
 
 im powiat hajnowski die gminy Narew, Narewka und Białowieża.
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 3
 
 3.1
 
+916.443.107
+
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
-Schweinepest infizierte Schweinehaltungsbetriebe und durch
-die mit diesem Virus infizierte Wildschweinpopulation: Gebiete
-mit instabiler epidemiologischer Lage
+Schweinepest infizierte Schweinehaltungsbetriebe und durch die
+mit diesem Virus infizierte Wildschweinpopulation: Gebiete mit
+instabiler epidemiologischer Lage
 Estland
 
 Die folgenden Gebiete in Estland:
@@ -1026,6 +1023,10 @@ der westlich der Bahnlinie Tallinn–Tartu gelegene Teil der Palamuse vald;
 
 –
 
+der östlich der Strasse Nr. 24126 gelegene Teil der Pärsti vald;
+
+–
+
 der östlich der Strasse Nr. 49 gelegene Teil der Suure-Jaani vald;
 
 –
@@ -1043,9 +1044,9 @@ der westlich der Bahnlinie Tallinn–Tartu gelegene Teil der Tartu vald;
 –
 
 der Teil der Viiratsi vald, der östlich der Linie gelegen ist, die gebildet wird
-durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse Nr.
-24156, dann die Strasse Nr. 24156 bis zur Querung des Flusses Verilaske,
-dann den Fluss Verilaske bis zur südlichen Grenze der vald;
+durch den westlichen Teil der Strasse Nr. 92 bis zur Kreuzung mit der
+Strasse Nr. 155, dann die Strasse Nr. 155 bis zur Kreuzung mit der Strasse
+Nr. 24156, dann die Strasse Nr. 24156 bis zur Querung des Flusses Verilaske, dann den Fluss Verilaske bis zur südlichen Grenze der vald;
 
 –
 
@@ -1082,9 +1083,7 @@ Pajusi vald;
 –
 
 Põltsamaa vald;
-11
 
-916.443.107
 –
 
 Puhja vald;
@@ -1093,6 +1092,9 @@ Puhja vald;
 
 Puurmani vald;
 
+11
+
+916.443.107
 –
 
 Rakke vald;
@@ -1219,9 +1221,6 @@ Strenču novads;
 
 Valkas novads;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Vārkavas novads;
@@ -1229,6 +1228,9 @@ Vārkavas novads;
 –
 
 Viļānu novads;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -1338,7 +1340,7 @@ Landwirtschaftliche Produktion
 Polen
 
 Die folgenden Gebiete in Polen:
-In der Woiwodschaft Podlachien (Podlaskie):
+In der województwo podlaskie:
 
 4
 
@@ -1351,8 +1353,8 @@ im powiat białostocki die gminy Gródek und Michałowo;
 im powiat sokólski die gminy Krynki, Kuźnica, Sokółka und Szudziałowo.
 
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
-Schweinepest infizierte Schweinehaltungsbetriebe und durch
-die mit diesem Virus infizierte Wildschweinpopulation: Gebiete,
+Schweinepest infizierte Schweinehaltungsbetriebe und durch die
+mit diesem Virus infizierte Wildschweinpopulation: Gebiete,
 in denen die Krankheit endemisch vorkommt
 
 Die folgenden Gebiete in Italien:
