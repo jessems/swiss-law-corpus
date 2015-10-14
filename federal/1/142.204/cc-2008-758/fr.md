@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151001-fr-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 1er octobre 2015)
+du 22 octobre 2008 (Etat le 15 octobre 2015)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -2076,8 +2076,8 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1
 Entrée et octroi de visas. O
 
 142.204
-Annexe 1
-(art. 1, al. 2)
+Annexe 1145
+(art. 1, al. 3)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
@@ -2087,41 +2087,53 @@ Les accords d’association à Schengen comprennent les accords suivants:
 147
 148
 149
+150
+151
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)145;
+Schengen146;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs146;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs147;
 
 c.
+
+Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
+la Confédération suisse sur la participation de ces Etats aux travaux des
+comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
+développement de l’acquis de Schengen148;
+
+d.
 
 Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège147;
-
-d.
-
-Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne148;
+d’asile introduite en Suisse, en Islande ou en Norvège149;
 
 e.
 
-Protocole du 28 février 2008 entre l’Union européenne, la Communauté européenne, la Confédération suisse et la Principauté de Liechtenstein sur
-l’adhésion de la Principauté de Liechtenstein à l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur
-l’association de la Confédération suisse à la mise en œuvre, à l’application et
-au développement de l’acquis de Schengen149.
+Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
+Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
+instituant la Communauté européenne150;
 
+f.
+
+Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
+l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
+développement de l’acquis de Schengen151.
+
+Nouvelle teneur selon le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015
+(RO 2015 3723).
 RS 0.362.31
 RS 0.362.1
+RS 0.362.11
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
@@ -2132,7 +2144,7 @@ RS 0.362.311
 
 Migration
 
-Annexe 2150
+Annexe 2152
 (art. 4, let. a)
 
 Etats dont les ressortissants sont soumis à l’obligation de visa dès
@@ -2145,7 +2157,7 @@ Monténégro
 Serbie
 Taïwan (Taipei chinois)
 
-150
+152
 
 30
 
@@ -2156,7 +2168,7 @@ Introduite par le ch. II de l’O du 12 juin 2015, en vigueur depuis le 1er juil
 
 Entrée et octroi de visas. O
 
-Annexe 3151
+Annexe 3153
 (art. 4, let. b)
 
 Etats et collectivités territoriales dont les ressortissants sont
@@ -2228,7 +2240,7 @@ Maurice
 Mexique
 Nicaragua
 
-151
+153
 
 Introduite par le ch. II de l’O du 12 juin 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 1867).
