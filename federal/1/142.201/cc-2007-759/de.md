@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20150901-de-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20151015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20151015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. September 2015)
+vom 24. Oktober 2007 (Stand am 15. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -186,8 +186,7 @@ Ausweis bezeichnete Gebiet berechtigt ist;
 c.
 
 andere Ausweise, die Gewähr dafür bieten, dass die Inhaberin oder der Inhaber damit jederzeit ein genügendes Ausweispapier erhalten kann, das zur
-Einreise in den ausstellenden Staat oder in das im Ausweis bezeichnete
-Gebiet berechtigt.
+Einreise in den ausstellenden Staat oder in das im Ausweis bezeichnete Gebiet berechtigt.
 
 2 Bei der Anmeldung muss kein gültiges ausländisches Ausweispapier vorgelegt
 
@@ -2727,8 +2726,7 @@ oder Behandlung erforderlich sind
 
 rigen der Gesundheitsberufe oder Personen, die einem entsprechenden Berufsgeheimnis unterliegen, und nur mit ausdrücklicher Einwilligung der betroffenen Person oder ihres Vertreters oder ihrer Vertreterin übermittelt werden. Ist die betroffene
 Person aus physischen oder rechtlichen Gründen ausserstande, ihre Einwilligung zu
-geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der
-betroffenen Person oder einer Drittperson erfordert.
+geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der betroffenen Person oder einer Drittperson erfordert.
 3 Das Verfahren der Datenübermittlung richtet sich nach den Artikeln 31 und 32 der
 
 Verordnung (EU) Nr. 604/201387 und nach den Artikeln 8 Absatz 3 und 15a der
@@ -3542,9 +3540,10 @@ Fassung gemäss Ziff. II der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
 
 50
 
+142.201
+
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-142.201
 Anhang 3123
 (Art. 1 Abs. 2)
 
@@ -3552,16 +3551,19 @@ Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
 123
+
 124
 125
 126
 127
 128
+129
 
 a.
 
-Abkommen vom 26. Oktober 2004124 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
-und Entwicklung des Schengen-Besitzstands (SAA);
+Abkommen vom 26. Oktober 2004124 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
+Entwicklung des Schengen-Besitzstands;
 
 b.
 
@@ -3570,27 +3572,34 @@ dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über 
 
 c.
 
-Übereinkommen vom 17. Dezember 2004126 zwischen der Schweizerischen
+Vereinbarung vom 22. September 2011126 zwischen der Europäischen Union
+sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
+Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
+dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission
+bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+
+d.
+
+Übereinkommen vom 17. Dezember 2004127 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
-d.
-
-Abkommen vom 28. April 2005127 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
-und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-
 e.
 
-Protokoll vom 28. Februar 2008128 zwischen der Europäischen Union, der
-Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
-dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
-Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+Abkommen vom 28. April 2005128 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
-Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
+f.
+
+Protokoll vom 28. Februar 2008129 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
+der Europäischen Union und der Europäischen Gemeinschaft über die AssoEingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin)
+(AS 2008 5421). Fassung gemäss Ziff. I der V vom 18. Sept. 2015, in Kraft seit
+15. Okt. 2015 (AS 2015 3721).
 SR 0.362.31
 SR 0.362.1
+SR 0.362.11
 SR 0.362.32
 SR 0.362.33
 SR 0.362.311
@@ -3601,43 +3610,47 @@ SR 0.362.311
 
 Migration
 
-Anhang 4129
+ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+52
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+Anhang 4130
 (Art. 1 Abs. 3)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-129
-
 130
+
 131
 132
 133
-
-52
+134
 
 a.
 
-Abkommen vom 26. Oktober 2004130 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 2004131 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 2004131 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004132 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 2008132 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
-der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
-Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+Protokoll vom 28. Februar 2008133 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
+der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 2008133 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Protokoll vom 28. Februar 2008134 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
 
@@ -3648,3 +3661,11 @@ SR 0.142.392.68
 SR 0.362.32
 SR 0.142.393.141
 SR 0.142.395.141
+
+53
+
+142.201
+
+54
+
+Migration
