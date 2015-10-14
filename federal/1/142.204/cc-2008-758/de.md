@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151001-de-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 1. Oktober 2015)
+vom 22. Oktober 2008 (Stand am 15. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -2040,8 +2040,8 @@ Die Änderung kann unter AS 2008 5441 konsultiert werden.
 
 Migration
 
-Anhang 1
-(Art. 1 Abs. 2)
+Anhang 1145
+(Art. 1 Abs.3)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
@@ -2051,49 +2051,73 @@ Die Schengen-Assoziierungsabkommen umfassen:
 147
 148
 149
+150
+151
 
 30
 
 a.
 
-Abkommen vom 26. Oktober 2004145 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
-und Entwicklung des Schengen-Besitzstands (SAA);
+Abkommen vom 26. Oktober 2004146 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
+Entwicklung des Schengen-Besitzstands;
 
 b.
 
-Abkommen vom 26. Oktober 2004146 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 2004147 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 2004147 zwischen der Schweizerischen
+Vereinbarung vom 22. September 2011148 zwischen der Europäischen Union
+sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
+Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
+dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission
+bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+
+d.
+
+Übereinkommen vom 17. Dezember 2004149 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
-d.
-
-Abkommen vom 28. April 2005148 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
-und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-
 e.
 
-Protokoll vom 28. Februar 2008149 zwischen der Europäischen Union, der
-Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
-dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
-Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+Abkommen vom 28. April 2005150 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
+Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
+Gemeinschaft basieren;
 
+f.
+
+Protokoll vom 28. Februar 2008151 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
+der Europäischen Union und der Europäischen Gemeinschaft über die
+
+Fassung gemäss Ziff. I der V vom 18. Sept. 2015, in Kraft seit 15. Okt. 2015
+(AS 2015 3723).
 SR 0.362.31
 SR 0.362.1
+SR 0.362.11
 SR 0.362.32
 SR 0.362.33
 SR 0.362.311
 
-142.204
-
 Einreise und Visumerteilung. V
 
-Anhang 2150
+142.204
+
+Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung,
+Anwendung und Entwicklung des Schengen-Besitzstands.
+
+31
+
+142.204
+
+Migration
+
+Anhang 2152
 (Art. 4 Bst. a)
 
 Staaten, deren Staatsangehörige ab dem ersten Tag der
@@ -2106,18 +2130,18 @@ Montenegro
 Serbien
 Taiwan (Chinesisches Taipei)
 
-150
+152
+
+32
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1867).
 
-31
-
 142.204
 
-Migration
+Einreise und Visumerteilung. V
 
-Anhang 3151
+Anhang 3153
 (Art. 4 Bst. b)
 
 Staaten und Gebietskörperschaften, deren Angehörige ab dem
@@ -2186,9 +2210,15 @@ Nicaragua
 Panama
 Paraguay
 Republik Korea
-151
-
-32
+153
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1867).
+
+33
+
+142.204
+
+34
+
+Migration
