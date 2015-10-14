@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Verordnung vom 24. Oktober 2007 über die Gebühren zum Ausländer- und Integrationsgesetz (Gebührenverordnung AIG, GebV-AIG)"
 short: "GebV-AIG"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20151001-de-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20151015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20151015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 142.209
 
 (Gebührenverordnung AuG, GebV-AuG)
-vom 24. Oktober 2007 (Stand am 1. Oktober 2015)
+vom 24. Oktober 2007 (Stand am 15. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 123 Absatz 2 des Bundesgesetzes vom 16. Dezember 20051
@@ -541,9 +541,10 @@ Eingefügt durch Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kra
 [AS 1987 784, 1995 5266, 1998 194 Art. 30 847, 2002 3985, 2003 1380 Art. 18 Ziff. 2
 4331, 2004 1569 Ziff. II 4, 2006 1945 Anhang Ziff. 3 3363 4869]
 
+142.209
+
 Gebührenverordnung AuG
 
-142.209
 Anhang33
 (Art. 1 Abs. 2)
 
@@ -551,16 +552,19 @@ Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
 33
+
 34
 35
 36
 37
 38
+39
 
 a.
 
-Abkommen vom 26. Oktober 200434 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
-und Entwicklung des Schengen-Besitzstands (SAA);
+Abkommen vom 26. Oktober 200434 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
+Entwicklung des Schengen-Besitzstands;
 
 b.
 
@@ -569,27 +573,37 @@ dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über 
 
 c.
 
-Übereinkommen vom 17. Dezember 200436 zwischen der Schweizerischen
+Vereinbarung vom 22. September 201136 zwischen der Europäischen Union
+sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
+Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
+dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission
+bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+
+d.
+
+Übereinkommen vom 17. Dezember 200437 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
-d.
-
-Abkommen vom 28. April 200537 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
-und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-
 e.
 
-Protokoll vom 28. Februar 200838 zwischen der Europäischen Union, der
-Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
-dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
-Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+Abkommen vom 28. April 200538 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
+Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
+Gemeinschaft basieren;
 
-Eingefügt durch Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
+f.
+
+Protokoll vom 28. Februar 200839 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
+der Europäischen Union und der Europäischen Gemeinschaft über die
+Eingefügt durch Ziff. I 2 der V vom 22. Okt. 2008 (Schengen und Dublin)
+(AS 2008 5421). Fassung gemäss Ziff. I der V vom 18. Sept. 2015, in Kraft seit
+15. Okt. 2015 (AS 2015 3725).
 SR 0.362.31
 SR 0.362.1
+SR 0.362.11
 SR 0.362.32
 SR 0.362.33
 SR 0.362.311
@@ -598,6 +612,9 @@ SR 0.362.311
 
 142.209
 
-10
-
 Migration
+
+Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung,
+Anwendung und Entwicklung des Schengen-Besitzstands.
+
+10
