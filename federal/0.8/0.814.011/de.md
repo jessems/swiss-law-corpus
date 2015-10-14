@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen)"
 lang: "de"
-version: "2011-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20110110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20110110-de-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20151015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20151015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Juli 2003
 Inkrafttreten für die Schweiz am 16. Februar 2005
 
-(Stand am 10. Januar 2011)
+(Stand am 15. Oktober 2015)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -32,6 +32,7 @@ geleitet von Artikel 3 des Übereinkommens,
 in Anwendung des durch Beschluss 1/CP.1 der Konferenz der Vertragsparteien des
 Übereinkommens auf ihrer ersten Tagung angenommenen Berliner Mandats,
 sind wie folgt übereingekommen:
+
 Art. 1
 Für die Zwecke dieses Protokolls finden die in Artikel 1 des Übereinkommens
 enthaltenen Begriffsbestimmungen Anwendung. Darüber hinaus
@@ -98,7 +99,8 @@ Verkehrsbereich;
 
 SR 0.814.021
 
-Klimaänderungen. Prot. von Kyoto
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
 
 0.814.011
 
@@ -118,12 +120,8 @@ Begrenzung oder Reduktion der Emissionen von nicht durch das Montrealer Protokol
 Rahmen der Internationalen Zivilluftfahrt-Organisation beziehungsweise der Internationalen Seeschifffahrts-Organisation fort.
 3. Die in Anhang I aufgeführten Vertragsparteien sind – unter Berücksichtigung des
 Artikels 3 des Übereinkommens – bestrebt, die Politiken und Massnahmen auf
-Grund dieses Artikels in einer Weise umzusetzen, dass die nachteiligen Auswirkungen so gering wie möglich gehalten werden, darunter auch die nachteiligen Auswirkungen der Klimaänderungen, die Auswirkungen auf den Welthandel und die Auswirkungen auf den Sozialbereich, die Umwelt und die Wirtschaft anderer
-Vertragsparteien, vor allem der Vertragsparteien, die Entwicklungsländer sind, und
-insbesondere derjenigen, die in Artikel 4 Absätze 8 und 9 des Übereinkommens
-bezeichnet sind. Die als Tagung der Vertragsparteien dieses Protokolls dienende
-Konferenz der Vertragsparteien kann gegebenenfalls weitere Schritte zur Förderung
-der Durchführung der Bestimmungen dieses Absatzes unternehmen.
+Grund dieses Artikels in einer Weise umzusetzen, dass die nachteiligen Auswirkungen so gering wie möglich gehalten werden, darunter auch die nachteiligen Auswirkungen der Klimaänderungen, die Auswirkungen auf den Welthandel und die Auswirkungen auf den Sozialbereich, die Umwelt und die Wirtschaft anderer Vertragsparteien, vor allem der Vertragsparteien, die Entwicklungsländer sind, und insbesondere derjenigen, die in Artikel 4 Absätze 8 und 9 des Übereinkommens bezeichnet sind. Die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz
+der Vertragsparteien kann gegebenenfalls weitere Schritte zur Förderung der Durchführung der Bestimmungen dieses Absatzes unternehmen.
 4. Beschliesst die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der Vertragsparteien, dass es nützlich wäre, irgendwelche der in Absatz 1
 Buchstabe a genannten Politiken und Massnahmen unter Berücksichtigung der
 unterschiedlichen nationalen Gegebenheiten und der möglichen Auswirkungen zu
@@ -132,13 +130,13 @@ und Massnahmen festzulegen.
 Art. 3
 1. Die in Anhang I aufgeführten Vertragsparteien sorgen einzeln oder gemeinsam
 dafür, dass ihre gesamten anthropogenen Emissionen der in Anhang A aufgeführten
-Treibhausgase in Kohlendioxidäquivalenten die ihnen zugeteilten Mengen, berechnet auf der Grundlage ihrer in Anhang B niedergelegten quantifizierten Emissionsbegrenzungs- und -reduktionsverpflichtungen und in Übereinstimmung mit diesem
-3
+Treibhausgase in Kohlendioxidäquivalenten die ihnen zugeteilten Mengen, berechnet auf der Grundlage ihrer in Anhang B niedergelegten quantifizierten Emissions3
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
+begrenzungs- und -reduktionsverpflichtungen und in Übereinstimmung mit diesem
 Artikel, nicht überschreiten, mit dem Ziel, innerhalb des Verpflichtungszeitraums
 2008 bis 2012 ihre Gesamtemissionen solcher Gase um mindestens 5 Prozent unter
 das Niveau von 1990 zu senken.
@@ -175,13 +173,14 @@ Vertragsparteien, deren Basisjahr oder Basiszeitraum in Anwendung des Beschlusse
 wurde, verwenden dieses Basisjahr oder diesen Basiszeitraum bei der Erfüllung ihrer
 in diesem Artikel genannten Verpflichtungen. Jede andere in Anhang I aufgeführte
 und im Übergang zur Marktwirtschaft befindliche Vertragspartei, die ihre erste
-nationale Mitteilung nach Artikel 12 des Übereinkommens noch nicht vorgelegt hat,
 4
 
-Klimaänderungen. Prot. von Kyoto
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
 
 0.814.011
 
+nationale Mitteilung nach Artikel 12 des Übereinkommens noch nicht vorgelegt hat,
 kann der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der
 Vertragsparteien auch notifizieren, dass sie ein anderes, vergangenes Basisjahr oder
 einen anderen, vergangenen Basiszeitraum als 1990 bei der Erfüllung ihrer in diesem Artikel genannten Verpflichtungen anzuwenden gedenkt. Die als Tagung der
@@ -206,7 +205,6 @@ eine Vertragspartei nach Artikel 6 oder Artikel 17 von einer anderen Vertragspar
 erwirbt, werden der der erwerbenden Vertragspartei zugeteilten Menge hinzugerechnet.
 11. Alle Emissionsreduktionseinheiten oder jeder Teil einer zugeteilten Menge, die
 eine Vertragspartei nach Artikel 6 oder Artikel 17 einer anderen Vertragspartei überträgt, werden von der der übertragenden Vertragspartei zugeteilten Menge abgezogen.
-12. Alle zertifizierten Emissionsreduktionen, die eine Vertragspartei nach Artikel 12 von einer anderen Vertragspartei erwirbt, werden der der erwerbenden Vertragspartei zugeteilten Menge hinzugerechnet.
 
 5
 
@@ -214,6 +212,7 @@ eine Vertragspartei nach Artikel 6 oder Artikel 17 einer anderen Vertragspartei 
 
 Schutz des ökologischen Gleichgewichts
 
+12. Alle zertifizierten Emissionsreduktionen, die eine Vertragspartei nach Artikel 12 von einer anderen Vertragspartei erwirbt, werden der der erwerbenden Vertragspartei zugeteilten Menge hinzugerechnet.
 13. Sind die Emissionen einer in Anhang I aufgeführten Vertragspartei in einem
 Verpflichtungszeitraum niedriger als die ihr zugeteilte Menge nach diesem Artikel,
 so wird diese Differenz auf Ersuchen dieser Vertragspartei der ihr zugeteilten Menge
@@ -243,16 +242,17 @@ einer Organisation der regionalen Wirtschaftsintegration handeln, lässt eine Ä
 bestehenden Verpflichtungen aus dem Protokoll unberührt. Jede Änderung der
 Zusammensetzung der Organisation betrifft nur diejenigen in Artikel 3 genannten
 Verpflichtungen, die nach dieser Änderung beschlossen werden.
-5. Gelingt es den Parteien einer solchen Vereinbarung nicht, ihr zusammengefasstes
-Gesamtniveau der Emissionsreduktionen zu erreichen, so ist jede von ihnen für ihr
-in der Vereinbarung vorgesehenes eigenes Emissionsniveau verantwortlich.
 
 6
 
-Klimaänderungen. Prot. von Kyoto
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
 
 0.814.011
 
+5. Gelingt es den Parteien einer solchen Vereinbarung nicht, ihr zusammengefasstes
+Gesamtniveau der Emissionsreduktionen zu erreichen, so ist jede von ihnen für ihr
+in der Vereinbarung vorgesehenes eigenes Emissionsniveau verantwortlich.
 6. Wenn gemeinsam handelnde Vertragsparteien im Rahmen und zusammen mit
 einer Organisation der regionalen Wirtschaftsintegration handeln, die selbst Vertragspartei dieses Protokolls ist, ist jeder Mitgliedstaat dieser Organisation der
 regionalen Wirtschaftsintegration einzeln sowie zusammen mit der nach Artikel 24
@@ -286,15 +286,15 @@ durch Senken werden die von der Zwischenstaatlichen Sachverständigengruppe für
 Klimaänderungen angenommenen und von der Konferenz der Vertragsparteien auf
 ihrer dritten Tagung vereinbarten globalen Treibhauspotenziale verwendet. Das
 Treibhauspotenzial jedes dieser Treibhausgase wird von der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der Vertragsparteien auf der
-Grundlage der unter anderem von der Zwischenstaatlichen Sachverständigengruppe
-für Klimaänderungen geleisteten Arbeit und der von dem Nebenorgan für wissenschaftliche und technologische Beratung abgegebenen Empfehlungen unter voller
-Berücksichtigung aller massgeblichen Beschlüsse der Konferenz der Vertragspar7
+7
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
-teien regelmässig überprüft und gegebenenfalls überarbeitet. Eine Überarbeitung
+Grundlage der unter anderem von der Zwischenstaatlichen Sachverständigengruppe
+für Klimaänderungen geleisteten Arbeit und der von dem Nebenorgan für wissenschaftliche und technologische Beratung abgegebenen Empfehlungen unter voller
+Berücksichtigung aller massgeblichen Beschlüsse der Konferenz der Vertragsparteien regelmässig überprüft und gegebenenfalls überarbeitet. Eine Überarbeitung
 eines globalen Treibhauspotenzials gilt nur für Verpflichtungen nach Artikel 3, die
 einen nach dieser Überarbeitung beschlossenen Verpflichtungszeitraum betreffen.
 Art. 6
@@ -333,17 +333,18 @@ Artikel führen.
 eine Frage bezüglich der Erfüllung der in diesem Artikel bezeichneten Anforderungen durch eine in Anhang I aufgeführte Vertragspartei festgestellt, so können Übertragung und Erwerb von Emissionsreduktionseinheiten nach der Feststellung der
 Frage fortgesetzt werden, mit der Massgabe, dass die betreffenden Einheiten von
 einer Vertragspartei bis zur Klärung etwaiger Fragen der Einhaltung nicht zur Erfüllung ihrer Verpflichtungen aus Artikel 3 genutzt werden dürfen.
+
+8
+
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
+
+0.814.011
+
 Art. 7
 1. Jede in Anhang I aufgeführte Vertragspartei nimmt in ihr in Übereinstimmung
 mit den massgeblichen Beschlüssen der Konferenz der Vertragsparteien vorgelegtes
 jährliches Verzeichnis der anthropogenen Emissionen von nicht durch das Montrealer Protokoll geregelten Treibhausgasen aus Quellen und des Abbaus solcher Gase
-
-8
-
-Klimaänderungen. Prot. von Kyoto
-
-0.814.011
-
 durch Senken die notwendigen Zusatzinformationen zur Gewährleistung der Einhaltung des Artikels 3 auf, die nach Absatz 4 zu bestimmen sind.
 2. Jede in Anhang I aufgeführte Vertragspartei nimmt in ihre nach Artikel 12 des
 Übereinkommens vorgelegte nationale Mitteilung die zum Nachweis der Erfüllung
@@ -372,17 +373,18 @@ der Vertragsparteien und in Übereinstimmung mit den Leitlinien, die von der als
 Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der Vertragsparteien für diesen Zweck nach Absatz 4 angenommen worden sind, von sachkundigen Überprüfungsgruppen überprüft. Die von jeder in Anhang I aufgeführten Vertragspartei nach Artikel 7 Absatz 1 vorgelegten Informationen werden im Rahmen
 der jährlichen Zusammenstellung der Emissionsverzeichnisse und der zugeteilten
 Mengen sowie der entsprechenden Abrechnung überprüft. Ausserdem werden die
-von jeder in Anhang I aufgeführten Vertragspartei nach Artikel 7 Absatz 2 vorgelegten Informationen im Rahmen der Überprüfung der Mitteilungen überprüft.
-2. Die sachkundigen Überprüfungsgruppen werden vom Sekretariat koordiniert und
-setzen sich aus Sachverständigen zusammen, die aus dem Kreis derjenigen ausgewählt worden sind, die nach den von der Konferenz der Vertragsparteien für
-diesen Zweck erteilten Massgaben von den Vertragsparteien des Übereinkommens
-und gegebenenfalls von zwischenstaatlichen Organisationen benannt worden sind.
+
 9
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
+von jeder in Anhang I aufgeführten Vertragspartei nach Artikel 7 Absatz 2 vorgelegten Informationen im Rahmen der Überprüfung der Mitteilungen überprüft.
+2. Die sachkundigen Überprüfungsgruppen werden vom Sekretariat koordiniert und
+setzen sich aus Sachverständigen zusammen, die aus dem Kreis derjenigen ausgewählt worden sind, die nach den von der Konferenz der Vertragsparteien für
+diesen Zweck erteilten Massgaben von den Vertragsparteien des Übereinkommens
+und gegebenenfalls von zwischenstaatlichen Organisationen benannt worden sind.
 3. Durch das Überprüfungsverfahren werden alle Aspekte der Durchführung dieses
 Protokolls durch eine Vertragspartei gründlich und umfassend fachlich beurteilt. Die
 sachkundigen Überprüfungsgruppen erstellen für die als Tagung der Vertragsparteien des Protokolls dienende Konferenz der Vertragsparteien einen Bericht, in dem
@@ -415,17 +417,17 @@ Art. 9
 Vertragsparteien überprüft das Protokoll in regelmässigen Abständen unter Berücksichtigung der besten verfügbaren wissenschaftlichen Informationen und Beurteilungen betreffend Klimaänderungen und deren Auswirkungen sowie unter Berücksichtigung einschlägiger technischer, sozialer und wirtschaftlicher Informationen.
 Diese Überprüfungen werden mit einschlägigen Überprüfungen nach dem Übereinkommen, insbesondere den in Artikel 4 Absatz 2 Buchstabe d sowie in Artikel 7
 Absatz 2 Buchstabe a des Übereinkommens geforderten, koordiniert. Auf der
+10
+
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
+
+0.814.011
+
 Grundlage dieser Überprüfungen ergreift die als Tagung der Vertragsparteien des
 Protokolls dienende Konferenz der Vertragsparteien angemessene Massnahmen.
 2. Die erste Überprüfung findet auf der zweiten Tagung der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der Vertragsparteien statt.
 Weitere Überprüfungen finden rechtzeitig und in regelmässigen Abständen statt.
-
-10
-
-Klimaänderungen. Prot. von Kyoto
-
-0.814.011
-
 Art. 10
 Alle Vertragsparteien werden unter Berücksichtigung ihrer gemeinsamen, aber
 unterschiedlichen Verantwortlichkeiten und ihrer speziellen nationalen und regionalen Entwicklungsprioritäten, Ziele und Gegebenheiten, ohne neue Verpflichtungen
@@ -455,23 +457,25 @@ und die Abfallwirtschaft betreffen. Ausserdem würden Anpassungstechnologien und
 Anpassung an Klimaänderungen verbessern;
 ii) die in Anhang I aufgeführten Vertragsparteien legen nach Artikel 7 Informationen über im Rahmen dieses Protokolls eingeleitete Massnahmen einschliesslich nationaler Programme vor, und die anderen
 Vertragsparteien bemühen sich, in ihre nationalen Mitteilungen nach
-Bedarf auch Informationen über Programme aufzunehmen, die Massnahmen enthalten, welche nach Ansicht der Vertragspartei zur Bekämpfung der Klimaänderungen und ihrer nachteiligen Auswirkungen beitragen, einschliesslich der Bekämpfung der Zunahme von Treibhausgasemissionen, der Verstärkung von Senken und des Abbaus durch
-Senken, des Aufbaus von Kapazitäten sowie Anpassungsmassnahmen;
+Bedarf auch Informationen über Programme aufzunehmen, die Massnahmen enthalten, welche nach Ansicht der Vertragspartei zur Bekämpfung der Klimaänderungen und ihrer nachteiligen Auswirkungen beitragen, einschliesslich der Bekämpfung der Zunahme von Treibhaus-
 
-c)
-
-bei der Förderung wirksamer Modalitäten für die Entwicklung, Anwendung
-und Verbreitung von die Klimaänderungen betreffenden umweltverträglichen Technologien, Know-how, Methoden und Verfahren zusammenarbeiten und alle nur möglichen Massnahmen ergreifen, um deren Weitergabe
-insbesondere an Entwicklungsländer oder den Zugang dazu, soweit dies angebracht ist, zu fördern, zu erleichtern und zu finanzieren, wozu auch die Er11
+11
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
-arbeitung von Politiken und Programmen für die wirksame Weitergabe umweltverträglicher Technologien gehört, die öffentliches Eigentum oder der
+gasemissionen, der Verstärkung von Senken und des Abbaus durch
+Senken, des Aufbaus von Kapazitäten sowie Anpassungsmassnahmen;
+c)
+
+bei der Förderung wirksamer Modalitäten für die Entwicklung, Anwendung
+und Verbreitung von die Klimaänderungen betreffenden umweltverträglichen Technologien, Know-how, Methoden und Verfahren zusammenarbeiten und alle nur möglichen Massnahmen ergreifen, um deren Weitergabe
+insbesondere an Entwicklungsländer oder den Zugang dazu, soweit dies angebracht ist, zu fördern, zu erleichtern und zu finanzieren, wozu auch die Erarbeitung von Politiken und Programmen für die wirksame Weitergabe umweltverträglicher Technologien gehört, die öffentliches Eigentum oder der
 Öffentlichkeit frei zugänglich sind, sowie die Schaffung eines förderlichen
 Umfelds für die Privatwirtschaft, um die Weitergabe umweltverträglicher
 Technologien und den Zugang dazu zu fördern und zu verbessern;
+
 d)
 
 in der wissenschaftlichen und technischen Forschung zusammenarbeiten und
@@ -504,18 +508,18 @@ Artikel 4 Absatz 8 des Übereinkommens bei der Erfüllung der Verpflichtungen na
 Art. 11
 1. Bei der Durchführung des Artikels 10 berücksichtigen die Vertragsparteien
 Artikel 4 Absätze 4, 5, 7, 8 und 9 des Übereinkommens.
+12
+
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
+
+0.814.011
+
 2. Im Zusammenhang mit der Durchführung des Artikels 4 Absatz 1 des Übereinkommens, im Einklang mit Artikel 4 Absatz 3 und Artikel 11 des Übereinkommens
 und durch die Einrichtung oder Einrichtungen, denen die Erfüllung der Aufgaben
 des Finanzierungsmechanismus des Übereinkommens anvertraut ist, werden die
 Vertragsparteien, die entwickelte Länder sind, und die anderen in Anhang II des
 Übereinkommens aufgeführten entwickelten Vertragsparteien
-
-12
-
-Klimaänderungen. Prot. von Kyoto
-
-0.814.011
-
 a)
 
 neue und zusätzliche finanzielle Mittel bereitstellen, um die vereinbarten
@@ -549,6 +553,13 @@ die in Anhang I aufgeführten Vertragsparteien dabei zu unterstützen, die Erfü
 ihrer quantifizierten Emissionsbegrenzungs- und -reduktionsverpflichtungen aus
 Artikel 3 zu erreichen.
 3. Im Rahmen des Mechanismus für umweltverträgliche Entwicklung
+
+13
+
+0.814.011
+
+Schutz des ökologischen Gleichgewichts
+
 a)
 
 werden die nicht in Anhang I aufgeführten Vertragsparteien Nutzen aus
@@ -557,16 +568,9 @@ Projektmassnahmen ziehen, aus denen sich zertifizierte Emissionsreduktionen erge
 b)
 
 können die in Anhang I aufgeführten Vertragsparteien die sich aus diesen
-Projektmassnahmen ergebenden zertifizierten Emissionsreduktionen als Beitrag zur Erfüllung eines Teiles ihrer quantifizierten Emissionsbegrenzungsund -reduktionsverpflichtungen aus Artikel 3 entsprechend den Entschei-
-
-13
-
-0.814.011
-
-Schutz des ökologischen Gleichgewichts
-
-dungen der als Tagung der Vertragsparteien dieses Protokolls dienenden
+Projektmassnahmen ergebenden zertifizierten Emissionsreduktionen als Beitrag zur Erfüllung eines Teiles ihrer quantifizierten Emissionsbegrenzungsund -reduktionsverpflichtungen aus Artikel 3 entsprechend den Entscheidungen der als Tagung der Vertragsparteien dieses Protokolls dienenden
 Konferenz der Vertragsparteien verwenden.
+
 4. Der Mechanismus für umweltverträgliche Entwicklung unterliegt der Weisungsbefugnis und Leitung der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der Vertragsparteien und wird von einem Exekutivrat des Mechanismus für umweltverträgliche Entwicklung beaufsichtigt.
 5. Die sich aus jeder Projektmassnahme ergebenden Emissionsreduktionen werden
 von Einrichtungen zertifiziert, die von der als Tagung der Vertragsparteien dieses
@@ -599,16 +603,17 @@ zu tragen.
 zertifizierter Emissionsreduktionen, steht privaten und/oder öffentlichen Einrichtungen offen und unterliegt den vom Exekutivrat des Mechanismus für umweltverträgliche Entwicklung erteilten Massgaben.
 10. Zertifizierte Emissionsreduktionen, die in der Zeit zwischen dem Jahr 2000 und
 dem Beginn des ersten Verpflichtungszeitraums erworben werden, können als Beitrag zur Erfüllung der Verpflichtungen in dem ersten Verpflichtungszeitraum genutzt werden.
-Art. 13
-1. Die Konferenz der Vertragsparteien als oberstes Gremium des Übereinkommens
-dient als Tagung der Vertragsparteien dieses Protokolls.
-2. Vertragsparteien des Übereinkommens, die nicht Vertragsparteien dieses Protokolls sind, können an den Beratungen jeder Tagung der als Tagung der Vertragspar14
+14
 
-Klimaänderungen. Prot. von Kyoto
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
 
 0.814.011
 
-teien des Protokolls dienenden Konferenz der Vertragsparteien als Beobachter
+Art. 13
+1. Die Konferenz der Vertragsparteien als oberstes Gremium des Übereinkommens
+dient als Tagung der Vertragsparteien dieses Protokolls.
+2. Vertragsparteien des Übereinkommens, die nicht Vertragsparteien dieses Protokolls sind, können an den Beratungen jeder Tagung der als Tagung der Vertragsparteien des Protokolls dienenden Konferenz der Vertragsparteien als Beobachter
 teilnehmen. Dient die Konferenz der Vertragsparteien als Tagung der Vertragsparteien des Protokolls, so werden Beschlüsse auf Grund des Protokolls nur von den
 Vertragsparteien des Protokolls gefasst.
 3. Dient die Konferenz der Vertragsparteien als Tagung der Vertragsparteien dieses
@@ -643,6 +648,11 @@ d)
 
 auf Ersuchen von zwei oder mehr Vertragsparteien erleichtert sie die Koordinierung der von ihnen beschlossenen Massnahmen zur Bekämpfung der
 Klimaänderungen und ihrer Folgen unter Berücksichtigung der unterschiedlichen Gegebenheiten, Verantwortlichkeiten und Fähigkeiten der Vertragsparteien und ihrer jeweiligen Verpflichtungen aus diesem Protokoll;
+15
+
+0.814.011
+
+Schutz des ökologischen Gleichgewichts
 
 e)
 
@@ -650,11 +660,6 @@ sie fördert und leitet in Übereinstimmung mit dem Ziel des Übereinkommens und
 Entwicklung und regelmässige Verfeinerung vergleichbarer Methoden zur
 wirksamen Durchführung des Protokolls, die von der als Tagung der Vertragsparteien des Protokolls dienenden Konferenz der Vertragsparteien zu
 vereinbaren sind;
-15
-
-0.814.011
-
-Schutz des ökologischen Gleichgewichts
 
 f)
 
@@ -699,31 +704,16 @@ Antrag innerhalb von sechs Monaten nach seiner Übermittlung durch das Sekretari
 von mindestens einem Drittel der Vertragsparteien unterstützt wird.
 8. Die Vereinten Nationen, ihre Sonderorganisationen und die Internationale Atomenergie-Organisation sowie jeder Mitgliedstaat einer solchen Organisation oder
 jeder Beobachter bei einer solchen Organisation, der nicht Vertragspartei des Übereinkommens ist, können auf den Tagungen der als Tagung der Vertragsparteien
-dieses Protokolls dienenden Konferenz der Vertragsparteien als Beobachter vertreten sein. Jede Stelle, national oder international, staatlich oder nichtstaatlich, die in
-von dem Protokoll erfassten Angelegenheiten fachlich befähigt ist und dem Sekretariat ihren Wunsch mitgeteilt hat, auf einer Tagung der als Tagung der Vertragsparteien des Protokolls dienenden Konferenz der Vertragsparteien als Beobachter vertreten zu sein, kann als solcher zugelassen werden, sofern nicht mindestens
-ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teil-
+dieses Protokolls dienenden Konferenz der Vertragsparteien als Beobachter vertre16
 
-16
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
 
 0.814.011
 
-Klimaänderungen. Prot. von Kyoto
-
-nahme von Beobachtern
-schäftsordnung.
-
-unterliegen
-
-der
-
-in
-
-Absatz 5
-
-bezeichneten
-
-Ge-
-
+ten sein. Jede Stelle, national oder international, staatlich oder nichtstaatlich, die in
+von dem Protokoll erfassten Angelegenheiten fachlich befähigt ist und dem Sekretariat ihren Wunsch mitgeteilt hat, auf einer Tagung der als Tagung der Vertragsparteien des Protokolls dienenden Konferenz der Vertragsparteien als Beobachter vertreten zu sein, kann als solcher zugelassen werden, sofern nicht mindestens
+ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von Beobachtern unterliegen der in Absatz 5 bezeichneten Geschäftsordnung.
 Art. 14
 1. Das nach Artikel 8 des Übereinkommens eingesetzte Sekretariat dient als Sekretariat dieses Protokolls.
 2. Artikel 8 Absatz 2 des Übereinkommens über die Aufgaben des Sekretariats und
@@ -744,17 +734,18 @@ Nebenorgane ihre Aufgaben im Zusammenhang mit Angelegenheiten, die dieses
 Protokoll betreffen, so wird jedes Mitglied der Präsidien dieser Nebenorgane, das
 eine Vertragspartei des Übereinkommens, aber zu dem Zeitpunkt keine Vertragspartei des Protokolls vertritt, durch ein zusätzliches Mitglied ersetzt, das von den
 Vertragsparteien des Protokolls aus den eigenen Reihen zu wählen ist.
-Art. 16
-Die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der
-Vertragsparteien wird im Licht der von der Konferenz der Vertragsparteien gefassten massgeblichen Beschlüsse so bald wie möglich die Anwendung des in Artikel 13
-des Übereinkommens bezeichneten mehrseitigen Beratungsverfahrens auf das Protokoll prüfen und dieses Verfahren gegebenenfalls abändern. Ein auf das Protokoll
-angewendetes mehrseitiges Beratungsverfahren wird unbeschadet der nach Artikel 18 eingesetzten Verfahren und Mechanismen durchgeführt.
+
 17
 
 0.814.011
 
 Schutz des ökologischen Gleichgewichts
 
+Art. 16
+Die als Tagung der Vertragsparteien dieses Protokolls dienende Konferenz der
+Vertragsparteien wird im Licht der von der Konferenz der Vertragsparteien gefassten massgeblichen Beschlüsse so bald wie möglich die Anwendung des in Artikel 13
+des Übereinkommens bezeichneten mehrseitigen Beratungsverfahrens auf das Protokoll prüfen und dieses Verfahren gegebenenfalls abändern. Ein auf das Protokoll
+angewendetes mehrseitiges Beratungsverfahren wird unbeschadet der nach Artikel 18 eingesetzten Verfahren und Mechanismen durchgeführt.
 Art. 17
 Die Konferenz der Vertragsparteien legt die massgeblichen Grundsätze, Modalitäten, Regeln und Leitlinien, insbesondere für die Kontrolle, die Berichterstattung und
 die Rechenschaftslegung beim Handel mit Emissionen, fest. Die in Anhang B aufgeführten Vertragsparteien können sich an dem Handel mit Emissionen beteiligen, um
@@ -778,6 +769,14 @@ wird den Vertragsparteien mindestens sechs Monate vor der Sitzung, auf der die
 Das Sekretariat übermittelt den Wortlaut einer vorgeschlagenen Änderung auch den
 Vertragsparteien und Unterzeichnern des Übereinkommens und zur Kenntnisnahme
 dem Verwahrer.
+
+18
+
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
+
+0.814.011
+
 3. Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens über eine vorgeschlagene Änderung dieses Protokolls. Sind alle Bemühungen
 um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als letztes
 Mittel die Änderung mit Dreiviertelmehrheit der auf der Sitzung anwesenden und
@@ -786,12 +785,6 @@ Sekretariat dem Verwahrer übermittelt, der sie an alle Vertragsparteien zur Ann
 4. Die Annahmeurkunden in Bezug auf jede Änderung werden beim Verwahrer
 hinterlegt. Eine nach Absatz 3 beschlossene Änderung tritt für die Vertragsparteien,
 die sie angenommen haben, am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu
-18
-
-Klimaänderungen. Prot. von Kyoto
-
-0.814.011
-
 dem Annahmeurkunden von mindestens drei Vierteln der Vertragsparteien dieses
 Protokolls beim Verwahrer eingegangen sind.
 5. Für jede andere Vertragspartei tritt die Änderung am neunzigsten Tag nach dem
@@ -812,13 +805,6 @@ alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so
 wird als letztes Mittel der Anhang oder die Änderung eines Anhangs mit Dreiviertelmehrheit der auf der Sitzung anwesenden und abstimmenden Vertragsparteien
 beschlossen. Der beschlossene Anhang oder die Änderung eines Anhangs wird vom
 Sekretariat dem Verwahrer übermittelt, der sie an alle Vertragsparteien zur Annahme weiterleitet.
-5. Ein Anhang oder die Änderung eines Anhangs mit Ausnahme von Anhang A
-oder B, der beziehungsweise die nach den Absätzen 3 und 4 beschlossen worden ist,
-tritt für alle Vertragsparteien dieses Protokolls sechs Monate nach dem Zeitpunkt in
-Kraft, zu dem der Verwahrer diesen Vertragsparteien mitgeteilt hat, dass der Anhang
-oder die Änderung eines Anhangs beschlossen worden ist; ausgenommen sind die
-Vertragsparteien, die dem Verwahrer innerhalb dieses Zeitraums schriftlich notifiziert haben, dass sie den Anhang oder die Änderung eines Anhangs nicht annehmen. Für die Vertragsparteien, die ihre Notifikation über die Nichtannahme zurücknehmen, tritt der Anhang oder die Änderung eines Anhangs am neunzigsten Tag
-nach dem Zeitpunkt in Kraft, zu dem die Rücknahme der Notifikation beim Verwahrer eingeht.
 
 19
 
@@ -826,6 +812,13 @@ nach dem Zeitpunkt in Kraft, zu dem die Rücknahme der Notifikation beim Verwahr
 
 Schutz des ökologischen Gleichgewichts
 
+5. Ein Anhang oder die Änderung eines Anhangs mit Ausnahme von Anhang A
+oder B, der beziehungsweise die nach den Absätzen 3 und 4 beschlossen worden ist,
+tritt für alle Vertragsparteien dieses Protokolls sechs Monate nach dem Zeitpunkt in
+Kraft, zu dem der Verwahrer diesen Vertragsparteien mitgeteilt hat, dass der Anhang
+oder die Änderung eines Anhangs beschlossen worden ist; ausgenommen sind die
+Vertragsparteien, die dem Verwahrer innerhalb dieses Zeitraums schriftlich notifiziert haben, dass sie den Anhang oder die Änderung eines Anhangs nicht annehmen. Für die Vertragsparteien, die ihre Notifikation über die Nichtannahme zurücknehmen, tritt der Anhang oder die Änderung eines Anhangs am neunzigsten Tag
+nach dem Zeitpunkt in Kraft, zu dem die Rücknahme der Notifikation beim Verwahrer eingeht.
 6. Hat die Beschlussfassung über einen Anhang oder eine Änderung eines Anhangs
 eine Änderung dieses Protokolls zur Folge, so tritt dieser Anhang oder diese Änderung eines Anhangs erst in Kraft, wenn die Änderung des Protokolls selbst in Kraft
 tritt.
@@ -850,18 +843,18 @@ nicht mehr zur Unterzeichnung aufliegt, zum Beitritt offen. Die Ratifikations-,
 Annahme-, Genehmigungs- oder Beitrittsurkunden werden beim Verwahrer hinterlegt.
 2. Jede Organisation der regionalen Wirtschaftsintegration, die Vertragspartei dieses
 Protokolls wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, ist durch
+20
+
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
+
+0.814.011
+
 alle Verpflichtungen aus dem Protokoll gebunden. Sind ein oder mehrere Mitgliedstaaten einer solchen Organisation Vertragspartei des Protokolls, so entscheiden die
 Organisation und ihre Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten
 hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem Protokoll. In diesen Fällen
 sind die Organisation und die Mitgliedstaaten nicht berechtigt, die Rechte auf Grund
 des Protokolls gleichzeitig auszuüben.
-
-20
-
-Klimaänderungen. Prot. von Kyoto
-
-0.814.011
-
 3. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer
 Zuständigkeiten in Bezug auf die durch dieses Protokoll erfassten Angelegenheiten.
 Diese Organisationen teilen auch jede wesentliche Änderung des Umfangs ihrer
@@ -886,10 +879,6 @@ Art. 26
 Vorbehalte zu diesem Protokoll sind nicht zulässig.
 Art. 27
 1. Eine Vertragspartei kann jederzeit nach Ablauf von drei Jahren nach dem Zeitpunkt, zu dem dieses Protokoll für sie in Kraft getreten ist, durch eine an den Verwahrer gerichtete schriftliche Notifikation von dem Protokoll zurücktreten.
-2. Der Rücktritt wird nach Ablauf eines Jahres nach dem Eingang der Rücktrittsnotifikation beim Verwahrer oder zu einem gegebenenfalls in der Rücktrittsnotifikation
-genannten späteren Zeitpunkt wirksam.
-3. Eine Vertragspartei, die von dem Übereinkommen zurücktritt, gilt auch als von
-dem Protokoll zurückgetreten.
 
 21
 
@@ -897,6 +886,10 @@ dem Protokoll zurückgetreten.
 
 Schutz des ökologischen Gleichgewichts
 
+2. Der Rücktritt wird nach Ablauf eines Jahres nach dem Eingang der Rücktrittsnotifikation beim Verwahrer oder zu einem gegebenenfalls in der Rücktrittsnotifikation
+genannten späteren Zeitpunkt wirksam.
+3. Eine Vertragspartei, die von dem Übereinkommen zurücktritt, gilt auch als von
+dem Protokoll zurückgetreten.
 Art. 28
 Die Urschrift dieses Protokolls, dessen arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird
 beim Generalsekretär der Vereinten Nationen hinterlegt.
@@ -906,9 +899,11 @@ Geschehen zu Kyoto am 11. Dezember 1997.
 
 22
 
-Klimaänderungen. Prot. von Kyoto
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
 
 0.814.011
+
 Anhang A
 
 Treibhausgase
@@ -918,6 +913,7 @@ Distickstoffoxid (N2O)
 Teilhalogenierte Fluorkohlenwasserstoffe (H-FKW/HFC)
 Perfluorierte Kohlenwasserstoffe (FKW/PFC)
 Schwefelhexafluorid (SF6)
+
 Sektoren/Gruppen von Quellen
 Energie
 Verbrennung von Brennstoffen
@@ -992,7 +988,6 @@ Enterische Fermentation
 –
 
 Düngewirtschaft
-
 23
 
 0.814.011
@@ -1038,15 +1033,17 @@ Abfallverbrennung
 
 Sonstige
 
-0.814.011
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
 
-Klimaänderungen. Prot. von Kyoto
+0.814.011
 
 Anhang B
 
 Quantifizierte Emissionsbegrenzungs- oder
 -reduktionsverpflichtung
 (in Prozent des Basisjahrs oder Basiszeitraums)
+
 Vertragspartei
 Australien
 Belgien
@@ -1080,7 +1077,6 @@ Russische Föderation*
 Schweden
 Schweiz
 Slowakei*
-Slowenien*
 
 108
 92
@@ -1114,11 +1110,11 @@ Slowenien*
 92
 92
 92
-92
 25
 
 0.814.011
 
+Slowenien*
 Spanien
 Tschechische Republik*
 Ukraine*
@@ -1134,6 +1130,7 @@ Schutz des ökologischen Gleichgewichts
 
 92
 92
+92
 100
 94
 93
@@ -1141,11 +1138,12 @@ Schutz des ökologischen Gleichgewichts
 
 Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
+
 0.814.011
 
-Klimaänderungen. Prot. von Kyoto
-
-Geltungsbereich am 10. Januar 20115
+Geltungsbereich am 15. Oktober 20155
 Vertragsstaaten
 
 Ratifikation
@@ -1153,6 +1151,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Algerien
@@ -1188,10 +1187,11 @@ Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemarka
+Dänemark a
 Deutschland
-Dominica
 
+25. März
+2013 B
 12. Januar
 2005
 1. April
@@ -1260,9 +1260,9 @@ Dominica
 2002
 31. Mai
 2002
-25. Januar
-2005 B
 
+23. Juni
+2013
 12. April
 2005
 30. Juni
@@ -1335,13 +1335,12 @@ Dominica
 2005
 16. Februar
 2005
-25. April
-2005
 
 5
 
-AS 2004 5231, 2005 2239 4789, 2006 3029, 2007 4471, 2008 4607, 2009 3959 und
-2011 469. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 5205, 2005 2239 4789, 2006 3029, 2007 4471, 2008 4607, 2009 3959,
+2011 469 und 2015 4293. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 27
 
@@ -1356,6 +1355,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
@@ -1392,7 +1392,6 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kanada
 Kap Verde
 Kasachstan
 Katar
@@ -1402,6 +1401,8 @@ Kiribati*
 Kolumbien
 Komoren
 
+25. Januar
+2005 B
 12. Februar
 2002 B
 12. März
@@ -1467,7 +1468,6 @@ Komoren
 2002 B
 28. August
 2002 B
-17. Dezember 2002
 10. Februar
 2006 B
 19. Juni
@@ -1483,6 +1483,8 @@ Komoren
 10. April
 2008 B
 
+25. April
+2005
 16. Februar
 2005
 16. Februar
@@ -1554,8 +1556,6 @@ Komoren
 2005
 16. Februar
 2005
-16. Februar
-2005
 11. Mai
 2006
 17. September 2009
@@ -1574,9 +1574,10 @@ Komoren
 
 28
 
-0.814.011
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
 
-Klimaänderungen. Prot. von Kyoto
+0.814.011
 
 Vertragsstaaten
 
@@ -1623,13 +1624,12 @@ Myanmar
 Namibia
 Nauru*
 Nepal
-Neuseelandb
+Neuseeland b
 Nicaragua
-Niederlandec
+Niederlande c
 Niger
 Nigeria
 Niue
-Norwegen
 
 12. Februar
 2007 B
@@ -1701,8 +1701,6 @@ Norwegen
 10. Dezember 2004 B
 6. Mai
 1999
-30. Mai
-2002
 
 13. Mai
 2007
@@ -1789,8 +1787,6 @@ Norwegen
 2005
 16. Februar
 2005
-16. Februar
-2005
 29
 
 0.814.011
@@ -1804,6 +1800,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Norwegen
 Oman
 Österreich
 Pakistan
@@ -1848,8 +1845,9 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
-Timor-Leste
 
+30. Mai
+2002
 19. Januar
 2005 B
 31. Mai
@@ -1926,9 +1924,9 @@ Timor-Leste
 2002 B
 28. August
 2002
-14. Oktober
-2008 B
 
+16. Februar
+2005
 19. April
 2005
 16. Februar
@@ -2015,14 +2013,13 @@ Timor-Leste
 2005
 16. Februar
 2005
-12. Januar
-2009
 
 30
 
-0.814.011
+Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen.
+Prot. von Kyoto
 
-Klimaänderungen. Prot. von Kyoto
+0.814.011
 
 Vertragsstaaten
 
@@ -2031,6 +2028,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
@@ -2060,6 +2058,8 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+14. Oktober
+2008 B
 2. Juli
 2004 B
 14. Januar
@@ -2114,6 +2114,8 @@ Zypern
 16. Juli
 1999 B
 
+12. Januar
+2009
 16. Februar
 2005
 13. April
@@ -2170,19 +2172,21 @@ Zypern
 16. Februar
 2005
 
-*
-
-a
-b
-c
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern bezogen werden.
+a
+
 Das Protokoll gilt nicht für die Färöer.
+
+b
+
 Das Protokoll gilt nicht für Tokelau.
+
+c
+
 Das Protokoll findet Anwendung auf das Königreich in Europa.
 
 31

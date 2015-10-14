@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2011-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20110110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20110110-fr-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20151015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20151015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 9 juillet 2003
 Entré en vigueur pour la Suisse le 16 février 2005
 
-(Etat le 10 janvier 2011)
+(Etat le 15 octobre 2015)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention-cadre des Nations Unies sur les changements climatiques (ci-après dénommée la «Convention»),
@@ -32,6 +32,7 @@ guidées par l’art. 3 de la Convention,
 agissant en application du Mandat de Berlin adopté par la Conférence des Parties à
 la Convention à sa première session dans la décision 1/CP.1,
 sont convenues de ce qui suit:
+
 Art. 1
 Aux fins du présent Protocole, les définitions énoncées à l’art. 1 de la Convention
 sont applicables. En outre:
@@ -44,7 +45,6 @@ Unies pour l’environnement en 1988.
 4. On entend par «Protocole de Montréal» le Protocole de Montréal relatif à des
 substances qui appauvrissent la couche d’ozone3, adopté à Montréal le 16 septembre
 1987, tel qu’il a été adapté et modifié ultérieurement.
-
 RO 2004 5205; FF 2002 5927
 1
 RO 2004 5203
@@ -57,7 +57,7 @@ RS 0.814.021
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 5. On entend par «Parties présentes et votantes» les Parties présentes qui expriment
 un vote affirmatif ou négatif.
@@ -99,7 +99,7 @@ effet de serre non réglementés par le Protocole de Montréal dans le secteur d
 viii) limitation et/ou réduction des émissions de méthane grâce à la récupération et à l’utilisation dans le secteur de la gestion des déchets ainsi que
 dans la production, le transport et la distribution de l’énergie;
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 b)
 
@@ -138,7 +138,7 @@ apporter la preuve.
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 3. Les variations nettes des émissions de gaz à effet de serre par les sources et de
 l’absorption par les puits résultant d’activités humaines directement liées au changement d’affectation des terres et à la foresterie et limitées au boisement, au reboisement et au déboisement depuis 1990, variations qui correspondent à des variations
@@ -167,7 +167,7 @@ année ou une période de référence historique autre que 1990 pour remplir ses
 
 4
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
@@ -209,7 +209,7 @@ pour les périodes d’engagement suivantes.
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 14. Chacune des Parties visées à l’annexe I s’efforce de s’acquitter des engagements
 mentionnés au par. 1 ci-dessus de manière à réduire au minimum les conséquences
@@ -246,7 +246,7 @@ atteint.
 
 6
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
@@ -288,7 +288,7 @@ de gaz à effet de serre dans tout secteur de l’économie, pour autant que:
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 a)
 
@@ -338,7 +338,7 @@ Chaque Partie fournit les informations requises au titre du par. 2 ci-dessus dan
 cadre de la première communication nationale qu’elle est tenue de présenter en vertu
 8
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
@@ -383,7 +383,7 @@ plus avant.
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 les équipes d’experts, compte tenu des décisions pertinentes de la Conférence des
 Parties.
@@ -417,7 +417,8 @@ Toutes les Parties, tenant compte de leurs responsabilités communes mais diffé
 de leurs objectifs et de leur situation, sans prévoir de nouveaux engagements pour
 les Parties qui ne sont pas visées à l’annexe I mais en réaffirmant ceux qui sont déjà
 énoncés au par. 1 de l’art. 4 de la Convention et en continuant à progresser dans
-l’exécution de ces engagements afin de parvenir à un développement durable, compte tenu des par. 3, 5 et 7 de l’art. 4 de la Convention.
+l’exécution de ces engagements afin de parvenir à un développement durable,
+compte tenu des par. 3, 5 et 7 de l’art. 4 de la Convention.
 a)
 
 10
@@ -428,13 +429,14 @@ sur les activités et/ou des modèles locaux et reflétant la situation économi
 de chaque Partie, dans le but d’établir puis de mettre à jour périodiquement
 des inventaires nationaux des émissions anthropiques par les sources et de
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
 l’absorption par les puits des gaz à effet de serre non réglementés par le Protocole de Montréal, en utilisant des méthodologies comparables qui devront
 être arrêtées par la Conférence des Parties et être conformes aux directives
-pour l’établissement des communications nationales adoptées par cette même Conférence;
+pour l’établissement des communications nationales adoptées par cette
+même Conférence;
 b)
 
 élaborent, appliquent, publient et mettent régulièrement à jour des programmes nationaux et, là où il y a lieu, régionaux, contenant des mesures destinées à atténuer les changements climatiques et des mesures destinées à faciliter une adaptation appropriée à ces changements;
@@ -458,7 +460,9 @@ c)
 coopèrent afin de promouvoir des modalités efficaces pour mettre au point,
 appliquer et diffuser des technologies, savoir-faire, pratiques et procédés
 écologiquement rationnels présentant un intérêt du point de vue des changements climatiques, et prennent toutes les mesures possibles pour promouvoir, faciliter et financer, selon qu’il convient, l’accès à ces ressources ou
-leur transfert, en particulier au profit des pays en développement, ce qui passe notamment par l’élaboration de politiques et de programmes visant à assurer efficacement le transfert de technologies écologiquement rationnelles
+leur transfert, en particulier au profit des pays en développement, ce qui
+passe notamment par l’élaboration de politiques et de programmes visant à
+assurer efficacement le transfert de technologies écologiquement rationnelles
 appartenant au domaine public ou relevant du secteur public et l’instauration
 d’un environnement porteur pour le secteur privé afin de faciliter et de renforcer l’accès aux technologies écologiquement rationnelles ainsi que leur
 transfert;
@@ -467,8 +471,7 @@ d)
 
 coopèrent aux travaux de recherche technique et scientifique et encouragent
 l’exploitation et le développement de systèmes d’observation systématique
-et la constitution d’archives de données afin de réduire les incertitudes
-concernant le système climatique, les effets néfastes des changements climatiques et les conséquences économiques et sociales des diverses stratégies
+et la constitution d’archives de données afin de réduire les incertitudes concernant le système climatique, les effets néfastes des changements climatiques et les conséquences économiques et sociales des diverses stratégies
 de riposte, et s’emploient à promouvoir la mise en place et le renforcement
 de capacités et moyens endogènes de participation aux efforts, programmes
 et réseaux internationaux et intergouvernementaux concernant la recherche
@@ -478,7 +481,7 @@ et l’observation systématique, compte tenu de l’art. 5 de la Convention;
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 e)
 
@@ -528,7 +531,7 @@ Convention figurant dans les décisions pertinentes de la Conférence des Partie
 
 12
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
@@ -586,7 +589,7 @@ indépendants des activités.
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 8. La Conférence des Parties agissant comme réunion des Parties au présent Protocole veille à ce qu’une part des fonds provenant d’activités certifiées soit utilisée
 pour couvrir les dépenses administratives et aider les pays en développement Parties
@@ -628,7 +631,7 @@ du par. 2 de l’art. 4 et au par. 2 de l’art. 7 de la Convention et en tenant
 compte de l’objectif de la Convention, de l’expérience acquise lors de son
 application et de l’évolution des connaissances scientifiques et technologi-
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
@@ -692,7 +695,7 @@ des Parties agissant comme réunion des Parties au présent Protocole n’en dé
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 7. La Conférence des Parties agissant comme réunion des Parties au présent Protocole tient des sessions extraordinaires à tout autre moment lorsqu’elle le juge nécessaire ou si une Partie en fait la demande par écrit, à condition que cette demande soit
 appuyée par un tiers au moins des Parties dans les six mois qui suivent sa communication aux Parties par le secrétariat.
@@ -722,7 +725,7 @@ celles des Parties à la Convention qui sont Parties à cet instrument.
 
 16
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
@@ -759,7 +762,7 @@ s’appliquent mutatis mutandis au présent Protocole.
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Art. 20
 1. Toute Partie peut proposer des amendements au présent Protocole.
@@ -796,7 +799,7 @@ toute proposition d’annexe ou d’amendement à une annexe. Si tous les effort
 ce sens demeurent vains et qu’aucun accord n’intervient, l’annexe ou l’amendement
 18
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
@@ -836,7 +839,7 @@ sont déposés auprès du Dépositaire.
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 2. Toute organisation régionale d’intégration économique qui devient Partie au présent Protocole sans qu’aucun de ses Etats membres y soit Partie est liée par toutes les obligations découlant du présent Protocole. Lorsqu’un ou plusieurs Etats
 membres d’une telle organisation sont Parties au présent Protocole, cette organisation et ses Etats membres conviennent de leurs responsabilités respectives aux fins
@@ -872,7 +875,7 @@ Aucune réserve ne peut être faite au présent Protocole.
 
 20
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
@@ -895,7 +898,7 @@ Fait à Kyoto le onze décembre mil neuf cent quatre-vingt-dix-sept.
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe A
 
@@ -906,6 +909,7 @@ Oxyde nitreux (N2O)
 Hydrofluorocarbones (HFC)
 Hydrocarbures perfluorés (PFC)
 Hexafluorure de soufre (SF6)
+
 Secteurs/catégories de sources
 Energie
 Combustion de combustibles
@@ -974,7 +978,7 @@ Consommation d’hydrocarbures halogénés et d’hexafluorure de soufre
 
 Autres
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 0.814.011
 
@@ -1029,7 +1033,7 @@ Autres
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe B
 
@@ -1069,7 +1073,6 @@ Pays-Bas
 Pologne*
 Portugal
 République tchèque*
-
 24
 
 92
@@ -1107,7 +1110,7 @@ République tchèque*
 
 0.814.011
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 Roumanie*
 Royaume-Uni de Grande-Bretagne
@@ -1117,7 +1120,6 @@ Slovénie*
 Suède
 Suisse
 Ukraine*
-*
 
 92
 92
@@ -1127,20 +1129,21 @@ Ukraine*
 92
 100
 
-Pays en transition vers une économie de marché.
+* Pays en transition vers une économie de marché.
 
 25
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
-Champ d’application le 10 janvier 20114
+Champ d’application le 15 octobre 20154
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie
@@ -1172,13 +1175,14 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
 Cap-Vert
 Chili
 Chine
 Hong Kong
 Macao
+Chypre
 
+25 mars
 31 juillet
 1er avril
 16 février
@@ -1210,12 +1214,12 @@ Macao
 18 octobre
 22 août
 28 août
-17 décembre
 10 février
 26 août
 30 août
 8 avril
 14 janvier
+16 juillet
 
 4
 
@@ -1223,6 +1227,7 @@ Macao
 
 Entrée en vigueur
 
+2013 A
 2002 A
 2005 A
 2005 A
@@ -1254,13 +1259,14 @@ Entrée en vigueur
 2001 A
 2002 A
 2002 A
-2002
 2006 A
 2002
 2002
 2003
 2008
+1999 A
 
+23 juin
 16 février
 30 juin
 17 mai
@@ -1292,13 +1298,14 @@ Entrée en vigueur
 16 février
 16 février
 16 février
-16 février
 11 mai
 16 février
 16 février
 16 février
 14 janvier
+16 février
 
+2013
 2005
 2005
 2005
@@ -1330,28 +1337,27 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
 2006
 2005
 2005
 2005
 2008
+2005
 
-RO 2004 5230, 2005 2239 4789, 2006 3029, 2007 4471, 2008 4607, 2009 3959 et
-2011 469.
+RO 2004 5230, 2005 2239 4789, 2006 3029, 2007 4471, 2008 4607, 2009 3959,
+2011 469, 2015 4293.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.814.011
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -1396,8 +1402,8 @@ Iles Salomon
 Inde
 Indonésie
 Iran
+Iraq
 
-16 juillet
 30 novembre
 10 avril
 12 février
@@ -1442,10 +1448,10 @@ Iran
 26 août
 3 décembre
 22 août
+28 juillet
 
 Entrée en vigueur
 
-1999 A
 2001 A
 2008 A
 2007 A
@@ -1490,8 +1496,8 @@ Entrée en vigueur
 2002 A
 2004
 2005 A
+2009 A
 
-16 février
 16 février
 9 juillet
 13 mai
@@ -1536,8 +1542,8 @@ Entrée en vigueur
 16 février
 3 mars
 20 novembre
+26 octobre
 
-2005
 2005
 2008
 2007
@@ -1582,18 +1588,18 @@ Entrée en vigueur
 2005
 2005
 2005
+2009
 27
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Iraq
 Irlande
 Islande
 Israël
@@ -1638,8 +1644,8 @@ Nauru*
 Népal
 Nicaragua
 Niger
+Nigéria
 
-28 juillet
 31 mai
 23 mai
 15 mars
@@ -1684,12 +1690,12 @@ Niger
 16 septembre
 18 novembre
 30 septembre
+10 décembre
 
 28
 
 Entrée en vigueur
 
-2009 A
 2002
 2002 A
 2004
@@ -1734,8 +1740,8 @@ Entrée en vigueur
 2005 A
 1999
 2004
+2004 A
 
-26 octobre
 16 février
 16 février
 16 février
@@ -1780,8 +1786,8 @@ Entrée en vigueur
 15 décembre
 16 février
 16 février
+10 mars
 
-2009
 2005
 2005
 2005
@@ -1819,6 +1825,7 @@ Entrée en vigueur
 2006
 2005
 2007
+2005
 2005
 2005
 2005
@@ -1829,14 +1836,13 @@ Entrée en vigueur
 
 0.814.011
 
-Changements climatiques - Prot. de Kyoto
+Changements climatiques. Prot. de Kyoto
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Nigéria
 Nioué
 Norvège
 Nouvelle-Zélandeb
@@ -1881,8 +1887,8 @@ Sierra Leone
 Singapour
 Slovaquie
 Slovénie
+Somalie
 
-10 décembre
 6 mai
 30 mai
 19 décembre
@@ -1927,10 +1933,10 @@ Slovénie
 12 avril
 31 mai
 2 août
+26 juillet
 
 Entrée en vigueur
 
-2004 A
 1999
 2002
 2002
@@ -1975,8 +1981,8 @@ Entrée en vigueur
 2006 A
 2002
 2002
+2010 A
 
-10 mars
 16 février
 16 février
 16 février
@@ -2021,8 +2027,8 @@ Entrée en vigueur
 11 juillet
 16 février
 16 février
+24 octobre
 
-2005
 2005
 2005
 2005
@@ -2067,18 +2073,18 @@ Entrée en vigueur
 2006
 2005
 2005
+2010
 29
 
 0.814.011
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Somalie
 Soudan
 Sri Lanka
 Suède
@@ -2108,7 +2114,6 @@ Yémen
 Zambie
 Zimbabwe
 
-26 juillet
 2 novembre
 3 septembre
 31 mai
@@ -2140,9 +2145,14 @@ Zimbabwe
 
 *
 
+a
+b
+c
+
+30
+
 Entrée en vigueur
 
-2010 A
 2004 A
 2002 A
 2002
@@ -2172,7 +2182,6 @@ Entrée en vigueur
 2006
 2009 A
 
-24 octobre
 16 février
 16 février
 16 février
@@ -2202,7 +2211,6 @@ Entrée en vigueur
 5 octobre
 28 septembre
 
-2010
 2005
 2005
 2005
@@ -2234,11 +2242,8 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-a Le Protocole ne s’applique pas aux Iles Féroé.
-b Le Protocole ne s’applique pas aux Tokélaou.
-c Le Protocole s’applique au Royaume en Europe.
-
-30
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Le Protocole ne s’applique pas aux Iles Féroé.
+Le Protocole ne s’applique pas aux Tokélaou.
+Le Protocole s’applique au Royaume en Europe.
