@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordinanza del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri e la loro integrazione (Ordinanza sugli emolumenti LStrI, OEmol-LStrI)"
 short: "OEmol-LStrI"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20151001-it-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20151015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20151015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sugli stranieri
 142.209
 
 (Ordinanza sugli emolumenti LStr, OEmol-LStr)
-del 24 ottobre 2007 (Stato 1° ottobre 2015)
+del 24 ottobre 2007 (Stato 15 ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 123 capoverso 2 della legge federale del 16 dicembre 20051
@@ -537,9 +537,8 @@ O sugli emolumenti LStr
 Allegato32
 (art. 1 cpv. 2)
 
-Accordi di associazione alla normativa di Schengen
-Gli Accordi di associazione alla normativa di Schengen comprendono gli accordi
-seguenti:
+Accordi d’associazione a Schengen
+Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
 32
 33
@@ -547,40 +546,52 @@ seguenti:
 35
 36
 37
+38
 
 a.
 
-Accordo del 26 ottobre 200433 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera
-all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
-(AAS);
+Accordo del 26 ottobre 200433 tra la Confederazione Svizzera, l’Unione
+europea e la Comunità europea, riguardante l’associazione della Svizzera
+all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 200434 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200434 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+esecutivi;
 
 c.
 
-Accordo del 17 dicembre 200435 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+Convenzione del 22 settembre 201135 tra l’Unione europea e la Repubblica
+d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
+assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
+quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
+Schengen;
 
 d.
 
-Accordo del 28 aprile 200536 tra la Confederazione Svizzera e il Regno di
-Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
-dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
-che istituisce la Comunità europea;
+Accordo del 17 dicembre 200436 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
+determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Protocollo del 28 febbraio 200837 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
-sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante
-l’associazione della Confederazione Svizzera all’attuazione, all’applicazione
-e allo sviluppo dell’acquis di Schengen.
+Accordo del 28 aprile 200537 tra la Confederazione Svizzera e il Regno di
+Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
 
-Introdotto dal n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
+f.
+
+Protocollo del 28 febbraio 200838 tra la Confederazione Svizzera, l’Unione
+europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
+del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
+l’Unione europea e la Comunità europea, riguardante l’associazione della
+Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
+dell’acquis di Schengen.
+
+Introdotto dal n. I 2 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo
+testo giusta il n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3725).
 RS 0.362.31
 RS 0.362.1
+RS 0.362.11
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
