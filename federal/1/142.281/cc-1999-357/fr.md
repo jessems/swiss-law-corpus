@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE)"
 short: "OERE"
 lang: "fr"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20140201-fr-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20151015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20151015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’exécution du renvoi et de l’expulsion d’étrangers
 (OERE)
-du 11 août 1999 (Etat le 1er février 2014)
+du 11 août 1999 (Etat le 15 octobre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 124 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -30,39 +30,39 @@ Aide à l’exécution des renvois5
 Dispositions générales
 (art. 71 LEtr)7
 
-L’Office fédéral des migrations (ODM)8 assiste les cantons dans le domaine de
+Le Secrétariat d’Etat aux migrations (SEM)8 assiste les cantons dans le domaine de
 l’exécution.
 Art. 29
 
 Etendue de l’assistance en matière d’exécution
 (art. 71, let. a, LEtr)10
 
-1 A la demande de la police cantonale des étrangers compétente, l’ODM se charge
+1 A la demande de la police cantonale des étrangers compétente, le SEM se charge
 
 d’obtenir des documents de voyage pour les étrangers frappés d’une décision de
 renvoi ou d’expulsion.
-2 Il est l’interlocuteur des autorités des pays d’origine, en particulier des représenta-
 
-tions diplomatiques ou consulaires des Etats d’origine ou de provenance des étranRO 1999 2254
+RO 1999 2254
 RS 142.20
 RS 142.31
 RS 172.010
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
 5
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 927).
 6
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 927).
 7
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
 8
-Nouvelle expression selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 5567). Il a été tenu compte de cette mod. dans tout le texte.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 9
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 927).
 10
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -78,17 +78,19 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 
 Migration
 
-gers frappés d’une décision de renvoi ou d’expulsion, pour autant que d’autres
+2 Il est l’interlocuteur des autorités des pays d’origine, en particulier des représenta-
+
+tions diplomatiques ou consulaires des Etats d’origine ou de provenance des étrangers frappés d’une décision de renvoi ou d’expulsion, pour autant que d’autres
 dispositions n’aient pas été prises dans le cadre d’un accord de réadmission ou après
 entente avec les cantons.
 Art. 311
 
 Etablissement de l’identité et de la nationalité
 
-1 Dans le cadre de son intervention visant à obtenir des documents de voyage,
+1 Dans le cadre de son intervention visant à obtenir des documents de voyage, le
 
-l’ODM vérifie l’identité et la nationalité des étrangers frappés d’une décision de
-renvoi ou d’expulsion.
+SEM vérifie l’identité et la nationalité des étrangers frappés d’une décision de renvoi
+ou d’expulsion.
 2 A cet effet, il peut notamment mener des entretiens, présenter l’intéressé à la
 
 représentation de son pays d’origine et effectuer des analyses linguistiques ou textuelles, de même qu’inviter en Suisse une délégation de l’Etat d’origine ou de provenance. Il communique le résultat de ses investigations au canton.12
@@ -126,7 +128,7 @@ retour et à la réintégration.
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 927).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
@@ -138,7 +140,7 @@ ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 556
 Nouvelle expression selon le ch. I de l’O du 26 mars 2014, en vigueur depuis le
 1er fév. 2014 (RO 2014 865). Il a été tenu compte de cette mod. dans tout le texte.
 
-Exécution du renvoi et expulsion d’étrangers. O
+Exécution du renvoi et de l’expulsion d’étrangers. O
 
 Art. 516
 
@@ -147,23 +149,23 @@ Art. 516
 Organisation des départs
 (art. 71, let. b, LEtr)17
 
-1 Pour organiser les départs, l’ODM peut collaborer avec le Service Voyages et
+1 Pour organiser les départs, le SEM peut collaborer avec le Service Voyages et
 
 transports du DFAE, ainsi qu’avec des compagnies aériennes ou des agences de
 voyage privées.
-2 S’agissant des retours par avion, l’ODM peut se charger notamment de réserver les
+2 S’agissant des retours par avion, le SEM peut se charger notamment de réserver les
 
 billets et de fixer les itinéraires.
-3 L’ODM peut organiser des vols spéciaux et, en accord avec des Etats tiers, des vols
+3 Le SEM peut organiser des vols spéciaux et, en accord avec des Etats tiers, des
 
-internationaux à destination des Etats d’origine ou de provenance des étrangers
+vols internationaux à destination des Etats d’origine ou de provenance des étrangers
 frappés d’une décision de renvoi ou d’expulsion. Il assure, en même temps, la coordination entre les cantons concernés.
 Art. 618
 
 Collaboration avec le DFAE
 (art. 71, let. c, LEtr)19
 
-1 L’ODM entretient avec le DFAE et les organisations internationales un échange
+1 Le SEM entretient avec le DFAE et les organisations internationales un échange
 
 d’informations permanent sur:
 a.
@@ -178,22 +180,22 @@ c.
 
 la sécurité des escortes officielles.
 
-2 L’ODM
+2 Le
 
-peut demander au DFAE d’intervenir directement auprès des Etats
+SEM peut demander au DFAE d’intervenir directement auprès des Etats
 d’origine ou de provenance des étrangers frappés d’une décision de renvoi ou
 d’expulsion, ou encore auprès des représentations diplomatiques ou consulaires.
 Art. 720
 
 Documentation sur l’exécution des renvois et perfectionnement
 
-1 L’ODM établit et met à jour une documentation informatisée sur les principaux
+1 Le SEM établit et met à jour une documentation informatisée sur les principaux
 
 Etats d’origine ou de provenance. Cette documentation comprend toutes les informations requises pour l’exécution des renvois ou des expulsions, notamment des renseignements sur l’obtention des documents de voyage, l’organisation des voyages et
 la sécurité.
-2 L’ODM
+2 Le
 
-entretient avec les autorités cantonales compétentes un échange
+SEM entretient avec les autorités cantonales compétentes un échange
 d’informations permanent sur les questions relevant de l’exécution des renvois et des
 expulsions et organise notamment des cours de perfectionnement et des séances
 d’information.
@@ -204,15 +206,15 @@ d’information.
 19
 20
 
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 927).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 927).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 927).
 
 3
@@ -227,23 +229,23 @@ Entraide administrative des cantons
 Lorsqu’il s’agit notamment de présenter des étrangers frappés d’une décision de
 renvoi ou d’expulsion aux représentations diplomatiques ou consulaires des Etats
 d’origine ou de provenance, mener à des entretiens dans le but d’établir leur identité
-et leur nationalité ou de les conduire aux aéroports, les cantons garantissent à l’ODM
+et leur nationalité ou de les conduire aux aéroports, les cantons garantissent au SEM
 l’entraide administrative requise.
 Art. 9
 
 Etablissement d’un document de voyage supplétif
 
 Lorsqu’il n’est pas possible d’obtenir des documents de voyage du pays d’origine
-d’un étranger en vue d’exécuter son renvoi ou son expulsion, l’ODM peut établir un
+d’un étranger en vue d’exécuter son renvoi ou son expulsion, le SEM peut établir un
 document de voyage supplétif, pour autant que cette mesure permette d’organiser le
 rapatriement de l’intéressé dans l’Etat d’origine ou de provenance ou encore dans un
 Etat tiers.
 Art. 10
 
-Suspension et fin de l’aide à l’exécution des renvois
-ou des expulsions
+Suspension et fin de l’aide à l’exécution des renvois ou des
+expulsions
 
-1 L’ODM suspend l’aide à l’exécution des renvois ou des expulsions aussi long-
+1 Le SEM suspend l’aide à l’exécution des renvois ou des expulsions aussi long-
 
 temps que:
 a.
@@ -266,7 +268,7 @@ Art. 11
 
 Service aéroportuaire et prestations dans les aéroports23
 
-1 L’ODM gère un service aéroportuaire auquel sont attribuées notamment les tâches
+1 Le SEM gère un service aéroportuaire auquel sont attribuées notamment les tâches
 
 suivantes:24
 a.25 la coordination de l’escorte de sécurité en cas d’exécution forcée d’une décision de renvoi ou d’expulsion par voie aérienne;
@@ -279,9 +281,9 @@ a.25 la coordination de l’escorte de sécurité en cas d’exécution forcée 
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 927).
-Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avr. 2006
 (RO 2006 927).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6949).
@@ -290,7 +292,7 @@ Nouvelle teneur selon le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 3 juil. 2001, en vigueur depuis le 1er août 2001
 (RO 2001 1748).
 
-Exécution du renvoi et expulsion d’étrangers. O
+Exécution du renvoi et de l’expulsion d’étrangers. O
 
 142.281
 
@@ -304,15 +306,16 @@ c.
 le versement de contributions à titre individuel et la remise de médicaments
 dans le cadre de l’aide au retour, ainsi que d’un viatique.
 
-2 L’ODM peut conclure des règlements d’exploitation du service aéroportuaire avec
-les autorités compétentes des cantons sur le territoire desquels se trouve un aéroport
-international ou avec des tiers. Ce service comprend notamment l’accueil de personnes à l’aéroport et le transport sous escorte policière de personnes à embarquer. Les
-prestations de service dispensées par les autorités compétentes à l’aéroport ou par
-des tiers sur mandat de l’ODM font l’objet d’un décompte remis directement aux
-autorités ou aux tiers concernés.26
-3 La Confédération verse les forfaits par personne suivants pour l’accueil de person-
+2 Le SEM peut conclure des règlements d’exploitation du service aéroportuaire avec
 
-nes à l’aéroport et le transport sous escorte policière de personnes à embarquer:
+les autorités compétentes des cantons sur le territoire desquels se trouve un aéroport
+international ou avec des tiers. Ce service comprend notamment l’accueil de personnes à l’aéroport et le transport sous escorte policière de personnes à embarquer.
+Les prestations de service dispensées par les autorités compétentes à l’aéroport ou
+par des tiers sur mandat du SEM font l’objet d’un décompte remis directement aux
+autorités ou aux tiers concernés.26
+3 La Confédération verse les forfaits par personne suivants pour l’accueil de per-
+
+sonnes à l’aéroport et le transport sous escorte policière de personnes à embarquer:
 a.
 
 400 francs pour les vols de ligne;
@@ -322,7 +325,7 @@ b.
 1700 francs pour les vols spéciaux à destination d’Etats tiers ou d’Etats de
 provenance.27
 
-4 L’ODM assure l’accompagnement médical:
+4 Le SEM assure l’accompagnement médical:
 
 a.
 
@@ -341,7 +344,7 @@ Traitement des données
 
 1 En vue d’assurer le suivi et le contrôle des affaires liées à l’exécution des renvois
 
-et des expulsions et d’établir des statistiques, l’ODM exploite un système informatique (AURORA).
+et des expulsions et d’établir des statistiques, le SEM exploite un système informatique (AURORA).
 2 Sont traitées à cette fin, les données relatives:
 
 26
@@ -411,25 +414,25 @@ l.
 
 au viatique et à l’aide au retour.
 
-3 Les collaborateurs de l’ODM chargés de l’exécution des renvois ou des expulsions
+3 Les collaborateurs du SEM chargés de l’exécution des renvois ou des expulsions
 
 ont accès à ces données.
 Art. 13
 
 Remboursement des frais par les cantons
 
-Les frais d’exécution et de départ réglés par l’ODM pour le compte des cantons à
+Les frais d’exécution et de départ réglés par le SEM pour le compte des cantons à
 l’intention d’étrangers frappés d’une décision de renvoi ou d’expulsion font l’objet
 d’un décompte séparé.
 Art. 14
 
 Indemnisation des frais
 
-1 L’ODM verse des contributions aux services de coordination cantonaux compé-
+1 Le SEM verse des contributions aux services de coordination cantonaux compé-
 
 tents pour traiter des demandes de réadmission en vertu d’accords bilatéraux relatifs
 à la réadmission de personnes en situation irrégulière.
-2 La contribution fédérale est forfaitaire. L’ODM fixe, dans le cadre d’un mandat de
+2 La contribution fédérale est forfaitaire. Le SEM fixe, dans le cadre d’un mandat de
 
 prestations, le montant de l’indemnité forfaitaire sur la base des dépenses administratives occasionnées par le traitement des demandes de réadmission; il fixe également les modalités de versement et la procédure de décompte.
 Art. 1530
@@ -446,7 +449,7 @@ canton concerné à partir d’une durée de rétention ou de détention de douz
 Confédération, ce montant est réduit proportionnellement à la part d’amortissement.
 Le DFJP règle les modalités de la procédure en accord avec le Département fédéral
 des finances.
-3 L’ODM observe l’évolution des coûts d’exploitation au niveau suisse. A cette fin,
+3 Le SEM observe l’évolution des coûts d’exploitation au niveau suisse. A cette fin,
 
 les cantons lui transmettent les bases nécessaires concernant la composition des
 coûts d’exploitation.
@@ -458,11 +461,11 @@ coûts d’exploitation.
 Nouvelle teneur selon le ch. I de l’O du 26 mars 2014, en vigueur depuis le 1er fév. 2014
 (RO 2014 865).
 
-Exécution du renvoi et expulsion d’étrangers. O
+Exécution du renvoi et de l’expulsion d’étrangers. O
 
 142.281
 
-4 L’ODM peut conclure avec les autorités cantonales compétentes en matière de
+4 Le SEM peut conclure avec les autorités cantonales compétentes en matière de
 
 justice et de sécurité des accords administratifs sur la mise à disposition de places de
 détention en faveur de la Confédération pour l’exécution de la détention selon
@@ -471,7 +474,7 @@ l’art. 76, al. 1, let. b, ch. 5, LEtr.
 Section 1a31
 Saisie des données dans le domaine des mesures de contrainte32
 Art. 15a33
-1 Les autorités cantonales compétentes en matière d’étrangers transmettent à l’ODM
+1 Les autorités cantonales compétentes en matière d’étrangers transmettent au SEM
 
 les données suivantes concernant les détentions ordonnées conformément aux art. 73
 et 75 à 78 LEtr dans les domaines de l’asile et des étrangers:
@@ -512,7 +515,7 @@ Art. 15e36
 35
 36
 
-Introduite par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+Introduite par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avr. 2004
 (RO 2004 1649). Voir aussi les disp. fin. de cette mod., à la fin du texte.
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
@@ -558,18 +561,18 @@ d.
 l’arrivée à l’aéroport de destination et la remise des personnes concernées
 aux autorités de l’Etat de destination.
 
-2 Lorsque la personne concernée ne peut être remise à l’Etat de destination, le
+2 Lorsque la personne concernée ne peut être remise à l’Etat de destination, le con-
 
-contrôle porte également sur le vol de retour vers la Suisse, l’accueil à l’aéroport et
-la remise aux autorités cantonales compétentes.
+trôle porte également sur le vol de retour vers la Suisse, l’accueil à l’aéroport et la
+remise aux autorités cantonales compétentes.
 Art. 15g
 
 Délégation de tâches à des tiers
 (art. 71a, al. 2, LEtr)
 
-1 L’ODM mandate des tiers pour effectuer des tâches dans le cadre du contrôle du
+1 Le SEM mandate des tiers pour effectuer des tâches dans le cadre du contrôle du
 renvoi ou de l’expulsion par voie aérienne. Les tiers mandatés doivent être indépendants de tous les services impliqués dans les procédures relevant du droit des étrangers ou de l’asile ou dans l’exécution du renvoi ou de l’expulsion.
-2 L’ODM conclut des conventions avec les tiers mandatés.
+2 Le SEM conclut des conventions avec les tiers mandatés.
 
 Art. 15h
 
@@ -585,7 +588,8 @@ par voie aérienne;
 
 b.
 
-établissent un rapport à l’attention de l’ODM pour chaque renvoi ou expulsion sous escorte;
+établissent un rapport à l’attention du SEM pour chaque renvoi ou expulsion
+sous escorte;
 
 c.
 
@@ -612,7 +616,7 @@ au chef d’équipe responsable;
 Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5769).
 
-Exécution du renvoi et expulsion d’étrangers. O
+Exécution du renvoi et de l’expulsion d’étrangers. O
 
 Art. 15i
 
@@ -621,7 +625,7 @@ Art. 15i
 Indemnisation des frais
 (art. 71a LEtr)
 
-1 L’ODM indemnise les tiers mandatés pour leurs tâches liées au contrôle du renvoi
+1 Le SEM indemnise les tiers mandatés pour leurs tâches liées au contrôle du renvoi
 
 ou de l’expulsion.
 2 L’indemnisation est forfaitaire.
@@ -751,7 +755,7 @@ RS 341
 RS 341.1
 RS 341
 
-Exécution du renvoi et expulsion d’étrangers. O
+Exécution du renvoi et de l’expulsion d’étrangers. O
 
 b.
 
@@ -764,7 +768,7 @@ Art. 15o
 Organisation et procédure
 (art. 82, al. 1, LEtr)
 
-1 Avant de rendre sa décision en matière de subventions, l’OFJ consulte l’ODM sur
+1 Avant de rendre sa décision en matière de subventions, l’OFJ consulte le SEM sur
 
 les besoins de nouvelles places de détention et sur l’emplacement de la construction
 prévue.
@@ -778,13 +782,13 @@ Art. 1644
 
 Compétence
 
-L’ODM décide de l’admission provisoire; il exécute lui-même sa décision, pour
+Le SEM décide de l’admission provisoire; il exécute lui-même sa décision, pour
 autant que la LEtr n’en attribue pas la compétence aux cantons.
 Art. 1745
 
 Demande d’admission provisoire
 
-1 Lorsque l’ODM a statué en matière d’asile et de renvoi, les autorités cantonales
+1 Lorsque le SEM a statué en matière d’asile et de renvoi, les autorités cantonales
 
 compétentes ne peuvent demander une admission provisoire que si l’exécution du
 renvoi est impossible.
@@ -799,11 +803,13 @@ Réfugiés admis à titre provisoire
 Le statut juridique de réfugié admis à titre provisoire et l’aide sociale généralement
 octroyée à cette catégorie de personnes sont régis par les mêmes dispositions que
 celles applicables aux réfugiés auxquels la Suisse a accordé l’asile.
+Art. 1947
 
 43
 44
 45
 46
+47
 
 RS 341.1
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -812,26 +818,27 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 (RO 2007 5567).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
 
 11
 
 142.281
+Art. 2048
 
 Migration
-
-Art. 1947
-Art. 2048
 
 Pièces d’identité
 
 1 Les étrangers qui bénéficient d’une admission provisoire doivent déposer leurs
 
-documents de voyage auprès de l’ODM, de même que les pièces d’identité étrangères qu’ils possèdent éventuellement.
-1bis Si une personne admise à titre provisoire ne dépose pas ses documents de voyage, l’ODM peut les confisquer. Les documents de voyage qui n’ont pas été déposés
-sont considérés comme étant perdus et inscrits au RIPOL.49
+documents de voyage auprès du SEM, de même que les pièces d’identité étrangères
+qu’ils possèdent éventuellement.
+1bis Si une personne admise à titre provisoire ne dépose pas ses documents de
+voyage, le SEM peut les confisquer. Les documents de voyage qui n’ont pas été
+déposés sont considérés comme étant perdus et inscrits au RIPOL.49
 2 Les autorités cantonales délivrent à l’intéressé, conformément à la décision prise
 
-par l’ODM, un livret pour étrangers F, d’une validité limitée à un an au maximum et
+par le SEM, un livret pour étrangers F, d’une validité limitée à un an au maximum et
 pouvant être prorogé d’autant. Ce document tient lieu de pièce d’identité à l’égard de
 toutes les autorités fédérales et cantonales. Toutefois, il ne fait qu’entériner le statut
 juridique du titulaire et n’habilite pas ce dernier à franchir la frontière.
@@ -856,50 +863,49 @@ Sont applicables, pour la répartition entre les cantons des personnes admises �
 provisoire et pour les changements de canton de cette catégorie de personnes, les
 dispositions prévues aux art. 21 et 22 de l’ordonnance 1 du 11 août 1999 sur
 l’asile50.
+Art. 22 et 2351
 
-47
 48
 49
 
 50
+51
 
 12
 
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
 Nouvelle teneur selon le ch. I 4 de l’O du 15 oct. 2008 sur les adaptations découlant de
 la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le
 5 déc. 2008 (RO 2008 4943).
 RS 142.311
+Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
 
-Exécution du renvoi et expulsion d’étrangers. O
+Exécution du renvoi et de l’expulsion d’étrangers. O
+
+Art. 2452
 
 142.281
-
-Art. 22 et 2351
-Art. 2452
 
 Regroupement familial
 (art. 85, al. 7, LEtr)
 
-La procédure à suivre pour regrouper les membres d’une famille de personnes admises à titre provisoire en Suisse est régie par l’art. 74 de l’ordonnance du 24 octobre
-2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative
+La procédure à suivre pour regrouper les membres d’une famille de personnes admises à titre provisoire en Suisse est régie par l’art. 74 de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative
 (OASA)53.
 Art. 2554
 Art. 2655
 
 Levée de l’admission provisoire
 
-1 L’autorité compétente du canton de séjour signale, en tout temps, à l’ODM les
+1 L’autorité compétente du canton de séjour signale, en tout temps, au SEM les
 
 éléments susceptibles d’entraîner la levée de l’admission provisoire.
-2 L’ODM peut, en tout temps, décider de lever l’admission provisoire lorsque les
+2 Le SEM peut, en tout temps, décider de lever l’admission provisoire lorsque les
 
 conditions d’octroi de cette mesure, mentionnées à l’art. 83, al. 2 à 4, LEtr, ne sont
 plus remplies. S’il ne rend pas sa décision suite à une requête de l’autorité ayant
 demandé l’admission provisoire, il consulte préalablement cette autorité.
-3 L’ODM fixe un délai de départ approprié, pour autant que l’exécution immédiate
+3 Le SEM fixe un délai de départ approprié, pour autant que l’exécution immédiate
 
 du renvoi ou de l’expulsion ne soit pas ordonnée.
 Art. 26a56
@@ -918,9 +924,7 @@ b.
 voit son séjour réglé dans un autre Etat;
 
 c.57 …
-d.
 
-51
 52
 53
 54
@@ -929,11 +933,21 @@ d.
 
 57
 
+d.
+
 est retournée dans son Etat d’origine ou dans son Etat de provenance sans
 visa de retour au sens de l’art. 7 ODV ni passeport pour étrangers au sens de
 l’art. 4, al. 4, ODV;
 
-Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+e.
+
+reste à l’étranger au-delà de la durée de validité de son visa de retour au sens
+de l’art. 7 ODV ou de son passeport pour étrangers au sens de l’art. 4, al. 4,
+ODV;
+
+f.
+
+s’est annoncée auprès des autorités et a quitté la Suisse.
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5567).
 RS 142.201
@@ -950,16 +964,6 @@ Abrogée par le ch. I de l’O du 26 mars 2014, avec effet au 1er fév. 2014 (RO
 142.281
 
 Migration
-
-e.
-
-reste à l’étranger au-delà de la durée de validité de son visa de retour au sens
-de l’art. 7 ODV ou de son passeport pour étrangers au sens de l’art. 4, al. 4,
-ODV;
-
-f.
-
-s’est annoncée auprès des autorités et a quitté la Suisse.
 
 Section 2a58 Décision de renvoi
 Art. 26b
@@ -1000,7 +1004,7 @@ Art. 26d
 Formulaire type
 (art. 64b LEtr)
 
-L’ODM met les formulaires types nécessaires à la disposition des services compétents.
+Le SEM met les formulaires types nécessaires à la disposition des services compétents.
 Art. 26e
 
 Feuille d’information
@@ -1014,7 +1018,8 @@ au moins dans les cinq langues les plus fréquemment utilisées ou comprises par
 
 sion, sur la possibilité de déposer un recours et les conséquences du non-respect du
 délai de départ.
-3 L’ODM met les feuilles d’information à la disposition des autorités compétentes.
+3 Le SEM met les feuilles d’information à la disposition des autorités compétentes.
+
 58
 
 14
@@ -1022,7 +1027,7 @@ délai de départ.
 Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5769).
 
-Exécution du renvoi et expulsion d’étrangers. O
+Exécution du renvoi et de l’expulsion d’étrangers. O
 
 Section 3
 
@@ -1040,7 +1045,7 @@ Art. 28
 
 Disposition transitoire
 
-En application de l’art. 26 de la présente ordonnance, l’ODM fixe le délai de départ
+En application de l’art. 26 de la présente ordonnance, le SEM fixe le délai de départ
 des ressortissants yougoslaves domiciliés en dernier lieu au Kosovo, dont
 l’admission collective provisoire est déjà levée au moment de l’entrée en vigueur de
 la présente ordonnance et auxquels les autorités cantonales compétentes n’ont pas
@@ -1059,6 +1064,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
+59
+60
+
+[RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur
+partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et
+de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le 1er janv. 2007
+(RO 2006 4739).
+
+15
+
+142.281
+
+Migration
+
 Dispositions finales de la modification du 24 mars 200461
 1 L’indemnité au titre de l’aide d’urgence (art. 15b) et l’indemnité au titre de l’exé-
 
@@ -1070,33 +1090,13 @@ verse aux cantons l’indemnité forfaitaire visée à l’art. 15c de la prése
 Celle-ci n’est allouée que si le renvoi a été exécuté dans les neuf mois suivant
 l’entrée en vigueur de la présente ordonnance. Aucune indemnité n’est versée pour
 l’exécution du renvoi de personnes pour lesquelles la Confédération s’est engagée,
-dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédéra-
-
-59
-60
-
-61
-
-[RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur
-partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et
-de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le 1er janv. 2007
-(RO 2006 4739).
-RO 2004 1649
-
-15
-
-142.281
-
-Migration
-
-le du 26 mars 1931 sur le séjour et l’établissement des étrangers62, à rembourser aux
-cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a, LAsi.
+dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers62, à rembourser
+aux cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a, LAsi.
 
 Dispositions finales de la modification du 1er mars 200663
-1 L’ODM
+1 Le
 
-verse aux cantons, rétroactivement pour 2005, la différence entre
+SEM verse aux cantons, rétroactivement pour 2005, la différence entre
 l’indemnité au titre de l’aide d’urgence au sens de l’art. 15b, al. 5, et l’indemnité au
 sens de l’art. 15b, al. 5, dans sa version du 24 mars 200464. Le versement aura lieu
 au cours du 2e trimestre 2006.
@@ -1105,6 +1105,7 @@ au cours du 2e trimestre 2006.
 
 renchérissement pour la première fois en 2007.
 
+61
 62
 
 63
@@ -1112,6 +1113,7 @@ renchérissement pour la première fois en 2007.
 
 16
 
+RO 2004 1649
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
@@ -1123,7 +1125,7 @@ RO 2004 1649
 
 142.281
 
-Exécution du renvoi et expulsion d’étrangers. O
+Exécution du renvoi et de l’expulsion d’étrangers. O
 
 Annexe 165
 (art. 26c, al. 2)
@@ -1137,6 +1139,7 @@ Les accords d’association à Schengen comprennent les accords suivants:
 68
 69
 70
+71
 
 a.
 
@@ -1152,27 +1155,36 @@ assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs
 
 c.
 
+Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
+la Confédération suisse sur la participation de ces Etats aux travaux des
+comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
+développement de l’acquis de Schengen68;
+
+d.
+
 Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège68;
-
-d.
-
-Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne69;
+d’asile introduite en Suisse, en Islande ou en Norvège69;
 
 e.
 
+Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
+Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
+instituant la Communauté européenne70;
+
+f.
+
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen70.
+développement de l’acquis de Schengen71.
 
-Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5769).
+Introduite par le ch. II de l’O du 24 nov. 2010 (RO 2010 5769). Nouvelle teneur selon le
+ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015 (RO 2015 3727).
 RS 0.362.31
 RS 0.362.1
+RS 0.362.11
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
