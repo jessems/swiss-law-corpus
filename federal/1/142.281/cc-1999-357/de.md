@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20140201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20140201-de-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20151015/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20151015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von ausländischen Personen
 142.281
 
 (VVWA)
-vom 11. August 1999 (Stand am 1. Februar 2014)
+vom 11. August 1999 (Stand am 15. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 124 des Bundesgesetzes vom 16. Dezember 20051
@@ -32,7 +32,7 @@ Art. 16
 Allgemeine Bestimmung
 (Art. 71 AuG)7
 
-Das Bundesamt für Migration (BFM)8 leistet den Kantonen Vollzugsunterstützung.
+Das Staatssekretariat für Migration (SEM)8 leistet den Kantonen Vollzugsunterstützung.
 Art. 29
 
 Umfang der Vollzugsunterstützung
@@ -40,7 +40,7 @@ Umfang der Vollzugsunterstützung
 
 1 Das
 
-BFM beschafft auf Gesuch der zuständigen kantonalen Fremdenpolizeibehörde hin Reisepapiere für weg- oder ausgewiesene ausländische Personen.
+SEM beschafft auf Gesuch der zuständigen kantonalen Fremdenpolizeibehörde hin Reisepapiere für weg- oder ausgewiesene ausländische Personen.
 
 AS 1999 2254
 1
@@ -62,8 +62,9 @@ Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 8
-Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5567). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 9
 Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
 (AS 2006 927).
@@ -86,7 +87,7 @@ Art. 311
 
 Identitäts- und Staatsangehörigkeitsabklärungen
 
-1 Das BFM überprüft im Rahmen der Reisepapierbeschaffung die Identität und die
+1 Das SEM überprüft im Rahmen der Reisepapierbeschaffung die Identität und die
 
 Staatsangehörigkeit von weg- oder ausgewiesenen ausländischen Personen.
 2 Es kann zu diesem Zweck insbesondere Interviews, Vorführungen bei den heimat-
@@ -146,7 +147,7 @@ Art. 516
 Organisation der Ausreise
 (Art. 71 Bst. b AuG)17
 
-1 Das BFM kann bei der Organisation der Ausreise mit dem Reisedienst des EDA,
+1 Das SEM kann bei der Organisation der Ausreise mit dem Reisedienst des EDA,
 
 mit Fluggesellschaften oder mit privaten Reiseagenturen zusammenarbeiten.
 2 Bei Rückreisen auf dem Luftweg kann es namentlich die Flugscheinreservation
@@ -160,7 +161,7 @@ Art. 618
 Zusammenarbeit mit dem EDA
 (Art. 71 Bst. c AuG)19
 
-1 Das BFM unterhält mit dem EDA und internationalen Organisationen einen per-
+1 Das SEM unterhält mit dem EDA und internationalen Organisationen einen per-
 
 manenten Informationsaustausch über:
 a.
@@ -182,7 +183,7 @@ Art. 720
 
 Vollzugsdokumentation und Weiterbildung
 
-1 Das BFM erstellt und unterhält über die wichtigsten Heimat- oder Herkunftsstaaten
+1 Das SEM erstellt und unterhält über die wichtigsten Heimat- oder Herkunftsstaaten
 
 eine EDV-unterstützte Dokumentation, die alle für den Weg- oder Ausweisungsvollzug wichtigen Informationen, insbesondere über die Reisepapierbeschaffung, die
 Reisemöglichkeiten und die Sicherheitsaspekte, enthält.
@@ -217,7 +218,7 @@ Migration
 
 Kantonale Amtshilfe
 
-Die Kantone gewähren dem BFM die notwendige Amtshilfe, insbesondere bei der
+Die Kantone gewähren dem SEM die notwendige Amtshilfe, insbesondere bei der
 Zuführung von weg- oder ausgewiesenen ausländischen Personen zu den diplomatisch-konsularischen Vertretungen der Heimat- und Herkunftsstaaten, zu den Interviews betreffend Identitäts- und Staatsangehörigkeitsabklärungen sowie zu den
 Flughäfen.
 Art. 9
@@ -225,13 +226,13 @@ Art. 9
 Ausstellung eines Reiseersatzdokumentes
 
 Können für den Vollzug der Weg- oder Ausweisung einer ausländischen Person
-keine heimatlichen Reisepapiere beschafft werden, so kann das BFM ein Reiseersatzdokument ausstellen, sofern dieses die Rückführung in den Heimat- oder
+keine heimatlichen Reisepapiere beschafft werden, so kann das SEM ein Reiseersatzdokument ausstellen, sofern dieses die Rückführung in den Heimat- oder
 Herkunftsstaat beziehungsweise einen Drittstaat ermöglicht.
 Art. 10
 
 Einstellung und Beendigung der Vollzugsunterstützung
 
-1 Das BFM stellt die Vollzugsunterstützung ein, solange:
+1 Das SEM stellt die Vollzugsunterstützung ein, solange:
 
 a.
 
@@ -253,9 +254,9 @@ Art. 11
 
 Flughafendienst und Dienstleistungen am Flughafen23
 
-1 Das BFM betreibt einen Flughafendienst. Diesem werden namentlich folgende
-
+1 Das SEM betreibt einen Flughafendienst. Diesem werden namentlich folgende
 Aufgaben übertragen:24
+
 a.25 Koordination der Sicherheitsbegleitung beim zwangsweisen Vollzug von
 Weg- und Ausweisungen auf dem Luftweg;
 
@@ -292,12 +293,12 @@ Vollzug der Weg- und Ausweisung von ausländischen Personen. V
 
 142.281
 
-2 Das BFM kann mit den zuständigen Behörden von Standortkantonen von internati-
+2 Das SEM kann mit den zuständigen Behörden von Standortkantonen von internati-
 
 onalen Flughäfen oder Dritten Vereinbarungen über die Führung des Betriebs am
 Flughafen abschliessen. Dazu gehören namentlich der Empfang von Personen am
 Flughafen und die polizeiliche Zuführung von Personen zum Flugzeug. Dienstleistungen, welche die zuständigen Behörden am Flughafen und Dritte im Auftrag des
-BFM erbringen, werden direkt mit diesen abgerechnet.26
+SEM erbringen, werden direkt mit diesen abgerechnet.26
 3 Für den Empfang am Flughafen und die polizeiliche Zuführung zum Flugzeug
 
 vergütet der Bund die folgenden Pauschalen pro Person:
@@ -309,7 +310,7 @@ b.
 
 für Sonderflüge in Dritt- und Herkunftsstaaten 1700 Franken.27
 
-4 Das BFM stellt die medizinische Begleitung sicher:
+4 Das SEM stellt die medizinische Begleitung sicher:
 
 a.
 
@@ -323,7 +324,7 @@ Art. 1229
 
 Datenbearbeitung
 
-1 Das BFM führt zur Bearbeitung und Kontrolle der Geschäfte im Rahmen des
+1 Das SEM führt zur Bearbeitung und Kontrolle der Geschäfte im Rahmen des
 
 Vollzugs von Weg- und Ausweisungen sowie zur Erstellung von Statistiken ein
 Informationssystem (AURORA).
@@ -370,6 +371,10 @@ i.
 
 Gewährleistung der Sicherheit bei Rückführungen;
 
+j.
+
+Stand der ausländer- und asylrechtlichen Verfahren;
+
 Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6949).
 Eingefügt durch Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013
@@ -385,10 +390,6 @@ Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Aug. 2001
 
 Migration
 
-j.
-
-Stand der ausländer- und asylrechtlichen Verfahren;
-
 k.
 
 Stand der Vorbereitungen des Weg- und Ausweisungsvollzugs;
@@ -397,26 +398,27 @@ l.
 
 Zehrgeld und Rückkehrhilfe.
 
-3 Zugriff auf die Daten haben Mitarbeiterinnen und Mitarbeiter des BFM, die mit
+3 Zugriff auf die Daten haben Mitarbeiterinnen und Mitarbeiter des SEM, die mit
 
 dem Vollzug von Weg- und Ausweisungen befasst sind.
 Art. 13
 
 Kostenrückerstattung durch die Kantone
 
-Die vom BFM geleisteten Vollzugs- und Ausreisekosten für weg- oder ausgewiesene ausländische Personen, für welche die Kantone aufkommen müssen, werden
-einzeln abgerechnet.
+Die vom SEM geleisteten Vollzugs- und Ausreisekosten für weg- oder ausgewiesene
+ausländische Personen, für welche die Kantone aufkommen müssen, werden einzeln
+abgerechnet.
 Art. 14
 
 Kostenabgeltung
 
-1 Das BFM richtet Beiträge aus an die kantonalen Koordinationsstellen, die gestützt
+1 Das SEM richtet Beiträge aus an die kantonalen Koordinationsstellen, die gestützt
 
 auf bilaterale Abkommen über die Rückübernahme von Personen mit unbefugtem
 Aufenthalt für die Behandlung von Rückübernahmegesuchen zuständig sind.
 2 Der
 
-Bundesbeitrag wird pauschal ausgerichtet. Das BFM setzt auf Grund des
+Bundesbeitrag wird pauschal ausgerichtet. Das SEM setzt auf Grund des
 Verwaltungsaufwandes für die Behandlung der Rückübernahmegesuche im Rahmen
 von Leistungsvereinbarungen die Höhe der Pauschale fest und bestimmt das Nähere
 über die Ausrichtung und das Verfahren zur Abrechnung.
@@ -433,10 +435,10 @@ Dauer der Festhaltung oder der Haft von zwölf Stunden ein Pauschalbetrag von
 2 Diese Pauschale wird bei Haftanstalten, die der Bund ganz oder teilweise finanziert
 
 hat, um den entsprechenden Amortisationsanteil gekürzt. Das EJPD regelt im Einvernehmen mit dem Eidgenössischen Finanzdepartement die Modalitäten des Verfahrens.
-3 Das BFM verfolgt gesamtschweizerisch die Entwicklung der Betriebskosten. Die
+3 Das SEM verfolgt gesamtschweizerisch die Entwicklung der Betriebskosten. Die
 
-Kantone übermitteln dem BFM die dazu notwendigen Grundlagen zur Zusammensetzung der Betriebskosten.
-4 Das BFM kann mit den Justiz- und Sicherheitsbehörden der Kantone Verwaltungs-
+Kantone übermitteln dem SEM die dazu notwendigen Grundlagen zur Zusammensetzung der Betriebskosten.
+4 Das SEM kann mit den Justiz- und Sicherheitsbehörden der Kantone Verwaltungs-
 
 vereinbarungen über die Bereitstellung von Haftplätzen zugunsten des Bundes für
 den Vollzug der Haft nach Artikel 76 Absatz 1 Buchstabe b Ziffer 5 AuG abschliessen.
@@ -454,7 +456,7 @@ Vollzug der Weg- und Ausweisung von ausländischen Personen. V
 
 1a. Abschnitt:31 Datenerhebung im Bereich der Zwangsmassnahmen32
 Art. 15a33
-1 Die zuständigen kantonalen Ausländerbehörden übermitteln dem BFM folgende
+1 Die zuständigen kantonalen Ausländerbehörden übermitteln dem SEM folgende
 
 Daten über die Anordnung der Haft nach den Artikeln 73, 75–78 AuG im Asyl- und
 Ausländerbereich:
@@ -496,6 +498,8 @@ Umfang der Überwachung
 
 1 Die Überwachung von Ausschaffungen auf dem Luftweg umfasst folgende Phasen:
 
+a.
+
 31
 32
 33
@@ -504,6 +508,8 @@ Umfang der Überwachung
 36
 
 37
+
+die Zuführung der betroffenen Personen an den Flughafen;
 
 Eingefügt durch Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
 (AS 2004 1649). Siehe auch die SchlB dieser Änd. am Ende dieses Erlasses.
@@ -527,10 +533,6 @@ Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 
 Migration
 
-a.
-
-die Zuführung der betroffenen Personen an den Flughafen;
-
 b.
 
 die Bodenorganisation am Flughafen;
@@ -553,12 +555,12 @@ Art. 15g
 Übertragung von Aufgaben an Dritte
 (Art. 71a Abs. 2 AuG)
 
-1 Das BFM beauftragt Dritte mit Aufgaben im Rahmen der Überwachung von Aus-
+1 Das SEM beauftragt Dritte mit Aufgaben im Rahmen der Überwachung von Aus-
 
 schaffungen auf dem Luftweg. Die beauftragten Dritten müssen unabhängig sein
 von allen Stellen, die an ausländerrechtlichen oder asylrechtlichen Verfahren oder
 am Vollzug von Weg- oder Ausweisungen beteiligt sind.
-2 Das BFM schliesst mit den beauftragten Dritten Vereinbarungen ab.
+2 Das SEM schliesst mit den beauftragten Dritten Vereinbarungen ab.
 
 Art. 15h
 
@@ -574,7 +576,7 @@ Luftweg;
 
 b.
 
-erstatten dem BFM Bericht über jede begleitete Ausschaffung;
+erstatten dem SEM Bericht über jede begleitete Ausschaffung;
 
 c.
 
@@ -597,7 +599,7 @@ Art. 15i
 Kostenabgeltung
 (Art. 71a AuG)
 
-1 Das BFM entschädigt die beauftragten Dritten für ihre Aufgaben bei der Über-
+1 Das SEM entschädigt die beauftragten Dritten für ihre Aufgaben bei der Über-
 
 wachung von Ausschaffungen.
 2 Die Entschädigung wird pauschal ausgerichtet.
@@ -726,7 +728,7 @@ Art. 15o
 Organisation und Verfahren
 (Art. 82 Abs. 1 AuG)
 
-1 Das BJ hört vor Erlass der Beitragsverfügung das BFM zum Bedarf nach neuen
+1 Das BJ hört vor Erlass der Beitragsverfügung das SEM zum Bedarf nach neuen
 
 Haftplätzen und zum Standort der geplanten Baute an.
 
@@ -754,13 +756,13 @@ Art. 1644
 
 Zuständigkeit
 
-Das BFM ordnet die vorläufige Aufnahme an und vollzieht sie, soweit nach dem
+Das SEM ordnet die vorläufige Aufnahme an und vollzieht sie, soweit nach dem
 AuG nicht die Kantone dafür zuständig sind.
 Art. 1745
 
 Antrag auf vorläufige Aufnahme
 
-1 Hat das BFM über Asyl und Wegweisung befunden, so können die zuständigen
+1 Hat das SEM über Asyl und Wegweisung befunden, so können die zuständigen
 
 kantonalen Behörden eine vorläufige Aufnahme nur beantragen, wenn der Vollzug
 der Wegweisung unmöglich ist.
@@ -783,9 +785,9 @@ Ausweispapiere
 1 Ausländische Personen, denen vorläufige Aufnahme gewährt wurde, müssen ihre
 
 Reisedokumente sowie die allenfalls in ihrem Besitz befindlichen ausländischen
-Ausweispapiere beim BFM hinterlegen.
+Ausweispapiere beim SEM hinterlegen.
 1bis Hinterlegen vorläufig aufgenommene Personen ihre Reisedokumente nicht,
-können diese vom BFM eingezogen werden. Nicht hinterlegte Reisedokumente
+können diese vom SEM eingezogen werden. Nicht hinterlegte Reisedokumente
 
 43
 44
@@ -816,7 +818,7 @@ gelten als verloren und werden im automatisierten Polizeifahndungssystem (RIPOL)
 ausgeschrieben.49
 2 Die kantonalen Behörden stellen der ausländischen Person entsprechend der vom
 
-BFM getroffenen Verfügung einen auf höchstens ein Jahr befristeten und verlängerbaren Ausländerausweis F aus. Dieser gilt gegenüber allen eidgenössischen und
+SEM getroffenen Verfügung einen auf höchstens ein Jahr befristeten und verlängerbaren Ausländerausweis F aus. Dieser gilt gegenüber allen eidgenössischen und
 kantonalen Behörden als Ausweispapier. Er hält nur die Rechtsstellung fest und
 berechtigt nicht zum Grenzübertritt.
 3 Im Ausweis F werden der Aufenthaltsort und gegebenenfalls die Bewilligung für
@@ -880,15 +882,15 @@ Aufhebung der vorläufigen Aufnahme
 
 1 Die
 
-zuständige Behörde des Aufenthaltskantons weist das BFM jederzeit auf
+zuständige Behörde des Aufenthaltskantons weist das SEM jederzeit auf
 Umstände hin, die geeignet sind, die Aufhebung der vorläufigen Aufnahme herbeizuführen.
 
-2 Das BFM kann jederzeit die Aufhebung der vorläufigen Aufnahme verfügen, wenn
+2 Das SEM kann jederzeit die Aufhebung der vorläufigen Aufnahme verfügen, wenn
 
 die Voraussetzungen für deren Anordnung gemäss Artikel 83 Absätze 2–4 AuG
 nicht mehr gegeben sind. Verfügt es nicht auf Begehren derjenigen Behörde, welche
 die vorläufige Aufnahme beantragt hat, so hört es diese vorher an.
-3 Das BFM setzt eine angemessene Ausreisefrist an, sofern nicht der sofortige Voll-
+3 Das SEM setzt eine angemessene Ausreisefrist an, sofern nicht der sofortige Voll-
 
 zug der Weg- oder Ausweisung angeordnet wird.
 Art. 26a56
@@ -929,12 +931,14 @@ Inhalt der Wegweisungsverfügung
 
 1 Die Wegweisungsverfügung enthält:
 
+a.
 55
 56
 
 57
 58
 
+die Verpflichtung der ausländischen Person, die Schweiz zu verlassen;
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5567).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5567). Fassung gemäss Anhang 4 Ziff. 2 der V vom 14. Nov. 2012 über die Ausstellung von Reisedokumenten für
@@ -949,10 +953,6 @@ Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 142.281
 
 Migration
-
-a.
-
-die Verpflichtung der ausländischen Person, die Schweiz zu verlassen;
 
 b.
 
@@ -983,7 +983,7 @@ Art. 26d
 Standardformular
 (Art. 64b AuG)
 
-Das BFM stellt den zuständigen Stellen die notwendigen Standardformulare zur
+Das SEM stellt den zuständigen Stellen die notwendigen Standardformulare zur
 Verfügung.
 Art. 26e
 
@@ -996,7 +996,7 @@ muss zumindest in den fünf Sprachen vorliegen, die von illegal einreisenden Aus
 2 Es muss insbesondere Hinweise auf die rechtlichen Grundlagen der Verfügung, auf
 
 die Möglichkeit der Einreichung eines Rechtsmittels und auf die Folgen der Nichteinhaltung der Ausreisefrist enthalten.
-3 Das BFM stellt den zuständigen Behörden die Informationsblätter zur Verfügung.
+3 Das SEM stellt den zuständigen Behörden die Informationsblätter zur Verfügung.
 
 3. Abschnitt: Schlussbestimmungen
 Art. 27
@@ -1005,7 +1005,11 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung vom 25. November 198759 über die vorläufige Aufnahme von
 Ausländern wird aufgehoben.
+Art. 28
 
+Übergangsbestimmung
+
+Für jugoslawische Staatsangehörige mit letztem Wohnsitz im Kosovo, deren gruppenweise vorläufige Aufnahme bei Inkrafttreten dieser Verordnung aufgehoben
 59
 
 14
@@ -1014,15 +1018,10 @@ Ausländern wird aufgehoben.
 
 Vollzug der Weg- und Ausweisung von ausländischen Personen. V
 
-Art. 28
-
 142.281
 
-Übergangsbestimmung
-
-Für jugoslawische Staatsangehörige mit letztem Wohnsitz im Kosovo, deren gruppenweise vorläufige Aufnahme bei Inkrafttreten dieser Verordnung aufgehoben
 worden ist, und die zu diesem Zeitpunkt von der zuständigen kantonalen Behörde
-noch keine Ausreisefrist angesetzt erhalten haben, setzt nach Artikel 26 dieser Verordnung das BFM die Ausreisefrist fest.
+noch keine Ausreisefrist angesetzt erhalten haben, setzt nach Artikel 26 dieser Verordnung das SEM die Ausreisefrist fest.
 Art. 28a60
 
 Übergangsbestimmung zur Änderung vom 16. Dezember 2005
@@ -1058,7 +1057,7 @@ ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der Vollzug
 Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
 
 Schlussbestimmungen zur Änderung vom 1. März 200663
-1 Das BFM erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz
+1 Das SEM erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz
 
 zwischen der Nothilfeentschädigung nach Artikel 15b Absatz 5 und der Nothilfeentschädigung nach Artikel 15b Absatz 5 in der Fassung vom 24. März 200464. Die
 Auszahlung erfolgt im 2. Quartal 2006.
@@ -1085,10 +1084,9 @@ Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2
 AS 2006 927
 AS 2004 1649
 
-142.281
-
 Vollzug der Weg- und Ausweisung von ausländischen Personen. V
 
+142.281
 Anhang 165
 (Art. 26c Abs. 2)
 
@@ -1101,47 +1099,62 @@ Die Schengen-Assoziierungsabkommen umfassen:
 68
 69
 70
+71
 
 a.
 
-das Abkommen vom 26. Oktober 200466 zwischen der Schweizerischen
-Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
-und Entwicklung des Schengen-Besitzstands (SAA);
+Abkommen vom 26. Oktober 200466 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
+Entwicklung des Schengen-Besitzstands;
 
 b.
 
-das Abkommen vom 26. Oktober 200467 in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der
-Ausübung ihrer Durchführungsbefugnisse unterstützen;
+Abkommen vom 26. Oktober 200467 in Form eines Briefwechsels zwischen
+dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-das Übereinkommen vom 17. Dezember 200468 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in
-Norwegen gestellten Asylantrags;
+Vereinbarung vom 22. September 201168 zwischen der Europäischen Union
+sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
+Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
+dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission
+bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung,
+Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
 
 d.
 
-das Abkommen vom 28. April 200569 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
-Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
-Gemeinschaft basieren;
+Übereinkommen vom 17. Dezember 200469 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
+die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 e.
 
-das Protokoll vom 28. Februar 200870 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
-dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
-der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+Abkommen vom 28. April 200570 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
-Eingefügt durch Ziff. II der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5769).
+f.
+
+Protokoll vom 28. Februar 200871 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
+der Europäischen Union und der Europäischen Gemeinschaft über die
+
+Eingefügt durch Ziff. II der V vom 24. Nov. 2010 (AS 2010 5769). Fassung gemäss
+Ziff. I der V vom 18. Sept. 2015, in Kraft seit 15. Okt. 2015 (AS 2015 3727).
 SR 0.362.31
 SR 0.362.1
+SR 0.362.11
 SR 0.362.32
 SR 0.362.33
-SR 0.362. 311
+SR 0.362.311
 
 17
 
 142.281
 
-18
-
 Migration
+
+Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung,
+Anwendung und Entwicklung des Schengen-Besitzstands.
+
+18
