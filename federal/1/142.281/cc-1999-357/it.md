@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20140201-it-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20151015/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20151015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dell’espulsione di stranieri
 142.281
 
 (OEAE)
-dell’11 agosto 1999 (Stato 1° febbraio 2014)
+dell’11 agosto 1999 (Stato 15 ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 124 della legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -32,14 +32,14 @@ Art. 16
 Disposizioni generali
 (art. 71 LStr)7
 
-L’Ufficio federale della migrazione (UFM)8 fornisce ai Cantoni un aiuto
+La Segreteria di Stato della migrazione (SEM)8 fornisce ai Cantoni un aiuto
 all’esecuzione.
 Art. 29
 
 Portata dell’aiuto all’esecuzione
 (art. 71 lett. a LStr)10
 
-1 L’UFM procura su domanda della competente autorità di polizia cantonale degli
+1 La SEM procura su domanda della competente autorità di polizia cantonale degli
 stranieri i documenti di viaggio per stranieri allontanati o espulsi.
 
 RU 1999 2254
@@ -62,8 +62,9 @@ Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 20
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5567).
 8
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5567). Di detta mod. é tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 9
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
 (RU 2006 927).
@@ -86,7 +87,7 @@ Art. 311
 
 Accertamenti d’identità e di cittadinanza
 
-1 L’UFM verifica, nell’ambito dell’ottenimento di documenti di viaggio, l’identità e
+1 La SEM verifica, nell’ambito dell’ottenimento di documenti di viaggio, l’identità e
 
 la cittadinanza di stranieri allontanati o espulsi.
 2A
@@ -150,7 +151,7 @@ Art. 516
 Organizzazione della partenza
 (art. 71 lett. b LStr)17
 
-1 Per l’organizzazione della partenza, l’UFM può collaborare con il Servizio viaggi
+1 Per l’organizzazione della partenza, la SEM può collaborare con il Servizio viaggi
 
 del DFAE, con compagnie aeree o con agenzie di viaggio private.
 2 Nel caso di viaggi di ritorno per via aerea, può segnatamente regolare la prenota-
@@ -165,7 +166,7 @@ Art. 618
 Collaborazione con il DFAE
 (art. 71 lett. c LStr)19
 
-1 L’UFM intrattiene con il DFAE e le organizzazioni internazionali uno scambio
+1 La SEM intrattiene con il DFAE e le organizzazioni internazionali uno scambio
 
 permanente d’informazioni su:
 a.
@@ -188,7 +189,7 @@ Art. 720
 
 Documentazione d’esecuzione e perfezionamento professionale
 
-1 L’UFM allestisce e gestisce su supporto EED una documentazione relativa ai più
+1 La SEM allestisce e gestisce su supporto EED una documentazione relativa ai più
 
 importanti Paesi di origine o di provenienza, contenente tutte le informazioni rilevanti per l’esecuzione dell’allontanamento o dell’espulsione, in particolare sull’ottenimento di documenti di viaggio, le possibilità di viaggio e gli aspetti legati alla
 sicurezza.
@@ -223,21 +224,21 @@ Migrazione
 
 Assistenza amministrativa cantonale
 
-I Cantoni garantiscono all’UFM l’assistenza amministrativa necessaria, in particolare per l’accompagnamento di stranieri allontanati o espulsi alle rappresentanze
+I Cantoni garantiscono alla SEM l’assistenza amministrativa necessaria, in particolare per l’accompagnamento di stranieri allontanati o espulsi alle rappresentanze
 diplomatiche o consolari dei Paesi di origine o di provenienza, alle interviste concernenti gli accertamenti d’identità e di cittadinanza nonché agli aeroporti.
 Art. 9
 
 Rilascio di un documento di viaggio sostitutivo
 
 Se per l’esecuzione dell’allontanamento o dell’espulsione di uno straniero non è
-possibile ottenere documenti di viaggio del Paese di origine, l’UFM può rilasciare
+possibile ottenere documenti di viaggio del Paese di origine, la SEM può rilasciare
 un documento di viaggio sostitutivo, nella misura in cui quest’ultimo consenta il
 rientro nel Paese di origine o di provenienza rispettivamente in uno Stato terzo.
 Art. 10
 
 Sospensione e termine dell’aiuto all’esecuzione
 
-1 L’UFM sospende l’aiuto all’esecuzione fintantoché:
+1 La SEM sospende l’aiuto all’esecuzione fintantoché:
 
 a.
 
@@ -259,7 +260,7 @@ Art. 11
 
 Servizio e prestazioni all’aeroporto23
 
-1 L’UFM gestisce un servizio aeroportuale, a cui possono essere attribuiti segnata-
+1 La SEM gestisce un servizio aeroportuale, a cui possono essere attribuiti segnata-
 
 mente i seguenti compiti:24
 a.25 coordinamento della scorta di sicurezza nell’ambito dell’esecuzione forzata
@@ -298,12 +299,12 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 
 142.281
 
-2 L’UFM può concludere con le competenti autorità dei Cantoni in cui sono ubicati
+2 La SEM può concludere con le competenti autorità dei Cantoni in cui sono ubicati
 
 gli aeroporti internazionali o con terzi convenzioni riguardanti la gestione
 dell’esercizio presso l’aeroporto. Si tratta in particolare dell’accoglienza di persone
 all’aeroporto e della scorta di polizia fino all’imbarco. Le prestazioni fornite dalla
-competente autorità all’aeroporto e da terzi su mandato dell’UFM sono contabilizzate direttamente con questi ultimi.26
+competente autorità all’aeroporto e da terzi su mandato della SEM sono contabilizzate direttamente con questi ultimi.26
 3 Per l’accoglienza all’aeroporto e la scorta di polizia fino all’imbarco, la Confederazione versa i seguenti importi forfettari per persona:
 
 a.
@@ -315,7 +316,7 @@ b.
 1700 franchi per i voli speciali a destinazione di Stati terzi e di Stati
 d’origine.27
 
-4 L’UFM assicura la scorta medica:
+4 La SEM assicura la scorta medica:
 
 a.
 
@@ -331,7 +332,7 @@ Art. 1229
 
 Trattamento di dati
 
-1 L’UFM tiene un sistema d’informazione (AURORA) per il disbrigo e il controllo
+1 La SEM tiene un sistema d’informazione (AURORA) per il disbrigo e il controllo
 
 delle pratiche nell’ambito dell’esecuzione dell’allontanamento e dell’espulsione,
 nonché per l’allestimento di statistiche.
@@ -382,10 +383,6 @@ j.
 
 stato della procedura di diritto in materia di stranieri e d’asilo;
 
-k.
-
-stato dei preparativi per l’esecuzione dell’allontanamento o dell’espulsione;
-
 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6949).
 Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 6949).
@@ -396,32 +393,37 @@ Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° ago. 2001
 5
 
 142.281
-l.
 
 Migrazione
 
+k.
+
+stato dei preparativi per l’esecuzione dell’allontanamento o dell’espulsione;
+
+l.
+
 viatico e aiuto al ritorno.
 
-3 Hanno accesso ai dati i collaboratori dell’UFM che si occupano dell’esecuzione
+3 Hanno accesso ai dati i collaboratori della SEM che si occupano dell’esecuzione
 
 dell’allontanamento e dell’espulsione.
 Art. 13
 
 Rimborso delle spese da parte dei Cantoni
 
-Le spese di esecuzione e di partenza, versate dall’UFM, per stranieri allontanati o
+Le spese di esecuzione e di partenza, versate dalla SEM, per stranieri allontanati o
 espulsi che sono a carico dei Cantoni sono conteggiate singolarmente.
 Art. 14
 
 Rimborso delle spese
 
-1 L’UFM versa contributi ai servizi cantonali di coordinamento che, sulla base di
+1 La SEM versa contributi ai servizi cantonali di coordinamento che, sulla base di
 
 accordi bilaterali concernenti la riammissione di persone senza dimora autorizzata,
 sono responsabili del trattamento di domande di riammissione.
 2 Il sussidio federale è versato in modo forfettario. Nell’ambito di convenzioni sulle
 
-prestazioni l’UFM fissa l’ammontare della somma forfettaria sulla base delle spese
+prestazioni la SEM fissa l’ammontare della somma forfettaria sulla base delle spese
 amministrative per il trattamento delle domande di riammissione e definisce i particolari in merito a versamento e procedura del conteggio.
 Art. 1530
 
@@ -437,12 +439,10 @@ giorno.
 
 mente finanziato, l’importo forfettario è ridotto in ragione della pertinente quota
 parte di ammortamento. Il DFGP disciplina la procedura d’intesa con il Dipartimento federale delle finanze.
-3 L’UFM segue l’evoluzione dei costi d’esercizio a livello svizzero. A tal fine, i
-Cantoni forniscono all’UFM gli elementi necessari inerenti al dettaglio delle spese
+3 La SEM segue l’evoluzione dei costi d’esercizio a livello svizzero. A tal fine, i
+Cantoni forniscono alla SEM gli elementi necessari inerenti al dettaglio delle spese
 d’esercizio.
-4 L’UFM può concludere con le autorità giudiziarie e le autorità preposte alla sicu-
-
-rezza dei Cantoni convenzioni amministrative concernenti la messa a disposizione di
+4 La SEM può concludere con le autorità giudiziarie e le autorità preposte alla sicurezza dei Cantoni convenzioni amministrative concernenti la messa a disposizione di
 posti di carcerazione a favore della Confederazione per l’esecuzione della carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5 LStr.
 
 30
@@ -459,7 +459,7 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 Sezione 1a:31
 Rilevamento di dati nell’ambito delle misure coercitive32
 Art. 15a33
-1 Le autorità cantonali competenti in materia di stranieri comunicano all’UFM i
+1 Le autorità cantonali competenti in materia di stranieri comunicano alla SEM i
 
 seguenti dati in merito all’ordine di carcerazione secondo gli articoli 73, 75–78 LStr
 nei settori dell’asilo e degli stranieri:
@@ -529,9 +529,8 @@ Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 20
 Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
 Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
 contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
-della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i
-superstiti (RU 2006 4739). Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal
-1° gen. 2008 (RU 2007 5567, 2008 421).
+della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen.
+2008 (RU 2007 5567, 2008 421).
 Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
 
 7
@@ -558,11 +557,11 @@ Art. 15g
 Conferimento di compiti a terzi
 (art. 71a cpv. 2 LStr)
 
-1 L’UFM incarica terzi di compiti in materia di monitoraggio dei rinvii coatti per via
+1 La SEM incarica terzi di compiti in materia di monitoraggio dei rinvii coatti per via
 
 aerea. I terzi incaricati devono essere indipendenti da tutti i servizi coinvolti in
 procedure del diritto degli stranieri o del diritto d’asilo o nell’esecuzione di allontanamenti o espulsioni.
-2 L’UFM conclude convenzioni con i terzi incaricati.
+2 La SEM conclude convenzioni con i terzi incaricati.
 
 Art. 15h
 
@@ -577,7 +576,7 @@ osservano singole o tutte le fasi di un rinvio coatto per via aerea;
 
 b.
 
-presentano all’UFM rapporto su ogni rinvio coatto accompagnato;
+presentano alla SEM rapporto su ogni rinvio coatto accompagnato;
 
 c.
 
@@ -599,7 +598,7 @@ Art. 15i
 Rimborso dei costi
 (art. 71a LStr)
 
-1 L’UFM indennizza i terzi incaricati per i loro compiti inerenti al monitoraggio dei
+1 La SEM indennizza i terzi incaricati per i loro compiti inerenti al monitoraggio dei
 
 rinvii coatti.
 2 Le indennità sono versate in modo forfettario.
@@ -745,7 +744,7 @@ Art. 15o
 Organizzazione e procedura
 (art. 82 cpv. 1 LStr)
 
-1 Prima di emanare la decisione di concessione del sussidio, l’UFG sente l’UFM in
+1 Prima di emanare la decisione di concessione del sussidio, l’UFG sente la SEM in
 
 merito al fabbisogno di nuovi posti di carcerazione e all’ubicazione della costruzione
 prevista.
@@ -756,13 +755,13 @@ Art. 1644
 
 Competenza
 
-L’UFM dispone l’ammissione provvisoria e la esegue nella misura in cui la LStr non
-ne attribuisca la competenza ai Cantoni.
+La SEM dispone l’ammissione provvisoria e la esegue nella misura in cui la LStr
+non ne attribuisca la competenza ai Cantoni.
 Art. 1745
 
 Proposta di ammissione provvisoria
 
-1 Se l’UFM ha deciso in merito all’asilo e all’allontanamento, le autorità cantonali
+1 Se la SEM ha deciso in merito all’asilo e all’allontanamento, le autorità cantonali
 
 competenti possono proporre l’ammissione provvisoria solo se l’esecuzione dell’allontanamento risulta impossibile.
 2 Il Cantone può proporre l’ammissione provvisoria soltanto se ha preso tempesti-
@@ -803,11 +802,11 @@ Documenti di legittimazione
 
 1 Gli stranieri ai quali è stata concessa l’ammissione provvisoria devono depositare
 
-presso l’UFM i documenti di viaggio, come pure eventuali documenti di legittimazione stranieri in loro possesso.
-1bis Se le persone ammesse provvisoriamente non li depositano, l’UFM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).49
+presso la SEM i documenti di viaggio, come pure eventuali documenti di legittimazione stranieri in loro possesso.
+1bis Se le persone ammesse provvisoriamente non li depositano, la SEM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).49
 2 Conformemente
 
-alla decisione dell’UFM, le autorità cantonali rilasciano allo
+alla decisione della SEM, le autorità cantonali rilasciano allo
 straniero una carta di soggiorno F, di validità limitata al massimo a un anno e prorogabile. La carta di soggiorno F vale nei confronti di tutte le autorità federali e cantonali come documento d’identità. Attesta unicamente lo statuto giuridico e non autorizza a varcare la frontiera.
 
 3 Il luogo di soggiorno e, se del caso, il permesso per l’esercizio di un’attività lucra-
@@ -864,18 +863,16 @@ Art. 2655
 
 Revoca dell’ammissione provvisoria
 
-1 L’autorità
+1 L’autorità competente del Cantone di dimora segnala in qualsiasi momento alla
 
-competente del Cantone di dimora segnala in qualsiasi momento
-all’UFM le circostanze che possono comportare la revoca dell’ammissione provvisoria.
-
-2 L’UFM può ordinare in ogni momento la revoca dell’ammissione provvisoria se
+SEM le circostanze che possono comportare la revoca dell’ammissione provvisoria.
+2 La SEM può ordinare in ogni momento la revoca dell’ammissione provvisoria se
 
 non sono più adempiute le condizioni necessarie per disporla secondo l’articolo 83
-capoversi 2–4 LStr., Essa deve prima consultare l’autorità che aveva proposto
+capoversi 2–4 LStr. Essa deve prima consultare l’autorità che aveva proposto
 l’ammissione provvisoria, se la sua decisione non si fonda su una richiesta di
 quest’ultima.
-3 L’UFM impartisce un termine di partenza adeguato sempreché non si disponga
+3 La SEM impartisce un termine di partenza adeguato sempreché non si disponga
 
 l’esecuzione immediata dell’allontanamento o dell’espulsione.
 Art. 26a56
@@ -976,7 +973,7 @@ Art. 26d
 Modulo standard
 (art. 64b LStr)
 
-L’UFM mette a disposizione dei servizi competenti i necessari moduli standard.
+La SEM mette a disposizione dei servizi competenti i necessari moduli standard.
 Art. 26e
 
 Foglio informativo
@@ -986,10 +983,6 @@ Foglio informativo
 
 nibile in almeno cinque delle lingue utilizzate o comprese più di frequente dagli
 stranieri che entrano illegalmente.
-2 Il foglio informativo deve contenere in particolare indicazioni sulle basi legali su
-
-cui si fonda la decisione, sulla possibilità di avvalersi di rimedi giuridici e sulle
-conseguenze in caso di inosservanza del termine di partenza.
 
 58
 
@@ -1001,7 +994,11 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 
 142.281
 
-3 L’UFM mette i fogli informativi a disposizione delle autorità competenti.
+2 Il foglio informativo deve contenere in particolare indicazioni sulle basi legali su
+
+cui si fonda la decisione, sulla possibilità di avvalersi di rimedi giuridici e sulle
+conseguenze in caso di inosservanza del termine di partenza.
+3 La SEM mette i fogli informativi a disposizione delle autorità competenti.
 
 Sezione 3: Disposizioni finali
 Art. 27
@@ -1014,7 +1011,7 @@ Art. 28
 
 Disposizione transitoria
 
-L’UFM stabilisce secondo l’articolo 26 della presente ordinanza il termine di partenza per i cittadini jugoslavi con ultimo domicilio nel Kosovo la cui ammissione
+La SEM stabilisce secondo l’articolo 26 della presente ordinanza il termine di partenza per i cittadini jugoslavi con ultimo domicilio nel Kosovo la cui ammissione
 provvisoria per gruppi è stata revocata con l’entrata in vigore della presente ordinanza e cui le autorità cantonali non hanno sinora impartito alcun termine di partenza.
 Art. 28a60
 
@@ -1028,21 +1025,6 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-59
-60
-
-[RU 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
-contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
-della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i
-superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
-
-15
-
-142.281
-
-Migrazione
-
 Disposizioni finali della modifica del 24 marzo 200461
 1 L’indennità
 
@@ -1054,6 +1036,23 @@ dell’allontanamento (art. 15c) saranno adeguate la prima volta per il 2005.
 mento secondo l’articolo 15c della presente ordinanza per persone oggetto di una
 decisione di non entrata nel merito giusta gli articoli 32–34 e di una decisione di
 allontanamento ai sensi dell’articolo 44 della legge sull’asilo del 26 giugno 1998
+59
+60
+
+61
+
+[RU 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+Introdotto dal n. I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel
+contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo,
+della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+RU 2004 1549
+
+15
+
+142.281
+
+Migrazione
+
 passate in giudicato prima dell’entrata in vigore della presente ordinanza. L’indennità forfetaria è versata soltanto se l’allontanamento è avvenuto entro nove mesi
 dall’entrata in vigore della presente ordinanza. Non è versata l’indennità per
 l’esecuzione dell’allontanamento alle persone per le quali la Confederazione ha
@@ -1062,7 +1061,7 @@ capoverso 1 lettera a LAsi nell’ambito del sostegno all’esecuzione conformem
 all’articolo 22a LDDS62.
 
 Disposizioni finali della modifica del 1° marzo 200663
-1 L’UFM versa ai Cantoni, con effetto retroattivo per il 2005, la differenza tra
+1 La SEM versa ai Cantoni, con effetto retroattivo per il 2005, la differenza tra
 
 l’indennità per l’aiuto immediato di cui all’articolo 15b capoverso 5 e l’indennità per
 l’aiuto immediato di cui all’articolo 15b capoverso 5 nella versione del 24 marzo
@@ -1071,7 +1070,6 @@ l’aiuto immediato di cui all’articolo 15b capoverso 5 nella versione del 24 
 
 per la prima volta al rincaro per il 2007.
 
-61
 62
 
 63
@@ -1079,13 +1077,12 @@ per la prima volta al rincaro per il 2007.
 
 16
 
-RU 2004 1549
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
 n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007
-359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri
-(RS 142.20).
+359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS
+142.20).
 RU 2006 927
 RU 2004 1649
 
@@ -1096,8 +1093,8 @@ Esecuzione dell’allontanamento e dell’espulsione di stranieri. O
 Allegato 165
 (art. 26c cpv. 2)
 
-Accordi di associazione alla normativa di Schengen
-Gli accordi di associazione alla normativa di Schengen comprendono:
+Accordi d’associazione a Schengen
+Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
 65
 66
@@ -1105,41 +1102,53 @@ Gli accordi di associazione alla normativa di Schengen comprendono:
 68
 69
 70
+71
 
 a.
 
-Accordo del 26 ottobre 200466 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera
-all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
-(AAS);
+Accordo del 26 ottobre 200466 tra la Confederazione Svizzera, l’Unione
+europea e la Comunità europea, riguardante l’associazione della Svizzera
+all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 200467 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200467 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
+comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+esecutivi;
 
 c.
 
-Accordo del 17 dicembre 200468 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+Convenzione del 22 settembre 201168 tra l’Unione europea e la Repubblica
+d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
+assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
+quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
+Schengen;
 
 d.
 
-Accordo del 28 aprile 200569 tra la Confederazione Svizzera e il Regno di
-Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
-dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
-che istituisce la Comunità europea;
+Accordo del 17 dicembre 200469 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
+determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Protocollo del 28 febbraio 200870 tra la Confederazione Svizzera, l’Unione
+Accordo del 28 aprile 200570 tra la Confederazione Svizzera e il Regno di
+Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+
+f.
+
+Protocollo del 28 febbraio 200871 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
-l’Unione europea e la Comunità europea riguardante l’associazione della
+l’Unione europea e la Comunità europea, riguardante l’associazione della
 Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
 dell’acquis di Schengen.
 
-Introdotto dal n. II dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+Introdotto dal n. II dell’O del 24 nov. 2010 (RU 2010 5769). Nuovo testo giusta il n. I
+dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3727).
 RS 0.362.31
 RS 0.362.1
+RS 0.362.11
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
