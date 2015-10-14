@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151001-it-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 1° ottobre 2015)
+del 22 ottobre 2008 (Stato 15 ottobre 2015)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -1993,52 +1993,67 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 
 Migrazione
 
-Allegato 1
-(art. 1 cpv. 2)
+Allegato 1145
+(art. 1 cpv. 3)
 
-Accordi di associazione a Schengen
-Gli Accordi di associazione a Schengen comprendono gli accordi seguenti:
+Accordi d’associazione a Schengen
+Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
 145
 146
 147
 148
 149
+150
+151
 
 28
 
 a.
 
-Accordo del 26 ottobre 2004145 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera
-all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
-(AAS);
+Accordo del 26 ottobre 2004146 tra la Confederazione Svizzera, l’Unione
+europea e la Comunità europea, riguardante l’associazione della Svizzera
+all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 2004146 sotto forma di scambio di lettere tra il
-Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
-comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+Accordo del 26 ottobre 2004147 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
 esecutivi;
 
 c.
 
-Accordo del 17 dicembre 2004147 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
-determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+Convenzione del 22 settembre 2011148 tra l’Unione europea e la Repubblica
+d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
+assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
+quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
+Schengen;
 
 d.
 
-Accordo del 28 aprile 2005148 tra la Confederazione Svizzera e il Regno di
-Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+Accordo del 17 dicembre 2004149 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
+determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Protocollo del 28 febbraio 2008149 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’Accordo tra l’Unione europea, la
-Comunità europea e la Confederazione Svizzera riguardante l’associazione
-della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+Accordo del 28 aprile 2005150 tra la Confederazione Svizzera e il Regno di
+Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+
+f.
+
+Protocollo del 28 febbraio 2008151 tra la Confederazione Svizzera, l’Unione
+europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
+del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
+l’Unione europea e la Comunità europea, riguardante l’associazione della
+Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
+dell’acquis di Schengen.
+
+Nuovo testo giusta il n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015
+(RU 2015 3723).
 
 RS 0.362.31
 RS 0.362.1
+RS 0.362.11
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
@@ -2047,7 +2062,7 @@ RS 0.362.311
 
 Entrata e rilascio del visto. O
 
-Allegato 2150
+Allegato 2152
 (art. 4 lett. a)
 
 Stati i cui cittadini sono soggetti all’obbligo del visto sin
@@ -2060,7 +2075,7 @@ Montenegro
 Serbia
 Taiwan (Taipei cinese)
 
-150
+152
 
 Introdotto dal n. II dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1867).
 
@@ -2070,7 +2085,7 @@ Introdotto dal n. II dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 
 
 Migrazione
 
-Allegato 3151
+Allegato 3153
 (art. 4 lett. b)
 
 Stati e entità o autorità territoriali i cui cittadini
@@ -2140,7 +2155,7 @@ Nicaragua
 Panama
 Paraguay
 
-151
+153
 
 30
 
