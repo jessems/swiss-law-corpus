@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20150901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20150901-it-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20151015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20151015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° settembre 2015)
+del 24 ottobre 2007 (Stato 15 ottobre 2015)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -3623,15 +3623,15 @@ sul primo trimestre dell’anno successivo.
 
 50
 
+142.201
+
 Ammissione, soggiorno ed attività lucrativa. O
 
-142.201
 Allegato 3123
 (art. 1 cpv. 2)
 
-Accordi di associazione alla normativa di Schengen
-Gli Accordi di associazione alla normativa di Schengen comprendono gli accordi
-seguenti:
+Accordi d’associazione a Schengen
+Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
 123
 124
@@ -3639,41 +3639,54 @@ seguenti:
 126
 127
 128
+129
 
 a.
 
 Accordo del 26 ottobre 2004124 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
-all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
-(AAS);
+all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 2004125 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 2004125 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i
+comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+esecutivi;
 
 c.
 
-Accordo del 17 dicembre 2004126 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
-determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+Convenzione del 22 settembre 2011126 tra l’Unione europea e la Repubblica
+d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
+assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
+quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
+Schengen;
 
 d.
 
-Accordo del 28 aprile 2005127 tra la Confederazione Svizzera e il Regno di
-Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
-dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
-che istituisce la Comunità europea;
+Accordo del 17 dicembre 2004127 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
+determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Protocollo del 28 febbraio 2008128 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
-sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante
-l’associazione della Confederazione Svizzera all’attuazione, all’applicazione
-e allo sviluppo dell’acquis di Schengen.
+Accordo del 28 aprile 2005128 tra la Confederazione Svizzera e il Regno di
+Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
 
-Introdotto dal n. I 3 dell’O del 22 ott. 2008, in vigore dal 12 dic. 2008 (RU 2008 5421).
+f.
+
+Protocollo del 28 febbraio 2008129 tra la Confederazione Svizzera, l’Unione
+europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
+del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
+l’Unione europea e la Comunità europea, riguardante l’associazione della
+Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
+dell’acquis di Schengen.
+
+Introdotto dal n. I 3 dell’O del 22 ott. 2008 (RU 2008 5421). Nuovo testo giusta il n. I
+dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3721).
+
 RS 0.362.31
 RS 0.362.1
+RS 0.362.11
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
@@ -3684,44 +3697,44 @@ RS 0.362.311
 
 Migrazione
 
-Allegato 4129
+Allegato 4130
 (art. 1 cpv. 3)
 
 Accordi di associazione alla normativa di Dublino
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-129
-
 130
+
 131
 132
 133
+134
 
 52
 
 a.
 
-Accordo del 26 ottobre 2004130 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
+Accordo del 26 ottobre 2004131 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
 lo Stato competente per l’esame di una domanda di asilo introdotta in uno
 degli Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 2004131 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004132 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 2008132 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 2008133 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli Stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 2008133 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 2008134 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
