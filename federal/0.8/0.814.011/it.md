@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.)"
 lang: "it"
-version: "2011-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20110110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20110110-it-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20151015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20151015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,17 +21,18 @@ Approvato dall’Assemblea federale il 2 giugno 20032
 Ratificato con strumenti depositati dalla Svizzera il 9 luglio 2003
 Entrato in vigore per la Svizzera il 16 febbraio 2005
 
-(Stato 10 gennaio 2011)
+(Stato 15 ottobre 2015)
 
 Le Parti del presente Protocollo,
 in qualità di Parti della Convenzione quadro delle Nazioni Unite sui cambiamenti
-climatici (di seguito denominata «Convenzione»),
-perseguendo l’obiettivo finale della Convenzione enunciato all’articolo 2,
-ricordando le disposizioni della Convenzione,
-ispirate dall’articolo 3 della Convenzione,
+climatici (di seguito denominata «Convenzione»);
+perseguendo l’obiettivo finale della Convenzione enunciato all’articolo 2;
+ricordando le disposizioni della Convenzione;
+ispirate dall’articolo 3 della Convenzione;
 nel rispetto del Mandato di Berlino, adottato con decisione 1/CP.1 dalla Conferenza
 delle Parti della Convenzione nella sua prima sessione,
 hanno convenuto quanto segue:
+
 Art. 1
 Ai fini del presente Protocollo, si applicano le definizioni contenute all’articolo 1
 della Convenzione. Inoltre:
@@ -47,8 +48,7 @@ sostanze che impoveriscono lo strato di ozono, adottato a Montreal il 16 settemb
 19874, nelle sue forme successivamente modificate ed emendate;
 RS 2004 5205; FF 2002 5683
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
 RU 2004 5203
 3
@@ -60,7 +60,7 @@ RS 0.814.021
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 5. per «Parti presenti e votanti» si intendono le Parti presenti che esprimono un voto
 favorevole o contrario;
@@ -73,9 +73,10 @@ Art. 2
 1. Ogni Parte inclusa nell’Allegato I, nell’adempiere agli impegni quantificati di
 limitazione e di riduzione delle emissioni previsti all’articolo 3, al fine di promuovere
 lo sviluppo sostenibile:
-a)
 
 2
+
+a)
 
 attua e/o elabora politiche e misure, conformemente alle proprie circostanze
 nazionali, come:
@@ -100,29 +101,26 @@ inclusi nel Protocollo di Montreal;
 vii) misure volte a limitare e/o ridurre le emissioni di gas ad effetto serra non
 inclusi nel Protocollo di Montreal nel settore dei trasporti;
 viii) limitazione e/o riduzione delle emissioni di metano attraverso il recupero
-e l’uso nella gestione dei rifiuti, come pure nella produzione, nel
-trasporto e nella distribuzione di energia;
-
-Cambiamenti climatici. Prot. di Kyoto
+e l’uso nella gestione dei rifiuti, come pure nella produzione, nel trasporto e nella distribuzione di energia;
 
 b)
 
+coopera con le altre Parti incluse nell’Allegato I per rafforzare l’efficacia individuale e combinata delle politiche e misure adottate a titolo del presente
+articolo, conformemente all’articolo 4 paragrafo 2 lettera e comma i della
+
+Cambiamenti climatici. Prot. di Kyoto
+
 0.814.011
 
-coopera con le altre Parti incluse nell’Allegato I per rafforzare l’efficacia
-individuale e combinata delle politiche e misure adottate a titolo del presente
-articolo, conformemente all’articolo 4 paragrafo 2 lettera e comma i della
 Convenzione. A tal fine, dette Parti danno vita ad iniziative per condividere
 esperienze e scambiare informazioni su politiche e misure, in particolar modo
 sviluppando sistemi per migliorare la loro compatibilità, trasparenza ed efficacia. La Conferenza delle Parti, nella sua funzione di riunione delle Parti del
 Protocollo, esamina, nella sua prima sessione o quanto prima possibile, i
 mezzi per facilitare tale cooperazione, tenendo conto di tutte le informazioni
 pertinenti.
-
 2. Le Parti incluse nell’Allegato I cercano di limitare o ridurre le emissioni di gas ad
 effetto serra non inclusi nel Protocollo di Montreal generati da combustibili utilizzati
-nel trasporto aereo e marittimo, di concerto con l’Organizzazione internazionale
-dell’aviazione civile e l’Organizzazione internazionale marittima.
+nel trasporto aereo e marittimo, di concerto con l’Organizzazione internazionale dell’aviazione civile e l’Organizzazione internazionale marittima.
 3. Le Parti incluse nell’Allegato I si impegnano ad attuare le politiche e le misure
 previste nel presente articolo al fine di minimizzare gli effetti negativi, inclusi gli
 effetti avversi dei cambiamenti climatici, gli effetti sul commercio internazionale e gli
@@ -151,15 +149,15 @@ del presente Protocollo, deve aver ottenuto, entro il 2005, progressi dimostrabi
 all’assorbimento dei pozzi risultanti da attività umane direttamente legate alla variazione nella destinazione d’uso dei terreni e delle foreste, limitatamente alla forestazione, riforestazione e alla deforestazione dopo il 1990, calcolate come variazioni
 verificabili delle quantità di carbonio nel corso di ogni periodo di adempimento, sono
 utilizzate dalle Parti incluse nell’Allegato I per adempiere agli impegni assunti ai
+sensi del presente articolo. Sia le emissioni di gas ad effetto serra dalle fonti che gli
+assorbimenti dei pozzi associati a dette attività, sono comunicati in modo trasparente e
+verificabile ed esaminati a norma degli articoli 7 e 8.
 3
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-sensi del presente articolo. Sia le emissioni di gas ad effetto serra dalle fonti che gli
-assorbimenti dei pozzi associati a dette attività, sono comunicati in modo trasparente e
-verificabile ed esaminati a norma degli articoli 7 e 8.
 4. Precedentemente alla prima sessione della Conferenza delle Parti, nella sua
 funzione di riunione delle Parti del presente Protocollo, ogni Parte inclusa nell’Allegato I fornisce all’Organo sussidiario per l’assistenza scientifica e tecnologica, per
 esame, i dati per determinare il livello di quantità di carbonio nel 1990 e permettere
@@ -201,15 +199,15 @@ nell’Allegato B, di emissioni antropiche aggregate dei gas ad effetto serra di
 all’Allegato A, espresse in biossido di carbonio-equivalente e relative al 1990 o
 all’anno o al periodo di riferimento ai sensi del paragrafo 5, moltiplicata per cinque.
 Per il calcolo della quantità assegnata, le Parti incluse nell’Allegato I per le quali la
+variazione nella destinazione d’uso dei terreni e delle foreste costituiva nel 1990 una
+fonte netta di emissione di gas ad effetto serra includono nelle emissioni relative al
+1990 o ad altro periodo di riferimento le emissioni antropiche aggregate, espresse in
 4
 
 Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
-variazione nella destinazione d’uso dei terreni e delle foreste costituiva nel 1990 una
-fonte netta di emissione di gas ad effetto serra includono nelle emissioni relative al
-1990 o ad altro periodo di riferimento le emissioni antropiche aggregate, espresse in
 biossido di carbonio-equivalente, meno le quantità assorbite dai pozzi nel 1990,
 derivanti dalla variazione nella destinazione d’uso dei terreni.
 8. Tutte le Parti incluse nell’Allegato I possono utilizzare il 1995 come anno di
@@ -245,14 +243,15 @@ Art. 4
 1. Tutte le Parti incluse nell’Allegato I che abbiano concordato di adempiere
 congiuntamente agli impegni assunti a norma dell’articolo 3 sono considerate adempienti se il totale delle loro emissioni antropiche aggregate, espresse in biossido di
 carbonio-equivalente, di gas ad effetto serra indicati nell’Allegato A non supera la
+quantità loro assegnata, calcolata in funzione degli impegni quantificati di limitazione
+e di riduzione delle emissioni elencate nell’Allegato B e conformemente alle
+
 5
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-quantità loro assegnata, calcolata in funzione degli impegni quantificati di limitazione
-e di riduzione delle emissioni elencate nell’Allegato B e conformemente alle
 disposizioni dell’articolo 3. Il rispettivo livello di emissione assegnato a ciascuna
 delle Parti dell’accordo è stabilito nell’accordo.
 2. Le Parti di tale accordo notificano al Segretariato il contenuto dell’accordo alla
@@ -286,18 +285,16 @@ funzione di riunione delle Parti del presente Protocollo, decide, nella sua prim
 sessione, le linee guida dei sistemi nazionali, tra le quali saranno incluse le metodologie previste nel paragrafo 2 infra.
 2. Le metodologie per la stima delle emissioni antropiche dalle fonti e dell’assorbimento dei pozzi di tutti i gas ad effetto serra non inclusi nel Protocollo di Montreal
 sono quelle accettate dal Gruppo intergovernativo sui cambiamenti climatici e
-approvate dalla Conferenza delle Parti nella sua terza sessione. Laddove tali metodologie non vengano utilizzate, si applicano le rettifiche e le correzioni adatte
-conformi alle metodologie concordate dalla Conferenza delle Parti, nella sua funzione
-di riunione delle Parti del presente Protocollo, nella sua prima sessione. Sulla base,
-inter alia, del lavoro del Gruppo intergovernativo sui cambiamenti climatici e delle
-raccomandazioni fornite dall’Organo sussidiario per l’assistenza scientifica e tecno6
+approvate dalla Conferenza delle Parti nella sua terza sessione. Laddove tali metodologie non vengano utilizzate, si applicano le rettifiche e le correzioni adatte conformi alle metodologie concordate dalla Conferenza delle Parti, nella sua funzione di
+riunione delle Parti del presente Protocollo, nella sua prima sessione. Sulla base, inter
+alia, del lavoro del Gruppo intergovernativo sui cambiamenti climatici e delle raccomandazioni fornite dall’Organo sussidiario per l’assistenza scientifica e tecnologica, la Conferenza delle Parti, nella sua funzione di riunione delle Parti del presente
+Protocollo, esamina regolarmente e, se opportuno, rivede le metodologie, le rettifiche
+6
 
 Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
-logica, la Conferenza delle Parti, nella sua funzione di riunione delle Parti del presente
-Protocollo, esamina regolarmente e, se opportuno, rivede le metodologie, le rettifiche
 e le correzioni, tenendo pienamente conto delle decisioni pertinenti della Conferenza
 delle Parti. Ogni revisione delle metodologie o delle rettifiche e correzioni si effettua
 al solo fine di accertare il rispetto degli impegni assunti a norma dell’articolo 3 per
@@ -314,8 +311,7 @@ pienamente conto delle pertinenti decisioni della Conferenza delle Parti. Ogni r
 all’articolo 3 per ogni periodo di adempimento successivo a detta revisione.
 Art. 6
 1. Al fine di adempiere agli impegni assunti a norma dell’articolo 3, ogni Parte
-inclusa nell’Allegato I può trasferire a, o acquistare da, ogni altra Parte inclusa
-nell’Allegato I, unità di riduzione risultanti da progetti finalizzati alla riduzione delle
+inclusa nell’Allegato I può trasferire a, o acquistare da, ogni altra Parte inclusa nell’Allegato I, unità di riduzione risultanti da progetti finalizzati alla riduzione delle
 emissioni antropiche dalle fonti o all’aumento degli assorbimenti antropici dai pozzi
 dei gas ad effetto serra in ogni settore dell’economia, a condizione che:
 a)
@@ -348,13 +344,14 @@ unità di riduzione delle emissioni, a norma del presente articolo.
 4. Se, da una Parte inclusa nell’Allegato I, sorgesse una questione relativa
 all’attuazione delle prescrizioni di cui al presente articolo, sollevata in conformità con
 le disposizioni di cui all’articolo 8, la vendita e l’acquisto di unità di riduzione delle
+emissioni possono continuare dopo che la questione è stata sollevata, a condizione che
+
 7
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-emissioni possono continuare dopo che la questione è stata sollevata, a condizione che
 nessuna Parte utilizzi dette unità per adempiere ai propri impegni a norma
 dell’articolo 3 finché non sia risolta la questione relativa al rispetto delle obbligazioni.
 Art. 7
@@ -395,13 +392,13 @@ adottate dalla Conferenza delle Parti, nella sua funzione di riunione delle Part
 presente Protocollo, a norma del paragrafo 4 infra. Le informazioni comunicate a
 norma dell’articolo 7 paragrafo 1 da ciascuna delle Parti incluse nell’Allegato I
 vengono esaminate come parte della compilazione annuale degli inventari delle
-8
+emissioni e delle quantità assegnate e della relativa contabilità. Inoltre, le informa8
 
 Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
-emissioni e delle quantità assegnate e della relativa contabilità. Inoltre, le informazioni fornite da ciascuna Parte inclusa nell’Allegato I, a norma dell’articolo 7 paragrafo 2, sono esaminate come parte dell’esame delle comunicazioni nazionali.
+zioni fornite da ciascuna Parte inclusa nell’Allegato I, a norma dell’articolo 7 paragrafo 2, sono esaminate come parte dell’esame delle comunicazioni nazionali.
 2. I gruppi di esperti sono coordinati dal Segretariato e costituiti da esperti scelti tra
 quelli nominati dalle Parti della Convenzione e, a seconda dei casi, dalle organizzazioni intergovernative, conformemente alle indicazioni a tal fine fornite dalla Conferenza delle Parti.
 3. L’esame permette una valutazione tecnica completa e dettagliata di tutti gli aspetti
@@ -444,11 +441,12 @@ ed economiche. Tali esami sono coordinati con gli esami pertinenti previsti dall
 Convenzione, in particolare quelli richiesti all’articolo 4 paragrafo 2 lettera d e
 all’articolo 7 paragrafo 2 lettera a della Convenzione. Sulla base di detti esami, la
 Conferenza delle Parti, nella sua funzione di riunione delle Parti del presente Protocollo, adotta le misure necessarie.
+
 9
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2. Il primo esame avrà luogo nella seconda sessione della Conferenza delle Parti,
 nella sua funzione di riunione delle Parti del presente Protocollo. Nuovi esami sono
@@ -476,12 +474,10 @@ conformi alle direttive per le comunicazioni nazionali adottate dalla Conferenza
 
 b)
 
-formulano, implementano, pubblicano ed aggiornano regolarmente i
-programmi nazionali e, se necessario, quelli regionali contenenti le misure
+formulano, implementano, pubblicano ed aggiornano regolarmente i programmi nazionali e, se necessario, quelli regionali contenenti le misure
 per mitigare i cambiamenti climatici e per facilitarne un adeguato adattamento;
 i) tali programmi dovrebbero riguardare, tra l’altro, i settori energetico, dei
-trasporti e dell’industria come pure l’agricoltura, la silvicoltura e la
-gestione dei rifiuti. Inoltre, le tecnologie di adattamento ed i metodi per
+trasporti e dell’industria come pure l’agricoltura, la silvicoltura e la gestione dei rifiuti. Inoltre, le tecnologie di adattamento ed i metodi per
 migliorare la pianificazione del territorio dovrebbero permettere di
 meglio adattarsi ai cambiamenti climatici;
 ii) le Parti incluse nell’Allegato I presentano le informazioni sulle misure
@@ -504,8 +500,7 @@ Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
-favore dei Paesi in via di sviluppo, inclusa l’elaborazione di politiche e
-programmi per l’efficace trasferimento di tecnologie ecologicamente compatibili, per quanto esse siano di pubblica proprietà o di pubblico dominio, e la
+favore dei Paesi in via di sviluppo, inclusa l’elaborazione di politiche e programmi per l’efficace trasferimento di tecnologie ecologicamente compatibili, per quanto esse siano di pubblica proprietà o di pubblico dominio, e la
 creazione, nel settore privato, di un ambiente idoneo che permetta la promozione del trasferimento di tecnologie ecologicamente compatibili e l’accesso
 ad esse;
 d)
@@ -523,11 +518,9 @@ e)
 cooperano e promuovono a livello internazionale, ricorrendo, se necessario,
 ad organismi esistenti, l’elaborazione e la realizzazione di programmi di
 educazione e formazione, compreso il rafforzamento delle capacità nazionali,
-in particolare sul piano umano ed istituzionale, e lo scambio ed il distaccamento di personale incaricato della formazione di esperti nel settore,
-specialmente nei Paesi in via di sviluppo, e facilitano sul piano nazionale la
+in particolare sul piano umano ed istituzionale, e lo scambio ed il distaccamento di personale incaricato della formazione di esperti nel settore, specialmente nei Paesi in via di sviluppo, e facilitano sul piano nazionale la
 sensibilizzazione del pubblico ai cambiamenti climatici e l’accesso alle relative informazioni. Appropriate modalità dovrebbero essere sviluppate per
-implementare dette attività attraverso gli organismi competenti della
-Convenzione, a norma dell’articolo 6 della Convenzione;
+implementare dette attività attraverso gli organismi competenti della Convenzione, a norma dell’articolo 6 della Convenzione;
 
 f)
 
@@ -544,8 +537,7 @@ Art. 11
 2. Nel contesto dell’attuazione dell’articolo 4 paragrafo 1 della Convenzione, in
 conformità con le disposizioni di cui all’articolo 4 paragrafo 3 ed all’articolo 11 della
 Convenzione, e attraverso l’entità o le entità incaricate di assicurare il funzionamento
-del meccanismo finanziario della Convenzione, i Paesi sviluppati Parti della
-Convenzione e le altri Parti sviluppate incluse nell’Allegato II della Convenzione:
+del meccanismo finanziario della Convenzione, i Paesi sviluppati Parti della Convenzione e le altri Parti sviluppate incluse nell’Allegato II della Convenzione:
 a)
 
 forniscono risorse finanziarie nuove ed addizionali al fine di coprire la totalità
@@ -558,10 +550,9 @@ della Convenzione e previsti all’articolo 10 lettera a del presente Protocollo
 0.814.011
 b)
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-forniscono, inoltre, ai Paesi in via di sviluppo che sono Parti, al fine del
-trasferimento di tecnologie, le risorse finanziarie di cui essi hanno bisogno per
+forniscono, inoltre, ai Paesi in via di sviluppo che sono Parti, al fine del trasferimento di tecnologie, le risorse finanziarie di cui essi hanno bisogno per
 coprire la totalità dei costi supplementari concordati per procedere
 nell’attuazione degli impegni già enunciati all’articolo 4 paragrafo 1 della
 Convenzione e previsti all’articolo 10 del presente Protocollo, concordati dal
@@ -661,24 +652,20 @@ del presente Protocollo, esercita le funzioni che le sono conferite dal presente
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 a)
 
 valuta, sulla base di tutte le informazioni che le sono comunicate conformemente alle disposizioni del presente Protocollo, l’attuazione del Protocollo a
 cura delle Parti, gli effetti generali delle misure adottate in applicazione del
 presente Protocollo, in particolare gli effetti ambientali, economici e sociali,
-così come il loro impatto cumulativo, ed i progressi realizzati al fine del
-raggiungimento dell’obiettivo primo della Convenzione;
+così come il loro impatto cumulativo, ed i progressi realizzati al fine del raggiungimento dell’obiettivo primo della Convenzione;
 
 b)
 
 esamina periodicamente le obbligazioni contratte dalle Parti ai sensi del presente Protocollo, prendendo in debita considerazione ogni esame richiesto
-dall’articolo 4 paragrafo 2 lettera d e dall’articolo 7 paragrafo 2 della
-Convenzione e alla luce dell’obiettivo della Convenzione, dell’esperienza
-acquisita nel corso della sua attuazione e dell’evoluzione delle conoscenze
-scientifiche e tecnologiche, e a tal fine esamina ed adotta periodicamente i
-rapporti sull’attuazione del presente Protocollo;
+dall’articolo 4 paragrafo 2 lettera d e dall’articolo 7 paragrafo 2 della Convenzione e alla luce dell’obiettivo della Convenzione, dell’esperienza acquisita nel corso della sua attuazione e dell’evoluzione delle conoscenze scientifiche e tecnologiche, e a tal fine esamina ed adotta periodicamente i rapporti
+sull’attuazione del presente Protocollo;
 
 c)
 
@@ -710,13 +697,12 @@ presente Protocollo;
 
 g)
 
-cerca di mobilitare risorse finanziarie addizionali in conformità all’articolo
-11 paragrafo 2;
+cerca di mobilitare risorse finanziarie addizionali in conformità all’articolo 11
+paragrafo 2;
 
 h)
 
-istituisce gli organi sussidiari considerati necessari per l’attuazione del
-presente Protocollo;
+istituisce gli organi sussidiari considerati necessari per l’attuazione del presente Protocollo;
 
 i)
 
@@ -779,7 +765,7 @@ dell’Organo sussidiario di attuazione della Convenzione.
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2. Le Parti della Convenzione che non siano Parti del presente Protocollo possono
 partecipare in qualità di osservatori ai lavori di ogni sessione degli organi sussidiari.
@@ -866,7 +852,7 @@ in tal senso sono stati esauriti senza che un accordo sia stato raggiunto, l’a
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 l’emendamento ad un allegato è approvato in ultima istanza a maggioranza dei tre
 quarti delle Parti presenti e votanti. L’allegato o l’emendamento ad un allegato
@@ -918,8 +904,7 @@ le obbligazioni di cui al presente Protocollo. Nel caso una organizzazione abbia
 più Stati membri che siano Parti del presente Protocollo, detta organizzazione ed i
 suoi Stati membri determinano le rispettive responsabilità per l’adempimento delle
 obbligazioni assunte a norma del presente Protocollo. In tali casi, l’organizzazione e
-gli Stati membri non possono esercitare simultaneamente i diritti derivanti dal
-presente Protocollo.
+gli Stati membri non possono esercitare simultaneamente i diritti derivanti dal presente Protocollo.
 3. Nei loro strumenti di ratifica, accettazione, approvazione o adesione, le organizzazioni regionali di integrazione economica indicano il livello di competenza rispetto
 alle questioni previste dal presente Protocollo. Inoltre, dette organizzazioni informano
 il Depositario, che a sua volta informa le Parti, di ogni sostanziale modifica nella
@@ -952,7 +937,7 @@ Protocollo mediante notifica scritta indirizzata al Depositario.
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 2. La denuncia ha effetto dopo un anno a partire dalla data di ricevimento della
 notifica da parte del Depositario o ad ogni altra data successiva, indicata nella
@@ -982,6 +967,7 @@ Ossido di azoto (N2O)
 Idrofluorocarburi (HFC)
 Perfluorocarburi (PFC)
 Esafluoro di zolfo (SF6)
+
 Settori/categorie delle fonti
 Energia
 Combustione di carburanti
@@ -1052,14 +1038,13 @@ Agricoltura
 –
 
 Fermentazione enterica
+21
 
+0.814.011
 –
 
 Trattamento del letame
 
-21
-
-0.814.011
 –
 
 Risicoltura
@@ -1100,7 +1085,7 @@ Incenerimento dei rifiuti
 
 Altro
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 0.814.011
 
@@ -1108,113 +1093,183 @@ Cambiamenti climatici. Prot. di Kyoto
 
 Allegato B
 
-Quantificazione degli impegni di limitazione o di riduzione
-delle emissioni
+Quantificazione degli impegni di limitazione o di riduzione delle
+emissioni
 (percentuale delle emissioni dell’anno o del periodo di riferimento)
 Parte
 Australia
-Austria
-Belgio
-Bulgaria*
-Canada
-Comunità Europea
-Croazia*
-Danimarca
-Estonia*
-Federazione Russa*
-Finlandia
-Francia
-Germania
-Giappone
-Grecia
-Irlanda
-Islanda
-Italia
-Lettonia*
-Liechtenstein
-Lituania*
-Lussemburgo
-Monaco
-Norvegia
-Nuova Zelanda
-Olanda
-Polonia*
-Portogallo
-Regno Unito di Gran Bretagna e
-dell’Irlanda del Nord
-Repubblica Ceca*
-Romania*
-Slovacchia*
 
 108
+
+Austria
+
 92
+
+Belgio
+
 92
+
+Bulgaria*
+
 92
+
+Canada
+
 94
+
+Comunità Europea
+
 92
+
+Croazia*
+
 95
+
+Danimarca
+
 92
+
+Estonia*
+
 92
+
+Federazione Russa*
+
 100
+
+Finlandia
+
 92
+
+Francia
+
 92
+
+Germania
+
 92
+
+Giappone
+
 94
+
+Grecia
+
 92
+
+Irlanda
+
 92
+
+Islanda
+
 110
+
+Italia
+
 92
+
+Lettonia*
+
 92
+
+Liechtenstein
+
 92
+
+Lituania*
+
 92
+
+Lussemburgo
+
 92
+
+Monaco
+
 92
+
+Norvegia
+
 101
+
+Nuova Zelanda
+
 100
+
+Olanda
+
 92
+
+Polonia*
+
 94
-92
-92
-92
-92
+
+Portogallo
+
 92
 23
 
 0.814.011
 
+Protezione dell’equilibrio ecologico
+
+Regno Unito di Gran Bretagna e dell’Irlanda del Nord 92
+Repubblica Ceca*
+
+92
+
+Romania*
+
+92
+
+Slovacchia*
+
+92
+
 Slovenia*
+
+92
+
 Spagna
+
+92
+
 Stati Uniti d’America
-Svezia
-Svizzera
-Ucraina*
-Ungheria*
-*
 
-24
-
-Protezione dell'equilibrio ecologico
-
-92
-92
 93
+
+Svezia
+
 92
+
+Svizzera
+
 92
+
+Ucraina*
+
 100
+
+Ungheria*
+
 94
 
-Paesi in transizione verso un’economia di mercato.
+* Paesi in transizione verso un’economia di mercato
+
+24
 
 0.814.011
 
 Cambiamenti climatici. Prot. di Kyoto
 
-Campo d'applicazione il 10 gennaio 20115
+Campo d’applicazione il 15 ottobre 20155
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
 Algeria
 Angola
@@ -1244,7 +1299,6 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada
 Capo Verde
 Ceca, Repubblica
 Ciad
@@ -1253,8 +1307,8 @@ Cina
 Hong Kong
 Macao
 Cipro
-Colombia
 
+25 marzo
 1° aprile
 16 febbraio
 8 maggio
@@ -1284,7 +1338,6 @@ Colombia
 18 ottobre
 22 agosto
 28 agosto
-17 dicembre
 10 febbraio
 15 novembre
 18 agosto
@@ -1293,12 +1346,12 @@ Colombia
 8 aprile
 14 gennaio
 16 luglio
-30 novembre
 
 5
 
 Entrata in vigore
 
+2013 A
 2005 A
 2005 A
 2007 A
@@ -1328,7 +1381,6 @@ Entrata in vigore
 2001 A
 2002 A
 2002 A
-2002
 2006 A
 2001
 2009 A
@@ -1337,8 +1389,8 @@ Entrata in vigore
 2003
 2008
 1999 A
-2001 A
 
+23 giugno
 30 giugno
 17 maggio
 6 agosto
@@ -1368,7 +1420,6 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
-16 febbraio
 11 maggio
 16 febbraio
 17 novembre
@@ -1377,8 +1428,8 @@ Entrata in vigore
 16 febbraio
 14 gennaio
 16 febbraio
-16 febbraio
 
+2013
 2005
 2005
 2007
@@ -1408,7 +1459,6 @@ Entrata in vigore
 2005
 2005
 2005
-2005
 2006
 2005
 2009
@@ -1417,9 +1467,9 @@ Entrata in vigore
 2005
 2008
 2005
-2005
 
-RU 2004 5229, 2005 2239 4789, 2006 3029, 2007 4471, 2008 4607, 2009 3959 e 2011 469.
+RU 2004 5229, 2005 2239 4789, 2006 3029, 2007 4471, 2008 4607, 2009 3959, 2011 469 e
+2015 4293.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (http://www.dfae.admin.ch/trattati).
 
@@ -1427,13 +1477,14 @@ Una versione aggiornata del campo d’applicazione è pubblicata sul sito Intern
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1478,8 +1529,8 @@ Honduras
 India
 Indonesia
 Iran
-Iraq
 
+30 novembre
 10 aprile
 12 febbraio
 23 marzo
@@ -1524,12 +1575,12 @@ Iraq
 26 agosto
 3 dicembre
 22 agosto
-28 luglio
 
 26
 
 Entrata in vigore
 
+2001 A
 2008 A
 2007 A
 2005 A
@@ -1574,8 +1625,8 @@ Entrata in vigore
 2002 A
 2004
 2005 A
-2009 A
 
+16 febbraio
 9 luglio
 13 maggio
 21 giugno
@@ -1620,8 +1671,8 @@ Entrata in vigore
 16 febbraio
 3 marzo
 20 novembre
-26 ottobre
 
+2005
 2008
 2007
 2005
@@ -1666,7 +1717,6 @@ Entrata in vigore
 2005
 2005
 2005
-2009
 
 0.814.011
 
@@ -1677,6 +1727,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Iraq
 Irlanda
 Islanda
 Isole Cook
@@ -1721,8 +1772,8 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Niue
 
+28 luglio
 31 maggio
 23 maggio
 27 agosto
@@ -1767,10 +1818,10 @@ Niue
 18 novembre
 30 settembre
 10 dicembre
-6 maggio
 
 Entrata in vigore
 
+2009 A
 2002
 2002 A
 2001
@@ -1815,8 +1866,8 @@ Entrata in vigore
 1999
 2004
 2004 A
-1999
 
+26 ottobre
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1861,8 +1912,8 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 10 marzo
-16 febbraio
 
+2009
 2005
 2005
 2005
@@ -1907,18 +1958,18 @@ Entrata in vigore
 2005
 2005
 2005
-2005
 27
 
 0.814.011
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Niue
 Norvegia
 Nuova Zelandab
 Oman
@@ -1963,8 +2014,8 @@ Somalia
 Spagna
 Sri Lanka
 Sudafrica
-Sudan
 
+6 maggio
 30 maggio
 19 dicembre
 19 gennaio
@@ -2009,12 +2060,12 @@ Sudan
 31 maggio
 3 settembre
 31 luglio
-2 novembre
 
 28
 
 Entrata in vigore
 
+1999
 2002
 2002
 2005 A
@@ -2059,8 +2110,8 @@ Entrata in vigore
 2002
 2002 A
 2002 A
-2004 A
 
+16 febbraio
 16 febbraio
 16 febbraio
 19 aprile
@@ -2105,8 +2156,8 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
-16 febbraio
 
+2005
 2005
 2005
 2005
@@ -2151,7 +2202,6 @@ Entrata in vigore
 2005
 2005
 2005
-2005
 
 0.814.011
 
@@ -2162,6 +2212,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Sudan
 Suriname
 Svezia
 Svizzera
@@ -2190,6 +2241,7 @@ Yemen
 Zambia
 Zimbabwe
 
+2 novembre
 25 settembre
 31 maggio
 9 luglio
@@ -2218,8 +2270,15 @@ Zimbabwe
 7 luglio
 30 giugno
 
+*
+
+a
+b
+c
+
 Entrata in vigore
 
+2004 A
 2006 A
 2002
 2003
@@ -2248,6 +2307,7 @@ Entrata in vigore
 2006
 2009 A
 
+16 febbraio
 24 dicembre
 16 febbraio
 16 febbraio
@@ -2276,6 +2336,7 @@ Entrata in vigore
 5 ottobre
 28 settembre
 
+2005
 2006
 2005
 2005
@@ -2304,14 +2365,14 @@ Entrata in vigore
 2006
 2009
 
-* Riserve e dichiarazioni.
+Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Il Prot. non s’applica alle Isole Färöer.
-b Il Prot. non s’applica a Tokelau.
-c Il Prot. s’applica al Regno in Europa.
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+Il Prot. non s’applica alle Isole Färöer.
+Il Prot. non s’applica a Tokelau.
+Il Prot. s’applica al Regno in Europa.
 
 29
 
@@ -2319,4 +2380,4 @@ c Il Prot. s’applica al Regno in Europa.
 
 30
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
