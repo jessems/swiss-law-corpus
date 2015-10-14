@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20151001-it-pdf-a.pdf"
+version: "2015-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20151015/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20151015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa al trattamento di dati personali
 142.314
 
 (Ordinanza 3 sull’asilo, OAsi 3)
-dell’11 agosto 1999 (Stato 1° ottobre 2015)
+dell’11 agosto 1999 (Stato 15 ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -82,8 +82,8 @@ LF del 20 giu. 2003 sul sistema d’informazione per il settore degli stranieri 
 (RS 142.51).
 5
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 6
 RS 142.513
 
@@ -93,10 +93,7 @@ RS 142.513
 
 Migrazione
 
-h.
-
-banca dati LINGUA;
-
+h.7 ...
 i.
 
 sistema d’informazione per i centri di registrazione e di procedura e per gli
@@ -104,11 +101,11 @@ alloggi negli aeroporti (MIDES);
 
 j.
 
-sistema d’informazione AURORA conformemente all’articolo 12 dell’ordinanza dell’11 agosto 19997 concernente l’esecuzione dell’allontanamento e
+sistema d’informazione AURORA conformemente all’articolo 12 dell’ordinanza dell’11 agosto 19998 concernente l’esecuzione dell’allontanamento e
 dell’espulsione di stranieri
 
-k.8 banca dati sul pool d’interpreti (DOPO)
-Art. 1b9
+k.9 banca dati sul pool d’interpreti (DOPO)
+Art. 1b10
 
 Banca dati Artis
 
@@ -139,7 +136,7 @@ c.
 alle autorità analoghe di Stati esteri nonché alle organizzazioni internazionali
 con le quali la Svizzera intrattiene uno scambio istituzionalizzato di informazioni sui Paesi.
 
-Art. 1c10
+Art. 1c11
 
 Amministrazione dei prestiti
 
@@ -152,9 +149,11 @@ strazione dei prestiti.
 8
 9
 10
+11
 
 2
 
+Abrogata dal n. I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
 RS 142.281
 Introdotta dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
@@ -166,7 +165,7 @@ Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore da
 
 O 3 sull’asilo
 
-Art. 1d11
+Art. 1d12
 
 Documentazione giudiziaria turca
 
@@ -177,19 +176,19 @@ confermata.
 2 Hanno accesso ai dati i collaboratori della SEM specializzati nell’analisi di docu-
 
 menti giuridici.
-Art. 1e12
+Art. 1e13
 
 Banca dati Finasi
 
 1 Nella banca dati Finasi sono registrati i dati necessari per il versamento delle
 
 somme forfettarie giusta gli articoli 20, 22, 24, 26, 28 e 31 dell’ordinanza 2
-dell’11 agosto 199913 sull’asilo (OAsi 2) e l’articolo 18 dell’ordinanza del 24 ottobre 200714 sull’integrazione degli stranieri (OIntS).
+dell’11 agosto 199914 sull’asilo (OAsi 2) e l’articolo 18 dell’ordinanza del 24 ottobre 200715 sull’integrazione degli stranieri (OIntS).
 2 La banca dati Finasi contiene i seguenti dati personali di richiedenti l’asilo, persone
 
 ammesse provvisoriamente, rifugiati e apolidi: cognome, nome, data di nascita,
 cittadinanza, attività lucrativa, numero personale, numero d’assicurato AVS e
-numero UST del Comune di domicilio.15
+numero UST del Comune di domicilio.16
 3 I dati sono registrati per motivi di controllo nella banca dati Finasi per una durata
 
 di tre anni. Trascorso questo termine i documenti designati dall’Archivio federale
@@ -197,7 +196,7 @@ come non degni di essere archiviati sono cancellati.
 4 Hanno accesso ai dati i collaboratori della SEM che si occupano del versamento
 
 delle somme forfettarie.
-Art. 1f16
+Art. 1f17
 
 Banca dati sui casi medici
 
@@ -206,7 +205,7 @@ Banca dati sui casi medici
 è intesa ad agevolare una prassi unitaria riguardo ai casi medici.
 2 Hanno accesso ai dati i collaboratori della SEM che si occupano dei casi medici.
 
-Art. 1g17
+Art. 1g18
 
 Banca dati Aiuto individuale al ritorno
 
@@ -214,13 +213,13 @@ Banca dati Aiuto individuale al ritorno
 
 individuali al ritorno versati ai richiedenti l’asilo.
 
-11
 12
 13
 14
 15
 16
 17
+18
 
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
@@ -244,17 +243,8 @@ Migrazione
 2 Hanno accesso alla banca dati i collaboratori della SEM che si occupano del con-
 
 trollo e della valutazione dell’aiuto individuale al ritorno.
-Banca dati LINGUA
-
-Art. 1h18
-
-1 Nella banca dati LINGUA sono registrati i nomi degli esperti nonché dei richie-
-
-denti l’asilo di cui è stata allestita una perizia LINGUA; il contenuto della perizia
-non figura nella banca dati.
-2 Hanno accesso ai dati i collaboratori del servizio LINGUA della SEM.
-
-Art. 1i19
+Art. 1h19
+Art. 1i20
 
 Sistema d’informazione MIDES
 (art. 99a cpv. 3, 99b, 99c e 99d cpv. 1 LAsi)
@@ -269,13 +259,13 @@ portata dell’accesso e il diritto a trattare i dati.
 ve e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati
 e disciplina la verbalizzazione automatica del trattamento dei dati e la sicurezza dei
 dati.
-Art. 1j20
+Art. 1j21
 
 Banca dati DOPO
 
 1 Nella banca dati DOPO sono registrati i dati relativi alle persone indispensabili per
 
-la pianificazione e l’attuazione delle audizioni, segnatamente:
+la pianificazione e l’attuazione delle audizioni, segnatamente:22
 a.
 
 generalità;
@@ -291,7 +281,8 @@ dati rilevanti per la retribuzione delle seguenti persone:
 2. verbalista,
 3. specialista in materia di provenienza,
 4. esperto LINGUA,
-5. intervistatore LINGUA.
+5. intervistatore LINGUA,
+6.23 valutatore di prestazioni d’interpretariato.
 
 2 Hanno accesso a questi dati i collaboratori della SEM che si occupano della piani-
 
@@ -299,26 +290,32 @@ ficazione e dell’attuazione delle audizioni nonché della retribuzione secondo
 capoverso 1 lettera c.
 3 Le persone seguenti hanno accesso esclusivamente ai propri piani d’impiego:
 
-a.
-18
 19
 20
+21
+22
+23
 
 4
 
+a.
+
 interprete;
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
-Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
-
-142.314
-
-O 3 sull’asilo
 
 b.
 
 verbalista;
+
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogata dal n. I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
+Nuovo testo giusta il n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015
+(RU 2015 3729).
+Introdotto dal n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
+
+142.314
+
+O 3 sull’asilo
 
 c.
 
@@ -330,8 +327,9 @@ esperto LINGUA;
 
 e.
 
-intervistatore LINGUA.
+intervistatore LINGUA;
 
+f.24 valutatore di prestazioni d’interpretariato.
 4 La banca dati DOPO presenta le seguenti interfacce:
 
 a.
@@ -345,7 +343,7 @@ b.
 
 con il sistema di gestione del personale BV PLUS, per trasferire i dati rilevanti per la retribuzione secondo il capoverso 1 lettera c.
 
-Art. 221
+Art. 225
 
 Divieto di comunicare i dati
 (art. 97 cpv. 1 e 2 LAsi)
@@ -365,18 +363,20 @@ Se per l’esecuzione di un allontanamento è necessario trasmettere al Paese d�
 o di provenienza le impronte digitali della persona interessata, da tale trasmissione
 non deve trasparire che la persona interessata ha presentato una domanda d’asilo in
 Svizzera.
-Art. 422
+Art. 426
 
 Collaborazione con le autorità preposte al perseguimento penale
 (art. 98a LAsi)
 
 La SEM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato
-commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 195123 sullo statuto dei rifugiati.
+commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 195127 sullo statuto dei rifugiati.
 
-21
-22
-23
+24
+25
+26
+27
 
+Introdotta dal n. I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5611).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
@@ -386,7 +386,7 @@ RS 0.142.30
 5
 
 142.314
-Art. 524
+Art. 528
 
 Migrazione
 
@@ -406,13 +406,13 @@ fotografie.
 
 2 L’accesso ai dati di cui al capoverso 1 è retto dall’allegato 1 dell’ordinanza del
 
-12 aprile 200625 concernente il sistema d’informazione centrale sulla migrazione
+12 aprile 200629 concernente il sistema d’informazione centrale sulla migrazione
 (ordinanza SIMIC). I dati biometrici sono registrati nel sistema AFIS. Esso non
 contiene dati personali relativi agli interessati.
-Art. 626
+Art. 630
 
 Esame dei dati biometrici
-(art. 99 LAsi e art. 13 cpv. 2 LSISA27)
+(art. 99 LAsi e art. 13 cpv. 2 LSISA31)
 
 1 Non sono rilevati i dati biometrici di fanciulli di età inferiore a 14 anni accompa-
 
@@ -443,10 +443,10 @@ organi di polizia ad autorità estere soltanto con il consenso della SEM.
 della SEM, quest’ultima decide, giusta l’articolo 97 capoverso 1 della LAsi, circa
 l’ammissibilità della trasmissione del risultato alle autorità estere.
 
-24
-25
-26
-27
+28
+29
+30
+31
 
 6
 
@@ -461,7 +461,7 @@ RS 142.51
 
 O 3 sull’asilo
 
-Art. 6a28
+Art. 6a32
 
 Comunicazione di dati personali a uno Stato non vincolato
 da nessuno degli Accordi di associazione alla normativa di Dublino
@@ -514,25 +514,25 @@ la sicurezza dei dati è garantita;
 k.
 la persona interessata ha il diritto di fare appello a un’autorità indipendente
 se ritiene che il trattamento dei suoi dati sia illecito.
-Art. 6b29
+Art. 6b33
 
 Comunicazione di dati a uno Stato Dublino
 
 1 Nel
 
 quadro dell’applicazione degli Accordi d’associazione alla normativa di
-Dublino30, prima del trasferimento di un richiedente l’asilo nel competente Stato
+Dublino34, prima del trasferimento di un richiedente l’asilo nel competente Stato
 vincolato da un accordo di associazione alla normativa di Dublino (Stato Dublino),
 la SEM deve comunicare a detto Stato i seguenti dati:
 a.
 
-28
-29
+32
+33
 
-30
-31
+34
+35
 
-i dati personali di cui all’allegato VI del regolamento (CE) 1560/200331; e
+i dati personali di cui all’allegato VI del regolamento (CE) 1560/200335; e
 
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
@@ -562,10 +562,10 @@ siano necessarie ai fini dell’assistenza medica e del trattamento medico.
 tra professionisti sanitari o tra persone soggette a un corrispondente segreto professionale e soltanto con il consenso esplicito della persona interessata o del suo rappresentante. Se, per motivi fisici o giuridici, la persona interessata non è in grado di
 dare il proprio consenso, le informazioni possono essere comunicate eccezionalmente senza consenso esplicito qualora la tutela di interessi vitali della persona
 interessata o di una terza persona lo richieda.
-3 La procedura è retta dagli articoli 31 e 32 del regolamento (UE) 604/201332 e dagli
+3 La procedura è retta dagli articoli 31 e 32 del regolamento (UE) 604/201336 e dagli
 
 articoli 8 paragrafo 3 e 15a del regolamento (UE) 1560/2003.
-Art. 7 e 833
+Art. 7 e 837
 Art. 9
 
 Comunicazione in singoli casi
@@ -588,9 +588,9 @@ comunali nonché a organizzazioni private, se esse ne hanno bisogno per
 l’adempimento dei loro compiti legali e se il trattamento da parte dell’autorità richiedente è compatibile con lo scopo definito in materia dalla legge.
 2 La consegna di liste con dati personali a privati è vietata.
 
-32
+36
 
-33
+37
 
 8
 
@@ -606,7 +606,7 @@ centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 
 O 3 sull’asilo
 
-Art. 1134
+Art. 1138
 
 Esperto in dattiloscopia
 (art. 102ater LAsi)
@@ -638,7 +638,7 @@ b.
 
 al momento della cancellazione anticipata dei dati di una persona in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per cancellazione.
 
-Art. 11a35
+Art. 11a39
 
 Diritto d’accesso e diritto di rettifica o di cancellazione
 dei dati Eurodac
@@ -660,9 +660,9 @@ modalità secondo cui ha trattato le domande.
 Eurodac che non sono stati registrati da autorità svizzere, la SEM contatta entro un
 termine adeguato gli Stati che hanno registrato i dati e trasmette loro la domanda. La
 SEM informa la persona interessata della trasmissione della domanda.
-34
+38
 
-35
+39
 
 Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
 seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
@@ -685,13 +685,13 @@ noti i motivi.
 7 Le indicazioni necessarie per l’identificazione di cui al capoverso 1, comprese le
 
 impronte digitali, sono cancellate senza indugio dopo il trattamento della domanda.
-Art. 11b36
+Art. 11b40
 
 Responsabilità in relazione con la gestione di Eurodac
 
 La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta
-dalla legge del 14 marzo 195837 sulla responsabilità, in particolare dagli articoli 19a–19c, che si applicano per analogia.
-Art. 11c38
+dalla legge del 14 marzo 195841 sulla responsabilità, in particolare dagli articoli 19a–19c, che si applicano per analogia.
+Art. 11c42
 
 Vigilanza sul trattamento dei dati Eurodac
 
@@ -700,34 +700,34 @@ Vigilanza sul trattamento dei dati Eurodac
 protezione dei dati; per quest’ultimo funge da referente nazionale.
 2 L’IFPDT è l’autorità nazionale secondo gli articoli 29 paragrafi 11–13 e 30 del
 
-regolamento (UE) 603/201339. Gli incombono i compiti definiti in tali articoli.
-Art. 1240
+regolamento (UE) 603/201343. Gli incombono i compiti definiti in tali articoli.
+Art. 1244
 
 Sicurezza dei dati
 
 La sicurezza dei dati è retta:
-
-36
-
-37
-38
-
-39
 
 40
 
 41
 42
 
+43
+
+44
+
+45
+46
+
 10
 
 a.
 
-dall’ordinanza del 14 giugno 199341 relativa alla legge federale sulla protezione dei dati;
+dall’ordinanza del 14 giugno 199345 relativa alla legge federale sulla protezione dei dati;
 
 b.
 
-dal capitolo dell’ordinanza del 9 dicembre 201142 sull’informatica nell’Amministrazione federale concernente la sicurezza informatica;
+dal capitolo dell’ordinanza del 9 dicembre 201146 sull’informatica nell’Amministrazione federale concernente la sicurezza informatica;
 
 Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
 innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
@@ -752,7 +752,7 @@ RS 172.010.58
 
 O 3 sull’asilo
 
-dalle istruzioni del Consiglio federale del 14 agosto 201343 sulla sicurezza
+dalle istruzioni del Consiglio federale del 14 agosto 201347 sulla sicurezza
 TIC nell’Amministrazione federale.
 
 c.
@@ -767,7 +767,7 @@ Art. 14
 
 Statistica, pianificazione e ricerca
 
-1 …44
+1 …48
 2 A scopo di ricerca o di pianificazione, la SEM può comunicare dati personali ad
 
 autorità, a università e a loro istituti nonché a organizzazioni private. I dati devono
@@ -780,9 +780,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-43
+47
 
-44
+48
 
 Le istruzioni possono essere consultate al seguente indirizzo Internet dell’Organo direzione informatica della Confederazione (ODIC): www.isb.admin.ch > Temi > Sicurezza >
 Basi per la sicurezza > Istruzioni sulla sicurezza informatica.
@@ -795,9 +795,9 @@ centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 
 Migrazione
 
-Allegati 1 e 245
+Allegati 1 e 249
 
-45
+49
 
 12
 
@@ -810,9 +810,9 @@ O 3 sull’asilo
 Allegato 3
 
 Modifica del diritto vigente
-…46
+…50
 
-46
+50
 
 Le mod. possono essere consultate alla RU 1999 2351.
 
@@ -822,43 +822,43 @@ Le mod. possono essere consultate alla RU 1999 2351.
 
 Migrazione
 
-Allegato 447
+Allegato 451
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Dublino
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-47
-48
-49
-50
 51
+52
+53
+54
+55
 
 14
 
 a.
 
-Accordo del 26 ottobre 200448 tra la Confederazione Svizzera e la Comunità
+Accordo del 26 ottobre 200452 tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 Stato competente per l’esame di una domanda di asilo introdotta in uno degli
 Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 200449 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200453 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 200850 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 200854 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 200851 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 200855 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
 stati membri o in Svizzera.
@@ -874,7 +874,7 @@ RS 0.142.395.141
 
 O 3 sull’asilo
 
-Allegato 552
+Allegato 556
 (art. 1i cpv. 2)
 
 Livelli d’accesso e autorizzazioni per il trattamento
@@ -950,7 +950,7 @@ Sicurezza:
 
 Collaboratori esterni settore Sicurezza
 
-52
+56
 
 Introdotto dal n. II dell’O del 24 nov. 2010 (RU 2010 5775). Aggiornato dal n. I 4 dell’O
 del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti
@@ -2202,15 +2202,3 @@ B
 B
 
 22
-
-O 3 sull’asilo
-
-142.314
-
-23
-
-142.314
-
-24
-
-Migrazione
