@@ -1,15 +1,16 @@
 ---
 jurisdiction: "TI"
 number: "813.660"
-title: "Decreto esecutivo concernente le tariffe applicate dall’Ufficio del veterinario cantonale"
+title: "Decreto esecutivo concernente le tariffe applicate dall’Ufficio del veterinario cantonale --> 813.720"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/114951/it"
+version: "2015-10-16"
+source: "https://www.lexfind.ch/tolv/114964/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21099"
 format: "pdf"
 ---
 
-8.3.2.3.1
+813.660
+
 Decreto esecutivo
 concernente le tariffe applicate dall’Ufficio del veterinario cantonale
 (del 5 aprile 2011)
@@ -29,7 +30,7 @@ derrate alimentari e sugli oggetti d’uso - 4 novembre 1997
 –
 Legge del 1° luglio 1966 sulle epizoozie (LFE)
 –
-Ordinanza sulle epizoozie del 27 giugno 1995 (OFE),
+Ordinanza sulle epizoozie del 27 giugno 1995 (OFE)
 –
 Legge cantonale sui provvedimenti per combattere le epizoozie del 3 giugno 1969 (LCE)
 –
@@ -81,13 +82,13 @@ Norme abrogate
 Art. 5
 Sono abrogate le seguenti norme:
 –
-Decreto esecutivo concernente il tariffario per il controllo delle carni del 10 ottobre 2007
+Decreto esecutivo concernente il tariffario per il controllo delle carni (del 10 ottobre 2007)
 –
-Decreto esecutivo concernente le tasse per lo smaltimento dei rifiuti di origine animale del 26
-gennaio 1999
-
+Decreto esecutivo concernente le tasse per lo smaltimento dei rifiuti di origine animale (del 26
+gennaio 1999)
 1
 
+813.660
 –
 –
 –
@@ -95,7 +96,7 @@ gennaio 1999
 –
 –
 
-Decreto esecutivo concernente le tasse sui cani del 23 febbraio 2010
+Decreto esecutivo concernente le tasse sui cani (del 23 febbraio 2010)
 Decreto esecutivo concernente le tariffe veterinarie (del 6 maggio 2003)
 Decreto esecutivo concernente le tariffe per le prestazioni degli ispettori degli apiari (del 10
 luglio 2001)
@@ -160,6 +161,7 @@ A132 prelievi campioni per test BSE/TSE
 A133 prelievi campioni (esame
 batteriologico, sostanze estranee,
 altri prelievi ufficiali) incluso
+2
 
 importo
 30.00
@@ -237,7 +239,7 @@ prelievi punti
 
 10.00
 
-2
+813.660
 
 A134
 A135
@@ -245,7 +247,6 @@ A135
 rapporto di prelevamento
 prelievi trichinosi
 prelievi trichinosi (massimo 10
-1
 campioni per pool)
 
 prelievi punti
@@ -300,7 +301,7 @@ A222 visite urgenza
 A223 tori, buoi, vacche, manze, equini
 A224 vitelli
 A225 pecore e capre
-A226 agnelli; capretti; suinetti
+A226 agnelli, capretti, suinetti
 A227 suini (macelli senza linea di
 macellazione)
 A228 suini (macelli con linea di
@@ -318,11 +319,6 @@ A231 prelievi campioni per test BSE/TSE
 A232 prelievi trichinosi
 A233 esami di laboratorio trichinellosi
 A234 spese postali (richieste private)
-A24 Autorizzazioni
-punto descrizione
-A241 autorizzazione macelli
-A242 autorizzazione deroga controllo
-1
 
 unità
 visite
@@ -381,16 +377,18 @@ prelievi punti 10.00
 esame punti 30.00
 spese effettive
 
+A24 Autorizzazioni
+punto descrizione
 unità
 base importo
+A241 autorizzazione macelli
 decisione franchi 200.00
-decisione franchi 100.00
-
-Allegato modificato dal DE 31.1.2012; in vigore dal 1.1.2012 - BU 2012, 58.
+A242 autorizzazione deroga controllo decisione franchi 100.00
+trichinella
 
 3
 
-trichinella
+813.660
 A25 Altre prestazioni
 punto descrizione
 unità
@@ -406,7 +404,6 @@ controllo
 
 base importo
 franchi 80.00
-
 franchi 80.00
 
 B Sanità animale
@@ -493,7 +490,6 @@ punti
 importo
 20.00
 6.00
-
 importo
 20.00
 4.00
@@ -516,35 +512,31 @@ dall’UVC
 B153 vaccinazione bovini
 vaccin. punti
 3.20
-B154 vaccinazione ovicaprini primi 50
+B154 vaccinazione ovicapriniprimi 50
 capi
 punti
 3.20
 capi
-dal 51° al 100° capo
 B155
+dal 51° al 100° capo
 capi
 punti
 2.60
+B156
+dal 101° capo
+capi
+punti
+2.20
 
 4
 
-B156
-
-dal 101° capo
-
+813.660
 B16 Controlli in caso di aborto
 punto descrizione
 B161 tassa base per azienda
 B162 prelievo delle secondine
 B163 prelievo sangue
 B164 prelievo latte
-
-capi
-
-punti
-
-2.20
 
 unità
 aziende
@@ -587,7 +579,7 @@ B17 Controlli abbinati
 B18 Trasferte
 punto descrizione
 unità
-B181 Per prestazioni effettuate su monti km
+B181 per prestazioni effettuate su monti km
 o alpi la tariffa chilometrica in
 automezzo è calcolata a partire
 dalla frazione più vicina al luogo
@@ -614,14 +606,14 @@ B21 Indennità
 punto descrizione
 unità
 base importo
-B211 Indennità annua
+B211 indennità annua
 anno
 franchi 100.00
-B212 Retribuzione ispettori degli apiari
+B212 retribuzione ispettori degli apiari e
 franchi 40.00
 ore
-e supplenti
-B213 Retribuzione collaboratori degli
+supplenti
+B213 retribuzione collaboratori degli
 franchi 30.00
 ore
 ispettori
@@ -636,54 +628,93 @@ esposizioni
 B312 altre autorizzazioni e decisioni
 previste dalla legislazione sulle
 epizoozie
+B32 Controlli
+punto
+descrizione
+B321
+controlli che hanno dato
+adito a contestazioni e
+prestazioni particolari che
+hanno causato un
+dispendio che esula
+dall’attività consueta del
+servizio, come collaudi,
+ispezioni o consulenze su
+richiesta di terzi
 
 unità
 base importo
 decisione franchi 100.00200.00
 decisione franchi 50.00200.00
 
-B32 Altre prestazioni
+unità
+base importo
+secondo sezione D12
+
+5
+
+813.660
+
+B33 Fornitura di materiale
+punto descrizione
+unità
+B331 targhe per l’identificazione degli
+targa
+apiari, inclusa la spedizione
+
+base
+
+importo
+
+franchi 11.00
+
+B34 Altre prestazioni
 È riservata la facoltà del Consiglio di Stato di porre parzialmente o integralmente a carico dei
 beneficiari determinate prestazioni in campo sanitario, come le indagini diagnostiche e le
 campagne di vaccinazione.
 C Eliminazione sottoprodotti di origine animale
-C1 Fatturazione per prestazioni ai macelli
 C11 Tasse per animale macellato
-
-5
-
 punto descrizione
-
-unità
-
-base
-
-C111
-C112
-C113
-C114
-C115
-C116
-
+fino ad un
+unità base importo
+massimo di kg
+C111 tori, buoi, vacche 50.00
 capi
-capi
-capi
-capi
-capi
-capi
-
 franchi 30.00
+C112 manze
+45.00
+capi
 franchi 26.00
+C113 vitelli
+15.00
+capi
 franchi 10.00
+C114 pecore, capre
+8.50
+capi
 franchi 6.00
+C115 agnelli, capretti
+3.00
+capi
 franchi 2.00
+C116 suini (escl.
+2.00
+capi
 franchi 1.40
-
+suinetti)
+C117 equini
+10.00
 capi
-capi
-
 franchi 30.00
+C118 selvaggina
+7.00
+capi
 franchi 6.00
+C12 Tasse per peso
+punto descrizione
+C121 eventuali scarti consegnati in
+eccesso rispetto al quantitativo
+atteso secondo la cifra C11
 
 unità
 kg.
@@ -692,37 +723,8 @@ base importo
 franchi
 0.50
 
-C117
-C118
-
-fino ad un
-massimo di kg
-tori, buoi, vacche 50.00
-manze
-45.00
-vitelli
-15.00
-pecore, capre
-8.50
-agnelli, capretti
-3.00
-suini (escl.
-2.00
-suinetti)
-equini
-10.00
-selvaggina
-7.00
-
-C12 Tasse per peso
-punto descrizione
-C121 eventuali scarti consegnati in
-eccesso rispetto al quantitativo
-atteso secondo la cifra C11
-
-importo
-
-C2 Fatturazione a privati per recupero carcasse animali
+C2 Raccolta carcasse e scarti di origine animale
+C21 Recupero animali da reddito
 punto descrizione
 unità base importo
 C211 recupero sul posto di carcasse di
@@ -731,6 +733,14 @@ franchi 100.00
 animali di peso superiore a 200kg,
 effettuato tramite il servizio
 predisposto dal Cantone
+C22 Consegna di scarti ai centri di raccolta
+punto descrizione
+unità
+C221 scarti consegnati al centro di
+kg
+raccolta cantonale o ai centri di
+raccolta regionali provenienti da
+attività professionale
 C3 Autorizzazioni d’esercizio
 punto descrizione
 unità
@@ -745,8 +755,11 @@ sottoprodotti di origine animale (art.
 8 OESA)
 
 base importo
-franchi 300.001000.00
+franchi
+0.30
 
+base importo
+franchi 300.001000.00
 franchi
 
 100.00300.00
@@ -754,10 +767,14 @@ franchi
 C4 Altre prestazioni
 Eventuali prestazioni del Cantone a favore di terzi che non rientrano nei compiti imposti al
 Cantone dalla OESA sono fatturate in base al principio della copertura dei costi.
+
+6
+
+813.660
 D Protezione degli animali
 D1 Fatturazione di prestazioni
 D11 Autorizzazioni e altre decisioni amministrative
-Le tariffe D111-D113 si applicano alle autorizzazioni e alle altre decisioni amministrative
+Le tariffe D111-D114 si applicano alle autorizzazioni e alle altre decisioni amministrative
 concernenti procedure semplici e documentate, che possono essere evase mediante una pratica
 amministrativa di routine.
 punto descrizione
@@ -767,12 +784,16 @@ franchi 100.00di animali selvatici
 300.00
 D112 autorizzazioni per la tenuta
 aut.
-franchi 200.00professionadi animali selvatici, i
+franchi 200.00professionale di animali selvatici, i
 500.00
 negozi che commerciano animali e
 le manifestazioni con animali
 soggette ad autorizzazione
-D113 altre decisioni amministrative
+D113 rinnovo di autorizzazioni per la
+aut.
+franchi 50.00tenuta di animali selvatici
+300.00
+D114 altre decisioni amministrative
 dec.
 franchi 30.00300.00
 D12 Tariffe per oneri supplementari
@@ -780,33 +801,20 @@ Per autorizzazioni e le decisioni amministrative che richiedono un onere amminis
 specialistico particolare, che rendono necessari approfondimenti o accertamenti particolari,
 possono essere percepiti - oltre alle tasse di cui alla sezione D11 - i seguenti emolumenti in base
 al dispendio di tempo richiesto, per un importo complessivo massimo di fr. 5’000.–.
-
-6
-
-punto
-D121
-D122
-D123
-
-descrizione
-ispettore non veterinario
-veterinario
-specialisti e periti
-
-D124
-
-trasferta
-
+punto descrizione
 unità base importo
+D121 ispettore non veterinario
 ore
 franchi 60.00
+D122 veterinario
 ore
 franchi 100.00
+D123 specialisti e periti
 secondo il principio della
 copertura dei costi
+D124 trasferta
 secondo il principio della
 copertura dei costi
-
 D13 Controlli e servizi particolari
 punto descrizione
 unità base importo
@@ -833,7 +841,7 @@ contestazioni
 D143 utilizzo del sistema d’informazione secondo il principio della
 elettronico e-esperimenti su
 copertura dei costi
-animali dell’ Ufficio federale di
+animali dell’Ufficio federale di
 veterinaria (art. 22 OGEA)
 D2 Indennità alle Società per la protezione degli animali
 Di seguito sono fissate le tariffe per il versamento dei contributi e le indennità per le prestazioni
@@ -841,10 +849,23 @@ fornite dalle Società per la protezione degli animali riconosciute dal Cantone 
 legislazione sui cani e sulla protezione degli animali.
 D21 Contributi
 punto descrizione
-D211 attività generali di interesse
+
+unità
+
+base
+
+importo
+7
+
+813.660
+D211
+D212
+
+attività generali di interesse
 pubblico
-D212 messa a disposizione box per
+messa a disposizione box per
 l’Ufficio del veterinario cantonale
+
 D22 Indennità
 punto descrizione
 D221 interventi per recupero cani
@@ -860,10 +881,8 @@ D225 rimborso tassa annuale sui
 cani per cani senza proprietà
 ed in attesa di collocamento
 
-unità
 forfait
 
-base importo
 franchi 10’000.00
 
 box
@@ -896,38 +915,20 @@ capi
 spese effettive
 concordate
 franchi
-50.00
+25.00
 
 D23 Altre prestazioni
 Eventuali altre prestazioni particolari richieste dall’UVC sono riconosciute secondo il preventivo
 approvato dall’UVC.
-
-7
-
 E Cani
 E1 Tasse
 punto descrizione
 unità base
 importo
-tassa annuale (art. 4, cpv. 1 Legge
-cani)
-Sono esonerati dal pagamento
-della tassa annuale sui cani:
-E111
-capi franchi
-50.00
-a. i detentori di cani deceduti entro
-il 31 marzo;
-b. i detentori entrati in possesso di
-un cane dopo il 1° ottobre.
-Possono chiedere il rimborso della
-tassa già versata, i detentori di cani
-indicati alla lettera a) inviando
-richiesta scritta e documentata
-all’Ufficio del veterinario cantonale,
-entro il 31 dicembre dell’anno in
-2
-questione.
+E111 tassa annuale sui cani riscossa dai capi franchi
+25.00
+Comuni, quotaparte a favore del
+Cantone (art. 4, cpv. 3 Legge cani)
 E112 tassa di autorizzazione per i cani
 della lista di cui all’art. 11 del
 dec. franchi 250.00
@@ -936,22 +937,24 @@ E113 tassa per perizie (art. 17 Legge
 spese effettive
 cani)
 E114 attestato cantonale per i cani con la
-coda e/o
+coda e/o le orecchie recise
 att. franchi
 30.00
-le orecchie recise (passaporto per
-animali da compagnia)
+(passaporto per animali da
+compagnia)
 E2 Retribuzione giudici e periti
 punto descrizione
 unità base
 importo
 E211 retribuzione giudici per test razze ora
-franchi 50.00
+franchi
+50.00
 soggette a restrizione
 E212 trasferta
 secondo tariffa dip. dello
 Stato
-E213 picchetto giudici per test secondo giorno franchi 80.00
+E213 picchetto giudici per test secondo giorno franchi
+80.00
 punto E211
 E214 retribuzione veterinari
 ora
@@ -963,7 +966,8 @@ punto descrizione
 F111 rilascio di certificati TRACES
 F112
 F113
-F114
+
+8
 
 unità
 certif.
@@ -975,22 +979,35 @@ vidimazione certificati sanitari per certif.
 esportazione
 decisioni di sorveglianza ufficiale, dec.
 inclusa la revoca
-rilascio di certificati veterinari per certif.
-l’esportazione
 
+franchi
 franchi
 
 importo
-100.00200.00
-30.00
-
-franchi
-
+50.00200.00
+30.00100.00
 100.00
 
+813.660
+F114
+
+rilascio di certificati veterinari per
+l'esportazione
+
+certif.
+
 franchi
 
-30.00100.00
+30.00200.00
+
+G Medicamenti veterinari
+G1 Autorizzazioni
+punto descrizione
+unità
+G111 autorizzazione per la
+aut.
+dispensazione di medicamenti in
+commerci zoologici e di apicoltura
 
 base
 franchi
@@ -998,21 +1015,7 @@ franchi
 importo
 100.00200.00
 
-G Medicamenti veterinari
-G1 Autorizzazioni
-punto descrizione
-unità
-G111 Autorizzazione per la
-aut.
-dispensazione di medicamenti in
-commerci zoologici e di apicoltura
 G2 Controlli ufficiali
-2
-
-Allegato modificato dal DE 31.1.2012; in vigore dal 1.1.2012 - BU 2012, 58.
-
-8
-
 Le tariffe concernono unicamente i controlli che hanno dato adito a contestazioni.
 punto descrizione
 unità
@@ -1091,6 +1094,13 @@ I114
 trasferta
 secondo il principio della
 copertura dei costi
+I115
+decisioni amministrative non
+dec.
+franchi
+30.00contemplate nei capitoli
+300.00
+precedenti
 I2 Rimborso spese
 punto descrizione
 unità
@@ -1098,13 +1108,16 @@ I211
 rimborso spese postali per organi
 di controllo (vanno conteggiate
 separatamente e sono rimborsate
-previa presentazione di una pezza
-giustificativa)
 
 base
 importo
 spese effettive
 
+9
+
+813.660
+previa presentazione di una pezza
+giustificativa)1
 Allegato 2
 Valore del punto
 Sezione
@@ -1117,4 +1130,8 @@ valore del punto
 
 Pubblicato nel BU 2011, 201.
 
-9
+Allegato modificato dal DE 13.10.2015; in vigore dal 16.10.2015 - BU 2015, 476; precedente modifica:
+BU 2012, 58.
+1
+
+10
