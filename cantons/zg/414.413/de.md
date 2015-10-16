@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.413"
 title: "Reglement über die Studiengänge der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2014-11-15"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.413/versions/1382/show_as_json"
+version: "2015-10-17"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.413/versions/1480/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21537"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Studiengänge der Pädagogischen Hochschule Zug
 
 (Studienreglement, StuR)
 
-Vom 14. Juni 2013 (Stand 15. November 2014)
+Vom 14. Juni 2013 (Stand 17. Oktober 2015)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -57,8 +57,8 @@ verfügt:
 
 <sup>1</sup> Studierende der Pädagogischen Hochschule Zug sind:
 
-- a) die Studierenden des Grundstudiums;
-- b) die Studierenden des Hauptstudiums;
+- a) \* die Studierenden des Studiengangs Kindergarten/Unterstufe;
+- b) \* die Studierenden des Studiengangs Primarstufe;
 - c) die Studierenden der Studienprogramme zur Stufen- und Facherweiterung.
 
 ###### § 6 Austauschstudierende der Pädagogischen Hochschule Zug
@@ -92,19 +92,19 @@ verfügt:
 
 <sup>3</sup> Sie oder er informiert die Studierenden über Abs. 2 Bst. a im Voraus.
 
-###### § 9 Bachelorprüfung
+###### § 9 Bachelorprüfungen \*
 
-<sup>1</sup> Die Dozentin oder der Dozent nimmt als Prüfende oder Prüfender die Bachelorprüfungen ab.
+<sup>1</sup> Die Dozierenden nehmen als Prüfende die Bachelorprüfungen ab. \*
 
-<sup>2</sup> Sie oder er bewertet in Absprache mit der Expertin oder dem Experten die von der Studentin oder dem Studenten erbrachte Leistung.
+<sup>2</sup> Sie bewerten in Absprache mit der jeweiligen Expertin oder dem jeweiligen Experten die von der Studentin oder dem Studenten erbrachte Leistung. \*
 
-<sup>3</sup> Können sich die Expertin oder der Experte und die Dozentin oder der Dozent nicht auf eine gemeinsame Bewertung einigen, dann richtet sich die Bewertung nach der Einschätzung der Expertin oder des Experten.
+<sup>3</sup> Bei Uneinigkeit richtet sich die Bewertung nach der Einschätzung der Expertin oder des Experten. \*
 
 ## 3.2. Expertinnen und Experten
 
 ###### § 10 Einsetzung und Aufgabe
 
-<sup>1</sup> Die Prüfungskommission setzt die Expertinnen und Experten für die Teilprüfungen der Bachelorprüfung ein.
+<sup>1</sup> Die Prüfungskommission setzt die Expertinnen und Experten für die Bachelorprüfungen ein. \*
 
 <sup>2</sup> Als Expertin oder Experte kann eingesetzt werden:
 
@@ -112,20 +112,23 @@ verfügt:
 - b) Praxislehrpersonen, Schulmentorinnen oder –mentoren;
 - c) eine oder ein fachlich ausgewiesene/r Expertin oder Experte.
 
-<sup>3</sup> Die Expertin oder der Experte wirkt an den Teilprüfungen der Bachelorprüfung mit und überwacht deren ordnungsgemässen Verlauf.
+<sup>3</sup> Die Expertin oder der Experte wirkt an den Bachelorprüfungen mit und überwacht deren ordnungsgemässen Verlauf. \*
 
 ## 3.3. Prüfungskommission
 
 ###### § 11 Zusammensetzung und Wahl
 
-<sup>1</sup> Die Prüfungskommission besteht aus sieben Mitgliedern. Sie setzt sich zusammen aus:
+<sup>1</sup> Die Prüfungskommission besteht aus sechs bis acht Mitgliedern. Ihr gehören an: \*
 
-- a) der Rektorin oder dem Rektor von Amtes wegen;
-- b) der Leiterin oder dem Leiter Ausbildung von Amtes wegen;
-- c) den Studienleiterinnen und -leitern von Amtes wegen;
-- d) einer Fachperson einer anderen Pädagogischen Hochschule.
+- a) \* die Rektorin oder der Rektor von Amtes wegen;
+- b) \* die Leiterin oder der Leiter Ausbildung von Amtes wegen;
+- c) \* die Studienleiterinnen und -leiter von Amtes wegen;
+- d) \* eine Fachperson einer anderen Pädagogischen Hochschule;
+- e) \* weitere Fachpersonen der Pädagogischen Hochschule Zug.
 
-<sup>2</sup> Die Hochschulleitung wählt die Fachperson einer anderen Pädagogischen Hochschule.
+<sup>2</sup> Die Hochschulleitung wählt die Fachpersonen. \*
+
+<sup>3</sup> Die Prüfungskommission konstituiert sich selbst und bestimmt aus ihrer Mitte die Präsidentin oder den Präsidenten. \*
 
 ###### § 12 Entscheidbefugnisse
 
@@ -136,8 +139,9 @@ verfügt:
 - c) die Wiederholung eines Moduls;
 - d) die Zulassung zum Hauptstudium am Ende des Grundstudiums;
 - e) allfällige Auflagen nach einer negativ ausgefallenen Eignungsabklärung im Hauptstudium;
-- f) den Ausschluss vom Studium bei ungenügender Leistung;
-- g) das Bestehen der Bachelorprüfung und das Erteilen des entsprechenden Lehrdiploms.
+- ea) \* allfällige Auflagen bei mangelnder Deutschkompetenz;
+- f) \* …
+- g) \* das Bestehen der Bachelorprüfungen und das Erteilen des entsprechenden Lehrdiploms.
 
 # 4. Zulassung zu einem Studiengang
 
@@ -153,7 +157,7 @@ verfügt:
 - d) eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen[^2];
 - e) eine anerkannte Fachmaturität für das Berufsfeld Pädagogik.
 
-<sup>2</sup> Die Zulassung zum Studienprogramm zur Facherweiterung für die Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom für die Primarstufe (Bachelor-Abschluss) oder ein von der EDK anerkanntes Fachlehrdiplom für die Primarstufe voraus. Zu den Facherweiterungen Französisch, Englisch, Technisches Gestalten, Ethik und Religion sind Lehrpersonen mit einem von der EDK anerkannten seminaristischen Lehrdiplom der Primarstufe zugelassen.
+<sup>2</sup> Die Zulassung zum Studienprogramm zur Facherweiterung für die Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom für die Primarstufe (Bachelor-Abschluss) oder ein von der EDK anerkanntes Fachlehrdiplom für die Primarstufe voraus. Zu den Facherweiterungen Französisch, Englisch, Technisches Gestalten, Ethik und Religion sind zusätzlich Lehrpersonen mit einem von der EDK anerkannten seminaristischen Lehrdiplom der Primarstufe zugelassen. \*
 
 <sup>3</sup> Die Zulassung zum Studienprogramm zur Stufenerweiterung Kindergarten/Unterstufe oder Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom oder ein von der EDK anerkanntes Fachlehrdiplom voraus.
 
@@ -183,17 +187,19 @@ verfügt:
 
 ## 4.2. Aufnahme
 
-### 4.2.1. Aufnahmeverfahren
+### 4.2.1. … \*
 
 ###### § 19 Grundsatz
 
-<sup>1</sup> Bewerberinnen und Bewerber, welche nicht über die erforderlichen Ausbildungsabschlüsse gemäss § 13 verfügen, werden zum Studium zugelassen, wenn sie das Aufnahmeverfahren bestehen.
+<sup>1</sup> Bewerberinnen und Bewerber, welche nicht über die erforderlichen Ausbildungsabschlüsse gemäss § 13 verfügen, werden zum Studium zugelassen, wenn sie das Aufnahmeverfahren mit Aufnahmeprüfung oder das Aufnahmeverfahren sur Dossier[^3] bestehen. \*
 
 <sup>2</sup> Die Rektorin oder der Rektor kann bestandene, äquivalente Aufnahmeverfahren anderer Pädagogischen Hochschulen anerkennen.
 
+### 4.2.1a Aufnahmeverfahren mit Aufnahmeprüfung \*
+
 ###### § 20 Teilnahme und Anmeldung
 
-<sup>1</sup> Bewerberinnen und Bewerber, die über eine der folgenden Vorbildungen verfügen, können am Aufnahmeverfahren teilnehmen:
+<sup>1</sup> Bewerberinnen und Bewerber, die über eine der folgenden Vorbildungen verfügen, können am Aufnahmeverfahren mit Aufnahmeprüfung teilnehmen: \*
 
 - a) Berufsmaturitätsausweis;
 - b) Abschluss einer anerkannten Fachmaturität für das Berufsfeld Gesundheit, Soziales, Kommunikation und Information (Angewandte Linguistik), Gestaltung und Kunst, Musik und Theater oder Angewandte Psychologie;
@@ -210,15 +216,17 @@ verfügt:
 - a) einem Aufnahmegespräch;
 - b) einer Aufnahmeprüfung.
 
-<sup>4</sup> Die Leiterin oder der Leiter des Vorbereitungskurses organisiert und leitet das Aufnahmeverfahren.
+<sup>2</sup> Die Leiterin oder der Leiter des Vorbereitungskurses organisiert und leitet das Aufnahmeverfahren. \*
 
-### 4.2.2. Aufnahmegespräch
+<sup>4</sup> … \*
+
+### 4.2.2. … \*
 
 ###### § 22 Aufnahmegespräch
 
 <sup>1</sup> Das Aufnahmegespräch dient der Abklärung der individuellen Voraussetzungen der Bewerberin oder des Bewerbers, der Festlegung der zu prüfenden Fächer und zeigt die Möglichkeiten zur Vorbereitung auf die Aufnahmeprüfung auf.
 
-### 4.2.3. Aufnahmeprüfung
+### 4.2.3. … \*
 
 ###### § 23 Aufnahmeprüfung
 
@@ -238,7 +246,7 @@ verfügt:
 
 <sup>1</sup> Die Aufnahmeprüfung ist bestanden, wenn
 
-- a) das ungerundete Mittel der Noten aller zu absolvierenden Prüfungen mindestens 4.0 beträgt;
+- a) \* das Mittel der Noten aller zu absolvierenden Prüfungen mindestens 4.0 beträgt;
 - b) höchstens zwei Noten der Prüfungsfächer ungenügend sind;
 - c) die Summe der Notenabweichung der Prüfungsfächer von 4.0 nach unten nicht mehr als 1 Punkt beträgt.
 
@@ -252,9 +260,9 @@ verfügt:
 
 <sup>6</sup> Teilnehmende, die unerlaubte Hilfsmittel verwenden oder sich anderweitig unrechtmässige Vorteile verschaffen, haben die Aufnahmeprüfung nicht bestanden.
 
-### 4.2.4. Vorbereitungskurs
+### 4.2.4. … \*
 
-###### § 25 Teilnahme
+###### § 25 Vorbereitungskurs \*
 
 <sup>1</sup> Für die Vorbereitung der Aufnahmeprüfung werden Vorbereitungskurse von der Dauer eines Semesters oder zweier Semester angeboten.
 
@@ -262,16 +270,53 @@ verfügt:
 
 <sup>3</sup> Die Anmeldung für den Vorbereitungskurs ist verbindlich und verpflichtet zur Einhaltung der geltenden Erlasse und Weisungen.
 
+### 4.2.2a Aufnahme sur Dossier \*
+
+###### § 25a \* Voraussetzungen
+
+<sup>1</sup> Bewerberinnen und Bewerber, die über die folgenden Voraussetzungen verfügen, können am Aufnahmeverfahren sur Dossier teilnehmen:
+
+- a) Mindestalter 30 Jahre (Stichtag 15. September);
+- b) Abschluss einer mindestens dreijährigen Ausbildung auf der Sekundarstufe II;
+- c) nachgewiesene Berufstätigkeit nach Abschluss der Ausbildung im Umfang von mindestens 300 Stellenprozenten; dieser Umfang kann auf Berufstätigkeiten im Zeitraum von maximal 7 Jahren verteilt sein.
+
+###### § 25b \* Anmeldung und Verfahren
+
+<sup>1</sup> Der Anmeldung sind sämtliche erforderlichen Unterlagen gemäss Anmeldeformular beizulegen. Es können zusätzliche Unterlagen einverlangt werden.
+
+<sup>2</sup> Das Verfahren umfasst:
+
+- a) die Prüfung des Bewerbungsdossiers;
+- b) ein Assessment.
+
+<sup>3</sup> Die Leiterin oder der Leiter Aufnahme sur Dossier ist für die Organisation und Durchführung des Aufnahmeverfahrens sur Dossier verantwortlich.
+
+###### § 25c \* Bestehen und Wiederholen
+
+<sup>1</sup> Das Aufnahmeverfahren sur Dossier ist bestanden, wenn das Bewerbungsdossier und das Assessment mit «erfüllt» bewertet werden.
+
+<sup>2</sup> Bewerberinnen und Bewerber, die das Aufnahmeverfahren sur Dossier nicht bestanden haben, können das Verfahren einmal wiederholen. Die Wiederholung muss im Rahmen der regulären Durchführung des Aufnahmeverfahrens im folgenden Jahr absolviert werden.
+
+<sup>3</sup> Bei einer Wiederholung ist das ganze Aufnahmeverfahren sur Dossier nochmals zu absolvieren.
+
+<sup>4</sup> Bewerberinnen und Bewerber, welche das Verfahren zum zweiten Mal nicht bestanden bzw. die Wiederholung nicht angetreten haben, können nicht mehr sur Dossier aufgenommen werden.
+
+###### § 25d \* Ausschluss vom Verfahren
+
+<sup>1</sup> Personen, die das Aufnahmeverfahren sur Dossier an einer anderen Pädagogischen Hochschule nicht bestanden haben, werden an der Pädagogischen Hochschule Zug nicht mehr zum Verfahren zugelassen.
+
+<sup>2</sup> Studierende, die unter Angabe falscher Tatsachen sur Dossier aufgenommen wurden, werden vom Studium ausgeschlossen.
+
 # 5. Studium
 
 ###### § 26 Struktur
 
-<sup>1</sup> Die Studiengänge der Pädagogischen Hochschule Zug gliedern sich
+<sup>1</sup> Die Studiengänge der Pädagogischen Hochschule Zug gliedern sich: \*
 
 - a) in ein Grundstudium;
-- b) ein nach Studiengängen ausgerichtetes Hauptstudium.
+- b) \* in ein Hauptstudium.
 
-<sup>2</sup> Das Grundstudium dient
+<sup>2</sup> Das Grundstudium dient: \*
 
 - a) der Eignungsabklärung für das Studium und für den Beruf;
 - b) der Sicherstellung der Stufenwahl sowie der Fächerwahl im Studiengang Primarstufe.
@@ -303,7 +348,7 @@ verfügt:
 
 ###### § 28 Unregelmässigkeiten
 
-<sup>1</sup> Studierende, die unerlaubte Hilfsmittel verwenden oder sich anderweitig unrechtmässige Vorteile bei Leistungsnachweisen, bei Teilprüfungen der Bachelorprüfung und der Bachelorarbeit verschaffen, haben diese nicht erfüllt bzw. nicht bestanden.
+<sup>1</sup> Studierende, die unerlaubte Hilfsmittel verwenden oder sich anderweitig unrechtmässige Vorteile bei Leistungsnachweisen, bei Bachelorprüfungen oder bei der Bachelorarbeit verschaffen, haben diese in der Regel nicht erfüllt bzw. nicht bestanden. Wird der Leistungsnachweis, die Prüfung oder die Arbeit mit einer Note bewertet, wird in der Regel die Note 1 gesetzt. \*
 
 ## 6.2. Leistungsnachweise
 
@@ -321,7 +366,7 @@ verfügt:
 
 <sup>3</sup> Die Leiterin oder der Leiter Ausbildung kann bei nachgewiesener genügender Leistungsfähigkeit einzelne Studierende von Leistungsnachweisen befreien. Leistungsnachweise gelten in diesen Fällen als erfüllt.
 
-<sup>4</sup> Die Leistungsnachweise von Ausstauschstudierenden der Pädagogischen Hochschule Zug werden gemäss der individuellen Vereinbarung anerkannt.
+<sup>4</sup> Die Leistungsnachweise von Austauschstudierenden der Pädagogischen Hochschule Zug werden gemäss der individuellen Vereinbarung anerkannt. \*
 
 ###### § 31 Formen von Leistungsnachweisen
 
@@ -340,7 +385,7 @@ verfügt:
 
 <sup>1</sup> Die Bewertung der Leistung erfolgt entweder mit Noten oder mit der Beurteilung «erfüllt» bzw. «nicht erfüllt».
 
-<sup>2</sup> Die Bachelorprüfungen, die Bachelorarbeit sowie Fachabschlüsse des Studienbereichs Fachdidaktik müssen mit Noten bewertet werden. In den übrigen Fällen bestimmt die Leiterin oder der Leiter Ausbildung, wann die Bewertung durch Noten oder durch die Beurteilung «erfüllt» bzw. «nicht erfüllt» erfolgt.
+<sup>2</sup> Die Bachelorprüfungen und die Bachelorarbeit müssen mit Noten bewertet werden. In den übrigen Fällen bestimmt die Leiterin oder der Leiter Ausbildung, wann die Bewertung durch Noten oder durch die Beurteilung «erfüllt» bzw. «nicht erfüllt» erfolgt. \*
 
 <sup>3</sup> Die Bewertung mit Noten erfolgt auf einer Skala von 6 bis 1 mit ganzen und halben Noten. 6 ist die beste, 1 ist die schlechteste Note. Die Noten weisen folgende Leistungen aus:
 
@@ -355,7 +400,7 @@ verfügt:
 
 ###### § 33 Wiederholung des Leistungsnachweises
 
-<sup>1</sup> Die Studentin oder der Student kann einen nicht bestandenen Leistungsnachweis einmal wiederholen. Die Wiederholung erfolgt in der Regel bis zum Ende des jeweils nächsten Semesters.
+<sup>1</sup> Die Studentin oder der Student kann einen nicht bestandenen Leistungsnachweis einmal wiederholen, ohne dass das Modul wiederholt werden muss. Die Wiederholung des Leistungsnachweises erfolgt in der Regel bis spätestens zum Ende des jeweils nächsten Semesters. \*
 
 <sup>2</sup> Wird der Leistungsnachweis erneut nicht bestanden, muss das betreffende Modul wiederholt werden.
 
@@ -363,13 +408,17 @@ verfügt:
 
 <sup>1</sup> Die Studentin oder der Student kann bei einer Modulwiederholung den Leistungsnachweis nur noch einmal erbringen.
 
-<sup>2</sup> Die Studentin oder der Student wird vom Studium ausgeschlossen, wenn sie oder er die Modulwiederholung in einem Modul gemäss § 27 Abs. 2 Bst. b nicht besteht.
+<sup>2</sup> Die Studentin oder der Student wird vom Studium ausgeschlossen, wenn sie oder er die Modulwiederholung in einem Pflichtfach nicht besteht. \*
+
+<sup>2a</sup> Wird die Modulwiederholung in einem Wahlpflichtfach nicht bestanden, kann die Prüfungskommission auf Antrag der Studentin bzw. des Studenten das Weiterstudium mit einem anderen Wahlpflichtfach gewähren. \*
 
 <sup>3</sup> Bei berufspraktischen Modulen ist eine einmalige Wiederholung möglich.
 
-###### § 35 Leistungsnachweise als Voraussetzung für das weitere Studium
+###### § 35 Voraussetzungen für das weitere Studium \*
 
-<sup>1</sup> Die Leiterin oder der Leiter Ausbildung kann bestimmen, welche Leistungsnachweise bestanden sein müssen, damit eine weiterführende Lehrveranstaltung besucht oder die Bachelorprüfung absolviert werden kann.
+<sup>1</sup> Die Leiterin oder der Leiter Ausbildung kann bestimmen, welche Leistungsnachweise bestanden sein müssen, damit eine weiterführende Lehrveranstaltung besucht oder die Bachelorprüfungen absolviert werden können. \*
+
+<sup>2</sup> Die Leiterin oder der Leiter Ausbildung kann die Überprüfung der Sprachkompetenz Deutsch veranlassen. Bei ungenügender Sprachkompetenz kann die Prüfungskommission das Weiterstudium der Studentin oder des Studenten mit Auflagen verbinden. \*
 
 ## 6.3. Zwischen- und Hauptabschluss
 
@@ -377,20 +426,22 @@ verfügt:
 
 <sup>1</sup> Das Grundstudium gilt als erfolgreich abgeschlossen, wenn die Module des Grundstudiums sowie die Eignungsabklärung bestanden wurden.
 
-<sup>2</sup> Wird die Eignungsabklärung nicht bestanden, müssen die Module der Eignungsklärung wiederholt werden. Die Prüfungskommission kann ergänzende Auflagen anordnen.
+<sup>2</sup> Wird die Eignungsabklärung nicht bestanden, müssen die Module der Eignungsabklärung wiederholt werden. Die Prüfungskommission kann ergänzende Auflagen anordnen. \*
 
 ###### § 37 Aufnahme Hauptstudium
 
 <sup>1</sup> Das Hauptstudium kann aufgenommen werden, wenn
 
-- a) die Eignungabklärung bestanden wurde;
+- a) \* die Eignungsabklärung bestanden wurde;
 - b) nicht mehr als ein Grundlagenmodul des Grundstudiums nicht bestanden wurde.
+
+<sup>2</sup> Die Prüfungskommission kann bei individuellen Studienverläufen, insbesondere bei Studierenden, welche das Studium zeitlich erstrecken, Abweichungen von Abs. 1 zulassen. \*
 
 ###### § 38 Eignungsabklärung im Hauptstudium
 
-<sup>1</sup> Ergeben sich im Hauptstudium Zweifel an der Berufseignung einer Studentin oder eines Studenten, kann die Leiterin oder der Leiter Ausbildung eine erneute Eignungsabklärung anordnen.
+<sup>1</sup> Ergeben sich im Hauptstudium Zweifel an der Berufseignung einer Studentin oder eines Studenten, kann die Leiterin oder der Leiter Ausbildung eine erneute Eignungsabklärung anordnen. Über die Form dieser Eignungsabklärung befindet die Prüfungskommission. \*
 
-<sup>2</sup> Fällt die Eignungsabklärung negativ aus, kann die Prüfungskommission ergänzende Auflagen anordnen.
+<sup>2</sup> Fällt die Eignungsabklärung negativ aus, kann die Prüfungskommission ergänzende Auflagen anordnen oder bei der Hochschulleitung einen Ausschluss aufgrund von Nicht-Eignung beantragen. \*
 
 ###### § 39 Abschluss des Bachelorstudiums
 
@@ -398,8 +449,8 @@ verfügt:
 
 - a) die Module des Studienganges erfüllt sind;
 - b) die Bachelorarbeit angenommen wurde;
-- c) die Teilprüfungen der Bachelorprüfung bestanden wurden;
-- d) die Fachabschlussprüfungen bestanden wurden.
+- c) \* die Bachelorprüfungen bestanden wurden.
+- d) \* …
 
 <sup>2</sup> Der Abschluss des Bachelorstudiums befähigt zur Aufnahme der Lehrtätigkeit im Bereich des absolvierten Studienganges.
 
@@ -427,17 +478,17 @@ verfügt:
 
 ###### § 42 Nachbesserung
 
-<sup>1</sup> Wird eine Bachelorarbeit mit der Note 3.5 oder der Note 3 bewertet, ist eine einmalige Nachbesserung innerhalb der von der Prüfungskommission gesetzten Frist möglich.
+<sup>1</sup> Wird eine Bachelorarbeit mit der Note 3.5 bewertet, ist eine einmalige Nachbesserung innerhalb der von der Prüfungskommission gesetzten Frist möglich. \*
 
-<sup>2</sup> Wird eine Bachelorarbeit mit einer Note unter 3 bewertet, muss die Bachelorarbeit neu verfasst werden.
+<sup>2</sup> Wird eine Bachelorarbeit mit einer Note unter 3.5 bewertet, muss eine neue Bachelorarbeit verfasst werden. \*
 
 <sup>3</sup> Wird eine nachgebesserte oder neu erarbeitete Bachelorarbeit erneut mit einer ungenügenden Note beurteilt oder unterbleibt eine Nachbesserung, dann schliesst die Hochschulleitung die Studentin oder den Studenten vom Studium aus.
 
-## 6.5. Bachelorprüfung
+## 6.5. Bachelorprüfungen \*
 
 ###### § 43 Zulassung
 
-<sup>1</sup> Zur Bachelorprüfung wird zugelassen, wer
+<sup>1</sup> Zu den Bachelorprüfungen wird zugelassen, wer \*
 
 - a) die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module im Rahmen der Ausbildung erfolgreich absolviert hat;
 - b) zur Prüfung angemeldet ist;
@@ -445,35 +496,35 @@ verfügt:
 
 ###### § 44 Prüfungsform
 
-<sup>1</sup> Die Bachelorprüfung besteht aus schriftlichen, mündlichen und/oder praktischen Teilprüfungen.
+<sup>1</sup> Die Bachelorprüfungen bestehen aus schriftlichen, mündlichen und/oder praktischen Prüfungen. Eine Bachelorprüfung kann verschiedene Prüfungsteile umfassen. \*
 
-<sup>2</sup> Die Prüfungsbereiche sind
+<sup>2</sup> … \*
 
-- a) für den Studiengang Primarstufe die Fächer Deutsch, Mathematik, Mensch und Umwelt sowie Englisch oder Französisch;
-- b) für den Studiengang Kindergarten/Unterstufe die Fächer Deutsch, Mathematik, Mensch und Umwelt sowie Musik.
-
-<sup>3</sup> Die Prüfungsbereiche in beiden Studiengängen sind zudem
+<sup>3</sup> Die Prüfungsbereiche sind: \*
 
 - a) Berufspraxis;
-- b) Bildungs- und Sozialwissenschaften.
+- b) \* Bildungs- und Sozialwissenschaften;
+- c) \* Fachstudium bzw. Fachdidaktik der Fächer, welche zum absolvierten Studiengang gehören.
 
 ###### § 45 Durchführung
 
-<sup>1</sup> Die Leiterin oder der Leiter Ausbildung ist für die Organisation und Durchführung der Teilprüfungen der Bachelorprüfung verantwortlich.
+<sup>1</sup> Die Leiterin oder der Leiter Ausbildung ist für die Organisation und Durchführung der Bachelorprüfungen verantwortlich. \*
 
 ###### § 46 Verhinderung
 
-<sup>1</sup> Wer aus wichtigen Gründen nicht zur Bachelorprüfung antreten kann, hat die Leiterin oder den Leiter Ausbildung umgehend zu informieren. Wird Krankheit als Hinderungsgrund angeführt, so ist ein Arztzeugnis einzureichen.
+<sup>1</sup> Wer aus wichtigen Gründen nicht zu einer Bachelorprüfung antreten kann, hat die Leiterin oder den Leiter Ausbildung umgehend zu informieren. Die Information erfolgt über die Kanzlei. Wird Krankheit als Hinderungsgrund angeführt, so ist ein Arztzeugnis einzureichen. \*
 
-<sup>2</sup> Können keine wichtigen Gründe für die Verhinderung geltend gemacht werden, gilt die Bachelorprüfung als nicht bestanden.
+<sup>2</sup> Können keine wichtigen Gründe für die Verhinderung geltend gemacht werden, gilt die entsprechende Bachelorprüfung als nicht bestanden und es wird die Note 1 gesetzt. \*
 
 ###### § 47 Bestehen
 
-<sup>1</sup> Die Bachelorprüfung ist bestanden, wenn sämtliche Teilprüfungen der Bachelorprüfung bestanden wurden.
+<sup>1</sup> Eine Bachelorprüfung ist bestanden, wenn sie mindestens mit der Note 4 bewertet wird. \*
 
 ###### § 48 Wiederholung
 
 <sup>1</sup> Eine nicht bestandene Bachelorprüfung kann innerhalb eines Jahres am nächsten ordentlichen Prüfungstermin einmal wiederholt werden. Die Prüfungskommission kann die Wiederholung auf einzelne Elemente beschränken.
+
+<sup>1a</sup> Wird eine Bachelorprüfung mit der Note 3.5 nicht bestanden, kann die Wiederholung auf Antrag der Studentin oder des Studenten zu einem früheren Zeitpunkt erfolgen. Der Zeitpunkt wird durch die Leiterin oder den Leiter Ausbildung festgelegt. \*
 
 <sup>2</sup> Die Studentin oder der Student wird vom Studium ausgeschlossen, wenn sie oder er die Wiederholungsprüfung nicht besteht.
 
@@ -481,11 +532,11 @@ verfügt:
 
 <sup>1</sup> Das Diplom bestätigt das Bestehen des Bachelorstudiums in einem Studiengang der Pädagogischen Hochschule Zug und die damit verbundene Erteilung der Lehrbefähigung. Die Urkunde wird von der Pädagogischen Hochschule Zug ausgestellt und von der Präsidentin oder dem Präsidenten des Hochschulrates, der Rektorin oder dem Rektor sowie der Leiterin oder dem Leiter Ausbildung unterzeichnet.
 
-<sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach Art. 10 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe[^3]. \*
+<sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach Art. 10 Abs. 1 Bst. c des Reglements über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe[^4]. \*
 
 <sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
 
-- a) ein Diplomzeugnis, welches die Prüfungsbewertung der Bachelorprüfung, das Thema und die Bewertung der Bachelorarbeit enthält;
+- a) \* ein Diplomzeugnis, welches die Prüfungsbewertung der Bachelorprüfungen, das Thema und die Bewertung der Bachelorarbeit enthält;
 - b) ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt und mit Bezug auf die Lern- und Leistungsdokumentation eine Fremd- und Selbstevaluation im Hinblick auf die Ausbildungsziele enthält;
 - c) eine Bescheinigung über das absolvierte Profilstudium.
 
@@ -532,7 +583,7 @@ verfügt:
 
 <sup>1</sup> Studierende, die ihr Studium vor Inkrafttreten dieses Reglements an der Pädagogischen Hochschule Zentralschweiz Teilschule Zug aufgenommen haben, können das Studium an der Pädagogischen Hochschule Zug nach bisherigem Recht weiterführen und beenden.
 
-<sup>2</sup> Studierende, die das Grundstudium vor Inkrafttreten dieses Reglements aufgenommen haben und wegen Nicht-Bestehens der Eignungsabklärung dieses wiederholen müssen oder ihr Grundstudium erstrecken, beenden das Studium nach neuem Recht.
+<sup>2</sup> … \*
 
 ###### § 54 Inkrafttreten
 
@@ -547,15 +598,158 @@ GS 2013/026
 | 14.06.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013/026 |
 | 25.06.2014 | 15.11.2014 | § 13 Abs. 1, c) | geändert | GS 2014/060 |
 | 25.06.2014 | 15.11.2014 | § 49 Abs. 2 | geändert | GS 2014/060 |
+| 23.02.2015 | 17.10.2015 | § 5 Abs. 1, a) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 5 Abs. 1, b) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 9 | Titel geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 9 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 9 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 9 Abs. 3 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 10 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 10 Abs. 3 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 11 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 11 Abs. 1, a) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 11 Abs. 1, b) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 11 Abs. 1, c) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 11 Abs. 1, d) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 11 Abs. 1, e) | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 11 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 11 Abs. 3 | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 12 Abs. 1, ea) | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 12 Abs. 1, f) | aufgehoben | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 12 Abs. 1, g) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 13 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | Titel 4.2.1. | aufgehoben | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 19 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | Titel 4.2.1a | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 20 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 21 Abs. 2 | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 21 Abs. 4 | aufgehoben | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | Titel 4.2.2. | aufgehoben | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | Titel 4.2.3. | aufgehoben | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 24 Abs. 1, a) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | Titel 4.2.4. | aufgehoben | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 25 | Titel geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | Titel 4.2.2a | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 25a | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 25b | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 25c | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 25d | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 26 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 26 Abs. 1, b) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 26 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 28 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 30 Abs. 4 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 32 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 33 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 34 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 34 Abs. 2a | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 35 | Titel geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 35 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 35 Abs. 2 | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 36 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 37 Abs. 1, a) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 37 Abs. 2 | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 38 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 38 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 39 Abs. 1, c) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 39 Abs. 1, d) | aufgehoben | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 42 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 42 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | Titel 6.5. | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 43 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 44 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 44 Abs. 2 | aufgehoben | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 44 Abs. 3 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 44 Abs. 3, b) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 44 Abs. 3, c) | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 45 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 46 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 46 Abs. 2 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 47 Abs. 1 | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 48 Abs. 1a | eingefügt | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 49 Abs. 3, a) | geändert | GS 2015/053 |
+| 23.02.2015 | 17.10.2015 | § 53 Abs. 2 | aufgehoben | GS 2015/053 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.06.2013 | 01.08.2013 | Erstfassung | GS 2013/026 |
+| § 5 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 5 Abs. 1, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 9 | 23.02.2015 | 17.10.2015 | Titel geändert | GS 2015/053 |
+| § 9 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 9 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 9 Abs. 3 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 10 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 10 Abs. 3 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 11 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 11 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 11 Abs. 1, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 11 Abs. 1, c) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 11 Abs. 1, d) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 11 Abs. 1, e) | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 11 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 11 Abs. 3 | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 12 Abs. 1, ea) | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 12 Abs. 1, f) | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| § 12 Abs. 1, g) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
 | § 13 Abs. 1, c) | 25.06.2014 | 15.11.2014 | geändert | GS 2014/060 |
+| § 13 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| Titel 4.2.1. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| § 19 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| Titel 4.2.1a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 20 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 21 Abs. 2 | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 21 Abs. 4 | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| Titel 4.2.2. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| Titel 4.2.3. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| § 24 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| Titel 4.2.4. | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| § 25 | 23.02.2015 | 17.10.2015 | Titel geändert | GS 2015/053 |
+| Titel 4.2.2a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 25a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 25b | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 25c | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 25d | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 26 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 26 Abs. 1, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 26 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 28 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 30 Abs. 4 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 32 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 33 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 34 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 34 Abs. 2a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 35 | 23.02.2015 | 17.10.2015 | Titel geändert | GS 2015/053 |
+| § 35 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 35 Abs. 2 | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 36 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 37 Abs. 1, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 37 Abs. 2 | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 38 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 38 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 39 Abs. 1, c) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 39 Abs. 1, d) | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| § 42 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 42 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| Titel 6.5. | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 43 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 44 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 44 Abs. 2 | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
+| § 44 Abs. 3 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 44 Abs. 3, b) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 44 Abs. 3, c) | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
+| § 45 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 46 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 46 Abs. 2 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 47 Abs. 1 | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 48 Abs. 1a | 23.02.2015 | 17.10.2015 | eingefügt | GS 2015/053 |
 | § 49 Abs. 2 | 25.06.2014 | 15.11.2014 | geändert | GS 2014/060 |
+| § 49 Abs. 3, a) | 23.02.2015 | 17.10.2015 | geändert | GS 2015/053 |
+| § 53 Abs. 2 | 23.02.2015 | 17.10.2015 | aufgehoben | GS 2015/053 |
 
 [^1]: BGS 414.41
 [^2]: Rechtssammlung EDK 4.2.1.3.
-[^3]: BGS 411.214
+[^3]: Rechtssammlung EDK 4.2.2.3. Art. 5 Abs. 2 Bst. c
+[^4]: BGS 411.214
