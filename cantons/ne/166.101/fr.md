@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.101"
 title: "Règlement d'exécution de la loi sur le notariat"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61500/fr"
+version: "2015-10-19"
+source: "https://www.lexfind.ch/tolv/61501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11624"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 d'exécution de la loi sur le notariat (RELN)1)
 
 Etat au
-er
-1 août 2013
+19 octobre 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le notariat (LN), du 26 août 19962);
@@ -243,8 +242,8 @@ Leur rémunération fait l'objet d'un arrêté spécial.
 b) au registre
 foncier
 
-Art. 12 Le stage au service ou dans un office du registre foncier s'effectue en
-principe durant les trois derniers mois du stage.
+Art. 1211) Le stage au registre foncier s'effectue en principe durant les trois
+derniers mois du stage.
 
 Organisation des
 examens
@@ -256,22 +255,25 @@ deux fois par an, au printemps et en automne.
 
 Elle peut au besoin se réunir plus souvent.
 
-b) délai pour se
-présenter
-
-Art. 14 1Le candidat doit se présenter à l'examen dans l'année qui suit la fin
-de son stage.
 9)
-10)
 
 er
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.510
+11)
+Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet au 19 octobre 2015
+(approbation par la Confédération en date du 30 décembre 2015)
+10)
 
 3
 
 166.101
+b) délai pour se
+présenter
+
+Art. 14 1Le candidat doit se présenter à l'examen dans l'année qui suit la fin
+de son stage.
 2
 
 S'il ne se présente pas dans ce délai, il n'est plus admis à l'examen.
@@ -428,7 +430,7 @@ volonté et de sauvegarder équitablement les intérêts en cause;
 de ne jamais prêter mon ministère à aucun acte contraire à l'ordre public ou
 aux bonnes moeurs, et de ne compromettre d'aucune manière la dignité et la
 réputation du notariat.
-Art. 2411)
+Art. 2412)
 Sceau officiel
 
 Art. 25 1Le sceau officiel porte l'écusson cantonal, le nom du notaire, le ou
@@ -437,7 +439,7 @@ les prénoms dont il signe, ainsi que sa qualité et sa résidence.
 
 Le sceau remis par la chancellerie a seul qualité de sceau officiel.
 
-Signature notariale Art. 2612)
+Signature notariale Art. 2613)
 
 1
 
@@ -462,7 +464,7 @@ conditionnels;
 – le papier pour minute;
 – le papier pour expédition.
 
-Répertoire général Art. 2813)
+Répertoire général Art. 2814)
 
 1
 
@@ -482,17 +484,17 @@ Les actes mentionnés à l'article 78, alinéa 1, lettres b et d, de la loi sont
 mentionnés dans le répertoire général sans indication d'un numéro de
 minutaire ou de minute.
 
-11)
+12)
 
 er
 
 Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 er
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-13)
+14)
 er
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-12)
+13)
 
 6
 
@@ -523,7 +525,7 @@ Mesures
 conservatoires
 a) papier
 
-Art. 3014) 1La minute de l'acte doit être établie sur le papier fourni à cet effet,
+Art. 3015) 1La minute de l'acte doit être établie sur le papier fourni à cet effet,
 sauf pour les actes mentionnés à l'article 78, alinéa 1, de la loi qui en sont
 exceptés.
 2
@@ -576,12 +578,12 @@ Forme des
 minutes
 a) contenu
 
-Art. 3515) 1Les minutes et copies d'actes conservées dans les minutaires
+Art. 3516) 1Les minutes et copies d'actes conservées dans les minutaires
 portent en marge:
 a) le numéro du minutaire;
 b) le numéro d'ordre de la minute ou de la copie dans le minutaire;
-14)
 15)
+16)
 
 er
 
@@ -706,7 +708,7 @@ l'excès.
 
 Rectifications
 
-Art. 4616) 1Le notaire peut rectifier en tout temps, sous sa propre
+Art. 4617) 1Le notaire peut rectifier en tout temps, sous sa propre
 responsabilité, les inexactitudes qui résultent d'une inadvertance ou d'une
 erreur manifeste, de même que les erreurs d'écriture ou de calcul.
 2
@@ -738,7 +740,7 @@ des impôts
 immobiliers et de
 succession
 
-Art. 4817) 1Le notaire relate dans les dix jours à l’office des impôts immobiliers
+Art. 4818) 1Le notaire relate dans les dix jours à l’office des impôts immobiliers
 et de succession:
 a) tout acte authentique pouvant donner lieu à la perception de droits de
 mutation sur les transferts immobiliers ou de droits sur les donations entre
@@ -756,8 +758,8 @@ où l'inscription peut être requise;
 
 Le notaire envoie à l'office compétent une copie des actes qui donnent lieu à
 une relation.
-16)
 17)
+18)
 
 er
 
@@ -772,13 +774,13 @@ Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 201
 
 La relation a lieu même si l'opération est exonérée des droits ou de l'impôt.
 
-Art. 4918)
+Art. 4919)
 Attestation relative
 à l’hypothèque
 légale (art. 247
 LCdir)
 
-Art. 49a19) Le notaire adresse, dans les dix jours dès celui où l'inscription de
+Art. 49a20) Le notaire adresse, dans les dix jours dès celui où l'inscription de
 l'acte peut être requise, l’attestation relative à l’hypothèque légale à l’Office des
 impôts immobiliers et de succession.
 
@@ -847,8 +849,8 @@ Actes concernés
 
 Art. 56 La forme simplifiée est autorisée pour les actes suivants, s'ils sont
 basés sur un plan de division:
-18)
 19)
+20)
 
 10
 
@@ -940,7 +942,7 @@ l'Etat.
 
 Délai de dépôt
 
-Art. 6420) 1Lorsqu'un notaire est atteint par la limite d'âge, quitte le canton,
+Art. 6421) 1Lorsqu'un notaire est atteint par la limite d'âge, quitte le canton,
 renonce à la pratique du notariat ou revêt une fonction incompatible avec celleci, il dépose son sceau à la chancellerie.
 2
 
@@ -954,7 +956,7 @@ Mesures
 conservatoires
 a) principes
 
-Art. 6521) 1En cas de décès, d'interdiction, de faillite, de sursis concordataire,
+Art. 6522) 1En cas de décès, d'interdiction, de faillite, de sursis concordataire,
 de délivrance d'un acte de défaut de biens définitif, de retrait de brevet ou de
 suspension, le Tribunal civil met sous scellés les minutes, registres et pièces
 de l'étude et prend le sceau sous sa garde.
@@ -990,24 +992,24 @@ Art. 68 La minute des actes à cause de mort est conservée dans le minutaire.
 
 Répertoire
 
-Art. 6922) 1Le notaire tient un répertoire alphabétique avec renvoi aux minutes
+Art. 6923) 1Le notaire tient un répertoire alphabétique avec renvoi aux minutes
 et aux minutaires concernés de tous les actes à cause de mort et actes
 similaires, au sens de la loi sur le traitement des actes à cause de mort et
-actes similaires (LACDM), du 2 novembre 201023), qu'il reçoit en la forme
+actes similaires (LACDM), du 2 novembre 201024), qu'il reçoit en la forme
 authentique.
-20)
+21)
 
 er
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-22)
 er
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 23)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+24)
 RSN 214.10
-21)
+22)
 
 12
 
@@ -1015,7 +1017,7 @@ RSN 214.10
 2Ce répertoire contient le nom, le prénom, la date de naissance et le domicile
 
 du testateur ou des parties à l'acte.
-Art. 70 à 7224)
+Art. 70 à 7225)
 
 CHAPITRE 5
 Dispositions transitoires et finales
@@ -1041,8 +1043,8 @@ l'entrée en vigueur du nouveau droit.
 
 Ce délai peut être exceptionnellement prolongé par le département en cas de
 force majeure.
-Art. 7525)
-Abrogation du droit Art. 76 Le règlement d'exécution de la loi sur le notariat, du 29 mai 197326),
+Art. 7526)
+Abrogation du droit Art. 76 Le règlement d'exécution de la loi sur le notariat, du 29 mai 197327),
 antérieur
 est abrogé.
 Entrée en vigueur
@@ -1058,16 +1060,16 @@ Le présent règlement entre en vigueur le 1er janvier 1998.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-24)
+25)
 
 er
 
 Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 er
 Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-26)
+27)
 RLN V 384
-25)
+26)
 
 13
 
