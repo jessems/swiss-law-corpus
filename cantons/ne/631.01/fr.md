@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.01"
 title: "Règlement général d'application de la loi sur les contributions directes"
 lang: "fr"
-version: "2013-11-27"
-source: "https://www.lexfind.ch/tolv/54403/fr"
+version: "2015-10-19"
+source: "https://www.lexfind.ch/tolv/54405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10225"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement général d'application
 de la loi sur les contributions directes (RELCdir)
 
 Etat au
-27 novembre 2013
+19 octobre 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -373,22 +373,19 @@ selon le temps consacré et d’après le tarif horaire prévu à l’article 41
 L'autorité saisie de la demande peut exiger une avance de frais.
 
 Etat immobilier
-a) obligation des
-conservateurs
-du registre
-foncier
+Art. 2212) Le conservateur du registre foncier est tenu de communiquer sans
+a) obligation du
+délai au service des contributions:
+conservateur du
+registre foncier a) toutes les mutations cadastrales opérées par eux après un acte juridique
 
-Art. 22 Les conservateurs du registre foncier sont tenus de communiquer
-sans délai au service des contributions:
-a) toutes les mutations cadastrales opérées par eux après un acte juridique
 quelconque, avec indication du prix ou de la valeur mentionnée dans l'acte;
 b) tous les changements apportés à la désignation cadastrale d'un immeuble
 après une modification survenue dans les plans cadastraux.
-
 b) consultation du
 fichier; frais
 
-Art. 2312) 1La délivrance d'un extrait de l'état immobilier est soumise à un
+Art. 2313) 1La délivrance d'un extrait de l'état immobilier est soumise à un
 émolument de 20 francs.
 
 7)
@@ -406,8 +403,8 @@ RSN 631.022
 11)
 Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
 12)
-Teneur selon R du 9 février 2005 (FO 2005 N° 13) et A du 20 décembre 2006 (FO 2006 N°
-98)
+Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet rétroactif au 19 octobre 2015
+(approbation par la Confédération en date du 30 décembre 2015)
 8)
 
 5
@@ -455,7 +452,7 @@ nécessité sur le plan professionnel.
 Frais de
 déplacement
 
-Art. 2713) 1Au titre des frais nécessaires de déplacement entre le domicile et
+Art. 2714) 1Au titre des frais nécessaires de déplacement entre le domicile et
 le lieu de travail, le contribuable qui utilise les transports publics peut déduire
 ses dépenses effectives.
 2
@@ -484,9 +481,12 @@ Fr. 0,40 par kilomètre parcouru
 
 13)
 
-6
-
+Teneur selon R du 9 février 2005 (FO 2005 N° 13) et A du 20 décembre 2006 (FO 2006 N°
+98)
+14)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+
+6
 
 631.01
 – Autos ..............................
@@ -504,7 +504,7 @@ Surplus de
 dépenses pour
 repas
 
-Art. 2814) 1Le surplus de dépenses pour repas est accordé forfaitairement (la
+Art. 2815) 1Le surplus de dépenses pour repas est accordé forfaitairement (la
 justification de frais plus élevés étant exclue) lorsque:
 a) le contribuable ne peut prendre un repas principal à la maison parce son
 domicile et son lieu de travail sont très éloignés l'un de l'autre ou parce que
@@ -549,7 +549,7 @@ Par an .........................................................................
 Autres frais
 personnels
 
-Art. 2915) 1Sont réputés autres frais professionnels pouvant faire l'objet d'une
+Art. 2916) 1Sont réputés autres frais professionnels pouvant faire l'objet d'une
 déduction forfaitaire, les dépenses indispensables à l'exercice de la profession,
 soit l'outillage professionnel (y compris le matériel informatique et les logiciels),
 les ouvrages professionnels, l'utilisation d'une chambre de travail privée, les
@@ -560,8 +560,8 @@ vêtements, l'exécution de travaux pénibles, etc.
 La déduction forfaitaire doit être réduite de manière appropriée si l'activité
 n'est exercée que pendant une partie de l'année ou à temps partiel.
 
-14)
 15)
+16)
 
 Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
@@ -587,7 +587,7 @@ contribuable. Ne sont pas déductibles les frais de formation proprement dits.
 Séjour hors du
 domicile
 
-Art. 3116) 1Le contribuable qui, pendant les jours de travail, séjourne dans un
+Art. 3117) 1Le contribuable qui, pendant les jours de travail, séjourne dans un
 autre canton où il travaille et qui doit par conséquent y passer la nuit, mais qui,
 les jours fériés, regagne régulièrement son domicile fiscal, peut déduire
 forfaitairement le surplus de dépenses résultant de son séjour hors du lieu de
@@ -623,7 +623,7 @@ Au titre de frais nécessaires de déplacement, le contribuable peut déduire le
 dépenses résultant du retour régulier au domicile fiscal ainsi que les frais
 nécessités au lieu de séjour par le déplacement entre le logement et le lieu de
 travail, conformément à l'article 27.
-Activité accessoire Art. 3217) 1Une déduction forfaitaire est autorisée pour les frais du
+Activité accessoire Art. 3218) 1Une déduction forfaitaire est autorisée pour les frais du
 occasionnelle
 contribuable qui exerce occasionnellement une activité lucrative accessoire.
 2
@@ -641,8 +641,8 @@ CHAPITRE 8
 Remploi
 Art. 33 1Le remplacement en franchise d'impôt d'un actif immobilisé
 nécessaire à l'exploitation, de l'habitation principale du contribuable ou d'un
-16)
 17)
+18)
 
 8
 
@@ -798,12 +798,12 @@ séjour.
 
 CHAPITRE 10
 Consultation des registres d'impôt et du Système intégré des
-personnes physiques (SIPP)18)
+personnes physiques (SIPP)19)
 1. Consultation
 des registres
 d’impôt
 
-Art. 3619) 1Les bases de taxation (revenu, fortune, bénéfice, capital)
+Art. 3620) 1Les bases de taxation (revenu, fortune, bénéfice, capital)
 contenues dans les registres d'impôt peuvent être consultées gratuitement:
 a) dans les offices de perception de l'Etat pendant les jours et les heures
 d'ouverture, entre 10 et 12 heures;
@@ -823,7 +823,7 @@ la base de
 données SIPP
 a) compétences
 
-Art. 36a20) 1Le Département des finances et de la santé (ci-après: le
+Art. 36a21) 1Le Département des finances et de la santé (ci-après: le
 département) est compétent pour établir à quelles conditions la consultation
 par informatique de données fiscales peut être autorisée, au sens de l’article
 176, alinéa 5, LCdir.
@@ -837,7 +837,7 @@ intégré des personnes physiques).
 Il est l’autorité d’exécution du département pour octroyer, modifier ou
 supprimer les droits de consultation par informatique du SIPP, selon les
 principes de la LCdir et de la loi sur la protection des données, du 30
-septembre 200821) (ci-après: la LCPD).
+septembre 200822) (ci-après: la LCPD).
 4
 
 Le service informatique de l'entité neuchâteloise est le gestionnaire du SIPP; il
@@ -845,28 +845,28 @@ assume notamment la gestion technique des droits de consultation par
 informatique.
 b) conditions
 
-Art. 36b22) La consultation par informatique du SIPP est accordée aux
+Art. 36b23) La consultation par informatique du SIPP est accordée aux
 autorités cantonales et communales définies à l’article 2, alinéa 2, LCPD, si:
 a) il existe une base légale autorisant cet accès ou si cet accès est nécessaire
 à l'accomplissement des tâches qui incombent à ces autorités en vertu de la
 loi et
 b) la fréquence de l’utilisation des données fiscales le justifie.
 
-18)
+19)
 
 Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
 Teneur selon A du 19 novembre 2008 (FO 2008 N° 53)
-20)
+21)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
 er
 31), avec effet au 1 août 2013.
-21)
-RSN 150.30
 22)
+RSN 150.30
+23)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-19)
+20)
 
 10
 
@@ -874,7 +874,7 @@ Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 c) niveaux de
 consultation
 
-Art. 36c23) 1L’étendue de la consultation par informatique est déterminée en
+Art. 36c24) 1L’étendue de la consultation par informatique est déterminée en
 fonction des besoins de l’autorité requérante.
 2
 
@@ -888,7 +888,7 @@ dans les rubriques et sous-rubriques.
 d) demande de
 consultation
 
-Art. 36d24) 1L’autorité requérante, par son responsable, adresse au service
+Art. 36d25) 1L’autorité requérante, par son responsable, adresse au service
 des contributions une demande de consultation par informatique.
 2
 
@@ -901,14 +901,14 @@ la consultation par informatique.
 e) contrat
 d’utilisateurs
 
-Art. 36e25) Si la consultation du SIPP par informatique est accordée, l’autorité
+Art. 36e26) Si la consultation du SIPP par informatique est accordée, l’autorité
 utilisatrice signe un contrat d'utilisation avec le service des contributions,
 rappelant leurs obligations respectives.
 
 f) obligations des
 utilisateurs
 
-Art. 36f26) 1L’autorité utilisatrice du SIPP, par son responsable, est soumise
+Art. 36f27) 1L’autorité utilisatrice du SIPP, par son responsable, est soumise
 aux obligations suivantes:
 a) traiter les données du SIPP dans le respect du secret fiscal;
 b) ne les utiliser que dans le but pour lequel leur consultation a été accordée;
@@ -928,15 +928,15 @@ g) faire respecter les règles et chartes édictées par le service du traitemen
 l’information, notamment en matière d’utilisation des ressources
 informatiques et de sécurité;
 
-23)
+24)
 
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-25)
-Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 26)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-24)
+27)
+Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
+25)
 
 11
 
@@ -952,7 +952,7 @@ g) suppression
 des droits de
 consultation
 
-Art. 36g27) Lorsque l'autorité utilisatrice ne respecte pas les obligations qui lui
+Art. 36g28) Lorsque l'autorité utilisatrice ne respecte pas les obligations qui lui
 incombent, ou que les conditions de consultation au sens de l’article 36b ne
 sont plus remplies, le service des contributions peut supprimer ses droits de
 consultation par informatique jusqu’à rétablissement d’une situation conforme
@@ -961,7 +961,7 @@ consultation par informatique jusqu’à rétablissement d’une situation confo
 h) historique des
 transactions
 
-Art. 36h28) 1Le service informatique de l'entité neuchâteloise tient, à l’attention
+Art. 36h29) 1Le service informatique de l'entité neuchâteloise tient, à l’attention
 du service des contributions, un historique des transactions des utilisateurs du
 SIPP (procès-verbaux de journalisation).
 2
@@ -979,7 +979,7 @@ CHAPITRE 11
 Frais divers de chancellerie
 Rappel
 
-Art. 3729) Le rappel adressé au contribuable pour qu'il remplisse ses
+Art. 3730) Le rappel adressé au contribuable pour qu'il remplisse ses
 obligations de procédure est soumis à un émolument de 40 francs.
 
 Prolongation de
@@ -989,7 +989,7 @@ d'impôt
 a) demande
 individuelle
 
-Art. 3830) 1L'octroi d'une prolongation de délai pour le dépôt de la déclaration
+Art. 3831) 1L'octroi d'une prolongation de délai pour le dépôt de la déclaration
 d'impôt est soumis aux émoluments suivants:
 a) pour une prolongation de délai entre le 30 avril et le 30 juin ...... 20 francs
 b) pour une prolongation de délai au-delà du 30 juin ..................... 30 francs
@@ -1000,7 +1000,7 @@ l'émolument.
 b) demande
 collective
 
-Art. 38a31) 1L'octroi de prolongations de délai pour le dépôt de déclarations
+Art. 38a32) 1L'octroi de prolongations de délai pour le dépôt de déclarations
 d'impôt requises par un mandataire est soumis aux conditions et émoluments
 suivants:
 a) pour une première prolongation
@@ -1008,22 +1008,22 @@ a) pour une première prolongation
 de délai au 30 juin ..............................................
 maximum 300 francs
 
-27)
+28)
 
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
 Introduit par A du 19 novembre 2008 (FO 2008 N° 53)
-29)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 30)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+31)
 Teneur selon A du 13 février 2002 (FO 2002 N° 14) et A du 5 mars 2003 (FO 2003 N° 20)
 er
 avec effet rétroactif au 1 janvier 2003
-31)
+32)
 Introduit selon A du 13 février 2002 (FO 2002 N° 14), modifié par A du 5 mars 2003 (FO
 er
 2003 N° 20) avec effet rétroactif au 1 janvier 2003 et A du 21 décembre 2005 (FO 2005 N°
 100)
-28)
+29)
 
 12
 
@@ -1077,7 +1077,7 @@ physiques, font en outre l'objet d'un rappel adressé au contribuable,
 conformément à l'article 37 du présent règlement.
 Documents
 
-Art. 3932) La délivrance d’une attestation, d’un extrait, d’une photocopie,
+Art. 3933) La délivrance d’une attestation, d’un extrait, d’une photocopie,
 effectuée à la demande du contribuable ou d’un tiers, est soumise aux
 émoluments suivants:
 a) par attestation ou extrait: 20 francs;
@@ -1091,13 +1091,13 @@ contribuable ou à un tiers autorisé est soumise à un émolument de 10 francs.
 
 Recherches
 
-Art. 4133) Les études, analyses de problèmes fiscaux et recherches hors
+Art. 4134) Les études, analyses de problèmes fiscaux et recherches hors
 procédure, faites à la demande de tiers, occasionnant plus d’une demi-heure
 de travail sont soumises à un émolument calculé d’après le temps nécessaire
 au fonctionnaire et d’après la classe de traitement à laquelle il appartient:
 
-32)
 33)
+34)
 
 Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
 Teneur selon A du 20 décembre 2006 (FO 2006 N° 98)
@@ -1111,7 +1111,7 @@ b) Classes de traitement 6 à 9 ................................................
 120 francs/heure
 c) Classes de traitement 10 à 16 ........................................................
 180 francs/heure
-Hypothèque légale Art. 41a34) La consignation selon l’article 247, al. 2, LCdir nécessitant
+Hypothèque légale Art. 41a35) La consignation selon l’article 247, al. 2, LCdir nécessitant
 et consignation
 l’assentiment de l’autorité fiscale est soumise à un émolument de 100 francs.
 
@@ -1130,7 +1130,7 @@ b) pour autoriser la consultation de données fiscales par informatique.
 Autorités
 subordonnées
 
-Art. 4335) Le service des contributions est chargé des procédures de taxation
+Art. 4336) Le service des contributions est chargé des procédures de taxation
 et de perception des impôts; il comprend les entités mentionnées dans le
 règlement d'organisation du département.
 
@@ -1176,8 +1176,8 @@ soumis pour la période fiscale 2000 à une taxation ordinaire complémentaire,
 le taux minimum frappant les revenus extraordinaires au sens de l'article 281,
 alinéa 3, LCdir est le taux déterminant pour l'imposition des revenus soumis à
 l'impôt à la source 2000.
-34)
 35)
+36)
 
 14
 
@@ -1195,9 +1195,9 @@ Abrogations
 
 Art. 48 Sont abrogés:
 a) le règlement d'exécution de la loi sur les contributions directes, du 30
-novembre 196536);
+novembre 196537);
 b) l'arrêté concernant le réinvestissement en matière d'impôt sur les gains
-immobiliers, du 4 février 196437).
+immobiliers, du 4 février 196438).
 
 Entrée en vigueur
 et exécution
@@ -1214,8 +1214,8 @@ Le département est chargé de veiller à l'exécution du présent règlement qu
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-36)
 37)
+38)
 
 RLN III 612
 RLN III 398
@@ -1276,7 +1276,7 @@ d) taux de déduction ..........................................................
 e) nouvelle estimation cadastrale ............................................................
 Révision intermédiaire ..............................................................................
 Etat immobilier
-a) obligation des conservateurs du registre foncier ..................................
+a) obligation du conservateur du registre foncier .....................................
 b) consultation du fichier, frais .................................................................
 
 12
