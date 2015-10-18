@@ -4,27 +4,27 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut vom 31. Oktober 1951 der Haager Konferenz für internationales Privatrecht"
 lang: "de"
-version: "2014-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20140204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20140204-de-pdf-a.pdf"
+version: "2015-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20151019/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20151019-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.201
 
 Statut
 der Haager Konferenz für internationales Privatrecht
-Abgeschlossen in Den Haag am 31. Oktober 19512
-Von der Bundesversammlung genehmigt am 5. März 19573
+Abgeschlossen in Den Haag am 31. Oktober 19511
+Von der Bundesversammlung genehmigt am 5. März 19572
 Schweizerische Annahmeurkunde hinterlegt am 6. Mai 1957
 In Kraft getreten für die Schweiz am 6. Mai 1957
-Bereinigt in Den Haag durch die Zwanzigste Tagung der Haager Konferenz am 30. Juni 20054
+Bereinigt in Den Haag durch die Zwanzigste Tagung der Haager Konferenz am 30. Juni 20053
 Gemäss Art. 12 von den Vertragstaaten angenommen am 30. September 2006
 Schweizerische Annahmeurkunde hinterlegt am 29. März 2006
 In Kraft getreten am 1. Januar 2007
 
-(Stand am 4. Februar 2014)
+(Stand am 19. Oktober 2015)
 
 Die Regierungen der nachstehend genannten Staaten:
 Bundesrepublik Deutschland, Österreich, Belgien, Dänemark, Spanien, Finnland,
@@ -36,6 +36,7 @@ von dem Wunsch geleitet, diesen Charakter zu betonen,
 in der Einschätzung, dass es sich zu diesem Zweck empfiehlt, der Konferenz eine
 Satzung zu geben,
 haben die folgenden Bestimmungen vereinbart:
+
 Art. 1
 Die Haager Konferenz hat die Aufgabe, an der fortschreitenden Vereinheitlichung
 der Regeln des Internationalen Privatrechts zu arbeiten.
@@ -46,22 +47,20 @@ und diese Satzung annehmen.
 2. Mitglieder können alle anderen Staaten werden, deren Teilnahme für die Arbeiten
 der Konferenz von juristischem Interesse ist. Über die Zulassung neuer Mitgliedstaaten entscheiden die Regierungen der teilnehmenden Staaten auf Vorschlag einer oder
 mehrerer von ihnen mit der Mehrheit der abgegebenen Stimmen innerhalb von sechs
+
 AS 1957 477; BBl 1956 II 285
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 Das in der AS angegebene Datum des 1. März 1954 ist nicht richtig.
-3
+2
 Art. 2 Abs. 1 des BB vom 5. März 1957 (AS 1957 465).
-4
+3
 AS 2007 425
 
 1
 
 0.201
 
-Organisationen
+Internationale Organisationen des Privatrechts
 
 Monaten nach dem Tag, an dem die Regierungen mit dem Vorschlag befasst worden
 sind.
@@ -96,7 +95,7 @@ der Anzahl von Stimmen ausüben, die der Anzahl der Mitgliedstaaten entspricht, 
 
 2
 
-Statut der Haager Konferenz für internationales Privatrecht
+Haager Konferenz für internationales Privatrecht. Statut
 
 0.201
 
@@ -136,7 +135,7 @@ Kenntnisse und praktische Erfahrung verfügen. Bei ihrer Ernennung sind auch ein
 
 0.201
 
-Organisationen
+Internationale Organisationen des Privatrechts
 
 ausgewogene geographische Vertretung und juristisches Fachwissen zu berücksichtigen.
 3. Die Zahl der Sekretäre kann nach Konsultation des Rates und in Übereinstimmung mit Artikel 10 erhöht werden.
@@ -174,7 +173,7 @@ und der Sonderausschüsse von den vertretenen Mitgliedern getragen.
 
 4
 
-Statut der Haager Konferenz für internationales Privatrecht
+Haager Konferenz für internationales Privatrecht. Statut
 
 0.201
 
@@ -192,7 +191,7 @@ entstehenden Kosten werden von der Regierung der Niederlande getragen.
 jeweiligen Mitgliedern getragen.
 Art. 12
 Die Gebräuche der Konferenz gelten weiter, soweit sie dieser Satzung oder den
-Geschäftsordnungen5 nicht zuwiderlaufen.
+Geschäftsordnungen4 nicht zuwiderlaufen.
 Art. 13
 1. Änderungen dieser Satzung müssen durch Konsens der bei einer Sitzung über
 Allgemeine Angelegenheiten und die Politik der Konferenz anwesenden Mitgliedstaaten angenommen werden.
@@ -206,7 +205,7 @@ Um die Durchführung dieser Satzung sicherzustellen, wird sie durch Geschäftsor
 oder dem Rat für Allgemeine Angelegenheiten und die Politik der Konferenz zur
 Genehmigung vorgelegt.
 
-5
+4
 
 In der AS nicht veröffentlicht.
 
@@ -214,7 +213,7 @@ In der AS nicht veröffentlicht.
 
 0.201
 
-Organisationen
+Internationale Organisationen des Privatrechts
 
 Art. 15
 1. Diese Satzung wird den Regierungen der Staaten, die an einer oder mehreren
@@ -237,20 +236,20 @@ Der französische und der englische Wortlaut dieser Satzung in der am 1. Januar
 
 6
 
-Statut der Haager Konferenz für internationales Privatrecht
+Haager Konferenz für internationales Privatrecht. Statut
 
 0.201
 
-Schweiz – innerstaatliches Organ6
+Schweiz – innerstaatliches Organ5
 Bundesamt für Justiz (BJ)
 Bundesrain 20
 3003 Bern
 Schweiz
-Tel.: +41 (31) 323 8864
-fax: +41 (31) 322 7864
+Tel.: +41 (58) 463 8864
+fax: +41 (58) 462 7864
 e-mail: ipr@bj.admin.ch
 
-6
+5
 
 AS 2014 479
 
@@ -258,9 +257,9 @@ AS 2014 479
 
 0.201
 
-Organisationen
+Internationale Organisationen des Privatrechts
 
-Geltungsbereich am 4. Februar 20147
+Geltungsbereich am 19. Oktober 20156
 Vertragsstaaten
 
 Ratifikation
@@ -271,7 +270,10 @@ Inkrafttreten
 
 Ägypten
 Albanien
+Andorra
 Argentinien
+Armenien
+Aserbaidschan
 Australien
 Belarus
 Belgien
@@ -303,14 +305,19 @@ Kanada
 Korea (Süd-)
 Kroatien
 Lettland
-Litauen
 
 24. April
 1961
 4. Juni
 2002
+11. Juni
+2015
 28. April
 1972
+28. April
+2015
+29. Juli
+2014
 1. November 1973
 12. Juli
 2001
@@ -366,15 +373,19 @@ Litauen
 1995 N
 11. August
 1992
-23. Oktober
-2001
 
 24. April
 1961
 4. Juni
 2002
+11. Juni
+2015
 28. April
 1972
+28. April
+2015
+29. Juli
+2014
 1. November 1973
 12. Juli
 2001
@@ -430,21 +441,19 @@ Litauen
 1995
 11. August
 1992
-23. Oktober
-2001
 
-7
+6
 
 8
 
 AS 1972 1624, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154,
-2003 4083, 2006 3257, 2009 2649, 2011 3293 und 2014 479.
+2003 4083, 2006 3257, 2009 2649, 2011 3293, 2014 479 und 2015 4283.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 0.201
 
-Statut der Haager Konferenz für internationales Privatrecht
+Haager Konferenz für internationales Privatrecht. Statut
 
 Vertragsstaaten
 
@@ -454,6 +463,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Litauen
 Luxemburg
 Malaysia
 Malta
@@ -484,6 +494,7 @@ Sambia
 Schweden
 Schweiz
 Serbien
+Singapur
 Slowakei
 Slowenien
 Spanien
@@ -491,11 +502,14 @@ Sri Lanka
 Südafrika
 Suriname
 Tschechische Republik
+Tunesien
 Türkei
 Ukraine
 Ungarn
 Uruguay
 
+23. Oktober
+2001
 12. März
 1956
 2. Oktober
@@ -518,6 +532,8 @@ Uruguay
 25. September 1954
 25. September 1954
 
+23. Oktober
+2001
 12. März
 1956
 2. Oktober
@@ -569,6 +585,8 @@ Uruguay
 1957
 1. Juni
 2001 N
+9. April
+2014
 1. Juni
 1993 N
 15. November 1992 N
@@ -580,6 +598,7 @@ Uruguay
 1977
 1. April
 1993 N
+4. November 2014
 26. August
 1955
 3. Dezember 2003
@@ -619,6 +638,8 @@ Uruguay
 1957
 26. April
 2001
+9. April
+2014
 26. April
 1993
 18. Juni
@@ -632,6 +653,7 @@ Uruguay
 1977
 28. Januar
 1993
+4. November 2014
 26. August
 1955
 3. Dezember 2003
@@ -639,12 +661,11 @@ Uruguay
 1987
 27. Juli
 1983
-
 9
 
 0.201
 
-Organisationen
+Internationale Organisationen des Privatrechts
 
 Vertragsstaaten
 
@@ -663,12 +684,6 @@ Zypern
 3. Januar
 10. April
 8. Oktober
-
-*
-
-a
-
-10
 
 Inkrafttreten
 
@@ -690,8 +705,13 @@ Inkrafttreten
 2013
 1984
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Haager Konferenz:
 www.hcch.net/index_fr.php?act=conventions.listing eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a
+
+10
+
 Das Statut gilt nicht für Tokelau.

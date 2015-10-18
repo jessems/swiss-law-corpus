@@ -4,28 +4,28 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statuto del 31 ottobre 1951 della Conferenza dell'Aia di diritto internazionale privato"
 lang: "it"
-version: "2014-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20140204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20140204-it-pdf-a.pdf"
+version: "2015-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20151019/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20151019-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione 1
+Traduzione
 
 0.201
 
 Statuto
 della Conferenza dell’Aia
 di Diritto Internazionale Privato
-Conchiuso all’Aia il 31 ottobre 19512
-Approvato dall’Assemblea federale il 5 marzo 19573
+Conchiuso all’Aia il 31 ottobre 19511
+Approvato dall’Assemblea federale il 5 marzo 19572
 Istrumento d’approvazione depositato dalla Svizzera il 6 maggio 1957
 Entrato in vigore per la Svizzera il 6 maggio 1957
-Emendato della Ventesima sessione della Conferenza all’Aia il 30 giugno 20054
+Emendato della Ventesima sessione della Conferenza all’Aia il 30 giugno 20053
 Approvato dagli Stati membri secondo l’articolo 12 il 30 settembre 2006
 Strumenti depositati dalla Svizzera il 29 marzo 2006
 Entrato in vigore 1° gennaio 2007
 
-(Stato 4 febbraio 2014)
+(Stato 19 ottobre 2015)
 
 I Governi dei Paesi di seguito specificati:
 Repubblica federale di Germania, Austria, Belgio, Danimarca, Spagna, Finlandia,
@@ -35,6 +35,7 @@ considerando il carattere permanente della Conferenza dell’Aia di Diritto Inte
 animati dal desiderio di accentuare questo carattere,
 avendo, a tale scopo, ritenuto opportuno di dotare la Conferenza di uno Statuto,
 hanno convenuto le seguenti disposizioni:
+
 Art. 1
 La Conferenza dell’Aia ha lo scopo di lavorare all’unificazione progressiva delle
 norme di diritto internazionale privato.
@@ -44,20 +45,17 @@ che hanno già partecipato a una o più Sessioni della Conferenza e accettano il
 
 RU 1957 495; FF 1956 II 285 ediz. ted. 289 ediz. franc.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
 Nella RU: erroneamente, 1° mar. 1954.
-3
+2
 Art. 2 cpv. 1 del DF del 5 mar. 1957 (RU 1957 483).
-4
+3
 RU 2007 425
 
 1
 
 0.201
 
-Organizzazioni
+Organizzazioni internazionali di diritto privato
 
 2. Possono diventare Membri tutti gli altri Stati la cui partecipazione presenta un
 interesse di natura giuridica per i lavori della Conferenza. L’ammissione di nuovi
@@ -137,7 +135,7 @@ Consiglio e nel rispetto dell’articolo 10.
 
 0.201
 
-Organizzazioni
+Organizzazioni internazionali di diritto privato
 
 Art. 6
 Sotto la direzione del Consiglio, l’Ufficio Permanente è incaricato:
@@ -191,7 +189,7 @@ del Governo dei Paesi Bassi.
 rispettivi.
 Art. 12
 Gli usi della Conferenza continuano a rimanere in vigore per quanto non siano
-contrari al presente Statuto oppure ai Regolamenti5.
+contrari al presente Statuto oppure ai Regolamenti4.
 Art. 13
 1. Le modifiche del presente Statuto sono adottate per consenso degli Stati membri
 presenti a una riunione sugli affari generali e la politica.
@@ -218,7 +216,7 @@ Art. 16
 entrata in vigore ai sensi dell’articolo 15, paragrafo 1.
 2. La denuncia è notificata al Ministero degli Affari esteri dei Paesi Bassi almeno
 sei mesi prima della scadenza dell’esercizio finanziario della Conferenza e diventa
-5
+4
 
 Non publicati nella RU.
 
@@ -226,7 +224,7 @@ Non publicati nella RU.
 
 0.201
 
-Organizzazioni
+Organizzazioni internazionali di diritto privato
 
 effettiva allo scadere di quest’esercizio, ma unicamente per il Membro che l’avrà
 notificata.
@@ -239,16 +237,16 @@ Conferenza dell’Aia di Diritto Internazionale Privato. Statuto
 
 0.201
 
-Svizzera – Organo nazionale6
+Svizzera – Organo nazionale5
 Ufficio federale di giustizia (UFG)
 Bundesrain 20
 3003 Berna
 Svizzera
-Tel.: +41 (31) 323 8864
-fax: +41 (31) 322 7864
+Tel.: +41 (58) 463 8864
+fax: +41 (58) 462 7864
 e-mail: ipr@bj.admin.ch
 
-6
+5
 
 RU 2014 479
 
@@ -256,9 +254,9 @@ RU 2014 479
 
 0.201
 
-Organizzazioni
+Organizzazioni internazionali di diritto privato
 
-Campo d’applicazione il 4 febbraio 20147
+Campo d’applicazione il 19 ottobre 20156
 Stati partecipanti
 
 Ratifica
@@ -269,9 +267,12 @@ successione (S)
 Entrata in vigore
 
 Albania
+Andorra
 Argentina
+Armenia
 Australia
 Austria
+Azerbaigian
 Belarus
 Belgio
 Bosnia e Erzegovina
@@ -302,14 +303,19 @@ Grecia
 India
 Irlanda
 Islanda
-Israele
 
 4 giugno
 2002
+11 giugno
+2015
 28 aprile
 1972
+28 aprile
+2015
 1° novembre 1973
 16 settembre 1954
+29 luglio
+2014
 12 luglio
 2001
 1° settembre 1953
@@ -365,15 +371,20 @@ Israele
 26 agosto
 1955
 14 novembre 2003
-24 settembre 1964
 
 4 giugno
 2002
+11 giugno
+2015
 28 aprile
 1972
+28 aprile
+2015
 1° novembre 1973
 15 luglio
 1955
+29 luglio
+2014
 12 luglio
 2001
 15 luglio
@@ -429,20 +440,21 @@ Israele
 26 agosto
 1955
 14 novembre 2003
-24 settembre 1964
 
-7
+6
 
 8
 
 RU 1972 1828, 1978 548, 1984 199, 1985 24, 1987 427, 1990 602, 1994 1154, 2003
-4083, 2006 3257, 2009 2649, 2011 3293 e 2014 479.
+4083, 2006 3257, 2009 2649, 2011 3293, 2014 479 e 2015 4283.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 0.201
 
 Conferenza dell’Aia di Diritto Internazionale Privato. Statuto
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -451,8 +463,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Israele
 Italia
 Lettonia
 Lituania
@@ -482,6 +493,7 @@ Regno Unito
 Romania
 Russia
 Serbia
+Singapore
 Slovacchia
 Slovenia
 Spagna
@@ -491,12 +503,12 @@ Sudafrica
 Suriname
 Svezia
 Svizzera
+Tunisia
 Turchia
 Ucraina
 Ungheria
-Unione europea*
-Uruguay
 
+24 settembre
 26 giugno
 11 agosto
 23 ottobre
@@ -515,6 +527,7 @@ Uruguay
 25 settembre
 25 settembre
 
+1964
 1957
 1992
 2001
@@ -533,6 +546,7 @@ Uruguay
 1954
 1954
 
+24 settembre
 26 giugno
 11 agosto
 23 ottobre
@@ -551,6 +565,7 @@ Uruguay
 15 luglio
 15 luglio
 
+1964
 1957
 1992
 2001
@@ -580,6 +595,7 @@ Uruguay
 10 aprile
 6 dicembre
 1° giugno
+9 aprile
 1° giugno
 15 novembre
 8 dicembre
@@ -589,11 +605,10 @@ Uruguay
 7 ottobre
 9 dicembre
 6 maggio
+4 novembre
 26 agosto
 3 dicembre
 6 gennaio
-3 aprile
-27 luglio
 
 1954
 1954
@@ -606,6 +621,7 @@ Uruguay
 1991
 2001 A
 2001 S
+2014
 1993 S
 1992 S
 1953
@@ -615,11 +631,10 @@ Uruguay
 1977
 1953
 1957
+2014
 1955
 2003
 1987
-2007
-1983
 
 15 luglio
 15 luglio
@@ -632,6 +647,7 @@ Uruguay
 10 aprile
 6 dicembre
 26 aprile
+9 aprile
 26 aprile
 18 giugno
 15 luglio
@@ -641,11 +657,10 @@ Uruguay
 7 ottobre
 15 luglio
 6 maggio
+4 novembre
 26 agosto
 3 dicembre
 6 gennaio
-3 aprile
-27 luglio
 
 1955
 1955
@@ -658,6 +673,7 @@ Uruguay
 1991
 2001
 2001
+2014
 1993
 1992
 1955
@@ -667,17 +683,15 @@ Uruguay
 1977
 1955
 1957
+2014
 1955
 2003
 1987
-2007
-1983
-
 9
 
 0.201
 
-Organizzazioni
+Organizzazioni internazionali di diritto privato
 
 Stati partecipanti
 
@@ -686,37 +700,43 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Unione europea*
+Uruguay
 Venezuela
 Vietnam
 Zambia
 
+3 aprile
+27 luglio
 25 luglio
 10 aprile
 17 maggio
-
-*
-
-a
-
-10
 
 Entrata in vigore
 
+2007
+1983
 1979
 2013
 2013
 
+3 aprile
+27 luglio
 25 luglio
 10 aprile
 17 maggio
 
+2007
+1983
 1979
 2013
 2013
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, in francese ed inglese,
 possono essere consultati sul sito Internet della Conferenza dell’Aja:
 http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Lo statuto non vale per Tokelau.
+a Lo statuto non vale per Tokelau.
+
+10
