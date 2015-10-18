@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.5"
 title: "Arrêté concernant l'inscription au registre foncier des transferts de propriété résultant de l'ouverture de successions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61634/fr"
+version: "2015-10-19"
+source: "https://www.lexfind.ch/tolv/226041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11646"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ des transferts de propriété résultant de l'ouverture
 de successions
 
 Etat au
-er
-1 janvier 2011
+19 octobre 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 560, 656 et 942, alinéa 1 du code civil suisse1);
@@ -31,9 +30,9 @@ sur la proposition du conseiller d'Etat, chef du département de Justice,
 arrête:
 
 Article premier3) Le chef de l’office des impôts immobiliers et de succession
-communique les noms des personnes décédées aux conservateurs du registre
-foncier des districts où elles possédaient des immeubles. Il indique en même
-temps l'adresse de la succession, soit celle d'un héritier, ou celle de
+communique au conservateur du registre foncier les noms des personnes
+décédées propriétaires d'immeubles sur le territoire cantonal. Il indique en
+même temps l'adresse de la succession, soit celle d'un héritier, ou celle de
 l'exécuteur testamentaire, ou celle du mandataire des héritiers.
 Art. 24) Le conservateur invite les héritiers à se faire inscrire comme ayantscause du défunt dans les quatre mois dès la réception de l'avis. Celui-ci est
 envoyé valablement à l'adresse indiquée par l’office des impôts immobiliers et
@@ -55,17 +54,13 @@ Le notaire requiert d'office l'inscription des héritiers dans le registre fonci
 Les frais sont à la charge de la succession.
 
 RLN III 249
-1)
-RS 210
-2)
-RSN 211.1
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+1) RS 210
+2) RSN 211.1
+3) Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 21 octobre 2015 (FO 2015 N° 42)
+avec effet rétroactif au 19 octobre 2015 (approbation par la Confédération en date du 30
+décembre 2015)
+4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 
 1
 
