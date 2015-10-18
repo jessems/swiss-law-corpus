@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d'organisation du Département du développement territorial et de l'environnement"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/55566/fr"
+version: "2015-10-19"
+source: "https://www.lexfind.ch/tolv/55568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'organisation du Département du développement
 territorial et de l'environnement (RO-DDTE)
 
 Etat au
-er
-1 juillet 2015
+19 octobre 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l'administration cantonale
@@ -407,7 +406,7 @@ Service de la
 géomatique et du
 registre foncier
 
-Art. 13
+Art. 136)
 
 1
 
@@ -416,9 +415,7 @@ Le service de la géomatique et du registre foncier comprend:
 a) la direction à laquelle est rattachée l'administration;
 b) le domaine de la mensuration officielle;
 c) le domaine du système d'information du territoire;
-d) le domaine du registre foncier se composant de l'inspectorat du registre
-foncier, de l'office du Littoral et du Val-de-Travers et de l'office des
-Montagnes et du Val-de-Ruz.
+d) le domaine du registre foncier.
 2
 
 Il a pour missions de:
@@ -432,7 +429,12 @@ c) veiller à ce que les géodonnées de base relevant du droit fédéral, le ca
 échéant du droit cantonal ou communal, soient accessibles à la population
 et puissent être utilisées par chacun, conformément aux exigences en
 matière de transparence et de protection des données;
+6)
+
 6
+
+Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet au 19 octobre 2015
+(approbation par la Confédération en date du 30 décembre 2015)
 
 152.100.03
 d) gérer le système d’information du territoire neuchâtelois (SITN) en tant
@@ -462,7 +464,7 @@ o) assurer la coordination entre la mensuration officielle et les autres projets
 de mensuration du canton;
 p) veiller à la bonne gestion des droits du registre foncier, la conservation des
 pièces justificatives, conformément aux prescriptions légales;
-q) exercer la surveillance des offices du registre foncier;
+q) abrogée;
 r) diriger l’introduction du registre foncier fédéral;
 s) exécuter, dans les syndicats d’améliorations foncières, les tâches en
 relation avec le registre foncier, à l’exécution de toute autre tâche,
@@ -480,9 +482,9 @@ chargé d’appliquer la législation sur la circulation routière et sur la nav
 intérieure.
 2
 
-Son organisation fait l’objet d’une loi spéciale6).
+Son organisation fait l’objet d’une loi spéciale7).
 
-6)
+7)
 
 RSN 761.400
 
@@ -500,8 +502,8 @@ de permettre au canton de Neuchâtel de participer à l’entretien courant et a
 petits travaux d’entretien des routes nationales qui empruntent son territoire.
 2
 
-Son organisation fait l’objet d’une loi spéciale7) et de son règlement
-d'application8).
+Son organisation fait l’objet d’une loi spéciale8) et de son règlement
+d'application9).
 
 Section 4: Dispositions finales
 Dispositions
@@ -521,8 +523,8 @@ Art. 17
 
 neuchâteloise.
 
-7)
 8)
+9)
 
 8
 
