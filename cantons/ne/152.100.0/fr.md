@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/60455/fr"
+version: "2015-10-19"
+source: "https://www.lexfind.ch/tolv/60457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-er
-1 mars 2015
+19 octobre 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -361,9 +360,23 @@ Office de protection de l'adulte de Neuchâtel
 Office de protection de l'adulte de La Chaux-de-Fonds
 Office de l'accueil extrafamilial
 
+Département
+(DDTE)20)
+
+du
+
+développement
+
+territorial
+
+et
+
+de
+
 des
 
-Département du développement territorial et de l'environnement (DDTE)
+l'environnement
+
 Secrétariat général
 Service de l'aménagement du territoire
 Service des transports
@@ -382,14 +395,18 @@ Office des paiements directs
 Office phytosanitaire
 Office des vins et des produits du terroir
 Station viticole et encavage de l'Etat
-Service de la consommation et des affaires vétérinaires
-Service de la géomatique et du registre foncier
-Office du registre foncier du Littoral et du Val-de-Travers
-Office du registre foncier des Montagnes et du Val-de-Ruz
+
+20)
 
 6
 
+Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet au 19 octobre 2015
+(approbation par la Confédération en date du 30 décembre 2015)
+
 152.100.0
+Service de la consommation et des affaires vétérinaires
+Service de la géomatique et du registre foncier
+
 Département de l'économie et de l'action sociale (DEAS)
 Secrétariat général
 Office de conciliation en matière du travail
