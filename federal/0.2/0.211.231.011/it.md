@@ -4,8 +4,8 @@ sr: "0.211.231.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convenzione del 19 ottobre 1996 concernente la competenza, la legge applicabile, il riconoscimento, l'esecuzione e la cooperazione in materia di responsabilità genitoriale e di misure di protezione dei minori (Convenzione dell'Aia sulla protezione dei minori)"
 lang: "it"
-version: "2014-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20140213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20140213-it-pdf-a.pdf"
+version: "2015-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20151021/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20151021-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,22 +23,22 @@ Approvata dall’Assemblea federale il 21 dicembre 20072
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 2009
 Entrata in vigore per la Svizzera il 1° luglio 2009
 
-(Stato 13 febbraio 2014)
+(Stato 21 ottobre 2015)
 
 Gli Stati firmatari della presente Convenzione,
 considerando che è opportuno rafforzare la protezione dei minori nelle situazioni a
-carattere internazionale,
+carattere internazionale;
 desiderando evitare conflitti tra i loro sistemi giuridici in materia di competenza,
 legge applicabile, riconoscimento ed esecuzione delle misure di protezione dei
-minori,
+minori;
 ricordando l’importanza della cooperazione internazionale per la protezione dei
-minori,
-confermando che il superiore interesse del minore è di rilevanza fondamentale,
-constatando la necessità di rivedere la Convenzione del 5 ottobre 19613 sulla competenza delle autorità e la legge applicabile in materia di protezione dei minorenni,
+minori;
+confermando che il superiore interesse del minore è di rilevanza fondamentale;
+constatando la necessità di rivedere la Convenzione del 5 ottobre 19613 sulla competenza delle autorità e la legge applicabile in materia di protezione dei minorenni;
 desiderando stabilire disposizioni comuni a tal fine, tenendo conto della Convenzione delle Nazioni Unite del 20 novembre 19894 sui diritti del fanciullo,
 hanno convenuto quanto segue:
 
-Capitolo I
+Capitolo I:
 Campo di applicazione della Convenzione
 Art. 1
 1. La presente Convenzione si prefigge di:
@@ -49,8 +49,7 @@ alla protezione della persona o dei beni del minore;
 
 RU 2009 3085; FF 2007 2369
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. a del DF del 21 dic. 2007 (RU 2009 3077).
 3
@@ -176,7 +175,7 @@ j.
 
 le decisioni sul diritto d’asilo e in materia di immigrazione.
 
-Capitolo II
+Capitolo II:
 Competenza
 Art. 5
 1. Le autorità, sia giudiziarie che amministrative, dello Stato contraente di residenza
@@ -371,7 +370,7 @@ Conv. dell’Aia sulla protezione dei minori
 l’elemento sul quale si basava la competenza, fintantoché le autorità competenti ai
 sensi della Convenzione non le avranno modificate, sostituite o abrogate.
 
-Capitolo III
+Capitolo III:
 Legge applicabile
 Art. 15
 1. Nell’esercizio della competenza loro attribuita dalle disposizioni del capitolo II,
@@ -439,7 +438,7 @@ La legge designata dalle disposizioni del presente capitolo può non essere appl
 solo se tale applicazione sia manifestamente contraria all’ordine pubblico, tenuto
 conto del superiore interesse del minore.
 
-Capitolo IV
+Capitolo IV:
 Riconoscimento ed esecuzione
 Art. 23
 1. Le misure adottate dalle autorità di uno Stato contraente saranno riconosciute di
@@ -510,7 +509,7 @@ fossero state adottate dalle proprie autorità. L’esecuzione delle misure avvi
 conformemente alla legge dello Stato richiesto nei limiti che vi sono previsti, tenuto
 conto del superiore interesse del minore.
 
-Capitolo V
+Capitolo V:
 Cooperazione
 Art. 29
 1. Ogni Stato contraente designa un’Autorità centrale incaricata di adempiere gli
@@ -630,7 +629,7 @@ Conv. dell’Aia sulla protezione dei minori
 
 0.211.231.011
 
-Capitolo VI
+Capitolo VI:
 Disposizioni generali
 Art. 40
 1. Le autorità dello Stato contraente di residenza abituale del minore o dello Stato
@@ -821,7 +820,7 @@ Art. 56
 Il Segretario generale della Conferenza dell’Aia di diritto internazionale privato
 convoca periodicamente una Commissione speciale al fine di esaminare il funzionamento pratico della Convenzione.
 
-Capitolo VII
+Capitolo VII:
 Clausole finali
 Art. 57
 1. La Convenzione è aperta alla firma degli Stati che erano Membri della Conferenza dell’Aia di diritto internazionale privato al momento della sua Diciottesima
@@ -959,7 +958,7 @@ e-mail: kindesschutz@bj.admin.ch
 
 Diritto delle persone, di famiglia e successorio. Diritti reali
 
-Campo d’applicazione il 13 febbraio 20147
+Campo d’applicazione il 21 ottobre 20157
 Stati partecipanti
 
 Ratifica
@@ -969,6 +968,7 @@ Albania*
 Armenia*
 Australia
 Austria*
+Belgio*
 Bulgaria*
 Ceca, Repubblica*
 Cipro*
@@ -979,9 +979,11 @@ Ecuador
 Estonia*
 Finlandia*
 Francia*
+Georgia*
 Germania*
 Grecia*
 Irlanda*
+Italia*
 Lesotho
 Lettonia*
 Lituania*
@@ -1001,14 +1003,12 @@ Gibilterra
 Romania*
 Russia*
 Slovacchia*
-Slovenia*
-Spagna*
-Svezia*
 
 18 maggio
 1° marzo
 29 aprile
 22 dicembre
+28 maggio
 8 marzo
 13 marzo
 21 luglio
@@ -1019,8 +1019,10 @@ Svezia*
 6 agosto
 19 novembre
 15 ottobre
+1° aprile
 17 settembre
 7 novembre
+30 settembre
 30 settembre
 18 giugno
 12 dicembre
@@ -1037,6 +1039,7 @@ Svezia*
 2007 A
 2003
 2010
+2014
 2006 A
 2000
 2010
@@ -1047,9 +1050,11 @@ Svezia*
 2002 A
 2010
 2010
+2014 A
 2010
 2012
 2010
+2015
 2012 A
 2002
 2003 A
@@ -1065,6 +1070,7 @@ Svezia*
 1° maggio
 1° agosto
 1° aprile
+1° settembre
 1° febbraio
 1° gennaio
 1° novembre
@@ -1075,8 +1081,10 @@ Svezia*
 1° giugno
 1° marzo
 1° febbraio
+1° marzo
 1° gennaio
 1° giugno
+1° gennaio
 1° gennaio
 1° giugno
 1° aprile
@@ -1093,6 +1101,7 @@ Svezia*
 2008
 2003
 2011
+2014
 2007
 2002
 2010
@@ -1103,9 +1112,11 @@ Svezia*
 2003
 2011
 2011
+2015
 2011
 2012
 2011
+2016
 2013
 2003
 2004
@@ -1125,9 +1136,6 @@ Svezia*
 8 settembre
 20 agosto
 21 settembre
-11 ottobre
-6 settembre
-26 settembre
 
 2011
 2010
@@ -1137,9 +1145,6 @@ Svezia*
 2010
 2012 A
 2001
-2004
-2010
-2012
 
 1° maggio
 1° novembre
@@ -1148,9 +1153,6 @@ Svezia*
 1° novembre
 1° gennaio
 1° giugno
-1° gennaio
-1° febbraio
-1° gennaio
 1° gennaio
 
 2011
@@ -1161,9 +1163,6 @@ Svezia*
 2011
 2013
 2002
-2005
-2011
-2013
 
 7
 
@@ -1171,7 +1170,7 @@ Svezia*
 
 Entrata in vigore
 
-RU 2009 3085, 2011 2965 e 2014 543.
+RU 2009 3085, 2011 2965, 2014 543 e 2015 4285.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1184,44 +1183,55 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovenia*
+Spagna*
+Svezia*
 Svizzera*
 Ucraina*
 Ungheria*
 Uruguay
 
+11 ottobre
+6 settembre
+26 settembre
 27 marzo
 3 aprile
 13 gennaio
 17 novembre
 
-*
-
-a
-
 Entrata in vigore
 
+2004
+2010
+2012
 2009
 2007 A
 2006
 2009
 
+1° febbraio
+1° gennaio
+1° gennaio
 1° luglio
 1° febbraio
 1° maggio
 1° marzo
 
+2005
+2011
+2013
 2009
 2008
 2006
 2010
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Danimarca non ha accettato l’adesione dell’Albania, dell’Armenia, dell’Ecuador,
-della Repubblica Dominicana e dell’Ucraina.
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Danimarca non ha accettato l’adesione dell’Albania, dell’Armenia, dell’Ecuador, della
+Repubblica Dominicana, dell’Ucraina e della Georgia.
 
 Riserve e dichiarazioni
 Svizzera
