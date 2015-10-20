@@ -5,14 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convention du 19 octobre 1996 concernant la compétence, la loi applicable, la reconnaissance, l'exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants (Convention HCCH Protection des enfants de 1996, CLaH 96)"
 short: "CLaH 96"
 lang: "fr"
-version: "2014-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20140213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20140213-fr-pdf-a.pdf"
+version: "2015-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20151021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20151021-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.211.231.011
+
+Texte original
 
 Convention
 concernant la compétence, la loi applicable, la reconnaissance,
@@ -24,7 +24,7 @@ Approuvée par l’Assemblée fédérale le 21 décembre 20071
 Instrument de ratification déposé par la Suisse le 27 mars 2009
 Entrée en vigueur pour la Suisse le 1er juillet 2009
 
-(Etat le 13 février 2014)
+(Etat le 21 octobre 2015)
 
 Les Etats signataires de la présente Convention,
 considérant qu’il convient de renforcer la protection des enfants dans les situations à
@@ -35,18 +35,22 @@ rappelant l’importance de la coopération internationale pour la protection de
 confirmant que l’intérêt supérieur de l’enfant doit être une considération primordiale,
 constatant la nécessité de reviser la Convention du 5 octobre 1961 concernant la
 compétence des autorités et la loi applicable en matière de protection des mineurs2,
-désirant établir des dispositions communes à cet effet, en tenant compte de la
-Convention des Nations Unies relative aux droits de l’enfant, du 20 novembre
-19893,
+désirant établir des dispositions communes à cet effet, en tenant compte de la Convention des Nations Unies relative aux droits de l’enfant, du 20 novembre 19893,
 sont convenus des dispositions suivantes:
 
 Chapitre I
+
 Champ d’application de la convention
+
 Art. 1
 1. La présente Convention a pour objet:
 a.
 
 de déterminer l’Etat dont les autorités ont compétence pour prendre des mesures tendant à la protection de la personne ou des biens de l’enfant;
+
+b.
+
+de déterminer la loi applicable par ces autorités dans l’exercice de leur compétence;
 
 RO 2009 3085; FF 2007 2433
 1
@@ -59,11 +63,8 @@ RS 0.107
 1
 
 0.211.231.011
-b.
 
 Droit des personnes, de la famille et des successions. Droits réels
-
-de déterminer la loi applicable par ces autorités dans l’exercice de leur compétence;
 
 c.
 
@@ -135,12 +136,6 @@ b.
 
 la décision sur l’adoption et les mesures qui la préparent, ainsi que l’annulation et la révocation de l’adoption;
 
-Compétence, loi applicable, reconnaissance, exécution et coopération
-en matière de responsabilité parentale et de mesures de protection
-des enfants. Conv.
-
-0.211.231.011
-
 c.
 
 les nom et prénoms de l’enfant;
@@ -148,6 +143,12 @@ les nom et prénoms de l’enfant;
 d.
 
 l’émancipation;
+
+Compétence, loi applicable, reconnaissance, exécution et coopération
+en matière de responsabilité parentale et de mesures de protection
+des enfants. Conv.
+
+0.211.231.011
 
 e.
 
@@ -174,8 +175,7 @@ j.
 
 les décisions sur le droit d’asile et en matière d’immigration.
 
-Chapitre II
-Compétence
+Chapitre II Compétence
 Art. 5
 1. Les autorités, tant judiciaires qu’administratives, de l’Etat contractant de la
 résidence habituelle de l’enfant sont compétentes pour prendre des mesures tendant
@@ -199,25 +199,27 @@ a.
 
 toute personne, institution ou autre organisme ayant le droit de garde a acquiescé au déplacement ou au non-retour; ou
 
-3
-
-0.211.231.011
 b.
-
-Droit des personnes, de la famille et des successions. Droits réels
 
 l’enfant a résidé dans cet autre Etat pour une période d’au moins un an après
 que la personne, l’institution ou tout autre organisme ayant le droit de garde
-a connu ou aurait dû connaître le lieu où se trouvait l’enfant, aucune demande de retour présentée pendant cette période n’est encore en cours d’examen,
-et l’enfant s’est intégré dans son nouveau milieu.
+a connu ou aurait dû connaître le lieu où se trouvait l’enfant, aucune deman-
 
+3
+
+0.211.231.011
+
+Droit des personnes, de la famille et des successions. Droits réels
+
+de de retour présentée pendant cette période n’est encore en cours d’examen,
+et l’enfant s’est intégré dans son nouveau milieu.
 2. Le déplacement ou le non-retour de l’enfant est considéré comme illicite:
 a.
 
 lorsqu’il a lieu en violation d’un droit de garde, attribué à une personne, une
 institution ou tout autre organisme, seul ou conjointement, par le droit de
 l’Etat dans lequel l’enfant avait sa résidence habituelle immédiatement avant
-son déplacement ou son non-retour, et
+son déplacement ou son non-retour; et
 
 b.
 
@@ -268,6 +270,7 @@ un Etat avec lequel l’enfant présente un lien étroit.
 4. L’autorité requise ou saisie dans les conditions prévues au par. 1 peut accepter la
 compétence, en lieu et place de l’autorité compétente en application des art. 5 ou 6,
 si elle considère que tel est l’intérêt supérieur de l’enfant.
+
 4
 
 Compétence, loi applicable, reconnaissance, exécution et coopération
@@ -342,8 +345,7 @@ mesures ne soient pas incompatibles avec celles déjà prises par les autorités
 ayant sa résidence habituelle dans un Etat contractant cessent d’avoir effet dès que
 les autorités compétentes en vertu des art. 5 à 10 se sont prononcées sur les mesures
 que pourrait exiger la situation.
-3. Les mesures prises en application du par. 1 à l’égard d’un enfant ayant sa résidence habituelle dans un Etat non contractant cessent d’avoir effet dans l’Etat
-contractant où elles ont été prises dès qu’y sont reconnues les mesures exigées par la
+3. Les mesures prises en application du par. 1 à l’égard d’un enfant ayant sa résidence habituelle dans un Etat non contractant cessent d’avoir effet dans l’Etat contractant où elles ont été prises dès qu’y sont reconnues les mesures exigées par la
 situation, prises par les autorités d’un autre Etat.
 Art. 13
 1. Les autorités d’un Etat contractant qui sont compétentes selon les art. 5 à 10 pour
@@ -366,8 +368,7 @@ des enfants. Conv.
 
 0.211.231.011
 
-Chapitre III
-Loi applicable
+Chapitre III Loi applicable
 Art. 15
 1. Dans l’exercice de la compétence qui leur est attribuée par les dispositions du
 chap. II, les autorités des Etats contractants appliquent leur loi.
@@ -416,32 +417,25 @@ Les dispositions du présent chapitre sont applicables même si la loi qu’elle
 Art. 21
 1. Au sens du présent chapitre, le terme «loi» désigne le droit en vigueur dans un
 Etat, à l’exclusion des règles de conflit de lois.
-2. Toutefois, si la loi applicable en vertu de l’art. 16 est celle d’un Etat non contractant et que les règles de conflit de cet Etat désignent la loi d’un autre Etat non
-contractant qui appliquerait sa propre loi, la loi de cet autre Etat est applicable. Si la
-loi de cet autre Etat non contractant ne se reconnaît pas applicable, la loi applicable
-est celle désignée par l’art. 16.
+2. Toutefois, si la loi applicable en vertu de l’art. 16 est celle d’un Etat non contractant et que les règles de conflit de cet Etat désignent la loi d’un autre Etat non contractant qui appliquerait sa propre loi, la loi de cet autre Etat est applicable. Si la loi
+de cet autre Etat non contractant ne se reconnaît pas applicable, la loi applicable est
+celle désignée par l’art. 16.
 Art. 22
 L’application de la loi désignée par les dispositions du présent chapitre ne peut être
 écartée que si cette application est manifestement contraire à l’ordre public, compte
 tenu de l’intérêt supérieur de l’enfant.
 
-Chapitre IV
-Reconnaissance et exécution
+Chapitre IV Reconnaissance et exécution
 Art. 23
 1. Les mesures prises par les autorités d’un Etat contractant sont reconnues de plein
 droit dans les autres Etats contractants.
 2. Toutefois, la reconnaissance peut être refusée:
-a.
 
 8
 
+a.
+
 si la mesure a été prise par une autorité dont la compétence n’était pas fondée sur un chef de compétence prévu au chap. II;
-
-Compétence, loi applicable, reconnaissance, exécution et coopération
-en matière de responsabilité parentale et de mesures de protection
-des enfants. Conv.
-
-0.211.231.011
 
 b.
 
@@ -449,6 +443,12 @@ si la mesure a été prise, hors le cas d’urgence, dans le cadre d’une proc�
 judiciaire ou administrative, sans qu’ait été donnée à l’enfant la possibilité
 d’être entendu, en violation des principes fondamentaux de procédure de
 l’Etat requis;
+
+Compétence, loi applicable, reconnaissance, exécution et coopération
+en matière de responsabilité parentale et de mesures de protection
+des enfants. Conv.
+
+0.211.231.011
 
 c.
 
@@ -489,6 +489,9 @@ l’un des motifs prévus à l’art. 23, par. 2.
 Art. 27
 Sous réserve de ce qui est nécessaire pour l’application des articles qui précèdent,
 l’autorité de l’Etat requis ne procédera à aucune revision au fond de la mesure prise.
+Art. 28
+Les mesures prises dans un Etat contractant, qui sont déclarées exécutoires ou enregistrées aux fins d’exécution dans un autre Etat contractant, y sont mises à exécution
+comme si elles avaient été prises par les autorités de cet autre Etat. La mise à exécu-
 
 9
 
@@ -496,13 +499,10 @@ l’autorité de l’Etat requis ne procédera à aucune revision au fond de la 
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Art. 28
-Les mesures prises dans un Etat contractant, qui sont déclarées exécutoires ou enregistrées aux fins d’exécution dans un autre Etat contractant, y sont mises à exécution
-comme si elles avaient été prises par les autorités de cet autre Etat. La mise à exécution des mesures se fait conformément à la loi de l’Etat requis dans les limites qui y
+tion des mesures se fait conformément à la loi de l’Etat requis dans les limites qui y
 sont prévues, compte tenu de l’intérêt supérieur de l’enfant.
 
-Chapitre V
-Coopération
+Chapitre V Coopération
 Art. 29
 1. Chaque Etat contractant désigne une Autorité centrale chargée de satisfaire aux
 obligations qui lui sont imposées par la Convention.
@@ -517,11 +517,8 @@ entre les autorités compétentes de leur Etat pour réaliser les objectifs de l
 appropriées pour fournir des informations sur leur législation, ainsi que sur les
 services disponibles dans leur Etat en matière de protection de l’enfant.
 Art. 31
-L’Autorité centrale d’un Etat contractant prend soit directement, soit avec le
-concours d’autorités publiques ou d’autres organismes, toutes dispositions appropriées pour:
-
-10
-
+L’Autorité centrale d’un Etat contractant prend soit directement, soit avec le concours d’autorités publiques ou d’autres organismes, toutes dispositions appropriées
+pour:
 a.
 
 faciliter les communications et offrir l’assistance prévues aux art. 8 et 9 et au
@@ -539,16 +536,19 @@ aider, sur demande d’une autorité compétente d’un autre Etat contractant, 
 localiser l’enfant lorsqu’il paraît que celui-ci est présent sur le territoire de
 l’Etat requis et a besoin de protection.
 
+Art. 32
+Sur demande motivée de l’Autorité centrale ou d’une autre autorité compétente d’un
+Etat contractant avec lequel l’enfant a un lien étroit, l’Autorité centrale de l’Etat
+contractant dans lequel l’enfant a sa résidence habituelle et dans lequel il est présent
+
+10
+
 Compétence, loi applicable, reconnaissance, exécution et coopération
 en matière de responsabilité parentale et de mesures de protection
 des enfants. Conv.
 
 0.211.231.011
 
-Art. 32
-Sur demande motivée de l’Autorité centrale ou d’une autre autorité compétente d’un
-Etat contractant avec lequel l’enfant a un lien étroit, l’Autorité centrale de l’Etat
-contractant dans lequel l’enfant a sa résidence habituelle et dans lequel il est présent
 peut, soit directement, soit avec le concours d’autorités publiques ou d’autres organismes:
 a.
 
@@ -585,15 +585,15 @@ directs réguliers.
 habituelle peuvent, à la demande d’un parent résidant dans cet Etat et souhaitant
 obtenir ou conserver un droit de visite, recueillir des renseignements ou des preuves
 et se prononcer sur l’aptitude de ce parent à exercer le droit de visite et sur les conditions dans lesquelles il pourrait l’exercer. L’autorité compétente en vertu des art. 5 à
-11
+10 pour statuer sur le droit de visite devra, avant de se prononcer, prendre en considération ces renseignements, preuves ou conclusions.
+3. Une autorité compétente en vertu des art. 5 à 10 pour statuer sur le droit de visite
+peut suspendre la procédure jusqu’au terme de la procédure prévue au par. 2, no11
 
 0.211.231.011
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-10 pour statuer sur le droit de visite devra, avant de se prononcer, prendre en considération ces renseignements, preuves ou conclusions.
-3. Une autorité compétente en vertu des art. 5 à 10 pour statuer sur le droit de visite
-peut suspendre la procédure jusqu’au terme de la procédure prévue au par. 2, notamment lorsqu’elle est saisie d’une demande tendant à modifier ou supprimer le
+tamment lorsqu’elle est saisie d’une demande tendant à modifier ou supprimer le
 droit de visite conféré par les autorités de l’Etat de l’ancienne résidence habituelle.
 4. Cet article n’empêche pas une autorité compétente en vertu des art. 5 à 10 de
 prendre des mesures provisoires jusqu’au terme de la procédure prévue au par. 2.
@@ -629,13 +629,12 @@ des enfants. Conv.
 
 0.211.231.011
 
-Chapitre VI
-Dispositions générales
+Chapitre VI Dispositions générales
 Art. 40
 1. Les autorités de l’Etat contractant de la résidence habituelle de l’enfant ou de
-l’Etat contractant où une mesure de protection a été prise peuvent délivrer au titulaire de la responsabilité parentale ou à toute personne à qui est confiée la protection de
-la personne ou des biens de l’enfant, à sa demande, un certificat indiquant sa qualité
-et les pouvoirs qui lui sont conférés.
+l’Etat contractant où une mesure de protection a été prise peuvent délivrer au titulaire de la responsabilité parentale ou à toute personne à qui est confiée la protection
+de la personne ou des biens de l’enfant, à sa demande, un certificat indiquant sa
+qualité et les pouvoirs qui lui sont conférés.
 2. La qualité et les pouvoirs indiqués par le certificat sont tenus pour établis, sauf
 preuve contraire.
 3. Chaque Etat contractant désigne les autorités habilitées à établir le certificat.
@@ -653,8 +652,7 @@ art. 8, 9 et 33 doivent être envoyées.
 Art. 45
 1. Les désignations mentionnées aux art. 29 et 44 sont communiquées au Bureau
 Permanent de la Conférence de La Haye de droit international privé.
-2. La déclaration mentionnée à l’art. 34, par. 2, est faite au dépositaire de la
-Convention.
+2. La déclaration mentionnée à l’art. 34, par. 2, est faite au dépositaire de la Convention.
 
 13
 
@@ -789,8 +787,7 @@ de conclure des accords qui contiennent, en ce qui concerne les enfants habituel
 matières réglées par la présente Convention.
 3. Les accords à conclure par un ou plusieurs Etats contractants sur des matières
 réglées par la présente Convention n’affectent pas, dans les rapports de ces Etats
-avec les autres Etats contractants, l’application des dispositions de la présente
-Convention.
+avec les autres Etats contractants, l’application des dispositions de la présente Convention.
 4. Les paragraphes précédents s’appliquent également aux lois uniformes reposant
 sur l’existence entre les Etats concernés de liens spéciaux, notamment de nature
 régionale.
@@ -833,8 +830,7 @@ des enfants. Conv.
 
 0.211.231.011
 
-Chapitre VII
-Clauses finales
+Chapitre VII Clauses finales
 Art. 57
 1. La Convention est ouverte à la signature des Etats qui étaient Membres de la
 Conférence de La Haye de droit international privé lors de sa Dix-huitième session.
@@ -868,6 +864,7 @@ faite en vertu de l’art. 59, faire soit l’une, soit les deux réserves prév
 par. 2, et 55. Aucune autre réserve ne sera admise.
 2. Tout Etat pourra, à tout moment, retirer une réserve qu’il aura faite. Ce retrait
 sera notifié au dépositaire.
+
 17
 
 0.211.231.011
@@ -954,31 +951,23 @@ par la voie diplomatique, à chacun des Etats membres de la Conférence de La Ha
 de droit international privé lors de la Dix-huitième session.
 (Suivent les signatures)
 
-19
-
-0.211.231.011
-
-Droit des personnes, de la famille et des successions. Droits réels
-
 Autorité centrale
 Suisse
 Office fédéral de la Justice
 Unité Droit international privé
 Bundesrain 20
 CH-3003 Berne
-Téléphone:0041 31 323 8864
-Faxe: 0041 31 322 7864
+Téléphone: 0041 31 323 8864
+Fax: 0041 31 322 7864
 e-mail: kindesschutz@bj.admin.ch
 
-20
-
-Compétence, loi applicable, reconnaissance, exécution et coopération
-en matière de responsabilité parentale et de mesures de protection
-des enfants. Conv.
+19
 
 0.211.231.011
 
-Champ d’application le 13 février 20146
+Droit des personnes, de la famille et des successions. Droits réels
+
+Champ d’application le 21 octobre 20156
 Etats parties
 
 Ratification
@@ -989,6 +978,7 @@ Allemagne*
 Arménie*
 Australie
 Autriche*
+Belgique*
 Bulgarie*
 Chypre*
 Croatie*
@@ -998,9 +988,11 @@ Espagne*
 Estonie*
 Finlande*
 France*
+Géorgie*
 Grèce*
 Hongrie*
 Irlande*
+Italie*
 Lesotho
 Lettonie*
 Lituanie*
@@ -1021,13 +1013,13 @@ Roumanie*
 Royaume-Uni*
 Gibraltar
 Russie*
-Slovaquie*
 
 18 mai
 17 septembre
 1er mars
 29 avril
 22 décembre
+28 mai
 8 mars
 21 juillet
 4 septembre
@@ -1037,8 +1029,10 @@ Slovaquie*
 6 août
 19 novembre
 15 octobre
+1er avril
 7 novembre
 13 janvier
+30 septembre
 30 septembre
 18 juin
 12 décembre
@@ -1056,6 +1050,7 @@ Slovaquie*
 2007 A
 2003
 2010
+2014
 2006 A
 2010
 2009
@@ -1065,9 +1060,11 @@ Slovaquie*
 2002 A
 2010
 2010
+2014 A
 2012
 2006
 2010
+2015
 2012 A
 2002
 2003 A
@@ -1084,6 +1081,7 @@ Slovaquie*
 1er mai
 1er août
 1er avril
+1er septembre
 1er février
 1er novembre
 1er janvier
@@ -1093,8 +1091,10 @@ Slovaquie*
 1er juin
 1er mars
 1er février
+1er mars
 1er juin
 1er mai
+1er janvier
 1er janvier
 1er juin
 1er avril
@@ -1112,6 +1112,7 @@ Slovaquie*
 2008
 2003
 2011
+2014
 2007
 2010
 2010
@@ -1121,9 +1122,11 @@ Slovaquie*
 2003
 2011
 2011
+2015
 2012
 2006
 2011
+2016
 2013
 2003
 2004
@@ -1144,7 +1147,6 @@ Slovaquie*
 27 juillet
 27 juillet
 20 août
-21 septembre
 
 2011
 2010
@@ -1155,7 +1157,6 @@ Slovaquie*
 2012
 2012
 2012 A
-2001
 
 1er mai
 1er novembre
@@ -1166,7 +1167,6 @@ Slovaquie*
 1er novembre
 1er novembre
 1er juin
-1er janvier
 
 2011
 2010
@@ -1177,68 +1177,71 @@ Slovaquie*
 2012
 2012
 2013
-2002
 
 6
 
+20
+
 Entrée en vigueur
 
-RO 2009 3104, 2011 2965, 2014 543. Une version du champ d’application mise à jour est
-publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
-
-21
+RO 2009 3104, 2011 2965, 2014 543, 2015 4285. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.211.231.011
 
-Droit des personnes, de la famille et des successions. Droits réels
+Compétence, loi applicable, reconnaissance, exécution et coopération
+en matière de responsabilité parentale et de mesures de protection
+des enfants. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Slovaquie*
 Slovénie*
 Suède*
 Suisse*
 Ukraine*
 Uruguay
 
+21 septembre
 11 octobre
 26 septembre
 27 mars
 3 avril
 17 novembre
 
-*
-
-a
-
 Entrée en vigueur
 
+2001
 2004
 2012
 2009
 2007 A
 2009
 
+1er janvier
 1er février
 1er janvier
 1er juillet
 1er février
 1er mars
 
+2002
 2005
 2013
 2009
 2008
 2010
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-L’adhésion de l’Albanie, de l’Arménie, de l’Equateur, de la République dominicaine et
-de l’Ukraine n’est pas acceptée par le Danemark.
+de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a L’adhésion de l’Albanie, de l’Arménie, de l’Equateur, de la République dominicaine, de
+l’Ukraine et de la Géorgie n’est pas acceptée par le Danemark.
 
 Réserves et déclarations
 Suisse
@@ -1247,4 +1250,10 @@ la Suisse se réserve le droit de ne pas reconnaître une responsabilité parent
 mesure qui serait incompatible avec une mesure prise par ses autorités par rapport
 aux biens d'un enfant situés sur son territoire.
 
+21
+
+0.211.231.011
+
 22
+
+Droit des personnes, de la famille et des successions. Droits réels

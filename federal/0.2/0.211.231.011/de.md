@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Übereinkommen vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern (Haager Kindesschutzübereinkommen, HKsÜ)"
 short: "HKsÜ"
 lang: "de"
-version: "2014-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20140213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20140213-de-pdf-a.pdf"
+version: "2015-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20151021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-380-20151021-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 21. Dezember 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 2009
 In Kraft getreten für die Schweiz am 1. Juli 2009
 
-(Stand am 13. Februar 2014)
+(Stand am 21. Oktober 2015)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erwägung, dass der Schutz von Kindern im internationalen Bereich verbessert
@@ -993,7 +993,7 @@ E-Mail: kindesschutz@bj.admin.ch
 
 Personen-, Familien, Erb- und Sachenrecht
 
-Geltungsbereich am 13. Februar 201419
+Geltungsbereich am 21. Oktober 201519
 Vertragsstaaten
 
 Ratifikation
@@ -1004,6 +1004,7 @@ Inkrafttreten
 Albanien*
 Armenien*
 Australien
+Belgien*
 Bulgarien*
 Dänemark* a
 Deutschland*
@@ -1012,8 +1013,10 @@ Ecuador
 Estland*
 Finnland*
 Frankreich*
+Georgien*
 Griechenland*
 Irland*
+Italien*
 Kroatien*
 Lesotho
 Lettland*
@@ -1037,10 +1040,6 @@ Schweden*
 Slowakei*
 Slowenien*
 Spanien*
-Tschechische Republik*
-Ukraine*
-Ungarn*
-Uruguay
 
 18. Mai
 2006 B
@@ -1048,6 +1047,8 @@ Uruguay
 2007 B
 29. April
 2003
+28. Mai
+2014
 8. März
 2006 B
 30. Juni
@@ -1060,8 +1061,11 @@ Uruguay
 19. November 2010
 15. Oktober
 2010
+1. April
+2014 B
 7. November 2012
 30. September 2010
+30. September 2015
 4. September 2009
 18. Juni
 2012 B
@@ -1089,6 +1093,7 @@ Uruguay
 2008
 1. August
 2003
+1. September 2014
 1. Februar
 2007
 1. Oktober
@@ -1104,10 +1109,14 @@ Uruguay
 2011
 1. Februar
 2011
+1. März
+2015
 1. Juni
 2012
 1. Januar
 2011
+1. Januar
+2016
 1. Januar
 2010
 1. Juni
@@ -1145,13 +1154,6 @@ Uruguay
 11. Oktober
 2004
 6. September 2010
-13. März
-2000
-3. April
-2007 B
-13. Januar
-2006
-17. November 2009
 
 1. Mai
 2011
@@ -1174,20 +1176,14 @@ Uruguay
 2005
 1. Januar
 2011
-1. Januar
-2002
-1. Februar
-2008
-1. Mai
-2006
-1. März
-2010
 
 19
 
 22
 
-AS 2009 3085, 2011 2965 und 2014 543. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 3085, 2011 2965, 2014 543 und 2015 4285.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.211.231.011
 
@@ -1198,35 +1194,48 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Tschechische Republik*
+Ukraine*
+Ungarn*
+Uruguay
 Vereinigtes Königreich*
 Gibraltar
 Zypern*
 
+13. März
+2000
+3. April
+2007 B
+13. Januar
+2006
+17. November 2009
 27. Juli
+2012
 27. Juli
+2012
 21. Juli
-
-*
-
-a
-
-Inkrafttreten
-
-2012
-2012
 2010
 
+1. Januar
+2002
+1. Februar
+2008
+1. Mai
+2006
+1. März
+2010
 1. November 2012
 1. November 2012
 1. November 2010
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Der Beitritt Albaniens, Armeniens, Ecuadors, der Dominikanischen Republik und der
-Ukraine wurde durch Dänemark nicht angenommen.
+der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Der Beitritt Albaniens, Armeniens, Ecuadors, der Dominikanischen Republik, der Ukraine
+und Georgiens wurde durch Dänemark nicht angenommen.
 
 Vorbehalte und Erklärungen
 Schweiz
