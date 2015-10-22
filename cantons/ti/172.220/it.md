@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2015-10-09"
-source: "https://www.lexfind.ch/tolv/123374/it"
+version: "2015-10-23"
+source: "https://www.lexfind.ch/tolv/123377/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -2291,6 +2291,20 @@ pubblico
 CdS
 
 e
+23 cpv. 1
+
+L
+
+6.1.1.1
+
+nulla osta per il rilascio del numero RCC per la
+DSS
+fatturazione LAMal in ambito di moratoria (art. 55a LAMal)
+
+Ufficio di sanità
+
+NO
+
 L
 
 6.1.1.1
@@ -2392,19 +2406,22 @@ L
 6.1.1.1
 
 23 cpv. 1
-misure disciplinari per violazione degli obblighi professionali DSS
-Legge
-da parte di un operatore esercitante una professione
-sanitaria in medica universitaria
 
 DSS, sentito il preavviso della
-Commissione di vigilanza sanitaria
 
 NO
 
+misure disciplinari per violazione degli obblighi professionali DSS
+
+Legge
+da parte di un operatore esercitante una professione
+sanitaria in medica universitaria
 combinazio
 ne con 43
 LPMed
+
+Commissione di vigilanza sanitaria
+
 L
 
 6.1.1.1
@@ -2499,12 +2516,12 @@ combinazio
 ne con 13
 cpv. 3
 Legge sui
-trapianti
 
 Autorità di vigilanza sulle tutele
 
 NO
 
+trapianti
 L
 
 6.1.1.1
@@ -2519,6 +2536,11 @@ Legge sui
 trapianti
 
 DSS
+
+Ufficio di sanità coadiuvato dal Medico NO
+cantonale, salvo i casi di particolare
+gravità, di competenza del Ministero
+pubblico
 
 L
 
@@ -2599,25 +2621,19 @@ L
 6.1.1.1
 
 23 cpv. 1
-Legge
-
-Ufficio di sanità
-
-NO
-
 determinazione delle misure di risanamento da adottare per DSS
+Legge
 i locali in cui il valore limite è superato
-
-Ufficio di sanità coadiuvato dal Medico NO
-cantonale, salvo i casi di particolare
-gravità, di competenza del Ministero
-pubblico
-
 sanitaria in
 combinazio
 ne con 116
 cpv. 1
 ORap
+
+Ufficio di sanità
+
+NO
+
 L
 
 6.1.1.1
@@ -2788,7 +2804,6 @@ L
 63 cpv. 2
 
 concessione autorizzazioni d’esercizio terapisti
-complementari
 
 DSS
 
@@ -2796,6 +2811,7 @@ Ufficio di sanità
 
 NO
 
+complementari
 L
 
 6.1.1.1
@@ -3014,7 +3030,6 @@ sanitaria in formula magistralis, la formula officinalis o una propria
 combinazio formula
 ne con 9
 LATer e 6
-OAM
 
 CdS
 
@@ -3022,6 +3037,7 @@ Ufficio di sanità
 
 NO
 
+OAM
 L
 
 6.1.1.1
@@ -3120,8 +3136,6 @@ L
 90 Legge
 adozione di provvedimenti amministrativi in caso di pericolo CdS
 sanitaria in grave e immediato per la salute
-combinazio
-ne con 58
 
 Farmacista cantonale
 
@@ -3132,6 +3146,8 @@ smercio, della dispensazione e della pubblicità di agenti
 terapeutici; diritto di ottenere prelievi gratuiti; notificazione
 all’Istituto
 
+combinazio
+ne con 58
 cpv. 5
 LATer
 L
@@ -3219,8 +3235,6 @@ perseguimento penale
 sanitaria in
 combinazio
 ne con 90
-cpv. 2, 3
-LATer
 
 Ufficio di sanità coadiuvato dal
 NO
@@ -3230,6 +3244,8 @@ Ministero pubblico
 
 CdS
 
+cpv. 2, 3
+LATer
 L
 
 6.1.1.1
@@ -3425,6 +3441,8 @@ Ufficio dell’abitazione
 
 NO
 
+multe
+
 DL
 
 6.4.10.3
@@ -3438,25 +3456,6 @@ CdS
 Ufficio dell’abitazione
 
 NO
-
-multe
-
-VOLUME 8
-Atto
-
-No.
-
-Art.
-
-Oggetto
-
-L
-
-8.3.1.1
-
-11 cpv. 2
-
-multe
 
 Competenza
 originaria
@@ -3497,6 +3496,23 @@ Reclamo
 fino a fr. 30’000.– DI oltre CdS
 
 NO
+
+VOLUME 8
+Atto
+
+No.
+
+Art.
+
+Oggetto
+
+L
+
+8.3.1.1
+
+11 cpv. 2
+
+multe
 
 DIPARTIMENTO DELLE ISTITUZIONI (DI)
 Atto
@@ -3779,13 +3795,13 @@ L
 
 30
 
-definizione delle zone di valutazione
-
 DI
 
 SMPP
 
 NO
+
+definizione delle zone di valutazione
 
 L
 
@@ -6376,5 +6392,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 155; BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011,
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
-BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472.
-L’allegato è aggiornato al 9 ottobre 2015.
+BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485.
+L’allegato è aggiornato al 23 ottobre 2015.
