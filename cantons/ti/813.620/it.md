@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "813.620"
 title: "Regolamento concernente l’esercizio della professione di psicologo attivo in ambito sanitario e di psicoterapeuta"
 lang: "it"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/105801/it"
+version: "2015-10-23"
+source: "https://www.lexfind.ch/tolv/105808/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20175"
 format: "pdf"
 ---
 
-6.1.4.6
+813.620
+
 Regolamento
 concernente l’esercizio della professione di psicologo attivo in ambito
 sanitario e di psicoterapeuta
@@ -68,9 +69,9 @@ a) Durata e grado d’impiego:
 settimanali);
 – il praticante deve essere impiegato con un grado d’attività di almeno il 50%;
 – deve trattarsi di almeno un periodo continuativo di 6 mesi nella medesima struttura
-
 1
 
+813.620
 – per assenze dovute a vacanze, malattia, servizio militare o congedi vengono bonificati al
 massimo 2/12 del tempo di pratica certificato;
 b) Attività clinica (come da descrizione negli obiettivi):
@@ -97,16 +98,17 @@ esperienza nell’esame clinico, nella valutazione e nella diagnosi, nell’esam
 eventualmente peritale.
 c) Posti di pratica
 1Il posto di pratica clinica deve essere riconosciuto dal Dipartimento, che ne valuta i
-Art. 5
-contenuti proposti con riferimento ai requisiti di cui all’art. 4.
-2Trattandosi di istituti esteri viene valutata su dossier l’equivalenza della pratica ai requisiti di cui
-all’art. 4.
+Art. 51
+contenuti proposti con riferimento ai requisiti di cui all’art. 4, ritenuto che il posto di pratica deve
+disporre di uno psicologo autorizzato al libero esercizio in ambito sanitario.
+2Trattandosi di istituti esteri o situati fuori Cantone viene valutata su dossier l’equivalenza della
+pratica ai requisiti di cui al cpv. 1 e all’articolo 4.
 d) psicologo in formazione
 Art. 6
 Per l’ottenimento dell’autorizzazione quale psicologo in formazione in ambito sanitario è
 sufficiente l’adempimento dei requisiti di cui alle lettere a), c) e d) dell’articolo 3.
-Documentazione da presentare per l’ottenimento
-dell’autorizzazione
+Documentazione da presentare per
+l’ottenimento dell’autorizzazione
 a) psicologo in ambito sanitario
 Art. 7
 La domanda di autorizzazione per l’esercizio dell’attività di psicologo in ambito sanitario
@@ -130,26 +132,32 @@ Decisione
 Art. 9
 consultiva prevista all’art. 17.
 2L’autorizzazione deve essere affissa nello studio affinché gli utenti possano prenderne visione.
-Capitolo terzo
-Psicoterapeuta
+1
 
 2
 
+Art. modificato dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
+
+813.620
+
+Capitolo terzo
+Psicoterapeuta
 Campo d’attività
 Art. 10
 L’attività dello psicoterapeuta consiste nell’applicazione di un trattamento
 scientificamente riconosciuto a persone che necessitano di aiuto, relativamente ai loro problemi, ai
 loro conflitti e disturbi psichici, nell’ambito di una relazione metodicamente elaborata, alfine di
 risolvere o di diminuire questi problemi, conflitti e disturbi psichici.
-Requisiti per l’ottenimento dell’autorizzazione principio
+Requisiti per l’ottenimento
+dell’autorizzazione - principio
 1L’autorizzazione quale psicoterapeuta attivo nel settore privato sotto la propria
 Art. 11
 responsabilità è retta dagli articoli 22 e seguenti LPPsi.
 2L’autorizzazione quale psicoterapeuta attivo nel settore pubblico sotto la propria responsabilità e
 quale psicoterapeuta dipendente è retta, per analogia e riservato l’art. 13, dagli articoli 22 - 26
 LPPsi.
-Documentazione da presentare per l’ottenimento
-dell’autorizzazione
+Documentazione da presentare per
+l’ottenimento dell’autorizzazione
 a) principio
 Art. 12
 La domanda di autorizzazione per l’esercizio dell’attività di psicoterapeuta deve essere
@@ -188,20 +196,23 @@ soddisfare i seguenti requisiti:
 a) disporre di un diploma ai sensi degli articoli 2 e 3 LPPsi se ha iniziato la propria formazione
 dopo il 1° aprile 2013;
 b) essere iscritto ad un percorso di perfezionamento in psicoterapia provvisoriamente o
-definitivamente accreditato o in possesso di una dichiarazione di riconoscimento individuale di
-equivalenza della Commissione federale e avere già terminato i primi due anni di
-perfezionamento;
+definitivamente accreditato. Sono possibili eccezioni per istanti domiciliati in Svizzera che
+conseguono l’intera formazione all’estero, ma intendono rientrare in Svizzera a formazione
+ultimata;2
 c) essere alle dipendenze di uno psicoterapeuta o di un medico psichiatra autorizzati con
 esperienza professionale di almeno cinque anni oppure di un’istituzione sociosanitaria sotto la
 diretta responsabilità di uno psicoterapeuta o un medico psichiatra autorizzati con esperienza
 professionale di almeno cinque anni;
+2
+
+Lett. modificata dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
+3
+
+813.620
 d) godere di buona reputazione;
 e) possedere i requisiti psichici e fisici necessari all’esercizio della professione.
 2Il datore di lavoro dello psicoterapeuta in formazione si assume la responsabilità professionale e
 contrattuale dei trattamenti nei confronti del paziente.
-
-3
-
 Capitolo quarto
 Disposizioni comuni
 Obblighi professionali
@@ -236,22 +247,36 @@ Commissione consultiva
 1Il Dipartimento istituisce una Commissione consultiva di 10 membri, incaricata di:
 Art. 18
 a) dare il proprio avviso su tutte le domande di autorizzazione di esercizio della professione di
-psicologo attivo in ambito sanitario e di psicoterapeuta nel settore pubblico o in formazione, in
-particolare valutando sia dal punto di vista qualitativo sia da quello quantitativo la formazione
-degli operatori. Per l’attività dipendente e il nullaosta per i prestatori di servizi per al massimo
-90 giorni/anno civile è sufficiente il preavviso di due membri della Commissione, a meno che
-questi chiedano che l’istanza venga sottoposta al plenum;
+psicologo attivo in ambito sanitario e sulle domande di autorizzazione di psicologo in
+formazione se il posto di pratica non è riconosciuto, in particolare valutando sia dal punto di
+vista qualitativo sia da quello quantitativo la formazione degli operatori. Per l’autorizzazione
+all’attività dipendente e il nulla osta per i prestatori di servizi per un massimo 90 giorni/anno
+civile è sufficiente il preavviso di due membri della Commissione, a meno che questi chiedano
+che l’istanza venga sottoposta al plenum, mentre le altre autorizzazioni vengono rilasciate
+direttamente dall’Ufficio di sanità;3
 b) pronunciarsi circa il riconoscimento dei posti di pratica e relativi diplomi, attestati e certificati,
 presentati da psicologi in conformità all’art. 5 di questo regolamento;
 c) proporre delimitazioni e modifiche del campo di attività degli psicologi attivi in ambito sanitario
 e psicoterapeuti come pure pronunciarsi sui metodi di trattamento psicoterapeutico;
 d) dare pareri su tutte le questioni attinenti all’esercizio della professione di psicologo attivo in
-ambito sanitario e psicoterapeuta.
+ambito sanitario e psicoterapeuta;
+e) verificare annualmente i dati relativi alle assunzioni di psicologi e psicoterapeuti in
+formazione, con particolare riferimento alle proporzioni di assegnazione degli stage in base ai
+percorsi formativi di provenienza.4
 2Fanno parte della Commissione:
 –
 il Capo Ufficio di sanità
 –
 il Medico cantonale
+3
+4
+
+4
+
+Lett. modificata dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
+Lett. introdotta dal R 21.10.2015; in vigore dal 23.10.2015 - BU 2015, 484.
+
+813.620
 –
 due psicologi e tre psicoterapeuti proposti dalle Associazioni professionali
 –
@@ -267,9 +292,6 @@ elezioni del Consiglio di Stato.
 Capitolo quinto
 Disposizioni transitorie e finali
 Disposizioni transitorie
-
-4
-
 1Agli psicoterapeuti si applicano le disposizioni transitorie di cui all’art 49 LPPsi.
 Art. 19
 2Agli psicologi e psicoterapeuti in formazione che hanno iniziato il loro periodo di pratica prima
@@ -280,7 +302,6 @@ attivo nel settore pubblico o non sotto la propria responsabilità rilasciate pr
 vigore del presente regolamento mantengono la loro validità.
 4Sino al riconoscimento dei posti di pratica di cui all’art. 5, la valutazione del periodo di pratica
 prevista per gli psicologi avviene su dossier secondo i requisiti posti dall’art. 4.
-
 Norma abrogativa
 Art. 20
 Il regolamento concernente l’esercizio
