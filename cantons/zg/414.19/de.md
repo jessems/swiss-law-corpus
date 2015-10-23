@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.19"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2010-10-30"
-source: "https://www.lexfind.ch/tolv/106061/de"
+version: "2015-10-24"
+source: "https://www.lexfind.ch/tolv/106067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20201"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Fachmittelschule
-Vom 4. Dezember 2007 (Stand 30. Oktober 2010)
+Vom 4. Dezember 2007 (Stand 24. Oktober 2015)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 1990 1) und des Gesetzes über die kantonalen Schulen vom 27. September 19902),
@@ -254,18 +254,17 @@ erstattet der Direktion für Bildung und Kultur jährlich Bericht.
 § 16
 Verfahren für die Auswahl der Schulleitungsmitglieder
 1
-Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorin
-bzw. der Prorektor werden von der Direktion für Bildung und Kultur angestellt. Die Funktionen sind auf zwölf Jahre begrenzt. Die Funktion der Rektorin bzw. des Rektors kann befristet verlängert werden.
+Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorinnen
+bzw. die Prorektoren werden von der Direktion für Bildung und Kultur angestellt. *
 2
 Das Auswahlverfahren wird wie folgt durchgeführt:
-a) Die Stelle der Rektorin bzw. des Rektors wird in der Regel öffentlich,
-die Stelle der Prorektorin bzw. des Prorektors wird in der Regel intern
+a) * Die Stellen der Schulleitungsmitglieder werden in der Regel öffentlich
 ausgeschrieben.
 b) Eine Vorbereitungskommission trifft eine Vorauswahl zuhanden der
 Schulkommission. Die Vorbereitungskommission setzt sich paritätisch
 aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mitgliedern der Schulkommission und der Direktion für Bildung und Kultur andererseits zusammen. Ein Mitglied der Schulleitung nimmt mit
 beratender Stimme teil.
-c) Bei Verfahren mit nur interner Ausschreibung hat die Lehrerinnenund Lehrerkonferenz das Recht, zuhanden der Vorbereitungskommission eine konsultative Stellungnahme zu den Bewerberinnen und Bewerbern abzugeben.
+c) * …
 § 17
 Fachschaften bzw. Fachgruppen
 1
@@ -275,13 +274,12 @@ Die Fachschaften bzw. Fachgruppen sind Zusammenschlüsse aller Lehrpersonen, wel
 3
 Die Fachschaften bzw. Fachgruppen treffen sich zur Behandlung von
 Fachfragen mindestens einmal im Semester.
+4
+Die Fachschaften bzw. Fachgruppen haben ein Antragsrecht an die Schulleitung.
 
 6
 
 414.19
-4
-
-Die Fachschaften bzw. Fachgruppen haben ein Antragsrecht an die Schulleitung.
 § 18
 Fachvorstände bzw. Fachgruppenverantwortliche
 1
@@ -315,16 +313,17 @@ Unterrichtsentlastung und Unterstellung zu umschreiben.
 3
 Die Schulleitung kann zur Behandlung von Spezialfragen schulinterne
 Arbeitsgruppen einsetzen.
-
-7
-
-414.19
 § 21
 Lehrerinnen- und Lehrerkonferenz
 1
 Die Lehrpersonen bilden die Lehrerinnen- und Lehrerkonferenz; die Stellvertreterinnen und Stellvertreter haben das Recht, mit beratender Stimme
 teilzunehmen.
+
+7
+
+414.19
 2
+
 Die Konferenz befasst sich mit pädagogischen Fragen, mit der Gestaltung
 des Unterrichts und mit Fragen der Organisation der Schule.
 3
@@ -357,7 +356,12 @@ b) überprüft die Umsetzung der internen Evaluation anhand der Rechenschaftsber
 c) genehmigt das Konzept für die Personalführung;
 d) entscheidet über eine Vertretung der Schülerschaft an ihren Sitzungen;
 e) bewilligt und beaufsichtigt die Schülerinnen- und Schülerberatung;
-
+f)
+legt Höchstansätze für die Beiträge an Sprachaufenthalte, Schul- und
+Klassenlager, Arbeits- und Projektwochen sowie Schul- und Studienreisen fest.
+3
+Die Schulkommission beantragt
+a) die Ausgestaltung und die Organisation des Schulangebotes;
 1)
 
 8
@@ -365,15 +369,11 @@ e) bewilligt und beaufsichtigt die Schülerinnen- und Schülerberatung;
 BGS 414.11
 
 414.19
-f)
+b)
+c)
 
-legt Höchstansätze für die Beiträge an Sprachaufenthalte, Schul- und
-Klassenlager, Arbeits- und Projektwochen sowie Schul- und Studienreisen fest.
-3
-Die Schulkommission beantragt
-a) die Ausgestaltung und die Organisation des Schulangebotes;
-b) die für die Führung und Entwicklung der Schule notwendigen Rahmenbedingungen;
-c) die Anstellung der Mitglieder Schulleitung.
+die für die Führung und Entwicklung der Schule notwendigen Rahmenbedingungen;
+die Anstellung der Mitglieder Schulleitung.
 
 6. Schlussbestimmungen
 § 25
@@ -398,25 +398,41 @@ GS 26, 31
 414.19
 
 Änderungstabelle - Nach Beschluss
+
+10
+
 Beschluss
 04.12.2007
 19.08.2009
 26.10.2010
-
-10
+20.10.2015
+20.10.2015
 
 Inkrafttreten
 01.12.2007
 22.08.2009
 30.10.2010
+24.10.2015
+24.10.2015
+
+20.10.2015
+
+24.10.2015
 
 Element
 Erlass
 § 15 Abs. 4
 § 15 Abs. 3
+§ 16 Abs. 1
+§ 16 Abs. 2,
+a)
+§ 16 Abs. 2,
+c)
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 
@@ -424,6 +440,12 @@ GS Fundstelle
 GS 29, 511
 GS 30, 249
 GS 30, 615
+GS 2015/054
+GS 2015/054
+
+aufgehoben
+
+GS 2015/054
 
 414.19
 
@@ -432,25 +454,40 @@ Element
 Erlass
 § 15 Abs. 3
 § 15 Abs. 4
+§ 16 Abs. 1
+§ 16 Abs. 2, a)
+§ 16 Abs. 2, c)
 
 Beschluss
 04.12.2007
 26.10.2010
 19.08.2009
+20.10.2015
+20.10.2015
+20.10.2015
 
 Inkrafttreten
 01.12.2007
 30.10.2010
 22.08.2009
+24.10.2015
+24.10.2015
+24.10.2015
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 29, 511
 GS 30, 615
 GS 30, 249
+GS 2015/054
+GS 2015/054
+GS 2015/054
 
 11
