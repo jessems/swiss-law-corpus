@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.111"
 title: "Verordnung über die Kantonsschule"
 lang: "de"
-version: "2010-10-30"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.111/versions/947/show_as_json"
+version: "2015-10-24"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.111/versions/1482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19860"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonsschule
 
-Vom 4. Dezember 2007 (Stand 30. Oktober 2010)
+Vom 4. Dezember 2007 (Stand 24. Oktober 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -210,13 +210,13 @@ beschliesst:
 
 ###### § 19 Verfahren für die Auswahl der Schulleitungsmitglieder
 
-<sup>1</sup> Die Direktorin bzw. der Direktor wird vom Regierungsrat, die Rektorinnen und Rektoren werden von der Direktion für Bildung und Kultur angestellt. Die Funktionen sind auf zwölf Jahre begrenzt. Die Funktion der Direktorin bzw. des Direktors kann befristet verlängert werden.
+<sup>1</sup> Die Direktorin bzw. der Direktor wird vom Regierungsrat, die Rektorinnen bzw. die Rektoren werden von der Direktion für Bildung und Kultur angestellt. \*
 
 <sup>2</sup> Das Auswahlverfahren wird wie folgt durchgeführt:
 
-- a) Die Stelle der Direktorin bzw. des Direktors wird in der Regel öffentlich, die Stellen der übrigen Schulleitungsmitglieder werden in der Regel intern ausgeschrieben.
+- a) \* Die Stellen der Schulleitungsmitglieder werden in der Regel öffentlich ausgeschrieben.
 - b) Eine Vorbereitungskommission trifft eine Vorauswahl zuhanden der Schulkommission. Die Vorbereitungskommission setzt sich paritätisch aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mitgliedern der Schulkommission und der Direktion für Bildung und Kultur andererseits zusammen. Ein Mitglied der Schulleitung nimmt mit beratender Stimme teil.
-- c) Bei Verfahren mit nur interner Ausschreibung hat die Lehrerinnen- und Lehrerkonferenz das Recht, zuhanden der Vorbereitungskommission eine konsultative Stellungnahme zu den Bewerberinnen und Bewerbern abzugeben.
+- c) \* …
 
 ###### § 20 Verwaltungsleiterin bzw. Verwaltungsleiter
 
@@ -349,6 +349,9 @@ GS 29, 481
 | 18.08.2009 | 22.08.2009 | § 16 Abs. 3 | aufgehoben | GS 30, 249 |
 | 26.10.2010 | 30.10.2010 | § 16 Abs. 2 | geändert | GS 30, 615 |
 | 26.10.2010 | 30.10.2010 | § 16 Abs. 3 | wieder in Kraft | GS 30, 615 |
+| 20.10.2015 | 24.10.2015 | § 19 Abs. 1 | geändert | GS 2015/054 |
+| 20.10.2015 | 24.10.2015 | § 19 Abs. 2, a) | geändert | GS 2015/054 |
+| 20.10.2015 | 24.10.2015 | § 19 Abs. 2, c) | aufgehoben | GS 2015/054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -358,6 +361,9 @@ GS 29, 481
 | § 16 Abs. 2 | 26.10.2010 | 30.10.2010 | geändert | GS 30, 615 |
 | § 16 Abs. 3 | 18.08.2009 | 22.08.2009 | aufgehoben | GS 30, 249 |
 | § 16 Abs. 3 | 26.10.2010 | 30.10.2010 | wieder in Kraft | GS 30, 615 |
+| § 19 Abs. 1 | 20.10.2015 | 24.10.2015 | geändert | GS 2015/054 |
+| § 19 Abs. 2, a) | 20.10.2015 | 24.10.2015 | geändert | GS 2015/054 |
+| § 19 Abs. 2, c) | 20.10.2015 | 24.10.2015 | aufgehoben | GS 2015/054 |
 
 [^1]: BGS 412.11
 [^2]: BGS 414.11
