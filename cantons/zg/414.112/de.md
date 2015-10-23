@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.112"
 title: "Verordnung über die Kantonsschule Menzingen"
 lang: "de"
-version: "2014-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.112/versions/1343/show_as_json"
+version: "2015-10-24"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.112/versions/1483/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20275"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonsschule Menzingen \*
 
-Vom 4. Dezember 2007 (Stand 1. August 2014)
+Vom 4. Dezember 2007 (Stand 24. Oktober 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -170,13 +170,13 @@ beschliesst:
 
 ###### § 16 Verfahren für die Auswahl der Schulleitungsmitglieder
 
-<sup>1</sup> Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorinnen bzw. Prorektoren werden von der Direktion für Bildung und Kultur angestellt. \*
+<sup>1</sup> Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorinnen bzw. die Prorektoren werden von der Direktion für Bildung und Kultur angestellt. \*
 
 <sup>2</sup> Das Auswahlverfahren wird wie folgt durchgeführt:
 
-- a) \* Die Stelle der Rektorin bzw. des Rektors wird in der Regel öffentlich, die Stellen der Prorektorinnen bzw. der Prorektoren werden in der Regel intern ausgeschrieben.
+- a) \* Die Stellen der Schulleitungsmitglieder werden in der Regel öffentlich ausgeschrieben.
 - b) Eine Vorbereitungskommission trifft eine Vorauswahl zuhanden der Schulkommission. Die Vorbereitungskommission setzt sich paritätisch aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mitgliedern der Schulkommission und der Direktion für Bildung und Kultur andererseits zusammen. Ein Mitglied der Schulleitung nimmt mit beratender Stimme teil.
-- c) Bei Verfahren mit nur interner Ausschreibung hat die Lehrerinnen- und Lehrerkonferenz das Recht, zuhanden der Vorbereitungskommission eine konsultative Stellungnahme zu den Bewerberinnen und Bewerbern abzugeben.
+- c) \* …
 
 ###### § 17 Verwaltungsleiterin bzw. Verwaltungsleiter
 
@@ -302,6 +302,9 @@ GS 29, 499
 | 13.11.2012 | 17.11.2012 | § 16 Abs. 2, a) | geändert | GS 31, 671 |
 | 24.06.2014 | 01.08.2014 | Erlasstitel | geändert | GS 2014/031 |
 | 24.06.2014 | 01.08.2014 | § 1 Abs. 1 | geändert | GS 2014/031 |
+| 20.10.2015 | 24.10.2015 | § 16 Abs. 1 | geändert | GS 2015/054 |
+| 20.10.2015 | 24.10.2015 | § 16 Abs. 2, a) | geändert | GS 2015/054 |
+| 20.10.2015 | 24.10.2015 | § 16 Abs. 2, c) | aufgehoben | GS 2015/054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -314,7 +317,10 @@ GS 29, 499
 | § 15 Abs. 3 | 26.10.2010 | 30.10.2010 | geändert | GS 30, 615 |
 | § 15 Abs. 4 | 18.08.2009 | 22.08.2009 | geändert | GS 30, 249 |
 | § 16 Abs. 1 | 13.11.2012 | 17.11.2012 | geändert | GS 31, 671 |
+| § 16 Abs. 1 | 20.10.2015 | 24.10.2015 | geändert | GS 2015/054 |
 | § 16 Abs. 2, a) | 13.11.2012 | 17.11.2012 | geändert | GS 31, 671 |
+| § 16 Abs. 2, a) | 20.10.2015 | 24.10.2015 | geändert | GS 2015/054 |
+| § 16 Abs. 2, c) | 20.10.2015 | 24.10.2015 | aufgehoben | GS 2015/054 |
 
 [^1]: BGS 412.11
 [^2]: BGS 414.11
