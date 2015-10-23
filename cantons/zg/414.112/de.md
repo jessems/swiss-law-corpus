@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.112"
 title: "Verordnung über die Kantonsschule Menzingen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/106797/de"
+version: "2015-10-24"
+source: "https://www.lexfind.ch/tolv/106807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20275"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Kantonsschule Menzingen *
-Vom 4. Dezember 2007 (Stand 1. August 2014)
+Vom 4. Dezember 2007 (Stand 24. Oktober 2015)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 1990 1) und des Gesetzes über die kantonalen Schulen vom 27. September 19902),
@@ -254,36 +254,40 @@ erstattet der Direktion für Bildung und Kultur jährlich Bericht.
 Verfahren für die Auswahl der Schulleitungsmitglieder
 1
 Die Rektorin bzw. der Rektor wird vom Regierungsrat, die Prorektorinnen
-bzw. Prorektoren werden von der Direktion für Bildung und Kultur angestellt. *
+bzw. die Prorektoren werden von der Direktion für Bildung und Kultur angestellt. *
 2
 Das Auswahlverfahren wird wie folgt durchgeführt:
-a) * Die Stelle der Rektorin bzw. des Rektors wird in der Regel öffentlich,
-die Stellen der Prorektorinnen bzw. der Prorektoren werden in der Regel intern ausgeschrieben.
+a) * Die Stellen der Schulleitungsmitglieder werden in der Regel öffentlich
+ausgeschrieben.
 b) Eine Vorbereitungskommission trifft eine Vorauswahl zuhanden der
 Schulkommission. Die Vorbereitungskommission setzt sich paritätisch
 aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mitgliedern der Schulkommission und der Direktion für Bildung und Kultur andererseits zusammen. Ein Mitglied der Schulleitung nimmt mit
 beratender Stimme teil.
-c) Bei Verfahren mit nur interner Ausschreibung hat die Lehrerinnenund Lehrerkonferenz das Recht, zuhanden der Vorbereitungskommission eine konsultative Stellungnahme zu den Bewerberinnen und Bewerbern abzugeben.
+c) * …
 § 17
 Verwaltungsleiterin bzw. Verwaltungsleiter
 1
 Die Schulverwaltung wird durch eine Verwaltungsleiterin bzw. einen Verwaltungsleiter geführt.
 2
 Die Verwaltungsleiterin bzw. der Verwaltungsleiter ist der Schulleitung unterstellt.
-
-6
-
-414.112
 3
-
 Die Verwaltungsleiterin bzw. der Verwaltungsleiter hat insbesondere folgende Aufgaben: Sie bzw. er
 a) ist im Rahmen der Vorgaben der Schulleitung zuständig für das
 Dienstleistungsangebot der Verwaltung (Sekretariat, Hausdienst, Technische Dienste, Informatik, Mensa);
 b) ist verantwortlich für die Führung des Rechnungswesens, der Personaladministration sowie des Lohn- und Versicherungswesens;
-c) ist zuständig für den Unterhalt, die Überwachung, die schulexterne
+
+6
+
+414.112
+c)
+
+d)
+
+ist zuständig für den Unterhalt, die Überwachung, die schulexterne
 Nutzung und in Zusammenarbeit mit der Schulleitung für die Planung
 und Weiterentwicklung der Infrastruktur der Schule;
-d) unterstützt die Schulleitung in Sicherheitsfragen.
+unterstützt die Schulleitung in Sicherheitsfragen.
+
 § 18
 Fachschaften bzw. Fachgruppen
 1
@@ -310,18 +314,19 @@ c) sind Kontaktpersonen zwischen Fachschaft und dem zuständigen Mitglied der Sc
 d) sind verantwortlich für das Budget gegenüber dem zuständigen Mitglied der Schulleitung;
 e) sind verantwortlich für die Führung der Assistentin bzw. des Assistenten, sofern eine Assistentin bzw. ein Assistent in der Fachschaft bzw.
 Fachgruppe angestellt ist;
-7
-
-414.112
 3
-
 Die Schulleitung kann den Fachvorständen bzw. Fachgruppenverantwortlichen weitere Aufgaben übertragen.
 § 20
 Mentorat
 1
 Neue Lehrpersonen werden durch einen Mentor bzw. eine Mentorin begleitet.
+7
+
+414.112
 2
+
 Die Schulleitung erlässt ein Mentoratsreglement.
+
 § 21
 Projekte
 1
@@ -358,14 +363,14 @@ Alle Lehrpersonen, die Schülerinnen und Schüler einer Klasse in obligatorische
 2
 Sie behandelt pädagogische und organisatorische Fragen der betreffenden
 Klasse.
-
-8
-
-414.112
 § 24
 Klassenlehrpersonen
 1
 Jede Klasse wird von einer Klassenlehrperson betreut. Die Schulleitung erlässt ein Reglement über die Aufgaben der Klassenlehrpersonen.
+
+8
+
+414.112
 § 25
 Klassenvertretung
 1
@@ -395,13 +400,6 @@ Führung von Schwerpunkt- und Ergänzungsfächern am Gymnasium;
 b) die für die Führung und Entwicklung der Schule notwendigen Rahmenbedingungen;
 c) die Anstellung der Mitglieder Schulleitung.
 
-1)
-
-BGS 414.11
-
-9
-
-414.112
 6. Schlussbestimmungen
 § 27
 Übergangsbestimmung
@@ -411,14 +409,22 @@ Kanton Zug angestellt worden sind und die Bedingungen von § 11 Abs. 3
 nicht erfüllen, bleibt das bisherige Anstellungsverhältnis bestehen.
 2
 § 11 ist innert drei Jahren seit Inkrafttreten dieser Verordnung umzusetzen.
+
+1)
+
+BGS 414.11
+
+9
+
+414.112
 § 28
 Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. Dezember 2007 in Kraft. Gleichzeitig
 wird die Verordnung über das Kantonale Gymnasium Menzingen vom
-9. Juli 20021) aufgehoben.
+9. Juli 20022) aufgehoben.
 
-1)
+2)
 
 10
 
@@ -434,8 +440,6 @@ Beschluss
 13.11.2012
 13.11.2012
 13.11.2012
-24.06.2014
-24.06.2014
 
 Inkrafttreten
 01.12.2007
@@ -444,8 +448,20 @@ Inkrafttreten
 17.11.2012
 17.11.2012
 17.11.2012
+
+24.06.2014
+24.06.2014
+20.10.2015
+20.10.2015
+
 01.08.2014
 01.08.2014
+24.10.2015
+24.10.2015
+
+20.10.2015
+
+24.10.2015
 
 Element
 Erlass
@@ -453,14 +469,18 @@ Erlass
 § 15 Abs. 3
 § 15 Abs. 2
 § 16 Abs. 1
-§ 16 Abs. 2, a)
+§ 16 Abs. 2,
+a)
 Erlasstitel
 § 1 Abs. 1
+§ 16 Abs. 1
+§ 16 Abs. 2,
+a)
+§ 16 Abs. 2,
+c)
 
 Änderung
 Erstfassung
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -474,8 +494,20 @@ GS 30, 615
 GS 31, 671
 GS 31, 671
 GS 31, 671
+
+geändert
+geändert
+geändert
+geändert
+
 GS 2014/031
 GS 2014/031
+GS 2015/054
+GS 2015/054
+
+aufgehoben
+
+GS 2015/054
 
 11
 
@@ -490,7 +522,10 @@ Erlasstitel
 § 15 Abs. 3
 § 15 Abs. 4
 § 16 Abs. 1
+§ 16 Abs. 1
 § 16 Abs. 2, a)
+§ 16 Abs. 2, a)
+§ 16 Abs. 2, c)
 
 12
 
@@ -502,7 +537,10 @@ Beschluss
 26.10.2010
 18.08.2009
 13.11.2012
+20.10.2015
 13.11.2012
+20.10.2015
+20.10.2015
 
 Inkrafttreten
 01.12.2007
@@ -512,7 +550,10 @@ Inkrafttreten
 30.10.2010
 22.08.2009
 17.11.2012
+24.10.2015
 17.11.2012
+24.10.2015
+24.10.2015
 
 Änderung
 Erstfassung
@@ -523,6 +564,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 29, 499
@@ -532,4 +576,7 @@ GS 31, 671
 GS 30, 615
 GS 30, 249
 GS 31, 671
+GS 2015/054
 GS 31, 671
+GS 2015/054
+GS 2015/054
