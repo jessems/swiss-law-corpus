@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.111"
 title: "Verordnung über die Kantonsschule"
 lang: "de"
-version: "2010-10-30"
-source: "https://www.lexfind.ch/tolv/102582/de"
+version: "2015-10-24"
+source: "https://www.lexfind.ch/tolv/102584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19860"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Kantonsschule
-Vom 4. Dezember 2007 (Stand 30. Oktober 2010)
+Vom 4. Dezember 2007 (Stand 24. Oktober 2015)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 1990 1) und des Gesetzes über die kantonalen Schulen vom 27. September 19902),
@@ -338,18 +338,16 @@ erstatten der Direktorin bzw. dem Direktor jährlich Bericht.
 § 19
 Verfahren für die Auswahl der Schulleitungsmitglieder
 1
-Die Direktorin bzw. der Direktor wird vom Regierungsrat, die Rektorinnen
-und Rektoren werden von der Direktion für Bildung und Kultur angestellt.
-Die Funktionen sind auf zwölf Jahre begrenzt. Die Funktion der Direktorin
-bzw. des Direktors kann befristet verlängert werden.
+Die Direktorin bzw. der Direktor wird vom Regierungsrat, die Rektorinnen bzw. die Rektoren werden von der Direktion für Bildung und Kultur angestellt. *
 2
 Das Auswahlverfahren wird wie folgt durchgeführt:
-a) Die Stelle der Direktorin bzw. des Direktors wird in der Regel öffentlich, die Stellen der übrigen Schulleitungsmitglieder werden in der Regel intern ausgeschrieben.
+a) * Die Stellen der Schulleitungsmitglieder werden in der Regel öffentlich
+ausgeschrieben.
 b) Eine Vorbereitungskommission trifft eine Vorauswahl zuhanden der
 Schulkommission. Die Vorbereitungskommission setzt sich paritätisch
 aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mitgliedern der Schulkommission und der Direktion für Bildung und Kultur andererseits zusammen. Ein Mitglied der Schulleitung nimmt mit
 beratender Stimme teil.
-c) Bei Verfahren mit nur interner Ausschreibung hat die Lehrerinnenund Lehrerkonferenz das Recht, zuhanden der Vorbereitungskommission eine konsultative Stellungnahme zu den Bewerberinnen und Bewerbern abzugeben.
+c) * …
 § 20
 Verwaltungsleiterin bzw. Verwaltungsleiter
 1
@@ -363,19 +361,14 @@ Die Verwaltungsleiterin bzw. der Verwaltungsleiter hat insbesondere folgende Auf
 a) vertritt das Verwaltungspersonal in der Schulleitung;
 b) ist im Rahmen der Vorgaben der Direktorin bzw. des Direktors zuständig für das Dienstleistungsangebot der Verwaltung (Sekretariat, Hausdienst, Technische Dienste, Informatik, Mensa);
 c) ist verantwortlich für die Führung des Rechnungswesens, der Personaladministration sowie des Lohn- und Versicherungswesens;
+d) ist zuständig für den Unterhalt, die Überwachung, die schulexterne
+Nutzung und in Zusammenarbeit mit der Schulleitung für die Planung
+und Weiterentwicklung der Infrastruktur der Schule;
+e) unterstützt die Direktorin bzw. den Direktor in Sicherheitsfragen.
 
 8
 
 414.111
-d)
-
-e)
-
-ist zuständig für den Unterhalt, die Überwachung, die schulexterne
-Nutzung und in Zusammenarbeit mit der Schulleitung für die Planung
-und Weiterentwicklung der Infrastruktur der Schule;
-unterstützt die Direktorin bzw. den Direktor in Sicherheitsfragen.
-
 § 21
 Fachschaften
 1
@@ -415,15 +408,15 @@ g) sind in Zusammenarbeit mit der Verwaltungsleiterin bzw. dem Verwaltungsleiter
 Assistenten, sofern eine Assistentin bzw. ein Assistent in der Fachschaft angestellt ist;
 4
 Die zuständige Rektorin bzw. der zuständige Rektor kann den Fachvorständen weitere Aufgaben übertragen.
-9
-
-414.111
 § 23
 Mentorat
 1
 Junglehrerinnen und -lehrer werden durch einen Mentor bzw. eine Mentorin begleitet.
 2
 Die Schulleitung erlässt ein Mentoratsreglement.
+9
+
+414.111
 § 24
 Projekte
 1
@@ -464,14 +457,13 @@ Klasse.
 Klassenlehrpersonen
 1
 Jede Klasse wird von einer Klassenlehrperson betreut. Die Schulleitung erlässt ein Reglement über die Aufgaben der Klassenlehrpersonen.
-10
-
-414.111
 § 28
 Klassenvertretung
 1
 Jede Klasse wählt eine Klassenvertretung mit der Aufgabe, die Klasse gegenüber den Lehrpersonen und der zuständigen Rektorin bzw. dem zuständigen Rektor zu vertreten.
+10
 
+414.111
 5. Schulkommission
 § 29
 Aufgaben
@@ -495,6 +487,13 @@ Führung von Schwerpunkt- und Ergänzungsfächern am Gymnasium;
 b) die für die Führung und Entwicklung der Schule notwendigen Rahmenbedingungen;
 c) die Anstellung der Mitglieder der Schulleitung.
 
+1)
+
+BGS 414.11
+
+11
+
+414.111
 6. Schlussbestimmungen
 § 30
 Übergangsbestimmung
@@ -504,21 +503,13 @@ Kanton Zug angestellt worden sind und die Bedingungen von § 11 Abs. 3
 nicht erfüllen, bleibt das bisherige Anstellungsverhältnis bestehen.
 2
 § 11 ist innert drei Jahren seit Inkrafttreten dieser Verordnung umzusetzen.
-
-1)
-
-BGS 414.11
-
-11
-
-414.111
 § 31
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Dezember 2007 in Kraft. Gleichzeitig wird
-die Verordnung über die Kantonsschule vom 26. August 19972) aufgehoben.
+die Verordnung über die Kantonsschule vom 26. August 19971) aufgehoben.
 
-2)
+1)
 
 12
 
@@ -532,30 +523,51 @@ Beschluss
 18.08.2009
 26.10.2010
 26.10.2010
+20.10.2015
+20.10.2015
 
 Inkrafttreten
 01.12.2007
 22.08.2009
 30.10.2010
 30.10.2010
+24.10.2015
+24.10.2015
+
+20.10.2015
+
+24.10.2015
 
 Element
 Erlass
 § 16 Abs. 3
 § 16 Abs. 2
 § 16 Abs. 3
+§ 19 Abs. 1
+§ 19 Abs. 2,
+a)
+§ 19 Abs. 2,
+c)
 
 Änderung
 Erstfassung
 aufgehoben
 geändert
 wieder in Kraft
+geändert
+geändert
 
 GS Fundstelle
 GS 29, 481
 GS 30, 249
 GS 30, 615
 GS 30, 615
+GS 2015/054
+GS 2015/054
+
+aufgehoben
+
+GS 2015/054
 
 13
 
@@ -567,6 +579,9 @@ Erlass
 § 16 Abs. 2
 § 16 Abs. 3
 § 16 Abs. 3
+§ 19 Abs. 1
+§ 19 Abs. 2, a)
+§ 19 Abs. 2, c)
 
 14
 
@@ -575,21 +590,33 @@ Beschluss
 26.10.2010
 18.08.2009
 26.10.2010
+20.10.2015
+20.10.2015
+20.10.2015
 
 Inkrafttreten
 01.12.2007
 30.10.2010
 22.08.2009
 30.10.2010
+24.10.2015
+24.10.2015
+24.10.2015
 
 Änderung
 Erstfassung
 geändert
 aufgehoben
 wieder in Kraft
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 29, 481
 GS 30, 615
 GS 30, 249
 GS 30, 615
+GS 2015/054
+GS 2015/054
+GS 2015/054
