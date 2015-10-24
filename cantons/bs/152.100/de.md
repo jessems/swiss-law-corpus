@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2013-04-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/2546/show_as_json"
+version: "2015-10-25"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/3604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 28. April 2013)
+Vom 29. Juni 2006 (Stand 25. Oktober 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -198,7 +198,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Wer sich in beleidigender Weise äussert oder die Verhandlungen stört, ist vom Präsidium zur Ordnung zu rufen. Dieses entzieht Votierenden, die in der gleichen Sitzung zum zweiten Mal zur Ordnung gerufen werden, gleichzeitig das Wort.
 
-<sup>2</sup> Das Präsidium fordert Mitglieder, die fortgesetzt die Ordnung stören, auf, den Saal zu verlassen. Kommt ein Mitglied dieser Aufforderung nicht nach, beschliesst das Plenum über den Ausschluss für die Dauer der Sitzung. Weigern sich Ausgeschlossene, den Saal zu verlassen, lässt sie das Präsidium abführen.
+<sup>2</sup> Das Präsidium fordert Mitglieder, die fortgesetzt die Ordnung stören, auf, den Saal zu verlassen. Eine Rückkehr ist frühestens auf den folgenden Sitzungshalbtag möglich. Kommt ein Mitglied der Aufforderung zum Verlassen des Saales nicht nach, beschliesst das Plenum über den Ausschluss für die Dauer der Sitzung. Weigern sich Ausgeschlossene, den Saal zu verlassen, lässt sie das Präsidium abführen. \*
 
 <sup>3</sup> Im Falle der Ruhestörung ist das Präsidium befugt, die Sitzung zu unterbrechen oder zu vertagen.
 
@@ -251,9 +251,11 @@ erlässt folgendes Gesetz:
 
 <sup>4</sup> Die Präsidentin oder der Präsident stimmt nicht mit, gibt jedoch bei Stimmengleichheit den Stichentscheid. In diesem Falle hat sie oder er das Recht, den Stichentscheid zu begründen.
 
-###### § 29 Mehr; Aufhebung der Immunität; Dringlichkeitserklärung; Überschreitung der Budgetvorgabe
+###### § 29 Mehr \*
 
 <sup>1</sup> Sofern Verfassung und Gesetz nichts anderes festlegen, entscheidet das einfache Mehr der Stimmen
+
+<sup>1<sup>bis</sup></sup> Benötigt ein Beschluss zwei Drittel der Stimmen, bleiben die Enthaltungen unberücksichtigt. \*
 
 <sup>2</sup> Die Beschlussfassung über die Aufhebung der Immunität gemäss § 79 Abs. 2 der Kantonsverfassung sowie über die dringliche Inkraftsetzung eines Gesetzes oder Beschlusses gemäss § 84 der Kantonsverfassung bedarf der Zustimmung von zwei Dritteln der anwesenden Mitglieder. \*
 
@@ -309,9 +311,11 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Der Regierungsrat unterrichtet das Ratsbüro, wenn Verhandlungen über wichtige der Genehmigung des Grossen Rates unterliegende Staatsverträge bevorstehen.
 
-<sup>2</sup> Das Ratsbüro stellt dem Grossen Rat beförderlich Antrag, welche Kommission den Regierungsrat bei der Vorbereitung begleiten soll oder dass auf eine Begleitung der Vertragsverhandlungen von Seiten des Grossen Rates zu verzichten sei.
+<sup>1<sup>bis</sup></sup> Das Ratsbüro entscheidet über eine parlamentarische Begleitung und Beratung des Regierungsrates bei der Vorbereitung wichtiger Staatsverträge, die der Genehmigung des Grossen Rates unterliegen. \*
 
-<sup>3</sup> Der Grosse Rat trifft seinen Entscheid ohne Verzug.
+<sup>2</sup> Das Ratsbüro informiert die für die Begleitung der Vertragsverhandlungen zuständige Kommission ohne Verzug. \*
+
+<sup>3</sup> Wo die Vertragsverhandlungen durch eine Meldung und ein Verfahren gemäss Abs. 1 und 2 gefährdet würden, unterrichtet der Regierungsrat das Ratspräsidium. Das Ratspräsidium begleitet die Verhandlungen zusammen mit dem zuständigen Kommissionspräsidium. \*
 
 ###### § 39 Initiativen
 
@@ -327,7 +331,7 @@ erlässt folgendes Gesetz:
 
 ###### § 41 Begnadigungsgesuche
 
-<sup>1</sup> Begnadigungsgesuche werden nach den Vorschriften des Gesetzes über Strafvollzug und Begnadigung[^3] behandelt.
+<sup>1</sup> Begnadigungsgesuche werden nach den Vorschriften des Gesetzes über die Begnadigung behandelt. \*
 
 # 3. Instrumentarium
 
@@ -415,7 +419,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Jedes Mitglied des Grossen Rates oder die ständigen Kommissionen haben das Recht, die Einreichung einer Standesinitiative zu beantragen. \*
 
-<sup>2</sup> Der Antrag muss ausformuliert eingereicht werden. \*
+<sup>2</sup> Der Antrag muss ausformuliert und begründet eingereicht werden. \*
 
 <sup>3</sup> Der Grosse Rat bereinigt den Antrag. Danach darf er nicht mehr abgeändert werden. \*
 
@@ -475,7 +479,7 @@ erlässt folgendes Gesetz:
 
 <sup>2</sup> Die Protokolle der Kommissionen stehen nur den Mitgliedern der Kommission sowie den zu den Kommissionsverhandlungen beigezogenen Mitgliedern des Regierungsrates und Vertretern der Verwaltung zur Verfügung. Sie sind vertraulich zu behandeln und dürfen weder ganz noch auszugsweise an andere Ratsmitglieder oder an Dritte weitergegeben werden. Ausnahmen können während der Kommissionsarbeit von der Kommission, nach Abschluss der Kommissionsarbeit vom Ratsbüro des Grossen Rates beschlossen werden.
 
-<sup>3</sup> Die Kommissionsmitglieder sind berechtigt, ihre Fraktion über den Gang der Verhandlungen im Allgemeinen und die Beschlüsse der Kommission zu orientieren.
+<sup>3</sup> Die Kommissionsmitglieder sind berechtigt, ihre Fraktion über den Gang der Verhandlungen im Allgemeinen und die Beschlüsse der Kommission zu orientieren. Diese Informationen unterstehen ebenfalls der Vertraulichkeit. \*
 
 <sup>4</sup> Die Kommission kann beschliessen, bestimmte Fragen den Fraktionen zur Vernehmlassung zu unterbreiten.
 
@@ -590,7 +594,7 @@ erlässt folgendes Gesetz:
 
 ###### § 74 Begnadigungskommission
 
-<sup>1</sup> Tätigkeit und Befugnisse der Begnadigungskommission sind im Gesetz über Strafvollzug und Begnadigung[^4] geregelt.
+<sup>1</sup> Tätigkeit und Befugnisse der Begnadigungskommission sind im Gesetz über die Begnadigung geregelt. \*
 
 ###### § 75 Disziplinarkommission für die Gerichte und die Staatsanwaltschaft
 
@@ -638,7 +642,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Die parlamentarische Untersuchungskommission ist befugt, Sachverständige beizuziehen, Augenscheine durchzuführen und von Privatpersonen schriftliche und mündliche Auskünfte einzuholen.
 
-<sup>2</sup> Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären, so kann die parlamentarische Untersuchungskommission die förmliche Zeugeneinvernahme veranlassen. Dabei finden die Bestimmungen der Strafprozessordnung[^5] und des schweizerischen Strafgesetzbuches Anwendung. Soweit Privatpersonen der Zeugnispflicht unterliegen, haben sie die in ihren Händen befindlichen Akten herauszugeben.
+<sup>2</sup> Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären, so kann die parlamentarische Untersuchungskommission die förmliche Zeugeneinvernahme veranlassen. Dabei finden die Bestimmungen der Strafprozessordnung[^3] und des schweizerischen Strafgesetzbuches Anwendung. Soweit Privatpersonen der Zeugnispflicht unterliegen, haben sie die in ihren Händen befindlichen Akten herauszugeben.
 
 <sup>3</sup> Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 
@@ -700,7 +704,7 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup>
 
-- a) Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 1941 wird wie folgt geändert:[^6]
+- a) Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 1941 wird wie folgt geändert:[^4]
 - b) Das Reglement zu den §§ 40 und 43 des Gesetzes über die Geschäftsordnung des Grossen Rates vom 29. Juni 1983 wird aufgehoben.
 - c) Das Gesetz über die Geschäftsordnung des Grossen Rates (GO) vom 24. März 1988 wird aufgehoben.
 
@@ -751,7 +755,6 @@ KB 05.07.2006
 | 14.03.2012 | 01.04.2012 | § 68 | totalrevidiert | - |
 | 14.03.2012 | 01.04.2012 | § 71 Abs. 1, lit. b) | geändert | - |
 | 17.10.2012 | 01.02.2013 | § 2 Abs. 2 | aufgehoben | - |
-| 17.10.2012 | 01.02.2013 | § 52 Abs. 2 | geändert | - |
 | 17.10.2012 | 01.02.2013 | § 52 Abs. 3 | geändert | - |
 | 17.10.2012 | 01.02.2013 | § 52 Abs. 4 | geändert | - |
 | 17.10.2012 | 01.02.2013 | Titel (4.)IV. | geändert | - |
@@ -760,6 +763,16 @@ KB 05.07.2006
 | 13.03.2013 | 28.04.2013 | § 18 Abs. 1 | geändert | - |
 | 13.03.2013 | 28.04.2013 | § 18 Abs. 2, lit. f) | geändert | - |
 | 13.03.2013 | 28.04.2013 | § 18 Abs. 2, lit. i) | eingefügt | - |
+| 09.09.2015 | 25.10.2015 | § 21 Abs. 2 | geändert | KB 12.09.2015 |
+| 09.09.2015 | 25.10.2015 | § 29 | Titel geändert | KB 12.09.2015 |
+| 09.09.2015 | 25.10.2015 | § 29 Abs. 1<sup>bis</sup> | eingefügt | KB 12.09.2015 |
+| 09.09.2015 | 25.10.2015 | § 38 Abs. 1<sup>bis</sup> | eingefügt | KB 12.09.2015 |
+| 09.09.2015 | 25.10.2015 | § 38 Abs. 2 | geändert | KB 12.09.2015 |
+| 09.09.2015 | 25.10.2015 | § 38 Abs. 3 | geändert | KB 12.09.2015 |
+| 09.09.2015 | 25.10.2015 | § 41 Abs. 1 | geändert | KB 12.09.2015 |
+| 09.09.2015 | 25.10.2015 | § 52 Abs. 2 | geändert | KB 12.09.2015 |
+| 09.09.2015 | 25.10.2015 | § 60 Abs. 3 | geändert | KB 12.09.2015 |
+| 09.09.2015 | 25.10.2015 | § 74 Abs. 1 | geändert | KB 12.09.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -778,22 +791,30 @@ KB 05.07.2006
 | § 18 Abs. 1 | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 18 Abs. 2, lit. f) | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 18 Abs. 2, lit. i) | 13.03.2013 | 28.04.2013 | eingefügt | - |
+| § 21 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 23 | 07.12.2011 | 06.06.2012 | Titel geändert | - |
 | § 23 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
+| § 29 | 09.09.2015 | 25.10.2015 | Titel geändert | KB 12.09.2015 |
+| § 29 Abs. 1<sup>bis</sup> | 09.09.2015 | 25.10.2015 | eingefügt | KB 12.09.2015 |
 | § 29 Abs. 2 | 07.12.2011 | 06.06.2012 | geändert | - |
 | § 30 | 07.12.2011 | 06.06.2012 | aufgehoben | - |
 | § 35 | 07.01.2009 | 17.05.2009 | totalrevidiert | - |
 | § 37 | 14.03.2012 | 01.04.2012 | totalrevidiert | - |
+| § 38 Abs. 1<sup>bis</sup> | 09.09.2015 | 25.10.2015 | eingefügt | KB 12.09.2015 |
+| § 38 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
+| § 38 Abs. 3 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
+| § 41 Abs. 1 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 46 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 46 Abs. 2 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 47 Abs. 1 | 07.01.2009 | 17.05.2009 | geändert | - |
 | § 48 | 07.01.2009 | 17.05.2009 | aufgehoben | - |
 | § 52 Abs. 1 | 12.11.2008 | 01.02.2009 | geändert | - |
-| § 52 Abs. 2 | 17.10.2012 | 01.02.2013 | geändert | - |
+| § 52 Abs. 2 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 52 Abs. 3 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 52 Abs. 4 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 52 Abs. 5 | 12.11.2008 | 01.02.2009 | geändert | - |
 | § 55 | 12.11.2008 | 01.02.2009 | eingefügt | - |
+| § 60 Abs. 3 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 63 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 63 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
 | § 63a | 11.05.2011 | 01.02.2013 | eingefügt | - |
@@ -803,6 +824,7 @@ KB 05.07.2006
 | § 71 Abs. 1, lit. b) | 14.03.2012 | 01.04.2012 | geändert | - |
 | § 72 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | § 72 Abs. 3 | 11.05.2011 | 01.02.2013 | eingefügt | - |
+| § 74 Abs. 1 | 09.09.2015 | 25.10.2015 | geändert | KB 12.09.2015 |
 | § 82 Abs. 2 | 11.05.2011 | 01.02.2013 | geändert | - |
 | Titel (4.)IV. | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 85 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
@@ -810,7 +832,5 @@ KB 05.07.2006
 
 [^1]: SG 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^3]: § 41: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Begnadigungsgesetz vom 13. 12. 2007 (SG 258.100).
-[^4]: § 74: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Begnadigungsgesetz vom 13. 12. 2007 (SG 258.100).
-[^5]: § 80 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
-[^6]: § 87: Diese Änderung wird hier nicht abgedruckt.
+[^3]: § 80 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
+[^4]: § 87: Diese Änderung wird hier nicht abgedruckt.
