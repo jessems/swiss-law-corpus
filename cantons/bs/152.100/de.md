@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2013-04-28"
-source: "https://www.lexfind.ch/tolv/10778/de"
+version: "2015-10-25"
+source: "https://www.lexfind.ch/tolv/10780/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Geschäftsordnung des Grossen Rates
 152.100
 
 Gesetz über die Geschäftsordnung des Grossen Rates (GO)
-Vom 29. Juni 2006 (Stand 28. April 2013)
+Vom 29. Juni 2006 (Stand 25. Oktober 2015)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 99 der Verfassung des Kantons Basel-Stadt vom 23.
 März 2005 1), nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Verfassung Nr. 06.5165.02 vom 23.
@@ -27,7 +27,8 @@ erlässt folgendes Gesetz:
 
 Einberufung
 
-Der Grosse Rat wird von seiner Präsidentin oder seinem Präsidenten einberufen.
+Der Grosse Rat wird von seiner Präsidentin oder seinem Präsidenten
+einberufen.
 2
 Er tagt, sooft es die Geschäfte erfordern.
 3
@@ -37,8 +38,7 @@ wenn ein Viertel der Mitglieder des Grossen Rates, der Regierungsrat oder beide 
 und Riehen zusammen dies unter Angabe des vom Grossen
 Rat zu behandelnden in seine Zuständigkeit fallenden Geschäfts verlangen;
 b)
-auf eigenen Beschluss, um das Gemeinwesen betreffende
-Fragen zu beraten oder sich über solche unterrichten zu lassen.
+auf eigenen Beschluss, um das Gemeinwesen betreffende Fragen zu beraten oder sich über solche unterrichten zu lassen.
 1
 
 § 2.
@@ -74,8 +74,7 @@ Geschäftsnr. 12.5238.)
 
 Grosser Rat / Ombudsman
 
-Den akkreditierten Medienschaffenden werden nach Möglichkeit
-geeignete Plätze zur Verfügung gestellt.
+Den akkreditierten Medienschaffenden werden nach Möglichkeit geeignete Plätze zur Verfügung gestellt.
 2
 
 § 4.
@@ -192,8 +191,7 @@ Bildung einer Fraktion
 Zur Bildung einer Fraktion sind mindestens fünf Ratsmitglieder erforderlich.
 1
 
-§ 9 Titel in der Fassung des GRB vom 5. 12. 2007 (wirksam seit 1. 2. 2009;
-Bericht des Ratsbüros Nr. 07.5236.01).
+§ 9 Titel in der Fassung des GRB vom 5. 12. 2007 (wirksam seit 1. 2. 2009; Bericht des Ratsbüros Nr. 07.5236.01).
 5)
 § 9 Abs. 3 beigefügt durch GRB vom 5. 12. 2007 (wirksam seit 1. 2. 2009; Bericht des Ratsbüros Nr. 07.5236.01).
 6)
@@ -226,8 +224,8 @@ Vertretung nach Fraktionsstärke
 Bei der Bestellung der ständigen und der besonderen Kommissionen
 sind die Fraktionen im Verhältnis ihrer Stärke zu berücksichtigen.
 Diese Zusammensetzung bleibt während der gesamten Amtsperiode
-unverändert. Massgebend ist die Fraktionsstärke am 31. Dezember
-vor Beginn der Amtsperiode, vorbehältlich § 63 Abs. 3. 9)
+unverändert. Massgebend ist die Fraktionsstärke am 31. Dezember vor
+Beginn der Amtsperiode, vorbehältlich § 63 Abs. 3. 9)
 2
 … 10)
 3
@@ -282,16 +280,15 @@ Geschäftsordnung des Grossen Rates
 
 152.100
 
-Die Vertretung von Frauen und Männern ist bei der Wahl in das
-Präsidium angemessen zu berücksichtigen. Frauen und Männer müssen in jeder Amtsperiode mit mindestens einer Grossratspräsidentin
-oder einem Grossratspräsidenten vertreten sein.
+Die Vertretung von Frauen und Männern ist bei der Wahl in das Präsidium angemessen zu berücksichtigen. Frauen und Männer müssen in
+jeder Amtsperiode mit mindestens einer Grossratspräsidentin oder einem Grossratspräsidenten vertreten sein.
 3
 
 § 17.
 
 Wahl des Ratsbüros
 
-Das Ratsbüro wird in der ersten Sitzung einer Amtsperiode für deren Dauer gewählt. Es besteht aus der jeweiligen Präsidentin oder
+Das Ratsbüro wird in der ersten Sitzung einer Amtsperiode für de ren Dauer gewählt. Es besteht aus der jeweiligen Präsidentin oder
 dem jeweiligen Präsidenten, der Statthalterin oder dem Statthalter sowie fünf weiteren Mitgliedern.
 2
 Die abtretende Präsidentin oder der abtretende Präsident bleibt
@@ -337,8 +334,8 @@ Parlamentsdienstes vor und wählt dessen übrige Mitarbeiterinnen und Mitarbeite
 
 13)
 
-§ 18 Abs. 1 in der Fassung des GRB vom 13. 3. 2013 (wirksam seit 28. 4.
-2013; Geschäftsnr. 12.1046).
+§ 18 Abs. 1 in der Fassung des GRB vom 13. 3. 2013 (wirksam seit 28. 4. 2013;
+Geschäftsnr. 12.1046).
 § 18 Abs. 2 lit. f in der Fassung des GRB vom 13. 3. 2013 (wirksam seit 28. 4.
 2013; Geschäftsnr. 12.1046).
 
@@ -358,12 +355,14 @@ es entscheidet über die Einreihung der Stellen sowie ad personam-Einreihungen d
 zugeordneten Dienste.
 Parlamentsdienst
 
-Der Grosse Rat verfügt über einen von der übrigen Staatsverwaltung unabhängigen Parlamentsdienst.
+Der Grosse Rat verfügt über einen von der übrigen Staatsverwaltung
+unabhängigen Parlamentsdienst.
 2
 Der Parlamentsdienst ist dem Ratsbüro unterstellt und befolgt dessen Weisungen.
 3
 Der Grosse Rat schafft die erforderlichen Personalstellen. Er legt in
-einem Reglement Organisation, Aufgaben, Leitung und Unterstellung des Personals fest.
+einem Reglement Organisation, Aufgaben, Leitung und Unterstellung
+des Personals fest.
 4
 Leitung und Personal des Parlamentsdienstes unterstehen dem
 kantonalen Personalrecht, sofern der Grosse Rat im Reglement nichts
@@ -394,9 +393,6 @@ Wahrung der Ordnung
 
 Wer sich in beleidigender Weise äussert oder die Verhandlungen
 stört, ist vom Präsidium zur Ordnung zu rufen. Dieses entzieht Votierenden, die in der gleichen Sitzung zum zweiten Mal zur Ordnung gerufen werden, gleichzeitig das Wort.
-2
-Das Präsidium fordert Mitglieder, die fortgesetzt die Ordnung stören, auf, den Saal zu verlassen. Kommt ein Mitglied dieser Aufforde rung nicht nach, beschliesst das Plenum über den Ausschluss für die
-Dauer der Sitzung. Weigern sich Ausgeschlossene, den Saal zu verlassen, lässt sie das Präsidium abführen.
 1
 
 14)
@@ -410,12 +406,15 @@ Geschäftsordnung des Grossen Rates
 
 152.100
 
-Im Falle der Ruhestörung ist das Präsidium befugt, die Sitzung zu
-unterbrechen oder zu vertagen.
+Das Präsidium fordert Mitglieder, die fortgesetzt die Ordnung stören, auf, den Saal zu verlassen. Eine Rückkehr ist frühestens auf den
+folgenden Sitzungshalbtag möglich. Kommt ein Mitglied der Aufforderung zum Verlassen des Saales nicht nach, beschliesst das Plenum
+über den Ausschluss für die Dauer der Sitzung. Weigern sich Ausgeschlossene, den Saal zu verlassen, lässt sie das Präsidium abführen. 15)
+3
+Im Falle der Ruhestörung ist das Präsidium befugt, die Sitzung zu unterbrechen oder zu vertagen.
 4
 Das Präsidium kann Ruhestörende von der Tribüne weisen oder die
 ganze Tribüne räumen lassen.
-3
+2
 
 2. Behandlung der Geschäfte
 (2.)I. Allgemeines
@@ -436,13 +435,13 @@ Grossen Rates und der Beschluss über die Ergreifung des Kantonsreferendums.
 
 § 23.
 
-Beschlussfähigkeit, Präsenzfeststellung 15)
+Beschlussfähigkeit, Präsenzfeststellung 16)
 
 Für Beschlüsse und Wahlen des Grossen Rates ist die Anwesenheit
 von mindestens der Hälfte der Mitglieder erforderlich, bei der Beschlussfassung über Begnadigungsgesuche diejenige von wenigstens
 60 Mitgliedern.
 2
-Um die Beschlussfähigkeit zu überprüfen, kann das Präsidium jederzeit die Präsenz feststellen lassen. 16)
+Um die Beschlussfähigkeit zu überprüfen, kann das Präsidium jederzeit die Präsenz feststellen lassen. 17)
 1
 
 § 24.
@@ -453,7 +452,23 @@ Zu Beginn der Sitzung wird die von der Präsidentin oder vom Präsidenten im Ein
 kann nur mit einem Mehr von zwei Dritteln der Stimmen davon abgewichen werden.
 1
 
+Fassung vom 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
+§ 23 Titel in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012;
+Geschäftsnr. 11.5254).
+17)
+§ 23 Abs. 2 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012;
+Geschäftsnr. 11.5254).
+15)
+
+16)
+
+7
+
+152.100
 § 25.
+
+Grosser Rat / Ombudsman
 
 Rückzug von Vorlagen
 
@@ -462,21 +477,7 @@ den Ratsmitgliedern zugestellt worden sind, ohne Zustimmung des
 Grossen Rates nicht zurückziehen.
 1
 
-15)
-
-16)
-
-§ 23 Titel in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012;
-Geschäftsnr. 11.5254).
-§ 23 Abs. 2 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012;
-Geschäftsnr. 11.5254).
-
-7
-
-152.100
 § 26.
-
-Grosser Rat / Ombudsman
 
 Rückständebericht
 
@@ -514,35 +515,39 @@ das Recht, den Stichentscheid zu begründen.
 
 § 29.
 
-Mehr; Aufhebung der Immunität; Dringlichkeitserklärung; Überschreitung der Budgetvorgabe
+Mehr 18)
 
 Sofern Verfassung und Gesetz nichts anderes festlegen, entscheidet
 das einfache Mehr der Stimmen
+1bis
+Benötigt ein Beschluss zwei Drittel der Stimmen, bleiben die Enthaltungen unberücksichtigt. 19)
 2
 Die Beschlussfassung über die Aufhebung der Immunität gemäss
 § 79 Abs. 2 der Kantonsverfassung sowie über die dringliche Inkraftsetzung eines Gesetzes oder Beschlusses gemäss § 84 der Kantonsverfassung bedarf der Zustimmung von zwei Dritteln der anwesenden
-Mitglieder. 17)
-3
-Die Überschreitung der Vorgabe gemäss § 4 des Finanzhaushaltsgesetzes bedarf der Zustimmung von zwei Dritteln der Stimmen.
+Mitglieder. 20)
 1
-
-§ 30. 18)
-
-17)
 
 18)
 
+19)
+
 8
 
-Namentliche Abstimmung
-
-§ 29 Abs. 2 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012;
-Geschäftsnr. 11.5254).
-§ 30 aufgehoben durch GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012; Geschäftsnr. 11.5254).
+Fassung vom 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
+Eingefügt am 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
 
 Geschäftsordnung des Grossen Rates
 
 152.100
+
+Die Überschreitung der Vorgabe gemäss § 4 des Finanzhaushaltsgesetzes bedarf der Zustimmung von zwei Dritteln der Stimmen.
+3
+
+§ 30. 21)
+
+Namentliche Abstimmung
 
 (2.)III. Wahlen
 § 31.
@@ -570,7 +575,8 @@ leer eingelegt wurden.
 2
 Erreichen im ersten und zweiten Wahlgang weniger Kandidatinnen
 und Kandidaten als zu wählen sind das absolute Mehr, entscheidet
-vom dritten Wahlgang an das relative Mehr. Bei gleicher Stimmenzahl entscheidet das Los; es wird von der Präsidentin oder vom Präsidenten sofort, dem Rate sichtbar, gezogen.
+vom dritten Wahlgang an das relative Mehr. Bei gleicher Stimmenzahl
+entscheidet das Los; es wird von der Präsidentin oder vom Präsidenten sofort, dem Rate sichtbar, gezogen.
 1
 
 § 33.
@@ -580,10 +586,9 @@ Listenwahl
 Wahlen für mehrere Sitze in demselben Organ erfolgen auf einem
 gemeinsamen Wahlzettel.
 2
-Enthält ein Zettel mehr Namen, als Personen zu wählen sind, so
-werden die am Schluss stehenden Namen als überzählig gestrichen.
-Ist ein Name mehrmals auf dem gleichen Wahlzettel enthalten, wird
-er nur ein Mal gezählt.
+Enthält ein Zettel mehr Namen, als Personen zu wählen sind, so werden die am Schluss stehenden Namen als überzählig gestrichen. Ist ein
+Name mehrmals auf dem gleichen Wahlzettel enthalten, wird er nur
+ein Mal gezählt.
 1
 
 § 34.
@@ -594,46 +599,49 @@ Abweichende Bestimmungen anderer Erlasse, die Wahlen durch den
 Grossen Rat ordnen, bleiben vorbehalten.
 1
 
+20)
+
+21)
+
+§ 29 Abs. 2 in der Fassung des GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012;
+Geschäftsnr. 11.5254).
+§ 30 aufgehoben durch GRB vom 7. 12. 2011 (wirksam seit 6. 6. 2012; Ge schäftsnr. 11.5254).
+
+9
+
+152.100
+
+Grosser Rat / Ombudsman
+
 (2.)IV. Besondere Geschäfte
-§ 35. 19)
+§ 35. 22)
 
 Bericht zur strategischen Planung des Regierungsrates
 
 Der Bericht zur strategischen Planung des Regierungsrates wird den
 Präsidien der Finanzkommission, der Geschäftsprüfungskommission
-und der Sachkommissionen spätestens im November des ersten
-Jahres einer regierungsrätlichen Amtsperiode zugestellt.
+und der Sachkommissionen spätestens im November des ersten Jahres
+einer regierungsrätlichen Amtsperiode zugestellt.
 1
 
-19)
-
-§ 35 samt Titel in der Fassung von Abschn. II des GRB vom 7. 1. 2009 (wirksam seit 17. 5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht
-Nr. 07.2054.02).
-
-9
-
-152.100
 § 36.
-
-Grosser Rat / Ombudsman
 
 Budget
 
 Das Budget für das folgende Jahr muss spätestens am 1. Oktober im
-Besitz des Präsidiums der Finanzkommission sein. Es wird in der Regel im darauffolgenden Dezember vom Grossen Rat behandelt.
+Besitz des Präsidiums der Finanzkommission sein. Es wird in der Re gel im darauffolgenden Dezember vom Grossen Rat behandelt.
 2
 Neue Anträge, die im Bericht der Finanzkommission enthalten sind,
 sowie jene Anträge aus der Mitte des Grossen Rates, die zur Verbesserung des Voranschlages führen, werden an der Budgetsitzung abschliessend behandelt.
 1
 
-§ 37. 20)
+§ 37. 23)
 
 Jahresbericht
 
-Der Jahresbericht für das verflossene Jahr muss bis spätestens am
-15. April im Besitz des Präsidiums der Finanzkommission und der
-Sachkommissionen und im Besitz des Präsidiums der Geschäftsprüfungskommission sein. Die Sachkommissionen erstatten ihre Berichte
-an die Finanzkommission bis spätestens Ende Mai. Die Finanzkommission hat bis spätestens Mitte Juni ihren schriftlichen Bericht zu erstatten.
+Der Jahresbericht für das verflossene Jahr muss bis spätestens am 15.
+April im Besitz des Präsidiums der Finanzkommission und der Sachkommissionen und im Besitz des Präsidiums der Geschäftsprüfungskommission sein. Die Sachkommissionen erstatten ihre Berichte an
+die Finanzkommission bis spätestens Ende Mai. Die Finanzkommission hat bis spätestens Mitte Juni ihren schriftlichen Bericht zu erstatten.
 2
 Die Geschäftsprüfungskommission hat bis spätestens Mitte September ihren schriftlichen Bericht zu erstatten.
 1
@@ -645,14 +653,35 @@ Staatsverträge
 Der Regierungsrat unterrichtet das Ratsbüro, wenn Verhandlungen
 über wichtige der Genehmigung des Grossen Rates unterliegende
 Staatsverträge bevorstehen.
+1bis
+Das Ratsbüro entscheidet über eine parlamentarische Begleitung
+und Beratung des Regierungsrates bei der Vorbereitung wichtiger
+Staatsverträge, die der Genehmigung des Grossen Rates unterliegen. 24)
 2
-Das Ratsbüro stellt dem Grossen Rat beförderlich Antrag, welche
-Kommission den Regierungsrat bei der Vorbereitung begleiten soll
-oder dass auf eine Begleitung der Vertragsverhandlungen von Seiten
-des Grossen Rates zu verzichten sei.
-3
-Der Grosse Rat trifft seinen Entscheid ohne Verzug.
+Das Ratsbüro informiert die für die Begleitung der Vertragsverhandlungen zuständige Kommission ohne Verzug. 25)
 1
+
+§ 35 samt Titel in der Fassung von Abschn. II des GRB vom 7. 1. 2009 (wirksam seit 17. 5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht
+Nr. 07.2054.02).
+23)
+§ 37 samt Titel in der Fassung von Abschn. VI. Ziff. 1 des Finanzhaushaltgesetzes vom 14. 3. 2012 (wirksam seit 1. 4. 2012, SG 610.100; Geschäftsnr.
+11.1273).
+24)
+Eingefügt am 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
+25)
+Fassung vom 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
+22)
+
+10
+
+Geschäftsordnung des Grossen Rates
+
+152.100
+
+Wo die Vertragsverhandlungen durch eine Meldung und ein Verfahren gemäss Abs. 1 und 2 gefährdet würden, unterrichtet der Regierungsrat das Ratspräsidium. Das Ratspräsidium begleitet die Verhandlungen zusammen mit dem zuständigen Kommissionspräsidium. 26)
+3
 
 § 39.
 
@@ -669,35 +698,23 @@ Petitionen
 An den Grossen Rat gerichtete Petitionen werden von der Petitionskommission vorberaten.
 2
 Bezieht sich die Petition auf ein hängiges Sachgeschäft, obliegt die
-Vorberatung der mit dessen Vorbereitung betrauten Kommission,
-und wenn sie Geschäftsführung oder Finanzgebaren der Verwaltung
+Vorberatung der mit dessen Vorbereitung betrauten Kommission, und
+wenn sie Geschäftsführung oder Finanzgebaren der Verwaltung
 betrifft, der Geschäftsprüfungs- oder der Finanzkommission. Das
 Ratsbüro stellt dem Grossen Rat Antrag über die Zuweisung.
-1
-
-20)
-
-§ 37 samt Titel in der Fassung von Abschn. VI. Ziff. 1 des Finanzhaushaltgesetzes vom 14. 3. 2012 (wirksam seit 1. 4. 2012, SG 610.100; Geschäftsnr.
-11.1273).
-
-10
-
-Geschäftsordnung des Grossen Rates
-
-152.100
-
-Die zuständige Kommission übermittelt den Petentinnen und Petenten in der Regel innert achtzehn Monaten aufgrund des Beschlusses des Grossen Rates eine Beantwortung ihrer Petition. Eingaben
-mit offensichtlich abwegigem Inhalt erledigt die Petitionskommission
-mit einer knappen Antwort selbst. Von diesen Fällen gibt sie dem Rat
-Kenntnis. Die Ratsmitglieder können die Akten einsehen.
 3
+Die zuständige Kommission übermittelt den Petentinnen und Petenten in der Regel innert achtzehn Monaten aufgrund des Beschlusses des Grossen Rates eine Beantwortung ihrer Petition. Eingaben mit
+offensichtlich abwegigem Inhalt erledigt die Petitionskommission mit
+einer knappen Antwort selbst. Von diesen Fällen gibt sie dem Rat
+Kenntnis. Die Ratsmitglieder können die Akten einsehen.
+1
 
 § 41.
 
 Begnadigungsgesuche
 
 Begnadigungsgesuche werden nach den Vorschriften des Gesetzes
-über Strafvollzug und Begnadigung 21) behandelt.
+über die Begnadigung behandelt. 27)
 1
 
 3. Instrumentarium
@@ -707,14 +724,31 @@ Begnadigungsgesuche werden nach den Vorschriften des Gesetzes
 Inhalt und Eintretensbeschluss
 
 In der Form einer Motion kann jedes Mitglied des Grossen Rates
-oder eine ständige Kommission den Antrag stellen, es sei der Regierungsrat zu verpflichten, dem Grossen Rat eine Vorlage zur Änderung der Verfassung oder zur Änderung eines bestehenden oder zum
-Erlass eines neuen Gesetzes oder eines Grossratsbeschlusses zu unterbreiten.
-2
+oder eine ständige Kommission den Antrag stellen, es sei der Regierungsrat zu verpflichten, dem Grossen Rat eine Vorlage zur Änderung
+der Verfassung oder zur Änderung eines bestehenden oder zum Erlass
+eines neuen Gesetzes oder eines Grossratsbeschlusses zu unterbreiten.
+1
+
+26)
+
+27)
+
+Fassung vom 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
+Fassung vom 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
+
+11
+
+152.100
+
+Grosser Rat / Ombudsman
+
 Motionen können sich nicht auf den ausschliesslichen Zuständigkeitsbereich des Regierungsrates oder den an ihn delegierten Rechtssetzungsbereich beziehen.
 3
 Tritt der Rat auf die Motion ein, so gibt er dem Regierungsrat Gelegenheit, innert drei Monaten dazu Stellung zu nehmen, insbesondere
 zur Frage der rechtlichen Zulässigkeit des Begehrens.
-1
+2
 
 § 43.
 
@@ -724,31 +758,21 @@ Der Grosse Rat entscheidet, ob eine Motion an den Regierungsrat
 überwiesen werden soll. Er kann dabei eine Frist zur Erfüllung festlegen.
 2
 Enthält die überwiesene Motion eine Frist, so kann diese aufgrund
-eines Zwischenberichts des Regierungsrates mit Beschluss des Grossen Rates erstreckt werden.
+eines Zwischenberichts des Regierungsrates mit Beschluss des
+Grossen Rates erstreckt werden.
 3
-Überwiesene Motionen, die keine Frist enthalten, sind vom Regierungsrat sobald als möglich zu erfüllen. Er gibt innert vier Jahren
-nach der Überweisung in einem Zwischenbericht Auskunft, wo er in
-der Bearbeitung steht und wann er sie abschliessen wird.
+Überwiesene Motionen, die keine Frist enthalten, sind vom Regierungsrat sobald als möglich zu erfüllen. Er gibt innert vier Jahren nach
+der Überweisung in einem Zwischenbericht Auskunft, wo er in der
+Bearbeitung steht und wann er sie abschliessen wird.
 4
 Der Grosse Rat kann jederzeit bei der Beratung eines Zwischenberichtes des Regierungsrates entscheiden, ob die Motion zur weiteren
 Bearbeitung an eine Grossratskommission zu überweisen oder ob sie
 abzuschreiben sei.
-1
-
-21)
-
-§ 41: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Begnadigungsgesetz vom 13. 12. 2007 (SG 258.100).
-
-11
-
-152.100
-
-Grosser Rat / Ombudsman
-
-Die Motion ist erfüllt, wenn der Regierungsrat dem Grossen Rat die
-darin verlangte Vorlage unterbreitet. Mit dem Eintreten auf die Vorlage entscheidet der Grosse Rat gleichzeitig über die Abschreibung
-der Motion.
 5
+Die Motion ist erfüllt, wenn der Regierungsrat dem Grossen Rat die
+darin verlangte Vorlage unterbreitet. Mit dem Eintreten auf die Vorlage entscheidet der Grosse Rat gleichzeitig über die Abschreibung der
+Motion.
+1
 
 (3.)II. Anzug
 § 44.
@@ -756,68 +780,61 @@ der Motion.
 Inhalt
 
 In der Form eines Anzugs kann jedes Mitglied des Grossen Rates
-oder eine ständige Kommission dem Regierungsrat oder dem Grossen Rat Anregungen zur Änderung der Verfassung, zu Gesetzes- oder
-Beschlussentwürfen oder zu Massnahmen der Verwaltung vorlegen.
+oder eine ständige Kommission dem Regierungsrat oder dem Grossen
+Rat Anregungen zur Änderung der Verfassung, zu Gesetzes- oder Beschlussentwürfen oder zu Massnahmen der Verwaltung vorlegen.
 1
 
 § 45.
 
 Verfahren
 
-Beschliesst der Grosse Rat, auf einen Anzug einzutreten, so entscheidet er, ob der Anzug dem Regierungsrat, dem Ratsbüro oder einer Grossratskommission zur Prüfung, Berichterstattung und Antragstellung zu überweisen sei. Aufgrund dieses Berichts, der innerhalb
-von zwei Jahren vorzulegen ist, entscheidet der Grosse Rat, ob der
-Anzug abzuschreiben oder stehenzulassen sei.
+Beschliesst der Grosse Rat, auf einen Anzug einzutreten, so entscheidet er, ob der Anzug dem Regierungsrat, dem Ratsbüro oder einer
+Grossratskommission zur Prüfung, Berichterstattung und Antragstellung zu überweisen sei. Aufgrund dieses Berichts, der innerhalb von
+zwei Jahren vorzulegen ist, entscheidet der Grosse Rat, ob der Anzug
+abzuschreiben oder stehenzulassen sei.
 2
 Beschliesst der Grosse Rat, den Anzug stehenzulassen, so entscheidet er erneut, wer ihn zu behandeln hat. Die Frist zur Neubearbeitung
 beträgt wiederum zwei Jahre.
 1
+
+12
+
+Geschäftsordnung des Grossen Rates
+
+152.100
 
 (3.)III. Planungsanzug
 § 46.
 
 Inhalt und Eintretensbeschluss
 
-In der Form des Planungsanzugs kann der Grosse Rat, auf Antrag
-eines seiner Mitglieder oder einer ständigen Kommission, dem Regierungsrat im Bericht zum Budget eine Änderung der Schwerpunkte sowie eine Änderung der politischen Ziele pro Aufgaben- und Ressourcenfeld beantragen. 22)
+In der Form des Planungsanzugs kann der Grosse Rat, auf Antrag eines seiner Mitglieder oder einer ständigen Kommission, dem Regierungsrat im Bericht zum Budget eine Änderung der Schwerpunkte sowie eine Änderung der politischen Ziele pro Aufgaben- und Ressourcenfeld beantragen. 28)
 2
 Der Grosse Rat entscheidet in der Budgetsitzung, ob der Planungsanzug an den Regierungsrat zur Stellungnahme bis zur Sitzung vor
-den nächsten Sommerferien überwiesen werden soll. 23)
+den nächsten Sommerferien überwiesen werden soll. 29)
 3
 Vor dem Überweisungsentscheid findet nur dann eine Diskussion
 statt, wenn ein Antrag auf Nichteintreten vorliegt.
 1
 
-§ 46 Abs. 1 in der Fassung von Abschn. II des GRB vom 7. 1. 2009 (wirksam
-seit 17. 5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht
-Nr. 07.2054.02).
-23)
-§ 46 Abs. 2 in der Fassung von Abschn. II des GRB vom 7. 1. 2009 (wirksam
-seit 17. 5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht
-Nr. 07.2054.02).
-22)
-
-12
-
-Geschäftsordnung des Grossen Rates
-
 § 47.
-
-152.100
 
 Weiteres Verfahren
 
 Aufgrund der Stellungnahme des Regierungsrates entscheidet der
 Grosse Rat, ob der Planungsanzug an den Regierungsrat zur weiteren
-Bearbeitung und Umsetzung überwiesen werden soll. 24)
+Bearbeitung und Umsetzung überwiesen werden soll. 30)
 2
-Der Grosse Rat kann dem Regierungsrat eine Frist für die Bearbeitung setzen. Diese beträgt mindestens ein Jahr. Der Regierungsrat
-gibt innert zwei Jahren nach der Überweisung in einem Zwischenbericht Auskunft, wo er in der Bearbeitung steht und wann er sie abschliessen wird.
+Der Grosse Rat kann dem Regierungsrat eine Frist für die Bearbeitung setzen. Diese beträgt mindestens ein Jahr. Der Regierungsrat gibt
+innert zwei Jahren nach der Überweisung in einem Zwischenbericht
+Auskunft, wo er in der Bearbeitung steht und wann er sie abschliessen
+wird.
 3
 Der Grosse Rat entscheidet, ob er den Planungsanzug abschreiben
 oder stehen lassen will.
 1
 
-§ 48. 25)
+§ 48. 31)
 
 Termin für die Beschlussfassung
 
@@ -833,11 +850,32 @@ Budget stellen. Das Budgetpostulat ist dem Präsidium bis zum Schluss
 der Budgetsitzung schriftlich einzureichen.
 2
 Der Grosse Rat entscheidet an der nächstfolgenden ordentlichen Sitzung, ob ein Budgetpostulat dem Regierungsrat überwiesen wird.
-3
+1
+
+§ 46 Abs. 1 in der Fassung von Abschn. II des GRB vom 7. 1. 2009 (wirksam
+seit 17. 5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
+§ 46 Abs. 2 in der Fassung von Abschn. II des GRB vom 7. 1. 2009 (wirksam
+seit 17. 5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
+30)
+§ 47 Abs. 1 in der Fassung von Abschn. II des GRB vom 7. 1. 2009 (wirksam
+seit 17. 5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
+31)
+§ 48 aufgehoben durch Abschn. II des GRB vom 7. 1. 2009 (wirksam seit 17. 5.
+2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
+28)
+
+29)
+
+13
+
+152.100
+
+Grosser Rat / Ombudsman
+
 Der Regierungsrat hat zu einem überwiesenen Budgetpostulat so
 rechtzeitig zu berichten, dass es spätestens im April im Rat behandelt
 werden kann.
-1
+3
 
 (3.)V. Vorgezogenes Budgetpostulat
 § 50.
@@ -845,31 +883,17 @@ werden kann.
 Inhalt und Eintreten
 
 Mit einem Vorgezogenen Budgetpostulat kann jedes Mitglied des
-Grossen Rates oder eine ständige Kommission dem Regierungsrat
-beantragen, in einem zukünftigen Budget Veränderungen vorzunehmen.
+Grossen Rates oder eine ständige Kommission dem Regierungsrat beantragen, in einem zukünftigen Budget Veränderungen vorzunehmen.
 2
-Vorgezogene Budgetpostulate, die das nächste Budget betreffen,
-sind so einzureichen, dass ihre Überweisung an der Februar-Sitzung
-des Grossen Rates behandelt werden kann.
+Vorgezogene Budgetpostulate, die das nächste Budget betreffen, sind
+so einzureichen, dass ihre Überweisung an der Februar-Sitzung des
+Grossen Rates behandelt werden kann.
 3
 Bei Einreichung des Vorgezogenen Budgetpostulats findet nur dann
 eine Diskussion statt, wenn ein Antrag auf Nichteintreten vorliegt.
 1
 
-§ 47 Abs. 1 in der Fassung von Abschn. II des GRB vom 7. 1. 2009 (wirksam
-seit 17. 5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht
-Nr. 07.2054.02).
-25)
-§ 48 aufgehoben durch Abschn. II des GRB vom 7. 1. 2009 (wirksam seit 17.
-5. 2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
-24)
-
-13
-
-152.100
 § 51.
-
-Grosser Rat / Ombudsman
 
 Behandlung bei der Verabschiedung des Budgets
 
@@ -883,20 +907,40 @@ und wie weit das Vorgezogene Budgetpostulat ins Budget übernommen wird.
 Standesinitiative
 
 Jedes Mitglied des Grossen Rates oder die ständigen Kommissionen
-haben das Recht, die Einreichung einer Standesinitiative zu beantragen. 26)
+haben das Recht, die Einreichung einer Standesinitiative zu beantragen. 32)
 2
-Der Antrag muss ausformuliert eingereicht werden. 27)
+Der Antrag muss ausformuliert und begründet eingereicht werden. 33)
 3
-Der Grosse Rat bereinigt den Antrag. Danach darf er nicht mehr abgeändert werden. 28)
+Der Grosse Rat bereinigt den Antrag. Danach darf er nicht mehr abgeändert werden. 34)
 4
-Nach der Bereinigung entscheidet der Grosse Rat, ob der Antrag abgelehnt oder dem Regierungsrat zur Stellungnahme innert drei Monaten überwiesen wird. 29)
+Nach der Bereinigung entscheidet der Grosse Rat, ob der Antrag abgelehnt oder dem Regierungsrat zur Stellungnahme innert drei Monaten überwiesen wird. 35)
 5
 Aufgrund der Stellungnahme des Regierungsrates entscheidet der
 Grosse Rat mit einfachem Mehr, ob er die Standesinitiative definitiv
-einreichen will. 30)
+einreichen will. 36)
 1
 
+§ 52 Abs. 1 in der Fassung des GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
+Geschäftsnr. 08.5265.)
+Fassung vom 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
+34)
+§ 52 Abs. 3 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013;
+Geschäftsnr. 12.5238.)
+35)
+§ 52 Abs. 4 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013;
+Geschäftsnr. 12.5238.)
+32)
+
+33)
+
+14
+
+Geschäftsordnung des Grossen Rates
+
 § 53.
+
+152.100
 
 Standesreferendum
 
@@ -911,28 +955,6 @@ auf die Tagesordnung der nächsten Sitzung des Grossen Rates zu setzen.
 Über die Ergreifung des Referendums kann an dieser Sitzung Beschluss gefasst werden.
 1
 
-§ 52 Abs. 1 in der Fassung des GRB vom 12. 11. 2008 (wirksam seit 1. 2.
-2009; Geschäftsnr. 08.5265.)
-27)
-§ 52 Abs. 2 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2.
-2013; Geschäftsnr. 12.5238.)
-28)
-§ 52 Abs. 3 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2.
-2013; Geschäftsnr. 12.5238.)
-29)
-§ 52 Abs. 4 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2.
-2013; Geschäftsnr. 12.5238.)
-30)
-§ 52 Abs. 5 in der Fassung des GRB vom 12. 11. 2008 (wirksam seit 1. 2.
-2009; Geschäftsnr. 08.5265.)
-26)
-
-14
-
-Geschäftsordnung des Grossen Rates
-
-152.100
-
 (3.)VII. Resolution und Parlamentarische Erklärung
 § 54.
 
@@ -944,7 +966,7 @@ beantragen. Eine Resolution kann nur mit einer Mehrheit von zwei
 Dritteln der Stimmen gefasst werden.
 1
 
-§ 55. 31)
+§ 55. 37)
 
 Parlamentarische Erklärung
 
@@ -957,9 +979,11 @@ Beratung stehenden Geschäft eine politische Meinungsäusserung abzugeben.
 
 Interpellation
 
-In der Form einer Interpellation hat jedes Mitglied des Grossen Rates das Recht, vom Regierungsrat Auskunft zu verlangen. Gegenstand einer Interpellation können die Verwaltung oder Angelegenheiten sein, die die Interessen des Kantons berühren.
+In der Form einer Interpellation hat jedes Mitglied des Grossen Rates das Recht, vom Regierungsrat Auskunft zu verlangen. Gegenstand
+einer Interpellation können die Verwaltung oder Angelegenheiten
+sein, die die Interessen des Kantons berühren.
 2
-Ein Ratsmitglied kann an einer Sitzung nicht mehr als eine Interpellation einreichen.
+Ein Ratsmitglied kann an einer Sitzung nicht mehr als eine Interpel lation einreichen.
 3
 Der Regierungsrat beantwortet die Interpellation mündlich oder
 schriftlich. Sofern der Grosse Rat nicht anders beschliesst, erfolgt die
@@ -968,7 +992,20 @@ eingereicht wurde, oder in der Fortsetzungssitzung. Die schriftliche
 Beantwortung ist den Ratsmitgliedern vor der nächsten Sitzung zuzustellen.
 1
 
+36)
+
+37)
+
+§ 52 Abs. 5 in der Fassung des GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009;
+Geschäftsnr. 08.5265.)
+§ 55 in der Fassung des GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009; Bericht des Ratsbüros Nr. 08.5265.01).
+
+15
+
+152.100
 § 57.
+
+Grosser Rat / Ombudsman
 
 Schriftliche Anfrage
 
@@ -986,16 +1023,6 @@ sich selbst oder gegen seine Fraktion eine kurze persönliche Erklärung abzugeb
 oder dem anderweitigen Abschluss der Debatte zu erteilen, in deren
 Verlauf der Angriff erfolgte.
 1
-
-31)
-
-§ 55 in der Fassung des GRB vom 12. 11. 2008 (wirksam seit 1. 2. 2009; Be richt des Ratsbüros Nr. 08.5265.01).
-
-15
-
-152.100
-
-Grosser Rat / Ombudsman
 
 4. Kommissionen
 (4.)I. Allgemeine Bestimmungen
@@ -1015,19 +1042,30 @@ des Grossen Rates nicht erweitert werden.
 Vertraulichkeit
 
 Die Verhandlungen der Kommissionen sind nicht öffentlich.
+2
 Die Protokolle der Kommissionen stehen nur den Mitgliedern der
 Kommission sowie den zu den Kommissionsverhandlungen beigezogenen Mitgliedern des Regierungsrates und Vertretern der Verwaltung zur Verfügung. Sie sind vertraulich zu behandeln und dürfen weder ganz noch auszugsweise an andere Ratsmitglieder oder an Dritte
 weitergegeben werden. Ausnahmen können während der Kommissionsarbeit von der Kommission, nach Abschluss der Kommissionsarbeit vom Ratsbüro des Grossen Rates beschlossen werden.
 3
 Die Kommissionsmitglieder sind berechtigt, ihre Fraktion über den
 Gang der Verhandlungen im Allgemeinen und die Beschlüsse der
-Kommission zu orientieren.
+Kommission zu orientieren. Diese Informationen unterstehen ebenfalls der Vertraulichkeit. 38)
 4
 Die Kommission kann beschliessen, bestimmte Fragen den Fraktionen zur Vernehmlassung zu unterbreiten.
 1
-2
+
+38)
+
+Fassung vom 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
+
+16
+
+Geschäftsordnung des Grossen Rates
 
 § 61.
+
+152.100
 
 Geheimhaltung
 
@@ -1044,36 +1082,30 @@ Kommission dieser Pflicht ohne besonderen Beschluss unterworfen.
 
 Verletzung der Vertraulichkeit oder der Geheimhaltung
 
-Bei Verletzung der Vertraulichkeit oder der Geheimhaltung sorgt
-das Ratsbüro für die Abklärung des Sachverhaltes. Es kann diese
-Aufgabe selber übernehmen oder eine geeignete bestehende Grossratskommission, insbesondere die Disziplinarkommission für die Gerichte und die Staatsanwaltschaft, damit betrauen. Die Präsidentin
-oder der Präsident des Grossen Rates hat dem fehlbaren Ratsmitglied
-einen Verweis zu erteilen und den Grossen Rat zu orientieren. Sie
-oder er kann zudem Anträge stellen.
+Bei Verletzung der Vertraulichkeit oder der Geheimhaltung sorgt das
+Ratsbüro für die Abklärung des Sachverhaltes. Es kann diese Aufgabe
+selber übernehmen oder eine geeignete bestehende Grossratskommission, insbesondere die Disziplinarkommission für die Gerichte und
+die Staatsanwaltschaft, damit betrauen. Die Präsidentin oder der Präsident des Grossen Rates hat dem fehlbaren Ratsmitglied einen Verweis zu erteilen und den Grossen Rat zu orientieren. Sie oder er kann
+zudem Anträge stellen.
 1
-
-16
-
-Geschäftsordnung des Grossen Rates
 
 § 63.
 
-152.100
-
 Amtsdauer
 
-Die ständigen Kommissionen und ihre Präsidien werden an der ersten Grossratssitzung jeder Amtsperiode für deren Dauer vom Grossen Rat gewählt.
+Die ständigen Kommissionen und ihre Präsidien werden an der ersten Grossratssitzung jeder Amtsperiode für deren Dauer vom
+Grossen Rat gewählt.
 2
 Die Amtsdauer der Mitglieder der ständigen und der besonderen
 Kommissionen endet mit ihrem Ausscheiden aus der Fraktion oder
-mit der Amtsperiode des Grossen Rates. 32)
+mit der Amtsperiode des Grossen Rates. 39)
 3
 Eine ausserordentliche Gesamterneuerung der Kommissionen kann
 für den Rest der Amtsdauer stattfinden, wenn der Grosse Rat mit
-zwei Dritteln der Stimmen zustimmt. 33)
+zwei Dritteln der Stimmen zustimmt. 40)
 1
 
-§ 63a. 34)
+§ 63a. 41)
 
 Verteilung der Sitze
 
@@ -1087,11 +1119,26 @@ Für die Sitze der zu erneuernden und zukünftigen Spezialkommissionen wird zu B
 Stärke der Fraktionen nach dem Bruchzahlverfahren festgelegt.
 1
 
+§ 63 Abs. 2 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
+Geschäftsnr. 11.5104).
+§ 63 Abs. 3 eingefügt durch GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
+41)
+§ 63a eingefügt durch GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
+39)
+
+40)
+
+17
+
+152.100
 § 64.
+
+Grosser Rat / Ombudsman
 
 Stellvertretung
 
-Falls ein Mitglied einer ständigen oder einer besonderen Kommission aus persönlichen oder beruflichen Gründen länger als zwei Monate verhindert ist, an der Ratstätigkeit teilzunehmen, kann die Fraktion
+Falls ein Mitglied einer ständigen oder einer besonderen Kommission aus persönlichen oder beruflichen Gründen länger als zwei Monate
+verhindert ist, an der Ratstätigkeit teilzunehmen, kann die Fraktion
 eine Stellvertretung bezeichnen.
 2
 Dauert die Stellvertretung länger als sechs Monate, so muss der
@@ -1107,29 +1154,14 @@ Ständige Kommissionen sind die Oberaufsichtskommissionen, die
 ständigen Kommissionen mit besonderen Aufgaben und die Sachkommissionen.
 1
 
-§ 63 Abs. 2 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
-Geschäftsnr. 11.5104).
-§ 63 Abs. 3 eingefügt durch GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
-Geschäftsnr. 11.5104).
-34)
-§ 63a eingefügt durch GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
-32)
-
-33)
-
-17
-
-152.100
 § 66.
-
-Grosser Rat / Ombudsman
 
 Aufgaben der ständigen Kommissionen
 
 Die ständigen Kommissionen begleiten die Arbeit der Verwaltung in
 ihrem Kompetenzbereich. Die Geschäfte, die zu den Aufgaben einer
-ständigen Kommission gehören, werden ihr in der Regel schon bei
-der Entgegennahme der neuen Geschäfte zur Vorberatung und Berichterstattung überwiesen.
+ständigen Kommission gehören, werden ihr in der Regel schon bei der
+Entgegennahme der neuen Geschäfte zur Vorberatung und Berichterstattung überwiesen.
 2
 In diesen Fällen entscheidet der Grosse Rat nach Entgegennahme
 des Berichts der beauftragten Kommission, ob er auf das Geschäft
@@ -1139,7 +1171,7 @@ Die ständigen Kommissionen können innerhalb ihres Aufgabenbereichs von sich au
 1
 
 (4.II.)a) Oberaufsichtskommissionen
-§ 67. 35)
+§ 67. 42)
 
 Bestand und Zusammensetzung
 
@@ -1156,13 +1188,23 @@ Die Präsidentinnen oder Präsidenten der Geschäftsprüfungskommission und der 
 angehören.
 1
 
-§ 68. 36)
+42)
+
+§ 67 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Ge schäftsnr. 11.5104).
+
+18
+
+Geschäftsordnung des Grossen Rates
+
+§ 68. 43)
+
+152.100
 
 Finanzkommission
 
 Die Finanzkommission prüft in Kenntnis der Berichte und Anträge
-der Sachkommissionen die Planungsberichte, das Budget, den Jahresbericht sowie die übrigen, dem Grossen Rat zur Genehmigung vorzulegenden Rechnungen und Jahresberichte. Sie erstattet unter Berücksichtigung der Berichte der Sachkommissionen zu den hier aufgeführten Geschäften ihren eigenen Bericht. Falls die Finanzkommission
-den Anträgen der Sachkommissionen zu den Planungsberichten, dem
+der Sachkommissionen die Planungsberichte, das Budget, den Jahresbericht sowie die übrigen, dem Grossen Rat zur Genehmigung vorzulegenden Rechnungen und Jahresberichte. Sie erstattet unter Berücksichtigung der Berichte der Sachkommissionen zu den hier aufgeführten Geschäften ihren eigenen Bericht. Falls die Finanzkommission den
+Anträgen der Sachkommissionen zu den Planungsberichten, dem
 Budget und dem Jahresbericht nicht folgt, kann sie im Plenum eigene
 Anträge stellen.
 1
@@ -1173,22 +1215,7 @@ Geschäftsprüfungskommission
 
 Die Geschäftsprüfungskommission unterstützt und vertritt den
 Grossen Rat in der Oberaufsicht über die gesamte Staatsverwaltung.
-1
-
-35)
-
-36)
-
-§ 67 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
-§ 68 in der Fassung von Abschn. VI. Ziff. 1 des Finanzhaushaltgesetzes vom
-14. 3. 2012 (wirksam seit 1. 4. 2012, SG 610.100; Geschäftsnr. 11.1273).
-
-18
-
-Geschäftsordnung des Grossen Rates
-
-152.100
-
+2
 Zu diesem Zweck führt sie gemäss Auftrag des Grossen Rates oder
 aufgrund ihres eigenen Beschlusses Erhebungen durch und berichtet
 dem Grossen Rat über ihre Feststellungen.
@@ -1200,13 +1227,13 @@ Die Geschäftsprüfungskommission hat das Recht zur Einsicht in
 sämtliche staatlichen Akten, wenn nicht schwerwiegende private oder
 öffentliche Interessen entgegenstehen.
 5
-Zu den Aufgaben der Geschäftsprüfungskommission gehört auch
-die Behandlung von Fragen der rechtlichen und gesellschaftlichen
-Veränderungen zur Gleichstellung von Frau und Mann sowie grundsätzliche Fragen der Personalpolitik.
-2
+Zu den Aufgaben der Geschäftsprüfungskommission gehört auch die
+Behandlung von Fragen der rechtlichen und gesellschaftlichen Veränderungen zur Gleichstellung von Frau und Mann sowie grundsätzliche
+Fragen der Personalpolitik.
+1
 
 (4.II.)b) Sachkommissionen
-§ 70. 37)
+§ 70. 44)
 
 Bestand und Zusammensetzung
 
@@ -1220,16 +1247,33 @@ Aufgaben der Sachkommissionen
 
 Die Sachkommissionen haben insbesondere folgende Aufgaben:
 a)
-Prüfung, Berichterstattung und Antragstellung an den Grossen Rat zu den ihnen überwiesenen Geschäften,
-b) 38) Prüfung, Berichterstattung und Antragstellung an den Grossen Rat zu den Planungsberichten, dem Budget und den
-Jahresbericht in ihrem Aufgabenbereich,
+Prüfung, Berichterstattung und Antragstellung an den
+Grossen Rat zu den ihnen überwiesenen Geschäften,
+
+43)
+
+44)
+
+§ 68 in der Fassung von Abschn. VI. Ziff. 1 des Finanzhaushaltgesetzes vom
+14. 3. 2012 (wirksam seit 1. 4. 2012, SG 610.100; Geschäftsnr. 11.1273).
+§ 70 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Ge schäftsnr. 11.5104).
+
+19
+
+152.100
+b) 45)
 c)
+
+Grosser Rat / Ombudsman
+
+Prüfung, Berichterstattung und Antragstellung an den
+Grossen Rat zu den Planungsberichten, dem Budget und den
+Jahresbericht in ihrem Aufgabenbereich,
 Koordination mit anderen Kommissionen, die gleiche oder
 ähnliche Fragen bearbeiten.
 
 (4.II.)c) Ständige Kommissionen mit besonderen Aufgaben
 § 72.
-1
 
 Bestand und Zusammensetzung
 
@@ -1242,51 +1286,57 @@ c)
 Disziplinarkommission für die Gerichte und die Staatsanwaltschaft;
 d)
 Wahlvorbereitungskommission.
-
-37)
-
-38)
-
-§ 70 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
-§ 71 lit. b in der Fassung von Abschn. VI. Ziff. 1 des Finanzhaushaltgesetzes
-vom 14. 3. 2012 (wirksam seit 1. 4. 2012, SG 610.100; Geschäftsnr. 11.1273).
-
-19
-
-152.100
-
-Grosser Rat / Ombudsman
-
-Die in Abs. 1 lit. a bis c genannten Kommissionen bestehen aus neun
-Mitgliedern. 39)
-3
-Die Wahlvorbereitungskommission besteht aus gleich vielen Mitgliedern, wie es Fraktionen gibt, und der Grosse Rat wählt aus jeder
-Fraktion ein Mitglied in die Wahlvorbereitungskommission. 40)
 2
+Die in Abs. 1 lit. a bis c genannten Kommissionen bestehen aus neun
+Mitgliedern. 46)
+3
+Die Wahlvorbereitungskommission besteht aus gleich vielen Mitgliedern, wie es Fraktionen gibt, und der Grosse Rat wählt aus jeder Fraktion ein Mitglied in die Wahlvorbereitungskommission. 47)
+1
 
 § 73.
 
 Petitionskommission
 
 Die Petitionskommission hat die ihr überwiesenen Petitionen zu prüfen und dem Grossen Rat Bericht zu erstatten und Antrag zu stellen.
-Sie übermittelt den Petentinnen und Petenten im Auftrag des Grossen Rates die ihnen verfassungsrechtlich zustehende Antwort.
+Sie übermittelt den Petentinnen und Petenten im Auftrag des Grossen
+Rates die ihnen verfassungsrechtlich zustehende Antwort.
 1
 
 § 74.
 
 Begnadigungskommission
 
-Tätigkeit und Befugnisse der Begnadigungskommission sind im Gesetz über Strafvollzug und Begnadigung 41) geregelt.
+Tätigkeit und Befugnisse der Begnadigungskommission sind im Gesetz über die Begnadigung geregelt. 48)
 1
 
 § 75.
 
 Disziplinarkommission für die Gerichte und die Staatsanwaltschaft
 
-Tätigkeit und Befugnisse der Disziplinarkommission für die Gerichte und die Staatsanwaltschaft sind im Gerichtsorganisationsgesetz geregelt.
+Tätigkeit und Befugnisse der Disziplinarkommission für die Gerichte
+und die Staatsanwaltschaft sind im Gerichtsorganisationsgesetz geregelt.
 1
 
+§ 71 lit. b in der Fassung von Abschn. VI. Ziff. 1 des Finanzhaushaltgesetzes
+vom 14. 3. 2012 (wirksam seit 1. 4. 2012, SG 610.100; Geschäftsnr. 11.1273).
+§ 72 Abs. 2 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
+Geschäftsnr. 11.5104).
+47)
+§ 72 Abs. 3 beigefügt durch GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013; Geschäftsnr. 11.5104).
+48)
+Fassung vom 9. September 2015, wirksam seit 25. Oktober 2015 (KB
+12.09.2015)
+45)
+
+46)
+
+20
+
+Geschäftsordnung des Grossen Rates
+
 § 76.
+
+152.100
 
 Wahlvorbereitungskommission
 
@@ -1297,28 +1347,11 @@ vorgenommen werden.
 Wo es ein Gesetz nicht anders vorschreibt, kann die Kommission für
 jede zu besetzende Stelle eine oder mehrere Bewerbungen sowie, mit
 ihrer Zustimmung, auch Personen empfehlen, die sich nicht beworben
-haben. Wählbar sind Personen, die die gesetzlichen Wahlerfordernisse erfüllen und entweder von der Kommission oder spätestens vier
-Wochen nach Bekanntgabe des Kommissionsvorschlages von vier
-Ratsmitgliedern schriftlich vorgeschlagen werden.
+haben. Wählbar sind Personen, die die gesetzlichen Wahlerfordernisse
+erfüllen und entweder von der Kommission oder spätestens vier Wochen nach Bekanntgabe des Kommissionsvorschlages von vier Ratsmitgliedern schriftlich vorgeschlagen werden.
 3
 Für die Beratungen der Wahlvorbereitungskommission gilt die Geheimhaltung.
 1
-
-§ 72 Abs. 2 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
-Geschäftsnr. 11.5104).
-§ 72 Abs. 3 beigefügt durch GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
-Geschäftsnr. 11.5104).
-41)
-§ 74: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Begnadigungsgesetz vom 13. 12. 2007 (SG 258.100).
-39)
-
-40)
-
-20
-
-Geschäftsordnung des Grossen Rates
-
-152.100
 
 (4.)III. Besondere Kommissionen
 § 77.
@@ -1334,13 +1367,10 @@ Besondere Kommissionen sind die Parlamentarische Untersuchungskommission und die
 Aufgaben und Bestellung
 
 Der Grosse Rat kann im Rahmen seines Oberaufsichtsrechts für die
-Abklärung besonderer Vorkommnisse von grosser Tragweite nach
-Anhörung des Regierungsrates eine parlamentarische Untersuchungskommission einsetzen.
+Abklärung besonderer Vorkommnisse von grosser Tragweite nach Anhörung des Regierungsrates eine parlamentarische Untersuchungskommission einsetzen.
 2
 Die Einsetzung der Kommission gilt als zustande gekommen, wenn
-die Mehrheit, die sich darauf vereinigt, wenigstens vierzig Stimmen
-erreicht und wenigstens sechzig Ratsmitglieder an der Abstimmung
-teilgenommen haben.
+die Mehrheit, die sich darauf vereinigt, wenigstens vierzig Stimmen erreicht und wenigstens sechzig Ratsmitglieder an der Abstimmung teilgenommen haben.
 3
 Der Grosse Rat beschliesst auf Antrag des Ratsbüros in einem
 Grossratsbeschluss einen inhaltlich klar und abschliessend umschriebenen und zeitlich limitierten Auftrag.
@@ -1355,30 +1385,30 @@ Auftrag wird ausschliesslich von ihr selbst wahrgenommen. Soweit in
 der gleichen Sache noch Aufträge an andere parlamentarische Kommissionen bestehen, fallen sie mit der Einsetzung der parlamentarischen Untersuchungskommission dahin.
 1
 
+21
+
+152.100
 § 79.
+
+Grosser Rat / Ombudsman
 
 Untersuchungsbefugnisse
 
 Die parlamentarische Untersuchungskommission kann mündliche
 oder schriftliche Auskünfte vom Regierungsrat oder einzelnen seiner
-Mitglieder, vom Appellationsgericht sowie von den Mitarbeiterinnnen und Mitarbeitern der Verwaltung und der Gerichte einholen und
-vom Regierungsrat die Herausgabe sämtlicher einschlägiger Akten
-und vom Appellationsgericht die Herausgabe der einschlägigen Akten der Justizverwaltung verlangen.
+Mitglieder, vom Appellationsgericht sowie von den Mitarbeiterinnnen
+und Mitarbeitern der Verwaltung und der Gerichte einholen und vom
+Regierungsrat die Herausgabe sämtlicher einschlägiger Akten und
+vom Appellationsgericht die Herausgabe der einschlägigen Akten der
+Justizverwaltung verlangen.
 2
 Die befragten Personen sind verpflichtet, der parlamentarischen Untersuchungskommission über Wahrnehmungen, die sie bei der Ausübung ihres Amtes oder ihres Dienstes gemacht haben, wahrheitsgetreu Auskunft zu erteilen und ihr alle Akten zu nennen, die den Gegenstand der Untersuchung betreffen. Das Amtsgeheimnis steht der
 Erteilung von Auskünften an die parlamentarische Untersuchungskommission durch Behördenmitglieder und Staatsangestellte nicht
 entgegen.
-1
-
-21
-
-152.100
-
-Grosser Rat / Ombudsman
-
+3
 Hingegen sind die Mitglieder der parlamentarischen Untersuchungskommission und die weiteren an ihren Sitzungen anwesenden Personen ihrerseits an das Amtsgeheimnis gebunden und unterliegen der
 Strafdrohung des Art. 320 des schweizerischen Strafgesetzbuchs.
-3
+1
 
 § 80.
 
@@ -1388,8 +1418,7 @@ und Zeugen und Auskunftspersonen
 Die parlamentarische Untersuchungskommission ist befugt, Sachverständige beizuziehen, Augenscheine durchzuführen und von Privatpersonen schriftliche und mündliche Auskünfte einzuholen.
 2
 Lässt sich ein Sachverhalt auf andere Weise nicht hinreichend abklären, so kann die parlamentarische Untersuchungskommission die
-förmliche Zeugeneinvernahme veranlassen. Dabei finden die Bestimmungen der Strafprozessordnung 42) und des schweizerischen Strafgesetzbuches Anwendung. Soweit Privatpersonen der Zeugnispflicht
-unterliegen, haben sie die in ihren Händen befindlichen Akten herauszugeben.
+förmliche Zeugeneinvernahme veranlassen. Dabei finden die Bestimmungen der Strafprozessordnung 49) und des schweizerischen Strafgesetzbuches Anwendung. Soweit Privatpersonen der Zeugnispflicht unterliegen, haben sie die in ihren Händen befindlichen Akten herauszugeben.
 3
 Richtet sich eine Untersuchung ganz oder vorwiegend gegen eine
 bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
@@ -1406,23 +1435,9 @@ berichtet.
 2
 Sie haben das Recht, in die sie betreffenden Akten der parlamentarischen Untersuchungskommission Einsicht zu nehmen und weitere
 Abklärungen zu beantragen.
-3
-Die parlamentarische Untersuchungskommission unterbreitet ihren
-Schlussbericht den Betroffenen zur mündlichen und schriftlichen Stellungnahme. Diese Stellungnahme bildet Bestandteil des Schlussberichtes.
 1
 
-(4.III.)b) Spezialkommissionen
-§ 82.
-
-Bestellung und Zusammensetzung
-
-Zur Vorberatung einzelner Geschäfte kann der Grosse Rat nach
-dem Eintretensbeschluss eine Spezialkommission einsetzen. Der Rat
-kann auch auf eine Eintretensdebatte verzichten. Wird ein Geschäft
-bereits bei der Entgegennahme der neuen Geschäfte an eine Kommission gewiesen, so ist damit Eintreten beschlossen.
-1
-
-42)
+49)
 
 § 80 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO
 vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
@@ -1433,11 +1448,26 @@ Geschäftsordnung des Grossen Rates
 
 152.100
 
-Spezialkommissionen bestehen aus dreizehn Mitgliedern. Der Grosse Rat kann mit einer Mehrheit von zwei Dritteln der Stimmen eine
-andere Zahl von Mitgliedern festlegen. 43)
+Die parlamentarische Untersuchungskommission unterbreitet ihren
+Schlussbericht den Betroffenen zur mündlichen und schriftlichen Stellungnahme. Diese Stellungnahme bildet Bestandteil des Schlussberichtes.
+3
+
+(4.III.)b) Spezialkommissionen
+§ 82.
+
+Bestellung und Zusammensetzung
+
+Zur Vorberatung einzelner Geschäfte kann der Grosse Rat nach
+dem Eintretensbeschluss eine Spezialkommission einsetzen. Der Rat
+kann auch auf eine Eintretensdebatte verzichten. Wird ein Geschäft
+bereits bei der Entgegennahme der neuen Geschäfte an eine Kommission gewiesen, so ist damit Eintreten beschlossen.
+2
+Spezialkommissionen bestehen aus dreizehn Mitgliedern. Der
+Grosse Rat kann mit einer Mehrheit von zwei Dritteln der Stimmen
+eine andere Zahl von Mitgliedern festlegen. 50)
 3
 Nach Verabschiedung des Schlussberichts durch den Grossen Rat erlischt das Mandat der Spezialkommission.
-2
+1
 
 § 83.
 
@@ -1455,14 +1485,32 @@ Der Grosse Rat kann mit einer Mehrheit von zwei Dritteln der Stimmen beschliesse
 Ersatzwahlen werden von der gleichen Instanz vorgenommen, welche die Kommission gewählt hat.
 1
 
-(4.)IV. Ratsexterne Gremien 44)
-§ 85. 45)
+(4.)IV. Ratsexterne Gremien 51)
+§ 85. 52)
 Der Grosse Rat wählt gemäss den hiefür geltenden gesetzlichen Bestimmungen Mitglieder und zum Teil auch Präsidien der folgenden
 ratsexternen Gremien:
 a)
 Kommission für Denkmalsubventionen;
 b)
 Erziehungsrat;
+1
+
+§ 82 Abs. 2 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
+Geschäftsnr. 11.5104).
+Titel vor § 85 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2.
+2013; Geschäftsnr. 12.5238.)
+52)
+§ 85 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013; Ge schäftsnr. 12.5238.)
+50)
+
+51)
+
+23
+
+152.100
+
+Grosser Rat / Ombudsman
+
 c)
 Bankrat der Basler Kantonalbank;
 d)
@@ -1472,23 +1520,6 @@ Verwaltungsrat der Basler Verkehrs-Betriebe.
 2
 Die Amtsdauer der ratsexternen Gremien entspricht derjenigen der
 vom Regierungsrat gewählten Kommissionen.
-1
-
-§ 82 Abs. 2 in der Fassung des GRB vom 11. 5. 2011 (wirksam seit 1. 2. 2013;
-Geschäftsnr. 11.5104).
-Titel vor § 85 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2.
-2013; Geschäftsnr. 12.5238.)
-45)
-§ 85 in der Fassung des GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013; Geschäftsnr. 12.5238.)
-43)
-
-44)
-
-23
-
-152.100
-
-Grosser Rat / Ombudsman
 
 5. Übergangs- und Schlussbestimmungen
 (5.)I. Ausführungsbestimmungen
@@ -1507,7 +1538,7 @@ a)
 b)
 c)
 
-Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 1941 wird wie folgt geändert: 46)
+Das Gesetz über Strafvollzug und Begnadigung vom 30. Oktober 1941 wird wie folgt geändert: 53)
 Das Reglement zu den §§ 40 und 43 des Gesetzes über die
 Geschäftsordnung des Grossen Rates vom 29. Juni 1983 wird
 aufgehoben.
@@ -1515,7 +1546,7 @@ Das Gesetz über die Geschäftsordnung des Grossen Rates
 (GO) vom 24. März 1988 wird aufgehoben.
 
 (5.)III. Übergangs- und Schlussbestimmung
-§ 88. 47)
+§ 88. 54)
 
 Übergangsrecht
 
@@ -1528,8 +1559,8 @@ wird nach Eintritt der Rechtskraft am 9. September 2006 (Kunigundentag) wirksam.
 Begnadigung wird am 1. Februar 2009 wirksam.
 1
 
-46)
-47)
+53)
+54)
 
 § 87: Diese Änderung wird hier nicht abgedruckt.
 § 88 aufgehoben durch GRB vom 17. 10. 2012 (wirksam seit 1. 2. 2013; Geschäftsnr. 12.5238.)
