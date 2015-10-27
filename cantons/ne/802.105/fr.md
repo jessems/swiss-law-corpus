@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.105"
 title: "Règlement sur les soins préhospitaliers et les transports de patients"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/58604/fr"
+version: "2015-10-28"
+source: "https://www.lexfind.ch/tolv/58606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11080"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ février
 
 Règlement
 sur les soins préhospitaliers et les transports de patients
+
+Etat au
+28 octobre 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé (LS) du 6 février 19951), notamment ses articles 116a à 118;
@@ -66,8 +69,7 @@ secondaires
 
 Art. 5 On distingue trois niveaux de priorité pour les interventions
 secondaires:
-a) S1: transfert, médicalisé ou non, d'un patient avec atteinte des fonctions
-vitales (avec ou sans signaux prioritaires);
+
 o
 
 FO 2015 N 7
@@ -77,6 +79,8 @@ RSN 800.1
 1
 
 802.105
+a) S1: transfert, médicalisé ou non, d'un patient avec atteinte des fonctions
+vitales (avec ou sans signaux prioritaires);
 b) S2: transfert d'un patient, sans atteinte des fonctions vitales et dont le
 départ ne pourrait pas être différé;
 c) S3: transfert programmé d'un patient, sans atteinte des fonctions vitales.
@@ -121,17 +125,35 @@ CHAPITRE PREMIER
 Direction des urgences préhospitalières (DIRUP)
 Composition
 
-Art. 9 La DIRUP est composée:
+Art. 92)
+
+1
+
+La DIRUP est composée:
+
 – d'un représentant du département;
 – des représentants des communes qui abritent un service d'ambulances;
 – d'un représentant de l'Association des communes neuchâteloises;
 – d'un représentant de la direction de l'Hôpital neuchâtelois (HNE);
 – d'un représentant du département en charge de la sécurité avec voix
 consultative.
+2
 
+Le Conseil d'Etat nomme les membres de la DIRUP sur proposition des
+entités représentées.
 Tâches
 
-Art. 10 La DIRUP a pour tâches notamment de:
+Art. 103) La DIRUP a pour tâches notamment de:
+
+2)
+3)
+
+2
+
+Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet immédiat
+Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet immédiat
+
+802.105
 a) proposer une planification stratégique des moyens préhospitaliers en vue
 de répondre adéquatement aux besoins quotidiens de la population ou lors
 des évènements extraordinaires;
@@ -139,10 +161,6 @@ b) préaviser pour le département les autorisations d'exploiter des services
 préhospitaliers;
 c) déterminer le budget et la participation globale des communes au déficit des
 services préhospitaliers;
-
-2
-
-802.105
 d) négocier les tarifs et les modalités de facturation par le biais de
 conventions;
 e) conclure des conventions avec les partenaires dans le cadre fixé par le
@@ -150,9 +168,10 @@ département, notamment avec la centrale sanitaire d'alarme et
 d'engagement (ci-après: Centrale 144);
 f) proposer des adaptations de la législation en vigueur;
 g) nommer le président de la COMUP;
-h) statuer sur les propositions de la COMUP pour les objets de sa
+h) ratifier la composition de la COMUP;
+i) statuer sur les propositions de la COMUP pour les objets de sa
 compétence;
-i) confier à la COMUP l'étude de dossiers particuliers.
+j) confier à la COMUP l'étude de dossiers particuliers.
 Organisation
 interne
 
@@ -197,6 +216,9 @@ l'ORCCAN, avec voix consultative.
 Tâches
 
 Art. 13 La COMUP a pour tâches notamment de:
+3
+
+802.105
 a) veiller au bon fonctionnement des services qui assurent les soins
 préhospitaliers et les transports de patients, selon les directives de
 l'Interassociation de sauvetage (ci-après: IAS);
@@ -204,10 +226,6 @@ b) proposer des directives de fonctionnement spécifiques pour assurer une
 prise en charge de qualité des interventions primaires et secondaires;
 c) approuver les protocoles d'actes médicaux délégués et veiller à leur
 application uniforme dans les services d'ambulances;
-
-3
-
-802.105
 d) fixer les objectifs et les exigences de la formation continue du personnel des
 services;
 e) définir et analyser les données relatives aux interventions primaires et
@@ -324,11 +342,11 @@ de crise ou de catastrophe, en particulier la mise à disposition
 d'ambulanciers chefs des secours (ACS) et de médecins chefs des secours
 (MCS);
 – les exigences liées à la formation continue;
-– toutes autres exigences propres au service.
 
 5
 
 802.105
+– toutes autres exigences propres au service.
 c) devoir
 d'annonce
 
@@ -402,15 +420,15 @@ minimales de formation et approuve les protocoles d'actes médicaux délégués.
 
 personnel des services d'ambulances est soumis à l'obligation de
 formation continue.
-Délégation d'actes
-médicaux
 
 6
 
+802.105
+Délégation d'actes
+médicaux
+
 Art. 31 1Les actes médicaux délégués font l'objet de protocoles définis par la
 COMUP.
-
-802.105
 2
 
 Seuls les ambulanciers diplômés ou ayant été dûment autorisés par le
@@ -480,27 +498,26 @@ pour se mettre en conformité.
 
 Le département fixe les exigences à respecter durant ce délai.
 
+7
+
+802.105
 Abrogation
 
 Art. 37 Le présent règlement abroge le règlement concernant les transports
 de patients et le service mobile d'urgence et de réanimation, du 15 octobre
-19982) et ses directives.
-
-2)
-
-FO 1998 N° 80
-
-7
-
-802.105
+19984) et ses directives.
 
 Entrée en vigueur
 différée
-
-8
 
 Art. 38 1Le présent règlement entre en vigueur le 1er janvier 2015.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+4)
+
+8
+
+FO 1998 N° 80
