@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150825-it-pdf-a.pdf"
+version: "2015-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20151028/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20151028-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 25 agosto 2015)
+del 16 maggio 2007 (Stato 28 ottobre 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -256,17 +256,15 @@ del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’USAV del 29 mar.
 del 29 nov. 2012 (RU 2012 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013
 (RU 2013 1061), del 26 giu. 2013 (RU 2013 2129), del 5 lug. 2013 (RU 2013 2343), del
 14 ago. 2013 (RU 2013 2697), del 30 set. 2013 (RU 2013 3265), dell’11 nov. 2013
-(RU 2013 4089), dell’11 dic. 2013 (RU 2013 5345), del 24 gen. 2014 (RU 2014 391), del
-18 feb. 2014 (RU 2014 509), del 13 mar. 2014 (RU 2014 705), del 15 mag. 2014 (RU
-2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711), del 30
-lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 2014
-3139), del 7 ott. 2014 (RU 2014 3191), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014
-(RU 2014 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9
-feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015
-633), del 26 feb. 2015 (RU 2015 725), del 13 mar. 2015 (RU 2015 931), del 13 apr. 2015
-(RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211),
-dell’8 lug. 2015 (RU 2015 2405), , del 31 lug. 2015 (RU 2015 2703), del 5 ago. 2015
-(RU 2015 2707) e del 20 ago. 2015, in vigore dal 25 ago. 2015 (RU 2015 2911).
+(RU 2013 4089), del 24 gen. 2014 (RU 2014 391), del 13 mar. 2014 (RU 2014 705), del
+26 mag. 2014 (RU 2014 1265), del 30 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU
+2014 3017), del 24 set. 2014 (RU 2014 3139), del 7 ott. 2014 (RU 2014 3191), del 10 dic.
+2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517),
+del 9 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU
+2015 633), del 26 feb. 2015 (RU 2015 725), del 13 mar. 2015 (RU 2015 931), del 15 apr.
+2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211), dell’8 lug. 2015 (RU 2015
+2405), , del 31 lug. 2015 (RU 2015 2703), del 5 ago. 2015 (RU 2015 2707), del 20 ago.
+2015 (RU 2015 2911) e del 26 ott. 2015, in vigore dal 28 ott. 2015 (RU 2015 4193).
 
 916.443.106
 
@@ -311,8 +309,8 @@ Decisione 2004/211/CE della Commissione, del
 parti di territorio dei paesi terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi nonché di sperma, ovuli ed
 embrioni della specie equina e che modifica le decisioni
 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
-modificata in ultimo dalla decisione di esecuzione (UE)
-2015/557, GU L 92 dell’8.4.2015, pag. 107.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1009, GU L 161 del 26.6.2015, pag. 22.
 
 4. pollame; pulcini di un
 giorno; uova da cova; uova
@@ -326,15 +324,16 @@ ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
-territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base
-di pollame e che definisce le condizioni di certificazione
+territori, zone o compartimenti da cui sono consentiti le
+importazioni e il transito nella Comunità di pollame e prodotti
+a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/1363, GU L 210 del 7.8.2015, pag. 24.
-Decisione 2011/163/UE della Commissione, del
-16 marzo 2011, relativa all’approvazione dei piani presentati
-da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
-del Consiglio, GU L 70 del 17.3.2011, pag. 40;
+2015/1884, GU L 276 del 21.10.2015, pag. 28.
+Decisione 2011/163/UE della Commissione, del 16 marzo
+2011, relativa all’approvazione dei piani presentati da paesi
+terzi a norma dell’articolo 29 della direttiva 96/23/CE del
+Consiglio, GU L 70 del 17.3.2011, pag. 40;
 modificata da ultimo dalla decisione di esecuzione (UE)
 2015/1338, GU L 206 del 1.8.2015, pag. 69.
 
@@ -788,31 +787,30 @@ Decisione 92/260/CEE della Commissione, del 10 aprile 1992,
 relativa alle condizioni di polizia sanitaria e alla certificazione
 veterinaria cui è subordinata l’ammissione temporanea
 di cavalli registrati, GU L 130 del 15.5.1992, pag. 67;
-modificata in ultimo dalla decisione di esecuzione
-2014/501/UE, GU L 222 del 26.7.2014, pag. 16.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1009, GU L 161 del 26.6.2015, pag. 22.
 Decisione 2008/698/CE della Commissione,
 dell’8 agosto 2008, relativa all’ammissione temporanea e alle
 importazioni nella Comunità di cavalli registrati in provenienza
 dal Sudafrica, versione della GU L 235 del 2.9.2008, pag. 16.
 
-4. cavalli registrati
-per corse, competizioni e
-manifestazioni culturali
+4. cavalli registrati per corse,
+competizioni e manifestazioni culturali
 
 Decisione 93/195/CEE della Commissione, del
 2 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui è subordinata la reintroduzione di cavalli registrati per corse, competizioni e manifestazioni culturali dopo un’esportazione temporanea, GU L 86 del
 6.4.1993, pag. 1;
-modificata in ultimo dalla decisione di esecuzione 2014/86/UE,
-GU L 45 del 15.2.2014, pag. 24.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1009, GU L 161 del 26.6.2015, pag. 22.
 
 5. equidi da macello
 
 Decisione 93/196/CEE della Commissione, del
 5 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui sono subordinate le importazioni di equidi da macello, GU L 86 del 6.4.1993, pag. 7;
-modificata in ultimo dalla decisione di esecuzione
-2013/718/UE, GU L 326 del 6.12.2013, pag. 49.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1009, GU L 161 del 26.6.2015, pag. 22.
 
 6. equidi registrati
 ed equidi da riproduzione
@@ -821,8 +819,8 @@ e produzione
 Decisione 93/197/CEE della Commissione, del
 5 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui sono subordinate le importazioni di equidi registrati e di equidi da riproduzione e produzione, GU L 86 del 6.4.1993, pag. 16;
-modificata in ultimo dalla decisione di esecuzione
-2014/332/UE, GU L 167 del 4.6.2014, pag. 52.
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/1009, GU L 161 del 26.6.2015, pag. 22.
 
 7. pollame; pulcini di un
 giorno; uova da cova; uova
@@ -835,12 +833,11 @@ selvatica; uova e ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
-territori, zone o compartimenti da cui sono consentiti le
-importazioni e il transito nella Comunità di pollame e prodotti
-a base di pollame e che definisce le condizioni di certificazione
+territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base
+di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/1363, GU L 210 del 7.8.2015, pag. 24.
+2015/1884, GU L 276 del 21.10.2015, pag. 28.
 
 8. embrioni di bovini
 
@@ -1250,8 +1247,8 @@ relazione alla diarrea epidemica del suino per quanto riguarda
 le prescrizioni di polizia sanitaria per lʼintroduzione
 nellʼUnione di animali della specie suina, versione della
 GU L 203 dellʼ11.7.2014, pag. 91.
-modificata da ultimo dal regolamento di esecuzione (UE)
-n. 1306/2014, GU L 351 del 9.12.2014, pag. 1.
+modificato da ultimo dal regolamento di esecuzione (UE)
+2015/1746, GU L 256 del 1.10.2015, pag. 5.
 
 18
 
@@ -1341,12 +1338,6 @@ Decisione 2002/805/CE della Commissione, del
 taluni prodotti di origine animale destinati all’alimentazione
 animale e importati dall’Ucraina, versione della GU L 278 del
 16.10.2002, pag. 24.
-Regolamento di esecuzione (UE) n. 483/2014 della Commissione, dell’8 maggio 2014, concernente le misure di protezione
-relative alla diarrea suina causata da un delta coronavirus per
-quanto riguarda le condizioni di polizia sanitaria per le importazioni nell’Unione di sangue e di plasma sanguigno di origine
-suina essiccati atomizzati destinati alla produzione di mangimi
-per animali da allevamento della specie suina, GU L 138 del
-13.5.2014, pag. 52.
 
 8. cani delle praterie, roditori
 e scoiattoli non addomesticati
