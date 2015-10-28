@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2011-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20111207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20111207-fr-pdf-a.pdf"
+version: "2015-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20151029/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20151029-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvé par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 12 octobre 2001
 Entré en vigueur pour la Suisse le 1er juillet 2002
 
-(Etat le 7
-
-décembre 2011)
+(Etat le 29 octobre 2015)
 
 Préambule
 Les Etats Parties au présent Statut,
@@ -48,8 +46,7 @@ soulignant à cet égard que rien dans le présent Statut ne peut être interpr�
 autorisant un Etat Partie à intervenir dans un conflit armé ou dans les affaires intérieures d’un autre Etat,
 déterminés, à ces fins et dans l’intérêt des générations présentes et futures, à créer
 une cour pénale internationale permanente et indépendante reliée au système des
-Nations Unies, ayant compétence à l’égard des crimes les plus graves qui touchent
-l’ensemble de la communauté internationale,
+
 RO 2002 3743; FF 2001 359
 1
 Art. 1 al. 1 de l’AF du 22 juin 2001 (RO 2002 3741)
@@ -62,6 +59,8 @@ RS 0.120
 
 Répression de certains délits
 
+Nations Unies, ayant compétence à l’égard des crimes les plus graves qui touchent
+l’ensemble de la communauté internationale,
 soulignant que la cour pénale internationale dont le présent Statut porte création est
 complémentaire des juridictions pénales nationales,
 résolus à garantir durablement le respect de la justice internationale et sa mise en
@@ -391,9 +390,10 @@ xviii) le fait d’employer des gaz asphyxiants, toxiques ou similaires, ainsi
 que tous liquides, matières ou procédés analogues;
 xix) le fait d’utiliser des balles qui s’épanouissent ou s’aplatissent facilement dans le corps humain, telles que des balles dont l’enveloppe dure
 ne recouvre pas entièrement le centre ou est percée d’entailles;
-xx) le fait d’employer les armes, projectiles, matières et méthodes de guerre de nature à causer des maux superflus ou des souffrances inutiles ou
-à frapper sans discrimination en violation du droit international des
-conflits armés, à condition que ces armes, projectiles, matières et méthodes de guerre fassent l’objet d’une interdiction générale et qu’ils
+xx) le fait d’employer les armes, projectiles, matières et méthodes de
+guerre de nature à causer des maux superflus ou des souffrances inutiles ou à frapper sans discrimination en violation du droit international
+des conflits armés, à condition que ces armes, projectiles, matières et
+méthodes de guerre fassent l’objet d’une interdiction générale et qu’ils
 soient inscrits dans une annexe au présent Statut, par voie d’amendement adopté selon les dispositions des art. 121 et 123;
 xxi) les atteintes à la dignité de la personne, notamment les traitements humiliants et dégradants;
 xxii) le viol, l’esclavage sexuel, la prostitution forcée, la grossesse forcée,
@@ -421,7 +421,8 @@ c)
 
 en cas de conflit armé ne présentant pas un caractère international, les violations graves de l’art. 3 commun aux quatre Conventions de Genève du
 12 août 1949, à savoir l’un quelconque des actes ci-après commis à l’encontre de personnes qui ne participent pas directement aux hostilités, y compris les membres de forces armées qui ont déposé les armes et les personnes
-qui ont été mises hors de combat par maladie, blessure, détention ou par toute autre cause:
+qui ont été mises hors de combat par maladie, blessure, détention ou par
+toute autre cause:
 i)
 les atteintes à la vie et à l’intégrité corporelle, notamment le meurtre
 sous toutes ses formes, les mutilations, les traitements cruels et la torture;
@@ -904,7 +905,8 @@ Cour pénale internationale. Statut de Rome
 a)
 
 elle commet un tel crime, que ce soit individuellement, conjointement avec
-une autre personne ou par l’intermédiaire d’une autre personne, que cette autre personne soit ou non pénalement responsable;
+une autre personne ou par l’intermédiaire d’une autre personne, que cette
+autre personne soit ou non pénalement responsable;
 
 b)
 
@@ -936,7 +938,8 @@ s’agissant du crime de génocide, elle incite directement et publiquement autr
 f)
 
 elle tente de commettre un tel crime par des actes qui, par leur caractère
-substantiel, constituent un commencement d’exécution mais sans que le crime soit accompli en raison de circonstances indépendantes de sa volonté.
+substantiel, constituent un commencement d’exécution mais sans que le
+crime soit accompli en raison de circonstances indépendantes de sa volonté.
 Toutefois, la personne qui abandonne l’effort tendant à commettre le crime
 ou en empêche de quelque autre façon l’achèvement ne peut être punie en
 vertu du présent Statut pour sa tentative si elle a complètement et volontairement renoncé au dessein criminel.
@@ -989,7 +992,8 @@ non décrites au par. a), le supérieur hiérarchique est pénalement responsabl
 des crimes relevant de la compétence de la Cour commis par des subordonnés placés sous son autorité et son contrôle effectifs, lorsqu’il ou elle n’a pas
 exercé le contrôle qui convenait sur ces subordonnés dans les cas où:
 i) le supérieur hiérarchique savait que ces subordonnés commettaient ou
-allaient commettre ces crimes ou a délibérément négligé de tenir compte d’informations qui l’indiquaient clairement;
+allaient commettre ces crimes ou a délibérément négligé de tenir
+compte d’informations qui l’indiquaient clairement;
 ii) ces crimes étaient liés à des activités relevant de sa responsabilité et de
 son contrôle effectifs; et
 iii) le supérieur hiérarchique n’a pas pris toutes les mesures nécessaires et
@@ -1346,15 +1350,14 @@ Art. 39
 
 Les Chambres
 
-1. Dès que possible après l’élection des juges, la Cour s’organise en sections comme le prévoit l’art. 34, par. b). La Section des appels est composée du Président et de
-quatre autres juges; la Section de première instance et la Section préliminaire sont
-composées chacune de six juges au moins. L’affectation des juges aux sections est
-fondée sur la nature des fonctions assignées à chacune d’elles et sur les compétences
-et l’expérience des juges élus à la Cour, de telle sorte que chaque section comporte
-la proportion voulue de spécialistes du droit pénal et de la procédure pénale et de
-spécialistes du droit international. La Section préliminaire et la Section de première
-instance sont principalement composées de juges ayant l’expérience des procès
-pénaux.
+1. Dès que possible après l’élection des juges, la Cour s’organise en sections
+comme le prévoit l’art. 34, par. b). La Section des appels est composée du Président
+et de quatre autres juges; la Section de première instance et la Section préliminaire
+sont composées chacune de six juges au moins. L’affectation des juges aux sections
+est fondée sur la nature des fonctions assignées à chacune d’elles et sur les compétences et l’expérience des juges élus à la Cour, de telle sorte que chaque section
+comporte la proportion voulue de spécialistes du droit pénal et de la procédure pénale et de spécialistes du droit international. La Section préliminaire et la Section de
+première instance sont principalement composées de juges ayant l’expérience des
+procès pénaux.
 2. a)
 
 Les fonctions judiciaires de la Cour sont exercées dans chaque section par
@@ -1368,9 +1371,7 @@ La Chambre d’appel est composée de tous les juges de la Section des
 appels.
 ii) Les fonctions de la Chambre de première instance sont exercées par
 trois juges de la Section de première instance.
-iii) Les fonctions de la Chambre préliminaire sont exercées soit par trois juges de la Section préliminaire soit par un seul juge de cette Section
-conformément au présent Statut et au Règlement de procédure et de
-preuve.
+iii) Les fonctions de la Chambre préliminaire sont exercées soit par trois juges de la Section préliminaire soit par un seul juge de cette Section conformément au présent Statut et au Règlement de procédure et de preuve.
 
 c)
 
@@ -1379,8 +1380,9 @@ lorsque le travail de la Cour l’exige.
 
 3. a)
 
-Les juges affectés à la Section préliminaire et à la Section de première instance y siègent pendant trois ans; ils continuent d’y siéger au-delà de ce terme, jusqu’au règlement de toute affaire dont ils ont eu à connaître dans ces
-sections.
+Les juges affectés à la Section préliminaire et à la Section de première instance y siègent pendant trois ans; ils continuent d’y siéger au-delà de ce
+terme, jusqu’au règlement de toute affaire dont ils ont eu à connaître dans
+ces sections.
 
 b)
 
@@ -1997,10 +1999,9 @@ peuvent être nécessaires aux fins d’une enquête;
 
 b)
 
-à la demande d’une personne qui a été arrêtée ou a comparu sur citation
-conformément à l’art. 58, rendre toute ordonnance, y compris des mesures
-telles que visées à l’art. 56, ou solliciter tout concours au titre du chap. IX
-qui peuvent être nécessaires pour aider la personne à préparer sa défense;
+à la demande d’une personne qui a été arrêtée ou a comparu sur citation conformément à l’art. 58, rendre toute ordonnance, y compris des mesures telles
+que visées à l’art. 56, ou solliciter tout concours au titre du chap. IX qui
+peuvent être nécessaires pour aider la personne à préparer sa défense;
 
 c)
 
@@ -3130,7 +3131,8 @@ La Cour est habilitée à adresser des demandes de coopération aux Etats Partie
 voie appropriée que chaque Etat Partie choisit au moment de la ratification,
 de l’acceptation ou de l’approbation du présent Statut ou de l’adhésion à celui-ci.
 Toute modification ultérieure du choix de la voie de transmission est faite
-par chaque Etat Partie conformément au Règlement de procédure et de preuve.
+par chaque Etat Partie conformément au Règlement de procédure et de
+preuve.
 
 b)
 
@@ -3547,6 +3549,10 @@ i)
 
 ii)
 
+c)
+
+Art. 94
+
 Cette assistance comprend notamment:
 a. la transmission de dépositions, documents et autres éléments de
 preuve recueillis au cours d’une enquête ou d’un procès menés par
@@ -3558,16 +3564,11 @@ Etat;
 b. la transmission des dépositions, documents et autres éléments de
 preuve fournis par un témoin ou par un expert se fait conformément aux dispositions de l’art. 68.
 
-c)
-
 La Cour peut, dans les conditions énoncées au présent paragraphe, faire droit
 à une demande d’assistance émanant d’un Etat qui n’est pas partie au présent
 Statut.
-
-Art. 94
-
-Sursis à l’exécution d’une demande à raison d’une enquête ou
-de poursuites en cours
+Sursis à l’exécution d’une demande à raison d’une enquête ou de
+poursuites en cours
 
 1. Si l’exécution immédiate d’une demande devait nuire au bon déroulement de
 l’enquête ou des poursuites en cours dans une affaire différente de celle à laquelle se
@@ -3669,8 +3670,8 @@ Art. 98
 
 0.312.1
 
-Coopération en relation avec la renonciation à l’immunité et
-le consentement à la remise
+Coopération en relation avec la renonciation à l’immunité et le
+consentement à la remise
 
 1. La Cour ne peut poursuivre l’exécution d’une demande de remise ou d’assistance
 qui contraindrait l’Etat requis à agir de façon incompatible avec les obligations qui
@@ -4097,8 +4098,8 @@ les organes subsidiaires de celle-ci, sont réglées par prélèvement sur les r
 financières de la Cour.
 Art. 115
 
-Ressources financières de la Cour et de l’Assemblée des Etats
-Parties
+Ressources financières de la Cour et de l’Assemblée des
+Etats Parties
 
 Les dépenses de la Cour et de l’Assemblée des Etats Parties, y compris le Bureau et
 les organes subsidiaires de celle-ci, inscrites au budget arrêté par l’Assemblée des
@@ -4301,12 +4302,14 @@ Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vin
 
 Cour pénale internationale. Statut de Rome
 
-Champ d’application le 7 décembre 20114
+Champ d’application le 29 octobre 20154
 Etats parties
 
 Ratification
 Adhésion (A)
 Succession (S)
+
+Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -4331,6 +4334,7 @@ Burkina Faso
 Burundi
 Cambodge
 Canada
+Cap-Vert*
 Chili*
 Chypre*
 Colombie*
@@ -4339,95 +4343,82 @@ Congo (Brazzaville)
 Congo (Kinshasa)*
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire*
 Croatie*
 Danemark*
 Iles Féroé
 Groenland
 Djibouti
 Dominique
-Equateur
 
 10 février
-27 novembre
-31 janvier
-11 décembre
-30 avril
-18 juin
-8 février
-1er juillet
-28 décembre
-23 mars
-10 décembre
-28 juin
-5 avril
-22 janvier
-27 juin
-11 avril
-8 septembre
-20 juin
-11 avril
-16 avril
-21 septembre
-11 avril
-7 juillet
-29 juin
-7 mars
-5 août
-18 août
-3 mai
-11 avril
-13 novembre
-7 juin
-21 mai
-21 juin
-20 novembre
-17 novembre
-5 novembre
-12 février
-5 février
-
-4
-
-Entrée en vigueur
-
 2003 A
-2000
+27 novembre 2000
+31 janvier
 2003
-2000
+11 décembre 2000
+30 avril
 2001
+18 juin
 2001
+8 février
 2001
+1er juillet
 2002
-2000
+28 décembre 2000
+23 mars
 2010
-2002
+10 décembre 2002
+28 juin
 2000
+5 avril
 2000
+22 janvier
 2002
+27 juin
 2002
+11 avril
 2002
-2000
+8 septembre 2000
+20 juin
 2002
+11 avril
 2002
+16 avril
 2004
-2004
+21 septembre 2004
+11 avril
 2002
+7 juillet
 2000
+10 octobre
+2011
+29 juin
 2009
+7 mars
 2002
+5 août
 2002
+18 août
 2006
+3 mai
 2004
+11 avril
 2002
-2002
+13 novembre 2002
+7 juin
 2001
+15 février
+2013
+21 mai
 2001
+21 juin
 2001
-2006
-2004
-2002
+20 novembre 2006
+17 novembre 2004
+5 novembre 2002
+12 février
 2001 A
-2002
 
 1er mai
 1er juillet
@@ -4452,6 +4443,7 @@ Entrée en vigueur
 1er décembre
 1er juillet
 1er juillet
+1er janvier
 1er septembre
 1er juillet
 1er novembre
@@ -4460,13 +4452,15 @@ Entrée en vigueur
 1er juillet
 1er février
 1er juillet
+1er mai
 1er juillet
 1er juillet
 20 novembre
 1er octobre
 1er février
 1er juillet
-1er juillet
+
+4
 
 2003
 2002
@@ -4491,6 +4485,7 @@ Entrée en vigueur
 2004
 2002
 2002
+2012
 2009
 2002
 2002
@@ -4499,17 +4494,17 @@ Entrée en vigueur
 2002
 2003
 2002
+2013
 2002
 2002
 2006
 2004
 2003
 2002
-2002
 
-RO 2002 3816, 2004 3891, 2005 4991, 2007 15, 2008 4197, 2010 1625 et 2012 105.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
+RO 2002 3816, 2004 3891, 2005 4991, 2007 15, 2008 4197, 2010 1625, 2012 105,
+2015 4449. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites).
 
 75
 
@@ -4523,6 +4518,7 @@ Ratification
 Adhésion (A)
 Succession (S)
 
+Equateur
 Espagne*
 Estonie*
 Fidji
@@ -4534,6 +4530,7 @@ Géorgie*
 Ghana
 Grèce*
 Grenade
+Guatemala*
 Guinée
 Guyana
 Honduras*
@@ -4565,9 +4562,8 @@ Mongolie
 Monténégro
 Namibie*
 Nauru
-Niger
-Nigéria
 
+5 février
 24 octobre
 30 janvier
 29 novembre
@@ -4579,6 +4575,7 @@ Nigéria
 20 décembre
 15 mai
 19 mai
+2 avril
 14 juillet
 24 septembre
 1er juillet
@@ -4610,13 +4607,12 @@ Nigéria
 23 octobre
 25 juin
 12 novembre
-11 avril
-27 septembre
 
 76
 
 Entrée en vigueur
 
+2002
 2000
 2002
 1999
@@ -4628,6 +4624,7 @@ Entrée en vigueur
 1999
 2002
 2011 A
+2012 A
 2003
 2004
 2002
@@ -4659,9 +4656,8 @@ Entrée en vigueur
 2006 S
 2002
 2001
-2002
-2001
 
+1er juillet
 1er juillet
 1er juillet
 1er juillet
@@ -4673,6 +4669,7 @@ Entrée en vigueur
 1er juillet
 1er août
 1er août
+1er juillet
 1er octobre
 1er décembre
 1er septembre
@@ -4704,9 +4701,8 @@ Entrée en vigueur
 3 juin
 1er septembre
 1er juillet
-1er juillet
-1er juillet
 
+2002
 2002
 2002
 2002
@@ -4718,6 +4714,7 @@ Entrée en vigueur
 2002
 2002
 2011
+2012
 2003
 2004
 2002
@@ -4749,8 +4746,6 @@ Entrée en vigueur
 2006
 2002
 2002
-2002
-2002
 
 0.312.1
 
@@ -4762,12 +4757,18 @@ Ratification
 Adhésion (A)
 Succession (S)
 
+Niger
+11 avril
+Nigéria
+27 septembre
 Norvège*
 16 février
 Nouvelle-Zélande* a
 7 septembre
 Ouganda
 14 juin
+Palestine
+2 janvier
 Panama*
 21 mars
 Paraguay
@@ -4807,8 +4808,12 @@ Anguilla
 11 mars
 Bermudes
 11 mars
+Gibraltar
+20 avril
 Iles Cayman
 11 mars
+Ile de Man
+28 novembre
 Iles Falkland
 11 mars
 Iles Pitcairn (Ducie, Oeno,
@@ -4836,31 +4841,27 @@ Sénégal
 2 février
 Serbie*
 6 septembre
-Seychelles
-10 août
-Sierra Leone*
-15 septembre
-Slovaquie*
-11 avril
-Slovénie*
-31 décembre
-Suède* **
-28 juin
 
 Entrée en vigueur
 
+2002
+2001
 2000
 2000
 2002
+2015 A
 2002
 2001
 2001
 2001
 2001
 
+1er juillet
+1er juillet
 1er juillet
 1er juillet
 1er septembre
+1er avril
 1er juillet
 1er juillet
 1er juillet
@@ -4870,6 +4871,9 @@ Entrée en vigueur
 2002
 2002
 2002
+2002
+2002
+2015
 2002
 2002
 2002
@@ -4890,7 +4894,9 @@ Entrée en vigueur
 2010
 2010
 2010
+2015
 2010
+2012
 2010
 
 1er juillet
@@ -4907,7 +4913,9 @@ Entrée en vigueur
 11 mars
 11 mars
 11 mars
+20 avril
 11 mars
+1er février
 11 mars
 
 2002
@@ -4924,7 +4932,9 @@ Entrée en vigueur
 2010
 2010
 2010
+2015
 2010
+2013
 2010
 
 2010
@@ -4950,11 +4960,6 @@ Entrée en vigueur
 2002
 1999
 2001
-2010
-2000
-2002
-2001
-2001
 
 11 mars
 1er novembre
@@ -4964,22 +4969,12 @@ Entrée en vigueur
 1er décembre
 1er juillet
 1er juillet
-1er novembre
-1er juillet
-1er juillet
-1er juillet
-1er juillet
 
 2010
 2006
 2002
 2003
 2010
-2002
-2002
-2002
-2010
-2002
 2002
 2002
 2002
@@ -4995,6 +4990,11 @@ Ratification
 Adhésion (A)
 Succession (S)
 
+Seychelles
+Sierra Leone*
+Slovaquie*
+Slovénie*
+Suède* **
 Suisse*
 Suriname*
 Tadjikistan
@@ -5008,6 +5008,11 @@ Vanuatu
 Venezuela
 Zambie
 
+10 août
+15 septembre
+11 avril
+31 décembre
+28 juin
 12 octobre
 15 juillet
 5 mai
@@ -5021,15 +5026,13 @@ Zambie
 7 juin
 13 novembre
 
-*
-**
-
-a
-
-b
-
 Entrée en vigueur
 
+2010
+2000
+2002
+2001
+2001
 2001
 2008 A
 2000
@@ -5043,6 +5046,11 @@ Entrée en vigueur
 2000
 2002
 
+1er novembre
+1er juillet
+1er juillet
+1er juillet
+1er juillet
 1er juillet
 1er octobre
 1er juillet
@@ -5056,6 +5064,11 @@ Entrée en vigueur
 1er juillet
 1er février
 
+2010
+2002
+2002
+2002
+2002
 2002
 2008
 2002
@@ -5069,16 +5082,16 @@ Entrée en vigueur
 2002
 2003
 
-Réserves et déclarations.
-Objections.
+* Réserves et déclarations.
+** Objections.
 Les réserves et déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
+publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
+site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-La présente ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement
-néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire à la suite
-d’une consultation appropriée avec ce territoire.
-Pour le Royaume en Europe.
+a La présente ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement
+néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire à la suite d’une
+consultation appropriée avec ce territoire.
+b Pour le Royaume en Europe.
 
 Réserves et déclarations
 Suisse5
@@ -5087,10 +5100,7 @@ Les demandes de coopération émanant de la Cour en vertu de l’art. 87, par. 1
 du Statut sont transmises au Service central de coopération avec la Cour de l’Office
 fédéral de la justice.
 Les langues officielles au sens de l’art. 87, par. 2 du Statut sont l’allemand, le français et l’italien.
-La Cour peut notifier ses décisions et autres actes de procédure ou documents directement à leur destinataire en Suisse par voie postale. La citation à comparaître devant la Cour en qualité de témoin ou d’expert doit être accompagnée de la disposition du Règlement de procédure et de preuve de la Cour concernant l’auto-incrimination; cette disposition doit être remise à la personne concernée dans une langue
-qu’elle est à même de comprendre.
-
-5
+La Cour peut notifier ses décisions et autres actes de procédure ou documents directement à leur destinataire en Suisse par voie postale. La citation à comparaître devant la Cour en qualité de témoin ou d’expert doit être accompagnée de la disposi5
 
 78
 
@@ -5100,6 +5110,8 @@ Cour pénale internationale. Statut de Rome
 
 0.312.1
 
+tion du Règlement de procédure et de preuve de la Cour concernant l’auto-incrimination; cette disposition doit être remise à la personne concernée dans une langue
+qu’elle est à même de comprendre.
 Déclarations en vertu de l’art. 103, par. 1
 Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête à prendre en
 charge l’exécution des peines privatives de liberté infligées par la Cour à des ressortissants suisses ou à des personnes ayant leur résidence habituelle en Suisse.
