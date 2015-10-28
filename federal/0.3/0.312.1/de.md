@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2011-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20111207/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20111207-de-pdf-a.pdf"
+version: "2015-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20151029/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20151029-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20013
 Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001
 In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 7. Dezember 2011)
+(Stand am 29. Oktober 2015)
 
 Präambel
 Die Vertragsstaaten dieses Statuts –
@@ -309,8 +309,7 @@ i)
 
 bedeutet «zwangsweises Verschwindenlassen von Personen» die Festnahme,
 den Entzug der Freiheit oder die Entführung von Personen durch einen Staat
-oder eine politische Organisation oder mit Ermächtigung, Unterstützung
-oder Duldung des Staates oder der Organisation, gefolgt von der Weigerung,
+oder eine politische Organisation oder mit Ermächtigung, Unterstützung oder Duldung des Staates oder der Organisation, gefolgt von der Weigerung,
 diese Freiheitsberaubung anzuerkennen oder Auskunft über das Schicksal
 oder den Verbleib dieser Personen zu erteilen, in der Absicht, sie für längere
 Zeit dem Schutz des Gesetzes zu entziehen.
@@ -440,8 +439,8 @@ aller ähnlichen Flüssigkeiten, Stoffe oder Vorrichtungen;
 xix) die Verwendung von Geschossen, die sich im Körper des Menschen
 leicht ausdehnen oder flachdrücken, beispielsweise Geschosse mit einem harten Mantel, der den Kern nicht ganz umschliesst oder mit Einschnitten versehen ist;
 xx) die Verwendung von Waffen, Geschossen, Stoffen und Methoden der
-Kriegführung, die geeignet sind, überflüssige Verletzungen oder unnötige Leiden zu verursachen, oder die unter Verstoss gegen das internationale Recht des bewaffneten Konflikts ihrer Natur nach unterschiedslos wirken, vorausgesetzt, dass diese Waffen, Geschosse,
-Stoffe und Methoden der Kriegführung Gegenstand eines umfassenden Verbots und auf Grund einer Änderung entsprechend den einschlägigen Bestimmungen in den Artikeln 121 und 123 in einer Anlage dieses Statuts enthalten sind;
+Kriegführung, die geeignet sind, überflüssige Verletzungen oder unnötige Leiden zu verursachen, oder die unter Verstoss gegen das internationale Recht des bewaffneten Konflikts ihrer Natur nach unterschiedslos wirken, vorausgesetzt, dass diese Waffen, Geschosse, Stoffe und Methoden der Kriegführung Gegenstand eines umfassenden
+Verbots und auf Grund einer Änderung entsprechend den einschlägigen Bestimmungen in den Artikeln 121 und 123 in einer Anlage dieses Statuts enthalten sind;
 xxi) die Beeinträchtigung der persönlichen Würde, insbesondere eine entwürdigende und erniedrigende Behandlung;
 xxii) Vergewaltigung, sexuelle Sklaverei, Nötigung zur Prostitution, erzwungene Schwangerschaft im Sinne des Artikels 7 Absatz 2 Buchstabe f, Zwangssterilisation oder jede andere Form sexueller Gewalt,
 die ebenfalls eine schwere Verletzung der Genfer Abkommen darstellt;
@@ -635,8 +634,7 @@ oder
 
 c)
 
-der Ankläger nach Artikel 15 Ermittlungen in Bezug auf eines dieser
-Verbrechen eingeleitet hat.
+der Ankläger nach Artikel 15 Ermittlungen in Bezug auf eines dieser Verbrechen eingeleitet hat.
 
 Art. 14
 
@@ -829,8 +827,7 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 5. Ein in Absatz 2 Buchstaben b und c bezeichneter Staat bringt eine Anfechtung
 bei frühestmöglicher Gelegenheit vor.
 6. Vor Bestätigung der Anklage werden Anfechtungen der Zulässigkeit einer Sache
-oder Anfechtungen der Gerichtsbarkeit des Gerichtshofs an die Vorverfahrenskammer verwiesen. Nach Bestätigung der Anklage werden sie an die Hauptverfahrenskammer verwiesen. Gegen Entscheidungen über die Gerichtsbarkeit oder die Zulässigkeit kann nach Artikel 82 bei der Berufungskammer Beschwerde eingelegt
-werden.
+oder Anfechtungen der Gerichtsbarkeit des Gerichtshofs an die Vorverfahrenskammer verwiesen. Nach Bestätigung der Anklage werden sie an die Hauptverfahrenskammer verwiesen. Gegen Entscheidungen über die Gerichtsbarkeit oder die Zulässigkeit kann nach Artikel 82 bei der Berufungskammer Beschwerde eingelegt werden.
 7. Bringt ein in Absatz 2 Buchstabe b oder c bezeichneter Staat eine Anfechtung
 vor, so setzt der Ankläger die Ermittlungen so lange aus, bis der Gerichtshof eine
 Entscheidung nach Artikel 17 getroffen hat.
@@ -1055,9 +1052,7 @@ b)
 In Bezug auf unter Buchstabe a nicht beschriebene Vorgesetzten- und Untergebenenverhältnisse ist ein Vorgesetzter strafrechtlich verantwortlich für
 der Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen, die von Untergebenen unter seiner tatsächlichen Führungsgewalt und Kontrolle als Folge seines Versäumnisses begangen wurden, eine ordnungsgemässe Kontrolle
 über diese Untergebenen auszuüben, wenn
-i) der Vorgesetzte entweder wusste, dass die Untergebenen solche
-Verbrechen begingen oder zu begehen im Begriff waren, oder eindeutig
-darauf hinweisende Informationen bewusst ausser Acht liess;
+i) der Vorgesetzte entweder wusste, dass die Untergebenen solche Verbrechen begingen oder zu begehen im Begriff waren, oder eindeutig darauf hinweisende Informationen bewusst ausser Acht liess;
 ii) die Verbrechen Tätigkeiten betrafen, die unter die tatsächliche Verantwortung und Kontrolle des Vorgesetzten fielen, und
 iii) der Vorgesetzte nicht alle in seiner Macht stehenden erforderlichen und
 angemessenen Massnahmen ergriff, um ihre Begehung zu verhindern
@@ -1172,9 +1167,7 @@ Art. 33
 
 Anordnungen Vorgesetzter und gesetzliche Vorschriften
 
-1. Die Tatsache, dass ein der Gerichtsbarkeit des Gerichtshofs unterliegendes
-Verbrechen auf Anordnung einer Regierung oder eines militärischen oder zivilen
-Vorgesetzten begangen wurde, enthebt den Täter nicht der strafrechtlichen Verantwortlichkeit, es sei denn
+1. Die Tatsache, dass ein der Gerichtsbarkeit des Gerichtshofs unterliegendes Verbrechen auf Anordnung einer Regierung oder eines militärischen oder zivilen Vorgesetzten begangen wurde, enthebt den Täter nicht der strafrechtlichen Verantwortlichkeit, es sei denn
 a)
 
 der Täter war gesetzlich verpflichtet, den Anordnungen der betreffenden
@@ -1951,8 +1944,7 @@ schuldig zu bekennen;
 
 b)
 
-darf eine Person nicht Zwang, Nötigung oder Drohung, Folter oder einer anderen Form grausamer, unmenschlicher oder erniedrigender Behandlung
-oder Strafe unterworfen werden;
+darf eine Person nicht Zwang, Nötigung oder Drohung, Folter oder einer anderen Form grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden;
 
 c)
 
@@ -1988,10 +1980,10 @@ von Schuld oder Unschuld in Betracht gezogen wird;
 
 c)
 
-das Recht, sich durch einen Verteidiger ihrer Wahl verteidigen zu lassen
-oder, falls sie keinen Verteidiger hat, auf Bestellung eines Verteidigers,
-wenn dies im Interesse der Rechtspflege erforderlich ist; fehlen ihr die Mittel
-zur Bezahlung eines Verteidigers, so ist ihr in einem solchen Fall ein Verteidiger unentgeltlich zu bestellen, und
+das Recht, sich durch einen Verteidiger ihrer Wahl verteidigen zu lassen oder, falls sie keinen Verteidiger hat, auf Bestellung eines Verteidigers, wenn
+dies im Interesse der Rechtspflege erforderlich ist; fehlen ihr die Mittel zur
+Bezahlung eines Verteidigers, so ist ihr in einem solchen Fall ein Verteidiger
+unentgeltlich zu bestellen, und
 
 d)
 
@@ -2374,8 +2366,7 @@ b)
 
 flüchtig oder unauffindbar ist und alle angemessenen Massnahmen ergriffen
 worden sind, um sein Erscheinen vor dem Gerichtshof sicherzustellen und
-ihn über die Anklagepunkte sowie über die bevorstehende Verhandlung
-betreffend deren Bestätigung zu unterrichten.
+ihn über die Anklagepunkte sowie über die bevorstehende Verhandlung betreffend deren Bestätigung zu unterrichten.
 
 In diesem Fall wird der Angeschuldigte45 durch einen Rechtsbeistand vertreten,
 wenn die Vorverfahrenskammer entscheidet, dass dies im Interesse der Rechtspflege
@@ -2645,8 +2636,7 @@ Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-beigebrachte Beweismittel erwiesen; sie kann den Angeklagten wegen dieses
-Verbrechens verurteilen.
+beigebrachte Beweismittel erwiesen; sie kann den Angeklagten wegen dieses Verbrechens verurteilen.
 3. Ist die Hauptverfahrenskammer nicht davon überzeugt, dass die in Absatz 1
 genannten Umstände erwiesen sind, so erachtet sie das Geständnis als nicht abgelegt; in diesem Fall ordnet sie die Fortsetzung des Hauptverfahrens nach dem in
 diesem Statut vorgesehenen gewöhnlichen Verfahren an; sie kann die Sache an eine
@@ -2956,8 +2946,7 @@ Staat erlangt werden könnten oder wurden,
 
 c)
 
-Erlangung der Informationen oder Beweismittel von einer anderen Stelle
-oder in anderer Form oder
+Erlangung der Informationen oder Beweismittel von einer anderen Stelle oder in anderer Form oder
 
 d)
 
@@ -3129,8 +3118,7 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Festsetzung der Strafe
 
-1. Bei der Festsetzung der Strafe berücksichtigt der Gerichtshof in Übereinstimmung mit der Verfahrens- und Beweisordnung Faktoren wie die Schwere des
-Verbrechens und die persönlichen Verhältnisse des Verurteilten.
+1. Bei der Festsetzung der Strafe berücksichtigt der Gerichtshof in Übereinstimmung mit der Verfahrens- und Beweisordnung Faktoren wie die Schwere des Verbrechens und die persönlichen Verhältnisse des Verurteilten.
 2. Bei der Verhängung einer Freiheitsstrafe rechnet der Gerichtshof die auf Grund
 seiner Anordnung zuvor in Haft verbrachte Zeit an. Der Gerichtshof kann alle sonst
 im Zusammenhang mit dem Verhalten, das dem Verbrechen zu Grunde liegt, in Haft
@@ -3809,9 +3797,7 @@ i)
 ii)
 b)
 
-Erhält ein Vertragsstaat vom Gerichtshof und im Rahmen einer völkerrechtlichen Verpflichtung von einem anderen Staat konkurrierende Ersuchen zu einem anderen Zweck als zur Überstellung oder Auslieferung, so bemüht sich der Vertragsstaat nach Rücksprache mit dem
-Gerichtshof und dem anderen Staat, beiden Ersuchen nachzukommen,
-indem er, soweit erforderlich, das eine oder das andere Ersuchen zurückstellt oder Bedingungen damit verknüpft.
+Erhält ein Vertragsstaat vom Gerichtshof und im Rahmen einer völkerrechtlichen Verpflichtung von einem anderen Staat konkurrierende Ersuchen zu einem anderen Zweck als zur Überstellung oder Auslieferung, so bemüht sich der Vertragsstaat nach Rücksprache mit dem Gerichtshof und dem anderen Staat, beiden Ersuchen nachzukommen, indem er, soweit erforderlich, das eine oder das andere Ersuchen zurückstellt oder Bedingungen damit verknüpft.
 Andernfalls werden konkurrierende Ersuchen nach den in Artikel 90
 festgelegten Grundsätzen geregelt.
 
@@ -4604,7 +4590,7 @@ Geschehen zu Rom am 17. Juli 1998.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 7. Dezember 201159
+Geltungsbereich am 29. Oktober 201559
 Vertragsstaaten
 
 Ratifikation
@@ -4632,6 +4618,7 @@ Burundi
 Chile*
 Cook-Inseln
 Costa Rica
+Côte d’Ivoire*
 Dänemark*
 Färöer
 Grönland
@@ -4669,6 +4656,7 @@ Georgien*
 29. Juni
 18. Juli
 7. Juni
+15. Februar
 21. Juni
 20. November
 17. November
@@ -4747,6 +4735,9 @@ Inkrafttreten
 2001
 1. Juli
 2002
+2013
+1. Mai
+2013
 2001
 1. Juli
 2002
@@ -4789,9 +4780,8 @@ Inkrafttreten
 2003
 1. Dezember 2003
 
-AS 2002 3816, 2004 3891, 2005 4991, 2007 15, 2008 4197, 2010 1625 und 2012 105.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2002 3743, 2004 3891, 2005 4991, 2007 15, 2008 4197, 2010 1625, 2012 105 und
+2015 4447. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.312.1
 
@@ -4806,6 +4796,7 @@ Nachfolgeerklärung (N)
 Ghana
 Grenada
 Griechenland*
+Guatemala*
 Guinea
 Guyana
 Honduras*
@@ -4816,6 +4807,7 @@ Japan
 Jordanien*
 Kambodscha
 Kanada
+Kap Verde*
 Kenia
 Kolumbien*
 Komoren
@@ -4848,6 +4840,7 @@ Neuseeland* a
 20. Dezember
 19. Mai
 15. Mai
+2. April
 14. Juli
 24. September
 1. Juli
@@ -4858,6 +4851,7 @@ Neuseeland* a
 11. April
 11. April
 7. Juli
+10. Oktober
 15. März
 5. August
 18. August
@@ -4892,6 +4886,7 @@ Inkrafttreten
 1999
 2011 B
 2002
+2012 B
 2003
 2004
 2002
@@ -4902,6 +4897,7 @@ Inkrafttreten
 2002
 2002
 2000
+2011
 2005
 2002
 2006
@@ -4937,6 +4933,8 @@ Inkrafttreten
 2011
 1. August
 2002
+1. Juli
+2012
 1. Oktober
 2003
 1. Dezember 2004
@@ -4955,6 +4953,8 @@ Inkrafttreten
 2002
 1. Juli
 2002
+1. Januar
+2012
 1. Juni
 2005
 1. November 2002
@@ -5027,6 +5027,7 @@ Niger
 Nigeria
 Norwegen*
 Österreich*
+Palästina
 Panama*
 Paraguay
 Peru*
@@ -5077,6 +5078,7 @@ Tunesien
 27. September
 16. Februar
 28. Dezember
+2. Januar
 21. März
 14. Mai
 10. November
@@ -5115,6 +5117,7 @@ Tunesien
 2001
 2000
 2000
+2015 B
 2002
 2001
 2001
@@ -5159,6 +5162,8 @@ Tunesien
 2002
 1. Juli
 2002
+1. April
+2015
 1. Juli
 2002
 1. Juli
@@ -5245,6 +5250,8 @@ Anguilla
 Bermudas
 Britische Jungferninseln
 Falklandinseln
+Gibraltar
+Insel Man
 Kaimaninseln
 Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
@@ -5267,6 +5274,8 @@ Zypern*
 11. März
 11. März
 11. März
+20. April
+28. November
 11. März
 11. März
 
@@ -5281,6 +5290,8 @@ Zypern*
 2010
 2010
 2010
+2015
+2012
 2010
 2010
 
@@ -5304,6 +5315,10 @@ Zypern*
 2010
 11. März
 2010
+20. April
+2015
+1. Februar
+2013
 11. März
 2010
 11. März
@@ -5337,17 +5352,14 @@ Zypern*
 2002
 2002
 
-*
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 ** Einwendungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a
-Das Statut gilt nicht für Tokelau.
-b
-Für das Königreich in Europa.
+a Das Statut gilt nicht für Tokelau.
+b Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
 Schweiz60
@@ -5355,8 +5367,6 @@ Erklärungen der Schweiz auf Grund des Artikels 87 Absätze 1 und 2
 Die Ersuchen des Gerichtshofs nach Artikel 87 Absatz 1 Buchstabe a des Statuts
 sind der Zentralstelle für die Zusammenarbeit mit dem Gerichtshof im Bundesamt
 für Justiz zu übermitteln.
-Die Amtssprachen im Sinne von Artikel 87 Absatz 2 des Statuts sind die deutsche,
-die französische und die italienische Sprache.
 60
 
 Art. 1 Abs. 3 des BB vom 22. Juni 2001 (AS 2002 3741)
@@ -5367,6 +5377,8 @@ Art. 1 Abs. 3 des BB vom 22. Juni 2001 (AS 2002 3741)
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Die Amtssprachen im Sinne von Artikel 87 Absatz 2 des Statuts sind die deutsche,
+die französische und die italienische Sprache.
 Der Gerichtshof kann seine Entscheide und andere Prozessakten oder Schriftstücke
 der Empfängerin oder dem Empfänger in der Schweiz direkt per Post zustellen. Der
 Vorladung zum Erscheinen vor dem Gerichtshof als Zeuge oder Sachverständiger
