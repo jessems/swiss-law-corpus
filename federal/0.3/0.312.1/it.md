@@ -4,14 +4,13 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2011-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20111207/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20111207-it-pdf-a.pdf"
+version: "2015-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20151029/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20151029-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.312.1
+Traduzione1
 
 Statuto di Roma
 della Corte penale internazionale
@@ -20,37 +19,33 @@ Approvato dall’Assemblea federale il 22 giugno 20012
 Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001
 Entrato in vigore per la Svizzera il 1° luglio 2002
 
-(Stato 7 dicembre 2011)
+(Stato 29 ottobre 2015)
 
 Preambolo
 Gli Stati Parti del presente Statuto,
 consapevoli che tutti i popoli sono uniti da stretti vincoli e che le loro culture formano
 un patrimonio da tutti condiviso, un delicato mosaico che rischia in ogni momento di
-essere distrutto,
+essere distrutto;
 memori che nel corso di questo secolo, milioni di bambini, donne e uomini sono stati
 vittime di atrocità inimmaginabili che turbano profondamente la coscienza
-dell’umanità,
+dell’umanità;
 riconoscendo che crimini di tale gravità minacciano la pace, la sicurezza ed il
-benessere del mondo,
+benessere del mondo;
 affermando che i delitti più gravi che riguardano l’insieme della comunità internazionale non possono rimanere impuniti e che la loro repressione deve essere efficacemente garantita mediante provvedimenti adottati in ambito nazionale ed attraverso
-il rafforzamento della cooperazione internazionale,
+il rafforzamento della cooperazione internazionale;
 determinati a porre termine all’impunità degli autori di tali crimini contribuendo in tal
-modo alla prevenzione di nuovi crimini,
+modo alla prevenzione di nuovi crimini;
 rammentando che è dovere di ciascun Stato esercitare la propria giurisdizione penale
-nei confronti dei responsabili di crimini internazionali,
+nei confronti dei responsabili di crimini internazionali;
 ribadendo gli scopi ed i principi della Carta delle Nazioni Unite3 ed in modo particolare il dovere di tutti gli Stati di astenersi dal ricorrere all’uso della minaccia o della
 forza contro l’integrità territoriale o l’indipendenza politica degli altri Stati o in
-contrasto, in qualsiasi altro modo, con gli scopi delle Nazioni Unite,
+contrasto, in qualsiasi altro modo, con gli scopi delle Nazioni Unite;
 evidenziando a tale riguardo che nessuna disposizione del presente Statuto può essere
 interpretata nel senso di autorizzare uno Stato Parte ad intervenire in un conflitto
-armato o negli affari interni di un altro Stato,
-determinati ad istituire, a tali fini e nell’interesse delle generazioni presenti e future,
-una Corte penale internazionale permanente e indipendente, collegata con il sistema
-
+armato o negli affari interni di un altro Stato;
 RU 2002 3743; FF 2001 311
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 22 giu. 2001 (RU 2002 3741).
 3
@@ -62,10 +57,12 @@ RS 0.120
 
 Repressione di taluni reati
 
+determinati ad istituire, a tali fini e nell’interesse delle generazioni presenti e future,
+una Corte penale internazionale permanente e indipendente, collegata con il sistema
 delle Nazioni Unite competente a giudicare sui crimini più gravi motivo di allarme per
-l’intera comunità internazionale,
+l’intera comunità internazionale;
 evidenziando che la Corte penale internazionale istituita ai sensi del presente Statuto è
-complementare alle giurisdizioni penali nazionali,
+complementare alle giurisdizioni penali nazionali;
 risoluti a garantire in modo duraturo il rispetto e l’applicazione della giustizia internazionale,
 hanno convenuto quanto segue:
 
@@ -106,7 +103,7 @@ tal fine, sul territorio di ogni altro Stato.
 
 2
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -212,9 +209,8 @@ h)
 
 Persecuzione contro un gruppo o una collettività dotati di propria identità,
 ispirata da ragioni di ordine politico, razziale, nazionale, etnico, culturale,
-religioso o di genere sessuale ai sensi del paragrafo 3, o da altre ragioni
-universalmente riconosciute come non permissibili ai sensi del diritto internazionale, collegate ad atti previsti dalle disposizioni del presente paragrafo o
-a crimini di competenza della Corte;
+religioso o di genere sessuale ai sensi del paragrafo 3, o da altre ragioni universalmente riconosciute come non permissibili ai sensi del diritto internazionale, collegate ad atti previsti dalle disposizioni del presente paragrafo o a
+crimini di competenza della Corte;
 
 i)
 
@@ -261,8 +257,7 @@ ragioni previste dal diritto internazionale che lo consentano;
 
 e)
 
-per «tortura» s’intende l’infliggere intenzionalmente gravi dolori o sofferenze, fisiche o mentali, ad una persona di cui si abbia la custodia o il
-controllo; in tale termine non rientrano i dolori o le sofferenze derivanti
+per «tortura» s’intende l’infliggere intenzionalmente gravi dolori o sofferenze, fisiche o mentali, ad una persona di cui si abbia la custodia o il controllo; in tale termine non rientrano i dolori o le sofferenze derivanti
 esclusivamente da sanzioni legittime, che siano inscindibilmente connessi a
 tali sanzioni o dalle stesse incidentalmente occasionati;
 
@@ -281,7 +276,7 @@ per «persecuzione» s’intende la intenzionale e grave privazione dei diritti
 fondamentali in violazione del diritto internazionale, per ragioni connesse
 all’identità del gruppo o della collettività;
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -393,7 +388,7 @@ dei cittadini della nazione nemica;
 
 6
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -498,7 +493,7 @@ o inderogabili ragioni militari;
 ix) uccidere o ferire a tradimento un combattente avversario;
 x) dichiarare che nessuno avrà salva la vita;
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -625,7 +620,7 @@ e presenta la documentazione di supporto di cui dispone.
 
 10
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 Art. 15
 
@@ -740,7 +735,7 @@ proprie indagini in favore di quelle condotte dallo Stato, a meno che la Camera
 Preliminare, su richiesta del Procuratore, non decida di autorizzare le indagini.
 12
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -767,8 +762,8 @@ dell’articolo 19, sulla base di ulteriori fatti significativi o di un rilevant
 delle circostanze.
 Art. 19
 
-Questioni pregiudiziali sulla competenza della Corte e la
-procedibilità del caso
+Questioni pregiudiziali sulla competenza della Corte e la procedibilità
+del caso
 
 1. La Corte accerta la propria competenza su qualsiasi caso portato dinanzi ad essa.
 La Corte può d’ufficio pronunziarsi sulla procedibilità del caso in conformità
@@ -847,7 +842,7 @@ deve darne formale notizia allo Stato la cui procedura era all’origine della s
 
 14
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 Art. 20
 
@@ -972,7 +967,7 @@ d)
 contribuisce in ogni altra maniera alla perpetrazione o al tentativo di perpetrazione di tale reato da parte di un gruppo di persone che agiscono di comune
 accordo. Tale contributo deve essere intenzionale e, a seconda dei casi:
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 i)
 ii)
@@ -991,11 +986,9 @@ altrui a commetterlo;
 
 f)
 
-tenta di commettere il reato mediante atti che per via del loro carattere
-sostanziale rappresentano un inizio di esecuzione, senza tuttavia portare a
-termine il reato per via di circostanze indipendenti dalla sua volontà. Tuttavia
-la persona che desiste dallo sforzo volto a commettere il reato o ne impedisce
-in qualche modo l’espletamento, non può essere punita in forza del presente
+tenta di commettere il reato mediante atti che per via del loro carattere sostanziale rappresentano un inizio di esecuzione, senza tuttavia portare a termine il reato per via di circostanze indipendenti dalla sua volontà. Tuttavia la
+persona che desiste dallo sforzo volto a commettere il reato o ne impedisce in
+qualche modo l’espletamento, non può essere punita in forza del presente
 Statuto per il suo tentativo, qualora abbia completamente e volontariamente
 desistito dal suo progetto criminale.
 
@@ -1094,7 +1087,7 @@ Statuto, una persona non è penalmente responsabile se al momento del suo compor
 
 18
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -1227,7 +1220,7 @@ Qualificazioni, candidatura ed elezione dei giudici
 La Presidenza, agente in nome della Corte, può proporre di aumentare il
 numero dei giudici fissato al paragrafo 1, motivando debitamente la sua
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -1368,14 +1361,13 @@ sono nominati per un mandato di nove anni.
 
 22
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 c)
 
 0.312.1
 
-Un giudice nominato per un mandato di tre anni in applicazione del
-sotto-paragrafo b) è rieleggibile per un mandato completo.
+Un giudice nominato per un mandato di tre anni in applicazione del sotto-paragrafo b) è rieleggibile per un mandato completo.
 
 10. Nonostante le disposizioni del paragrafo 9, un giudice assegnato a una Camera di
 primo grado o d’appello secondo l’articolo 39, che ha iniziato dinanzi a questa
@@ -1499,14 +1491,12 @@ prova.
 Un giudice non può partecipare alla soluzione di qualsiasi causa in cui la sua
 imparzialità potrebbe ragionevolmente essere messa in dubbio per qualsivoglia ragione. Un giudice può essere ricusato per un determinato caso, secondo
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
 il presente paragrafo, in modo particolare se è già intervenuto, in precedenza,
-a qualsiasi titolo, nella stessa questione dinanzi alla Corte o in una causa
-penale connessa, a livello nazionale, in cui la persona che è ora oggetto di
-inchiesta o di azione giudiziaria era implicata. Un giudice può altresì essere
+a qualsiasi titolo, nella stessa questione dinanzi alla Corte o in una causa penale connessa, a livello nazionale, in cui la persona che è ora oggetto di inchiesta o di azione giudiziaria era implicata. Un giudice può altresì essere
 ricusato per altri motivi previsti dal Regolamento di procedura e di prova.
 b)
 
@@ -1595,15 +1585,14 @@ più breve, secondo quanto può essere deciso a maggioranza assoluta dei giudici
 6. Il Cancelliere istituisce nell’ambito dell’Ufficio di cancelleria, una Divisione di
 assistenza per le vittime ed i testimoni. Tale Divisione è incaricata, in consultazione
 con l’ufficio del Procuratore, di consigliare e di aiutare in ogni altro modo appropriato
-i testimoni, le vittime che compaiono dinanzi alla Corte e le altre persone che
-potrebbero essere messe in pericolo dalle deposizioni di tali testimoni, nonché di
+i testimoni, le vittime che compaiono dinanzi alla Corte e le altre persone che potrebbero essere messe in pericolo dalle deposizioni di tali testimoni, nonché di
 prevedere le misure e disposizioni da prendere per garantire la loro protezione e
 sicurezza. Il personale della Divisione include specialisti nell’aiuto alle vittime di
 traumi, compresi i traumi susseguenti a violenze sessuali.
 
 26
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 Art. 44
 
@@ -1630,8 +1619,7 @@ Impegno solenne
 
 Prima di entrare in funzione secondo il presente Statuto, i giudici, il Procuratore, i
 Vice Procuratori, il Cancelliere ed il Vice Cancelliere assumono, in sessione pubblica,
-l’impegno solenne di esercitare le loro competenze in completa imparzialità e
-coscienza.
+l’impegno solenne di esercitare le loro competenze in completa imparzialità e coscienza.
 Art. 46
 
 Perdita di funzioni
@@ -1725,7 +1713,7 @@ d)
 nel caso del Vice Cancelliere e del personale dell’Ufficio di Cancelleria, dal
 Cancelliere.
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 Art. 49
 
@@ -1849,7 +1837,7 @@ considerazione di tutte le circostanze, ivi compresa la gravità del reato, gli
 interessi delle vittime, l’età o l’andicap del presunto autore ed il suo ruolo nel
 reato allegato,
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -2000,7 +1988,7 @@ d)
 essere interrogata in presenza del suo avvocato, a meno che non abbia
 volontariamente rinunciato al suo diritto di essere assistita da un avvocato.
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -2142,15 +2130,15 @@ prendere misure cautelari a fini di confisca, soprattutto nell’interesse super
 
 Art. 58
 
-Rilascio da parte della Camera preliminare di un mandato d’arresto
-o di un ordine di comparizione
+Rilascio da parte della Camera preliminare di un mandato d’arresto o
+di un ordine di comparizione
 
 1. In qualsiasi momento dopo l’apertura di un’inchiesta, la Camera preliminare, su
 richiesta del Procuratore, emette un mandato d’arresto contro una persona se, dopo
 
 34
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -2292,7 +2280,7 @@ Procedura iniziale dinanzi alla Corte
 1. Non appena la persona è consegnata alla Corte o compare dinanzi ad essa volontariamente, o in base ad una citazione, la Camera dei giudizi preliminari accerta che
 36
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -2413,7 +2401,7 @@ della Camera di primo grado.
 
 38
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -2542,7 +2530,7 @@ Cancelliere i verbali integrali del processo, riflettenti in modo accurato i lav
 
 40
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 Art. 65
 
@@ -2632,12 +2620,10 @@ essere giudicato senza indebito ritardo;
 
 d)
 
-fermo restando l’articolo 63 paragrafo 2, essere presente al processo,
-condurre la difesa personalmente o attraverso il suo legale di fiducia, essere
-informato, nel caso in cui non disponga di un difensore, del suo diritto di
-averne uno e, ogni qualvolta l’interesse della giustizia lo richieda, vedersi
-assegnare d’ufficio un difensore dalla Corte senza oneri economici se non ha i
-mezzi per rimunerarlo;
+fermo restando l’articolo 63 paragrafo 2, essere presente al processo, condurre la difesa personalmente o attraverso il suo legale di fiducia, essere informato, nel caso in cui non disponga di un difensore, del suo diritto di averne
+uno e, ogni qualvolta l’interesse della giustizia lo richieda, vedersi assegnare
+d’ufficio un difensore dalla Corte senza oneri economici se non ha i mezzi per
+rimunerarlo;
 
 e)
 
@@ -2676,14 +2662,14 @@ sull’applicazione del presente paragrafo, decide la Corte.
 
 42
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 Art. 68
 
 0.312.1
 
-Protezione delle vittime e dei testimoni e loro partecipazione
-al processo
+Protezione delle vittime e dei testimoni e loro partecipazione al
+processo
 
 1. La Corte adotta provvedimenti atti a proteggere la sicurezza, il benessere fisico e
 psicologico, la dignità e la riservatezza delle vittime e dei testimoni. Nel fare ciò, la
@@ -2704,8 +2690,7 @@ conto di tutte le circostanze, ed in particolare delle opinioni della vittima o 
 testimone.
 3. Nel caso in cui siano coinvolti interessi personali delle vittime, la Corte consente
 che siano manifestate ed esaminate le loro opinioni e preoccupazioni, in una fase dei
-lavori che la Corte considererà appropriata ed in modo da non pregiudicare né
-contrastare i diritti dell’imputato ad un processo equo e imparziale. Tali opinioni e
+lavori che la Corte considererà appropriata ed in modo da non pregiudicare né contrastare i diritti dell’imputato ad un processo equo e imparziale. Tali opinioni e
 preoccupazioni possono essere presentate dal rappresentante legale delle vittime,
 quando la Corte lo ritenga opportuno, in base al Regolamento di procedura e di prova.
 4. La Divisione per le Vittime ed i Testimoni può consigliare il Procuratore e la Corte
@@ -2785,8 +2770,7 @@ presentare elementi di prova che le parti conoscono essere falsi o falsificati;
 c)
 
 subornare testi, ostacolare o intralciare la libera presenza o testimonianza di
-un teste, attuare misure di ritorsione nei confronti di un teste per la sua
-testimonianza, o distruggere o falsificare elementi di prova o intralciare la
+un teste, attuare misure di ritorsione nei confronti di un teste per la sua testimonianza, o distruggere o falsificare elementi di prova o intralciare la
 raccolta di tali elementi;
 
 d)
@@ -2795,7 +2779,7 @@ ostacolare, intimidire o corrompere un funzionario della Corte allo scopo di
 obbligarlo o persuaderlo a non ottemperare, o ad ottemperare impropriamente
 ai suoi obblighi;
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -2848,12 +2832,12 @@ Protezione delle informazioni attinenti la sicurezza nazionale
 sicurezza nazionale. Tali casi comprendono quelli che rientrano nell’ambito
 dell’articolo 56 paragrafi 2 e 3, dell’articolo 61 paragrafo 3, dell’articolo 64 paragrafo 3, dell’articolo 67 paragrafo 2, dell’articolo 68 paragrafo 6, dell’articolo 87
 paragrafo 6 e dell’articolo 93, nonché i casi che potrebbero presentarsi in qualunque
-altra fase del procedimento nel quale tale divulgazione di notizie può venire in
-rilievo.
+altra fase del procedimento nel quale tale divulgazione di notizie può venire in rilievo.
 2. Il presente articolo si applicherà altresì nei casi in cui una persona a cui è stato
 chiesto di fornire informazioni o elementi di prova si è rifiutata di farlo, o ha rinviato
 la questione allo Stato, affermando che la divulgazione avrebbe pregiudicato gli
 interessi di sicurezza nazionale di uno Stato e lo Stato in questione confermi che, a suo
+
 45
 
 0.312.1
@@ -2908,14 +2892,13 @@ a)
 46
 
 se la divulgazione di informazioni o di documenti è sollecitata nell’ambito di
-una richiesta di cooperazione secondo il capitolo IX, o nelle circostanze
-descritte al paragrafo 2, e lo Stato abbia invocato il motivo di rifiuto di cui
+una richiesta di cooperazione secondo il capitolo IX, o nelle circostanze descritte al paragrafo 2, e lo Stato abbia invocato il motivo di rifiuto di cui
 all’articolo 93 paragrafo 4:
 i) prima di giungere alle conclusioni di cui al paragrafo 7 (a) (ii), la Corte
 può chiedere ulteriori consultazioni, comprese se del caso udienze a
 porte chiuse ed ex parte, onde esaminare le considerazioni dello Stato,
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -2923,12 +2906,10 @@ ii)
 
 qualora la Corte concluda che, adducendo il motivo di rifiuto di cui
 all’articolo 93 paragrafo 4, nella fattispecie lo Stato a cui è stata rivolta la
-richiesta non stia agendo in ottemperanza degli obblighi che gli
-incombono in forza del presente Statuto, la Corte può rinviare la
-questione, in conformità con l’articolo 87 paragrafo 7, specificando i
-motivi in base ai quali è giunta a tale conclusione, e
-iii) la Corte può trarre, nel giudicare l’imputato, tutte le conclusioni che
-ritiene appropriate nella fattispecie circa l’esistenza o l’inesistenza del
+richiesta non stia agendo in ottemperanza degli obblighi che gli incombono in forza del presente Statuto, la Corte può rinviare la questione, in
+conformità con l’articolo 87 paragrafo 7, specificando i motivi in base ai
+quali è giunta a tale conclusione, e
+iii) la Corte può trarre, nel giudicare l’imputato, tutte le conclusioni che ritiene appropriate nella fattispecie circa l’esistenza o l’inesistenza del
 fatto; o
 b)
 
@@ -3013,16 +2994,16 @@ Condanne
 applicare in considerazione delle conclusioni e degli elementi di prova rilevanti
 presentati al processo.
 2. Fatti salvi i casi in cui si applica l’articolo 65, e prima della fine del processo, la
-Camera di primo grado può tenere d’ufficio, e su richiesta del Procuratore o
-dell’imputato, un’ulteriore udienza per prendere conoscenza di ogni nuova conclusione e di ogni nuovo elemento di prova rilevante ai fini della definizione della pena,
-in conformità con il Regolamento di procedura e di prova.
+Camera di primo grado può tenere d’ufficio, e su richiesta del Procuratore o dell’imputato, un’ulteriore udienza per prendere conoscenza di ogni nuova conclusione e
+di ogni nuovo elemento di prova rilevante ai fini della definizione della pena, in
+conformità con il Regolamento di procedura e di prova.
 3. Nei casi in cui si applica il paragrafo 2, la Camera di primo grado ascolta le
 osservazioni previste all’articolo 75 nel corso dell’udienza supplementare di cui al
 paragrafo 2 e, ove necessario, nel corso di ogni nuova udienza.
 
 48
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -3077,8 +3058,7 @@ Fondo di garanzia per le vittime
 delle vittime dei reati di competenza della Corte e delle loro famiglie.
 2. La Corte può ordinare che gli importi e gli altri beni acquisiti mediante ammenda o
 confisca siano devoluti al Fondo.
-3. Il Fondo è gestito in conformità ai criteri stabiliti dall’Assemblea degli Stati
-Parte.
+3. Il Fondo è gestito in conformità ai criteri stabiliti dall’Assemblea degli Stati Parte.
 
 49
 
@@ -3087,8 +3067,8 @@ Art. 80
 
 Repressione di taluni reati
 
-Autonomia dell’applicazione delle pene ad opera degli Stati
-e della legislazione nazionale
+Autonomia dell’applicazione delle pene ad opera degli Stati e della
+legislazione nazionale
 
 Nessun disposizione del presente capitolo vieta l’applicazione ad opera degli Stati di
 pene previste dal loro diritto interno, né l’applicazione della normativa di Stati che
@@ -3097,8 +3077,8 @@ non prevedono le pene stabilite nel presente capitolo.
 Capitolo VIII: Appello e revisione
 Art. 81
 
-Appello contro la sentenza di condanna o la determinazione
-della pena
+Appello contro la sentenza di condanna o la determinazione della
+pena
 
 1. Può essere proposto appello, secondo il Regolamento di procedura e di prova,
 contro una decisione resa in forza dell’articolo 74, secondo le seguenti modalità:
@@ -3151,7 +3131,7 @@ Se la durata della detenzione supera la durata della pena pronunciata, la person
 
 50
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -3193,10 +3173,8 @@ dell’articolo 56 paragrafo 3;
 
 d)
 
-decisione che solleva una questione di natura tale da incidere in maniera
-significativa sullo svolgimento equo e rapido della procedura o sull’esito del
-processo e la cui soluzione immediata da parte della Camera d’appello
-potrebbe secondo il parere della Camera preliminare o della Camera di primo
+decisione che solleva una questione di natura tale da incidere in maniera significativa sullo svolgimento equo e rapido della procedura o sull’esito del
+processo e la cui soluzione immediata da parte della Camera d’appello potrebbe secondo il parere della Camera preliminare o della Camera di primo
 grado far progredire notevolmente la procedura.
 
 2. Una decisione della Camera preliminare, fondata sull’articolo 57 paragrafo 3
@@ -3279,7 +3257,7 @@ hanno convalidato le imputazioni hanno commesso nel caso in oggetto un atto
 costituente errore grave o inadempimento ai loro doveri, di gravità sufficiente
 da far sì che siano esonerati dalle loro funzioni in attuazione dell’articolo 46.
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -3349,8 +3327,8 @@ Repressione di taluni reati
 2. Le richieste di cooperazione ed i documenti giustificativi afferenti sono sia redatti
 in una lingua ufficiale dello Stato richiesto, o accompagnati da una traduzione in detta
 lingua, sia redatti in una delle lingue di lavoro della Corte o accompagnati da una
-traduzione in questa lingua a seconda della scelta fatta dallo Stato richiesto al
-momento della ratifica, accettazione o approvazione del presente Statuto o dell’adesione allo stesso.
+traduzione in questa lingua a seconda della scelta fatta dallo Stato richiesto al momento della ratifica, accettazione o approvazione del presente Statuto o dell’adesione
+allo stesso.
 Ogni ulteriore modifica di tale scelta sarà effettuata in conformità al Regolamento di
 procedura e di prova.
 3. Lo Stato richiesto rispetta il carattere riservato delle richieste di cooperazione e dei
@@ -3396,7 +3374,7 @@ Consegna di determinate persone alla Corte
 1. La Corte può presentare a qualsiasi Stato nel cui territorio è suscettibile di trovarsi
 la persona ricercata una richiesta di arresto e consegna, unitamente alla documenta54
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 0.312.1
 
@@ -3413,8 +3391,7 @@ sull’ammissibilità è pendente, lo Stato richiesto può rinviare l’esecuzio
 domanda fino a quando la Corte non abbia deliberato.
 3. a)
 
-Gli Stati parti autorizzano il trasporto attraverso il loro territorio, conformemente alle procedure previste dalla loro legislazione nazionale, di ogni persona trasferita alla Corte da un altro Stato, salvo nel caso in cui il transito
-attraverso il loro territorio ritarderebbe la consegna.
+Gli Stati parti autorizzano il trasporto attraverso il loro territorio, conformemente alle procedure previste dalla loro legislazione nazionale, di ogni persona trasferita alla Corte da un altro Stato, salvo nel caso in cui il transito attraverso il loro territorio ritarderebbe la consegna.
 
 b)
 
@@ -3521,7 +3498,7 @@ lo Stato richiesto dà la precedenza alla domanda della Corte, se non è tenuto,
 per via di un obbligo internazionale, ad estradare l’interessato verso lo Stato
 richiedente;
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 b)
 
@@ -3535,9 +3512,8 @@ paragrafo 6, pur concedendo una particolare attenzione alla natura ed alla
 relativa gravità del comportamento in causa.
 
 8. Se, a seguito di una notifica ricevuta in applicazione del presente articolo, la Corte
-ha giudicato un caso come inammissibile e l’estradizione verso lo Stato
-richiedente è ulteriormente rifiutata, lo Stato richiesto notifica la decisione della
-Corte.
+ha giudicato un caso come inammissibile e l’estradizione verso lo Stato richiedente è
+ulteriormente rifiutata, lo Stato richiesto notifica la decisione della Corte.
 Art. 91
 
 Contenuto della richiesta di arresto e di consegna
@@ -3582,12 +3558,12 @@ informazioni attestanti che la persona ricercata è effettivamente quella indica
 
 d)
 
-se la persona ricercata è stata condannata ad una pena, una copia della
-condanna assieme, nel caso di una pena di detenzione, all’indicazione della
-parte di pena che è già stata scontata ed alla parte che resta da scontare.
+se la persona ricercata è stata condannata ad una pena, una copia della condanna assieme, nel caso di una pena di detenzione, all’indicazione della parte
+di pena che è già stata scontata ed alla parte che resta da scontare.
 
 4. Su richiesta della Corte, uno Stato parte intrattiene con quest’ultima, sia in generale, sia a proposito di una particolare questione, consultazioni sulle condizioni
 previste dalla sua legislazione interna che potrebbero applicarsi secondo il paragrafo 2
+
 57
 
 0.312.1
@@ -3607,13 +3583,11 @@ all’articolo 91.
 scritta e deve contenere:
 a)
 
-i dati segnaletici della persona ricercata, sufficienti ad identificarla e le
-informazioni relative al luogo dove probabilmente si trova;
+i dati segnaletici della persona ricercata, sufficienti ad identificarla e le informazioni relative al luogo dove probabilmente si trova;
 
 b)
 
-un breve esposto dei reati per i quali la persona è ricercata e dei fatti che
-sarebbero costitutivi di tali reati, ivi compreso, se possibile, la data ed il luogo
+un breve esposto dei reati per i quali la persona è ricercata e dei fatti che sarebbero costitutivi di tali reati, ivi compreso, se possibile, la data ed il luogo
 dove sarebbero avvenuti;
 
 c)
@@ -3657,14 +3631,13 @@ Corte necessita;
 
 c)
 
-l’interrogatorio di persone che sono oggetto di un’inchiesta o di azioni
-giudiziarie;
+l’interrogatorio di persone che sono oggetto di un’inchiesta o di azioni giudiziarie;
 
 d)
 
 il significato di documenti, compresi gli atti di procedura;
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 e)
 
@@ -3702,8 +3675,7 @@ di reati, di beni, averi e strumenti connessi ai reati, per eventualmente confis
 
 l)
 
-ogni altra forma di assistenza non vietata dalla legislazione dello Stato
-richiesto volta ad agevolare l’inchiesta e l’azione giudiziaria relative ai reati di
+ogni altra forma di assistenza non vietata dalla legislazione dello Stato richiesto volta ad agevolare l’inchiesta e l’azione giudiziaria relative ai reati di
 competenza della Corte.
 
 2. La Corte è abilitata a garantire ad un teste o esperto che compare in sua presenza il
@@ -3781,14 +3753,13 @@ caso differendo l’una o l’altra o assoggettandola a condizioni.
 In mancanza di quanto sopra, la concorrenza delle richieste è risolta
 secondo i principi stabiliti all’articolo 90.
 
-Tuttavia, quando la richiesta della Corte concerne informazioni, beni o
-persone sotto il controllo di uno Stato terzo o di un’organizzazione internazionale in virtù di un accordo internazionale, lo Stato richiesto ne informa la
-Corte e quest’ultima indirizza la sua domanda allo Stato terzo o all’Organizzazione internazionale.
+Tuttavia, quando la richiesta della Corte concerne informazioni, beni o persone sotto il controllo di uno Stato terzo o di un’organizzazione internazionale
+in virtù di un accordo internazionale, lo Stato richiesto ne informa la Corte e
+quest’ultima indirizza la sua domanda allo Stato terzo o all’Organizzazione
+internazionale.
 
 10. a) Se riceve una richiesta in tal senso, la Corte può cooperare con lo Stato parte
-che svolge un’inchiesta o un processo vertente su un comportamento che
-costituisce reato sottoposto alla giurisdizione della Corte, o un reato grave
-secondo il diritto interno di tale Stato e prestargli assistenza.
+che svolge un’inchiesta o un processo vertente su un comportamento che costituisce reato sottoposto alla giurisdizione della Corte, o un reato grave secondo il diritto interno di tale Stato e prestargli assistenza.
 b)
 
 i)
@@ -3808,20 +3779,19 @@ b) la trasmissione di deposizioni, documenti ed altri elementi probatori
 forniti da un teste o da un esperto avviene secondo le disposizioni
 dell’articolo 68.
 
-Statuto di Roma della Corte penale internazionale
-
-0.312.1
+Corte penale internazionale. Statuto di Roma
 
 c)
+
+Art. 94
+
+0.312.1
 
 La Corte può, alle condizioni enunciate al presente paragrafo, dar seguito ad
 una richiesta di assistenza emanante da uno Stato che non è parte al presente
 Statuto.
-
-Art. 94
-
-Differimento della messa in opera di una richiesta per via
-di inchieste o procedimenti giudiziari in corso
+Differimento della messa in opera di una richiesta per via di inchieste
+o procedimenti giudiziari in corso
 
 1. Se l’esecuzione immediata di una richiesta dovesse nuocere al corretto svolgimento dell’inchiesta o dei procedimenti giudiziari in corso in un caso diverso da
 quello cui si riferisce la domanda, lo Stato richiesto può ritardare l’esecuzione della
@@ -3881,8 +3851,7 @@ Repressione di taluni reati
 
 e)
 
-ogni informazione che può essere pretesa dalla legislazione dello Stato
-richiesto per dar seguito alla richiesta; e
+ogni informazione che può essere pretesa dalla legislazione dello Stato richiesto per dar seguito alla richiesta; e
 
 f)
 
@@ -3921,8 +3890,8 @@ nei confronti di un altro Stato.
 
 Art. 98
 
-Cooperazione in relazione a rinuncia ad immunità e consenso
-alla consegna
+Cooperazione in relazione a rinuncia ad immunità e consenso alla
+consegna
 
 1. La Corte non può presentare una richiesta di assistenza che costringerebbe lo Stato
 richiesto ad agire in modo incompatibile con gli obblighi che gli incombono in diritto
@@ -3937,7 +3906,7 @@ ed il suo consenso alla consegna.
 
 62
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 Art. 99
 
@@ -4061,30 +4030,28 @@ persone condannate.
 b)
 
 Nel dichiarare la propria disponibilità a ricevere persone condannate, uno
-Stato può annettere alla sua accettazione condizioni che devono essere
-approvate dalla Corte ed essere conformi alle disposizioni del presente capitolo.
+Stato può annettere alla sua accettazione condizioni che devono essere approvate dalla Corte ed essere conformi alle disposizioni del presente capitolo.
 
 c)
 
 Lo Stato designato in un determinato caso fa sapere rapidamente alla Corte se
 accetta o meno la designazione.
 
-64
-
-Statuto di Roma della Corte penale internazionale
-
-0.312.1
-
 2. a)
 
 Lo Stato incaricato dell’esecuzione avverte la Corte di ogni circostanza, ivi
 compresa la realizzazione di ogni condizione concordata in applicazione del
+
+64
+
+Corte penale internazionale. Statuto di Roma
+
+0.312.1
+
 paragrafo 1, tale da modificare sensibilmente le condizioni o la durata della
 detenzione. La Corte deve essere avvisata con un anticipo di almeno 45 giorni
 di ogni circostanza di questo tipo, conosciuta o prevedibile. Durante questo
-periodo di tempo, lo Stato incaricato dell’esecuzione non prende alcuna
-misura che potrebbe essere contraria ai suoi obblighi di cui all’articolo 110.
-
+periodo di tempo, lo Stato incaricato dell’esecuzione non prende alcuna misura che potrebbe essere contraria ai suoi obblighi di cui all’articolo 110.
 b)
 
 Se la Corte non può accettare le circostanze di cui al capoverso a), essa ne
@@ -4173,8 +4140,8 @@ la persona a uno Stato che ha chiesto la sua estradizione, o la sua consegna, a 
 giudizio o di esecuzione di una pena.
 Art. 108
 
-Limiti in materia di procedimenti giudiziari o di condanne
-per altre infrazioni
+Limiti in materia di procedimenti giudiziari o di condanne per altre
+infrazioni
 
 1. Il condannato detenuto dallo Stato incaricato dell’esecuzione non può essere né
 perseguito, né condannato o estradato verso uno Stato terzo per un comportamento
@@ -4186,21 +4153,19 @@ incaricato dell’esecuzione.
 di 30 giorni sul territorio dello Stato incaricato dell’esecuzione dopo aver scontato la
 totalità della pena pronunciata dalla Corte o ritorna sul territorio dello Stato dopo
 averlo lasciato.
-
-66
-
-Statuto di Roma della Corte penale internazionale
-
 Art. 109
 
-0.312.1
-
-Esecuzione di sanzioni pecuniarie e di misure
-di confisca
+Esecuzione di sanzioni pecuniarie e di misure di confisca
 
 1. Gli Stati parti fanno eseguire le sanzioni pecuniarie e le misure di confisca ordinate
 dalla Corte in forza del capitolo VII, fatti salvi i diritti dei terzi in buona fede e
 secondo la procedura prevista dalla loro legislazione interna.
+66
+
+Corte penale internazionale. Statuto di Roma
+
+0.312.1
+
 2. Se uno Stato parte non è in grado di attuare l’ordinanza di confisca, dovrà prendere
 misure per ricuperare il valore del prodotto, dei beni o degli averi di cui la Corte ha
 ordinato la confisca, fatti salvi i diritti dei terzi in buona fede.
@@ -4248,14 +4213,14 @@ Evasione
 
 Se una persona condannata evade dal luogo di detenzione e fugge dallo Stato incaricato dell’esecuzione della pena, tale Stato può, dopo aver consultato la Corte, chiedere allo Stato in cui la persona si trova, la consegna di tale persona in applicazione di
 accordi bilaterali o multilaterali in vigore, oppure chiedere alla Corte di sollecitare la
+consegna di detta persona secondo il capitolo IX. Quando la Corte sollecita la consegna di una persona, può ordinare che sia consegnata allo Stato nel quale scontava la
+pena o altro Stato da essa designato.
+
 67
 
 0.312.1
 
 Repressione di taluni reati
-
-consegna di detta persona secondo il capitolo IX. Quando la Corte sollecita la
-consegna di una persona, può ordinare che sia consegnata allo Stato nel quale scontava la pena o altro Stato da essa designato.
 
 Capitolo XI: Assemblea degli Stati parte
 Art. 112
@@ -4269,13 +4234,11 @@ all’Assemblea a titolo di osservatori.
 2. L’Assemblea:
 a)
 
-esamina ed adotta, se del caso, le raccomandazioni della Commissione
-preparatoria;
+esamina ed adotta, se del caso, le raccomandazioni della Commissione preparatoria;
 
 b)
 
-impartisce alla Presidenza, al Procuratore ed al Cancelliere orientamenti
-generali per l’amministrazione della Corte;
+impartisce alla Presidenza, al Procuratore ed al Cancelliere orientamenti generali per l’amministrazione della Corte;
 
 c)
 
@@ -4314,26 +4277,25 @@ dei principali ordinamenti giuridici del mondo.
 c)
 
 L’Ufficio di Presidenza si riunisce ogni qualvolta sia necessario, ma almeno
-una volta l’anno. Esso assiste l’Assemblea nell’espletamento delle sue
-responsabilità.
+una volta l’anno. Esso assiste l’Assemblea nell’espletamento delle sue responsabilità.
 
 4. L’Assemblea può istituire tutti gli organi sussidiari che giudica necessari, ivi
 compreso un organo di sovraintendenza per l’ispezione, la valutazione e l’investigazione della Corte, al fine di migliorare la sua efficienza ed il suo rendimento.
 5. Il presidente della Corte, il Procuratore ed il Segretario o loro rappresentanti
 possono partecipare, come opportuno, alle riunioni dell’Assemblea e dell’Ufficio di
 Presidenza.
-
-68
-
-Statuto di Roma della Corte penale internazionale
-
-0.312.1
-
 6. L’Assemblea si riunisce una volta l’anno e, se le circostanze lo esigono, tiene
 sessioni straordinarie, presso la sede della Corte o presso la sede principale delle
 Nazioni Unite. Salvo se diversamente specificato nel presente Statuto, le sessioni
 straordinarie possono essere convocate dall’Ufficio di Presidenza d’ufficio o a
 domanda di un terzo degli Stati Parti.
+
+68
+
+Corte penale internazionale. Statuto di Roma
+
+0.312.1
+
 7. Ciascuno Stato Parte dispone di un voto. Ogni sforzo dovrà essere fatto per
 pervenire a decisioni mediante consenso nell’Assemblea e nell’Ufficio di Presidenza.
 Se non si raggiunge il consenso, e salvo se diversamente stabilito nello Statuto:
@@ -4371,16 +4333,7 @@ Art. 114
 
 Pagamento delle spese
 
-Le spese della Corte e dell’Assemblea degli Stati parti, nonché dell’Ufficio di
-Presidenza e degli organi sussidiari della stessa, sono pagate mediante le risorse
-finanziarie della Corte.
-
-69
-
-0.312.1
-
-Repressione di taluni reati
-
+Le spese della Corte e dell’Assemblea degli Stati parti, nonché dell’Ufficio di Presidenza e degli organi sussidiari della stessa, sono pagate mediante le risorse finanziarie della Corte.
 Art. 115
 
 Risorse finanziarie della Corte e dell’Assemblea degli Stati parti
@@ -4395,9 +4348,15 @@ contributi degli Stati parti;
 b)
 
 risorse finanziarie fornite dell’Organizzazione delle Nazioni Unite subordinatamente all’approvazione dell’Assemblea generale, in modo particolare per
+
+69
+
+0.312.1
+
+Repressione di taluni reati
+
 quanto concerne le spese per l’adizione della Corte da parte del Consiglio di
 sicurezza.
-
 Art. 116
 
 Contributi volontari
@@ -4437,14 +4396,7 @@ Art. 120
 Riserve
 
 Nessuna riserva può essere apportata al presente Statuto.
-
-70
-
-Statuto di Roma della Corte penale internazionale
-
 Art. 121
-
-0.312.1
 
 Emendamenti
 
@@ -4453,6 +4405,13 @@ del presente Statuto, ogni Stato parte potrà esprimere proposte di emendamento 
 stesso. Il testo di ogni proposta di emendamento è sottoposto al Segretario generale
 dell’Organizzazione delle Nazioni Unite che lo comunica senza indugio a tutti gli
 Stati parti.
+
+70
+
+Corte penale internazionale. Statuto di Roma
+
+0.312.1
+
 2. Non prima di tre mesi dopo la data di tale comunicazione, la successiva Assemblea
 di Stati parti decide, a maggioranza dei presenti e votanti, se ricevere o meno la
 proposta. L’Assemblea può trattare tale proposta direttamente o convocare una
@@ -4490,15 +4449,15 @@ Stati parti, che lo farà rapidamente circolare a tutti gli Stati parti e ad alt
 all’Assemblea.
 2. Gli emendamenti presentati in attuazione del presente articolo, per i quali non è
 possibile pervenire ad un consenso, sono adottati dall’Assemblea degli Stati parti o da
+una Conferenza di revisione a maggioranza di due terzi degli Stati parti. Tali emendamenti entrano in vigore nei confronti di tutti gli Stati parti, sei mesi dopo la loro
+adozione da parte dell’Assemblea o della Conferenza, a seconda dei casi.
+
 71
 
 0.312.1
+Art. 123
 
 Repressione di taluni reati
-
-una Conferenza di revisione a maggioranza di due terzi degli Stati parti. Tali emendamenti entrano in vigore nei confronti di tutti gli Stati parti, sei mesi dopo la loro
-adozione da parte dell’Assemblea o della Conferenza, a seconda dei casi.
-Art. 123
 
 Revisione dello Statuto
 
@@ -4538,20 +4497,20 @@ presso il Segretario Generale dell’Organizzazione delle Nazioni Unite.
 3. Il presente Statuto sarà aperto all’adesione di tutti gli Stati. Gli strumenti di
 adesione saranno depositati presso il Segretario generale dell’Organizzazione delle
 Nazioni Unite.
-
-72
-
-Statuto di Roma della Corte penale internazionale
-
 Art. 126
-
-0.312.1
 
 Entrata in vigore
 
 1. Il presente Statuto entra in vigore il primo giorno del mese dopo il sessantesimo
 giorno successivo alla data di deposito del sessantesimo strumento di ratifica, di
 accettazione, di approvazione o di adesione presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
+
+72
+
+Corte penale internazionale. Statuto di Roma
+
+0.312.1
+
 2. Nei confronti di ciascun Stato che ratifica, accetta, approva il presente Statuto o vi
 aderisce dopo il deposito del sessantesimo strumento di ratifica, di accettazione, di
 approvazione o di adesione lo Statuto entra in vigore il primo giorno del mese dopo il
@@ -4566,8 +4525,7 @@ delle Nazioni Unite recedere dal presente Statuto. Il recesso ha effetto un anno
 data in cui la notifica è stata ricevuta, a meno che la notifica non specifichi una data
 posteriore.
 2. Il recesso di uno Stato non lo esonera dagli obblighi posti a suo carico dal presente
-Statuto quando ne era parte, compresi tutti gli obblighi finanziari derivanti, né pregiudica ogni cooperazione concordata con la Corte in occasione di inchieste e
-procedure penali alle quali lo Stato che recede aveva il dovere di cooperare, ed iniziate
+Statuto quando ne era parte, compresi tutti gli obblighi finanziari derivanti, né pregiudica ogni cooperazione concordata con la Corte in occasione di inchieste e procedure penali alle quali lo Stato che recede aveva il dovere di cooperare, ed iniziate
 prima della data in cui il recesso è divenuto effettivo; tale recesso non impedisce
 neppure di continuare ad esaminare qualsiasi questione di cui la Corte aveva già
 cominciato l’esame prima della data alla quale il recesso è divenuto effettivo.
@@ -4589,7 +4547,7 @@ Fatto a Roma, il diciassette luglio millenovecentonovantotto.
 
 Repressione di taluni reati
 
-Campo di applicazione il 7 dicembre 20115
+Campo d’applicazione il 29 ottobre 20155
 Stati partecipanti
 
 Ratifica
@@ -4620,6 +4578,7 @@ Burkina Faso
 Burundi
 Cambogia
 Canada
+Capo Verde*
 Ceca, Repubblica*
 Ciad*
 Cile*
@@ -4629,14 +4588,12 @@ Comore
 Congo (Brazzaville)
 Congo (Kinshasa)*
 Corea (Sud)
+Costa d’Avorio*
 Costa Rica
 Croazia*
 Danimarca*
 Groenlandia
 Faeröer
-Dominica
-Dominicana, Repubblica
-Ecuador
 
 10 febbraio
 2003 A
@@ -4676,6 +4633,8 @@ Ecuador
 2002
 7 luglio
 2000
+10 ottobre
+2011
 21 luglio
 2009
 1° novembre 2006
@@ -4692,6 +4651,8 @@ Ecuador
 11 aprile
 2002
 13 novembre 2002
+15 febbraio
+2013
 7 giugno
 2001
 21 maggio
@@ -4700,12 +4661,6 @@ Ecuador
 2001
 17 novembre 2004
 20 novembre 2006
-12 febbraio
-2001 A
-12 maggio
-2005
-5 febbraio
-2002
 
 1° maggio
 2003
@@ -4745,6 +4700,7 @@ Ecuador
 2002
 1° luglio
 2002
+1° gennaio 2012
 1° ottobre
 2009
 1° gennaio 2007
@@ -4758,6 +4714,8 @@ Ecuador
 1° luglio
 2002
 1° febbraio 2003
+1° maggio
+2013
 1° luglio
 2002
 1° luglio
@@ -4767,24 +4725,19 @@ Ecuador
 1° ottobre
 2004
 20 novembre 2006
-1° luglio
-2002
-1° agosto
-2005
-1° luglio
-2002
 
 5
 
 74
 
-RU 2002 3816, 2004 3891, 2005 4991, 2007 15, 2008 4197, 2010 1625, 2012 105.
+RU 2002 3743, 2004 3891, 2005 4991, 2007 15, 2008 4197, 2010 1625, 2012 105 e 2015
+4449.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.312.1
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 Stati partecipanti
 
@@ -4793,6 +4746,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Dominica
+Dominicana, Repubblica
+Ecuador
 Estonia*
 Figi
 Filippine
@@ -4808,6 +4764,7 @@ Gibuti
 Giordania*
 Grecia*
 Grenada
+Guatemala*
 Guinea
 Guyana
 Honduras*
@@ -4832,11 +4789,10 @@ Malta*
 Maurizio
 Messico*
 Moldova*
-Mongolia
-Montenegro
-Namibia*
-Nauru
 
+12 febbraio
+12 maggio
+5 febbraio
 30 gennaio
 29 novembre
 30 agosto
@@ -4852,6 +4808,7 @@ Nauru
 11 aprile
 15 maggio
 19 maggio
+2 aprile
 14 luglio
 24 settembre
 1° luglio
@@ -4876,13 +4833,12 @@ Nauru
 5 marzo
 28 ottobre
 12 ottobre
-11 aprile
-23 ottobre
-25 giugno
-12 novembre
 
 Entrata in vigore
 
+2001 A
+2005
+2002
 2002
 1999
 2011
@@ -4898,6 +4854,7 @@ Entrata in vigore
 2002
 2002
 2011 A
+2012 A
 2003
 2004
 2002
@@ -4922,11 +4879,13 @@ Entrata in vigore
 2002
 2005
 2010
-2002
-2006 S
-2002
-2001
 
+1° luglio
+2002
+1° agosto
+2005
+1° luglio
+2002
 1° luglio
 2002
 1° luglio
@@ -4953,6 +4912,8 @@ Entrata in vigore
 2002
 1° agosto
 2011
+1° luglio
+2012
 1° ottobre
 2003
 1° dicembre 2004
@@ -4992,188 +4953,201 @@ Entrata in vigore
 2002
 1° gennaio 2006
 1° gennaio 2011
-1° luglio
-2002
-3 giugno
-2006
-1° settembre 2002
-1° luglio
-2002
 
 75
 
 0.312.1
 
-Repressione di taluni reati
-
 Stati partecipanti
+
+Repressione di taluni reati
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Niger
-Nigeria
-Norvegia*
-Nuova Zelanda* a
-Paesi Bassi* ** b
-Aruba
-Curaçao
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Sint Maarten
-Panama*
-Paraguay
-Perù*
-Polonia*
-Portogallo*
-Regno Unito*
-Akrotiri e Dhekelia
-Anguilla
-Bermuda
-Cayman, Isole
-Falkland, Isole
-Montserrat
-Pitcairn, Isole (Ducie, Oeno,
-Henderson e Pitcairn)
-Sant’Elena e dipendenze
-(Ascension e
-Tristan da Cunha)
-Turks e Caicos, Isole
-Vergini Britanniche, Isole
-Rep. Centrafricana
-Romania*
-Saint Kitts e Nevis
-Saint Vincent e Grenadine
-Samoa*
-San Marino
-Santa Lucia
-Seicelle
-Senegal
-Serbia*
-Sierra Leone*
-Slovacchia*
-Slovenia*
-Spagna*
-
+Mongolia
 11 aprile
-27 settembre
-16 febbraio
-7 settembre
-17 luglio
-17 luglio
-17 luglio
-
-2002
-2001
-2000
-2000
-2001
-2001
-2001
-
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-
-17 luglio
-17 luglio
-21 marzo
-14 maggio
-10 novembre
+Montenegro
+23 ottobre
+Namibia*
+25 giugno
+Nauru
 12 novembre
+Niger
+11 aprile
+Nigeria
+27 settembre
+Norvegia*
+16 febbraio
+Nuova Zelanda* a
+7 settembre
+Paesi Bassi* ** b
+17 luglio
+Aruba
+17 luglio
+Curaçao
+17 luglio
+Parte caraibica
+(Bonaire, Sant’Eustachio e Saba) 17 luglio
+Sint Maarten
+17 luglio
+Palestina
+2 gennaio
+Panama*
+21 marzo
+Paraguay
+14 maggio
+Perù*
+10 novembre
+Polonia*
+12 novembre
+Portogallo*
 5 febbraio
+Regno Unito*
 4 ottobre
+Akrotiri e Dhekelia
 11 marzo
+Anguilla
 11 marzo
+Bermuda
 11 marzo
+Cayman, Isole
 11 marzo
+Falkland, Isole
 11 marzo
+Gibilterra
+20 aprile
+Man, Isola di
+28 novembre
+Montserrat
 11 marzo
-
-2001
-2001
-2002
-2001
-2001
-2001
-2002
-2001
-2010
-2010
-2010
-2010
-2010
-2010
-
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
+Pitcairn, Isole (Ducie,
+Oeno, Henderson e Pitcairn)
 11 marzo
+Sant’Elena e dipendenze
+(Ascension e Tristan da Cunha) 11 marzo
+Turks e Caicos, Isole
 11 marzo
+Vergini Britanniche, Isole
 11 marzo
-11 marzo
-11 marzo
-11 marzo
-
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2010
-2010
-2010
-2010
-2010
-2010
-
-11 marzo
-
-2010
-
-11 marzo
-
-2010
-
-11 marzo
-11 marzo
-11 marzo
+Rep. Centrafricana
 3 ottobre
+Romania*
 11 aprile
+Saint Kitts e Nevis
 22 agosto
+Saint Vincent e Grenadine
 3 dicembre
+Samoa*
 16 settembre
+San Marino
 13 maggio
+Santa Lucia
 18 agosto
+Seicelle
 10 agosto
-2 febbraio
-6 settembre
-15 settembre
-11 aprile
-31 dicembre
-24 ottobre
+
+76
+
+Entrata in vigore
+
+2002
+2006 S
+2002
+2001
+2002
+2001
+2000
+2000
+2001
+2001
+2001
+
+1° luglio
+3 giugno
+1° settembre
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+
+2002
+2006
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+
+2001
+2001
+2015 A
+2002
+2001
+2001
+2001
+2002
+2001
+2010
+2010
+2010
+2010
+2010
+2015
+2012
+2010
+
+1° luglio
+1° luglio
+1° aprile
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+20 aprile
+1° febbraio
+11 marzo
+
+2002
+2002
+2015
+2002
+2002
+2002
+2002
+2002
+2002
+2010
+2010
+2010
+2010
+2010
+2015
+2013
+2010
+
+2010
+
+11 marzo
+
+2010
 
 2010
 2010
@@ -5186,12 +5160,6 @@ Spagna*
 1999
 2010
 2010
-1999
-2001
-2000
-2002
-2001
-2000
 
 11 marzo
 2010
@@ -5211,26 +5179,10 @@ Spagna*
 2002
 1° novembre 2010
 1° novembre 2010
-1° luglio
-2002
-1° luglio
-2002
-1° luglio
-2002
-1° luglio
-2002
-1° luglio
-2002
-1° luglio
-2002
-
-76
-
-Entrata in vigore
 
 0.312.1
 
-Statuto di Roma della Corte penale internazionale
+Corte penale internazionale. Statuto di Roma
 
 Stati partecipanti
 
@@ -5239,6 +5191,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Senegal
+Serbia*
+Sierra Leone*
+Slovacchia*
+Slovenia*
+Spagna*
 Sudafrica
 Suriname*
 Svezia* **
@@ -5255,6 +5213,12 @@ Vanuatu
 Venezuela
 Zambia
 
+2 febbraio
+6 settembre
+15 settembre
+11 aprile
+31 dicembre
+24 ottobre
 27 novembre
 15 luglio
 28 giugno
@@ -5273,6 +5237,12 @@ Zambia
 
 Entrata in vigore
 
+1999
+2001
+2000
+2002
+2001
+2000
 2000
 2008 A
 2001
@@ -5289,6 +5259,18 @@ Entrata in vigore
 2000
 2002
 
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
 1° luglio
 2002
 1° ottobre
@@ -5314,15 +5296,12 @@ Entrata in vigore
 1° febbraio 2003
 
 * Riserve e dichiarazioni.
-** Obiezioni
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
-essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-a
-Lo Statuto non vale per Tokelau.
-b
-Al Regno in Europa.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 
 Riserve e dichiarazioni
 Svizzera6
@@ -5330,11 +5309,7 @@ Dichiarazione in virtù dell’articolo 87 paragrafi 1 e 2
 Le richieste di cooperazione presentate dalla Corte in virtù dell’articolo 87 paragrafo 1 comma a) dello Statuto devono essere trasmesse al Servizio centrale di cooperazione con la Corte presso l’Ufficio federale di giustizia.
 Le lingue ufficiali, ai sensi dell’articolo 87 paragrafo 2 dello Statuto, sono il tedesco,
 il francese e l’italiano.
-La Corte può notificare per posta direttamente al destinatario in Svizzera le proprie
-decisioni e altri atti di procedura o documenti. La citazione a comparire dinanzi alla
-Corte in qualità di testimone o di perito deve essere accompagnata dalla disposizione
-del Regolamento di procedura e di prova della Corte concernente l’autoincriminazione; tale disposizione deve essere consegnata alla persona interessata in una
-lingua che quest’ultima comprende.
+
 6
 
 Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741)
@@ -5345,6 +5320,11 @@ Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741)
 
 Repressione di taluni reati
 
+La Corte può notificare per posta direttamente al destinatario in Svizzera le proprie
+decisioni e altri atti di procedura o documenti. La citazione a comparire dinanzi alla
+Corte in qualità di testimone o di perito deve essere accompagnata dalla disposizione
+del Regolamento di procedura e di prova della Corte concernente l’autoincriminazione; tale disposizione deve essere consegnata alla persona interessata in una
+lingua che quest’ultima comprende.
 Dichiarazione in virtù dell’articolo 103 paragrafo 1
 Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di
 essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà
