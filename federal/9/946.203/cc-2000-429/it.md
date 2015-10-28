@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2015-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20151016/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20151016-it-pdf-a.pdf"
+version: "2015-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20151029/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20151029-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 16 ottobre 2015)
+del 2 ottobre 2000 (Stato 29 ottobre 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -165,9 +165,7 @@ Definizioni
 Nella presente ordinanza si intendono per:
 a.
 
-Taliban: i «Taliban», «Talibani» o «Islamic Movement of Taliban»,
-compresi società, imprese, stabilimenti, enti e sottogruppi di loro proprietà o
-sotto il loro controllo;
+Taliban: i «Taliban», «Talibani» o «Islamic Movement of Taliban», compresi società, imprese, stabilimenti, enti e sottogruppi di loro proprietà o sotto il loro controllo;
 
 b.21 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
@@ -283,8 +281,8 @@ Commercio con l’estero
 Allegato 230
 (art. 1, 3 cpv. 1 e 2, art. 4 e 4a)
 
-Persone fisiche soggette alle sanzioni finanziarie, al divieto
-di entrata e di transito e al divieto di fornire armamenti nonché
+Persone fisiche soggette alle sanzioni finanziarie, al divieto di
+entrata e di transito e al divieto di fornire armamenti nonché
 persone giuridiche, gruppi e organizzazioni soggetti alle sanzioni
 finanziarie e al divieto di fornire armamenti
 
@@ -294,8 +292,8 @@ finanziarie e al divieto di fornire armamenti
 
 L’all. non é pubblicato nella RU (RU 2013 255 465 691 819 1217 1365 2069 2445 2705
 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053 3265 4417 4687,
-2015 373 637 801 983 1013 1143 1367 1679 2225 2723 2969 3713 3819 e 4061).
-È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+2015 373 637 801 983 1013 1143 1367 1679 2225 2723 2969 3713 3819 4061 e 4279).
+È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
