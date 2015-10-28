@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Verordnung vom 14. März 2014 über Massnahmen gegenüber der Zentralafrikanischen Republik"
 lang: "de"
-version: "2015-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20150903/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20150903-de-pdf-a.pdf"
+version: "2015-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20151029/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20151029-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zentralafrikanischen Republik
 
 946.231.123.6
 
-vom 14. März 2014 (Stand am 3. September 2015)
+vom 14. März 2014 (Stand am 29. Oktober 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -288,4 +288,5 @@ Organisationen, gegen die sich die Finanzsanktionen richten
 6
 
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2014 707 1211 4421 4691,
-2015 375 3117). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+2015 375 3117 4281). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
