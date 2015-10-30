@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/173915/fr"
+version: "2015-10-31"
+source: "https://www.lexfind.ch/tolv/173916/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -121,9 +121,9 @@ Art. 8D (28) Véhicules de transport sanitaire
 Les véhicules de transport sanitaire (ambulances) d’une entreprise privée ou d’un organisme public sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI.
 
 Chapitre III Conducteurs et véhicules
-Art. 9 (17) Compétence
-Le département de la sécurité et de l’économie (26) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à
-une autre autorité.
+Art. 9 (29) Compétence
+Le département auquel est rattachée la direction générale des véhicules prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit
+cantonal n'attribuent pas à une autre autorité.
 Art. 9A (8) Obligation de renseigner
 1 En cas d’infraction à la loi sur la circulation routière commise avec un véhicule immatriculé au nom d’une personne morale ou immatriculé sous l’adresse d’une entreprise à raison
 individuelle, le détenteur de ce véhicule est tenu d’indiquer à la police l’identité du conducteur ou de désigner la personne à laquelle le véhicule a été confié.
@@ -177,8 +177,8 @@ Art. 15(12) Composition
 Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en
 désigne le président.
 Art. 16(12) Rôle
-
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un avis à la demande du département ou formule des propositions sur les
+
 questions importantes intéressant le domaine de la circulation.
 
 Section 3(27) Conseil du transport privé professionnel de marchandises
@@ -286,6 +286,7 @@ Entrée en vigueur
 15.02.2014
 05.12.2014
 16.04.2015
+27.08.2015
 
 03.09.2012
 04.03.2013
@@ -294,6 +295,7 @@ Entrée en vigueur
 15.02.2014
 07.02.2015
 01.08.2015
+31.10.2015
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -326,3 +328,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17)
 27. n. : section 3 du chap. V, 16A, 16B
 28. n. : 8B, 8C, 8D
+29. n.t. : 9
