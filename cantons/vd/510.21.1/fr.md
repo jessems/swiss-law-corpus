@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "510.21.1"
 title: "RÈGLEMENT sur l'organisation et la coordination des secours en cas d'accident majeur ou de catastrophe"
 lang: "fr"
-version: "2006-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b602bdec-6829-4c42-aaf7-fe2274dd20d6/html"
+version: "2015-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/510.21.1?id=e8b67238-b7e0-491c-a5b3-3156f9260669"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21873"
 format: "portal-html"
 ---
@@ -41,7 +41,7 @@ arrête
 
 ###### Art. 2 Observatoire cantonal des risques – a) composition
 
-<sup>1</sup> Une commission permanente (ci-après : la Commission cantonale des risques), dirigée par le chef du service en charge de la protection de la population, constitue l'observatoire prévu par la loi sur la protection de la population[^3] . Elle comprend un représentant des entités suivantes :
+<sup>1</sup> Une commission permanente (ci-après : la Commission cantonale des risques), dirigée par le chef du service en charge de la protection de la population[^4], constitue l'observatoire prévu par la loi sur la protection de la population[^3] . Elle comprend un représentant des entités suivantes :
 
 - a. le service en charge de la protection de la population;
 - b. la police cantonale;
@@ -67,7 +67,7 @@ arrête
 
 <sup>1</sup> Le Conseil d'Etat désigne une cellule spéciale permanente, dénommée comité directeur ORCA (CODIR ORCA).
 
-<sup>2</sup> Le CODIR ORCA est dirigé par le chef du service en charge de la protection de la population.
+<sup>2</sup> Le CODIR ORCA est dirigé par le chef du service en charge de la protection de la population[^4].
 
 <sup>3</sup> Il se compose d'un représentant des partenaires de base de la protection de la population, soit :
 
@@ -89,7 +89,7 @@ arrête
 
 - a. d'ordonner les mesures préparatoires en prévision d'un événement, d'une situation extraordinaire ou d'une manifestation publique susceptible de déboucher sur une mise sur pied du plan ORCA;
 - b. de coordonner la formation des cadres des différents services partenaires ORCA;
-- c. de planifier des exercices périodiques de formation et d'instruction, dont l'organisation est confiée au service en charge de la protection de la population;
+- c. de planifier des exercices périodiques de formation et d'instruction, dont l'organisation est confiée au service en charge de la protection de la population[^4];
 - d. de diriger les travaux de la Commission cantonale des risques;
 - e. d'établir un rapport annuel d'activités à l'intention du Conseil d'Etat.
 
@@ -103,13 +103,13 @@ arrête
 
 ###### Art. 7 Etat major cantonal de conduite (EMCC) – a) nomination
 
-<sup>1</sup> Au début de chaque législature, le Conseil d'Etat nomme, sur proposition du département en charge de la protection de la population, le chef de l'Etat-major cantonal de conduite (EMCC) et ses suppléants.
+<sup>1</sup> Au début de chaque législature, le Conseil d'Etat nomme, sur proposition du département en charge de la protection de la population[^4], le chef de l'Etat-major cantonal de conduite (EMCC) et ses suppléants.
 
 <sup>2</sup> Il en informe les communes et les préfets.
 
 ###### Art. 8 b) composition
 
-<sup>1</sup> L'EMCC est composé d'un représentant des services et entités ci-après :
+<sup>1</sup> L'EMCC est composé d'un représentant des services[^4] et entités ci-après :
 
 - a. la police cantonale ;
 - b. les services de défense incendie et de secours ;
@@ -145,17 +145,15 @@ arrête
 
 # Chapitre IV Déclenchement du plan ORCA
 
-###### Art. 11 Compétence[^4]
+###### Art. 11 Compétence[^5]
 
-<sup>1</sup> Sont compétents pour déclencher tout ou partie du plan ORCA :
+<sup>1</sup> Le Conseil d'Etat est compétent pour déclencher tout ou partie du plan ORCA. Il désigne le membre du Conseil d'Etat responsable du suivi du dispositif.
 
-- a. le Conseil d'Etat ou un chef de département désigné à cet effet ;
-- b. le chef de l'EMCC ou son remplaçant ;
-- c. l'officier de permanence de la police cantonale (OPC), s'il ne peut atteindre l'une des instances mentionnées sous lettres a) et b) ci-dessus.
+<sup>2</sup> En cas d'urgence, le président du Conseil d'Etat ou s'il est absent ou inatteignable, le vice-président du Conseil d'Etat, est compétent pour déclencher tout ou partie du plan ORCA, avec l'accord du ou des chef-s de département concerné-s ou des suppléants s'ils sont absents ou inatteignables. Le Conseil d'Etat est immédiatement informé de la décision ; il doit l'approuver dans un délai de 48 heures et désigner le membre du Conseil d'Etat responsable du suivi du dispositif.
 
-<sup>2</sup> En cas de déclenchement du plan ORCA, les instances désignées sous lettres b) et c) sont tenues d'informer immédiatement le Conseil d'Etat pour approbation de cette décision.
+<sup>3</sup> A titre tout à fait exceptionnel, soit si l'extrême urgence et la gravité de la situation l'exigent et dans l'attente de la décision du déclenchement du plan ORCA du président ou du vice-président du Conseil d'Etat, le chef de l'EMCC ou son remplaçant peut prendre toutes mesures provisoires dictées par les circonstances.
 
-<sup>3</sup> Le chef de l'EMCC peut prendre toutes les mesures infra-ORCA permettant la mise en place des moyens nécessités par les circonstances et la situation. Il en informe dès que possible le Conseil d'Etat et l'EMCC.
+<sup>4</sup> Le chef de l'EMCC ou son remplaçant peut prendre toutes les mesures infra-ORCA permettant la mise en place des moyens nécessités par les circonstances et la situation. Il en informe dès que possible le Conseil d'Etat et l'EMCC.
 
 ###### Art. 12 Mise à disposition des moyens
 
@@ -169,11 +167,11 @@ arrête
 
 <sup>1</sup> En cas de déclenchement du plan ORCA, les informations nécessaires à la conduite, ainsi qu'un journal des événements et une carte de situation sont tenus à jour par l'EMCC et mis à disposition des partenaires ORCA.
 
-###### Art. 14 Information externe[^5]
+###### Art. 14 Information externe[^6]
 
 <sup>1</sup> Le chef de l'EMCC dirige l'information opérationnelle avec le soutien de la cellule "presse et communication" de la Police cantonale et avec l'appui de tous les partenaires.
 
-<sup>2</sup> La Chancellerie est requise par le chef de l'EMCC pour soutenir la communication du Conseil d'Etat.
+<sup>2</sup> La Chancellerie est d'office requise par le chef de l'EMCC pour soutenir la communication du Conseil d'Etat. La Chancellerie se détermine dans tous les cas sur l'implication des membres du Conseil d'Etat dans les opérations de communication.
 
 ###### Art. 15 Autres mesures
 
@@ -183,7 +181,7 @@ arrête
 
 ###### Art. 16 Prise en charge financière
 
-<sup>1</sup> Les frais occasionnés par des exercices ordonnés par le CODIR ORCA font l'objet d'une rubrique dans le budget ordinaire du service en charge de la protection de la population.
+<sup>1</sup> Les frais occasionnés par des exercices ordonnés par le CODIR ORCA font l'objet d'une rubrique dans le budget ordinaire du service en charge de la protection de la population[^4].
 
 <sup>2</sup> En cas de déclenchement du plan ORCA, les services partenaires soumettent à l'approbation du chef de l'EMCC l'engagement de moyens supplémentaires privés nécessaires à la maîtrise de la situation.
 
@@ -205,10 +203,10 @@ arrête
 
 <sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur au 1er juillet 2006.
 
-[^1]: Ordonnance du 27.02.1991 sur la protection contre les accidents majeurs (RS 814.012)
-[^2]: Loi du 17.11.1975 sur la police cantonale (BLV 133.11)
+[^1]: Loi fédérale du 04.10.2002 sur la protection de la population et sur la protection civile (RS 520.1)
+[^2]: Ordonnance du 27.02.1991 sur la protection contre les accidents majeurs (RS 814.012)
 [^3]: Loi du 23.11.2004 sur la protection de la population (BLV 510.11)
-[^4]: Historique: Modif. 1 du 28.10.2015 (Modification Al. 1-3; entrée en vigueur au 01.11.2015; Introduction Al. 4; entrée en vigueur au 01.11.2015)
-[^5]: Historique: Modif. 1 du 28.10.2015 (Introduction Art. 11, Al. 4; entrée en vigueur au 01.11.2015; Modification Al. 2; entrée en vigueur au 01.11.2015)
-[^6]: Loi fédérale du 04.10.2002 sur la protection de la population et sur la protection civile (RS 520.1)
-[^7]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Historique: Modif. 1 du 28.10.2015 (Modification Al. 1-3; entrée en vigueur au 01.11.2015; Introduction Al. 4; entrée en vigueur au 01.11.2015)
+[^6]: Historique: Modif. 1 du 28.10.2015 (Modification Al. 2; entrée en vigueur au 01.11.2015)
+[^7]: Loi du 17.11.1975 sur la police cantonale (BLV 133.11)
