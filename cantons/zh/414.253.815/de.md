@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.815"
-title: "Studienordnung für den Masterstudiengang Business Administration (Marketing und Public and Nonprofit Management) an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für den Masterstudiengang Business Administration (Marketing, Public and Nonprofit Management und Health Economics and Healthcare Management) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132470/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/132472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23597"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ Masterstudiengang Business Administration an der ZHAW
 
 Studienordnung
 für den Masterstudiengang Business Administration
-(Marketing und Public and Nonprofit Management)
-an der Zürcher Hochschule für Angewandte
-Wissenschaften
+(Marketing, Public and Nonprofit Management
+und Health Economics and Healthcare Management)
+an der Zürcher Hochschule für Angewandte Wissenschaften6
 (vom 4. Juni 2009)1
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
@@ -36,25 +36,27 @@ und Umfang
 § 4. Der Masterstudiengang kann in den folgenden Vertiefungen Vertiefungen
 durchgeführt werden:
 a. Marketing,
-b. Public and Nonprofit Management.
+b. Public and Nonprofit Management,
+c.5 Health Economics and Healthcare Management.
 § 5. An der ZHAW oder andernorts erworbene Credits werden Anrechnung
 während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. von Credits
 Die Studienleitung entscheidet über Ausnahmen.
-§ 6. Ein Wechsel der Vertiefung richtet sich sinngemäss nach § 18 Wechsel der
-Vertiefung
-RPO.
 
 1. 1. 12 - 75
 
 1
 
 414.253.815
+Wechsel der
+Vertiefung
 
 Masterstudiengang Business Administration an der ZHAW
 
+§ 6. Ein Wechsel der Vertiefung richtet sich sinngemäss nach § 18
+RPO.
+
 B. Zulassung zum Studium
-Voraussetzungen und
-Aufnahmeverfahren
+Voraussetzungen
 
 § 7.3 1 Bewerberinnen und Bewerber mit folgendem Abschluss
 werden zum Aufnahmeverfahren zugelassen:
@@ -64,6 +66,8 @@ mindestens guten Noten,
 b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits.
 2 Die Studienleitung sorgt dafür, dass bei unzureichenden Vorkenntnissen für die Zulassung eine Nachqualifikation erfolgt. Sie entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
 3 Für die Aufnahme in die Vertiefung Marketing müssen Marketingkenntnisse im Umfang von mindestens 8 Credits nachgewiesen werden.
+Für die Vertiefungen Public and Nonprofit Management und Health
+Economics and Healthcare Management kann die Aufnahme vom Nachweis weiterer 30 Credits abhängig gemacht werden.6
 4 Bewerberinnen und Bewerber müssen ausserdem
 a. nachweislich in der Lage sein, dem Unterricht in deutscher und
 englischer Sprache zu folgen,
@@ -84,20 +88,24 @@ d. Kommunikative Kompetenz in Englisch und Deutsch.
 «gut» und ein weiteres Kriterium mit «sehr gut» bewertet werden.
 § 9.4
 
-C. Module
-Modulkategorien
-
-§ 10. Das Studienangebot besteht aus folgenden Modulkategorien:
-a. Advanced Management Topics,
-b. Wissenschaftliches Arbeiten/Wissenschaftliche Praxisprojekte,
 2
 
 Masterstudiengang Business Administration an der ZHAW
 
 414.253.815
 
-c. Major-Angebot in der gewählten Vertiefung,
-d. Masterarbeit.
+C. Module
+a.
+b.
+c.
+d.
+
+§ 10. Das Studienangebot besteht aus folgenden Modulkategorien: Modulkategorien
+Advanced Management Topics,
+Wissenschaftliches Arbeiten/Wissenschaftliche Praxisprojekte,
+Major-Angebot in der gewählten Vertiefung,
+Masterarbeit.
+
 § 11. Die Module werden in deutscher oder englischer Sprache Modulsprachen
 durchgeführt.
 
@@ -126,21 +134,22 @@ dits erreicht sind.
 E. Studienabschluss und Masterdiplom
 § 17. Das Masterstudium wird mit dem Titel «Master of Science Titel
 ZFH in Business Administration mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
-§ 18. Der Mastertitel wird vergeben, wenn
-a. sämtliche Module bestanden und
-b. 90 Credits erreicht sind.
-
 1. 1. 12 - 75
-
-Abschluss des
-Studiums
 
 3
 
 414.253.815
-Abschlussnote
 
 Masterstudiengang Business Administration an der ZHAW
+
+Abschluss des
+Studiums
+
+§ 18. Der Mastertitel wird vergeben, wenn
+a. sämtliche Module bestanden und
+b. 90 Credits erreicht sind.
+
+Abschlussnote
 
 § 19. Die Abschlussnote errechnet sich aus dem Durchschnitt
 sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
@@ -166,6 +175,10 @@ LS 414.252.3.
 Kraft seit 1. Januar 2012.
 4 Aufgehoben durch B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In
 Kraft seit 1. Januar 2012.
+5 Eingefügt durch B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft
+seit 1. November 2015.
+6 Fassung gemäss B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft
+seit 1. November 2015.
 2
 
 4
