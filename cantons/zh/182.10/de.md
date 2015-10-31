@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/133175/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/133177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 1 Die Römisch-katholische Körperschaft des Kantons Zürich Bestand,
 vereinigt die römisch-katholischen Kantonseinwohnerinnen und -ein- Autonomie
 wohner und ihre Kirchgemeinden in einer selbstständigen Körperschaft des öffentlichen Rechts gemäss Art. 130 Abs. 1 lit. b der Verfassung des Kantons Zürich5.
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 1
 
@@ -131,7 +131,7 @@ sitze des Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewi
 sich unter Vorbehalt der Bestimmungen der Kirchenordnung nach
 dem Gesetz über die politischen Rechte (GPR)7.
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 3
 
@@ -221,7 +221,7 @@ Angebrochene Amtsdauern werden nicht mitgezählt.
 und den verbleibenden Restwert je ein Mitglied zu.
 4 Die Wahlen finden nach dem Majorzverfahren statt.
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 5
 
@@ -341,7 +341,7 @@ Kirchgemeinden an die Zentralkasse,
 Beschlussfassung über Neubildung, Namensänderung, Zusammenschluss und Auflösung von Kirchgemeinden,
 Schaffung und Aufhebung von Dienststellen, welche von der Körperschaft finanziert werden,
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 7
 
@@ -430,7 +430,7 @@ zuhanden der Synode zu.
 Art. 38 1 Die Mitgliedschaft im Synodalrat ist unvereinbar mit Unvereinbarder Mitgliedschaft in der Synode, in einer Kirchenpflege oder im Vor- keit
 stand eines Zweckverbandes von Kirchgemeinden.
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 9
 
@@ -521,7 +521,7 @@ stimmberechtigten Mitglieder der Körperschaft gewählt.
 Art. 45 1 Die Mitgliedschaft in der Rekurskommission ist unver- Unvereinbareinbar mit der Mitgliedschaft in der Synode, im Synodalrat und in einer keit
 Kirchenpflege oder im Vorstand eines Zweckverbandes von Kirchgemeinden.
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 11
 
@@ -615,7 +615,7 @@ Schweizer Bürgerrechtes oder der Niederlassungs- oder Aufenthaltsbewilligung si
 4 Wo die Kirchgemeindeordnung keine eigenen Bestimmungen
 enthält, wird das staatliche Recht sinngemäss als eigenes Recht angewendet.
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 13
 
@@ -701,7 +701,7 @@ Zentralkasse
 2 Mit der Zentralkasse finanziert sie ihre Aufgaben sowie Baukostenbeiträge und allfällige weitere Leistungen an die Kirchgemeinden.
 3 Die Zentralkasse wird durch Beiträge der Kirchgemeinden, Kostenbeiträge des Staates sowie Zuwendungen gespeist.
 
-1. 1. 15 - 87
+1. 10. 15 - 90
 
 15
 
@@ -770,6 +770,10 @@ Römisch-katholische Körperschaft – Kirchenordnung
 
 Art. 72 Auf Zweckverbände von Kirchgemeinden mit einheit- Steuerlichem Steuerfuss und zentralem Steuerbezug (Steuer-Zweckverbände) Zweckverbände
 sind bezüglich des Finanzwesens die Bestimmungen über die Kirchgemeinden sinngemäss anwendbar.
+Art. 72 a15 1 Die Finanzkontrolle des Kantons Zürich prüft die Prüfung der
+Zentralkasse und erstattet darüber dem Synodalrat und der Synode Zentralkasse
+schriftlich Bericht.
+2 Die Synode wählt eine andere Revisionsstelle, wenn die Finanzkontrolle diese Aufgabe nicht übernimmt.
 Art. 73 Das Finanzreglement regelt die Führung der Zentral- Finanzkasse und deren Finanzierung sowie die Ausgestaltung des Finanzaus- reglement
 gleichs zwischen den Kirchgemeinden.
 
@@ -793,7 +797,19 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 7 LS 161.
 8 LS 175.2.
 9 LS 180.1.
-10 Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober
+2
+
+1. 10. 15 - 90
+
+17
+
+182.10
+
+10
+
+Römisch-katholische Körperschaft – Kirchenordnung
+
+Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober
 2012.
 11 Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober
 2012.
@@ -801,24 +817,23 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 2013.
 13 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
 14 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-2
+15 Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
 
-1. 1. 15 - 87
-
-17
-
-182.10
+18
 
 Römisch-katholische Körperschaft – Kirchenordnung
+
+182.10
 
 Anhang:
 Verzeichnis der römisch-katholischen Kirchgemeinden
 Kirchgemeinden:
-Adliswil
-Affoltern a. A.
 
 umfassend das Gebiet folgender
 Gemeinden oder Gemeindeteile:
+
+Adliswil
+Affoltern a. A.
 
 Adliswil
 Aeugst a. A., Affoltern a. A., Hedingen,
@@ -869,7 +884,11 @@ Hirzel-Schönenberg-Hütten Hirzel, Hütten, Schönenberg
 Hombrechtikon
 Bubikon, Grüningen, Hombrechtikon
 
-18
+1. 10. 15 - 90
+
+19
+
+182.10
 
 Römisch-katholische Körperschaft – Kirchenordnung
 
@@ -907,9 +926,7 @@ Wetzikon
 Winterthur
 Zell
 
-1. 1. 15 - 87
-
-182.10
+20
 
 Horgen
 Brütten, lllnau-Effretikon, Lindau
@@ -949,13 +966,12 @@ Gossau, Seegräben, Wetzikon
 Winterthur
 Kyburg, Schlatt, Weisslingen, Zell
 
-19
+Römisch-katholische Körperschaft – Kirchenordnung
 
 182.10
+
 Zollikon-Zumikon11
 Zürich-Allerheiligen
-
-Römisch-katholische Körperschaft – Kirchenordnung
 
 Zollikon, Zumikon
 Zürich (Teile der Quartiere Affoltern,
@@ -1018,4 +1034,6 @@ Zürich
 und Hauptteil des Quartiers Aussersihl)
 Zürich-St. Theresia
 Zürich (Friesenbergquartier)
-20
+1. 10. 15 - 90
+
+21
