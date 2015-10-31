@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Bundesgesetz vom 6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG)"
 short: "AVG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20130101-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 823.11
 
 (Arbeitsvermittlungsgesetz, AVG)
-vom 6. Oktober 1989 (Stand am 1. Januar 2013)
+vom 6. Oktober 1989 (Stand am 1. November 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 2, 34ter Absatz 1 Buchstaben a und e,
@@ -653,15 +653,17 @@ Art. 25
 
 Auslandsvermittlung
 
-1 Das Bundesamt für Migration (BFM)12 unterhält einen Beratungsdienst, der In-
+1 Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) unterhält
 
-formationen über Einreise, Arbeitsmöglichkeiten und Lebensbedingungen in ausländischen Staaten beschafft und an Personen weitergibt, die im Ausland eine Erwerbstätigkeit ausüben wollen. Es kann die Suche nach Auslandstellen mit weiteren Massnahmen unterstützen.
-2 Das BFM koordiniert und unterstützt die Bemühungen der Arbeitsämter bei der
+einen Beratungsdienst, der ohne Gewähr Informationen über Einreise, Arbeitsmöglichkeiten und Lebensbedingungen in ausländischen Staaten beschafft und an Personen weitergibt, die im Ausland eine Erwerbstätigkeit ausüben wollen.12
+2 Das SECO unterstützt die rückwanderungswilligen Schweizer Staatsangehörigen
 
-Vermittlung schweizerischer Rückwanderer aus dem Ausland.
-3 Das BFM vermittelt ausländische und schweizerische Stagiaires aufgrund der zwi-
+bei ihrer Arbeitssuche und koordiniert die Bemühungen der Arbeitsämter bei der
+Vermittlung schweizerischer Rückwanderer aus dem Ausland.13
+2bis Der Bund kann die Suche nach Auslandstellen mit weiteren Massnahmen unterstützen.14
+3 Das Staatssekretariat für Migration (SEM)15 vermittelt ausländische und schweizerische Stagiaires aufgrund der zwischenstaatlichen Vereinbarungen über den
+Austausch von Stagiaires. Für die Vermittlung kann es die Arbeitsämter zur Mitwirkung heranziehen.
 
-schenstaatlichen Vereinbarungen über den Austausch von Stagiaires. Für die Vermittlung kann es die Arbeitsämter zur Mitwirkung heranziehen.
 Art. 26
 
 Vermittlungspflicht und Unparteilichkeit
@@ -691,7 +693,29 @@ Unentgeltlichkeit
 
 Die öffentliche Arbeitsvermittlung ist unentgeltlich. Den Benützern dürfen nur
 Auslagen in Rechnung gestellt werden, die mit ihrem Einverständnis durch besonderen Aufwand entstanden sind.
+
+12
+13
+14
+15
+
+10
+
+Fassung gemäss Anhang Ziff. III 5 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+Fassung gemäss Anhang Ziff. III 5 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+Eingefügt durch Anhang Ziff. III 5 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
+
+Arbeitsvermittlungsgesetz
+
 Art. 28
+
+823.11
 
 Besondere Massnahmen zur Bekämpfung der Arbeitslosigkeit
 
@@ -700,24 +724,12 @@ Besondere Massnahmen zur Bekämpfung der Arbeitslosigkeit
 Arbeitsämter helfen Stellensuchenden, deren Vermittlung unmöglich oder
 stark erschwert ist, bei der Wahl einer geeigneten Umschulung oder Weiterbildung.
 
-2 Die Kantone können für Arbeitslose, deren Vermittlung unmöglich oder stark
-erschwert ist, Kurse zur Umschulung, Weiterbildung und Eingliederung organisieren.
+2 Die Kantone können für Arbeitslose, deren Vermittlung unmöglich oder stark er-
 
-12
-
-10
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
-wurde im ganzen Text vorgenommen.
-
-Arbeitsvermittlungsgesetz
-
-823.11
-
+schwert ist, Kurse zur Umschulung, Weiterbildung und Eingliederung organisieren.
 3 Sie können durch die Organisation von Programmen zur Arbeitsbeschaffung im
 
-Rahmen von Artikel 72 des Arbeitslosenversicherungsgesetzes vom 25. Juni 198213
+Rahmen von Artikel 72 des Arbeitslosenversicherungsgesetzes vom 25. Juni 198216
 für die vorübergehende Beschäftigung von Arbeitslosen sorgen.
 4 Die Arbeitsämter setzen ihre Bemühungen um Arbeitsvermittlung in geeigneter
 
@@ -752,16 +764,7 @@ land.
 4 Es kann in Zusammenarbeit mit den Kantonen Kurse für die Schulung und Weiter-
 
 bildung des Personals der Arbeitsmarktbehörden durchführen.
-Art. 32
-
-Kantone
-
-1 Die Kantone regeln die Aufsicht über die öffentliche und private Arbeitsvermitt-
-
-lung sowie über den Personalverleih.
-2 Sie unterhalten mindestens ein kantonales Arbeitsamt.
-
-13
+16
 
 SR 837.0
 
@@ -770,6 +773,15 @@ SR 837.0
 823.11
 
 Arbeitsmarkt und Arbeitsbeschaffung
+
+Art. 32
+
+Kantone
+
+1 Die Kantone regeln die Aufsicht über die öffentliche und private Arbeitsvermitt-
+
+lung sowie über den Personalverleih.
+2 Sie unterhalten mindestens ein kantonales Arbeitsamt.
 
 Art. 33
 
@@ -786,7 +798,7 @@ Gebiet der Arbeitsvermittlung tätig sind.
 3 Der Bundesrat regelt die Zuständigkeit der Arbeitsmarktbehörden und der Institu-
 
 tionen der Invalidenversicherung für die Vermittlung von Invaliden und Behinderten.
-Art. 33a14
+Art. 33a17
 
 Bearbeiten von Personendaten
 
@@ -822,6 +834,11 @@ Statistiken zu führen.
 
 2 Besonders schützenswerte Personendaten dürfen bearbeitet werden:
 
+17
+18
+
+12
+
 a.
 
 über die Gesundheit und die Religionszugehörigkeit der Stellensuchenden,
@@ -829,32 +846,24 @@ wenn diese Daten für die Vermittlung erforderlich sind;
 
 b.
 
-über Massnahmen, die im Rahmen des Vollzugs dieses Gesetzes und des Arbeitslosenversicherungsgesetzes vom 25. Juni 198215 verfügt werden oder
+über Massnahmen, die im Rahmen des Vollzugs dieses Gesetzes und des Arbeitslosenversicherungsgesetzes vom 25. Juni 198218 verfügt werden oder
 vorgesehen sind, wenn diese Daten eine direkte Auswirkung auf die Leistung der Arbeitslosenversicherung haben.
 
-Art. 3416
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2744; BBl 2000 255).
+SR 837.0
+
+Arbeitsvermittlungsgesetz
+
+Art. 3419
+
+823.11
 
 Schweigepflicht
 
 Personen, die an der Durchführung, der Kontrolle oder an der Beaufsichtigung der
 öffentlichen Arbeitsvermittlung beteiligt sind, müssen die Angaben über Stellensuchende, Arbeitgeber und offene Stellen gegenüber Dritten geheim halten.
-14
-15
-16
-
-12
-
-Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2744; BBl 2000 255).
-SR 837.0
-Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2744; BBl 2000 255).
-
-Arbeitsvermittlungsgesetz
-
-Art. 34a17
-
-823.11
+Art. 34a20
 
 Datenbekanntgabe
 
@@ -863,7 +872,7 @@ Datenbekanntgabe
 fall und auf schriftliches und begründetes Gesuch hin bekannt gegeben werden an:
 a.
 
-die Organe der Invalidenversicherung, wenn sich eine Pflicht zur Bekanntgabe aus dem Bundesgesetz vom 19. Juni 195918 über die Invalidenversicherung ergibt;
+die Organe der Invalidenversicherung, wenn sich eine Pflicht zur Bekanntgabe aus dem Bundesgesetz vom 19. Juni 195921 über die Invalidenversicherung ergibt;
 
 b.
 
@@ -878,11 +887,19 @@ d.
 Strafgerichte und Strafuntersuchungsbehörden, wenn sie für die Abklärung
 eines Verbrechens oder eines Vergehens erforderlich sind;
 
-e.19 die Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 des
-Zivilgesetzbuchs20.
+e.22 die Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4 des
+Zivilgesetzbuchs23.
 2 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten bekanntge-
 
 geben werden an:
+
+19
+20
+21
+22
+23
+24
+
 a.
 
 andere mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung
@@ -896,27 +913,14 @@ aus einem Bundesgesetz ergibt;
 c.
 
 Organe der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober
-199221;
+199224;
 
 d.
 
 Strafuntersuchungsbehörden, wenn es die Anzeige oder die Abwendung eines Verbrechens erfordert.
 
-3 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
-
-Gesetzes beziehen, dürfen veröffentlicht werden. Die Anonymität der Stellensuchenden und der Arbeitgeber muss gewahrt bleiben.
-4 In den übrigen Fällen dürfen Daten an Dritte wie folgt bekannt gegeben werden:
-
-a.
-
-17
-18
-19
-20
-21
-
-nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
-
+Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2744; BBl 2000 255).
 Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2744; BBl 2000 255).
 SR 831.20
@@ -927,9 +931,19 @@ SR 431.01
 13
 
 823.11
-b.
 
 Arbeitsmarkt und Arbeitsbeschaffung
+
+3 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
+
+Gesetzes beziehen, dürfen veröffentlicht werden. Die Anonymität der Stellensuchenden und der Arbeitgeber muss gewahrt bleiben.
+4 In den übrigen Fällen dürfen Daten an Dritte wie folgt bekannt gegeben werden:
+
+a.
+
+nicht personenbezogene Daten, sofern die Bekanntgabe einem überwiegenden Interesse entspricht;
+
+b.
 
 Personendaten, sofern die betroffene Person im Einzelfall schriftlich eingewilligt hat oder, wenn das Einholen der Einwilligung nicht möglich ist, diese
 nach den Umständen als im Interesse des Stellensuchenden vorausgesetzt
@@ -945,7 +959,7 @@ betroffenen Person.
 
 rat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige Arbeiten
 erforderlich sind.
-Art. 34b22
+Art. 34b25
 
 Akteneinsicht
 
@@ -974,17 +988,24 @@ Behörden, die zuständig sind für Beschwerden gegen auf Grund dieses Gesetzes 
 
 berechtigte Person gesundheitlich nachteilig auswirken könnte, so kann von ihr verlangt werden, dass sie eine Ärztin oder einen Arzt bezeichnet, die oder der ihr diese
 Daten bekannt gibt.
-Art. 3523
+Art. 3526
 
 Informationssystem
 
 1 Das SECO betreibt ein Informationssystem zur Unterstützung:
-
-22
-23
-24
+25
+26
 
 14
+
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2744; BBl 2000 255).
+Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2744; BBl 2000 255).
+
+Arbeitsvermittlungsgesetz
+
+823.11
 
 a.
 
@@ -992,7 +1013,7 @@ der Arbeitsvermittlung;
 
 b.
 
-des Vollzugs des Arbeitslosenversicherungsgesetzes vom 25. Juni 198224;
+des Vollzugs des Arbeitslosenversicherungsgesetzes vom 25. Juni 198227;
 
 c.
 
@@ -1002,17 +1023,7 @@ d.
 
 der Zusammenarbeit zwischen den Organen der Arbeitsvermittlung, Arbeitslosenversicherung, Invalidenversicherung und Berufsberatung;
 
-Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2744; BBl 2000 255).
-Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2744; BBl 2000 255).
-SR 837.0
-
-Arbeitsvermittlungsgesetz
-
-823.11
-
-e.25 der Zusammenarbeit zwischen den Organen der Arbeitslosenversicherung,
+e.28 der Zusammenarbeit zwischen den Organen der Arbeitslosenversicherung,
 der öffentlichen und privaten Arbeitsvermittlung und den Arbeitgebern.
 2 In
 
@@ -1029,7 +1040,7 @@ das SECO;
 
 b.
 
-das BFM;
+das SEM;
 
 c.
 
@@ -1057,24 +1068,38 @@ die Berufsberatungsstellen;
 
 i.
 
-die schweizerische Zentralstelle für Heimarbeit.
+die schweizerische Zentralstelle für Heimarbeit;
 
-3bis Soweit es für den Vollzug dieses Gesetzes und des Arbeitslosenversicherungs-
-
-gesetzes vom 25. Juni 198226 (AVIG) notwendig ist, dürfen Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zwischen
-den Informationssystemen der öffentlichen Arbeitsvermittlung und den Informationssystemen der Arbeitslosenversicherung (Art. 83 Abs. 1 Bst. i AVIG) ausgetauscht werden.27
+j.29 das EDA.
+3bis Soweit es für den Vollzug dieses Gesetzes und des Arbeitslosenversicherungsgesetzes vom 25. Juni 198230 (AVIG) notwendig ist, dürfen Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zwischen
+den Informationssystemen der öffentlichen Arbeitsvermittlung und den Informationssystemen der Arbeitslosenversicherung (Art. 83 Abs. 1 Bst. i AVIG) ausgetauscht werden.31
 4 Der Bund beteiligt sich an den Kosten, soweit diese durch Bundesaufgaben bedingt
 
 sind.
 5 Der Bundesrat regelt:
 
-25
-26
-27
-
 a.
+27
+28
+29
+30
+31
 
 die Verantwortung für den Datenschutz;
+SR 837.0
+Eingefügt durch Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
+Eingefügt durch Anhang Ziff. III 5 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+SR 837.0
+Eingefügt durch Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. April 2011
+(AS 2011 1167; BBl 2008 7733).
+
+15
+
+823.11
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 b.
 
@@ -1100,26 +1125,14 @@ g.
 
 die Datensicherheit.
 
-Eingefügt durch Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. April 2011
-(AS 2011 1167; BBl 2008 7733).
-SR 837.0
-Eingefügt durch Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. April 2011
-(AS 2011 1167; BBl 2008 7733).
-
-15
-
-823.11
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
-Art. 35a28
+Art. 35a32
 
 Interinstitutionelle Zusammenarbeit und Zusammenarbeit
-mit privaten Arbeitsvermittlern29
+mit privaten Arbeitsvermittlern33
 
 1 Zum Zwecke der interinstitutionellen Zusammenarbeit nach Artikel 85f des Ar-
 
-beitslosenversicherungsgesetzes vom 25. Juni 198230 kann den Berufsberatungsstellen, den Sozialdiensten der Kantone und Gemeinden, den Durchführungsorganen der
+beitslosenversicherungsgesetzes vom 25. Juni 198234 kann den Berufsberatungsstellen, den Sozialdiensten der Kantone und Gemeinden, den Durchführungsorganen der
 kantonalen Arbeitslosenhilfegesetze, der Invaliden- und Krankenversicherung und
 der Asylgesetzgebung, den kantonalen Berufsbildungsbehörden, der Schweizerischen Unfallversicherungsanstalt sowie anderen für die Eingliederung Versicherter
 wichtigen privaten und öffentlichen Institutionen im Einzelfall Zugriff auf die erforderlichen Daten aus dem Informationssystem gewährt werden, sofern:
@@ -1130,10 +1143,18 @@ Gewährung des Zugriffs zustimmt; und
 
 b.
 
-die genannten Stellen den Durchführungsorganen der Arbeitslosenversicherung Gegenrecht gewähren.31
+die genannten Stellen den Durchführungsorganen der Arbeitslosenversicherung Gegenrecht gewähren.35
 
 1bis Die Durchführungsorgane der Arbeitslosenversicherung und die Invalidenversicherungsstellen sind bei der interinstitutionellen Zusammenarbeit gegenseitig von
 der Schweigepflicht entbunden, sofern:
+
+32
+33
+34
+35
+36
+
+16
 
 a.
 
@@ -1144,25 +1165,7 @@ b.
 die Auskünfte und Unterlagen dazu dienen, in Fällen, in denen die zuständige Kostenträgerin noch nicht klar bestimmbar ist:
 1. die für die betroffene Person geeigneten Eingliederungsmassnahmen zu
 ermitteln, und
-2. die Ansprüche der betroffenen Person gegenüber der Arbeitslosenversicherung und der Invalidenversicherung zu klären.32
-
-1ter Der Datenaustausch nach Absatz 1bis darf auch ohne Zustimmung der betroffe-
-
-nen Person und im Einzelfall auch mündlich erfolgen. Die betroffene Person ist
-anschliessend über den erfolgten Datenaustausch und dessen Inhalt zu informieren.33
-2 Den privaten Arbeitsvermittlern, die eine Vermittlungsbewilligung besitzen, dürfen
-
-Daten über Stellensuchende aus dem Informationssystem in einem geeigneten Abrufverfahren zur Verfügung gestellt werden. Die Daten müssen hierfür anonymisiert
-sein. Die Pflicht zur Anonymität entfällt nur dann, wenn der oder die Stellensuchende schriftlich eingewilligt hat.
-
-28
-29
-30
-31
-32
-33
-
-16
+2. die Ansprüche der betroffenen Person gegenüber der Arbeitslosenversicherung und der Invalidenversicherung zu klären.36
 
 Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2744; BBl 2000 255).
@@ -1173,14 +1176,18 @@ Fassung gemäss Ziff. II des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
 Eingefügt durch Ziff. II des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
 (AS 2003 1728; BBl 2001 2245).
-Eingefügt durch Ziff. II des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
-(AS 2003 1728; BBl 2001 2245).
 
 Arbeitsvermittlungsgesetz
 
-Art. 35b34
-
 823.11
+
+1ter Der Datenaustausch nach Absatz 1bis darf auch ohne Zustimmung der betroffenen Person und im Einzelfall auch mündlich erfolgen. Die betroffene Person ist
+anschliessend über den erfolgten Datenaustausch und dessen Inhalt zu informieren.37
+2 Den privaten Arbeitsvermittlern, die eine Vermittlungsbewilligung besitzen, dürfen
+
+Daten über Stellensuchende aus dem Informationssystem in einem geeigneten Abrufverfahren zur Verfügung gestellt werden. Die Daten müssen hierfür anonymisiert
+sein. Die Pflicht zur Anonymität entfällt nur dann, wenn der oder die Stellensuchende schriftlich eingewilligt hat.
+Art. 35b38
 
 Verzeichnis der bewilligten privaten Vermittlungs- und
 Verleihbetriebe
@@ -1197,24 +1204,48 @@ Arbeitsmarktbeobachtung
 
 1 Der Bundesrat ordnet die zur Arbeitsmarktbeobachtung erforderlichen Erhebungen
 
-an.35
+an.39
 2 Die Arbeitsämter beobachten die Lage und Entwicklung des Arbeitsmarktes in
 
 ihren Kantonen. Sie erstatten dem SECO Bericht über die Arbeitsmarktlage sowie
 über die öffentliche und private Arbeitsvermittlung und den Personalverleih.
 3 Die Ergebnisse werden so bekannt gegeben, dass keine Rückschlüsse auf betrof-
 
-fene Personen möglich sind.36
+fene Personen möglich sind.40
 4 Die
 
 zur Arbeitsmarktbeobachtung erhobenen Daten dürfen nur für statistische
 Zwecke verwendet werden.
 Art. 37
 
-Kommission für Wirtschaftspolitik37
+Kommission für Wirtschaftspolitik41
 
 Der Bundesrat bestellt eine Kommission für Wirtschaftspolitik. Bund, Kantone,
 Wissenschaft, Arbeitgeber und Arbeitnehmer sind in der Kommission vertreten.
+
+37
+38
+39
+40
+41
+
+Eingefügt durch Ziff. II des BG vom 22. März 2002, in Kraft seit 1. Juli 2003
+(AS 2003 1728; BBl 2001 2245).
+Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2744; BBl 2000 255).
+Fassung gemäss Anhang Ziff. 14 des Bundesstatistikgesetzes vom 9. Okt. 1992, in Kraft
+seit 1. Aug. 1993 (AS 1993 2080; BBl 1992 I 373).
+Fassung gemäss Anhang Ziff. 14 des Bundesstatistikgesetzes vom 9. Okt. 1992, in Kraft
+seit 1. Aug. 1993 (AS 1993 2080; BBl 1992 I 373).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
+wurde im ganzen Text vorgenommen.
+
+17
+
+823.11
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 7. Kapitel: Rechtsschutz
 Art. 38
@@ -1225,47 +1256,34 @@ a.
 
 mindestens eine kantonale Behörde für die Verfügungen der Arbeitsämter;
 
-b.38 das Bundesverwaltungsgericht für die erstinstanzlichen Verfügungen von
+b.42 das Bundesverwaltungsgericht für die erstinstanzlichen Verfügungen von
 Bundesbehörden;
-34
-35
-36
-37
+c.43
 
-38
+das Bundesgericht nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni
+200544;
 
-Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2744; BBl 2000 255).
-Fassung gemäss Anhang Ziff. 14 des Bundesstatistikgesetzes vom 9. Okt. 1992, in Kraft
-seit 1. Aug. 1993 (AS 1993 2080; BBl 1992 I 373).
-Fassung gemäss Anhang Ziff. 14 des Bundesstatistikgesetzes vom 9. Okt. 1992, in Kraft
-seit 1. Aug. 1993 (AS 1993 2080; BBl 1992 I 373).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
-wurde im ganzen Text vorgenommen.
-Fassung gemäss Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-
-17
-
-823.11
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
-c.39 das Bundesgericht nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni
-200540;
 d.
 
-…41
+…45
 
 3 Das Verfahren vor den kantonalen Behörden richtet sich nach dem kantonalen Ver-
 
 fahrensrecht, soweit das Bundesrecht nichts anderes bestimmt. Für das Verfahren
-vor den Bundesbehörden gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.42
+vor den Bundesbehörden gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.46
 
 8. Kapitel: Strafbestimmungen
 Art. 39
 1 Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
+
+42
+43
+44
+45
+46
+47
+
+18
 
 a.
 
@@ -1276,17 +1294,30 @@ b.
 als Vermittler oder Verleiher Ausländer entgegen den ausländerrechtlichen
 Vorschriften vermittelt oder als Arbeitnehmer anstellt. Vorbehalten bleibt
 eine zusätzliche Bestrafung nach Artikel 23 des Bundesgesetzes vom
-26. März 193143 über Aufenthalt und Niederlassung der Ausländer.
+26. März 193147 über Aufenthalt und Niederlassung der Ausländer.
+
+Fassung gemäss Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Fassung gemäss Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+SR 173.110
+Aufgehoben durch Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Fassung des Satzes gemäss Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
+Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2,
+2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2,
+2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931
+Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
+Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005
+über die Ausländerinnen und Ausländer (SR 142.20).
+
+Arbeitsvermittlungsgesetz
+
+823.11
 
 2 Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich:
-
-39
-40
-41
-42
-43
-
-18
 
 a.
 
@@ -1314,24 +1345,6 @@ irreführende Auswanderungspropaganda für Erwerbstätige betreibt (Art. 30);
 f.
 
 seine Schweigepflicht verletzt (Art. 7, 18 und 34).
-Fassung gemäss Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-SR 173.110
-Aufgehoben durch Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-Fassung des Satzes gemäss Anhang Ziff. 101 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
-Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2,
-2002 685 Ziff. I 1 701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2,
-2004 1633 Ziff. I 1 4655 Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931
-Art. 18 Ziff. 1 2197 Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359
-Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005
-über die Ausländerinnen und Ausländer (SR 142.20).
-
-Arbeitsvermittlungsgesetz
-
-823.11
 
 3 Mit Busse bis zu 20 000 Franken wird bestraft, wer fahrlässig eine strafbare Hand-
 
@@ -1339,10 +1352,10 @@ lung nach Absatz 1 oder Absatz 2 Buchstaben b–f begeht. In leichten Fällen ka
 von einer Bestrafung Umgang genommen werden.
 4 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer durch
 
-unrichtige oder irreführende Angaben oder durch Verschweigen wesentlicher Tatsachen eine Bewilligung erwirkt.44
+unrichtige oder irreführende Angaben oder durch Verschweigen wesentlicher Tatsachen eine Bewilligung erwirkt.48
 5 Auf Widerhandlungen in Geschäftsbetrieben sind die Artikel 6 und 7 des Bundes-
 
-gesetzes vom 22. März 197445 über das Verwaltungsstrafrecht anwendbar.
+gesetzes vom 22. März 197449 über das Verwaltungsstrafrecht anwendbar.
 6 Die Strafverfolgung ist Sache der Kantone.
 
 9. Kapitel: Schlussbestimmungen
@@ -1360,47 +1373,37 @@ Ausführungsbestimmungen
 nen die Ausführungsbestimmungen.
 2 Die Kantone erlassen die Ausführungsbestimmungen für ihren Bereich.
 
-Art. 42
-
-Änderung und Aufhebung bisherigen Rechts
-
-1 …46
-2 Es werden aufgehoben:
-
-a.
-
-das Bundesgesetz vom 22. Juni 195147 über die Arbeitsvermittlung;
-
-b.
-
-das Bundesgesetz vom 22. März 188848 betreffend den Geschäftsbetrieb von
-Auswanderungsagenturen.
-
-Art. 4349
-
-44
-45
-46
-47
 48
 49
 
 Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 SR 313.0
-Aufgehoben durch Ziff. II 36 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[AS 1951 1211]
-[BS 10 232]
-Aufgehoben durch Ziff. II 36 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
 19
 
 823.11
-Art. 44
 
 Arbeitsmarkt und Arbeitsbeschaffung
+
+Art. 42
+
+Änderung und Aufhebung bisherigen Rechts
+
+1 …50
+2 Es werden aufgehoben:
+
+a.
+
+das Bundesgesetz vom 22. Juni 195151 über die Arbeitsvermittlung;
+
+b.
+
+das Bundesgesetz vom 22. März 188852 betreffend den Geschäftsbetrieb von
+Auswanderungsagenturen.
+
+Art. 4353
+Art. 44
 
 Referendum und Inkrafttreten
 
@@ -1408,13 +1411,23 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens:
-Art. 42 Absatz 1: 1. Januar 199250
-Alle übrigen Bestimmungen: 1. Juli 199151
+Art. 42 Absatz 1: 1. Januar 199254
+Alle übrigen Bestimmungen: 1. Juli 199155
 
 50
 51
+52
+53
+54
+55
 
 20
 
+Aufgehoben durch Ziff. II 36 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[AS 1951 1211]
+[BS 10 232]
+Aufgehoben durch Ziff. II 36 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 V vom 30. Okt. 1991 (AS 1991 2373)
 BRB vom 16. Jan. 1991
