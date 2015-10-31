@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2013-05-13"
-source: "https://www.lexfind.ch/tolv/95905/fr"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/95912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 -1-
 
 Règlement
-du Grand Conseil
+du Grand Conseil (RGC)
 du 13 septembre 2001
 Le Grand Conseil du canton du Valais
 vu les initiatives parlementaires qui ont vu l'aboutissement de la modification
@@ -48,33 +48,23 @@ Droits des députés
 
 a) Droits
 Art. 3 3
-Abrogé
-
-Levée de l'immunité
-
-Art. 4
-Déclaration personnelle
-1
-Par une déclaration personnelle, le député peut répliquer lorsqu'il est attaqué
-personnellement. Son temps de parole est limité à trois minutes et la
-discussion n'est pas ouverte à l'assemblée.
-2
-Le même droit appartient aux groupes et aux membres du Conseil d'Etat.
-
-171.100
--2Art. 5
+Abrogé.
+Art. 4 7
+Abrogé.
+Art. 5
 Documentation de base
 La documentation de base renferme au moins un exemplaire de la
 Constitution cantonale, de la loi du 28 mars 1996 sur l'organisation des
 Conseils et les rapports entre les pouvoirs, du règlement du Grand Conseil, de
 la loi sur les élections et les votations et de la loi sur la gestion et le contrôle
-administratifs et financiers du canton.
-Art. 6
+
+171.100
+-2administratifs et financiers du canton.
+Art. 6 7
 Renseignements
 Les députés peuvent obtenir du Conseil d'Etat des renseignements oraux ou
 écrits sur des simples questions de fait ou de droit dans la mesure où ceux-ci
-se révèlent nécessaires à l'examen de propositions ou d'interventions
-parlementaires.
+se révèlent nécessaires à l'exercice de leur mandat parlementaire.
 
 b) Indemnités
 Art. 7 1
@@ -83,7 +73,8 @@ Indemnités
 
 1
 
-Les députés au Grand Conseil reçoivent les indemnités suivantes:
+Les députés au Grand Conseil reçoivent les indemnités suivantes, dont les
+montants sont fixés dans l’annexe 1 au présent règlement:7
 a) une indemnité de présence;
 b) une indemnité de déplacement;
 c) une indemnité supplémentaire pour des fonctions, des tâches particulières
@@ -116,69 +107,88 @@ Section 2:
 Art. 11
 1
 
-1
+1,7
 
 Obligations des députés
-Obligation d'assister
+Présence et disponibilité
 
-Les députés ont l'obligation d'annoncer à la présidence les absences d'une
-durée supérieure à trois mois.
-
-171.100
--3Le contrôle des présences se fait par voie électronique au moyen d'une carte
+Le contrôle des présences se fait par voie électronique au moyen d'une carte
 à puce. Cette dernière fait également office de carte de vote. Une heure après
 l'ouverture de la séance, la liste des présences est imprimée et affichée. Les
 députés n'y figurant pas peuvent demander la rectification de ladite liste.
-3
+2
 Si le contrôle des présences se fait de manière traditionnelle, chaque député
 doit signer la liste des présences. Une heure après l'ouverture de la séance,
 cette liste est retirée.
-4
-Sans excuse justifiée et approuvée par la présidence, le député ne figurant
-pas sur la liste des présences n'a pas droit à son indemnité.
-2
 
+171.100
+-3Sans excuse justifiée et approuvée par la présidence, le député ne figurant
+pas sur la liste des présences n'a pas droit à son indemnité.
+4
+Les députés ont l'obligation d'annoncer à la présidence les absences d'une
+durée supérieure à trois mois.
+3
+
+Art. 11bis 7
+
+Quorum
+
+1
+
+Le Grand Conseil ne peut délibérer que si la majorité absolue de ses
+membres sont présents (art. 47 al. 1 Cst. cant.).
+2
+Le président procède au contrôle du quorum lorsque sa vérification est
+demandée.
+3
+Les députés qui ne se trouvent pas dans l'enceinte du bâtiment sont, sauf
+excuse légitime, privés de leurs indemnités. Le bureau tranche les
+contestations.
 Art. 12
 Tenue
 Les députés assistent aux séances dans une tenue correcte.
-Art. 13
-Liens d'intérêt
+Art. 13 7
+
+Registre des liens d'intérêt
+
 1
+
 Le registre des liens d'intérêt du député comprend:
-a) son activité professionnelle et la personne de son employeur;
-b) ses activités au sein des organes de direction ou de surveillance de
+a) son activité professionnelle et son employeur;
+b) son appartenance aux organes de direction ou de surveillance de
 corporations, entreprises, établissements ou fondations de droit privé ou de
 droit public;
 c) les fonctions qu'il occupe au sein de commissions ou d'autres organes de la
 Confédération, du canton et des communes.
 2
 Les modifications éventuelles sont annoncées dès qu'elles se produisent.
-Art. 14 1
-
-Registre des liens d'intérêt
-
-1
-
-La présidence veille au respect de l'obligation de signaler les liens d'intérêts.
+3
+La présidence veille au respect de l'obligation de signaler les liens d'intérêt.
 Elle statue sur les cas litigieux et peut sommer un député d'inscrire ses liens au
 registre.
-2
+4
 Le service parlementaire dresse le registre des indications fournies par les
 députés conformément aux instructions du bureau. Ce registre est publié sur le
 site officiel du canton du Valais.
+Art. 14 1,7
+Abrogé.
 
 Section 3:
-Art. 15
-Abrogé
 
 Statut des suppléants
 
 1
 
+Art. 15
+Abrogé.
+
 Chapitre 2: Organisation du Grand Conseil
 Section 1:
 
 Organes de direction
+
+171.100
+-4-
 
 a) Présidence
 Art. 16
@@ -188,13 +198,10 @@ Le président, élu pour une année, n'est pas rééligible l'année suivante, s
 s'il n'a reçu son mandat qu'en cours de période.
 2
 Les premier et deuxième vice-présidents sont élus pour une année.
-
-171.100
--4En cas d'empêchement du président, sa fonction est exercée par le premier
+3
+En cas d'empêchement du président, sa fonction est exercée par le premier
 vice-président, à défaut par le deuxième. Si les trois membres de la présidence
 sont empêchés, la direction des débats est exercée par le doyen de fonction.
-3
-
 Art. 17
 Compétences
 1
@@ -213,7 +220,10 @@ transmet pour traitement;
 h) il représente le Grand Conseil;
 i) il signe tous les engagements des organes de direction du Grand Conseil.
 2
-La présidence a les attributions suivantes:
+En cas de nécessité, le président peut déléguer la préparation d'une affaire à
+un autre organe du Grand Conseil.7
+3
+La présidence a les attributions suivantes:7
 a) elle veille à l'observation de la loi et du règlement;
 b) elle est responsable des affaires administratives;
 c) elle dirige le service parlementaire;
@@ -226,9 +236,6 @@ g) en cas de nécessité, elle peut déléguer la préparation d'une affaire à 
 autre organe du Grand Conseil ou à une commission;
 h) elle peut déléguer ses compétences, conformément au règlement en la
 matière, au service parlementaire.
-3
-En cas de nécessité, le président peut déléguer la préparation d'une affaire à
-un autre organe du Grand Conseil.
 
 b) Bureau
 Art. 18
@@ -239,20 +246,21 @@ forment le bureau.
 2
 En cas d'empêchement, les présidents des groupes politiques sont en principe
 remplacés par leur vice-président.
-3
-Le président invite le président du Conseil d'Etat ainsi que le chancelier
+
+171.100
+-5Le président invite le président du Conseil d'Etat ainsi que le chancelier
 d'Etat à assister aux séances pour l'organisation des sessions et pour les
 affaires qui touchent aux deux pouvoirs avec voix consultative.
 4
-Au besoin, le président du Tribunal cantonal et les présidents de commission
-peuvent être invités à participer aux séances avec voix consultative.
+Au besoin, le président du Tribunal cantonal, le procureur général et les
+présidents de commission peuvent être invités à participer aux séances avec
+voix consultative.7
 5
 Le procès-verbal de la séance est adressé à la présidence du Conseil d'Etat.
-
-171.100
--5Le procès-verbal peut également être consulté par chaque député au service
-parlementaire.
 6
+Le procès-verbal peut également être consulté par chaque député au service
+parlementaire.
+3
 
 Art. 19
 Organisation
@@ -265,7 +273,7 @@ de groupe.
 3
 Le bureau arrête la procédure de ses délibérations. En cas d'égalité de voix, le
 président a voix prépondérante.
-Art. 20 1 Compétences
+Art. 20 1,7 Compétences
 Le bureau a notamment les compétences suivantes:
 a) il arrête la liste des objets à traiter et le programme des délibérations, fixe
 la date et la durée des séances, le Conseil d'Etat entendu;
@@ -273,8 +281,8 @@ b) il nomme, sous réserve des compétences expressément réservées au Grand
 Conseil, les commissions, leurs présidents et vice-présidents et leur confie
 les tâches à traiter;
 c) il propose la nomination du chef du service parlementaire;
-d) il coordonne les rapports entre le Grand Conseil, le Conseil d'Etat et le
-Tribunal cantonal;
+d) il coordonne les rapports entre le Grand Conseil, le Conseil d'Etat, le
+Tribunal cantonal et le ministère public;
 e) il prépare les élections et nominations sous réserve de l'article 43 alinéa 1;
 f) il traite toute autre question que lui confie le Grand Conseil ou qui ne
 relève pas expressément de la compétence d'un autre organe.
@@ -295,22 +303,22 @@ Clé de répartition
 1
 Le bureau établit la clé de répartition des sièges de commissions entre les
 groupes politiques.
-2
-Toute modification de la composition ou de l'existence d'un groupe entraîne
+
+171.100
+-6Toute modification de la composition ou de l'existence d'un groupe entraîne
 un changement de la clé de répartition et les nominations qui en découlent à la
 session suivante.
+2
+
 Art. 23
 Obligation d'assister
 1
 Les membres d'une commission sont tenus d'assister aux séances. Ils ne
 peuvent se faire représenter. Le nom des absents sera mentionné au rapport.
-
-171.100
--6Si un député démissionne ou est empêché de façon durable de participer aux
+2
+Si un député démissionne ou est empêché de façon durable de participer aux
 travaux de la commission, le Grand Conseil, cas échéant le bureau, procède à
 son remplacement, sur la proposition du groupe concerné.
-2
-
 Art. 24
 Remplacement
 1
@@ -323,18 +331,19 @@ veillera à toujours se faire remplacer par le même député ou député-suppl�
 Le membre remplacé informe le président de la commission. Il remet le
 dossier à son remplaçant.
 4
-Des membres ayant participé à la première commission ne peuvent pas siéger
-dans la deuxième commission concernant la même affaire.
+Tout député ayant participé, même à une seule reprise, aux travaux de la
+première commission, ne peut participer à une autre commission chargée
+d'examiner le même objet.7
 Art. 25 1
 
 Incompatibilités
 
 1
 
-Les membres des commissions thématiques ne peuvent siéger dans les
-commissions spéciales traitant de la même affaire. Il en va de même des
-députés qui ont été intégrés au processus qui a conduit à l'élaboration d'un acte
-législatif.
+Les membres des commissions thématiques et des commissions de haute
+surveillance ne peuvent siéger dans les commissions traitant de la même
+affaire. Il en va de même des députés qui ont été intégrés au processus qui a
+conduit à l'élaboration d'un acte législatif.7
 2
 Un député ne peut faire partie de deux commissions de haute surveillance.
 3
@@ -345,8 +354,8 @@ b) Organisation
 Art. 26
 Présidence
 1
-Le président est responsable du traitement diligent et soigné des affaires
-confiées à l'examen de la commission.
+Le président est responsable du traitement diligent et complet des affaires
+confiées à l'examen de la commission.7
 2
 En cas d'absence du président et du vice-président, la commission désigne un
 président de séance.
@@ -360,25 +369,28 @@ préalable de la présidence et selon ses directives.
 Tous les engagements des dépenses sont signés par le président de la
 commission. Celui-ci peut déléguer cette compétence, conformément au
 règlement en la matière, au service parlementaire.
-Art. 28 1
+
+171.100
+-7Art. 28
+
 1
 
 Rapporteur
 
+1
+
 La commission désigne elle-même son rapporteur.
+2
 La commission peut décider que le président remplit également la fonction
 de rapporteur.
 3
 Les commissions de haute surveillance peuvent nommer deux rapporteurs de
 langue maternelle différente.
-2
-
-171.100
--7Art. 29
+Art. 29
 Convocation
 1
-Les membres des commissions sont convoqués, sur ordre de leur président,
-par le service parlementaire.
+Les membres des commissions sont, en règle générale, convoqués 20 jours
+avant la séance, sur ordre de leur président, par le service parlementaire.7
 2
 Un tiers des membres de la commission, mais au minimum trois membres,
 peuvent demander au président la convocation d'une séance.
@@ -391,6 +403,10 @@ des sous-commissions.
 2
 Pour le surplus, les commissions de haute surveillance peuvent adopter leur
 propre règlement qu'elles soumettent à l'approbation du bureau.
+3
+Les commissions ne fixent pas de séances ordinaires durant les sessions.
+Elles peuvent toutefois se réunir pour examiner les amendements déposés si
+l'objet doit être traité au cours de cette même session.7
 Art. 31
 Propositions des députés
 Chaque député est autorisé à adresser des suggestions et propositions à la
@@ -414,10 +430,13 @@ Sur la proposition de son président, une commission peut prendre une
 décision par voie de circulation lorsqu'une séance ne peut plus être aménagée
 à temps et que seuls des points d'ordre secondaire sont à éclaircir.
 2
-La proposition du président doit être transmise, par écrit, à tous les membres.
-Elle est considérée comme adoptée si, dans un délai raisonnable, aucun
-membre n'a manifesté son opposition.
-Art. 34
+Les propositions du président doivent être communiquées soit oralement en
+cours de séance, soit ultérieurement par écrit à tous les membres. Elles sont
+considérées comme adoptées si, dans un délai raisonnable, aucun membre n'a
+manifesté son opposition.7
+
+171.100
+-8Art. 34
 Procès-verbal
 1
 La commission peut établir un procès-verbal de ses travaux. Celui-ci
@@ -432,12 +451,9 @@ personne ou décider que le rapport tient lieu de procès-verbal.
 Des procédés d'enregistrement peuvent, avec l'accord des participants, être
 utilisés pour l'établissement du procès-verbal. Les supports d'enregistrement
 sont ensuite effacés.
-
-171.100
--8La commission peut solliciter du service parlementaire tout autre soutien
-logistique nécessaire.
 4
-
+La commission peut solliciter du service parlementaire tout autre soutien
+logistique nécessaire.
 Art. 35
 Remise du procès-verbal
 1
@@ -478,37 +494,40 @@ Contenu de l'information
 L'information sur les décisions de la commission peut aussi englober le
 résultat des votes, les principales propositions faites et les avis les plus
 importants émis au cours des délibérations.
-2
-L'information ne doit pas être donnée sur des faits ou des déclarations qui,
+
+171.100
+-9L'information ne doit pas être donnée sur des faits ou des déclarations qui,
 par leur nature, doivent rester confidentiels. Dans tous les cas, le secret de
 fonction doit être préservé.
+2
 
 d) Rapports et propositions
 Art. 38 1
-1
 
 Rapport de la commission
+
+1
 
 La commission présente au Grand Conseil, par écrit, le rapport sur ses
 délibérations, sur ses propositions et celles de la minorité, sur le résultat des
 votes intervenus ainsi que sur les incidences financières pour le canton et les
 communes.
-
-171.100
--9Les rapports des commissions sont distribués au Grand Conseil. Ils doivent
+2
+Les rapports des commissions sont distribués au Grand Conseil. Ils doivent
 être déposés au service parlementaire 40 jours avant la session à l'exception
 notamment des rapports concernant les naturalisations, les recours en grâce, la
 planification pluriannuelle intégrée, le budget et les comptes.
 3
-Dans les cas exceptionnels, un rapport est lu au Grand Conseil s'il n'a pas été
-distribué dans les deux langues aux députés.
+Le budget et la planification intégrée pluriannuelle sont produits pour la
+même session.7
 4
-La commission présente un rapport intermédiaire:
+Dans les cas exceptionnels, un rapport est lu au Grand Conseil s'il n'a pas été
+distribué dans les deux langues aux députés.7
+5
+La commission présente un rapport intermédiaire:7
 a) lorsqu'elle le décide spécialement ou à la demande du bureau ou du
 Conseil d'Etat;
 b) lorsqu'elle propose d'ajourner l'examen de l'objet.
-2
-
 Art. 39
 Rapport de minorité
 1
@@ -538,14 +557,19 @@ Organisation
 Les président et vice-président des commissions de haute surveillance sont
 nommés par le Grand Conseil pour deux ans. Ils ne sont pas immédiatement
 rééligibles.
+
+171.100
+- 10 Un membre d'une commission de haute surveillance ne peut demeurer en
+charge dans la même commission pendant plus de six ans consécutifs. Il est
+rééligible à condition de ne pas avoir atteint la limite des six ans au moment
+de la réélection. Il en est de même après une interruption de quatre ans.7
 2
-Un membre d'une commission de haute surveillance ne peut demeurer en
-charge pendant plus de six ans consécutifs. Il est rééligible après une
-interruption de deux ans.
+
 Art. 43 1
-1
 
 Commission de justice
+
+1
 
 La commission de justice, composée de 13 membres, contrôle, dans le cadre
 de la haute surveillance, la gestion des autorités judiciaires et du Ministère
@@ -556,9 +580,7 @@ La commission de justice examine et préavise en outre:
 a) les rapports des autorités judiciaires et du Ministère public;
 b) les recours en grâce et les demandes de naturalisation conformément aux
 législations y relatives;
-
-171.100
-- 10 c) les demandes de levée de l'immunité, les cas d'incompatibilité,
+c) les demandes de levée de l'immunité, les cas d'incompatibilité,
 d'inéligibilité, de récusation ou d'action en responsabilité relevant du
 Grand Conseil;
 d) les affaires qui, de manière générale, touchent les droits politiques
@@ -579,10 +601,9 @@ droits des détenus et internés placés dans les établissements pénitentiaire
 cantonaux ou jugés en Valais et placés dans les établissements pénitentiaires
 d'autres cantons.
 Art. 44 1
+1
 
 Commission de gestion
-
-1
 
 La commission de gestion, composée de 13 membres, surveille, dans le cadre
 de l'exercice de la haute surveillance:
@@ -599,16 +620,19 @@ spéciaux qui ne sont pas soumis à l'examen d'une autre commission;
 b) l'efficacité de l'administration cantonale et des mesures prises par cette
 dernière en se référant aux objectifs fixés par le Conseil d'Etat et par le
 Grand Conseil;
-c) la suite donnée aux interventions parlementaires, en collaboration avec le
+
+171.100
+- 11 c) la suite donnée aux interventions parlementaires, en collaboration avec le
 service parlementaire.
 3
 D'autres tâches peuvent être confiées à la commission de gestion, en
 particulier quant à la mise en oeuvre et au respect de la planification intégrée
 pluriannuelle ou d'autres rapports spéciaux.
 Art. 45 1
-1
 
 Commission des finances
+
+1
 
 La commission des finances, composée de 13 membres, contrôle, dans le
 cadre de l'exercice de la haute surveillance, l'ensemble des finances de l'Etat.
@@ -617,9 +641,7 @@ Elle examine et préavise, sous réserve des compétences des autres
 commissions, en particulier:
 a) le projet de budget;
 b) le compte de l'Etat, les emprunts et les crédits supplémentaires;
-
-171.100
-- 11 c) la planification intégrée pluriannuelle;
+c) la planification intégrée pluriannuelle;
 d) les initiatives populaires, sous l'aspect des mesures compensatoires (art. 33
 al. 4 Cst. cant).
 3
@@ -645,35 +667,33 @@ Les commissions thématiques sont composées de 7 à 13 membres. Elles sont
 nommées en principe au début de la législature.
 2
 Les président et vice-président d'une commission thématique sont nommés
-par le bureau pour deux ans; ils ne peuvent être renommés qu'après une
-interruption de deux ans.
+par le bureau pour deux ans. Ils ne peuvent être renommés qu'après une
+interruption de quatre ans.7
 3
 Les membres d'une commission thématique ne peuvent demeurer en charge
-pendant plus de six ans consécutifs. Ils peuvent être renommés après une
-interruption de deux ans.
+pendant plus de six ans consécutifs. Ils sont rééligibles à condition de ne pas
+avoir atteint la limite des six ans au moment de la réélection. Ils peuvent être
+renommés après une interruption de quatre ans.7
 4
 Les commissions ont les tâches suivantes:
 a) examen des objets relevant de leur domaine et qui leur ont été confiés par
 le bureau;
 b) suivi régulier de leur domaine et élaboration de suggestions à l'intention du
 Grand Conseil.
-5
-Les commissions thématiques ne peuvent déposer des rapports que pour des
+
+171.100
+- 12 Les commissions thématiques ne peuvent déposer des rapports que pour des
 objets qui leur ont été attribués par le bureau du Grand Conseil; elles
 interviennent pour le surplus dans les formes de l'article 104 alinéa 1 de la loi.
+5
 
 4. Commissions spéciales
 Art. 47
 Les commissions spéciales, désignées conformément à l'article 27 alinéa 2 de
 la loi, traitent des lectures supplémentaires ou de tout autre objet non attribué.
 
-171.100
-- 12 -
-
 Section 3:
-Art. 48
-
-1
+Art. 48 1
 
 Groupes politiques
 Constitution
@@ -715,7 +735,6 @@ règlement.
 
 Section 4:
 Art. 50
-
 1
 
 1
@@ -728,20 +747,19 @@ organes du Grand Conseil, les commissions et les députés dans l'exécution de
 leur travail parlementaire.
 2
 Il en assume les travaux d'ordre administratif.
-3
-Il leur apporte un appui scientifique.
+
+171.100
+- 13 Il leur apporte un appui scientifique.
 4
 Il gère la documentation et leur fournit l'appui nécessaire en matière
 d'information et de communication. Il est notamment responsable de
 l'enregistrement littéral des délibérations, de leur traduction simultanée et de
 leur publication.
+3
+
 Art. 51 1
 Abrogé
-
-171.100
-- 13 Art. 52
-
-1
+Art. 52 1
 
 Contrôle de la rédaction
 
@@ -780,9 +798,7 @@ Le service parlementaire est tenu de reproduire exactement les propos émis
 dans les discours; il ne doit ni les modifier ni les interpréter, même sur
 demande des intéressés.
 3
-Avant la publication définitive, une version provisoire est mise à disposition
-des intervenants pendant un délai de dix jours. En cas de contestation, la
-présidence tranche définitivement.
+Abrogé.7
 Art. 55 1
 1
 
@@ -796,28 +812,22 @@ Les membres des commissions intéressées et le Conseil d'Etat peuvent
 demander une copie des textes, avant leur publication, lorsque cette
 consultation s'avère indispensable pour la préparation d'une session agendée
 avant la publication. La présidence peut accorder une telle autorisation à
-d'autres personnes.
+
+171.100
+- 14 d'autres personnes.
 3
 Sont en outre publiés le budget, le compte de l'Etat, les rapports des organes
 du Grand Conseil ainsi que, dans les deux langues, les projets d'actes
 législatifs et de décisions, les messages et les rapports du Conseil d'Etat.
 Art. 56 1
 Abrogé
-
-171.100
-- 14 Art. 57
-
+Art. 57 1,7 Diffusion
 1
 
-Diffusion
-
-1
-
-Le bulletin imprimé des séances du Grand Conseil est distribué aux membres
-du bureau du Grand Conseil, à la Chancellerie d'Etat, au Tribunal cantonal et
-aux Archives cantonales.
+Le bulletin imprimé des séances du Grand Conseil est distribué à la
+Chancellerie d'Etat, au Tribunal cantonal et aux Archives cantonales.
 2
-Les tiers peuvent également souscrire un abonnement.
+Abrogé.
 Art. 58
 Archives
 1
@@ -826,32 +836,26 @@ parlementaire puis aux archives cantonales.
 2
 La présidence décide de l'accessibilité des archives, sous réserve de l'article
 133ter de la loi.
-Art. 59 1
-
-Centre de documentation
-
+Art. 59 1,7 Centre de documentation
 1
 
 Le centre de documentation du Grand Conseil, ouvert également aux députés
 en dehors des sessions, doit posséder notamment:
-a) le recueil systématique des lois cantonales et fédérales;
-b) la collection complète du mémorial et les procès-verbaux du Grand
-Conseil et des commissions;
-c) le Bulletin officiel et les feuilles fédérales;
-d) le registre contenant l'état nominatif des députés et suppléants, des
-assermentations, des liens d'intérêts, des commissions, de tous les
-magistrats et fonctionnaires, avec mention de la date de l'élection et de la
-durée des fonctions;
+a) abrogée;
+b) la collection complète des bulletins des séances ainsi que les
+procès-verbaux du Grand Conseil et des commissions;
+c) le Bulletin officiel;
+d) le registre contenant l'état nominatif des députés, des assermentations, des
+liens d'intérêt, et le registre des commissions;
 e) le registre numéroté et daté des initiatives parlementaires, motions,
-interpellations, postulats, résolutions et questions écrites, avec mention de
-la date de leur dépôt et de la suite qui leur a été donnée; celui-ci figure
-aussi sur le site officiel du canton du Valais;
+postulats, interpellations, résolutions et questions écrites, avec mention de
+la date du dépôt, du développement, du traitement, du service compétent
+ainsi que de la suite qui leur a été donnée; celui-ci figure aussi sur le site
+officiel du canton du Valais;
 f) le registre des actes législatifs;
-g) le registre des recours en grâce, des demandes de naturalisation et des
-pétitions;
-h) le registre des initiatives populaires déposées, avec mention de la suite qui
-leur a été donnée;
-i) abrogé.
+g) abrogée;
+h) abrogée;
+i) abrogée.
 2
 La diffusion électronique des documents est privilégiée.
 Art. 60
@@ -863,14 +867,14 @@ particulières.
 2
 Le Conseil d'Etat en est informé et reçoit une copie des avis formulés par
 écrit.
-Art. 61
+
+171.100
+- 15 Art. 61
 Chancellerie
 La Chancellerie d'Etat collabore également avec les organes du Grand
 Conseil, notamment pour la consultation des archives de l'Etat, des statistiques
 ou autres documentations.
-
-171.100
-- 15 Art. 62
+Art. 62
 Inspection des finances
 La collaboration avec l'Inspection cantonale des finances est fixée par la
 législation spéciale.
@@ -880,10 +884,7 @@ Section 1:
 
 Sessions
 
-1
-
-Art. 63
-Office divin
+Art. 63 1 Office divin
 Au début de la session constitutive, ainsi qu'à la session de mai, le Grand
 Conseil se rend en corps et en principe à la cathédrale où un service divin est
 célébré pour appeler les bénédictions de Dieu sur ses travaux et sur la Patrie.
@@ -920,14 +921,14 @@ c) validation des élections des députés;
 d) assermentation par appel nominal des députés et des députés-suppléants;
 e) validation et assermentation du Conseil d'Etat;
 f) élections et nominations.
-Art. 66
+
+171.100
+- 16 Art. 66
 Assermentation
 1
 La formule du serment, lue dans les deux langues par un membre de la
 présidence ou du bureau provisoire, est la suivante:
-
-171.100
-- 16 «En présence du Dieu tout-puissant, je jure d'observer et de maintenir
+«En présence du Dieu tout-puissant, je jure d'observer et de maintenir
 fidèlement la Constitution du canton du Valais, de défendre et de respecter les
 droits, la liberté et l'indépendance du peuple et des citoyens, d'éviter et
 d'empêcher de tout mon pouvoir tout ce qui porterait atteinte à la religion de
@@ -981,16 +982,13 @@ Sessions extraordinaires
 
 Le bureau, d'entente avec le Conseil d'Etat, arrête la date et la durée des
 sessions extraordinaires.
-2
-Abrogé
 
 171.100
-- 17 Art. 71
+- 17 2
 
-1
+Abrogé
 
-Durée des séances
-
+Art. 71 1,7 Durée des sessions
 1
 
 En règle générale, le Grand Conseil siège le mardi matin, le mercredi matin,
@@ -1031,7 +1029,7 @@ projets d'actes législatifs, rapports de commission, etc.) dès leur réception
 le site officiel du canton du Valais.
 2
 Au plus tard 20 jours avant le début de la session, tous les documents sont
-envoyés aux députés par voie postale.
+envoyés aux députés par voie électronique.7
 3
 Les documents qui, par leur nature, ne peuvent être envoyés doivent être mis
 à la disposition des députés au service parlementaire.
@@ -1046,32 +1044,70 @@ affiché et publié sur le site officiel du canton du Valais.
 2
 L'assemblée ne traite à chaque séance que les objets figurant à son ordre du
 jour. Il ne peut être dérogé à cette règle que par une décision expresse du
-Grand Conseil ou pour recevoir une communication de la présidence ou du
-Conseil d'Etat.
+Grand Conseil au sens de l'article 64 alinéa 2 LOCRP ou pour recevoir une
+communication de la présidence ou du Conseil d'Etat.7
 
 Section 2:
 
 Séances
 
 a) Principes généraux
-Art. 75
-Public
-1
-Une tribune est réservée au public. Toute manifestation y est interdite. Après
-un rappel à l'ordre, le président fait expulser, au besoin par la force publique,
-ceux qui s'obstinent à perturber les délibérations. La séance est alors
+Art. 75 7
+
+Publicité des débats
 
 171.100
-- 18 suspendue jusqu'à l'exécution de cet ordre.
+- 18 Sous réserve de huis clos, les séances du Grand Conseil sont publiques. En
+outre, les débats sont enregistrés, filmés et retransmis en direct selon les
+modalités arrêtées par le bureau.
 2
-La distribution de tracts ou autres affiches publicitaires de même que la
-récolte de signatures est interdite dans le bâtiment du Grand Conseil, sauf
-autorisation préalable du président.
-Art. 76 1
+Les délibérations sont retranscrites intégralement dans le bulletin des séances
+du Grand Conseil et publiées sur le site officiel du Parlement. Le résultat des
+votes peut, toutefois, être consigné et ouvert au public selon les directives
+arrêtées par le bureau.
+1
 
-Médias
+Art. 76 1,7 Huis clos
+1
+
+Le huis clos peut être demandé par le bureau, par le Conseil d'Etat ou par dix
+députés lorsque la protection d'intérêts importants de l'Etat ou des motifs
+inhérents à la protection de la personnalité le justifient.
+2
+Les séances ont lieu d'office à huis clos lorsque le Grand Conseil délibère sur
+le prononcé du huis clos, sur les recours en grâce, les demandes de
+naturalisation en cas de demande de refus, les demandes de levée de
+l'immunité ou d'autorisation de poursuivre un membre du Conseil d'Etat.
+3
+Si le huis clos demandé doit faire l'objet d'une délibération ou s'il est décidé
+sans celle-ci, toute personne qui n'occupe pas une fonction officielle dans la
+salle doit se retirer. L'enregistrement et la retransmission des débats par les
+médias sont interrompus.
+4
+Exceptionnellement, le Grand Conseil peut autoriser un magistrat ou un
+fonctionnaire, que la délibération intéresse en raison de ses fonctions, à y
+assister.
+Art. 77 7
+
+Public
 
 1
+
+Sous réserve de huis clos, les séances du Grand Conseil sont ouvertes au
+public.
+2
+Une tribune lui est réservée à cet effet. Toute manifestation y est interdite.
+Après un rappel à l'ordre, le président fait expulser, au besoin par la force,
+ceux qui s'obstinent à perturber les délibérations. La séance est alors
+suspendue jusqu'à l'exécution de cet ordre.
+3
+La distribution de tracts ou autres affiches publicitaires, de même que la
+récolte de signatures sont interdites dans le bâtiment du Grand Conseil, sauf
+autorisation préalable du président.
+Art. 78 1,4,7
+1
+
+Médias
 
 Dans la mesure du possible, les médias et les journalistes accrédités
 disposent de places réservées. Ils reçoivent les mêmes documents que les
@@ -1081,43 +1117,8 @@ L'enregistrement ou la retransmission totale des débats, par la radio ou par la
 télévision, requiert l'autorisation préalable du bureau.
 3
 La présence des représentants des médias dans la salle ne doit pas perturber
-les débats. En cas de perturbation, le président peut exiger qu'ils quittent la
-salle.
-Art. 77
-Quorum
-1
-Le président procède au contrôle du quorum lorsque sa vérification est
-demandée.
-2
-Les députés qui ne se trouvent pas dans l'enceinte du bâtiment sont, sauf
-excuse légitime, privés de leurs indemnités. Le bureau tranche les
-contestations.
-Art. 78 1,4 Huis clos
-1
-
-Le huis clos peut être demandé par le bureau, par le Conseil d'Etat ou par dix
-députés lorsque la protection d'intérêts importants de l'Etat ou des motifs
-inhérents à la protection de la personnalité le justifient. Les séances ont lieu à
-huis clos lorsque le Grand Conseil délibère sur le prononcé du huis clos, sur
-les recours en grâce, les demandes de levée de l'immunité ou d'autorisation de
-poursuivre un membre du Conseil d'Etat.
-2
-Si le huis clos demandé doit faire l'objet d'une délibération ou s'il est décidé
-sans celle-ci, toute personne qui n'occupe pas une fonction officielle dans la
-salle doit se retirer. L'enregistrement et la retransmission des débats par les
-médias sont interrompus.
-3
-Exceptionnellement, le Grand Conseil peut autoriser un magistrat ou un
-fonctionnaire, que la délibération intéresse en raison de ses fonctions, à y
-assister.
-4
-Le huis clos peut être demandé par le bureau, par le Conseil d'Etat ou par dix
-députés lorsque la protection d'intérêts importants de l'Etat ou des motifs
-inhérents à la protection de la personnalité le justifient. La délibération se
-déroule à huis clos si le Grand Conseil délibère sur la demande de délibération
-à huis-clos, les recours en grâce, les demandes de naturalisation en cas de
-demande de refus, la levée d'immunité ou l'autorisation à assigner en justice
-un membre du Conseil d'Etat.
+les débats. En cas de perturbation, le président peut exiger que ceux-ci quittent
+la salle.
 
 171.100
 - 19 -
@@ -1136,6 +1137,13 @@ de groupes.
 Le président de la commission, son rapporteur et le conseiller d'Etat
 compétent peuvent obtenir la parole en tout temps pour apporter des
 éclaircissements ou des rectifications.
+4
+Lorsqu'il est attaqué personnellement, le député peut répliquer. Son temps de
+parole est limité à trois minutes et la discussion n'est pas ouverte à
+l'assemblée.7
+5
+Le même droit appartient aux groupes politiques et aux membres du Conseil
+d'Etat.7
 Art. 80
 Cas particulier
 1
@@ -1177,14 +1185,14 @@ excéder 20 minutes.
 Pour le surplus, le temps de parole est au plus de:
 a) dix minutes pour les porte-parole des groupes dans les débats d'entrée en
 matière;
-b) abrogé;
+
+171.100
+- 20 b) abrogé;
 c) cinq minutes pour les autres interventions.
 3
 Celui qui reprend la parole sur le même sujet n'a droit qu'à un temps de
 parole réduit de moitié.
-
-171.100
-- 20 Art. 83
+Art. 83
 Débat réduit
 1
 Compte tenu des impératifs du programme de la session et de l'importance
@@ -1211,12 +1219,13 @@ peut retirer la parole au député qui persiste à violer la discipline parlemen
 sous réserve de recours à l'assemblée qui statue sans délibération.
 3
 Dans les cas graves, le président peut provoquer un vote de censure par le
-Grand Conseil, avec ou sans mention au procès-verbal. Avant le vote, seul le
-député visé a le droit d'intervenir pour sa justification.
+Grand Conseil. Avant le vote, seul le député visé a le droit d'intervenir pour sa
+justification.7
 4
 Le député contre lequel un vote de censure a été prononcé est exclu de la
-salle des délibérations pendant deux séances consécutives et privé des
-indemnités de présence et de déplacement pendant ce temps.
+salle des délibérations pour la fin de la session en cours et pour la session
+suivante. Il est privé des indemnités de présence et de déplacement pendant ce
+temps.7
 Art. 85
 Tumulte
 En cas de tumulte, le président annonce qu'il suspendra la séance; si le tumulte
@@ -1240,18 +1249,17 @@ Entrée en matière
 1
 Dans les cas d'exceptions prévus à l'article 38 alinéa 3, les discussions
 d'entrée en matière ne sont précédées de la lecture des rapports de la
-commission que s'ils n'ont pas été distribués au préalable. Les messages du
+
+171.100
+- 21 commission que s'ils n'ont pas été distribués au préalable. Les messages du
 Conseil d'Etat ne sont pas lus à l'assemblée.
 2
 Au lieu de refuser l'entrée en matière, le Grand Conseil peut décider:
 a) d'ajourner la décision d'entrée en matière;
 b) de renvoyer le projet à la commission compétente ou au Conseil d'Etat.
-
-171.100
-- 21 Si aucun député ne demande l'ajournement, le renvoi ou ne s'oppose à
-l'entrée en matière, celle-ci est réputée acceptée.
 3
-
+Si aucun député ne demande l'ajournement, le renvoi ou ne s'oppose à
+l'entrée en matière, celle-ci est réputée acceptée.
 Art. 88
 Forme de la discussion
 1
@@ -1275,24 +1283,23 @@ propositions de la commission, le cas échéant, des propositions de la minorit�
 Le président de la commission, le cas échéant le rapporteur de la minorité,
 ainsi qu'un représentant du Conseil d'Etat défendent les propositions de la
 commission, respectivement de la minorité et du Gouvernement.
-Art. 90
-Amendements des députés
+Art. 90 7
+
+Propositions d'amendement des députés
+
 1
-Les propositions d'amendements des députés doivent, sous réserve de
-décisions contraires du Grand Conseil, être déposées par écrit auprès de la
-présidence avant la fin des débats d'entrée en matière. Un laps de temps
-suffisant doit être ménagé entre ces derniers et les délibérations de détail, pour
-permettre à la commission compétente de se prononcer sur les propositions
-d'amendements.
+
+Les propositions d'amendement des députés doivent, sous réserve de
+décisions contraires du Grand Conseil, être déposées par voie électronique
+avant la fin des débats d'entrée en matière. Un laps de temps suffisant doit être
+aménagé entre ces derniers et les délibérations de détail, pour permettre à la
+commission compétente de se prononcer sur les propositions d'amendement.
 2
-Les propositions d'amendements, complètement rédigées et désignant les
+Les propositions d'amendement, complètement rédigées et désignant les
 numéros d'articles et d'alinéas auxquels elles se rapportent, sont traduites et
-distribuées à tous les députés avant les délibérations article par article.
+communiquées à tous les députés avant les délibérations article par article.
 3
-Les alinéas 1 et 2 ne s'appliquent pas aux propositions provoquées par les
-amendements. Celles-ci peuvent être adressées, par l'intermédiaire du service
-parlementaire, au président de la commission chargée de l'examen du projet.
-La commission peut entendre les auteurs de ces propositions.
+Abrogé.
 Art. 91
 Réexamen des amendements
 Le Conseil d'Etat et le président de la commission peuvent demander qu'un
@@ -1309,14 +1316,13 @@ close. Il accorde ensuite la parole dans l'ordre suivant:
 a) au rapporteur de la minorité;
 b) au rapporteur de la commission;
 c) au président de la commission;
-d) au représentant du Conseil d'Etat.
 
 171.100
-- 22 La parole ne peut alors plus être demandée que pour rectifier matériellement
+- 22 d) au représentant du Conseil d'Etat.
+2
+La parole ne peut alors plus être demandée que pour rectifier matériellement
 les allégations des personnes citées à l'alinéa précédent. Le temps de parole
 pour les députés est alors limité à trois minutes.
-2
-
 Art. 93
 Réouverture de la discussion
 1
@@ -1371,10 +1377,10 @@ des rapports de deux commissions distinctes.
 3
 Pour les décrets, les deux lectures ont lieu au cours de la même session, à des
 jours différents, à la suite du rapport d'une seule commission. Celle-ci se
-détermine également sur l'urgence.
 
 171.100
-- 23 Art. 98
+- 23 détermine également sur l'urgence.
+Art. 98
 Lois d'application
 Les lois d'application soustraites au référendum sont soumises aux mêmes
 règles que les lois ordinaires.
@@ -1401,9 +1407,9 @@ constate des contradictions qui ne sont pas de pure forme ou rédactionnelles.
 Art. 101 1 Lecture unique
 1
 
-La commission en charge de la première lecture ou 15 députés peuvent
-proposer l'adoption d'un acte soumis au référendum facultatif ou d'une loi
-d'application en une seule lecture.
+La commission en charge de la première lecture ou cinq députés peuvent
+proposer l'adoption, en une seule lecture, d'un acte soumis au référendum
+facultatif ou d'une loi d'application.7
 2
 Après le vote qui clôt les premiers débats, le Grand Conseil prend la décision
 de renoncer à la deuxième lecture.
@@ -1414,9 +1420,11 @@ Pour les actes législatifs et les décisions susceptibles de référendum, le
 Conseil d'Etat doit prendre position sur les propositions des commissions
 avant chaque lecture.
 
-e) Votations
-Art. 103 1 Scrutateurs
+e) Votations et élections
+Art. 103 1,7
 1
+
+Scrutateurs
 
 Les scrutateurs, au nombre de quatre, sont nommés par le Grand Conseil au
 début de chaque législature. Ils forment le bureau de vote avec l'un des
@@ -1424,14 +1432,17 @@ vice-présidents.
 2
 Lors des élections et en cas de défaillance du système de vote électronique,
 les scrutateurs contrôlent les présences, décomptent les suffrages lors des
-votes et en font le dépouillement avec l'un des vice-présidents.
-Art. 104 Forme du vote
+votes et en font le dépouillement avec l'un des vice-présidents. Au cours de
+ces opérations, les délibérations du Grand Conseil se poursuivent, mais les
+procédures de vote sont suspendues.
+
+171.100
+- 24 Art. 104 Forme du vote
 1
 Le vote se fait électroniquement. Le système enregistre les votes émis lors de
 tous les scrutins par Oui-Non-Abstention.
-
-171.100
-- 24 En cas de non-fonctionnement du vote électronique ou sur décision de la
+2
+En cas de non-fonctionnement du vote électronique ou sur décision de la
 présidence, le vote a lieu selon les modalités suivantes:
 a) le député exprime son vote en se levant. Ne sont décomptés que les
 suffrages des députés qui votent à leur place;
@@ -1439,8 +1450,6 @@ b) les scrutateurs comptent les suffrages.
 3
 Dans tous les cas, le président contrôle et proclame les résultats. En cas de
 doute, chaque député peut demander une contre-épreuve.
-2
-
 Art. 105 1 Rôle du président
 1
 
@@ -1450,18 +1459,20 @@ cas, il peut motiver son vote.
 Lors d'un scrutin secret, le président vote mais ne départage pas. Une
 nouvelle égalité, après un deuxième vote, équivaut à un refus du Grand
 Conseil.
-Art. 106 1 Vote nominal
+Art. 106 1,7
+
+Vote nominal
+
 1
 
-La demande formulée par un député pour le vote nominal doit être cosignée
-par 15 députés. Elle doit être déposée avant le vote auprès de la Présidence.
-2
-Après le vote, à l'exception des scrutins secrets, cette liste est immédiatement
-distribuée puis publiée sur le site officiel du canton du Valais et dans le
-bulletin des séances.
+Tous les votes sont nominaux.
+A l'exception des scrutins secrets, les résultats des votes sont publiés sur le
+site officiel du canton du Valais et dans le bulletin des séances.
 3
 Lorsque l'installation de vote électronique ne fonctionne pas, l'appel est
 effectué par un des vice-présidents.
+2
+
 Art. 107 Vote secret
 1
 La votation a lieu au scrutin secret:
@@ -1485,25 +1496,28 @@ Avant chaque votation, le président résume les diverses propositions; il
 indique l'ordre dans lequel les questions seront mises au vote. Lorsqu'une
 proposition est susceptible d'être fractionnée, le vote a lieu, sur demande,
 séparément sur chaque partie.
-2
-En cas de contestation, l'assemblée décide immédiatement et sans
-délibérations.
 
 171.100
-- 25 Dès qu'une votation est commencée, la parole n'est plus accordée jusqu'à la
-proclamation des résultats.
+- 25 En cas de contestation, l'assemblée décide immédiatement et sans
+délibérations.
 3
+Dès qu'une votation est commencée, la parole n'est plus accordée jusqu'à la
+proclamation des résultats.
+2
 
-Art. 110 1 Vote des propositions et vote final
+Art. 110 1,7
+
+Vote des propositions et vote final
+
 1
 
 Dans toute délibération, un vote de l'assemblée n'intervient que s'il y a
 plusieurs propositions en présence. Les propositions qui ne sont pas
 combattues sont considérées comme adoptées.
 2
-Cette disposition ne s'applique pas au vote final qui a lieu au vote nominal.
+Cette disposition ne s'applique pas au vote final.
 3
-Si une entrée en matière donne lieu à un vote, celui-ci est nominal.
+Abrogé.
 4
 Lorsque le Conseil d'Etat se rallie à une proposition, chaque député peut
 demander d'opposer, par un vote, cette proposition au projet du Conseil d'Etat.
@@ -1542,13 +1556,13 @@ participé à l'un des scrutins précédents sont éligibles.
 Art. 113 Scrutin secret
 Sous réserve de l'article 115, les élections et nominations qui relèvent du
 Grand Conseil ont lieu au scrutin secret.
-Art. 114 Mode de scrutin
+
+171.100
+- 26 Art. 114 Mode de scrutin
 1
 Le scrutin uninominal est applicable à l'élection d'un seul membre d'une
 autorité ou à la désignation d'une seule personne à une fonction ou charge
-
-171.100
-- 26 déterminée. Dans les autres cas, l'élection a lieu au scrutin de listes.
+déterminée. Dans les autres cas, l'élection a lieu au scrutin de listes.
 2
 Lorsque le Grand Conseil doit procéder à plusieurs élections analogues, il
 peut décider que celles-ci se déroulent dans un seul acte d'élection.
@@ -1572,17 +1586,24 @@ Le député vote en déposant personnellement son bulletin dans l'urne.
 3
 Lorsque l'élection a lieu au scrutin de listes, chaque député dispose d'autant
 de voix qu'il y a de personnes à élire.
-Art. 117 1 Détermination du résultat
+Art. 117 1,7
+
+Détermination du résultat
+
 1
 
 Les scrutateurs recueillent les bulletins et, avec l'assistance de l'un des
-vice-présidents, les comptent et déterminent le résultat.
+vice-présidents et d'un membre du service parlementaire, les comptent et
+déterminent le résultat.
 2
 Si le nombre de bulletins rentrés est supérieur au nombre de bulletins
 distribués, le scrutin est nul. Il doit être recommencé.
 3
 Le bureau de vote statue sur la validité des bulletins et communique sa
-décision au Grand Conseil.
+décision à la présidence du Grand Conseil.
+4
+Les scrutateurs ne peuvent regagner leur place que lorsque le résultat du vote
+est proclamé officiellement.
 Art. 118 Calcul de la majorité
 La majorité absolue est constituée par le nombre entier qui suit
 immédiatement la moitié des bulletins valables.
@@ -1596,13 +1617,13 @@ c) tout bulletin ne renfermant aucun nom de personne éligible.
 2
 Lors de scrutins de listes, est nul tout suffrage donné à une personne
 inéligible. Si un bulletin renferme plus de noms qu'il n'y a de personnes à
-élire, les derniers noms inscrits sont biffés.
+
+171.100
+- 27 élire, les derniers noms inscrits sont biffés.
 3
 Pour le surplus, les dispositions de la loi sur les élections et votations sont
 applicables par analogie.
-
-171.100
-- 27 Art. 120 Cas particulier
+Art. 120 Cas particulier
 1
 Si le nombre des candidats ayant obtenu la majorité absolue dépasse celui
 des fonctions à repourvoir, ceux qui ont réuni le moins de suffrages sont
@@ -1662,7 +1683,7 @@ Toutes les interventions ordinaires doivent être rédigées sur un formulaire
 interventions ordinaires doivent être déposées pendant la session. Les
 urgences et les questions pour l’heure des questions doivent parvenir à la
 présidence dès le vendredi d’avant session jusqu’à 10 heures le premier jour de
-la session. 6
+la session.6
 2
 Motivées et munies d'un titre qui résume la matière, elles sont portées à la
 connaissance du Grand Conseil et du Conseil d'Etat dès que la présidence les a
@@ -1671,7 +1692,10 @@ déclarées formellement recevables.
 Les interventions déposées par les commissions et les groupes politiques sont
 données sous la signature de leurs présidents, cas échéant de leurs
 remplaçants.
-Art. 126 1 Procédure urgente
+Art. 126 1,7
+
+Interventions urgentes
+
 1
 
 L'auteur d'une intervention à caractère urgent motive brièvement l'urgence au
@@ -1680,16 +1704,19 @@ début de son texte.
 L'urgence n'est admise que si l'intervention porte sur un événement
 d'actualité, imprévisible et qui nécessite une réaction ou une mesure
 immédiate.
+3
+Les interventions urgentes doivent être réalisées dans les douze mois suivant
+leur acceptation par le Grand Conseil.
 Art. 127 1 Recevabilité
 1
 
 La présidence examine du point de vue formel la recevabilité des
 interventions parlementaires, le cas échéant après avoir entendu le Conseil
-d'Etat. Elle les renvoie à leurs auteurs en particulier lorsque:
-a) elles ne revêtent pas la forme correcte;
+d'Etat. Elle les renvoie à leurs auteurs en particulier lorsque:7
+a) elles ne respectent pas la forme correcte;
 b) la demande ne peut pas faire l'objet d'une intervention parlementaire;
 c) l'objet de l'intervention a déjà été délibéré par le Grand Conseil au cours de
-la période législative et la situation de fait n'a pas changé entre temps;
+la période législative et la situation de fait n'a pas changé entre-temps;
 d) elles blessent les convenances ou contiennent des attaques personnelles.
 2
 Aux conditions de l'article 130, la présidence du Grand Conseil peut
@@ -1703,12 +1730,13 @@ Art. 129 Retrait
 1
 L'auteur d'une intervention peut retirer cette dernière jusqu'au vote du Grand
 Conseil sur sa prise en considération.
-2
-Les autres signataires ont toujours le droit de retirer leurs signatures avant le
-développement de la proposition.
 
 171.100
-- 29 Art. 130 Transformations
+- 29 Les autres signataires ont toujours le droit de retirer leurs signatures avant le
+développement de la proposition.
+2
+
+Art. 130 Transformations
 Lorsque les conditions formelles sont remplies et avec l'accord de leur auteur,
 peuvent être transformés:
 a) l'initiative en motion, postulat ou interpellation;
@@ -1758,16 +1786,15 @@ qu'un message accompagnant un projet d'acte législatif.
 2
 Sur la proposition de la commission, le Grand Conseil décide s'il faut
 prolonger le délai ou classer l'initiative.
-Art. 133 Droit de l'auteur de l'initiative
+
+171.100
+- 30 Art. 133 Droit de l'auteur de l'initiative
 1
 La commission chargée de l'examen de l'initiative parlementaire entend son
 auteur s'il n'en est pas membre.
-
-171.100
-- 30 L'auteur de l'initiative a le droit de la retirer jusqu'à la décision du Grand
-Conseil statuant sur le débat d'entrée en matière.
 2
-
+L'auteur de l'initiative a le droit de la retirer jusqu'à la décision du Grand
+Conseil statuant sur le débat d'entrée en matière.
 Art. 134 Traitement par le Grand Conseil
 1
 Le Grand Conseil délibère et décide sur le projet et les propositions de la
@@ -1797,6 +1824,9 @@ mois.
 2
 Le texte de la réponse du Conseil d'Etat doit être déposé 40 jours avant la
 session et distribué à tous les députés avec les autres documents de la session.
+2bis
+La réponse doit contenir les informations en matière financière et de
+ressources humaines nécessaires à sa mise en application.7
 3
 Abrogé.
 Art. 137 Traitement par le Grand Conseil
@@ -1811,21 +1841,30 @@ Grand Conseil peut requérir exceptionnellement l'avis d'une commission.
 Celle-ci entend l'auteur de la motion s'il n'en est pas membre.
 Art. 138 Motion rejetée
 La motion rejetée par le Grand Conseil est rayée du registre.
-Art. 139 Motion acceptée, réalisation
-1
-La motion acceptée est renvoyée au Conseil d'Etat pour qu'il l'exécute.
-2
-La motion doit être réalisée dans le délai de deux ans. Sur demande motivée,
-le Grand Conseil peut prolonger ce délai de deux ans au plus. Au lieu de
-prolonger le délai, le Grand Conseil peut confier l'exécution de la motion à
-une commission.
 
 171.100
-- 31 La motion est réalisée lorsque le Conseil d'Etat, cas échéant la commission,
+- 31 Art. 139
+
+7
+
+Motion acceptée, réalisation
+
+1
+
+La motion acceptée est renvoyée au Conseil d'Etat pour qu'il l'exécute.
+2
+La motion doit être réalisée dans le délai de 18 mois. Sur demande motivée,
+le Grand Conseil peut prolonger ce délai de 18 mois au plus. Au lieu de
+prolonger le délai, le Grand Conseil peut confier l'exécution de la motion à
+une commission.
+3
+La motion est réalisée lorsque le Conseil d'Etat, cas échéant la commission,
 présente un rapport ou un projet. Lors du traitement de ces derniers, le Grand
 Conseil décide si la motion doit être classée ou renvoyée au Conseil d'Etat ou
 à la commission avec un nouveau mandat.
-3
+4
+Le service parlementaire établit simultanément à la planification semestrielle
+le tableau du suivi des interventions parlementaires.
 
 d) Postulat
 Art. 140
@@ -1855,9 +1894,8 @@ Art. 142 1
 La proposition de résolution est développée par son auteur dans les six mois
 qui suivent son dépôt.
 2
-La discussion générale n'est pas ouverte à moins que le Grand Conseil n'en
-décide autrement. Le Conseil d'Etat peut, dans tous les cas, s'exprimer sur le
-projet de résolution.
+Si la résolution est combattue, la discussion générale est ouverte à tous les
+députés. Le Conseil d'Etat peut, dans tous les cas, s'exprimer.7
 3
 La résolution est ensuite soumise au vote.
 
@@ -1867,29 +1905,31 @@ Art. 143 1 Traitement
 
 Le Conseil d'Etat répond par écrit dans un délai de deux mois suivant la date
 du dépôt.
-2
-La réponse est communiquée par écrit à l'intervenant et au service
+
+171.100
+- 32 La réponse est communiquée par écrit à l'intervenant et au service
 parlementaire. Elle est en principe publiée sur le site officiel du canton du
 Valais.
 3
 Le bureau du Grand Conseil peut inviter l'intervenant à prendre directement
 contact avec le représentant du Conseil d'Etat. Une réponse écrite du Conseil
 d'Etat peut toutefois être exigée par l'intervenant.
+2
 
-171.100
-- 32 Art. 144 Heure des questions
+Art. 144 Heure des questions
 1
 Une heure des questions est ouverte le dernier jour de chaque session pour
 permettre le traitement des questions d'actualité concernant le canton.
 2
-Les questions sont déposées par écrit, le premier jour de la session, avant
-10 heures. Elles sont rédigées succinctement, sans développement et ne visent
-qu'un seul objet.
+Les questions sont déposées par voie électronique jusqu'au premier jour de la
+session à dix heures. Elles sont rédigées succinctement, sans développement et
+ne visent qu'un seul objet.7
 3
 Les questions sont distribuées aux députés avant le début de la séance. Elles
 ne sont pas développées.
 4
-Le représentant du Conseil d'Etat y répond brièvement.
+Le représentant du Conseil d'Etat y répond brièvement. Une réponse globale
+peut être donnée pour des questions portant sur un même sujet.7
 5
 La discussion n'est pas ouverte.
 6
@@ -1924,6 +1964,9 @@ Le Grand Conseil peut transmettre la pétition et sa prise de position au
 Conseil d'Etat pour information, cas échéant pour valoir comme motion ou
 postulat.
 
+171.100
+- 33 -
+
 b) Consultations fédérales
 Art. 148 Réponse en matière d'installations atomiques
 1
@@ -1932,11 +1975,8 @@ l'objet d'un rapport du Conseil d'Etat.
 2
 Ce rapport est approuvé par le Grand Conseil qui peut en modifier le
 contenu.
-
-171.100
 3
-
-- 33 Le Grand Conseil peut confier l'élaboration de la réponse à une commission.
+Le Grand Conseil peut confier l'élaboration de la réponse à une commission.
 
 c) Recours et actions auprès du Tribunal fédéral
 Art. 149
@@ -1967,11 +2007,18 @@ Le présent règlement entre en vigueur le 1er mai 2002.
 Ainsi décidé en séance du Grand Conseil, à Sion, le 13 septembre 2001.
 La présidente du Grand Conseil: Marie-Therese Schwery
 Les secrétaires: Roland Carron, Werner Lagger
+Disposition transitoire selon la modification du 11 septembre 2015
+La présente modification entre en vigueur le 1er novembre 2015 à l’exception
+de l’article 18 alinéa 1 qui entre en vigueur le 1er mars 2017: " 1 Le président,
+les deux vice-présidents et les présidents des groupes politiques forment le
+bureau. Les groupes politiques composés de plus de 20 députés ont le droit de
+
+171.100
+- 34 désigner un deuxième représentant au bureau."
 Intitulé et modifications
 1
 
 Modification du 9.10.2008
-2
 Modification du 11.02.2009
 3
 Modification du 11.02.2009
@@ -1981,27 +2028,37 @@ Modification du 17.03.2011
 Modification 14.06.2012
 6
 Modification du 15.02.2013
+7
+Modification du 11.09.2015
+2
 
 Publication
-RO/VS 2001, 216
-RO/VS 2009, 263
-BO No 13/2009
-BO No 14/2011
-BO No 9/2013
-BO No 10/2013
 
 Entrée en
 vigueur
+RO/VS 2001, 216
 1.05.2002
+RO/VS 2009, 263
 1.03.2009
 11.02.2009
+BO No 13/2009
 1.01.2011
+BO No 14/2011
 17.03.2011
+BO No 9/2013
 1.05.2013
+BO No 10/2013
 13.05.2013
+BO No 41/2015
+01.11.2015 à
+l'exception de
+l'art. 18 al. 1 qui
+entre en vigueur
+le 1er mars
+2017
 
 171.100
-- 34 -
+- 35 -
 
 Annexe 1 Indemnités parlementaires
 Président du Grand Conseil
@@ -2049,7 +2106,7 @@ Une indemnité supplémentaire de 110 francs pour une séance de nuit dès
 18h00.
 
 171.100
-- 35 Indemnités de logement
+- 36 Indemnités de logement
 Une indemnité supplémentaire de 100 francs par nuit au député qui doit se
 rendre la veille au lieu des délibérations ou qui ne peut rejoindre son domicile
 le jour même de la séance.
@@ -2066,7 +2123,7 @@ député du groupement. Le député qui n'appartient à aucun groupe
 parlementaire ne bénéficie que de la contribution minimale de 5000 francs.
 
 171.100
-- 36 -
+- 37 -
 
 Annexe 2
 Délais de travail1
@@ -2085,9 +2142,11 @@ Dépôt du rapport écrit de la commission (art. 38 al. 2 du règlement du Grand
 Conseil).
 Dépôt par le Conseil d’Etat des réponses aux motions et aux postulats (art. 136
 al. 2 du règlement du Grand Conseil).
-20 jours avant la session du Grand Conseil
+20 jours, en règle générale, avant la séance de la commission7
+Convocation par le président de la commission des commissaires.
+20 jours avant la session du Grand Conseil7
 Convocation par le président du Grand Conseil des députés à la session et
-envoi des documents par voie postale (Art. 64 al. 1 LOCRP et art. 73bis al. 2
-du règlement du Grand Conseil).
+envoi des documents par voie électronique (art. 64 al. 1 LOCRP et art. 73bis
+al. 2 du règlement du Grand Conseil).
 
 Powered by TCPDF (www.tcpdf.org)
