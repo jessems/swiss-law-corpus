@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.25"
 title: "Reglement über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (Finanzreglement)"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/129408/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/129411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23036"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ dieses Reglements.
 gehörige Beschlüsse des Synodalrates keine Regelung enthalten, ist der Kirchdas kantonale Recht über den Gemeindehaushalt subsidiär anwend- gemeinden
 bar.
 
-1. 4. 14 - 84
+1. 10. 15 - 90
 
 1
 
@@ -131,7 +131,7 @@ Zweck der
 a. die Finanzierung von Aufgaben, Funktionen und Werken der kan- Zentralkasse
 tonalen Körperschaft sowie die Mitfinanzierung von weiteren Aufgaben gemäss Kirchenordnung,
 
-1. 4. 14 - 84
+1. 10. 15 - 90
 
 3
 
@@ -211,6 +211,7 @@ des folgenden Jahres.
 § 21. Leistet eine Kirchgemeinde ihren Beitrag nicht innert der Verzugszins
 festgelegten Fristen, wird ein Verzugszins erhoben, dessen Höhe dem
 passiven Kontokorrentzins zuzüglich Kommission für öffentlich-rechtliche Institutionen der Zürcher Kantonalbank entspricht.
+
 E. Führung der Zentralkasse
 § 22. 1 Der Synodalrat erstellt den jährlichen Voranschlag zuhan- Voranschlag
 den der Synode mindestens acht Wochen vor der Beratung des Voranschlags in der Synodensitzung, jedoch spätestens per 15. Oktober.
@@ -226,7 +227,7 @@ b. bei Summen von Fr. 30 000 und höher: mehr als 10%.
 nung3 dem fakultativen Referendum unterstehen, sind der Synode in
 einer besonderen Vorlage zu unterbreiten.
 
-1. 4. 14 - 84
+1. 10. 15 - 90
 
 5
 
@@ -304,8 +305,7 @@ innert längstens 15 Jahren zu erfolgen.
 2 Für Darlehen über Fr. 50 000 ist die Zustimmung der Synode
 erforderlich, wobei die Darlehensbedingungen ebenfalls schriftlich
 festzulegen sind.
-§ 34. Der Synodalrat bestellt auf Amtsdauer Rechnungsreviso- Rechnungsrinnen oder -revisoren zur Prüfung der Zentralkasse. Diese erstatten kontrolle
-dem Synodalrat schriftlich Bericht. Der Bericht wird der Finanzkommission vor der Rechnungsabnahme zugestellt.
+§ 34.6
 
 3. Abschnitt: Ausgestaltung Tätigkeitsprogramm
 § 35. 1 Das Tätigkeitsprogramm gemäss § 19 Abs. 2 des Kirchen- Gliederung
@@ -322,7 +322,8 @@ ihrem Aufbau an einem Globalbudget und beinhalten:
 5. einen Kommentar.
 2 Einzelheiten aus den Bereichen können in einem Anhang zum
 Tätigkeitsprogramm ausgeführt werden.
-1. 4. 14 - 84
+
+1. 10. 15 - 90
 
 7
 
@@ -403,7 +404,7 @@ erfolgt durch die Beiträge der Kirchgemeinden mit überdurchschnittlicher Steue
 B. Normaufwandsausgleich
 § 45. Die Kirchgemeinden, deren Normaufwand den Normertrag Normaufwandsübersteigt, erhalten jährlich einen Beitrag zur Deckung dieser Diffe- ausgleich
 renz.
-1. 4. 14 - 84
+1. 10. 15 - 90
 
 9
 
@@ -491,7 +492,7 @@ berücksichtigt dabei das gewogene Mittel der Steuerfüsse aller Kirchgemeinden 
 ausgleichsbeiträge bis spätestens zum 15. September mit und bezahlt
 diese bis zum 15. Dezember. Akontozahlungen sind möglich.
 
-1. 4. 14 - 84
+1. 10. 15 - 90
 
 11
 
@@ -570,7 +571,7 @@ und Steuerkraftabschöpfungen auszugleichen.
 6. April 2006 wird aufgehoben.
 § 63. Dieses Reglement tritt auf den 1. Januar 2010 in Kraft.
 
-1. 4. 14 - 84
+1. 10. 15 - 90
 
 Inkrafttreten
 
@@ -595,6 +596,8 @@ LS 180.1.
 seit 1. Juli 2013.
 5 Fassung gemäss B vom 5. Dezember 2013 (OS 69, 105; ABl 2013-12-13). In
 Kraft seit 1. April 2014.
+6 Aufgehoben durch B vom 4. Dezember 2014 (OS 70, 261; ABl 2014-12-12). In
+Kraft seit 1. November 2015.
 2
 
 14
