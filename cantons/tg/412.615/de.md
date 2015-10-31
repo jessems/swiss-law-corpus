@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.615"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/89701/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/89703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. Mai 2015)
+vom 18. Februar 1993 (Stand 1. November 2015)
 
 Art. 1
 Zweck
@@ -27,8 +27,7 @@ ausländischer Ausbildungsabschlüsse. *
 Artikel 16 Absatz 2 des Fachhochschulgesetzes des Bundes1). *
 Art. 2
 Geltungsbereich
-1 Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die
-Zuständigkeit der Kantone fällt.
+1 Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die Zuständigkeit der Kantone fällt.
 Art. 3 * Zusammenarbeit mit dem Bund
 1 In den Bereichen, in denen sowohl der Bund wie die Kantone zuständig sind, sind
 gemeinsame Lösungen anzustreben.
@@ -197,8 +196,7 @@ oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht.
 5 Betroffene Lehrpersonen können sich gegen den Listeneintrag innert 30 Tagen seit
 Zustellung des Eintragungsbescheides bei der Rekurskommission gemäss Artikel 10
 Absatz 2 schriftlich und begründet beschweren.
-6 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
-sinngemäss Anwendung.
+6 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
 Art. 12ter *Register über Gesundheitsfachpersonen
 1 Die GDK führt ein Register über die Inhaberinnen und Inhaber von in- und ausländischen Ausbildungsabschlüssen in den im Anhang zu dieser Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe an Dritte delegieren.
 2 Das Zentralsekretariat der GDK passt den Anhang jeweils dem neuesten Stand an.
@@ -225,9 +223,10 @@ Kanzleigebühr erhoben.
 oder wenn eine Behörde deren Ableben meldet aus dem Register entfernt. Verwarnungen, Verweise und Bussen werden fünf Jahre nach deren Anordnung, der Eintrag
 von Einschränkungen der Berufsausübung fünf Jahre nach deren Aufhebung im Register mit dem Vermerk „gelöscht“ versehen. Beim Eintrag eines befristeten Berufsausübungsverbotes wird zehn Jahre nach dessen Aufhebung der Vermerk „gelöscht“
 angebracht.
-9 Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit gewährleistet.
-10 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
-sinngemäss Anwendung.
+9 Das
+Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit
+gewährleistet.
+10 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
 5
 
 Art. 13 Beitritt/Kündigung
@@ -264,6 +263,7 @@ Art. 12bis
 Art. 12ter
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 18.02.1993
@@ -280,6 +280,7 @@ Beschluss
 16.06.2005
 26.04.2014
 09.04.2015
+22.10.2015
 
 Inkrafttreten
 01.01.1995
@@ -296,6 +297,7 @@ Inkrafttreten
 01.01.2008
 01.09.2014
 01.05.2015
+01.11.2015
 
 Änderung
 Erstfassung
@@ -312,6 +314,7 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
 11/2006
@@ -327,6 +330,7 @@ Amtsblatt
 11/2006
 43/2014
 19/2015
+46/2015
 
 7
 
@@ -342,6 +346,7 @@ Bachelor/Master of Science FH in Physiotherapie
 Bachelor/Master of Science FH in Pflege/Master of Science in Nursing2)
 Bachelor of Science FH in Optometrie
 Augenoptikerin und Augenoptiker HFP
+Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
 Aktivierungsfachfrau und Aktivierungsfachmann HF
 Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 Dentalhygienikerin und Dentalhygieniker HF
@@ -354,12 +359,13 @@ Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
 Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
 Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 1)
 
 Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen
-und -direktoren vom 9. April 2015; Inkrafttreten per 1. Mai 2015.
+und -direktoren vom 22. Oktober 2015; Inkrafttreten per 1. November 2015.
 2) Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 3) Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an
 der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
