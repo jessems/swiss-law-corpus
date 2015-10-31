@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/759"
 title: "Ordinanza del DDPS del 9 dicembre 2003 sulle funzioni, i gradi e il soldo nella protezione civile (OFGS)"
 short: "OFGS"
 lang: "it"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/759/20120201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-759-20120201-it-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/759/20151101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-759-20151101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,114 +14,29 @@ format: "pdf"
 Ordinanza del DDPS
 sulle funzioni, i gradi e il soldo nella protezione civile
 (OFGS)1
-del 9 dicembre 2003 (Stato 1° febbraio 2012)
+del 9 dicembre 2003 (Stato 1° novembre 2015)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 sport (DDPS), 2
 visto l’articolo 4 capoverso 2 dell’ordinanza del 5 dicembre 20033 sulla protezione
 civile (OPCi),
 ordina:
-Art. 1
+
+Art. 14
 
 Funzioni e gradi
 
 1 I gradi nella protezione civile sono assegnati in base all’istruzione seguita e alla
 
-funzione rivestita dai militi.
-2 Alle funzioni nella protezione civile corrispondono i seguenti gradi:
-Funzioni
+funzione rivestita dai militi
+2 Le funzioni e i gradi nella protezione civile sono fissati nell’allegato.
+3 I Cantoni determinano, in base alle dimensioni delle formazioni, i gradi per i
 
-Gradi
+comandanti della protezione civile e i loro sostituti conformemente all’allegato.
+4 I comandanti hanno la facoltà, secondo le istruzioni cantonali, di promuovere i
 
-Comandante della protezione civile
-
-Colonnello, tenente-colonnello,
-maggiore o capitano
-
-Sostituto del comandante della protezione
-civile
-
-Maggiore, capitano o primo tenente
-
-Capo analisi della situazione
-Capo telematica
-Capo protezione ABC
-Capo coordinamento logistico
-Capo protezione dei beni culturali
-Caposezione assistenza
-Caposezione sostegno
-
-Tenente (possibile promozione
-al grado di primo tenente in base
-al capoverso 4)
-
-Capo elemento logistico
-
-Sergente maggiore
-
-Contabile e furiere
-
-Furiere
-
-RU 2003 5161
-1
-Nuovo testo giusta il n. I dell’O del DDPS del 13 gen. 2012, in vigore dal 1° feb. 2012
-(RU 2012 449).
-2
-Nuovo testo giusta il n. I dell’O del DDPS del 13 gen. 2012, in vigore dal 1° feb. 2012
-(RU 2012 449).
-3
-RS 520.11
-
-1
-
-520.112
-
-Protezione della popolazione e protezione civile
-
-Funzioni
-
-Gradi
-
-Capogruppo telematica
-Capogruppo assistenza
-Capogruppo sanitario
-Capogruppo sostegno
-Capocucina
-
-Caporale (possibile promozione
-al grado di sergente in base
-al capoverso 4)
-
-Soldato della protezione civile (posCentralinista (specialista)
-sibile promozione al grado di appunDispatcher Polycom (specialista)
-tato in base al cpv. 4).
-Ricercatore A (specialista)
-Persona competente in radioprotezione
-(specialista)
-Addetto all’assistenza psicologica immediata
-(specialista)
-Sanitario (specialista)
-Conducente (specialista)
-Specialista nella protezione dei beni culturali
-(specialista)
-Assistente di stato maggiore
-Addetto all’assistenza
-Pioniere
-Sorvegliante d’impianto
-Sorvegliante del materiale
-4
-Cuoco
-3 I Cantoni determinano, in base alle dimensioni delle formazioni, il grado per il
-
-comandante della protezione civile e il suo sostituto conformemente al capoverso 2.
-4 I comandanti della protezione civile hanno la facoltà, secondo le istruzioni canto-
-
-nali, di promuovere i tenenti al grado di primo tenente, i caporali al grado di sergente
-e i soldati della protezione civile al grado di appuntato.
-5 I Cantoni possono determinare ulteriori funzioni all’interno dei singoli gradi fino al
-
-grado di tenente.
+tenenti al grado di primo tenente, i caporali al grado di sergente e i soldati al grado
+di appuntato.
 Art. 2
 
 Quadri e specialisti
@@ -134,23 +49,34 @@ caporale.
 esercitare la nuova funzione.
 3È
 
-considerato specialista chiunque abbia assolto un’istruzione complementare
-secondo l’articolo 33 della legge federale del 4 ottobre 20025 sulla protezione della
-popolazione e sulla protezione civile.
-4
-5
+considerato specialista chi ha seguito un’istruzione complementare ai sensi
+dell’articolo 33 capoverso 1 della legge federale del 4 ottobre 20025 sulla protezione
+della popolazione e sulla protezione civile.6
 
-2
-
-Aggiornato dal n. I dell’O del DDPS del 13 gen. 2012, in vigore dal 1° feb. 2012
+RU 2003 5161
+1
+Nuovo testo giusta il n. I dell’O del DDPS del 13 gen. 2012, in vigore dal 1° feb. 2012
 (RU 2012 449).
+2
+Nuovo testo giusta il n. I dell’O del DDPS del 13 gen. 2012, in vigore dal 1° feb. 2012
+(RU 2012 449).
+3
+RS 520.11
+4
+Nuovo testo giusta il n. I dell’O del DDPS del 25 set. 2015, in vigore dal 1° nov. 2015
+(RU 2015 3933).
+5
 RS 520.1
+6
+Nuovo testo giusta il n. I dell’O del DDPS del 25 set. 2015, in vigore dal 1° nov. 2015
+(RU 2015 3933).
+
+1
 
 520.112
-
-Funzioni, gradi e soldo nella protezione civile
-
 Art. 3
+
+Protezione della popolazione e protezione civile
 
 Soldo
 
@@ -180,13 +106,15 @@ sergente maggiore, furiere
 sergente
 caporale
 appuntato
-soldato della protezione civile
+soldato
+recluta
 
 9.50
 8.—
 7.—
 6.—
 5.—
+4. — .7
 
 3 Il fatto di prestare servizio in una funzione superiore a quella del proprio grado non
 
@@ -196,6 +124,12 @@ Art. 4
 Mutazione a un’altra funzione
 
 I militi attribuiti ad una funzione inferiore a quella esercitata in precedenza assumono il grado previsto per questa nuova funzione secondo l’articolo 1 capoverso 2.
+Art. 4a8
+
+Disposizione transitoria della modifica del 25 settembre 2015
+
+Le funzioni fissate dai Cantoni che non sono elencate nell’allegato devono essere
+soppresse entro il 31 dicembre 2016 o convertite in una funzione secondo l’allegato.
 Art. 5
 
 Disposizioni finali
@@ -205,19 +139,187 @@ Disposizioni finali
 presente ordinanza nell’ambito delle loro competenze.
 2 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-Disposizione transitoria della modifica del 13 gennaio 20126
-I militi della protezione civile che sono stati attribuiti a una funzione di base entro il
-31 dicembre 2011 possono assolvere entro il 31 dicembre 2012 un’istruzione complementare per sorvegliante d’impianto o sorvegliante del materiale con statuto di
-specialista.
+Disposizione transitoria della modifica del 13 gennaio 20129
 
-6
+7
+8
+9
 
-RU 2012 449
+2
+
+Nuovo testo giusta il n. I dell’O del DDPS del 25 set. 2015, in vigore dal 1° nov. 2015
+(RU 2015 3933).
+Introdotto dal n. I dell’O del DDPS del 25 set. 2015, in vigore dal 1° nov. 2015
+(RU 2015 3933).
+RU 2012 449. Abrogata dal n. I dell’O del DDPS del 25 set. 2015, con effetto dal
+1° nov. 2015 (RU 2015 3933).
+
+520.112
+
+Funzioni, gradi e soldo nella protezione civile. O del DDPS
+
+Allegato10
+(art. 1 cpv. 2 e 3, art. 4a)
+Livello
+
+Funzione
+
+Comandante
+Comandante di battaglione
+(livello battaglione/ Sostituto/a del comandante di battaglione
+compagnia)
+Comandante di compagnia
+Sostituto/a del comandante di compagnia
+Aiutante al comando Capo del Personale
+(livello organo
+Ufficiale a disposizione del comandante
+di condotta/
+Ufficiale a disposizione dell’organo
+battaglione)
+di condotta
+
+Grado
+
+Colonnello,
+tenente
+colonnello,
+maggiore
+Maggiore,
+capitano,
+primo tenente
+Capitano,
+primo tenente,
+tenente
+
+Capo aiuto alla condotta
+Capo analisi della situazione
+Capo telematica
+Capo informazione
+Capo protezione NBC
+Capo coordinamento logistico
+Capo assistenza
+Capo servizio sanitario
+Capo Care
+Capo pionieri
+Capo protezione dei beni culturali
+Capo sezione
+
+Ufficiale aiuto alla condotta
+Ufficiale assistenza
+
+Primo tenente,
+tenente
+
+Ufficiale servizio sanitario
+Ufficiale pionieri
+Ufficiale logistica
+Ufficiale sicurezza
+Ufficiale protezione dei beni culturali
+
+10
+
+Introdotto dal n. II dell’O del DDPS del 25 set. 2015, in vigore dal 1° nov. 2015
+(RU 2015 3933).
 
 3
 
 520.112
 
+Protezione della popolazione e protezione civile
+
+Livello
+
+Funzione
+
+Grado
+
+Sergente maggiore
+
+Sergente maggiore
+
+Sergente
+maggiore
+
+Furiere
+
+Furiere
+
+Furiere
+
+Capo gruppo
+
+Sottufficiale telematica
+
+Sergente,
+caporale
+
+Sottufficiale aiuto alla condotta
+Sottufficiale assistenza
+Sottufficiale servizio sanitario
+Sottufficiale pionieri
+Capocucina
+Sottufficiale materiale
+Sottufficiale impianto
+Sottufficiale trasporto
+Sottufficiale sicurezza
+Sottufficiale protezione dei beni culturali
+Specialista
+(livello truppa)
+
+Ricercatore/trice N
+Persona competente in radioprotezione
+Specialista in decontaminazione
+Specialista nella difesa da epizoozie
+Specialista Polycom
+Sanitario
+Specialista cure
+Ausiliario di trasporto
+Specialista hotline
+Specialista Care
+Addetto all’assistenza psicologica d’urgenza
+Specialista nell’assistenza spirituale d’urgenza
+Specialista in rifugi
+Boscaiolo
+Specialista nella protezione anticaduta
+Specialista nel salvataggio in profondità
+
 4
+
+Appuntato,
+soldato
+
+520.112
+
+Funzioni, gradi e soldo nella protezione civile. O del DDPS
+
+Livello
+
+Funzione
+
+Grado
+
+Specialista della sicurezza
+Conducente
+Specialista nella protezione dei beni culturali
+Funzioni di base
+(livello truppa)
+
+Assistente di stato maggiore
+Addetto all’assistenza
+Pioniere
+
+Appuntato,
+soldato,
+recluta
+
+Cuoco
+Sorvegliante d’impianto
+Sorvegliante del materiale
+
+5
+
+520.112
+
+6
 
 Protezione della popolazione e protezione civile
