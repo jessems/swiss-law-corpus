@@ -3,16 +3,16 @@ jurisdiction: "UR"
 number: "3.2111"
 title: "VERORDNUNG über den Finanzhaushalt des Kantons Uri"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/90146/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/90148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18165"
 format: "pdf"
 ---
 
 3.2111
 VERORDNUNG
-über den Finanzhaushalt des Kanton Uri (FHV)
-(vom 21. Oktober 2009 1 ; Stand am 1. Dezember 2011)
+über den Finanzhaushalt des Kantons Uri (FHV)
+(vom 21. Oktober 2009 1 ; Stand am 1. November 2015)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung 2 ,
@@ -284,9 +284,10 @@ Zuständigkeiten und Verfahren
 1 Der Finanzplan ist vom Regierungsrat jährlich für die auf das Budget fol-
 
 genden drei Jahre zu erstellen.
-2 Der Regierungsrat leitet den Finanzplan dem Landrat Anfang und Mitte
+2 Der Regierungsrat leitet den Finanzplan dem Landrat jährlich zur Kennt-
 
-Legislatur zur Kenntnisnahme zu.
+nisnahme zu. 3
+
 Artikel 17
 
 Inhalt
@@ -300,11 +301,16 @@ e) den Plangeldfluss;
 f) die Schätzung des Finanzierungsbedarfs;
 g) die Finanzierungsmöglichkeiten, und
 h) die Entwicklung der Finanzkennzahlen.
+___________
+3
+
+Fassung gemäss LRB vom 18. März 2015, in Kraft gesetzt auf den 1. November 2015
+(AB vom 27. März 2015).
 
 6
 
 3.2111
-3. Abschnitt 3 : Budget
+3. Abschnitt 4 : Budget
 Artikel 18
 
 Zweck
@@ -346,10 +352,10 @@ c) Vollständigkeit: Im Budget sind alle erwarteten Aufwände und Erträge
 sowie Ausgaben und Einnahmen aufzuführen. Von einer direkten Abrechnung über Rückstellungen, Spezialfinanzierungen oder Ähnliches ist
 abzusehen;
 ___________
-3
+4
 
-Vom Regierungsrat vorab auf den 1. Dezember 2011 in Kraft gesetzt
-(AB vom 16. September 2011).
+Vom Regierungsrat vorab auf den 1. Dezember 2011 in Kraft gesetzt (AB vom
+16. September 2011).
 
 7
 
@@ -1262,7 +1268,7 @@ die Revisionsberichte.
 5 Die landrätlichen Kommissionen können von der Finanzkontrolle alle für
 die Ausübung des Oberaufsichtsrechts durch den Landrat dienlichen Auskünfte und Unterlagen direkt verlangen.
 6 Die Finanzdirektion ist über den direkten Verkehr zwischen den landrätlichen Kommissionen und der Finanzkontrolle zu orientieren.
-7 Die Bestimmungen der Verordnung über den Landrat 4 bleiben vorbehalten.
+7 Die Bestimmungen der Verordnung über den Landrat 5 bleiben vorbehalten.
 Artikel 84
 
 Kontrollbereich
@@ -1289,7 +1295,7 @@ b) die Prüfung der Bücher, welche durch die Amtsstellen geführt werden;
 c) die Prüfung der Vermögenswerte und der Inventare;
 d) die Koordination der Kontrolltätigkeiten;
 ___________
-4
+5
 
 RB 2.3111
 
@@ -1337,10 +1343,10 @@ Artikel 89
 
 Änderung bisherigen Rechts
 
-5
+6
 
 ___________
-5
+6
 
 Die Änderung wurde in den entsprechenden Erlass eingefügt.
 
@@ -1351,23 +1357,24 @@ Artikel 90
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 1994 über den Finanzhaushalt des Kantons Uri 6 wird aufgehoben.
+Die Verordnung vom 14. Dezember 1994 über den Finanzhaushalt des Kantons Uri 7 wird aufgehoben.
 Artikel 91
 
 Referendum und Inkrafttreten
 
 1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 7 .
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt 8 .
 
 Im Namen des Landrats
 Der Präsident: Paul Jans
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-6
+7
 
 RB 2.4211
-7 Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 16. September 2011).
+Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2012 (AB vom 16. September
+2011).
+8
 
 28
