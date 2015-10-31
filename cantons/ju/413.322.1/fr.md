@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "413.322.1"
-title: "Règlement concernant l'organisation des études à l'Ecole technique de Porrentruy"
+title: "Règlement concernant l’organisation et la formation à l’Ecole supérieure technique (EST)"
 lang: "fr"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/50196/fr"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/50200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9485"
 format: "pdf"
 ---
@@ -12,227 +12,329 @@ format: "pdf"
 413.322.1
 
 Règlement
-concernant l'organisation des études à l'Ecole technique de
-Porrentruy
-du 23 février 2004
+concernant l’organisation et la formation à l’Ecole supérieure
+technique (EST)
+du 8 octobre 2015
 
-Le Département de l'Economie,
-vu les articles 4 et 43, alinéa 1, de la loi du 13 décembre 1990 sur la formation
-professionnelle1),
-vu l'arrêté du Parlement du 8 juin 1994 portant création de l'Ecole technique
+Le Département de la Formation, de la Culture et des Sports,
+vu l’ordonnance fédérale du 11 mars 2005 concernant les conditions
+minimales de reconnaissance des filières de formation et des études
+postdiplômes des écoles supérieures1),
+vu l’arrêté du Parlement du 8 juin 1994 portant création de l’Ecole technique
 de la République et Canton du Jura2),
+vu les articles 40, alinéa 2, et 90, alinéa 4, de la loi du 1er octobre 2008 sur
+l’enseignement et la formation des niveaux secondaire II et tertiaire et sur la
+formation continue3),
 arrête :
 
 SECTION 1 : Dispositions générales
-Bases légales
-
-Article premier L'Ecole technique dispense des formations de technicien ET
-conformément aux dispositions de la loi fédérale du 13 décembre 2002 sur la
-formation professionnelle3) et de l'ordonnance fédérale du 15 mars 2001
-concernant les conditions minimales de reconnaissance des écoles
-supérieures techniques4).
-
-Terminologie
-
-Art. 2
-Les termes du présent règlement désignant des personnes
-s'appliquent indifféremment aux femmes et aux hommes.
-
 But
 
-Art. 3 1 L’Ecole technique a pour but de préparer des étudiants à exercer des
-fonctions d’encadrement dans les secteurs découlant de l’application des
-techniques industrielles.
-2
-
-La formation a lieu soit à plein temps, soit en cours d'emploi.
-
+Article premier
+L’Ecole supérieure technique (dénommée ci-après :
+"l’Ecole") a pour but de dispenser l’enseignement théorique et pratique
+nécessaire à l’exercice des professions techniques de niveau ES. Elle
+entretient des relations étroites avec l’environnement économique concerné.
+2 L’Ecole favorise la formation continue et le perfectionnement.
 3
 
-En cas de succès, elle est sanctionnée par un diplôme fédéral autorisant son
-titulaire à porter le titre légalement protégé de "technicien ET".
-Direction
+Elle est habilitée à assumer des mandats dans le cadre des travaux
+pratiques.
+Terminologie
 
-Art. 4 La direction de l'Ecole technique est assumée par le directeur-adjoint
-du Centre professionnel de Porrentruy, désigné par le Gouvernement.
+Art. 2 Les termes utilisés dans le présent règlement pour désigner des
+personnes s’appliquent indifféremment aux femmes et aux hommes.
 
+Organisation
+
+Art. 3 Les organes de l’Ecole sont :
+a) la direction de la division technique;
+b) la conférence des maîtres;
+c) le conseil des élèves;
+d) la commission d’experts;
 1
 
 413.322.1
+e) la commission de la division technique.
+Règlement
+interne et
+directives
 
-SECTION 2 : Admission et fréquentation des cours
-Inscription
+Art. 4 1 Les tâches des organes de l’Ecole sont précisées dans le règlement
+interne de l’Ecole validé par le Centre jurassien d'enseignement et de
+formation.
+2 La direction de la division peut, dans le cadre fixé par le présent règlement
 
-Art. 5 Les demandes d'admission, accompagnées si nécessaire de pièces
-justificatives, doivent être adressées à la direction de l'Ecole technique dans
-le délai fixé.
+et le règlement interne de l’Ecole, adopter des directives concernant
+l’organisation et le fonctionnement de l’Ecole ou précisant le déroulement des
+différentes étapes de la formation.
+SECTION 2 : Etudes
+Organisation de
+la formation
 
-Pré-requis
+Art. 5 1 L’Ecole comprend des voies de formation à plein temps ou en emploi.
+2 Elle peut, avec l’accord du Département de la Formation, de la Culture et
 
-Art. 6 Le candidat à l'admission doit justifier d'un certificat fédéral de capacité
-dans un domaine technique ou d'une formation jugée équivalente.
+des Sports, exploiter une filière à temps partiel, ouvrir des cours à option et
+postgrades ou des formations en rapport avec les nouvelles technologies.
+3
 
+La formation est organisée en modules théoriques et pratiques qui
+contiennent une ou plusieurs branches.
+4 La direction de la division est compétente pour définir les aménagements
+
+organisationnels et les équivalences liés à la formation.
+Destinataires
+
+Art. 6 Les cours s’adressent aux personnes disposant d’une formation de
+base correspondant à la filière visée et mentionnée dans le plan d’étude cadre
+fédéral, désireuses d’acquérir des compétences dans le domaine technique
+en vue d’assumer des tâches à responsabilité dans l’industrie et les services.
+
+Contenu de la
+formation
+
+Art. 7 1 La formation de technicien diplômé ES à plein temps comprend les
+étapes suivantes :
+a) les modules théorique et pratiques des quatre premiers trimestres ;
+b) le stage en entreprise;
+c) les modules théoriques et pratiques du sixième au huitième trimestre;
+d) le travail de diplôme à la fin du huitième trimestre.
+
+2
+
+413.322.1
+
+2 La
+
+formation de technicien diplômé ES en emploi comprend les étapes
+suivantes :
+a) les modules théoriques et pratiques des six semestres;
+b) le travail de diplôme après le sixième semestre.
+Le plan de formation, la grille horaire et l’organisation des stages en
+entreprise sont définis par la direction de la division sur la base du plan
+d’étude cadre fédéral.
+3
+
+Evaluation
+
+Art. 8 1 Les travaux personnels des étudiants, les travaux écrits et oraux des
+branches ainsi que les moyennes sont évalués et exprimés au moyen de
+notes chiffrées s’échelonnant de 1 à 6, 6 étant la meilleure note et 1 la plus
+mauvaise.
+2 Les notes sont arrondies au demi-point.
+
+Attestation
+
+Art. 9 Pour les branches sans note, l’étudiant doit obtenir une attestation
+selon laquelle il a répondu aux exigences définies dans un cahier des charges
+initial.
+
+Notes de
+branche
+
+Art. 10 1 Les notes de branche sont la moyenne arithmétique simple des
+notes obtenues aux travaux et évaluations des connaissances effectués dans
+les branches du module.
+2 Les notes de branches pondérées résultent de la multiplication de la note de
+
+branche avec le facteur de pondération de la branche.
+Acquisition des
+modules
+
+Art. 11 L’aquisition des modules est établie selon le mode de calcul et les
+conditions cumulatives ci-dessous :
+a) la moyenne des notes de branche pondérées du module doit être égale ou
+supérieure à 4;
+b) toutes les attestations des branches sans note du module ont été
+acquises;
+c) le taux de fréquentation global du module est de 90 % au minimum.
+
+3
+
+413.322.1
+
+SECTION 3 : Conditions d’admission
 Admission
 
-Art. 7 1 La direction de l'Ecole technique décide de l'admission des candidats,
-conformément au règlement de la commission de surveillance du Centre
-professionnel de Porrentruy en la matière.
+Art. 12 1 Les titulaires d’un certificat fédéral de capacité sont admis à l’Ecole
+dans la limite des places disponibles, à condition que celui-ci figure dans la
+liste des certificats fédéraux de capacité correspondants à la filière visée
+figurant dans les annexes du plan d’étude cadre fédéral.
+Les candidats doivent respecter les conditions d’inscription de l’Ecole
+comprenant au minimum le paiement de la finance et le respect du délai
+d’inscription, ainsi que la remise d’un dossier de postulation détaillé.
 2
 
-Les admissions sont ratifiées par la commission technique du Centre
-professionnel de Porrentruy.
-Fréquentation
-des cours
-
-Art. 8 1 Les étudiants ont l’obligation de suivre tous les cours prévus au
-programme d’enseignement. Cette obligation est attestée par les membres du
-corps enseignant dans un registre.
-2
-
-Les étudiants ont l’obligation de subir toutes les épreuves et tous les
-examens organisés durant la formation.
-
+L’admission définitive intervient après un entretien avec la direction de
+l’Ecole.
 3
 
-La direction de l’Ecole technique peut, pour des raisons d’ordre pédagogique
-ou didactique, déroger à ces obligations. Dans ce cas, les modalités de
-fonctionnement de la branche seront indiquées par écrit aux étudiants.
+Autres titres
 
+Art. 13 1 Les titulaires d’une maturité professionnelle sont admis pour autant
+que le certificat fédéral de capacité obtenu auparavant figure dans la liste des
+certificats fédéraux de capacité correspondant à la filière visée figurant dans
+les annexes du plan d’étude cadre fédéral.
+2 Les titulaires d'autres certificats de capacité et d'autres diplômes du degré
+
+secondaire II sont admis s'ils peuvent, dans le cadre d'un test d'aptitude,
+attester qu'ils possèdent les connaissances de base requises et justifier d'une
+expérience professionnelle d'une année au moins accomplie dans un champ
+professionnel correspondant avant l'admission dans la filière de formation.
+3 L'admission s'effectue dans la limite des places disponibles. L'article 12 est
+
+applicable au surplus.
+Titre étranger
+
+Art. 14 1 Les titulaires d’un titre étranger reconnu équivalent peuvent déposer
+un dossier de candidature sur lequel la direction de l’Ecole se prononcera.
+2 L’article 12 est applicable au surplus.
+
+Mise à niveau
+
+Art. 15 Un cours facultatif de mise à niveau des branches mathématiques et
+français peut être proposé chaque année aux candidats.
+SECTION 4 : Conditions de promotion
+
+Promotion
+
+Art. 16 Les conditions de promotion sont définies dans le règlement interne
+de l’Ecole.
 4
-
-En cas d’absences répétées sans motifs valables ou de manque d’assiduité
-manifeste, la commission de surveillance peut, sur préavis de la direction de
-l’Ecole technique, prononcer le renvoi d’un étudiant.
-SECTION 3 : Organisation des études
-Filières et durées
-
-Art. 9 1 Le Département de l'Economie détermine, sur proposition de la
-commission de surveillance, les filières enseignées.
-2
-
-La formation en cours d'emploi comprend six semestres plus huit semaines
-de travail de diplôme.
-
-2
 
 413.322.1
-3
 
-La formation à plein temps comprend quatre semestres plus six semaines
-de travail de diplôme.
-4
+SECTION 5 : Stage, travail de diplôme et obtention du diplôme
+Obtention du
+diplôme
 
-Le nombre de périodes enseignées figure dans les plans de formation. Il doit
-satisfaire à la réglementation fédérale en la matière.
+Art. 17 1 Les conditions pour l’obtention du diplôme sont :
+ obtenir la validation de tous les modules;
+ obtenir la validation du stage en entreprise;
+ obtenir au minimum la note 4 au travail de diplôme.
+2 La vérification de ces conditions est effectuée au terme de la procédure de
+
+qualification.
+Stage
+
+Art. 18 1 Pour les formations à plein temps, le stage en entreprise d’une
+durée minimale de neuf semaines a pour but de mettre en pratique les
+connaissances et compétences acquises par l’étudiant.
+2 L’organisation et le suivi de stage sont du ressort de l’Ecole, qui collabore à
+
+cette fin avec un répondant désigné par l’entreprise.
+3 La
+
+validation du stage s’appuie sur le rapport de suivi de stage établi
+conjointement par les répondants de l’Ecole et de l’entreprise, sur le bilan de
+stage rédigé par l’étudiant, ainsi que sur la présentation de ce bilan par
+l’étudiant au terme du stage.
+4 L’étudiant qui n’obtient pas la validation du stage doit refaire un stage pour
+
+pouvoir poursuivre sa formation.
+Travail de
+diplôme
+
+Art. 19 1 Le travail de diplôme permet de contrôler si, dans un cadre défini et
+dans un laps de temps limité, l’étudiant est capable de mener à chef un projet
+ou une étude d’une manière claire, rationnelle et conforme aux besoins de la
+pratique.
+2 Il
+
+est en principe réalisé en entreprise. Le sujet de travail est validé par
+l’Ecole après discussion avec l’entreprise au travers d’un cahier des charges.
+3 Le travail de diplôme est examiné par deux experts, dont l’un est externe à
+
+l’Ecole. Ceux-ci sont désignés par la direction de l’Ecole.
+4 La note finale du travail de diplôme est calculée sur la base de l'évaluation
+
+du dossier remis par l'étudiant et de l'évaluation de la défense orale du travail.
+
 5
 
-Programmecadre
+413.322.1
 
-Une période d'enseignement correspond à 45 minutes.
+Examen final
 
-Art. 10 1 Pour chaque filière enseignée, la direction de l'Ecole technique
-établit un plan de formation fixant les branches d'enseignement et précisant
-pour chacune d'elles la dotation horaire.
-2
-
-Les plans de formation sont adaptés à l'évolution scientifique, économique,
-technique, sociale, méthodologique et didactique.
-3
-
-La direction de l'Ecole technique arrête la liste des branches d'examen.
-
-4
-
-Un programme d'enseignement spécifique, arrêté par la direction de l'Ecole
-technique et les enseignants, définit les objectifs pour les branches qui
-figurent au plan de formation.
-Branches
-
-Art. 11 1 Les plans de formation comportent des branches générales,
-comprenant la culture générale et les connaissances de base, et des
-branches techniques et de spécialisations.
-2
-
-Pour chaque groupe de branches, le nombre minimum de leçons doit
-satisfaire à la réglementation fédérale en la matière.
-
-SECTION 4 : Examens
-Examens
-
-Art. 12 1 La formation s'achève par un examen final constitué d'épreuves
-écrites et/ou orales, ainsi que par un travail de diplôme. Un examen préalable
-peut être organisé au cours des études.
-2
-
-La direction de l'Ecole technique est responsable de l'organisation des
-examens.
-3
-
-Les documents relatifs aux examens sont ratifiés par la commission de
-surveillance ou, sur délégation de cette dernière, par la commission
+Art. 20 1 L'examen final permet de contrôler si l'étudiant a acquis les
+connaissances nécessaires à la pratique de la profession, ainsi que les
+compétences pour conduire un projet concret dans le domaine de la
 technique.
-3
+2 Au cours de l'examen final, l'étudiant procède à la défense orale de son
+
+travail de diplôme.
+3 L'examen final est organisé par l'Ecole. Il est mené par deux experts
+
+au
+
+moins, dont l'un est externe à l'Ecole.
+Absence à
+l'examen
+
+Art. 21 A moins qu’elle ne soit dûment justifiée, en particulier par un certificat
+médical en cas de maladie ou d’accident, l’absence à un examen est
+assimilée à un échec.
+
+Fraude
+
+Art. 22 Toute fraude ou tentative de fraude lors de la procédure de
+qualification entraîne l’exclusion immédiate du candidat. Ce dernier est réputé
+avoir échoué.
+
+Echec au travail
+de diplôme
+
+Art. 23 1 Si la note obtenue au travail de diplôme est inférieure à 4, les
+experts décident si le travail peut faire l'objet d'une remédiation ou si un
+nouveau travail doit être réalisé.
+2 En cas de réalisation d'un nouveau travail, une nouvelle période est fixée
+
+d'un commun accord entre la direction de l'Ecole et l'étudiant. La présentation
+du nouveau travail doit intervenir dans un délai de deux ans à partir de la
+signification de l'échec à l'étudiant.
+3 Le travail de diplôme ne peut être répété qu'une seule fois.
+
+SECTION 6 : Voies de droit
+Voies de droit
+
+Art. 24 Les décisions prises en vertu du présent règlement sont sujettes à
+opposition et à recours conformément aux dispositions du Code de procédure
+administrative4).
+
+6
 
 413.322.1
 
-Diplôme
-
-Art. 13 Le Département de l'Economie délivre le diplôme de "technicien ET"
-au candidat qui a achevé avec succès sa formation. Le diplôme est
-accompagné d'une attestation de notes délivrée par le Service de la formation
-professionnelle.
-SECTION 5 : Ecolage
-
-Ecolage
-
-Art. 14 Les étudiants paient un écolage semestriel dont le montant est fixé
-par le Département de l'Economie, ainsi qu'une contribution aux frais de
-matériel d'enseignement.
-SECTION 6 : Réglementation particulière
-
-Réglementation
-particulière
-
-Art. 15
-Les conditions d'admission, de promotion, l'organisation des
-épreuves d'examens et du travail de diplôme font l'objet d'un règlement
-particulier de la commission de surveillance.
-SECTION 7 : Voies de droit
-
-Voies de droit
-
-Art. 16 Les décisions prises en application du présent règlement sont
-sujettes à opposition et à recours conformément aux dispositions du Code de
-procédure administrative5).
-SECTION 8 : Dispositions finales
-
+SECTION 7 : Dispositions finales
 Abrogation
 
-Art. 17 Le présent règlement abroge le règlement d'organisation des études
-de l'Ecole technique de Porrentruy du 22 décembre 1994.
+Art. 25 1 Le règlement du 23 février 2004 concernant l’organisation des
+études à l’Ecole technique de Porrentruy est abrogé.
 
 Entrée en
 vigueur
 
-Art. 18 Le présent règlement prend effet le 1er octobre 2003.
-Delémont, le 23 février 2004
+2 Le présent règlement entre en vigueur le 1 er novembre 2015.
 
-DEPARTEMENT DE L'ECONOMIE
-Le ministre : Jean-François Roth
+Delémont, le 8 octobre 2015
 
-4
+DEPARTEMENT DE LA FORMATION
+DE LA CULTURE ET DES SPORTS
+La Ministre : Elisabeth Baume-Schneider
 
-413.322.1
 1)
 2)
 3)
 4)
-5)
 
-RSJU 413.11
+RS 412.101.61
 RSJU 413.322
-RS 412.10
-RS 412.106.0
+RSJU 412.11
 RSJU 175.1
 
-5
+7
+
+413.322.1
+
+8
