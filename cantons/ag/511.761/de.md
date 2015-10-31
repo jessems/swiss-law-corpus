@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "511.761"
 title: "Kantonale Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/511.761/versions/1554/show_as_json"
+version: "2015-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/511.761/versions/2144/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1047"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonale Verordnung über die Wehrpflichtersatzabgabe
 
 (WPEV-AG)
 
-Vom 05.05.2004 (Stand 01.01.2013)
+Vom 05.05.2004 (Stand 01.11.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die Art. 22 Abs. 4 und 33 Abs. 2 des Bundesgesetzes über die Wehrpflichtersatzabgabe (WPEG) vom 12. Juni 1959[^1] sowie Art. 47 Abs. 2 der Verordnung über die Wehrpflichtersatzabgabe (WPEV) vom 30. August 1995[^2], \*
+gestützt auf Art. 22 Abs. 4 des Bundesgesetzes über die Wehrpflichtersatzabgabe (WPEG) vom 12. Juni 1959[^1] sowie § 91 Abs. 2<sup>bis</sup> lit. a der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -48,6 +48,8 @@ beschliesst:
 
 <sup>1</sup> Kantonale Rekurskommission im Sinne von Art. 31 Abs. 1 WPEG ist das Spezialverwaltungsgericht. \*
 
+<sup>2</sup> Es entscheidet auf Antrag der Wehrpflichtersatzverwaltung über Pass- und Schriftensperren gemäss Art. 49 Abs. 2 WPEV. \*
+
 ###### § 6 \* …
 
 ###### § 7 \* Erlass
@@ -62,7 +64,7 @@ beschliesst:
 
 ###### § 9 Aufhebung bisherigen Rechts, Inkrafttreten
 
-<sup>1</sup> Die Aargauische Verordnung über den Wehrpflichtersatz vom 11. Februar 1998[^3] wird aufgehoben.
+<sup>1</sup> Die Aargauische Verordnung über den Wehrpflichtersatz vom 11. Februar 1998[^2] wird aufgehoben.
 
 <sup>2</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli 2004 in Kraft.
 
@@ -94,6 +96,8 @@ i.V. Meier
 | 27.06.2012 | 01.01.2013 | § 5 | Titel geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 5 Abs. 1 | geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-09 |
+| 19.08.2015 | 01.11.2015 | Ingress | geändert | 2015/5-04 |
+| 19.08.2015 | 01.11.2015 | § 5 Abs. 2 | eingefügt | 2015/5-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -101,15 +105,16 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 05.05.2004 | 01.07.2004 | Erstfassung | 2004 S. 54 |
 | Ingress | 21.10.2009 | 01.01.2010 | geändert | 2009 S. 347 |
+| Ingress | 19.08.2015 | 01.11.2015 | geändert | 2015/5-04 |
 | § 2 | 21.10.2009 | 01.01.2010 | aufgehoben | 2009 S. 347 |
 | § 3 Abs. 2 | 21.10.2009 | 01.01.2010 | geändert | 2009 S. 347 |
 | § 5 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
 | § 5 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 5 Abs. 2 | 19.08.2015 | 01.11.2015 | eingefügt | 2015/5-04 |
 | § 6 | 21.10.2009 | 01.01.2010 | aufgehoben | 2009 S. 347 |
 | § 7 | 21.10.2009 | 01.01.2010 | totalrevidiert | 2009 S. 347 |
 | § 7 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 8 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 
 [^1]: SR 661
-[^2]: SR 661.1
-[^3]: AGS 1998 S. 100, 103
+[^2]: AGS 1998 S. 100, 103
