@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20151001-fr-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20151101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er octobre 2015)
+du 26 octobre 2011 (Etat le 1er novembre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -142,7 +142,8 @@ Art. 6
 
 916.01
 
-Droits de douane applicables aux céréales pour l’alimentation humaine
+Droits de douane applicables aux céréales pour l’alimentation
+humaine
 
 1 Le droit de douane applicable aux céréales du contingent tarifaire no 27, des numéros tarifaires 1001.9921, 1002.9021, 1007.9021, 1008.1021, 1008.2921, 1008.4021,
 1008.5021, 1008.6031 et 1008.9023, est fixé par l’OFAG.10
@@ -1117,8 +1118,9 @@ Annexe 133
 
 Liste des droits de douane applicables lors de l’importation des
 produits agricoles, avec indication du régime du PGI, des valeurs
-indicatives d’importation, des dispositions spécifiques aux marchés, des groupes de prix-seuil et des contingents tarifaires ou
-des contingents tarifaires partiels
+indicatives d’importation, des dispositions spécifiques aux
+marchés, des groupes de prix-seuil et des contingents tarifaires
+ou des contingents tarifaires partiels
 1. Marché des équidés
 L’importation des équidés mentionnés ci-après ne requiert pas de PGI.
 Les dispositions spécifiques au marché sont réglées à l’art. 27.
@@ -7897,10 +7899,10 @@ Annexe 234
 (art. 4 et 28)
 
 Droits de douane applicables aux marchés des semences
-des céréales, des aliments pour animaux, des oléagineux, des
-marchandises dont les sous-produits de transformation servent à
-l’alimentation des animaux et des céréales secondaires pour
-l’alimentation humaine
+des céréales, des aliments pour animaux, des oléagineux,
+des marchandises dont les sous-produits de transformation
+servent à l’alimentation des animaux et des céréales secondaires
+pour l’alimentation humaine
 Numéro
 tarifaire
 
@@ -7954,42 +7956,42 @@ douane par tarifaire
 
 4.70
 3.70
-11.00 *
-1.10 *
-10.00 *
 10.00 *
 1.00 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
 10.00 *
-10.00 *
-1.00 *
-11.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.60
-1.60
-1.40 *
-3.45 *
+1.50 *
+1.50 *
+1.40
+3.20 *
 42.00
-0.50
-15.00 *
-16.00 *
-16.00 *
+0.25 *
+15.00
+16.00
+16.00
 0.20
-16.00 *
+16.00
 3.00
-0.50
+0.45 *
 57.00
-16.00 *
-18.00
-19.00 *
-21.00
+16.00
+17.00 *
+19.00
 20.00 *
-23.00
-17.70
+20.00
+22.00 *
+16.70 *
 
 0508.0091
 0708.9010
@@ -8037,16 +8039,16 @@ douane par tarifaire
 [1]
 
 4.70
-10.00 *
-1.10 *
-11.00 *
-10.00 *
+9.00 *
 1.00 *
 10.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
 10.00 *
-1.00 *
-10.00 *
-11.00 *
 0.00
 0.00
 0.00
@@ -8056,24 +8058,24 @@ douane par tarifaire
 40.00
 55.00
 51.50
-16.00 *
-0.35
+16.00
+0.20 *
 43.00
-1.50 *
+1.50
 0.00
 0.00
-16.00 *
+16.00
 0.00
 0.10
-16.00 *
-16.00 *
 16.00
-25.35 *
-17.00 *
-21.00
-14.70
-21.00
-20.60
+16.00
+15.00 *
+25.35
+17.00
+20.00 *
+13.70 *
+20.00 *
+20.35 *
 
 0511.9110
 0709.9991
@@ -8121,43 +8123,43 @@ douane par tarifaire
 [1]
 
 0.00
-15.00 *
-11.00 *
+15.00
+10.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
 10.00 *
 1.00 *
-10.00 *
-10.00 *
-1.00 *
-10.00 *
-11.00 *
-1.10 *
 0.00
 0.00
 0.00
 0.00
 0.00
-16.00 *
-16.00 *
-16.00 *
-7.50 *
-15.00 *
-16.00 *
-3.75 *
-16.00 *
-16.00 *
-16.00 *
+16.00
+16.00
+16.00
+7.00 *
+14.00 *
+16.00
+3.75
+16.00
+16.00
+16.00
 3.00
 0.00
-16.00 *
 16.00
+15.00 *
 16.00
-0.50
-17.00 *
+0.45 *
+17.00
 1.70
+20.00
+20.30 *
+20.00
 20.00 *
-20.55
-20.00 *
-21.00
 
 0511.9911
 0712.9070
@@ -8205,46 +8207,46 @@ douane par
 [1]
 
 3.70
-15.00 *
-11.00 *
+15.00
+10.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
 1.00 *
 10.00 *
-10.00 *
-1.00 *
-10.00 *
-10.00 *
-1.10 *
-11.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
+15.00 *
+15.00 *
+14.00
+0.40 *
+2.10 *
+1.00 *
 16.00
-16.00
-14.00 *
-0.45 *
-2.25 *
-2.00
-16.00 *
 0.00
 0.00
 7.00
 0.10
-16.00 *
 16.00
-0.50
+15.00 *
+0.45 *
 1.60
-21.00
+20.00 *
 19.00
-21.00
-27.50 *
+20.00 *
+27.50
 0.00
-23.00
-23.00 *
+22.00 *
+22.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 21 sept. 2015, en vigueur depuis le
-1er oct. 2015 (RO 2015 3709).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 19 oct. 2015, en vigueur depuis le
+1er nov. 2015 (RO 2015 4055).
 
 916.01
 
@@ -8314,11 +8316,11 @@ douane par tarifaire
 (CHF)
 [1]
 
-24.95 *
+24.55 *
 7.00
-24.95 *
+24.55 *
 2.70
-13.70 *
+12.70 *
 2.70
 0.00
 3.70
@@ -8430,9 +8432,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-27.00
-30.40 *
-23.00 *
+26.00 *
+30.40
+22.00 *
 0.00
 0.00
 3.70
@@ -8546,9 +8548,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-20.55
-20.00
-26.00
+20.30 *
+19.00 *
+25.00 *
 8.70
 9.70
 4.70
@@ -8662,12 +8664,12 @@ douane par
 (CHF)
 [1]
 
-17.70
+16.70 *
 0.70
 2.70
 10.70
 1.70
-2.00
+0.00 *
 3.70
 0.10
 0.10
@@ -8813,12 +8815,12 @@ douane par tarifaire
 8.70
 0.00
 0.00
-4.00 *
+4.00
 0.00
 0.00
 0.00
 7.00
-161.45
+161.40 *
 11.70
 0.00
 
@@ -8860,12 +8862,12 @@ douane par tarifaire
 0.00
 6.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 2.70
 3.00
-10.00 *
+9.50 *
 17.70
 
 1513.2991
@@ -8908,10 +8910,10 @@ douane par
 15.00
 0.00
 0.00
-7.00 *
+7.00
 0.00
-10.00 *
-10.00 *
+9.50 *
+9.50 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -9002,9 +9004,9 @@ Contingent tarifaire
 36
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I de l’O de
-l’OFAG du 27 avr. 2015 (RO 2015 1209), le ch. I de l’O du 20 mai 2015 (RO 2015 1759)
-et le ch. I de l’O de l’OFAG du 10 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO
-2015 3625).
+l’OFAG du 27 avr. 2015 (RO 2015 1209), le ch. I de l’O du 20 mai 2015 (RO 2015
+1759), le ch. I des O de l’OFAG du 10 sept. 2015 (RO 2015 3625) et du 12 oct. 2015, en
+vigueur depuis le 1er nov. 2015 (RO 2015 4053).
 Applicable à partir du 1er juil. 2012.
 
 63
@@ -9304,11 +9306,14 @@ Augmentation temporaire du contingent tarifaire pour
 2015: au 15 mai
 Augmentation temporaire du contingent tarifaire
 pour 2015: au 1er octobre
+Augmentation temporaire du contingent tarifaire
+pour 2015: au 1er novembre
 Produits à base de pommes de terre
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
 
 66
@@ -9323,6 +9328,7 @@ Contingent tarifaire
 18 250
 2 000
 1 500
+15 000
 4 000
 
 O sur les importations agricoles
