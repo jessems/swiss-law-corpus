@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Loi du 13 décembre 2002 sur l'Assemblée fédérale (Loi sur le Parlement, LParl)"
 short: "LParl"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20150701-fr-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20151101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’Assemblée fédérale
 171.10
 
 (Loi sur le Parlement, LParl)
-du 13 décembre 2002 (Etat le 1er juillet 2015)
+du 13 décembre 2002 (Etat le 1er novembre 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 164, al. 1, let. g, de la Constitution1,
@@ -832,11 +832,11 @@ b.
 elle charge le Conseil fédéral:
 1. d’établir une planification ou de modifier les priorités d’une planification,
 2. de fixer les objectifs stratégiques des entités devenues autonomes ou de
-les modifier;31
+les modifier;
 
 c.
 
-elle prend des décisions de principe ou de planification.
+elle prend des décisions de principe ou de planification.31
 
 2 Les arrêtés de principe et de planification sont des décisions préliminaires qui
 
@@ -2944,7 +2944,7 @@ Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Droit parlementaire. Mod
 diverses), en vigueur depuis le 2 mars 2009 (RO 2009 725; FF 2008 1687 2813).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007 (Caractère contraignant de la
 motion), en vigueur depuis le 26 mai 2008 (RO 2008 2113; FF 2007 1379 2025). Voir
-aussi la disp. trans. de cette mod., à la fin du présent texte.
+aussi la disp. trans. de cette mod. à la fin du texte.
 
 41
 
@@ -3707,10 +3707,16 @@ interroger, sous réserve de l’accord du Conseil fédéral, une personne au se
 
 2 Elles peuvent se voir refuser des informations:
 
-a.113 qui concernent les procédures de co-rapport et les séances du Conseil fédéral;
-b.114 qui sont classées secrètes pour des raisons relevant de la sécurité de l’Etat ou
+a.
+
+qui concernent les procédures de co-rapport et les séances du Conseil fédéral;
+
+b.
+
+qui sont classées secrètes pour des raisons relevant de la sécurité de l’Etat ou
 du renseignement, ou dont la prise de connaissance par des personnes non
-autorisées peut porter un grave préjudice aux intérêts du pays.
+autorisées peut porter un grave préjudice aux intérêts du pays.113
+
 3 Elles prennent toutes mesures appropriées pour garantir le maintien du secret. Elles
 peuvent notamment prévoir que les informations soumises au secret de fonction
 conformément à l’art. 8 sont communiquées uniquement à une sous-commission.
@@ -3731,9 +3737,6 @@ fondé sur l’al. 2, il est en désaccord avec une commission sur son droit à 
 113
 
 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
-des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
-FF 2011 1727 1749).
-114 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Précision du droit à l’information
 des commissions de surveillance), en vigueur depuis le 1er nov. 2011 (RO 2011 4537;
 FF 2011 1727 1749).
 
@@ -3767,11 +3770,10 @@ sidentiels des conseils et les commissions compétentes en matière de politique
 commissions compétentes.
 3 Le Conseil fédéral consulte les commissions compétentes en matière de politique
 
-extérieure sur les orientations principales et sur les directives ou lignes directrices
-concernant un mandat pour des négociations internationales importantes avant
-d’adopter ou de modifier ce mandat. Le Conseil fédéral informe ces commissions de
-l’état d’avancement des travaux dans la perspective des orientations prises et de
-l’avancement des négociations.
+extérieure sur les orientations principales, sur les modifications prévues de la configuration du réseau diplomatique et consulaire suisse à l’étranger et sur les directives
+ou lignes directrices concernant un mandat pour des négociations internationales
+importantes avant d’adopter ou de modifier ce mandat. Le Conseil fédéral informe
+ces commissions de l’état d’avancement des travaux dans la perspective des orientations prises et de l’avancement des négociations.114
 3bis Le Conseil fédéral consulte les commissions compétentes avant d’appliquer à
 titre provisoire un traité international dont l’approbation relève de l’Assemblée
 fédérale. Il renonce à l’application à titre provisoire si les commissions compétentes
@@ -3785,15 +3787,17 @@ commissions respectives.
 missions compétentes peuvent demander au Conseil fédéral qu’il les informe ou les
 consulte.
 
-115
+114
 
-54
-
-Introduit par le ch. I 2 de la LF du 8 oct. 2004 sur l’application à titre provisoire de traités
+Nouvelle teneur selon le ch. III 1 de l’annexe à la L du 26 sept. 2014 sur les Suisses de
+l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+115 Introduit par le ch. I 2 de la LF du 8 oct. 2004 sur l’application à titre provisoire de traités
 internationaux (RO 2005 1245; FF 2004 703 939). Nouvelle teneur selon le ch. I 2 de la
 LF du 26 sept. 2014 sur la compétence de conclure des traités internationaux de portée
 mineure et application provisoire des traités internationaux, en vigueur depuis le
 1er mai 2015 (RO 2015 969; FF 2012 6959).
+
+54
 
 L sur le Parlement
 
