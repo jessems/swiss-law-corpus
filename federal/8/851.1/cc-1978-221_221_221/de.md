@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/221_221_221"
 title: "Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)"
 short: "ZUG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20130101-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/221_221_221/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-221_221_221-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für die Unterstützung Bedürftiger
 851.1
 
 (Zuständigkeitsgesetz, ZUG)1
-vom 24. Juni 1977 (Stand am 1. Januar 2013)
+vom 24. Juni 1977 (Stand am 1. November 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 48 der Bundesverfassung2,
@@ -31,10 +31,11 @@ Art. 1
 
 der sich in der Schweiz aufhält, zuständig ist.
 2 Es regelt den Ersatz von Unterstützungskosten unter den Kantonen.
-3 Die Unterstützung von Auslandschweizern richtet sich nach dem Bundesgesetz
+3 Die
 
-vom 21. März 19734 über Fürsorgeleistungen an Auslandschweizer, die Unterstützung Asylsuchender, Flüchtlinge, Schutzbedürftiger, vorläufig Aufgenommener und
-Staatenloser nach besonderen Erlassen5 des Bundes.6
+Unterstützung von Auslandschweizern richtet sich nach dem Auslandschweizergesetz vom 26. September 20144, die Unterstützung Asylsuchender, von
+Flüchtlingen, Schutzbedürftiger, vorläufig Aufgenommener und Staatenloser nach
+besonderen Erlassen5 des Bundes.6
 
 2. Kapitel: Begriffe
 Art. 2
@@ -54,12 +55,12 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 3
 BBl 1976 III 1193
 4
-SR 852.1
+SR 195.1
 5
-Vgl. SR 142.31, 855.1
+SR 142.31, SR 855.1
 6
-Fassung gemäss Anhang Ziff. 2 des Asylgesetzes vom 26. Juni 1998, in Kraft seit
-1. Okt. 1999 (AS 1999 2262; BBl 1996 II 1).
+Fassung gemäss Anhang Ziff. III 6 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
 7
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
@@ -68,7 +69,7 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 
 851.1
 
-Personen in der Schweiz
+Unterstützung bedürftiger Personen in der Schweiz
 
 2 Die Bedürftigkeit wird nach den am Unterstützungsort geltenden Vorschriften und
 
@@ -195,7 +196,7 @@ Fassung gemäss Anhang Ziff. 33 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Per
 
 851.1
 
-Personen in der Schweiz
+Unterstützung bedürftiger Personen in der Schweiz
 
 Art. 815
 
@@ -306,13 +307,14 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 Ursprünglich Abs. 2.
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 1328; BBl 1990 I 49).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990, mit Wirkung seit 1. Juli 1992
+(AS 1991 1328; BBl 1990 I 49).
 
 5
 
 851.1
 
-Personen in der Schweiz
+Unterstützung bedürftiger Personen in der Schweiz
 
 2. Kapitel: Kostenersatzpflicht
 1. Abschnitt: Ersatzpflicht des Wohnkantons
@@ -364,8 +366,10 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 1328; BBl 1990 I 49).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 1328; BBl 1990 I 49).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990, mit Wirkung seit 1. Juli 1992
+(AS 1991 1328; BBl 1990 I 49).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990, mit Wirkung seit 1. Juli 1992
+(AS 1991 1328; BBl 1990 I 49).
 
 Zuständigkeitsgesetz
 
@@ -429,7 +433,7 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 851.1
 Art. 22
 
-Personen in der Schweiz
+Unterstützung bedürftiger Personen in der Schweiz
 
 Heimschaffung
 
@@ -518,16 +522,18 @@ Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 1328; BBl 1990 I 49).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990, mit Wirkung seit 1. Juli 1992
+(AS 1991 1328; BBl 1990 I 49).
 Eingefügt durch Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 (AS 1991 1328; BBl 1990 I 49).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990 (AS 1991 1328; BBl 1990 I 49).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 1990, mit Wirkung seit 1. Juli 1992
+(AS 1991 1328; BBl 1990 I 49).
 
 9
 
 851.1
 
-Personen in der Schweiz
+Unterstützung bedürftiger Personen in der Schweiz
 
 4. Kapitel: Richtigstellung
 Art. 28
@@ -640,7 +646,7 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 1990, in Kraft seit 1. Juli 1992
 851.1
 Art. 34
 
-Personen in der Schweiz
+Unterstützung bedürftiger Personen in der Schweiz
 
 Beschluss und Beschwerde
 
@@ -725,7 +731,7 @@ Datum des Inkrafttretens: 1. Januar 197948
 
 48
 
-BRB vom 16. Jan. 1978 (AS 1978 212)
+BRB vom 16. Jan. 1978
 
 13
 
@@ -733,4 +739,4 @@ BRB vom 16. Jan. 1978 (AS 1978 212)
 
 14
 
-Personen in der Schweiz
+Unterstützung bedürftiger Personen in der Schweiz
