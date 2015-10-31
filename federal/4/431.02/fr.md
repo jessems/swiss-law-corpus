@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (Loi sur l'harmonisation de registres, LHR)"
 short: "LHR"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20120101-fr-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20151101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et d’autres registres officiels de personnes
 431.02
 
 (Loi sur l’harmonisation de registres, LHR)
-du 23 juin 2006 (Etat le 1er janvier 2012)
+du 23 juin 2006 (Etat le 1er novembre 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 38, al. 1, 39, al. 1, 40, al. 2, 65, al. 2, 121, al. 1 et 122, al. 1,
@@ -72,7 +72,8 @@ a.
 
 le registre informatisé de l’état civil (Infostar), tenu par les cantons et exploité par l’Office fédéral de la justice;
 
-b.3 le système d’information central sur la migration (SYMIC) de l’Office fédéral des migrations;
+b.3 le système d’information central sur la migration (SYMIC) du Secrétariat
+d’Etat aux migrations4;
 RO 2006 4165
 
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
@@ -82,29 +83,26 @@ RS 101
 FF 2006 439
 3
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+4
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 1
 
 431.02
+c.
 
 Statistique
 
-c.
-
 le système d’information Ordipro du Département fédéral des affaires étrangères;
 
-d.
-
-le rôle d’immatriculation des représentations diplomatiques et consulaires
-suisses à l’étranger géré dans le système d’information Administration en
-réseau des Suisses de l’étranger (VERA) du Département fédéral des affaires
-étrangères;
-
+d.5 le système d’information Administration en réseau des Suisses de l’étranger
+(E-VERA6) du Département fédéral des affaires étrangères;
 e.
 
 le registre central des assurés, le registre central des rentes et le registre central des prestations en nature de la Centrale de compensation;
 
-f.4
+f.7
 
 le registre des prestations complémentaires de la Centrale de compensation.
 
@@ -125,7 +123,9 @@ Définitions
 
 Au sens de la présente loi, on entend par:
 
-4
+5
+6
+7
 
 2
 
@@ -166,16 +166,20 @@ f.
 caractère: caractéristique d’une personne ou d’une chose pouvant être
 décrite objectivement et enregistrée;
 
-g.
-
-modalité: valeur concrète que peut prendre un caractère;
-
+Nouvelle teneur selon le ch. III 3 de l’annexe à la L du 26 sept. 2014 sur les Suisses de
+l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+La désignation a été adaptée au 1er sept. 2016 en application de l’art. 12 al. 2 de la L du
+18 juin 2004 sur les publications officielles (RS 170.512).
 Introduite par le ch. 1 de l’annexe à la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
-Harmonisation de registres
+L sur l’harmonisation de registres
 
 431.02
+
+g.
+
+modalité: valeur concrète que peut prendre un caractère;
 
 h.
 
@@ -193,7 +197,7 @@ Tâche de l’office
 1 L’office définit les identificateurs et les caractères mentionnés aux art. 6, let. b à t,
 
 7 et 13, al. 2, ainsi que les modalités, les nomenclatures et les listes de codes correspondantes. Les données relatives à l’état civil des personnes sont inscrites dans les
-registres conformément aux art. 39 à 49 du code civil5.
+registres conformément aux art. 39 à 49 du code civil8.
 2 En élaborant les normes, l’office tient compte des exigences et des besoins des
 
 cantons, des communes et des services fédéraux qui tiennent ou utilisent les registres
@@ -221,13 +225,13 @@ Contenu minimal
 Les registres des habitants contiennent au minimum, pour chaque personne établie
 ou en séjour, les données relatives aux identificateurs et aux caractères suivants:
 
-5
-6
+8
+9
 
 a.
 
 numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
-sur l’assurance-vieillesse et survivants (LAVS)6;
+sur l’assurance-vieillesse et survivants (LAVS)9;
 
 b.
 
@@ -249,7 +253,6 @@ nom officiel de la personne et autres noms enregistrés à l’état civil;
 f.
 
 totalité des prénoms cités dans l’ordre exact;
-
 RS 210
 RS 831.10
 
@@ -345,7 +348,7 @@ du logement soit déterminé et mis à jour.
 
 4
 
-Harmonisation de registres
+L sur l’harmonisation de registres
 
 Art. 9
 
@@ -365,7 +368,7 @@ l’arrivée d’habitants, les données énumérées à l’art. 6 soient écha
 services du contrôle des habitants.
 2 L’échange se fait sous forme cryptée par voie électronique. Le cryptage est effec-
 
-tué conformément à la loi du 19 décembre 2003 sur la signature électronique7. Le
+tué conformément à la loi du 19 décembre 2003 sur la signature électronique10. Le
 Conseil fédéral détermine les modalités de l’échange des données et les interfaces.
 3 Pour l’échange des données, la Confédération met une plateforme informatique et
 
@@ -412,7 +415,7 @@ les logeurs, pour les personnes habitant dans leur ménage.
 font la demande les adresses postales des personnes qui ne s’acquittent pas de leur
 obligation au sens de l’art. 11.
 
-7
+10
 
 RS 943.03
 
@@ -429,7 +432,7 @@ Registres fédéraux et cantonaux
 Art. 13
 1 Les services qui tiennent les registres visés à l’art. 2, al 1, let. a à d, gèrent le numé-
 
-ro d’assuré au sens de l’art. 50c de la LAVS8.
+ro d’assuré au sens de l’art. 50c de la LAVS11.
 2 Les autres caractères sont gérés selon les dispositions fédérales déterminantes et les
 
 exigences du catalogue visé à l’art. 4, al. 4, pour autant que ces caractères figurent
@@ -455,7 +458,7 @@ données nécessaires.
 3 Les données sont fournies sur support électronique ou par voie électronique. Dans
 
 ce dernier cas, les données sont cryptées conformément à la loi du 19 décembre
-2003 sur la signature électronique9.
+2003 sur la signature électronique12.
 4 L’office règle, en collaboration avec les cantons, les conditions techniques de la
 
 fourniture des données ainsi que la mise en place des interfaces.
@@ -472,15 +475,15 @@ fédéraux
 disposition de l’office.
 2 Le Conseil fédéral détermine les données nécessaires.
 
-8
-9
+11
+12
 
 6
 
 RS 831.10
 RS 943.03
 
-Harmonisation de registres
+L sur l’harmonisation de registres
 
 Art. 16
 
@@ -535,12 +538,6 @@ de planification
 Les résultats de l’exploitation des données ne peuvent être publiés que sous une
 forme rendant impossible toute déduction sur une personne en particulier.
 
-7
-
-431.02
-
-Statistique
-
 Section 5
 
 Dispositions finales
@@ -552,6 +549,12 @@ Délais de l’harmonisation
 1 Le Conseil fédéral fixe les délais de l’harmonisation en tenant compte des impéra-
 
 tifs liés au recensement de la population 2010.
+7
+
+431.02
+
+Statistique
+
 2 Il peut prolonger les délais d’introduction des caractères mentionnés à l’art. 6, let. a
 
 et d, dans les registres des habitants au-delà du recensement de la population 2010 et
@@ -585,18 +588,18 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Date de l’entrée en vigueur:
-art. 1 à 5, 6, let. b à u, 7 à 12, 13, al. 2 et 3, art. 14 à 23 et annexe ch. 4: 1er novembre 200610
-art. 6, let. a, 13, al. 1 et annexe ch. 1 à 3: 1er janvier 200811
+art. 1 à 5, 6, let. b à u, 7 à 12, 13, al. 2 et 3, art. 14 à 23 et annexe ch. 4: 1er novembre 200613
+art. 6, let. a, 13, al. 1 et annexe ch. 1 à 3: 1er janvier 200814
 
-10
-11
+13
+14
 
 8
 
 ACF du 18 oct. 2006
 O du 21 nov. 2007 (RO 2007 6717)
 
-Harmonisation de registres
+L sur l’harmonisation de registres
 
 431.02
 Annexe
@@ -604,9 +607,9 @@ Annexe
 
 Modification du droit en vigueur
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
-...12
+...15
 
-12
+15
 
 Les mod. peuvent être consultées au RO 2006 4165.
 
