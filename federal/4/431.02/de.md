@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Bundesgesetz vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG)"
 short: "RHG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20120101-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und anderer amtlicher Personenregister
 431.02
 
 (Registerharmonisierungsgesetz, RHG)
-vom 23. Juni 2006 (Stand am 1. Januar 2012)
+vom 23. Juni 2006 (Stand am 1. November 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 38 Absatz 1, 39 Absatz 1, 40 Absatz 2, 65 Absatz 2,
@@ -71,11 +71,6 @@ a.
 das von den Kantonen geführte und vom Bundesamt für Justiz betriebene
 Informatisierte Standesregister (Infostar);
 
-b
-
-das zentrale Migrationsinformationssystem (ZEMIS) des Bundesamts für
-Migration;
-
 AS 2006 4165
 1
 SR 101
@@ -88,22 +83,24 @@ BBl 2006 427
 
 Statistik
 
+b
+
+das zentrale Migrationsinformationssystem (ZEMIS) des Staatssekretariats
+für Migration3;
+
 c.
 
 das Informationssystem Ordipro des Eidgenössischen Departements für
 auswärtige Angelegenheiten;
 
-d.
-
-das im Informationssystem Vernetzte Verwaltung der Auslandschweizerinnen und Auslandschweizer (VERA) des Eidgenössischen Departements für
-auswärtige Angelegenheiten geführte Matrikelregister der schweizerischen
-diplomatischen und konsularischen Vertretungen im Ausland;
-
+d.4 das Informationssystem Vernetzte Verwaltung der Auslandschweizerinnen
+und Auslandschweizer (E-VERA5) des Eidgenössischen Departements für
+auswärtige Angelegenheiten;
 e.
 
 das zentrale Versichertenregister, das zentrale Rentenregister und das Sachleistungsregister der Zentralen Ausgleichsstelle;
 
-f.3
+f.6
 
 das Ergänzungsleistungsregister der Zentralen Ausgleichsstelle.
 
@@ -125,6 +122,10 @@ Begriffe
 In diesem Gesetz bedeuten:
 
 3
+
+4
+5
+6
 
 2
 
@@ -153,6 +154,19 @@ d.
 Haushalt: Einheit aller Bewohnerinnen und Bewohner, die in der gleichen
 Wohnung leben;
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
+angepasst.
+Fassung gemäss Anhang Ziff. III 3 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+Die Bezeichnung wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Sept. 2016 angepasst.
+Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+
+Registerharmonisierungsgesetz
+
+431.02
+
 e.
 
 Identifikator: nicht sprechende und unveränderliche Nummer, die als funktionales Element in einem Datenbestand die eindeutige Identifikation einer
@@ -161,12 +175,6 @@ Person oder Sache erlaubt;
 f.
 
 Merkmal: Eigenschaft einer Person oder Sache, die objektiv erfasst und beschrieben werden kann;
-
-Eingefügt durch Anhang Ziff. 1 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-
-Registerharmonisierungsgesetz
-
-431.02
 
 g.
 
@@ -188,7 +196,7 @@ Aufgabe des Bundesamtes
 
 1 Das Bundesamt definiert die Identifikatoren und Merkmale nach den Artikeln 6
 
-Buchstaben b–t, 7 und 13 Absatz 2 sowie die entsprechenden Merkmalsausprägungen, Nomenklaturen und Kodierschlüssel. Die Eintragung von Daten des Personenstandes in den Registern richtet sich nach den Artikeln 39–49 des Zivilgesetzbuches4.
+Buchstaben b–t, 7 und 13 Absatz 2 sowie die entsprechenden Merkmalsausprägungen, Nomenklaturen und Kodierschlüssel. Die Eintragung von Daten des Personenstandes in den Registern richtet sich nach den Artikeln 39–49 des Zivilgesetzbuches7.
 2 Das Bundesamt berücksichtigt bei der Erarbeitung der Definitionen die Anforde-
 
 rungen und Bedürfnisse der Kantone und Gemeinden sowie der Bundesstellen,
@@ -214,21 +222,12 @@ Minimaler Inhalt
 
 Die Einwohnerregister enthalten von jeder Person, die sich niedergelassen hat oder
 aufhält, mindestens die Daten zu den folgenden Identifikatoren und Merkmalen:
-
-4
-5
-
 a.
 
-Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 19465 über die Alters- und Hinterlassenenversicherung (AHVG);
+7
+8
 
-b.
-
-Gemeindenummer des Bundesamtes und amtlicher Gemeindename;
-
-c.
-
-Gebäudeidentifikator nach dem eidgenössischen Gebäude- und Wohnungsregister (GWR) des Bundesamtes;
+Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 19468 über die Alters- und Hinterlassenenversicherung (AHVG);
 
 SR 210
 SR 831.10
@@ -238,6 +237,14 @@ SR 831.10
 431.02
 
 Statistik
+
+b.
+
+Gemeindenummer des Bundesamtes und amtlicher Gemeindename;
+
+c.
+
+Gebäudeidentifikator nach dem eidgenössischen Gebäude- und Wohnungsregister (GWR) des Bundesamtes;
 
 d.
 
@@ -329,8 +336,6 @@ Einwohnerregister übernommen werden, die für deren Führung erforderlich sind.
 2 Die Kantone erlassen die notwendigen Vorschriften, damit die industriellen Werke
 
 und andere registerführende Stellen die Daten, die zur Bestimmung und Nachführung
-des Wohnungsidentifikators einer Person erforderlich sind, den für die Führung der
-Einwohnerregister zuständigen Amtsstellen unentgeltlich zur Verfügung stellen.
 
 4
 
@@ -338,6 +343,8 @@ Registerharmonisierungsgesetz
 
 431.02
 
+des Wohnungsidentifikators einer Person erforderlich sind, den für die Führung der
+Einwohnerregister zuständigen Amtsstellen unentgeltlich zur Verfügung stellen.
 3 Sie können zur Bestimmung und Nachführung des Wohnungsidentifikators eine
 
 physische Wohnungsnummerierung einführen. Die physischen Wohnungsnummern
@@ -362,7 +369,7 @@ Zuzugs von Einwohnerinnen und Einwohnern die Daten nach Artikel 6 zwischen den
 Einwohnerregistern ausgetauscht werden.
 2 Der Austausch findet elektronisch und in verschlüsselter Form statt. Die Ver-
 
-schlüsselung richtet sich nach dem Bundesgesetz vom 19. Dezember 20036 über die
+schlüsselung richtet sich nach dem Bundesgesetz vom 19. Dezember 20039 über die
 elektronische Signatur. Der Bundesrat legt die Modalitäten des Datenaustauschs und
 die Schnittstellen fest.
 3 Der Bund stellt den zuständigen Amtsstellen und Behörden für den Austausch eine
@@ -394,7 +401,7 @@ Personen den für die Führung der Einwohnerregister zuständigen Amtsstellen au
 Anfrage hin unentgeltlich Auskunft über die meldepflichtigen Personen erteilen,
 wenn die Meldepflicht nach Artikel 11 nicht erfüllt wird:
 
-6
+9
 
 a.
 
@@ -404,16 +411,16 @@ b.
 
 Vermieterinnen, Vermieter und Liegenschaftsverwaltungen über einziehende, ausziehende und wohnhafte Mieterinnen und Mieter;
 
+c.
+
+Logisgeber über die in ihrem Haushalt wohnenden Personen.
 SR 943.03
 
 5
 
 431.02
-c.
 
 Statistik
-
-Logisgeber über die in ihrem Haushalt wohnenden Personen.
 
 2 Die Post teilt den für die Führung der Einwohnerregister zuständigen Amtsstellen
 
@@ -423,7 +430,7 @@ auf Anfrage hin unentgeltlich die Zustelladressen von Einwohnerinnen und Einwohn
 Art. 13
 1 Die registerführenden Stellen nach Artikel 2 Absatz 1 Buchstaben a–d führen die
 
-Versichertennummer nach Artikel 50c AHVG7.
+Versichertennummer nach Artikel 50c AHVG10.
 2 Die Führung anderer Merkmale richtet sich nach den massgebenden Bestimmungen
 
 des Bundes und nach den Anforderungen des Katalogs nach Artikel 4 Absatz 4,
@@ -447,7 +454,7 @@ sofern das kantonale Recht deren Verwendung für statistische Zwecke nicht ausdr
 3 Die Daten werden mittels elektronischer Datenträger oder in elektronischer Form
 
 geliefert. Im letzteren Fall sind die Daten nach dem Bundesgesetz vom 19. Dezember
-20038 über die elektronische Signatur zu verschlüsseln.
+200311 über die elektronische Signatur zu verschlüsseln.
 4 Das
 
 Bundesamt regelt in Zusammenarbeit mit den Kantonen die technischen
@@ -456,20 +463,7 @@ Rahmenbedingungen der Datenlieferung sowie den Aufbau der Schnittstellen.
 5 Es definiert in Zusammenarbeit mit den Kantonen die notwendigen Überprüfungen
 
 und Qualitätsstandards.
-
-7
-8
-
-6
-
-SR 831.10
-SR 943.03
-
-Registerharmonisierungsgesetz
-
 Art. 15
-
-431.02
 
 Bereitstellung der Daten für statistische Zwecke durch Bundesstellen
 
@@ -479,8 +473,19 @@ Bundesstellen nach Artikel 2 Absatz 1 stellen dem Bundesamt die Daten
 unentgeltlich zur Verfügung.
 
 2 Der Bundesrat legt die notwendigen Daten fest.
+10
+11
+
+6
+
+SR 831.10
+SR 943.03
+
+Registerharmonisierungsgesetz
 
 Art. 16
+
+431.02
 
 Verwendung der Daten für Zwecke der Statistik, Forschung
 und Planung durch das Bundesamt
@@ -527,12 +532,6 @@ Veröffentlichung der Daten für Statistik, Forschung und Planung
 Die Ergebnisse von Auswertungen dürfen nur so veröffentlicht werden, dass die
 betroffenen Personen nicht bestimmbar sind.
 
-7
-
-431.02
-
-Statistik
-
 5. Abschnitt: Schlussbestimmungen
 Art. 19
 
@@ -541,6 +540,13 @@ Fristen für die Harmonisierung
 1 Der Bundesrat legt die Fristen für die Harmonisierung unter Berücksichtigung der
 
 Anforderungen für die Volkszählung 2010 fest.
+
+7
+
+431.02
+
+Statistik
+
 2 Er kann die Fristen zur Einführung der Merkmale nach Artikel 6 Buchstaben a und d
 
 in die Einwohnerregister über die Volkszählung 2010 hinaus erstrecken und das
@@ -574,11 +580,12 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens:
-Art. 1–5, 6 Bst. b–u, 7–12, 13 Abs. 2 und 3, Art. 14–23 sowie Ziff. 4 des Anhangs: 1. Nov. 20069
-Art. 6 Bst. a, 13 Abs. 1 und Ziff. 1–3 des Anhangs: 1. Januar 200810
+Art. 1–5, 6 Bst. b–u, 7–12, 13 Abs. 2 und 3, Art. 14–23 sowie Ziff. 4 des Anhangs: 1. Nov.
+200612
+Art. 6 Bst. a, 13 Abs. 1 und Ziff. 1–3 des Anhangs: 1. Januar 200813
 
-9
-10
+12
+13
 
 8
 
@@ -593,9 +600,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…11
+…14
 
-11
+14
 
 Die Änderungen können unter AS 2006 4165 konsultiert werden.
 

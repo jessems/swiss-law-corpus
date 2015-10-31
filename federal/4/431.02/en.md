@@ -4,8 +4,8 @@ sr: "431.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Bundesgesetz vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG)"
 lang: "en"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20120101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20120101-en-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20151101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2006-619-20151101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,7 @@ Federal Act
 on the Harmonisation of the Register of Residents
 and of other Official Registers of Persons
 (Register Harmonisation Act, RHA)
-of 23 June 2006 (Status as of 1 January 2012)
-
-Please note: this translation does not yet include the amendments of 1.11.2015
+of 23 June 2006 (Status as of 1 November 2015)
 
 The Federal Assembly of the Swiss Confederation,
 based on the Articles 38 paragraph 1, 39 paragraph 1, 40 paragraph 2, 65
@@ -70,6 +68,11 @@ Scope of application
 
 1 This Act applies to the following registers:
 
+a.
+
+the computerised civil status register (Infostar) maintained by the cantons
+and operated by the Federal Office of Justice;
+
 AS 2006 4165
 1
 SR 101
@@ -82,11 +85,6 @@ BBl 2006 427
 
 Statistics
 
-a.
-
-the computerised civil status register (Infostar) maintained by the cantons
-and operated by the Federal Office of Justice;
-
 b
 
 the Central Migration Information System (ZEMIS) of the State Secretariat
@@ -96,18 +94,15 @@ c.
 
 the Ordipro information system of the Federal Department of Foreign Affairs;
 
-d.
-
-the matriculation register maintained by the Swiss diplomatic and consular
-representations abroad in the information system for the networked administration of data on and for the Swiss Abroad (VERA) maintained by the
-Federal Department of Foreign Affairs;
-
+d.4 the information system for the networked administration of data on and for
+the Swiss Abroad (VERA) maintained by the Federal Department of Foreign
+Affairs;
 e.
 
 the Central Register of Insured Persons, the Central Pensions Register and
 the Register of Benefits-in-Kind of the Central Compensation Office.
 
-f.4
+f.5
 
 the Supplementary Benefits Register of the Central Compensation Office.
 
@@ -129,6 +124,7 @@ In this Act the terms below are defined as follows:
 
 3
 4
+5
 
 2
 
@@ -156,17 +152,19 @@ d.
 
 household: unit comprising everyone who lives in the same dwelling;
 
+e.
+
+identifier: non-descriptive and invariable number which, as a functional element in a database, permits the clear identification of a person or article;
+
 The name of this administrative unit was amended by Art. 16 para. 3 of the Publications
-Ordinance of 17 Nov. 2004 (SR 170.512.1), in force since 1 Jan. 2015.
+Ordinance of 17 Nov. 2004 (SR 170.512.1) as of 1 Jan. 2015.
+Amended by Annex No III 3 of the Swiss Abroad Act of 26 Sept. 2014, in force since
+1 Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
 Inserted by Annex No 1 of the Federal Act of 17 June 2011 (Improvement in Implementation), in force since 1 Jan. 2012 (AS 2011 4745; BBl 2011 543).
 
 Register Harmonisation Act
 
 431.02
-
-e.
-
-identifier: non-descriptive and invariable number which, as a functional element in a database, permits the clear identification of a person or article;
 
 f.
 
@@ -194,7 +192,7 @@ Task of the Federal Office
 1 The Federal Office defines the identifiers and attributes in accordance with Articles
 
 6 letters b–t, 7 and 13 paragraph 2 as well as the corresponding attribute characteristics, nomenclatures and coding keys. The recording of data relating to civil status in
-the registers is governed by Articles 39–49 of the Civil Code5.
+the registers is governed by Articles 39–49 of the Civil Code6.
 2 In devising the definitions, the Federal Office takes account of the demands and
 
 needs of the cantons and communes as well as of the federal agencies that maintain
@@ -223,26 +221,27 @@ Minimum content
 
 As a minimum, the registers of residents contain the data on the following identifiers
 and attributes of each permanently settled or resident person:
+
+6
+7
+
 a.
 
-5
-6
+social insurance number under Article 50c of the Federal Act of 20 December 19467 on the Old Age and Survivors’ Insurance (OASIA);
 
-social insurance number under Article 50c of the Federal Act of 20 December 19466 on the Old Age and Survivors’ Insurance (AHVG);
+b.
+
+commune number allocated by the Federal Office and the official commune
+name;
 
 SR 210
-SR 831.10; BBl 2006 5777
+SR 831.10
 
 3
 
 431.02
 
 Statistics
-
-b.
-
-commune number allocated by the Federal Office and the official commune
-name;
 
 c.
 
@@ -335,15 +334,15 @@ household affiliation
 
 household affiliation, the attributes in the RBD may be included in the registers of
 residents that are required for their maintenance.
+2 The cantons issue the regulations required in order that commercial undertakings
+
+and other agencies maintaining registers provide the data free of charge that is
 4
 
 Register Harmonisation Act
 
 431.02
 
-2 The cantons issue the regulations required in order that commercial undertakings
-
-and other agencies maintaining registers provide the data free of charge that is
 required to determine and update the administrative dwelling identifier of a person
 to the public agencies that are responsible for maintaining the registers of residents.
 3 They may introduce the physical numbering of dwellings for the purpose of deter-
@@ -369,7 +368,7 @@ Article 6 is exchanged between the registers of residents in the event of the ar
 departure of residents.
 2 The exchange is carried out electronically and in encrypted form. The encryption is
 
-governed by the Federal Act of 19 December 20037 on the Electronic Signature. The
+governed by the Federal Act of 19 December 20038 on the Electronic Signature. The
 Federal Council stipulates the modalities for the exchange of data and the interfaces.
 3 The Confederation provides the responsible public offices and authorities with an
 information technology and communication platform for the exchange.
@@ -397,19 +396,12 @@ Obligation to provide information
 provide the public offices responsible for maintaining the registers of residents on
 request with information on the persons required to report free of charge, if the duty
 to provide information under Article 11 is not fulfilled:
+
+8
+
 a.
 
-7
-
 employers on their employees;
-
-SR 943.03
-
-5
-
-431.02
-
-Statistics
 
 b.
 
@@ -418,6 +410,13 @@ landlords and property management companies on tenants moving into, resident in 
 c.
 
 householders on the persons resident in their household.
+SR 943.03
+
+5
+
+431.02
+
+Statistics
 
 2 Swiss Post shall on request provide the public offices responsible for maintaining
 
@@ -432,7 +431,7 @@ Art. 13
 1 The agencies responsible for maintaining the registers in terms of Article 2 para-
 
 graph 1 letters a–d maintain a record of the social insurance number within the
-meaning of Article 50c AHVG8.
+meaning of Article 50c OASIA9.
 2 The recording of other attributes is governed by the relevant federal provisions and
 
 the requirements of the catalogue in terms of Article 4 paragraph 4, provided the
@@ -460,18 +459,19 @@ purposes. The Federal Council determines the data required.
 3 The data is supplied by means of electronic data carriers or in electronic form. In
 
 the latter case, the data must be encrypted in accordance with the Federal Act of
-19 December 20039 on the Electronic Signature.
+19 December 200310 on the Electronic Signature.
 4 The Federal Office, in cooperation with the cantons, regulates the general technical
 conditions for the supply of data as well as the design of the interfaces.
 5 In cooperation with the cantons, it defines the required inspections and quality
 
 standards.
-8
+
 9
+10
 
 6
 
-SR 831.10; BBl 2006 5777
+SR 831.10
 SR 943.03
 
 Register Harmonisation Act
@@ -588,15 +588,15 @@ Referendum and commencement
 
 Commencement Date:
 Art. 1–5, 6 let. b–u, 7–12, 13 para. 2 and 3, Art. 14–23 as well as Sec. 4 of the Annex: 1 Nov.
-200610
-Art. 6 let. a, 13 para.. 1 and Sec. 1–3 of the Annex: 1 Januar 200811
+200611
+Art. 6 let. a, 13 para. 1 and Sec. 1–3 of the Annex: 1 January 200812
 
-10
 11
+12
 
 8
 
-Federal Council Decree of 18 Oct. 2006 (AS 2006 4173)
+Federal Council Decree of 18 Oct. 2006
 Ordinance of 21 Nov. 2007 (AS 2007 6717)
 
 Register Harmonisation Act
@@ -607,9 +607,9 @@ Annex
 
 Amendment of Current Legislation
 The following federal acts are amended as follows:
-…12
+…13
 
-12
+13
 
 The amendments may be consulted under AS 2006 4165.
 
