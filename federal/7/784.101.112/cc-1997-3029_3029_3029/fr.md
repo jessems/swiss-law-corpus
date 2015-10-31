@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordonnance de la Commission fédérale de la communication du 17 novembre 1997 relative à la loi sur les télécommunications"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20140701-fr-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20151101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relative à la loi sur les télécommunications
 
 784.101.112
 
-du 17 novembre 1997 (Etat le 1er juillet 2014)
+du 17 novembre 1997 (Etat le 1er novembre 2015)
 
 La Commission fédérale de la communication (ComCom),
 vu les art. 11a, al. 4, 24a, al. 2, et 28, al. 4, de la loi du 30 avril 1997
@@ -63,10 +63,10 @@ RO 1997 3029
 RS 784.10
 2
 Nouvelle teneur selon le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 987).
+1er avr. 2007 (RO 2007 987).
 3
 Nouvelle teneur selon le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 987).
+1er avr. 2007 (RO 2007 987).
 4
 Recommandation de l’UIT-T. Cette recommandation peut être obtenue auprès de l’Union
 internationale des télécommunications, Place des Nations, 1211 Genève 20.
@@ -142,13 +142,13 @@ raccordement.7
 2
 
 Nouvelle teneur selon le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 987).
+1er avr. 2007 (RO 2007 987).
 Nouvelle teneur selon le ch. I de l’O de la ComCom du 13 déc. 1999, en vigueur depuis le
 1er janv. 2000 (RO 1999 3588).
 Nouvelle teneur selon le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 987).
+1er avr. 2007 (RO 2007 987).
 
-LF sur les télécommunications. O de la ComCom
+L sur les télécommunications. O de la ComCom
 
 784.101.112
 
@@ -267,11 +267,11 @@ La présente ordonnance entre en vigueur le 1er janvier 1998.
 4
 
 Introduite par le ch. I de l’O de la ComCom du 28 fév. 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 987).
-Abrogé par le ch. I de l’O de la ComCom du 28 fév. 2007, avec effet au 1er avril 2007
+1er avr. 2007 (RO 2007 987).
+Abrogé par le ch. I de l’O de la ComCom du 28 fév. 2007, avec effet au 1er avr. 2007
 (RO 2007 987).
 
-LF sur les télécommunications. O de la ComCom
+L sur les télécommunications. O de la ComCom
 
 784.101.112
 Annexes12
@@ -280,7 +280,7 @@ Annexe 1
 
 Prescriptions techniques et administratives concernant la portabilité
 des numéros entre fournisseurs de services de télécommunication
-(6e édition)
+(7e édition)
 
 Annexe 2
 
@@ -294,8 +294,8 @@ financières produites par les fournisseurs de services de télécommunication o
 
 12
 
-Les annexes 1 à 3 et leurs mod. ne sont publiées ni au RO ni au RS (voir RO 2003 3244,
-2005 5029, 2007 987, 2009 5829, 2014 1115).
+Les annexes 1 à 3 et leurs mod. ne sont publiées au RO (RO 2003 3244, 2005 5029, 2007
+987, 2009 5829, 2014 1115, 2015 1251).
 Commande: Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501
 Bienne. Téléchargement: www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique
 en matière d’exécution > Télécommunication.
