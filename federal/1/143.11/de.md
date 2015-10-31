@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)"
 short: "VAwG"
 lang: "de"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20140301-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 143.11
 
 (Ausweisverordnung, VAwG)
-vom 20. September 2002 (Stand am 1. März 2014)
+vom 20. September 2002 (Stand am 1. November 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 3, 4 Absatz 3, 5 Absatz 2, 9 und 15
@@ -36,10 +36,9 @@ Pass;
 b.
 
 Identitätskarte.
+Passarten
 
 Art. 22
-
-Passarten
 
 1 Es gibt folgende Passarten:
 
@@ -124,10 +123,7 @@ Gültigkeitsdauer
 
 a.4 für Personen, die im Zeitpunkt des Antrages das 18. Lebensjahr zurückgelegt haben: für 10 Jahre;
 b.5 für Personen, die im Zeitpunkt des Antrages das 18. Lebensjahr nicht zurückgelegt haben: für 5 Jahre.
-c.
-
-…6
-
+c.6 …
 1bis …7
 2 Der provisorische Pass wird für die Dauer des Auslandaufenthaltes, allenfalls für
 
@@ -185,11 +181,10 @@ Ordentliche Ausweise
 bezeichneten Stellen.
 2 Zuständige ausstellende Behörde im Ausland ist die schweizerische diplomatische
 
-oder konsularische Vertretung, bei der die antragstellende Person immatrikuliert ist.
-3 Personen, die nicht bei einer diplomatischen oder konsularischen Vertretung im-
+oder konsularische Vertretung, bei der die antragstellende Person angemeldet ist.12
+3 Personen, die nicht bei einer diplomatischen oder konsularischen Vertretung an-
 
-matrikuliert sind und die keinen Wohnsitz in der Schweiz haben, beantragen den
-Ausweis bei der zuständigen ausstellenden Behörde ihres gegenwärtigen Aufenthaltsortes.
+gemeldet sind und die keinen Wohnsitz in der Schweiz haben, beantragen den Ausweis bei der zuständigen ausstellenden Behörde ihres gegenwärtigen Aufenthaltsortes.13
 4 In begründeten Fällen kann auch die ausstellende Behörde des Aufenthaltsortes
 
 nach Rücksprache mit der zuständigen ausstellenden Behörde den Antrag auf einen
@@ -207,27 +202,31 @@ wenn Identität und Personendaten der antragstellenden Person einwandfrei festst
 2 Die Kantone können insbesondere an Flughäfen ausstellende Behörden bezeich-
 
 nen, die ausschliesslich provisorische Pässe ausstellen. Diese Stellen können unter
-Aufsicht des Kantons namentlich durch das Grenzwachtkorps oder die Polizei betrieben werden.
-
 9
 10
 
 11
+12
+13
 
 Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
 (AS 2014 455).
-Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dez. 2004 über Normen für Sicherheitsmerkmale und biometrische Daten in den von den Mitgliedstaaten ausgestellten
-Pässen und Reisedokumenten, ABl. L 385 vom 29.12.2004, S. 1; zuletzt geändert durch
-Verordnung (EG) Nr. 444/2009, ABl. L 142 vom 6.6.2009, S. 1.
+Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dez. 2004 über Normen für Sicherheitsmerkmale und biometrische Daten in den von den Mitgliedstaaten ausgestellten Pässen und Reisedokumenten, ABl. L 385 vom 29.12.2004, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 444/2009, ABl. L 142 vom 6.6.2009, S. 1.
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 (AS 2009 5535).
+Fassung gemäss Art. 76 Ziff. 1 der Auslandschweizerverordnung vom 7. Okt. 2015, in
+Kraft seit 1. Nov. 2015 (AS 2015 3879).
+Fassung gemäss Art. 76 Ziff. 1 der Auslandschweizerverordnung vom 7. Okt. 2015, in
+Kraft seit 1. Nov. 2015 (AS 2015 3879).
 
 3
 
 143.11
-Art. 8
 
 Ausweisschriften
+
+Aufsicht des Kantons namentlich durch das Grenzwachtkorps oder die Polizei betrieben werden.
+Art. 8
 
 Kompetenzkonflikte
 
@@ -242,8 +241,8 @@ fraglich oder strittig, welche Behörde zuständig ist, so entscheidet das Eidge
 
 lenden Behörden nach Artikel 4 Absatz 2 AwG fraglich oder strittig, welche Behörde zuständig ist, so entscheidet das Bundesamt.
 
-2. Abschnitt: Antrags- und Ausstellungsverfahren12
-Art. 913
+2. Abschnitt: Antrags- und Ausstellungsverfahren14
+Art. 915
 
 Antrag auf Ausstellung
 
@@ -258,23 +257,20 @@ des Antrages.
 
 mitbringen kann. Die Anforderungen an diese Fotografie werden vom Departement
 festgelegt. Die ausstellenden Behörden prüfen die Qualität der Fotografie und entscheiden, ob diese den Anforderungen genügt.
-Art. 1014
+Art. 1016
 
 Übernahme und Überprüfung der Personendaten
 
 1 Die zuständige ausstellende Behörde übernimmt die Personendaten aus dem elekt-
 
-ronischen Personenstandsregister (Infostar) in das Informationssystem Ausweisschriften (ISA) nach Artikel 11 AwG. Ist dies nicht möglich, können die Personendaten aus dem Einwohnerkontrollregister übernommen werden, sofern dieses
-gestützt auf Heimatscheine oder das Familienregister geführt wird.
+ronischen Personenstandsregister (Infostar) in das Informationssystem Ausweisschriften (ISA) nach Artikel 11 AwG. Ist dies nicht möglich, können die Personendaten aus dem Einwohnerkontrollregister übernommen werden, sofern dieses gestützt auf Heimatscheine oder das Familienregister geführt wird.
 2 Bereits im ISA gespeicherte Personendaten können für einen neuen Antrag über-
 
 nommen werden, wenn die Übernahme aus den Registern nach Absatz 1 nicht
 möglich ist. Sie sind zwingend mit einer zweiten Datenquelle abzugleichen. Die
-ausstellenden Behörden können zu diesem Zweck von der antragstellenden Person
-das Beibringen eines Dokumentes (z.B. zivilstandsamtliches Dokument oder Niederlassungsausweis) verlangen.
-12
-13
 14
+15
+16
 
 4
 
@@ -289,6 +285,8 @@ Ausweisverordnung
 
 143.11
 
+ausstellenden Behörden können zu diesem Zweck von der antragstellenden Person
+das Beibringen eines Dokumentes (z.B. zivilstandsamtliches Dokument oder Niederlassungsausweis) verlangen.
 3 Die zuständige ausstellende Behörde überprüft die in das ISA übernommenen
 
 Daten und insbesondere das Vorliegen der Schweizer Staatsangehörigkeit. Können
@@ -343,7 +341,7 @@ sorgeberechtigten Person.
 2 Kann die Zustimmung des anderen Elternteils aus den Umständen nicht ohne
 
 weiteres vermutet werden, so ist sie ebenfalls einzuholen.
-Art. 1215
+Art. 1217
 
 Persönliche Vorsprache
 
@@ -357,10 +355,7 @@ Behörde vorsprechen, die allenfalls von der ausstellenden Behörde verlangten D
 Kantons vorsprechen, sofern zwischen den beiden beteiligten Kantonen eine entsprechende Vereinbarung besteht. Im Einzelfall kann die Vorsprache bei einer
 ausstellenden Behörde eines anderen Kantons stattfinden, wenn die beteiligten
 Behörden einverstanden sind. Der Antrag nach Artikel 9 Absatz 1 ist bei der zuständigen ausstellenden Behörde des Wohnsitzkantons einzureichen.
-3 Die persönliche Vorsprache einer im Ausland immatrikulierten Person kann bei
-
-jeder ausstellenden Behörde im Ausland stattfinden. Im Einzelfall kann die Vorsprache bei einer ausstellenden Behörde eines Kantons stattfinden, wenn die beteiligten
-15
+17
 
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 (AS 2009 5535).
@@ -371,15 +366,19 @@ Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 
 Ausweisschriften
 
+3 Die persönliche Vorsprache einer im Ausland angemeldeten Person kann bei jeder
+
+ausstellenden Behörde im Ausland stattfinden. Im Einzelfall kann die Vorsprache
+bei einer ausstellenden Behörde eines Kantons stattfinden, wenn die beteiligten
 Behörden einverstanden sind. Der Antrag nach Artikel 9 Absatz 1 ist bei der
 schweizerischen diplomatischen oder konsularischen Vertretung einzureichen, bei
-der die antragstellende Person immatrikuliert ist.
+der die antragstellende Person angemeldet ist.18
 4 Die zuständige ausstellende Behörde kann bei schweren körperlichen oder geisti-
 
 gen Gebrechen von der persönlichen Vorsprache absehen, wenn sie die Identität der
 antragstellenden Person anderweitig einwandfrei feststellen und die benötigten
 Daten auf andere Weise beschaffen kann.
-Art. 1316
+Art. 1319
 
 Erfassung von Fotografie und Fingerabdruck
 
@@ -401,14 +400,15 @@ Gründen, die nicht nur vorübergehender Art sind, unmöglich ist. Bei der Beant
 sind, nicht erfasst werden, wird ein Pass mit verkürzter Gültigkeitsdauer von einem
 Jahr ausgestellt. Eine verkürzte Gültigkeitsdauer hat keinen Einfluss auf die Höhe
 der Gebühren.
-Art. 13a17
+Art. 13a20
 
 Weitere Prüfungen und Ausstellungsentscheid
 
 1 Die zuständige ausstellende Behörde prüft, ob:
 
-16
-17
+18
+19
+20
 
 6
 
@@ -420,6 +420,17 @@ Ausweisantrag vorliegt;
 b.
 
 schon ein Ausweis derselben Ausweisart für die antragstellende Person besteht;
+
+Fassung gemäss Art. 76 Ziff. 1 der Auslandschweizerverordnung vom 7. Okt. 2015, in
+Kraft seit 1. Nov. 2015 (AS 2015 3879).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+
+Ausweisverordnung
+
+143.11
 
 c.
 
@@ -434,14 +445,6 @@ ein weiterer Verweigerungsgrund nach Artikel 6 AwG besteht;
 e.
 
 die Fotografie und Fingerabdrücke der antragstellenden Person mit deren bereits vorhandenen Daten übereinstimmen.
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-
-Ausweisverordnung
-
-143.11
 
 2 Sie stützt sich bei der Prüfung der Kriterien nach Absatz 1 Buchstaben b–e auf das
 
@@ -452,7 +455,7 @@ nach Genehmigung umgehend an die Ausfertigungsstelle weiter.
 4 Sie stellt der antragstellenden Person einen allfälligen Verweigerungsentscheid mit
 
 Rechtsmittelbelehrung zu.
-Art. 1418
+Art. 1421
 
 Inhalt des Ausweises
 
@@ -481,19 +484,26 @@ bekannt ist. Über diesen Antrag entscheidet die zuständige ausstellende Behör
 6 Bei der Identitätskarte sind, abgesehen vom Allianznamen, besondere Einträge
 
 nach Artikel 2 Absätze 4 und 5 AwG nicht möglich.
-Art. 14a19
+
+21
+
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+
+7
+
+143.11
+
+Ausweisschriften
+
+Art. 14a22
 
 Zusätzlicher Inhalt des Passes
 
 1 Auf dem Datenchip der Pässe nach Artikel 2 Absatz 2 werden folgende Daten
 
 gespeichert:
-a.20 die Daten nach Artikel 2 Absatz 1 Buchstaben a–d, f und l–m AwG;
-
-18
-19
-20
-
+a.23 die Daten nach Artikel 2 Absatz 1 Buchstaben a–d, f und l–m AwG;
 b.
 
 eine Fotografie des Gesichts;
@@ -502,28 +512,15 @@ c.
 
 zwei Fingerabdrücke.
 
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Fassung gemäss Ziff. I
-der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-Fassung gemäss Ziff. I der V vom 1. Febr. 2012, in Kraft seit 1. März 2012
-(AS 2012 779).
-
-7
-
-143.11
-
-Ausweisschriften
-
 2 Der Inhalt des Datenchips wird durch eine elektronische Signatur gesichert.
-3 Die Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dezember 200421 über
+3 Die Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dezember 200424 über
 
 Normen für Sicherheitsmerkmale und biometrische Daten in den von den Mitgliedstaaten ausgestellten Pässen und Reisedokumenten findet Anwendung.
-Art. 14b22
+Art. 14b25
 
-2a. Abschnitt:23
+2a. Abschnitt:26
 Antragsverfahren Identitätskarten bei der Wohnsitzgemeinde
-Art. 14c24
+Art. 14c27
 
 Anforderungen an die Wohnsitzgemeinde
 
@@ -542,7 +539,34 @@ Ausstellungsverfahrens, sofern für diese keine Aufbewahrungspflicht besteht.
 4 Das Departement regelt die Anforderungen an die Wohnsitzgemeinden betreffend
 
 die technische Infrastruktur insbesondere in Bezug auf Internetverbindung, Virenschutz sowie zu verwendende Soft- und Hardware.
-Art. 14d25
+
+22
+23
+24
+25
+26
+27
+
+8
+
+Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Fassung gemäss Ziff. I
+der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+Fassung gemäss Ziff. I der V vom 1. Febr. 2012, in Kraft seit 1. März 2012
+(AS 2012 779).
+ABl. L 385 vom 29.12.2004, S. 1; zuletzt geändert durch VO (EG) Nr. 444/2009,
+ABl. L 142 vom 6.6.2009, S. 1.
+Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Aufgehoben durch
+Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
+Eingefügt durch Ziff. I der V vom 1. Febr. 2012, in Kraft seit 1. März 2012
+(AS 2012 779).
+Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 455).
+
+Ausweisverordnung
+
+Art. 14d28
+
+143.11
 
 Antrag
 
@@ -558,29 +582,6 @@ die Fotografie werden durch das Departement festgelegt.
 3 Die Wohnsitzgemeinde füllt den elektronischen Antrag gestützt auf die Angaben
 
 der Einwohnerregister, die auf den im Personenstandsregister Infostar geführten
-21
-22
-23
-24
-25
-
-8
-
-ABl. L 385 vom 29.12.2004, S. 1; zuletzt geändert durch VO (EG) Nr. 444/2009,
-ABl. L 142 vom 6.6.2009, S. 1.
-Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Aufgehoben durch
-Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-Eingefügt durch Ziff. I der V vom 1. Febr. 2012, in Kraft seit 1. März 2012
-(AS 2012 779).
-Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 455).
-Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 455).
-
-Ausweisverordnung
-
-143.11
-
 Daten basieren, vollständig und richtig aus. Sie ergänzt den Antrag mit der Fotografie.
 4 Die antragstellende Person hat mit ihrer Unterschrift die Richtigkeit der Angaben
 
@@ -591,7 +592,7 @@ verschlüsselt an ISA.
 6 Der Antrag wird ein Monat nach Ablauf der Mängelrügefrist nach Artikel 52
 
 Absatz 1 in ISA-NAVIG automatisch gelöscht.
-Art. 14e26
+Art. 14e29
 
 Prüfung Antrag und Ausstellung
 
@@ -606,17 +607,34 @@ zurück; bei Bedarf informiert die Wohnsitzgemeinde die antragstellende Person.
 ausgenommen die Prüfung der Übereinstimmung der Fingerabdrücke nach Absatz 1
 Buchstabe e.
 
-Art. 14f27
+Art. 14f30
 
 Analoge Anwendbarkeit
 
 Sofern dieser Abschnitt nicht etwas anderes bestimmt, sind die weiteren Bestimmungen der VAwG auf das Antragsverfahren bei der Wohnsitzgemeinde analog
 anwendbar.
 
+28
+29
+30
+
+Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 455).
+Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 455).
+Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 455).
+
+9
+
+143.11
+
+Ausweisschriften
+
 3. Abschnitt:
 Ausfertigungsstellen, Generalunternehmer, Dienstleistungserbringer
-und Lieferanten28
-Art. 1529
+und Lieferanten31
+Art. 1532
 
 Nachweis des guten Rufes
 
@@ -625,26 +643,8 @@ Nachweis des guten Rufes
 Personensicherheitsprüfung namentlich die folgenden Unterlagen von natürlichen
 oder juristischen Personen gemäss Artikel 6a Absätze 1 und 2 AwG, beziehungsweise deren Organe, einfordern:
 a.
-26
-27
-28
-29
 
 Auszug aus dem Zentralstrafregister;
-Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 455).
-Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 455).
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-
-9
-
-143.11
-
-Ausweisschriften
 
 b.
 
@@ -681,21 +681,31 @@ oder Wohnsitz im Ausland, so sind gleichwertige ausländische Dokumente beizubri
 
 die Überprüfung des guten Rufes der betroffenen Personen periodisch selbstständig
 vornehmen und die Gewährleistung des guten Rufes bestätigen.
-Art. 1630
+Art. 1633
 
 Einreichungs- und Prüfungspflicht
 
 1 Von den Stellen gemäss Artikel 6a Absatz 1 AwG sowie gegebenenfalls den
 
 Mitgliedern der Unternehmensgruppe kann das Bundesamt namentlich die Einreichung folgender Unterlagen einfordern:
-
-30
+a.
+31
+32
+33
 
 10
 
-a.
-
 Geprüfte Jahresrechnung;
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+
+Ausweisverordnung
+
+143.11
 
 b.
 
@@ -720,24 +730,17 @@ f.
 Beschrieb der getroffenen Massnahmen zur Erlangung, Aufrechterhaltung
 und Weiterentwicklung des Fachwissens und der Qualifikationen im Ausweisschriftenbereich.
 
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-
-Ausweisverordnung
-
-143.11
-
 2 Die Jahresrechnung ist von einer wirtschaftlich und rechtlich unabhängigen Revi-
 
-sionsstelle im Rahmen einer ordentlichen Revision prüfen zu lassen. Als Revisionsstelle können Revisionsunternehmen tätig sein, die über eine Zulassung als Revisionsexpertin oder Revisionsexperte gemäss der Verordnung vom 22. August 200731
+sionsstelle im Rahmen einer ordentlichen Revision prüfen zu lassen. Als Revisionsstelle können Revisionsunternehmen tätig sein, die über eine Zulassung als Revisionsexpertin oder Revisionsexperte gemäss der Verordnung vom 22. August 200734
 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren verfügen.
 Für Gesellschaften mit Sitz im Ausland sind gleichwertige ausländische Anforderungen anwendbar.
 3 Die Stellen gemäss Artikel 6a Absatz 1 AwG weisen periodisch die Einhaltung
 und Aktualität des Qualitätsmanagementsystems und des Sicherheitskonzeptes nach.
 
-Art. 1732
-Art. 17a33
-Art. 18 und 1934
+Art. 1735
+Art. 17a36
+Art. 18 und 1937
 
 4. Abschnitt: Austauschpässe
 Art. 20
@@ -749,21 +752,10 @@ Voraussetzung
 andernfalls eine Reise erschwert oder verunmöglicht würde.
 2 Der Antrag auf einen Austauschpass ist schriftlich zu begründen.
 
-Art. 21
-
-Hinterlegung
-
-1 Ist ein Austauschpass ausgestellt worden, so ist jeweils einer der beiden Pässe bei
-
-einer ausstellenden Behörde zu hinterlegen.
-2 Soweit ein Missbrauch ausgeschlossen ist, kann die Behörde ausnahmsweise eine
-
-anderweitige Hinterlegung bewilligen.
-
-31
-32
-33
 34
+35
+36
+37
 
 SR 221.302.3
 Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010
@@ -778,6 +770,17 @@ Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010
 143.11
 
 Ausweisschriften
+
+Art. 21
+
+Hinterlegung
+
+1 Ist ein Austauschpass ausgestellt worden, so ist jeweils einer der beiden Pässe bei
+
+einer ausstellenden Behörde zu hinterlegen.
+2 Soweit ein Missbrauch ausgeschlossen ist, kann die Behörde ausnahmsweise eine
+
+anderweitige Hinterlegung bewilligen.
 
 5. Abschnitt: Verlust
 Art. 22
@@ -810,7 +813,7 @@ b.
 
 im Ausland: der zuständigen ausländischen Polizeistelle.
 
-Art. 2435
+Art. 2438
 
 Verlorene und wieder aufgefundene Ausweise
 
@@ -821,6 +824,17 @@ Folge. Der Ausweis darf nicht weiterverwendet werden.
 
 lenden Behörde abzugeben. Diese macht ihn unbrauchbar.
 
+38
+
+12
+
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+Ausweisverordnung
+
+143.11
+
 6. Abschnitt: Rückgabe und Unbrauchbarmachung
 Art. 25
 
@@ -829,33 +843,18 @@ Grundsatz
 1 Der alte Ausweis ist bei der Behörde abzugeben, bei welcher die persönliche
 
 Vorsprache nach Artikel 12 stattfindet. Diese macht ihn unbrauchbar, bevor sie den
-Antrag genehmigt.36
+Antrag genehmigt.39
 2 Kann der alte Ausweis im Zeitpunkt der Antragstellung nicht abgegeben werden,
 
 weil er beispielsweise noch für eine Reise oder einen Rechtsakt benötigt wird, so
-muss der Austausch des Ausweises über eine Behörde erfolgen.37
-
-35
-36
-
-12
-
-Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
-(AS 2006 2611).
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-
-Ausweisverordnung
-
-143.11
-
+muss der Austausch des Ausweises über eine Behörde erfolgen.40
 3 Der unbrauchbar gemachte Ausweis kann der Inhaberin, dem Inhaber oder den
 
 Angehörigen einer verstorbenen Person auf Wunsch belassen werden, wenn kein
 Missbrauch zu befürchten ist.
 4 Das Bundesamt kann verlangen, dass ihm alte Ausweise zur Kontrolle und Aus-
 
-wertung unbeschädigt ausgehändigt werden.38
+wertung unbeschädigt ausgehändigt werden.41
 Art. 26
 
 Rückgabe provisorischer Pässe
@@ -869,51 +868,35 @@ Schweiz zurückzugeben.
 
 Gültigkeit weiterbenützt werden.
 
-7. Abschnitt: Zustellung, Kontrolle und Behandlung39
-Art. 2740
+7. Abschnitt: Zustellung, Kontrolle und Behandlung42
+Art. 2743
 
 Zustellung
 
 1 Die Ausfertigungsstelle stellt den Ausweis direkt an die von der antragstellenden
 
 Person angegebene Zustelladresse zu.
-2 Das EDA kann für die Zustellung von Ausweisen ins Ausland abweichende Be-
+2 Das EDA kann für die Zustellung von Ausweisen ins Ausland abweichende Best-
 
-stimmungen erlassen.
+immungen erlassen.
 3 Nicht zustellbare oder nicht abgeholte Ausweise werden der zuständigen ausstel-
 
 lenden Behörde übergeben. Diese bewahrt sie 12 Monate ab Ausstelldatum auf und
 vernichtet sie anschliessend.
-4 Die Ausfertigungsstelle prüft die Funktionstüchtigkeit des Passes, bevor er dessen
 
-Inhaberin oder Inhaber zugestellt wird.
-Art. 27a41
-
-Kontrolle
-
-1 Die Inhaberin oder der Inhaber muss einen Ausweis sofort nach Erhalt auf Fehler
-
-oder Beschädigungen hin überprüfen.
-2 Die Inhaberin oder der Inhaber des Passes kann dessen Funktionstüchtigkeit kon-
-
-trollieren und den Inhalt des Datenchips einsehen. Die ausstellenden Behörden
-stellen die notwendigen Kontrollgeräte zur Verfügung.42
-37
-38
 39
 40
 41
 42
+43
 
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 (AS 2009 5535).
 Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
 (AS 2006 2611).
 Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
-(AS 2006 2611).
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
 (AS 2006 2611).
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 (AS 2009 5535).
@@ -924,6 +907,20 @@ Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 
 Ausweisschriften
 
+4 Die Ausfertigungsstelle prüft die Funktionstüchtigkeit des Passes, bevor er dessen
+
+Inhaberin oder Inhaber zugestellt wird.
+Art. 27a44
+
+Kontrolle
+
+1 Die Inhaberin oder der Inhaber muss einen Ausweis sofort nach Erhalt auf Fehler
+
+oder Beschädigungen hin überprüfen.
+2 Die Inhaberin oder der Inhaber des Passes kann dessen Funktionstüchtigkeit kon-
+
+trollieren und den Inhalt des Datenchips einsehen. Die ausstellenden Behörden
+stellen die notwendigen Kontrollgeräte zur Verfügung.45
 3 Die Ausfertigungsstelle informiert die Inhaberin oder den Inhaber:
 
 a.
@@ -934,9 +931,9 @@ b.
 
 über die Pflicht, ihn nach Artikel 27b sorgfältig zu behandeln; und
 
-c.43 über die Möglichkeit, Pässe auf die Funktionstüchtigkeit nach Absatz 2 zu
+c.46 über die Möglichkeit, Pässe auf die Funktionstüchtigkeit nach Absatz 2 zu
 kontrollieren.
-Art. 27b44
+Art. 27b47
 
 Behandlung
 
@@ -949,7 +946,16 @@ Art. 28
 Zweck
 
 Das ISA dient insbesondere:
-a.45 der Überprüfung der geltend gemachten Identität auf Grund eines vorgelegten Ausweises oder der biometrischen Daten;
+a.48 der Überprüfung der geltend gemachten Identität auf Grund eines vorgelegten Ausweises oder der biometrischen Daten;
+
+44
+45
+46
+47
+48
+
+14
+
 b.
 
 der Kontrolle über vorhandene gültige und ungültige Ausweise;
@@ -962,6 +968,21 @@ d.
 
 dem Entscheid zum Entzug von ungültigen oder unrechtmässig verwendeten
 Ausweisen;
+
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+Ausweisverordnung
+
+143.11
 
 e.
 
@@ -980,29 +1001,11 @@ h.
 
 der Verwaltung von Blankodokumenten und Spezimen;
 
-i.46 der Identifikation von Opfern von Unfällen, Naturkatastrophen und Gewalttaten sowie von vermissten Personen;
+i.49
 
-43
-44
-45
-46
+der Identifikation von Opfern von Unfällen, Naturkatastrophen und Gewalttaten sowie von vermissten Personen;
 
-14
-
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
-(AS 2006 2611).
-Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
-(AS 2006 2611).
-Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-
-Ausweisverordnung
-
-143.11
-
-k.47 der Speicherung der Ergebnisse der Kontrolle von Pässen nach Artikel 27a
+k.50 der Speicherung der Ergebnisse der Kontrolle von Pässen nach Artikel 27a
 Absatz 2.
 Art. 29
 
@@ -1048,19 +1051,10 @@ Umfang der Zugriffsrechte sind im Anhang 1 geregelt.
 der Ausweisnummer des zu kontrollierenden Ausweises. Kann sich eine Person
 nicht ausweisen, können das Grenzwachtkorps sowie die vom Bund und den Kantonen bezeichneten Polizeidienststellen die ISA-Daten anhand des Namens und der
 biometrischen Daten abfragen, sofern sich die Person damit einverstanden erklärt.
-Die der Klärung der Identität dienende Abfrage allein anhand eines Namens oder
-allein anhand biometrischer Daten ist verboten.48
-3 Die Abfrage der Daten aus ISA zur Identifikation von Opfern von Unfällen, Natur-
-
-katastrophen und Gewalttaten sowie vermissten Personen kann allein anhand Name(n) und Vorname(n) erfolgen.49
-
-47
-48
 49
+50
 
 Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 (AS 2009 5535).
 Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 (AS 2009 5535).
@@ -1068,9 +1062,15 @@ Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 15
 
 143.11
-Art. 31
 
 Ausweisschriften
+
+Die der Klärung der Identität dienende Abfrage allein anhand eines Namens oder
+allein anhand biometrischer Daten ist verboten.51
+3 Die Abfrage der Daten aus ISA zur Identifikation von Opfern von Unfällen, Natur-
+
+katastrophen und Gewalttaten sowie vermissten Personen kann allein anhand Name(n) und Vorname(n) erfolgen.52
+Art. 31
 
 Datenbekanntgabe zu administrativen Zwecken
 
@@ -1080,7 +1080,7 @@ Art. 32
 
 Datenbekanntgabe für Aufnahme von Verlustmeldungen
 
-1 Die kantonalen Stellen tragen die Ausweisverluste in das RIPOL ein.50
+1 Die kantonalen Stellen tragen die Ausweisverluste in das RIPOL ein.53
 2 Das ISA stellt zu diesem Zweck eine Schnittstelle zur Verfügung, damit die kanto-
 
 nalen Stellen aus dem ISA diejenigen Daten, die sie zur Vorbereitung der RIPOLEintragung benötigen, aus dem ISA in ihr kantonales Rapportiersystem übertragen
@@ -1112,6 +1112,24 @@ satz 1 AwG.
 2 Werden im ISA von einer Person auf Grund von Namensänderungen verschiedene
 
 Datensätze geführt, so sind diese von der ausstellenden Behörde so zusammenzuführen, dass ersichtlich ist, dass sie zusammengehören.
+
+51
+52
+53
+
+16
+
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+Eingefügt durch Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
+Fassung gemäss Ziff. I 7 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+
+Ausweisverordnung
+
+143.11
+
 3 Bei Namensänderungen infolge Adoption oder Geschlechtsumwandlung werden
 
 die Einträge nicht zusammengeführt.
@@ -1126,18 +1144,7 @@ vorschriftsgemäss bearbeitet werden.
 
 die sie in das System eingibt oder der zuständigen Behörde bekannt gibt, vollständig
 und richtig sind und dem aktuellen Stand entsprechen.
-50
-
-16
-
-Fassung gemäss Ziff. I 7 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
-(AS 2008 4943).
-
-Ausweisverordnung
-
 Art. 37
-
-143.11
 
 Archivierung und Vernichtung von Daten
 
@@ -1149,9 +1156,11 @@ sind. Über die Archivwürdigkeit der Personendaten entscheidet das Bundesarchiv
 
 vernichtet, an dem die Aufhebungsverfügung eintrifft.
 
-3. Abschnitt: Datensicherheit und Aufsicht51
-Art. 37a52
+3. Abschnitt: Datensicherheit und Aufsicht54
+Art. 37a55
+
 Anforderungen an ausstellende Behörden
+
 1 Die zuständige ausstellende Behörde sorgt dafür, dass mindestens zwei Personen
 
 bei der Bearbeitung eines Antrages beteiligt sind (4-Augen-Prinzip).
@@ -1175,7 +1184,20 @@ Art. 39
 Chiffrierung
 
 Die Datenübertragung hat lückenlos in chiffrierter Form zu erfolgen.
+
+54
+55
+
+Vormals: vor Art. 38. Ersezt Abschnitt 2a.
+Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Fassung gemäss
+Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+
+17
+
+143.11
 Art. 40
+
+Ausweisschriften
 
 Protokollierung
 
@@ -1190,20 +1212,6 @@ Aufsicht des Bundes
 
 len. Es koordiniert seine Tätigkeiten mit den am ISA beteiligten Behörden.
 2 Es erlässt ein Benutzerreglement.
-
-51
-52
-
-Vormals: vor Art. 38. Ersezt Abschnitt 2a.
-Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Fassung gemäss
-Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-
-17
-
-143.11
-
-Ausweisschriften
-
 3 Es überwacht die Einhaltung dieser Verordnung und der gestützt darauf erlassenen
 
 Weisungen.
@@ -1221,36 +1229,26 @@ sie bearbeitet werden.
 mationssystem gespeicherten Daten über die ersuchende Person.
 3 Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt
 
-Artikel 9 des Datenschutzgesetzes vom 19. Juni 199253.
+Artikel 9 des Datenschutzgesetzes vom 19. Juni 199256.
 4 Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 
 Art. 43
 
 Weitere Ansprüche der Betroffenen
 
-Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzgesetzes vom 19. Juni 199254.
+Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzgesetzes vom 19. Juni 199257.
 
 5. Abschnitt: Aufteilung der Kosten zwischen Bund und Kantonen
-Art. 4455
+Art. 4458
 1 Der Bund finanziert die Erschliessung und den Betrieb der Datenleitungen vom
 
 Zentralrechner zu einem zentralen Anschlusspunkt (Hauptverteiler) am Kantonshauptort.
 2 Die Kantone übernehmen die Installations- und Betriebskosten für die Feinvertei-
 
 lung innerhalb der Kantone.
-3 Die Kantone und die anderen am ISA angeschlossenen Behörden übernehmen die
-
-Kosten für den Unterhalt und den Ersatz der im Rahmen der Einführung des Passes
-03 angeschafften Geräte.
-4 Der Bund bestimmt die Geräte zur Erfassung und Kontrolle biometrischer Daten
-
-und deren Lieferanten. Die Beschaffung der Geräte erfolgt gemäss dem Bundesgesetz vom 16. Dezember 199456 über das öffentliche Beschaffungswesen.
-5 Die Kantone beziehen ausschliesslich die vom Bund bestimmten Geräte bei dem
-
-vom Bund bestimmten Lieferanten. Sie übernehmen die Kosten für die Anschaf53
-54
-55
 56
+57
+58
 
 18
 
@@ -1258,16 +1256,24 @@ SR 235.1
 SR 235.1
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 (AS 2009 5535).
-SR 172.056.1
 
 Ausweisverordnung
 
 143.11
 
-fung, den Unterhalt und den Ersatz der für die Ausstellung und Kontrolle von Ausweisen notwendigen Infrastruktur.
+3 Die Kantone und die anderen am ISA angeschlossenen Behörden übernehmen die
+
+Kosten für den Unterhalt und den Ersatz der im Rahmen der Einführung des Passes
+03 angeschafften Geräte.
+4 Der Bund bestimmt die Geräte zur Erfassung und Kontrolle biometrischer Daten
+
+und deren Lieferanten. Die Beschaffung der Geräte erfolgt gemäss dem Bundesgesetz vom 16. Dezember 199459 über das öffentliche Beschaffungswesen.
+5 Die Kantone beziehen ausschliesslich die vom Bund bestimmten Geräte bei dem
+
+vom Bund bestimmten Lieferanten. Sie übernehmen die Kosten für die Anschaffung, den Unterhalt und den Ersatz der für die Ausstellung und Kontrolle von Ausweisen notwendigen Infrastruktur.
 
 4. Kapitel: Gebühren
-Art. 4557
+Art. 4560
 
 Gebühren für Ausweise
 
@@ -1291,9 +1297,9 @@ c.
 
 Ausstellung von provisorischen Pässen am Flughafen.
 
-2 Für die folgenden Dienstleistungen kann eine Gebühr erhoben werden:58
+2 Für die folgenden Dienstleistungen kann eine Gebühr erhoben werden:61
 
-a.59 Zusätzliche Abklärungen in Zusammenhang mit dem Ausstellen eines ordentlichen Ausweises oder eines provisorischen Passes nach Artikel 6 Absatz 4;
+a.62 Zusätzliche Abklärungen in Zusammenhang mit dem Ausstellen eines ordentlichen Ausweises oder eines provisorischen Passes nach Artikel 6 Absatz 4;
 b.
 
 Entzug eines Ausweises;
@@ -1311,26 +1317,16 @@ Art. 47
 Anwendbare Gebührensätze
 
 Die Gebührensätze sind im Anhang 2 aufgeführt.
-Art. 48
-
-Gebührenanpassungen
-
-1 Der Bundesrat überprüft nach einer Konsolidierungsphase, ob die Gebühren kos-
-
-tendeckend sind.60
-2 Die Gebühren werden auf ganze Fünffrankenbeträge auf- oder abgerundet.
-
-57
-58
 59
 60
+61
+62
 
+SR 172.056.1
 Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
 (AS 2006 2611).
 Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
 (AS 2006 2611).
-Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
-(AS 2009 5535).
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 (AS 2009 5535).
 
@@ -1339,6 +1335,15 @@ Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 143.11
 
 Ausweisschriften
+
+Art. 48
+
+Gebührenanpassungen
+
+1 Der Bundesrat überprüft nach einer Konsolidierungsphase, ob die Gebühren kos-
+
+tendeckend sind.63
+2 Die Gebühren werden auf ganze Fünffrankenbeträge auf- oder abgerundet.
 
 Art. 49
 
@@ -1363,7 +1368,7 @@ c.
 
 Material- und Vertriebskosten.
 
-Art. 5061
+Art. 5064
 
 Inkasso
 
@@ -1376,34 +1381,29 @@ genden Behörde zu entrichten.
 3 Im Ausland sind die Gebühren und Auslagen in der entsprechenden Landeswäh-
 
 rung zu bezahlen. Das EDA kann abweichende Bestimmungen erlassen. Den Umrechnungskurs bestimmen die Vertretungen nach Weisung des EDA.
-Art. 5162
+Art. 5165
 
 Kostenrückerstattung bei abgelehnten Ausweisen
 
 Kann der beantragte Ausweis nicht ausgestellt werden, so erstattet die zuständige
 ausstellende Behörde den Anteil für die Ausfertigung gemäss Anhang 3 zurück,
 sofern die Ausfertigung noch nicht erfolgt ist.
-Art. 5263
+Art. 5266
 
 Kostenübernahme bei Mängeln und Versäumnis der Zustellfrist
 
 1 Erhält die antragstellende Person einen fehlerhaften, unvollständigen oder beschä-
 
 digten Ausweis, so wird ihr kostenloser Ersatz geliefert, wenn sie den Mangel innerhalb von 30 Arbeitstagen nach Empfang des Ausweises geltend macht.
-2 Die Frist für die Zustellung des Ausweises beträgt im Inland 10 Arbeitstage und im
-
-Ausland 30 Arbeitstage ab Genehmigung des Antrages durch die zuständige Behörde. Die Auslandvertretung kann im Einzelfall eine längere Zustellfrist festlegen.
-3 In begründeten Fällen, namentlich wenn technische Probleme auftreten, kann das
-
-Departement eine längere Frist verfügen. Die Fristverlängerung wird im Bundesblatt
-publiziert.
-
-61
-62
 63
+64
+65
+66
 
 20
 
+Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
+(AS 2009 5535).
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 (AS 2009 5535).
 Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
@@ -1415,6 +1415,13 @@ Ausweisverordnung
 
 143.11
 
+2 Die Frist für die Zustellung des Ausweises beträgt im Inland 10 Arbeitstage und im
+
+Ausland 30 Arbeitstage ab Genehmigung des Antrages durch die zuständige Behörde. Die Auslandvertretung kann im Einzelfall eine längere Zustellfrist festlegen.
+3 In begründeten Fällen, namentlich wenn technische Probleme auftreten, kann das
+
+Departement eine längere Frist verfügen. Die Fristverlängerung wird im Bundesblatt
+publiziert.
 4 Wird die Zustellfrist nicht eingehalten, so kann die antragstellende Person dies
 innert 5 Arbeitstagen rügen. In diesem Fall hat sie das Anrecht auf die kostenlose
 Ausstellung eines provisorischen Passes, wenn sie diesen für eine Reise oder zu
@@ -1442,13 +1449,24 @@ Gebührenabrechnung und -aufteilung
 Art. 54
 1 Gegen Verfügungen der zuständigen kantonalen Behörde kann gestützt auf das
 
-kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entscheide unterliegen der Beschwerde an das Bundesgericht.64
+kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entscheide unterliegen der Beschwerde an das Bundesgericht.67
 2 Für Ausweise, die im Ausland beantragt worden sind, ist das Bundesamt die verfü-
 
 gende Behörde.
 3 Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen der Bundes-
 
 rechtspflege.
+
+67
+
+Fassung gemäss Ziff. IV 1 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+
+21
+
+143.11
+
+Ausweisschriften
 
 6. Kapitel: Diplomaten- und Dienstpässe
 Art. 55
@@ -1459,18 +1477,8 @@ Berechtigte Personen
 
 a.
 
-64
-
 für Personen, die beim EDA tätig sind, im Amt oder im Ruhestand, sowie
 für deren Familienmitglieder und Begleitpersonen;
-Fassung gemäss Ziff. IV 1 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
-
-21
-
-143.11
-
-Ausweisschriften
 
 b.
 
@@ -1498,12 +1506,12 @@ die im Rahmen einer parlamentarischen Kommission ins Ausland reisen.
 
 2 Sie
 
-können der anspruchsberechtigten Person zeitlich beschränkt oder unbeschränkt überlassen werden.65
+können der anspruchsberechtigten Person zeitlich beschränkt oder unbeschränkt überlassen werden.68
 
-3 …66
-4 Das EDA regelt die Einzelheiten.67
+3 …69
+4 Das EDA regelt die Einzelheiten.70
 
-Art. 5668
+Art. 5671
 
 Besonderheiten
 
@@ -1512,19 +1520,13 @@ Besonderheiten
 lich der Kapitel 1–5 dieser Verordnung.
 2 Zur Ausstellung und Kontrolle von Ausweisen betreibt es eine eigene ausstellende
 
-Behörde.69
-Art. 57
+Behörde.72
 
-Entscheide
-
-Entscheide und dienstliche Anordnungen des EDA bezüglich der Ausstellung und
-Abgabe sowie des Entzugs von Diplomaten- und Dienstpässen stellen keine Verfügungen dar, welche dem ordentlichen Beschwerdeverfahren zugänglich sind.
-
-65
-66
-67
 68
 69
+70
+71
+72
 
 22
 
@@ -1541,10 +1543,17 @@ Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 
 Ausweisverordnung
 
+Art. 57
+
 143.11
 
+Entscheide
+
+Entscheide und dienstliche Anordnungen des EDA bezüglich der Ausstellung und
+Abgabe sowie des Entzugs von Diplomaten- und Dienstpässen stellen keine Verfügungen dar, welche dem ordentlichen Beschwerdeverfahren zugänglich sind.
+
 7. Kapitel: Schlussbestimmungen
-Art. 5870
+Art. 5873
 
 Vollzug
 
@@ -1552,9 +1561,9 @@ Vollzug
 2 Es erlässt die zur Durchführung dieser Verordnung erforderlichen Weisungen über
 
 Ausweise.
-3 und 4 …71
+3 und 4 …74
 
-Art. 58a72
+Art. 58a75
 Art. 59
 
 Aufhebung bisherigen Rechts
@@ -1562,18 +1571,18 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 17. Juli 195973 über den Schweizerpass;
+Verordnung vom 17. Juli 195976 über den Schweizerpass;
 
 2.
 
-Verordnung vom 18. Mai 199474 über die schweizerische Identitätskarte.
+Verordnung vom 18. Mai 199477 über die schweizerische Identitätskarte.
 
 Art. 60
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…75
+…78
 Art. 61
 
 Übergangsbestimmungen
@@ -1584,19 +1593,14 @@ können nicht ins ISA eingetragen werden.
 2 Zur Verhinderung von unberechtigten Mehrfachausstellungen haben die ausstel-
 
 lenden Behörden die Datenbank des Bundes über die Identitätskarte 95 und ihre
-kantonalen Register so lange zu konsultieren, als darin Einträge von gültigen Ausweisen bestehen. Zu diesem Zweck können sie die Daten aus dem ISA mit ihrem
-bestehenden Register vergleichen.
-3 Die Wohnsitzgemeinden können das bestehende Antragsverfahren mit Papierfor-
+kantonalen Register so lange zu konsultieren, als darin Einträge von gültigen Aus-
 
-mularen längstens bis 31. Dezember 2014 weiter nutzen.76
-
-70
-71
-72
 73
 74
 75
 76
+77
+78
 
 Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
 (AS 2006 2611).
@@ -1607,15 +1611,19 @@ Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
 [AS 1959 581, 1969 77 Ziff. II Bst. C Ziff. 1]
 [AS 1994 1412]
 Die Änderungen können unter AS 2002 3151 konsultiert werden.
-Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 455).
 
 23
 
 143.11
-Art. 61bis 77
 
 Ausweisschriften
+
+weisen bestehen. Zu diesem Zweck können sie die Daten aus dem ISA mit ihrem
+bestehenden Register vergleichen.
+3 Die Wohnsitzgemeinden können das bestehende Antragsverfahren mit Papierfor-
+
+mularen längstens bis 31. Dezember 2014 weiter nutzen.79
+Art. 61bis 80
 
 Neuer Ausweis mit Allianznamen
 
@@ -1625,7 +1633,7 @@ einen neuen Ausweis mit Allianznamen zum durch den Bundesanteil (Anteil Produkti
 Bestimmung gilt nicht für provisorische Pässe.
 2 Diese Regelung gilt bis zum 31. Juli 2004.
 
-Art. 61ter und 61quater 78
+Art. 61ter und 61quater 81
 Art. 62
 
 Inkrafttreten
@@ -1633,11 +1641,14 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Oktober 2002 in Kraft.
 2 Die Artikel 59 und 60 treten am 1. Januar 2003 in Kraft.
 
-77
-78
+79
+80
+81
 
 24
 
+Eingefügt durch Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 455).
 Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
 Eingefügt durch Ziff. I der V vom 21. Okt. 2009 (AS 2009 5535). Aufgehoben durch
 Ziff. I der V vom 1. Febr. 2012, mit Wirkung seit 1. März 2012 (AS 2012 779).
@@ -1646,12 +1657,13 @@ Ziff. I der V vom 1. Febr. 2012, mit Wirkung seit 1. März 2012 (AS 2012 779).
 
 Ausweisverordnung
 
-Anhang 179
+Anhang 182
 (Art. 30 Abs. 1)
 
 Berechtigung zur Bearbeitung oder Abfrage
 von im ISA gespeicherten Daten
-A = Abfrage; E = Eingabe und Abfrage
+
+EDA Int AsB
 
 EDA Int Red
 
@@ -1664,6 +1676,20 @@ Kant. PPS
 Pol St ID-Abkl
 
 Pol St Verlust
+
+Dritte
+
+EDA Ext AsB
+
+Kantone
+
+Fedpol Pol
+
+Bund
+
+Fedpol Aw
+
+Datenfeldname
 
 Amtlicher Name nach Art. 2 Abs. 1
 Bst. a AwG, oder Allianzname
@@ -1709,6 +1735,13 @@ E
 A
 
 A
+
+Asf St
+
+A = Abfrage; E = Eingabe und Abfrage
+
+Datensatz Ausweis + Datenbank
+I. Ausweisdaten
 
 Geschlecht, Bst. c
 
@@ -1842,9 +1875,8 @@ A
 
 A
 
-Fotografie, Bst. i/digitalisierte Fotografie, Art. 14a Abs. 1 Bst. b VAwG
-
-E
+Fotografie, Bst. i/digitalisierte Fotografie, E
+Art. 14a Abs. 1 Bst. b VAwG
 
 A
 
@@ -1917,6 +1949,12 @@ A
 
 E
 
+E
+
+A1 E1 E1 A1
+
+E
+
 Datum Gültigkeitsablauf, Bst. l
 
 E
@@ -1940,76 +1978,6 @@ A
 A
 
 E
-
-Asf St
-
-EDA Int AsB
-
-Dritte
-
-EDA Ext AsB
-
-Kantone
-
-Fedpol Pol
-
-Bund
-
-Fedpol Aw
-
-Datenfeldname
-
-Datensatz Ausweis + Datenbank
-I. Ausweisdaten
-
-E
-
-E
-
-A1 E1 E1 A1
-
-1 Nur Vergleich, keine Anzeige auf dem Bildschirm und kein Datenexport möglich.
-
-79
-
-Fassung gemäss Ziff. II der V vom 1. Febr. 2012 (AS 2012 779). Bereinigt gemäss Ziff. II
-der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 455).
-
-25
-
-143.11
-
-EDA Int AsB
-
-EDA Int Red
-
-GWK
-
-Kant. AsB
-
-Kant. PPS
-
-Pol St ID-Abkl
-
-Pol St Verlust
-
-Asf St
-
-Dritte
-
-EDA Ext AsB
-
-Kantone
-
-Fedpol Pol
-
-Bund
-
-Fedpol Aw
-
-Datenfeldname
-
-Ausweisschriften
 
 Ausweisnummer, Bst. m
 
@@ -2057,6 +2025,50 @@ A
 
 A
 
+1
+
+82
+
+Nur Vergleich, keine Anzeige auf dem Bildschirm und kein Datenexport möglich.
+Fassung gemäss Ziff. II der V vom 1. Febr. 2012 (AS 2012 779). Bereinigt gemäss Ziff. II
+der V vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 455).
+
+25
+
+143.11
+
+EDA Int AsB
+
+EDA Int Red
+
+GWK
+
+Kant. AsB
+
+Kant. PPS
+
+Pol St ID-Abkl
+
+Pol St Verlust
+
+Asf St
+
+Dritte
+
+EDA Ext AsB
+
+Kantone
+
+Fedpol Pol
+
+Bund
+
+Fedpol Aw
+
+Datenfeldname
+
+Ausweisschriften
+
 Maschinenlesbare Zone,
 Art. 2 Abs. 2 AwG
 
@@ -2079,6 +2091,8 @@ E
 A
 
 A
+
+E
 
 Einschränkung Geltungsbereich, Abs. 3
 
@@ -2294,19 +2308,11 @@ E
 
 A
 
-E
-
-E
-
 Reiseersatzdokumente
 
 E
 
 E
-
-A
-
-A
 
 Eingabedatum
 
@@ -2318,10 +2324,6 @@ E
 
 A
 
-E
-
-E
-
 Produktionsstätte
 
 E
@@ -2331,10 +2333,6 @@ E
 E
 
 A
-
-E
-
-E
 
 Produktionszustand
 
@@ -2346,10 +2344,6 @@ E
 
 A
 
-E
-
-E
-
 Versandnummer
 
 E
@@ -2360,9 +2354,43 @@ E
 
 A
 
+II. Zusatzdaten in Datenbank
+
+A
+
+A
+
+A
+
+A
+
+E
+
 E
 
 A
+
+A
+
+E
+
+E
+
+E
+
+E
+
+E
+
+E
+
+E
+
+A
+
+E
+
+E
 
 Sprachcode
 
@@ -2374,46 +2402,15 @@ E
 
 A
 
-E
+Zustelldatum Produzent
 
 E
 
 E
 
-II. Zusatzdaten in Datenbank
-
-26
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-A
-
-A
-
-E
 E
 
 A
-
-A
-
-143.11
-
-Dritte
-Pol St ID-Abkl
 
 E
 
@@ -2441,8 +2438,6 @@ A
 
 E
 
-E
-
 Versanddatum
 
 E
@@ -2452,8 +2447,6 @@ E
 E
 
 A
-
-E
 
 E
 
@@ -2469,11 +2462,37 @@ A
 
 E
 
+26
+
+A
+
+A
+
+A
+
+E
+A
+
+A
+
+E
 E
 
-Kontaktdaten
+A
+
+A
+E
 
 E
+E
+E
+E
+
+Kant. PPS
+
+Pol St ID-Abkl
+
+Pol St Verlust
 
 E
 
@@ -2718,96 +2737,44 @@ E
 
 A
 
-A
-
-A
-
-A
-
-Asf St
-
-A
-
-Pol St Verlust
-
-E
-
-Kant. PPS
-
-E
-
-GWK
-
-E
-
-Fedpol Pol
-
-Zustelldatum Produzent
-
-Fedpol Aw
-
-EDA Int Red
-
-Kantone
-
-EDA Int AsB
-
-Bund
-EDA Ext AsB
-
-Datenfeldname
-
-Kant. AsB
-
-Ausweisverordnung
-
-E
-E
-
-E
-A
-
-A
-
-27
-
-143.11
-
-Pol St ID-Abkl
-
-Pol St Verlust
-
-EDA Int AsB
-
-EDA Ext AsB
-
-Kant. PPS
-
-E
-
-Kant. AsB
-
-Ausweiszustand
-
-Dritte
-
-GWK
-
-A
-
-Kantone
-
-EDA Int Red
-
 Besonderheiten diplomatische
 und konsularische Ausweise, Bst. j
 (besonderes Feld)
 
+A
+
+Ausweiszustand
+
+E
+
+E
+
+A
+
+A
+
+GWK
+
+E
+
 Fedpol Pol
 
-Bund
+Kontaktdaten
 
 Fedpol Aw
+
+Kant. AsB
+
+Dritte
+
+EDA Int Red
+
+Kantone
+
+EDA Int AsB
+
+Bund
+EDA Ext AsB
 
 Datenfeldname
 
@@ -2815,17 +2782,20 @@ A
 
 A
 
-E
-
-A
-
-A
-
-A
-
 Asf St
 
-Ausweisschriften
+143.11
+
+Ausweisverordnung
+
+E
+A
+
+A
+
+A
+
+A
 
 E
 
@@ -2834,6 +2804,10 @@ A
 E
 
 E
+
+A
+
+A
 
 Abkürzungen:
 Fedpol Aw:
@@ -2845,6 +2819,12 @@ Fedpol Pol:
 
 Bundesamt für Polizei als zuständige Polizeistelle des Bundes
 (Art. 12 Abs. 2 Bst. d und f AwG sowie Art. 12 Abs. 3 AwG)
+
+27
+
+143.11
+
+Ausweisschriften
 
 EDA Ext AsB:
 
@@ -2859,7 +2839,8 @@ EDA-interne ausstellende Behörde für biometrische Diplomatenund Dienstpässe u
 
 EDA Int Red:
 
-EDA-interne Behörde zur Ausstellung von Reiseersatzdokumenten
+EDA-interne Behörde zur Ausstellung von Reiseersatz
+dokumenten
 
 GWK:
 
@@ -2895,18 +2876,16 @@ Ausfertigungsstelle für ordentliche Ausweise
 
 Ausweisverordnung
 
-Anhang 280
+Anhang 283
 (Art. 47)
 
 Gebühren für Ausweise (Art. 45)
-
-Kinder*
-Erwachsene*
-*
-
 IDK
 
 Pass
+
+CHF
+
 CHF
 
 Pass + IDK
@@ -2914,24 +2893,19 @@ gemeinsam
 CHF
 
 prov. Pass
-
 CHF
 
+Kinder*
 30.–
-65.–
-
 60.–
-140.–
-
 68.–
+100.–
+Erwachsene*
+65.–
+140.–
 148.–
-
 100.–
-100.–
-
-CHF
-
-Pass: Kinder = Personen, die das 18. Lebensjahr noch nicht vollendet haben;
+* Pass: Kinder = Personen, die das 18. Lebensjahr noch nicht vollendet haben;
 Erwachsene = Personen, die das 18. Lebensjahr vollendet haben.
 
 Gebühren für weitere Dienstleistungen (Art. 46)
@@ -2966,7 +2940,7 @@ c.
 fakultative Zuschläge (gem. Abs. 2):
 a.
 
-80
+83
 
 für besondere Abklärungen im Zusammenhang
 mit der Ausstellung eines ordentlichen Ausweises
@@ -3007,7 +2981,7 @@ Fassung gemäss Ziff. II der V vom 21. Okt. 2009, in Kraft seit 1. März 2010
 
 Ausweisschriften
 
-Anhang 381
+Anhang 384
 (Art. 53 Abs. 2)
 
 Gebührenaufteilung zwischen Bund und Kantonen
@@ -3075,7 +3049,7 @@ prov. Pass
 
 70.—
 
-81
+84
 
 30
 
