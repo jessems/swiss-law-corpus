@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20151001-fr-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20151101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er octobre 2015)
+du 4 avril 2007 (Etat le 1er novembre 2015)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -751,8 +751,9 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 (RO 2014 3125), du 24 oct. 2014 (RO 2014 3681), du 19 déc. 2014 (RO 2015 21), du
 DFF du 19 janv. 2015 (RO 2015 309), de la DGD du 22 janv. 2015 (RO 2015 363),
 du 27 mars 2015 (RO 2015 995), du 23 avr. 2015 (RO 2015 1247), du 26 mai 2015, en
-(RO 2015 1641), du 25 juin 2015 (RO 2015 2257), du 19 août 2015 (RO 2015 2945) et
-du 24 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3757).
+(RO 2015 1641), du 25 juin 2015 (RO 2015 2257), du 19 août 2015 (RO 2015 2945), du
+24 sept. 2015 (RO 2015 3757) et du 23 oct. 2015, en vigueur depuis le 1er nov. 2015
+(RO 2015 4247).
 
 11
 
@@ -1409,13 +1410,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-8.—
+7.50
+
+7.50
 
 8.—
 
-8.—
-
-8.—
+7.50
 
 20.—
 20.—
@@ -1556,7 +1557,7 @@ l’alimentation humaine
 10.—
 
 10.—
-10.60
+10.––
 
 —.60
 
@@ -1663,7 +1664,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-13.80
+13.20
 
 10.—
 10.—
