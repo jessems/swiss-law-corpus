@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)"
 short: "OV-EJPD"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20150101-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Justiz- und Polizeidepartement
 (OV-EJPD)
-vom 17. November 1999 (Stand am 1. Januar 2015)
+vom 17. November 1999 (Stand am 1. November 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -889,9 +889,9 @@ KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
 
 Bundesrat und Bundesverwaltung
 
-4 Es unterhält einen Informations- und Beratungsdienst für Auswanderungsinteres-
+4 Es unterhält einen Informations- und Beratungsdienst für die Vermittlung von
 
-sierte und für die Vermittlung von Stagiaires.
+Stagiaires.69
 Art. 14
 
 Besondere Zuständigkeiten
@@ -901,30 +901,33 @@ Besondere Zuständigkeiten
 Bürgerrecht ermächtigt.
 2 Es ist in den Bereichen des Ausländer- und Bürgerrechts berechtigt, gegen letzt-
 
-instanzliche kantonale Entscheide beim Bundesgericht Beschwerde zu führen.69
+instanzliche kantonale Entscheide beim Bundesgericht Beschwerde zu führen.70
 3 Es ist zuständig für die Anerkennung von Staatenlosen.
 
 6. Abschnitt: …
-Art. 15–1670
+Art. 15–1671
 
 7. Abschnitt: …
-Art. 17–1871
+Art. 17–1872
 
 8. Abschnitt: …
-Art. 19–2172
+Art. 19–2173
 
 9. Abschnitt: …
-Art. 22–2473
+Art. 22–2474
 
 69
-
 70
+
 71
 72
 73
+74
 
 14
 
+Fassung gemäss Art. 76 Ziff. 2 der Auslandschweizerverordnung vom 7. Okt. 2015, in
+Kraft seit 1. Nov. 2015 (AS 2015 3879).
 Fassung gemäss Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4705).
 Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003, mit Wirkung seit 1. Juli 2003
@@ -941,12 +944,12 @@ Organisationsverordnung für das EJPD
 172.213.1
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
-1. Abschnitt:74
+1. Abschnitt:75
 Dienst für die Überwachung des Post- und Fernmeldeverkehrs
 Art. 25
 1 Der mit der Überwachung des Post- und Fernmeldeverkehrs betraute Dienst im
 
-Sinne von Artikel 2 des Bundesgesetzes vom 6. Oktober 200075 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
+Sinne von Artikel 2 des Bundesgesetzes vom 6. Oktober 200076 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
 2 Er erfüllt die Aufgaben nach den Artikeln 11–15 BÜPF selbstständig und ohne
 
 Weisungen des Departements.
@@ -962,20 +965,20 @@ internationales Recht den Behörden und Privaten den Zugang zu Informationen üb
 ausländisches Recht und begutachtet Rechtsfragen in seinem Aufgabenbereich.
 2 Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem
 
-Bundesgesetz vom 6. Oktober 197876 über das Schweizerische Institut für Rechtsvergleichung.
+Bundesgesetz vom 6. Oktober 197877 über das Schweizerische Institut für Rechtsvergleichung.
 
 3. Abschnitt: Eidgenössisches Institut für Geistiges Eigentum
 Art. 29
 1 Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundes-
 
-gesetz vom 24. März 199577 über Statut und Aufgaben des IGE die Fachbehörde des
-Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen78.
+gesetz vom 24. März 199578 über Statut und Aufgaben des IGE die Fachbehörde des
+Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen79.
 
-74
 75
 76
 77
 78
+79
 
 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5051).
@@ -995,9 +998,9 @@ Bundesrat und Bundesverwaltung
 Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
 3 Das IGE ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundesgericht
 
-berechtigt.79
+berechtigt.80
 
-4. Abschnitt:80 Eidgenössische Revisionsaufsichtsbehörde
+4. Abschnitt:81 Eidgenössische Revisionsaufsichtsbehörde
 Art. 29a
 1 Die Eidgenössische Revisionsaufsichtsbehörde ist die Fachbehörde des Bundes für
 
@@ -1007,24 +1010,24 @@ Revisionsstellen von Publikumsgesellschaften und die Gewährung von Amts- und
 Rechtshilfe im Bereich der Revisionsaufsicht.
 2 Ihre Stellung, ihre Aufgaben und Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200581, der Revisionsaufsichtsverordnung vom 22. August 200782 und nach den massgeblichen internationalen Abkommen.
+sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200582, der Revisionsaufsichtsverordnung vom 22. August 200783 und nach den massgeblichen internationalen Abkommen.
 
-5. Abschnitt:83 Eidgenössische Spielbankenkommission
+5. Abschnitt:84 Eidgenössische Spielbankenkommission
 Art. 29b
 1 Organisation und Aufgaben der Eidgenössischen Spielbankenkommission richten
 
-sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199884.
+sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199885.
 2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
 
 zugeordnet.
 
-79
-
 80
+
 81
 82
 83
 84
+85
 
 16
 
@@ -1042,7 +1045,7 @@ Organisationsverordnung für das EJPD
 
 172.213.1
 
-6. Abschnitt:85
+6. Abschnitt:86
 Eidgenössische Schiedskommission für die Verwertung
 von Urheberrechten und verwandten Schutzrechten
 Art. 29c
@@ -1050,13 +1053,13 @@ Art. 29c
 
 und Aufgaben der Eidgenössischen Schiedskommission für die
 Verwertung von Urheberrechten und verwandten Schutzrechten richten sich nach
-den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199286.
+den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199287.
 
 2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
 
 zugeordnet.
 
-7. Abschnitt:87 Eidgenössisches Institut für Metrologie
+7. Abschnitt:88 Eidgenössisches Institut für Metrologie
 Art. 29d
 1 Das
 
@@ -1065,7 +1068,7 @@ Bundes für das Messwesen.
 
 2 Seine Organisation und seine Aufgaben richten sich nach dem Messgesetz vom
 
-17. Juni 201188 und dem Bundesgesetz vom 17. Juni 201189 über das Eidgenössische
+17. Juni 201189 und dem Bundesgesetz vom 17. Juni 201190 über das Eidgenössische
 Institut für Metrologie.
 3 Das METAS ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundes-
 
@@ -1083,11 +1086,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-85
 86
 87
 88
 89
+90
 
 Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5051).
@@ -1109,17 +1112,17 @@ Anhang
 Aufhebung und Änderung bisherigen Rechts
 I
 Der nachfolgende Erlass wird aufgehoben:
-Verordnung vom 7. September 197790 über die Vertretung des Bundesrates vor der
+Verordnung vom 7. September 197791 über die Vertretung des Bundesrates vor der
 Europäischen Menschenrechtskommission und dem Europäischen Gerichtshof für
 Menschenrechte
 II
 Die nachfolgenden Erlasse werden wie folgt geändert:
-…91
+…92
 
-90
 91
+92
 
 18
 
 [AS 1977 1549]
-Die Änderungen können unter AS 2000 291 konsultiert werden.
+Die Änd. können unter AS 2000 291 konsultiert werden.
