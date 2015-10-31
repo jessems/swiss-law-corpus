@@ -1,37 +1,44 @@
 ---
 jurisdiction: "BE"
 number: "436.811.1"
-title: "Statut der Berner Fachhochschule"
+title: "Reglemente der Berner Fachhochschule (BFH)"
 lang: "fr"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/113868/fr"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/242653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20985"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-436.811.1
-30 juin 2011
+Règlements de la Haute école spécialisée bernoise (HESB)
 
-Statuts de la Haute école spécialisée bernoise
-(Statuts de la Haute école spécialisée; StHES)
-Conformément à l'article 5 de la loi sur les publications officielles, le présent acte législatif est publié dans
-le Recueil officiel des lois bernoises sous la forme d'un renvoi.
-Les statuts de la Haute école spécialisée bernoise (Statuts de la Haute école spécialisée; StHES) du 30
-juin 2011 seront dorénavant uniquement publiés sous la forme d'un renvoi. Le texte intégral des statuts est
-retiré du Recueil systématique des lois bernoises.
-Il peut être obtenu à l'adresse suivante:
+du 18.09.2015 (état au 01.11.2015)
+
+Conformément à l'article 5 de la loi sur les publications officielles[^1], les actes législatifs promulgués par les organes de la Haute école spécialisée bernoise (HESB) sont publiés dans le Recueil officiel des lois bernoises sous la forme d'un renvoi collectif.
+
+Ces actes législatifs peuvent être obtenus à l'adresse suivante:
+
 Haute école spécialisée bernoise
+
 Rectorat
+
 Falkenplatz 24
+
 3012 Berne
 
-Appendice
-30.6.2011 St
-ROB 11–88; en vigueur dès le 1. 8. 2011
-Modifications
-27.10.2011 St
-ROB 12–1; en vigueur dès le 1. 1. 2012
-29.1.2013 St
-ROB 13–33; en vigueur dès le 1. 2. 2013
-3.6.2014 St
-ROB 14–56; en vigueur dès le 1. 8. 2014
+Ils sont également disponibles sur Internet à l'adresse suivante:
+
+http://www.bfh.ch
+
+Tableau des modifications par date de décision
+
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 18.09.2015 | 01.11.2015 | Texte législatif | première version | 15-72 |
+
+Tableau des modifications par disposition
+
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 18.09.2015 | 01.11.2015 | première version | 15-72 |
+
+[^1]: RSB 103.1

@@ -1,36 +1,44 @@
 ---
 jurisdiction: "BE"
 number: "436.811.1"
-title: "Statut der Berner Fachhochschule"
+title: "Reglemente der Berner Fachhochschule (BFH)"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/113868/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/242653/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20985"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-436.811.1
-30. Juni 2011
+Reglemente der Berner Fachhochschule (BFH)
 
-Statut der Berner Fachhochschule
-(Fachhochschulstatut; FaSt)
-Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes in der Bernischen Amtlichen
-Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
-Das Statut der Berner Fachhochschule (Fachhochschulstatut; FaSt) vom 30. Juni 2011 wird von nun an
-nur noch in der Form eines Verweises veröffentlicht. Der volle Wortlaut des Statuts wird aus der
-Bernischen Systematischen Gesetzessammlung entfernt.
-Der Erlass kann bei folgender Stelle bezogen werden:
+vom 18.09.2015 (Stand 01.11.2015)
+
+In Anwendung von Artikel 5 des Publikationsgesetzes vom 18. Januar 1993 (PuG)[^1] werden die rechtsetzenden Erlasse der Berner Fachhochschule (BFH) in der Bernischen Amtlichen Gesetzessammlung in der Form eines Sammelverweises veröffentlicht.
+
+Diese rechtsetzenden Erlasse können bei folgender Stelle bezogen werden:
+
 Berner Fachhochschule
-Schulrat
+
+Rektorat
+
 Falkenplatz 24
+
 3012 Bern
-Anhang
-30.6.2011 St
-BAG 11–88, in Kraft am 1. 8. 2011
-Änderungen
-27.10.2011 St
-BAG 12–1, in Kraft am 1. 1. 2012
-29.1.2013 St
-BAG 13–33, in Kraft am 1. 2. 2013
-3.6.2014 St
-BAG 14–56, in Kraft am 1. 8. 2014
+
+Sie sind auch auf Internet verfügbar unter:
+
+http://www.bfh.ch
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 18.09.2015 | 01.11.2015 | Erlass | Erstfassung | 15-72 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.09.2015 | 01.11.2015 | Erstfassung | 15-72 |
+
+[^1]: BSG 103.1
