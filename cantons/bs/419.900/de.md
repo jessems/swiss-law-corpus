@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.900"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/17443/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/17447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4022"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Anerkennung von Ausbildungsabschlüssen: Interkant. Vereinbarung
 
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen 1)
-Vom 18. Februar 1993 (Stand 1. Mai 2015)
+Vom 18. Februar 1993 (Stand 1. November 2015)
 Art. 1.
 
 Zweck
@@ -44,8 +44,7 @@ Art. 3.
 
 Zusammenarbeit mit dem Bund 2)
 
-In den Bereichen, in denen sowohl der Bund wie die Kantone
-zuständig sind, sind gemeinsame Lösungen anzustreben.
+In den Bereichen, in denen sowohl der Bund wie die Kantone zuständig sind, sind gemeinsame Lösungen anzustreben.
 2
 Die Zusammenarbeit mit dem Bund erfolgt insbesondere in den Bereichen
 a)
@@ -108,7 +107,7 @@ oder für Gruppen verwandter Ausbildungsabschlüsse insbesondere
 fest:
 a)
 die Voraussetzungen der Anerkennung (Artikel 7),
-d)
+b)
 das Anerkennungsverfahren und
 c)
 die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse.
@@ -396,29 +395,27 @@ Bachelor of Science FH in Ernährung und Diätetik
 Bachelor/Master of Science FH in Ergotherapie
 Bachelor of Science FH in Hebamme
 Bachelor/Master of Science FH in Physiotherapie
-Bachelor/Master of Science FH in Pflege/Master of Science in
-Nursing2)
+Bachelor/Master of Science FH in Pflege/Master of Science in Nursing2)
 Bachelor of Science FH in Optometrie
 Augenoptikerin und Augenoptiker HFP
+Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
 Aktivierungsfachfrau und Aktivierungsfachmann HF
-Biomedizinische Analytikerin und biomedizinischer Analytiker
-HF
+Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 Dentalhygienikerin und Deantalhygieniker HF
 Drogistin und Drogist HF
 Fachfrau und Fachmann für medizinisch-technische Radiologie
-HF/Bachelor of Science HES-SO en technique en radiologie
-médicale3)
+HF/Bachelor of Science HES-SO en technique en radiologie médicale3)
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
 Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
 Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
-Medizinische Masseurin und medizinischer Masseur mit eidg.
-Fachausweis
+Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
+Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 1)
-Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 9. April 2015; Inkrafttreten per 1. Mai 2015.
+Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 22. Oktober 2015; Inkrafttreten per 1. November 2015.
 2)
 Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 3)
