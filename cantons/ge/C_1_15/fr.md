@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 15"
 title: "Accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 lang: "fr"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/176984/fr"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/176985/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31558"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ directeurs cantonaux de l’instruction publique, le 16 juin 2005. (b)
 Art. 1 But
 1 L'accord règle la reconnaissance des diplômes cantonaux de fin d'études, ainsi que la tenue d’une liste des enseignants auxquels a été retiré le droit d’enseigner et celle d’un registre
 des professionnels de la santé.
-2 Il règle également, en application du droit national et international, la reconnaissance des diplômes de fin d’études étrangers .
+2 Il règle également, en application du droit national et international, la reconnaissance des diplômes de fin d’études étrangers.
 3 Il favorise le libre accès aux cycles de formation supérieure et à l'exercice de la profession. Il contribue à assurer des formations de qualité dans toute la Suisse.
 4 Il sert de base aux conventions passées entre la Confédération et les cantons, telles que stipulées à l’article 16, alinéa 2, de la loi fédérale sur les hautes écoles spécialisées.
 Art. 2 Champ d'application
@@ -140,7 +140,7 @@ Modifications du 16 juin 2005
 2 Le comité de la Conférence suisse des directeurs cantonaux de l'instruction publique décide l'entrée en vigueur du nouvel accord lorsque tous les cantons signataires de l’accord de
 1993 l’ont approuvé. Le nouvel accord est porté à la connaissance de la Confédération.
 
-Annexe(e)
+Annexe(f)
 Annexe conformément à l’article 12ter, alinéa 1
 – ostéopathe diplômé(e) CDS
 – logopédiste diplômé(e) CDIP
@@ -151,6 +151,7 @@ Annexe conformément à l’article 12ter, alinéa 1
 – Bachelor/Master of Science HES en soins infirmiers / Master of Science in Nursing*
 – Bachelor of Science HES en optométrie
 – opticienne et opticien diplômé(e)
+– naturopathe avec diplôme fédéral
 – spécialiste en activation ES
 – technicienne et technicien en analyses biomédicales ES
 – hygiéniste dentaire ES
@@ -161,7 +162,8 @@ Annexe conformément à l’article 12ter, alinéa 1
 – infirmière et infirmier ES
 – podologue ES
 – ambulancière et ambulancier ES
-– opticienne et opticien CFC avec autorisation cantonale d'exercer
+– opticienne et opticien CFC avec autorisation cantonale d’exercer
+– podologue CFC avec autorisation cantonale d’exercer
 – masseuse et masseur médical (brevet fédéral)
 
 * Institut des sciences infirmières de la Faculté de médecine de l'Université de Bâle.
@@ -197,6 +199,7 @@ de l’instruction publique, le 16 juin 2005
 c. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
 d. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
 e. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
+f. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
 
 —
 
@@ -205,10 +208,12 @@ e. décision de la Conférence suisse des directrices et directeurs cantonaux de
 08.03.2012
 26.06.2014
 09.04.2015
+22.10.2015
 
 01.01.2013
 01.09.2014
 01.05.2015
+01.11.2015
 
 1. Neuchâtel
 2. Bâle-Ville
