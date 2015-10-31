@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordonnance du 17 novembre 1999 sur l'organisation du Département fédéral de justice et police (Org DFJP)"
 short: "Org DFJP"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20150101-fr-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20151101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de justice et police
 172.213.1
 
 (Org DFJP)
-du 17 novembre 1999 (Etat le 1er janvier 2015)
+du 17 novembre 1999 (Etat le 1er novembre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -545,7 +545,7 @@ des organismes internationaux;
 
 Introduit par l’art. 16 ch. 2 de l’O du 26 juin 2013 sur la Commission fédérale chargée de
 juger les possibilités de traiter les personnes internées à vie, en vigueur depuis le
-1er janv. 2014 (RO 2014 2109.)
+1er janv. 2014 (RO 2013 2109.)
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004
 (RO 2004 433).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
@@ -897,9 +897,9 @@ que des conventions de partenariat dans le domaine des migrations, et les exécu
 3 Il établit des pièces de légitimation pour les réfugiés, les personnes sans papiers et
 
 les apatrides.
-4 En outre, il entretient un service d’information et de conseil à l’intention des can-
+4 En outre, il entretient un service d’information et de conseil en vue du placement
 
-didats à l’émigration et en vue du placement de stagiaires.
+de stagiaires.67
 Art. 14
 
 Compétences particulières
@@ -907,8 +907,8 @@ Compétences particulières
 1 Le SEM est habilité à régler toutes les affaires relevant de la nationalité suisse.
 2 Il a qualité pour recourir devant le Tribunal fédéral, dans les domaines du droit des
 
-étrangers et de la nationalité, contre des décisions cantonales de dernière instance.67
-3 Il est compétent en matière de reconnaissance de la qualité d’apatride.
+étrangers et de la nationalité, contre des décisions cantonales de dernière instance.68
+
 66
 
 67
@@ -916,42 +916,43 @@ Compétences particulières
 Nouvelle teneur selon le ch. I 3 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en
 vigueur partielle des mod. du 16 déc. 2005 de la loi sur l’asile, de la LF sur l’assurancemaladie et de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le
 1er janv. 2007 (RO 2006 4739).
-Nouvelle teneur selon le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
-révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
-(RO 2006 4705).
+Nouvelle teneur selon l’art. 76 ch. 2 de l’O du 7 oct. 2015 sur les Suisses de l’étranger, en
+vigueur depuis le 1er nov. 2015 (RO 2015 3879).
 
 13
 
 172.213.1
 
-Section 6
-
 Conseil fédéral et administration fédérale
+
+3 Il est compétent en matière de reconnaissance de la qualité d’apatride.
+
+Section 6
 
 …
 
-Art. 15 et 1668
+Art. 15 et 1669
 
 Section 7
 
 …
 
-Art. 17 et 1869
+Art. 17 et 1870
 
 Section 8
 
 …
 
-Art. 19 à 2170
+Art. 19 à 2171
 
 Section 9
 
 …
 
-Art. 22 à 2471
+Art. 22 à 2472
 
 Chapitre 3 Unités de l’administration fédérale décentralisée
-Section 172
+Section 173
 Service chargé de la surveillance de la correspondance par poste et
 télécommunication
 Art. 25
@@ -961,20 +962,21 @@ Objectifs et fonctions
 1 Le service chargé de la surveillance de la correspondance par poste et télécommu-
 
 nication au sens de l’art. 2 de la loi fédérale du 6 octobre 2000 sur la surveillance de
-la correspondance par poste et télécommunication (LSCPT)73 est rattaché administrativement au Secrétariat général.
-2 Il exécute les tâches mentionnées aux art. 11 à 15 LSCPT de manière autonome,
-
-sans recevoir d’instructions du DFJP.
-
+la correspondance par poste et télécommunication (LSCPT)74 est rattaché administrativement au Secrétariat général.
 68
+
 69
 70
 71
 72
 73
+74
 
 14
 
+Nouvelle teneur selon le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4705).
 Abrogée par le ch. II 2 de l’O du 25 juin 2003, avec effet au 1er juil. 2003
 (RO 2003 2122).
 Abrogée par le ch. I de l’O du 28 juin 2000, avec effet au 1er juil. 2000 (RO 2000 1849).
@@ -989,6 +991,9 @@ Organisation du DFJP. O
 
 172.213.1
 
+2 Il exécute les tâches mentionnées aux art. 11 à 15 LSCPT de manière autonome,
+
+sans recevoir d’instructions du DFJP.
 Art. 26 et 27
 Abrogés
 
@@ -1004,7 +1009,7 @@ autorités et aux particuliers accès à des informations concernant le droit é
 donne des avis sur des questions de droit relevant de son domaine d’activité.
 2 Son statut, ses tâches et son organisation sont régis par la loi fédérale du 6 octobre
 
-1978 sur l’Institut suisse de droit comparé74.
+1978 sur l’Institut suisse de droit comparé75.
 
 Section 3
 
@@ -1012,31 +1017,28 @@ Institut fédéral de la Propriété intellectuelle
 
 Art. 29
 1 Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de
-l’Institut fédéral de la Propriété intellectuelle75, ce dernier est l’autorité compétente
-de la Confédération pour les questions relevant des biens immatériels76. Il accomplit
+l’Institut fédéral de la Propriété intellectuelle76, ce dernier est l’autorité compétente
+de la Confédération pour les questions relevant des biens immatériels77. Il accomplit
 ses tâches dans le cadre des lois et accords internationaux applicables en la matière.
 2 Il s’acquitte, sous la surveillance du DFJP, de ses tâches d’intérêt général et des
 
 autres tâches que le Conseil fédéral lui confie.
 3 Il a qualité pour recourir devant le Tribunal fédéral dans son domaine de compé-
 
-tences.77
+tences.78
 
-Section 478
+Section 479
 
 Autorité fédérale de surveillance en matière de révision
 
 Art. 29a
 1 L’Autorité fédérale de surveillance en matière de révision est l’autorité compétente
 de la Confédération pour les questions d’agrément des personnes physiques et des
-entreprises qui fournissent des prestations en matière de révision prévues par la loi,
-de surveillance des organes de révision des sociétés ouvertes au public et d’entraide
-administrative et judiciaire dans le domaine de la surveillance de la révision.
-74
 75
 76
 77
 78
+79
 
 RS 425.1
 RS 172.010.31
@@ -1052,45 +1054,38 @@ révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
 
 Conseil fédéral et administration fédérale
 
+entreprises qui fournissent des prestations en matière de révision prévues par la loi,
+de surveillance des organes de révision des sociétés ouvertes au public et d’entraide
+administrative et judiciaire dans le domaine de la surveillance de la révision.
 2 Son statut, ses tâches, ses compétences et son organisation sont régis par la loi du
 
-16 décembre 2005 sur la surveillance de la révision79, par l’ordonnance du 22 août
-2007 sur la surveillance de la révision80 et par les accords internationaux applicables.
+16 décembre 2005 sur la surveillance de la révision80, par l’ordonnance du 22 août
+2007 sur la surveillance de la révision81 et par les accords internationaux applicables.
 
-Section 581
+Section 582
 
 Commission fédérale des maisons de jeu
 
 Art. 29b
 1 L’organisation et les tâches de la Commission fédérale des maisons de sont régies
 
-par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu82.
+par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu83.
 2 La commission et son secrétariat sont rattachés administrativement au Secrétariat
 
 général.
 
-Section 683
-Commission arbitrale fédérale pour la gestion de droits d’auteur
-et de droits voisins
+Section 684
+Commission arbitrale fédérale pour la gestion de droits d’auteur et de
+droits voisins
 Art. 29c
 1 L’organisation et les tâches de la Commission arbitrale fédérale pour la gestion de
 
 droits d’auteur et de droits voisins sont régies par les art. 55 à 60 de la loi du
-9 octobre 1992 sur le droit d’auteur84.
+9 octobre 1992 sur le droit d’auteur85.
 2 La commission et son secrétariat sont rattachés administrativement au Secrétariat
 
 général.
 
-Section 785
-
-Institut fédéral de métrologie
-
-Art. 29d
-1 L’Institut fédéral de métrologie (METAS) est l’autorité compétente de la Confédé-
-
-ration pour les questions de métrologie.
-
-79
 80
 81
 82
@@ -1108,16 +1103,22 @@ RS 935.52
 Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5051).
 RS 231.1
-Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2012 sur l’Institut fédéral de
-métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6887).
 
 Organisation du DFJP. O
 
+Section 786
+
 172.213.1
 
+Institut fédéral de métrologie
+
+Art. 29d
+1 L’Institut fédéral de métrologie (METAS) est l’autorité compétente de la Confédé-
+
+ration pour les questions de métrologie.
 2 Son organisation et ses tâches sont régies par la loi fédérale du 17 juin 2011 sur la
 
-métrologie86 et par la loi du 17 juin 2011 sur l’Institut fédéral de métrologie87.
+métrologie87 et par la loi du 17 juin 2011 sur l’Institut fédéral de métrologie88.
 3 METAS a qualité pour recourir devant le Tribunal fédéral dans son domaine de
 
 compétences.
@@ -1139,7 +1140,10 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 
 86
 87
+88
 
+Introduite par le ch. 3 de l’annexe à l’O du 21 nov. 2012 sur l’Institut fédéral de
+métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6887).
 RS 941.20
 RS 941.27
 
@@ -1157,13 +1161,13 @@ I
 L’acte législatif suivant est abrogé:
 Ordonnance du 7 septembre 1977 sur la représentation du Conseil fédéral devant la
 Commission européenne des droits de l’homme et la Cour européenne des droits de
-l’homme88
+l’homme89
 II
 Les actes législatifs suivants sont modifiés comme suit:
-…89
+…90
 
-88
 89
+90
 
 18
 
