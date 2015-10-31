@@ -4,206 +4,122 @@ sr: "944.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/914_914_914"
 title: "Verordnung vom 1. April 1992 über Finanzhilfen an Konsumentenorganisationen"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/914_914_914/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-914_914_914-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/914_914_914/20151101/de/xml/fedlex-data-admin-ch-eli-cc-1992-914_914_914-20151101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über Finanzhilfen an Konsumentenorganisationen
-
 944.05
 
-vom 1. April 1992 (Stand am 1. Januar 2013)
+Verordnung <br>über Finanzhilfen an Konsumentenorganisationen
+
+vom 1. April 1992 (Stand am 1. November 2015)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 13 des Bundesgesetzes vom 5. Oktober 19901
-über die Information der Konsumentinnen und Konsumenten
-(Konsumenteninformationsgesetz, KIG),
+
+gestützt auf Artikel 13 des Bundesgesetzes vom 5. Oktober 1990[^1] <br>über die Information der Konsumentinnen und Konsumenten <br>(Konsumenteninformationsgesetz, KIG),
+
 verordnet:
-Art. 1
 
-Konsumentenorganisationen (Art. 5 Abs. 1 KIG)
+###### Art. 1 Konsumentenorganisationen (Art. 5 Abs. 1 KIG)
 
-1 Folgenden Konsumentenorganisationen können Finanzhilfen ausgerichtet werden:
+<sup>1</sup>
 
-a.
+Folgenden Konsumentenorganisationen können Finanzhilfen ausgerichtet werden:
 
-Associazione consumatrici della Svizzera italiana (ACSI);
+- a. Associazione consumatrici della Svizzera italiana (ACSI);
+- b. Fédération romande des consommatrices (FRC);
+- c. Konsumentinnenforum Schweiz (KF);
+- d. Stiftung für Konsumentenschutz (SKS).
 
-b.
+<sup>2</sup> Weitere Organisationen, die Finanzhilfen nach Artikel 5 Absatz 1 KIG beanspruchen, haben mit dem Gesuch an das Eidgenössische Büro für Konsumentenfragen (BFK) nachzuweisen, dass sie die im KIG festgelegten Anforderungen erfüllen.
 
-Fédération romande des consommatrices (FRC);
+###### Art. 2 Andere Organisationen (Art. 5 Abs. 2 KIG)
 
-c.
+Organisationen, die Finanzhilfen für ihre Konsumenteninformation beanspruchen, haben mit dem Gesuch an das BFK nachzuweisen, dass sie die im KIG festgelegten Anforderungen erfüllen.
 
-Konsumentinnenforum Schweiz (KF);
+###### Art. 3 Anrechenbare Kosten
 
-d.
+<sup>1</sup> Die Kosten, die für die objektive Konsumenteninformation in den Bereichen Personal, Produktion, Verteilung und Infrastruktur anfallen, sind anrechenbar.
 
-Stiftung für Konsumentenschutz (SKS).
+<sup>2</sup> Bei der Durchführung vergleichender Tests sind zusätzlich Beschaffungskosten und Fremdkosten, insbesondere für die Prüfungsvorbereitung und die Prüfung, anrechenbar.
 
-2 Weitere Organisationen, die Finanzhilfen nach Artikel 5 Absatz 1 KIG beanspru-
+<sup>3</sup> Beim Aushandeln von Vereinbarungen über Deklarationen sind zusätzlich zu den in Absatz 1 genannten Kosten diejenigen für Vorabklärungen, Bearbeitung, Experten und Verhandlungen anrechenbar.
 
-chen, haben mit dem Gesuch an das Eidgenössische Büro für Konsumentenfragen
-(BFK) nachzuweisen, dass sie die im KIG festgelegten Anforderungen erfüllen.
-Art. 2
+###### Art. 4[^2] Umfang der Finanzhilfen
 
-Andere Organisationen (Art. 5 Abs. 2 KIG)
+<sup>1</sup> An die anrechenbaren Kosten können Finanzhilfen von höchstens 50 Prozent gewährt werden.
 
-Organisationen, die Finanzhilfen für ihre Konsumenteninformation beanspruchen,
-haben mit dem Gesuch an das BFK nachzuweisen, dass sie die im KIG festgelegten
-Anforderungen erfüllen.
-Art. 3
+<sup>2</sup> Allfällige Einnahmen der Organisationen werden von den anrechenbaren Bruttokosten nicht abgezogen.
 
-Anrechenbare Kosten
+###### Art. 4a[^3] Voraussetzungen für die Gewährung von Finanzhilfen an Konsumentenorganisationen nach Artikel 1 Absatz 1
 
-1 Die Kosten, die für die objektive Konsumenteninformation in den Bereichen Per-
+<sup>1</sup>
 
-sonal, Produktion, Verteilung und Infrastruktur anfallen, sind anrechenbar.
-2 Bei der Durchführung vergleichender Tests sind zusätzlich Beschaffungskosten
+Die Finanzhilfen an Konsumentenorganisationen nach Artikel 1 Absatz 1 werden in voller Höhe ausgerichtet, wenn folgende Voraussetzungen erfüllt sind:
 
-und Fremdkosten, insbesondere für die Prüfungsvorbereitung und die Prüfung, anrechenbar.
-3 Beim Aushandeln von Vereinbarungen über Deklarationen sind zusätzlich zu den
+- a. Der letztjährige Gewinn beträgt höchstens 10 Prozent der Eigenmittel der Organisation, bei kleinen Organisationen höchstens 10 000 Franken.
+- b. Die Reserven betragen höchstens 50 Prozent der letztjährigen Einnahmen der Organisation.
 
-in Absatz 1 genannten Kosten diejenigen für Vorabklärungen, Bearbeitung, Experten
-und Verhandlungen anrechenbar.
+<sup>2</sup> Sind die Voraussetzungen nach Absatz 1 nicht oder nur teilweise erfüllt, so wird die Finanzhilfe um den Betrag gekürzt, um den die Ansätze nach Absatz 1 überschritten werden.
 
-AS 1992 914
-1
-SR 944.0
+###### Art. 5[^4] Verteilung der Finanzhilfen
 
-1
+<sup>1</sup>
 
-944.05
-Art. 4
+Reichen die bewilligten Mittel nicht aus, um 50 Prozent der anrechenbaren Kosten zu decken, so werden sie wie folgt eingesetzt:
 
-Handel
+- a.
+  Die Konsumentenorganisationen im Sinne von Artikel 1 Absatz 1 erhalten auf Gesuch hin mindestens 90 Prozent der gesamten Summe, wobei diese wie folgt aufgeteilt werden:
+  - 1. Ein Viertel wird zu gleichen Teilen unter ihnen aufgeteilt und als Vorauszahlung ausbezahlt.
+  - 2. Drei Viertel werden im Verhältnis der anrechenbaren Kosten aufgeteilt;
+- b. Die Organisationen nach Artikel 2 erhalten höchstens 10 Prozent der gesamten Summe; sie werden im Verhältnis der anrechenbaren Kosten verteilt.
 
-Umfang der Finanzhilfen
+<sup>2</sup> Das BFK erlässt eine Verfügung.
 
-An die anrechenbaren Kosten können Finanzhilfen von höchstens 50 Prozent gewährt werden. Allfällige Einnahmen der Organisationen werden von den anrechenbaren Bruttokosten nicht abgezogen.
-Art. 5
+###### Art. 6 Finanzhilfen für die Durchführung vergleichender Tests
 
-Verteilung der Finanzhilfen
+Finanzhilfen für die Durchführung vergleichender Tests können gewährt werden, wenn allen interessierten Konsumentenorganisationen die Möglichkeit eingeräumt wurde, sich in angemessener Weise an der Erarbeitung der Tests zu beteiligen, und ihnen die Ergebnisse zur zweckmässigen Verwendung zur Verfügung gestellt werden.
 
-1 Reichen die bewilligten Mittel nicht aus, um 50 Prozent der anrechenbaren Kosten
-
-zu decken, werden sie wie folgt eingesetzt:
-a.
-
-die Konsumentenorganisationen im Sinne von Artikel 1 Absatz 1 erhalten
-mindestens 90 Prozent der gesamten Summe; das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)2 legt die Aufteilung
-fest;
-
-b.
-
-die anderen Organisationen nach Artikel 2 erhalten höchstens 10 Prozent der
-gesamten Summe; sie werden im Verhältnis der anrechenbaren Kosten verteilt.
-
-2 Beanspruchen weitere Organisationen nach Artikel 1 Absatz 2 Finanzhilfen oder
-
-bilden bereits beitragsberechtigte Konsumentenorganisationen Dachorganisationen,
-entscheidet das WBF auf das folgende Jahr hin über die Aufteilung.
-Art. 6
-
-Finanzhilfen für die Durchführung vergleichender Tests
-
-Finanzhilfen für die Durchführung vergleichender Tests können gewährt werden,
-wenn allen interessierten Konsumentenorganisationen die Möglichkeit eingeräumt
-wurde, sich in angemessener Weise an der Erarbeitung der Tests zu beteiligen, und
-ihnen die Ergebnisse zur zweckmässigen Verwendung zur Verfügung gestellt werden.
-Art. 7
-
-Vergleichende Tests
+###### Art. 7 Vergleichende Tests
 
 Die Tests, für deren Durchführung Finanzhilfe gewährt werden kann, müssen:
 
-2
+- a. Waren oder Dienstleistungen derselben Natur oder spezifische für den Konsumenten besonders interessante Eigenschaften einer vergleichenden Bewertung unterziehen;
+- b. Testobjekte betreffen, die im Zeitpunkt der Auswahl den entsprechenden Markt möglichst repräsentativ erfassen;
+- c. Testobjekte betreffen, die nach der Zufallsmethode wie von den Konsumenten auf dem Markt beschafft wurden.
 
-2
+###### Art. 8 Testprogramme
 
-a.
+<sup>1</sup> Die Testprogramme müssen diejenigen auf Testobjekte und -verfahren anwendbaren gesetzlichen Vorschriften und anerkannten Normen berücksichtigen, die für eine aussagekräftige Testanlage und -durchführung von Bedeutung sind.
 
-Waren oder Dienstleistungen derselben Natur oder spezifische für den Konsumenten besonders interessante Eigenschaften einer vergleichenden Bewertung unterziehen;
+<sup>2</sup> Die Testprogramme sind nötigenfalls unter Beizug ausgewiesener Fachleute so zu erarbeiten, dass sie eine sachgerechte Durchführung der Tests gewährleisten.
 
-b.
+<sup>3</sup> Können bestimmte Eigenschaften nur subjektiv beurteilt werden, ist im Testbericht darauf aufmerksam zu machen. Zudem ist durch geeignete Massnahmen (grössere Zahl von Untersuchungen, differenzierte Beurteilungskriterien) grösstmögliche Sachlichkeit zu gewährleisten.
 
-Testobjekte betreffen, die im Zeitpunkt der Auswahl den entsprechenden
-Markt möglichst repräsentativ erfassen;
+###### Art. 9 Testresultate
 
-c.
+<sup>1</sup> Bevor Testergebnisse veröffentlicht werden, ist dem jeweiligen Hersteller, Importeur oder Anbieter das ihn betreffende Resultat zur Stellungnahme zu unterbreiten. Die Frist zur Stellungnahme wird so angesetzt, dass eventuellen Einwänden noch Rechnung getragen werden kann.
 
-Testobjekte betreffen, die nach der Zufallsmethode wie von den Konsumenten auf dem Markt beschafft wurden.
+<sup>2</sup> Testergebnisse, die offensichtlich auf einen Zufallsfehler (Ausreisser) zurückzuführen sind, dürfen nicht ohne entsprechenden Hinweis veröffentlicht werden.
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-
-Finanzhilfen an Konsumentenorganisationen
-
-Art. 8
-
-944.05
-
-Testprogramme
-
-1 Die Testprogramme müssen diejenigen auf Testobjekte und -verfahren anwend-
-
-baren gesetzlichen Vorschriften und anerkannten Normen berücksichtigen, die für
-eine aussagekräftige Testanlage und -durchführung von Bedeutung sind.
-2 Die Testprogramme sind nötigenfalls unter Beizug ausgewiesener Fachleute so zu
-
-erarbeiten, dass sie eine sachgerechte Durchführung der Tests gewährleisten.
-3 Können bestimmte Eigenschaften nur subjektiv beurteilt werden, ist im Testbericht
-
-darauf aufmerksam zu machen. Zudem ist durch geeignete Massnahmen (grössere
-Zahl von Untersuchungen, differenzierte Beurteilungskriterien) grösstmögliche
-Sachlichkeit zu gewährleisten.
-Art. 9
-
-Testresultate
-
-1 Bevor Testergebnisse veröffentlicht werden, ist dem jeweiligen Hersteller, Impor-
-
-teur oder Anbieter das ihn betreffende Resultat zur Stellungnahme zu unterbreiten.
-Die Frist zur Stellungnahme wird so angesetzt, dass eventuellen Einwänden noch
-Rechnung getragen werden kann.
-2 Testergebnisse, die offensichtlich auf einen Zufallsfehler (Ausreisser) zurückzu-
-
-führen sind, dürfen nicht ohne entsprechenden Hinweis veröffentlicht werden.
-Art. 10
-
-Einsicht in die Testdokumentation
+###### Art. 10 Einsicht in die Testdokumentation
 
 Der jeweilige Hersteller, Importeur oder Anbieter ist berechtigt, nach der Testpublikation die ihn betreffende Dokumentation des Prüfungsablaufs einzusehen. Das Einsichtsrecht erlischt zwei Monate nach der Veröffentlichung.
-Art. 11
 
-Verfahren
+###### Art. 11 Verfahren
 
-1 Werden Finanzhilfen für die Konsumenteninformation und die Durchführung von
+<sup>1</sup> Werden Finanzhilfen für die Konsumenteninformation und die Durchführung von Tests beansprucht, ist auf einem Formular des BFK ein Gesuch einzureichen, das auch Angaben über die voraussichtlichen Kosten umfasst. Das BFK entscheidet, für welche Informations- und Testtätigkeit Finanzhilfe geleistet wird, und sorgt für die Koordination.
 
-Tests beansprucht, ist auf einem Formular des BFK ein Gesuch einzureichen, das
-auch Angaben über die voraussichtlichen Kosten umfasst. Das BFK entscheidet, für
-welche Informations- und Testtätigkeit Finanzhilfe geleistet wird, und sorgt für die
-Koordination.
-2 Finanzhilfen für das Aushandeln von Deklarationsvereinbarungen werden nur aus-
+<sup>2</sup> Finanzhilfen für das Aushandeln von Deklarationsvereinbarungen werden nur ausgerichtet, wenn sich die um Finanzhilfe nachsuchenden Organisationen über ihre Vertretung bei den Verhandlungen und über die Aufteilung der Kosten geeinigt haben. Das BFK sorgt für die Koordination.
 
-gerichtet, wenn sich die um Finanzhilfe nachsuchenden Organisationen über ihre
-Vertretung bei den Verhandlungen und über die Aufteilung der Kosten geeinigt
-haben. Das BFK sorgt für die Koordination.
-Art. 12
+###### Art. 12 Schlussbestimmungen
 
-Schlussbestimmungen
+<sup>1</sup> Für das Jahr 1992 werden die Finanzhilfen im Rahmen der bewilligten Mittel nach den Bestimmungen dieser Verordnung ausgerichtet.
 
-1 Für das Jahr 1992 werden die Finanzhilfen im Rahmen der bewilligten Mittel nach
+<sup>2</sup> Diese Verordnung tritt am 1. Mai 1992 in Kraft.
 
-den Bestimmungen dieser Verordnung ausgerichtet.
-2 Diese Verordnung tritt am 1. Mai 1992 in Kraft.
-
-3
-
-944.05
-
-4
-
-Handel
+[^1]: SR 944.0
+[^2]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3957).
+[^3]: Eingefügt durch Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3957).
+[^4]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3957).
