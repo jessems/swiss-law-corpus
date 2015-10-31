@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Loi du 17 juin 2005 sur le Tribunal fédéral (LTF)"
 short: "LTF"
 lang: "fr"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20140801-fr-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20151101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal fédéral
 173.110
 
 (LTF)
-du 17 juin 2005 (Etat le 1er août 2014)
+du 17 juin 2005 (Etat le 1er novembre 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 188 à 191c de la Constitution1,
@@ -239,14 +239,12 @@ Cour plénière
 a.
 
 d’édicter les règlements relatifs à l’organisation et à l’administration du tribunal, à la répartition des affaires, à l’exercice de la surveillance sur le Tribunal pénal fédéral et le Tribunal administratif fédéral, à la résolution de
-conflits entre les juges, à l’information, aux émoluments judiciaires, aux
-dépens alloués aux parties et aux indemnités allouées aux mandataires
-d’office, aux experts et aux témoins;
+conflits entre les juges, à l’information, aux émoluments judiciaires, aux dépens alloués aux parties et aux indemnités allouées aux mandataires d’office,
+aux experts et aux témoins;
 
 b.
 
-de procéder aux nominations que le règlement n’attribue pas à un autre
-organe du tribunal;
+de procéder aux nominations que le règlement n’attribue pas à un autre organe du tribunal;
 
 c.
 
@@ -425,7 +423,8 @@ Art. 22
 
 Répartition des affaires
 
-Le Tribunal fédéral fixe dans un règlement les modalités de la répartition des affaires entre les cours selon les domaines juridiques, de la composition des cours appelées à statuer et du recours aux juges suppléants.
+Le Tribunal fédéral fixe dans un règlement les modalités de la répartition des affaires entre les cours selon les domaines juridiques, de la composition des cours
+appelées à statuer et du recours aux juges suppléants.
 Art. 23
 
 Changement de jurisprudence et précédents
@@ -474,8 +473,7 @@ Infrastructure
 
 1 Le Département fédéral des finances met à la disposition du Tribunal fédéral les
 
-bâtiments utilisés par celui-ci, les gère et les entretient. Il prend en compte de
-manière appropriée les besoins du tribunal.
+bâtiments utilisés par celui-ci, les gère et les entretient. Il prend en compte de manière appropriée les besoins du tribunal.
 2 Le Tribunal fédéral couvre de manière autonome ses besoins en biens et presta-
 
 tions dans le domaine de la logistique.
@@ -486,8 +484,7 @@ Celle-ci peut prévoir sur des points particuliers une répartition des compéte
 s’écarte de celle prévue aux alinéas précédents.
 Art. 25b7
 
-Protection des données lors de l’utilisation
-de l’infrastructure électronique
+Protection des données lors de l’utilisation de l’infrastructure électronique
 
 1 Les art. 57i à 57q de la loi du 21 mars 1997 sur l’organisation du gouvernement et
 
@@ -606,9 +603,9 @@ Juge instructeur
 1 Le président de la cour ou un juge désigné par lui dirige la procédure au titre de
 
 juge instructeur jusqu’au prononcé de l’arrêt.
-2 Le juge instructeur statue comme juge unique sur la radiation du rôle des procédu-
+2 Le juge instructeur statue comme juge unique sur la radiation du rôle des procé-
 
-res devenues sans objet ou achevées par un retrait ou une transaction judiciaire.
+dures devenues sans objet ou achevées par un retrait ou une transaction judiciaire.
 3 Les décisions du juge instructeur ne sont pas sujettes à recours.
 
 Art. 33
@@ -645,8 +642,7 @@ s’ils ont un intérêt personnel dans la cause;
 b.
 
 s’ils ont agi dans la même cause à un autre titre, notamment comme membre
-d’une autorité, comme conseil d’une partie, comme expert ou comme
-témoin;
+d’une autorité, comme conseil d’une partie, comme expert ou comme témoin;
 
 c.
 
@@ -655,8 +651,7 @@ durablement ménage commun avec une partie, son mandataire ou une personne qui a
 
 d.
 
-s’ils sont parents ou alliés en ligne directe ou, jusqu’au troisième degré
-inclus, en ligne collatérale avec une partie, son mandataire ou une personne
+s’ils sont parents ou alliés en ligne directe ou, jusqu’au troisième degré inclus, en ligne collatérale avec une partie, son mandataire ou une personne
 qui a agi dans la même cause comme membre de l’autorité précédente;
 
 e.
@@ -867,17 +862,16 @@ c.
 
 du 18 décembre au 2 janvier inclus.
 
-2 Cette règle ne s’applique pas dans les procédures concernant l’octroi de l’effet
+2 Cette règle ne s’applique ni aux procédures concernant l’octroi de l’effet suspensif
 
-suspensif et d’autres mesures provisionnelles, la poursuite pour effets de change,
-l’entraide pénale internationale et l’assistance administrative internationale en
-matière fiscale.14
+ou d’autres mesures provisionnelles, ni à la poursuite pour effets de change, ni aux
+questions relatives aux droits politiques (art. 82, let. c), ni à l’entraide pénale internationale ou à l’assistance administrative internationale en matière fiscale.14
 14
 
 12
 
-Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 28 sept. 2012 sur l’assistance
-administrative fiscale, en vigueur depuis le 1er fév. 2013 (RO 2013 231; FF 2011 5771).
+Nouvelle teneur selon le ch. II de la LF du 26 sept. 2014 (Election du Conseil national),
+en vigueur depuis le 1er nov. 2015 (RO 2015 543; FF 2013 8255).
 
 Tribunal fédéral. L
 
@@ -904,8 +898,7 @@ bunal fédéral soit, à l’attention de ce dernier, à La Poste Suisse ou à u
 du Tribunal fédéral confirme la réception du mémoire.
 3 Le délai est également réputé observé si le mémoire est adressé en temps utile à
 
-l’autorité précédente ou à une autorité fédérale ou cantonale incompétente. Le
-mémoire doit alors être transmis sans délai au Tribunal fédéral.
+l’autorité précédente ou à une autorité fédérale ou cantonale incompétente. Le mémoire doit alors être transmis sans délai au Tribunal fédéral.
 4 Le délai pour le versement d’avances ou la fourniture de sûretés est observé si,
 
 avant son échéance, la somme due est versée à La Poste Suisse ou débitée en Suisse
@@ -955,8 +948,7 @@ en cas de recours contre une décision partielle, par l’ensemble des conclusio
 
 c.
 
-en cas de recours contre une décision préjudicielle ou incidente, par les
-conclusions restées litigieuses devant l’autorité compétente sur le fond;
+en cas de recours contre une décision préjudicielle ou incidente, par les conclusions restées litigieuses devant l’autorité compétente sur le fond;
 
 d.
 
@@ -1149,16 +1141,15 @@ Avance des débours
 
 tions et, proportionnellement, les débours causés par des réquisitions communes ou
 par des actes accomplis d’office par le Tribunal fédéral.
+2 Le juge instructeur fixe un délai approprié pour fournir l’avance. Si le versement
 
+n’est pas fait dans ce délai, il fixe un délai supplémentaire. Si l’avance n’est pas
 16
 
 Tribunal fédéral. L
 
 173.110
 
-2 Le juge instructeur fixe un délai approprié pour fournir l’avance. Si le versement
-
-n’est pas fait dans ce délai, il fixe un délai supplémentaire. Si l’avance n’est pas
 versée dans ce second délai, l’acte dont les frais doivent être couverts reste inexécuté.
 Art. 64
 
@@ -1226,6 +1217,7 @@ l’égalité pour les handicapés16.
 
 tants jusqu’au double dans les cas visés à l’al. 3 et jusqu’à 10 000 francs dans les cas
 visés à l’al. 4.
+
 16
 
 RS 151.3
@@ -1239,13 +1231,12 @@ Autorités judiciaires fédérales
 
 Recouvrement des frais judiciaires
 
-1 En règle générale, les frais judiciaires sont mis à la charge de la partie qui succom-
+1 En règle générale, les frais judiciaires sont mis à la charge de la partie qui suc-
 
-be. Si les circonstances le justifient, le Tribunal fédéral peut les répartir autrement ou
-renoncer à les mettre à la charge des parties.
-2 Si une affaire est liquidée par un désistement ou une transaction, les frais judiciai-
+combe. Si les circonstances le justifient, le Tribunal fédéral peut les répartir autrement ou renoncer à les mettre à la charge des parties.
+2 Si une affaire est liquidée par un désistement ou une transaction, les frais judi-
 
-res peuvent être réduits ou remis.
+ciaires peuvent être réduits ou remis.
 3 Les frais causés inutilement sont supportés par celui qui les a engendrés.
 4 En règle générale, la Confédération, les cantons, les communes et les organisations
 chargées de tâches de droit public ne peuvent se voir imposer de frais judiciaires
@@ -1715,8 +1706,7 @@ Le recours est irrecevable contre:
 
 a.
 
-les décisions concernant la sûreté intérieure ou extérieure du pays, la neutralité, la protection diplomatique et les autres affaires relevant des relations
-extérieures, à moins que le droit international ne confère un droit à ce que la
+les décisions concernant la sûreté intérieure ou extérieure du pays, la neutralité, la protection diplomatique et les autres affaires relevant des relations extérieures, à moins que le droit international ne confère un droit à ce que la
 cause soit46 jugée par un tribunal;
 
 b.
@@ -1764,16 +1754,12 @@ d’autorités ou du personnel de la Confédération;
 f.
 
 les décisions en matière de marchés publics:
-1. si la valeur estimée du mandat à attribuer est inférieure aux seuils
-déterminants de la loi fédérale du 16 décembre 1994 sur les marchés
-publics50 ou de l’accord du 21 juin 1999 entre la Confédération suisse
-et la Communauté européenne sur certains aspects relatifs aux marchés
+1. si la valeur estimée du mandat à attribuer est inférieure aux seuils déterminants de la loi fédérale du 16 décembre 1994 sur les marchés publics50 ou de l’accord du 21 juin 1999 entre la Confédération suisse et
+la Communauté européenne sur certains aspects relatifs aux marchés
 publics51,
 2. si elles ne soulèvent pas une question juridique de principe;
 
-fbis.52 les décisions du Tribunal administratif fédéral concernant les décisions
-visées à l’art. 32i de la loi fédérale du 20 mars 2009 sur le transport de
-voyageurs53;
+fbis.52 les décisions du Tribunal administratif fédéral concernant les décisions visées à l’art. 32i de la loi fédérale du 20 mars 2009 sur le transport de voyageurs53;
 g.
 
 les décisions en matière de rapports de travail de droit public qui concernent
@@ -1923,8 +1909,7 @@ Art. 84a66
 Assistance administrative internationale en matière fiscale
 
 Le recours contre une décision rendue en matière d’assistance administrative internationale en matière fiscale n’est recevable que lorsqu’une question juridique de
-principe se pose ou qu’il s’agit pour d’autres motifs d’un cas particulièrement
-important au sens de l’art. 84, al. 2.
+principe se pose ou qu’il s’agit pour d’autres motifs d’un cas particulièrement important au sens de l’art. 84, al. 2.
 Art. 85
 
 Valeur litigieuse minimale
@@ -1938,8 +1923,7 @@ en matière de responsabilité étatique si la valeur litigieuse est inférieure
 
 b.
 
-en matière de rapports de travail de droit public si la valeur litigieuse est
-inférieure à 15 000 francs.
+en matière de rapports de travail de droit public si la valeur litigieuse est inférieure à 15 000 francs.
 
 2 Même lorsque la valeur litigieuse n’atteint pas le montant déterminant, le recours
 est recevable si la contestation soulève une question juridique de principe.
@@ -1967,8 +1951,7 @@ de l’Autorité indépendante d’examen des plaintes en matière de radiotél�
 
 d.
 
-des autorités cantonales de dernière instance, pour autant que le recours
-devant le Tribunal administratif fédéral ne soit pas ouvert.
+des autorités cantonales de dernière instance, pour autant que le recours devant le Tribunal administratif fédéral ne soit pas ouvert.
 
 Introduite par le ch. 3 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
@@ -2064,8 +2047,7 @@ d.
 
 173.110
 
-les personnes, organisations et autorités auxquelles une autre loi fédérale
-accorde un droit de recours.
+les personnes, organisations et autorités auxquelles une autre loi fédérale accorde un droit de recours.
 
 3 En matière de droits politiques (art. 82, let. c), quiconque a le droit de vote dans
 
@@ -2253,8 +2235,7 @@ a.
 
 les décisions d’une autorité cantonale de surveillance en matière de poursuite pour dettes et de faillite;
 
-b.69 les décisions en matière d’entraide pénale internationale et d’assistance
-administrative internationale en matière fiscale;
+b.69 les décisions en matière d’entraide pénale internationale et d’assistance administrative internationale en matière fiscale;
 c.70 les décisions portant sur le retour d’un enfant fondées sur la Convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions
 en matière de garde des enfants et le rétablissement de la garde des enfants71
 ou sur la Convention du 25 octobre 1980 sur les aspects civils de
@@ -2404,8 +2385,8 @@ l’affaire à l’autorité précédente pour qu’elle prenne une nouvelle dé
 également renvoyer l’affaire à l’autorité qui a statué en première instance.
 3 Si le Tribunal fédéral considère qu’un recours en matière d’entraide pénale interna-
 
-tionale ou d’assistance administrative internationale en matière fiscale est irrecevable, il rend une décision de non-entrée en matière dans les quinze jours qui suivent la
-fin d’un éventuel échange d’écritures. Dans le domaine de l’entraide pénale internationale, le Tribunal fédéral n’est pas lié par ce délai lorsque la procédure d’extradition concerne une personne dont la demande d’asile n’a pas encore fait l’objet
+tionale ou d’assistance administrative internationale en matière fiscale est irrecevable, il rend une décision de non-entrée en matière dans les quinze jours qui suivent
+la fin d’un éventuel échange d’écritures. Dans le domaine de l’entraide pénale internationale, le Tribunal fédéral n’est pas lié par ce délai lorsque la procédure d’extradition concerne une personne dont la demande d’asile n’a pas encore fait l’objet
 d’une décision finale entrée en force.79
 4 Le Tribunal fédéral statue sur tout recours contre une décision du Tribunal fédéral
 
@@ -2460,9 +2441,9 @@ Art. 109
 
 Cours statuant à trois juges
 
-1 Le refus d’entrer en matière sur les recours qui ne soulèvent pas de question juridi-
+1 Le refus d’entrer en matière sur les recours qui ne soulèvent pas de question juri-
 
-que de principe ni ne portent sur un cas particulièrement important alors qu’ils ne
+dique de principe ni ne portent sur un cas particulièrement important alors qu’ils ne
 sont recevables qu’à cette condition (art. 74 et 83 à 85) est prononcé par la cour
 statuant à trois juges. L’art. 58, al. 1, let. b, n’est pas applicable.
 2 La cour décide dans la même composition et à l’unanimité:
@@ -2502,8 +2483,7 @@ Unité de la procédure
 être reconnue à quiconque a qualité pour recourir devant le Tribunal fédéral.
 2 Si une autorité fédérale a qualité pour recourir devant le Tribunal fédéral, elle peut
 
-recourir devant les autorités cantonales précédentes ou, pour autant qu’elle le
-demande, participer à la procédure devant celles-ci.
+recourir devant les autorités cantonales précédentes ou, pour autant qu’elle le demande, participer à la procédure devant celles-ci.
 
 34
 
@@ -2752,9 +2732,9 @@ condamnation n’est intervenue. Si l’action pénale n’est pas possible, la 
 
 a.
 
-dans les affaires civiles et les affaires de droit public, si le requérant découvre après coup des faits pertinents ou des moyens de preuve concluants qu’il
-n’avait pas pu invoquer dans la procédure précédente, à l’exclusion des faits
-ou moyens de preuve postérieurs à l’arrêt;
+dans les affaires civiles et les affaires de droit public, si le requérant découvre après coup des faits pertinents ou des moyens de preuve concluants
+qu’il n’avait pas pu invoquer dans la procédure précédente, à l’exclusion des
+faits ou moyens de preuve postérieurs à l’arrêt;
 
 b.89 dans les affaires pénales, si les conditions fixées à l’art. 410, al. 1, let. a et b,
 et 2 CPP90 sont remplies.
@@ -2887,10 +2867,9 @@ Dispositions cantonales d’exécution
 suisse les dispositions d’exécution relatives à la compétence, à l’organisation et à la
 procédure des autorités précédentes en matière pénale au sens des art. 80, al. 2, et
 111, al. 3, y compris les dispositions nécessaires pour garantir l’accès au juge prévu
-à l’art. 29a de la Constitution. Si un code de procédure pénale suisse n’est pas
-encore entré en vigueur six ans après l’entrée en vigueur de la présente loi, le
-Conseil fédéral fixe, après avoir consulté les cantons, le délai dans lequel ceux-ci
-doivent édicter les dispositions d’exécution.
+à l’art. 29a de la Constitution. Si un code de procédure pénale suisse n’est pas encore entré en vigueur six ans après l’entrée en vigueur de la présente loi, le Conseil
+fédéral fixe, après avoir consulté les cantons, le délai dans lequel ceux-ci doivent
+édicter les dispositions d’exécution.
 2 Les cantons édictent d’ici à l’entrée en vigueur d’un code de procédure civile
 suisse les dispositions d’exécution relatives à la compétence, à l’organisation et à la
 procédure des autorités précédentes en matière civile au sens des art. 75, al. 2, et

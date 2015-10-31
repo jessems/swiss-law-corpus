@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)"
 short: "BGG"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20140801-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.110
 
 (Bundesgerichtsgesetz, BGG)
-vom 17. Juni 2005 (Stand am 1. August 2014)
+vom 17. Juni 2005 (Stand am 1. November 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 188–191c der Bundesverfassung1,
@@ -251,8 +251,7 @@ die Bestellung der Abteilungen und die Wahl ihrer Präsidenten und Präsidentinn
 
 e.
 
-den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten
-oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin;
+den Vorschlag an die Bundesversammlung für die Wahl des Präsidenten oder der Präsidentin und des Vizepräsidenten oder der Vizepräsidentin;
 
 f.
 
@@ -878,7 +877,7 @@ vom 18. Dezember bis und mit dem 2. Januar.
 
 2 Diese Vorschrift gilt nicht in Verfahren betreffend aufschiebende Wirkung und
 
-andere vorsorgliche Massnahmen sowie in der Wechselbetreibung und auf den
+andere vorsorgliche Massnahmen sowie in der Wechselbetreibung, für Stimmrechts-
 
 13
 
@@ -886,8 +885,8 @@ andere vorsorgliche Massnahmen sowie in der Wechselbetreibung und auf den
 
 Eidgenössische richterliche Behörden
 
-Gebieten der internationalen Rechtshilfe in Strafsachen und der internationalen
-Amtshilfe in Steuersachen.13
+sachen (Art. 82 Bst. c) und auf den Gebieten der internationalen Rechtshilfe in
+Strafsachen und der internationalen Amtshilfe in Steuersachen.13
 Art. 47
 
 Erstreckung
@@ -940,8 +939,8 @@ sie bewilligt, so wird das Urteil aufgehoben.
 
 14
 
-Fassung gemäss Anhang Ziff. 1 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
-seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Fassung gemäss Ziff. II des BG vom 26. Sept. 2014 (Nationalratswahlen), in Kraft seit
+1. Nov. 2015 (AS 2015 543; BBl 2013 9217).
 
 Bundesgerichtsgesetz
 
@@ -1282,11 +1281,10 @@ Eidgenössische richterliche Behörden
 2 Die unterliegende Partei wird in der Regel verpflichtet, der obsiegenden Partei
 
 nach Massgabe des Tarifs des Bundesgerichts alle durch den Rechtsstreit verursachten notwendigen Kosten zu ersetzen.
-3 Bund,
+3 Bund, Kantonen und Gemeinden sowie mit öffentlich-rechtlichen Aufgaben be-
 
-Kantonen und Gemeinden sowie mit öffentlich-rechtlichen Aufgaben
-betrauten Organisationen wird in der Regel keine Parteientschädigung zugesprochen, wenn sie in ihrem amtlichen Wirkungskreis obsiegen.
-
+trauten Organisationen wird in der Regel keine Parteientschädigung zugesprochen,
+wenn sie in ihrem amtlichen Wirkungskreis obsiegen.
 4 Artikel 66 Absätze 3 und 5 ist sinngemäss anwendbar.
 5 Der Entscheid der Vorinstanz über die Parteientschädigung wird vom Bundes-
 
@@ -1709,9 +1707,7 @@ Ausländer;
 d.
 
 Entscheide auf dem Gebiet des Asyls, die:
-1.47 vom Bundesverwaltungsgericht getroffen worden sind, ausser sie
-betreffen Personen, gegen die ein Auslieferungsersuchen des Staates
-vorliegt, vor welchem sie Schutz suchen,
+1.47 vom Bundesverwaltungsgericht getroffen worden sind, ausser sie betreffen Personen, gegen die ein Auslieferungsersuchen des Staates vorliegt, vor welchem sie Schutz suchen,
 2. von einer kantonalen Vorinstanz getroffen worden sind und eine Bewilligung betreffen, auf die weder das Bundesrecht noch das Völkerrecht
 einen Anspruch einräumt;
 
