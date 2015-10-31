@@ -4,8 +4,8 @@ sr: "235.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/294"
 title: "Bundesgesetz vom 24. März 2000 über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20080801-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ Angelegenheiten
 
 235.2
 
-vom 24. März 2000 (Stand am 1. August 2008)
+vom 24. März 2000 (Stand am 1. November 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 164 Absatz 1 Buchstaben e und g der Bundesverfassung1,
 nach Einsicht in die Botschaft des Bundesrates vom 25. August 19992,
 beschliesst:
+
 Art. 1
 
 Gegenstand
@@ -50,7 +51,6 @@ Daten über die Religionszugehörigkeit bearbeitet werden.
 
 zur Koordination der Personalbewirtschaftung anderen Verwaltungseinheiten, welche für den Einsatz von Personal im Zusammenhang mit Friedensförderung, Stärkung der Menschenrechte und humanitärer Hilfe operationell zuständig sind,
 bekannt gegeben werden.5 Daten über die Gesundheit dürfen dem ärztlichen Dienst
-
 AS 2000 1915
 1
 SR 101
@@ -97,27 +97,17 @@ Art. 4
 
 Personen im Ausland
 
-1 Zur Erfüllung der konsularischen Aufgaben führen die schweizerischen diploma-
+1 Zur Erfüllung der konsularischen Aufgaben führen die schweizerischen diplomati-
 
-tischen und konsularischen Vertretungen im Ausland (Vertretungen) ein Matrikelregister mit Daten über die bei der Vertretung immatrikulierten Personen, deren
-Ehepartnerinnen und Ehepartner und ihre Kinder.
+schen und konsularischen Vertretungen im Ausland (Vertretungen) und die Konsularische Direktion des Departementes ein Auslandschweizerregister mit Daten über
+die bei der Vertretung angemeldeten Personen, ihre Ehepartnerinnen und Ehepartner, ihre eingetragenen Partnerinnen und Partner und ihre Kinder.7
 2 Die Vertretungen und die im Departement zuständigen Stellen bearbeiten zudem
 
 Daten über:
-a.
-
-Auslandschweizerinnen und Auslandschweizer sowie Schweizerinnen und
-Schweizer, die sich vorübergehend im Ausland aufhalten, gegebenenfalls
-deren Ehepartnerinnen und Ehepartner und ihre Kinder im Rahmen des
-Schutzes privater schweizerischer Interessen;
-
+a.8 Auslandschweizerinnen und -schweizer sowie Schweizerinnen und Schweizer, die sich vorübergehend im Ausland aufhalten, gegebenenfalls ihre Ehepartnerinnen und Ehepartner, ihre eingetragenen Partnerinnen und Partner
+und ihre Kinder im Rahmen des konsularischen Schutzes;
 b.
 
-Personen und deren Angehörige, für welche die Schweiz Schutzfunktionen
-übernimmt oder für welche sie den Schutz fremder Interessen wahrnimmt.
-
-2bis Die Daten über die Personen nach Absatz 2 Buchstabe a enthalten die Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 19467 über die
-Alters- und Hinterlassenenversicherung zum Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern.8
 6
 
 7
@@ -125,28 +115,40 @@ Alters- und Hinterlassenenversicherung zum Zweck des elektronischen Datenaustaus
 
 2
 
+Personen und deren Angehörige, für welche die Schweiz Schutzfunktionen
+übernimmt oder für welche sie den Schutz fremder Interessen wahrnimmt.
+
 Ausdruck gemäss Ziff. II Abs. 1 Bst. a des BG vom 18. März 2005 über die Übertragung
 der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005
 (AS 2005 2881 2883; BBl 2004 2851).
-SR 831.10; AS 2006 5259 (BBl 2006 5777)
-Eingefügt durch Anhang Ziff. 3 des Registerharmonisierungsgesetzes vom 23. Juni 2006,
-in Kraft seit 1. Jan. 2008 (SR 431.02).
+Fassung gemäss Anhang Ziff. III 2 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+Fassung gemäss Anhang Ziff. III 2 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
 
-Bearbeitung von Personendaten im EDA
+Bearbeitung von Personendaten im EDA. BG
 
 235.2
 
+2bis Die Daten über die Personen nach Absatz 2 Buchstabe a enthalten die Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 19469 über die
+Alters- und Hinterlassenenversicherung zum Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern.10
 3 Die Datensammlungen können enthalten:
 
 a.
 
-die für die Ausstellung und Verlängerung von Ausweisschriften notwendigen Signalemente und Fotografien; sowie
+die für die Ausstellung und Verlängerung von Ausweisschriften notwendigen Signalemente und Fotografien;
 
 b.
 
 besonders schützenswerte Personendaten über Massnahmen der sozialen
-Hilfe und über administrative und strafrechtliche Verfolgungen und Sanktionen.
+Hilfe und über administrative und strafrechtliche Verfolgungen und Sanktionen;
 
+c.11 besonders schützenswerte Daten über Vermögens- und Einkommensverhältnisse sowie über die Gesundheit von Personen, die ein Gesuch um Sozialhilfe gestellt haben, soweit dies für die Erfüllung der gesetzlichen Aufgaben
+nötig ist; sowie
+d.12 Angaben über Vermögens- und Einkommensverhältnisse von Personen, die
+ein Gesuch um Notdarlehen gestellt haben, sowie über die Gründe des Notfalls; ausnahmsweise können Daten über die Gesundheit bearbeitet werden,
+sofern diese Daten für die Begründung des Notfalls absolut unerlässlich
+sind.
 4 Die Vertretungen und die zuständigen Stellen im Departement können einander die
 
 Daten nach Absatz 3 elektronisch übermitteln, sofern dies zur Erfüllung ihrer Aufgaben notwendig ist.
@@ -159,6 +161,12 @@ Völkerrechtliche Verpflichtungen der Schweiz
 Erfüllung der völkerrechtlichen Verpflichtungen der Schweiz führen das
 Staatssekretariat und die ständige Mission der Schweiz bei den internationalen
 Organisationen in Genf elektronische Datensammlungen über:
+
+9
+10
+11
+12
+
 a.
 
 die Mitglieder der diplomatischen und konsularischen Vertretungen in der
@@ -176,6 +184,20 @@ d.
 
 die Mitglieder der ständigen Vertretungen bei der Abrüstungskonferenz in
 der Schweiz;
+
+SR 831.10
+Eingefügt durch Anhang Ziff. 3 des Registerharmonisierungsgesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2008 (AS 2006 4165; BBl 2006 427).
+Eingefügt durch Anhang Ziff. III 2 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+Eingefügt durch Anhang Ziff. III 2 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+
+3
+
+235.2
+
+Datenschutz
 
 e.
 
@@ -213,13 +235,6 @@ Organisationen oder Institutionen nach Absatz 1 können die zuständigen Stellen
 Departement besonders schützenswerte Personendaten auch manuell bearbeiten,
 insbesondere Daten über Massnahmen der sozialen Hilfe und über administrative
 und strafrechtliche Massnahmen.
-
-3
-
-235.2
-
-Datenschutz
-
 4 Die zur Herstellung der Legitimationskarten benötigten Personendaten und die
 
 Fotografie der betroffenen Person können der Herstellerin oder dem Hersteller der
@@ -231,12 +246,18 @@ die Daten zur Erfüllung ihrer Aufgaben benötigen oder wenn die Daten zur Beile
 
 6 Die Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember
 
-19469 über die Alters- und Hinterlassenenversicherung dient dem Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern.10
+194613 über die Alters- und Hinterlassenenversicherung dient dem Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern.14
 Art. 6
 
 Ausführungsbestimmungen
 
 Der Bundesrat erlässt Ausführungsbestimmungen über:
+
+13
+14
+
+4
+
 a.
 
 Organisation und Betrieb der elektronischen Datensammlungen;
@@ -259,69 +280,47 @@ die Aufbewahrungsdauer;
 
 f.
 
-die Archivierung und Vernichtung der Daten.
+die Archivierung und Vernichtung der Daten;
+SR 831.10
+Eingefügt durch Anhang Ziff. 3 des Registerharmonisierungsgesetzes vom 23. Juni 2006,
+in Kraft seit 1. Jan. 2008 (AS 2006 4165; BBl 2006 427).
 
+Bearbeitung von Personendaten im EDA. BG
+
+235.2
+
+g.15 die Übermittlung der Personendaten an das Bundesamt für Statistik.
 Art. 7
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt gleichzeitig mit dem Bundesgesetz vom 24. März 200011 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten in Kraft.
+2 Es tritt gleichzeitig mit dem Bundesgesetz vom 24. März 200016 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten in Kraft.
 
-Datum des Inkrafttretens: 1. September 200012
+Datum des Inkrafttretens: 1. September 200017
 
-9
-10
-11
-12
-
-4
-
-SR 831.10
-Eingefügt durch Anhang Ziff. 3 des Registerharmonisierungsgesetzes vom 23. Juni 2006,
-in Kraft seit 1. Jan. 2008 (SR 431.02).
-AS 2000 1891
-BRB vom 13. Juli 2000 (BBl 2000 2160).
-
-Bearbeitung von Personendaten im EDA
-
-235.2
-Anhang
-
-Änderung bisherigen Rechts
-1. Bundesgesetz vom 19. März 197613 über die internationale
-Entwicklungszusammenarbeit und humanitäre Hilfe
-Ingress
-…
-Art. 13a
-…
-
-2. Bundesgesetz vom 21. März 197314 über Fürsorgeleistungen
-an Auslandschweizer
-Ingress
-…
-Art. 17a
-…
-
-3. Bundesbeschluss vom 24. März 199515 über die Zusammenarbeit
-mit den Staaten Osteuropas
-Ingress
-…
-Art. 15a
-…
-
-13
-14
 15
+16
+17
 
-SR 974.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 852.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-[AS 1998 868, 2000 1915 Anhang Ziff. 3. AS 2007 2387 Art. 20]
+Eingefügt durch Anhang Ziff. III 2 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+AS 2000 1891
+BRB vom 13. Juli 2000
 
 5
 
 235.2
 
+Datenschutz
+
+Anhang
+
+Änderung bisherigen Rechts
+…18
+
+18
+
 6
 
-Datenschutz
+Die Änd. können unter AS 2000 1915 konsultiert werden.
