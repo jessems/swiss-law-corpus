@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "405.500"
 title: "Accordo intercantonale sul riconoscimento dei diplomi scolastici e professionali"
 lang: "it"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/131191/it"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/131202/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23330"
 format: "pdf"
 ---
@@ -22,19 +22,21 @@ Scopo
 1L’accordo stabilisce le regole per il riconoscimento dei diplomi scolastici e
 Art. 1
 professionali cantonali, per la gestione di una lista degli insegnanti ai quali è stato ritirato il diritto
+2
 d’insegnare e di un registro dei professionisti della salute.
 2Esso regola, in applicazione del diritto nazionale e internazionale, il riconoscimento dei diplomi
+3
 scolastici e professionali esteri.
 3Esso favorisce il libero accesso alla formazione superiore e all’esercizio della professione.
 Contribuisce a garantire la qualità della formazione in tutta la Svizzera.
 4Esso costituisce la base per accordi tra la Confederazione e i cantoni secondo l’articolo 16
-2
-capoverso 2 della Legge federale sulle scuole universitarie professionali.
+4
+capoverso 2 della legge federale sulle scuole universitarie professionali.
 Campo di applicazione
 Art. 2
 Il presente accordo si applica a tutte le formazioni e a tutte le professioni che sono
 regolamentate dai cantoni.
-3
+5
 
 Collaborazione con la Confederazione
 1Nei campi in cui le competenze sono ripartite tra Confederazione e cantoni vanno
@@ -56,7 +58,7 @@ Autorità di riconoscimento
 1L’autorità di riconoscimento è la CDPE. La CDS riconosce diplomi scolastici e
 Art. 4
 professionali nei campi di sua competenza, sempre che la competenza non spetti alla
-4
+6
 Confederazione.
 2Ogni cantone che ha aderito all’accordo dispone di un voto. Gli altri cantoni hanno voto
 consultivo.
@@ -64,15 +66,12 @@ Applicazione dell’accordo
 1La CDPE è incaricata dell’applicazione dell’accordo.
 Art. 5
 2A tale scopo collabora con la Confederazione e con la Conferenza universitaria svizzera in tutte
-5
+7
 le questioni concernenti i diplomi universitari.
 3La CDS applica l’accordo nel campo di sua competenza. Può affidare l’incarico a terzi, ma resta,
-6
+8
 in ogni caso, responsabile per la vigilanza.
-Regolamenti di riconoscimento
-1I regolamenti di riconoscimento fissano per tutti i diplomi scolastici e professionali o
-Art. 6
-per delle categorie di diploma, in particolare:
+
 1
 
 Modifica del 16 giugno 2005.
@@ -85,8 +84,16 @@ Modifica del 16 giugno 2005.
 Modifica del 16 giugno 2005.
 6
 Modifica del 16 giugno 2005.
+7
+Modifica del 16 giugno 2005.
+8
+Modifica del 16 giugno 2005.
 2
 
+Regolamenti di riconoscimento
+1I regolamenti di riconoscimento fissano per tutti i diplomi scolastici e professionali o
+Art. 6
+per delle categorie di diploma, in particolare:
 a. le condizioni di riconoscimento (articolo 7),
 b. la procedura per il riconoscimento, e
 c. le condizioni per il riconoscimento dei diplomi scolastici e professionali esteri.
@@ -127,46 +134,47 @@ Documentazione, pubblicazione
 Art. 9
 2I cantoni che hanno accettato l’accordo s’impegnano a pubblicare i regolamenti di riconoscimento
 sul foglio ufficiale.
-7
+9
 
 Protezione giuridica
 1Ogni contestazione da parte di un cantone nei confronti dei regolamenti e delle
 Art. 10
 decisioni prese dalle autorità di riconoscimento così come ogni disputa tra cantoni può essere
-8
-oggetto di un’azione al Tribunale federale giusta l’articolo 120 della Legge sul Tribunale federale.
+10
+oggetto di un’azione al Tribunale federale giusta l’articolo 120 della legge sul Tribunale federale.
 2Contro le decisioni delle autorità di riconoscimento, la persona coinvolta, può inoltrare, entro 30
 giorni dalla notifica, presso la commissione di ricorso istituita dal Comitato della conferenza
-competente, un ricorso scritto e debitamente motivato. Le disposizioni della Legge sul Tribunale
-9
+competente, un ricorso scritto e debitamente motivato. Le disposizioni della legge sul Tribunale
+11
 amministrativo federale si applicano per analogia. Le decisioni delle commissioni di ricorso
-possono essere oggetto di un ricorso al Tribunale federale, ai sensi dell’articolo 82 della Legge sul
-10
+possono essere oggetto di un ricorso al Tribunale federale, ai sensi dell’articolo 82 della legge sul
+12
 Tribunale federale.
 3Il Comitato della conferenza competente stabilisce in un regolamento la composizione e
 l’organizzazione della commissione di ricorso.
+
+9
+
+Modifica del 16 giugno 2005.
+legge federale del 17 giugno 2005 sul Tribunale federale (legge sul Tribunale federale, LTF); RS
+173.110.
+11
+legge federale del 17 giugno 2005 sul Tribunale amministrativo federale (legge sul Tribunale
+amministrativo federale, LTAF); RS 173.32.
+12
+legge federale del 17 giugno 2005 sul Tribunale federale (legge sul Tribunale federale, LTF); RS
+173.110.
+10
+
 Disposizioni penali
 Art. 11
 Chiunque si attribuisce un titolo riconosciuto ai sensi dell’articolo 8 capoverso 4 del
 presente accordo, senza essere titolare di un diploma scolastico o professionale, o che usa un
 titolo che dia l’impressione che egli detenga un tale diploma, è punibile con l’arresto o con la
 multa. La negligenza è pure punibile. L’azione giudiziaria spetta ai cantoni.
-7
-
-Modifica del 16 giugno 2005.
-Legge federale del 17 giugno 2005 sul Tribunale federale (Legge sul Tribunale federale, LTF); RS
-173.110.
-9
-Legge federale del 17 giugno 2005 sul Tribunale amministrativo federale (Legge sul Tribunale
-amministrativo federale, LTAF); RS 173.32.
-10
-Legge federale del 17 giugno 2005 sul Tribunale federale (Legge sul Tribunale federale, LTF); RS
-173.110.
-8
-
 Costi
 
-11
+13
 
 1I costi derivanti dal presente accordo sono a carico dei cantoni firmatari in proporzione
 Art. 12
@@ -180,9 +188,10 @@ riconoscimento.
 decisione.
 
 Lista degli insegnanti ai quali è stato revocato
-12
+14
 il diritto all’insegnamento
-Art. 12bis 1La CDPE tiene una lista degli insegnanti ai quali è stata revocata, per decisione
+1
+Art. 12bis La CDPE tiene una lista degli insegnanti ai quali è stata revocata, per decisione
 cantonale, l’autorizzazione ad insegnare. I cantoni hanno l’obbligo di comunicare al Segretariato
 generale della CDPE i dati personali, secondo il capoverso 2, quando la relativa decisione è
 entrata in vigore.
@@ -202,6 +211,8 @@ decisione un ricorso scritto e debitamente motivato, presso la commissione di ri
 previsto dall’articolo 10 capoverso 2 del presente accordo.
 6Per il resto, si applicano per analogia i principi di diritto inerenti alla protezione dei dati del
 cantone Berna.
+15
+
 Registro dei professionisti della salute
 Art. 12ter 1La CDS tiene un registro dei titolari di diplomi scolastici e professionali, svizzeri ed
 esteri, per le professioni inerenti alla salute elencate in un allegato al presente accordo. Può
@@ -224,21 +235,23 @@ alle misure delle autorità di vigilanza sono comunicate unicamente alle autorit
 rilascio dell’autorizzazione all’esercizio dell’attività.
 7La trasmissione d’informazioni a persone private o a dei servizi non cantonali è soggetta a una
 tassa di cancelleria.
+
+13
+
+Modifica del 16 giugno 2005.
+Modifica del 16 giugno 2005.
+15
+Modifica del 16 giugno 2005.
+14
+
 8Tutte le iscrizioni nel registro sono cancellate quando la persona interessata ha compiuto 70 anni
+
 o quando l’autorità competente ne annuncia il decesso. Avvertimenti, biasimi e multe sono
 segnalati nel registro con la menzione «annullato» cinque anni dopo la loro notifica, ciò vale pure
 per l’iscrizione di restrizioni dell’autorizzazione all’esercizio cinque anni dopo la revoca della
 restrizione. Quando il divieto d’esercizio della professione iscritto nel registro ha una durata
 limitata, la menzione «annullato» è iscritta dieci anni dopo che è stato tolto.
-
-11
-12
-
-Modifica del 16 giugno 2005.
-Modifica del 16 giugno 2005.
-
 9I professionisti della salute coinvolti hanno in ogni momento, il diritto di consultare le informazioni
-
 personali loro concernenti.
 10Per il resto, si applicano per analogia i principi di diritto sulla protezione dei dati del cantone
 Berna.
@@ -254,7 +267,7 @@ Il Comitato della Conferenza dei direttori della pubblica educazione decide l’
 vigore dell’accordo quando almeno 17 cantoni hanno presentato l’atto d’adesione e dopo che
 l’accordo sia stato approvato dalla Confederazione.
 
-Pubblicato nel BU 2014, 448.
+Pubblicato nel BU 2016, 155.
 
 Berna, 18 febbraio 1993
 
@@ -264,9 +277,9 @@ Il presidente: Peter Schmid
 Il segretario generale: Moritz Arnet
 
 Deciso dalla Conferenza svizzera dei direttori cantonali della pubblica educazione con l’accordo
-13
+16
 della Conferenza svizzera delle direttrici e dei direttori cantonali della sanità e la Conferenza
-14
+17
 delle direttrici e dei direttori cantonali delle opere sociali.
 La Confederazione (DFI) ha approvato l’accordo il 24 novembre 1994.
 L’accordo è entrato in vigore il 1° gennaio 1995.
@@ -276,10 +289,17 @@ Modifiche del 16 giugno 2005
 Le modifiche sono state decise dalla Conferenza svizzera dei direttori cantonali della pubblica
 educazione e dalla Conferenza svizzera delle direttrici e dei direttori cantonali della sanità con
 l’accordo della Conferenza delle direttrici e dei direttori cantonali delle opere sociali.
+
 Il Comitato della CDPE decide l’entrata in vigore delle modifiche dell’accordo quando tutti i cantoni
 firmatari dell’accordo del 1993, le hanno approvate. La Confederazione ne sarà informata.
 
 Berna, 16 giugno 2005
+
+16
+17
+
+Modifica del 16 giugno 2005.
+Modifica del 16 giugno 2005.
 
 In nome della Conferenza svizzera
 dei direttori cantonali della pubblica educazione
@@ -290,48 +310,44 @@ Le modifiche del 16 giugno 2005 sono entrate in vigore il 1° gennaio 2008.
 
 Allegato
 
-15
+18
 
-Allegato ai sensi dell’articolo 12ter capoverso 1 IKV
+Allegato ai sensi dell’articolo 12ter capoverso 1.
 
 Osteopata con diploma intercantonale CDS
 Logopedista dipl. CDPE
 Bachelor of Science SUP in alimentazione e dietica
-13
-
-Modifica del 16 giugno 2005.
-Modifica del 16 giugno 2005.
-15
-Decisione della Conferenza svizzera delle direttrici e dei direttori cantonali della sanità del 26 giugno
-2014; entrata in vigore il 1° settembre 2014.
-14
-
 Bachelor/Master of Science SUP in ergoterapia
 Bachelor of Science SUP in ostetrica
 Bachelor/Master of Science SUP in fisioterapia
-Bachelor/Master of Science SUP in Cure infermieristiche/ Master of Science
-16
+Bachelor/Master of Science SUP in Cure infermieristiche/Master of Science
+19
 in Nursing
 Bachelor of Science SUP in optometria
 Ottica e ottico diplomato
+Naturopata con diploma federale
 Specialista d’attivazione SSS
 Tecnica in analisi biomediche e tecnico in analisi biomediche SSS
 Igienista dentale SSS
 Droghiere SSS
 Tecnica e tecnico di radiologia medica SSS/Bachelor of Science HES-SO en technique en
-17
+20
 radiologie médicale
 Tecnica e tecnico di sala operatoria SSS
 Ortottista SSS
 Infermiera e infermiere SSS
 Podologa e podologo SSS
 Soccorritrice e soccorritore SSS
-Ottica e ottico AFC
+Ottica e ottico AFC con autorizzazione professionale cantonale
+Podologa e podologo AFC con autorizzazzione professionale cantonale
 Massaggiatrice medicale e massaggiatore medicale con attestato professionale federale
 
-16
+18
 
+Decisione della Conferenza svizzera delle direttrici e dei direttori cantonali della sanità del 22 ottobre
+2015; entrata in vigore il 1° novembre 2015.
+19
 Istituto delle scienze infermieristiche della Facoltà di medicina dell’Università di Basilea.
+20
 Ciclo di studio offerto unicamente alla Scuola universitaria professionale della Svizzera occidentale
 (HES-SO) e autorizzato a termine fino all’inizio del semestre invernale 2014/15.
-17
