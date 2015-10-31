@@ -4,8 +4,8 @@ sr: "235.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/294"
 title: "Loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20080801-fr-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20151101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ au Département fédéral des affaires étrangères
 
 235.2
 
-du 24 mars 2000 (Etat le 1er août 2008)
+24 mars 2000 (Etat le 1er novembre 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 164, al. 1, let. e et g, de la Constitution fédérale1,
 vu le message du Conseil fédéral du 25 août 19992,
 arrête:
+
 Art. 1
 
 Objet
@@ -32,10 +33,10 @@ Art. 2
 Promotion de la paix, renforcement des droits de l’homme
 et aide humanitaire3
 
-1 Les services compétents du département peuvent gérer des fichiers sur les person-
+1 Les services compétents du département peuvent gérer des fichiers sur les per-
 
-nes participant à des engagements en faveur de la promotion de la paix, du renforcement des droits de l’homme et de l’aide humanitaire, à des fins de planification et
-d’organisation de ces engagements.4
+sonnes participant à des engagements en faveur de la promotion de la paix, du renforcement des droits de l’homme et de l’aide humanitaire, à des fins de planification
+et d’organisation de ces engagements.4
 2 Ces fichiers peuvent contenir des données sensibles sous forme d’indications sur la
 
 santé et des profils de la personnalité sous forme d’appréciations. Des données sur
@@ -97,40 +98,45 @@ Personnes à l’étranger
 
 1 Les représentations diplomatiques et consulaires suisses à l’étranger (représenta-
 
-tions) tiennent, pour l’accomplissement des tâches relevant de leurs compétences
-consulaires, un rôle d’immatriculation contenant des données sur les personnes
-immatriculées auprès de la représentation, sur leurs conjoints et sur leurs enfants.2 Les représentations et les services compétents du département traitent en
-outre des données:
-a.
+tions) et la Direction consulaire tiennent, pour l’accomplissement des tâches relevant
+de leurs compétences consulaires, un registre des Suisses de l’étranger contenant des
+données sur les personnes inscrites auprès de la représentation, leurs conjoints, leurs
+partenaires enregistrés et leurs enfants.7
 
 5
 
 6
 
-2
+7
 
-sur les Suisses de l’étranger et sur les Suisses séjournant temporairement à
-l’étranger, sur leurs conjoints et sur leurs enfants, au titre de la défense des
-intérêts privés suisses;
+2
 
 Nouvelle teneur selon le ch. II 16 de la LF du 20 mars 2008 relative à la mise à jour
 formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
 FF 2007 5789).
 Nouvelle expression selon le ch. II al. 1 let. a de la LF du 18 mars 2005 sur le transfert à
-la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
+la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juil. 2005
 (RO 2005 2881 2883; FF 2004 2659).
+Nouvelle teneur selon le ch. III 2 de l’annexe à la L du 26 sept. 2014 sur les Suisses de
+l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
 
-Traitement des données personnelles au DFAE
-
-b.
+Traitement des données personnelles au DFAE. LF
 
 235.2
+
+2 Les représentations et les services compétents du département traitent en outre des
+
+données:
+a.8 sur les Suisses de l’étranger et sur les Suisses séjournant temporairement à
+l’étranger, et le cas échéant sur leurs conjoints, leurs partenaires enregistrés
+et leurs enfants, au titre de la protection consulaire;
+b.
 
 sur les personnes et leurs proches pour lesquels la Suisse assume des fonctions de protection ou pour lesquels elle assure la protection d’intérêts étrangers.
 
 2bis Les données sur les personnes visées à l’al. 2, let. a, comprennent le numéro
-d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants7 pour permettre l’échange électronique de données entre les
-registres officiels de personnes.8
+d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants9 pour permettre l’échange électronique de données entre les
+registres officiels de personnes.10
 3 Les données collectées peuvent comprendre:
 
 a.
@@ -141,8 +147,15 @@ de pièces d’identité;
 b.
 
 des données sensibles portant sur les mesures d’aide sociale et les poursuites
-ou sanctions pénales et administratives.
+ou sanctions pénales et administratives;
 
+c.11 des données sensibles portant sur les revenus et la fortune ainsi que sur la
+santé des personnes ayant déposé une demande d’aide sociale, pour autant
+que cela soit nécessaire à l’accomplissement des missions prévues par la loi;
+d.12 des renseignements sur la fortune et les revenus des personnes ayant déposé
+une demande de prêt d’urgence, ainsi que sur les origines de leur situation
+d’urgence; les données sur la santé peuvent exceptionnellement être traitées
+si elles sont absolument nécessaires à la justification de l’urgence.
 4 Les représentations et les services compétents du département sont autorisés à
 
 échanger sous forme électronique les données visées à l’al. 3 lorsque les besoins du
@@ -157,7 +170,29 @@ internationales à Genève gèrent, pour l’accomplissement des obligations de 
 international public de la Suisse, des fichiers électroniques concernant:
 a.
 
+8
+9
+10
+11
+12
+
 les membres des représentations diplomatiques et consulaires en Suisse;
+
+Nouvelle teneur selon le ch. III 2 de l’annexe à la L du 26 sept. 2014 sur les Suisses de
+l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+RS 831.10
+Introduit par le ch. 3 de l’annexe à la L du 23 juin 2006 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RO 2006 4165; FF 2006 439).
+Introduite par le ch. III 2 de l’annexe à la L du 26 sept. 2014 sur les Suisses de l’étranger,
+en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+Introduite par le ch. III 2 de l’annexe à la L du 26 sept. 2014 sur les Suisses de l’étranger,
+en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+
+3
+
+235.2
+
+Protection des données
 
 b.
 
@@ -193,9 +228,6 @@ let. a à g.
 
 2 Les données collectées servent:
 
-7
-8
-
 a.
 
 au traitement des questions liées à l’accréditation et au séjour en Suisse des
@@ -204,16 +236,6 @@ personnes concernées;
 b.
 
 à l’établissement et à la gestion des cartes de légitimation.
-
-RS 831.10
-Introduit par le ch. 3 de l’annexe à la loi du 23 juin 2006 sur l’harmonisation de registres,
-en vigueur depuis le 1er janv. 2008 (RS 431.02).
-
-3
-
-235.2
-
-Protection des données
 
 3 En plus des fichiers électroniques prévus à l’al. 1, les services compétents du
 
@@ -231,16 +253,25 @@ de litiges dans lesquels sont impliquées les personnes ou les organes mentionn�
 l’al. 1.
 6 Le numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre 1946
 
-sur l’assurance-vieillesse et survivants9 sert à l’échange électronique de données
-entre les registres officiels de personnes.10
+sur l’assurance-vieillesse et survivants13 sert à l’échange électronique de données
+entre les registres officiels de personnes.14
 Art. 6
 
 Dispositions d’exécution
 
 Le Conseil fédéral édicte des dispositions d’exécution relatives:
 a.
+13
+14
+
+4
 
 à l’organisation et à l’exploitation des fichiers électroniques;
+RS 831.10
+Introduit par le ch. 3 de l’annexe à la L du 23 juin 2006 sur l’harmonisation de registres,
+en vigueur depuis le 1er janv. 2008 (RO 2006 4165; FF 2006 439).
+
+Traitement des données personnelles au DFAE. LF
 
 b.
 
@@ -260,8 +291,11 @@ e.
 
 f.
 
-à l’archivage et à la destruction des données.
+à l’archivage et à la destruction des données;
 
+235.2
+
+g.15 à la communication des données personnelles à l’Office fédéral de la statistique.
 Art. 7
 
 Référendum et entrée en vigueur
@@ -269,60 +303,31 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur en même temps que la loi fédérale du 24 mars 2000 sur la
 
-création et l’adaptation de bases légales concernant le traitement de données personnelles11.
-Date de l’entrée en vigueur: 1er septembre 200012
+création et l’adaptation de bases légales concernant le traitement de données personnelles16.
+Date de l’entrée en vigueur: 1er septembre 200017
 
-9
-10
-11
-12
-
-4
-
-RS 831.10
-Introduit par le ch. 3 de l’annexe à la loi du 23 juin 2006 sur l’harmonisation de registres,
-en vigueur depuis le 1er janv. 2008 (RS 431.02).
-RO 2000 1891
-ACF du 13 juillet 2000 (RO 2000 1918)
-
-Traitement des données personnelles au DFAE
-
-235.2
-Annexe
-
-Modification du droit en vigueur
-1. Loi fédérale du 19 mars 1976 sur la coopération au développement et
-l’aide humanitaire internationales13
-Préambule
-Art. 13a
-…
-
-2. Loi fédérale du 21 mars 1973 sur l’assistance des Suisses
-de l’étranger14
-Préambule
-…
-Art. 17a
-…
-
-3. Arrêté fédéral du 24 mars 1995 concernant la coopération
-avec les Etats d’Europe de l’Est15
-Préambule
-…
-Art. 15a
-…
-
-13
-14
 15
+16
+17
 
-RS 974.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 852.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[RO 1998 868, 2000 1915 annexe ch. 3. RO 2007 2387 art. 20]
+Introduite par le ch. III 2 de l’annexe à la L du 26 sept. 2014 sur les Suisses de l’étranger,
+en vigueur depuis le 1er nov. 2015 (RO 2015 3857; FF 2014 1851 2541).
+RO 2000 1891
+ACF du 13 juil. 2000
 
 5
 
 235.2
 
+Protection des données
+
+Annexe
+
+Modification du droit en vigueur
+…18
+
+18
+
 6
 
-Protection des données
+Les mod. peuvent être consultées au RO 2000 1915.

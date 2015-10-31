@@ -4,8 +4,8 @@ sr: "235.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/294"
 title: "Legge federale del 24 marzo 2000 sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20080801-it-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/294/20151101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-294-20151101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ in seno al Dipartimento federale degli affari esteri
 
 235.2
 
-del 24 marzo 2000 (Stato 1° agosto 2008)
+del 24 marzo 2000 (Stato 1° novembre 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 164 capoverso 1 lettere e, g della Costituzione federale1;
 visto il messaggio del Consiglio federale del 25 agosto 19992,
 decreta:
+
 Art. 1
 
 Oggetto
@@ -96,33 +97,30 @@ Art. 4
 
 Persone all’estero
 
-1 Le rappresentanze diplomatiche e consolari svizzere all’estero (rappresentanze)
+1 Le rappresentanze diplomatiche e consolari svizzere all’estero (rappresentanze) e
 
-gestiscono, allo scopo di adempiere i compiti consolari, un registro d’immatricolazione con i dati delle persone immatricolate presso la rappresentanza, dei loro
-coniugi e dei loro figli.
+la Direzione consolare gestiscono, allo scopo di adempiere i compiti consolari, un
+registro degli Svizzeri all’estero con i dati delle persone che si sono iscritte presso la
+rappresentanza, dei loro coniugi, dei loro partner registrati e dei loro figli.7
 2 Le rappresentanze e i servizi competenti del Dipartimento trattano inoltre i dati
 
 riguardanti:
-a.
-
-gli Svizzeri all’estero e gli Svizzeri che soggiornano temporaneamente
-all’estero, eventualmente i loro coniugi e i loro figli, nell’ambito della tutela
-degli interessi privati svizzeri;
-
+a.8 gli Svizzeri all’estero e gli Svizzeri che soggiornano temporaneamente
+all’estero, eventualmente i loro coniugi, i loro partner registrati e i loro figli,
+nell’ambito della protezione consolare;
 b.
 
 le persone e i loro congiunti per i quali la Svizzera assume funzioni di tutela
 o che beneficiano della tutela di interessi stranieri.
 
-2bis I dati sulle persone di cui al capoverso 2 lettera a contengono il numero di assicurato conformemente all’articolo 50c della legge federale del 20 dicembre 19467
-sull’assicurazione per la vecchiaia e per i superstiti ai fini dello scambio elettronico
-di dati tra i registri ufficiali di persone.8
+2bis I dati sulle persone di cui al capoverso 2 lettera a contengono il numero di assicurato conformemente all’articolo 50c della legge federale del 20 dicembre 19469
 5
 
 6
 
 7
 8
+9
 
 2
 
@@ -132,26 +130,36 @@ FF 2007 5575).
 Nuova espr. giusta in n. II cpv. 1 lett. a della LF del 18 mar. 2005 sul trasferimento della
 gestione dell’assicurazione militare all’INSAI, in vigore dal 1° lug. 2005
 (RU 2005 2881 2883; FF 2004 2493).
+Nuovo testo giusta il n. III 2 dell’all. alla L del 26 set. 2014 sugli Svizzeri all’estero, in
+vigore dal 1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
+Nuovo testo giusta il n. III 2 dell’all. alla L del 26 set. 2014 sugli Svizzeri all’estero, in
+vigore dal 1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
 RS 831.10
-Introdotto dal n. 3 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.02).
 
-Trattamento di dati personali in seno al DFAE
+Trattamento di dati personali in seno al DFAE. LF
 
 235.2
 
+sull’assicurazione per la vecchiaia e per i superstiti ai fini dello scambio elettronico
+di dati tra i registri ufficiali di persone.10
 3 Le collezioni di dati possono contenere:
 
 a.
 
 le segnalazioni e le foto necessarie per il rilascio e la proroga di documenti
-d’identità; nonché
+d’identità;
 
 b.
 
 i dati personali degni di particolare protezione relativi a misure di assistenza
-sociale e a perseguimenti e sanzioni amministrativi e penali.
+sociale e a perseguimenti e sanzioni amministrativi e penali;
 
+c.11 dati degni di particolare protezione relativi al patrimonio e al reddito nonché
+alla salute delle persone che hanno chiesto l’aiuto sociale, per quanto necessario per adempiere i compiti previsti dalla legge; nonché
+d.12 indicazioni relative al patrimonio e al reddito delle persone che hanno chiesto un prestito d’emergenza, nonché sulle ragioni dell’emergenza; in casi
+eccezionali possono essere trattati dati relativi allo stato di salute, nella
+misura in cui siano assolutamente indispensabili per giustificare la situazione
+di emergenza.
 4 Le rappresentanze e i servizi competenti del Dipartimento possono trasmettersi i
 
 dati di cui al capoverso 3 in forma elettronica, per quanto necessario per adempiere i
@@ -164,6 +172,11 @@ Obblighi di diritto internazionale della Svizzera
 
 Stato e la missione permanente della Svizzera presso le organizzazioni internazionali
 a Ginevra gestiscono collezioni elettroniche di dati concernenti:
+
+10
+11
+12
+
 a.
 
 i membri delle rappresentanze diplomatiche e consolari in Svizzera;
@@ -195,6 +208,19 @@ g.
 
 le persone impiegate dalle organizzazioni internazionali in Svizzera;
 
+Introdotto dal n. 3 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RU 2006 4165; FF 2006 397).
+Introdotta dal n. III 2 dell’all. alla L del 26 set. 2014 sugli Svizzeri all’estero, in vigore dal
+1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
+Introdotta dal n. III 2 dell’all. alla L del 26 set. 2014 sugli Svizzeri all’estero, in vigore dal
+1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
+
+3
+
+235.2
+
+Protezione dei dati
+
 h.
 
 le persone autorizzate ad accompagnare in Svizzera le persone di cui alle lettere a–g.
@@ -216,15 +242,9 @@ soluzione di controversie in cui sono coinvolte persone, organizzazioni o istitu
 secondo il capoverso 1, i servizi competenti del Dipartimento possono trattare anche
 manualmente dati personali degni di particolare protezione, in particolare dati relativi a misure di assistenza sociale e a misure amministrative e penali.
 4 I dati personali necessari per allestire le carte di legittimazione e la fotografia della
+
 persona interessata possono essere trasmessi elettronicamente alla ditta che produce
 le carte di legittimazione.
-
-3
-
-235.2
-
-Protezione dei dati
-
 5 I dati personali degni di particolare protezione possono essere comunicati ad altre
 
 autorità giudiziarie e amministrative federali o cantonali, se queste ne hanno bisogno
@@ -232,8 +252,8 @@ per adempiere i propri compiti o se i dati contribuiscono a comporre controversi
 cui sono coinvolte persone, organizzazioni o istituzioni secondo il capoverso 1.
 6 Il numero di assicurato conformemente all’articolo 50c della legge federale del
 
-20 dicembre 19469 sull’assicurazione per la vecchiaia e per i superstiti serve ai fini
-dello scambio elettronico di dati tra i registri ufficiali di persone.10
+20 dicembre 194613 sull’assicurazione per la vecchiaia e per i superstiti serve ai fini
+dello scambio elettronico di dati tra i registri ufficiali di persone.14
 Art. 6
 
 Disposizioni esecutive
@@ -261,74 +281,58 @@ la durata di conservazione;
 
 f.
 
-l’archiviazione e la distruzione dei dati.
+l’archiviazione e la distruzione dei dati;
+
+g.15 la trasmissione di dati personali all’Ufficio federale di statistica.
+
+13
+14
+15
+
+4
+
+RS 831.10
+Introdotto dal n. 3 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RU 2006 4165; FF 2006 397).
+Introdotta dal n. III 2 dell’all. alla L del 26 set. 2014 sugli Svizzeri all’estero, in vigore dal
+1° nov. 2015 (RU 2015 3857; FF 2014 1723 2379).
+
+Trattamento di dati personali in seno al DFAE. LF
 
 Art. 7
+
+235.2
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Entra
 
-in vigore contemporaneamente alla legge federale del 24 marzo 200011
+in vigore contemporaneamente alla legge federale del 24 marzo 200016
 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati
 personali.
 
-Data dell’entrata in vigore: il 1° settembre 200012
+Data dell’entrata in vigore: il 1° settembre 200017
 
-9
-10
-11
-12
+16
+17
 
-4
-
-RS 831.10
-Introdotto dal n. 3 dell’all. alla L del 23 giu. 2006 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RS 431.02).
 RU 2000 1891
-DCF del 13 lug. 2000 (RU 2000 1915).
-
-Trattamento di dati personali in seno al DFAE
-
-235.2
-Allegato
-
-Modifica del diritto vigente
-1. Legge federale del 19 marzo 197613 sulla cooperazione allo sviluppo e
-l’aiuto umanitario internazionali.
-Ingresso
-…
-Art. 13a
-…
-
-2. Legge federale del 21 marzo 197314 su prestazioni assistenziali agli
-Svizzeri all’estero.
-Ingresso
-…
-Art. 17a
-…
-
-3. Decreto federale del 24 marzo 199515 concernente la cooperazione
-con gli Stati dell’Europa dell’Est.
-Ingresso
-…
-Art. 15a
-…
-
-13
-14
-15
-
-RS 974.0. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 852.1. Le modifiche qui appresso sono inserite nella L menzionata.
-[RU 1998 868, 2000 1915 all. n. 3. RU 2006 2387 art. 20]. Vedi ora la LF del
-24 mar. 2006 sulla cooperazione con gli Stati dell’Europa dell’Est (RS 974.1).
+DCF del 13 lug. 2000
 
 5
 
 235.2
 
+Protezione dei dati
+
+Allegato
+
+Modifica del diritto vigente
+…18
+
+18
+
 6
 
-Protezione dei dati
+Le mod. possono essere consultate alla RU 2000 1915.
