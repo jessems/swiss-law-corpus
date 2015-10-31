@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesverwaltungsgericht (Verwaltungsgerichtsgesetz, VGG)"
 short: "VGG"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20150101-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.32
 
 (Verwaltungsgerichtsgesetz, VGG)
-vom 17. Juni 2005 (Stand am 1. Januar 2015)
+vom 17. Juni 2005 (Stand am 1. November 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 191a der Bundesverfassung1,
@@ -739,12 +739,11 @@ Richter und Richterinnen und seines Personals;
 
 cbis.29 des Bundespatentgerichts auf dem Gebiet des Arbeitsverhältnisses seiner
 Richter und Richterinnen und seines Personals;
-cter.30 der Aufsichtsbehörde über die Bundesanwaltschaft betreffend Massnahmen gegenüber den von der Vereinigten Bundesversammlung gewählten
-Mitgliedern der Bundesanwaltschaft wegen Amtspflichtverletzungen;
+cter.30 der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des
+Arbeitsverhältnisses der von der Vereinigten Bundesversammlung gewählten Mitglieder der Bundesanwaltschaft;
 cquater.31 des Bundesanwaltes oder der Bundesanwältin auf dem Gebiet des Arbeitsverhältnisses der von ihm oder ihr gewählten Staatsanwälte und Staatsanwältinnen sowie des Personals der Bundesanwaltschaft;
 cquinquies.32 der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des
 Arbeitsverhältnisses ihres Sekretariats;
-
 21
 
 22
@@ -757,6 +756,7 @@ Arbeitsverhältnisses ihres Sekretariats;
 28
 29
 30
+
 31
 32
 
@@ -776,7 +776,8 @@ BBl 2013 6857).
 SR 221.302
 Eingefügt durch Anhang Ziff. 3 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
 Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+19. März 2010 (AS 2010 3267; BBl 2008 8125). Fassung gemäss Ziff. I des BG vom
+19. Juni 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3847; BBl 2015 2211 2235).
 Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom
@@ -1152,4 +1153,4 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 18
 
-Die Änderungen können unter AS 2006 2197 konsultiert werden.
+Die Änd. können unter AS 2006 2197 konsultiert werden.
