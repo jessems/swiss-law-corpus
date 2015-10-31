@@ -3,31 +3,42 @@ jurisdiction: "BE"
 number: "436.911.0"
 title: "Reglemente der deutschsprachigen Pädagogischen Hochschule (PHBern)"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/113406/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/242708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20947"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-436.911.0
-19. März 2013
+Reglemente der deutschsprachigen Pädagogischen Hochschule (PHBern)
 
-Statut
-der deutschsprachigen Pädagogischen Hochschule (PHSt)
-Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes in der Bernischen Amtlichen
-Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
-Der Erlass kann bei folgender Stelle bezogen werden:
-PH Bern
+vom 18.09.2015 (Stand 01.11.2015)
+
+In Anwendung von Artikel 5 des Publikationsgesetzes vom 18. Januar 1993 (PuG)[^1] werden die rechtsetzenden Erlasse der deutschsprachigen Pädagogischen Hochschule (PHBern) in der Bernischen Amtlichen Gesetzessammlung in der Form eines Sammelverweises veröffentlicht.
+
+Diese rechtsetzenden Erlasse können bei folgender Stelle bezogen werden:
+
+PHBern
+
 Rektorat
-Fabrikstrasse 2
+
+Länggassstrasse 35
+
 3012 Bern
-Anhang
-19.3.2013 St
-BAG 13–34 bzw. 13–64, in Kraft am 1. 8. 2013
-Änderungen
-12.11.2013 St
-BAG 14–1, in Kraft am 1. 1. 2014
-9.12.2014 St
-BAG 15–15, in Kraft am 1. 2. 2015
-23.6.2015 St
-BAG 15–56 in Kraft am 1. 8. 2015
+
+Sie sind auch auf Internet verfügbar unter:
+
+www.phbern.ch/rechtssammlung
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 18.09.2015 | 01.11.2015 | Erlass | Erstfassung | 15-74 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.09.2015 | 01.11.2015 | Erstfassung | 15-74 |
+
+[^1]: BSG 103.1
