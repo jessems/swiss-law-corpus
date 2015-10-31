@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)"
 short: "LTAF"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20150101-fr-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20151101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20151101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal administratif fédéral
 173.32
 
 (LTAF)
-du 17 juin 2005 (Etat le 1er janvier 2015)
+du 17 juin 2005 (Etat le 1er novembre 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 191a de la Constitution1,
@@ -203,17 +203,11 @@ leurs devoirs.
 administratif fédéral.
 3 Le serment peut être remplacé par une promesse solennelle.
 
-Art. 126
-
 5
-
-6
 
 Nouvelle teneur selon le ch. I 1 de la LF du 16 mars 2012 (Augmentation de l’âge
 maximal des juges), en vigueur depuis le 1er déc. 2012 (RO 2012 5647;
 FF 2011 8255 8273).
-Abrogé par le ch. 4 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
 
 3
 
@@ -221,6 +215,7 @@ lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 675
 
 Autorités judiciaires fédérales
 
+Art. 126
 Art. 13
 
 Statut juridique
@@ -270,6 +265,8 @@ Cour plénière
 
 1 La cour plénière est chargée:
 
+6
+
 4
 
 a.
@@ -291,6 +288,13 @@ d.
 
 d’adopter le rapport de gestion;
 
+Abrogé par le ch. 4 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+
+Tribunal administratif fédéral. L
+
+173.32
+
 e.
 
 de constituer les cours et de nommer leur président sur proposition de la
@@ -299,10 +303,6 @@ Commission administrative;
 f.
 
 de faire une proposition à l’Assemblée fédérale pour l’élection à la présidence et à la vice-présidence;
-
-Tribunal administratif fédéral. L
-
-173.32
 
 g.
 
@@ -387,6 +387,12 @@ d.
 de veiller à ce que les prestations des services scientifiques et administratifs
 répondent aux besoins du tribunal;
 
+5
+
+173.32
+
+Autorités judiciaires fédérales
+
 e.
 
 de garantir une formation continue adéquate du personnel;
@@ -395,12 +401,7 @@ f.
 
 d’accorder les autorisations pour les activités des juges en dehors du tribunal;
 
-5
-
-173.32
 g.
-
-Autorités judiciaires fédérales
 
 de traiter toutes les autres affaires administratives qui ne relèvent pas de la
 compétence de la cour plénière ou de la Conférence des présidents.
@@ -453,6 +454,8 @@ Juge unique
 
 1 Le juge instructeur statue en tant que juge unique sur:
 
+6
+
 a.
 
 la radiation du rôle des causes devenues sans objet;
@@ -461,21 +464,14 @@ b.
 
 le refus d’entrer en matière sur des recours manifestement irrecevables.
 
+Tribunal administratif fédéral. L
+
+173.32
+
 2 Les compétences particulières du juge unique fondées sur l’art. 111, al. 2, let. c, de
 
 la loi du 26 juin 1998 sur l’asile7 ainsi que sur les lois fédérales d’assurances sociales sont réservées.
-
-7
-
-6
-
-RS 142.31
-
-Tribunal administratif fédéral. L
-
 Art. 24
-
-173.32
 
 Répartition des affaires
 
@@ -526,12 +522,10 @@ Infrastructure
 
 fédéral les bâtiments utilisés par celui-ci, les gère et les entretient. Il prend en
 compte de manière appropriée les besoins du tribunal.
-2 Le Tribunal administratif fédéral couvre de manière autonome ses besoins en biens
-
-et prestations dans le domaine de la logistique.
-
+7
 8
 
+RS 142.31
 Introduit par le ch. I 3 de la LF du 23 juin 2006 concernant la mise à jour de la révision
 totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv. 2007
 (RO 2006 4213; FF 2006 2969).
@@ -542,15 +536,18 @@ totale de l’organisation judiciaire fédérale, en vigueur depuis le 1er janv.
 
 Autorités judiciaires fédérales
 
+2 Le Tribunal administratif fédéral couvre de manière autonome ses besoins en biens
+
+et prestations dans le domaine de la logistique.
 3 La convention entre le Tribunal fédéral et le Conseil fédéral visée à l’art. 25a, al. 3,
+
 de la loi du 17 juin 2005 sur le Tribunal fédéral9 s’applique par analogie aux modalités de la collaboration entre le Tribunal administratif fédéral et le Département
 fédéral des finances, sous réserve de la conclusion d’une convention différente entre
 le Tribunal administratif fédéral et le Conseil fédéral.
-
 Art. 27b10
 
-Protection des données lors de l’utilisation
-de l’infrastructure électronique
+Protection des données lors de l’utilisation de
+l’infrastructure électronique
 
 1 Les art. 57i à 57q de la loi du 21 mars 1997 sur l’organisation du gouvernement et
 
@@ -585,10 +582,6 @@ Principe de la transparence
 bunal administratif fédéral, dans la mesure où il exécute des tâches concernant son
 administration ou la surveillance sur les commissions fédérales d’estimation prévues
 par la loi du 20 juin 1930 sur l’expropriation13.
-2 Le Tribunal administratif fédéral peut exclure la procédure de médiation; dans ce
-
-cas, il rend sa prise de position sur la demande d’accès sous la forme d’une décision
-directement sujette à recours.
 
 9
 10
@@ -600,14 +593,21 @@ directement sujette à recours.
 8
 
 RS 173.110
-Introduit par le ch. II 2 de la LF du 1er octobre 2010 (Protection des données lors de
-l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avril 2012
+Introduit par le ch. II 2 de la LF du 1er oct. 2010 (Protection des données lors de
+l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avr. 2012
 (RO 2012 941; FF 2009 7693).
 RS 172.010
 RS 152.3
 RS 711
 
 Tribunal administratif fédéral. L
+
+173.32
+
+2 Le Tribunal administratif fédéral peut exclure la procédure de médiation; dans ce
+
+cas, il rend sa prise de position sur la demande d’accès sous la forme d’une décision
+directement sujette à recours.
 
 Chapitre 2
 Section 1
@@ -618,8 +618,6 @@ Recours14
 Art. 31
 
 Principe
-
-173.32
 
 Le Tribunal administratif fédéral connaît des recours contre les décisions au sens de
 l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative
@@ -658,25 +656,19 @@ les décisions dans le domaine de l’énergie nucléaire concernant:
 f.17 les décisions relatives à l’octroi ou l’extension de concessions d’infrastructures ferroviaires;
 g.
 
-les décisions rendues par l’Autorité indépendante d’examen des plaintes en
-matière de radio-télévision;
-
-h.
-
-les décisions relatives à l’octroi de concessions pour des maisons de jeu.
-
-2 Le recours est également irrecevable contre:
-
 14
 15
 16
 
 17
 
+les décisions rendues par l’Autorité indépendante d’examen des plaintes en
+matière de radio-télévision;
+
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er fév. 2008 (RO 2008 5207; FF 2006 2741).
 RS 172.021
-Abrogée par le ch. II 1 de l’annexe à la L du 30 septembre 2011 sur l’encouragement et la
+Abrogée par le ch. II 1 de l’annexe à la L du 30 sept. 2011 sur l’encouragement et la
 coordination des hautes écoles, avec effet au 1er janv. 2015 (RO 2014 4103;
 FF 2009 4067).
 Nouvelle teneur selon le ch. I 3 de la LF du 16 mars 2012 sur la deuxième partie de la
@@ -686,8 +678,13 @@ réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619
 9
 
 173.32
+h.
 
 Autorités judiciaires fédérales
+
+les décisions relatives à l’octroi de concessions pour des maisons de jeu.
+
+2 Le recours est également irrecevable contre:
 
 a.
 
@@ -741,7 +738,6 @@ fédérale de surveillance en matière de révision ou l’approbation de la
 24
 25
 26
-27
 
 10
 
@@ -755,11 +751,9 @@ RS 196.1
 Introduit par le ch. 2 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
 16 juil. 2012 (RO 2012 3745; FF 2007 4473, 2010 7147).
 RS 120
-Introduit par l’art. 26 ch. 2 de la LF de l’Ass. féd. du 17 juin 2011 sur l’Institut fédéral de
-métrologie, en vigueur depuis le 1er janv. 2013 (RO 2011 6515; FF 2010 7305).
+Introduit par l’art. 26 ch. 2 de la LF du 17 juin 2011 sur l’Institut fédéral de métrologie,
+en vigueur depuis le 1er janv. 2013 (RO 2011 6515; FF 2010 7305).
 RS 941.27
-Introduit par le ch. 2 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 
 Tribunal administratif fédéral. L
 
@@ -774,13 +768,22 @@ son personnel;
 
 cbis.29 du Tribunal fédéral des brevets en matière de rapports de travail de ses
 juges et de son personnel;
-cter.30 de l’Autorité de surveillance du Ministère public de la Confédération concernant les mesures prises envers les membres de ce dernier élus par
-l’Assemblée fédérale (Chambres réunies), en cas de violation des devoirs de
-fonction;
+cter.30 de l’Autorité de surveillance du Ministère public de la Confédération, en
+matière de rapports de travail des membres du Ministère public de la Confédération élus par l’Assemblée fédérale (Chambres réunies);
 cquater.31 du procureur général de la Confédération, en matière de rapports de travail des procureurs qu’il a nommés et du personnel du Ministère public de la
 Confédération;
 cquinquies.32 de l’Autorité de surveillance du Ministère public de la Confédération,
 en matière de rapports de travail de son secrétariat;
+
+27
+
+28
+29
+30
+
+31
+32
+
 d.
 
 de la Chancellerie fédérale, des départements et des unités de l’administration fédérale qui leur sont subordonnées ou administrativement rattachées;
@@ -809,32 +812,27 @@ i.
 d’autorités cantonales, dans la mesure où d’autres lois fédérales prévoient un
 recours au Tribunal administratif fédéral.
 
-Art. 3433
-
-28
-29
-30
-31
-32
-33
-
+Introduit par le ch. 2 de l’annexe à la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 RS 221.302
 Introduite par le ch. 3 de l’annexe à la LF du 20 mars 2009 sur TFB, en vigueur depuis le
 1er janv. 2012 (RO 2010 513, 2011 2241; FF 2008 373).
 Introduite par le ch. II 6 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
-autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
+autorités pénales (RO 2010 3267; FF 2008 7371). Nouvelle teneur selon le ch. I de la
+LF du 19 juin 2015, en vigueur depuis le 1er nov. 2015 (RO 2015 3847; FF 2015 2047
+2069).
 Introduite par le ch. II 6 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
 autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
 Introduite par le ch. II 6 de l’annexe à la LF du 19 mars 2010 sur l’organisation des
 autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
-Abrogé par le ch. II de la LF du 21 déc. 2007 (Financement hospitalier), avec effet au
-1er janv. 2009 (RO 2008 2049; FF 2004 5207).
 
 11
 
 173.32
 
 Autorités judiciaires fédérales
+
+Art. 3433
 
 Section 2
 
@@ -881,6 +879,7 @@ gences d’opinion en matière d’entraide judiciaire ou d’assistance adminis
 entre autorités fédérales ou entre autorités fédérales et cantonales.
 2 Les tiers ne peuvent pas prendre part à la procédure.
 
+33
 34
 35
 36
@@ -889,6 +888,8 @@ entre autorités fédérales ou entre autorités fédérales et cantonales.
 
 12
 
+Abrogé par le ch. II de la LF du 21 déc. 2007 (Financement hospitalier), avec effet au
+1er janv. 2009 (RO 2008 2049; FF 2004 5207).
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 235.1
@@ -959,18 +960,14 @@ Délibération
 1 En règle générale, le Tribunal administratif fédéral statue par voie de circulation.
 2 Il délibère en audience:
 
+a.
+
 39
 40
 41
 42
 
-a.
-
 si le président de la cour l’ordonne ou si un juge le demande;
-
-b.
-
-si la cour statue à cinq juges et qu’il n’y a pas unanimité.
 
 RS 172.021
 RS 173.110
@@ -980,8 +977,11 @@ Dans les textes allemand et italien, cet al. est subdivisé en let. a et b.
 13
 
 173.32
+b.
 
 Autorités judiciaires fédérales
+
+si la cour statue à cinq juges et qu’il n’y a pas unanimité.
 
 3 Dans les cas visés à l’al. 2, let. b, l’audience est publique si le président l’ordonne
 
@@ -1023,12 +1023,7 @@ Principe
 
 Les art. 121 à 128 de la loi du 17 juin 2005 sur le Tribunal fédéral46 s’appliquent par
 analogie à la révision des arrêts du Tribunal administratif fédéral.
-Art. 46
 
-Rapport avec le recours
-
-Les griefs qui auraient pu être soulevés dans un recours à l’encontre de l’arrêt du
-Tribunal administratif fédéral ne peuvent être invoqués dans une demande de révision.
 43
 44
 45
@@ -1044,9 +1039,15 @@ RS 173.110
 
 Tribunal administratif fédéral. L
 
-Art. 47
+Art. 46
 
 173.32
+
+Rapport avec le recours
+
+Les griefs qui auraient pu être soulevés dans un recours à l’encontre de l’arrêt du
+Tribunal administratif fédéral ne peuvent être invoqués dans une demande de révision.
+Art. 47
 
 Demande de révision
 
@@ -1083,38 +1084,33 @@ Coordination avec la loi du 18 mars 2005 sur les douanes49
 (nouvelle loi sur les douanes)
 
 …50
-Art. 51
-
-Coordination avec l’arrêté fédéral du 17 décembre 2004 portant
-approbation et mise en œuvre des accords bilatéraux d’association
-à l’Espace Schengen et à l’Espace Dublin51, art. 3, ch. 7
-(art. 182, al. 2, de la LF du 14 déc. 1990 sur l’impôt fédéral direct52,
-LIFD)
-
-…53
 
 47
 48
 49
 50
-51
-52
-53
 
 RS 172.021
 RS 173.110
 RS 631.0
 La mod. peut être consultée au RO 2006 2197.
-RS 362
-RS 642.11
-La mod. peut être consultée au RO 2006 2197.
 
 15
 
 173.32
-Art. 52
 
 Autorités judiciaires fédérales
+
+Art. 51
+
+Coordination avec l’arrêté fédéral du 17 décembre 2004 portant
+approbation et mise en œuvre des accords bilatéraux d’association à
+l’Espace Schengen et à l’Espace Dublin51, art. 3, ch. 7
+(art. 182, al. 2, de la LF du 14 déc. 1990 sur l’impôt fédéral direct52,
+LIFD)
+
+…53
+Art. 52
 
 Coordination avec la loi du 17 décembre 2004 sur la surveillance
 des assurances54 (nouvelle LSA)
@@ -1142,12 +1138,18 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er janvier 200756
 
+51
+52
+53
 54
 55
 56
 
 16
 
+RS 362
+RS 642.11
+La mod. peut être consultée au RO 2006 2197.
 RS 961.01
 La mod. peut être consultée au RO 2006 2197.
 Art. 1 let. b de l’O du 1er mars 2006 (RO 2006 1069)
