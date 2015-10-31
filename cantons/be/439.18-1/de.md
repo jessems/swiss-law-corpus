@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.18-1"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2015-05-20"
-source: "https://www.lexfind.ch/tolv/134117/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/134120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23982"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung)
-vom 18.02.1993 (Stand 20.05.2015)
+vom 18.02.1993 (Stand 01.11.2015)
 
 Art. 1
 Zweck
@@ -376,58 +376,56 @@ A1 Anhang 1: gemäss Artikel 12ter Absatz 1
 Art. A1-1
 1
 
-a
-b
-c
-d
-e
-f
-g
-h
-i
-k
-l
-m
-n
-o
-p
-q
-r
-s
-t
-u
-v
-w
+a*
+b*
+c*
+d*
+e*
+f*
+g*
+h*
+i*
+k*
+l*
+m*
+n*
+o*
+p*
+q*
+r*
+s*
+t*
+u*
+v*
 
-Chiropraktorinnen und Chiropraktoren
-Osteopathinnen und Osteopathen
-Pflegefachfrauen und -fachmänner
-Krankenschwestern und -pfleger in allgemeiner Krankenpflege
-Krankenschwestern und -pfleger in psychiatrischer Krankenpflege
-Krankenschwestern und -pfleger in Kinderkrankenpflege, Wochen- und
-Säuglingspflege
-Krankenschwestern und -pfleger in integrierter Krankenpflege
-Pflegefachfrauen und -fachmänner DNI
-Krankenpflegerinnen und -pfleger FA SRK
-Gesundheitsschwestern und -pfleger
-Technische Operationsfachfrauen und -fachmänner
-Rettungssanitäterinnen und Rettungssanitäter
-Hebammen
-Medizinische Laborantinnen und Laboranten
-Podologinnen und Podologen
-Medizinische Masseurinnen und Masseure
-Fachleute in medizinisch-technischer Radiologie
-Orthoptistinnen und Orthoptisten
-Ernährungsberaterinnen und -berater
-Ergotherapeutinnen und Ergotherapeuten
-Physiotherapeutinnen und Physiotherapeuten
-Dentalhygienikerinnen und Dentalhygieniker
+Osteopathin und Osteopath mit interkantonalem Diplom GDK
+Diplomierte Logopädin und diplomierter Logopäde (EDK)
+Bachelor of Science FH in Ernährung und Diätetik
+Bachelor/Master of Science FH in Ergotherapie
+Bachelor of Science FH in Hebamme
+Bachelor/Master of Science FH in Physiotherapie
+Bachelor/Master of Science FH in Pflege/Master of Science in Nursing
+Bachelor of Science FH in Optometrie
+Augenoptikerin und Augenoptiker HFP
+Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
+Aktivierungsfachfrau und Aktivierungsfachmann HF
+Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+Dentalhygienikerin und Deantalhygieniker HF
+Drogistin und Drogist HF
+Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of Science HES-SO en technique en radiologie médicale
+Fachfrau und Fachmann Operationstechnik HF
+Orthoptistin und Orthoptist HF
+Pflegefachfrau und Pflegefachmann HF
+Podologin und Podologe HF
+Rettungssanitäterin und Rettungssanitäter HF
+Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
 
 9
-x
 
 439.18-1
-Fachangestellte Gesundheit
+
+w * Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
+x * Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 Bern, 18. Februar 1993
 
@@ -467,6 +465,18 @@ Beschluss
 21.11.2013
 21.11.2013
 21.11.2013
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
 
 Inkrafttreten
 01.01.1995
@@ -488,6 +498,38 @@ Inkrafttreten
 20.05.2015
 20.05.2015
 20.05.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
 
 Element
 Erlass
@@ -509,6 +551,28 @@ Art. 6 Abs. 1, d
 Art. 10 Abs. 2
 Art. 12
 Art. 12ter
+Art. A1-1 Abs. 1, a
+Art. A1-1 Abs. 1, b
+Art. A1-1 Abs. 1, c
+Art. A1-1 Abs. 1, d
+Art. A1-1 Abs. 1, e
+Art. A1-1 Abs. 1, f
+Art. A1-1 Abs. 1, g
+Art. A1-1 Abs. 1, h
+Art. A1-1 Abs. 1, i
+Art. A1-1 Abs. 1, k
+Art. A1-1 Abs. 1, l
+Art. A1-1 Abs. 1,
+m
+Art. A1-1 Abs. 1, n
+Art. A1-1 Abs. 1, o
+Art. A1-1 Abs. 1, p
+Art. A1-1 Abs. 1, q
+Art. A1-1 Abs. 1, r
+Art. A1-1 Abs. 1, s
+Art. A1-1 Abs. 1, t
+Art. A1-1 Abs. 1, u
+Art. A1-1 Abs. 1, v
 
 Änderung
 Erstfassung
@@ -530,6 +594,18 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 07-71
@@ -541,10 +617,67 @@ BAG-Fundstelle
 15-35
 15-35
 15-35
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
 
 11
 
 439.18-1
+
+Beschluss
+22.10.2015
+
+Inkrafttreten
+01.11.2015
+
+22.10.2015
+
+01.11.2015
+
+Element
+Änderung
+Art. A1-1 Abs. 1,
+geändert
+w
+Art. A1-1 Abs. 1, x geändert
+
+BAG-Fundstelle
+17-048
+17-048
+
+439.18-1
+
+12
 
 Änderungstabelle - nach Artikel
 Element
@@ -567,6 +700,28 @@ Art. 10 Abs. 2
 Art. 12
 Art. 12bis
 Art. 12ter
+Art. A1-1 Abs. 1, a
+Art. A1-1 Abs. 1, b
+Art. A1-1 Abs. 1, c
+Art. A1-1 Abs. 1, d
+Art. A1-1 Abs. 1, e
+Art. A1-1 Abs. 1, f
+Art. A1-1 Abs. 1, g
+Art. A1-1 Abs. 1, h
+Art. A1-1 Abs. 1, i
+Art. A1-1 Abs. 1, k
+Art. A1-1 Abs. 1, l
+Art. A1-1 Abs. 1,
+m
+Art. A1-1 Abs. 1, n
+Art. A1-1 Abs. 1, o
+Art. A1-1 Abs. 1, p
+Art. A1-1 Abs. 1, q
+Art. A1-1 Abs. 1, r
+Art. A1-1 Abs. 1, s
+Art. A1-1 Abs. 1, t
+Art. A1-1 Abs. 1, u
+Art. A1-1 Abs. 1, v
 
 Beschluss
 18.02.1993
@@ -588,6 +743,18 @@ Beschluss
 21.11.2013
 16.06.2005
 21.11.2013
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
 
 Inkrafttreten
 01.01.1995
@@ -609,6 +776,18 @@ Inkrafttreten
 20.05.2015
 01.01.2007
 20.05.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
 
 Änderung
 Erstfassung
@@ -630,6 +809,18 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 07-71
@@ -641,3 +832,79 @@ BAG-Fundstelle
 15-35
 15-35
 15-35
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+
+13
+Element
+Beschluss
+Art. A1-1 Abs. 1,
+22.10.2015
+w
+Art. A1-1 Abs. 1, x 22.10.2015
+
+439.18-1
+Inkrafttreten
+01.11.2015
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-048
+
+01.11.2015
+
+geändert
+
+17-048
