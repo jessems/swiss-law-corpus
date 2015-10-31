@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.10"
 title: "Kirchenordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2013-06-01"
-source: "https://zh.odat.ch/cc/182.10-087.html"
+version: "2015-11-01"
+source: "https://zh.odat.ch/cc/182.10-090.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23725"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -604,6 +604,12 @@ Entscheide des Synodalrates über finanzielle Leistungen der Körperschaft oder 
 
 Auf Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem Steuerbezug (Steuer-Zweckverbände) sind bezüglich des Finanzwesens die Bestimmungen über die Kirchgemeinden sinngemäss anwendbar.
 
+###### Art. 72a[^8] Prüfung der Zentralkasse
+
+<sup>1</sup> Die Finanzkontrolle des Kantons Zürich prüft die Zentralkasse und erstattet darüber dem Synodalrat und der Synode schriftlich Bericht.
+
+<sup>2</sup> Die Synode wählt eine andere Revisionsstelle, wenn die Finanzkontrolle diese Aufgabe nicht übernimmt.
+
 ###### Art. 73 Finanzreglement
 
 Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung sowie die Ausgestaltung des Finanzausgleichs zwischen den Kirchgemeinden.
@@ -612,7 +618,7 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 
 ###### Art. 74 Inkrafttreten
 
-<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^8] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^9].
+<sup>1</sup> Die Kirchenordnung tritt nach Annahme durch die Stimmberechtigten und Genehmigung durch den Regierungsrat[^9] zusammen mit dem neuen kantonalen Kirchengesetz[^3] in Kraft[^10].
 
 <sup>2</sup> Sie ersetzt die Kirchenordnung vom 28. November 1982 mit seitherigen Änderungen.
 
@@ -630,8 +636,8 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 |---|---|
 | Adliswil | Adliswil |
 | Affoltern a. A. | Aeugst a. A., Affoltern a. A., Hedingen, Obfelden, Ottenbach |
-| Andelfingen-Feuerthalen<sup>[^10]</sup> | Adlikon, Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Humlikon, Kleinandelfingen, Laufen- Uhwiesen, Marthalen, Oberstammheim, Ossingen, Trüllikon, Truttikon, Unterstammheim, Waltalingen |
-| Bauma<sup>[^11]</sup> | Bäretswil, Bauma, Fischenthal |
+| Andelfingen-Feuerthalen<sup>[^11]</sup> | Adlikon, Andelfingen, Benken, Dachsen, Feuerthalen, Flurlingen, Humlikon, Kleinandelfingen, Laufen- Uhwiesen, Marthalen, Oberstammheim, Ossingen, Trüllikon, Truttikon, Unterstammheim, Waltalingen |
+| Bauma<sup>[^12]</sup> | Bäretswil, Bauma, Fischenthal |
 | Birmensdorf | Aesch, Birmensdorf, Uitikon |
 | Bonstetten | Bonstetten, Stallikon, Wettswil a. A. |
 | Bülach | Bachenbülach, Bülach, Hochfelden, Höri, Winkel |
@@ -642,7 +648,7 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Elgg | Elgg, Hagenbuch, Hofstetten |
 | Embrach | Embrach, Freienstein-Teufen, Lufingen, Oberembrach, Rorbas |
 | Geroldswil | Geroldswil, Oetwil a. d. L., Weiningen |
-| Glattfelden-Eglisau-Rafz<sup>[^12]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
+| Glattfelden-Eglisau-Rafz<sup>[^13]</sup> | Eglisau, Glattfelden, Hüntwangen, Rafz, Stadel, Wasterkingen, Weiach, Wil |
 | Hausen-Mettmenstetten | Hausen a. A., Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Rifferswil |
 | Herrliberg | Herrliberg |
 | Hinwil | Hinwil |
@@ -666,7 +672,7 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Regensdorf | Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen, Regensdorf |
 | Rheinau | Rheinau |
 | Richterswil | Richterswil |
-| Rickenbach-Seuzach<sup>[^13]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
+| Rickenbach-Seuzach<sup>[^14]</sup> | Altikon, Dägerlen, Dinhard, Ellikon a. d. Th., Elsau, Hettlingen, Rickenbach, Seuzach, Thalheim a. d. Th., Wiesendangen |
 | Rümlang | Rümlang |
 | Rüti | Dürnten, Rüti |
 | Schlieren | Schlieren |
@@ -682,7 +688,7 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 | Winterthur | Winterthur |
 | Zell | Kyburg, Schlatt, Weisslingen, Zell |
 
-| Zollikon-Zumikon<sup>[^14]</sup> | Zollikon, Zumikon |
+| Zollikon-Zumikon<sup>[^15]</sup> | Zollikon, Zumikon |
 |---|---|
 | Zürich-Allerheiligen | Zürich (Teile der Quartiere Affoltern, Seebach, Oerlikon und Unterstrass) |
 | Zürich-Bruder Klaus | Zürich (Teile der Quartiere Oberstrass und Unterstrass) |
@@ -715,10 +721,11 @@ Das Finanzreglement regelt die Führung der Zentralkasse und deren Finanzierung 
 [^5]: LS 161.
 [^6]: LS 175.2.
 [^7]: LS 131.1.
-[^8]: Vom Regierungsrat genehmigt am 25. November 2009.
-[^9]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
-[^10]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
-[^11]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^12]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
-[^13]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^14]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
+[^8]: Eingefügt durch B vom 4. Dezember 2014 (OS 70, 261). In Kraft seit 1. November 2015.
+[^9]: Vom Regierungsrat genehmigt am 25. November 2009.
+[^10]: Inkrafttreten: 1. Januar 2010 (OS 63, 152).
+[^11]: Fassung gemäss B vom 7. April 2011 (OS 67, 396). In Kraft seit 1. Oktober 2012.
+[^12]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^13]: Fassung gemäss B vom 6. Dezember 2012 (OS 68, 207). In Kraft seit 1. Juni 2013.
+[^14]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^15]: Fassung gemäss B vom 16. Juni 2011 (OS 67, 398). In Kraft seit 1. Oktober 2012.
