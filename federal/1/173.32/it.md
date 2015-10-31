@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Legge del 17 giugno 2005 sul Tribunale amministrativo federale (LTAF)"
 short: "LTAF"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20150101-it-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20151101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20151101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale amministrativo federale
 173.32
 
 (LTAF)
-del 17 giugno 2005 (Stato 1° gennaio 2015)
+del 17 giugno 2005 (Stato 1° novembre 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a della Costituzione federale1,
@@ -54,6 +54,9 @@ Vigilanza
 
 nale amministrativo federale.
 2 L’alta vigilanza è esercitata dall’Assemblea federale.
+3 Il Tribunale amministrativo federale sottopone ogni anno al Tribunale federale, a
+destinazione dell’Assemblea federale, il suo progetto di preventivo, nonché il suo
+consuntivo e il suo rapporto di gestione.
 
 RU 2006 2197
 1
@@ -64,14 +67,9 @@ FF 2001 3764
 1
 
 173.32
+Art. 43
 
 Autorità giudiziarie federali
-
-3 Il Tribunale amministrativo federale sottopone ogni anno al Tribunale federale, a
-destinazione dell’Assemblea federale, il suo progetto di preventivo, nonché il suo
-consuntivo e il suo rapporto di gestione.
-
-Art. 43
 
 Sede
 
@@ -115,6 +113,7 @@ Altre attività
 
 I giudici possono esercitare attività al di fuori del Tribunale amministrativo federale
 soltanto con l’autorizzazione di quest’ultimo.
+
 3
 
 4
@@ -263,8 +262,7 @@ Corte plenaria
 a.
 
 l’emanazione dei regolamenti concernenti l’organizzazione e l’amministrazione del Tribunale, la ripartizione delle cause, l’informazione, le tasse di
-giustizia, le spese ripetibili accordate alle parti e le indennità concesse a
-patrocinatori d’ufficio, periti e testimoni;
+giustizia, le spese ripetibili accordate alle parti e le indennità concesse a patrocinatori d’ufficio, periti e testimoni;
 
 b.
 
@@ -273,8 +271,7 @@ organo del Tribunale;
 
 c.
 
-le decisioni concernenti modifiche del grado di occupazione dei giudici
-durante il periodo amministrativo;
+le decisioni concernenti modifiche del grado di occupazione dei giudici durante il periodo amministrativo;
 
 d.
 
@@ -432,9 +429,9 @@ Votazione
 
 denti, la Commissione amministrativa e le corti deliberano, prendono le decisioni e
 procedono alle nomine a maggioranza assoluta dei voti.
-2 In caso di parità di voti, quello del presidente decide; se si tratta di nomine o
+2 In caso di parità di voti, quello del presidente decide; se si tratta di nomine o as-
 
-assunzioni, decide la sorte.
+sunzioni, decide la sorte.
 3 L’astensione è esclusa nelle decisioni prese in una procedura secondo gli arti-
 
 coli 31–36 o 45–48.
@@ -624,15 +621,14 @@ pubblico non conferisca un diritto al giudizio da parte di un tribunale;
 
 b.
 
-le decisioni in materia di diritto di voto dei cittadini nonché di elezioni e
-votazioni popolari;
+le decisioni in materia di diritto di voto dei cittadini nonché di elezioni e votazioni popolari;
 
 c.
 
 le decisioni in materia di salario al merito del personale federale, in quanto
 non concernano la parità dei sessi;
 
-d.16 ...
+d.16 …
 e.
 
 le decisioni nel settore dell’energia nucleare concernenti:
@@ -643,6 +639,13 @@ le decisioni nel settore dell’energia nucleare concernenti:
 
 f.17 le decisioni in materia di rilascio o estensione di concessioni di infrastrutture
 ferroviarie;
+
+14
+15
+16
+
+17
+
 g.
 
 le decisioni dell’autorità indipendente di ricorso in materia radiotelevisiva;
@@ -650,14 +653,6 @@ le decisioni dell’autorità indipendente di ricorso in materia radiotelevisiva
 h.
 
 le decisioni in materia di rilascio di concessioni per case da gioco.
-
-2 Il ricorso è inoltre inammissibile contro:
-
-14
-15
-16
-
-17
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° feb. 2008 (RU 2008 5207; FF 2006 2625).
@@ -673,6 +668,8 @@ delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 
 173.32
 
 Autorità giudiziarie federali
+
+2 Il ricorso è inoltre inammissibile contro:
 
 a.
 
@@ -706,11 +703,10 @@ dei mercati finanziari,
 sulla restituzione degli averi di provenienza illecita,
 4.23 il divieto di svolgere un’attività secondo la legge federale del 21 marzo
 199724 sulle misure per la salvaguardia della sicurezza interna,
-5.25 la revoca di un membro del Consiglio d’istituto dell’Istituto federale di
+25
+5. la revoca di un membro del Consiglio d’istituto dell’Istituto federale di
 metrologia secondo la legge federale del 17 giugno 201126 sull’Istituto
 federale di metrologia,
-6.27 la revoca di un membro del consiglio di amministrazione dell’Autorità
-federale di sorveglianza dei revisori o l’approvazione dello sciogli-
 
 18
 19
@@ -721,7 +717,6 @@ federale di sorveglianza dei revisori o l’approvazione dello sciogli-
 24
 25
 26
-27
 
 10
 
@@ -738,16 +733,13 @@ RS 120
 Introdotto dal n. 1 dell’art 26 della LF sull’Istituto federale di metrologia, in vigore dal
 1° gen. 2013 (RU 2011 6515; FF 2010 7073).
 RS 941.27
-Introdotta dal n. 2 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza
-sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014
-4073; FF 2013 5901).
 
 Tribunale amministrativo federale. L
 
 173.32
 
-mento del rapporto di lavoro del direttore da parte del consiglio di
-amministrazione secondo la legge del 16 dicembre 200528 sui revisori;
+6.27 la revoca di un membro del consiglio di amministrazione dell’Autorità
+federale di sorveglianza dei revisori o l’approvazione dello scioglimento del rapporto di lavoro del direttore da parte del consiglio di amministrazione secondo la legge del 16 dicembre 200528 sui revisori;
 c.
 
 del Tribunale penale federale in materia di rapporti di lavoro dei suoi giudici
@@ -755,15 +747,23 @@ e del suo personale;
 
 cbis.29 del Tribunale federale dei brevetti in materia di rapporti di lavoro dei suoi
 giudici e del suo personale;
-cter.30 dell’autorità di vigilanza sul Ministero pubblico della Confederazione concernenti i provvedimenti nei confronti dei membri del Ministero pubblico
-della Confederazione eletti dall’Assemblea federale plenaria che abbiano
-violato doveri d’ufficio;
+cter. 30 dell’autorità di vigilanza sul Ministero pubblico della Confederazione in
+materia di rapporti di lavoro dei membri del Ministero pubblico della Confederazione eletti dall’Assemblea federale plenaria;
 cquater.31 del procuratore generale della Confederazione in materia di rapporti di
 lavoro dei procuratori pubblici federali da lui nominati e del personale del
 Ministero pubblico della Confederazione;
 cquinquies.32 dell’autorità di vigilanza sul Ministero pubblico della Confederazione
 in materia di rapporti di lavoro del personale della sua segreteria;
 d.
+
+27
+
+28
+29
+30
+
+31
+32
 
 della Cancelleria federale, dei dipartimenti e dei servizi dell’Amministrazione federale loro subordinati o aggregati amministrativamente;
 
@@ -787,35 +787,29 @@ dalla Confederazione;
 
 i.
 
-delle autorità cantonali, in quanto una legge federale preveda che le loro
-decisioni sono impugnabili mediante ricorso dinanzi al Tribunale amministrativo federale.
+delle autorità cantonali, in quanto una legge federale preveda che le loro decisioni sono impugnabili mediante ricorso dinanzi al Tribunale amministrativo federale.
 
-Art. 3433
-
-28
-29
-30
-31
-32
-33
-
+Introdotta dal n. 2 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza
+sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
+(RU 2014 4073; FF 2013 5901).
 RS 221.302
 Introdotta dal n. 3 dell’all. alla LF del 20 mar. 2009 sul Tribunale federale dei brevetti, in
 vigore dal 1° gen. 2012 (RU 2010 513, 2011 2241; FF 2008 349).
 Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
-penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+penali (RU 2010 3267; FF 2008 7093). Nuovo testo giusta il n. I della LF del 19 giu.
+2015, in vigore dal 1° nov. 2015 (RU 2015 3847; FF 2015 1861 1885).
 Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
 penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
 penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-Abrogato dal n. II della LF del 21 dic. 2007 (Finanziamento ospedaliero), con effetto
-dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
 
 11
 
 173.32
 
 Autorità giudiziarie federali
+
+Art. 3433
 
 Sezione 2: Azione34
 Art. 35
@@ -856,8 +850,8 @@ Art. 36a
 
 dica le divergenze di opinione in materia di assistenza amministrativa e giudiziaria
 tra autorità federali e tra autorità della Confederazione e dei Cantoni.
-2 I terzi non possono partecipare alla procedura
-
+2 I terzi non possono partecipare alla procedura.
+33
 34
 
 35
@@ -867,6 +861,8 @@ tra autorità federali e tra autorità della Confederazione e dei Cantoni.
 
 12
 
+Abrogato dal n. II della LF del 21 dic. 2007 (Finanziamento ospedaliero), con effetto
+dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
 Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
 FF 2006 2625).
@@ -980,9 +976,7 @@ Art. 43
 Esecuzione viziata
 
 In caso di esecuzione viziata di sentenze del Tribunale amministrativo federale che
-non impongono il pagamento di una somma di denaro o la prestazione di una
-garanzia pecuniaria può essere interposto ricorso dinanzi al Consiglio federale.
-Quest’ultimo adotta le misure necessarie.
+non impongono il pagamento di una somma di denaro o la prestazione di una garanzia pecuniaria può essere interposto ricorso dinanzi al Consiglio federale. Quest’ultimo adotta le misure necessarie.
 
 Sezione 2:
 Disposizioni particolari per i procedimenti promossi mediante azione
