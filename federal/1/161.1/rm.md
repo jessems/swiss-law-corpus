@@ -2,2443 +2,1120 @@
 jurisdiction: "CH"
 sr: "161.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/688_688_688"
-title: "Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte (BPR)"
+title: "Lescha federala dals 17 da december 1976 davart ils dretgs politics"
 lang: "rm"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20150301/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20150301-rm-pdf-a.pdf"
-format: "pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20151101/rm/xml/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20151101-rm-xml-1.xml"
+format: "akn"
 ---
 
 161.1
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
-La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-Lescha federala davart ils dretgs politics
-dals 17 da december 1976 (versiun dal 1. da mars 2015)
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
-Attenziun: Las midadas per il 1. da november 2015 n’èn betg anc integradas.
+Lescha federala<br>davart ils dretgs politics
+
+(LDP)**<sup>[^1]</sup>**
+
+dals 17 da december 1976 (versiun dal 1. da november 2015)
 
 L’Assamblea federala da la Confederaziun svizra,
-sa basond sin ils art. 44, 66, 72 fin 74, 90 e 122 da la Constituziun federala1,2,
-suenter avair gì invista da la missiva dal Cussegl federal dals 9 d’avrigl 19753,
+
+sa basond sin l’artitgel 39 alinea 1 da la Constituziun federala[^2],[^3]<br>suenter avair gì invista da la missiva dal Cussegl federal dals 9 d’avrigl 1975[^4],
+
 concluda:
 
-1. titel: Dretg da votar e votaziun
-Art. 14
-Art. 25
+# 1. titel Dretg da votar e votaziun
 
-Exclusiun dal dretg da votar
-
-Exclusas dal dretg da votar èn persunas sut curatella en il senn da l’alinea 1 da
-l’artitgel 136 da la Constituziun federala che stattan sut curatella cumplessiva u che
-vegnan represchentadas tras ina persuna incumbensada cun la curatella pervi d’ina
-inabilitad da giuditgar permanenta.
-Art. 3
-
-Domicil politic
-
-1 La persuna cun dretg da votar sto votar en ses domicil politic, numnadamain en la
+###### Art. 1[^5]
 
-vischnanca, nua ch’ella abita e nua ch’ella è annunziada. Persunas viagiantas voteschan en lur vischnanca burgaisa.6
-CULF 1978 688
-1
-[CRLF 1 3; CULF 1962 1695, 1971 329, 1984 290]. A las disposiziuns numnadas
-correspundan oz ils art. 39, 136, 149 e 192 da la Constituziun federala dals 18 d’avrigl
-1999 (Cst. – CS 101)
-2
-Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il 1. da mars 2000
-(CULF 2000 411 413; Fegl uffizial federal 1999 7922)
-3
-Fegl uffizial federal 1975 I 1317
-4
-Abolì tras la cifra I da la LF dals 21 da zercladur 2002 (CULF 2002 3193; Fegl uffizial
-federal 2001 6401)
-5
-Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da december 2008 (protecziun da
-creschids, dretg da persunas e d’uffants), en vigur dapi il 1. da schaner 2013
-(CULF 2011 725; Fegl uffizial federal 2006 7001).
-6
-Integrà la segunda frasa tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils
-15 da november 1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
+###### Art. 2[^6] Exclusiun dal dretg da votar
 
-1
+Exclusas dal dretg da votar èn persunas sut curatella en il senn da l’alinea 1 da l’artitgel 136 da la Constituziun federala che stattan sut curatella cumplessiva u che vegnan represchentadas tras ina persuna incumbensada cun la curatella pervi d’ina inabilitad da giuditgar permanenta.
 
-161.1
+###### Art. 3 Domicil politic
 
-Dretgs politics
+<sup>1</sup> La persuna cun dretg da votar sto votar en ses domicil politic, numnadamain en la vischnanca, nua ch’ella abita e nua ch’ella è annunziada. Persunas viagiantas voteschan en lur vischnanca burgaisa.[^7]
 
-2 La persuna che depona in auter attest che l’attest d’origin (certificat d’origin, attest
+<sup>2</sup> La persuna che depona in auter attest che l’attest d’origin (certificat d’origin, attest provisoric e.u.v.), acquista mo il domicil politic, sch’ella cumprova ch’ella n’è betg registrada en il register electoral dal lieu, en il qual è deponì l’attest d’origin.
 
-provisoric e.u.v.), acquista mo il domicil politic, sch’ella cumprova ch’ella n’è betg
-registrada en il register electoral dal lieu, en il qual è deponì l’attest d’origin.
-Art. 4
+###### Art. 4 Register electoral
 
-Register electoral
+<sup>1</sup> Las persunas cun dretg da votar ston vegnir inscrittas en il register electoral da lur domicil politic. Inscripziuns e stritgadas ston vegnir fatgas d’uffizi.
 
-1 Las persunas cun dretg da votar ston vegnir inscrittas en il register electoral da lur
+<sup>2</sup> Avant in’elecziun u avant ina votaziun ston inscripziuns vegnir fatgas fin il 5avel di avant il di da l’elecziun u da la votaziun, sch’igl è segir, che las premissas per la participaziun a la votaziun èn ademplidas.
 
-domicil politic. Inscripziuns e stritgadas ston vegnir fatgas d’uffizi.
-2 Avant in’elecziun u avant ina votaziun ston inscripziuns vegnir fatgas fin il 5avel di
+<sup>3</sup> Las persunas cun dretg da votar han il dretg da prender invista dal register electoral.
 
-avant il di da l’elecziun u da la votaziun, sch’igl è segir, che las premissas per la
-participaziun a la votaziun èn ademplidas.
-3 Las persunas cun dretg da votar han il dretg da prender invista dal register electoral.
+###### Art. 5 Princips da la votaziun
 
-Art. 5
+<sup>1</sup> Per la votaziun ston vegnir duvrads ils cedels da votar ed ils cedels electorals uffizials. Ils formulars da registraziun chantunals per l’elavuraziun electronica han il medem status giuridic sco ils cedels da votar ed ils cedels electorals uffizials.[^8]
 
-Princips da la votaziun
+<sup>2</sup> Cedels da votar e cedels electorals betg prestampads ston vegnir emplenids a maun. Cedels electorals prestampads dastgan vegnir midads mo a maun.
 
-1 Per la votaziun ston vegnir duvrads ils cedels da votar ed ils cedels electorals
+<sup>3</sup> La persuna cun dretg da votar po votar persunalmain a l’urna ubain per correspundenza.[^9] Emprovas cun la votaziun electronica sa drizzan tenor l’artitgel 8*a*.[^10]
 
-uffizials. Ils formulars da registraziun chantunals per l’elavuraziun electronica han il
-medem status giuridic sco ils cedels da votar ed ils cedels electorals uffizials.7
-2 Cedels da votar e cedels electorals betg prestampads ston vegnir emplenids a maun.
+<sup>4</sup> e <sup>5</sup> …[^11]
 
-Cedels electorals prestampads dastgan vegnir midads mo a maun.
-3 La persuna cun dretg da votar po votar persunalmain a l’urna ubain per correspun-
+<sup>6</sup> La vusch dastga vegnir deponida a l’urna da terzas persunas, sch’il dretg chantunal permetta quai per las votaziuns e per las elecziuns chantunalas. Las persunas cun dretg da votar che n’èn betg ablas da scriver pon laschar emplenir lur cedel da votar u lur cedel electoral tenor lur instrucziun tras ina persuna cun dretg da votar da lur tscherna (votaziun per procura).[^12]
 
-denza.8 Emprovas cun la votaziun electronica sa drizzan tenor l’artitgel 8a.9
-4 e 5 ...10
-6 La vusch dastga vegnir deponida a l’urna da terzas persunas, sch’il dretg chantunal
+<sup>7</sup> Il secret da votaziun sto esser garantì.
 
-permetta quai per las votaziuns e per las elecziuns chantunalas. Las persunas cun
-dretg da votar che n’èn betg ablas da scriver pon laschar emplenir lur cedel da votar
-u lur cedel electoral tenor lur instrucziun tras ina persuna cun dretg da votar da lur
-tscherna (votaziun per procura).11
-7 Il secret da votaziun sto esser garantì.
+###### Art. 6 Votaziun da persunas invalidas
 
-Art. 6
+Ils chantuns procuran ch’er quellas persunas possian votar, che n’èn permanentamain betg ablas da far sezzas las acziuns necessarias per la votaziun, pervia d’invaliditad u per in auter motiv.
 
-Votaziun da persunas invalidas
+###### Art. 7 Votaziun anticipada
 
-Ils chantuns procuran ch’er quellas persunas possian votar, che n’èn permanentamain
-betg ablas da far sezzas las acziuns necessarias per la votaziun, pervia d’invaliditad u
-per in auter motiv.
-7
-8
-9
-10
-11
+<sup>1</sup> Ils chantuns pussibiliteschan la votaziun anticipada durant almain 2 dals ultims 4 dis avant il di da la votaziun.
 
-2
+<sup>2</sup> Per la votaziun anticipada sto il dretg chantunal prevair che tut las urnas u che singulas urnas sajan avertas durant tschertas uras, ubain che las persunas cun dretg da votar possian surdar il cedel da votar ad in uffizi en ina cuverta serrada.
 
-Integrà la segunda frasa tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils
-15 da november 1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà la segunda frasa tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il
-1. da schaner 2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Abolì tras la cifra I da la LF dals 18 da mars 1994 (CULF 1994 2414; Fegl uffizial federal
-1993 III 445)
-Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la
-legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schaner 2008
-(CULF 2007 4635 4637; Fegl uffizial federal 2006 5261)
+<sup>3</sup> Sch’il dretg chantunal prevesa la votaziun anticipada en ina dimensiun pli vasta, vala quai er per las votaziuns e per las elecziuns federalas.
 
-161.1
+<sup>4</sup> Ils chantuns decreteschan las disposiziuns ch’èn necessarias per registrar tut las vuschs, per garantir il secret da votaziun e per impedir l’abus.
 
-Lescha federala
+###### Art. 8 Votaziun per correspundenza
 
-Art. 7
+<sup>1</sup> Ils chantuns ston procurar che la procedura da l’elecziun per correspundenza saja simpla. Els decreteschan disposiziuns, en spezial per garantir la controlla dal dretg da votar, il secret da votaziun e la registraziun da tut las vuschs sco er per impedir l’abus.
 
-Votaziun anticipada
+<sup>2</sup> La votaziun per correspundenza è admessa a partir dal mument che la votanta u il votant survegn ils documents ch’èn necessaris per ina votaziun valaivla tenor il dretg chantunal.[^13]
 
-1 Ils chantuns pussibiliteschan la votaziun anticipada durant almain 2 dals ultims 4
+###### Art. 8a[^14] Votaziun electronica
 
-dis avant il di da la votaziun.
-2 Per la votaziun anticipada sto il dretg chantunal prevair che tut las urnas u che
+<sup>1</sup> Cun il consentiment da vischnancas e chantuns interessads po il Cussegl federal permetter emprovas cun la votaziun electronica, las limitond localmain, temporalmain u a tschertas votaziuns ed elecziuns.
 
-singulas urnas sajan avertas durant tschertas uras, ubain che las persunas cun dretg
-da votar possian surdar il cedel da votar ad in uffizi en ina cuverta serrada.
-3 Sch’il dretg chantunal prevesa la votaziun anticipada en ina dimensiun pli vasta,
+<sup>1bis</sup> Sin dumonda po el autorisar ils chantuns che han fatg emprovas cun la votaziun electronica cun success e senza incaps gia durant in temp pli lung da cuntinuar cun talas per ina durada ch’el fixescha. El po liar l’autorisaziun a pretensiuns u a cundiziuns ed el po medemamain – considerond tut las circumstanzas – excluder da tut temp la votaziun electronica localmain, temporalmain u per tschertas votaziuns ed elecziuns.[^15]
 
-vala quai er per las votaziuns e per las elecziuns federalas.
-4 Ils chantuns decreteschan las disposiziuns ch’èn necessarias per registrar tut las
+<sup>2</sup> La controlla dal dretg da votar, il secret da votaziun e la registraziun da tut las vuschs ston vegnir garantids e l’abus sto restar exclus.
 
-vuschs, per garantir il secret da votaziun e per impedir l’abus.
-Art. 8
+<sup>3</sup> …[^16]
 
-Votaziun per correspundenza
+<sup>4</sup> Il Cussegl federal regla ils detagls.
 
-1 Ils chantuns ston procurar che la procedura da l’elecziun per correspundenza saja
+###### Art. 9[^17]
 
-simpla. Els decreteschan disposiziuns, en spezial per garantir la controlla dal dretg da
-votar, il secret da votaziun e la registraziun da tut las vuschs sco er per impedir
-l’abus.
-2 La votaziun per correspundenza è admessa a partir dal mument che la votanta u il
+# 2. titel Votaziuns
 
-votant survegn ils documents ch’èn necessaris per ina votaziun valaivla tenor il dretg
-chantunal.12
-Art. 8a13
+###### Art. 10 Ordinaziun
 
-Votaziun electronica
+<sup>1</sup> Il Cussegl federal definescha las reglas, tenor las qualas ils dis da votaziun vegnan fixads. El tegna quint dals basegns da las persunas cun dretg da votar, dal parlament, dals chantuns, da las partidas e da las organisaziuns ch’èn incumbensadas cun la consegna dals documents da votaziun ed el evitescha collisiuns da termins che resultan da differenzas tranter l’onn chalendar e l’onn ecclesiastic.[^18]
 
-1 Cun il consentiment da vischnancas e chantuns interessads po il Cussegl federal
+<sup>1bis</sup> Il Cussegl federal fixescha almain 4 mais avant il termin da votaziun, davart tge projects ch’i vegn votà. Leschas federalas che vegnan decleradas sco urgentas pon vegnir suttamessas a la votaziun entaifer in termin pli curt.[^19]
 
-permetter emprovas cun la votaziun electronica, las limitond localmain,
-temporalmain u a tschertas votaziuns ed elecziuns.
-1bis Sin dumonda po el autorisar ils chantuns che han fatg emprovas cun la votaziun
-electronica cun success e senza incaps gia durant in temp pli lung da cuntinuar cun
-talas per ina durada ch’el fixescha. El po liar l’autorisaziun a pretensiuns u a
-cundiziuns ed el po medemamain – considerond tut las circumstanzas – excluder da
-tut temp la votaziun electronica localmain, temporalmain u per tschertas votaziuns ed
-elecziuns.14
-2 La controlla dal dretg da votar, il secret da votaziun e la registraziun da tut las
+<sup>2</sup> Mintga chantun realisescha la votaziun sin ses territori e decretescha las ordinaziuns necessarias.
 
-vuschs ston vegnir garantids e l’abus sto restar exclus.
-3 ...15
+###### Art. 10a[^20] Infurmaziun da las persunas cun dretg da votar
 
-12
-13
-14
+<sup>1</sup> Il Cussegl federal infurmescha cuntinuadamain las persunas cun dretg da votar davart ils projects da votaziun federals.
 
-15
+<sup>2</sup> En quest connex resguarda el ils princips da la cumplettezza, da l’objectivitad, da la transparenza e da la proporziunalitad.
 
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Integrà la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun
-federala davart ils dretgs politics, en vigur dapi il 1. da schaner 2008 (CULF 2007 4635
-4637; Fegl uffizial federal 2006 5261)
-Abolì tras la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun
-federala davart ils dretgs politics, cun effect dapi il 1. da schaner 2008 (CULF 2007 4635
-4637; Fegl uffizial federal 2006 5261)
+<sup>3</sup> El preschenta las posiziuns las pli impurtantas represchentadas en il process da decisiun dal parlament.
 
-3
+<sup>4</sup> El na represchenta betg ina tenuta che divergescha da la recumandaziun da l’Assamblea federala per la votaziun.
 
-161.1
+###### Art. 11 Text da votaziun, cedels da votar ed explicaziuns[^21]
 
-Dretgs politics
+<sup>1</sup> La Confederaziun metta a disposiziun als chantuns ils texts da votaziun ed ils cedels da votar.
 
-4 Il Cussegl federal regla ils detagls.
+<sup>2</sup> Al text da votaziun vegn agiuntada ina curta explicaziun objectiva dal Cussegl federal che tegna er quint da las opiniuns da minoritads impurtantas. Il text da votaziun sto cuntegnair la formulaziun exacta da las dumondas fatgas sin il cedel da votar. Tar iniziativas dal pievel e tar referendums communitgeschan ils comités lur arguments al Cussegl federal e quel als resguarda en sias explicaziuns davart las votaziuns. Il Cussegl federal po midar u refusar remartgas ingiuriusas, dal tuttafatg cuntrarias a la vardad u memia lungas. Renviaments a funtaunas electronicas dastgan vegnir integrads en las explicaziuns davart las votaziuns mo, sche l’autura u l’autur dal renviament declera en scrit, che questas funtaunas n’hajan betg cuntegns illegals e ch’ellas na mainian betg a publicaziuns electronicas cun cuntegns illegals.[^22]
 
-Art. 916
+<sup>3</sup> Las persunas cun dretg da votar survegnan ils documents ch’èn necessaris per ina votaziun valaivla tenor il dretg chantunal (cedels da votar, attest da votar, cuverta da votar, bul da controlla[^23] etc.) almain 3 ed il pli baud 4 emnas avant il di da la votaziun. Il text da votaziun e las explicaziuns dastgan er vegnir consegnads pli baud. La Chanzlia federala publitgescha il text da votaziun e las explicaziuns en furma electronica almain 6 emnas avant il di da la votaziun.[^24] [^25]
 
-2. titel: Votaziuns
-Art. 10
+<sup>4</sup> Ils chantuns pon autorisar las vischnancas tras lescha da consegnar il text da votaziun e las explicaziuns mo ina giada per chasada, nun ch’ina persuna cun dretg da votar che fa part da la chasada pretendia la consegna persunala.[^26]
 
-Ordinaziun
+###### Art. 12 Cedels da votar nunvalaivels
 
-1 Il Cussegl federal definescha las reglas, tenor las qualas ils dis da votaziun vegnan
+<sup>1</sup>
 
-fixads. El tegna quint dals basegns da las persunas cun dretg da votar, dal parlament,
-dals chantuns, da las partidas e da las organisaziuns ch’èn incumbensadas cun la
-consegna dals documents da votaziun ed el evitescha collisiuns da termins che
-resultan da differenzas tranter l’onn chalendar e l’onn ecclesiastic.17
-1bis Il Cussegl federal fixescha almain 4 mais avant il termin da votaziun, davart tge
-projects ch’i vegn votà. Leschas federalas che vegnan decleradas sco urgentas pon
-vegnir suttamessas a la votaziun entaifer in termin pli curt.18
-2 Mintga chantun realisescha la votaziun sin ses territori e decretescha las
-ordinaziuns necessarias.
+Ils cedels da votar èn nunvalaivels, sch’els:
 
-Art. 10a19
+- a. n’èn betg uffizials;
+- b. èn emplenids auter che a maun;
+- c. na mussan betg cleramain la voluntad da la votanta u dal votant;
+- d. cuntegnan remartgas ingiuriusas u èn marcads cun segns evidents;
+- e.[^27] …
 
-Infurmaziun da las persunas cun dretg da votar
+<sup>2</sup> Resalvads restan ils motivs da nunvalaivladad e da nullitad che resultan da la procedura chantunala (cuverta da votar, bul da controlla e.u.v.).
 
-1 Il Cussegl federal infurmescha cuntinuadamain las persunas cun dretg da votar
+<sup>3</sup> Il dretg d’in chantun che realisescha emprovas[^28] cun la votaziun electronica definescha las premissas per la votaziun valaivla ed ils motivs da nunvalaivladad.[^29]
 
-davart ils projects da votaziun federals.
-2 En quest connex resguarda el ils princips da la cumplettezza, da l’objectivitad, da la
+###### Art. 13 Constataziun dal resultat da la votaziun[^30]
 
-transparenza e da la proporziunalitad.
-3 El preschenta las posiziuns las pli impurtantas represchentadas en il process da
+<sup>1</sup> Per eruir il resultat da la votaziun na vegnan betg considerads ils cedels da votar vids e nunvalaivels.
 
-decisiun dal parlament.
-4 El na represchenta betg ina tenuta che divergescha da la recumandaziun da l’As-
+<sup>2</sup> Sch’i dat en in chantun precis uschè bleras vuschs "gea" sco "na", vegn sia vusch da chantun quintada tar ils chantuns che refusan il project da votaziun.[^31]
 
-samblea federala per la votaziun.
-Art. 11
+<sup>3</sup> En cas d’in resultat fitg stretg è ina verificaziun dal scrutini necessaria mo, sch’i èn vegnidas fatgas valair vardaivlamain irregularitads ch’eran – tenor il gener e la dimensiun – en cas d’influenzar considerablamain il resultat federal.[^32]
 
-Text da votaziun, cedels da votar ed explicaziuns20
+###### Art. 14 Protocol da votaziun
 
-1 La Confederaziun metta a disposiziun als chantuns ils texts da votaziun ed ils
+<sup>1</sup> En mintga biro da votaziun vegn fatg in protocol davart il resultat da la votaziun che inditgescha il dumber total da las persunas cun dretg da votar, sco er il dumber dals Svizzers a l’exteriur cun dretg da votar, il dumber dals votants, dals cedels da votar vids, nunvalaivels e valaivels sco er da las vuschs "gea" e "na".[^33]
 
-cedels da votar.
-16
+<sup>2</sup> Il protocol vegn tramess vinavant a la regenza chantunala. Quella cumpilescha ils resultats provisorics da tut il chantun, als communitgescha a la Chanzlia federala ed als publitgescha en il Fegl uffizial chantunal entaifer 13 dis suenter il di da la votaziun. En cas da basegn edescha ella in supplement spezial dal Fegl uffizial chantunal.[^34]
 
-17
-18
-19
-20
+<sup>3</sup> Ils chantuns transmettan ils protocols – sin dumonda er ils cedels da votar – a la Chanzlia federala entaifer 10 dis suenter ch’il termin da recurs è scadì (art. 79 al. 3). Suenter la verificaziun dal resultat da la votaziun vegnan destruids ils cedels da votar.
 
-4
+###### Art. 15 Verificaziun e publicaziun dal resultat da la votaziun
 
-Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, cun effect dapi il 1. d’avust 2008 (CULF 2008 3437 3452; Fegl uffizial
-federal 2007 6121)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Integrà tras la cifra I da la LF dals 5 d’october 2007, en vigur dapi ils 15 da schaner 2009
-(CULF 2009 1 2; Fegl uffizial federal 2006 9259 9279)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
+<sup>1</sup> Il Cussegl federal eruescha il resultat da la votaziun en moda lianta (verificaziun), uschespert ch’igl è segir ch’i n’èn entrads nagins recurs da votaziun tar il Tribunal federal ubain uschespert ch’igl è vegnì decidì davart quels.[^35]
 
-161.1
+<sup>2</sup> Il conclus da verificaziun vegn publitgà en il Fegl uffizial federal.
 
-Lescha federala
+<sup>3</sup> Midadas da la Constituziun federala entran en vigur cun l’approvaziun dal pievel e dals chantuns, nun ch’il project fixeschia insatge auter.
 
-2 Al text da votaziun vegn agiuntada ina curta explicaziun objectiva dal Cussegl
+<sup>4</sup> Sch’ina midada da dretg na cumporta nagin retard e sch’il resultat da la votaziun è evident, po il Cussegl federal u l’Assamblea federala metter en vigur provisoricamain projects da lescha u conclus federals davart l’approvaziun da contracts internaziunals ubain laschar en vigur u abolir provisoricamain leschas ch’èn vegnidas decleradas sco urgentas anc avant che publitgar il conclus da verificaziun.[^36]
 
-federal che tegna er quint da las opiniuns da minoritads impurtantas. Il text da votaziun sto cuntegnair la formulaziun exacta da las dumondas fatgas sin il cedel da
-votar. Tar iniziativas dal pievel e tar referendums communitgeschan ils comités lur
-arguments al Cussegl federal e quel als resguarda en sias explicaziuns davart las
-votaziuns. Il Cussegl federal po midar u refusar remartgas ingiuriusas, dal tuttafatg
-cuntrarias a la vardad u memia lungas. Renviaments a funtaunas electronicas dastgan
-vegnir integrads en las explicaziuns davart las votaziuns mo, sche l’autura u l’autur
-dal renviament declera en scrit, che questas funtaunas n’hajan betg cuntegns illegals
-e ch’ellas na mainian betg a publicaziuns electronicas cun cuntegns illegals.21
-3 Las persunas cun dretg da votar survegnan ils documents ch’èn necessaris per ina
+# 3. titel Elecziun dal Cussegl naziunal
 
-votaziun valaivla tenor il dretg chantunal (cedels da votar, attest da votar, cuverta da
-votar, bul da controlla22 etc.) almain 3 ed il pli baud 4 emnas avant il di da la
-votaziun. Il text da votaziun e las explicaziuns dastgan er vegnir consegnads pli
-baud. La Chanzlia federala publitgescha il text da votaziun e las explicaziuns en
-furma electronica almain 6 emnas avant il di da la votaziun.23 24
-4 Ils chantuns pon autorisar las vischnancas tras lescha da consegnar il text da vota-
+## 1. chapitel En general
 
-ziun e las explicaziuns mo ina giada per chasada, nun ch’ina persuna cun dretg da
-votar che fa part da la chasada pretendia la consegna persunala.25
-Art. 12
+###### Art. 16[^37] Repartiziun dals sezs sin ils chantuns
 
-Cedels da votar nunvalaivels
+<sup>1</sup> Per reparter ils sezs dal Cussegl naziunal sin ils chantuns è decisiv il dumber da las abitantas e dals abitants che resulta dals registers, che vegnan stabilids a basa da las enquistas fatgas en il rom da la dumbraziun dal pievel tenor la Lescha federala dals 22 da zercladur 2007[^38] davart la dumbraziun federala dal pievel e realisadas durant l’onn chalendar che suonda las ultimas elecziuns per la renovaziun totala dal Cussegl naziunal.
 
-1 Ils cedels da votar èn nunvalaivels, sch’els:
+<sup>2</sup> Sa basond sin la constataziun lianta dal dumber da las abitantas e dals abitants tenor l’artitgel 13 da la Lescha federala dals 22 da zercladur 2007 davart la dumbraziun federala dal pievel, fixescha il Cussegl federal en moda lianta, quants sezs che vegnan repartids sin ils singuls chantuns per la proxima elecziun per la renovaziun totala dal Cussegl naziunal.
 
-a.
+###### Art. 17[^39] Procedura da repartiziun
 
-n’èn betg uffizials;
+Ils 200 sezs dal Cussegl naziunal vegnan repartids sin ils chantuns tenor la suandanta procedura:[^40]
 
-b.
+- a.
+  *Repartiziun anticipada:*
+  - 1. Il dumber da las abitantas e dals abitants da la Svizra vegn dividì cun 200. La proxima cifra entira pli auta ch’il resultat è l’emprima cifra da repartiziun. Mintga chantun che ha in dumber d’abitantas e d’abitants pli pitschen che questa cifra survegn in sez; quest chantun na vegn betg pli considerà per l’ulteriura repartiziun.
+  - 2. Il dumber da las abitantas e dals abitants dals chantuns restants vegn dividì cun il dumber dals sezs betg anc repartids. La proxima cifra entira pli auta ch’il resultat è la segunda cifra da repartiziun. Mintga chantun che ha in dumber d’abitantas e d’abitants pli pitschen che questa cifra survegn in sez; quest chantun na vegn betg pli considerà per l’ulteriura repartiziun.
+  - 3. Questa procedura vegn repetida fin ch’ils chantuns restants cuntanschan l’ultima cifra da repartiziun.
+- b. *Repartiziun principala:*Mintga chantun restant survegn tants sezs sco quai che l’ultima cifra da repartiziun è cuntegnida en ses dumber d’abitantas e d’abitants.
+- c. *Repartiziun restanta:*Ils sezs restants vegnan repartids sin ils chantuns cun las cifras restantas las pli grondas. Sche plirs chantuns cuntanschan la medema cifra restanta, vegnan els eliminads tenor la successiun dals rests ils pli pitschens che resultan suenter la divisiun da lur dumber d’abitantas e d’abitants tras l’emprima cifra da repartiziun. Sche er quests rests èn eguals, decida la sort.
 
-èn emplenids auter che a maun;
+###### Art. 18[^41]
 
-c.
+###### Art. 19 Termin da las elecziuns
 
-na mussan betg cleramain la voluntad da la votanta u dal votant;
+<sup>1</sup> Las elecziuns per la renovaziun totala ordinaria dal Cussegl naziunal han lieu la penultima dumengia d’october. La regenza chantunala fixescha il proxim termin pussaivel per las elecziuns substitutivas e cumplementaras.
 
-d.
+<sup>2</sup> Il Cussegl federal fixescha il termin per la renovaziun totala extraordinaria en il senn da l’artitgel 193 alinea 3 da la Constituziun federala.[^42]
 
-cuntegnan remartgas ingiuriusas u èn marcads cun segns evidents;
+###### Art. 20 Decisiun tras la sort
 
-e.
+Sch’i sto vegnir tratg la sort, vegn quai fatg sin plaun chantunal tras ordinaziun da la regenza chantunala, sin plaun federal tras ordinaziun dal Cussegl federal.
 
-…26
+###### Art. 20a[^43]
 
-2 Resalvads restan ils motivs da nunvalaivladad e da nullitad che resultan da la pro-
+## 2. chapitel Elecziun da proporz
 
-cedura chantunala (cuverta da votar, bul da controlla e.u.v.).
+### 1. part Propostas electoralas
 
-21
+###### Art. 21[^44] Termin final per inoltrar las glistas da candidatas e da candidats
 
-22
+<sup>1</sup> Il dretg chantunal fixescha in glindesdi da l’avust da l’onn electoral sco termin final per inoltrar las glistas da candidatas e da candidats sco er l’autoritad, a la quala ston vegnir inoltradas las propostas electoralas.[^45]
 
-23
-24
-25
-26
+<sup>2</sup> Las propostas electoralas ston arrivar tar l’autoritad chantunala il pli tard il di dal termin final per inoltrar las glistas da candidatas e da candidats.
 
-Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la
-legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schaner 2008
-(CULF 2007 4635 4637; Fegl uffizial federal 2006 5261)
-Expressiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala
-dal dretg federal, cun effect dapi il 1. d’avust 2008 (CULF 2008 3437 3452; Fegl uffizial
-federal 2007 6121). Questa midada è resguardada en l’entir relasch
-Integrà la terza frasa tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il
-1. da schaner 2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Abolì tras la cifra II da la LF dals 22 da mars 1991 (CULF 1991 2388; Fegl uffizial
-federal 1990 III 445)
+<sup>3</sup> Ils chantuns annunzian immediatamain mintga proposta electorala a la Chanzlia federala.
 
-5
+###### Art. 22 Dumber e designaziun da las candidatas e dals candidats
 
-161.1
+<sup>1</sup> Ina proposta electorala dastga cuntegnair maximalmain tants nums da persunas elegiblas sco quai ch’i ston vegnir elegidas commembras e commembers dal Cussegl naziunal en il circul electoral, e nagin num dapli che duas giadas. Sch’ina proposta electorala cuntegna dapli nums, vegnan stritgads ils ultims.
 
-Dretgs politics
+<sup>2</sup>
 
-3 Il
+Las propostas electoralas ston inditgar per mintga candidata u candidat:
 
-dretg d’in chantun che realisescha emprovas27 cun la votaziun electronica
-definescha las premissas per la votaziun valaivla ed ils motivs da nunvalaivladad.28
-Art. 13
+- a. il num ed il prenum uffizial;
+- b. il num, sut il qual la persuna è enconuschenta sin plaun politic u en il mintgadi;
+- c. la schlattaina;
+- d. la data da naschientscha;
+- e. l’adressa da domicil inclusiv il numer postal;
+- f. ils lieus d’origin inclusiv ils chantuns, als quals els appartegnan; e
+- g. la professiun.[^46]
 
-Constataziun dal resultat da la votaziun29
+<sup>3</sup> Mintga candidata e mintga candidat sto confermar en scrit ch’ella u ch’el acceptia la proposta electorala. Sche la conferma manca, vegn stritgà ses num.[^47]
 
-1 Per eruir il resultat da la votaziun na vegnan betg considerads ils cedels da votar
+###### Art. 23 Denominaziun da la proposta electorala
 
-vids e nunvalaivels.
-2 Sch’i dat en in chantun precis uschè bleras vuschs "gea" sco "na", vegn sia vusch
+Mintga proposta electorala sto avair ina denominaziun ch’è adattada per la differenziar dad autras propostas electoralas. Las gruppaziuns ch’inoltreschan propostas electoralas cun elements identics en la denominaziun principala e che las vulan colliar ina cun l’autra, designeschan ina da las propostas electoralas sco glista da tschep.[^48]
 
-da chantun quintada tar ils chantuns che refusan il project da votaziun.30
-Art. 14
+###### Art. 24 Dumber minimal da suttascripziuns[^49]
 
-Protocol da votaziun
+<sup>1</sup>
 
-1 En mintga biro da votaziun vegn fatg in protocol davart il resultat da la votaziun
+Mintga proposta electorala sto esser suttascritta a maun d’in dumber minimal da persunas cun dretg da votar che han lur domicil politic en il circul electoral. Il dumber minimal importa:
 
-che inditgescha il dumber total da las persunas cun dretg da votar, sco er il dumber
-dals Svizzers a l’exteriur cun dretg da votar, il dumber dals votants, dals cedels da
-votar vids, nunvalaivels e valaivels sco er da las vuschs "gea" e "na".31
-2 Il protocol vegn tramess vinavant a la regenza chantunala. Quella cumpilescha ils
+- a. 100 en chantuns cun 2 fin 10 sezs;
+- b. 200 en chantuns cun 11 fin 20 sezs;
+- c. 400 en chantuns cun passa 20 sezs.[^50]
 
-resultats provisorics da tut il chantun, als communitgescha a la Chanzlia federala ed
-als publitgescha en il Fegl uffizial chantunal entaifer 13 dis suenter il di da la
-votaziun. En cas da basegn edescha ella in supplement spezial dal Fegl uffizial
-chantunal.32
-3 Ils chantuns transmettan ils protocols – sin dumonda er ils cedels da votar – a la
+<sup>2</sup> Ina persuna cun dretg da votar na dastga betg suttascriver dapli ch’ina proposta electorala. Ella na po betg retrair sia suttascripziun suenter l’inoltraziun da la proposta electorala.
 
-Chanzlia federala entaifer 10 dis suenter ch’il termin da recurs è scadì (art. 79 al. 3).
-Suenter la verificaziun dal resultat da la votaziun vegnan destruids ils cedels da
-votar.
-Art. 15
+<sup>3</sup> Ils dumbers minimals tenor l’alinea 1 na valan betg per ina partida ch’era registrada la fin da l’onn che preceda las elecziuns confurm a l’urden tar la Chanzlia federala (art. 76*a*), premess ch’ella represchentia durant la perioda d’uffizi scadenta il medem circul electoral en il Cussegl naziunal u haja survegnì tar l’ultima elecziun per la renovaziun totala en il medem chantun almain 3 pertschient da las vuschs.[^51]
 
-Verificaziun e publicaziun dal resultat da la votaziun
+<sup>4</sup> La partida tenor l’alinea 3 sto inoltrar mo las suttascripziuns legalmain valaivlas da tut las candidatas e da tut ils candidats sco er da las persunas che presidieschan la partida e da quellas che mainan las fatschentas.[^52]
 
-1 Il Cussegl federal eruescha il resultat da la votaziun en moda lianta (verificaziun),
+###### Art. 25 Represchentanta u represchentant da la proposta electorala
 
-uschespert ch’igl è segir ch’i n’èn entrads nagins recurs da votaziun tar il Tribunal
-federal ubain uschespert ch’igl è vegnì decidì davart quels.33
-2 Il conclus da verificaziun vegn publitgà en il Fegl uffizial federal.
+<sup>1</sup> Las persunas che suttascrivan ina proposta electorala ston designar ina represchentanta u in represchentant ed ina suppleanta u in suppleant. Sch’ellas desistan da far quai, valan las persunas che stattan a l’emprima ed a la segunda plazza sin la glista da suttascripziuns sco represchentantas respectivamain sco suppleantas.
 
-27
+<sup>2</sup> La persuna represchentanta, ed en cas d’impediment sia suppleanta, èn autorisadas ed obligadas da far las decleraziuns legalmain valaivlas per eliminar differenzas, e quai en num da las persunas che han suttascrit la proposta electorala.
 
-28
-29
-30
-31
-32
-33
+###### Art. 26 Prender invista da las propostas electoralas
 
-6
+Las votantas ed ils votants d’in circul electoral pon prender invista dals nums da las persunas che han suttascrit ina proposta electorala tar l’autoritad cumpetenta.
 
-Expressiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala
-dal dretg federal, cun effect dapi il 1. d’avust 2008 (CULF 2008 3437 3452; Fegl uffizial
-federal 2007 6121). Questa midada è resguardada en l’entir relasch
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra 2 da l’agiunta tar la Lescha dals 17 da zercladur 2005 davart il
-Tribunal federal, en vigur dapi il 1. da schaner 2007 (CS 173.110)
+###### Art. 27[^53] Candidaturas multiplas
 
-161.1
+<sup>1</sup> Sch’il num d’ina candidata u d’in candidat vegn scrit sin pliras propostas electoralas d’in circul electoral, al stritga il chantun immediatamain da tut las propostas electoralas.
 
-Lescha federala
+<sup>2</sup> La Chanzlia federala stritga immediatamain ils nums da las candidatas e dals candidats da la proposta electorala ch’èn gia inditgads sin ina glista u sin ina proposta electorala d’in auter chantun.
 
-3 Midadas da la Constituziun federala entran en vigur cun l’approvaziun dal pievel e
+<sup>3</sup> La Chanzlia federala communitgescha immediatamain las stritgadas als chantuns pertutgads.
 
-dals chantuns, nun ch’il project fixeschia insatge auter.
-4 Sch’ina midada da dretg na cumporta nagin retard e sch’il resultat da la votaziun è
+###### Art. 28[^54]
 
-evident, po il Cussegl federal u l’Assamblea federala metter en vigur
-provisoricamain projects da lescha u conclus federals davart l’approvaziun da
-contracts internaziunals ubain laschar en vigur u abolir provisoricamain leschas
-ch’èn vegnidas decleradas sco urgentas anc avant che publitgar il conclus da
-verificaziun.34
+###### Art. 29 Eliminaziun da mancanzas; propostas da substituziun
 
-3. titel: Elecziun dal Cussegl naziunal
-1. chapitel: En general
-Art. 1635
+<sup>1</sup> Il chantun controlla las propostas electoralas e fixescha in termin, entaifer il qual la represchentanta u il represchentant da las persunas che han suttascrit po eliminar las mancanzas da la proposta electorala, midar denominaziuns che pon chaschunar confusiuns ed inoltrar propostas da substituziun per nums da candidatas e da candidats ch’èn vegnids stritgads uffizialmain.[^55]
 
-Repartiziun dals sezs sin ils chantuns
+<sup>2</sup> Las candidatas ed ils candidats che vegnan proponids sco suppleantas e suppleants ston confermar en scrit ch’ellas e ch’els acceptian la proposta electorala. Sche questa conferma manca, sch’il num respectiv è gia scrit sin in’autra proposta electorala u sche la candidata u il candidat n’è betg elegibel, vegn la proposta da substituziun stritgada.[^56] Sche la represchentanta u sch’il represchentant na pretenda nagut auter, vegnan las propostas da substituziun messas en successiun a la fin da la proposta electorala.
 
-1 Per reparter ils sezs dal Cussegl naziunal sin ils chantuns è decisiv il dumber da las
+<sup>3</sup> Sch’ina mancanza na vegn betg eliminada entaifer il termin fixà, è la proposta electorala nunvalaivla. Sche la mancanza concerna mo ina candidata u in candidat, vegn stritgà sulettamain ses num.
 
-abitantas e dals abitants che resulta dals registers, che vegnan stabilids a basa da las
-enquistas fatgas en il rom da la dumbraziun dal pievel tenor la Lescha federala dals
-22 da zercladur 200736 davart la dumbraziun federala dal pievel e realisadas durant
-l’onn chalendar che suonda las ultimas elecziuns per la renovaziun totala dal Cussegl
-naziunal.
-2 Sa basond sin la constataziun lianta dal dumber da las abitantas e dals abitants tenor
+<sup>4</sup> A partir dal segund glindesdi suenter il termin final per inoltrar las propostas electoralas na pon quellas betg pli vegnir modifitgadas. Resalvada resta l’annullaziun uffiziala da candidaturas multiplas scuvertas posteriuramain (art. 32*a*). Il dretg chantunal po scursanir il termin da rectificaziun ad in’emna.[^57]
 
-l’artitgel 13 da la Lescha federala dals 22 da zercladur 2007 davart la dumbraziun
-federala dal pievel, fixescha il Cussegl federal en moda lianta, quants sezs che vegnan repartids sin ils singuls chantuns per la proxima elecziun per la renovaziun totala dal Cussegl naziunal.
-Art. 1737
+###### Art. 30 Glistas
 
-Procedura da repartiziun
+<sup>1</sup> Las propostas electoralas rectifitgadas sa numnan glistas.
 
-Ils 200 sezs dal Cussegl naziunal vegnan repartids sin ils chantuns tenor la suandanta
-procedura:38
-a.
+<sup>2</sup> A las glistas vegnan attribuids numers d’ordinaziun.
 
-34
-35
-36
-37
-38
+###### Art. 31[^58] Colliaziun da glistas
 
-Repartiziun anticipada:
-1. Il dumber da las abitantas e dals abitants da la Svizra vegn dividì cun
-200. La proxima cifra entira pli auta ch’il resultat è l’emprima cifra da
-repartiziun. Mintga chantun che ha in dumber d’abitantas e d’abitants
-pli pitschen che questa cifra survegn in sez; quest chantun na vegn betg
-pli considerà per l’ulteriura repartiziun.
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor l’art. 17 cifra 1 da la LF dals 22 da zercladur 2007 davart la dumbraziun dal
-pievel, en vigur dapi il 1. da schaner 2008 (CS 431.112)
-CS 431.112
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
+<sup>1</sup> Duas u dapli glistas pon furmar ina colliaziun da glistas fin il pli tard a la fin dal termin da rectificaziun (art. 29 al. 4), sche las persunas cun dretg da votar ubain lur represchentantas e lur represchentants han suttascrit ina decleraziun concordanta. Entaifer la colliaziun da glistas èn admessas sulettamain sutcolliaziuns da glistas.
 
-7
+<sup>1bis</sup> Sutcolliaziuns èn valaivlas mo tranter glistas cun la medema denominaziun che sa differenzieschan sulettamain tras in supplement che caracterisescha la schlattaina, l’appartegnientscha da la gruppaziun, la regiun u la vegliadetgna da las candidatas e dals candidats.
 
-161.1
+<sup>2</sup> Colliaziuns e sutcolliaziuns da glistas ston vegnir menziunadas sin ils cedels electorals prestampads.
 
-Dretgs politics
+<sup>3</sup> Decleraziuns davart colliaziuns e davart sutcolliaziuns da glistas na pon betg vegnir revocadas.
 
-2.
+###### Art. 32[^59] Publicaziun da las glistas
 
-3.
+<sup>1</sup> Il chantun publitgescha las glistas cun lur denominaziuns e cun lur numers d’ordinaziun sco er cun il renviament a colliaziuns ed a sutcolliaziuns da glistas uschè baud sco pussaivel en il Fegl uffizial chantunal.
 
-Il dumber da las abitantas e dals abitants dals chantuns restants vegn dividì cun il dumber dals sezs betg anc repartids. La proxima cifra entira
-pli auta ch’il resultat è la segunda cifra da repartiziun. Mintga chantun
-che ha in dumber d’abitantas e d’abitants pli pitschen che questa cifra
-survegn in sez; quest chantun na vegn betg pli considerà per l’ulteriura
-repartiziun.
-Questa procedura vegn repetida fin ch’ils chantuns restants cuntanschan
-l’ultima cifra da repartiziun.
+<sup>2</sup> La Chanzlia federala publitgescha las glistas en furma electronica, inditgond il num ed il prenum uffizial, l’onn da naschientscha, ils lieus d’origin ed il domicil da las candidatas e dals candidats.[^60]
 
-b.
+###### Art. 32a[^61] Annullaziun da candidaturas
 
-Repartiziun principala: Mintga chantun restant survegn tants sezs sco quai
-che l’ultima cifra da repartiziun è cuntegnida en ses dumber d’abitantas e
-d’abitants.
+<sup>1</sup>
 
-c.
+Sch’ina candidatura multipla vegn scuverta suenter la rectificaziun da las propostas electoralas, vegn la candidatura respectiva annullada sin tut las glistas pertutgadas:
 
-Repartiziun restanta: Ils sezs restants vegnan repartids sin ils chantuns cun
-las cifras restantas las pli grondas. Sche plirs chantuns cuntanschan la
-medema cifra restanta, vegnan els eliminads tenor la successiun dals rests ils
-pli pitschens che resultan suenter la divisiun da lur dumber d’abitantas e
-d’abitants tras l’emprima cifra da repartiziun. Sche er quests rests èn eguals,
-decida la sort.
+- a. dal chantun, sche la medema candidata u il medem candidat figurescha sin dapli ch’ina glista da quest chantun;
+- b. da la Chanzlia federala, sche la medema candidata u il medem candidat figurescha sin las glistas da plirs chantuns.
 
-Art. 1839
-Art. 19
+<sup>2</sup> Ils chantuns pertutgads e la Chanzlia federala communitgeschan immediatamain in a l’auter las candidaturas ch’èn vegnidas annulladas.
 
-Termin da las elecziuns
+<sup>3</sup> Sche pussaivel vegnan ils nums da persunas, da las qualas la candidatura è vegnida annullada, stritgads da las glistas, avant che quellas vegnan publitgadas.
 
-1 Las elecziuns per la renovaziun totala ordinaria dal Cussegl naziunal han lieu la
+<sup>4</sup> L’annullaziun d’ina candidatura che figurescha sin glistas gia communitgadas vegn publitgada immediatamain sin via electronica sco er en ils fegls uffizials da tut ils chantuns pertutgads ed en il Fegl uffizial federal, inditgond il motiv da l’annullaziun.
 
-penultima dumengia d’october. La regenza chantunala fixescha il proxim termin
-pussaivel per las elecziuns substitutivas e cumplementaras.
-2 Il Cussegl federal fixescha il termin per la renovaziun totala extraordinaria en il
+###### Art. 33 Elavuraziun e consegna dals cedels electorals
 
-senn da l’artitgel 193 alinea 3 da la Constituziun federala.40
-Art. 20
+<sup>1</sup> Ils chantuns emettan per mintga glista ils cedels electorals che cuntegnan la denominaziun da la glista, eventualmain la colliaziun da glistas, il numer d’ordinaziun e las indicaziuns davart las candidatas e davart ils candidats (almain num, prenum e domicil) sco er cedels electorals betg prestampads.
 
-Decisiun tras la sort
+<sup>1bis</sup> Sch’in chantun fa formulars da registraziun empè da cedels electorals, survegnan las persunas cun dretg da votar supplementarmain in document che cuntegna las indicaziuns da tut las candidatas e da tut ils candidats, las denominaziuns da las glistas sco er las colliaziuns e las sutcolliaziuns da glistas.[^62]
 
-Sch’i sto vegnir tratg la sort, vegn quai fatg sin plaun chantunal tras ordinaziun da la
-regenza chantunala, sin plaun federal tras ordinaziun dal Cussegl federal.
-Art. 20a41
+<sup>2</sup> Ils chantuns tramettan a las persunas cun dretg da votar il pli tard 3 ed il pli baud 4 emnas avant il di d’elecziun in set cumplet da tut ils cedels electorals.[^63]
 
-39
-40
-41
+<sup>3</sup> Las persunas che han suttascrit ina proposta electorala pon retrair tar las chanzlias chantunalas ulteriurs cedels electorals prestampads per il pretsch custant.
 
-8
+### 2. part Elecziun ed eruida dals resultats
 
-Abolì tras la cifra II 1 da l’agiunta tar la LF dals 13 da december 2002 davart l’Assamblea
-federala, cun effect a partir da l’emprim di da la sessiun d’enviern 2007 (CS 171.10)
-Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il 1. da mars 2000
-(CULF 2000 411 413; Fegl uffizial federal 1999 7922)
-Integrà tenor la cifra I da la LF dals 18 da mars 1994 (CULF 1994 2414; Fegl uffizial
-federal 1993 III 445). Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la
-rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008
-(CULF 2008 3437 3452; Fegl uffizial federal 2007 6121)
+###### Art. 34[^64] Mussavia electoral
 
-161.1
+La Chanzlia federala edescha avant mintga elecziun per la renovaziun totala in curt mussavia electoral che vegn tramess – ensemen cun ils cedels electorals (art. 33 al. 2) – a las persunas cun dretg da votar dals chantuns cun elecziuns da proporz.
 
-Lescha federala
+###### Art. 35 Emplenir il cedel electoral
 
-2. chapitel: Elecziun da proporz
-1. part: Propostas electoralas
-Art. 2142
+<sup>1</sup> Tgi che dovra il cedel electoral vid, po scriver sin la glista ils nums da las candidatas e dals candidats elegibels sco er la denominaziun da la glista u il numer d’ordinaziun d’ina glista.
 
-Termin final per inoltrar las glistas da candidatas e da candidats
+<sup>2</sup> Tgi che dovra in cedel electoral prestampà, po stritgar nums da candidatas e da candidats prestampads. Ins po er inscriver nums da candidatas e da candidats d’autras glistas (panaschar). Ultra da quai pon ins stritgar il numer d’ordinaziun e la denominaziun da la glista prestampada u remplazzar quels tras in auter numer u tras in’autra denominaziun.
 
-1 Il dretg chantunal fixescha in glindesdi tranter il 1. d’avust ed ils 30 da settember
+<sup>3</sup> Ins po scriver il num d’ina candidata u d’in candidat duas giadas sin il medem cedel electoral (cumular).
 
-da l’onn electoral sco termin final per inoltrar las glistas da candidatas e da candidats
-sco er l’autoritad, a la quala ston vegnir inoltradas las propostas electoralas.
-2 Las propostas electoralas ston arrivar tar l’autoritad chantunala il pli tard il di dal
+###### Art. 36[^65] Vuschs per defunctas e defuncts
 
-termin final per inoltrar las glistas da candidatas e da candidats.
-3 Ils chantuns annunzian immediatamain mintga proposta electorala a la Chanzlia
+Vuschs per candidatas e per candidats ch’èn morts dapi la rectificaziun da las propostas electoralas (art. 29 al. 4) valan sco vuschs da candidat.
 
-federala.
-Art. 22
+###### Art. 37 Vuschs supplementaras
 
-Dumber e designaziun da las candidatas e dals candidats
+<sup>1</sup> Sch’in cedel electoral cuntegna main vuschs da candidat valaivlas che persunas ch’èn d’eleger en il circul electoral per il Cussegl naziunal, valan las lingias vidas sco vuschs supplementaras per la glista ch’è inditgada cun la denominaziun u cun il numer d’ordinaziun sin il cedel electoral. Sche la denominaziun u il numer d’ordinaziun manca ubain sch’il cedel electoral cuntegna dapli ch’ina denominaziun da glista u dapli ch’in numer d’ordinaziun, na valan las lingias vidas betg (vuschs vidas).
 
-1 Ina proposta electorala dastga cuntegnair maximalmain tants nums da persunas
+<sup>2</sup> Sch’igl èn vegnidas inoltradas en in chantun pliras glistas regiunalas cun la medema denominaziun, vegnan las vuschs supplementaras sin in cedel electoral, che na cuntegna betg il num da la regiun, attribuidas a la glista da la regiun, nua ch’il cedel electoral è vegnì consegnà.[^66]
 
-elegiblas sco quai ch’i ston vegnir elegidas commembras e commembers dal Cussegl
-naziunal en il circul electoral, e nagin num dapli che duas giadas. Sch’ina proposta
-electorala cuntegna dapli nums, vegnan stritgads ils ultims.
-2 Las propostas electoralas ston inditgar: num e prenum, schlattaina, data da na-
+<sup>2bis</sup> En las ulteriuras pussaivladads d’applitgar l’artitgel 31 alinea 1<sup>bis</sup> vegnan las vuschs supplementaras attribuidas a quella glista che vegn designada sin il cedel electoral.[^67] Las vuschs supplementaras che figureschan sin cedels electorals designads en moda insuffizienta vegnan attribuidas a quella glista che la gruppaziun ha designà sco glista da tschep.[^68]
 
-schientscha, professiun, adressa e lieu d’origin da las candidatas e dals candidats.43
-3 Mintga candidata e mintga candidat sto confermar en scrit ch’ella u ch’el acceptia
+<sup>3</sup> Ils nums che na figureschan betg sin ina glista dal circul electoral, vegnan stritgads. …[^69]
 
-la proposta electorala. Sche la conferma manca, vegn stritgà ses num.44
-Art. 23
+<sup>4</sup> En cas d’ina cuntradicziun tranter la denominaziun da la glista ed il numer d’ordinaziun vala la denominaziun da la glista.
 
-Denominaziun da la proposta electorala
+###### Art. 38 Cedels electorals nunvalaivels e vuschs da candidat nunvalaivlas
 
-Mintga proposta electorala sto avair ina denominaziun ch’è adattada per la differenziar dad autras propostas electoralas. Las gruppaziuns ch’inoltreschan propostas
-electoralas cun elements identics en la denominaziun principala e che las vulan
-colliar ina cun l’autra, designeschan ina da las propostas electoralas sco glista da
-tschep.45
-Art. 24
+<sup>1</sup>
 
-Dumber minimal da suttascripziuns46
+Cedels electorals èn nunvalaivels, sch’els:
 
-1 Mintga proposta electorala sto esser suttascritta a maun d’in dumber minimal da
+- a. na cuntegnan nagin num d’ina candidata u d’in candidat dal circul electoral;
+- b. n’èn betg uffizials;
+- c. èn vegnids emplenids u midads auter che a maun;
+- d. cuntegnan remartgas ingiuriusas u èn marcads cun segns evidents;
+- e.[^70] …
 
-persunas cun dretg da votar che han lur domicil politic en il circul electoral. Il dumber minimal importa:
-42
-43
-44
-45
-46
+<sup>2</sup>
 
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà la segunda frasa tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il
-1. da schaner 2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
+Dal cedel electoral vegnan stritgadas:
 
-9
+- a. repetiziuns da memia, sch’il num d’ina candidata u d’in candidat figurescha dapli che duas giadas sin in cedel electoral;
+- b. tuts ils nums da persunas, da las qualas la candidatura è vegnida annullada pervia d’ina candidatura multipla suenter la rectificaziun da las propostas electoralas.[^71]
 
-161.1
+<sup>3</sup> Sch’in cedel electoral cuntegna dapli nums che quai ch’i èn avant maun sezs, vegnan stritgads ils ultims nums prestampads che n’èn betg cumulads a maun, e suenter ils ultims nums agiuntads a maun.[^72]
 
-Dretgs politics
+<sup>4</sup> Resalvads restan ils motivs da nunvalaivladad e da nullitad che resultan da la procedura chantunala (cuverta da votar, bul da controlla e.u.v.).[^73]
 
-a.
+<sup>5</sup> Il dretg d’in chantun che realisescha emprovas cun la votaziun electronica definescha las premissas per la votaziun valaivla ed ils motivs da nunvalaivladad.[^74]
 
-100 en chantuns cun 2 fin 10 sezs;
+###### Art. 39 Cumpilaziun dals resultats
 
-b.
+Suenter che l’elecziun è ida a fin erueschan ils chantuns sin basa dals protocols dals biros electorals:
 
-200 en chantuns cun 11 fin 20 sezs;
+- a. il dumber da las persunas cun dretg da votar ed il dumber da las persunas che han votà;
+- b. il dumber dals cedels electorals valaivels, nunvalaivels e vids;
+- c. il dumber da vuschs che las singulas candidatas e ch’ils singuls candidats da mintga glista han survegnì (vuschs da candidat);
+- d.[^75] il dumber da las vuschs supplementaras da mintga glista (art. 37);
+- e.[^76] la summa da las vuschs da candidat e da las vuschs supplementaras da las singulas glistas (vuschs da partida);
+- f. per las colliaziuns da glistas: il dumber total da las vuschs che la gruppa da glistas ha survegnì;
+- g. il dumber da las vuschs vidas.
 
-c.
+###### Art. 40 Emprima repartiziun dals mandats sin las glistas[^77]
 
-400 en chantuns cun passa 20 sezs.47
+<sup>1</sup> Il dumber da las vuschs da partida valaivlas da tut las glistas vegn dividì cun il dumber da mandats che duain vegnir attribuids plus 1. La proxima cifra entira pli auta è la cifra da repartiziun.[^78]
 
-2 Ina persuna cun dretg da votar na dastga betg suttascriver dapli ch’ina proposta
+<sup>2</sup> A mintga glista vegnan attribuids tants mandats sco quai che la cifra da repartiziun è cuntegnida en ses dumber da vuschs.
 
-electorala. Ella na po betg retrair sia suttascripziun suenter l’inoltraziun da la proposta electorala.
-3 Ils dumbers minimals tenor l’alinea 1 na valan betg per ina partida che:
+<sup>3</sup> …[^79]
 
-a.
+###### Art. 41[^80] Ulteriuras repartiziuns
 
-era registrada la fin da l’onn che preceda las elecziuns confurm a l’urden tar
-la Chanzlia federala (art. 76a);
+<sup>1</sup>
 
-b.
+Sch’i n’èn anc betg repartids tut ils mandats, vegnan ils mandats restants attribuids separadamain in suenter l’auter tenor las suandantas reglas:
 
-inoltrescha en il chantun ina suletta proposta electorala;
+- a. il dumber da vuschs da mintga glista vegn dividì cun il dumber dals mandats ch’èn gia vegnids attribuids ad ella plus 1;
+- b. il proxim mandat vegn attribuì a quella glista che posseda il quozient il pli grond;
+- c. sche pliras glistas han – sin basa dal medem quozient – il medem dretg sin il proxim mandat, survegn quella glista il mandat che posseda il rest il pli grond suenter la divisiun tenor l’artitgel 40 alinea 2;
+- d. sch’igl è anc adina uschia, che pliras glistas han il medem dretg sin il proxim mandat, vegn quel attribuì a la glista che dispona dal dumber da vuschs da partida il pli grond;
+- e. han anc adina pliras glistas il medem dretg sin il proxim mandat, vegn quel attribuì a la glista, tar la quala la candidata u il candidat che vegn en dumonda per l’elecziun ha survegnì las pli bleras vuschs;
+- f. sche pliras talas candidatas u plirs tals candidats han survegnì il medem dumber da vuschs, vegn tratga la sort.
 
-c.
+<sup>2</sup> Questa procedura vegn repetida fin che tut ils mandats èn repartids.
 
-represchenta durant la perioda d’uffizi scadenta il medem circul electoral en
-il Cussegl naziunal u che ha survegnì tar l’ultima elecziun per la renovaziun
-totala en il medem chantun almain 3 pertschient da las vuschs.48
+###### Art. 42 Repartiziun dals mandats sin las colliaziuns da glistas
 
-4 La partida tenor l’alinea 3 sto inoltrar mo las suttascripziuns legalmain valaivlas da
-tut las candidatas e da tut ils candidats sco er da las persunas che presidieschan la
-partida e da quellas che mainan las fatschentas.49
+<sup>1</sup> Mintga gruppa da glistas che furma ina colliaziun da glistas vegn tractada al cumenzament da la repartiziun dals mandats sco in’unica glista.
 
-Art. 25
+<sup>2</sup> Ils mandats vegnan repartids sin las singulas glistas da la gruppa tenor ils artitgels 40 e 41. L’artitgel 37 alineas 2 e 2<sup>bis</sup> resta resalvà.[^81]
 
-Represchentanta u represchentant da la proposta electorala
+###### Art. 43 Eruida da las persunas elegidas e dals suppleants
 
-1 Las
+<sup>1</sup> Ils mandats attribuids a las glistas vegnan repartids sin las candidatas ed ils candidats che han survegnì las pli bleras vuschs.
 
-persunas che suttascrivan ina proposta electorala ston designar ina
-represchentanta u in represchentant ed ina suppleanta u in suppleant. Sch’ellas
-desistan da far quai, valan las persunas che stattan a l’emprima ed a la segunda
-plazza sin la glista da suttascripziuns sco represchentantas respectivamain sco
-suppleantas.
+<sup>2</sup> Las candidatas ed ils candidats che n’èn betg elegids daventan suppleantas e suppleants tenor las vuschs ch’ellas e ch’els han survegnì.
 
-2 La persuna represchentanta, ed en cas d’impediment sia suppleanta, èn autorisadas
+<sup>3</sup> En cas d’egualitad da las vuschs vegn tratga la sort per la successiun.
 
-ed obligadas da far las decleraziuns legalmain valaivlas per eliminar differenzas, e
-quai en num da las persunas che han suttascrit la proposta electorala.
-Art. 26
+###### Art. 44 Mandats da memia
 
-Prender invista da las propostas electoralas
+Sch’i vegnan attribuids ad ina glista dapli mandats che quai ch’igl èn avant maun candidatas e candidats sin la glista, ha lieu in’elecziun cumplementara tenor l’artitgel 56 per ils mandats da memia.
 
-Las votantas ed ils votants d’in circul electoral pon prender invista dals nums da las
-persunas che han suttascrit ina proposta electorala tar l’autoritad cumpetenta.
+###### Art. 45[^82] Elecziun taciturna
 
-47
-48
-49
+<sup>1</sup> Sche tut las glistas na cuntegnan betg dapli candidatas e candidats che quai ch’igl èn avant maun mandats, declera la regenza chantunala tut las candidatas e tut ils candidats sco elegids.
 
-10
+<sup>2</sup> Sche tut las glistas cuntegnan ensemen main candidatas e candidats che quai ch’igl èn avant maun mandats, han lieu elecziuns cumplementaras tenor l’artitgel 56 alinea 3 per ils mandats restants.
 
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
+###### Art. 46 Elecziun senza glistas
 
-161.1
+<sup>1</sup> Sch’i n’èn avant maun naginas glistas, po vegnir vuschà per mintga persuna elegibla. Elegidas èn las persunas cun ils dumbers da vuschs ils pli gronds.
 
-Lescha federala
+<sup>2</sup> Sch’in cedel electoral cuntegna dapli nums che quai ch’igl èn avant maun mandats, vegnan stritgads ils ultims nums.[^83]
 
-Art. 2750
+<sup>3</sup> Ultra da quai valan las disposiziuns ch’èn decisivas per circuls electorals cun in mandat confurm al senn.
 
-Candidaturas multiplas
+## 3. chapitel Elecziun da maiorz
 
-1 Sch’il
+###### Art. 47 Procedura
 
-num d’ina candidata u d’in candidat vegn scrit sin pliras propostas
-electoralas d’in circul electoral, al stritga il chantun immediatamain da tut las
-propostas electoralas.
+<sup>1</sup> En circuls electorals, nua ch’i sto vegnir elegì mo ina persuna en il Cussegl naziunal, po vegnir vuschà per mintga persuna elegibla. Elegida è quella persuna che survegn las pli bleras vuschs. En cas d’egualitad da las vuschs decida la sort.
 
-2 La Chanzlia federala stritga immediatamain ils nums da las candidatas e dals can-
+<sup>1bis</sup>
 
-didats da la proposta electorala ch’èn gia inditgads sin ina glista u sin ina proposta
-electorala d’in auter chantun.
-3 La Chanzlia federala communitgescha immediatamain las stritgadas als chantuns
+Il chantun po publitgar sin via electronica ed en il fegl uffizial chantunal tut las candidaturas ch’èn vegnidas annunziadas a l’autoritad electorala chantunala fin il 48avel di avant il di d’elecziun. En la publicaziun vegni inditgà almain:
 
-pertutgads.
-Art. 2851
-Art. 29
+- a. il num ed il prenum uffizial;
+- b. il num, sut il qual la persuna è enconuschenta sin plaun politic u en il mintgadi;
+- c. la schlattaina;
+- d. l’adressa da domicil inclusiv il numer postal;
+- e. ils lieus d’origin inclusiv ils chantuns, als quals els appartegnan;
+- f. l’appartegnientscha ad ina partida respectivamain ad ina gruppaziun politica; e
+- g. la professiun.[^84]
 
-Eliminaziun da mancanzas; propostas da substituziun
+<sup>2</sup> Il dretg chantunal po prevair in’elecziun taciturna, sch’igl è entrada mo ina suletta candidatura valaivla tar l’autoritad chantunala cumpetenta fin il 48avel di (7avel glindesdi) avant l’elecziun a las 12.00.[^85]
 
-1 Il chantun controlla las propostas electoralas e fixescha in termin, entaifer il qual la
+###### Art. 48[^86] Cedels electorals
 
-represchentanta u il represchentant da las persunas che han suttascrit po eliminar las
-mancanzas da la proposta electorala, midar denominaziuns che pon chaschunar
-confusiuns ed inoltrar propostas da substituziun per nums da candidatas e da
-candidats ch’èn vegnids stritgads uffizialmain.52
-2 Las candidatas ed ils candidats che vegnan proponids sco suppleantas e suppleants
+Ils chantuns tramettan a las persunas cun dretg da votar il pli tard 3 ed il pli baud 4 emnas avant il di d’elecziun in cedel electoral.
 
-ston confermar en scrit ch’ellas e ch’els acceptian la proposta electorala. Sche questa
-conferma manca, sch’il num respectiv è gia scrit sin in’autra proposta electorala u
-sche la candidata u il candidat n’è betg elegibel, vegn la proposta da substituziun
-stritgada.53 Sche la represchentanta u sch’il represchentant na pretenda nagut auter,
-vegnan las propostas da substituziun messas en successiun a la fin da la proposta
-electorala.
-3 Sch’ina mancanza na vegn betg eliminada entaifer il termin fixà, è la proposta
+###### Art. 49 Cedels electorals nunvalaivels
 
-electorala nunvalaivla. Sche la mancanza concerna mo ina candidata u in candidat,
-vegn stritgà sulettamain ses num.
-4 A partir dal segund glindesdi suenter il termin final per inoltrar las propostas
+<sup>1</sup>
 
-electoralas na pon quellas betg pli vegnir modifitgadas. Il dretg chantunal po
-scursanir il termin da rectificaziun ad in’emna.54
+Cedels electorals èn nunvalaivels, sch’els:
 
-50
-51
-52
-53
+- a. cuntegnan nums da differentas persunas;
+- b. n’èn betg uffizials;
+- c. èn emplenids auter che a maun;
+- d. cuntegnan remartgas ingiuriusas u èn marcads cun segns evidents;
+- e.[^87] …
 
-54
+<sup>2</sup> Resalvads restan ils motivs da nunvalaivladad e da nullitad che resultan da la procedura chantunala (cuverta da votar, bul da controlla e.u.v.).[^88]
 
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Abolì tras la cifra I da la LF dals 18 da mars 1994 (CULF 1994 2414; Fegl uffizial federal
-1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun da las emprimas duas frasas tenor la cifra I da la LF dals 18 da mars 1994,
-en vigur dapi ils 15 da november 1994 (CULF 1994 2414 2422; Fegl uffizial federal
-1993 III 445)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
+<sup>3</sup> Il dretg d’in chantun che realisescha emprovas cun la votaziun electronica definescha las premissas per la votaziun valaivla ed ils motivs da nunvalaivladad.[^89]
 
-11
+###### Art. 50[^90] Chantuns cun la pussaivladad d’elecziuns taciturnas
 
-161.1
-Art. 30
+<sup>1</sup> Sch’il dretg chantunal prevesa la pussaivladad d’elecziuns taciturnas, ston tut las candidatas e tut ils candidats ch’èn vegnids proponids entaifer il termin fixà vegnir prestampads sin il cedel electoral.
 
-Dretgs politics
+<sup>2</sup> Per la votaziun fa la votanta u il votant cun agen maun ina crusch en il champ sper il num da la candidata u dal candidat.
 
-Glistas
+<sup>3</sup>
 
-1 Las propostas electoralas rectifitgadas sa numnan glistas.
-2 A las glistas vegnan attribuids numers d’ordinaziun.
+Nunvalaivels èn:
 
-Art. 3155
+- a. vuschs accordadas a candidatas ed a candidats che na figureschan betg sin il cedel electoral prestampà;
+- b. cedels electorals, nua ch’ins ha fatg ina crusch tar dapli ch’ina candidata u ch’in candidat.
 
-Colliaziun da glistas
-
-1 Duas u dapli glistas pon furmar ina colliaziun da glistas fin il pli tard a la fin dal
-
-termin da rectificaziun (art. 29 al. 4), sche las persunas cun dretg da votar ubain lur
-represchentantas e lur represchentants han suttascrit ina decleraziun concordanta.
-Entaifer la colliaziun da glistas èn admessas sulettamain sutcolliaziuns da glistas.
-1bis Sutcolliaziuns èn valaivlas mo tranter glistas cun la medema denominaziun che
-sa differenzieschan sulettamain tras in supplement che caracterisescha la schlattaina,
-l’appartegnientscha da la gruppaziun, la regiun u la vegliadetgna da las candidatas e
-dals candidats.
-2 Colliaziuns e sutcolliaziuns da glistas ston vegnir menziunadas sin ils cedels elec-
-
-torals prestampads.
-3 Decleraziuns davart colliaziuns e davart sutcolliaziuns da glistas na pon betg vegnir
-
-revocadas.
-Art. 3256
-
-Publicaziun da las glistas
-
-1 Il chantun publitgescha las glistas cun lur denominaziuns e cun lur numers d’ordi-
-
-naziun sco er cun il renviament a colliaziuns ed a sutcolliaziuns da glistas uschè baud
-sco pussaivel en il Fegl uffizial chantunal.
-2 La Chanzlia federala publitgescha las glistas en furma electronica, inditgond il
-
-num, il prenum, l’onn da naschientscha, la professiun, il lieu d’origin ed il domicil da
-las candidatas e dals candidats.57
-Art. 33
-
-Elavuraziun e consegna dals cedels electorals
-
-1 Ils chantuns emettan per mintga glista ils cedels electorals che cuntegnan la deno-
-
-minaziun da la glista, eventualmain la colliaziun da glistas, il numer d’ordinaziun e
-las indicaziuns davart las candidatas e davart ils candidats (almain num, prenum e
-domicil) sco er cedels electorals betg prestampads.
-1bis Sch’in chantun fa formulars da registraziun empè da cedels electorals, survegnan
-las persunas cun dretg da votar supplementarmain in document che cuntegna las
-
-55
-56
-57
-
-12
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà tras l’art. 21 cifra 1 da la LF dals 18 da zercladur 2004 davart las publicaziuns
-uffizialas (CS 170.512). Versiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la
-rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (CULF 2008 3437
-3452; Fegl uffizial federal 2007 6121)
-
-161.1
-
-Lescha federala
-
-indicaziuns da tut las candidatas e da tut ils candidats, las denominaziuns da las
-glistas sco er las colliaziuns e las sutcolliaziuns da glistas.58
-2 Ils chantuns tramettan a las persunas cun dretg da votar fin il pli tard 10 dis avant il
-
-di da l’elecziun in set cumplet da tut ils cedels electorals.
-3 Las persunas che han suttascrit ina proposta electorala pon retrair tar las chanzlias
-
-chantunalas ulteriurs cedels electorals prestampads per il pretsch custant.
-
-2. part: Elecziun ed eruida dals resultats
-Art. 3459
-
-Mussavia electoral
-
-La Chanzlia federala edescha avant mintga elecziun per la renovaziun totala in curt
-mussavia electoral che vegn tramess – ensemen cun ils cedels electorals (art. 33
-al. 2) – a las persunas cun dretg da votar dals chantuns cun elecziuns da proporz.
-Art. 35
-
-Emplenir il cedel electoral
-
-1 Tgi che dovra il cedel electoral vid, po scriver sin la glista ils nums da las candi-
-
-datas e dals candidats elegibels sco er la denominaziun da la glista u il numer d’ordinaziun d’ina glista.
-2 Tgi che dovra in cedel electoral prestampà, po stritgar nums da candidatas e da candidats prestampads. Ins po er inscriver nums da candidatas e da candidats d’autras
-glistas (panaschar). Ultra da quai pon ins stritgar il numer d’ordinaziun e la denominaziun da la glista prestampada u remplazzar quels tras in auter numer u tras in’autra
-denominaziun.
-3 Ins po scriver il num d’ina candidata u d’in candidat duas giadas sin il medem cedel
-
-electoral (cumular).
-Art. 36
-
-Vuschs per defunctas e defuncts
-
-Vuschs per candidatas e per candidats ch’èn morts dapi la rectificaziun da las glistas
-(art. 29 al. 4) valan sco vuschs da candidat.
-Art. 37
-
-Vuschs supplementaras
-
-1 Sch’in cedel electoral cuntegna main vuschs da candidat valaivlas che persunas
-
-ch’èn d’eleger en il circul electoral per il Cussegl naziunal, valan las lingias vidas
-sco vuschs supplementaras per la glista ch’è inditgada cun la denominaziun u cun il
-numer d’ordinaziun sin il cedel electoral. Sche la denominaziun u il numer
-d’ordinaziun manca ubain sch’il cedel electoral cuntegna dapli ch’ina denominaziun
-58
-59
-
-Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la
-legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schaner 2008
-(CULF 2007 4635 4637; Fegl uffizial federal 2006 5261)
-
-13
-
-161.1
-
-Dretgs politics
-
-da glista u dapli ch’in numer d’ordinaziun, na valan las lingias vidas betg (vuschs
-vidas).
-2 Sch’igl
-
-èn vegnidas inoltradas en in chantun pliras glistas regiunalas cun la
-medema denominaziun, vegnan las vuschs supplementaras sin in cedel electoral, che
-na cuntegna betg il num da la regiun, attribuidas a la glista da la regiun, nua ch’il
-cedel electoral è vegnì consegnà.60
-
-2bis En las ulteriuras pussaivladads d’applitgar l’artitgel 31 alinea 1bis vegnan las
-vuschs supplementaras attribuidas a quella glista che vegn designada sin il cedel
-electoral. Las vuschs supplementaras che figureschan sin cedels electorals designads
-en moda insuffizienta vegnan attribuidas a quella glista che la gruppaziun ha designà
-sco glista da tschep.61 62
-3 Ils nums che na figureschan betg sin ina glista dal circul electoral, vegnan stritgads.
-
-...63
-4 En cas d’ina cuntradicziun tranter la denominaziun da la glista ed il numer
-d’ordinaziun vala la denominaziun da la glista.
-
-Art. 38
-
-Cedels electorals nunvalaivels e vuschs da candidat nunvalaivlas
-
-1 Cedels electorals èn nunvalaivels, sch’els:
-
-a.
-
-na cuntegnan nagin num d’ina candidata u d’in candidat dal circul electoral;
-
-b.
-
-n’èn betg uffizials;
-
-c.
-
-èn vegnids emplenids u midads auter che a maun;
-
-d.
-
-cuntegnan remartgas ingiuriusas u èn marcads cun segns evidents;
-
-e.
-
-…64
-
-2 Sch’il num d’ina candidata u d’in candidat è scrit dapli che duas giadas sin in cedel
-
-electoral, vegnan stritgadas las repetiziuns ch’èn da memia.
-3 Sch’in cedel electoral cuntegna dapli nums che quai ch’igl èn avant maun sezs,
-
-vegnan stritgads ils ultims nums.
-4 Resalvads restan ils motivs da nunvalaivladad e da nullitad che resultan da la pro-
-
-cedura chantunala (cuverta da votar, bul da controlla e.u.v.).65
-
-60
-61
-62
-63
-
-64
-65
-
-14
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà la segunda frasa tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il
-1. da schaner 2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Abolì la segunda e la terza frasa tras la cifra II 4 da la LF dals 20 da mars 2008 davart la
-rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008
-(CULF 2008 3437 3452; Fegl uffizial federal 2007 6121)
-Abolì tras la cifra II da la LF dals 22 da mars 1991 (CULF 1991 2388; Fegl uffizial
-federal 1990 III 445)
-Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-
-161.1
-
-Lescha federala
-
-5 Il
-
-dretg d’in chantun che realisescha emprovas cun la votaziun electronica
-definescha las premissas per la votaziun valaivla ed ils motivs da nunvalaivladad.66
-
-Art. 39
-
-Cumpilaziun dals resultats
-
-Suenter che l’elecziun è ida a fin erueschan ils chantuns sin basa dals protocols dals
-biros electorals:
-a.
-
-il dumber da las persunas cun dretg da votar ed il dumber da las persunas che
-han votà;
-
-b.
-
-il dumber dals cedels electorals valaivels, nunvalaivels e vids;
-
-c.
-
-il dumber da vuschs che las singulas candidatas e ch’ils singuls candidats da
-mintga glista han survegnì (vuschs da candidat);
-
-d.67 il dumber da las vuschs supplementaras da mintga glista (art. 37);
-e.68 la summa da las vuschs da candidat e da las vuschs supplementaras da las
-singulas glistas (vuschs da partida);
-f.
-
-per las colliaziuns da glistas: il dumber total da las vuschs che la gruppa da
-glistas ha survegnì;
-
-g.
-
-il dumber da las vuschs vidas.
-
-Art. 40
-
-Emprima repartiziun dals mandats sin las glistas69
-
-1 Il dumber da las vuschs da partida valaivlas da tut las glistas vegn dividì cun il
-
-dumber da mandats che duain vegnir attribuids plus 1. La proxima cifra entira pli
-auta è la cifra da repartiziun.70
-2 A mintga glista vegnan attribuids tants mandats sco quai che la cifra da repartiziun
-
-è cuntegnida en ses dumber da vuschs.
-3 ...71
-
-Art. 4172
-
-Ulteriuras repartiziuns
-
-1 Sch’i n’èn anc betg repartids tut ils mandats, vegnan ils mandats restants attribuids
-
-separadamain in suenter l’auter tenor las suandantas reglas:
-66
-67
-68
-69
-70
-71
-72
-
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Abolì tras la cifra I da la LF dals 18 da mars 1994 (CULF 1994 2414; Fegl uffizial federal
-1993 III 445)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-
-15
-
-161.1
-
-Dretgs politics
-
-a.
-
-il dumber da vuschs da mintga glista vegn dividì cun il dumber dals mandats
-ch’èn gia vegnids attribuids ad ella plus 1;
-
-b.
-
-il proxim mandat vegn attribuì a quella glista che posseda il quozient il pli
-grond;
-
-c.
-
-sche pliras glistas han – sin basa dal medem quozient – il medem dretg sin il
-proxim mandat, survegn quella glista il mandat che posseda il rest il pli
-grond suenter la divisiun tenor l’artitgel 40 alinea 2;
-
-d.
-
-sch’igl è anc adina uschia, che pliras glistas han il medem dretg sin il proxim
-mandat, vegn quel attribuì a la glista che dispona dal dumber da vuschs da
-partida il pli grond;
-
-e.
-
-han anc adina pliras glistas il medem dretg sin il proxim mandat, vegn quel
-attribuì a la glista, tar la quala la candidata u il candidat che vegn en dumonda per l’elecziun ha survegnì las pli bleras vuschs;
-
-f.
-
-sche pliras talas candidatas u plirs tals candidats han survegnì il medem dumber da vuschs, vegn tratga la sort.
-
-2 Questa procedura vegn repetida fin che tut ils mandats èn repartids.
-
-Art. 42
-
-Repartiziun dals mandats sin las colliaziuns da glistas
-
-1 Mintga gruppa da glistas che furma ina colliaziun da glistas vegn tractada al cu-
-
-menzament da la repartiziun dals mandats sco in’unica glista.
-2 Ils mandats vegnan repartids sin las singulas glistas da la gruppa tenor ils arti-
-
-tgels 40 e 41. L’artitgel 37 alineas 2 e 2bis resta resalvà.73
-Art. 43
-
-Eruida da las persunas elegidas e dals suppleants
-
-1 Ils
-
-mandats attribuids a las glistas vegnan repartids sin las candidatas ed ils
-candidats che han survegnì las pli bleras vuschs.
-
-2 Las candidatas ed ils candidats che n’èn betg elegids daventan suppleantas e
-suppleants tenor las vuschs ch’ellas e ch’els han survegnì.
-3 En cas d’egualitad da las vuschs vegn tratga la sort per la successiun.
-
-Art. 44
-
-Mandats da memia
-
-Sch’i vegnan attribuids ad ina glista dapli mandats che quai ch’igl èn avant maun
-candidatas e candidats sin la glista, ha lieu in’elecziun cumplementara tenor
-l’artitgel 56 per ils mandats da memia.
-
-73
-
-16
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-
-161.1
-
-Lescha federala
-
-Art. 4574
-
-Elecziun taciturna
-
-1 Sche tut las glistas na cuntegnan betg dapli candidatas e candidats che quai ch’igl
-
-èn avant maun mandats, declera la regenza chantunala tut las candidatas e tut ils
-candidats sco elegids.
-2 Sche tut las glistas cuntegnan ensemen main candidatas e candidats che quai ch’igl
-
-èn avant maun mandats, han lieu elecziuns cumplementaras tenor l’artitgel 56 alinea
-3 per ils mandats restants.
-Art. 46
-
-Elecziun senza glistas
-
-1 Sch’i n’èn avant maun naginas glistas, po vegnir vuschà per mintga persuna ele-
-
-gibla. Elegidas èn las persunas cun ils dumbers da vuschs ils pli gronds.
-2 Sch’in cedel electoral cuntegna dapli nums che quai ch’igl èn avant maun mandats,
-
-vegnan stritgads ils ultims nums.75
-3 Ultra da quai valan las disposiziuns ch’èn decisivas per circuls electorals cun in
-
-mandat confurm al senn.
-
-3. chapitel: Elecziun da maiorz
-Art. 47
-
-Procedura
-
-1 En circuls electorals, nua ch’i sto vegnir elegì mo ina persuna en il Cussegl naziu-
-
-nal, po vegnir vuschà per mintga persuna elegibla. Elegida è quella persuna che survegn las pli bleras vuschs. En cas d’egualitad da las vuschs decida la sort.
-2 Il dretg chantunal po prevair in’elecziun taciturna, sch’igl è entrada mo ina suletta
-
-candidatura valaivla tar l’autoritad chantunala cumpetenta fin il 48avel di (7avel
-glindesdi) avant l’elecziun a las 12.00.76
-Art. 48
-
-Cedels electorals
-
-Ils chantuns tramettan in cedel electoral a las persunas cun dretg da votar fin il pli
-tard 10 dis avant il di da l’elecziun.
-Art. 49
-
-Cedels electorals nunvalaivels
-
-1 Cedels electorals èn nunvalaivels, sch’els:
-
-a.
-74
-75
-76
-
-cuntegnan nums da differentas persunas;
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà tenor la cifra I da la LF dals 18 da mars 1994 (CULF 1994 2414; Fegl uffizial
-federal 1993 III 445). Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent
-la midada da la legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schaner
-2008 (CULF 2007 4635 4637; Fegl uffizial federal 2006 5261)
-
-17
-
-161.1
-
-Dretgs politics
-
-b.
-
-n’èn betg uffizials;
-
-c.
-
-èn emplenids auter che a maun;
-
-d.
-
-cuntegnan remartgas ingiuriusas u èn marcads cun segns evidents;
-
-e.
-
-…77
-
-2 Resalvads restan ils motivs da nunvalaivladad e da nullitad che resultan da la
-
-procedura chantunala (cuverta da votar, bul da controlla e.u.v.).78
-3 Il dretg d’in chantun che realisescha emprovas cun la votaziun electronica defi-
-
-nescha las premissas per la votaziun valaivla ed ils motivs da nunvalaivladad.79
-Art. 5080
-
-Chantuns cun la pussaivladad d’elecziuns taciturnas
-
-1 Sch’il dretg chantunal prevesa la pussaivladad d’elecziuns taciturnas, ston tut las
-
-candidatas e tut ils candidats ch’èn vegnids proponids entaifer il termin fixà vegnir
-prestampads sin il cedel electoral.
-2 Per la votaziun fa la votanta u il votant cun agen maun ina crusch en il champ sper
-
-il num da la candidata u dal candidat.
-3 Nunvalaivels èn:
-
-a.
-
-vuschs accordadas a candidatas ed a candidats che na figureschan betg sin il
-cedel electoral prestampà;
-
-b.
-
-cedels electorals, nua ch’ins ha fatg ina crusch tar dapli ch’ina candidata u
-ch’in candidat.
-
-Art. 5181
-
-Elecziuns substitutivas
+###### Art. 51[^91] Elecziuns substitutivas
 
 Ils artitgels 47 fin 49 valan er per las elecziuns substitutivas.
 
-77
-78
-79
-80
+## 4. chapitel Publicaziun dals resultats e verificaziun da l’elecziun
 
-81
+###### Art. 52 Communicaziun da l’elecziun; publicaziun dals resultats
 
-18
+<sup>1</sup> Suenter avair eruì ils resultats communitgescha la regenza chantunala immediatamain a las persunas elegidas en scrit lur elecziun ed al Cussegl federal ils nums da las persunas elegidas.
 
-Abolì tras la cifra II da la LF dals 22 da mars 1991 (CULF 1991 2388; Fegl uffizial
-federal 1990 III 445)
-Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Abolì tras la cifra I da la LF dals 18 da mars 1994 (CULF 1994 2414; Fegl uffizial federal
-1993 III 445). Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la
-midada da la legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schaner
-2008 (CULF 2007 4635 4637; Fegl uffizial federal 2006 5261)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
+<sup>2</sup> Il chantun publitgescha ils resultats da tut las candidatas e da tut ils candidats ed eventualmain da tut las glistas – inditgond la pussaivladad da far recurs – en il Fegl uffizial chantunal, e quai il pli tard entaifer 8 dis suenter il di da l’elecziun.[^92]
 
-161.1
+<sup>3</sup> Ils resultats da las elecziuns per la renovaziun totala, da las elecziuns cumplementaras e da las elecziuns substitutivas ston vegnir publitgads en il Fegl uffizial federal.[^93] Ils resultats vegnan publitgads pled per pled er en la versiun electronica.[^94]<sup></sup>
 
-Lescha federala
+<sup>4</sup> Immediatamain suenter ch’il termin da recurs è scadì (art. 77 al. 2) transmetta il chantun il protocol electoral a la Chanzlia federala. Ils cedels electorals vegnan tramess entaifer 10 dis suenter ch’il termin da recurs è scadì al lieu inditgà da la Chanzlia federala.[^95]
 
-4. chapitel: Publicaziun dals resultats e verificaziun da l’elecziun
-Art. 52
+###### Art. 53 Verificaziun da l’elecziun
 
-Communicaziun da l’elecziun; publicaziun dals resultats
+<sup>1</sup> La sesida constitutiva dal Cussegl naziunal nov elegì ha lieu il 7avel glindesdi suenter l’elecziun. A chaschun da questa sesida sto l’emprim vegnir verifitgada la valaivladad da las elecziuns. Il cussegl è constituì, cur che l’elecziun d’almain la maioritad da sias commembras e da ses commembers è vegnida declerada sco valaivla. Il Cussegl naziunal fixescha la procedura en ses reglament.[^96]
 
-1 Suenter avair eruì ils resultats communitgescha la regenza chantunala immedia-
+<sup>2</sup> Tgi che po preschentar ina conferma da sia elecziun da la regenza chantunala, po prender part a questa sesida e vuschar, danor en atgna chaussa.
 
-tamain a las persunas elegidas en scrit lur elecziun ed al Cussegl federal ils nums da
-las persunas elegidas.
-2 Il chantun publitgescha ils resultats da tut las candidatas e da tut ils candidats ed
+<sup>3</sup> Sch’ina suppleanta u in suppleant suonda en in mandat ubain sch’ina nova commembra u in nov commember vegn elegì tras elecziuns cumplementaras u tras elecziuns substitutivas, dastga quella u quel prender part a las tractativas pir cur che sia elecziun è vegnida verifitgada.[^97]
 
-eventualmain da tut las glistas – inditgond la pussaivladad da far recurs – en il Fegl
-uffizial chantunal, e quai il pli tard entaifer 8 dis suenter il di da l’elecziun.82
-3 Ils resultats da las elecziuns per la renovaziun totala, da las elecziuns cumplementa-
+## 5. chapitel Midadas durant la perioda d’uffizi
 
-ras e da las elecziuns substitutivas ston vegnir publitgads en il Fegl uffizial federal.
-Ils resultats vegnan publitgads pled per pled er en la versiun electronica.83 84
-4 Immediatamain suenter ch’il termin da recurs è scadì (art. 77 al. 2) transmetta il
+###### Art. 54 Demissiun
 
-chantun il protocol electoral a la Chanzlia federala. Ils cedels electorals vegnan tramess entaifer 10 dis suenter ch’il termin da recurs è scadì al lieu inditgà da la
-Chanzlia federala.85
-Art. 53
+La demissiun d’ina commembra u d’in commember dal Cussegl naziunal sto vegnir communitgada en scrit a la presidenta u al president dal Cussegl naziunal.
 
-Verificaziun da l’elecziun
+###### Art. 55 Substituziun
 
-1 La sesida constitutiva dal Cussegl naziunal nov elegì ha lieu il 7avel glindesdi
+<sup>1</sup> Sch’ina commembra u in commember dal Cussegl naziunal sa retira avant la fin da sia perioda d’uffizi, declera la regenza chantunala l’emprima suppleanta u l’emprim suppleant da la medema glista sco elegida u sco elegì.
 
-suenter l’elecziun. A chaschun da questa sesida sto l’emprim vegnir verifitgada la
-valaivladad da las elecziuns. Il cussegl è constituì, cur che l’elecziun d’almain la
-maioritad da sias commembras e da ses commembers è vegnida declerada sco
-valaivla. Il Cussegl naziunal fixescha la procedura en ses reglament.86
-2 Tgi che po preschentar ina conferma da sia elecziun da la regenza chantunala, po
+<sup>2</sup> Sche la suppleanta u il suppleant na po u na vul betg entrar en funcziun, avanza la proxima u il proxim da la glista.
 
-prender part a questa sesida e vuschar, danor en atgna chaussa.
-3 Sch’ina suppleanta u in suppleant suonda en in mandat ubain sch’ina nova com-
+###### Art. 56 Elecziun cumplementara
 
-membra u in nov commember vegn elegì tras elecziuns cumplementaras u tras elecziuns substitutivas, dastga quella u quel prender part a las tractativas pir cur che sia
-elecziun è vegnida verifitgada.87
+<sup>1</sup> Sch’in mandat na po betg vegnir occupà cun ina suppleanta u cun in suppleant da la glista, pon trais tschintgavels da las persunas che han suttascrit la glista (art. 24 al. 1) ubain la suprastanza da la partida chantunala (art. 24 al. 3) che ha inoltrà la glista, sin la quala figurava la commembra u il commember che sa retira, preschentar ina proposta electorala.[^98]
 
-82
-83
-84
-85
-86
-87
+<sup>2</sup> La regenza chantunala declera en quel cas senza elecziun a l’urna la candidata proponida u il candidat proponì sco elegida u sco elegì tenor l’artitgel 45, e quai suenter la rectificaziun da la proposta electorala (art. 22 e 29).[^99]
 
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Integrà la segunda frasa tras l’art. 21 cifra 1 da la lescha dals 18 da zercladur 2004 davart
-las publicaziuns uffizialas, en vigur dapi il 1. da schaner 2005 (CS 170.512)
-Integrà tras l’art. 17 cifra 1 da la LF dals 21 da mars 1986 davart las collecziuns da leschas
-ed il Fegl uffizial federal, en vigur dapi ils 15 da matg 1987 [CULF 1987 600]
-Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
+<sup>3</sup> Sch’il dretg da proponer candidatas e candidats na vegn betg duvrà, ha lieu in’elecziun dal pievel.[^100] Sch’i ston vegnir occupads plirs mandats, vegnan applitgadas las disposiziuns davart l’elecziun da proporz, uschiglio quellas davart l’elecziun da maiorz.
 
-19
+###### Art. 57[^101] Fin da la perioda d’uffizi
 
-161.1
+La perioda d’uffizi dal Cussegl naziunal va a fin cun la constituziun dal cussegl nov elegì.
 
-Dretgs politics
+# 4. titel[^102] Referendum
 
-5. chapitel: Midadas durant la perioda d’uffizi
-Art. 54
+## 1. chapitel Referendum obligatoric
 
-Demissiun
-
-La demissiun d’ina commembra u d’in commember dal Cussegl naziunal sto vegnir
-communitgada en scrit a la presidenta u al president dal Cussegl naziunal.
-Art. 55
-
-Substituziun
-
-1 Sch’ina commembra u in commember dal Cussegl naziunal sa retira avant la fin da
-
-sia perioda d’uffizi, declera la regenza chantunala l’emprima suppleanta u l’emprim
-suppleant da la medema glista sco elegida u sco elegì.
-2 Sche la suppleanta u il suppleant na po u na vul betg entrar en funcziun, avanza la
-
-proxima u il proxim da la glista.
-Art. 56
-
-Elecziun cumplementara
-
-1 Sch’in mandat na po betg vegnir occupà cun ina suppleanta u cun in suppleant da la
-
-glista, pon trais tschintgavels da las persunas che han suttascrit la glista (art. 24 al. 1)
-ubain la suprastanza da la partida chantunala (art. 24 al. 3) che ha inoltrà la glista, sin
-la quala figurava la commembra u il commember che sa retira, preschentar ina
-proposta electorala.88
-2 La regenza chantunala declera en quel cas senza elecziun a l’urna la candidata
-
-proponida u il candidat proponì sco elegida u sco elegì tenor l’artitgel 45, e quai
-suenter la rectificaziun da la proposta electorala (art. 22 e 29).89
-3 Sch’il dretg da proponer candidatas e candidats na vegn betg duvrà, ha lieu in’elec-
-
-ziun dal pievel.90 Sch’i ston vegnir occupads plirs mandats, vegnan applitgadas las
-disposiziuns davart l’elecziun da proporz, uschiglio quellas davart l’elecziun da
-maiorz.
-Art. 5791
-
-Fin da la perioda d’uffizi
-
-La perioda d’uffizi dal Cussegl naziunal va a fin cun la constituziun dal cussegl nov
-elegì.
-
-88
-89
-90
-91
-
-20
-
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-
-161.1
-
-Lescha federala
-
-4. titel:92 Referendum
-1. chapitel: Referendum obligatoric
-Art. 58
-
-Publicaziun
+###### Art. 58 Publicaziun
 
 Ils decrets che suttastattan al referendum obligatoric vegnan publitgads tras l’Assamblea federala suenter lur approvaziun. Il Cussegl federal ordinescha la votaziun.
 
-2. chapitel: Referendum facultativ
-1. part: En general93
-Art. 5994
-Art. 59a95
+## 2. chapitel Referendum facultativ
 
-Significaziun dal termin
+### 1. part En general[^103]
 
-Il referendum sto vegnir pretendì dal dumber da chantuns previs en la Constituziun
-federala u inoltrà cun il dumber necessari da suttascripziuns inclusiv l’attestaziun dal
-dretg da votar a la Chanzlia federala avant ch'il termin da referendum scadia.
-Art. 59b96
+###### Art. 59[^104]
 
-Inadmissibladad da la retratga
+###### Art. 59a[^105] Significaziun dal termin
+
+Il referendum sto vegnir pretendì dal dumber da chantuns previs en la Constituziun federala u inoltrà cun il dumber necessari da suttascripziuns inclusiv l’attestaziun dal dretg da votar a la Chanzlia federala avant ch’il termin da referendum scadia.
+
+###### Art. 59b[^106] Inadmissibladad da la retratga
 
 In referendum na po betg vegnir retratg.
-Art. 59c97
 
-Votaziun dal pievel
+###### Art. 59c[^107] Votaziun dal pievel
 
 Sch’il referendum è reussì, ordinescha il Cussegl federal la votaziun dal pievel.
 
-92
-
-93
-94
-
-95
-96
-97
-
-Las disposiziuns dal 4. titel (art. 59 fin 67) da questa lescha ch’èn vegnidas revedidas tras
-la LF dals 21 da zercladur 1996 (CULF 1997 753) valan mo per ils relaschs ch’èn vegnids
-deliberads da las chombras federalas suenter ils 31 da mars 1997 (CULF 1997 760 art. 2
-al. 1)
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, cun effect dapi il 1. d’avust 2008 (CULF 2008 3437 3452; Fegl uffizial
-federal 2007 6121)
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
+### 2. part Referendum dal pievel[^108]
 
-21
+###### Art. 60 Glista da suttascripziuns
 
-161.1
+<sup>1</sup>
 
-Dretgs politics
+Sch’ina dumonda da referendum vegn dada libra per la suttascripziun, sto la glista da suttascripziuns cuntegnair las suandantas indicaziuns (sin in fegl, sin ina pagina u sin ina charta):[^109]
 
-2. part: Referendum dal pievel98
-Art. 60
+- a. il chantun e la vischnanca politica, nua che las persunas che suttascrivan han il dretg da votar;
+- b. il titel dal decret cun la data dal conclus da l’Assamblea federala;
+- c.[^110] il renviament che quella persuna, che falsifitgescha il resultat d’ina rimnada da suttascripziuns per in referendum (art. 282 CP[^111]) ubain che corrumpa u sa lascha corrumper tar ina rimnada da suttascripziuns (art. 281 CP), è chastiabla.
 
-Glista da suttascripziuns
+<sup>2</sup> Sche pliras dumondas da referendum vegnan dadas libras per la suttascripziun, sto vegnir fatga per mintgina da quellas in’atgna glista da suttascripziuns. Glistas da suttascripziuns da pliras dumondas dastgan figurar sin la medema pagina sulettamain, sch’ellas pon vegnir separadas ina da l’autra, cur ch’ellas vegnan inoltradas.[^112]
 
-1 Sch’ina dumonda da referendum vegn dada libra per la suttascripziun, sto la glista
+###### Art. 60a[^113] Glistas da suttascripziuns en furma electronica
 
-da suttascripziuns cuntegnair las suandantas indicaziuns (sin in fegl, sin ina pagina u
-sin ina charta):99
-a.
+Tgi che telechargia ina glista da suttascripziuns electronica che vegn messa a disposiziun per in referendum è responsabel da controllar che quella adempleschia tut las pretensiuns formalas tenor la lescha.
 
-il chantun e la vischnanca politica, nua che las persunas che suttascrivan han
-il dretg da votar;
+###### Art. 61 Suttascripziun
 
-b.
+<sup>1</sup> La persuna cun dretg da votar sto scriver ses num e ses prenums a maun e legibel sin la glista da suttascripziuns ed agiuntar supplementarmain sia suttascripziun cun agen maun.[^114]
 
-il titel dal relasch cun la data dal conclus da l’Assamblea federala;
+<sup>1bis</sup> Persunas cun dretg da votar che n’èn betg ablas da scriver pon laschar inscriver lur num tras ina persuna cun dretg da votar da lur tscherna. Quella agiunta sia atgna suttascripziun al num da la persuna che n’è betg abla da scriver e tascha davart il cuntegn da las instrucziuns survegnidas.[^115]
 
-c.100 il renviament che quella persuna, che falsifitgescha il resultat d’ina rimnada
-da suttascripziuns per in referendum (art. 282 CP101) ubain che corrumpa u
-sa lascha corrumper tar ina rimnada da suttascripziuns (art. 281 CP), è
-chastiabla.
-2 Sche pliras dumondas da referendum vegnan dadas libras per la suttascripziun, sto
+<sup>2</sup> La persuna cun dretg da votar sto far tut las ulteriuras indicaziuns ch’èn necessarias per constatar sia identitad, sco la data da naschientscha e l’adressa.[^116]
 
-vegnir fatga per mintgina da quellas in’atgna glista da suttascripziuns. Glistas da
-suttascripziuns da pliras dumondas dastgan figurar sin la medema pagina sulettamain, sch’ellas pon vegnir separadas ina da l’autra, cur ch’ellas vegnan inoltradas.102
-Art. 60a103
+<sup>3</sup> Ella dastga suttascriver la medema dumonda da referendum mo ina giada.
 
-Glistas da suttascripziuns en furma electronica
+###### Art. 62 Attestaziun dal dretg da votar
 
-Tgi che telechargia ina glista da suttascripziuns electronica che vegn messa a
-disposiziun per in referendum è responsabel da controllar che quella adempleschia
-tut las pretensiuns formalas tenor la lescha.
-Art. 61
+<sup>1</sup> Las glistas da suttascripziuns ston vegnir tramessas cuntinuadamain, ma en mintga cas baud avunda avant la scadenza dal termin da referendum a l’uffizi ch’è cumpetent per l’attestaziun dal dretg da votar tenor il dretg chantunal.[^117]
 
-Suttascripziun
+<sup>2</sup> L’uffizi attesta che las persunas che han suttascrit la glista da suttascripziuns hajan il dretg da votar en chaussas federalas en la vischnanca inditgada e returna immediatamain las glistas a las spedituras ed als spediturs.
 
-1 La persuna cun dretg da votar sto scriver ses num a maun e legibel sin la glista da
+<sup>3</sup> L’attestaziun sto inditgar en pleds u en cifras il dumber da las suttascripziuns attestadas; ella sto cuntegnair la data e la suttascripziun a maun da la funcziunaria u dal funcziunari sco er il bul u il supplement che designescha sia funcziun uffiziala.
 
-suttascripziuns ed agiuntar sia suttascripziun cun agen maun.104
-1bis Persunas cun dretg da votar che n’èn betg ablas da scriver pon laschar inscriver
+<sup>4</sup> L’attestaziun dal dretg da votar per las persunas che han suttascrit in referendum po vegnir dada en total per pliras glistas.
 
-lur num tras ina persuna cun dretg da votar da lur tscherna. Quella agiunta sia atgna
-suttascripziun al num da la persuna che n’è betg abla da scriver e tascha davart il
-cuntegn da las instrucziuns survegnidas.105
-98
-99
-100
-101
-102
-103
-104
-105
+###### Art. 63 Refusa d’attestar il dretg da votar
 
-22
+<sup>1</sup> L’attestaziun dal dretg da votar vegn refusada, sche las premissas da l’artitgel 61 n’èn betg ademplidas.
 
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-CS 311.0
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
+<sup>2</sup> Sche persunas cun dretg da votar han suttascrit pliras giadas, vegn attestada mo ina suttascripziun.
 
-161.1
+<sup>3</sup> Il motiv da la refusa sto vegnir inditgà sin la glista da suttascripziuns.
 
-Lescha federala
+###### Art. 64 Exclusiun da prender invista da las glistas[^118]
 
-2 La persuna cun dretg da votar sto far tut las ulteriuras indicaziuns ch’èn necessarias
+<sup>1</sup> …[^119]
 
-per constatar sia identitad, sco il prenum, la data da naschientscha e l’adressa.106
-3 Ella dastga suttascriver la medema dumonda da referendum mo ina giada.
+<sup>2</sup> Glistas da suttascripziuns inoltradas na vegnan betg returnadas ed i na po betg vegnir prendì invista da questas glistas.
 
-Art. 62
+###### Art. 65[^120]
 
-Attestaziun dal dretg da votar
+###### Art. 66 Reussida
 
-1 Las glistas da suttascripziuns ston vegnir tramessas a temp a l’uffizi ch’è cumpetent
+<sup>1</sup> Suenter ch’il termin da referendum è scadì controlla la Chanzlia federala, sch’il referendum dispona dal dumber minimal prescrit da suttascripziuns valaivlas. Sch’il dumber minimal da suttascripziuns prescrit da la constituziun vegn manchentà per passa la mesadad, vegn mo publitgada en il Fegl uffizial federal ina infurmaziun ch’il termin da referendum saja scadì senza ch’i saja vegnì realisà in referendum. Cas cuntrari declera la Chanzlia federala cun ina disposiziun, sch’il referendum è reussì.[^121]
 
-per l’attestaziun dal dretg da votar tenor il dretg chantunal, e quai avant ch’il termin
-da referendum saja scadì.
-2 L’uffizi attesta che las persunas che han suttascrit la glista da suttascripziuns hajan
-il dretg da votar en chaussas federalas en la vischnanca inditgada e returna immediatamain las glistas a las spedituras ed als spediturs.
-3 L’attestaziun sto inditgar en pleds u en cifras il dumber da las suttascripziuns at-
+<sup>2</sup>
 
-testadas; ella sto cuntegnair la data e la suttascripziun a maun da la funcziunaria u dal
-funcziunari sco er il bul u il supplement che designescha sia funcziun uffiziala.
-4 L’attestaziun dal dretg da votar per las persunas che han suttascrit in referendum po
+Nunvalaivlas èn:
 
-vegnir dada en total per pliras glistas.
-Art. 63
+- a.[^122] suttascripziuns sin glistas che n’adempleschan betg las pretensiuns tenor l’artitgel 60;
+- b.[^123] suttascripziuns da persunas, da las qualas il dretg da votar n’è betg vegnì attestà;
+- c. suttascripziuns sin glistas ch’èn vegnidas inoltradas suenter ch’il termin da referendum è scadì.
 
-Refusa d’attestar il dretg da votar
+<sup>3</sup> La Chanzlia federala publitgescha la disposiziun davart la reussida dal referendum inclusiv il dumber da las suttascripziuns valaivlas e nunvalaivlas divididas tenor ils chantuns en il Fegl uffizial federal.[^124]
 
-1 L’attestaziun dal dretg da votar vegn refusada, sche las premissas da l’artitgel 61
+### 3. part Referendum dals chantuns[^125]
 
-n’èn betg ademplidas.
-2 Sche persunas cun dretg da votar han suttascrit pliras giadas, vegn attestada mo ina
+###### Art. 67[^126] Cumpetenza
 
-suttascripziun.
-3 Il motiv da la refusa sto vegnir inditgà sin la glista da suttascripziuns.
+Sch’il dretg chantunal na fixescha nagut auter, decida il parlament chantunal, sch’i vegn fatg in referendum dals chantuns.
 
-Art. 64
-
-Exclusiun da prender invista da las glistas107
-
-1 ...108
-2 Glistas da suttascripziuns inoltradas na vegnan betg returnadas ed i na po betg
-
-vegnir prendì invista da questas glistas.
-
-106
-
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-107 Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-108 Abolì tras la cifra I da la LF dals 21 da zercladur 1996 (CULF 1997 753; Fegl uffizial
-federal 1993 III 445)
-
-23
-
-161.1
-
-Dretgs politics
-
-Art. 65109
-Art. 66
-
-Reussida
-
-1 Suenter ch’il termin da referendum è scadì controlla la Chanzlia federala, sch’il
-
-referendum dispona dal dumber minimal prescrit da suttascripziuns valaivlas. Sch’il
-dumber minimal da suttascripziuns prescrit da la constituziun vegn manchentà per
-passa la mesadad, vegn mo publitgada en il Fegl uffizial federal ina infurmaziun
-ch’il termin da referendum saja scadì senza ch’i saja vegnì realisà in referendum. Cas
-cuntrari declera la Chanzlia federala cun ina disposiziun, sch’il referendum è
-reussì.110
-2 Nunvalaivlas èn:
-
-a.111 suttascripziuns sin glistas che n’adempleschan betg las pretensiuns tenor l’artitgel 60;
-b.112 suttascripziuns da persunas, da las qualas il dretg da votar n’è betg vegnì attestà;
-c.
-
-suttascripziuns sin glistas ch’èn vegnidas inoltradas suenter ch’il termin da
-referendum è scadì.
-
-3 La Chanzlia federala publitgescha la disposiziun davart la reussida dal referendum
-
-inclusiv il dumber da las suttascripziuns valaivlas e nunvalaivlas divididas tenor ils
-chantuns en il Fegl uffizial federal.113
-
-3. part: Referendum dals chantuns114
-Art. 67115
-
-Cumpetenza
-
-Sch’il dretg chantunal na fixescha nagut auter, decida il parlament chantunal, sch’i
-vegn fatg in referendum dals chantuns.
-
-109
-110
-111
-112
-113
-
-114
-115
-
-24
-
-Abolì tras la cifra I da la LF dals 21 da zercladur 1996 (CULF 1997 753; Fegl uffizial
-federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Versiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, en vigur dapi il 1. d’avust 2008 (CULF 2008 3437 3452; Fegl uffizial
-federal 2007 6121)
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-
-161.1
-
-Lescha federala
-
-Art. 67a116
-
-Furma
+###### Art. 67a[^127] Furma
 
 La brev da la regenza chantunala a la Chanzlia federala inditgescha:
-a.
 
-il relasch cun la data dal conclus da l’Assamblea federala;
+- a. il decret cun la data dal conclus da l’Assamblea federala;
+- b. l’organ che pretenda en num dal chantun la votaziun dal pievel;
+- c. las disposiziuns da cumpetenza dal dretg chantunal davart il referendum dals chantuns;
+- d. la data ed il resultat dal conclus davart il referendum.
 
-b.
+###### Art. 67b[^128] Reussida
 
-l’organ che pretenda en num dal chantun la votaziun dal pievel;
+<sup>1</sup> Suenter ch’il termin da referendum è scadì controlla la Chanzlia federala, sch’il dumber minimal necessari da chantuns ha fatg in referendum.[^129]
 
-c.
+<sup>2</sup>
 
-las disposiziuns da cumpetenza dal dretg chantunal davart il referendum dals
-chantuns;
+Nunvalaivlas èn dumondas da referendum che:
 
-d.
+- a. n’èn betg vegnidas concludidas ed inoltradas a la Chanzlia federala entaifer il termin da referendum;
+- b. èn vegnidas concludidas d’in organ che n’è betg cumpetent en chaussa;
+- c. na laschan betg identifitgar senza dubi per tge decret federal ch’i vegn pretendida ina votaziun dal pievel.
 
-la data ed il resultat dal conclus davart il referendum.
+<sup>3</sup> La Chanzlia federala infurmescha las regenzas da tut ils chantuns che han inoltrà in referendum en scrit tras ina disposiziun, sch’il referendum dals chantuns è reussì u betg e publitgescha l’infurmaziun en il Fegl uffizial federal, inditgond il dumber da las dumondas da referendum chantunalas valaivlas e nunvalaivlas.
 
-Art. 67b117
+# 5. titel[^130] Iniziativa dal pievel
 
-Reussida
+###### Art. 68 Glista da suttascripziuns
 
-1 Suenter ch’il termin da referendum è scadì controlla la Chanzlia federala, sch’il
+<sup>1</sup>
 
-dumber minimal necessari da chantuns ha fatg in referendum.118
-2 Nunvalaivlas èn dumondas da referendum che:
+Sch’ina iniziativa dal pievel vegn dada libra per la suttascripziun, sto la glista da suttascripziuns cuntegnair las suandantas indicaziuns (sin in fegl, sin ina pagina u sin ina charta):[^131]
 
-a.
+- a. il chantun e la vischnanca politica, nua che las persunas che suttascrivan han il dretg da votar;
+- b.[^132] il titel ed il text da l’iniziativa sco er la data da sia publicaziun en il Fegl uffizial federal;
+- c.[^133] ina clausula da retratga en il senn da l’artitgel 73;
+- d.[^134] il renviament che quella persuna, che falsifitgescha il resultat d’ina rimnada da suttascripziuns per ina iniziativa dal pievel (art. 282 CP[^135]) ubain che corrumpa u sa lascha corrumper tar ina rimnada da suttascripziuns (art. 281 CP), è chastiabla;
+- e.[^136] ils nums e las adressas d’almain 7 e da maximalmain 27 auturas ed auturs da l’iniziativa cun dretg da votar (comité d’iniziativa).
 
-n’èn betg vegnidas concludidas ed inoltradas a la Chanzlia federala entaifer il
-termin da referendum;
+<sup>2</sup> L’artitgel 60 alinea 2 vala er per iniziativas dal pievel.[^137]
 
-b.
+###### Art. 69 Examinaziun preliminara
 
-èn vegnidas concludidas d’in organ che n’è betg cumpetent en chaussa;
+<sup>1</sup> Per permetter la rimnada da suttascripziuns constatescha la Chanzlia federala cun ina disposiziun, sche la glista da suttascripziuns correspunda a las furmas prescrittas da la lescha.
 
-c.
+<sup>2</sup> Sch’il titel d’ina iniziativa maina en errur, sch’el cuntegna reclama commerziala u persunala u sch’el chaschuna confusiuns, vegn el midà da la Chanzlia federala.[^138]
 
-na laschan betg identifitgar senza dubi per tge relasch federal ch’i vegn pretendida ina votaziun dal pievel.
+<sup>3</sup> La Chanzlia federala controlla la concordanza linguistica dal text da l’iniziativa ed al translatescha eventualmain.
 
-3 La Chanzlia federala infurmescha las regenzas da tut ils chantuns che han inoltrà in
+<sup>4</sup> Il titel ed il text da l’iniziativa sco er ils nums da las auturas e dals auturs vegnan publitgads en il Fegl uffizial federal.[^139]
 
-referendum en scrit tras ina disposiziun, sch’il referendum dals chantuns è reussì u
-betg e publitgescha l’infurmaziun en il Fegl uffizial federal, inditgond il dumber da
-las dumondas da referendum chantunalas valaivlas e nunvalaivlas.
-
-5. titel:119 Iniziativa dal pievel
-Art. 68
-
-Glista da suttascripziuns
-
-1 Sch’ina iniziativa dal pievel vegn dada libra per la suttascripziun, sto la glista da
-
-suttascripziuns cuntegnair las suandantas indicaziuns (sin in fegl, sin ina pagina u sin
-ina charta):120
-
-116
-117
-118
-119
-
-120
-
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Las disposiziuns dal 5. titel (art. 68 – 67) da questa lescha ch’èn vegnidas revedidas tras la
-LF dals 21 da zercladur 1996 (CULF 1997 753) valan mo per las iniziativas dal pievel che
-cumenzan a rimnar suttascripziuns suenter ils 31 da mars 1997
-(CULF 1997 760 art. 2 al. 2)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-
-25
-
-161.1
-
-Dretgs politics
-
-a.
-
-il chantun e la vischnanca politica, nua che las persunas che suttascrivan han
-il dretg da votar;
-
-b.121 il titel ed il text da l’iniziativa sco er la data da sia publicaziun en il Fegl uffizial federal;
-c.122 ina clausula da retratga en il senn da l’artitgel 73;
-d.123 il renviament che quella persuna, che falsifitgescha il resultat d’ina rimnada
-da suttascripziuns per ina iniziativa dal pievel (art. 282 CP124) ubain che corrumpa u sa lascha corrumper tar ina rimnada da suttascripziuns (art. 281 CP),
-è chastiabla;
-e.125 ils nums e las adressas d’almain 7 e da maximalmain 27 auturas ed auturs da
-l’iniziativa cun dretg da votar (comité d’iniziativa).
-2 L’artitgel 60 alinea 2 vala er per iniziativas dal pievel.126
-
-Art. 69
-
-Examinaziun preliminara
-
-1 Per permetter la rimnada da suttascripziuns constatescha la Chanzlia federala cun
-
-ina disposiziun, sche la glista da suttascripziuns correspunda a las furmas prescrittas
-da la lescha.
-2 Sch’il titel d’ina iniziativa maina en errur, sch’el cuntegna reclama commerziala u
-persunala u sch’el chaschuna confusiuns, vegn el midà da la Chanzlia federala.127
-3 La Chanzlia federala controlla la concordanza linguistica dal text da l’iniziativa ed
-
-al translatescha eventualmain.
-4 Il titel ed il text da l’iniziativa sco er ils nums da las auturas e dals auturs vegnan
-
-publitgads en il Fegl uffizial federal.128
-
-121
-122
-
-123
-124
-125
-126
-127
-128
-
-26
-
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 25 da settember 2009 (retratga cundiziunada d’ina
-iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (CULF 2010 271; Fegl uffizial
-federal 2009 3591 3609)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-CS 311.0
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl 1997
-(CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-
-161.1
-
-Lescha federala
-
-Art. 69a129
-
-Glistas da suttascripziuns en furma electronica
+###### Art. 69a[^140] Glistas da suttascripziuns en furma electronica
 
 Tgi che telechargia ina glista da suttascripziuns electronica che vegn messa a disposiziun per ina iniziativa dal pievel è responsabel da controllar che quella adempleschia tut las pretensiuns formalas tenor la lescha.
-Art. 70130
 
-Disposiziuns cumplementaras
+###### Art. 70[^141] Disposiziuns cumplementaras
 
-Las disposiziuns davart la suttascripziun (art. 61), davart l’attestaziun dal dretg da
-votar (art. 62) e davart la refusa d’attestar il dretg da votar (art. 63) che valan per il
-referendum, valan confurm al senn er per l’iniziativa dal pievel.
-Art. 71
+Las disposiziuns davart la suttascripziun (art. 61), davart l’attestaziun dal dretg da votar (art. 62) e davart la refusa d’attestar il dretg da votar (art. 63) che valan per il referendum, valan confurm al senn er per l’iniziativa dal pievel.
 
-Inoltraziun
+###### Art. 71 Inoltraziun
 
-1 Las glistas da suttascripziuns d’ina iniziativa dal pievel ston vegnir inoltradas tuttas
+<sup>1</sup> Las glistas da suttascripziuns d’ina iniziativa dal pievel ston vegnir inoltradas tuttas ensemen a la Chanzlia federala il pli tard 18 mais suenter la publicaziun dal text da l’iniziativa en il Fegl uffizial federal.
 
-ensemen a la Chanzlia federala il pli tard 18 mais suenter la publicaziun dal text da
-l’iniziativa en il Fegl uffizial federal.
-2 Glistas da suttascripziuns inoltradas na vegnan betg returnadas ed i na po betg
+<sup>2</sup> Glistas da suttascripziuns inoltradas na vegnan betg returnadas ed i na po betg vegnir prendì invista da questas glistas.
 
-vegnir prendì invista da questas glistas.
-Art. 72
+###### Art. 72 Reussida
 
-Reussida
+<sup>1</sup> Suenter ch’il termin per rimnar suttascripziuns è scadì controlla la Chanzlia federala, sche l’iniziativa dal pievel dispona dal dumber minimal prescrit da suttascripziuns valaivlas. Sch’il dumber minimal prescrit da la constituziun vegn manchentà per passa la mesadad, vegn mo publitgada en il Fegl uffizial federal ina infurmaziun ch’il termin per rimnar suttascripziuns saja scadì senza esser vegnì duvrà. Cas cuntrari declera la Chanzlia federala cun ina disposiziun, sche l’iniziativa dal pievel è reussida.[^142]
 
-1 Suenter
+<sup>2</sup>
 
-ch’il termin per rimnar suttascripziuns è scadì controlla la Chanzlia
-federala, sche l’iniziativa dal pievel dispona dal dumber minimal prescrit da
-suttascripziuns valaivlas. Sch’il dumber minimal prescrit da la constituziun vegn
-manchentà per passa la mesadad, vegn mo publitgada en il Fegl uffizial federal ina
-infurmaziun ch’il termin per rimnar suttascripziuns saja scadì senza esser vegnì
-duvrà. Cas cuntrari declera la Chanzlia federala cun ina disposiziun, sche l’iniziativa
-dal pievel è reussida.131
+Nunvalaivlas èn:
 
-2 Nunvalaivlas èn:
+- a. suttascripziuns sin glistas che n’adempleschan betg las pretensiuns tenor l’artitgel 68;
+- b. suttascripziuns da persunas, da las qualas il dretg da votar n’è betg vegnì attestà;
+- c. suttascripziuns sin glistas ch’èn vegnidas inoltradas suenter ch’il termin per rimnar suttascripziuns è scadì.[^143]
 
-a.
+<sup>3</sup> La Chanzlia federala publitgescha la disposiziun davart la reussida da l’iniziativa dal pievel inclusiv il dumber da las suttascripziuns valaivlas e nunvalaivlas divididas tenor ils chantuns en il Fegl uffizial federal.
 
-suttascripziuns sin glistas che n’adempleschan betg las pretensiuns tenor l’artitgel 68;
+###### Art. 73[^144] Retratga
 
-b.
+<sup>1</sup> Mintga iniziativa dal pievel po vegnir retratga dal comité d’iniziativa. La decleraziun da retratga è lianta, sch’ella vegn suttascritta da la maioritad absoluta da las commembras e dals commembers dal comité d’iniziativa che han anc il dretg da votar.
 
-suttascripziuns da persunas, da las qualas il dretg da votar n’è betg vegnì attestà;
+<sup>2</sup> Ina iniziativa dal pievel po vegnir retratga fin ch’il Cussegl federal fixescha il termin da la votaziun dal pievel. La Chanzlia federala envida ordavant il comité d’iniziativa da communitgar sia decisiun e fixescha in curt termin da reflexiun.
 
-c.
+<sup>3</sup> Ina iniziativa en furma d’ina proposta generala na po betg pli vegnir retratga, suenter che l’Assamblea federala l’ha approvada.
 
-suttascripziuns sin glistas ch’èn vegnidas inoltradas suenter ch’il termin per
-rimnar suttascripziuns è scadì.132
+###### Art. 73a[^145] Retratga nuncundiziunada e cundiziunada
 
-3 La Chanzlia federala publitgescha la disposiziun davart la reussida da l’iniziativa
+<sup>1</sup> La retratga d’ina iniziativa dal pievel è per regla ina retratga nuncundiziunada.
 
-dal pievel inclusiv il dumber da las suttascripziuns valaivlas e nunvalaivlas divididas
-tenor ils chantuns en il Fegl uffizial federal.
-129
+<sup>2</sup> Sche l’Assamblea federala ha dentant deliberà il pli tard ensemen cun la votaziun finala davart l’iniziativa dal pievel ina cuntraproposta indirecta en furma d’ina lescha federala, po il comité d’iniziativa retrair sia iniziativa dal pievel explicitamain sut la cundiziun che la cuntraproposta indirecta na vegnia betg refusada en ina votaziun dal pievel.
 
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-130 Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-131 Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-132 Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
+<sup>3</sup>
 
-27
+La retratga cundiziunada s’effectuescha, sche:
 
-161.1
+- a. il termin da referendum cunter la cuntraproposta indirecta è scadì senza ch’igl è vegnì fatg in referendum;
+- b. igl è segir e legalmain valaivel ch’il referendum inoltrà cunter la cuntraproposta indirecta n’è betg reussì;
+- c. il Cussegl federal ha verifitgà, en cas d’in referendum, tenor l’artitgel 15 alinea 1 il resultat da la votaziun dal pievel, nua che la cuntraproposta indirecta è vegnida approvada.
 
-Dretgs politics
+###### Art. 74[^146]
 
-Art. 73133
+###### Art. 75 Examinaziun da la valaivladad[^147]
 
-Retratga
+<sup>1</sup> Sche l’unitad da la materia (art. 139 al. 3 e 194 al. 2 CF) u l’unitad da la furma (art. 139 al. 3 e 194 al. 3 CF) d’ina iniziativa dal pievel n’è betg observada u sche l’iniziativa dal pievel violescha disposiziuns stringentas dal dretg internaziunal (art. 139 al. 3 e 4 e 194 al. 2 CF), declera l’Assamblea federala l’iniziativa dal pievel sco parzialmain u cumplettamain nunvalaivla.[^148]
 
-1 Mintga iniziativa dal pievel po vegnir retratga dal comité d’iniziativa. La declera-
+<sup>2</sup> L’unitad da la materia è observada, sche las singulas parts da l’iniziativa stattan en in connex objectiv ina cun l’autra.
 
-ziun da retratga è lianta, sch’ella vegn suttascritta da la maioritad absoluta da las
-commembras e dals commembers dal comité d’iniziativa che han anc il dretg da
-votar.
-2 Ina iniziativa dal pievel po vegnir retratga fin ch’il Cussegl federal fixescha il ter-
+<sup>3</sup> L’unitad da la furma è observada, sche l’iniziativa vegn formulada exclusivamain sco proposta generala u sco sboz elavurà.
 
-min da la votaziun dal pievel. La Chanzlia federala envida ordavant il comité d’iniziativa da communitgar sia decisiun e fixescha in curt termin da reflexiun.
-3 Ina iniziativa en furma d’ina proposta generala na po betg pli vegnir retratga,
+###### Art. 75a[^149] Votaziun
 
-suenter che l’Assamblea federala l’ha approvada.
-Art. 73a134
+<sup>1</sup> Il Cussegl federal suttametta l’iniziativa dal pievel a la votaziun entaifer 10 mais suenter la votaziun finala en l’Assamblea federala, il pli tard dentant 10 mais suenter ch’ils termins ch’èn reservads da la lescha per tractar l’iniziativa dal pievel en il parlament èn scadids.
 
-Retratga nuncundiziunada e cundiziunada
+<sup>2</sup> En cas d’ina retratga cundiziunada a favur d’ina cuntraproposta indirecta suttametta il Cussegl federal l’iniziativa dal pievel a la votaziun dal pievel e dals chantuns entaifer 10 mais, suenter ch’el ha verifitgà tenor l’artitgel 15 alinea 1 il resultat da la votaziun dal pievel che refusa la cuntraproposta indirecta.
 
-1 La retratga d’ina iniziativa dal pievel è per regla ina retratga nuncundiziunada.
-2 Sche l’Assamblea federala ha dentant deliberà il pli tard ensemen cun la votaziun
+<sup>3</sup> Sch’ina iniziativa dal pievel en furma d’ina proposta generala è vegnida acceptada, vegnan las midadas da la constituziun elavuradas e suttamessas a la votaziun dal pievel e dals chantuns, e quai entaifer 10 mais suenter la votaziun finala en l’Assamblea federala.
 
-finala davart l’iniziativa dal pievel ina cuntraproposta indirecta en furma d’ina lescha
-federala, po il comité d’iniziativa retrair sia iniziativa dal pievel explicitamain sut la
-cundiziun che la cuntraproposta indirecta na vegnia betg refusada en ina votaziun dal
-pievel.
-3 La retratga cundiziunada s’effectuescha, sche:
+<sup>3bis</sup> Ils termins tenor ils alineas 1–3 sa prolungheschan per 6 mais, sch’els cumenzan tranter 10 e 3 mais avant la proxima renovaziun totala dal Cussegl naziunal.[^150]
 
-a.
+<sup>4</sup> Per il tractament d’ina iniziativa dal pievel tras il Cussegl federal e tras l’Assamblea federala sco er per ils termins che ston vegnir observads en quest connex valan las disposiziuns da la lescha dal parlament dals 13 da december 2002[^151].
 
-il termin da referendum cunter la cuntraproposta indirecta è scadì senza
-ch’igl è vegnì fatg in referendum;
+###### Art. 76[^152] Cuntraproject direct[^153]
 
-b.
+<sup>1</sup>
 
-igl è segir e legalmain valaivel ch’il referendum inoltrà cunter la cuntraproposta indirecta n’è betg reussì;
+Sche l’Assamblea federala concluda in cuntraproject, vegnan preschentadas a las persunas cun dretg da votar trais dumondas sin il medem cedel da votar. Mintga persuna cun dretg da votar po declerar senza restricziuns:
 
-c.
+- a. sch’ella preferescha l’iniziativa dal pievel empè dal dretg vertent;
+- b. sch’ella preferescha il cuntraproject empè dal dretg vertent;
+- c. tgenina da las duas propostas che duai entrar en vigur, sch’il pievel ed ils chantuns prefereschan tuts dus projects empè dal dretg vertent.
 
-il Cussegl federal ha verifitgà, en cas d’in referendum, tenor l’artitgel 15 alinea 1 il resultat da la votaziun dal pievel, nua che la cuntraproposta indirecta
-è vegnida approvada.
+<sup>2</sup> La maioritad absoluta vegn eruida separadamain per mintga dumonda. Dumondas betg respundidas na vegnan betg resguardadas.
 
-Art. 74135
-Art. 75
+<sup>3</sup> Sche tant l’iniziativa dal pievel sco er il cuntraproject vegnan acceptads, decida il resultat da la terza dumonda. Quel project che cuntanscha dapli vuschs dal pievel e dals chantuns tar la terza dumonda entra en vigur.
 
-Examinaziun da la valaivladad136
+# 5a. titel[^154] Register da las partidas
 
-1 Sche l’unitad da la materia (art. 139 al. 3 e 194 al. 2 CF) u l’unitad da la furma
+###### Art. 76a
 
-(art. 139 al. 3 e 194 al. 3 CF) d’ina iniziativa dal pievel n’è betg observada u sche
-l’iniziativa dal pievel violescha disposiziuns stringentas dal dretg internaziunal
-133
+<sup>1</sup>
 
-Versiun tenor la cifra I da la LF dals 21 da zercladur 1996, en vigur dapi il 1. d’avrigl
-1997 (CULF 1997 753 759; Fegl uffizial federal 1993 III 445)
-134 Integrà tras la cifra I da la LF dals 25 da settember 2009 (retratga cundiziunada d’ina
-iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (CULF 2010 271; Fegl uffizial
-federal 2009 3591 3609)
-135 Abolì tras la cifra I da la LF dals 25 da settember 2009 (retratga cundiziunada d’ina
-iniziativa dal pievel), cun effect dapi il 1. da favrer 2010 (CULF 2010 271; Fegl uffizial
-federal 2009 3591 3609)
-136 Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
+Ina partida politica po sa laschar registrar uffizialmain tar la Chanzlia federala, sch’ella:
 
-28
+- a. ha la furma giuridica d’ina uniun en il senn dals artitgels 60 fin 79 dal Cudesch civil svizzer[^155];
+- b. è represchentada sut il medem num cun almain ina commembra u in commember en il Cussegl naziunal ubain cun almain mintgamai trais commembras e commembers en trais parlaments chantunals.
 
-161.1
+<sup>2</sup>
 
-Lescha federala
+Per sa laschar registrar en il register da las partidas inoltrescha l’uniun a la Chanzlia federala ils suandants documents e las suandantas indicaziuns:
 
-(art. 139 al. 3 e 4 e 194 al. 2 CF), declera l’Assamblea federala l’iniziativa dal pievel
-sco parzialmain u cumplettamain nunvalaivla.137
-2 L’unitad da la materia è observada, sche las singulas parts da l’iniziativa stattan en
+- a. in exemplar dals statuts giuridicamain valaivels;
+- b. il num statutar e la sedia da la partida;
+- c. ils nums e las adressas da las persunas che presidieschan e che mainan las fatschentas da la partida naziunala.
 
-in connex objectiv ina cun l’autra.
-3 L’unitad da la furma è observada, sche l’iniziativa vegn formulada exclusivamain
+<sup>3</sup> La Chanzlia federala maina in register cun las indicaziuns da las partidas. Quest register è public. Ils detagls regla l’Assamblea federala en in’ordinaziun.
 
-sco proposta generala u sco sboz elavurà.
-Art. 75a138
+# 6. titel Giurisdicziun
 
-Votaziun
+###### Art. 77 Recurs
 
-1 Il Cussegl federal suttametta l’iniziativa dal pievel a la votaziun entaifer 10 mais
+<sup>1</sup>
 
-suenter la votaziun finala en l’Assamblea federala, il pli tard dentant 10 mais suenter
-ch’ils termins ch’èn reservads da la lescha per tractar l’iniziativa dal pievel en il
-parlament èn scadids.
-2 En cas d’ina retratga cundiziunada a favur d’ina cuntraproposta indirecta suttametta
+Tar la regenza chantunala pon ins far recurs:
 
-il Cussegl federal l’iniziativa dal pievel a la votaziun dal pievel e dals chantuns entaifer 10 mais, suenter ch’el ha verifitgà tenor l’artitgel 15 alinea 1 il resultat da la
-votaziun dal pievel che refusa la cuntraproposta indirecta.
-3 Sch’ina iniziativa dal pievel en furma d’ina proposta generala è vegnida acceptada,
+- a.[^156] pervia da la violaziun dal dretg da votar tenor ils artitgels 2 fin 4, tenor l’artitgel 5 alineas 3 e 6 sco er tenor ils artitgels 62 e 63 (recurs en fatgs dal dretg da votar);
+- b.[^157] pervia dad irregularitads tar las votaziuns (recurs da votaziun);
+- c. pervia dad irregularitads tar la preparaziun e tar la realisaziun da las elecziuns dal Cussegl naziunal (recurs electoral).
 
-vegnan las midadas da la constituziun elavuradas e suttamessas a la votaziun dal
-pievel e dals chantuns, e quai entaifer 10 mais suenter la votaziun finala en l’Assamblea federala.
-3bis Ils termins tenor ils alineas 1–3 sa prolungheschan per 6 mais, sch’els cumenzan
-tranter 10 e 3 mais avant la proxima renovaziun totala dal Cussegl naziunal.139
-4 Per
+<sup>2</sup> Il recurs sto vegnir inoltrà en scrit entaifer 3 dis suenter la scuverta dal motiv da recurs, il pli tard dentant il terz di suenter la publicaziun dal resultat en il Fegl uffizial chantunal.[^158]
 
-il tractament d’ina iniziativa dal pievel tras il Cussegl federal e tras
-l’Assamblea federala sco er per ils termins che ston vegnir observads en quest
-connex valan las disposiziuns da la lescha dal parlament dals 13 da december
-2002140.
+###### Art. 78 Acta da recurs
 
-Art. 76141
+<sup>1</sup> Per motivar il recurs ston las actas cuntegnair ina curta preschentaziun dals fatgs.
 
-Cuntraproject direct142
+<sup>2</sup> …[^159]
 
-1 Sche l’Assamblea federala concluda in cuntraproject, vegnan preschentadas a las
+###### Art. 79 Decisiuns da recurs e disposiziuns
 
-persunas cun dretg da votar trais dumondas sin il medem cedel da votar. Mintga persuna cun dretg da votar po declerar senza restricziuns:
-137
-138
+<sup>1</sup> La regenza chantunala decida davart il recurs entaifer 10 dis suenter l’entrada dal recurs.
 
-139
-140
-141
+<sup>2</sup> Sch’ella constatescha irregularitads, sin recurs u d’uffizi, decretescha ella, sche pussaivel avant la fin da la procedura d’elecziun u da votaziun, las disposiziuns necessarias per eliminar quellas irregularitads.
 
-142
+<sup>2bis</sup> La regenza refusa recurs da votaziun u recurs electorals senza in’examinaziun pli detagliada, sche las irregularitads crititgadas n’èn betg stadas en cas – ni pervia da lur gener ni pervia da lur dimensiun – d’influenzar decisivamain il resultat principal da la votaziun u da l’elecziun.[^160]
 
-Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il 1. da mars 2000
-(CULF 2000 411 413; Fegl uffizial federal 1999 7922)
-Integrà tras la cifra I da la LF dals 25 da settember 2009 (retratga cundiziunada d’ina
-iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (CULF 2010 271; Fegl uffizial
-federal 2009 3591 3609)
-Integrà tras la cifra I da la LF dals 26 da settember 2014 (elecziuns dal Cussegl naziunal),
-en vigur dapi il 1. da mars 2015 (CULF 2015 543; Fegl uffizial federal 2013 9217)
-CS 171.10
-Abolì tras la cifra II da la LF dals 7 d’october 1988 (CULF 1989 260; Fegl uffizial federal
-1987 III 377 388). Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il
-1. da mars 2000 (CULF 2000 411 413; Fegl uffizial federal 1999 7922)
-Integrà tras la cifra I da la LF dals 25 da settember 2009 (retratga cundiziunada d’ina
-iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (CULF 2010 271; Fegl uffizial
-federal 2009 3591 3609)
+<sup>3</sup> La regenza chantunala communitgescha sia decisiun da recurs ed autras disposiziuns tenor ils artitgels 34 fin 38 e 61 alinea 2 da la Lescha federala dals 20 da december 1968[^161] davart la procedura administrativa e las annunzia a la Chanzlia federala.[^162]
 
-29
+###### Art. 80[^163] Recurs tar il Tribunal federal
 
-161.1
+<sup>1</sup> Cunter decisiuns da recurs da la regenza chantunala (art. 77) poi vegnir fatg recurs tar il Tribunal federal a norma da la Lescha federala dals 17 da zercladur 2005[^164] davart il Tribunal federal.
 
-Dretgs politics
+<sup>2</sup> Igl è ultra da quai admess da far in recurs tar il Tribunal federal cunter disposiziuns da la Chanzlia federala, nua che quella refusa da registrar ina partida en il register da las partidas ubain nua che quella decida, sch’ina iniziativa dal pievel u in referendum n’è betg reussì. I n’è betg admess da far in recurs cunter ina simpla communicaziun en il Fegl uffizial federal ch’il dumber minimal da suttascripziuns saja vegnì manchentà cleramain tar ina dumonda dal pievel en fatgs federals (art. 66 al. 1 e 72 al. 1).[^165]
 
-a.
+<sup>3</sup> Las commembras ed ils commembers dal comité d’iniziativa pon far recurs er cunter disposiziuns da la Chanzlia federala davart la valaivladad formala da la glista da suttascripziuns (art. 69 al. 1) e concernent il titel da l’iniziativa (art. 69 al. 2).
 
-sch’ella preferescha l’iniziativa dal pievel empè dal dretg vertent;
+###### Art. 81 ed 82[^166]
 
-b.
+# 7. titel Disposiziuns cuminaivlas
 
-sch’ella preferescha il cuntraproject empè dal dretg vertent;
+###### Art. 83 Dretg chantunal
 
-c.
+Sche questa lescha ed ils decrets federals executivs na cuntegnan naginas disposiziuns, vala il dretg chantunal. Resalvada resta la Lescha federala dals 16 da december 1943[^167] davart l’organisaziun giudiziala.
 
-tgenina da las duas propostas che duai entrar en vigur, sch’il pievel ed ils
-chantuns prefereschan tuts dus projects empè dal dretg vertent.
+###### Art. 84 Utilisaziun da meds auxiliars tecnics
 
-2 La maioritad absoluta vegn eruida separadamain per mintga dumonda. Dumondas
+<sup>1</sup> Il Cussegl federal po autorisar las regenzas chantunalas da decretar disposiziuns che divergeschan da questa lescha per eruir ils resultats da l’elecziun e da la votaziun cun meds auxiliars tecnics.[^168]
 
-betg respundidas na vegnan betg resguardadas.
-3 Sche tant l’iniziativa dal pievel sco er il cuntraproject vegnan acceptads, decida il
+<sup>2</sup> L’utilisaziun da meds auxiliars tecnics per elecziuns e per votaziuns sto vegnir approvada dal Cussegl federal.[^169]
 
-resultat da la terza dumonda. Quel project che cuntanscha dapli vuschs dal pievel e
-dals chantuns tar la terza dumonda entra en vigur.
+###### Art. 85[^170]
 
-5a. titel:143 Register da las partidas
-Art. 76a
-1 Ina partida politica po sa laschar registrar uffizialmain tar la Chanzlia federala,
+###### Art. 86[^171] Acts uffizials gratuits
 
-sch’ella:
-a.
+<sup>1</sup> Per acts uffizials sin fundament da questa lescha na dastgan vegnir mess a quint nagins custs. En cas da recurs targlinants u en cas da recurs cunter la buna fai pon vegnir mess a quint ils custs a la recurrenta u al recurrent.
 
-ha la furma giuridica d’ina uniun en il senn dals artitgels 60 fin 79 dal Cudesch civil svizzer144;
+<sup>2</sup> En la procedura davant il Tribunal federal sa drizza l’obligaziun da surpigliar ils custs tenor la Lescha federala dals 17 da zercladur 2005[^172] davart il Tribunal federal.
 
-b.
+###### Art. 87 Retschertgas statisticas
 
-è represchentada sut il medem num cun almain ina commembra u in commember en il Cussegl naziunal ubain cun almain mintgamai trais commembras e
-commembers en trais parlaments chantunals.
+<sup>1</sup>
 
-2 Per sa laschar registrar en il register da las partidas inoltrescha l’uniun a la Chanzlia
+La Confederaziun fa statisticas davart las elecziuns federalas e davart las votaziuns federalas dal pievel; areguard il plaun communal, districtual e chantunal infurmeschan questas statisticas:
 
-federala ils suandants documents e las suandantas indicaziuns:
-a.
+- a. en cas d’elecziuns: davart il dumber da vuschs che las candidatas ed ils candidats sco er las glistas electoralas han survegnì;
+- b. en cas da votaziuns: davart il dumber da vuschs affirmativas ch’ils projects da votaziun han survegnì.[^173]
 
-in exemplar dals statuts giuridicamain valaivels;
+<sup>1bis</sup> Il Cussegl federal po ordinar ulteriuras retschertgas statisticas davart las elecziuns dal Cussegl naziunal e davart las votaziuns dal pievel.[^174]
 
-b.
+<sup>2</sup> Suenter avair consultà la regenza chantunala cumpetenta po el prevair en tschertas vischnancas la separaziun da la votaziun tenor schlattaina e tenor gruppas da vegliadetgna.
 
-il num statutar e la sedia da la partida;
+<sup>3</sup> Il secret da votaziun na dastga betg vegnir violà.
 
-c.
+# 8. titel Disposiziuns finalas
 
-ils nums e las adressas da las persunas che presidieschan e che mainan las
-fatschentas da la partida naziunala.
+## 1. chapitel Midada ed aboliziun dal dretg vertent
 
-3 La Chanzlia federala maina in register cun las indicaziuns da las partidas. Quest
-register è public. Ils detagls regla l’Assamblea federala en in’ordinaziun.
+###### Art. 88 Midada da leschas federalas
 
-6. titel: Giurisdicziun
-Art. 77
+…[^175]
 
-Recurs
-
-1 Tar la regenza chantunala pon ins far recurs:
-
-143
-
-Integrà tras la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-144 CS 210
-
-30
-
-161.1
-
-Lescha federala
-
-a.145 pervia da la violaziun dal dretg da votar tenor ils artitgels 2 fin 4, tenor l’artitgel 5 alineas 3 e 6 sco er tenor ils artitgels 62 e 63 (recurs cunter il dretg da
-votar);
-b.146 pervia dad irregularitads tar las votaziuns (recurs da votaziun);
-c.
-
-pervia dad irregularitads tar la preparaziun e tar la realisaziun da las elecziuns dal Cussegl naziunal (recurs electoral).
-
-2 Il recurs sto vegnir inoltrà en scrit entaifer 3 dis suenter la scuverta dal motiv da
-recurs, il pli tard dentant il terz di suenter la publicaziun dal resultat en il Fegl
-uffizial chantunal.147
-
-Art. 78
-
-Acta da recurs
-
-1 Per motivar il recurs ston las actas cuntegnair ina curta preschentaziun dals fatgs.
-2 ...148
-
-Art. 79
-
-Decisiuns da recurs e disposiziuns
-
-1 La regenza chantunala decida davart il recurs entaifer 10 dis suenter l’entrada dal
-
-recurs.
-2 Sch’ella
-
-constatescha irregularitads, sin recurs u d’uffizi, relascha ella, sche
-pussaivel avant la fin da la procedura d’elecziun u da votaziun, las disposiziuns
-necessarias per eliminar quellas irregularitads.
-
-2bis La regenza refusa recurs da votaziun u recurs electorals senza in’examinaziun pli
-detagliada, sche las irregularitads crititgadas n’èn betg stadas en cas – ni pervia da
-lur gener ni pervia da lur dimensiun – d’influenzar decisivamain il resultat principal
-da la votaziun u da l’elecziun.149
-3 La regenza chantunala communitgescha sia decisiun da recurs ed autras disposiziuns tenor ils artitgels 34 fin 38 e 61 alinea 2 da la Lescha federala dals 20 da december 1968150 davart la procedura administrativa e las annunzia a la Chanzlia federala.151
-
-145
-146
-147
-148
-149
-150
-151
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Versiun tenor la cifra I da la LF dals 21 da zercladur 2002, en vigur dapi il 1. da schaner
-2003 (CULF 2002 3193 3199; Fegl uffizial federal 2001 6401)
-Abolì tras la cifra I da la LF dals 18 da mars 1994 (CULF 1994 2414; Fegl uffizial federal
-1993 III 445)
-Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-CS 172.021
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-
-31
-
-161.1
-Art. 80152
-
-Dretgs politics
-
-Recurs tar il Tribunal federal
-
-1 Cunter decisiuns da recurs da la regenza chantunala (art. 77) poi vegnir fatg recurs
-
-tar il Tribunal federal a norma da la Lescha federala dals 17 da zercladur 2005153
-davart il Tribunal federal.
-2 Igl è ultra da quai admess da far in recurs tar il Tribunal federal cunter disposiziuns
-
-da la Chanzlia federala, nua che quella refusa da registrar ina partida en il register da
-las partidas ubain nua che quella decida, sch’ina iniziativa dal pievel u in referendum
-n’è betg reussì. I n’è betg admess da far in recurs cunter ina simpla communicaziun
-en il Fegl uffizial federal ch’il dumber minimal da suttascripziuns saja vegnì
-manchentà cleramain tar ina dumonda dal pievel en fatgs federals (art. 66 al. 1 e 72
-al. 1).154
-3 Las commembras ed ils commembers dal comité d’iniziativa pon far recurs er
-cunter disposiziuns da la Chanzlia federala davart la valaivladad formala da la glista
-da suttascripziuns (art. 69 al. 1) e concernent il titel da l’iniziativa (art. 69 al. 2).
-
-Art. 81 ed 82155
-
-7. titel: Disposiziuns cuminaivlas
-Art. 83
-
-Dretg chantunal
-
-Sche questa lescha ed ils relaschs federals executivs na cuntegnan naginas disposiziuns, vala il dretg chantunal. Resalvada resta la Lescha federala dals 16 da
-december 1943156 davart l’organisaziun giudiziala.
-
-152
-153
-154
-
-155
-156
-
-32
-
-Versiun tenor la cifra 2 da l’agiunta tar la Lescha dals 17 da zercladur 2005 davart il
-Tribunal federal, en vigur dapi il 1. da schaner 2007 (CS 173.110)
-CS 173.110
-Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la
-legislaziun federala davart ils dretgs politics, en vigur dapi il 1. da schaner 2008
-(CULF 2007 4635 4637; Fegl uffizial federal 2006 5261)
-Abolids tras la cifra 2 da l’agiunta tar la Lescha dals 17 da zercladur 2005 davart il
-Tribunal federal, cun effect dapi il 1. da schaner 2007 (CS 173.110)
-[CRLF 3 531; CULF 1948 485 art. 86, 1955 871 art. 118, 1959 902, 1969 737 art. 80 lit. b
-767, 1977 237 cifra II 3 862 art. 52 cifra 2 1323 cifra III, 1978 688 art. 88 cifra 3 1450,
-1979 42, 1980 31 cifra IV 1718 art. 52 cifra 2 1819 art. 12 al. 1, 1982 1676 agiunta
-cifra 13, 1983 1886 art. 36 cifra 1, 1986 926 art. 59 cifra 1, 1987 226 cifra II 1 1665 cifra
-II, 1988 1776 agiunta cifra II 1, 1989 504 art. 33 lit. a, 1990 938 cifra III al. 5, 1992 288,
-1993 274 art. 75 cifra 1 1945 agiunta cifra 1, 1995 1227 agiunta cifra 3 4093 agiunta
-cifra 4, 1996 508 art. 36 750 art. 17 1445 agiunta cifra 2 1498 agiunta cifra 2, 1997 1155
-agiunta cifra 6 2465 agiunta cifra 5, 1998 2847 agiunta cifra 3 3033 agiunta cifra 2,
-1999 1118 agiunta cifra 1 3071 cifra I 2, 2000 273 agiunta cifra 6 416 cifra I 2 505
-cifra I 1 2355 agiunta cifra 1 2719, 2001 114 cifra I 4 894 art. 40 cifra 3 1029 art. 11 al. 2,
-2002 863 art. 35 1904 art. 36 cifra 1 2767 cifra II 3988 agiunta cifra 1, 2003 2133 agiunta
-cifra 7 3543 agiunta cifra II 4 lit. a 4557 agiunta cifra II 1, 2004 1985 agiunta
-cifra II 1 4719 agiunta cifra II 1, 2005 5685 agiunta cifra 7. CULF 2006 1205 art. 131 al.
-1] vesair ussa la Lescha federala dals 17 da zercladur 2005 davart il Tribunal federal (CS
-173.110)
-
-161.1
-
-Lescha federala
-
-Art. 84
-
-Utilisaziun da meds auxiliars tecnics
-
-1 Il Cussegl federal po autorisar las regenzas chantunalas da relaschar disposiziuns
-
-che divergeschan da questa lescha per eruir ils resultats da l’elecziun e da la votaziun
-cun meds auxiliars tecnics.157
-2 L’utilisaziun da meds auxiliars tecnics per elecziuns e per votaziuns sto vegnir
-approvada dal Cussegl federal.158
-
-Art. 85159
-Art. 86160
-
-Acts uffizials gratuits
-
-1 Per acts uffizials sin fundament da questa lescha na dastgan vegnir mess a quint
-
-nagins custs. En cas da recurs targlinants u en cas da recurs cunter la buna fai pon
-vegnir mess a quint ils custs a la recurrenta u al recurrent.
-2 En la procedura davant il Tribunal federal sa drizza l’obligaziun da surpigliar ils
-
-custs tenor la Lescha federala dals 17 da zercladur 2005161 davart il Tribunal federal.
-Art. 87
-
-Retschertgas statisticas
-
-1 Il Cussegl federal po ordinar retschertgas statisticas davart las elecziuns dal Cussegl
-
-naziunal e davart votaziuns.
-2 Suenter avair consultà la regenza chantunala cumpetenta po el prevair en tschertas
-
-vischnancas la separaziun da la votaziun tenor schlattaina e tenor gruppas da vegliadetgna.
-3 Il secret da votaziun na dastga betg vegnir violà.
-
-8. titel: Disposiziuns finalas
-1. chapitel: Midada ed aboliziun dal dretg vertent
-Art. 88
-
-Midada da leschas federalas
-
-…162
-
-157
-158
-159
-160
-161
-162
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da november
-1994 (CULF 1994 2414 2422; Fegl uffizial federal 1993 III 445)
-Abolì tras la cifra 2 da l’agiunta tar la Lescha federala dals 17 da zercladur 2005 davart
-il Tribunal federal, cun effect dapi il 1. da schaner 2007 (CS 173.110)
-Versiun tenor la cifra 2 da l’agiunta tar la Lescha federala dals 17 da zercladur 2005
-davart il Tribunal federal, en vigur dapi il 1. da schaner 2007 (CS 173.110)
-CS 173.110
-Las midadas pon vegnir consultadas sut CULF 1978 688
-
-33
-
-161.1
-Art. 89
-
-Dretgs politics
-
-Aboliziun da leschas federalas
+###### Art. 89 Aboliziun da leschas federalas
 
 Abolidas vegnan:
-a.
 
-la Lescha federala dals 19 da fanadur 1872163 davart las elecziuns e
-votaziuns federalas;
+- a. la Lescha federala dals 19 da fanadur 1872[^176] davart las elecziuns e votaziuns federalas;
+- b. la Lescha federala dals 17 da zercladur 1874[^177] concernent la votaziun dal pievel davart leschas federalas e davart conclus federals;
+- c. la Lescha federala dals 23 da mars 1962[^178] concernent la moda da proceder en cas da dumondas dal pievel davart la revisiun da la Constituziun federala (lescha davart las iniziativas dal pievel);
+- d. la Lescha federala dals 25 da zercladur 1965[^179] davart l’introducziun da facilitaziuns per elecziuns e votaziuns federalas;
+- e. la Lescha federala dals 8 da mars 1963[^180] davart la repartiziun da las deputadas e dals deputads dal Cussegl naziunal sin ils chantuns;
+- f. la Lescha federala dals 14 da favrer 1919[^181] davart l’elecziun dal Cussegl naziunal.
 
-b.
+## 2. chapitel Dretg transitoric, execuziun ed entrada en vigur
 
-la Lescha federala dals 17 da zercladur 1874164 concernent la votaziun dal
-pievel davart leschas federalas e davart conclus federals;
+###### Art. 90 Dretg transitoric
 
-c.
+<sup>1</sup> Questa lescha na vegn betg applitgada per fatgs e per recurs che sa refereschan ad elecziuns ed a votaziuns che han gì lieu avant ch’ella è entrada en vigur. Il medem vala per referendums e per iniziativas dal pievel ch’èn vegnids inoltrads avant quel termin. Per quests cas è decisiv il dretg vegl.
 
-la Lescha federala dals 23 da mars 1962165 concernent la moda da proceder
-en cas da dumondas dal pievel davart la revisiun da la Constituziun federala
-(lescha davart las iniziativas dal pievel);
+<sup>2</sup> Suenter 18 mais dapi l’entrada en vigur da questa lescha vegnan acceptadas mo pli glistas da suttascripziuns che correspundan a las disposiziuns da questa lescha.
 
-d.
+<sup>3</sup> …[^182]
 
-la Lescha federala dals 25 da zercladur 1965166 davart l’introducziun da
-facilitaziuns per elecziuns e votaziuns federalas;
+<sup>4</sup> …[^183]
 
-e.
+###### Art. 90a[^184] Disposiziun transitorica tar la midada dals 25 da settember 2009
 
-la Lescha federala dals 8 da mars 1963167 davart la repartiziun da las deputadas e dals deputads dal Cussegl naziunal sin ils chantuns;
+Per las iniziativas federalas dal pievel ch’èn pendentas il mument che la midada dals 25 da settember 2009 entra en vigur vala il dretg nov.
 
-f.
+###### Art. 91 Execuziun
 
-la Lescha federala dals 14 da favrer 1919168 davart l’elecziun dal Cussegl naziunal.
+<sup>1</sup> Il Cussegl federal decretescha las disposiziuns executivas.
 
-2. chapitel: Dretg transitoric, execuziun ed entrada en vigur
-Art. 90
+<sup>2</sup> Las disposiziuns executivas chantunalas ston vegnir approvadas da la Confederaziun[^185] per esser valaivlas. Ellas ston vegnir decretadas entaifer 18 mais suenter che questa lescha è vegnida acceptada da l’Assamblea federala.
 
-Dretg transitoric
+###### Art. 92 Referendum ed entrada en vigur
 
-1 Questa lescha na vegn betg applitgada per fatgs e per recurs che sa refereschan ad
+<sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
-elecziuns ed a votaziuns che han gì lieu avant ch’ella è entrada en vigur. Il medem
-vala per referendums e per iniziativas dal pievel ch’èn vegnids inoltrads avant quel
-termin. Per quests cas è decisiv il dretg vegl.
-2 Suenter 18 mais dapi l’entrada en vigur da questa lescha vegnan acceptadas mo pli
+<sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-glistas da suttascripziuns che correspundan a las disposiziuns da questa lescha.
-3 ...169
-4 ...170
+Data da l’entrada en vigur: 1. da fanadur 1978[^186]
 
-163
-164
-165
-166
-167
-168
-169
-
-[CRLF 1 157; CULF 1952 69, 1966 849 art. 9, 1971 1365]
-[CRLF 1 173; CULF 1962 789 art. 11 al. 3]
-[CULF 1962 789]
-[CULF 1966 849]
-[CULF 1963 419]
-[CRLF 1 180; CULF 1975 601 710]
-Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal
-dretg federal, cun effect dapi il 1. d’avust 2008 (CULF 2008 3437 3452; Fegl uffizial
-federal 2007 6121)
-170 Integrà tras la cifra III da la LF dals 9 da mars 1978 (CULF 1978 1694; Fegl uffizial federal 1977 III 819). Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (CULF 2008 3437 3452;
-Fegl uffizial federal 2007 6121)
-
-34
-
-161.1
-
-Lescha federala
-
-Art. 90a171
-
-Disposiziun transitorica tar la midada dals 25 da settember 2009
-
-Per las iniziativas federalas dal pievel ch’èn pendentas il mument che la midada dals
-25 da settember 2009 entra en vigur vala il dretg nov.
-Art. 91
-
-Execuziun
-
-1 Il Cussegl federal relascha las disposiziuns executivas.
-2 Las disposiziuns executivas chantunalas ston vegnir approvadas da la Confedera-
-
-ziun172 per esser valaivlas. Ellas ston vegnir relaschadas entaifer 18 mais suenter che
-questa lescha è vegnida acceptada da l’Assamblea federala.
-Art. 92
-
-Referendum ed entrada en vigur
-
-1 Questa lescha è suttamessa al referendum facultativ.
-2 Il Cussegl federal fixescha l’entrada en vigur.
-
-Data da l’entrada en vigur: 1. da fanadur 1978173
-
-171
-
-Integrà tras la cifra I da la LF dals 25 da settember 2009 (retratga cundiziunada d’ina
-iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (CULF 2010 271; Fegl uffizial
-federal 2009 3591 3609)
-172 Expressiun tenor la cifra III da la LF dals 15 da december 1989 davart l’approvaziun da
-relaschs chantunals tras la Confederaziun, en vigur dapi il 1. da favrer 1991
-(CULF 1991 362 369; Fegl uffizial federal 1988 II 1333)
-173 COCF dals 24 da matg 1978 (CULF 1978 711)
-
-35
-
-161.1
-
-36
-
-Dretgs politics
+[^1]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^2]: SR 101
+[^3]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^4]: BBl 1975 I 1317
+[^5]: Abolì tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^6]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 19 da dec. 2008 (Protecziun da creschids, dretg da persunas e d’uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^7]: Integrà la segunda frasa tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^8]: Integrà la segunda frasa tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^9]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^10]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^11]: Abolì tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^12]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^13]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^14]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^15]: Integrà la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^16]: Abolì tras la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^17]: Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^18]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^19]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^20]: Integrà tras la cifra I da la LF dals 5 d’october 2007, en vigur dapi ils 15 da schan. 2009 (AS 2009 1; BBl 2006 9259 9279).
+[^21]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^22]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^23]: Expressiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). Questa midada è resguardada en l’entir decret
+[^24]: Integrà la terza frasa tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^25]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^26]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^27]: Abolì tras la cifra II da la LF dals 22 da mars 1991, en vigur dapi il 1. da fanadur 1992 (AS 1991 2388; BBl 1990 III 445).
+[^28]: Expressiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121). Questa midada è resguardada en l’entir decret
+[^29]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^30]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^31]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^32]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^33]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^34]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^35]: Versiun tenor la cifra 2 da l’agiunta tar la L dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^36]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^37]: Versiun tenor l’art. 17 cifra 1 da la LF dals 22 da zercl. 2007 davart la dumbraziun dal pievel, en vigur dapi il 1. da schan. 2008 (AS 2007 6743; BBl 2007 53).
+[^38]: SR 431.112
+[^39]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^40]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^41]: Abolì tras la cifra II 1 da l’agiunta tar la LF dals 13 da dec. 2002 davart l’Assamblea federala, en vigur dapi ils 3 da dec. 2007 (AS 2003 3543; BBl 2001 3467 5428).
+[^42]: Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il 1. da mars 2000 (AS 2000 411; BBl 1999 7922).
+[^43]: Integrà tenor la cifra I da la LF dals 18 da mars 1994 (AS 1994 2414; BBl 1993 III 445). Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^44]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^45]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^46]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^47]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^48]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^49]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^50]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^51]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002 (AS 2002 3193; BBl 2001 6401). Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^52]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^53]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^54]: Abolì tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^55]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^56]: Versiun da las emprimas duas frasas tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^57]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^58]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^59]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^60]: Integrà tras l’art. 21 cifra 1 da la LF dals 18 da zercl. 2004 davart las publicaziuns uffizialas (AS 2004 4929; BBl 2003 7711). Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^61]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^62]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^63]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^64]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^65]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^66]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^67]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^68]: Integrà la segunda frasa tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^69]: Abolì la segunda e la terza frasa tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^70]: Abolì tras la cifra II da la LF dals 22 da mars 1991, en vigur dapi il 1. da fanadur 1992 (AS 1991 2388; BBl 1990 III 445).
+[^71]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^72]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^73]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^74]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^75]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^76]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^77]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^78]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^79]: Abolì tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^80]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^81]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^82]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^83]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^84]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^85]: Integrà tenor la cifra I da la LF dals 18 da mars 1994 (AS 1994 2414; BBl 1993 III 445). Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^86]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^87]: Abolì tras la cifra II da la LF dals 22 da mars 1991, en vigur dapi il 1. da fanadur 1992 (AS 1991 2388; BBl 1990 III 445).
+[^88]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^89]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^90]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^91]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^92]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^93]: Integrà tras l’art. 17 cifra 1 da la LF dals 21 da mars 1986 davart las collecziuns da leschas ed il BBl, en vigur dapi ils 15 da matg 1987 (AS 1987 600; BBl 1983 III 429).
+[^94]: Integrà la segunda frasa tras l’art. 21 cifra 1 da la LF dals 18 da zercl. 2004 davart las publicaziuns uffizialas, en vigur dapi il 1. da schan. 2005 (AS 2004 4929; BBl 2003 7711).
+[^95]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^96]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^97]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^98]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^99]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^100]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^101]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^102]: Las disposiziuns dal 4. titel (art. 59–67) da questa lescha ch’èn vegnidas revedidas tras la LF dals 21 da zercl. 1996 (AS 1997 753) valan mo per ils decrets ch’èn vegnids deliberads da las chombras federalas suenter ils 31 da mars 1997 (AS 1997 760 art. 2 al. 1).
+[^103]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^104]: Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^105]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^106]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^107]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^108]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^109]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^110]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^111]: SR 311.0
+[^112]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^113]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^114]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^115]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^116]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^117]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^118]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^119]: Abolì tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^120]: Abolì tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^121]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^122]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^123]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^124]: Versiun tenor la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^125]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^126]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^127]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^128]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^129]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^130]: Las disposiziuns dal 5. titel (art. 68–74) da questa lescha ch’èn vegnidas revedidas tras la LF dals 21 da zercl. 1996 (AS 1997 753) valan mo per las iniziativas dal pievel che cumenzan a rimnar suttascripziuns suenter ils 31 da mars 1997 (AS 1997 760 art. 2 al. 2).
+[^131]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^132]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^133]: Versiun tenor la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^134]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^135]: SR 311.0
+[^136]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^137]: Integrà tras la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^138]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^139]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^140]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^141]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^142]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^143]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^144]: Versiun tenor la cifra I da la LF dals 21 da zercl. 1996, en vigur dapi il 1. d’avr. 1997 (AS 1997 753; BBl 1993 III 445).
+[^145]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^146]: Abolì tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^147]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^148]: Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il 1. da mars 2000 (AS 2000 411; BBl 1999 7922).
+[^149]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^150]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da mars 2015 (AS 2015 543; BBl 2013 9217).
+[^151]: SR 171.10
+[^152]: Versiun tenor la cifra I da la O dals 8 d’october 1999, en vigur dapi il 1. da mars 2000 (AS 2000 411; BBl 1999 7922).
+[^153]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^154]: Integrà tras la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^155]: SR 210
+[^156]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^157]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^158]: Versiun tenor la cifra I da la LF dals 21 da zercl. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3193; BBl 2001 6401).
+[^159]: Abolì tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^160]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^161]: SR 172.021
+[^162]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^163]: Versiun tenor la cifra 2 da l’agiunta tar la L dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^164]: SR 173.110
+[^165]: Versiun tenor la cifra I 1 da la LF dals 23 da mars 2007 concernent la midada da la legislaziun federala davart ils dretgs politiSR, en vigur dapi il 1. da schan. 2008 (AS 2007 4635; BBl 2006 5261).
+[^166]: Abolì tras la cifra 2 da l’agiunta tar la L dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^167]: [BS 3 531; AS 1948 485 art. 86, 1955 871 art. 118, 1959 902, 1969 737 art. 80 lit. b 767, 1977 237 cifra II 3 862 art. 52 cifra 2 1323 cifra III, 1978 688 art. 88 cifra 3 1450, 1979 42, 1980 31 cifra IV 1718 art. 52 cifra 2 1819 art. 12 al. 1, 1982 1676 agiunta cifra 13, 1983 1886 art. 36 cifra 1, 1986 926 art. 59 cifra 1, 1987 226 cifra II 1 1665 cifra II, 1988 1776 agiunta cifra II 1, 1989 504 art. 33 lit. a, 1990 938 cifra III al. 5, 1992 288, 1993 274 art. 75 cifra 1 1945 agiunta cifra 1, 1995 1227 agiunta cifra 3 4093 agiunta cifra 4, 1996 508 art. 36 750 art. 17 1445 agiunta cifra 2 1498 agiunta cifra 2, 1997 1155 agiunta cifra 6 2465 agiunta cifra 5, 1998 2847 agiunta cifra 3 3033 agiunta cifra 2, 1999 1118 agiunta cifra 1 3071 cifra I 2, 2000 273 agiunta cifra 6 416 cifra I 2 505 cifra I 1 2355 agiunta cifra 1 2719, 2001 114 cifra I 4 894 art. 40 cifra 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 cifra 1 2767 cifra II 3988 agiunta cifra 1, 2003 2133 agiunta cifra 7 3543 agiunta cifra II 4 lit. a 4557 agiunta cifra II 1, 2004 1985 agiunta cifra II 1 4719 agiunta cifra II 1, 2005 5685 agiunta cifra 7. AS 2006 1205 art. 131 al. 1] vesair ussa la LF dals 17 da zercl. 2005 davart il Tribunal federal (SR 173.110).
+[^168]: Versiun tenor la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^169]: Integrà tras la cifra I da la LF dals 18 da mars 1994, en vigur dapi ils 15 da nov. 1994 (AS 1994 2414; BBl 1993 III 445).
+[^170]: Abolì tras la cifra 2 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^171]: Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da zercl. 2005 davart il TF, en vigur dapi il 1. da schan. 2007 (AS 2006 1205 1069 art. 1 lit. a; BBl 2001 4202).
+[^172]: SR 173.110
+[^173]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^174]: Integrà tras la cifra I da la LF dals 26 da sett. 2014 (Elecziuns dal Cussegl naziunal), en vigur dapi il 1. da nov. 2015 (AS 2015 543; BBl 2013 9217).
+[^175]: Las midadas pon vegnir consultadas sut AS 1978 688.
+[^176]: [BS 1 157; AS 1952 69, 1966 849 art. 9, 1971 1365]
+[^177]: [BS 1 173; AS 1962 789 art. 11 al. 3]
+[^178]: [AS 1962 789]
+[^179]: [AS 1966 849]
+[^180]: [AS 1963 419]
+[^181]: [BS 1 180; AS 1975 601 710]
+[^182]: Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^183]: Integrà tras la cifra III da la LF dals 9 da mars 1978 (AS 1978 1694; BBl 1977 III 819). Abolì tras la cifra II 4 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^184]: Integrà tras la cifra I da la LF dals 25 da sett. 2009 (Retratga cundiziunada d’ina iniziativa dal pievel), en vigur dapi il 1. da favrer 2010 (AS 2010 271; BBl 2009 3591 3609).
+[^185]: Expressiun tenor la cifra III da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favrer 1991 (AS 1991 362; BBl 1988 II 1333).
+[^186]: COCF dals 24 da matg 1978.
