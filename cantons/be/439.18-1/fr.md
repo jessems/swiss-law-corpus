@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.18-1"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "fr"
-version: "2015-05-20"
-source: "https://www.lexfind.ch/tolv/134117/fr"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/134120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23982"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Accord intercantonal sur la reconnaissance des diplômes de fin d’études
 (Accord sur la reconnaissance des diplômes)
-du 18.02.1993 (état au 20.05.2015)
+du 18.02.1993 (état au 01.11.2015)
 
 Art. 1
 But
@@ -25,10 +25,8 @@ ainsi que la tenue d’une liste des enseignants auxquels a été retiré le dro
 d’enseigner et celle d’un registre des professionnels de la santé. *
 2
 
-Il règle également, en application du droit national et international, la
-reconnaissance des diplômes de fin d’études étrangers ainsi que la mise en
-œuvre de l'obligation de déclaration à laquelle sont soumis les prestataires de
-services. *
+Il règle également, en application du droit national et international, la reconnaissance des diplômes de fin d’études étrangers ainsi que la mise en œuvre
+de l'obligation de déclaration à laquelle sont soumis les prestataires de services. *
 3
 
 Il favorise le libre accès aux cycles de formation supérieure et à l'exercice de
@@ -36,31 +34,25 @@ la profession. Il contribue à assurer des formations de qualité dans toute la
 Suisse.
 4
 
-Il sert de base aux conventions passées entre la Confédération et les
-cantons, telles que stipulées à l’article 16, alinéa 2 de la loi fédérale du 6
-octobre 1995 sur les hautes écoles spécialisées (LHES) 1). *
+Il sert de base aux conventions passées entre la Confédération et les cantons, telles que stipulées à l’article 16, alinéa 2 de la loi fédérale du 6 octobre
+1995 sur les hautes écoles spécialisées (LHES)1). *
 Art. 2
 Champ d'application
 1
-Le présent accord s'applique à toutes les formations et à toutes les
-professions qui sont réglementées par les cantons. *
+Le présent accord s'applique à toutes les formations et à toutes les professions qui sont réglementées par les cantons. *
 Art. 3
 Collaboration avec la Confédération
 1
-Dans les domaines où les compétences sont partagées entre la
-Confédération et les cantons, des solutions communes doivent être
-recherchées.
+Dans les domaines où les compétences sont partagées entre la Confédération et les cantons, des solutions communes doivent être recherchées.
 2
 
-La collaboration avec la Confédération intervient notamment dans les
-domaines suivants:
+La collaboration avec la Confédération intervient notamment dans les domaines suivants:
 a
 b
 
 1)
 
-reconnaissance des certificats de maturité (aptitude générale à
-entreprendre des études supérieures),
+reconnaissance des certificats de maturité (aptitude générale à entreprendre des études supérieures),
 reconnaissance des différents certificats de maturité spécialisée et, plus
 généralement, de l’aptitude à entreprendre des études dans une haute
 école spécialisée,
@@ -75,18 +67,15 @@ RS 414.71
 
 c
 
-reconnaissance des diplômes pour l’enseignement dans les écoles
-professionnelles,
+reconnaissance des diplômes pour l’enseignement dans les écoles professionnelles,
 d
 définition des principes qui régissent l’offre d’études sanctionnées par un
 diplôme dans le domaine des hautes écoles spécialisées, et
 e * consultation et participation des cantons dans les affaires internationales.
 3
 La conclusion d’accords tels que prévus à l’article 1, alinéa 4 relève de la
-compétence de l’Assemblée plénière de la Conférence des directeurs de
-l’instruction publique (CDIP). Dans le domaine des professions de la santé, la
-Conférence des directeurs de la santé (CDS) doit être associée à toute
-négociation menée en vue de la conclusion d’un accord. *
+compétence de l’Assemblée plénière de la Conférence des directeurs de l’instruction publique (CDIP). Dans le domaine des professions de la santé, la
+Conférence des directeurs de la santé (CDS) doit être associée à toute négociation menée en vue de la conclusion d’un accord. *
 Art. 4 *
 Autorité de reconnaissance
 1
@@ -100,18 +89,15 @@ une voix consultative.
 Art. 5
 Application de l'accord
 1
-La Conférence des directeurs de l'instruction publique est chargée de
-l'application de l'accord.
+La Conférence des directeurs de l'instruction publique est chargée de l'application de l'accord.
 2
 
 Elle collabore avec la Confédération et avec la Conférence universitaire
-suisse pour toutes les questions relatives aux diplômes de fin d’études
-universitaires. *
+suisse pour toutes les questions relatives aux diplômes de fin d’études universitaires. *
 3
 
-La CDS est chargée de l'application de l'accord dans son domaine de
-compétence. Elle peut en confier la réalisation à des tiers; elle en assure dans
-tous les cas la surveillance. *
+La CDS est chargée de l'application de l'accord dans son domaine de compétence. Elle peut en confier la réalisation à des tiers; elle en assure dans tous
+les cas la surveillance. *
 Art. 6
 Règlements de reconnaissance
 1
@@ -127,8 +113,7 @@ la procédure de reconnaissance,
 les conditions de reconnaissance auxquelles sont soumis les diplômes de
 fin d'études étrangers, et
 la procédure relative à l'obligation des prestataires de services de déclarer
-leurs qualifications professionnelles et à la vérification de ces
-qualifications.
+leurs qualifications professionnelles et à la vérification de ces qualifications.
 
 3
 
@@ -143,15 +128,13 @@ elle assure l'approbation du règlement.
 3
 
 Le règlement de reconnaissance, respectivement son acceptation, doit être
-approuvé par deux tiers au moins des membres de l'autorité de
-reconnaissance compétente habilités à voter.
+approuvé par deux tiers au moins des membres de l'autorité de reconnaissance compétente habilités à voter.
 Art. 7
 Conditions de reconnaissance
 1
-Les conditions de reconnaissance énoncent les exigences minimales
-auxquelles le diplôme de fin d'études doit satisfaire. On tiendra compte de
-manière appropriée des standards relatifs à la formation et à la profession en
-Suisse, ainsi que d'éventuelles exigences internationales.
+Les conditions de reconnaissance énoncent les exigences minimales auxquelles le diplôme de fin d'études doit satisfaire. On tiendra compte de manière
+appropriée des standards relatifs à la formation et à la profession en Suisse,
+ainsi que d'éventuelles exigences internationales.
 2
 
 Le règlement doit stipuler:
@@ -176,23 +159,19 @@ les qualifications du personnel enseignant.
 Art. 8
 Effets de la reconnaissance
 1
-La reconnaissance atteste que le diplôme de fin d'études satisfait aux
-conditions stipulées dans le présent accord et dans le règlement de
-reconnaissance spécifique.
+La reconnaissance atteste que le diplôme de fin d'études satisfait aux conditions stipulées dans le présent accord et dans le règlement de reconnaissance
+spécifique.
 2
 
-Les cantons parties à l'accord garantissent aux titulaires d'un diplôme
-reconnu le même droit d'accès aux professions réglementées sur le plan
-cantonal que celui accordé à leurs propres ressortissantes et ressortissants au
-bénéfice d'un diplôme de fin d'études correspondant.
+Les cantons parties à l'accord garantissent aux titulaires d'un diplôme reconnu le même droit d'accès aux professions réglementées sur le plan cantonal
+que celui accordé à leurs propres ressortissantes et ressortissants au bénéfice
+d'un diplôme de fin d'études correspondant.
 3
 
 Les cantons parties à l'accord autorisent les titulaires d'un diplôme reconnu à
 fréquenter leurs écoles subséquentes dans les mêmes conditions que celles
-auxquelles sont soumis leurs propres ressortissantes et ressortissants au
-bénéfice d'un diplôme de fin d'études correspondant. D'éventuelles restrictions
-tenant à la capacité des écoles, ainsi qu'une participation financière
-appropriée, demeurent réservées.
+auxquelles sont soumis leurs propres ressortissantes et ressortissants au bénéfice d'un diplôme de fin d'études correspondant. D'éventuelles restrictions tenant à la capacité des écoles, ainsi qu'une participation financière appropriée,
+demeurent réservées.
 
 439.18-1
 
@@ -200,55 +179,38 @@ appropriée, demeurent réservées.
 
 4
 
-Les titulaires d'un diplôme reconnu ont le droit de porter le titre protégé
-correspondant pour autant que le règlement de reconnaissance le prévoit
-expressément.
+Les titulaires d'un diplôme reconnu ont le droit de porter le titre protégé correspondant pour autant que le règlement de reconnaissance le prévoit expressément.
 Art. 9
 Documentation, publication
 1
-La Conférence des directeurs de l'instruction publique
-documentation sur les diplômes de fin d'études reconnus.
-
-tient
-
-une
-
+La Conférence des directeurs de l'instruction publique tient une documentation sur les diplômes de fin d'études reconnus.
 2
 
-Les cantons parties à l'accord s'engagent à publier les règlements de
-reconnaissance dans la feuille officielle.
+Les cantons parties à l'accord s'engagent à publier les règlements de reconnaissance dans la feuille officielle.
 Art. 10 *
 Protection juridique
 1
 Toute contestation par un canton des règlements et des décisions adoptés
 par l'autorité de reconnaissance et tout litige entre les cantons peuvent faire
-l'objet d'une réclamation de droit public auprès du Tribunal fédéral en
-application de l'article 83, lettre b de la loi fédérale du 16 décembre 1943
-d'organisation judiciaire (Organisation judiciaire, OJ)1).
+l'objet d'une réclamation de droit public auprès du Tribunal fédéral en application de l'article 83, lettre b de la loi fédérale du 16 décembre 1943 d'organisation judiciaire (Organisation judiciaire, OJ)1).
 2
 
-Tout particulier concerné peut, dans un délai de 30 jours après notification,
-interjeter auprès d'une commission de recours mise en place par le comité de
-la conférence compétente un recours écrit et dûment motivé contre une
-décision de l'autorité de reconnaissance ou contre une décision concernant les
-émoluments prévus à l'article 12ter, alinéa 8. Les dispositions de la loi du 17
-juin 2005 sur le Tribunal administratif fédéral (LTAF) 2) s'appliquent mutatis
-mutandis. Toute décision d'une commission de recours peut elle-même faire
-l'objet d'un recours de la part de l'autorité de reconnaissance ou du particulier
-concerné auprès du Tribunal fédéral, en application des articles 82 ss de la loi
-du 17 juin 2005 sur le Tribunal fédéral (LTF)3). *
+Tout particulier concerné peut, dans un délai de 30 jours après notification, interjeter auprès d'une commission de recours mise en place par le comité de la
+conférence compétente un recours écrit et dûment motivé contre une décision
+de l'autorité de reconnaissance ou contre une décision concernant les émoluments prévus à l'article 12ter, alinéa 8. Les dispositions de la loi du 17 juin
+2005 sur le Tribunal administratif fédéral (LTAF) 2) s'appliquent mutatis mutandis. Toute décision d'une commission de recours peut elle-même faire l'objet
+d'un recours de la part de l'autorité de reconnaissance ou du particulier concerné auprès du Tribunal fédéral, en application des articles 82 ss de la loi du 17
+juin 2005 sur le Tribunal fédéral (LTF)3). *
 3
 
-Le comité de la conférence compétente définit dans un règlement la
-composition et l'organisation de la commission de recours.
+Le comité de la conférence compétente définit dans un règlement la composition et l'organisation de la commission de recours.
 Art. 11
 Dispositions pénales
 1
-Quiconque porte un titre protégé au sens de l'article 8, alinéa 4 du présent
-accord sans être titulaire d'un diplôme de fin d'études reconnu, ou utilise un
-titre propre à donner l'impression qu'il détient un tel diplôme, est passible des
-arrêts ou de l'amende. La négligence est également punissable. La poursuite
-pénale incombe aux cantons.
+Quiconque porte un titre protégé au sens de l'article 8, alinéa 4 du présent accord sans être titulaire d'un diplôme de fin d'études reconnu, ou utilise un titre
+propre à donner l'impression qu'il détient un tel diplôme, est passible des arrêts
+ou de l'amende. La négligence est également punissable. La poursuite pénale
+incombe aux cantons.
 1)
 2)
 3)
@@ -264,18 +226,13 @@ RS 173.110
 Art. 12 *
 Coûts et émoluments
 1
-Les coûts découlant du présent accord sont à la charge des cantons
-signataires au prorata du nombre d'habitants. Sont réservées les dispositions
-des alinéas 2, 3 et 4.
+Les coûts découlant du présent accord sont à la charge des cantons signataires au prorata du nombre d'habitants. Sont réservées les dispositions des
+alinéas 2, 3 et 4.
 2
 
-Pour l'établissement d'une attestation confirmant la reconnaissance
-rétroactive à l'échelon national d'un diplôme cantonal ou la déclaration des
-qualifications professionnelles d'un prestataire de services, de même que pour
-l'inscription des données nécessaires au sens de l'article 12ter, alinéa 5, et pour
-la communication de renseignements tirés du registre des professionnels de la
-santé au sens de l'article 12ter, alinéa 8, des émoluments allant de 100 à 1000
-francs peuvent être perçus.
+Pour l'établissement d'une attestation confirmant la reconnaissance rétroactive à l'échelon national d'un diplôme cantonal ou la déclaration des qualifications professionnelles d'un prestataire de services, de même que pour l'inscription des données nécessaires au sens de l'article 12ter, alinéa 5, et pour la communication de renseignements tirés du registre des professionnels de la santé
+au sens de l'article 12ter, alinéa 8, des émoluments allant de 100 à 1000 francs
+peuvent être perçus.
 3
 
 Pour toute décision ou décision de recours concernant
@@ -289,8 +246,7 @@ la reconnaissance d'un diplôme de fin d'études étranger,
 l'obligation des prestataires de services de déclarer leurs qualifications
 professionnelles, ou
 d
-la vérification des qualifications professionnelles des prestataires de
-services,
+la vérification des qualifications professionnelles des prestataires de services,
 des émoluments allant de 100 à 3000 francs peuvent être perçus.
 4
 
@@ -309,10 +265,8 @@ dès que la décision est exécutoire.
 La liste contient le nom de l’enseignant, la date de l’octroi du diplôme ou de
 l’autorisation d’exercer la profession, la date du retrait du droit d’enseigner, le
 nom de l’autorité compétente, la durée du retrait du droit d’enseigner ainsi que,
-le cas échéant, la date du retrait du diplôme. Les autorités cantonales et
-communales peuvent, sur demande écrite, obtenir ces renseignements à
-condition qu’elles prouvent leur intérêt légitime et que la demande concerne
-une personne précise.
+le cas échéant, la date du retrait du diplôme. Les autorités cantonales et communales peuvent, sur demande écrite, obtenir ces renseignements à condition
+qu’elles prouvent leur intérêt légitime et que la demande concerne une personne précise.
 
 439.18-1
 
@@ -320,34 +274,27 @@ une personne précise.
 
 3
 
-Tout enseignant figurant sur la liste intercantonale est informé de son
-inscription ou de la suppression de cette dernière. Il a, en tout temps, le droit
-de consulter les informations le concernant.
+Tout enseignant figurant sur la liste intercantonale est informé de son inscription ou de la suppression de cette dernière. Il a, en tout temps, le droit de
+consulter les informations le concernant.
 4
 
 L’inscription est effacée lorsque le droit d’enseigner est restitué à la fin de la
 période de retrait ou lorsque la personne concernée a 70 ans révolus.
 5
 
-Tout enseignant inscrit dans la liste peut, dans un délai de 30 jours après
-notification, interjeter contre cette décision un recours écrit et dûment motivé
-auprès de la commission de recours, comme le prévoit l’article 10, alinéa 2 du
+Tout enseignant inscrit dans la liste peut, dans un délai de 30 jours après notification, interjeter contre cette décision un recours écrit et dûment motivé auprès de la commission de recours, comme le prévoit l’article 10, alinéa 2 du
 présent accord.
 6
 
-Dans tout autres cas, les principes du droit du canton de Berne sur la
-protection des données s’appliquent mutatis mutandis.
+Dans tout autres cas, les principes du droit du canton de Berne sur la protec tion des données s’appliquent mutatis mutandis.
 Art. 12ter * Registre des professionnels de la santé
 1
 La CDS tient un registre des titulaires des diplômes suisses de fin d'études
 non universitaires dans les professions de la santé énumérées dans l'annexe
 au présent accord, ainsi que des titulaires des diplômes étrangers reconnus
-comme équivalents. Le registre recense également les personnes qui ont
-déclaré leurs qualifications professionnelles en vertu de la loi fédérale du 14
-décembre 2012 portant sur l'obligation des prestataires de services de déclarer
-leurs qualifications professionnelles dans le cadre des professions
-réglementées et sur la vérification de ces qualifications (LPPS) 1) et qui sont
-titulaires d'un diplôme dans l'une des professions indiquées en annexe.
+comme équivalents. Le registre recense également les personnes qui ont déclaré leurs qualifications professionnelles en vertu de la loi fédérale du 14 décembre 2012 portant sur l'obligation des prestataires de services de déclarer
+leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications (LPPS) 1) et qui sont titulaires d'un
+diplôme dans l'une des professions indiquées en annexe.
 2
 
 La CDS peut déléguer la tenue de ce registre à des tiers.
@@ -365,9 +312,8 @@ des autorisations de pratiquer.
 5
 
 Le registre contient les données nécessaires pour atteindre les buts visés à
-l'alinéa 4. En font aussi partie les données personnelles sensibles citées à
-l'alinéa 7, seconde phrase. Pour identifier précisément les personnes inscrites
-au registre et pour actualiser leurs données personnelles, le registre utilise en
+l'alinéa 4. En font aussi partie les données personnelles sensibles citées à l'alinéa 7, seconde phrase. Pour identifier précisément les personnes inscrites au
+registre et pour actualiser leurs données personnelles, le registre utilise en
 outre systématiquement le numéro AVS au sens de l'article 50e, alinéa 3 de la
 loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants
 (LAVS)2). Le Comité directeur de la CDS édicte les dispositions de détail.
@@ -385,50 +331,37 @@ RS 831.10
 
 Les services ayant compétence pour l'octroi des diplômes suisses et pour la
 reconnaissance des diplômes étrangers communiquent sans délai au service
-qui tient le registre tout octroi ou toute reconnaissance d'un diplôme. Les
-autorités cantonales compétentes communiquent sans délai audit service tout
-octroi, refus ou retrait d'une autorisation de pratiquer et toute modification de
-l'autorisation, notamment toute restriction à l'exercice de la profession et toute
-autre mesure relevant du droit de surveillance, de même que les données
-relatives aux personnes qui ont déclaré leurs qualifications professionnelles en
-vertu de la LPPS et sont habilitées à exercer leur profession. Les personnes
-visées à l'alinéa 1 livrent audit service toutes les données nécessaires au sens
+qui tient le registre tout octroi ou toute reconnaissance d'un diplôme. Les autorités cantonales compétentes communiquent sans délai audit service tout octroi, refus ou retrait d'une autorisation de pratiquer et toute modification de l'autorisation, notamment toute restriction à l'exercice de la profession et toute
+autre mesure relevant du droit de surveillance, de même que les données relatives aux personnes qui ont déclaré leurs qualifications professionnelles en vertu de la LPPS et sont habilitées à exercer leur profession. Les personnes visées à l'alinéa 1 livrent audit service toutes les données nécessaires au sens
 de l'alinéa 5 qui sont en leur possession, à moins que d'autres services ne
 soient tenus de les livrer.
 7
 
 Les données contenues dans le registre peuvent être consultées en ligne.
 Toutefois, les motifs de retrait ou de refus d'une autorisation de pratiquer, ainsi
-que les données relatives aux restrictions levées ou à toute autre mesure
-relevant du droit de surveillance, ne peuvent être consultés que par les
-autorités chargées de l'octroi des autorisations de pratiquer et de la
-surveillance. Le numéro AVS ne peut être consulté que par le service qui tient
-le registre et par les autorités chargées de l'octroi des autorisations de
-pratiquer. Toutes les autres données peuvent être consultées librement.
+que les données relatives aux restrictions levées ou à toute autre mesure relevant du droit de surveillance, ne peuvent être consultés que par les autorités
+chargées de l'octroi des autorisations de pratiquer et de la surveillance. Le numéro AVS ne peut être consulté que par le service qui tient le registre et par les
+autorités chargées de l'octroi des autorisations de pratiquer. Toutes les autres
+données peuvent être consultées librement.
 8
 
 Conformément à l'article 12, les personnes visées à l'alinéa 1 s'acquittent
 d'émoluments pour l'inscription des données nécessaires au sens de l'alinéa 5,
-et les personnes privées ou les services extracantonaux pour la
-communication de renseignements.
+et les personnes privées ou les services extracantonaux pour la communication de renseignements.
 9
 
 Toute inscription au registre est éliminée dès qu'une autorité déclare le décès
 de la personne concernée. Les données peuvent ensuite être utilisées à des
 fins statistiques sous une forme anonymisée. L'inscription d'un avertissement,
-d'un blâme ou d'une amende est éliminée du registre cinq ans après le
-prononcé de la mesure disciplinaire en question; l'inscription de restrictions à
-l'autorisation de pratiquer est éliminée cinq ans après la levée de celles-ci.
-L'inscription d'une interdiction temporaire de pratiquer est complétée dans le
-registre, dix ans après la levée de ladite interdiction, par la mention «radié».
+d'un blâme ou d'une amende est éliminée du registre cinq ans après le prononcé de la mesure disciplinaire en question; l'inscription de restrictions à l'autorisation de pratiquer est éliminée cinq ans après la levée de celles-ci. L'inscription d'une interdiction temporaire de pratiquer est complétée dans le registre,
+dix ans après la levée de ladite interdiction, par la mention «radié».
 10
 
 Les professionnels de la santé concernés ont, en tout temps, le droit de
 consulter les informations les concernant personnellement.
 11
 
-Dans tout autres cas, les principes du droit du canton de Berne sur la
-protection des données s'appliquent mutatis mutandis.
+Dans tout autres cas, les principes du droit du canton de Berne sur la protec tion des données s'appliquent mutatis mutandis.
 
 439.18-1
 
@@ -455,61 +388,48 @@ A1 Annexe 1: conformément à l'article 12ter, alinéa 1
 Art. A1-1
 1
 
-a
-b
-c
-d
-e
-f
-g
-h
-i
-k
-l
-m
-n
-o
-p
-q
-r
-s
-t
-u
-v
-w
-x
+a*
+b*
+c*
+d*
+e*
+f*
+g*
 
-chiropraticiennes et chiropraticiens
-ostéopathes
-infirmières et infirmiers
-infirmières et infirmiers en soins généraux
-infirmières et infirmiers en soins psychiatriques
-infirmières et infirmiers en hygiène maternelle et pédiatrie
-infirmières et infirmiers en soins intégrés
-infirmières et infirmiers diplômés niveau I
-infirmières-assistantes et infirmiers-assistants CC CRS
-infirmières et infirmiers de santé publique
-techniciennes et techniciens en salle d'opération
-ambulancières et ambulanciers
-sages-femmes
-laborantines médicales et laborantins médicaux
-podologues
-masseuses et masseurs médicaux
-techniciennes et techniciens en radiologie médicale
-orthoptistes
-diététiciennes et diététiciens
-ergothérapeutes
-physiothérapeutes
-hygiénistes dentaires
-assistantes et assistants en soins et santé communautaire
+ostéopathe diplômé(e) CDS
+logopédiste diplômé(e) CDIP
+Bachelor of Science HES en nutrition et diététique
+Bachelor/Master of Science HES en ergothérapie
+Bachelor of Science HES en sage-femme
+Bachelor/Master of Science HES en physiothérapie
+Bachelor/Master of Science HES en soins infirmiers / Master of Science in
+Nursing
+h * Bachelor of Science HES en optométrie
+i * opticienne et opticien diplômé(e)
+k * naturopathe avec diplôme fédéral
+l * spécialiste en activation ES
+m * technicienne et technicien en analyses biomédicales ES
+n * hygiéniste dentaire ES
+o * droguiste ES
+p * technicienne et technicien en radiologie médicale ES / Bachelor of
+Science HES-SO en technique en radiologie médicale
+q * technicienne et technicien en salle d'opération ES
+r * orthoptiste ES
+s * infirmière et infirmier ES
+t * podologue ES
+u * ambulancière et ambulancier ES
+v * opticienne et opticien CFC avec autorisation cantonale d'exercer
 
 9
-Berne, le 18 février 1993
 
 439.18-1
-Au nom de la Conférence suisse des
-directeurs cantonaux de l'instruction
-publique,
+
+w * podologue CFC avec autorisation cantonale d’exercer
+x * masseuse et masseur médical (brevet fédéral)
+
+Berne, le 18 février 1993
+
+Au nom de la Conférence suisse des directeurs cantonaux de l'instruction publique,
 le président: Peter Schmid
 le secrétaire général: Moritz Arnet
 
@@ -546,9 +466,30 @@ Décision
 21.11.2013
 21.11.2013
 21.11.2013
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1995
 01.01.2007
 01.01.2007
@@ -568,6 +509,28 @@ vigueur
 20.05.2015
 20.05.2015
 20.05.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
 
 Elément
 
@@ -594,6 +557,28 @@ Art. 6 al. 1, d
 Art. 10 al. 2
 Art. 12
 Art. 12ter
+Art. A1-1 al. 1, a
+Art. A1-1 al. 1, b
+Art. A1-1 al. 1, c
+Art. A1-1 al. 1, d
+Art. A1-1 al. 1, e
+Art. A1-1 al. 1, f
+Art. A1-1 al. 1, g
+Art. A1-1 al. 1, h
+Art. A1-1 al. 1, i
+Art. A1-1 al. 1, k
+Art. A1-1 al. 1, l
+Art. A1-1 al. 1, m
+Art. A1-1 al. 1, n
+Art. A1-1 al. 1, o
+Art. A1-1 al. 1, p
+Art. A1-1 al. 1, q
+Art. A1-1 al. 1, r
+Art. A1-1 al. 1, s
+Art. A1-1 al. 1, t
+Art. A1-1 al. 1, u
+Art. A1-1 al. 1, v
+Art. A1-1 al. 1, w
 
 première version
 modifié
@@ -614,6 +599,28 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 07-71
 15-35
@@ -624,10 +631,52 @@ modifié
 15-35
 15-35
 15-35
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
 
 11
+Décision
+22.10.2015
 
 439.18-1
+Entrée en vigueur
+01.11.2015
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1, x
+
+modifié
+
+17-048
+
+439.18-1
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -653,6 +702,28 @@ Art. 10 al. 2
 Art. 12
 Art. 12bis
 Art. 12ter
+Art. A1-1 al. 1, a
+Art. A1-1 al. 1, b
+Art. A1-1 al. 1, c
+Art. A1-1 al. 1, d
+Art. A1-1 al. 1, e
+Art. A1-1 al. 1, f
+Art. A1-1 al. 1, g
+Art. A1-1 al. 1, h
+Art. A1-1 al. 1, i
+Art. A1-1 al. 1, k
+Art. A1-1 al. 1, l
+Art. A1-1 al. 1, m
+Art. A1-1 al. 1, n
+Art. A1-1 al. 1, o
+Art. A1-1 al. 1, p
+Art. A1-1 al. 1, q
+Art. A1-1 al. 1, r
+Art. A1-1 al. 1, s
+Art. A1-1 al. 1, t
+Art. A1-1 al. 1, u
+Art. A1-1 al. 1, v
+Art. A1-1 al. 1, w
 
 18.02.1993
 16.06.2005
@@ -673,9 +744,30 @@ Art. 12ter
 21.11.2013
 16.06.2005
 21.11.2013
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
+22.10.2015
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1995
 01.01.2007
 20.05.2015
@@ -695,6 +787,28 @@ vigueur
 20.05.2015
 01.01.2007
 20.05.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
 
 Modification
 
@@ -719,6 +833,28 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 07-71
 15-35
@@ -729,3 +865,48 @@ modifié
 15-35
 15-35
 15-35
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+17-048
+
+13
+
+439.18-1
+
+Elément
+
+Décision
+
+Art. A1-1 al. 1, x
+
+22.10.2015
+
+Entrée en vigueur
+01.11.2015
+
+Modification
+
+Référence ROB
+
+modifié
+
+17-048
