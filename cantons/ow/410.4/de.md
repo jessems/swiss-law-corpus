@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.4"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/67411/de"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/67413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Interkantonale Vereinbarung
 über die Anerkennung von
 Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. Mai 2015)
+vom 18. Februar 1993 (Stand 1. November 2015)
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (Erziehungsdirektorenkonferenz) und die Schweizerischen Konferenz der
 kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz),
 im Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren, *
@@ -393,7 +393,9 @@ Anhang geändert (Art. 12ter) durch
 - Beschluss der GDK vom 26. Juni 2014, in Kraft seit 1. September 2014
 (OGS 2014, 34),
 - Beschluss der GDK vom 9. April 2015, in Kraft seit 1. Mai 2015 (OGS
-2015, 24)
+2015, 24),
+- Beschluss der GDK vom 22. Oktober 2015, in Kraft seit 1. November
+2015 (OGS 2015, 57)
 
 8
 
@@ -429,6 +431,7 @@ Fundstelle
 08.03.2012
 26.06.2014
 09.04.2015
+22.10.2015
 
 01.01.1995
 01.01.2008
@@ -449,6 +452,7 @@ Fundstelle
 01.01.2013
 01.09.2014
 01.05.2015
+01.11.2015
 
 Erlass
 Anhang 1
@@ -466,6 +470,7 @@ Art. 10
 Art. 12
 Art. 12bis
 Art. 12ter
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -489,6 +494,7 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 OGS 1995, 38
 OGS 2006, 22
@@ -509,6 +515,7 @@ OGS 2006, 22
 OGS 2013, 37
 OGS 2014, 34
 OGS 2015, 24
+OGS 2015, 57
 
 9
 
@@ -544,6 +551,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 18.02.1993
 16.06.2005
@@ -564,6 +572,7 @@ Anhang 1
 08.03.2012
 26.06.2014
 09.04.2015
+22.10.2015
 
 01.01.1995
 01.01.2008
@@ -584,6 +593,7 @@ Anhang 1
 01.01.2013
 01.09.2014
 01.05.2015
+01.11.2015
 
 Erstfassung
 geändert
@@ -600,6 +610,7 @@ totalrevidiert
 totalrevidiert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -624,6 +635,7 @@ OGS 2006, 22
 OGS 2013, 37
 OGS 2014, 34
 OGS 2015, 24
+OGS 2015, 57
 
 10
 
@@ -639,6 +651,7 @@ Bachelor/Master of Science FH in Physiotherapie
 Bachelor/Master of Science FH in Pflege/Master of Science in Nursing 2
 Bachelor of Science FH in Optometrie
 Augenoptikerin und Augenoptiker HFP
+Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
 Aktivierungsfachfrau und Aktivierungsfachmann HF
 Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 Dentalhygienikerin und Deantalhygieniker HF
@@ -651,8 +664,6 @@ Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
 Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
-Medizinische Masseurin und medizinischer Masseur mit eidg.
-Fachausweis
 1
 
 2
@@ -666,11 +677,21 @@ Gesundheitsdirektorinnen und -direktoren vom 8. März 2012, in Kraft seit 1. Jan
 Gesundheitsdirektorinnen und -direktoren vom 26. Juni 2014, in Kraft seit
 1. September 2014 (OGS 2014, 34), Beschluss der Schweizerischen Konferenz der
 Gesundheitsdirektorinnen und –direktoren vom 9. April 2015, in Kraft seit 1. Mai
-2015 (OGS 2015, 24)
+2015 (OGS 2015, 24), Beschluss der Schweizerischen Konferenz der
+Gesundheitsdirektorinnen und –direktoren vom 22. Oktober 2015, in Kraft seit
+1. November 2015 (OGS 2015, 57)
 Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt.
 ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener
 Studiengang.
+
+113.123
+
+Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
+Medizinische Masseurin und medizinischer Masseur mit eidg.
+Fachausweis
+
+2
 
 410.4
 Kantonsratsbeschluss
