@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141.01"
 title: "Règlement d'exécution de la loi sur les droits politiques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57289/fr"
+version: "2015-11-01"
+source: "https://www.lexfind.ch/tolv/57290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10839"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur les droits politiques (RELDP)
 
 Etat au
 er
-1 janvier 2011
+1 novembre 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les droits politiques, du 17 octobre 19841);
@@ -411,8 +411,11 @@ précises et déclare clos le scrutin.
 Il est interdit de voter, une fois cette clôture prononcée.
 
 Information du
+Conseil communal
+
 Art. 31 Le Conseil communal peut réunir les membres des bureaux avant le
-Conseil communal jour du scrutin pour leur donner des instructions.
+jour du scrutin pour leur donner des instructions.
+
 Réunion des
 bureaux de
 dépouillement
@@ -505,12 +508,12 @@ Art. 39 Sauf instruction contraire de la chancellerie d'Etat, le dépouillement
 commence, en cas de scrutins multiples, par les objets fédéraux, puis
 cantonaux et enfin communaux.
 
-Procédure de
-dépouillement
-
 6
 
 141.01
+Procédure de
+dépouillement
+
 Art. 40 1Dans le dépouillement des bulletins, on commence par déterminer le
 nombre total de ceux-ci pour chacune des votations ou élections.
 2
@@ -613,7 +616,7 @@ et pourvus d'une indication appropriée.
 
 CHAPITRE 5
 Elections
-Contenu de la liste Art. 46
+Contenu de la liste Art. 466
 
 1
 
@@ -638,8 +641,9 @@ a
 
 obtenu
 
-b) les noms, prénoms, année de naissance, origine, profession et adresse
-exacte des candidats;
+b) les nom et prénom officiels; le nom usuel; le sexe; la date de naissance; les
+lieux d'origine, y compris le canton auquel ils appartiennent; la profession et
+l'adresse exacte des candidat-e-s, code postal compris.
 c) le cas échéant, l'indication de l'apparentement.
 2
 
@@ -687,14 +691,18 @@ la commission chargée du tirage au sort.
 
 Elle les choisit parmi les membres du bureau du Grand Conseil sortant.
 
+6)
+
+8
+
+Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet au 1er novembre 2015
+
+141.01
 3
 
 Au besoin, la commission se réunit pour procéder au tirage au sort dès que
 les contrôles de vérification sont terminés.
 
-8
-
-141.01
 CHAPITRE 6
 Initiative, référendum et motion populaire
 Renseignements
@@ -789,9 +797,9 @@ Dispositions finales
 Abrogation
 
 Art. 57 Le règlement d'exécution de la loi sur les droits politiques, du 15 mai
-19856), est abrogé.
+19857), est abrogé.
 
-6)
+7)
 
 10
 
