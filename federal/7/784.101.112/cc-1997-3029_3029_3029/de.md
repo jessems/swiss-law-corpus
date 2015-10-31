@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20140701-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 der Eidgenössischen Kommunikationskommission
 betreffend das Fernmeldegesetz
-vom 17. November 1997 (Stand am 1. Juli 2014)
+vom 17. November 1997 (Stand am 1. November 2015)
 
 Die Eidgenössische Kommunikationskommission (ComCom),
 gestützt auf die Artikel 11a Absatz 4, 24a Absatz 2 und 28 Absatz 4
@@ -142,7 +142,7 @@ Fassung gemäss Ziff. I der V der ComCom vom 28. Febr. 2007, in Kraft seit
 Fassung gemäss Ziff. I der V der ComCom vom 28. Febr. 2007, in Kraft seit
 1. April 2007 (AS 2007 987).
 
-Fernmeldegesetz. V der der ComCom
+Fernmeldegesetz. V der ComCom
 
 784.101.112
 
@@ -255,7 +255,7 @@ FMG vorlegen müssen, sind in Anhang 3 festgelegt.
 Eingefügt durch Ziff. I der V der der ComCom vom 28. Febr. 2007, in Kraft seit
 1. April 2007 (AS 2007 987).
 
-Fernmeldegesetz. V der der ComCom
+Fernmeldegesetz. V der ComCom
 
 784.101.112
 
@@ -281,23 +281,26 @@ Fernmeldeverkehr
 Anhänge12
 Anhang 1
 
-Technische und administrative Vorschriften für die Nummernportabilität zwischen Fernmeldedienstanbieterinnen (Ausgabe 6)
+Technische und administrative Vorschriften für die Nummern
+portabilität zwischen Fernmeldedienstanbieterinnen (Ausgabe 7)
 
 Anhang 2
 
-Technische und administrative Vorschriften betreffend die freie Wahl
-der Dienstanbieterin für nationale und internationale Verbindungen
-(Ausgabe 7)
+Technische und administrative Vorschriften betreffend die freie
+Wahl der Dienstanbieterin für nationale und internationale Ver
+bindungen (Ausgabe 7)
 
 Anhang 3
 
 Anforderungen an die Art und Form der Rechnungslegungs- und
-Finanzinformationen marktbeherrschender Anbieterinnen von Fernmeldediensten (Ausgabe 2)
+Finanzinformationen marktbeherrschender Anbieterinnen von
+Fernmeldediensten (Ausgabe 2)
 
 12
 
 6
 
-Der Text der Anhänge dieser Verordnung und ihrer Änderungen wird in der AS und der
-SR nicht publiziert (siehe AS 2003 3244, 2005 5029, 2007 987, 2009 5829, 2014 1115).
-Er kann im Internet unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen >Vollzugspraxis > Telekommunikation abgerufen oder beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.
+Der Text der Anhänge dieser Verordnung und ihrer Änderungen wird in der AS nicht
+publiziert (AS 2003 3244, 2005 5029, 2007 987, 2009 5829, 2014 1115, 2015 1251). Er
+kann im Internet unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen
+>Vollzugspraxis > Telekommunikation abgerufen oder beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden.

@@ -4,8 +4,8 @@ sr: "784.101.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029"
 title: "Ordinanza della Commissione federale delle comunicazioni del 17 novembre 1997 concernente la legge sulle telecomunicazioni"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20140701-it-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/3029_3029_3029/20151101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-3029_3029_3029-20151101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la legge sulle telecomunicazioni
 
 784.101.112
 
-del 17 novembre 1997 (Stato 1° luglio 2014)
+del 17 novembre 1997 (Stato 1° novembre 2015)
 
 La Commissione federale delle comunicazioni (ComCom),
 visti gli articoli 11a capoverso 4, 24a capoverso 2 e 28 capoverso 4 della legge
@@ -263,17 +263,16 @@ L sulle telecomunicazioni. O della ComCom
 Appendici12
 
 Appendice 1: Prescrizioni tecniche e amministrative concernenti la portabilità dei
-numeri tra fornitori di servizi di telecomunicazione (6a edizione)
-Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta
-del fornitore di collegamenti nazionali e internazionali (7a edizione)
-Appendice 3: Esigenze concernenti il genere e la forma delle informazioni
-contabili e finanziarie presentate dai fornitori di servizi di telecomunicazione che detengono una posizione dominante (2a edizione)
+numeri tra fornitori di servizi di telecomunicazione (7a edizione)
+Appendice 2: Prescrizioni tecniche e amministrative concernenti la libera scelta del
+fornitore di collegamenti nazionali e internazionali (7a edizione)
+Appendice 3: Esigenze concernenti il genere e la forma delle informazioni contabili e finanziarie presentate dai fornitori di servizi di telecomunicazione che detengono una posizione dominante (2a edizione)
 
 12
 
-Il testo delle appendici della presente O e delle loro mod. non è pubblicato né nella RU
-né nella RS (vedi RU 2003 3244, 2005 5029, 2007 987, 2009 5829, 2014 1115). Può essere scaricato al seguente indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi
-legali > Prassi d’esecuzione > Telecomunicazione oppure ottenuto presso l’UFCOM, rue
+Il testo delle appendici e delle loro mod. non è pubblicato nella RU (RU 2003 3244, 2005
+5029, 2007 987, 2009 5829, 2014 1115 e 2015 1251). Può essere scaricato al seguente indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi d’esecuzione
+> Telecomunicazione, oppure ottenuto presso l’Ufficio federale delle comunicazioni, rue
 de l’Avenir 44, casella postale, 2501 Bienne.
 
 5
