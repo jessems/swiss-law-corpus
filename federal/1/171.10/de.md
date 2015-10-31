@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 short: "ParlG"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20150701-de-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20151101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20151101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 171.10
 
 (Parlamentsgesetz, ParlG)
-vom 13. Dezember 2002 (Stand am 1. Juli 2015)
+vom 13. Dezember 2002 (Stand am 1. November 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 164 Absatz 1 Buchstabe g der Bundesverfassung1,
@@ -3622,11 +3622,14 @@ gen Kommissionen regelmässig, frühzeitig und umfassend über wichtige aussenpo
 leiten diese Informationen an andere zuständige Kommissionen weiter.
 3 Der Bundesrat konsultiert die für die Aussenpolitik zuständigen Kommissionen zu
 
-wesentlichen Vorhaben sowie zu den Richt- und Leitlinien zum Mandat für bedeutende internationale Verhandlungen, bevor er dieses festlegt oder abändert. Er informiert diese Kommissionen über den Stand der Realisierung dieser Vorhaben und
-über den Fortgang der Verhandlungen.
+wesentlichen Vorhaben, zu geplanten Änderungen im Bestand der diplomatischen
+und konsularischen Vertretungen der Schweiz im Ausland sowie zu den Richt- und
+Leitlinien zum Mandat für bedeutende internationale Verhandlungen, bevor er
+dieses festlegt oder abändert. Er informiert diese Kommissionen über den Stand der
+Realisierung dieser Vorhaben und über den Fortgang der Verhandlungen.111
 3bis Der Bundesrat konsultiert die zuständigen Kommissionen, bevor er einen völkerrechtlichen Vertrag, für dessen Genehmigung die Bundesversammlung zuständig ist,
 vorläufig anwendet. Sprechen sich die zuständigen Kommissionen beider Räte
-dagegen aus, so verzichtet er auf die vorläufige Anwendung.111
+dagegen aus, so verzichtet er auf die vorläufige Anwendung.112
 4 Der Bundesrat konsultiert in dringlichen Fällen die Präsidentinnen oder die Präsi-
 
 denten der für die Aussenpolitik zuständigen Kommissionen. Diese informieren
@@ -3638,18 +3641,20 @@ Kommissionen können vom Bundesrat verlangen, dass er sie informiert oder konsul
 
 111
 
-54
-
-Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 2004 über die vorläufige Anwendung von
+Fassung gemäss Anhang Ziff. III 1 des Auslandschweizergesetzes vom 26. Sept. 2014, in
+Kraft seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+112 Eingefügt durch Ziff. I 2 des BG vom 8. Okt. 2004 über die vorläufige Anwendung von
 völkerrechtlichen Verträgen (AS 2005 1245; BBl 2004 761 1017). Fassung gemäss
 Ziff. I 2 des BG vom 26. Sept. 2014 über die Kompetenz zum Abschluss völkerrechtlicher Verträge von beschränkter Tragweite und vorläufige Anwendung völkerrechtlicher
 Verträge, in Kraft seit 1. Mai 2015 (AS 2015 969; BBl 2012 7465).
+
+54
 
 171.10
 
 Parlamentsgesetz
 
-Art. 153112
+Art. 153113
 
 Informationsrechte der Aufsichtskommissionen
 
@@ -3665,12 +3670,12 @@ Auskünfte einholen und Unterlagen erhalten, sofern es für die Wahrnehmung der
 Oberaufsicht notwendig ist. Soweit Personen ausserhalb der Bundesverwaltung
 früher im Dienste des Bundes gestanden sind, bleibt Artikel 156 für sie anwendbar.
 Das Recht zur Zeugnisverweigerung nach Artikel 42 des Bundesgesetzes vom
-4. Dezember 1947113 über den Bundeszivilprozess ist sinngemäss anwendbar.
+4. Dezember 1947114 über den Bundeszivilprozess ist sinngemäss anwendbar.
 
 3 Sie können auskunftspflichtige Personen durch Verfügung der Kommissionspräsi-
 
 dentin oder des Kommissionspräsidenten in sinngemässer Anwendung der Artikel
-49, 50 und 201–209 der Strafprozessordnung114 vorladen und im Fall eines unbegründeten Fernbleibens durch Polizeiorgane des Bundes und der Kantone vorführen
+49, 50 und 201–209 der Strafprozessordnung115 vorladen und im Fall eines unbegründeten Fernbleibens durch Polizeiorgane des Bundes und der Kantone vorführen
 lassen.
 4 Gegen die Verfügungen über Vorladungen und Vorführungen kann innert zehn
 
@@ -3701,13 +3706,13 @@ den Landesinteressen einen schweren Schaden zufügen kann.
 
 Absatz 3. Zu diesem Zweck sowie für den Fall, dass ihre Informationsrechte zur
 Wahrnehmung der Oberaufsicht nicht ausreichen, können sie ihre Delegationen mit
-112
+113
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte
 der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537; BBl 2011 1817
 1839).
-113 SR 273
-114 SR 312.0
+114 SR 273
+115 SR 312.0
 
 55
 
@@ -3738,14 +3743,14 @@ kann;
 b.
 
 Personen als Zeuginnen oder Zeugen einzuvernehmen; für die Vorladung
-und die Vorführung gilt Artikel 153 Absätze 3 und 4 sinngemäss.115
+und die Vorführung gilt Artikel 153 Absätze 3 und 4 sinngemäss.116
 
 3 Die Finanzdelegation und die Geschäftsprüfungsdelegation erhalten laufend sämt-
 
 liche Beschlüsse des Bundesrates einschliesslich der Anträge und der Mitberichte.
 Sie legen gemeinsam die Einzelheiten der Zustellung, der Einsichtnahme und der
-Aufbewahrung fest.116
-Art. 154a117
+Aufbewahrung fest.117
+Art. 154a118
 
 Wirkungen von Untersuchungen der Geschäftsprüfungsdelegation
 auf andere Verfahren und Abklärungen
@@ -3763,15 +3768,15 @@ zwei Dritteln aller Mitglieder der Geschäftsprüfungsdelegation.
 4 Eine Untersuchung durch die Geschäftsprüfungsdelegation hindert die Durchfüh-
 
 rung von zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und Gerichtsverfahren in Strafsachen nicht.
-115
+116
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte
 der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537;
 BBl 2011 1817 1839).
-116 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte
+117 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Präzisierung der Informationsrechte
 der Aufsichtskommissionen), in Kraft seit 1. Nov. 2011 (AS 2011 4537;
 BBl 2011 1817 1839).
-117 Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
+118 Eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Mai 2005
 (AS 2005 4793; BBl 2004 1469 1477).
 
 56
@@ -3797,7 +3802,7 @@ des Zeugnisses verpflichtet.
 nur als Auskunftsperson befragt werden.
 4 Zeuginnen und Zeugen sind auf ihre Aussage- und Wahrheitspflicht, Auskunfts-
 
-personen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947118 über den Bundeszivilprozess.
+personen auf ihr Recht, die Aussage zu verweigern, aufmerksam zu machen. Vorbehalten bleibt das Zeugnisverweigerungsrecht nach Artikel 42 Absatz 1 des Bundesgesetzes vom 4. Dezember 1947119 über den Bundeszivilprozess.
 5 Für die Protokollierung wird die Befragung von Personen auf einem Tonträger
 
 aufgenommen. Die Protokolle werden den befragten Personen zur Unterzeichnung
@@ -3814,7 +3819,7 @@ Stellung von Personen im Dienst des Bundes
 Auskunft zu erteilen sowie alle zweckdienlichen Unterlagen zu nennen.
 2 Das Recht zur Zeugnisverweigerung nach Artikel 42 Absatz 1 des Bundesgesetzes
 
-vom 4. Dezember 1947119 über den Bundeszivilprozess ist sinngemäss anwendbar.
+vom 4. Dezember 1947120 über den Bundeszivilprozess ist sinngemäss anwendbar.
 3 Personen im Dienst des Bundes darf auf Grund ihrer wahrheitsgemässen Äusse-
 
 rungen gegenüber einer Kommission keinerlei Nachteil erwachsen. Infolge von
@@ -3831,8 +3836,8 @@ Stellungnahme der betroffenen Behörde
 Die betroffene Behörde erhält Gelegenheit zur Stellungnahme, bevor eine Aufsichtskommission oder ihre Delegation über Mängel in der Geschäftsführung oder in der
 Führung des Finanzhaushaltes Bericht erstattet.
 
-118
 119
+120
 
 SR 273
 SR 273
@@ -3900,7 +3905,7 @@ Parlamentsgesetz
 8. Titel:
 Verkehr zwischen der Bundesversammlung und
 den eidgenössischen Gerichten sowie der Aufsichtsbehörde über
-die Bundesanwaltschaft120
+die Bundesanwaltschaft121
 Art. 162
 1 Auf den Geschäftsverkehr zwischen der Bundesversammlung und den eidgenös-
 
@@ -3936,7 +3941,7 @@ lungnahme, wenn von ihnen vorberatene Erlassentwürfe die Zuständigkeiten, die
 Organisation oder die Verwaltung der eidgenössischen Gerichte betreffen.
 5 Die Absätze 1–4 gelten für die Aufsichtsbehörde über die Bundesanwaltschaft
 
-sinngemäss.121
+sinngemäss.122
 
 9. Titel: Parlamentarische Untersuchungskommission
 Art. 163
@@ -3950,11 +3955,11 @@ wenn Vorkommnisse von grosser Tragweite der Klärung bedürfen.
 2 Die Einsetzung erfolgt nach Anhörung des Bundesrates durch einfachen Bundes-
 
 beschluss. Darin werden der Auftrag und die finanziellen Mittel der Untersuchungskommission festgelegt.
-120
+121
 
 Fassung gemäss Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-121 Eingefügt durch Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom
+122 Eingefügt durch Anhang Ziff. II 2 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 
 59
@@ -4010,7 +4015,7 @@ die Personen von der Untersuchungskommission befragt.
 
 5 Für die Beweiserhebungen finden die Artikel 42–48 und 51–54 des Bundesgeset-
 
-zes vom 4. Dezember 1947122 über den Bundeszivilprozess sinngemäss Anwendung,
+zes vom 4. Dezember 1947123 über den Bundeszivilprozess sinngemäss Anwendung,
 soweit dieses Gesetz nichts anderes regelt.
 Art. 167
 
@@ -4025,7 +4030,7 @@ der Untersuchungskommission Einsicht zu nehmen.
 
 und in einem Bericht an die Bundesversammlung äussern.
 
-122
+123
 
 60
 
@@ -4082,8 +4087,8 @@ Die befragten Personen sind insbesondere gegenüber ihren Vorgesetzten nicht bef
 2 Nach der Berichterstattung gelten die allgemeinen Bestimmungen über die Vertraulichkeit der Kommissionssitzungen.
 3 Über Akteneinsichtsgesuche während der Schutzfrist nach den Artikeln 9–12 des
 
-Archivierungsgesetzes vom 26. Juni 1998123 entscheiden die Präsidentin oder der
-Präsident und die Vizepräsidentin oder der Vizepräsident der Untersuchungs123
+Archivierungsgesetzes vom 26. Juni 1998124 entscheiden die Präsidentin oder der
+Präsident und die Vizepräsidentin oder der Vizepräsident der Untersuchungs124
 
 SR 152.1
 
@@ -4102,7 +4107,7 @@ Falsches Zeugnis, falsches Gutachten
 1 Wer im Verfahren vor der Untersuchungskommission als Zeugin oder Zeuge zur
 
 Sache falsch aussagt oder als Sachverständige oder Sachverständiger einen falschen
-Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches124 bestraft.
+Befund oder ein falsches Gutachten abgibt, wird nach Artikel 307 des Strafgesetzbuches125 bestraft.
 2 Wer ohne gesetzlichen Grund die Aussage oder die Herausgabe von Unterlagen
 
 verweigert, wird nach Artikel 292 des Strafgesetzbuches bestraft.
@@ -4122,7 +4127,7 @@ beschlossen, so sind weitere Abklärungen der im Auftrag an die Untersuchungskom
 
 zivil- und verwaltungsgerichtlichen Verfahren sowie von Voruntersuchungen und
 Gerichtsverfahren in Strafsachen nicht.
-3 Disziplinaruntersuchungen125 oder Administrativuntersuchungen des Bundes, die
+3 Disziplinaruntersuchungen126 oder Administrativuntersuchungen des Bundes, die
 Sachverhalte oder Personen betreffen, welche Gegenstand der parlamentarischen
 Untersuchung sind oder waren, dürfen nur mit Ermächtigung der Untersuchungskommission angehoben werden. Laufende Verfahren sind zu unterbrechen, bis die
 Untersuchungskommission die Fortsetzung bewilligt.
@@ -4137,8 +4142,8 @@ Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
-124
 125
+126
 
 62
 
@@ -4171,29 +4176,29 @@ Für Beratungsgegenstände, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes
 einem Rat hängig sind, gilt weiterhin das bisherige Recht.
 4. Übergangsbestimmung zum 9. Titel (Parlamentarische Untersuchungskommission)
 Die Artikel 163–171 werden auf die parlamentarischen Untersuchungskommissionen angewendet, die nach Inkrafttreten des Gesetzes eingesetzt werden.
-5.126 Übergangsbestimmung zu Art. 40a (Gerichtskommission)
+5.127 Übergangsbestimmung zu Art. 40a (Gerichtskommission)
 1 Die Gerichtskommission ist zuständig für die erstmalige Bestellung der Abteilun-
 
 gen des Bundesverwaltungsgerichts.
 2 Bei der Bestellung sind die fachlichen Kenntnisse der Richter und Richterinnen
 
 sowie die Amtssprachen angemessen zu berücksichtigen.
-6.127 Übergangsbestimmung zu Art. 86 Abs. 4, 97 Abs. 2 und 101 Abs. 2 und 3
+6.128 Übergangsbestimmung zu Art. 86 Abs. 4, 97 Abs. 2 und 101 Abs. 2 und 3
 (Volksinitiativen)
 Die Änderungen der Artikel 86 Absatz 4, 97 Absatz 2 und 101 Absätze 2 und 3 gelten für Volksinitiativen, zu welchen der Bundesrat zum Zeitpunkt des Inkrafttretens
 der Änderung vom 3. Oktober 2008 dieses Gesetzes der Bundesversammlung noch
 keinen Entwurf eines Bundesbeschlusses über die Volksinitiative unterbreitet hat.
-7.128 Übergangsbestimmung zu Art. 105 Abs. 1bis gemäss Änderung vom
+7.129 Übergangsbestimmung zu Art. 105 Abs. 1bis gemäss Änderung vom
 25. September 2009 (Verlängerung der Behandlungsfrist für eine Volksinitiative)
 Für eidgenössische Volksinitiativen, die im Zeitpunkt des Inkrafttretens der Änderung vom 25. September 2009 dieses Gesetzes hängig sind, gilt das neue Recht.
-126
+127
 
 Eingefügt durch Art. 5 Ziff. 1 des BG vom 18. März 2005 über den Aufbau des
 Bundesverwaltungsgerichts, in Kraft vom 1. Okt. 2005 bis zum 31. Dez. 2006
 (AS 2005 4603; BBl 2004 4787).
-127 Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
+128 Eingefügt durch Ziff. I des BG vom 3. Okt. 2008 (Parlamentsrecht. Verschiedene
 Änderungen), in Kraft seit 2. März 2009 (AS 2009 725; BBl 2008 1869 3177).
-128 Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591 3609).
+129 Eingefügt durch Ziff. II des BG vom 25. Sept. 2009 (Bedingter Rückzug einer Volksinitiative), in Kraft seit 1. Febr. 2010 (AS 2010 271; BBl 2009 3591 3609).
 
 63
 
@@ -4209,29 +4214,29 @@ Inkrafttreten
 3 Die Artikel 14, 15 und 61 treten mit Beginn der ersten Session nach der auf das
 
 Inkrafttreten dieses Gesetzes folgenden Gesamterneuerung des Nationalrates in
-Kraft.129 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom 17. Dezember 1976130 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
-Datum des Inkrafttretens: 1. Dezember 2003131
+Kraft.130 Zum gleichen Zeitpunkt wird Artikel 18 des Bundesgesetzes vom 17. Dezember 1976131 über die politischen Rechte (Anhang Ziff. II 1) aufgehoben.
+Datum des Inkrafttretens: 1. Dezember 2003132
 
-Übergangsbestimmung der Änderung vom 5. Oktober 2007132
+Übergangsbestimmung der Änderung vom 5. Oktober 2007133
 Artikel 122 gilt in der neuen Fassung vom 5. Oktober 2007 für Motionen, welche
 zum Zeitpunkt des Inkrafttretens dieser Änderung noch nicht von beiden Räten
 angenommen worden sind.
 
-Übergangsbestimmung zur Änderung vom 17. Juni 2011133
+Übergangsbestimmung zur Änderung vom 17. Juni 2011134
 Für die Behandlung von Gesuchen um die Aufhebung der Immunität und von ähnlichen Gesuchen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 17. Juni
 2011 dieses Gesetzes hängig sind, gilt das bisherige Recht.
 
 Übergangsbestimmung zu den Artikeln 109 Absätze 2 und 3bis und 116
-Absatz 3bis gemäss der Änderung vom 21. Juni 2013134
+Absatz 3bis gemäss der Änderung vom 21. Juni 2013135
 Für parlamentarische Initiativen und Standesinitiativen, die zum Zeitpunkt des
 Inkrafttretens dieser Änderung bereits einer Kommission zur Vorberatung zugewiesen worden sind, gilt das bisherige Recht.
 
-129
 130
 131
 132
 133
 134
+135
 
 64
 
@@ -4253,30 +4258,30 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Garantiegesetz vom 26. März 1934135
+Garantiegesetz vom 26. März 1934136
 
 2.
 
-Dekret der Bundesversammlung vom 15. November 1848136 betreffend den
+Dekret der Bundesversammlung vom 15. November 1848137 betreffend den
 von den obersten Bundesbehörden zu leistenden Amtseid
 
 3.
 
-Geschäftsverkehrsgesetz vom 23. März 1962137. Artikel 8septies bleibt in Kraft,
+Geschäftsverkehrsgesetz vom 23. März 1962138. Artikel 8septies bleibt in Kraft,
 bis Artikel 61 des Parlamentsgesetzes in Kraft gesetzt wird (Art. 174 Abs. 3).
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…138
+…139
 
-135
+136
 
 [BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226,
 2000 273 Anhang Ziff. I 414, 2003 2133 Anhang Ziff. 3]
-136 [BS 1 461]
-137 [AS 1962 811, 1984 768, 1985 452, 1987 600 Art. 16 Ziff. 3, 1989 257, 1990 1642,
+137 [BS 1 461]
+138 [AS 1962 811, 1984 768, 1985 452, 1987 600 Art. 16 Ziff. 3, 1989 257, 1990 1642,
 1992 2344, 2000 273]
-138 Die Änderungen können unter AS 2003 3543 konsultiert werden.
+139 Die Änderungen können unter AS 2003 3543 konsultiert werden.
 
 65
 
