@@ -3,124 +3,61 @@ jurisdiction: "ZG"
 number: "411.2-A1"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Anhang)"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/117565/de"
+version: "2015-11-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/411.2-A1/versions/1566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21382"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 411.2-A1
 
-Interkantonale Vereinbarung
-über die Anerkennung von Ausbildungsabschlüssen
-(Anhang)
-Vom 9. April 2015 (Stand 1. Mai 2015)
+Interkantonale Vereinbarung<br>über die Anerkennung von Ausbildungsabschlüssen (Anhang)
 
-Anhang gemäss Art. 12ter Abs. 1 IKV
+Vom 22. Oktober 2015 (Stand 1. November 2015)
 
-§ 1
-1
+###### § 1 Anhang gemäss Art. 12<sup>ter</sup> Abs. 1 IKV
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-n)
+<sup>1</sup>
 
-o)
-p)
-q)
-r)
-s)
-t)
-u)
-1)
-2)
+- a) Osteopathin und Osteopath mit interkantonalem Diplom GDK
+- b) Diplomierte Logopädin und diplomierter Logopäde (EDK)
+- c) Bachelor of Science FH in Ernährung und Diätetik
+- d) Bachelor/Master of Science FH in Ergotherapie
+- e) Bachelor of Science FH in Hebamme
+- f) Bachelor/Master of Science FH in Physiotherapie
+- g) Bachelor/Master of Science FH in Pflege/Master of Science in Nursing[^1]
+- h) Bachelor of Science FH in Optometrie
+- i) Augenoptikerin und Augenoptiker HFP
+- j) Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
+- k) Aktivierungsfachfrau und Aktivierungsfachmann HF
+- l) Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+- m) Dentalhygienikerin und Dentalhygieniker HF
+- n) Drogistin und Drogist HF
+- o) Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of Science HES-SO en technique en radiologie médicale[^2]
+- p) Fachfrau und Fachmann Operationstechnik HF
+- q) Orthoptistin und Orthoptist HF
+- r) Pflegefachfrau und Pflegefachmann HF
+- s) Podologin und Podologe HF
+- t) Rettungssänitäterin und Rettungssänitäter HF
+- u) Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+- v) Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
+- w) Medizinische Masseurin und medizinischer Masseur mit eidgenössischem Fachausweis
 
-Osteopathin und Osteopath mit interkantonalem Diplom GDK
-Diplomierte Logopädin und diplomierter Logopäde (EDK)
-Bachelor of Science FH in Ernährung und Diätetik
-Bachelor/Master of Science FH in Ergotherapie
-Bachelor of Science FH in Hebamme
-Bachelor/Master of Science FH in Physiotherapie
-Bachelor/Master of Science FH in Pflege/Master of Science in Nursing1)
-Bachelor of Science FH in Optometrie
-Augenoptikerin und Augenoptiker HFP
-Aktivierungsfachfrau und Aktivierungsfachmann HF
-Biomedizinische Analytikerin und biomedizinischer Analytiker HF
-Dentalhygienikerin und Dentalhygieniker HF
-Drogistin und Drogist HF
-Fachfrau und Fachmann für medizinisch-technische Radiologie
-HF/Bachelor of Science HES-SO en technique en radiologie médicale2)
-Fachfrau und Fachmann Operationstechnik HF
-Orthoptistin und Orthoptist HF
-Pflegefachfrau und Pflegefachmann HF
-Podologin und Podologe HF
-Rettungssänitäterin und Rettungssänitäter HF
-Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
-Medizinische Masseurin und medizinischer Masseur mit eidgenössischem Fachausweis
+Beschluss des Vorstands der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 22. Oktober 2015; Inkrafttreten per 1. November 2015.
 
-Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
-Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, zur Zeit ausschliesslich
-an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
+GS 2016/033
 
-GS 2015/034
+# Änderungstabelle - Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 22.10.2015 | 01.11.2015 | Erlass | Erstfassung | GS 2016/033 |
 
-411.2-A1
-Beschluss der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren vom 9. April 2015; Inkrafttreten per 1. Mai
-2015.
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.10.2015 | 01.11.2015 | Erstfassung | GS 2016/033 |
 
-411.2-A1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-09.04.2015
-
-Inkrafttreten
-01.05.2015
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 2015/034
-
-3
-
-411.2-A1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-4
-
-Beschluss
-09.04.2015
-
-Inkrafttreten
-01.05.2015
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 2015/034
+[^1]: Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+[^2]: Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, zur Zeit ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
