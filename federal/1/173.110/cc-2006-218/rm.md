@@ -4,8 +4,8 @@ sr: "173.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)"
 lang: "rm"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20140801/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20140801-rm-pdf-a.pdf"
+version: "2015-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20151101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20151101-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
