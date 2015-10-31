@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.25"
 title: "Reglement über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (Finanzreglement)"
 lang: "de"
-version: "2014-04-01"
-source: "https://zh.odat.ch/cc/182.25-084.html"
+version: "2015-11-01"
+source: "https://zh.odat.ch/cc/182.25-090.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23036"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -232,9 +232,7 @@ Beiträge der Zentralkasse und aus Fonds setzen ein schriftlich begründetes Ges
 
 <sup>2</sup> Für Darlehen über Fr. 50 000 ist die Zustimmung der Synode erforderlich, wobei die Darlehensbedingungen ebenfalls schriftlich festzulegen sind.
 
-###### § 34 Rechnungskontrolle
-
-Der Synodalrat bestellt auf Amtsdauer Rechnungsrevisorinnen oder -revisoren zur Prüfung der Zentralkasse. Diese erstatten dem Synodalrat schriftlich Bericht. Der Bericht wird der Finanzkommission vor der Rechnungsabnahme zugestellt.
+###### § 34[^5]
 
 # 3. Abschnitt: Ausgestaltung Tätigkeitsprogramm
 
@@ -372,7 +370,7 @@ Neutrale Aufwendungen, zusätzliche Abschreibungen und allfällige weitere Aufwe
 
 ###### § 50 Sonderaufwendungen
 
-<sup>1</sup> In Ausnahmefällen kann die Synode auf Antrag des Synodalrates den Normaufwand einer Kirchgemeinde um Sonderaufwendungen erhöhen. Diese können insbesondere übergemeindliche Aufgaben oder ausserordentliche Sanierungsleistungen enthalten, wie z.B. Abschreibungen Bilanzfehlbetrag.
+<sup>1</sup> In Ausnahmefällen kann die Synode auf Antrag des Synodalrates den Normaufwand einer Kirchgemeinde um Sonderaufwendungen erhöhen. Diese können insbesondere übergemeindliche Aufgaben oder ausserordentliche Sanierungsleistungen enthalten, wie z. B. Abschreibungen Bilanzfehlbetrag.
 
 <sup>2</sup> Sonderaufwendungen können auf Gesuch hin dem Normaufwand auch angerechnet werden, wenn zur Erfüllung des seelsorgerischen Auftrags die Kirchgemeinde einen Steuerfuss erheben muss, der mehr als drei Prozentpunkte über dem Normsteuerfuss liegt. Der Synodalrat überprüft zusammen mit der Kirchenpflege und dem Seelsorgeteam die Finanzsituation der Kirchgemeinde und entscheidet im Einvernehmen mit dem Generalvikar über die Höhe eines anrechenbaren Sonderbeitrags.
 
@@ -405,8 +403,8 @@ Der Synodalrat teilt den Kirchgemeinden die Normaufwandsausgleichsbeiträge bis 
 - a. um 20%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um 0,5 bis 1,0 Prozentpunkte unterschreitet,
 - b. um 55%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um 1,1 bis 2,0 Prozentpunkte unterschreitet,
 - c. um 100%, wenn der Kirchgemeindesteuerfuss den Normsteuerfuss um mehr als 2,0 Prozentpunkte unterschreitet,
-- d. [^5] um 50%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2-Fache überschreitet,
-- e. [^5] um 100%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2,5-Fache überschreitet.
+- d. [^6] um 50%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2-Fache überschreitet,
+- e. [^6] um 100%, wenn das Eigenkapital der Kirchgemeinde in Staatssteuerprozenten gerechnet den Normsteuerfuss um das 2,5-Fache überschreitet.
 
 <sup>3</sup> Die Kürzung erfolgt nachträglich im Zusammenhang mit der Aufarbeitung der Rechnungswerte der Kirchgemeinden für die Publikation der Berechnungsgrundlagen für den Finanzausgleich.
 
@@ -470,4 +468,5 @@ Die kantonale Körperschaft richtet für das Jahr 2010 aus der Zentralkasse sinn
 [^2]: LS 182.10.
 [^3]: Fassung gemäss B vom 5. Dezember 2013 (OS 69, 105; ABl 2013-12-13). In Kraft seit 1. April 2014.
 [^4]: LS 180.1.
-[^5]: Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-05-03). In Kraft seit 1. Juli 2013.
+[^5]: Aufgehoben durch B vom 4. Dezember 2014 (OS 70, 261; ABl 2014-12-12). In Kraft seit 1. November 2015.
+[^6]: Eingefügt durch B vom 18. April 2013 (OS 68, 271; ABl 2013-05-03). In Kraft seit 1. Juli 2013.
