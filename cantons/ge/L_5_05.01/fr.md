@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2015-05-15"
-source: "https://www.lexfind.ch/tolv/176300/fr"
+version: "2015-11-04"
+source: "https://www.lexfind.ch/tolv/176301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -920,22 +920,33 @@ de la norme SIA 180.
 
 Bâtiments protégés
 
-4 Pour les bâtiments existants des zones protégées au sens du chapitre IX du titre II de la loi, ceux qui font l'objet d'un
+4 Les travaux de mise en conformité au sens de l'alinéa 2 doivent être réalisés dans les matériaux d'origine pour les
 
-classement ou qui figurent à l'inventaire des immeubles dignes d'être protégés, au sens de la loi sur la protection des
-monuments, de la nature et des sites, du 4 juin 1976, et ceux compris à l'intérieur d'un plan de site au sens de cette même
-loi, les travaux de mise en conformité au sens de l'alinéa 2 doivent être réalisés dans les matériaux d'origine. Les dimensions
-des profils ainsi que la partition des vitrages (petits bois structurels) doivent respecter l'architecture du bâtiment. L'office
-chargé de la protection du patrimoine fournit sur demande des conseils.
-Dérogations
+bâtiments suivants :
+a) les bâtiments existants qui se situent dans les zones protégées au sens du chapitre IX du titre II de la loi;
+b) les bâtiments existants qui font l'objet d'un classement, qui figurent à l'inventaire des immeubles dignes d'être
+protégés et/ou qui sont compris à l'intérieur d'un plan de site au sens de la loi sur la protection des monuments, de la
+nature et des sites, du 4 juin 1976.
+Les dimensions des profils ainsi que la partition des vitrages (petits bois structurels) doivent respecter l'architecture du
+bâtiment. L'office chargé de la protection du patrimoine fournit sur demande des conseils.(121)
+5 Les exceptions suivantes au respect des prescriptions énergétiques fixées à l'alinéa 2 sont admises pour les bâtiments
+protégés :
+a) le remplacement du seul vitrage par un vitrage dont le coefficient d'isolation thermique est égal ou inférieur à
+1,0 W/(m2 K), lorsque la menuiserie ou la serrurerie sont conservées (adaptation);
 
-5 Des dérogations aux prescriptions fixées à l'alinéa 2 peuvent être accordées pour les bâtiments à propos desquels ces
+b) la réalisation d'une nouvelle fenêtre respectant les prescriptions patrimoniales de l'alinéa 4, avec un vitrage dont le
 
-exigences sont disproportionnées et pour ceux qui font l'objet d'un classement ou qui sont inscrits à l'inventaire des
-immeubles dignes d'être protégés, au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin
-1976, ou pour ceux qui sont visés aux articles 83 à 88 de la loi.
-6 Les dérogations sont accordées sur demande écrite par l'office chargé de l'énergie, par voie de décision administrative,
-dans un délai de 3 mois, sur préavis des services concernés.
+coefficient d'isolation thermique est égal ou inférieur à 1,0 W/(m2 K) (remplacement à l'ancienne);
+c) l'ajout/l'existence d'une 2e fenêtre extérieure à simple vitrage respectant les prescriptions patrimoniales de l'alinéa 4
+(adjonction extérieure ou 2e fenêtre extérieure existante);
+d) l'ajout d'une 2 e fenêtre intérieure avec un vitrage dont le coefficient d'isolation thermique est égal ou inférieur à
+1,0 W/(m2 K), et dont le cadre est réalisé dans les matériaux d'origine (adjonction intérieure).(121)
+Dérogations et prolongations de délais
+
+6 Des dérogations aux prescriptions fixées aux alinéas 2 et 4 peuvent être accordées pour les bâtiments à propos desquels
+ces exigences sont disproportionnées. Les dérogations et les prolongations de délai sont accordées sur demande écrite par
+l'office chargé de l'énergie, par voie de décision administrative, dans un délai de 3 mois, sur préavis des services
+concernés.(121)
 
 Art. 56B(100) Construction de bâtiments publics
 Par bâtiments publics au sens de l'article 113, alinéa 2, de la loi, on entend les bâtiments comprenant des locaux
@@ -943,6 +954,7 @@ administratifs ou des logements construits par des collectivités publiques, des
 ou par des fondations immobilières de droit public.
 
 Section 3 Antennes
+
 Art. 57 Types des nouvelles antennes
 Les nouveaux collecteurs d’ondes (antennes extérieures) doivent être conformes à l’un des types agréés par le
 département, du point de vue de la sécurité publique et de l’esthétique. Ils doivent grouper sur un seul support la réception
@@ -1016,8 +1028,8 @@ ou à des usages industriels, ne peuvent être établies ni modifiées sans auto
 applicable aux installations dont la puissance est supérieure à 20 kW.
 Art. 71 Réservoirs de combustible
 1 Dans toutes les catégories de constructions, les réservoirs de combustible liquide nécessaires aux installations de
-
 chauffage et de production d’eau chaude doivent avoir une capacité couvrant les besoins annuels.(17)
+
 2 Le rapport est de 3 litres par mètre cube; il est réduit à 2,5 litres par mètre cube si le combustible ne sert qu’au chauffage.
 Art. 72 Dépôts de combustible
 1 Dans les constructions qui ne sont pas pourvues d’installations de chauffage central, un local doit être aménagé
@@ -1026,7 +1038,6 @@ spécialement en vue du stockage du combustible liquide en fûts.
 [Art. 73, 74, 75, 76](74)
 Art. 77 Fonctionnement
 1 Les installations de chauffage doivent répondre aux progrès de la technique et offrir toutes garanties de sécurité et de bon
-
 fonctionnement.
 2 Toute chaufferie doit être pourvue d’instructions précises sur le fonctionnement des installations.
 
@@ -1092,9 +1103,7 @@ Art. 95A(85)
 
 Section 11 Voies d’accès(74)
 Art. 96(74) Voies d’accès
-
 1 Hormis les villas, toute construction au sens de l’article 1, lettres a à c, doit être facilement accessible aux engins du
-
 service du feu.
 2 Des emplacements résistants doivent être aménagés de façon à permettre aux engins de sauvetage du service du feu
 
@@ -1159,6 +1168,7 @@ est responsable de sa mise en place.
 
 Art. 105D(24) Changement des cylindres
 1 Les Services industriels de Genève, après consultation du département, du service d'incendie et de secours de la Ville de
+
 Genève et de l'Association professionnelle des gérants d'immeubles, décident de l'échange général ou partiel des cylindres de
 service lorsque les garanties de sécurité ne sont plus réunies; cette décision est publiée dans la Feuille d'avis officielle.(84)
 
@@ -1172,7 +1182,6 @@ du bruit et des rayonnements non ionisants, l'office cantonal de la protection d
 service de la police du feu, les compagnies communales de sapeurs-pompiers, la police et les entreprises d'ambulances
 agréées par le Conseil d'Etat.(112)
 2 Les « clés de service » sont également remises, par les Services industriels de Genève, aux entreprises définies sous
-
 l’article 105A, alinéa 1, lettre d.(94)
 3 Les propriétaires qui auront formellement demandé que l'accès à leurs immeubles soit strictement réservé aux seuls
 services mentionnés à l'article 105A, alinéa 1, lettres a et b, pourront munir, à leurs frais, les accès d'un cylindre d'une
@@ -1235,6 +1244,7 @@ Art. 120(11) W.-C.
 Les W.-C. des appartements doivent comporter au minimum une cuvette à siège.
 Art. 121 Distribution
 L’eau doit être distribuée dans tous les W.-C., salles d’eau, cuisines et buanderies.
+
 Art. 122 Courettes
 Toutes les cours et courettes doivent être maintenues dans un état constant de propreté dans toutes leurs parties. Elles
 doivent être pourvues à cet effet d’un moyen d’accès facile fermé par une porte.
@@ -1312,10 +1322,11 @@ L’éclairage artificiel est électrique partout où le raccordement au réseau
 Chapitre VI Dispositions applicables à certaines catégories de
 constructions
 Section 1 Bâtiments élevés(74)
+
 Art. 133(74) Lutte contre l’incendie
 1 Sont réputées bâtiments élevés les constructions dont le haut des garde-corps du niveau supérieur se situe à plus de 27 m
-au-dessus de la voie d'accès utilisable par les véhicules d'intervention des sapeurs-pompiers.(87)
 
+au-dessus de la voie d'accès utilisable par les véhicules d'intervention des sapeurs-pompiers.(87)
 2 A proximité des escaliers des bâtiments élevés, le département peut exiger l’installation d’une colonne montante sèche
 munie à chaque étage d’une vanne et d’un raccord pour les courses des pompiers.(87)
 Art. 134(7)
@@ -1377,6 +1388,7 @@ pouvoir être commandé de la cabine de projection et de la salle ou de ses abor
 
 Art. 169(74) Lampes de sûreté
 Dans les cinémas, théâtres, dancings, salles de spectacles et de conférences, notamment, il est installé un éclairage dit de
+
 « sûreté » destiné au repérage des obstacles tels qu’escaliers, portes, etc.; cet éclairage fonctionne en permanence dès que
 le public a accès aux locaux susvisés.
 [Art. 170, 171](74)
@@ -1385,7 +1397,6 @@ Dans les cinémas et auditoriums, tout appareil de projection cinématographique
 cellule coupe-feu; le système de ventilation de celle-ci doit permettre l’isolement par rapport à la salle et autres locaux
 recevant du public.
 Art. 173(74)
-
 Art. 174(27)
 Art. 175(74) Films inflammables
 Des mesures de sécurité particulières devront être prises lors de toute projection ou utilisation de film sur support
@@ -1440,8 +1451,8 @@ des garages collectifs
 1 Le département chargé de l'environnement établit des directives pour l'établissement de l'impact sur l'environnement des
 garages collectifs.
 2 D'entente avec le département chargé de la mobilité, le département fixe les conditions d'exploitation de tels garages,
-
 notamment quant aux catégories d'utilisateurs et aux accès, et peut grever l'autorisation de construire des charges
+
 nécessaires au contrôle du respect de ces conditions.
 3 Par rapport d'impact au sens de l'article 108A, alinéa 2, de la loi, il faut entendre une notice d'impact au sens de l'article 4
 du règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement, du 11 avril 2001.
@@ -1451,7 +1462,6 @@ Art. 205(74)
 Art. 206 Evacuation
 1 Dans tout atelier doit être installé un dispositif avec tuyau souple branché au pot d’échappement permettant l’évacuation
 directe des gaz d’échappement sur l’extérieur.
-
 2 Il est interdit d’essayer un moteur sans que les gaz soient évacués par ledit dispositif.
 Art. 207(11) Fosses de révision
 Les fosses de révision doivent être ventilées mécaniquement.
@@ -1519,6 +1529,7 @@ jonction reliant les voies desservant la station à la contre-route, d’autre p
 distance est calculée sur la base de la trajectoire théorique des véhicules quittant ou rejoignant la route principale,
 entrant ou sortant de la station.
 3 La transformation d’une station située le long d’une route principale ou d’une route qui lui est assimilée est soumise aux
+
 conditions suivantes :
 a) le département peut exiger que les caractéristiques géométriques de la route (tracé en plan, profils en long et en
 travers) répondent aux normes de l’Union suisse des professionnels de la route, compte tenu d’une vitesse de marche
@@ -1568,8 +1579,8 @@ La création et la modification d’un camp sont soumises à l’octroi d’une 
 loi.
 Art. 219 Occupation du terrain
 1 Le taux d’occupation maximum d’un camp est de 33 personnes pour 1000 m2 de terrain utilisable (chemins et
-
 installations sanitaires compris).
+
 2 On compte en moyenne 3 personnes par installation, ce qui détermine donc une surface de 90 m2 par installation.
 Art. 220 Accès
 1 L’accès au camp doit être prévu de manière à faciliter le passage des automobiles et des caravanes.
@@ -1580,7 +1591,6 @@ Art. 221 Eclairage
 1 Lorsqu’un camp peut accueillir 300 personnes au moins, il doit être pourvu d’un éclairage suffisant.
 
 2 On doit veiller plus particulièrement à éclairer le parc à voitures, les installations sanitaires ainsi que leur accès.
-
 Art. 222 Salubrité et sécurité
 
 Installations sanitaires
@@ -1653,6 +1663,7 @@ Art. 231 Constructions en limite de propriété
 que :
 
 a) des murs en attente;
+
 b) des constructions basses;
 c) des constructions de peu d’importance;
 d) des constructions en sous-sol.
@@ -1667,6 +1678,7 @@ c) qu’elles soient inscrites dans un gabarit limité par une ligne faisant un 
 base inférieure des jours (croquis n° V).
 
 2 Des constructions de peu d’importance peuvent être édifiées sur cour, aux conditions prévues à l’alinéa précédent.
+
 Art. 233 Cour couverte
 Le croquis n° II indique la réduction possible de la distance sur cour entre un bâtiment et la limite de propriété, si la cour est
 couverte de constructions sur toute sa surface.
@@ -1733,6 +1745,7 @@ a) qu’elles ne privent pas ces jours d’air et de lumière;
 b) qu’elles soient implantées à 4 m au moins de la façade, à moins que leur hauteur, toiture comprise, ne dépasse pas
 celle de la base de ces jours;
 c) qu’elles soient inscrites dans un gabarit limité par une ligne faisant un angle de 30° sur l’horizontale partant de la
+
 base inférieure des jours (croquis n° V).
 2 Des constructions de peu d’importance peuvent être édifiées sur cour, aux conditions prévues à l’alinéa précédent.
 
@@ -1742,7 +1755,6 @@ Les dispositions applicables à la distance entre bâtiment et limite de propri�
 habitables et aux lucarnes dans les toitures sont figurées aux croquis n° IV et VII (voir également : modes de calcul, art. 20
 à 31).
 Art. 243 Constructions en limite de propriété
-
 1 Ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les distances entre bâtiments
 que :
 
@@ -1810,18 +1822,18 @@ Art. 252 Constructions en limite de propriété
 1 En zone industrielle, ne peuvent être édifiés à la limite de 2 propriétés privées en dérogation aux dispositions sur les
 distances entre bâtiments que :
 a) des murs en attente dans les conditions particulières fixées par la loi;
+
 b) des constructions de peu d’importance;
 c) des constructions en sous-sol;
 d) des constructions basses.
-2 Restent réservées les dispositions sur les droits de jour et celles de plans localisés de quartier.(39)
 
+2 Restent réservées les dispositions sur les droits de jour et celles de plans localisés de quartier.(39)
 Art. 253 Distances entre bâtiments
 Le département peut autoriser entre bâtiments industriels des distances inférieures à celles prévues par la loi s’il n’en résulte
 pas d’assombrissement des jours des locaux de travail. Cette dérogation ne peut être accordée en limite de propriété, sauf
 s’il s’agit de constructions basses ou en cas d’accord entre voisins.
 
 Chapitre VIII Emoluments
-
 Art. 254 Principe
 1 Le département perçoit, lors de la constitution des dossiers et pour toute autorisation qu’il délivre en application de la loi et
 de ses règlements d’application, les émoluments calculés selon les dispositions du présent chapitre. L'émolument relatif aux
@@ -1901,6 +1913,7 @@ Les choses mobilières de toute nature qui font l’objet, en raison de leur car
 d’enlèvement exécutoire sont évacuées d’office aux emplacements désignés à cet effet.
 Art. 261 Conservation provisoire
 1 Les choses évacuées d’office sont conservées pendant un délai de 30 jours à compter de leur enlèvement, sous réserve
+
 des dispositions de l’alinéa 2.
 
 Elimination immédiate
@@ -1979,7 +1992,6 @@ Modifications du 28 janvier 2015
 3 Les modifications du 28 janvier 2015 s'appliquent à toutes les demandes d'autorisation déposées après leur entrée en
 vigueur.(119)
 
-Annexes : Croquis I à X
 Croquis I
 
 Croquis II
@@ -3073,3 +3085,9 @@ a. : 7/2g, 9/2p, 9/2r, 10/2e, 10B/2j
 15.05.2015
 
 15.05.2015
+
+121. n.t. : 56A/4, 56A/5, 56A/6
+
+28.10.2015
+
+04.11.2015
