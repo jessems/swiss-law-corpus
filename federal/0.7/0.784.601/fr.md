@@ -4,8 +4,8 @@ sr: "0.784.601"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/813_813_814"
 title: "Accord du 20 août 1971 relatif à l'Organisation internationale des télécommunications par satellites (avec annexe)"
 lang: "fr"
-version: "2004-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/813_813_814/20041130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-813_813_814-20041130-fr-pdf-a.pdf"
+version: "2015-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/813_813_814/20151105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-813_813_814-20151105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Entré en vigueur pour la Suisse le 12 février 1973
 Amendements adoptés le 17 novembre 2000
 et entrés en vigueur pour la Suisse le 30 novembre 20042
 
-(Etat le 30 novembre 2004)
+(Etat le 5 novembre 2015)
 
 Préambule
 Les Etats Parties au présent Accord,
@@ -38,7 +38,8 @@ télécommunications par satellites a mis en place un système mondial par satel
 destiné à fournir des services de télécommunications à toutes les régions du monde,
 qui a contribué à la paix et à l’entente mondiales,
 tenant compte du fait que la 24e session de l’Assemblée des Parties de l’organisation
-internationale de télécommunications par satellites a décidé de procéder à une restructuration et une privatisation en créant une société privée supervisée par une
+internationale de télécommunications par satellites a décidé de procéder à une
+restructuration et une privatisation en créant une société privée supervisée par une
 organisation intergouvernementale,
 constatant que, du fait de la concurrence accrue dans la fourniture de services de
 télécommunications, il est devenu nécessaire pour l’organisation internationale de
@@ -68,6 +69,7 @@ ayant déterminé qu’une organisation intergouvernementale de supervision, don
 Etat membre des Nations Unies ou de l’Union internationale des télécommunications peut devenir membre, est nécessaire pour assurer que la Société respecte les
 Principes fondamentaux sur une base continue,
 sont convenus de ce qui suit:
+
 Art. I
 
 Définitions
@@ -108,21 +110,19 @@ les termes «sur une base commerciale» signifient conformément à la pratique 
 f.
 
 les termes «services publics de télécommunications» désignent les services
-de télécommunications fixes ou mobiles qui peuvent être assurés par satellites et qui sont accessibles aux fins d’utilisation par le public tels que le téléphone, le télégraphe, le télex, la transmission de fac-similés, la transmission
-de données, la transmission de programmes de radiodiffusion et de télévision
-entre des stations terriennes approuvées ayant accès au secteur spatial de la
-société en vue d’une transmission ultérieure au public, ainsi que les circuits
-loués pour l’une quelconque des utilisations ci-dessus mentionnées; ces termes excluent les services mobiles d’une catégorie qui n’a pas été fournie en
-application de l’Accord provisoire et de l’Accord spécial préalablement à
-l’ouverture de l’Accord à la signature et qui sont assurés par des stations
-mobiles opérant directement avec un satellite conçu en tout ou en partie pour
+de télécommunications fixes ou mobiles qui peuvent être assurés par satellites et qui sont accessibles aux fins d’utilisation par le public tels que le téléphone, le télégraphe, le télex, la transmission de fac-similés, la transmission de données, la transmission de programmes de radiodiffusion et de
+télévision entre des stations terriennes approuvées ayant accès au secteur
+spatial de la société en vue d’une transmission ultérieure au public, ainsi que
+les circuits loués pour l’une quelconque des utilisations ci-dessus mentionnées; ces termes excluent les services mobiles d’une catégorie qui n’a pas été
+fournie en application de l’Accord provisoire et de l’Accord spécial préalablement à l’ouverture de l’Accord à la signature et qui sont assurés par des
 
 Organisation internationale des télécommunications par satellite. Ac.
 
 0.784.601
 
-assurer des services ayant trait à la sécurité ou au contrôle en vol d’aéronefs,
-ou à la radionavigation aérienne ou maritime;
+stations mobiles opérant directement avec un satellite conçu en tout ou en
+partie pour assurer des services ayant trait à la sécurité ou au contrôle en vol
+d’aéronefs, ou à la radionavigation aérienne ou maritime;
 g.
 
 les termes «Accord provisoire» désignent l’accord établissant un régime
@@ -197,8 +197,7 @@ Télécommunications
 q.
 
 le terme «biens» comprend tout élément, quelle qu’en soit la nature, à
-l’égard duquel un droit de propriété peut être exercé, ainsi que tout droit
-contractuel;
+l’égard duquel un droit de propriété peut être exercé, ainsi que tout droit contractuel;
 
 r.
 
@@ -241,6 +240,9 @@ Services publics de télécommunications nationales couverts
 
 Sont assimilés aux services publics de télécommunications internationales aux fins
 d'application de l'art. III:
+
+4
+
 a.
 
 les services publics de télécommunications nationales entre des régions
@@ -254,18 +256,16 @@ ne sont reliées par aucune installation terrestre à bande large et qui sont s�
 la création viable d’installations terrestres à bande large entre ces régions, à
 condition que l’autorisation appropriée ait été donnée.
 
+Organisation internationale des télécommunications par satellite. Ac.
+
 Art. V
+
+0.784.601
 
 Supervision
 
 L’ITSO prend toutes les mesures appropriées, y compris la conclusion de l’Accord
 de services publics, pour superviser l’exécution par la Société des Principes fondamentaux, en particulier le principe d’accès non discriminatoire au système de la
-4
-
-Organisation internationale des télécommunications par satellite. Ac.
-
-0.784.601
-
 Société pour les services publics de télécommunications existants et futurs offerts
 par la Société lorsque la capacité de secteur spatial est disponible sur une base commerciale.
 Art. VI
@@ -307,7 +307,8 @@ l’Assemblée des Parties;
 
 b.
 
-un organe exécutif dirigé par le Directeur général responsable devant l'Assemblée des Parties.
+un organe exécutif dirigé par le Directeur général responsable devant
+l'Assemblée des Parties.
 
 Art. IX
 
@@ -316,6 +317,13 @@ Assemblée des Parties
 a. L’Assemblée des Parties est composée de toutes les Parties et est le principal
 organe d’ITSO.
 b. L’Assemblée des Parties prend en considération la politique générale et les objectifs à long terme de l’ITSO.
+
+5
+
+0.784.601
+
+Télécommunications
+
 c. L’Assemblée des Parties prend en considération les questions qui intéressent
 particulièrement les Parties en tant qu’Etats souverains, notamment elle assure que la
 Société fournit, sur une base commerciale, des services publics de télécommunications internationales, afin de:
@@ -326,12 +334,6 @@ maintenir la connexité mondiale et la couverture mondiale;
 ii.
 
 desservir ses clients ayant des connexités vitales;
-
-5
-
-0.784.601
-
-Télécommunications
 
 iii. fournir un accès non discriminatoire au système de la Société.
 d. L’Assemblée des Parties a les fonctions et pouvoirs suivants:
@@ -374,15 +376,15 @@ xiv. elle choisit les experts juridiques mentionnés à l’art. 3 de l’Annexe
 l’Accord;
 xv. elle détermine les conditions dans lesquelles le Directeur général peut engager une procédure d’arbitrage à l’encontre de la Société en vertu de l’Accord
 de services publics;
-xvi. elle décide des amendements qu’il est proposé d’apporter à l’Accord de services publics;
-xvii. elle exerce toute autre fonction relevant de sa compétence au titre de tout autre art. de l’Accord.
-
 6
 
 Organisation internationale des télécommunications par satellite. Ac.
 
 0.784.601
 
+xvi. elle décide des amendements qu’il est proposé d’apporter à l’Accord de services publics;
+xvii. elle exerce toute autre fonction relevant de sa compétence au titre de tout
+autre art. de l’Accord.
 e. L’Assemblée des Parties se réunit en session ordinaire tous les deux ans, en commençant au plus tard douze mois après le transfert du système spatial de l’ITSO à la
 Société. En plus des sessions ordinaires, l’Assemblée des Parties peut tenir des
 sessions extraordinaires convoquées à la demande de l’organe exécutif en vertu des
@@ -424,15 +426,15 @@ ii.
 agit conformément aux directives et aux instructions de l’Assemblée des
 Parties;
 
-iii. est nommé par l’Assemblée des Parties pour un mandat de quatre ans ou toute autre période décidée par l’Assemblée des Parties. Il peut être relevé de
-ses fonctions par décision motivée de l’Assemblée des Parties. Aucun Directeur général n’est nommé pour plus de huit ans.
-
 7
 
 0.784.601
 
 Télécommunications
 
+iii. est nommé par l’Assemblée des Parties pour un mandat de quatre ans ou
+toute autre période décidée par l’Assemblée des Parties. Il peut être relevé de
+ses fonctions par décision motivée de l’Assemblée des Parties. Aucun Directeur général n’est nommé pour plus de huit ans.
 c. Les considérations principales qui doivent entrer en ligne de compte pour la
 nomination du Directeur général et le recrutement des autres membres du personnel
 de l’organe exécutif doivent être de nature à assurer les normes les plus élevées
@@ -472,16 +474,15 @@ l’Administration(s) notificatrice(s).
 k. Lorsque le Directeur général estime que le fait qu’une Partie n’ait pas pris de
 mesure aux termes du par. c de l’art. XI a porté atteinte à la capacité de la Société à
 respecter les Principes fondamentaux, le Directeur général contacte ladite Partie en
-vue de trouver une solution à cette situation et peut, conformément aux conditions
-définies par l’Assemblée des Parties et stipulées au par. e de l’art. IX, convoquer une
-session extraordinaire de l’Assemblée des Parties.
-
 8
 
 Organisation internationale des télécommunications par satellite. Ac.
 
 0.784.601
 
+vue de trouver une solution à cette situation et peut, conformément aux conditions
+définies par l’Assemblée des Parties et stipulées au par. e de l’art. IX, convoquer une
+session extraordinaire de l’Assemblée des Parties.
 l. L’Assemblée des Parties désigne un haut fonctionnaire de l’organe exécutif pour
 assumer les fonctions de Directeur général par intérim lorsque le Directeur général
 est absent, empêché de remplir ses fonctions ou lorsque son poste devient vacant. Le
@@ -525,15 +526,14 @@ laquelle les Parties de l’ITSO conservent ces assignations.
 b. Lorsque la Partie, choisie aux termes du par. a pour représenter l’ensemble des
 Parties au cours de la période pendant laquelle l’ITSO conserve les assignations,
 reçoit la notification par le Dépositaire de l’approbation, l’acceptation ou la ratification du présent Accord par une Partie choisie par l’Assemblée des Parties en qualité
-d’Administration notificatrice pour la Société, elle transfère lesdites assignations à
-l’(aux) Administration(s) notificatrice(s) choisie(s).
-
 9
 
 0.784.601
 
 Télécommunications
 
+d’Administration notificatrice pour la Société, elle transfère lesdites assignations à
+l’(aux) Administration(s) notificatrice(s) choisie(s).
 c. Toute Partie choisie en qualité d’Administration notificatrice de la Société, en
 vertu de la procédure nationale applicable:
 i.
@@ -556,7 +556,8 @@ e. Chaque Partie choisie en qualité d’Administration notificatrice en vertu d
 i.
 
 fait rapport, au moins sur une base annuelle, au Directeur général, sur le traitement accordé par ladite Administration notificatrice à la Société, en prêtant
-une attention particulière au respect par ladite Partie de ses obligations au titre de l’art. XI, c;
+une attention particulière au respect par ladite Partie de ses obligations au
+titre de l’art. XI, c;
 
 ii.
 
@@ -586,7 +587,6 @@ impôt direct national sur les biens. Chaque Partie s’engage à agir au mieux 
 faire accorder, conformément à la procédure nationale applicable, toutes autres
 exonérations d’impôts sur les revenus et sur les biens, ainsi que des droits de douane,
 jugées souhaitables en gardant présent à l’esprit le caractère spécifique de l'ITSO.
-
 10
 
 Organisation internationale des télécommunications par satellite. Ac.
@@ -718,10 +718,9 @@ l’Accord, si l’Etat qui a cessé d’être Partie y consent. Si un Etat cess
 après la soumission à l’arbitrage d’un différend auquel il participait conformément
 au par. a du présent article, la procédure arbitrale se poursuit jusqu’à sa conclusion.
 c. Tout différend d’ordre juridique découlant d’accords entre l’ITSO et une Partie,
-quelle qu’elle soit, est soumis aux dispositions sur le règlement des différends
-contenues dans lesdits accords. En l’absence de telles dispositions, ces différends,
-s’ils ne sont pas résolus autrement, peuvent être soumis à l’arbitrage conformément
-aux dispositions de l’Annexe A de l’Accord si les parties au différend y consentent.
+quelle qu’elle soit, est soumis aux dispositions sur le règlement des différends contenues dans lesdits accords. En l’absence de telles dispositions, ces différends, s’ils
+ne sont pas résolus autrement, peuvent être soumis à l’arbitrage conformément aux
+dispositions de l’Annexe A de l’Accord si les parties au différend y consentent.
 Art. XVII
 
 Signature
@@ -857,7 +856,6 @@ Télécommunications
 Annexe A
 
 Dispositions relatives au règlement des différends
-
 Art. 1
 Les seules parties à une procédure d’arbitrage engagée en application des dispositions de la présente Annexe sont celles visées à l’art. XVI de l’Accord.
 Art. 2
@@ -885,18 +883,18 @@ sont choisis les présidents de tribunaux et choisit un suppléant de chacune de
 personnes. Les membres du groupe d’experts et les suppléants assument leurs fonctions pendant la période de temps stipulée au par. a du présent article. Si un membre
 devient indisponible aux fins de siéger au groupe d’experts, il est remplacé par son
 suppléant.
-
-16
+c. L’organe exécutif invite, aussitôt que possible après qu’ils ont été choisis les
+membres du groupe d’experts à se réunir en vue d’élire leur président. Les membres
+du groupe d’experts peuvent participer aux réunions en personne ou par voie électronique. Pour toute réunion du groupe d’experts, le quorum est atteint lorsque neuf
+des onze membres sont présents. Le groupe d’experts désigne en son sein le président du groupe qui est élu au scrutin secret à un ou, au besoin, plusieurs tours lors16
 
 Organisation internationale des télécommunications par satellite. Ac.
 
 0.784.601
 
-c. L’organe exécutif invite, aussitôt que possible après qu’ils ont été choisis les
-membres du groupe d’experts à se réunir en vue d’élire leur président. Les membres
-du groupe d’experts peuvent participer aux réunions en personne ou par voie électronique. Pour toute réunion du groupe d’experts, le quorum est atteint lorsque neuf
-des onze membres sont présents. Le groupe d’experts désigne en son sein le président du groupe qui est élu au scrutin secret à un ou, au besoin, plusieurs tours lorsqu’il a recueilli au moins six voix. Le président du groupe ainsi désigné demeure en
-fonctions jusqu’au terme de son mandat de membre du groupe d’experts. Les dépenses afférentes à la réunion du groupe d’experts sont considérées comme des dépenses administratives de l'ITSO.
+qu’il a recueilli au moins six voix. Le président du groupe ainsi désigné demeure en
+fonctions jusqu’au terme de son mandat de membre du groupe d’experts. Les dépenses afférentes à la réunion du groupe d’experts sont considérées comme des
+dépenses administratives de l'ITSO.
 d. Si un membre du groupe d’experts et son suppléant deviennent tous deux indisponibles aux fins de siéger au groupe, l’Assemblée des Parties pourvoit aux sièges
 vacants sur la base de la liste visée au par. a du présent article. Toute personne
 choisie pour remplacer un membre ou un suppléant qui n’a pu achever son mandat
@@ -931,13 +929,7 @@ iii. un exposé expliquant pourquoi la partie demanderesse n’a pu régler le d
 l’arbitrage;
 iv. la preuve du consentement des parties dans le cas de tout différend où, en
 vertu de l’art. XVI de l’Accord, leur consentement est une condition de recours à la procédure d’arbitrage décrite à la présente Annexe;
-
-17
-
-0.784.601
 v.
-
-Télécommunications
 
 le nom de la personne désignée par la partie demanderesse pour siéger au
 tribunal.
@@ -945,13 +937,20 @@ tribunal.
 b. L’organe exécutif distribue sans délai à chacune des Parties ainsi qu’au président
 du groupe d’experts un exemplaire du dossier remis en application du par. a du
 présent article.
+
+17
+
+0.784.601
+
+Télécommunications
+
 Art. 5
 a. Dans les soixante jours qui suivent la date de réception des exemplaires du dossier visé au par. a de l’art. 4 par tous les défendeurs, la partie défenderesse désigne
 une personne pour siéger au tribunal. Dans le même délai, les défendeurs peuvent,
 conjointement ou individuellement, fournir à chaque partie et à l’organe exécutif un
-document contenant leur réponse aux exposés visés au par. a de l’art. 4 de la présente annexe, et comprenant toute demande reconventionnelle découlant de l’objet du
-différend. L’organe exécutif fournit sans délai au président du groupe d’experts un
-exemplaire dudit document.
+document contenant leur réponse aux exposés visés au par. a de l’art. 4 de la présente annexe, et comprenant toute demande reconventionnelle découlant de l’objet
+du différend. L’organe exécutif fournit sans délai au président du groupe d’experts
+un exemplaire dudit document.
 b. Au cas où la partie défenderesse n’a pas procédé à cette désignation au cours du
 délai accordé, le président du groupe d’experts désigne un expert parmi ceux dont
 les noms ont été soumis à l’organe exécutif conformément au par. a de l’art. 3 de la
@@ -982,14 +981,15 @@ b. Si une vacance se produit au sein du tribunal pour toute raison autre que cel
 prévues au par. a du présent article ou s’il n’est pas pourvu à un siège devenu vacant
 dans les conditions prévues audit paragraphe, les membres du tribunal restés en
 fonctions peuvent, à la demande de l’une des parties, continuer la procédure et
+rendre la sentence du tribunal, nonobstant les dispositions de l’art. 2 de la présente
+Annexe.
+
 18
 
 Organisation internationale des télécommunications par satellite. Ac.
 
 0.784.601
 
-rendre la sentence du tribunal, nonobstant les dispositions de l’art. 2 de la présente
-Annexe.
 Art. 7
 a. Le tribunal décide de la date et du lieu de ses séances.
 b. Les débats ont lieu à huis clos et tout ce qui est présenté au tribunal est confidentiel. Toutefois, peuvent assister aux débats et avoir communication de tous documents et pièces présentés l'ITSO, et les Parties qui sont parties au différend. Lorsque
@@ -1085,15 +1085,13 @@ administrative de l'ITSO.
 
 Télécommunications
 
-Champ d’application le 28 juillet 20107
+Champ d’application le 5 novembre 20157
 Etats parties
 
 Ratification
 Adhésion (A)
 Signature sans réserve
 de ratification (Si)
-
-Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
@@ -1118,7 +1116,6 @@ Bosnie et Herzégovine
 Botswana
 Brésil
 Brunéi
-Bulgarie
 Burkina Faso
 Cameroun
 Canada
@@ -1132,6 +1129,7 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
+Corée (Sud)
 
 26 mars
 20 août
@@ -1156,7 +1154,6 @@ Corée (Nord)
 14 avril
 20 décembre
 7 avril
-15 mai
 27 octobre
 7 février
 20 août
@@ -1170,48 +1167,13 @@ Corée (Nord)
 26 octobre
 20 août
 24 mai
-
-26 mars
-12 février
-12 février
-2 juillet
-23 septembre
-12 février
-12 février
-14 juillet
-12 février
-12 février
-13 avril
-30 mai
-23 août
-1er mars
-12 février
-12 février
-12 mai
-23 juin
-19 décembre
-6 mars
-14 avril
-12 février
-7 avril
-15 mai
-27 octobre
-12 février
-12 février
-19 février
-12 février
-16 août
-1er mars
-12 février
-16 mai
-25 juin
-26 octobre
-12 février
-24 mai
+12 décembre
 
 7
 
 22
+
+Entrée en vigueur
 
 1973 A
 1971 Si
@@ -1236,7 +1198,6 @@ Corée (Nord)
 1995 A
 1972
 1994 A
-1996 A
 1977 A
 1973
 1971 Si
@@ -1250,6 +1211,45 @@ Corée (Nord)
 1977 A
 1971 Si
 2001 A
+1972
+
+26 mars
+12 février
+12 février
+2 juillet
+23 septembre
+12 février
+12 février
+14 juillet
+12 février
+12 février
+13 avril
+30 mai
+23 août
+1er mars
+12 février
+12 février
+12 mai
+23 juin
+19 décembre
+6 mars
+14 avril
+12 février
+7 avril
+27 octobre
+12 février
+12 février
+19 février
+12 février
+16 août
+1er mars
+12 février
+16 mai
+25 juin
+26 octobre
+12 février
+24 mai
+12 février
 
 1973
 1973
@@ -1274,7 +1274,6 @@ Corée (Nord)
 1995
 1973
 1994
-1996
 1977
 1973
 1973
@@ -1288,15 +1287,14 @@ Corée (Nord)
 1977
 1973
 2001
+1973
 
-RO 1973 862 2026, 1975 1996, 1976 2862, 1979 1674, 1982 1578, 1985 278, 1989 1163,
-1990 1876 et 2010 3609.
+RO 1973 813 2026, 1975 1996, 1976 2862, 1979 1674, 1982 1578, 1985 278, 1989 1163,
+1990 1876, 2010 3609, 2015 5997.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Organisation internationale des télécommunications par satellite. Ac.
-
-0.784.601
 
 Etats parties
 
@@ -1305,9 +1303,6 @@ Adhésion (A)
 Signature sans réserve
 de ratification (Si)
 
-Entrée en vigueur
-
-Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -1351,8 +1346,8 @@ Kazakhstan
 Kenya
 Kirghizistan
 Koweït
+Liban
 
-12 décembre
 25 avril
 15 décembre
 14 décembre
@@ -1396,53 +1391,12 @@ Koweït
 26 novembre
 23 mai
 2 décembre
+11 juin
 
-12 février
-12 février
-12 février
-14 décembre
-13 novembre
-12 février
-12 février
-19 janvier
-12 mai
-12 février
-12 février
-10 avril
-12 février
-12 février
-4 mai
-12 février
-12 février
-12 février
-18 juillet
-28 juin
-12 décembre
-12 février
-12 février
-14 juillet
-11 décembre
-17 juillet
-3 octobre
-6 mai
-26 janvier
-12 février
-12 février
-6 juin
-12 février
-12 février
-7 février
-12 février
-4 juin
-12 février
-12 février
-12 février
-22 août
-12 février
-23 mai
-12 février
+0.784.601
 
-1972
+Entrée en vigueur
+
 1972
 1972
 1992 A
@@ -1486,8 +1440,53 @@ Koweït
 1971 Si
 1994 A
 1971
+1974
 
-1973
+12 février
+12 février
+14 décembre
+13 novembre
+12 février
+12 février
+19 janvier
+12 mai
+12 février
+12 février
+10 avril
+12 février
+12 février
+4 mai
+12 février
+12 février
+12 février
+18 juillet
+28 juin
+12 décembre
+12 février
+12 février
+14 juillet
+11 décembre
+17 juillet
+3 octobre
+6 mai
+26 janvier
+12 février
+12 février
+6 juin
+12 février
+12 février
+7 février
+12 février
+4 juin
+12 février
+12 février
+12 février
+22 août
+12 février
+23 mai
+12 février
+11 juin
+
 1973
 1973
 1992
@@ -1531,6 +1530,7 @@ Koweït
 1973
 1994
 1973
+1974
 23
 
 0.784.601
@@ -1544,9 +1544,6 @@ Adhésion (A)
 Signature sans réserve
 de ratification (Si)
 
-Entrée en vigueur
-
-Liban
 Libye
 Liechtenstein
 Luxembourg
@@ -1579,8 +1576,11 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -1588,10 +1588,7 @@ Portugal
 Qatar
 République centrafricaine
 République dominicaine
-République tchèque
-Roumanie
 
-11 juin
 9 juin
 8 décembre
 29 décembre
@@ -1624,66 +1621,9 @@ Roumanie
 24 mars
 18 juillet
 13 octobre
-23 mai
-9 janvier
-19 décembre
-12 décembre
-15 décembre
-29 juin
-2 février
-13 mars
-20 août
-1er janvier
-7 mai
+25 mai
+25 mai
 
-11 juin
-9 juin
-12 février
-12 février
-12 février
-12 février
-16 juillet
-6 juillet
-20 janvier
-12 février
-2 septembre
-12 février
-12 février
-8 septembre
-12 février
-5 septembre
-22 octobre
-15 novembre
-3 décembre
-1er mars
-12 février
-14 avril
-12 février
-12 février
-12 février
-3 janvier
-12 février
-7 mai
-12 février
-29 mai
-24 mars
-18 juillet
-12 février
-23 mai
-1er janvier
-12 février
-12 février
-15 décembre
-12 février
-2 février
-13 mars
-12 février
-1er janvier
-7 mai
-
-24
-
-1974
 1975 A
 1972
 1972
@@ -1717,18 +1657,43 @@ Roumanie
 1977 A
 1971
 1973
-1986
-1972
-1972
-1993 A
-1972
-1976 A
-1973 A
-1971 Si
-1993 S
-1990 A
+1973
 
-1974
+9 juin
+12 février
+12 février
+12 février
+12 février
+16 juillet
+6 juillet
+20 janvier
+12 février
+2 septembre
+12 février
+12 février
+8 septembre
+12 février
+5 septembre
+22 octobre
+15 novembre
+3 décembre
+1er mars
+12 février
+14 avril
+12 février
+12 février
+12 février
+3 janvier
+12 février
+7 mai
+12 février
+29 mai
+24 mars
+18 juillet
+12 février
+23 mai
+23 mai
+
 1975
 1973
 1973
@@ -1762,7 +1727,40 @@ Roumanie
 1977
 1973
 1973
-1986
+1973
+
+25 mai
+25 mai
+19 décembre
+12 décembre
+15 décembre
+29 juin
+2 février
+13 mars
+20 août
+
+1973
+1973
+1972
+1972
+1993 A
+1972
+1976 A
+1973 A
+1971 Si
+
+23 mai
+23 mai
+12 février
+12 février
+15 décembre
+12 février
+2 février
+13 mars
+12 février
+
+1973
+1973
 1973
 1973
 1993
@@ -1770,12 +1768,12 @@ Roumanie
 1976
 1973
 1973
-1993
-1990
+
+24
+
+Entrée en vigueur
 
 Organisation internationale des télécommunications par satellite. Ac.
-
-0.784.601
 
 Etats parties
 
@@ -1784,8 +1782,8 @@ Adhésion (A)
 Signature sans réserve
 de ratification (Si)
 
-Entrée en vigueur
-
+République tchèque
+Roumanie
 Royaume-Uni
 Russie
 Rwanda
@@ -1810,10 +1808,12 @@ Turquie
 Uruguay
 Venezuela
 Viêt-Nam
-Yémen
+Yémen a
 Zambie
 Zimbabwe
 
+1er janvier
+7 mai
 16 février
 2 avril
 2 septembre
@@ -1842,34 +1842,14 @@ Zimbabwe
 1er novembre
 15 mars
 
-12 février
-2 avril
-2 septembre
-12 février
-12 février
-12 février
-27 mars
-12 février
-12 février
-12 février
-12 février
-18 mai
-12 février
-22 février
-12 février
-9 juin
-12 février
-5 mars
-12 février
-12 février
-26 septembre
-7 décembre
-12 février
-12 février
-12 février
-12 février
-15 mars
+a
 
+0.784.601
+
+Entrée en vigueur
+
+1993 S
+1990 A
 1972
 1992 S
 1986 A
@@ -1898,6 +1878,38 @@ Zimbabwe
 1972 A
 1989 A
 
+1er janvier
+7 mai
+12 février
+2 avril
+2 septembre
+12 février
+12 février
+12 février
+27 mars
+12 février
+12 février
+12 février
+12 février
+18 mai
+12 février
+22 février
+12 février
+9 juin
+12 février
+5 mars
+12 février
+12 février
+26 septembre
+7 décembre
+12 février
+12 février
+12 février
+12 février
+15 mars
+
+1993
+1990
 1973
 1992
 1986
@@ -1925,6 +1937,9 @@ Zimbabwe
 1973
 1973
 1989
+
+22.05.1990: Unification de la République Arabe du Yémen et la République démocratique
+populaire du Yémen en la République du Yémen.
 
 25
 
