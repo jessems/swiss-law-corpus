@@ -4,8 +4,8 @@ sr: "0.784.601"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/813_813_814"
 title: "Übereinkommen vom 20. August 1971 über die Internationale Fernmeldesatellitenorganisation (mit Anhang)"
 lang: "de"
-version: "2004-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/813_813_814/20041130/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-813_813_814-20041130-de-pdf-a.pdf"
+version: "2015-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/813_813_814/20151105/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-813_813_814-20151105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ In Kraft getreten für die Schweiz am 12. Februar 1973
 Änderung angenommen am 17. November 2000 und in Kraft getreten für die Schweiz
 am 30. November 20043
 
-(Stand am 30. November 2004)
+(Stand am 5. November 2015)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -46,8 +46,7 @@ tragfähig betrieben werden kann;
 
 AS 1973 813; BBl 1972 I 281
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltextes.
 2
 AS 1973 812
 3
@@ -69,12 +68,14 @@ Mitgliedstaat der Vereinten Nationen oder der Internationalen Fernmeldeunion
 beitreten kann, notwendig ist, um die kontinuierliche Einhaltung der Kerngrundsätze
 durch das Unternehmen sicherzustellen;
 sind wie folgt übereingekommen:
+
 Art. I
 
 Begriffsbestimmungen
 
 In diesem Übereinkommen haben die nachstehenden Ausdrücke folgende Bedeutung:
-a. «Übereinkommen» bezeichnet das vorliegende, am 20. August 19715 in Washington zur Unterzeichnung durch die Regierungen aufgelegte Übereinkommen,
+a. «Übereinkommen» bezeichnet das vorliegende, am 20. August 19715 in
+Washington zur Unterzeichnung durch die Regierungen aufgelegte Übereinkommen,
 durch das die Internationale Fernmeldesatellitenorganisation gegründet wird, einschliesslich des Anhangs und aller dazugehörigen Änderungen, aber ausschliesslich
 aller Artikelüberschriften;
 b. «Weltraumsegment» bezeichnet die Fernmeldesatelliten sowie die für ihren
@@ -90,19 +91,20 @@ e. «auf kommerzieller Grundlage» heisst gemäss den handels- und geschäftsüb
 f. «öffentliche Fernmeldedienste» bezeichnet feste oder bewegliche Fernmeldedienste, die durch Satelliten erbracht werden können und der Öffentlichkeit zur
 Benutzung zur Verfügung stehen, z. B. Telephon, Telegraph, Fernschreiber. Faksimile, Datenübermittlung, Übermittlung von zur Weitergabe an die Öffentlichkeit
 bestimmten Rundfunk- und Fernsehprogrammen zwischen zugelassenen Bodenstationen, die Zugang zum Weltraumsegment des Unternehmens haben, sowie Mietleitungen für einen dieser Zwecke; ausgenommen sind jedoch bewegliche Dienste
-solcher Art, die auf Grund des Vorläufigen Übereinkommens und des Spezialübereinkommens nicht erbracht wurden, bevor dieses Übereinkommen zur Unterzeichnung aufgelegt wurde, und die über bewegliche Funkstellen abgewickelt werden, die
-5
+solcher Art, die auf Grund des Vorläufigen Übereinkommens und des Spezialübereinkommens nicht erbracht wurden, bevor dieses Übereinkommen zur Unter5
 
 2
 
 SR 0.784.601.1
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 0.784.601
 
-unmittelbar mit einem Satelliten arbeiten, der ganz oder teilweise dazu bestimmt ist,
-Dienste im Zusammenhang mit der Sicherheit oder der Flugkontrolle von Luftfahrzeugen oder mit dem Navigationsfunk für die Luft oder Seeschiffahrt zu erbringen;
+zeichnung aufgelegt wurde, und die über bewegliche Funkstellen abgewickelt werden, die unmittelbar mit einem Satelliten arbeiten, der ganz oder teilweise dazu
+bestimmt ist, Dienste im Zusammenhang mit der Sicherheit oder der Flugkontrolle
+von Luftfahrzeugen oder mit dem Navigationsfunk für die Luft oder Seeschiffahrt zu
+erbringen;
 g. «Vorläufiges Übereinkommen» bezeichnet das von den Regierungen am 20. August 19646 in Washington unterzeichnete Übereinkommen betreffend vorläufige
 Regeln für ein weltweites kommerzielles Satelliten-Fernmeldesystem;
 h. «Lifeline Connectivity Obligation» (Verpflichtung zur Sicherstellung des lebensnotwendigen Anschlusses) oder «LCO» bezeichnet die im LCO-Vertrag festgelegte
@@ -128,8 +130,6 @@ definiert wurden;
 o. «nichtdiskriminierender Zugang» bezeichnet die angemessene und gleichberechtigte Möglichkeit des Zugangs zum System des Unternehmens;
 p. «Vertragspartei» bezeichnet einen Staat, für den das Übereinkommen in Kraft
 getreten ist oder auf den es vorläufig angewendet wird;
-q. «Vermögenswert» bezeichnet jeden wie auch immer gearteten Gegenstand, der
-Eigentum sein kann sowie vertragliche Rechte;
 
 6
 7
@@ -144,6 +144,8 @@ vorliegende Übereink. ausser Kraft gesetzt worden.
 
 Fernmeldeverkehr
 
+q. «Vermögenswert» bezeichnet jeden wie auch immer gearteten Gegenstand, der
+Eigentum sein kann sowie vertragliche Rechte;
 r. «LCO-Nutzniesser» bezeichnet alle Nutzniesser, die für LCO-Verträge in Frage
 kommen und solche abschliessen;
 s. «Verwaltung» bezeichnet alle offiziellen Abteilungen oder Dienste, die für die
@@ -188,7 +190,7 @@ Gebieten verhindern, sofern die entsprechende Genehmigung erteilt worden ist.
 
 4
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 Art. V
 
@@ -299,7 +301,7 @@ xiv. die Rechtssachverständigen nach Artikel 3 des Anhangs A zu diesem Überein
 
 6
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 0.784.601
 
@@ -385,7 +387,7 @@ h. Gemäss den von der Versammlung der Vertragsparteien festzulegenden Bestimmun
 
 8
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 0.784.601
 
@@ -409,8 +411,7 @@ Art. XI
 
 Rechte und Pflichten der Vertragsparteien
 
-a. Die Vertragsparteien werden ihre Rechte und Pflichten auf Grund dieses Übereinkommens so ausüben und erfüllen, dass die in seiner Präambel, den Kerngrundsätzen nach Artikel III und seinen sonstigen Bestimmungen niedergelegten
-Grundsätze voll gewahrt und gefördert werden.
+a. Die Vertragsparteien werden ihre Rechte und Pflichten auf Grund dieses Übereinkommens so ausüben und erfüllen, dass die in seiner Präambel, den Kerngrundsätzen nach Artikel III und seinen sonstigen Bestimmungen niedergelegten Grundsätze voll gewahrt und gefördert werden.
 b. Alle Vertragsparteien dürfen auf allen Konferenzen und Tagungen, auf denen sie
 nach einer Bestimmung dieses Übereinkommens vertreten zu sein befugt sind sowie
 auf jeder sonstigen unter der Schirmherrschaft der ITSO einberufenen oder abgehaltenen Tagung im Einklang mit den von der ITSO für diese Tagungen getroffenen
@@ -479,7 +480,7 @@ auf die abhängigen Länder zusammenarbeiten;
 
 10
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 0.784.601
 
@@ -579,7 +580,7 @@ Abstimmung. Sie kann jeden nach Buchstabe b verteilten Änderungsvorschlag
 abändern sowie über jeden nicht verteilten, jedoch unmittelbar mit diesen Vorschlägen oder Abänderungen zusammenhängenden Änderungsvorschlag beschliessen.
 12
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 0.784.601
 
@@ -673,7 +674,7 @@ ii.
 mit Ablauf von zwei Jahren nach dem Tag, an dem dieses Übereinkommen
 in Kraft tritt, ohne dass es von der betreffenden Regierung ratifiziert, angenommen oder genehmigt worden ist; oder
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 0.784.601
 
@@ -734,7 +735,7 @@ Geschehen zu Washington, am 20. August 1971.
 
 16
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 0.784.601
 Anhang A
@@ -766,7 +767,6 @@ an der Sitzung entweder persönlich oder auf elektronischem Wege teilnehmen. Die
 Gruppe ist beschlussfähig, wenn bei einer Sitzung neun der elf Mitglieder anwesend
 sind. Die Gruppe bestimmt in geheimer, erforderlichenfalls wiederholter Abstimmung mit den Stimmen von mindestens sechs Mitgliedern eines ihrer Mitglieder
 zum Vorsitzenden. Der auf diese Weise bestimmte Vorsitzende übt sein Amt für den
-
 17
 
 0.784.601
@@ -817,7 +817,7 @@ Schriftstücks.
 
 18
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 0.784.601
 
@@ -898,7 +898,7 @@ erforderlich ist.
 
 20
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 0.784.601
 
@@ -961,15 +961,15 @@ Verwaltungskosten der ITSO.
 
 0.784.601
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
-Geltungsbereich am 28. Juli 20108
+Geltungsbereich am 5. November 20158
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Unterzeichnung ohne
-Ratifikationsvorbehalt (U)
+Unterzeichnet
+ohne Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
@@ -995,7 +995,6 @@ Bosnien und Herzegowina
 Botsuana
 Brasilien
 Brunei
-Bulgarien
 Burkina Faso
 Chile
 China
@@ -1010,6 +1009,8 @@ Estland
 Fidschi
 Finnland
 Frankreich
+Gabun
+Gambia
 
 26. März
 1973 B
@@ -1047,8 +1048,6 @@ Frankreich
 20. Dezember 1972
 7. April
 1994 B
-15. Mai
-1996 B
 27. Oktober
 1977 B
 18. August
@@ -1074,6 +1073,10 @@ Frankreich
 17. Januar
 1973
 18. September 1972
+20. April
+1972 U
+18. Juli
+2001 B
 
 26. März
 1973
@@ -1116,8 +1119,6 @@ Frankreich
 1973
 7. April
 1994
-15. Mai
-1996
 27. Oktober
 1977
 12. Februar
@@ -1146,12 +1147,16 @@ Frankreich
 1973
 12. Februar
 1973
+12. Februar
+1973
+18. Juli
+2001
 
 8
 
-AS 1973 860 2026, 1975 1996, 1976 2862, 1979 1674, 1982 1578, 1985 278, 1989 1163
-1990 1876 und 2010 3593. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1973 813 2026, 1975 1996, 1976 2862, 1979 1674, 1982 1578, 1985 278, 1989 1163
+1990 1876, 2010 3593 und 2015 5997. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1163,13 +1168,11 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Unterzeichnung ohne
-Ratifikationsvorbehalt (U)
+Unterzeichnet
+ohne Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Gabun
-Gambia
 Georgien
 Ghana
 Griechenland
@@ -1188,7 +1191,7 @@ Israel
 Italien
 Jamaika
 Japan
-Jemen
+Jemena
 Jordanien
 Kamerun
 Kanada
@@ -1210,11 +1213,10 @@ Libanon
 Libyen
 Liechtenstein
 Luxemburg
+Madagaskar
+Malawi
+Malaysia
 
-20. April
-1972 U
-18. Juli
-2001 B
 28. Juni
 2001 B
 12. Dezember 1973 B
@@ -1280,11 +1282,13 @@ Luxemburg
 1975 B
 8. Dezember 1972
 29. Dezember 1972
+9. Februar
+1973 B
+16. Juli
+1984 B
+20. August
+1971 U
 
-12. Februar
-1973
-18. Juli
-2001
 28. Juni
 2001
 12. Dezember 1973
@@ -1362,25 +1366,28 @@ Luxemburg
 1973
 12. Februar
 1973
+12. Februar
+1973
+16. Juli
+1984
+12. Februar
+1973
 
 24
 
 0.784.601
 
-Internationale Fernmeldesatellitenorganisation
+Internationale Fernmeldesatellitenorganisation. Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Unterzeichnung ohne
-Ratifikationsvorbehalt (U)
+Unterzeichnet
+ohne Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Madagaskar
-Malawi
-Malaysia
 Mali
 Malta
 Marokko
@@ -1398,7 +1405,10 @@ Neuseeland
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -1421,14 +1431,7 @@ Schweden
 Schweiz
 Senegal
 Serbien
-Simbabwe
 
-9. Februar
-1973 B
-16. Juli
-1984 B
-20. August
-1971 U
 6. Juli
 1976 B
 20. Januar
@@ -1454,9 +1457,46 @@ Simbabwe
 13. September 1972
 23. Mai
 1973
-9. Januar
-1986
+25. Mai
+1973
+25. Mai
+1973
+
+6. Juli
+1976
+20. Januar
+1995
+12. Februar
+1973
+12. Februar
+1973
+2. September 1986
+12. Februar
+1973
+8. September 1993
+12. Februar
+1973
+5. September 1997
+22. Oktober
+2009
+15. November 1989
+3. Dezember 1993
+1. März
+1989
+12. Februar
+1973
+12. Februar
+1973
 23. Mai
+1973
+23. Mai
+1973
+23. Mai
+1973
+
+25. Mai
+1973
+25. Mai
 1973
 14. April
 1980 B
@@ -1494,44 +1534,9 @@ Simbabwe
 15. November 1972
 22. Juni
 1972
-15. März
-1989 B
 
-12. Februar
-1973
-16. Juli
-1984
-12. Februar
-1973
-6. Juli
-1976
-20. Januar
-1995
-12. Februar
-1973
-12. Februar
-1973
-2. September 1986
-12. Februar
-1973
-8. September 1993
-12. Februar
-1973
-5. September 1997
-22. Oktober
-2009
-15. November 1989
-3. Dezember 1993
-1. März
-1989
-12. Februar
-1973
-12. Februar
-1973
 23. Mai
 1973
-1. Januar
-1986
 23. Mai
 1973
 14. April
@@ -1576,8 +1581,6 @@ Simbabwe
 1973
 12. Februar
 1973
-15. März
-1989
 25
 
 0.784.601
@@ -1588,11 +1591,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Unterzeichnung ohne
-Ratifikationsvorbehalt (U)
+Unterzeichnet
+ohne Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Simbabwe
 Singapur
 Somalia
 Spanien
@@ -1623,6 +1627,8 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+15. März
+1989 B
 9. Dezember 1971
 27. März
 1981 B
@@ -1676,6 +1682,8 @@ Zypern
 1. März
 1974 B
 
+15. März
+1989
 12. Februar
 1973
 27. März
@@ -1733,4 +1741,8 @@ Zypern
 1. März
 1974
 
+a
+
 26
+
+Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen Volksrepublik Jemen zur Republik Jemen.

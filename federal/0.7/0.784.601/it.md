@@ -4,8 +4,8 @@ sr: "0.784.601"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/813_813_814"
 title: "Accordo del 20 agosto 1971 istitutivo di una Organizzazione internazionale di telecomunicazioni per satelliti (con all.)"
 lang: "it"
-version: "2004-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/813_813_814/20041130/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-813_813_814-20041130-it-pdf-a.pdf"
+version: "2015-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/813_813_814/20151105/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-813_813_814-20151105-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Entrato in vigore per la Svizzera il 12 febbraio 1973
 Emendamento adottato il 17 novembre 2000 ed entrato in vigore per la Svizzera
 il 30 novembre 2004
 
-(Stato 30 novembre 2004)
+(Stato 5 novembre 2015)
 
 Preambolo
 Gli Stati partecipi del presente accordo
@@ -66,6 +66,7 @@ avendo stabilito che per garantire che la Società rispetti costantemente i prin
 fondamentali è necessaria un’organizzazione intergovernativa di vigilanza della
 quale ogni Stato membro delle Nazioni Unite o dell’Unione internazionale di telecomunicazione possa diventare membro,
 hanno convenuto quanto segue:
+
 Art. I
 
 Definizioni
@@ -93,7 +94,6 @@ i servizi mobili di una categoria non attuata nel regime provvisorio innanzi l�
 dell’accordo alla firma ed assicurata mediante stazioni mobili operanti direttamente
 con un satellite, concepito totalmente o parzialmente per assicurare servizi concernenti la sicurezza o il controllo in volo di aeromobili oppure la radionavigazione
 aerea o marittima;
-
 4
 
 2
@@ -778,7 +778,6 @@ possono partecipare alle riunioni di persona o per via elettronica. Per ciascuna
 siano presenti. Il gruppo peritale designa, nel suo seno, il presidente, da eleggere con
 scrutinio segreto in uno o, occorrendo, più turni, finché raccolga almeno sei voti. Il
 presidente così eletto resta in carica fino al termine del suo mandato di membro del
-
 16
 
 Organizzazione internazionale di telecomunicazioni per satelliti.
@@ -951,7 +950,7 @@ Acc. istitutivo
 
 0.784.601
 
-Campo d'applicazione il 28 luglio 20109
+Campo d’applicazione il 5 novembre 20159
 Stati partecipanti
 
 Ratifica
@@ -980,7 +979,6 @@ Bosnia ed Erzegovina
 Botswana
 Brasile
 Brunei
-Bulgaria
 Burkina Faso
 Camerun
 Canada
@@ -995,6 +993,7 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corea (Nord)
 
 26 marzo
 19 dicembre
@@ -1017,7 +1016,6 @@ Congo (Kinshasa)
 14 aprile
 20 dicembre
 7 aprile
-15 maggio
 27 ottobre
 7 febbraio
 20 agosto
@@ -1032,6 +1030,7 @@ Congo (Kinshasa)
 25 giugno
 26 ottobre
 20 agosto
+24 maggio
 
 9
 
@@ -1058,7 +1057,6 @@ Entrata in vigore
 1995 A
 1972
 1994 A
-1996 A
 1977 A
 1973
 1971 F
@@ -1073,6 +1071,7 @@ Entrata in vigore
 1998 A
 1977 A
 1971 F
+2001 A
 
 26 marzo
 12 febbraio
@@ -1095,7 +1094,6 @@ Entrata in vigore
 14 aprile
 12 febbraio
 7 aprile
-15 maggio
 27 ottobre
 12 febbraio
 12 febbraio
@@ -1110,6 +1108,7 @@ Entrata in vigore
 25 giugno
 26 ottobre
 12 febbraio
+24 maggio
 
 1973
 1973
@@ -1132,7 +1131,6 @@ Entrata in vigore
 1995
 1973
 1994
-1996
 1977
 1973
 1973
@@ -1147,11 +1145,12 @@ Entrata in vigore
 1998
 1977
 1973
+2001
 
-Completa quelli in RU 1973 862 2026, 1975 1996, 1976 2862, 1979 1674, 1982 1578,
-1985 278, 1989 1163, 1990 1876 e 2010 3609.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 1973 814 2026, 1975 1995, 1976 2862, 1979 1674, 1982 1578, 1985 278, 1989 1163,
+1990 1876, 2010 3593 e 2015 5997.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 21
 
@@ -1166,7 +1165,6 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
-Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d'Ivoire
@@ -1210,8 +1208,8 @@ Italia
 Kazakistan
 Kenya
 Kirghizistan
+Kuwait
 
-24 maggio
 12 dicembre
 25 aprile
 15 dicembre
@@ -1255,12 +1253,12 @@ Kirghizistan
 22 agosto
 26 novembre
 23 maggio
+2 dicembre
 
 22
 
 Entrata in vigore
 
-2001 A
 1972
 1972
 1972
@@ -1304,8 +1302,8 @@ Entrata in vigore
 1994 A
 1971 F
 1994 A
+1971
 
-24 maggio
 12 febbraio
 12 febbraio
 12 febbraio
@@ -1349,8 +1347,8 @@ Entrata in vigore
 22 agosto
 12 febbraio
 23 maggio
+12 febbraio
 
-2001
 1973
 1973
 1973
@@ -1394,9 +1392,12 @@ Entrata in vigore
 1994
 1973
 1994
+1973
 
 Organizzazione internazionale di telecomunicazioni per satelliti.
 Acc. istitutivo
+
+0.784.601
 
 Stati partecipanti
 
@@ -1405,7 +1406,8 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
-Kuwait
+Entrata in vigore
+
 Libano
 Libia
 Liechtenstein
@@ -1433,8 +1435,11 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -1446,10 +1451,7 @@ Qatar
 Regno Unito
 Rep. Centrafricana
 Romania
-Ruanda
-Russia
 
-2 dicembre
 11 giugno
 9 giugno
 8 dicembre
@@ -1478,26 +1480,8 @@ Russia
 3 gennaio
 23 maggio
 25 maggio
-9 gennaio
-6 dicembre
-29 maggio
-24 marzo
-18 luglio
-19 dicembre
-15 dicembre
-29 giugno
-2 febbraio
-16 febbraio
-13 marzo
-7 maggio
-2 settembre
-2 aprile
+25 maggio
 
-0.784.601
-
-Entrata in vigore
-
-1971
 1974
 1975 A
 1972
@@ -1526,22 +1510,8 @@ Entrata in vigore
 1975 A
 1973
 1973
-1986
-1971
-1975 A
-1983 A
-1977 A
-1972
-1993 A
-1972
-1976 A
-1972
-1973 A
-1990 A
-1986 A
-1992 S
+1973
 
-12 febbraio
 11 giugno
 9 giugno
 12 febbraio
@@ -1570,22 +1540,8 @@ Entrata in vigore
 3 gennaio
 23 maggio
 23 maggio
-1° gennaio
-12 febbraio
-29 maggio
-24 marzo
-18 luglio
-12 febbraio
-15 dicembre
-12 febbraio
-2 febbraio
-12 febbraio
-13 marzo
-7 maggio
-2 settembre
-2 aprile
+23 maggio
 
-1973
 1974
 1975
 1973
@@ -1614,7 +1570,52 @@ Entrata in vigore
 1975
 1973
 1973
-1986
+1973
+
+25 maggio
+25 maggio
+6 dicembre
+29 maggio
+24 marzo
+18 luglio
+19 dicembre
+15 dicembre
+29 giugno
+2 febbraio
+16 febbraio
+13 marzo
+7 maggio
+
+1973
+1973
+1971
+1975 A
+1983 A
+1977 A
+1972
+1993 A
+1972
+1976 A
+1972
+1973 A
+1990 A
+
+23 maggio
+23 maggio
+12 febbraio
+29 maggio
+24 marzo
+18 luglio
+12 febbraio
+15 dicembre
+12 febbraio
+2 febbraio
+12 febbraio
+13 marzo
+7 maggio
+
+1973
+1973
 1973
 1975
 1983
@@ -1626,8 +1627,6 @@ Entrata in vigore
 1973
 1973
 1990
-1986
-1992
 23
 
 0.784.601
@@ -1643,6 +1642,8 @@ di ratificazione (F)
 
 Entrata in vigore
 
+Ruanda
+Russia
 Senegal
 Serbia
 Singapore
@@ -1669,10 +1670,13 @@ Uruguay
 Uzbekistan
 Venezuela
 Vietnam
-Yemen
+Yemen a
 Zambia
 Zimbabwe
 
+2 settembre 1986 A
+2 aprile
+1992 S
 15 novembre 1972
 22 giugno
 1972
@@ -1724,6 +1728,8 @@ Zimbabwe
 15 marzo
 1989 A
 
+2 settembre
+2 aprile
 12 febbraio
 12 febbraio
 12 febbraio
@@ -1754,8 +1760,15 @@ Zimbabwe
 12 febbraio
 15 marzo
 
+a
+
 24
 
+22 mag. 1990: Unificazione della Repubblica Araba dello Yemen e della Repubblica
+Democratica Popolare dello Yemen che diventano Repubblica dello Yemen.
+
+1986
+1992
 1973
 1973
 1973
