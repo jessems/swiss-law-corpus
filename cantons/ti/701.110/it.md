@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "701.110"
 title: "Regolamento della legge sullo sviluppo territoriale"
 lang: "it"
-version: "2015-05-19"
-source: "https://www.lexfind.ch/tolv/110176/it"
+version: "2015-11-06"
+source: "https://www.lexfind.ch/tolv/110196/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20617"
 format: "pdf"
 ---
@@ -30,8 +30,7 @@ regolamento dettaglia.
 2Il Dipartimento del territorio (DT, in seguito: Dipartimento) esercita i compiti che gli assegna
 questo regolamento, in particolare:
 a) la vigilanza sullo sviluppo territoriale del Cantone (art. 2 cpv. 3 Lst) e
-b) il coordinamento nei confronti della Confederazione, dei Cantoni confinanti, delle
-Regioni
+b) il coordinamento nei confronti della Confederazione, dei Cantoni confinanti, delle Regioni
 limitrofe e delle pianificazioni comunali fra di loro.
 3La Divisione dello sviluppo territoriale e della mobilità (DSTM) elabora in particolare le decisioni
 sul contributo cantonale ai piani regolatori intercomunali a quelli dei Comuni aggregati o alle
@@ -202,8 +201,10 @@ Nota marginale modificata dal R 21.10.2014; in vigore dal 24.10.2014 - BU 2014, 
 Art. modificato dal R 21.10.2014; in vigore dal 24.10.2014 - BU 2014, 475.
 3
 
+7
+
 TITOLO II
-Strumenti della pianificazione territoriale
+STRUMENTI DELLA PIANIFICAZIONE TERRITORIALE
 Capitolo primo
 Piani
 Sezione 1
@@ -243,11 +244,14 @@ obbligo di informazione reciproca.
 inferiore a quello della scheda stessa.
 c) piani
 (art. 10 cpv. 2 Lst)
-1I piani accompagnano le schede, visualizzando graficamente l’insieme dei
+1I piani accompagnano le schede, visualizzando graficamente
 Art. 18
 provvedimenti previsti.
 2La carta di base è in scala 1:50.000.
 3Essa può essere accompagnata da carte tematiche di carattere informativo.
+
+l’insieme dei
+
 d) programma d’attuazione
 (art. 10 cpv. 2 Lst)
 1Il programma d’attuazione indica i responsabili, i tempi e i mezzi per l’attuazione dei
@@ -257,16 +261,20 @@ provvedimenti contenuti in ogni scheda.
 Procedura d’approvazione
 Informazione e partecipazione
 (art. 11 e 14 Lst)
+
+7
+
+Titolo modificato dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+
 1I progetti di obiettivi, schede di dato acquisito e piani sono depositati per un periodo di
 Art. 20
 trenta giorni presso le Cancellerie dei Comuni interessati e consultabili sul sito web del Cantone, a
 disposizione della popolazione, degli enti e delle persone interessate dalla pianificazione.
-
 2Per l’annuncio del deposito atti, la modalità della partecipazione e l’eventuale limitazione o delega
-
 della procedura si applicano gli articoli 7 e 8 di questo regolamento.
 3Le osservazioni o proposte pianificatorie sono trasmesse al Consiglio di Stato, il quale, se non le
 recepisce, risponde mediante rapporto scritto.
+
 Compiti del Dipartimento
 1Il Dipartimento cura l’elaborazione di obiettivi, schede e piani (articoli 12, 13 cpv. 1 e
 Art. 21
@@ -320,6 +328,7 @@ grandi opzioni di organizzazione territoriale del comparto interessato.
 2Lo studio di base non soggiace alla procedura di informazione e partecipazione.
 3L’elaborazione di studi di base che si riferiscono ad un comprensorio sovra comunale è affidata di
 regola ad organi di conduzione istituiti dai Comuni mediante contratto di diritto pubblico.
+
 4I Municipi approvano lo studio di base.
 
 Piano delle zone
@@ -381,14 +390,15 @@ b) i terreni che, nell’interesse generale, devono essere coltivati dall’agri
 2Si può delimitare una zona agricola intensiva (art. 16a cpv. 3 LPT) in base ai criteri vincolanti
 fissati dal piano direttore.
 IX. Zona di protezione
-La zona di protezione è destinata a proteggere:
 
-i comparti naturali d’importanza nazionale e cantonale ai sensi dell’art. 13 cpv. 1 della legge
+La zona di protezione è destinata a proteggere:
+a) i comparti naturali d’importanza nazionale e cantonale ai sensi dell’art. 13 cpv. 1 della legge
 cantonale sulla protezione della natura del 12 dicembre 2001 (LCN) ed i comparti naturali, gli
 elementi emergenti, i biotopi ed i geotopi ai sensi dell’art. 16 cpv. 1 LCN;
 b) la molteplicità delle specie animali e vegetali mediante riserve forestali e genetiche ai sensi
 dell’art. 23 della legge cantonale sulle foreste del 21 aprile 1998 (LCFo);
-c) i paesaggi che presentano contenuti o valori importanti ai sensi dell’art. 95 Lst;
+8
+c) i paesaggi che presentano contenuti o valori importanti ai sensi dell’art. 105 Lst;
 d) i beni culturali immobili ai sensi degli articoli 20 e 22 cpv. 2 della legge sulla protezione dei
 beni culturali del 13 maggio 1997.
 X. Zona forestale
@@ -399,8 +409,6 @@ XII. Zona senza destinazione specifica
 La zona senza destinazione specifica comprende:
 a) i terreni che non si prestano ad alcuna utilizzazione, segnatamente il terreno improduttivo;
 b) i terreni prevalentemente edificati che non possono essere assegnati ad alcun’altra zona.
-a)
-
 Piano dell’urbanizzazione
 (art. 21 Lst)
 1Il piano dell’urbanizzazione stabilisce:
@@ -410,7 +418,7 @@ sentieri ed i passi pedonali, i posteggi pubblici, le linee d’arretramento e d
 alberature;
 b) lo schema del piano generale di smaltimento delle acque;
 c) lo schema della rete per l’approvvigionamento idrico (distribuzione di acqua potabile) e di
-7
+9
 quella per la distribuzione di elettricità e di altre energie (teleriscaldamento, gas, eccetera).
 2Il piano dell’urbanizzazione può stabilire la rete dei mezzi pubblici di trasporto, indicando in
 particolare:
@@ -444,11 +452,13 @@ sfruttamento o di edificabilità.
 3. Le condizioni dell’uso o dell’edificazione della zona:
 a) per tutelare la qualità della vita, a dipendenza di immissioni ambientali rilevate o
 presumibili;
-b) per tutelare la sicurezza, a dipendenza del grado di pericolo naturale accertato.
-7
+8
+9
 
+Lett. modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
 Lett. modificata dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
 
+b) per tutelare la sicurezza, a dipendenza del grado di pericolo naturale accertato.
 L’inserimento delle costruzioni nel contesto territoriale (tipologia edilizia, materiali, linee di
 arretramento o di allineamento) e le condizioni e le modalità d’esercizio e di sistemazione
 delle zone per estrazioni o discariche.
@@ -467,7 +477,7 @@ a) per tutelare il carattere, la qualità e l’attrattività in particolare del
 all’abitazione mediante la protezione dalle immissioni ideali delle antenne di telefonia
 mobile;
 b) per garantire il loro adeguato inserimento nel contesto territoriale, in particolare a
-8
+10
 salvaguardia del patrimonio naturale, culturale e del paesaggio.
 2Esso può inoltre stabilire:
 1. vincoli particolari, come:
@@ -476,7 +486,7 @@ b) le limitazioni per abitazioni primarie o secondarie;
 c) i parametri edilizi minimi per lo sfruttamento dei fondi;
 d) i vincoli per agevolare il pubblico accesso alle rive dei laghi e dei corsi d’acqua;
 e) prescrizioni edilizie inerenti il criterio di sufficiente adattamento degli impianti solari al tetto
-9
+11
 (art. 32a cpv. 2 OPT).
 2. nelle zone edificabili, distanze inferiori a quelle previste dagli articoli 155 ss. della legge di
 applicazione e complemento del CCS (Lac) del 18 aprile 1911 per le piantagioni.
@@ -508,17 +518,18 @@ a) natura
 1Il piano d’indirizzo, concretizzando le opzioni indicate dallo studio di base, esprime gli
 Art. 32
 orientamenti ed i contenuti del piano regolatore in allestimento.
-2Il Municipio trasmette al Dipartimento il piano d’indirizzo per esame; nei casi di varianti puntuali,
-esso può trasmettere il progetto di piano regolatore, con i contenuti e la forma del documento
-predisposto per l’adozione.
-8
-9
+
+10
+11
 
 Cifra introdotta dal R 21.1.2015; in vigore dal 23.1.2015 - BU 2015, 12.
 Lett. introdotta dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 283.
 
-3Il piano va trasmesso su supporto cartaceo ed informatico; l’Ufficio della pianificazione locale
+2Il Municipio trasmette al Dipartimento il piano d’indirizzo per esame; nei casi di varianti puntuali,
 
+esso può trasmettere il progetto di piano regolatore, con i contenuti e la forma del documento
+predisposto per l’adozione.
+3Il piano va trasmesso su supporto cartaceo ed informatico; l’Ufficio della pianificazione locale
 indica il numero di copie necessarie, a dipendenza della variante.
 b) componenti
 1Il piano d’indirizzo si compone di un rapporto e di rappresentazioni grafiche:
@@ -572,10 +583,10 @@ f) il messaggio municipale e il rapporto delle commissioni;
 g) il verbale della seduta del legislativo.
 2I piani ed il regolamento edilizio, che devono riportare gli eventuali emendamenti adottati dal
 legislativo, sono sottoscritti conformemente all’art. 119 lett. d) della legge organica comunale del
-10
+12
 10 marzo 1987.
 
-10
+12
 
 Cpv. modificato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
 
@@ -639,7 +650,7 @@ limita ad una verifica di ordine generale.
 
 Ricorsi
 (art. 35 cpv. 3 Lst)
-11
+13
 1Il Municipio annuncia la pubblicazione della modifica di poco conto almeno cinque
 Art. 44
 giorni prima agli albi comunali, sul Foglio ufficiale e avvisa personalmente, con lettera semplice, i
@@ -693,27 +704,27 @@ il momento del rimborso e l’interesse dovuto dal Comune su tale capitale antic
 contributo di miglioria a carico del privato.
 Anticipo dell’urbanizzazione
 (art. 39 Lst)
+13
+
+Art. modificato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
+
 1Il proprietario fondiario interessato può chiedere al Municipio di anticipare la
 Art. 48
 realizzazione delle opere d’urbanizzazione rispetto al programma, assumendo preventivamente i
 relativi costi.
-11
-
-Art. modificato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
-
 2Il Municipio ed il proprietario stipulano un contratto di diritto pubblico che stabilisce l’importo ed il
-
 momento del rimborso del capitale anticipato.
+
 Norme d’interesse cantonale o sovracomunale
 Vincoli per opere sovracomunali
 (art. 40 Lst)
 Art. 49
 La Sezione chiede l’iscrizione nel piano regolatore di vincoli per opere sovracomunali,
 indicandone in particolare il beneficiario.
-12
+14
 
 Spazi riservati alle acque
-13
+15
 1Il piano delle zone fissa gli spazi riservati alle acque, giusta gli art. 36a della legge
 Art. 50
 federale sulla protezione delle acque del 24 gennaio 1991 (LPAc) e art. 41a e 41b dell’ordinanza
@@ -729,31 +740,32 @@ Art. 51
 costruzioni, riattazioni importanti e cambiamenti di destinazione che implicano un cambiamento
 sostanziale dei parametri di riferimento per il calcolo dei posteggi.
 3Esse si applicano a tutte le costruzioni, ad eccezione di quelle destinate all’abitazione, nei
-14
+16
 Comuni elencati nell’allegato 1.
-15
+17
 4…
 Definizioni
 1Sono posteggi privati quelli al servizio di una specifica costruzione (edificio o
 Art. 52
 impianto), che possono essere di uso esclusivo o di uso comune.
 2Il fabbisogno massimo di riferimento corrisponde al fabbisogno teorico di posteggi di un edificio o
-di una zona nell’ipotesi che siano unicamente serviti da trasporti individuali motorizzati (articoli 53 16
+di una zona nell’ipotesi che siano unicamente serviti da trasporti individuali motorizzati (articoli 53 18
 56).
 3Il numero di posteggi necessari corrisponde all’offerta di posteggi da mettere a disposizione
 dell’utente.
 4Esso è inferiore o uguale al fabbisogno massimo di riferimento e si calcola riducendo tale fabbisogno
 in funzione della qualità del servizio di trasporto pubblico (articoli 59-60) o di situazioni particolari (art.
-17
+19
 61), oppure mediante valutazione del singolo caso (art. 61a).
 Fabbisogno massimo di riferimento
 a) per contenuti industriali e artigianali
-18
+20
 Art. 53
 Tipologia di attività
 Industria a bassa densità di
 posti di lavoro e logistica
 Industria e artigianato
+14
 
 Destinazione dei posteggi
 Ospiti - Clienti - Personale
@@ -765,31 +777,27 @@ Ospiti - Clienti - Personale
 
 1 posteggio/100 mq SUL
 
-b) per contenuti amministrativi
-12
-
 Nota marginale modificata dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
 Art. modificato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
-14
+16
 Cpv. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
 2014, 195; BU 2015, 16.
-15
+17
 Cpv. abrogato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
 2014, 195; BU 2015, 16.
-16
+18
 Cpv. modificato dal R 20.1.2015; in vigore dal 18.12.2014 - BU 2015, 16; precedente modifica: BU
 2014, 195.
-17
+19
 Cpv. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236.
-18
+20
 Art. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
 2014, 195; BU 2015, 16.
-13
+15
 
+b) per contenuti amministrativi
+21
 Art. 54
-
-19
-
 Destinazione dei posteggi
 Ospiti - Clienti - Personale
 
@@ -797,7 +805,7 @@ Fabbisogno massimo di riferimento
 2.5 posteggi/100 mq SUL
 
 c) per contenuti commerciali (vendita)
-20
+22
 Art. 55
 Tipo di superficie
 
@@ -837,13 +845,13 @@ servizio di altri tipi di contenuti o posteggi pubblici situati nelle immediate 
 2I posteggi riservati al personale devono essere demarcati in modo distinto da quelli per ospiti e
 clienti.
 d) altri contenuti
-21
+23
 Art. 56
 Il calcolo del fabbisogno massimo di riferimento per altri contenuti, non residenziali, si
 effettua applicando i parametri della norma SN 640 281 dell’Unione dei professionisti svizzeri della
 strada (VSS).
 e) posteggi per fornitori e veicoli di servizio
-22
+24
 Art. 56a In tutti i casi di cui agli articoli 53, 54, 55 e 56, eventuali posteggi riservati ai fornitori e
 ai veicoli di servizio sono stabiliti in base alle reali necessità e vanno costruiti separatamente e
 demarcati adeguatamente.
@@ -856,35 +864,32 @@ a) categoria della fermata
 1La Sezione della mobilità classifica le fermate del trasporto pubblico in categorie da I a
 Art. 58
 III, in base al tipo di trasporto pubblico e all’intervallo tra una corsa e l’altra (elenco fermate in
-23
+25
 FU).
 2Essa trasmette ai Comuni l’elenco delle fermate di trasporto pubblico classificate secondo le
 rispettive categorie.
 b) qualità del servizio di trasporto pubblico;
 piano tecnico
-24
+26
 1La qualità del servizio di trasporto pubblico a disposizione di un edificio o di una zona
 Art. 59
 è classificata in livelli da A a C, in base alla raggiungibilità e alla categoria della fermata, secondo
 la tabella seguente:
 
-19
+21
 
 Art. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
 2014, 195; BU 2015, 16.
-20
+22
 Art. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
 2014, 195; BU 2014, 228; BU 2015, 16.
-21
+23
 Art. modificato dal R 20.1.2015; in vigore dal 18.12.2014 - BU 2015, 16; precedente modifica: BU
 2014, 195.
-22
-Art. introdotto dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236.
-23
-Cpv. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
-2014, 195; BU 2015, 16.
 24
-Art. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
+Art. introdotto dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236.
+25
+Cpv. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
 2014, 195; BU 2015, 16.
 
 Livello di qualità del servizio di trasporto pubblico (TP)
@@ -909,7 +914,7 @@ pubblico; essa fruisce di un margine di apprezzamento per tener conto degli osta
 artificiali) che comportano un prolungamento dei percorsi a piedi, garantendo una razionale
 suddivisione in settori.
 c) determinazione del numero di posteggi necessari
-25
+27
 1La tabella che segue esprime il numero di posteggi necessari in percentuale rispetto al
 Art. 60
 fabbisogno massimo di riferimento.
@@ -938,7 +943,7 @@ Ulteriori riduzioni per situazioni particolari
 Art. 61
 Si possono praticare ulteriori riduzioni del numero dei posteggi necessari nei seguenti
 casi particolari:
-26
+28
 a) se nel comparto in cui si trovano i posteggi la rete stradale è già prossima alla saturazione;
 b) se il posteggio o traffico generato dai posteggi provoca situazioni di pericolo;
 c) se sono presenti paesaggi o beni culturali che un inventario cantonale o federale definisce;
@@ -946,7 +951,7 @@ d) in ossequio alle disposizioni in materia di protezione dell’ambiente (Legge
 protezione dell’ambiente del 7 ottobre 1983 (LPamb) e ordinanze d’applicazione);
 e) in ossequio a disposizioni amministrative di polizia.
 Grandi stabilimenti e scuole di livello terziario
-27
+29
 Art. 61a 1Nel caso di grandi stabilimenti con oltre 100 posti di lavoro e di scuole di livello
 terziario, il numero di posteggi necessari è stabilito in base ad un’attenta valutazione del singolo
 caso, tenuto conto dell’applicazione di un adeguato piano di mobilità per gli spostamenti generati
@@ -956,24 +961,26 @@ norma SN 640 281 dell’Unione dei professionisti svizzeri della strada (VSS) e 
 rispetto al fabbisogno massimo di riferimento di cui all’art. 60.
 Divieto di posteggi privati indipendenti
 da costruzioni; uso comune
-1Il Municipio può autorizzare posteggi unicamente se questi sono al servizio di
-Art. 62
-costruzioni; l’autorizzazione è soggetta a condizione risolutiva nella licenza edilizia.
-
-25
+26
 
 Art. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
 2014, 195; BU 2015, 16.
-26
+27
+Art. modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
+2014, 195; BU 2015, 16.
+28
 Lett. modificata dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
 2014, 195; BU 2015, 16.
-27
+29
 Art. introdotto dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236.
 
+1Il Municipio può autorizzare posteggi unicamente se questi sono al servizio di
+Art. 62
+costruzioni; l’autorizzazione è soggetta a condizione risolutiva nella licenza edilizia.
 2Il Municipio e la Sezione della mobilità devono verificare la possibilità di uso comune di posteggi
-
 destinati ad altri contenuti (sovrapposizione d’utenza o uso in fasce orarie differenti) o la possibilità
 di utilizzare posteggi pubblici esistenti nelle immediate vicinanze.
+
 Sezione 3
 Piano d’utilizzazione cantonale
 Componenti
@@ -1027,9 +1034,9 @@ all’art. 47 Lst.
 decisione del Tribunale.
 Sezione 4
 Piano particolareggiato
+
 Approvazione
 (art. 52 cpv. 2 Lst)
-
 1Se il piano particolareggiato è previsto nel piano regolatore, questo deve definire
 Art. 70
 almeno gli obiettivi della pianificazione particolareggiata, la destinazione del comparto ed i
@@ -1037,7 +1044,6 @@ parametri edificatori (indici, altezza, distanze).
 2Il Municipio decide se avviare la procedura ordinaria o se adottare il piano particolareggiato con
 la procedura semplificata; in questo caso il piano particolareggiato può essere solo oggetto di
 modifiche di poco conto.
-
 Procedura d’approvazione del piano
 particolareggiato quale autorizzazione a costruire
 a) esame preliminare; informazione e partecipazione
@@ -1064,19 +1070,20 @@ LE.
 2La documentazione relativa alla domanda di costruzione deve adempiere alle prescrizioni degli
 articoli 9 lett. g, h, i, l, 10, 12 lett. c ed f, 13 e 14 RLE.
 d) Tasse
-28
+30
 Art. 73a Per il rilascio dell’autorizzazione a costruire fa stato l’art. 19 LE.
 e) rimedi di diritto
-29
+31
 (art. 53 cpv. 2 let. d Lst)
-1Il piano particolareggiato ed il rilascio dell’autorizzazione a costruire possono essere
+1
 Art. 74
+Il piano particolareggiato ed il rilascio dell’autorizzazione a costruire possono essere
 impugnati al Consiglio di Stato entro quindici giorni dalla scadenza del termine di pubblicazione.
 2La legittimazione ad interporre ricorso contro il piano particolareggiato è retta dall’art. 28 cpv. 2
 Lst, quella ad opporsi al rilascio dell’autorizzazione a costruire è retta dall’art. 8 LE.
 3Contro la decisione del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 f) altre varianti di progetto
-30
+32
 (art. 53 cpv. 2 let. f Lst)
 Art. 75
 Per le varianti di progetto che non coinvolgono il piano particolareggiato si applica l’art.
@@ -1089,18 +1096,18 @@ Requisiti del piano regolatore
 1Il piano regolatore deve contenere i requisiti qualitativi minimi, che dipendono dagli
 Art. 76
 obiettivi e dai contenuti che il Comune vuole incentivare mediante il piano di quartiere.
-2I parametri edilizi minimi e massimi sono le prescrizioni riguardanti le altezze, le distanze e gli
-indici.
-28
+30
 
 Art. introdotto dal R 21.10.2014; in vigore dal 24.10.2014 - BU 2014, 475.
 Nota marginale modificata dal R 21.10.2014; in vigore dal 24.10.2014 - BU 2014, 475.
-30
+32
 Nota marginale modificata dal R 21.10.2014; in vigore dal 24.10.2014 - BU 2014, 475.
-29
+31
 
+2I parametri edilizi minimi e massimi sono le prescrizioni riguardanti le altezze, le distanze e gli
+
+indici.
 3La Sezione elabora una linea guida sul piano di quartiere.
-
 Componenti
 (art. 54 cpv. 2 Lst)
 1La relazione tecnica esprime gli obiettivi progettuali, i dati quantitativi ed i concetti
@@ -1132,7 +1139,7 @@ Art. 79
 terzi della superficie vincolata possono chiedere al Consiglio di Stato il conferimento del diritto
 d’espropriazione.
 2Il Consiglio di Stato concede il diritto d’espropriare solo se sussiste un interesse pubblico
-31
+33
 importante alla realizzazione del piano di quartiere.
 Capitolo secondo
 Salvaguardia della pianificazione
@@ -1154,12 +1161,11 @@ Art. 81
 pianificazione.
 2Essa non disciplina nel dettaglio l’assetto del terreno vincolato.
 c) avviso
-(art. 59 Lst)
-
-31
+33
 
 Cpv. modificato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
 
+(art. 59 Lst)
 Art. 82
 Prima di adottare una zona di pianificazione, i Municipi devono chiedere l’avviso scritto
 del Dipartimento e il Consiglio di Stato quello dei Municipi interessati.
@@ -1208,7 +1214,6 @@ b) l’ampliamento;
 c) il cambiamento di destinazione.
 4Sono rustici gli edifici che per origine, forma, struttura e materiali appartengono all’edilizia rurale
 tradizionale (art. 70 cpv. 3 Lst).
-
 Eccezioni nelle zone edificabili
 a) costruzioni esistenti in contrasto col nuovo diritto
 (art. 66 Lst)
@@ -1218,19 +1223,17 @@ senza comportare interventi sulla sua struttura o sulla sua sostanza.
 2Nel caso di costruzioni non conformi alla zona (art. 66 cpv. 2 lett. b Lst), il Municipio può
 autorizzare una trasformazione se:
 a) è oggettivamente indispensabile ai fini di un ulteriore uso della costruzione;
-
-b)
-c)
-
-sono rispettate tutte le norme di piano regolatore, segnatamente indici, distanze e altezze;
-il contrasto con il nuovo diritto non pregiudica sensibilmente la funzionalità della zona e
+b) sono rispettate tutte le norme di piano regolatore, segnatamente indici, distanze e altezze;
+c) il contrasto con il nuovo diritto non pregiudica sensibilmente la funzionalità della zona e
 l’interesse dei vicini.
+
 3Nel caso di costruzioni non conformi ad altre norme edilizie, il Municipio può autorizzare la
+
 trasformazione se:
 a) non incide sull’aspetto esterno o sui contenuti della costruzione, alterandone l’identità in
 misura significativa o comunque tale da consolidare i momenti di contrasto con il nuovo diritto;
 b) il contrasto con il nuovo diritto non pregiudica sensibilmente la funzionalità della zona e
-32
+34
 l’interesse dei vicini.
 Eccezioni di diritto cantonale fuori
 delle zone edificabili
@@ -1280,15 +1283,15 @@ unicamente in forma statistica.
 Concentrazione di piccole e medie
 costruzioni commerciali
 (art. 72 cpv. 3 Lst)
-32
-
-Cpv. modificato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
-
 Art. 91
 Fra più costruzioni commerciali, che singolarmente non adempiono i requisiti del
 grande generatore di traffico, sussiste in particolare una stretta connessione funzionale se i
 progetti delle costruzioni si completano o possono completarsi a vicenda, in modo da dover essere
 considerati, dal profilo gestionale, come un’unità.
+34
+
+Cpv. modificato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
+
 Partecipazione del proprietario alle spese
 (art. 74 cpv. 2 lett. b e 75 cpv. 2 Lst)
 1La partecipazione del proprietario alle spese è stabilita in base al beneficio tratto dalla
@@ -1320,7 +1323,7 @@ a) il perimetro interessato dalla permuta;
 b) le superfici da acquisire tramite deduzione collettiva (gratuita o onerosa) e da destinare ad
 opere di interesse pubblico (strade, posteggi, aree di svago, eccetera);
 c) il concetto di riattribuzione dei fondi da permutare.
-3…33
+3…35
 Sezione 2
 Acquisizione di terreni e zona edificabile d’interesse comunale
 Acquisizione di terreni
@@ -1344,11 +1347,20 @@ Art. 96
 La Sezione elabora una linea guida sul regolamento della zona edificabile d’interesse
 comunale.
 TITOLO IV
-33
+36
+FINANZIAMENTO DELLA PIANIFICAZIONE
+37
+
+Capitolo primo
+35
 
 Cpv. abrogato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
+Titolo modificato dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+37
+Capitolo modificato dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+36
 
-Finanziamento della pianificazione
+Norme generali
 Contributo cantonale alle spese
 della pianificazione locale
 (art. 89 lett. b Lst)
@@ -1376,6 +1388,8 @@ b) i progetti relativi alle schede da M2 a M5 (piani regionali dei trasporti e p
 d’agglomerato) e da R2 a R5 (concetti d’organizzazione territoriale) del piano direttore,
 segnatamente i nodi intermodali e le riqualifiche di comparti strategici.
 Contributo comunale
+38
+(art. 91 Lst)
 1Il contributo comunale è stabilito in base all’indice di forza finanziaria (IFF) degli articoli
 Art. 98
 8 e 9 della legge sulla perequazione finanziaria intercomunale del 25 giugno 2002.
@@ -1393,12 +1407,182 @@ fino a 30 punti
 da 120 punti
 50%
 3I valori intermedi sono stabiliti proporzionalmente.
+39
+
+Capitolo secondo
+Compensazione di vantaggi e svantaggi derivanti dalla pianificazione
+40
+Sezione 1
+Norme generali
+Plusvalore di massima
+41
+Art. 98a 1Dopo l’esame preliminare dipartimentale secondo l’art. 25 cpv. 3 Lst, il Municipio può
+elaborare una stima di massima del plusvalore per l’intero comparto interessato dalla misura
+pianificatoria.
+2Esso può allegare la stima di massima agli atti della misura pianificatoria.
+Scambio e doveri di informazione
+42
+Art. 98b 1L’Ufficio della pianificazione locale trasmette all’Ufficio dei registri e all’Ufficio delle
+domande di costruzione copia della risoluzione d’approvazione della misura pianificatoria che
+ingenera il plusvalore.
+2Su richiesta del Municipio, l’Ufficio di statistica mette a disposizione le informazioni della banca
+dati delle transazioni immobiliari, necessarie al perito incaricato per eseguire il calcolo del
+38
+
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+Capitolo modificato dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+40
+Sezione modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+41
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+42
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+39
+
+plusvalore; la procedura di accesso ai dati è retta dall’art. 129c del regolamento concernente la
+legge sul registro fondiario (RLRF) del 1 aprile 1998.
+3Gli Uffici dei registri comunicano ai Municipi interessati le compravendite avvenute riguardo a
+terreni soggetti al contributo di plusvalore, conformemente all’art. 41 RLRF.
+4Il notaio informa le parti dell’esistenza di un’ipoteca legale iscritta a garanzia del pagamento del
+contributo di plusvalore.
+Debitore del contributo
+(art. 94 cpv. 1 Lst)
+43
+Art. 98c Il debitore del contributo di plusvalore è il proprietario del terreno al momento
+dell’entrata in vigore della misura pianificatoria.
+44
+
+Sezione 2
+Calcolo del plusvalore e del contributo
+Estimo peritale
+(art. 95 cpv. 1 e 2 Lst)
+45
+Art. 98d 1Dopo l’entrata in vigore della misura pianificatoria dell’art. 93 cpv. 1 Lst, il Municipio
+incarica un perito di procedere al calcolo del plusvalore e del contributo per ogni singolo terreno
+avvantaggiato.
+2Il perito calcola il plusvalore applicando di principio il metodo statistico-comparativo; per ogni
+caso di estimo redige una relazione che indica i criteri di calcolo applicati e le motivazioni.
+3Resta riservato l’art. 5 cpv. 1 quater LPT.
+Decisione sul contributo
+(art. 95 cpv. 2 e 3, 97 cpv. 2, 100 Lst)
+46
+Art. 98e 1Nella decisione sul contributo il Municipio stabilisce il plusvalore e l’ammontare del
+contributo dovuto, con l’indicazione dell’indice nazionale dei prezzi al consumo al momento della
+decisione.
+2Contro la decisione sul contributo è dato reclamo al Municipio; contro la decisione su reclamo
+sono dati i rimedi di diritto dell’art. 95 cpv. 3 Lst.
+3Il Municipio notifica la decisione al proprietario del terreno e chiede all’Ufficio dei registri
+l’iscrizione dell’ipoteca legale a garanzia del contributo (art. 183a cpv. 2 della legge di applicazione
+e complemento del Codice civile svizzero del 18 aprile 1911).
+47
+
+Sezione 3
+Esenzione
+
+Enti esenti (art. 96 Lst)
+48
+Art. 98f 1Sono altri enti pubblici esenti dal contributo giusta l’art. 96 Lst i Patriziati, i Consorzi e
+le Parrocchie, nonché l’Azienda cantonale rifiuti, l’Ente ospedaliero cantonale, l’Azienda elettrica
+ticinese, l’Ente ospedaliero cantonale, la Banca dello Stato del Cantone Ticino, le organizzazioni
+turistiche regionali, e l’Università della Svizzera italiana e la Scuola universitaria professionale
+della Svizzera italiana (SUPSI) in quanto istituzioni autonome del diritto cantonale.
+2Non soggiacciono inoltre al contributo gli enti autonomi del diritto comunale ai sensi dell’art. 193c
+Loc.
+49
+
+Sezione 4
+Prelievo del contributo di plusvalore
+Decisione di prelievo
+(art. 97 cpv. 1 e 99 cpv. 3 Lst)
+50
+Art. 98g 1Dopo la crescita in giudicato della licenza edilizia o l’iscrizione a registro fondiario della
+vendita del terreno, il Municipio decide il prelievo del contributo.
+43
+
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+Sezione introdotta dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+45
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+46
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+47
+Sezione introdotta dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+48
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+49
+Sezione introdotta dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+44
+
+2Per la decisione di prelievo fa stato il contributo stabilito ai sensi dell’art. 98e, aggiornato all’indice
+
+nazionale dei prezzi al consumo e dedotto il contributo eventualmente pagato in base all’art. 11
+della legge sulla conservazione del territorio agricolo del 19 dicembre 1989.
+3Contro la decisione di prelievo è dato reclamo al Municipio; contro la decisione su reclamo sono
+dati i rimedi di diritto dell’art. 95 cpv. 3 Lst.
+Scadenza del credito, termine e
+facilitazioni di pagamento
+51
+Art. 98h 1Il credito relativo al contributo di plusvalore scade con la notifica della decisione di
+prelievo.
+2Il contributo viene pagato entro trenta giorni dalla sua scadenza.
+3Qualora il pagamento del contributo entro il termine stabilito costituisse un grave rigore per il
+debitore, il Municipio può prorogare la scadenza o concedere pagamenti rateali.
+Riscossione forzata
+52 1
+Art. 98i
+Se, nonostante diffida, il contributo di plusvalore non è stato pagato, il Municipio
+procede in via esecutiva.
+2Nella procedura di esecuzione, le decisioni cresciute in giudicato esplicano gli stessi effetti di una
+decisione giudiziaria esecutiva.
+Radiazione dell’ipoteca
+(art. 100 Lst)
+53
+Art. 98k Ad avvenuto pagamento, il Municipio chiede all’Ufficio dei registri la radiazione
+dell’iscrizione dell’ipoteca legale (art. 183e della legge di applicazione e complemento del Codice
+civile svizzero del 18 aprile 1911).
+54
+
+Sezione 5
+Riversamento al Cantone e impiego del contributo
+Riversamento al Cantone
+(art. 98 cpv. 1 Lst)
+55
+Art. 98l
+Il Municipio procede, entro 30 giorni dall’incasso, al conteggio e al versamento al
+Cantone della sua quota parte di contributo.
+Impiego dei proventi del contributo
+(art. 98 cpv. 2 e 3 Lst)
+56
+Art. 98m 1Il Cantone può impiegare il contributo di plusvalore anche per interventi di
+valorizzazione territoriale e per indennità d’espropriazione materiale che non riguardano il
+comparto territoriale oggetto di prelievo del plusvalore.
+2Il rapporto che illustra come sono utilizzati i proventi del contributo è allestito a scadenza
+quadriennale.
+
 TITOLO V
 Paesaggio
 Capitolo primo
 Obiettivi e principi
+
 Definizioni
-(art. 92 Lst)
+57
+(art. 102 Lst)
+50
+
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+52
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+53
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+54
+Sezione introdotta dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+55
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+56
+Art. introdotto dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+51
+
 1Per la definizione di paesaggio fa stato la Convenzione europea sul Paesaggio del 20
 Art. 99
 ottobre 2000.
@@ -1410,22 +1594,19 @@ c) il carattere corrisponde alla tipicità di un paesaggio, cioè all’insieme 
 lo differenziano da altri paesaggi.
 
 Principi operativi: inserimento ordinato e armonioso
-34
-(art. 94 cpv. 2 Lst)
+58
+(art. 104 cpv. 2 Lst)
 Art. 100 Una costruzione è inserita nel paesaggio in maniera ordinata e armoniosa quando si
 integra nello spazio circostante, ponendosi in una relazione di qualità con le preesistenze e le
 caratteristiche dei luoghi.
-34
-
-Nota marginale introdotta dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
-
 Capitolo secondo
 Misure
 Sezione 1
 Misure di tutela
 Paesaggi con contenuti e valori importanti
 a) classificazione e inventari
-(art. 95 Lst)
+59
+(art. 105 Lst)
 Art. 101 1Sono paesaggi con contenuti e valori importanti:
 a) i paesaggi di particolare qualità per l’armonia della loro composizione;
 b) i paesaggi di rilevanza storica o simbolica;
@@ -1434,10 +1615,11 @@ c) i paesaggi di particolare rilevanza naturalistica.
 modalità della conservazione.
 3L’importanza cantonale di un paesaggio è data dalla combinazione di valore, rappresentatività,
 dimensione ed unicità.
-4Chi opera un intervento sui paesaggi inventariati deve tener conto nella misura massima possibile
-dei valori segnalati.
+4Chi opera un intervento sui paesaggi inventariati deve tener conto nella misura massima
+possibile dei valori segnalati.
 b) tutela
-(art. 96 Lst)
+60
+(art. 106 Lst)
 Art. 102 1Il Cantone tutela i paesaggi d’importanza cantonale con il piano cantonale
 d’utilizzazione o con i piani regolatori; i Comuni tutelano quelli d’interesse locale con il piano
 regolatore.
@@ -1447,14 +1629,29 @@ Sezione 2
 Misure di valorizzazione
 Progetto di paesaggio comprensoriale
 a) contenuti
-(art. 97 Lst)
-Art. 103 1Il progetto di paesaggio comprensoriale si articola in due fasi:
+61
+(art. 107 cpv. 1 e 2 Lst)
+1
+Art. 103
+Il progetto di paesaggio comprensoriale si articola in due fasi:
 a) lettura e valutazione del paesaggio;
 b) formulazione di obiettivi e misure di valorizzazione.
 2La lettura e valutazione del paesaggio comprende almeno:
 a) l’analisi storica della sua evoluzione;
 b) la descrizione degli elementi che lo compongono ed il loro modo di porsi in relazione;
 c) la descrizione delle tendenze evolutive e dei fattori che le condizionano;
+57
+
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+59
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+60
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+61
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+58
+
 d) l’individuazione dei punti di fragilità e quelli di forza;
 e) la descrizione delle potenzialità e delle minacce;
 3Gli obiettivi e le misure di valorizzazione riguardano in particolare:
@@ -1466,7 +1663,8 @@ e) la promozione della biodiversità;
 f) gli interventi a favore del patrimonio storico e culturale;
 g) la gestione agricola e forestale.
 b) ripartizione dei compiti fra Comuni e Cantone
-(art. 98 Lst)
+62
+(art. 108 Lst)
 Art. 104 1I Comuni fungono di regola da promotori del progetto di paesaggio comprensoriale.
 2I promotori coinvolgono tutti gli attori interessati e segnatamente la popolazione, sin dalle prime
 fasi.
@@ -1474,25 +1672,23 @@ fasi.
 Comuni coinvolti.
 4Inoltre esso:
 a) collabora con i Comuni all’elaborazione degli obiettivi e delle misure di valorizzazione;
-
-b)
-
-coordina i progetti di paesaggio dei diversi comprensori e assume, in via eccezionale, la
+b) coordina i progetti di paesaggio dei diversi comprensori e assume, in via eccezionale, la
 funzione di promotore, quando esistano evidenti interessi cantonali.
-
 c) attuazione
 Art. 105 1Le parti coinvolte nel progetto di paesaggio possono sottoscrivere mediante contratto
 di diritto pubblico l’impegno ad attuare gli obiettivi e le misure di valorizzazione decisi.
 2Le misure sono attuate in base alle rispettive leggi settoriali.
 Progetto di paesaggio locale
-(art. 97 cpv. 2 Lst)
+63
+(art. 107 cpv. 2 Lst)
 Art. 106 1Il progetto di paesaggio locale si distingue da quello comprensoriale, in particolare per
 la scala considerata.
 2Il Comune o il Patriziato fungono di regola da promotori; eventualmente anche associazioni o
 gruppi d’interesse.
 Applicazione del principio dell’inserimento
 ordinato ed armonioso
-(art. 99 Lst)
+64
+(art. 109 Lst)
 Art. 107 1Per autorizzazione a costruire si intende la decisione con cui l’autorità autorizza
 l’edificazione o la trasformazione di una costruzione, ad esempio la licenza edilizia (art. 1 LE) o il
 progetto stradale (art. 16 Lstr).
@@ -1502,13 +1698,21 @@ b) quelli riguardanti superfici di terreno superiori ai 2000 m2;
 c) quelli riguardanti costruzioni a gradoni o case torri;
 d) quelli che risultano estranei alle caratteristiche dei luoghi segnatamente per aspetto, forma,
 dimensione, colore o tipologia costruttiva.
-3I Comuni possono richiedere il parere del Cantone (art. 99 cpv. 2 Lst) mediante l’invio della
+3I Comuni possono richiedere il parere del Cantone (art. 109 Lst) mediante l’invio della
 documentazione della domanda di costruzione o della notifica, ai sensi della LE.
 Sezione 3
 Organizzazione e commissione del paesaggio
 Sezione dello sviluppo territoriale
 Art. 108 La Sezione elabora linee guida su temi di paesaggio.
 Ufficio natura e paesaggio
+62
+
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+64
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+63
+
 Art. 109 1L’Ufficio natura e paesaggio esprime un giudizio di qualità paesaggistica:
 a) sugli strumenti della pianificazione territoriale (piano regolatore, piano d’utilizzazione
 cantonale, piano particolareggiato, piano di quartiere, progetto stradale cantonale e progetto
@@ -1523,21 +1727,24 @@ paesaggi d’interesse cantonale (art. 101 cpv. 2 RLst) e delle linee guida sui 
 108 RLst).
 Commissione del paesaggio
 a) funzione
-(art. 100 cpv. 1 Lst)
+65
+(art. 110 cpv. 1 Lst)
 Art. 110 La Commissione del paesaggio esplica funzioni di consulenza verso l’Ufficio natura e
 paesaggio.
 b) composizione
-(art. 100 cpv. 2 Lst)
-Art. 111 1La Commissione è composta da sette a nove membri in modo da garantire una
+66
+(art. 110 cpv. 2 e 3 Lst)
+1
+Art. 111
+La Commissione è composta da sette a nove membri in modo da garantire una
 rappresentanza interdisciplinare di esperti in materia di paesaggio, provenienti dagli ambiti della
 geografia, dell’architettura, della pianificazione territoriale, dell’urbanistica e delle scienze
 ambientali.
-
 2Occorre anche garantire, nel limite del possibile, una adeguata rappresentanza dei contesti
-
 urbani e di quelli montani.
 c) compiti
-(art. 101 Lst)
+67
+(art. 111 Lst)
 Art. 112 1La Commissione esprime un giudizio di qualità paesaggistica su temi e oggetti di
 grande rilevanza territoriale.
 2Il presidente, d’intesa con l’Ufficio natura e paesaggio, coordina le attività della Commissione, ne
@@ -1572,9 +1779,19 @@ l’Ufficio delle bonifiche e del catasto,
 Ticino Turismo.
 Capitolo terzo
 Finanziamento
+
+65
+
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+67
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+66
+
 Contributo comunale per la tutela
 di oggetti d’importanza cantonale
-(art. 103 cpv. 2 Lst)
+68
+(art. 113 cpv. 2 Lst)
 Art. 114 1Il contributo comunale è stabilito in base all’indice di forza finanziaria (IFF) degli articoli
 8 e 9 della legge sulla perequazione finanziaria intercomunale del 25 giugno 2002.
 2Il contributo comunale è calcolato in particolare in base ai seguenti parametri:
@@ -1586,12 +1803,13 @@ media
 15%
 forte
 25%
-Contributo cantonale per la tutela di
-oggetti d’importanza locale e per la
-valorizzazione
-(art. 104 e art. 105 cpv. 1 Lst)
-35
-Art. 115 1Il contributo cantonale per gli oggetti d’importanza locale è stabilito in base all’indice di
+Contributo cantonale per la tutela di oggetti
+d’importanza locale e per la valorizzazione
+69
+(art. 114 e 115 cpv. 1 Lst)
+70 1
+Art. 115
+Il contributo cantonale per gli oggetti d’importanza locale è stabilito in base all’indice di
 forza finanziaria (IFF) degli articoli 8 e 9 della legge sulla perequazione finanziaria intercomunale
 del 25 giugno 2002.
 2Il contributo ai Comuni è calcolato in particolare in base ai seguenti parametri:
@@ -1607,20 +1825,17 @@ forte
 all’efficacia degli interventi, alla garanzia di mantenimento nel tempo degli effetti prodotti,
 all’organizzazione e al finanziamento garantito dal promotore.
 TITOLO VI
-35
-
-Art. modificato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
-
 Norme transitorie e finali
 Tecnici qualificati
-(art. 108 Lst)
+71
+(art. 118 Lst)
 Art. 116 I tecnici qualificati già riconosciuti ai sensi dell’art. 8 della legge cantonale
 d’applicazione della legge federale sulla pianificazione del territorio del 23 maggio 1990 (LALPT)
 possono elaborare i piani previsti dalla Lst.
-36
+72
 
 Antenne per la telefonia mobile
-37
+73
 Art. 117 1I Comuni provvedono ad adottare le disposizioni di cui all’art. 30 cpv. 1 cifra 8 entro
 dieci anni.
 2Sino all’entrata in vigore di tali disposizioni, si applicano le seguenti norme.
@@ -1640,6 +1855,20 @@ IV. priorità: zone per il tempo libero (art. 27 cifra IV);
 V. priorità: zone destinate esclusivamente all’abitazione (art. 27 cifra I cpv. 2 prima frase) a
 carattere intensivo (alta densità);
 VI. priorità: nuclei;
+68
+
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+70
+Art. modificato dal R 27.3.2013; in vigore dal 2.4.2013 - BU 2013, 145.
+71
+Nota marginale modificata dal R 4.11.2015; in vigore dal 6.11.2015 - BU 2015, 490.
+72
+Nota marginale modificata dal R 21.1.2015; in vigore dal 23.1.2015 - BU 2015, 12.
+73
+Art. modificato dal R 21.1.2015; in vigore dal 23.1.2015 - BU 2015, 12.
+69
+
 VII. priorità: zone destinate esclusivamente all’abitazione (art. 27 cifra I cpv. 2 prima frase) a
 carattere estensivo (bassa densità);
 VIII. priorità: zone per scopi pubblici (art. 27 cifra V) nelle quali non sono ammessi contenuti con
@@ -1669,15 +1898,9 @@ Entrata in vigore
 Art. 119 Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
 ed entra in vigore il 1° gennaio 2012.
 
-36
-37
-
-Nota marginale modificata dal R 21.1.2015; in vigore dal 23.1.2015 - BU 2015, 12.
-Art. modificato dal R 21.1.2015; in vigore dal 23.1.2015 - BU 2015, 12.
-
 Pubblicato nel BU 2011, 621.
 
-38
+74
 
 Allegato 1 : Comuni soggetti al Regolamento cantonale posteggi privati (art. 51)
 Comune
@@ -1698,8 +1921,26 @@ Novazzano
 Riva San Vitale
 Stabio
 Vacallo
+
+Sezione
+
+Castel San Pietro
+Chiasso
+Pedrinate
+
+Mendrisio
+Capolago
+Genestrerio
+Ligornetto
+Rancate
+
 Distretto di Lugano
 Agno
+74
+
+Allegato modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
+2014, 228; BU 2015, 16.
+
 Bedano
 Bioggio
 Cadempino
@@ -1737,43 +1978,6 @@ Ponte Tresa
 Porza
 Pura
 Savosa
-38
-
-Sezione
-
-Castel San Pietro
-Chiasso
-Pedrinate
-
-Mendrisio
-Capolago
-Genestrerio
-Ligornetto
-Rancate
-
-Bioggio
-
-Gentilino
-Montagnola
-
-Lugano
-Barbengo
-Breganzona
-Cadro
-Castagnola
-Davesco Soragno
-Gandria
-Pambio Noranco
-Pazzallo
-Pregassona
-Viganello
-
-Rivera
-Sigirino
-
-Allegato modificato dal R 13.5.2015; in vigore dal 19.5.2015 - BU 2015, 236; precedenti modifiche: BU
-2014, 228; BU 2015, 16.
-
 Sorengo
 Torricella-Taverne
 Vezia
@@ -1803,12 +2007,26 @@ Giubiasco
 Gudo
 Monte Carasso
 Sant’Antonino
-Sementina
-Distretto della Riviera
-Biasca
-Claro
-Cresciano
-Osogna
+
+Bioggio
+
+Gentilino
+Montagnola
+
+Lugano
+Barbengo
+Breganzona
+Cadro
+Castagnola
+Davesco Soragno
+Gandria
+Pambio Noranco
+Pazzallo
+Pregassona
+Viganello
+
+Rivera
+Sigirino
 
 Cugnasco
 Gerra
@@ -1816,3 +2034,10 @@ Contone
 Magadino
 
 Cadenazzo
+
+Sementina
+Distretto della Riviera
+Biasca
+Claro
+Cresciano
+Osogna
