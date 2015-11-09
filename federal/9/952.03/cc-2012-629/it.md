@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/629"
 title: "Ordinanza del 1° giugno 2012 sui fondi propri e sulla ripartizione dei rischi delle banche e delle società di intermediazione mobiliare (Ordinanza sui fondi propri, OFoP)"
 short: "OFoP"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20150101-it-pdf-a.pdf"
+version: "2015-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/629/20151110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-629-20151110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle banche e dei commercianti di valori mobiliari
 952.03
 
 (Ordinanza sui fondi propri, OFoP)
-del 1° giugno 2012 (Stato 1° gennaio 2015)
+del 1° giugno 2012 (Stato 10 novembre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2 lettera b, 3g, 4 capoversi 2 e 4, 4bis capoverso 2 e 56
@@ -137,6 +137,8 @@ riconosciute,
 2. con un rating delle classi di rating 1–4 di un’agenzia di rating riconosciuta, sempreché non sia disponibile alcun rating di una classe peggiore di rating di un’altra agenzia di rating riconosciuta dalla FINMA,
 3. senza rating di un’agenzia di rating riconosciuta, ma con una rendita
 alla scadenza e una durata residua paragonabili a quelle dei titoli con un
+rating delle classi di rating 1–4, sempreché i titoli dell’emittente siano
+negoziati in una borsa regolata o in un mercato nel quale almeno tre
 
 RS 954.1
 
@@ -150,8 +152,6 @@ Art. 5
 
 952.03
 
-rating delle classi di rating 1–4, sempreché i titoli dell’emittente siano
-negoziati in una borsa regolata o in un mercato nel quale almeno tre
 operatori principali («market makers») indipendenti tra di loro effettuano di norma quotazioni quotidiane che sono pubblicate regolarmente, o
 senza rating di un’agenzia di rating riconosciuta (rating esterno), ma
 con un rating interno alla banca (rating interno) corrispondente alle
@@ -222,6 +222,13 @@ d.
 l’agenzia pubblica i suoi metodi di rating, il suo codice di condotta, i principi
 della retribuzione e le caratteristiche principali dei suoi rating;
 
+e.
+
+l’agenzia dispone di sufficienti risorse; e
+
+f.
+
+l’agenzia e i suoi rating sono credibili.
 Gli attuali standard minimi di Basilea possono essere consultati all’indirizzo Internet
 www.bis.org/bcbs oppure ottenuti presso la Banca dei regolamenti internazionali,
 Centralbahnplatz 2, 4002 Basilea.
@@ -231,14 +238,6 @@ Centralbahnplatz 2, 4002 Basilea.
 952.03
 
 Banche e casse di risparmio
-
-e.
-
-l’agenzia dispone di sufficienti risorse; e
-
-f.
-
-l’agenzia e i suoi rating sono credibili.
 
 2 La FINMA pubblica un elenco delle agenzie di rating riconosciute.
 3 Se constata che un’agenzia di rating riconosciuta non adempie più le condizioni di
@@ -288,7 +287,10 @@ può scegliere tra il consolidamento integrale, il consolidamento per quote o
 l’approccio di deduzione corrispondente.
 3 Per le partecipazioni minoritarie di almeno il 20 per cento a imprese soggette
 
-all’obbligo di consolidamento sulle quali la banca esercita direttamente o indiretta4
+all’obbligo di consolidamento sulle quali la banca esercita direttamente o indirettamente un influsso dominante unitamente ad altri proprietari, la banca può scegliere
+tra il consolidamento per quote o l’approccio di deduzione corrispondente.
+
+4
 5
 
 4
@@ -301,8 +303,6 @@ O sui fondi propri
 
 952.03
 
-mente un influsso dominante unitamente ad altri proprietari, la banca può scegliere
-tra il consolidamento per quote o l’approccio di deduzione corrispondente.
 4 Alle altre partecipazioni minoritarie si applica l’approccio di deduzione corrispon-
 
 dente.
@@ -361,6 +361,7 @@ dell’articolo 17 OBCR6.7
 gruppo finanziario o di conglomerato finanziario, la FINMA può ordinare oneri
 supplementari concernenti la capitalizzazione adeguata di un’impresa al vertice non
 sottoposta a vigilanza come singolo istituto.
+
 6
 7
 
@@ -509,14 +510,12 @@ Art. 18
 
 Componenti del capitale
 
-1I
+1 I fondi propri computabili si compongono dei fondi propri di base («Tier 1 Capi-
 
-fondi propri computabili si compongono dei fondi propri di base («Tier 1
-Capital», T1) e dei fondi propri complementari («Tier 2 Capital», T2).
-
+tal», T1) e dei fondi propri complementari («Tier 2 Capital», T2).
 2 I fondi propri di base si compongono dei fondi propri di base di qualità primaria
-(«Common Equity Tier 1», CET1) e dei fondi propri di base supplementari («Additional Tier 1», AT1)
 
+(«Common Equity Tier 1», CET1) e dei fondi propri di base supplementari («Additional Tier 1», AT1)
 Art. 19
 
 Copertura delle perdite
@@ -3586,13 +3585,13 @@ siano compensate.37
 per i rischi senza controparte (art. 42 cpv. 2 lett. b) e i loro fondi propri minimi
 necessari alla copertura dei rischi di mercato (art. 42 cpv. 2 lett. c) parimenti
 secondo il diritto anteriore.
-
 37
 
 50
 
 Nuovo testo giusta il n. 4 dell’all. 2 all’O del 30 apr. 2014 sulle banche, in vigore dal
-1° gen. 2015 (RU 2014 1269).
+1° gen. 2015 (RU 2014 1269). La correzione del 10 nov. 2015 concerne soltanto il testo
+francese (RU 2015 4297).
 
 O sui fondi propri
 
@@ -4018,13 +4017,19 @@ Impegni di versamento o di versamento suppletivo
 
 Su titoli di partecipazione non iscritti a bilancio tra le partecipazioni
 
+1,00
+
+4.2
+
+Su titoli di partecipazione se si tratta di partecipazioni da non consolidare
+
+1,00
+
 42
 
 56
 
 Aggiornato dal n. 4 dell’all. 2 all’O del 30 apr. 2014 sulle banche, in vigore dal 1° gen. 2015 (RU 2014 1269).
-
-1,00
 
 952.03
 
@@ -4036,12 +4041,6 @@ Impegni eventuali e impegni irrevocabili
 
 Fattori di conversione del credito
 AS-BRI
-
-4.2
-
-Su titoli di partecipazione se si tratta di partecipazioni da non consolidare
-
-1,00
 
 4.3
 
@@ -4092,20 +4091,13 @@ Osservazioni:
 – operazioni di acquisto di attività a termine, gli impegni di deposito a termine e le parti non pagate di azioni e titoli sottoscritti, che rappresentano impegni a
 utilizzo certo [§84 (i) degli standard minimi di Basilea];
 
-57
-
-Credito
-
-952.03
-
 2. Nel caso in cui vi sia un obbligo a fornire un impegno su una posta fuori bilancio, le banche possono applicare il minore fra i due fattori di
 conversione del credito applicabili [§86 degli standard minimi di Basilea].
-
-58
+57
 
 952.03
 
-O sui fondi propri
+Credito
 
 Allegato 243
 (art. 66 cpv. 1)
@@ -4147,7 +4139,7 @@ Banche multilaterali di sviluppo
 
 43
 
-59
+58
 
 Classi di rating
 1
@@ -4262,7 +4254,7 @@ Aggiornato dal n. 4 dell’all. 2 all’O del 30 apr. 2014 sulle banche, in vigo
 
 952.03
 
-Credito
+O sui fondi propri
 
 Numero
 
@@ -4307,14 +4299,8 @@ in borsa o fuori borsa (segnatamente derivati, operazioni
 pronti contro termine o analoghe dove la controparte
 centrale garantisce l’adempimento degli obblighi per
 l’intera durata).
-Borse e stanze di compensazione sempreché i rischi di
-credito siano in relazione diretta con l’adempimento della
-prestazione, garantito da una controparte centrale, di
-contratti negoziati in borsa o fuori borsa di operazioni,
 
-6.3
-
-60
+59
 
 Classi di rating
 1
@@ -4443,32 +4429,29 @@ fisse
 –
 2%
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-0%
-
 952.03
 
-O sui fondi propri
+Credito
 
 Numero
 
 Classi di posizioni (AS-BRI) con possibilità di applicazione di
 rating esterni
+
+6.3
+
+Borse e stanze di compensazione sempreché i rischi di
+credito siano in relazione diretta con l’adempimento della
+prestazione, garantito da una controparte centrale, di
+contratti negoziati in borsa o fuori borsa di operazioni,
+dove la controparte centrale garantisce unicamente lo
+svolgimento (segnatamente operazioni di cassa).
+
+7.
+
+Imprese
+
+60
 
 Classi di rating
 1
@@ -4489,6 +4472,24 @@ Senza rating
 
 fisse
 
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+0%
+
 20 %
 
 20 %
@@ -4507,17 +4508,9 @@ fisse
 
 –
 
-dove la controparte centrale garantisce unicamente lo
-svolgimento (segnatamente operazioni di cassa).
-7.
-
-61
-
-Imprese
-
 952.03
 
-Credito
+O sui fondi propri
 
 Allegato 3
 (art. 66 cpv. 2)
@@ -4562,7 +4555,7 @@ Immobili d’abitazione in Svizzera e all’estero, oltre i due terzi e fino all
 Immobili d’abitazione in Svizzera e all’estero, oltre l’80 % del valore venale
 Altri immobili e oggetti
 
-62
+61
 
 75 %
 100 %
@@ -4576,7 +4569,7 @@ Altri immobili e oggetti
 
 952.03
 
-O sui fondi propri
+Credito
 
 Classi di posizioni (AS-BRI) senza rating esterni
 
@@ -4624,7 +4617,7 @@ Liquidità, senza le posizioni di cui al numero 6.2 dell’allegato 2
 Equivalente di credito da impegni di versamento o di versamento suppletivo
 Altre posizioni (comprese le posizioni di limitazione dei conti)
 
-63
+62
 
 Sono ponderate
 come le posizioni
@@ -4640,7 +4633,7 @@ non postergate
 
 952.03
 
-Credito
+O sui fondi propri
 
 Allegato 4
 (art. 66 cpv. 3)
@@ -4688,7 +4681,7 @@ No
 
 1.5
 
-64
+63
 
 Partecipazioni estranee al settore
 bancario, finanziario e assicurativo
@@ -4714,24 +4707,11 @@ Sono negoziate in una borsa regolata
 Sì
 No
 Partecipazioni nel settore bancario, finanziario e assicurativo, sempreché non siano dedotte dai fondi propri di base di
-qualità primaria o dai fondi propri di base supplementari o ponderati al 250 per cento conformemente all’articolo 40 capo-
+qualità primaria o dai fondi propri di base supplementari o ponderati al 250 per cento conformemente all’articolo 40 capoverso 2
 
 100 %
 150 %
 150 %
-
-952.03
-
-O sui fondi propri
-
-Classe di posizione titoli di partecipazione nonché quote di investimenti collettivi di capitale
-
-Aliquota di rischio
-AS-BRI
-
-verso 2
-
-65
 
 952.03
 
@@ -4784,7 +4764,7 @@ Senza rating
 12.00 %
 8.00 %
 
-66
+64
 
 O sui fondi propri
 
@@ -4798,7 +4778,7 @@ Modifica del diritto vigente
 
 44
 
-67
+65
 
 Le mod. possono essere consultate alla RU 2012 5441.
 
@@ -4827,4 +4807,4 @@ funzione del rischio.
 Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 693). Nuovo testo giusta il n. I dell’O
 del 22 gen. 2014, in vigore dal 30 giu. 2014 (RU 2014 437).
 
-68
+66
