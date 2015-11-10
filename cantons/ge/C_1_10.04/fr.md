@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.04"
 title: "Règlement d’application de l’article 16 de la loi sur l’instruction publique"
 lang: "fr"
-version: "2012-10-10"
-source: "https://www.lexfind.ch/tolv/174374/fr"
+version: "2015-11-11"
+source: "https://www.lexfind.ch/tolv/174375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31325"
 format: "pdf"
 ---
@@ -115,10 +115,10 @@ h) 1 représentant de la Haute école de musique;
 i) 1 représentant de l'Institut universitaire de formation des enseignants;
 j) 2 représentants des milieux de la petite enfance (commission cantonale et programme d'éveil culturel et artistique de la petite enfance);
 k) 2 représentants des communes désignés par l'Association des communes genevoises.
-3 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature.
-4 La commission élit un bureau, chargé des affaires courantes, formé, outre du président, d'un vice-président, d'un secrétaire et d'un membre. Elle peut créer des groupes de travail
+4 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature.
+5 La commission élit un bureau, chargé des affaires courantes, formé, outre du président, d'un vice-président, d'un secrétaire et d'un membre. Elle peut créer des groupes de travail
 ayant une mission limitée dans le temps. Elle peut également s'adjoindre des experts avec voix consultative.
-5 Le secrétariat de la commission est assuré par le département.
+6 Le secrétariat de la commission est assuré par le département.
 Art. 12 Compétences
 1 La commission exerce les missions suivantes :
 a) donner son avis au Conseil d'Etat dans l'élaboration, la mise en œuvre et l'évaluation de la politique relative à l'éducation et à l'enseignement dans les domaines considérés;
@@ -158,6 +158,9 @@ Art. 17 Clause abrogatoire
 Le règlement d’application de l’article 16 de la loi sur l’instruction publique, du 3 juin 1998, est abrogé.
 Art. 18 Entrée en vigueur
 Le présent règlement entre en vigueur le 9 juin 2010.
+Art. 19(4) Disposition transitoire
+1 En dérogation à l'article 2, alinéa 7, les accréditations prononcées le 9 juin 2010, valables jusqu'au 8 juin 2017, sont prolongées au 31 décembre 2022.
+2 Toute nouvelle procédure d'accréditation est gelée jusqu'au 31 décembre 2020.
 
 RSG
 
@@ -178,12 +181,15 @@ Entrée en vigueur
 15.09.2010
 01.01.2011
 03.10.2012
+04.11.2015
 
 23.09.2010
 01.01.2011
 10.10.2012
+11.11.2015
 
 Modifications :
 1. n.t. : 11/2, 11/3d
 2. n.t. : rectification selon 7C/1, B 2 05 (2/6)
 3. n.t. : 11/2, 11/3g
+4. n. : 19
