@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Convention pénale du 27 janvier 1999 sur la corruption"
 lang: "fr"
-version: "2013-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20130604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20130604-fr-pdf-a.pdf"
+version: "2015-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20151111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20151111-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 7 octobre 20051
 Instrument de ratification déposé par la Suisse le 31 mars 2006
 Entrée en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 4
+(Etat le 11
 
-juin 2013)
+novembre 2015)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -105,7 +105,7 @@ b.
 le terme «juge» qui figure à l’al. a ci-dessus comprend les membres du
 ministère public et les personnes exerçant des fonctions judiciaires;
 
-Convention pénale sur la corruption
+Corruption. Conv. pénale
 
 0.311.55
 
@@ -155,19 +155,20 @@ Corruption d’agents publics étrangers
 Chaque Partie adopte les mesures législatives et autres qui se révèlent nécessaires
 pour ériger en infraction pénale, conformément à son droit interne, les actes visés
 aux art. 2 et 3 lorsqu’ils impliquent un agent public de tout autre Etat.
-
-3
-
-0.311.55
 Art. 6
-
-Répression de certains délits
 
 Corruption de membres d’assemblées publiques étrangères
 
 Chaque Partie adopte les mesures législatives et autres qui se révèlent nécessaires
 pour ériger en infraction pénale, conformément à son droit interne, les actes visés
 aux art. 2 et 3 lorsqu’ils impliquent toute personne membre d’une quelconque
+
+3
+
+0.311.55
+
+Répression de certains délits
+
 assemblée publique exerçant des pouvoirs législatifs ou administratifs de tout autre
 Etat.
 Art. 7
@@ -207,14 +208,7 @@ Chaque Partie adopte les mesures législatives et autres qui se révèlent néce
 pour ériger en infraction pénale, conformément à son droit interne, les actes visés à
 l’art. 4 lorsqu’ils impliquent toute personne membre d’une assemblée parlementaire
 d’une organisation internationale ou supranationale dont la Partie est membre.
-
-4
-
-Convention pénale sur la corruption
-
 Art. 11
-
-0.311.55
 
 Corruption de juges et d’agents de cours internationales
 
@@ -222,7 +216,13 @@ Chaque Partie adopte les mesures législatives et autres qui se révèlent néce
 pour ériger en infraction pénale, conformément à son droit interne, les actes mentionnés aux art. 2 et 3 lorsqu’ils impliquent toute personne exerçant des fonctions
 judiciaires au sein d’une cour internationale dont la compétence est acceptée par la
 Partie ou tout fonctionnaire au greffe d’une telle cour.
+4
+
+Corruption. Conv. pénale
+
 Art. 12
+
+0.311.55
 
 Trafic d’influence
 
@@ -263,12 +263,7 @@ b.
 
 omettre de manière illicite de comptabiliser un versement.
 
-5
-
-0.311.55
 Art. 15
-
-Répression de certains délits
 
 Actes de participation
 
@@ -282,7 +277,12 @@ Immunité
 Les dispositions de la présente Convention ne portent pas atteinte aux dispositions
 de tout traité, protocole ou statut, ainsi que de leurs textes d’application, en ce qui
 concerne la levée de l’immunité.
+5
+
+0.311.55
 Art. 17
+
+Répression de certains délits
 
 Compétence
 
@@ -324,13 +324,6 @@ pour s’assurer que les personnes morales puissent être tenues pour responsabl
 infractions de corruption active, de trafic d’influence et de blanchiment de capitaux
 établies en vertu de la présente Convention, lorsqu’elles sont commises pour leur
 compte par toute personne physique, agissant soit individuellement, soit en tant que
-
-6
-
-Convention pénale sur la corruption
-
-0.311.55
-
 membre d’un organe de la personne morale, qui exerce un pouvoir de direction en
 son sein, sur les bases suivantes:
 –
@@ -348,9 +341,15 @@ une autorité pour exercer un contrôle au sein de la personne morale;
 ainsi que de la participation d’une telle personne physique en qualité de complice ou
 d’instigatrice à la commission des infractions mentionnées ci-dessus.
 2. Abstraction faite des cas déjà prévus au par. 1, chaque Partie prend les mesures
-nécessaires pour s’assurer qu’une personne morale puisse être tenue pour responsable lorsque l’absence de surveillance ou de contrôle de la part d’une personne physique visée au par. 1 a rendu possible la commission des infractions mentionnées au
-par. 1 pour le compte de ladite personne morale par une personne physique soumise
-à son autorité.
+nécessaires pour s’assurer qu’une personne morale puisse être tenue pour responsable lorsque l’absence de surveillance ou de contrôle de la part d’une personne
+physique visée au par. 1 a rendu possible la commission des infractions mentionnées
+6
+
+Corruption. Conv. pénale
+
+0.311.55
+
+au par. 1 pour le compte de ladite personne morale par une personne physique soumise à son autorité.
 3. La responsabilité de la personne morale en vertu des par. 1 et 2 n’exclut pas les
 poursuites pénales contre les personnes physiques auteurs, instigatrices ou complices
 des infractions mentionnées au par. 1.
@@ -380,13 +379,7 @@ juridique de la Partie, pour pouvoir exercer leurs fonctions efficacement et lib
 toute pression illicite. Les Parties veillent à ce que le personnel desdites entités
 dispose d’une formation et des ressources financières adaptées aux fonctions
 qu’elles exercent.
-
-7
-
-0.311.55
 Art. 21
-
-Répression de certains délits
 
 Coopération entre autorités nationales
 
@@ -403,7 +396,12 @@ b.
 
 en fournissant, sur demande, aux autorités en question toutes les informations nécessaires.
 
+7
+
+0.311.55
 Art. 22
+
+Répression de certains délits
 
 Protection des collaborateurs de justice et des témoins
 
@@ -442,12 +440,6 @@ Suivi
 Le Groupe d’Etats contre la Corruption (GRECO) assure le suivi de la mise en
 œuvre de la présente Convention par les Parties.
 
-8
-
-Convention pénale sur la corruption
-
-0.311.55
-
 Chapitre IV Coopération internationale
 Art. 25
 
@@ -458,6 +450,13 @@ internationale
 national, dans la mesure la plus large possible les unes avec les autres, aux fins
 d’investigations et de procédures concernant les infractions pénales relevant du
 champ d’application de la présente Convention.
+
+8
+
+Corruption. Conv. pénale
+
+0.311.55
+
 2. Lorsque aucun instrument international ou arrangement parmi ceux visés au
 par. 1 ci-dessus n’est en vigueur entre les Parties, les art. 26 à 31 du présent chapitre
 s’appliquent.
@@ -493,6 +492,12 @@ qu’infractions donnant lieu à l’extradition.
 demande d’extradition d’une Partie avec laquelle elle n’a pas conclu pareil traité,
 elle peut considérer la présente Convention comme base légale de l’extradition pour
 toutes les infractions établies conformément à la présente Convention.
+3. Les Parties qui ne subordonnent pas l’extradition à l’existence d’un traité reconnaissent les infractions établies conformément à la présente Convention en tant
+qu’infractions donnant lieu à extradition.
+4. L’extradition est subordonnée aux conditions prévues par le droit de la Partie
+requise ou par les traités d’extradition applicables, y compris les motifs pour lesquels la Partie requise peut refuser l’extradition.
+5. Si l’extradition demandée à raison d’une infraction établie conformément à la
+présente Convention est refusée uniquement sur la base de la nationalité de la personne qui fait l’objet de la requête, ou parce que la Partie requise se considère compétente en l’espèce, la Partie requise soumet l’affaire à ses autorités compétentes aux
 
 9
 
@@ -500,12 +505,6 @@ toutes les infractions établies conformément à la présente Convention.
 
 Répression de certains délits
 
-3. Les Parties qui ne subordonnent pas l’extradition à l’existence d’un traité reconnaissent les infractions établies conformément à la présente Convention en tant
-qu’infractions donnant lieu à extradition.
-4. L’extradition est subordonnée aux conditions prévues par le droit de la Partie
-requise ou par les traités d’extradition applicables, y compris les motifs pour lesquels la Partie requise peut refuser l’extradition.
-5. Si l’extradition demandée à raison d’une infraction établie conformément à la
-présente Convention est refusée uniquement sur la base de la nationalité de la personne qui fait l’objet de la requête, ou parce que la Partie requise se considère compétente en l’espèce, la Partie requise soumet l’affaire à ses autorités compétentes aux
 fins de poursuites, sauf si d’autres dispositions ont été convenues avec la Partie
 requérante, et l’informe en temps opportun du résultat définitif.
 Art. 28
@@ -539,13 +538,6 @@ pareil cas, une copie doit être envoyée simultanément à l’autorité centra
 Partie requise par l’intermédiaire de l’autorité centrale de la Partie requérante.
 3. Toute demande ou communication formulée en application des par. 1 et 2 du
 présent article peut être présentée par l’intermédiaire de l’Organisation internationale de police criminelle (Interpol).
-
-10
-
-Convention pénale sur la corruption
-
-0.311.55
-
 4. Si une demande est présentée en vertu du par. 2 du présent article et si l’autorité
 saisie n’est pas compétente pour y donner suite, elle la transmet à l’autorité compétente de son pays et en informe directement la Partie requérante.
 5. Les demandes ou communications, présentées en vertu du par. 2 du présent
@@ -554,7 +546,14 @@ Partie requise.
 6. Chaque Etat peut, au moment de la signature ou du dépôt de son instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, informer le Secrétaire
 Général du Conseil de l’Europe que, dans un souci d’efficacité, les demandes formulées en application de ce chapitre doivent être adressées à son autorité centrale.
+
+10
+
+Corruption. Conv. pénale
+
 Art. 31
+
+0.311.55
 
 Information
 
@@ -586,13 +585,6 @@ près le Secrétaire Général du Conseil de l’Europe.
 l’expiration d’une période de trois mois après la date à laquelle quatorze Etats auront
 exprimé leur consentement à être liés par la Convention, conformément aux dispositions du par. 1. Un tel Etat qui n’est pas membre du Groupe d’Etats contre la Corruption (GRECO) au moment de la ratification le deviendra automatiquement le jour
 de l’entrée en vigueur de la présente Convention.
-
-11
-
-0.311.55
-
-Répression de certains délits
-
 4. Pour tout Etat signataire qui exprimera ultérieurement son consentement à être lié
 par la Convention, celle-ci entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de trois mois après la date de l’expression de son consentement à être lié par la Convention conformément aux dispositions du par. 1. Un Etat
@@ -608,6 +600,16 @@ Conseil de l’Europe pourra, après avoir consulté les Etats contractants à l
 n’ayant pas participé à son élaboration à adhérer à la présente Convention par une
 décision prise à la majorité prévue à l’art. 20 d du Statut du Conseil de l’Europe2 et à
 l’unanimité des représentants des Etats contractants ayant le droit de siéger au Comité des Ministres.
+2
+
+RS 0.192.030
+
+11
+
+0.311.55
+
+Répression de certains délits
+
 2. Pour la Communauté européenne et pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois
 mois après la date de dépôt de l’instrument d’adhésion près le Secrétaire Général du
 Conseil de l’Europe. La Communauté européenne et tout Etat adhérent deviendront
@@ -630,18 +632,7 @@ Secrétaire Général.
 retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet
 le premier jour du mois qui suit l’expiration d’une période de trois mois après la date
 de réception de ladite notification par le Secrétaire Général.
-
-2
-
-12
-
-RS 0.192.030
-
-Convention pénale sur la corruption
-
 Art. 35
-
-0.311.55
 
 Relations avec d’autres conventions et accords
 
@@ -663,6 +654,13 @@ de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu
 infraction pénale la corruption active et passive d’agents publics étrangers au sens de
 l’art. 5, de fonctionnaires internationaux au sens de l’art. 9 ou de juges et d’agents de
 cours internationales au sens de l’art. 11, uniquement dans la mesure où l’agent
+
+12
+
+Corruption. Conv. pénale
+
+0.311.55
+
 public ou le juge accomplit ou s’abstient d’accomplir un acte en violation de ses
 devoirs officiels.
 Art. 37
@@ -682,13 +680,7 @@ concerne une infraction que la Partie requise considère comme une infraction po
 réserves à plus de cinq des dispositions mentionnées auxdits paragraphes. Aucune
 autre réserve n’est admise. Les réserves de même nature relatives aux art. 4, 6 et 10
 seront considérées comme une seule réserve.
-
-13
-
-0.311.55
 Art. 38
-
-Répression de certains délits
 
 Validité et examen des déclarations et réserves
 
@@ -713,6 +705,12 @@ Amendements
 1. Des amendements à la présente Convention peuvent être proposés par chaque
 Partie et toute proposition sera communiquée par le Secrétaire Général du Conseil
 de l’Europe aux Etats membres du Conseil de l’Europe et à chaque Etat non membre
+13
+
+0.311.55
+
+Répression de certains délits
+
 qui a adhéré ou a été invité à adhérer à la présente Convention conformément aux
 dispositions de l’art. 33.
 2. Tout amendement proposé par une Partie est communiqué au Comité européen
@@ -734,13 +732,6 @@ tenu informé de l’interprétation et de l’application de la présente Conve
 2. En cas de différend entre les Parties sur l’interprétation ou l’application de la
 présente Convention, les Parties s’efforceront de parvenir à un règlement du différend par la négociation ou tout autre moyen pacifique de leur choix, y compris la
 soumission du différend au Comité européen pour les problèmes criminels, à un
-
-14
-
-Convention pénale sur la corruption
-
-0.311.55
-
 tribunal arbitral qui prendra des décisions qui lieront les Parties au différend, ou à la
 Cour internationale de justice, selon un accord commun entre les Parties concernées.
 Art. 41
@@ -756,8 +747,10 @@ Art. 42
 
 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe et à tout Etat ayant adhéré à la présente Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe et à tout Etat ayant adhéré à la présente Convention:
+
+14
+
 a.
 
 toute signature;
@@ -776,10 +769,13 @@ d.
 
 toute déclaration ou réserve en vertu de l’art. 36 ou de l’art. 37;
 
+Corruption. Conv. pénale
+
 e.
 
-tout autre acte, notification ou communication ayant trait à la présente
-Convention.
+0.311.55
+
+tout autre acte, notification ou communication ayant trait à la présente Convention.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
@@ -798,7 +794,7 @@ adhérer.
 
 Répression de certains délits
 
-Champ d’application le 4 juin 20133
+Champ d’application le 11 novembre 20153
 Etats parties
 
 Ratification
@@ -807,6 +803,7 @@ Adhésion (A)
 Albanie*
 Andorre*
 Arménie*
+Autriche*
 Azerbaïdjan*
 Bélarus*
 Belgique*
@@ -824,6 +821,7 @@ Grèce*
 Hongrie*
 Irlande*
 Islande*
+Italie*
 Lettonie*
 Lituanie*
 Luxembourg*
@@ -834,19 +832,17 @@ Monaco*
 Monténégro*
 Norvège*
 Pays-Bas* b
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
 Pologne*
 Portugal*
 République tchèque*
 Roumanie*
-Royaume-Uni*
-Russie*
-Serbie*
 
 19 juillet
 6 mai
 9 janvier
+25 septembre
 11 février
 6 novembre
 23 mars
@@ -864,6 +860,7 @@ Serbie*
 22 novembre
 3 octobre
 11 février
+13 juin
 9 février
 8 mars
 13 juillet
@@ -878,6 +875,7 @@ Serbie*
 2001
 2008
 2006
+2013
 2004
 2007
 2004
@@ -895,6 +893,7 @@ Serbie*
 2000
 2003
 2004
+2013
 2001
 2002
 2005
@@ -909,6 +908,7 @@ Serbie*
 1er juillet
 1er septembre
 1er mai
+1er janvier
 1er juin
 1er mars
 1er juillet
@@ -926,6 +926,7 @@ Serbie*
 1er juillet
 1er février
 1er juin
+1er octobre
 1er juillet
 1er juillet
 1er novembre
@@ -940,6 +941,7 @@ Serbie*
 2002
 2008
 2006
+2014
 2004
 2008
 2004
@@ -957,6 +959,7 @@ Serbie*
 2002
 2004
 2004
+2013
 2002
 2002
 2005
@@ -973,36 +976,24 @@ Serbie*
 7 mai
 8 septembre
 11 juillet
-9 décembre
-4 octobre
-18 décembre
 
 2010
 2002
 2002
 2000
 2002
-2003
-2006
-2002 A
 
 10 octobre
 1er avril
 1er septembre
 1er juillet
 1er novembre
-1er avril
-1er février
-1er avril
 
 2010
 2003
 2002
 2002
 2002
-2004
-2007
-2003
 
 3
 
@@ -1010,19 +1001,23 @@ Serbie*
 
 Entrée en vigueur
 
-RO 2006 2375, 2008 657, 2010 789, 2013 2077.
+RO 2006 2375, 2008 657, 2010 789, 2013 2077, 2015 5947.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.311.55
 
-Convention pénale sur la corruption
+Corruption. Conv. pénale
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Royaume-Uni*
+Jersey*
+Russie*
+Serbie*
 Slovaquie*
 Slovénie*
 Suède*
@@ -1030,6 +1025,10 @@ Suisse* c
 Turquie
 Ukraine*
 
+9 décembre
+13 juin
+4 octobre
+18 décembre
 9 juin
 12 mai
 25 juin
@@ -1037,14 +1036,12 @@ Ukraine*
 29 mars
 27 novembre
 
-*
-
-a
-b
-c
-
 Entrée en vigueur
 
+2003
+2013
+2006
+2002 A
 2000
 2000
 2004
@@ -1052,6 +1049,10 @@ Entrée en vigueur
 2004
 2009
 
+1er avril
+1er octobre
+1er février
+1er avril
 1er juillet
 1er juillet
 1er octobre
@@ -1059,6 +1060,10 @@ Entrée en vigueur
 1er juillet
 1er mars
 
+2004
+2013
+2007
+2003
 2002
 2002
 2004
@@ -1066,16 +1071,15 @@ Entrée en vigueur
 2004
 2010
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
 du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas aux îles Féroé et au Groënland.
-Pour le Royaume en Europe.
-Par lettres du 16 février 2009, ainsi que du 23 février 2012 la Suisse a confirmé au dépositaire qu’elle maintient sa réserve selon l’art. 38 de la Convention dans son intégralité pour
-une nouvelle période du 1er juillet 2009 au 1er juillet 2012, et du 1er juillet 2012 au 1er
-juillet 2015 respectivement.
+a La convention ne s’applique pas aux îles Féroé et au Groënland.
+b Pour le Royaume en Europe.
+c Par lettre du 25 mars 2015, la Suisse a confirmé au dépositaire qu’elle maintient sa declaration selon l’art. 36 et ses réserves selon l’art. 37, en application de l’art. 38 de la Convention dans leur intégralité pour une nouvelle période de trois ans, soit du 1er juillet 2015 au
+1er juillet 2018.
 
 Réserves et déclarations
 Suisse4

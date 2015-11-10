@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Convenzione penale del 27 gennaio 1999 sulla corruzione"
 lang: "it"
-version: "2013-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20130604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20130604-it-pdf-a.pdf"
+version: "2015-11-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20151111/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20151111-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 7 ottobre 20052
 Ratificata con strumenti depositati dalla Svizzera il 31 marzo 2006
 Entrata in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 4 giugno 2013)
+(Stato 11 novembre 2015)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa
@@ -50,8 +50,7 @@ in considerazione del Programma d’azione contro la corruzione, adottato dal Co
 
 RU 2006 2375; FF 2004 6189
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 del DF del 7 ott. 2005 (RU 2006 2371).
 
@@ -109,7 +108,7 @@ b.
 il termine «giudice» di cui alla lettera a, comprende i membri del ministero
 pubblico e le persone che esercitano funzioni giudiziarie;
 
-Conv. penale sulla corruzione
+Corruzione. Conv. penale
 
 0.311.55
 
@@ -160,18 +159,19 @@ Corruzione di pubblici ufficiali stranieri
 Ciascuna Parte adotta le necessarie misure legislative e di altra natura affinché i fatti
 di cui agli articoli 2 e 3 siano definiti reati penali secondo il proprio diritto interno
 qualora coinvolgano un pubblico ufficiale di qualsiasi altro Stato.
-
-3
-
-0.311.55
 Art. 6
-
-Repressione di taluni reati
 
 Corruzione di membri di assemblee pubbliche straniere
 
 Ciascuna Parte adotta le necessarie misure legislative e di altra natura affinché gli atti
 di cui agli articoli 2 e 3 siano definiti reati penali secondo il proprio diritto interno
+
+3
+
+0.311.55
+
+Repressione di taluni reati
+
 qualora coinvolgano una persona che è membro di una qualsiasi assemblea pubblica
 di qualsiasi altro Stato investita di poteri legislativi o amministrativi.
 Art. 7
@@ -219,15 +219,16 @@ Corruzione di giudici e di agenti di corti internazionali
 Ciascuna Parte adotta le necessarie misure legislative e di altra natura affinché i fatti
 di cui agli articoli 2 e 3 siano definiti reati penali secondo il proprio diritto interno
 qualora coinvolgano una persona che esercita funzioni giudiziarie in seno a una corte
-4
-
-Conv. penale sulla corruzione
-
-0.311.55
-
 di giustizia internazionale la cui competenza è accettata dalla Parte, oppure qualsiasi
 funzionario di cancelleria di una tale corte.
+
+4
+
+Corruzione. Conv. penale
+
 Art. 12
+
+0.311.55
 
 Traffico d’influenza
 
@@ -273,20 +274,20 @@ Atti di partecipazione
 Ciascuna Parte adotta le necessarie misure legislative e di altra natura affinché sia
 definito reato penale, secondo il proprio diritto interno, qualsiasi atto di complicità in
 uno dei reati penali definiti ai sensi della presente Convenzione.
-
-5
-
-0.311.55
 Art. 16
-
-Repressione di taluni reati
 
 Immunità
 
 Le disposizioni della presente Convenzione non pregiudicano le disposizioni di
 qualsiasi altro trattato, protocollo o statuto o dei rispettivi testi d’applicazione, per
 quanto concerne la revoca dell’immunità.
+
+5
+
+0.311.55
 Art. 17
+
+Repressione di taluni reati
 
 Competenza
 
@@ -316,8 +317,8 @@ tali lettere.
 3. La Parte che si è avvalsa della possibilità di riserva prevista al paragrafo 2 del
 presente articolo adotta le misure necessarie per stabilire la sua competenza in
 relazione ai reati penali definiti dalla presente Convenzione, quando il presunto autore
-del reato si trova sul suo territorio e non può essere estradato in un’altra Parte soltanto
-in ragione della sua cittadinanza dopo una domanda di estradizione.
+del reato si trova sul suo territorio e non può essere estradato in un’altra Parte
+soltanto in ragione della sua cittadinanza dopo una domanda di estradizione.
 4. La presente Convenzione non esclude che una Parte eserciti la competenza penale
 che le spetta conformemente al suo diritto interno.
 Art. 18
@@ -343,18 +344,18 @@ una facoltà di esercitare un controllo nell’ambito della persona giuridica;
 
 come pure la partecipazione di tale persona fisica a titolo di complice o d’istigatore
 alla commissione dei suddetti reati.
-6
-
-Conv. penale sulla corruzione
-
-0.311.55
-
 2. A prescindere dai casi già previsti nel paragrafo 1, ciascuna Parte adotta le misure
 necessarie per garantire che una persona giuridica può essere ritenuta responsabile
 quando l’assenza di vigilanza o di controllo da parte di una persona fisica di cui al
 paragrafo 1 ha reso possibile la commissione dei reati menzionati al paragrafo 1 per
 conto della suddetta persona giuridica da parte di una persona fisica sottoposta alla
 sua autorità.
+6
+
+Corruzione. Conv. penale
+
+0.311.55
+
 3. La responsabilità della persona giuridica in virtù dei paragrafi 1 e 2 non esclude il
 perseguimento penale delle persone fisiche autrici, istigatrici o complici dei reati di
 cui al paragrafo 1.
@@ -400,12 +401,7 @@ b.
 
 fornendo, su richiesta, alle autorità in questione tutte le informazioni necessarie.
 
-7
-
-0.311.55
 Art. 22
-
-Repressione di taluni reati
 
 Protezione dei collaboratori di giustizia e dei testimoni
 
@@ -420,8 +416,12 @@ alle indagini o al perseguimento;
 b.
 
 ai testimoni che depongono in merito a siffatti reati.
+7
 
+0.311.55
 Art. 23
+
+Repressione di taluni reati
 
 Misure intese ad agevolare l’assunzione di prove e la confisca dei
 proventi
@@ -457,18 +457,19 @@ strumenti internazionali sulla cooperazione internazionale in materia penale o a
 intese concluse in base a legislazioni uniformi o reciproche e al loro diritto nazionale,
 nella più ampia misura possibile le une con le altre ai fini delle indagini e dei procedimenti concernenti i reati penali che rientrano nel campo d’applicazione della
 presente Convenzione.
-8
-
-Conv. penale sulla corruzione
-
-0.311.55
-
 2. Qualora tra le Parti non sia in vigore alcuno strumento internazionale o intesa di
 cui al paragrafo 1 qui sopra, sono applicabili gli articoli 26–31 del presente capitolo.
 3. Gli articoli 26–31 del presente capitolo sono altresì applicabili qualora siano più
 favorevoli delle disposizioni contemplate dagli strumenti internazionali o dalle intese
 di cui al paragrafo 1 qui sopra.
+
+8
+
+Corruzione. Conv. penale
+
 Art. 26
+
+0.311.55
 
 Assistenza giudiziaria
 
@@ -507,12 +508,7 @@ Convenzione è negata unicamente a causa della cittadinanza della persona di cui
 chiede l’estradizione, oppure perché la Parte richiesta ritiene di essere competente per
 il reato in questione, la Parte richiesta, salvo accordo contrario con la Parte richiedente, sottopone il caso alle sue autorità competenti al fine del perseguimento e
 informa a tempo debito la Parte richiedente sull’esito definitivo.
-9
-
-0.311.55
 Art. 28
-
-Repressione di taluni reati
 
 Informazioni spontanee
 
@@ -520,6 +516,12 @@ Senza pregiudizio alcuno per le sue indagini o per i procedimenti già avviati, 
 Parte può comunicare a un’altra Parte, senza richiesta di quest’ultima, informazioni su
 determinati fatti qualora ritenga che la divulgazione di tali informazioni possa aiutare
 la Parte beneficiaria ad avviare o ad effettuare indagini o perseguimenti relativi a reati
+9
+
+0.311.55
+
+Repressione di taluni reati
+
 definiti in virtù della presente Convenzione o possa indurre la Parte beneficiaria a
 presentare una domanda ai sensi del presente capitolo.
 Art. 29
@@ -560,14 +562,14 @@ Informazione
 
 La Parte richiesta informa senza indugio la Parte richiedente del seguito che ha dato a
 una domanda formulata in virtù del presente capitolo e del risultato definitivo delle
-10
-
-Conv. penale sulla corruzione
-
-0.311.55
-
 misure adottate. La Parte richiesta informa parimenti senza indugio la Parte richiedente in merito a qualsiasi circostanza che renda impossibile l’esecuzione delle
 misure sollecitate o che rischi di ritardarla considerevolmente.
+
+10
+
+Corruzione. Conv. penale
+
+0.311.55
 
 Capitolo V: Disposizioni finali
 Art. 32
@@ -612,6 +614,10 @@ Stati contraenti che hanno diritto di far parte del Comitato dei ministri.
 2. Per la Comunità europea e per ogni Stato aderente, la Convenzione entra in vigore
 il primo giorno del mese successivo al decorrere di un periodo di tre mesi dalla data di
 deposito dello strumento di adesione presso il Segretario generale del Consiglio
+d’Europa. Se già non lo erano al momento dell’adesione, la Comunità europea e gli
+Stati aderenti diventano automaticamente membri del GRECO il giorno dell’entrata
+in vigore nei loro riguardi della presente Convenzione.
+
 3
 
 RS 0.192.030
@@ -619,13 +625,9 @@ RS 0.192.030
 11
 
 0.311.55
+Art. 34
 
 Repressione di taluni reati
-
-d’Europa. Se già non lo erano al momento dell’adesione, la Comunità europea e gli
-Stati aderenti diventano automaticamente membri del GRECO il giorno dell’entrata
-in vigore nei loro riguardi della presente Convenzione.
-Art. 34
 
 Applicazione territoriale
 
@@ -664,14 +666,7 @@ dell’articolo 5, di funzionari internazionali ai sensi dell’articolo 9 o di 
 agenti delle corti di giustizia ai sensi dell’articolo 11, unicamente nella misura in cui il
 pubblico ufficiale o il giudice compie o si astiene dal compiere un atto in violazione
 dei suoi doveri d’ufficio.
-
-12
-
-Conv. penale sulla corruzione
-
 Art. 37
-
-0.311.55
 
 Riserve
 
@@ -679,6 +674,12 @@ Riserve
 ratifica, di accettazione, di approvazione o di adesione, dichiarare che non definirà
 come reati penali nel suo diritto interno, in tutto o in parte, gli atti di cui agli articoli 4,
 6–8, 10 e 12 o i reati di corruzione passiva di cui all’articolo 5.
+12
+
+Corruzione. Conv. penale
+
+0.311.55
+
 2. Ogni Stato può, all’atto della firma o al momento del deposito del suo strumento di
 ratifica, di accettazione, di approvazione o di adesione dichiarare di avvalersi della
 riserva di cui all’articolo 17 paragrafo 2.
@@ -720,17 +721,17 @@ dell’articolo 33.
 2. Gli emendamenti proposti da una Parte sono comunicati al Comitato Europeo per i
 Problemi Criminali (CDPC), il quale sottopone al Comitato dei ministri il suo parere
 sull’emendamento proposto.
+3. Il Comitato dei ministri esamina la proposta di emendamento e il parere del CDPC
+e, previa consultazione degli Stati non membri Parti alla presente Convenzione, può
+adottare l’emendamento.
+4. Il testo degli emendamenti adottati dal Comitato dei ministri conformemente al
+paragrafo 3 del presente articolo è trasmesso alle Parti per accettazione.
 13
 
 0.311.55
 
 Repressione di taluni reati
 
-3. Il Comitato dei ministri esamina la proposta di emendamento e il parere del CDPC
-e, previa consultazione degli Stati non membri Parti alla presente Convenzione, può
-adottare l’emendamento.
-4. Il testo degli emendamenti adottati dal Comitato dei ministri conformemente al
-paragrafo 3 del presente articolo è trasmesso alle Parti per accettazione.
 5. Gli emendamenti adottati conformemente al paragrafo 3 del presente articolo
 entrano in vigore il trentesimo giorno dopo che tutte le Parti hanno informato il
 Segretario generale di averli accettati.
@@ -760,9 +761,6 @@ Notifiche
 
 Il Segretario generale del Consiglio d’Europa notifica agli Stati membri del Consiglio
 d’Europa e agli Stati che hanno aderito alla presente Convenzione:
-
-14
-
 a.
 
 le firme;
@@ -784,12 +782,15 @@ e.
 
 qualsiasi altro atto, notifica o comunicazione concernente la presente Convenzione.
 
-Conv. penale sulla corruzione
+In fede di che, i sottoscritti, debitamente autorizzati a tal fine, hanno firmato la
+presente Convenzione.
+
+14
+
+Corruzione. Conv. penale
 
 0.311.55
 
-In fede di che, i sottoscritti, debitamente autorizzati a tal fine, hanno firmato la
-presente Convenzione.
 Fatto a Strasburgo il 27 gennaio 1999, in francese e in inglese, entrambi i testi facenti
 ugualmente fede, in un unico esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa ne trasmetterà una copia
 certificata conforme a ogni Stato membro del Consiglio d’Europa, agli Stati non
@@ -803,7 +804,7 @@ ad aderirvi.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 4 giugno 20134
+Campo d’applicazione l’11 novembre 20154
 Stati partecipanti
 
 Ratifica
@@ -815,6 +816,8 @@ Andorra*
 6 maggio
 Armenia*
 9 gennaio
+Austria*
+25 settembre
 Azerbaigian*
 11 febbraio
 Belarus*
@@ -847,6 +850,8 @@ Irlanda*
 3 ottobre
 Islanda*
 11 febbraio
+Italia*
+13 giugno
 Lettonia*
 9 febbraio
 Lituania*
@@ -875,16 +880,12 @@ Portogallo*
 7 maggio
 Regno Unito*
 9 dicembre
+Jersey*
+13 giugno
 Romania*
 11 luglio
 Russia*
 4 ottobre
-Serbia*
-18 dicembre
-Slovacchia*
-9 giugno
-Slovenia*
-12 maggio
 4
 
 16
@@ -894,6 +895,7 @@ Entrata in vigore
 2001
 2008
 2006
+2013
 2004
 2007
 2004
@@ -910,6 +912,7 @@ Entrata in vigore
 2007
 2003
 2004
+2013
 2001
 2002
 2005
@@ -926,6 +929,7 @@ Entrata in vigore
 1° settembre 2008
 1° maggio
 2006
+1° gennaio 2014
 1° giugno
 2004
 1° marzo
@@ -955,6 +959,8 @@ Entrata in vigore
 1° febbraio 2004
 1° giugno
 2004
+1° ottobre
+2013
 1° luglio
 2002
 1° luglio
@@ -978,11 +984,9 @@ Entrata in vigore
 2002
 2002
 2003
+2013
 2002
 2006
-2002 A
-2000
-2000
 
 10 ottobre
 2010
@@ -991,28 +995,27 @@ Entrata in vigore
 1° settembre 2002
 1° aprile
 2004
+1° ottobre
+2013
 1° novembre 2002
 1° febbraio 2007
-1° aprile
-2003
-1° luglio
-2002
-1° luglio
-2002
 
-RU 2006 2375, 2008 657, 2010 789 e 2013 2077.
+RU 2006 2375, 2008 657, 2010 789, 2013 2077 e 2015 5947.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
 0.311.55
 
-Conv. penale sulla corruzione
+Corruzione. Conv. penale
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Serbia*
+Slovacchia*
+Slovenia*
 Spagna*
 Svezia*
 Svizzera* c
@@ -1020,6 +1023,9 @@ Turchia
 Ucraina*
 Ungheria*
 
+18 dicembre
+9 giugno
+12 maggio
 28 aprile
 25 giugno
 31 marzo
@@ -1027,14 +1033,11 @@ Ungheria*
 27 novembre
 22 novembre
 
-*
-
-a
-b
-c
-
 Entrata in vigore
 
+2002 A
+2000
+2000
 2010
 2004
 2006
@@ -1042,6 +1045,9 @@ Entrata in vigore
 2009
 2000
 
+1° aprile
+1° luglio
+1° luglio
 1° agosto
 1° ottobre
 1° luglio
@@ -1049,6 +1055,9 @@ Entrata in vigore
 1° marzo
 1° luglio
 
+2003
+2002
+2002
 2010
 2004
 2006
@@ -1056,17 +1065,16 @@ Entrata in vigore
 2010
 2002
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
-testo, in francese e inglese, può essere consultare sul sito Internet del Consiglio d’Europa:
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultare sul sito Internet del Consiglio d’Europa:
 http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Convenzione non si applica alle isole Faeroer e alla Groenlandia.
-Al Regno in Europa
-Con lettere del 16 feb. 2009 e del 23 feb. 2012 la Svizzera ha comunicato al depositario di
-voler mantenere la sua riserva secondo l’art. 38 della Conv. nella sua integralità per un
-nuovo periodo dal 1° lug. 2009 al 1° lug. 2012, rispettivamente dal 1° lug. 2012 al 1° lug.
-2015.
+a La Conv. non si applica alle isole Faeroer e alla Groenlandia.
+b Al Regno in Europa
+c Con lettera del 25 mar. 2015 la Svizzera ha comunicato al depositario di voler mantenere la
+sua dichiarazione secondo l’art. 36 e le sue riserve secondo l’art. 37 della Conv. in applicazione dell’art. 38 nella loro integralità per un nuovo periodo di tre anni, dal 1° lug. 2015 al
+1° lug. 2018.
 
 Riserve e dichiarazioni
 Svizzera5
