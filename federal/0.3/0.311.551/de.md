@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption"
 lang: "de"
-version: "2013-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20130604/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20130604-de-pdf-a.pdf"
+version: "2015-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20151112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20151112-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 7. Oktober 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. März 2006
 In Kraft getreten für die Schweiz am 1. Juli 2006
 
-(Stand am 4. Juni 2013)
+(Stand am 12. November 2015)
 
 Die Mitgliedstaaten des Europarats
 und
@@ -50,6 +50,7 @@ Schiedsrichter zwecks Entscheidung vorzulegen.
 3. Wird der Ausdruck «Schöffe»4 entsprechend dem innerstaatlichen Recht der
 Vertragsparteien dieses Protokolls ausgelegt, wobei er aber in jedem Fall einen
 Laien umfasst, der als Angehöriger eines Kollegialorgans tätig ist, welches dafür
+
 AS 2006 2393; BBl 2004 6983
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -105,7 +106,7 @@ ihrem innerstaatlichen Recht als Straftaten zu umschreiben.
 
 2
 
-Strafrechtsübereink. über Korruption. Zusatzübereink.
+Strafrechtsübereinkommen über Korruption. Zusatzprotokoll
 
 Art. 6
 
@@ -211,7 +212,7 @@ Europarates gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird
 
 4
 
-Strafrechtsübereink. über Korruption. Zusatzübereink.
+Strafrechtsübereinkommen über Korruption. Zusatzprotokoll
 
 0.311.551
 
@@ -266,14 +267,16 @@ beglaubigte Abschriften.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 4. Juni 20135
+Geltungsbereich am 12. November 20155
 Vertragsstaaten
 
 Ratifikation
 
 Albanien
+Andorra
 Armenien
 Aserbaidschan*
+Belarus
 Belgien
 Bosnien und Herzegowina
 Bulgarien
@@ -285,14 +288,18 @@ Irland
 Island
 Kroatien
 Lettland
+Litauen
 Luxemburg
+Malta
 Mazedonien
 Moldau
+Monaco
 Montenegro
 Niederlande*
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Norwegen
+Polen
 Rumänien
 Schweden*
 Schweiz* a
@@ -300,11 +307,15 @@ Serbien
 Slowakei
 Slowenien
 Spanien*
-Ukraine
+Türkei
+Ukraine*
+Ungarn
 
 15. November
+20. Februar
 9. Januar
 3. April
+5. Februar
 26. Februar
 7. September
 4. Februar
@@ -316,15 +327,20 @@ Ukraine
 6. März
 10. Mai
 27. Juli
+26. Juli
 13. Juli
+1. Juli
 14. November
 22. August
+10. Juli
 17. März
 16. November
 
 2004
+2015
 2006
 2013
+2015
 2009
 2011
 2004
@@ -336,15 +352,20 @@ Ukraine
 2013
 2005
 2006
+2012
 2005
+2014
 2005
 2007
+2013
 2008
 2005
 
 1. März
+1. Juni
 1. Mai
 1. August
+1. Juni
 1. Juni
 1. Januar
 1. Februar
@@ -357,14 +378,19 @@ Ukraine
 1. September
 1. November
 1. November
+1. November
+1. November
 1. März
 1. Dezember
+1. November
 1. Juli
 1. März
 
 2005
+2015
 2006
 2013
+2015
 2009
 2012
 2005
@@ -376,14 +402,18 @@ Ukraine
 2013
 2005
 2006
+2012
 2005
+2014
 2006
 2007
+2013
 2008
 2006
 
 10. Oktober
 2. März
+30. April
 29. November
 25. Juni
 31. März
@@ -391,10 +421,12 @@ Ukraine
 7. April
 11. Oktober
 17. Januar
+16. Dezember
 27. November
 
 2010
 2004
+2014
 2004
 2004
 2006
@@ -402,10 +434,12 @@ Ukraine
 2005
 2004
 2011
+2014
 2009
 
 10. Oktober
 1. Februar
+1. August
 1. März
 1. Februar
 1. Juli
@@ -413,10 +447,12 @@ Ukraine
 1. August
 1. Februar
 1. Mai
+1. April
 1. März
 
 2010
 2005
+2014
 2005
 2005
 2006
@@ -424,7 +460,16 @@ Ukraine
 2005
 2005
 2011
+2015
 2010
+
+27. Februar
+
+2015
+
+1. Juni
+
+2015
 
 5
 
@@ -432,13 +477,13 @@ Ukraine
 
 Inkrafttreten
 
-AS 2006 2393, 2008 4061, 2012 467 und 2013 2079.
+AS 2006 2393, 2008 4061, 2012 467, 2013 2079, 2015 5949.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 0.311.551
 
-Strafrechtsübereink. über Korruption. Zusatzübereink.
+Strafrechtsübereinkommen über Korruption. Zusatzprotokoll
 
 Vertragsstaaten
 
@@ -449,10 +494,6 @@ Zypern
 
 9. Dezember
 21. November
-
-*
-
-a
 
 Inkrafttreten
 
@@ -465,16 +506,16 @@ Inkrafttreten
 2005
 2007
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Mittels Schreiben vom 16. Februar 2009, bzw. vom 23. Februar 2012 hat die Schweiz
-dem Depositar mitgeteilt, dass sie den Vorbehalt gemäss Artikel 38 des Übereinkommens
-für weitere 3 Jahre in seiner Gesamtheit aufrechterhält und dies vom 1. Juli 2009 bis zum
-1. Juli 2012, bzw. vom 1. Juli 2012 bis zum 1. Juli 2015.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
+Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Mittels Schreiben vom 25. März 2015 hat die Schweiz dem Depositar mitgeteilt, dass sie
+die Erklärung gem. Art. 36 und die Vorbehalte gemäss Art. 37 in Anwendung des Artikels 38 des Übereinkommens für weitere drei Jahre in ihrer Gesamtheit aufrechterhält und
+dies vom 1. Juli 2015 bis zum 1. Juli 2018.
 
-Erklärung
+Erklärungen
 Schweiz6
 Die Schweiz erklärt, dass sie die Taten im Sinne der Artikel 4 und 6 nur insoweit
 bestraft, als das Verhalten der bestochenen Person eine pflichtwidrige oder eine im
