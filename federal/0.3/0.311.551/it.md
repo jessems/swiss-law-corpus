@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocollo aggiuntivo del 15 maggio 2003 alla Convenzione penale sulla corruzione"
 lang: "it"
-version: "2013-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20130604/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20130604-it-pdf-a.pdf"
+version: "2015-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20151112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20151112-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 7 ottobre 20052
 Ratificato con strumenti depositati dalla Svizzera il 31 marzo 2006
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 4 giugno 2013)
+(Stato 12 novembre 2015)
 
 Gli Stati membri del Consiglio d’Europa
 e
@@ -49,11 +49,10 @@ lodo di un arbitro.
 Parte al presente Protocollo e, in ogni caso, include la persona che agisce in quanto
 membro non professionale di un organo collegiale incaricato di pronunciarsi sulla
 colpevolezza di un imputato nell’ambito di un processo penale.
-
-RU 2006 2393; FF 2004 6189
+4. Nel caso di procedimenti che coinvolgono un arbitro o un giurato straniero, lo
+Stato che promuove il procedimento può applicare la definizione di arbitro o di giuRU 2006 2393; FF 2004 6189
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 2 del DF del 7 ott. 2005 (RU 2006 2371).
 3
@@ -65,8 +64,7 @@ RS 0.311.55
 
 Repressione di taluni reati
 
-4. Nel caso di procedimenti che coinvolgono un arbitro o un giurato straniero, lo
-Stato che promuove il procedimento può applicare la definizione di arbitro o di giurato soltanto nella misura in cui tale definizione è compatibile con il suo diritto
+rato soltanto nella misura in cui tale definizione è compatibile con il suo diritto
 nazionale.
 
 Capitolo II: Misure da adottare a livello nazionale
@@ -112,9 +110,10 @@ Ciascuna Parte adotta le necessarie misure legislative e di altra natura affinch
 di cui agli articoli 2 e 3 del presente Protocollo siano definiti reati penali secondo il
 proprio diritto interno, quando coinvolgono una persona che esercita le funzioni di
 giurato in seno al sistema giudiziario di qualsiasi altro Stato.
+
 2
 
-Conv. penale sulla corruzione. Prot. aggiuntivo
+Convenzione penale sulla corruzione. Prot. aggiuntivo
 
 0.311.551
 
@@ -216,7 +215,7 @@ periodo di tre mesi dalla data in cui il Segretario generale ha ricevuto detta n
 
 4
 
-Conv. penale sulla corruzione. Prot. aggiuntivo
+Convenzione penale sulla corruzione. Prot. aggiuntivo
 
 Art. 14
 
@@ -259,15 +258,17 @@ copia certificata conforme a ciascuna Parte firmataria e aderente.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 4 giugno 20134
+Campo d’applicazione il 12 novembre 20154
 Stati partecipanti
 
 Ratifica
 
 Albania
+Andorra
 Armenia
 Azerbaigian*
 Belgio
+Bielorussia
 Bosnia ed Erzegovina
 Bulgaria
 Cipro
@@ -279,14 +280,18 @@ Grecia*
 Irlanda
 Islanda
 Lettonia
+Lituania
 Lussemburgo
 Macedonia
+Malta
 Moldova
+Monaco
 Montenegro
 Norvegia*
 Paesi Bassi
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
+Polonia
 Regno Unito
 Romania
 Serbia
@@ -295,12 +300,14 @@ Slovenia
 Spagna*
 Svezia
 Svizzera* a
-Ucraina
+Turchia
 
 15 novembre
+20 febbraio
 9 gennaio
 3 aprile
 26 febbraio
+5 febbraio
 7 settembre
 4 febbraio
 21 novembre
@@ -312,17 +319,22 @@ Ucraina
 11 luglio
 6 marzo
 27 luglio
+26 luglio
 13 luglio
 14 novembre
+1° luglio
 22 agosto
+10 luglio
 17 marzo
 2 marzo
 16 novembre
 
 2004
+2015
 2006
 2013
 2009
+2015
 2011
 2004
 2006
@@ -334,21 +346,28 @@ Ucraina
 2005
 2013
 2006
+2012
 2005
 2005
+2014
 2007
+2013
 2008
 2004
 2005
 
 1° marzo
 2005
+1° giugno
+2015
 1° maggio
 2006
 1° agosto
 2013
 1° giugno
 2009
+1° giugno
+2015
 1° gennaio 2012
 1° febbraio 2005
 1° marzo
@@ -365,10 +384,13 @@ Ucraina
 1° luglio
 2013
 1° novembre 2006
+1° novembre 2012
 1° novembre 2005
 1° marzo
 2006
+1° novembre 2014
 1° dicembre 2007
+1° novembre 2013
 1° luglio
 2008
 1° febbraio 2005
@@ -376,6 +398,7 @@ Ucraina
 2006
 
 10 ottobre
+30 aprile
 9 dicembre
 29 novembre
 9 gennaio
@@ -384,9 +407,10 @@ Ucraina
 17 gennaio
 25 giugno
 31 marzo
-27 novembre
+16 dicembre
 
 2010
+2014
 2003
 2004
 2008
@@ -395,9 +419,10 @@ Ucraina
 2011
 2004
 2006
-2009
+2014
 
 10 ottobre
+1° agosto
 1° febbraio
 1° marzo
 1° maggio
@@ -406,11 +431,7 @@ Ucraina
 1° maggio
 1° febbraio
 1° luglio
-1° marzo
-
-*
-
-a
+1° aprile
 
 4
 
@@ -418,7 +439,12 @@ a
 
 Entrata in vigore
 
+RU 2006 2393, 2008 4061, 2012 467, 2013 2079 e 2015 5949.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
 2010
+2014
 2005
 2005
 2008
@@ -427,24 +453,42 @@ Entrata in vigore
 2011
 2005
 2006
-2010
-
-Riserve e dichiarazioni
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Con lettere del 16 feb. 2009 e del 23 feb. 2012 la Svizzera ha comunicato al depositario di
-voler mantenere la sua riserva secondo l’ar. 38 della Conv. nella sua integralità per un
-nuovo periodo dal 1° lug. 2009 al 1° lug. 2012, rispettivamente dal 1° lug. 2012 al
-1° lug. 2015.
-
-RU 2006 2393, 2008 4061, 2012 467 e 2013 2079.Una versione aggiornata del campo
-d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
-
-Conv. penale sulla corruzione. Prot. aggiuntivo
+2015
 
 0.311.551
+
+Convenzione penale sulla corruzione. Prot. aggiuntivo
+
+Stati partecipanti
+
+Ratifica
+
+Ucraina*
+Ungheria
+
+27 novembre
+27 febbraio
+
+Entrata in vigore
+
+2009
+2015
+
+1° marzo
+1° giugno
+
+2010
+2015
+
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Con lettera del 25 marzo 2015 la Svizzera ha comunicato al depositario di voler mantenere
+la sua dichiarazione secondo l’articolo 36 e le sue riserve secondo l’articolo 37 della
+Convenzione in applicazione dell’articolo 38 nella loro integralità per un nuovo periodo
+di tre anni, dal 1° luglio 2015 al 1° luglio 2018.
 
 Dichiarazione
 Svizzera5

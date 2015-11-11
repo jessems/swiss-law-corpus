@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocole additionnel du 15 mai 2003 à la Convention pénale sur la corruption"
 lang: "fr"
-version: "2013-06-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20130604/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20130604-fr-pdf-a.pdf"
+version: "2015-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20151112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20151112-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvé par l’Assemblée fédérale le 7 octobre 20051
 Instrument de ratification déposé par la Suisse le 31 mars 2006
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 4
+(Etat le 12
 
-juin 2013)
+novembre 2015)
 
 Les Etats membres du Conseil de l’Europe
 et
@@ -56,6 +56,7 @@ dans le cadre d’un procès pénal sur la culpabilité d’un accusé.
 4. Dans le cas de poursuites impliquant un arbitre ou un juré étranger, l’Etat qui
 poursuit ne peut appliquer la définition d’arbitre ou de juré que dans la mesure où
 cette définition est compatible avec son droit national.
+
 RO 2006 2393; FF 2004 6549
 1
 Art. 1 al. 2 de l’AF du 7 oct. 2005 (RO 2006 2371)
@@ -232,8 +233,7 @@ Art. 14
 
 Notification
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
-Conseil de l’Europe et à tout Etat, ou à la Communauté européenne, ayant adhéré au
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe et à tout Etat, ou à la Communauté européenne, ayant adhéré au
 présent Protocole:
 a.
 
@@ -259,7 +259,6 @@ tout autre acte, notification ou communication ayant trait au présent Protocole
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
 Protocole.
-
 Fait à Strasbourg, le 15 mai 2003, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie
@@ -272,14 +271,16 @@ certifiée conforme à chacune des Parties signataires et adhérentes.
 
 Répression de certains délits
 
-Champ d’application le 4 juin 20133
+Champ d’application le 12 novembre 20153
 Etats parties
 
 Ratification
 
 Albanie
+Andorre
 Arménie
 Azerbaïdjan*
+Bélarus
 Belgique
 Bosnie et Herzégovine
 Bulgarie
@@ -290,17 +291,22 @@ Espagne*
 Finlande
 France
 Grèce*
+Hongrie
 Irlande
 Islande
 Lettonie
+Lituanie
 Luxembourg
 Macédoine
+Malte
 Moldova
+Monaco
 Monténégro
 Norvège
 Pays-Bas*
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
+Pologne
 Roumanie
 Royaume-Uni
 Serbie
@@ -308,11 +314,14 @@ Slovaquie
 Slovénie
 Suède*
 Suisse* a
-Ukraine
+Turquie
+Ukraine*
 
 15 novembre
+20 février
 9 janvier
 3 avril
+5 février
 26 février
 7 septembre
 4 février
@@ -323,19 +332,25 @@ Ukraine
 24 juin
 25 avril
 10 juillet
+27 février
 11 juillet
 6 mars
 27 juillet
+26 juillet
 13 juillet
 14 novembre
+1er juillet
 22 août
+10 juillet
 17 mars
 2 mars
 16 novembre
 
 2004
+2015
 2006
 2013
+2015
 2009
 2011
 2004
@@ -346,19 +361,25 @@ Ukraine
 2011
 2008
 2007
+2015
 2005
 2013
 2006
+2012
 2005
 2005
+2014
 2007
+2013
 2008
 2004
 2005
 
 1er mars
+1er juin
 1er mai
 1er août
+1er juin
 1er juin
 1er janvier
 1er février
@@ -369,19 +390,25 @@ Ukraine
 1er octobre
 1er août
 1er novembre
+1er juin
 1er novembre
 1er juillet
 1er novembre
 1er novembre
+1er novembre
 1er mars
+1er novembre
 1er décembre
+1er novembre
 1er juillet
 1er février
 1er mars
 
 2005
+2015
 2006
 2013
+2015
 2009
 2012
 2005
@@ -392,17 +419,22 @@ Ukraine
 2011
 2008
 2007
+2015
 2005
 2013
 2006
+2012
 2005
 2006
+2014
 2007
+2013
 2008
 2005
 2006
 
 10 octobre
+30 avril
 29 novembre
 9 décembre
 9 janvier
@@ -410,9 +442,11 @@ Ukraine
 11 octobre
 25 juin
 31 mars
+16 décembre
 27 novembre
 
 2010
+2014
 2004
 2003
 2008
@@ -420,9 +454,11 @@ Ukraine
 2004
 2004
 2006
+2014
 2009
 
 10 octobre
+1er août
 1er mars
 1er février
 1er mai
@@ -430,9 +466,11 @@ Ukraine
 1er février
 1er février
 1er juillet
+1er avril
 1er mars
 
 2010
+2014
 2005
 2005
 2008
@@ -440,11 +478,8 @@ Ukraine
 2005
 2005
 2006
+2015
 2010
-
-*
-
-a
 
 3
 
@@ -452,21 +487,29 @@ a
 
 Entrée en vigueur
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-Par lettres du 16 février 2009, ainsi que du 23 février 2012 la Suisse a confirmé au dépositaire qu’elle maintient sa réserve selon l’art. 38 de la Convention dans son intégralité
-pour une nouvelle période du 1er juillet 2009 au 1er juillet 2012, et du 1er juillet 2012 au
-1er juillet 2015 respectivement.
+RO 2006 2398, 2008 4061, 2012 467, 2013 2079, 2015 5949.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
-RO 2006 2398, 2008 4061, 2012 467, 2013 2079. Une version du champ d’application
-mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+0.311.551
 
 Conv. pénale sur la corruption. Prot. add.
 
-0.311.551
+Etats parties
+
+Ratification
+
+Entrée en vigueur
+
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultées à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Par lettre du 25 mars 2015, la Suisse a confirmé au dépositaire qu’elle maintient sa
+declaration selon art. 36 et ses réserves selon art. 37, en application de l’art. 38 de la
+Convention dans leur intégralité pour une nouvelle période de 3 ans, soit du 1er juillet 2015
+au 1er juillet 2018..
 
 Déclaration
 Suisse4
