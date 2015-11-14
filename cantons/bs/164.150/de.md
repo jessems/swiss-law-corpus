@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.150"
 title: "Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.150/versions/3287/show_as_json"
+version: "2015-11-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.150/versions/4769/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3208"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt \*
 
-(Einreihungsverordnung)
+(Einreihungsverordnung, EVO)
 
-Vom 31. Oktober 1995 (Stand 1. Februar 2015)
+Vom 31. Oktober 1995 (Stand 15. November 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -29,15 +29,15 @@ beschliesst:
 
 <sup>2</sup> Neben den Vorgesetzten können auch Mitarbeiterinnen und Mitarbeiter unter Bezugnahme auf § 7 Lohngesetz mit schriftlicher Begründung die Neubewertung der Stelle beantragen. \*
 
-<sup>3</sup> Die Inkraftsetzung der Einreihung erfolgt per Anfang des vierten auf die Antragstellung folgenden Monats. \*
+<sup>3</sup> Die Inkraftsetzung der Einreihung erfolgt auf ein Datum, welches innerhalb der nächsten vier auf die Antragstellung folgenden Monate liegt. \*
 
 ###### § 2 Stellenbewertungsverfahren \*
 
 <sup>1</sup> Das Stellenbewertungsverfahren besteht aus der Bewertung und der Einreihung einer Stelle. \*
 
-<sup>2</sup> Muss eine neue Stelle kurzfristig besetzt werden, nimmt der Zentrale Personaldienst auf Antrag der Dezentralen Personalabteilung auf Basis der Stellenbeschreibung und des Organigramms für die Dauer des Verfahrens nach Abs. 1 eine provisorische Einreihung vor. \*
+<sup>2</sup> Muss eine neue Stelle kurzfristig besetzt werden, nimmt HR Basel-Stadt (HR BS)[^1] auf Antrag der Dezentralen Personalabteilung auf Basis der Stellenbeschreibung und des Organigramms für die Dauer des Verfahrens nach Abs. 1 eine provisorische Einreihung vor. \*
 
-<sup>3</sup> Der Zentrale Personaldienst regelt die Einzelheiten in einer Richtlinie. \*
+<sup>3</sup> HR BS[^2] regelt die Einzelheiten in einer Richtlinie. \*
 
 ###### § 3 Antrag
 
@@ -49,17 +49,17 @@ beschliesst:
 
 <sup>4</sup> Dem Antrag sind nach Rücksprache mit mindestens einer Stelleninhaberin oder einem Stelleninhaber eine aktuelle Stellenbeschreibung sowie ein gültiges Organigramm der massgebenden Organisationseinheit beizulegen. \*
 
-<sup>5</sup> Der Zentrale Personaldienst stellt die notwendigen Formulare und Vorlagen zur Verfügung. \*
+<sup>5</sup> HR BS[^3] stellt die notwendigen Formulare und Vorlagen zur Verfügung. \*
 
 ###### § 4 Stellungnahme der dezentralen Personalstelle
 
-<sup>1</sup> In einem Mitbericht nimmt die zuständige Personalabteilung zum Antrag begründet Stellung. \*
+<sup>1</sup> In einem Mitbericht nimmt die zuständige Personalabteilung zum Antrag begründet Stellung und schlägt ein Datum für die Inkraftsetzung vor. \*
 
 ###### § 4a \* Verfahrensablauf
 
-<sup>1</sup> Besteht zwischen der Departementsvorsteherin oder dem Departementsvorsteher und dem Zentralen Personaldienst Konsens betreffend die Einreihung der Stelle, leitet der Zentrale Personaldienst den Antrag direkt an den Regierungsrat weiter.
+<sup>1</sup> Besteht zwischen der Departementsvorsteherin oder dem Departementsvorsteher und HR BS[^4] Konsens betreffend die Einreihung der Stelle, leitet HR BS[^5] den Antrag direkt an den Regierungsrat weiter.
 
-<sup>2</sup> Beim Vorliegen eines Dissenses zwischen der Departementsvorsteherin oder dem Departementsvorsteher und dem Zentralen Personaldienst wird der Antrag der Bewertungsgruppe zur Antragstellung überwiesen.
+<sup>2</sup> Beim Vorliegen eines Dissenses zwischen der Departementsvorsteherin oder dem Departementsvorsteher und HR BS[^6] wird der Antrag der Bewertungsgruppe zur Antragstellung überwiesen.
 
 ###### § 5 Bewertungsgruppen
 
@@ -140,7 +140,7 @@ beschliesst:
 
 ###### § 11 Stellen mit Ausbildungsvoraussetzungen \*
 
-<sup>1</sup> Für Inhaberinnen und Inhaber von Stellen, deren massgebende Modellumschreibungen bestimmte Ausbildungsvoraussetzungen anführen, wird ein Profilvergleich nach einer Richtlinie des Zentralen Personaldienstes erstellt. \*
+<sup>1</sup> Für Inhaberinnen und Inhaber von Stellen, deren massgebende Modellumschreibungen bestimmte Ausbildungsvoraussetzungen anführen, wird ein Profilvergleich nach einer Richtlinie von HR BS[^7] erstellt. \*
 
 ###### § 12 \* Anrechnung von berufsförderlicher Erfahrung bei der Einstufung
 
@@ -152,7 +152,7 @@ beschliesst:
 
 ###### § 13
 
-<sup>1</sup> Fehlt einer Stellenbewerberin oder einem Stellenbewerber für die in der kantonalen Verwaltung auszuübende Tätigkeit die vorausgesetzte Ausbildung, so kann diese gemäss den Vorgaben des Zentralen Personaldienstes mit Berufserfahrung, berufsförderlicher Tätigkeit und Familienarbeit kompensiert werden. \*
+<sup>1</sup> Fehlt einer Stellenbewerberin oder einem Stellenbewerber für die in der kantonalen Verwaltung auszuübende Tätigkeit die vorausgesetzte Ausbildung, so kann diese gemäss den Vorgaben von HR BS[^8] mit Berufserfahrung, berufsförderlicher Tätigkeit und Familienarbeit kompensiert werden. \*
 
 <sup>2</sup> Überschiessende Ausbildung, die in einem näheren Zusammenhang mit der in der kantonalen Verwaltung auszuübenden Tätigkeit steht, kann für die Einstufung als Erfahrung angerechnet werden.
 
@@ -192,11 +192,11 @@ beschliesst:
 
 ###### § 17 Schlussbestimmungen
 
-<sup>1</sup> Das Personalamt[^1] erlässt Weisungen für die Anpassung der Einstufungspraxis bei Neueinstellungen. Die Anpassung ist auf den 31. Dezember 1999 abzuschliessen.
+<sup>1</sup> Das Personalamt[^9] erlässt Weisungen für die Anpassung der Einstufungspraxis bei Neueinstellungen. Die Anpassung ist auf den 31. Dezember 1999 abzuschliessen.
 
 ###### § 18
 
-<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den 1. Juli 1995 wirksam.[^2]
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den 1. Juli 1995 wirksam.[^10]
 
 KB 25.11.1995
 
@@ -209,11 +209,9 @@ KB 25.11.1995
 | 08.08.2000 | 01.09.2000 | § 12 Abs. 3 | geändert | - |
 | 12.12.2000 | 01.01.2001 | § 14 | totalrevidiert | - |
 | 07.08.2012 | 12.08.2012 | § 10 Abs. 2 | eingefügt | - |
-| 27.01.2015 | 01.02.2015 | Erlasstitel | geändert | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 1 | Titel geändert | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 1 Abs. 1 | geändert | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 1 Abs. 2 | geändert | KB 31.01.2015 |
-| 27.01.2015 | 01.02.2015 | § 1 Abs. 3 | eingefügt | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 2 | Titel geändert | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 2 Abs. 1 | geändert | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 2 Abs. 2 | eingefügt | KB 31.01.2015 |
@@ -223,7 +221,6 @@ KB 25.11.1995
 | 27.01.2015 | 01.02.2015 | § 3 Abs. 3 | geändert | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 3 Abs. 4 | geändert | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 3 Abs. 5 | geändert | KB 31.01.2015 |
-| 27.01.2015 | 01.02.2015 | § 4 Abs. 1 | geändert | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 4a | eingefügt | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 5 Abs. 1 | geändert | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 5 Abs. 2 | geändert | KB 31.01.2015 |
@@ -259,17 +256,20 @@ KB 25.11.1995
 | 27.01.2015 | 01.02.2015 | § 16 Abs. 1<sup>bis</sup> | eingefügt | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 16a | eingefügt | KB 31.01.2015 |
 | 27.01.2015 | 01.02.2015 | § 16b | eingefügt | KB 31.01.2015 |
+| 10.11.2015 | 15.11.2015 | Erlasstitel | geändert | KB 14.11.2015 |
+| 10.11.2015 | 15.11.2015 | § 1 Abs. 3 | geändert | KB 14.11.2015 |
+| 10.11.2015 | 15.11.2015 | § 4 Abs. 1 | geändert | KB 14.11.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.10.1995 | 01.07.1995 | Erstfassung | KB 25.11.1995 |
-| Erlasstitel | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| Erlasstitel | 10.11.2015 | 15.11.2015 | geändert | KB 14.11.2015 |
 | § 1 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
 | § 1 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
 | § 1 Abs. 2 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
-| § 1 Abs. 3 | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
+| § 1 Abs. 3 | 10.11.2015 | 15.11.2015 | geändert | KB 14.11.2015 |
 | § 2 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
 | § 2 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
 | § 2 Abs. 2 | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
@@ -279,7 +279,7 @@ KB 25.11.1995
 | § 3 Abs. 3 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
 | § 3 Abs. 4 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
 | § 3 Abs. 5 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
-| § 4 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 4 Abs. 1 | 10.11.2015 | 15.11.2015 | geändert | KB 14.11.2015 |
 | § 4a | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
 | § 5 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
 | § 5 Abs. 2 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
@@ -320,5 +320,13 @@ KB 25.11.1995
 | § 16a | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
 | § 16b | 27.01.2015 | 01.02.2015 | eingefügt | KB 31.01.2015 |
 
-[^1]: § 17: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst».
-[^2]: Publiziert am 25. 11. 1995.
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^4]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^8]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^9]: § 17: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
+[^10]: Publiziert am 25. 11. 1995.
