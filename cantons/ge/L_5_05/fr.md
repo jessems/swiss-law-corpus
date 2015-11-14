@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2015-07-25"
-source: "https://www.lexfind.ch/tolv/171260/fr"
+version: "2015-11-15"
+source: "https://www.lexfind.ch/tolv/171261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -45,11 +45,12 @@ installations solaires situées en zone à bâtir sur des toits plats et toutes 
 pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département. Demeurent réservées les
 dispositions relatives à la protection du patrimoine applicables à un immeuble ou un site.(61)
 
-4 En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 4 n’est pas soumise à
-autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.(61)
-5 Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
-a) les cabanes amovibles de dimension modeste, soit de l'ordre de 5 m2 au sol et 2 m de hauteur;
+4 En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 5(63) n’est pas
 
+soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.(61)
+5 Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
+
+a) les cabanes amovibles de dimension modeste, soit de l'ordre de 5 m2 au sol et 2 m de hauteur;
 b) les pergolas non couvertes;
 c) les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les installations individuelles et 130 cm pour
 les installations collectives;
@@ -2078,3 +2079,9 @@ n.t. : 3A/2, 4/1
 08.05.2015
 
 25.07.2015
+
+63. n.t. : rectification selon 7C/1, B 2 05 (1/4)
+
+15.11.2015
+
+15.11.2015
