@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2014-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20141112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20141112-fr-pdf-a.pdf"
+version: "2015-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20151115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20151115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 12 novembre 2014)
+du 29 novembre 2002 (Etat le 15 novembre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -153,11 +153,11 @@ vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
-946.231.11
-
-Diamants bruts
+O sur les diamants
 
 Art. 87
+
+946.231.11
 
 Bureaux de douane compétents
 
@@ -203,14 +203,17 @@ Art. 12
 
 Modification du droit en vigueur
 
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
 …9
 Art. 13
 
 Disposition transitoire
 
 Un certificat suisse est également confirmé par les autorités douanières si les diamants bruts se trouvaient en Suisse avant le 1er janvier 2003.
+Art. 14
 
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2003.
 7
 8
 9
@@ -224,19 +227,9 @@ Les mod. peuvent être consultées au RO 2002 4357.
 3
 
 946.231.11
-Art. 14
 
 Commerce extérieur
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2003.
-
-4
-
-Diamants bruts
-
-946.231.11
 Annexe10
 (art. 2, let. b)
 
@@ -267,8 +260,8 @@ Israël
 Japon
 Kazakhstan
 Laos
-
 Lesotho
+
 Liban
 Libéria
 Malaisie
@@ -279,6 +272,7 @@ Namibie
 Norvège
 Nouvelle-Zélande
 Panama
+République centrafricaine
 République démocratique du Congo
 Russie
 Sierra Leone
@@ -299,22 +293,16 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
 10
 
+4
+
 Nouvelle teneur selon le ch. I de l’O du DEFR du 20 mai 2003 (RO 2003 1200). Mise à
 jour selon le ch. I des O du DEFR du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
-(RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075),
-du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juil. 2004
-(RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699),
-du 28 nov. 2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509), du 24 mai 2007
-(RO 2007 2423), du 28 août 2007 (RO 2007 4155), du 11 déc. 2007 (RO 2007 6877),
-du 27 janv. 2009 (RO 2009 489), du 30 janv. 2012 (RO 2012 613), du 26 oct. 2012
+(RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075), du
+4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juil. 2004
+(RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699), du
+28 nov. 2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509), du 24 mai 2007
+(RO 2007 2423), du 28 août 2007 (RO 2007 4155), du 11 déc. 2007 (RO 2007 6877), du
+27 janv. 2009 (RO 2009 489), du 30 janv. 2012 (RO 2012 613), du 26 oct. 2012
 (RO 2012 5835), du 25 mars 2013 (RO 2013 951), du 1er juin 2013 (RO 2013 2153), du
-23 sept. 2013 (RO 2013 3271) et du 11 nov. 2014, en vigueur depuis le 12 nov. 2014
-(RO 2014 3707).
-
-5
-
-946.231.11
-
-6
-
-Commerce extérieur
+23 sept. 2013 (RO 2013 3271), du 11 nov. 2014 (RO 2014 3707) et du 15 oct. 2015, en
+vigueur depuis le 15 nov. 2015 (RO 2015 4063).
