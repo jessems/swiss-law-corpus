@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20151001-it-pdf-a.pdf"
+version: "2015-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20151116/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20151116-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere
 e la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° ottobre 2015)
+del 19 maggio 2010 (Stato 16 novembre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -205,25 +205,22 @@ sulle ferrovie, 6a revisione
 – ordinanza del 5 dicembre 199421 sulle installazioni elettriche delle
 ferrovie
 – disposizioni d’esecuzione degli atti normativi menzionati nel presente numero,
-3. i seguenti apparecchi, nella misura in cui non soddisfano le esigenze di
-cui all’allegato 4 dell’ordinanza del 16 dicembre 198522 contro l’inquinamento atmosferico (OIAt):
-– bruciatori ad aria soffiata alimentati con olio da riscaldamento
-extra leggero o gas con una potenza termica pari o inferiore a
-350 kW
-– caldaie per bruciatori ad aria soffiata alimentati con olio da riscaldamento extra leggero o gas con una potenza termica pari o inferiore a 350 kW
-– caldaie con bruciatore atmosferico alimentato con olio e gas con
-una potenza termica pari o inferiore a 350 kW,
-– caldaie a legna e a carbone con una potenza termica pari o inferiore a 350 kW,
-4. i lavori soggetti alla legge del 20 giugno 193323 sul controllo dei metalli
-preziosi che non soddisfano le prescrizioni in materia di titoli e di designazione, caratterizzazione e composizione materiale di cui agli articoli 1–3 e 5–21 della suddetta legge,
-5.24 i seguenti apparecchi che non rispettano le prescrizioni tecniche di cui
-agli articoli 7, 10 e 11 e alle appendici 2.1, 2.2, 2.5–2.7, 2.9 e 3.9
-dell’ordinanza del 7 dicembre 199825 sull’energia:
-– scaldacqua, serbatoi di accumulo dell’acqua calda e accumulatori
-di calore
-– frigoriferi e congelatori elettrici con raccordo alla rete e relative
-combinazioni
-– asciugabiancheria domestiche elettriche con raccordo alla rete
+3.22 i seguenti apparecchi con una potenza termica pari o inferiore a 350 kW
+nella misura in cui non soddisfano le esigenze di cui all’allegato 4
+dell’ordinanza del 16 dicembre 198523 contro l’inquinamento atmosferico (OIAt), non rientrano nel campo d’applicazione di una norma tecnica armonizzata designata di cui all’articolo 12 della legge federale del
+21 marzo 201424 concernente i prodotti da costruzione (LProdC) e per
+gli stessi non è stata rilasciata alcuna valutazione tecnica europea di cui
+all’articolo 13 LProdC:
+– bruciatori ad aria soffiata alimentati con olio da riscaldamento extra leggero o gas
+– caldaie per bruciatori ad aria soffiata alimentati con olio da riscaldamento extra leggero o gas
+– caldaie e generatori di calore a circolazione con bruciatore atmosferico a olio o gas
+– scaldacqua ad azione istantanea a gas con una potenza termica superiore a 35 kW o scaldacqua a gas ad accumulazione con una capienza superiore a 30 litri
+– impianti a combustione alimentati con legna e carbone; per questi
+impianti non si applicano le ultime due condizioni menzionate nella frase introduttiva se gli Stati membri dello Spazio economico
+europeo possono emanare a livello nazionale prescrizioni relative
+alle emissioni e al rendimento in deroga al regolamento (UE) n.
+2015/118525,
+
 17
 18
 19
@@ -242,44 +239,47 @@ RS 742.141.11
 RS 734.0
 [RU 1995 1024, 1997 1008 all. n. 5 1016 all. 5, 1998 54 all. n. 6, 2000 741 art. 10 n. 1
 762 n. II 5, 2009 6243 all. 3 n. 6. RU 2011 6233 all. 2 n. I]
+Nuovo testo giusta il n. III dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015
+(RU 2015 4171).
 RS 814.318.142.1
-RS 941.31
-Nuovo testo giusta il n. III dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
-(RU 2014 2193).
-RS 730.01
+RS 933.0
+Regolamento (UE) n. 2015/1185 della Commissione, del 24 aprile 2015, recante modalità
+di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in
+merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscal-
 
 O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
 946.513.8
 
-–
-–
-–
-–
+4.
 
-lavasciugatrici domestiche combinate con raccordo alla rete
-forni elettrici con raccordo alla rete
-set top box complessi con raccordo alla rete
-macchine da caffè elettriche per uso domestico con raccordo alla
+i lavori soggetti alla legge del 20 giugno 193326 sul controllo dei metalli
+preziosi che non soddisfano le prescrizioni in materia di titoli e di designazione, caratterizzazione e composizione materiale di cui agli articoli 1–3 e 5–21 della suddetta legge,
+5.27 i seguenti apparecchi che non rispettano le prescrizioni tecniche di cui
+agli articoli 7, 10 e 11 e alle appendici 2.1, 2.2, 2.5–2.7, 2.9 e 3.9
+dell’ordinanza del 7 dicembre 199828 sull’energia:
+– scaldacqua, serbatoi di accumulo dell’acqua calda e accumulatori
+di calore
+– frigoriferi e congelatori elettrici con raccordo alla rete e relative
+combinazioni
+– asciugabiancheria domestiche elettriche con raccordo alla rete
+– lavasciugatrici domestiche combinate con raccordo alla rete
+– forni elettrici con raccordo alla rete
+– set top box complessi con raccordo alla rete
+– macchine da caffè elettriche per uso domestico con raccordo alla
 rete,
-6.26 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201027
+6.29 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201030
 sulla dichiarazione concernente il legno e i prodotti del legno, che non
 soddisfano le prescrizioni in materia di dichiarazione di cui agli articoli 2–4 di detta ordinanza,
-7.28 macchine di cantiere secondo l’articolo 19a OIAt29 se non soddisfano i
+7.31 macchine di cantiere secondo l’articolo 19a OIAt32 se non soddisfano i
 requisiti di cui all’allegato 4 numero 3 OIAt,
-8.30 pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre
-201231 sulla dichiarazione delle pellicce, non conformi alle prescrizioni
+8.33 pellicce e prodotti di pellicceria soggetti all’ordinanza del 7 dicembre
+201234 sulla dichiarazione delle pellicce, non conformi alle prescrizioni
 di cui agli articoli 3–7 dell’ordinanza suddetta, relative alla dichiarazione,
-9.32 i contatori d’elettricità diversi dai contatori di energia attiva per i quali
+9.35 i contatori d’elettricità diversi dai contatori di energia attiva per i quali
 il Dipartimento federale di giustizia e polizia ha emanato disposizioni in
-virtù dell’articolo 33 dell’ordinanza del 15 febbraio 200633 sugli strumenti di misurazione, segnatamente i contatori d’elettricità per la misurazione dell’energia reattiva, la misurazione della potenza e la creazione
-del profilo di carico.
-Art. 3
-
-Controllo delle deroghe di cui all’articolo 2
-
-Le deroghe di cui all’articolo 2 sono controllate:
+virtù dell’articolo 33 dell’ordinanza del 15 febbraio 200636 sugli strumenti di misurazione, segnatamente i contatori d’elettricità per la misu-
 
 26
 27
@@ -290,18 +290,15 @@ Le deroghe di cui all’articolo 2 sono controllate:
 32
 33
 34
+35
+36
 
-a.
-
-dal Dipartimento competente per la corrispondente prescrizione tecnica
-svizzera se l’Unione europea (UE) emana nuove prescrizioni armonizzate
-nei settori menzionati all’articolo 2 o modifica quelle esistenti;
-
-b.
-
-dal Consiglio federale su richiesta del Dipartimento federale dell’economia,
-della formazione e della ricerca (DEFR)34, ogni cinque anni.
-
+damento d’ambiente locale a combustibile solido, versione secondo GU L 193 del
+21.07.2015, pag. 1.
+RS 941.31
+Nuovo testo giusta il n. III dell’O del 25 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2193).
+RS 730.01
 Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e
 i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
 RS 944.021
@@ -313,15 +310,32 @@ dal 1° mar. 2013 (RU 2013 579).
 RS 944.022
 Introdotto dal n. I dell’O del 26 ago. 2015, in vigore dal 1° ott. 2015 (RU 2015 3121).
 RS 941.210
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 5
 
 946.513.8
 
 Commercio con l’estero
+
+razione dell’energia reattiva, la misurazione della potenza e la creazione
+del profilo di carico,
+10.37pellet e mattonelle in legno allo stato naturale, nella misura in cui non
+soddisfano le esigenze di cui all’allegato 5 cifra 32 OIAt.
+Art. 3
+
+Controllo delle deroghe di cui all’articolo 2
+
+Le deroghe di cui all’articolo 2 sono controllate:
+a.
+
+dal Dipartimento competente per la corrispondente prescrizione tecnica
+svizzera se l’Unione europea (UE) emana nuove prescrizioni armonizzate
+nei settori menzionati all’articolo 2 o modifica quelle esistenti;
+
+b.
+
+dal Consiglio federale su richiesta del Dipartimento federale dell’economia,
+della formazione e della ricerca (DEFR)38, ogni cinque anni.
 
 Sezione 3: Derrate alimentari
 Art. 4
@@ -353,6 +367,11 @@ il mercato interno.
 
 2 La domanda include:
 
+37
+38
+
+6
+
 a.
 
 il nome e l’indirizzo del richiedente e un recapito in Svizzera;
@@ -375,9 +394,18 @@ e.
 
 la prova che la derrata alimentare è conforme alle prescrizioni tecniche
 dell’UE oppure, nel caso in cui il diritto dell’UE non sia armonizzato o lo sia
+Introdotto dal n. III dell’O del 14 ott. 2015, in vigore dal 16 nov. 2015 (RU 2015 4171).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
+946.513.8
+
 solo in modo incompleto, la prova che la derrata alimentare è conforme alle
 prescrizioni tecniche di uno Stato membro dell’UE o dello SEE;
-
 f.
 
 documenti o considerazioni in cui si rende verosimile che la derrata alimentare è legalmente immessa in commercio nel Paese alle cui prescrizioni si fa
@@ -390,21 +418,8 @@ dente secondo cui la derrata alimentare è conforme alle prescrizioni tecniche d
 4 La domanda è redatta in una lingua ufficiale della Confederazione. I dati e la
 
 documentazione possono essere redatti in inglese ed essere presentati su supporto
-elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)35 può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
-35
-
-6
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
-dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-
-O sull’immissione in commercio di prodotti conformi
-a prescrizioni tecniche estere
-
+elettronico invece che su supporto cartaceo. L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)39 può esigere che le prescrizioni tecniche determinanti siano tradotte in una lingua ufficiale della Confederazione o in inglese.
 Art. 5
-
-946.513.8
 
 Verifica della completezza
 
@@ -434,13 +449,26 @@ la salute delle persone.
 
 a.
 
-le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del
-28 agosto 199236 sulla protezione dei marchi;
+39
 
+40
+
+le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del
+28 agosto 199240 sulla protezione dei marchi;
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+RS 232.11
+
+7
+
+946.513.8
 b.
 
+Commercio con l’estero
+
 le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati
-secondo l’ordinanza DOP/IGP del 28 maggio 199737.
+secondo l’ordinanza DOP/IGP del 28 maggio 199741.
 
 Art. 7
 
@@ -458,22 +486,8 @@ portata generale e al suo passaggio in giudicato.
 SECO viene informata in merito.
 5 Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del
 
-20 dicembre 196838 sulla procedura amministrativa.
-
-36
-37
-38
-
-RS 232.11
-RS 910.12
-RS 172.021
-
-7
-
-946.513.8
+20 dicembre 196842 sulla procedura amministrativa.
 Art. 8
-
-Commercio con l’estero
 
 Contenuto delle decisioni di portata generale
 
@@ -511,15 +525,31 @@ La decisione di portata generale è valida per le derrate alimentari dello stess
 genere:
 a.
 
+41
+42
+
+8
+
 provenienti da uno Stato membro dell’UE o dello SEE, se tali derrate:
 1. sono conformi alla descrizione che permette di identificare la derrata
 alimentare figurante nella decisione di portata generale,
-2. sono conformi alle prescrizioni tecniche su cui si basa la decisione di
-portata generale, e
-3. sono legalmente immesse in commercio nello Stato membro dell’UE o
-dello SEE alle cui prescrizioni si fa riferimento;
 
+RS 910.12
+RS 172.021
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
+2.
+3.
 b.
+
+946.513.8
+
+sono conformi alle prescrizioni tecniche su cui si basa la decisione di
+portata generale, e
+sono legalmente immesse in commercio nello Stato membro dell’UE o
+dello SEE alle cui prescrizioni si fa riferimento;
 
 provenienti dalla Svizzera, se tali derrate:
 1. sono conformi alla descrizione che permette di identificare la derrata
@@ -541,15 +571,7 @@ tale derrata deve essere conforme alle nuove prescrizioni.
 nente derrate alimentari sono modificate in modo tale da minacciare un interesse
 pubblico di cui all’articolo 4 capoverso 4 lettere a–e LOTC, l’USAV revoca tale
 decisione.
-
-8
-
-O sull’immissione in commercio di prodotti conformi
-a prescrizioni tecniche estere
-
-Art. 10a39
-
-946.513.8
+Art. 10a43
 
 Esclusione dell’autorizzazione per determinati prodotti agricoli
 
@@ -557,18 +579,18 @@ Ai produttori in Svizzera non è rilasciata un’autorizzazione secondo l’arti
 LOTC per i seguenti prodotti agricoli:
 a.
 
-prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201140 sulle designazioni
+prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201144 sulle designazioni
 «montagna» e «alpe»;
 
 b.
 
-vini sottostanti all’ordinanza del DFI del 23 novembre 200541 sulle bevande
+vini sottostanti all’ordinanza del DFI del 23 novembre 200545 sulle bevande
 alcoliche;
 
 c.
 
 prodotti e derrate alimentari, recanti una designazione conformemente
-all’ordinanza del 22 settembre 199742 sull’agricoltura biologica.
+all’ordinanza del 22 settembre 199746 sull’agricoltura biologica.
 
 Art. 11
 
@@ -576,6 +598,22 @@ Emolumenti
 
 L’USAV percepisce un emolumento forfetario di 500 franchi per il trattamento di
 una domanda di autorizzazione.
+
+43
+44
+45
+46
+
+Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
+RS 910.19
+RS 817.022.110
+RS 910.18
+
+9
+
+946.513.8
+
+Commercio con l’estero
 
 Sezione 4: Sorveglianza del mercato
 Art. 12
@@ -604,22 +642,6 @@ colo 16a capoverso 1 LOTC sono adottate sotto forma di una decisione di portata
 generale secondo gli articoli 19 capoverso 7 e 20 capoverso 5 LOTC. Se riguarda
 unicamente alcuni esemplari o una serie di un prodotto, una misura può essere
 adottata sotto forma di decisione individuale.
-39
-40
-41
-42
-
-Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
-RS 910.19
-RS 817.022.110
-RS 910.18
-
-9
-
-946.513.8
-
-Commercio con l’estero
-
 2 Se un prodotto è immesso in commercio in virtù di un accordo internazionale, la
 
 sorveglianza del mercato avviene conformemente a tale accordo e, a titolo sussidiario, conformemente alle disposizioni di diritto interno determinanti per il relativo
@@ -645,6 +667,14 @@ dall’organo cantonale di esecuzione.
 interesse pubblico ai sensi dell’articolo 4 capoverso 4 lettere a–e LOTC, gli organi
 cantonali di esecuzione dispongono misure cautelari. Queste ultime sono comunicate
 senza indugio all’autorità competente della Confederazione.
+
+10
+
+O sull’immissione in commercio di prodotti conformi
+a prescrizioni tecniche estere
+
+946.513.8
+
 4 Le misure cautelari di un organo cantonale di esecuzione rimangono in vigore fino
 alla decisione dell’autorità competente della Confederazione, ma al massimo per due
 mesi.
@@ -676,13 +706,6 @@ della decisione di portata generale nel Foglio federale
 
 nale di esecuzione competente, la SECO e la Commissione della concorrenza in
 merito alla pubblicazione di una decisione generale e al suo passaggio in giudicato.
-
-10
-
-O sull’immissione in commercio di prodotti conformi
-a prescrizioni tecniche estere
-
-946.513.8
 
 Sezione 5: Disposizioni finali
 Art. 16
@@ -720,7 +743,12 @@ Art. 17
 Aggiornamento dell’articolo 2
 
 Il DEFR modifica l’articolo 2 della presente ordinanza in funzione di ulteriori elaborazioni delle ordinanze dipartimentali a cui si fa riferimento.
+11
+
+946.513.8
 Art. 18
+
+Commercio con l’estero
 
 Modifica del diritto vigente
 
@@ -732,35 +760,18 @@ Disposizioni transitorie
 1 Le indicazioni sulla salute per le derrate alimentari immesse in commercio con-
 
 formemente all’articolo 16a capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
-1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.43
-1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.44
-1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.45
+1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.47
+1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.48
+1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.49
 1quinquies La
 
 durata di validità del capoverso 1 è prorogata fino al 31 dicembre
 
-2015.46
-
-43
-44
-45
-46
-
-Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
-Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
-Introdotto dal n. II dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6809).
-Introdotto dal n. III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
-
-11
-
-946.513.8
-
-Commercio con l’estero
-
+2015.50
 2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
 
 elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
-375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199847 sull’energia.
+375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199851 sull’energia.
 Art. 20
 
 Entrata in vigore
@@ -769,9 +780,17 @@ Entrata in vigore
 2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
 
 47
+48
+49
+50
+51
 
 12
 
+Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
+Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
+Introdotto dal n. II dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6809).
+Introdotto dal n. III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3669).
 RS 730.01
 
 O sull’immissione in commercio di prodotti conformi
@@ -784,9 +803,9 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…48
+…52
 
-48
+52
 
 Le mod. possono essere consultate alla RU 2010 2631.
 
