@@ -4,8 +4,8 @@ sr: "814.318.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 lang: "en"
-version: "2014-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20140204/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20140204-en-pdf-a.pdf"
+version: "2015-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20151116/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20151116-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,6 +18,7 @@ on Air Pollution Control (OAPC)
 of 16 December 1985 (Status as of 15 July 2010)
 
 Please note: this translation does not yet include the amendments of 16.11.2015
+Please note: this translation does not yet include the amendments of 01.01.2016
 
 The Swiss Federal Council,
 on the basis of Articles 12, 13, 16 and 39 of the Federal Act of 7 October 19831 on
