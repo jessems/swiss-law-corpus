@@ -5,19 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20151001-de-pdf-a.pdf"
+version: "2015-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20151116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20151116-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.513.8
 Verordnung
-über das Inverkehrbringen von nach ausländischen
-technischen Vorschriften hergestellten Produkten und
-über deren Überwachung auf dem Markt
+über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren
+Überwachung auf dem Markt
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. Oktober 2015)
+vom 19. Mai 2010 (Stand am 16. November 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -83,10 +82,8 @@ in der Luft stabile Stoffe sowie Zubereitungen und Produkte mit solchen Stoffen,
 2.9, 2.10, 2.11 und 2.12 ChemRRV nicht erfüllen,
 Holz und Holzwerkstoffe, welche die Anforderungen nach Anhang 2.4
 Ziffer 1 und Anhang 2.17 ChemRRV nicht erfüllen,
-Wasch- und Reinigungsmittel, die Phosphat oder schwer abbaubare
-Bestandteile (Komplexbildner) nach Anhang 2.1 Ziffer 2 Absatz 1
-Buchstaben a–d sowie Anhang 2.2 Ziffer 2 Absatz 1 Buchstaben a und
-b ChemRRV enthalten;
+Wasch- und Reinigungsmittel, die Phosphat oder schwer abbaubare Bestandteile (Komplexbildner) nach Anhang 2.1 Ziffer 2 Absatz 1 Buchstaben a–d sowie Anhang 2.2 Ziffer 2 Absatz 1 Buchstaben a und b
+ChemRRV enthalten;
 
 2.
 3.3
@@ -109,9 +106,8 @@ b.
 
 die folgenden Lebensmittel:
 1. alkoholische Süssgetränke, welche keinen Hinweis auf den Alkoholgehalt nach Artikel 3 Absatz 2 der Verordnung des EDI vom 23. November 20055 über alkoholische Getränke aufweisen,
-2. gebrannte Wasser zu Trinkzwecken, die auf der Etikette nicht den
-Namen des schweizerischen Produktionsbetriebs oder des Importeurs
-nach Artikel 46 der Alkoholverordnung vom 12. Mai 19996 enthalten,
+2. gebrannte Wasser zu Trinkzwecken, die auf der Etikette nicht den Namen des schweizerischen Produktionsbetriebs oder des Importeurs nach
+Artikel 46 der Alkoholverordnung vom 12. Mai 19996 enthalten,
 3. Tabakfabrikate und Ersatzprodukte, deren Detailverkaufspackung nicht
 mit dem Kleinhandelspreis in Schweizerfranken und der Firmenbezeichnung oder Reversnummer des inländischen Herstellers oder des
 Importeurs nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes vom 21. März 19697 in Verbindung mit Artikel 31 der
@@ -148,8 +144,7 @@ tragen, der den Anforderungen nach Artikel 7 Absätze 8 und 9 der Verordnung des
 9. Lebensmittel, die mit Verfahren hergestellt wurden, die nach Artikel 20
 Absatz 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
 23. November 200514 bewilligungspflichtig sind, sowie Lebensmittel,
-Zusatzstoffe und Verarbeitungshilfsstoffe, die GVO sind, solche enthalten oder daraus gewonnen wurden und die nach Artikel 22 der
-genannten Verordnung bewilligungspflichtig sind,
+Zusatzstoffe und Verarbeitungshilfsstoffe, die GVO sind, solche enthalten oder daraus gewonnen wurden und die nach Artikel 22 der genannten Verordnung bewilligungspflichtig sind,
 10. Ergänzungsnahrung nach Artikel 20 und Nahrungsergänzungsmittel
 nach Artikel 22 der Verordnung des EDI vom 23. November 200515
 über Speziallebensmittel, welche die Vorschriften dieser Verordnung
@@ -199,30 +194,21 @@ Erlassen entsprechen:
 – Elektrizitätsgesetz vom 24. Juni 190220
 – Verordnung vom 5. Dezember 199421 über elektrische Anlagen
 von Bahnen
-– Ausführungsbestimmungen zu den in dieser Ziffer genannten
-Erlassen,
-3. die folgenden Geräte, sofern sie die Anforderungen nach Anhang 4 der
-Luftreinhalte-Verordnung vom 16. Dezember 198522 (LRV) nicht erfüllen:
-– Gebläsebrenner für Heizöl extraleicht oder Gas bis 350 kW
-– Heizkessel für Gebläsebrenner für Heizöl extraleicht oder Gas bis
-350 kW
-– Heizkessel mit atmosphärischen Brennern für Öl und Gas bis
-350 kW
-– Heizkessel für Holz und Kohle bis 350 kW,
-4. dem Edelmetallkontrollgesetz vom 20. Juni 193323 unterstellte Waren,
-welche die Vorschriften betreffend Feingehalte und betreffend die
-Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach
-den Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
-5.24 die folgenden Geräte, welche die technischen Vorschriften gemäss den
-Artikeln 7, 10 und 11 sowie den Anhängen 2.1, 2.2, 2.5–2.7, 2.9 und
-3.9 der Energieverordnung vom 7. Dezember 199825 nicht einhalten:
-– Wassererwärmer, Warmwasser- und Wärmespeicher
-– netzbetriebene elektrische Kühl-, Tiefkühl- und Gefriergeräte
-sowie deren Kombinationen
-– netzbetriebene elektrische Haushaltswäschetrockner
-– netzbetriebene kombinierte Haushalts-Wasch-Trocken-Automaten
-– netzbetriebene Elektrobacköfen
-– netzbetriebene komplexe Set-Top-Boxen
+– Ausführungsbestimmungen zu den in dieser Ziffer genannten Erlassen,
+3.22 die folgenden Geräte bis 350 kW Feuerungswärmeleistung, sofern sie
+die Anforderungen nach Anhang 4 der Luftreinhalte-Verordnung vom
+16. Dezember 198523 (LRV) nicht erfüllen, sie nicht von einer bezeichneten harmonisierten technischen Norm nach Artikel 12 des Bauproduktegesetzes vom 21. März 201424 (BauPG) erfasst werden und für sie
+keine Europäische Technische Bewertung nach Artikel 13 BauPG ausgestellt wurde:
+– Gebläsebrenner für Heizöl extraleicht oder Gas
+– Heizkessel für Gebläsebrenner für Heizöl extraleicht oder Gas
+– Heizkessel und Umlaufwärmeerzeuger mit atmosphärischen Brennern für Öl oder Gas
+– Gas-Durchflusswassererwärmer ab 35 kW Feuerungswärmeleistung oder Gas-Speicherwassererwärmer ab 30 Liter Wasserinhalt
+– Feuerungsanlagen für Holz und Kohle; für diese Anlagen gelten
+die beiden letztgenannten Voraussetzungen des Einleitungssatzes
+nicht, sofern Mitgliedstaaten des Europäischen Wirtschaftsraumes
+von der Verordnung (EU) Nr. 2015/118525 abweichende länderspezifische Emissions- und Wirkungsgradvorschriften erlassen
+dürfen,
+
 17
 18
 19
@@ -243,27 +229,81 @@ SR 734.0
 [AS 1995 1024, 1997 1008 Anhang Ziff. 5 1016 Anhang 5, 1998 54 Anhang Ziff. 6,
 2000 741 Art. 10 Ziff. 1 762 Ziff. II 5, 2009 6243 Anhang 3 Ziff. 6. AS 2011 6233
 Anhang 2 Ziff. II]
+Fassung gemäss Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015
+(AS 2015 4171).
 SR 814.318.142.1
-SR 941.31
-Fassung gemäss Ziff. III der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2193).
-SR 730.01
+SR 933.0
+Verordnung (EU) Nr. 2015/1185 der Kommission vom 24. April 2015 zur Durchführung
+der Richtlinie 2009/125/EG des Europäischen Parlaments und des Rates im Hinblick auf
+die Festlegung von Anforderungen an die umweltgerechte Gestaltung von FestbrennstoffEinzelraumheizgeräten, Fassung gemäss ABl. L 193 vom 21.7.2015, S. 1.
 
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
 
 946.513.8
 
+4.
+
+dem Edelmetallkontrollgesetz vom 20. Juni 193326 unterstellte Waren,
+welche die Vorschriften betreffend Feingehalte und betreffend die Bezeichnung, Kennzeichnung und materielle Zusammensetzung nach den
+Artikeln 1–3 und 5–21 des Edelmetallkontrollgesetzes nicht erfüllen,
+5.27 die folgenden Geräte, welche die technischen Vorschriften gemäss den
+Artikeln 7, 10 und 11 sowie den Anhängen 2.1, 2.2, 2.5–2.7, 2.9 und
+3.9 der Energieverordnung vom 7. Dezember 199828 nicht einhalten:
+– Wassererwärmer, Warmwasser- und Wärmespeicher
+– netzbetriebene elektrische Kühl-, Tiefkühl- und Gefriergeräte sowie deren Kombinationen
+– netzbetriebene elektrische Haushaltswäschetrockner
+– netzbetriebene kombinierte Haushalts-Wasch-Trocken-Automaten
+– netzbetriebene Elektrobacköfen
+– netzbetriebene komplexe Set-Top-Boxen
 – netzbetriebene elektrische Haushaltskaffeemaschinen
-6.26 der Verordnung vom 4. Juni 201027 über die Deklaration von Holz und
+6.29 der Verordnung vom 4. Juni 201030 über die Deklaration von Holz und
 Holzprodukten unterstellte Hölzer und Holzprodukte, welche die Vorschriften zur Deklaration nach den Artikeln 2–4 der genannten Verordnung nicht erfüllen,
-7.28 Baumaschinen nach Artikel 19a der LRV, sofern sie die Anforderungen
+7.31 Baumaschinen nach Artikel 19a der LRV, sofern sie die Anforderungen
 nach Anhang 4 Ziffer 3 LRV nicht erfüllen,
-8.29 der Pelzdeklarationsverordnung vom 7. Dezember 201230 unterstellte
+8.32 der Pelzdeklarationsverordnung vom 7. Dezember 201233 unterstellte
 Pelze und Pelzprodukte, welche die Vorschriften zur Deklaration nach
 den Artikeln 3–7 der genannten Verordnung nicht erfüllen,
-9.31 andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Messmittelverordnung vom 15. Februar 200632 Bestimmungen erlassen hat,
-insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung.
+9.34 andere Elektrizitätszähler als Wirkenergiezähler, für die das Eidgenössische Justiz- und Polizeidepartement gestützt auf Artikel 33 der Messmittelverordnung vom 15. Februar 200635 Bestimmungen erlassen hat,
+insbesondere Elektrizitätszähler für die Blindenergiemessung, die Leistungsmessung oder die Lastgangbildung,
+10.36naturbelassene Holzpellets und -briketts, sofern sie die Anforderungen
+nach Anhang 5 Ziffer 32 LRV nicht erfüllen.
+
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+
+SR 941.31
+Fassung gemäss Ziff. III der V vom 25. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2193).
+SR 730.01
+Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
+Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
+SR 944.021
+Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen
+im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
+Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012, in Kraft seit
+1. März 2013 (AS 2013 579).
+SR 944.022
+Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015
+(AS 2014 3121).
+SR 941.210
+Eingefügt durch Ziff. III der V vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015
+(AS 2015 4171).
+
+5
+
+946.513.8
 Art. 3
+
+Aussenhandel
 
 Überprüfung der Ausnahmen gemäss Artikel 2
 
@@ -276,7 +316,7 @@ schweizerische technische Vorschrift fällt, wenn die Europäische Union
 
 b.
 
-vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)33 alle fünf Jahre.
+vom Bundesrat auf Antrag des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)37 alle fünf Jahre.
 
 3. Abschnitt: Lebensmittel
 Art. 4
@@ -284,35 +324,6 @@ Art. 4
 Gesuch
 
 1 Ein Gesuch um Bewilligung nach Artikel 16c THG können einreichen:
-
-26
-27
-28
-29
-30
-31
-32
-33
-
-Eingefügt durch Art. 10 der V vom 4. Juni 2010 über die Deklaration von Holz und
-Holzprodukten, in Kraft seit 1. Okt. 2010 (AS 2010 2873).
-SR 944.021
-Eingefügt durch Ziff. I 4 der V vom 29. Juni 2011 über Anpassungen von Verordnungen
-im Umweltbereich, in Kraft seit 1. Aug. 2011 (AS 2011 3379).
-Eingefügt durch Art. 13 der Pelzdeklarationsverordnung vom 7. Dez. 2012, in Kraft seit
-1. März 2013 (AS 2013 579).
-SR 944.022
-Eingefügt durch Ziff. I der V vom 26. Aug. 2015, in Kraft seit 1. Okt. 2015
-(AS 2014 3121).
-SR 941.210
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-
-5
-
-946.513.8
-
-Aussenhandel
 
 a.
 
@@ -334,6 +345,10 @@ Hersteller von Lebensmitteln in der Schweiz, die nur für den inländischen
 Markt produzieren.
 
 2 Das Gesuch muss enthalten:
+
+37
+
+6
 
 a.
 
@@ -360,7 +375,14 @@ den Nachweis, dass das Lebensmittel den technischen Vorschriften der EU
 und, bei unvollständiger oder fehlender Harmonisierung in der EU, den
 technischen Vorschriften eines Mitgliedstaats der EU oder des EWR entspricht;
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
 f.
+
+946.513.8
 
 Dokumente oder Darlegungen, die glaubhaft machen, dass das Lebensmittel
 in dem Land, auf dessen Vorschriften Bezug genommen wird, rechtmässig
@@ -374,21 +396,9 @@ Vorschriften nach Artikel 16a Absatz 1 Buchstabe a THG entspricht; die entsprech
 4 Das Gesuch muss in einer Amtssprache des Bundes abgefasst sein. Die Daten und
 
 Unterlagen können auf Englisch abgefasst und statt auf Papier auf einem elektronischen Datenträger eingereicht werden. Das Bundesamt für Lebensmittelsicherheit
-und Veterinärwesen (BLV)34 kann von den massgebenden technischen Vorschriften
+und Veterinärwesen (BLV)38 kann von den massgebenden technischen Vorschriften
 eine Übersetzung in eine Amtssprache des Bundes oder in Englisch verlangen.
-
-34
-
-6
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-
-V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
 Art. 5
-
-946.513.8
 
 Prüfung auf Vollständigkeit
 
@@ -414,16 +424,31 @@ verlangen, wenn das Lebensmittel sonst die Sicherheit oder die Gesundheit von
 Personen gefährden würde.
 3 Vorbehalten bleiben:
 
+38
+
+39
+40
+
 a.
 
-die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199235;
+die herkunftsrechtlichen Bestimmungen über die Auslobung der schweizerischen Herkunft nach dem Markenschutzgesetz vom 28. August 199239;
 
 b.
 
 die Bestimmungen zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse nach der GUB/GGA-Verordnung vom 28. Mai
-199736.
+199740.
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+SR 232.11
+SR 910.12
+
+7
+
+946.513.8
 Art. 7
+
+Aussenhandel
 
 Allgemeinverfügungen
 
@@ -440,22 +465,8 @@ den Eintritt von deren Rechtskraft.
 mitgeteilt.
 5 Im Übrigen richtet sich das Bewilligungsverfahren nach dem Bundesgesetz vom
 
-20. Dezember 196837 über das Verwaltungsverfahren.
-
-35
-36
-37
-
-SR 232.11
-SR 910.12
-SR 172.021
-
-7
-
-946.513.8
+20. Dezember 196841 über das Verwaltungsverfahren.
 Art. 8
-
-Aussenhandel
 
 Inhalt von Allgemeinverfügungen
 
@@ -487,6 +498,11 @@ Art. 9
 Wirkung der Allgemeinverfügung
 
 Die Allgemeinverfügung gilt für gleichartige Lebensmittel:
+
+41
+
+8
+
 a.
 
 aus einem EU- oder EWR-Mitgliedstaat, welche die folgenden Voraussetzungen erfüllen:
@@ -499,14 +515,24 @@ Bezug genommen wird, rechtmässig in Verkehr;
 b.
 
 aus der Schweiz, welche die folgenden Voraussetzungen erfüllen:
-1. sie entsprechen der das Lebensmittel identifizierenden Beschreibung
-der Allgemeinverfügung,
-2. sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
-3. bei ihrer Herstellung werden die schweizerischen Vorschriften über den
-Arbeitnehmer- und den Tierschutz eingehalten.
+
+SR 172.021
+
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
+1.
+2.
+3.
 
 Art. 10
 
+946.513.8
+
+sie entsprechen der das Lebensmittel identifizierenden Beschreibung
+der Allgemeinverfügung,
+sie entsprechen den der Allgemeinverfügung zugrunde liegenden technischen Vorschriften, und
+bei ihrer Herstellung werden die schweizerischen Vorschriften über den
+Arbeitnehmer- und den Tierschutz eingehalten.
 Änderung der technischen Vorschriften
 
 1 Ändern die technischen Vorschriften für ein Lebensmittel, so hat dieses den neuen
@@ -517,14 +543,7 @@ Vorschriften zu entsprechen.
 technischen Vorschriften in einer Weise geändert, dass öffentliche Interessen nach
 Artikel 4 Absatz 4 Buchstaben a–e THG gefährdet sind, so widerruft das BLV die
 Allgemeinverfügung.
-
-8
-
-V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
-Art. 10a38
-
-946.513.8
+Art. 10a42
 
 Ausschluss von Bewilligungen für bestimmte landwirtschaftliche
 Erzeugnisse
@@ -534,23 +553,40 @@ keine Bewilligung nach Artikel 16c THG erteilt:
 a.
 
 landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel, die
-nach der Berg- und Alp-Verordnung vom 25. Mai 201139 gekennzeichnet
+nach der Berg- und Alp-Verordnung vom 25. Mai 201143 gekennzeichnet
 werden;
 
 b.
 
-Wein, der unter die Verordnung des EDI vom 23. November 200540 über
+Wein, der unter die Verordnung des EDI vom 23. November 200544 über
 alkoholische Getränke fällt;
 
 c.
 
-Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199741 gekennzeichnet werden.
+Erzeugnisse und Lebensmittel, die nach der Bio-Verordnung vom 22. September 199745 gekennzeichnet werden.
 
 Art. 11
 
 Gebühren
 
 Für die Behandlung eines Bewilligungsgesuches erhebt das BLV eine Pauschalgebühr von 500 Franken.
+
+42
+43
+44
+45
+
+Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5821).
+SR 910.19
+SR 817.022.110
+SR 910.18
+
+9
+
+946.513.8
+
+Aussenhandel
 
 4. Abschnitt: Marktüberwachung
 Art. 12
@@ -579,24 +615,7 @@ Form und Verfahren der Marktüberwachung
 1 Massnahmen gegen Produkte, die gestützt auf Artikel 16a Absatz 1 THG in der
 
 Schweiz in Verkehr gebracht werden, werden in Form einer Allgemeinverfügung
-nach den Artikeln 19 Absatz 7 und 20 Absatz 5 THG getroffen. Betrifft eine Mass38
-39
-40
-41
-
-Eingefügt durch Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5821).
-SR 910.19
-SR 817.022.110
-SR 910.18
-
-9
-
-946.513.8
-
-Aussenhandel
-
-nahme lediglich einzelne Exemplare oder eine Serie eines Produkts, so kann die
+nach den Artikeln 19 Absatz 7 und 20 Absatz 5 THG getroffen. Betrifft eine Massnahme lediglich einzelne Exemplare oder eine Serie eines Produkts, so kann die
 Massnahme in Form einer Einzelverfügung getroffen werden.
 2 Erfolgt das Inverkehrbringen eines Produktes gestützt auf einen Staatsvertrag, so
 
@@ -620,6 +639,13 @@ kantonalen Vollzugsorgan beantragten Massnahmen.
 
 Interessen im Sinne von Artikel 4 Absatz 4 Buchstaben a–e THG, so treffen die
 kantonalen Vollzugsorgane vorsorgliche Massnahmen. Sie melden diese der zuständigen Behörde des Bundes umgehend.
+
+10
+
+V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
+
+946.513.8
+
 4 Vorsorgliche
 
 Massnahmen eines kantonalen Vollzugsorgans bleiben bis zum
@@ -650,12 +676,6 @@ diese im Bundesblatt.
 
 Vollzugsorgan, das SECO und die Wettbewerbskommission über die Eröffnung
 einer Allgemeinverfügung und den Eintritt von deren Rechtskraft.
-
-10
-
-V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
-
-946.513.8
 
 5. Abschnitt: Schlussbestimmungen
 Art. 16
@@ -695,28 +715,46 @@ Art. 18
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
+11
+
+946.513.8
 Art. 19
+
+Aussenhandel
 
 Übergangsbestimmungen
 
 1 Gesundheitsbezogene Angaben für nach Artikel 16a Absatz 1 THG in Verkehr
 
 gebrachte Lebensmittel richten sich bis zum 31. Dezember 2010 nach den Anforderungen der Lebensmittelgesetzgebung.
-1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.42
-1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.43
-1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.44
+1bis Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2011 verlängert.46
+1ter Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2012 verlängert.47
+1quater Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2013 verlängert.48
 1quinquies Die Geltungsdauer von Absatz 1 wird bis zum 31. Dezember 2015 verlän-
 
-gert.45
+gert.49
 2 Energieeffizienzvorschriften
 
 für netzbetriebene, elektrische Normmotoren im
 Leistungsbereich von 0,75 bis 375 kW richten sich bis zum 30. Juni 2011 nach den
+Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
+199850.
 
-42
-43
-44
-45
+Art. 20
+
+Inkrafttreten
+
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
+2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
+
+46
+47
+48
+49
+50
+
+12
 
 Eingefügt durch Ziff. III der V vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4611).
@@ -726,26 +764,6 @@ Eingefügt durch Ziff. II der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6809).
 Eingefügt durch Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3669).
-
-11
-
-946.513.8
-
-Aussenhandel
-
-Artikeln 7, 10 und 11 sowie Anhang 2.10 der Energieverordnung vom 7. Dezember
-199846.
-Art. 20
-
-Inkrafttreten
-
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Juli 2010 in Kraft.
-2 Artikel 2 Buchstabe b Ziffer 11 tritt am 1. Januar 2012 in Kraft.
-
-46
-
-12
-
 SR 730.01
 
 V über das Inverkehrbringen von Produkten nach ausländischen Vorschriften
@@ -756,9 +774,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…47
+…51
 
-47
+51
 
 Die Änd. können unter AS 2010 2631 konsultiert werden.
 
