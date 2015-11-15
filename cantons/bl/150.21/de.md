@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.21"
 title: "Verordnung über den Umgang mit Personaldaten"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/16855/de"
+version: "2015-11-16"
+source: "https://www.lexfind.ch/tolv/252771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3887"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Umgang mit Personaldaten
-Vom 16. April 2013 (Stand 1. Mai 2014)
-
+Vom 16. April 2013 (Stand 16. November 2015)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -31,19 +30,23 @@ werden, unerheblich ob in elektronischer Form oder in Papierform.
 § 2
 Datensicherheit
 1
-Die Daten sind durch bauliche, organisatorische und technische Massnahmen
-zu sichern.
+Die Daten sind durch bauliche, organisatorische und technische Massnahmen zu sichern.
 2
 Für die Bearbeitung von Daten der Mitarbeiterinnen und Mitarbeitern durch
 IT-Systeme gilt die Verordnung vom 11. März 20082) über die Informationssicherheit.
+§ 2a *
+Datenbearbeitung
+1
+Für das Bearbeiten von Personaldaten kann der Arbeitgeber Dritte beiziehen.
+2
+Er macht die Personaldaten nur denjenigen Personen zugänglich, welche sie
+für ihre Aufgabenerfüllung benötigen.
 § 3
 Protokollierung
 1
-Zugriffe auf und Änderungen von elektronischen Personaldossiers werden
-protokolliert.
+Zugriffe auf und Änderungen von elektronischen Bewerbungs- und Personaldossiers werden protokolliert. *
 2
 Die Protokolle werden während 2 Jahren von den Zentralen Informatikdiensten aufbewahrt.
-
 1) SGS 100, GS 29.276
 2) SGS 162.51, GS 36.543
 
@@ -55,13 +58,56 @@ GS 38.0102
 
 150.21
 
+1a Bewerbungsdossier *
+§ 3a *
+
+Personalinformationssystem für Bewerbungsdossiers (eRecruiting)
+1
+Schriftliche und elektronische Bewerbungsdossiers können im Personalinformationssystem für Bewerbungsdossiers (eRecruiting) bearbeitet werden.
+2
+eRecruiting dient dazu, Stellen auszuschreiben und den Bewerbungsprozess
+effizient zu gestalten.
+§ 3b *
+Erteilung der Zugriffsrechte
+1
+Der Technische Support des Personalamtes erteilt den Personaldiensten und
+den Mitarbeiterinnen und Mitarbeitern des Dienstleistungszentrums des Personalamtes, welche für die Rekrutierung zuständig sind, die Zugriffsrechte.
+2
+Die Personaldienste erteilen im Einzelfall den für die Auswahl verantwortlichen Vorgesetzen die Zugriffsrechte.
+§ 3c *
+Datenbearbeitungsrechte
+1
+Die Personaldienste der Direktionen, der Landeskanzlei und der Gerichte erhalten ein Bearbeitungsrecht auf Bewerbungsdossiers für Stellen innerhalb ihrer eigenen Anstellungsbehörde sowie auf alle Initiativbewerbungsdossiers.
+2
+Mitarbeiterinnen und Mitarbeiter des Dienstleistungszentrums des Personalamtes, welche für die Rekrutierung zuständig sind, erhalten ein Bearbeitungsrecht auf Bewerbungsdossiers für Stellen sämtlicher Anstellungsbehörden sowie auf alle Initiativbewerbungsdossiers.
+3
+Die für die Auswahl von Bewerberinnen und Bewerbern verantwortlichen Vorgesetzten erhalten ein Bearbeitungsrecht auf Bewerbungsdossiers für Stellen,
+denen sie vorgesetzt sind.
+4
+Von Bewerberinnen und Bewerbern zur Verfügung gestellte Bewerbungsunterlagen dürfen durch die Mitarbeiterinnen und Mitarbeiter des Kantons nicht
+verändert werden.
+§ 3d *
+Berichtigungs- und Löschungsrecht
+1
+Die Bewerberin oder der Bewerber kann bei einer elektronischen Bewerbung
+Berichtigungen und Löschungen im eRecruiting selber vornehmen.
+
 2 Personaldossier
 § 4
 Allgemeines
 1
 Für jede Mitarbeiterin und jeden Mitarbeiter wird ein Personaldossier geführt.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0102
+
+3
+
+150.21
+
 Bestehen mit einer Mitarbeiterin oder einem Mitarbeiter mehrere Arbeitsverträge mit unterschiedlichen Anstellungsbehörden, werden die vertragsspezifischen Dokumente pro Anstellung geführt.
+2
+
 § 5
 Inhalt
 1
@@ -75,7 +121,8 @@ Direktionen und der Landeskanzlei sind für die Führung der Personaldossiers
 und für die Umsetzung der gesetzlichen Grundlagen zuständig und tragen die
 Verantwortung für die von ihnen bearbeiteten Daten.
 2
-Bei öffentlichen Schulen haben die Schulleitungen die Funktion der für die Anstellungsbehörde zuständigen Personaldienste inne und werden vom zuständigen Personaldienst unterstützt.
+Bei öffentlichen Schulen haben die Schulleitungen die Funktion der für die
+Anstellungsbehörde zuständigen Personaldienste inne und werden vom zuständigen Personaldienst unterstützt.
 3
 Bei den Gerichten hat die Justizverwaltung die Funktion des für die Anstellungsbehörde zuständigen Personaldienstes inne.
 4
@@ -84,31 +131,30 @@ die von ihm bearbeiteten Daten.
 § 7
 Bearbeitungsrechte im Einzelnen
 1
-Die Personaldienste, die Mitarbeiterinnen und Mitarbeiter des Dienstleistungszentrums des Personalamtes, welche für das Scannen von Dokumenten für
-das elektronische Personaldossier zuständig sind, sowie der technische Support des Personalamtes erhalten ein permanentes und uneingeschränktes Bearbeitungsrecht in den Personaldossiers der zu betreuenden Mitarbeiterinnen
-und Mitarbeiter.
+Die Personaldienste, die Mitarbeiterinnen und Mitarbeiter des Dienstleistungszentrums des Personalamtes, welche für das Scannen von Dokumenten
+für das elektronische Personaldossier zuständig sind, sowie der technische
+Support des Personalamtes erhalten ein permanentes und uneingeschränktes
+Bearbeitungsrecht in den Personaldossiers der zu betreuenden Mitarbeiterinnen und Mitarbeiter.
 2
 Die übrigen Mitarbeiterinnen und Mitarbeiter des Dienstleistungszentrums des
 Personalamtes sowie die Berufsbildner erhalten ein permanentes, aber eingeschränktes Bearbeitungsrecht in den Personaldossiers der zu betreuenden Mitarbeiterinnen und Mitarbeiter.
 3
 Die ausführlichen Bearbeitungsrechte finden sich im Anhang dieser Verordnung.
-
+§ 8
+Einsichtsrechte der Mitarbeitenden in die Personaldossiers
+1
+Mitarbeiterinnen und Mitarbeiter erhalten auf Anfrage zeitlich begrenzte, vollständige Einsicht in ihr Personaldossier, bei Bedarf ist die Auskunft auf Verlangen hin schriftlich zu erteilen.
+2
+Das Einsichtsrecht wird eingeschränkt, wenn überwiegende öffentliche oder
+private Interessen dem Akteneinsichtsrecht entgegenstehen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0102
 
-3
+4
 
 150.21
 
-§ 8
-Einsichtsrechte der Mitarbeitenden in die Personaldossiers
-1
-Mitarbeiterinnen und Mitarbeiter erhalten auf Anfrage zeitlich begrenzte,
-vollständige Einsicht in ihr Personaldossier, bei Bedarf ist die Auskunft auf Verlangen hin schriftlich zu erteilen.
-2
-Das Einsichtsrecht wird eingeschränkt, wenn überwiegende öffentliche oder
-private Interessen dem Akteneinsichtsrecht entgegenstehen.
 § 9
 Einsichtsrechte weiterer Personen in die Personaldossiers
 1
@@ -138,14 +184,6 @@ Richtigkeit zu beweisen.
 3
 Kann weder die Richtigkeit noch die Unrichtigkeit von Personaldaten bewiesen werden, kann die betroffene Person eine Gegendarstellung verlangen.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0102
-
-4
-
-150.21
-
 3 Bekanntgabe von Daten
 § 13
 Veröffentlichung
@@ -157,6 +195,14 @@ werden, wenn eine schriftliche Zustimmung der bzw. des Betroffenen vorliegt.
 Weitergabe bei internem Stellenwechsel
 1
 Bei einem internen Stellenwechsel wird das Personaldossier nur mit schriftlicher Zustimmung der Mitarbeiterin bzw. des Mitarbeiters an den Personaldienst der neuen Anstellungsbehörde übergeben.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0102
+
+5
+
+150.21
+
 § 15
 Weitergabe an Dritte
 1
@@ -186,15 +232,6 @@ werden.
 5
 Aufträge zum Bearbeiten von Personendaten durch Organisationseinheiten
 oder Private die nicht dem Informations- und Datenschutzgesetz (IDG) unterstehen müssen schriftlich erteilt werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0102
-
-5
-
-150.21
-
 § 17
 Datenübergabe
 1
@@ -210,14 +247,24 @@ Mitarbeiterinnen und Mitarbeiter;
 c.
 Bank/Post: Daten zur Überweisung der Löhne der Mitarbeiterinnen und
 Mitarbeiter;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0102
+
+6
+
+150.21
+
 d.
-Steuerverwaltung: die Lohnausweise der Mitarbeiterinnen und Mitarbeiter,
-die Wohnsitz in einem Kanton haben, der die Einreichung der Lohnausweise durch den Arbeitgeber verlangt und die Daten zur Entrichtung der
-Quellensteuer der quellensteuerpflichtigen Mitarbeiterinnen und Mitarbeiter;
-e.
+
+Steuerverwaltung: die Lohnausweise der Mitarbeiterinnen und Mitarbeiter, die Wohnsitz in einem Kanton haben, der die Einreichung der Lohnausweise durch den Arbeitgeber verlangt und die Daten zur Entrichtung
+der Quellensteuer der quellensteuerpflichtigen Mitarbeiterinnen und Mitarbeiter;
 Sozialversicherungsanstalt Basel-Landschaft: Daten zur Aktualisierung
 der Zulagenberechtigung für die Familienzulagen der Mitarbeiterinnen
 und Mitarbeiter.
+
+e.
 
 4 Aufbewahrung von Personaldaten
 § 18
@@ -229,7 +276,7 @@ Vorbehalten bleiben anders lautende Vereinbarungen mit Bewerberinnen und
 Bewerbern.
 2
 Die Aufbewahrungsfrist eines Dossiers kann verlängert werden, wenn dieses
-für die Behandlung von Beschwerden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 24. März 19951) über die Gleichstellung von Frau und Mann
+für die Behandlung von Beschwerden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 24. März 19953) über die Gleichstellung von Frau und Mann
 (Gleichstellungsgesetz, GIG) benötigt wird.
 § 19
 Aufbewahrung während des bestehenden Arbeitsverhältnisses
@@ -237,17 +284,6 @@ Aufbewahrung während des bestehenden Arbeitsverhältnisses
 Alle Personendaten sind bis zum Ende des Arbeitsverhältnisses aufzubewahren.
 2
 Originale von eingescannten Dokumenten sind nach erfolgter Qualitätskontrolle zu vernichten.
-
-1) AS 1996 1498, SR 151.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0102
-
-6
-
-150.21
-
 § 20
 Aufbewahrung
 1
@@ -263,6 +299,7 @@ werden.
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2013 in Kraft.
+3) AS 1996 1498, SR 151.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -272,8 +309,8 @@ GS 38.0102
 
 7
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -303,6 +340,76 @@ geändert
 
 GS 2014.039
 
+10.11.2015
+
+16.11.2015
+
+§ 2a
+
+eingefügt
+
+GS 2015.065
+
+10.11.2015
+
+16.11.2015
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2015.065
+
+10.11.2015
+
+16.11.2015
+
+Titel 1a
+
+eingefügt
+
+GS 2015.065
+
+10.11.2015
+
+16.11.2015
+
+§ 3a
+
+eingefügt
+
+GS 2015.065
+
+10.11.2015
+
+16.11.2015
+
+§ 3b
+
+eingefügt
+
+GS 2015.065
+
+10.11.2015
+
+16.11.2015
+
+§ 3c
+
+eingefügt
+
+GS 2015.065
+
+10.11.2015
+
+16.11.2015
+
+§ 3d
+
+eingefügt
+
+GS 2015.065
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0102
@@ -311,10 +418,10 @@ GS 38.0102
 
 8
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -331,6 +438,76 @@ Erlass
 Erstfassung
 
 GS 38.0102
+
+§ 2a
+
+10.11.2015
+
+16.11.2015
+
+eingefügt
+
+GS 2015.065
+
+§ 3 Abs. 1
+
+10.11.2015
+
+16.11.2015
+
+geändert
+
+GS 2015.065
+
+Titel 1a
+
+10.11.2015
+
+16.11.2015
+
+eingefügt
+
+GS 2015.065
+
+§ 3a
+
+10.11.2015
+
+16.11.2015
+
+eingefügt
+
+GS 2015.065
+
+§ 3b
+
+10.11.2015
+
+16.11.2015
+
+eingefügt
+
+GS 2015.065
+
+§ 3c
+
+10.11.2015
+
+16.11.2015
+
+eingefügt
+
+GS 2015.065
+
+§ 3d
+
+10.11.2015
+
+16.11.2015
+
+eingefügt
+
+GS 2015.065
 
 § 9 Abs. 1
 
