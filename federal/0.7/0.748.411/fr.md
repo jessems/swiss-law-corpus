@@ -4,14 +4,14 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2014-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20140703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20140703-fr-pdf-a.pdf"
+version: "2015-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20151117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20151117-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.748.411
+
+Texte original
 
 Convention
 pour l’unification de certaines règles relatives
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 3 juillet 2014)
+(Etat le 17 novembre 2015)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -43,6 +43,18 @@ davantage et de codifier certaines règles régissant le transport aérien inter
 le meilleur moyen de réaliser un équilibre équitable des intérêts,
 sont convenus de ce qui suit:
 
+Chapitre I
+
+Généralités
+
+Art. 1
+
+Champ d’application
+
+1 La présente Convention s’applique à tout transport international de personnes,
+
+bagages ou marchandises, effectué par aéronef contre rémunération. Elle s’applique
+également aux transports gratuits effectués par aéronef par une entreprise de transport aérien.
 RO 2005 4395; FF 2004 2701
 1
 RO 2005 4393
@@ -57,18 +69,6 @@ RS 0.748.0
 
 Aviation
 
-Chapitre I
-
-Généralités
-
-Art. 1
-
-Champ d’application
-
-1 La présente Convention s’applique à tout transport international de personnes,
-
-bagages ou marchandises, effectué par aéronef contre rémunération. Elle s’applique
-également aux transports gratuits effectués par aéronef par une entreprise de transport aérien.
 2 Au sens de la présente Convention, l’expression transport international s’entend de
 
 tout transport dans lequel, d’après les stipulations des parties, le point de départ et le
@@ -103,12 +103,6 @@ rapports entre les transporteurs et les administrations postales.
 
 s’appliquent pas au transport des envois postaux.
 
-2
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
-0.748.411
-
 Chapitre II
 Documents et obligations des parties relatifs au transport des
 passagers, des bagages et des marchandises
@@ -125,7 +119,8 @@ l’indication des points de départ et de destination;
 
 b)
 
-si les points de départ et de destination sont situés sur le territoire d’un même Etat partie et si une ou plusieurs escales sont prévues sur le territoire
+si les points de départ et de destination sont situés sur le territoire d’un
+même Etat partie et si une ou plusieurs escales sont prévues sur le territoire
 d’un autre Etat, l’indication d’une de ces escales.
 
 2 L’emploi de tout autre moyen constatant les indications qui figurent au par. 1 peut
@@ -133,6 +128,13 @@ d’un autre Etat, l’indication d’une de ces escales.
 se substituer à la délivrance du titre de transport mentionné dans ce paragraphe. Si
 un tel autre moyen est utilisé, le transporteur offrira de délivrer au passager un
 document écrit constatant les indications qui y sont consignées.
+
+2
+
+Unification de certaines règles relatives au transport aérien international. Conv.
+
+0.748.411
+
 3 Le transporteur délivrera au passager une fiche d’identification pour chaque article
 
 de bagage enregistré.
@@ -167,18 +169,15 @@ l’indication des points de départ et de destination;
 
 b)
 
-si les points de départ et de destination sont situés sur le territoire d’un même Etat partie et qu’une ou plusieurs escales sont prévues sur le territoire
+si les points de départ et de destination sont situés sur le territoire d’un
+même Etat partie et qu’une ou plusieurs escales sont prévues sur le territoire
 d’un autre Etat, l’indication d’une de ces escales;
 
 c)
 
 la mention du poids de l’expédition.
-3
 
-0.748.411
 Art. 6
-
-Aviation
 
 Document relatif à la nature de la marchandise
 
@@ -197,6 +196,13 @@ naux.
 l’expéditeur. Le deuxième exemplaire porte la mention «pour le destinataire»; il est
 signé par l’expéditeur et le transporteur. Le troisième exemplaire est signé par le
 transporteur et remis par lui à l’expéditeur après acceptation de la marchandise.
+
+3
+
+0.748.411
+
+Aviation
+
 3 La signature du transporteur et celle de l’expéditeur peuvent être imprimées ou
 
 remplacées par un timbre.
@@ -238,13 +244,6 @@ ainsi que de celles fournies et faites par lui ou en son nom au transporteur en 
 d’être insérées dans le récépissé de marchandises ou pour insertion dans les données
 enregistrées par les autres moyens prévus au par. 2 de l’art. 4. Ces dispositions
 s’appliquent aussi au cas où la personne agissant au nom de l’expéditeur est également l’agent du transporteur.
-
-4
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
-0.748.411
-
 2 L’expéditeur assume la responsabilité de tout dommage subi par le transporteur ou
 
 par toute autre personne à l’égard de laquelle la responsabilité du transporteur est
@@ -259,10 +258,16 @@ Art. 11
 
 Valeur probante des documents
 
-1 La lettre de transport aérien et le récépissé de marchandises font foi, jusqu’à preu-
+1 La lettre de transport aérien et le récépissé de marchandises font foi, jusqu’à
 
-ve du contraire, de la conclusion du contrat, de la réception de la marchandise et des
-conditions du transport qui y figurent.
+preuve du contraire, de la conclusion du contrat, de la réception de la marchandise et
+des conditions du transport qui y figurent.
+4
+
+Unification de certaines règles relatives au transport aérien international. Conv.
+
+0.748.411
+
 2 Les énonciations de la lettre de transport aérien et du récépissé de marchandises,
 
 relatives au poids, aux dimensions et à l’emballage de la marchandise ainsi qu’au
@@ -298,13 +303,7 @@ l’expéditeur, du préjudice qui pourra être causé par ce fait à celui qui 
 
 conformément à l’art. 13. Toutefois, si le destinataire refuse la marchandise, ou s’il
 ne peut être joint, l’expéditeur reprend son droit de disposition.
-
-5
-
-0.748.411
 Art. 13
-
-Aviation
 
 Livraison de la marchandise
 
@@ -325,6 +324,12 @@ Art. 14
 Possibilité de faire valoir les droits de l’expéditeur et du destinataire
 
 L’expéditeur et le destinataire peuvent faire valoir tous les droits qui leur sont respectivement conférés par les art. 12 et 13, chacun en son nom propre, qu’il agisse
+5
+
+0.748.411
+
+Aviation
+
 dans son propre intérêt ou dans l’intérêt d’autrui, à condition d’exécuter les obligations que le contrat de transport impose.
 Art. 15
 
@@ -353,12 +358,6 @@ le cas de faute de la part du transporteur ou de ses préposés ou mandataires.
 
 exacts ou suffisants.
 
-6
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
-0.748.411
-
 Chapitre III
 Responsabilité du transporteur et étendue de l’indemnisation
 du préjudice
@@ -384,6 +383,12 @@ résulte de sa faute ou de celle de ses préposés ou mandataires.
 
 trés ne sont pas arrivés à destination dans les vingt et un jours qui suivent la date à
 laquelle ils auraient dû arriver, le passager est autorisé à faire valoir contre le transporteur les droits qui découlent du contrat de transport.
+6
+
+Unification de certaines règles relatives au transport aérien international. Conv.
+
+0.748.411
+
 4 Sous réserve de dispositions contraires, dans la présente Convention le terme
 «bagages» désigne les bagages enregistrés aussi bien que les bagages non enregistrés.
 
@@ -420,13 +425,6 @@ le transit de la marchandise.
 3 Le transport aérien, au sens du par. 1 du présent article, comprend la période pen-
 
 dant laquelle la marchandise se trouve sous la garde du transporteur.
-
-7
-
-0.748.411
-
-Aviation
-
 4 La période du transport aérien ne couvre aucun transport terrestre, maritime ou par
 
 voie d’eau intérieure effectué en dehors d’un aéroport. Toutefois, lorsqu’un tel
@@ -451,7 +449,13 @@ Exonération
 
 Dans le cas où il fait la preuve que la négligence ou un autre acte ou omission préjudiciable de la personne qui demande réparation ou de la personne dont elle tient ses
 droits a causé le dommage ou y a contribué, le transporteur est exonéré en tout ou en
-partie de sa responsabilité à l’égard de cette personne, dans la mesure où cette négligence ou cet autre acte ou omission préjudiciable a causé le dommage ou y a contribué. Lorsqu’une demande en réparation est introduite par une personne autre que le
+partie de sa responsabilité à l’égard de cette personne, dans la mesure où cette négligence ou cet autre acte ou omission préjudiciable a causé le dommage ou y a contri7
+
+0.748.411
+
+Aviation
+
+bué. Lorsqu’une demande en réparation est introduite par une personne autre que le
 passager, en raison de la mort ou d’une lésion subie par ce dernier, le transporteur
 est également exonéré en tout ou en partie de sa responsabilité dans la mesure où il
 prouve que la négligence ou un autre acte ou omission préjudiciable de ce passager a
@@ -469,22 +473,8 @@ dans la mesure où ils dépassent 113 1005 droits de tirage spéciaux par passag
 prouve:
 a)
 
-4
-5
-
-8
-
 que le dommage n’est pas dû à la négligence ou à un autre acte ou omission
 préjudiciable du transporteur, de ses préposés ou de ses mandataires, ou
-
-Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
-30 déc. 2009 (RO 2010 63).
-Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
-30 déc. 2009 (RO 2010 63).
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
-0.748.411
 
 b)
 
@@ -512,12 +502,35 @@ supérieure à l’intérêt réel du passager à la livraison.
 destruction, de perte, d’avarie ou de retard, est limitée à la somme de 198 droits de
 tirage spéciaux par kilogramme, sauf déclaration spéciale d’intérêt à la livraison
 faite par l’expéditeur au moment de la remise du colis au transporteur et moyennant
+4
+5
+6
+7
+8
+
+8
+
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
+30 déc. 2009 (RO 2010 63).
+
+Unification de certaines règles relatives au transport aérien international. Conv.
+
+0.748.411
+
 le paiement d’une somme supplémentaire éventuelle. Dans ce cas, le transporteur
 sera tenu de payer jusqu’à concurrence de la somme déclarée, à moins qu’il prouve
 qu’elle est supérieure à l’intérêt réel de l’expéditeur à la livraison.
-4 En cas de destruction, de perte, d’avarie ou de retard d’une partie des marchandi-
+4 En cas de destruction, de perte, d’avarie ou de retard d’une partie des marchan-
 
-ses, ou de tout objet qui y est contenu, seul le poids total du ou des colis dont il
+dises, ou de tout objet qui y est contenu, seul le poids total du ou des colis dont il
 s’agit est pris en considération pour déterminer la limite de responsabilité du transporteur. Toutefois, lorsque la destruction, la perte, l’avarie ou le retard d’une partie
 des marchandises, ou d’un objet qui y est contenu, affecte la valeur d’autres colis
 couverts par la même lettre de transport aérien ou par le même récépissé ou, en
@@ -529,33 +542,15 @@ que le dommage résulte d’un acte ou d’une omission du transporteur, de ses 
 témérairement et avec conscience qu’un dommage en résultera probablement, pour
 autant que, dans le cas d’un acte ou d’une omission de préposés ou de mandataires,
 la preuve soit également apportée que ceux-ci ont agi dans l’exercice de leurs fonctions.
-
-6
-7
-8
-
-Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
-30 déc. 2009 (RO 2010 63).
-Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
-30 déc. 2009 (RO 2010 63).
-Nouvelle limite de responsabilité selon la mod. du 4 nov. 2009, en vigueur depuis le
-30 déc. 2009 (RO 2010 63).
-
-9
-
-0.748.411
-
-Aviation
-
 6 Les
 
 limites fixées par l’art. 21 et par le présent article n’ont pas pour effet
-d’enlever au tribunal la faculté d’allouer en outre, conformément à sa loi, une somme correspondant à tout ou partie des dépens et autres frais de procès exposés par le
-demandeur, intérêts compris. La disposition précédente ne s’applique pas lorsque le
-montant de l’indemnité allouée, non compris les dépens et autres frais de procès, ne
-dépasse pas la somme que le transporteur a offerte par écrit au demandeur dans un
-délai de six mois à dater du fait qui a causé le dommage ou avant l’introduction de
-l’instance si celle-ci est postérieure à ce délai.
+d’enlever au tribunal la faculté d’allouer en outre, conformément à sa loi, une
+somme correspondant à tout ou partie des dépens et autres frais de procès exposés
+par le demandeur, intérêts compris. La disposition précédente ne s’applique pas
+lorsque le montant de l’indemnité allouée, non compris les dépens et autres frais de
+procès, ne dépasse pas la somme que le transporteur a offerte par écrit au demandeur
+dans un délai de six mois à dater du fait qui a causé le dommage ou avant l’introduction de l’instance si celle-ci est postérieure à ce délai.
 Art. 23
 
 Conversion des unités monétaires
@@ -577,6 +572,12 @@ dont la législation ne permet pas d’appliquer les dispositions du par. 1 du p
 article, peuvent, au moment de la ratification ou de l’adhésion, ou à tout moment par
 la suite, déclarer que la limite de responsabilité du transporteur prescrite à l’art. 21
 est fixée, dans les procédures judiciaires sur leur territoire, à la somme de 1 500 000
+9
+
+0.748.411
+
+Aviation
+
 unités monétaires par passager; 62 500 unités monétaires par passager pour ce qui
 concerne le par. 1 de l’art. 22; 15000 unités monétaires par passager pour ce qui
 concerne le par. 2 de l’art. 22; et 250 unités monétaires par kilogramme pour ce qui
@@ -585,23 +586,16 @@ milligrammes et demi d’or au titre de neuf cents millièmes de fin. Les sommes
 peuvent être converties dans la monnaie nationale concernée en chiffres ronds. La
 conversion de ces sommes en monnaie nationale s’effectuera conformément à la
 législation de l’Etat en cause.
-3 Le calcul mentionné dans la dernière phrase du par. 1 du présent article et la
-
-conversion mentionnée au par. 2 du présent article sont effectués de façon à exprimer en monnaie nationale de l’Etat partie la même valeur réelle, dans la mesure du
-possible, pour les montants prévus aux art. 21 et 22, que celle qui découlerait de
-l’application des trois premières phrases du par. 1 du présent article. Les Etats parties communiquent au dépositaire leur méthode de calcul conformément au par. 1 du
-présent article ou les résultats de la conversion conformément au par. 2 du présent
-article, selon le cas, lors du dépôt de leur instrument de ratification, d’acceptation ou
+3 Le calcul mentionné dans la dernière phrase du par. 1 du présent article et la conversion mentionnée au par. 2 du présent article sont effectués de façon à exprimer en
+monnaie nationale de l’Etat partie la même valeur réelle, dans la mesure du possible,
+pour les montants prévus aux art. 21 et 22, que celle qui découlerait de l’application
+des trois premières phrases du par. 1 du présent article. Les Etats parties communiquent au dépositaire leur méthode de calcul conformément au par. 1 du présent
+article ou les résultats de la conversion conformément au par. 2 du présent article,
+selon le cas, lors du dépôt de leur instrument de ratification, d’acceptation ou
 d’approbation de la présente Convention ou d’adhésion à celle-ci et chaque fois
 qu’un changement se produit dans cette méthode de calcul ou dans ces résultats.
 
-10
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
 Art. 24
-
-0.748.411
 
 Révision des limites
 
@@ -630,6 +624,12 @@ de toute révision.
 
 article est applicable à tout moment, à condition qu’un tiers des Etats parties exprime un souhait dans ce sens et à condition que le coefficient pour inflation visé au
 par. 1 soit supérieur à 30 % de ce qu’il était à la date de la révision précédente ou à
+10
+
+Unification de certaines règles relatives au transport aérien international. Conv.
+
+0.748.411
+
 la date d’entrée en vigueur de la présente Convention s’il n’y a pas eu de révision
 antérieure. Les révisions ultérieures selon la procédure décrite au par. 1 du présent
 article interviennent tous les cinq ans à partir de la fin de la cinquième année suivant
@@ -649,13 +649,7 @@ Toute clause tendant à exonérer le transporteur de sa responsabilité ou à é
 limite inférieure à celle qui est fixée dans la présente Convention est nulle et de nul
 effet, mais la nullité de cette clause n’entraîne pas la nullité du contrat qui reste
 soumis aux dispositions de la présente Convention.
-
-11
-
-0.748.411
 Art. 27
-
-Aviation
 
 Liberté de contracter
 
@@ -691,6 +685,12 @@ Préposés, mandataires – Montant total de la réparation
 1 Si une action est intentée contre un préposé ou un mandataire du transporteur à la
 
 suite d’un dommage visé par la présente Convention, ce préposé ou mandataire, s’il
+11
+
+0.748.411
+
+Aviation
+
 prouve qu’il a agi dans l’exercice de ses fonctions, pourra se prévaloir des conditions et des limites de responsabilité que peut invoquer le transporteur en vertu de la
 présente Convention.
 2 Le montant total de la réparation qui, dans ce cas, peut être obtenu du transporteur,
@@ -710,13 +710,6 @@ Délais de protestation
 
 destinataire constituera présomption, sauf preuve du contraire, que les bagages et
 marchandises ont été livrés en bon état et conformément au titre de transport ou aux
-
-12
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
-0.748.411
-
 indications consignées par les autres moyens visés à l’art. 3, par. 2, et à l’art. 4,
 par. 2.
 2 En
@@ -753,6 +746,12 @@ soin duquel le contrat a été conclu, soit devant le tribunal du lieu de destin
 subie par un passager, l’action en responsabilité peut être intentée devant l’un des
 tribunaux mentionnés au par. 1 du présent article ou, eu égard aux spécificités du
 transport aérien, sur le territoire d’un Etat partie où le passager a sa résidence principale et permanente au moment de l’accident et vers lequel ou à partir duquel le
+12
+
+Unification de certaines règles relatives au transport aérien international. Conv.
+
+0.748.411
+
 transporteur exploite des services de transport aérien, soit avec ses propres aéronefs,
 soit avec les aéronefs d’un autre transporteur en vertu d’un accord commercial, et
 dans lequel ce transporteur mène ses activités de transport aérien à partir de locaux
@@ -774,12 +773,7 @@ ne sera pas le facteur déterminant à cet égard.
 
 4 La procédure sera régie selon le droit du tribunal saisi de l’affaire.
 
-13
-
-0.748.411
 Art. 34
-
-Aviation
 
 Arbitrage
 
@@ -819,6 +813,12 @@ contrat ait trait à la partie du transport effectuée sous son contrôle.
 2 Au cas d’un tel transport, le passager ou ses ayants droit ne pourront recourir que
 
 contre le transporteur ayant effectué le transport au cours duquel l’accident ou le
+13
+
+0.748.411
+
+Aviation
+
 retard s’est produit, sauf dans le cas où, par stipulation expresse, le premier transporteur aura assuré la responsabilité pour tout le voyage.
 3 S’il s’agit de bagages ou de marchandises, le passager ou l’expéditeur aura recours
 
@@ -833,12 +833,6 @@ Droit de recours contre des tiers
 La présente Convention ne préjuge en aucune manière la question de savoir si la
 personne tenue pour responsable en vertu de ses dispositions a ou non un recours
 contre toute autre personne.
-
-14
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
-0.748.411
 
 Chapitre IV Transport intermodal
 Art. 38
@@ -868,7 +862,14 @@ présente Convention avec un passager ou un expéditeur ou avec une personne agi
 (ci-après dénommée «transporteur de fait») effectue, en vertu d’une autorisation
 donnée par le transporteur contractuel, tout ou partie du transport, mais n’est pas, en
 ce qui concerne cette partie, un transporteur successif au sens de la présente Convention. Cette autorisation est présumée, sauf preuve contraire.
+
+14
+
+Unification de certaines règles relatives au transport aérien international. Conv.
+
 Art. 40
+
+0.748.411
 
 Responsabilité respective du transporteur contractuel
 et du transporteur de fait
@@ -884,16 +885,10 @@ Attribution mutuelle
 1 Les actes et omissions du transporteur de fait ou de ses préposés et mandataires
 
 agissant dans l’exercice de leurs fonctions, relatifs au transport effectué par le transporteur de fait, sont réputés être également ceux du transporteur contractuel.
-2 Les actes et omissions du transporteur contractuel ou de ses préposés et mandatai-
+2 Les actes et omissions du transporteur contractuel ou de ses préposés et manda-
 
-res agissant dans l’exercice de leurs fonctions, relatifs au transport effectué par le
+taires agissant dans l’exercice de leurs fonctions, relatifs au transport effectué par le
 transporteur de fait, sont réputés être également ceux du transporteur de fait. Toutefois, aucun de ces actes ou omissions ne pourra soumettre le transporteur de fait à
-15
-
-0.748.411
-
-Aviation
-
 une responsabilité dépassant les montants prévus aux art. 21, 22, 23 et 24. Aucun
 accord spécial aux termes duquel le transporteur contractuel assume des obligations
 que n’impose pas la présente Convention, aucune renonciation à des droits ou
@@ -926,6 +921,12 @@ Cumul de la réparation
 En ce qui concerne le transport effectué par le transporteur de fait, le montant total
 de la réparation qui peut être obtenu de ce transporteur, du transporteur contractuel
 et de leurs préposés et mandataires quand ils ont agi dans l’exercice de leurs fonctions, ne peut pas dépasser l’indemnité la plus élevée qui peut être mise à charge soit
+15
+
+0.748.411
+
+Aviation
+
 du transporteur contractuel, soit du transporteur de fait, en vertu de la présente
 Convention, sous réserve qu’aucune des personnes mentionnées dans le présent
 article ne puisse être tenue pour responsable au-delà de la limite applicable à cette
@@ -940,14 +941,7 @@ est intentée contre l’un seulement de ces transporteurs, ledit transporteur a
 droit d’appeler l’autre transporteur en intervention devant le tribunal saisi, les effets
 de cette intervention ainsi que la procédure qui lui est applicable étant réglés par la
 loi de ce tribunal.
-
-16
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
 Art. 46
-
-0.748.411
 
 Juridiction annexe
 
@@ -982,7 +976,14 @@ Sont nulles et de nul effet toutes clauses du contrat de transport et toutes con
 particulières antérieures au dommage par lesquelles les parties dérogeraient aux
 règles de la présente Convention soit par une détermination de la loi applicable, soit
 par une modification des règles de compétence.
+
+16
+
+Unification de certaines règles relatives au transport aérien international. Conv.
+
 Art. 50
+
+0.748.411
 
 Assurance
 
@@ -997,13 +998,7 @@ Transport effectué dans des circonstances extraordinaires
 Les dispositions des art. 3 à 5, 7 et 8 relatives aux titres de transport ne sont pas
 applicables au transport effectué dans des circonstances extraordinaires en dehors de
 toute opération normale de l’exploitation d’un transporteur.
-
-17
-
-0.748.411
 Art. 52
-
-Aviation
 
 Définition du terme «jour»
 
@@ -1038,6 +1033,13 @@ d’intégration économique qui l’ont signée.
 4 Tout Etat ou organisation régionale d’intégration économique qui ne signe pas la
 
 présente Convention peut l’accepter, l’approuver ou y adhérer à tout moment.
+
+17
+
+0.748.411
+
+Aviation
+
 5 Les instruments de ratification d’acceptation, d’approbation ou d’adhésion seront
 
 déposés auprès de l’Organisation de l’aviation civile internationale, qui est désignée
@@ -1052,13 +1054,6 @@ seront pas comptés aux fins du présent paragraphe.
 
 nomique, la présente Convention prendra effet soixante jours après la date du dépôt
 d’un instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-
-18
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
-0.748.411
-
 8 Le dépositaire notifiera rapidement à tous les signataires et à tous les Etats parties:
 
 a)
@@ -1101,7 +1096,8 @@ La présente Convention l’emporte sur toutes règles s’appliquant au transpo
 1.
 
 9
-10
+
+18
 
 entre Etats parties à la présente Convention du fait que ces Etats sont communément parties aux instruments suivants:
 a) Convention pour l’unification de certaines règles relatives au transport
@@ -1109,32 +1105,33 @@ aérien international, signée à Varsovie le 12 octobre 1929 (appelée ciaprès
 b) Protocole portant modification de la Convention pour l’unification de
 certaines règles relatives au transport aérien international9 signée à Varsovie le 12 octobre 1929, fait à La Haye le 28 septembre 1955 (appelé
 ci-après le Protocole de La Haye);
-c) Convention complémentaire à la Convention de Varsovie, pour l’unification de certaines règles relatives au transport aérien international
-effectué par une personne autre que le transporteur contractuel10, signée
-à Guadalajara le 18 septembre 1961 (appelée ci-après la Convention de
-Guadalajara);
-d) Protocole portant modification de la Convention pour l’unification de
-certaines règles relatives au transport aérien international signée à Varsovie le 12 octobre 1929 amendée par le protocole fait à La Haye le
-28 septembre 1955, signé à Guatemala le 8 mars 1971 (appelé ci-après
-le Protocole de Guatemala);
 
 RS 0.748.410.1
-RS 0.748.410.2
 
-19
+Unification de certaines règles relatives au transport aérien international. Conv.
 
-0.748.411
+c)
 
-Aviation
+d)
 
 e)
-
-Protocoles additionnels nos 1 à 311 et Protocole de Montréal n° 4 portant modification de la Convention de Varsovie amendée par le Protocole de La Haye ou par la Convention de Varsovie amendée par le Protocole de La Haye et par le Protocole de Guatemala, signés à Montréal
-le 25 septembre 1975 (appelés ci-après les Protocoles de Montréal); ou
 
 2.
 
 Art. 56
+
+0.748.411
+
+Convention complémentaire à la Convention de Varsovie, pour l’unification de certaines règles relatives au transport aérien international
+effectué par une personne autre que le transporteur contractuel10, signée
+à Guadalajara le 18 septembre 1961 (appelée ci-après la Convention de
+Guadalajara);
+Protocole portant modification de la Convention pour l’unification de
+certaines règles relatives au transport aérien international signée à Varsovie le 12 octobre 1929 amendée par le protocole fait à La Haye le
+28 septembre 1955, signé à Guatemala le 8 mars 1971 (appelé ci-après
+le Protocole de Guatemala);
+Protocoles additionnels nos 1 à 311 et Protocole de Montréal n° 4 portant modification de la Convention de Varsovie amendée par le Protocole de La Haye ou par la Convention de Varsovie amendée par le Protocole de La Haye et par le Protocole de Guatemala, signés à Montréal
+le 25 septembre 1975 (appelés ci-après les Protocoles de Montréal); ou
 
 dans le territoire de tout Etat partie à la présente Convention du fait que cet
 Etat est partie à un ou plusieurs des instruments mentionnés aux al. a) à e)
@@ -1143,9 +1140,8 @@ Etats possédant plus d’un régime juridique
 
 1 Si un Etat comprend deux unités territoriales ou davantage dans lesquelles des
 
-régimes juridiques différents s’appliquent aux questions régies par la présente
-Convention, il peut, au moment de la signature, de la ratification, de l’acceptation,
-de l’approbation ou de l’adhésion, déclarer que ladite convention s’applique à toutes
+régimes juridiques différents s’appliquent aux questions régies par la présente Convention, il peut, au moment de la signature, de la ratification, de l’acceptation, de
+l’approbation ou de l’adhésion, déclarer que ladite convention s’applique à toutes
 ses unités territoriales ou seulement à l’une ou plusieurs d’entre elles et il peut à tout
 moment modifier cette déclaration en en soumettant une nouvelle.
 2 Toute déclaration de ce genre est communiquée au dépositaire et indique expres-
@@ -1169,6 +1165,19 @@ Réserves
 Aucune réserve ne peut être admise à la présente Convention, si ce n’est qu’un Etat
 partie peut à tout moment déclarer, par notification adressée au dépositaire, que la
 présente Convention ne s’applique pas:
+
+10
+11
+
+RS 0.748.410.2
+RS 0.748.410.3, 0.748.410.4, 0.748.410.6
+
+19
+
+0.748.411
+
+Aviation
+
 a)
 
 aux transports aériens internationaux effectués et exploités directement par
@@ -1183,17 +1192,6 @@ Etat partie et dont la capacité entière a été réservée par ces autorités 
 le compte de celles-ci.
 
 En foi de quoi, les plénipotentiaires soussignés, dûment autorisés, ont signé la présente Convention.
-
-11
-
-20
-
-RS 0.748.410.3, 0.748.410.4, 0.748.410.6
-
-Unification de certaines règles relatives au transport aérien international. Conv.
-
-0.748.411
-
 Fait à Montréal le 28e jour du mois de mai de l’an mil neuf cent quatre-vingt-dixneuf dans les langues française, anglaise, arabe, chinoise, espagnole et russe, tous les
 textes faisant également foi. La présente Convention restera déposée aux archives de
 l’Organisation de l’aviation civile internationale, et le dépositaire en transmettra des
@@ -1202,13 +1200,13 @@ Protocole de La Haye, à la Convention de Guadalajara, au Protocole de Guatemala
 et aux Protocoles de Montréal.
 (Suivent les signatures)
 
-21
+20
+
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 0.748.411
 
-Aviation
-
-Champ d’application le 3 juillet 201412
+Champ d’application le 17 novembre 201512
 Etats parties
 
 Ratification
@@ -1222,11 +1220,13 @@ Argentine*
 Arménie
 Australie
 Autriche*
+Azerbaïdjan*
 Bahreïn
 Barbade
 Belgique*
 Belize
 Bénin
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
@@ -1236,22 +1236,20 @@ Cameroun
 Canada*
 Cap-Vert
 Chili*
-Chinea
+Chine a
 Macao
 Chypre
 Colombie
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
-Danemarkb
+Danemark b
 Egypte
 El Salvador
-Emirats arabes unis
-Equateur
-Espagne*
-Estonie
 
 22 novembre
 20 octobre
@@ -1261,11 +1259,13 @@ Estonie
 16 avril
 25 novembre
 29 avril
+10 février
 2 février
 2 janvier
 29 avril
 28 mai
 30 mars
+6 mai
 9 mars
 28 mars
 19 mai
@@ -1280,21 +1280,17 @@ Estonie
 20 novembre
 28 mars
 19 décembre
+21 juillet
 30 octobre
 9 juin
+4 février
 23 janvier
 14 octobre
 29 avril
 24 février
 7 novembre
-7 juillet
-27 juin
-29 avril
-10 avril
 
 12
-
-22
 
 Entrée en vigueur
 
@@ -1306,11 +1302,13 @@ Entrée en vigueur
 2010
 2008
 2004 A
+2015 A
 2001 A
 2002 A
 2004
 1999
 2004
+2015
 2007 A
 2001 A
 2006
@@ -1325,17 +1323,15 @@ Entrée en vigueur
 2002 A
 2003
 2011 A
+2014 A
 2007 A
 2011
+2015
 2008 A
 2005
 2004
 2005 A
 2007 A
-2000 A
-2006 A
-2004
-2003
 
 21 janvier
 19 décembre
@@ -1345,11 +1341,13 @@ Entrée en vigueur
 15 juin
 24 janvier
 28 juin
+11 avril
 4 novembre
 4 novembre
 28 juin
 4 novembre
 29 mai
+5 juillet
 8 mai
 4 novembre
 18 juillet
@@ -1364,17 +1362,15 @@ Entrée en vigueur
 4 novembre
 4 novembre
 17 février
+19 septembre
 29 décembre
 8 août
+5 avril
 23 mars
 13 décembre
 28 juin
 25 avril
 6 janvier
-4 novembre
-26 août
-28 juin
-4 novembre
 
 2007
 2004
@@ -1384,11 +1380,13 @@ Entrée en vigueur
 2010
 2009
 2004
+2015
 2003
 2003
 2004
 2003
 2004
+2015
 2007
 2003
 2006
@@ -1403,30 +1401,36 @@ Entrée en vigueur
 2003
 2003
 2012
+2014
 2007
 2011
+2015
 2008
 2005
 2004
 2005
 2008
-2003
-2006
-2004
-2003
 
 RO 2005 4415, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321,
-2014 2389.
+2014 2389, 2015 5993.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Unification de certaines règles relatives au transport aérien international. Conv.
+21
+
+0.748.411
+
+Aviation
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Emirats arabes unis
+Equateur
+Espagne*
+Estonie
 Etats-Unis*
 Ethiopie
 Finlande*
@@ -1435,16 +1439,19 @@ Gabon
 Gambie
 Géorgie
 Grèce
+Guinée équatoriale
+Guyana
 Hongrie
 Iles Cook
 Inde
 Irlande
 Islande
-Israël
+Israël*
 Italie
 Jamaïque
 Japon*
 Jordanie
+Kazakhstan
 Kenya
 Koweït
 Lettonie
@@ -1462,17 +1469,14 @@ Mexique
 Moldova
 Monaco
 Mongolie
-Monténégro
+Monténégro*
 Mozambique
 Namibie
-Nigéria
-Norvège
-Nouvelle-Zélande
-Tokelau
-Oman
-Pakistan
-Panama
 
+7 juillet
+27 juin
+29 avril
+10 avril
 5 septembre
 23 avril
 29 avril
@@ -1481,6 +1485,8 @@ Panama
 10 mars
 20 décembre
 22 juillet
+18 septembre
+23 décembre
 8 novembre
 22 mai
 1er mai
@@ -1491,6 +1497,7 @@ Panama
 7 juillet
 20 juin
 12 avril
+2 juillet
 7 janvier
 11 juin
 17 décembre
@@ -1511,18 +1518,15 @@ Panama
 15 janvier
 27 janvier
 27 septembre
-10 mai
-29 avril
-18 novembre
-18 novembre
-28 mai
-19 décembre
-13 septembre
 
-0.748.411
+22
 
 Entrée en vigueur
 
+2000 A
+2006 A
+2004
+2003
 2003
 2014 A
 2004
@@ -1531,6 +1535,8 @@ Entrée en vigueur
 2004 A
 2010 A
 2002
+2015
+2014 A
 2004 A
 2007 A
 2009 A
@@ -1541,6 +1547,7 @@ Entrée en vigueur
 2009
 2000 A
 2002
+2015 A
 2002
 2002
 2004 A
@@ -1561,14 +1568,11 @@ Entrée en vigueur
 2010 A
 2014
 2001
-2002
-2004 A
-2002
-2002
-2007 A
-2006
-2002
 
+4 novembre
+26 août
+28 juin
+4 novembre
 4 novembre
 22 juin
 28 juin
@@ -1577,6 +1581,8 @@ Entrée en vigueur
 9 mai
 18 février
 4 novembre
+17 novembre
+21 février
 7 janvier
 21 juillet
 30 juin
@@ -1587,6 +1593,7 @@ Entrée en vigueur
 5 septembre
 4 novembre
 4 novembre
+31 août
 4 novembre
 4 novembre
 15 février
@@ -1607,14 +1614,11 @@ Entrée en vigueur
 16 mars
 27 mars
 4 novembre
-4 novembre
-28 juin
-4 novembre
-4 novembre
-27 juillet
-17 février
-4 novembre
 
+2003
+2006
+2004
+2003
 2003
 2014
 2004
@@ -1623,6 +1627,8 @@ Entrée en vigueur
 2004
 2011
 2003
+2015
+2015
 2005
 2007
 2009
@@ -1633,6 +1639,7 @@ Entrée en vigueur
 2009
 2003
 2003
+2015
 2003
 2003
 2005
@@ -1653,27 +1660,25 @@ Entrée en vigueur
 2010
 2014
 2003
-2003
-2004
-2003
-2003
-2007
-2007
-2003
-23
 
-0.748.411
-
-Aviation
+Unification de certaines règles relatives au transport aérien international. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Nigéria
+Norvège
+Nouvelle-Zélande
+Tokelau
+Oman
+Pakistan
+Panama
 Paraguay
 Pays-Bas*
 Pérou
+Philippines*
 Pologne
 Portugal
 Qatar*
@@ -1681,6 +1686,7 @@ République dominicaine
 République tchèque*
 Roumanie
 Royaume-Uni
+Rwanda
 Saint-Vincent-et-les Grenadines
 Serbie
 Seychelles
@@ -1692,15 +1698,23 @@ Suisse
 Syrie
 Tanzanie
 Tonga
-Turquie
+Turquie*
 Ukraine
 Union européenne*
 Uruguay
 Vanuatu
 
+10 mai
+29 avril
+18 novembre
+18 novembre
+28 mai
+19 décembre
+13 septembre
 29 mars
 29 avril
 11 avril
+19 octobre
 17 janvier
 28 février
 15 novembre
@@ -1708,6 +1722,7 @@ Vanuatu
 16 novembre
 20 mars
 29 avril
+20 octobre
 29 mars
 3 février
 13 septembre
@@ -1725,18 +1740,21 @@ Vanuatu
 4 février
 9 novembre
 
-*
-
-a
-b
-
-24
+0.748.411
 
 Entrée en vigueur
 
+2002
+2004 A
+2002
+2002
+2007 A
+2006
+2002
 2001
 2004
 2002
+2015 A
 2006
 2003
 2004 A
@@ -1744,6 +1762,7 @@ Entrée en vigueur
 2000
 2001
 2004
+2015 A
 2004 A
 2010 A
 2010 A
@@ -1764,6 +1783,14 @@ Entrée en vigueur
 4 novembre
 28 juin
 4 novembre
+4 novembre
+27 juillet
+17 février
+4 novembre
+4 novembre
+28 juin
+4 novembre
+18 décembre
 18 mars
 4 novembre
 14 janvier
@@ -1771,6 +1798,7 @@ Entrée en vigueur
 4 novembre
 4 novembre
 28 juin
+19 décembre
 28 mai
 4 avril
 12 novembre
@@ -1791,6 +1819,14 @@ Entrée en vigueur
 2003
 2004
 2003
+2003
+2007
+2007
+2003
+2003
+2004
+2003
+2015
 2006
 2003
 2005
@@ -1798,6 +1834,7 @@ Entrée en vigueur
 2003
 2003
 2004
+2015
 2004
 2010
 2010
@@ -1815,10 +1852,18 @@ Entrée en vigueur
 2008
 2006
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
-consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale
-(OACI): www.icao.int ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.
-La convention ne s’applique pas aux Iles Féroé.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français ou en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): www.icao.int/secretariat/legal > TreatyCollection > Current lists of
+parties to multilateral air law treaties ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
+a La Convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.
+b La Convention ne s’applique pas aux Iles Féroé.
+
+23
+
+0.748.411
+
+24
+
+Aviation
