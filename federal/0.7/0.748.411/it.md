@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2014-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20140703/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20140703-it-pdf-a.pdf"
+version: "2015-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20151117/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20151117-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,14 @@ Approvata dall’Assemblea federale il 17 dicembre 20042
 Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005
 Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 3 luglio 2014)
+(Stato 17 novembre 2015)
 
 Gli Stati parte alla presente Convenzione,
 riconoscendo il significativo contributo che la Convenzione per l’unificazione di
 alcune norme sul trasporto aereo internazionale, firmata a Varsavia il 12 ottobre
-1929 3 , nel seguito denominata «Convenzione di Varsavia», e gli altri strumenti
-collegati hanno dato all’armonizzazione del diritto privato internazionale in materia di
-navigazione aerea,
+19293, nel seguito denominata «Convenzione di Varsavia», e gli altri strumenti
+collegati hanno dato all’armonizzazione del diritto privato internazionale in materia
+di navigazione aerea,
 riconoscendo la necessità di adeguare e rifondere la Convenzione di Varsavia e gli
 strumenti collegati in un unico testo,
 riconoscendo l’importanza di tutelare gli interessi degli utenti del trasporto aereo
@@ -38,14 +38,14 @@ riaffermando l’auspicabilità di un ordinato sviluppo delle operazioni di tras
 aereo internazionale e del regolare traffico di passeggeri, bagagli e merci in conformità con i principi e gli obiettivi della Convenzione sull’aviazione civile internazionale conclusa a Chicago il 7 dicembre 19444,
 convinti che l’azione collettiva degli Stati intesa all’ulteriore armonizzazione e
 codificazione di alcune norme che regolano il trasporto aereo internazionale per
-mezzo di una nuova convenzione rappresenti il mezzo più idoneo a realizzare il giusto
-equilibrio degli interessi,
+mezzo di una nuova convenzione rappresenti il mezzo più idoneo a realizzare il
+giusto equilibrio degli interessi,
 hanno convenuto quanto segue:
 
 RU 2005 4395; FF 2004 2535
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 2005 4393
 3
@@ -68,22 +68,23 @@ Campo di applicazione
 
 bagagli o merci, effettuato con aeromobile a titolo oneroso. Essa si applica altresì ai
 trasporti con aeromobile effettuati a titolo gratuito da un’impresa di trasporto aereo.
-2 Ai fini della presente Convenzione l’espressione trasporto internazionale indica ogni
-trasporto in cui, a seguito di accordo tra le parti, il luogo di partenza e il luogo di
-arrivo, che vi sia o no interruzione di trasporto o trasbordo, sono situati o sul territorio
-di due Stati parte o sul territorio di un medesimo Stato parte qualora sia previsto uno
-scalo sul territorio di un altro Stato, anche se tale Stato non è uno Stato parte. Ai fini
-della presente Convenzione non si considera trasporto internazionale il trasporto tra
-due punti del territorio di un medesimo Stato parte senza scalo concordato sul territorio di un altro Stato.
-3 Ai fini della presente Convenzione il trasporto effettuato da più vettori successivi si
-presume costituire un unico trasporto qualora le parti lo abbiano considerato come
-un’unica operazione, indipendentemente dal fatto che sia stato stipulato per mezzo di
-un unico contratto o per mezzo di più contratti e il suo carattere internazionale non
-viene meno per il solo fatto che un contratto o più contratti debbano essere eseguiti
-integralmente sul territorio di un medesimo Stato.
-4 La presente Convenzione si applica anche al trasporto di cui al capitolo V, fatte salve
+2 Ai fini della presente Convenzione l’espressione trasporto internazionale indica
 
-le disposizioni ivi previste.
+ogni trasporto in cui, a seguito di accordo tra le parti, il luogo di partenza e il luogo
+di arrivo, che vi sia o no interruzione di trasporto o trasbordo, sono situati o sul
+territorio di due Stati parte o sul territorio di un medesimo Stato parte qualora sia
+previsto uno scalo sul territorio di un altro Stato, anche se tale Stato non è uno Stato
+parte. Ai fini della presente Convenzione non si considera trasporto internazionale il
+trasporto tra due punti del territorio di un medesimo Stato parte senza scalo concordato sul territorio di un altro Stato.
+3 Ai fini della presente Convenzione il trasporto effettuato da più vettori successivi
+si presume costituire un unico trasporto qualora le parti lo abbiano considerato come
+un’unica operazione, indipendentemente dal fatto che sia stato stipulato per mezzo
+di un unico contratto o per mezzo di più contratti e il suo carattere internazionale
+non viene meno per il solo fatto che un contratto o più contratti debbano essere
+eseguiti integralmente sul territorio di un medesimo Stato.
+4 La presente Convenzione si applica anche al trasporto di cui al capitolo V, fatte
+
+salve le disposizioni ivi previste.
 Art. 2
 
 Trasporto effettuato dallo Stato e trasporto di effetti postali
@@ -131,26 +132,25 @@ una dichiarazione scritta contenente le indicazioni in esso registrate.
 3 Il vettore rilascia al passeggero uno scontrino identificativo per ogni bagaglio
 
 consegnato.
-4 Al passeggero deve essere consegnato un avviso scritto nel quale sia specificato che
+4 Al passeggero deve essere consegnato un avviso scritto nel quale sia specificato
 
-la responsabilità del vettore per morte o lesione, per distruzione, perdita o deterioramento del bagaglio o per ritardo è soggetta alla presente Convenzione, qualora
+che la responsabilità del vettore per morte o lesione, per distruzione, perdita o deterioramento del bagaglio o per ritardo è soggetta alla presente Convenzione, qualora
 applicabile.
 5 L’inosservanza delle disposizioni di cui ai paragrafi precedenti non pregiudica
 
 l’esistenza né la validità del contratto di trasporto, il quale resta comunque soggetto
-alle norme della presente Convenzione, ivi comprese quelle concernenti la limitazione
-della responsabilità.
+alle norme della presente Convenzione, ivi comprese quelle concernenti la limitazione della responsabilità.
 Art. 4
 
 Merci
 
 1 Per il trasporto di merci viene emessa una lettera di trasporto aereo.
-2 In sostituzione della lettera di trasporto aereo è ammesso l’impiego di qualsiasi altro
-mezzo che attesti le indicazioni relative al trasporto da eseguire. Qualora venga
+2 In sostituzione della lettera di trasporto aereo è ammesso l’impiego di qualsiasi
+
+altro mezzo che attesti le indicazioni relative al trasporto da eseguire. Qualora venga
 utilizzato uno di tali mezzi il vettore rilascia al mittente, a richiesta di quest’ultimo,
 una ricevuta di carico che permetta l’identificazione della spedizione e l’accesso alle
 indicazioni in esso registrate.
-
 Art. 5
 
 Contenuto della lettera di trasporto aereo o della ricevuta di carico
@@ -189,17 +189,17 @@ Aviazione
 Descrizione della lettera di trasporto aereo
 
 1 La lettera di trasporto aereo viene emessa dal mittente in tre esemplari originali.
-2 Il primo originale porta l’indicazione «per il vettore» e viene firmato dal mittente. Il
+2 Il primo originale porta l’indicazione «per il vettore» e viene firmato dal mittente.
 
-secondo originale porta l’indicazione «per il destinatario» e viene firmato dal mittente
-e dal vettore. Il terzo originale è firmato dal vettore e da questo consegnato al mittente
-dopo aver preso in consegna la merce.
-3 La firma del vettore e quella del mittente possono essere stampate o sostituite da un
+Il secondo originale porta l’indicazione «per il destinatario» e viene firmato dal
+mittente e dal vettore. Il terzo originale è firmato dal vettore e da questo consegnato
+al mittente dopo aver preso in consegna la merce.
+3 La firma del vettore e quella del mittente possono essere stampate o sostituite da
 
-timbro.
-4 Se, a richiesta del mittente, il vettore emette la lettera di trasporto aereo, si considera,
+un timbro.
+4 Se, a richiesta del mittente, il vettore emette la lettera di trasporto aereo, si conside-
 
-sino a prova contraria, che egli abbia agito in nome del mittente.
+ra, sino a prova contraria, che egli abbia agito in nome del mittente.
 Art. 8
 
 Documentazione per colli multipli
@@ -213,8 +213,7 @@ aereo distinte;
 b)
 
 il mittente ha il diritto di chiedere al vettore di rilasciargli ricevute di carico
-distinte quando vengano utilizzati gli altri mezzi di cui all’articolo 4 paragrafo
-2.
+distinte quando vengano utilizzati gli altri mezzi di cui all’articolo 4 paragrafo 2.
 
 Art. 9
 
@@ -230,21 +229,20 @@ Responsabilità per le indicazioni contenute nella documentazione
 1 Il
 
 mittente è responsabile dell’esattezza delle indicazioni e delle dichiarazioni
-relative alla merce inserite da lui o in suo nome nella lettera di trasporto aereo, nonché
-di quelle fornite da lui o in suo nome al vettore perché siano inserite nella ricevuta di
-carico o per la registrazione con gli altri mezzi di cui all’articolo 4 paragrafo 2. Quanto
-disposto nel presente articolo si applica anche quando la persona che agisce in nome
-del mittente sia anche l’agente del vettore.
+relative alla merce inserite da lui o in suo nome nella lettera di trasporto aereo,
+nonché di quelle fornite da lui o in suo nome al vettore perché siano inserite nella
+ricevuta di carico o per la registrazione con gli altri mezzi di cui all’articolo 4 paragrafo 2. Quanto disposto nel presente articolo si applica anche quando la persona
+che agisce in nome del mittente sia anche l’agente del vettore.
 2 Il mittente risponde di ogni danno subito dal vettore o da ogni altra persona nei cui
 
 confronti questi sia responsabile a motivo delle indicazioni e dichiarazioni irregolari,
 inesatte o incomplete fornite da lui o in suo nome.
-3 Salvo quanto disposto ai paragrafi 1 e 2, il vettore risponde di ogni danno subìto dal
+3 Salvo quanto disposto ai paragrafi 1 e 2, il vettore risponde di ogni danno subìto
 
-mittente o da ogni altra persona nei cui confronti questi sia responsabile a motivo delle
-indicazioni e dichiarazioni irregolari, inesatte o incomplete inserite da lui o in suo
-nome nella ricevuta di carico o nei dati registrati con gli altri mezzi di cui all’articolo 4
-paragrafo 2.
+dal mittente o da ogni altra persona nei cui confronti questi sia responsabile a motivo
+delle indicazioni e dichiarazioni irregolari, inesatte o incomplete inserite da lui o in
+suo nome nella ricevuta di carico o nei dati registrati con gli altri mezzi di cui
+all’articolo 4 paragrafo 2.
 
 4
 
@@ -256,26 +254,25 @@ Art. 11
 
 Efficacia probatoria della documentazione
 
-1 La lettera di trasporto aereo o la ricevuta di carico fanno fede, sino a prova contraria,
+1 La lettera di trasporto aereo o la ricevuta di carico fanno fede, sino a prova contra-
 
-della conclusione del contratto, della presa in consegna della merce e delle condizioni
-di trasporto che vi figurano.
+ria, della conclusione del contratto, della presa in consegna della merce e delle
+condizioni di trasporto che vi figurano.
 2 Le dichiarazioni contenute nella lettera di trasporto aereo o nella ricevuta di carico,
 
 relative al peso, alle dimensioni e all’imballaggio della merce, nonché al numero dei
 colli, fanno fede sino a prova contraria. Quelle relative alla quantità, al volume e allo
 stato della merce non costituiscono prova contro il vettore a meno che siano state
-verificate dal vettore stesso alla presenza del mittente, e la verifica consti dalla lettera
-di trasporto aereo o dalla ricevuta di carico, ovvero si riferiscano allo stato apparente
-della merce.
+verificate dal vettore stesso alla presenza del mittente, e la verifica consti dalla
+lettera di trasporto aereo o dalla ricevuta di carico, ovvero si riferiscano allo stato
+apparente della merce.
 Art. 12
 
 Diritto di disporre della merce
 
 1 Il mittente ha il diritto, a condizione di adempiere a tutti gli obblighi risultanti dal
 
-contratto di trasporto, di disporre della merce, sia ritirandola all’aeroporto di partenza
-o di destinazione, sia facendola sostare in corso di rotta in caso di atterraggio, sia
+contratto di trasporto, di disporre della merce, sia ritirandola all’aeroporto di partenza o di destinazione, sia facendola sostare in corso di rotta in caso di atterraggio, sia
 ordinandone la consegna nel luogo di destinazione o in corso di rotta ad un destinatario diverso da quello originariamente indicato, sia chiedendone la restituzione
 all’aeroporto di partenza, purché l’esercizio di tale diritto non rechi pregiudizio né al
 vettore, né agli altri mittenti, salvo l’obbligo di rimborsare le spese che ne risultino.
@@ -303,11 +300,9 @@ dovuti e previa esecuzione delle condizioni di trasporto.
 2 Salvo diverso accordo tra le parti, è obbligo del vettore avvertire il destinatario al
 
 momento dell’arrivo della merce.
-3 Se la perdita della merce viene riconosciuta dal vettore o se, decorsi sette giorni dalla
+3 Se la perdita della merce viene riconosciuta dal vettore o se, decorsi sette giorni
 
-data in cui sarebbe dovuta arrivare, la merce non è ancora giunta a destinazione, il
-destinatario può far valere nei confronti del vettore i diritti nascenti dal contratto di
-trasporto.
+dalla data in cui sarebbe dovuta arrivare, la merce non è ancora giunta a destinazione, il destinatario può far valere nei confronti del vettore i diritti nascenti dal contratto di trasporto.
 
 5
 
@@ -320,8 +315,8 @@ Tutela dei diritti del mittente e del destinatario
 
 Il mittente e il destinatario possono far valere tutti i diritti che sono loro conferiti
 rispettivamente dagli articoli 12 e 13, ciascuno in proprio nome, sia che agiscano per
-proprio conto che per conto altrui, a condizione di adempiere gli obblighi derivanti dal
-contratto di trasporto.
+proprio conto che per conto altrui, a condizione di adempiere gli obblighi derivanti
+dal contratto di trasporto.
 Art. 15
 
 Rapporti tra il mittente e il destinatario o rapporti reciproci tra terzi
@@ -340,8 +335,7 @@ Formalità doganali, di polizia o imposte da altre autorità pubbliche
 1 Il mittente è tenuto a fornire le informazioni e i documenti che sono necessari
 
 all’espletamento delle formalità doganali, di polizia o imposte da altre autorità
-pubbliche prima della consegna della merce al destinatario. Il mittente è responsabile
-nei confronti del vettore di tutti i danni derivanti dalla omissione, irregolarità o
+pubbliche prima della consegna della merce al destinatario. Il mittente è responsabile nei confronti del vettore di tutti i danni derivanti dalla omissione, irregolarità o
 inesattezza di tali informazioni o documenti, salvo che il danno sia imputabile al
 vettore ovvero ai suoi dipendenti o incaricati.
 2 Il vettore non è tenuto a verificare l’esattezza e la completezza delle informazioni e
@@ -364,22 +358,21 @@ operazioni di imbarco o di sbarco.
 mento dei bagagli consegnati, per il fatto stesso che l’evento che ha causato la
 distruzione, la perdita o il deterioramento si è prodotto a bordo dell’aeromobile
 oppure nel corso di qualsiasi periodo durante il quale il vettore aveva in custodia i
-bagagli consegnati. Tuttavia la responsabilità del vettore è esclusa se e nella misura in
-cui il danno derivi esclusivamente dalla natura dei bagagli o da difetto o vizio
+bagagli consegnati. Tuttavia la responsabilità del vettore è esclusa se e nella misura
+in cui il danno derivi esclusivamente dalla natura dei bagagli o da difetto o vizio
 intrinseco. Nel caso di bagagli non consegnati, compresi gli oggetti personali, il
 vettore è responsabile qualora il danno derivi da sua colpa ovvero da colpa dei suoi
 dipendenti o incaricati.
-3 Se il vettore riconosce la perdita del bagaglio consegnato, ovvero qualora il bagaglio
+3 Se il vettore riconosce la perdita del bagaglio consegnato, ovvero qualora il baga-
 
-consegnato non sia ancora giunto a destinazione entro ventuno giorni dalla data
+glio consegnato non sia ancora giunto a destinazione entro ventuno giorni dalla data
 6
 
 Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
-prevista, il passeggero può far valere nei confronti del vettore i diritti che gli derivano
-dal contratto di trasporto.
+prevista, il passeggero può far valere nei confronti del vettore i diritti che gli derivano dal contratto di trasporto.
 4 Salvo diversa disposizione, nella presente Convenzione il termine «bagagli» indica
 
 sia i bagagli consegnati che quelli non consegnati.
@@ -389,8 +382,7 @@ Danni alla merce
 
 1 Il vettore è responsabile del danno risultante dalla distruzione, perdita o deteriora-
 
-mento della merce per il fatto stesso che l’evento che ha causato il danno si è prodotto
-nel corso del trasporto aereo.
+mento della merce per il fatto stesso che l’evento che ha causato il danno si è prodotto nel corso del trasporto aereo.
 2 Il deterioramento della merce deriva esclusivamente da uno o più fatti seguenti:
 
 a)
@@ -410,25 +402,26 @@ d)
 
 un atto dell’autorità pubblica compiuto in relazione all’entrata, uscita o transito della merce.
 
-3 Il trasporto aereo ai sensi del paragrafo 1 comprende il periodo nel corso del quale la
-merce si trova sotto la custodia del vettore.
+3 Il trasporto aereo ai sensi del paragrafo 1 comprende il periodo nel corso del quale
+
+la merce si trova sotto la custodia del vettore.
 4 Il periodo del trasporto aereo non comprende alcun trasporto terrestre, marittimo o
 
 fluviale effettuato al di fuori di un aerodromo. Tuttavia, quando un tale trasporto
-venga effettuato in esecuzione del contratto di trasporto aereo al fine del carico, della
-consegna o del trasbordo, si presume, salvo prova contraria, che qualsiasi danno
-risulti da un evento intervenuto nel corso del trasporto aereo. Se il vettore, senza il
-consenso del mittente, esegue il trasporto in tutto o in parte con un mezzo diverso da
-quello aereo concordato dalle parti, tale trasporto si presume effettuato nel corso del
-trasporto aereo.
+venga effettuato in esecuzione del contratto di trasporto aereo al fine del carico,
+della consegna o del trasbordo, si presume, salvo prova contraria, che qualsiasi
+danno risulti da un evento intervenuto nel corso del trasporto aereo. Se il vettore,
+senza il consenso del mittente, esegue il trasporto in tutto o in parte con un mezzo
+diverso da quello aereo concordato dalle parti, tale trasporto si presume effettuato
+nel corso del trasporto aereo.
 Art. 19
 
 Ritardo
 
 Il vettore è responsabile del danno derivante da ritardo nel trasporto aereo di passeggeri, bagagli o merci. Tuttavia il vettore non è responsabile per i danni da ritardo se
-dimostri che egli stesso e i propri dipendenti e incaricati hanno adottato tutte le misure
-necessarie e possibili, secondo la normale diligenza, per evitare il danno oppure che
-era loro impossibile adottarle.
+dimostri che egli stesso e i propri dipendenti e incaricati hanno adottato tutte le
+misure necessarie e possibili, secondo la normale diligenza, per evitare il danno
+oppure che era loro impossibile adottarle.
 Art. 20
 
 Esonero
@@ -445,9 +438,8 @@ subita da quest’ultimo, il vettore è parimenti esonerato in tutto o in parte 
 
 Aviazione
 
-responsabilità nella misura in cui dimostri che tale passeggero ha provocato il danno o
-vi ha contribuito per negligenza, atto illecito o omissione. Questo articolo si applica a
-tutte le norme in tema di responsabilità contenute nella presente Convenzione,
+responsabilità nella misura in cui dimostri che tale passeggero ha provocato il danno
+o vi ha contribuito per negligenza, atto illecito o omissione. Questo articolo si applica a tutte le norme in tema di responsabilità contenute nella presente Convenzione,
 compreso l’articolo 21 paragrafo 1.
 Art. 21
 
@@ -456,9 +448,7 @@ Risarcimento in caso di morte o lesione del passeggero
 1 Per i danni di cui all’articolo 17 paragrafo 1, che non eccedono i 113 1005
 
 diritti
-speciali di prelievo per passeggero, il vettore non può escludere né limitare la propria
-responsabilità.
-
+speciali di prelievo per passeggero, il vettore non può escludere né limitare la propria responsabilità.
 2 Il vettore non risponde dei danni di cui all’articolo 17 paragrafo 1 che eccedono i
 
 113 1006 diritti speciali di prelievo per passeggero qualora dimostri che:
@@ -485,19 +475,17 @@ speciali di prelievo per passeggero.
 
 2 Nel trasporto di bagagli, la responsabilità del vettore in caso di distruzione, perdita,
 
-deterioramento o ritardo è limitata alla somma di 11318 diritti speciali di prelievo per
-passeggero, salvo dichiarazione speciale di interesse alla consegna a destinazione
-effettuata dal passeggero al momento della consegna al vettore del bagaglio, dietro
-pagamento di un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al
-risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri
-che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
+deterioramento o ritardo è limitata alla somma di 11318 diritti speciali di prelievo
+per passeggero, salvo dichiarazione speciale di interesse alla consegna a destinazione effettuata dal passeggero al momento della consegna al vettore del bagaglio,
+dietro pagamento di un’eventuale tassa supplementare. In tal caso il vettore sarà
+tenuto al risarcimento sino a concorrenza della somma dichiarata, a meno che egli
+non dimostri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
 3 Nel trasporto di merci, la responsabilità del vettore in caso di distruzione, perdita,
 
 deterioramento o ritardo è limitata alla somma di 199 diritti speciali di prelievo per
 chilogrammo, salvo dichiarazione speciale di interesse alla consegna a destinazione,
 effettuata dal mittente al momento della consegna del collo al vettore, dietro pagamento di un’eventuale tassa supplementare. In tal caso il vettore sarà tenuto al
-risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimostri
-5
+risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimo5
 6
 7
 8
@@ -505,32 +493,32 @@ risarcimento sino a concorrenza della somma dichiarata, a meno che egli non dimo
 
 8
 
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
-(RU 2010 63).
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
-(RU 2010 63).
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
-(RU 2010 63).
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
-(RU 2010 63).
-Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic. 2009
-(RU 2010 63).
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
+2009 (RU 2010 63).
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
+2009 (RU 2010 63).
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
+2009 (RU 2010 63).
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
+2009 (RU 2010 63).
+Nuovo limite di responsabilità giusta la modifica del 4 nov. 2009, in vigore dal 30 dic.
+2009 (RU 2010 63).
 
 Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
-che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
-4 In caso di distruzione, perdita, deterioramento o ritardo di una parte delle merci o di
+stri che tale somma è superiore all’interesse reale del mittente alla consegna a destinazione.
+4 In caso di distruzione, perdita, deterioramento o ritardo di una parte delle merci o
 
-qualsiasi oggetto in esse contenuto, per determinare il limite di responsabilità del
+di qualsiasi oggetto in esse contenuto, per determinare il limite di responsabilità del
 vettore si tiene esclusivamente conto del peso totale del collo o dei colli interessati.
 Tuttavia, allorché la distruzione, la perdita, il deterioramento o il ritardo di una parte
-delle merci, o di un oggetto in esse contenuto, pregiudichi il valore di altri colli coperti
-dalla stessa lettera di trasporto aereo o dalla stessa ricevuta di carico o, qualora tali
-documenti non siano stati rilasciati, dalla stessa registrazione con altri mezzi di cui
-all’articolo 4 paragrafo 2, ai fini della determinazione del limite di responsabilità si
-deve altresì tener conto del peso totale di tali altri colli.
+delle merci, o di un oggetto in esse contenuto, pregiudichi il valore di altri colli
+coperti dalla stessa lettera di trasporto aereo o dalla stessa ricevuta di carico o,
+qualora tali documenti non siano stati rilasciati, dalla stessa registrazione con altri
+mezzi di cui all’articolo 4 paragrafo 2, ai fini della determinazione del limite di
+responsabilità si deve altresì tener conto del peso totale di tali altri colli.
 5 Le disposizioni dei paragrafi 1 e 2 del presente articolo non si applicano qualora
 
 venga dimostrato che il danno deriva da un atto o omissione del vettore, dei suoi
@@ -539,12 +527,11 @@ prova che costoro hanno agito nell’esercizio delle loro funzioni.
 6 I limiti previsti dall’articolo 21 e dal presente articolo non ostano alla facoltà del
 
 tribunale di riconoscere all’attore, in conformità del proprio ordinamento interno,
-un’ulteriore somma corrispondente in tutto o in parte alle spese processuali e agli altri
-oneri da questi sostenuti in relazione alla controversia, maggiorate degli interessi. La
-disposizione precedente non si applica quando l’ammontare del risarcimento accordato, escluse le spese processuali e gli altri oneri relativi alla controversia, non supera
-la somma che il vettore ha offerto per iscritto all’attore entro sei mesi dalla data in cui
-si è verificato l’evento che ha provocato il danno, o prima della presentazione della
-domanda giudiziale, qualora questa sia successiva.
+un’ulteriore somma corrispondente in tutto o in parte alle spese processuali e agli
+altri oneri da questi sostenuti in relazione alla controversia, maggiorate degli interessi. La disposizione precedente non si applica quando l’ammontare del risarcimento
+accordato, escluse le spese processuali e gli altri oneri relativi alla controversia, non
+supera la somma che il vettore ha offerto per iscritto all’attore entro sei mesi dalla
+data in cui si è verificato l’evento che ha provocato il danno, o prima della presentazione della domanda giudiziale, qualora questa sia successiva.
 Art. 23
 
 Conversione delle unità monetarie
@@ -553,66 +540,63 @@ Conversione delle unità monetarie
 
 intendono riferite al diritto speciale di prelievo quale definito dal Fondo monetario
 internazionale. La conversione di tali somme nelle monete nazionali si effettuerà, in
-caso di procedimento giudiziario, secondo il valore di tali monete in diritti speciali di
-prelievo alla data della sentenza. Il valore in diritti speciali di prelievo di una moneta
-nazionale di uno Stato parte che sia membro del Fondo monetario internazionale è
-calcolato secondo il metodo di calcolo applicato alla data della sentenza dal Fondo
-stesso per le proprie operazioni e transazioni. Il valore in diritti speciali di prelievo di
-una moneta nazionale di uno Stato parte che non sia membro del Fondo monetario
-internazionale è calcolato secondo il metodo indicato dallo stesso Stato parte.
+caso di procedimento giudiziario, secondo il valore di tali monete in diritti speciali
+di prelievo alla data della sentenza. Il valore in diritti speciali di prelievo di una
+moneta nazionale di uno Stato parte che sia membro del Fondo monetario internazionale è calcolato secondo il metodo di calcolo applicato alla data della sentenza
+dal Fondo stesso per le proprie operazioni e transazioni. Il valore in diritti speciali di
+prelievo di una moneta nazionale di uno Stato parte che non sia membro del Fondo
+monetario internazionale è calcolato secondo il metodo indicato dallo stesso Stato
+parte.
 2 Tuttavia, gli Stati che non sono membri del Fondo monetario internazionale e il cui
 
 ordinamento non consenta l’applicazione delle disposizioni di cui al paragrafo 1
 possono, al momento della ratifica o dell’adesione o in ogni momento successivo,
 dichiarare che nei procedimenti giudiziari sul loro territorio il limite di responsabilità
-del vettore di cui all’articolo 21 è fissato in 1 500 000 unità monetarie per passeggero;
-in 62 500 unità monetarie per passeggero in relazione all’articolo 22 paragrafo 1; in
-15 000 unità monetarie per passeggero in relazione all’articolo 22 paragrafo 2 e in 250
+del vettore di cui all’articolo 21 è fissato in 1 500 000 unità monetarie per passeggero; in 62 500 unità monetarie per passeggero in relazione all’articolo 22 paragrafo 1;
 9
 
 0.748.411
 
 Aviazione
 
-unità monetarie per chilogrammo in relazione all’articolo 22 paragrafo 3. Tale unità
-monetaria corrisponde a sessantacinque milligrammi e mezzo di oro puro al titolo di
-novecento millesimi. Tali somme possono essere convertite in cifra tonda nella
-moneta nazionale in questione. La conversione di tali somme in moneta nazionale è
-effettuata conformemente alla legislazione dello Stato interessato.
+in 15 000 unità monetarie per passeggero in relazione all’articolo 22 paragrafo 2 e in
+250 unità monetarie per chilogrammo in relazione all’articolo 22 paragrafo 3. Tale
+unità monetaria corrisponde a sessantacinque milligrammi e mezzo di oro puro al
+titolo di novecento millesimi. Tali somme possono essere convertite in cifra tonda
+nella moneta nazionale in questione. La conversione di tali somme in moneta nazionale è effettuata conformemente alla legislazione dello Stato interessato.
 3 Il metodo di calcolo indicato nell’ultima frase del paragrafo 1 e il metodo di con-
 
-versione illustrato nel paragrafo 2 saranno applicati in maniera tale da esprimere nella
-moneta nazionale dello Stato parte, nella misura del possibile, lo stesso valore reale,
-per le somme di cui agli articoli 21 e 22, che risulterebbe dall’applicazione delle prime
-tre frasi del paragrafo 1. Gli Stati parte comunicheranno al depositario della presente
-Convenzione, a seconda dei casi, il metodo di calcolo adottato in applicazione del
-paragrafo 1 o il risultato della conversione di cui al paragrafo 2, al momento del
-deposito dello strumento di ratifica, accettazione, approvazione o adesione alla
-presente Convenzione e ogni qualvolta uno di essi venga modificato.
+versione illustrato nel paragrafo 2 saranno applicati in maniera tale da esprimere
+nella moneta nazionale dello Stato parte, nella misura del possibile, lo stesso valore
+reale, per le somme di cui agli articoli 21 e 22, che risulterebbe dall’applicazione
+delle prime tre frasi del paragrafo 1. Gli Stati parte comunicheranno al depositario
+della presente Convenzione, a seconda dei casi, il metodo di calcolo adottato in
+applicazione del paragrafo 1 o il risultato della conversione di cui al paragrafo 2, al
+momento del deposito dello strumento di ratifica, accettazione, approvazione o
+adesione alla presente Convenzione e ogni qualvolta uno di essi venga modificato.
 Art. 24
 
 Revisione dei limiti
 
-1 Salvo quanto disposto dall’articolo 25 e dal paragrafo 2 del presente articolo, i limiti
+1 Salvo quanto disposto dall’articolo 25 e dal paragrafo 2 del presente articolo, i
 
-di responsabilità previsti dagli articoli 21, 22 e 23 saranno aggiornati dal depositario
-ad intervalli di cinque anni, la prima di tali revisioni avendo luogo alla scadenza di
-cinque anni dalla data di entrata in vigore della presente Convenzione, o qualora la
-Convenzione non sia entrata in vigore entro cinque anni dalla data in cui sarà stata
-aperta alla firma, entro il primo anno dall’entrata in vigore, facendo riferimento ad un
-fattore di inflazione costituito dal tasso di inflazione cumulato dalla precedente
-revisione, o in occasione della prima revisione, a partire dalla data di entrata in vigore
-della Convenzione. Per la determinazione del fattore di inflazione si farà ricorso al
-tasso di inflazione dato dalla media ponderata dei tassi annui di incremento o di
-diminuzione degli indici dei prezzi al consumo degli Stati le cui monete concorrono a
-formare i diritti speciali di prelievo di cui al paragrafo 1 dell’articolo 23.
+limiti di responsabilità previsti dagli articoli 21, 22 e 23 saranno aggiornati dal
+depositario ad intervalli di cinque anni, la prima di tali revisioni avendo luogo alla
+scadenza di cinque anni dalla data di entrata in vigore della presente Convenzione, o
+qualora la Convenzione non sia entrata in vigore entro cinque anni dalla data in cui
+sarà stata aperta alla firma, entro il primo anno dall’entrata in vigore, facendo riferimento ad un fattore di inflazione costituito dal tasso di inflazione cumulato dalla
+precedente revisione, o in occasione della prima revisione, a partire dalla data di
+entrata in vigore della Convenzione. Per la determinazione del fattore di inflazione si
+farà ricorso al tasso di inflazione dato dalla media ponderata dei tassi annui di incremento o di diminuzione degli indici dei prezzi al consumo degli Stati le cui
+monete concorrono a formare i diritti speciali di prelievo di cui al paragrafo 1
+dell’articolo 23.
 2 Se nel corso della revisione di cui al paragrafo 1 si constata che il fattore di infla-
 
 zione supera il 10 per cento, il depositario procederà a notificare agli Stati parte la
 revisione dei limiti di responsabilità. La revisione entra in vigore dopo sei mesi dalla
 data della notifica agli Stati parte. Se, entro tre mesi dalla notifica agli Stati parte, la
-maggioranza degli Stati parte si dichiari contraria, la revisione non entrerà in vigore e
-il depositario rinvierà la questione all’esame di una riunione degli Stati parte. Il
+maggioranza degli Stati parte si dichiari contraria, la revisione non entrerà in vigore
+e il depositario rinvierà la questione all’esame di una riunione degli Stati parte. Il
 depositario procederà all’immediata notifica a tutti gli Stati parte dell’entrata in
 vigore di ogni revisione.
 3 Salvo quanto disposto al paragrafo 1, la procedura di cui al paragrafo 2 si applica
@@ -623,7 +607,6 @@ revisione ovvero, in assenza di una precedente revisione, dalla data di entrata 
 vigore della presente Convenzione. Revisioni successive secondo la procedura
 descritta al paragrafo 1 verranno effettuate ad intervalli di cinque anni a partire dalla
 fine del quinto anno successivo alla data delle revisioni di cui al presente paragrafo.
-
 10
 
 Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
@@ -655,19 +638,17 @@ Art. 28
 
 Anticipi di pagamento
 
-In caso di incidente aereo che provoca la morte o la lesione del passeggero, il vettore,
-se vi è tenuto dalla propria legislazione nazionale, provvede senza indugio agli
+In caso di incidente aereo che provoca la morte o la lesione del passeggero, il vettore, se vi è tenuto dalla propria legislazione nazionale, provvede senza indugio agli
 anticipi di pagamento a favore della persona o delle persone fisiche aventi diritto
 al risarcimento per far fronte alle loro immediate necessità economiche. Un anticipo
-di pagamento non costituisce riconoscimento di responsabilità e può essere detratto da
-qualsiasi ulteriore importo successivamente pagato dal vettore a titolo di risarcimento.
+di pagamento non costituisce riconoscimento di responsabilità e può essere detratto
+da qualsiasi ulteriore importo successivamente pagato dal vettore a titolo di risarcimento.
 Art. 29
 
 Fondamento della richiesta risarcitoria
 
 Nel trasporto di passeggeri, bagaglio e merci, ogni azione di risarcimento per danni
-promossa a qualsiasi titolo in base alla presente Convenzione o in base a un contratto
-o ad atto illecito o per qualsiasi altra causa, può essere esercitata unicamente alle
+promossa a qualsiasi titolo in base alla presente Convenzione o in base a un contratto o ad atto illecito o per qualsiasi altra causa, può essere esercitata unicamente alle
 condizioni e nei limiti di responsabilità previsti dalla presente Convenzione, fatta
 salva la determinazione delle persone legittimate ad agire e dei loro rispettivi diritti. Tale azione non dà luogo ad alcuna riparazione a titolo punitivo, esemplare o
 comunque non risarcitorio.
@@ -675,24 +656,24 @@ Art. 30
 
 Dipendenti, incaricati – Risarcimento complessivo
 
-1 Se l’azione di risarcimento è promossa nei confronti di un dipendente o un incaricato
+1 Se l’azione di risarcimento è promossa nei confronti di un dipendente o un incari-
 
-del vettore per un danno contemplato nella presente Convenzione, tale dipendente o
-incaricato, ove dimostri di aver agito nell’esercizio delle sue funzioni, può far valere
-le condizioni e i limiti di responsabilità invocabili dal vettore stesso in virtù della
-presente Convenzione.
+cato del vettore per un danno contemplato nella presente Convenzione, tale dipendente o incaricato, ove dimostri di aver agito nell’esercizio delle sue funzioni, può
+far valere le condizioni e i limiti di responsabilità invocabili dal vettore stesso in
+virtù della presente Convenzione.
 2 L’ammontare totale del risarcimento pagato dal vettore e dai suoi dipendenti e
 
 incaricati non può superare i predetti limiti.
-3 Le disposizioni dei paragrafi 1 e 2 non si applicano al trasporto di merci qualora
 
-venga dimostrato che il danno deriva da un atto o da una omissione del dipendente o
 11
 
 0.748.411
 
 Aviazione
 
+3 Le disposizioni dei paragrafi 1 e 2 non si applicano al trasporto di merci qualora
+
+venga dimostrato che il danno deriva da un atto o da una omissione del dipendente o
 dell’incaricato commessi o con l’intenzione di provocare un danno o temerariamente
 e con la consapevolezza che probabilmente ne deriverà un danno.
 Art. 31
@@ -707,16 +688,16 @@ trasporto o alle registrazioni con altri mezzi di cui all’articolo 3 paragrafo
 all’articolo 4 paragrafo 2.
 2 In caso di danno, la persona avente diritto alla consegna deve, appena constatato il
 danno, presentare reclamo al vettore immediatamente e comunque entro sette giorni
-dalla data del ricevimento, in caso di bagaglio consegnato, ed entro quattordici giorni
-dalla data di ricevimento, in caso di merce. In caso di ritardo, il reclamo deve essere
-inoltrato entro ventuno giorni dalla data in cui il bagaglio o la merce sono stati messi a
-sua disposizione.
+dalla data del ricevimento, in caso di bagaglio consegnato, ed entro quattordici
+giorni dalla data di ricevimento, in caso di merce. In caso di ritardo, il reclamo deve
+essere inoltrato entro ventuno giorni dalla data in cui il bagaglio o la merce sono
+stati messi a sua disposizione.
 3 Il reclamo deve avere forma scritta ed essere presentato o inviato entro i predetti
 
 termini.
-4 In mancanza di reclamo nei predetti termini, si estinguono le azioni nei confronti del
+4 In mancanza di reclamo nei predetti termini, si estinguono le azioni nei confronti
 
-vettore, salvo in caso di frode da parte di quest’ultimo.
+del vettore, salvo in caso di frode da parte di quest’ultimo.
 Art. 32
 
 Morte della persona responsabile
@@ -728,39 +709,38 @@ Art. 33
 
 Competenza giurisdizionale
 
-1 L’azione per il risarcimento del danno è promossa, a scelta dell’attore, nel territorio
+1 L’azione per il risarcimento del danno è promossa, a scelta dell’attore, nel territo-
 
-di uno degli Stati parte, o davanti al tribunale del domicilio del vettore o della sede
-principale della sua attività o del luogo in cui esso possiede un’impresa che ha
+rio di uno degli Stati parte, o davanti al tribunale del domicilio del vettore o della
+sede principale della sua attività o del luogo in cui esso possiede un’impresa che ha
 provveduto a stipulare il contratto, o davanti al tribunale del luogo di destinazione.
 2 In caso di danno derivante dalla morte o dalla lesione del passeggero, l’azione di
 
 risarcimento può essere promossa dinanzi ad uno dei tribunali di cui al paragrafo 1
-oppure nel territorio dello Stato parte nel quale al momento dell’incidente il passeggero ha la sua residenza principale e permanente e dal quale e verso il quale il vettore
-svolge il servizio di trasporto aereo di passeggeri, sia con propri aeromobili che con
-aeromobili di proprietà di un altro vettore in virtù di un accordo commerciale, e nel
-quale il vettore esercita la propria attività di trasporto aereo di passeggeri in edifici
-locati o di proprietà dello stesso vettore o di un altro vettore con il quale egli ha un
-accordo commerciale.
+oppure nel territorio dello Stato parte nel quale al momento dell’incidente il passeggero ha la sua residenza principale e permanente e dal quale e verso il quale il vettore svolge il servizio di trasporto aereo di passeggeri, sia con propri aeromobili che
+con aeromobili di proprietà di un altro vettore in virtù di un accordo commerciale, e
+nel quale il vettore esercita la propria attività di trasporto aereo di passeggeri in
+edifici locati o di proprietà dello stesso vettore o di un altro vettore con il quale egli
+ha un accordo commerciale.
 3 Ai fini del paragrafo 2:
 
-a)
-
 12
+
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+
+0.748.411
+
+a)
 
 «accordo commerciale» indica un accordo, diverso dall’accordo di agenzia,
 concluso tra vettori e relativo alla fornitura di servizi comuni per il trasporto
 aereo di passeggeri;
 
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
-
 b)
 
-0.748.411
-
 «residenza principale e permanente» indica il luogo in cui, al momento
-dell’incidente, il passeggero ha fissa e permanente dimora. La nazionalità del
-passeggero non costituisce l’elemento determinante a tale scopo.
+dell’incidente, il passeggero ha fissa e permanente dimora. La nazionalità
+del passeggero non costituisce l’elemento determinante a tale scopo.
 
 4 Si applicano le norme procedurali del tribunale adito.
 
@@ -786,9 +766,9 @@ Art. 35
 
 Prescrizione
 
-1 Il diritto al risarcimento per danni si prescrive nel termine di due anni decorrenti dal
+1 Il diritto al risarcimento per danni si prescrive nel termine di due anni decorrenti
 
-giorno di arrivo a destinazione o dal giorno previsto per l’arrivo a destinazione
+dal giorno di arrivo a destinazione o dal giorno previsto per l’arrivo a destinazione
 dell’aeromobile o dal giorno in cui il trasporto è stato interrotto.
 2 Il
 
@@ -798,10 +778,10 @@ Art. 36
 
 Vettori successivi
 
-1 Nei casi di trasporto ai sensi dell’articolo 1 paragrafo 3, da eseguire da diversi vettori
+1 Nei casi di trasporto ai sensi dell’articolo 1 paragrafo 3, da eseguire da diversi
 
-successivi, ogni vettore che accetta passeggeri, bagaglio e merci è soggetto alle
-disposizioni della presente Convenzione ed è considerato parte del contratto di
+vettori successivi, ogni vettore che accetta passeggeri, bagaglio e merci è soggetto
+alle disposizioni della presente Convenzione ed è considerato parte del contratto di
 trasporto per quella parte del trasporto effettuata sotto il suo controllo.
 2 In caso di trasporto di tal genere, il passeggero o i suoi aventi diritto possono agire
 
@@ -811,17 +791,17 @@ primo vettore si sia assunto la responsabilità dell’intero viaggio.
 3 Nel caso di bagaglio o di merci, il passeggero o il mittente ha diritto di agire nei
 
 confronti del primo vettore, e il passeggero o il destinatario ha il diritto di agire nei
-confronti dell’ultimo vettore, e inoltre entrambi potranno agire contro il vettore che ha
-effettuato il trasporto nel corso del quale si sono verificati la distruzione, la perdita, il
-deterioramento o il ritardo. I vettori sono responsabili singolarmente e solidalmente
-nei confronti del passeggero o del mittente o del destinatario.
+confronti dell’ultimo vettore, e inoltre entrambi potranno agire contro il vettore che
+ha effettuato il trasporto nel corso del quale si sono verificati la distruzione, la perdi-
 
 13
 
 0.748.411
-Art. 37
 
 Aviazione
+
+ta, il deterioramento o il ritardo. I vettori sono responsabili singolarmente e solidalmente nei confronti del passeggero o del mittente o del destinatario.
+Art. 37
 
 Regresso nei confronti di terzi
 
@@ -838,11 +818,10 @@ Trasporto combinato
 modalità di trasporto, le disposizioni della presente Convenzione, salvo quanto
 previsto dall’articolo 18 paragrafo 4, si applicano solo al trasporto aereo sempreché
 esso rientri nella previsione dell’articolo 1.
-2 Nel caso di trasporto combinato, nulla nella presente Convenzione vieta alle parti di
+2 Nel caso di trasporto combinato, nulla nella presente Convenzione vieta alle parti
 
-inserire nel titolo di trasporto aereo condizioni relative alle altre modalità di trasporto,
-purché per quanto attiene al trasporto aereo vengano rispettate le disposizioni della
-presente Convenzione.
+di inserire nel titolo di trasporto aereo condizioni relative alle altre modalità di
+trasporto, purché per quanto attiene al trasporto aereo vengano rispettate le disposizioni della presente Convenzione.
 
 Capitolo V:
 Trasporto aereo effettuato da persona diversa dal vettore contrattuale
@@ -851,46 +830,43 @@ Art. 39
 Vettore contrattuale – Vettore di fatto
 
 Le disposizioni del presente Capitolo si applicano nel caso in cui un soggetto (qui
-appresso denominato «vettore contrattuale») conclude in nome proprio un contratto di
-trasporto, retto dalla presente Convenzione, con un passeggero o un mittente o con
-una persona agente in nome del passeggero o del mittente e un altro soggetto (qui
-appresso denominato «vettore di fatto») effettua, in virtù dell’autorità conferitagli dal
-vettore contrattuale, in tutto o in parte il trasporto, pur non costituendo relativamente a
-tale parte un vettore successivo ai sensi della presente Convenzione. Tale autorità si
-presume esistere fino a prova contraria.
+appresso denominato «vettore contrattuale») conclude in nome proprio un contratto
+di trasporto, retto dalla presente Convenzione, con un passeggero o un mittente o
+con una persona agente in nome del passeggero o del mittente e un altro soggetto
+(qui appresso denominato «vettore di fatto») effettua, in virtù dell’autorità conferitagli dal vettore contrattuale, in tutto o in parte il trasporto, pur non costituendo relativamente a tale parte un vettore successivo ai sensi della presente Convenzione. Tale
+autorità si presume esistere fino a prova contraria.
 Art. 40
 
 Responsabilità rispettive del vettore contrattuale e del vettore di fatto
 
-Salvo disposizione contraria del presente capitolo, quando un vettore di fatto effettua,
-in tutto o in parte, un trasporto che, in virtù del contratto di cui all’articolo 39, è retto
-dalla presente Convenzione, sia il vettore contrattuale che il vettore di fatto sono
-soggetti alle disposizioni della presente Convenzione, il primo per l’intero trasporto
-contemplato nel contratto, il secondo per la parte da lui eseguita.
+Salvo disposizione contraria del presente capitolo, quando un vettore di fatto effettua, in tutto o in parte, un trasporto che, in virtù del contratto di cui all’articolo 39, è
+retto dalla presente Convenzione, sia il vettore contrattuale che il vettore di fatto
+sono soggetti alle disposizioni della presente Convenzione, il primo per l’intero
+trasporto contemplato nel contratto, il secondo per la parte da lui eseguita.
+
+14
+
+Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+
 Art. 41
+
+0.748.411
 
 Responsabilità reciproca
 
 1 Gli atti e omissioni del vettore di fatto e dei suoi dipendenti e incaricati, compiuti
 
-nell’esercizio delle loro funzioni, concernenti il trasporto eseguito dal vettore di fatto,
-sono parimenti considerati come atti e omissioni del vettore contrattuale.
+nell’esercizio delle loro funzioni, concernenti il trasporto eseguito dal vettore di
+fatto, sono parimenti considerati come atti e omissioni del vettore contrattuale.
 2 Gli atti e omissioni del vettore contrattuale e dei suoi dipendenti e incaricati com-
 
 piuti nell’esercizio delle loro funzioni, concernenti il trasporto effettuato dal vettore
-14
-
-Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
-
-0.748.411
-
-contrattuale, sono considerati come atti e omissioni del vettore contrattuale. Tuttavia,
-per tali atti e omissioni, il vettore contrattuale non potrà incorrere in una responsabilità
-superiore ai limiti fissati agli articoli 21, 22, 23 e 24. Nessun accordo speciale conferente al vettore contrattuale obblighi non previsti dalla presente Convenzione,
-nessuna rinuncia a diritti o a mezzi di tutela derivanti dalla presente Convenzione,
-nessuna dichiarazione speciale d’interesse alla consegna a destinazione ai sensi
-dell’articolo 22 potranno essere fatti valere contro il vettore di fatto, salvo che questi
-vi abbia acconsentito.
+contrattuale, sono considerati come atti e omissioni del vettore contrattuale.
+Tuttavia, per tali atti e omissioni, il vettore contrattuale non potrà incorrere in una
+responsabilità superiore ai limiti fissati agli articoli 21, 22, 23 e 24. Nessun accordo
+speciale conferente al vettore contrattuale obblighi non previsti dalla presente Convenzione, nessuna rinuncia a diritti o a mezzi di tutela derivanti dalla presente Convenzione, nessuna dichiarazione speciale d’interesse alla consegna a destinazione ai
+sensi dell’articolo 22 potranno essere fatti valere contro il vettore di fatto, salvo che
+questi vi abbia acconsentito.
 Art. 42
 
 Destinatario dei reclami e delle istruzioni
@@ -905,8 +881,8 @@ Nel trasporto effettuato dal vettore di fatto, ogni dipendente o incaricato dell
 vettore o del vettore contrattuale, che provi d’aver agito nell’esercizio delle proprie
 funzioni, può valersi dei limiti di responsabilità applicabili, ai sensi della presente
 Convenzione, al vettore di cui è dipendente o incaricato, sempreché non dimostri di
-aver agito in maniera che escluda l’applicabilità dei limiti di responsabilità concessi in
-conformità della presente Convenzione.
+aver agito in maniera che escluda l’applicabilità dei limiti di responsabilità concessi
+in conformità della presente Convenzione.
 Art. 44
 
 Risarcimento complessivo
@@ -922,9 +898,16 @@ Art. 45
 Destinatario della richiesta di risarcimento
 
 L’azione per il risarcimento del danno contro il vettore di fatto, per il trasporto
-effettuato, può essere promossa, a scelta dell’attore, contro lo stesso vettore o contro il
-vettore contrattuale o contro entrambi, congiuntamente o separatamente. Quando
+effettuato, può essere promossa, a scelta dell’attore, contro lo stesso vettore o contro
+il vettore contrattuale o contro entrambi, congiuntamente o separatamente. Quando
 l’azione è promossa contro uno solo dei vettori, questi ha il diritto di esigere la
+
+15
+
+0.748.411
+
+Aviazione
+
 chiamata in corresponsabilità dell’altro vettore. La procedura e la chiamata sono
 disciplinate dalla legge del tribunale adito.
 Art. 46
@@ -932,31 +915,26 @@ Art. 46
 Giurisdizione addizionale
 
 L’azione per il risarcimento per danni di cui all’articolo 45 è promossa, a scelta
-dell’attore, nel territorio di uno degli Stati parte, o davanti ad uno dei tribunali presso
-i quali può essere promossa l’azione contro il vettore contrattuale ai sensi dell’articolo
-15
-
-0.748.411
-
-Aviazione
-
-33 o davanti al tribunale competente del luogo in cui il vettore di fatto ha la sua
-residenza o la sede principale della sua attività.
+dell’attore, nel territorio di uno degli Stati parte, o davanti ad uno dei tribunali
+presso i quali può essere promossa l’azione contro il vettore contrattuale ai sensi
+dell’articolo 33 o davanti al tribunale competente del luogo in cui il vettore di fatto
+ha la sua residenza o la sede principale della sua attività.
 Art. 47
 
 Nullità di clausole contrattuali
 
-È nulla ogni clausola contrattuale intesa ad esonerare il vettore contrattuale o il vettore
-di fatto dalla responsabilità che gli deriva dal presente capitolo o a fissare un limite
-inferiore a quello previsto nello stesso capitolo. La nullità di detta clausola non
-determina tuttavia la nullità dell’intero contratto, il quale rimane soggetto alle disposizioni del presente capitolo.
+È nulla ogni clausola contrattuale intesa ad esonerare il vettore contrattuale o il
+vettore di fatto dalla responsabilità che gli deriva dal presente capitolo o a fissare un
+limite inferiore a quello previsto nello stesso capitolo. La nullità di detta clausola
+non determina tuttavia la nullità dell’intero contratto, il quale rimane soggetto alle
+disposizioni del presente capitolo.
 Art. 48
 
 Rapporti reciproci tra vettore contrattuale e vettore di fatto
 
 Salvo quanto disposto dall’articolo 45, nessuna disposizione del presente capitolo
-pregiudica i diritti e gli obblighi reciproci dei vettori, compreso il diritto di regresso e
-il diritto al risarcimento.
+pregiudica i diritti e gli obblighi reciproci dei vettori, compreso il diritto di regresso
+e il diritto al risarcimento.
 
 Capitolo VI: Altre disposizioni
 Art. 49
@@ -964,8 +942,8 @@ Art. 49
 Imperatività
 
 Sono nulle tutte le clausole contenute nel contratto di trasporto e tutti gli accordi
-speciali conclusi prima del verificarsi del danno con i quali le parti mirano ad eludere
-le disposizioni della presente Convenzione sia determinando la legislazione applicabile sia modificando le norme sulla competenza giurisdizionale.
+speciali conclusi prima del verificarsi del danno con i quali le parti mirano ad eludere le disposizioni della presente Convenzione sia determinando la legislazione
+applicabile sia modificando le norme sulla competenza giurisdizionale.
 Art. 50
 
 Assicurazione
@@ -980,18 +958,18 @@ Art. 51
 Trasporto effettuato in circostanze eccezionali
 
 Le disposizioni degli articoli 3–5, 7 e 8 concernenti i titoli di trasporto non si applicano al trasporto effettuato in circostanze eccezionali che esulano dal normale esercizio dell’attività del vettore.
-Art. 52
-
-Definizione di giorni
-
-L’uso del termine «giorni» nella presente Convenzione indica i giorni di calendario e
-non i giorni feriali.
-
 16
 
 Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
+Art. 52
+
 0.748.411
+
+Definizione di giorni
+
+L’uso del termine «giorni» nella presente Convenzione indica i giorni di calendario
+e non i giorni feriali.
 
 Capitolo VII: Disposizioni finali
 Art. 53
@@ -1000,9 +978,7 @@ Firma, ratifica ed entrata in vigore
 
 1 La presente Convenzione sarà aperta alla firma a Montreal il 28 maggio 1999 da
 
-parte di ogni Stato partecipante alla Conferenza internazionale sul diritto aeronautico,
-tenutasi a Montreal dal 10 al 28 maggio 1999. Dopo il 28 maggio 1999 la presente
-Convenzione resterà aperta alla firma di tutti gli Stati presso la sede
+parte di ogni Stato partecipante alla Conferenza internazionale sul diritto aeronautico, tenutasi a Montreal dal 10 al 28 maggio 1999. Dopo il 28 maggio 1999 la presente Convenzione resterà aperta alla firma di tutti gli Stati presso la sede
 dell’Organizzazione internazionale dell’aviazione civile a Montreal fino alla data
 della sua entrata in vigore, conformemente alle disposizioni del paragrafo 6.
 2 La presente Convenzione resterà altresì aperta alla firma delle Organizzazioni di
@@ -1011,11 +987,10 @@ integrazione economica regionale. Ai fini della presente Convenzione l’espress
 «Organizzazione di integrazione economica regionale» indica un’organizzazione
 costituita da Stati sovrani di una determinata regione che sia competente per quanto
 riguarda determinate materie rette dalla presente Convenzione ed sia stata debitamente autorizzata a firmare e a ratificare, accettare, approvare la presente Convenzione o ad aderirvi. Le espressioni «Stato parte» o «Stati parte», utilizzate nella
-presente Convenzione, tranne che nell’articolo 1 paragrafo 2, nell’articolo 3 paragrafo
-1 lettera b), nell’articolo 5 lettera b), negli articoli 23, 33, 46 e nell’articolo 57 lettera
-b), indica altresì le Organizzazioni di integrazione economica regionale. Ai fini
-dell’articolo 24, l’espressione «la maggioranza degli Stati parte» e «un terzo degli
-Stati parte» esclude le Organizzazioni di integrazione economica regionale.
+presente Convenzione, tranne che nell’articolo 1 paragrafo 2, nell’articolo 3 paragrafo 1 lettera b), nell’articolo 5 lettera b), negli articoli 23, 33, 46 e nell’articolo 57
+lettera b), indica altresì le Organizzazioni di integrazione economica regionale. Ai
+fini dell’articolo 24, l’espressione «la maggioranza degli Stati parte» e «un terzo
+degli Stati parte» esclude le Organizzazioni di integrazione economica regionale.
 3 La presente Convenzione sarà sottoposta alla ratifica degli Stati e delle Organizza-
 
 zioni di integrazione economica regionale firmatari.
@@ -1025,17 +1000,22 @@ scrivono la presente Convenzione potranno in ogni momento accettarla, approvarla
 aderirvi.
 5 Gli strumenti di ratifica, accettazione, approvazione o adesione saranno depositati
 
-presso l’Organizzazione internazionale per l’aviazione civile, che viene qui designata
-quale depositario.
+presso l’Organizzazione internazionale per l’aviazione civile, che viene qui designata quale depositario.
 6 Tra gli Stati che avranno proceduto al deposito, la presente Convenzione entrerà in
 
 vigore il sessantesimo giorno successivo alla data del deposito, presso il depositario,
-del trentesimo strumento di ratifica, accettazione, approvazione o adesione. Ai fini del
-presente paragrafo, non si considera lo strumento depositato da un’Organizzazione di
-integrazione economica regionale.
+del trentesimo strumento di ratifica, accettazione, approvazione o adesione. Ai fini
+del presente paragrafo, non si considera lo strumento depositato da un’Organizzazione di integrazione economica regionale.
 7 Nei confronti di ogni altro Stato o di ogni altra Organizzazione di integrazione
 
 economica regionale, la presente Convenzione entrerà in vigore il sessantesimo
+
+17
+
+0.748.411
+
+Aviazione
+
 giorno successivo alla data del deposito dello strumento di ratifica, accettazione,
 approvazione o adesione.
 8 Il depositario informerà prontamente tutti gli Stati firmatari e gli Stati parte in
@@ -1049,11 +1029,6 @@ b)
 
 a ogni deposito di uno strumento di ratifica, accettazione, approvazione e
 adesione e alla relativa data;
-17
-
-0.748.411
-
-Aviazione
 
 c)
 
@@ -1087,7 +1062,6 @@ aereo internazionale:
 
 10
 11
-12
 
 18
 
@@ -1101,29 +1075,32 @@ norme sul trasporto aereo internazionale firmata a Varsavia il 12 ottobre
 1929, adottato all’Aja il 28 settembre 195510 (qui appresso denominato
 Protocollo dell’Aja);
 c) la Convenzione complementare alla Convenzione di Varsavia per
-l’unificazione di alcune norme sul trasporto aereo internazionale eseguito da persona diversa dal vettore contrattuale, firmata a Guadalajara il
-18 settembre 196111 (qui appresso denominata Convenzione di Guadalajara);
+l’unificazione di alcune norme sul trasporto aereo internazionale eseguito da persona diversa dal vettore contrattuale, firmata a Guadalajara
+il 18 settembre 196111 (qui appresso denominata Convenzione di Guadalajara);
 d) il Protocollo che modifica la Convenzione per l’unificazione di alcune
 norme sul trasporto aereo internazionale firmata a Varsavia il 12 ottobre
-1929 così come modificata dal Protocollo adottato all’Aja il 28 settembre
-1955, firmato a Città del Guatemala l’8 marzo 1971 (qui appresso denominato Protocollo di Città del Guatemala);
-e) i Protocolli aggiuntivi dal n. 1 al n. 3 e il Protocollo n. 4 di Montreal che
-modificano la Convenzione di Varsavia così come modificata dal Protocollo dell’Aja o la Convenzione di Varsavia così come modificata sia
-dal Protocollo dell’Aja che dal Protocollo di Città del Guatemala firmati
-a Montreal il 25 settembre 197512 (qui appresso denominati Protocolli di
-Montreal); oppure
+1929 così come modificata dal Protocollo adottato all’Aja il 28 settem-
 
 RS 0.748.410.1
 RS 0.748.410.2
-RS 0.748.410.3, 0.748.410.4, 0.748.410.6
 
 Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
+
+e)
 
 2)
 
 Art. 56
 
 0.748.411
+
+bre 1955, firmato a Città del Guatemala l’8 marzo 1971 (qui appresso
+denominato Protocollo di Città del Guatemala);
+i Protocolli aggiuntivi dal n. 1 al n. 3 e il Protocollo n. 4 di Montreal
+che modificano la Convenzione di Varsavia così come modificata dal
+Protocollo dell’Aja o la Convenzione di Varsavia così come modificata
+sia dal Protocollo dell’Aja che dal Protocollo di Città del Guatemala
+firmati a Montreal il 25 settembre 197512 (qui appresso denominati Protocolli di Montreal); oppure
 
 all’interno dei territori di ogni singolo Stato parte alla presente Convenzione
 che sia anche parte di uno o più strumenti elencati sopra alle lettere a)–e).
@@ -1143,23 +1120,24 @@ indicazione delle unità territoriali alle quali si applica la Convenzione.
 
 a)
 
-l’espressione «moneta nazionale», di cui all’articolo 23, si intende riferita alla
-moneta in corso legale nell’unità territoriale del predetto Stato oggetto della
-dichiarazione; e
+l’espressione «moneta nazionale», di cui all’articolo 23, si intende riferita
+alla moneta in corso legale nell’unità territoriale del predetto Stato oggetto
+della dichiarazione; e
 
 b)
 
-l’espressione «legislazione nazionale», di cui all’articolo 28, si intende riferita
-alla legislazione vigente nell’unità territoriale del predetto Stato oggetto della
-dichiarazione.
+l’espressione «legislazione nazionale», di cui all’articolo 28, si intende riferita alla legislazione vigente nell’unità territoriale del predetto Stato oggetto
+della dichiarazione.
 
 Art. 57
 
 Riserve
 
 Nessuna riserva potrà essere formulata alla presente Convenzione, tuttavia uno Stato
-parte può in ogni momento dichiarare, per mezzo di notifica indirizzata al depositario,
-che la presente Convenzione non si applica:
+parte può in ogni momento dichiarare, per mezzo di notifica indirizzata al depositario, che la presente Convenzione non si applica:
+
+12
+
 a)
 
 al trasporto aereo internazionale effettuato e operato direttamente dallo Stato
@@ -1169,9 +1147,10 @@ obblighi di Stato sovrano; e/o
 b)
 
 al trasporto di persone, di merci e bagagli effettuato per le proprie autorità
-militari a bordo di aeromobili immatricolati nello Stato parte o da questo
-noleggiato, e la cui intera capacità sia stata riservata da tali autorità o in loro
+militari a bordo di aeromobili immatricolati nello Stato parte o da questo noleggiato, e la cui intera capacità sia stata riservata da tali autorità o in loro
 nome.
+
+RS 0.748.410.3, 0.748.410.4, 0.748.410.6
 
 19
 
@@ -1181,13 +1160,10 @@ Aviazione
 
 In fede di che i sottoscritti plenipotenziari, debitamente autorizzati, hanno firmato la
 presente Convenzione.
-Fatto a Montreal il ventottesimo giorno del mese di maggio dell’anno millenovecentonovantanove nelle lingue inglese, araba, cinese, francese, russa e spagnola,
-tutti i testi facenti ugualmente fede. La presente Convenzione rimarrà depositata negli
-archivi dell’Organizzazione dell’aviazione civile internazionale e copie conformi
-autentiche della stessa verranno trasmesse dal depositario a tutti gli Stati parte alla
-presente Convenzione, nonché a tutti gli Stati parte alla Convenzione di Varsavia, del
-Protocollo dell’Aja, della Convenzione di Guadalajara, del Protocollo di Città del
-Guatemala e dei Protocolli di Montreal.
+Fatto a Montreal il ventottesimo giorno del mese di maggio dell’anno millenovecentonovantanove nelle lingue inglese, araba, cinese, francese, russa e spagnola, tutti i testi facenti ugualmente fede. La presente Convenzione rimarrà depositata
+negli archivi dell’Organizzazione dell’aviazione civile internazionale e copie conformi autentiche della stessa verranno trasmesse dal depositario a tutti gli Stati parte
+alla presente Convenzione, nonché a tutti gli Stati parte alla Convenzione di Varsavia, del Protocollo dell’Aja, della Convenzione di Guadalajara, del Protocollo di
+Città del Guatemala e dei Protocolli di Montreal.
 (Seguono le firme)
 
 20
@@ -1196,7 +1172,7 @@ Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
-Campo d’applicazione il 3 luglio 201413
+Campo d’applicazione il 17 novembre 201513
 Stati partecipanti
 
 Ratifica
@@ -1208,11 +1184,13 @@ Argentina*
 Armenia
 Australia
 Austria*
+Azerbaigian*
 Bahrein
 Barbados
 Belgio*
 Belize
 Benin
+Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
@@ -1228,7 +1206,9 @@ Macao
 Cipro
 Colombia
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Sud)
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba
@@ -1236,10 +1216,6 @@ Danimarcab
 Dominicana, Repubblica
 Ecuador
 Egitto
-El Salvador
-Emirati Arabi Uniti
-Estonia
-Etiopia
 
 20 ottobre
 15 ottobre
@@ -1247,11 +1223,13 @@ Etiopia
 16 aprile
 25 novembre
 29 aprile
+10 febbraio
 2 febbraio
 2 gennaio
 29 aprile
 28 maggio
 30 marzo
+6 maggio
 9 marzo
 28 marzo
 19 maggio
@@ -1267,7 +1245,9 @@ Etiopia
 20 novembre
 28 marzo
 19 dicembre
+21 luglio
 30 ottobre
+4 febbraio
 9 giugno
 23 gennaio
 14 ottobre
@@ -1275,10 +1255,6 @@ Etiopia
 21 settembre
 27 giugno
 24 febbraio
-7 novembre
-7 luglio
-10 aprile
-23 aprile
 
 13
 
@@ -1290,11 +1266,13 @@ Entrata in vigore
 2010
 2008
 2004 A
+2015 A
 2001 A
 2002 A
 2004
 1999
 2004
+2015
 2007 A
 2001 A
 2006
@@ -1310,7 +1288,9 @@ Entrata in vigore
 2002 A
 2003
 2011 A
+2014 A
 2007 A
+2015
 2011
 2008 A
 2005
@@ -1318,10 +1298,6 @@ Entrata in vigore
 2007
 2006 A
 2005 A
-2007 A
-2000 A
-2003
-2014 A
 
 19 dicembre
 14 dicembre
@@ -1329,11 +1305,13 @@ Entrata in vigore
 15 giugno
 24 gennaio
 28 giugno
+11 aprile
 4 novembre
 4 novembre
 28 giugno
 4 novembre
 29 maggio
+5 luglio
 8 maggio
 4 novembre
 18 luglio
@@ -1349,7 +1327,9 @@ Entrata in vigore
 4 novembre
 4 novembre
 17 febbraio
+19 settembre
 29 dicembre
+5 aprile
 8 agosto
 23 marzo
 13 dicembre
@@ -1357,10 +1337,6 @@ Entrata in vigore
 20 novembre
 26 agosto
 25 aprile
-6 gennaio
-4 novembre
-4 novembre
-22 giugno
 
 2004
 2003
@@ -1368,11 +1344,13 @@ Entrata in vigore
 2010
 2009
 2004
+2015
 2003
 2003
 2004
 2003
 2004
+2015
 2007
 2003
 2006
@@ -1388,7 +1366,9 @@ Entrata in vigore
 2003
 2003
 2012
+2014
 2007
+2015
 2011
 2008
 2005
@@ -1396,14 +1376,10 @@ Entrata in vigore
 2007
 2006
 2005
-2008
-2003
-2003
-2014
 
-RU 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321 e 2014
-2389.
-Una versione aggiornata del campo d’applicazione è pubblicata sul Sito Internet
+RU 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321, 2014
+2389 e 2015 5993
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (www.dfae.admin.ch/trattati).
 
 21
@@ -1417,6 +1393,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+El Salvador
+Emirati Arabi Uniti
+Estonia
+Etiopia
+Filippine*
 Finlandia*
 Francia
 Gabon
@@ -1427,12 +1408,15 @@ Giamaica
 Giappone*
 Giordania
 Grecia
+Guinea Equatoriale
+Guyana
 India
 Irlanda
 Islanda
 Isole Cook
-Israele
+Israele*
 Italia
+Kazakistan
 Kenya
 Kuwait
 Lettonia
@@ -1450,19 +1434,16 @@ Messico
 Moldova
 Monaco
 Mongolia
-Montenegro
+Montenegro*
 Mozambico
 Namibia
 Nigeria
-Norvegia
-Nuova Zelanda
-Tokelau
-Oman
-Paesi Bassi*
-Pakistan
-Panama
-Paraguay
 
+7 novembre
+7 luglio
+10 aprile
+23 aprile
+19 ottobre
 29 aprile
 29 aprile
 4 febbraio
@@ -1473,12 +1454,15 @@ Paraguay
 20 giugno
 12 aprile
 22 luglio
+18 settembre
+23 dicembre
 1° maggio
 29 aprile
 17 giugno
 22 maggio
 19 gennaio
 29 aprile
+2 luglio
 7 gennaio
 11 giugno
 17 dicembre
@@ -1500,19 +1484,16 @@ Paraguay
 27 gennaio
 27 settembre
 10 maggio
-29 aprile
-18 novembre
-18 novembre
-28 maggio
-29 aprile
-19 dicembre
-13 settembre
-29 marzo
 
 22
 
 Entrata in vigore
 
+2007 A
+2000 A
+2003
+2014 A
+2015 A
 2004
 2004
 2014
@@ -1523,12 +1504,15 @@ Entrata in vigore
 2000 A
 2002
 2002
+2015
+2014 A
 2009 A
 2004
 2004
 2007 A
 2011 A
 2004
+2015 A
 2002
 2002
 2004 A
@@ -1550,15 +1534,12 @@ Entrata in vigore
 2014
 2001
 2002
-2004 A
-2002
-2002
-2007 A
-2004
-2006
-2002
-2001
 
+6 gennaio
+4 novembre
+4 novembre
+22 giugno
+18 dicembre
 28 giugno
 28 giugno
 5 aprile
@@ -1569,12 +1550,15 @@ Entrata in vigore
 4 novembre
 4 novembre
 4 novembre
+17 novembre
+21 febbraio
 30 giugno
 28 giugno
 16 agosto
 21 luglio
 20 marzo
 28 giugno
+31 agosto
 4 novembre
 4 novembre
 15 febbraio
@@ -1596,15 +1580,12 @@ Entrata in vigore
 27 marzo
 4 novembre
 4 novembre
-28 giugno
-4 novembre
-4 novembre
-27 luglio
-28 giugno
-17 febbraio
-4 novembre
-4 novembre
 
+2008
+2003
+2003
+2014
+2015
 2004
 2004
 2014
@@ -1615,12 +1596,15 @@ Entrata in vigore
 2003
 2003
 2003
+2015
+2015
 2009
 2004
 2004
 2007
 2011
 2004
+2015
 2003
 2003
 2005
@@ -1640,14 +1624,6 @@ Entrata in vigore
 2004
 2010
 2014
-2003
-2003
-2004
-2003
-2003
-2007
-2004
-2007
 2003
 2003
 
@@ -1658,12 +1634,21 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Norvegia
+Nuova Zelanda
+Tokelau
+Oman
+Paesi Bassi*
+Pakistan
+Panama
+Paraguay
 Perù
 Polonia
 Portogallo
 Qatar*
 Regno Unito
 Romania
+Ruanda
 Saint Vincent e Grenadine
 Seicelle
 Serbia
@@ -1678,6 +1663,7 @@ Svezia
 Svizzera
 Tanzania
 Tonga
+Turchia*
 Turchia
 Ucraina
 Ungheria
@@ -1685,12 +1671,21 @@ Unione europea*
 Uruguay
 Vanuatu
 
+29 aprile
+18 novembre
+18 novembre
+28 maggio
+29 aprile
+19 dicembre
+13 settembre
+29 marzo
 11 aprile
 17 gennaio
 28 febbraio
 15 novembre
 29 aprile
 20 marzo
+20 ottobre
 29 marzo
 13 settembre
 3 febbraio
@@ -1706,6 +1701,7 @@ Vanuatu
 11 febbraio
 20 novembre
 25 gennaio
+25 gennaio
 6 marzo
 8 novembre
 29 aprile
@@ -1716,12 +1712,21 @@ Vanuatu
 
 Entrata in vigore
 
+2004 A
+2002
+2002
+2007 A
+2004
+2006
+2002
+2001
 2002
 2006
 2003
 2004 A
 2004
 2001
+2015 A
 2004 A
 2010 A
 2010 A
@@ -1737,18 +1742,28 @@ Entrata in vigore
 2003 A
 2003 A
 2011
+2011
 2009 A
 2004 A
 2004
 2008
 2005 A
 
+28 giugno
+4 novembre
+4 novembre
+27 luglio
+28 giugno
+17 febbraio
+4 novembre
+4 novembre
 4 novembre
 18 marzo
 4 novembre
 14 gennaio
 28 giugno
 4 novembre
+19 dicembre
 28 maggio
 12 novembre
 4 aprile
@@ -1764,18 +1779,28 @@ Entrata in vigore
 4 novembre
 19 gennaio
 26 marzo
+26 marzo
 6 maggio
 7 gennaio
 28 giugno
 4 aprile
 8 gennaio
 
+2004
+2003
+2003
+2007
+2004
+2007
+2003
+2003
 2003
 2006
 2003
 2005
 2004
 2003
+2015
 2004
 2010
 2010
@@ -1791,6 +1816,7 @@ Entrata in vigore
 2003
 2004
 2011
+2011
 2009
 2005
 2004
@@ -1798,10 +1824,10 @@ Entrata in vigore
 2006
 
 * Riserve e dichiarazioni.
-
-Le riserve e dichiarazioni non sono pubblicate nella RU.
-Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione dell’aviazione
-civile internazionale: www.icao.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese e francese, può
+essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
+www.icao.int > secretariat >legal >Lists oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non vale per la Regione amministrativa speciale (RAS) Hong Kong.
 b La Conv. non vale per le Isole Féroé.
 
