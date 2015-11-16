@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2014-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20140703/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20140703-de-pdf-a.pdf"
+version: "2015-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20151117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20151117-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 3. Juli 2014)
+(Stand am 17. November 2015)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19293 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
@@ -38,8 +38,7 @@ sind wie folgt übereingekommen:
 
 AS 2005 4395; BBl 2004 2893
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Übersetzung des französischen Originaltextes.
 2
 AS 2005 4393
 3
@@ -1029,9 +1028,9 @@ ten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde beim Depositar
 zwischen den Staaten in Kraft, die eine solche Urkunde hinterlegt haben. Eine von
 einer Organisation der regionalen Wirtschaftsintegration hinterlegte Urkunde wird
 insoweit nicht gezählt.
-7 Für andere Staaten und für andere Organisationen der regionalen Wirtschaftsinteg-
+7 Für andere Staaten und für andere Organisationen der regionalen Wirtschaftsin-
 
-ration tritt dieses Übereinkommen sechzig Tage nach Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
+tegration tritt dieses Übereinkommen sechzig Tage nach Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 8 Der Depositar notifiziert allen Unterzeichnern und Vertragsstaaten umgehend
 
 a)
@@ -1185,7 +1184,7 @@ des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 
 Luftfahrt
 
-Geltungsbereich am 3. Juli 201413
+Geltungsbereich am 17. November 201513
 Vertragsstaaten
 
 Ratifikation
@@ -1195,8 +1194,10 @@ Inkrafttreten
 
 Ägypten
 Albanien
+Äquatorialguinea
 Argentinien*
 Armenien
+Aserbaidschan*
 Äthiopien
 Australien
 Bahrain
@@ -1204,6 +1205,7 @@ Barbados
 Belgien*
 Belize
 Benin
+Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
@@ -1214,6 +1216,7 @@ Chinaa
 Macau
 Cook-Inseln
 Costa Rica
+Côte d’Ivoire
 Dänemarkb
 Deutschland*
 Dominikanische Republik
@@ -1227,18 +1230,19 @@ Gabun
 Gambia
 Georgien
 Griechenland
+Guyana
 Indien
-Irland
-Island
-Israel
 
 24. Februar
 2005 B
 20. Oktober
 2004 B
+18. September 2015
 16. Dezember 2009 B
 16. April
 2010
+10. Februar
+2015 B
 23. April
 2014 B
 25. November 2008
@@ -1252,6 +1256,8 @@ Israel
 1999
 30. März
 2004
+6. Mai
+2015
 9. März
 2007 B
 28. März
@@ -1271,6 +1277,8 @@ Israel
 2007 B
 9. Juni
 2011
+4. Februar
+2015
 29. April
 2004
 29. April
@@ -1294,22 +1302,20 @@ Israel
 20. Dezember 2010 B
 22. Juli
 2002
+23. Dezember 2014 B
 1. Mai
 2009 B
-29. April
-2004
-17. Juni
-2004
-19. Januar
-2011 B
 
 25. April
 2005
 19. Dezember 2004
+17. November 2015
 14. Februar
 2010
 15. Juni
 2010
+11. April
+2015
 22. Juni
 2014
 24. Januar
@@ -1321,6 +1327,8 @@ Israel
 4. November 2003
 29. Mai
 2004
+5. Juli
+2015
 8. Mai
 2007
 4. November 2003
@@ -1340,6 +1348,8 @@ Israel
 2007
 8. August
 2011
+5. April
+2015
 28. Juni
 2004
 28. Juni
@@ -1363,23 +1373,18 @@ Israel
 18. Februar
 2011
 4. November 2003
+21. Februar
+2015
 30. Juni
 2009
-28. Juni
-2004
-16. August
-2004
-20. März
-2011
 
 13
 
 22
 
-AS 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321 und
-2014 2389.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321,
+2014 2389 und 2015 5993. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.748.411
 
@@ -1393,6 +1398,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Irland
+Island
+Israel*
 Italien
 Jamaika
 Japan*
@@ -1400,10 +1408,12 @@ Jordanien
 Kamerun
 Kanada*
 Kap Verde
+Kasachstan
 Katar*
 Kenia
 Kolumbien
 Kongo (Brazzaville)
+Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1423,7 +1433,7 @@ Mexiko
 Moldau
 Monaco
 Mongolei
-Montenegro
+Montenegro*
 Mosambik
 Namibia
 Neuseeland
@@ -1432,12 +1442,13 @@ Niederlande*
 Nigeria
 Norwegen
 Oman
-Österreich*
-Pakistan
-Panama
-Paraguay
-Peru
 
+29. April
+2004
+17. Juni
+2004
+19. Januar
+2011 B
 29. April
 2004
 7. Juli
@@ -1450,12 +1461,16 @@ Peru
 19. November 2002
 23. August
 2004 B
+2. Juli
+2015 B
 15. November 2004 B
 7. Januar
 2002
 28. März
 2003
 19. Dezember 2011 B
+21. Juli
+2014 B
 30. Oktober
 2007 B
 23. Januar
@@ -1504,15 +1519,13 @@ Peru
 2004 B
 28. Mai
 2007 B
-29. April
-2004 B
-19. Dezember 2006
-13. September 2002
-29. März
-2001
-11. April
-2002
 
+28. Juni
+2004
+16. August
+2004
+20. März
+2011
 28. Juni
 2004
 5. September 2009
@@ -1522,12 +1535,15 @@ Peru
 4. November 2003
 22. Oktober
 2004
+31. August
+2015
 14. Januar
 2005
 4. November 2003
 4. November 2003
 17. Februar
 2012
+19. September 2014
 29. Dezember 2007
 23. März
 2008
@@ -1573,13 +1589,6 @@ Peru
 2004
 27. Juli
 2007
-28. Juni
-2004
-17. Februar
-2007
-4. November 2003
-4. November 2003
-4. November 2003
 23
 
 0.748.411
@@ -1593,8 +1602,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Österreich*
+Pakistan
+Panama
+Paraguay
+Peru
+Philippinen*
 Polen
 Portugal
+Ruanda
 Rumänien
 Saudi-Arabien
 Schweden
@@ -1611,7 +1627,7 @@ Syrien
 Tansania
 Tonga
 Tschechische Republik*
-Türkei
+Türkei*
 Ukraine
 Ungarn
 Uruguay
@@ -1621,10 +1637,22 @@ Vereinigte Staaten*
 Vereinigtes Königreich
 Zypern
 
+29. April
+2004 B
+19. Dezember 2006
+13. September 2002
+29. März
+2001
+11. April
+2002
+19. Oktober
+2015 B
 17. Januar
 2006
 28. Februar
 2003
+20. Oktober
+2015 B
 20. März
 2001
 15. Oktober
@@ -1667,9 +1695,18 @@ Zypern
 2004
 20. November 2002 B
 
+28. Juni
+2004
+17. Februar
+2007
+4. November 2003
+4. November 2003
+4. November 2003
+18. Dezember 2015
 18. März
 2006
 4. November 2003
+19. Dezember 2015
 4. November 2003
 14. Dezember 2003
 28. Juni
@@ -1708,17 +1745,12 @@ Zypern
 2004
 4. November 2003
 
-*
-
-a
-b
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen und
+französischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/secretariat/legal/Pages/TreatyCollection > Current lists of parties to
+multilateral air law treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
+a Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
+b Das Übereink. gilt nicht für die Färöer.
 
 24
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation:
-http://www.icao.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
-Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
-Das Übereink. gilt nicht für die Färöer.
