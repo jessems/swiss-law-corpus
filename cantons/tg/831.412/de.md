@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.412"
 title: "Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/93075/de"
+version: "2015-11-17"
+source: "https://www.lexfind.ch/tolv/237393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18534"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 
 Verfahrensrechtliche Bestimmungen der Ostschweizer
 BVG- und Stiftungsaufsicht (AVS)
-vom 26. November 2010 (Stand 1. Januar 2011)
+vom 26. November 2010 (Stand 17. November 2015)
 
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht erlässt
 in Ausführung von Art. 97 Abs. 2 des Bundesgesetzes über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge vom 25. Juni 19821) und Art. 80 ff. des
-Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 2) sowie in Anwendung
-von Artikel 11 Buchstabe h der Interkantonalen Vereinbarung über die Ostschweizer
-BVG- und Stiftungsaufsicht vom 26. September 20053) die nachfolgenden
+Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 (BVG)1) und Art. 80 ff.
+des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)2) sowie in
+Anwendung von Art. 11 lit. h der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht vom 26. September 20053) die nachfolgenden
 Verfahrensrechtlichen Bestimmungen:
 
 1. Allgemeine Bestimmungen
@@ -36,7 +35,7 @@ den Kantonen St.Gallen und Thurgau.
 der Aufsicht des Bundes oder einer Gemeinde des Kantons Thurgau unterstehen, sowie auf kirchliche Stiftungen und Familienstiftungen4).
 Art. 2
 Zuständigkeit
-1 Die Ostschweizer BVG- und Stiftungsaufsicht ist Aufsichtsbehörde 5).
+1 Die Ostschweizer BVG- und Stiftungsaufsicht ist Aufsichtsbehörde5).
 
 1)
 2)
@@ -46,9 +45,9 @@ Zuständigkeit
 
 SR 831.40
 SR 210
-831.41
-Art. 87 ZGB; SR 210
-Art. 61 Abs. 1 BVG; SR 831.40
+RB 831.41
+Art. 87 ZGB
+Art. 61 Abs. 1 BVG
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -58,7 +57,7 @@ Art. 61 Abs. 1 BVG; SR 831.40
 
 Vereinbarung - BVG- und Stiftungsaufsicht
 
-Für die ihrer Aufsicht unterstellten klassischen Stiftungen 1) ist sie zudem Änderungs- und Umwandlungsbehörde. Das gilt auch für die einer Gemeindeaufsicht unterstehenden klassischen Stiftung.
+Für die ihrer Aufsicht unterstellten klassischen Stiftungen 1) ist sie zudem Änderungs- und Umwandlungsbehörde. Das gilt auch für die einer Gemeindeaufsicht unterstehenden klassischen Stiftungen. *
 2
 
 2. Aufgaben der Vorsorgeeinrichtung und der klassischen
@@ -89,8 +88,8 @@ die genehmigte und rechtsgültig unterzeichnete Jahresrechnung;
 b)
 den Bericht über die Geschäftstätigkeit;
 c)
-den Bericht der Revisionsstelle, wenn nicht eine Befreiung nach Art. 83b
-Abs. 2 ZGB vorliegt.
+den Bericht der Revisionsstelle, wenn nicht eine Befreiung nach
+Art. 83b Abs. 2 ZGB vorliegt.
 Art. 6
 Weitere Unterlagen
 1 Die Vorsorgeeinrichtung oder die klassische Stiftung reicht auf Verlangen weitere
@@ -100,7 +99,7 @@ Unterlagen ein.
 
 2
 
-Art. 84 Abs. 2 ZGB; SR 210
+Art. 84 Abs. 2 ZGB
 
 Vereinbarung - BVG- und Stiftungsaufsicht
 
@@ -122,7 +121,8 @@ gewährt Destinatären auf Anfrage Einblick in die Jahresrechnung und in den
 Bericht der Revisionsstelle.
 Art. 8
 Informationspflichten gegenüber der Aufsichtsbehörde
-1 Die Vorsorgeeinrichtung oder die klassische Stiftung benachrichtigt die Aufsichtsbehörde unverzüglich über Vorgänge, die auf ihr Vermögen oder auf ihre weitere Tätigkeit wesentlichen Einfluss haben.
+1 Die Vorsorgeeinrichtung oder die klassische Stiftung benachrichtigt die Aufsichtsbehörde unverzüglich über Vorgänge, die auf ihr Vermögen oder auf ihre weitere
+Tätigkeit wesentlichen Einfluss haben.
 
 3. Aufgaben der Aufsichtsbehörde
 Art. 9
@@ -131,9 +131,9 @@ Grundsatz
 a)
 erfüllt die ihr von der Gesetzgebung2) übertragenen Aufgaben;
 b)
-führt das Register über die berufliche Vorsorge 3);
+führt das Register über die berufliche Vorsorge3);
 c)
-trifft die zur Erfüllung ihrer Aufgaben erforderlichen Anordnungen 4).
+trifft die zur Erfüllung ihrer Aufgaben erforderlichen Anordnungen4).
 Art. 10 Einsichtnahme
 1 Die Aufsichtsbehörde nimmt Einsicht in die eingereichten Unterlagen.
 2 Die Einsichtnahme bewirkt keine Entlastung der verantwortlichen Organe der Vorsorgeeinrichtung oder der klassischen Stiftung.
@@ -143,8 +143,8 @@ Art. 10 Einsichtnahme
 3)
 4)
 
-Art. 65a und 86b BVG; SR 831.40
-Art. 84 Abs. 2 ZGB; SR 210, und Art. 62 BVG
+Art. 65a und Art. 86b BVG
+Art. 84 Abs. 2 ZGB und Art. 62 BVG
 Art. 48 Abs. 1 BVG
 Art. 62 Abs. 1 BVG und Art. 84 ff. ZGB
 
@@ -154,8 +154,7 @@ Art. 62 Abs. 1 BVG und Art. 84 ff. ZGB
 
 Vereinbarung - BVG- und Stiftungsaufsicht
 
-Art. 11
-Verfügungen, a) Gegenstände
+Art. 11 Verfügungen, a) Gegenstände
 1 Die Aufsichtsbehörde erlässt Verfügungen insbesondere über:
 a)
 Unterstellung der Vorsorgeeinrichtung oder der klassischen Stiftung unter ihre
@@ -167,17 +166,19 @@ c)
 d)
 Änderung oder Neuschrift der Stiftungsurkunde oder anderer Rechtsgrundlagen einer Vorsorgeeinrichtung oder klassischen Stiftung;
 e)
-Genehmigung von Vermögensübertragungen oder -aufteilungen zwischen Vorsorgeeinrichtungen;
+Genehmigung von Vermögensübertragungen oder -aufteilungen zwischen
+Vorsorgeeinrichtungen;
 f)
 Zusammenschluss oder Aufhebung von Vorsorgeeinrichtungen;
 g)
 Genehmigung der Gesamt- und Teilliquidationsreglemente von Vorsorgeeinrichtungen.
 Art. 12 b) Massnahmen zur Behebung von Mängeln
 1 Die Aufsichtsbehörde verfügt die zur Behebung von Mängeln geeigneten Massnahmen, indem sie insbesondere:
-a)
-der Vorsorgeeinrichtung, der klassischen Stiftung, der Kontrollstelle, der Revisionsstelle oder dem Experten für die berufliche Vorsorge Weisungen erteilt;
+a) * der Vorsorgeeinrichtung, der klassischen Stiftung, der Revisionsstelle oder
+dem Experten für die berufliche Vorsorge Weisungen erteilt;
 b)
-Organe der Vorsorgeeinrichtung oder der klassischen Stiftung abberuft und interimistische Verwaltungen einsetzt;
+Organe der Vorsorgeeinrichtung oder der klassischen Stiftung abberuft und
+interimistische Verwaltungen einsetzt;
 c)
 Beschlüsse der Vorsorgeeinrichtung oder der klassischen Stiftung ändert oder
 aufhebt;
@@ -192,7 +193,7 @@ Ordnungsbussen verhängt.
 
 4. Rechtsschutz
 Art. 13 Zuständigkeit
-1 Verfügungen der Aufsichtsbehörde, welche die berufliche Vorsorge betreffen, können angefochten werden 1).
+1 Verfügungen der Aufsichtsbehörde, welche die berufliche Vorsorge betreffen, können angefochten werden1).
 2 Das zuständige kantonale Gericht 2) beurteilt im Klageverfahren Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Destinatären.
 
 1)
@@ -200,7 +201,7 @@ Art. 13 Zuständigkeit
 
 4
 
-Art. 74 Abs. 1 BVG; SR 831.40
+Art. 74 Abs. 1 BVG
 Art. 73 BVG
 
 Vereinbarung - BVG- und Stiftungsaufsicht
@@ -210,19 +211,20 @@ Vereinbarung - BVG- und Stiftungsaufsicht
 Gegen Verfügungen der Aufsichtsbehörde, die klassische Stiftungen betreffen,
 kann bei Stiftungen mit Sitz im Kanton St.Gallen Rekurs beim Finanzdepartement
 des Kantons St.Gallen, bei Stiftungen mit Sitz im Kanton Thurgau Beschwerde beim
-Verwaltungsgericht des Kantons Thurgau erhoben werden.
+Departement für Finanzen und Soziales des Kantons Thurgau und bei den Stiftungen
+mit Sitz im Kanton Tessin beim Tribunale d'appello in Lugano Rekurs erhoben werden. *
 3
 
 5. Schlussbestimmungen
 Art. 14 Aufhebung bisherigen Rechtes
 1 Die Verfahrensrechtlichen Bestimmungen betreffend die Aufsicht über Vorsorgeeinrichtungen und Stiftungen (AVS) vom 19. April 2007 werden aufgehoben.
 Art. 15 Vollzugsbeginn
-1 Dieser Erlass wird ab 1. Januar 2011 angewendet.
-2 Er wird nach Art. 7 der Interkantonalen Vereinbarung über die Ostschweizer BVGund Stiftungsaufsicht vom 26. September 20052) in den Vereinbarungskantonen publiziert.
+1 Dieser Erlass wird ab 17. November 2015 angewendet. *
+2 Er wird nach Art. 7 der Interkantonalen Vereinbarung über die Ostschweizer BVGund Stiftungsaufsicht vom 26. September 2005 1) in den Vereinbarungskantonen publiziert.
 
-2)
+1)
 
-831.41
+RB 831.41
 
 5
 
@@ -233,17 +235,42 @@ Vereinbarung - BVG- und Stiftungsaufsicht
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Art. 2 Abs. 2
+Art. 12 Abs. 1,
+a)
+Art. 13 Abs. 3
+Art. 15 Abs. 1
 
 6
 
 Beschluss
 26.11.2010
+16.11.2015
+16.11.2015
 
 Inkrafttreten
 01.01.2011
+17.11.2015
+17.11.2015
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 Amtsblatt
 8/2011
+50/2015
+50/2015
+
+16.11.2015
+16.11.2015
+
+17.11.2015
+17.11.2015
+
+geändert
+geändert
+
+50/2015
+50/2015
