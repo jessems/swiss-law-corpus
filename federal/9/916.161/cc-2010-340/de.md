@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/340"
 title: "Verordnung vom 12. Mai 2010 über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV)"
 short: "PSMV"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-340-20150701-de-pdf-a.pdf"
+version: "2015-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20151117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-340-20151117-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Inverkehrbringen von Pflanzenschutzmitteln
 (Pflanzenschutzmittelverordnung, PSMV)
-vom 12. Mai 2010 (Stand am 1. Juli 2015)
+vom 12. Mai 2010 (Stand am 17. November 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -3493,7 +3493,7 @@ Art. 78103
 Befugnisse der Zollstellen
 
 Die Zollstellen kontrollieren auf Ersuchen der Zulassungsstelle, ob Pflanzenschutzmittel den Einfuhrbestimmungen dieser Verordnung entsprechen. Im Übrigen gilt
-Artikel 84 Absatz 3 ChemV104.
+Artikel 83 Absatz 3 ChemV104.
 Art. 79
 
 Gebühren
@@ -3507,7 +3507,7 @@ Gebühren des Bundesamtes für Landwirtschaft.
 
 SR 946.513.7
 Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1781).
+(AS 2015 1781). Berichtigung vom 17. Nov. 2015 (AS 2015 4483).
 104 SR 813.11
 105 SR 910.11
 
