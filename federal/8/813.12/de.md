@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20150901-de-pdf-a.pdf"
+version: "2015-11-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20151117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20151117-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Biozidprodukten
 813.12
 
 (Biozidprodukteverordnung, VBP)
-vom 18. Mai 2005 (Stand am 1. September 2015)
+vom 18. Mai 2005 (Stand am 17. November 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -888,7 +888,8 @@ Es ist nach den gemeinsamen Grundsätzen von Anhang VI der Verordnung
 
 Siehe Fussnote zu Art. 1b Abs. 3.
 Die aktualisierte Liste der notifizierten Wirkstoffe kann unter der Website des BAG
-(www.cheminfo.ch) kostenlos abgerufen sowie bei der Anmeldestelle für Chemikalien,
+(www.bag.admin.ch > Themen > Chemikalien > Organisation der Chemikaliensicherheit
+> Anmeldestelle) kostenlos abgerufen sowie bei der Anmeldestelle für Chemikalien,
 3003 Bern, gegen Verrechnung bezogen oder kostenlos eingesehen werden.
 Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1985).
@@ -11079,7 +11080,8 @@ denen die im Biozidprodukt enthaltenen Wirkstoffe bezogen werden, in die
 obengenannte Liste;
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014 (AS 2014 2073). Bereinigt
-gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+gemäss Ziff. II der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985) und
+gemäss Berichtigung vom 17. Nov. 2015 (AS 2015 4481).
 250 Siehe Fussnote zu Art. 1b Abs. 3.
 
 168
@@ -11105,8 +11107,8 @@ abgelaufen ist.
 
 2 Für Daten über alte Wirkstoffe, die für die jeweilige Produktart nach Anhang II der
 
-Verordnung (EG) 1451/2007252 aufgeführt sind, einschliesslich der Daten, die keine
-Versuche an Wirbeltieren beinhalten, gilt Artikel 29a.
+Verordnung (EU) Nr. 1062/2014252 aufgeführt sind, einschliesslich der Daten, die
+keine Versuche an Wirbeltieren beinhalten, gilt Artikel 29a.
 3 Die Absätze 1 und 2 gelten nicht für Biozidprodukte, die Wirkstoffe der Katego-
 
 rien 1–5 und 7 nach Anhang 1 enthalten.
@@ -11155,8 +11157,8 @@ national anerkannte Methoden angewendet werden; diese müssen begründet werden.
 252
 253
 
-Siehe Fussnote zu Art. 62 Abs 1 Bst. a.
-Siehe Fussnote zu Art. 9 Abs. 1 Bst. c.
+Siehe Fussnote zu Art. 28 Abs. 4.
+Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
 Verordnung (EG) Nr. 1896/2000 der Kommission vom 7. September 2000 über die erste
 Phase des Programms gemäss Artikel 16 Absatz 2 der Richtlinie 98/8/EG des Europäischen Parlaments und des Rates über Biozid-Produkte, ABl. L 228 vom 8.9.2000, S. 6;
 zuletzt geändert durch Verordnung (EG) Nr. 2032/2003, ABl. L 307 vom 24.11.2003,
