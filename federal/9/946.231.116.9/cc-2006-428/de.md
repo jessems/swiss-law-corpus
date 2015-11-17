@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2015-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20150811/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20150811-de-pdf-a.pdf"
+version: "2015-11-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20151118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20151118-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.116.9
 
-vom 28. Juni 2006 (Stand am 11. August 2015)
+vom 28. Juni 2006 (Stand am 18. November 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -188,7 +188,8 @@ Finanzsanktionen richten
 4
 
 Ursprünglich: Anhang 1. Dieser Anhang wird in der AS nicht veröffentlicht
-(AS 2013 255 2071 2447, 2014 795 2473 4419 4689, 2015 2725). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
+(AS 2013 255 2071 2447, 2014 795 2473 4419 4689, 2015 2725 4817). Der Inhalt des
+Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
 bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 Masnahmen gegenüber Belarus. V
