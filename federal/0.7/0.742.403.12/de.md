@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2015-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150915-de-pdf-a.pdf"
+version: "2015-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20151119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20151119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,17 +13,16 @@ Originaltext
 
 0.742.403.12
 
-Protokoll vom 3. Juni 1999
-betreffend die Änderung des Übereinkommens
-über den internationalen Eisenbahnverkehr (COTIF)
-vom 9. Mai 1980
-(Protokoll 1999)
+Übereinkommen
+über den internationalen Eisenbahnverkehr in der Fassung
+des Änderungsprotokolls vom 3. Juni 1999
+(COTIF)
 Abgeschlossen in Vilnius am 3. Juni 1999
 Von der Bundesversammlung genehmigt am 14. Dezember 20011
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 2002
 Für die Schweiz in Kraft getreten am 1. Juli 2006
 
-(Stand am 15. September 2015)
+(Stand am 19. November 2015)
 
 In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 19802, im Folgenden
 «COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte
@@ -59,6 +58,10 @@ in der Erwägung, dass die seit der Unterzeichnung des Übereinkommens am
 9. Mai 1980 eingetretenen politischen, wirtschaftlichen und rechtlichen Veränderungen in einer Vielzahl von Mitgliedstaaten Anlass geben, für weitere
 Rechtsbereiche, die für den internationalen Eisenbahnverkehr von Bedeutung sind, einheitliche Rechtsvorschriften aufzustellen und weiterzuentwickeln,
 
+–
+
+in der Erwägung, dass die Staaten, unter Berücksichtigung besonderer öffentlicher Belange, wirksamere Schritte unternehmen sollten, um immer
+
 AS 2006 3101; BBl 2001 3945
 1
 AS 2006 3099
@@ -68,13 +71,10 @@ SR 0.742.403.1
 1
 
 0.742.403.12
-–
 
 Eisenbahnen
 
-in der Erwägung, dass die Staaten, unter Berücksichtigung besonderer öffentlicher Belange, wirksamere Schritte unternehmen sollten, um immer
 noch bestehende Hindernisse beim Grenzübergang im internationalen Eisenbahnverkehr abzubauen,
-
 –
 
 in der Erwägung, dass es im Interesse des internationalen Eisenbahnverkehrs
@@ -119,6 +119,8 @@ die Mitgliedstaaten auf. Die Unterzeichnung erfolgt in Bern beim vorläufigen De
 der Annahme oder der Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden so bald wie möglich beim vorläufigen Depositar hinterlegt.
 § 3 Die Mitgliedstaaten, die dieses Protokoll nicht innerhalb der in § 1 vorgesehenen Frist unterzeichnet haben, und Staaten, deren Beitrittsantrag zum COTIF 1980
 gemäss dessen Artikel 23 § 2 rechtsverbindlich angenommen ist, können bis zum
+Inkrafttreten dieses Protokolls diesem durch Hinterlegung einer Beitrittsurkunde
+beim vorläufigen Depositar beitreten.
 
 3
 
@@ -126,12 +128,10 @@ gemäss dessen Artikel 23 § 2 rechtsverbindlich angenommen ist, können bis zum
 
 SR 0.111
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
 
-Inkrafttreten dieses Protokolls diesem durch Hinterlegung einer Beitrittsurkunde
-beim vorläufigen Depositar beitreten.
+COTIF
+
 § 4 Der Beitritt eines Staates zum COTIF 1980 gemäss dessen Artikel 23, der nach
 Auflegung dieses Protokolls zur Unterzeichnung und vor seinem Inkrafttreten beantragt wird, gilt sowohl für das COTIF 1980 als auch für das Übereinkommen in der
 Fassung der Anlage zu diesem Protokoll.
@@ -182,15 +182,15 @@ der Fassung der Anlage zu diesem Protokoll).
 § 2 Spätestens drei Monate nach Inkrafttreten dieses Protokolls beruft der Generalsekretär der OTIF den Fachausschuss für technische Fragen ein.
 § 3 Nach Inkrafttreten dieses Protokolls endet die Amtszeit des Verwaltungsausschusses, der gemäss Artikel 6 § 2 Buchstabe b) COTIF 1980 bestellt wurde, mit
 dem von der Generalversammlung festgesetzten Zeitpunkt, der mit dem für den
+Beginn der Amtszeit der von ihr bezeichneten Mitglieder und Ersatzmitglieder des
+Verwaltungsausschusses (Art. 14 § 2 Bst. b) COTIF in der Fassung der Anlage zu
+diesem Protokoll) übereinstimmen muss.
 3
 
 0.742.403.12
 
 Eisenbahnen
 
-Beginn der Amtszeit der von ihr bezeichneten Mitglieder und Ersatzmitglieder des
-Verwaltungsausschusses (Art. 14 § 2 Bst. b) COTIF in der Fassung der Anlage zu
-diesem Protokoll) übereinstimmen muss.
 § 4 Die Amtszeit des im Zeitpunkt des Inkrafttretens dieses Protokolls im Amt
 befindlichen Generaldirektors des Zentralamtes endet mit Ablauf des Zeitraumes,
 für den er gemäss Artikel 7 § 2 Buchstabe d) COTIF 1980 bestellt worden ist. Er übt
@@ -234,14 +234,15 @@ Diese Bestimmung findet keine Anwendung auf Mitgliedstaaten, die den Mindestbeit
 § 8 Auf Verträge über die Beförderung von Personen oder Gütern im internationalen Verkehr zwischen den Mitgliedstaaten, die gemäss den Einheitlichen Rechtsvorschriften CIV 1980 oder den Einheitlichen Rechtsvorschriften CIM 1980 geschlossen wurden, finden auch nach Inkrafttreten dieses Protokolls die im Zeitpunkt des
 Vertragsabschlusses geltenden Einheitlichen Rechtsvorschriften Anwendung.
 § 9 Die zwingenden Bestimmungen der Einheitlichen Rechtsvorschriften CUV und
-der Einheitlichen Rechtsvorschriften CUI finden auf Verträge, die vor dem Inkraft4
+der Einheitlichen Rechtsvorschriften CUI finden auf Verträge, die vor dem Inkrafttreten dieses Protokolls geschlossen wurden, ein Jahr nach seinem Inkrafttreten
+Anwendung.
 
-Änd. des COTIF. Prot. 1999
+4
 
 0.742.403.12
 
-treten dieses Protokolls geschlossen wurden, ein Jahr nach seinem Inkrafttreten
-Anwendung.
+COTIF
+
 Art. 7
 
 Wortlaut des Protokolls
@@ -305,12 +306,12 @@ einheitliche Rechtsordnungen für folgende Rechtsbereiche aufstellen:
 einzigen Vertrages sind;
 2. Vertrag über die Verwendung von Wagen als Beförderungsmittel im internationalen Eisenbahnverkehr;
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 3.
 4.
-
-0.742.403.12
 
 Vertrag über die Nutzung der Infrastruktur im internationalen Eisenbahnverkehr;
 Beförderung gefährlicher Güter im internationalen Eisenbahnverkehr;
@@ -431,9 +432,9 @@ b)
 die «Einheitlichen Rechtsvorschriften für den Vertrag über die internationale
 Eisenbahnbeförderung von Gütern (CIM)», Anhang B zum Übereinkommen,
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 c)
 
@@ -541,11 +542,11 @@ Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009, in Kraft s
 1. Dez. 2010 (AS 2011 5075).
 Siehe SR 0.979.1
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 12
-
-0.742.403.12
 
 Vollstreckung von Urteilen. Arrest und Pfändung
 
@@ -684,7 +685,7 @@ n)
 
 entscheidet über die Bedingungen des Beitrittes einer regionalen Organisation für wirtschaftliche Zusammenarbeit (Art. 38 § 1);
 
-Änd. des COTIF. Prot. 1999
+COTIF
 
 0.742.403.12
 
@@ -814,7 +815,7 @@ n)
 
 überwacht die Geschäftsführung des Generalsekretärs;
 
-Änd. des COTIF. Prot. 1999
+COTIF
 
 0.742.403.12
 
@@ -940,9 +941,9 @@ b)
 prüft die Anträge, die gemäss Artikel 33 § 2 der Generalversammlung zur
 Entscheidung vorzulegen sind.
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 2 Der Revisionsausschuss ist beschlussfähig (Art. 13 § 3), wenn die Mehrheit der
 Mitgliedstaaten vertreten ist.
@@ -1076,9 +1077,9 @@ m) die Mitteilungen der Mitgliedstaaten, der internationalen Organisationen und
 Verbände, die in Artikel 16 § 5 genannt sind, sowie der am internationalen
 Eisenbahnverkehr beteiligten Unternehmen (Beförderer, Infrastrukturbetreiber usw.) entgegenzunehmen und sie gegebenenfalls den anderen Mitglied18
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 staaten, den internationalen Organisationen und Verbänden sowie den Unternehmen zur Kenntnis zu bringen;
 n)
@@ -1191,9 +1192,9 @@ b)
 der Teil des Beitrages nach dem Schlüssel der Vereinten Nationen wird nur
 anteilig im Verhältnis der Länge der gemäss Artikel 24 §§ 1 und 2 eingetragenen Linien oder Eisenbahnstrecken zur Gesamtlänge der Eisenbahninfrastruktur auf dem Gebiet dieses Mitgliedstaates, zuzüglich der Länge der ge-
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 mäss Artikel 24 § 1 eingetragenen Linien, berechnet; in keinem Falle darf er
 weniger als 0,01 Prozent betragen.
@@ -1281,11 +1282,11 @@ dem Tag wirksam, an dem der Depositar den Mitgliedstaaten davon Kenntnis gegeben
 Fassung gemäss Beschluss des Revisionsausschusses vom 26. Juni 2014, in Kraft seit
 1. Juli 2015 (AS 2015 2131).
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 29
-
-0.742.403.12
 
 Schiedsvertrag. Gerichtskanzlei
 
@@ -1401,7 +1402,7 @@ Einheitlichen Rechtsvorschriften CIM, ausgenommen Artikel 1, 5, 6 §§ 1
 und 2, Artikel 8, 12, 13 § 2, Artikel 14, 15 §§ 2 und 3, Artikel 19 §§ 6 und 7
 sowie Artikel 23–27, 30–33, 36–41 und 44–48;
 
-Änd. des COTIF. Prot. 1999
+COTIF
 
 0.742.403.12
 
@@ -1499,9 +1500,9 @@ mit und zwischen den Mitgliedstaaten mit dem Inkrafttreten der Beschlüsse ausge
 verlieren ihre Wirkung nach Ablauf eines Monats, gerechnet von dem Tag, an dem
 26
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 der Generalsekretär die Rücknahme eines solchen Widerspruches den übrigen Mitgliedstaaten mitgeteilt hat.
 § 6 Bei der Ermittlung der Zahl der Widersprüche gemäss den §§ 2 und 4 werden
@@ -1603,9 +1604,9 @@ den Tag der Mitteilung des Generalsekretärs an die Mitgliedstaaten über die En
 mit der Mitteilung des Mitgliedstaates über die Wiederaufnahme des internationalen
 28
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Eisenbahnverkehrs auf seinem Gebiet. Der Generalsekretär unterrichtet davon
 unverzüglich die übrigen Mitgliedstaaten.
@@ -1678,9 +1679,9 @@ Mitgliedstaaten erarbeitet.
 
 30
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Protokoll
 über die Vorrechte und Immunitäten der Zwischenstaatlichen
@@ -1792,11 +1793,11 @@ hinsichtlich der von ihnen bei der Wahrnehmung ihrer Aufgaben vorgenommenen Hand
 Grund eines Unfalles, der durch ein einem Vertreter eines Mitgliedstaates
 gehörendes oder von ihm geführtes Kraftfahrzeug oder sonstiges Fahrzeug
 
-Änd. des COTIF. Prot. 1999
+COTIF
 
 0.742.403.12
-
 verursacht wurde, oder im Fall eines Verstosses gegen die für das betreffende Fahrzeug geltenden Verkehrsvorschriften;
+
 b)
 
 Immunität von Festnahme und Untersuchungshaft, ausser wenn sie auf frischer Tat ertappt werden;
@@ -1926,11 +1927,11 @@ c)
 der Generalsekretär für die übrigen Bediensteten der Organisation und für
 die von der Organisation berufenen Sachverständigen.
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 12
-
-0.742.403.12
 
 Verhinderung von Missbrauch
 
@@ -2006,9 +2007,9 @@ Eisenbahninfrastruktur anzuwenden. Dieser Teil der Eisenbahninfrastruktur muss
 genau bezeichnet sein und an eine Eisenbahninfrastruktur eines Mitgliedstaates
 36
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 anschliessen. Hat ein Staat einen solchen Vorbehalt eingelegt, so gelten diese Einheitlichen Rechtsvorschriften nur,
 a)
@@ -2111,11 +2112,11 @@ für den Abschluss und den Inhalt des Beförderungsvertrages.
 
 38
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 7
-
-0.742.403.12
 
 Beförderungsausweis
 
@@ -2234,9 +2235,9 @@ Nachprüfung
 der Beförderungsbedingungen nachzuprüfen, ob die beförderten Gegenstände
 (Handgepäck, Reisegepäck, Fahrzeuge einschliesslich Ladung) und Tiere den Be40
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 förderungsbedingungen entsprechen, wenn es die Gesetze und Vorschriften des
 Staates, in dem die Nachprüfung stattfinden soll, nicht verbieten. Der Reisende ist
@@ -2340,11 +2341,11 @@ b)
 
 den Bestimmungsort.
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 21
-
-0.742.403.12
 
 Verfügungsrecht über das Reisegepäck
 
@@ -2442,9 +2443,9 @@ Haftungsgrund
 durch einen Unfall im Zusammenhang mit dem Eisenbahnbetrieb während seines
 44
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Aufenthaltes in den Eisenbahnwagen oder beim Ein- oder Aussteigen getötet, verletzt oder sonst in seiner körperlichen oder in seiner geistigen Gesundheit beeinträchtigt wird, unabhängig davon, welche Eisenbahninfrastruktur benutzt wird.
 § 2 Der Beförderer ist von dieser Haftung befreit,
@@ -2545,9 +2546,9 @@ befördert werden, haftet der Beförderer gemäss diesen Einheitlichen Rechtsvor
 
 46
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Kapitel II
 Haftung bei Nichteinhaltung des Fahrplans
@@ -2657,11 +2658,11 @@ entstanden ist. Der Berechtigte hat jedoch das Recht nachzuweisen, dass der Scha
 
 48
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 38
-
-0.742.403.12
 
 Aufeinander folgende Beförderer
 
@@ -2756,11 +2757,11 @@ b)
 wenn nur ein Teil des Reisegepäcks durch die Beschädigung entwertet ist,
 den Betrag, der bei Verlust des entwerteten Teiles zu zahlen wäre.
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 43
-
-0.742.403.12
 
 Entschädigung bei verspäteter Auslieferung
 
@@ -2858,9 +2859,9 @@ jährlich beanspruchen, und zwar vom Tag der Reklamation gemäss Artikel 55 oder
 wenn keine Reklamation vorangegangen ist, vom Tag der Klageerhebung an.
 52
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 3 Für Entschädigungen gemäss Artikel 27 und 28 laufen jedoch die Zinsen erst
 von dem Tag an, an dem die für die Bemessung der Höhe der Entschädigung massgebenden Umstände eingetreten sind, wenn dieser Tag später liegt als derjenige der
@@ -2960,9 +2961,9 @@ geschlossen worden ist.
 
 54
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 2 Die anderen Reklamationen aus dem Beförderungsvertrag sind schriftlich an
 den in Artikel 56 §§ 2 und 3 genannten Beförderer zu richten.
@@ -3072,12 +3073,12 @@ b)
 bei äusserlich nicht erkennbarem Schaden, der erst nach der Annahme des
 Reisegepäcks durch den Berechtigten festgestellt worden ist, wenn er
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 1.
 2.
-
-0.742.403.12
 
 die Feststellung gemäss Artikel 54 sofort nach der Entdeckung des
 Schadens und spätestens drei Tage nach der Annahme des Reisegepäcks verlangt und
@@ -3196,9 +3197,9 @@ nachdem dem erstgenannten Beförderer durch gehörige Streitverkündung die Mög
 bestimmt die Fristen für die Streitverkündung und für den Beitritt.
 58
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 2 Der Rückgriff nehmende Beförderer hat sämtliche Beförderer, mit denen er sich
 nicht gütlich geeinigt hat, mit ein und derselben Klage zu belangen; andernfalls
@@ -3263,9 +3264,9 @@ einem einzigen dieser Staaten zugehören, betrieben wird.
 Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009, in Kraft seit
 1. Dez. 2010 (AS 2011 5075).
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Beförderung von Gütern auf der Schiene ist und der einen Antrag auf Beitritt zum
 Übereinkommen stellt, kann sich dabei vorbehalten, diese Einheitlichen Rechtsvorschriften nur auf Beförderungen auf einem Teil der in seinem Gebiet gelegenen
@@ -3368,9 +3369,9 @@ geeigneter Weise zu bescheinigen und das Doppel dem Absender zu übergeben.
 Ladung eines einzigen Wagens zum Gegenstand haben.
 62
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 7 Im Falle einer Beförderung, die das Zollgebiet der Europäischen Gemeinschaft
 oder das Gebiet, in dem das gemeinsame Versandverfahren angewendet wird, berührt, muss jede Sendung von einem Frachtbrief, der den Erfordernissen des Artikels 7 entspricht, begleitet sein.
@@ -3520,11 +3521,11 @@ nicht, so haftet der Beförderer für alle Kosten und Schäden, die dem Verfügu
 
 64
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 9
-
-0.742.403.12
 
 Gefährliche Güter
 
@@ -3621,9 +3622,9 @@ entstehenden Schäden, es sei denn, dass den Beförderer ein Verschulden trifft.
 
 66
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 3 Der Beförderer haftet für die Folgen des Verlustes oder der unrichtigen Verwendung der im Frachtbrief bezeichneten und diesem beigegebenen oder dem
 Beförderer ausgehändigten Urkunden, es sei denn, dass der Verlust oder der durch
@@ -3742,9 +3743,9 @@ vorgesehenen Frist nicht angekommen, so kann der Empfänger seine Rechte aus
 dem Beförderungsvertrag im eigenen Namen gegen den Beförderer geltend machen.
 68
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 4 Der Berechtigte kann die Annahme des Gutes auch nach Einlösung des Frachtbriefes und Zahlung der sich aus dem Beförderungsvertrag ergebenden Forderungen
 so lange verweigern, bis seinem Verlangen auf Feststellung eines behaupteten Schadens Folge geleistet ist.
@@ -3861,9 +3862,9 @@ Eintritt eines Ablieferungshindernisses ohne weiteres zurückgesandt wird.
 
 70
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 2 Entfällt das Ablieferungshindernis, bevor Anweisungen des Absenders beim
 Beförderer eingetroffen sind, so ist das Gut dem Empfänger abzuliefern. Der Absender ist davon unverzüglich zu benachrichtigen.
@@ -3966,9 +3967,9 @@ d)
 natürliche Beschaffenheit gewisser Güter, derzufolge sie gänzlichem oder
 teilweisem Verlust oder Beschädigung, insbesondere durch Bruch, Rost, inneren Verderb, Austrocknen, Verstreuen, ausgesetzt sind;
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 e)
 
@@ -4061,9 +4062,9 @@ endgültigen Ablieferung anzuwenden gewesen wären.
 § 3 Diese Vermutung gilt ferner, wenn der der Neuaufgabe vorangehende Beförderungsvertrag einem anderen mit diesen Einheitlichen Rechtsvorschriften vergleichbaren Übereinkommen über die durchgehende internationale Beförderung von
 74
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Gütern auf der Schiene unterstellt war und dieses Übereinkommen eine gleiche
 Rechtsvermutung zugunsten von Sendungen enthält, die gemäss diesen Einheitlichen Rechtsvorschriften aufgegeben wurden.
@@ -4164,11 +4165,11 @@ Artikel 30 § 4 erwähnten Kosten zu erstatten.
 
 76
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 33
-
-0.742.403.12
 
 Entschädigung bei Überschreitung der Lieferfrist
 
@@ -4271,9 +4272,9 @@ ausserdem über die Anwendung dieser Haftungsvorschriften vorher ein Einverstän
 
 78
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 5 Die gemäss §§ 1 und 4 getroffenen Massnahmen sind dem Generalsekretär
 mitzuteilen. Sie treten frühestens nach Ablauf von 30 Tagen in Kraft, gerechnet vom
@@ -4376,9 +4377,9 @@ gemacht hat.
 
 80
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 3 Zur gerichtlichen Geltendmachung von Ansprüchen auf Erstattung von Beträgen, die auf Grund des Beförderungsvertrages gezahlt worden sind, ist nur berechtigt, wer die Zahlung geleistet hat.
 § 4 Zur gerichtlichen Geltendmachung von Ansprüchen aus Nachnahmen ist nur der
@@ -4484,9 +4485,9 @@ Unterlassung zurückzuführen ist, die entweder in der Absicht, einen solchen
 Schaden herbeizuführen, oder leichtfertig und in dem Bewusstsein begangen
 wurde, dass ein solcher Schaden mit Wahrscheinlichkeit eintreten werde.
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 3 Ist das Gut gemäss Artikel 28 neu aufgegeben worden, so erlöschen die Ansprüche bei teilweisem Verlust oder bei Beschädigung aus einem der vorangehenden
 Beförderungsverträge, als handelte es sich um einen einzigen Vertrag.
@@ -4599,9 +4600,9 @@ erlischt das Rückgriffrecht gegen die nicht belangten Beförderer.
 befasst ist, zu entscheiden.
 84
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 4 Der Beförderer, der sein Rückgriffsrecht gerichtlich geltend machen will, kann
 seinen Anspruch vor dem zuständigen Gericht des Staates erheben, in dem einer der
@@ -4673,11 +4674,11 @@ Jeder RID-Vertragsstaat behält das Recht, die internationale Beförderung gefä
 Fassung gemäss Beschlüssen des Fachausschusses vom 20. Nov. 2009 und 20. Mai 2010,
 in Kraft seit 1. Jan. 2011 (AS 2011 2345).
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 4
-
-0.742.403.12
 
 Andere Vorschriften
 
@@ -4788,9 +4789,9 @@ dessen Wagenpark der Wagen eingegliedert ist;
 Bereinigt gemäss Beschluss des Revisionsausschusses vom 26. Juni 2014, in Kraft seit
 1. Juli 2015 (AS 2015 2131).
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 c)
 
@@ -4893,9 +4894,9 @@ und anderen Personen in Ausübung ihrer Verrichtungen handeln.
 
 90
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Wagen als Beförderungsmittel verwendet, als Personen, deren sich das Eisenbahnverkehrsunternehmen bedient.
 § 3 Die §§ 1 und 2 gelten auch bei Subrogation nach Artikel 8.
@@ -4993,11 +4994,11 @@ Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009 (AS 2011 50
 Bereinigt gemäss Beschluss des Revisionsausschusses vom 26. Juni 2014, in Kraft seit
 1. Juli 2015 (AS 2015 2131).
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 3
-
-0.742.403.12
 
 Begriffsbestimmungen
 
@@ -5106,9 +5107,8 @@ die Versicherung;
 
 e)
 
-die Erhebung von leistungsabhängigen Entgelten, um Verspätungen und
-Betriebsstörungen zu minimieren und um die Leistung des Eisenbahnnetzes
-zu verbessern;
+die Erhebung von leistungsabhängigen Entgelten, um Verspätungen und Betriebsstörungen zu minimieren und um die Leistung des Eisenbahnnetzes zu
+verbessern;
 
 f)
 
@@ -5126,9 +5126,9 @@ Besondere Pflichten des Beförderers und des Betreibers
 auszuüben. Das einzusetzende Personal und die zu verwendenden Fahrzeuge müssen
 94
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 den Sicherheitsanforderungen genügen. Der Betreiber kann verlangen, dass der
 Beförderer das Vorliegen dieser Voraussetzungen durch Vorlage einer gültigen
@@ -5230,11 +5230,11 @@ Betriebsstörungen entstehen, haftet.
 
 96
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 9
-
-0.742.403.12
 
 Haftung des Beförderers
 
@@ -5351,9 +5351,9 @@ Zahlung einer Rente verlangen.
 
 98
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 2 Die Höhe des gemäss § 1 zu leistenden Schadenersatzes richtet sich nach Landesrecht. Es gilt jedoch bei Anwendung dieser Einheitlichen Rechtsvorschriften für
 jede Person eine Höchstgrenze von 175 000 Rechnungseinheiten für den Kapitalbetrag oder eine diesem Betrag entsprechende Jahresrente, sofern das Landesrecht eine
@@ -5451,11 +5451,11 @@ den durch Vereinbarung der Parteien des Vertrages bestimmten Gerichten der Mitgl
 
 100
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 25
-
-0.742.403.12
 
 Verjährung
 
@@ -5535,11 +5535,11 @@ Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009 (AS 2011 50
 Bereinigt gemäss Beschluss des Revisionsausschusses vom 26. Juni 2014, in Kraft seit
 1. Juli 2015 (AS 2015 2131).
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 e)
-
-0.742.403.12
 
 «technische Norm» eine von einem anerkannten internationalen Normungsinstitut im dafür geltenden Verfahren angenommene freiwillige Norm;
 
@@ -5668,9 +5668,9 @@ auf andere ETV als die, worauf sich der Antrag unmittelbar bezieht, so sind dies
 Schnittstellen ebenfalls zu berücksichtigen.
 104
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 3 Alle betroffenen Stellen haben durch die kostenlose Bereitstellung der erforderlichen Daten, sofern diese nicht durch geistige Eigentumsrechte geschützt sind, an
 der Abschätzung mitzuwirken.
@@ -5754,9 +5754,7 @@ werden, ergibt; für jede Phase sind geeignete Übergangsbestimmungen aufzunehme
 g)
 
 für das betreffende Personal die Bedingungen in Bezug auf die berufliche
-Qualifikation sowie die Gesundheits- und Sicherheitsbedingungen am
-Arbeitsplatz, die für den Betrieb und die Instandhaltung des betreffenden
-Teilsystems sowie für die Umsetzung der ETV erforderlich sind, anzugeben.
+Qualifikation sowie die Gesundheits- und Sicherheitsbedingungen am Arbeitsplatz, die für den Betrieb und die Instandhaltung des betreffenden Teilsystems sowie für die Umsetzung der ETV erforderlich sind, anzugeben.
 
 § 5 Jede ETV ist auf der Grundlage einer Prüfung des vorhandenen Teilsystems zu
 erarbeiten und hat ein oder mehrere Teilsysteme als Ziel anzugeben, das schrittweise
@@ -5771,8 +5769,7 @@ aus Drittländern stammen oder für sie bestimmt sind. Die ETV haben für jeden
 Sonderfall die Vorschriften für die Einführung der in § 4 Buchstaben c)–g) aufgeführten Elemente zu enthalten.
 § 7 Können einzelne technische Aspekte, die grundlegenden Anforderungen entsprechen, nicht ausdrücklich in einer ETV behandelt werden, so sind sie darin eindeutig als «offene Punkte» zu benennen.
 § 8 Der Fachausschuss für technische Fragen kann ETV annehmen, die sich nicht
-auf Teilsysteme beziehen, wie etwa allgemeine Bestimmungen, grundlegende
-Anforderungen oder Bewertungsmodule.
+auf Teilsysteme beziehen, wie etwa allgemeine Bestimmungen, grundlegende Anforderungen oder Bewertungsmodule.
 § 9 Die ETV sind zweispaltig auszuführen. Text, der in voller Breite ohne Spalten
 erscheint, ist mit den entsprechenden Texten der Technischen Spezifikationen für
 die Interoperabilität (TSI) der Europäischen Union identisch. Bei Text, der in zwei
@@ -5792,11 +5789,11 @@ a)
 
 der Entscheidung, ob die entsprechende ETV gemäss Artikel 6 und 8 zu ändern ist; und
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 b)
-
-0.742.403.12
 
 Empfehlungen für gerechtfertigte vorläufige Lösungen.
 
@@ -5869,8 +5866,7 @@ widerrufen und dies dem Generalsekretär mitteilen.
 § 2 Wurde eine ETV angenommen oder geändert , so hat der Vertragsstaat sicher zu
 stellen, dass der Generalsekretär – mit Begründung – über diejenigen nationalen
 technischen Anforderungen gemäss § 1 Kenntnis erlangt, die weiterhin einzuhalten
-sind, um die technische Kompatibilität zwischen den Fahrzeugen und seinem
-betroffenen Netz sicherzustellen; dies schliesst nationale Vorschriften ein, die für
+sind, um die technische Kompatibilität zwischen den Fahrzeugen und seinem betroffenen Netz sicherzustellen; dies schliesst nationale Vorschriften ein, die für
 «offene Punkte» in den ETV und für die in der ETV ordnungsgemäss bezeichnete
 Sonderfälle gelten.
 Die Informationen haben die Angabe des/r «offenen Punkt(e)s» und/oder des/der
@@ -5896,7 +5892,7 @@ Vertragsstaaten überprüfen.
 § 3 Der Fachausschuss für technische Fragen hat sicher zu stellen, dass ein Referenzdokument erstellt wird, das Querverweise zu allen mitgeteilten nationalen
 technischen Anforderungen enthält. Das Referenzdokument hat ferner die entsprechenden Bestimmungen in den ETV und den entsprechenden TSI (Art. 8 § 9) anzu108
 
-Änd. des COTIF. Prot. 1999
+COTIF
 
 0.742.403.12
 
@@ -5981,11 +5977,11 @@ z.B. sicherheitsbezogene Funktionen mit Auswirkungen auf das Zugverhalten, einsc
 
 110
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 1.8
-
-0.742.403.12
 
 Bordseitige Energieversorgung und Steuersysteme
 Bordseitige Antriebs-, Energie- und Steuersysteme, einschl. Schnittstelle
@@ -6069,7 +6065,7 @@ zusammenhängen und unbedingt notwendig sind, um einen sicheren und interoperabl
 
 0.742.403.12
 
-Änd. des COTIF. Prot. 1999
+COTIF
 
 Anhang G zum Übereinkommen15
 
@@ -6093,10 +6089,8 @@ der Einheitlichen Rechtsvorschriften APTU und ihrer Anlage(n) und der Einheitlic
 a)
 
 «Unfall» ein unerwünschtes oder unbeabsichtigtes plötzliches Ereignis oder
-eine besondere Verkettung derartiger Ereignisse, die schädliche Folgen
-haben; Unfälle werden in folgende Kategorien eingeteilt: Kollisionen, Entgleisungen, Unfälle auf Bahnübergängen, durch in Bewegung befindliches
-Rollmaterial verursachte Unfälle von Personen, Brände und sonstige
-Unfälle;
+eine besondere Verkettung derartiger Ereignisse, die schädliche Folgen haben; Unfälle werden in folgende Kategorien eingeteilt: Kollisionen, Entgleisungen, Unfälle auf Bahnübergängen, durch in Bewegung befindliches
+Rollmaterial verursachte Unfälle von Personen, Brände und sonstige Unfälle;
 
 ab) «Akkreditierung» die Bestätigung durch eine nationale Akkreditierungsstelle, dass eine Konformitätsbewertungsstelle die in europäischen harmonisierten Normen oder anwendbaren internationalen Normen festgelegten Anforderungen und, gegebenenfalls, zusätzliche Anforderungen, einschliesslich
 solcher in relevanten sektoralen Akkreditierungssystemen, erfüllt, um eine
@@ -6108,8 +6102,7 @@ b)
 15
 
 «Bauartzulassung» die Erteilung einer Berechtigung, mit der die zuständige
-Behörde das Baumuster eines Eisenbahnfahrzeugs als Grundlage der
-Betriebszulassung für Fahrzeuge genehmigt, die diesem Baumuster entsprechen, was durch das Bauartzertifikat belegt wird;
+Behörde das Baumuster eines Eisenbahnfahrzeugs als Grundlage der Betriebszulassung für Fahrzeuge genehmigt, die diesem Baumuster entsprechen, was durch das Bauartzertifikat belegt wird;
 
 Fassung gemäss Beschluss des Revisionsausschusses vom 26. Juni 2014, in Kraft seit
 1. Juli 2015 (AS 2015 2131). Die Berichtigung vom 15. Sept. 2015 betrifft nur den französischen und italienischen Text (AS 2015 3117).
@@ -6171,17 +6164,16 @@ Eisenbahninfrastruktur betreibt;
 
 l)
 
-«internationaler Verkehr» das Verkehren von Eisenbahnfahrzeugen auf
-Eisenbahnstrecken im Gebiet mindestens zweier Vertragsstaaten;
+«internationaler Verkehr» das Verkehren von Eisenbahnfahrzeugen auf Eisenbahnstrecken im Gebiet mindestens zweier Vertragsstaaten;
 
 m) «Untersuchung» ein zum Zweck der Verhütung von Unfällen und Störungen
 durchgeführtes Verfahren, das die Sammlung und Auswertung von Informationen, die Erarbeitung von Schlussfolgerungen einschliesslich der Feststellung der Ursachen (Handlungen, Unterlassungen, Ereignisse oder Bedingun-
 
 114
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 gen, oder eine Kombination davon, die zum Unfall oder zur Störung führten)
 und gegebenenfalls die Abgabe von Sicherheitsempfehlungen umfasst;
@@ -6237,9 +6229,7 @@ v)
 w) «Eisenbahnfahrzeug» ein Fahrzeug, das geeignet ist, auf den eigenen Rädern
 mit oder ohne eigenen Antrieb auf Eisenbahnstrecken zu verkehren;
 wa) «Anerkennung»:
-1. die Bestätigung einer zuständigen nationalen Stelle, die nicht die
-Akkreditierungsstelle ist, dass eine Stelle die geltenden Anforderungen
-erfüllt, oder
+1. die Bestätigung einer zuständigen nationalen Stelle, die nicht die Akkreditierungsstelle ist, dass eine Stelle die geltenden Anforderungen erfüllt, oder
 2. die Akzeptanz einer zuständigen Behörde von Zertifikaten, Verfahrensdokumentationen oder Prüfergebnissen, die von einer Stelle in einem
 anderen Vertragsstaat ausgestellt wurden;
 115
@@ -6266,8 +6256,7 @@ einem Todesopfer oder mindestens fünf Schwerverletzten oder mit beträchtlichem
 Umwelt sowie sonstige vergleichbare Unfälle mit offensichtlichen Auswirkungen auf die Regelung der Eisenbahnsicherheit oder das Sicherheitsmanagement; «beträchtlicher Schaden» bedeutet, dass die Kosten von der Untersuchungsstelle unmittelbar auf insgesamt mindestens 1.8 Millionen SZR
 veranschlagt werden können;
 
-aa) «Sonderfall» jeden Teil des Eisenbahnsystems der Vertragsstaaten, der
-wegen geographischer, topographischer, städtebaulicher oder die Kompatibilität mit dem bestehenden System betreffender Einschränkungen in den ETV
+aa) «Sonderfall» jeden Teil des Eisenbahnsystems der Vertragsstaaten, der wegen geographischer, topographischer, städtebaulicher oder die Kompatibilität mit dem bestehenden System betreffender Einschränkungen in den ETV
 als vorübergehende oder endgültige Sondervorschrift gekennzeichnet ist.
 Hierzu können insbesondere vom Rest des Netzes abgeschnittene Eisenbahnstrecken und -netze, das Lichtraumprofil, die Spurweite oder der Abstand zwischen Gleisen sowie Fahrzeuge, die ausschliesslich für lokale, regionale oder historische Zwecke genutzt werden, und Fahrzeuge aus
 Drittländern oder mit Zielort in Drittländern zählen;
@@ -6286,15 +6275,13 @@ ee1) «Zug» eine mit einer Traktion versehene Einheit aus einem oder mehreren
 Eisenbahnfahrzeugen, die für den Betrieb ausgelegt ist;
 eea) «TSI» eine gemäss den Richtlinien 96/48/EG, 2001/16/EG und 2008/57/EG
 angenommene technische Spezifikation für die Interoperabilität, womit alle
-Teilsysteme oder Teile davon abgedeckt werden, um die grundlegenden
-Anforderungen zu erfüllen und die Interoperabilität des Eisenbahnsystems
-sicherzustellen;
+Teilsysteme oder Teile davon abgedeckt werden, um die grundlegenden Anforderungen zu erfüllen und die Interoperabilität des Eisenbahnsystems sicherzustellen;
 
 116
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 ff) «Bauart» die grundlegenden Entwurfsmerkmale des Eisenbahnfahrzeugs, die
 durch ein Baumuster- oder Konstruktionsprüfzertifikat abgedeckt werden,
@@ -6426,11 +6413,11 @@ für ein bestimmtes einzelnes Fahrzeug;
 Die Anforderungen an die für die Instandhaltung zuständige Stelle sind in Artikel 15
 enthalten.
 
-Änd. des COTIF. Prot. 1999
-
-b)
+COTIF
 
 0.742.403.12
+
+b)
 
 oder in zwei aufeinander folgenden Schritten durch Erteilung:
 – der Bauartzulassung für ein bestimmtes Baumuster, und
@@ -6533,16 +6520,15 @@ Rechtsvorschriften ausgestellte technische Zertifikate gemäss Artikel 11 sind i
 allen anderen Vertragsstaaten gültig. Jedoch unterliegen der Verkehr und der Einsatz
 der von diesen Zertifikaten abgedeckten Fahrzeuge und auf dem Gebiet dieser
 anderen Staaten den Bedingungen dieses Artikels.
-§ 2 Eine Betriebszulassung gestattet den Eisenbahnverkehrsunternehmen den
-Betrieb eines Fahrzeugs nur auf einer Infrastruktur, die gemäss den Spezifikationen
+§ 2 Eine Betriebszulassung gestattet den Eisenbahnverkehrsunternehmen den Betrieb eines Fahrzeugs nur auf einer Infrastruktur, die gemäss den Spezifikationen
 und den sonstigen Zulassungsbedingungen mit dem Fahrzeug kompatibel ist; dies ist
 vom Eisenbahnverkehrsunternehmen sicher zu stellen.
 
 120
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 3 Unbeschadet von Artikel 3a berechtigt eine für ein Fahrzeug, das alle gültigen
 ETV erfüllt, ausgestellte Betriebszulassung auf dem Gebiet anderer Vertragsstaaten,
@@ -6567,8 +6553,7 @@ worden, das Gegenstand eines:
 Netzes des betroffenen Vertragsstaates hat, eines offenen Punktes, der
 sich auf die technische Kompatibilität mit der Infrastruktur bezieht oder
 einer Abweichung ist, oder
-– das die ETV über Rollmaterial und alle sonstigen einschlägigen
-Bestimmungen nicht erfüllt; oder
+– das die ETV über Rollmaterial und alle sonstigen einschlägigen Bestimmungen nicht erfüllt; oder
 b)
 
 werden nicht alle grundlegenden Anforderungen in den ETV abgedeckt;
@@ -6653,11 +6638,11 @@ zugrunde zu legen.
 
 122
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 7a
-
-0.742.403.12
 
 Abweichungen
 
@@ -6708,9 +6693,10 @@ Artikel 5 § 2 ganz oder teilweise übertragen hat.
 § 4 Findet auf das Fahrzeug Artikel 6 § 4 Anwendung, so hat der Antragsteller die
 Vertragsstaaten (gegebenenfalls die Strecken) anzugeben, für welche die technischen Zertifikate den freien Verkehr zulassen sollen; in diesem Fall haben die beteiligten zuständigen Behörden und Prüforgane zusammenzuarbeiten, um den Vorgang
 für den Antragsteller zu vereinfachen.
-§ 5 Sämtliche mit dem Zulassungsverfahren verbundenen Kosten sind vom
-Antragsteller zu tragen, es sei denn, dass die im Staat, in welchem die Betriebszulassung erteilt wird, geltenden Gesetze und Vorschriften anderes vorsehen. Die Erteilung von Betriebszulassungen durch die zuständige Behörde zu Gewinnzwecken ist
-nicht zulässig.
+§ 5 Sämtliche mit dem Zulassungsverfahren verbundenen Kosten sind vom Antragsteller zu tragen, es sei denn, dass die im Staat, in welchem die Betriebszulassung
+erteilt wird, geltenden Gesetze und Vorschriften anderes vorsehen. Die Erteilung
+von Betriebszulassungen durch die zuständige Behörde zu Gewinnzwecken ist nicht
+zulässig.
 § 5a Alle Entscheidungen, Bewertungen, Prüfungen usw. haben auf nicht diskriminierende Weise zu erfolgen.
 § 6 Der Antragsteller hat ein technisches Dossier, welches die in den entsprechenden ETV vorgeschriebenen Angaben enthält, zusammenzustellen und seinem Antrag
 beizufügen. Das Prüforgan erstellt das technische Dossier.
@@ -6733,9 +6719,9 @@ dem betreffenden Vertragsstaat ein das Vorhaben beschreibendes Verzeichnis zu
 übersenden. Der Vertragsstaat hat dieses Verzeichnis zu prüfen und unter Berücksichtigung der in den anzuwendenden ETV angegebenen Umsetzungsstrategie zu
 124
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 entscheiden, ob der Umfang der Arbeiten eine neue Betriebszulassung im Sinne
 dieser Einheitlichen Rechtsvorschriften erforderlich macht.
@@ -6810,8 +6796,7 @@ werden;
 
 b)
 
-wenn bei schwerer Beschädigung eines Eisenbahnfahrzeugs der Aufforderung der zuständigen Behörde, das Fahrzeug vorzuführen, nicht Folge
-geleistet wird;
+wenn bei schwerer Beschädigung eines Eisenbahnfahrzeugs der Aufforderung der zuständigen Behörde, das Fahrzeug vorzuführen, nicht Folge geleistet wird;
 
 c)
 
@@ -6848,9 +6833,9 @@ a)
 
 den Konstrukteur und vorgesehenen Hersteller der Bauart des Eisenbahnfahrzeugs angeben;
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 b)
 
@@ -6909,8 +6894,7 @@ durchgeführten Prüfungen zu enthalten hat.
 Übereinkommens zu drucken.
 § 7 Die Zertifikate gemäss §§ 2 und 3 sind dem Antragsteller von der zuständigen
 Behörde zuzustellen.
-§ 8 Das Betriebszertifikat ist an den Gegenstand gebunden. Der Inhaber des
-Betriebszertifikats (einschliesslich des technischen Dossiers) hat es, falls er mit dem
+§ 8 Das Betriebszertifikat ist an den Gegenstand gebunden. Der Inhaber des Betriebszertifikats (einschliesslich des technischen Dossiers) hat es, falls er mit dem
 zum Zeitpunkt des Einsatzes des Fahrzeugs aktuellen Halter nicht identisch ist,
 diesem unverzüglich zusammen mit den Instandhaltungsunterlagen zu übergeben
 und alle Anweisungen für die Instandhaltung und den Betrieb, die sich noch in
@@ -6967,15 +6951,13 @@ Erklärungen oder sonstige Nachweise sowie Änderungen am Fahrzeug, die von der
 
 128
 
-Änd. des COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 zugelassenen Bauart abweichen, der das Register führenden Stelle vom Registrierungsinhaber unverzüglich mitzuteilen.
 § 5 Bei der Anwendung dieses Artikels hat der Fachausschuss für technische Fragen
-von Vertragsstaaten und regionalen Organisationen eingerichtete Register zu
-berücksichtigen, damit übermässige Belastungen der Beteiligten wie regionaler
-Organisationen, Vertragsstaaten, zuständiger Behörden und der Industrie verringert
+von Vertragsstaaten und regionalen Organisationen eingerichtete Register zu berücksichtigen, damit übermässige Belastungen der Beteiligten wie regionaler Organisationen, Vertragsstaaten, zuständiger Behörden und der Industrie verringert
 werden. Um auch die Kosten für die Organisation zu minimieren und kohärente
 Registersysteme zu erlangen, haben alle Beteiligten ihre Pläne und Entwicklungen in
 Bezug auf Register, die in den Anwendungsbereich dieser Einheitlichen Rechtsvorschriften fallen, mit der Organisation abzustimmen.
@@ -7058,11 +7040,11 @@ die Vorschriften betreffend den internationalen Verkehr, wie die in den entsprec
 
 130
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 e)
-
-0.742.403.12
 
 sicherzustellen, dass jedem beförderten Fahrzeug eine ECM zugewiesen ist
 und diese ECM, wenn nötig, über ein gültiges Zertifikat verfügt.
@@ -7153,11 +7135,11 @@ dem der Betreiber der Infrastruktur seinen Sitz hat, einschliesslich der Kollisi
 
 132
 
-Änd. des COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 19
-
-0.742.403.12
 
 Übergangsbestimmungen
 
@@ -7183,9 +7165,8 @@ Sicherheit oder Interoperabilität in die ETV aufgenommene Vorschriften ab einem
 bestimmten Zeitpunkt einzuhalten sind.
 § 6 Bestehende Fahrzeuge, die nicht unter § 2 fallen, können auf Antrag eines
 Antragstellers bei einer zuständigen Behörde zum Betrieb zugelassen werden. Die
-Behörde kann vor der Erteilung einer ergänzenden Betriebszulassung vom
-Antragsteller zusätzliche technische Informationen, Risikoanalysen und/oder Fahrzeugprüfungen verlangen. Jedoch haben die zuständigen Behörden die Äquivalenztabelle gemäss Artikel 13 der Einheitlichen Rechtsvorschriften APTU umfassend zu
-berücksichtigen.
+Behörde kann vor der Erteilung einer ergänzenden Betriebszulassung vom Antragsteller zusätzliche technische Informationen, Risikoanalysen und/oder Fahrzeugprüfungen verlangen. Jedoch haben die zuständigen Behörden die Äquivalenztabelle
+gemäss Artikel 13 der Einheitlichen Rechtsvorschriften APTU umfassend zu berücksichtigen.
 § 7 Der Fachausschuss für technische Fragen kann weitere Übergangsbestimmungen annehmen.
 Art. 20
 
@@ -7202,7 +7183,7 @@ Solche Meinungsverschiedenheiten können nach dem in Titel V des Übereinkommens
 
 Eisenbahnen
 
-Geltungsbereich am 6. Mai 201517
+Geltungsbereich am 19. November 201517
 Vertragsstaaten
 
 Ratifikation
@@ -7211,6 +7192,7 @@ Beitritt (B)
 Albanien*
 Algerien
 Armeniena
+Aserbaidschan* a
 Belgien
 Bosnien und Herzegowina
 Bulgarien
@@ -7225,7 +7207,7 @@ Griechenland
 Iran
 Italien
 Kroatien
-Lettland*
+Lettland* d
 Liechtenstein
 Litauen*
 Luxemburg
@@ -7241,17 +7223,17 @@ Polen
 Portugal*
 Rumänien*
 Russland* a
+Schweden
 Schweiz*
-Serbiend
-Slowakei*
+Serbiene
+Slowakei* e
 Slowenien
-Spanienb
-Syrien
-Tschechische Republik*
+SpanienB
 
 28. September
 4. Februar
 30. Dezember
+12. Mai
 14. August
 16. Mai
 29. November
@@ -7282,13 +7264,12 @@ Tschechische Republik*
 7. April
 8. März
 21. August
+12. Juni
 7. Mai
 24. Januar
 11. Juni
 10. Februar
 18. Juni
-4. Juli
-22. Dezember
 
 17
 
@@ -7299,6 +7280,7 @@ Inkrafttreten
 2000 B
 2003
 2010 B
+2015 B
 2007
 2006
 2004
@@ -7329,17 +7311,17 @@ Inkrafttreten
 2005
 2002
 2009 B
+2015
 2002
 2001 B
 2004
 2004
 2002
-2005
-2003
 
 1. Juli
 1. Juli
 1. Juli
+1. November
 14. August
 1. Juli
 1. Juli
@@ -7370,8 +7352,7 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Februar
-1. Juli
-1. Juli
+12. Juni
 1. Juli
 1. Juli
 1. Juli
@@ -7381,6 +7362,7 @@ Inkrafttreten
 2006
 2006
 2011
+2015
 2007
 2006
 2006
@@ -7411,43 +7393,46 @@ Inkrafttreten
 2006
 2006
 2010
-2006
-2006
+2015
 2006
 2006
 2006
 2006
 2006
 
-AS 2006 3101, 2007 4405, 2009 73, 2011 1933 3615, 2013 2195 und 2015 1617.
+AS 2006 3101, 2007 4405, 2009 73, 2011 1933 3615, 2013 2195, 2015 1617 und 5987.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 0.742.403.12
 
-Änd. des COTIF. Prot. 1999
+COTIF
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Syrien
+Tschechische Republik*
 Tunesien
 Türkei
 Ukraine*
 Ungarn
-Vereinigtes Königreich*
+Vereinigtes Königreich* f
 
+4. Juli
+22. Dezember
 31. August
 3. April
 26. Oktober
 15. April
 29. Juni
 
-*
-
 Inkrafttreten
 
+2005
+2003
 2000
 2006
 2007 B
@@ -7456,36 +7441,56 @@ Inkrafttreten
 
 1. Juli
 1. Juli
+1. Juli
+1. Juli
 1. November
 1. Juli
 1. Juli
 
 2006
 2006
+2006
+2006
 2007
 2006
 2006
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die deutschen, französischen und englischen Texte können auf der
-Interneseite der Zwischenstaatlichen Organisation für den Internationalen Eisenbahnverkehr: www.otif.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Beitritt zum Übereinkommen nach dem 1. Juli 2006.
-Dieser Vertragsstaat hat seinen Vorbehalt gemäss Artikel 42 des Übereinkommens
-zurückgezogen und wendet die Anhänge E (CUI), F (APTU) und G (ATMF) an.
-Dieser Vertragsstaat hat seinen Vorbehalt gemäss Artikel 42 des Übereinkommens
-zurückgezogen und wendet die Anhänge E (CUI) seit dem 3. Februar 2014, F (APTU)
-seit dem 4. März 2014 und G (ATMF) mit Wirkung ab 1. Juli 2015 an.
-Beitritt zum Übereink. zwischen 3. Juni 1999 und dem Inkrafttreten des Prot. 1999.
-
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die
+deutschen, französischen und englischen Texte können auf der Internetseite der Zwischenstaatlichen Organisation für den Internationalen Eisenbahnverkehr: www.otif.org eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a
+
+Beitritt zum Übereinkommen nach dem 1. Juli 2006.
+
 b
+
+Dieser Vertragsstaat hat seinen Vorbehalt gemäss Artikel 42 des Übereinkommens zurückgezogen und wendet
+die Anhänge E (CUI), F (APTU) und G (ATMF) an.
+
 c
+
+Dieser Vertragsstaat hat seinen Vorbehalt gemäss Artikel 42 des Übereinkommens zurückgezogen und wendet
+die Anhänge E (CUI) seit dem 3. Februar 2014, F (APTU) seit dem 4. März 2014 und G (ATMF) mit Wirkung
+ab 1. Juli 2015 an.
 
 d
 
-Erklärung der Schweizerischen Eidgenossenschaft in Zusammenhang
-mit dem Beitritt der Europäischen Union zum COTIF
+Beitritt zum Übereink. zwischen 3. Juni 1999 und dem Inkrafttreten des Prot. 1999.
+
+e
+
+Dieser Vertragsstaat hat seine Erklärung in Bezug auf die Nichtanwendung der Anhänge E (CUI), F (APTU) und
+G (ATMF) mit Wirkung vom 27. August 2015 zurückgezogen.
+
+f
+
+Dieser Vertragsstaat hat seine Vorbehalte in Bezug auf Art. 42 des Übereinkommens zurückgezogen und wendet
+die Anhänge F (APTU) und G (ATMF) mit Wirkung ab 28. August 2015 an.
+
+Vorbehalte und Erklärungen
+Erklärung der Schweizerischen Eidgenossenschaft in Zusammenhang mit dem
+Beitritt der Europäischen Union zum COTIF
 Abgegeben am 23. Juni 2011
 In Kraft getreten für die Schweiz am 1. Juli 2011
 
@@ -7495,26 +7500,27 @@ getroffen wurde, hat die Schweiz die folgende Erklärung abgegeben:
 «Nach Artikel 42 des Übereinkommens vom 9. Mai 198018 über den Internationalen
 Eisenbahnverkehr in der Fassung des Änderungsprotokolls von Vilnius vom 3. Juni
 1999 (COTIF) und nach Artikel 11 der Vereinbarung über den Beitritt der Europäischen Union zum COTIF vom 23. Juni 2011 erklärt die Schweizerische Eidgenossenschaft, dass sie in ihren gegenseitigen Beziehungen mit der Europäischen Union
-und ihren Mitgliedsstaaten sowie mit den Mitgliedsstaaten der Europäischen Freihandelsassoziation (EFTA) die Bestimmungen des COTIF nicht anwenden wird, die
-in Widerspruch stehen würden:
-–
+und ihren Mitgliedsstaaten sowie mit den Mitgliedsstaaten der Europäischen Frei-
 
 18
-19
+
+SR 0.742.403.1
+
+135
+
+0.742.403.12
+
+Eisenbahnen
+
+handelsassoziation (EFTA) die Bestimmungen des COTIF nicht anwenden wird, die
+in Widerspruch stehen würden:
+–
 
 mit den Rechten und Pflichten, die sich aus dem Abkommen vom 21. Juni
 199919 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und
 Strasse ergeben;
 
-SR 0.742.403.1
-SR 0.740.72
-
-135
-
-0.742.403.12
 –
-
-Eisenbahnen
 
 mit den dem obenerwähnten Abkommen entsprechenden Rechten und
 Pflichten des Anhangs P des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in der Fassung
@@ -7524,8 +7530,10 @@ des Abkommens zur Änderung dieses Übereinkommens vom 21. Juni
 unbeschadet vom Ziel und Zweck des COTIF, aber auch unbeschadet seiner vollständigen Anwendung auf andere Vertragsparteien dieses Übereinkommens, die
 nicht Mitglied der Europäischen Union oder der EFTA sind.»
 
+19
 20
 
 136
 
+SR 0.740.72
 SR 0.632.31
