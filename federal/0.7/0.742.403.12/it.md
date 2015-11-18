@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2015-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150915-it-pdf-a.pdf"
+version: "2015-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20151119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20151119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,16 +13,16 @@ Traduzione1
 
 0.742.403.12
 
-Protocollo del 3 giugno 1999
-recante modifica della Convenzione relativa ai trasporti
-internazionali ferroviari (COTIF) del 9 maggio 1980
-(Protocollo 1999)
+Convenzione
+relativa ai trasporti internazionali ferroviari nel tenore del
+Protocollo di modifica del 3 giugno 1999
+(COTIF)
 Concluso a Vilnius il 3 giugno 1999
 Approvato dall’Assemblea federale il 14 dicembre 20012
 Ratificato con strumenti depositati dalla Svizzera il 7 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 15 settembre 2015)
+(Stato 19 novembre 2015)
 
 In applicazione degli articoli 6 e 19 paragrafo 2 della Convenzione relativa ai trasporti internazionali ferroviari3, firmata a Berna il 9 maggio 1980, di seguito denominata «COTIF 1980», la quinta Assemblea generale dell’Organizzazione intergovernativa per i trasporti internazionali ferroviari (OTIF) si è tenuta a Vilnius dal
 26 maggio al 3 giugno 1999.
@@ -128,11 +128,11 @@ secondo la formulazione dell’Allegato al presente Protocollo.
 
 RS 0.111
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 4
-
-0.742.403.12
 
 Entrata in vigore
 
@@ -245,7 +245,7 @@ traduzioni ufficiali del presente Protocollo in altre lingue, a condizione che u
 queste lingue sia una lingua ufficiale sul territorio di almeno due Stati membri. Tali
 4
 
-Mod. della COTIF. Prot. 1999
+COTIF
 
 0.742.403.12
 
@@ -308,7 +308,7 @@ altri mezzi di trasporto e che sono oggetto di un solo contratto,
 3. contratto relativo all’utilizzazione dell’infrastruttura nel traffico internazionale ferroviario,
 4. trasporto di merci pericolose nel traffico internazionale ferroviario;
 
-Mod. della COTIF. Prot. 1999
+COTIF
 
 0.742.403.12
 
@@ -446,9 +446,9 @@ le «Regole uniformi relative al contratto di utilizzazione dell’infrastruttur
 nel traffico internazionale ferroviario (CUI)» costituenti l’Appendice E della
 Convenzione;
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 f)
 
@@ -557,9 +557,9 @@ cui dipende l’impresa titolare dei crediti da pignorare.
 
 10
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 4 I crediti derivanti da un contratto soggetto alle Regole uniformi CUV o alle
 Regole uniformi CUI, possono essere pignorati solo in forza di una decisione resa
@@ -712,9 +712,9 @@ altro Stato.
 
 12
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 5 In caso di votazione dell’Assemblea generale relativa a modifiche delle Appendici della Convenzione, gli Stati membri che hanno fatto, in conformità all’articolo 42 paragrafo 1 prima frase, una dichiarazione relativa all’Appendice pertinente,
 non hanno diritto di voto.
@@ -844,9 +844,9 @@ momento del voto.
 § 8 Salvo diversa decisione, il Comitato si riunisce presso la sede dell’Organizzazione. I processi verbali delle sessioni sono inviati a tutti gli Stati membri.
 14
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 9 Il presidente del Comitato:
 a)
@@ -979,7 +979,7 @@ a)
 decide, in conformità all’articolo 5 delle Regole uniformi APTU, sulla validazione di una norma tecnica relativa al materiale ferroviario destinato ad
 essere utilizzato nel traffico internazionale;
 
-Mod. della COTIF. Prot. 1999
+COTIF
 
 0.742.403.12
 
@@ -1123,11 +1123,11 @@ a)
 
 lista delle linee marittime e di navigazione interna CIV;
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 b)
-
-0.742.403.12
 
 lista delle linee marittime e di navigazione interna CIM.
 
@@ -1230,9 +1230,9 @@ all’articolo 40 paragrafo 4 lettera b).
 
 20
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 10 Lo Stato membro che ha denunciato la Convenzione può ridivenire Stato
 membro per adesione, a condizione che abbia pagato gli importi di cui è debitore.
@@ -1334,9 +1334,9 @@ dovuto;
 
 22
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 c)
 
@@ -1450,9 +1450,9 @@ generale ne informa gli altri Stati membri.
 
 24
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 6 L’Assemblea generale può specificare, al momento dell’adozione di una modifica, che la portata di quest’ultima è tale che ogni Stato membro il quale abbia reso
 la dichiarazione di cui al paragrafo 2 o al paragrafo 3 e non abbia approvato la
@@ -1560,9 +1560,9 @@ Adesione di organizzazioni regionali d’integrazione economica
 
 RS 0.111
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 per i propri membri, nelle materie coperte da detta Convenzione e di cui uno o più
 Stati membri siano membri. Le condizioni per tale adesione sono definite in un
@@ -1665,11 +1665,11 @@ uniformi CUI rimane applicabile ai contratti esistenti.
 
 28
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 45
-
-0.742.403.12
 
 Testi della Convenzione
 
@@ -1742,9 +1742,9 @@ importo.
 § 2 Nessun esonero è accordato per quanto riguarda le imposte e le tasse che costituiscono una semplice remunerazione di servizi resi.
 30
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 3 I beni acquistati in conformità al paragrafo 1 non possono essere venduti, né
 ceduti o utilizzati diversamente dalle condizioni stabilite dallo Stato membro che ha
@@ -1871,11 +1871,11 @@ in periodo di crisi internazionali, le stesse agevolazioni di rimpatrio per loro
 stessi e per i loro familiari conviventi di quelle generalmente accordate ai
 funzionari delle organizzazioni internazionali.
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 10
-
-0.742.403.12
 
 Privilegi ed immunità degli esperti
 
@@ -1976,7 +1976,7 @@ membri, nonché altri accordi per assicurare il buon funzionamento dell’Organi
 
 0.742.403.12
 
-Mod. della COTIF. Prot. 1999
+COTIF
 
 Appendice A alla Convenzione COTIF
 
@@ -2077,11 +2077,11 @@ d)
 «veicolo» indica un veicolo automobilistico o un rimorchio trasportati in
 occasione di un trasporto di viaggiatori.
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 4
-
-0.742.403.12
 
 Deroghe
 
@@ -2197,11 +2197,11 @@ prezzo che hanno pagato per il trasporto dei loro bagagli.
 
 38
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 10
-
-0.742.403.12
 
 Adempimento di formalità amministrative
 
@@ -2307,9 +2307,9 @@ ogni altra indicazione necessaria per provare gli obblighi contrattuali relativi
 all’inoltro dei bagagli e che consentano al viaggiatore di far valere i diritti
 risultanti dal contratto di trasporto.
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 3 Il viaggiatore deve accertarsi, quando riceve lo scontrino bagagli, che
 quest’ultimo sia stato emesso secondo le sue indicazioni.
@@ -2418,9 +2418,9 @@ paragrafo 5 si applica per analogia.
 
 42
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 a)
 
@@ -2544,9 +2544,9 @@ paragrafo 1 è determinato in base al diritto nazionale. Tuttavia, per l’appli
 presenti Regole uniformi, è fissato un limite massimo di 175 000 unità di conto in
 44
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 capitale o in rendita annuale corrispondente a tale capitale per ciascun viaggiatore, nel
 caso in cui il diritto nazionale preveda un limite massimo di ammontare inferiore.
@@ -2651,9 +2651,9 @@ quest’ultimo non determinato da colpa del trasportatore, da un vizio proprio d
 bagagli o da circostanze che il trasportatore non poteva evitare e alle cui conseguenze non poteva ovviare.
 46
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 3 Il trasportatore è esonerato da tale responsabilità nella misura in cui la perdita o
 l’avaria derivino da rischi particolari inerenti a una o più delle seguenti cause:
@@ -2763,11 +2763,11 @@ ed il dazio di consumo già pagati.
 
 48
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 42
-
-0.742.403.12
 
 Indennità in caso di avaria
 
@@ -2876,9 +2876,9 @@ vigore nel giorno e nel luogo di pagamento dell’indennità.
 
 50
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 2 L’avente diritto può richiedere gli interessi sull’indennità, calcolati in ragione
 del cinque per cento l’anno, a decorrere dal giorno del reclamo previsto all’articolo 55 oppure, se non è vi stato reclamo, dal giorno dell’atto di citazione.
@@ -2972,9 +2972,9 @@ contratto unico ed effettuato da trasportatori successivi, i reclami possono ugu
 
 52
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 ha nello Stato di domicilio o di residenza abituale del viaggiatore la sua sede principale o la succursale o l’ufficio che ha concluso il contratto di trasporto.
 § 2 Gli altri reclami relativi al contratto di trasporto devono essere indirizzati per
@@ -3080,9 +3080,9 @@ dei bagagli,
 2. fornisca inoltre la prova che il danno si è verificato tra la presa in carico
 da parte del trasportatore e la riconsegna;
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 c)
 
@@ -3201,9 +3201,9 @@ cui è investito.
 
 56
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 4 Il trasportatore che desidera far valere il suo diritto di regresso può investire le
 giurisdizioni dello Stato sul cui territorio uno dei trasportatori partecipanti al trasporto ha la sede principale o la succursale o l’ufficio che ha concluso il contratto di
@@ -3264,9 +3264,9 @@ quando presenta una domanda di adesione alla Convenzione, dichiarare che appli9
 Nuovo testo giusta la Dec. della Commissione di revisione del 10 dic. 2009, in vigore per
 la Svizzera dal 1° dic. 2010 (RU 2011 5075).
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 cherà tali Regole uniformi ai soli trasporti effettuati su una parte dell’infrastruttura
 ferroviaria ubicata sul suo territorio. Questa parte dell’infrastruttura ferroviaria deve
@@ -3375,9 +3375,9 @@ o il territorio sul quale è applicata la procedura di transito comune, ciascuna
 dell’articolo 7.
 60
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 8 Le associazioni internazionali dei trasportatori stabiliscono i modelli uniformi di
 lettera di vettura, di comune accordo con le associazioni internazionali della clientela e gli organismi competenti in materia doganale negli Stati membri, nonché con
@@ -3541,9 +3541,9 @@ renderla innocua senza che vi sia diritto a indennizzo, a meno che non fosse a c
 
 62
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 scenza del carattere pericoloso della merce al momento della sua assunzione in
 carico.
@@ -3641,9 +3641,9 @@ irregolare di questi documenti siano stati causati da circostanze che il traspor
 non poteva evitare o alle cui conseguenze non era in grado di ovviare. In ogni caso
 64
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 l’eventuale indennità non dovrà superare quella prevista in caso di perdita della
 merce.
@@ -3758,9 +3758,9 @@ della merce o se la merce, alla scadenza del termine previsto all’articolo 29 
 i diritti risultanti in suo favore dal contratto di trasporto.
 66
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 4 L’avente diritto può rifiutare l’accettazione della merce anche dopo il ricevimento della lettera di vettura e il pagamento dei crediti risultanti dal contratto di
 trasporto, finché non si sia provveduto alle verifiche da lui richieste per la constatazione di un danno addotto.
@@ -3879,11 +3879,11 @@ favorevoli agli interessi della persona che ha diritto di disporre della merce.
 
 68
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 21
-
-0.742.403.12
 
 Impedimenti alla riconsegna
 
@@ -3995,9 +3995,9 @@ e)
 
 designazione o numerazione irregolare, inesatta o incompleta di colli;
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 f)
 
@@ -4101,9 +4101,9 @@ può chiedere per scritto di essere avvisato senza indugio nel caso in cui la me
 
 72
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 ritrovata entro l’anno successivo al pagamento dell’indennità. Il trasportatore dà atto
 per scritto di tale richiesta.
@@ -4206,9 +4206,9 @@ in caso di perdita totale della merce.
 
 74
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 6 Se, in conformità all’articolo 16 paragrafo 1, il termine di resa è fissato
 mediante accordo, quest’ultimo può prevedere modalità d’indennizzo diverse da
@@ -4320,11 +4320,11 @@ agiscono nell’esercizio delle loro funzioni. I gestori dell’infrastruttura f
 cui il trasporto è effettuato sono considerati come persone dei cui servizi il trasportatore si avvale per l’esecuzione del trasporto.
 76
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 41
-
-0.742.403.12
 
 Altre azioni
 
@@ -4424,9 +4424,9 @@ somma o contro quel trasportatore a favore del quale la somma è stata riscossa.
 il trasportatore che ha preso in carico la merce nel luogo di spedizione.
 78
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 5 L’azione giudiziaria può essere esercitata contro un trasportatore diverso da
 quelli di cui ai paragrafi da 1 a 4 e presentata come domanda riconvenzionale o
@@ -4554,9 +4554,9 @@ prova dell’avvenuto ricevimento del reclamo o della risposta e quella della re
 
 80
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 zione dei documenti è a carico della parte che la richiede. Ulteriori reclami per lo
 stesso oggetto non sospendono la prescrizione.
@@ -4642,7 +4642,7 @@ I trasportatori sono liberi di convenire fra di loro disposizioni in deroga agli
 
 0.742.403.12
 
-Mod. della COTIF. Prot. 1999
+COTIF
 
 Appendice C alla Convenzione COTIF
 
@@ -4748,7 +4748,7 @@ trasporti internazionali per ferrovia (OTIF): www.otif.org/
 
 0.742.403.12
 
-Mod. della COTIF. Prot. 1999
+COTIF
 
 Appendice D alla Convenzione COTIF12
 
@@ -4868,9 +4868,9 @@ che lo informa in tal senso, esigere dall’impresa di trasporto ferroviario cui
 
 86
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 recapitato, senza spese e previa restituzione dell’indennità, alla stazione ferroviaria
 di residenza o in altro luogo concordato.
@@ -4965,9 +4965,10 @@ b)
 
 per le azioni fondate sull’articolo 7, dal giorno in cui il danno è accaduto.
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
+
 Appendice E alla Convenzione COTIF 13
 
 Regole uniformi
@@ -5078,9 +5079,9 @@ d’indennità per i danni materiali.
 
 90
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Titolo II:
 Contratto di utilizzazione
@@ -5206,9 +5207,9 @@ del paragrafo 1 lettere c) e d) e del paragrafo 4.
 
 92
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Titolo III:
 Responsabilità
@@ -5323,9 +5324,9 @@ per analogia quando hanno contribuito al danno cause imputabili a più trasporta
 che utilizzano la stessa infrastruttura. Se non è possibile accertare in che misura le
 94
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 rispettive cause hanno contribuito al danno, i trasportatori sono responsabili in parti
 uguali nei confronti del gestore.
@@ -5437,9 +5438,9 @@ parte del contratto.
 
 96
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Titolo IV:
 Azioni degli ausiliari
@@ -5507,9 +5508,10 @@ dal diritto nazionale.
 
 98
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
+
 Appendice F alla Convenzione COTIF14
 
 Regole uniformi
@@ -5647,11 +5649,11 @@ paragrafo 2;
 
 100
 
-Mod. della COTIF. Prot. 1999
-
-d)
+COTIF
 
 0.742.403.12
+
+d)
 
 ogni associazione internazionale rappresentativa per i cui membri l’esistenza
 di norme tecniche relative al materiale ferroviario è indispensabile per
@@ -5780,9 +5782,9 @@ PTU.
 
 102
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 5 Ogni PTU deve essere elaborata sulla base di un esame di un sottosistema
 esistente e deve precisare uno o più sottosistemi come obiettivi da raggiungere
@@ -5890,9 +5892,9 @@ temporanea notificandola al Segretario generale.
 
 Non pubblicata nella RU.
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 2 Quando una PTU è stata adottata o modificata, lo Stato parte provvede a informare il Segretario generale (fornendo i necessari elementi giustificativi) in merito ai
 requisiti tecnici nazionali menzionati al paragrafo 1, ai quali continuerà a conformarsi per garantire la compatibilità tecnica tra i veicoli e la rete; questi requisiti
@@ -6012,11 +6014,11 @@ nonché interfaccia del veicolo con l’infrastruttura di alimentazione in energ
 
 106
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 1.9
-
-0.742.403.12
 
 Installazioni, interfacce e ambiente per il personale
 Installazioni di bordo, interfacce, condizioni di lavoro e ambiente per il
@@ -6091,9 +6093,10 @@ sicuro e interoperabile sulla rete interessata (ad es. la sagoma utile).
 
 108
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
+
 Appendice G alla Convenzione COTIF16
 
 Regole uniformi
@@ -6205,9 +6208,9 @@ incidenti tecnici e che consiste nel raccogliere e analizzare informazioni, nel
 trarre conclusioni, individuando anche le cause (azioni, omissioni, avvenimenti, condizioni) o la combinazione delle cause all’origine degli incidenti e
 110
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 degli incidenti tecnici, e, se necessario, nel formulare raccomandazioni in
 materia di sicurezza;
@@ -6316,9 +6319,9 @@ SH1 delle PTU GEN-D;
 
 112
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 gg) «ammodernamento» designa qualsiasi importante lavoro di modifica eseguito su un sottosistema o su parti di esso allo scopo di migliorarne le prestazioni generali.
 Art. 3
@@ -6455,9 +6458,9 @@ che conferma tale conformità.
 
 I requisiti dell’organismo preposto alla manutenzione figurano all’art. 15.
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 Se un veicolo ferroviario viene ammesso in una sola fase, è ammesso contemporaneamente anche il relativo tipo di costruzione.
 § 2 Ciascun veicolo o elemento di costruzione deve essere valutato in merito alla
@@ -6566,12 +6569,12 @@ tecnica con la rete dello Stato parte interessato, o
 
 116
 
-Mod. della COTIF. Prot. 1999
-
-–
-–
-
 0.742.403.12
+
+COTIF
+
+–
+–
 
 presenti punti aperti relativi alla compatibilità tecnica con l’infrastruttura, o
 sia oggetto di una deroga.
@@ -6701,9 +6704,9 @@ tutte le altre eventuali specificazioni per soddisfare i requisiti di base.
 
 118
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 2 L’ammissione dell’infrastruttura e la sorveglianza della sua manutenzione
 rimangono soggette alle disposizioni in vigore nello Stato parte in cui si trova
@@ -6799,9 +6802,9 @@ Il Segretario generale pubblica le informazioni notificate sul sito Internet del
 
 120
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 12 Il paragrafo 11 si applica per analogia a un certificato del tipo di costruzione e
 a ogni dichiarazione concernente la costruzione o gli elementi di costruzione pertinenti.
@@ -6940,9 +6943,9 @@ se necessario, la durata di validità.
 
 122
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 4 Il certificato di esercizio può riferirsi a un gruppo di veicoli singoli dello stesso
 tipo. In questo caso le informazioni richieste sulla base del paragrafo 3 sono specificate in modo che siano identificabili per ciascuno dei veicoli appartenenti al gruppo
@@ -7033,9 +7036,9 @@ L’autorità competente per il (primo) rilascio dell’ammissione all’eserciz
 ad assicurarsi che a ciascun veicolo sia assegnato un codice alfanumerico di identificazione. Questo codice, che include il codice del (primo) Paese ad aver ammesso il
 124
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 veicolo, deve essere riportato su ciascun veicolo e iscritto nel registro di immatricolazione nazionale (NVR) di suddetto Stato.
 § 2 La Commissione di esperti tecnici può definire un segno indicante che il veicolo
@@ -7145,9 +7148,9 @@ eseguire un’indagine, lo Stato parte può chiedere che venga effettuata un’i
 indipendente.
 126
 
-Mod. della COTIF. Prot. 1999
-
 0.742.403.12
+
+COTIF
 
 § 2 Un veicolo è considerato gravemente avariato quando non è possibile ripararlo
 con un intervento di piccola portata che gli permetterebbe di essere integrato in un
@@ -7237,11 +7240,11 @@ uniformi APTU.
 
 128
 
-Mod. della COTIF. Prot. 1999
+0.742.403.12
+
+COTIF
 
 Art. 20
-
-0.742.403.12
 
 Controversie
 
@@ -7257,7 +7260,7 @@ alla procedura di cui al Titolo V della Convenzione, al tribunale arbitrale.
 
 Ferrovie
 
-Campo d’applicazione il 6 maggio 201518
+Campo d’applicazione il 19 novembre 201518
 Stati partecipanti
 
 Ratifica
@@ -7267,6 +7270,7 @@ Albania*
 Algeria
 Armeniaa
 Austria*
+Azerbaigian* a
 Belgio
 Bosnia e Erzegovina
 Bulgaria
@@ -7294,19 +7298,19 @@ Paesi Bassi
 Pakistan*
 Polonia
 Portogallo*
-Regno Unito*
+Regno Unito* e
 Romania*
 Russia* a
 Serbiad
 Siria
-Slovacchia*
+Slovacchia* f
 Slovenia
-Spagnab
 
 28 settembre
 4 febbraio
 30 dicembre
 22 gennaio
+12 maggio
 14 agosto
 16 maggio
 29 novembre
@@ -7341,7 +7345,6 @@ Spagnab
 4 luglio
 11 giugno
 10 febbraio
-18 giugno
 
 18
 
@@ -7353,6 +7356,7 @@ Entrata in vigore
 2003
 2010 A
 2004
+2015 A
 2007
 2006
 2004
@@ -7387,101 +7391,97 @@ Entrata in vigore
 2005
 2004
 2004
-2002
 
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
+2011
 1° luglio
+2006
+1° novembre 2015
 14 agosto
+2007
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
-1° gennaio
+2006
+1° gennaio 2009
 1° luglio
+2006
 1° luglio
+2006
 1° maggio
+2012
 1° luglio
+2006
 2 giugno
+2008
 1° luglio
+2006
 5 febbraio
+2015
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
+2006
 28 aprile
+2011
 1° luglio
+2006
 1° luglio
+2010
 1° luglio
+2006
 1° luglio
-1° settembre
+2006
+1° settembre 2013
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
-1° febbraio
+2006
+1° febbraio 2010
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
+2006
 1° luglio
-1° luglio
+2006
 
-RU 2006 3101, 2007 4405, 2009 73, 2011 1933 3615, 2013 2195 e 2015 1617.
+RU 2006 3101, 2007 4405, 2009 73, 2011 1933 3615, 2013 2195, 2015 1617 5987.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-2006
-2006
-2011
-2006
-2007
-2006
-2006
-2006
-2006
-2006
-2009
-2006
-2006
-2012
-2006
-2008
-2006
-2015
-2006
-2006
-2006
-2006
-2006
-2011
-2006
-2010
-2006
-2006
-2013
-2006
-2006
-2006
-2006
-2010
-2006
-2006
-2006
-2006
-2006
-
 0.742.403.12
 
-Mod. della COTIF. Prot. 1999
+COTIF
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Spagnab
+Svezia
 Svizzera*
 Tunisia
 Turchia
@@ -7489,6 +7489,8 @@ Ucraina*
 Ungheria
 Unione europea
 
+18 giugno
+12 giugno
 7 maggio
 31 agosto
 3 aprile
@@ -7499,12 +7501,18 @@ Unione europea
 Entrata in vigore
 
 2002
+2015
+2002
 2000
 2006
 2007 A
 2004
 2011 A
 
+1° luglio
+2006
+12 giugno
+2015
 1° luglio
 2006
 1° luglio
@@ -7530,6 +7538,10 @@ c Questo Stato ha ritirato la propria riserva secondo l’art. 42 della Conv. e 
 Appendici E (CUI) dal 3 feb. 2014, F (APTU) dal 4 mar. 2014 e G (ATMF) con effetto dal
 1° lug. 2015.
 d Adesione alla Conv. entro il 3 giu. 1999 e l’entrata in vigore del Prot. 1999.
+e Questo Stato ha ritirato la propria riserva secondo l’articolo 42 della Convenzione e applica
+le Appendici F (APTU) e G (ATMF) con effetto dal 28 agosto 2015.
+f Questo Stato ha ritirato la propria riserva di non applicazione e applica le Appendici E
+(CUI), F (APTU) e G (ATMF) con effetto dal 27 agosto 2015.
 
 Riserve e dichiarazioni
 Dichiarazione della Confederazione Svizzera in relazione all’adesione
@@ -7543,9 +7555,6 @@ adottata il 23 giugno 2011 dalla 10a Assemblea generale dell’Organizzazione in
 trasporti internazionali per ferrovia, modificata dal Protocollo di Vilnius del 3 giugno 1999 (COTIF), e all’articolo 11 dell’Accordo del 23 giugno 2011 relativo
 all’adesione dell’Unione europea alla COTIF, la Confederazione Svizzera dichiara
 che non applicherà, nelle relazioni reciproche con l’Unione europea e i suoi Stati
-membri e con gli Stati membri dell’Associazione europea di libero scambio (AELS),
-le disposizioni della COTIF che risultino in contraddizione con:
-
 19
 
 RS 0.742.403.1
@@ -7556,6 +7565,8 @@ RS 0.742.403.1
 
 Ferrovie
 
+membri e con gli Stati membri dell’Associazione europea di libero scambio (AELS),
+le disposizioni della COTIF che risultino in contraddizione con:
 –
 
 i diritti e gli obblighi derivanti dall’Accordo del 21 giugno 199920 tra la
