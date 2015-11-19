@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordinanza del 14 novembre 2012 concernente il rilascio di documenti di viaggio per stranieri (ODV)"
 short: "ODV"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20121201-it-pdf-a.pdf"
+version: "2015-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20151120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20151120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente il rilascio di documenti di viaggio per stranieri
 (ODV)
-del 14 novembre 2012 (Stato 1° dicembre 2012)
+del 14 novembre 2012 (Stato 20 novembre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 59 capoverso 6 e 111 capoverso 6 della legge federale
@@ -25,13 +25,14 @@ sullo statuto dei rifugiati;
 in esecuzione dell’articolo 28 della Convenzione del 28 settembre 19544
 sullo statuto degli apolidi,
 ordina:
+
 Art. 1
 
 Documenti di viaggio e autorizzazione al ritorno
 
-1 L’Ufficio federale della migrazione (UFM) rilascia i seguenti documenti di viag-
+1 La Segreteria di Stato della migrazione (SEM)5 rilascia i seguenti documenti di
 
-gio:
+viaggio:
 a.
 
 titoli di viaggio per rifugiati;
@@ -51,7 +52,7 @@ d.
 documenti di viaggio sostitutivi per l’esecuzione dell’allontanamento o
 dell’espulsione di stranieri.
 
-2 L’UFM può rilasciare un’autorizzazione al ritorno sotto forma di visto di ritorno.
+2 La SEM può rilasciare un’autorizzazione al ritorno sotto forma di visto di ritorno.
 
 Art. 2
 
@@ -60,15 +61,6 @@ Documenti di viaggio muniti di un microchip
 1 I documenti di viaggio di cui all’articolo 1 capoverso 1 lettere a e b sono muniti di
 
 un microchip.
-2 Il microchip contiene:
-
-a.
-
-una fotografia;
-
-b.
-
-due impronte digitali;
 
 RU 2012 6049
 1
@@ -79,12 +71,26 @@ RS 142.31
 RS 0.142.30
 4
 RS 0.142.40
+5
+La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
 143.5
 
 Documenti d’identità
+
+2 Il microchip contiene:
+
+a.
+
+una fotografia;
+
+b.
+
+due impronte digitali;
 
 c.
 
@@ -96,7 +102,7 @@ d.
 il numero e il tipo di documento.
 
 3 Il contenuto del microchip è certificato da una firma elettronica.
-4 È applicabile il regolamento (CE) n. 2252/20045.
+4 È applicabile il regolamento (CE) n. 2252/20046.
 
 Art. 3
 
@@ -112,7 +118,7 @@ b.
 lo straniero che è stato riconosciuto come rifugiato ai sensi della Convenzione del 28 luglio 1951 sullo statuto dei rifugiati da un altro Stato, sempre
 che il trasferimento della responsabilità relativa ai rifugiati abbia avuto
 luogo conformemente all’articolo 2 dell’Accordo europeo del 16 ottobre
-19806 sul trasferimento della responsabilità relativa ai rifugiati.
+19807 sul trasferimento della responsabilità relativa ai rifugiati.
 
 Art. 4
 
@@ -124,32 +130,31 @@ passaporto per stranieri.
 2 A uno straniero sprovvisto di documenti di viaggio titolare di un permesso di
 
 dimora o di una carta di legittimazione rilasciata conformemente all’articolo 17
-capoverso 1 dell’ordinanza del 7 dicembre 20077 sullo Stato ospite può essere rilasciato un passaporto per stranieri.
+capoverso 1 dell’ordinanza del 7 dicembre 20078 sullo Stato ospite può essere rilasciato un passaporto per stranieri.
 3 L’apolidia è menzionata nel passaporto.
 4 A un richiedente l’asilo, a una persona bisognosa di protezione o a una persona
 
 ammessa provvisoriamente sprovvisti di documenti di viaggio può essere rilasciato
-un passaporto per stranieri se l’UFM autorizza il ritorno in Svizzera conformemente
+un passaporto per stranieri se la SEM autorizza il ritorno in Svizzera conformemente
 all’articolo 9.
 5 La durata del viaggio e lo statuto di soggiorno del titolare sono menzionati nel
 
 passaporto rilasciato conformemente al capoverso 4. Possono altresì essere menzionati il motivo del viaggio e la destinazione.
 
-5
-
 6
+
 7
+8
 
 2
 
 Regolamento (CE) n. 2252/2004 del Consiglio del 13 dic. 2004 relativo alle norme sulle
-caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti
-di viaggio rilasciati dagli Stati membri, GU L 385 del 29.12.2004, pag. 1; modificato da
-ultimo dal regolamento (CE) n.. 444/2009, GU L 142 del 6.6.2009, pag. 1.
+caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di
+viaggio rilasciati dagli Stati membri, GU L 385 del 29.12.2004, pag. 1; modificato da ultimo dal regolamento (CE) n.. 444/2009, GU L 142 del 6.6.2009, pag. 1.
 RS 0.142.305
 RS 192.121
 
-Rilascio di documenti di viaggio per stranieri
+Rilascio di documenti di viaggio per stranieri. O
 
 Art. 5
 
@@ -179,8 +184,8 @@ Visto di ritorno
 
 di un documento di viaggio valido emesso dal loro Stato d’origine o di provenienza
 e riconosciuto dalla Svizzera devono ottenere, per viaggi all’estero, un visto di
-ritorno. Non è applicabile l’articolo 15 dell’ordinanza del 22 ottobre 20088 concernente l’entrata e il rilascio del visto.
-2 L’UFM rilascia un visto di ritorno alle condizioni di cui all’articolo 9 capoversi 1
+ritorno. Non è applicabile l’articolo 15 dell’ordinanza del 22 ottobre 20089 concernente l’entrata e il rilascio del visto.
+2 La SEM rilascia un visto di ritorno alle condizioni di cui all’articolo 9 capoversi 1
 
 e 4.
 3 Un richiedente l’asilo o un richiedente l’asilo respinto ottiene un visto di ritorno
@@ -195,18 +200,19 @@ Agevolazioni per scolari
 
 Gli scolari che viaggiano con la loro classe nello spazio Schengen non abbisognano
 di un documento di viaggio o di un visto di ritorno se figurano nell’elenco di cui
-all’allegato alla decisione 94/795/GAI9, che vale come documento di viaggio.
+all’allegato alla decisione 94/795/GAI10, che vale come documento di viaggio.
 Art. 9
 
 Motivi del viaggio
 
-1I
+1 I richiedenti l’asilo e le persone ammesse provvisoriamente possono ottenere dalla
 
-richiedenti l’asilo e le persone ammesse provvisoriamente possono ottenere
-dall’UFM un documento di viaggio o un visto di ritorno:
-
-8
+SEM un documento di viaggio o un visto di ritorno:
+a.
 9
+10
+
+in caso di grave malattia o di decesso di un congiunto;
 
 RS 142.204
 Decisione 94/795/GAI del Consiglio, del 30 nov. 1994, relativa a un’azione comune
@@ -218,10 +224,6 @@ uno Stato membro, GU L 327 del 19.12.1994, pag. 1.
 143.5
 
 Documenti d’identità
-
-a.
-
-in caso di grave malattia o di decesso di un congiunto;
 
 b.
 
@@ -237,7 +239,7 @@ d.
 
 per partecipare attivamente a manifestazioni sportive o culturali all’estero.
 
-2 L’UFM decide in merito alla durata del viaggio di cui al capoverso 1.
+2 La SEM decide in merito alla durata del viaggio di cui al capoverso 1.
 3 Sono considerati congiunti ai sensi del capoverso 1 lettera a i genitori, i nonni, i
 
 fratelli e le sorelle, il coniuge, i figli e gli abbiatici del richiedente o del coniuge.
@@ -254,10 +256,10 @@ b.
 
 per altri motivi, tre anni dopo la decisione di ammissione provvisoria.
 
-5 Nell’esaminare una domanda di cui al capoverso 4, l’UFM considera il grado
+5 Nell’esaminare una domanda di cui al capoverso 4, la SEM considera il grado
 
-d’integrazione dell’interessato. Per i viaggi di cui al capoverso 4 lettera b, l’UFM
-può negare il rilascio di un documento di viaggio o di un visto di ritorno se lo straniero dipende dall’aiuto sociale. I Cantoni sono sentiti e compiono per l’UFM gli
+d’integrazione dell’interessato. Per i viaggi di cui al capoverso 4 lettera b, la SEM
+può negare il rilascio di un documento di viaggio o di un visto di ritorno se lo straniero dipende dall’aiuto sociale. I Cantoni sono sentiti e compiono per la SEM gli
 accertamenti necessari.
 6 Un viaggio di cui al capoverso 4 lettera a nello Stato d’origine o di provenienza è
 
@@ -291,27 +293,26 @@ viaggio.
 
 richiedenti l’asilo di prendere contatto con le autorità competenti del loro Stato
 d’origine o di provenienza.
+4 L’assenza di documenti di viaggio è accertata dalla SEM nell’ambito dell’esame
+della domanda.
 
 4
 
-Rilascio di documenti di viaggio per stranieri
+Rilascio di documenti di viaggio per stranieri. O
+
+Art. 11
 
 143.5
 
-4 L’assenza di documenti di viaggio è accertata dall’UFM nell’ambito dell’esame
-
-della domanda.
-Art. 11
-
 Deposito dei documenti di viaggio esteri
 
-1 Lo straniero che chiede un documento di viaggio deve depositare presso l’UFM gli
+1 Lo straniero che chiede un documento di viaggio deve depositare presso la SEM
 
-eventuali documenti di viaggio e documenti sostitutivi del passaporto in suo possesso rilasciati da autorità estere.
+gli eventuali documenti di viaggio e documenti sostitutivi del passaporto in suo possesso rilasciati da autorità estere.
 2 Quando lo straniero restituisce il documento di viaggio svizzero in seguito a un
 
 cambiamento di statuto oppure in vista della proroga del documento di viaggio
-estero, l’UFM può riconsegnargli i documenti di viaggio depositati.
+estero, la SEM può riconsegnargli i documenti di viaggio depositati.
 Art. 12
 
 Effetti giuridici
@@ -358,29 +359,28 @@ il documento di viaggio sostitutivo: unicamente per una partenza, un ritorno
 o un’entrata.
 
 2 Il visto di ritorno è rilasciato per la durata di validità massima di dieci mesi.
-3 L’UFM può, in circostanze speciali, stabilire una durata di validità più breve, in
+3 La SEM può, in circostanze speciali, stabilire una durata di validità più breve, in
 
 particolare se lo straniero è titolare di un permesso di dimora annuale oppure intende
 eleggere domicilio in un altro Stato.
 4 La durata di validità di un documento di viaggio non può essere prorogata.
+5 Se durante un periodo protratto è impossibile procedere alla produzione, la SEM
+
+può rilasciare all’avente diritto, anziché un documento di viaggio secondo gli articoli 3 e 4, un certificato d’identità secondo l’articolo 5.
 
 5
 
 143.5
+Art. 14
 
 Documenti d’identità
-
-5 Se durante un periodo protratto è impossibile procedere alla produzione, l’UFM
-
-può rilasciare all’avente diritto, anziché un documento di viaggio secondo gli articoli 3 e 4, un certificato d’identità secondo l’articolo 5.
-Art. 14
 
 Procedura di rilascio di un documento di viaggio
 
 1 Chi intende chiedere un documento di viaggio deve presentarsi di persona presso la
 
 competente autorità cantonale degli stranieri. Se chiede la sostituzione di un documento di viaggio scaduto, il richiedente deve consegnare il vecchio documento
-all’autorità cantonale degli stranieri, che lo trasmette all’UFM.
+all’autorità cantonale degli stranieri, che lo trasmette alla SEM.
 2 Se possibile, la domanda deve essere presentata sei settimane prima della scadenza
 
 della durata di validità del vecchio documento o prima dell’inizio del viaggio previsto.
@@ -388,20 +388,20 @@ della durata di validità del vecchio documento o prima dell’inizio del viaggi
 
 d’informazione per il rilascio di documenti di viaggio svizzeri e di autorizzazioni al
 ritorno (ISR). A tal fine riprende dalla banca dati SIMIC i dati personali del richiedente di cui all’articolo 111 capoverso 2 lettera a LStr tranne la fotografia e le
-impronte digitali. Trasmette all’UFM la domanda, i dati rilevati e eventuali documenti relativi alla domanda.
+impronte digitali. Trasmette alla SEM la domanda, i dati rilevati e eventuali documenti relativi alla domanda.
 4 Il richiedente o il rappresentante legale dello straniero minorenne o interdetto deve
 confermare con la propria firma la correttezza dei dati.
-5 L’UFM rilascia i documenti di viaggio. In singoli casi può autorizzare le rappre-
+5 La SEM rilascia i documenti di viaggio. In singoli casi può autorizzare le rappre-
 
 sentanze svizzere all’estero a rilasciare un documento di viaggio sostitutivo per il
 ritorno o l’entrata in Svizzera.
 6 Previo versamento degli emolumenti per la registrazione della fotografia e delle
 
-impronte digitali nonché per le spese materiali e di produzione, l’UFM invita il
+impronte digitali nonché per le spese materiali e di produzione, la SEM invita il
 richiedente a far rilevare dalla competente autorità del luogo di domicilio la fotografia e le impronte digitali per i documenti di viaggio di cui all’articolo 2. La competente autorità del luogo di domicilio trasmette i dati di cui all’allegato 1 al servizio
 preposto all’allestimento del documento di viaggio.
 7 Il servizio preposto all’allestimento recapita il documento di viaggio direttamente
-all’indirizzo di consegna indicato dal richiedente. I documenti d’identità non consegnabili o non ritirati sono rimessi all’UFM. Esso li conserva per 12 mesi dalla data
+all’indirizzo di consegna indicato dal richiedente. I documenti d’identità non consegnabili o non ritirati sono rimessi alla SEM. Essa li conserva per 12 mesi dalla data
 di rilascio dopo di che li distrugge.
 8 Il
 
@@ -421,21 +421,33 @@ viaggio previsto.
 
 6
 
-Rilascio di documenti di viaggio per stranieri
+Rilascio di documenti di viaggio per stranieri. O
 
 143.5
 
-4 L’UFM decide in merito al rilascio del visto di ritorno e recapita al richiedente il
+4 La SEM decide in merito al rilascio del visto di ritorno e ne informa il richieden-
 
-documento di viaggio munito del visto di ritorno.
+te.11
+5 Previo
+
+versamento dell’emolumento, il richiedente si presenta alla competente
+autorità nel luogo di domicilio per la registrazione della fotografia e delle impronte
+digitali secondo l’articolo 6 dell’ordinanza VIS del 18 dicembre 201312.13
+6 Una volta informata dell’avvenuto rilevamento dei dati, la SEM rilascia il visto di
+
+ritorno. Fa pervenire al richiedente il documento di viaggio munito del visto di
+ritorno.14
+7 Il Cantone è indennizzato per l’onere occasionato dal rilevamento biometrico.15
+
 Art. 16
 
 Registrazione della fotografia e delle impronte digitali
+per i documenti di viaggio16
 
 1 L’autorità cantonale competente scatta una fotografia digitale del richiedente. Per
 
 quanto concerne i requisiti della fotografia, è applicabile per analogia l’articolo 9
-capoverso 2 dell’ordinanza del 20 settembre 200210 sui documenti d’identità. Se il
+capoverso 2 dell’ordinanza del 20 settembre 200217 sui documenti d’identità. Se il
 richiedente dispone di una fotografia digitale, la competente autorità cantonale ne
 controlla la qualità e decide se soddisfa i requisiti.
 2 L’autorità cantonale competente registra due impronte digitali del richiedente sotto
@@ -454,11 +466,35 @@ Art. 17
 
 Restituzione e annullamento di documenti di viaggio
 
-1 I documenti di viaggio restituiti sono resi inservibili dall’UFM.
+1 I documenti di viaggio restituiti sono resi inservibili dalla SEM.
 2 Su richiesta, possono essere riconsegnati al titolare oppure ai congiunti, se questi è
 
 deceduto.
+
+11
+12
+13
+14
+15
+16
+17
+
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015
+(RU 2015 4237).
+RS 142.512
+Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015
+(RU 2015 4237).
+RS 143.11
+
+7
+
+143.5
 Art. 18
+
+Documenti d’identità
 
 Trattamento
 
@@ -467,9 +503,7 @@ Art. 19
 
 Rifiuto
 
-1 L’UFM rifiuta il rilascio di un documento di viaggio o di un visto di ritorno, se:
-
-10
+1 La SEM rifiuta il rilascio di un documento di viaggio o di un visto di ritorno, se:
 
 a.
 
@@ -481,14 +515,6 @@ b.
 
 il rilascio di un documento di viaggio o di un visto di ritorno sarebbe in contrasto con una decisione pronunciata da un’autorità svizzera in base al diritto
 federale o cantonale;
-
-RS 143.11
-
-7
-
-143.5
-
-Documenti d’identità
 
 c.
 
@@ -515,7 +541,7 @@ validi.
 2 Se da una perizia o da una sentenza del tribunale risulta che lo straniero ha contraf-
 
 fatto, alterato o lasciato per uso a terzi non autorizzati il suo vecchio documento di
-viaggio, l’UFM rifiuta, per due anni al massimo, il rilascio di un nuovo documento
+viaggio, la SEM rifiuta, per due anni al massimo, il rilascio di un nuovo documento
 di viaggio o di un nuovo visto di ritorno.
 Art. 20
 
@@ -527,13 +553,19 @@ mente anche per furto o distruzione completa.
 2 Il titolare deve denunciare al posto di polizia locale, non appena se ne accorge, la
 
 perdita del documento di viaggio. Se è avvenuta all’estero, la perdita del documento
-di viaggio deve essere comunicata anche alla competente rappresentanza diplomatica o consolare svizzera. Quest’ultima trasmette l’annuncio della perdita all’UFM.
+di viaggio deve essere comunicata anche alla competente rappresentanza diplomatica o consolare svizzera. Quest’ultima trasmette l’annuncio della perdita alla SEM.
 3 Lo straniero deve restituire spontaneamente il documento di viaggio di cui ha
 annunciato la perdita non appena ne rientra in possesso.
 4 Il documento di viaggio perde la sua validità con l’annuncio della perdita. I docu-
 
-menti di viaggio ritrovati non sono restituiti al titolare, bensì consegnati all’UFM,
+menti di viaggio ritrovati non sono restituiti al titolare, bensì consegnati alla SEM,
 che li rende inservibili.
+8
+
+Rilascio di documenti di viaggio per stranieri. O
+
+143.5
+
 5 La perdita del documento di viaggio è registrata nel RIPOL:
 
 a.
@@ -543,7 +575,7 @@ se la perdita è avvenuta in Svizzera: dal competente posto di polizia locale;
 b.
 
 se la perdita è avvenuta all’estero: dall’Ufficio federale di polizia, in base
-all’annuncio di perdita dell’UFM.
+all’annuncio di perdita della SEM.
 
 Art. 21
 
@@ -556,18 +588,11 @@ l’articolo 22.
 2 I documenti di viaggio divenuti inservibili sono sostituiti soltanto se vengono
 
 restituiti.
-
-8
-
-Rilascio di documenti di viaggio per stranieri
-
 Art. 22
-
-143.5
 
 Revoca
 
-1 L’UFM revoca un documento di viaggio svizzero, se:
+1 La SEM revoca un documento di viaggio svizzero, se:
 
 a.
 
@@ -597,10 +622,11 @@ f.
 
 la sua durata di validità è scaduta.
 
-2 I documenti di viaggio revocati vanno restituiti all’UFM entro 30 giorni. Dopo tale
+2 I documenti di viaggio revocati vanno restituiti alla SEM entro 30 giorni. Dopo
 
-termine, i documenti di viaggio revocati, ma non restituiti, sono considerati persi.
-L’UFM li annuncia all’Ufficio federale di polizia per la registrazione nel RIPOL.
+tale termine, i documenti di viaggio revocati, ma non restituiti, sono considerati
+persi. La SEM li annuncia all’Ufficio federale di polizia per la registrazione nel
+RIPOL.
 Art. 23
 
 Emolumenti
@@ -610,34 +636,35 @@ Emolumenti
 mento. Fa eccezione all’obbligo dell’emolumento il rilascio di un documento di
 viaggio per la preparazione della partenza dalla Svizzera o per la partenza definitiva
 verso uno Stato terzo, se il prelievo dell’emolumento rischia di ritardare la partenza.
-2 L’UFM può riscuotere un emolumento conformemente all’allegato 2, se il docu-
+2 La SEM può riscuotere un emolumento conformemente all’allegato 2, se il docu-
 
 mento di viaggio è stato perso, è divenuto inservibile o è stato deteriorato per negligenza.
-3 Le aliquote degli emolumenti sono disciplinate nell’allegato 2.
-4 La competente autorità cantonale fattura direttamente al richiedente l’emolumento
-
-per la ricezione della domanda ai sensi degli articoli 14 capoverso 3 e 15 capoverso 3. L’UFM fattura al richiedente gli emolumenti per la registrazione della
-fotografia e delle impronte digitali, nonché le spese per il materiale e la produzione.
-L’UFM fattura il saldo ai Cantoni e al servizio preposto all’allestimento dei documenti di viaggio. La ripartizione degli emolumenti è disciplinata nell’allegato 3.
-Art. 24
-
-Emolumento speciale
-
-Se si applica l’articolo 19 capoverso 2, l’UFM può prelevare un emolumento fino a
-300 franchi per i necessari accertamenti da esso compiuti.
 
 9
 
 143.5
-Art. 25
 
 Documenti d’identità
 
+3 Le aliquote degli emolumenti sono disciplinate nell’allegato 2.
+4 La competente autorità cantonale fattura direttamente al richiedente l’emolumento
+
+per la ricezione della domanda ai sensi degli articoli 14 capoverso 3 e 15 capoverso 3. La SEM fattura al richiedente gli emolumenti per la registrazione della
+fotografia e delle impronte digitali, nonché le spese per il materiale e la produzione.
+La SEM fattura il saldo ai Cantoni e al servizio preposto all’allestimento dei documenti di viaggio. La ripartizione degli emolumenti è disciplinata nell’allegato 3.
+Art. 24
+
+Emolumento speciale
+
+Se si applica l’articolo 19 capoverso 2, la SEM può prelevare un emolumento fino a
+300 franchi per i necessari accertamenti da esso compiuti.
+Art. 25
+
 Accertamenti all’estero
 
-Per accertamenti approfonditi all’estero, l’UFM calcola l’emolumento in base al
+Per accertamenti approfonditi all’estero, la SEM calcola l’emolumento in base al
 dispendio di tempo. Allo scopo applica la tariffa dell’ordinanza del 29 novembre
-200611 sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
+200618 sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
 Art. 26
 
 Riscossione degli emolumenti e delle spese
@@ -650,7 +677,7 @@ Art. 27
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali,
-vigono le disposizioni dell’ordinanza generale dell’8 settembre 200412 sugli emolumenti.
+vigono le disposizioni dell’ordinanza generale dell’8 settembre 200419 sugli emolumenti.
 Art. 28
 
 Sistema d’informazione per il rilascio di documenti di viaggio
@@ -664,18 +691,32 @@ Archiviazione dei dati
 1 I dati non più impiegati permanentemente sono proposti all’Archivio federale per
 
 l’archiviazione. I dati che l’Archivio federale ritiene privi d’interesse ai fini
-dell’archiviazione sono cancellati dall’UFM.
+dell’archiviazione sono cancellati dalla SEM.
 2I
 
 dati memorizzati nell’ISR per un documento d’identità sono distrutti dopo
 20 anni dalla loro prima memorizzazione, sempre che non siano da custodire
+
+18
+19
+
+10
+
+[RU 2006 5321. RU 2015 3849 art. 17]. Vedi ora: l’O del 7 ott. 2015 sugli emolumenti
+del DFAE (RS 191.11).
+RS 172.041.1
+
+Rilascio di documenti di viaggio per stranieri. O
+
+143.5
+
 nell’Archivio federale. L’Archivio federale decide sul valore archivistico dei dati
 personali.
 Art. 30
 
 Protezione dei dati
 
-1 Ogni straniero può domandare per scritto all’UFM se nell’ISR sono elaborati dati
+1 Ogni straniero può domandare per scritto alla SEM se nell’ISR sono elaborati dati
 
 che lo riguardano.
 2 L’informazione è data per scritto ed è gratuita. Comprende tutti i dati sul richie-
@@ -683,23 +724,8 @@ che lo riguardano.
 dente memorizzati nell’ISR.
 3 Il rifiuto, la limitazione e il differimento dell’informazione richiesta sono retti
 
-dall’articolo 9 della legge federale del 19 giugno 199213 sulla protezione dei dati.
+dall’articolo 9 della legge federale del 19 giugno 199220 sulla protezione dei dati.
 4 Ogni persona interessata può richiedere la rettifica di dati personali inesatti.
-
-11
-12
-13
-
-10
-
-RS 191.11
-RS 172.041.1
-RS 235.1
-
-Rilascio di documenti di viaggio per stranieri
-
-143.5
-
 5 Le altre pretese degli interessati sono rette dall’articolo 25 della legge federale del
 19 giugno 1992 sulla protezione dei dati.
 
@@ -707,7 +733,7 @@ Art. 31
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 20 gennaio 201014 concernente il rilascio di documenti di viaggio
+1 L’ordinanza del 20 gennaio 201021 concernente il rilascio di documenti di viaggio
 
 per stranieri è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato 4.
@@ -724,8 +750,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° dicembre 2012.
 
-14
+20
+21
 
+RS 235.1
 [RU 2010 621]
 
 11
@@ -734,7 +762,7 @@ La presente ordinanza entra in vigore il 1° dicembre 2012.
 
 Documenti d’identità
 
-Allegato 1
+Allegato 122
 (art. 28)
 
 Autorizzazione per la consultazione
@@ -744,29 +772,31 @@ viaggio e nella banca dati (I. Dati del documento di viaggio) e dati che si trov
 unicamente nella banca dati (II. Dati supplementari nella banca dati).
 C = consultazione; T = trattamento e consultazione
 
-UFM Lettori
+Posti di polizia
 
-UFCL
+Uffici dei passaporti
+
+Autorità degli stranieri
 
 Cgcf
 
-Autorità cantonali degli
-stranieri
-Uffici cantonali dei
-passaporti
-Posti di polizia dei
-Cantoni
+Cantone e
+Comune
 
-Cantone
+UFCL
 
-UFM User
+SEM Lettori
+
+SEM User
 
 Confederazione
 
-UFM Admin
+SEM Admin
 
 Nome del campo dei dati
 
+Dati doc. di viaggio + banca dati
+I. Dati del documento di viaggio
 Tipo di documento di viaggio (art. 3 e 4 ODV)
 
 T
@@ -909,6 +939,8 @@ T
 
 T
 
+C
+
 Impronte digitali (art. 111 cpv. 2 lett. a LStr)
 
 T
@@ -997,40 +1029,42 @@ C
 
 C
 
-Dati doc. di viaggio + banca dati
-I. Dati del documento di viaggio
+22
 
 12
 
+Nuovo testo giusta il n. II dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015
+(RU 2015 4237).
+
 143.5
 
-Rilascio di documenti di viaggio per stranieri
+Rilascio di documenti di viaggio per stranieri. O
 
-UFM Lettori
+SEM Lettori
 
 UFCL
 
 Cgcf
 
-Autorità cantonali degli
-stranieri
-Uffici cantonali dei
-passaporti
-Posti di polizia dei
-Cantoni
+Autorità degli stranieri
 
-Cantone
+Uffici dei passaporti
 
-UFM User
+Posti di polizia
+
+Cantone e
+Comune
+
+SEM User
 
 Confederazione
 
-UFM Admin
+SEM Admin
 
 Nome del campo dei dati
 
-Numero del documento di viaggio (art. 111 cpv. 2
-lett. c LStr)
+Numero del documento di viaggio
+(art. 111 cpv. 2 lett. c LStr)
 
 T
 
@@ -1067,7 +1101,7 @@ C
 C
 
 Rappresentante legale degli stranieri minorenni o
-degli interdetti (art. 111 cpv. 2 lett. d LStr)
+interdetti (art. 111 cpv. 2 lett. d LStr)
 
 T
 
@@ -1085,8 +1119,8 @@ C
 
 C
 
-Registrazioni su richiesta del richiedente (art. 111
-cpv. 2 lett. e LStr)
+Registrazioni su richiesta del richiedente
+(art. 111 cpv. 2 lett. e LStr)
 
 T
 
@@ -1104,8 +1138,8 @@ C
 
 C
 
-Dati sulla perdita di un documento di viaggio (art. 20
-cpv. 1 ODV e art. 111 cpv. 2 lett. f LStr)
+Dati sulla perdita di un documento di viaggio
+(art. 20 cpv. 1 ODV e art. 111 cpv. 2 lett. f LStr)
 
 T
 
@@ -1123,8 +1157,8 @@ C
 
 C
 
-Dati sulla registrazione o sulla revoca di una registrazione di un documento di viaggio nel RIPOL (art. 20
-cpv. 5 ODV e art. 111 cpv. 2 lett. f LStr)
+Dati sulla registrazione o sulla revoca di una registrazione di un documento di viaggio nel RIPOL
+(art. 20 cpv. 5 ODV e art. 111 cpv. 2 lett. f LStr)
 
 T
 
@@ -1196,8 +1230,8 @@ C
 
 C
 
-Cognome e nome dei genitori (art. 111 cpv. 2 lett. a
-LStr)
+Cognome e nome dei genitori
+(art. 111 cpv. 2 lett. a LStr)
 
 T
 
@@ -1215,8 +1249,8 @@ C
 
 C
 
-Cognome dei genitori prima del matrimonio (art. 111
-cpv. 2 lett. a LStr)
+Cognome dei genitori prima del matrimonio
+(art. 111 cpv. 2 lett. a LStr)
 
 T
 
@@ -1252,6 +1286,8 @@ C
 
 C
 
+II. Dati supplementari nella banca dati
+
 Numero dell’incarto (art. 111 cpv. 2 lett. a LStr)
 
 T
@@ -1270,8 +1306,8 @@ C
 
 C
 
-Data di presentazione della domanda (art. 111 cpv. 2
-lett. b LStr)
+Data di presentazione della domanda
+(art. 111 cpv. 2 lett. b LStr)
 
 T
 
@@ -1289,8 +1325,8 @@ C
 
 C
 
-Data della decisione sulla domanda (art. 111 cpv. 2
-lett. b LStr)
+Data della decisione sulla domanda
+(art. 111 cpv. 2 lett. b LStr)
 
 T
 
@@ -1308,8 +1344,8 @@ C
 
 C
 
-Altri dati relativi alla domanda (art. 111 cpv. 2 lett. b
-LStr)
+Altri dati relativi alla domanda
+(art. 111 cpv. 2 lett. b LStr)
 
 T
 
@@ -1327,39 +1363,8 @@ C
 
 C
 
-II. Dati supplementari nella banca dati
-
-13
-
-143.5
-
-Documenti d’identità
-
-UFM Lettori
-
-UFCL
-
-Cgcf
-
-Autorità cantonali degli
-stranieri
-Uffici cantonali dei
-passaporti
-Posti di polizia dei
-Cantoni
-
-Cantone
-
-UFM User
-
-Confederazione
-
-UFM Admin
-
-Nome del campo dei dati
-
-Altri dati relativi al documento di viaggio (art. 111
-cpv. 2 lett. c LStr)
+Altri dati relativi al documento di viaggio
+(art. 111 cpv. 2 lett. c LStr)
 
 T
 
@@ -1395,23 +1400,32 @@ C
 
 C
 
+13
+
+143.5
+
+Documenti d’identità
+
 Abbreviazioni:
 Servizi federali
-UFM Admin
+SEM Admin
 
-Ufficio federale della migrazione, Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1 ODV)
+Segreteria di Stato della migrazione, Sezione Documenti di
+viaggio della Divisione Ammissione Dimora (art. 1 ODV)
 
-UFM User
+SEM User
 
-Ufficio federale della migrazione, Direzione e supplenza della
-direzione della Divisione Ammissione Dimora e Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1
-ODV e art. 111 cpv. 4 LStr)
+Segreteria di Stato della migrazione, Direzione e supplenza
+della direzione della Divisione Ammissione Dimora e Sezione
+Documenti di viaggio della Divisione Ammissione Dimora
+(art. 1 ODV e art. 111 cpv. 4 LStr)
 
-UFM Lettori
+SEM Lettori
 
-Ufficio federale della migrazione, Direzione e supplenza della
-direzione della Divisione Ammissione Dimora e Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1
-ODV)
+Segreteria di Stato della migrazione, Direzione e supplenza
+della direzione della Divisione Ammissione Dimora e Sezione
+Documenti di viaggio della Divisione Ammissione Dimora
+(art. 1 ODV)
 
 UFCL
 
@@ -1424,40 +1438,37 @@ Cgcf
 Corpo delle guardie di confine e posti di confine delle autorità
 di polizia dei Cantoni (art. 111 cpv. 5 lett. b LStr)
 
-Servizi cantonali
-Posti di polizia dei Posti di polizia designati dai Cantoni per la ricezione di annunci
-Cantoni
-concernenti documenti di viaggio persi (art. 20 cpv. 5 lett. a
-ODV e art. 111 cpv. 5 lett. c LStr)
-Autorità cantonali Autorità cantonali competenti (art. 14–16 ODV)
-degli stranieri e
-uffici cantonali
+Servizi cantonali e comunali
+Autorità degli
+stranieri e uffici
 dei passaporti
+
+Autorità cantonali e comunali competenti (art. 14–16 ODV)
+
+Posti di polizia
+
+Posti di polizia designati dai Cantoni per l’identificazione delle
+persone e per la ricezione di notificazioni concernenti documenti di viaggio smarriti (art. 20 cpv. 5 lett. a ODV e art. 111
+cpv. 5 lett. c LStr)
 
 14
 
 143.5
 
-Rilascio di documenti di viaggio per stranieri
+Rilascio di documenti di viaggio per stranieri. O
 
 Allegato 2
 (art. 23 cpv. 2 e 3)
 
 Emolumenti per documenti di viaggio e per il visto di ritorno
-Rilascio di un docu- Rilascio di un
-mento di viaggio
-certificato d’identità
+Rilascio di un
+Rilascio di un
+documento di viaggio certificato d’identità
 secondo l’art. 1 cpv. 1
 lett. a e b ODV
 
 Registrazione di un
 visto di ritorno
-
-Emolumento per la
-perdita del documento
-per documento
-secondo l’art. 1 cpv. 1
-lett. a-c ODV
 
 CHF
 
@@ -1465,6 +1476,11 @@ EUR
 
 CHF
 
+Emolumento per la
+perdita del documento
+per documento
+secondo l’art. 1 cpv. 1
+lett. a–c ODV
 CHF
 
 Minori
@@ -1487,21 +1503,16 @@ Adulti
 
 100.–
 
-* Minori di 18 anni
+* Minori di 18 anni.
 ** Rilascio del visto esente da emolumento (art. 13 dell’O del 24 ott. 2007 sugli emolumenti
-LStr; RS 142.209)
+LStr; RS 142.209).
 
 Altri emolumenti
-Emolumento per la ricezione della domanda
-(riscosso dal Cantone):
-
-25.–
+Emolumento per la ricezione della domanda (riscosso dal Cantone): 25.–
 a persona
-
-Emolumento per la notifica di una decisione di rifiuto
-della domanda (art. 2 dell’O generale dell’8 set. 2004
-sugli emolumenti; RS 172.041.1):
-
+Emolumento per la notifica di una decisione di rifiuto della
+domanda (art. 2 dell’O generale dell’8 set. 2004 sugli emolumenti;
+RS 172.041.1):
 150.–
 
 15
@@ -1514,25 +1525,20 @@ Allegato 3
 (art. 23 cpv. 4)
 
 Ripartizione degli emolumenti tra Confederazione e Cantoni
-Documenti di viaggio
-e visti di ritorno
-
-Confederazione
+Documenti di viaggio e visti di Confederazione
+ritorno
 
 Autorità cantonale
 competente
 
 Servizio preposto
-UFM (DFGP)
+SEM (DFGP)
 all’allestimento del
 documento di viaggio
+Quota per la produzione CHF
 
 Ricezione della
 domanda
-
-Quota per
-la produzione
-CHF
 
 Quota della Confede- CHF
 razione in senso stretto
@@ -1540,9 +1546,8 @@ CHF
 
 Rilevamento dei
 dati biometrici
-Quota parte
-del centro
-CHF
+Quota parte del
+centro CHF
 
 Titolo di viaggio per rifugiati/passaporto per stranieri
 Minori
@@ -1586,7 +1591,7 @@ Adulti
 
 –
 
-Visto di ritorno senza dati biometrici15
+Visto di ritorno senza dati biometrici23
 Minori
 
 –
@@ -1614,7 +1619,7 @@ Minori
 Adulti
 
 importo
-residuo16
+residuo24
 
 25.–
 
@@ -1622,15 +1627,15 @@ residuo16
 
 Visto di ritorno con dati biometrici
 
-15
-16
+23
+24
 
 16
 
 In una prima fase il visto di ritorno è rilasciato senza dati biometrici.
 I 20 franchi versati al Cantone sono dedotti dai 60 euro prelevati per il visto.
 
-Rilascio di documenti di viaggio per stranieri
+Rilascio di documenti di viaggio per stranieri. O
 
 143.5
 Allegato 4
@@ -1638,9 +1643,9 @@ Allegato 4
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…17
+…25
 
-17
+25
 
 Le mod. possono essere consultate alla RU 2012 6049.
 
