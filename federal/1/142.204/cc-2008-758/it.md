@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2015-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151015-it-pdf-a.pdf"
+version: "2015-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151120-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 15 ottobre 2015)
+del 22 ottobre 2008 (Stato 20 novembre 2015)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -976,19 +976,17 @@ b.
 il soggiorno dello straniero è stato autorizzato nel quadro della procedura di
 cui all’articolo 17 capoverso 2 LStr; oppure
 
-c.
-
-sono adempiute le condizioni di cui all’articolo 4 dell’ordinanza del 20 gennaio 201097 concernente il rilascio di documenti di viaggio per stranieri.
-
-Art. 1998
+c.97 sono adempiute le condizioni di cui all’articolo 9 dell’ordinanza del
+14 novembre 201298 concernente il rilascio di documenti di viaggio per stranieri.
+Art. 1999
 
 Sezione 5: Procedura alla frontiera
 Art. 20
 
 Attraversamento della frontiera
 
-Le entrate e le partenze sono rette dal codice frontiere Schengen99.100 Sono fatte
-salve le disposizioni della legge del 18 marzo 2005101 sulle dogane e le pertinenti
+Le entrate e le partenze sono rette dal codice frontiere Schengen100.101 Sono fatte
+salve le disposizioni della legge del 18 marzo 2005102 sulle dogane e le pertinenti
 disposizioni d’esecuzione.
 Art. 21
 
@@ -998,7 +996,6 @@ Frontiere esterne Schengen
 
 ministrazione federale delle dogane, le autorità federali e cantonali competenti per i
 controlli delle persone e l’Ufficio federale dell’aviazione civile.
-
 94
 
 Nuovo testo giusta il n. I dell’O del 14 ago. 2013, in vigore dal 18 ott. 2013
@@ -1009,14 +1006,16 @@ Cfr. nota a piè di pagina relativa all’art. 2 cpv. 1.
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
 97
-RS 143.5
+Nuovo testo giusta il n. III dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015
+(RU 2015 4237).
 98
-Abrogato dal n. I dell’O del 14 set. 2012, con effetto dal 1° ott. 2012 (RU 2012 4891).
+RS 143.5
 99
-Cfr. nota a piè di pagina ad art. 2 cpv. 1.
-100 Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
+Abrogato dal n. I dell’O del 14 set. 2012, con effetto dal 1° ott. 2012 (RU 2012 4891).
+100 Cfr. nota a piè di pagina ad art. 2 cpv. 1.
+101 Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5763).
-101 RS 631.0
+102 RS 631.0
 
 14
 
@@ -1026,7 +1025,7 @@ Entrata e rilascio del visto. O
 
 2 I controlli delle persone alle frontiere esterne Schengen al momento dell’entrata e
 della partenza per via terrestre e aerea sono disciplinate in base all’allegato VI
-numeri 1 e 2 del codice frontiere Schengen102.103
+numeri 1 e 2 del codice frontiere Schengen103.104
 3 L’entrata
 
 attraverso aeroporti che non sono designati come frontiere esterne
@@ -1038,11 +1037,11 @@ Reintroduzione dei controlli alle frontiere interne
 
 1 Se sono adempiute le condizioni previste all’articolo 23 paragrafo 1 del codice
 
-frontiere Schengen104, il Consiglio federale decide in merito alla reintroduzione dei
-controlli alle frontiere interne.105
+frontiere Schengen105, il Consiglio federale decide in merito alla reintroduzione dei
+controlli alle frontiere interne.106
 2 In casi urgenti il DFGP ordina a breve termine le misure immediate necessarie per
 
-reintrodurre i controlli alle frontiere. Ne informa senza indugio il Consiglio federale.106
+reintrodurre i controlli alle frontiere. Ne informa senza indugio il Consiglio federale.107
 3 Il Corpo delle guardie di confine procede ai controlli alle frontiere interne d’intesa
 con i Cantoni di confine.
 
@@ -1057,16 +1056,15 @@ esterne.
 
 quadro delle sue mansioni ordinarie o in virtù di un accordo tra il Dipartimento
 federale delle finanze e i Cantoni (art. 9 cpv. 2 LStr e art. 97 della L del 18 mar.
-2005107 sulle dogane).
+2005108 sulle dogane).
 3 La SEM può abilitare gli organi di controllo alla frontiera a emanare e notificare il
 
 rifiuto d’entrata giusta l’articolo 65 capoverso 2 LStr.
 4 I Cantoni possono abilitare il Corpo delle guardie di confine a emanare e notificare
 
-la decisione di allontanamento di cui all’articolo 64 capoverso 1 lettere a e b LStr.108
-Art. 24109
+la decisione di allontanamento di cui all’articolo 64 capoverso 1 lettere a e b LStr.109
+Art. 24110
 
-102
 103
 104
 105
@@ -1074,6 +1072,7 @@ Art. 24109
 107
 108
 109
+110
 
 Cfr. nota a piè di pagina ad art. 2 cpv. 1.
 Nuovo testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
@@ -1094,7 +1093,7 @@ Abrogato dal n. I dell’O del 14 set. 2012, con effetto dal 1° ott. 2012 (RU 2
 
 Migrazione
 
-Sezione 6:110
+Sezione 6:111
 Obbligo di diligenza e di assistenza delle imprese di trasporto aereo
 Art. 25
 
@@ -1156,7 +1155,7 @@ Modalità di cooperazione
 
 dono segnatamente:
 
-110
+111
 
 16
 
@@ -1223,24 +1222,24 @@ Rappresentanze all’estero
 
 1 Fatti salvi il capoverso 2 e l’articolo 30, la rappresentanza all’estero può rilasciare
 
-il visto per un soggiorno esente da permesso non superiore ai 90 giorni.111
+il visto per un soggiorno esente da permesso non superiore ai 90 giorni.112
 2 Per coordinare la prassi relativa alla procedura del visto, segnatamente per tutelare
 
 la sicurezza e l’ordine pubblici nonché la sicurezza interna ed esterna della Svizzera,
 la SEM può stabilire in pertinenti istruzioni quali domande di visto le rappresentanze
-all’estero devono sottoporre per decisione alle competenti autorità.112
+all’estero devono sottoporre per decisione alle competenti autorità.113
 
-111
+112
 
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
-112 Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
+113 Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 (RU 2010 1205).
 
 17
 
 142.204
-Art. 29113
+Art. 29114
 
 Migrazione
 
@@ -1252,7 +1251,7 @@ possono rilasciare un visto a uno straniero alla frontiera esterna Schengen se:
 a.
 
 adempie le condizioni d’entrata di cui all’articolo 5 paragrafo 1 lettere a, c–e
-del codice frontiere Schengen114;
+del codice frontiere Schengen115;
 
 b.
 
@@ -1272,7 +1271,7 @@ il suo ritorno nel Paese di origine o di domicilio è considerato sicuro.
 alla frontiera esterna Schengen un visto ai fini del transito ai marittimi in transito che
 abbisognano di un visto, se adempiono le condizioni di cui al capoverso 1. Prima di
 rilasciare il visto, le autorità accertano l’avvenuto scambio delle necessarie informazioni concernenti i marittimi in questione mediante il modulo per i marittimi in
-transito di cui all’allegato IX parte 2 del codice CE dei visti115.
+transito di cui all’allegato IX parte 2 del codice CE dei visti116.
 4 Le autorità competenti per il controllo delle condizioni d’entrata possono richiede-
 
 re documenti giustificativi comprovanti l’esistenza degli imprevedibili e imperativi
@@ -1300,19 +1299,19 @@ c.
 
 persone che godono di privilegi e immunità in virtù del diritto internazionale
 o conformemente all’articolo 2 capoverso 2 della legge del 22 giugno
-2007116 sullo Stato ospite.
+2007117 sullo Stato ospite.
 
-Art. 31117
+Art. 31118
 
 Sorveglianza
 
 1 Il DFAE e il DFGP sorvegliano l’esecuzione delle disposizioni sul visto.
 2 Il DFGP sorveglia l’esecuzione delle altre disposizioni in materia d’entrata.
-113
 114
 115
 116
 117
+118
 
 18
 
@@ -1352,14 +1351,14 @@ d.
 
 alle autorità cantonali degli stranieri;
 
-e.118 al Servizio delle attività informative della Confederazione.
-2 Se uno Stato Schengen richiede una consultazione (art. 22 codice CE dei visti119),
+e.119 al Servizio delle attività informative della Confederazione.
+2 Se uno Stato Schengen richiede una consultazione (art. 22 codice CE dei visti120),
 la competente rappresentanza all’estero trasmette la domanda di visto alla SEM.
 Questa provvede alla trasmissione all’autorità estera competente. La procedura è
-retta dall’articolo 22 del codice CE dei visti.120
+retta dall’articolo 22 del codice CE dei visti.121
 3 Nei casi previsti dagli articoli 31 e 34 del codice CE dei visti, la SEM informa gli
 
-altri Stati Schengen.121
+altri Stati Schengen.122
 Art. 33
 
 Rappresentanza nella procedura di rilascio del visto
@@ -1368,21 +1367,21 @@ Rappresentanza nella procedura di rilascio del visto
 
 rappresentanza nella procedura di rilascio del visto fra le rappresentanze
 all’estero degli Stati Schengen è retta dagli articoli 5 paragrafo 4 e 8 del codice CE
-dei visti122. Sono fatti salvi accordi bilaterali specifici.123
+dei visti123. Sono fatti salvi accordi bilaterali specifici.124
 
 2 D’intesa con il DFGP, il DFAE può concludere con gli Stati Schengen accordi di
 
 rappresentanza per la procedura di rilascio del visto. Al riguardo tiene conto degli
 impegni internazionali, nonché del complesso delle relazioni della Svizzera con gli
-Stati in questione.124
+Stati in questione.125
 
-118
 119
 120
 121
 122
 123
 124
+125
 
 Introdotta dal n. II 6 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative
 della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
@@ -1400,13 +1399,13 @@ Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° dic. 200
 19
 
 142.204
-Art. 34125
+Art. 34126
 
 Migrazione
 
 Collaborazione consolare in loco
 
-La collaborazione fra le rappresentanze all’estero degli Stati Schengen nella procedura di rilascio del visto è retta dall’articolo 48 del codice CE dei visti126.
+La collaborazione fra le rappresentanze all’estero degli Stati Schengen nella procedura di rilascio del visto è retta dall’articolo 48 del codice CE dei visti127.
 Art. 35
 
 Collaborazione fra le autorità svizzere
@@ -1436,7 +1435,7 @@ Svizzera;
 b.
 
 i dati personali dei partecipanti sono controllati mediante il sistema informatizzato di ricerca (RIPOL) di cui all’articolo 1 dell’ordinanza RIPOL del
-15 ottobre 2008127 e il Sistema d’informazione di Schengen (SIS) conformemente all’ordinanza N-SIS del 7 maggio 2008128.
+15 ottobre 2008128 e il Sistema d’informazione di Schengen (SIS) conformemente all’ordinanza N-SIS del 7 maggio 2008129.
 
 3 Se la persona interessata è iscritta nel RIPOL o nel SIS, l’entrata o la partenza nel
 
@@ -1451,15 +1450,15 @@ Partecipazione al controllo di frontiera automatizzato
 
 partecipare al controllo di frontiera automatizzato esclusivamente le
 persone che:
-a.129 possiedono la cittadinanza svizzera o che possono appellarsi all’Accordo del
-21 giugno 1999130 sulla libera circolazione delle persone;
+a.130 possiedono la cittadinanza svizzera o che possono appellarsi all’Accordo del
+21 giugno 1999131 sulla libera circolazione delle persone;
 
-125
 126
 127
 128
 129
 130
+131
 
 20
 
@@ -1628,14 +1627,14 @@ Diritti degli interessati
 ressati, segnatamente quelli d’accesso, di rettifica e di cancellazione, sono retti dalla
 legge cantonale sulla protezione dei dati applicabile all’aeroporto.
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
-protezione adeguato, è applicabile la legge federale del 19 giugno 1992131 sulla
+protezione adeguato, è applicabile la legge federale del 19 giugno 1992132 sulla
 protezione dei dati (LPD).
 3 Una persona interessata che intenda far valere i propri diritti deve comprovare la
 
 propria identità e presentare istanza scritta alle autorità competenti per il controllo
 alla frontiera.
 
-131
+132
 
 22
 
@@ -1655,8 +1654,8 @@ Sicurezza dei dati
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
 
 protezione adeguato, la sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno
-1993132 relativa alla legge federale sulla protezione dei dati, dalla sezione sulla
-sicurezza informatica dell’ordinanza del 26 settembre 2003133 sull’informatica
+1993133 relativa alla legge federale sulla protezione dei dati, dalla sezione sulla
+sicurezza informatica dell’ordinanza del 26 settembre 2003134 sull’informatica
 nell’Amministrazione federale, nonché dalle raccomandazioni dell’Unità di strategia
 informatica della Confederazione.
 3 Le autorità competenti adottano, nei loro rispettivi ambiti, le misure organizzative
@@ -1670,7 +1669,7 @@ Statistica e analisi dei dati
 
 dati contenuti nel sistema d’informazione è retto dalla legge cantonale sulla protezione dei dati applicabile all’aeroporto.
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
-protezione adeguato, è applicabile la LPD134.
+protezione adeguato, è applicabile la LPD135.
 3 I dati devono essere trattati in modo da impedire l’identificazione dell’interessato.
 
 Sezione 10: Sorveglianza dell’arrivo all’aeroporto
@@ -1707,13 +1706,13 @@ e.
 
 cittadinanza;
 
-132
 133
+134
 
 RS 235.11
 [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
 art. 29 cpv. 1]. Vedi ora l’O del 9. dic. 2011 sull’informatica nell’Amministrazione federale (RS 172.010.58).
-134 RS 235.1
+135 RS 235.1
 
 23
 
@@ -1827,7 +1826,7 @@ Diritti degli interessati, sicurezza dei dati, statistiche e analisi
 
 Gli articoli 41 capoverso 3 e 42–44 si applicano per analogia ai diritti degli interessati, alla sicurezza dei dati, alle statistiche e all’analisi dei dati.
 
-Sezione 10a:135 Consulenti in materia di documenti
+Sezione 10a:136 Consulenti in materia di documenti
 Art. 53a
 
 Accordi sull’impiego di consulenti in materia di documenti
@@ -1843,21 +1842,21 @@ attività che i consulenti in materia di documenti sono autorizzati a svolgere s
 territorio dell’altro Stato, le modalità di notificazione e il loro statuto.
 Art. 53b
 
-Collaborazione136
+Collaborazione137
 
 La SEM, le autorità di controllo alla frontiera che distaccano i consulenti e la Direzione consolare del DFAE (DC) disciplinano la loro mutua collaborazione e in
-particolare:137
+particolare:138
 a.
 
 le modalità per il distacco dei consulenti svizzeri in materia di documenti;
 
-135
 136
+137
 
 Introdotta dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5763).
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
-137 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
+138 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
 
 25
@@ -1875,7 +1874,7 @@ c.
 
 le modalità dell’impiego in Svizzera di consulenti stranieri in materia di documenti.
 
-Art. 53c138
+Art. 53c139
 
 Impiego all’estero di consulenti svizzeri in materia di documenti
 
@@ -1900,7 +1899,7 @@ la disciplina della mutua formazione nel luogo d’impiego.
 3 L’attuazione operativa degli impieghi di consulenti in materia di documenti com-
 
 pete alle autorità di controllo alla frontiera che distaccano i consulenti.
-Art. 53d139
+Art. 53d140
 
 Impiego in Svizzera di consulenti stranieri in materia di documenti
 
@@ -1928,11 +1927,11 @@ la disciplina della mutua formazione nel luogo d’impiego.
 
 documenti compete alle autorità di controllo alla frontiera del luogo d’impiego.
 
-138
+139
 
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
-139 Introdotto dal n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 4891).
+140 Introdotto dal n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 4891).
 
 26
 
@@ -1945,25 +1944,25 @@ Art. 54
 1 Le decisioni secondo gli articoli 12 capoverso 3, 15 capoversi 1 e 2 e 29 capo-
 
 verso 5 sono emanate a nome della SEM (art. 27) o del DFAE (art. 30) mediante il
-modulo standard di cui all’allegato VI del codice CE dei visti140.141
+modulo standard di cui all’allegato VI del codice CE dei visti141.142
 2 Se a uno straniero viene negata l’entrata in Svizzera all’aeroporto in seguito a un
 
 controllo delle condizioni d’entrata, la SEM emana una decisione impugnabile
 secondo l’articolo 65 capoverso 2 LStr.
-3 Le decisioni pronunciate dalle autorità cantonali degli stranieri in virtù dell’articolo 13b possono essere impugnate mediante i rimedi giuridici cantonali.142
+3 Le decisioni pronunciate dalle autorità cantonali degli stranieri in virtù dell’articolo 13b possono essere impugnate mediante i rimedi giuridici cantonali.143
 
 Sezione 12: Disposizioni finali
 Art. 55
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 24 ottobre 2007143 concernente l’entrata e la procedura di rilascio
+L’ordinanza del 24 ottobre 2007144 concernente l’entrata e la procedura di rilascio
 del visto è abrogata.
 Art. 56
 
 Modifica del diritto vigente
 
-…144
+…145
 Art. 57
 
 Disposizione transitoria
@@ -1976,16 +1975,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 12 dicembre 2008.
 
-140
 141
+142
 
 Cfr. nota a piè di pagina relativa all’art. 3 cpv. 2.
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
-142 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
+143 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
-143 [RU 2007 5537 6657 all. n. 3]
-144 La mod. può essere consultata alla RU 2008 5441.
+144 [RU 2007 5537 6657 all. n. 3]
+145 La mod. può essere consultata alla RU 2008 5441.
 
 27
 
@@ -1993,36 +1992,36 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 
 Migrazione
 
-Allegato 1145
+Allegato 1146
 (art. 1 cpv. 3)
 
 Accordi d’associazione a Schengen
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-145
 146
 147
 148
 149
 150
 151
+152
 
 28
 
 a.
 
-Accordo del 26 ottobre 2004146 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 2004147 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 b.
 
-Accordo del 26 ottobre 2004147 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+Accordo del 26 ottobre 2004148 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
 esecutivi;
 
 c.
 
-Convenzione del 22 settembre 2011148 tra l’Unione europea e la Repubblica
+Convenzione del 22 settembre 2011149 tra l’Unione europea e la Repubblica
 d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che
 assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per
 quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di
@@ -2030,18 +2029,18 @@ Schengen;
 
 d.
 
-Accordo del 17 dicembre 2004149 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004150 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-Accordo del 28 aprile 2005150 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 2005151 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
 
 f.
 
-Protocollo del 28 febbraio 2008151 tra la Confederazione Svizzera, l’Unione
+Protocollo del 28 febbraio 2008152 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea, riguardante l’associazione della
@@ -2058,15 +2057,14 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311
 
-142.204
-
 Entrata e rilascio del visto. O
 
-Allegato 2152
+142.204
+Allegato 2153
 (art. 4 lett. a)
 
-Stati i cui cittadini sono soggetti all’obbligo del visto sin
-dal primo giorno di esercizio dell’attività
+Stati i cui cittadini sono soggetti all’obbligo del visto sin dal
+primo giorno di esercizio dell’attività
 Albania
 Bosnia ed Erzegovina
 Macedonia
@@ -2075,7 +2073,7 @@ Montenegro
 Serbia
 Taiwan (Taipei cinese)
 
-152
+153
 
 Introdotto dal n. II dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1867).
 
@@ -2085,15 +2083,15 @@ Introdotto dal n. II dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 
 
 Migrazione
 
-Allegato 3153
+Allegato 3154
 (art. 4 lett. b)
 
-Stati e entità o autorità territoriali i cui cittadini
-sono soggetti all’obbligo del visto dall’ottavo giorno di attività
-oppure dal primo giorno d’attività se svolgono un’attività
-nell’edilizia, ivi compresi il genio civile o i rami edilizi accessori,
-nella ristorazione, nei lavori di pulizia in aziende o a domicilio,
-nei servizi di sorveglianza e di sicurezza o nel settore a luci rosse
+Stati e entità o autorità territoriali i cui cittadini sono soggetti
+all’obbligo del visto dall’ottavo giorno di attività oppure dal
+primo giorno d’attività se svolgono un’attività nell’edilizia, ivi
+compresi il genio civile o i rami edilizi accessori, nella
+ristorazione, nei lavori di pulizia in aziende o a domicilio, nei
+servizi di sorveglianza e di sicurezza o nel settore a luci rosse
 Antigua e Barbuda
 
 Repubblica di Corea
@@ -2155,7 +2153,7 @@ Nicaragua
 Panama
 Paraguay
 
-153
+154
 
 30
 
