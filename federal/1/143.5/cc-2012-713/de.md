@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20121201-de-pdf-a.pdf"
+version: "2015-11-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20151120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20151120-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für ausländische Personen
 143.5
 
 (RDV)
-vom 14. November 2012 (Stand am 1. Dezember 2012)
+vom 14. November 2012 (Stand am 20. November 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 59 Absatz 6 und 111 Absatz 6 des Bundesgesetzes
@@ -28,11 +28,12 @@ in Ausführung von Artikel 28 des Abkommens vom 28. Juli 19513
 von Artikel 28 des Übereinkommens vom 28. September 19544
 über die Rechtsstellung der Staatenlosen,
 verordnet:
+
 Art. 1
 
 Reisedokumente und Bewilligung zur Wiedereinreise
 
-1 Das Bundesamt für Migration (BFM) stellt folgende Reisedokumente aus:
+1 Das Staatssekretariat für Migration (SEM)5 stellt folgende Reisedokumente aus:
 
 a.
 
@@ -52,7 +53,7 @@ d.
 
 Reiseersatzdokumente für den Vollzug der Weg- oder Ausweisung von ausländischen Personen.
 
-2 Das BFM kann eine Bewilligung zur Wiedereinreise in Form eines Rückreise-
+2 Das SEM kann eine Bewilligung zur Wiedereinreise in Form eines Rückreise-
 
 visums ausstellen.
 Art. 2
@@ -62,15 +63,6 @@ Mit einem Datenchip ausgestattete Reisedokumente
 1 Reisedokumente nach Artikel 1 Absatz 1 Buchstaben a und b sind mit einem
 
 Datenchip ausgestattet.
-2 Der Datenchip enthält:
-
-a.
-
-eine Fotografie;
-
-b.
-
-zwei Fingerabdrücke;
 
 AS 2012 6049
 1
@@ -81,12 +73,26 @@ SR 142.31
 SR 0.142.30
 4
 SR 0.142.40
+5
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
 1
 
 143.5
 
 Ausweisschriften
+
+2 Der Datenchip enthält:
+
+a.
+
+eine Fotografie;
+
+b.
+
+zwei Fingerabdrücke;
 
 c.
 
@@ -99,7 +105,7 @@ d.
 die Nummer und Art des Reisedokuments.
 
 3 Der Inhalt des Datenchips wird durch eine elektronische Signatur zertifiziert.
-4 Die Verordnung (EG) Nr. 2252/20045 findet Anwendung.
+4 Die Verordnung (EG) Nr. 2252/20046 findet Anwendung.
 
 Art. 3
 
@@ -117,7 +123,7 @@ eine ausländische Person, welche von einem andern Staat nach dem
 Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge als
 Flüchtling anerkannt wurde, sofern der Übergang der Verantwortung für
 Flüchtlinge nach Artikel 2 der Europäischen Vereinbarung vom 16. Oktober
-19806 über den Übergang der Verantwortung für Flüchtlinge stattgefunden
+19807 über den Übergang der Verantwortung für Flüchtlinge stattgefunden
 hat.
 
 Art. 4
@@ -129,23 +135,19 @@ Pass für eine ausländische Person
 AuG hat Anspruch auf einen Pass für eine ausländische Person.
 2 Einer schriftenlosen ausländischen Person mit Aufenthaltsbewilligung oder mit
 
-einer nach Artikel 17 Absatz 1 der Gaststaatverordnung vom 7. Dezember 20077
+einer nach Artikel 17 Absatz 1 der Gaststaatverordnung vom 7. Dezember 20078
 erteilten Legitimationskarte kann ein Pass für eine ausländische Person abgegeben
 werden.
 3 Die Staatenlosigkeit wird im Pass vermerkt.
 4 Einer schriftenlosen asylsuchenden, schutzbedürftigen oder vorläufig aufgenom-
 
 menen Person kann ein Pass für eine ausländische Person abgegeben werden, wenn
-das BFM eine Rückreise in die Schweiz nach Artikel 9 bewilligt.
-5 Die Dauer der Reise und der aufenthaltsrechtliche Status der Person werden in
-
-einem nach Absatz 4 abgegebenen Pass vermerkt. Auch der Reisegrund und das
-Reiseziel können im Pass vermerkt werden.
-
-5
+das SEM eine Rückreise in die Schweiz nach Artikel 9 bewilligt.
 
 6
+
 7
+8
 
 2
 
@@ -154,11 +156,15 @@ und Reisedokumenten, ABl. L 385 vom 29.12.2004, S. 1; zuletzt geändert durch di
 SR 0.142.305
 SR 192.121
 
-Ausstellung von Reisedokumenten für ausländische Personen
-
-Art. 5
+Ausstellung von Reisedokumenten für ausländische Personen. V
 
 143.5
+
+5 Die Dauer der Reise und der aufenthaltsrechtliche Status der Person werden in
+
+einem nach Absatz 4 abgegebenen Pass vermerkt. Auch der Reisegrund und das
+Reiseziel können im Pass vermerkt werden.
+Art. 5
 
 Identitätsausweis für asylsuchende Personen
 
@@ -186,9 +192,9 @@ Rückreisevisum
 
 von der Schweiz anerkanntes Reisedokument ihres Heimat- oder Herkunftsstaates
 besitzen, muss für Auslandreisen ein Rückreisevisum ausgestellt werden. Artikel 15
-der Verordnung vom 22. Oktober 20088 über die Einreise- und Visumerteilung
+der Verordnung vom 22. Oktober 20089 über die Einreise- und Visumerteilung
 findet keine Anwendung.
-2 Das BFM stellt ein Rückreisevisum unter den Voraussetzungen nach Artikel 9
+2 Das SEM stellt ein Rückreisevisum unter den Voraussetzungen nach Artikel 9
 
 Absätze 1 und 4 aus.
 3 Eine asylsuchende oder eine abgewiesene asylsuchende Person erhält ein Rück-
@@ -204,18 +210,9 @@ Reiseerleichterungen für Schülerinnen und Schüler
 
 Schülerinnen und Schüler, die an einer Klassenfahrt im Schengenraum teilnehmen,
 benötigen weder ein Reisedokument noch ein Rückreisevisum, wenn sie sich in die
-Liste gemäss Anhang zum Beschluss 94/795/JI,9 die als Reisedokument gilt, eintragen.
-Art. 9
-
-Reisegründe
-
-1 Asylsuchende
-
-und vorläufig aufgenommene Personen können vom BFM ein
-Reisedokument oder ein Rückreisevisum erhalten:
-
-8
+Liste gemäss Anhang zum Beschluss 94/795/JI,10 die als Reisedokument gilt, eintragen.
 9
+10
 
 SR 142.204
 Beschluss 94/795/JI des Rates vom 30. Nov. 1994 über die vom Rat aufgrund von Artikel
@@ -226,9 +223,15 @@ einem Mitgliedstaat, ABI. L 327 vom 19.12.1994, S. 1.
 3
 
 143.5
+Art. 9
 
 Ausweisschriften
 
+Reisegründe
+
+1 Asylsuchende und vorläufig aufgenommene Personen können vom SEM ein Rei-
+
+sedokument oder ein Rückreisevisum erhalten:
 a.
 
 bei schwerer Krankheit oder beim Tod von Familienangehörigen;
@@ -248,7 +251,7 @@ d.
 
 zum Zweck der aktiven Teilnahme an Sport- oder Kulturanlässen im Ausland.
 
-2 Das BFM entscheidet über die Dauer einer Reise nach Absatz 1.
+2 Das SEM entscheidet über die Dauer einer Reise nach Absatz 1.
 3 Als Familienangehörige im Sinne von Absatz 1 Buchstabe a gelten Eltern, Gross-
 
 eltern, Geschwister, Ehegatten, Kinder und Grosskinder der gesuchstellenden Person
@@ -264,12 +267,12 @@ b.
 
 aus anderen Gründen, drei Jahre nach Anordnung der vorläufigen Aufnahme.
 
-5 Das BFM berücksichtigt bei der Prüfung des Gesuchs nach Absatz 4 den Grad der
+5 Das SEM berücksichtigt bei der Prüfung des Gesuchs nach Absatz 4 den Grad der
 
 Integration der betroffenen Person. Für Reisen nach Absatz 4 Buchstabe b kann das
-BFM die Ausstellung eines Reisedokumentes oder eines Rückreisevisums ablehnen,
+SEM die Ausstellung eines Reisedokumentes oder eines Rückreisevisums ablehnen,
 wenn eine ausländische Person auf Sozialhilfe angewiesen ist. Die Kantone werden
-angehört und führen für das BFM die notwendigen Abklärungen durch.
+angehört und führen für das SEM die notwendigen Abklärungen durch.
 6 Eine Reise nach Absatz 4 Buchstabe a in den Heimat- oder Herkunftsstaat kann
 
 nur in begründeten Fällen ausnahmsweise erlaubt werden. Ansonsten ist eine Reise
@@ -283,6 +286,9 @@ Schriftenlosigkeit
 1 Als schriftenlos im Sinne dieser Verordnung gilt eine ausländische Person, die
 
 keine gültigen Reisedokumente ihres Heimat- oder Herkunftsstaates besitzt, und:
+
+4
+
 a.
 
 von der nicht verlangt werden kann, dass sie sich bei den zuständigen
@@ -292,21 +298,18 @@ b.
 
 für welche die Beschaffung von Reisedokumenten unmöglich ist.
 
-2 Verzögerungen, die bei der Ausstellung eines Reisedokuments bei den zuständigen
-
-Behörden des Heimat- oder Herkunftsstaates entstehen, begründen die Schriftenlosigkeit nicht.
-
-4
-
-Ausstellung von Reisedokumenten für ausländische Personen
+Ausstellung von Reisedokumenten für ausländische Personen. V
 
 143.5
 
+2 Verzögerungen, die bei der Ausstellung eines Reisedokuments bei den zuständigen
+
+Behörden des Heimat- oder Herkunftsstaates entstehen, begründen die Schriftenlosigkeit nicht.
 3 Die Kontaktnahme mit den zuständigen Behörden des Heimat- oder Herkunfts-
 
 staates kann namentlich von schutzbedürftigen und asylsuchenden Personen nicht
 verlangt werden.
-4 Die Schriftenlosigkeit wird im Rahmen der Gesuchsprüfung durch das BFM fest-
+4 Die Schriftenlosigkeit wird im Rahmen der Gesuchsprüfung durch das SEM fest-
 
 gestellt.
 Art. 11
@@ -315,8 +318,8 @@ Hinterlegung ausländischer Reisedokumente
 
 1 Die ausländische Person, die ein Reisedokument verlangt, muss allfällig vorhan-
 
-dene, von ausländischen Behörden ausgestellte Reisedokumente und Passersatzpapiere beim BFM hinterlegen.
-2 Das BFM kann der ausländischen Person die hinterlegten Reisedokumente gegen
+dene, von ausländischen Behörden ausgestellte Reisedokumente und Passersatzpapiere beim SEM hinterlegen.
+2 Das SEM kann der ausländischen Person die hinterlegten Reisedokumente gegen
 
 Rückgabe des schweizerischen Reisedokuments infolge Änderung des Ausländerstatus oder zwecks Verlängerung des ausländischen Reisedokuments aushändigen.
 Art. 12
@@ -365,21 +368,20 @@ e.
 
 Reiseersatzdokument: für eine einmalige Aus-, Rück- oder Einreise.
 
-2 Das Rückreisevisum wird für die Gültigkeitsdauer von höchstens zehn Monaten
-
-ausgestellt.
-
 5
 
 143.5
 
 Ausweisschriften
 
-3 Das BFM kann bei Vorliegen besonderer Umstände eine kürzere Gültigkeitsdauer
+2 Das Rückreisevisum wird für die Gültigkeitsdauer von höchstens zehn Monaten
+
+ausgestellt.
+3 Das SEM kann bei Vorliegen besonderer Umstände eine kürzere Gültigkeitsdauer
 
 festsetzen, insbesondere wenn die ausländische Person eine Jahresaufenthaltsbewilligung besitzt oder in einem andern Staat Wohnsitz nehmen will.
 4 Die Gültigkeitsdauer eines Reisedokuments kann nicht verlängert werden.
-5 Ist die Produktion über längere Zeit nicht möglich, kann das BFM den anspruchs-
+5 Ist die Produktion über längere Zeit nicht möglich, kann das SEM den anspruchs-
 
 berechtigten Personen anstelle von Reisedokumenten nach Artikel 3 und 4 einen
 Identitätsausweis nach Artikel 5 ausstellen.
@@ -391,7 +393,7 @@ Verfahren für die Ausstellung eines Reisedokuments
 
 zuständigen kantonalen Ausländerbehörde persönlich vorsprechen. Wird ein Gesuch
 um Ersatz für ein abgelaufenes Reisedokument gestellt, so muss die antragstellende
-Person dieses der kantonalen Ausländerbehörde zuhanden des BFM abgeben.
+Person dieses der kantonalen Ausländerbehörde zuhanden des SEM abgeben.
 2 Das Gesuch ist wenn möglich sechs Wochen vor Ablauf der Gültigkeitsdauer des
 
 alten Dokuments beziehungsweise vor Antritt der beabsichtigten Reise einzureichen.
@@ -402,25 +404,23 @@ Bewilligungen zur Wiedereinreise an Ausländerinnen und Ausländer (ISR). Sie
 übernimmt zu diesem Zweck aus der Datenbank ZEMIS die persönlichen Daten der
 gesuchstellenden Person nach Artikel 111 Absatz 2 Buchstabe a AuG mit Ausnahme
 der Fotografie und der Fingerabdrücke. Sie leitet das Gesuch, die erhobenen Daten
-und allfällige Gesuchsunterlagen an das BFM weiter.
+und allfällige Gesuchsunterlagen an das SEM weiter.
 4 Die gesuchstellende Person oder die gesetzliche Vertretung einer minderjährigen
 
 oder entmündigten ausländischen Person hat mit ihrer Unterschrift die Richtigkeit
 der Angaben zu bestätigen.
-5 Das BFM stellt die Reisedokumente aus. Es kann in Einzelfällen schweizerische
+5 Das SEM stellt die Reisedokumente aus. Es kann in Einzelfällen schweizerische
 
 Vertretungen im Ausland ermächtigen, ein Reiseersatzdokument für die Rück- oder
 Einreise in die Schweiz auszustellen.
-6 Nach Entrichtung der Gebühren für die Erfassung der Fotografie und der Finge-
+6 Nach Entrichtung der Gebühren für die Erfassung der Fotografie und der Finger-
 
-rabdrücke sowie für die Material- und Produktionskosten fordert das BFM die
-gesuchstellende Person auf, für Reisedokumente nach Artikel 2 bei der für ihren
-Wohnort zuständigen Behörde ihre Fotografie und ihre Fingerabdrücke erfassen zu
+abdrücke sowie für die Material- und Produktionskosten fordert das SEM die gesuchstellende Person auf, für Reisedokumente nach Artikel 2 bei der für ihren Wohnort zuständigen Behörde ihre Fotografie und ihre Fingerabdrücke erfassen zu
 lassen. Die zuständige Behörde des Wohnortes leitet die erfassten Reisedokumentendaten nach Anhang 1 an die Ausfertigungsstelle weiter.
 7 Die Ausfertigungsstelle stellt das Reisedokument direkt an die von der gesuchstel-
 
 lenden Person angegebene Zustelladresse zu. Nicht zustellbare oder nicht abgeholte
-Reisedokumente werden dem BFM übergeben. Dieses bewahrt sie zwölf Monate ab
+Reisedokumente werden dem SEM übergeben. Dieses bewahrt sie zwölf Monate ab
 Ausstellungsdatum auf und vernichtet sie anschliessend.
 8 Der Kanton wird für den Aufwand, der ihm bei der biometrischen Erfassung ent-
 
@@ -428,7 +428,7 @@ standen ist, entschädigt.
 
 6
 
-Ausstellung von Reisedokumenten für ausländische Personen
+Ausstellung von Reisedokumenten für ausländische Personen. V
 
 Art. 15
 
@@ -443,23 +443,64 @@ zuständigen kantonalen Ausländerbehörde persönlich vorsprechen.
 
 reichen.
 3 Artikel 14 Absätze 3 und 4 ist sinngemäss anwendbar.
-4 Das BFM entscheidet über die Erteilung eines Rückreisevisums und stellt das mit
+4 Das SEM entscheidet über die Erteilung eines Rückreisevisums und informiert die
 
-dem Rückreisevisum versehene Reisedokument der gesuchstellenden Person zu.
+gesuchstellende Person darüber.11
+5 Nach Entrichtung der Gebühr muss die gesuchstellende Person bei der für ihren
+
+Wohnort zuständigen Behörde vorsprechen, um ihre Fotografie und Fingerabdrücke
+gemäss Artikel 6 der Visa-Informationssystem-Verordnung vom 18. Dezember
+201312 erfassen zu lassen.13
+6 Das SEM wird über die Erfassung der Daten unterrichtet und stellt das Rückreise-
+
+visum aus. Es stellt das mit dem Rückreisevisum versehene Reisedokument der
+gesuchstellenden Person zu.14
+7 Der Kanton wird für den Aufwand, der ihm bei der biometrischen Erfassung ent-
+
+standen ist, entschädigt.15
 Art. 16
 
 Erfassung von Fotografie und Fingerabdrücken
+für die Reisedokumente16
 
 1 Die zuständige kantonale Behörde erstellt von der gesuchstellenden Person eine
 
 digitale Fotografie. Artikel 9 Absatz 2 der Ausweisverordnung vom 20. September
-200210 ist bezüglich der Anforderungen an die Fotografie sinngemäss anwendbar.
+200217 ist bezüglich der Anforderungen an die Fotografie sinngemäss anwendbar.
 Verfügt die gesuchstellende Person selbst über eine digitale Fotografie, so prüft die
 zuständige kantonale Behörde deren Qualität und entscheidet, ob diese den Anforderungen genügt.
 2 Sie erfasst zwei Fingerabdrücke der gesuchstellenden Person in Form des flachen
 Abdrucks des linken und des rechten Zeigefingers. Bei Fehlen eines Zeigefingers,
 ungenügender Qualität des Fingerabdrucks oder Verletzungen der Fingerkuppe wird
 ersatzweise der flache Abdruck des Mittelfingers, des Ringfingers oder des Daumens erfasst.
+
+11
+12
+13
+14
+15
+16
+17
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
+(AS 2015 4237).
+SR 142.512
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
+(AS 2015 4237).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
+(AS 2015 4237).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
+(AS 2015 4237).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
+(AS 2015 4237).
+SR 143.11
+
+7
+
+143.5
+
+Ausweisschriften
+
 3 Fingerabdrücke
 
 sind nicht zu erfassen, wenn die gesuchstellende Person das
@@ -474,7 +515,7 @@ Art. 17
 
 Rückgabe und Annullierung von Reisedokumenten
 
-1 Zurückgegebene Reisedokumente werden vom BFM unbrauchbar gemacht.
+1 Zurückgegebene Reisedokumente werden vom SEM unbrauchbar gemacht.
 2 Sie können der Inhaberin oder dem Inhaber oder, falls diese oder dieser verstorben
 
 ist, den Angehörigen auf Wunsch überlassen werden.
@@ -483,24 +524,16 @@ Art. 18
 Behandlung
 
 Die Reisedokumente sind sorgfältig zu behandeln.
-
-10
-
-SR 143.11
-
-7
-
-143.5
-
-Ausweisschriften
-
 Art. 19
 
 Verweigerung
 
-1 Das BFM verweigert die Ausstellung eines Reisedokuments oder eines Rückreise-
+1 Das SEM verweigert die Ausstellung eines Reisedokuments oder eines Rückreise-
 
 visums, wenn:
+
+8
+
 a.
 
 die gesetzliche Vertretung einer minderjährigen oder einer entmündigten
@@ -534,10 +567,14 @@ f.
 die dem bisherigen Aufenthaltsstatus der ausländischen Person zugrunde
 liegende vorläufige Aufnahme, Aufenthalts- oder Niederlassungsbewilligung nicht mehr gültig ist.
 
+Ausstellung von Reisedokumenten für ausländische Personen. V
+
+143.5
+
 2 Geht aus einem Gutachten oder aus einem Gerichtsurteil hervor, dass die auslän-
 
 dische Person ihr altes Reisedokument gefälscht, verfälscht oder Unberechtigten
-zum Gebrauch überlassen hat, so verweigert das BFM die Ausstellung eines neuen
+zum Gebrauch überlassen hat, so verweigert das SEM die Ausstellung eines neuen
 Reisedokuments oder eines neuen Rückreisevisums während höchstens zwei Jahren.
 Art. 20
 
@@ -550,7 +587,7 @@ durch Diebstahl oder vollständige Zerstörung.
 
 dokuments sofort nach Feststellung der örtlichen Polizeistelle anzuzeigen. Ist der
 Verlust im Ausland erfolgt, so ist er zusätzlich noch der zuständigen schweizerischen diplomatischen oder konsularischen Vertretung zu melden. Diese leitet die
-Verlustmeldung an das BFM weiter.
+Verlustmeldung an das SEM weiter.
 3 Die ausländische Person hat das Reisedokument, dessen Verlust sie gemeldet hat,
 
 unaufgefordert zurückzugeben, sobald sie wieder in dessen Besitz gelangt ist.
@@ -558,13 +595,7 @@ unaufgefordert zurückzugeben, sobald sie wieder in dessen Besitz gelangt ist.
 
 Reisedokument wird mit der Verlustmeldung ungültig. Wiedergefundene
 Reisedokumente werden der Inhaberin oder dem Inhaber nicht zurückgegeben,
-sondern dem BFM übergeben, das sie unbrauchbar macht.
-
-8
-
-Ausstellung von Reisedokumenten für ausländische Personen
-
-143.5
+sondern dem SEM übergeben, das sie unbrauchbar macht.
 
 5 Der Verlust des Reisedokuments wird in das RIPOL eingegeben:
 
@@ -575,7 +606,7 @@ wenn der Verlust im Inland erfolgt ist: durch die zuständige örtliche Polizeis
 b.
 
 wenn der Verlust im Ausland erfolgt ist: durch das Bundesamt für Polizei
-aufgrund der Verlustmeldung des BFM.
+aufgrund der Verlustmeldung des SEM.
 
 Art. 21
 
@@ -593,7 +624,7 @@ Art. 22
 
 Entzug
 
-1 Das BFM entzieht ein schweizerisches Reisedokument, wenn:
+1 Das SEM entzieht ein schweizerisches Reisedokument, wenn:
 
 a.
 
@@ -605,6 +636,12 @@ die gesetzliche Vertretung einer minderjährigen oder einer entmündigten
 ausländischen Person ihre Einwilligung widerruft; sind beide Eltern Inhaber
 der elterlichen Sorge, so ist entsprechend der Regelung in Artikel 19
 Absatz 1 Buchstabe a vorzugehen;
+
+9
+
+143.5
+
+Ausweisschriften
 
 c.
 
@@ -626,9 +663,9 @@ f.
 
 seine Gültigkeit abgelaufen ist.
 
-2 Entzogene Reisedokumente sind dem BFM innert 30 Tagen zurückzugeben. Nach
+2 Entzogene Reisedokumente sind dem SEM innert 30 Tagen zurückzugeben. Nach
 
-Ablauf dieser Frist gelten die entzogenen, aber nicht zurückgegebenen Reisedokumente als verloren. Das BFM meldet sie dem Bundesamt für Polizei zur Ausschreibung in das RIPOL.
+Ablauf dieser Frist gelten die entzogenen, aber nicht zurückgegebenen Reisedokumente als verloren. Das SEM meldet sie dem Bundesamt für Polizei zur Ausschreibung in das RIPOL.
 Art. 23
 
 Gebühren
@@ -636,35 +673,36 @@ Gebühren
 1 Die Ausstellung eines Reisedokuments oder eines Rückreisevisums ist gebühren-
 
 pflichtig. Ausgenommen von der Gebührenpflicht ist die Ausstellung eines Reisedokuments für die Vorbereitung der Ausreise aus der Schweiz oder für die definitive
-9
-
-143.5
-
-Ausweisschriften
-
 Ausreise in einen Drittstaat, wenn diese aufgrund der Gebührenerhebung verzögert
 werden könnte.
 2 Geht ein Reisedokument verloren oder ist es unbrauchbar geworden oder wurde es
 
-fahrlässig beschädigt, kann das BFM eine Gebühr nach Anhang 2 erheben.
+fahrlässig beschädigt, kann das SEM eine Gebühr nach Anhang 2 erheben.
 3 Die Gebührensätze sind im Anhang 2 geregelt.
 4 Die zuständige kantonale Behörde erhebt die Gebühr für die Entgegennahme des
 
 Gesuchs im Sinne von Artikel 14 Absatz 3 und Artikel 15 Absatz 3 direkt bei der
 gesuchstellenden Person. Die Gebühren für die Erfassung der Fotografie und der
-Fingerabdrücke sowie für die Material- und Produktionskosten werden vom BFM
-bei der gesuchstellenden Person erhoben. Das BFM rechnet mit den Kantonen und
+Fingerabdrücke sowie für die Material- und Produktionskosten werden vom SEM
+bei der gesuchstellenden Person erhoben. Das SEM rechnet mit den Kantonen und
 der Ausfertigungsstelle ab. Die Aufteilung der Gebühren ist im Anhang 3 geregelt.
 Art. 24
 
 Besondere Gebühr
 
-Findet Artikel 19 Absatz 2 Anwendung, so kann das BFM für die erfolgten notwendigen Abklärungen eine Gebühr bis zu 300 Franken erheben.
+Findet Artikel 19 Absatz 2 Anwendung, so kann das SEM für die erfolgten notwendigen Abklärungen eine Gebühr bis zu 300 Franken erheben.
+
+10
+
+Ausstellung von Reisedokumenten für ausländische Personen. V
+
 Art. 25
+
+143.5
 
 Abklärungen im Ausland
 
-Umfangreiche Abklärungen im Ausland werden vom BFM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 200611 über
+Umfangreiche Abklärungen im Ausland werden vom SEM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 200618 über
 die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
 Art. 26
 
@@ -677,7 +715,7 @@ Art. 27
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200412.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200419.
 Art. 28
 
 Informationssystem für Reisepapiere
@@ -689,19 +727,7 @@ Archivierung der Daten
 
 1 Nicht mehr ständig benötigte Daten werden dem Schweizerischen Bundesarchiv
 
-zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bewerteten Daten werden vom BFM gelöscht.
-11
-12
-
-10
-
-SR 191.11
-SR 172.041.1
-
-Ausstellung von Reisedokumenten für ausländische Personen
-
-143.5
-
+zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bewerteten Daten werden vom SEM gelöscht.
 2 Die im ISR gespeicherten Daten zu einem Ausweis werden 20 Jahre nach ihrer
 
 ersten Speicherung vernichtet, soweit sie nicht im Bundesarchiv aufzubewahren
@@ -712,7 +738,7 @@ Datenschutz
 
 1 Jede
 
-ausländische Person kann beim BFM schriftlich Auskunft verlangen, ob
+ausländische Person kann beim SEM schriftlich Auskunft verlangen, ob
 Daten über sie im ISR bearbeitet werden.
 
 2 Die Auskunft erfolgt schriftlich und ist kostenlos. Sie enthält sämtliche im ISR
@@ -720,16 +746,30 @@ Daten über sie im ISR bearbeitet werden.
 gespeicherten Daten über die Auskunft verlangende Person.
 3 Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt
 
-Artikel 9 des Bundesgesetzes vom 19. Juni 199213 über den Datenschutz.
+Artikel 9 des Bundesgesetzes vom 19. Juni 199220 über den Datenschutz.
 4 Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 5 Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Bundesgeset-
 
 zes vom 19. Juni 1992 über den Datenschutz.
+18
+19
+20
+
+[AS 2006 5321. AS 2015 3849 Art. 17]. Siehe heute: die Gebührenverordnung vom
+7. Okt. 2015 (SR 191.11).
+SR 172.041.1
+SR 235.1
+
+11
+
+143.5
 Art. 31
+
+Ausweisschriften
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 20. Januar 201014 über die Ausstellung von Reisedokumen-
+1 Die Verordnung vom 20. Januar 201021 über die Ausstellung von Reisedokumen-
 
 ten für ausländische Personen wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird in Anhang 4 geregelt.
@@ -746,19 +786,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2012 in Kraft.
 
-13
-14
+21
 
-SR 235.1
+12
+
 [AS 2010 621]
-
-11
 
 143.5
 
-Ausweisschriften
+Ausstellung von Reisedokumenten für ausländische Personen. V
 
-Anhang 1
+Anhang 122
 (Art. 28)
 
 Berechtigung zur Abfrage und Bearbeitung
@@ -768,25 +806,26 @@ Reisedokument und in der Datenbank ersichtlich sind (I. Reisedokumentdaten) und
 solche, welche nur in der Datenbank einsehbar sind (II. Zusatzdaten in Datenbank).
 A = Abfrage; B = Bearbeitung und Abfrage
 
-BFM Leser
+SEM Leser
 
 BBL
 
 GWK
 
-Kant. Ausländerbehörde
+Ausländerbehörde
 
-Kant. Passämter
+Passämter
 
-Kant. Polizeistellen
+Polizeistellen
 
-Kanton
+Kanton und
+Gemeinde
 
-BFM User
+SEM User
 
 Bund
 
-BFM Admin
+SEM Admin
 
 Datenfeldname
 
@@ -898,6 +937,9 @@ A
 
 A
 
+Datensatz Reisedokumente + Datenbank
+I. Reisedokumentdaten
+
 Grösse (Art. 111 Abs. 2 Bst. a AuG)
 
 B
@@ -931,6 +973,8 @@ A
 B
 
 B
+
+A
 
 Fingerabdrücke (Art. 111 Abs. 2 Bst. a AuG)
 
@@ -1038,37 +1082,6 @@ A
 
 A
 
-Datensatz Reisedokumente + Datenbank
-I. Reisedokumentdaten
-
-12
-
-143.5
-
-Ausstellung von Reisedokumenten für ausländische Personen
-
-BFM Leser
-
-BBL
-
-GWK
-
-Kant. Ausländerbehörde
-
-Kant. Passämter
-
-Kant. Polizeistellen
-
-Kanton
-
-BFM User
-
-Bund
-
-BFM Admin
-
-Datenfeldname
-
 Ausstellende Behörde (Art. 111 Abs. 2 Bst. c AuG)
 
 B
@@ -1087,9 +1100,43 @@ A
 
 A
 
-Gesetzliche Vertretung von minderjährigen oder
-entmündigten ausländischen Personen (Art. 111
-Abs. 2 Bst. d AuG)
+22
+
+Fassung gemäss Ziff. II der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015
+(AS 2015 4237).
+
+13
+
+143.5
+
+Datenfeldname
+
+Bund
+
+SEM Admin
+
+SEM User
+
+SEM Leser
+
+BBL
+
+GWK
+
+Ausländerbehörde
+
+Passämter
+
+Polizeistellen
+
+Ausweisschriften
+
+Kanton und
+Gemeinde
+
+Gesetzliche Vertretung von minderjährigen
+oder entmündigten ausländischen Personen
+(Art. 111 Abs. 2 Bst. d AuG)
 
 B
 
@@ -1107,7 +1154,8 @@ A
 
 A
 
-Von der antragstellenden Person verlangte Eintragungen (Art. 111 Abs. 2 Bst. e AuG)
+Von der antragstellenden Person verlangte
+Eintragungen (Art. 111 Abs. 2 Bst. e AuG)
 
 B
 
@@ -1126,8 +1174,9 @@ A
 A
 
 Angaben zum Verlust eines Reisedokumentes
-B
 (Art. 20 Abs. 1 RDV und Art. 111 Abs. 2 Bst. f AuG)
+
+B
 
 B
 
@@ -1144,9 +1193,10 @@ A
 A
 
 Angaben zu einer Ausschreibung oder der
+Revozierung einer Ausschreibung eines Reisedokumentes im RIPOL (Art. 20 Abs. 5 RDV und
+Art. 111 Abs. 2 Bst. f AuG)
+
 B
-Revozierung einer Ausschreibung eines Reisedokumentes im RIPOL
-(Art. 20 Abs. 5 RDV und Art. 111 Abs. 2 Bst. f AuG)
 
 B
 
@@ -1289,6 +1339,8 @@ A
 
 A
 
+II. Zusatzdaten in Datenbank
+
 Gesuchseingang (Art. 111 Abs. 2 Bst. b AuG)
 
 B
@@ -1344,36 +1396,6 @@ A
 
 A
 
-II. Zusatzdaten in Datenbank
-
-13
-
-143.5
-
-Ausweisschriften
-
-BFM Leser
-
-BBL
-
-GWK
-
-Kant. Ausländerbehörde
-
-Kant. Passämter
-
-Kant. Polizeistellen
-
-Kanton
-
-BFM User
-
-Bund
-
-BFM Admin
-
-Datenfeldname
-
 Weitere Angaben zum Status eines Reisedokumentes
 (Art. 111 Abs. 2 Bst. c AuG)
 
@@ -1413,55 +1435,63 @@ A
 
 A
 
+14
+
+Ausstellung von Reisedokumenten für ausländische Personen. V
+
+143.5
+
 Abkürzungen:
 Bundesstellen
-BFM Admin
+SEM Admin
 
-Bundesamt für Migration, Sektion Reisedokumente der
+Staatssekretariat für Migration, Sektion Reisedokumente der
 Abteilung Zulassung Aufenthalt (Art. 1 RDV)
 
-BFM User
+SEM User
 
-Bundesamt für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt
-und Sektion Reisedokumente der Abteilung Zulassung
+Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung
 Aufenthalt (Art. 1 RDV und Art. 111 Abs. 4 AuG)
 
-BFM Leser
+SEM Leser
 
-Bundesamt für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt
-und Sektion Reisedokumente der Abteilung Zulassung
+Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung
 Aufenthalt (Art. 1 RDV)
 
 BBL
 
-Bundesamt für Bauten und Logistik, Hersteller der
-Reisedokumente (Art. 111 Abs. 5 Bst. a AuG)
+Bundesamt für Bauten und Logistik, Hersteller der Reisedokumente (Art. 111 Abs. 5 Bst. a AuG)
 
 GWK
 
-Grenzwachtkorps sowie Grenzposten der Polizeibehörden
-der Kantone (Art. 111 Abs. 5 Bst. b AuG)
+Grenzwachtkorps sowie Grenzposten der Polizeibehörden der
+Kantone (Art. 111 Abs. 5 Bst. b AuG)
 
-Kantonale Stellen
-Kant. Polizeistellen
+Kantonale und kommunale Stellen
+Ausländerbehörden Zuständige kantonale und kommunale Behörden (Art. 14–16
+und Passämter
+RDV)
+Polizeistellen
 
-von den Kantonen bezeichnete Polizeistellen zur Aufnahme
-von Verlustmeldungen (Art. 20 Abs. 5 Bst. a RDV und
-Art. 111 Abs. 5 Bst. c AuG)
+Von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung und zur Aufnahme von Meldungen verlorener Reisepapiere (Art. 20 Abs. 5 Bst. a RDV und Art. 111 Abs. 5 Bst. c
+AuG)
 
-Kantonale Ausländer- Zuständige kant. Behörden (Art. 14 - 16 RDV)
-behörden und kantonale Passämter
-
-14
+15
 
 143.5
 
-Ausstellung von Reisedokumenten für ausländische Personen
+Ausweisschriften
 
 Anhang 2
 (Art. 23 Abs. 2 und 3)
 
 Gebühren für Reisedokumente und Rückreisevisa
+
+Kinder
+Erwachsene
+*
+**
+
 Ausstellung Reisedokument gemäss
 Art. 1 Abs. 1 Bst. a
 und b RDV
@@ -1472,10 +1502,6 @@ Identitätsausweis
 Eintragung eines
 Rückreisevisums
 
-Verlustgebühr pro
-Dokument gemäss Art.
-1 Abs. 1 Bst. a–c RDV
-
 CHF
 
 CHF
@@ -1484,29 +1510,25 @@ EUR
 
 CHF
 
-Kinder
-
 35.–*
-
-50.–
-
-gratis**
-
-100.–
-
-Erwachsene
-
 115.–
 
+50.–
 100.–
 
+gratis**
 60.–
 
 100.–
+100.–
 
-* Kinder unter 18 Jahren
-** gebührenfreie Visumerteilung (Art. 13 Gebührenverordnung AuG vom 24. Okt. 2007;
-SR 142.209)
+Verlustgebühr pro
+Dokument gemäss Art.
+1 Abs. 1 Bst. a–c RDV
+
+Kinder unter 18 Jahren
+gebührenfreie Visumerteilung (Art. 13 Gebührenverordnung AuG vom
+24. Okt. 2007; SR 142.209)
 
 Andere Gebühren
 Gebühr für die Entgegennahme des Gesuchs
@@ -1521,11 +1543,11 @@ SR 172.041.1):
 
 150.–
 
-15
+16
 
 143.5
 
-Ausweisschriften
+Ausstellung von Reisedokumenten für ausländische Personen. V
 
 Anhang 3
 (Art. 23 Abs. 4)
@@ -1540,7 +1562,7 @@ Zuständige kantonale Behörde
 
 Ausfertigungsstelle
 
-BFM (EJPD)
+SEM (EJPD)
 
 Entgegennahme
 des Gesuchs
@@ -1602,7 +1624,7 @@ Erwachsene
 
 Identitätsausweis
 
-Rückreisevisa ohne biometrische Daten15
+Rückreisevisa ohne biometrische Daten23
 Kinder
 
 –
@@ -1630,38 +1652,33 @@ Kinder
 
 Erwachsene
 
-Restbetrag16
+Restbetrag24
 
 25.–
 
 20.–
 
-15
-16
-
-16
+23
+24
 
 In einer ersten Phase werden Rückreisevisa ohne Erfassung der Biometriedaten ausgestellt.
 60 Euro für das Visum abzüglich der 20 Franken für den Kanton.
 
-Ausstellung von Reisedokumenten für ausländische Personen
+17
 
 143.5
+
+Ausweisschriften
+
 Anhang 4
 (Art. 31)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…17
+…25
 
-17
-
-Die Änderungen können unter AS 2012 6049 konsultiert werden.
-
-17
-
-143.5
+25
 
 18
 
-Ausweisschriften
+Die Änderungen können unter AS 2012 6049 konsultiert werden.
