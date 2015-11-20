@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/176014/fr"
+version: "2015-11-21"
+source: "https://www.lexfind.ch/tolv/176015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -210,13 +210,7 @@ Art. 6 (42) Nombre des conseillers municipaux
 Le Conseil d'Etat arrête avant toute élection générale le nombre des conseillers municipaux à élire dans chaque commune en se fondant sur l'état de la population au 30 juin de l'année
 précédant l'élection.
 
-Art. 7 Incompatibilités
-a) magistrats communaux
-
-1 Les conseillers administratifs, les maires et les adjoints des communes de plus de 800 habitants ne peuvent pas siéger au conseil municipal.
-b) fonctionnaires communaux
-
-2 Les fonctionnaires communaux peuvent faire partie du conseil municipal sous réserve d’une disposition contraire du statut du personnel.
+Art. 7 (46)
 Art. 8 Serment
 1 Avant d’entrer en fonctions, les conseillers municipaux, en séance du conseil municipal, prêtent serment :
 a) entre les mains du maire s’il préside le conseil municipal;
@@ -266,8 +260,8 @@ lettre c, le délai de convocation est celui de l’article 15.
 Chapitre III Convocation – Procédure
 Section 1 Convocation
 Art. 15 Délai
-1 Les conseillers municipaux sont convoqués par écrit par les soins du président, d’entente avec le conseil administratif ou le maire, au moins 5 jours ouvrables avant le jour fixé pour la
-séance, sauf cas d’urgence motivée.
+1 Les conseillers municipaux sont convoqués par écrit par les soins du président, d’entente avec le conseil administratif ou le maire, au moins 5 jours ouvrables avant le jour fixé pour
+la séance, sauf cas d’urgence motivée.
 Contenu
 
 2 La convocation doit indiquer l’ordre du jour.
@@ -299,11 +293,11 @@ Art. 19 Quorum de présence
 Naturalisations
 
 2 La délibération qui porte sur l’examen d’une demande de naturalisation a lieu en présence de la majorité des membres du conseil.
-
 Art. 20 Quorum de vote
 Majorité simple
 
 1 En règle générale, les décisions du conseil municipal sont prises à la majorité simple.
+
 Majorité qualifiée
 
 2 Les délibérations portant sur l’achat ou la vente d’immeubles, l’échange ou le partage de biens communaux, la constitution de servitudes ou d’autres droits réels, ainsi que les
@@ -392,23 +386,23 @@ cantonales,(41)
 la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(41)
 l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou de suppression de voies publiques communales, de travaux publics,
-
 à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus; (9)
 n) l’expropriation pour cause d’utilité publique communale;
 o) la modification des limites du territoire de la commune;
+
 p) les plans d’utilisation du sol et leurs règlements d’application; (3)
 q) le préavis à donner sur la modification des limites de zones de constructions de la commune;
 r) le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction; (16)
 s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu ou sous forme d’habitat groupé en cinquième zone dont la surface de plancher
 habitable excède 48% de la surface du terrain, en application de l’article 59, alinéa 4, lettre b, de la loi sur les constructions et les installations diverses, du 14 avril 1988; (39)
 t) la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;
-u) la création de groupements intercommunaux, l’adhésion de la commune et son retrait;
+u) la création et la dissolution de groupements intercommunaux, l’adhésion de la commune et son retrait, ainsi que ses statuts et leur modification; (46)
 v) les traitements, les indemnités allouées aux conseillers administratifs, maires et adjoints, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;
 w) le statut du personnel communal et l’échelle des traitements et des salaires;
 x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif
 ou le maire de préaviser sur ces demandes;(10)
-y) (40)
-z) le préavis à donner sur les plans localisés de chemin pédestre. (13)
+y) le préavis à donner sur les plans localisés de chemin pédestre; (46)
+z) la création et la dissolution d'une communauté de communes, l'adhésion de la commune et son retrait, ainsi que ses statuts et leur modification. (46)
 2 Le conseil municipal peut également adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des
 communes. (18)
 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23)
@@ -478,7 +472,6 @@ Art. 36D(5) Acceptation
 prononce au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
 2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans
 contreprojet.
-
 Art. 36E (5) Refus
 Sans contreprojet
 
@@ -560,10 +553,10 @@ h) de préaviser sur tous les objets qui ne sont pas expressément de la compét
 i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition ou ne consistent qu’en biens meubles;
 j) d’opérer des placements financiers;
 k) de notifier, à l’échéance du délai prévu par la loi, que le droit de préemption n’est pas exercé;
-
 l) de conclure des baux dont la durée n’excède pas 12 ans;
 m) de prendre toutes les mesures provisionnelles dont l’urgence est commandée par les intérêts de la commune;
 n) de défendre les intérêts de la commune dans les procès qu’elle a ou qui lui sont intentés et de prendre les mesures nécessaires;
+
 o) d’exécuter les lois, les règlements et les arrêtés si cette compétence est conférée à la commune;
 p) d’accomplir toutes les autres fonctions qui lui sont attribuées par la législation;
 q) d’afficher dans la commune les lois adoptées par le Grand Conseil, en mentionnant simplement leur date, leur intitulé et la date de leur publication dans la Feuille d’avis
@@ -632,19 +625,106 @@ Art. 60 Dissolution
 1 La dissolution du groupement s’opère par décisions des conseils municipaux des communes membres, approuvées par le Conseil d’Etat.
 2 La liquidation est faite par les organes du groupement.
 
-Chapitre II(35) Association des communes genevoises
-Art. 60A(35) Nature juridique, composition et but
+Chapitre II(46) Communautés de communes
+Art. 61(46) Définition
+1 Sous la dénomination de communauté de communes (ci-après : communauté), deux ou plusieurs communes peuvent unir leurs efforts en vue d'assumer en commun une ou
+plusieurs politiques publiques déterminées ou de mettre en commun des moyens relevant de leurs compétences.
+2 Le nombre de communes pouvant former une communauté est illimité.
+3 Ne peuvent être membres d'une même communauté que des communes formant une région géographique bien délimitée et limitrophes.
+4 Vu sa situation exceptionnelle, la commune de Céligny peut demander à faire partie de la communauté de communes la plus proche.
+5 Une commune ne peut être membre que d'une seule communauté de communes, sa participation à d'autres formes de collaboration restant possible.
+Art. 62(46) Constitution et adhésion
+1 La communauté est constituée de communes qui adhèrent volontairement à cet organisme.
+2 L'adhésion d'une commune doit faire préalablement l'objet d'une délibération du conseil municipal, soumise à référendum, qui doit être approuvée par le Conseil d'Etat.
+3 L'arrêté qui approuve la délibération créant la communauté ne peut être adopté par le Conseil d'Etat qu'après l'approbation de chacune des délibérations des communes qui adhèrent
+et à l'échéance du délai référendaire de chacune de celles-ci.
+
+4 La communauté est régie par la présente loi et par les statuts élaborés par les communes intéressées, conformément à l'article 64.
+5 Les statuts et leurs modifications ultérieures sont soumis à l'approbation des conseils municipaux des communes constituant la communauté et doivent être approuvés par le Conseil
+d'Etat.
+Art. 63(46) Personnalité juridique
+L'arrêté du Conseil d'Etat qui approuve les délibérations créant la communauté et ses statuts confère à cette dernière le caractère de corporation de droit public, dotée de la
+personnalité morale.
+Art. 64(46) Statuts
+1 Les statuts doivent notamment contenir les règles suivantes :
+a) l'énumération des communes membres;
+b) le nom de la communauté et son siège;
+c) les buts précis de la communauté;
+d) les organes, leur composition, leurs compétences respectives, la périodicité des séances et les règles de majorité applicables aux prises de décisions des organes;
+e) le mode d'établissement du budget et des comptes de fonctionnement et d'investissement;
+f) les principes de répartition des charges déterminant le calcul de la contribution annuelle de chaque commune;
+g) les conditions d'admission et de retrait des membres;
+h) la procédure de liquidation en cas de dissolution.
+2 Sous réserve d'une disposition contraire prévue par les statuts, la communauté est créée pour une durée indéterminée; les statuts peuvent toutefois prévoir une durée minimum de
+participation des communes membres.
+Art. 65(46) Organes
+Les organes de la communauté sont :
+a) le conseil de communauté;
+b) le bureau;
+c) l'organe de révision.
+Art. 66(46) Conseil de communauté
+1 Le conseil de communauté (ci-après : conseil) constitue l'assemblée délibérante de la communauté.
+2 Il est composé de conseillers municipaux élus, au début de chaque législature municipale, par les conseillers municipaux de chacune des communes membres, en veillant, dans la
+mesure du possible, à une représentation complète et proportionnelle des divers groupes qui le composent.
+3 Chaque commune est représentée par un délégué au moins, disposant chacun d'une voix. Le nombre total des membres du conseil ne peut dépasser 39. Aucune commune ne peut
+être majoritaire au sein du conseil, sauf dans le cas où la communauté est composée de seulement deux communes.
+4 Le nombre initial des délégués par commune est fixé, en principe, en proportion du nombre d'habitants au 31 décembre de l'année précédant la création de la communauté; il est
+revu à chaque début de législature municipale. D'autres clés de répartition peuvent être prévues par les statuts.
+5 Les compétences, la périodicité des séances et la procédure de décision du conseil sont fixées par les statuts ou par le règlement du conseil.
+6 Le conseil édicte un règlement fixant les modalités de son fonctionnement.
+7 L'article 29, alinéa 2, de la présente loi concernant les délibérations soumises à référendum est applicable aux délibérations du conseil. Pour le surplus et sauf dispositions contraires
+des statuts en matière de quorum, les dispositions des chapitres III et IV du titre II sont applicables par analogie aux délibérations du conseil.
+Art. 67(46) Fonctions délibérative et consultative
+Le conseil dispose des fonctions délibératives et consultatives prévues au chapitre IV du titre II dans les domaines qui sont de la compétence de la communauté.
+Art. 68(46) Bureau
+1 Le bureau constitue l'exécutif de la communauté.
+2 Il est composé d’un représentant au moins de chacune des communes membres, en la personne d'un membre de l'exécutif communal.
+3 Le bureau nomme chaque année, parmi ses membres, son président et son vice-président. Le président n'est rééligible qu'après un an d'intervalle.
+4 Le bureau édicte un règlement fixant notamment le mode de délibération, les compétences des membres et la périodicité des séances.
+Art. 69(46) Organe de révision
+L'organe de révision est chargé du contrôle des comptes de la communauté et doit faire rapport au conseil. Il est désigné par le bureau.
+Art. 70(46) Financement et ressources
+1 Les ressources de la communauté proviennent des contributions communales, des ressources propres de la communauté, de subventions cantonales et fédérales, de redevances
+affectées à des prestations déterminées, ainsi que de dons et legs.
+2 Les dépenses de la communauté, y compris celles relatives au service des emprunts, doivent être couvertes par les ressources de la communauté. Les contributions financières des
+communes membres sont calculées annuellement selon le budget de la communauté et conformément aux principes de répartition entre communes membres prévus par les statuts.
+Les communes membres sont tenues d’inscrire à leur propre budget les contributions ainsi définies.
+3 Au surplus, la communauté a la compétence de prélever des taxes en contrepartie des prestations qu’elle dispense. Le conseil adopte les règlements y relatifs.
+4 Les communes membres sont solidairement responsables des dettes que la communauté ne serait pas en mesure de payer.
+Art. 71(46) Référendum
+1 Les délibérations du conseil sont soumises à l’approbation du corps électoral réuni des communes membres, si la demande en est faite, dans l’une ou l’autre commune, par le nombre
+d’électeurs requis dans cette commune pour demander un référendum municipal.
+2 La délibération soumise au référendum est acceptée lorsqu’elle réunit la majorité des suffrages exprimés par le corps électoral réuni.
+3 Les dispositions générales et les articles 85 et suivants de la loi sur l’exercice des droits politiques, du 15 octobre 1982, sont applicables par analogie.
+Art. 72(46) Dispositions comptables et sur le contrôle
+Les dispositions comptables et sur le contrôle de la présente loi et de son règlement d'application s’appliquent aux communautés de communes.
+Art. 73(46) Incompatibilités
+Les dispositions de l’article 47 sont applicables par analogie aux membres du conseil et du bureau.
+Art. 74(46) Retrait d'une commune
+1 La commune qui entend se retirer de la communauté doit faire approuver sa décision par une délibération du conseil municipal, prise à la majorité absolue des membres présents.
+2 Elle doit respecter les modalités prévues sur ce point dans les statuts.
+3 Elle reste responsable de sa part aux engagements pris par la communauté, dans la mesure prévue par les statuts.
+Art. 75(46) Dissolution de la communauté
+1 La dissolution de la communauté s'opère par délibérations des conseils municipaux des communes membres, prises à la majorité absolue des conseillers municipaux présents. Ces
+délibérations, soumises au référendum, doivent également être approuvées par le Conseil d'Etat.
+2 La dissolution peut être prononcée d'autorité par le Conseil d'Etat, notamment si la communauté ne remplit plus les buts ou les conditions prévus par la loi et les statuts.
+3 La liquidation est réalisée par les organes de la communauté; ceux-ci doivent se conformer aux modalités prévues à cet effet dans les statuts.
+Art. 76(46) Responsabilité civile
+La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est applicable à la communauté.
+
+Chapitre III(46) Association des communes genevoises
+Art. 77(46) Nature juridique, composition et but
 1 L’Association des communes genevoises est un groupement intercommunal spécial doté de la personnalité juridique dont sont membres toutes les communes du canton.
 2 Elle a pour but de défendre, promouvoir et représenter les intérêts des communes. Elle étudie et traite tout dossier susceptible de répondre aux besoins de l’ensemble ou d’une partie
 de ses membres ou des groupements intercommunaux. Elle exécute en outre les tâches que lui confère la législation.
+
 3 La qualité de membre de l’Association des communes genevoises est sans préjudice des droits des communes d'entretenir des relations directes avec d'autres pouvoirs publics.
 4 L’Association des communes genevoises est seule responsable de ses dettes, sous réserve des garanties que les communes peuvent devoir souscrire à son profit à l’égard de
 l’institution de prévoyance auprès de laquelle son personnel est affilié.
-Art. 60B(35) Statuts
+Art. 78(46) Statuts
 1 L’organisation et le fonctionnement de l’Association des communes genevoises sont définis par les statuts du 9 juin 2010, annexés à la présente loi.
 2 Les statuts peuvent être modifiés sur décision de l’assemblée générale de l’Association des communes genevoises, moyennant approbation par le Grand Conseil.
-
-Art. 60C(35) Décisions de l’Association des communes genevoises sujettes à opposition des conseils municipaux
+Art. 79(46) Décisions de l’Association des communes genevoises sujettes à opposition des conseils municipaux
 1 Les conseils municipaux des communes peuvent s’opposer aux décisions de l’Association des communes genevoises portant sur :
 a) la modification de ses statuts;
 b) le montant des contributions annuelles des communes en sa faveur;
@@ -657,39 +737,48 @@ b) d’un tiers au moins des communes, si ces communes représentent au moins la
 4 Le délai de 45 jours au sens de l’alinéa 2 ne court pas en dehors des deux périodes prévues à l’article 13, alinéa 1.
 5 La procédure d’opposition des conseils municipaux contre les décisions de l’Association des communes genevoises est précisée par un règlement adopté par son assemblée
 générale.
-Art. 60D(35) Surveillance cantonale
+Art. 80(46) Surveillance cantonale
 1 Sont soumis à l'approbation du Conseil d’Etat :
 a) les règlements adoptés par l’Association des communes genevoises;
 b) les décisions prises par l’Association des communes genevoises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale et le
 développement de l’intercommunalité, du 3 avril 2009.
 2 Le Conseil d'Etat doit statuer dans le plus bref délai.
 
+Chapitre IV(46) Autres formes d'intercommunalité
+Art. 81 Contrat de droit administratif
+1 Pour déléguer à l’une d’elles l’exécution de tâches administratives ou collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif.
+2 En aucun cas, ces contrats ne peuvent instituer des structures dotées de la personnalité juridique.
+3 Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences de ces conseils.
+4 Un exemplaire de ces contrats est remis au département pour information.
+5 Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la mesure compatible avec la législation afférente aux tâches
+administratives concernées.
+
 Titre V Surveillance de l’Etat
 Chapitre I Dispositions générales
-Art. 61 Autorité de surveillance
+Art. 82(46) Autorité de surveillance
 Les communes sont placées sous la surveillance du Conseil d’Etat. Celui-ci l’exerce plus spécialement par l’intermédiaire du département.
-Art. 62 Droit d’assister aux séances du conseil municipal
+Art. 83(46) Droit d’assister aux séances du conseil municipal
 Le Conseil d’Etat peut se faire représenter aux séances du conseil municipal, avec voix consultative.
-Art. 63 Information aux communes
+Art. 84(46) Information aux communes
 1 Les départements doivent informer les communes des problèmes de portée générale concernant ces dernières, notamment avant de prendre toute décision d’exécution.
 2 A leur demande, les autorités communales doivent être entendues.
-Art. 64 Préavis
+Art. 85(46) Préavis
 Lorsque le préavis qu’une commune est appelée à donner conformément à la législation en vigueur ne peut pas être suivi, le département concerné est tenu de l’en informer par écrit,
 avec motifs à l’appui.
-Art. 65(17) Registres
+Art. 86(46) Registres
 Le Conseil d’Etat statue par voie de règlement sur la tenue des registres communaux.
-Art. 65A(17) Archives
+Art. 87(46) Archives
 La constitution, la gestion et la conservation des archives communales sont régies par la loi sur les archives publiques, du 1 er décembre 2000, et ses dispositions d’application.
 
 Chapitre II Contrôle des délibérations
-Art. 66 Transmission des délibérations
+Art. 88(46) Transmission des délibérations
 1 Toutes les délibérations du conseil municipal sont transmises au département.
 2 Sous réserve des dispositions concernant le référendum facultatif et des articles 67, 68, 70, 71 et 72 ainsi que de toute loi spéciale, elles sont exécutoires de plein droit.
-Art. 67 Annulation de délibération
+Art. 89(46) Annulation de délibération
 Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 a) en dehors des séances légalement convoquées;
 b) en violation des lois et règlements en vigueur.
-Art. 68(33) Approbation du département
+Art. 90(46) Approbation du département
 1 Ne sont exécutoires qu’après avoir été approuvées par le département les délibérations du conseil municipal concernant :
 a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel, à l'exception de la Ville de Genève;
 b) les emprunts communaux;
@@ -709,8 +798,8 @@ l) les donations ou legs faits à la commune avec ou sans destination, mais avec
 2 Le département doit statuer dans le plus bref délai.
 3 Lorsqu'une délibération du conseil municipal visée ci-dessus ne reçoit pas l'approbation du département, ce dernier la communique au Conseil d'Etat qui statue par voie d'arrêté.
 4 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
-Art. 69(33)
-Art. 70(33) Approbation du Conseil d’Etat
+
+Art. 91(46) Approbation du Conseil d’Etat
 1 Ne sont exécutoires qu’après avoir été approuvées par le Conseil d’Etat les délibérations du conseil municipal concernant :
 a) le budget de fonctionnement, le compte de fonctionnement et le compte d’investissement annuel de la Ville de Genève;
 b) les plans d’utilisation du sol et leurs règlements de quartier;
@@ -718,21 +807,21 @@ c) l’expropriation pour cause d’utilité publique communale;
 d) l'exercice d'un droit de préemption;
 e) la clause d’urgence;
 f) le règlement du conseil municipal fixant la procédure des délibérations;
-g) la création d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune.
+g) la création ou la dissolution d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune; (46)
+h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune. (46)
 2 Le Conseil d’Etat statue sur toutes les annulations totales ou partielles de délibérations.
 3 Le Conseil d’Etat peut statuer sur toute autre délibération, soit en se saisissant du dossier, soit sur renvoi du département.
 4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun.
 5 Lorsqu'une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d'Etat, ce dernier communique sa décision au conseil administratif ou au maire de
 la commune, qui peut recourir à la chambre administrative de la Cour de justice (36) dans un délai de 30 jours.
 6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
-Art. 71(4) Naturalisations
-
+Art. 92(46) Naturalisations
 Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
-Art. 72 Approbation en vertu d’une loi
+Art. 93(46) Approbation en vertu d’une loi
 La création de fondations d’intérêt public communal ne peut être autorisée qu’en vertu d’une loi.
 
 Chapitre III Contrôle budgétaire et comptable
-Art. 73 Comptabilité
+Art. 94(46) Comptabilité
 1 Le Conseil d’Etat statue par voie de règlement sur la tenue et le contrôle de la comptabilité des communes, sur les normes d’amortissement et l’introduction de nouvelles prescriptions
 comptables.(6)
 2 Les comptes de la Ville de Genève sont vérifiés par son service du contrôle financier.
@@ -742,7 +831,7 @@ comptables.(6)
 a) à l’intention des fiduciaires, le type de contrôle financier à effectuer;
 b) que le rapport de la fiduciaire sera transmis au département par les soins de la commune, de même que le département peut demander des précisions complémentaires à la
 commune.
-Art. 74 Budget
+Art. 95(46) Budget
 1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 15 novembre au plus tard. Il est transmis au département. (9)
 2 Il est approuvé par décision du département avant le 31 décembre. (33)
 3 Le budget de fonctionnement de la Ville de Genève doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé par arrêté du Conseil d’Etat le 20 février
@@ -751,31 +840,31 @@ au plus tard.(9)
 5 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé.
 6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la
 couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière. (11)
-Art. 75 Approbation des comptes
+Art. 96(46) Approbation des comptes
 1 Le compte de fonctionnement, le compte d’investissements, le financement des investissements, le compte de variation de la fortune, le bilan et le compte rendu financier doivent
 être approuvés par le conseil municipal le 15 mai au plus tard.(9)
 2 Ce délai est fixé au 30 septembre pour la Ville de Genève.
-Art. 76(9) Inscription d’office
+Art. 97(46) Inscription d’office
 1 Lorsqu’une charge que la loi rend obligatoire pour une commune n’a pas été portée au budget de fonctionnement, le Conseil d’Etat invite le conseil municipal à l’y inscrire.
 2 En cas de refus, le Conseil d’Etat par arrêté inscrit d’office cette charge au budget de fonctionnement de la commune; il en prévoit la couverture, soit en réduisant lui-même les
 charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter le nombre des centimes additionnels.
-Art. 77 Equilibre du budget
+Art. 98(46) Equilibre du budget
 1 Le budget de fonctionnement de la commune doit être équilibré. (9)
 2 Toutefois, la commune peut présenter un budget de fonctionnement comportant un excédent de charges à concurrence maximale de ses amortissements, pour autant que cet
 excédent soit couvert par sa fortune nette.(9)
 3 Le règlement fixe les conditions d’application. (6)
 4 Lorsqu’une commune refuse, sans raison valable, d’équilibrer son budget de fonctionnement, le Conseil d’Etat, par arrêté, prévoit la couverture, soit en réduisant lui-même les
 charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter les centimes additionnels communaux.(9)
-Art. 78 Recours au Grand Conseil
+Art. 99(46) Recours au Grand Conseil
 1 La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 76 et 77 peut recourir au Grand Conseil. Le recours doit être adressé dans les 30
 jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
 2 Si le recours est renvoyé à une commission, celle-ci doit entendre deux délégués désignés par la commune intéressée.
 3 Le recours a un effet suspensif.
 
 Chapitre IV Sommation – Suspension – Administration provisoire
-Art. 79 Sommation
+Art. 100 (46) Sommation
 Lorsque le conseil municipal sort de ses attributions légales ou ne se conforme pas aux lois, le Conseil d’Etat le somme de respecter la légalité.
-Art. 80 Suspension des débats
+Art. 101 (46) Suspension des débats
 1 Si le conseil municipal ne se conforme pas à la sommation du Conseil d’Etat, celui-ci peut suspendre les débats.
 2 Le Conseil d’Etat saisit le Grand Conseil des motifs qui ont provoqué cette suspension.
 Dissolution
@@ -783,23 +872,23 @@ Dissolution
 4 Il est, dès lors, procédé à une nouvelle élection dans les 6 mois.
 5 Pendant l’intervalle entre la dissolution du conseil municipal et la nomination d’un nouveau conseil, le conseil administratif ou le maire reste chargé de l’administration provisoire de la
 commune.
-Art. 81 Administration provisoire
+Art. 102 (46) Administration provisoire
 Si les autorités d’une commune ne peuvent pas être régulièrement constituées, ou sont momentanément empêchées d’exercer leurs fonctions, le Conseil d’Etat désigne un ou plusieurs
 administrateurs jusqu’à ce que la situation normale soit rétablie et fixe leurs attributions.
 
 Chapitre V Sanctions disciplinaires
-Art. 82 Principe
+Art. 103 (46) Principe
 1 Les conseillers administratifs, maires et adjoints qui enfreignent leurs devoirs de fonction imposés par la législation, soit intentionnellement, soit par négligence ou imprudence graves,
 sont passibles de sanctions disciplinaires.
 2 L’action disciplinaire est sans effet sur l’action civile et sur les poursuites pénales.
-Art. 83 Sanctions disciplinaires
+Art. 104 (46) Sanctions disciplinaires
 1 Le Conseil d’Etat est compétent pour prendre les sanctions disciplinaires suivantes :
 a) le blâme;
 b) l’amende, proportionnée au traitement, jusqu’à 10 000 F;
 c) la suspension des fonctions de 1 à 6 mois assortie de la suppression du traitement;
 d) la révocation dans les cas prévus à l’article 84. (41)
 2 Avant de prendre sa décision, le Conseil d’Etat doit entendre les intéressés.
-Art. 84 Révocation
+Art. 105 (46) Révocation
 1 Le Conseil d’Etat révoque, par décision motivée, les conseillers administratifs, maires et adjoints :
 a) pour refus d’obéir aux ordres qui leur ont été adressés par le Conseil d’Etat, dans les limites constitutionnelles et légales;
 b) pour malversation constatée;
@@ -807,29 +896,27 @@ c) pour refus de remplir leurs fonctions;
 d) pour négligence grave dans l’exercice de leurs fonctions;
 e) pour absence non justifiée au-delà de 3 mois;
 f) pour infraction grave aux lois et règlements.
-
 2 Les conseillers administratifs, les maires et les adjoints révoqués ne sont pas immédiatement rééligibles.
 
 Titre VI Recours
-Art. 85(37)
-Art. 86(15) Délibérations
+Art. 106 (46) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès
 au dossier de la cause.
 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de
 l’article 67 de la présente loi.
-Art. 86A(15)(a) Personnel communal
+Art. 107 (46) (a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
 personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4 décembre 1997. (29)
 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
 
 Titre VII Dispositions finales et transitoires
-Art. 87 Clause abrogatoire
+Art. 108 (46) Clause abrogatoire
 La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à l’exception des articles 6 et 10 qui demeurent en vigueur jusqu’à la fin de la législature 1983-1987.
-Art. 88 Entrée en vigueur
+Art. 109 (46) Entrée en vigueur
 1 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi sous réserve des articles 5, 7 et 9, alinéa 2.
 2 L’article 5 entre en vigueur par arrêté du Conseil d’Etat pour l’organisation des élections municipales prévues en 1987.
 3 Les articles 7 et 9, alinéa 2, entrent en vigueur après les élections municipales prévues en 1987.
-Art. 89 Dispositions transitoires
+Art. 110 (46) Dispositions transitoires
 1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
 Modification du 19 novembre 2010
 
@@ -840,123 +927,17 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 B 6 05
 
 L sur l’administration des communes
 
-Date d'adoption
-
-Entrée en vigueur
-
-13.04.1984
-
-01.01.1985
-
-12.09.1985
-24.02.1989
-07.06.1990
-13.03.1992
-01.04.1993
-01.04.1993
-29.04.1993
-28.04.1994
-14.05.1998
-14.05.1998
-23.10.1998
-05.11.1998
-04.12.1998
-20.05.1999
-11.06.1999
-28.10.1999
-01.12.2000
-22.03.2001
-
-01.01.1986
-22.04.1989
-11.08.1990
-21.07.1992
-22.05.1993
-22.05.1993
-26.06.1993
-25.06.1994
-11.07.1998
-11.07.1998
-19.12.1998
-01.06.1999
-06.02.1999
-10.07.1999
-01.01.2000
-01.01.2000
-01.09.2001
-19.05.2001
-
-23.03.2001
-05.04.2001
-06.04.2001
-28.06.2001
-05.10.2001
-
-19.05.2001
-02.06.2003
-02.06.2001
-15.11.2001
-01.03.2002
-
-26.04.2002
-29.11.2002
-02.05.2003
-28.02.2006
-24.01.2008
-18.09.2008
-
-01.03.2002
-25.01.2003
-20.09.2003
-28.02.2006
-01.07.2008
-01.01.2009
-
-03.04.2009
-—
-27.08.2009
-18.05.2010
-02.07.2010
-31.08.2010
-19.11.2010
-
-09.06.2009
-—
-01.01.2011
-18.05.2010
-31.08.2010
-31.08.2010
-25.01.2011
-
-01.01.2011
-27.05.2011
-03.09.2012
-30.11.2012
-21.03.2013
-
-01.01.2011
-27.09.2011
-03.09.2012
-26.01.2013
-01.06.2013
-
-14.02.2014
-
-26.04.2014
-
-11.04.2014
-15.05.2014
-14.11.2014
-23.01.2015
-
-14.06.2014
-15.05.2014
-17.01.2015
-21.03.2015
+13.04.1984 01.01.1985
 
 Modifications :
 1. n.t. : 86/2
@@ -1013,3 +994,58 @@ n.t. : 30/1k 5°, 83/1
 43. n.t. : rectification selon 7C/1, B 2 05 (49)
 44. n.t. : 36C/1
 45. n.t. : 20/2
+46. n. : (d. : 30/1z >> 30/1y) 30/1z, ( d. : chap. II du titre IV >> chap. III du titre IV) chap. II du titre IV, ( d. : 60A-60D >> 77-80) (d. : 61-89 >> 82-110) 61, 62, 63, 64, 65, 66,
+67, 68, 69, 70, 71, 72, 73, 74, 75, 76, chap. IV du titre IV, 81, 91/1h;
+n.t. : 30/1u, 91/1g;
+a. : 7
+
+12.09.1985 01.01.1986
+24.02.1989 22.04.1989
+07.06.1990 11.08.1990
+13.03.1992 21.07.1992
+01.04.1993 22.05.1993
+01.04.1993 22.05.1993
+29.04.1993 26.06.1993
+28.04.1994 25.06.1994
+14.05.1998 11.07.1998
+14.05.1998 11.07.1998
+23.10.1998 19.12.1998
+05.11.1998 01.06.1999
+04.12.1998 06.02.1999
+20.05.1999 10.07.1999
+11.06.1999 01.01.2000
+28.10.1999 01.01.2000
+01.12.2000 01.09.2001
+22.03.2001 19.05.2001
+23.03.2001 19.05.2001
+05.04.2001 02.06.2003
+06.04.2001 02.06.2001
+28.06.2001 15.11.2001
+05.10.2001 01.03.2002
+
+26.04.2002 01.03.2002
+29.11.2002 25.01.2003
+02.05.2003 20.09.2003
+28.02.2006 28.02.2006
+24.01.2008 01.07.2008
+18.09.2008 01.01.2009
+03.04.2009 09.06.2009
+—
+—
+27.08.2009 01.01.2011
+18.05.2010 18.05.2010
+02.07.2010 31.08.2010
+31.08.2010 31.08.2010
+19.11.2010 25.01.2011
+01.01.2011 01.01.2011
+27.05.2011 27.09.2011
+03.09.2012 03.09.2012
+30.11.2012 26.01.2013
+21.03.2013 01.06.2013
+
+14.02.2014 26.04.2014
+11.04.2014 14.06.2014
+15.05.2014 15.05.2014
+14.11.2014 17.01.2015
+23.01.2015 21.03.2015
+24.09.2015 21.11.2015
