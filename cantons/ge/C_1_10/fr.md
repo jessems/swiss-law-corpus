@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2015-04-18"
-source: "https://www.lexfind.ch/tolv/174469/fr"
+version: "2015-11-21"
+source: "https://www.lexfind.ch/tolv/174470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -418,7 +418,7 @@ c) licenciement pour justes motifs et pour prestations insuffisantes;
 d) résiliation des rapports de service pour suppression d’emploi et pour invalidité.
 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le
 droit d’être entendu avant toute décision.
-4 L’article 86A de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement. (89)
+4 L’article 107 de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement. (146)
 Art. 33(82) Participation financière de l’Etat et des communes
 1 Une subvention annuelle de fonctionnement est octroyée au titre de participation financière aux frais d'animation et de fonctionnement du groupement. (139)
 2 Cette participation se détermine sur la base du budget du groupement. Le budget comprend une contribution parentale, tenant compte de la situation sociale et économique des
@@ -1429,6 +1429,7 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 143. n.t. : rectification selon 7C/1, B 2 05 (90/2)
 144. n.t. : rectification selon 7C/1, B 2 05 (53B/2)
 145. n.t. : chap. IIA du titre I, 8A/1, 8A/4
+146. n.t. : 32/4
 
 18.05.2010 18.05.2010
 02.07.2010 31.08.2010
@@ -1456,3 +1457,4 @@ a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du ti
 01.09.2014 01.09.2014
 15.02.2015 15.02.2015
 19.02.2015 18.04.2015
+24.09.2015 21.11.2015
