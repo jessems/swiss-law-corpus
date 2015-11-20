@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2015-02-07"
-source: "https://www.lexfind.ch/tolv/172649/fr"
+version: "2015-11-21"
+source: "https://www.lexfind.ch/tolv/172651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -155,8 +155,8 @@ Art. 14 Sécurité de la circulation
 2 Le coût en incombe à qui supporte les frais de construction ou de correction des voies publiques ou privées.
 3 Lorsque les travaux sont exécutés à l’intersection de voies de nature différente (par exemple, une route communale et une route cantonale, une route communale et une voie privée),
 la dépense est supportée par moitié par chacune des parties intéressées.
-4 En cas de contestation relative aux travaux mis à la charge des communes, la procédure de recours est celle prévue à l’article 78 de la loi sur l’administration des communes, du 13
-avril 1984.(12)
+4 En cas de contestation relative aux travaux mis à la charge des communes, la procédure de recours est celle prévue à l’article 99 de la loi sur l’administration des communes, du 13
+avril 1984.(42)
 Art. 15(30) Débouchés
 1 Le Conseil d'Etat peut, pour des raisons de sécurité de la circulation, interdire ou restreindre l'accès des propriétés riveraines sur les routes du réseau routier primaire et secondaire
 dans la mesure où les riverains ne sont pas privés de tout accès au réseau des artères publiques.
@@ -687,6 +687,7 @@ Entrée en vigueur
 15.02.2014
 14.11.2014
 05.12.2014
+24.09.2015
 
 01.01.2009
 18.05.2010
@@ -699,6 +700,7 @@ Entrée en vigueur
 15.02.2014
 17.01.2015
 07.02.2015
+21.11.2015
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -734,7 +736,7 @@ a. ad 2/2b : pour consultation, s’adresser au département de l’aménagement
 24. n.t. : 56/2-3, 59/5, paragraphe 2 de la section 2 du chapitre IV
 25. n.t. : 30
 26. n. : 7/5-8; n.t. : 7/2-3, 8; a. : 8A
-27. n. : section 2A du chapitre I, 3A-3C, section 2B du chapitre I, ( d.: 4 >> 4A) 4 ;
+27. n. : section 2A du chapitre I, 3A-3C, section 2B du chapitre I, ( d.: 4 >> 4A) 4;
 n.t. : section 2 du chapitre I, 2, 3, 15/2
 28. n.t. : rectification selon 7C/1, B 2 05 (5, 75, 90)
 29. n.t. : 28
@@ -751,3 +753,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75)
 40. n.t. : 2/2
 41. n. : 3B/4; n.t. : 3/1, 3B/2
+42. n.t. : 14/4
