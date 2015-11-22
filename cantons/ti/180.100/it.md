@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "180.100"
 title: "Legge concernente le Circoscrizioni dei Comuni, Circoli e Distretti"
 lang: "it"
-version: "2014-03-10"
-source: "https://www.lexfind.ch/tolv/103292/it"
+version: "2015-11-23"
+source: "https://www.lexfind.ch/tolv/103295/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19928"
 format: "pdf"
 ---
@@ -116,13 +116,13 @@ d’Oro.
 Circolo della Magliasina:
 Circolo di Agno:
 
-26 27 28
-
 25
 
 Paradiso, Melide, Morcote, Vico Morcote, Grancia, Collina
 
 Caslano, Pura, Ponte Tresa, Curio, Neggio, Magliaso.
+
+26 27 28
 
 Agno, Bioggio, Muzzano, Cademario, Vernate.
 
@@ -386,7 +386,7 @@ Acquarossa.
 Blenio.
 DISTRETTO DI LEVENTINA
 
-Circolo di Giornico: Giornico, Sobrio, Bodio, Pollegio, Personico.
+Circolo di Giornico: Giornico, Bodio, Pollegio, Personico.
 56
 
 Con DL 25.1.2005, i Comuni di Cevio, Bignasco e Cavergno sono stati aggregati in un nuovo Comune
@@ -437,13 +437,13 @@ Il Comune di Bottino è fuso con Ghirone nel 1836.
 
 Circolo di Faido:
 
-72 73 74
+72 73 74 75
 
 Faido.
 
 Circolo di Quinto: Quinto, Prato Leventina,
 
-75
+76
 
 Dalpe.
 
@@ -462,4 +462,7 @@ Comune denominato Comune di Faido - BU 2005, 406.
 Con DL 8.11.2011 i Comuni di Anzonico, Calpiogna, Campello, Cavagnago, Chironico, Faido,
 Mairengo e Osco sono stati aggregati in un nuovo Comune denominato Faido - BU 2011, 659.
 75
+Con DL 23.11.2015 i Comuni di Faido, Sobrio sono stati aggregati in un solo Comune denominato
+Faido - BU 2016, 5.
+76
 Denominazione modificata con DL 14.10.1940 - BU 1940, 301.
