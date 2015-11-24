@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection (avec annexe)"
 lang: "fr"
-version: "2011-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20111006/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20111006-fr-pdf-a.pdf"
+version: "2015-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20151125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20151125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19941
 Instrument de ratification déposé par la Suisse le 3 avril 1995
 Entrée en vigueur pour la Suisse le 21 juin 1998
 
-(Etat le 6 octobre 2011)
+(Etat le 25 novembre 2015)
 
 Les Etats parties à la présente Convention,
 conscients des incidences des actes de terrorisme sur la sécurité dans le monde,
@@ -61,7 +61,8 @@ Art. I
 Aux fins de la présente Convention:
 1.
 
-par «explosifs», il faut entendre les produits explosifs communément appelés «explosifs plastiques», y compris les explosifs sous forme de feuille souple ou élastique, qui sont décrits dans l’annexe technique à la présente
+par «explosifs», il faut entendre les produits explosifs communément appelés «explosifs plastiques», y compris les explosifs sous forme de feuille
+souple ou élastique, qui sont décrits dans l’annexe technique à la présente
 Convention;
 
 2.
@@ -83,8 +84,7 @@ qui aboutit à la fabrication d’explosifs,
 
 les «engins militaires dûment autorisés» comprennent, sans que la liste soit
 exhaustive, les obus, bombes, projectiles, mines, missiles, roquettes, charges
-creuses, grenades et perforateurs fabriqués exclusivement à des fins militaires ou de police conformément aux lois et règlements de l’Etat partie
-concerné,
+creuses, grenades et perforateurs fabriqués exclusivement à des fins militaires ou de police conformément aux lois et règlements de l’Etat partie concerné,
 
 6.
 
@@ -108,7 +108,7 @@ contraires aux objectifs de la présente Convention.
 
 2
 
-Marquage des explosifs plastiques et en feuilles aux fins de détection
+Marquage des explosifs plastiques et en feuilles aux fins de détection. Conv.
 
 0.748.710.4
 
@@ -122,9 +122,8 @@ l’entrée en vigueur de la présente Convention à l’égard de cet Etat.
 stocks d’explosifs dont il est question au par. 1 du présent article qui sont détenus
 par ses autorités exerçant des fonctions militaires ou de police et qui ne sont pas
 incorporés en tant que partie intégrante dans des engins militaires dûment autorisés,
-soient détruits ou utilisés à des fins non contraires aux objectifs de la présente
-Convention, marqués ou rendus définitivement inoffensifs, dans un délai de quinze
-ans à partir de l’entrée en vigueur de la présente Convention à l’égard de cet Etat.
+soient détruits ou utilisés à des fins non contraires aux objectifs de la présente Convention, marqués ou rendus définitivement inoffensifs, dans un délai de quinze ans à
+partir de l’entrée en vigueur de la présente Convention à l’égard de cet Etat.
 4. Tout Etat partie prend les mesures nécessaires pour s’assurer de la destruction,
 dès que possible, sur son territoire, des explosifs non marqués qui peuvent y être
 découverts et qui ne sont pas visés par les dispositions des paragraphes précédents
@@ -178,10 +177,8 @@ membres de la commission.
 4. Le Conseil peut, sur la recommandation de la commission, proposer aux Etats
 parties des amendements de l’annexe technique à la présente Convention.
 Art. VII
-1. Tout Etat partie peut, dans les quatre-vingt-dix jours suivant la date de la notification d’une proposition d’amendement de l’annexe technique à la présente
-Convention, communiquer ses observations au Conseil. Le Conseil transmet ces
-observations dès que possible à la commission afin qu’elle les examine. Le Conseil
-invite tout Etat partie qui formule des observations ou des objections au sujet de
+1. Tout Etat partie peut, dans les quatre-vingt-dix jours suivant la date de la notification d’une proposition d’amendement de l’annexe technique à la présente Convention, communiquer ses observations au Conseil. Le Conseil transmet ces observations dès que possible à la commission afin qu’elle les examine. Le Conseil invite
+tout Etat partie qui formule des observations ou des objections au sujet de
 l’amendement proposé à consulter la commission.
 2. La commission examine les avis des Etats parties exprimés conformément au
 paragraphe précédent et fait rapport au Conseil. Le Conseil, après examen du rapport
@@ -200,7 +197,7 @@ le renvoie à la commission pour complément d’examen.
 
 4
 
-Marquage des explosifs plastiques et en feuilles aux fins de détection
+Marquage des explosifs plastiques et en feuilles aux fins de détection. Conv.
 
 0.748.710.4
 
@@ -227,8 +224,7 @@ Art. XI
 de la présente Convention qui ne peut pas être réglé par voie de négociation est
 soumis à l’arbitrage, à la demande de l’un d’entre eux. Si, dans les six mois qui
 suivent la date de la demande d’arbitrage, les Parties ne parviennent pas à se mettre
-d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles peut
-soumettre le différend à la Cour internationale de justice, en déposant une requête
+d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles peut soumettre le différend à la Cour internationale de justice, en déposant une requête
 conformément au Statut de la Cour.
 2. Chaque Etat partie pourra, au moment où il signera, ratifiera, acceptera ou approuvera la présente Convention ou y adhérera, déclarer qu’il ne se considère pas lié
 par les dispositions du paragraphe précédent. Les autres Etats parties ne seront pas
@@ -244,8 +240,7 @@ adressée au dépositaire.
 Aviation
 
 Art. XII
-Sauf dans les cas prévus à l’art. XI, il ne peut être formulé aucune réserve à la
-présente Convention.
+Sauf dans les cas prévus à l’art. XI, il ne peut être formulé aucune réserve à la présente Convention.
 Art. XIII
 1. La présente Convention sera ouverte le 1er mars 1991 à Montréal à la signature
 des Etats participant à la Conférence internationale de droit aérien tenue à Montréal
@@ -292,7 +287,7 @@ la date d’entrée en vigueur de la présente Convention;
 RS 0.120
 RS 0.748.0
 
-Marquage des explosifs plastiques et en feuilles aux fins de détection
+Marquage des explosifs plastiques et en feuilles aux fins de détection. Conv.
 
 4.
 
@@ -315,12 +310,18 @@ Art. XV
 2. La dénonciation prendra effet cent quatre-vingt jours après la date à laquelle la
 notification aura été reçue par le dépositaire.
 En foi de quoi, les Plénipotentiaires soussignés, dûment autorisés, ont signé la présente Convention.
-Fait à Montréal, le premier jour du mois de mars de l’an mil neuf cent quatre-vingtonze, en un exemplaire original comprenant cinq textes faisant également foi,
-rédigés dans les langues française, anglaise, espagnole, russe et arabe.
+Fait à Montréal, le premier jour du mois de mars de l’an mil neuf cent quatre-vingtonze, en un exemplaire original comprenant cinq textes faisant également foi, rédigés dans les langues française, anglaise, espagnole, russe et arabe.
 
 (Suivent les signatures)
 
+7
+
+0.748.710.4
+
+Aviation
+
 Annexe technique
+
 1re Partie
 
 Description des explosifs
@@ -328,7 +329,8 @@ Description des explosifs
 I. Les explosifs visés au par. 1 de l’art. 1 de la présente Convention sont ceux qui:
 a)
 
-sont composés d’un ou plusieurs explosifs puissants qui, dans leur forme pure, ont une pression de vapeur de moins de 10–4 Pa à la température de
+sont composés d’un ou plusieurs explosifs puissants qui, dans leur forme
+pure, ont une pression de vapeur de moins de 10–4 Pa à la température de
 25 °C,
 
 b)
@@ -350,12 +352,6 @@ sont fabriqués, ou détenus, en quantité limitée pour laboratoire uniquement
 aux fins de travaux dûment autorisés de recherche, de développement ou
 d’essais d’explosifs nouveaux ou modifiés;
 
-7
-
-0.748.710.4
-
-Aviation
-
 b)
 
 sont fabriqués, ou détenus, en quantité limitée pour laboratoire uniquement
@@ -368,12 +364,15 @@ des fins dûment autorisées de sciences judiciaires, ou
 
 d)
 
-sont destinés à être incorporés ou sont incorporés en tant que partie intégrante dans des engins militaires dûment autorisés, sur le territoire de l’Etat de
-fabrication, dans les trois ans qui suivent l’entrée en vigueur de la présente
-Convention à l’égard dudit Etat. Les engins ainsi produits pendant cette période de trois ans sont considérés être des engins militaires dûment autorisés
-aux termes du par. 4 de l’art. IV de la présente Convention.
+sont destinés à être incorporés ou sont incorporés en tant que partie intégrante dans des engins militaires dûment autorisés, sur le territoire de l’Etat
+de fabrication, dans les trois ans qui suivent l’entrée en vigueur de la présente Convention à l’égard dudit Etat. Les engins ainsi produits pendant
+cette période de trois ans sont considérés être des engins militaires dûment
+autorisés aux termes du par. 4 de l’art. IV de la présente Convention.
 
 III. Dans la présente partie:
+
+8
+
 –
 
 par l’expression «dûment autorisé(e)s» employée aux al. a), b) et c) du
@@ -384,7 +383,11 @@ par. II, il faut entendre permis(es) par les dispositions législatives et régl
 l’expression «explosifs puissants» s’entend notamment de la cyclotétraméthylène-tétranitramine (octogène, HMX), du tétranitrate de pentaérythritol
 (penthrite, PETN) et de la cyclotriméthylènetrinitramine (hexogène, RDX).
 
+Marquage des explosifs plastiques et en feuilles aux fins de détection. Conv.
+
 2e Partie
+
+0.748.710.4
 
 Agents de détection
 
@@ -423,29 +426,17 @@ C6H12(NO2)2
 
 0,1 % en masse
 
-para-Mononitrotoluène
-(p-MNT)
-
-C7H7NO2
+para-Mononitrotoluène (p-MNT) C7H7NO2
 
 137
 
 0,5 % en masse
 
-ortho-Mononitrotoluène
-(o-MNT)
-
-C7H7NO2
+ortho-Mononitrotoluène (o-MNT) C7H7NO2
 
 137
 
 0,5 % en masse
-
-8
-
-Marquage des explosifs plastiques et en feuilles aux fins de détection
-
-0.748.710.4
 
 Tout explosif qui, de par sa composition naturelle, contient un des agents de détection désignés à une concentration égale ou supérieure à la concentration minimale
 requise, est considéré comme étant marqué.
@@ -456,7 +447,7 @@ requise, est considéré comme étant marqué.
 
 Aviation
 
-Champ d’application le 6 octobre 20114
+Champ d’application le 25 novembre 20154
 Etats parties
 
 Ratification
@@ -497,10 +488,9 @@ Chili a
 Chine
 Hong Kong a c
 Chypre a
+Colombie* a
+Congo (Brazzaville) a
 Corée (Sud)* b
-Costa Rica a
-Croatie a
-Cuba* a
 
 1er octobre
 1er décembre
@@ -636,30 +626,26 @@ Cuba* a
 
 22 mars
 20 septembre
+30 septembre
+5 février
 2 janvier
-17 juillet
-24 février
-30 novembre
 
 2001
 2002 A
+2013
+2015
 2002
-2005
-2005 A
-2001 A
 
 1er juillet
 19 novembre
+29 novembre
+6 avril
 3 mars
-10 septembre
-25 avril
-29 janvier
 
 1997
 2002
-2002
-2005
-2005
+2013
+2015
 2002
 
 4
@@ -668,17 +654,22 @@ Cuba* a
 
 Entrée en vigueur
 
-RO 2002 3555, 2004 1183, 2005 1615 5005, 2006 3581, 2008 21, 2009 2551 et 2012 395.
+RO 2002 3555, 2004 1183, 2005 1615 5005, 2006 3581, 2008 21, 2009 2551, 2012 395,
+2015 5995.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Marquage des explosifs plastiques et en feuilles aux fins de détection
+Marquage des explosifs plastiques et en feuilles aux fins de détection. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Costa Rica a
+Côte d’Ivoire a
+Croatie a
+Cuba* a
 Danemark a d
 Djibouti a
 Egypte a
@@ -704,6 +695,7 @@ Honduras* a
 Hongrie a
 Iles Marshall a
 Inde* b
+Iraq a
 Irlande a
 Islande a
 Italie a
@@ -719,12 +711,11 @@ Lettonie a
 Liban a
 Libye a
 Liechtenstein a
-Lituanie a
-Luxembourg a
-Macédoine a
-Madagascar a
-Malaisie* a
 
+17 juillet
+13 octobre
+24 février
+30 novembre
 5 octobre
 11 juin
 19 juillet
@@ -750,6 +741,7 @@ Malaisie* a
 11 janvier
 6 février
 16 novembre
+11 avril
 15 juillet
 24 mai
 26 septembre
@@ -765,16 +757,15 @@ Malaisie* a
 26 novembre
 10 octobre
 4 décembre
-21 novembre
-6 novembre
-21 septembre
-23 décembre
-27 novembre
 
 0.748.710.4
 
 Entrée en vigueur
 
+2005
+2015
+2005 A
+2001 A
 1998
 2004 A
 1993
@@ -800,6 +791,7 @@ Entrée en vigueur
 1994
 2003 A
 1999 A
+2014 A
 2003 A
 2002 A
 2002 A
@@ -815,12 +807,11 @@ Entrée en vigueur
 1997
 2002 A
 2002 A
-1996 A
-2006 A
-1998 A
-2003
-2007 A
 
+10 septembre
+12 décembre
+25 avril
+29 janvier
 4 décembre
 10 août
 21 juin
@@ -846,6 +837,7 @@ Entrée en vigueur
 21 juin
 7 avril
 15 janvier
+10 juin
 13 septembre
 23 juillet
 25 novembre
@@ -861,12 +853,11 @@ Entrée en vigueur
 21 juin
 9 décembre
 2 février
-21 juin
-5 janvier
-20 novembre
-21 février
-26 janvier
 
+2005
+2015
+2005
+2002
 1998
 2004
 1998
@@ -892,6 +883,7 @@ Entrée en vigueur
 1998
 2003
 2000
+2014
 2003
 2002
 2002
@@ -907,11 +899,6 @@ Entrée en vigueur
 1998
 2002
 2003
-1998
-2007
-1998
-2004
-2008
 11
 
 0.748.710.4
@@ -923,8 +910,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Lituanie a
+Luxembourg a
+Macédoine a
+Madagascar a
+Malaisie* a
+Malawi a
 Maldives a
 Mali a
 Malte a
@@ -961,59 +952,79 @@ Qatar a
 République dominicaine a
 République tchèque b
 Roumanie a
-Royaume-Uni b
-Guernesey
-Ile de Man
-Iles Cayman
-Iles Falkland
-Iles Vierges britanniques
-Jersey
-Montserrat
-Russie b
 
+21 novembre
+6 novembre
+21 septembre
+23 décembre
+27 novembre
+31 mars
 22 mars
-1999 A
-28 septembre 2000
-15 novembre 1994 A
+28 septembre
+15 novembre
 26 mai
-1999 A
 24 mai
-2011 A
 9 avril
-1992
-1er décembre 1997 A
+1er décembre
 14 mai
-1998 A
-22 septembre 1999 A
+22 septembre
 15 mars
-2006 A
-1er septembre 2004 A
+1er septembre
 3 avril
-2006 A
 10 janvier
-2006
 6 mars
-2009 A
 10 mai
-2002 A
-1er décembre 2009 A
+1er décembre
 9 juillet
-1992
-19 décembre 2003
-13 décembre 2001 A
+19 décembre
+13 décembre
 2 juillet
-2004 A
 9 juin
-1999 A
-30 novembre 2001 A
+30 novembre
 12 avril
-1996 A
 15 octobre
-2004 A
 4 mai
-1998
-30 novembre 2005
+30 novembre
 
+1996 A
+2006 A
+1998 A
+2003
+2007 A
+2014 A
+1999 A
+2000
+1994 A
+1999 A
+2011 A
+1992
+1997 A
+1998 A
+1999 A
+2006 A
+2004 A
+2006 A
+2006
+2009 A
+2002 A
+2009 A
+1992
+2003
+2001 A
+2004 A
+1999 A
+2001 A
+1996 A
+2004 A
+1998
+2005
+
+21 juin
+5 janvier
+20 novembre
+21 février
+26 janvier
+30 mai
 21 mai
 27 novembre
 21 juin
@@ -1041,6 +1052,12 @@ Russie b
 3 juillet
 30 novembre
 
+1998
+2007
+1998
+2004
+2008
+2014
 1999
 2000
 1998
@@ -1077,55 +1094,6 @@ Russie b
 9 mai
 25 mars
 21 septembre
-28 avril
-31 août
-31 août
-31 août
-31 août
-27 novembre
-31 août
-31 août
-19 septembre
-
-10 octobre
-21 juin
-15 février
-25 novembre
-8 décembre
-8 janvier
-7 juillet
-21 juin
-20 novembre
-21 juin
-30 octobre
-30 octobre
-30 octobre
-30 octobre
-26 janvier
-30 octobre
-30 octobre
-18 novembre
-
-2010
-1998
-2004
-2006
-2002
-1999
-2011
-1998
-1998
-1998
-1999
-1999
-1999
-1999
-2001
-1999
-1999
-2007
-
-12
 
 2010
 1996
@@ -1136,24 +1104,49 @@ Russie b
 2011 A
 1993 S
 1998 A
-1997
-1999
-1999
-1999
-1999
-2000
-1999
-1999
-2007
 
-Marquage des explosifs plastiques et en feuilles aux fins de détection
+10 octobre
+21 juin
+15 février
+25 novembre
+8 décembre
+8 janvier
+7 juillet
+21 juin
+20 novembre
+
+2010
+1998
+2004
+2006
+2002
+1999
+2011
+1998
+1998
+
+12
+
+Entrée en vigueur
+
+Marquage des explosifs plastiques et en feuilles aux fins de détection. Conv.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Royaume-Uni b
+Guernesey
+Ile de Man
+Iles Cayman
+Iles Falkland
+Iles Vierges britanniques
+Jersey
+Montserrat
+Russie b
 Saint-Kitts-et-Nevis a
+Saint-Marin a
 Saint-Vincent-et-les Grenadines* a
 Samoa a
 Sénégal a
@@ -1165,7 +1158,7 @@ Slovénie a
 Soudan a
 Sri Lanka a
 Suède b
-Suisse a
+Suisse b
 Suriname a
 Swaziland a
 Syrie* a
@@ -1181,10 +1174,18 @@ Turquie*
 Ukraine a
 Uruguay a
 Vanuatu a
-Yémen* a
-Zambie b
 
+28 avril
+31 août
+31 août
+31 août
+31 août
+27 novembre
+31 août
+31 août
+19 septembre
 9 mai
+16 décembre
 14 juillet
 9 juillet
 11 février
@@ -1212,24 +1213,22 @@ Zambie b
 18 mars
 14 juin
 25 janvier
-4 juillet
-31 mai
-
-*
-
-a
-b
-c
-
-d
-e
-f
 
 0.748.710.4
 
 Entrée en vigueur
 
+1997
+1999
+1999
+1999
+1999
+2000
+1999
+1999
+2007
 2002 A
+2014 A
 2010 A
 1998 A
 2004
@@ -1257,10 +1256,18 @@ Entrée en vigueur
 1999
 2001 A
 2006 A
-2007 A
-1995 A
 
+21 juin
+30 octobre
+30 octobre
+30 octobre
+30 octobre
+26 janvier
+30 octobre
+30 octobre
+18 novembre
 8 juillet
+14 février
 12 septembre
 7 septembre
 11 avril
@@ -1288,10 +1295,18 @@ Entrée en vigueur
 17 mai
 13 août
 26 mars
-2 septembre
-21 juin
 
+1998
+1999
+1999
+1999
+1999
+2001
+1999
+1999
+2007
 2002
+2015
 2010
 1998
 2004
@@ -1319,30 +1334,57 @@ Entrée en vigueur
 1999
 2001
 2006
-2007
-1998
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site internet de l’Organisation de l’aviation civile
-internationale (OACI): www.icao.int/secretariat/legal/pages/fr/individualStates_FR.aspx
-ou obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
-Cet Etat partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il n’est
-pas un Etat producteur.
-Cet Etat partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il est
-un Etat producteur.
-En vertu d’une déclaration de la République populaire de Chine du 22 mars 2001, la
-convention est applicable à la Région administrative spéciale (RAS) de Hong Kong à
-partir du 1er juillet 1997.
-La Convention n'est pas applicable aux Iles Féroé.
-La Convention n'est pas applicable aux Tokélaou.
-Pour le Royaume en Europe.
 
 13
 
 0.748.710.4
 
+Aviation
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Yémen* a
+Zambie b
+
+4 juillet
+31 mai
+
+*
+
+a
+b
+c
+
+d
+e
+f
+
 14
 
-Aviation
+Entrée en vigueur
+
+2007 A
+1995 A
+
+2 septembre 2007
+21 juin
+1998
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site internet de l’Organisation de l’aviation civile internationale
+(OACI): www.icao.int/secretariat/legal/pages/fr/individualStates_FR.aspx ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+Cet Etat partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il n’est
+pas un Etat producteur.
+Cet Etat partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il est un
+Etat producteur.
+En vertu d’une déclaration de la République populaire de Chine du 22 mars 2001, la convention est applicable à la Région administrative spéciale (RAS) de Hong Kong à partir du
+1er juillet 1997.
+La Convention n'est pas applicable aux Iles Féroé.
+La Convention n'est pas applicable aux Tokélaou.
+Pour le Royaume en Europe.
