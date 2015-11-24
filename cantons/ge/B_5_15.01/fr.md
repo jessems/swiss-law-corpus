@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2014-10-22"
-source: "https://www.lexfind.ch/tolv/171035/fr"
+version: "2015-11-25"
+source: "https://www.lexfind.ch/tolv/171037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -136,7 +136,7 @@ Art. 11D(32)Indemnités pour service de nuit, le samedi, le dimanche
 et les jours fériés
 1 Le travail accompli le samedi, le dimanche, les jours fériés ou la nuit, c'est‑à-dire entre 19 h et 6 h, en référence à l'article 7, alinéa 4, du règlement d'application de la loi générale
 relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999, donne droit à des indemnités.
-2 Le montant de ces indemnités est fixé à 7,55 F (valeur 2011) par heure.
+2 Le montant de ces indemnités est fixé à 7,55 francs (valeur 2011) par heure.
 Art. 12(11) Remplacement dans une fonction supérieure
 1 Le titulaire qui est occupé dans une fonction supérieure à la sienne a droit à une indemnité lorsque le remplacement est d’une durée supérieure à 30 jours de travail par année civile.
 L’indemnité n’est pas due si l’activité exercée dans la fonction supérieure rentre dans le cadre des obligations de service du titulaire. Ne sont prises en considération que les périodes
@@ -167,11 +167,11 @@ Art. 13E (4) Allocation à la naissance
 a) les deux conjoints travaillent à l’Etat de Genève, ou dans l’un de ses établissements publics médicaux, et que l’avis de naissance, dûment accompagné de la renonciation écrite
 de l’un des parents au versement de l’allocation, a été notifié; à défaut de renonciation écrite, l’allocation est versée par moitié au père et par moitié à la mère;
 b) seul l’un des conjoints travaille à l’Etat de Genève, ou dans l’un de ses établissements publics médicaux, et que l’avis de naissance a été notifié. (42)
-2 Le placement d’un enfant en vue d’adoption donne droit à une allocation d’accueil de 500 F le mois au cours duquel l’enfant est placé dans sa future famille et pour autant que l’enfant
-soit âgé de moins de 10 ans. Le versement de l’allocation d’accueil est soumis aux mêmes conditions que le versement de l’allocation à la naissance.(25)
+2 Le placement d’un enfant en vue d’adoption donne droit à une allocation d’accueil de 500 francs le mois au cours duquel l’enfant est placé dans sa future famille et pour autant que
+l’enfant soit âgé de moins de 10 ans. Le versement de l’allocation d’accueil est soumis aux mêmes conditions que le versement de l’allocation à la naissance.(25)
 Art. 13F(23) Prestations aux survivants
 L’allocation globale visée à l’article 22 de la loi, qui correspond à 3/13 du montant du salaire annuel, n’est pas soumise à la retenue AVS.
-Art. 13G(24) Indemnité prévue à l’article 23A de la loi
+Art. 13G(24)Indemnité prévue à l’article 23B de la loi (46)
 La liste des fonctions concernées est énoncée à l’annexe du présent règlement.
 Art. 14 Clause abrogatoire
 1 Le règlement concernant la classification des fonctions exercées dans l’administration cantonale, du 23 octobre 1964, est abrogé.
@@ -213,2697 +213,1518 @@ collective ou par analogie.
 Versement et calcul du 13 e salaire
 
 7 A titre transitoire durant les années 2009 et 2010, le 13 e salaire est versé en deux mensualités, la moitié avec le traitement de juin et l’autre moitié avec le traitement de décembre.
-ANNEXE (24)
-Liste des fonctions de cadres supérieurs, classe 27 et plus, avec responsabilités hiérarchiques
-
+ANNEXE (46)
+Liste des fonctions de cadres supérieurs, classe 27 et plus, avec responsabilités hiérarchiques pour les Hôpitaux universitaires de Genève
 N°
 
-1.
-
-Fonction /
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
 
 UO libellé
 
-libellé du poste (33)
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé
+
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé
+
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé
+
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé
+
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé
+
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé
+
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+AP – Service d'anesthésiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+AP – Service d'anesthésiologie
+
+Médecin chef de service
+
+AP – Service de pharmacologie et toxicologie clinique
+
+Médecin adjoint responsable d'unité
+
+AP – Service de pharmacologie et toxicologie clinique
+
+Médecin adjoint agrégé responsable d'unité
+
+AP – Service de pharmacologie et toxicologie clinique
+
+Médecin adjoint responsable d'unité
+
+15 AP – Service de pharmacologie et toxicologie clinique
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+
+Fonction /
+libellé du poste
+
+Médecin chef de service
+
+AP – Service de soins intensifs
+
+Médecin adjoint agrégé
+
+AP – Service de soins intensifs
+
+Médecin adjoint agrégé
+
+AP – Service de soins intensifs
+
+Médecin adjoint agrégé
+
+AP – Service de soins intensifs
+
+Médecin chef de service
+
+CH – Service de chirurgie cardiovasculaire
+
+Médecin adjoint agrégé
+
+CH – Service de chirurgie cardiovasculaire
+
+Médecin adjoint responsable d'unité
+
+CH – Service de chirurgie cardiovasculaire
+
+Médecin chef de service
+
+CH – Service de chirurgie maxillo-faciale et buccale
+
+Médecin adjoint agrégé responsable d'unité
+
+CH – Service de chirurgie maxillo-faciale et buccale
+
+Médecin chef de service
+
+CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint agrégé
 
 Classe de fonction
 
-Grand Conseil
-1.1
-1.2
-
-2.
-
-Secrétariat général
-
-Secrétaire général
-
-Secrétariat général
-
-Directeur
-
-32
-27(33)
-
-Pouvoir judiciaire
-2.1
-
-32
-
-Secrétariat général
-
-Secrétaire général
-
-Direction des finances
-
-Directeur
-
-Direction des systèmes d’informations
-
-Directeur
-
-Secrétariat général
-
-Directeur général des greffes
-
-29(43)
-
-Secrétariat général
-
-Directeur
-
-27(33)
-
-Secrétariat général
-
-Directeur RH
-
-27(33)
-
-2.7
-
-Direction de la logistique
-
-Directeur
-
-27(41)
-
-2.8
-
-Direction de la communication
-
-Directeur
-
-27(41)
-
-2.9
-
-Direction du Ministère public
-
-Directeur
-
-27(41)
-
-2.10
-
-Direction de la Cour de justice
-
-Directeur
-
-27(41)
-
-2.11
-
-Direction du Tribunal civil
-
-Directeur
-
-27(41)
-
-3.
-
-Département présidentiel(43)
-Secrétariat général
-
-Vice-chancelier
-
-32(31)
-
-Service du protocole
-
-Chef de service
-
-Direction des affaires juridiques
-
-Directeur
-
-Direction du support et des opérations de vote
-
-Directeur
-
-27(31)
-
-Groupe de confiance
-
-Responsable
-
-27(34)
-
-Protection des données et transparence
-
-Préposé
-
-31(34)
-
-Service des affaires extérieures et fédérales
-
-Directeur
-
-28(45)
-
-Direction générale de l’intérieur
-
-Directeur général
-
-29(45)
-
-2.2
-2.3
-2.4
-2.5
-2.6
-
-3.1
-3.2
-3.3
-3.4
-3.5
-3.6
-3.7
-3.8
-
-27(41)
 27
-
 27
-29
-
-3.9
-4.
-
-Office cantonal de la statistique
-
-Directeur
-
-29(45)
-
-Département des finances
-4.1
-4.2
-4.3
-4.4
-4.5
-4.6
-4.7
-4.8
-4.9
-
-4.10
-4.11
-4.12
-4.13
-4.14
-4.15
-4.16
-4.17
-4.18
-4.19
-4.20
-4.21
-4.22
-4.23
-4.24
-4.25
-5.
-
-32
-
-Secrétariat général
-
-Secrétaire général
-
-AFC – Direction de la perception
-
-Directeur
-
-OPE – Direction développement RH
-
-Directeur
-
-OPE – Direction administration et finances
-
-Directeur
-
-AFC – Direction du contrôle
-
-Directeur
-
-27(31)
-
-AFC – Direction des personnes physiques
-
-Directeur
-
-27(31)
-
-Administration fiscale cantonale
-
-Directeur général adjoint
-
-30(31)
-
-DGFE – Direction du budget
-
-Directeur
-
-27(31)
-
-AFC – Direction des personnes morales, titres et immobilier
-
-Directeur
-
-27(43)
-
-Administration fiscale cantonale
-
-Directeur général
-
-32(43)
-
-DGFE – Direction de la trésorerie générale
-
-Directeur
-
-27(43)
-
-Service d’audit interne de l’Etat de Genève
-
-Directeur
-
-30(44)
-
-Direction de l’organisation et de la sécurité de l’information
-
-Directeur
-
-28(43)
-
-OPE – Secteur santé du personnel de l'Etat
-
-Médecin adjoint B
-
-27(43)
-
-DGFE – Direction de la comptabilité générale de l'Etat
-
-Directeur
-
-28(43)
-
-Office du personnel de l’Etat
-
-Directeur général
-
-32(43)
-
-Direction générale des finances de l’Etat
-
-Directeur général
-
-32(43)
-
-DGFE – Centrale commune d'achats
-
-Directeur
-
-27(43)
-
-Office des poursuites
-
-Préposé
-
-28(43)
-
-Office des faillites
-
-Préposé
-
-28(43)
-
-Secrétariat général
-
-Directeur supports et organisation
-
-28(43)
-
-AFC – Direction du contrôle interne et des services généraux
-
-Directeur
-
-27(43)
-
-Direction générale de l’office des bâtiments
-
-Directeur général
-
-30(44)
-
-OBA – Direction de la gestion et valorisation
-
-Directeur
-
-27(43)
-
-AFC – Direction des affaires fiscales
-
-Directeur
-
-27(43)
-
+27
+27
 27
 27
 28
-
-Département de l'instruction publique, de la culture et du sport (28)
-5.1
-5.2
-5.3
-5.4
-5.5
-5.6
-5.7
-5.8
-5.9
-
-5.10
-5.11
-5.12
-5.13
-5.14
-5.15
-
-Secrétariat général
-
-Secrétaire général
-
-Direction générale de l’office de l’enfance et de la jeunesse (38)
-
-Directeur général
-
-Direction générale de l'office médico-pédagogique
-
-Directeur général
-
-Direction des finances
-
-Directeur
-
-Direction générale de l'office pour l'orientation, la formation professionnelle et continue
-
-Directeur général
-
-Direction de l’organisation et de la sécurité de l’information et du service écoles-médias Directeur
-
-32
+28
+28
+28
 30
-30(31)
+27
+28
+27
+30
+27
+27
+27
+30
+27
+27
+30
+28
+30
+27
+
+26
+27
+28
 29
 30
-28(31)
-27
-
-Service de santé de l’enfance et de la jeunesse (38)
-
-Directeur
-
-Service de la recherche en éducation
-
-Directeur
-
-Service de protection des mineurs
-
-Directeur
-
-27
-
-Direction des ressources humaines
-
-Directeur
-
-28(31)
-
-Direction générale de l'enseignement postobligatoire
-
-Directeur général
-
-Direction générale de l’enseignement obligatoire
-
-Directeur général
-
-Unité des Hautes écoles
-
-Directeur
-
-Unité de l’harmonisation scolaire
-
-Directeur
-
-Direction générale de l'enseignement obligatoire
-
-Directeur général adjoint
-
-28
-
-30
-31(43)
-27
-32
-30(43)
-
-Direction des affaires juridiques
-
-Directeur
-
-27(43)
-
-Direction du contrôle interne et de la gestion des risques
-
-Directeur
-
-27(43)
-
-Secrétariat général
-
-Secrétaire adjoint 3
-
-27(43)
-
-Secrétariat général
-
-Secrétaire général
-
-32(36)
-
-Corps de police
-
-Chef de la police
-
-33(36)
-
-Corps de police
-
-Commandant de gendarmerie
-
-29(36)
-
-Section gardiens de prison
-
-Directeur prison
-
-28(36)
-
-Corps de police
-
-Chef du commissariat de police
-
-28(36)
-
-Office cantonal de la détention
-
-Directeur général
-
-31(43)
-
-Direction de l’organisation, sécurité de l’information et logistique
-
-Directeur
-
-27(36)
-
-Corps de police
-
-Chef de la police de sécurité internationale – PSI
-
-29(36)
-
-Gendarmerie
-
-Commandant remplaçant
-
-27(43)
-
-Police judiciaire
-
-Chef de la police judiciaire remplaçant
-
-27(43)
-
-Corps de police
-
-Chef d’état-major
-
-28(43)
-
-Corps de police
-
-Chef des services généraux – Police
-
-28(43)
-
-Office cantonal de la population et des migrations
-
-Directeur général
-
-29(43)
-
-Corps de police
-
-Chef de la police remplaçant
-
-31(43)
-
-Corps de police
-
-Chef de la police judiciaire
-
-29(43)
-
-Direction des finances
-
-Directeur
-
-28(43)
-
-Direction générale des systèmes d'information (DGSI)
-
-Directeur général
-
-31(43)
-
-DGSI – Sécurité de l’information et événements spéciaux
-
-Directeur
-
-27(43)
-
-DGSI – Services aux clients
-
-Directeur
-
-27(43)
-
-DGSI – Infrastructures
-
-Directeur
-
-27(43)
-
-DGSI – Services à l’utilisateur
-
-Directeur
-
-27(43)
-
-Corps de police
-
-Chef des opérations
-
-30(43)
-
-Corps de police
-
-Chef du centre des opérations et planification
-
-27(43)
-
-Office cantonal de la protection de la population et des affaires militaires
-
-Directeur général
-
-29(43)
-
-6.25
-
-Direction juridique
-
-Directeur
-
-27(43)
-
-6.26
-
-DGSI – Direction générale des systèmes d'information
-
-Directeur général adjoint
-
-28(45)
-
-OCIRT
-
-Directeur général
-
-27(43)
-
-Service du commerce – Direction
-
-Directeur
-
-28(45)
-
-6.29
-
-Service de la promotion économique
-
-Directeur
-
-28(45)
-
-6.30
-
-Office cantonal de la détention
-
-Directeur
-
-28(45)
-
-6.31
-
-Office cantonal de la détention
-
-Directeur
-
-27(45)
-
-7.
-
-Département de l’aménagement, du logement et de l’énergie (43)
-
-5.16
-5.17
-5.18
-6.
-
-Département de la sécurité et de l’économie (43)
-6.1
-6.2
-6.3
-6.4
-6.5
-6.6
-6.7
-6.8
-6.9
-
-6.10
-6.11
-6.12
-6.13
-6.14
-6.15
-6.16
-6.17
-6.18
-6.19
-6.20
-6.21
-6.22
-6.23
-6.24
-
-6.27
-6.28
-
-7.1
-7.2
-7.3
-7.4
-7.5
-
-32
-
-Secrétariat général
-
-Secrétaire général
-
-Office de l'urbanisme
-
-Directeur des autorisations de construire
-
-27(35)
-
-Office cantonal du logement et de la planification foncière
-
-Directeur général
-
-28(35)
-
-Direction financière
-
-Directeur
-
-27(35)
-
-Office du patrimoine et des sites
-
-Directeur général
-
-28(35)
-
-Office du registre foncier et de la mensuration officielle
-
-Directeur général
-
-28(45)
-
-Office de l'urbanisme
-
-Directeur du développement urbain – rive droite
-
-27(43)
-
-Office de l'urbanisme
-
-Directeur planification directrice cantonale et régionale
-
-27(43)
-
-Office de l'urbanisme
-
-Directeur général
-
-30(43)
-
-7.10
-
-Office de l'urbanisme
-
-Directeur du développement urbain – rive gauche
-
-27(45)
-
-7.11
-
-Office cantonal de l’énergie
-
-Directeur général
-
-27(45)
-
-7.12
-
-Office du registre foncier et de la mensuration officielle
-
-Directeur de la mensuration officielle
-
-27(45)
-
-8.
-
-Département de l’environnement, des transports et de l’agriculture (43)
-
-7.6
-7.7
-7.8
-7.9
-
-8.1
-8.2
-8.3
-8.4
-8.5
-8.6
-8.7
-8.8
-8.9
-8.10
-8.11
-8.12
-8.13
-8.14
-8.15
-8.16
-8.17
-8.18
-8.19
-8.20
-9.
-
-32
-
-Secrétariat général
-
-Secrétaire général
-
-Direction générale des transports
-
-Directeur général
-
-30(28)
-
-Direction générale des transports
-
-Directeur régional secteur Rhône-Arve
-
-27(35)
-
-Direction générale des transports
-
-Directeur régional secteur Lac-Rhône
-
-27(35)
-
-SG – Service des finances
-
-Directeur
-
-27(43)
-
-Direction générale de la nature et du paysage
-
-Directeur général
-
-28(43)
-
-SG – Service de géomatique et de l’organisation de l’information
-
-Directeur
-
-27(43)
-
-Direction générale de l’eau
-
-Directeur général
-
-28(43)
-
-Direction générale de l’agriculture
-
-Directeur général
-
-28(43)
-
-Direction générale des transports
-
-Directeur planification
-
-27(43)
-
-Direction générale des transports
-
-Directeur des transports collectifs
-
-27(43)
-
-Direction générale des transports
-
-Directeur régional secteur Arve-Lac
-
-27(43)
-
-Direction générale de la nature et du paysage
-
-Directeur des espaces naturels
-
-27(43)
-
-Direction générale de l'environnement
-
-Directeur général
-
-29(43)
-
-Service de géologie, sols et déchets
-
-Directeur
-
-27(43)
-
-Direction générale du génie civil
-
-Directeur général
-
-30(43)
-
-Direction générale du génie civil
-
-Directeur de la voirie cantonale
-
-27(43)
-
-Direction générale du génie civil
-
-Directeur
-
-28(43)
-
-Direction générale du génie civil
-
-Directeur
-
-27(43)
-
-Direction générale des véhicules
-
-Directeur général
-
-28(43)
-
-Département de l’emploi, des affaires sociales et de la santé (43)
-9.1
-9.2
-9.3
-9.4
-9.5
-9.6
-9.7
-9.8
-9.9
-
-9.10
-9.11
-9.12
-9.13
-
-32
-
-Secrétariat général
-
-Secrétaire général
-
-Direction générale de l'action sociale
-
-Directeur politiques d’insertion
-
-Service des prestations complémentaires
-
-Directeur
-
-28(26)
-
-Secrétariat général
-
-Directeur administratif et financier
-
-28(35)
-
-Service du contrôle interne
-
-Directeur
-
-28(26)
-
-Direction générale de l'action sociale
-
-Directeur assurances sociales et handicap
-
-Service financier
-
-Directeur
-
-Office cantonal de l'emploi
-
-Directeur général
-
-Direction générale de l'action sociale
-
-Directeur général
-
-Secrétariat général
-
-Directeur des systèmes d'information
-
-27(43)
-
-Office cantonal de l'emploi
-
-Directeur ORP
-
-27(43)
-
-Direction générale de la santé
-
-Directeur général
-
-31(43)
-
-Direction générale de la santé
-
-Médecin cantonal
-
-28(43)
-
-27
-
-27
-28
-30
 31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
 
-9.14
-9.15
-9.16
-9.17
-9.18
+CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint agrégé
+CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint agrégé
+CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint responsable d'unité
+CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint agrégé responsable d'unité
+CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint agrégé responsable d'unité
+CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint responsable d'unité
+CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin chef de service
+CH-Service de chirurgie plastique et reconstruction esthétique
 
-Service du pharmacien cantonal
+Médecin chef de service
 
-Pharmacien cantonal
+CH – Service de chirurgie thoracique
 
-28(43)
+Médecin adjoint agrégé responsable d'unité
 
-Service de la planification et du réseau de soins
+CH – Service de chirurgie thoracique
 
-Directeur
+Médecin chef de service
 
-27(43)
+CH – Service de chirurgie viscérale
 
-Service de la consommation et des affaires vétérinaires
+Médecin adjoint agrégé
 
-Chimiste cantonal
+CH – Service de chirurgie viscérale
 
-29(43)
+Médecin adjoint agrégé
 
-Service de la consommation et des affaires vétérinaires
+CH – Service de chirurgie viscérale
 
-Chimiste cantonal adjoint
+Médecin adjoint agrégé
 
-27(43)
+CH – Service de chirurgie viscérale
 
-Service de la consommation et des affaires vétérinaires
+Médecin adjoint agrégé
 
-Vétérinaire cantonal
+CH – Service de chirurgie viscérale
 
-28(43)
+Médecin adjoint agrégé responsable d'unité
 
-Université
+CH – Service de chirurgie viscérale
 
-Secrétaire général
+Médecin adjoint agrégé responsable d'unité
 
-29(39)
+CH – Service de chirurgie viscérale
 
-Université
+Médecin chef de service
 
-Directeur technologies info et communication
+CH – Service de gestion du département de chirurgie
 
-Université
+Médecin adjoint responsable d'unité
 
-Directeur ressources humaines UNI
+CH – Service d'urologie
 
-28(27)
+Médecin chef de service
 
-Université
+DER – Direction de l'enseignement et de la recherche
 
-Directeur financier Université
-
-28(27)
-
-Université
-
-Directeur de la promotion et de la communication de l'université
-
-27(27)
-
-Université
-
-Directeur des affaires juridiques université
-
-27(29)
-
-Université
-
-Directeur de la division des étudiants et de la formation
-
-28(31)
-
-HES-SO Genève
-
-Directeur général
-
-31(45)
-
-Haute école de santé
-
-Directeur d'école de la HES-SO Genève
-
-29(45)
-
-Haute école de gestion et d'information documentaire
-
-Directeur d'école de la HES-SO Genève
-
-Haute école d'art et de design
-
-Directeur d'école de la HES-SO Genève
-
-29(45)
-
-Haute école du paysage, d'ingénierie et d'architecture
-
-Directeur d'école de la HES-SO Genève
-
-29(45)
-
-Haute école en travail social
-
-Directeur d'école de la HES-SO Genève
-
-29(45)
-
-Haute école de musique
-
-Directeur d'école de la HES-SO Genève
-
-29(45)
-
-HES-SO Genève
-
-Directeur financier
-
-27(45)
-
-10.(43) Université de Genève
-10.1
-10.2
-10.3
-10.4
-10.5
-10.6
-10.7
-
-27
-
-11.(43) Haute école spécialisée de Suisse occidentale – Genève (HES-SO Genève) (45)
-11.1
-11.2
-11.3
-
-11.4
-11.5
-11.6
-11.7
-11.8
-
-29(45)
-
-12.(43) Hospice général
-12.1
-12.2
-12.3
-12.4
-12.5
-12.6
-
-12.7
-
-Direction
-
-Directeur général
-
-Direction
-
-Secrétaire général
-
-Action sociale
-
-Directeur
-
-Aide aux requérants d'asile et établissements
-
-Directeur
-
-Finances
-
-Directeur
-
-Ressources humaines
-
-Directeur
-
-Service SI
-
-Responsable des systèmes d'information
-
-31
-28
-28
-28
-27
-27
-27(41)
-
-13.(43) Etablissements publics pour l’intégration
-13.1
-
-Direction
-
-Directeur général
-
-30
-
-14.(43) EMS publics
-14.1
-
-Maison de Vessy
-
-Directeur général
-
-27
-
-15.(43) Office cantonal des assurances sociales
-15.1
-15.2
-15.3
-
-15.4
-
-Direction
-
-Directeur général
-
-30(29)
-
-CCGC
-
-Directeur
-
-29(29)
-
-Finances
-
-Directeur
-
-27(34)
-
-Direction
-
-Directeur adjoint
-
-27(41)
-
-16.(43) Hôpitaux universitaires de Genève
-16.1
-16.2
-16.3
-16.4
-16.5
-
-DG – Direction générale
-
-Directeur général adjoint
-
-DG – Direction générale
-
-Adjoint du directeur général
-
-DG – Direction générale
-
-Directeur des projets et organisation
-
-AI – Audit interne
-
-Directeur de l’audit interne
+Médecin chef de service
 
 DM – Direction médicale
 
-Médecin – chef de service – directeur médical
+Médecin adjoint agrégé
 
-32
-28
-27
-28
-28
+DM – Direction médicale
 
-16.6
-16.7
-16.8
-16.9
-16.10
-16.11
-16.12
-16.13
-16.14
-16.15
-16.16
-16.17
-16.18
-16.19
-16.20
-16.21
-16.22
-16.23
-16.24
-16.25
-16.26
-16.27
-16.28
-16.29
-16.30
-16.31
-16.32
-16.33
-16.34
-16.35
-16.36
-16.37
-16.38
-16.39
-16.40
-16.41
-16.42
-16.43
-16.44
-16.45
-16.46
-16.47
-16.48
-16.49
-16.50
-16.51
+Médecin adjoint agrégé responsable d'unité
 
-SG – Secrétariat général
+DM – Direction médicale
 
-Secrétaire général
+Médecin adjoint agrégé responsable d'unité
 
-DS – Direction des soins
+DM – Direction médicale
 
-Directeur des soins
+Médecin chef de service
 
-CAIB – Centrale d'achats
+DM – Service d'épidémiologie clinique
 
-Directeur de la centrale d’achats
+Médecin chef de service
 
-DIG – Direction DIG
+DM – Service prévention et contrôle de l'infection
 
-Directeur division de l’informatique
+Médecin chef de service
 
-DAEF – Direction des affaires économiques et financières
+DM – Centre plaie et cicatrisation
 
-Directeur du DAEF
+Médecin responsable de centre
 
-DRH – Direction des ressources humaines
-
-Directeur des ressources humaines
-
-DLS – Direction de la logistique des soins
-
-Directeur de la logistique des soins
-
-DEXP – Département d'exploitation
-
-Directeur du département d’exploitation
-
-SG – Service – Gestion antenne BI
-
-Secrétaire général adjoint
-
-DS – Directeur et adjoints
-
-Directeur adjoint des soins
-
-DS – Directeur et adjoints
-
-Directeur adjoint des soins
-
-DSP – Staff secteur privé
-
-Directeur du secteur privé
-
-DRH – Médecine d'entreprise
-
-Chef de service santé du personnel
-
-DRH – gestion centre de formation
-
-Directeur centre de formation
-
-DIG – Direction DIG
-
-Directeur adjoint DIG
-
-DLS – Administration service pharmacie
+DO – Directions des opérations
 
 Pharmacien chef
 
-ME – Service d'angiologie et d'hémostase non-conso
-
-Médecin chef de service
-
-CH – Clinique d'orthopédie n-c
-
-Médecin chef de service
-
-AP – Service d'anesthésiologie « AR »
-
-Médecin chef de service
-
-NS – Rééducation – « INV »
-
-Médecin chef de service
-
-RA – Médecine nucléaire
-
-Médecin chef de service
-
-MGL – Iccc-encadrement
-
-Médecin chef de service
-
-GO – Service de gynécologie NC
-
-Médecin chef de service
-
-PE – Service de pédiatrie
-
-Médecin chef de service
-
-MC – Chefs de clinique
-
-Médecin chef de service
-
-PS – Direction départ. psy
-
-Médecin chef de service
-
-RG – Gestion du département
-
-Médecin chef de service
-
-SETE – Service technique-staff
-
-Chef de service technique
-
-SEC – Service études et constructions
-
-Chef du service projets constructions
-
-DM – Unité qualité des soins
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-DM – Unité de prévention et contrôle de l'infection
+EA – Service d'accueil et urgences pédiatriques
 
 Médecin adjoint agrégé
 
-DM – Gestion épidémiologie clinique
+EA – Service d'accueil et urgences pédiatriques
 
 Médecin chef de service
 
-DAEF – SC-Comptabilités
-
-Responsable comptabilités
-
-DIG – Unité applicatifs de développement
-
-Responsable unité développement
-
-DIG – Unité architecture technique
-
-Responsable unité architecture technique
-
-AP - Psychopharmacologie clinique
+EA – Service de chirurgie pédiatrique
 
 Médecin adjoint agrégé
 
-AP – Unité d'anesthésie chir. ambulatoire
-
-Médecin adjoint agrégé
-
-AP – un anest pédiatrie
-
-Médecin adjoint agrégé resp. d’unité
-
-AP – Clinique des soins intensifs
+EA – Service de chirurgie pédiatrique
 
 Médecin chef de service
 
-AP – Secteur chirurgie cardio-vasculaire et thorac.
+EA – Service de développement et de croissance
 
 Médecin adjoint agrégé
 
-AP – Secteur chirurgie digestive et urologie
-
-Médecin adjoint agrégé
-
-AP – Secteur chirurgie digestive et urologie
-
-Médecin adjoint agrégé
-
-AP – Secteur chirurgie orthopédique
-
-Médecin adjoint agrégé
-
-CH – Clinique de chirurgie cardio-vasculaire n-c
+EA – Service de développement et de croissance
 
 Médecin chef de service
 
-CH – Policlinique des services de chirurgie n-c
+EA – Service de néonatalogie et soins intensifs
+
+Médecin adjoint agrégé
+
+EA – Service de néonatalogie et soins intensifs
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de néonatalogie et soins intensifs
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de néonatalogie et soins intensifs
 
 Médecin chef de service
 
-CH – Clinique de chirurgie viscérale n-c
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé
+
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de pédiatrie générale
 
 Médecin chef de service
 
-31
-30
-30
-30
-31
-30
-28
-30
-27
-27
-27
-27
-28
-30
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-28
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-27
-28
-28
-28
-
-16.52
-16.53
-16.54
-16.55
-16.56
-16.57
-16.58
-16.59
-16.60
-16.61
-16.62
-16.63
-16.64
-16.65
-16.66
-16.67
-16.68
-16.69
-16.70
-16.71
-16.72
-16.73
-16.74
-16.75
-16.76
-16.77
-16.78
-16.79
-16.80
-16.81
-16.82
-16.83
-16.84
-16.85
-16.86
-16.87
-16.88
-16.89
-16.90
-16.91
-16.92
-16.93
-16.94
-16.95
-16.96
-16.97
-
-CH – Clinique d'urologie n-c
-
-Médecin chef de service
-
-CH – Unité de proctologie n-c
-
-Médecin adjoint agrégé resp. d’unité
-
-CH – Unité de transplantation n-c
-
-Médecin chef de service
-
-CH – Unité d'orthopédie et de traumatologie du spo
-
-Médecin adjoint agrégé resp. d’unité
-
-CH – Gestion service de chirurgie plastique et reco
-
-Médecin chef de service
-
-CH – Clinique de chirurgie viscérale n-c
-
-Médecin adjoint agrégé
-
-CH – Administration, centre des admissions et de f
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-CH – Clinique d'orthopédie n-c
-
-Médecin adjoint agrégé
-
-CH – Clinique d'orthopédie n-c
-
-Médecin adjoint agrégé
-
-CH – Unité de chirurgie thoracique n-c
-
-Médecin adjoint agrégé
-
-CH – Clinique de chirurgie viscérale n-c
-
-Médecin adjoint agrégé
-
-CH – Clinique de chirurgie viscérale n-c
-
-Médecin adjoint agrégé
-
-CH – Unité de transplantation n-c
-
-Médecin adjoint agrégé
-
-CH – Gestion service de chirurgie maxillo-faciale
-
-Médecin adjoint agrégé
-
-MGL – Laboratoire central de bactériologie
-
-Médecin adjoint agrégé resp. d’unité
-
-MGL – Dermatologie – « INV »
-
-Médecin chef de service
-
-MGL – Spc-unité de pathologie gastro-entérologie
-
-Médecin chef de service
-
-MGL – Laboratoire d'hématologie spéciale
-
-Médecin adjoint agrégé resp. d’unité
-
-MGL – Service de génétique médicale NC
-
-Médecin chef de service
-
-MGL – Laboratoire national de référence d'histocom
-
-Médecin adjoint agrégé resp. d’unité
-
-MGL – Spc-unité de cytopathologie
-
-Médecin adjoint agrégé resp. d’unité
-
-MGL – Laboratoire d'hémostase
-
-Médecin adjoint agrégé resp. d’unité
-
-MGL – Laboratoire central de sérologie transfusion
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-MGL – Laboratoire central de virologie
-
-Médecin adjoint agrégé resp. d’unité
-
-MGL – Unité de génétique psychiatrique
-
-Médecin adjoint agrégé
-
-MGL – Laboratoire d'immunologie et allergologie cl
-
-Médecin adjoint agrégé
-
-MGL – Spc-unité de neuropathologie
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-MGL – Laboratoire des agents infectieux
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-RG – EM SMIR Beau‑Séjour
-
-Médecin chef de service
-
-RG – Etat-major SMIR 3 – Chêne
-
-Médecin chef de service
-
-RG – Médecins – Service de gériatrie
-
-Médecin adjoint agrégé resp. d’unité
-
-RG – EM – Service des soins continus
-
-Médecin chef de service
-
-RG – Voie grise CH
-
-Médecin adjoint agrégé resp. d’unité
-
-RG – Etat-major maladies osseuses
-
-Médecin chef de service
-
-RG – Etat-major service de gériatrie
-
-Médecin chef de service
-
-RG – Médecins – Service de gériatrie
-
-Médecin adjoint agrégé
-
-RG – Cabinet dentaire Trois-Chêne
-
-Médecin adjoint agrégé resp. d’unité
-
-RG – Médecins – SMIR Trois-Chêne
-
-Médecin adjoint agrégé
-
-RG – Médecins – Service des maladies osseuses
-
-Médecin adjoint agrégé
-
-RG – Projets départementaux transversaux
-
-Médecin adjoint agrégé
-
-PE – Div. de néonatologie et S.I. de pédiatrie
-
-Médecin chef de service
-
-PE – UM/Unité de néphrologie pédiatrique
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – Service d'accueil et d'urgences pédiatriques
-
-Médecin chef de service
-
-PE – Service du développement et de la croissance
-
-Médecin chef de service
-
-PE – UM/Unité d'onco-hématologie pédiatrique
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – UM/Unité d'orthopédie pédiatrique
-
-Médecin chef de service
-
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-
-16.98
-16.99
-16.100
-16.101
-16.102
-16.103
-16.104
-16.105
-16.106
-16.107
-16.108
-16.109
-16.110
-16.111
-16.112
-16.113
-16.114
-16.115
-16.116
-16.117
-16.118
-16.119
-16.120
-
-PE – Unité de soins intensifs
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – Service SPEA staff
-
-Médecin chef de service
-
-PE – Santé jeunes
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – Unité d’immuno-vaccinologie
-
-Médecin adjoint agrégé resp. d’unité
-
-PE – Allergologie
-
-Médecin adjoint agrégé
-
-PE – UM/Unité de néonatologie
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-PE – Unités d'endocrinologie et diabétologie pédia
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-PE – Gestion psychiatrie enfant / adolescent
-
-Médecin adjoint agrégé
-
-PE – Unité de crise
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-PE – Unité d'hospitalisation
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-PE – Unité de guidance infantile
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-PE – Unité de liaison
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-GO – Service d'obstétrique NC
-
-Médecin chef de service
-
-GO – Service de gynécologie NC
-
-Médecin adjoint agrégé resp. d’unité
-
-GO – Service de gynécologie NC
-
-Médecin adjoint agrégé resp. d’unité
-
-GO – Service d'obstétrique NC
-
-Médecin adjoint agrégé resp. d’unité
-
-GO – Service d'obstétrique NC
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-GO – Service d'obstétrique NC
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-GO – Service de gynécologie NC
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-RA – Radiologie générale et oncologique
-
-Médecin chef de service
-
-RA – Informatique médicale
-
-Médecin adjoint agrégé resp. d’unité
-
-RA – Radio-oncologie
-
-Médecin chef de service
-
-RA – Informatique médicale
-
-Médecin chef de service
-
-16.121 RA – Neuroradiologie
-16.122
-16.123
-16.124
-16.125
-16.126
-16.127
-16.128
-16.129
-16.130
-16.131
-16.132
-16.133
-16.134
-16.135
-16.136
-16.137
-16.138
-16.139
-16.140
-16.141
-16.142
-16.143
-
-Médecin adjoint agrégé resp. d’unité
-
-RA – Radiologie générale et oncologique
-
-Médecin adjoint agrégé resp. d’unité
-
-RA – Radiologie générale et oncologique
-
-Médecin adjoint agrégé resp. d’unité
-
-RA – Radio-pédiatrie
-
-Médecin adjoint agrégé resp. d’unité
-
-RA – Radiologie générale et oncologique
-
-Médecin adjoint agrégé resp. d’unité
-
-MC – Service d'enseignement thérapeutique pour maladie
-
-Médecin chef de service
-
-MC – Direction/administration – SU
-
-Médecin chef de service
-
-MC – Unité de médecine interne d'accueil et d'urge
-
-Médecin adjoint agrégé resp. d’unité
-
-MC – Direction / administration
-
-Médecin chef de service
-
-MC – Unité d'urgences pré-hospitalières et de réan
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-MC – Consultations interdiscipl. méd. prév., violen
-
-Médecin adjoint agrégé
-
-MC – Unité de chirurgie d'accueil et d'urgences
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-MC – Direction / enseignement
-
-Médecin adjoint resp. d’unité + univ.
-
-MC – Unité de médecine forensique
-
-Médecin adjoint agrégé
-
-MC – Expertises psychiatriques
-
-Médecin adjoint agrégé
-
-ME – Service d'oncologie
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Service de rhumatologie
-
-Médecin chef de service
-
-ME – service de gastro-entérologie et d'hépatologie
-
-Médecin chef de service
-
-ME – Unité SIDA
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Service des maladies infectieuses
-
-Médecin chef de service
-
-ME – Cardiologie
-
-Médecin chef de service
-
-ME – Néphrologie
-
-Médecin chef de service
-
-ME – Hématologie
-
-Médecin chef de service
-
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-
-16.144
-16.145
-16.146
-16.147
-16.148
-16.149
-16.150
-16.151
-16.152
-16.153
-16.154
-16.155
-16.156
-16.157
-16.158
-16.159
-16.160
-16.161
-16.162
-16.163
-16.164
-16.165
-16.166
-16.167
-16.168
-16.169
-16.170
-16.171
-16.172
-16.173
-16.174
-16.175
-16.176
-16.177
-16.178
-16.179
-16.180
-16.181
-16.182
-16.183
-16.184
-16.185
-16.186
-16.187
-16.188
-16.189
-
-ME – Service de médecine interne générale
-
-Médecin chef de service
-
-ME – Endocrinologie
-
-Médecin chef de service
-
-ME – Unité de nutrition
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Service de pneumologie
-
-Médecin chef de service
-
-ME – Cardiologie invasive
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Unité d'onco-chirurgie
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Service d'oncologie
-
-Médecin chef de service
-
-ME – Service d'immunologie et d'allergologie
-
-Médecin chef de service
-
-ME – Unité d'électrophysiologie cardiaque
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Service d'angiologie et d'hémostase non-conso
-
-Médecin adjoint agrégé
-
-ME – Unité d'électrophysiologie cardiaque
-
-Médecin adjoint agrégé
-
-ME – Hématologie
-
-Médecin adjoint agrégé
-
-ME – Service d'oncologie
-
-Médecin adjoint agrégé
-
-ME – Service de gastro-entérologie et d'hépatologie
-
-Médecin adjoint agrégé
-
-ME – Service de rhumatologie
-
-Médecin adjoint agrégé
-
-ME – Service de gastro-entérologie et d'hépatologie
-
-Médecin adjoint agrégé
-
-ME – Service de gastro-entérologie et d'hépatologie
-
-Médecin adjoint agrégé
-
-ME – Service de rhumatologie
-
-Médecin adjoint agrégé
-
-ME – Unité hémato-oncologie 5FL
-
-Médecin adjoint agrégé
-
-ME – Service de pneumologie
-
-Médecin adjoint agrégé
-
-ME – Service de médecine interne générale
-
-Médecin adjoint agrégé
-
-ME – Hématologie
-
-Médecin adjoint agrégé
-
-ME – Centre transf. sanguine
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-ME – Service de gastro-entérologie et d'hépatologie
-
-Médecin adjoint agrégé
-
-ME – Service de médecine interne générale
-
-Médecin adjoint agrégé
-
-ME – Endocrinologie
-
-Médecin adjoint agrégé
-
-ME – Service d'angiologie et d'hémostase non-conso
-
-Médecin adjoint agrégé
-
-ME – Néphrologie
-
-Médecin adjoint agrégé
-
-ME – Service de gastro-entérologie et d'hépatologie
-
-Médecin adjoint agrégé
-
-ME – Service des maladies infectieuses
-
-Médecin adjoint agrégé
-
-NS – Ophtalmologie – « INV »
-
-Médecin chef de service
-
-NS – Neurologie – « INV »
-
-Médecin chef de service
-
-NS – ORL – « INV »
-
-Médecin chef de service
-
-NS – Neurochirurgie – « INV »
-
-Médecin chef de service
-
-NS – Unité d'évaluation préchirurgicale de l'épile
-
-Médecin adjoint agrégé resp. d’unité
-
-NS – Ophtalmologie – « INV »
-
-Médecin adjoint agrégé resp. d’unité
-
-NS – Policlinique de neurologie
-
-Médecin adjoint agrégé resp. d’unité
-
-NS – Policlinique de neurologie
-
-Médecin adjoint agrégé resp. d’unité
-
-NS – Unité d'ENMG simple
-
-Médecin adjoint agrégé resp. d’unité
-
-NS – Unité de myologie
-
-Médecin chef de service
-
-NS – Unité de neuropsychologie
-
-Médecin adjoint agrégé resp. d’unité
-
-NS – Ophtalmologie – « INV »
-
-Médecin adjoint agrégé
-
-NS – Neurologie – « INV »
-
-Médecin adjoint agrégé
-
-NS – Neurologie – « INV »
-
-Médecin adjoint agrégé
-
-NS – Neurologie – « INV »
-
-Médecin adjoint agrégé
-
-PS – Unité de psychopathologie morphologique
-
-Médecin chef de service
-
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-
-16.190
-16.191
-16.192
-16.193
-16.194
-16.195
-16.196
-16.197
-16.198
-16.199
-16.200
-16.201
-16.202
-16.203
-16.204
-16.205
-16.206
-16.207
-16.208
-16.209
-16.210
-16.211
-16.212
-
-28
-
-PS – Gestion psychiatrie de liaison
-
-Médecin chef de service
-
-PS – Gestion de psychiatrie pénitentiaire
-
-Médecin adjoint agrégé resp. d’unité
-
-PS – Gestion psychiatrie adulte
-
-Médecin chef de service
-
-PS – Gestion secteur Jonction
-
-Médecin adjoint agrégé resp. d’unité
-
-PS – Gestion secteur 1 (Eaux-Vives)
-
-Médecin adjoint agrégé resp. d’unité
-
-PS – Gestion secteur Pâquis
-
-Médecin adjoint agrégé resp. d’unité
-
-PS – Gestion psychiatrie adulte
-
-Médecin adjoint agrégé
-
-PS – Gestion service abus de substances
-
-Médecin chef de service
-
-PS – Neuro-imagerie psychiatrique
-
-Médecin adjoint agrégé resp. d’unité
-
-PS – Gestion UPDM
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-PS – Gestion unités hospitalières psyger
-
-Médecin adjoint agrégé
-
-PS – Consultation gynécologie psychosomatique et s
-
-Médecin adjoint agrégé
-
-PS – Gestion secteur Servette
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-PS – Programme bipolaire
-
-Médecin adjoint agrégé
-
-PS – Unité de psychopathologie morphologique
-
-Médecin adjoint agrégé
-
-APSI – Service des soins intensifs
-
-Médecin adjoint agrégé
-
-27(27)
-
-NEUCLI – ORL
-
-Médecin adjoint agrégé
-
-27(27)
-
-DRG – Service de médecine palliative
-
-Médecin adjoint agrégé
-
-27(27)
-
-DMPCR – UAUP-Service des urgences
+EA – Service de psychiatrie de l'enfant et de l'adolescent
 
 Médecin adjoint responsable d'unité
 
-27(27)
-
-RA – Radiologie générale et oncologique
+EA – Service de psychiatrie de l'enfant et de l'adolescent
 
 Médecin adjoint responsable d'unité
 
-27(27)
-
-Direction de la communication et du marketing
-
-Directeur de la communication et du marketing
-
-29(33)
-
-Direction de l'analyse médico-économique
-
-Directeur de l'analyse médico-économique
-
-30(33)
-
-Direction de la direction des opérations
-
-Directeur de la direction des opérations
-
-30(33)
-
-Médical
-
-Médecin-chef
-
-28(39)
-
-Direction
-
-Directeur
-
-29(34)
-
-Médical
-
-Médecin-chef
-
-28(39)
-
-Direction
-
-Directeur
-
-29(34)
-
+27
+27
+27
+28
+28
+27
+30
+30
+28
+30
+27
+27
+27
+27
+28
+28
+30
+27
+30
+30
+27
+28
+28
+30
+30
+30
+30
+30
+27
+30
+27
+30
+27
+30
+27
+28
+28
+30
+27
 28
 28
 28
 28
+30
+27
+27
+
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+
+EA – Service de psychiatrie de l'enfant et de l'adolescent
+
+Médecin adjoint responsable d'unité
+
+EA – Service de psychiatrie de l'enfant et de l'adolescent
+
+Médecin adjoint responsable d'unité
+
+EA – Service de psychiatrie de l'enfant et de l'adolescent
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de psychiatrie de l'enfant et de l'adolescent
+
+Médecin adjoint responsable d'unité
+
+EA – Service de psychiatrie de l'enfant et de l'adolescent
+
+Médecin chef de service
+
+EA – Service des spécialités pédiatriques
+
+Médecin adjoint agrégé
+
+EA – Service des spécialités pédiatriques
+
+Médecin adjoint agrégé
+
+EA – Service des spécialités pédiatriques
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service des spécialités pédiatriques
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service des spécialités pédiatriques
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service des spécialités pédiatriques
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service des spécialités pédiatriques
+
+Médecin chef de service
+
+EA – Service d'orthopédie pédiatrique
+
+Médecin adjoint agrégé
+
+EA – Service d'orthopédie pédiatrique
+
+Médecin chef de service
+
+GL – Service de médecine de laboratoire
+
+Médecin adjoint agrégé responsable d'unité
+
+GL – Service de médecine de laboratoire
+
+Médecin chef de service
+
+GL – Service de médecine génétique
+
+Médecin adjoint agrégé responsable d'unité
+
+GL – Service de médecine génétique
+
+Médecin chef de service
+
+GL – Service de pathologie clinique
+
+Médecin adjoint responsable d'unité
+
+GL – Service de pathologie clinique
+
+Médecin adjoint agrégé responsable d'unité
+
+GL – Service de pathologie clinique
+
+Médecin adjoint agrégé responsable d'unité
+
+GL – Service de pathologie clinique
+
+Médecin adjoint agrégé responsable d'unité
+
+GL – Service de pathologie clinique
+
+Médecin adjoint responsable d'unité
+
+GL – Service de pathologie clinique
+
+Médecin chef de service
+
+GO – Service de gynécologie
+
+Médecin adjoint agrégé
+
+GO – Service de gynécologie
+
+Médecin adjoint agrégé responsable d'unité
+
+GO – Service de gynécologie
+
+Médecin adjoint responsable d'unité
+
+GO – Service de gynécologie
+
+Médecin adjoint agrégé responsable d'unité
+
+GO – Service de gynécologie
+
+Médecin chef de service
+
+GO – Service d'obstétrique
+
+Médecin adjoint responsable d'unité
+
+GO – Service d'obstétrique
+
+Médecin adjoint agrégé responsable d'unité
+
+GO – Service d'obstétrique
+
+Médecin adjoint responsable d'unité
+
+GO – Service d'obstétrique
+
+Médecin adjoint agrégé responsable d'unité
+
+GO – Service d'obstétrique
+
+Médecin adjoint agrégé responsable d'unité
+
+GO – Service d'obstétrique
+
+Médecin chef de service
+
+IM – Service de cybersanté et télémédecine
+
+Médecin chef de service
+
+IM – Service de médecine nucléaire
+
+Médecin chef de service
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin chef de service
+
+27
+27
+28
+27
+30
+27
+27
 28
 28
+28
+28
+30
+27
+30
+28
+30
+28
+30
+27
+28
+28
+28
+27
+30
+27
+28
+27
+28
+30
+27
+28
+27
+28
+28
+30
+30
+30
+27
+28
+27
+28
+28
+28
+27
+28
+30
+
+118
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
+134
+135
+136
+137
+138
+139
+140
+141
+142
+143
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+
+IM – Service de radio‑oncologie
+
+Médecin chef de service
+
+IM – Service des sciences de l'information médicale
+
+Médecin chef de service
+
+IM – Service neuro‑diagnostique et neuro‑interventionnel
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service neuro‑diagnostique et neuro‑interventionnel
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service neuro‑diagnostique et neuro‑interventionnel
+
+Médecin chef de service
+
+MC – Centre universitaire romand de médecine légale
+
+Médecin adjoint agrégé
+
+MC – Centre universitaire romand de médecine légale
+
+Médecin adjoint agrégé
+
+MC – Centre universitaire romand de médecine légale
+
+Médecin adjoint agrégé responsable d'unité
+
+MC – Service d'enseignement thérapeutique pour maladies chroniques
+
+Médecin adjoint agrégé
+
+MC – Service d'enseignement thérapeutique pour maladies chroniques
+
+Médecin adjoint agrégé
+
+MC – Service d'enseignement thérapeutique pour maladies chroniques
+
+Médecin chef de service
+
+MC – Service de médecine de premier recours
+
+Médecin adjoint agrégé
+
+MC – Service de médecine de premier recours
+
+Médecin adjoint agrégé responsable d'unité
+
+MC – Service de médecine de premier recours
+
+Médecin adjoint responsable d'unité
+
+MC – Service de médecine de premier recours
+
+Médecin adjoint agrégé responsable d'unité
+
+MC – Service de médecine de premier recours
+
+Médecin adjoint agrégé responsable d'unité
+
+MC – Service de médecine de premier recours
+
+Médecin adjoint agrégé responsable d'unité
+
+MC – Service de médecine de premier recours
+
+Médecin chef de service
+
+MC – Service de médecine et psychiatrie pénitentiaires
+
+Médecin adjoint responsable d'unité
+
+MC – Service de médecine tropicale et humanitaire
+
+Médecin chef de service
+
+MC – Service de médecine pénitentiaire
+
+Médecin chef de service
+
+MC – Service des urgences
+
+Médecin adjoint responsable d'unité
+
+MC – Service des urgences
+
+Médecin adjoint responsable d'unité
+
+MC – Service des urgences
+
+Médecin adjoint agrégé responsable d'unité
+
+MC – Service des urgences
+
+Médecin chef de service
+
+MIRG – Service de gériatrie
+
+Médecin adjoint agrégé
+
+MIRG – Service de gériatrie
+
+Médecin adjoint agrégé
+
+MIRG – Service de gériatrie
+
+Médecin adjoint agrégé
+
+MIRG – Service de gériatrie
+
+Médecin adjoint agrégé
+
+MIRG – Service de gériatrie
+
+Médecin adjoint agrégé responsable d'unité
+
+MIRG – Service de gériatrie
+
+Médecin chef de service
+
+MIRG – Service de gériatrie
+
+Médecin dentiste adjoint agrégé responsable d'unité
+
+MIRG – Service de médecine interne et réhabilitation
+
+Médecin adjoint agrégé
+
+MIRG – Service de médecine interne et réhabilitation
+
+Médecin chef de service
+
+MIRG – Service de médecine interne et réhabilitation
+
+Médecin chef de service
+
+MIRG – Service de médecine interne générale
+
+Médecin adjoint agrégé
+
+MIRG – Service de médecine interne générale
+
+Médecin adjoint agrégé
+
+MIRG – Service de médecine interne générale
+
+Médecin adjoint agrégé
+
+NS – Service de neurochirurgie
+
+Médecin chef de service
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé responsable d'unité
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé responsable d'unité
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé responsable d'unité
+
+30
+30
+28
+28
+30
+27
+27
+28
+27
+27
+30
+27
+28
+27
+28
+28
+28
+30
+27
+30
+30
+27
+27
+28
+30
+27
+27
+27
+27
+28
+30
+28
+27
+30
+30
+27
+27
+27
+30
+27
+27
+27
+27
+28
+28
+28
+
+164
+165
+166
+167
+168
+169
+170
+171
+172
+173
+174
+175
+176
+177
+178
+179
+180
+181
+182
+183
+184
+185
+186
+187
+188
+189
+190
+191
+192
+193
+194
+195
+196
+197
+198
+199
+200
+201
+202
+203
+204
+205
+206
+207
+208
+209
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé responsable d'unité
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé responsable d'unité
+
+NS – Service de neurologie
+
+Médecin adjoint agrégé responsable d'unité
+
+NS – Service de neurologie
+
+Médecin chef de service
+
+NS – Service de neuro‑rééducation
+
+Médecin adjoint agrégé
+
+NS – Service de neuro‑rééducation
+
+Médecin chef de service
+
+NS – Service d'ophtalmologie
+
+Médecin adjoint agrégé
+
+NS – Service d'ophtalmologie
+
+Médecin chef de service
+
+NS – Service ORL et chirurgie cervico-faciale
+
+Médecin adjoint responsable d'unité
+
+NS – Service ORL et chirurgie cervico-faciale
+
+Médecin adjoint agrégé responsable d'unité
+
+NS – Service ORL et chirurgie cervico-faciale
+
+Médecin adjoint agrégé responsable d'unité
+
+NS – Service ORL et chirurgie cervico-faciale
+
+Médecin adjoint responsable d'unité
+
+NS – Service ORL et chirurgie cervico-faciale
+
+Médecin adjoint agrégé responsable d'unité
+
+NS – Service ORL et chirurgie cervico-faciale
+
+Médecin chef de service
+
+PS – Direction et gestion
+
+Médecin adjoint agrégé
+
+PS – Direction et gestion
+
+Médecin chef de service
+
+PS – Service d'addictologie
+
+Médecin adjoint agrégé
+
+PS – Service d'addictologie
+
+Médecin adjoint responsable d'unité
+
+PS – Service d'addictologie
+
+Médecin chef de service
+
+PS – Service de psychiatrie de liaison et d’intervention de crise
+
+Médecin chef de service
+
+PS – Service de psychiatrie générale
+
+Médecin adjoint responsable d'unité
+
+PS – Service de psychiatrie générale
+
+Médecin adjoint responsable d'unité
+
+PS – Service de psychiatrie générale
+
+Médecin adjoint responsable d'unité
+
+PS – Service de psychiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+PS – Service de psychiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+PS – Service de psychiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+PS – Service de psychiatrie générale
+
+Médecin adjoint responsable d'unité
+
+PS – Service de psychiatrie générale
+
+Médecin adjoint responsable d'unité
+
+PS – Service de psychiatrie générale
+
+Médecin chef de service
+
+PS – Service des spécialités psychiatriques
+
+Médecin adjoint agrégé
+
+PS – Service des spécialités psychiatriques
+
+Médecin adjoint agrégé
+
+PS – Service des spécialités psychiatriques
+
+Médecin adjoint agrégé responsable d'unité
+
+PS – Service des spécialités psychiatriques
+
+Médecin adjoint agrégé responsable d'unité
+
+RMP – Service de médecine palliative
+
+Médecin chef de service
+
+SM – Service d'angiologie et Hémostase
+
+Médecin adjoint agrégé
+
+SM – Service d'angiologie et Hémostase
+
+Médecin adjoint agrégé
+
+SM – Service d'angiologie et Hémostase
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service d'angiologie et Hémostase
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service de cardiologie
+
+Médecin adjoint agrégé
+
+SM – Service de cardiologie
+
+Médecin adjoint agrégé
+
+SM – Service de cardiologie
+
+Médecin adjoint agrégé
+
+SM – Service de cardiologie
+
+Médecin adjoint agrégé
+
+SM – Service de cardiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service de cardiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service de cardiologie
+
+Médecin chef de service
+
+SM – Service de dermatologie et vénérologie
+
+Médecin adjoint agrégé
+
+28
+28
+28
+30
+27
+30
+27
+30
+27
+28
+28
+27
+28
+30
+27
+30
+27
+27
+30
+30
+27
+27
+27
+28
+28
+28
+27
+27
+30
+27
+27
+28
+28
+30
+27
+27
 28
 28
 27
 27
 27
 27
+28
+28
+30
+27
+
+210
+211
+212
+213
+214
+215
+216
+217
+218
+219
+220
+221
+222
+
+223
+224
+225
+226
+227
+228
+229
+230
+231
+232
+233
+234
+235
+236
+237
+238
+239
+240
+241
+242
+243
+244
+245
+246
+247
+248
+249
+250
+251
+252
+
+SM – Service de dermatologie et vénérologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service de dermatologie et vénérologie
+
+Médecin chef de service
+
+SM – Service de gastro‑entérologie et hépatologie
+
+Médecin adjoint agrégé
+
+SM – Service de gastro‑entérologie et hépatologie
+
+Médecin adjoint agrégé
+
+SM – Service de gastro‑entérologie et hépatologie
+
+Médecin adjoint responsable d'unité
+
+SM – Service de gastro‑entérologie et hépatologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service de gastro‑entérologie et hépatologie
+
+Médecin chef de service
+
+SM – Service de néphrologie
+
+Médecin adjoint agrégé
+
+SM – Service de néphrologie
+
+Médecin adjoint agrégé
+
+SM – Service de néphrologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service de néphrologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service de néphrologie
+
+Médecin chef de service
+
+SM – Service de pneumologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service de pneumologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service de pneumologie
+
+Médecin chef de service
+
+SM – Service de rhumatologie
+
+Médecin adjoint agrégé
+
+SM – Service de rhumatologie
+
+Médecin adjoint agrégé
+
+SM – Service de rhumatologie
+
+Médecin chef de service
+
+SM – Service d'endocrinologie, diabétologie, hypertension et nutrition
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service d'endocrinologie, diabétologie, hypertension et nutrition
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service d'endocrinologie, diabétologie, hypertension et nutrition
+
+Médecin chef de service
+
+SM – Service des maladies infectieuses
+
+Médecin adjoint agrégé
+
+SM – Service des maladies infectieuses
+
+Médecin adjoint agrégé
+
+SM – Service des maladies infectieuses
+
+Médecin adjoint agrégé
+
+SM – Service des maladies infectieuses
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service des maladies infectieuses
+
+Médecin chef de service
+
+SM – Service des maladies osseuses
+
+Médecin adjoint agrégé
+
+SM – Service des maladies osseuses
+
+Médecin adjoint agrégé
+
+SM – Service des maladies osseuses
+
+Médecin chef de service
+
+SM – Service d'hématologie
+
+Médecin adjoint agrégé
+
+SM – Service d'hématologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service d'hématologie
+
+Médecin adjoint responsable d'unité
+
+SM – Service d'hématologie
+
+Médecin adjoint responsable d'unité
+
+SM – Service d'hématologie
+
+Médecin chef de service
+
+SM – Service d'immunologie et d'allergologie
+
+Médecin adjoint agrégé
+
+SM – Service d'immunologie et d'allergologie
+
+Médecin adjoint responsable d'unité
+
+SM – Service d'immunologie et d'allergologie
+
+Médecin chef de service
+
+SM – Service d'oncologie
+
+Médecin adjoint agrégé
+
+SM – Service d'oncologie
+
+Médecin adjoint responsable d'unité
+
+SM – Service d'oncologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service d'oncologie
+
+Médecin adjoint agrégé responsable d'unité
+
+SM – Service d'oncologie
+
+Médecin chef de service
+
+DSI – Informatique médicale
+
+Médecin informaticien
+
+28
+30
 27
 27
+27
+28
+30
+27
+27
+28
+28
+30
+28
 
-17.(43) Clinique de Joli-Mont
-17.1
-17.2
-
-18.(43) Clinique genevoise de Montana
-18.1
-18.2
-
-19.(43) Institution de maintien, d’aide et de soins à domicile (37)
-19.1
-
-IMAD(37)
-
-Directeur général
-
-31
-
-19.2
-
-IMAD(37)
-
-Secrétaire général
-
-19.3
-
-IMAD(37)
-
-Directeur financier
-
-27(43)
-
-19.4
-
-IMAD(37)
-
-Directeur des pratiques professionnelles
-
-27(43)
-
-19.5
-
-IMAD(37)
-
-Directeur des ressources humaines
-
-27(43)
-
-19.6
-
-IMAD(37)
-
-Directeur des prestations
-
-30(43)
-
-19.7
-
-IMAD(37)
-
-Directeur de l'exploitation
-
-27(43)
-
-19.8
-
-IMAD(37)
-
-Directeur-adjoint des prestations
-
-27(43)
-
-29
-
-20.(43) Fondation pour les terrains industriels de Genève
-20.1
-20.2
-
-31
-
-Direction
-
-Directeur
-
-Finances, contrôle interne, ressources humaines et communication
-
-Responsable financier et administratif
-
-27(28)
-
-Secrétaire général
-
-27(31)
-
-21.(43) Fondation genevoise pour l'animation socioculturelle(31)
-21.1
-
-FASe
+28
+30
+27
+27
+30
+28
+28
+30
+27
+27
+27
+28
+30
+27
+27
+30
+27
+28
+27
+27
+30
+27
+27
+30
+27
+27
+28
+28
+30
+27
 
 RSG
 
@@ -3050,6 +1871,8 @@ a. : annexe (3.8, 4.9 ( d. : 4.10-4.23 >>
 15.10.2014
 a. : annexe (3.7 (d. : 3.8-3.10 >> 3.7-3.9), 6.28 (d. : 6.29-6.32 >> 6.28-6.31) 7.10
 (d. : 7.11-7.13 >> 7.10-7.12))
+46. n.t. : 13G (note), annexe
+18.11.2015
 
 01.02.1982
 
@@ -3105,3 +1928,5 @@ Modifications et commentaire :
 
 01.06.2014
 22.10.2014
+
+25.11.2015
