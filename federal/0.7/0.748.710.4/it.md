@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convenzione del 1° marzo 1991 sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento (con All.)"
 lang: "it"
-version: "2011-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20111006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20111006-it-pdf-a.pdf"
+version: "2015-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20151125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20151125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 giugno 19942
 Ratificata dalla Svizzera con strumento depositato il 3 aprile 1995
 Entrata in vigore per la Svizzera il 21 giugno 1998
 
-(Stato 6 ottobre 2011)
+(Stato 25 novembre 2015)
 
 Gli Stati contraenti alla presente Convenzione,
 consapevoli delle incidenze degli atti di terrorismo sulla sicurezza nel mondo,
@@ -113,7 +113,7 @@ Convenzione.
 
 2
 
-Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento. Conv.
 
 0.748.710.4
 
@@ -196,7 +196,7 @@ esprimere il loro consenso in modo da essere vincolati dalle disposizioni dell�
 
 4
 
-Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento. Conv.
 
 0.748.710.4
 
@@ -276,7 +276,7 @@ relativa all’aviazione civile internazionale4 (Chicago, 1944).
 RS 0.120
 RS 0.748.0
 
-Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento. Conv.
 
 0.748.710.4
 
@@ -326,6 +326,7 @@ redatti in lingua araba, francese, inglese, russa e spagnola.
 Aviazione
 
 Allegato tecnico
+
 Parte prima: Descrizione degli esplosivi
 I. Gli esplosivi di cui al paragrafo 1 dell’articolo I della presente Convenzione sono
 i seguenti:
@@ -384,7 +385,7 @@ paragrafo II, significa «autorizzato(i) dalle disposizioni legislative e regola
 l’espressione «potenti esplosivi» significa in particolar modo la ciclotetrametilene-tetranitramina (ottogeno, HMX), il tetranitrato di pentaeritrolo
 (pentrite, PETN) e la ciclotrimetilene-trinitramina (esogeno, RDX).
 
-Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento. Conv.
 
 0.748.710.4
 
@@ -452,12 +453,17 @@ fattori di rilevamento designati, in concentrazione pari o superiore alla concen
 
 10
 
-Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento. Conv.
 
 0.748.710.4
 
-Campo d'applicazione il 6 ottobre 20115
+Campo d’applicazione il 25 novembre 20155
 Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione
+di successione (S)
 
 Afghanistana
 Albaniaa
@@ -493,14 +499,9 @@ Cilea
 Cina
 Hong Konga c
 Ciproa
+Colombia* a
+Congo (Brazzaville)a
 Corea (Sud)* b
-
-5
-
-Ratifica
-Adesione (A)
-Dichiarazione
-di successione (S)
 
 1° ottobre
 20 ottobre
@@ -533,6 +534,8 @@ di successione (S)
 4 novembre
 25 marzo
 2 agosto
+
+5
 
 Entrata in vigore
 
@@ -567,12 +570,6 @@ Entrata in vigore
 2002 A
 1993 S
 2000
-
-22 marzo
-2001
-20 settembre 2002 A
-2 gennaio
-2002
 
 30 novembre
 19 dicembre
@@ -638,21 +635,39 @@ Entrata in vigore
 1998
 2000
 
-1° luglio
-1997
-19 novembre 2002
-3 marzo
+22 marzo
+2001
+20 settembre 2002 A
+30 settembre 2013
+5 febbraio
+2015
+2 gennaio
 2002
 
-RU 2002 3555, 2004 1183, 2005 1615 5005, 2006 3581, 2008 21, 2009 2551 e 2012 395.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+1° luglio
+19 novembre
+29 novembre
+6 aprile
+3 marzo
+
+1997
+2002
+2013
+2015
+2002
+
+RU 2002 3546, 2004 1183, 2005 1615 5005, 2006 3581, 2008 21, 2009 2551, 2012 395 e
+2015 5995
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 11
 
 0.748.710.4
 
 Aviazione
+
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -661,8 +676,7 @@ di successione (S)
 
 Entrata in vigore
 
-Stati partecipanti
-
+Costa d’Avorioa
 Costa Ricaa
 Croaziaa
 Cuba* a
@@ -693,6 +707,7 @@ Guineaa
 Guyanaa
 Honduras* a
 India* b
+Iraqa
 Irlandaa
 Islandaa
 Isole Marshalla
@@ -705,6 +720,8 @@ Lesothoa
 Lettoniaa
 Libanoa
 
+13 ottobre
+2015
 17 luglio
 2005
 24 febbraio 2005 A
@@ -751,6 +768,8 @@ Libanoa
 13 dicembre 2007 A
 18 febbraio 2004
 16 novembre 1999 A
+11 aprile
+2014 A
 15 luglio
 2003 A
 24 maggio
@@ -770,6 +789,7 @@ Libanoa
 1999 A
 26 novembre 1997
 
+12 dicembre
 10 settembre
 25 aprile
 29 gennaio
@@ -800,6 +820,7 @@ Libanoa
 11 febbraio
 18 aprile
 15 gennaio
+10 giugno
 13 settembre
 23 luglio
 7 aprile
@@ -814,6 +835,7 @@ Libanoa
 
 12
 
+2015
 2005
 2005
 2002
@@ -844,6 +866,7 @@ Libanoa
 2008
 2004
 2000
+2014
 2003
 2002
 2003
@@ -856,9 +879,18 @@ Libanoa
 1999
 1998
 
-Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento. Conv.
+
+0.748.710.4
 
 Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione
+di successione (S)
+
+Entrata in vigore
 
 Libiaa
 Liechtensteina
@@ -866,6 +898,7 @@ Lituaniaa
 Lussemburgoa
 Macedoniaa
 Madagascara
+Malawia
 Malaysia* a
 Maldivea
 Malia
@@ -901,15 +934,7 @@ Regno Unitob
 Guernesey
 Isola di Man
 Isole Caimane
-
-0.748.710.4
-
-Ratifica
-Adesione (A)
-Dichiarazione
-di successione (S)
-
-Entrata in vigore
+Isole Falkland
 
 10 ottobre
 2002 A
@@ -918,6 +943,8 @@ Entrata in vigore
 6 novembre 2006 A
 21 settembre 1998 A
 23 dicembre 2003
+31 marzo
+2014 A
 27 novembre 2007 A
 22 marzo
 1999 A
@@ -959,6 +986,7 @@ Entrata in vigore
 5 gennaio
 20 novembre
 21 febbraio
+30 maggio
 26 gennaio
 21 maggio
 27 novembre
@@ -988,6 +1016,7 @@ Entrata in vigore
 2007
 1998
 2004
+2014
 2008
 1999
 2000
@@ -1023,6 +1052,7 @@ Entrata in vigore
 31 agosto
 31 agosto
 31 agosto
+31 agosto
 
 10 ottobre
 29 gennaio
@@ -1033,6 +1063,7 @@ Entrata in vigore
 8 dicembre
 8 gennaio
 21 giugno
+30 ottobre
 30 ottobre
 30 ottobre
 30 ottobre
@@ -1049,6 +1080,7 @@ Entrata in vigore
 1999
 1999
 1999
+1999
 
 2010
 2001 A
@@ -1059,6 +1091,7 @@ Entrata in vigore
 2002 A
 1998 A
 1997
+1999
 1999
 1999
 1999
@@ -1076,7 +1109,6 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
-Isole Falkland
 Isole Vergini britanniche
 Jersey
 Montserrat
@@ -1085,6 +1117,7 @@ Russiab
 Saint Kitts e Nevisa
 Saint Vincent e Grenadine* a
 Samoaa
+San Marinoa
 Seicellea
 Senegala
 Serbiaa
@@ -1117,7 +1150,6 @@ Uruguaya
 Uzbekistana
 Vanuatua
 
-31 agosto
 27 novembre
 31 agosto
 31 agosto
@@ -1126,6 +1158,7 @@ Vanuatua
 9 maggio
 14 luglio
 9 luglio
+16 dicembre
 14 agosto
 11 febbraio
 22 giugno
@@ -1162,7 +1195,6 @@ Vanuatua
 
 Entrata in vigore
 
-1999
 2000
 1999
 1999
@@ -1171,6 +1203,7 @@ Entrata in vigore
 2002 A
 2010 A
 1998 A
+2014 A
 2003 A
 2004
 2006 A
@@ -1203,7 +1236,6 @@ Entrata in vigore
 1999 A
 2006 A
 
-30 ottobre
 26 gennaio
 30 ottobre
 30 ottobre
@@ -1212,6 +1244,7 @@ Entrata in vigore
 8 luglio
 12 settembre
 7 settembre
+14 febbraio
 13 ottobre
 11 aprile
 21 agosto
@@ -1244,7 +1277,6 @@ Entrata in vigore
 8 agosto
 26 marzo
 
-1999
 2001
 1999
 1999
@@ -1253,6 +1285,7 @@ Entrata in vigore
 2002
 2010
 1998
+2015
 2003
 2004
 2006
@@ -1285,7 +1318,7 @@ Entrata in vigore
 1999
 2006
 
-Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
+Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento. Conv.
 
 Stati partecipanti
 
@@ -1322,9 +1355,10 @@ Entrata in vigore
 1998
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese o francese,
-può essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/secretariat/legal/pages/fr/individualStates_FR.aspx oppure ottenuto
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int >Secretariat >Legal >TreatyCollection oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
 Conformemente al par. 2 dell’art.XIII della Conv., questo Stato Parte dichiara di non
 essere uno Stato produttore.
 Conformemente al par. 2 dell’art. XIII della Conv. questo Stato Parte dichiara di essere

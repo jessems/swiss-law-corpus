@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Übereinkommen vom 1. März 1991 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens (mit Anhang)"
 lang: "de"
-version: "2011-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20111006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20111006-de-pdf-a.pdf"
+version: "2015-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20151125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20151125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19942
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. April 1995
 In Kraft getreten für die Schweiz am 21. Juni 1998
 
-(Stand am 6. Oktober 2011)
+(Stand am 25. November 2015)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein der Folgen terroristischer Handlungen für die internationale Sicherheit,
@@ -60,6 +60,7 @@ Luftfahrt
 in Anerkennung der Rolle, die der Rat der Internationalen Zivilluftfahrt-Organisation bei der Ausarbeitung des Übereinkommens gespielt hat, sowie seiner Bereitschaft, Aufgaben im Zusammenhang mit der Durchführung des Übereinkommens zu
 übernehmen,
 sind wie folgt übereingekommen:
+
 Art. I
 Im Sinne dieses Übereinkommens
 1.
@@ -101,7 +102,7 @@ Hoheitsgebiet zu verbieten und zu verhindern.
 
 2
 
-Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens. Übereink.
 
 0.748.710.4
 
@@ -176,7 +177,7 @@ erhebt, auf, die Kommission zu konsultieren.
 
 4
 
-Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens. Übereink.
 
 0.748.710.4
 
@@ -253,7 +254,7 @@ ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 
 6
 
-Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens. Übereink.
 
 0.748.710.4
 
@@ -313,6 +314,7 @@ SR 0.748.0
 Luftfahrt
 
 Technischer Anhang
+
 Teil 1: Beschreibung der Sprengstoffe
 I. Die in Artikel I Absatz l bezeichneten Sprengstoffe sind solche
 a)
@@ -368,7 +370,7 @@ umfasst der Begriff «hochbrisante Stoffe», ohne darauf beschränkt zu sein,
 Cyclotetramethylen-tetranitramin (HMX, Oktogen), Pentaerythrit-tetranitrat
 (PETN, Nitropenta) und Cyclotrimethylen-trinitramin (RDX, Hexogen).
 
-Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens. Übereink.
 
 0.748.710.4
 
@@ -433,13 +435,14 @@ Jeder Sprengstoff, der als Ergebnis seiner üblichen Herstellung einen der aufge
 
 Luftfahrt
 
-Geltungsbereich am 6. Oktober 20115
+Geltungsbereich am 25. November 20155
 Vertragsstaaten
 
 Ratifikation
-Beitritt (B)
 
 Inkrafttreten
+
+Beitritt (B)
 
 Afghanistana
 Ägyptena
@@ -470,6 +473,7 @@ Chilea
 China
 Hongkonga c
 Costa Ricaa
+Côte d’Ivoirea
 Dänemarka d
 Deutschlandb
 Dominikanische Republika
@@ -479,6 +483,9 @@ El Salvadora
 Eritreaa
 Estlanda
 Fidschia
+5
+
+10
 
 1. Oktober 2003
 19. Juli
@@ -546,8 +553,7 @@ Fidschia
 2008
 21. Juni
 1998
-15. Oktober
-2005
+15. Oktober 2005
 11. November 2002
 7. April
 2002
@@ -555,8 +561,7 @@ Fidschia
 2007
 29. Mai
 2004
-25. Oktober
-2005
+25. Oktober 2005
 2. April
 2002
 2. Juli
@@ -566,13 +571,13 @@ Fidschia
 7. September 2009
 7. November 1999
 5. September 2004
-1. Oktober
-2000
+1. Oktober 2000
 
 22. März
 2001
 17. Juli
 2005
+13. Oktober 2015
 5. Oktober 1998
 17. Dezember 1998
 9. Mai
@@ -591,6 +596,7 @@ Fidschia
 1. Juli
 1997
 10. September 2005
+12. Dezember 2015
 4. Dezember 1998
 15. Februar
 1999
@@ -608,24 +614,20 @@ Fidschia
 1998
 10. September 2008
 
-5
+AS 2002 3555, 2004 1183, 2005 1615 5005, 2006 3581, 2008 21, 2009 2551, 2012 395
+und 2015 5995. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-10
-
-AS 2002 3555, 2004 1183, 2005 1615 5005, 2006 3581, 2008 21, 2009 2551 und 2012
-395. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
-
-0.748.710.4
-
-Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens. Übereink.
 
 Vertragsstaaten
 
 Ratifikation
-Beitritt (B)
+
+0.748.710.4
 
 Inkrafttreten
+
+Beitritt (B)
 
 Finnlandb
 Frankreichb
@@ -639,6 +641,7 @@ Guineaa
 Guyanaa
 Honduras* a
 Indien* b
+Iraka
 Irlanda
 Islanda
 Italiena
@@ -653,6 +656,8 @@ Kasachstana
 Katara
 Keniaa
 Kirgisistana
+Kolumbien* a
+Kongo (Brazzaville)a
 Korea (Süd-)* b
 Kroatiena
 Kuba* a
@@ -665,13 +670,8 @@ Liechtensteina
 Litauena
 Luxemburga
 Madagaskara
+Malawia
 Malaysia* a
-Maledivena
-Malia
-Maltaa
-Marokkoa
-Marshallinselna
-Mauretaniena
 
 5. Dezember 2001
 21. Mai
@@ -692,6 +692,8 @@ Mauretaniena
 18. Februar
 2004
 16. November 1999 B
+11. April
+2014 B
 15. Juli
 2003 B
 24. Mai
@@ -714,6 +716,9 @@ Mauretaniena
 22. Oktober 2002 B
 14. Juli
 2000 B
+30. September 2013
+5. Februar
+2015
 2. Januar
 2002
 24. Februar
@@ -730,17 +735,9 @@ Mauretaniena
 21. November 1996 B
 6. November 2006 B
 23. Dezember 2003
+31. März
+2014 B
 27. November 2007 B
-22. März
-1999 B
-28. September 2000
-15. November 1994 B
-26. Mai
-1999 B
-6. Februar
-2003 B
-24. Mai
-2011 B
 
 3. Februar
 2002
@@ -766,12 +763,13 @@ Mauretaniena
 2004
 15. Januar
 2000
+10. Juni
+2014
 13. September 2003
 23. Juli
 2002
 25. November 2002
-17. Oktober
-2005
+17. Oktober 2005
 21. Juni
 1998
 2. September 2007
@@ -789,6 +787,9 @@ Mauretaniena
 1999
 21. Dezember 2002
 12. September 2000
+29. November 2013
+6. April
+2015
 3. März
 2002
 25. April
@@ -799,8 +800,7 @@ Mauretaniena
 1998
 9. Januar
 2010
-16. Oktober
-1999
+16. Oktober 1999
 21. Juni
 1998
 9. Dezember 2002
@@ -812,32 +812,31 @@ Mauretaniena
 2007
 21. Februar
 2004
+30. Mai
+2014
 26. Januar
 2008
-21. Mai
-1999
-27. November 2000
-21. Juni
-1998
-25. Juli
-1999
-7. April
-2003
-22. Juli
-2011
+
 11
 
 0.748.710.4
 
-Luftfahrt
-
 Vertragsstaaten
 
+Luftfahrt
+
 Ratifikation
-Beitritt (B)
 
 Inkrafttreten
 
+Beitritt (B)
+
+Maledivena
+Malia
+Maltaa
+Marokkoa
+Marshallinselna
+Mauretaniena
 Mazedoniena
 Mexikoa
 Moldaua
@@ -871,19 +870,24 @@ St. Kitts und Nevisa
 St. Vincent und die Grenadinen* a
 Sambiaa
 Samoaa
+San Marinoa
 Saudi-Arabien* a
 Schwedenb
 Schweizb
 Senegala
 Serbiena
-Seychellena
-Singapura
-Sri Lankaa
-Südafrikab
-Sudana
-Surinamea
-Slowakeib
+12
 
+22. März
+1999 B
+28. September 2000
+15. November 1994 B
+26. Mai
+1999 B
+6. Februar
+2003 B
+24. Mai
+2011 B
 21. September 1998 B
 9. April
 1992
@@ -903,6 +907,17 @@ Slowakeib
 1998
 30. November 2005
 
+21. Mai
+1999
+27. November 2000
+21. Juni
+1998
+25. Juli
+1999
+7. April
+2003
+22. Juli
+2011
 20. November 1998
 21. Juni
 1998
@@ -913,8 +928,7 @@ Slowakeib
 21. November 1999
 14. Mai
 2006
-31. Oktober
-2004
+31. Oktober 2004
 2. Juni
 2006
 17. Februar
@@ -925,8 +939,7 @@ Slowakeib
 1998
 30. November 2005
 
-10. Oktober
-2010
+10. Oktober 2010
 6. März
 2009 B
 10. Mai
@@ -956,6 +969,7 @@ Slowakeib
 1995 B
 9. Juli
 1998 B
+16. Dezember 2014 B
 11. Juli
 1996 B
 5. April
@@ -966,21 +980,8 @@ Slowakeib
 2004
 22. Juni
 2006 B
-14. August
-2003 B
-20. Januar
-2003 B
-11. Oktober 2001 B
-1. Dezember 1999 B
-25. Mai
-2000 B
-27. März
-2003 B
-20. März
-1995 N
 
-10. Oktober
-2010
+10. Oktober 2010
 6. Mai
 2009
 9. Juli
@@ -1012,6 +1013,8 @@ Slowakeib
 21. Juni
 1998
 7. September 1998
+14. Februar
+2015
 21. Juni
 1998
 4. Juni
@@ -1022,35 +1025,28 @@ Slowakeib
 2004
 21. August
 2006
-13. Oktober
-2003
-21. März
-2003
-10. Dezember 2001
-30. Januar
-2000
-24. Juli
-2000
-26. Mai
-2003
-21. Juni
-1998
 
-12
-
-0.748.710.4
-
-Markierung von Plastiksprengstoffen zum Zweck des Aufspürens
+Markierung von Plastiksprengstoffen zum Zweck des Aufspürens. Übereink.
 
 Vertragsstaaten
 
 Ratifikation
-Beitritt (B)
+
+0.748.710.4
 
 Inkrafttreten
 
+Beitritt (B)
+
+Seychellena
+Singapura
+Slowakeib
 Sloweniena
 Spanienb
+Sri Lankaa
+Südafrikab
+Sudana
+Surinamea
 Swasilanda
 Syrien* a
 Tadschikistana
@@ -1079,12 +1075,23 @@ Insel Man
 Jersey
 Kaimaninseln
 Montserrat
-Zyperna
 
+14. August
+2003 B
+20. Januar
+2003 B
+20. März
+1995 N
 5. Juni
 2000 B
 31. Mai
 1994
+11. Oktober 2001 B
+1. Dezember 1999 B
+25. Mai
+2000 B
+27. März
+2003 B
 13. Mai
 2003 B
 29. September 2004 B
@@ -1136,12 +1143,23 @@ Zyperna
 1999
 31. August
 1999
-20. September 2002 B
 
+13. Oktober 2003
+21. März
+2003
+21. Juni
+1998
 4. August
 2000
 21. Juni
 1998
+10. Dezember 2001
+30. Januar
+2000
+24. Juli
+2000
+26. Mai
+2003
 12. Juli
 2003
 28. November 2004
@@ -1183,48 +1201,64 @@ Zyperna
 1998
 26. Januar
 2001
-30. Oktober
-1999
-30. Oktober
-1999
-30. Oktober
-1999
-30. Oktober
-1999
-30. Oktober
-1999
-30. Oktober
-1999
-19. November 2002
-
-*
-
-a
-b
-c
-d
-e
-f
-
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-und französischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/Secretariat/Legal/Pages/TreatyCollection.aspx eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
-werden
-Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er nicht ein
-Herstellerstaat ist.
-Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er ein
-Herstellerstaat ist.
-Aufgrund einer Erklärung der Volksrepublik China vom 22. März 2001 ist das Übereink.
-seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.
-Das Übereink. gilt nicht für die Färöer.
-Das Übereink. gilt nicht für Tokelau.
-Für das Königreich in Europa.
+30. Oktober 1999
+30. Oktober 1999
+30. Oktober 1999
+30. Oktober 1999
+30. Oktober 1999
+30. Oktober 1999
 
 13
 
 0.748.710.4
 
-14
+Vertragsstaaten
 
 Luftfahrt
+
+Ratifikation
+
+Inkrafttreten
+
+Beitritt (B)
+
+Zyperna
+
+20. September 2002 B
+
+19. November 2002
+
+*
+
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen und französischen
+Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation:
+www.icao.int/Secretariat/Legal/Pages/TreatyCollection.aspx eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden
+
+a
+
+Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er nicht ein Herstellerstaat ist.
+
+b
+
+Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er ein Herstellerstaat ist.
+
+c
+
+Aufgrund einer Erklärung der Volksrepublik China vom 22. März 2001 ist das Übereink. seit dem 1. Juli 1997
+auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.
+
+d
+
+Das Übereink. gilt nicht für die Färöer.
+
+e
+
+Das Übereink. gilt nicht für Tokelau.
+
+f
+
+Für das Königreich in Europa.
+
+14
