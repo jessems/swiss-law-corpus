@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2015-11-03"
-source: "https://www.lexfind.ch/tolv/123922/it"
+version: "2015-11-25"
+source: "https://www.lexfind.ch/tolv/123926/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -569,6 +569,11 @@ DE conc. gli accordi sul valore del punto TarMed per la remunerazione delle pres
 ambulatoriali presso istituti ospedalieri privati - 13 ottobre 2015 (BU 2015, 527).
 DE conc. la convenzione sottoscritta tra il gruppo Helsana Assicurazioni SA e il Centro
 MedQualitas SA per la remunerazione di prestazioni di dialisi - 3 novembre 2015 (BU 2015, 557).
+DE conc. la convenzione sottoscritta tra i fisioterapisti rappresentati dall’Associazione svizzera dei
+fisioterapisti indipendenti (ASPI), la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e il
+gruppo CSS Assicurazione - 25 novembre 2015 (BU 2016, 36).
+DE conc. la convenzione sottoscritta tra le levatrici rappresentate dalla Federazione svizzera delle
+levatrici, Sezione Ticino e tarifsuisse - 25 novembre 2015 (BU 2016, 37).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
