@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "188.110"
 title: "Regolamento di applicazione della Legge organica patriziale"
 lang: "it"
-version: "2014-12-30"
-source: "https://www.lexfind.ch/tolv/102019/it"
+version: "2015-11-27"
+source: "https://www.lexfind.ch/tolv/102024/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19821"
 format: "pdf"
 ---
@@ -210,21 +210,15 @@ o contributi di urbanizzazione, di costituzione del diritto e le altre spese deb
 necessarie per il conseguimento del reddito.
 V. Base di computo
 (art. 27 cpv. 2 lett. a legge)
+1Sono computati i redditi netti conseguiti durante il penultimo esercizio contabile.
 Art. 23
-Sono computati i redditi netti conseguiti durante il penultimo esercizio contabile.
-Aliquote di prelievo per il finanziamento
-del fondo di aiuto patriziale
-(art. 27 cpv. 2 lett. a legge)
-I) Vendite di beni patriziali
-5
-Art. 23a
-L’aliquota applicata alle vendite di beni patriziali ai sensi dell’art. 19 è fissata al 2% del
-reddito netto.
-II) Altri redditi
-6
-Art. 23b L’aliquota applicata ai redditi di cui agli art. 20-22 è fissata al 7.43% del reddito netto.
+2L’aliquota applicata ai redditi di cui agli art. 19-22 è fissata al 4.9% del reddito netto.5
+Art. 23a-23b
+
+…6
 Capitolo IIa
 Fondo per la gestione del territorio
+
 Fondo per la gestione del territorio
 I) Scopo del fondo; ente capofila
 (art. 27a legge)
@@ -239,16 +233,6 @@ b) di essere a giorno con l’approvazione dei conti preventivi e consuntivi;
 c) di essere finanziariamente sano;
 d) di affidabilità nello svolgimento dei propri compiti.
 3In casi eccezionali il ruolo di capofila può essere assunto dal Comune.
-
-5
-
-Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 596; precedente modifica: BU 2012,
-508.
-7
-Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-6
-
 II) Alimentazione del fondo
 (art. 27b cpv. 2 legge)
 8
@@ -256,6 +240,17 @@ Art. 23d 1Il fondo è alimentato dal Cantone con un apporto annuo massimo di 1�
 franchi.
 2L’importo non utilizzato a fine anno viene automaticamente trasposto contabilmente alla gestione
 corrente successiva.
+5
+
+Cpv. introdotto dal R 25.11.2015; in vigore dal 27.11.2015 - BU 2015, 520.
+Art. abrogati dal R 25.11.2015; in vigore dal 27.11.2015 - BU 2015, 520; precedente modifica: BU 2012,
+508.
+7
+Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
+8
+Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
+6
+
 III) Interventi oggetto di incentivi
 9
 Art. 23e 1Sono oggetto di incentivi gli interventi di gestione e manutenzione del territorio aventi lo
@@ -301,25 +296,23 @@ di realizzazione dell’investimento, il riparto del finanziamento fra gli enti 
 b) il progetto e il preventivo definitivo;
 c) il credito stanziato, con termine entro il quale esso decade se non utilizzato, e il piano di
 finanziamento.
-
-8
-
-Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-10
-Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-11
-Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-9
-
 3Alla domanda vanno inoltre allegate le risoluzioni dei legislativi degli enti coinvolti, i relativi messaggi
-
 e i rapporti commissionali.
 4La Commissione di cui all’art. 27b cpv. 1 della legge sottopone con proprio preavviso la decisione di
 incentivo al Dipartimento delle istituzioni.
 VI) Versamento degli incentivi
 (art. 27b cpv. 2 legge)
+
+9
+
+Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
+Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
+11
+Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
+10
+
 12
+
 Art. 23h 1Gli incentivi sono versati sulla base della presentazione della liquidazione corredata dagli
 attestati di pagamento e da una dichiarazione o rapporto di collaudo degli interventi eseguiti.
 2È data la facoltà di versamento di acconti sulla base di corrispondenti liquidazioni parziali.
@@ -363,11 +356,6 @@ regolamento.
 TITOLO VI
 Registro dei patrizi, dei votanti e dei fuochi
 Allestimento e aggiornamento registro (art. 57 legge)
-
-12
-
-Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-
 1La cancelleria comunale fornisce gratuitamente all’Ufficio patriziale i dati necessari per
 Art. 30
 l’allestimento e l’aggiornamento del registro dei patrizi, dei votanti e dei fuochi.
@@ -375,8 +363,13 @@ l’allestimento e l’aggiornamento del registro dei patrizi, dei votanti e dei
 della legge federale sull’armonizzazione dei registri e concernente la banca dati movimento della
 13
 popolazione del 5 giugno 2000 e l’art. 30 cpv. 1 del regolamento di applicazione.
-
 TITOLO VII
+12
+13
+
+Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
+Cpv. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
+
 Del coordinamento
 Commissione di coordinamento (art. 129 cpv. 2 legge)
 1La Commissione di cui all’art. 129 della legge è composta da 6 membri e un Presidente
@@ -405,10 +398,8 @@ esecutivi del Cantone Ticino ed entra in vigore il 1° gennaio 1995.
 
 Pubblicato nel BU 1994, 547.
 
-13
-
-Cpv. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-Cpv. modificato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-15
-Art. abrogato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 14
+15
+
+Cpv. modificato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
+Art. abrogato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
