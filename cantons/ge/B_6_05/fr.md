@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2015-11-21"
-source: "https://www.lexfind.ch/tolv/176015/fr"
+version: "2015-11-27"
+source: "https://www.lexfind.ch/tolv/176016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -28,11 +28,13 @@ Ville de Genève
 
 Collex-Bossy
 
+Onex
+
 Aire-la-Ville
 
-Collonge-Bellerive Perly-Certoux
+Collonge-Bellerive
 
-Onex
+Perly-Certoux
 
 Anières
 
@@ -66,7 +68,9 @@ Russin
 
 Bernex
 
-Grand-Saconnex Satigny
+Grand-Saconnex
+
+Satigny
 
 Carouge
 
@@ -92,7 +96,9 @@ Laconnex
 
 Vandœuvres
 
-Chêne-Bougeries Lancy
+Chêne-Bougeries
+
+Lancy
 
 Vernier
 
@@ -773,7 +779,7 @@ La constitution, la gestion et la conservation des archives communales sont rég
 Chapitre II Contrôle des délibérations
 Art. 88(46) Transmission des délibérations
 1 Toutes les délibérations du conseil municipal sont transmises au département.
-2 Sous réserve des dispositions concernant le référendum facultatif et des articles 67, 68, 70, 71 et 72 ainsi que de toute loi spéciale, elles sont exécutoires de plein droit.
+2 Sous réserve des dispositions concernant le référendum facultatif et des articles 89, 90, 91, 92 et 93 (47) ainsi que de toute loi spéciale, elles sont exécutoires de plein droit.
 Art. 89(46) Annulation de délibération
 Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 a) en dehors des séances légalement convoquées;
@@ -856,8 +862,8 @@ excédent soit couvert par sa fortune nette.(9)
 4 Lorsqu’une commune refuse, sans raison valable, d’équilibrer son budget de fonctionnement, le Conseil d’Etat, par arrêté, prévoit la couverture, soit en réduisant lui-même les
 charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter les centimes additionnels communaux.(9)
 Art. 99(46) Recours au Grand Conseil
-1 La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 76 et 77 peut recourir au Grand Conseil. Le recours doit être adressé dans les 30
-jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
+1 La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 97 et 98 (47) peut recourir au Grand Conseil. Le recours doit être adressé dans les
+30 jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
 2 Si le recours est renvoyé à une commission, celle-ci doit entendre deux délégués désignés par la commune intéressée.
 3 Le recours a un effet suspensif.
 
@@ -886,7 +892,7 @@ Art. 104 (46) Sanctions disciplinaires
 a) le blâme;
 b) l’amende, proportionnée au traitement, jusqu’à 10 000 F;
 c) la suspension des fonctions de 1 à 6 mois assortie de la suppression du traitement;
-d) la révocation dans les cas prévus à l’article 84. (41)
+d) la révocation dans les cas prévus à l’article 105 (47).(41)
 2 Avant de prendre sa décision, le Conseil d’Etat doit entendre les intéressés.
 Art. 105 (46) Révocation
 1 Le Conseil d’Etat révoque, par décision motivée, les conseillers administratifs, maires et adjoints :
@@ -903,7 +909,7 @@ Art. 106 (46) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès
 au dossier de la cause.
 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de
-l’article 67 de la présente loi.
+l’article 89(47) de la présente loi.
 Art. 107 (46) (a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
 personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4 décembre 1997. (29)
@@ -920,8 +926,8 @@ Art. 110 (46) Dispositions transitoires
 1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
 Modification du 19 novembre 2010
 
-2 L’Association des communes genevoises, telle qu’instaurée par l’article 60A, reprend l’intégralité des actifs et passifs de l’association de droit privé à laquelle elle succède, en date du
-25 janvier 2011.(35)
+2 L’Association des communes genevoises, telle qu’instaurée par l’article 77 (47), reprend l’intégralité des actifs et passifs de l’association de droit privé à laquelle elle succède, en date
+du 25 janvier 2011.(35)
 
 RSG
 
@@ -1017,6 +1023,11 @@ a. : 7
 28.10.1999 01.01.2000
 01.12.2000 01.09.2001
 22.03.2001 19.05.2001
+
+47. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2)
+
+27.11.2015 27.11.2015
+
 23.03.2001 19.05.2001
 05.04.2001 02.06.2003
 06.04.2001 02.06.2001
