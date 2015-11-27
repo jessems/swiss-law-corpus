@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20151028/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20151028-de-pdf-a.pdf"
+version: "2015-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20151128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20151128-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 28. Oktober 2015)
+vom 16. Mai 2007 (Stand am 28. November 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -249,9 +249,9 @@ Nov. 2013 (AS 2013 4089), vom 24. Jan. 2014 (AS 2014 391), vom 13. März 2014 (A
 vom 17. Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015 561), vom 10. Febr. 2015
 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS 2015 725),
 vom 13. März 2015 (AS 2015 931), vom 15. April 2015 (AS 2015 1141), vom 22. April
-2015 (AS 2015 1211), vom 8. Juli 2015 (AS 2015 2405), vom 31. Juli 2015 (AS 2015
-2703), vom 5. Aug. 2015 (AS 2015 2707), vom 20. Aug. 2015 (AS 2015 2911) und vom
-26. Okt. 2015, in Kraft seit 28. Okt. 2015 (AS 2015 4193).
+2015 (AS 2015 1211), vom 8. Juli 2015 (AS 2015 2405), vom 5. Aug. 2015 (AS 2015
+2707), vom 20. Aug. 2015 (AS 2015 2911), vom 26. Okt. 2015 (AS 2015 4193) und vom
+26. Nov. 2015, in Kraft seit 28. Nov. 2015 (AS 2015 4989).
 
 916.443.106
 
@@ -1050,14 +1050,13 @@ EU-Erlass
 
 Neuseeland
 
-Entscheidung 2003/56/EG der Kommission vom 24. Januar
-2003 mit Veterinärbescheinigungen für die Einfuhr lebender
-Tiere und tierischer Erzeugnisse aus Neuseeland, ABl. L 22
-vom 25.1.2003, S. 38;
-zuletzt geändert durch Entscheidung 2006/855/EG der Kommission vom 24. August 2006 zur Änderung der Entscheidung
-2003/56/EG mit Veterinärbescheinigungen für die Einfuhr
-lebender Tiere und tierischer Erzeugnisse aus Neuseeland,
-ABl. L 338 vom 5.12.2006, S. 45.
+Durchführungsbeschluss (EU) 2015/1901 der Kommission
+vom 20. Oktober 2015 zur Festlegung von Vorschriften für
+Bescheinigungen sowie einer Mustergesundheitsbescheinigung
+für die Einfuhr von Sendungen mit lebenden Tieren und
+tierischen Erzeugnissen aus Neuseeland in die Union sowie zur
+Aufhebung der Entscheidung 2003/56/EG, Fassung gemäss
+ABl. L 277 vom 22.10.2015, S. 32.
 
 17
 
@@ -1095,9 +1094,10 @@ zuletzt geändert durch Durchführungsverordnung (EU)
 2015/1746, ABl. L 256 vom 1.10.2015, S. 5.
 Entscheidung 2008/866/EG der Kommission vom
 12. November 2008 über Sofortmassnahmen zur Aussetzung
-der Einfuhr bestimmter Muscheln für den menschlichen Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
-zuletzt geändert durch Durchführungsbeschluss 2014/874/EU,
-ABl. L 349 vom 5.12.2014, S. 63.
+der Einfuhr bestimmter Muscheln für den menschlichen
+Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
+zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/2022, ABl. L 295 vom 12.11.2015, S. 45.
 Durchführungsverordnung (EU) Nr. 743/2013 der Kommission
 vom 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die
 Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
@@ -1132,28 +1132,29 @@ Entscheidung 2007/642/EG der Kommission vom
 4. Oktober 2007 über Sofortmassnahmen für die Einfuhr von
 zum Verzehr bestimmten Fischereierzeugnissen aus Albanien,
 Fassung gemäss ABl. L 260 vom 5.10.2007, S. 21.
-Entscheidung 2008/630/EG der Kommission vom 24. Juli 2008
-über Sofortmassnahmen für die Einfuhr von zum Verzehr
-bestimmten Krustentieren aus Bangladesch, ABl. L 205 vom
-1.8.2008, S. 49;
+Entscheidung 2008/630/EG der Kommission vom
+24. Juli 2008 über Sofortmassnahmen für die Einfuhr von zum
+Verzehr bestimmten Krustentieren aus Bangladesch,
+ABl. L 205 vom 1.8.2008, S. 49;
 zuletzt geändert durch Durchführungsbeschluss 2011/742/EU,
 ABl. L 297 vom 16.11.2011, S. 68.
 Entscheidung 2008/866/EG der Kommission vom
 12. November 2008 über Sofortmassnahmen zur Aussetzung
-der Einfuhr bestimmter Muscheln für den menschlichen Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
-zuletzt geändert durch Durchführungsbeschluss 2014/874/EU,
-ABl. L 349 vom 5.12.2014, S. 63.
-Beschluss 2010/381/EU der Kommission vom 8. Juli 2010 über
-Sofortmassnahmen für aus Indien eingeführte Sendungen mit
-zum menschlichen Verzehr bestimmten Aquakulturerzeugnissen, ABl. L 174 vom 9.7.2010, S. 51;
+der Einfuhr bestimmter Muscheln für den menschlichen
+Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
+zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/2022, ABl. L 295 vom 12.11.2015, S. 45.
+Beschluss 2010/381/EU der Kommission vom 8. Juli 2010
+über Sofortmassnahmen für aus Indien eingeführte Sendungen
+mit zum menschlichen Verzehr bestimmten Aquakulturerzeugnissen, ABl. L 174 vom 9.7.2010, S. 51;
 zuletzt geändert durch Durchführungsbeschluss 2012/690/EU,
 ABl. L 308 vom 8.11.2012, S. 21.
 Durchführungsverordnung (EU) Nr. 743/2013 der Kommission
 vom 31. Juli 2013 mit Schutzmassnahmen in Bezug auf die
 Einfuhr von zum menschlichen Verzehr bestimmten Muscheln
 aus der Türkei, ABl. L 205 vom 1.8.2013, S. 1;
-zuletzt geändert durch Durchführungsverordnung
-(EU) 2015/1205, ABl. L 196 vom 24.7.2015, S. 2.
+zuletzt geändert durch Durchführungsverordnung (EU)
+2015/1205, ABl. L 196 vom 24.7.2015, S. 2.
 5. lebende Fische und AquakulVerordnung (EG) Nr. 1252/2008 der Kommission
 turerzeugnisse
 vom 12. Dezember 2008 zur Abweichung von der Verordnung
