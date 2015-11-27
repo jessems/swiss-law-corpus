@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20151028/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20151028-it-pdf-a.pdf"
+version: "2015-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20151128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20151128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 28 ottobre 2015)
+del 16 maggio 2007 (Stato 28 novembre 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -263,8 +263,8 @@ del 29 nov. 2012 (RU 2012 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 201
 del 9 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU
 2015 633), del 26 feb. 2015 (RU 2015 725), del 13 mar. 2015 (RU 2015 931), del 15 apr.
 2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211), dell’8 lug. 2015 (RU 2015
-2405), , del 31 lug. 2015 (RU 2015 2703), del 5 ago. 2015 (RU 2015 2707), del 20 ago.
-2015 (RU 2015 2911) e del 26 ott. 2015, in vigore dal 28 ott. 2015 (RU 2015 4193).
+2405), del 5 ago. 2015 (RU 2015 2707), del 20 ago. 2015 (RU 2015 2911) e del 26 ott.
+2015 (RU 2015 4193) e del 26 nov. 2015, in vigore dal 28 nov. 2015 (RU 2015 4989).
 
 916.443.106
 
@@ -1207,14 +1207,12 @@ Testo normativo dell’UE
 
 Nuova Zelanda
 
-Decisione 2003/56/CE della Commissione, del 24 gennaio
-2003, relativa ai certificati sanitari per l’importazione di
-animali vivi e di prodotti di origine animale dalla Nuova
-Zelanda, GU L 22 del 25.1.2003, pag. 38;
-modificata in ultimo dalla decisione 2006/855/CE della Commissione, del 24 agosto 2006, che modifica la decisione
-2003/56/CE relativa ai certificati sanitari per l’importazione di
-animali vivi e di prodotti di origine animale dalla Nuova
-Zelanda, GU L 338 del 5.12.2006, pag. 45.
+Decisione di esecuzione (UE) 2015/1901 della Commissione,
+del 20 ottobre 2015, che stabilisce norme di certificazione e un
+modello di certificato sanitario per l’importazione nell’Unione
+di partite di animali vivi e di prodotti di origine animale dalla
+Nuova Zelanda e che abroga la decisione 2003/56/CE, versione
+della GU L 277 del 20.10.2015, pag. 32.
 
 5. Misure protettive nei confronti della salute animale e
 della sicurezza delle derrate alimentari
@@ -1263,62 +1261,73 @@ Testo normativo dell’UE
 3. molluschi bivalvi vivi
 
 Decisione 2008/866/CE della Commissione, del
-12 novembre 2008, relativa a misure di emergenza che sospendono le importazioni dal Perù di determinati molluschi bivalvi
-destinati al consumo umano, GU L 307 del 18.11.2008, pag. 9;
-modificata in ultimo dalla decisione di esecuzione
-2014/874/UE, GU L 349 del 5.12.2014, pag. 63.
+12 novembre 2008, relativa a misure di emergenza che
+sospendono le importazioni dal Perù di determinati molluschi
+bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
+pag. 9;
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/2022, GU L 295 del 12.11.2015, pag. 45.
 Regolamento di esecuzione (UE) n. 743/2013 della
 Commissione, del 31 luglio 2013, recante misure di protezione
 sulle importazioni di molluschi bivalvi originari della Turchia
 destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
-modificato in ultimo dal regolamento di esecuzione (UE)
-2015/1205, GU L 196 del 24.7.2015, pag. 2.
-Decisione 2004/225/CE della Commissione, del 2 marzo 2004,
-recante misure di protezione per quanto riguarda alcuni animali
-vivi e prodotti animali originari o provenienti dall’Albania,
-versione della GU L 68 del 6.3.2004, pag. 34.
-Decisione 2007/82/CE della Commissione, del
-2 febbraio 2007, relativa a misure di emergenza che sospendono le importazioni di prodotti della pesca destinati al consumo
-umano provenienti dalla Repubblica di Guinea, versione della
-GU L 28 del 3.2.2007, pag. 25.
-Decisione 2007/642/CE della Commissione, del 4 ottobre
-2007, relativa a misure d’emergenza che si applicano ai prodotti della pesca importati dall’Albania e destinati al consumo
-umano, versione della GU L 260 del 5.10.2007, pag. 21.
-Decisione 2008/630/CE della Commissione, del 24 luglio
-2008, relativa a misure urgenti da applicare ai crostacei importati dal Bangladesh destinati al consumo umano, GU L 205
-dell’1.8.2008, pag. 49;
-modificata in ultimo dalla decisione di esecuzione
-2011/742/UE, GU L 297 del 16.11.2011, pag. 68.
-Decisione 2008/866/CE della Commissione, del
-12 novembre 2008, relativa a misure di emergenza che sospendono le importazioni dal Perù di determinati molluschi bivalvi
-destinati al consumo umano, GU L 307 del 18.11.2008, pag. 9;
-modificata in ultimo dalla decisione di esecuzione
-2014/874/UE, GU L 349 del 5.12.2014, pag. 63.
-Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
-relativa a misure urgenti da applicare alle partite di prodotti
-dell’acquicoltura importati dall’India e destinati al consumo
-umano, GU L 174 del 9.7.2010, pag. 51;
-modificata in ultimo dalla decisione di esecuzione
-2012/690/UE, GU L 308 dell’8.11.2012, pag. 21.
-Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
-importazioni di molluschi bivalvi originari della Turchia
-destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
-modificato in ultimo dal regolamento di esecuzione (UE)
+modificato da ultimo dal regolamento di esecuzione (UE)
 2015/1205, GU L 196 del 24.7.2015, pag. 2.
 
 4. prodotti della pesca e
 dell’acquacoltura
 
+Decisione 2004/225/CE della Commissione, del 2 marzo 2004,
+recante misure di protezione per quanto riguarda alcuni animali
+vivi e prodotti animali originari o provenienti dall’Albania,
+versione della GU L 68 del 6.3.2004, pag. 34.
+Decisione 2007/82/CE della Commissione, del
+2 febbraio 2007, relativa a misure di emergenza che
+sospendono le importazioni di prodotti della pesca destinati al
+consumo umano provenienti dalla Repubblica di Guinea,
+versione della GU L 28 del 3.2.2007, pag. 25.
+Decisione 2007/642/CE della Commissione, del
+4 ottobre 2007, relativa a misure d’emergenza che si applicano
+ai prodotti della pesca importati dall’Albania e destinati al
+consumo umano, versione della GU L 260 del 5.10.2007,
+pag. 21.
+Decisione 2008/630/CE della Commissione, del
+24 luglio 2008, relativa a misure urgenti da applicare ai
+crostacei importati dal Bangladesh destinati al consumo
+umano, GU L 205 dell’1.8.2008, pag. 49;
+modificata da ultimo dalla decisione di esecuzione
+2011/742/UE, GU L 297 del 16.11.2011, pag. 68.
+Decisione 2008/866/CE della Commissione, del
+12 novembre 2008, relativa a misure di emergenza che
+sospendono le importazioni dal Perù di determinati molluschi
+bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
+pag. 9;
+modificata da ultimo dalla decisione di esecuzione (UE)
+2015/2022, GU L 295 del 12.11.2015, pag. 45.
+Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
+relativa a misure urgenti da applicare alle partite di prodotti
+dell’acquicoltura importati dall’India e destinati al consumo
+umano, GU L 174 del 9.7.2010, pag. 51;
+modificata da ultimo dalla decisione di esecuzione
+2012/690/UE, GU L 308 dell’8.11.2012, pag. 21.
+Regolamento di esecuzione (UE) n. 743/2013 della
+Commissione, del 31 luglio 2013, recante misure di
+protezione sulle importazioni di molluschi bivalvi originari
+della Turchia destinati al consumo umano, GU L 205
+dell’1.8.2013, pag. 1;
+
 19
 
 916.443.106
 
-Produzione agricola
-
 Categoria
+
+Produzione agricola
 
 Testo normativo dell’UE
 
+modificato da ultimo dal regolamento di esecuzione (UE)
+2015/1205, GU L 196 del 24.7.2015, pag. 2.
 5. pesci vivi e prodotti
 dell’acquacoltura
 
