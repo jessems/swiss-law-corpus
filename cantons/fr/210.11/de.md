@@ -3,506 +3,516 @@ jurisdiction: "FR"
 number: "210.11"
 title: "Ausführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/31717/de"
+version: "2015-11-30"
+source: "https://www.lexfind.ch/tolv/31718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6519"
 format: "pdf"
 ---
 
 210.11
-Ausführungsverordnung
-vom 11. Dezember 2012
-
-zum Schweizerischen Zivilgesetzbuch (AVZGB)
+Ausführungsverordnung zum Schweizerischen
+Zivilgesetzbuch (AVZGB)
+vom 11.12.2012 (Fassung in Kraft getreten am 30.11.2015)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Einführungsgesetz vom 10. Februar 2012 zum
-Schweizerischen Zivilgesetzbuch (EGZGB);
+gestützt auf das Einführungsgesetz vom 10. Februar 2012 zum Schweizerischen Zivilgesetzbuch (EGZGB);
 auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
-1. KAPITEL
+1
+1.1
+
 Ausführungsbestimmungen
-1. Massnahmen gegen Gewalt, Drohungen oder Nachstellungen (Art. 6
-EGZGB)
+Massnahmen gegen Gewalt, Drohungen oder Nachstellungen
+(Art. 6 EGZGB)
+
 Art. 1
 Anerkennung der Organisationen
-1 Organisationen, die Urheberinnen und Urheber oder Opfer von Gewalt,
+1
+Organisationen, die Urheberinnen und Urheber oder Opfer von Gewalt,
 Drohungen oder Nachstellungen betreuen, müssen über eine Anerkennung
 verfügen, damit sie Anspruch auf staatliche Unterstützung geltend machen
 können.
-2 Die Direktion für Gesundheit und Soziales (die GSD) ist für die
-Behandlung der Anerkennungsgesuche zuständig.
-3 Die Anerkennung hängt von folgenden Voraussetzungen ab:
+2
+Die Direktion für Gesundheit und Soziales (die GSD) ist für die Behand lung der Anerkennungsgesuche zuständig.
+3
+Die Anerkennung hängt von folgenden Voraussetzungen ab:
 a) Die Organisation verfügt über eigene Rechtspersönlichkeit.
 b) Sie verfolgt keine kommerziellen Zwecke.
 c) Sie verfügt über eine Infrastruktur und ein Leistungsangebot, die den
 Bedürfnissen der betroffenen Personen entsprechen.
 d) Sie wendet wissenschaftlich anerkannte Behandlungsmethoden an.
-e) Sie legt der GSD die Rechnung und den Tätigkeitsbericht des
-abgelaufenen Jahres vor.
+e) Sie legt der GSD die Rechnung und den Tätigkeitsbericht des abgelau fenen Jahres vor.
+
 1
+
+210.11
 
 Zivilgesetzbuch, Ausführungsverordnung
 
 Art. 2
-
-210.11
-
 Beiträge des Staates
-
 1
-
-Die GSD gewährt, im Rahmen des Voranschlags, die Beiträge nach
-Artikel 6 Abs. 5 EGZGB.
-2 Sie kontrolliert regelmässig, ob die Bedingungen nach Artikel 1 Abs. 3
-erfüllt werden, und kann gegebenenfalls die Anerkennung zurückziehen.
-3 Die Anerkennung verleiht nicht von Amtes wegen Anrecht auf einen
-Beitrag.
+Die GSD gewährt, im Rahmen des Voranschlags, die Beiträge nach Artikel
+6 Abs. 5 EGZGB.
+2
+Sie kontrolliert regelmässig, ob die Bedingungen nach Artikel 1 Abs. 3 erfüllt werden, und kann gegebenenfalls die Anerkennung zurückziehen.
+3
+Die Anerkennung verleiht nicht von Amtes wegen Anrecht auf einen Beitrag.
 Art. 3
 
-Finanzielle Beteiligung an Therapien auf Antrag der
-Staatsanwaltschaft
-1 Urheberinnen und Urheber von Gewalt, Drohungen oder Nachstellungen,
+Finanzielle Beteiligung an Therapien auf Antrag der Staatsanwaltschaft
+1
+Urheberinnen und Urheber von Gewalt, Drohungen oder Nachstellungen,
 die nicht in der Lage sind, die Kosten einer von der Staatsanwaltschaft
 angeordneten Therapie zu tragen, ohne die Mittel anzugreifen, die sie zur
 Deckung des Grundbedarfs für sich und ihre Familie brauchen, können vom
-Staat, im Rahmen des Staatsvoranschlags, eine Beteiligung an der
-Finanzierung ihrer Therapie erhalten.
-2 Für die Behandlung der Gesuche um finanzielle Beteiligung ist die
-Staatsanwaltschaft zuständig.
-3 Wer eine solche Unterstützung beanspruchen möchte, muss alle Angaben
+Staat, im Rahmen des Staatsvoranschlags, eine Beteiligung an der Finanzierung ihrer Therapie erhalten.
+2
+Für die Behandlung der Gesuche um finanzielle Beteiligung ist die Staatsanwaltschaft zuständig.
+3
+Wer eine solche Unterstützung beanspruchen möchte, muss alle Angaben
 und Belege vorlegen, die zur Prüfung der finanziellen Situation erforderlich
-sind. Sie oder er ist verpflichtet, jegliche Änderung der persönlichen oder
-finanziellen Lage unmittelbar zu melden.
-4 Gelangt die oder der Berechtigte später zu hinreichenden Mitteln oder
+sind. Sie oder er ist verpflichtet, jegliche Änderung der persönlichen oder finanziellen Lage unmittelbar zu melden.
+4
+Gelangt die oder der Berechtigte später zu hinreichenden Mitteln oder
 wird nachgewiesen, dass ihre oder seine Bedürftigkeit nicht bestand, so
 kann der Staat die Rückerstattung der Leistungen verlangen. Der Anspruch
-muss innert zehn Jahren nach Gewährung der finanziellen Beteiligung
-geltend gemacht werden.
-5 Das für die Beziehungen zur richterlichen Gewalt zuständige Amt
-entscheidet über die Rückerstattung der gewährten Leistungen.
-2. Fundsachen (Art. 69 EGZGB)
+muss innert zehn Jahren nach Gewährung der finanziellen Beteiligung geltend gemacht werden.
+5
+Das für die Beziehungen zur richterlichen Gewalt zuständige Amt ent scheidet über die Rückerstattung der gewährten Leistungen.
+1.2
+
+Fundsachen (Art. 69 EGZGB)
+
 Art. 4
 Anzeige und Aufbewahrung
-1 Die Gemeinde, in der eine Sache gefunden worden ist (die Gemeinde),
-verwaltet die Fundanzeigen. Die Polizei übermittelt ihr die erhaltenen
-Fundanzeigen und Fundsachen.
-2 Die Gemeinde nummeriert die Fundsache und erfasst sie in einem
-Register, in dem die zugewiesene Nummer, Ort und Datum des Fundes und
-gegebenenfalls die Identität der Finderin oder des Finders vermerkt werden.
+1
+Die Gemeinde, in der eine Sache gefunden worden ist (die Gemeinde),
+verwaltet die Fundanzeigen. Die Polizei übermittelt ihr die erhaltenen Fundanzeigen und Fundsachen.
 2
+Die Gemeinde nummeriert die Fundsache und erfasst sie in einem Register, in dem die zugewiesene Nummer, Ort und Datum des Fundes und gegebenenfalls die Identität der Finderin oder des Finders vermerkt werden.
 
-Zivilgesetzbuch, Ausführungsverordnung
+2
 
 210.11
 
+Zivilgesetzbuch, Ausführungsverordnung
 3
 
-Die Finderin oder der Finder, die oder der die Fundsache behalten
-möchte, muss eine Fotografie der Fundsache aushändigen oder die
-Gemeinde oder die Polizei die Fundsache fotografieren lassen.
+Die Finderin oder der Finder, die oder der die Fundsache behalten möchte,
+muss eine Fotografie der Fundsache aushändigen oder die Gemeinde oder
+die Polizei die Fundsache fotografieren lassen.
 Art. 5
-
 Rechte der Finderin oder des Finders
-
-1 Will die Finderin oder der Finder ihre beziehungsweise seine Rechte im
-
+1
+Will die Finderin oder der Finder ihre beziehungsweise seine Rechte im
 Sinne von Artikel 722 des Zivilgesetzbuchs (ZGB) wahren, so fordert sie
-oder er eine Empfangsbestätigung für die Hinterlegung auf ihren
-beziehungsweise seinen Namen.
-2 Wird bei der Hinterlegung bei der Behörde keine Empfangsbestätigung
+oder er eine Empfangsbestätigung für die Hinterlegung auf ihren beziehungsweise seinen Namen.
+2
+Wird bei der Hinterlegung bei der Behörde keine Empfangsbestätigung
 ausgestellt, so wird davon ausgegangen, dass die Finderin oder der Finder
 auf den Anspruch auf Eigentumserwerb verzichtet (Art. 722 Abs. 1 ZGB).
-Sie oder er wird von der Behörde, die die Fundsache entgegennimmt,
-darauf hingewiesen.
+Sie oder er wird von der Behörde, die die Fundsache entgegennimmt, darauf
+hingewiesen.
 Art. 6
-
 Informatiklösung
-
-1 Die Gemeinde veröffentlicht auf der vom Staatsrat bezeichneten Website
-
+1
+Die Gemeinde veröffentlicht auf der vom Staatsrat bezeichneten Website
 die erforderlichen Angaben zur Fundsache.
-2 Die Sicherheits- und Justizdirektion (die SJD) übernimmt die Umsetzung
+2
+Die Sicherheits- und Justizdirektion (die SJD) übernimmt die Umsetzung
 der Website und unterstützt die Gemeinden bei deren Benützung.
-3 Die finanziellen Kosten, die durch die Einrichtung und die Nutzung der
+3
+Die finanziellen Kosten, die durch die Einrichtung und die Nutzung der
 Website entstehen, gehen zu Lasten des Staates.
 Art. 7
-
 Herausgabe
-
 1
-
-Die Gemeinde beachtet die üblichen Vorsichtsmassnahmen, um
-sicherzustellen, dass die Person berechtigt ist, die Fundsache
-zurückzuverlangen, nimmt die Identität der Person auf und trägt sie im
-Register ein, bevor sie die Fundsache herausgibt.
-2 Die Gemeinde kann für die Rückgabe der Fundsachen eine Gebühr
-erheben.
-3 Die Gebühr beträgt zwischen 10 und 200 Franken, je nach Wert der
-Fundsache und der erforderlichen Arbeit.
-4 Die Kosten, namentlich die Aufbewahrungskosten, gehen zu Lasten der
+Die Gemeinde beachtet die üblichen Vorsichtsmassnahmen, um sicherzustellen, dass die Person berechtigt ist, die Fundsache zurückzuverlangen,
+nimmt die Identität der Person auf und trägt sie im Register ein, bevor sie
+die Fundsache herausgibt.
+2
+Die Gemeinde kann für die Rückgabe der Fundsachen eine Gebühr erheben.
+3
+Die Gebühr beträgt zwischen 10 und 200 Franken, je nach Wert der Fundsache und der erforderlichen Arbeit.
+4
+Die Kosten, namentlich die Aufbewahrungskosten, gehen zu Lasten der
 Person, die die Fundsache zurückverlangt.
 Art. 8
 Öffentliche Versteigerungen
-1 Die Gemeinde übergibt dem Kantonalen Konkursamt (das KKA) die
-Fundsachen mit Handelswert zur öffentlichen Versteigerung (Art. 721
-ZGB).
-
+1
+Die Gemeinde übergibt dem Kantonalen Konkursamt (das KKA) die Fundsachen mit Handelswert zur öffentlichen Versteigerung (Art. 721 ZGB).
+2
+Das KKA ist für die Bewilligung der öffentlichen Versteigerung zuständig.
 3
-
-Zivilgesetzbuch, Ausführungsverordnung
 
 210.11
 
-2
+Zivilgesetzbuch, Ausführungsverordnung
+3
 
-Das KKA ist für die Bewilligung der öffentlichen Versteigerung
-zuständig.
-3 Die öffentliche Versteigerung untersteht nicht den Bestimmungen der
-Artikel 17 ff. des Bundesgesetzes vom 11. April 1889 über
-Schuldbetreibung und Konkurs.
-4 Fundsachen ohne oder mit geringem Handelswert werden wohltätigen
+Die öffentliche Versteigerung untersteht nicht den Bestimmungen der Artikel 17 ff. des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung
+und Konkurs.
+4
+Fundsachen ohne oder mit geringem Handelswert werden wohltätigen
 Zwecken zugeführt oder von der Gemeinde auf eigene Kosten vernichtet.
-5 Fundsachen, die in einer Versteigerung nicht verwertet werden konnten,
+5
+Fundsachen, die in einer Versteigerung nicht verwertet werden konnten,
 werden vom KKA auf Staatskosten vernichtet.
-6 Die SJD erlässt Richtlinien, in denen die Art der zu verwertenden
-Fundsachen, die Modalitäten ihrer Abgabe an das KKA durch die
-Gemeinde und die Bedingungen der Versteigerung genauer bestimmt
-werden.
+6
+Die SJD erlässt Richtlinien, in denen die Art der zu verwertenden Fundsachen, die Modalitäten ihrer Abgabe an das KKA durch die Gemeinde und
+die Bedingungen der Versteigerung genauer bestimmt werden.
 Art. 8a
-
 Steigerungserlös
-
 1
-
-Der Steigerungserlös wird dem Staat zugesprochen; die Rechte der
-Finderin oder des Finders oder der Eigentümerin oder des Eigentümers
-bleiben vorbehalten.
-2 Der Staat zahlt der Gemeinde die tatsächlichen Aufbewahrungskosten bis
+Der Steigerungserlös wird dem Staat zugesprochen; die Rechte der Finde rin oder des Finders oder der Eigentümerin oder des Eigentümers bleiben
+vorbehalten.
+2
+Der Staat zahlt der Gemeinde die tatsächlichen Aufbewahrungskosten bis
 zur Höhe des Nettoerlöses aus der Versteigerung zurück.
-3. Viehverpfändung (Art. 74 EGZGB)
+1.3
+
+Viehverpfändung (Art. 74 EGZGB)
+
 Art. 9
-
 Zuständigkeit
-
 1
-
-Die Vorsteherin oder der Vorsteher des Betreibungsamtes jedes
-Betreibungskreises führt gemäss den einschlägigen Vorschriften des
-Bundes das Register über die Viehverpfändung.
-2 Ausserdem übt sie oder er die Aufgaben aus, die das Bundesrecht in
-diesem Bereich der Viehinspektorin oder dem Viehinspektor überträgt.
+Die Vorsteherin oder der Vorsteher des Betreibungsamtes jedes Betrei bungskreises führt gemäss den einschlägigen Vorschriften des Bundes das
+Register über die Viehverpfändung.
+2
+Ausserdem übt sie oder er die Aufgaben aus, die das Bundesrecht in die sem Bereich der Viehinspektorin oder dem Viehinspektor überträgt.
 Art. 10
 Gebühren
-Die Gebühren für Eintragungen, Zustellungen, die Erstellung von
-Schriftstücken,
-Telefongespräche
-und
-Nachrichten,
-öffentliche
-Bekanntmachungen, Auskünfte, Auslagen und Wegspesen werden in
-sinngemässer Anwendung der Artikel 7, 9–15 und 42 der
-Gebührenverordnung des Bundes vom 23. September 1996 zum
-Bundesgesetz über Schuldbetreibung und Konkurs erhoben.
-4. Pfandleihe (Art. 75 EGZGB)
+1
+Die Gebühren für Eintragungen, Zustellungen, die Erstellung von Schriftstücken, Telefongespräche und Nachrichten, öffentliche Bekanntmachungen, Auskünfte, Auslagen und Wegspesen werden in sinngemässer Anwendung der Artikel 7, 9–15 und 42 der Gebührenverordnung des Bundes vom
+23. September 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs
+erhoben.
 
 4
 
+210.11
+
 Zivilgesetzbuch, Ausführungsverordnung
+
+1.4
+
+Pfandleihe (Art. 75 EGZGB)
 
 Art. 11
-
-210.11
-
 Organisation
-
-1 Öffentliche Anstalten, Gemeinden oder gemeinnützige Unternehmungen,
-
+1
+Öffentliche Anstalten, Gemeinden oder gemeinnützige Unternehmungen,
 die das Pfandleihgewerbe ausüben, müssen im Besitz einer Bewilligung der
-SJD sein. Die Bewilligung wird einer volljährigen natürlichen Person
-erteilt, die als Verantwortliche bezeichnet worden ist und die:
-a) durch Vorlage eines Auszuges aus dem Strafregister nachweist, dass sie
-in den zwei Jahren vor dem Einreichen des Bewilligungsgesuchs nicht
-in einer Angelegenheit verurteilt worden ist, die mit der Ausübung der
-Tätigkeit nicht vereinbar ist;
+SJD sein. Die Bewilligung wird einer volljährigen natürlichen Person er teilt, die als Verantwortliche bezeichnet worden ist und die:
+a) durch Vorlage eines Auszuges aus dem Strafregister nachweist, dass
+sie in den zwei Jahren vor dem Einreichen des Bewilligungsgesuchs
+nicht in einer Angelegenheit verurteilt worden ist, die mit der Ausübung der Tätigkeit nicht vereinbar ist;
 b) eine Bestätigung des Betreibungsamtes des Wohnsitzes oder der
 Wohnsitze der letzten fünf Jahre, aus der hervorgeht, dass gegen sie
-keine Verlustscheine bestehen, sowie eine Bestätigung des
-Konkursamtes des Wohnsitzes oder der Wohnsitze der letzten fünf
-Jahre vorlegt, aus der hervorgeht, dass gegen sie kein Konkursverfahren
-eröffnet wurde;
+keine Verlustscheine bestehen, sowie eine Bestätigung des Konkursamtes des Wohnsitzes oder der Wohnsitze der letzten fünf Jahre vorlegt, aus der hervorgeht, dass gegen sie kein Konkursverfahren eröffnet wurde;
 c) eine Bestätigung des Friedensgerichts vorlegt, aus der hervorgeht, dass
 sie nicht handlungsunfähig ist;
-d) Schweizer Staatsangehörige oder Angehörige eines Mitgliedsstaates der
-Europäischen Union oder der Europäischen Freihandelsassoziation ist
-oder, wenn sie eine andere Staatsangehörigkeit hat, im Besitz einer
+d) Schweizer Staatsangehörige oder Angehörige eines Mitgliedsstaates
+der Europäischen Union oder der Europäischen Freihandelsassoziation
+ist oder, wenn sie eine andere Staatsangehörigkeit hat, im Besitz einer
 Niederlassungsbewilligung ist;
-e) eine Bestätigung vorlegt, aus der hervorgeht, dass die öffentliche
-Anstalt, die Gemeinde oder die gemeinnützige Unternehmung sie
-ermächtigt, die betreffende Tätigkeit zu führen oder zu leiten.
-2 Die Bewilligung wird für die Dauer eines Jahres erteilt. Für die
-Erneuerung muss erneut geprüft werden, ob die Voraussetzungen erfüllt
-sind.
-3 Für die Erteilung der Bewilligung wird eine Gebühr von 1000 Franken
-erhoben. Für jede Erneuerung der Bewilligung wird eine Gebühr von 250
-Franken erhoben. Für die Verweigerung einer Bewilligung und für alle
-Aufsichtsmassnahmen in diesem Bereich wird je nach Umfang und
-Komplexität der geleisteten Arbeit eine Gebühr von 50 bis 500 Franken
-erhoben.
+e) eine Bestätigung vorlegt, aus der hervorgeht, dass die öffentliche Anstalt, die Gemeinde oder die gemeinnützige Unternehmung sie ermächtigt, die betreffende Tätigkeit zu führen oder zu leiten.
+2
+Die Bewilligung wird für die Dauer eines Jahres erteilt. Für die Erneuerung muss erneut geprüft werden, ob die Voraussetzungen erfüllt sind.
+3
+Für die Erteilung der Bewilligung wird eine Gebühr von 1000 Franken erhoben. Für jede Erneuerung der Bewilligung wird eine Gebühr von 250
+Franken erhoben. Für die Verweigerung einer Bewilligung und für alle Aufsichtsmassnahmen in diesem Bereich wird je nach Umfang und Komplexität
+der geleisteten Arbeit eine Gebühr von 50 bis 500 Franken erhoben.
 Art. 12
 Sicherheiten
-1 Die Gesuchstellerin oder der Gesuchsteller muss über Sicherheiten
-verfügen, um von Kundinnen und Kunden eingeforderten Schadenersatz
+1
+Die Gesuchstellerin oder der Gesuchsteller muss über Sicherheiten verfügen, um von Kundinnen und Kunden eingeforderten Schadenersatz
 gewährleisten zu können.
-2 Die SJD setzt den Betrag der Sicherheiten in einer Bandbreite von 10 000
-bis 100 000 Franken fest.
+2
+Die SJD setzt den Betrag der Sicherheiten in einer Bandbreite von 10'000
+bis 100'000 Franken fest.
 5
 
-Zivilgesetzbuch, Ausführungsverordnung
-
 210.11
 
-3 Die Sicherheit kann geleistet werden:
+Zivilgesetzbuch, Ausführungsverordnung
+3
 
-a) in Form einer Bürgschaft oder Garantieerklärung einer Bank oder einer
-Versicherungsanstalt;
-b) in Form einer Garantieversicherung, sofern die Versicherungsleistungen
-unabhängig von der Zahlung der Prämien erbracht werden;
+Die Sicherheit kann geleistet werden:
+a) in Form einer Bürgschaft oder Garantieerklärung einer Bank oder einer Versicherungsanstalt;
+b) in Form einer Garantieversicherung, sofern die Versicherungsleistungen unabhängig von der Zahlung der Prämien erbracht werden;
 c) in Form von Kassenobligationen;
 d) in Form einer Barhinterlegung.
-4 Die Erträge aus Kassenobligationen und Barhinterlegungen stehen der
-verwahrenden Person zu.
+4
+Die Erträge aus Kassenobligationen und Barhinterlegungen stehen der verwahrenden Person zu.
 Art. 13
 Auskunftspflicht
-1 Die Gesuchstellerin oder der Gesuchsteller, die oder der auf dem
-Kantonsgebiet das Pfandleihgewerbe ausüben will, muss, durch
-Buchungsbelege, jederzeit die Herkunft der Waren und die vollständige
-Identität der Verpfänderinnen und Verpfänder belegen können.
-2 Die SJD behält sich das Recht vor, diese Belege jederzeit zu kontrollieren.
+1
+Die Gesuchstellerin oder der Gesuchsteller, die oder der auf dem Kantonsgebiet das Pfandleihgewerbe ausüben will, muss, durch Buchungsbelege, jederzeit die Herkunft der Waren und die vollständige Identität der Verpfänderinnen und Verpfänder belegen können.
+2
+Die SJD behält sich das Recht vor, diese Belege jederzeit zu kontrollieren.
 Art. 14
-
 Zinssätze und eventuelle zusätzliche Kosten
-
-1 Der Zinssatz, den die Kunden für das Darlehen entrichten, darf höchstens
-
+1
+Der Zinssatz, den die Kunden für das Darlehen entrichten, darf höchstens
 12 % pro Jahr betragen.
-2 Es können zusätzlich zum maximalen Zinssatz Kosten für die
-Versicherung, Anlage beziehungsweise Aufbewahrung anfallen. Diese
-Kosten müssen im Darlehensvertrag mit genauer Angabe der verschiedenen
-Beträge einzeln aufgeführt werden.
+2
+Es können zusätzlich zum maximalen Zinssatz Kosten für die Versicherung, Anlage beziehungsweise Aufbewahrung anfallen. Diese Kosten
+müssen im Darlehensvertrag mit genauer Angabe der verschiedenen Beträge
+einzeln aufgeführt werden.
 Art. 15
-
 Beaufsichtigung
+1
+Wer auf Kantonsgebiet das Pfandleihgewerbe ausüben will, muss sicherstellen, dass die Verpfänderinnen und Verpfänder über die Verfügungsbefugnis verfügen. Besondere Vorsicht ist angezeigt bei Waren, Werten und Gegenständen, die üblicherweise unter Eigentumsvorbehalt verkauft werden.
+1.5
 
-Wer auf Kantonsgebiet das Pfandleihgewerbe ausüben will, muss
-sicherstellen, dass die Verpfänderinnen und Verpfänder über die
-Verfügungsbefugnis verfügen. Besondere Vorsicht ist angezeigt bei Waren,
-Werten und Gegenständen, die üblicherweise unter Eigentumsvorbehalt
-verkauft werden.
-5. Freiwillige öffentliche Versteigerungen (Art. 78 EGZGB)
+Freiwillige öffentliche Versteigerungen (Art. 78 EGZGB)
+
 Art. 16
 Bewilligung der SJD
-1 Die Person, die die SJD zur Durchführung der Versteigerungen
-berechtigt, muss volljährig sein und:
-
-6
-
-Zivilgesetzbuch, Ausführungsverordnung
-
-210.11
-
+1
+Die Person, die die SJD zur Durchführung der Versteigerungen berechtigt,
+muss volljährig sein und:
 a) durch Vorlage eines Auszuges aus dem Strafregister nachweisen, dass
 sie in den letzten zwei Jahren nicht in einer Angelegenheit verurteilt
 worden ist, die mit der Ausübung der Tätigkeit nicht vereinbar ist;
-b) eine Bestätigung des Betreibungsamtes des Wohnsitzes oder der
-Wohnsitze der letzten fünf Jahre, aus der hervorgeht, dass gegen sie
-keine Verlustscheine bestehen, sowie eine Bestätigung des
-Konkursamtes des Wohnsitzes oder der Wohnsitze der letzten fünf
-Jahre vorlegen, aus der hervorgeht, dass gegen sie kein
-Konkursverfahren eröffnet wurde;
-c) eine Bestätigung des Friedensgerichts vorlegen, aus der hervorgeht,
-dass sie nicht handlungsunfähig ist;
-d) Schweizer Staatsangehörige oder Angehörige eines Mitgliedsstaates der
-Europäischen Union oder der Europäischen Freihandelsassoziation sein
-oder, wenn sie eine andere Staatsangehörigkeit hat, im Besitz einer
-Niederlassungsbewilligung sein.
-2 Die Bewilligung wird für die Dauer eines Jahres erteilt. Für die
-Erneuerung muss erneut geprüft werden, ob die Voraussetzungen erfüllt
-sind.
-3 Für die Erteilung der Bewilligung wird eine Gebühr von 100 bis 500
-Franken erhoben.
-Art. 17
-
-Tarif
-
-Die Entschädigung der Personen, die für den reibungslosen Ablauf der
-freiwilligen öffentlichen Versteigerungen sorgen, richtet sich nach dem
-Tarif des Betreibungsamtes für die öffentlichen Zwangsversteigerungen.
-2. KAPITEL
-Schlussbestimmungen
-Art. 18
-
-Übergangsbestimmungen
-a) Staatliche Unterstützung für Organisationen, die
-Urheberinnen und Urheber oder Opfer von Gewalt, Drohungen
-oder Nachstellungen betreuen
-Organisationen, die Urheberinnen und Urheber oder Opfer von Gewalt,
-Drohungen oder Nachstellungen betreuen und die zum Zeitpunkt dieser
-Verordnung staatliche Unterstützung erhalten, verfügen über eine Frist von
-einem Jahr ab Inkrafttreten dieser Verordnung, um ein Gesuch um
-Anerkennung an die GSD zu stellen.
-
-7
-
-Zivilgesetzbuch, Ausführungsverordnung
+6
 
 210.11
 
+Zivilgesetzbuch, Ausführungsverordnung
+
+b)
+
+eine Bestätigung des Betreibungsamtes des Wohnsitzes oder der
+Wohnsitze der letzten fünf Jahre, aus der hervorgeht, dass gegen sie
+keine Verlustscheine bestehen, sowie eine Bestätigung des Konkursamtes des Wohnsitzes oder der Wohnsitze der letzten fünf Jahre vorlegen, aus der hervorgeht, dass gegen sie kein Konkursverfahren eröffnet wurde;
+c) eine Bestätigung des Friedensgerichts vorlegen, aus der hervorgeht,
+dass sie nicht handlungsunfähig ist;
+d) Schweizer Staatsangehörige oder Angehörige eines Mitgliedsstaates
+der Europäischen Union oder der Europäischen Freihandelsassoziation
+sein oder, wenn sie eine andere Staatsangehörigkeit hat, im Besitz einer Niederlassungsbewilligung sein.
+2
+Die Bewilligung wird für die Dauer eines Jahres erteilt. Für die Erneuerung muss erneut geprüft werden, ob die Voraussetzungen erfüllt sind.
+3
+Für die Erteilung der Bewilligung wird eine Gebühr von 100 bis 500 Franken erhoben.
+Art. 17
+Tarif
+1
+Die Entschädigung der Personen, die für den reibungslosen Ablauf der
+freiwilligen öffentlichen Versteigerungen sorgen, richtet sich nach dem Tarif
+des Betreibungsamtes für die öffentlichen Zwangsversteigerungen.
+2
+
+Schlussbestimmungen
+
+Art. 18
+
+Übergangsbestimmungen – Staatliche Unterstützung für Organisationen, die Urheberinnen und Urheber oder Opfer von
+Gewalt, Drohungen oder Nachstellungen betreuen
+1
+Organisationen, die Urheberinnen und Urheber oder Opfer von Gewalt,
+Drohungen oder Nachstellungen betreuen und die zum Zeitpunkt dieser Verordnung staatliche Unterstützung erhalten, verfügen über eine Frist von ei nem Jahr ab Inkrafttreten dieser Verordnung, um ein Gesuch um Anerkennung an die GSD zu stellen.
 Art. 19
 
-b) Veröffentlichung der notwendigen Angaben zu Fundsachen
+Übergangsbestimmungen – Veröffentlichung der notwendigen
+Angaben zu Fundsachen
 auf dem Internet
-Die in den Gemeinden geltende Praxis zur Sammlung von Fundsachen wird
-beibehalten, bis das vom Staatsrat bezeichnete Informatiksystem
+1
+Die in den Gemeinden geltende Praxis zur Sammlung von Fundsachen
+wird beibehalten, bis das vom Staatsrat bezeichnete Informatiksystem
 betriebsbereit ist.
+
+7
+
+210.11
+
+Zivilgesetzbuch, Ausführungsverordnung
+
 Art. 20
 Aufhebung bisherigen Rechts
+1
 Es werden aufgehoben:
-a) der Beschluss vom 24. März 1964 zur Festsetzung der in Artikel 211ter
-des Einführungsgesetzes vom 22. November 1911 zum
-Schweizerischen Zivilgesetzbuch vorgesehenen Gebühren (SGF
-210.16);
+a) der Beschluss vom 24. März 1964 zur Festsetzung der in Artikel 211 ter
+des Einführungsgesetzes vom 22. November 1911 zum Schweizerischen Zivilgesetzbuch vorgesehenen Gebühren (SGF 210.16);
 b) der Beschluss vom 15. Januar 1918 betreffend die Viehverpfändung
 (SGF 214.3.41);
 c) der Beschluss vom 29. November 1966 betreffend die Mitteilung der
 Versicherungsschatzung der Gebäude (SGF 732.1.13).
 Art. 21
-
-Änderungen bisherigen Rechts
-a) Aufnahme von Kindern
+Änderungen bisherigen Rechts – Aufnahme von Kindern
+1
 Der Beschluss vom 16. August 1989 über die Aufnahme von Pflegekindern
 (SGF 212.3.85) wird wie folgt geändert:
 ...
 Art. 22
-
-b) Feste Grundbuchgebühren
-
+Änderungen bisherigen Rechts – Feste Grundbuchgebühren
+1
 Der Tarif vom 26. Oktober 2010 der festen Grundbuchgebühren (SGF
 214.5.16) wird wie folgt geändert:
 ...
 Art. 23
 
-c) Honorare der patentierten Ingenieur-Geometer
-
-Der Tarif vom 4. Februar 1974 betreffend die Honorare der patentierten
-Ingenieur-Geometer des Kantons Freiburg für die Nachführung der
-Grundbuchvermessungen infolge Grenzänderungen (SGF 214.6.56) wird
-wie folgt geändert:
+Änderungen bisherigen Rechts – Honorare der patentierten Ingenieur-Geometer
+1
+Der Tarif vom 4. Februar 1974 betreffend die Honorare der patentierten Ingenieur-Geometer des Kantons Freiburg für die Nachführung der Grundbuchvermessungen infolge Grenzänderungen (SGF 214.6.56) wird wie folgt
+geändert:
 ...
 Art. 24
-
-d) Subventionen
-
+Änderungen bisherigen Rechts – Subventionen
+1
 Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie
 folgt geändert:
 ...
-8
-
-Zivilgesetzbuch, Ausführungsverordnung
-
 Art. 25
-
-210.11
-
-e) Steuerinventar im Todesfall
-
+Änderungen bisherigen Rechts – Steuerinventar im Todesfall
+1
 Der Beschluss vom 20. März 2001 über das Steuerinventar im Todesfall
 (SGF 631.38) wird wie folgt geändert:
 ...
+
+8
+
+210.11
+
+Zivilgesetzbuch, Ausführungsverordnung
+
 Art. 26
 
-f) Schutz der freiburgischen Tier- und Pflanzenwelt
-
-Der Beschluss vom 12. März 1973 betreffend den Schutz der freiburgischen
-Tier- und Pflanzenwelt (SGF 721.1.11) wird wie folgt geändert:
+Änderungen bisherigen Rechts – Schutz der freiburgischen Tierund Pflanzenwelt
+1
+Der Beschluss vom 12. März 1973 betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt (SGF 721.1.11) wird wie folgt geändert:
 ...
 Art. 27
 
-g) Schutz von Weinbergschnecken
-
-Der Beschluss vom 24. März 1981 über den Schutz
-Weinbergschnecken (SGF 721.1.21) wird wie folgt geändert:
+Änderungen bisherigen Rechts – Schutz von Weinbergschnecken
+1
+Der Beschluss vom 24. März 1981 über den Schutz von Weinbergschnecken (SGF 721.1.21) wird wie folgt geändert:
 ...
 Art. 28
-
-von
-
-h) Sammeln von Pilzen
-
+Änderungen bisherigen Rechts – Sammeln von Pilzen
+1
 Der Beschluss vom 9. Juni 1998 über das Sammeln von Pilzen (SGF
 721.1.51) wird wie folgt geändert:
 ...
 Art. 29
-
-i) Pilzreservat La Chanéaz
-
+Änderungen bisherigen Rechts – Pilzreservat La Chanéaz
+1
 Die Verordnung vom 14. Dezember 2009 über das Pilzreservat La
 Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz (SGF 721.1.52)
 wird wie folgt geändert:
 ...
 Art. 30
-
-j) Pilzreservat Moosboden
-
+Änderungen bisherigen Rechts – Pilzreservat Moosboden
+1
 Der Beschluss vom 12. Oktober 1999 über das Pilzreservat Moosboden,
-Gemeinde Cerniat, Staatswald Höllbach (SGF 721.1.53) wird wie folgt
-geändert:
+Gemeinde Cerniat, Staatswald Höllbach (SGF 721.1.53) wird wie folgt geändert:
 ...
 Art. 31
-k) Naturschutzgebiet des Pérolles-See
+
+Änderungen bisherigen Rechts – Naturschutzgebiet des Pérolles-See
+1
 Das Reglement vom 31. Mai 1983 betreffend das Naturschutzgebiet des
 Pérolles-Sees (SGF 721.2.31) wird wie folgt geändert:
 ...
-Art. 32
-
-l) Naturschutzgebiet des Vanil-Noir
 
 9
 
-Zivilgesetzbuch, Ausführungsverordnung
-
 210.11
 
+Zivilgesetzbuch, Ausführungsverordnung
+
+Art. 32
+
+Änderungen bisherigen Rechts – Naturschutzgebiet des VanilNoir
+1
 Das Reglement vom 11. Januar 1983 betreffend das Naturschutzgebiet des
 Vanil-Noir (SGF 721.2.51) wird wie folgt geändert:
 ...
 Art. 33
 
-m) Waldreservat Vanil du Paradis und Vanil de la Fayère
-
+Änderungen bisherigen Rechts – Waldreservat Vanil du Paradis
+und Vanil de la Fayère
+1
 Der Beschluss vom 19. April 1995 über das Waldreservat Vanil du Paradis
 und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens (SGF
 721.3.12) wird wie folgt geändert:
 ...
 Art. 34
 
-n) Nutzbarmachung der Wasserkräfte
-
-Die Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über die
-Nutzbarmachung der Wasserkräfte (SGF 773.11) wird wie folgt geändert:
+Änderungen bisherigen Rechts – Nutzbarmachung der Wasserkräfte
+1
+Die Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über
+die Nutzbarmachung der Wasserkräfte (SGF 773.11) wird wie folgt geändert:
 ...
 Art. 35
-
-o) Landwirtschaft
-
+Änderungen bisherigen Rechts – Landwirtschaft
+1
 Das Landwirtschaftsreglement vom 27. März 2007 (SGF 910.11) wird wie
 folgt geändert:
 ...
 Art. 36
-
 Inkrafttreten
-
+1
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 10
+
+210.11
+
+Zivilgesetzbuch, Ausführungsverordnung
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+11.12.2012
+30.11.2015
+30.11.2015
+
+Berührtes Element
+Erlass
+Art. 8
+Art. 8a
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+
+Inkrafttreten
+01.01.2013
+30.11.2015
+30.11.2015
+
+Quelle (ASF seit 2002)
+2012_122
+2015_121
+2015_121
+
+Inkrafttreten
+01.01.2013
+30.11.2015
+30.11.2015
+
+Quelle (ASF seit 2002)
+2012_122
+2015_121
+2015_121
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 8
+Art. 8a
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+
+Beschluss
+11.12.2012
+30.11.2015
+30.11.2015
+
+11
