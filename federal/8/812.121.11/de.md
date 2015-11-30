@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20141201-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Verzeichnisse der Betäubungsmittel,
 psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
-vom 30. Mai 2011 (Stand am 1. Dezember 2014)
+vom 30. Mai 2011 (Stand am 1. Dezember 2015)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 25. Mai 20111
@@ -184,9 +184,9 @@ Gesamtverzeichnis
 der kontrollierten Substanzen der Verzeichnisse a–d
 Bezeichnung
 
-GTIN
-
 Acetorphin
+
+GTIN
 
 7611746000006
 
@@ -322,6 +322,13 @@ Anileridin
 
 a
 
+Barbexaclon
+siehe unter Phenobarbital (-)-Propylhexedrin (1:1)
+
+7611746168010
+
+b
+
 5
 
 4
@@ -338,13 +345,6 @@ Bezeichnung
 GTIN
 
 Verzeichnis
-
-Barbexaclon
-siehe unter Phenobarbital (-)-Propylhexedrin (1:1)
-
-7611746168010
-
-b
 
 Barbital
 
@@ -481,16 +481,6 @@ Camazepam
 
 b
 
-5
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
-
 Cannabis
 Hanfpflanzen oder Teile davon, welche einen durchschnittlichen Gesamt-THC-Gehalt von mindestens
 1,0 Prozent aufweisen und sämtliche Gegenstände und
@@ -499,8 +489,6 @@ Gesamt-THC-Gehalt von mindestens 1,0 Prozent hergestellt werden.
 
 7611746999522
 
-Verzeichnis
-
 d
 
 Cannabisextrakt siehe unter Cannabis
@@ -508,6 +496,17 @@ Cannabisextrakt siehe unter Cannabis
 7611746999515
 
 d
+5
+
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
 
 Cannabisharz (Haschisch)
 
@@ -631,18 +630,6 @@ Clobazam
 
 b
 
-6
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 Clonazepam
 
 7611746176008
@@ -679,6 +666,18 @@ Cocablätter
 
 a
 
+6
+
+812.121.11
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+GTIN
+
+Verzeichnis
+
 Cocaextrakte
 ausgenommen sind Cocaextrakte, deren Gehalt an
 Cocain, Ecgonin oder andere Ecgonin-Alkaloide insgesamt 1,25 ppm oder 1,25 Milligramm pro Liter oder pro
@@ -706,6 +705,7 @@ die für codeinhaltige Präparate anwendbar sind)
 7611746022008
 
 a
+c
 
 Codeinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
@@ -716,9 +716,6 @@ Form höchstens 2,5 % Codein enthalten. Die Einteilung
 dieser Präparate in Abgabekategorien erfolgt durch das
 Institut (siehe Art. 22 der V vom 17. Okt. 20016 über die
 Arzneimittel).
-
-c
-
 Codein-N-Oxid
 
 7611746023005
@@ -761,22 +758,6 @@ CP 47,497-C9-Homologes, 3-[4-(1,1-Dimethylnonyl)2-hydroxyphenyl]-cyclohexanol
 
 d
 
-6
-
-SR 812.212.21
-
-7
-
-812.121.11
-
-Bezeichnung
-
-Heilmittel
-
-GTIN
-
-Verzeichnis
-
 m-CPP siehe unter m-Chlorphenylpiperazin
 
 7611746991038
@@ -807,6 +788,22 @@ d
 7611746138013
 
 d
+
+6
+
+SR 812.212.21
+
+7
+
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
 
 Cyclobarbital
 
@@ -903,18 +900,6 @@ siehe unter N,N-Diethyltryptamin
 
 d
 
-8
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 N,N-Diethyllysergamid
 siehe unter Lysergsäurediethylamid
 
@@ -947,19 +932,32 @@ difenoxinhaltige Präparate anwendbar sind)
 
 a
 
+8
+
+812.121.11
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+GTIN
+
+c
+
 Difenoxinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie als Base berechnet je Abgabe-Einheit höchstens
 0,5 mg Difenoxin und eine mindesten 5 % der Difenoxin-Menge entsprechende Menge Atropinsulfat enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der V vom
 17. Okt. 2001 über die Arzneimittel).
-
-c
-
 Dihydrocodein (unter Vorbehalt der Bestimmungen,
-7611746032007
 die für dihydrocodeinhaltige Präparate anwendbar sind)
 
+Verzeichnis
+
+7611746032007
+
 a
+c
 
 Dihydrocodeinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
@@ -968,9 +966,6 @@ Hilfsstoff) und als Base berechnet je Einnahme-Einheit
 nicht mehr als 100 mg Dihydrocodein oder in nicht
 abgeteilter Form höchstens 2,5 % Dihydrocodein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der V vom
 17. Okt. 2001 über die Arzneimittel).
-
-c
-
 Dihydrocodeinon siehe unter Hydrocodon
 
 7611746051008
@@ -1033,18 +1028,6 @@ d
 
 d
 
-9
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 2,5-Dimethoxy-4-(n)-propylthiophenethylamin
 (2C-T-7)
 
@@ -1072,6 +1055,18 @@ siehe unter Psilocin
 7611746151005
 
 d
+
+9
+
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
 
 3-(2-Dimethylaminoethyl)-indol-4-yldihydrogenphosphat siehe unter Psilocybin
 
@@ -1169,7 +1164,9 @@ DMA siehe unter 2,5-Dimethoxyamphetamin
 
 d
 
-DMHP siehe unter Dimethylheptyltetrahydrocannabinol 7611746141006
+DMHP siehe unter Dimethylheptyltetrahydrocannabinol
+
+7611746141006
 
 d
 
@@ -1184,18 +1181,6 @@ DOB siehe unter 4-Brom-2,5-dimethoxyamphetamin
 7611746137009
 
 d
-
-10
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
 
 DOET siehe unter 2,5-Dimethoxy-4-ethylamphetamin
 
@@ -1223,10 +1208,24 @@ Drotebanol
 
 a
 
-Ecgonin und seine Ester und Derivate, die in Ecgonin 7611746041009
+Ecgonin und seine Ester und Derivate, die in Ecgonin
 oder Cocain verwandelt werden können
 
+7611746041009
+
 a
+
+10
+
+812.121.11
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+GTIN
+
+Verzeichnis
 
 Ephedron siehe unter Methcathinon
 
@@ -1329,15 +1328,6 @@ Etilamfetamin [(+)-Isomer]
 7611746186007
 
 b
-11
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
 
 Etizolam
 
@@ -1380,6 +1370,17 @@ Fenetyllin
 7611746120001
 
 a
+11
+
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
 
 Fenproporex
 
@@ -1511,27 +1512,13 @@ a
 
 4-Hydroxybuttersäure
 von der Kontrolle ausgenommen ist der Ester Gammabutyrolacton (GBL) wenn er industriell eingesetzt wird.
+Der private Gebrauch des Esters Gammabutyrolacton
+(GBL) ist nicht von der Kontrolle ausgenommen.
 
 7611746400004
 
 a
 
-12
-
-Verzeichnis
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
-Der private Gebrauch des Esters Gammabutyrolacton
-(GBL) ist nicht von der Kontrolle ausgenommen.
 1-Hydroxy-3-(1,2-dimethylheptyl)-7,8,9,10tetrahydro-6,6,9-trimethyl-6H-dibenzo[b,d]pyran
 siehe unter Dimethylheptyltetrahydrocannabinol
 
@@ -1550,6 +1537,18 @@ a
 7611746149002
 
 d
+
+12
+
+812.121.11
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+GTIN
+
+Verzeichnis
 
 N-Hydroxy-MDA
 siehe unter N-Hydroxy-3,4-methylendioxyamphetamin
@@ -1692,18 +1691,6 @@ Dextromethorphan untersteht nicht der Kontrolle
 
 a
 
-13
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 Levomoramid
 
 7611746060000
@@ -1740,6 +1727,18 @@ Lophophora williamsii siehe unter Peyotl
 7611746371007
 
 d
+
+13
+
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
 
 Loprazolam
 
@@ -1813,7 +1812,9 @@ MDEA siehe unter N-Ethyl-3,4methylendioxyamphetamin
 
 d
 
-MDMA siehe unter 3,4-Methylendioxymethamphetamin 7611746148005
+MDMA siehe unter 3,4-Methylendioxymethamphetamin
+
+7611746148005
 
 d
 
@@ -1877,18 +1878,6 @@ Metazocin
 
 a
 
-14
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 Methadol siehe unter Dimepheptanol
 
 7611746035008
@@ -1924,6 +1913,18 @@ Methcathinon (Ephedron) [(±-Isomer)
 7611746331001
 
 d
+
+14
+
+812.121.11
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+GTIN
+
+Verzeichnis
 
 para-Methoxyamphetamin
 siehe unter Paramethoxyamphetamin (PMA)
@@ -2050,22 +2051,10 @@ Methylphenobarbital
 
 b
 
-15
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
-
 1-(4-Methylphenyl)-2-methylaminopropan-1-on
 siehe unter 4-Methylmethcathinon
 
 7611746991007
-
-Verzeichnis
 
 d
 
@@ -2098,6 +2087,17 @@ Methyprylon
 7611746206002
 
 b
+15
+
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
 
 Metopon
 
@@ -2213,18 +2213,6 @@ Nicodicodin
 
 a
 
-16
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 Nicomorphin
 
 7611746084006
@@ -2266,6 +2254,18 @@ Norlevorphanol
 7611746087007
 
 a
+
+16
+
+812.121.11
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+GTIN
+
+Verzeichnis
 
 Normethadon
 
@@ -2337,10 +2337,13 @@ Opium Trockenextrakt 20 % Morphin
 
 a
 
-Opium/Rohopium (unter Vorbehalt der Bestimmungen, 7611746160007
+Opium/Rohopium (unter Vorbehalt der Bestimmungen,
 die für opiumhaltige Präparate anwendbar sind)
 
+7611746160007
+
 a
+c
 
 Opiumhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
@@ -2353,25 +2356,11 @@ einem solchen Umfang verwendet werden können.
 Die Einteilung dieser Präparate in Abgabekategorien
 erfolgt durch das Institut (siehe Art. 22 der V vom
 17. Okt. 2001 über die Arzneimittel).
-
-c
-
 Opiumpulver eingestellt 10 % Morphin
 
 7611746078302
 
 a
-17
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
 
 Opiumtinktur eingestellt 1 % Morphin
 
@@ -2414,6 +2403,17 @@ Oxymorphon
 7611746093008
 
 a
+17
+
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
 
 Panaeolus siehe unter Halluzinogene Pilze
 
@@ -2561,18 +2561,6 @@ Phencyclidin (PCP)
 
 a
 
-18
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 Phendimetrazin [(±)-Isomer; trans]
 
 7611746205012
@@ -2614,6 +2602,18 @@ Phentermin
 7611746215004
 
 b
+
+18
+
+812.121.11
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+GTIN
+
+Verzeichnis
 
 1-(1-Phenyl-cyclohexyl)-pyrrolidin
 siehe unter Rolicyclidin
@@ -2722,17 +2722,6 @@ Psilocybe siehe unter Halluzinogene Pilze
 7611746370000
 
 d
-19
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
 
 Psilocybin
 
@@ -2772,10 +2761,22 @@ Dextrorphan untersteht nicht der Kontrolle
 
 a
 
+19
+
+812.121.11
+
+Bezeichnung
+
 Rauchopium und die bei seiner Herstellung oder
 seinem Gebrauch entstehenden Rückstände
 
+Heilmittel
+
+GTIN
+
 7611746131007
+
+Verzeichnis
 
 d
 
@@ -2903,18 +2904,6 @@ stereochemische Varianten ausser (-)-trans-9-THC
 
 d
 
-20
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 Tetrazepam
 
 7611746221005
@@ -2957,6 +2946,18 @@ Tilidin [(±)-Isomer; trans]
 7611746116004
 
 a
+
+20
+
+812.121.11
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+GTIN
+
+Verzeichnis
 
 TMA siehe unter 3,4,5-Trimethoxyamphetamin
 
@@ -3204,6 +3205,13 @@ Cocablätter
 
 a
 
+Cocaextrakte
+ausgenommen sind Cocaextrakte, deren Gehalt an
+
+7611746999461
+
+a
+
 7
 
 22
@@ -3211,24 +3219,15 @@ a
 Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 5. Sept. 2014, in Kraft seit
 1. Okt. 2014 (AS 2014 3011).
 
-812.121.11
-
 Betäubungsmittelverzeichnisverordnung
 
 Bezeichnung
 
+812.121.11
+
 GTIN
 
 Verzeichnis
-
-Cocaextrakte
-ausgenommen sind Cocaextrakte, deren Gehalt an
-Cocain, Ecgonin oder andere Ecgonin-Alkaloide insgesamt 1,25 ppm oder 1,25 Milligramm pro Liter oder pro
-Kilogramm nicht übersteigt.
-
-7611746999461
-
-a
 
 Cocain
 
@@ -3266,6 +3265,9 @@ Desomorphin
 7611746025009
 
 a
+
+Cocain, Ecgonin oder andere Ecgonin-Alkaloide insgesamt 1,25 ppm oder 1,25 Milligramm pro Liter oder pro
+Kilogramm nicht übersteigt.
 
 Dexamfetamin siehe unter Dexamphetamin
 
@@ -3312,8 +3314,9 @@ difenoxinhaltige Präparate anwendbar sind)
 a
 
 Dihydrocodein (unter Vorbehalt der Bestimmungen,
-7611746032007
 die für dihydrocodeinhaltige Präparate anwendbar sind)
+
+7611746032007
 
 a
 
@@ -3377,17 +3380,6 @@ Diphenoxylat
 7611746038009
 
 a
-23
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
 
 Dipipanon
 
@@ -3400,9 +3392,22 @@ Drotebanol
 7611746040002
 
 a
+23
 
-Ecgonin und seine Ester und Derivate, die in Ecgonin 7611746041009
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
+
+Ecgonin und seine Ester und Derivate, die in Ecgonin
 oder Cocain verwandelt werden können
+
+7611746041009
 
 a
 
@@ -3560,18 +3565,6 @@ Levacetylmethadol [(-)-Isomer] (LAAM)
 
 a
 
-24
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 Levamphetamin [(-)-Isomer]
 
 7611746197003
@@ -3583,6 +3576,18 @@ Levomethamphetamin
 7611746290001
 
 a
+
+24
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+812.121.11
+
+GTIN
+
+Verzeichnis
 
 Levomethadon
 
@@ -3745,17 +3750,6 @@ Moramid-Zwischenprodukt
 7611746076001
 
 a
-25
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
 
 Morpheridin
 
@@ -3768,6 +3762,17 @@ Morphin
 7611746078005
 
 a
+25
+
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
 
 Morphinmethobromid und andere Morphinabkömmlinge mit fünfwertigem Stickstoff
 
@@ -3888,8 +3893,10 @@ Opium Trockenextrakt 20 % Morphin
 
 a
 
-Opium/Rohopium (unter Vorbehalt der Bestimmungen, 7611746160007
+Opium/Rohopium (unter Vorbehalt der Bestimmungen,
 die für opiumhaltige Präparate anwendbar sind)
+
+7611746160007
 
 a
 
@@ -3923,18 +3930,6 @@ Oxycodon
 
 a
 
-26
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 Oxymorphon
 
 7611746093008
@@ -3946,6 +3941,18 @@ Para-fluorofentanyl siehe unter p-Fluorofentanyl
 7611746048008
 
 a
+
+26
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+812.121.11
+
+GTIN
+
+Verzeichnis
 
 PCP siehe unter Phencyclidin
 
@@ -4108,18 +4115,6 @@ Sufentanil
 
 a
 
-27
-
-812.121.11
-
-Heilmittel
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 Tapentadol
 
 7611746990888
@@ -4137,6 +4132,17 @@ Thebain
 7611746114000
 
 a
+27
+
+812.121.11
+
+Bezeichnung
+
+Heilmittel
+
+GTIN
+
+Verzeichnis
 
 Thiofentanyl
 
@@ -4164,10 +4170,9 @@ a
 
 28
 
-812.121.11
-
 Betäubungsmittelverzeichnisverordnung
 
+812.121.11
 Anhang 38
 (Art. 2 Abs. 1)
 
@@ -4344,9 +4349,9 @@ Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 5. Sept. 2014, in Kraft seit
 
 812.121.11
 
-Heilmittel
-
 Bezeichnung
+
+Heilmittel
 
 GTIN
 
@@ -4546,11 +4551,11 @@ b
 
 30
 
-812.121.11
-
 Betäubungsmittelverzeichnisverordnung
 
 Bezeichnung
+
+812.121.11
 
 GTIN
 
@@ -4700,10 +4705,6 @@ Anhang 4
 Verzeichnis c
 Bezeichnung
 
-GTIN
-
-Verzeichnis
-
 Codeinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie einen oder mehrere andere Bestandteile (Wirk- oder
@@ -4713,9 +4714,6 @@ Form höchstens 2,5 % Codein enthalten. Die Einteilung
 dieser Präparate in Abgabekategorien erfolgt durch das
 Institut (siehe Art. 22 der V vom 17. Okt. 20019 über die
 Arzneimittel).
-
-c
-
 Dextropropoxyphenhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie zur oralen Anwendung bestimmt sind und die Dosis
@@ -4724,17 +4722,11 @@ als Base berechnet je Einnahme-Einheit nicht mehr als
 nicht übersteigt. Sie dürfen keine anderen Betäubungsmittel oder psychotropen Stoffe enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch
 das Institut (siehe Art. 22 der V vom 17. Okt. 2001 über
 die Arzneimittel).
-
-c
-
 Difenoxinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie als Base berechnet je Abgabe-Einheit höchstens
 0,5 mg Difenoxin und eine mindestens 5 % der Difenoxin-Menge entsprechende Menge Atropinsulfat enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der V vom
 17. Okt. 2001 über die Arzneimittel).
-
-c
-
 Dihydrocodeinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie einen oder mehrere andere Bestandteile (Wirk- oder
@@ -4742,24 +4734,29 @@ Hilfsstoff) und als Base berechnet je Einnahme-Einheit
 nicht mehr als 100 mg Dihydrocodein oder in nicht
 abgeteilter Form höchstens 2,5 % Dihydrocodein enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der V vom
 17. Okt. 2001 über die Arzneimittel).
-
-c
-
 9
 
 32
 
 SR 812.212.21
 
+GTIN
+
+Verzeichnis
+
+c
+
+c
+
+c
+
+c
+
 812.121.11
 
 Betäubungsmittelverzeichnisverordnung
 
 Bezeichnung
-
-GTIN
-
-Verzeichnis
 
 Ethylmorphinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
@@ -4768,9 +4765,6 @@ Hilfsstoff) und als Base berechnet je Einnahme-Einheit
 nicht mehr als 100 mg Ethylmorphin oder in nicht
 abgeteilter Form höchstens 2,5 % Ethylmorphin enthalten. Die Einteilung dieser Präparate in Abgabekategorien erfolgt durch das Institut (siehe Art. 22 der V vom
 17. Okt. 2001 über die Arzneimittel).
-
-c
-
 Opiumhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie höchstens 0,2 % Morphin als Morphinbase berechnet
@@ -4782,9 +4776,6 @@ einem solchen Umfang verwendet werden können.
 Die Einteilung dieser Präparate in Abgabekategorien
 erfolgt durch das Institut (siehe Art. 22 der V vom
 17. Okt. 2001 über die Arzneimittel).
-
-c
-
 Pholcodinhaltige Präparate
 sind von der Kontrolle teilweise ausgenommen, wenn
 sie einen oder mehrere andere Bestandteile (Wirk- oder
@@ -4793,6 +4784,14 @@ nicht mehr als 100 mg Pholcodin oder in nicht abgeteilter Form höchstens 2,5 % 
 Einteilung dieser Präparate in Abgabekategorien erfolgt
 durch das Institut (siehe Art. 22 der V vom 17. Okt.
 2001 über die Arzneimittel).
+
+GTIN
+
+Verzeichnis
+
+c
+
+c
 
 c
 
@@ -4920,11 +4919,11 @@ d
 Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 5. Sept. 2014, in Kraft seit
 1. Okt. 2014 (AS 2014 3011).
 
-812.121.11
-
 Betäubungsmittelverzeichnisverordnung
 
 Bezeichnung
+
+812.121.11
 
 GTIN
 
@@ -5075,6 +5074,11 @@ DET siehe unter N,N-Diethyltryptamin
 
 d
 
+Diacetylmorphin siehe unter Heroin
+
+7611746050001
+
+d
 35
 
 812.121.11
@@ -5086,12 +5090,6 @@ Heilmittel
 GTIN
 
 Verzeichnis
-
-Diacetylmorphin siehe unter Heroin
-
-7611746050001
-
-d
 
 Diamorphin siehe unter Heroin
 
@@ -5219,23 +5217,23 @@ d
 
 d
 
-36
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 5-(1,1-Dimethyloctyl)-2-[3-hydroxy-cyclohexyl]phenol siehe unter CP 47,497-C8-Homologes
 
 7611746990949
 
 d
+
+36
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+812.121.11
+
+GTIN
+
+Verzeichnis
 
 3-[4-(1,1-Dimethyloctyl)-2-hydroxyphenyl]cyclohexanol siehe unter CP 47,497-C8-Homologes
 
@@ -5255,15 +5253,17 @@ DMA siehe unter 2,5-Dimethoxyamphetamin
 
 d
 
-DMHP siehe unter Dimethylheptyltetrahydrocannabinol 7611746141006
+DMHP siehe unter Dimethylheptyltetrahydrocannabinol
+
+7611746141006
 
 d
 
 DMT siehe unter N,N-Dimethyltryptamin
 
-d
-
 7611746297000
+
+d
 
 DOB siehe unter 4-Brom-2,5-dimethoxyamphetamin
 
@@ -5384,13 +5384,14 @@ d
 7611746990918
 
 d
+
 37
 
 812.121.11
 
-Heilmittel
-
 Bezeichnung
+
+Heilmittel
 
 GTIN
 
@@ -5508,7 +5509,9 @@ MDEA siehe unter N-Ethyl-3,4methylendioxyamphetamin
 
 d
 
-MDMA siehe unter 3,4-Methylendioxymethamphetamin 7611746148005
+MDMA siehe unter 3,4-Methylendioxymethamphetamin
+
+7611746148005
 
 d
 
@@ -5550,11 +5553,11 @@ d
 
 38
 
-812.121.11
-
 Betäubungsmittelverzeichnisverordnung
 
 Bezeichnung
+
+812.121.11
 
 GTIN
 
@@ -5707,6 +5710,11 @@ Paramethoxymethamphetamin (PMMA)
 
 d
 
+PCE siehe unter Eticyclidin
+
+7611746140009
+
+d
 39
 
 812.121.11
@@ -5718,12 +5726,6 @@ Heilmittel
 GTIN
 
 Verzeichnis
-
-PCE siehe unter Eticyclidin
-
-7611746140009
-
-d
 
 PCPY siehe unter Rolicyclidin
 
@@ -5886,24 +5888,24 @@ TFMPP siehe unter Trifluoromethylphenylpiperazin
 
 d
 
-40
-
-812.121.11
-
-Betäubungsmittelverzeichnisverordnung
-
-Bezeichnung
-
-GTIN
-
-Verzeichnis
-
 1-[1-(2-Thienyl)-cyclohexyl]-piperidin
 siehe unter Tenocyclidin
 
 7611746154006
 
 d
+
+40
+
+Betäubungsmittelverzeichnisverordnung
+
+Bezeichnung
+
+812.121.11
+
+GTIN
+
+Verzeichnis
 
 TMA siehe unter 3,4,5-Trimethoxyamphetamin
 
@@ -5999,19 +6001,18 @@ Verbindung durch eine der folgenden Arten modifiziert wird:
 Substituenten weiter substituiert werden;
 – durch Substitution an der Position 3 mit einem Alkyl-Substituenten;
 – durch Substitution am 2-Amino-Stickstoffatom mit Alkyl- oder
-Dialkylgruppen oder durch Einschluss des 2-Amino-Stickstoffatoms in
-eine zyklische Struktur.
 
 11
+
+Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011 (AS 2011 5649). Bereinigt
+gemäss Ziff. I der V des EDI vom 20. Nov. 2012 (AS 2012 6803), vom 8. Nov. 2013
+(AS 2013 4515), vom 3. Nov. 2014 (AS 2014 4381) und vom 2. Nov. 2015, in Kraft seit
+1. Dez. 2015 (AS 2015 5093).
+SR 812.121.1
 
 12
 
 42
-
-Fassung gemäss Ziff. I der V des EDI vom 21. Nov. 2011 (AS 2011 5649). Bereinigt
-gemäss Ziff. I der V des EDI vom 20. Nov. 2012 (AS 2012 6803), vom 8. Nov. 2013
-(AS 2013 4515) und vom 3. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 4381).
-SR 812.121.1
 
 Betäubungsmittelverzeichnisverordnung
 
@@ -6019,6 +6020,8 @@ Betäubungsmittelverzeichnisverordnung
 
 Nummer Bezeichnung
 
+Dialkylgruppen oder durch Einschluss des 2-Amino-Stickstoffatoms in
+eine zyklische Struktur.
 Naphthylpyrovalerone sind von der Kontrolle nach den Kapiteln 5 und 6 der
 Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011 ausgenommen, wenn sie von Unternehmen mit einer Betriebsbewilligung für den
 Umgang mit kontrollierten Substanzen des Verzeichnisses e industriell
@@ -6063,7 +6066,6 @@ durch Substitution an der Position 3 des Indenrings mit Alkyl-, Alkenyl-,
 Cycloalkylmethyl-, Cycloalkylethyl- oder 2-(4-Morpholinyl)ethylSubstituenten, unabhängig von weiteren Substitutionen am Indenring in
 irgendeinem Ausmass oder von weiteren Substitutionen am Naphthylring in
 irgendeinem Ausmass.
-
 43
 
 812.121.11
@@ -6376,6 +6378,10 @@ private Gebrauch ist nicht von der Kontrolle ausgenommen.
 6-(2-Aminopropyl)benzofuran
 6-APB
 
+53
+
+p-FPP
+Parafluorphenylpiperazin
 47
 
 812.121.11
@@ -6384,12 +6390,7 @@ Heilmittel
 
 Nummer Bezeichnung
 
-53
-
-p-FPP
-Parafluorphenylpiperazin
 1-(4-Fluorphenyl)piperazin
-
 54
 
 m-FPP
@@ -6461,6 +6462,11 @@ AM-1248
 AM-2232
 1-(4-Cyanobutyl)-3-(1-naphthoyl)indol
 
+66
+
+AM-2233
+1-[(N-methylpiperidin-2-yl)methyl]-3-(2-iodbenzoyl)indol
+
 48
 
 Betäubungsmittelverzeichnisverordnung
@@ -6468,11 +6474,6 @@ Betäubungsmittelverzeichnisverordnung
 812.121.11
 
 Nummer Bezeichnung
-
-66
-
-AM-2233
-1-[(N-methylpiperidin-2-yl)methyl]-3-(2-iodbenzoyl)indol
 
 67
 
@@ -6548,16 +6549,16 @@ URB-754
 4-AcO-DIPT
 3-[2-[bis(1-Methylethyl)amino]ethyl]-1H-Indol-4-ol acetat
 
+81
+
+4-Acetoxy-N,N-dipropyltryptamin
+4-AcO-DPT
+
 49
 
 812.121.11
 
 Nummer Bezeichnung
-
-81
-
-4-Acetoxy-N,N-dipropyltryptamin
-4-AcO-DPT
 
 82
 
@@ -6630,6 +6631,11 @@ mFBT
 oFBT
 (8-Methyl-8-azabicyclo[3.2.1]octan-3-yl)-2-fluorbenzoat
 
+94
+
+m-Methoxyethylamphetamin
+N-Ethyl-1-(3-methoxyphenyl)propan-2-amin
+
 50
 
 Heilmittel
@@ -6639,11 +6645,6 @@ Betäubungsmittelverzeichnisverordnung
 812.121.11
 
 Nummer Bezeichnung
-
-94
-
-m-Methoxyethylamphetamin
-N-Ethyl-1-(3-methoxyphenyl)propan-2-amin
 
 95
 
@@ -6716,6 +6717,11 @@ PB22
 Chinolin-8-yl-[1-pentyl-1H-indol-3-yl]-carboxylat
 Chinolin-8-yl-[1-pentyl-1H-indol]-3-carboxylat
 
+107
+
+BB22
+Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol-3-yl]-carboxylat
+Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol]-3-carboxylat
 51
 
 812.121.11
@@ -6723,12 +6729,6 @@ Chinolin-8-yl-[1-pentyl-1H-indol]-3-carboxylat
 Heilmittel
 
 Nummer Bezeichnung
-
-107
-
-BB22
-Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol-3-yl]-carboxylat
-Chinolin-8-yl-[1-(cyclohexylmethyl)-1H-indol]-3-carboxylat
 
 108
 
@@ -6793,14 +6793,6 @@ AB-FUBINACA
 N-[1-(Aminocarbonyl)-2-methylpropyl]-1-[(4-fluorophenyl)methyl]-1Hindazolyl-3-carboxamid
 N-[1-(Aminocarbonyl)-2-methylpropyl]-1-[(4-fluorphenyl)methyl]-1Hindazol-3-carboxamid
 
-52
-
-Betäubungsmittelverzeichnisverordnung
-
-812.121.11
-
-Nummer Bezeichnung
-
 119
 
 AB-PINACA
@@ -6810,6 +6802,14 @@ N-[1-(Aminocarbonyl)-2-methylpropyl]-1-pentyl-1H-indazolyl-3carboxamid
 
 AH-7921
 3,4-Dichlor-N-[(1-dimethylamino)cyclohexylmethyl]benzamid
+
+52
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
 
 121
 
@@ -6862,14 +6862,6 @@ Methyl-2-(3,4-dichlorphenyl)-2-(piperidin-2-yl)acetat
 5-IT
 5-(2-Aminopropyl)indol
 
-53
-
-812.121.11
-
-Heilmittel
-
-Nummer Bezeichnung
-
 130
 
 Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a,
@@ -6878,6 +6870,14 @@ a-Ethylphenethylamin, oder N-Alkyl-a-ethylphenethylamin durch Substitution im Ph
 Phenylring durch einen oder mehrere andere univalente Substituenten weiter
 substituiert werden.
 Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen.
+
+53
+
+812.121.11
+
+Heilmittel
+
+Nummer Bezeichnung
 
 131
 
@@ -6915,14 +6915,6 @@ Pyrazolam
 Von der Kontrolle ausgenommen ist die industrielle Verwendung in Forschung und Entwicklung. Der private Gebrauch ist nicht von der Kontrolle
 ausgenommen.
 
-54
-
-Betäubungsmittelverzeichnisverordnung
-
-812.121.11
-
-Nummer Bezeichnung
-
 136
 
 Flubromazepam
@@ -6944,6 +6936,14 @@ Diphenidin
 
 Methoxphenidin
 1-[1-(2-Methoxyphenyl)-2-phenylethyl]piperidin
+
+54
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
 
 140
 
@@ -6998,12 +6998,6 @@ Allylescalin
 3,5-Dimethoxy-4-(2-propenyloxy)phenethylamin
 2-[3,5-Dimethoxy-4-(2-propenyloxyphenyl)]ethylamin
 
-55
-
-812.121.11
-
-Nummer Bezeichnung
-
 149
 
 Methallylescalin
@@ -7027,6 +7021,13 @@ Methallylescalin
 25C-NBOH
 4-Chlor-2,5-dimethoxy-N-(2-hydroxybenzyl)phenethylamin
 2-(4-Chlor-2,5-dimethoxyphenyl)-N-(2-hydroxybenzyl)ethylamin
+55
+
+812.121.11
+
+Heilmittel
+
+Nummer Bezeichnung
 
 153
 
@@ -7070,9 +7071,147 @@ Alpha-Methyltryptamin
 AMT
 1-(Indol-3-yl)propan-2-amin
 
-v
+161
+
+alpha-PPT
+alpha-Pyrrolidinopropiothiophenon
+2-(1-Pyrrolidinyl)-1-(2-thienyl)-1-propanon
+
+162
+
+alpha-PBT
+alpha-Pyrrolidinobutiothiophenon
+2-(1-Pyrrolidinyl)-1-(2-thienyl)-1-butanon
+
+163
+
+alpha-PVT
+alpha-Pyrrolidinopentiothiophenon
+2-(1-Pyrrolidinyl)-1-(2-thienyl)-1-pentanon
+
+164
+
+1P-LSD
+1-Propionyl-lysergsäurediethylamid
+9,10-Didehydro-N,N-diethyl-6-methyl-1-propionylergolin-8-carboxamid
+
+165
+
+ETH-LAD
+N-Ethyl-nor-lysergsäurediethylamid
+9,10-Didehydro-N,N,6-triethyl-ergolin-8-carboxamid
+
+166
+
+PRO-LAD
+N-Propyl-nor-lysergsäurediethylamid
+9,10-Didehydro-N,N-diethyl-6-propylergolin-8-carboxamid
 
 56
+
+Betäubungsmittelverzeichnisverordnung
+
+812.121.11
+
+Nummer Bezeichnung
+
+167
+
+AL-LAD
+N-Allyl-nor-lysergsäurediethylamid
+9,10-Didehydro-N,N,diethyl-6-(2-propenyl)-ergolin-8-carboxamid
+
+168
+
+LSZ
+Lysergsäure-2,4-dimethylazetidid
+1[(9,10-Didehydro-6-methylergolin-8-yl)-carbonyl]-2,4-dimethylazetidin
+
+169
+
+2-MAPB
+2-(N-Methyl-2-aminopropyl)benzofuran
+N,a-Dimethyl-2-benzofuranethanamin
+
+170
+
+AB-CHMINACA
+N-[1-(Aminocarbonyl)-2-methylpropyl]-1-(cyclohexylmethyl)-1H-indazol3-carboxamid
+
+171
+
+ADB-CHMINACA
+N-[1-(Aminocarbonyl)-2,2-dimethylpropyl]-1-(cyclohexylmethyl)-1Hindazol-3-carboxamid
+
+172
+
+MDMB-CHMINACA
+Methyl-2-(1-(cyclohexylmethyl)-1H-indazol-3-carboxamido)-3,3dimethylbutanoat
+
+173
+
+MDMB-CHMICA
+Methyl-2-(1-(cyclohexylmethyl)-1H-indol-3-carboxamido)-3,3dimethylbutanoat
+
+174
+
+EG-018
+3-(1-Naphthoyl)-1-pentylcarbazol
+
+175
+
+Deschloretizolam
+2-Ethyl-9-methyl-4-phenyl-6H-thien[3,2-f][1,2,4]triazol[4,3-a][1,4]diazepin
+Von der Kontrolle ausgenommen ist die industrielle Verwendung in
+Forschung und Entwicklung. Der private Gebrauch ist nicht von der
+Kontrolle ausgenommen.
+
+176
+
+Flubromazolam
+8-Brom-6-(2-fluorphenyl)-1-methyl-4H-[1,2,4]triazol[4,3a][1,4]benzodiazepin
+Von der Kontrolle ausgenommen ist die industrielle Verwendung in
+Forschung und Entwicklung. Der private Gebrauch ist nicht von der
+Kontrolle ausgenommen.
+
+177
+
+Fladrafinil
+2-{[Bis(4-fluorphenyl)methyl]sulfinyl}-N-hydroxyacetamid
+Von der Kontrolle ausgenommen ist die industrielle Verwendung in
+Forschung und Entwicklung. Der private Gebrauch ist nicht von der
+Kontrolle ausgenommen.
+57
+
+812.121.11
+
+Nummer Bezeichnung
+
+178
+
+HDMP-28
+Methylnaphthidat
+Methyl-2-naphthyl-2-piperidinylacetat
+
+179
+
+Acetyl-Fentanyl
+N-Phenyl-N-(1-(2-Phenylethyl)-4-piperidinyl)-acetamid
+
+180
+
+Butanoyl-Fentanyl
+N-Phenyl-N-(1-(2-Phenylethyl)-4-piperidinyl)-butyramid
+
+181
+
+3-Fluorphenmetrazin
+3-FPM
+2-(3-Fluorphenyl)-3-methylmorpholin
+
+v
+
+58
 
 Heilmittel
 
@@ -7107,7 +7246,7 @@ Sassafrasöl
 Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 5. Sept. 2014, in Kraft seit
 1. Okt. 2014 (AS 2014 3011).
 
-57
+59
 
 812.121.11
 
@@ -7156,9 +7295,10 @@ Guatemala
 Haiti
 Honduras
 Indien
+
 14
 
-58
+60
 
 Jordanien
 Kanada
