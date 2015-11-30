@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT)"
 short: "ORAT"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20150701-it-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20151201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore delle telecomunicazioni
 784.104
 
 (ORAT)
-del 6 ottobre 1997 (Stato 1° luglio 2015)
+del 6 ottobre 1997 (Stato 1° dicembre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12b, 28 capoverso 2 e 2bis, 59 capoverso 3, 62 e 64 capoverso 2 della
@@ -37,8 +37,8 @@ nell’allegato.
 Sezione 2: Gestione e attribuzione degli elementi d’indirizzo
 Art. 2
 
-Piani di numerazione e prescrizioni sulla gestione dei parametri
-di comunicazione
+Piani di numerazione e prescrizioni sulla gestione dei parametri di
+comunicazione
 
 1 L’Ufficio federale delle comunicazioni (UFCOM4) elabora i piani di numerazione
 ed emana le prescrizioni sulla gestione dei parametri di comunicazione. Esso tiene
@@ -305,10 +305,7 @@ d.
 
 il titolare non paga le tasse amministrative;
 
-e.25
-
-il richiedente è in fallimento, in liquidazione o in una procedura concordataria;
-
+dbis.25 il richiedente è in fallimento, in liquidazione o in una procedura concordataria;
 e.
 
 lo esigono altri motivi importanti quali ad esempio raccomandazioni, norme
@@ -320,7 +317,6 @@ elementi d’indirizzo in questione.
 3 Un elemento d’indirizzo è considerato revocato se il titolare decede o è radiato dal
 
 registro di commercio a seguito di un fallimento o di una liquidazione.26
-
 Art. 12
 
 Conseguenze della revoca
@@ -329,6 +325,7 @@ Conseguenze della revoca
 1bis L’UFCOM può decidere di posticipare l’efficacia della revoca se questa tocca
 utenti di elementi d’indirizzo in servizio o se lo esigono importanti ragioni tecniche
 o economiche.28
+
 20
 21
 22
@@ -537,7 +534,7 @@ Art. 13k35
 
 Fine dell’attività delegata
 
-1 L'UFCOM revoca l’autorizzazione o disdice il contratto senza indennizzo se un
+1 L’UFCOM revoca l’autorizzazione o disdice il contratto senza indennizzo se un
 
 delegato non soddisfa più le condizioni per lo svolgimento dell’attività delegata,
 cessa ogni attività o va in fallimento.
@@ -623,14 +620,14 @@ RS 235.1
 
 Telecomunicazioni
 
-Sezione 2: ...
-Art. 14 – 14c37
+Sezione 2: …
+Art. 14 a 14c37
 Art. 14cbis 38
 Art. 14cter 39
 Art. 14cquater 40
-Art. 14d– 14f 41
+Art. 14d a 14f 41
 Art. 14f bis 42
-Art. 14g– 14i 43
+Art. 14g a 14i 43
 Art. 15
 Abrogato
 
@@ -882,11 +879,6 @@ lo giustificano importanti motivi tecnici o economici.
 
 3 L’UFCOM stabilisce le condizioni per l’attribuzione.
 
-Art. 21
-
-Contenuto della domanda
-
-La domanda deve specificare:
 54
 55
 56
@@ -905,9 +897,13 @@ Abrogato dal n. I dell’O del 22 giu. 2005, con effetto dal 1° ago. 2005 (RU 2
 13
 
 784.104
+Art. 21
 
 Telecomunicazioni
 
+Contenuto della domanda
+
+La domanda deve specificare:
 a.
 
 il genere di servizio di telecomunicazione che il richiedente intende fornire;
@@ -983,7 +979,6 @@ gli forniscano le informazioni di cui all’articolo 22.
 numeri ai servizi prepagati, deve sorvegliare che tali numeri siano utilizzati. Se
 durante 24 mesi non vengono stabilite comunicazioni da e verso uno di questi numeri, il titolare deve mettere tale numero fuori servizio e, al più tardi dodici mesi dopo,
 metterlo a disposizione per l’attribuzione a un nuovo cliente.61
-
 59
 60
 61
@@ -1091,7 +1086,7 @@ Numeri gratuiti
 
 dono utilizzarli per il servizio corrispondente. Le domande di attribuzione sono
 trattate nell’ordine cronologico d’inoltro all’UFCOM.
-2 ...72
+2 …72
 2bis Il titolare di un numero attribuito individualmente deve garantire che in caso di
 esercizio, utilizzo o menzione del numero da parte di terzi sia rispettato il diritto
 applicabile, in particolare le disposizioni della presente ordinanza, le prescrizioni
@@ -1150,10 +1145,9 @@ Art. 24e77
 
 Condizioni d’utilizzazione
 
-1 È vietato utilizzare con i numeri 090x programmi di tipo PC-dialer o web-dialer o
+1 È vietato stabilire connessioni verso i numeri 090x mediante programmi di tipo
 
-programmi analoghi, che per il tramite di un numero di chiamata stabiliscono una
-connessione Internet allo scopo di fatturare beni e prestazioni.78
+PC-dialer o web-dialer o programmi analoghi, allo scopo di fatturare beni e prestazioni.78
 2 Le comunicazioni verso i numeri nazionali del tipo 0800 e i numeri internazionali
 del tipo 00800 devono essere gratuite per chi chiama.79
 2bis Per comunicazioni verso i numeri del tipo 084x e 0878, a chi chiama può essere
@@ -1188,8 +1182,8 @@ capoverso 2.
 82
 
 Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005
-(RU 2005 3383).
+Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4051).
 Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015
 (RU 2014 4173).
 RS 784.101.1
@@ -1356,7 +1350,7 @@ Telecomunicazioni
 
 3 Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero
 breve può essere revocato.93
-4 ...94
+4 …94
 
 Art. 3195
 Art. 31a96
@@ -1376,7 +1370,7 @@ quantità di chiamate nell’ambito del servizio che intende fornire ogni anno a
 brevi dei servizi d’informazione sugli elenchi.98
 3 Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero
 breve può essere revocato.99
-3bis ...100
+3bis …100
 4 L’UFCOM emana le necessarie prescrizioni tecniche e amministrative.
 
 Art. 31b101
@@ -1429,8 +1423,8 @@ fornire servizi armonizzati a livello europeo.
 
 Art. 32103
 
-Elenco e servizio di commutazione per ipovedenti e persone
-con difficoltà motorie
+Elenco e servizio di commutazione per ipovedenti e persone con
+difficoltà motorie
 
 1 L’accesso all’elenco e al servizio di commutazione per ipovedenti e persone con
 difficoltà motorie ai sensi dell’articolo 15 capoverso 1 lettera g dell’ordinanza del
@@ -1441,8 +1435,8 @@ numero breve 1145.
 amministrative.
 Art. 33
 
-Libera scelta dei fornitori per le comunicazioni nazionali
-e internazionali
+Libera scelta dei fornitori per le comunicazioni nazionali e
+internazionali
 
 L’UFCOM può attribuire, secondo le modalità previste dalla Commissione, i numeri
 brevi per permettere la libera scelta dei fornitori per le comunicazioni nazionali e
@@ -1614,8 +1608,7 @@ telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo
 www.itu.int
 109 Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
 internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
-110 Questa norma può essere ottenuta presso l’Associazione svizzera di normalizzazione
-(snv), Mühlebachstrasse 54, 8008 Zurigo; www.snv.ch
+110 Questa norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 
 23
 
@@ -1888,7 +1881,6 @@ Attribuzione di un codice del fabbricante
 
 Su richiesta, l’UFCOM attribuisce un codice del fabbricante conformemente alla
 raccomandazione T.35 dell’UIT-T139.
-
 Art. 49140
 
 Attribuzione di un codice di esercente
@@ -1905,6 +1897,7 @@ Riattribuzione
 
 Ogni parametro di comunicazione attribuito può essere riattribuito immediatamente
 dall’UFCOM a un altro titolare con l’accordo del titolare attuale.
+
 135
 136
 137
@@ -1959,8 +1952,8 @@ trano nel campo di applicazione della presente ordinanza.
 Sezione 2: Disposizioni transitorie
 Art. 53143
 
-Adeguamento delle condizioni generali del gestore del registro
-dei nomi di dominio che dipendono dal dominio «.ch»
+Adeguamento delle condizioni generali del gestore del registro dei
+nomi di dominio che dipendono dal dominio «.ch»
 
 Il gestore del registro adegua le condizioni generali della sua offerta di servizi e le
 sottopone all’UFCOM per approvazione (art. 14c cpv. 2) entro tre mesi a decorrere
@@ -1972,9 +1965,8 @@ Numeri brevi
 I numeri 1600, 161, 162 e 164 possono rimanere in funzione fintanto che i titolari
 non rinunciano all’esercizio, ma al massimo fino al 31 dicembre 2022. Possono
 essere utilizzati solo conformemente alla decisione di attribuzione. Se in un anno
-civile non è raggiunto il numero di 500 000 chiamate, il numero in questione è
-messo definitivamente fuori servizio entro un anno. Non è consentito rilevare i
-numeri né assegnarli ad altri titolari.
+civile non è raggiunto il numero di 500 000 chiamate, il numero in questione può
+essere revocato. Non è consentito rilevare i numeri né assegnarli ad altri titolari.
 
 142
 143
@@ -1982,8 +1974,8 @@ numeri né assegnarli ad altri titolari.
 Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5845).
-144 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5845).
+144 Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4051).
 
 28
 
@@ -2106,7 +2098,6 @@ b
 
 32
 
-Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle
-telecomunicazioni, Place des Nations, 1211 Ginevra 20.
-Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione
-internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+Questa raccomandazione può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra 20.
+Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale
+di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
