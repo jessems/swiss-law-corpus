@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "151.53"
 title: "Verordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/74786/de"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/74791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14833"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Finanzhaushalt der Gemeinden
-vom 10. November 2009 (Stand 1. April 2014)
+vom 10. November 2009 (Stand 1. Dezember 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -532,6 +532,10 @@ Der Rat berücksichtigt bei der Festlegung der Massnahmen die Verhältnisse in
 der Gemeinde, die Risikolage und das Kosten-Nutzen-Verhältnis.
 3
 
+4
+
+Der Rat überprüft jährlich die Einhaltung des internen Kontrollsystems.*
+
 9
 
 151.53
@@ -568,7 +572,7 @@ c) Nachführung der Buchhaltung;
 d) Einzug von Forderungen;
 e) Angemessenheit der Mittelbewirtschaftung;
 f) Wertschriften auf Vollständigkeit und Sicherheit;
-g) Einhaltung des internen Kontrollsystems.
+g)* …
 2
 
 Er kann die Durchführung Ratsmitgliedern, der Finanzkontrolle oder fachkundigen Dritten übertragen.
@@ -610,8 +614,7 @@ Die Geschäftsprüfungskommission prüft zusammen mit der Jahresrechnung insbeso
 a) die Kontrolltätigkeit des Rates nach Art. 34 f. dieses Erlasses;
 b) die Einhaltung der Vorschriften über die Sicherheitsleistung von Behördenmitgliedern, Beamten und Angestellten;
 c) den zentralen Steuerbezug;
-d) die Einhaltung der Vorschriften über die Vermögensverwaltung im Rahmen
-einer Beistand-schaft oder Vormundschaft und die entsprechen-den Abrechnungen;
+d)* …
 e) das Vorhandensein eines internen Kontrollsystems.
 1
 
@@ -637,13 +640,6 @@ Unterlagen zu Perimeterbeiträgen und anderen öffentlich-rechtlichen Abgaben
 werden so lange aufbewahrt, als es zur Feststellung von Leistungen erforderlich ist.
 2
 
-5
-
-sGS 151.2.
-
-11
-
-151.53
 Art. 40
 
 Aufzeichnung auf Bild- oder Datenträger
@@ -651,6 +647,13 @@ Aufzeichnung auf Bild- oder Datenträger
 Geschäftsbücher und Buchungsbelege können auf unveränderbare Bild- oder Datenträger aufgezeichnet werden, wenn sie jederzeit lesbar gemacht werden können.
 1
 
+5
+
+sGS 151.2.
+
+11
+
+151.53
 Für eine angekündigte Buchprüfung werden auf Verlangen der prüfenden Stelle
 die Geschäftsbücher und Belege in einer ohne Hilfsmittel lesbaren Form bereitgehalten.
 2
@@ -679,11 +682,11 @@ Die Haushaltverordnung vom 12. Oktober 1981 wird aufgehoben.
 Art. 43*
 
 Übergangsbestimmungen
-a) Jahresrechnungen 2009 bis 2014
+a) Jahresrechnungen 2009 bis 2017*
 
-Der Rat kann beschliessen, dass der Anhang der Jahresrechnungen 2009 bis 2014
+Der Rat kann beschliessen, dass der Anhang der Jahresrechnungen 2009 bis 2017
 nach Art. 3 Abs. 2 der Haushaltverordnung vom 12. Oktober 19816 in der Fassung
-vor Aufhebung durch diesen Erlass erstellt wird.
+vor Aufhebung durch diesen Erlass erstellt wird.*
 1
 
 Art. 44
@@ -698,6 +701,14 @@ Die Abschreibungsdauer nach Art. 111 Abs. 2 des Gemeindegesetzes vom
 21. April 20097 beginnt am 1. Januar 2010.
 2
 
+Art. 45
+
+c) Internes Kontrollsystem
+
+Der Rat legt die Mindestvorschriften nach Art. 33 dieses Erlasses bis spätestens
+31. Dezember 2012 fest.
+1
+
 6
 7
 
@@ -707,13 +718,24 @@ nGS 40–52.
 sGS 151.2.
 
 151.53
-Art. 45
+Art. 45a*
 
-c) Internes Kontrollsystem
+d) Umsetzung Nachtrag zum Gemeindegesetz
 
-Der Rat legt die Mindestvorschriften nach Art. 33 dieses Erlasses bis spätestens
-31. Dezember 2012 fest.
+Gemeinden können zur Umsetzung des von der Regierung am 6. Oktober 2015
+zuhanden des Kantonsrates verabschiedeten Nachtrags zum Gemeindegesetz im
+Rahmen von Pilotversuchen bis und mit Rechnungsjahr 2017 von den Bestimmungen dieses Erlasses abweichen.
 1
+
+Das Amt für Gemeinden vereinbart mit einzelnen Gemeinden die Teilnahme an
+den Pilotversuchen.
+2
+
+Es stellt den betroffenen Gemeinden die zur Umsetzung des von der Regierung
+am 6. Oktober 2015 zuhanden des Kantonsrates verabschiedeten Nachtrags zum
+Gemeindegesetz erforderlichen Grundlagen zur Verfügung und unterstützt sie
+beim Vollzug.
+3
 
 Art. 46
 1
@@ -730,19 +752,30 @@ Dieser Erlass wird ab 1. Januar 2010 angewendet.
 Bestimmung
 Erlass
 Art. 16
+Art. 16a
+Art. 32, Abs. 4
+Art. 34, Abs. 2, g)
+Art. 37
+Art. 37, Abs. 1, d)
+Art. 43
+Art. 43
+Art. 43
+Art. 43, Abs. 1
+Art. 45a
 
 Änderungstyp
 Grunderlass
 Artikeltitel geändert
 eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
 geändert
 geändert
+Artikeltitel geändert
 geändert
-
-Art. 16a
-Art. 37
-Art. 43
-Art. 43
+eingefügt
 
 nGS-Fundstelle
 45–4
@@ -755,19 +788,40 @@ Erlassdatum Vollzugsbeginn
 01.04.2014
 
 2014-042
+2015-073
+2015-073
 48–47
+2015-073
 46-88
 47–113
+2015-073
 
 18.03.2014
+06.10.2015
+06.10.2015
 11.12.2012
+06.10.2015
 21.06.2011
 23.10.2012
+06.10.2015
 
 01.04.2014
+01.12.2015
+01.12.2015
 01.01.2013
+01.12.2015
 01.07.2011
 01.01.2013
+01.12.2015
+
+2015-073
+2015-073
+
+06.10.2015
+06.10.2015
+
+01.12.2015
+01.12.2015
 
 Änderungstyp
 Grunderlass
@@ -775,6 +829,12 @@ geändert
 geändert
 geändert
 Artikeltitel geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -807,14 +867,41 @@ Art. 37
 Art. 16
 
 18.03.2014
+06.10.2015
+06.10.2015
+06.10.2015
+06.10.2015
 
 01.04.2014
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 
 Art. 16a
+Art. 32, Abs. 4
+Art. 34, Abs. 2, g)
+Art. 37, Abs. 1, d)
+Art. 43
+
+06.10.2015
+06.10.2015
+
+01.12.2015
+01.12.2015
+
+Art. 43, Abs. 1
+Art. 45a
 
 14
 
 2014-042
+2015-073
+2015-073
+2015-073
+2015-073
+2015-073
+2015-073
 
 151.53
 Anhang
