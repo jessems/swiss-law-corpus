@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.35"
 title: "Verordnung über die Gebühren der Polizei Basel-Landschaft"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.35/versions/1333/show_as_json"
+version: "2015-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.35/versions/1380/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3110"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren der Polizei Basel-Landschaft
 
-Vom 19.06.2001 (Stand 01.01.2015)
+Vom 19.06.2001 (Stand 01.12.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -241,11 +241,43 @@ beschliesst:
 
 <sup>3</sup> Für Sachschäden, die in Folge einer polizeilichen Intervention an Mobilien oder Immobilien entstehen, übernimmt die Polizei Basel-Landschaft keine Haftung. \*
 
+###### § 9a \* Private Sicherheitsdienstleistungen
+
+<sup>1</sup> Die Gebühren im Bereich der privaten Sicherheitsdienstleistungen betragen:
+
+- a. Sicherheitsangestellte (§ 51b Absatz 1 Buchstabe a Polizeigesetz[^11])
+  -  Erstbewilligung
+  -  Verlängerung
+- b. Führen eines Sicherheitsunternehmens (§ 51b Absatz 1 Buchstabe b Polizeigesetz[^12])
+  -  Erstbewilligung
+  -  Verlängerung
+- c. Betrieb eines Sicherheitsunternehmens (§ 51b Absatz 1 Buchstabe c Polizeigesetz[^13])
+  -  Erstbewilligung
+  -  Verlängerung
+- d. Einsatz von Diensthunden, pro Unternehmen
+  -  Erstbewilligung
+  -  Verlängerung
+- e. Adressmutationen
+- f. Übrige Mutationen
+- g. Mehraufwand für Recherchen
+  -  10 Minuten
+  -  20 Minuten
+  -  30 Minuten
+  -  40 Minuten
+- h. Neuausstellung Legitimationsausweis zu einer noch gültigen Bewilligung
+- j. Rückzug eines Gesuchs
+
+<sup>2</sup> Für die Abweisung von Gesuchen werden die gleichen Gebühren erhoben wie bei einer Bewilligungserteilung.
+
+<sup>3</sup> Keine Gebühren erhoben werden für die bewilligungsfreie Tätigkeit des internen Sicherheitspersonals (§ 51b Absatz 3 Polizeigesetz[^14] und § 36 der Verordnung zum Polizeigesetz[^15]).
+
+<sup>4</sup> Keine Gebühren erhoben werden für die bewilligungsfreie Tätigkeit aufgrund von eidgenössischen oder internationalen Freizügigkeitsregeln (§ 51c Polizeigesetz[^16]).
+
 ###### § 10 Übrige administrative Arbeiten
 
 <sup>1</sup>
 
-- a. Gebühren für die Erteilung einer Bewilligung an Private für Tätigkeiten im Verkehrs- und Sicherheitsbereich (einmalig): CHF 150 - 500
+- a. \* …
 - b. Gutachten: CHF 500 - 5'000
 - c. Pläne: CHF 50 - 500
 - d. Computerplan, EDV-Stunde: CHF 150
@@ -258,7 +290,7 @@ beschliesst:
 
 ###### § 11 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 9. Juni 1992[^11] über die Gebühren der Kantonspolizei wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 9. Juni 1992[^17] über die Gebühren der Kantonspolizei wird aufgehoben.
 
 ###### § 12 Inkrafttreten
 
@@ -300,6 +332,8 @@ GS 34.0137
 | 28.10.2014 | 01.01.2015 | § 2a | eingefügt | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 5 Abs. 1, Bst. d. | geändert | GS 2014.107 |
 | 28.10.2014 | 01.01.2015 | § 5 Abs. 1, Bst. d., 1. | geändert | GS 2014.107 |
+| 03.11.2015 | 01.12.2015 | § 9a | eingefügt | GS 2015.063 |
+| 03.11.2015 | 01.12.2015 | § 10 Abs. 1, Bst. a. | aufgehoben | GS 2015.063 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -335,6 +369,8 @@ GS 34.0137
 | § 8 Abs. 5, Bst. a., 2. | 07.12.2004 | 01.01.2005 | geändert | GS 35.361 |
 | § 9 Abs. 1 | 13.12.2011 | 01.01.2012 | geändert | GS 37.743 |
 | § 9 Abs. 3 | 13.12.2011 | 01.01.2012 | geändert | GS 37.743 |
+| § 9a | 03.11.2015 | 01.12.2015 | eingefügt | GS 2015.063 |
+| § 10 Abs. 1, Bst. a. | 03.11.2015 | 01.12.2015 | aufgehoben | GS 2015.063 |
 
 [^1]: SGS 100, GS 29.276
 [^2]: SGS 700, GS 32.778
@@ -346,4 +382,10 @@ GS 34.0137
 [^8]: Verkehrsversicherungsverordnung vom 20. November 1959 (SR 741.31).
 [^9]: Signalisationsverordnung vom 5. September 1979 (SR 741.21).
 [^10]: Verordnung vom 29. November 2002 über die Beförderung gefährlicher Güter auf der Strasse (SR 741.621).
-[^11]: GS 31.87, SGS 145.35
+[^11]: SGS 700, GS 32.778
+[^12]: SGS 700, GS 32.778
+[^13]: SGS 700, GS 32.778
+[^14]: SGS 700, GS 32.778
+[^15]: SGS 700.11, GS 33.0605
+[^16]: SGS 700, GS 32.778
+[^17]: GS 31.87, SGS 145.35
