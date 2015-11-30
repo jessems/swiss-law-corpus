@@ -1,34 +1,40 @@
 ---
 jurisdiction: "BE"
 number: "153.411.101"
-title: "Vorsorgereglement BPK"
+title: "Reglemente der Bernischen Pensionskasse (BPK)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/125579/fr"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/242707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22488"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-153.411.101
-4 novembre 2014
+Règlements de la Caisse de pension bernoise (CPB)
 
-Règlement de prévoyance CPB
-Conformément à l'article 5 de la loi sur les publications officielles, le présent acte législatif est publié dans
-le Recueil officiel des lois bernoises sous la forme d'un renvoi. Il remplace les règlements suivants qui sont
-retirés du Recueil systématique des lois bernoises:
-1. règlement no 1 du 27 septembre 1993 affiliation et prestations (RSB 153.411.101),
-2. règlement no 4 du 27 août 1996 versement anticipé et mise en gage pour le financement d'un
-logement en propriété pour ses propres besoins; transfert en cas de divorce; diminution des
-prestations et rachat (RSB 153.411.104),
-3. règlement no 8 du 15 décembre 1994 rachat (RSB 153.411.108),
-4. règlement no 9 du 27 août 1996 variations temporaires du gain assuré (RSB 153.411.109),
-5. règlement no 10 du 15 novembre 1993 saisonniers (RSB 153.411.110).
-Il peut être obtenu à l'adresse suivante:
-Caisse de pension bernoise
+du 17.11.2015 (état au 01.12.2015)
+
+Conformément à l’article 5 de la loi sur les publications officiellesRSB 103.1, les actes législatifs promulgués par les organes de la Caisse de pension bernoise (CPB) sont publiés dans le Recueil officiel des lois bernoises sous la forme d’un renvoi collectif.
+
+Ces actes législatifs peuvent être obtenus à l’adresse suivante:
+
+Caisse de pension bernoise (CPB)
+
 Schläflistrasse 17
-3000 Berne 25
-Il est également disponible sur internet à l'adresse suivante:
-http:/www.bpk.ch
-Anhang
-4.11.2014 R
-ROB 15–23; en vigueur dès le 1. 1. 2015
+
+Case postale
+
+3000 Berne 22
+
+Ils sont également disponibles sur Internet à l'adresse suivante: http://www.bpk.ch/fr
+
+Tableau des modifications par date de décision
+
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 17.11.2015 | 01.12.2015 | Texte législatif | première version | 15-100 |
+
+Tableau des modifications par disposition
+
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 17.11.2015 | 01.12.2015 | première version | 15-100 |
