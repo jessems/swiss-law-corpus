@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.211"
 title: "Wohnsitzprüfungsverordnung"
 lang: "de"
-version: "2014-05-01"
-source: "https://zh.odat.ch/cc/813.211-085.html"
+version: "2015-12-01"
+source: "https://zh.odat.ch/cc/813.211-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23280"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,9 +16,12 @@ Wohnsitzprüfungsverordnung (WPV)
 
 Der Regierungsrat beschliesst:
 
-###### § 1 Zweck der Datenbank
+###### § 1[^3] Zweck der Datenbank
 
-Der Kanton betreibt eine Datenbank, mit der die Gesundheitsdirektion in ihrem Zuständigkeitsbereich feststellen kann, ob eine Person, an deren Behandlungskosten sich der Kanton gemäss der Sozialversicherungsgesetzgebung des Bundes beteiligen muss, im Kanton Wohnsitz hat.
+Der Kanton betreibt eine Datenbank, mit der die Gesundheitsdirektion für folgende Aufgaben die Wohnadresse einer Person feststellen kann:
+
+- a. Prüfung der Pflicht des Kantons zur Beteiligung an den Behandlungskosten gemäss der Sozialversicherungsgesetzgebung des Bundes,
+- b. Prüfung von Gesuchen um Befreiung vom Krankenversicherungsobligatorium gemäss § 5 Einführungsgesetz zum Krankenversicherungsgesetz vom 13. Juni 1999[^4].
 
 ###### § 2 Datenbekanntgabe der Gemeinden
 
@@ -62,3 +65,5 @@ Die Gesundheitsdirektion trägt die Kosten der für die Datenlieferung nach § 2
 
 [^1]: OS 69, 187; Begründung siehe ABl 2014-02-14.
 [^2]: Inkrafttreten: 1. Mai 2014.
+[^3]: Fassung gemäss RRB vom 2. September 2015 (OS 70, 403; ABl 2015-09-11). In Kraft seit 1. Dezember 2015.
+[^4]: LS 832.01.
