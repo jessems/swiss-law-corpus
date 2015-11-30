@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2014-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20141229/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20141229-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für Lebensmittelsicherheit und Veterinärwesen
 916.472
 
 (Gebührenverordnung BLV)1
-vom 30. Oktober 1985 (Stand am 29. Dezember 2014)
+vom 30. Oktober 1985 (Stand am 1. Dezember 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 Absatz 2 des Tierschutzgesetzes vom 16. Dezember 20052,
@@ -557,8 +557,9 @@ die Kontrolle eines Herstellungssatzes
 
 dert in Rechnung gestellt.
 
-6. Abschnitt: …
-Art. 2350
+6. Abschnitt:50 Diagnostische Laboratorien
+Art. 23
+Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Anerkennung erhebt das BLV eine Gebühr von 200–500 Franken.
 
 7. Abschnitt: …
 Art. 2451
@@ -570,7 +571,6 @@ Art. 24a
 1 Das BLV erhebt für die Weiterbildung im öffentlichen Veterinärwesen höchstens
 
 folgende Gebühr:54
-Fr.
 
 50
 51
@@ -581,6 +581,26 @@ Fr.
 54
 
 8
+
+Fassung gemäss Anhang Ziff. 3 der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4255).
+Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juni 2002
+(AS 2002 1422).
+Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666).
+Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
+(AS 2007 561).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+
+Gebührenverordnung BLV
+
+916.472
+Fr.
 
 a.
 
@@ -599,26 +619,6 @@ c.
 für amtliche Fachexpertinnen und Fachexperten
 
 2500.–
-
-Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 1. Okt. 2008
-(AS 2008 4193).
-Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juni 2002
-(AS 2002 1422).
-Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666).
-Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
-(AS 2007 561).
-Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-
-Gebührenverordnung BLV
-
-916.472
-Fr.
 
 d.55 für amtliche Fachassistentinnen und Fachassistenten
 Schlachttier- und Fleischuntersuchung
@@ -669,10 +669,6 @@ Art. 24b
 1 Das BLV erhebt für die Benutzung des Informationssystems E-Tierversuche von
 
 den Kantonen folgende Gebühren:
-Fr.
-
-a.
-b.
 
 55
 
@@ -683,16 +679,6 @@ b.
 58
 
 59
-
-Abwicklung von Bewilligungen für Tierversuche oder
-Versuchstierhaltungen, einschliesslich Berichte
-
-200.– bis 300.–
-
-Abwicklung von Bewilligungen für die Ergänzung eines
-Tierversuchs oder einer Versuchstierhaltung
-
-60.– bis 80.–
 
 Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
@@ -717,6 +703,20 @@ Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2012
 Landwirtschaftliche Produktion
 
 Fr.
+
+a.
+
+Abwicklung von Bewilligungen für Tierversuche oder
+Versuchstierhaltungen, einschliesslich Berichte
+
+200.– bis 300.–
+
+b.
+
+Abwicklung von Bewilligungen für die Ergänzung eines
+Tierversuchs oder einer Versuchstierhaltung
+
+60.– bis 80.–
 
 c.
 
