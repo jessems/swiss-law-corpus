@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/761"
 title: "Ordinanza del 9 novembre 2011 concernente la formazione e l'esame delle persone preposte all'esecuzione della legislazione sulle derrate alimentari (OFEDerr)"
 short: "OFEDerr"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/761/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-761-20120101-it-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/761/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-761-20151201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente la formazione e l’esame delle persone preposte
 all’esecuzione della legislazione sulle derrate alimentari
 (OFEDerr)
-del 9 novembre 2011 (Stato 1° gennaio 2012)
+del 9 novembre 2011 (Stato 1° dicembre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 41 capoverso 1 e 41a capoversi 1 e 3 della legge federale
@@ -75,7 +75,7 @@ RS 817.0
 817.042
 Art. 4
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Formazione preliminare teorica
 
@@ -156,14 +156,19 @@ b.
 
 analisi del rischio;
 
+RS 811.11
+[RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II
+18, 2012 3655 n. I 10, 2011 5871. RU 2014 4103 all. n. I 1]. Vedi ora: LF del 30 set. 2011
+sulla promozione e sul coordinamento del settore universitario svizzero (RS 414.20).
+
+Formazione ed esame delle persone preposte all’esecuzione
+della legislazione sulle derrate alimentari. O
+
+817.042
+
 c.
 
 organizzazione e procedure di controllo delle derrate alimentari in Svizzera;
-RS 811.11
-RS 414.20
-
-Formazione ed esame delle persone preposte all’esecuzione
-della legislazione sulle derrate alimentari
 
 d.
 
@@ -180,8 +185,6 @@ gestione della qualità;
 g.
 
 comunicazione.
-
-817.042
 
 3 Il candidato deve comprovare la partecipazione:
 
@@ -208,21 +211,22 @@ Diploma
 cui agli articoli 4 e 5.
 2 Il candidato deve presentare tutti i documenti rilevanti all’Ufficio federale della
 
-sanità (UFSP).
-3 I costi per il rilascio del diploma sono disciplinati nell’allegato 1 lettera C nume-
-
-ro 1 dell’ordinanza del 23 novembre 20054 sulle derrate alimentari e gli oggetti
-d’uso (ODerr).
+sicurezza alimentare e di veterinaria (USAV)4.
+del diploma sono disciplinati nell’allegato 1 lettera C numero 1 dell’ordinanza del
+23 novembre 20055 sulle derrate alimentari e gli oggetti d’uso (ODerr).
 
 Sezione 2: Esecuzione
 Art. 7
 
-Commissione d’esame per il diploma di chimico delle derrate alimentari
+Commissione d’esame per il diploma di chimico delle derrate
+alimentari
 
 1 La CE-DChDerr esegue le disposizioni della sezione 1.
 2 Ha inoltre i compiti e le competenze seguenti:
 
 4
+
+5
 
 a.
 
@@ -237,6 +241,9 @@ c.
 
 decide sull’adempimento delle condizioni e rilascia i diplomi.
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 RS 817.02
 
 3
@@ -244,18 +251,18 @@ RS 817.02
 817.042
 Art. 8
 
-Derrate alimentari e oggetti d'uso
+Derrate alimentari e oggetti d’uso
 
 Indennità
 
 L’indennità per i membri della CE-DChDerr è disciplinata secondo il capitolo 2
-sezione 1d (art. 8l–8t) dell’ordinanza del 25 novembre 19985 sull’organizzazione del
+sezione 1d (art. 8l–8t) dell’ordinanza del 25 novembre 19986 sull’organizzazione del
 Governo e dell’Amministrazione (OLOGA).
 Art. 9
 
 Segretariato
 
-L’UFSP assicura il segretariato per la CE-DChDerr.
+L’USAV assicura il segretariato per la CE-DChDerr.
 
 Capitolo 3:
 Diploma federale di ispettore delle derrate alimentari
@@ -300,25 +307,18 @@ un tirocinio completo e cinque anni di esperienza professionale:
 2 In casi eccezionali, la comprova della formazione preliminare può essere prodotta
 
 anche in altro modo.
-
-5
-
-4
-
-RS 172.010.1
-
-Formazione ed esame delle persone preposte all’esecuzione
-della legislazione sulle derrate alimentari
-
 Art. 12
-
-817.042
 
 Formazione teorica
 
 1 Il candidato al DIDerr deve presentare attestati di rendimento o di esame rilasciati
 
 da una scuola universitaria secondo l’articolo 4 capoverso 2 nelle seguenti materie:
+
+6
+
+4
+
 a.
 
 tecnologia delle derrate alimentari;
@@ -326,6 +326,11 @@ tecnologia delle derrate alimentari;
 b.
 
 microbiologia delle derrate alimentari;
+
+RS 172.010.1
+
+Formazione ed esame delle persone preposte all’esecuzione
+della legislazione sulle derrate alimentari. O
 
 c.
 
@@ -335,13 +340,15 @@ d.
 
 igiene delle derrate alimentari e sistema HACCP;
 
+817.042
+
 e.
 
 tossicologia nel settore delle derrate alimentari e degli oggetti d’uso;
 
-f.
+f.7
 
-fondamenti dell’alimentazione;
+…
 
 g.
 
@@ -409,6 +416,9 @@ un’istruzione per il servizio esterno.
 3 La formazione pratica sui compiti dell’ispettore delle derrate alimentari comprende
 
 le seguenti materie:
+
+7
+
 a.
 
 esame organolettico;
@@ -416,12 +426,6 @@ esame organolettico;
 b.
 
 ispezioni delle aziende con i relativi atti ufficiali;
-
-5
-
-817.042
-
-Derrate alimentari e oggetti d'uso
 
 c.
 
@@ -434,10 +438,17 @@ valutazione della caratterizzazione e della pubblicità relative a derrate alime
 e.
 
 valutazione dei progetti di costruzione delle aziende alimentari.
+Abrogata dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4249).
+
+5
+
+817.042
+
+Derrate alimentari e oggetti d’uso
 
 4 Per l’istruzione per il servizio esterno devono essere previsti almeno 40 giorni, di
-
 cui cinque giorni fuori dal proprio Cantone.
+
 Art. 14
 
 Esame di diploma
@@ -472,12 +483,12 @@ per la materia di cui al capoverso 1 lettera c: da un’ora e mezza a quattro or
 
 3 I costi per l’esame di diploma sono disciplinati nell’allegato 1 lettera C numero 2
 
-ODerr6.
+ODerr8.
 Art. 15
 
 Iscrizione e ammissione all’esame di diploma
 
-1 Il candidato all’esame di diploma presenta una domanda scritta all’UFSP.
+1 Il candidato all’esame di diploma presenta una domanda scritta all’USAV.
 2 All’iscrizione vanno allegati:
 
 a.
@@ -494,7 +505,7 @@ pratica di cui agli articoli 11 e 12 e una conferma del responsabile della forma
 Commissione d’esame per il diploma di ispettore delle derrate alimentari
 (CE-DIDerr) decide sull’ammissione all’esame di diploma.
 
-4 L’emolumento per l’esame secondo l’allegato 1 ODerr7 deve essere versato prima
+4 L’emolumento per l’esame secondo l’allegato 1 ODerr9 deve essere versato prima
 dell’esame.
 
 Art. 16
@@ -505,8 +516,13 @@ Valutazione delle prestazioni
 
 6 = molto bene
 5 = bene
-6
-7
+4 = sufficiente
+3 = insufficiente
+2 = male
+1 = molto male
+2 Sono ammessi i mezzi voti.
+8
+9
 
 6
 
@@ -514,17 +530,11 @@ RS 817.02
 RS 817.02
 
 Formazione ed esame delle persone preposte all’esecuzione
-della legislazione sulle derrate alimentari
-
-817.042
-
-4 = sufficiente
-3 = insufficiente
-2 = male
-1 = molto male
-2 Sono ammessi i mezzi voti.
+della legislazione sulle derrate alimentari. O
 
 Art. 17
+
+817.042
 
 Risultato dell’esame di diploma
 
@@ -568,17 +578,7 @@ Diploma
 2 Il documento è firmato dal presidente della CE-DIDerr.
 3 I costi per il rilascio del diploma sono disciplinati nell’allegato 1 lettera C nume-
 
-ro 2 ODerr8.
-
-8
-
-RS 817.02
-
-7
-
-817.042
-
-Derrate alimentari e oggetti d'uso
+ro 2 ODerr10.
 
 Sezione 2: Esecuzione
 Art. 21
@@ -589,6 +589,8 @@ alimentari
 1 La CE-DIDerr esegue le disposizioni di cui alla sezione 1.
 2 Ha in particolare i compiti e le competenze seguenti:
 
+10
+
 a.
 
 prepara gli esami e stabilisce i compiti d’esame;
@@ -596,6 +598,14 @@ prepara gli esami e stabilisce i compiti d’esame;
 b.
 
 conduce gli esami;
+
+RS 817.02
+
+7
+
+817.042
+
+Derrate alimentari e oggetti d’uso
 
 c.
 
@@ -612,12 +622,12 @@ Art. 22
 Indennità
 
 L’indennità per i membri della CE-DIDerr è disciplinata nel capitolo 2 sezione 1d
-(art. 8l–8t) OLOGA9.
+(art. 8l–8t) OLOGA11.
 Art. 23
 
 Segretariato
 
-L’UFSP assicura il segretariato per la CE-DIDerr.
+L’USAV assicura il segretariato per la CE-DIDerr.
 
 Capitolo 4:
 Diploma federale di controllore delle derrate alimentari
@@ -649,17 +659,6 @@ Formazione preliminare
 produzione, nella trasformazione o nel commercio di derrate alimentari o oggetti
 d’uso e almeno tre anni di esperienza professionale corrispondente o in un diploma
 di master.
-9
-
-8
-
-RS 172.010.1
-
-Formazione ed esame delle persone preposte all’esecuzione
-della legislazione sulle derrate alimentari
-
-817.042
-
 2 La formazione preliminare è considerata sufficiente se sono soddisfatte le condi-
 
 zioni per l’ammissione alla formazione di ispettore delle derrate alimentari.
@@ -674,6 +673,16 @@ Formazione
 
 svolge sotto la direzione del chimico cantonale competente.
 2 Essa comprende le seguenti materie:
+11
+
+8
+
+RS 172.010.1
+
+Formazione ed esame delle persone preposte all’esecuzione
+della legislazione sulle derrate alimentari. O
+
+817.042
 
 a.
 
@@ -725,7 +734,7 @@ Parte teorica dell’esame di diploma
 3 Essa si svolge per scritto.
 4 I costi per l’esame di diploma sono disciplinati nell’allegato 1 lettera C numero 3
 
-ODerr10.
+ODerr12.
 Art. 28
 
 Parte pratica dell’esame di diploma
@@ -736,38 +745,35 @@ capoverso 2 lettere f–i e dura almeno due ore.
 2 Essa consiste nell’ispezione di un’azienda alimentare e in prelievi di campioni
 
 ufficiali.
+3 Essa è svolta dal chimico cantonale responsabile della formazione del candidato,
 
-10
+nel rispetto di eventuali istruzioni della CE-DCoDerr. Un membro della CEDCoDerr può seguire l’esame.
+Art. 29
+
+Iscrizione e ammissione all’esame di diploma
+
+1 Il candidato presenta una domanda scritta all’USAV.
+2 All’iscrizione vanno allegati:
+
+a.
+
+12
+
+un curriculum vitae con descrizione della formazione e dell’esperienza professionale;
 
 RS 817.02
 
 9
 
 817.042
-
-Derrate alimentari e oggetti d'uso
-
-3 Essa è svolta dal chimico cantonale responsabile della formazione del candidato,
-
-nel rispetto di eventuali istruzioni della CE-DCoDerr. Un membro della CEDCoDerr può seguire l’esame.
-
-Art. 29
-
-Iscrizione e ammissione all’esame di diploma
-
-1 Il candidato presenta una domanda scritta all’UFSP.
-2 All’iscrizione vanno allegati:
-
-a.
-
-un curriculum vitae con descrizione della formazione e dell’esperienza professionale;
-
 b.
+
+Derrate alimentari e oggetti d’uso
 
 la comprova della formazione preliminare e della formazione di cui agli articoli 25 e 26.
 
 3 La CE-DCoDerr decide sull’ammissione all’esame di diploma.
-4 L’emolumento per l’esame secondo l’allegato 1 ODerr11 deve essere versato prima
+4 L’emolumento per l’esame secondo l’allegato 1 ODerr13 deve essere versato prima
 
 dell’esame.
 Art. 30
@@ -809,17 +815,6 @@ Ripetizione
 1 Chi non ha superato la parte teorica o pratica dell’esame di diploma può ripeterla
 
 una volta.
-11
-
-10
-
-RS 817.02
-
-Formazione ed esame delle persone preposte all’esecuzione
-della legislazione sulle derrate alimentari
-
-817.042
-
 2 In caso di ripetizione, l’emolumento per l’esame deve essere versato nuovamente.
 
 Art. 33
@@ -830,7 +825,20 @@ Diploma
 2 Il documento è firmato dal presidente della CE-DCoDerr.
 3 I costi per il rilascio del diploma sono disciplinati nell’allegato 1 lettera C nume-
 
-ro 3 ODerr12.
+ro 3 ODerr14.
+
+13
+14
+
+10
+
+RS 817.02
+RS 817.02
+
+Formazione ed esame delle persone preposte all’esecuzione
+della legislazione sulle derrate alimentari. O
+
+817.042
 
 Sezione 2: Esecuzione
 Art. 34
@@ -876,31 +884,19 @@ Art. 35
 Indennità
 
 L’indennità per i membri della CE-DCoDerr è disciplinata nel capitolo 2 sezione 1d
-(art. 8l-8t) OLOGA13.
+(art. 8l-8t) OLOGA15.
 Art. 36
 
 Segretariato
 
-L’UFSP assicura il segretariato per la CE-DCoDerr.
-
-12
-13
-
-RS 817.02
-RS 172.010.1
-
-11
-
-817.042
-
-Derrate alimentari e oggetti d'uso
+L’USAV assicura il segretariato per la CE-DCoDerr.
 
 Capitolo 5: Disposizioni finali
 Art. 37
 
 Modifica del diritto vigente
 
-…14
+…16
 Art. 38
 
 Formazioni secondo il diritto anteriore
@@ -908,12 +904,25 @@ Formazioni secondo il diritto anteriore
 1 Chi ha iniziato la formazione quale chimico delle derrate alimentari prima del
 
 1° maggio 2002 può proseguirla secondo il diritto in vigore fino alla modifica del
-27 marzo 200215 dell’ordinanza del 17 aprile 199116 sul diploma federale di chimico
+
+15
+16
+
+RS 172.010.1
+La mod. può essere consultata alla RU 2011 5273.
+
+11
+
+817.042
+
+Derrate alimentari e oggetti d’uso
+
+27 marzo 200217 dell’ordinanza del 17 aprile 199118 sul diploma federale di chimico
 delle derrate alimentari.
 2 I Cantoni possono riconoscere come controllori delle derrate alimentari gli esperti
 
 locali che sono stati formati secondo il diritto anteriore, prima dell’entrata in vigore
-dell’ordinanza del 1° marzo 199517 sui requisiti minimi dei controlli delle derrate
+dell’ordinanza del 1° marzo 199519 sui requisiti minimi dei controlli delle derrate
 alimentari, se gli stessi hanno acquisito le conoscenze sulla nuova legislazione sulle
 derrate alimentari e superato l’esame corrispondente.
 3 I contenuti degli esami dei candidati che si sono iscritti prima del 1° novembre
@@ -933,14 +942,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-14
-15
-16
 17
+18
+19
 
 12
 
-La mod. può essere consultata alla RU 2011 5273.
 RU 2002 681
 RU 1991 1096, 1995 1765
 RU 1995 1756
