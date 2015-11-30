@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Verordnung vom 26. Januar 2011 über die Unternehmens-Identifikationsnummer (UIDV)"
 short: "UIDV"
 lang: "de"
-version: "2014-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20141215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20141215-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 431.031
 
 (UIDV)
-vom 26. Januar 2011 (Stand am 15. Dezember 2014)
+vom 26. Januar 2011 (Stand am 1. Dezember 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 18. Juni 20101 über die
@@ -39,8 +39,8 @@ die institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes
 22. Juni 20072.
 3 Nicht als UID-Einheiten nach Artikel 3 Absatz 1 Buchstabe c Ziffer 6 UIDG gelten
 
-die natürlichen Personen, die Tiere halten und nicht unter die Artikel 7 und 18a der
-Tierseuchenverordnung vom 27. Juni 19953 fallen.
+die natürlichen Personen, die Tiere halten und nicht unter die Artikel 7, 18a und 21
+der Tierseuchenverordnung vom 27. Juni 19953 fallen.4
 Art. 2
 
 Registrierung von UID-Stellen
@@ -64,6 +64,9 @@ SR 431.03
 SR 192.12
 3
 SR 916.401
+4
+Fassung gemäss Anhang Ziff. 1 der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4255).
 
 1
 
@@ -74,16 +77,16 @@ Statistik
 
 Handelsregister: kantonale Handelsregister, Zentralregister des Eidgenössischen Amtes für das Handelsregister;
 
-b.4 Branchenregister: kantonale Landwirtschaftsregister, Datensammlungen von
+b.5 Branchenregister: kantonale Landwirtschaftsregister, Datensammlungen von
 kantonalen Veterinärämtern, Datensammlungen von Kantonschemikern oder
 kantonalen Labors, Register des Bundesamtes für Landwirtschaft, Medizinalberuferegister, Gesundheitsberuferegister NAREG, kantonale Anwaltsregister, kantonale Notariatsregister;
 c.
 
 Register der AHV-Ausgleichskassen, kantonale Steuerregister, Mehrwertsteuerregister;
 
-d.5 übrige Register: Betriebs- und Unternehmensregister des BFS, Datensammlungen der Eidgenössischen Zollverwaltung über im Import und Export registrierte Unternehmen, Zentrales Migrationsinformationssystem (ZEMIS),
+d.6 übrige Register: Betriebs- und Unternehmensregister des BFS, Datensammlungen der Eidgenössischen Zollverwaltung über im Import und Export registrierte Unternehmen, Zentrales Migrationsinformationssystem (ZEMIS),
 Register der Schweizerischen Unfallversicherungsanstalt (Suva) und der
-Versicherer nach Artikel 68 des Bundesgesetzes vom 20. März 19816 über
+Versicherer nach Artikel 68 des Bundesgesetzes vom 20. März 19817 über
 die Unfallversicherung, Unternehmensregister des Fürstentums Liechtenstein.
 2 Weitere UID-Stellen können UID-Einheiten melden. Ihre Meldung wird berück-
 
@@ -113,9 +116,9 @@ werden.
 
 eine Dublette vor, so meldet es den betroffenen UID-Stellen die bestehende UID.
 
-4
 5
 6
+7
 
 2
 
@@ -240,7 +243,7 @@ c.
 
 Kategorie der UID-Einheit;
 
-d.7 die folgenden Identifikationsnummern:
+d.8 die folgenden Identifikationsnummern:
 1. Authorised Economic Operator (AEO),
 2. Data Universal Numbering System (D-U-N-S-Nummer),
 3. Global Location Number (GLN),
@@ -281,7 +284,7 @@ UID-Stellen, die Daten zur UID-Einheit gemeldet haben;
 m. massgebende UID einer gelöschten Dublette.
 2 Als Systemmerkmale werden im UID-Register geführt:
 
-7
+8
 
 4
 
@@ -406,7 +409,6 @@ rigen Administrativnummer gebildete UID zugewiesen.
 Art. 14
 
 Merkmale der Administrativeinheiten im UID-Register
-
 (Art. 6 Abs. 3 und 10 Abs. 3 UIDG)
 
 Das UID-Register enthält zu den Administrativeinheiten die Administrativnummer
@@ -417,7 +419,8 @@ Art. 15
 Bearbeitung der Daten von Administrativeinheiten im UID-Register
 (Art. 10 Abs. 3 UIDG)
 
-Das BFS erfasst, ändert oder löscht Daten von Administrativeinheiten nur auf Gesuch der UID-Stellen, die diese Einheiten in ihren Registern führen.
+Das BFS erfasst, ändert oder löscht Daten von Administrativeinheiten nur auf
+Gesuch der UID-Stellen, die diese Einheiten in ihren Registern führen.
 Art. 16
 
 Einsicht in die Daten der Administrativeinheiten im UID-Register
@@ -475,7 +478,7 @@ Einsichtsrecht der UID-Stellen
 sehen.
 2 Die UID-Stelle des Fürstentums Liechtenstein hat lediglich Zugriff auf die Daten
 
-der UID-Einheiten auf liechtensteinischem Hoheitsgebiet.8
+der UID-Einheiten auf liechtensteinischem Hoheitsgebiet.9
 Art. 20
 
 Bekanntgabe der UID bei Sammelabfragen
@@ -494,7 +497,7 @@ Einheiten bereits in ihren Datensammlungen führen.
 öffentlich zugänglich sind.
 5 Von Privaten wird für Sammelabfragen eine Gebühr erhoben. Diese richtet sich
 
-nach Artikel 1 Buchstabe h der Verordnung vom 25. Juni 20039 über die Gebühren
+nach Artikel 1 Buchstabe h der Verordnung vom 25. Juni 200310 über die Gebühren
 und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des
 Bundes.
 Art. 21
@@ -514,8 +517,8 @@ len zur Verfügung.
 Daten werden nach den technischen und organisatorischen Vorgaben des
 Bundes übermittelt.
 
-8
 9
+10
 
 Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014
 (AS 2014 3675).
@@ -640,9 +643,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…10
+…11
 
-10
+11
 
 10
 

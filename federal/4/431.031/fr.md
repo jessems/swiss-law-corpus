@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordonnance du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)"
 short: "OIDE"
 lang: "fr"
-version: "2014-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20141215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20141215-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le numéro d’identification des entreprises
 431.031
 
 (OIDE)
-du 26 janvier 2011 (Etat le 15 décembre 2014)
+du 26 janvier 2011 (Etat le 1er décembre 2015)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 18 juin 2010 sur le numéro d’identification des
@@ -39,8 +39,8 @@ sur l’Etat hôte2 ne sont pas des entités IDE au sens de l’art. 3, al. 1, l
 LIDE.
 3 Les personnes physiques qui détiennent des animaux et qui ne sont pas visées par
 
-les art. 7 et 18a de l’ordonnance du 27 juin 1995 sur les épizooties3 ne sont pas des
-entités IDE au sens de l’art. 3, al. 1, let. c, ch. 6, LIDE.
+les art. 7, 18a et 21 de l’ordonnance du 27 juin 1995 sur les épizooties3 ne sont pas
+des entités IDE au sens de l’art. 3, al. 1, let. c, ch. 6, LIDE.4
 Art. 2
 
 Enregistrement des services IDE
@@ -56,10 +56,6 @@ Annonce des données IDE
 
 l’ordre suivant, pour annoncer à l’OFS des entités IDE et les données IDE de ces
 dernières:
-a.
-
-registre du commerce: registres cantonaux du commerce, registre central de
-l’Office fédéral du registre du commerce;
 
 RO 2011 533
 1
@@ -68,14 +64,21 @@ RS 431.03
 RS 192.12
 3
 RS 916.401
+4
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 28 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4255).
 
 1
 
 431.031
+a.
 
 Statistique
 
-b.4 registres de branches économiques: registres cantonaux de l’agriculture,
+registre du commerce: registres cantonaux du commerce, registre central de
+l’Office fédéral du registre du commerce;
+
+b.5 registres de branches économiques: registres cantonaux de l’agriculture,
 fichiers de données des services vétérinaires cantonaux, fichiers de données
 des chimistes cantonaux ou laboratoires cantonaux, registre de l’Office fédéral de l’agriculture, registre des professions médicales, registre des professions de la santé NAREG, registres cantonaux des avocats, registres cantonaux des notaires;
 c.
@@ -83,12 +86,12 @@ c.
 registres des caisses de compensation AVS, registres fiscaux cantonaux,
 registre des assujettis à la TVA;
 
-d. 5 autres registres: Registre des entreprises et des établissements de l’OFS,
+d.6 autres registres: Registre des entreprises et des établissements de l’OFS,
 fichiers de données de l’Administration fédérale des douanes concernant les
 entreprises enregistrées sous l’appellation importatrices ou exportatrices,
 système d’information central sur la migration (SYMIC), registres de la
 caisse nationale d’assurance (Suva) et des assureurs au sens de l’art. 68 de la
-loi fédérale du 20 mars 1981 sur l’assurance-accidents6, registre des entreprises de la Principauté du Liechtenstein.
+loi fédérale du 20 mars 1981 sur l’assurance-accidents7, registre des entreprises de la Principauté du Liechtenstein.
 2 Les autres services IDE peuvent annoncer des entités IDE. Leur annonce est prise
 
 en compte pour autant qu’aucune annonce n’ait déjà été faite par un service IDE
@@ -115,9 +118,9 @@ l’art. 3, al. 1, let. c et d.
 
 l’OFS communique l’IDE existant aux services IDE concernés.
 
-4
 5
 6
+7
 
 2
 
@@ -250,7 +253,7 @@ c.
 
 catégorie d’entité IDE;
 
-d.7
+d.8
 
 numéros d’identification suivants:
 1. Authorised Economic Operator (AEO),
@@ -295,7 +298,7 @@ services IDE qui ont communiqué les données de l’entité IDE;
 m. IDE valable en cas de suppression d’un doublon.
 2 Les caractères système suivants sont gérés dans le registre IDE:
 
-7
+8
 
 4
 
@@ -433,16 +436,16 @@ caractères nécessaires à leur identification, mais au plus les caractères qu
 enregistrés au sujet des entités IDE.
 Art. 15
 
-Traitement des données des entités administratives
-dans le registre IDE
+Traitement des données des entités administratives dans le
+registre IDE
 (art. 10, al. 3, LIDE)
 
 L’OFS saisit, modifie ou radie les données d’entités administratives à la demande
 des services IDE qui gèrent ces entités dans leurs registres.
 Art. 16
 
-Consultation des données des entités administratives
-dans le registre IDE
+Consultation des données des entités administratives dans le
+registre IDE
 (art. 10, al. 3, LIDE)
 
 1 Les services IDE qui gèrent des entités administratives dans leurs registres peuvent
@@ -457,8 +460,8 @@ Publication des données et protection des données
 
 Art. 17
 
-Droit de renseignements et de rectification des entités IDE et
-des entités administratives
+Droit de renseignements et de rectification des entités IDE et des
+entités administratives
 
 1 Les entités IDE peuvent demander à l’OFS des renseignements sur les données
 
@@ -497,7 +500,7 @@ Droit de consultation des services IDE
 de toutes les entités IDE.
 2 Le service IDE de la Principauté du Liechtenstein ne peut accéder qu’aux données
 
-des entités IDE établies sur son territoire.8
+des entités IDE établies sur son territoire.9
 Art. 20
 
 Communication de l’IDE dans le cadre de requêtes par lots
@@ -521,7 +524,7 @@ dans le cadre de requêtes par lots.
 5 Un émolument est perçu auprès des particuliers qui font une requête par lots. Il est
 
 fixé conformément à l’art. 1, let. h, de l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités
-administratives de la Confédération9.
+administratives de la Confédération10.
 Art. 21
 
 Protection des données
@@ -535,8 +538,8 @@ qu’aux fins prévues par la loi.
 sultation de données.
 3 Il veille au respect des dispositions sur la protection des données.
 4 Les données sont transmises conformément aux prescriptions techniques et organisationnelles de la Confédération.
-8
 9
+10
 
 Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
 (RO 2014 3675).
@@ -633,8 +636,8 @@ Art. 26
 
 431.031
 
-Dispositions transitoires relatives à la modification du numéro
-du registre du commerce
+Dispositions transitoires relatives à la modification du numéro du
+registre du commerce
 (art. 19 LIDE)
 
 1 L’OFS attribue l’IDE aux entités juridiques inscrites sous forme électronique au
@@ -665,9 +668,9 @@ Annexe
 
 Modification du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
-…10
+…11
 
-10
+11
 
 10
 
