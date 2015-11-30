@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "261.10"
 title: "Arrêté concernant l'organisation de l'office des poursuites et de l'office des faillites"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/62290/fr"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/226049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11770"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'organisation de l'office des poursuites et de
 l'office des faillites1)
 
 Etat au
-er
-1 juillet 2014
+1er décembre 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 18892);
@@ -35,7 +34,7 @@ Article premier4) 1L'office des poursuites a son siège à La Chaux-de-Fonds
 et une agence à Neuchâtel.
 2
 
-Il dispose d'antennes à Val-de-Travers (Fleurier) et à Val-de-Ruz (Cernier).
+Il dispose d'une antenne à Val-de-Ruz (Cernier).
 
 3
 
@@ -62,20 +61,14 @@ répartition.
 1)
 
 Teneur selon A du 28 janvier 2008 (FO 2008 N° 9)
-o
-FO 2005 N 85
-2)
-RS 281.1
-3)
-RSN 261.1
-4)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58), A du 22 mai 2013 (FO 2013 N° 21)
-er
-avec effet immédiat et A du 11 juin 2014 (FO 2014 N° 24) avec effet au 1 juillet 2014
-5)
-Abrogé par A du 28 septembre 2009 (FO 2009 N° 39)
-6)
-Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) et A du 28 septembre 2009 (FO 2009 N°
+FO 2005 No 85
+2) RS 281.1
+3) RSN 261.1
+4) Teneur selon A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat, A du 11 juin 2014 (FO
+2014 N° 24) avec effet au 1er juillet 2014 et A du 28 octobre 2015 (FO 2015 N° 43) avec effet
+au 1er décembre 2015
+5) Abrogé par A du 28 septembre 2009 (FO 2009 N° 39)
+6) Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) et A du 28 septembre 2009 (FO 2009 N°
 39)
 
 1
@@ -102,11 +95,11 @@ Absence, empêchement et récusation
 Art. 47) 1En cas d’absence, empêchement ou récusation du préposé et du
 substitut de l’office des poursuites, le remplacement est assuré par le préposé
 de l’office des faillites.
-2
-
 En cas d’absence, empêchement ou récusation du préposé et du substitut de
 l’office des faillites, le remplacement est assuré par le préposé de l’office des
 poursuites.
+2
+
 3
 
 Si les dispositions ne peuvent pas être appliquées, le service désigne le
