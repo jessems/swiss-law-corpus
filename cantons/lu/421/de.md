@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "421"
 title: "Verordnung über das kantonale Bibliotheksangebot"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/61667/de"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/184716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11651"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 421
 Verordnung
 über das kantonale Bibliotheksangebot
-vom 30. November 2007 (Stand 1. August 2014)
+vom 30. November 2007 (Stand 1. Dezember 2015)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 Absatz 6 des Bibliotheksgesetzes vom 10. September 2007 1, auf Antrag
@@ -24,9 +24,11 @@ beschliesst:
 § 1
 
 Grundsatz
-In der Zentral- und Hochschulbibliothek Luzern sind die Bestände der Kantonsbibliothek Luzern, der Bibliothek der Universität Luzern und der Bürgerbibliothek Luzern
-nach den Bestimmungen des Vertrags über das Depositum der Bürgerbibliothek in der
-Zentralbibliothek Luzern vom 3. Juli 1996 vereinigt.
+In der Zentral- und Hochschulbibliothek Luzern sind die Bestände der Kantonsbibliothek Luzern, der Bibliothek der Universität Luzern gemäss der Vereinbarung über die
+Fusion der Zentralbibliothek Luzern mit der Bibliothek der Hochschule Luzern vom
+26. Januar 1998 und der Bürgerbibliothek Luzern nach den Bestimmungen des Vertrags
+über das Depositum der Bürgerbibliothek in der Zentralbibliothek Luzern vom 3. Juli
+1996 vereinigt. *
 1
 
 § 2
@@ -34,11 +36,6 @@ Zentralbibliothek Luzern vom 3. Juli 1996 vereinigt.
 Stellung und Aufgaben
 Die Zentral- und Hochschulbibliothek ist Kantons-, Fachhochschul- und Universitätsbibliothek.
 1
-
-2
-
-Sie hat nach Massgabe der verfügbaren Mittel den Auftrag, Literatur und weiteres Informationsmaterial aus allen Wissensgebieten zu sammeln, zu erschliessen, bereitzustellen und zu archivieren. Publikationen und Informationen, die sie selber nicht besitzt, hat
-sie zu vermitteln.
 
 1
 
@@ -53,6 +50,10 @@ G 2007 406
 
 Nr. 421
 
+2
+
+Sie hat nach Massgabe der verfügbaren Mittel den Auftrag, Literatur und weiteres Informationsmaterial aus allen Wissensgebieten zu sammeln, zu erschliessen, bereitzustellen und zu archivieren. Publikationen und Informationen, die sie selber nicht besitzt, hat
+sie zu vermitteln.
 3
 
 Luzerner Publikationen in den verschiedenen Medienformen sammelt sie möglichst
@@ -64,11 +65,12 @@ Sie stellt eine Anzahl Studienplätze sowie Nachschlagewerke und Datenbankanschl
 
 Die Zentral- und Hochschulbibliothek ist Mitglied des Informationsverbundes
 Deutschschweiz (IDS) und bildet zusammen mit den Bibliotheken der Luzerner und der
-Zentralschweizer Institutionen im tertiären Bildungsbereich den IDS Luzern.
+Zentralschweizer Institutionen, insbesondere solchen im tertiären Bildungsbereich, den
+IDS Luzern. *
 6
 
 Vorbehalten bleiben besondere Aufgaben und Pflichten gemäss dem Vertrag über das
-Depositum der Bürgerbibliothek in der Zentralbibliothek Luzern vom 3. Juli 1996.
+Depositum der Bürgerbibliothek in der Zentralbibliothek Luzern vom 3. Juli 1996. *
 
 § 3
 
@@ -92,44 +94,27 @@ Die Zentral- und Hochschulbibliothek fördert die Zusammenarbeit unter den Bibli
 Sie kooperiert in den Bereichen Anschaffung, Archivierung, Informatik und Kommunikation mit anderen Hochschulbibliotheken der Schweiz.
 3
 
-Sie ist befugt, nach Massgabe der verfügbaren Mittel mit privaten oder öffentlich-rechtlichen Institutionen Vereinbarungen über die Übernahme oder die Verwaltung
-von Bibliotheksbeständen zu treffen.
+Sie ist befugt, nach Massgabe der verfügbaren Mittel mit privaten oder öffentlichrechtlichen Institutionen Vereinbarungen über die Übernahme oder die Verwaltung von
+Bibliotheksbeständen zu treffen.
 4
 
 Sie arbeitet in bibliothekarischen Fachgremien und Organisationen mit.
 
 1.2 Organe
-§ 5
+§ 5*
 
-Bibliothekskommission
-Die Bibliothekskommission besteht aus 9–13 Mitgliedern. Die Korporationsgemeinde
-Luzern hat Anspruch auf höchstens zwei Vertreterinnen und Vertreter, die Universität
-Luzern, die Hochschule Luzern und die Pädagogische Hochschule Luzern haben Anrecht auf mindestens je eine Vertretung. Mit Ausnahme der von der Korporationsgemeinde gestellten Mitglieder werden diese vom Regierungsrat auf eine Amtsdauer von
-vier Jahren gewählt. *
-1
-
-2
-
-Der Regierungsrat bestimmt die Präsidentin oder den Präsidenten der Bibliothekskommission.
+…
 
 Nr. 421
 
 3
 
-3
-
-Die Bibliothekskommission hat insbesondere folgende Aufgaben:
-a.
-Sie berät und unterstützt die Leitung der Bibliothek in deren Belangen,
-b.
-sie nimmt gegenüber dem Bildungs- und Kulturdepartement und der Dienststelle
-Hochschulbildung und Kultur2 Stellung zu Fragen der Zentral- und Hochschulbibliothek.
-
 § 6
 
 Leitung
 Die Zentral- und Hochschulbibliothek ist fachlich und administrativ der Dienststelle
-Hochschulbildung und Kultur unterstellt und ist in ihrem Aufgabenbereich befugt, in deren Namen und Auftrag zu handeln.
+Hochschulbildung und Kultur2 unterstellt und ist in ihrem Aufgabenbereich befugt, in
+deren Namen und Auftrag zu handeln. *
 1
 
 2
@@ -138,11 +123,16 @@ Die Leitung der Bibliothek (Direktion) erlässt Weisungen, namentlich zur Benutz
 der Zentral- und Hochschulbibliothek, der Studien- und der elektronischen Arbeitsplätze, zu den Öffnungszeiten und zur Hausordnung.
 3
 
-Sie nimmt an den Sitzungen der Bibliothekskommission mit beratender Stimme teil.
+…*
 
 4
 
-Die Dienststelle Hochschulbildung und Kultur erstellt auf Vorschlag der Bibliothekskommission ein Pflichtenheft für die Leitung der Bibliothek.
+…*
+
+5
+
+In Belangen der Bürgerbibliothek Luzern bezieht sie die Korporation Luzern nach den
+Bestimmungen des Vertrags über das Depositum der Bürgerbibliothek in der Zentralbibliothek Luzern vom 3. Juli 1996 ein. *
 
 1.3 Benutzung
 § 7
@@ -170,19 +160,18 @@ Die Benutzung der Zentral- und Hochschulbibliothek sowie der bibliothekseigenen 
 
 2
 
+Für Mahnungen werden Gebühren bis zu maximal 35 Franken pro Medium und Mahngang erhoben.
+3
+
+2
+
+Auslagen können den Benutzerinnen und Benutzern in Rechnung gestellt werden.
 Gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235), wurde
-in den §§ 5 und 6 die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt.
+die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt.
 
 4
 
 Nr. 421
-
-2
-
-Für Mahnungen werden Gebühren bis zu maximal 35 Franken pro Medium und Mahngang erhoben.
-3
-
-Auslagen können den Benutzerinnen und Benutzern in Rechnung gestellt werden.
 
 1.4 Disziplinarordnung
 § 10
@@ -221,16 +210,11 @@ Für Mahnungen werden Gebühren bis zu maximal 20 Franken pro Medium und Mahngan
 
 Auslagen können den Benutzerinnen und Benutzern in Rechnung gestellt werden.
 
-Nr. 421
-
-5
-
 3 Kantonale Beratung und Bildungsangebote
 § 13
 
 Beratung
-Das Bildungs- und Kulturdepartement sorgt nach Massgabe der verfügbaren Mittel
-dafür, dass für die Gemeinden und die kantonalen Schulbibliotheken Beratungsangebote
+Das Bildungs- und Kulturdepartement sorgt nach Massgabe der verfügbaren Mittel dafür, dass für die Gemeinden und die kantonalen Schulbibliotheken Beratungsangebote
 zur Bibliotheksführung bereitstehen.
 1
 
@@ -238,12 +222,15 @@ zur Bibliotheksführung bereitstehen.
 
 Die Grundangebote der Beratung sind für die Gemeinden und die kantonalen Schulbibliotheken kostenlos.
 
+Nr. 421
+
+5
+
 § 14
 
 Bildungsangebote
-Das Bildungs- und Kulturdepartement sorgt nach Massgabe der verfügbaren Mittel
-dafür, dass für die Gemeinden und die kantonalen Schulbibliotheken Einführungskurse
-und Weiterbildungsangebote bereitstehen.
+Das Bildungs- und Kulturdepartement sorgt nach Massgabe der verfügbaren Mittel dafür, dass für die Gemeinden und die kantonalen Schulbibliotheken Einführungskurse und
+Weiterbildungsangebote bereitstehen.
 1
 
 4 Schlussbestimmungen
@@ -251,11 +238,10 @@ und Weiterbildungsangebote bereitstehen.
 
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-a.
-Verordnung über die Zentral- und Hochschulbibliothek Luzern vom 4. September
+a. * Verordnung über die Zentral- und Hochschulbibliothek Luzern vom 4. September
 20013,
 b.
-Verordnung über die Gemeinde- und Regionalbibliotheken vom 23. Juni 19784,
+Verordnung über die Gemeinde- und Regionalbibliotheken vom 23. Juni 1978 4,
 c.
 Verordnung über die Schulbibliotheken vom 18. Mai 19955.
 1
@@ -281,28 +267,73 @@ Nr. 421
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1 Abs. 1
+§ 2 Abs. 5
+§ 2 Abs. 6
+§5
 § 5 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 6 Abs. 5
 § 11 Abs. 1
+§ 15 Abs. 1, a.
 
 Beschlussdatum
 30.11.2007
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 21.05.2013
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 19.08.2014
+10.11.2015
 
 Inkrafttreten
 01.01.2008
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 01.08.2013
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 01.08.2014
+01.12.2015
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2007 406
+G 2015 313
+G 2015 313
+G 2015 313
+G 2015 313
 G 2013 266
+G 2015 313
+G 2015 313
+G 2015 313
+G 2015 313
 G 2014 329
+G 2015 313
 
 Nr. 421
 
@@ -313,23 +344,68 @@ Beschlussdatum
 30.11.2007
 21.05.2013
 19.08.2014
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
+10.11.2015
 
 Inkrafttreten
 01.01.2008
 01.08.2013
 01.08.2014
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 
 Element
 Erlass
 § 5 Abs. 1
 § 11 Abs. 1
+§ 1 Abs. 1
+§ 2 Abs. 5
+§ 2 Abs. 6
+§5
+§ 6 Abs. 1
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 6 Abs. 5
+§ 15 Abs. 1, a.
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 geändert
 
 Fundstelle G
 G 2007 406
 G 2013 266
 G 2014 329
+G 2015 313
+G 2015 313
+G 2015 313
+G 2015 313
+G 2015 313
+G 2015 313
+G 2015 313
+G 2015 313
+G 2015 313
