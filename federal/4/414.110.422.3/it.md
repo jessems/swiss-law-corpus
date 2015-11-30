@@ -4,15 +4,15 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Ordinanza dell' 8 maggio 1995 sull'ammissione al Politecnico federale di Losanna"
 lang: "it"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20131201-it-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20151201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.110.422.3
 Ordinanza
 sull’ammissione al Politecnico federale di Losanna
-dell’8 maggio 1995 (Stato 1° dicembre 2013)
+dell’8 maggio 1995 (Stato 1° dicembre 2015)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza PFZ-PFL del
@@ -102,8 +102,10 @@ obiettivi, la durata e le materie d’insegnamento,
 b.
 
 il titolare deve:
-1. aver ottenuto, all’esame finale, una media generale superiore o uguale
-all’80 per cento del voto massimo previsto,
+1.11 aver ottenuto, all’esame finale, una media generale superiore o uguale
+all’80 per cento del voto massimo previsto o, se ha ottenuto una media
+generale di almeno il 70 per cento, poter comprovare mediante un dossier capacità straordinarie in un’attività esercitata parallelamente alla
+formazione,
 2. dimostrare di aver ottenuto, se del caso, un posto di studio nel Paese che
 ha rilasciato il certificato nell’ambito di studi corrispondente,
 3. dimostrare, qualora richiesto, di possedere sufficienti conoscenze del
@@ -112,13 +114,10 @@ francese e dell’inglese.
 2 Per i cittadini stranieri con diritto di soggiorno in quanto lavoratori dipendenti o
 
 autonomi o in quanto familiari di tali lavoratori, conformemente all’Accordo del
-21 giugno 199911 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone o
-all’allegato K della Convenzione del 4 gennaio 196012 istitutiva dell’Associazione
 8
 9
 10
 11
-12
 
 2
 
@@ -126,13 +125,15 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 15 lug. 2013, in
 1° dic. 2013 (RU 2013 3255).
 RS 0.414.8
 RS 413.11
-RS 0.142.112.681
-RS 0.632.31
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 15 ott. 2015, in vigore dal
+1° dic. 2015 (RU 2015 4115).
 
-Ammissione al PFL
+Ammissione al Politecnico federale di Losanna. O
 
 414.110.422.3
 
+21 giugno 199912 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone o
+all’allegato K della Convenzione del 4 gennaio 196013 istitutiva dell’Associazione
 europea di libero scambio (AELS) e, per estensione, per i cittadini svizzeri e le altre
 persone residenti in Svizzera al momento del conseguimento, in Svizzera, del certificato di scuola media superiore, la percentuale di cui al capoverso 1 lettera b
 numero 1 è del 70 per cento e il capoverso 1 lettera b numero 2 non è applicabile.
@@ -140,15 +141,15 @@ numero 1 è del 70 per cento e il capoverso 1 lettera b numero 2 non è applicab
 
 particolare per quelli che non rilasciano certificati di indirizzo scientifico conformemente al capoverso 1 lettera a numero 4 o i cui certificati non riportano la media
 generale dei voti di cui al capoverso 1 lettera b numero 1; pubblica tali criteri sul sito
-della Conferenza dei rettori delle università svizzere13.
-Art. 314
+della Conferenza dei rettori delle università svizzere14.
+Art. 315
 
 Diplomi universitari
 
 I titolari di un diploma di bachelor, di un diploma di master o di un altro diploma
 rilasciato da una scuola universitaria svizzera o estera paragonabile al PFL sono
 ammessi senza esame al primo semestre della formazione che porta al bachelor.
-Art. 415
+Art. 416
 
 Validità dell’esame di ammissione del PFZ
 
@@ -162,12 +163,11 @@ Certificati di maturità o di studio
 
 Sono ammessi al primo semestre in tutte le sezioni del PFL dopo aver superato un
 esame di ammissione ridotto coloro che:
-a.16 sono titolari di un certificato di maturità rilasciato da un Cantone o dal
+a.17 sono titolari di un certificato di maturità rilasciato da un Cantone o dal
 Liechtenstein o di un diploma di insegnante non corrispondenti a quelli di
 cui all’articolo 1;
-b.17 sono titolari di un diploma di cultura generale;
-c.18 sono titolari di un certificato di maturità straniero che non permette l’ammissione senza esame in virtù dell’articolo 1, ma che permette di accedere in
-
+b.18 sono titolari di un diploma di cultura generale;
+12
 13
 14
 15
@@ -175,6 +175,8 @@ c.18 sono titolari di un certificato di maturità straniero che non permette l�
 17
 18
 
+RS 0.142.112.681
+RS 0.632.31
 www.crus.ch > Information + Programmes > Reconnaissance / Swiss ENIC >
 Admission > Admission en Suisse > Pays
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
@@ -185,7 +187,6 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, i
 1° mar. 2002 (RU 2002 1763).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
 1° mar. 2002 (RU 2002 1763).
-Introdotta dal n. I dell’O della Direzione del PFL del 1° mar. 2002 (RU 2002 1763).
 
 3
 
@@ -193,23 +194,24 @@ Introdotta dal n. I dell’O della Direzione del PFL del 1° mar. 2002 (RU 2002 
 
 Scuola universitaria
 
+c.19 sono titolari di un certificato di maturità straniero che non permette l’ammissione senza esame in virtù dell’articolo 1, ma che permette di accedere in
 maniera generale agli studi universitari del Paese che l’ha rilasciato. Può
 essere richiesta l’esibizione di un attestato ufficiale.
 Art. 6
 
 Discipline dell’esame di ammissione ridotto
 
-1 Il delegato alla formazione19 determina le discipline dell’esame di ammissione
+1 Il delegato alla formazione20 determina le discipline dell’esame di ammissione
 
 ridotto secondo i casi. Tiene conto della formazione acquisita, delle conoscenze
-linguistiche dei candidati e dei requisiti specifici per gli studi che si vogliono intraprendere. L’esame d’ammissione ridotto si svolge in francese.20
+linguistiche dei candidati e dei requisiti specifici per gli studi che si vogliono intraprendere. L’esame d’ammissione ridotto si svolge in francese.21
 2 Per i candidati titolari di uno dei certificati o diplomi menzionati nell’articolo 5
 lettere a–c sono prese in considerazione le discipline matematiche o di scienze
-naturali secondo l’articolo 8 capoverso 1.21
+naturali secondo l’articolo 8 capoverso 1.22
 3 L’articolo 8 capoverso 3 si applica per analogia.
 
 Sezione 3: Ammissione dopo esame completo
-Art. 722
+Art. 723
 
 Principio
 
@@ -224,6 +226,14 @@ coefficienti
 
 a.
 
+19
+20
+21
+22
+23
+
+4
+
 Gruppo 1:
 1. matematica I
 2. matematica II
@@ -232,29 +242,15 @@ Gruppo 1:
 5. chimica
 6. scienza biologica
 
-b.
-
-19
-20
-21
-22
-
-4
-
-Gruppo 2:
-7. francese
-8. seconda lingua moderna: tedesco, italiano, inglese o
-spagnolo
-
 2
 2
 2
 2
 1
 1
-1
-1
 
+Introdotta dal n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal 1° mar.
+2002 (RU 2002 1763).
 Nuova espr. giusta il n. I dell’O della Direzione del PFL del 22 mag. 2006, in vigore dal
 23 ott. 2006 (RU 2006 5335). Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
@@ -264,12 +260,18 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, i
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
 1° mar. 2002 (RU 2002 1763).
 
-Ammissione al PFL
+Ammissione al Politecnico federale di Losanna. O
 
 414.110.422.3
 
 coefficienti
 
+b.
+
+Gruppo 2:
+7. francese
+8. seconda lingua moderna: tedesco, italiano, inglese o
+spagnolo
 9. storia
 10. geografia
 11. disegno
@@ -277,47 +279,45 @@ coefficienti
 1
 1
 1
+1
+1
 
-.23
+24
 
 2 Nel caso in cui un candidato può provare di avere conoscenze che corrispondono al
 
 livello di una maturità federale in alcune delle discipline del gruppo 2, il delegato
-alla formazione può dispensarlo dagli esami corrispondenti.24
+alla formazione può dispensarlo dagli esami corrispondenti.25
 3 La materia d’esame deve soddisfare gli obiettivi delle singole materie conforme-
 
-mente all’articolo 9 dell’ordinanza del 7 dicembre 199825 sull’esame svizzero di
-maturità.26
+mente all’articolo 9 dell’ordinanza del 7 dicembre 199826 sull’esame svizzero di
+maturità.27
 4 L’opzione tecnica deve essere scelta in base al programma dei corsi emanato ogni
 
-anno dal PFL.27
+anno dal PFL.28
 
 Sezione 4:
-Ammissione a un semestre superiore della formazione che porta al
-bachelor o della formazione che porta al master28
-Art. 9
+Ammissione alla formazione che porta al bachelor dopo la frequenza
+di alcuni semestri in una scuola universitaria e ammissione alla
+formazione che porta al master29
+Art. 930
 
-Passaggio di sezione o di PF
+Cambiamenti all’interno dei PF
 
-1 Il passaggio da una sezione del PFL a un semestre superiore di un’altra sezione è
+1 Coloro che soddisfano le condizioni per il passaggio a un semestre superiore al
 
-permesso solo all’inizio del semestre. Spetta al vicepresidente per gli affari accademici29 prendere una decisione in merito dopo aver consultato i due direttori interessati.30
-2 Coloro che soddisfano le condizioni per il passaggio ad un semestre superiore al
+PFZ possono passare al PFL al semestre superiore corrispondente. Il PFL può tuttavia esigere dagli studenti che recuperino le materie mancanti.
+2 Coloro che sono stati esclusi definitivamente da un PF non possono più essere
 
-PFZ possono passare al semestre superiore corrispondente al PFL.
-3 Coloro che non hanno superato due volte un esame in una sezione sono in linea di
+ammessi al PFL.
+3 Un candidato può essere ammesso a un nuovo ambito di studi solo se in preceden-
 
-principio esclusi dai PF. L’autorizzazione a passare a un’altra sezione può essere
-concessa in via eccezionale dal vicepresidente per gli affari accademici se la mag-
-
-23
-24
+za è stato immatricolato in un unico ambito di studi universitari. Non sono conside24
 25
 26
 27
 28
 29
-
 30
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 16 apr. 2012, in vigore dal
@@ -329,13 +329,10 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 15 lug. 2013, in
 1° dic. 2013 (RU 2013 3255).
 Introdotto dal n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal 1° mar.
 2002 (RU 2002 1763).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
-1° lug. 2003 (RU 2003 3233).
-Nuova espr. giusta il n. 1 dell’all. II all’O della Direzione del PFL del 14 giu. 2004 sulla
-formazione al PFL, in vigore dal 1° gen. 2005 (RU 2004 4335). Di detta mod. é tenuto
-conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 15 ott. 2015, in vigore dal
+1° dic. 2015 (RU 2015 4115).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 15 ott. 2015, in vigore dal
+1° dic. 2015 (RU 2015 4115).
 
 5
 
@@ -343,115 +340,120 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, i
 
 Scuola universitaria
 
-gior parte delle discipline d’esame della sezione frequentata fino a quel momento è
-diversa dalle discipline della nuova sezione.31
-4 È possibile passare una sola volta ad un’altra sezione dopo un abbandono o dopo
-
-un primo tentativo non riuscito di superare gli esami. Il vicepresidente per gli affari
-accademici decide, dopo aver consultato i direttori delle due sezioni interessate, in
-quale semestre lo studente è autorizzato a riprendere la sua formazione.32
-Art. 1033
+rati gli ambiti di studi abbandonati immediatamente dopo una fase conclusa con
+successo.
+Art. 1031
 
 Ammissione di studenti provenienti da altre scuole universitarie
 
-1 Gli studenti di un’altra scuola universitaria che desiderano proseguire i loro studi al
+1 Gli studenti di un’altra scuola universitaria che desiderano iniziare o proseguire i
 
-PFL devono fornire la prova:
+loro studi al PFL devono fornire la prova:
 a.
 
-che dispongono di sufficienti conoscenze linguistiche;
+di disporre di sufficienti conoscenze linguistiche;
 
 b.
 
-che possiedono le conoscenze richieste secondo il piano di studio e il piano
-degli esami della sezione prescelta per il semestre al quale desiderano essere
-ammessi;
+di possedere le conoscenze richieste secondo il piano di studio e degli esami
+della sezione scelta per il semestre al quale desiderano essere ammessi;
 
 c.
 
-che sono autorizzati a proseguire i loro studi nella scuola da cui provengono.
+di non essere stati in precedenza esclusi definitivamente dagli studi, di non
+aver fallito due volte gli esami e di non aver mancato gli esami nell’arco di
+due anni in un ambito di studi analogo a uno di quelli insegnati al PFL e di
+essere autorizzati a proseguire i loro studi nella scuola universitaria da cui
+provengono;
 
-2 Il vicepresidente per gli affari accademici può, dopo aver consultato il direttore
+d.
 
-della sezione, esigere da questi studenti che sostengano un esame di equivalenza o
-che acquisiscano crediti supplementari entro il termine stabilito.
-Art. 1134
+di non essere stati in precedenza immatricolati in più di un ambito di studi
+universitari; non sono considerati gli ambiti di studi conclusi con successo.
+
+2 La scuola può esigere che gli studenti sostengano un esame di equivalenza o che
+
+acquisiscano crediti supplementari entro il termine prestabilito.
+Art. 1132
 
 Ammissione alla formazione che porta al master
 
-1 I titolari di un diploma di bachelor rilasciato da un PF sono ammessi alla formazio-
+1 I titolari di un diploma di bachelor rilasciato da un PF sono ammessi al PFL alla
 
-ne che porta al master della sezione corrispondente del PFL.
-2 Essi possono essere ammessi alla formazione che porta al master di un’altra sezio-
+corrispondente formazione che porta al master.
+2 Essi possono essere ammessi a un’altra formazione che porta al master, previa
 
-ne, previa decisione del vicepresidente per gli affari accademici.
+decisione del vicepresidente per gli affari accademici.
 3 I titolari di un diploma di bachelor di 180 crediti ECTS (European Credit Transfer
 
-and Accumulation System) o le persone che provano di aver acquisito un livello di
-studio equivalente in un’altra scuola universitaria svizzera o estera possono essere
-ammessi alla formazione che porta al master, previa decisione del vicepresidente per
-gli affari accademici.
-4 Nei casi contemplati ai capoversi 2 e 3, il vicepresidente per gli affari accademici
+and Accumulation System) o le persone che possono provare di aver acquisito un
+livello di studio equivalente in un’altra scuola universitaria svizzera o estera possono
+essere ammessi alla formazione che porta al master, previa decisione della scuola.
+4 La scuola può esigere dai candidati provenienti da un’altra scuola universitaria che
 
-può, dopo aver consultato i direttori delle sezioni interessate, esigere da questi studenti che sostengano un esame di equivalenza o che acquisiscano questi crediti
-supplementari conformemente ai regolamenti degli studi prima dell’inizio o al più
-tardi alla fine del primo anno della formazione che porta al master.
+sostengano un esame di equivalenza o acquisiscano crediti supplementari prima
+dell’inizio o al più tardi entro la fine del primo anno della formazione che porta al
+master. Se necessario, essa può inoltre esigere che effettuino uno stage conformemente ai piani di studio secondo le stesse scadenze.
+5 L’ammissione dei titolari di un diploma di bachelor rilasciato da una scuola univer-
+
+sitaria con cui il PFL ha stipulato un accordo è disciplinata in tale accordo.
 
 31
 32
-33
-34
 
 6
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
-Introdotto dal n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal 1° lug.
-2003 (RU 2003 3233).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
-1° lug. 2003 (RU 2003 3233).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
-1° lug. 2004 (RU 2003 3233).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 15 ott. 2015, in vigore dal
+1° dic. 2015 (RU 2015 4115).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 15 ott. 2015, in vigore dal
+1° dic. 2015 (RU 2015 4115).
 
-Ammissione al PFL
+Ammissione al Politecnico federale di Losanna. O
 
 414.110.422.3
 
-5 L’ammissione dei titolari di un diploma di bachelor rilasciato da una scuola universitaria con cui il PFL ha stipulato un accordo è disciplinata in tale accordo.
-
-Art. 1235
+Art. 1233
 
 Sezione 5:
 Ammissione d’uditori, ammissione alla formazione continua, alla
-formazione approfondita e al dottorato36
+formazione approfondita e al dottorato34
 Art. 13
 
 Ammissione d’uditori
 
 1 Il delegato alla formazione può ammettere quali uditori persone che desiderano
 
-seguire alcuni insegnamenti senza voler ottenere un titolo accademico.37
+seguire alcuni insegnamenti senza voler ottenere un titolo accademico.35
 2 Il delegato alla formazione può escludere gli uditori da alcuni insegnamenti o
 
 ammetterveli solo se provano di possedere conoscenze sufficienti o se i locali e le
 attrezzature a disposizione e le condizioni d’inquadramento lo consentono. Deve
-indicare le restrizioni per l’ammissione nelle pubblicazioni ufficiali.38
+indicare le restrizioni per l’ammissione nelle pubblicazioni ufficiali.36
 3 Se non sono stati posti limiti all’ammissione, gli uditori sono considerati come
 ammessi dopo aver pagato le tasse d’uditore.
 
-Art. 1439
-L’ordinanza sulla formazione continua al PFL del 27 giugno 200540 e l’ordinanza
-del 26 gennaio 199841 sul dottorato conferito dal Politecnico federale di Losanna
+Art. 1437
+L’ordinanza sulla formazione continua al PFL del 27 giugno 200538 e l’ordinanza
+del 26 gennaio 199839 sul dottorato conferito dal Politecnico federale di Losanna
 fissano le condizioni di ammissione alla formazione continua, alla formazione
 approfondita e al dottorato.
 
+Capitolo secondo: Procedura di ammissione e competenze
+Sezione 1: Disposizioni generali
+Art. 1540
+
+Periodo di ammissione
+
+Gli studi che si concludono con il diploma di bachelor o il diploma di master possono essere cominciati solo all’inizio di un semestre. L’ammissione al primo semestre
+è possibile solo in autunno.
+33
+34
 35
 36
 37
 38
 39
 40
-41
 
 Abrogato dal n. I dell’O della Direzione del PFL del 23 giu. 2003, con effetto dal 1° lug.
 2003 (RU 2003 3233).
@@ -465,22 +467,15 @@ Nuovo testo giusta l’art. 19 n.3 dell’O della direzione del PFL del 27 giu. 
 formazione continua al PFL, in vigore dal 1° set. 2005 (RU 2005 4229).
 RS 414.134.2
 RS 414.133.2
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
+1° lug. 2003 (RU 2003 3233).
 
 7
 
 414.110.422.3
+Art. 1641
 
 Scuola universitaria
-
-Capitolo secondo: Procedura di ammissione e competenze
-Sezione 1: Disposizioni generali
-Art. 1542
-
-Periodo di ammissione
-
-Gli studi che si concludono con il diploma di bachelor o il diploma di master possono essere cominciati solo all’inizio di un semestre. L’ammissione al primo semestre
-è possibile solo in autunno.
-Art. 1643
 
 Decisioni relative all’ammissione
 
@@ -521,46 +516,49 @@ Momento di sostenere l’esame d’ammissione ridotto
 
 1 Il delegato alla formazione può esigere che il candidato passi l’esame d’ammis-
 
-sione ridotto prima dell’inizio degli studi, dopo aver seguito un corso di preparazione organizzato dal PFL o al più tardi alla fine del primo anno di studi.44
+sione ridotto prima dell’inizio degli studi, dopo aver seguito un corso di preparazione organizzato dal PFL o al più tardi alla fine del primo anno di studi.42
 2 I candidati che devono passare l’esame nel corso del primo anno di studi, prima di
 
 tale esame hanno gli stessi diritti ed obblighi degli studenti.
-
-42
-43
-44
-
-8
-
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
-1° lug. 2003 (RU 2003 3233).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
-
-Ammissione al PFL
-
 Art. 18
-
-414.110.422.3
 
 Iscrizione e ritiro dell’iscrizione
 
 1 Il delegato alla formazione fissa le date e i termini d’iscrizione. Organizza gli
 
 esami d’ammissione in collaborazione con il direttore del corso di matematica
-speciale e la Commissione d’ammissione.45 Gli esami d’ammissione si svolgono una
-volta all’anno.46
+speciale e la Commissione d’ammissione.43 Gli esami d’ammissione si svolgono una
+volta all’anno.44
+
+41
+42
+43
+44
+
+8
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
+1° mar. 2002 (RU 2002 1763).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
+1° mar. 2002 (RU 2002 1763).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
+1° mar. 2002 (RU 2002 1763).
+Nuovo testo del per. giusta il n. I dell’O della Direzione del PFL del 5 lug. 2010,
+in vigore dal 1° ott. 2010 (RU 2010 4013).
+
+Ammissione al Politecnico federale di Losanna. O
+
+414.110.422.3
+
 2 L’iscrizione può essere ritirata entro i termini fissati dal delegato alla formazione.
 
-In tal caso le tasse d’esame versate sono rimborsate.47
+In tal caso le tasse d’esame versate sono rimborsate.45
 3 Un ritiro tardivo dell’iscrizione non dà diritto al rimborso delle tasse d’esame ed
 
 equivale a un insuccesso quando il candidato non può provare che non ha potuto
 rispettare il termine a causa di una malattia confermata da un certificato medico o di
 motivi impellenti.
-Art. 1948
+Art. 1946
 
 Modalità degli esami
 
@@ -583,7 +581,7 @@ tabelle, calcolatrici, ecc. sono indicati per iscritto ai candidati.
 
 2 Il delegato alla formazione può escludere dall’esame i candidati che utilizzano
 
-strumenti di lavoro non autorizzati; in questo caso l’esame risulta non superato.49
+strumenti di lavoro non autorizzati; in questo caso l’esame risulta non superato.47
 Art. 21
 
 Assenza, abbandono e interruzione dell’esame
@@ -591,46 +589,44 @@ Assenza, abbandono e interruzione dell’esame
 In caso di assenza o di abbandono senza una ragione valida, l’esame risulta non
 superato. Solo le malattie e i motivi impellenti costituiscono una ragione valida e
 permettono di autorizzare un’eventuale interruzione dell’esame.
-
-45
-46
-47
-48
-49
-
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
-Nuovo testo del per. giusta il n. I dell’O della Direzione del PFL del 5 lug. 2010,
-in vigore dal 1° ott. 2010 (RU 2010 4013).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 16 apr. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3777).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
-
-9
-
-414.110.422.3
 Art. 22
-
-Scuola universitaria
 
 Successo dell’esame, acquisizione di alcuni risultati in caso
 di ripetizione
 
 1 I lavori sono valutati con voti da 1 a 6; la media richiesta è 4. I voti possono essere
 
-espressi solo in punti interi o mezzi punti. Lo zero è riservato al caso in cui lo studente non si presenta senza un motivo valido alla prova a cui si è iscritto o si presenta alla prova, ma consegna un foglio bianco.50
+espressi solo in punti interi o mezzi punti. Lo zero è riservato al caso in cui lo studente non si presenta senza un motivo valido alla prova a cui si è iscritto o si presenta alla prova, ma consegna un foglio bianco.48
 2 L’esame d’ammissione è superato se la media ponderata sia dei voti ottenuti in
 
 tutte le discipline di cui all’articolo 8 capoverso 1 lettere a e b, sia dei voti ottenuti
+
+45
+46
+47
+48
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
+1° mar. 2002 (RU 2002 1763).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 16 apr. 2012, in vigore dal
+1° ago. 2012 (RU 2012 3777).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
+1° mar. 2002 (RU 2002 1763).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
+1° mar. 2002 (RU 2002 1763).
+
+9
+
+414.110.422.3
+
+Scuola universitaria
+
 nelle discipline del gruppo 1 di cui all’articolo 8 capoverso 1 lettera a non è inferiore
-a 4,0.51
+a 4,0.49
 3 Le discipline del gruppo 2 di cui all’articolo 8 capoverso 1 possono essere presen-
 
 tate soltanto se i voti ottenuti in tutte le discipline del gruppo 1 raggiungono la media
-richiesta. Il risultato resta acquisito anche per un nuovo tentativo.52
+richiesta. Il risultato resta acquisito anche per un nuovo tentativo.50
 Art. 23
 
 Ripetizione dell’esame
@@ -651,7 +647,7 @@ Decisione relativa al risultato dell’esame, notifica
 missione d’ammissione di comune accordo con gli esperti.
 2 In base al rapporto della Commissione d’ammissione, il delegato alla formazione
 
-comunica ai candidati mediante decisione se hanno superato l’esame o no.53
+comunica ai candidati mediante decisione se hanno superato l’esame o no.51
 Art. 25
 
 Relazione tra il corso di matematica speciale (CMS) e gli esami
@@ -659,19 +655,27 @@ di ammissione
 
 1 I candidati che devono presentarsi a un esame d’ammissione per poter accedere al
 primo semestre della formazione che porta al bachelor possono essere ammessi al
-CMS.54 Il delegato alla formazione si riserva il diritto di fare una selezione in fun-
+CMS.52 Il delegato alla formazione si riserva il diritto di fare una selezione in funzione del numero di posti disponibili, in base ai certificati presentati o alle prove
+precedenti l’entrata al CMS.53
+2 I candidati che hanno superato l’esame annuale del CMS sono dispensati dal-
+
+l’esame di ammissione nelle materie matematiche e di scienze naturali.54
+3 Un
+
+abbandono o un tentativo non riuscito al CMS equivale a un insuccesso
+all’esame di ammissione.55
+
+49
 
 50
 51
-
 52
 53
 54
+55
 
 10
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
 Abrogato dal n. I dell’O della Direzione del PFL del 1° mar. 2002 (RU 2002 1763).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2006, in vigore dal
 23 ott. 2006 (RU 2006 5335).
@@ -681,21 +685,18 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, i
 1° mar. 2002 (RU 2002 1763).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
 1° lug. 2003 (RU 2003 3233).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
+1° mar. 2002 (RU 2002 1763).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 5 lug. 2010, in vigore dal
+1° ott. 2010 (RU 2010 4013).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 5 lug. 2010, in vigore dal
+1° ott. 2010 (RU 2010 4013).
 
-Ammissione al PFL
+Ammissione al Politecnico federale di Losanna. O
+
+Art. 2656
 
 414.110.422.3
-
-zione del numero di posti disponibili, in base ai certificati presentati o alle prove
-precedenti l’entrata al CMS.55
-2 I candidati che hanno superato l’esame annuale del CMS sono dispensati dal-
-
-l’esame di ammissione nelle materie matematiche e di scienze naturali.56
-3 Un
-
-abbandono o un tentativo non riuscito al CMS equivale a un insuccesso
-all’esame di ammissione.57
-Art. 2658
 
 Commissione d’ammissione
 
@@ -713,7 +714,7 @@ Tasse d’esame
 1 Coloro
 
 che si iscrivono a un esame di ammissione devono pagare una tassa
-d’esame menzionata nell’ordinanza del 31 maggio 199559 sulle tasse riscosse nel
+d’esame menzionata nell’ordinanza del 31 maggio 199557 sulle tasse riscosse nel
 settore dei PF.
 2 Le tasse per gli esami di ammissione a un semestre superiore sono fissate in appli-
 
@@ -721,46 +722,19 @@ cazione del capoverso 1 lettere b e c di detta ordinanza.
 3 Il candidato che si ripresenta a un esame paga di nuovo la tassa corrispondente.
 4 Il delegato alla formazione può, dietro domanda motivata, esentare dal pagamento
 
-di tale tassa i candidati bisognosi e quelli che studiano grazie a una borsa di studio.60
+di tale tassa i candidati bisognosi e quelli che studiano grazie a una borsa di studio.58
 Art. 28
 
 Emolumento d’ammissione
 
 1 Coloro che sono ammessi come studenti al PFL sono tenuti a pagare un emolu-
 
-mento d’ammissione conformemente all’ordinanza del 31 maggio 199561 sulle tasse
+mento d’ammissione conformemente all’ordinanza del 31 maggio 199559 sulle tasse
 riscosse nel settore dei PF. L’emolumento non è versato in caso di passaggio da un
 PF all’altro.
-55
-56
-57
-58
-59
-60
-61
-
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 5 lug. 2010, in vigore dal
-1° ott. 2010 (RU 2010 4013).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 5 lug. 2010, in vigore dal
-1° ott. 2010 (RU 2010 4013).
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
-1° lug. 2003 (RU 2003 3233).
-RS 414.131.7
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
-1° mar. 2002 (RU 2002 1763).
-RS 414.131.7
-
-11
-
-414.110.422.3
-
-Scuola universitaria
-
 2 Non si accordano esenzioni dal pagamento dell’emolumento.
 
-Art. 28a62
+Art. 28a60
 
 Disposizioni transitorie
 
@@ -771,6 +745,27 @@ dell’art. 9 cpv. 4.
 2 Le disposizioni della sezione 4 si applicano per analogia all’ammissione ad un
 
 semestre superiore degli studi che si concludono con un diploma del PFL.
+56
+57
+58
+59
+60
+
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
+1° lug. 2003 (RU 2003 3233).
+RS 414.131.7
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002, in vigore dal
+1° mar. 2002 (RU 2002 1763).
+RS 414.131.7
+Introdotto dal n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
+1° lug. 2003 (RU 2003 3233).
+
+11
+
+414.110.422.3
+
+Scuola universitaria
+
 3 Per gli studenti di un PF, l’acquisizione di 60 crediti del 2° ciclo durante il terzo
 
 anno di studio è equiparata all’ottenimento di un diploma di bachelor.
@@ -780,14 +775,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-Disposizione transitoria della modifica del 22 maggio 200663
+Disposizione transitoria della modifica del 22 maggio 200661
 Nell’inverno 2007 non si tengono esami d’ammissione.
 
-62
-63
+61
 
 12
 
-Introdotto dal n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
-1° lug. 2003 (RU 2003 3233).
 RU 2006 5335
