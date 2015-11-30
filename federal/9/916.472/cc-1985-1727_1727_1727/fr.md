@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2014-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20141229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20141229-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et des affaires vétérinaires
 916.472
 
 (Ordonnance sur les émoluments de l’OSAV, OEmol-OSAV)1
-du 30 octobre 1985 (Etat le 29 décembre 2014)
+du 30 octobre 1985 (Etat le 1er décembre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 7, al. 2, de la loi du 16 décembre 2005 sur la protection des animaux2,
@@ -393,31 +393,31 @@ Fr.
 
 a.
 
-un émolument de base pour des autorisations qui
-peuvent être délivrées sans examens particuliers
-
-20.–– à 50.––
+un émolument de base pour des autorisations qui peuvent
+être délivrées sans examens particuliers
 
 b.
 
 un émolument pour des examens supplémentaires ne
 dépassant pas un demi-jour, sans visite d’exploitation
 
-100.—
+100.–
 
 c.
 
 un émolument pour des examens supplémentaires ne
 dépassant pas un demi-jour, avec visite d’exploitation
 
-150.—
+150.–
 
 d.
 
 un émolument pour des examens supplémentaires, par jour,
 avec ou sans visite d’exploitation
 
-350.—
+350.–
+
+20.– à 50.–
 
 2 Les débours ci-après sont facturés en plus des émoluments:
 
@@ -433,29 +433,13 @@ les débours pour matériel;
 c. 40 les débours pour l’examen pratique s’il y a lieu (art. 28, al. 2, de l’O du 23
 avril 2008 sur la protection des animaux41).
 
-Section 3a42 Approbation des plans d’abattoirs
-Art. 20a
-1 L’OSAV perçoit pour l’approbation des plans d’abattoirs les émoluments et dé-
-
-bours suivants:
-a.
-
 39
 
 40
 
 41
-42
 
 6
-
-pour l’examen des documents accompagnant les
-demandes de constructions nouvelles, un émolument
-de base de
-
-Fr.
-
-200.–– à 1000.––
 
 [RO 1959 1141, 1962 285 1271, 1964 592, 1968 111 1700, 1971 74, 1973 133 320,
 1974 1, 1976 2699, 1977 1413 ch. I et II 2155, 1979 1287, 1982 938, 1984 394 1285,
@@ -467,27 +451,39 @@ Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 1er sept. 2010 sur le
 informatique de gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2011
 (RO 2010 3953).
 RS 455.1
-Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes, en
-vigueur depuis le 1er juil. 1995 (RO 1995 1666).
 
 916.472
 
 O sur les émoluments de l’OSAV
 
+Section 3a42 Approbation des plans d’abattoirs
+Art. 20a
+1 L’OSAV perçoit pour l’approbation des plans d’abattoirs les émoluments et dé-
+
+bours suivants:
+
 Fr.
+
+a.
+
+pour l’examen des documents accompagnant les
+demandes de constructions nouvelles, un émolument de
+base de
+
+200.– à 1000.–
 
 b.
 
 pour l’examen des documents accompagnant les
 demandes de transformation, un émolument de base de
 
-100.–– à 1000.––
+100.– à 1000.–
 
 c.
 
 pour l’approbation des plans
 
-100.–– à 500.––
+100.– à 500.–
 
 2 Un émolument selon le temps consacré et les débours sont perçus pour des conseils
 
@@ -502,20 +498,25 @@ Prestations de l’OSAV
 
 Pour ses prestations de service, l’OSAV perçoit les émoluments ci-après:
 
+42
+43
+44
+45
+
 Fr.
 
 a.
 
-Vérification de conditions d’exportation et de textes
-de certificats
+Vérification de conditions d’exportation et de textes de
+certificats
 
-20.— à 100.—
+20.– à 100.–
 
 b.
 
 Légalisation de certificats
 
-10.— à 20.—
+10.– à 20.–
 
 c.
 
@@ -523,7 +524,22 @@ Emoluments en fonction du temps consacré pour:
 1. l’examen des plans de construction,
 2. les examens d’ensemble.
 
+Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes, en
+vigueur depuis le 1er juil. 1995 (RO 1995 1666).
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Abrogé par le ch. I de l’O du 18 avr. 2007, avec effet au 1er juil. 2007 (RO 2007 2785).
+Introduit par l’art. 89 ch. 6 de l’O du 20 avr. 1988 concernant l’importation, le transit et
+l’exportation d’animaux et de produits animaux (RO 1988 800). Nouvelle teneur selon le
+ch. I de l’O du 18 avr. 2007, en vigueur depuis 1er juil. 2007 (RO 2007 2785).
+
+7
+
+916.472
+
 Section 546
+
+Production agricole
 
 Contrôle des produits immunologiques
 
@@ -537,59 +553,36 @@ Fr.
 
 a.
 
-43
-44
-45
-
-46
-
-dans le cas d’une demande
+dans le cas d’une demande de nouvelle
 autorisation d’un produit
-
-de
-
-nouvelle
-entre 1500.– et 10 000.–
-
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1422).
-Abrogé par le ch. I de l’O du 18 avr. 2007, avec effet au 1er juil. 2007 (RO 2007 2785).
-Introduit par l’art. 89 ch. 6 de l’O du 20 avr. 1988 concernant l’importation, le transit et
-l’exportation d’animaux et de produits animaux (RO 1988 800). Nouvelle teneur selon le
-ch. I de l’O du 18 avr. 2007, en vigueur depuis 1er juil. 2007 (RO 2007 2785).
-Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1422).
-
-7
-
-916.472
-
-Production agricole
-
-Fr.
 
 b.
 
 dans le cas d’une demande de renouvellement
 périodique de l’autorisation ou d’une demande de
 modification d’une autorisation existante
-entre 200.– et 3000.–
 
-c.
+entre 200.– et 3000.–
 
 dans le cas du contrôle d’un lot de production
 
 entre 400.– et 3000.–
 
+c.
+
+entre 1500.– et 10 000.–
+
 2 Les débours pour l’acquisition et la détention d’animaux d’expérience sont facturés
 
 à part.
 
-Section 6
+Section 647
 
-…
+Laboratoires de diagnostic
 
-Art. 2347
+Art. 23
+Pour l’agrément d’un laboratoire de diagnostic, de même que pour la révocation de
+cet agrément, l’OSAV prélève un émolument de 200 à 500 francs.
 
 Section 7
 
@@ -597,25 +590,31 @@ Section 7
 
 Art. 2448
 
+46
+47
+48
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 8 mars 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1422).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 28 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4255).
+Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1422).
+
+O sur les émoluments de l’OSAV
+
+916.472
+
 Section 849
-Formation qualifiante et examens des organes chargés d’exercer
-des fonctions dans le secteur vétérinaire public50
+Formation qualifiante et examens des organes chargés d’exercer des
+fonctions dans le secteur vétérinaire public50
 Art. 24a
 1 Pour la formation qualifiante des organes chargés d’assumer des fonctions dans le
 
 secteur vétérinaire public, l’OSAV perçoit les montants maximaux suivants à titre
 d’émoluments:51
 Fr.
-
-47
-48
-49
-
-50
-
-51
-
-8
 
 a.
 
@@ -635,34 +634,32 @@ formation d’expert officiel
 
 2500.–
 
-Abrogé par le ch. I de l’O du 27 août 2008, avec effet au 1er oct. 2008 (RO 2008 4193).
-Abrogé par le ch. I de l’O du 8 mars 2002, avec effet au 1er juin 2002 (RO 2002 1422).
-Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
-(RO 1995 1666). Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 24 janv. 2007
-(Formation des personnes travaillant dans le Service vétérinaire public), en vigueur
-depuis le 1er avr. 2007 (RO 2007 561).
-Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
-personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
-1er janv. 2012 (RO 2011 5803).
-Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
-personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
-1er janv. 2012 (RO 2011 5803).
-
-O sur les émoluments de l’OSAV
-
-916.472
-Fr.
-
 d.52 formation d’assistant officiel affecté au contrôle des animaux
 avant l’abattage et au contrôle des viandes
 
 1000.–
 
-e.53 formation d’assistant officiel affecté à d’autres tâches
+e.53
 
 1000.–
 
+formation d’assistant officiel affecté à d’autres tâches
+
 2 Pour l’examen, il perçoit les émoluments suivants:54
+
+49
+
+50
+
+51
+
+52
+
+53
+
+54
+
+55
 
 Fr.
 
@@ -689,24 +686,22 @@ avant l’abattage et au contrôle des viandes
 
 400.–
 
-e.56 examen d’assistant officiel affecté à d’autres tâches
+e.56
 
 400.–
 
-3 Pour la délivrance du certificat de capacité aux candidats qui ont réussi l’examen,
+examen d’assistant officiel affecté à d’autres tâches
 
-il prélève un émolument de 50 francs.
-
-52
-
-53
-
-54
-
-55
-
-56
-
+Introduite par le ch. 5 de l’annexe 3 à l’O du 1er mars 1995 sur l’hygiène des viandes,
+(RO 1995 1666). Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 24 janv. 2007
+(Formation des personnes travaillant dans le Service vétérinaire public), en vigueur
+depuis le 1er avr. 2007 (RO 2007 561).
+Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
+Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
 Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
 1er janv. 2012 (RO 2011 5803).
@@ -719,15 +714,16 @@ personnes travaillant dans le Service vétérinaire public), en vigueur depuis l
 Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
 personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
 1er janv. 2012 (RO 2011 5803).
-Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
-personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
-1er janv. 2012 (RO 2011 5803).
 
 9
 
 916.472
 
 Production agricole
+
+3 Pour la délivrance du certificat de capacité aux candidats qui ont réussi l’examen,
+
+il prélève un émolument de 50 francs.
 
 Section 957
 Utilisation du système informatique de gestion des expériences
@@ -742,37 +738,58 @@ Fr.
 a.
 
 établissement de l’autorisation d’exécuter une expérience sur
-animaux ou d’exploiter une animalerie (y c. les rapports)
 200.– à 300.–
+animaux ou d’exploiter une animalerie (y c. les rapports)
 
 b.
 
 établissement de l’autorisation de compléter une expérience
 sur animaux ou une animalerie
+
 60.– à 80.–
 
 c.
 
 établissement de la décision concernant des lignées et des
-souches présentant un phénotype invalidant (art. 127, OPAn) 200.– à 300.–
+souches présentant un phénotype invalidant (art. 127, OPAn)
+
+200.– à 300.–
 
 d.
 
 établissement d’un complément à une décision concernant des
 lignées et des souches présentant un phénotype invalidant
 (art. 127, OPAn)
+
+60.– à 80.–
+
+tous les ans, pour l’accréditation d’une personne, y compris
+la tenue à jour des attestations de formation de base, de
+formation qualifiante et de formation continue
+
 60.– à 80.–
 
 e.
-
-tous les ans, pour l’accréditation d’une personne, y compris la
-tenue à jour des attestations de formation de base, de formation qualifiante et de formation continue
-60.– à 80.–
 
 2 Si l’OSAV assume des tâches d’un canton qui ne travaille pas avec le système
 
 informatique e-expérimentation animale, l’émolument est deux fois supérieur au
 montant fixé à l’al. 1.
+
+56
+
+57
+
+10
+
+Nouvelle teneur selon le ch. II 8 de l’annexe 2 à l’O du 16 nov. 2011 (Formation des
+personnes travaillant dans le Service vétérinaire public), en vigueur depuis le
+1er janv. 2012 (RO 2011 5803).
+Introduite par le ch. 2 de l’annexe 2 à l’O du 1er sept. 2010 sur le système informatique de
+gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2012
+(RO 2010 3953).
+
+O sur les émoluments de l’OSAV
 
 Chapitre 3
 
@@ -782,15 +799,9 @@ Art. 25
 
 Abrogation du droit en vigueur
 
+916.472
+
 Sont abrogés:
-
-57
-
-58
-59
-
-10
-
 1.
 
 l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral58;
@@ -801,17 +812,7 @@ le tarif des taxes du 1er avril 1972 pour les visites vétérinaires à la front
 concernant le bétail d’estivage et d’hivernage exporté temporairement en
 République fédérale d’Allemagne ou en Autriche59.
 
-Introduite par le ch. 2 de l’annexe 2 à l’O du 1er sept. 2010 sur le système informatique de
-gestion des expériences sur animaux, en vigueur depuis le 1er janv. 2012
-(RO 2010 3953).
-[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
-[RO 1972 791]
-
-O sur les émoluments de l’OSAV
-
 Art. 26
-
-916.472
 
 Disposition transitoire
 
@@ -822,8 +823,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1986.
 
+58
+59
 60
 
+[RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
+[RO 1972 791]
 [RO 1977 1230, 1979 2634 art. 2 ch. 7, 1981 1248 art. 24 ch. 2, 1986 1408 art. 72 ch. 5]
 
 11
