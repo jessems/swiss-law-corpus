@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.41.2"
 title: "RÈGLEMENT d'organisation des Retraites Populaires"
 lang: "fr"
-version: "2010-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f38bcb70-72b0-4ce5-89ef-d88c1872fd4b/html"
+version: "2015-12-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/831.41.2?id=dc3cfe1a-2f75-41a7-9c5e-c353b5968d11"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18366"
 format: "portal-html"
 ---
@@ -21,7 +21,7 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 26 septembre 1989 sur les Retraites Populaires[^1]
 
-vu le préavis du Département de la prévoyance sociale et des assurances
+vu le préavis du Département de la prévoyance sociale et des assurances[^2]
 
 arrête
 
@@ -57,7 +57,7 @@ arrête
 
 <sup>1</sup> La direction, outre le directeur général, comprend des postes de directeur général adjoint, directeur, directeur adjoint et de sous-directeur.
 
-###### Art. 6 Compétences[^2]
+###### Art. 6 Compétences[^3]
 
 <sup>1</sup> Le conseil d'administration édicte un règlement qui fixe les compétences du directeur général et des membres de la direction.
 
@@ -67,15 +67,17 @@ arrête
 
 ###### Art. 8 Institution de prévoyance
 
-<sup>1</sup> La prévoyance professionnelle du personnel est assurée par une institution de prévoyance reconnue au sens de la LPP[^3] .
+<sup>1</sup> La prévoyance professionnelle du personnel est assurée par une institution de prévoyance reconnue au sens de la LPP[^4] .
 
 # Chapitre III Contrôle
 
-###### Art. 9 Principes[^4]
+###### Art. 9 Principes[^5]
 
 <sup>1</sup> Le contrôle des Retraites Populaires est exercé par le Conseil d'Etat, sur la base des rapports d'une société fiduciaire, d'un expert technique et du rapport annuel de l'institution.
 
-<sup>2</sup> En ce qui concerne l'activité régie par les dispositions de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP), le règlement du Conseil d'Etat du 28 décembre 1943 sur la surveillance des fondations est applicable.
+<sup>2</sup> …
+
+<sup>3</sup> Le département chargé par le Conseil d'Etat des relations avec Retraites Populaires édicte des directives sur les principes applicables à l'établissement et à la publication des comptes annuels et du rapport annuel de gestion.
 
 ###### Art. 10 Comptabilité
 
@@ -83,9 +85,9 @@ arrête
 
 <sup>2</sup> Le Conseil d'Etat et le conseil d'administration peuvent en tout temps faire vérifier la comptabilité.
 
-###### Art. 11 …[^5]
+###### Art. 11 …[^6]
 
-###### Art. 12 Actuaire-conseil[^6]
+###### Art. 12 Actuaire-conseil[^7]
 
 <sup>1</sup> Le conseil d'administration désigne un actuaire-conseil choisi en dehors des Retraites Populaires; il fixe ses tâches dans un cahier des charges.
 
@@ -110,9 +112,9 @@ arrête
 <sup>1</sup> Le Département de la prévoyance sociale et des assurances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 1990.
 
 [^1]: Loi du 26.09.1989 sur les Retraites Populaires (BLV 831.41)
-[^2]: Historique: Modif. 1 du 06.10.2010 (Modification Art. 6; entrée en vigueur au 01.10.2010)
-[^3]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^4]: Historique: Modif. 2 du 25.11.2015 (Abrogation Al. 2; entrée en vigueur au 01.12.2015; Introduction Al. 3; entrée en vigueur au 01.12.2015)
-[^5]: Historique: Modif. 1 du 06.10.2010 (Abrogation Art. 11; entrée en vigueur au 01.10.2010)
-[^6]: Historique: Modif. 1 du 06.10.2010 (Modification Al. 2; entrée en vigueur au 01.10.2010)
-[^7]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 06.10.2010 (Modification Art. 6; entrée en vigueur au 01.10.2010)
+[^4]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^5]: Historique: Modif. 2 du 25.11.2015 (Abrogation Al. 2; entrée en vigueur au 01.12.2015; Introduction Al. 3; entrée en vigueur au 01.12.2015)
+[^6]: Historique: Modif. 1 du 06.10.2010 (Abrogation Art. 11; entrée en vigueur au 01.10.2010)
+[^7]: Historique: Modif. 1 du 06.10.2010 (Modification Al. 2; entrée en vigueur au 01.10.2010)
