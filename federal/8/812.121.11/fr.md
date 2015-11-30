@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20141201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20141201-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-363-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur les tableaux des stupéfiants, des substances
 psychotropes, des précurseurs et des adjuvants chimiques
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
-du 30 mai 2011 (Etat le 1er décembre 2014)
+du 30 mai 2011 (Etat le 1er décembre 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 3, al. 1, de l’ordonnance du 25 mai 2011 sur le contrôle des stupéfiants
@@ -5939,12 +5939,13 @@ d’autorisation d’importer ou d’exporter.
 
 11
 
-12
-
 Nouvelle teneur selon le ch. I de l’O du DFI du 21 nov. 2011 (RO 2011 5649). Mise à
 jour selon le ch. I des O du DFI du 20 nov. 2012 (RO 2012 6803), du 8 nov. 2013
-(RO 2013 4515) et du 3 nov. 2014, en vigueur depuis le 1er déc. 2014 (RO 2014 4381).
+(RO 2013 4515), du 3 nov. 2014 (RO 2014 4381) et du 2 nov. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 5093).
 RS 812.121.1
+
+12
 
 41
 
@@ -7072,7 +7073,151 @@ Alpha-méthyltryptamine
 AMT
 1-(Indol-3-yl)propane-2-amine
 
+161
+
+alpha-PPT
+alpha-pyrrolidinopropiothiophénone
+2-(pyrrolidine-1-yl)-1-(thiophène-2-yl)-propane-1-one
+
+162
+
+alpha-PBT
+alpha-pyrrolidinobutiothiophénone
+2-(pyrrolidine-1-yl)-1-(thiophène-2-yl)-butane-1-one
+
+163
+
+alpha-PVT
+alpha-pyrrolidinopentiothiophénone
+2-( pyrrolidine-1-yl)-1-(thiophène-2-yl)-pentane-1-one
+
+164
+
+1P-LSD
+diéthylamide de l’acide 1-propionyl-lysergique
+Didéhydro-9,10 N,N-diméthyl méthyl-6 propionyl-1 ergoline carboxamide-8
+
+165
+
+ETH-LAD
+N-éthyl-nor-diméthylamide de l’acide lysergique
+Didéhydro-9,10 N,N,6-triéthyl ergoline carboxamide-8
+
+166
+
+PRO-LAD
+N-propyl-nor-diméthylamide de l’acide lysergique
+Didéhydro-9,10 N,N-diéthyl-6-propyl ergoline carboxamide-8
+
+167
+
+AL-LAD
+N-allyl-nor-diméthylamide de l’acide lysergique
+Didéhydro-9,10 N,N-diéthyl-6-(2-propényl) ergoline carboxamide-8
+
 56
+
+O sur les tableaux des stupéfiants
+
+812.121.11
+
+Numéro
+
+Désignation
+
+168
+
+LSZ
+acide 2,4-diméthylazétidide lysergique
+1[(didéhydro-9,10 -6-méthylergoline-8-yl)-carbonyl]-2,4-diméthylazétidine
+
+169
+
+2-MAPB
+2-(N-méthyl-2-aminopropyl)benzofurane
+N,a-diméthyl-2-benzofurane éthanamine
+
+170
+
+AB-CHMINACA
+N-[1-(aminocarbonyl)-2-méthylpropyl]-1-(cyclohexylméthyl)-1H-indazole3-carboxamide
+
+171
+
+ADB-CHMINACA
+N-[1-(aminocarbonyl)-2,2-diméthylpropyl]-1-(cyclohexylméthyl)-1Hindazole-3-carboxamide
+
+172
+
+MDMB-CHMINACA
+Méthyl-2-(1-(cyclohexylméthyl)-1H-indazole-3-carboxamido)-3,3-diméthyl
+butanoate
+
+173
+
+MDMB-CHMICA
+Methyl-2-(1-(cyclohexylméthyl)-1H-indol-3-carboxamido)-3,3-diméthyl
+butanoate
+
+174
+
+EG-018
+3-(1-naphthoyl)-1-pentylcarbazole
+
+175
+
+Deschlorétizolam
+2-éthyl-9-méthyl-4-phényl-6H-thiéno[3,2-f][1,2,4]triazolo[4,3a][1,4]diazépine
+L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au
+contrôle.
+
+176
+
+Flubromazolam
+8-bromo-6-(2-fluorophényl)-1-méthyl-4H-[1,2,4]triazolo[4,3a][1,4]benzodiazépine
+L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au
+contrôle.
+
+177
+
+Fladrafinil
+2-{[bis(4-fluorphényl)méthyl]sulfinyl}-N-hydroxyacétamide
+L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au
+contrôle.
+
+57
+
+812.121.11
+
+Substances thérapeutiques
+
+Numéro
+
+Désignation
+
+178
+
+HDMP-28
+Méthylnaphthidate
+Méthyl-naphtalen-2-yl(pipéridine-2-yl)acétate
+
+179
+
+Acétyl-Fentanyl
+N-phényl-N-[1-(2-phényléthyl)pipéridine-4-yl]acétamide
+
+180
+
+Butanoyl-Fentanyl
+N-phényl-N-[1-(2-phényléthyl)pipéridine-4-yl]butanamide
+
+181
+
+3-Fluorophenmétrazine
+3-FPM
+2-(3-fluorophényl)-3-méthylmorpholine
+
+58
 
 O sur les tableaux des stupéfiants
 
@@ -7105,7 +7250,7 @@ sassafras, sous forme d’huile
 Mise à jour selon le ch. I al. 1 de l’O du DFI du 5 sept. 2014, en vigueur depuis le
 1er oct. 2014 (RO 2014 3011).
 
-57
+59
 
 812.121.11
 
@@ -7156,7 +7301,7 @@ Ethiopie
 
 14
 
-58
+60
 
 Guatemala
 Haïti
