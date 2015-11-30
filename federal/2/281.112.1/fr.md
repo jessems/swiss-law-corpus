@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordonnance du DFJP du 9 février 2011 concernant la communication électronique dans le domaine des poursuites"
 lang: "fr"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20140501-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFJP
 concernant la communication électronique
 dans le domaine des poursuites pour dettes et des faillites
-du 9 février 2011 (Etat le 1er mai 2014)
+du 9 février 2011 (Etat le 1er décembre 2015)
 
 Le Département fédéral de justice et police (DFJP),
 vu l’art. 14, al. 1 et 2, de l’ordonnance du 18 juin 2010 sur la communication
@@ -36,9 +36,9 @@ Art. 2
 
 Participants au réseau et répertoire des participants
 
-1 Le terme «participants au réseau» désigne les créanciers et les offices des poursui-
+1 Le terme «participants au réseau» désigne les créanciers et les offices des pour-
 
-tes et des faillites inscrits dans le répertoire des participants figurant sur la plateforme d’échange des données et dans les tableaux des participants au réseau e-LP.
+suites et des faillites inscrits dans le répertoire des participants figurant sur la plateforme d’échange des données et dans les tableaux des participants au réseau e-LP.
 2 Le service chargé de la haute surveillance en matière de LP au sens de l’art. 1 de
 
 l’ordonnance du 22 novembre 2006 relative à la haute surveillance en matière de
@@ -67,7 +67,7 @@ RS 281.11
 
 281.112.1
 
-Poursuite pour dettes et faillite
+Procédure ordinaire en matière de poursuite pour dettes et faillite
 
 2 Le Service Haute surveillance LP propose sur le site www.e-lp.ch un adaptateur
 
@@ -118,46 +118,45 @@ réseau e-LP.
 
 2 La norme de communication e-LP comprend:
 
-3
-4
-5
-
-2
-
 a.
 
-le modèle de données (schéma XML) e-LP, version 2.0.014 de mars 20143;
-
-b.
-
-le Blue Book (schéma version 2.0.014) de mars 2014, y compris:
-1. l’appendice 1 (schéma version 2.0.014 de mars 2014),
-2. l’appendice 2 (schéma version 2.0.014 de mars 2014)4.5
-
-Le modèle de données est publié sur Internet à l’adresse www.e-lp.ch
-Le Blue Book et ses appendices sont publiés sur Internet à l’adresse www.e-lp.ch
-Nouvelle teneur selon le ch. I de l’O du DFJP du 14 avril 2014, en vigueur depuis le
-1er mai 2014 (RO 2014 897).
-
-Communication électronique dans le domaine des poursuites pour dettes
-et des faillites. O du DFJP
-
-281.112.1
+le modèle de données (schéma XML) e-LP, version 2.1.01 d’août 20153;
+b. le Blue Book (schéma version 2.1.01) d’août 2015, y compris son annexe (schéma XML Reference version 2.1.01 d’août 2015)4.5
 
 3 Les explications et recommandations relatives à la norme e-LP figurent dans les
 
 manuels d’utilisation suivants6:
 a.
+3
+4
+5
+6
 
-le White Book de mars 2014;
+2
+
+le White Book d’août 2015;
+Le modèle de données est publié sur Internet à l’adresse www.e-lp.ch
+Le Blue Book est publié sur Internet à l’adresse www.e-lp.ch
+Nouvelle teneur selon le ch. I de l’O du DFJP du 6 nov. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4489).
+Les manuels d’utilisation sont publiés sur Internet à l’adresse www.e-lp.ch
+
+Communication électronique dans le domaine des poursuites pour dettes
+et des faillites. O du DFJP
 
 b.
 
-le Orange Book de mars 2014;
+le Orange Book d’août 2015;
 
 c.
 
-le Red Book de mars 2014.7
+le Green Book d’août 2015;
+
+d.
+
+le Red Book d’août 2015.7
+
+281.112.1
 
 Section 38
 Communication du nombre de réquisitions transmises
@@ -199,15 +198,13 @@ Exclusion
 L’Office fédéral de la justice peut exclure du réseau e-LP les créanciers qui enfreignent les obligations définies dans la présente ordonnance ou qui n’acquittent pas
 dans les délais les émoluments dus pour l’utilisation du réseau.
 
-6
 7
 
 8
 
-Les manuels d’utilisation sont publiés sur Internet à l’adresse www.e-lp.ch
 Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Nouvelle teneur
-selon le ch. I de l’O du DFJP du 14 avril 2014, en vigueur depuis le 1er mai 2014
-(RO 2014 897).
+selon le ch. I de l’O du DFJP du 6 nov. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4489).
 Nouvelle teneur selon le ch. I de l’O du DFJP du 2 juil. 2013, en vigueur depuis le
 1er août 2013 (RO 2013 2391).
 
@@ -215,7 +212,7 @@ Nouvelle teneur selon le ch. I de l’O du DFJP du 2 juil. 2013, en vigueur depu
 
 281.112.1
 
-Poursuite pour dettes et faillite
+Procédure ordinaire en matière de poursuite pour dettes et faillite
 
 Section 5
 
@@ -251,23 +248,19 @@ formulaire publié sur www.e-lp.ch.
 5 Les offices des poursuites restent tenus de traiter les actes et les demandes reçus
 
 par e-LP selon la norme e-LP 1.1a. Celle-ci comprend:
-a.
-
-le modèle de données e-LP, version 1.1.a de juin 201114;
-
+a.14 le schéma XML e-LP, version 1.1a de juin 201115;
 b.
 
-le Blue Book, version 1.1a de juin 2011, y compris les appendices 1 (version 1.1a de juin 2011) et 2 (version 1.1a de juin 2011)15;
+le Blue Book, version 1.1a de juin 2011, y compris les appendices 1 (version 1.1a de juin 2011) et 2 (version 1.1a de juin 2011)16;
 
 c.
 
 le document «Einschränkungen bei der Entwicklung von Gläubigersoftware
-für eSchKG» du 12 juin 201216.
+für eSchKG» du 12 juin 201217.
 
 6 Seuls les créanciers qui participaient au réseau e-LP avant le 30 juin 2013 peuvent
 
 utiliser la norme e-LP 1.1a.
-
 9
 10
 11
@@ -276,6 +269,7 @@ utiliser la norme e-LP 1.1a.
 14
 15
 16
+17
 
 4
 
@@ -283,26 +277,56 @@ Nouvelle teneur selon le ch. I de l’O du DFJP du 2 juil. 2013, en vigueur depu
 1er août 2013 (RO 2013 2391).
 Introduit par le ch. I de l’O du DFJP du 2 juil. 2013, en vigueur depuis le
 1er août 2013 (RO 2013 2391).
-Nouvelle teneur selon le ch. I de l’O du DFJP du 14 avril 2014, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFJP du 14 avr. 2014, en vigueur depuis le
 1er mai 2014 (RO 2014 897).
-Nouvelle teneur selon le ch. I de l’O du DFJP du 14 avril 2014, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFJP du 14 avr. 2014, en vigueur depuis le
 1er mai 2014 (RO 2014 897).
-Nouvelle teneur selon le ch. I de l’O du DFJP du 14 avril 2014, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFJP du 14 avr. 2014, en vigueur depuis le
 1er mai 2014 (RO 2014 897).
-Le modèle de données est publié sur Internet à l’adresse www.e-lp.ch
+Nouvelle teneur selon le ch. I de l’O du DFJP du 6 nov. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4489).
+Le schéma XML est publié sur Internet à l’adresse www.e-lp.ch
 Les manuels d’utilisation sont publiés sur Internet à l’adresse www.e-lp.ch
 Le document est publié sur Internet à l’adresse www.e-lp.ch
 
 Communication électronique dans le domaine des poursuites pour dettes
 et des faillites. O du DFJP
 
-Art. 10
+Art. 9b18
 
 281.112.1
+
+Dispositions transitoires de la modification du 6 novembre 2015
+
+1 Les offices des poursuites ont jusqu’au 30 juin 2016 pour adapter leur logiciel à la
+
+norme e-LP visée à l’art. 5, al. 2.
+2 Ils restent tenus de traiter les actes et les demandes reçus par e-LP selon la norme
+
+e-LP 1.1a au sens de l’art. 9a, al. 5, et selon la norme e-LP 2.0.014 jusqu’au
+31 décembre 2016. La norme e-LP 2.0.014 comprend:
+a.
+
+le schéma XML e-LP, version 2.0.014 de mars 201419;
+
+b.
+
+le Blue Book, version 2.0.014 de mars 2014, y compris ses annexes 1 (version 2.0.014 de mars 2014) et 2 (version 2.0.014 de mars 2014)20.
+
+Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2011.
+
+18
+19
+20
+
+Introduit par le ch. I de l’O du DFJP du 6 nov. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4489).
+Le schéma XML est publié sur Internet à l’adresse www.e-lp.ch
+Les manuels d’utilisation sont publiés sur Internet à l’adresse www.e-lp.ch
 
 5
 
@@ -310,4 +334,4 @@ La présente ordonnance entre en vigueur le 1er mars 2011.
 
 6
 
-Poursuite pour dettes et faillite
+Procédure ordinaire en matière de poursuite pour dettes et faillite

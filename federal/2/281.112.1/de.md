@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Verordnung des EJPD vom 9. Februar 2011 über die elektronische Übermittlung im Betreibungswesen"
 lang: "de"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20140501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20140501-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ im Bereich Schuldbetreibung und Konkurs
 
 281.112.1
 
-vom 9. Februar 2011 (Stand am 1. Mai 2014)
+vom 9. Februar 2011 (Stand am 1. Dezember 2015)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf Artikel 14 Absätze 1 und 2 der Verordnung vom 18. Juni 20101
@@ -63,7 +63,7 @@ SR 281.11
 
 281.112.1
 
-Schuldbetreibung und Konkurs
+Ordentliches Verfahren bei Schuldbetreibung und Konkurs
 
 2 Für
 
@@ -119,46 +119,50 @@ eSchKG-Verbund.
 
 2 Der verbindliche eSchKG-Standard setzt sich zusammen aus:
 
-3
-4
-5
-
-2
-
 a.
 
-dem XML-Schema für eSchKG, Version 2.0.014 vom März 20143;
+dem XML-Schema für eSchKG, Version 2.1.01 vom August 20153;
 
 b.
 
-dem Blue Book (Schema Version 2.0.014) vom März 2014, inkl.:
-1. Appendix 1 (Schema Version 2.0.014 vom März 2014),
-2. Appendix 2 (Schema Version 2.0.014 vom März 2014)4.5
-
-Das XML-Schema wird auf www.eschkg.ch veröffentlicht.
-Das Blue Book (inkl. Appendices) wird auf www.eschkg.ch veröffentlicht.
-Fassung gemäss Ziff. I der V des EJPD vom 14. April 2014, in Kraft seit 1. Mai 2014
-(AS 2014 897).
-
-Elektronische Übermittlung im Bereich Schuldbetreibung und Konkurs.
-V des EJPD
-
-281.112.1
+dem Blue Book (Schema Version 2.1.01) vom August 2015, inkl. Appendix
+(XML Reference Schema Version 2.1.01 vom August 2015)4.5
 
 3 Erläuterungen
 
 und Empfehlungen zum Standard sind in den folgenden Handbüchern6 enthalten:
 a.
 
-White Book vom März 2014;
+3
+4
+5
+6
+
+2
+
+White Book vom August 2015;
+Das XML-Schema wird auf www.eschkg.ch veröffentlicht.
+Das Blue Book (inkl. Appendix) wird auf www.eschkg.ch veröffentlicht.
+Fassung gemäss Ziff. I der V des EJPD vom 6. Nov. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4489).
+Die Handbücher werden auf www.eschkg.ch veröffentlicht.
+
+Elektronische Übermittlung im Bereich Schuldbetreibung und Konkurs.
+V des EJPD
 
 b.
 
-Orange Book vom März 2014;
+Orange Book vom August 2015;
 
 c.
 
-Red Book vom März 2014.7
+Green Book vom August 2015;
+
+d.
+
+Red Book vom August 2015.7
+
+281.112.1
 
 3. Abschnitt:8 Meldung der Anzahl Begehren im eSchKG-Verbund
 Art. 6
@@ -196,15 +200,13 @@ Gläubigerinnen und Gläubiger, die gegen die in dieser Verordnung aufgestellten
 Pflichten verstossen oder bei der Bezahlung der mit der Nutzung des eSchKGVerbundes zusammenhängenden Gebühren in Verzug sind, können vom Bundesamt
 für Justiz aus dem eSchKG-Verbund ausgeschlossen werden.
 
-6
 7
 
 8
 
-Die Handbücher werden auf www.eschkg.ch veröffentlicht.
 Eingefügt durch Ziff. I der V des EJPD vom 2. Juli 2013 (AS 2013 2391). Fassung
-gemäss Ziff. I der V des EJPD vom 14. April 2014, in Kraft seit 1. Mai 2014
-(AS 2014 897).
+gemäss Ziff. I der V des EJPD vom 6. Nov. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4489).
 Fassung gemäss Ziff. I der V des EJPD vom 2. Juli 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2391).
 
@@ -212,7 +214,7 @@ Fassung gemäss Ziff. I der V des EJPD vom 2. Juli 2013, in Kraft seit 1. Aug. 2
 
 281.112.1
 
-Schuldbetreibung und Konkurs
+Ordentliches Verfahren bei Schuldbetreibung und Konkurs
 
 5. Abschnitt: Schlussbestimmungen
 Art. 9
@@ -237,31 +239,15 @@ für Justiz ein Gesuch um Fristverlängerung bis längstens 31. Dezember 2014 st
 3 Dem begründeten Gesuch ist eine von der kantonalen Aufsichtsbehörde geneh-
 
 migte verbindliche Einführungsplanung beizulegen.
-4 Bis
+4 Bis ein Betreibungsamt seine Software angepasst hat, meldet es die Zahl der Be-
 
-ein Betreibungsamt seine Software angepasst hat, meldet es die Zahl der
-Betreibungsbegehren gemäss Artikel 6 Absatz 1 Buchstabe a mittels des auf
+treibungsbegehren gemäss Artikel 6 Absatz 1 Buchstabe a mittels des auf
 www.eschkg.ch veröffentlichten Formulars.
-
 5 Die Betreibungsämter sind weiterhin verpflichtet, Eingaben gemäss eSchKG-Stan-
 
 dard 1.1a zu verarbeiten und zu beantworten. Dieser setzt sich zusammen aus:
-a.
+a.14 dem XML-Schema für eSchKG, Version 1.1a vom Juni 201115;
 
-dem Datenmodell eSchKG, Version 1.1a vom Juni 201114;
-
-b.
-
-dem Blue Book, Version 1.1a vom Juni 2011, inkl. Appendices 1 (Version
-1.1a vom Juni 2011) und 2 (Version 1.1a vom Juni 2011)15;
-
-c.
-
-dem Dokument Einschränkungen bei der Entwicklung von Gläubigersoftware für eSchKG vom 12. Juni 201216.
-
-6 Der eSchKG-Standard 1.1a darf nur von Gläubigern verwendet werden, die vor
-
-dem 30. Juni 2013 in den eSchKG-Verbund aufgenommen wurden.
 9
 10
 11
@@ -270,8 +256,18 @@ dem 30. Juni 2013 in den eSchKG-Verbund aufgenommen wurden.
 14
 15
 16
+17
 
 4
+
+b.
+
+dem Blue Book, Version 1.1a vom Juni 2011, inkl. Appendices 1 (Version
+1.1a vom Juni 2011) und 2 (Version 1.1a vom Juni 2011)16;
+
+c.
+
+dem Dokument Einschränkungen bei der Entwicklung von Gläubigersoftware für eSchKG vom 12. Juni 201217.
 
 Fassung gemäss Ziff. I der V des EJPD vom 2. Juli 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2391).
@@ -283,20 +279,55 @@ Fassung gemäss Ziff. I der V des EJPD vom 14. April 2014, in Kraft seit 1. Mai 
 (AS 2014 897).
 Fassung gemäss Ziff. I der V des EJPD vom 14. April 2014, in Kraft seit 1. Mai 2014
 (AS 2014 897).
-Das Datenmodell wird auf www.eschkg.ch veröffentlicht.
+Fassung gemäss Ziff. I der V des EJPD vom 6. Nov. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4489).
+Das XML-Schema wird auf www.eschkg.ch veröffentlicht.
 Die Handbücher werden auf www.eschkg.ch veröffentlicht.
 Das Dokument wird auf www.eschkg.ch veröffentlicht.
 
 Elektronische Übermittlung im Bereich Schuldbetreibung und Konkurs.
 V des EJPD
 
-Art. 10
-
 281.112.1
+
+6 Der eSchKG-Standard 1.1a darf nur von Gläubigern verwendet werden, die vor
+
+dem 30. Juni 2013 in den eSchKG-Verbund aufgenommen wurden.
+Art. 9b18
+
+Übergangsbestimmung zur Änderung vom 6. November 2015
+
+1 Die Betreibungsämter passen ihre Software bis zum 30. Juni 2016 an den verbind-
+
+lichen eSchKG-Standard gemäss Artikel 5 Absatz 2 an.
+2 Sie
+
+sind bis zum 31. Dezember 2016 weiterhin verpflichtet, Eingaben gemäss
+eSchKG-Standard 1.1a gemäss Artikel 9a Absatz 5 sowie gemäss eSchKG-Standard
+2.0.014 zu verarbeiten und zu beantworten. Der eSchKG-Standard 2.0.014 setzt sich
+zusammen aus:
+a.
+
+dem XML-Schema für eSchKG, Version 2.0.014 vom März 201419;
+
+b.
+
+dem Blue Book, Version 2.0.014 vom März 2014, inkl. Appendices 1 (Version 2.0.014 vom März 2014) und 2 (Version 2.0.014 vom März 2014)20.
+
+Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2011 in Kraft.
+
+18
+19
+20
+
+Eingefügt durch Ziff. I der V des EJPD vom 6. Nov. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4489).
+Das XML-Schema wird auf www.eschkg.ch veröffentlicht.
+Die Handbücher werden auf www.eschkg.ch veröffentlicht.
 
 5
 
@@ -304,4 +335,4 @@ Diese Verordnung tritt am 1. März 2011 in Kraft.
 
 6
 
-Schuldbetreibung und Konkurs
+Ordentliches Verfahren bei Schuldbetreibung und Konkurs
