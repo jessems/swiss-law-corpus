@@ -4,221 +4,147 @@ sr: "443.116"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/654"
 title: "Ordinanza del DFI del 30 settembre 2004 concernente il Premio del cinema svizzero"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-654-20141001-it-pdf-a.pdf"
-format: "pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20151201/it/xml/fedlex-data-admin-ch-eli-cc-2004-654-20151201-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza del DFI
-concernente il Premio del cinema svizzero
-
 443.116
 
-del 30 settembre 2004 (Stato 1° ottobre 2014)
+Ordinanza del DFI<br>concernente il Premio del cinema svizzero
+
+del 30 settembre 2004 (Stato 1° dicembre 2015)
 
 Il Dipartimento federale dell’interno (DFI),
-visti gli articoli 8 e 26 capoverso 2 della legge del 14 dicembre 20011 sul cinema
-(LCin),
+
+visti gli articoli 8 e 26 capoverso 2 della legge del 14 dicembre 2001[^1] sul cinema (LCin),
+
 ordina:
 
-Sezione 1: Oggetto
-Art. 1
-La presente ordinanza disciplina la messa a concorso annua del Premio del cinema
-svizzero, le condizioni di partecipazione, nonché la procedura di nomina dei candidati
-e di designazione dei vincitori.
+# Sezione 1: Oggetto
 
-Sezione 2: Scopo e bando di concorso
-Art. 22
+###### Art. 1
 
-Scopo
+La presente ordinanza disciplina la messa a concorso annua del Premio del cinema svizzero, le condizioni di partecipazione, nonché la procedura di nomina dei candidati e di designazione dei vincitori.
+
+# Sezione 2: Scopo e bando di concorso
+
+###### Art. 2[^2] Scopo
 
 Il Premio del cinema svizzero si prefigge di:
-a.
 
-premiare film svizzeri eccellenti suscitando l’interesse dei media e del pubblico nei loro confronti allo scopo di ottenere un effetto promozionale;
+- a. premiare film svizzeri eccellenti suscitando l’interesse dei media e del pubblico nei loro confronti allo scopo di ottenere un effetto promozionale;
+- b. premiare contributi artistici e tecnici eccellenti a un film;
+- b<sup>bis</sup>.[^3] premiare i migliori film di diploma realizzati nell’ambito della formazione cinematografica allo scopo di facilitare ai registi l’ingresso nella vita professionale;
+- c. premiare un’opera completa o un impegno d’importanza determinante per la produzione o la cultura cinematografica svizzera.
 
-b.
+###### Art. 3 Bando di concorso
 
-premiare contributi artistici e tecnici eccellenti a un film;
+<sup>1</sup> L’Ufficio federale della cultura (UFC) mette a concorso ogni anno un Premio del cinema svizzero.
 
-c.
+<sup>2</sup>
 
-premiare un’opera completa o un impegno d’importanza determinante per la
-produzione o la cultura cinematografica svizzera.
+Il bando di concorso indica segnatamente:
 
-Art. 3
+- a. le categorie di premio;
+- b. il numero di persone e di film da nominare;
+- c. l’ammontare dei premi attribuiti alle persone e ai film nominati;
+- d. l’ammontare dei premi destinati ai vincitori.
 
-Bando di concorso
+<sup>3</sup> Il bando di concorso è pubblicato sul sito Internet dell’UFC.[^4]
 
-1 L’Ufficio federale della cultura (UFC) mette a concorso ogni anno un Premio del
+# Sezione 3: Condizioni di partecipazione
 
-cinema svizzero.
-2 Il bando di concorso indica segnatamente:
+###### Art. 4 Film ammessi
 
-a.
+<sup>1</sup> Sono ammessi i film svizzeri di cui all’articolo 2 capoverso 2 LCin e le coproduzioni riconosciute realizzate da un regista svizzero o domiciliato in Svizzera.
 
-le categorie di premio;
+<sup>2</sup> I film televisivi di produzione indipendente sono ammessi soltanto se sono stati commercializzati in una sala cinematografica in Svizzera.
 
-b.
+<sup>2bis</sup> I film realizzati come lavori di diploma al termine di una formazione cinematografica in Svizzera o all’estero sono ammessi se sono di produzione o coproduzione indipendente e se è garantita una commercializzazione indipendente. I film di diploma di produzione o coproduzione non indipendente o per i quali non è garantita una commercializzazione indipendente sono ammessi soltanto in una categoria di premio separata.[^5]
 
-il numero di persone e di film da nominare;
+<sup>3</sup> I film devono, in linea di principio nel corso dell’anno civile precedente quello della premiazione, essere stati selezionati nel programma principale di un festival cinematografico svizzero o di un importante festival estero, oppure commercializzati in una sala cinematografica in Svizzera.
 
-c.
+<sup>4</sup> Un film può partecipare soltanto una volta al Premio del cinema svizzero.
 
-l’ammontare dei premi attribuiti alle persone e ai film nominati;
+###### Art. 5 Premio per prestazioni individuali
 
-RU 2004 4345
-1
-RS 443.1
-2
-Nuovo testo giusta il n. I dell’O del DFI dell’8 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2993).
+<sup>1</sup> Sono ammesse le persone di cittadinanza svizzera e le persone domiciliate in Svizzera.[^6]
 
-1
+<sup>2</sup> Il bando di concorso indica le esigenze relative ai film e ai contributi artistici e tecnici che possono essere premiati.[^7]
 
-443.116
-d.
+# Sezione 4:[^8] Commissione di nomina
 
-Cinematografia
+###### Art. 6 Composizione e nomina
 
-l’ammontare dei premi destinati ai vincitori.
+<sup>1</sup> La Commissione di nomina (Commissione) è composta di cinque periti che, per la loro funzione, hanno una visione d’insieme della produzione cinematografica svizzera.
 
-3 Il bando di concorso è pubblicato sul sito Internet dell’UFC.3
+<sup>2</sup> I membri della Commissione sono nominati dal Dipartimento federale dell’interno ogni volta che viene bandito il Premio del cinema svizzero. Il loro mandato è rinnovabile.
 
-Sezione 3: Condizioni di partecipazione
-Art. 4
+<sup>3</sup> Non possono essere nominate persone che partecipano a un film candidato al Premio del cinema svizzero o che potrebbero avere una prevenzione per altre ragioni.
 
-Film ammessi
+<sup>4</sup> Le istituzioni che partecipano all’organizzazione del Premio del cinema svizzero sono consultate per la scelta dei periti.
 
-1 Sono ammessi i film svizzeri di cui all’articolo 2 capoverso 2 LCin e le coproduzioni
+###### Art. 6a Modalità di lavoro e segreteria
 
-riconosciute realizzate da un regista svizzero o domiciliato in Svizzera.
-2 I film televisivi di produzione indipendente sono ammessi soltanto se sono stati
+<sup>1</sup> I membri della Commissione svolgono la loro attività a titolo onorifico.
 
-commercializzati in una sala cinematografica in Svizzera.
-3 I film devono, in linea di principio nel corso dell’anno civile precedente quello della
+<sup>2</sup> Un rappresentante dell’UFC partecipa alle sedute della Commissione e le dirige. In caso di parità di voti, il suo voto è decisivo.
 
-premiazione, essere stati selezionati nel programma principale di un festival cinematografico svizzero o di un importante festival estero, oppure commercializzati in
-una sala cinematografica in Svizzera.
-4 Un film può partecipare soltanto una volta al Premio del cinema svizzero.
+<sup>3</sup> La segreteria della Commissione è assunta dall’UFC.
 
-Art. 5
+###### Art. 7
 
-Premio per prestazioni individuali
-
-1 Sono ammesse le persone di cittadinanza svizzera e quelle al beneficio di un
-
-permesso di domicilio o di un permesso di soggiorno.
-2 Il bando di concorso indica le esigenze relative ai film e ai contributi artistici e
-
-tecnici che possono essere premiati.4
-
-Sezione 4:5 Commissione di nomina
-Art. 6
-
-Composizione e nomina
-
-1 La Commissione di nomina (Commissione) è composta di cinque periti che, per la
-
-loro funzione, hanno una visione d’insieme della produzione cinematografica svizzera.
-2 I membri della Commissione sono nominati dal Dipartimento federale dell’interno
-
-ogni volta che viene bandito il Premio del cinema svizzero. Il loro mandato è rinnovabile.
-3 Non possono essere nominate persone che partecipano a un film candidato al Premio
-
-del cinema svizzero o che potrebbero avere una prevenzione per altre ragioni.
-
-3
-4
-5
-
-2
-
-Nuovo testo giusta il n. I dell’O del DFI dell’8 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2993).
-Nuovo testo giusta il n. I dell’O del DFI dell’8 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2993).
-Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013
-(RU 2013 3545).
-
-Premio del cinema svizzero. O del DFI
-
-443.116
-
-4 Le istituzioni che partecipano all’organizzazione del Premio del cinema svizzero
-sono consultate per la scelta dei periti.
-
-Art. 6a
-
-Modalità di lavoro e segreteria
-
-1 I membri della Commissione svolgono la loro attività a titolo onorifico.
-2 Un rappresentante dell’UFC partecipa alle sedute della Commissione e le dirige. In
-
-caso di parità di voti, il suo voto è decisivo.
-3 La segreteria della Commissione è assunta dall’UFC.
-
-Art. 7
 Abrogato
 
-Sezione 5: Procedura
-Art. 8
+# Sezione 5: Procedura
 
-Selezione dei nominati
+###### Art. 8 Selezione dei nominati
 
-1 L’UFC allestisce l’elenco dei film e delle persone che adempiono le condizioni di
+<sup>1</sup> L’UFC allestisce l’elenco dei film e delle persone che adempiono le condizioni di partecipazione.
 
-partecipazione.
-2 L’elenco è sottoposto alla Commissione.
-3 La Commissione presenta per scritto all’UFC le sue proposte di nomina.
-4 La Commissione si riunisce per selezionare le persone e i film nominati nelle cate-
+<sup>2</sup> L’elenco è sottoposto alla Commissione.
 
-gorie di premio previste dal bando di concorso.
-5 La Commissione decide a maggioranza dei suoi membri.
-6 Le persone e i film nominati sono sottoposti all’UFC per la designazione dei vin-
+<sup>3</sup> La Commissione presenta per scritto all’UFC le sue proposte di nomina.
 
-citori.6
-Art. 97
+<sup>4</sup> La Commissione si riunisce per selezionare le persone e i film nominati nelle categorie di premio previste dal bando di concorso.
 
-Designazione dei vincitori
+<sup>5</sup> La Commissione decide a maggioranza dei suoi membri.
 
-1 L’UFC designa un vincitore per ogni categoria di premio prevista dal bando di
+<sup>6</sup> Le persone e i film nominati sono sottoposti all’UFC per la designazione dei vincitori.[^9]
 
-concorso.
-2 Può far capo alla consulenza di organizzazioni e persone idonee a tale scopo (art. 57
+###### Art. 9[^10] Designazione dei vincitori
 
-della L del 21 mar. 19978 sull’organizzazione del Governo e dell’Amministrazione).
+<sup>1</sup> L’UFC designa un vincitore per ogni categoria di premio prevista dal bando di concorso.
 
-6
-7
-8
+<sup>2</sup> Può far capo alla consulenza di organizzazioni e persone idonee a tale scopo (art. 57 della L del 21 mar. 1997[^11] sull’organizzazione del Governo e dell’Amministrazione).
 
-Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013
-(RU 2013 3545).
-Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013
-(RU 2013 3545).
-RS 172.010
+###### Art. 10[^12]
 
-3
+# Sezione 6: Premi attribuiti ai film
 
-443.116
+###### Art. 11[^13]
 
-Cinematografia
+<sup>1</sup> I premi attribuiti ai film vengono suddivisi in parti uguali tra il produttore e il regista, salvo accordo contrario.
 
-Art. 109
+<sup>2</sup> I premi per i film di diploma di cui all’articolo 4 capoverso 2<sup>bis</sup> secondo periodo sono versati al regista.
 
-Sezione 6: Premi attribuiti ai film
-Art. 11
-Salvo accordo contrario, i premi attribuiti ai film vengono suddivisi in parti uguali tra
-il produttore e il regista.
+# Sezione 7: Entrata in vigore
 
-Sezione 7: Entrata in vigore
-Art. 12
+###### Art. 12
+
 La presente ordinanza entra in vigore il 1° ottobre 2004.
 
-9
-
-4
-
-Abrogato dal n. I dell’O del DFI del 30 lug. 2013, con effetto dal 1° ago. 2013
-(RU 2013 3545).
+[^1]: RS 443.1
+[^2]: Nuovo testo giusta il n. I dell’O del DFI dell’8 set. 2014, in vigore dal 1° ott. 2014 (RU 2014 2993).
+[^3]: Introdotta dal n. I dell’O del DFI del 16 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4141).
+[^4]: Nuovo testo giusta il n. I dell’O del DFI dell’8 set. 2014, in vigore dal 1° ott. 2014 (RU 2014 2993).
+[^5]: Introdotto dal n. I dell’O del DFI del 16 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4141).
+[^6]: Nuovo testo giusta il n. I dell’O del DFI del 16 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4141).
+[^7]: Nuovo testo giusta il n. I dell’O del DFI dell’8 set. 2014, in vigore dal 1° ott. 2014 (RU 2014 2993).
+[^8]: Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013 (RU 2013 3545).
+[^9]: Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013 (RU 2013 3545).
+[^10]: Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013 (RU 2013 3545).
+[^11]: RS 172.010
+[^12]: Abrogato dal n. I dell’O del DFI del 30 lug. 2013, con effetto dal 1° ago. 2013 (RU 2013 3545).
+[^13]: Nuovo testo giusta il n. I dell’O del DFI del 16 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4141).
