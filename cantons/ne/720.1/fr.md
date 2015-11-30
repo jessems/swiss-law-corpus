@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.1"
 title: "Règlement d'exécution de la loi sur les constructions"
 lang: "fr"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/59044/fr"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/59045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11178"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur les constructions (RELConstr.)
 
 Etat au
 er
-1 juin 2015
+1 décembre 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions (LConstr.), du 25 mars 19961);
@@ -2325,12 +2325,35 @@ transitoires du 12 novembre 2014:
 a) si elles sont déjà saisies dans un système informatique au 1er juin 2015;
 b) et si elles sont formellement déposées devant l'autorité communale avant le
 1er juillet 2015.
+Dispositions transitoires du 18 novembre 201592)
+Pour les communes de Brot-Dessous, Cornaux, Enges, Fresens, Gorgier,
+La Brévine, La Côte-aux-Fées, La Tène, Le Cerneux-Péquignot, Le
+Landeron, Le Locle, Les Planchettes, Les Verrières, Lignières,
+Montalchez, Peseux, Rochefort, Saint-Blaise, Valangin, Val-de-Ruz et
+Vaumarcus
+1Le nouveau droit s'applique à toutes les demandes de permis de construire
+
+pendantes au 1er décembre 2015, sous réserve de l'alinéa suivant.
 
 91)
+92)
 
 FO 2015 N° 20
+FO 2015 N° 46
 
 31
+
+720.1
+2Les demandes de permis de construire peuvent toutefois encore être traitées
+
+selon la procédure prévue pour les autres communes dans les dispositions
+transitoires du 12 novembre 2014:
+a) si elles sont déjà saisies dans un système informatique au 1er décembre
+2015;
+b) et si elles sont formellement déposées devant l'autorité communale avant le
+1er décembre 2015.
+
+32
 
 720.1
 ANNEXE 1
@@ -2343,7 +2366,7 @@ Nombre de cases nécessaires
 Habitations
 – habitation individuelle
 
-– 1 case/80 m2 de SBP92) minimum 2 cases
+– 1 case/80 m2 de SBP93) minimum 2 cases
 par habitation
 
 – habitations individuelles
@@ -2379,12 +2402,12 @@ Services
 par établissement
 
 – visiteurs de services
-du groupe 193)
+du groupe 194)
 
 – 0,3 – 0,4 case/place de travail
 
 – visiteurs de services
-du groupe 294)
+du groupe 295)
 
 – 0,1 – 0,3 case/place de travail
 
@@ -2397,34 +2420,34 @@ surface de vente
 
 – 8 cases/100 m2 de surface de vente
 
-95)
+96)
 
 du groupe 1
 
 – visiteurs de magasins
-du groupe 296)
+du groupe 297)
 
 – 3 cases/100 m2 de surface de vente
 
 La surface brute de plancher est calculée conformément à l'article 16 RELCAT
 et la surface de vente conformément à l'article 69 LCAT.
 
-92)
+93)
 
 SBP = surface brute de plancher
 Etablissements recevant un nombreux public: administration publique, banque, poste,
 agence de voyage, cabinet médical, salon de coiffure, etc.
-94)
+95)
 Etablissements ne recevant que peu de visiteurs: études d'avocats, bureaux d'ingénieurs,
 d'architectes, etc.
-95)
+96)
 Magasins recevant une clientèle nombreuse: magasin d'alimentation, grand magasin,
 kiosque, etc.
-96)
+97)
 Autres magasins tels que bijouterie, librairie, articles de ménage.
-93)
+94)
 
-32
+33
 
 720.1
 ANNEXE 2
@@ -2537,6 +2560,8 @@ Niveau C
 Niveau D
 Non classé
 
+34
+
 Visiteurs clients
 min
 max
@@ -2573,8 +2598,6 @@ max
 100
 100
 
-33
-
 720.1
 TABLE DES MATIERES
 CHAPITRE PREMIER
@@ -2609,9 +2632,6 @@ b) préavis de synthèse des services centraux .................................
 4f
 c) préavis obligatoires .......................................................................
 4g
-
-34
-
 CHAPITRE 2
 Salubrité et sécurité des constructions
 Vue ...................................................................................................
@@ -2678,6 +2698,8 @@ Procédure .....................................................................
 
 principe
 
+35
+
 720.1
 a) principe .........................................................................................
 b) constructions existantes ...............................................................
@@ -2700,10 +2722,6 @@ Taxe de remplacement ...........................................................
 a) principe .........................................................................................
 b) montant ........................................................................................
 c) exigibilité ......................................................................................
-
-24
-25
-25a
 
 26
 27
@@ -2779,7 +2797,11 @@ Dépôt du dossier .............................................................
 
 Section 5: Examen du dossier
 
-35
+36
+
+24
+25
+25a
 
 720.1
 Examen formel ..................................................................................
@@ -2856,9 +2878,6 @@ b) coordination hors de la zone d'urbanisation .................................
 81
 c) coordination dans la zone d'urbanisation ......................................
 82
-
-36
-
 Section 9: Portée du permis de construire
 Principe .............................................................................................
 Début anticipé des travaux ................................................................
@@ -2888,6 +2907,7 @@ Abrogé ........................................................................
 
 89
 89a
+37
 
 720.1
 CHAPITRE 8
@@ -2929,4 +2949,4 @@ collectifs
 Tableau 4: Nombre de places de stationnement à réaliser en % des
 besoins limites
 
-37
+38
