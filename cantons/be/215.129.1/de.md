@@ -3,368 +3,295 @@ jurisdiction: "BE"
 number: "215.129.1"
 title: "Verordnung über die amtliche und ausseramtliche Schätzung von Grundstücken"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/121282/de"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/253720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21931"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-215.129.1
-20. September 1995
+Verordnung über die amtliche und ausseramtliche Schätzung von Grundstücken \* (Schätzungsverordnung, SchV)
 
-Verordnung
-über die amtliche und ausseramtliche Schätzung von Grundstücken
-(Schätzungsverordnung, SchV) [Titel Fassung vom 28. 10. 2009]
+vom 20.09.1995 (Stand 01.12.2015)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 74, 107 und 113 des Einführungsgesetzes vom 28. Mai 1991 zum Zivilgesetzbuch
-[BSG 211.1] (EG ZGB) sowie die Artikel 8 und 19 des Gesetzes vom 21. Juni 1995 über das bäuerliche
-Boden- und Pachtrecht [BSG 215.124.1] (BPG),
+
+gestützt auf die Artikel 74, 107 und 113 des Einführungsgesetzes vom 28. Mai 1991 zum Zivilgesetzbuch[^1] (EG ZGB) sowie die Artikel 8 und 19 des Gesetzes vom 21. Juni 1995 über das bäuerliche Boden- und Pachtrecht[^2] (BPG),
+
 auf Antrag der Finanzdirektion,
+
 beschliesst:
-I. Allgemeines
-Art. 1
-Zweck
-Diese Verordnung regelt die Organisation und das Verfahren für amtliche und ausseramtliche
-Schätzungen von Grundstücken.
-Art. 2
-Amtliche Schätzung
-1 Die Gültschätzungskommission ist zuständig für die amtliche Schätzung
 
-a
+# 1 Allgemeines
 
-des Verkehrswertes von Grundstücken im Zeitpunkt der Erbteilung (Art. 617 bis 619 ZGB [SR
-210] und Art. 74 EG ZGB [BSG 211.1]),
+###### Art. 1 Zweck
 
-b
+<sup>1</sup> Diese Verordnung regelt die Organisation und das Verfahren für amtliche und ausseramtliche Schätzungen von Grundstücken.
 
-von Grundstücken für die einseitige Ablösung von Grundpfandrechten (Art. 830 ZGB und Art. 107
-EG ZGB),
+###### Art. 2 Amtliche Schätzung
 
-c
+<sup>1</sup> Die Gültschätzungskommission ist zuständig für die amtliche Schätzung
 
-von Grundstücken bei der Errichtung eines Schuldbriefes, sofern dies vom Gläubiger oder von
-der Gläubigerin verlangt wird (Art. 843 ZGB und Art. 113 EG ZGB),
+- a des Verkehrswertes von Grundstücken im Zeitpunkt der Erbteilung (Art. 617 bis 619 ZGB[^3] und Art. 74 EG ZGB[^4]),
+- b von Grundstücken für die einseitige Ablösung von Grundpfandrechten (Art. 830 ZGB und Art. 107 EG ZGB),
+- c von Grundstücken bei der Errichtung eines Schuldbriefes, sofern dies vom Gläubiger oder von der Gläubigerin verlangt wird (Art. 843 ZGB und Art. 113 EG ZGB),
+- d zur Festsetzung der Belastungsgrenze für die Errichtung von Gülten auf nichtlandwirtschaftlichen Grundstücken (Art. 848 ZGB und Art. 113 EG ZGB).
 
-d
+<sup>2</sup> Die kantonale Steuerverwaltung ist zuständig für die amtliche Schätzung des Ertragswertes gemäss Artikel 87 des Bundesgesetzes über das bäuerliche Bodenrecht[^5] (BGBB) und Artikel 8 und 19 BPG[^6].
 
-zur Festsetzung der Belastungsgrenze für die Errichtung von Gülten auf nichtlandwirtschaftlichen
-Grundstücken (Art. 848 ZGB und Art. 113 EG ZGB).
+###### Art. 3 Ausseramtliche Schätzung
 
-2 Die kantonale Steuerverwaltung ist zuständig für die amtliche Schätzung des Ertragswertes gemäss
+<sup>1</sup> Als ausseramtlich gelten alle übrigen von der Gültschätzungskommission oder deren Mitgliedern nach den Regeln der Gültschätzung vorgenommenen Schätzungen.
 
-Artikel 87 des Bundesgesetzes über das bäuerliche Bodenrecht [SR 211.412.11] (BGBB) und Artikel 8 und
-19 BPG [BSG 215.124.1].
-Art. 3
-Ausseramtliche Schätzung
-Als ausseramtlich gelten alle übrigen von der Gültschätzungskommission oder deren Mitgliedern nach den
-Regeln der Gültschätzung vorgenommenen Schätzungen.
-Art. 4
-Schätzungsmethoden
-1 Für die Schätzung nichtlandwirtschaftlicher und landwirtschaftlicher Grundstücke gelangen die allgemein
+###### Art. 4 Schätzungsmethoden
 
-anerkannten Schätzungsmethoden und -grundsätze zur Anwendung.
-2 Für die Ermittlung des Ertragswertes landwirtschaftlicher Gewerbe und Grundstücke sind die
+<sup>1</sup> Für die Schätzung nichtlandwirtschaftlicher und landwirtschaftlicher Grundstücke gelangen die allgemein anerkannten Schätzungsmethoden und -grundsätze zur Anwendung.
 
-Vorschriften des Bundesrechtes (BGBB Art. 10 [SR 211.412.11]) massgebend.
-Art. 5
-Aufsicht und Archivierung
-1 Die Gültschätzungskommissionen stehen unter Aufsicht der kantonalen Steuerverwaltung.
-2 Diese sorgt für die fachliche Betreuung und Beratung der Schätzer, die einheitliche Anwendung der
+<sup>2</sup> Für die Ermittlung des Ertragswertes landwirtschaftlicher Gewerbe und Grundstücke sind die Vorschriften des Bundesrechtes (BGBB Art. 10[^7]) massgebend.
 
-anerkannten Schätzungsmethoden und -normen sowie die Archivierung der amtlichen Schätzungen.
-3 Die Steuerverwaltung benutzt die Schätzungsakten nur für die Zwecke nach Absatz 2.
+###### Art. 5 Aufsicht und Archivierung
 
-II. Organisation
-Art. 6 [Fassung vom 28. 10. 2009]
-Schätzungsregionen
-Das Kantonsgebiet wird für die amtliche Schätzung der Grundstücke in Schätzungsregionen eingeteilt.
-Die Schätzungsregionen entsprechen den fünf Verwaltungsregionen Berner Jura, Seeland, EmmentalOberaargau, Bern-Mittelland und Oberland.
-Art. 7
-Gültschätzungskommission
-1 Für die Schätzungsregion Bern-Mittelland bestehen zwei Gültschätzungskommissionen. Für die übrigen
+<sup>1</sup> Die Gültschätzungskommissionen stehen unter Aufsicht der kantonalen Steuerverwaltung.
 
-Schätzungsregionen besteht je eine Gültschätzungskommission. [Fassung vom 28. 10. 2009]
-2 Für jede Gültschätzungskommission werden als Mitglieder ernannt [Fassung vom 28. 10. 2009]
+<sup>2</sup> Diese sorgt für die fachliche Betreuung und Beratung der Schätzer, die einheitliche Anwendung der anerkannten Schätzungsmethoden und -normen sowie die Archivierung der amtlichen Schätzungen.
 
-a
+<sup>3</sup> Die Steuerverwaltung benutzt die Schätzungsakten nur für die Zwecke nach Absatz 2.
 
-ein Präsident oder eine Präsidentin,
+# 2 Organisation
 
-b
+###### Art. 6 \* Schätzungsregionen
 
-drei weitere Kommissionsmitglieder, [Fassung vom 28. 10. 2009]
+<sup>1</sup> Das Kantonsgebiet wird für die amtliche Schätzung der Grundstücke in Schätzungsregionen eingeteilt. Die Schätzungsregionen entsprechen den fünf Verwaltungsregionen Berner Jura, Seeland, Emmental-Oberaargau, Bern-Mittelland und Oberland.
 
-c
+###### Art. 7 Gültschätzungskommission
 
-... [Aufgehoben am 28. 10. 2009]
+<sup>1</sup> Für die Schätzungsregion Bern-Mittelland bestehen zwei Gültschätzungskommissionen. Für die übrigen Schätzungsregionen besteht je eine Gültschätzungskommission. \*
 
-d
+<sup>2</sup> Für jede Gültschätzungskommission werden als Mitglieder ernannt \*
 
-... [Aufgehoben am 26. 10. 2011]
+- a ein Präsident oder eine Präsidentin,
+- b \* drei weitere Kommissionsmitglieder,
 
-3 Als Präsident oder Präsidentin und als Kommissionsmitglieder sind Baufachleute und landwirtschaftliche
+c–d \*…
 
-Sachverständige zu bezeichnen. Bei Bedarf kann die Gültschätzungskommission weitere Fachleute
-gemäss Artikel 9 Absatz 6 beiziehen. [Fassung vom 26. 10. 2011]
-4 ... [Aufgehoben am 26. 10. 2011]
+<sup>3</sup> Als Präsident oder Präsidentin und als Kommissionsmitglieder sind Baufachleute und landwirtschaftliche Sachverständige zu bezeichnen. Bei Bedarf kann die Gültschätzungskommission weitere Fachleute gemäss Artikel 9 Absatz 6 beiziehen. \*
 
-Art. 8
-Ernennung
-1 Der Regierungsrat ernennt die Präsidenten und Präsidentinnen sowie die Kommissionsmitglieder auf
+<sup>4</sup> … \*
 
-Antrag der Finanzdirektion. [Fassung vom 28. 10. 2009]
-2 ... [Aufgehoben am 26. 10. 2011]
-3 Die Mitglieder der Gültschätzungskommissionen sollten in der Regel in der betreffenden
+###### Art. 8 Ernennung
 
-Schätzungsregion entweder Wohnsitz haben oder dort regelmässig beruflich tätig sein. [Fassung vom 28.
-10. 2009]
-4 Die Amtsdauer der Mitglieder beträgt vier Jahre. Die Wiederernennung ist möglich. Die Amtsdauer
+<sup>1</sup> Der Regierungsrat ernennt die Präsidenten und Präsidentinnen sowie die Kommissionsmitglieder auf Antrag der Finanzdirektion. \*
 
-erlischt auf Ende des Monats, in welchem der Schätzer sein oder die Schätzerin ihr 65. Altersjahr vollendet
-hat. Für den Rest der Amtsdauer wird eine Ersatzperson ernannt.
-Art. 9
-Zusammensetzung der Kommission
-1 Für die Vornahme von amtlichen Schätzungen steht die Kommission unter der Leitung eines Mitglieds
-
-der Kommission. [Fassung vom 28. 10. 2009]
-2 Der Präsident oder die Präsidentin entscheidet von Fall zu Fall über die Zusammensetzung der
+<sup>2</sup> … \*
 
-Kommission. Sie besteht, inklusive der vorsitzenden Person, aus mindestens zwei Mitgliedern.
-3 Für die Vornahme von ausseramtlichen Schätzungen einigt sich der Präsident oder die Präsidentin mit
+<sup>3</sup> Die Mitglieder der Gültschätzungskommissionen sollten in der Regel in der betreffenden Schätzungsregion entweder Wohnsitz haben oder dort regelmässig beruflich tätig sein. \*
 
-dem Auftraggeber oder der Auftraggeberin von Fall zu Fall über Grösse und Zusammensetzung der
-Kommission.
-4 Für die Schätzung von nichtlandwirtschaftlichen Grundstücken steht die Kommission unter Leitung eines
+<sup>4</sup> Die Amtsdauer der Mitglieder beträgt vier Jahre. Die Wiederernennung ist möglich. \*
 
-Baufachmannes oder einer Baufachfrau. Für die Schätzung von landwirtschaftlichen Gewerben und
-Grundstücken steht die Kommission unter Leitung eines oder einer landwirtschaftlichen Sachverständigen.
-5 In besonderen Fällen kann die kantonale Steuerverwaltung bei amtlichen Schätzungen eine
+###### Art. 9 Zusammensetzung der Kommission
 
-ausserordentliche Kommission einsetzen.
-6 Die kantonale Steuerverwaltung bzw. die Gültschätzungskommission kann in besonderen Fällen weitere
+<sup>1</sup> Für die Vornahme von amtlichen Schätzungen steht die Kommission unter der Leitung eines Mitglieds der Kommission. \*
 
-Fachleute beiziehen.
+<sup>2</sup> Der Präsident oder die Präsidentin entscheidet von Fall zu Fall über die Zusammensetzung der Kommission. Sie besteht, inklusive der vorsitzenden Person, aus mindestens zwei Mitgliedern.
 
-Art. 10
-Ausstand und Ablehnung
-Hinsichtlich der Ausstands- und Ablehnungsgründe und deren Geltendmachung gelten die Vorschriften
-des Verwaltungsrechtspflegegesetzes.
-Art. 11
-Verantwortlichkeit und Amtsgeheimnis
-Für die Mitglieder der Gültschätzungskommissionen gelten die Vorschriften des kantonalen
-Personalrechts in bezug auf Haftung und Amtsgeheimnis.
-III. Verfahren
-Art. 12
-Einleitung
-a Schätzung nach ZGB
-1 Gesuche um Vornahme einer amtlichen Schätzung im Sinn von Artikel 2 Absatz 1 sind beim
+<sup>3</sup> Für die Vornahme von ausseramtlichen Schätzungen einigt sich der Präsident oder die Präsidentin mit dem Auftraggeber oder der Auftraggeberin von Fall zu Fall über Grösse und Zusammensetzung der Kommission.
 
-Präsidenten oder der Präsidentin derjenigen Gültschätzungskommission einzureichen, in deren
-Schätzungsregion [Fassung vom 28. 10. 2009] die betreffenden Grundstücke oder Gewerbe liegen.
-2 Liegen die betroffenen Grundstücke oder Gewerbe in mehreren Schätzungsregionen [Fassung vom 28.
+<sup>4</sup> Für die Schätzung von nichtlandwirtschaftlichen Grundstücken steht die Kommission unter Leitung eines Baufachmannes oder einer Baufachfrau. Für die Schätzung von landwirtschaftlichen Gewerben und Grundstücken steht die Kommission unter Leitung eines oder einer landwirtschaftlichen Sachverständigen.
 
-10. 2009], sind die Gesuche gesamthaft bei der kantonalen Steuerverwaltung zuhanden der betroffenen
+<sup>5</sup> In besonderen Fällen kann die kantonale Steuerverwaltung bei amtlichen Schätzungen eine ausserordentliche Kommission einsetzen.
 
-Kommissionen einzureichen. Die Steuerverwaltung bezeichnet in der Folge, in Absprache mit den
-Präsidenten und Präsidentinnen, den zuständigen Präsidenten oder die zuständige Präsidentin. Dieser
-oder diese ist für die administrative und fachliche Erledigung regionenübergreifend [Fassung vom 28. 10.
-2009] verantwortlich und erhält die Gesuche zur direkten Erledigung.
-3 Gesuche um Vornahme oder Genehmigung einer amtlichen Schätzung im Sinn von Artikel 2 Absatz 2
+<sup>6</sup> Die kantonale Steuerverwaltung bzw. die Gültschätzungskommission kann in besonderen Fällen weitere Fachleute beiziehen.
 
-sind bei der kantonalen Steuerverwaltung einzureichen. Die nach Artikel 87 Absatz 3 BGBB [SR
-211.412.11] berechtigten Personen können auch einen Experten oder eine Expertin ausserhalb der
-Steuerverwaltung mit der Schätzung beauftragen. Die Steuerverwaltung stellt in diesen Fällen auf Wunsch
-eine Expertenliste zur Verfügung.
-4 Aufträge zur Vornahme einer ausseramtlichen Schätzung sind an einen Präsidenten oder eine
+###### Art. 10 Ausstand und Ablehnung
 
-Präsidentin einer Gültschätzungskommission zu richten.
-Art. 13
-Formelles
-1 Die Gesuche bzw. Aufträge sind schriftlich, unter Angabe der Grundstücke und des Zwecks der
+<sup>1</sup> Hinsichtlich der Ausstands- und Ablehnungsgründe und deren Geltendmachung gelten die Vorschriften des Verwaltungsrechtspflegegesetzes.
 
-Schätzung, einzureichen.
-2 Soll ein landwirtschaftliches Grundstück oder Gewerbe, das teilweise in einem Nachbarkanton liegt,
+###### Art. 11 Verantwortlichkeit und Amtsgeheimnis
 
-amtlich geschätzt werden, so ist auch das gleichzeitig bei der Behörde des Nachbarkantons eingereichte
-Gesuch zu erwähnen.
-Art. 14
-Formelle Prüfung
-1 Die zuständige Behörde bzw. der Präsident oder die Präsidentin der Gültschätzungskommission prüft
+<sup>1</sup> Für die Mitglieder der Gültschätzungskommissionen gelten die Vorschriften des kantonalen Personalrechts in bezug auf Haftung und Amtsgeheimnis.
 
-das Gesuch und ist für allfällige Ergänzungen und Berichtigungen besorgt. Sie führt über sämtliche
-Gesuche eine Kontrolle.
-2 Sie oder er ist befugt, Kostenvorschüsse zu verlangen.
+# 3 Verfahren
 
-Art. 15
-Besichtigung
-1 Jeder Schätzung hat in der Regel eine Besichtigung der Grundstücke vorauszugehen. Alle
+###### Art. 12 Einleitung a Schätzung nach ZGB
 
-Gesuchsteller und Gesuchstellerinnen sowie Eigentümer und Eigentümerinnen bzw. deren Vertreter oder
-Vertreterinnen sind über die Besichtigung rechtzeitig schriftlich zu informieren. Dabei ist die
-Zusammensetzung der Kommission bekanntzugeben.
-2 Die Grundeigentümer und Grundeigentümerinnen bzw. deren Vertreter oder Vertreterinnen sorgen
+<sup>1</sup> Gesuche um Vornahme einer amtlichen Schätzung im Sinn von Artikel 2 Absatz 1 sind beim Präsidenten oder der Präsidentin derjenigen Gültschätzungskommission einzureichen, in deren Schätzungsregion die betreffenden Grundstücke oder Gewerbe liegen. \*
 
-dafür, dass die Grundstücke am entsprechenden Termin besichtigt werden können. Sie stellen der
-Kommission die notwendigen Unterlagen zur Verfügung. In der Einladung zur Besichtigung werden sie auf
+<sup>2</sup> Liegen die betroffenen Grundstücke oder Gewerbe in mehreren Schätzungsregionen, sind die Gesuche gesamthaft bei der kantonalen Steuerverwaltung zuhanden der betroffenen Kommissionen einzureichen. Die Steuerverwaltung bezeichnet in der Folge, in Absprache mit den Präsidenten und Präsidentinnen, den zuständigen Präsidenten oder die zuständige Präsidentin. Dieser oder diese ist für die administrative und fachliche Erledigung regionenübergreifend verantwortlich und erhält die Gesuche zur direkten Erledigung. \*
 
-diese Pflicht aufmerksam gemacht.
-Art. 16
-Gutachten
-Das Ergebnis der Schätzung ist in einem Gutachten schriftlich festzuhalten. Dieses enthält
-a
+<sup>3</sup> Gesuche um Vornahme oder Genehmigung einer amtlichen Schätzung im Sinn von Artikel 2 Absatz 2 sind bei der kantonalen Steuerverwaltung einzureichen. Die nach Artikel 87 Absatz 3 BGBB[^8] berechtigten Personen können auch einen Experten oder eine Expertin ausserhalb der Steuerverwaltung mit der Schätzung beauftragen. Die Steuerverwaltung stellt in diesen Fällen auf Wunsch eine Expertenliste zur Verfügung.
 
-die Bezeichnung der Kommission,
+<sup>4</sup> Aufträge zur Vornahme einer ausseramtlichen Schätzung sind an einen Präsidenten oder eine Präsidentin einer Gültschätzungskommission zu richten.
 
-b
+###### Art. 13 Formelles
 
-die Namen der beteiligten Schätzer oder Schätzerinnen und ihre Funktion,
+<sup>1</sup> Die Gesuche bzw. Aufträge sind schriftlich, unter Angabe der Grundstücke und des Zwecks der Schätzung, einzureichen.
 
-c
+<sup>2</sup> Soll ein landwirtschaftliches Grundstück oder Gewerbe, das teilweise in einem Nachbarkanton liegt, amtlich geschätzt werden, so ist auch das gleichzeitig bei der Behörde des Nachbarkantons eingereichte Gesuch zu erwähnen.
 
-die Namen des Gesuchstellers oder der Gesuchstellerin sowie des Eigentümers oder der
-Eigentümerin,
+###### Art. 14 Formelle Prüfung
 
-d
+<sup>1</sup> Die zuständige Behörde bzw. der Präsident oder die Präsidentin der Gültschätzungskommission prüft das Gesuch und ist für allfällige Ergänzungen und Berichtigungen besorgt. Sie führt über sämtliche Gesuche eine Kontrolle.
 
-den Zweck der Schätzung,
+<sup>2</sup> Sie oder er ist befugt, Kostenvorschüsse zu verlangen.
 
-e
+###### Art. 15 Besichtigung
 
-den Stichtag der Schätzung,
+<sup>1</sup> Jeder Schätzung hat in der Regel eine Besichtigung der Grundstücke vorauszugehen. Alle Gesuchsteller und Gesuchstellerinnen sowie Eigentümer und Eigentümerinnen bzw. deren Vertreter oder Vertreterinnen sind über die Besichtigung rechtzeitig schriftlich zu informieren. Dabei ist die Zusammensetzung der Kommission bekanntzugeben.
 
-f
+<sup>2</sup> Die Grundeigentümer und Grundeigentümerinnen bzw. deren Vertreter oder Vertreterinnen sorgen dafür, dass die Grundstücke am entsprechenden Termin besichtigt werden können. Sie stellen der Kommission die notwendigen Unterlagen zur Verfügung. In der Einladung zur Besichtigung werden sie auf diese Pflicht aufmerksam gemacht.
 
-die Angabe, ob es sich um eine amtliche oder ausseramtliche Schätzung handelt,
+###### Art. 16 Gutachten
 
-g
+<sup>1</sup> Das Ergebnis der Schätzung ist in einem Gutachten schriftlich festzuhalten. Dieses enthält
 
-Ort und Zeit der durchgeführten Besichtigung sowie die anwesenden Beteiligten,
+- a die Bezeichnung der Kommission,
+- b die Namen der beteiligten Schätzer oder Schätzerinnen und ihre Funktion,
+- c die Namen des Gesuchstellers oder der Gesuchstellerin sowie des Eigentümers oder der Eigentümerin,
+- d den Zweck der Schätzung,
+- e den Stichtag der Schätzung,
+- f die Angabe, ob es sich um eine amtliche oder ausseramtliche Schätzung handelt,
+- g Ort und Zeit der durchgeführten Besichtigung sowie die anwesenden Beteiligten,
+- h eine genaue Beschreibung der Grundstücke und der darauf stehenden Gebäude sowie die damit verbundenen Nutzungen, Rechte, Lasten und Dienstbarkeiten; hat die Besichtigung Abweichungen von Angaben im Grundbuch in bezug auf Fläche, Kulturart usw. ergeben oder verzichten die Parteien ausdrücklich auf einen Grundstückbeschrieb, so ist dies ausdrücklich zu vermerken,
+- i das Schätzungsergebnis und dessen Begründung,
+- k bei amtlichen Schätzungen die Kosten der Schätzung (als Beilage),
+- l das Datum sowie die Unterschrift sämtlicher beteiligter Schätzer und Schätzerinnen.
 
-h
+###### Art. 17 Eröffnung
 
-eine genaue Beschreibung der Grundstücke und der darauf stehenden Gebäude sowie die damit
-verbundenen Nutzungen, Rechte, Lasten und Dienstbarkeiten; hat die Besichtigung
-Abweichungen von Angaben im Grundbuch in bezug auf Fläche, Kulturart usw. ergeben oder
-verzichten die Parteien ausdrücklich auf einen Grundstückbeschrieb, so ist dies ausdrücklich zu
-vermerken,
+<sup>1</sup> Das Resultat einer amtlichen Schätzung nach Artikel 2 Absatz 2 wird von der kantonalen Steuerverwaltung mit Rechtsmittelbelehrung eröffnet.
 
-i
+<sup>2</sup> In den übrigen Fällen ist das Gutachten innert 30 Tagen nach der durchgeführten Besichtigung mit den übrigen Akten an den Auftraggeber oder die Auftraggeberin weiterzuleiten.
 
-das Schätzungsergebnis und dessen Begründung,
+<sup>3</sup> Von sämtlichen Gutachten für amtliche Schätzungen ist der kantonalen Steuerverwaltung eine Kopie zuzustellen.
 
-k
+###### Art. 18 Genehmigung
 
-bei amtlichen Schätzungen die Kosten der Schätzung (als Beilage),
+<sup>1</sup> Schätzungen von Experten ausserhalb der Steuerverwaltung (Art. 12 Abs. 3) müssen von der kantonalen Steuerverwaltung genehmigt werden.
 
-l
+# 4 Kosten und Gebühren
 
-das Datum sowie die Unterschrift sämtlicher beteiligter Schätzer und Schätzerinnen.
+###### Art. 19 Grundsatz
 
-Art. 17
-Eröffnung
-1 Das Resultat einer amtlichen Schätzung nach Artikel 2 Absatz 2 wird von der kantonalen
+<sup>1</sup> Amtliche und ausseramtliche Schätzungen sind kostenpflichtig.
 
-Steuerverwaltung mit Rechtsmittelbelehrung eröffnet.
-2 In den übrigen Fällen ist das Gutachten innert 30 Tagen nach der durchgeführten Besichtigung mit den
+###### Art. 20 Gebühr
 
-übrigen Akten an den Auftraggeber oder die Auftraggeberin weiterzuleiten.
-3 Von sämtlichen Gutachten für amtliche Schätzungen ist der kantonalen Steuerverwaltung eine Kopie
+<sup>1</sup> Für amtliche Schätzungen im Sinne von Artikel 2 Absatz 2, welche die Steuerverwaltung angeordnet hat, erhebt sie eine Gebühr, die auch die Honorare und Auslagen der Kommissionsmitglieder beinhaltet.
 
-zuzustellen.
-Art. 18
-Genehmigung
-Schätzungen von Experten ausserhalb der Steuerverwaltung (Art. 12 Abs. 3) müssen von der kantonalen
-Steuerverwaltung genehmigt werden.
-IV. Kosten und Gebühren
-Art. 19
-Grundsatz
-Amtliche und ausseramtliche Schätzungen sind kostenpflichtig.
-Art. 20
-Gebühr
-1 Für amtliche Schätzungen im Sinne von Artikel 2 Absatz 2, welche die Steuerverwaltung angeordnet
+<sup>2</sup> Wird ein Experte oder eine Expertin gemäss Artikel 12 Absatz 3 mit der Schätzung beauftragt, erhebt die Steuerverwaltung eine Gebühr für das Prüfungs- und Genehmigungsverfahren.
 
-hat, erhebt sie eine Gebühr, die auch die Honorare und Auslagen der Kommissionsmitglieder beinhaltet.
-2 Wird ein Experte oder eine Expertin gemäss Artikel 12 Absatz 3 mit der Schätzung beauftragt, erhebt
+###### Art. 21 Honorarordnung
 
-die Steuerverwaltung eine Gebühr für das Prüfungs- und Genehmigungsverfahren.
-Art. 21
-Honorarordnung
+<sup>1</sup> Für alle Arbeiten von Mitgliedern der Gültschätzungskommissionen im Zusammenhang mit amtlichen Schätzungen im Sinne von Artikel 2 wird ein Honorar von 175 Franken pro Stunde geschuldet. \*
 
-1 Für alle Arbeiten von Mitgliedern der Gültschätzungskommissionen im Zusammenhang mit amtlichen
+<sup>2</sup> Darin ist auch die Entschädigung für die Benutzung von EDV-Mitteln und weiterer technischer Arbeitshilfen eingeschlossen.
 
-Schätzungen im Sinne von Artikel 2 wird ein Honorar von 175 Franken [Fassung vom 28. 10. 2009] pro
-Stunde geschuldet.
-2 Darin ist auch die Entschädigung für die Benutzung von EDV-Mitteln und weiterer technischer
+<sup>3</sup> Zusätzlich zum Honorar sind den Mitgliedern der Gültschätzungskommission folgende Auslagen zu vergüten: \*
 
-Arbeitshilfen eingeschlossen.
-3 Zusätzlich zum Honorar sind den Mitgliedern der Gültschätzungskommission folgende Auslagen zu
+- a \* für die Benützung des Personenwagens ausserhalb des Ortsrayons 70 Rappen pro Kilometer,
+- b für Bahnfahrten die Billettkosten erster Klasse mit Halbtax-Abonnement,
+- c \* für Hauptmahlzeiten ausserhalb des Ortsrayons 24 Franken,
+- d \* für notwendige Übernachtungen die belegten Auslagen (inkl. Frühstück), jedoch höchstens 120 Franken,
+- e \* für A4- und A3-Fotokopien 20 Rappen pro Kopie,
+- f \* für Telefon, Fax und Porti die effektiven Kosten,
+- g für Kopien von Grundbuchauszügen und Geometerpläne die belegten Kosten.
 
-vergüten:
-a
+<sup>4</sup> Als Ortsrayon gilt eine einfache Wegstrecke bis zu 10 Kilometern.
 
-für die Benützung des Personenwagens ausserhalb des Ortsrayons 70 Rappen pro Kilometer,
-[Fassung vom 28. 10. 2009]
+<sup>5</sup> Bei ausseramtlichen Schätzungen ist die Kommission nicht an den Tarif gebunden.
 
-b
+###### Art. 22 \* Abrechnung
 
-für Bahnfahrten die Billettkosten erster Klasse mit Halbtax-Abonnement,
+<sup>1</sup> Das Mitglied der Kommission, das eine amtliche Schätzung geleitet hat, bzw. der Experte oder die Expertin im Sinn von Artikel 20 Absatz 2 stellt dem Auftraggeber bzw. der Auftraggeberin eine detaillierte Gesamtrechnung zu.
 
-c
+# 5 Rechtspflege
 
-für Hauptmahlzeiten ausserhalb des Ortsrayons 24 Franken, [Fassung vom 28. 10. 2009]
+###### Art. 23
 
-d
+<sup>1</sup> Gegen amtliche Schätzungen nach Artikel 2 Absatz 2 kann innerhalb von 30 Tagen seit Eröffnung schriftlich und begründet bei der kantonalen Steuerverwaltung zu Handen der kantonalen Steuerrekurskommission Beschwerde erhoben werden.
 
-für notwendige Übernachtungen die belegten Auslagen (inkl. Frühstück), jedoch höchstens 120
-Franken, [Fassung vom 28. 10. 2009]
+# 6 Übergangs- und Schlussbestimmungen
 
-e
+###### Art. 24 Anwendbares Recht
 
-für A4- und A3-Fotokopien 20 Rappen pro Kopie, [Fassung vom 28. 10. 2009]
+<sup>1</sup> Bei Inkrafttreten dieser Verordnung hängige Gesuche werden nach neuem Recht behandelt.
 
-f
+###### Art. 25 Aufhebung eines Erlasses
 
-für Telefon, Fax und Porti die effektiven Kosten, [Fassung vom 28. 10. 2009]
+<sup>1</sup>  Die Verordnung betreffend die amtliche Schätzung von Grundstücken (Schätzungsverordnung) vom 15. April 1987 wird aufgehoben.
 
-g
+###### Art. 26 Inkrafttreten
 
-für Kopien von Grundbuchauszügen und Geometerpläne die belegten Kosten.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bundesrat am 1. Januar 1996 in Kraft.
 
-4 Als Ortsrayon gilt eine einfache Wegstrecke bis zu 10 Kilometern.
-5 Bei ausseramtlichen Schätzungen ist die Kommission nicht an den Tarif gebunden.
+Bern, 20. September 1995 Im Namen des Regierungsrates Die Präsidentin: Schaer Der Staatsschreiber: Nuspliger
 
-Art. 22 [Fassung vom 28. 10. 2009]
-Abrechnung
-Das Mitglied der Kommission, das eine amtliche Schätzung geleitet hat, bzw. der Experte oder die
-Expertin im Sinn von Artikel 20 Absatz 2 stellt dem Auftraggeber bzw. der Auftraggeberin eine detaillierte
-Gesamtrechnung zu.
-V. Rechtspflege
-Art. 23
-Gegen amtliche Schätzungen nach Artikel 2 Absatz 2 kann innerhalb von 30 Tagen seit Eröffnung
-schriftlich und begründet bei der kantonalen Steuerverwaltung zu Handen der kantonalen
-Steuerrekurskommission Beschwerde erhoben werden.
-VI. Übergangs- und Schlussbestimmungen
-Art. 24
-Anwendbares Recht
-Bei Inkrafttreten dieser Verordnung hängige Gesuche werden nach neuem Recht behandelt.
-Art. 25
-Aufhebung eines Erlasses
-Die Verordnung betreffend die amtliche Schätzung von Grundstücken (Schätzungsverordnung) vom 15.
-April 1987 wird aufgehoben.
-Art. 26
-Inkrafttreten
-Diese Verordnung tritt nach Genehmigung durch den Bundesrat am 1. Januar 1996 in Kraft.
-Bern, 20. September 1995
-Im Namen des Regierungsrates
-Die Präsidentin: Schaer
-Der Staatsschreiber: Nuspliger
 Vom Bundesrat genehmigt am 21. November 1995
-Anhang
 
-20.9.1995 V
-BAG 95–108, in Kraft am 1. 1. 1996
-Änderungen
-28.10.2009 V
-BAG 09–131, in Kraft am 1. 1. 2010
-26.10.2011 V
-BAG 11–122, in Kraft am 1. 1. 2012
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 20.09.1995 | 01.01.1996 | Erlass | Erstfassung | 95-108 |
+| 28.10.2009 | 01.01.2010 | Erlasstitel | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 6 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 7 Abs. 1 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 7 Abs. 2 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 7 Abs. 2, b | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 7 Abs. 2, c | aufgehoben | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 8 Abs. 1 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 8 Abs. 3 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 9 Abs. 1 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 12 Abs. 1 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 12 Abs. 2 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 21 Abs. 1 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 21 Abs. 3 | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 21 Abs. 3, a | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 21 Abs. 3, c | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 21 Abs. 3, d | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 21 Abs. 3, e | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 21 Abs. 3, f | geändert | 09-131 |
+| 28.10.2009 | 01.01.2010 | Art. 22 | geändert | 09-131 |
+| 26.10.2011 | 01.01.2012 | Art. 7 Abs. 2, d | aufgehoben | 11-122 |
+| 26.10.2011 | 01.01.2012 | Art. 7 Abs. 3 | geändert | 11-122 |
+| 26.10.2011 | 01.01.2012 | Art. 7 Abs. 4 | aufgehoben | 11-122 |
+| 26.10.2011 | 01.01.2012 | Art. 8 Abs. 2 | aufgehoben | 11-122 |
+| 16.09.2015 | 01.12.2015 | Art. 8 Abs. 4 | geändert | 15-65 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.09.1995 | 01.01.1996 | Erstfassung | 95-108 |
+| Erlasstitel | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 6 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 7 Abs. 1 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 7 Abs. 2 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 7 Abs. 2, b | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 7 Abs. 2, c | 28.10.2009 | 01.01.2010 | aufgehoben | 09-131 |
+| Art. 7 Abs. 2, d | 26.10.2011 | 01.01.2012 | aufgehoben | 11-122 |
+| Art. 7 Abs. 3 | 26.10.2011 | 01.01.2012 | geändert | 11-122 |
+| Art. 7 Abs. 4 | 26.10.2011 | 01.01.2012 | aufgehoben | 11-122 |
+| Art. 8 Abs. 1 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 8 Abs. 2 | 26.10.2011 | 01.01.2012 | aufgehoben | 11-122 |
+| Art. 8 Abs. 3 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 8 Abs. 4 | 16.09.2015 | 01.12.2015 | geändert | 15-65 |
+| Art. 9 Abs. 1 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 12 Abs. 1 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 12 Abs. 2 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 21 Abs. 1 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 21 Abs. 3 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 21 Abs. 3, a | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 21 Abs. 3, c | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 21 Abs. 3, d | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 21 Abs. 3, e | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 21 Abs. 3, f | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+| Art. 22 | 28.10.2009 | 01.01.2010 | geändert | 09-131 |
+
+[^1]: BSG 211.1
+[^2]: BSG 215.124.1
+[^3]: SR 210
+[^4]: BSG 211.1
+[^5]: SR 211.412.11
+[^6]: BSG 215.124.1
+[^7]: SR 211.412.11
+[^8]: SR 211.412.11
