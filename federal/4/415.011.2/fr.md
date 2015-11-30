@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/463"
 title: "Ordonnance de l'OFSPO du 12 juillet 2012 concernant «Jeunesse et sport» (O OFSPO J+S)"
 short: "O OFSPO J+S"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20141001-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant «Jeunesse et sport»
 415.011.2
 
 (O OFSPO J+S)
-du 12 juillet 2012 (Etat le 1er octobre 2014)
+du 12 juillet 2012 (Etat le 1er décembre 2015)
 
 L’Office fédéral du sport (OFSPO),
 vu les art. 6, al. 3, 8, al. 1, 9, al. 3 et 4, 14, al. 2 et 3, 16, al. 2, et 20, al. 2,
@@ -31,48 +31,24 @@ Section 1
 
 Sports J+S
 
-Art. 1
-
-Disciplines J+S
-
-Les sports J+S suivants se subdivisent dans les disciplines suivantes:
-Patinage sur glace
-
-Patinage artistique sur glace, Patinage synchronisé sur glace,
-Patinage de vitesse sur glace
-
-Sports aquatiques
-
-Natation, Natation synchronisée, Natation de sauvetage,
-Plongée libre, Plongeon, Waterpolo
-
-Sports équestres
-
-Equitation, Voltige
-
-Sports gymniques
-
-Balle à la corbeille, Balle au poing, Gymnastique, Gymnastique artistique, Gymnastique rythmique, Gymnastique aux
-agrès, Rhönrad, Trampoline
-
-Sports sur roulettes
-
-Hockey inline, Patinage artistique sur roulettes,
-Patinage de vitesse sur roulettes, Rink-Hockey
-
-Tir sportif
-
-Arc, Arbalète, Carabine, Pistolet
-
+Art. 14
 Art. 2
 
 Répartition des sports dans les groupes d’utilisateurs
 
-1 Les
+1 Les sports du groupe d’utilisateurs 1 sont l’allround, l’athlétisme, le badminton, le
 
-sports du groupe d’utilisateurs 1 sont: Allround, Athlétisme, Badminton,
-Baseball/Softball, Basketball, Course d’orientation, Curling, Cyclisme, Danse sportive, Escrime, Football, Golf, Gymnastique et danse, Handball, Hockey sur gazon,
-Hockey sur glace, Hornuss, Jeux nationaux, Judo, Ju-Jitsu, Karaté, Lutte, Lutte
+baseball/softball, le basketball, la course d’orientation, le curling, le cyclisme, la
+danse sportive, l’escrime, le football, le golf, la gymnastique et danse, le handball, le
+hockey sur gazon, le hockey sur glace, le hornuss, les jeux nationaux, le judo, le jujitsu, le karaté, la lutte, la lutte suisse, le patinage sur glace, le rugby, les sports
+aquatiques, les sports équestres, les sports gymniques, les sports sur roulettes, le
+squash, le street-hockey, le tchoukball, le tennis, le tennis de table, le tir sportif, le
+triathlon, l’unihockey et le volleyball.5
+2 Les sports du groupe d’utilisateurs 2 sont l’aviron, le canoë-kayak, la planche à
+
+voile, le saut à skis, le ski, le ski de fond, le snowboard, les sports de montagne et la
+voile.6
+3 Le sport du groupe d’utilisateurs 3 est le sport de camp/trekking.7
 
 RO 2012 4035
 1
@@ -81,6 +57,18 @@ RS 415.01
 RS 415.011
 3
 RS 834.11
+4
+Abrogé par le ch. I de l’O de l’OFSPO du 26 oct. 2015, avec effet au 1er déc. 2015
+(RO 2015 4129).
+5
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+6
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+7
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
 
 1
 
@@ -88,17 +76,10 @@ RS 834.11
 
 Sport et activité physique
 
-suisse, Patinage sur glace, Rugby, Sports aquatiques, Sports équestres, Sports gymniques, Sports sur roulettes, Squash, Street-hockey, Tchoukball, Tennis, Tennis de
-table, Tir sportif, Triathlon, Unihockey et Volleyball.
-2 Les sports du groupe d’utilisateurs 2 sont: Alpinisme, Aviron, Canoë-kayak, Esca-
-
-lade sportive, Excursions à skis, Saut à skis, Ski, Ski de fond, Snowboard, Planche à
-voile et Voile.
-3 Le sport du groupe d’utilisateurs 3 est: Sport de camp/Trekking
 4 Les sports des groupes d’utilisateurs 4 et 5 sont les sports définis aux al. 1 à 3.
-5 Les sports du groupe d’utilisateurs 7 sont les sports définis aux al. 1 et 2 ainsi que:
+5 Les sports du groupe d’utilisateurs 7 sont les sports définis aux al. 1 et 2, le bia-
 
-Biathlon, Combiné nordique, Pentathlon et Sport handicap.
+thlon, le combiné nordique, le pentathlon et le sport handicap.8
 
 Section 2
 
@@ -116,9 +97,8 @@ disciplines. Ceux-ci sont régulièrement actualisés et publiés.
 2 Dans les cours J+S des groupes d’utilisateurs 1, 2, 4 et 5, il n’est possible de comp-
 
 tabiliser qu’une seule activité par jour.
-3 Le sport Sport de camp/Trekking est proposé exclusivement sous forme de camps
+3 Le sport de camp/trekking est proposé exclusivement sous forme de camps J+S.9
 
-J+S.
 Art. 4
 
 Autorisation d’exercer des activités J+S
@@ -126,26 +106,34 @@ Autorisation d’exercer des activités J+S
 1 Les activités J+S suivantes doivent, avant d’être réalisées, être autorisées par un
 
 expert J+S du sport concerné:
-a.
-
-toute excursion relevant du sport Alpinisme;
-
-b.
-
-toute excursion relevant du sport Excursions à skis;
-
-c.
-
-toute activité relevant du sport Sport de camp/Trekking dans les domaines
-ci-après soumis à des dispositions de sécurité particulières:
-1. «eau»,
-2. «hiver»,
-3. «montagne».
-
+a.10 toute excursion relevant des disciplines alpinisme et excursions à skis;
+b.11 …
+c.12 toute activité relevant du sport de camp/trekking dans les domaines ci-après
+soumis à des dispositions de sécurité particulières:
+1. montagne,
+2. eau,
+3. hiver.
 2 Les experts J+S qui octroient les autorisations visées à l’al. 1, let. c, doivent avoir
 suivi un module de formation continue spécifique.
 
+8
+9
+10
+11
+12
+
 2
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Abrogée selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, avec effet au 1er déc. 2015
+(RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
 
 Jeunesse et sport. O de l’OFSPO
 
@@ -157,23 +145,19 @@ Nombre minimal de participants dans les cours J+S
 
 1 Un cours est pris en compte dans une offre J+S si le nombre minimal de 3 enfants
 
-ou jeunes en âge de participer à J+S est atteint dans 80 % des activités J+S organisées dans ce cours, compétitions non comprises.4
+ou jeunes en âge de participer à J+S est atteint et que le nombre minimal d’activités
+défini aux art. 8, al. 2, et 9, al. 4, OPESp, est réalisé.13
 2 Un effectif minimum réduit, tel que l’autorise l’art. 5, al. 1, OPESp, reste réservé
 
 pour les cours du groupe d’utilisateurs 7.
-Art. 6
+Art. 614
 
-Nombre minimal de participants dans les camps J+S et interruption
-prématurée
+Subventions en cas d’interruption prématurée d’un camp J+S
 
-1 Un camp est pris en compte dans une offre J+S si le nombre minimal de 12 enfants
-
-ou jeunes en âge de participer à J+S est atteint dans 80 % des activités J+S organisées dans ce camp.
-2 Si un camp doit être interrompu prématurément pour des raisons liées à la sécurité
-
+Si un camp doit être interrompu prématurément pour des raisons liées à la sécurité
 ou à la santé des participants et n’atteint pas la durée minimale définie à l’art. 14
-OPESp ou si le nombre minimal des participants ne peut pas être respecté suite à une
-maladie ou à un accident, l’OFSPO définit les subventions de cas en cas conformément à l’art. 22 OESp.
+OPESp ou si le nombre minimal des participants ne peut pas être respecté en raison
+d’une maladie ou d’un accident, l’OFSPO détermine dans chaque cas les subventions allouées conformément à l’art. 22 OESp.
 Art. 7
 
 Subdivision des groupes
@@ -181,33 +165,13 @@ Subdivision des groupes
 L’organisateur n’a pas le droit de subdiviser un groupe qui s’entraîne ou dispute
 habituellement des compétitions ensemble et de l’annoncer au titre de cours J+S
 distinct pour obtenir des subventions supplémentaires.
-Art. 8
+Art. 815
 
-Offres J+S intégrant des enfants
+Interdiction de participation des enfants
 
-1 Les offres J+S réservées aux enfants peuvent être réalisées dans un seul sport J+S,
-
-dans plusieurs sports J+S avec un sport principal ou dans le sport J+S Allround; la
-nature de l’offre doit être communiquée en même temps que l’annonce.
-2 Dans le cadre d’offres J+S intégrant des enfants, aucune activité ne peut être orga-
-
-nisée dans le sport Sport de camp/Trekking dans les domaines soumis à des dispositions de sécurité particulières «eau», «hiver» et «montagne».
-3 Si un groupe comprenant des enfants participe à des compétitions, aucune subven-
-
-tion prévue à l’art. 46 OPESp n’est versée à ce groupe et les heures correspondantes
-ne peuvent pas être comptabilisées comme heures d’entraînement au sens de l’art. 44
-OPESp.
-
-4
-
-Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 5 sept. 2014, en vigueur depuis le
-1er oct. 2014 (RO 2014 2847).
-
-3
-
-415.011.2
-
-Sport et activité physique
+Dans le sport de camp/trekking, aucun enfant n’a le droit de participer aux activités
+dans les domaines soumis à des dispositions de sécurité particulières «montagne»,
+«eau» et «hiver».
 
 Section 3
 
@@ -227,6 +191,24 @@ Durée de la formation des cadres
 1 La durée de la formation de base et des formations continues est réglée comme
 
 suit:
+
+13
+14
+15
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+
+3
+
+415.011.2
+
+Sport et activité physique
+
 Niveaux de formation
 
 Durée totale de la formation
@@ -256,24 +238,20 @@ Moniteur: 3 à 8
 
 Moniteur: 1 à 6
 
-Spécialisation d’entraîneur
-de la relève J+S au niveau
-local
-
-Entraîneur: 3 à 6
+Spécialisation d’entraîneur de Entraîneur: 3 à 6
+la relève J+S au niveau local
 
 – Cours d’entraîneurs: 1 à 6
 – Formation continue: 1 à 4
 
 Spécialisation d’expert J+S
 
+–
+–
+–
+–
+
 Expert: 8 à 9
-
-–
-–
-–
-–
-
 Expert coach: 2
 
 Cours d’experts: 8 à 9
@@ -294,14 +272,7 @@ Offres concernant plusieurs sports et disciplines
 
 Les organisateurs de différentes offres de la formation des cadres peuvent réaliser
 ensemble certaines parties d’entre elles.
-
-4
-
-Jeunesse et sport. O de l’OFSPO
-
 Art. 12
-
-415.011.2
 
 Qualification
 
@@ -318,6 +289,8 @@ Réussite d’un cours ou d’un module
 
 1 Un cours ou un module J+S est réputé réussi lorsque le participant:
 
+4
+
 a.
 
 a participé à l’ensemble du cours ou du module, et
@@ -325,6 +298,10 @@ a participé à l’ensemble du cours ou du module, et
 b.
 
 a attesté qu’il dispose des compétences requises.
+
+Jeunesse et sport. O de l’OFSPO
+
+415.011.2
 
 2 L’organisateur de la formation des cadres décide, sur demande, des exceptions
 
@@ -377,21 +354,18 @@ l’al. 2, let. a et b, autorisent l’admission à une offre de formation des c
 4 Au cas où une appréciation au sens de l’al. 2, let. c, lui est fournie, la direction du
 
 sport décide si l’admission à une offre de formation des cadres supérieure est subordonnée à d’autres conditions.
-5
-
-415.011.2
-
-Sport et activité physique
 
 Section 4
 
 Moniteurs J+S
 
-Art. 15
+Art. 1516
 
-Reconnaissance des moniteurs J+S
+Reconnaissance de moniteurs J+S
 
 1 Les reconnaissances de moniteur J+S sont attribuées:
+
+16
 
 a.
 
@@ -403,136 +377,171 @@ b.
 dans le sport scolaire: pour le groupe cible des enfants ou le groupe cible des
 jeunes, ou
 
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+
+5
+
+415.011.2
 c.
-
-dans le sport des enfants.
-
-2 Dans les sports visés à l’art. 1, la reconnaissance est en outre attribuée par disci-
-
-pline.
-3 Dans le sport Allround, il n’est pas attribué de reconnaissance.
-
-Art. 16
-
-Reconnaissance de moniteur Sport scolaire
-
-La reconnaissance de moniteur Sport scolaire donne le droit de réaliser des activités
-destinées au groupe d’utilisateurs 5 dans les sports A énumérés à l’annexe 1 OPESp.
-Art. 17
-
-Reconnaissance de moniteur Sport des enfants
-
-La reconnaissance de moniteur Sport des enfants donne le droit de réaliser des
-activités destinées à des enfants dans les sports A énumérés à l’annexe 1 OPESp.
-Art. 18
-
-Reconnaissance supplémentaire de moniteur J+S
-
-1 Les moniteurs J+S Sport scolaire reconnus qui souhaitent exercer une activité de
-
-moniteur J+S dans l’un des sports A énumérés à l’annexe 1 OPESp pour des groupes
-d’utilisateurs autres que le groupe 5 ou dans le sport Natation peuvent demander la
-reconnaissance J+S dans le sport concerné pour leur groupe cible s’ils remplissent
-les conditions de participation au cours de moniteurs correspondant.
-2 Les moniteurs de sport militaire reconnus au sens de l’annexe 2, ch. 1, qui souhai-
-
-tent exercer une activité de moniteur J+S peuvent demander une reconnaissance de
-moniteur J+S pour le sport des jeunes dans les sports et les disciplines J+S énumérés
-à l’annexe 2, ch. 2.
-3 Les demandes formulées en vertu des al. 1 et 2 sont présentées à l’autorité canto-
-
-nale responsable de la réalisation de J+S par le coach J+S de l’organisation pour
-laquelle le moniteur exercera sa fonction dans le sport ou la discipline supplémentaire. L’autorité cantonale transmet les demandes à l’OFSPO en vue d’une décision.
-Art. 19
-
-Reconnaissance de moniteur J+S pour les experts J+S
-et les entraîneurs de la relève J+S
-
-1 Les experts J+S reconnus sont titulaires d’une reconnaissance de moniteur J+S
-
-dans leur sport ou leur discipline et dans leur groupe cible.
-6
-
-Jeunesse et sport. O de l’OFSPO
-
-415.011.2
-
-2 Les entraîneurs de la relève J+S reconnus sont titulaires d’une reconnaissance de
-
-moniteur J+S dans leur sport ou leur discipline pour autant qu’il s’agisse d’un sport
-A ou B au sens de l’annexe 1 OPESp ou d’une discipline au sens de l’art. 1.
-Art. 20
-
-Moniteur principal
-
-1 L’organisateur d’une offre J+S désigne, pour chaque cours J+S et chaque camp
-
-J+S, au moins un moniteur principal. Celui-ci doit avoir suivi les formations prescrites à l’annexe 3, colonne A.
-2 Un moniteur principal doit être présent en personne durant toutes les activités du
-
-cours J+S ou du camp J+S concerné.
-3 Les autres moniteurs J+S requis doivent avoir suivi les formations prescrites à
-
-l’annexe 3, colonne B.
-Art. 21
-
-Droit d’exercer la fonction de moniteur J+S dans des activités
-intégrant des jeunes (Sport des jeunes)
-
-1 Pour réaliser des activités J+S avec des jeunes, les moniteurs J+S doivent avoir
-
-suivi les formations visées à l’annexe 3 pour le groupe cible des jeunes.
-2 Dans les cours J+S intégrant des jeunes, des entraînements complémentaires du
-
-mental et de la condition physique peuvent être dispensés dans tous les sports par
-tous les moniteurs J+S ayant suivi une formation continue spécifique.
-Art. 22
-
-Droit d’exercer la fonction de moniteur J+S dans des activités
-intégrant des enfants (Sport des enfants)
-
-1 Pour réaliser des activités J+S avec des enfants dans un sport A conformément à
-
-l’annexe 1 OPESp, les moniteurs J+S doivent être titulaires d’une reconnaissance
-Sport des enfants.
-2 Pour réaliser des activités J+S avec des enfants dans un sport B, les moniteurs J+S
-
-doivent avoir suivi les formations visées à l’annexe 3 pour le groupe cible des
-enfants.
-3 Si, pour réaliser une activité J+S avec des enfants dans un sport B, le moniteur
-
-principal n’est titulaire que d’une reconnaissance Sport des enfants et qu’il n’a pas
-suivi, dans l’un des sports ou l’une des disciplines pratiqués, les formations visées à
-l’annexe 3, colonne A, on engagera au moins un moniteur J+S supplémentaire ayant
-suivi les formations manquantes précitées.
-Art. 23
-
-Droit d’exercer la fonction de moniteur J+S dans des activités
-associant des jeunes et des enfants
-
-Pour les activités J+S dans lesquelles des enfants et des jeunes s’entraînent ensemble, le moniteur principal doit remplir, seul ou conjointement avec un moniteur J+S
-engagé en sus, tant les conditions lui donnant le droit d’exercer sa fonction dans le
-Sport des jeunes définies à l’art. 21 que les conditions lui donnant le droit d’exercer
-sa fonction dans le Sport des enfants définies à l’art. 22, al. 1 et 2.
-7
-
-415.011.2
-Art. 24
 
 Sport et activité physique
 
-Droit d’exercer la fonction de moniteur J+S dans des activités
-relevant du sport Sport de camp/Trekking dans les domaines soumis
-à des disposition de sécurité particulières
+dans le sport pour enfants.
 
-1 Pour réaliser une activité J+S relevant du sport Sport de camp/Trekking dans les
+2 Dans les sports énumérés à l’annexe 1a OPESp, les reconnaissances sont attribuées
 
-domaines soumis à des dispositions de sécurité particulières, les moniteurs J+S
-doivent avoir suivi les formations visées à l’annexe 3 dans le domaine du Sport des
-jeunes.
-2 Si le moniteur principal n’a pas suivi toutes les formations visées à l’annexe 3,
-colonne A, on engagera au moins un moniteur J+S supplémentaire ayant suivi les
-formations manquantes précitées.
+au surplus par discipline.
+3 Aucune reconnaissance n’est attribuée pour le sport allround.
+4 Dans les disciplines escalade sportive sur rocher et escalade sportive sur mur
+
+artificiel (sports de montagne), seule la reconnaissance escalade sportive est attribuée.
+Art. 1617
+
+Reconnaissance de moniteur de sport scolaire
+
+1 La reconnaissance de moniteur de sport scolaire donne le droit de réaliser des
+
+activités dans les sports A énumérés à l’annexe 1 OPESp, les sports aquatiques et le
+triathlon.
+2 Les moniteurs J+S de sport scolaire reconnus qui souhaitent exercer une activité de
+
+moniteur J+S pour des groupes d’utilisateurs autres que les groupes 4 et 5 dans l’un
+des sports A énumérés à l’annexe 1 OPESp ou dans les sports aquatiques ou le
+triathlon peuvent demander la reconnaissance de moniteur J+S dans le sport
+concerné pour leur groupe cible s’ils remplissent les conditions de participation au
+cours de moniteurs correspondant.
+Art. 1718
+
+Reconnaissance de moniteur de sport des enfants
+
+1 La reconnaissance de moniteur J+S de sport des enfants requiert:
+
+a.
+
+la réussite d’une formation de moniteur J+S dans les sports A et B énumérés
+à l’annexe 1 OPESp pour le groupe cible des enfants;
+
+b.
+
+la réussite d’une formation spécifique au sport des enfants J+S.
+
+2 Elle donne le droit de réaliser des activités destinées à des enfants dans tous les
+
+sports A énumérés à l’annexe 1 OPESp.
+Art. 1819
+
+Reconnaissance supplémentaire de moniteur de sport militaire
+
+1 Les moniteurs de sport militaire reconnus au sens de l’annexe 2 qui souhaitent
+
+exercer une activité de moniteur J+S peuvent demander une reconnaissance de
+moniteur J+S pour le groupe cible des jeunes dans les sports A énumérés à
+l’annexe 1 OPESp, les sports aquatiques et le triathlon.
+2 Les demandes doivent être présentées à l’autorité cantonale responsable de la
+réalisation du programme J+S par le coach J+S de l’organisation pour laquelle le
+moniteur exercera sa fonction dans le sport ou la discipline supplémentaire.
+L’autorité cantonale transmet les demandes à l’OFSPO pour décision.
+17
+18
+19
+
+6
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+
+Jeunesse et sport. O de l’OFSPO
+
+Art. 1920
+
+415.011.2
+
+Reconnaissance de moniteur J+S pour les experts J+S et les
+entraîneurs de la relève J+S
+
+1 Les experts J+S reconnus doivent être titulaires d’une reconnaissance de moniteur
+
+J+S dans leur sport ou leur discipline et dans leur groupe cible.
+2 Les entraîneurs de la relève J+S reconnus doivent être titulaires d’une reconnais-
+
+sance de moniteur J+S dans leur sport ou leur discipline s’il s’agit d’un sport A ou B
+au sens de l’annexe 1 OPESp ou d’une discipline au sens de l’annexe 1a OPESp.
+Art. 2021
+
+Conditions à remplir pour diriger des activités J+S
+
+1 Pour diriger des activités réalisées dans le cadre de cours ou de camps J+S, les
+
+moniteurs J+S engagés doivent avoir suivi l’une des formations visées à l’annexe 3
+pour le groupe cible concerné. L’art. 17, al. 2, est réservé.
+2 Si un moniteur J+S ne possède pas toutes les formations requises pour diriger des
+
+activités J+S avec des enfants dans les sports B énumérés à l’annexe 1 OPESp, un
+moniteur J+S supplémentaire ayant suivi la formation requise doit être engagé.
+3 Si un moniteur J+S ne possède pas toutes les formations requises pour diriger des
+
+activités J+S dans lesquelles des enfants et des jeunes s’entraînent ensemble, un
+moniteur J+S supplémentaire ayant suivi la formation requise doit être engagé.
+4 Les moniteurs J+S requis en vertu des al. 2 ou 3 ne sont pas assimilés à des moni-
+
+teurs supplémentaires au sens de l’annexe 2 OPESp et aucun montant de base au
+sens de l’annexe 3, let. A, OPESp n’est alloué à ce titre.
+Art. 2122
+
+Chefs de cours et de camp
+
+1 Pour réaliser un camp pour le sport de camp/trekking, au moins un moniteur ayant
+
+suivi une formation complémentaire «chef de camp» doit être engagé.
+2 Pour
+
+réaliser des excursions dans les disciplines de l’alpinisme, de l’escalade
+sportive sur rocher et des excursions à skis (sports de montagne), au moins un moniteur ayant suivi une formation complémentaire «chef de cours» doit être engagé.
+Art. 2223
+
+Entraînements complémentaires du mental
+et de la condition physique
+
+Des entraînements complémentaires du mental et de la condition physique peuvent
+être dispensés dans des cours J+S par les personnes suivantes:
+a.
+20
+21
+22
+23
+
+moniteurs J+S ayant suivi une formation continue spécifique;
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+
+7
+
+415.011.2
+
+Sport et activité physique
+
+b.
+
+moniteurs J+S n’ayant pas suivi de formation continue spécifique dans les
+sports J+S dans lesquels ils sont titulaires d’une reconnaissance de moniteur;
+
+c.
+
+entraîneurs de la relève J+S ayant suivi une formation continue spécifique.
+
+Art. 23 et 2424
 
 Section 5
 
@@ -545,32 +554,13 @@ de la relève J+S
 
 En remplissant leur obligation de formation continue, les entraîneurs de la relève
 J+S remplissent aussi l’obligation de formation continue attachée à leur reconnaissance de moniteur J+S.
-Art. 26
+Art. 2625
 
 Droit d’exercer la fonction d’entraîneur de la relève J+S
 
-1 Pour chaque cours J+S, l’organisateur d’une offre de promotion de la relève J+S
-
-désigne au moins un moniteur principal ayant suivi les formations visées à l’annexe
-3, colonne A, et titulaire de l’une des reconnaissances suivantes:
-a.
-
-Entraîneur de la relève J+S;
-
-b.
-
-Moniteur J+S.
-
-2 Les moniteurs principaux doivent être présents en personne durant toutes les activi-
-
-tés du cours J+S concerné.
-3 Les autres entraîneurs de la relève J+S requis doivent avoir suivi les formations
-
-visées à l’annexe 3, colonne B.
-4 Dans les cours J+S intégrant des jeunes, des entraînements complémentaires du
-
-mental et de la condition physique peuvent être dispensés dans tous les sports par
-tous les entraîneurs de la relève J+S ayant suivi une formation continue spécifique.
+Les entraîneurs de la relève J+S des niveaux national, régional et local ont le droit de
+diriger des activités relevant de la promotion de la relève J+S dans tous les sports et
+toutes les disciplines.
 
 Section 6
 
@@ -584,13 +574,6 @@ Obligation de formation continue incombant aux experts J+S
 
 teurs J+S, les experts J+S remplissent aussi l’obligation de formation continue
 attachée à leur reconnaissance de moniteur J+S.
-
-8
-
-Jeunesse et sport. O de l’OFSPO
-
-415.011.2
-
 2 A travers leur engagement dans une formation et une formation continue d’experts
 
 J+S, les experts J+S remplissent aussi l’obligation de formation continue attachée à
@@ -606,15 +589,28 @@ des moniteurs J+S
 
 1 Dans les offres suivantes de la formation et de la formation continue des moniteurs
 
-J+S, le nombre maximum de participants par expert J+S est, par dérogation,
+J+S, le nombre maximum de participants par expert J+S est, par dérogation:
+24
+25
+
+8
+
+Abrogés par le ch. I de l’O de l’OFSPO du 26 oct. 2015, avec effet au 1er déc. 2015
+(RO 2015 4129).
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+
+Jeunesse et sport. O de l’OFSPO
+
+415.011.2
+
 a.
 
-de 12 dans les sports Aviron, Canoë-kayak, Escalade sportive, Planche à
-voile, Ski, Snowboard, Sport de camp/Trekking, Voile;
+de douze pour l’aviron, le canoë-kayak, la planche à voile, le ski, le snowboard, le sport de camp/trekking, la voile et l’escalade sportive;
 
 b.
 
-de 6 dans les sports Alpinisme et Excursions à ski.
+de six pour l’alpinisme et les excursions à skis (sports de montagne).26
 
 2 Les experts J+S engagés dans une offre de la formation des cadres peuvent être
 
@@ -629,11 +625,7 @@ Droit aux indemnités pour perte de gain
 Art. 29
 1 Il est versé une indemnité au sens de l’art. 1a, al. 4, de la loi du 25 septembre 1952
 
-sur les allocations pour perte de gain5 pour la participation aux cours et aux modules
-de la formation des cadres J+S suivants:
-
-5
-
+sur les allocations pour perte de gain27 pour la participation aux cours et aux modules de la formation des cadres J+S suivants:
 a.
 
 cours de moniteurs J+S réalisés par l’OFSPO ou par les cantons;
@@ -667,14 +659,6 @@ Macolin permettant d’obtenir le titre d’«entraîneur de sport de performanc
 avec brevet fédéral» ou le titre d’«entraîneur de sport d’élite avec examen
 professionnel supérieur», à raison de 6 jours par cours au maximum.
 
-RS 834.1
-
-9
-
-415.011.2
-
-Sport et activité physique
-
 2 Les offres de formation des cadres J+S qui font partie de filières de formation
 
 d’institutions de formation cantonales et qui sont réalisées par ces dernières ne
@@ -684,7 +668,20 @@ l’al. 1.
 
 risées à exercer une activité de cadre J+S en vertu de l’art. 21, al. 2, OPESp.
 
+26
+27
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
+RS 834.1
+
+9
+
+415.011.2
+
 Section 8
+
+Sport et activité physique
 
 Disposition finale
 
@@ -758,7 +755,7 @@ Cours de coachs
 
 Jeunesse et sport. O de l’OFSPO
 
-Annexe 2
+Annexe 228
 (art. 18, al. 2)
 
 Moniteurs de sport militaire
@@ -803,16 +800,20 @@ pendant leur instruction de base
 pour devenir militaires de
 carrière. Of sport des GU/C trp.
 Of carr spéc/sof carr spéc si
-nécessaire. Enseignants spécialisés si nécessaire.
+nécessaire. Enseignants
+spécialisés si nécessaire.
 
 Moniteur de sport
 militaire 3 (MSM 3)
 
 Responsable de l’instruction des
-MSM 1 dans les stages de formation de l’école des sous-officiers de carrière (ESCA), dans
-les stages de formation des officiers et dans l’ER des sportifs
-d’élite. Dispense de l’instruction
-du sport à l’académie militaire
+MSM 1 dans les stages de
+formation de l’école des sousofficiers de carrière (ESCA),
+dans les stages de formation des
+officiers et dans l’ER des
+sportifs d’élite. Dispense de
+l’instruction du sport à
+l’académie militaire
 (ACAMIL).
 
 Of carr/sof carr qui ont suivi
@@ -821,12 +822,21 @@ l’OFSPO et qui sont titulaires
 du brevet SSS II.
 
 Moniteurs de sport
-Responsables de l’accomplissemilitaire, experts
-ment du sport dans les formaResponsables sportifs de tions d’application.
+Responsables de
+militaire, experts
+l’accomplissement du sport dans
+Responsables sportifs de les formations d’application.
 la FOAP
 
 Sof carr (exp MSM)
 Brevet SSS II
+
+2. …
+
+28
+
+Mise à jour selon le ch. II al. 1 de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4129).
 
 13
 
@@ -834,307 +844,330 @@ Brevet SSS II
 
 Sport et activité physique
 
-2. Reconnaissances complémentaires pour les moniteurs de sport militaire
-Athlétisme, Badminton, Balle à la corbeille (Sports gymniques), Balle au poing
-(Sports gymniques), Baseball/Softball, Basketball, Course d’orientation, Curling,
-Cyclisme, Danse sportive, Football, Golf, Gymnastique (Sports gymniques), Gymnastique artistique (Sports gymniques), Gymnastique rythmique (Sports gymniques),
-Gymnastique aux agrès (Sports gymniques), Gymnastique et danse, Handball,
-Hockey inline (Sports sur roulettes), Hockey sur gazon, Hockey sur glace, Hornuss,
-Natation (Sports aquatiques), Natation synchronisée (Sports aquatiques), Natation de
-sauvetage (Sports aquatiques), Patinage artistique sur glace (Patinage sur glace),
-Patinage artistique sur roulettes (Sports sur roulettes), Patinage de vitesse sur glace
-(Patinage sur glace), Patinage de vitesse sur roulettes (Sports sur roulettes), Patinage
-synchronisé sur glace (Patinage sur glace), Plongée libre (Sports aquatiques), Plongeon (Sports aquatiques), Rhönrad (Sports gymniques), Rink-hockey, (Sports sur
-roulettes), Rugby, Sport de camp/Trekking, Squash, Street-hockey, Tchoukball,
-Tennis, Tennis de table, Triathlon, Unihockey, Volleyball, Waterpolo (Sports aquatiques).
+Annexe 329
+(art. 20)
 
-14
+Formations requises pour les moniteurs J+S
+1. Exigences de formation
+Tout moniteur J+S engagé pour diriger des activités dans les sports et les disciplines
+suivants doit avoir suivi une des formations mentionnées ci-après:
+Sport/Discipline
 
-415.011.2
-
-Jeunesse et sport. O de l’OFSPO
-
-Annexe 3
-(art. 20 à 24, et 26)
-
-Formations requises pour les moniteurs J+S et les
-entraîneurs de la relève J+S
-Activité
-
-A) Formation requise pour les moniteurs principaux (alternatives)
-
-B) Formation requise pour les moniteurs supplémentaires (alternatives)
+Formation requise
 
 Alpinisme
+
+Alpinisme (sports de montagne), escalade sportive (sports de
+montagne) ou excursions à skis (sports de montagne)
+Arbalète (tir sportif), arc (tir sportif), carabine (tir sportif) ou pistolet
+(tir sportif)
+Arbalète (tir sportif), arc (tir sportif), carabine (tir sportif) ou pistolet
+(tir sportif)
+Athlétisme ou gymnastique (sports gymniques)
+Aviron
+Badminton
+Balle à la corbeille (sports gymniques), balle au poing (sports
+gymniques), gymnastique (sports gymniques), gymnastique artistique (sports gymniques), gymnastique rythmique (sports gymniques), gymnastique aux agrès (sports gymniques), rhönrad (sports
+gymniques) ou trampoline (sports gymniques)
+Balle à la corbeille (sports gymniques), balle au poing (sports
+gymniques), gymnastique (sports gymniques), gymnastique artistique (sports gymniques), gymnastique rythmique (sports gymniques), gymnastique aux agrès (sports gymniques), rhönrad (sports
+gymniques) ou trampoline (sports gymniques)
+Baseball/Softball
+Basketball
+Canoë-kayak
+Arbalète (tir sportif), arc (tir sportif), carabine (tir sportif) ou pistolet
+(tir sportif)
+Course d’orientation, cyclisme ou ski de fond
+Curling
+Cyclisme
+Danse sportive, gymnastique (sports gymniques), gymnastique
+rythmique (sports gymniques) ou gymnastique et danse
+Equitation (sports équestres)
+Alpinisme (sports de montagne), escalade sportive (sports de montagne) ou excursions à skis (sports de montagne)
+Escrime
+
 Arbalète
-
-Alpinisme avec complément
-«chef de cours»
-Arbalète (Tir sportif)
-
 Arc
-
-Arc (Tir sportif)
-
 Athlétisme
-
-Athlétisme
-
 Aviron
 Badminton
 Balle à la corbeille
 
-Aviron
-Badminton
-Balle à la corbeille (Sports
-gymniques), Balle au poing
-(Sports gymniques), Gymnastique (Sports gymniques)
-
 Balle au poing
 
-Balle à la corbeille (Sports
-gymniques), Balle au poing
-(Sports gymniques), Gymnastique (Sports gymniques)
-
 Baseball/Softball
 Basketball
-Biathlon*
-
-Baseball/Softball
-Basketball
-Carabine (Tir sportif),
-Ski de fond
 Canoë-kayak
-Canoë-kayak avec complément
-«eaux vives»
+Carabine
+Course d’orientation
+Curling
+Cyclisme
+Danse sportive
+Equitation
+Escalade sportive
+Escrime
 
-Alpinisme, Escalade sportive,
+29
+
+14
+
+Nouvelle teneur selon le ch. II al.2 de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis
+le 1er déc. 2015 (RO 2015 4129).
+
+Jeunesse et sport. O de l’OFSPO
+
+Sport/Discipline
+
+415.011.2
+
+Formation requise
+
 Excursions à skis
-Arbalète (Tir sportif), Arc (Tir
-sportif), Carabine (Tir sportif),
-Pistolet (Tir sportif)
-Arbalète (Tir sportif), Arc (Tir
-sportif), Carabine (Tir sportif),
-Pistolet (Tir sportif)
-Athlétisme, Gymnastique
-(Sports gymniques)
-Aviron
-Badminton
-Balle à la corbeille (Sports
-gymniques), Balle au poing
-(Sports gymniques), Gymnastique (Sports gymniques), Gymnastique artistique (Sports
-gymniques), Gymnastique
-rythmique (Sports gymniques),
-Gymnastique aux agrès (Sports
-gymniques), Rhönrad (Sports
-gymniques), Trampoline (Sports
-gymniques)
-Balle à la corbeille (Sports
-gymniques), Balle au poing
-(Sports gymniques), Gymnastique (Sports gymniques), Gymnastique artistique (Sports
-gymniques), Gymnastique
-rythmique (Sports gymniques),
-Gymnastique aux agrès (Sports
-gymniques), Rhönrad (Sports
-gymniques), Trampoline (Sports
-gymniques)
-Baseball/Softball
-Basketball
-Carabine (Tir sportif),
-Ski de fond
-Canoë-kayak
-Canoë-kayak avec complément
-«eaux vives»
 
-Canoë-kayak
-Canoë-kayak
-«eaux vives»
+Alpinisme (sports de montagne), escalade sportive (sports de montagne) ou excursions à skis (sports de montagne)
+Football
+Football
+Golf
+Golf
+Gymnastique
+Athlétisme, balle à la corbeille (sports gymniques), balle au poing
+(sports gymniques), baseball/softball, basketball, danse sportive,
+football, gymnastique (sports gymniques), gymnastique artistique
+(sports gymniques), gymnastique rythmique (sports gymniques),
+gymnastique aux agrès (sports gymniques), gymnastique et danse,
+handball, jeux nationaux, rhönrad (sports gymniques), tchoukball,
+trampoline (sports gymniques), unihockey ou volleyball
+Gymnastique artistique Balle à la corbeille (sports gymniques), balle au poing (sports
+gymniques), gymnastique (sports gymniques), gymnastique artistique (sports gymniques), gymnastique rythmique (sports gymniques), gymnastique aux agrès (sports gymniques), rhönrad (sports
+gymniques) ou trampoline (sports gymniques)
+Gymnastique rythmique Balle à la corbeille (sports gymniques), balle au poing (sports
+gymniques), danse sportive, gymnastique artistique (sports gymniques), gymnastique rythmique (sports gymniques), gymnastique
+aux agrès (sports gymniques), gymnastique et danse, rhönrad (sports
+gymniques) ou trampoline (sports gymniques)
+Gymnastique aux agrès Balle à la corbeille (sports gymniques), balle au poing (sports
+gymniques), gymnastique (sports gymniques), gymnastique artistique (sports gymniques), gymnastique rythmique (sports gymniques), gymnastique aux agrès (sports gymniques), rhönrad (sports
+gymniques) ou trampoline (sports gymniques)
+Gymnastique et danse
+Danse sportive, gymnastique (sports gymniques), gymnastique et
+danse ou gymnastique rythmique (sports gymniques)
+Handball
+Handball
+Hockey inline
+Hockey inline (sports sur roulettes), hockey sur glace, patinage
+artistique sur roulettes (sports sur roulettes), patinage de vitesse sur
+roulettes (sports sur roulettes) ou rink-hockey (sports sur roulettes)
+Hockey sur gazon
+Hockey sur gazon
+Hockey sur glace
+Hockey sur glace
+Hornuss
+Hornuss
+Jeux nationaux
+Gymnastique (sports gymniques), jeux nationaux, lutte ou lutte
+suisse
+Judo
+Judo ou ju-jitsu
+Ju-Jitsu
+Judo ou ju-jitsu
+Karaté
+Karaté
+Lutte
+Lutte
+Lutte suisse
+Jeux nationaux ou lutte suisse
+Natation
+Natation (sports aquatiques), natation synchronisée (sports aquatiques), natation de sauvetage (sports aquatiques), plongée libre
+(sports aquatiques), plongeon (sports aquatiques) ou waterpolo
+(sports aquatiques)
+Natation synchronisée
+Natation (sports aquatiques), natation synchronisée (sports aquatiques), natation de sauvetage (sports aquatiques), plongée libre
+(sports aquatiques), plongeon (sports aquatiques) ou waterpolo
+(sports aquatiques)
 
 15
 
 415.011.2
 
+Sport/Discipline
+
+Natation de sauvetage
+
 Sport et activité physique
 
-Activité
+Formation requise
 
-A) Formation requise pour les moniteurs principaux (alternatives)
-
-B) Formation requise pour les moniteurs supplémentaires (alternatives)
-
-Canoë-kayak
-«excursions»
-
-Canoë-kayak avec complément
-«eaux vives», Canoë-kayak avec
-complément «excursions»
-Carabine (Tir sportif)
-
-Canoë-kayak avec complément
-«eaux vives», Canoë-kayak avec
-complément «excursions»
-Arbalète (Tir sportif), Arc
-(Tir sportif), Carabine
-(Tir sportif), Pistolet
-(Tir sportif)
-Saut à skis, Ski de fond
-Course d’orientation,
+Natation (sports aquatiques), natation synchronisée (sports aquatiques), natation de sauvetage (sports aquatiques), plongée libre
+(sports aquatiques), plongeon (sports aquatiques) ou waterpolo
+(sports aquatiques)
+Gymnastique et danse, patinage artistique sur glace (patinage sur
+Patinage artistique
+glace) ou patinage synchronisé sur glace (patinage sur glace)
+sur glace
+Patinage artistique
+Hockey inline (sports sur roulettes), patinage artistique sur roulettes
+sur roulettes
+(sports sur roulettes), patinage de vitesse sur roulettes (sports sur
+roulettes) ou rink-hockey (sports sur roulettes)
+Patinage de vitesse
+Patinage de vitesse sur glace (patinage sur glace) ou patinage de
+sur glace
+vitesse sur roulettes (sports sur roulettes)
+Patinage de vitesse
+Hockey inline (sports sur roulettes), rink-hockey (sports sur rousur roulettes
+lettes), patinage artistique sur roulettes (sports sur roulettes) ou
+patinage de vitesse sur roulettes (sports sur roulettes)
+Patinage synchronisé
+Gymnastique et danse, patinage artistique sur glace (patinage sur
+sur glace
+glace) ou patinage synchronisé sur glace (patinage sur glace)
+Pistolet
+Arbalète (tir sportif), arc (tir sportif), carabine (tir sportif) ou pistolet
+(tir sportif)
+Planche à voile
+Planche à voile
+Plongée libre
+Natation (sports aquatiques), natation synchronisée (sports aquatiques), natation de sauvetage (sports aquatiques), plongée libre
+(sports aquatiques), plongeon (sports aquatiques) ou waterpolo
+(sports aquatiques)
+Plongeon
+Natation (sports aquatiques), natation synchronisée (sports aquatiques), natation de sauvetage (sports aquatiques), plongée libre
+(sports aquatiques), plongeon (sports aquatiques) ou waterpolo
+(sports aquatiques)
+Rhönrad
+Balle à la corbeille (sports gymniques), balle au poing (sports
+gymniques), gymnastique (sports gymniques), gymnastique artistique (sports gymniques), gymnastique rythmique (sports gymniques), gymnastique aux agrès (sports gymniques), rhönrad (sports
+gymniques) ou trampoline (sports gymniques)
+Rink-hockey
+Hockey inline (sports sur roulettes), patinage artistique sur roulettes
+(sports sur roulettes), patinage de vitesse sur roulettes (sports sur
+roulettes) ou rink-hockey (sports sur roulettes)
+Rugby
+Rugby
+Saut à skis
+Saut à skis
+Ski
+Ski, Snowboard
 Ski de fond
-Curling
-Cyclisme
-Danse sportive, Gymnastique
-(Sports gymniques), Gymnastique rythmique (Sports gymniques), Gymnastique et danse
-Equitation (Sports équestres)
-Alpinisme, Escalade sportive,
-Excursions à skis
-
-Carabine
-
-Combiné nordique*
-Course d’orientation
-Curling
-Cyclisme
-Danse sportive
-
-Equitation
-Escalade sportive
-
-Escrime
-Excursions à skis
-Football
-Golf
-Gymnastique
+Ski de fond
+Snowboard
+Ski ou snowboard
+Sport de camp/Trekking Sport de camp/Trekking
+Squash
+Squash
+Street-hockey
+Street-hockey
+Tchoukball
+Tchoukball
+Tennis
+Tennis
+Tennis de table
+Tennis de table
+Trampoline
+Trampoline (sports gymniques) ou une des reconnaissances J+S
+avec le complément «trampoline»
 
 16
-
-Saut à skis, Ski de fond
-Course d’orientation,
-Ski de fond
-Curling
-Cyclisme
-Danse sportive
-
-Equitation (Sports équestres)
-Alpinisme avec complément
-«chef de cours», Escalade
-sportive avec compléments
-«chef de cours»
-Escrime
-Excursions à skis avec complément «chef de cours»
-Football
-Golf
-Balle à la corbeille (Sports
-gymniques), Balle au poing
-(Sports gymniques), Gymnastique (Sports gymniques)
-
-Escrime
-Alpinisme, Escalade sportive,
-Excursions à skis
-Football
-Golf
-Athlétisme, Balle à la corbeille
-(Sports gymniques), Balle au
-poing (Sports gymniques),
-Baseball/Softball, Basketball,
-Danse sportive, Football,
-Gymnastique (Sports gymniques), Gymnastique artistique
-(Sports gymniques), Gymnastique rythmique (Sports gymniques), Gymnastique aux agrès
-(Sports gymniques), Gymnastique et danse, Handball, Jeux
-nationaux, Rhönrad (Sports
-gymniques), Tchoukball,
-Trampoline (Sports gymniques),
-Unihockey, Volleyball
 
 Jeunesse et sport. O de l’OFSPO
 
 415.011.2
 
-Activité
+Sport/Discipline
 
-A) Formation requise pour les moniteurs principaux (alternatives)
+Formation requise
 
-B) Formation requise pour les moniteurs supplémentaires (alternatives)
+Triathlon
+Unihockey
+Voile
+Volleyball
+Voltige
+Waterpolo
 
-Gymnastique artistique
+Athlétisme, cyclisme, natation (sports aquatiques) ou triathlon
+Unihockey
+Voile
+Volleyball
+Equitation (sports équestres) ou voltige (sports équestres)
+Natation (sports aquatiques), natation synchronisée (sports aquatiques), natation de sauvetage (sports aquatiques), plongée libre
+(sports aquatiques), plongeon (sports aquatiques) ou waterpolo
+(sports aquatiques)
 
-Gymnastique artistique (Sports
-gymniques), Gymnastique aux
-agrès (Sports gymniques)
+2. Formations complémentaires requises
+Pour diriger des activités spécifiques dans les sports suivants, au moins un moniteur
+J+S ayant suivi les formations complémentaires mentionnées, en plus de celle prescrite au ch. 1, doit être engagé:
+Sport
 
-Gymnastique rythmique
+Activité spécifique
 
-Gymnastique rythmique
-(Sports gymniques)
+Formation complémentaire requise
 
-Gymnastique aux agrès
+Canoë-kayak
 
-Gymnastique artistique (Sports
-gymniques), Gymnastique aux
-agrès (Sports gymniques)
+Descentes de rivières d’eaux
+vives présentant un degré de
+difficulté égal ou inférieur à II
+(excursions)
 
-Gymnastique et danse
+Canoë-kayak avec complément
+«excursions» ou Canoë-kayak avec
+complément «eaux vives»
 
-Gymnastique et danse
+Canoë-kayak
 
-Handball
-Hockey inline
+Descentes de rivières d’eaux
+vives présentant un degré de
+difficulté supérieur à II (eaux
+vives)
+Excursions avec bivouac
+au-dessus de la limite forestière,
+présentant un degré de difficulté
+égal ou inférieur à T3
+– Activités en rivières d’eaux
+vives présentant un degré de
+difficulté égal ou inférieur II
+en embarcation ouverte ou
+en radeau
+– Trekkings en rivière difficiles
+– Descentes de rivière à la nage
+difficiles
+– Surf en rivière
+– Camps d’hiver dans une
+région isolée sans garantie
+d’accès en hiver
+– Bivouacs sous tente, dans
+un igloo, etc. sans abri en dur
+bénéficiant d’un accès garanti
+en hiver
+– Randonnées à raquettes,
+difficiles ou longues
 
-Handball
-Hockey inline (Sports sur
-roulettes), Rink-hockey
-(Sports sur roulettes)
+Canoë-kayak avec complément
+«eaux vives»
 
-Hockey sur gazon
-Hockey sur glace
-Hornuss
-Jeux nationaux
+Sport de camp/
+Trekking
+Sport de camp/
+Trekking
 
-Hockey sur gazon
-Hockey sur glace
-Hornuss
-Jeux nationaux
+Sport de camp/
+Trekking
 
-Balle à la corbeille (Sports gymniques), Balle au poing (Sports
-gymniques), Gymnastique
-(Sports gymniques), Gymnastique artistique (Sports gymniques), Gymnastique rythmique
-(Sports gymniques), Gymnastique aux agrès (Sports gymniques), Rhönrad (Sports gymniques), Trampoline (Sports
-gymniques)
-Balle à la corbeille (Sports
-gymniques), Balle au poing
-(Sports gymniques), Danse
-sportive, Gymnastique (Sports
-gymniques), Gymnastique
-artistique (Sports gymniques),
-Gymnastique rythmique (Sports
-gymniques), Gymnastique aux
-agrès (Sports gymniques),
-Gymnastique et danse, Rhönrad
-(Sports gymniques), Trampoline
-(Sports gymniques)
-Balle à la corbeille (Sports
-gymniques), Balle au poing
-(Sports gymniques), Gymnastique (Sports gymniques), Gymnastique artistique (Sports
-gymniques), Gymnastique
-rythmique (Sports gymniques),
-Gymnastique aux agrès (Sports
-gymniques), Rhönrad (Sports
-gymniques), Trampoline (Sports
-gymniques)
-Danse sportive, Gymnastique
-(Sports gymniques), Gymnastique rythmique (Sports gymniques), Gymnastique et danse
-Handball
-Hockey inline (Sports sur
-roulettes), Hockey sur glace,
-Patinage artistique sur roulettes
-(Sports sur roulettes), Patinage
-de vitesse sur roulettes (Sports
-sur roulettes), Rink-hockey
-(Sports sur roulettes)
-Hockey sur gazon
-Hockey sur glace
-Hornuss
-Gymnastique (Sports gymniques), Jeux nationaux, Lutte,
-Lutte suisse
+Voile
+
+Direction d’un groupe de navigateurs sur dériveurs
+
+Sport de camp/Trekking avec
+complément domaine soumis à des
+dispositions de sécurité particulières «montagne»
+Sport de camp/Trekking avec
+complément domaine soumis à des
+dispositions de sécurité particulières «eau»
+
+Sport de camp/Trekking avec
+complément domaine soumis à des
+dispositions de sécurité particulières «hiver»
+
+Voile avec complément «dériveur»
 
 17
 
@@ -1142,328 +1175,16 @@ Lutte suisse
 
 Sport et activité physique
 
-Activité
+Sport
 
-A) Formation requise pour les moniteurs principaux (alternatives)
+Activité spécifique
 
-B) Formation requise pour les moniteurs supplémentaires (alternatives)
+Formation complémentaire requise
 
-Judo
-Ju-Jitsu
-Karaté
-Lutte
-Lutte suisse
-Natation
+Voile
 
-Patinage artistique sur
-glace
+Direction d’un groupe de navigateurs sur yachts
 
-Judo, Ju-Jitsu
-Judo, Ju-Jitsu
-Karaté
-Lutte
-Lutte suisse
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Patinage artistique sur glace
-(Patinage sur glace)
-
-Patinage artistique
-sur roulettes
-
-Patinage artistique sur roulettes
-(Sports sur roulettes)
-
-Patinage de vitesse sur
-glace
-
-Patinage de vitesse sur glace
-(Patinage sur glace)
-
-Patinage de vitesse
-sur roulettes
-
-Patinage de vitesse sur roulettes
-(Sports sur roulettes)
-
-Judo, Ju-Jitsu
-Judo, Ju-Jitsu
-Karaté
-Lutte
-Jeux nationaux, Lutte suisse
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Gymnastique et danse, Patinage
-artistique sur glace (Patinage sur
-glace), Patinage synchronisé sur
-glace (Patinage sur glace)
-Hockey inline (Sports sur
-roulettes), Patinage artistique
-sur roulettes (Sports sur roulettes), Patinage de vitesse sur
-roulettes (Sports sur roulettes),
-Rink-hockey (Sports sur roulettes)
-Patinage de vitesse sur glace
-(Patinage sur glace), Patinage de
-vitesse sur roulettes (Sports sur
-roulettes)
-Hockey inline (Sports sur
-roulettes), Patinage artistique
-sur roulettes (Sports sur roulettes), Patinage de vitesse sur
-roulettes (Sports sur roulettes),
-Rink-hockey (Sports sur roulettes)
-
-Natation synchronisée
-
-Natation de sauvetage
+Voile avec complément «yacht»
 
 18
-
-Jeunesse et sport. O de l’OFSPO
-
-415.011.2
-
-Activité
-
-A) Formation requise pour les moniteurs principaux (alternatives)
-
-B) Formation requise pour les moniteurs supplémentaires (alternatives)
-
-Patinage synchronisé
-sur glace
-
-Patinage synchronisé sur glace
-(Patinage sur glace)
-
-Pentathlon*
-
-Athlétisme, Equitation (Sports
-équestres), Escrime, Natation
-(Sports aquatiques), Pistolet
-(Tir sportif)
-Pistolet (Tir sportif)
-
-Gymnastique et danse, Patinage
-artistique sur glace (Patinage sur
-glace), Patinage synchronisé sur
-glace (Patinage sur glace)
-Athlétisme, Equitation (Sports
-équestres), Escrime, Natation
-(Sports aquatiques), Pistolet
-(Tir sportif)
-Arbalète (Tir sportif), Arc (Tir
-sportif), Carabine (Tir sportif),
-Pistolet (Tir sportif)
-Planche à voile
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Balle à la corbeille (Sports
-gymniques), Balle au poing
-(Sports gymniques), Gymnastique (Sports gymniques), Gymnastique artistique (Sports
-gymniques), Gymnastique
-rythmique (Sports gymniques),
-Gymnastique aux agrès (Sports
-gymniques), Rhönrad (Sports
-gymniques), Trampoline (Sports
-gymniques)
-Hockey inline (Sports sur
-roulettes), Patinage artistique
-sur roulettes (Sports sur roulettes), Patinage de vitesse sur
-roulettes (Sports sur roulettes),
-Rink-hockey (Sports sur roulettes)
-Rugby
-Saut à skis
-Ski, Snowboard
-Ski de fond
-Ski, Snowboard
-Squash
-Street-hockey
-
-Pistolet
-Planche à voile
-Plongée libre
-
-Plongeon (Sports
-aquatiques)
-
-Rhönrad
-
-Planche à voile
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-Gymnastique artistique (Sports
-gymniques), Gymnastique aux
-agrès (Sports gymniques),
-Rhönrad (Sports gymniques),
-Trampoline (Sports gymniques)
-
-Rink-hockey
-
-Hockey inline (Sports sur
-roulettes), Rink-hockey
-(Sports sur roulettes)
-
-Rugby
-Saut à skis
-Ski
-Ski de fond
-Snowboard
-Squash
-Street-hockey
-
-Rugby
-Saut à skis
-Ski, Snowboard
-Ski de fond
-Ski, Snowboard
-Squash
-Street-hockey
-
-19
-
-415.011.2
-
-Sport et activité physique
-
-Activité
-
-A) Formation requise pour les moniteurs principaux (alternatives)
-
-B) Formation requise pour les moniteurs supplémentaires (alternatives)
-
-Sport de camp/Trekking
-
-Sport de camp/Trekking
-
-Sport de
-camp/Trekking, domaine soumis à des dispositions de sécurité particulières «eau»
-Sport de
-camp/Trekking, domaine soumis à des dispositions de sécurité particulières «hiver»
-Sport de
-camp/Trekking, domaine soumis à des dispositions de sécurité particulières «montagne»
-Sport handicap*
-Tchoukball
-Tennis
-Tennis de table
-Trampoline
-
-Sport de camp/Trekking avec
-complément «chef de camp»
-Sport de camp/Trekking avec
-compléments «chef de camp» et
-domaine soumis à des dispositions de sécurité particulières
-«eau»
-Sport de camp/Trekking avec
-compléments «chef de camp» et
-domaine soumis à des dispositions de sécurité particulières
-«hiver»
-Sport de camp/Trekking avec
-compléments «chef de camp» et
-domaine soumis à des dispositions de sécurité particulières
-«montagne»
-Sport handicap
-Tchoukball
-Tennis
-Tennis de table
-Trampoline (Sports gymniques)
-
-Triathlon
-
-Triathlon
-
-Unihockey
-Voile
-Voile «dériveur»
-
-Unihockey
-Voile
-Voile avec complément
-«dériveur»
-Voile avec complément «yacht»
-Volleyball
-Voltige (Sports équestres)
-
-Voile «yacht»
-Volleyball
-Voltige
-Waterpolo (Sports
-aquatiques)
-
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-
-Sport de camp/Trekking
-
-Sport de camp/Trekking
-
-Sport de camp/Trekking
-
-Sport handicap
-Tchoukball
-Tennis
-Tennis de table
-Trampoline (Sports gymniques),
-toutes les reconnaissances J+S
-avec le complément «trampoline»
-Athlétisme, Cyclisme, Natation
-(Sports aquatiques), Triathlon
-Unihockey
-Voile
-Voile
-Voile
-Volleyball
-Equitation (Sports équestres),
-Voltige (Sports équestres)
-Natation (Sports aquatiques),
-Natation synchronisée (Sports
-aquatiques), Natation de sauvetage (Sports aquatiques), Plongée libre (Sports aquatiques),
-Plongeon (Sports aquatiques),
-Waterpolo (Sports aquatiques)
-
-* Sport proposé uniquement dans la promotion de la relève J+S.
-
-20

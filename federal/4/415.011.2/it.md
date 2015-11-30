@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/463"
 title: "Ordinanza dell'UFSPO del 12 luglio 2012 concernente «Gioventù e Sport» (O-G+S-UFSPO)"
 short: "O-G+S-UFSPO"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20141001-it-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-463-20151201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente «Gioventù e Sport»
 415.011.2
 
 (O-G+S-UFSPO)
-del 12 luglio 2012 (Stato 1° ottobre 2014)
+del 12 luglio 2012 (Stato 1° dicembre 2015)
 
 L’Ufficio federale dello sport (UFSPO),
 visti gli articoli 6 capoverso 3, 8 capoverso 1, 9 capoversi 3 e 4, 14 capoversi 2 e 3,
@@ -30,55 +30,8 @@ perdita di guadagno,
 ordina:
 
 Sezione 1: Discipline sportive G+S
-Art. 1
-
-Specialità G+S
-
-Le seguenti discipline sportive G+S si suddividono nelle specialità elencate di
-seguito:
-Pattinaggio
-su ghiaccio
-
-Pattinaggio artistico, pattinaggio sincronizzato, pattinaggio
-di velocità.
-
-Sport natatori
-
-Nuoto, nuoto di salvataggio, nuoto sincronizzato, immersione libera, pallanuoto, tuffi.
-
-Sport equestri
-
-Equitazione, volteggio.
-
-Sport ginnici
-
-Ginnastica, ginnastica agli attrezzi, ginnastica artistica,
-ginnastica ritmica, pallapugno, pallacesto, ruota di Röhn,
-trampolino.
-
-Sport su rotelle
-
-Hockey a rotelle, hockey Inline, pattinaggio artistico a
-rotelle, pattinaggio di velocità a rotelle (speedskating).
-
-Tiro sportivo
-
-Balestra, tiro con l’arco, carabina, pistola.
-
-RU 2012 4035
-1
-RS 415.01
-2
-RS 415.011
-3
-RS 834.11
-
-1
-
-415.011.2
+Art. 14
 Art. 2
-
-Sport e attività fisica
 
 Ripartizione delle discipline sportive per gruppi di utenti
 
@@ -90,14 +43,33 @@ prato, hornuss, judo/ju-jitsu, karate, lotta, lotta svizzera, pallacanestro, pal
 pallavolo, pattinaggio su ghiaccio, rugby, scherma, sport equestri, sport ginnici,
 sport natatori, sport su rotelle, squash, streethockey, tchoukball, tennis, tennistavolo,
 tiro sportivo, triathlon, unihockey.
-2 Le discipline sportive del gruppo di utenti 2 sono: alpinismo, arrampicata sportiva,
-
-canoismo, canottaggio, salto con gli sci, sci, sci di fondo, sci escursionismo,
-snowboard, tavola a vela, vela.
+2 Le discipline sportive del gruppo di utenti 2 sono: sport di montagna, canoismo,
+canottaggio, salto con gli sci, sci, sci di fondo, snowboard, tavola a vela, vela.5
 3 La disciplina sportiva del gruppo di utenti 3 è: sport di campo/trekking.
 4 Le discipline sportive dei gruppi di utenti 4 e 5 sono quelle riportate nei capoversi
 
 da 1 a 3.
+
+RU 2012 4035
+1
+RS 415.01
+2
+RS 415.011
+3
+RS 834.11
+4
+Abrogato dal n. I dell’O dell’UFSPO del 26 ott. 2015, con effetto dal 1° dic. 2015
+(RU 2015 4129).
+5
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+
+1
+
+415.011.2
+
+Sport e attività fisica
+
 5 Le discipline sportive del gruppo di utenti 7 sono quelle riportate nei capoversi 1
 
 e 2, nonché sport per disabili, biathlon, combinata nordica, pentathlon.
@@ -124,17 +96,8 @@ Autorizzazione delle attività G+S
 1 Le attività G+S elencate di seguito devono essere preventivamente autorizzate da
 
 un esperto G+S della pertinente disciplina sportiva:
-
-2
-
-a.
-
-ogni escursione nella disciplina sportiva alpinismo;
-
-b.
-
-ogni escursione nella disciplina sportiva sci escursionismo;
-
+a.6 ogni escursione nelle specialità alpinismo e sci escursionismo della disciplina sportiva sport di montagna;
+b.7 ...
 c.
 
 ogni attività nella disciplina sportiva sport di campo/trekking rientrante in
@@ -144,10 +107,6 @@ uno degli ambiti per i quali vigono disposizioni di sicurezza particolari
 2. «inverno»
 3. «montagna».
 
-Gioventù e Sport. O dell’UFSPO
-
-415.011.2
-
 2 Gli esperti G+S che concedono l’autorizzazione di cui al capoverso 1 lettera c
 
 devono aver frequentato il modulo di perfezionamento specifico.
@@ -155,21 +114,35 @@ Art. 5
 
 Numero minimo di partecipanti ai corsi G+S
 
-1 Un corso viene conteggiato in un’offerta G+S se all’80 per cento delle attività
+1 Un corso viene conteggiato in un’offerta G+S se il numero minimo di partecipanti
 
-svolte nell’ambito del corso, escluse le gare, partecipano minimo 3 bambini o giovani in età G+S.4
+di 3 bambini o giovani in età G+S è raggiunto nelle attività G+S minime da realizzare giusta gli articoli 8 capoverso 2 e 9 capoverso 4 OPPSpo.8
+
+6
+7
+8
+
+2
+
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+Abrogata dal n. I dell’O dell’UFSPO del 26 ott. 2015, con effetto dal 1° dic. 2015
+(RU 2015 4129).
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+
+415.011.2
+
+Gioventù e Sport. O dell’UFSPO
+
 2 È fatta salva la riduzione del numero minimo di partecipanti secondo l’articolo 5
 
 capoverso 1 OPPSpo per il gruppo di utenti 7.
-Art. 6
+Art. 69
 
-Numero minimo di partecipanti ai campi e interruzione di un campo
+Contributi in caso di interruzione prematura di un campo G+S
 
-1 Un campo viene conteggiato in un’offerta G+S se all’80 per cento delle attività
-
-svolte nell’ambito del campo partecipano minimo 12 bambini o giovani in età G+S.
-2 Se per l’insorgere di pericoli per la sicurezza o la salute dei partecipanti un campo
-
+Se per l’insorgere di pericoli per la sicurezza o la salute dei partecipanti un campo
 deve essere interrotto prematuramente senza che sia stato possibile raggiungere la
 durata minima di cui all’articolo 14 OPPSpo o se per malattia o infortunio il numero
 minimo dei partecipanti non è rispettato, l’UFSPO stabilisce i contributi caso per
@@ -180,33 +153,12 @@ Suddivisione in gruppi
 
 A un organizzatore non è consentito suddividere un gruppo i cui componenti normalmente si allenano o partecipano a gare insieme e di annunciare i vari sottogruppi
 come corsi G+S autonomi soltanto allo scopo di ottenere contributi supplementari.
-Art. 8
+Art. 810
 
-Offerte G+S con bambini
+Divieto di partecipare per i bambini
 
-1 Le offerte G+S cui partecipano soltanto bambini possono essere svolte in una sola
-
-disciplina sportiva G+S, in più discipline sportive G+S con una disciplina principale
-o nella disciplina sportiva G+S allround. Il tipo di offerta deve essere comunicato
-contemporaneamente al suo annuncio.
-2 Nelle offerte G+S indirizzate anche a bambini non si possono svolgere attività
-nella disciplina sportiva sport di campo/trekking rientranti negli ambiti di sicurezza
-«montagna», «acqua» e «inverno».
-3 Se un gruppo con bambini partecipa a gare, non sono versati contributi ai sensi
-
-dell’articolo 46 OPPSpo e le ore corrispondenti non possono essere conteggiate
-come ore di allenamento ai sensi dell’articolo 44 OPPSpo.
-
-4
-
-Nuovo testo giusta il n. I dell’O dell’UFSPO del 5 set. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2847).
-
-3
-
-415.011.2
-
-Sport e attività fisica
+Nella disciplina sportiva sport di campo/trekking i bambini non possono partecipare
+ad attività rientranti negli ambiti di sicurezza, «montagna», «acqua» e «inverno».
 
 Sezione 3: Formazione dei quadri G+S
 Art. 9
@@ -249,6 +201,28 @@ Monitore: 3–8
 
 Monitore: 1–6
 
+9
+10
+
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+
+3
+
+415.011.2
+
+Sport e attività fisica
+
+Livello di formazione
+
+Durata complessiva della
+formazione per livello (giorni)
+
+Durata dei singoli corsi/moduli
+(giorni)
+
 Specializzazione allenatore
 G+S delle giovani leve L
 (livello locale)
@@ -289,12 +263,6 @@ Qualifica
 
 fica viene comunicata ai partecipanti ed è registrata presso la banca dati nazionale
 per lo sport.
-4
-
-Gioventù e Sport. O dell’UFSPO
-
-415.011.2
-
 2 La qualifica consiste in una valutazione riguardante il superamento della forma-
 
 zione o del perfezionamento frequentati e in un eventuale apprezzamento per la
@@ -321,13 +289,22 @@ l’obbligo di frequenza e di prova delle competenze.
 sono giudicate:
 a.
 
+4
+
 con le note seguenti:
 1. nota 1: insufficiente,
 2. nota 2: sufficiente,
-3. nota 3: buono,
-4. nota 4: ottimo; o
 
+Gioventù e Sport. O dell’UFSPO
+
+3.
+4.
 b.
+
+415.011.2
+
+nota 3: buono,
+nota 4: ottimo; o
 
 con il giudizio «superato» o «non superato».
 
@@ -365,14 +342,8 @@ superiore dei quadri.
 decide se la partecipazione alle offerte di formazione superiore dei quadri deve
 essere assoggettata a ulteriori restrizioni o condizioni.
 
-5
-
-415.011.2
-
-Sport e attività fisica
-
 Sezione 4: Monitori G+S
-Art. 15
+Art. 1511
 
 Riconoscimento quale monitore G+S
 
@@ -392,52 +363,95 @@ c.
 
 nello sport con i bambini.
 
-2 Nelle discipline sportive di cui all’articolo 1 il riconoscimento viene inoltre attri-
+2 Nelle discipline sportive di cui all’allegato 1a OPPSpo il riconoscimento viene
 
-buito anche per specialità.
+inoltre attribuito anche per specialità.
 3 Nella disciplina sportiva allround non viene attribuito alcun riconoscimento.
+4 Nelle specialità arrampicata sportiva su roccia e arrampicata sportiva su parete
 
-Art. 16
+artificiale della disciplina sport di montagna viene attribuito solo il riconoscimento
+arrampicata sportiva.
+
+11
+
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+
+5
+
+415.011.2
+Art. 1612
+
+Sport e attività fisica
 
 Riconoscimento quale monitore di sport scolastico
 
-Il riconoscimento quale monitore di sport scolastico autorizza a svolgere attività con
-il gruppo di utenti 5 nelle discipline sportive del gruppo A di cui all’allegato 1
-OPPSpo.
-Art. 17
+1 Il riconoscimento quale monitore di sport scolastico autorizza a svolgere attività
+
+nelle discipline sportive del gruppo A di cui all’allegato 1 OPPSpo come pure nelle
+discipline sportive sport natatori e triathlon.
+2 I monitori G+S di sport scolastico riconosciuti che intendono svolgere l’attività di
+
+monitore G+S al di fuori dei gruppi di utenti 4 e 5 in una disciplina sportiva A di cui
+all’allegato 1 OPPSpo o nella disciplina sportiva sport natatori o triathlon possono
+richiedere il riconoscimento quali monitori G+S nella relativa disciplina sportiva per
+il corrispondente gruppo di destinatari, a condizione che soddisfino i requisiti per la
+partecipazione ai rispettivi corsi monitori.
+Art. 1713
 
 Riconoscimento quale monitore di sport con i bambini
 
-Il riconoscimento quale monitore di sport con i bambini autorizza a svolgere attività
-con i bambini nelle discipline sportive del gruppo A di cui all’allegato 1 OPPSpo.
-Art. 18
+1 Il riconoscimento quale monitore G+S di sport con i bambini si ottiene quando:
 
-Ulteriore riconoscimento quale monitore G+S
+a.
 
-1 I monitori G+S di sport scolastico riconosciuti che intendono svolgere l’attività di
+viene assolta con successo una formazione di monitore G+S nei gruppi di
+discipline sportive A o B di cui all’allegato 1 OPPSpo nel gruppo di destinatari «bambini»;
 
-monitore in una disciplina sportiva A di cui all’allegato 1 OPPSpo con gruppi di
-destinatari diversi dal gruppo 5 o nella disciplina sportiva sport natatori possono
-richiedere il riconoscimento quali monitori G+S nella relativa disciplina sportiva e
-per il corrispondente gruppo di destinatari a condizione che soddisfino i requisiti per
-la partecipazione ai rispettivi corsi monitori.
-2 I monitori di sport militare di cui all’allegato 2 numero 1 che vogliono svolgere
+b.
+
+viene assolta con successo una formazione specifica nello sport con i bambini G+S.
+
+2 Esso autorizza a svolgere attività con i bambini in tutte le discipline sportive del
+
+gruppo A di cui all’allegato 1 OPPSpo.
+Art. 1814
+
+Ulteriore riconoscimento quale monitore di sport militare
+
+1 I monitori di sport militare riconosciuti di cui all’allegato 2 che vogliono svolgere
+
 un’attività di monitori G+S possono richiedere il riconoscimento quali monitori G+S
-nelle discipline sportive e nelle specialità di cui all’allegato 2 numero 2.
-3 Le richieste ai sensi dei capoversi 1 e 2 devono essere inoltrate all’autorità canto-
+per il gruppo di destinatari «giovani» nelle discipline sportive A di cui all’allegato 1
+OPPSpo come pure nelle discipline sportive sport natatori e triathlon.
+2 Le richieste devono essere inoltrate all’autorità cantonale G+S dal coach G+S
 
-nale G+S dal coach G+S dell’organizzatore per conto del quale il monitore svolgerà
-l’attività nell’ulteriore disciplina sportiva o specialità. L’autorità cantonale trasmette
-le richieste all’UFSPO per decisione.
-Art. 19
+dell’organizzatore per conto del quale il monitore svolgerà l’attività nell’ulteriore
+disciplina sportiva o specialità. L’autorità cantonale trasmette le richieste all’UFSPO
+per decisione.
+Art. 1915
 
-Riconoscimento quale monitore G+S per gli esperti G+S e gli
-allenatori G+S delle giovani leve
+Riconoscimento quale monitore G+S per gli esperti G+S
+e gli allenatori G+S delle giovani leve
 
 1 Gli esperti G+S riconosciuti sono titolari del riconoscimento quali monitori G+S
 
 per le rispettive discipline sportive e specialità e per i rispettivi gruppi di destinatari.
+12
+13
+14
+15
+
 6
+
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
 
 Gioventù e Sport. O dell’UFSPO
 
@@ -445,82 +459,74 @@ Gioventù e Sport. O dell’UFSPO
 
 2 Gli allenatori G+S delle giovani leve riconosciuti sono titolari del riconoscimento
 
-quali monitori G+S per le rispettive discipline sportive e specialità e per i rispettivi
-gruppi di destinatari, purché si tratti di una disciplina sportiva A o B di cui
-all’allegato 1 OPPSpo o di una specialità ai sensi dell’articolo 1.
-Art. 20
+quali monitori G+S per le rispettive discipline sportive e specialità, purché si tratti di
+una disciplina sportiva A o B di cui all’allegato 1 OPPSpo o di una specialità di cui
+all’allegato 1a OPPSpo.
+Art. 2016
 
-Monitore principale
+Requisiti per dirigere le attività G+S
 
-1 L’organizzatore dell’offerta G+S designa per ogni corso G+S o campo G+S alme-
+1 Per dirigere le attività nei corsi e nei campi G+S, i monitori G+S impiegati devono
 
-no un monitore G+S come monitore principale. Tale persona deve disporre delle
-necessarie formazioni ai sensi dell’allegato 3, colonna A.
-2 Un monitore principale deve essere presente personalmente durante tutte le attività
+disporre di una formazione ai sensi dell’allegato 3 per il rispettivo gruppo di destinatari. È fatto salvo l’articolo 17 capoverso 2.
+2 Se per le attività G+S con i bambini nelle discipline sportive B di cui all’allegato 1
 
-del corso o del campo G+S.
-3 Gli altri monitori G+S necessari per lo svolgimento delle attività devono disporre
+OPPSpo il monitore G+S non dispone di tutte le formazioni necessarie, occorre
+impiegare un ulteriore monitore G+S che dispone delle formazioni necessarie.
+3 Se per le attività G+S che vedono bambini e giovani allenarsi insieme il monitore
 
-delle necessarie formazioni ai sensi dell’allegato 3, colonna B.
-Art. 21
+G+S non dispone di tutte le formazioni necessarie, occorre impiegare un ulteriore
+monitore G+S che dispone delle formazioni necessarie.
+4 I monitori G+S necessari ai sensi dei capoversi 2 e 3 non sono considerati come
 
-Abilitazione dei monitori G+S per le attività con i giovani
-(sport per i giovani)
+monitori in più ai sensi dell’allegato 2 OPPSpo e per loro non si versa alcun importo
+di base ai sensi dell’allegato 3 lettera A OPPSpo.
+Art. 2117
 
-1 Per lo svolgimento di attività G+S con i giovani, i monitori G+S devono disporre
+Capicampo e capicorso
 
-delle necessarie formazioni ai sensi dell’allegato 3 per il gruppo di destinatari
-«giovani».
-2 Nell’ambito dei corsi G+S con i giovani, allenamenti complementari della condi-
+1 Per lo svolgimento di un campo nella disciplina sportiva sport di campo/trekking
 
-zione fisica e degli aspetti mentali possono essere dispensati in ogni disciplina
-sportiva da qualsiasi monitore G+S che abbia con un perfezionamento specifico.
-Art. 22
+almeno uno dei monitori impiegati deve disporre della formazione complementare
+come «capocampo».
+2 Per lo svolgimento di escursioni nelle specialità alpinismo, sci escursionismo e
 
-Abilitazione dei monitori G+S per le attività con i bambini
-(sport per i bambini)
+arrampicata sportiva su roccia nella disciplina sportiva sport di montagna almeno
+uno dei monitori impiegati deve disporre della formazione complementare come
+«capocorso».
+Art. 2218
 
-1 Per lo svolgimento di attività con i bambini in una disciplina sportiva A ai sensi
+Allenamenti complementari della condizione fisica
+e degli aspetti mentali
 
-dell’allegato 1 OPPSpo, i monitori G+S devono essere titolari di un riconoscimento
-«sport per i bambini».
-2 Per lo svolgimento di attività con i bambini in una disciplina sportiva B, i monitori
-G+S devono disporre delle necessarie formazioni ai sensi dell’allegato 3 per il
-gruppo di destinatari «bambini».
-3 Se per lo svolgimento di un’attività G+S con i bambini in una disciplina sportiva B
+Nell’ambito dei corsi G+S, allenamenti complementari della condizione fisica e
+degli aspetti mentali possono essere dispensati da:
+a.
+b.
+c.
+16
+17
+18
 
-il monitore G+S principale dispone soltanto del riconoscimento «sport per i bambini» ma non delle formazioni specifiche necessarie ai sensi dell’allegato 3, colonna
-A in una delle discipline sportive o specialità praticate, occorre impiegare almeno un
-altro monitore G+S con riconoscimento specifico che disponga anche delle formazioni mancanti ai sensi dell’allegato 3, colonna A.
-Art. 23
+monitori G+S con un perfezionamento specifico;
+monitori G+S senza un perfezionamento specifico nelle discipline sportive
+G+S nelle quali dispongono di un riconoscimento come monitori;
+allenatori G+S delle giovani leve con un perfezionamento specifico.
 
-Abilitazione dei monitori G+S per le attività svolte sia con i bambini
-che con i giovani
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
 
-Per le attività che vedono bambini e giovani allenarsi insieme, il monitore G+S
-principale deve soddisfare, da solo o insieme a un altro monitore G+S, sia i requisiti
 7
 
 415.011.2
 
 Sport e attività fisica
 
-previsti per l’abilitazione a svolgere attività con i giovani a norma dell’articolo 21,
-sia quelli previsti per l’abilitazione a svolgere attività con i bambini a norma
-dell’articolo 22 capoversi 1 e 2.
-Art. 24
-
-Abilitazione dei monitori G+S per le attività negli ambiti di
-sicurezza della disciplina sportiva sport di campo/trekking
-
-1 Per lo svolgimento di un’attività negli ambiti di sicurezza della disciplina sportiva
-
-sport di campo/trekking, i monitori G+S devono disporre delle formazioni nello
-sport per i giovani ai sensi dell’allegato 3.
-2 Se il monitore G+S principale non dispone di tutte le formazioni necessarie ai sensi
-
-dell’allegato 3, colonna A, occorre impiegare almeno un altro monitore G+S che
-disponga anche delle formazioni mancanti, ai sensi dell’allegato 3, colonna A.
+Art. 23 e 2419
 
 Sezione 5: Allenatori G+S delle giovani leve
 Art. 25
@@ -530,38 +536,13 @@ Dovere di perfezionamento per gli allenatori G+S delle giovani leve
 Adempiendo il dovere di perfezionamento, gli allenatori G+S delle giovani leve
 ottemperano anche al dovere di perfezionamento cui è vincolato il riconoscimento
 quale monitore G+S.
-Art. 26
+Art. 2620
 
 Abilitazione a svolgere attività di allenatore G+S delle giovani leve
 
-1 L’organizzatore di un’offerta G+S del sostegno delle giovani leve designa per ogni
-
-corso G+S almeno un monitore principale che disponga delle necessarie formazioni
-ai sensi dell’allegato 3, colonna A e di uno dei seguenti riconoscimenti:
-a.
-
-allenatore G+S delle giovani leve;
-
-b.
-
-monitore G+S.
-
-2 Il monitore principale deve essere presente personalmente durante tutte le attività
-
-del corso corrispondente.
-3 Gli altri allenatori G+S delle giovani leve che si rendono necessari devono disporre
-
-delle necessarie formazioni ai sensi dell’allegato 3, colonna B.
-4 Nell’ambito dei corsi G+S con i giovani, allenamenti complementari della condi-
-
-zione fisica e degli aspetti mentali possono essere dispensati in ogni disciplina
-sportiva da qualsiasi allenatore G+S delle giovani leve che abbia seguito un perfezionamento specifico.
-
-8
-
-Gioventù e Sport. O dell’UFSPO
-
-415.011.2
+Gli allenatori G+S delle giovani leve dei livelli di sostegno nazionale, regionale e
+locale possono svolgere attività del sostegno G+S delle giovani leve in tutte le
+discipline sportive e in tutte le specialità.
 
 Sezione 6: Esperti G+S
 Art. 27
@@ -582,21 +563,35 @@ il dovere di perfezionamento cui è vincolato il riconoscimento quali allenatori
 delle giovani leve.
 Art. 28
 
-Impiego di esperti nella formazione e nel perfezionamento
-dei monitori G+S
+Impiego di esperti nella formazione e nel perfezionamento dei
+monitori G+S
 
 1 Per le seguenti offerte di formazione e perfezionamento dei monitori G+S sono
 
 previste eccezioni alla regola del numero massimo di partecipanti per esperto G+S:
 a.
 
+19
+20
+
+8
+
 12 partecipanti al massimo nelle discipline sportive sport di campo/trekking,
-canoismo, canottaggio, vela, sci, snowboard, arrampicata sportiva e tavola a
-vela;
+canoismo, canottaggio, vela, sci, snowboard, tavola a vela e nella specialità
+arrampicata sportiva della disciplina sportiva sport di montagna;
+
+Abrogati dal n. I dell’O dell’UFSPO del 26 ott. 2015, con effetto dal 1° dic. 2015
+(RU 2015 4129).
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+
+Gioventù e Sport. O dell’UFSPO
 
 b.
 
-6 partecipanti al massimo nelle discipline sportive alpinismo e sci escursionismo.
+415.011.2
+
+6 partecipanti al massimo nelle specialità alpinismo e sci escursionismo della disciplina sportiva sport di montagna.21
 
 2 Gli esperti G+S che si adoperano in un’offerta di formazione dei quadri possono
 
@@ -607,10 +602,8 @@ tantum.
 Sezione 7: Diritto all’indennità di perdita di guadagno
 Art. 29
 1 Un’indennità ai sensi dell’articolo 1a capoverso 4 della legge del 25 settembre
-19525 sulle indennità di perdita di guadagno è versata in caso di partecipazione ai
+195222 sulle indennità di perdita di guadagno è versata in caso di partecipazione ai
 corsi e ai moduli della formazione dei quadri G+S indicati di seguito:
-
-5
 
 a.
 
@@ -627,14 +620,6 @@ corsi per gli allenatori G+S delle giovani leve svolti dall’UFSPO;
 d.
 
 corsi per gli esperti G+S svolti dall’UFSPO;
-
-RS 834.1
-
-9
-
-415.011.2
-
-Sport e attività fisica
 
 e.
 
@@ -663,12 +648,18 @@ svolgere un’attività di quadro G+S in virtù dell’articolo 21 capoverso 2 O
 Sezione 8: Disposizione finale
 Art. 30
 La presente ordinanza entra in vigore il 1° ottobre 2012.
+21
+22
 
-10
+Nuovo testo giusta il n. I dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+RS 834.1
+
+9
 
 415.011.2
 
-Gioventù e Sport. O dell’UFSPO
+Sport e attività fisica
 
 Allegato 1
 (art. 9)
@@ -707,11 +698,11 @@ I moduli del perfezionamento servono a prolungare il riconoscimento quale monito
 monitore. I moduli del livello di perfezionamento 2 si basano su quelli del livello di
 perfezionamento 1.
 
-11
+10
 
 415.011.2
 
-Sport e attività fisica
+Gioventù e Sport. O dell’UFSPO
 
 2. Formazione e perfezionamento dei coach G+S
 
@@ -723,13 +714,13 @@ Moduli di perfezionamento per i coach
 
 Corso per i coach
 
-12
+11
 
 415.011.2
 
-Gioventù e Sport. O dell’UFSPO
+Sport e attività fisica
 
-Allegato 2
+Allegato 223
 (art. 18 cpv. 2)
 
 Monitori di sport militare
@@ -809,140 +800,256 @@ d’addestramento.
 Uff prof (esp MSM)
 Brevetto SSS II
 
+2. ...
+
+23
+
+12
+
+Aggiornato dal n. II cpv. 1 dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4129).
+
+Gioventù e Sport. O dell’UFSPO
+
+415.011.2
+Allegato 324
+(art. 20)
+
+Formazioni necessarie per i monitori G+S
+1. Formazione richiesta
+Per dirigere attività nelle seguenti discipline sportive e specialità ogni monitore G+S
+impiegato deve disporre di una delle formazioni riportate di seguito:
+Disciplina sportiva/Specialità
+
+Formazione necessaria
+
+Alpinismo
+
+Alpinismo (sport di montagna), sci escursionismo (sport di montagna), arrampicata sportiva (sport di montagna)
+Alpinismo (sport di montagna), sci escursionismo (sport di montagna), arrampicata sportiva (sport di montagna)
+Atletica leggera, ginnastica (sport ginnici)
+Badminton
+Balestra (tiro sportivo), tiro con l’arco (tiro sportivo), carabina (tiro
+sportivo), pistola (tiro sportivo)
+Baseball/softball
+Calcio
+Canoismo
+Canottaggio
+Balestra (tiro sportivo), tiro con l’arco (tiro sportivo), carabina (tiro
+sportivo), pistola (tiro sportivo)
+Ciclismo
+Corsa d’orientamento, sci di fondo, ciclismo
+Curling
+Ginnastica e danza, ginnastica ritmica (sport ginnici), danza sportiva, ginnastica (sport ginnici)
+Equitazione (sport equestri)
+Baseball/Softball, pallacanestro, pallapugno (sport ginnici), calcio,
+ginnastica agli attrezzi (sport ginnici), ginnastica e danza, pallamano, pallacesto (sport ginnici), pallavolo, ginnastica artistica (sport
+ginnici), atletica leggera, giochi nazionali, ruota di Rhön (sport
+ginnici), ginnastica ritmica (sport ginnici), danza sportiva, tchoukball, trampolino (sport ginnici), ginnastica (sport ginnici), unihockey
+Pallapugno (sport ginnici), pallacesto (sport ginnici), ginnastica
+(sport ginnici), ginnastica agli attrezzi (sport ginnici), ginnastica
+artistica (sport ginnici), ginnastica ritmica (sport ginnici), ruota di
+Rhön (sport ginnici), trampolino (sport ginnici)
+Pallapugno (sport ginnici), pallacesto (sport ginnici), ginnastica
+(sport ginnici), ginnastica agli attrezzi (sport ginnici), ginnastica
+artistica (sport ginnici), ginnastica ritmica (sport ginnici), ruota di
+Rhön (sport ginnici), trampolino (sport ginnici)
+
+Arrampicata sportiva
+Atletica leggera
+Badminton
+Balestra
+Baseball/softball
+Calcio
+Canoismo
+Canottaggio
+Carabina
+Ciclismo
+Corsa d’orientamento
+Curling
+Danza sportiva
+Equitazione
+Ginnastica
+
+Ginnastica agli attrezzi
+
+Ginnastica artistica
+
+24
+
+Nuovo testo giusta il n. II cpv. 2 dell’O dell’UFSPO del 26 ott. 2015, in vigore dal 1° dic.
+2015 (RU 2015 4129).
+
 13
 
 415.011.2
 
 Sport e attività fisica
 
-2. Ulteriori riconoscimenti per i monitori di sport militare
-Atletica leggera, badminton, baseball/softball, calcio, ciclismo, corsa d’orientamento, curling, danza sportiva, ginnastica (sport ginnici), ginnastica artistica (sport
-ginnici), ginnastica agli attrezzi (sport ginnici), ginnastica e danza, ginnastica ritmica
-(sport ginnici), golf, hockey inline (sport su rotelle), hockey a rotelle (sport su rotelle), hockey su ghiaccio, hockey su prato, hornuss, immersione libera (sport natatori),
-nuoto (sport natatori), nuoto di salvataggio (sport natatori), nuoto sincronizzato
-(sport natatori), pallacanestro, pallacesto (sport ginnici), pallamano, pallanuoto
-(sport natatori), pallapugno (sport ginnici), pallavolo, pattinaggio artistico, (pattinaggio su ghiaccio), pattinaggio artistico a rotelle (sport su rotelle), pattinaggio
-sincronizzato (pattinaggio su ghiaccio), pattinaggio di velocità (pattinaggio su
-ghiaccio), rugby, ruota di Röhn (sport ginnici), speedskating (sport su rotelle), sport
-di campo/trekking, squash, streethockey, tchoukball, tennis, tennistavolo, triathlon,
-tuffi (sport natatori), unihockey.
+Disciplina sportiva/Specialità
+
+Formazione necessaria
+
+Ginnastica e danza
+
+Ginnastica e danza, danza sportiva, ginnastica ritmica (sport ginnici), ginnastica (sport ginnici)
+Pallapugno (sport ginnici), pallacesto (sport ginnici), ginnastica
+(sport ginnici), ginnastica agli attrezzi (sport ginnici), ginnastica
+artistica (sport ginnici), ginnastica ritmica (sport ginnici), ginnastica
+e danza, ruota di Rhön (sport ginnici), trampolino (sport ginnici)
+Giochi nazionali, lotta, lotta svizzera, ginnastica (sport ginnici),
+danza sportiva
+Golf
+Hockey inline (sport su rotelle), hockey a rotelle (sport su rotelle),
+pattinaggio artistico a rotelle (sport su rotelle), speedskating (sport
+su rotelle)
+Hockey su ghiaccio, Hockey inline (sport su rotelle), hockey a
+rotelle (sport su rotelle), pattinaggio artistico a rotelle (sport su
+rotelle), speedskating (sport su rotelle)
+Hockey su ghiaccio
+Hockey su prato
+Hornuss
+Immersione libera (sport natatori), nuoto di salvataggio (sport
+natatori), nuoto (sport natatori), nuoto sincronizzato (sport natatori),
+pallanuoto (sport natatori), tuffi (sport natatori)
+Judo, Ju-Jitsu
+Judo, Ju-Jitsu
+Karate
+Lotta
+Lotta svizzera, giochi nazionali
+Immersione libera (sport natatori), nuoto di salvataggio (sport
+natatori), nuoto (sport natatori), nuoto sincronizzato (sport natatori),
+pallanuoto (sport natatori), tuffi (sport natatori)
+Immersione libera (sport natatori), nuoto di salvataggio (sport
+natatori), nuoto (sport natatori), nuoto sincronizzato (sport natatori),
+pallanuoto (sport natatori), tuffi (sport natatori)
+Immersione libera (sport natatori), nuoto di salvataggio (sport
+natatori), nuoto (sport natatori), nuoto sincronizzato (sport natatori),
+pallanuoto (sport natatori), tuffi (sport natatori)
+Pallacanestro
+Pallapugno (sport ginnici), pallacesto (sport ginnici), ginnastica
+(sport ginnici), ginnastica agli attrezzi (sport ginnici), ginnastica
+artistica (sport ginnici), ginnastica ritmica (sport ginnici), ruota di
+Rhön (sport ginnici), trampolino (sport ginnici)
+Pallamano
+Immersione libera (sport natatori), nuoto di salvataggio (sport
+natatori), nuoto (sport natatori), nuoto sincronizzato (sport natatori),
+pallanuoto (sport natatori), tuffi (sport natatori)
+Pallapugno (sport ginnici), pallacesto (sport ginnici), ginnastica
+(sport ginnici), ginnastica agli attrezzi (sport ginnici), ginnastica
+artistica (sport ginnici), ginnastica ritmica (sport ginnici), ruota di
+Rhön (sport ginnici), trampolino (sport ginnici)
+Pallavolo
+
+Ginnastica ritmica
+
+Giochi nazionali
+Golf
+Hockey a rotelle
+Hockey Inline
+Hockey su ghiaccio
+Hockey su prato
+Hornuss
+Immersione libera
+Judo
+Ju-Jitsu
+Karate
+Lotta
+Lotta svizzera
+Nuoto
+Nuoto di salvataggio
+Nuoto sincronizzato
+Pallacanestro
+Pallacesto
+
+Pallamano
+Pallanuoto
+Pallapugno
+
+Pallavolo
 
 14
 
 Gioventù e Sport. O dell’UFSPO
 
+Disciplina sportiva/Specialità
+
 415.011.2
-Allegato 3
-(art. 20–24 e 26)
 
-Formazione necessarie per i monitori G+S e gli allenatori G+S
-delle giovani leve
-Attività
+Formazione necessaria
 
-A) Formazione necessaria per i
-monitori principali (alternativa)
+Pattinaggio artistico
 
-B) Formazione necessaria per gli altri
-monitori (alternativa)
-
-Alpinismo
-
-Alpinismo, sci escursionismo,
-arrampicata sportiva
-Alpinismo, sci escursionismo,
-arrampicata sportiva
-
-Atletica leggera
-
-Alpinismo con formazione
-complementare «capocorso»
-Alpinismo con formazione
-complementare «capocorso»,
-arrampicata sportiva con formazione complementare «capocorso»
-Atletica leggera
-
-Badminton
-Balestra
-
-Badminton
-Balestra (tiro sportivo)
-
-Baseball/softball
-Biathlon*
-
-Baseball/softball
-Carabina (tiro sportivo), sci di
-fondo
-Calcio
-Canoismo
-Canoismo con formazione
-complementare «acque vive»
-Canoismo con formazione
-complementare «escursioni»
-
-Arrampicata sportiva
-
-Calcio
-Canoismo
-Canoismo, acque vive
-Canoismo, escursioni
-
-Canottaggio
-Carabina
-
-Canottaggio
-Carabina (tiro sportivo)
-
-Ciclismo
-Combinata nordica*
-Corsa d’orientamento
-Curling
-Danza sportiva
-
-Ciclismo
-Sci di fondo, salto con gli sci
-Corsa d’orientamento, sci di
-fondo
-Curling
-Danza sportiva
-
-Equitazione
-
-Equitazione (sport equestri)
-
-Atletica leggera, ginnastica
-(sport ginnici)
-Badminton
-Balestra (tiro sportivo), tiro con
-l’arco (tiro sportivo), carabina
-(tiro sportivo), pistola (tiro
-sportivo)
-Baseball/softball
-Carabina (tiro sportivo), sci di
-fondo
-Calcio
-Canoismo
-Canoismo con formazione
-complementare «acque vive»
-Canoismo con formazione
-complementare «escursioni»,
-canoismo con formazione
-complementare «acque vive»
-Canottaggio
-Balestra (tiro sportivo), tiro con
-l’arco (tiro sportivo), carabina
-(tiro sportivo), pistola (tiro
-sportivo)
-Ciclismo
-Sci di fondo, salto con gli sci
-Corsa d’orientamento, sci di
-fondo
-Curling
-Ginnastica e danza, ginnastica
-ritmica (sport ginnici), danza
-sportiva, ginnastica (sport
-ginnici)
-Equitazione (sport equestri)
+Pattinaggio artistico (pattinaggio su ghiaccio), ginnastica e danza,
+pattinaggio sincronizzato (pattinaggio su ghiaccio)
+Pattinaggio artistico a
+Hockey inline (sport su rotelle), hockey a rotelle (sport su rotelle),
+rotelle
+pattinaggio artistico a rotelle (sport su rotelle), speedskating (sport
+su rotelle)
+Pattinaggio di velocità
+Pattinaggio di velocità (pattinaggio su ghiaccio), speedskating (sport
+su rotelle)
+Pattinaggio sincronizzato Pattinaggio artistico (pattinaggio su ghiaccio), ginnastica e danza,
+pattinaggio sincronizzato (pattinaggio su ghiaccio)
+Pistola
+Balestra (tiro sportivo), tiro con l’arco (tiro sportivo), carabina (tiro
+sportivo), pistola (tiro sportivo)
+Rugby
+Rugby
+Ruota di Rhön
+Pallapugno (sport ginnici), pallacesto (sport ginnici), ginnastica
+(sport ginnici), ginnastica agli attrezzi (sport ginnici), ginnastica
+artistica (sport ginnici), ginnastica ritmica (sport ginnici), ruota di
+Rhön (sport ginnici), trampolino (sport ginnici)
+Salto con gli sci
+Salto con gli sci
+Scherma
+Scherma
+Sci
+Sci, snowboard
+Sci di fondo
+Sci di fondo
+Sci escursionismo
+Alpinismo (sport di montagna), sci escursionismo (sport di montagna), arrampicata sportiva (sport di montagna)
+Snowboard
+Snowboard, sci
+Speedskating
+Hockey inline (sport su rotelle), hockey a rotelle (sport su rotelle),
+pattinaggio artistico a rotelle (sport su rotelle), speedskating (sport
+su rotelle)
+Sport di campo/trekking Sport di campo/trekking
+Squash
+Squash
+Streethockey
+Streethockey
+Tavola a vela
+Tavola a vela
+Tchoukball
+Tchoukball
+Tennis
+Tennis
+Tennistavolo
+Tennistavolo
+Tiro con l’arco
+Balestra (tiro sportivo), tiro con l’arco (tiro sportivo), carabina (tiro
+sportivo), pistola (tiro sportivo)
+Trampolino
+Trampolino (sport ginnici), uno dei riconoscimenti G+S per il
+gruppo destinatario «giovani» con la formazione complementare
+«trampolino»
+Triathlon
+Triathlon, atletica leggera, ciclismo, nuoto (sport natatori)
+Tuffi
+Immersione libera (sport natatori), nuoto di salvataggio (sport
+natatori), nuoto (sport natatori), nuoto sincronizzato (sport natatori),
+pallanuoto (sport natatori), tuffi (sport natatori)
+Unihockey
+Unihockey
+Vela
+Vela
+Volteggio
+Equitazione (sport equestri), volteggio (sport equestri)
 
 15
 
@@ -950,511 +1057,72 @@ Equitazione (sport equestri)
 
 Sport e attività fisica
 
-Attività
+2. Formazioni complementari richieste
+Per dirigere attività specifiche nelle seguenti discipline sportive almeno uno dei
+monitori G+S impiegati deve disporre, a complemento di quanto indicato al numero 1, della relativa formazione complementare:
+Disciplina sportiva
 
-A) Formazione necessaria per i
-monitori principali (alternativa)
+Attività specifica
 
-B) Formazione necessaria per gli altri
-monitori (alternativa)
+Formazione complementare necessaria
 
-Ginnastica
+Canoismo
 
-Pallapugno (sport ginnici),
-pallacesto (sport ginnici),
-ginnastica (sport ginnici)
+Attività in acque vive fino al
+grado di difficoltà II (escursioni)
 
-Ginnastica agli attrezzi
+Canoismo
 
-Ginnastica agli attrezzi (sport
-ginnici), ginnastica artistica
-(sport ginnici)
+Canoismo con qualifica complementare «escursioni» o canoismo
+con qualifica complementare
+«acque vive»
+Canoismo con qualifica complementare «acque vive»
 
-Ginnastica artistica
+Attività in acque vive con un
+grado di difficoltà superiore
+al II (acque vive)
+Escursioni a piedi con pernotta- Sport di campo/trekking con
+mento in bivacco al di sopra del qualifica complementare
+nell’ambito di sicurezza «montalimite della vegetazione, in un
+gna»
+ambito fino al T3 compreso
+– Attività in acque vive fino
+Sport di campo/trekking con
+al grado di difficoltà II svolte qualifica complementare
+con imbarcazioni aperte o
+nell’ambito di sicurezza «acqua»
+su zattere
+– Trekking impegnativo su
+torrenti e fiumi
+– Nuoto impegnativo nei fiumi
+– Surf sul fiume
+– Campo invernale in una
+Sport di campo/trekking con
+zona isolata senza accesso
+qualifica complementare
+garantito ai mezzi in inverno nell’ambito di sicurezza «inverno»
+– Pernottamenti invernali in
+tenda, igloo ecc. senza che
+sia possibile raggiungere rapidamente un accampamento con
+accesso garantito ai mezzi in
+inverno
+– Escursione impegnativa o
+lunga con racchette da neve
+Vela con qualifica complementare
+Guidare un gruppo di velisti
+«Jole»
+su jole
+Guidare un gruppo di velisti su
+Vela con qualifica complementare
+uno yacht sui laghi svizzeri
+«Yacht»
 
-Ginnastica artistica (sport
-ginnici), ginnastica agli attrezzi
-(sport ginnici)
+Sport di campo/ trekking
+Sport di campo/ trekking
 
-Ginnastica e danza
+Sport di campo/ trekking
 
-Ginnastica e danza
-
-Ginnastica ritmica
-
-Ginnastica ritmica (sport
-ginnici)
-
-Giochi nazionali
-
-Giochi nazionali
-
-Golf
-
-Golf
-
-Baseball/Softball, pallacanestro,
-pallapugno (sport ginnici),
-calcio, ginnastica agli attrezzi
-(sport ginnici), ginnastica e
-danza, pallamano, pallacesto
-(sport ginnici), pallavolo,
-ginnastica artistica (sport
-ginnici), atletica leggera, giochi
-nazionali, ruota di Rhön (sport
-ginnici), ginnastica ritmica
-(sport ginnici), danza sportiva,
-tchoukball trampolino (sport
-ginnici), ginnastica(sport
-ginnici), unihockey
-Pallapugno (sport ginnici),
-pallacesto (sport ginnici),
-ginnastica (sport ginnici),
-ginnastica agli attrezzi (sport
-ginnici), ginnastica artistica
-(sport ginnici), ginnastica
-ritmica (sport ginnici), ruota di
-Röhn (sport ginnici), trampolino
-(sport ginnici)
-Pallapugno (sport ginnici),
-pallacesto (sport ginnici),
-ginnastica (sport ginnici),
-ginnastica agli attrezzi (sport
-ginnici), ginnastica artistica
-(sport ginnici), ginnastica
-ritmica (sport ginnici), ruota di
-Röhn (sport ginnici), trampolino
-(sport ginnici)
-Ginnastica e danza, danza
-sportiva, ginnastica ritmica
-(sport ginnici), ginnastica (sport
-ginnici)
-Pallapugno (sport ginnici),
-pallacesto (sport ginnici),
-ginnastica (sport ginnici),
-ginnastica agli attrezzi (sport
-ginnici), ginnastica artistica
-(sport ginnici), ginnastica
-ritmica (sport ginnici), ruota di
-Röhn (sport ginnici), trampolino
-(sport ginnici)
-Giochi nazionali, lotta, lotta
-svizzera, ginnastica (sport
-ginnici)
-Golf
+Vela
+Vela
 
 16
-
-Gioventù e Sport. O dell’UFSPO
-
-415.011.2
-
-Attività
-
-A) Formazione necessaria per i
-monitori principali (alternativa)
-
-B) Formazione necessaria per gli altri
-monitori (alternativa)
-
-Hockey a rotelle
-
-Hockey inline (sport su rotelle),
-hockey a rotelle (sport su
-rotelle)
-
-Hockey Inline
-
-Hockey inline (sport su rotelle),
-hockey a rotelle (sport su
-rotelle)
-
-Hockey su ghiaccio
-Hockey su prato
-Hornuss
-Immersione libera
-
-Hockey su ghiaccio
-Hockey su prato
-Hornuss
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Judo, Ju-Jitsu
-Judo, Ju-Jitsu,
-Karate
-Lotta
-Lotta svizzera
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Pallacanestro
-
-Hockey inline (sport su rotelle),
-hockey a rotelle (sport su
-rotelle), pattinaggio artistico a
-rotelle (sport su rotelle), speedskating (sport su rotelle)
-Hockey su ghiaccio, Hockey
-inline (sport su rotelle), hockey
-a rotelle (sport su rotelle),
-pattinaggio artistico a rotelle
-(sport su rotelle), speedskating
-(sport su rotelle)
-Hockey su ghiaccio
-Hockey su prato
-Hornuss
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Judo, Ju-Jitsu
-Judo, Ju-Jitsu
-Karate
-Lotta
-Lotta svizzera, giochi nazionali
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Pallacanestro
-
-Judo
-Ju-Jitsu
-Karate
-Lotta
-Lotta svizzera
-Nuoto
-
-Nuoto di salvataggio
-
-Nuoto sincronizzato
-
-Pallacanestro
-
-17
-
-415.011.2
-
-Sport e attività fisica
-
-Attività
-
-A) Formazione necessaria per i
-monitori principali (alternativa)
-
-B) Formazione necessaria per gli altri
-monitori (alternativa)
-
-Pallacesto
-
-Pallapugno (sport ginnici),
-pallacesto (sport ginnici),
-ginnastica (sport ginnici)
-
-Pallamano
-Pallanuoto (sport
-natatori)
-
-Pallamano
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Pallapugno (sport ginnici),
-pallacesto (sport ginnici),
-ginnastica (sport ginnici)
-
-Pallapugno (sport ginnici),
-pallacesto (sport ginnici),
-ginnastica (sport ginnici),
-ginnastica agli attrezzi (sport
-ginnici), ginnastica artistica
-(sport ginnici), ginnastica
-ritmica (sport ginnici), ruota di
-Röhn (sport ginnici), trampolino
-(sport ginnici)
-Pallamano
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Pallapugno (sport ginnici),
-pallacesto (sport ginnici),
-ginnastica (sport ginnici),
-ginnastica agli attrezzi (sport
-ginnici), ginnastica artistica
-(sport ginnici), ginnastica
-ritmica (sport ginnici), ruota di
-Röhn (sport ginnici), trampolino
-(sport ginnici)
-Pallavolo
-Pattinaggio artistico (pattinaggio
-su ghiaccio), ginnastica e danza,
-pattinaggio sincronizzato
-(pattinaggio su ghiaccio)
-Hockey inline (sport su rotelle),
-hockey a rotelle (sport su
-rotelle), pattinaggio artistico a
-rotelle (sport su rotelle), speedskating (sport su rotelle)
-Pattinaggio di velocità (Pattinaggio su ghiaccio), speedskating (sport su rotelle)
-Pattinaggio artistico (pattinaggio
-su ghiaccio), ginnastica e danza,
-pattinaggio sincronizzato
-(pattinaggio su ghiaccio)
-Scherma, atletica leggera,
-pistola (tiro sportivo), equitazione (sport equestri), nuoto
-(sport natatori)
-Balestra (tiro sportivo), tiro con
-l’arco (tiro sportivo), carabina
-(tiro sportivo), pistola (tiro
-sportivo)
-Rugby
-
-Pallapugno
-
-Pallavolo
-Pattinaggio artistico
-
-Pallavolo
-Pattinaggio artistico (pattinaggio
-su ghiaccio),
-
-Pattinaggio artistico a
-rotelle
-
-Pattinaggio artistico a rotelle
-(sport su rotelle)
-
-Pattinaggio di velocità
-
-Pattinaggio di velocità (Pattinaggio su ghiaccio)
-
-Pattinaggio sincronizzato
-
-pattinaggio sincronizzato
-(pattinaggio su ghiaccio)
-
-Pentathlon*
-
-Pistola
-
-Scherma, atletica leggera,
-pistola (tiro sportivo), equitazione (sport equestri) nuoto
-(sport natatori)
-Pistola (tiro sportivo)
-
-Rugby
-
-Rugby
-
-18
-
-Gioventù e Sport. O dell’UFSPO
-
-415.011.2
-
-Attività
-
-A) Formazione necessaria per i
-monitori principali (alternativa)
-
-B) Formazione necessaria per gli altri
-monitori (alternativa)
-
-Ruota di Rhön
-
-Ginnastica agli attrezzi (sport
-ginnici), ginnastica artistica
-(sport ginnici), ruota di Röhn
-(sport ginnici), trampolino
-(sport ginnici)
-
-Salto con gli sci
-Scherma
-Sci
-Sci di fondo
-Sci escursionismo
-
-Salto con gli sci
-Scherma
-Sci, snowboard
-Sci di fondo
-Sci escursionismo con formazione complementare «capocorso»
-Snowboard, sci
-Speedskating (sport su rotelle)
-
-Pallapugno (sport ginnici),
-pallacesto (sport ginnici),
-ginnastica (sport ginnici),
-ginnastica agli attrezzi (sport
-ginnici), ginnastica artistica
-(sport ginnici), ginnastica
-ritmica (sport ginnici), ruota di
-Röhn (sport ginnici), trampolino
-(sport ginnici)
-Salto con gli sci
-Scherma
-Sci, snowboard
-Sci di fondo
-Alpinismo, sci escursionismo,
-arrampicata sportiva
-
-Snowboard
-Speedskating
-
-Sport di campo/trekking
-Sport di campo/trekking
-ambito di sicurezza
-«acqua»
-Sport di campo/trekking
-ambito di sicurezza
-«inverno»
-Sport di campo/trekking
-ambito di sicurezza
-«montagna»
-Sport per disabili*
-Squash
-Streethockey
-Tavola a vela
-Tchoukball
-Tennis
-Tennistavolo
-Tiro con l’arco
-
-Sport di campo/trekking con
-formazione complementare
-«capocampo»
-Sport di campo/trekking con
-formazioni complementari
-«capocampo» e ambito di
-sicurezza «acqua»
-Sport di campo/trekking con
-formazioni complementari
-«capocampo» e ambito di
-sicurezza «inverno»
-Sport di campo/trekking con
-formazioni complementari
-«capocampo» e ambito di
-sicurezza «montagna»
-Sport per disabili*
-Squash
-Streethockey
-Tavola a vela
-Tchoukball
-Tennis
-Tennistavolo
-Tiro con l’arco (tiro sportivo)
-
-Snowboard, sci
-Hockey inline (sport su rotelle),
-hockey a rotelle (sport su
-rotelle), pattinaggio artistico a
-rotelle (sport su rotelle), speedskating (sport su rotelle)
-Sport di campo/trekking
-Sport di campo/trekking
-
-Sport di campo/trekking
-
-Sport di campo/trekking
-
-Sport per disabili*
-Squash
-Streethockey
-Tavola a vela
-Tchoukball
-Tennis
-Tennistavolo
-Balestra (tiro sportivo), tiro con
-l’arco (tiro sportivo), carabina
-(tiro sportivo), pistola (tiro
-sportivo)
-
-19
-
-415.011.2
-
-Sport e attività fisica
-
-Attività
-
-A) Formazione necessaria per i
-monitori principali (alternativa)
-
-B) Formazione necessaria per gli altri
-monitori (alternativa)
-
-Trampolino
-
-Trampolino (sport ginnici)
-
-Triathlon
-
-Triathlon
-
-Tuffi (Sport natatori)
-
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Unihockey
-Vela
-Vela con formazione complementare «Jole»
-Vela con formazione complementare «Yacht»
-Volteggio (sport equestri)
-
-Trampolino (sport ginnici), tutti
-i riconoscimenti G+S per il
-gruppo destinatario «giovani»
-con la formazione complementare «trampolino»
-Triathlon, atletica leggera,
-ciclismo, nuoto (sport natatori)
-Immersione libera (sport natatori), nuoto di salvataggio (sport
-natatori), nuoto (sport natatori),
-nuoto sincronizzato (sport
-natatori), pallanuoto (sport
-natatori), tuffi (sport natatori)
-Unihockey
-Vela
-Vela con formazione complementare «Jole»
-Vela con formazione complementare «Yacht»
-Volteggio (sport equestri)
-
-Unihockey
-Vela
-Vela, Jole
-Vela, Yacht
-Volteggio
-
-* Disciplina sportiva offerta esclusivamente nel sostegno G+S delle giovani leve.
-
-20
