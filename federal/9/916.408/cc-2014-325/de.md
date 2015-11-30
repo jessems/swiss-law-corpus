@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Verordnung vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst (ISVet-V)"
 short: "ISVet-V"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-325-20140701-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-325-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Veterinärdienst
 916.408
 
 (ISVet-V)
-vom 6. Juni 2014 (Stand am 1. Juli 2014)
+vom 6. Juni 2014 (Stand am 1. Dezember 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 54a des Tierseuchengesetzes vom 1. Juli 19661 (TSG)
@@ -235,16 +235,17 @@ d.
 
 die Verwaltung der Systemeinstellungen und die Anwenderverwaltung.
 
-3
-
-916.408
 Art. 6
-
-Landwirtschaftliche Produktion
 
 Inhalt
 
 1 ASAN enthält folgende Arten von Daten:
+
+3
+
+916.408
+
+Landwirtschaftliche Produktion
 
 a.
 
@@ -310,20 +311,19 @@ Zugriff auf die Vollzugsdaten
 
 Soweit es die Aufgaben nach Artikel 4 erfordern, haben die folgenden Personen
 online Zugriff auf die Vollzugsdaten:
+a.
 
 3
 
 4
+
+die Mitarbeiterinnen und Mitarbeiter der Fachstelle sowie die Administratorinnen und Administratoren von ASAN und von ALIS: auf alle Vollzugsdaten;
 
 SR 919.117.71
 
 Informationssysteme für den öffentlichen Veterinärdienst. V
 
 916.408
-
-a.
-
-die Mitarbeiterinnen und Mitarbeiter der Fachstelle sowie die Administratorinnen und Administratoren von ASAN und von ALIS: auf alle Vollzugsdaten;
 
 b.
 
@@ -391,16 +391,6 @@ f.
 
 Geografisches Informationssystem (GIS) nach den Artikeln 10–13 ISLV;
 
-SR 919.117.71
-SR 916.404.1
-SR 431.903
-
-5
-
-916.408
-
-Landwirtschaftliche Produktion
-
 g.
 
 Zentrale Datenbank nach Artikel 30 Absatz 2 TSG (Hundedatenbank);
@@ -409,7 +399,16 @@ h.
 
 ALIS.
 
+SR 919.117.71
+SR 916.404.1
+SR 431.903
+
+5
+
+916.408
 Art. 13
+
+Landwirtschaftliche Produktion
 
 Fachstelle
 
@@ -484,6 +483,9 @@ Finanzierung
 1 Die Kosten für den Betrieb von ASAN gehen zu einem Drittel zulasten des Bundes
 
 und zu zwei Dritteln zulasten der Kantone. An den Kosten für die Fachstelle beteiligen sich die Kantone mit 100 000 Franken jährlich.
+2 Die Beiträge der einzelnen Kantone berechnen sich im Verhältnis zur Anzahl
+
+Zugangsstationen.
 
 6
 
@@ -491,9 +493,6 @@ Informationssysteme für den öffentlichen Veterinärdienst. V
 
 916.408
 
-2 Die Beiträge der einzelnen Kantone berechnen sich im Verhältnis zur Anzahl
-
-Zugangsstationen.
 3 Das Entgelt der Kantone für die Zugangsstationen wird in der Nutzungsvereinba-
 
 rung geregelt. Für Kantone mit mehr als zwei Zugangsstationen werden für die
@@ -557,19 +556,19 @@ c.
 
 die Mitarbeiterinnen und Mitarbeiter der anerkannten Laboratorien;
 
+d.
+
+die Mitarbeiterinnen und Mitarbeiter der Fachstelle sowie die Administratorinnen und Administratoren von ALIS.
+
 SR 916.401
 SR 916.351.0
 
 7
 
 916.408
-d.
+Art. 20
 
 Landwirtschaftliche Produktion
-
-die Mitarbeiterinnen und Mitarbeiter der Fachstelle sowie die Administratorinnen und Administratoren von ALIS.
-
-Art. 20
 
 Verknüpfung mit anderen Informationssystemen
 
@@ -620,6 +619,14 @@ Bekanntgabe erfolgt in Form von Listen, Berichten oder elektronischen Datensätz
 Tierschutz und Lebensmittelhygiene können nicht besonders schützenswerte Daten
 online oder in einer anderen geeigneten Form anderen Behörden bekannt gegeben
 werden.
+Art. 23
+
+Bekanntgabe von Daten für wissenschaftliche
+und statistische Zwecke
+
+1 Ist das BLV aufgrund von schweizerischem oder internationalem Recht zur Erstel-
+
+lung von Berichten verpflichtet, so gibt es die dafür benötigten Daten in anonymisierter Form bekannt.
 
 9
 10
@@ -631,16 +638,8 @@ SR 919.117.71
 
 Informationssysteme für den öffentlichen Veterinärdienst. V
 
-Art. 23
-
 916.408
 
-Bekanntgabe von Daten für wissenschaftliche
-und statistische Zwecke
-
-1 Ist das BLV aufgrund von schweizerischem oder internationalem Recht zur Erstel-
-
-lung von Berichten verpflichtet, so gibt es die dafür benötigten Daten in anonymisierter Form bekannt.
 2 Es
 
 berücksichtigt dabei die Anforderungen des Bundesstatistikgesetzes vom
@@ -687,6 +686,12 @@ Informatiksicherheit
 1 Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach
 
 der Bundesinformatikverordnung vom 9. Dezember 201113.
+2 Das BLV sorgt dafür, dass die Bestimmungen über die Systemsicherheit Teil der
+
+Nutzungsvereinbarungen mit den Kantonen sowie der für die technische Wartung
+von ASAN und von ALIS mit Dritten abgeschlossenen Leistungsvereinbarungen
+sind.
+
 11
 12
 13
@@ -701,11 +706,6 @@ SR 172.010.58
 
 Landwirtschaftliche Produktion
 
-2 Das BLV sorgt dafür, dass die Bestimmungen über die Systemsicherheit Teil der
-
-Nutzungsvereinbarungen mit den Kantonen sowie der für die technische Wartung
-von ASAN und von ALIS mit Dritten abgeschlossenen Leistungsvereinbarungen
-sind.
 3 Die Kantone und die anerkannten Laboratorien sorgen für die Informatiksicherheit
 
 in ihrem Bereich.
@@ -772,7 +772,7 @@ SR 152.1
 
 Informationssysteme für den öffentlichen Veterinärdienst. V
 
-Anhang 1
+Anhang 115
 (Art. 6 Abs. 2)
 
 Datenkatalog von ASAN
@@ -884,6 +884,11 @@ Bereich Tierarzneimittel
 
 Bereich Veterinärberufe
 
+15
+
+Bereinigt gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4269).
+
 11
 
 916.408
@@ -928,25 +933,43 @@ Entscheide, Massnahmen und Massnahmenverfahren
 
 Massnahmentypen
 
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
 Massnahmenverfahren
 
-Status
-
-– Tierhalteverbot
-– Beschlagnahmung
-– Sperre nach Tierseuchenrecht
-
+Tierhalteverbot
 Rechtliches Gehör
+Beschlagnahmung
+Sperre nach Tierseuchenrecht
+Sperre nach Lebensmittelrecht
+Verfügung
+Bewilligungsentzug
+Kostenverrechnung
+Allgemeine Massnahme
+Tierzuchtverbot
+Amtstierärztliche Überwachung
+Ausmerzung
+Hygienemassnahmen
+Impfung
+Entschädigung für Tiere
+
+Status
 
 – Entwurf
 – Unterbreitet
 – Stellungnahme eingegangen
-
-– Sperre nach Lebensmittelrecht
-– Bewilligungsentzug
-
-Verfügung
-
 – Entwurf
 – Unterbreitet mit aufschiebender
 Wirkung
@@ -965,37 +988,45 @@ Beschwerde/Rekurs
 
 Beanstandung
 
-– Entwurf
-– Unterbreitet
-– Zurückgezogen
-– Stellungnahme eingegangen
+–
+–
+–
+–
+
+Entwurf
+Unterbreitet
+Zurückgezogen
+Stellungnahme eingegangen
 
 – Allgemeine Massnahme
 
 Rückmeldung
 
-– Erfolgt
-– Unterbreitet
-– Zurückgezogen
-– Stellungnahme eingegangen
+–
+–
+–
+–
 
-– Kostenverrechnung
-– Allgemeine Massnahme
-– Tierzuchtverbot
+Erfolgt
+Unterbreitet
+Zurückgezogen
+Stellungnahme eingegangen
 
-– Strafverfahren
-– Nachkontrolle
-– Meldung an andere Stelle
-– Eröffnung eines Fachprozesses
-– Keine Massnahme
-– Seuchenmeldung an BLV
-– Entschädigung Tiere
+–
+–
+–
+–
+–
+–
 
-12
+Strafverfahren
+Nachkontrolle
+Meldung an andere Stelle
+Eröffnung eines Fachprozesses
+Keine Massnahme
+Seuchenmeldung an BLV
 
 Keine Massnahmenverfahren zur Verfügung
-
-Informationssysteme für den öffentlichen Veterinärdienst. V
 
 2.5
 
@@ -1012,6 +1043,10 @@ Dokumentvorlagen
 2.6.2
 
 Spezifische Vollzugsdokumente zu einer Einheit
+
+12
+
+Informationssysteme für den öffentlichen Veterinärdienst. V
 
 3
 
@@ -1087,14 +1122,14 @@ Anhang 3
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die Verordnung vom 29. Oktober 200815 über das Informationssystem für den
+Die Verordnung vom 29. Oktober 200816 über das Informationssystem für den
 öffentlichen Veterinärdienst wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…16
+…17
 
-15
 16
+17
 
 [AS 2008 5589, 2013 3041 Ziff. I 14]
 Die Änderungen können unter AS 2014 1691 konsultiert werden.
