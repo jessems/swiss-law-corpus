@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Ordinanza del 6 giugno 2014 concernente i sistemi d&#700;informazione per il servizio veterinario pubblico (O-SISVet)"
 short: "O-SISVet"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-325-20140701-it-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-325-20151201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per il servizio veterinario pubblico
 916.408
 
 (O-SISVet)
-del 6 giugno 2014 (Stato 1° luglio 2014)
+del 6 giugno 2014 (Stato 1° dicembre 2015)
 
 Il Consiglio federale svizzero,
 visto lʼarticolo 54a della legge del 1° luglio 19661 sulle epizoozie (LFE);
@@ -75,6 +75,7 @@ a.
 
 sistema d’informazione centrale comune: sistema d’informazione centrale
 lungo la filiera alimentare comune allʼUfficio federale della sicurezza alimentare e di veterinaria (USAV) e allʼUfficio federale dellʼagricoltura
+(UFAG), finalizzato a garantire la sicurezza delle derrate alimentari e degli
 
 RU 2014 1691
 1
@@ -88,7 +89,6 @@ RS 910.1
 
 Produzione agricola
 
-(UFAG), finalizzato a garantire la sicurezza delle derrate alimentari e degli
 alimenti per animali, la salute e la protezione degli animali nonché una produzione primaria ineccepibile;
 b.
 
@@ -144,10 +144,11 @@ d.
 
 allestisce il preventivo annuo e il conto annuale.
 
-3 LʼUSAV è responsabile dei sistemi dʼinformazione. Nello specifico, adotta le
+3 LʼUSAV
+
+è responsabile dei sistemi dʼinformazione. Nello specifico, adotta le
 misure necessarie per garantire una gestione economica, così come la protezione e la
 sicurezza dei dati.
-
 Art. 4
 
 Servizi con diritto di accesso
@@ -766,7 +767,7 @@ RS 152.1
 
 Sistemi dʼinformazione per il servizio veterinario pubblico. O
 
-Allegato 1
+Allegato 115
 (art. 6 cpv. 2)
 
 Catalogo dei dati di ASAN
@@ -874,15 +875,19 @@ Settore Sicurezza alimentare
 
 Settore Medicamenti veterinari
 
-2.1.5
+15
 
-Settore Professioni veterinarie
+Aggiornato dal n. I dellʼO del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4269).
 
 11
 
 916.408
 
 Produzione agricola
+
+2.1.5
+
+Settore Professioni veterinarie
 
 2.2
 
@@ -922,75 +927,90 @@ Decisioni, misure e procedure relative alle misure
 
 Tipi di misure
 
-Procedure relative
-alle misure
-
-Stato
-
-– Divieto di tenere animali
-– Confisca
-– Sequestro secondo il diritto in materia
-di epizoozie
+Procedure relative alle
+misure
 
 Diritto di audizione
+– Divieto di tenere animali
+– Confisca
+– Sequestro secondo il diritto
+in materia di epizoozie
+Decisione
+– Sequestro secondo il diritto
+in materia di derrate alimentari
+– Revoca dell’autorizzazione
+– Fatturazione dei costi
+– Misura generale
+– Divieto di allevare animali
+– Sorveglianza veterinaria
+ufficiale
+– Eliminazione
+– Misure igieniche
+– Vaccinazione
+– Indennità per gli animali
+
+Stato
 
 – Bozza
 – Sottoposto
 – Parere pervenuto
-
-– Sequestro secondo il diritto in materia
-di derrate alimentari
-– Revoca dellʼautorizzazione
-
-Decisione
-
 – Bozza
-– Sottoposta con effetto
-sospensivo
-– Sottoposta senza effetto
-sospensivo
-– Rimedio giuridico:
+– Sottoposta con effetto sospensivo
+– Sottoposta senza effetto sospensivo
+– Rimedio giuridico adottato:
 opposizione
-– Rimedio giuridico:
-reclamo / ricorso
+– Rimedio giuridico adottato:
+reclamo/ricorso
 – In vigore
 – Revocata
 – Abrogata
 
 – Fatturazione dei costi
 – Misura generale
-– Divieto di allevare animali
-
-– Fatturazione dei costi
-– Misura generale
 
 Contestazione
 
-– Bozza
-– Sottoposta
-– Revocata
-– Parere pervenuto
+–
+–
+–
+–
+
+Bozza
+Sottoposta
+Revocata
+Parere pervenuto
 
 – Misura generale
 
 Feedback
 
-– Fornito
-– Sottoposto
-– Revocato
-– Parere pervenuto
+–
+–
+–
+–
 
-– Procedimento penale
-– Controllo di verifica
-– Notifica a un altro organo
-– Avvio di un altro processo
-– Nessuna misura
-– Notifica di epizoozia allʼUSAV
-– Indennità per gli animali
+Fornito
+Sottoposto
+Revocato
+Parere pervenuto
 
-Nessuna procedura prevista
+–
+–
+–
+–
+–
+–
 
 12
+
+Procedimento penale
+Controllo di verifica
+Notifica a un altro organo
+Avvio di un altro processo
+Nessuna misura
+Notifica di epizoozia all’USAV
+
+Nessuna procedura prevista
 
 Sistemi dʼinformazione per il servizio veterinario pubblico. O
 
@@ -1083,15 +1103,15 @@ Allegato 3
 (art. 31)
 
 Abrogazione e modifica di altri atti normativi
-Lʼordinanza del 29 ottobre 200815 concernente il Sistema dʼinformazione per il
+Lʼordinanza del 29 ottobre 200816 concernente il Sistema dʼinformazione per il
 Servizio veterinario pubblico è abrogata.
 II
 Gli atti normativi qui appresso sono modificati come segue:
 
-…16
+…17
 
-15
 16
+17
 
 [RU 2008 5589, 2013 3041 n. I 14]
 Le mod. possono essere consultate alla RU 2014 1691.
