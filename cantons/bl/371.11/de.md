@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "371.11"
 title: "Verordnung zum Kantonalbankgesetz"
 lang: "de"
-version: "2011-12-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/371.11/versions/1321/show_as_json"
+version: "2015-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/371.11/versions/1378/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2590"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Kantonalbankgesetz
 
-Vom 14.12.2004 (Stand 01.12.2011)
+Vom 14.12.2004 (Stand 01.12.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -23,7 +23,7 @@ erlässt folgende Verordnung:
 
 ###### § 1 \* Abgeltung der Staatsgarantie
 
-<sup>1</sup> Die Abgeltung der Staatsgarantie beträgt CHF 8,5 Millionen.
+<sup>1</sup> Die Abgeltung der Staatsgarantie beträgt 3% des Jahresgewinns, mindestens jedoch CHF 3,5 Millionen, sofern im betreffenden Berichtsjahr ein Jahresgewinn in ausreichendem Ausmass erzielt wird. \*
 
 ###### § 2 Bankrat
 
@@ -51,6 +51,7 @@ GS 35.0382
 |---|---|---|---|---|
 | 14.12.2004 | 01.01.2005 | Erlass | Erstfassung | GS 35.0382 |
 | 29.11.2011 | 01.12.2011 | § 1 | totalrevidiert | GS 37.717 |
+| 27.10.2015 | 01.12.2015 | § 1 Abs. 1 | geändert | GS 2015.060 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -58,5 +59,6 @@ GS 35.0382
 |---|---|---|---|---|
 | Erlass | 14.12.2004 | 01.01.2005 | Erstfassung | GS 35.0382 |
 | § 1 | 29.11.2011 | 01.12.2011 | totalrevidiert | GS 37.717 |
+| § 1 Abs. 1 | 27.10.2015 | 01.12.2015 | geändert | GS 2015.060 |
 
 [^1]: SGS 371, GS 35.241
