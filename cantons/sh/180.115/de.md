@@ -3,262 +3,136 @@ jurisdiction: "SH"
 number: "180.115"
 title: "Verordnung über die Zuteilung von Parkplätzen in der kantonalen Verwaltung"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/71156/de"
+version: "2015-12-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.115/versions/1533/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14092"
-format: "pdf"
+format: "lexwork"
 ---
 
 180.115
 
-Verordnung
-über die Zuteilung von Parkplätzen
-in der kantonalen Verwaltung
-vom 18. Mai 2004
+Verordnung über die Zuteilung von Parkplätzen in der kantonalen Verwaltung
+
+Vom 18.05.2004 (Stand 01.12.2015)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 4 Abs. 1 und Art. 7 des Organisationsgesetzes
-1)
-vom 18. Februar 1985 ,
-verordnet:
-§ 1
-Diese Verordnung gilt für die auf dem Gebiet der Stadt Schaff- Geltungsbereich
-hausen und der Gemeinde Neuhausen am Rheinfall liegenden eigenen und gemieteten Parkplätze der Verwaltungseinheiten des
-Kantons im Sinne der Bestimmungen der Organisationsverordnung 2) sowie der Gerichte.
-2
-Niemand hat einen Rechtsanspruch auf einen Parkplatz. Vorbehalten bleiben anderslautende Beschlüsse des Regierungsrates.
-1
-
-§ 2
-1
-Reservierte Parkplätze auf dem Areal und in den Einstellhallen Grundsatz
-der öffentlichen Verwaltung sowie ihrer Betriebe, Anstalten oder
-Schulen stehen in erster Linie dem Dienstbetrieb zur Verfügung.
-Sie sind, soweit erforderlich, für Dienstfahrzeuge freizuhalten.
-2
-Die Zuteilung der übrigen Parkplätze erfolgt gemäss den folgenden Bestimmungen.
-§ 3
-1
-ZuteilungsFür folgende Fahrzeuge werden Parkplätze freigestellt:
-kriterien
-a) Dienstfahrzeuge;
-b) Personenwagen von Personen, die die Dienste der kantonalen
-Verwaltung in Anspruch nehmen ( Besucher);
-c) Personenwagen der Dienstwohnungsinhaber.
-Amtsblatt 2004, S. 1335.
-Schaffhauser Rechtsbuch 1997
-
-1/2005
-
-1
-
-180.115
-
-V über Zuteilung von Parkplätzen in der kantonalen Verwaltung
-
-2
-Die Zuteilung der übrigen Parkplätze erfolgt nach folgender Prioritätenordnung:
-a) an körperbehinderte Mitarbeitende, die auf die Benützung eines
-Motorfahrzeuges angewiesen sind;
-b) an Mitarbeitende, die zur Erfüllung ihrer Aufgaben regelmässig
-das private Fahrzeug benötigen und eine entsprechende Bestätigung besitzen;
-c) an Mitarbeitende mit unregelmässigem Dienst, denen vor Arbeitsbeginn oder nach Arbeitsschluss kein öffentliches Verkehrsmittel zur Verfügung steht;
-d) an die übrigen Mitarbeitenden; dabei wird der Zeitaufwand für
-den Weg vom Wohnort zum Arbeitsort mit öffentlichem bzw.
-privatem Verkehrsmittel berücksichtigt, Fahrgemeinschaften
-werden bevorzugt;
-e) sichergestellte Fahrzeuge der Polizei.
 
-Zuteilung
+gestützt auf Art. 4 Abs. 1 und Art. 7 des Organisationsgesetzes vom 18. Februar 1985[^1],
 
-2
+beschliesst:
 
-§ 4
-1
-Über die Schaffung und Verteilung von Besucher- und Mitarbeiterparkplätzen entscheidet das Hochbauamt nach Bedarf und Möglichkeit. Wenn keine einvernehmliche Lösung gefunden werden
-kann, entscheidet der Regierungsrat.
-2
-Die Zuteilung der Parkplätze erfolgt auf Antrag der Dienststellenleitenden schriftlich durch das Hochbauamt. Die Befugnis zur Zuteilung für bestimmte Parkplätze kann an andere Dienststellen übertragen werden.
-3
-Die Parkplatzbewilligung ist persönlich und wird nur auf Zusehen
-hin erteilt. Sie wird aufgehoben, wenn die persönlichen oder sachlichen Voraussetzungen gemäss § 3 nicht mehr zutreffen oder wenn
-sich eine andere Zuteilung aufdrängt.
-4
-Fest zugeteilte Parkplätze sind mit der Fahrzeugnummer zu markieren. Die Kosten für die Beschriftung fest zugeteilter Parkplätze
-sind von der Mitarbeiterin bzw. vom Mitarbeiter zu übernehmen, die
-Beschriftung erfolgt durch das Hochbauamt. Für Schäden an parkierten Fahrzeugen übernimmt der Kanton keine Haftung.
+###### § 1 Geltungsbereich
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Diese Verordnung gilt für die auf dem Gebiet der Stadt Schaffhausen und der Gemeinde Neuhausen am Rheinfall liegenden eigenen und gemieteten Parkplätze der Verwaltungseinheiten des Kantons im Sinne der Bestimmungen der Organisationsverordnung[^2] sowie der Gerichte.
 
-180.115
+<sup>2</sup> Niemand hat einen Rechtsanspruch auf einen Parkplatz. Vorbehalten bleiben anderslautende Beschlüsse des Regierungsrates.
 
-V über Zuteilung von Parkplätzen in der kantonalen Verwaltung
+###### § 2 Grundsatz
 
-§ 5
-1
-Für die Benützung der Parkplätze ist gemäss folgender Aufstel- Abgaben
-lung eine monatliche Abgabe zuzüglich MWST zu bezahlen:
-Verwendung des
-Fahrzeuges
+<sup>1</sup> Reservierte Parkplätze auf dem Areal und in den Einstellhallen der öffentlichen Verwaltung sowie ihrer Betriebe, Anstalten oder Schulen stehen in erster Linie dem Dienstbetrieb zur Verfügung. Sie sind, soweit erforderlich, für Dienstfahrzeuge freizuhalten.
 
-Mehr als 2 Dienstfahrten 3)
-pro Woche, persönl. Parkplatz
-Gelegentliche Dienstfahrten 3) , nur Arbeitsweg;
-persönl. Parkplatz
-Dienstwohnungen,
-persönl. Parkplatz
-Tägliche Dienstfahrten 3)
-oder mehr als 2 Dienstfahrten pro Woche; Poolplatz nicht zugeteilt
-Gelegentliche Dienstfahrten 3) , nur Arbeitsweg,
-Poolplatz nicht zugeteilt
-Dienststellenpoolplatz
-(min. 3 Benutzer mit
-Dienstfahrten)
+<sup>2</sup> Die Zuteilung der übrigen Parkplätze erfolgt gemäss den folgenden Bestimmungen.
 
-Altstadtbereich
+###### § 3 Zuteilungskriterien
 
-übriges Stadtgebiet und
-Neuhausen
-VGM, GZM, BBZ, LBZ, HPS,
-Kantonsschule, Zeughaus,
-Polizei, Werkhof und Weitere
-Pool
-offen gedeckt Pool
-offen gedeckt
+<sup>1</sup> Für folgende Fahrzeuge werden Parkplätze freigestellt:
 
-offen
+- a) Dienstfahrzeuge
+- b) Personenwagen von Personen, die die Dienste der kantonalen Verwaltung in Anspruch nehmen ( Besucher)
+- c) Personenwagen der Dienstwohnungsinhaber
 
-gedeckt
+<sup>2</sup> Die Zuteilung der übrigen Parkplätze erfolgt nach folgender Prioritätenordnung:
 
-80.--
+- a) an körperbehinderte Mitarbeitende, die auf die Benützung eines Motorfahrzeuges angewiesen sind
+- b) an Mitarbeitende, die zur Erfüllung ihrer Aufgaben regelmässig das private Fahrzeug benötigen und eine entsprechende Bestätigung besitzen
+- c) an Mitarbeitende mit unregelmässigem Dienst, denen vor Arbeitsbeginn oder nach Arbeitsschluss kein öffentliches Verkehrsmittel zur Verfügung steht
+- d) an die übrigen Mitarbeitenden; dabei wird der Zeitaufwand für den Weg vom Wohnort zum Arbeitsort mit öffentlichem bzw. privatem Verkehrsmittel berücksichtigt, Fahrgemeinschaften werden bevorzugt
+- e) sichergestellte Fahrzeuge der Polizei
 
-160.--
+###### § 4 Zuteilung
 
-50.--
+<sup>1</sup> Über die Schaffung und Verteilung von Besucher- und Mitarbeiterparkplätzen entscheidet das Hochbauamt nach Bedarf und Möglichkeit. Wenn keine einvernehmliche Lösung gefunden werden kann, entscheidet der Regierungsrat.
 
-100.--
+<sup>2</sup> Die Zuteilung der Parkplätze erfolgt auf Antrag der Dienststellenleitenden schriftlich durch das Hochbauamt. Die Befugnis zur Zuteilung für bestimmte Parkplätze kann an andere Dienststellen übertragen werden.
 
--
+<sup>3</sup> Die Parkplatzbewilligung ist persönlich und wird nur auf Zusehen hin erteilt. Sie wird aufgehoben, wenn die persönlichen oder sachlichen Voraussetzungen gemäss § 3 nicht mehr zutreffen oder wenn sich eine andere Zuteilung aufdrängt.
 
--
+<sup>4</sup> Fest zugeteilte Parkplätze sind mit der Fahrzeugnummer zu markieren. Die Kosten für die Beschriftung fest zugeteilter Parkplätze sind von der Mitarbeiterin bzw. vom Mitarbeiter zu übernehmen, die Beschriftung erfolgt durch das Hochbauamt. Für Schäden an parkierten Fahrzeugen übernimmt der Kanton keine Haftung.
 
-150.--
+###### § 5 Abgaben
 
-Marktpreise
+<sup>1</sup> Für die Benützung der Parkplätze ist gemäss folgender Aufstellung eine monatliche Abgabe zuzüglich MWST zu bezahlen:
 
-60.--
+| Verwendung des Fahrzeuges | Altstadtbereich | Übriges Stadtgebiet und Neuhausen[^3] |
+|---|---|---|
+| Mehr als 2 Dienstfahrten[^4] pro Woche, persönl. Parkplatz | offen: Fr. 80.00, gedeckt: Fr. 160.00 | offen: Fr. 50.00, gedeckt: Fr. 100.00 |
+| Gelegentliche Dienstfahrten[^5], nur Arbeitsweg; persönl. Parkplatz | offen: Fr. 150.00, gedeckt: Marktpreise | offen: Fr. 60.00, gedeckt: Fr. 120.00 |
+| Dienstwohnungen, persönl. Parkplatz | offen: Fr. 150.00, gedeckt: Marktpreise | gedeckt: Fr. 120.00 |
+| Tägliche Dienstfahrten[^6] oder mehr als 2 Dienstfahrten pro Woche; Poolplatz nicht zugeteilt | – | Pool offen: Fr. 20.00, Pool gedeckt: Fr. 60.00 |
+| Gelegentliche Dienstfahrten[^7], nur Arbeitsweg, Poolplatz nicht zugeteilt | offen: Fr. 120.00 | Pool offen: Fr. 40.00, Pool gedeckt: Fr. 80.00 |
+| Dienststellenpoolplatz (min. 3 Benutzer mit Dienstfahrten) | offen: gratis, gedeckt: gratis | – |
 
-120.--
+<sup>2</sup> Parkplätze können auch von mehreren Mitarbeitenden gemeinsam genutzt werden. Für solche Parkplätze ist eine verantwortliche Person zu bestimmen. Die Belegung ist unter den gemeinsamen Benutzern selbst zu regeln.
 
--
+<sup>3</sup> Dienststellenpoolplätze stehen nur für Mitarbeitende zur Verfügung, welche am betreffenden Vor- oder Nachmittag eine Dienstfahrt vornehmen müssen. Der Dienststellenpoolplatz darf in der Regel höchstens einen halben Tag (pro Dienstfahrt) von einem Mitarbeitenden belegt werden.
 
--
+<sup>4</sup> Für Mitarbeitende, die aufgrund einer schweren dauernden körperlichen Behinderung auf die Fahrzeugbenützung angewiesen sind, entfällt die Abgabepflicht.
 
-150.--
+<sup>5</sup> Die Benutzung der Besucherplätze beim Arbeitsort ist für Mitarbeitende grundsätzlich untersagt. Bei Dienstfahrten zu anderen Verwaltungsabteilungen ist das Parkieren auf Besucherplätzen erlaubt.
 
-Marktpreise
+<sup>6</sup> Für Schüler des Landwirtschaftlichen Bildungszentrums Charlottenfels gelten für die Parkgenehmigung auf dem gemeinsamen Parkplatz die halben Ansätze für «übriges Stadtgebiet».
 
--
+<sup>7</sup> Für die Krankenanstalten gelten besondere Regelungen.
 
-120.--
+<sup>8</sup> Die Abgaben werden von der Besoldung abgezogen. \*
 
--
+###### § 5a \* Gebühr für Besucherparkplätze
 
--
+<sup>1</sup> Wer einen Parkplatz auf dem Areal oder in Einstellhallen der öffentlichen Verwaltung benutzt, hat dafür in der Regel eine Gebühr zu entrichten. Die Höhe der Gebühr beträgt je nach Örtlichkeit zwischen Fr. 1.00 und Fr. 2.00 pro Stunde und wird vom Hochbauamt festgelegt. Die Besuchergebühr ist an einer zentralen Parkuhr zu bezahlen.
 
--
+<sup>2</sup> Personen, die zu Dienstzwecken die kantonale Verwaltung aufsuchen, kann eine vom Hochbauamt herausgegebene kostenlose Besucherkarte abgegeben werden. Die Befugnis zur Abgabe liegt bei den Departementen.
 
--
+<sup>3</sup> Wer trotz Gebührenpflicht ohne Bezahlung parkiert oder die bezahlte Parkzeit überschreitet, erhält Gelegenheit zur Nachzahlung einer pauschalen Gebühr von Fr. 40.00 pro angefangenem Tag.
 
-20.--
+###### § 6 \* Zuständigkeit und Abgabenerhebung
 
-60.--
+<sup>1</sup> Für die Bewirtschaftung der Parkplätze ist das kantonale Hochbauamt zuständig. Es kann die Kontrolle der Parkplatzbenützung nach Absprache an die zuständigen Departemente delegieren oder Dritte damit beauftragen.
 
-120.--
+<sup>2</sup> Bei den Schulen, Anstalten und Betrieben erfolgen die Zuteilung und die Verrechnung der Abgaben durch die eigene Verwaltung.
 
--
+###### § 7 Schlussbestimmungen
 
--
+<sup>1</sup> Diese Verordnung tritt am 1. September 2004 in Kraft.
 
--
+<sup>2</sup> Sie ersetzt die gleichnamige Verordnung vom 11. Mai 1993. Die bisherige Parkplatzzuteilung wird aufgehoben. Das Kantonale Hochbauamt ist zuständig für die Neuverteilung der Parkplätze. Die Benutzungsordnung für Parkplätze vor dem Regierungsgebäude vom 1. November 2000 wird aufgehoben.
 
-40.--
+<sup>3</sup> Diese Verordnung ist im Amtsblatt zu veröffentlichen[^8] und in die kantonale Gesetzessammlung aufzunehmen.
 
-80.--
+Abl. 2004, S. 1335
 
-gratis
+# Änderungstabelle - Nach Beschluss
 
-gratis
-
--
-
-Alle Preise zuzüglich MWST
-
-2
-Parkplätze können auch von mehreren Mitarbeitenden gemeinsam genutzt werden. Für solche Parkplätze ist eine verantwortliche
-Person zu bestimmen. Die Belegung ist unter den gemeinsamen
-Benutzern selbst zu regeln.
-3
-Dienststellenpoolplätze stehen nur für Mitarbeitende zur Verfügung, welche am betreffenden Vor- oder Nachmittag eine Dienstfahrt vornehmen müssen. Der Dienststellenpoolplatz darf in der
-Regel höchstens einen halben Tag (pro Dienstfahrt) von einem
-Mitarbeitenden belegt werden.
-4
-Für Mitarbeitende, die aufgrund einer schweren dauernden körperlichen Behinderung auf die Fahrzeugbenützung angewiesen
-sind, entfällt die Abgabepflicht.
-5
-Die Benutzung der Besucherplätze beim Arbeitsort ist für Mitarbeitende grundsätzlich untersagt. Bei Dienstfahrten zu anderen
-Verwaltungsabteilungen ist das Parkieren auf Besucherplätzen erlaubt.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2005
-
-3
-
-180.115
-
-V über Zuteilung von Parkplätzen in der kantonalen Verwaltung
-
-6
-Für Schüler des Landwirtschaftlichen Bildungszentrums Charlottenfels gelten für die Parkgenehmigung auf dem gemeinsamen
-Parkplatz die halben Ansätze für "übriges Stadtgebiet".
-7
-Für die Krankenanstalten gelten besondere Regelungen.
-
-Kontrolle und
-Abgabeerhebung
-
-SchlussBestimmungen
-
-§ 6
-Die Kontrolle der Parkplatzbenützung erfolgt durch die zuständigen
-Dienststellenleitenden. Die Abgaben werden von der Besoldung
-abgezogen. Bei den Schulen, Anstalten und Betrieben erfolgt die
-Zuteilung und die Verrechnung der Abgaben durch die eigene Verwaltung.
-§ 7
-1
-Diese Verordnung tritt am 1. September 2004 in Kraft.
-2
-Sie ersetzt die gleichnamige Verordnung vom 11. Mai 1993. Die
-bisherige Parkplatzzuteilung wird aufgehoben. Das Kantonale
-Hochbauamt ist zuständig für die Neuverteilung der Parkplätze. Die
-Benutzungsordnung für Parkplätze vor dem Regierungsgebäude
-vom 1. November 2000 wird aufgehoben.
-3
-Diese Verordnung ist im Amtsblatt zu veröffentlichen 4) und in die
-kantonale Gesetzessammlung aufzunehmen.
-
-Fussnoten:
-1)
-2)
-3)
-4)
-
-4
-
-SHR 172.100.
-SHR 172.101.
-Dienstfahrten im Sinne des Spesenreglementes (SHR 180.112)
-Amtsblatt 2004, S. 1335.
-
-Schaffhauser Rechtsbuch 1997
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.05.2004 | 01.09.2004 | Erlass | Erstfassung | Abl. 2004, S. 1335 |
+| 03.11.2015 | 01.12.2015 | § 5 Abs. 8 | eingefügt | Abl. 2015, S. 1547 |
+| 03.11.2015 | 01.12.2015 | § 5a | eingefügt | Abl. 2015, S. 1547 |
+| 03.11.2015 | 01.12.2015 | § 6 | totalrevidiert | Abl. 2015, S. 1547 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.05.2004 | 01.09.2004 | Erstfassung | Abl. 2004, S. 1335 |
+| § 5 Abs. 8 | 03.11.2015 | 01.12.2015 | eingefügt | Abl. 2015, S. 1547 |
+| § 5a | 03.11.2015 | 01.12.2015 | eingefügt | Abl. 2015, S. 1547 |
+| § 6 | 03.11.2015 | 01.12.2015 | totalrevidiert | Abl. 2015, S. 1547 |
+
+[^1]: SHR 172.100.
+[^2]: SHR 172.101.
+[^3]: VGM, GZM, BBZ, LBZ, HPS, Kantonsschule, Zeughaus, Polizei, Werkhof und Weitere.
+[^4]: Dienstfahrten im Sinne des Spesenreglementes (SHR 180.112).
+[^5]: Dienstfahrten im Sinne des Spesenreglementes (SHR 180.112).
+[^6]: Dienstfahrten im Sinne des Spesenreglementes (SHR 180.112).
+[^7]: Dienstfahrten im Sinne des Spesenreglementes (SHR 180.112).
+[^8]: Amtsblatt 2004, S. 1335.
