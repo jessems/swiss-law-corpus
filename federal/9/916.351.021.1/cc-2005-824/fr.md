@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordonnance du DFI du 23 novembre 2005 réglant l'hygiène dans la production laitière (OHyPL)"
 short: "OHyPL"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20130101-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant l’hygiène dans la production laitière
 916.351.021.1
 
 (OHyPL)
-du 23 novembre 2005 (Etat le 1er janvier 2013)
+du 23 novembre 2005 (Etat le 1er décembre 2015)
 
 Le Département fédéral de l’intérieur (DFI)1,
 vu l’art. 2 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait2,
@@ -74,10 +74,9 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depui
 1
 
 916.351.021.1
-
 Art. 3
 
-Agriculture
+Production agricole
 
 Soins et détention des animaux
 
@@ -135,6 +134,9 @@ Contrôles sanitaires laitiers
 
 ler au moins une fois par mois, à l’aide du test de Schalm, les mamelles de toutes
 les vaches dont le lait est livré. Est défectueux le lait des quartiers réagissant positivement (++, +++) au test.
+2 Dans les exploitations d’estivage, le premier contrôle doit être effectué au plus tard
+
+sept jours après l’arrivée à l’alpage.
 6
 
 2
@@ -145,13 +147,9 @@ les vaches dont le lait est livré. Est défectueux le lait des quartiers réagi
 
 916.351.021.1
 
-Hygiène dans la production laitière
+Hygiène dans la production laitière. O du DFI
 
-2 Dans les exploitations d’estivage, le premier contrôle doit être effectué au plus tard
-
-sept jours après l’arrivée à l’alpage.
 3 Le test de Schalm peut être remplacé par le dénombrement, pour chaque vache, des
-
 cellules du lait de mélange du soir et du matin effectué par les fédérations d’élevage
 ou par la mesure permanente de la conductibilité du lait par quartier. Si le nombre de
 cellules est supérieur à 150 000 ou si la conductibilité du lait d’un quartier s’écarte
@@ -226,7 +224,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depui
 
 916.351.021.1
 
-Agriculture
+Production agricole
 
 b.12 Lait d’autres espèces animales
 Critère
@@ -292,14 +290,6 @@ e.
 
 provenant de mamelles visiblement enflammées et de mamelles positives au
 test de Schalm;
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er
-mars 2008 (RO 2008 567).
-Introduit par le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5025).
-
-Hygiène dans la production laitière
-
-916.351.021.1
 
 f.
 
@@ -309,6 +299,15 @@ ou à proximité de celle-ci ou d’autres blessures qui peuvent altérer le lai
 g.
 
 obtenu durant les huit premiers jours suivant le début de la lactation;
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er
+mars 2008 (RO 2008 567).
+Introduit par le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5025).
+
+Hygiène dans la production laitière. O du DFI
+
+916.351.021.1
 
 h.
 
@@ -357,6 +356,15 @@ proximité du lieu de traite.
 déclarer au producteur de lait toute maladie éventuelle décelée par un médecin. Le
 producteur est tenu d’informer son personnel du caractère obligatoire de cette déclaration.
 
+Art. 12
+
+Traite
+
+1 Avant la traite, il faut que les récipients, les ustensiles de traite et les éléments des
+
+installations qui sont en contact avec le lait soient propres et dépourvus de toute eau
+résiduelle.
+
 14
 15
 
@@ -367,16 +375,9 @@ Introduit par le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1e
 5
 
 916.351.021.1
-Art. 12
 
-Agriculture
+Production agricole
 
-Traite
-
-1 Avant la traite, il faut que les récipients, les ustensiles de traite et les éléments des
-
-installations qui sont en contact avec le lait soient propres et dépourvus de toute eau
-résiduelle.
 2 Avant de commencer la traite, les trayons, la mamelle et les parties adjacentes doi-
 
 vent être propres.
@@ -419,7 +420,7 @@ courante avant d’être livré.
 vent la traite à une température de 8 °C ou inférieure et être entreposé à cette température.
 4 Si le lait est livré tous les deux jours, il doit être refroidi une seconde fois à une
 
-température de 6°C ou mois et être entreposé à cette température.
+température de 6°C ou moins et être entreposé à cette température.
 5 Le producteur doit vérifier régulièrement la durée de refroidissement et la tempé-
 
 rature d’entreposage. Durant le refroidissement et l’entreposage, aucune altération
@@ -430,15 +431,20 @@ acheminement vers l’établissement de transformation.
 7 Pour la fabrication de fromages, le transformateur de lait peut fixer d’autres tempé-
 
 ratures de refroidissement. La température d’entreposage ne peut cependant dépasser
-6
-
-Hygiène dans la production laitière
-
-916.351.021.1
-
 18 °C. Si elle dépasse 8 °C, le lait doit être transformé au plus tard 24 heures après la
 traite la plus ancienne. La sécurité alimentaire doit être garantie à tout moment.16
+16
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
+1er mars 2008 (RO 2008 567).
+
+Hygiène dans la production laitière. O du DFI
+
 Art. 15
+
+916.351.021.1
 
 Transport du lait
 
@@ -491,9 +497,6 @@ Locaux de nettoyage
 
 Les locaux où sont nettoyés les récipients, les installations de traite et les ustensiles à
 lait doivent remplir les exigences suivantes:
-
-16
-
 a.
 
 parois et sols lavables, résistant aux acides;
@@ -510,15 +513,7 @@ d.
 
 bon éclairage et bonne aération.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
-1er mars 2008 (RO 2008 567).
-
-7
-
-916.351.021.1
 Art. 18
-
-Agriculture
 
 Produits de nettoyage et de désinfection
 
@@ -528,6 +523,13 @@ lage d’origine ou placés dans des récipients spéciaux pourvus des dispositi
 désignation exigés par la législation sur les produits chimiques; ils doivent être bien
 fermés et conservés à un endroit suffisamment séparé des denrées alimentaires et des
 denrées fourragères.
+
+7
+
+916.351.021.1
+
+Production agricole
+
 2 Après avoir nettoyé à fond la surface des équipements, on peut utiliser de l’eau
 
 chaude d’une température de 85 °C au moins à la place des produits de désinfection.
@@ -570,19 +572,7 @@ de traite doivent être conçus de façon à garantir la propreté et l’hygiè
 2 Les sols des espaces d’attente et des lieux de traite doivent être pourvus d’un re-
 
 vêtement stable.
-
-17
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
-1er mars 2008 (RO 2008 567).
-
-Hygiène dans la production laitière
-
 Art. 23
-
-916.351.021.1
 
 Locaux, récipients et ustensiles destinés à l’entreposage du lait
 
@@ -593,6 +583,18 @@ du lait.
 2 Les récipients et les ustensiles doivent, eux aussi, être conçus de façon à limiter
 
 autant que faire se peut, les risques de contamination du lait.
+
+17
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
+1er mars 2008 (RO 2008 567).
+
+Hygiène dans la production laitière. O du DFI
+
+916.351.021.1
+
 3 Les récipients et les ustensiles ne doivent être utilisés que pour la traite, la mani-
 
 pulation, le refroidissement, l’entreposage, le transport et la reprise du lait, mais pas
@@ -604,8 +606,10 @@ Locaux d’entreposage du lait
 Les locaux destinés à l’entreposage du lait qui n’est pas livré deux fois par jour doivent remplir les exigences suivantes:
 a.
 
-être bien séparés des locaux où sont hébergés les animaux et du lieu de traite. En cas d’accès direct à l’étable, la porte de cette dernière doit être à fermeture automatique. Il faut en outre un seuil ou une grille, un sol incliné du
-côté de l’étable et une porte séparée qui donne sur l’extérieur.
+être bien séparés des locaux où sont hébergés les animaux et du lieu de
+traite. En cas d’accès direct à l’étable, la porte de cette dernière doit être à
+fermeture automatique. Il faut en outre un seuil ou une grille, un sol incliné
+du côté de l’étable et une porte séparée qui donne sur l’extérieur.
 
 b.
 
@@ -653,12 +657,6 @@ lieu propre, protégé des influences climatiques, des odeurs et des souillures,
 sol en dur est lisse et suffisamment incliné pour permettre une bonne évacuation de
 l’eau. Toutes les ouvertures de la citerne doivent pouvoir être fermées.
 
-9
-
-916.351.021.1
-
-Agriculture
-
 Section 9
 
 Dispositions finales
@@ -669,27 +667,33 @@ Abrogation du droit en vigueur
 
 L’ordonnance du DFE du 13 avril 1999 réglant l’assurance de la qualité dans
 l’exploitation de production laitière18 est abrogée.
+18
+
+[RO 1999 1930, 2000 2707, 2003 343, 2004 4093]
+
+9
+
+916.351.021.1
 Art. 27
+
+Production agricole
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-18
-
 10
 
-[RO 1999 1930, 2000 2707, 2003 343, 2004 4093]
-
-Hygiène dans la production laitière
+Hygiène dans la production laitière. O du DFI
 
 916.351.021.1
-Annexe 1
+Annexe 119
 (art. 4, al. 2)
 
 Fourrages interdits ou dont l’utilisation doit être restreinte
 La distribution des fourrages ci-dessous aux animaux laitiers et aux animaux détenus
 dans les étables abritant du bétail laitier est interdite ou soumise à certaines restrictions.
+
 1. Fourrages interdits
 –
 
@@ -745,20 +749,32 @@ Oignons
 –
 
 Fourrages ne répondant pas aux exigences de l’ordonnance du 10 juin 1999
-sur le Livre des aliments pour animaux19
+sur le Livre des aliments pour animaux20
 
 –
 
 Fourrages composés qui ne sont pas destinés aux animaux laitiers.
 
 2. Fourrages à usage quantitativement limité
+–
 
 19
-
-–
+20
 
 Chou-rave, rave blanche, racines d’endives: max. 10 kg de matière fraîche
 par animal et par jour
+
+Mise à jour selon le ch. I de l’O du DFI du 30 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4253).
+[RO 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217, 2007 4477 ch.
+V 21, 2008 3663, 2009 2853, 2010 381 2511. RO 2011 5699 art. 22]. Voir actuellement
+l’O du DEFR du 26 oct. 2011 (RS 916.307.1).
+
+11
+
+916.351.021.1
+
+Production agricole
 
 –
 
@@ -769,14 +785,6 @@ Feuilles de chou, feuilles de chou-rave, chou moellier, colza, navette, spergule
 Huile de foie de morue et produits à base de cette même huile: max. 50 g par
 animal et par jour
 
-RS 916.307.1
-
-11
-
-916.351.021.1
-
-Agriculture
-
 3. Fourrages interdits à certaines périodes
 –
 
@@ -786,11 +794,14 @@ Ensilage de feuilles de betterave: interdit durant la période de végétation
 En cas d’affouragement de petit-lait et d’autres sous-produits laitiers, il y a lieu de
 respecter les exigences suivantes:
 
+21
+
 12
 
 –
 
-L’affouragement doit avoir lieu à l’extérieur de l’étable et de la zone de traite.
+L’affouragement doit avoir lieu à l’extérieur de l’étable et de la zone de
+traite.
 
 –
 
@@ -799,11 +810,13 @@ La place d’affouragement doit être stable, facile à nettoyer et munie d’un
 
 –
 
-Les abreuvoirs et les récipients d’entreposage doivent être en acier au chrome-nickel ou en matière plastique.
+Les abreuvoirs et les récipients d’entreposage doivent être en acier au
+chrome-nickel ou en matière plastique.
 
 –
 
-Lorsqu’ils ne sont pas pasteurisés, le petit-lait ou d’autres sous-produits laitiers liquides doivent provenir exclusivement de l’établissement qui transforme le lait de l’exploitation de production laitière.
+Avant l’affouragement, le petit-lait et les autres sous-produits laitiers
+liquides sont soumis à un traitement thermique conformément aux dispositions de l’annexe 5, ch. 31a, de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux21.
 
 –
 
@@ -829,20 +842,30 @@ l’eau et désinfectés au moins une fois par semaine.
 
 L’endroit où sont affouragés le petit-lait ou d’autres sous-produits laitiers liquides doit rester propre.
 
+RS 916.441.22
+
+Hygiène dans la production laitière. O du DFI
+
 –
+
+916.351.021.1
 
 Le petit-lait non conservé et les autres sous-produits laitiers liquides non
 conservés repris la veille au soir ou le matin doivent être affouragés à midi
 au plus tard (dans les exploitations d’estivage le même jour).
 
-Hygiène dans la production laitière
+13
 
 916.351.021.1
+
+Production agricole
+
 Annexe 2
 (art. 5)
 
 Exigences requises pour passer à l’affouragement sans ensilage
 Le passage à l’affouragement sans ensilage est soumis aux exigences suivantes:
+
 1 Exigences générales
 –
 
@@ -878,7 +901,11 @@ auxiliaires sont considérés comme ensilage si leur teneur en eau est supérieu
 2 Fourrages interdits ou dont l’utilisation doit être restreinte
 Les fourrages ci-dessous sont interdits ou leur utilisation doit être restreinte pendant
 la durée de la production fromagère et durant les quatre semaines qui la précèdent:
+
 2.1 Fourrages interdits
+
+14
+
 –
 
 Fourrages secs humidifiés
@@ -899,22 +926,23 @@ Levures fraîches
 
 Ensilage séché ultérieurement
 
-–
+Hygiène dans la production laitière. O du DFI
 
-Tous types de sucre et eau sucrée comme fourrage simple
-13
+–
 
 916.351.021.1
 
-Agriculture
+Tous types de sucre et eau sucrée comme fourrage simple
 
 2.2 Fourrage interdit à certaines périodes
 Flocons de pommes de terre: leur distribution directe dans la crèche vide est interdite
 durant la période de végétation.
+
 3 Ensilage affouragé à d’autres animaux que des animaux en lactation
 Les exigences suivantes sont à remplir pour l’affouragement d’ensilage à d’autres
 animaux que les vaches en lactation, tels que le bétail à l’engrais, le jeune bétail, le
 bétail non laitier, le menu bétail et les chevaux:
+
 3.1 Hygiène du personnel
 –
 
@@ -946,7 +974,8 @@ l’aire des animaux qui reçoivent de l’ensilage.
 
 Les emplacements de stockage des balles d’ensilage sont suffisamment éloignés des étables et des aires de repos et d’affouragement des animaux laitiers.
 
-3.3 Empêchement des contaminations par le jus d’ensilage, le fumier et le lisier
+3.3 Empêchement des contaminations par le jus d’ensilage, le fumier et
+le lisier
 –
 
 Les jus d’ensilage sont éliminés de façon à exclure toute contamination de
@@ -962,22 +991,22 @@ Il est garanti que le lisier d’animaux qui reçoivent de l’ensilage ne s’�
 pas dans l’étable du bétail laitier.
 
 3.4 Exigences en matières d’organisation
-
-14
-
 –
 
 L’aire extérieure réservée aux animaux laitiers est suffisamment éloignée
 des animaux qui reçoivent de l’ensilage.
+15
+
+916.351.021.1
+
+16
+
+Production agricole
 
 –
 
 Il est garanti que les voies d’accès aux animaux laitiers ne sont pas utilisées
 par les animaux qui reçoivent de l’ensilage.
-
-Hygiène dans la production laitière
-
-916.351.021.1
 
 –
 
@@ -992,11 +1021,3 @@ jours au moins après avoir reçu leur dernière ration d’ensilage.
 
 Les pâturages des animaux laitiers et les voies d’accès aux pâturages ne doivent pas être utilisés ou empruntées durant la même période par les animaux
 qui reçoivent de l’ensilage.
-
-15
-
-916.351.021.1
-
-16
-
-Agriculture
