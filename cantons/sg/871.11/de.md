@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.11"
 title: "Vollzugsverordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/78395/de"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/78397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15722"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Vollzugsverordnung
 zum Gesetz über den Feuerschutz
-vom 9. Dezember 1969 (Stand 21. Dezember 2010)
+vom 9. Dezember 1969 (Stand 1. Dezember 2015)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -742,45 +742,41 @@ a) St.Gallen;
 b) Rorschach;
 c) Buchs;
 d) Rapperswil-Jona;
-e) Wil.
+e)* …
 1
 
-Einsatzgebiet des regionalen Stützpunktes ist die Stützpunktregion 12. Vorbehalten
-bleiben besondere interkantonale und internationale Vereinbarungen. 13
+Das Einsatzgebiet des regionalen Stützpunktes wird durch Weisungen des kantonalen Amtes für Feuerschutz festgelegt. Vorbehalten bleiben besondere interkantonale und internationale Vereinbarungen.12*
 2
 
 9
 10
 11
 12
-13
 
 12
 
 Art. 33 Abs. 2 FSG, sGS 871.1.
 Vgl. Art. 86 dieser VV.
 Vgl. Schweizerische Richtlinien für die Feuerwehren.
-Vgl. Anhang 1.
 Übereinkommen über den Schutz des Bodensees gegen Verunreinigung vom 27. Oktober
-1960, SR 0.814.283.
 
 871.11
 3
 
-Der Stützpunkt leistet nach Möglichkeit ausserhalb seines Einsatzgebietes Hilfe.
+Der Stützpunkt leistet bei Bedarf auch ausserhalb seines Einsatzgebietes Hilfe.*
 
 Art. 57a*
 
 Aufgaben
 
-Der regionale Stützpunkt leistet Hilfe bei grösseren Störfällen: 14
+Der regionale Stützpunkt leistet Hilfe bei grösseren Störfällen: 13
 a) in Betrieben;
 b) bei Transporten gefährlicher Güter auf Strasse und Schiene;
 c) auf dem Wasser.
 1
 
 Er kann zu Hilfeleistungen bei grösseren Ereignissen nach Art. 40 des Gesetzes
-über den Feuerschutz15 herangezogen werden.
+über den Feuerschutz14 herangezogen werden.
 2
 
 Er arbeitet mit der Feuerwehr und anderen Einsatzkräften sowie mit den betroffenen zivilen Organen zusammen.
@@ -790,7 +786,7 @@ Art. 57b*
 
 Organisation
 
-Im regionalen Stützpunkt werden insbesondere Chemiewehr, Ölwehr und Strahlenwehr zusammengefasst.
+Im regionalen Stützpunkt werden insbesondere Chemiewehr und Ölwehr zusammengefasst.*
 1
 
 Die Organisation richtet sich nach:
@@ -808,7 +804,7 @@ Art. 57c*
 Einsatz
 a) allgemein
 
-Der regionale Stützpunkt wird durch die zuständige Melde- und Alarmstelle aufgeboten oder durch die Gemeinde- oder die Betriebsfeuerwehr angefordert.
+Der regionale Stützpunkt wird durch die zuständige Melde- und Alarmstelle aufgeboten.*
 1
 
 Der Einsatz erfolgt gemeinsam mit der Gemeinde- oder der Betriebsfeuerwehr,
@@ -819,9 +815,10 @@ Die allgemeinen Vorschriften für den Einsatz der Feuerwehr im Ernstfall gelten
 sachgemäss.
 3
 
+13
 14
-15
 
+1960, SR 0.814.283.
 Art. 2 Abs. 4 der eidgV über den Schutz vor Störfällen (Störfallverordnung) vom 27. Februar
 1991, SR 814.012.
 sGS 871.1.
@@ -833,7 +830,7 @@ Art. 57d*
 
 b) Einsatzleitung
 
-Der Einsatz der Feuerwehren und des regionalen Stützpunktes in grösseren Störfällen16 erfolgt unter der Verantwortung der lokalen Feuerwehr.
+Der Einsatz der Feuerwehren und des regionalen Stützpunktes in grösseren Störfällen15 erfolgt unter der Verantwortung der lokalen Feuerwehr.
 1
 
 2
@@ -858,7 +855,7 @@ a) durch Reglement oder Vereinbarung;
 b) im Ereignisfall durch das zuständige Gemeindeorgan.
 2
 
-Kommandobefugnisse des kantonalen Amtes für Feuerschutz bleiben vorbehalten.17
+Kommandobefugnisse des kantonalen Amtes für Feuerschutz bleiben vorbehalten.16
 3
 
 Art. 57f*
@@ -870,7 +867,7 @@ Stützpunktgemeinde eingeteilt.
 1
 
 Sie beraten die Einsatzleitung insbesondere über:
-a) Eigenschaften der am Störfall18 beteiligten Stoffe;
+a) Eigenschaften der am Störfall17 beteiligten Stoffe;
 b) erforderliche Verhaltensregeln;
 c) notwendige Massnahmen.
 2
@@ -883,13 +880,13 @@ Art. 57g*
 Ausrüstung
 
 Das kantonale Amt für Feuerschutz legt im Einvernehmen mit dem Amt für Umwelt und Energie die Mindestanforderungen an die Ausrüstung des regionalen
-Stützpunktes fest, insbesondere hinsichtlich:
-a) Einsatzleitfahrzeug;
+Stützpunktes fest.*
+a)* …
 1
 
+15
 16
 17
-18
 
 14
 
@@ -900,21 +897,13 @@ Art. 2 Abs. 4 der eidgV über den Schutz vor Störfällen (Störfallverordnung) 
 1991, SR 814.012.
 
 871.11
-b)
-c)
-d)
-e)
-f)
-g)
-
-Chemiewehrfahrzeug;
-Ölwehr;
-Strahlenschutz;
-Spezialmaterial und Spezialfahrzeuge;
-Dekontaminationsanlagen;
-Alarmierungssystem.
-
-Es stimmt die Bedürfnisse auf die Ausrüstung der Polizei und der Zivilschutzorgane ab.
+b)* …
+c)* …
+d)* …
+e)* …
+f)* …
+g)* …
+Es stimmt die Anforderungen auf die Ausrüstung der Polizei und der Zivilschutzorgane ab.*
 2
 
 Art. 57h*
@@ -927,13 +916,13 @@ Feuerwehrdienst im regionalen Stützpunkt wird entschädigt.
 
 2
 
-Voraussetzungen und Ansätze werden gesondert geregelt. 19
+Voraussetzungen und Ansätze werden gesondert geregelt. 18
 
 Art. 57i*
 
 Betriebskosten
 
-Die Gemeinden leisten ihren Anteil an den gesamten Betriebskosten aller regionalen Stützpunkte nach der Anzahl Einwohner. Die Kosten für Aus- und Weiterbildung der Kader und Fachberater gelten nicht als anrechenbare Betriebskosten. 20
+Die Gemeinden leisten ihren Anteil an den gesamten Betriebskosten aller regionalen Stützpunkte nach der Anzahl Einwohner. Die Kosten für Aus- und Weiterbildung der Kader und Fachberater gelten nicht als anrechenbare Betriebskosten. 19
 1
 
 2
@@ -961,8 +950,8 @@ Auf Vorschlag des kantonalen Amtes für Feuerschutz kann die Verwaltungskommissi
 Sie kann ihnen höhere als die in Art. 79 dieser Verordnung erwähnten Dienstgrade verleihen.
 2
 
+18
 19
-20
 
 V über die Entschädigungen für Feuerwehrdienst im regionalen Stützpunkt, sGS 871.15.
 Vgl. Art. 16 Abs. 1 lit. c GRuSA, sGS 672.53.
@@ -1039,7 +1028,7 @@ einen Vertrauensarzt vorbehalten.
 871.11
 Art. 65a*
 
-Gewährleistung des Sollbestandes21
+Gewährleistung des Sollbestandes20
 
 Der Gemeinderat kann nichtpflichtige Altersgruppen zum Feuerwehrdienst verpflichten, wenn der Sollbestand der Feuerwehr nicht anders erreicht werden kann.
 Die Beschränkung auf bestimmte Personen oder Personengruppen ist unzulässig.
@@ -1078,7 +1067,7 @@ Art. 68
 Anrechnung von Dienstjahren
 
 Bei der gänzlichen oder teilweisen Befreiung von der Feuerwehrabgabe nach
-Art. 38 Abs. 3 des Gesetzes22 wird der in einer ausserkantonalen Gemeinde geleistete Feuerwehrdienst angerechnet.*
+Art. 38 Abs. 3 des Gesetzes21 wird der in einer ausserkantonalen Gemeinde geleistete Feuerwehrdienst angerechnet.*
 1
 
 e) Organisation
@@ -1096,8 +1085,8 @@ b) Entwurf des Feuerwehrbudgets zuhanden des Gemeinderates;
 c) Vollzug der mit dem Budget bewilligten Beschaffungen;
 1
 
+20
 21
-22
 
 Art. 35 Abs. 2 FSG, sGS 871.1.
 sGS 871.1.
@@ -1233,8 +1222,8 @@ Dienstgrade
 Für die Verleihung von Dienstgraden gilt folgende Regelung:
 
 Funktion
-Kommandant eines A-Stützpunktes23
-Kommandant eines B-Stützpunktes24 oder
+Kommandant eines A-Stützpunktes22
+Kommandant eines B-Stützpunktes23 oder
 eines Autobahn-Stützpunktes
 Kommandant einer Gemeindefeuerwehr
 Kommandant einer Betriebsfeuerwehr
@@ -1275,8 +1264,8 @@ Kurskosten
 
 Der Feuerschutzrechnung der Gebäudeversicherungsanstalt werden belastet:*
 a) Kosten der Organisation und Durchführung der vom kantonalen Amt für
-Feuerschutz durchgeführten Kurse;25
-b) Kosten von Kursen26, deren Organisation und Durchführung das kantonale
+Feuerschutz durchgeführten Kurse;24
+b) Kosten von Kursen25, deren Organisation und Durchführung das kantonale
 Amt für Feuerschutz an Fachorgane überträgt;
 c) Kurssold an die Teilnehmer.
 1
@@ -1285,10 +1274,10 @@ Die Gemeinden sind verpflichtet, den Kursteilnehmern für den Verdienstausfall
 eine angemessene Soldzulage zu gewähren und die Spesen zu vergüten.
 2
 
+22
 23
 24
 25
-26
 
 20
 
@@ -1426,9 +1415,9 @@ Art. 91a*
 
 Sorgfaltspflichten bei Übungen
 
-In Übungen gelten die gleichen Sorgfaltspflichten wie bei Einsätzen im Ernstfall. 27
+In Übungen gelten die gleichen Sorgfaltspflichten wie bei Einsätzen im Ernstfall. 26
 
-27
+26
 
 22
 
@@ -1524,7 +1513,7 @@ Art. 98*
 Feuerlöschpumpen und Motorspritzen
 
 Feuerlöschpumpen der Tanklöschfahrzeuge und Motorspritzen müssen den
-Richtlinien des Schweizerischen Feuerwehrverbandes28 entsprechen.
+Richtlinien des Schweizerischen Feuerwehrverbandes27 entsprechen.
 1
 
 Das kantonale Amt für Feuerschutz unterzieht neue Pumpen einer Abnahmeprüfung.
@@ -1560,7 +1549,7 @@ Transportbereitschaft
 Das Material, das auf dem Schadenplatz gebraucht wird, muss verladen sein, soweit dafür Fahrzeuge vorhanden sind.
 1
 
-28
+27
 
 24
 
@@ -1634,7 +1623,7 @@ Die auswärtigen Feuerwehren sind zu entlassen, sobald es die Lage auf dem Schad
 2
 
 Auswärtige Feuerwehren haben nur Anspruch auf Besoldung und Deckung der
-Selbstkosten, wenn sie für besondere Leistungen beansprucht werden. 29
+Selbstkosten, wenn sie für besondere Leistungen beansprucht werden. 28
 3
 
 Art. 107
@@ -1686,7 +1675,7 @@ Der Kommandant kann die Feuerwehr im Ernstfalleinsatz auf Kosten der
 Gemeinde verpflegen lassen.
 1
 
-29
+28
 
 26
 
@@ -1862,12 +1851,12 @@ Art. 125*
 Gebühren für besondere Massnahmen
 
 Der Inhaber einer Baute oder Anlage wird gebührenpflichtig, wenn:
-a) die in der Baute oder Anlage vorhandenen Stoffe, Erzeugnisse und Sonderabfälle eine bestimmte Menge ihrer festgelegten Mengenschwelle 30 erreichen und
-dadurch die Bereitstellung besonderer Massnahmen 31 erfordern;
+a) die in der Baute oder Anlage vorhandenen Stoffe, Erzeugnisse und Sonderabfälle eine bestimmte Menge ihrer festgelegten Mengenschwelle 29 erreichen und
+dadurch die Bereitstellung besonderer Massnahmen 30 erfordern;
 b) in der Baute oder Anlage zwar keine Stoffe, Erzeugnisse und Sonderabfälle mit
-festgelegter Mengenschwelle32 vorhanden sind, für die Baute oder Anlage aber
+festgelegter Mengenschwelle31 vorhanden sind, für die Baute oder Anlage aber
 infolge anderer Gefährdung, wie hoher Brandbelastung, Lagerung von feuergefährlichen Materialien oder besonderer Personengefährdung, besondere
-Massnahmen33 bereitgestellt werden müssen.
+Massnahmen32 bereitgestellt werden müssen.
 1
 
 Art. 125a*
@@ -1876,7 +1865,7 @@ Besondere Massnahmen
 a) Gefährdungsklassen
 
 Die Gemeinde ermittelt anhand der Gefahrenpotentiale der Bauten und Anlagen
-in ihrem Einsatzgebiet die besonderen Massnahmen. 34
+in ihrem Einsatzgebiet die besonderen Massnahmen. 33
 1
 
 Sie teilt die Bauten und Anlagen nach Art. 125 dieser Verordnung in Gefährdungsklassen ein und erhebt für ihre Aufwendungen Gebühren.
@@ -1890,7 +1879,7 @@ Art. 125b*
 
 b) Gefährdungsklassen 1 bis 3
 
-Bauten und Anlagen nach Art. 125 dieser Verordnung, für die besondere Massnahmen nach Art. 51 lit. b bis d des Gesetzes über den Feuerschutz 35 bereitzustellen sind, werden in die Gefährdungsklasse 1, 2 oder 3 eingeteilt.
+Bauten und Anlagen nach Art. 125 dieser Verordnung, für die besondere Massnahmen nach Art. 51 lit. b bis d des Gesetzes über den Feuerschutz 34 bereitzustellen sind, werden in die Gefährdungsklasse 1, 2 oder 3 eingeteilt.
 1
 
 Bauten und Anlagen nach Art. 125 lit. a dieser Verordnung werden nach der
@@ -1904,12 +1893,12 @@ Die Einteilung erfolgt nach dem Stoff, Erzeugnis oder Sonderabfall mit der
 höchsten Menge in Prozent der entsprechenden Mengenschwelle.
 3
 
+29
 30
 31
 32
 33
 34
-35
 
 30
 
@@ -1930,7 +1919,7 @@ Art. 125c*
 
 c) besondere Gefährdungsklassen
 
-Bauten und Anlagen nach Art. 125 dieser Verordnung, für die besondere Massnahmen nach Art. 51 lit. a des Gesetzes über den Feuerschutz 36 bereitzustellen
+Bauten und Anlagen nach Art. 125 dieser Verordnung, für die besondere Massnahmen nach Art. 51 lit. a des Gesetzes über den Feuerschutz 35 bereitzustellen
 sind, werden in besondere Gefährdungsklassen eingeteilt.
 1
 
@@ -1977,7 +1966,7 @@ Gebäudewertes.
 Sie wird durch die Gebäudeversicherungsanstalt mit dem Prämienbetreffnis erhoben.
 2
 
-36
+35
 
 sGS 871.1.
 
@@ -1994,16 +1983,16 @@ Aufhebung bisherigen Rechtes
 
 Es werden aufgehoben:
 a) die Vollzugsverordnung zum Gesetz über die Feuerpolizei vom 18. April
-1936;37
-b) die Verordnung betreffend feuerpolizeiliche Vorschriften bei Wind und Föhnwetter vom 23. August 1892;38
-c) die Verordnung über die Erstellung und den Betrieb von Ölfeuerungen für Beheizung von Wohn- und Arbeitsräumen vom 23. Juni 1925;39
+1936;36
+b) die Verordnung betreffend feuerpolizeiliche Vorschriften bei Wind und Föhnwetter vom 23. August 1892;37
+c) die Verordnung über die Erstellung und den Betrieb von Ölfeuerungen für Beheizung von Wohn- und Arbeitsräumen vom 23. Juni 1925;38
 d) die Verordnung über Einstellräume und Reparaturwerkstätten für
-Motorfahrzeuge vom 23. Juni 1925;40
-e) die Verordnung über die Hausinstallationen für Gas vom 9. Mai 1936;41
-f) die Verordnung betreffend das Feuerwehrwesen vom 9. Mai 1936;42
+Motorfahrzeuge vom 23. Juni 1925;39
+e) die Verordnung über die Hausinstallationen für Gas vom 9. Mai 1936;40
+f) die Verordnung betreffend das Feuerwehrwesen vom 9. Mai 1936;41
 g) die noch in Kraft stehenden Vorschriften der Verordnung über die Errichtung
 und den Betrieb von Lichtspieltheatern und Filmverleihgeschäften vom
-3. April 1928.43
+3. April 1928.42
 1
 
 Art. 128*
@@ -2012,7 +2001,7 @@ Art. 128*
 
 Art. 129
 
-b) bestehende Bauten und Anlagen44
+b) bestehende Bauten und Anlagen43
 
 Bestehende Bauten, Anlagen und Einrichtungen, die den Vorschriften dieser Verordnung nicht entsprechen, sind zulässig, wenn sie nach den zur Zeit der Erstellung geltenden Vorschriften errichtet wurden. Bilden sie eine besondere Gefahr,
 insbesondere wenn sie unter Art. 14 dieser Verordnung fallen, so kann die Anpassung an die Vorschriften dieser Verordnung verfügt werden.
@@ -2029,6 +2018,7 @@ Vollzugsbeginn
 
 Diese Verordnung tritt am 1. Januar 1970 in Vollzug.
 
+36
 37
 38
 39
@@ -2036,7 +2026,6 @@ Diese Verordnung tritt am 1. Januar 1970 in Vollzug.
 41
 42
 43
-44
 
 32
 
@@ -2283,27 +2272,27 @@ Art. 56a
 Art. 56b
 Gliederungstitel 3.1.2bis.
 Art. 57
+Art. 57, Abs. 1, e)
+Art. 57, Abs. 2
+Art. 57, Abs. 3
 Art. 57a
 Art. 57b
+Art. 57b, Abs. 1
 Art. 57c
+Art. 57c, Abs. 1
 Art. 57d
 Art. 57e
 Art. 57f
 Art. 57g
-Art. 57h
-Art. 57i
-Art. 60, Abs. 1
-Art. 62, Abs. 1
-Art. 64, Abs. 1
-Art. 64, Abs. 2
-Art. 64, Abs. 3
-Art. 65, Abs. 1
-Art. 65a
-Art. 66
-Art. 68, Abs. 1
-Art. 69
-Art. 70
-Art. 71
+Art. 57g, Abs. 1
+Art. 57g, Abs. 1, a)
+Art. 57g, Abs. 1, b)
+Art. 57g, Abs. 1, c)
+Art. 57g, Abs. 1, d)
+Art. 57g, Abs. 1, e)
+Art. 57g, Abs. 1, f)
+Art. 57g, Abs. 1, g)
+Art. 57g, Abs. 2
 
 34
 
@@ -2330,27 +2319,27 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+aufgehoben
+geändert
 geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 
 nGS-Fundstelle
 46-35
@@ -2375,27 +2364,27 @@ nGS-Fundstelle
 42-101
 26-149
 45-22
+2015-090
+2015-090
+2015-090
 26-149
 26-149
+2015-090
 26-149
+2015-090
 26-149
 26-149
 26–149
 42-101
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-42-141
-26–149
-42-141
-42-141
-42-141
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
 
 Erlassdatum
 21.12.2010
@@ -2420,27 +2409,27 @@ Erlassdatum
 30.10.2007
 19.11.1991
 15.12.2009
+16.02.2015
+16.02.2015
+16.02.2015
 19.11.1991
 19.11.1991
+16.02.2015
 19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-30.10.2007
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
+16.02.2015
 19.11.1991
 19.11.1991
 19.11.1991
 30.10.2007
-19.11.1991
-30.10.2007
-30.10.2007
-30.10.2007
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
 
 Vollzugsbeginn
 keine Angabe
@@ -2465,30 +2454,44 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.12.2015
+01.12.2015
+01.12.2015
+keine Angabe
+keine Angabe
+01.12.2015
+keine Angabe
+01.12.2015
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 
 871.11
 Bestimmung
+Art. 57h
+Art. 57i
+Art. 60, Abs. 1
+Art. 62, Abs. 1
+Art. 64, Abs. 1
+Art. 64, Abs. 2
+Art. 64, Abs. 3
+Art. 65, Abs. 1
+Art. 65a
+Art. 66
+Art. 68, Abs. 1
+Art. 69
+Art. 70
+Art. 71
 Art. 72, Abs. 1, d)
 Art. 72, Abs. 1, k)
 Art. 74, Abs. 2
@@ -2518,22 +2521,22 @@ Art. 97, Abs. 3
 Art. 98
 Art. 102, Abs. 1
 Art. 102, Abs. 3
-Gliederungstitel 3.1.8.
-Art. 103
-Art. 104
-Art. 104bis
-Art. 105
-Art. 113
-Art. 115
-Gliederungstitel 3.2.
-Art. 118, Abs. 2
-Art. 118, Abs. 3
-Art. 119, Abs. 1
-Art. 120, Abs. 1
-Art. 120, Abs. 2
-Art. 122, Abs. 3
 
 Änderungstyp
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -2563,22 +2566,22 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+42-141
+26–149
+42-141
+42-141
+42-141
 26–149
 26–149
 26–149
@@ -2608,22 +2611,22 @@ nGS-Fundstelle
 26–149
 26–149
 26–149
-42–141
-42–141
-42–141
-42–141
-26–149
-42-32
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
 
 Erlassdatum
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+30.10.2007
+19.11.1991
+30.10.2007
+30.10.2007
+30.10.2007
 19.11.1991
 19.11.1991
 19.11.1991
@@ -2645,20 +2648,6 @@ Erlassdatum
 19.11.1991
 19.11.1991
 19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-19.11.1991
-12.12.2006
 19.11.1991
 19.11.1991
 19.11.1991
@@ -2717,6 +2706,20 @@ keine Angabe
 
 871.11
 Bestimmung
+Gliederungstitel 3.1.8.
+Art. 103
+Art. 104
+Art. 104bis
+Art. 105
+Art. 113
+Art. 115
+Gliederungstitel 3.2.
+Art. 118, Abs. 2
+Art. 118, Abs. 3
+Art. 119, Abs. 1
+Art. 120, Abs. 1
+Art. 120, Abs. 2
+Art. 122, Abs. 3
 Art. 122, Abs. 4
 Art. 123
 Art. 125
@@ -2729,12 +2732,28 @@ Art. 126a
 Gliederungstitel 3bis.
 Art. 126b
 Art. 128
+Anhang 1
+Anhang 2
 
 Änderungstyp
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2743,8 +2762,24 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
+aufgehoben
+Inhalt geändert
 
 nGS-Fundstelle
+42–141
+42–141
+42–141
+42–141
+26–149
+42-32
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
 26–149
 26–149
 26–149
@@ -2757,8 +2792,24 @@ nGS-Fundstelle
 31-131
 35-65
 26-149
+2015-090
+26–147
 
 Erlassdatum
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+19.11.1991
+12.12.2006
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
 19.11.1991
 19.11.1991
 19.11.1991
@@ -2771,6 +2822,8 @@ Erlassdatum
 27.08.1996
 07.11.2000
 19.11.1991
+16.02.2015
+08.11.1990
 
 Vollzugsbeginn
 keine Angabe
@@ -2785,38 +2838,39 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.12.2015
+keine Angabe
 
 Änderungstyp
 Grunderlass
 aufgehoben
+Inhalt geändert
 geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 
 nGS-Fundstelle
 6, 353
 24-64
+26–147
 26-149
 26–149
 26–149
@@ -2824,45 +2878,12 @@ nGS-Fundstelle
 26–149
 26-149
 26-149
-26-149
-26-149
-26-149
-26-149
-26-149
-26-149
-26-149
-26-149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 09.12.1969
 03.10.1989
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
-19.11.1991
+08.11.1990
 19.11.1991
 19.11.1991
 19.11.1991
@@ -2884,26 +2905,11 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
 Art. 19
+Anhang 2
 Art. 16
 Art. 30
 Art. 31
@@ -2911,23 +2917,6 @@ Art. 32
 Art. 33
 Gliederungstitel 3.
 Art. 54, Abs. 2
-Art. 56
-Art. 56a
-Gliederungstitel 3.1.2bis.
-Art. 57a
-Art. 57b
-Art. 57c
-Art. 57d
-Art. 57e
-Art. 57f
-Art. 57h
-Art. 57i
-Art. 60, Abs. 1
-Art. 62, Abs. 1
-Art. 64, Abs. 1
-Art. 64, Abs. 2
-Art. 64, Abs. 3
-Art. 65, Abs. 1
 
 871.11
 Erlassdatum
@@ -3021,6 +3010,23 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 56
+Art. 56a
+Gliederungstitel 3.1.2bis.
+Art. 57a
+Art. 57b
+Art. 57c
+Art. 57d
+Art. 57e
+Art. 57f
+Art. 57h
+Art. 57i
+Art. 60, Abs. 1
+Art. 62, Abs. 1
+Art. 64, Abs. 1
+Art. 64, Abs. 2
+Art. 64, Abs. 3
+Art. 65, Abs. 1
 Art. 65a
 Art. 68, Abs. 1
 Art. 72, Abs. 1, d)
@@ -3047,25 +3053,25 @@ Art. 95
 Art. 96, Abs. 2
 Art. 97, Abs. 2
 Art. 97, Abs. 3
-Art. 98
-Art. 102, Abs. 1
-Art. 102, Abs. 3
-Art. 105
-Art. 115
-Gliederungstitel 3.2.
-Art. 118, Abs. 2
-Art. 118, Abs. 3
-Art. 119, Abs. 1
-Art. 120, Abs. 1
-Art. 120, Abs. 2
-Art. 122, Abs. 3
-Art. 122, Abs. 4
-Art. 123
-Art. 125
-Art. 125a
-Art. 125b
 
 Änderungstyp
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 eingefügt
 geändert
 geändert
@@ -3091,35 +3097,15 @@ geändert
 aufgehoben
 geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 eingefügt
 
 nGS-Fundstelle
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
-26–149
+26-149
+26-149
+26-149
+26-149
+26-149
+26-149
 26-149
 26-149
 26–149
@@ -3139,6 +3125,9 @@ nGS-Fundstelle
 26–149
 26–149
 26–149
+26–149
+26-149
+26-149
 26–149
 26–149
 26–149
@@ -3163,6 +3152,23 @@ Erlassdatum
 19.11.1991
 19.11.1991
 19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
+19.11.1991
 23.11.1993
 27.08.1996
 18.11.1997
@@ -3173,23 +3179,6 @@ Erlassdatum
 17.12.2002
 17.12.2002
 12.12.2006
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
-30.10.2007
 30.10.2007
 30.10.2007
 30.10.2007
@@ -3251,6 +3240,23 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 98
+Art. 102, Abs. 1
+Art. 102, Abs. 3
+Art. 105
+Art. 115
+Gliederungstitel 3.2.
+Art. 118, Abs. 2
+Art. 118, Abs. 3
+Art. 119, Abs. 1
+Art. 120, Abs. 1
+Art. 120, Abs. 2
+Art. 122, Abs. 3
+Art. 122, Abs. 4
+Art. 123
+Art. 125
+Art. 125a
+Art. 125b
 Art. 125c
 Art. 125d
 Gliederungstitel 3.3.
@@ -3277,32 +3283,9 @@ Art. 13
 Art. 13a
 Art. 14
 Art. 14bis
-Art. 15
-Art. 17
-Art. 18
-Art. 20
-Art. 22
-Art. 23
-Art. 23bis
-Art. 24
-Art. 25
-Art. 26bis
-Art. 34
-Art. 35
-Art. 38
-Art. 41
-Art. 42
-Art. 43
-Art. 45
 
 Änderungstyp
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
+geändert
 geändert
 eingefügt
 geändert
@@ -3313,6 +3296,29 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3322,25 +3328,25 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
+26–149
 26–149
 26–149
 26–149
@@ -3355,23 +3361,6 @@ nGS-Fundstelle
 38-26
 38-26
 42-32
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
-42-141
 42-141
 42-141
 42-141
@@ -3402,6 +3391,23 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
+30.10.2007
 15.12.2009
 15.12.2009
 15.12.2009
@@ -3412,6 +3418,7 @@ Erlassdatum
 21.12.2010
 21.12.2010
 21.12.2010
+16.02.2015
 
 Vollzugsbeginn
 keine Angabe
@@ -3439,8 +3446,43 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.12.2015
 
 Bestimmung
+Art. 15
+Art. 17
+Art. 18
+Art. 20
+Art. 22
+Art. 23
+Art. 23bis
+Art. 24
+Art. 25
+Art. 26bis
+Art. 34
+Art. 35
+Art. 38
+Art. 41
+Art. 42
+Art. 43
+Art. 45
 Art. 46
 Art. 47bis
 Art. 48
@@ -3466,9 +3508,27 @@ Art. 39
 Art. 40
 Art. 44
 Art. 47
+Art. 57, Abs. 1, e)
 
 Änderungstyp
 geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -3493,6 +3553,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 nGS-Fundstelle
 42-141
@@ -3500,6 +3561,23 @@ nGS-Fundstelle
 42-141
 42-141
 42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
+42-141
 42-101
 42-101
 42-141
@@ -3520,37 +3598,92 @@ nGS-Fundstelle
 46-35
 46-35
 46-35
+2015-090
 
 39
 
-871.11
-Anhang 11
+871.11
+Erlassdatum
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
+16.02.2015
 
-Stützpunktregionen
-Stützpunktgemeinden
+40
 
-zugehörige politische Gemeinden
+Vollzugsbeginn
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
 
-St.Gallen	
-St.Gallen, Wittenbach, Häggenschwil, Muolen, Mörschwil,
-Berg, Untereggen, Gossau, Andwil, Waldkirch und Gaiserwald
-Rorschach	Goldach, Steinach, Tübach, Eggersriet, Rorschacherberg, Rorschach, Thal, Rheineck, St.Mar­grethen, Au, Berneck, Balgach,
-Diepoldsau und Widnau
-Buchs	
-Rebstein, Marbach, Altstätten, Eichberg, Oberriet, Rüthi,
-Sennwald, Gams, Grabs, Wildhaus-Alt St.Jo­
-hann, Buchs,
-­Sevelen, Wartau, Sargans, Vilters-Wangs, Bad Ragaz, Pfäfers,
-Mels, Flums, Walenstadt und Quarten
-Rapperswil-Jona	Amden, Weesen, Schänis, Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon, Rapperswil-Jona,
-Eschenbach, Goldingen und St.Gallenkappel
-Wil	Stein, Nesslau-Krummenau, Ebnat-Kappel, Wattwil, Lichtensteig, Krinau, Oberhelfenschwil, Neckertal, Hemberg, Bütschwil, Lütisburg, Mosnang, Kirchberg, Ganterschwil, Jonschwil,
-Ober­uzwil, Uzwil, Flawil, Degersheim, Wil, Bronschhofen,
-Zuzwil, Oberbüren, Niederbüren und Niederhelfenschwil.
+Bestimmung
+Art. 57, Abs. 2
+Art. 57, Abs. 3
+Art. 57b, Abs. 1
+Art. 57c, Abs. 1
+Art. 57g, Abs. 1
+Art. 57g, Abs. 1, a)
+Art. 57g, Abs. 1, b)
+Art. 57g, Abs. 1, c)
+Art. 57g, Abs. 1, d)
+Art. 57g, Abs. 1, e)
+Art. 57g, Abs. 1, f)
+Art. 57g, Abs. 1, g)
+Art. 57g, Abs. 2
+Anhang 1
 
-1
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 
-Geändert durch XI. Nachtrag vom 15. Dezember 2009, nGS 45–22.
+nGS-Fundstelle
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
+2015-090
 
 871.11
 Anhang 21
