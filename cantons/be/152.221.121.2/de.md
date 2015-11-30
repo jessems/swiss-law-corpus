@@ -3,271 +3,687 @@ jurisdiction: "BE"
 number: "152.221.121.2"
 title: "Direktionsverordnung über die Delegation von Befugnissen der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/127369/de"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/127379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22752"
 format: "pdf"
 ---
 
+1
+
 152.221.121.2
-17. Januar 2001
 
-Direktionsverordnung über die Delegation von Befugnissen der
-Gesundheits- und Fürsorgedirektion (DelDV GEF)
+Direktionsverordnung
+über die Delegation von Befugnissen der Gesundheits- und
+Fürsorgedirektion (DelDV GEF)
+vom 17.01.2001 (Stand 01.12.2015)
+
 Die Gesundheits- und Fürsorgedirektion des Kantons Bern,
-gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und
-der Verwaltung (Organisationsgesetz, OrG [BSG 152.01]), Artikel 5 Absatz 2 der Verordnung vom 29.
-November 2000 über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion
-(Organisationsverordnung GEF, OrV GEF [BSG 152.221.121.1]), Artikel 19 Absatz 2 des Personalgesetzes
-vom 16. September 2004 (PG [BSG 153.011.1]), Artikel 2 Absatz 3, 8 Absatz 2, 12 Absatz 1, 59, 99 Absatz
-1, 113 Absatz 1, 118, 132, 156, 157 Absatz 1, 175 Absatz 2 Buchstabe b der Personalverordnung vom 18.
-Mai 2005 (PV [BSG 153.01]), sowie Artikel 153 Absatz 1 der Verordnung vom 3. Dezember 2003 über die
-Steuerung von Finanzen und Leistungen (FLV [BSG 621.1]),
-beschliesst: [Ingress Fassung vom 3. 5. 2006]
-I. Geltungsbereich
+gestützt auf Artikel 43 des Gesetzes vom 20. Juni 1995 über die Organisation
+des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG 1)), Artikel
+5 Absatz 2 der Verordnung vom 29. November 2000 über die Organisation und
+die Aufgaben der Gesundheits- und Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF2)), Artikel 19 Absatz 2 des Personalgesetzes vom 16. September 2004 (PG3)), Artikel 2 Absatz 3, 8 Absatz 2, 12 Absatz 1, 59, 99 Absatz
+1, 113 Absatz 1, 118, 132, 156, 157 Absatz 1, 175 Absatz 2 Buchstabe b der
+Personalverordnung vom 18. Mai 2005 (PV 4)), sowie Artikel 153 Absatz 1 der
+Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und
+Leistungen (FLV5)), *
+beschliesst:
+
+1 Geltungsbereich
 Art. 1
-1 Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Gesundheits- und
+1
+Diese Verordnung regelt die Delegation von Personal- und Ausgabenbefugnissen der Gesundheits- und Fürsorgedirektion an die ihr unterstellten Verwaltungs- und diesen gleichgestellten Organisationseinheiten.
+2
 
-Fürsorgedirektion an die ihr unterstellten Verwaltungs- und diesen gleichgestellten Organisationseinheiten.
-2 Vorbehalten bleiben Kompetenzregelungen aufgrund übergeordneten Rechts sowie in Spezialerlassen
+Vorbehalten bleiben Kompetenzregelungen aufgrund übergeordneten Rechts
+sowie in Spezialerlassen vorgesehene Mitwirkungs- und Zustimmungsrechte
+anderer Direktionen.
 
-vorgesehene Mitwirkungs- und Zustimmungsrechte anderer Direktionen.
-II. Befugnisse im Personalbereich
-1. ... [Titel aufgehoben am 3. 5. 2006]
+1)
+
+BSG 152.01
+BSG 152.221.121.1
+3)
+BSG 153.011.1
+4)
+BSG 153.01
+5)
+BSG 621.1
+* Änderungstabellen am Schluss des Erlasses
+01-14
+2)
+
+152.221.121.2
+
+2
+
+2 Befugnisse im Personalbereich
+2.1 … *
 Art. 2
+
 Begründung und Beendigung von Anstellungsverhältnissen
-1. Regierungsrat [Fassung vom 3. 5. 2006]
-Der Regierungsrat ist zuständig für die Begründung und Beendigung des Anstellungsverhältnisses der
-Inhaberinnen und Inhaber der Direktionskaderstellen gemäss Artikel 20 OrV GEF [BSG 152.221.121].
+1. Regierungsrat *
+1
+Der Regierungsrat ist zuständig für die Begründung und Beendigung des Anstellungsverhältnisses der Inhaberinnen und Inhaber der Direktionskaderstellen
+gemäss Artikel 20 OrV GEF6).
 Art. 3
-2. Gesundheits- und Fürsorgedirektorin,
-Gesundheits- und Fürsorgedirektor [Fassung vom 3. 5. 2006]
-Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor ist zuständig für die
-Begründung und die Beendigung der übrigen Anstellungsverhältnisse der Mitarbeiterinnen und Mitarbeiter,
-soweit diese Kompetenzen nicht in dieser Direktionsverordnung delegiert sind.
+
+2. Gesundheits- und Fürsorgedirektorin, Gesundheits- und Fürsorgedirektor *
+1
+Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor ist zuständig für die Begründung und die Beendigung der übrigen
+Anstellungsverhältnisse der Mitarbeiterinnen und Mitarbeiter, soweit diese
+Kompetenzen nicht in dieser Direktionsverordnung delegiert sind.
 Art. 4
-3. Zentralverwaltung [Fassung vom 3. 5. 2006]
-1 Die Begründung und Beendigung der Anstellungsverhältnisse von Mitarbeiterinnen und Mitarbeitern der
+3. Zentralverwaltung *
+1
+Die Begründung und Beendigung der Anstellungsverhältnisse von Mitarbeiterinnen und Mitarbeitern der Zentralverwaltung, deren Funktionen nicht höher
+als in Gehaltsklasse 20 eingereiht sind, erfolgt im Generalsekretariat durch die
+Generalsekretärin oder den Generalsekretär und in den Ämtern durch die
+Amtsvorsteherin oder den Amtsvorsteher. *
+2
 
-Zentralverwaltung, deren Stellen nicht höher als in Gehaltsklasse 20 eingereiht sind, erfolgt im
-Generalsekretariat durch die Generalsekretärin oder den Generalsekretär und in den Ämtern durch die
-Amtsvorsteherin oder den Amtsvorsteher.
-2 Die Begründung und Beendigung befristeter Anstellungsverhältnisse von Mitarbeiterinnen und
+Die Begründung und Beendigung befristeter Anstellungsverhältnisse von Mitarbeiterinnen und Mitarbeitern, deren Funktionen höher als in der Gehaltsklasse 20 eingereiht sind, erfolgt im Generalsekretariat durch die Generalsekretärin
+oder den Generalsekretär und in den Ämtern durch die Amtsvorsteherin oder
+den Amtsvorsteher. Ausgenommen bleiben Verträge bezüglich Direktionskaderstellen gemäss Artikel 2. *
+3
 
-Mitarbeitern, deren Stellen höher als in der Gehaltsklasse 20 eingereiht sind, erfolgt durch die
-Generalsekretärin oder den Generalsekretär. Ausgenommen bleiben Verträge zur Gewinnung speziell
-qualifizierten Personals nach Artikel 19 Buchstabe a PV [BSG 153.011.1] sowie bezüglich
-Direktionskaderstellen gemäss Artikel 2. [Fassung vom 3. 5. 2006]
-3 Für die Beendigung von Anstellungsverhältnissen durch die Ernennungsbehörde muss vorgängig die
+6)
 
-Zustimmung der Gesundheits- und Fürsorgedirektorin oder des Gesundheits- und Fürsorgedirektors
-eingeholt werden. [Entspricht dem bisherigen Absatz 2]
+…*
 
-Art. 5 [Fassung vom 3. 5. 2006]
+BSG 152.221.121
+
+3
+
+152.221.121.2
+
+Art. 5 *
 4. Gleichgestellte Organisationseinheiten
-Die Begründung und Beendigung von Anstellungsverhältnissen in den gleichgestellten
-Organisationseinheiten erfolgt durch
-a
-
-die Vorsteherin oder den Vorsteher der Kantonalen Sprachheilschule Münchenbuchsee und der
-Schulheime Schloss Erlach und Landorf Köniz-Schlössli Kehrsatz,
+1
+Die Begründung und Beendigung von Anstellungsverhältnissen in den gleichgestellten Organisationseinheiten erfolgt durch
+a*
 
 b
 
-das im Geschäftsreglement der gleichgestellten Organisationseinheit als zuständig bezeichnete
-Organ der Universitären Psychiatrischen Dienste, der Psychiatrischen Dienste Biel-Seeland–
-Berner Jura sowie des Psychiatriezentrums Münsingen, für alle Anstellungsverhältnisse, mit
-Ausnahme der zweiten Führungsebene gemäss den jeweiligen Geschäftsreglementen und
-Leistungsverträgen.
+die Gesamtleiterin oder den Gesamtleiter des Pädagogischen Zentrums
+für Hören und Sprache Münchenbuchsee, des Schulheims Schloss Erlach
+und des Zentrums für Sozial- und Heilpädagogik Landorf Köniz-Schlössli
+Kehrsatz,
+das im Geschäftsreglement der gleichgestellten Organisationseinheit als
+zuständig bezeichnete Organ der Universitären Psychiatrischen Dienste,
+der Psychiatrischen Dienste Biel-Seeland–Berner Jura sowie des
+Psychiatriezentrums Münsingen, für alle Anstellungsverhältnisse, mit Ausnahme der zweiten Führungsebene gemäss den jeweiligen Geschäftsreglementen und Leistungsverträgen.
 
-Art. 6 [Fassung vom 3. 5. 2006]
+Art. 6 *
 Mitwirkung der Abteilung Personal und Organisation
-Die Abteilung Personal und Organisation des Generalsekretariats holt bei der Begründung des
-Anstellungsverhältnisses die Zustimmung des Personalamts ein, wenn von den in Anhang II zur
-Personalverordnung festgelegten Werten für das Anfangsgehalt abgewichen wird.
-2. ... [Titel aufgehoben am 3. 5. 2006]
-Art. 7 [Fassung vom 3. 5. 2006]
+1
+Die Abteilung Personal und Organisation des Generalsekretariats holt bei der
+Begründung des Anstellungsverhältnisses die Zustimmung des Personalamts
+ein, wenn von den in Anhang II zur Personalverordnung festgelegten Werten
+für das Anfangsgehalt abgewichen wird. *
+
+2.2 … *
+Art. 7 *
 Führung des Stellenplans
-Die Führung des Stellenplans und die Freigabe von Stellenmutationen zuhanden der Finanzdirektion
-obliegt
+1
+Die Führung des Stellenplans und die Freigabe von Stellenmutationen zuhanden der Finanzdirektion obliegt
 a
+b*
 
-für das Generalsekretariat und die Ämter der Zentralverwaltung der Abteilung Personal und
-Organisation des Generalsekretariats,
+c*
 
-b
+für das Generalsekretariat und die Ämter der Zentralverwaltung der Abteilung Personal und Organisation des Generalsekretariats,
+für die Universitären Psychiatrischen Dienste, die Psychiatrischen Dienste
+Biel-Seeland – Berner Jura sowie das Psychiatriezentrum Münsingen
+dem nach ihrem Geschäftsreglement zuständigen Organ nach Zustimmung der Abteilung Personal und Organisation des Generalsekretariats,
+für
+das
+Pädagogische
+Zentrum
+für
+Hören
+und
+Sprache
+Münchenbuchsee,das Schulheim Schloss Erlach und das Zentrum für Sozial- und Heilpädagogik Landorf Köniz-Schlössli Kehrsatz der Gesamtleiterin oder dem Gesamtleiter nach Zustimmung des Alters- und Behindertenamts.
 
-für die Universitären Psychiatrischen Dienste, die Psychiatrischen Dienste Biel-Seeland–Berner
-Jura sowie das Psychiatriezentrum Münsingen dem nach ihrem Geschäftsreglement zuständigen
-Organ nach Zustimmung der Dienststelle Psychiatrie des Generalsekretariats,
+152.221.121.2
 
-c
+4
 
-für die Kantonale Sprachheilschule Münchenbuchsee und die Schulheime Schloss Erlach und
-Landorf Köniz-Schlössli Kehrsatz der Vorsteherin oder dem Vorsteher nach Zustimmung des
-Altersund Behindertenamts.
-
-Art. 8 [Fassung vom 3. 5. 2006]
+Art. 8 *
 Personalrechtliche Bewilligungen
-Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen wird für das Personal des
-Generalsekretariats an die Generalsekretärin oder den Generalsekretär, für das Personal der Ämter an die
-Amtsvorsteherinnen oder Amtsvorsteher und für das Personal der gleichgestellten Organisationseinheiten
-an das in ihrem Organisations- oder Geschäftsreglement bezeichnete Organ delegiert:
+1
+Die Befugnis zur Erteilung der folgenden personalrechtlichen Bewilligungen
+wird für das Personal des Generalsekretariats an die Generalsekretärin oder
+den Generalsekretär, für das Personal der Ämter an die Amtsvorsteherinnen
+oder Amtsvorsteher und für das Personal der gleichgestellten Organisationseinheiten an das in ihrem Organisations- oder Geschäftsreglement bezeichnete
+Organ delegiert:
 a
 
-die Bewilligung der Arbeitsleistung ausserhalb des Arbeitsortes (Art. 8 Abs. 2 PV),
-
+die Bewilligung der Arbeitsleistung ausserhalb des Arbeitsortes (Art. 8
+Abs. 2 PV),
 b
-
-die Bewilligung von bezahltem Urlaub für Bade- und Erholungskuren (Art. 59 PV),
-
+die Bewilligung von bezahltem Urlaub für Bade- und Erholungskuren (Art.
+59 PV),
 c
-
-die Bewilligung der Umwandlung der Treueprämie in Entgelt (Art. 99 Abs. 1 PV),
-
+die Bewilligung der Umwandlung der Treueprämie in Entgelt (Art. 99 Abs.
+1 PV),
 d
-
-die Bewilligung der dienstlichen Benützung von Motorfahrzeugen (Art. 113 Abs. 1 PV),
-
+die Bewilligung der dienstlichen Benützung von Motorfahrzeugen (Art. 113
+Abs. 1 PV),
 e
-
 die Anordnung von Pikettdienst (Art. 118 PV),
-
 f
-
 die Anordnung von Überzeit (Art. 132 PV),
-
 g
-
 die Bewilligung von bezahltem Kurzurlaub (Art. 156 PV),
-
 h
-
-die Bewilligung von unbezahltem Urlaub bis zu einem Monat (Art. 157 Abs. 1 PV).
-
-2 Für die Bewilligung von Urlaub für den Besuch externer Weiterbildungsveranstaltungen sind zuständig
-
+die Bewilligung von unbezahltem Urlaub bis zu einem Monat (Art. 157
+Abs. 1 PV).
+2
+Für die Bewilligung von Urlaub für den Besuch externer Weiterbildungsveranstaltungen sind zuständig
 a
-
-die Amtsvorsteherinnen und Amtsvorsteher bis zu zehn Arbeitstagen pro Anlass (Art. 175 Abs. 2
-Bst. a PV),
-
 b
-
-die Generalsekretärin oder der Generalsekretär für das Personal des Generalsekretariats und bei
-mehr als zehn Arbeitstagen pro Anlass für das Personal der Ämter (Art. 175 Abs. 2 Bst. b und c
-PV),
-
 c
 
-das gemäss Organisations- oder Geschäftsreglement zuständige Organ der gleichgestellten
-Organisationseinheiten (Art. 175 Abs. 2 Bst. b und c PV).
+die Amtsvorsteherinnen und Amtsvorsteher bis zu zehn Arbeitstagen pro
+Anlass (Art. 175 Abs. 2 Bst. a PV),
+die Generalsekretärin oder der Generalsekretär für das Personal des Generalsekretariats und bei mehr als zehn Arbeitstagen pro Anlass für das
+Personal der Ämter (Art. 175 Abs. 2 Bst. b und c PV),
+das gemäss Organisations- oder Geschäftsreglement zuständige Organ
+der gleichgestellten Organisationseinheiten (Art. 175 Abs. 2 Bst. b und c
+PV).
 
-III. Ausgabenbefugnisse
-Art. 9 [Fassung vom 3. 5. 2006]
+5
+
+152.221.121.2
+
+3 Ausgabenbefugnisse
+Art. 9 *
+
 Gesundheits- und Fürsorgedirektorin, Gesundheits- und Fürsorgedirektor
-Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor bewilligt alle
-Ausgaben, für deren Bewilligung die Direktion gemäss Artikel 152 Absatz 1 FLV [BSG 621.1] oder gemäss
-spezialgesetzlicher Regelung zuständig ist, soweit die Ausgabenbefugnis nicht gemäss Artikel 10 und 11
-an unterstellte Verwaltungseinheiten oder diesen gleichgestellte Organisationseinheiten delegiert worden
-ist.
-Art. 10 [Fassung vom 3. 5. 2006]
+1
+Die Gesundheits- und Fürsorgedirektorin oder der Gesundheits- und Fürsorgedirektor bewilligt alle Ausgaben, für deren Bewilligung die Direktion gemäss
+Artikel 152 Absatz 1 FLV1) oder gemäss spezialgesetzlicher Regelung zuständig ist, soweit die Ausgabenbefugnis nicht gemäss Artikel 10 und 11 an unterstellte Verwaltungseinheiten oder diesen gleichgestellte Organisationseinheiten
+delegiert worden ist. *
+Art. 10 *
 Generalsekretariat, Ämter
-1 Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen oder Amtsvorsteher
-
-bewilligen, unter Vorbehalt von Absatz 3, in ihrem Zuständigkeitsbereich einjährige Verpflichtungskredite
-als [Einleitungssatz Fassung vom 8. 2. 2008]
-a
-
-neue einmalige Ausgaben bis 100 000 Franken,
-
+1
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen oder Amtsvorsteher bewilligen, unter Vorbehalt von Absatz 3, in ihrem Zuständigkeitsbereich Verpflichtungskredite als *
+a * neue einmalige Ausgaben bis 200 000 Franken,
 b
-
 neue wiederkehrende Ausgaben bis 50 000 Franken,
-
 c
-
 gebundene einmalige Ausgaben bis 500 000 Franken,
-
 d
-
 gebundene wiederkehrende Ausgaben bis 100 000 Franken.
-
-2 Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen oder Amtsvorsteher
-
-können ihre Ausgabenbefugnisse im Organisationsreglement ihrer Verwaltungseinheit ganz oder teilweise
-an ihre Stellvertreterinnen oder Stellvertreter sowie an die Leiterinnen oder Leiter der ihnen unterstellten
+2
+Die Generalsekretärin oder der Generalsekretär sowie die Amtsvorsteherinnen oder Amtsvorsteher können ihre Ausgabenbefugnisse im Organisationsreglement ihrer Verwaltungseinheit ganz oder teilweise an ihre Stellvertreterinnen
+oder Stellvertreter sowie an die Leiterinnen oder Leiter der ihnen unterstellten
 Abteilungen und Dienste delegieren.
-3 Die Vorsteherinnen oder Vorsteher des Alters- und Behindertenamts und des Sozialamts bewilligen in
+3
 
-ihrem Zuständigkeitsbereich alle Verpflichtungskredite für Betriebsbeiträge an Trägerschaften von
-Leistungsangeboten der institutionellen Sozialhilfe, soweit ihnen die Kompetenz zum Abschluss von
-Leistungsverträgen oder Leistungsaufträgen mit diesen Trägerschaften übertragen worden ist. [Eingefügt
-am 8. 2. 2008]
+Die Vorsteherinnen oder Vorsteher des Alters- und Behindertenamts und des
+Sozialamts bewilligen in ihrem Zuständigkeitsbereich alle Verpflichtungskredite
+für Betriebsbeiträge an Trägerschaften von Leistungsangeboten der institutionellen Sozialhilfe, soweit ihnen die Kompetenz zum Abschluss von Leistungsverträgen oder Leistungsaufträgen mit diesen Trägerschaften übertragen worden ist. *
 
-Art. 11 [Fassung vom 3. 5. 2006]
+1)
+
+BSG 621.1
+
+152.221.121.2
+
+6
+
+Art. 11 *
 Gleichgestellte Organisationseinheiten
-1 Die Vorsteherin oder der Vorsteher der Kantonalen Sprachheilschule Münchenbuchsee und der
-
-Schulheime Schloss Erlach und Landorf Köniz-Schlössli Kehrsatz und das im Geschäftsreglement der
-gleichgestellten Organisationseinheit als zuständig bezeichnete Organ der Universitären Psychiatrischen
-Dienste, der Psychiatrischen Dienste Biel-Seeland–Berner Jura sowie des Psychiatriezentrums Münsingen
-bewilligen in ihrem Zuständigkeitsbereich einjährige Verpflichtungskredite als
-a
-
-neue einmalige Ausgaben bis 200 000 Franken,
-
+1
+Die Gesamtleiterin oder der Gesamtleiter des Pädagogischen Zentrums für
+Hören und Sprache Münchenbuchsee, des Schulheims Schloss Erlach, des
+Zentrums für Sozial- und Heilpädagogik Landorf Köniz-Schlössli Kehrsatz und
+das im Geschäftsreglement der gleichgestellten Organisationseinheiten als zuständig bezeichnete Organ der Universitären Psychiatrischen Dienste, der Psychiatrischen Dienste Biel-Seeland – Berner Jura sowie des Psychiatriezentrums Münsingen bewilligen in ihrem Zuständigkeitsbereich Verpflichtungskredite als *
+a * neue einmalige Ausgaben bis 500 000 Franken,
 b
-
 neue wiederkehrende Ausgaben bis 100 000 Franken,
-
 c
-
 gebundene einmalige Ausgaben bis 1 000 000 Franken,
-
 d
-
 gebundene wiederkehrende Ausgaben bis 200 000 Franken.
+2
+Die Ausgabenbefugnisse können im Organisations- oder Geschäftsreglement
+ganz oder teilweise an die Stellvertreterinnen oder Stellvertreter sowie an die
+Leiterinnen oder Leiter der unterstellten Abteilungen und Dienste delegiert werden.
+Art. 12 *
 
-2 Die Ausgabenbefugnisse können im Organisations- oder Geschäftsreglement ganz oder teilweise an die
+…*
 
-Stellvertreterinnen oder Stellvertreter sowie an die Leiterinnen oder Leiter der unterstellten Abteilungen
-und Dienste delegiert werden.
-Art. 12
-... [Aufgehoben am 3. 5. 2006]
-Art. 13
+Art. 13 *
 
-... [Aufgehoben am 14. 2. 2005]
-IV. Unterschriftsregelung
+…
+
+4 Unterschriftsregelung
 Art. 14
-1 Die Unterschriftsbefugnis richtet sich nach den Befugnissen im Personalbereich und den
+1
+Die Unterschriftsbefugnis richtet sich nach den Befugnissen im Personalbereich und den Ausgabenbefugnissen.
+2
 
-Ausgabenbefugnissen.
-2 Im Verhinderungsfall kommt die Unterschriftsbefugnis den Stellvertreterinnen und Stellvertretern zu.
+Im Verhinderungsfall kommt die Unterschriftsbefugnis den Stellvertreterinnen
+und Stellvertretern zu.
 
-V. Übergangs- und Schlussbestimmungen
+5 Übergangs- und Schlussbestimmungen
 Art. 15
 Übergangsbestimmung
-Diese Verordnung gilt für alle im Zeitpunkt des Inkrafttretens bestehenden Anstellungsverhältnisse und
-hängigen Anstellungsverfahren.
+1
+Diese Verordnung gilt für alle im Zeitpunkt des Inkrafttretens bestehenden Anstellungsverhältnisse und hängigen Anstellungsverfahren.
 Art. 16
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Februar 2001 in Kraft.
-2 Sie ist in Anwendung von Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) [BSG
+1
+Diese Verordnung tritt am 1. Februar 2001 in Kraft.
 
-103.1] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+7
+
+152.221.121.2
+
+2
+
+Sie ist in Anwendung von Artikel 7 und 8 des Publikationsgesetzes vom 18.
+Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 Bern, 17. Januar 2001
-Der Gesundheits- und Fürsorgedirektor:Bhend
-Anhang
-17.Januar2001 DV
-BAG 01–14, in Kraft am 1. 2. 2001
-Änderungen
-23.6.2003 DV
-BAG 03–67, in Kraft am 1. 9. 2003
-14.2.2005 DV
-BAG 05–19, in Kraft am 1. 1. 2005
-3.5.2006 DV
-BAG 06–60, in Kraft am 1. 5. 2006
-8.2.2008 DV
-BAG 08–21, in Kraft am 1. 3. 2008
+
+1)
+
+BSG 103.1
+
+Der Gesundheits- und Fürsorgedirektor:
+Bhend
+
+152.221.121.2
+
+8
+
+Änderungstabelle - nach Beschluss
+Beschluss
+17.01.2001
+23.06.2003
+23.06.2003
+23.06.2003
+14.02.2005
+14.02.2005
+14.02.2005
+14.02.2005
+14.02.2005
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+08.02.2008
+08.02.2008
+18.09.2015
+18.09.2015
+18.09.2015
+18.09.2015
+18.09.2015
+18.09.2015
+18.09.2015
+18.09.2015
+18.09.2015
+18.09.2015
+
+Inkrafttreten
+01.02.2001
+01.09.2003
+01.09.2003
+01.09.2003
+01.02.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.03.2001
+01.03.2001
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+Erlass
+Art. 6 Abs. 1
+Art. 7 Abs. 1, c
+Art. 8
+Art. 6
+Art. 6
+Art. 9 Abs. 1
+Art. 12
+Art. 13
+Ingress
+Titel 2.1
+Art. 2
+Art. 3
+Art. 4
+Art. 4 Abs. 2
+Art. 5
+Art. 6
+Titel 2.2
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+01-14
+03-67
+03-67
+03-67
+05-19
+05-19
+05-19
+05-19
+05-19
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+06-60
+08-21
+08-21
+15-80
+15-80
+15-80
+15-80
+15-80
+15-80
+15-80
+15-80
+15-80
+15-80
+
+9
+
+152.221.121.2
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Ingress
+Titel 2.1
+Art. 2
+Art. 3
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5
+Art. 5 Abs. 1, a
+Art. 6
+Art. 6
+Art. 6
+Art. 6 Abs. 1
+Titel 2.2
+Art. 7
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
+Art. 7 Abs. 1, c
+Art. 8
+Art. 8
+Art. 9
+Art. 9 Abs. 1
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a
+Art. 12
+Art. 12
+Art. 13
+
+Beschluss
+17.01.2001
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+03.05.2006
+18.09.2015
+03.05.2006
+18.09.2015
+18.09.2015
+03.05.2006
+18.09.2015
+14.02.2005
+14.02.2005
+03.05.2006
+23.06.2003
+03.05.2006
+03.05.2006
+18.09.2015
+23.06.2003
+18.09.2015
+23.06.2003
+03.05.2006
+03.05.2006
+14.02.2005
+03.05.2006
+08.02.2008
+18.09.2015
+18.09.2015
+08.02.2008
+03.05.2006
+18.09.2015
+18.09.2015
+14.02.2005
+03.05.2006
+14.02.2005
+
+Inkrafttreten
+01.02.2001
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.05.2006
+01.12.2015
+01.05.2006
+01.12.2015
+01.12.2015
+01.05.2006
+01.12.2015
+01.02.2005
+01.01.2005
+01.05.2006
+01.09.2003
+01.05.2006
+01.05.2006
+01.12.2015
+01.09.2003
+01.12.2015
+01.09.2003
+01.05.2006
+01.05.2006
+01.01.2005
+01.05.2006
+01.03.2001
+01.01.2015
+01.01.2015
+01.03.2001
+01.05.2006
+01.01.2015
+01.01.2015
+01.01.2005
+01.05.2006
+01.01.2005
+
+Änderung
+Erstfassung
+geändert
+aufgehoben
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+01-14
+06-60
+06-60
+06-60
+06-60
+06-60
+15-80
+06-60
+15-80
+15-80
+06-60
+15-80
+05-19
+05-19
+06-60
+03-67
+06-60
+06-60
+15-80
+03-67
+15-80
+03-67
+06-60
+06-60
+05-19
+06-60
+08-21
+15-80
+15-80
+08-21
+06-60
+15-80
+15-80
+05-19
+06-60
+05-19
