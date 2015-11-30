@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/786"
 title: "Ordonnance du 26 octobre 2011 concernant la protection des données personnelles du personnel de la Confédération (OPDC)"
 short: "OPDC"
 lang: "fr"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130801-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ personnelles du personnel de la Confédération
 172.220.111.4
 
 (OPDC)
-du 26 octobre 2011 (Etat le 1er août 2013)
+du 26 octobre 2011 (Etat le 1er décembre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 27, al. 2, 27a, al. 6, 27c, al. 7, 27d, al. 6, et 28, al. 1quater,
@@ -70,7 +70,7 @@ RS 120.4
 
 172.220.111.4
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
 Section 2
 
@@ -143,7 +143,7 @@ RS 172.010.58
 Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1617).
 
-Protection des données personnelles
+Protection des données personnelles du personnel de la Confédération. O
 
 172.220.111.4
 
@@ -216,19 +216,18 @@ g.
 
 gestion de la rémunération, pour la planification et la fixation du salaire;
 
-h.
-
-gestion des événements, pour la gestion d’événements et de cours;
 3
 
 172.220.111.4
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
 
+h.8 gestion de l’apprentissage, pour la gestion et le soutien d’événements et de
+cours, y compris de cours en ligne;
 i.
 
-décompte des frais de déplacement, pour la saisie et le décompte des voyages et des frais correspondants, mais aussi pour le transfert dans le système
-financier;
+décompte des frais de déplacement, pour la saisie et le décompte des
+voyages et des frais correspondants, mais aussi pour le transfert dans le système financier;
 
 j.
 
@@ -274,17 +273,31 @@ le système d’information repose sur une base légale;
 b.
 
 le système d’information a été annoncé au préposé fédéral à la protection des
-données, à l’exception des fichiers visés à l’art. 18 OLPD8;
+données, à l’exception des fichiers visés à l’art. 18 OLPD9;
 
 c.
 
 un règlement de traitement a été établi pour ce système d’information.
 
 2 La communication des données peut se faire via un distributeur.
-3 Les unités administratives peuvent reprendre de BV PLUS les données non sensi-
+3 Les unités administratives peuvent reprendre de BV PLUS les données non sen-
 
-bles de leurs employés pour l’administration du personnel dans leur domaine.
+sibles de leurs employés pour l’administration du personnel dans leur domaine.
+
+8
+9
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 21 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4095).
+RS 235.11
+
+Protection des données personnelles du personnel de la Confédération. O
+
 Art. 12
+
+172.220.111.4
 
 Transfert d’accès
 
@@ -292,18 +305,7 @@ Lorsqu’un employé change d’unité administrative à l’intérieur de l’a
 fédérale, l’accès aux données de BV PLUS qui le concernent est supprimé pour
 l’unité dont il relevait et transféré à la nouvelle unité, à l’exception des données
 visées à l’art. 27a, al. 3, let. g, LPers.
-
-8
-
-4
-
-RS 235.11
-
-Protection des données personnelles
-
 Art. 13
-
-172.220.111.4
 
 Conservation
 
@@ -358,7 +360,13 @@ Traitement des données
 Les services du personnel, les centres de services spécialisés dans la gestion du
 personnel et les personnes responsables du choix des candidats traitent les dossiers
 des candidats dans leur domaine.
+
+5
+
+172.220.111.4
 Art. 18
+
+Conseil fédéral et administration fédérale
 
 Information sur les tests de personnalité
 
@@ -374,12 +382,6 @@ de l’usage qui sera fait des résultats du test; et
 c.
 
 du cercle des personnes qui seront informées des résultats du test.
-
-5
-
-172.220.111.4
-
-Personnel fédéral
 
 Section 2
 Système d’information concernant les dossiers de candidature
@@ -427,23 +429,21 @@ Journalisation
 d’un procès-verbal.
 2 Les procès-verbaux sont conservés pendant deux ans par l’OFPER.
 
+6
+
+Protection des données personnelles du personnel de la Confédération. O
+
 Art. 24
+
+172.220.111.4
 
 Responsabilité
 
 1 L’OFPER est responsable de E-Recruiting BV.
-2 Les unités administratives sont responsables des données gérées dans leur domai-
+2 Les unités administratives sont responsables des données gérées dans leur do-
 
-ne; la responsabilité des départements quant à leurs centres de services spécialisés
-dans la gestion du personnel est réservée.
-
-6
-
-Protection des données personnelles
-
+maine; la responsabilité des départements quant à leurs centres de services spécialisés dans la gestion du personnel est réservée.
 Art. 25
-
-172.220.111.4
 
 Destruction des données
 
@@ -485,6 +485,12 @@ sont conservées pendant cinq ans. Exceptionnellement, elles peuvent être conse
 plus longtemps si un litige concernant les rapports de travail le justifie. Le cas
 échéant, elles sont conservées jusqu’à la fin de la procédure au plus tard, puis détruites.
 
+7
+
+172.220.111.4
+
+Conseil fédéral et administration fédérale
+
 Section 2
 Système d’information concernant les dossiers du personnel
 Art. 29
@@ -493,13 +499,7 @@ But
 
 Le système d’information concernant les dossiers du personnel de l’administration
 fédérale (E-Dossier BV) sert à la gestion, à l’exploitation et à l’archivage électroniques des données personnelles des employés.
-
-7
-
-172.220.111.4
 Art. 30
-
-Personnel fédéral
 
 Système d’information concernant les dossiers du personnel du
 Groupement Défense
@@ -508,7 +508,7 @@ Groupement Défense
 
 sports exploite son propre système d’information concernant les dossiers du personnel du Groupement Défense.
 2 Ce système est régi par les art. 72g à 72gsexies de l’ordonnance du 16 décembre
-2009 sur les systèmes d’information de l’armée.9
+2009 sur les systèmes d’information de l’armée.10
 
 Art. 31
 
@@ -542,6 +542,18 @@ Responsabilité
 1 L’OFPER est responsable de E-Dossier BV.
 2 Les unités administratives utilisant E-Dossier BV sont responsables du traitement
 des données gérées par ce dernier dans leur domaine de compétence; la responsabilité des départements quant à leurs centres de services spécialisés dans la gestion
+
+10
+
+8
+
+Nouvelle teneur selon le ch. III de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
+(RO 2013 2209).
+
+Protection des données personnelles du personnel de la Confédération. O
+
+172.220.111.4
+
 du personnel est réservée. Les autorités responsables veillent à ce que ces données
 soient exactes.
 3 L’OFIT est responsable de l’exploitation technique de E-Dossier BV.
@@ -553,20 +565,9 @@ Droit d’accès
 Les services du personnel confèrent aux employés qui demandent à consulter leur
 dossier un accès temporaire à leurs données dans E-Dossier BV.
 
-9
-
-8
-
-Nouvelle teneur selon le ch. III de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
-(RO 2013 2209).
-
-Protection des données personnelles
-
-172.220.111.4
-
-Chapitre 510
-Dossier de la Consultation sociale du personnel
-de l’administration fédérale
+Chapitre 511
+Dossier de la Consultation sociale du personnel de
+l’administration fédérale
 Section 1
 Dispositions générales
 Art. 36
@@ -602,7 +603,7 @@ b.
 
 décisions concernant les demandes de prestations au sens de l’ordonnance
 du 18 décembre 2002 concernant le fonds de secours du personnel de la
-Confédération11;
+Confédération12;
 
 c.
 
@@ -616,6 +617,18 @@ conservées par l’OFPER dix ans au terme de l’affectation des moyens financi
 
 fédérales. Les données jugées sans valeur archivistique par les Archives fédérales
 sont détruites.
+11
+12
+
+Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
+(RO 2013 1617).
+RS 172.222.023
+
+9
+
+172.220.111.4
+
+Conseil fédéral et administration fédérale
 
 Section 2
 
@@ -627,20 +640,7 @@ But
 
 Le système d’information de la CSPers sert à la gestion, à l’exploitation et à
 l’archivage électroniques des données des personnes faisant appel à ses services.
-
-10
-11
-
-Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1617).
-RS 172.222.023
-
-9
-
-172.220.111.4
 Art. 36c
-
-Personnel fédéral
 
 Droits d’accès
 
@@ -665,7 +665,7 @@ Responsabilité
 
 CSPers.
 
-Chapitre 612 Données relatives à la santé
+Chapitre 613 Données relatives à la santé
 Section 1
 Dispositions générales
 Art. 37
@@ -685,24 +685,25 @@ Communication de données à des tiers
 
 1 Seules les conclusions des constats médicaux établis par le service médical sont
 
-communiquées au service du personnel. Le contenu du dossier médical n’est communiqué au service du personnel ou à des tiers que si l’employé a donné préalablement son consentement écrit.
-2 Si l’employé ne donne pas son consentement, le service juridique de l’OFPER est
+communiquées au service du personnel. Le contenu du dossier médical n’est com-
 
-habilité à autoriser le service médical à communiquer des données relatives à sa
-santé ou son dossier médical aux services compétents (art. 28, al. 3 et 4, LPers).
-
-12
+13
 
 10
 
 Nouvelle teneur selon le ch. I de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1617).
 
-Protection des données personnelles
-
-Art. 40
+Protection des données personnelles du personnel de la Confédération. O
 
 172.220.111.4
+
+muniqué au service du personnel ou à des tiers que si l’employé a donné préalablement son consentement écrit.
+2 Si l’employé ne donne pas son consentement, le service juridique de l’OFPER est
+
+habilité à autoriser le service médical à communiquer des données relatives à sa
+santé ou son dossier médical aux services compétents (art. 28, al. 3 et 4, LPers).
+Art. 40
 
 Conservation
 
@@ -757,14 +758,14 @@ Responsabilité
 2 La division informatique du propriétaire du service médical est responsable de
 
 l’exploitation technique du système informatique du service médical et prend des
-mesures organisationnelles et techniques appropriées pour sécuriser les données
-personnelles.
-
 11
 
 172.220.111.4
 
-Personnel fédéral
+Conseil fédéral et administration fédérale
+
+mesures organisationnelles et techniques appropriées pour sécuriser les données
+personnelles.
 
 Chapitre 7
 
@@ -776,8 +777,8 @@ Abrogation et modification du droit en vigueur
 
 1 L’ordonnance du 3 juillet 2001 concernant la protection des données personnelles
 
-dans l’administration fédérale13 est abrogée.
-2 …14
+dans l’administration fédérale14 est abrogée.
+2 …15
 
 Art. 43
 
@@ -785,19 +786,19 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-13
 14
+15
 
 12
 
 [RO 2001 2251, 2009 5101]
 Les mod. peuvent être consultées au RO 2011 5589.
 
-172.220.111.4
+Conseil fédéral et administration fédérale
 
-Protection des données personnelles du personnel de la Condédération
+RO 2015
 
-Annexe 115
+Annexe 116
 (art. 8 et 10, al. 4)
 
 BV PLUS
@@ -809,64 +810,73 @@ Etendue
 
 But
 
-M1)
-M2)
-
-Mutation, sur demande écrite de l’UA
-Mutation en cas d’urgence technique
+M1) Mutation, sur demande écrite de l’UA
 
 A
-B
+
+Toute l’administration fédérale
 
 1
-2
 
 Gestion du personnel
+
+M2)
+
+B
+
+Plusieurs circonscriptions comptables,
+sur demande
+
+2
+
 Contrôle de gestion/approbation
 
-M3)
-M
-S
+Mutation en cas d’urgence technique
 
-Mutation via le portail RH seulement
-Mutation
-Lecture
+M3) Mutation via le portail RH seulement
 
 C
-D
-E
+
+Propre circonscription comptable
 
 3
-4
-5
 
 Révisions
+
+M
+
+Mutation
+
+D
+
+Propres données
+
+4
+
 Contrôle de gestion
-Assistance opérationnelle
+
+S
+
+Lecture
+
+E
+
+Propres données et celles des subordonnés 5
 
 G
 
 Approbation
 
-6
+16
 
-Exploitation technique
-
-15
+Nouvelle teneur selon le ch. II de l’O du 21 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4095).
 
 13
 
-Toute l’administration fédérale
-Plusieurs circonscriptions comptables,
-sur demande
-Propre circonscription comptable
-Propres données
-Propres données et celles des
-subordonnés
+6
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1617).
-
-172.220.111.4
+Assistance opérationnelle
+Exploitation technique
 
 14
 
@@ -884,6 +894,9 @@ S
 S
 S
 S
+S
+S
+S
 
 3
 A
@@ -899,14 +912,20 @@ S
 S
 S
 S
+S
+S
+S
 
-Services financiers
-
-Services du personnel
+Supérieurs
+hiérarchiques
 
 S
 
-Supérieurs hiérarchiques
+Services financiers
+
+S
+
+Collaborateurs
 
 M2)
 6
@@ -923,12 +942,12 @@ M2)
 M2)
 M2)
 M2)
+M2)
+M2)
+M2)
 
 Réviseurs
 
-CDF
-
-S
 M1)
 5
 A
@@ -944,8 +963,11 @@ M1)
 M1)
 M1)
 M1)
+M1)
+M1)
+M1)
 
-Collaborateurs
+CDF
 
 Via le portail seulement
 Lecture seulement
@@ -955,25 +977,36 @@ Etendue
 Mesures concernant le personnel
 Affectation organisationnelle
 Données sur la personne
-Statut de paie
+Statut de la paie
 Handicap
-Droit à des jours de congé
 Adresses
 Durée théorique du travail
 Rémunération de base
 Coordonnées bancaires
 Virements externes
 Indemnités et retenues permanentes
+Paiements complémentaires
+Eléments du contrat
+Régime d’indemnisation des frais de déplacement
+Suivi des échéances
 
-OFIT-CCSAP (Support)
+OFIT-CCSAP
+(support)
 
-OFPPER-CCHR (Support)
+OFPER-CCHR
+(support)
 
 Dénomination
 
-Centres de services spécialisés
+Services
+du personnel
 
-Administration fédérale
+RO 2015
+
+Centres de services
+spécialisés
+
+Conseil fédéral et administration fédérale
 
 S, M3)
 
@@ -984,23 +1017,27 @@ D
 S
 S
 M3)
-M3)
 
 1, 2
 E
 S
 S
+S
+
 M3)
+S
+S
 M3)
 
 S
-M3)
 S
 S
-M3)
 
 S
-M3)
+S
+S
+
+S
 S
 S
 
@@ -1020,10 +1057,16 @@ M
 M
 M
 M
+M
+M
+M
 
 M
-1
+1, 2
 C
+M
+M
+M
 M
 M
 M
@@ -1041,11 +1084,25 @@ M
 C
 S
 
+S
+
+S
+
 15
 
 S
 
 S
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
 S
 
 M
@@ -1064,6 +1121,10 @@ M
 M
 M
 M
+M
+M
+M
+M
 
 M
 M
@@ -1072,7 +1133,6 @@ M
 M
 M
 M
-DFAE
 M
 M
 M
@@ -1082,85 +1142,88 @@ M
 M
 M
 M
+M
+M
+M
+M
+
+Supérieurs
+hiérarchiques
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 
 Collaborateurs
 
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
 Services financiers
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-S
-S
-S
-S
-S
-
-Services du personnel
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-Centres de services spécialisés
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-Réviseurs
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
 
 CDF
 
-OFIT-CCSAP (Support)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
 
-Paiements complémentaires
-Eléments du contrat
-Gestion des déplacements
-Suivi des échéances
+Réviseurs
+
+OFIT-CCSAP
+(support)
+
 Famille / personnes de référence
 Formation
 Autres / précédents employeurs
@@ -1171,377 +1234,427 @@ Procurations
 Données internes
 Statistiques
 Fonction interne
-Instructions
 Assurances sociales suisses
 Assurances
-
-OFPPER-CCHR (Support)
-
-Dénomination
-
-S
-S
-M3)
-S
-
-S
-
-Supérieurs hiérarchiques
-
-172.220.111.4
-
-Protection des données personnelles du personnel de la Condédération
-
-S
-S
-S
-M3)
-S
-
-S
-S
-
-S
-
-S
-
-S
-
-S
-
-S
-
-172.220.111.4
-
-16
-
-Réviseurs
-
-Centres de services spécialisés
-
-Services du personnel
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-Supérieurs hiérarchiques
-
-CDF
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-Collaborateurs
-
-OFIT-CCSAP (Support)
-
 Données fiscales suisses
+Complément à l’affectation organisationnelle (Suisse)
 Prêts de matériel
 Dates de gestion
 Prêts financiers
 Statut de séjour
 Information de saisie des temps
 Affiliations
+
+OFPER-CCHR
+(support)
+
+Dénomination
+
+Services
+du personnel
+
+RO 2015
+
+Centres de services
+spécialisés
+
+Conseil fédéral et administration fédérale
+
+M3)
+S
+
+S
+
+M3)
+S
+S
+
+S
+S
+
+S
+
+S
+
+S
+S
+S
+S
+S
+S
+S
+
+S
+S
+
+S
+S
+S
+
+S
+S
+S
+S
+
+S
+
+16
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+S
+M
+M
+M
+S
+M
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+S
+M
+M
+M
+S
+M
+
+Supérieurs
+hiérarchiques
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+Collaborateurs
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+S
+M2)
+M2)
+M2)
+M2)
+M2)
+
+Services financiers
+
+CDF
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+S
+M1)
+M1)
+M1)
+M1)
+M1)
+
+Réviseurs
+
+OFIT-CCSAP
+(support)
+
 Remboursements de prêts
 Service militaire / civil
-Compensation des droits de congé
 Communication
 Messages
 Données de base de la caisse de pensions
-Valeurs individuelles de la caisse de pensions
+Données individuelles de la caisse de pensions
 Mesures complémentaires
 Valeurs par défaut de la feuille de saisie des temps
 Activité accessoire
-
-OFPPER-CCHR (Support)
-
-Dénomination
-
-Services financiers
-
-Administration fédérale
-
-S
-S
-S
-
-S
-S
-S
-
-S
-S
-
-S
-
-M3)
-S
-S
-S
-
-M3)
-S
-S
-
-172.220.111.4
-
-17
-
-M
-
-M
-
-S
-S
-S
-S
-
-M
-M
-M
-M
-S
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-M
-S
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-S
-
-Supérieurs hiérarchiques
-
-S
-
-Collaborateurs
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-Services du personnel
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-Centres de services spécialisés
-
-M2)
-
-Réviseurs
-
-M1)
-
-CDF
-
-OFIT-CCSAP (Support)
-
-Statut d’exportation
 Compensations du contingent horaire
-Information sur la transmission des données
 Indemnité de résidence / fonction
+Options du portail ESS, bulletin de paie
+Bulletin de paie
 Planification des frais de personnel
 Coûts de formation et de perfectionnement (Suisse)
 Objet (unité d’organisation, poste)
-Objet (poste)
-Relations
-Description verbale (unité d’organisation, poste)
-Service / Etat-major (unité d’organisation, poste)
-Rémunération théorique
-Poste vacant
-Caractéristiques d’imputation (unité d’organisation, poste)
-Durée du travail (unité d’organisation, poste)
-Catégorie / statut de salariés
-Répartition des coûts (unité d’organisation, poste)
+Objet (fonction)
+Relations entre les objets unité d’organisation, poste, fonctions,
+personne et centre de coûts
 
-OFPPER-CCHR (Support)
+OFPER-CCHR
+(support)
+
+Dénomination
+
+Services
+du personnel
+
+RO 2015
+
+Centres de services
+spécialisés
+
+Conseil fédéral et administration fédérale
+
+M3)
+M3)
+S
+
+S
+
+S
+
+S
+
+M3)
+
+S
+
+S
+S
+S
+
+S
+
+S
+
+S
+
+S
+
+S
+
+S
+
+RO 2015
+
+17
+
+Réviseurs
+
+Centres de services
+spécialisés
+
+Services
+du personnel
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M1)
+
+M2)
+
+S
+
+S
+
+M
+
+M1)
+
+M2)
+
+S
+
+S
+
+M1)
+
+M2)
+
+S
+
+S
+
+Supérieurs
+hiérarchiques
+
+CDF
+
+M1)
+
+Collaborateurs
+
+OFIT-CCSAP
+(support)
+
+Description verbale (unité d’organisation, poste, type de
+formation)
+Service / Etat-major (unité d’organisation, poste)
+Rémunération théorique (poste)
+Poste vacant (poste)
+Caractéristiques d’imputation (unité d’organisation, poste)
+Durée du travail (poste)
+Catégorie / statut de salariés (poste)
+Obsolète (poste)
+Répartition des coûts (unité d’organisation, poste)
+Prix (type de formation, formation, formation en ligne)
+Caractéristiques de planification (type de ressources)
+Capacité (formations, type de parcours, type de ressources) /
+nombre de participants
+Demi-vie (formations, type de parcours, qualification) / validité
+de l’aptitude
+Informations sur la formation (formation, parcours, programme
+de formation) / attribut du cours
+Informations complémentaires dépendantes du lieu (lieu, unité
+d’organisation)
+
+OFPER-CCHR
+(support)
 
 Dénomination
 
 Services financiers
 
-Protection des données personnelles du personnel de la Condédération
+Conseil fédéral et administration fédérale
 
 S
 
-S
-
-S
-S
-
-S
 S
 
 S
@@ -1552,50 +1665,96 @@ S
 
 S
 
-172.220.111.4
+M
+
+S
+
+S
+
+M
+
+M
+
+S
+
+S
+
+M
+
+M
+
+S
+
+Conseil fédéral et administration fédérale
+
+RO 2015
 
 18
 
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-S
-
-Supérieurs hiérarchiques
-
-S
-S
-S
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-S
-
 Collaborateurs
 
+Supérieurs
+hiérarchiques
+
+S
+
+M
+
+M
+
+S
+
+S
+
+S
+S
+
+S
+S
+
+M
+M
+
+M
+M
+
+S
+
+M2)
+M2)
+M2)
+M2)
+
+S
+S
+S
+S
+
+S
+S
+S
+S
+
+M
+M
+M
+M
+
+M
+M
+M
+M
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
 S
 S
 S
@@ -1605,96 +1764,485 @@ S
 S
 S
 S
+
 S
 S
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M2)
+
 S
+
+M1)
+
+M2)
+
 S
-S
+
+M1)
+M1)
+
+M2)
+M2)
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
 S
 
 Services financiers
 
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
+Services
+du personnel
 
-Services du personnel
+S
 
-CDF
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
 M1)
 
 Réviseurs
 
-OFIT-CCSAP (Support)
+S
 
-Adresses (unité d’organisation)
-Catégorie de personnel
+CDF
+
+M
+
+OFIT-CCSAP
+(support)
+
+M
+
+OFPER-CCHR
+(support)
+
+Adresses (unité d’organisation, poste, poste de travail, lieu, ,
+entreprise, personne externe)
+Informations sur le type de formation (type de formation, type de
+parcours)
+Procédure
+Adresse électronique (poste de travail, personne externe, unité
+d’organisation, poste, entreprise)
+Edition de noms (personne externe)
+Déroulement effectif (formation) / plan d’études
+Informations sur les factures / imputation (unité d’organisation)
+Déroulement planifié (type de formation) / horaires des cours et
+suites
+Lien Internet (type de formation, type de parcours)
+Informations sur le type de formation (groupe de formation)
 Absences
 Présences
+Remplacements
 Permanence
 Contingents d’absences
 Contingents de présences
 Notes de paiement
-Mouvements
-Valeurs par défaut transfert temps
-Corrections de contingent
-Budgétisation des coûts
-Droits à l’étranger
-Informations complémentaires sur la rémunération de base
-Autorisations
 
-OFPPER-CCHR (Support)
+Centres de services
+spécialisés
 
 Dénomination
 
-Centres de services spécialisés
+S
+S
+S
 
-Administration fédérale
+S
 
+M3)
 M3)
 M3)
 M3)
 S
 M3)
+S
 
+G
 S
-S
+M3)
 G, M3)
 S
 G, M3)
 
-M3)
+Conseil fédéral et administration fédérale
+
+RO 2015
+
+19
+
+Services
+du personnel
+
+Collaborateurs
+
+Supérieurs
+hiérarchiques
+
+S
+S
+S
+S
+S
 S
 
 S
 S
+
+S
+S
+
+S
+S
+
+S
+S
+
+M
+M
+
+M
+M
+
+S
+S
+
+S
+S
+
+M2)
+M2)
+M2)
+M2)
+
+S
+S
+S
+S
+
+S
+S
+S
+S
+
+M
+M
+M
+M
+
+M
+M
+M
+M
+
+M3)
+
+M2)
+M2)
+
+S
+S
+
+S
+S
+
+M
+M
+
+M
+M
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+M1)
+M1)
+
+M2)
+M2)
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+Services financiers
+
+Centres de services
+spécialisés
+
+M3)
+S
+S
+S
+S
+S
+
+CDF
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+OFIT-CCSAP
+(support)
+
+S
+S
+S
+S
+S
+S
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+OFPER-CCHR
+(support)
+
+Mouvements
+Valeurs par défaut transfert temps
+Corrections de contingent
+Calendrier annuel
+Calendrier mensuel
+Contenu statique de la formation (type de formation, formation)
+Informations sur le type de parcours (type de parcours)
+Contenu du type de formation (type de formation) / description
+Configuration de la formation (type de formation, type de parcours) / type
+Instructions relatives à l’exécution (type de formation)
+Contenu de la formation (formations, formation en ligne) /
+description
+Planification des frais de personnel (unité d’organisation)
+Planification des frais de personnel (poste)
+Configuration du processus (type de formation, type de parcours)
+Salle de collaboration (type de formation, type de parcours) /
+séance virtuelle
+Modèle de salle de collaboration (type de formation)
+Pilotage du suivi (type de formation, type de parcours) / présence
+au cours
+
+Réviseurs
+
+Dénomination
+
+20
+
+CDF
+
+Réviseurs
+
+Centres de services
+spécialisés
+
+Services
+du personnel
+
+M1)
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+M1)
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+M1)
+M1)
+
+M2)
+M2)
+
+S
+S
+
+S
+S
+
+M
+M
+
+M
+M
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
+S
+S
+S
+S
+S
+S
+
+S
+S
+
+M
+M
+S
+M
+M
+M
+
+M
+M
+S
+M
+M
+M
+
+M1)
+M1)
+
+M2)
+M2)
+
+S
+S
+
+S
+
+M
+M
+
+M
+M
+
+S
+S
+S
+
+Supérieurs
+hiérarchiques
+
+OFIT-CCSAP
+(support)
+
+Pilotage de la correspondance (type de formation, type de parcours) / processus
+Options relatives à la création de versions (type de formation) /
+cycle de vie
+Hôtel (ressources)
+Données sur l’organisation de la formation (entreprise) /
+prestataire de cours
+Droits à l’étranger
+Informations complémentaires sur la rémunération de base
+Autorisations
+Rôle / profession / imputation
+Groupes de prestations (unité d’organisation, poste)
+Configuration des pièces jointes (type de formation, type de
+parcours, formation)
+Réévaluation du poste
+Catégorie de personnel (poste)
+
+OFPER-CCHR
+(support)
+
+Dénomination
+
+Collaborateurs
+
+RO 2015
+
+Services financiers
+
+Conseil fédéral et administration fédérale
+
 S
 
 S
@@ -1703,7 +2251,19 @@ M3)
 S
 G
 
-Protection des données personnelles du personnel de la Confédération
+S
+
+S
+
+S
+S
+
+S
+S
+
+S
+
+Conseil fédéral et administration fédérale
 
 172.220.111.4
 Annexe 2
@@ -1728,11 +2288,11 @@ Lettre de motivation
 Curriculum vitae
 Certificats, diplômes, références et autres documents
 
-19
+21
 
 172.220.111.4
 
-Administration fédérale
+Conseil fédéral et administration fédérale
 
 Annexe 3
 (art. 26)
@@ -1851,13 +2411,13 @@ Attestation médicale d’aptitude à l’entrée
 
 Evaluation de l’aptitude médicale
 
+22
+
+Conseil fédéral et administration fédérale
+
 5.3
 
 Certificats médicaux
-
-20
-
-Protection des données personnelles du personnel de la Confédération
 
 5.4
 
@@ -1899,11 +2459,11 @@ Mesures de développement
 
 Qualifications
 
-172.220.111.4
-
 7.4
 
 Compétences comportementales et professionnelles
+
+172.220.111.4
 
 7.5
 
@@ -1949,13 +2509,13 @@ Formalités de transfert
 
 Catégories de personnel déterminées
 
-21
+23
 
 172.220.111.4
 
-Administration fédérale
+Conseil fédéral et administration fédérale
 
-Annexe 416
+Annexe 417
 (art. 36)
 
 Données du dossier de la CSPers
@@ -2016,17 +2576,17 @@ Allocation de moyens financiers destinés à l’intégration professionnelle
 
 Demande au fonds de secours du personnel de la Confédération
 
-16
+17
 
-22
+24
 
 Introduite par le ch. II al. 2 de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1617).
 
-Protection des données personnelles du personnel de la Confédération
+Conseil fédéral et administration fédérale
 
 172.220.111.4
-Annexe 517
+Annexe 518
 (art. 37)
 
 Données du dossier médical
@@ -2083,15 +2643,15 @@ Diagnostics
 
 Aptitude médicale
 
-17
+18
 
 Introduite par le ch. II al. 2 de l’O du 7 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1617).
 
-23
+25
 
 172.220.111.4
 
-24
+26
 
-Administration fédérale
+Conseil fédéral et administration fédérale

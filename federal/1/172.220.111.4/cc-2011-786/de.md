@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/786"
 title: "Verordnung vom 26. Oktober 2011 über den Schutz von Personendaten des Bundespersonals (BPDV)"
 short: "BPDV"
 lang: "de"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130801-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundespersonals
 172.220.111.4
 
 (BPDV)
-vom 26. Oktober 2011 (Stand am 1. August 2013)
+vom 26. Oktober 2011 (Stand am 1. Dezember 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 27 Absatz 2, 27a Absatz 6, 27c Absatz 7, 27d Absatz 6 und
@@ -61,7 +61,7 @@ SR 120.4
 
 172.220.111.4
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 2. Abschnitt: Datenschutz und Datensicherheit
 Art. 4
@@ -127,7 +127,7 @@ SR 235.11
 SR 172.010.58
 Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1617).
 
-Schutz von Personendaten
+Schutz von Personendaten des Bundespersonals. V
 
 172.220.111.4
 
@@ -195,17 +195,13 @@ g.
 
 Vergütungsmanagement für die Planung und Festsetzung der Entlöhnung;
 
-h.
-
-Veranstaltungsmanagement für die Verwaltung von Veranstaltungen und
-Kursen;
-
 3
 
 172.220.111.4
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
+h.8 Learningmanagement für die Verwaltung und die Unterstützung von Veranstaltungen und Kursen, einschliesslich Online-Kursen;
 i.
 
 Reisekostenabrechnung für die Erfassung und Abrechnung von Reisen, Reisekosten und Spesen sowie für die Übermittlung in das Finanzsystem;
@@ -246,7 +242,7 @@ für das Informationssystem eine Rechtsgrundlage vorhanden ist;
 
 b.
 
-das Informationssystem beim Eidgenössischen Datenschutzbeauftragten angemeldet ist, mit Ausnahme der Datensammlungen nach Artikel 18 VDSG8;
+das Informationssystem beim Eidgenössischen Datenschutzbeauftragten angemeldet ist, mit Ausnahme der Datensammlungen nach Artikel 18 VDSG9;
 
 c.
 
@@ -262,20 +258,23 @@ Art. 12
 
 Wechseln Angestellte innerhalb der Bundesverwaltung zu einer anderen Verwaltungseinheit, so wird der bisherigen Verwaltungseinheit die Zugriffsberechtigung
 auf das BV PLUS für alle Daten, die diese Angestellten betreffen, entzogen und der
-neuen Verwaltungseinheit übertragen, mit Ausnahme der Daten nach Artikel 27a
-Absatz 3 Buchstabe g BPG.
 
 8
+9
 
 4
 
+Fassung gemäss Ziff. I der V vom 21. Okt. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4095).
 SR 235.11
 
-Schutz von Personendaten
-
-Art. 13
+Schutz von Personendaten des Bundespersonals. V
 
 172.220.111.4
+
+neuen Verwaltungseinheit übertragen, mit Ausnahme der Daten nach Artikel 27a
+Absatz 3 Buchstabe g BPG.
+Art. 13
 
 Aufbewahrung
 
@@ -317,13 +316,18 @@ Art. 17
 
 Datenbearbeitung
 
-Die Personaldienste, die Fachdienstleistungszentren Personal und die für die Auswahl verantwortlichen Personen bearbeiten in ihrem Bereich die Dossiers der
-Bewerberinnen und Bewerber.
+Die Personaldienste, die Fachdienstleistungszentren Personal und die für die Auswahl verantwortlichen Personen bearbeiten in ihrem Bereich die Dossiers der Bewerberinnen und Bewerber.
 Art. 18
 
 Information über Persönlichkeitstests
 
 Die Bewerberinnen und Bewerber müssen vor der Durchführung von Persönlichkeitstests informiert werden über:
+5
+
+172.220.111.4
+
+Bundesrat und Bundesverwaltung
+
 a.
 
 den Zweck der Tests;
@@ -335,11 +339,6 @@ die Verwendung der Testergebnisse; und
 c.
 
 den Personenkreis, der über die Testergebnisse informiert wird.
-5
-
-172.220.111.4
-
-Bundespersonal
 
 2. Abschnitt: Informationssystem für die Bewerbungsdossiers
 Art. 19
@@ -390,17 +389,17 @@ Art. 24
 Verantwortlichkeit
 
 1 Das EPA ist für das E-Recruiting BV verantwortlich.
-2 Die Verwaltungseinheiten sind für die in ihrem Bereich verwalteten Daten verant-
-
-wortlich; vorbehalten bleibt die Verantwortung der Departemente für ihre Fachdienstleistungszentren Personal.
 
 6
 
-Schutz von Personendaten
-
-Art. 25
+Schutz von Personendaten des Bundespersonals. V
 
 172.220.111.4
+
+2 Die Verwaltungseinheiten sind für die in ihrem Bereich verwalteten Daten verant-
+
+wortlich; vorbehalten bleibt die Verantwortung der Departemente für ihre Fachdienstleistungszentren Personal.
+Art. 25
 
 Datenvernichtung
 
@@ -447,13 +446,12 @@ Zweck
 
 Das Informationssystem für die Personaldossiers der Bundesverwaltung (E-Personaldossier BV) dient der elektronischen Verwaltung, Bewirtschaftung und Ablage
 von Personendaten der Angestellten.
-
 7
 
 172.220.111.4
 Art. 30
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Informationssystem für die Personaldossiers der Gruppe
 Verteidigung
@@ -463,7 +461,7 @@ Verteidigung
 betreibt ein eigenes Informationssystem für die Personaldossiers der Gruppe Verteidigung.
 2 Dieses System wird in den Artikeln 72g–72gsexies der Verordnung vom 6. Dezem-
 
-ber 2009 über die militärischen Informationssysteme geregelt.9
+ber 2009 über die militärischen Informationssysteme geregelt.10
 Art. 31
 
 Daten aus BV PLUS
@@ -510,18 +508,18 @@ Die Personaldienste gewähren den Angestellten, die Einsicht in ihr Personaldoss
 verlangen, einen zeitlich beschränkten Zugriff auf ihre Daten im E-Personaldossier
 BV.
 
-9
+10
 
 8
 
 Fassung gemäss Ziff. III der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
 (AS 2013 2209).
 
-Schutz von Personendaten
+Schutz von Personendaten des Bundespersonals. V
 
 172.220.111.4
 
-5. Kapitel:10
+5. Kapitel:11
 Dossier der Personal- und Sozialberatung der Bundesverwaltung
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 36
@@ -553,7 +551,7 @@ Schuldenregulierungen;
 
 b.
 
-Entscheiden über Leistungsgesuche nach der Verordnung vom 18. Dezember 200211 über den Unterstützungsfonds für das Bundespersonal;
+Entscheiden über Leistungsgesuche nach der Verordnung vom 18. Dezember 200212 über den Unterstützungsfonds für das Bundespersonal;
 
 c.
 
@@ -580,8 +578,8 @@ Zugriffsrechte
 Die PSB erteilt im Einzelfall den Personen und Stellen nach Artikel 27d Absatz 4
 BPG ein zeitlich und inhaltlich beschränktes Zugriffsrecht.
 
-10
 11
+12
 
 Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1617).
 SR 172.222.023
@@ -591,7 +589,7 @@ SR 172.222.023
 172.220.111.4
 Art. 36d
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 Protokollierung
 
@@ -609,7 +607,7 @@ Verantwortlichkeit
 
 wortlich.
 
-6. Kapitel:12 Gesundheitsdaten
+6. Kapitel:13 Gesundheitsdaten
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 37
 
@@ -647,13 +645,13 @@ werden beim ärztlichen Dienst aufbewahrt.
 2 Die medizinischen Akten der Angestellten werden nach Beendigung des Arbeits-
 
 verhältnisses 40 Jahre aufbewahrt.
-12
+13
 
 10
 
 Fassung gemäss Ziff. I der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1617).
 
-Schutz von Personendaten
+Schutz von Personendaten des Bundespersonals. V
 
 172.220.111.4
 
@@ -706,17 +704,17 @@ angemessene organisatorische und technische Massnahmen zur Sicherung der Persone
 
 172.220.111.4
 
-Bundespersonal
+Bundesrat und Bundesverwaltung
 
 7. Kapitel: Schlussbestimmungen
 Art. 42
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 3. Juli 200113 über den Schutz von Personaldaten in der
+1 Die Verordnung vom 3. Juli 200114 über den Schutz von Personaldaten in der
 
 Bundesverwaltung wird aufgehoben.
-2 …14
+2 …15
 
 Art. 43
 
@@ -724,8 +722,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-13
 14
+15
 
 12
 
@@ -734,64 +732,89 @@ Die Änderung kann unter AS 2011 5589 konsultiert werden.
 
 172.220.111.4
 
-Schutz von Personaldaten in der Bundesverwaltung
+Schutz von Personaldaten in der Bundesverwaltung. V
 
-Anhang 115
+Anhang 116
 (Art. 8 und 10 Abs. 4)
 
 BV PLUS
 Daten und Umfang des Zugriffs sowie Berechtigung zur Datenbearbeitung
 Zeichenerklärung
 Bemerkung
-M1)
-M2)
-M3)
-M
-S
-G
-
-15
-
-13
-
-Mutieren nur mit schriftl. Auftrag VE
-Mutieren nur für betriebliche Notfälle
-Mutieren nur über HR-Portal
-Mutieren
-Sichten
-Genehmigen
 
 Umfang
 
 Zweck
 
-A
-B
-C
-D
-E
+M1) Mutieren nur mit schriftl. Auftrag VE
 
-1
-2
-3
-4
-5
-6
+A
 
 Ganze BV
-Mehrere Buchungskreise im Auftrag
-Eigener Buchungskreis
-Eigene Daten
-Eigene und Daten unterstellte MA
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1617).
+1
 
 Personalbewirtschaftung
-Controlling/Genehmigung
+
+Mutieren nur für betriebliche Notfälle
+
+B
+
+Mehrere Buchungskreise im Auftrag
+
+2
+
+Controlling / Genehmigung
+
+M3) Mutieren nur über HR-Portal
+
+C
+
+Eigener Buchungskreis
+
+3
+
 Revisionen
+
+M
+
+Mutieren
+
+D
+
+Eigene Daten
+
+4
+
 Controlling
+
+S
+
+Sichten
+
+E
+
+Eigene und Daten unterstellte MA
+
+5
+
 Betriebsunterstützung
+
+G
+
+Genehmigen
+
+6
+
 Technischer Betrieb
+
+16
+
+Fassung gemäss Ziff. II der V vom 21. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4095).
+
+M2)
+
+13
 
 172.220.111.4
 
@@ -811,9 +834,17 @@ S
 S
 S
 S
+S
+S
+S
+
+Vorgesetzte
 
 3
 A
+S
+S
+S
 S
 S
 S
@@ -829,13 +860,13 @@ S
 
 Finanzdienste
 
-Personaldienste
+S
 
-Fachdienstleistungszentren
+Personaldienste
 
 S
 
-Vorgesetzte
+Mitarbeitende
 
 M2)
 6
@@ -852,14 +883,12 @@ M2)
 M2)
 M2)
 M2)
+M2)
+M2)
+M2)
 
 Revisoren
 
-EFK
-
-BIT-CCSAP (Support pflegen)
-
-S
 M1)
 5
 A
@@ -875,8 +904,11 @@ M1)
 M1)
 M1)
 M1)
+M1)
+M1)
+M1)
 
-Mitarbeitende
+EFK
 
 Nur via Portal
 Nur sichten
@@ -888,19 +920,28 @@ Organisatorische Zuordnung
 Daten zur Person
 Abrechnungsstatus
 Behinderungen
-Urlaubsanspruch
 Anschriften
 Sollarbeitszeit
 Basisbezüge
 Bankverbindungen
 Externe Überweisungen
 Wiederkehrende Be- und Abzüge
+Ergänzende Zahlungen
+Vertragsbestandteile
+Reiseprivilegien
+Terminverfolgung
 
-EPA-CCHR (Support pflegen)
+BIT-CCSAP
+(Support pflegen)
+
+EPA-CCHR
+(Support pflegen)
 
 Bezeichnung
 
-Organisation der Bundesverwaltung
+Fachdienstleistungszentren
+
+Bundesrat und Bundesverwaltung
 
 S, M3)
 
@@ -911,23 +952,27 @@ D
 S
 S
 M3)
-M3)
 
 1, 2
 E
 S
 S
+S
+
 M3)
+S
+S
 M3)
 
 S
-M3)
 S
 S
-M3)
 
 S
-M3)
+S
+S
+
+S
 S
 S
 
@@ -947,10 +992,16 @@ M
 M
 M
 M
+M
+M
+M
 
 M
-1
+1, 2
 C
+M
+M
+M
 M
 M
 M
@@ -968,12 +1019,26 @@ M
 C
 S
 
+S
+
+S
+
+172.220.111.4
+
 15
 
 S
 
 S
 S
+S
+S
+S
+S
+S
+S
+S
+S
 
 M
 M
@@ -991,6 +1056,10 @@ M
 M
 M
 M
+M
+M
+M
+M
 
 M
 M
@@ -999,7 +1068,6 @@ M
 M
 M
 M
-EDA
 M
 M
 M
@@ -1009,8 +1077,37 @@ M
 M
 M
 M
+M
+M
+M
+M
+
+Vorgesetzte
+
+S
 
 Mitarbeitende
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 
 Finanzdienste
 
@@ -1023,74 +1120,51 @@ M2)
 M2)
 M2)
 M2)
-
-S
-S
-S
-S
-S
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
 
 Personaldienste
 
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
+EFK
 
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-Fachdienstleistungszentren
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
 
 Revisoren
 
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
+BIT-CCSAP
+(Support pflegen)
 
-EFK
-
-BIT-CCSAP (Support pflegen)
-
-Ergänzende Zahlungen
-Vertragsbestandteile
-Reiseprivilegien
-Terminverfolgung
 Familie / Bezugsperson
 Ausbildung
-Andere / Frühere Arbeitgeber
+Andere / frühere Arbeitgeber
 Qualifikationen
 Beurteilungen
 Kostenverteilung
@@ -1098,42 +1172,60 @@ Vollmachten
 Betriebsinterne Daten
 Statistiken
 Betriebliche Funktionen
-Belehrungen
 Sozialversicherung Schweiz
 Versicherungen
+Steuerdaten CH
+Zusatz Organisatorische Zuordnung Schweiz
+Leihgaben
+Datumsangaben
+Darlehen
+Aufenthaltsstatus
+Zeiterfassungsinformation
+Mitgliedschaften
 
-EPA-CCHR (Support pflegen)
+EPA-CCHR
+(Support pflegen)
 
 Bezeichnung
 
-S
-S
+Fachdienstleistungszentren
+
+Schutz von Personaldaten in der Bundesverwaltung. V
+
 M3)
 S
 
 S
 
-Vorgesetzte
-
-172.220.111.4
-
-Schutz von Personaldaten in der Bundesverwaltung
-
-S
-S
-S
 M3)
 S
+S
+
+S
+S
+
+S
+
+S
+
+S
+S
+S
+S
+S
+S
+S
 
 S
 S
 
 S
-
+S
 S
 
 S
-
+S
+S
 S
 
 S
@@ -1142,28 +1234,9 @@ S
 
 16
 
-Fachdienstleistungszentren
-
-Personaldienste
+M
 
 S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
 S
 S
 S
@@ -1182,43 +1255,24 @@ S
 S
 S
 
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
+M1)
 
-Vorgesetzte
+M2)
+
+S
 
 Revisoren
 
@@ -1234,48 +1288,96 @@ M2)
 M2)
 M2)
 M2)
+S
 M2)
 M2)
 M2)
 M2)
 M2)
+
+S
+S
+S
+
+Vorgesetzte
+
+M
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+S
+M1)
+M1)
+M1)
+M1)
+M1)
 
 Mitarbeitende
 
+Personaldienste
+
+S
+
 EFK
 
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+S
+M
+M
+M
+S
+M
 
-Finanzdienste
+BIT-CCSAP
+(Support pflegen)
 
-BIT-CCSAP (Support pflegen)
+S
 
-Steuerdaten CH
-Leihgaben
-Datumsangaben
-Darlehen
-Aufenthaltsstatus
-Zeiterfassungsinformation
-Mitgliedschaften
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+S
+M
+M
+M
+S
+M
+
+EPA-CCHR
+(Support pflegen)
+
 Darlehenszahlungen
 Wehr-/Zivildienst
-Abgeltung Urlaubsansprüche
 Kommunikation
 Mitteilungen
 Grunddaten Pensionskasse
@@ -1283,76 +1385,86 @@ Individuelle Werte Pensionskasse
 Ergänzende Massnahmen
 Vorschlagswerte Arbeitszeitblatt
 Nebentätigkeit
+Zeitkontingentabgeltungen
+Ortszuschlag Amt
+ESS-Einstellungen Entgeltnachweis
+Entgeltnachweis
+Planung Personalkosten
+Aus- und Weiterbildungskosten CH
+Objekt (Org-Einheit, Planstelle)
+Objekt (Stelle)
+Verknüpfung Objekt Org-Einheit, Planstelle, Stellen, Person,
+Kostenstelle
+Verbale Beschreibung (Org-Einheit, Planstelle, Trainingstyp)
 
-EPA-CCHR (Support pflegen)
+Fachdienstleistungszentren
 
 Bezeichnung
 
-Organisation der Bundesverwaltung
+Finanzdienste
+
+Bundesrat und Bundesverwaltung
+
+M3)
+M3)
+S
 
 S
-S
-S
 
-S
-S
-S
-
-S
 S
 
 S
 
 M3)
+
+S
+
 S
 S
 S
 
-M3)
 S
+
+S
+
+S
+
+S
+
+S
+
+S
+
+S
+
 S
 
 172.220.111.4
 
+Schutz von Personaldaten in der Bundesverwaltung. V
+
 17
 
-M
+Revisoren
+
+Fachdienstleistungszentren
+
+Personaldienste
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
 
 S
 S
-S
-S
-
-M
-M
-M
-M
-S
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-M
-S
-M
-M
-M
-M
-M
-M
-M
-M
-M
-
 S
 S
 S
@@ -1364,118 +1476,172 @@ S
 S
 
 S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 
-Vorgesetzte
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M1)
+
+M2)
+
+S
+
+S
 
 M
 
-Mitarbeitende
+M1)
+
+M2)
+
+S
+
+S
+
+M1)
+M1)
+
+M2)
+M2)
+
+S
+S
+
+S
+
+M1)
+M1)
+
+M2)
+M2)
+
+S
+S
+
+S
+S
+
+S
+
+S
+
+S
+
+S
+
+M
+
+S
+
+S
+
+M
+
+M
+
+S
+
+S
+
+M
+M
+
+M
+M
+
+S
+
+S
+
+M
+M
+
+M
+M
+
+S
 
 S
 
 Finanzdienste
 
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-Personaldienste
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-Fachdienstleistungszentren
-
-M2)
+Vorgesetzte
 
 EFK
 
 M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
 
-Revisoren
+Mitarbeitende
 
-Exportstatus
-Zeitkontingentabgeltungen
-Datenübertragungsinformation
-Ortszuschlag Amt
-Planung Personalkosten
-Aus- und Weiterbildungskosten CH
-Objekt (Org-Einheit, Planstelle)
-Objekt (Stelle)
-Verknüpfung
-Verbale Beschreibung (Org-Einheit, Planstelle)
+BIT-CCSAP
+(Support pflegen)
+
 Abteilung Stab (Org-Einheit, Planstelle)
-Sollbezahlung
-Vakanz
+Sollbezahlung (Planstelle)
+Vakanz (Planstelle)
 Kontierungsmerkmale (Org-Einheit, Planstelle)
-Arbeitszeit (Org-Einheit, Planstelle)
-Mitarbeitergruppe / -kreis
+Arbeitszeit (Planstelle)
+Mitarbeitergruppe/-kreis (Planstelle)
+Obsolet (Planstelle)
 Kostenverteilung (Org-Einheit, Planstelle)
+Preise (Trainingstyp, Training, E-Training)
+Dispositionsmerkmale (Ressourcentyp)
+Kapazität (Trainings, Curriculumstyp, Ressourcentyp) / Anzahl
+Teilnehmer/innen
+Halbwertzeit (Trainings, Curriculumstyp, Qualifikation) / Gültigkeit der Fähigkeit
+Info Training (Training, Curriculum, Trainingsprogramm) /
+Kursattribut
+Ortsabhängige Zusatzinfo (Ort, Org-Einheit)
+Adressen (Org-Einheit, Planstelle, Arbeitsplatz, Ort, Ressource,
+Firma, Ext. Person)
+Info Trainingstyp (Trainingstyp, Curriculumstyp)
+Verfahren
 
-BIT-CCSAP (Support pflegen)
+EPA-CCHR
+(Support pflegen)
 
 Bezeichnung
-
-EPA-CCHR (Support pflegen)
-
-Schutz von Personaldaten in der Bundesverwaltung
-
-S
-
-S
-
-S
-S
-
-S
-S
-
-S
-
-S
-
-S
 
 S
 
@@ -1483,7 +1649,85 @@ S
 
 18
 
-Vorgesetzte
+Revisoren
+
+Fachdienstleistungszentren
+
+Personaldienste
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+S
+S
+S
+S
+S
+S
 
 M
 M
@@ -1499,47 +1743,114 @@ M
 M
 M
 M
+M
+M
+M
+M
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
 S
+
+S
+S
+
+Vorgesetzte
+
+EFK
+
+M1)
 
 Mitarbeitende
 
-S
-S
-S
+BIT-CCSAP
+(Support pflegen)
 
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-S
+Mail-Adresse (Arbeitsplatz, Ext. Person, Org-Einheit, Planstelle,
+Firma)
+Namensaufbereitung (Ext. Person)
+Operativer Ablauf (Training) / Lehrplan
+Info Faktura / Verrechnung (Org-Einheit)
+Dispositiver Ablauf (Trainingstyp) / Kurszeiten und Folgen
+Web Link (Trainingstyp, Curriculumstyp)
+Info Trainingstyp (Trainingsgruppe)
+Abwesenheiten
+Anwesenheiten
+Vertretungen
+Bereitschaft
+Abwesenheitskontingente
+Anwesenheitskontingente
+Entgeltbelege
+Zeitereignisse
+Zeitumbuchungsvorgaben
+Kontingentkorrektur
+Jahreskalender
+Monatskalender
+
+EPA-CCHR
+(Support pflegen)
+
+Bezeichnung
 
 Finanzdienste
 
+Bundesrat und Bundesverwaltung
+
+S
+
+S
+S
+S
+M3)
+M3)
+M3)
+M3)
+S
+M3)
+S
+M3)
+S
+S
+S
+S
+
+S
+G
+S
+M3)
+G, M3)
+S
+G, M3)
 S
 S
 S
 S
 S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
+
+172.220.111.4
+
+19
+
+Revisoren
+
+Fachdienstleistungszentren
 
 Personaldienste
 
@@ -1553,13 +1864,118 @@ M2)
 M2)
 M2)
 M2)
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M1)
+M1)
+
+M2)
+M2)
+
+S
+S
+
+S
+S
+
+M
+M
+
+M
+M
+
+M1)
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+M1)
+M1)
+M1)
+M1)
+M1)
+
 M2)
 M2)
 M2)
 M2)
 M2)
 
-Fachdienstleistungszentren
+S
+S
+S
+S
+S
+
+S
+S
+S
+S
+S
+
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+M
+
+Vorgesetzte
 
 EFK
 
@@ -1573,6 +1989,110 @@ M1)
 M1)
 M1)
 M1)
+
+Mitarbeitende
+
+BIT-CCSAP
+(Support pflegen)
+
+Trainingsinhalt statisch (Trainingstyp, Training)
+Info Curriculumstyp (Curriculumstyp)
+Trainingstypinhalt (Trainingstyp) / Beschreibung
+Trainingsform (Trainingstyp, Curriculumstyp) / Typ
+Durchführungsvorgaben (Trainingstyp)
+Trainingsinhalt (Trainings, E-Training) / Beschreibung
+Planung Personalkosten (Org-Einheit)
+Planung Personalkosten (Planstelle)
+Workflow-Einstellungen (Trainingstyp, Curriculumstyp)
+Collaboration Room (Trainingstyp, Curriculumstyp) / virtuelle
+Sitzung
+Vorlage Collaboration Room (Trainingstyp)
+Nachbereitungssteuerung (Trainingstyp, Curriculumstyp) / KursAnwesenheit
+Korrespondenzsteuerung (Trainingstyp, Curriculumstyp) / Workflow
+Versionierungsoptionen (Trainingstyp) / Lebenszyklus
+Hotel (Ressource)
+Daten Trainingsorganisation (Firma) / Kursanbieter
+Auslandanrechte
+Zusatzinformation Basisbezüge
+
+EPA-CCHR
+(Support pflegen)
+
+Bezeichnung
+
+Finanzdienste
+
+Schutz von Personaldaten in der Bundesverwaltung. V
+
+S
+
+S
+
+S
+S
+S
+S
+
+S
+S
+S
+S
+
+M3)
+
+S
+S
+
+S
+
+172.220.111.4
+
+20
+
+S
+M
+M
+M
+M
+M
+
+S
+M
+M
+M
+M
+M
+
+Vorgesetzte
+
+S
+S
+S
+S
+
+Mitarbeitende
+
+S
+S
+S
+S
+S
+S
+
+Finanzdienste
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
+Personaldienste
+
+EFK
+
+M1)
 M1)
 M1)
 M1)
@@ -1581,56 +2101,40 @@ M1)
 
 Revisoren
 
-BIT-CCSAP (Support pflegen)
+BIT-CCSAP
+(Support pflegen)
 
-Adressen (Org-Einheit)
-Personalkategorie
-Abwesenheiten
-Anwesenheiten
-Bereitschaft
-Abwesenheitskontingente
-Anwesenheitskontingente
-Entgeltbelege
-Zeitereignisse
-Zeitumbuchungsvorgaben
-Kontingentkorrektur
-Kostenplanung
-Auslandanrechte
-Zusatzinformation Basisbezüge
 Genehmigungen
+Rolle / Beruf / Verrechnung
+Leistungsgruppen (Org-Einheit, Planstelle)
+Attachment-Steuerung (Trainingstyp, Curriculumstyp, Training)
+Planstellenbewertung Zusatz
+Personalkategorie (Planstelle)
 
-EPA-CCHR (Support pflegen)
+EPA-CCHR
+(Support pflegen)
 
 Bezeichnung
 
-Organisation der Bundesverwaltung
+Fachdienstleistungszentren
+
+Bundesrat und Bundesverwaltung
 
 M3)
-M3)
-M3)
-S
-M3)
 
-S
-S
-G, M3)
-S
-G, M3)
-
-M3)
-S
-
-S
-S
-S
-
-S
-M3)
-
-S
 G
 
-Schutz von Personaldaten in der Bundesverwaltung
+S
+S
+S
+
+S
+S
+S
+
+S
+
+Schutz von Personaldaten in der Bundesverwaltung. V
 
 172.220.111.4
 Anhang 2
@@ -1655,11 +2159,11 @@ Motivationsschreiben
 Lebenslauf
 Zeugnisse, Diplome, Referenzen und weitere Dokumente
 
-19
+21
 
 172.220.111.4
 
-Organisation der Bundesverwaltung
+Bunderat und Bundesverwaltung
 
 Anhang 3
 (Art. 26)
@@ -1781,9 +2285,9 @@ Beurteilung der medizinischen Tauglichkeit
 
 Arztzeugnisse
 
-20
+22
 
-Schutz von Personaldaten in der Bundesverwaltung
+Schutz von Personaldaten in der Bundesverwaltung. V
 
 5.4
 
@@ -1875,13 +2379,13 @@ Austrittsformalitäten
 
 Besondere Personalkategorien
 
-21
+23
 
 172.220.111.4
 
-Organisation der Bundesverwaltung
+Bunderat und Bundesverwaltung
 
-Anhang 416
+Anhang 417
 (Art. 36)
 
 Daten des Dossiers der PSB
@@ -1942,17 +2446,17 @@ Mittelzuteilung berufliche Integration
 
 Gesuch an den Unterstützungsfonds für das Bundespersonal
 
-16
+17
 
-22
+24
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1617).
 
-Schutz von Personaldaten in der Bundesverwaltung
+Schutz von Personaldaten in der Bundesverwaltung. V
 
 172.220.111.4
-Anhang 517
+Anhang 518
 (Art. 37)
 
 Daten der medizinischen Akten
@@ -2008,15 +2512,15 @@ Diagnosen
 
 Medizinische Eignung
 
-17
+18
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 7. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1617).
 
-23
+25
 
 172.220.111.4
 
-24
+26
 
-Organisation der Bundesverwaltung
+Bunderat und Bundesverwaltung
