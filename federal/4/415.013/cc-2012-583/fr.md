@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/583"
 title: "Ordonnance du DDPS du 14 septembre 2012 sur les émoluments de l'Office fédéral du sport (OEmol-OFSPO)"
 short: "OEmol-OFSPO"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/583/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-583-20121001-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/583/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-583-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ sur les émoluments de l’Office fédéral du sport
 415.013
 
 (OEmol-OFSPO)
-du 14 septembre 2012 (Etat le 1er octobre 2012)
+du 14 septembre 2012 (Etat le 1er décembre 2015)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
 vu l’art. 80, al. 1, de l’ordonnance du 23 mai 2012 sur l’encouragement du sport
 (OESp)1,
 arrête:
+
 Art. 1
 
 Objet
@@ -78,7 +79,7 @@ RS 172.041.1
 415.013
 e.
 
-Gymnastique et sports
+Sport et activité physique
 
 participation à des cours, examens et examens complémentaires de la
 HEFSM;
@@ -163,7 +164,7 @@ l’ordonnance du 8 novembre 2006 sur les émoluments du DDPS4.
 
 RS 172.045.103
 
-Emoluments de l’OFSPO
+Emoluments de l’Office fédéral du sport. O du DDPS
 
 Art. 7
 
@@ -205,12 +206,11 @@ RS 415.0
 
 415.013
 
-Gymnastique et sports
+Sport et activité physique
 
-Annexe
+Annexe6
 (art. 6, al. 1)
-Emolument
-en francs
+Emolument en francs
 
 Unité
 
@@ -277,21 +277,22 @@ par personne
 4. Formation et formation continue
 Inscription au test d’aptitude (filière d’études
 bachelor de la HEFSM)
-Hébergement lors du test d’aptitude
+6
 
 4
 
 100
-40 par personne et
-par nuit
+
+Mise à jour selon le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4139).
 
 415.013
 
-Emoluments de l’OFSPO
+Emoluments de l’Office fédéral du sport. O du DDPS
 
-Emolument
-en francs
+Emolument en francs
 
+Hébergement lors du test d’aptitude
 Inscription à la filière master et aux cours postgrades de la HEFSM
 Taxe semestrielle de la HEFSM (filières d’études
 bachelor et master)
@@ -320,18 +321,18 @@ durée et du travail que cela représente)
 Examen de l’équivalence de diplômes étrangers
 dans le domaine de la formation des entraîneurs
 Cours et modules de la formation des cadres
-J+S/ESA réalisés par l’OFSPO; forfaits journaliers (enseignement, hébergement, restauration)
+J+S/ESA, forfaits journaliers pour l’enseignement, l’hébergement, la restauration et les transports dans le cadre de ces cours et de ces modules
+(en fonction de la durée et du travail que cela
+représente)
 Autres offres de formation et de formation
 continue (en fonction de la durée et du travail que
 cela représente)
 Manuel J+S
-Manuel ESA
-Manuel J+S Sport de camp/Trekking commandé
-auprès d’associations de jeunesse chargées de la
-formation des cadres
 
 Unité
 
+40 par personne et
+par nuit
 100 par filière
 d’études
 900
@@ -351,27 +352,31 @@ formation
 150–250 par journée de
 cours
 250 par diplôme
-40 par journée
-d’enseignement
+40–140 par journée de
+cours
+
 50–250 par journée
 d’enseignement
 50 par exemplaire
-35 par exemplaire
-25 par exemplaire
 
 5
 
 415.013
 
-Gymnastique et sports
+Sport et activité physique
 
-Emolument
-en francs
+Emolument en francs
 
+Manuel ESA
+Manuel J+S Sport de camp/Trekking commandé
+auprès d’associations de jeunesse chargées de la
+formation des cadres
 Matériel de prêt J+S
 
 Unité
 
+35 par exemplaire
+25 par exemplaire
 0,60 par kilogramme
 (brut)
 
@@ -434,10 +439,9 @@ par test
 
 415.013
 
-Emoluments de l’OFSPO
+Emoluments de l’Office fédéral du sport. O du DDPS
 
-Emolument
-en francs
+Emolument en francs
 
 Tests de vitesse
 Sprint de 40 mètres
@@ -507,10 +511,9 @@ par test
 
 415.013
 
-Gymnastique et sports
+Sport et activité physique
 
-Emolument
-en francs
+Emolument en francs
 
 Examen physiothérapeutique
 Massage
@@ -535,7 +538,7 @@ Images (en fonction de l’utilisation ultérieure:
 à des fins commerciales ou non)
 Badge de remplacement
 
-6
+7
 
 8
 
@@ -546,7 +549,7 @@ selon l’ordonnance du
 23 novembre
 2005 sur les
 émoluments des
-publications6
+publications7
 1–150 par page
 
 0,5–20 par méga-octet
