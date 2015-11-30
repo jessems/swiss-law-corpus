@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Ordonnance du 6 juin 2014 concernant les systèmes d'information du service vétérinaire public (OSIVét)"
 short: "OSIVét"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-325-20140701-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-325-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ du service vétérinaire public
 916.408
 
 (OSIVét)
-du 6 juin 2014 (Etat le 1er juillet 2014)
+du 6 juin 2014 (Etat le 1er décembre 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 54a de la loi du 1er juillet 1966 sur les épizooties (LFE)1,
@@ -77,6 +77,7 @@ a.
 
 système d’information central commun: système d’information établi en
 commun tout au long de la chaîne alimentaire par l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) et par l’Office fédéral de
+l’agriculture (OFAG) afin d’assurer la sécurité des denrées alimentaires et
 
 RO 2014 1691
 1
@@ -90,7 +91,6 @@ RS 910.1
 
 Production agricole
 
-l’agriculture (OFAG) afin d’assurer la sécurité des denrées alimentaires et
 des aliments pour animaux, la santé animale, la protection des animaux et la
 qualité de la production primaire;
 b.
@@ -780,7 +780,7 @@ RS 152.1
 
 Systèmes d’information du service vétérinaire public. O
 
-Annexe 1
+Annexe 115
 (art. 6, al. 2)
 
 Liste des données enregistrées dans ASAN
@@ -885,19 +885,23 @@ Sécurité alimentaire
 
 Médicaments vétérinaires
 
-2.1.5
+15
 
-Professions vétérinaires
+Mise à jour selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4269).
 
 11
 
 916.408
+2.1.5
 
-Production agricole
+Professions vétérinaires
 
 2.2
 
 Annonces
+
+Production agricole
 
 2.2.1
 
@@ -933,70 +937,106 @@ Décisions, mesures et procédures
 
 Types de mesures
 
-Etapes
-de procédures
+Procédure
 
 Statut
 
-– Interdiction de détenir des animaux Droit d’être entendu – projet de décision
+– Interdiction de détenir des animaux
 – Saisie
-– projet soumis
-– Séquestre en vertu de la législation
-– prise de position reçue
-sur les épizooties
-– Séquestre en vertu de la législation
-sur les denrées alimentaires
+– Séquestre en vertu de la législation sur
+les épizooties
+– Séquestre en vertu de la législation sur
+les denrées alimentaires
 – Retrait de l’autorisation
 – Facturation des coûts
 – Mesure générale
+– Interdiction de pratiquer un élevage
+– Surveillance vétérinaire officielle
+– Elimination des animaux
+– Mesures d’hygiène
+– Vaccination
+– Indemnisation pour perte d’animaux
+
+Droit d’être
+entendu
+
+–
+–
+–
+–
+–
 
 Décision
 
-– projet
-– soumise avec effet suspensif
-– soumise sans effet suspensif
-– voies de recours utilisées:
-opposition
-– voies de recours utilisées:
-recours
-– exécutoire
-– retirée
-– annulée
+–
+–
+–
 
-– Interdiction de pratiquer
-un élevage
+projet
+soumis
+prise de position reçue
+projet
+soumise avec effet
+suspensif
+soumise sans effet suspensif
+voies de recours utilisées:
+opposition
+voies de recours utilisées:
+recours
+exécutoire
+retirée
+annulée
+
+–
+–
+–
 
 – Facturation des coûts
 – Mesure générale
 
 Contestation
 
-– projet
-– soumise
-– retirée
-– prise de position reçue
+–
+–
+–
+–
+
+projet
+soumise
+retirée
+prise de position reçue
 
 – Mesure générale
 
 Réponse
 
-– fournie
-– soumise
-– retirée
-– prise de position reçue
+–
+–
+–
+–
 
-– Procédure pénale
-– Contrôle de vérification
-– Communication à un autre service
-– Ouverture d’un processus métier
-– Pas de mesure
-– Annonce d’un cas d’épizootie à
-l’OSAV
-– Indemnisation pour perte d’animaux
+fournie
+soumise
+retirée
+prise de position reçue
+
+–
+–
+–
+–
+–
+–
 
 12
 
-Pas de procédure à disposition.
+Procédure pénale
+Contrôle de suivi
+Communication à une autre instance
+Ouverture d’un processus métier
+Pas de mesure
+Annonce d’un cas d’épizootie à l’OSAV
+
+Pas de procédure à disposition
 
 Systèmes d’information du service vétérinaire public. O
 
@@ -1089,13 +1129,13 @@ Annexe 3
 Abrogation et modification d’autres actes
 I
 L’ordonnance du 29 octobre 2008 concernant le Système d’information du Service
-vétérinaire public15 est abrogée.
+vétérinaire public16 est abrogée.
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…16
+…17
 
-15
 16
+17
 
 RO 2008 5589, 2013 3041 ch. I 14
 Les mod. peuvent être consultées au RO 2014 1691.
