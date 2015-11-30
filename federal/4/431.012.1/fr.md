@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2014-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20141215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20141215-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des relevés statistiques fédéraux
 431.012.1
 
 (Ordonnance sur les relevés statistiques)1
-du 30 juin 1993 (Etat le 15 décembre 2014)
+du 30 juin 1993 (Etat le 1er décembre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, 6, al. 4, 10, al. 3quinquies, 14a, al. 1, 16, al. 2, et 25, al. 1, de la loi
@@ -304,8 +304,8 @@ exclut toute identification des personnes, des ménages, des entreprises ou des 
 
 Art. 11
 
-Destruction des éléments d’identification des personnes et
-du matériel d’enquête19
+Destruction des éléments d’identification des personnes et du
+matériel d’enquête19
 
 1 Les organes responsables détruisent les éléments d’identification des personnes et
 
@@ -733,7 +733,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1
 O sur les relevés statistiques
 
 Annexe35
-(art. 1, al. 1, art. 2 et 3, al. 3)
+(art. 1, al. 1, 2, 3, al. 3, 6, al. 1, 8, al. 1, 8a, al. 4, 10, al. 2, 11, al. 2, 12, al. 2, et 13n)
 
 Liste des statistiques
 1. Abrogée
@@ -745,11 +745,12 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 données sous forme électronique via la
-banque de données centrale
-«Infostar», conformément au document
-de l’OFS «Statistique suisse du mouvement naturel de la population (liste des
-caractères des annonces statistiques)»;
-numéro d’assuré AVS
+banque de données centrale «Infostar»,
+conformément au document de l’OFS
+«Statistique suisse du mouvement naturel
+de la population (liste des caractères des
+annonces statistiques)»; numéro d’assuré
+AVS
 
 Type et méthode d’enquête:
 
@@ -779,8 +780,11 @@ cantonales de surveillance de l’état civil
 
 Dispositions particulières:
 
-1. L’annonce des causes d’une mortinaissance se fait par voie électronique
-ou écrite par le médecin ou la sagefemme directement à l’OFS.
+1. L’annonce des causes d’une
+mortinaissance se fait par voie
+électronique ou écrite par le médecin
+ou la sage-femme directement à
+l’OFS.
 
 35
 
@@ -788,8 +792,9 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 2009 (RO 2009 3967). Mise à
 le ch. II de l’O du 18 août 2010 (RO 2010 3875), le ch. I des O du 14 avril 2010,
 (RO 2010 1647), du 24 août 2011 (RO 2011 4035), du 12 oct. 2011 (RO 2011 4921), le
 ch. II de l’O du 23 mai 2012 (RO 2012 3133), le ch. I de l’O du 29 août 2012
-(RO 2012 4651), le ch. II de l’O du 18 déc. 2013 (RO 2013 5399) et le ch. I de l’O du
-29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3629).
+(RO 2012 4651), le ch. II de l’O du 18 déc. 2013 (RO 2013 5399), le ch. I des O du
+29 oct. 2014 (RO 2014 3629) et du 28 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4311).
 
 11
 
@@ -803,12 +808,6 @@ de centres de recherche si ces derniers
 en font la demande. En dérogation à
 l’art. 11, les documents servant au relevé des mort-nés peuvent être conservés une fois leur traitement achevé,
 mais uniquement pour servir à la recherche médicale.
-
-12
-
-431.012.1
-
-O sur les relevés statistiques
 
 3. Statistique de l’état de santé des enfants nés vivants
 Organe responsable de l’enquête:
@@ -856,11 +855,11 @@ L’OFS peut adresser au médecin compétent les demandes de compléments
 d’information provenant des services de
 statistique et des centres de recherche.
 
-13
+12
 
 431.012.1
 
-Statistique
+O sur les relevés statistiques
 
 4. Statistique des reconnaissances, des reconnaissances judiciaires et
 des constatations judiciaires de paternité
@@ -871,11 +870,12 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 données sous forme électronique via la
-banque de données centrale
-«Infostar», conformément au document
-de l’OFS «Statistique suisse du mouvement naturel de la population
-(liste des caractères des annonces
-statistiques)»; numéro d’assuré AVS
+banque de données centrale «Infostar»,
+conformément au document de l’OFS
+«Statistique suisse du mouvement naturel
+de la population (liste des caractères des
+annonces statistiques)»; numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -906,12 +906,6 @@ Dispositions particulières
 
 –
 
-14
-
-431.012.1
-
-O sur les relevés statistiques
-
 5. Statistique des adoptions
 Organe responsable de l’enquête:
 
@@ -920,13 +914,12 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 données sous forme électronique via la
-banque de données centrale
-«Infostar», conformément au document
-de l’OFS «Statistique suisse
-du mouvement naturel de la population
-(liste des caractères des
-annonces statistiques)»; numéro d’assuré
-AVS
+banque de données centrale «Infostar»,
+conformément au document de l’OFS
+«Statistique suisse du mouvement naturel
+de la population (liste des caractères des
+annonces statistiques)»; numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -957,7 +950,7 @@ Dispositions particulières:
 
 –
 
-15
+13
 
 431.012.1
 
@@ -971,13 +964,12 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 données sous forme électronique via la
-banque de données centrale
-«Infostar», conformément au document
-de l’OFS «Statistique suisse
-du mouvement naturel de la population
-(liste des caractères des
-annonces statistiques)»; numéro d’assuré
-AVS
+banque de données centrale «Infostar»,
+conformément au document de l’OFS
+«Statistique suisse du mouvement naturel
+de la population (liste des caractères des
+annonces statistiques)»; numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -1008,62 +1000,13 @@ Dispositions particulières:
 
 –
 
-16
+14
 
 431.012.1
 
 O sur les relevés statistiques
 
 7. Statistique des partenariats enregistrés
-Organe responsable de l’enquête:
-
-Office fédéral de la statistique
-
-Objet de l’enquête:
-
-données sous forme électronique via la
-banque de données centrale
-«Infostar», conformément au document
-de l’OFS «Statistique suisse du mouvement naturel de la population (liste des
-caractères des annonces statistiques)»;
-numéro d’assuré AVS
-
-Type et méthode d’enquête:
-
-enquête exhaustive
-
-Milieux interrogés:
-
-offices de l’état civil
-
-Renseignement:
-
-obligatoire
-
-Date de l’enquête:
-
-–
-
-Périodicité:
-
-permanente
-
-Milieux participant à l’enquête:
-
-Office fédéral de l’état civil, autorités
-cantonales de surveillance de l’état civil
-
-Dispositions particulières:
-
-–
-
-17
-
-431.012.1
-
-Statistique
-
-8. Statistique des dissolutions judiciaires de mariages
 Organe responsable de l’enquête:
 
 Office fédéral de la statistique
@@ -1100,6 +1043,56 @@ permanente
 
 Milieux participant à l’enquête:
 
+Office fédéral de l’état civil, autorités
+cantonales de surveillance de l’état civil
+
+Dispositions particulières:
+
+–
+
+15
+
+431.012.1
+
+Statistique
+
+8. Statistique des dissolutions judiciaires de mariages
+Organe responsable de l’enquête:
+
+Office fédéral de la statistique
+
+Objet de l’enquête:
+
+données sous forme électronique via la
+banque de données centrale «Infostar»,
+conformément au document de l’OFS
+«Statistique suisse du mouvement naturel
+de la population (liste des caractères des
+annonces statistiques)»; numéro
+d’assuré AVS
+
+Type et méthode d’enquête:
+
+enquête exhaustive
+
+Milieux interrogés:
+
+offices de l’état civil
+
+Renseignement:
+
+obligatoire
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+permanente
+
+Milieux participant à l’enquête:
+
 Office fédéral de l’état civil, tribunaux,
 autorités cantonales de surveillance de
 l’état civil
@@ -1108,7 +1101,7 @@ Dispositions particulières:
 
 –
 
-18
+16
 
 431.012.1
 
@@ -1122,11 +1115,12 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 données sous forme électronique via la
-banque de données centrale
-«Infostar», conformément au
-document de l’OFS «Statistique suisse du
-mouvement naturel de la population (liste
-des caractères des annonces statistiques)»; numéro d’assuré AVS
+banque de données centrale «Infostar»,
+conformément au document de l’OFS
+«Statistique suisse du mouvement naturel
+de la population (liste des caractères des
+annonces statistiques)»; numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -1158,7 +1152,7 @@ Dispositions particulières:
 
 –
 
-19
+17
 
 431.012.1
 
@@ -1172,13 +1166,12 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 données sous forme électronique via la
-banque de données centrale
-«Infostar», conformément au
-document de l’OFS «Statistique suisse du
-mouvement naturel de la population (liste
-des caractères des
-annonces statistiques)»; numéro d’assuré
-AVS
+banque de données centrale «Infostar»,
+conformément au document de l’OFS
+«Statistique suisse du mouvement naturel
+de la population (liste des caractères des
+annonces statistiques)»; numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -1224,7 +1217,7 @@ permettant de remplir sa tâche, en dérogation à l’art. 8. L’OFSP n’a pa
 droit de transmettre ces données personnelles à des tiers. Il les détruit après
 les avoir utilisées.
 
-20
+18
 
 O sur les relevés statistiques
 
@@ -1241,7 +1234,7 @@ demande.
 
 11. Abrogée
 
-21
+19
 
 431.012.1
 
@@ -1290,7 +1283,7 @@ Dispositions particulières:
 
 –
 
-22
+20
 
 431.012.1
 
@@ -1303,10 +1296,10 @@ Office fédéral de la statistique
 
 Objet de l’enquête:
 
-noms des communes politiques
-(avec le numéro de la commune),
-appartenance par canton et district. Nouvelles communes politiques, communes
-politiques ayant disparu
+noms des communes politiques (avec le
+numéro de la commune), appartenance
+par canton et district. Nouvelles communes politiques, communes politiques
+ayant disparu
 
 Type et méthode d’enquête:
 
@@ -1336,7 +1329,7 @@ Dispositions particulières:
 
 –
 
-23
+21
 
 431.012.1
 
@@ -1383,7 +1376,7 @@ Dispositions particulières:
 
 –
 
-24
+22
 
 431.012.1
 
@@ -1410,11 +1403,16 @@ Type et méthode d’enquête:
 échantillon représentatif de personnes
 physiques, y compris un échantillon
 supplémentaire de personnes de nationalité étrangère, enquête téléphonique; appariements de données provenant des
-sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE)
+sources suivantes: Statistique de la population et des ménages (STATPOP),
+Registre des entreprises et des établissements (REE) et registres des assurances
+sociales (Centrale de compensation [CdC]
+et Secrétariat d’Etat à l’économie
+[SECO])
 
 Milieux interrogés:
 
-personnes vivant dans un ménage privé
+personnes vivant dans un ménage privé,
+CdC et SECO
 
 Renseignement:
 
@@ -1430,18 +1428,19 @@ trimestrielle
 
 Milieux participant à l’enquête:
 
-instituts de sondage
+instituts de sondage, CdC et SECO
 
 Dispositions particulières:
 
-Les personnes sont interrogées lors de
-quatre interviews successives;
-la réutilisation des éléments d’identification et des réponses fournies lors des
-interviews précédentes est autorisée.
+les personnes sont interrogées lors de
+quatre interviews successives; la
+réutilisation des éléments d’identification
+et des réponses fournies lors des
+interviews précédentes est autorisée
 
 16. Abrogée
 
-25
+23
 
 431.012.1
 
@@ -1463,8 +1462,8 @@ permettant de définir les conditions de vie
 d’une personne donnée et des membres de
 son ménage, revenus soumis à l’AVS/AI,
 rentes AVS/AI et autres prestations des
-assurances sociales; numéro d’assuré
-AVS
+assurances sociales; numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -1500,7 +1499,7 @@ Dispositions particulières:
 
 –
 
-26
+24
 
 431.012.1
 
@@ -1560,7 +1559,7 @@ cantons, on peut élargir l’échantillon et
 ainsi obtenir des résultats pertinents pour
 les cantons concernés.
 
-27
+25
 
 431.012.1
 
@@ -1608,7 +1607,7 @@ recommandations et autres documents
 analogues aux CCT ainsi que les conventions internes d’entreprise font également
 partie de l’enquête.
 
-28
+26
 
 431.012.1
 
@@ -1618,8 +1617,8 @@ O sur les relevés statistiques
 déclarations d’accidents
 Organe responsable de l’enquête:
 
-Service de centralisation
-des statistiques de l’assuranceaccidents
+Service de centralisation des
+statistiques de l’assurance-accidents
 
 Objet de l’enquête:
 
@@ -1646,8 +1645,7 @@ enquête exhaustive
 
 Milieux interrogés:
 
-assureurs de la branche des
-assurances-accidents
+assureurs de la branche des assurances-accidents
 
 Renseignement:
 
@@ -1670,7 +1668,7 @@ Dispositions particulières:
 
 –
 
-29
+27
 
 431.012.1
 
@@ -1726,14 +1724,14 @@ Dispositions particulières:
 
 –
 
-30
+28
 
 431.012.1
 
 O sur les relevés statistiques
 
-22. Enquêtes de mise à jour du Registre des entreprises et
-des établissements (REE)
+22. Enquêtes de mise à jour du Registre des entreprises et des
+établissements (REE)
 Organe responsable de l’enquête:
 
 Office fédéral de la statistique
@@ -1784,13 +1782,13 @@ Milieux participant à l’enquête:
 
 services de la Confédération et des cantons, communes, associations
 
-31
+29
 
 431.012.1
 
 Dispositions particulières:
 
-32
+30
 
 Statistique
 
@@ -1868,7 +1866,7 @@ Périodicité:
 
 Annuelle
 
-33
+31
 
 431.012.1
 
@@ -1899,7 +1897,7 @@ entreprises et les établissements, le
 nombre total d’emplois et les emplois
 exprimés en équivalents plein temps.
 
-34
+32
 
 431.012.1
 
@@ -1954,13 +1952,13 @@ Sont exclus du nombre de faillites les cas
 de dissolution de sociétés selon l’art. 731b
 CO (RS 220).
 
-35
+33
 
 431.012.1
 
 Statistique
 
-25. Prix à la production et à l’importation
+25. Indice des prix à la production et à l’importation
 Organe responsable de l’enquête:
 
 Office fédéral de la statistique
@@ -1969,17 +1967,22 @@ Objet de l’enquête:
 
 prix à la production des biens et services
 pour le marché intérieur et l’exportation;
-prix à l’importation
+prix à l’importation, rabais, données
+structurelles
 
 Type et méthode d’enquête:
 
-enquête partielle
+enquête partielle; appariement de données
+provenant des sources suivantes: Registre
+des entreprises et des établissements
+(REE), Administration fédérale des contributions (AFC) et Administration fédérale des douanes (AFD)
 
 Milieux interrogés:
 
 entreprises et établissements privés et
 publics, organisations économiques,
-services administratifs
+services administratifs, organisations
+faîtières
 
 Renseignement:
 
@@ -1995,27 +1998,30 @@ mensuelle
 
 Milieux participant à l’enquête:
 
-organisations économiques
+organisations économiques, services
+administratifs, organisations faîtières,
+mandataires privés
 
 Dispositions particulières:
 
 –
 
-36
+34
 
 431.012.1
 
 O sur les relevés statistiques
 
-26. Indice suisse des prix à la consommation et indice des prix
-à la consommation harmonisé
+26. Indice suisse des prix à la consommation et indice des prix à la
+consommation harmonisé
 Organe responsable de l’enquête:
 
 Office fédéral de la statistique
 
 Objet de l’enquête:
 
-prix à la consommation et caractéristiques significatives des biens et services qui sont importants pour les ménages privés
+prix à la consommation, rabais, données
+structurelles et caractéristiques significatives des biens et services qui sont importants pour les ménages privés
 
 Type et méthode d’enquête:
 
@@ -2045,24 +2051,26 @@ mandataires privés
 Dispositions particulières:
 
 si les prix de vente sont disponibles sous
-forme électronique, les milieux interrogés sont tenus de les fournir sous la
-forme et dans la quantité requises.
+forme électronique, les milieux interrogés
+sont tenus de les fournir sous la forme et
+dans la quantité requises
 
-37
+35
 
 431.012.1
 
 Statistique
 
-27. Indice des loyers, enquête permanente
+27. Indice des loyers
 Organe responsable de l’enquête:
 
 Office fédéral de la statistique
 
 Objet de l’enquête:
 
-indice des loyers et données structurelles
-concernant les logements
+loyers, indications sur les contrats et
+données structurelles concernant les
+logements
 
 Type et méthode d’enquête:
 
@@ -2092,19 +2100,18 @@ instituts de sondage
 
 Dispositions particulières:
 
-réalisé dans le cadre du calcul de l’indice
-suisse des prix à la consommation
+réalisé dans le cadre du relevé pour
+l’indice suisse des prix à la consommation
 
 28. Abrogée
 
-38
+36
 
 431.012.1
 
 O sur les relevés statistiques
 
-29. Enquêtes sur les prix pour la comparaison internationale
-du pouvoir d’achat et des prix
+29. Enquêtes de prix pour le programme de comparaison internationale
 Organe responsable de l’enquête:
 
 Office fédéral de la statistique
@@ -2112,8 +2119,9 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 prix des biens de consommation et
-d’investissement des ménages privés, du
-secteur public et des entreprises
+d’investissement importants pour les
+ménages privés, le secteur public et les
+entreprises
 
 Type et méthode d’enquête:
 
@@ -2139,14 +2147,14 @@ annuelle
 
 Milieux participant à l’enquête:
 
-–
+mandataires privés
 
 Dispositions particulières:
 
-Ce relevé est effectué en collaboration
+le relevé est effectué en collaboration
 avec l’OCDE, l’UE et les pays participants.
 
-39
+37
 
 431.012.1
 
@@ -2197,7 +2205,7 @@ Dispositions particulières:
 
 31. Abrogée
 
-40
+38
 
 431.012.1
 
@@ -2244,7 +2252,7 @@ Dispositions particulières:
 
 –
 
-41
+39
 
 431.012.1
 
@@ -2264,8 +2272,8 @@ d’emplois
 
 Type et méthode d’enquête:
 
-sondage représentatif, enquête
-exhaustive auprès des grandes entreprises.
+sondage représentatif, enquête exhaustive
+auprès des grandes entreprises.
 
 Milieux interrogés:
 
@@ -2291,7 +2299,7 @@ Dispositions particulières:
 
 –
 
-42
+40
 
 431.012.1
 
@@ -2305,20 +2313,24 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 revenus et dépenses des ménages privés,
-consommation de biens choisis, données structurelles concernant les ménages et les personnes, consommation et
-épargne, thèmes spéciaux; numéro
-d’assuré AVS
+consommation de biens choisis, données
+structurelles concernant les ménages et les
+personnes, consommation et épargne,
+thèmes spéciaux; numéro d’assuré AVS
 
 Type et méthode d’enquête:
 
 échantillon représentatif de ménages
 privés, enquête écrite et téléphonique;
-appariement avec des données de la
-statistique de la population et des ménages (STATPOP)
+appariement de données provenant des
+sources suivantes: Statistique de la population et des ménages (STATPOP),
+Registre des entreprises et des établissements (REE), Statistique des bâtiments et
+des logements (StatBL) et registres des
+assurances sociales (Centrale de compensation, CdC)
 
 Milieux interrogés:
 
-ménages privés
+ménages privés et CdC
 
 Renseignement:
 
@@ -2334,20 +2346,20 @@ annuelle
 
 Milieux participant à l’enquête:
 
-instituts de sondage
+instituts de sondage et CdC
 
 Dispositions particulières:
 
 –
 
-43
+41
 
 431.012.1
 
 Statistique
 
-35. Enquête sur les revenus et les conditions de vie (Statistics on
-Income and Living Conditions, SILC)
+35. Enquête sur les revenus et les conditions de vie
+(Statistics on Income and Living Conditions, SILC)
 Organe responsable de l’enquête:
 
 Office fédéral de la statistique
@@ -2368,11 +2380,13 @@ Type et méthode d’enquête:
 privés, enquête téléphonique, enquête en
 face à face et enquête complémentaire
 écrite; appariement de données provenant
-des sources suivantes: statistique de la
+des sources suivantes: Statistique de la
 population et des ménages (STATPOP),
-Registre des entreprises et des établissements (REE), registres des assurances
-sociales (CdC), registres fiscaux cantonaux et statistique des bénéficiaires de
-l’aide sociale
+Registre des entreprises et des établissements (REE), Statistique des bâtiments et
+des logements (StatBL), registres des
+assurances sociales (Centrale de compensation, CdC), registres fiscaux cantonaux
+et statistique des bénéficiaires de l’aide
+sociale
 
 Milieux interrogés:
 
@@ -2401,13 +2415,13 @@ cantonales et communales et CdC
 
 Dispositions particulières:
 
-Pour les personnes et les ménages qui
+pour les personnes et les ménages qui
 participent à l’enquête plusieurs années de
 suite, la réutilisation des éléments
 d’identification et des réponses fournies
 lors d’une interview précédente est autorisée.
 
-44
+42
 
 431.012.1
 
@@ -2452,7 +2466,7 @@ Dispositions particulières:
 
 –
 
-45
+43
 
 431.012.1
 
@@ -2508,7 +2522,7 @@ Renseignement:
 
 obligatoire
 
-46
+44
 
 431.012.1
 
@@ -2541,7 +2555,7 @@ Relevé complémentaire et relevé supplémentaire: les données sont relevées 
 Effectifs de bétail bovin: les données sont
 tirées directement de la banque de données sur le trafic des animaux.
 
-47
+45
 
 431.012.1
 
@@ -2589,7 +2603,7 @@ Dispositions particulières:
 
 –
 
-48
+46
 
 431.012.1
 
@@ -2641,7 +2655,7 @@ Dispositions particulières:
 
 –
 
-49
+47
 
 431.012.1
 
@@ -2686,7 +2700,7 @@ Dispositions particulières:
 
 –
 
-50
+48
 
 431.012.1
 
@@ -2742,13 +2756,12 @@ du RegBL)
 Dispositions particulières:
 
 La statistique comprend également les
-informations
-nécessaires conformément à l’art. 45, al.
-2, de l’ordonnance du 28 juin 2000 sur
-l’aménagement du territoire
+informations nécessaires conformément à
+l’art. 45, al. 2, de l’ordonnance du 28 juin
+2000 sur l’aménagement du territoire
 (OAT; RS 700.1).
 
-51
+49
 
 431.012.1
 
@@ -2804,7 +2817,7 @@ Dispositions particulières:
 
 –
 
-52
+50
 
 431.012.1
 
@@ -2848,7 +2861,7 @@ Dispositions particulières:
 
 –
 
-53
+51
 
 431.012.1
 
@@ -2861,16 +2874,13 @@ Office fédéral de la statistique
 
 Objet de l’enquête:
 
-arrivées et nuitées des hôtes
-par pays de provenance, capacité
-de l’hébergement et revenu moyen par
-nuit
+arrivées et nuitées des hôtes par pays de
+provenance, capacité de l’hébergement et
+revenu moyen par nuit
 
 Type et méthode d’enquête:
 
-enquête exhaustive auprès des
-propriétaires et des gérants des
-établissements
+enquête exhaustive auprès des propriétaires et des gérants des établissements
 
 Milieux interrogés:
 
@@ -2898,7 +2908,7 @@ Dispositions particulières:
 
 –
 
-54
+52
 
 431.012.1
 
@@ -2945,7 +2955,7 @@ Dispositions particulières:
 
 –
 
-55
+53
 
 431.012.1
 
@@ -2958,8 +2968,7 @@ Office fédéral de la statistique
 
 Objet de l’enquête:
 
-véhicules neufs selon différentes
-caractéristiques
+véhicules neufs selon différentes caractéristiques
 
 Type et méthode d’enquête:
 
@@ -2991,7 +3000,7 @@ Dispositions particulières:
 
 –
 
-56
+54
 
 431.012.1
 
@@ -3004,8 +3013,8 @@ Office fédéral de la statistique
 
 Objet de l’enquête:
 
-véhicules routiers immatriculés
-au 30 septembre selon différentes
+véhicules routiers immatriculés au
+30 septembre selon différentes
 caractéristiques
 
 Type et méthode d’enquête:
@@ -3038,7 +3047,7 @@ Dispositions particulières:
 
 –
 
-57
+55
 
 431.012.1
 
@@ -3091,7 +3100,7 @@ Dispositions particulières:
 
 –
 
-58
+56
 
 431.012.1
 
@@ -3109,8 +3118,7 @@ frontière suisse
 
 Type et méthode d’enquête:
 
-enquête par échantillonnage et
-exploitation des données RPLP
+enquête par échantillonnage et exploitation des données RPLP
 
 Milieux interrogés:
 
@@ -3140,7 +3148,7 @@ Dispositions particulières:
 
 –
 
-59
+57
 
 431.012.1
 
@@ -3154,7 +3162,8 @@ Office fédéral des routes
 Objet de l’enquête:
 
 accidents selon le canton et les
-caractéristiques des objets et des personnes impliqués
+caractéristiques des objets et des
+personnes impliqués
 
 Type et méthode d’enquête:
 
@@ -3189,7 +3198,7 @@ sur le registre des accidents de la route
 (ORAR; RS 741.57), notamment les art.
 17 et 18
 
-60
+58
 
 431.012.1
 
@@ -3210,9 +3219,7 @@ communes et des corporations routières
 
 Type et méthode d’enquête:
 
-Confédération et cantons: enquête
-exhaustive; communes: enquête par
-sondage
+Confédération et cantons: enquête exhaustive; communes: enquête par sondage
 
 Milieux interrogés:
 
@@ -3243,11 +3250,11 @@ concernant l’utilisation de l’impôt sur les
 huiles minérales à affectation obligatoire
 (LUMin; RS 725.116.2) et l’ordonnance
 du 7 novembre 2007 concernant
-l’utilisation de l’impôt
-sur les huiles minérales à affectation
-obligatoire (OUMin; RS 725.116.21)
+l’utilisation de l’impôt sur les huiles
+minérales à affectation obligatoire
+(OUMin; RS 725.116.21)
 
-61
+59
 
 431.012.1
 
@@ -3291,7 +3298,7 @@ Dispositions particulières:
 
 –
 
-62
+60
 
 431.012.1
 
@@ -3353,7 +3360,7 @@ Dispositions particulières:
 
 54. Abrogée
 
-63
+61
 
 431.012.1
 
@@ -3396,14 +3403,13 @@ Milieux participant à l’enquête:
 Office fédéral du développement territorial, Office fédéral des routes, Office
 fédéral des transports, Administration
 fédérale des douanes, entreprises de
-chemin de fer,
-mandataires privés
+chemin de fer, mandataires privés
 
 Dispositions particulières:
 
 –
 
-64
+62
 
 431.012.1
 
@@ -3418,8 +3424,8 @@ Objet de l’enquête:
 
 forme juridique, caractéristiques, règlement (financement et prétentions juridiques) et assurés (actifs et bénéficiaires
 de prestations) des institutions de prévoyance; données techniques (propres à
-chaque sexe) et
-comptables en matière d’assurances
+chaque sexe) et comptables en matière
+d’assurances
 
 Type et méthode d’enquête:
 
@@ -3429,8 +3435,7 @@ Milieux interrogés:
 
 institutions de prévoyance professionnelle
 de droit privé et de droit public; institutions qui assument des tâches spécifiques
-dans le cadre de
-la prévoyance professionnelle
+dans le cadre de la prévoyance professionnelle
 
 Renseignement:
 
@@ -3452,7 +3457,7 @@ Dispositions particulières:
 
 –
 
-65
+63
 
 431.012.1
 
@@ -3467,21 +3472,27 @@ Objet de l’enquête:
 
 déclarations concernant les prestations des
 2e et 3e piliers versées sous forme de
-rentes et de capital, annonces de rentes du
+rentes et de capital, les versements ou
+remboursements liés à l’encouragement à
+la propriété du logement, les rentes du
 1er pilier; numéro d’assuré AVS
 
 Type et méthode d’enquête:
 
 enquête exhaustive; appariement de
 données provenant des sources suivantes:
-registres des assurances sociales (CdC),
-annonces des nouvelles prestations du 2e
-ou 3e pilier (AFC), statistique de la population et des ménages (STATPOP)
+registres des assurances sociales (Centrale
+de compensation, CdC), annonces des
+nouvelles prestations du 2e ou 3e pilier
+(AFC) et versements ou remboursements
+liés à l’encouragement à la propriété du
+logement, Statistique de la population et
+des ménages (STATPOP); suivi longitudinal du passage à la retraite
 
 Milieux interrogés:
 
 Administration fédérale des contributions
-(AFC) et Centrale de compensation (CdC)
+(AFC) et CdC
 
 Renseignement:
 
@@ -3502,9 +3513,11 @@ sociales (OFAS)
 
 Dispositions particulières:
 
-–
+les données peuvent être conservées
+pendant plus de 30 ans sous une forme
+pseudonymisée
 
-66
+64
 
 431.012.1
 
@@ -3561,7 +3574,7 @@ Milieux participant à l’enquête:
 
 cantons
 
-67
+65
 
 431.012.1
 
@@ -3573,19 +3586,20 @@ Les cantons sont responsables de la réalisation de l’enquête sur leur territ
 communiquent à l’OFS les créations et les
 suppressions d’établissements.
 Pour les établissements facturant des
-prestations relevant de la LAMal,
-les données à collecter doivent comprendre, outre les données statistiques, les
-données destinées à la surveillance. Les
-données collectées en vertu de l’art. 22a,
-al. 1, LAMal (RS 832.10) sont publiées
-par l’OFSP par fournisseur de prestations
+prestations relevant de la LAMal, les
+données à collecter doivent comprendre,
+outre les données statistiques, les données
+destinées à la surveillance. Les données
+collectées en vertu de l’art. 22a, al. 1,
+LAMal (RS 832.10) sont publiées par
+l’OFSP par fournisseur de prestations
 (art. 31 de l’ordonnance du 27 juin 1995
 sur l’assurance-maladie (OAMal;
 RS 832.102). Elles sont mises à la disposition des entités visées à l’art. 22a, al. 3,
 conformément aux prescriptions figurant
 dans la loi.
 
-68
+66
 
 431.012.1
 
@@ -3653,7 +3667,7 @@ l’OFSP par fournisseur de prestations
 mises à la disposition des entités visées à
 l’art. 22a, al. 3, conformément aux prescriptions figurant dans la loi.
 
-69
+67
 
 431.012.1
 
@@ -3711,7 +3725,7 @@ par l’OFSP par fournisseur de prestations
 mises à la disposition des entités visées à
 l’art. 22a, al. 3, conformément aux prescriptions figurant dans la loi.
 
-70
+68
 
 431.012.1
 
@@ -3776,7 +3790,7 @@ l’OFSP par fournisseur de prestations
 mises à la disposition des entités visées à
 l’art. 22a, al. 3, conformément aux prescriptions figurant dans la loi.
 
-71
+69
 
 431.012.1
 
@@ -3790,9 +3804,9 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 caractéristiques socio-démographiques,
-données concernant le séjour, codes des
-diagnostics et codes des opérations des
-personnes qui reçoivent des soins intramuros
+données concernant le séjour et ses coûts,
+codes des diagnostics et codes des opérations des personnes qui reçoivent des
+soins intra-muros
 
 Type et méthode d’enquête:
 
@@ -3820,7 +3834,7 @@ cantons
 
 Dispositions particulières:
 
-Les cantons sont responsables de la réalisation de l’enquête sur leur territoire. Ils
+les cantons sont responsables de la réalisation de l’enquête sur leur territoire. Ils
 communiquent à l’OFS les créations et les
 suppressions d’établissements. Les diagnostics et les problèmes de santé s’y
 rapportant doivent être codés au moyen
@@ -3828,22 +3842,23 @@ du code de la Classification internationale
 des maladies (CIM), 10e révision, et les
 interventions chirurgicales au moyen du
 code de l’édition suisse (CHOP) adaptée
-de la classification américaine des opérations, ICD-9-CM-Vol. 3.
-Le codage est fait conformément au
-manuel de codage publié par l’OFS.
-Pour les établissements facturant des
-prestations relevant de la LAMal, les
-données à collecter doivent comprendre,
-outre les données statistiques, les données
-destinées à la surveillance. Les données
-collectées en vertu de l’art. 22a, al. 1,
-LAMal (RS 832.10) sont publiées par
-l’OFSP par fournisseur de prestations
-(art. 31 OAMal; RS 832.102). Elles sont
-mises à la disposition des entités visées à
-l’art. 22a, al. 3, conformément aux prescriptions figurant dans la loi.
+de la classification américaine des opérations, ICD-9-CM-Vol. 3
+le codage est fait conformément au manuel de codage publié par l’OFS
+pour les établissements facturant des
+prestations relevant de la LAMal
+(RS 832.10), les données à collecter
+doivent comprendre, outre les données
+statistiques, les données destinées à la
+surveillance; les données collectées en
+vertu de l’art. 22a, al. 1, LAMal sont
+publiées par l’OFSP par fournisseur de
+prestations (art. 31 de l’ordonnance du
+27 juin 1995 sur l’assurance-maladie,
+OAMal; RS 832.102); elles sont mises à
+la disposition des entités visées à
+l’art. 22a, al. 3, conformément aux dispositions de la loi
 
-72
+70
 
 431.012.1
 
@@ -3870,11 +3885,10 @@ Type et méthode d’enquête:
 échantillon représentatif d’env. 10 000
 personnes; enquête téléphonique assistée
 par ordinateur, éventuellement complétée
-par une
-enquête en face à face assistée par ordinateur et par une enquête écrite; appariement avec des données de la statistique de
-la population et des ménages
-(STATPOP), Registre des entreprises et
-des établissements (REE)
+par une enquête en face à face assistée par
+ordinateur et par une enquête écrite;
+appariement avec des données de la
+statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE)
 
 Possibilité de densification:
 
@@ -3906,7 +3920,7 @@ Dispositions particulières:
 
 –
 
-73
+71
 
 431.012.1
 
@@ -3939,8 +3953,7 @@ tarifaires et les cantons pour la rémunération des traitements hospitaliers (C
 Milieux interrogés:
 
 organisation instituée par les partenaires
-tarifaires et les cantons
-(CaseMixOffice).
+tarifaires et les cantons (CaseMixOffice).
 
 Renseignement:
 
@@ -3962,7 +3975,7 @@ Dispositions particulières:
 
 –
 
-74
+72
 
 431.012.1
 
@@ -3977,22 +3990,21 @@ Objet de l’enquête:
 
 interruptions de grossesse non punissables; caractères relevés: canton de
 domicile (domicile civil) et âge de la
-femme, durée de la grossesse, date
-de l’interruption, méthode d’interruption,
+femme, durée de la grossesse, date de
+l’interruption, méthode d’interruption,
 autres caractères selon les dispositions
 cantonales
 
 Type et méthode d’enquête:
 
 enquête exhaustive. Les données sont
-communiquées sur formulaire
-électronique ou sur formulaire
-papier.
+communiquées sur formulaire électronique ou sur formulaire papier.
 
 Milieux interrogés:
 
-médecins des cabinets et des
-hôpitaux autorisés à pratiquer les interruptions de grossesse
+médecins des cabinets et des hôpitaux
+autorisés à pratiquer les interruptions de
+grossesse
 
 Renseignement:
 
@@ -4014,7 +4026,7 @@ Dispositions particulières:
 
 art. 119 du code pénal (RS 311.0)
 
-75
+73
 
 431.012.1
 
@@ -4031,13 +4043,14 @@ données sur les traitements et leurs
 résultats au sens de l’art. 11, al. 2, de la
 loi fédérale du 18 décembre 1998 sur la
 procréation médicalement assistée,
-LPMA (RS 810.11)
-et sur les caractères sociodémographiques des personnes traitées
+LPMA (RS 810.11) et sur les caractères
+socio-démographiques des personnes
+traitées
 
 Type et méthode d’enquête:
 
-enquête exhaustive fondée sur
-les dossiers cliniques des patients
+enquête exhaustive fondée sur les
+dossiers cliniques des patients
 
 Milieux interrogés:
 
@@ -4059,8 +4072,8 @@ annuelle
 
 Milieux participant à l’enquête:
 
-Société suisse de médecine
-de la reproduction (SSMR), services des
+Société suisse de médecine de la
+reproduction (SSMR), services des
 médecins cantonaux (autorités délivrant
 les autorisations)
 
@@ -4068,7 +4081,7 @@ Dispositions particulières:
 
 –
 
-76
+74
 
 431.012.1
 
@@ -4114,13 +4127,19 @@ Milieux participant à l’enquête:
 
 cantons, communes, Centrale de compensation de l’AVS/AI, Office fédéral des
 assurances sociales, Secrétariat d’Etat à
-l’économie, Office fédéral des migrations
+l’économie, Secrétariat d’Etat aux migrations36
 
 Dispositions particulières:
 
 –
 
-77
+36
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+75
 
 431.012.1
 
@@ -4163,7 +4182,7 @@ une à deux fois par année
 
 Autres participants à l’enquête:
 
-Office fédéral des migrations, cantons,
+Secrétariat d’Etat aux migrations, cantons,
 communes, œuvres d’entraide et autres
 services responsables de la gestion des
 dossiers
@@ -4172,7 +4191,7 @@ Dispositions particulières:
 
 –
 
-78
+76
 
 431.012.1
 
@@ -4190,8 +4209,8 @@ d’apprentissage (seulement pour les
 professions réglementées par la LF du 13
 décembre 2002 sur la formation professionnelle, LFPr; RS 412.10), caractères
 socio-démographiques, caractéristiques de
-la formation scolaire; numéro d’assuré
-AVS
+la formation scolaire; numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -4227,13 +4246,12 @@ formation, associations
 
 Dispositions particulières:
 
-Les cantons sont responsables de la
-réalisation de l’enquête sur leur territoire.
+Les cantons sont responsables de la réalisation de l’enquête sur leur territoire.
 Les données peuvent être conservées
 pendant plus de 30 ans sous une forme
 pseudonymisée.
 
-79
+77
 
 431.012.1
 
@@ -4253,8 +4271,9 @@ et des écoles de culture générale) et
 examens finals dans le domaine de la
 formation professionnelle supérieure
 (examens finals des écoles supérieures,
-examens professionnels et examens professionnels supérieurs ainsi que les examens finals similaires sans reconnaissance
-fédérale), caractères sociodémographiques des candidats et des
+examens professionnels et examens
+professionnels supérieurs ainsi que les
+examens finals similaires sans reconnaissance fédérale), caractères sociodémographiques des candidats et des
 diplômés; numéro d’assuré AVS
 
 Type et méthode d’enquête:
@@ -4291,7 +4310,7 @@ Périodicité:
 
 annuelle
 
-80
+78
 
 431.012.1
 
@@ -4307,7 +4326,7 @@ Dispositions particulières:
 
 –
 
-81
+79
 
 431.012.1
 
@@ -4361,7 +4380,7 @@ Dispositions particulières:
 
 Les cantons sont responsables de la réalisation de l’enquête sur leur territoire.
 
-82
+80
 
 431.012.1
 
@@ -4386,18 +4405,18 @@ Type et méthode d’enquête:
 
 enquête exhaustive, relevé de données
 administratives des cantons et des instances chargées des examens; appariement de données provenant des sources
-suivantes: statistique de la population et
-des ménages (STATPOP) et divers relevés
-dans le domaine de la formation (personnes en cours de formation, diplômes,
-fichier suisse des étudiants du SIUS)
+suivantes: Statistique de la population et
+des ménages (STATPOP) et divers relevés dans le domaine de la formation
+(personnes en cours de formation,
+diplômes, fichier suisse des étudiants du
+SIUS)
 
 Milieux interrogés:
 
 hautes écoles suisses, organes d’examen
 universitaires et extra-universitaires,
 Office fédéral de la santé publique
-(OFSP), Conférence des recteurs des
-universités suisses
+(OFSP)
 
 Renseignement:
 
@@ -4409,18 +4428,19 @@ Date de l’enquête:
 
 Périodicité:
 
-semestrielle pour les étudiants,
-annuelle pour les examens
+semestrielle pour les étudiants, annuelle
+pour les examens
 
 Milieux participant à l’enquête:
 
-Conférence des secrétaires généraux des
-hautes écoles suisses, Conférence des
-directeurs de l’instruction
-publique, Secrétariat d’Etat à la formation, à la recherche et à l’innovation
-(SEFRI)
+Conférence des recteurs des hautes écoles
+suisses (swissuniversities), Conférence
+suisse des directeurs cantonaux de
+l’instruction publique (CDIP), Secrétariat
+d’Etat à la formation, à la recherche et à
+l’innovation (SEFRI)
 
-83
+81
 
 431.012.1
 
@@ -4428,32 +4448,31 @@ Dispositions particulières:
 
 Statistique
 
-Avec l’accord des intéressés, il est possible d’utiliser certaines informations dans
+avec l’accord des intéressés, il est possible d’utiliser certaines informations dans
 certains buts administratifs. En vertu de
 l’art. 10, al. 3ter, LSF, les cantons et les
 hautes écoles peuvent obtenir à partir du
 Fichier suisse des étudiants, pour chaque
 personne immatriculée, pour le semestre
 concerné, les informations suivantes:
-numéro matricule suisse; numéro d’assuré
-AVS; haute école; semestre d’étude;
-catégorie, niveau et filière d’étude; date,
-niveau et filière du dernier examen réussi;
-indication de la voie d’étude (première ou
-deuxième); nombre total de semestres
-d’études en Suisse dans la filière d’étude
-choisie; domicile au moment de
-l’obtention du titre donnant accès aux
-études universitaires; titre, lieu et date
-d’obtention du titre donnant accès aux
-études universitaires; date de naissance et
-sexe de l’étudiant.
-Les résultats sont publiés par haute école.
-Les données peuvent être conservées
+numéro matricule suisse; numéro
+d’assuré AVS; haute école; semestre
+d’étude; catégorie, niveau et filière
+d’étude; date, niveau et filière du dernier
+examen réussi; indication de la voie
+d’étude (première ou deuxième); nombre
+total de semestres d’études en Suisse dans
+la filière d’étude choisie; domicile au
+moment de l’obtention du titre donnant
+accès aux études universitaires; titre, lieu
+et date d’obtention du titre donnant accès
+aux études universitaires; date de naissance et sexe de l’étudiant
+les résultats sont publiés par haute école
+les données peuvent être conservées
 pendant plus de 30 ans sous une forme
-pseudonymisée.
+pseudonymisée
 
-84
+82
 
 431.012.1
 
@@ -4511,7 +4530,7 @@ déroulement de l’enquête (adresses postales et adresses e-mail des diplômé
 l’année considérée).
 Les résultats sont publiés par haute école.
 
-85
+83
 
 431.012.1
 
@@ -4563,7 +4582,7 @@ l’OFS les coordonnées nécessaires au
 déroulement de l’enquête (adresses postales et adresses-mail des étudiants sélectionnés pour l’enquête).
 Les résultats sont publiés par haute école.
 
-86
+84
 
 431.012.1
 
@@ -4579,8 +4598,8 @@ Objet de l’enquête:
 bourses et prêts d’études (montant et type
 des allocations octroyées); bénéficiaires
 des bourses et des prêts d’études (caractères socio-démographiques, caractéristiques de la formation donnant droit à une
-bourse ou à un prêt); numéro d’assuré
-AVS
+bourse ou à un prêt); numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -4615,11 +4634,9 @@ l’innovation (SEFRI)
 
 Dispositions particulières:
 
-Les cantons sont responsables
-de la réalisation de l’enquête sur
-leur territoire.
+Les cantons sont responsables de la réalisation de l’enquête sur leur territoire.
 
-87
+85
 
 431.012.1
 
@@ -4634,13 +4651,14 @@ Objet de l’enquête:
 
 personnes employées dans les hautes
 écoles suisses (caractéristiques démographiques, statut, formation) et prestations
-qu’elles fournissent (enseignement, recherche, etc.); numéro d’assuré AVS
+qu’elles fournissent (enseignement,
+recherche, etc.); numéro d’assuré AVS
 
 Type et méthode d’enquête:
 
 enquête exhaustive, relevé de données
 administratives des hautes écoles; appariement de données provenant des sources
-suivantes: statistique de la population et
+suivantes: Statistique de la population et
 des ménages (STATPOP) et divers relevés dans le domaine de la formation
 (personnel des écoles, fichier suisse des
 étudiants du SIUS et fichier suisse du
@@ -4664,18 +4682,18 @@ annuelle
 
 Milieux participant à l’enquête:
 
-Conférence des secrétaires généraux des
-hautes écoles suisses, Conférence des
-directeurs de l’instruction
-publique, Secrétariat d’Etat à la formation, à la recherche et à l’innovation
-(SEFRI), Conférence suisse des recteurs
-des hautes écoles pédagogiques
+Conférence des recteurs des hautes écoles
+suisses (swissuniversities), Conférence
+suisse des directeurs cantonaux de
+l’instruction publique (CDIP), Secrétariat
+d’Etat à la formation, à la recherche et à
+l’innovation (SEFRI)
 
 Dispositions particulières:
 
-Les résultats sont publiés par haute école.
+les résultats sont publiés par haute école.
 
-88
+86
 
 431.012.1
 
@@ -4714,17 +4732,18 @@ annuelle
 
 Milieux participant à l’enquête:
 
-Conférence des secrétaires généraux des
-hautes écoles suisses, Conférences des
-directeurs de l’instruction publique,
-Secrétariat d’Etat à la formation, à la
-recherche et à l’innovation (SEFRI)
+Conférence des recteurs des hautes écoles
+suisses (swissuniversities), Conférence
+suisse des hautes écoles (CSHE), Conférences suisse des directeurs cantonaux de
+l’instruction publique (CDIP), Secrétariat
+d’Etat à la formation, à la recherche et à
+l’innovation (SEFRI)
 
 Dispositions particulières:
 
-Les résultats sont publiés par haute école.
+les résultats sont publiés par haute école.
 
-89
+87
 
 431.012.1
 
@@ -4769,7 +4788,7 @@ Dispositions particulières:
 
 –
 
-90
+88
 
 431.012.1
 
@@ -4816,25 +4835,26 @@ Dispositions particulières:
 
 –
 
-91
+89
 
 431.012.1
 
 Statistique
 
-80. Indicateurs de la société d’information et des médias
+80. Statistiques sur la société d’information et sur les médias
 Organe responsable de l’enquête:
 
 Office fédéral de la statistique
 
 Objet de l’enquête:
 
-offre, utilisation et importance économique des médias et des technologies de
+offre, utilisation et chiffres-clefs des
+médias et des technologies de
 l’information et de la communication
 
 Type et méthode d’enquête:
 
-établissement d’indicateurs à partir de
+établissement de statistiques à partir de
 plusieurs sources de données
 
 Milieux interrogés:
@@ -4867,7 +4887,7 @@ Dispositions particulières:
 
 81. Abrogée
 
-92
+90
 
 431.012.1
 
@@ -4887,7 +4907,9 @@ bibliothèques
 Type et méthode d’enquête:
 
 enquête exhaustive et enquête partielle
-auprès des cantons partenaires (communes au-dessous de 10 000 hab.), enquête via Internet
+auprès des cantons partenaires
+(communes au-dessous de 10 000 hab.),
+enquête en ligne
 
 Milieux interrogés:
 
@@ -4908,14 +4930,14 @@ annuelle
 Milieux participant à l’enquête:
 
 Association nationale des professionnels
-de l’information et des bibliothèques (BIS
-– Bibliothèque Information Suisse)
+de l’information et des bibliothèques
+(BIS – Bibliothèque Information Suisse)
 
 Dispositions particulières:
 
 –
 
-93
+91
 
 431.012.1
 
@@ -4928,10 +4950,10 @@ Office fédéral de la statistique
 
 Objet de l’enquête:
 
-production, distribution, exploitation et
-consommation de films, infrastructure
-d’exploitation, diversité de l’offre cinématographique et subventionnement des
-films suisses
+distribution, exploitation et consommation
+de films, infrastructure d’exploitation,
+diversité de l’offre cinématographique et
+production des films suisses
 
 Type et méthode d’enquête:
 
@@ -4940,7 +4962,8 @@ enquête exhaustive
 Milieux interrogés:
 
 Pro Cinéma (Association suisse des
-exploitants et distributeurs de films)
+exploitants et distributeurs de films) et
+associations de la branche du cinéma
 
 Renseignement:
 
@@ -4958,14 +4981,13 @@ pour les publications
 
 Milieux participant à l’enquête:
 
-Office fédéral de la culture,
-Pro Cinéma
+Office fédéral de la culture, Pro Cinéma
 
 Dispositions particulières:
 
 –
 
-94
+92
 
 431.012.1
 
@@ -4979,8 +5001,8 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 résultats électoraux des communes en
-fonction des listes et des candidats (y
-compris la statistique du panachage)
+fonction des listes et des candidats
+(y compris la statistique du panachage)
 
 Type et méthode d’enquête:
 
@@ -5004,13 +5026,14 @@ tous les quatre ans
 
 Milieux participant à l’enquête:
 
-Chancellerie fédérale
+Chancellerie fédérale, chancelleries
+cantonales
 
 Dispositions particulières:
 
 –
 
-95
+93
 
 431.012.1
 
@@ -5049,13 +5072,13 @@ tous les quatre ou cinq ans par canton
 
 Milieux participant à l’enquête:
 
-–
+chancelleries cantonales
 
 Dispositions particulières:
 
 –
 
-96
+94
 
 431.012.1
 
@@ -5068,8 +5091,7 @@ Office fédéral de la statistique
 
 Objet de l’enquête:
 
-résultats des votations dans les
-communes
+résultats des votations dans les communes
 
 Type et méthode d’enquête:
 
@@ -5094,13 +5116,14 @@ quatre fois par an
 
 Milieux participant à l’enquête:
 
-Chancellerie fédérale
+Chancellerie fédérale, chancelleries
+cantonales
 
 Dispositions particulières:
 
 –
 
-97
+95
 
 431.012.1
 
@@ -5150,7 +5173,7 @@ Dispositions particulières:
 
 –
 
-98
+96
 
 431.012.1
 
@@ -5198,7 +5221,7 @@ Dispositions particulières:
 
 –
 
-99
+97
 
 431.012.1
 
@@ -5245,7 +5268,7 @@ Dispositions particulières:
 
 –
 
-100
+98
 
 431.012.1
 
@@ -5267,9 +5290,9 @@ enquête partielle
 
 Milieux interrogés:
 
-établissements d’exécution des
-peines et des mesures, prisons régionales,
-prisons de district, prisons préventives
+établissements d’exécution des peines et
+des mesures, prisons régionales, prisons
+de district, prisons préventives
 
 Renseignement:
 
@@ -5292,7 +5315,7 @@ Dispositions particulières:
 
 –
 
-101
+99
 
 431.012.1
 
@@ -5342,7 +5365,7 @@ Dispositions particulières:
 
 –
 
-102
+100
 
 431.012.1
 
@@ -5389,7 +5412,7 @@ Dispositions particulières:
 
 –
 
-103
+101
 
 431.012.1
 
@@ -5442,7 +5465,7 @@ Dispositions particulières:
 
 –
 
-104
+102
 
 431.012.1
 
@@ -5498,7 +5521,7 @@ autorisation accordée par le Conseil
 fédéral aux cantons de réaliser l’exécution
 des peines sous surveillance électronique
 
-105
+103
 
 431.012.1
 
@@ -5513,11 +5536,10 @@ Objet de l’enquête:
 
 prises de contact avec un service d’aide
 aux victimes en une année; personnes
-ayant demandé une
-indemnisation ou une réparation morale
-auprès d’une autorité; caractères sociodémographiques des victimes et des
-auteurs, rapport victime-auteur, types
-d’infractions, type d’aide
+ayant demandé une indemnisation ou une
+réparation morale auprès d’une autorité;
+caractères socio-démographiques des
+victimes et des auteurs, rapport victimeauteur, types d’infractions, type d’aide
 
 Type et méthode d’enquête:
 
@@ -5549,7 +5571,7 @@ Dispositions particulières:
 
 –
 
-106
+104
 
 431.012.1
 
@@ -5596,7 +5618,7 @@ Dispositions particulières:
 
 97. Abrogée
 
-107
+105
 
 431.012.1
 
@@ -5658,7 +5680,7 @@ Dispositions particulières:
 
 –
 
-108
+106
 
 431.012.1
 
@@ -5681,20 +5703,18 @@ Dispositions particulières:
 Office fédéral de la statistique
 caractères visés à l’art. 6 de la loi du 23
 juin 2006 sur l’harmonisation des registres (LHR; RS 431.02) et dans le
-programme de relevés au sens
-de l’art. 9 de l’ordonnance du
-19 décembre 2008 sur le recensement
-(RS 431.112.1); données sélectionnées
-dans les registres de personnes sur l’état
-et les mouvements (naissances, décès,
-changement d’état civil, mouvements
-migratoires, acquisition de la nationalité
-suisse, changement de statut de séjour,
-etc.) de la population résidante permanente suisse et étrangère, de la population
-résidante non permanente étrangère et de
-la population résidante au domicile secondaire;
-coordonnées des bâtiments; numéro
-d’assuré AVS
+programme de relevés au sens de l’art. 9
+de l’ordonnance du 19 décembre 2008 sur
+le recensement (RS 431.112.1); données
+sélectionnées dans les registres de personnes sur l’état et les mouvements (naissances, décès, changement d’état civil,
+mouvements migratoires, acquisition de la
+nationalité suisse, changement de statut de
+séjour, etc.) de la population résidante
+permanente suisse et étrangère, de la
+population résidante non permanente
+étrangère et de la population résidante au
+domicile secondaire; coordonnées des
+bâtiments; numéro d’assuré AVS
 enquête exhaustive, relevé fondé sur les
 registres; appariement de données provenant des sources suivantes: registres
 cantonaux et communaux des habitants,
@@ -5713,26 +5733,24 @@ Les données peuvent être conservées
 pendant plus de 30 ans sous une forme
 pseudonymisée.
 
-109
+100. Statistique des bâtiments et des logements (StatBL)
+Organe responsable de l’enquête:
+
+Office fédéral de la statistique
+107
 
 431.012.1
 
 Statistique
 
-100. Enquête de base sur les bâtiments et les logements
-Organe responsable de l’enquête:
-
-Office fédéral de la statistique
-
 Objet de l’enquête:
 
 caractères visés à l’art. 5, al. 1, let. a et b,
-de la loi du 22 juin 2007 sur
-le recensement (RS 431.112) et dans le
-programme de relevés au sens de l’art. 9
-de l’ordonnance du
-19 décembre 2008 sur le recensement
-(RS 431.112.1); coordonnées des bâtiments
+de la loi du 22 juin 2007 sur le recensement (RS 431.112) et dans le programme
+de relevés au sens de l’art. 9 de
+l’ordonnance du 19 décembre 2008 sur le
+recensement (RS 431.112.1); coordonnées
+des bâtiments
 
 Type et méthode d’enquête:
 
@@ -5740,7 +5758,7 @@ enquête exhaustive, relevé fondé sur
 les registres; appariement de données
 provenant des sources suivantes: Registre
 fédéral des bâtiments et des logements
-(RegBL), statistique de la population et
+(RegBL), Statistique de la population et
 des ménages (STATPOP)
 
 Possibilité de densification:
@@ -5749,8 +5767,9 @@ Possibilité de densification:
 
 Milieux interrogés:
 
-registre fédéral des bâtiments et
-des logements (RegBL) et registres fédéraux, cantonaux et communaux de personnes
+registre fédéral des bâtiments et des
+logements (RegBL) et registres fédéraux,
+cantonaux et communaux de personnes
 
 Renseignement:
 
@@ -5775,14 +5794,14 @@ Dispositions particulières:
 
 –
 
-110
+108
 
 431.012.1
 
 O sur les relevés statistiques
 
-101. Enquête thématique sur la formation de base et
-la formation continue
+101. Enquête thématique sur la formation de base et la
+formation continue
 Organe responsable de l’enquête:
 
 Office fédéral de la statistique
@@ -5804,7 +5823,9 @@ par ordinateur, éventuellement complétée
 par une enquête en face à face assistée par
 ordinateur et par une enquête écrite;
 appariement de données provenant des
-sources suivantes: statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE)
+sources suivantes: Statistique de la population et des ménages (STATPOP),
+Registre des entreprises et des établissements (REE), registres des assurances
+sociales (CdC)
 
 Possibilité de densification:
 
@@ -5834,7 +5855,7 @@ Dispositions particulières:
 
 –
 
-111
+109
 
 431.012.1
 
@@ -5848,8 +5869,8 @@ Office fédéral de la statistique
 Objet de l’enquête:
 
 caractères socio-démographiques et
-économiques, parentalité, vie professionnelle et familiale, réseau familial et prestations des familles; numéro d’assuré
-AVS
+économiques, parentalité, vie professionnelle et familiale, réseau familial et prestations des familles; numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -5891,7 +5912,7 @@ Dispositions particulières:
 
 –
 
-112
+110
 
 431.012.1
 
@@ -5915,11 +5936,11 @@ Type et méthode d’enquête:
 échantillon représentatif d’env. 10 000
 personnes; enquête téléphonique assistée
 par ordinateur, éventuellement complétée
-par une
-enquête en face à face assistée par ordinateur et par une enquête écrite; appariement de données provenant des sources
-suivantes: statistique de la population et
-des ménages (STATPOP), Registre des
-entreprises et des établissements (REE)
+par une enquête en face à face assistée par
+ordinateur et par une enquête écrite;
+appariement de données provenant des
+sources suivantes: Statistique de la population et des ménages (STATPOP),
+Registre des entreprises et des établissements (REE)
 
 Possibilité de densification:
 
@@ -5945,13 +5966,14 @@ tous les cinq ans à partir de 2014
 
 Milieux participant à l’enquête:
 
-instituts de sondage
+instituts de sondage, Office fédéral de la
+culture
 
 Dispositions particulières:
 
 –
 
-113
+111
 
 431.012.1
 
@@ -5970,9 +5992,8 @@ caractères socio-démographiques et
 véhicules et d’abonnements des transports
 publics, distances parcourues et temps de
 déplacement, motifs des déplacements,
-moyens
-de transport utilisés; numéro d’assuré
-AVS
+moyens de transport utilisés; numéro
+d’assuré AVS
 
 Type et méthode d’enquête:
 
@@ -6019,7 +6040,7 @@ Dispositions particulières:
 
 –
 
-114
+112
 
 431.012.1
 
@@ -6039,21 +6060,16 @@ d’assuré AVS
 
 Type et méthode d’enquête:
 
-échantillon représentatif d’env.
-3000 personnes; enquête téléphonique
-assistée par ordinateur, éventuellement
-complétée par une enquête réalisée par
-écrit à l’aide d’un questionnaire imprimé
-ou électronique; appariement de données
-provenant des sources suivantes: statistique de la population et des ménages
-(STATPOP), Registre des entreprises et
-des établissements (REE)
+échantillon représentatif de 3000 personnes; enquête téléphonique assistée par
+ordinateur, éventuellement complétée par
+une enquête réalisée à l’aide d’un questionnaire électronique; appariement de
+données provenant des sources suivantes:
+Statistique de la population et des ménages (STATPOP), Registre des entreprises et des établissements (REE)
 
 Milieux interrogés:
 
 personnes à partir de 15 ans vivant dans
-un ménage privé; communes, cantons et
-services fédéraux
+un ménage privé
 
 Renseignement:
 
@@ -6061,7 +6077,7 @@ facultatif
 
 Date de l’enquête:
 
-de mars à juin
+d’avril à juin
 
 Périodicité:
 
@@ -6075,7 +6091,7 @@ Dispositions particulières:
 
 –
 
-115
+113
 
 431.012.1
 
@@ -6115,7 +6131,7 @@ tous les 1 à 2 ans
 
 Milieux participant à l’enquête:
 
-cantons, OFSP, Office fédéral des
+cantons, OFSP, Secrétariat d’Etat aux
 migrations, Office fédéral des assurances sociales, Administration
 fédérale des finances
 
@@ -6123,7 +6139,7 @@ Dispositions particulières:
 
 –
 
-116
+114
 
 431.012.1
 
@@ -6169,7 +6185,7 @@ Dispositions particulières:
 
 –
 
-117
+115
 
 431.012.1
 
@@ -6178,9 +6194,9 @@ Statistique
 108. Statistique des Suisses de l’étranger
 Organe chargé de l’enquête:
 
-Direction consulaire
-du Département fédéral
-des affaires étrangères
+Direction consulaire du
+Département fédéral des affaires
+étrangères
 
 Objet de l’enquête:
 
@@ -6219,7 +6235,7 @@ Dispositions particulières:
 
 –
 
-118
+116
 
 431.012.1
 
@@ -6238,7 +6254,8 @@ développement (coopération au
 développement et aide humanitaire)
 apportées par les cantons et les
 communes aux pays en développement, versées directement dans ces
-pays ou par l’entremise d’organisations suisses
+pays ou par l’entremise
+d’organisations suisses
 
 Type et méthode d’enquête:
 
@@ -6273,7 +6290,7 @@ Dispositions particulières:
 
 –
 
-119
+117
 
 431.012.1
 
@@ -6325,7 +6342,7 @@ Les résultats de cette enquête sont
 publiés avec l’accord des milieux
 interrogés.
 
-120
+118
 
 431.012.1
 
@@ -6370,7 +6387,7 @@ Dispositions particulières:
 
 –
 
-121
+119
 
 431.012.1
 
@@ -6414,7 +6431,7 @@ Dispositions particulières:
 
 –
 
-122
+120
 
 431.012.1
 
@@ -6459,7 +6476,7 @@ Dispositions particulières:
 
 –
 
-123
+121
 
 431.012.1
 
@@ -6501,9 +6518,7 @@ annuelle
 
 Milieux participant à l’enquête:
 
-OFS,
-association «Economie forestière
-Suisse»
+OFS, association «Economie forestière Suisse»
 
 Dispositions particulières:
 
@@ -6512,7 +6527,7 @@ l’environnement, l’association
 «Economie forestière Suisse» collecte les données et les met à la
 disposition de l’OFS.
 
-124
+122
 
 431.012.1
 
@@ -6533,8 +6548,7 @@ enquête exhaustive
 
 Milieux interrogés:
 
-cantons, usines d’incinération,
-décharges
+cantons, usines d’incinération, décharges
 
 Renseignement:
 
@@ -6550,14 +6564,13 @@ annuelle
 
 Milieux participant à l’enquête:
 
-administrations cantonales
-de protection de l’environnement.
+administrations cantonales de protection de l’environnement.
 
 Dispositions particulières:
 
 –
 
-125
+123
 
 431.012.1
 
@@ -6606,7 +6619,7 @@ Dispositions particulières:
 
 –
 
-126
+124
 
 431.012.1
 
@@ -6671,7 +6684,7 @@ du climat (GIEC) et la Conventioncadre des Nations Unies sur les
 changements climatiques
 (CCNUCC).
 
-127
+125
 
 431.012.1
 
@@ -6684,11 +6697,12 @@ Office fédéral de la santé publique
 
 Objet de l’enquête:
 
-saisie de maladies infectieuses
-(tuberculose, hépatite A, B etc.);
-données sur le patient, la clinique et
-sur le diagnostic et l’épidémiologie
-de la maladie
+déclarations de résultats d’analyses cliniques (diagnostics médicaux), de résultats de laboratoires (résultats de test,
+typages, profils de résistance) et de résultats épidémiologiques (infections liées
+aux soins) et en lien avec des agents
+pathogènes déterminés avec renseignement sur la personne, la clinique, le
+diagnostic, la caractérisation de l’agent
+pathogène et l’épidémiologie
 
 Type et méthode d’enquête:
 
@@ -6696,7 +6710,7 @@ enquête exhaustive
 
 Milieux interrogés:
 
-médecins et laboratoires
+médecins, laboratoires et hôpitaux
 
 Renseignement:
 
@@ -6712,18 +6726,14 @@ permanente
 
 Milieux participant à l’enquête:
 
-médecins cantonaux
+médecins cantonaux, centres nationaux de
+référence et laboratoires de confirmation
 
 Dispositions particulières:
 
-loi du 18 décembre 1970 sur les
-épidémies (RS 818.101), ordonnance
-du 13 janvier 1999 sur la déclaration
-(RS 818.141.1), ordonnance du DFI
-du 13 janvier 1999 sur les déclarations de médecin et de laboratoire
-(RS 818.141.11)
+–
 
-128
+126
 
 431.012.1
 
@@ -6770,7 +6780,7 @@ Dispositions particulières:
 
 –
 
-129
+127
 
 431.012.1
 
@@ -6816,7 +6826,7 @@ art. 29e de la loi du
 3 octobre 1951 sur les stupéfiants
 (RS 812.121)
 
-130
+128
 
 431.012.1
 
@@ -6829,15 +6839,13 @@ Office fédéral de la santé publique
 
 Objet de l’enquête:
 
-consultations de médecins praticiens
-en rapport avec certaines maladies
-(surtout infectieuses, telles que la
-grippe et la coqueluche)
+consultations auprès de médecins praticiens en rapport avec certaines maladies
+(surtout infectieuses, telles que la grippe
+et la coqueluche)
 
 Type et méthode d’enquête:
 
-échantillon, enquête sentinelle
-(anonyme)
+échantillon, enquête sentinelle (anonyme)
 
 Milieux interrogés:
 
@@ -6858,21 +6866,16 @@ hebdomadaire
 Milieux participant à l’enquête:
 
 Institut de l’Université de Lausanne
-(PMU, IUMSP), Institut des maladies infectieuses de l’Université de
-Berne et instituts de médecine
-générale des universités de Bâle,
+(PMU, IUMSP) et instituts de médecine
+générale des universités de Bâle, Berne,
 Genève, Lausanne et Zurich
 
 Dispositions particulières:
 
-loi du 18 décembre 1970 sur les
-épidémies (RS 818.101) et art. 21 et
-22 de l’ordonnance du 13 janvier
-1999 sur la déclaration
-(RS 818.141.1), programme de saisie
-annuel, en partie variable
+programme de saisie annuel, en partie
+variable
 
-131
+129
 
 431.012.1
 
@@ -6885,9 +6888,10 @@ Office fédéral de la santé publique
 
 Objet de l’enquête:
 
-saisie de maladies rares en pédiatrie
-et des complications rares de maladies très répandues affectant des
-enfants hospitalisés (rubéole congénitale, paralysie flasque aiguë, etc.)
+saisie de maladies rares en pédiatrie et des
+complications rares de maladies très
+répandues affectant des enfants hospitalisés (rubéole congénitale, paralysie flasque
+aiguë, etc.)
 
 Type et méthode d’enquête:
 
@@ -6916,13 +6920,9 @@ Société suisse de pédiatrie
 
 Dispositions particulières:
 
-loi du 18 décembre 1970 sur les
-épidémies (RS 818.101) et art. 21 et
-22 de l’ordonnance du 13 janvier
-1999 sur la déclaration
-(RS 818.141.1)
+–
 
-132
+130
 
 431.012.1
 
@@ -6972,7 +6972,7 @@ primes dans l’assurance maladie
 
 124. Abrogée
 
-133
+131
 
 431.012.1
 
@@ -7022,7 +7022,7 @@ art. 29c de la loi du
 3 octobre 1951 sur les stupéfiants
 (RS 812.121)
 
-134
+132
 
 431.012.1
 
@@ -7072,7 +7072,7 @@ art. 28, 28a et 28b OAMal
 
 127. Abrogée
 
-135
+133
 
 431.012.1
 
@@ -7085,9 +7085,8 @@ Office fédéral de la santé publique
 
 Objet de l’enquête:
 
-comportement en matière de santé et
-de consommation des enfants en âge
-scolaire
+comportement en matière de santé et de
+consommation des enfants en âge scolaire
 
 Type et méthode d’enquête:
 
@@ -7096,8 +7095,8 @@ classes d’élèves), effectué par écrit
 
 Milieux interrogés:
 
-élèves suisses des classes
-de 5e à 9e années
+élèves suisses des classes de 5e à
+9e années
 
 Renseignement:
 
@@ -7113,15 +7112,15 @@ quadriennale
 
 Milieux participant à l’enquête:
 
-Addiction Info et OMS-Europe
+Addiction Suisse et OMS-Europe
 (Copenhague)
 
 Dispositions particulières:
 
-art. 29c de la loi du 3 octobre 1951
-sur les stupéfiants (RS 812.121)
+art. 29c de la loi du 3 octobre 1951 sur les
+stupéfiants (RS 812.121)
 
-136
+134
 
 431.012.1
 
@@ -7170,7 +7169,7 @@ Dispositions particulières:
 
 –
 
-137
+135
 
 431.012.1
 
@@ -7214,7 +7213,7 @@ Dispositions particulières:
 
 –
 
-138
+136
 
 431.012.1
 
@@ -7260,7 +7259,7 @@ Dispositions particulières:
 
 –
 
-139
+137
 
 431.012.1
 
@@ -7305,13 +7304,14 @@ bisannuelle
 
 Milieux participant à l’enquête:
 
-env. 200 experts exerçant leur activité à titre accessoire
+env. 200 experts exerçant leur
+activité à titre accessoire
 
 Dispositions particulières:
 
 –
 
-140
+138
 
 431.012.1
 
@@ -7355,7 +7355,7 @@ Dispositions particulières:
 
 –
 
-141
+139
 
 431.012.1
 
@@ -7405,7 +7405,7 @@ Dispositions particulières:
 
 135. Abrogée
 
-142
+140
 
 431.012.1
 
@@ -7451,7 +7451,7 @@ Dispositions particulières:
 
 –
 
-143
+141
 
 431.012.1
 
@@ -7502,7 +7502,7 @@ Dispositions particulières:
 
 –
 
-144
+142
 
 431.012.1
 
@@ -7550,7 +7550,7 @@ Dispositions particulières:
 Les cantons fournissent les données
 au moyen de supports informatiques.
 
-145
+143
 
 431.012.1
 
@@ -7597,7 +7597,7 @@ Dispositions particulières:
 Les cantons fournissent les données
 au moyen de supports informatiques.
 
-146
+144
 
 431.012.1
 
@@ -7642,7 +7642,7 @@ Dispositions particulières:
 
 –
 
-147
+145
 
 431.012.1
 
@@ -7688,7 +7688,7 @@ Dispositions particulières:
 
 –
 
-148
+146
 
 431.012.1
 
@@ -7741,7 +7741,7 @@ suisse (RS 632.10 annexe). Ces
 positions peuvent être regroupées
 dans certains cas.
 
-149
+147
 
 431.012.1
 
@@ -7789,7 +7789,7 @@ Dispositions particulières:
 
 –
 
-150
+148
 
 431.012.1
 
@@ -7836,7 +7836,7 @@ Dispositions particulières:
 
 –
 
-151
+149
 
 431.012.1
 
@@ -7880,7 +7880,7 @@ Dispositions particulières:
 
 –
 
-152
+150
 
 431.012.1
 
@@ -7931,7 +7931,7 @@ Dispositions particulières:
 
 –
 
-153
+151
 
 431.012.1
 
@@ -7982,7 +7982,7 @@ sur le système d’information et de
 paiement de l’assurance-chômage
 (SIPAC; RS 837.063.1)
 
-154
+152
 
 431.012.1
 
@@ -8031,7 +8031,7 @@ matière de placement et de statistique
 du marché du travail (O-PLASTA)
 (RO 823.114)
 
-155
+153
 
 431.012.1
 
@@ -8081,7 +8081,7 @@ matière de placement et de statistique
 du marché du travail (O-PLASTA)
 (RO 823.114)
 
-156
+154
 
 431.012.1
 
@@ -8133,7 +8133,7 @@ matière de placement et de statistique
 du marché du travail (O-PLASTA)
 (RO 823.114)
 
-157
+155
 
 431.012.1
 
@@ -8179,7 +8179,7 @@ Dispositions particulières:
 
 152. Abrogée
 
-158
+156
 
 431.012.1
 
@@ -8228,7 +8228,7 @@ Dispositions particulières:
 
 –
 
-159
+157
 
 431.012.1
 
@@ -8244,20 +8244,17 @@ en durabilité)
 
 Objet de l’enquête:
 
-résultats comptables, données destinées au calcul d’indicateurs agroenvironnementaux et informations
-supplémentaires d’exploitations
-agricoles
+résultats comptables, données destinées
+au calcul d’indicateurs agroenvironnementaux et informations supplémentaires d’exploitations agricoles
 
 Type et méthode d’enquête:
 
-Echantillon aléatoire (échantillon
-«situation en matière de revenu»),
-enquête partielle (échantillons «gestion de l’exploitation» et «indicateurs
-agro-environnementaux» au sens de
-l’art. 9, al. 1 de l’ordonnance du
-7 décembre 1998 sur l’évaluation de
-la durabilité de l’agriculture
-[RS 919.118])
+échantillon aléatoire (échantillon «situation en matière des revenus»), enquête
+partielle (échantillons «gestion de
+l’exploitation» et «indicateurs agroenvironnementaux» au sens de l’art. 9,
+al. 1, de l’ordonnance du 7 décembre
+1998 sur l’évaluation de la durabilité de
+l’agriculture [RS 919.118])
 
 Milieux interrogés:
 
@@ -8277,26 +8274,27 @@ annuelle
 
 Milieux participant à l’enquête:
 
-offices et fiduciaires agricoles, Association fiduciaire agricole suisse
-(fidagri), service de recrutement
+offices et fiduciaires agricoles, Association fiduciaire agricole suisse (fidagri),
+service de recrutement
 
 Dispositions particulières:
 
-Selon l’art. 185, al 1bis, de la loi du
-29 avril 1998 sur l’agriculture
-(RS 910.1) et l’ordonnance du
-7 décembre 1998 sur l’évaluation de
-la durabilité de l’agriculture
-(RS 919.118)
-Contrat concernant la transmission de
-données économiques et écologiques
-des exploitations agricoles au
-Dépouillement central (DC).
-Déclaration de consentement au
-relevé, à l’appariement et au traitement des données pour l’établissement central d’indicateurs comptables et agro-environnementaux
-(condition à la livraison des données)
+selon l’art. 185, al 1bis, de la loi du
+29 avril 1998 sur l’agriculture (RS 910.1)
+et l’ordonnance du 7 décembre 1998 sur
+l’évaluation de la durabilité de
+l’agriculture (RS 919.118)
+contrat concernant la transmission de
+données économiques et écologiques des
+exploitations agricoles au Dépouillement
+central (DC)
+déclaration de consentement au relevé, à
+l’appariement et au traitement des données pour l’établissement central
+d’indicateurs comptables et
+agro-environnementaux (condition à la
+livraison des données)
 
-160
+158
 
 431.012.1
 
@@ -8343,7 +8341,7 @@ Dispositions particulières:
 Les cantons sont indemnisés pour
 leur travail.
 
-161
+159
 
 431.012.1
 
@@ -8395,7 +8393,7 @@ le cadre de l’ordonnance du
 14 novembre 2007 sur le vin
 (RS 916.140).
 
-162
+160
 
 431.012.1
 
@@ -8446,7 +8444,7 @@ Dispositions particulières:
 Les cantons sont indemnisés pour
 leur travail.
 
-163
+161
 
 431.012.1
 
@@ -8491,7 +8489,7 @@ Dispositions particulières:
 
 –
 
-164
+162
 
 431.012.1
 
@@ -8539,7 +8537,7 @@ Dispositions particulières:
 
 –
 
-165
+163
 
 431.012.1
 
@@ -8587,7 +8585,7 @@ Dispositions particulières:
 
 –
 
-166
+164
 
 431.012.1
 
@@ -8637,7 +8635,7 @@ Dispositions particulières:
 
 –
 
-167
+165
 
 431.012.1
 
@@ -8667,19 +8665,24 @@ douanes (AFD), exploitation des
 données des appareils de pesage en
 mouvement (Weight In Motion –
 WIM) de l’OFROU; pour les
-volumes de marchandises transportées par le rail, exploitation des
-données des entreprises de transport
-ferroviaire (ETF) et de CFF Infrastructure;
+volumes de marchandises
+transportées par le rail, exploitation
+des données des entreprises de
+transport ferroviaire (ETF) et de CFF
+Infrastructure;
 enquête principale: combinaison
 entre les comptages de l’enquête
 annuelle et les données d’un relevé
 représentatif auprès d’un échantillon
-de poids lourds (y c. chaussée roulante d’une durée d’environ
-120 jours, portant sur les caractéristiques techniques des véhicules et les
-marchandises transportées; pour les
-marchandises transportées par le rail,
-exploitation des données des ETF et
-de CFF Infrastructure.
+de poids lourds (y c. chaussée
+roulante d’une durée d’environ
+120 jours, portant sur les
+caractéristiques techniques des
+véhicules et les marchandises
+transportées; pour les marchandises
+transportées par le rail, exploitation
+des données des ETF et de CFF
+Infrastructure.
 
 Milieux interrogés:
 
@@ -8693,7 +8696,7 @@ Date de l’enquête:
 
 pour la première fois en 1979
 
-168
+166
 
 431.012.1
 
@@ -8717,7 +8720,7 @@ Dispositions particulières:
 
 –
 
-169
+167
 
 431.012.1
 
@@ -8766,7 +8769,7 @@ Dispositions particulières:
 
 –
 
-170
+168
 
 431.012.1
 
@@ -8814,7 +8817,7 @@ Dispositions particulières:
 
 –
 
-171
+169
 
 431.012.1
 
@@ -8864,7 +8867,7 @@ hydrauliques en Suisse et sont conservées en conséquence. Les noms
 des entreprises sont publiés,
 en dérogation à l’art. 10.
 
-172
+170
 
 431.012.1
 
@@ -8911,7 +8914,7 @@ Dispositions particulières:
 
 –
 
-173
+171
 
 431.012.1
 
@@ -8979,7 +8982,7 @@ Dispositions particulières:
 
 168. et 169. Abrogées
 
-174
+172
 
 431.012.1
 
@@ -9028,7 +9031,7 @@ Dispositions particulières:
 
 –
 
-175
+173
 
 431.012.1
 
@@ -9037,15 +9040,12 @@ Statistique
 171. Chiffres d’affaires du commerce de détail, relevé conjoncturel
 Organe responsable de l’enquête:
 
-Centre de recherches
-conjoncturelles de l’EPF de Zurich
+Office fédéral de la statistique
 
 Objet de l’enquête:
 
-chiffres d’affaires nominaux et
-indicateurs de l’évolution des affaires dans le commerce de détail
-selon l’activité économique et le
-groupe de produits
+chiffres d’affaires nominaux et indicateurs
+de l’évolution des affaires dans le commerce de détail selon l’activité économique et le groupe de produits
 
 Type et méthode de l’enquête:
 
@@ -9053,8 +9053,7 @@ sondage représentatif
 
 Milieux interrogés:
 
-entreprises et établissements
-du commerce de détail
+entreprises et établissements du commerce de détail
 
 Renseignement:
 
@@ -9070,14 +9069,13 @@ mensuelle
 
 Milieux participant à l’enquête:
 
-OFS
+–
 
 Dispositions particulières:
 
-Dès le 1er octobre 2014, l’organe
-responsable sera l’OFS.
+–
 
-176
+174
 
 431.012.1
 
@@ -9127,7 +9125,7 @@ Dispositions particulières:
 
 –
 
-177
+175
 
 431.012.1
 
@@ -9140,23 +9138,20 @@ Office fédéral de la statistique
 
 Objet de l’enquête:
 
-relevés statistiques sur le financement de la culture par les pouvoirs
-publics (Confédération, cantons,
-communes) et les ménages privés
+statistiques sur le financement de la
+culture par les pouvoirs publics (Confédération, cantons, communes) et les
+dépenses des ménages privés
 
 Type et méthode d’enquête:
 
-synthèse de données provenant des
-relevés de l’Administration fédérale
-des finances et exploitation des
-données tirées de l’enquête sur le
-budget des ménages réalisée par
-l’OFS
+synthèse de données provenant des relevés de l’Administration fédérale des
+finances et exploitation des données tirées
+de l’enquête sur le budget des ménages
+réalisée par l’OFS
 
 Milieux interrogés:
 
-collectivités publiques, ménages
-privés
+collectivités publiques, ménages privés
 
 Renseignement:
 
@@ -9178,7 +9173,7 @@ Dispositions particulières:
 
 –
 
-178
+176
 
 431.012.1
 
@@ -9196,8 +9191,8 @@ exécutifs) des villes suisses
 
 Type et méthode d’enquête:
 
-villes de plus de 10 000 habitants
-(env. 140 communes)
+communes de plus de 10 000 habitants
+(env. 150 communes)
 
 Milieux interrogés:
 
@@ -9223,7 +9218,7 @@ Dispositions particulières:
 
 –
 
-179
+177
 
 431.012.1
 
@@ -9274,7 +9269,7 @@ Dispositions particulières:
 
 –
 
-180
+178
 
 431.012.1
 
@@ -9329,7 +9324,7 @@ Dispositions particulières:
 
 –
 
-181
+179
 
 431.012.1
 
@@ -9387,7 +9382,7 @@ Dispositions particulières:
 
 –
 
-182
+180
 
 431.012.1
 
@@ -9439,7 +9434,7 @@ Dispositions particulières:
 Les comptages de la circulation
 routière ont lieu sur les routes nationales et les routes principales importantes.
 
-183
+181
 
 431.012.1
 
@@ -9452,23 +9447,26 @@ Office fédéral de la statistique
 
 Objet de l’enquête:
 
-formation professionnelle continue
-interne ou externe soutenue par
-l’entreprise, coût et financement de
-cette formation, importance accordée
-par l’entreprise à la formation
+formation professionnelle interne ou
+externe, y compris la formation continue,
+soutenue par l’entreprise, coût et financement de cette formation, importance
+accordée par l’entreprise à la formation
 continue
 
 Type et méthode d’enquête:
 
-échantillon représentatif; appariement avec des données du Registre
-des entreprises et des établissements
-(REE)
+échantillon représentatif; appariement de
+données provenant des sources suivantes:
+Registre des entreprises et des établissements (REE), Statistique structurelle et
+démographique des entreprises
+(STATENT) et Statistique des personnes
+en cours de formation
 
 Milieux interrogés:
 
-entreprises, établissements privés;
-administrations publiques, entreprises de droit public et autres corporations de droit public
+entreprises, établissements privés; administrations publiques, entreprises de droit
+public et autres corporations de droit
+public
 
 Renseignement:
 
@@ -9490,7 +9488,7 @@ Dispositions particulières:
 
 –
 
-184
+182
 
 431.012.1
 
@@ -9547,7 +9545,7 @@ Dispositions particulières:
 enquête facultative pour les véhicules utilisés uniquement à titre
 privé
 
-185
+183
 
 431.012.1
 
@@ -9599,7 +9597,7 @@ Dispositions particulières:
 
 –
 
-186
+184
 
 431.012.1
 
@@ -9656,7 +9654,7 @@ Dispositions particulières:
 
 –
 
-187
+185
 
 431.012.1
 
@@ -9723,7 +9721,7 @@ Dispositions particulières:
 
 –
 
-188
+186
 
 431.012.1
 
@@ -9783,7 +9781,7 @@ Les données peuvent être conservées
 pendant plus de 30 ans sous une
 forme pseudonymisée.
 
-189
+187
 
 431.012.1
 
@@ -9807,10 +9805,11 @@ d’engrais minéraux utilisés
 
 Type et méthode d’enquête:
 
-échantillon représentatif d’exploitations agricoles tirées au sort par
-l’OFS sur la base du recensement
-structurel; appariement avec des
-données du recensement des exploitations agricoles
+échantillon représentatif
+d’exploitations agricoles tirées au
+sort par l’OFS sur la base du recensement structurel; appariement avec
+des données du recensement des
+exploitations agricoles
 
 Milieux interrogés:
 
@@ -9839,7 +9838,7 @@ bernoise (BHS): Haute école des
 sciences agronomiques, forestières et
 alimentaires (HAFL)
 
-190
+188
 
 O sur les relevés statistiques
 
@@ -9850,82 +9849,25 @@ Dispositions particulières:
 L’art. 44 de la loi sur la protection de
 l’environnement du 7 octobre 1983
 (LPE; RS 814.1) oblige la Confédération à procéder à des enquêtes sur
-les nuisances grevant l’environnement. L’art. 12 de l’ordonnance
-sur la protection de l’air
-(OPair; RS 814.318.142.1) dispose
-une obligation de renseigner pour les
-exploitants d’installations qui émettent des polluants atmosphériques.
-L’art. 7 du Protocole de Göteborg
-(CEE-ONU; RS 0.814.327) oblige
-chaque partie, dont la Suisse, à
-rendre compte de ses émissions.
+les nuisances grevant
+l’environnement. L’art. 12 de
+l’ordonnance sur la protection de
+l’air (OPair; RS 814.318.142.1)
+dispose une obligation de renseigner
+pour les exploitants d’installations
+qui émettent des polluants atmosphériques. L’art. 7 du Protocole de
+Göteborg (CEE-ONU; RS
+0.814.327) oblige chaque partie,
+dont la Suisse, à rendre compte de
+ses émissions.
 
-191
+186. Abrogée
+
+189
 
 431.012.1
 
 Statistique
-
-186. Enquête thématique sur la consommation alimentaire et
-les habitudes en matière de nutrition: étude nationale sur la nutrition
-Organe responsable de l’enquête:
-
-Office fédéral de la santé publique
-
-Objet de l’enquête:
-
-données représentatives sur la consommation alimentaire, les habitudes
-en matière de nutrition et l’activité
-physique de la population adulte de
-Suisse et mesures anthropométriques
-(taille, poids, tour de taille et tour de
-hanches)
-
-Type et méthode d’enquête:
-
-enquête basée sur un échantillon
-représentatif d’environ 2000 personnes; interviews face-à-face et
-interviews téléphoniques; mesures
-anthropométriques, questionnaire
-écrit sur les habitudes en matière de
-nutrition et l’activité physique
-
-Milieux interrogés:
-
-personnes âgées de 18 à 75 ans
-
-Renseignement:
-
-facultatif
-
-Date de l’enquête:
-
-2e trimestre 2013, jusqu’à fin 2014
-
-Périodicité:
-
-permanente
-
-Milieux participant à l’enquête:
-
-Institut Universitaire de Médecine
-Sociale et Préventive (IUMSP) du
-Centre Hospitalier Universitaire
-Vaudois (CHUV); Haute école
-spécialisée bernoise (BFH), Fachbereich Gesundheit; Institut de
-médecine sociale et préventive de
-l’Université de Berne, Abteilung
-Gesundheitsforschung
-
-Dispositions particulières:
-
-–
-
-192
-
-431.012.1
-
-O sur les relevés statistiques
 
 187. Statistique nationale sur le cancer
 Organe responsable de l’enquête:
@@ -9969,11 +9911,11 @@ Dispositions particulières:
 
 –
 
-193
+190
 
 431.012.1
 
-Statistique
+O sur les relevés statistiques
 
 188. Statistique de la prise en charge et du traitement des dépendances
 en Suisse (act-info)
@@ -10023,11 +9965,11 @@ art. 3f et art. 29–29e ss de la loi du
 3 octobre 1951 sur les stupéfiants
 (LStup; RS 812.121)
 
-194
+191
 
 431.012.1
 
-O sur les relevés statistiques
+Statistique
 
 189. Statistique de la parahôtellerie
 Organe responsable de l’enquête:
@@ -10082,11 +10024,11 @@ Dispositions particulières:
 
 –
 
-195
+192
 
 431.012.1
 
-Statistique
+O sur les relevés statistiques
 
 190. Enquête sur les coûts et le financement des transports
 Organe responsable de l’enquête:
@@ -10143,11 +10085,11 @@ Dispositions particulières:
 
 –
 
-196
+193
 
 431.012.1
 
-O sur les relevés statistiques
+Statistique
 
 191. Enquête auprès des conducteurs motorisés
 Organe responsable de l’enquête:
@@ -10192,11 +10134,11 @@ Dispositions particulières:
 
 –
 
-197
+194
 
 431.012.1
 
-Statistique
+O sur les relevés statistiques
 
 192. Statistique de l’exécution des sanctions des mineurs (JUSAS)
 Organe responsable de l’enquête:
@@ -10244,11 +10186,11 @@ Dispositions particulières:
 
 –
 
-198
+195
 
 431.012.1
 
-O sur les relevés statistiques
+Statistique
 
 193. Relevé des données structurelles des cabinets médicaux et
 des centres de soins ambulatoires
@@ -10310,11 +10252,11 @@ sont mises à la disposition des entités
 visées à l’art. 22a, al. 3, conformément aux prescriptions figurant dans
 la loi.
 
-199
+196
 
 431.012.1
 
-Statistique
+O sur les relevés statistiques
 
 194. Relevé des données des patients ambulatoires des hôpitaux et des
 maisons de naissance
@@ -10371,11 +10313,11 @@ sont mises à la disposition des entités
 visées à l’art. 22a, al. 3, conformément aux prescriptions figurant dans
 la loi.
 
-200
+197
 
 431.012.1
 
-O sur les relevés statistiques
+Statistique
 
 195. Statistique des services de santé
 Organe responsable de l’enquête:
@@ -10430,11 +10372,202 @@ Dispositions particulières:
 
 –
 
+198
+
+431.012.1
+
+O sur les relevés statistiques
+
+196. Enquête Vivre ensemble en Suisse (VeS)
+Organe responsable de l’enquête:
+
+Office fédéral de la statistique
+
+Objet de l’enquête:
+
+caractères du racisme, de l’hostilité à
+l’égard des personnes musulmanes, de
+l’antisémitisme, de la xénophobie, de la
+discrimination et de l’intolérance, caractères socio-démographiques et économiques; numéro d’assuré AVS
+
+Type et méthode d’enquête:
+
+échantillon représentatif de 3000 personnes; enquête téléphonique assistée par
+ordinateur; appariement de données
+provenant des sources suivantes: Statistique de la population et des ménages
+(STATPOP), Registre des entreprises et
+des établissements (REE)
+
+Milieux interrogés:
+
+personnes à partir de 15 ans vivant dans
+un ménage privé
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+d’avril à juin
+
+Périodicité:
+
+bisannuel
+
+Milieux participant à l’enquête:
+
+instituts de sondage
+
+Dispositions particulières:
+
+–
+
+199
+
+431.012.1
+
+Statistique
+
+197. Statistique des frontaliers
+Organe responsable de l’enquête:
+
+Office fédéral de la statistique
+
+Objet de l’enquête:
+
+caractères socio-démographiques des
+frontaliers étrangers (sexe, âge, statut
+d’activité, activité économique, nationalité, lieu de travail, lieu de domicile, niveau
+de formation, taux d’occupation, position
+professionnelle); numéro d’assuré AVS
+
+Type et méthode d’enquête:
+
+synthèse de données basée sur des sondages auprès des entreprises (statistique
+de l’emploi, enquête sur la structure des
+salaires) et un appariement de données
+provenant des sources suivantes: système
+d’information central sur la migration
+(SYMIC), caisses de compensation AVS,
+fichier suisse des étudiants du SIUS
+
+Milieux interrogés:
+
+–
+
+Renseignement:
+
+–
+
+Date de l’enquête:
+
+–
+
+Périodicité:
+
+trimestrielle
+
+Milieux participant à l’enquête:
+
+–
+
+Dispositions particulières:
+
+–
+
+200
+
+431.012.1
+
+O sur les relevés statistiques
+
+198. Statistique suisse des musées
+Organe responsable de l’enquête:
+
+Office fédéral de la statistique
+
+Objet de l’enquête:
+
+structure, fonctionnement et développement des musées
+
+Type et méthode d’enquête:
+
+enquête exhaustive en ligne
+
+Milieux interrogés:
+
+musées
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+début mars à mi-avril
+
+Périodicité:
+
+annuelle
+
+Milieux participant à l’enquête:
+
+Association des musées suisses
+
+Dispositions particulières:
+
+–
+
 201
 
 431.012.1
 
 Statistique
+
+199. Résistance envers des agents pathogènes
+Organe responsable de l’enquête:
+
+Office fédéral de la santé publique
+
+Objet de l’enquête:
+
+résistance d’agents pathogènes aux antibiotiques, consommation d’antibiotiques
+
+Type et méthode d’enquête:
+
+enquête partielle
+
+Milieux interrogés:
+
+laboratoires et hôpitaux
+
+Renseignement:
+
+facultatif
+
+Date de l’enquête:
+
+permanente
+
+Périodicité:
+
+permanente
+
+Milieux participant à l’enquête:
+
+Centre suisse pour le contrôle de
+l’antibiorésistance (anresis.ch)
+
+Dispositions particulières:
+
+–
+
+202
+
+O sur les relevés statistiques
+
+431.012.1
 
 Table des matières
 Section 1 Dispositions générales
@@ -10540,11 +10673,11 @@ Principes
 
 Art. 13i
 
-202
-
-O sur les relevés statistiques
+203
 
 431.012.1
+
+Statistique
 
 Conditions
 
@@ -10575,12 +10708,11 @@ Entrée en vigueur
 
 Art. 15
 
-203
+204
+
+O sur les relevés statistiques
 
 431.012.1
-
-Statistique
-
 Annexe
 
 Liste des statistiques
@@ -10686,7 +10818,7 @@ Statistique des poursuites et des faillites
 
 25.
 
-Prix à la production et à l’importation
+Indice des prix à la production et à l’importation
 
 26.
 
@@ -10695,13 +10827,13 @@ consommation harmonisé
 
 27.
 
-Indice des loyers, enquête permanente
+Indice des loyers
 
-204
-
-O sur les relevés statistiques
+205
 
 431.012.1
+
+Statistique
 
 28.
 
@@ -10709,8 +10841,7 @@ Abrogée
 
 29.
 
-Enquêtes sur les prix pour la comparaison internationale du pouvoir d’achat
-et des prix
+Enquêtes de prix pour le programme de comparaison internationale
 
 30.
 
@@ -10836,12 +10967,14 @@ Statistique des hôpitaux
 60.
 
 Statistique de l’aide et des soins à domicile
-205
 
-431.012.1
+206
+
+O sur les relevés statistiques
+
 61.
 
-Statistique
+431.012.1
 
 Relevés des données structurelles et des données sur les patients auprès des
 fournisseurs de prestations ambulatoires
@@ -10922,7 +11055,7 @@ Relevé sur la recherche et le développement dans les entreprises privées
 
 80.
 
-Indicateurs de la société d’information et des médias
+Statistiques sur la société d’information et sur les médias
 
 81.
 
@@ -10971,12 +11104,11 @@ Statistique de l’exécution des sanctions
 92.
 
 Catalogue des établissements (pénitentiaires)
-
-206
-
-O sur les relevés statistiques
+207
 
 431.012.1
+
+Statistique
 
 93.
 
@@ -11008,7 +11140,7 @@ Statistique de base sur les personnes et les ménages (STATPOP)
 
 100.
 
-Enquête de base sur les bâtiments et les logements
+Statistique des bâtiments et des logements (StatBL)
 
 101.
 
@@ -11111,9 +11243,11 @@ Abrogée
 125.
 
 Monitorage suisse des addictions
-207
 
-431.012.1
+208
+
+O sur les relevés statistiques
+
 126.
 
 Statistique de l’assurance-maladie
@@ -11121,8 +11255,6 @@ Statistique de l’assurance-maladie
 127.
 
 Abrogée
-
-Statistique
 
 128.
 
@@ -11147,6 +11279,8 @@ Enquêtes fédérales «ch-x» auprès de la jeunesse et des recrues
 133.
 
 Acquisitions d’immeubles par des personnes à l’étranger
+
+431.012.1
 
 134.
 
@@ -11246,11 +11380,9 @@ Statistique viticole
 
 Estimation des récoltes des cultures de pommes et de poires de la Suisse
 (méthode dite de Bavendorf)
+209
 
-208
-
-O sur les relevés statistiques
-
+431.012.1
 158.
 
 Statistique des épizooties
@@ -11259,7 +11391,7 @@ Statistique des épizooties
 
 Statistique du contrôle des viandes
 
-431.012.1
+Statistique
 
 160.
 
@@ -11369,8 +11501,7 @@ Paramètres d’exploitation agricole pour le calcul des émissions d’ammoniac
 
 186
 
-Enquête thématique sur la consommation alimentaire et les habitudes en
-matière de nutrition: étude nationale sur la nutrition
+Abrogée
 
 187
 
@@ -11381,18 +11512,19 @@ Statistique nationale sur le cancer
 Statistique de la prise en charge et du traitement des dépendances en Suisse
 (act-info)
 
-209
-
-431.012.1
 189
 
 Statistique de la parahôtellerie
 
+210
+
+O sur les relevés statistiques
+
+431.012.1
+
 190
 
 Enquête sur les coûts et le financement des transports
-
-Statistique
 
 191
 
@@ -11416,4 +11548,26 @@ naissance
 
 Statistique des services de santé
 
-210
+196
+
+Enquête Vivre ensemble en Suisse (VeS)
+
+197
+
+Statistique des frontaliers
+
+198
+
+Statistique suisse des musées
+
+199
+
+Résistance envers des agents pathogènes
+
+211
+
+431.012.1
+
+212
+
+Statistique
