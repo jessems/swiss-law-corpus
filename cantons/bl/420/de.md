@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "420"
 title: "Gesetz über öffentliche Beschaffungen"
 lang: "de"
-version: "2000-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/420/versions/1299/show_as_json"
+version: "2015-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/420/versions/1410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2478"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über öffentliche Beschaffungen
 
-Vom 03.06.1999 (Stand 01.02.2000)
+Vom 03.06.1999 (Stand 01.12.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -32,9 +32,15 @@ beschliesst:[^2]
 - c. den wirtschaftlichen Einsatz der öffentlichen Mittel fördern;
 - d. die Gleichbehandlung aller Anbietenden gewährleisten.
 
+###### § 1a \* Grundsätze
+
+<sup>1</sup> Für den Bereich des Bauhaupt- und des Baunebengewerbes enthält dieses Gesetz, insbesondere im Bereich der Arbeitsbedingungen und der Arbeitsschutzbestimmungen, spezielle Bestimmungen.
+
+<sup>2</sup> Die kollektivvertragliche Regelung der Befugnisse paritätischer Kommissionen wird mit diesem Gesetz nicht eingeschränkt.
+
 ###### § 2 Beschränkungen des freien Zuganges zum Markt
 
-<sup>1</sup> Verhältnismässige Beschränkungen des freien Zuganges zum Markt gemäss den Bestimmungen des Binnenmarktgesetzes sind für kantonale und ausserkantonale Anbieterinnen und Anbieter zulässig, sofern sie zur Wahrung überwiegender öffentlicher Interessen unerlässlich sind.
+<sup>1</sup> Verhältnismässige Beschränkungen des freien Zuganges zum Markt sind – sofern übergeordnetes Recht nichts anderes vorschreibt – für kantonale und ausserkantonale Anbieterinnen und Anbieter zulässig, sofern sie zur Wahrung überwiegender öffentlicher Interessen unerlässlich sind. \*
 
 <sup>2</sup> Als überwiegende öffentliche Interessen fallen insbesondere in Betracht:
 
@@ -44,13 +50,9 @@ beschliesst:[^2]
 - d. sozialpolitische und energiepolitische Ziele;
 - e. die Gewährleistung eines hinreichenden Ausbildungsstandes für bewilligungspflichtige Berufstätigkeiten.
 
-<sup>3</sup> Beschränkungen des freien Zuganges zum Markt sind insbesondere verhältnismässig, wenn:
+<sup>3</sup> … \*
 
-- a. die angestrebte Schutzwirkung nicht bereits durch die Vorschriften des Herkunftsortes erzielt wird;
-- b. die Nachweise und Sicherheiten berücksichtigt werden, welche die Anbieterin oder der Anbieter bereits am Herkunftsort erbracht hat;
-- c. zur Ausübung einer Erwerbstätigkeit nicht vorgängig die Niederlassung oder der Sitz am Bestimmungsort verlangt wird.
-
-<sup>4</sup> Beschränkungen, die nach Absatz 2 und 3 zulässig sind, dürfen auf keinen Fall ein verdecktes Handelshemmnis zu Gunsten einheimischer Wirtschaftsinteressen beinhalten.
+<sup>4</sup> … \*
 
 ###### § 3 Gegenstand
 
@@ -70,43 +72,199 @@ beschliesst:[^2]
 - b. die Beschaffung wegen Ereignissen, die die Beschaffungsstelle nicht vorhersehen konnte, dringlich ist,
 - c. der Preis eines Gutes an öffentlichen Märkten oder Börsen gebildet wird.
 
-###### § 4 Auftraggebende
+###### § 4 Auftraggebende bzw. Beschaffungsstellen \*
 
-<sup>1</sup> Dieses Gesetz gilt für Kanton, Gemeinden und andere Träger kantonaler oder kommunaler Aufgaben.
+<sup>1</sup> Diesem Gesetz unterstehen der Kanton, die Gemeinden und andere Träger kantonaler oder kommunaler Aufgaben. \*
 
-<sup>2</sup> Versicherungsanstalten des Kantons und der Gemeinden unterstehen diesem Gesetz, soweit es mit ihrem Zweck und mit den Vorschriften über die Bewirtschaftung ihres Vermögens vereinbar ist.
+<sup>2</sup> Versicherungsanstalten des Kantons und der Gemeinden unterstehen diesem Gesetz, soweit es mit ihrem Zweck und mit den Vorschriften über die Bewirtschaftung ihres Vermögens vereinbar ist. Ungeachtet dieses Grundsatzes gelten jedoch in jedem Fall für Beschaffungen im Bereich des Bauhaupt- und Baunebengewerbes die §§ 5, 6, 6a, 6c, 6d, 6e, 22, 22a und 24 Absätze 5<sup>bis</sup> und 6. \*
 
 <sup>3</sup> Soweit der Zweck der Beschaffung oder die Spezialgesetzgebung dafür Raum lassen, sorgen Kanton und Gemeinden dafür, dass das Gesetz über öffentliche Beschaffungen auch angewendet wird:
 
-- a. durch Organisationen und Unternehmen, an denen Gemeinwesen mehrheitlich beteiligt sind;
-- b. auf Objekte und Leistungen, welche die Gemeinwesen mit mehr als 50% der Gesamtkosten subventionieren.
+- a. \* durch öffentliche und private Unternehmen, die mit ausschliesslichen oder besonderen Rechten ausgestattet sind, jeweils in den Sektoren Wasser-, Energie- und Verkehrsversorgung sowie Telekommunikation für Aufträge, welche sie zur Durchführung ihrer im Kanton ausgeübten Tätigkeiten in diesen Sektoren vergeben;
+- b. \* auf Objekte und Leistungen, welche die Gemeinwesen mit mehr als 50% der Gesamtkosten subventionieren werden.
 
-# 2 Anforderungen an Anbieterinnen und Anbieter
+<sup>4</sup> Ungeachtet des Grundsatzes gemäss Absatz 3 gelten für öffentliche und private Unternehmen gemäss Absatz 3 Buchstabe a sowie für Objekte und Leistungen gemäss Absatz 3 Buchstabe b bei Beschaffungen im Bereich des Bauhaupt- und Baunebengewerbes in jedem Fall die §§ 5, 6, 6a, 6c, 6d, 6e, 22, 22a und 24 Absätze 5<sup>bis</sup> und 6. \*
 
-###### § 5 Arbeitsbedingungen
+<sup>5</sup> Die Auftraggebenden bzw. Beschaffungsstellen haben den Kontrollorganen gemäss § 6a auf erste Aufforderung hin sämtliche für die Kontrolle notwendigen Auskünfte und Informationen zu erteilen und insbesondere auch die Nachweise und Bestätigungen gemäss § 5 sowie eine Kopie des Protokolls gemäss § 24 Absatz 4 herauszugeben. \*
 
-<sup>1</sup> Beauftragt werden darf in der Regel nur, wer beteiligter Arbeitgeber oder beteiligte Arbeitgeberin eines Gesamtarbeitsvertrages ist. Dieser Gesamtarbeitsvertrag muss die angebotene Arbeitsleistung zum Gegenstand haben oder branchenverwandt und für die Arbeitnehmerinnen und Arbeitnehmer mindestens gleichwertig sein.
+###### § 4a \* Beirat für das öffentliche Beschaffungswesen
 
-<sup>2</sup> Die Anbietenden müssen ferner für Leistungen, die in der Schweiz erbracht werden,
+<sup>1</sup> Der Regierungsrat wählt auf Antrag der Bau- und Umweltschutzdirektion auf eine Amtsdauer von 4 Jahren einen Beirat für das öffentliche Beschaffungswesen.
 
-- a. die dauernde und vollumfängliche Einhaltung der Gesamtarbeitsverträge nachweisen und
-- b. die Gleichbehandlung von Frau und Mann gemäss Bundesgesetz über die Gleichstellung gewährleisten.
+<sup>2</sup> Dieser unterstützt und begleitet den Regierungsrat und die Direktionen beim koordinierten Vollzug der Bestimmungen über das öffentliche Beschaffungswesen. Er behandelt keine Einzelgeschäfte.
 
-<sup>3</sup> Massgebend sind die am Sitz der Anbietenden geltenden Gesamtarbeitsverträge. Fehlen am Sitz der Anbietenden Gesamtarbeitsverträge, so müssen die am Ort des Sitzes geltenden branchenüblichen Arbeitsbedingungen dauernd und vollumfänglich eingehalten werden.
+<sup>3</sup> Die Bau- und Umweltschutzdirektion legt das Pflichtenheft des Beirats fest und legt dieses dem Regierungsrat zur Genehmigung vor.
 
-<sup>4</sup> Ausländische Anbietende haben für die Arbeiten vor Ort die im Kanton Basel-Landschaft geltenden Gesamtarbeitsverträge und bei deren Fehlen die orts- und branchenüblichen Arbeitsbedingungen dauernd und vollumfänglich einzuhalten.
+<sup>4</sup> Der Beirat
 
-<sup>5</sup> Ausgenommen von den Bestimmungen nach Absatz 1 bis 4 sind Anbietende, die in ihrem Betrieb ausschliesslich Familienangehörige beschäftigen.
+- a. beobachtet den Wettbewerb und diskutiert allgemeine Beschaffungsfragen;
+- b. nimmt Anregungen von Dritten auf;
+- c. analysiert konkrete Anwendungsfälle aus der Vergangenheit, welche zu Diskussionen Anlass gegeben haben – dabei kann er insbesondere Paritätische Kommissionen von Gesamtarbeitsverträgen beiziehen;
+- d. kann Gutachten zu speziellen Beschaffungsfragen einholen;
+- e. kann Empfehlungen an die gemäss diesem Gesetz tätigen Auftraggebenden bzw. Beschaffungsstellen abgeben;
+- f. kann Empfehlungen an den Regierungsrat zur Anpassung der basellandschaftlichen Beschaffungsgesetzgebung abgeben;
+- g. erarbeitet in Zusammenarbeit mit der Zentralen Beschaffungsstelle eine Selbstdeklaration für Anbietende im Sinne von § 5 Absatz 4;
+- h. orientiert jährlich den Regierungsrat über seine Tätigkeit.
+
+<sup>5</sup> Der Beirat besteht aus mindestens 7 Mitgliedern.
+
+<sup>6</sup> Er setzt sich – auf Vorschlag der basellandschaftlichen Dachverbände der Sozialpartner – aus Vertreterinnen und Vertretern der Arbeitgeber- und der Arbeitnehmerseite sowie 1 Vertreterin oder 1 Vertreter der Bau- und Umweltschutzdirektion zusammen.
+
+<sup>7</sup> Die gemäss Absatz 6 von der Bau- und Umweltschutzdirektion ernannte Person führt den Vorsitz. Im Übrigen konstituiert sich der Beirat selbst.
+
+<sup>8</sup> Er kann nach Bedarf Arbeitsgruppen bilden und dabei Dritte, insbesondere die Vertreterinnen und Vertreter der Kontrollorgane gemäss § 6a dieses Gesetzes sowie der Paritätischen Kommissionen von Gesamtarbeitsverträgen, beiziehen.
+
+<sup>9</sup> Die Bau- und Umweltschutzdirektion führt die Geschäftsstelle des Beirates.
+
+<sup>10</sup> Zu den Sitzungen können Personen aus der Verwaltung sowie aussenstehende Fachleute beigezogen werden.
+
+<sup>11</sup> Die Mitglieder des Beirates arbeiten ehrenamtlich. Es werden keine Sitzungsgelder und Reiseentschädigungen ausgerichtet.
+
+###### § 4b \* Zentrale Beschaffungsstelle
+
+<sup>1</sup> Die Zentrale Beschaffungsstelle ist verantwortlich für die Entwicklung, Überwachung und Durchführung der Prozessabläufe im Beschaffungswesen der kantonalen Verwaltung.
+
+<sup>2</sup> Sie steht zudem beratend auch den Gemeinden, den Körperschaften des öffentlichen Rechts und Privaten als Kontaktstelle bei Fragen zur Anwendung und zur Anwendbarkeit des öffentlichen Beschaffungswesens zur Verfügung.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten in der Verordnung.
+
+<sup>4</sup> Der Kanton stattet die Zentrale Beschaffungsstelle mit den zur Erfüllung ihrer Aufgaben gemäss diesem Gesetz notwendigen Ressourcen aus.
+
+# 2 Anforderungen an Anbietende und Kontrollwesen \*
+
+###### § 5 Arbeitsbedingungen und Arbeitsschutzbestimmungen \*
+
+<sup>1</sup> Beauftragt werden darf in der Regel nur, wer beteiligter Arbeitgeber oder beteiligte Arbeitgeberin eines Gesamtarbeitsvertrages ist. Dieser Gesamtarbeitsvertrag muss die angebotene Arbeitsleistung zum Gegenstand haben oder branchenverwandt sein. \*
+
+<sup>2</sup> Die Anbietenden müssen ferner für Leistungen, die in der Schweiz erbracht werden: \*
+
+- a. \* die dauernde und vollumfängliche Einhaltung der an ihrem Sitz geltenden Gesamtarbeitsverträge bzw. bei deren Fehlen die dauernde und vollumfängliche Einhaltung der an ihrem Sitz geltenden orts- und branchenüblichen Arbeitsbedingungen nachweisen;
+- b. \* die Einhaltung der massgebenden Arbeitsschutzbestimmungen bestätigen; als Arbeitsschutzbestimmungen gelten insbesondere Erlasse über den Arbeitnehmerschutz, über die Arbeitssicherheit sowie über den Gesundheits- und Unfallschutz;
+- c. \* die Einhaltung der schweizerischen und basellandschaftlichen oder mit diesen gleichwertigen Umweltschutzvorschriften bestätigen;
+- d. \* bestätigen, dass sie allen öffentlich-rechtlichen Verpflichtungen, insbesondere der Bezahlung von Abgaben, Steuern und Sozialleistungen, nachkommen;
+- e. \* die Gleichbehandlung von Frau und Mann gemäss Bundesgesetz vom 24. März 1995[^3] über die Gleichstellung von Frau und Mann bestätigen.
+
+<sup>3</sup> Die Anbietenden müssen weiter – sofern übergeordnetes Recht nichts anderes vorschreibt – bestätigen, dass sie die am Ort der Leistung geltenden Arbeitsbedingungen einhalten werden. Als Arbeitsbedingungen gelten die am Ort der Leistung geltenden Gesamtarbeitsverträge; wo diese fehlen, gelten die am Ort der Leistung orts- und branchenüblichen Arbeitsbedingungen. \*
+
+<sup>4</sup> Die Zentrale Beschaffungsstelle stellt für die Bestätigungen gemäss Absatz 2 Buchstaben b bis e und Absatz 3 ein Selbstdeklarationsformular zur Verfügung. \*
+
+<sup>5</sup> Ausländische Anbietende haben zu bestätigen, dass sie die am Ort der Leistung geltenden Gesamtarbeitsverträge und Arbeitsschutzbestimmungen und bei deren Fehlen die am Ort der Leistung geltenden orts- und branchenüblichen Arbeitsbedingungen vollumfänglich einhalten. \*
 
 ###### § 6 Nachweis und Kontrolle
 
-<sup>1</sup> Wer ein Angebot unterbreitet, hat auf eigene Kosten gegenüber den Auftraggebenden durch die vom Kanton bezeichneten Stellen den Nachweis zu erbringen, dass die Gesamtarbeitsverträge oder bei deren Fehlen die orts- und branchenüblichen Arbeitsbedingungen dauernd und vollumfänglich eingehalten sowie Frau und Mann gemäss Bundesgesetz über die Gleichstellung gleich behandelt werden.
+<sup>1</sup> Anbietende haben auf eigene Kosten gegenüber den Auftraggebenden bzw. Beschaffungsstellen den Nachweis zu erbringen, dass sie die in § 5 aufgeführten Arbeitsbedingungen erfüllen und bei Erteilung eines Auftrags als Auftragnehmende die ihnen in diesem Gesetz gemachten Auflagen vollumfänglich einhalten werden und insbesondere bereit sind, die vertraglichen Verpflichtungen gemäss § 22a einzugehen. Die Auftraggebenden bzw. Beschaffungsstellen überprüfen die Erbringung dieses Nachweises vor dem Zuschlag. \*
 
-<sup>2</sup> Wer Aufträge erteilt, kann jederzeit die Einhaltung der einschlägigen Bestimmungen durch die vom Kanton bezeichneten Stellen überprüfen lassen. Die Abklärungskosten können Anbietenden oder Dritten, die die Prüfung mit unzutreffenden Angaben veranlasst haben, auferlegt werden. Die erforderlichen Unterlagen sind offenzulegen. Der Regierungsrat regelt die Nachzahlungs- und Sicherstellungspflicht in der Verordnung.
+<sup>2</sup> Der Nachweis der Einhaltung der Bestimmungen eines allgemein verbindlich erklärten Gesamtarbeitsvertrages – sei es am Sitz des Anbietenden gemäss § 5 Absatz 2 Buchstabe a oder am Ort der Leistung gemäss § 5 Absatz 3 – kann nur mittels Bestätigung der mit der Durchsetzung des jeweiligen Gesamtarbeitsvertrages betrauten paritätischen Organe erbracht werden. \*
 
-<sup>3</sup> Wer Subunternehmen, Unterakkordantinnen oder Unterakkordanten und temporäre Arbeitskräfte einsetzt, hat nachzuweisen, dass die Arbeitsbedingungen gemäss § 5 dieses Gesetzes eingehalten werden.
+<sup>3</sup> Die Einhaltung der Arbeitsbedingungen durch die Auftragnehmenden sowie das Vorliegen der jeweiligen Bestätigungen gemäss § 5 kann durch die vom Kanton gemäss § 6a ermächtigten Kontrollorgane jederzeit überprüft werden. Die für die Kontrolle erforderlichen Unterlagen sind auf erste Aufforderung hin – innert einer Frist von 15 Tagen – offen zu legen und in geeigneter Form dem Kontrollorgan auszuhändigen. \*
 
-<sup>4</sup> Die Anbietenden sind dafür verantwortlich, dass die von ihnen eingesetzten Subunternehmen, Unterakkordantinnen oder Unterakkordanten und temporäre Arbeitskräfte die Bestimmungen dieses Gesetzes einhalten. Dies gilt auch für General- oder Totalunternehmeraufträge.
+<sup>4</sup> Die vom Kanton gemäss § 6a ermächtigten Kontrollorgane stellen Verstösse gegen die Arbeitsbedingungen gemäss § 5 fest und auferlegen den Auftragnehmenden die daraus resultierenden Nachzahlungen, die Kontroll- und Abklärungskosten sowie gegebenenfalls eine Konventionalstrafe. \*
+
+<sup>5</sup> Auftragnehmende, die als Generalunternehmer oder als Totalunternehmer sowie alle anderen Unternehmen, die Subunternehmen, Unterakkordanten oder temporäre Arbeitskräfte beiziehen, sind dafür verantwortlich und bestätigen schriftlich, dass sowohl jedes beauftragte Unternehmen als auch jedes an der Ausführung beteiligte Unternehmen die Bedingungen dieses Gesetzes vollumfänglich und dauernd einhalten. \*
+
+<sup>6</sup> Die Auftragnehmenden gemäss Absatz 5 haften für sämtliche in einer Auftragskette nachfolgenden Subunternehmen und Unterakkordanten für Nachzahlungen, für die Vergütung der Kontroll- und Abklärungskosten sowie für allfällig verhängte Konventionalstrafen. \*
+
+###### § 6a \* Kontrollorgane
+
+<sup>1</sup> Die Kontrolle der Einhaltung der Arbeitsbedingungen und der weiteren Bestimmungen gemäss den §§ 5 und 6 obliegt dem Kantonalen Amt für Industrie, Gewerbe und Arbeit (KIGA). Das KIGA kann – mit Ausnahme des Bauhaupt- und Baunebengewerbes gemäss Absatz 5 – seine Kontrollaufgaben ganz oder teilweise an Dritte übertragen. Die Aufgabendelegation erfolgt in Form einer Leistungsvereinbarung.
+
+<sup>2</sup> Die Auftraggebenden bzw. Beschaffungsstellen gemäss § 4 sind verpflichtet, bei Beschaffungen im Bereich des Bauhaupt- und Baunebengewerbes – beim Einladungs- und freihändigen Verfahren gilt dies ab einem Auftragswert von CHF 50'000 – dem KIGA eine Kopie des rechtskräftigen Zuschlagsentscheides zu übermitteln. Dieser muss alle für die Kontrolle notwendigen Informationen enthalten (insbesondere Auftraggebender, Auftragnehmender, allfällig beauftragte Subunternehmer, Projekt/Objekt, Arbeitsgattung, Verfahrensart, Zuschlagssumme, Kontaktperson des Auftraggebenden und – sofern bekannt – Zeitpunkt der Ausführung). Das KIGA stellt mit geeigneten Massnahmen die Erfüllung dieser Verpflichtung durch die Auftraggebenden bzw. Beschaffungsstellen sicher.
+
+<sup>3</sup> Das KIGA ist verpflichtet, die gemäss Absatz 2 und gemäss § 24 Absatz 5<sup>bis</sup> erhaltenen Dokumente unverzüglich an die Kontrollorgane gemäss Absatz 5 weiter zu leiten.
+
+<sup>4</sup> Der Kanton stattet das KIGA mit den zur Erfüllung seiner Aufgaben gemäss diesem Gesetz notwendigen Ressourcen aus.
+
+<sup>5</sup> Zur Durchführung von Kontrollen gemäss den §§ 5 und 6 ermächtigt der Regierungsrat bei Beschaffungen in Branchen des Bauhaupt- und Baunebengewerbes, ungeachtet, ob diese mittels Gesamtarbeitsvertrag geregelt sind oder für diese nur die orts- und branchenüblichen Arbeitsbedingungen gelten, die folgenden Kontrollorgane:
+
+- a. das im Bereich des Bauhauptgewerbes gemäss allgemeinverbindlich erklärtem Branchen-Gesamtarbeitsvertrag zuständige Kontrollorgan;
+- b. das im Bereich des Baunebengewerbes gemäss § 16 ff. des Gesetzes vom 12. Dezember 2013[^4] über die Arbeitsmarktaufsicht und über Entsendungen von Arbeitnehmenden und Dienstleistungserbringenden in die Schweiz zuständige zentrale Kontrollorgan.
+
+<sup>6</sup> Die ermächtigten Kontrollorgane gemäss Absatz 5:
+
+- a. regeln unter sich, welche Branchen in ihren jeweiligen Zuständigkeitsbereich fallen;
+- b. sind berechtigt, im Rahmen der Kontrollen bei den Auftraggebenden bzw. Beschaffungsstellen direkt Auskünfte und Informationen einzuholen, insbesondere Nachweise und Bestätigungen gemäss § 5;
+- c. können bei Bedarf die Unterstützung der Polizei Basel-Landschaft anfordern;
+- d. halten die durchgeführten Kontrollen in geeigneter Form fest.
+
+<sup>7</sup> Der Regierungsrat schliesst mit den Kontrollorganen gemäss Absatz 5 eine Leistungsvereinbarung mit einer Laufzeit von mindestens 3 Jahren ab. Der Regierungsrat ist befugt, Entschädigungsverpflichtungen einzugehen. Er kann diese Zuständigkeit auch an eine seiner Direktionen übertragen.
+
+###### § 6b \* Zusammenarbeit der Kontrollorgane mit anderen Behörden und Organisationen
+
+<sup>1</sup> Kantonale und kommunale Behörden sowie öffentlich-rechtliche und private Institutionen, die im Kanton eidgenössisches, kantonales oder kommunales Recht, insbesondere im Bereich der Arbeitsinspektion, des Arbeitsmarktes und der Arbeitslosenversicherung, vollziehen oder im Bereich von Polizei, Ausländer- und Flüchtlingswesen, Zivilstand, Sozialhilfe und Steuerwesen tätig sind, sind verpflichtet, mit den gemäss § 6a vom Regierungsrat ermächtigten Kontrollorganen zusammenzuarbeiten. Dasselbe gilt für die Organisationen, die für den Vollzug von Gesamtarbeitsverträgen zuständig sind.
+
+<sup>2</sup> Die Behörden und Organisationen nach Absatz 1 informieren das KIGA über Feststellungen, die sie im Rahmen ihrer Tätigkeit machen, welche Anhaltspunkte für das Vorliegen von Verstössen gegen die Arbeitsbedingungen und Arbeitsschutzbestimmungen gemäss diesem Gesetz enthalten.
+
+<sup>3</sup> Das KIGA leitet die gemäss Absatz 2 gemeldeten Feststellungen, welche das Bauhaupt- und Baunebengewerbe betreffen, umgehend an die in diesem Bereich gemäss § 6a Absatz 5 zuständigen Kontrollorgane weiter.
+
+<sup>4</sup> Die gemäss § 6a zuständigen Kontrollorgane können – unter Berücksichtigung des Datenschutzes – auch mit Behörden und Kontrollorganen anderer Kantone zusammenarbeiten sowie entsprechende Informationen austauschen. Personendaten dürfen nur ausgetauscht werden, soweit sie für die Erfüllung der gesetzlichen Aufgaben der Behörden und Kontrollorgane erforderlich sind.
+
+###### § 6c \* Konventionalstrafe
+
+<sup>1</sup> Im Bereich des Bauhaupt- und Baunebengewerbes hat die Verletzung der Arbeitsbedingungen und Arbeitsschutzbestimmungen gemäss § 5 für die Auftragnehmenden bzw. deren Subunternehmen und Unterakkordanten die Pflicht zur Bezahlung einer Konventionalstrafe zur Folge.
+
+<sup>2</sup> Die Auftraggebenden bzw. Beschaffungsstellen sind verpflichtet, im Vertrag mit den Auftragnehmenden eine Konventionalstrafe für den Fall der Verletzungen von Absatz 1 durch die Auftragnehmenden bzw. deren Subunternehmen und Unterakkordanten festzuhalten.
+
+<sup>3</sup> In Fällen vorenthaltener geldwerter Ansprüche kann die Konventionalstrafe bis zur Höhe der geschuldeten Leistungen festgelegt werden.
+
+<sup>4</sup> Bei Verletzung von nichtgeldwerten Arbeitsbedingungen, wie z.B. das Nichtführen von Arbeitszeitrapporten oder die Nichteinhaltung von Arbeitssicherheitsbestimmungen, beträgt die Konventionalstrafe mindestens CHF 5'000 und höchstens CHF 100'000 je Fall.
+
+<sup>5</sup> In besonders gravierenden Fällen kann von den Ansätzen gemäss den Absätzen 3 und 4 nach oben abgewichen werden. Dies gilt insbesondere bei:
+
+- a. Schwarzarbeit;
+- b. Verletzung der Auskunftspflicht, der Auskunftsverweigerung oder bei Erteilung wissentlich falscher Auskünfte;
+- c. bei Vereitelung der Kontrolle;
+- d. bei Nichtfolgeleistung im Falle einer rechtskräftigen Nachzahlungsverfügung;
+- e. bei systematischen bzw. in gewinnsüchtiger Absicht begangenen Verstössen gegen die Arbeitsbedingungen und Arbeitsschutzbestimmungen gemäss § 5.
+
+<sup>6</sup> Das gemäss § 6a beauftragte Kontrollorgan legt nach Anhörung des betroffenen Auftragnehmenden die Konventionalstrafe fest und setzt eine Zahlungsfrist von 30 Tagen an.
+
+<sup>7</sup> Bezahlt der betroffene Auftragnehmende die ihm auferlegte Konventionalstrafe innert der gesetzten Frist nicht, so erlässt das KIGA – auf Antrag des Kontrollorgans hin – eine beschwerdefähige Verfügung, welche – unter Ansetzung einer Zahlungsfrist von 30 Tagen – die Pflicht zur Zahlung der Konventionalstrafe an das Antrag stellende Kontrollorgan zum Inhalt hat.
+
+<sup>8</sup> Die gemäss § 6a beauftragten Kontrollorgane haben die Konventionalstrafe für den Vollzug der ihnen übertragenen Kontrollaufgaben zu verwenden.
+
+###### § 6d \* Nachzahlungspflicht
+
+<sup>1</sup> Bei festgestellten Verstössen gegen die Arbeitsbedingungen und Arbeitsschutzbestimmungen gemäss § 5 bei Beschaffungen im Bereich des Bauhaupt- und Baunebengewerbes stellen die gemäss § 6a Absatz 5 zuständigen Kontrollorgane – unter Ansetzung einer Zahlungsfrist von 30 Tagen – dem betroffenen Auftragnehmenden die ihm gemäss § 6 Absatz 4 auferlegten Nachzahlungen, Kontroll- und Abklärungskosten in Rechnung.
+
+<sup>2</sup> Bezahlt der betroffene Auftragnehmende die ihm gemäss Absatz 1 gestellte Rechnung innerhalb der angesetzten Zahlungsfrist nicht, so verfügt das KIGA – auf Antrag des zuständigen Kontrollorgans – gegenüber dem betroffenen Auftragnehmenden unter Ansetzung einer Zahlungsfrist von 30 Tagen die Vergütung der Nachzahlungen, der Kontroll- und Abklärungskosten an das Antrag stellende Kontrollorgan.
+
+<sup>3</sup> Die Kontrollorgane haben die gemäss Absatz 1 und 2 erfolgten Zahlungen der Auftragnehmenden wie folgt zu verwenden:
+
+- a. zur Deckung der angefallenen Kontroll- und Abklärungskosten und
+- b. zur Abwicklung der Nachzahlungsmodalitäten im Zusammenhang mit den festgestellten Verstössen gemäss § 6 Absatz 4.
+
+<sup>4</sup> Die Kontrollorgane informieren das KIGA über die Zahlungseingänge und belegen diesem gegenüber deren ordnungsgemässe Verwendung.
+
+<sup>5</sup> Bei festgestellten Verstössen gegen die Arbeitsbedingungen und Arbeitsschutzbestimmungen gemäss § 5 bei Beschaffungen ausserhalb des Bereichs des Bauhaupt- und Baunebengewerbes stellt das KIGA als gemäss § 6a Absatz 1 zuständiges Kontrollorgan – unter Ansetzung einer Zahlungsfrist von 30 Tagen – dem betroffenen Auftragnehmenden die ihm gemäss § 6 Absatz 4 auferlegten Nachzahlungen, Kontroll- und Abklärungskosten sowie die gegebenenfalls ihm auferlegte Konventionalstrafe in Rechnung.
+
+<sup>6</sup> Bezahlt der betroffene Auftragnehmende die ihm gemäss Absatz 5 vom KIGA gestellte Rechnung innerhalb der angesetzten Zahlungsfrist nicht, so verfährt das KIGA eigenständig analog Absatz 2.
+
+<sup>7</sup> Das KIGA hat die gemäss den Absätzen 5 und 6 erfolgten Zahlungen der Auftragnehmenden wie folgt zu verwenden:
+
+- a. zur Deckung der dem KIGA angefallenen Kontroll- und Abklärungskosten;
+- b. zur Abwicklung der Nachzahlungsmodalitäten im Zusammenhang mit den festgestellten Verstössen gegen die Gesamtarbeitsverträge bzw. Verstössen gegen die orts- und branchenüblichen Arbeitsbedingungen, wobei das KIGA diese Aufgabe auch einer dafür geeigneten Institution übertragen kann.
+
+###### § 6e \* Sicherstellungspflicht
+
+<sup>1</sup> In begründeten Fällen, insbesondere wenn die Gefahr der Nichteinbringung der Nachzahlungen gemäss § 6 Absatz 4 besteht, sowie auf begründeten Antrag des Kontrollorgans gemäss § 6a Absatz 5 weist das KIGA die Auftraggebenden bzw. Beschaffungsstellen an, bis zu 20% der Auftragssumme zur Sicherstellung von Nachzahlungen, Kontroll- und Abklärungskosten sowie gegebenenfalls für verhängte Konventionalstrafen zurückzubehalten.
+
+<sup>2</sup> Werden vom Auftragnehmenden die vom KIGA verfügten Nachzahlungen, Vergütungen von Kontroll- und Abklärungskosten sowie gegebenenfalls für verhängte Konventionalstrafen gemäss § 6d Absätze 2 und 6 nicht innerhalb der verfügten Frist geleistet, so weist das KIGA den Auftraggebenden bzw. die Beschaffungsstelle an, ihm die entsprechende Summe aus Rückbehalt gemäss Absatz 1, maximal die effektiv zurückbehaltene Summe, zu überweisen.
+
+<sup>3</sup> Die überwiesene Summe ist vom KIGA wie folgt zu verwenden:
+
+- a. zur Deckung seiner aus dem Sicherstellungsverfahren angefallenen Kosten;
+- b. zur Verwendung gemäss § 6d Absatz 7, wenn das KIGA gemäss § 6a Absatz 1 das zuständige Kontrollorgan ist;
+- c. zur Überweisung an das gemäss § 6a Absatz 5 zuständige Kontrollorgan zur Verwendung gemäss § 6c Absatz 8 und § 6d Absatz 3.
+
+###### § 6f \* Delegation von kantonalen Aufgaben
+
+<sup>1</sup> Der Regierungsrat kann geeigneten Dritten Vollzugsaufgaben aus diesem Gesetz und die damit allenfalls verbundenen Verfügungskompetenzen übertragen.
+
+###### § 6g \* Datenschutz und Datenbekanntgabe
+
+<sup>1</sup> Die am Vollzug dieses Gesetzes beteiligten Personen und Stellen sind bezüglich aller Feststellungen, die sie in Ausübung ihrer Tätigkeit machen, zur Verschwiegenheit verpflichtet.
+
+<sup>2</sup> Sie bearbeiten gemäss den einschlägigen Datenschutzbestimmungen Daten von Betrieben und Personen und tauschen diese untereinander aus.
 
 ###### § 7 Eignungskriterien
 
@@ -252,11 +410,21 @@ beschliesst:[^2]
 
 ###### § 22 Ausschreibungsunterlagen
 
-<sup>1</sup> Die Ausschreibungsunterlagen müssen alle wesentlichen Angaben enthalten. Die für den Zuschlag massgebenden Kriterien müssen in der Reihenfolge ihrer Bedeutung und entsprechend ihrer Gewichtung aufgeführt sein.
+<sup>1</sup> Die Ausschreibungsunterlagen müssen alle wesentlichen Angaben und insbesondere im Bereich des Bauhaupt- und Baunebengewerbes den Hinweis auf die Nachzahlungspflicht, die mögliche Auferlegung einer Konventionalstrafe sowie Sicherstellung und Verwendung des Sicherstellungsrückbehaltes enthalten. Die für den Zuschlag massgebenden Kriterien müssen in der Reihenfolge ihrer Bedeutung und entsprechend ihrer Gewichtung aufgeführt sein. \*
+
+<sup>1<sup>bis</sup></sup> Die Auftraggebenden bzw. Beschaffungsstellen sind im Bereich des Bauhaupt- und Baunebengewerbes verpflichtet, in den Ausschreibungsunterlagen festzuhalten, dass die Bestimmungen nach den §§ 5, 6, 6a, 6c, 6d und 6e eingehalten werden müssen. Weiter ist in den Ausschreibungsunterlagen festzuhalten, dass diese Bestimmungen auch bei der Weitervergabe von Aufträgen an Dritte durch die Anbietenden eingehalten werden müssen. \*
 
 <sup>2</sup> Werden während der Eingabefrist Ausschreibungsunterlagen geändert, so müssen alle Anbieterinnen und Anbieter gleichzeitig und rechtzeitig darüber informiert werden.
 
 <sup>3</sup> Für die Ausschreibungsunterlagen kann eine kostendeckende Gebühr verlangt werden. Die Höhe ist in der Ausschreibung bekanntzugeben.
+
+###### § 22a \* Vertrag mit den Auftragnehmenden
+
+<sup>1</sup> Die Auftraggebenden bzw. Beschaffungsstellen sind im Bereich des Bauhaupt- und Baunebengewerbes verpflichtet, im Vertrag mit den Auftragnehmenden auf die Nachzahlungspflicht, die mögliche Auferlegung einer Konventionalstrafe sowie Sicherstellung und Verwendung des Sicherstellungsrückbehaltes hinzuweisen.
+
+<sup>2</sup> Sie halten im Bereich des Bauhaupt- und Baunebengewerbes zudem im Vertrag mit den Auftragnehmenden fest, dass die Bestimmungen nach den §§ 5, 6, 6a, 6c, 6d und 6e eingehalten werden müssen.
+
+<sup>3</sup> Wenn Auftragnehmende Aufträge an Dritte weitervergeben, haben diese im Vertrag mit Dritten ebenfalls festzuhalten, dass die Bestimmungen nach den §§ 5, 6, 6a, 6c, 6d und 6e eingehalten werden müssen.
 
 ###### § 23 Angebote
 
@@ -282,7 +450,9 @@ beschliesst:[^2]
 
 <sup>5</sup> Alle am Verfahren beteiligten Anbieterinnen und Anbieter können darin Einsicht nehmen.
 
-<sup>6</sup> Die Angebote werden nach einheitlichen Kriterien geprüft.
+<sup>5<sup>bis</sup></sup> Bei Beschaffungen stellen die Auftraggebenden bzw. Beschaffungsstellen eine Kopie des Protokolls gemäss Absatz 4 dem KIGA zu. \*
+
+<sup>6</sup> Die Angebote werden nach einheitlichen Kriterien geprüft. Auf Hinweis des zuständigen Kontrollorgans hin haben die Auftraggebenden bzw. Beschaffungsstellen zudem das Vorliegen von Ausschlussgründen im Besonderen zu überprüfen. \*
 
 ###### § 25 Verhandlungsverbot
 
@@ -388,34 +558,124 @@ beschliesst:[^2]
 
 ###### § 35 Übergangsbestimmung
 
-<sup>1</sup> Dieses Gesetz gilt für alle Aufträge, die nach seinem Inkrafttreten[^3] ausgeschrieben und vergeben werden.
+<sup>1</sup> Dieses Gesetz gilt für alle Aufträge, die nach seinem Inkrafttreten[^5] ausgeschrieben und vergeben werden.
 
 ###### § 36 Aufhebung bisherigen Rechtes
 
-<sup>1</sup> Der Landratsbeschluss betreffend das Submissionswesen vom 22. August 1887[^4] wird aufgehoben.
+<sup>1</sup> Der Landratsbeschluss betreffend das Submissionswesen vom 22. August 1887[^6] wird aufgehoben.
 
-<sup>2</sup> Die Bestimmung von § 44 Absatz 2 Ziffer c des Gesetzes vom 16. Dezember 1993 über die Verfassungs- und Verwaltungsprozessordnung[^5] wird aufgehoben.
+<sup>2</sup> Die Bestimmung von § 44 Absatz 2 Ziffer c des Gesetzes vom 16. Dezember 1993 über die Verfassungs- und Verwaltungsprozessordnung[^7] wird aufgehoben.
 
 GS 33.1062
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/1066)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1068)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 03.06.1999 | 01.02.2000 | Erlass | Erstfassung | GS 33.1062 |
+| 21.05.2015 | 01.12.2015 | § 1a | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 2 Abs. 1 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 2 Abs. 3 | aufgehoben | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 2 Abs. 4 | aufgehoben | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 4 | Titel geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 4 Abs. 1 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 4 Abs. 2 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 4 Abs. 3, Bst. a. | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 4 Abs. 3, Bst. b. | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 4 Abs. 4 | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 4 Abs. 5 | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 4a | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 4b | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | Titel 2 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 | Titel geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 1 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 2 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 2, Bst. a. | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 2, Bst. b. | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 2, Bst. c. | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 2, Bst. d. | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 2, Bst. e. | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 3 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 4 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 5 Abs. 5 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6 Abs. 1 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6 Abs. 2 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6 Abs. 3 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6 Abs. 4 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6 Abs. 5 | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6 Abs. 6 | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6a | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6b | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6c | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6d | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6e | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6f | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 6g | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 22 Abs. 1 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 22 Abs. 1<sup>bis</sup> | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 22a | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 24 Abs. 5<sup>bis</sup> | eingefügt | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | § 24 Abs. 6 | geändert | GS 2015.079 |
+| 21.05.2015 | 01.12.2015 | Anhang 1 | Name und Inhalt geändert | GS 2015.079 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 03.06.1999 | 01.02.2000 | Erstfassung | GS 33.1062 |
+| § 1a | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 2 Abs. 1 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 2 Abs. 3 | 21.05.2015 | 01.12.2015 | aufgehoben | GS 2015.079 |
+| § 2 Abs. 4 | 21.05.2015 | 01.12.2015 | aufgehoben | GS 2015.079 |
+| § 4 | 21.05.2015 | 01.12.2015 | Titel geändert | GS 2015.079 |
+| § 4 Abs. 1 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 4 Abs. 2 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 4 Abs. 3, Bst. a. | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 4 Abs. 3, Bst. b. | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 4 Abs. 4 | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 4 Abs. 5 | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 4a | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 4b | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| Titel 2 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 5 | 21.05.2015 | 01.12.2015 | Titel geändert | GS 2015.079 |
+| § 5 Abs. 1 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 5 Abs. 2 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 5 Abs. 2, Bst. a. | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 5 Abs. 2, Bst. b. | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 5 Abs. 2, Bst. c. | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 5 Abs. 2, Bst. d. | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 5 Abs. 2, Bst. e. | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 5 Abs. 3 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 5 Abs. 4 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 5 Abs. 5 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 6 Abs. 1 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 6 Abs. 2 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 6 Abs. 3 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 6 Abs. 4 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 6 Abs. 5 | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 6 Abs. 6 | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 6a | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 6b | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 6c | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 6d | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 6e | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 6f | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 6g | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 22 Abs. 1 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| § 22 Abs. 1<sup>bis</sup> | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 22a | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 24 Abs. 5<sup>bis</sup> | 21.05.2015 | 01.12.2015 | eingefügt | GS 2015.079 |
+| § 24 Abs. 6 | 21.05.2015 | 01.12.2015 | geändert | GS 2015.079 |
+| Anhang 1 | 21.05.2015 | 01.12.2015 | Name und Inhalt geändert | GS 2015.079 |
 
 [^1]: SGS 100, GS 29.276
 [^2]: In der Volksabstimmung vom 26. September 1999 angenommen.
-[^3]: Vom Regierungsrat am 25. Januar 2000 auf den 1. Februar 2000 in Kraft gesetzt.
-[^4]: GS –, SGS 420.1
-[^5]: GS 31.847, SGS 271
+[^3]: SR 151.1
+[^4]: SGS 815, GS 2014.016
+[^5]: Vom Regierungsrat am 25. Januar 2000 auf den 1. Februar 2000 in Kraft gesetzt.
+[^6]: GS –, SGS 420.1
+[^7]: GS 31.847, SGS 271
