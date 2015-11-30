@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.472"
 title: "Verordnung über die Führung des Grundbuches"
 lang: "de"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/80712/de"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/80714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16337"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 212.472
 Verordnung über die Führung des
 Grundbuches
-Vom 26. September 1995 (Stand 1. April 2015)
+Vom 26. September 1995 (Stand 1. Dezember 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf die Artikel 5 Absatz 1, 949 Absatz 2 und 953 des Schweizerischen Zivilgesetzbuches (ZGB)1), auf Artikel 52 des Schlusstitels zum ZGB sowie auf §§ 10 Absatz 2 und 297 Absatz 3 des Gesetzes über die Einführung
@@ -28,8 +28,9 @@ vom 23. September 2011 (GBV)3).*
 2
 Beide Verordnungen gelten für die Führung des eidgenössischen und des
 kantonalen Grundbuches (§ 398 des Gesetzes vom 10. Dezember 1911
-betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10.
-Dezember 19074) (aEG ZGB)), soweit für das kantonale Grundbuch nicht etwas anderes bestimmt wird.
+betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom
+10. Dezember 19074) (aEG ZGB)), soweit für das kantonale Grundbuch nicht
+etwas anderes bestimmt wird.
 
 2. Aufnahme der Grundstücke und Anlage des
 Hauptbuches
@@ -153,8 +154,8 @@ von Amtes wegen die Eintragung des Pfandrechtes in den anderen Grundbuchkreisen 
 § 14
 Zinsfussvermerk
 1
-Für die nach dem alten Civilgesetzbuch für den Kanton Solothurn vom 26.
-Februar 18911) eingetragenen Grundpfandrechte bedarf es einer Aufnahme des vereinbarten Zinsfusses ins Grundbuch nicht.
+Für die nach dem alten Civilgesetzbuch für den Kanton Solothurn vom
+26. Februar 18911) eingetragenen Grundpfandrechte bedarf es einer Aufnahme des vereinbarten Zinsfusses ins Grundbuch nicht.
 § 15
 Meldewesen
 1
@@ -276,8 +277,7 @@ elektronisch zu erfassen.*
 
 § 27
 
-Zugriff im Abrufverfahren, Datenbezug, Meldewesen (Art. 28, 29
-und 30 GBV)*
+Zugriff im Abrufverfahren, Datenbezug, Meldewesen, Entzug Berechtigung (Art. 28, 29 und 30 GBV)*
 1
 Das Finanzdepartement bewilligt den Zugriff auf die Daten des informatisierten Grundbuchs im elektronischen Abrufverfahren. Das Finanzdepartement schliesst mit den Zugriffberechtigten eine Vereinbarung nach Art. 29
 der Grundbuchverordnung des Bundesrates vom 23. September 2011
@@ -296,6 +296,11 @@ SR 211.432.1.
 5
 
 212.472
+4
+
+Werden die bezogenen Daten missbräuchlich verwendet, so entzieht das
+Finanzdepartement die Zugriffsberechtigung mittels beschwerdefähiger
+Verfügung (Art. 30 Abs. 3 GBV).*
 § 28
 Meldung von Änderungen (Art. 15 GBV)*
 1
@@ -343,7 +348,7 @@ Bundesgenehmigung der Änderung vom 6. November 2006 am 3. Januar
 
 GS 75, 152 (BGS 212.471.1).
 GS 79, 197 (BGS 212.473.71).
-AS 1995, 14ff.
+AS 1995, 14 ff.
 
 212.472
 * Änderungstabelle - Nach Beschluss
@@ -635,6 +640,7 @@ Element
 20.10.2014
 20.10.2014
 20.10.2014
+15.09.2015
 
 01.05.2012
 01.04.2015
@@ -642,6 +648,7 @@ Element
 01.04.2015
 01.04.2015
 01.04.2015
+01.12.2015
 
 § 28 Abs. 1
 § 6 Abs. 1
@@ -649,6 +656,13 @@ Element
 § 11 Abs. 1
 § 13 Abs. 1
 § 21 Abs. 1, a)
+§ 27
+
+15.09.2015
+
+01.12.2015
+
+§ 27 Abs. 4
 
 8
 
@@ -671,6 +685,9 @@ aufgehoben
 geändert
 geändert
 geändert
+Sachüberschrift
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2012, 3
@@ -689,6 +706,8 @@ GS 2014, 45
 GS 2014, 45
 GS 2014, 45
 GS 2014, 45
+GS 2015, 47
+GS 2015, 47
 
 212.472
 * Änderungstabelle - Nach Artikel
@@ -978,19 +997,28 @@ Inkrafttreten
 01.01.2007
 01.05.2012
 
+§ 27
+
+15.09.2015
+
+01.12.2015
+
 § 27 Abs. 1
 § 27 Abs. 1
 § 27 Abs. 2
+§ 27 Abs. 4
 § 28
 
 06.11.2006
 23.01.2012
 23.01.2012
+15.09.2015
 23.01.2012
 
 01.01.2007
 01.05.2012
 01.05.2012
+01.12.2015
 01.05.2012
 
 § 28 Abs. 1
@@ -1014,9 +1042,12 @@ aufgehoben
 aufgehoben
 Sachüberschrift
 geändert
+Sachüberschrift
 geändert
 geändert
 geändert
+geändert
+eingefügt
 Sachüberschrift
 geändert
 geändert
@@ -1031,7 +1062,9 @@ GS 2012, 3
 GS 2012, 3
 GS 2012, 3
 GS 2012, 3
+GS 2015, 47
 GS 2012, 3
 GS 2012, 3
+GS 2015, 47
 GS 2012, 3
 GS 2012, 3
