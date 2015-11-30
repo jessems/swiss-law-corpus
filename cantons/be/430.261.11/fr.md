@@ -1,32 +1,42 @@
 ---
 jurisdiction: "BE"
 number: "430.261.11"
-title: "Standardvorsorgereglement der Bernischen Lehrerversicherungskasse"
+title: "Reglemente der Bernischen Lehrerversicherungskasse (BLVK)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/116190/fr"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/242690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21217"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-430.261.11
-18 juin 2014
+Règlements de la Caisse d'assurance du corps enseignant bernois (CACEB)
 
-Règlement
-de prévoyance standard de la Caisse d'assurance du corps
-enseignant bernois (RPst-CACEB)
-Conformément à l'article 5 de la loi sur les publications officielles, le présent acte législatif est publié dans
-le Recueil officiel des lois bernoises sous la forme d'un renvoi. Il remplace le règlement de prévoyance du
-4 mai 2005 sur les prestations et cotisations de la Caisse d'assurance du corps enseignant bernois (RPCACEB; RSB 430.261.11).
-Il peut être obtenu à l'adresse suivante:
+du 17.11.2015 (état au 01.12.2015)
+
+Conformément à l’article 5 de la loi sur les publications officielles[^1], les actes législatifs promulgués par les organes de la Caisse d'assurance du corps enseignant bernois (CACEB) sont publiés dans le Recueil officiel des lois bernoises sous la forme d’un renvoi collectif.
+
+Ces actes législatifs peuvent être obtenus à l’adresse suivante:
+
 Caisse d'assurance du corps enseignant bernois (CACEB)
-Unterdorfstrasse 5
-Case postale
-3072 Ostermundigen
-Il est également disponible sur internet à l'adresse suivante:
-http://www.blvk.ch
 
-,
-Appendice
-18.6.2014 R
-ROB 15–13; en vigueur dès le 1. 1. 2015
+Unterdorfstrasse 5
+
+Case postale
+
+3072 Ostermundigen
+
+Ils sont également disponibles sur Internet à l'adresse suivante: http://www.blvk.ch
+
+Tableau des modifications par date de décision
+
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 17.11.2015 | 01.12.2015 | Texte législatif | première version | 15-101 |
+
+Tableau des modifications par disposition
+
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 17.11.2015 | 01.12.2015 | première version | 15-101 |
+
+[^1]: RSB 103.1
