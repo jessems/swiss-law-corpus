@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/583"
 title: "Verordnung des VBS vom 14. September 2012 über die Gebühren des Bundesamts für Sport (GebV-BASPO)"
 short: "GebV-BASPO"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/583/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-583-20121001-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/583/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-583-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Verordnung des VBS
 415.013
 
 (GebV-BASPO)
-vom 14. September 2012 (Stand am 1. Oktober 2012)
+vom 14. September 2012 (Stand am 1. Dezember 2015)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz
 und Sport (VBS),
 gestützt auf Artikel 80 Absatz 1 der Sportförderungsverordnung
 vom 23. Mai 20121 (SpoFöV),
 verordnet:
+
 Art. 1
 
 Gegenstand
@@ -84,7 +85,7 @@ SR 172.041.1
 
 415.013
 
-Bewegung und Sport
+Sport und Bewegung
 
 g.
 
@@ -165,7 +166,7 @@ Ausmass als beansprucht, unabhängig von der effektiven Nutzungsdauer oder Nutzu
 
 SR 172.045.103
 
-Gebühren des Bundesamts für Sport
+Gebühren des Bundesamts für Sport. V des VBS
 
 Art. 8
 
@@ -200,9 +201,9 @@ SR 415.0
 
 415.013
 
-Bewegung und Sport
+Sport und Bewegung
 
-Anhang
+Anhang6
 (Art. 6 Abs. 1)
 Gebühr in Franken
 
@@ -214,8 +215,7 @@ Exklusive Schwimmbadbenutzung
 (je nach Ausmass der Nutzung)
 Kleinbus, ohne Treibstoff (je nach Typ)
 Sachentransportanhänger und Bootsanhänger
-Fahrrad, Kanu, Surfbrett und andere
-Sportgeräte
+Fahrrad, Kanu, Surfbrett und andere Sportgeräte
 Audiovisuelle Geräte und Anlagen
 
 max. 45 je Person/Tag
@@ -246,39 +246,36 @@ Mittagessen (je nach Angebot)
 Abendessen (je nach Angebot)
 Lunchpaket (je nach Angebot)
 
-6–14
-12–21
-10–18
-7–10
-
-je Person
-je Person
-je Person
-je Person
+6–14 je Person
+12–21 je Person
+10–18 je Person
+7–10 je Person
 
 4. Aus- und Weiterbildung
 Anmeldung zur Eignungsabklärung Bachelorstudiengang der EHSM
 Unterkunft anlässlich Eignungsabklärung
 Anmeldung zum Masterstudium und zu Nachdiplomstudiengängen der EHSM
 Semestergebühr EHSM (Bachelor- und Masterstudiengänge)
-Semestergebühren EHSM für Studierende nach
-Artikel 61 Absatz 2 SpoFöV
+Anmeldung als Hörerin oder Hörer zu Lehrveranstaltungen der EHSM
+6
 
 4
 
 100
 40 je Person/Nacht
-100 je Studiengang
+100 e Studiengang
 900
-2000
+50 je 1 ECTS-Punkt
+
+Bereinigt gemäss Ziff. I der V des VBS vom 26. Okt. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4139).
 
 415.013
 
-Gebühren des Bundesamts für Sport
+Gebühren des Bundesamts für Sport. V des VBS
 
 Gebühr in Franken
 
-Anmeldung als Hörerin oder Hörer zu Lehrveranstaltungen der EHSM
 Nachdiplomstudiengänge CAS, DAS, MAS
 (auf der Grundlage der Kosten- und Leistungsrechnung)
 Prüfungsgebühr in Studiengängen der EHSM
@@ -297,7 +294,8 @@ Weiterbildungsangebote Trainerbildung
 Äquivalenzprüfung von ausländischen Diplomen
 der Trainerbildung
 Kurse und Module der Kaderbildung J+S/ESA,
-die vom BASPO durchgeführt werden; Tagespauschale (Unterricht, Unterkunft, Verpflegung)
+Tagespauschale für Unterricht, Unterkunft, Verpflegung und Transporte innerhalb der Kurse und
+Module (je nach Umfang und Aufwand)
 Übrige Aus- und Weiterbildungsangebote
 (je nach Umfang und Aufwand)
 Handbuch J+S
@@ -309,8 +307,7 @@ Leihmaterial J+S
 
 Einheit
 
-50 je 1 ECTSPunkt
-600–1000 je 1 ECTSPunkt
+600–1000 je 1 ECTS-Punkt
 100 je Studiengang
 50
 250 je Kurswoche
@@ -320,7 +317,8 @@ Einheit
 4000 je Ausbildungsgang
 150–250 je Kurstag
 250 je Diplom
-40 je Kurstag
+40–140 je Kurstag
+
 50–250 je Kurstag
 50 je Exemplar
 35 je Exemplar
@@ -338,18 +336,21 @@ Testbesprechung in der Gruppe
 80 je Person/Test
 150 je Person/Test
 
+Ausdauertest – Labortest
+Laktatstufentest
+
+175 je Person/Test
+
 5
 
 415.013
 
-Bewegung und Sport
+Sport und Bewegung
 
 Gebühr in Franken
 
 Einheit
 
-Ausdauertest – Labortest
-Laktatstufentest
 Laktatstufentest mit Gewöhnung grosses
 Laufband
 Kapazitätstest (sportartspezifisch mit Laktatmessung)
@@ -358,15 +359,10 @@ Laktatstufentest (Submax) und VO2max-Test
 Blutvolumenmessung
 Blutvolumenmessung 2 x innerhalb 1 Jahr
 
-175
-300
-230
-380
-
-je Person/Test
-je Person/Test
-je Person/Test
-je Person/Test
+175 je Person/Test
+300 je Person/Test
+230 je Person/Test
+380 je Person/Test
 
 Krafttests
 Muskelleistungstest
@@ -375,29 +371,11 @@ Dropjump
 Isokinetik
 Grundkrafttest
 
-240
-150
-100
-125
-80
-
-je Person/Test
-je Person/Test
-je Person/Test
-je Person/Test
-je Person/Test
-
-40
-40
-30
-140
-350
-
-je Person/Test
-je Person/Test
-je Person/Test
-je Person/Test
-je Person/Test
+240 je Person/Test
+150 je Person/Test
+100 je Person/Test
+125 je Person/Test
+80 je Person/Test
 
 Schnelligkeitstests
 40-Meter-Sprint
@@ -407,9 +385,14 @@ Optojump
 Speedpackage (40 m-Sprint, Opto-, Drop- und
 Quattrojump)
 
-175 je Person/Test
 275 je Person/Test
 175 je Person/Test
+
+40 je Person/Test
+40 je Person/Test
+30 je Person/Test
+140 je Person/Test
+350 je Person/Test
 
 6. Sportmedizin
 Präventive, sportmedizinische Untersuchungen
@@ -419,11 +402,6 @@ Sportärztliche Untersuchung
 Muskuloskelettale Untersuchung (Physiotherapeut/in)
 Medizinische Sprechstunde
 Problemorientierte diagnostische und therapeutische Intervention
-Zusatzuntersuchungen Labor
-Kleines Sportlabor
-Grosses Sportlabor
-
-6
 
 300 je Person
 200 je Person
@@ -431,18 +409,29 @@ Grosses Sportlabor
 
 gemäss
 Tarmed-Tarif
+
+Zusatzuntersuchungen Labor
+Kleines Sportlabor
+Grosses Sportlabor
+
 75
 150
-
-415.013
-
-Gebühren des Bundesamts für Sport
-
-Gebühr in Franken
 
 EKG
 Ruhe-EKG
 Belastungs-EKG
+
+50
+150
+
+6
+
+415.013
+
+Gebühren des Bundesamts für Sport. V des VBS
+
+Gebühr in Franken
+
 Fettmessung (Anthropometrie mittels 7-PunkteMethode, inkl. Besprechung)
 7. Sportphysiotherapie
 Grundkrafttest Rumpf
@@ -454,8 +443,6 @@ Massage
 
 Einheit
 
-50
-150
 50
 
 80 je Person/Test
@@ -478,12 +465,13 @@ Aufbereitung und Gestaltung)
 Bilddateien (je nach Weiterverwendung zu kommerziellen oder nicht kommerziellen Zwecken)
 Ersatzbadge
 
-6
+7
 
 max. 5 je Stunde
-gemäss Gebührenverordnung
+gemäss Gebüh
+renverordnung
 Publikationen
-vom 23. November 20056
+vom 23. November 20057
 1–150 je Seite
 
 0,5–20 je Megabyte
@@ -497,4 +485,4 @@ SR 172.041.11
 
 8
 
-Bewegung und Sport
+Sport und Bewegung

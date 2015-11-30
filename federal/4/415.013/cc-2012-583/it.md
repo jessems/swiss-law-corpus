@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/583"
 title: "Ordinanza del DDPS del 14 settembre 2012 sugli emolumenti dell'Ufficio federale dello sport (OEm UFSPO)"
 short: "OEm UFSPO"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/583/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-583-20121001-it-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/583/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-583-20151201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ sugli emolumenti dell’Ufficio federale dello sport
 415.013
 
 (OEm UFSPO)
-del 14 settembre 2012 (Stato 1° ottobre 2012)
+del 14 settembre 2012 (Stato 1° dicembre 2015)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport (DDPS),
 visto l’articolo 80 capoverso 1 dell’ordinanza del 23 maggio 20121 sulla promozione
 dello sport (OPSpo),
 ordina:
+
 Art. 1
 
 Oggetto
@@ -68,10 +69,6 @@ e.
 partecipazione ad attività didattiche, esami e ripetizione di esami della
 SUFSM;
 
-f.
-
-partecipazione a cicli di formazione della formazione degli allenatori;
-
 RU 2012 4901
 1
 RS 415.01
@@ -85,6 +82,10 @@ RS 172.041.1
 415.013
 
 Sport e attività fisica
+
+f.
+
+partecipazione a cicli di formazione della formazione degli allenatori;
 
 g.
 
@@ -161,14 +162,13 @@ Prenotazione di servizi
 
 Per poter accedere alle prestazioni di cui all’articolo 3 lettere a, b, c, j e k è necessaria la prenotazione. Le prestazioni sono considerate come fruite nella misura in cui
 sono state prenotate, indipendentemente dalla durata o intensità di fruizione effettive.
-
 4
 
 2
 
 RS 172.045.103
 
-Emolumenti dell’Ufficio federale dello sport
+Emolumenti dell’Ufficio federale dello sport. O del DDPS
 
 Art. 8
 
@@ -203,7 +203,7 @@ RS 415.0
 
 Sport e attività fisica
 
-Allegato
+Allegato6
 (art. 6 cpv. 1)
 Emolumento
 in franchi
@@ -271,10 +271,10 @@ bachelor alla SUFSM
 Alloggio durante le prove attitudinali
 Iscrizione al corso di master e ai cicli di studio
 post diploma della SUFSM
-Tassa d’iscrizione semestrale alla SUFSM
-(cicli di studi di bachelor e di master)
-Tassa d’iscrizione semestrale alla SUFSM per
-studenti ai sensi dell’art. 61 cpv. 2 OPSpo
+Tassa d’iscrizione semestrale alla SUFSM (cicli
+di studi di bachelor e di master)
+
+6
 
 4
 
@@ -282,15 +282,19 @@ studenti ai sensi dell’art. 61 cpv. 2 OPSpo
 40 a persona/notte
 100 per ciclo di studi
 900
-2000
+
+Aggiornato dal n. I dell’O del DDPS del 26 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4139).
 
 415.013
 
-Emolumenti dell’Ufficio federale dello sport
+Emolumenti dell’Ufficio federale dello sport. O del DDPS
 
 Emolumento
 in franchi
 
+Tassa d’iscrizione semestrale alla SUFSM per
+studenti ai sensi dell’art. 61 cpv. 2 OPSpo
 Iscrizione come uditore alle attività didattiche
 della SUFSM
 Cicli di studi post diploma CAS, DAS, MAS
@@ -300,8 +304,8 @@ Rinuncia/ mancata presentazione a esami e
 verifiche delle competenze nei cicli di studi e
 nelle formazioni della SUFSM
 Cicli di studi complementari per diplomati delle
-alte scuole pedagogiche; forfait settimanale
-(corsi, vitto e alloggio)
+alte scuole pedagogiche; forfait settimanale (corsi,
+vitto e alloggio)
 Valutazione dell’equivalenza di diplomi universitari
 Ciclo di formazione allenatore di sport di prestazione con attestato professionale federale
 Ciclo di formazione allenatore di sport di punta
@@ -312,26 +316,29 @@ richiesti)
 Valutazione dell’equivalenza di diplomi esteri
 della formazione degli allenatori
 Corsi e moduli della formazione dei quadri
-G+S/ESA organizzati dall’UFSPO; forfait
-giornaliero (corsi, vitto e alloggio)
-Altre offerte di formazione e perfezionamento
-(a seconda della durata e del lavoro richiesti)
+G+S/ESA; forfait giornaliero per corsi, vitto,
+alloggio e trasporti nel quadro dei corsi e dei
+moduli (a seconda della durata e del lavoro
+richiesti)
+Altre offerte di formazione e perfezionamento (a
+seconda della durata e del lavoro richiesti)
 Manuale G+S
 Manuale ESA
-Manuale G+S Sport di campo/Trekking,
-se ritirato presso le associazioni giovanili
-incaricate della formazione dei quadri
+Manuale G+S Sport di campo/Trekking, se
+ritirato presso le associazioni giovanili incaricate
+della formazione dei quadri
 Materiale G+S in prestito
 
 unità
 
+2000
 50 ogni punto ETCS
 600–1000 ogni punto ETCS
 100 a seconda dei cicli
 di studio
 50
-250 per settimana
-di corso
+250 per settimana di
+corso
 50 a diploma
 2500 a seconda dei cicli
 di formazione
@@ -339,21 +346,13 @@ di formazione
 di formazione
 150–250 per giorno di corso
 250 a diploma
-40 per giorno di corso
+40–140 per giorno di corso
+
 50–250 per giorno di corso
 50 a esemplare
 35 a esemplare
 25 a esemplare
 0,60 al chilo (lordo)
-
-5. Diagnostica delle prestazioni
-Test della resistenza – test sul campo (gruppi a partire da 8 persone)
-Test Conconi
-50 a persona/test
-Test a 4 step (con lattato)
-80 a persona/test
-Discussione del test in gruppo
-150 a persona/test
 
 5
 
@@ -364,15 +363,25 @@ Sport e attività fisica
 Emolumento
 in franchi
 
+unità
+
+5. Diagnostica delle prestazioni
+Test della resistenza – test sul campo (gruppi a partire da 8 persone)
+Test Conconi
+50 a persona/test
+Test a 4 step (con lattato)
+80 a persona/test
+Discussione del test in gruppo
+150 a persona/test
 Test della resistenza – esami di laboratorio
 Test incrementale del lattato
 Test incrementale del lattato con acclimatazione,
 su ergometro a nastro
 Test della capacità (specifico per lo sport praticato con analisi del lattato)
-Test del VO2max (protocollo ridotto specifico
-per lo sport praticato
-Test incrementale del lattato (submax) e test
-del VO2max
+Test del VO2max (protocollo ridotto specifico per
+lo sport praticato
+Test incrementale del lattato (submax) e test del
+VO2max
 Misurazione del volume sanguigno
 Misurazione del volume sanguigno 2 x in 12 mesi
 Test della forza
@@ -388,8 +397,6 @@ Tapping-Test
 Optojump
 Pacchetto velocità (scatto sui 40 metri Opto-,
 Drop- e Quattrojump)
-
-unità
 
 175 a persona/test
 275 a persona/test
@@ -428,26 +435,23 @@ Consultazione con un medico dello sport, ECG,
 piccolo esame
 Consultazione con un medico dello sport
 Visita muscolo scheletrica (fisioterapista)
-Consultazione medica
-Intervento diagnostico o terapeutico in presenza
-di un problema specifico
 
 6
 
 300 a persona
 200 a persona
 150 a persona
-secondo
-tariffa
-Tarmed
 
 415.013
 
-Emolumenti dell’Ufficio federale dello sport
+Emolumenti dell’Ufficio federale dello sport. O del DDPS
 
 Emolumento
 in franchi
 
+Consultazione medica
+Intervento diagnostico o terapeutico in presenza
+di un problema specifico
 Esami di laboratorio complementari
 Piccolo esame
 Grande esame
@@ -459,6 +463,9 @@ metodo dei sette punti, inclusa consultazione)
 
 unità
 
+secondo
+tariffa
+Tarmed
 75
 150
 50
@@ -485,26 +492,26 @@ massimo 3 giorni
 Parcheggio
 Pubblicazioni nei formati A5 e A4
 
-Pubblicazioni diverse dai formati A4 e A5, fino
-al formato A0 al massimo (a seconda del formato,
+Pubblicazioni diverse dai formati A4 e A5, fino al
+formato A0 al massimo (a seconda del formato,
 della qualità della carta, del colore, del lavoro
 necessario per la presentazione grafica e l’impaginazione)
-Immagini digitalizzate (in funzione dell’uso,
-se a fini commerciali o non commerciali)
+Immagini digitalizzate (in funzione dell’uso, se a
+fini commerciali o non commerciali)
 Badge sostitutivo
-
-6
+7
 
 max. 5 all’ora
 come da ordinanza
 del 23 novembre
-20056 sugli emolumenti per le pubblicazioni
+20057 sugli emolumenti per le pubblicazioni
 1–150 a pagina
 
 0,5–20 a megabyte
 30
 
-RS 172.041.11
+[RU 2005 5433. RU 2014 4329 art. 8]. Vedi ora l’O del 19 nov. 2014 sugli emolumenti
+per le pubblicazioni (RS 172.041.11).
 
 7
 
