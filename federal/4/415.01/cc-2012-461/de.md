@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Verordnung vom 23. Mai 2012 über die Förderung von Sport und Bewegung (Sportförderungsverordnung, SpoFöV)"
 short: "SpoFöV"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20141001-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 415.01
 
 (Sportförderungsverordnung, SpoFöV)
-vom 23. Mai 2012 (Stand am 1. Oktober 2014)
+vom 23. Mai 2012 (Stand am 1. Dezember 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Sportförderungsgesetz vom 17. Juni 20111 (SpoFöG),
@@ -192,7 +192,7 @@ J+S Angebote den folgenden Nutzergruppen zu:
 
 3
 
-SR 935.91; BBl 2010 8971
+SR 935.91
 
 3
 
@@ -200,19 +200,15 @@ SR 935.91; BBl 2010 8971
 
 Sport und Bewegung
 
-a.
-
-J+S-Angebote der NG 1 sind Angebote von Sportvereinen oder ähnlich
-funktionierenden Organisationen, die eine J+S-Sportart mit Kindern oder
-Jugendlichen im Rahmen von Kursen regelmässig, zielgerichtet und unter
-Anleitung in einer beständigen Gruppe üben und anwenden.
-
+a.4 J+S-Angebote der NG 1 sind Angebote von Sportvereinen oder ähnlich
+funktionierenden Organisationen, die eine oder mehrere J+S-Sportarten mit
+Kindern oder Jugendlichen im Rahmen von Kursen regelmässig, zielgerichtet und unter Anleitung in einer beständigen Gruppe üben und anwenden.
 b.
 
 J+S-Angebote der NG 2 sind Angebote nach Buchstabe a, deren Regelmässigkeit jedoch abhängig ist von den äusseren Bedingungen, namentlich von
 Wind, Wasser oder Schnee.
 
-c.4 J+S-Angebote der NG 3 sind Angebote von Jugendverbänden und -vereinen,
+c.5 J+S-Angebote der NG 3 sind Angebote von Jugendverbänden und -vereinen,
 die darin bestehen, dass Kinder oder Jugendliche im Rahmen von Lagern zu
 Spiel und Sport und zur Pflege der sozialen Aspekte angeleitet werden.
 d.
@@ -233,7 +229,7 @@ J+S-Angebote der NG 6 sind Angebote von Kantonen, Gemeinden, Sportverbänden, Sp
 1. in J+S-Sportarten, denen aufgrund der Teilnehmerzahlen nur eine geringe Bedeutung zukommt,
 2. für besondere Fördermassnahmen nach Artikel 22 Absatz 4.
 
-g.5 J+S-Angebote der NG 7 sind Angebote von nationalen Sportverbänden in
+g.6 J+S-Angebote der NG 7 sind Angebote von nationalen Sportverbänden in
 den J+S-Sportarten, die die zusätzlichen Kriterien für die J+S-Nachwuchsförderung erfüllen. Die Arbeit mit den Kindern oder Jugendlichen besteht im
 Rahmen von J+S-Kursen aus dem zielgerichteten Üben und Anwenden einer
 J+S-Sportart unter Anleitung in einer beständigen Gruppe in drei unterschiedlichen Leistungsstufen.
@@ -243,9 +239,12 @@ für die NG 7 fest.
 
 4
 5
+6
 
 4
 
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
 Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
 (AS 2014 2841).
 Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
@@ -341,14 +340,15 @@ Art. 12
 Organisatoren der Kaderbildung
 
 1 Organisatoren der Kaderbildung sind das BASPO oder die Kantone.
-2 Das BASPO kann Sport- und Jugendverbände, Fachorganisationen von Sportleite-
+2 Das BASPO kann Sport- und Jugendverbände, Fachorganisationen von Sportlei-
 
-rinnen und -leitern sowie Bildungsinstitutionen mit der Kaderbildung betrauen.
+terinnen und -leitern, Bildungsinstitutionen und das Heer mit der Kaderbildung
+betrauen.7
 3 Es erlässt Weisungen zur Kaderbildung.
-4 Die
+4 Das VBS legt eine von den Teilnehmerinnen und Teilnehmern zu entrichtende
 
-Organisatoren der Kaderbildung verlangen von den Teilnehmerinnen und
-Teilnehmern eine angemessene Kostenbeteiligung.
+angemessene Kostenbeteiligung fest. Angebote der Kaderbildung, die vom Heer
+durchgeführt werden, sind kostenlos.8
 
 5. Abschnitt: J+S-Kader
 Art. 13
@@ -357,10 +357,8 @@ Kader
 
 1 Das J+S-Kader umfasst alle Personen mit einer Anerkennung als:
 
-a.
-
-J+S-Leiterin oder -Leiter;
-
+a.9 J+S-Leiterin oder -Leiter, einschliesslich der Anerkennung als J+S-Leiterin
+oder -Leiter Schulsport;
 b.
 
 J+S-Coach;
@@ -373,9 +371,35 @@ d.
 
 J+S-Expertin oder -Experte.
 
+1bis Soweit
+
+diese Verordnung oder untergeordnete Verordnungen nichts anderes
+vorsehen, gelten die Bestimmungen für J+S-Leiterinnen und -Leiter gleichermassen
+für J+S-Leiterinnen und -Leiter Schulsport.10
 2 Wer die entsprechende Ausbildung erfolgreich absolviert hat, kann als J+S-Kader-
 
 mitglied anerkannt werden. Das BASPO erteilt die Anerkennung auf Antrag des
+
+7
+8
+9
+10
+
+6
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
+
+Sportförderungsverordnung
+
+415.01
+
 Organisators der Kaderbildung. Es kann in begründeten Fällen vom Antrag abweichen.
 3 Die Anerkennung ist alle zwei Jahre zu erneuern. Dazu muss die betreffende
 
@@ -394,13 +418,7 @@ nen Angebote der Kaderbildung Rahmenlehrpläne zur Verfügung.
 
 a.
 
-6
-
 für die einzelnen Kaderfunktionen Spezialisierungen sowie themenspezifische Weiterbildungen vorsehen;
-
-Sportförderungsverordnung
-
-415.01
 
 b.
 
@@ -441,7 +459,13 @@ J+S-Coaches
 J+S-Coaches vertreten ihren Organisator gegenüber den kantonalen Amtsstellen für
 J+S und gegenüber dem BASPO. Sie sind die administrativen Leiterinnen und Leiter
 der J+S-Angebote ihrer Organisation.
+
+7
+
+415.01
 Art. 18
+
+Sport und Bewegung
 
 J+S-Nachwuchstrainerinnen und -trainer
 
@@ -465,11 +489,6 @@ dahin, wenn die Weiterbildungspflicht nicht erfüllt wird.
 Anerkennung kann wiedererlangt werden, wenn die Weiterbildungspflicht
 innert vier Jahren erfüllt wird. Für Personen, deren Anerkennung mehr als vier Jahre
 weggefallen ist, kann das BASPO Wiedereinstiegsmodule vorsehen.
-7
-
-415.01
-
-Sport und Bewegung
 
 3 Fällt die Anerkennung eines J+S-Kadermitglieds während eines laufenden J+S-
 
@@ -489,8 +508,7 @@ darauf abgestützten Ausführungsbestimmungen festgelegten Verpflichtungen verst
 
 b.
 
-die Eignung des Kadermitglieds zur Ausübung seiner Aufgabe wegfällt;
-oder
+die Eignung des Kadermitglieds zur Ausübung seiner Aufgabe wegfällt; oder
 
 c.
 
@@ -501,6 +519,12 @@ der kantonalen Amtsstelle für J+S aufgrund eines zerrütteten Vertrauensverhäl
 
 keit des Kadermitglieds mit Auflagen verbinden.
 3 In leichteren Fällen kann es eine Verwarnung aussprechen.
+
+8
+
+Sportförderungsverordnung
+
+415.01
 
 6. Abschnitt: Beitragsgewährung
 Art. 22
@@ -539,12 +563,6 @@ unterstützen, auch wenn diese die spezifischen Voraussetzungen nach Artikel 8
 Absätze 1 und 2 nicht erfüllen.
 5 Bewilligungsinstanzen sind:
 
-8
-
-Sportförderungsverordnung
-
-415.01
-
 a.
 
 für Angebote der NG 1, 2, 3 und 5 sowie für Angebote von Gemeinden in
@@ -575,8 +593,19 @@ c.
 
 der Nutzergruppe;
 
-cbis.6 der Sportart;
+cbis.11 der Sportart;
+
+11
+
+Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
+(AS 2014 2841).
+
+9
+
+415.01
 d.
+
+Sport und Bewegung
 
 der Leistungsstufe der Teilnehmerinnen und Teilnehmer sowie der Ausbildungsqualifikation der J+S-Nachwuchstrainerinnen und -trainer bei Angeboten der NG 7.
 
@@ -609,17 +638,6 @@ Durchführung der J+S-Angebote. Sie beträgt höchstens 10 Prozent der Gesamtsum
 2 Zuschläge nach Artikel 23 Absätze 2 und 3 werden für die Berechnung der Ge-
 
 samtsumme nicht berücksichtig. Bei Angeboten der NG 7 richtet sich die Berechnung nach der tiefsten Leistungsstufe und Ausbildungsqualifikation.
-6
-
-Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
-(AS 2014 2841).
-
-9
-
-415.01
-
-Sport und Bewegung
-
 3 Das VBS legt den Umfang der Beiträge fest.
 4 Keine Beiträge werden ausgerichtet, wenn Angestellte einer kantonalen Amtsstelle
 für J+S oder des BASPO die J+S-Coach-Funktion im Rahmen ihrer dienstlichen
@@ -648,6 +666,12 @@ Art. 27
 Kürzung und Verweigerung der Beiträge
 
 1 Das BASPO kann einem Organisator die Beiträge kürzen oder verweigern, wenn:
+
+10
+
+Sportförderungsverordnung
+
+415.01
 
 a.
 
@@ -678,13 +702,6 @@ Art. 28
 1 Das BASPO beschafft die für die Ausbildung erforderlichen Lehrmittel oder gibt
 
 diese selbst heraus und gibt sie entgeltlich oder unentgeltlich ab.
-
-10
-
-Sportförderungsverordnung
-
-415.01
-
 2 Es kann Ausbildungskurse für Personen durchführen, die sich in den Kantonen
 
 oder in privaten Organisationen mit den Belangen von J+S befassen.
@@ -694,7 +711,7 @@ dung zur Verfügung stellen sowie Sachleistungen anbieten.
 4 Es kann Teilnehmerinnen und Teilnehmern der Kaderbildung Vergünstigungen für
 
 die Reise mit dem öffentlichen Verkehr zu den Aus- und Weiterbildungen ausrichten.
-5 …7
+5 …12
 
 8. Abschnitt: Weitere organisatorische Bestimmungen
 Art. 29
@@ -705,6 +722,17 @@ Durchführung
 
 dig ist. Sie stellen insbesondere die notwendige Infrastruktur sowie die finanziellen
 und die personellen Ressourcen zur Verfügung.
+12
+
+Aufgehoben durch Ziff. I der V vom 20. Aug. 2014, mit Wirkung seit 1. Okt. 2014
+(AS 2014 2841).
+
+11
+
+415.01
+
+Sport und Bewegung
+
 2 Sie fördern J+S aktiv durch eine angemessene Promotion.
 3 Das Bundesamt für Bauten und Logistik (BBL) besorgt bei Bedarf und in Abspra-
 
@@ -723,7 +751,8 @@ vor Ort durchgeführt werden.
 ergreifen die erforderlichen Massnahmen und erstatten dem BASPO Bericht.
 4 Das BASPO hat die Gesamtaufsicht über die Durchführung der J+S-Angebote und
 
-die Kaderbildung.
+die Angebote der Kaderbildung. Es kann J+S-Expertinnen und -Experten beauftragen, J+S-Angebote und Angebote der Kaderbildung einer Qualitätskontrolle zu
+unterziehen.13
 Art. 31
 
 Zusammenarbeit des BASPO mit Kantonen und Verbänden
@@ -735,18 +764,6 @@ zuständig sind, sowie mit den Sport- und Jugendverbänden und den weiteren Orga
 2 Es berät mit ihnen Fragen der Weiterentwicklung, Planung und Durchführung von
 
 J+S-Angeboten und der Kaderbildung.
-
-7
-
-Aufgehoben durch Ziff. I der V vom 20. Aug. 2014, mit Wirkung seit 1. Okt. 2014
-(AS 2014 2841).
-
-11
-
-415.01
-
-Sport und Bewegung
-
 3 Das BASPO betreibt einen regelmässigen Informations- und Erfahrungsaustausch
 
 mit den Kantonen und den interessierten schweizerischen Verbänden und Institutionen. Es hört sie vor wichtigen Entscheiden an.
@@ -765,7 +782,18 @@ Personen im Erwachsenenalter leiten.
 3 Das BASPO richtet im Rahmen der bewilligten Kredite den Organisatoren der
 
 Kaderbildung Beiträge aus. Das VBS legt die Beiträge und das Verfahren fest.
+13
+
+12
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
+
+Sportförderungsverordnung
+
 Art. 33
+
+415.01
 
 Kader
 
@@ -781,9 +809,9 @@ Art. 34
 
 Kaderbildung
 
-1 Das VBS regelt die Zulassung zur Kaderbildung sowie die erforderliche Weiterbil-
+1 Das VBS regelt die Zulassung zur Kaderbildung und die erforderliche Weiterbil-
 
-dung zum Erhalt der Anerkennung.
+dung zum Erhalt und zur Wiedererlangung der Anerkennung.14
 2 Es legt die Dauer und die Inhalte der Aus- und Weiterbildungen fest.
 
 Art. 35
@@ -791,21 +819,13 @@ Art. 35
 Pflichten
 
 Die ESA-Kaderpersonen setzen in ihrer Tätigkeit die Grundsätze des fairen und
-sicheren Sports sowie das Leitbild von ESA um. Sie treffen die erforderlichen
-Massnahmen zur Verhinderung von Unfällen.
+sicheren Sports sowie das Leitbild von ESA um. Sie treffen die erforderlichen Massnahmen zur Verhinderung von Unfällen.
 Art. 36
 
 ESA-Leiterinnen und -Leiter
 
 ESA-Leiterinnen und -Leiter können Sportangebote für Erwachsene leiten. Ausgeschlossen sind Aktivitäten in Sportarten nach Artikel 7 Absatz 2 Buchstaben a und c.
-
-12
-
-Sportförderungsverordnung
-
 Art. 37
-
-415.01
 
 Organisatoren der Aus- und Weiterbildung von ESA-Leiterinnen
 und ESA-Leitern
@@ -827,6 +847,18 @@ ESA-Expertinnen und -Experten aus und erfüllen dabei die ihnen durch diese Vero
 2 Organisator der Aus- und Weiterbildung der ESA-Expertinnen und -Experten ist
 
 das BASPO.
+
+14
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
+
+13
+
+415.01
+
+Sport und Bewegung
+
 3 Es kann Organisatoren nach Artikel 37 Absatz 1 durch Vereinbarung beiziehen
 
 oder sie mit der Aus- und Weiterbildung beauftragen.
@@ -843,9 +875,8 @@ Wegfall und Entzug von Anerkennungen
 Kalenderjahres nach ihrer Ausstellung oder nach der letzten bestandenen Weiterbildung; sie fällt dahin, wenn die Weiterbildungspflicht nicht erfüllt wird.
 2 Die
 
-Anerkennung kann wiedererlangt werden, wenn die Weiterbildungspflicht
-innert vier Jahren erfüllt wird. Personen, deren Anerkennung mehr als vier Jahre
-weggefallen ist, kann ein Wiedereinstiegsmodul angeboten werden.
+Anerkennung kann wiedererlangt werden, wenn ein Weiterbildungskurs
+erfolgreich absolviert wird.15
 
 3 Das BASPO entzieht die Anerkennung von Kadermitgliedern bei:
 
@@ -864,14 +895,8 @@ Art. 40
 
 Sport- und Bewegungsaktivitäten der gesamten Bevölkerung, namentlich während
 der Ausbildung, am Arbeitsplatz, in der Freizeit und im Alter. Es kann öffentliche
-
-13
-
-415.01
-
-Sport und Bewegung
-
-und private Organisationen unterstützen, die im Sinne der Ziele von Artikel 1 SpoFöG tätig sind.
+und private Organisationen unterstützen, die im Sinne der Ziele von Artikel 1
+SpoFöG tätig sind.
 2 Es kann Kantonen, Gemeinden, Sportverbänden oder Veranstaltern von Sportver-
 
 anstaltungen Angestellte für besondere Aufgaben zur Verfügung stellen.
@@ -886,6 +911,16 @@ rung, Entwicklung und Unterstützung des Schweizer Sports.
 sondere die Geld-, Dienst- und Sachleistungen des Bundes an den Dachverband
 sowie deren Weiterleitung an die nationalen Sportverbände regelt.
 3 Die Bundesbeiträge sind bestimmt:
+15
+
+14
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
+
+Sportförderungsverordnung
+
+415.01
 
 a.
 
@@ -919,8 +954,6 @@ Nationales Sportanlagenkonzept
 menarbeit mit den betroffenen Bundesstellen mindestens alle vier Jahre.
 2 Das Konzept zeigt auf:
 
-14
-
 a.
 
 die Ziele der Förderpolitik des Bundes;
@@ -940,10 +973,6 @@ die Realisierungsprioritäten und die Kostenfolgen;
 e.
 
 den Umsetzungsstand.
-
-Sportförderungsverordnung
-
-415.01
 
 3 Allfällige Mittel zur Ausrichtung von Finanzhilfen werden dem Parlament mit
 
@@ -971,6 +1000,13 @@ Erstellung neuer und an die Erweiterung bestehender fester Sportanlagen. Sie bet
 
 wenn diese den Bedürfnissen des jeweiligen nationalen Sportverbandes besser
 entsprechen als eine ortsfeste Anlage.
+
+15
+
+415.01
+
+Sport und Bewegung
+
 3 Für die Ausrichtung der Finanzhilfen müssen folgende Voraussetzungen erfüllt
 
 sein:
@@ -1003,12 +1039,6 @@ Fachstelle Sportanlagen
 Das BASPO führt eine Fachstelle Sportanlagen, die Empfehlungen hinsichtlich
 Planung, Bau, Ausrüstung und Betrieb von Sportanlagen erarbeitet und Dritte diesbezüglich berät.
 
-15
-
-415.01
-
-Sport und Bewegung
-
 2. Titel: Bildung und Forschung
 1. Kapitel: Sport in der Schule
 1. Abschnitt: Allgemeine Bestimmungen
@@ -1029,6 +1059,12 @@ Sportunterricht mit berücksichtigen.
 2 Der Sportunterricht wird erfasst vom Bildungsmonitoring, das Bund und Kantone
 
 gemeinsam durchführen.
+
+16
+
+Sportförderungsverordnung
+
+415.01
 
 2. Abschnitt:
 Sportunterricht an obligatorischen Schulen und an Mittelschulen
@@ -1068,19 +1104,13 @@ Die Kantone sorgen dafür, dass den Lehrpersonen Sport ein stufenspezifischer
 Lehrplan Sport zur Verfügung steht. Das BASPO arbeitet diesbezüglich inhaltliche
 Empfehlungen aus.
 
-16
-
-Sportförderungsverordnung
-
-415.01
-
 3. Abschnitt: Sportunterricht an Berufsfachschulen
 Art. 51
 
 Obligatorium
 
-Für Lernende der zwei- bis vierjährigen beruflichen Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 20028 ist der regelmässige Sportunterricht an
-den Berufsfachschulen obligatorisch.
+Für Lernende der zwei- bis vierjährigen beruflichen Grundbildung nach dem Berufsbildungsgesetz vom 13. Dezember 200216 ist der regelmässige Sportunterricht
+an den Berufsfachschulen obligatorisch.
 Art. 52
 
 Umfang
@@ -1089,9 +1119,18 @@ Umfang
 
 a.
 
+16
+
 bei schulischem Unterricht von weniger als 520 Jahreslektionen allgemeinbildendenden und berufskundlichen Unterrichts: zusätzlich zu diesem Unterricht mindestens 40 Jahreslektionen Sportunterricht;
 
+SR 412.10
+
+17
+
+415.01
 b.
+
+Sport und Bewegung
 
 bei schulischem Unterricht von 520 oder mehr Jahreslektionen allgemeinbildenden und berufskundlichen Unterrichts: zusätzlich zu diesem Unterricht
 mindestens 80 Jahreslektionen Sportunterricht.
@@ -1099,9 +1138,10 @@ mindestens 80 Jahreslektionen Sportunterricht.
 2 Bei schulisch organisierter Grundbildung umfasst der Sportunterricht pro Schuljahr
 
 mindestens 80 Lektionen.
-3 Das Staatsekretariat für Bildung, Forschung und Innovation (SBFI)9 legt die An-
+3 Das
 
-zahl Lektionen in den Verordnungen über die beruflichen Grundbildungen fest.
+Staatsekretariat für Bildung, Forschung und Innovation (SBFI)17 legt die
+Anzahl Lektionen in den Verordnungen über die beruflichen Grundbildungen fest.
 4 Die Schullehrpläne regeln die Verteilung der Lektionen. Pro Tag werden höchstens
 
 vier Sportlektionen an die Mindestzahlen nach den Absätzen 1 und 2 angerechnet.
@@ -1124,19 +1164,6 @@ Qualifizierung der Lernenden
 Die Berufsfachschulen stellen sicher, dass im Sportunterricht pro Schuljahr mindestens eine Qualifizierung der Lernenden stattfindet und dass die Qualifizierung
 ausgewiesen wird.
 
-8
-9
-
-SR 412.10
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-
-17
-
-415.01
-
-Sport und Bewegung
-
 2. Kapitel: Eidgenössische Hochschule für Sport
 1. Abschnitt: Stellung und Aufgaben
 Art. 55
@@ -1154,6 +1181,10 @@ Hochschulangehörige
 
 1 Angehörige der EHSM sind:
 
+17
+
+18
+
 a.
 
 die Rektorin oder der Rektor;
@@ -1161,6 +1192,13 @@ die Rektorin oder der Rektor;
 b.
 
 die Mitglieder der Studienleitung;
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+Sportförderungsverordnung
+
+415.01
 
 c.
 
@@ -1215,12 +1253,6 @@ Trainerlehrgänge.
 
 2 Sie kann insbesondere folgende Ausbildungsgänge und Kurse anbieten:
 
-18
-
-Sportförderungsverordnung
-
-415.01
-
 a.
 
 Ausbildungsmodule für Sportstudierende der universitären Hochschulen und
@@ -1249,6 +1281,12 @@ Art. 59
 Dienstleistungen
 
 Die EHSM erbringt sportwissenschaftliche Dienstleistungen.
+
+19
+
+415.01
+
+Sport und Bewegung
 
 2. Abschnitt: Studien- und Ausbildungsgänge
 Art. 60
@@ -1281,20 +1319,10 @@ Bachelor- und Masterstudiengänge Sport
 1 Die Bachelor-Studiengänge bereiten die Studierenden auf eine berufliche Tätigkeit
 
 im Bereich Sport vor. Sie umfassen eine Studienleistung von 180 Kreditpunkten
-nach den Bologna-Richtlinien vom 4. Dezember 200310.
+nach den Bologna-Richtlinien vom 4. Dezember 200318.
 2 Die Masterstudiengänge bauen auf den Bachelor-Studiengängen der EHSM auf.
 
 Sie umfassen eine Studienleistung von 90–120 Kreditpunkten nach den BolognaRichtlinien.
-10
-
-SR 414.205.1
-
-19
-
-415.01
-
-Sport und Bewegung
-
 3 Die Absolventinnen und Absolventen können folgende geschützte Titel führen:
 
 a.
@@ -1316,6 +1344,17 @@ führen.
 6 Das VBS regelt die Ausrichtung der Studiengänge, die Anforderungen an die
 
 Abschlüsse und die Studiendauer.
+
+18
+
+20
+
+SR 414.205.1
+
+Sportförderungsverordnung
+
+415.01
+
 7 Das BASPO kann Vorschriften über die Organisation der Studiengänge, die Aus-
 
 bildungsinhalte der einzelnen Studiengänge und die Durchführung der Kompetenznachweise erlassen.
@@ -1325,8 +1364,7 @@ Weiterbildungsstudiengänge
 
 1 Die EHSM kann Weiterbildungsstudiengänge mit Weiterbildungszertifikat (Certi-
 
-ficate of Advanced Studies in [Bezeichnung der Vertiefungsrichtung]), Weiterbildungsdiplom (Diploma of Advanced Studies in [Bezeichnung der Vertiefungsrichtung]) oder mit Weiterbildungsmasterdiplom (Master of Advanced Studies in
-[Bezeichnung der Vertiefungsrichtung]) anbieten.
+ficate of Advanced Studies in [Bezeichnung der Vertiefungsrichtung]), Weiterbildungsdiplom (Diploma of Advanced Studies in [Bezeichnung der Vertiefungsrichtung]) oder mit Weiterbildungsmasterdiplom (Master of Advanced Studies in [Bezeichnung der Vertiefungsrichtung]) anbieten.
 2 Zu den Weiterbildungsstudiengängen werden Personen zugelassen, die über einen
 
 Hochschulabschluss verfügen.
@@ -1344,24 +1382,13 @@ Verfügung von Qualifikationen
 
 eines Kompetenznachweises nicht einverstanden, so erlässt das BASPO auf ihr oder
 sein Verlangen eine Verfügung, sofern die Voraussetzungen von Artikel 5 des
-Verwaltungsverfahrensgesetzes vom 20. Dezember 196811 erfüllt sind.
+Verwaltungsverfahrensgesetzes vom 20. Dezember 196819 erfüllt sind.
 2 Die Studienleitung erläutert der oder dem Studierenden die Ergebnisse vorgängig.
 3 Die
 
 Abschlussqualifikationen der Bachelor- und der Masterstudien sowie der
 übrigen Ausbildungen werden mit Verfügung eröffnet.
-
-11
-
-20
-
-SR 172.021
-
-Sportförderungsverordnung
-
 Art. 65
-
-415.01
 
 Disziplinarrecht an der EHSM
 
@@ -1390,6 +1417,8 @@ die Hausordnung des BASPO verletzen.
 
 2 Disziplinarmassnahmen sind:
 
+19
+
 a.
 
 der Verweis;
@@ -1398,6 +1427,14 @@ b.
 
 der Verweis mit Androhung des Ausschlusses von Lehrveranstaltungen,
 Kursen und Prüfungen;
+
+SR 172.021
+
+21
+
+415.01
+
+Sport und Bewegung
 
 c.
 
@@ -1447,18 +1484,7 @@ Allgemeines
 
 1 Das BASPO beteiligt sich an der forschungspolitischen Planung und Koordination
 
-nach dem Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 198312.
-
-12
-
-SR 420.1
-
-21
-
-415.01
-
-Sport und Bewegung
-
+nach dem Forschungs- und Innovationsförderungsgesetz vom 7. Oktober 198320.
 2 Es erarbeitet ein Forschungskonzept für eine Dauer von jeweils vier Jahren. Das
 
 Konzept berücksichtigt die Forschungsstrategie der EHSM.
@@ -1480,7 +1506,19 @@ Forschungsbeiträge
 
 1 Das VBS kann auf Gesuch hin und im Rahmen der bewilligten Kredite öffent-
 
-lichen oder privaten Forschungsinstitutionen Beiträge ausrichten für die Durchführung von Forschungsprojekten, die einen engen Bezug zu aktuellen Fragen der
+lichen oder privaten Forschungsinstitutionen Beiträge ausrichten für die Durchfüh-
+
+20
+
+22
+
+SR 420.1
+
+Sportförderungsverordnung
+
+415.01
+
+rung von Forschungsprojekten, die einen engen Bezug zu aktuellen Fragen der
 Sportpolitik und der Sportförderung haben.
 2 Die Beiträge werden in der Regel für höchstens drei Jahre gewährt und belaufen
 
@@ -1509,14 +1547,7 @@ Sportverbände.
 2 Es kann Sportschulen bis zur Sekundarstufe II unterstützen, die neben der schuli-
 
 schen Ausbildung den Nachwuchsleistungssport in besonderer Weise fördern.
-
-22
-
-Sportförderungsverordnung
-
 Art. 72
-
-415.01
 
 Internationale Sportanlässe und -kongresse
 
@@ -1546,6 +1577,12 @@ einen internationalen Verband oder einen internationalen Organisator vergeben.
 e.
 
 Der Sportverband, in dessen Sportart der Anlass stattfindet, trifft im Zusammenhang mit dem Sportanlass besondere Fördermassnahmen.
+
+23
+
+415.01
+
+Sport und Bewegung
 
 2 Der Beitrag beträgt höchstens die Hälfte des anrechenbaren Betrags, den Kantone
 
@@ -1590,12 +1627,6 @@ fung von Doping.
 
 Ausbildung, Beratung, Dokumentation, Forschung und Information sowie die Massnahmen nach Artikel 20 Absatz 3 SpoFöG zu ergreifen, und es unterstützt deren
 Kontrolltätigkeit durch Finanzhilfen.
-23
-
-415.01
-
-Sport und Bewegung
-
 3 Es schliesst mit der Institution nach Absatz 1 einen Leistungsvertrag ab und be-
 
 zeichnet darin die zu erfüllenden Aufgaben im Einzelnen und die Abgeltung für die
@@ -1612,6 +1643,8 @@ Verbotene Mittel und Methoden
 
 1 Verbotene Dopingmittel im Sinne von Artikel 19 Absatz 3 SpoFöG sind:
 
+24
+
 a.
 
 die im Anhang aufgeführten Stoffe;
@@ -1624,7 +1657,11 @@ c.
 
 die Salze, Ester und Ether der optischen Isomere; und
 
+Sportförderungsverordnung
+
 d.
+
+415.01
 
 Präparate, die diese Stoffe enthalten.
 
@@ -1660,9 +1697,6 @@ Anforderungen an die Dopingkontrollen
 1 Die nationale Agentur zur Bekämpfung von Doping erstellt jedes Jahr einen Test-
 
 plan. Darin legt sie fest:
-
-24
-
 a.
 
 die Anzahl der Kontrollen;
@@ -1676,11 +1710,7 @@ c.
 
 die Aufteilung auf Trainings- und auf Wettkampfkontrollen;
 
-Sportförderungsverordnung
-
 d.
-
-415.01
 
 das Jahresprogramm.
 
@@ -1699,7 +1729,13 @@ welche die zum Eingriff erforderlichen Kenntnisse im Rahmen einer Berufsausbildu
 5 Die Verfahren, das Material und der Transport ins Analyselabor müssen dem
 
 internationalen Standard entsprechen.
+
+25
+
+415.01
 Art. 77
+
+Sport und Bewegung
 
 Analyse und Verwendung der Analyseresultate
 
@@ -1753,11 +1789,6 @@ die Angaben zu den sichergestellten Doping-, Betäubungs- oder Heilmitteln;
 f.
 
 die Verhörprotokolle;
-25
-
-415.01
-
-Sport und Bewegung
 
 g.
 
@@ -1775,6 +1806,8 @@ bekämpfen.
 
 2 Sie dürfen die Informationen nur weitergeben, wenn dadurch:
 
+26
+
 a.
 
 die Persönlichkeitsrechte Dritter nicht beeinträchtigt werden; und
@@ -1783,6 +1816,10 @@ b.
 
 der Zweck der Strafuntersuchung nicht gefährdet wird.
 
+Sportförderungsverordnung
+
+415.01
+
 5. Titel: Vollzug
 Art. 79
 
@@ -1790,7 +1827,7 @@ Verfahren zur Ausrichtung von Finanzhilfen
 
 Unter Vorbehalt widersprechender Bestimmungen in Artikel 32 SpoFöG sowie
 abweichender Bestimmungen in den Artikeln 22–26 dieser Verordnung sind die
-Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 199013
+Bestimmungen des 3. Kapitels des Subventionsgesetzes vom 5. Oktober 199021
 anwendbar.
 Art. 80
 
@@ -1816,42 +1853,51 @@ Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 1.
-13
-14
 
-26
-
-Verordnung vom 21. Oktober 198714 über die Förderung von Turnen und
+Verordnung vom 21. Oktober 198722 über die Förderung von Turnen und
 Sport;
-
-SR 616.1
-[AS 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
-2002 723 Anhang 2 Ziff. 2 4003, 2004 4593, 2005 257, 2006 4705 Ziff. II 28, 2007 4297
-5823 Ziff. I 3, 2011 5227 Ziff. I 4.2]
-
-Sportförderungsverordnung
-
-415.01
 
 2.
 
-Verordnung vom 14. Juni 197615 über Turnen und Sport an Berufsschulen;
+Verordnung vom 14. Juni 197623 über Turnen und Sport an Berufsschulen;
 
 3.
 
-Verordnung vom 21. Oktober 198716 über die Turn- und Sportlehrerausbildung an Hochschulen;
+Verordnung vom 21. Oktober 198724 über die Turn- und Sportlehrerausbildung an Hochschulen;
 
 4.
 
-Verordnung vom 17. Oktober 200117 über die Mindestanforderungen bei der
+Verordnung vom 17. Oktober 200125 über die Mindestanforderungen bei der
 Durchführung von Dopingkontrollen.
 
 Art. 82
 
 Änderung bisherigen Rechts
 
-…18
+…26
+21
+22
+
+23
+24
+25
+26
+
+SR 616.1
+[AS 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
+2002 723 Anhang 2 Ziff. 2 4003, 2004 4593, 2005 257, 2006 4705 Ziff. II 28, 2007 4297
+5823 Ziff. I 3, 2011 5227 Ziff. I 4.2]
+[AS 1976 1403, 1998 1822 Art. 24 Abs. 1 Bst. e]
+[AS 1987 1464, 1996 2243 Ziff. I 22 3021]
+[AS 2001 2971, 2007 1469 Anhang 4 Ziff. 6]
+Die Änderungen können unter AS 2012 3967 konsultiert werden.
+
+27
+
+415.01
 Art. 83
+
+Sport und Bewegung
 
 Übergangsbestimmungen
 
@@ -1863,44 +1909,44 @@ haben, werden nach bisherigem Recht zu Ende geführt und abgerechnet.
 
 nen haben, werden ab Inkraftsetzung dieser Verordnung nach den neuen Bestimmungen durchgeführt. Das BASPO kann mit den Organisatoren Vereinbarungen
 über eine pauschalisierte Unterstützung abschliessen. Diese Vereinbarungen haben
-Gültigkeit bis längstens zum 30. September 201419.
+Gültigkeit bis längstens zum 30. September 201427.
 3 Der Rahmenlehrplan nach Artikel 53 ist innert zwei Jahren nach Inkrafttreten
 
 dieser Verordnung zu erlassen. Die Lehrpläne Sport sind innert zwei Jahren nach
 Inkrafttreten des Rahmenlehrplans zu erlassen.
-Art. 83a20
+Art. 83a28
 
 Übergangsbestimmung zur Änderung vom 20. August 2014
 
 Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember
 2015 gültig.
+Art. 83b29
+
+Übergangbestimmung zur Änderung vom 11. September 2015
+
+Die Vereinbarungen nach Artikel 83 Absatz 2 sind längstens bis zum 31. Dezember
+2019 gültig.
 Art. 84
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2012 in Kraft.
 
-15
-16
-17
-18
-19
-20
+27
+28
+29
 
-[AS 1976 1403, 1998 1822 Art. 24 Abs. 1 Bst. e]
-[AS 1987 1464, 1996 2243 Ziff. I 22 3021]
-[AS 2001 2971, 2007 1469 Anhang 4 Ziff. 6]
-Die Änderungen können unter AS 2012 3967 konsultiert werden.
+28
+
 S. auch: Art. 83a.
 Eingefügt durch Ziff. I der V vom 20. Aug. 2014, in Kraft seit 1. Okt. 2014
 (AS 2014 2841).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 3701).
 
-27
+Sportförderungsverordnung
 
 415.01
-
-Sport und Bewegung
-
 Anhang
 (Art. 74)
 
@@ -1910,14 +1956,14 @@ I. Verbotene Mittel
 Pharmakologisch wirksame Substanzen, die nachfolgend nicht aufgeführt sind und
 die nicht durch eine staatliche Gesundheitsbehörde für die therapeutische Anwendung beim Menschen zugelassen sind, wie Arzneimittel aus präklinischen oder
 klinischen Entwicklungen, zurückgezogene Arzneimittel, Designer-Drogen, Veterinärprodukte.
+
 2. Anabolika und andere anabol wirkende Substanzen
 a. Exogene anabol-androgene Steroide
 1-Androstendiol (5-androst-1-en-3β,17β-diol), 1-Androstendion (5-androst-1en-3,17-dion), Bolandiol (estr-4-en-3β,17β-diol), Bolasteron, Boldenon, Boldion
 (androsta-1,4-dien-3,17-dion), Calusteron, Clostebol, Danazol (17-ethynyl-17βhydroxyandrost-4-eno[2,3-d]isoxazol), Dehydrochlormethyltestosteron (4-chloro17β-hydroxy-17-methylandrosta-1,4-dien-3-on), Desoxymethyltestosteron (17methyl-5-androst-2-en-17β-ol), Drostanolon, Ethylestrenol (19-nor-17-pregn-4en-17-ol), Fluoxymesteron, Formebolon, Furazabol (17β-hydroxy-17-methyl5-androstano[2,3-c]-furazan),
 Gestrinon,
 4-Hydroxytestosteron
-(4,17βdihydroxy-androst-4-en-3-on), Mestanolon, Mesterolon, Metenolon, Methandienon (17β-hydroxy-17-methylandrosta-1,4-dien-3-on), Methandriol, Methasteron
-(2,17-dimethyl-5-androstan-3-on-17β-ol), Methyldienolon (17β-hydroxy-17methylestra-4,9-dien-3-on), Methyl-1-testosteron (17β-hydroxy-17-methyl-5androst-1-en-3-on), Methylnortestosteron (17β-hydroxy-17-methylestr-4-en-3on), Methyltestosteron, Metribolon (Methyltrienolon 17β-hydroxy-17methylestra-4,9,11-trien-3-on), Miboleron, Nandrolon, 19-Norandrostendion
+(4,17βdihydroxy-androst-4-en-3-on), Mestanolon, Mesterolon, Metenolon, Methandienon (17β-hydroxy-17-methylandrosta-1,4-dien-3-on), Methandriol, Methasteron (2,17-dimethyl-5-androstan-3-on-17β-ol), Methyldienolon (17β-hydroxy17-methylestra-4,9-dien-3-on), Methyl-1-testosteron (17β-hydroxy-17-methyl5-androst-1-en-3-on), Methylnortestosteron (17β-hydroxy-17-methylestr-4-en3-on), Methyltestosteron, Metribolon (Methyltrienolon 17β-hydroxy-17methylestra-4,9,11-trien-3-on), Miboleron, Nandrolon, 19-Norandrostendion
 (estr-4-en-3,17-dion), Norboleton, Norclostebol, Norethandrolon, Oxabolon,
 Oxandrolon, Oxymesteron, Oxymetholon, Prostanozol (17β-hydroxy-5αandrostano[3,2-c]pyrazol), Quinbolon, Stanozolol, Stenbolon, 1-Testosteron (17βhydroxy-5-androst-1-en-3-on), Tetrahydrogestrinon (18a-homo-pregna-4,9,11trien-17β-ol-3-on), Trenbolon
 b. Endogene anabol androgene Steroide
@@ -1925,11 +1971,11 @@ Androstendiol (androst-5-en-3,17-diol), Androstendion (androst-4-en-3,17di
 c. Andere anabol wirkende Substanzen
 Clenbuterol, selektive Androgen-Rezeptor-Modulatoren (SARMs), Tibolon, Zeranol, Zilpaterol.
 
-28
-
-Sportförderungsverordnung
+29
 
 415.01
+
+Sport und Bewegung
 
 3. Erythropoiese stimulierende Substanzen
 Die folgenden Substanzen sowie ihre Releasingfaktoren:
@@ -1937,6 +1983,7 @@ Epoetin alfa, beta, delta, omega, theta, zeta und analoge rekombinante humane
 Erythropoetine, Darbepoetin alfa (dEPO), Methoxy-Polyethylenglycol-Epoetin beta,
 synonym PEG-Epoetin beta, Continuous Erythropoiesis Receptor Activator
 (CERA), Stabilisatoren des Hypoxie induzierten Faktors (HIF), Peginesatid (Hämatid).
+
 4. Wachstumshormone, insulinähnliche Wachstumsfaktoren und
 andere Wachstumsfaktoren
 Wachstumshormon HGH, Wachstumshormon-Releasingfaktoren (synonym Growth
@@ -1944,30 +1991,37 @@ Hormone Releasing Hormones (GHRH)), Wachstumshormon-Releasingpeptide,
 (synonym Growth Hormone Releasing Peptides (GHRP)), insulinähnliche Wachstumsfaktoren (z.B. IGF-1, IGF-1 Analoga), fibroblastische Wachstumsfaktoren der
 (FGF), hepatozytische Wachstumsfaktoren (HGF), Mechano-Wachstumsfaktoren
 (MGF), von Blutplättchen abstammende Wachstumsfaktoren (PDGF), endothelvaskuläre Wachstumsfaktoren (VEGF) sowie alle anderen Wachstumsfaktoren, die
-in Muskeln, Sehnen oder Bändern die Proteinsynthese beziehungsweise den Proteinabbau, die Gefässbildung, die Energienutzung, die Regenerationskapazität oder den
-Wechsel des Fasertyps beeinflussen.
+in Muskeln, Sehnen oder Bändern die Proteinsynthese beziehungsweise den Proteinabbau, die Gefässbildung, die Energienutzung, die Regenerationskapazität oder
+den Wechsel des Fasertyps beeinflussen.
+
 5. Gonadotropine
 Choriongonadotropin (HCG), Luteinisierendes Hormon (LH), Choriogonadotropin
 alfa, Lutropin alfa.
+
 6. Insulin
 Insulin
+
 7. Corticotropine
 Corticotropin, Tetracosactid.
+
 8. Aromatasehemmer
 Aminoglutethimid, Anastrozol, Androsta-1,4,6-trien-3,17-dion (Androstatriendion),
 4-Androsten-3,6,17 trion (6-oxo), Exemestan, Formestan, Letrozol, Testolacton.
+
 9. Selektive Östrogen-Rezeptor-Modulatoren (SERMs)
 Raloxifen, Tamoxifen, Toremifen.
+
 10. Antiöstrogen wirkende Substanzen
 Clomifen, Cyclofenil, Fulvestrant.
+
 11. Myostatinhemmer
 Stamulumab
 
-29
+30
+
+Sportförderungsverordnung
 
 415.01
-
-Sport und Bewegung
 
 12. Metabolische Modulatoren
 Agonisten der Peroxisom Proliferator aktivierte Rezeptoren δ (PPARδ) (z.B. GW
@@ -1979,12 +2033,19 @@ II. Verbotene Methoden
 Blutdoping, einschliesslich der Verwendung von autologem, homologem oder
 heterologem Blut oder Produkten auf der Basis von roten Blutzellen, unabhängig
 von deren Herkunft, sowie die künstliche Erhöhung der Sauerstoffaufnahme, des
-Sauerstofftransports oder der Sauerstoffabgabe namentlich durch Perfluorane,
-Efaproxiral (RSR13) und modifizierte Hämoglobinpräparate (z.B. auf Hämoglobin
+Sauerstofftransports oder der Sauerstoffabgabe namentlich durch Perfluorane, Efaproxiral (RSR13) und modifizierte Hämoglobinpräparate (z.B. auf Hämoglobin
 basierende Blut-Ersatzstoffe, mikrokapsulierte Hämoglobinprodukte).
+
 2. Chemische und physikalische Manipulation
 Verfälschung oder versuchte Verfälschung mit dem Ziel, die Integrität und Gültigkeit einer Dopingkontroll-Probe zu verändern.
+
 3. Gendoping
 Übertragung von Nukleinsäuren oder Nukleinsäurensequenzen und/oder die Verwendung von normalen oder genetisch modifizierten Zellen.
 
-30
+31
+
+415.01
+
+32
+
+Sport und Bewegung
