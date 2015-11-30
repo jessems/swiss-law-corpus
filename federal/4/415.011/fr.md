@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/462"
 title: "Ordonnance du DDPS du 25 mai 2012 sur les programmes et les projets d'encouragement du sport (OPESp)"
 short: "OPESp"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-462-20141001-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-462-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’encouragement du sport
 415.011
 
 (OPESp)
-du 25 mai 2012 (Etat le 1er octobre 2014)
+du 25 mai 2012 (Etat le 1er décembre 2015)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -101,16 +101,17 @@ entraînement, excursion ou compétition).
 
 Art. 3
 
-Sports
+Sports et disciplines3
 
 1 Il est possible de réaliser des offres J+S dans les sports énumérés dans l’annexe 1.
+1bis L’annexe 1a précise quels sports sont subdivisés en quelles disciplines.4
 2 Le sport Allround ne peut être proposé qu’aux enfants.
 3 Toute activité dans l’un des sports visés à l’art. 7, al. 2, OESp est interdite dans les
 
 offres J+S. Dans les cours et les camps de canoë-kayak J+S, les descentes en eaux
-vives sont autorisées, y compris celles qui sont effectuées sur des cours d’eau présentant un degré de difficulté supérieur à II conformément à l’annexe 3 de l’ordonnance du 30 novembre 2012 sur les activités à risque3, à condition que ces descentes
+vives sont autorisées, y compris celles qui sont effectuées sur des cours d’eau présentant un degré de difficulté supérieur à II conformément à l’annexe 3 de l’ordonnance du 30 novembre 2012 sur les activités à risque5, à condition que ces descentes
 soient dirigées par des personnes titulaires d’une reconnaissance de moniteur J+S
-Canoë-kayak valable et ayant suivi une formation continue spécifique.4
+Canoë-kayak valable et ayant suivi une formation continue spécifique.6
 
 Section 2
 
@@ -121,6 +122,15 @@ Art. 4
 Définition
 
 Un cours J+S comprend des activités dans les sports J+S, pratiquées régulièrement:
+
+2
+3
+4
+5
+6
+
+2
+
 a.
 
 sous la conduite de moniteurs J+S;
@@ -133,7 +143,20 @@ c.
 
 pendant une durée minimale déterminée.
 
+RS 830.1
+Nouvelle teneur selon le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
+Introduit par le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4119).
+RS 935.911
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2843).
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
 Art. 5
+
+415.011
 
 Nombre de participants et taille des groupes
 
@@ -141,24 +164,10 @@ Nombre de participants et taille des groupes
 
 J+S. L’Office fédéral du sport (OFSPO) peut accorder des dérogations à l’effectif
 minimum pour les cours du groupe d’utilisateurs 7.
+1bis Lorsque les activités d’un cours sont pratiquées en sous-groupes, chaque sousgroupe doit compter au moins trois enfants ou jeunes en âge de participer à J+S.7
 2 La taille des groupes est définie dans l’annexe 2.
 
-2
-3
-4
-
-2
-
-RS 830.1
-RS 935.911
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
-1er oct. 2014 (RO 2014 2843).
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
 Art. 6
-
-415.011
 
 Direction
 
@@ -169,7 +178,8 @@ l’annexe 2.
 
 2 Lorsque les activités d’un cours sont pratiquées en sous-groupes, chaque sous-
 
-groupe doit être dirigé par un moniteur J+S.
+groupe doit être dirigé par un moniteur J+S disposant de toutes les reconnaissances
+nécessaires pour diriger l’activité concernée.8
 Art. 7
 
 Camps d’entraînement
@@ -182,47 +192,37 @@ sieurs cours du même organisateur. Tous les enfants et les jeunes doivent parti
 3 Tout jour de camp doit comporter au moins deux unités d’activités J+S: une le
 
 matin et une l’après-midi, ou une le matin et une le soir, ou une l’après-midi et une
-le soir. Au total, les activités J+S doivent durer au moins quatre heures.5
+le soir. Au total, les activités J+S doivent durer au moins quatre heures.9
 4 Le jour d’arrivée et le jour de départ équivalent à un jour de camp s’ils totalisent à
 
 eux deux quatre heures d’activités J+S au moins.
 5 Les enfants et les jeunes qui participent seulement au camp d’entraînement ne sont
 
 pas pris en compte dans le calcul des subventions.
-Art. 8
+Art. 810
 
 Durée des cours et des activités pour les groupes
 d’utilisateurs 1, 4 et 5
 
-1 Dans les groupes d’utilisateurs 1, 4 et 5, un cours J+S comprend au minimum
+1 Pour les groupes d’utilisateurs 1, 4 et 5, la durée minimale d’un cours J+S est de
 
-15 semaines de cours sur une durée maximale de six mois et il inclut au moins
-quinze entraînements en douze semaines d’entraînement. Exceptionnellement,
-l’OFSPO peut autoriser des cours de plus courte durée.
-2 Dans les groupes d’utilisateurs 1 et 4, les entraînements durent au moins 60 minu-
+15 semaines calendaires; la durée maximale est d’une année.
+2 Un cours comprend au moins 15 entraînements, répartis sur au moins 12 semaines
 
-tes; dans le groupe d’utilisateurs 5, ils durent au moins 45 minutes.
-3 L’organisateur
+calendaires.
+7
+8
+9
+10
 
-ne peut comptabiliser, pour l’obtention de subventions, qu’une
-activité de 90 minutes par jour et par cours au maximum. Pour les camps d’entraînement, le maximum est fixé à 300 minutes par jour.
-Art. 9
-
-Durée des cours et des activités pour le groupe d’utilisateurs 2
-
-1 Dans le groupe d’utilisateurs 2, un cours J+S comprend au minimum 45 heures-
-
-participants.
-2 Le nombre d’heures-participants correspond au nombre total d’heures d’entraîne-
-
-ment de tous les participants au cours.
-3 Une activité dure au moins une heure. Le nombre d’heures comptabilisables pour
-
-le calcul des heures-participants est de cinq au maximum par activité.
-5
-
+Introduit par le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4119).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
 1er oct. 2014 (RO 2014 2843).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
 
 3
 
@@ -230,9 +230,40 @@ Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depu
 
 Sport et activité physique
 
-4 En l’espace de cinq mois, l’organisateur est tenu de réaliser, lors de cinq semaines
+3 Si un cours dure plus de 6 mois, le nombre minimum d’entraînements visé à l’al. 2
 
-calendaires différentes au moins, cinq activités distinctes.6
+doit être réalisé en 6 mois au maximum.
+4 Pour les groupes d’utilisateurs 1 et 4, les entraînements doivent durer au moins 60
+
+minutes; pour le groupe d’utilisateurs 5, ils doivent durer au moins 45 minutes.
+5 Si un cours des groupes d’utilisateurs 4 ou 5 porte exclusivement sur des sports
+
+relevant du groupe d’utilisateurs 2, ce cours est régi par l’art. 9.
+6 L’organisateur peut comptabiliser une activité de 90 minutes au plus par jour et par
+
+cours pour l’obtention de subventions. Pour les camps d’entraînement, il peut comptabiliser 300 minutes au plus.
+7 L’OFSPO peut exceptionnellement autoriser des cours d’une durée moindre et un
+
+nombre d’entraînements inférieur.
+Art. 911
+
+Durée des cours et des activités pour le groupe d’utilisateurs 2
+
+1 Pour le groupe d’utilisateurs 2, la durée minimale d’un cours J+S est de 45 heures-
+
+participants.
+2 Le nombre d’heures-participants est le nombre d’heures d’entraînement totalisé par
+
+l’ensemble des participants à un cours.
+3 Une activité dure au moins 60 minutes. L’organisateur peut comptabiliser 300
+
+minutes au plus par activité pour l’obtention de subventions.
+4 L’organisateur est tenu de réaliser cinq activités distinctes en l’espace de cinq
+
+mois, réparties sur cinq semaines calendaires au moins.
+5 Si un cours du groupe d’utilisateurs 2 porte sur plusieurs sports relevant partielle-
+
+ment du groupe d’utilisateurs 1, ce cours est régi par l’art. 8.
 Art. 10
 
 Contenu des cours
@@ -257,6 +288,17 @@ dans un cadre de vie communautaire sous la direction de moniteurs J+S.
 2 Par cadre de vie communautaire, on entend une cohabitation et des nuitées en
 
 commun en un lieu défini.
+11
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 3 Les camps du groupe d’utilisateurs 4 qui sont organisés par des communes et
 
 s’adressent en priorité aux enfants et aux jeunes de celles-ci peuvent être réalisés
@@ -289,21 +331,10 @@ Durée des camps et volume minimal des activités J+S
 2 Les camps du groupe d’utilisateurs 3 peuvent durer trois jours si, dans le cadre de
 
 la même offre J+S, un autre camp a lieu conformément à l’al. 1.
-6
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
-1er oct. 2014 (RO 2014 2843).
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-415.011
-
 3 Tout jour de camp doit comporter au moins deux unités d’activités J+S: une le
 
 matin et une l’après-midi, ou une le matin et une le soir, ou une l’après-midi et une
-le soir. Au total, les activités J+S doivent durer au moins quatre heures.7
+le soir. Au total, les activités J+S doivent durer au moins quatre heures.12
 4 Le jour d’arrivée et le jour de départ équivalent à un jour de camp s’ils totalisent à
 
 eux deux quatre heures d’activités J+S au moins.
@@ -322,6 +353,17 @@ Contenu des camps
 
 enfants et des jeunes, ainsi que des spécificités des sports pratiqués.
 2 L’OFSPO définit le contenu des formations.
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2843).
+
+5
+
+415.011
+
+Sport et activité physique
 
 Section 4
 
@@ -358,21 +400,9 @@ Conditions de participation
 1 Ne sont admis dans la promotion de la relève J+S que les participants J+S sélec-
 
 tionnés par des fédérations nationales conformément à leurs programmes de promotion de la relève respectifs.
-
-7
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
-1er oct. 2014 (RO 2014 2843).
-
-5
-
-415.011
-
-Sport et activité physique
-
 2 Exceptionnellement, peuvent également participer aux activités de la promotion de
 
-la relève J+S des enfants ou des jeunes qui n’ont pas été sélectionnés par une fédération nationale.8
+la relève J+S des enfants ou des jeunes qui n’ont pas été sélectionnés par une fédération nationale.13
 Art. 18
 
 Niveaux de promotion
@@ -390,10 +420,23 @@ Direction
 1 Les offres de la promotion de la relève sont dirigées par des entraîneurs de la relève
 
 J+S de niveau local (L), régional (R) ou national (N).
-2 Des moniteurs J+S peuvent être engagés comme moniteurs supplémentaires et ils
+2 …14
 
-peuvent, exceptionnellement, diriger certaines activités.
+13
+14
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2843).
+Abrogé par le ch. I de l’O du DDPS du 26 oct. 2015, avec effet au 1er déc. 2015
+(RO 2015 4119).
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
 Art. 20
+
+415.011
 
 Administration des offres
 
@@ -424,6 +467,23 @@ c.
 
 remplissant les conditions spécifiques d’admission aux offres de la formation des cadres (art. 30, 33, 36 et 42).
 
+1bis Sont admis à la formation des moniteurs J+S Sport scolaire:
+
+a.
+
+les étudiants et les diplômés des hautes écoles pédagogiques qui suivent ou
+ont suivi une filière axée sur l’enseignement du sport et de l’activité physique;
+
+b.
+
+les étudiants et les diplômés des hautes écoles universitaires qui suivent ou
+ont suivi une filière de sciences du sport ou d’une discipline apparentée;
+
+c.
+
+les personnes qui ont achevé une formation pédagogique et qui exercent des
+tâches d’encadrement périscolaire.15
+
 2 Les
 
 ressortissants étrangers non domiciliés en Suisse sont également admis à
@@ -432,10 +492,6 @@ J+S ou d’offres de la formation des cadres.
 
 3 L’admission aux cours et aux modules de la formation des cadres peut dépendre:
 
-8
-
-6
-
 a.
 
 de connaissances et d’aptitudes spécifiques au sport concerné;
@@ -443,13 +499,6 @@ de connaissances et d’aptitudes spécifiques au sport concerné;
 b.
 
 de qualifications dans des cours ou des modules préalables;
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
-1er oct. 2014 (RO 2014 2843).
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-415.011
 
 c.
 
@@ -464,7 +513,21 @@ e.
 de qualifications acquises en dehors du programme J+S, à savoir la réussite
 d’un cours de premiers secours ou de natation de sauvetage.
 
-4 Sont admises à la formation de moniteur J+S Sport de camp/Trekking les personnes âgées de 17 ans révolus dans l’année du cours.
+4 Sont admises à la formation de moniteur J+S Sport de camp/Trekking les per-
+
+sonnes âgées de 17 ans révolus dans l’année du cours.
+
+15
+
+Introduit par le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le 1er déc. 2015
+(RO 2015 4119).
+
+7
+
+415.011
+
+Sport et activité physique
+
 5 Ne sont pas admises à la formation des cadres les personnes dont la reconnaissance
 
 peut, pour des raisons fondées, être suspendue ou retirée, ou ayant à plusieurs reprises contrevenu aux prescriptions de J+S dans le cadre de leurs activités J+S.
@@ -500,7 +563,7 @@ Retrait et suspension de reconnaissances de cadres
 1 L’OFSPO suspend immédiatement la reconnaissance d’un cadre, sur dénonciation
 
 ou d’office, dans les cas visés à l’art. 10, al. 2, de la loi du 17 juin 2011 sur
-l’encouragement du sport (LESp)9.
+l’encouragement du sport (LESp)16.
 2 Dans les cas visés à l’art. 10, al. 3, LESp, l’OFSPO décide si la reconnaissance doit
 être retirée pour une durée déterminée ou indéterminée. La durée de la suspension
 est comptabilisée dans le retrait de durée déterminée.
@@ -513,15 +576,10 @@ Art. 25
 Exclusion d’une offre de la formation des cadres
 
 Peut être exclu d’une offre de la formation des cadres quiconque:
-9
 
-RS 415.0
+16
 
-7
-
-415.011
-
-Sport et activité physique
+8
 
 a.
 
@@ -531,7 +589,13 @@ b.
 
 perturbe considérablement le déroulement du cours par son comportement.
 
+RS 415.0
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
 Art. 26
+
+415.011
 
 Engagement de tiers dans la formation des cadres
 
@@ -584,16 +648,16 @@ Nombre d’experts requis
 1 Dans les cours de formation et de formation continue, un expert J+S au moins doit
 
 être engagé par tranche de quinze participants et par fraction de ce nombre.
-8
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-415.011
-
 2 L’OFSPO peut prévoir des exceptions ou accorder exceptionnellement des déroga-
 
 tions pour certaines offres de formation et de formation continue.
+
+9
+
+415.011
 Art. 30
+
+Sport et activité physique
 
 Admission à la formation et à la formation continue
 
@@ -665,11 +729,8 @@ Art. 33
 Admission à la formation et à la formation continue
 
 Sont admis à la formation et à la formation continue les candidats:
-9
 
-415.011
-
-Sport et activité physique
+10
 
 a.
 
@@ -680,7 +741,11 @@ b.
 qui sont recommandés par l’organisation pour laquelle ils exercent leur
 activité;
 
+Programmes et projets d’encouragement du sport. O du DDPS
+
 c.
+
+415.011
 
 dont on peut supposer qu’ils seront, à l’issue du cours ou du module, aptes à
 assumer les obligations visées à l’art. 34.
@@ -748,12 +813,6 @@ admission à la formation et à la formation continue
 
 1 Sont admis à la formation et à la formation continue les candidats:
 
-10
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-415.011
-
 a.
 
 qui sont titulaires d’une reconnaissance de moniteur J+S;
@@ -761,6 +820,12 @@ qui sont titulaires d’une reconnaissance de moniteur J+S;
 b.
 
 qui peuvent justifier d’une activité de moniteur J+S régulière;
+
+11
+
+415.011
+
+Sport et activité physique
 
 c.
 
@@ -791,12 +856,8 @@ b.
 
 qui peuvent justifier d’une formation équivalente reconnue par l’OFSPO.
 
-2 Lorsque, dans certains sports ou disciplines, il n’existe pas de cours ni de modules
+2 …17
 
-spécifiques pour les entraîneurs de la relève J+S, il est possible d’attribuer la reconnaissance d’entraîneur de la relève J+S de niveau local à des personnes qui ont suivi
-la formation continue la plus élevée de la structure de la formation prévue par
-l’OFSPO, à condition que ces personnes remplissent les conditions visées à l’art. 36,
-let. b à d.
 Art. 38
 
 Entraîneurs de la relève J+S de niveau régional (R)
@@ -826,13 +887,7 @@ b.
 aux personnes ayant suivi une formation reconnue comme équivalente par
 l’OFSPO et titulaires d’une reconnaissance de moniteur J+S.
 
-11
-
-415.011
-
 Section 9
-
-Sport et activité physique
 
 Experts J+S
 (art. 19 OESp)
@@ -844,6 +899,18 @@ Formation
 1 Les experts J+S sont formés dans des cours d’experts J+S en vue d’assurer la
 
 formation des cadres J+S.
+
+17
+
+12
+
+Abrogé par le ch. I de l’O du DDPS du 26 oct. 2015, avec effet au 1er déc. 2015
+(RO 2015 4119).
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 2 La formation est spécifique à chaque sport et à chaque discipline et elle concerne le
 
 groupe cible des enfants ou le groupe cible des jeunes; la formation des coachs
@@ -903,21 +970,25 @@ groupe cible voulu.
 
 l’évaluation de programmes de cours ou de camp dans des sports, des disciplines ou
 des activités faisant l’objet de prescriptions de sécurité particulières.
+3 …18
+4 L’OFSPO peut réaliser des cours de cadres avec des experts J+S pour préparer ou
 
-12
+développer la formation des cadres J+S.19
+18
+19
 
-Programmes et projets d’encouragement du sport. O du DDPS
+Abrogé par le ch. I de l’O du DDPS du 26 oct. 2015, avec effet au 1er déc. 2015
+(RO 2015 4119).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
+
+13
 
 415.011
 
-3 L’OFSPO peut mandater des experts J+S pour effectuer un contrôle de qualité sur
-
-le lieu même des offres J+S et des offres de la formation des cadres.
-4 Il peut, avec des experts J+S, réaliser des cours de cadres pour préparer ou conti-
-
-nuer à développer la formation des cadres J+S.
-
 Section 10
+
+Sport et activité physique
 
 Octroi de subventions
 (art. 22 à 26 OESp)
@@ -970,25 +1041,26 @@ de moitié.
 de fond ou Saut à skis, les subventions peuvent être augmentées jusqu’au double de
 leur montant à condition que ces camps soient consacrés exclusivement à un ou à
 plusieurs des sports précités et que des organisations touristiques ou économiques
-prennent des mesures particulières pour promouvoir ces camps.10
-
-10
-
-Introduit par le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le 1er oct. 2014
-(RO 2014 2843).
-
-13
-
-415.011
+prennent des mesures particulières pour promouvoir ces camps.20
 Art. 46
-
-Sport et activité physique
 
 Subventions pour la participation aux compétitions
 
 1 Dans les cours du groupe d’utilisateurs 1, la participation aux compétitions en plus
 
 des entraînements réguliers est soutenue par l’octroi de montants forfaitaires supplémentaires si les prescriptions de l’annexe 4 sont respectées.
+
+20
+
+14
+
+Introduit par le ch. I de l’O du DDPS du 5 sept. 2014, en vigueur depuis le 1er oct. 2014
+(RO 2014 2843).
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 2 Dans les cours du groupe d’utilisateurs 2, les compétitions sont considérées comme
 
 des heures d’entraînement pour autant que les enfants et les jeunes participent aux
@@ -1008,16 +1080,13 @@ Subventions pour les offres du groupe d’utilisateurs 6
 d’un participant J+S sur mille pendant trois années consécutives au moins.
 2 L’OFSPO définit le montant des subventions au cas par cas.
 
-Art. 48
+Art. 4821
 
-Subventions pour les guides de montagne
+Subventions pour les guides de montage
 
-1 Pour l’engagement de guides de montagne titulaires d’un brevet fédéral dans les
-
-sports Alpinisme, Excursions à skis et Escalade sportive en plein air, les organisateurs des offres J+S reçoivent une subvention supplémentaire conformément à
-l’annexe 5.
-2 La subvention doit être demandée au moment où l’offre est annoncée.
-
+Les organisateurs des offres J+S et des offres de formation des cadres J+S peuvent
+recevoir une subvention supplémentaire conformément à l’annexe 5 pour l’engagement de guides de montagne titulaires d’un brevet fédéral dans une discipline des
+sports de montagne.
 Art. 49
 
 Subventions pour les participants J+S handicapés
@@ -1026,7 +1095,7 @@ Subventions pour les participants J+S handicapés
 
 l’organisateur de cette offre doit engager en conséquence un moniteur J+S supplémentaire ayant suivi une formation continue spéciale, l’organisateur reçoit une
 subvention supplémentaire conformément à l’annexe 6.
-2 La subvention doit être demandée au moment où l’offre est annoncée.
+2 …22
 
 Art. 50
 
@@ -1040,18 +1109,26 @@ offres dont ils assurent la réalisation.
 
 institutions de formation dans le cadre d’une de leurs filières de formation et qu’elle
 est obligatoire pour les élèves ou les apprenants.
-
-14
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-415.011
-
 4 La formation des cadres organisée par les associations de jeunesse fait l’objet
 
 d’une indemnisation conformément à la loi fédérale du 6 octobre 1989 concernant
-l’encouragement des activités de jeunesse extra-scolaires11.
+l’encouragement des activités de jeunesse extra-scolaires23.
+21
+22
+23
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
+Abrogé par le ch. I de l’O du DDPS du 26 oct. 2015, avec effet au 1er déc. 2015
+(RO 2015 4119).
+RS 446.1
+
+15
+
+415.011
 Art. 51
+
+Sport et activité physique
 
 Subventions forfaitaires versées aux fédérations
 
@@ -1105,20 +1182,13 @@ Hébergement
 1 Dans la mesure des disponibilités et conformément à ses dispositions générales en
 
 matière de location d’infrastructures, armasuisse met des bâtiments de l’armée à la
-
-11
-
-RS 446.1
-
-15
-
-415.011
-
-Sport et activité physique
-
 disposition des organisateurs d’offres J+S et des organisateurs de la formation des
 cadres pour les activités J+S.
 2 Elle octroie un rabais d’au moins 50 % sur les tarifs de location officiels.
+
+16
+
+Programmes et projets d’encouragement du sport. O du DDPS
 
 Section 12
 
@@ -1128,15 +1198,17 @@ Art. 56
 
 Généralités
 
+415.011
+
 Les offres J+S ainsi que les cours et les modules de la formation des cadres sont
 administrés dans le système d’information national pour le sport.
 Art. 57
 
 Désignation d’un coach J+S
 
-1 Les organisateurs d’offres J+S désignent un coach J+S chargé de les représenter
+1 Les organisateurs d’offres J+S désignent, pour chacune de leurs offres, un coach
 
-auprès des services cantonaux J+S et de l’OFSPO.
+J+S chargé de les représenter auprès des services cantonaux J+S et de l’OFSPO.24
 2 Le coach J+S représente l’organisation pour tout ce qui concerne J+S.
 
 Art. 58
@@ -1176,17 +1248,20 @@ dernier cours ou camp autorisé.
 
 ment qu’effectuera l’OFSPO. Celui-ci contrôle les décomptes par sondage et décide
 du versement des subventions.
-
-16
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-415.011
-
 3 Lorsqu’un décompte est présenté en retard mais néanmoins dans les 60 jours
 
 suivant la fin du dernier cours ou camp autorisé, l’OFSPO peut réduire les subventions. Pour les décomptes présentés ultérieurement, nul ne peut prétendre au versement de subventions.
+24
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
+
+17
+
+415.011
 Art. 61
+
+Sport et activité physique
 
 Cours et modules de la formation des cadres
 
@@ -1248,19 +1323,21 @@ remplissant les conditions spécifiques d’admission aux offres de la formation
 
 d.
 
-remplissant, le cas échéant, les autres exigences spécifiées dans les structures et les contenus de la formation, telles que la réussite d’un test d’aptitude,
+remplissant, le cas échéant, les autres exigences spécifiées dans les structures et les contenus de la formation, telles que la réussite d’un test
+d’aptitude, d’un cours de premiers secours ou de natation de sauvetage ou la
+fréquentation de cours de formation continue spécifiques.
 
-17
-
-415.011
-
-Sport et activité physique
-
-d’un cours de premiers secours ou de natation de sauvetage ou la fréquentation de cours de formation continue spécifiques.
 3 Les ressortissants étrangers non domiciliés en Suisse sont admis à condition qu’ils
 
 exercent régulièrement une activité pour un organisateur de la formation des cadres
 ESA.
+
+18
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 4 Ne sont pas admises à la formation des cadres les personnes dont la reconnaissance
 
 peut, pour des raisons fondées, être retirée, ou ayant à plusieurs reprises contrevenu
@@ -1297,8 +1374,9 @@ fondamentales en matière de formation des adultes, de motricité sportive, de m
 2 Les organisateurs des cours de moniteurs peuvent proposer des formations abré-
 
 gées sous la forme de cours d’introduction aux personnes qui ont suivi une formation équivalente à la formation ESA.
-3 La formation dure en général six jours. Sa durée peut être réduite pour les personnes qui, tels les moniteurs J+S, disposent de connaissances préalables spécifiques.
+3 La formation dure en général six jours. Sa durée peut être réduite pour les per-
 
+sonnes qui, tels les moniteurs J+S, disposent de connaissances préalables spécifiques.
 Art. 67
 
 Formation continue
@@ -1318,21 +1396,21 @@ Admission à la formation de base et à la formation continue
 1 Sont admis à la formation de base les candidats qui remplissent les conditions
 
 d’admission visées à l’art. 64.
-18
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-415.011
-
 2 Sont admis à la formation continue les moniteurs ESA:
 
 a.
 
 qui remplissent les conditions visées à l’art. 64;
 
+19
+
+415.011
 b.
 
-qui peuvent justifier d’une pratique en tant que moniteur de sport des adultes.
+Sport et activité physique
+
+qui peuvent justifier d’une pratique en tant que moniteur de sport des
+adultes.
 
 Art. 69
 
@@ -1340,7 +1418,8 @@ Nombre d’experts requis
 
 1 Dans les cours de formation de base et de formation continue, un expert ESA au
 
-moins doit être engagé par tranche de quinze participants et par fraction de ce nombre.
+moins doit être engagé par tranche de quinze participants et par fraction de ce
+nombre.
 2 L’OFSPO
 
 peut accorder des dérogations pour certains modules de formation
@@ -1370,9 +1449,9 @@ Art. 71
 
 Formation continue
 
-1 La formation continue des experts ESA est dispensée dans des modules spécifi-
+1 La formation continue des experts ESA est dispensée dans des modules spéci-
 
-ques.
+fiques.
 2 Les experts ESA sont tenus de suivre régulièrement des modules de formation
 
 continue pour obtenir le renouvellement de leur reconnaissance.
@@ -1397,15 +1476,16 @@ c.
 
 qui exercent régulièrement une activité de moniteur ESA.
 
-19
-
-415.011
-
-Sport et activité physique
-
 2 Sont admis à la formation continue les experts ESA qui remplissent les conditions
 
 visées à l’art. 64. L’admission peut être refusée aux personnes qui ne peuvent justifier d’aucune activité pratique de formateur.
+
+20
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+
 3 L’OFSPO peut en outre exiger de l’organisateur des cours de moniteurs ESA la
 
 preuve qu’il a besoin de former un certain nombre d’experts ESA.
@@ -1465,14 +1545,7 @@ prévoient de réaliser. L’OFSPO autorise les offres.
 2 Tout cours supplémentaire requiert l’autorisation préalable de l’OFSPO. Toute
 
 annulation de cours doit lui être communiquée d’avance.
-
-20
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
 Art. 75
-
-415.011
 
 Cours de formation de base et de formation continue des cadres
 
@@ -1482,6 +1555,12 @@ nistrés par l’organisateur de la formation des cadres.
 2 Le décompte des cours de formation de base ou de formation continue est remis à
 
 l’OFSPO 30 jours au plus tard après la fin des cours.
+21
+
+415.011
+
+Sport et activité physique
+
 3 L’OFSPO contrôle les décomptes et décide de l’octroi des subventions.
 
 Art. 76
@@ -1512,6 +1591,9 @@ Art. 79
 Importance nationale
 
 Une installation sportive est dite d’importance nationale quand:
+
+22
+
 a.
 
 il est établi, sur des bases fondées, qu’elle répond au besoin d’une ou de plusieurs fédérations sportives nationales organisatrices d’activités sportives
@@ -1540,11 +1622,6 @@ spectateurs;
 f.
 
 elle est desservie par des transports publics performants;
-21
-
-415.011
-
-Sport et activité physique
 
 g.
 
@@ -1553,6 +1630,10 @@ accordée à l’aménagement urbanistique et écologique de l’espace public e
 que toutes les surfaces restent, du point de vue tant de leur aménagement que
 de leur entretien, aussi proches que possible de la nature pour autant que cela
 soit compatible avec l’utilisation sportive qui en est faite;
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
 
 h.
 
@@ -1564,7 +1645,8 @@ attention est accordée à la qualité fonctionnelle et architecturale et au car
 i.
 
 les prescriptions légales en matière de protection de la nature et des paysages
-sont respectées et les buts de la «Conception Paysage Suisse» pris en compte, notamment:
+sont respectées et les buts de la «Conception Paysage Suisse» pris en
+compte, notamment:
 1. minimiser les dégradations et les charges résultant de la construction et
 de l’exploitation de l’installation et réparer autant que possible celles
 qui subsistent, selon le principe de causalité,
@@ -1573,8 +1655,7 @@ qui subsistent, selon le principe de causalité,
 
 j.
 
-il est tenu compte des besoins spécifiques des personnes handicapées
-conformément aux dispositions légales en vigueur.
+il est tenu compte des besoins spécifiques des personnes handicapées conformément aux dispositions légales en vigueur.
 
 Art. 80
 
@@ -1586,7 +1667,7 @@ tance nationale ou la transformation d’une installation sportive en infrastruc
 d’importance nationale si:
 a.
 
-l’installation en question est répertoriée dans la CISIN12;
+l’installation en question est répertoriée dans la CISIN25;
 
 b.
 
@@ -1610,9 +1691,7 @@ compte des éventuelles subventions de la Confédération.
 
 tions sont déterminés sur la base des critères suivants:
 
-12
-
-22
+25
 
 a.
 
@@ -1621,12 +1700,6 @@ montant des crédits autorisés;
 b.
 
 importance du projet pour le sport suisse;
-
-Conception des installations sportives d’importance nationale
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-415.011
 
 c.
 
@@ -1639,8 +1712,14 @@ utilisation prévue pour des manifestations d’importance nationale; et
 e.
 
 volume d’investissement global en faveur du sport et autres effets de la décision.
+Conception des installations sportives d’importance nationale
 
+23
+
+415.011
 Art. 81
+
+Sport et activité physique
 
 Coûts donnant droit aux subventions
 
@@ -1710,11 +1789,9 @@ les communes sont légalement tenus de fournir, telles que les prestations polic
 les prestations d’approvisionnement et d’élimination, les procédures d’autorisation,
 les tâches administratives générales, même si les cantons et les communes renoncent, dans des cas d’espèce, aux taxes et émoluments y relatifs.
 
-23
+24
 
-415.011
-
-Sport et activité physique
+Programmes et projets d’encouragement du sport. O du DDPS
 
 Chapitre 6
 
@@ -1724,29 +1801,31 @@ Art. 83
 
 Abrogation du droit en vigueur
 
+415.011
+
 Sont abrogées:
 1.
 
-l’ordonnance du 21 janvier 1992 fixant les indemnités des cours des fédérations de gymnastique et de sport et autres organisations sportives13;
+l’ordonnance du 21 janvier 1992 fixant les indemnités des cours des fédérations de gymnastique et de sport et autres organisations sportives26;
 
 2.
 
-l’ordonnance du DDPS du 31 octobre 2001 sur les produits dopants14;
+l’ordonnance du DDPS du 31 octobre 2001 sur les produits dopants27;
 
 3.
 
-l’ordonnance du DDPS du 7 novembre 2002 concernant Jeunesse+Sport15;
+l’ordonnance du DDPS du 7 novembre 2002 concernant Jeunesse+Sport28;
 
 4.
 
 l’ordonnance du 15 décembre 1998 concernant les subsides versés par la
-Confédération pour le sport des aînés16;
+Confédération pour le sport des aînés29;
 
 5.
 
 l’ordonnance du 11 janvier 1989 concernant l’octroi de subventions à
 l’Association Olympique Suisse et aux fédérations et autres organisations
-sportives17.
+sportives30.
 
 Art. 84
 
@@ -1754,13 +1833,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2012.
 
-13
-14
-15
-16
-17
-
-24
+26
+27
+28
+29
+30
 
 [RO 1992 494]
 [RO 2001 3319, 2002 4033, 2003 4279, 2005 259, 2007 6711]
@@ -1768,53 +1845,118 @@ La présente ordonnance entre en vigueur le 1er octobre 2012.
 [RO 1999 587]
 [RO 1989 193]
 
-415.011
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-Annexe 1
-(art. 3, al. 1)
-
-Sports J+S
-A. Sports généraux (sports A)
-Allround, Athlétisme, Badminton, Baseball/Softball, Basketball, Course d’orientation, Curling, Cyclisme, Danse sportive, Escrime, Football, Golf, Gymnastique et
-danse, Handball, Hockey sur gazon, Hockey sur glace, Hornuss, Jeux nationaux,
-Judo, Ju-Jitsu, Karaté, Lutte, Lutte suisse, Patinage sur glace, Rugby, Ski de fond,
-Sports gymniques, Sports sur roulettes, Squash, Street-hockey, Tchoukball, Tennis,
-Tennis de table, Triathlon, Unihockey, Volleyball.
-B. Sports soumis à des dispositions de sécurité particulières (sports B)
-Alpinisme, Aviron, Canoë-kayak, Escalade sportive, Excursions à skis, Planche à
-voile, Saut à skis, Ski, Snowboard, Sport de camp/Trekking, Sports aquatiques,
-Sports équestres, Tir sportif, Voile.
-C. Sports supplémentaires du groupe d’utilisateurs 7 (sports C)
-Biathlon, Combiné nordique, Pentathlon, Sport handicap.
-
 25
 
 415.011
 
 Sport et activité physique
 
-Annexe 2
+Annexe 131
+(art. 3, al. 1)
+
+Sports J+S
+A. Sports généraux (sports A)
+Allround, athlétisme, badminton, baseball/softball, basketball, course d’orientation,
+curling, cyclisme, danse sportive, escrime, football, golf, gymnastique et danse,
+handball, hockey sur gazon, hockey sur glace, hornuss, jeux nationaux, judo, jujitsu, karaté, lutte, lutte suisse, patinage sur glace, rugby, ski de fond, sports gymniques, sports sur roulettes, squash, street-hockey, tchoukball, tennis, tennis de table,
+unihockey, volleyball.
+
+B. Sports soumis à des dispositions de sécurité particulières (sports B)
+Aviron, canoë-kayak, planche à voile, saut à skis, ski, snowboard, sports aquatiques,
+sport de camp/trekking, sports de montagne, sports équestres, tir sportif, triathlon,
+voile.
+
+C. Sports supplémentaires du groupe d’utilisateurs 7 (sports C)
+Biathlon, combiné nordique, pentathlon, sport handicap.
+
+31
+
+26
+
+Nouvelle teneur selon le ch. II al. 2 de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
+
+Programmes et projets d’encouragement du sport. O du DDPS
+
+415.011
+Annexe 1a32
+(art. 3, al. 1bis)
+
+Disciplines J+S
+Les sports J+S suivants sont subdivisés dans les disciplines suivantes:
+Sport
+
+Disciplines
+
+Sports de montagne
+
+Alpinisme, escalade sportive sur mur artificiel, escalade
+sportive sur rocher, excursions à skis
+
+Patinage sur glace
+
+Patinage artistique sur glace, patinage de vitesse sur glace,
+patinage synchronisé sur glace
+
+Sports équestres
+
+Equitation, voltige
+
+Sports sur roulettes
+
+Hockey inline, patinage artistique sur roulettes, patinage de
+vitesse sur roulettes, rink-hockey
+
+Sports aquatiques
+
+Natation, natation de sauvetage, natation synchronisée,
+plongée libre, plongeon, waterpolo
+
+Tir sportif
+
+Arbalète, arc, carabine, pistolet
+
+Sports gymniques
+
+Balle à la corbeille, balle au poing, gymnastique,
+gymnastique artistique, gymnastique aux agrès, gymnastique
+rythmique, rhönrad, trampoline
+
+32
+
+Introduite par le ch. II al. 1 de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
+
+27
+
+415.011
+
+Sport et activité physique
+
+Annexe 233
 (art. 5, al. 2, 6, al. 1, et 13, al. 2)
+
 Dispositions spécifiques pour l’engagement de moniteurs J+S
-en relation avec la taille des groupes
+selon la taille des groupes
 A. Dispositions pour les sports A
 1.
 
-Dans les sports Baseball/Softball, Basketball, Football, Handball, Hockey
-sur gazon, Hockey sur glace, Hornuss, Rugby, Sports sur roulettes, Streethockey, Tchoukball, Unihockey et Volleyball, la taille des groupes ne doit
-pas dépasser 24 participants par moniteur. Pour les groupes de 25 participants ou plus, une personne habilitée à diriger doit être engagée en plus par
-tranche de douze participants supplémentaires.
+Pour le baseball/softball, le basketball, le football, le handball, le hockey sur
+gazon, le hockey sur glace, le hornuss, le rugby, les sports sur roulettes, le
+street-hockey, le tchoukball, l’unihockey et le volleyball, la taille des
+groupes ne doit pas dépasser 24 participants par moniteur. Pour les groupes
+de 25 participants ou plus, une personne habilitée à diriger doit être engagée
+en plus par tranche de douze participants supplémentaires.
 
 2.
 
-Dans les sports Allround, Athlétisme, Badminton, Course d’orientation, Curling, Cyclisme, Danse sportive, Escrime, Golf, Gymnastique et danse, Jeux
-nationaux, Judo, Ju-Jitsu, Karaté, Lutte, Lutte suisse, Patinage sur glace, Ski
-de fond, Sports gymniques, Squash, Tennis, Tennis de table et Triathlon, la
-taille des groupes ne doit pas dépasser 16 participants par moniteur. Pour les
-groupes de 17 participants ou plus, une personne habilitée à diriger doit être
-engagée en plus par tranche de douze participants supplémentaires.
+Pour l’allround, l’athlétisme, le badminton, la course d’orientation, le curling, le cyclisme, la danse sportive, l’escrime, le golf, la gymnastique et
+danse, les jeux nationaux, le judo, le ju-jitsu, le karaté, la lutte, la lutte
+suisse, le patinage sur glace, le ski de fond, les sports gymniques, le squash,
+le tennis et le tennis de table, la taille des groupes ne doit pas dépasser
+seize participants par moniteur. Pour les groupes de 17 participants ou plus,
+une personne habilitée à diriger doit être engagée en plus par tranche de
+douze participants supplémentaires.
 
 3.
 
@@ -1824,42 +1966,47 @@ les dispositions de sécurité visées à la lettre B sont applicables.
 
 B. Dispositions de sécurité particulières pour les sports B
 
-26
+33
+
+28
 
 1.
 
-Dans les sports Alpinisme, Escalade sportive et Excursions à skis, la taille
-des groupes ne doit pas dépasser six participants par moniteur. Pour les
-groupes de sept participants ou plus, une personne habilitée à diriger doit
-être engagée en plus par tranche de six participants supplémentaires.
+Dans les disciplines alpinisme, escalade sportive sur rocher et excursions à
+skis (sports de montagne), la taille des groupes ne doit pas dépasser six participants par moniteur. Pour les groupes de sept participants ou plus, une
+personne habilitée à diriger doit être engagée en plus par tranche de six participants supplémentaires.
 
 2.
 
-Dans les sports Aviron, Canoë-kayak, Planche à voile, Saut à skis, Ski,
-Snowboard, Sports équestres et Voile, la taille des groupes ne doit pas
+Dans la discipline escalade sportive sur mur artificiel (sports de montagne)
+et pour l’aviron, le canoë-kayak, la planche à voile, le saut à skis, le ski, le
+snowboard, les sports équestres et la voile, la taille des groupes ne doit pas
 dépasser douze participants par moniteur. Pour les groupes de treize participants ou plus, une personne habilitée à diriger doit être engagée en plus par
 tranche de douze participants supplémentaires.
 
 3.
 
-Dans les sports Sports aquatiques et Tir sportif, la taille des groupes ne doit
-pas dépasser seize participants par moniteur. Pour les groupes de 17 participants ou plus, une personne habilitée à diriger doit être engagée en plus par
-tranche de douze participants supplémentaires.
+Pour les sports aquatiques, le tir sportif et le triathlon, la taille des groupes
+ne doit pas dépasser seize participants par moniteur. Pour les groupes de 17
+participants ou plus, une personne habilitée à diriger doit être engagée en
+plus par tranche de douze participants supplémentaires.
+
+Mise à jour selon le ch. II al. 3 de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
+
+Programmes et projets d’encouragement du sport. O du DDPS
 
 4.
+
+415.011
 
 Dans les offres J+S Sport de camp/Trekking, la taille des groupes ne doit pas
 dépasser 24 participants pour deux moniteurs. Pour les groupes de 25 participants ou plus, une personne habilitée à diriger doit être engagée en plus par
 tranche de douze participants supplémentaires. Dans les camps J+S, il est
 possible d’engager des personnes majeures et capables de discernement
-dépourvues de reconnaissance J+S en lieu et place de moniteurs J+S sup-
-
-Programmes et projets d’encouragement du sport. O du DDPS
-
-415.011
-
-plémentaires. Ces personnes ne sont pas prises en compte dans le calcul de
+dépourvues de reconnaissance J+S en lieu et place de moniteurs J+S supplémentaires. Ces personnes ne sont pas prises en compte dans le calcul de
 la subvention.
+
 C. Dispositions particulières pour le groupe d’utilisateurs 5
 1.
 
@@ -1877,65 +2024,86 @@ Si plus de deux moniteurs sont nécessaires pour assurer la réalisation d’une
 activité, il est permis d’engager, en qualité de moniteur supplémentaire, une
 personne majeure et capable de discernement même si elle ne possède pas de
 reconnaissance de moniteur J+S. Cette personne n’est pas prise en compte
-dans le calcul de la subvention
+dans le calcul de la subvention.
 
-D. Dispositions particulières pour les entraînements de condition physique et
-les entraînements mentaux
+D. Dispositions particulières pour les entraînements de condition
+physique et les entraînements mentaux
 Dans les entraînements de condition physique et les entraînements mentaux, la taille
 des groupes ne doit pas dépasser 24 participants par moniteur quel que soit le sport
 pratiqué. Pour les groupes de 25 participants ou plus, une personne habilitée à diriger doit être engagée en plus par tranche de douze participants supplémentaires au
 maximum.
-E. Nombre insuffisant de moniteurs J+S dans les activités visées à la lettre A
+
+E. Nombre insuffisant de moniteurs J+S dans les activités visées à la
+lettre A
 Si le nombre de moniteurs J+S qualifiés engagés dans des activités relevant des
 sports visés à la lettre A ainsi que dans des entraînements de condition physique et
 des entraînements mentaux visés à la lettre D ne suffit pas, le montant de la subvention est calculé sur la base de la taille maximale du groupe que les moniteurs engagés sont habilités à diriger.
-F. Nombre insuffisant de moniteurs J+S dans les activités visées à la lettre B
+
+F. Nombre insuffisant de moniteurs J+S dans les activités visées à la
+lettre B
 Si le nombre de moniteurs J+S qualifiés engagés dans des activités relevant des
 sports visés à la lettre B ainsi que dans des entraînements de condition physique et
 des entraînements mentaux visés à la lettre D ne suffit pas, aucune subvention n’est
 versée pour les activités considérées.
 
-27
+29
 
 415.011
 
 Sport et activité physique
 
-Annexe 3
+Annexe 334
 (art. 44, al. 5, et 45, al. 2)
 
 Montants maximaux des subventions pour les offres J+S
 A. Subventions pour les cours J+S des groupes d’utilisateurs 1, 2, 4 et 5
-Montant de base par moniteur J+S
-requis selon annexe 2, CHF
+Montant de base par moniteur J+S1)
+requis conformément à l’annexe 2,
+en francs
 
-Montant par heure-participants1),
-CHF
+Montant par heure-participants2),
+en francs
 
-Supplément pour les cours J+S du
-groupe d’utilisateurs 5 intégrant des
-enfants2)
+Supplément pour les cours J+S
+du groupe d’utilisateurs 5 intégrant
+des enfants3)
 
-150.00
+150,00
 
-1.80
+1,80
 
 100 %
 
 B. Subventions pour les cours J+S du groupe d’utilisateurs 7
-La subvention se calcule selon la formule suivante: ƩM = (E / P + 1) x (ƩS), E /
-P + 1 ne devant pas dépasser 2.
+La subvention se calcule selon la formule suivante: ƩM = (E / P + 1) × (ƩS),
+E / P + 1 ne devant pas dépasser 2.
 Explications des abréviations:
-M: montant par activité en CHF
-E: nombre d’entraîneurs de la relève J+S et de moniteurs J+S engagés dans l’activité (entraîneurs)
-P: nombre de personnes participant à l’activité au sens de l’art. 17, al. 1 (participants)
-S: montants par heure-participants (hP) définis sur la base de la combinaison
-entraîneurs/participants pour les différents participants, selon le schéma suivant:
+M:
+
+montant par activité en francs suisses
+
+E:
+
+nombre d’entraîneurs de la relève J+S et de moniteurs J+S engagés dans
+l’activité (entraîneurs)
+
+P:
+
+nombre de personnes participant à l’activité au sens de l’art. 17, al. 1 (participants)
+
+S:
+
+montants par heure-participants (hP), définis sur la base de la combinaison
+entraîneurs/participants pour les différents participants selon le schéma suivant:
 
 Entraîneurs L /
-moniteur J+S
+Moniteurs J+S
 Entraîneurs R
 Entraîneurs N
+
+34
+
+30
 
 Participants
 Niveau de promotion L
@@ -1946,59 +2114,67 @@ Niveau de promotion R
 Participants
 Niveau de promotion N
 
-CHF 2 par hP
-CHF 2 par hP
-CHF 2 par hP
+2 francs par hP
 
-CHF 2 par hP
-CHF 4 par hP
-CHF 6 par hP
+2 francs par hP
 
-CHF 2 par hP
-CHF 4 par hP
-CHF 6 par hP
+2 francs par hP
 
-C. Subventions pour la participation à des compétitions relevant de cours J+S
-du groupe d’utilisateurs 1
-Nombre de compétitions
+2 francs par hP
+2 francs par hP
 
-Pour des cours durant < 30 semaines
-de cours, forfait unique, CHF
+4 francs par hP
+6 francs par hP
 
-Pour des cours durant ≥ 30 semaines
-de cours, forfait unique, CHF
+4 francs par hP
+6 francs par hP
 
-Catégorie 13)
-Catégorie 23)
-Catégorie 33)
-
-100.00
-200.00
-300.00
-
-200.00
-400.00
-600.00
-
-28
-
-Programmes et projets d’encouragement du sport. O du DDPS
+Nouvelle teneur selon le ch. II al. 2 de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
 
 415.011
 
+Programmes et projets d’encouragement du sport. O du DDPS
+
+C. Subventions pour la participation à des compétitions relevant
+de cours J+S du groupe d’utilisateurs 1
+Nombre de compétitions
+
+Pour des cours durant moins de
+30 semaines de cours, forfait unique,
+en francs
+
+Pour des cours durant 30 semaines de
+cours ou plus, forfait unique, en francs
+
+Catégorie 14)
+Catégorie 24)
+Catégorie 34)
+
+100,00
+200,00
+300,00
+
+200,00
+400,00
+600,00
+
 D. Subventions pour les camps J+S
-Par jour et par participant, CHF
+Par jour et par participant, en francs
 
 8.00
 1)
+
+Lorsqu’un cours porte sur plusieurs sports, le montant de base est fixé en fonction du
+nombre de moniteurs J+S requis dans le sport autorisant la taille de groupe la plus grande.
+Les heures entamées sont arrondies à l’unité inférieure.
+Pour les groupes d’entraînement réunissant des enfants et des jeunes, le supplément se
+calcule exclusivement sur la base des heures-participants des enfants.
+4) Catégories définies dans l’annexe 4.
 2)
 3)
 
-Les heures entamées sont arrondies à l’unité inférieure.
-Pour les groupes d’entraînement réunissant à la fois des enfants et des jeunes, le supplément se calcule exclusivement sur la base des heures-participants des enfants.
-Catégories définies dans l’annexe 4.
-
-29
+31
 
 415.011
 
@@ -2031,38 +2207,49 @@ Nombre de compétitions
 ≥8
 16
 
-30
+32
 
 Programmes et projets d’encouragement du sport. O du DDPS
 
 415.011
-Annexe 5
-(art. 48, al. 1)
+Annexe 535
+(art. 48)
 
 Indemnisation des guides de montagne titulaires
 d’un brevet fédéral et d’une reconnaissance J+S
 1.
 
 Un forfait de 260 francs au maximum est versé aux organisateurs qui engagent des guides de montagne titulaires d’un brevet fédéral si ceux-ci:
-a. exercent une activité de moniteur J+S dans les sports Alpinisme, Excursions à skis et Escalade sportive lorsque ce sport est pratiqué en plein
-air et assument l’entière responsabilité de la sécurité dans les activités
-considérées;
+a. exercent une activité de moniteur J+S dans les disciplines alpinisme,
+escalade sportive sur rocher et excursions à skis (sports de montagne) et
+assument l’entière responsabilité de la sécurité dans les activités considérées;
 b. exercent une activité d’expert J+S dans la formation des cadres des
-sports Alpinisme, Escalade sportive et Excursions à skis.
+sports de montagne.
 
 2.
 
-Pour les cours et les camps J+S, un forfait est versé par tranche de 45 heures-participants. Sont prises en compte les heures correspondant aux activités réalisées sous la responsabilité du guide et en sa présence. Les fractions
-de ce nombre sont arrondies à l’unité supérieure.
+Pour les cours et les camps J+S, un forfait est versé par tranche de
+45 heures-participants. Seules sont prises en compte les heures correspondant aux activités réalisées sous la responsabilité du guide et en sa présence.
+Les fractions de ce nombre sont arrondies à l’unité supérieure
 
 3.
 
-Un forfait journalier est versé, par tranche de six participants, pour les offres
-relevant de la formation des cadres dans lesquelles le guide dispense un
-enseignement effectif. Les fractions de ce nombre sont arrondies à l’unité
-supérieure.
+Pour les offres de formation des cadres dans la discipline escalade sportive
+(sports de montagne), un forfait est versé par tranche de douze participants
+pour chaque jour durant lequel le guide dispense effectivement un enseignement. Les fractions de ce nombre sont arrondies à l’unité supérieure.
 
-31
+4.
+
+Pour les offres de formation des cadres dans les disciplines excursion à skis
+et alpinisme (sports de montagne), un forfait est versé par tranche de six participants pour chaque jour durant lequel le guide dispense effectivement un
+enseignement. Les fractions de ce nombre sont arrondies à l’unité supérieure.
+
+35
+
+Nouvelle teneur selon le ch. II al. 2 de l’O du DDPS du 26 oct. 2015, en vigueur depuis le
+1er déc. 2015 (RO 2015 4119).
+
+33
 
 415.011
 
@@ -2077,13 +2264,13 @@ Un forfait de 100 francs au maximum par journée-moniteur est versé aux organis
 Un forfait s’élevant à 5 % au maximum de la somme totale calculée conformément à
 l’annexe 3 est versé aux organisateurs de cours.
 
-32
+34
 
 415.011
 
 Programmes et projets d’encouragement du sport. O du DDPS
 
-Annexe 718
+Annexe 736
 (art. 50, al. 2)
 
 Subventions pour la formation des cadres J+S
@@ -2093,7 +2280,7 @@ Formation des cadres par la Confédération
 La Confédération fournit aux participants des bons donnant droit à des
 réductions sur le voyage aller-retour en 2e classe avec les transports publics.
 Elle verse des allocations conformément à la loi fédérale du 25 septembre
-1952 sur les allocations pour perte de gain19.
+1952 sur les allocations pour perte de gain37.
 
 2
 
@@ -2140,14 +2327,14 @@ formation continue spécifiquement destinés aux personnes qui souhaitent
 réintégrer J+S et qui ont perdu leur reconnaissance de moniteur depuis plus
 de quatre ans.
 
-18
-19
+36
+37
 
 Mise à jour par le ch. II de l’O du DDPS du 5 sept. 2014, en vigueur depuis le
 1er oct. 2014 (RO 2014 2843).
 RS 834.1
 
-33
+35
 
 415.011
 
@@ -2156,7 +2343,7 @@ Sport et activité physique
 2.5
 
 La Confédération verse des allocations conformément à la loi fédérale du
-25 septembre 1952 sur les allocations pour perte de gain20.
+25 septembre 1952 sur les allocations pour perte de gain38.
 
 3
 
@@ -2192,9 +2379,9 @@ formation continue spécifiquement destinés aux personnes qui souhaitent
 réintégrer J+S et qui ont perdu leur reconnaissance de moniteur depuis plus
 de quatre ans.
 
-20
+38
 
-34
+36
 
 RS 834.1
 
@@ -2209,10 +2396,10 @@ Les fédérations chapeautant des sports admis provisoirement peuvent demander u
 indemnité forfaitaire de 5000 francs au maximum par année. Le montant de
 l’indemnité dépend du nombre de cours et de camps réalisés dans le sport considéré.
 
-35
+37
 
 415.011
 
-36
+38
 
 Sport et activité physique
