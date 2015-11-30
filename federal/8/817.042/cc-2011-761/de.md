@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/761"
 title: "Verordnung vom 9. November 2011 über die Ausbildung und die Prüfung der mit dem Vollzug der Lebensmittelgesetzgebung betrauten Personen (Verordnung über die Vollzugspersonen im Lebensmittelbereich, VVPLM)"
 short: "VVPLM"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/761/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-761-20120101-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/761/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-761-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 der Lebensmittelgesetzgebung betrauten Personen
 (Verordnung über die Vollzugspersonen im Lebensmittelbereich,
 VVPLM)
-vom 9. November 2011 (Stand am 1. Januar 2012)
+vom 9. November 2011 (Stand am 1. Dezember 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 41 Absatz 1 und 41a Absätze 1 und 3 des
@@ -126,8 +126,7 @@ Analytik von Lebensmitteln und Gebrauchsgegenständen;
 
 e.
 
-Lebensmittelhygiene und HACCP-Konzept (Hazard Analysis Critical
-Control Point);
+Lebensmittelhygiene und HACCP-Konzept (Hazard Analysis Critical Control Point);
 
 f.
 
@@ -160,7 +159,10 @@ b.
 Risikoanalyse;
 
 SR 811.11
-SR 414.20
+[AS 2000 948, 2003 187 Anhang Ziff. II 3, 2004 2013, 2007 5779 Ziff. II 5, 2008 307
+3437 Ziff. II 18, 2012 3655 Ziff. I 10, 2011 5871. AS 2014 4103 Anhang Ziff. I 1].
+Siehe heute: das Hochschulförderungs- und -koordinationsgesetz vom 30. Sept. 2011
+(SR 414.20).
 
 Verordnung über die Vollzugspersonen im Lebensmittelbereich
 
@@ -210,13 +212,13 @@ Diplom
 1 Zum Erwerb des LMCD muss die Bewerberin oder der Bewerber nachweisen, dass
 
 sie oder er die Voraussetzungen nach den Artikeln 4 und 5 erfüllt.
-2 Sie oder er muss sämtliche relevanten Unterlagen beim Bundesamt für Gesundheit
+2 Sie oder er muss sämtliche relevanten Unterlagen beim Bundesamt für Lebensmit-
 
-(BAG) einreichen.
+telsicherheit und Veterinärwesen (BLV)4 einreichen.
 3 Die Kosten für die Ausstellung des Diploms richten sich nach Anhang 1 Buch-
 
 stabe C Ziffer 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
-23. November 20054 (LGV).
+23. November 20055 (LGV).
 
 2. Abschnitt: Vollzug
 Art. 7
@@ -227,6 +229,8 @@ Prüfungskommission für das Lebensmittelchemikerdiplom
 2 Zusätzlich hat sie die folgenden Aufgaben und Befugnisse:
 
 4
+
+5
 
 a.
 
@@ -242,6 +246,8 @@ c.
 Sie erlässt die Verfügungen betreffend die Erfüllung der Voraussetzungen
 und stellt die Diplome aus.
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 817.02
 
 3
@@ -253,12 +259,12 @@ Lebensmittel und Gebrauchsgegenstände
 
 Entschädigung
 
-Die Entschädigung der Mitglieder der PK-LMCD richtet sich nach dem 2. Kapitel 1d. Abschnitt (Art. 8l–8t) der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19985 (RVOV).
+Die Entschädigung der Mitglieder der PK-LMCD richtet sich nach dem 2. Kapitel 1d. Abschnitt (Art. 8l–8t) der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19986 (RVOV).
 Art. 9
 
 Sekretariat
 
-Das BAG besorgt das Sekretariat für die PK-LMCD.
+Das BLV besorgt das Sekretariat für die PK-LMCD.
 
 3. Kapitel: Eidgenössisches Lebensmittelinspektorendiplom
 1. Abschnitt: Erwerb des Diploms
@@ -312,7 +318,7 @@ Theoretische Ausbildung
 bieten Leistungs- oder Prüfungsnachweise einer Hochschule nach Artikel 4 Absatz 2
 erbringen:
 
-5
+6
 
 4
 
@@ -342,14 +348,13 @@ e.
 
 Toxikologie in den Bereichen Lebensmittel und Gebrauchsgegenstände;
 
-f.
+f.7
 
-Grundlagen der Ernährung;
+…
 
 g.
 
-in der Schweiz anwendbares Recht in den Bereichen Lebensmittel und
-Gebrauchsgegenstände;
+in der Schweiz anwendbares Recht in den Bereichen Lebensmittel und Gebrauchsgegenstände;
 
 h.
 
@@ -412,6 +417,9 @@ Schulung für den Aussendienst.
 3 Die praktische Ausbildung über die Aufgaben der Lebensmittelinspektorinnen und
 
 -inspektoren umfasst die folgenden Bereiche:
+
+7
+
 a.
 
 Sinnenprüfung;
@@ -429,7 +437,15 @@ d.
 Beurteilung von Kennzeichnungen und Anpreisungen von Lebensmitteln
 und Gebrauchsgegenständen;
 
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Dez. 2015
+(AS 2015 4249).
+
+5
+
+817.042
 e.
+
+Lebensmittel und Gebrauchsgegenstände
 
 Beurteilung von Bauprojekten für Lebensmittelbetriebe.
 
@@ -437,12 +453,7 @@ Beurteilung von Bauprojekten für Lebensmittelbetriebe.
 
 die Schulung für den Aussendienst sind mindestens 40 Tage vorzusehen,
 davon 5 Tage ausserhalb des eigenen Kantons.
-5
-
-817.042
 Art. 14
-
-Lebensmittel und Gebrauchsgegenstände
 
 Diplomprüfung
 
@@ -477,14 +488,14 @@ im Bereich nach Absatz 1 Buchstabe c: anderthalb bis vier Stunden.
 
 3 Die Kosten für die Diplomprüfung richten sich nach Anhang 1 Buchstabe C Zif-
 
-fer 2 LGV6.
+fer 2 LGV8.
 Art. 15
 
 Anmeldung und Zulassung zur Diplomprüfung
 
 1 Die Bewerberin oder der Bewerber für die Diplomprüfung meldet sich schriftlich
 
-beim BAG an.
+beim BLV an.
 2 Der Anmeldung sind beizulegen:
 
 a.
@@ -499,7 +510,7 @@ Ausbildung nach den Artikeln 11 und 12 sowie eine Bestätigung der Ausbildungsle
 3 Die Prüfungskommission für das LMID (PK-LMID) verfügt die Zulassung zur
 
 Diplomprüfung.
-4 Die Prüfungsgebühr nach Anhang 1 LGV7 muss vor der Prüfung bezahlt werden.
+4 Die Prüfungsgebühr nach Anhang 1 LGV9 muss vor der Prüfung bezahlt werden.
 
 Art. 16
 
@@ -511,12 +522,8 @@ Bewertung der Leistungen
 5 = gut
 4 = genügend
 3 = ungenügend
-2 = schlecht
-1 = sehr schlecht
-2 Halbe Noten sind zulässig.
-
-6
-7
+8
+9
 
 6
 
@@ -525,9 +532,13 @@ SR 817.02
 
 Verordnung über die Vollzugspersonen im Lebensmittelbereich
 
-Art. 17
-
 817.042
+
+2 = schlecht
+1 = sehr schlecht
+2 Halbe Noten sind zulässig.
+
+Art. 17
 
 Ergebnis der Diplomprüfung
 
@@ -573,7 +584,7 @@ Diplom
 zeichnet.
 3 Die Kosten für die Ausstellung des Diploms richten sich nach Anhang 1 Buch-
 
-stabe C Ziffer 2 LGV8.
+stabe C Ziffer 2 LGV10.
 
 2. Abschnitt: Vollzug
 Art. 21
@@ -582,16 +593,7 @@ Prüfungskommission für das Lebensmittelinspektorendiplom
 
 1 Die PK-LMID vollzieht die Bestimmungen des 1. Abschnitts.
 2 Sie hat insbesondere folgende Aufgaben und Befugnisse:
-
-8
-
-a.
-
-Sie bereitet die Prüfungen vor und legt die Prüfungsaufgaben fest.
-
-b.
-
-Sie nimmt die Prüfungen ab.
+10
 
 SR 817.02
 
@@ -600,6 +602,14 @@ SR 817.02
 817.042
 
 Lebensmittel und Gebrauchsgegenstände
+
+a.
+
+Sie bereitet die Prüfungen vor und legt die Prüfungsaufgaben fest.
+
+b.
+
+Sie nimmt die Prüfungen ab.
 
 c.
 
@@ -614,12 +624,12 @@ Art. 22
 
 Entschädigung
 
-Die Entschädigung der Mitglieder der PK-LMID richtet sich nach dem 2. Kapitel 1d. Abschnitt (Art. 8l–8t) RVOV9.
+Die Entschädigung der Mitglieder der PK-LMID richtet sich nach dem 2. Kapitel 1d. Abschnitt (Art. 8l–8t) RVOV11.
 Art. 23
 
 Sekretariat
 
-Das BAG besorgt das Sekretariat für die PK-LMID.
+Das BLV besorgt das Sekretariat für die PK-LMID.
 
 4. Kapitel: Eidgenössisches Lebensmittelkontrolleurendiplom
 1. Abschnitt: Erwerb des Diploms
@@ -656,14 +666,8 @@ sind.
 3 Die Prüfungskommission für das LMKD (PK-LMKD) entscheidet über die Aner-
 
 kennung weiterer Bildungsgänge und praktischer Betätigungen.
-Art. 26
 
-Ausbildung
-
-1 Die Ausbildung zur Lebensmittelkontrolleurin oder zum Lebensmittelkontrolleur
-
-dauert mindestens drei Monate. Sie steht unter der Leitung der zuständigen Kantonschemikerin oder des zuständigen Kantonschemikers.
-9
+11
 
 8
 
@@ -671,14 +675,20 @@ SR 172.010.1
 
 Verordnung über die Vollzugspersonen im Lebensmittelbereich
 
+Art. 26
+
 817.042
 
+Ausbildung
+
+1 Die Ausbildung zur Lebensmittelkontrolleurin oder zum Lebensmittelkontrolleur
+
+dauert mindestens drei Monate. Sie steht unter der Leitung der zuständigen Kantonschemikerin oder des zuständigen Kantonschemikers.
 2 Sie umfasst folgende Bereiche:
 
 a.
 
-in der Schweiz anwendbares Recht in den Bereichen Lebensmittel und
-Gebrauchsgegenstände;
+in der Schweiz anwendbares Recht in den Bereichen Lebensmittel und Gebrauchsgegenstände;
 
 b.
 
@@ -728,7 +738,7 @@ Theoretischer Teil der Diplomprüfung
 3 Er erfolgt schriftlich.
 4 Die Kosten für die Diplomprüfung richten sich nach Anhang 1 Buchstabe C Zif-
 
-fer 3 LGV10.
+fer 3 LGV12.
 Art. 28
 
 Praktischer Teil der Diplomprüfung
@@ -744,8 +754,7 @@ erhebungen.
 oder der für die Ausbildung der Bewerberin oder des Bewerbers verantwortlich ist.
 Dabei sind allfällige Weisungen der PK-LMKD zu befolgen. Ein Mitglied der
 PK-LMKD kann die Prüfung begleiten.
-
-10
+12
 
 SR 817.02
 
@@ -758,7 +767,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 Anmeldung und Zulassung zur Diplomprüfung
 
-1 Die Bewerberin oder der Bewerber meldet sich schriftlich beim BAG an.
+1 Die Bewerberin oder der Bewerber meldet sich schriftlich beim BLV an.
 2 Der Anmeldung sind beizulegen:
 
 a.
@@ -770,7 +779,7 @@ b.
 die Nachweise über die Vor- und Ausbildung nach den Artikeln 25 und 26.
 
 3 Die PK-LMKD entscheidet über die Zulassung zur Diplomprüfung.
-4 Die Prüfungsgebühr nach Anhang 1 LGV11 muss vor der Prüfung entrichtet werden.
+4 Die Prüfungsgebühr nach Anhang 1 LGV13 muss vor der Prüfung entrichtet werden.
 
 Art. 30
 
@@ -813,7 +822,12 @@ Wiederholung
 den hat, kann ihn je einmal wiederholen.
 2 Für die Wiederholung ist die Prüfungsgebühr nochmals zu entrichten.
 
-11
+Art. 33
+
+Diplom
+
+1 Ist die Diplomprüfung bestanden, so stellt die PK-LMKD das Diplom aus.
+13
 
 10
 
@@ -821,19 +835,14 @@ SR 817.02
 
 Verordnung über die Vollzugspersonen im Lebensmittelbereich
 
-Art. 33
-
 817.042
 
-Diplom
-
-1 Ist die Diplomprüfung bestanden, so stellt die PK-LMKD das Diplom aus.
 2 Die Urkunde wird von der Präsidentin oder vom Präsidenten der PK-LMKD unter-
 
 zeichnet.
 3 Die Kosten für die Ausstellung des Diploms richten sich nach Anhang 1 Buch-
 
-stabe C Ziffer 3 LGV12.
+stabe C Ziffer 3 LGV14.
 
 2. Abschnitt: Vollzug
 Art. 34
@@ -878,43 +887,44 @@ Art. 35
 
 Entschädigung
 
-Die Entschädigung der Mitglieder der PK-LMKD richtet sich nach dem 2. Kapitel 1d. Abschnitt (Art. 8l–8t) RVOV13.
+Die Entschädigung der Mitglieder der PK-LMKD richtet sich nach dem 2. Kapitel 1d. Abschnitt (Art. 8l–8t) RVOV15.
 Art. 36
 
 Sekretariat
 
-Das BAG besorgt das Sekretariat für die PK-LMKD.
-
-12
-13
-
-SR 817.02
-SR 172.010.1
-
-11
-
-817.042
-
-Lebensmittel und Gebrauchsgegenstände
+Das BLV besorgt das Sekretariat für die PK-LMKD.
 
 5. Kapitel: Schlussbestimmungen
 Art. 37
 
 Änderung bisherigen Rechts
 
-…14
+…16
+14
+15
+16
+
+SR 817.02
+SR 172.010.1
+Die Änderung kann unter AS 2011 5273 konsultiert werden.
+
+11
+
+817.042
 Art. 38
+
+Lebensmittel und Gebrauchsgegenstände
 
 Ausbildungen nach bisherigem Recht
 
 1 Wer die Ausbildung als Lebensmittelchemikerin oder Lebensmittelchemiker vor
 
 dem 1. Mai 2002 begonnen hat, kann sie nach dem Recht fortsetzen, das bis zur
-Änderung vom 27. März 200215 der Verordnung vom 17. April 199116 über das
+Änderung vom 27. März 200217 der Verordnung vom 17. April 199118 über das
 eidgenössische Lebensmittelchemikerdiplom gegolten hat.
 2 Die Kantone können Ortsexpertinnen und Ortsexperten, die vor dem Inkrafttreten
 
-der Verordnung vom 1. März 199517 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure nach altem Recht ausgebildet
+der Verordnung vom 1. März 199519 über die Mindestanforderungen an Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure nach altem Recht ausgebildet
 worden sind, als Lebensmittelkontrolleurinnen oder als Lebensmittelkontrolleure
 anerkennen, wenn sie sich Kenntnisse in der neuen Lebensmittelgesetzgebung
 angeeignet und eine entsprechende Prüfung bestanden haben.
@@ -935,14 +945,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-14
-15
-16
 17
+18
+19
 
 12
 
-Die Änderung kann unter AS 2011 5273 konsultiert werden.
 AS 2002 681
 AS 1991 1096, 1995 1765
 AS 1995 1756

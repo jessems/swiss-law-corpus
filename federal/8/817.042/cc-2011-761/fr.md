@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/761"
 title: "Ordonnance du 9 novembre 2011 sur la formation et l'examen des personnes chargées de l'exécution de la législation sur les denrées alimentaires (OExaDAl)"
 short: "OExaDAl"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/761/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-761-20120101-fr-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/761/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-761-20151201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la formation et l’examen des personnes chargées
 de l’exécution de la législation sur les denrées alimentaires
 (OExaDAl)
-du 9 novembre 2011 (Etat le 1er janvier 2012)
+du 9 novembre 2011 (Etat le 1er décembre 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 41, al. 1, et 41a, al. 1 et 3, de la loi du 9 octobre 1992 sur
@@ -51,18 +51,18 @@ c.
 contrôleur des denrées alimentaires.
 
 Chapitre 2
-Diplôme fédéral de chimiste des denrées alimentaires
 Section 1
+
+Diplôme fédéral de chimiste des denrées alimentaires
 Obtention du diplôme
+
 Art. 3
 
 Principes
 
-1 Seuls
+1 Seuls les titulaires du diplôme fédéral de chimiste des denrées alimentaires (DCh-
 
-les titulaires du diplôme fédéral de chimiste des denrées alimentaires
-(DChDAl) peuvent être nommés chimiste cantonal ou être engagés à ce poste.
-
+DAl) peuvent être nommés chimiste cantonal ou être engagés à ce poste.
 2 Tout candidat au DChDAl doit remplir les conditions suivantes:
 
 a.
@@ -168,16 +168,18 @@ analyse des risques;
 c.
 
 organisation et procédure du contrôle des denrées alimentaires en Suisse;
+RS 811.11
+[RO 2000 948. RO 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307
+3437 ch. II 18, 2011 5871, 2012 3655 chiff. I 10. RO 2014 4103 annexe ch. I 1].
+Voir actuellement la LF du 30 sept. 2011 sur l’encouragement et la coordination des
+hautes écoles (RS 414.20).
+
+Formation et examen des personnes chargées de l’exécution de la législation
+sur les denrées alimentaires. O
 
 d.
 
 épidémiologie;
-
-RS 811.11
-RS 414.20
-
-Formation et examen des personnes chargées de l’exécution de la législation
-sur les denrées alimentaires
 
 e.
 
@@ -216,13 +218,13 @@ Diplôme
 1 Pour obtenir le DChDAl, le candidat doit apporter la preuve qu’il remplit les
 
 conditions définies aux art. 4 et 5.
-2 Il est tenu de remettre à l’Office fédéral de la santé publique (OFSP) tous les
+2 Il est tenu de remettre à l’Office fédéral de la sécurité alimentaire et des affaires
 
-documents pertinents.
+vétérinaires (OSAV)4 tous les documents pertinents.
 3 Les émoluments perçus pour la délivrance du diplôme sont calculés selon l’annexe
 
 1, let. C, ch. 1, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et
-les objets usuels (ODAlOUs)4.
+les objets usuels (ODAlOUs)5.
 
 Section 2
 
@@ -238,6 +240,8 @@ alimentaires
 
 4
 
+5
+
 a.
 
 veiller à assurer des possibilités de formation selon l’art. 5;
@@ -252,6 +256,9 @@ c.
 rendre des décisions indiquant si les conditions sont remplies et délivrer les
 diplômes.
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 817.02
 
 3
@@ -264,17 +271,19 @@ Denrées alimentaires et objets usuels
 Indemnité
 
 L’indemnisation des membres de la CE-DChDAl est régie par le chap. 2, section 1d
-(art. 8l à 8t), de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration5.
+(art. 8l à 8t), de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration6.
 Art. 9
 
 Secrétariat
 
-L’OFSP assure le secrétariat de la CE-DChDAl.
+L’OSAV assure le secrétariat de la CE-DChDAl.
 
 Chapitre 3
-Diplôme fédéral d’inspecteur des denrées alimentaires
 Section 1
+
+Diplôme fédéral d’inspecteur des denrées alimentaires
 Obtention du diplôme
+
 Art. 10
 
 Principe
@@ -322,14 +331,14 @@ législation sur les denrées alimentaires,
 
 ment.
 
-5
+6
 
 4
 
 RS 172.010.1
 
 Formation et examen des personnes chargées de l’exécution de la législation
-sur les denrées alimentaires
+sur les denrées alimentaires. O
 
 Art. 12
 
@@ -361,9 +370,9 @@ e.
 
 toxicologie dans les domaines des denrées alimentaires et des objets usuels;
 
-f.
+f.7
 
-bases de la nutrition;
+…
 
 g.
 
@@ -413,6 +422,8 @@ alimentaires.
 
 2 Elle comporte:
 
+7
+
 a.
 
 un cours général sur les méthodes d’analyse;
@@ -429,6 +440,8 @@ une introduction aux analyses de laboratoire simples;
 d.
 
 un cours sur le service externe.
+
+Abrogée par le ch. I de l’O du 28 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4249).
 
 5
 
@@ -499,12 +512,12 @@ heures.
 
 3 Les émoluments perçus pour l’examen sont calculés selon l’annexe 1, let. C, ch. 2,
 
-ODAlOUs6.
+ODAlOUs8.
 Art. 15
 
 Inscription et admission à l’examen
 
-1 Le candidat adresse une demande écrite d’admission à l’OFSP.
+1 Le candidat adresse une demande écrite d’admission à l’OSAV.
 2 Il joint à sa demande:
 
 a.
@@ -520,18 +533,18 @@ visée à l’art. 13.
 3 La Commission d’examen pour le diplôme d’inspecteur des denrées alimentaires
 
 (CE-DIDAl) décide de l’admission à l’examen.
-6
+8
 
 6
 
 RS 817.02
 
 Formation et examen des personnes chargées de l’exécution de la législation
-sur les denrées alimentaires
+sur les denrées alimentaires. O
 
 817.042
 
-4 Les émoluments fixés à l’annexe 1 ODAlOUs7 doivent être acquittés avant
+4 Les émoluments fixés à l’annexe 1 ODAlOUs9 doivent être acquittés avant
 l’examen.
 
 Art. 16
@@ -566,7 +579,7 @@ si la moyenne générale est au moins égale à 4,0;
 
 b.
 
-s’il n’y a pas plus d’une note inférieure à 4, et
+s’il n’y a pas plus d’une note inférieure à 4; et
 
 c.
 
@@ -596,7 +609,7 @@ Diplôme
 1 La CE-DIDAl délivre le diplôme lorsque l’examen est réussi.
 2 Le diplôme est signé par le président de la CE-DIDAl.
 
-7
+9
 
 RS 817.02
 
@@ -609,7 +622,7 @@ Denrées alimentaires et objets usuels
 3 Les
 
 émoluments perçus pour la délivrance du diplôme sont calculés selon
-l’annexe 1, let. C, ch. 2, ODAlOUs8.
+l’annexe 1, let. C, ch. 2, ODAlOUs10.
 
 Section 2
 
@@ -645,17 +658,19 @@ Art. 22
 Indemnité
 
 L’indemnisation des membres de la CE-DIDAl est régie par le chap. 2, section 1d
-(art. 8l à8t), OLOGA9.
+(art. 8l à8t), OLOGA11.
 Art. 23
 
 Secrétariat
 
-L’OFSP assure le secrétariat de la CE-DIDAl.
+L’OSAV assure le secrétariat de la CE-DIDAl.
 
 Chapitre 4
-Diplôme fédéral de contrôleur des denrées alimentaires
 Section 1
+
+Diplôme fédéral de contrôleur des denrées alimentaires
 Obtention du diplôme
+
 Art. 24
 
 Principe
@@ -663,8 +678,8 @@ Principe
 Tout candidat au diplôme fédéral de contrôleur des denrées alimentaires (DCDAl)
 doit remplir les conditions suivantes:
 
-8
-9
+10
+11
 
 8
 
@@ -684,7 +699,7 @@ RS 817.02
 RS 172.010.1
 
 Formation et examen des personnes chargées de l’exécution de la législation
-sur les denrées alimentaires
+sur les denrées alimentaires. O
 
 Art. 25
 
@@ -770,7 +785,7 @@ Denrées alimentaires et objets usuels
 
 4 Le émoluments perçus pour l’examen sont calculés selon l’annexe 1, let. C, ch. 3,
 
-ODAlOUs10.
+ODAlOUs12.
 Art. 28
 
 Partie pratique de l’examen
@@ -789,7 +804,7 @@ Art. 29
 
 Inscription et admission à l’examen
 
-1 Le candidat adresse une demande écrite d’admission à l’OFSP.
+1 Le candidat adresse une demande écrite d’admission à l’OSAV.
 2 Il joint à sa demande:
 
 a.
@@ -804,16 +819,18 @@ des art. 25 et 26.
 3 La CE-DCDAl décide de l’admission à l’examen.
 4 Les
 
-émoluments fixés à l’annexe 1 ODAlOUs11 doivent être acquittés avant
+émoluments fixés à l’annexe 1 ODAlOUs13 doivent être acquittés avant
 l’examen.
 Art. 30
 
 Résultat de l’examen
 
 1 Chaque matière visée aux art. 27 et 28 est notée.
-2 Les notes obtenues aux épreuves de la partie pratique et celles obtenues aux épreu-
+2 Les
 
-ves de la partie théorique font toutes deux l’objet d’une moyenne.
+notes obtenues aux épreuves de la partie pratique et celles obtenues aux
+épreuves de la partie théorique font toutes deux l’objet d’une moyenne.
+
 3 Les notes suivent le barème défini à l’art. 16.
 4 Le
 
@@ -825,7 +842,7 @@ chaque note à la CE-DCDAl.
 a.
 
 si la moyenne de la partie pratique et celle de la partie théorique sont au
-moins égales à 4,0, et
+moins égales à 4,0; et
 
 b.
 
@@ -835,8 +852,8 @@ s’il aucune note n’est inférieure à 3.
 
 décision.
 
-10
-11
+12
+13
 
 10
 
@@ -844,7 +861,7 @@ RS 817.02
 RS 817.02
 
 Formation et examen des personnes chargées de l’exécution de la législation
-sur les denrées alimentaires
+sur les denrées alimentaires. O
 
 Art. 31
 
@@ -873,7 +890,7 @@ Diplôme
 3 Les
 
 émoluments perçus pour la délivrance du diplôme sont calculés selon
-l’annexe 1, let. C, ch. 3, ODAlOUs12.
+l’annexe 1, let. C, ch. 3, ODAlOUs14.
 
 Section 2
 
@@ -887,7 +904,7 @@ alimentaires
 1 La CE-DCDAl exécute les dispositions de la section 1.
 2 Ses tâches consistent notamment à:
 
-12
+14
 
 a.
 
@@ -932,20 +949,22 @@ Denrées alimentaires et objets usuels
 Indemnité
 
 L’indemnisation des membres de la CE-DCDAl est régie par le chap. 2, section 1d
-(art. 8l à8t), OLOGA13.
+(art. 8l à8t), OLOGA15.
 Art. 36
 
 Secrétariat
 
-L’OFSP assure le secrétariat de la CE-DCDAl.
+L’OSAV assure le secrétariat de la CE-DCDAl.
 
 Chapitre 5
-Art. 37
 
 Dispositions finales
+
+Art. 37
+
 Modification du droit en vigueur
 
-...14
+…16
 Art. 38
 
 Formations régies par l’ancien droit
@@ -953,12 +972,12 @@ Formations régies par l’ancien droit
 1 Les personnes qui ont commencé la formation de chimiste des denrées alimentaires
 
 avant le 1er mai 2002 peuvent poursuivre cette formation selon le droit en vigueur
-jusqu’à la modification du 27 mars 200215 de l’ordonnance du 17 avril 1991 concernant le diplôme fédéral de chimiste en denrées alimentaires16.
+jusqu’à la modification du 27 mars 200217 de l’ordonnance du 17 avril 1991 concernant le diplôme fédéral de chimiste en denrées alimentaires18.
 2 Les cantons peuvent reconnaître en qualité de contrôleur des denrées alimentaires
 
 les experts locaux qui ont été formés selon l’ancien droit avant l’entrée en vigueur
 de l’ordonnance du 1er mars 1995 sur les conditions minimales que doivent remplir
-les contrôleurs des denrées alimentaires17, à condition que ces experts aient acquis
+les contrôleurs des denrées alimentaires19, à condition que ces experts aient acquis
 des connaissances sur la nouvelle législation et qu’ils aient réussi l’examen correspondant.
 3 Le contenu des examens que passent les candidats inscrits avant le 1er novembre
 
@@ -977,16 +996,16 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-13
-14
 15
 16
 17
+18
+19
 
 12
 
 RS 172.010.1
-La modification peut être consultée au RO 2011 5273.
+La mod. peut être consultée au RO 2011 5273.
 RO 2002 681
 RO 1991 1096, 1995 1765
 RO 1995 1756
