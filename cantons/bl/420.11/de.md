@@ -3,146 +3,94 @@ jurisdiction: "BL"
 number: "420.11"
 title: "Verordnung zum Beschaffungsgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/8972/de"
+version: "2015-12-01"
+source: "https://www.lexfind.ch/tolv/221894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2474"
 format: "pdf"
 ---
 
-1
-
 420.11
+
+1
 
 Verordnung
 zum Beschaffungsgesetz (Beschaffungsverordnung)
-Vom 25. Januar 2000 (Stand 1. August 2012)
-
+Vom 25. Januar 2000 (Stand 1. Dezember 2015)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841),
 beschliesst:
 
 1 Anforderungen an Anbieterinnen und Anbieter
 § 1
-Nachweis der Einhaltung der GAV
+
+Nachweis der Einhaltung der GAV und Bestätigung zur Einhaltung von Auflagen und Verpflichtungen *
 1
-Anbietende, die beteiligte Arbeitgeber eines Gesamtarbeitsvertrages sind, haben mit jedem Angebot eine schriftliche Bestätigung der zuständigen Paritätischen Kommission vorzulegen, dass der GAV, insbesondere bezüglich
-Arbeitszeit, Löhne, Lohnzuschläge und Sozialleistungen, eingehalten wird.
+Anbietende, die als Arbeitgeber in den Geltungsbereich eines Gesamtarbeitsvertrages fallen, haben mit jedem Angebot eine schriftliche Bestätigung der zuständigen Paritätischen Organe vorzulegen, dass der GAV, insbesondere bezüglich Arbeitszeit, Löhne, Lohnzuschläge und Sozialleistungen, eingehalten
+wird. *
 2
-Anbietende aus GAV-geregelten Branchen, die nicht beteiligte Arbeitgeber eines Gesamtarbeitsvertrages sind, haben bei jedem Angebot nachzuweisen,
-dass der gemäss Beschaffungsgesetz massgebende GAV eingehalten wird;
-dieser Nachweis muss in der Regel durch schriftliche Bestätigung einer der folgenden Stellen erbracht werden:
-a.
-Paritätische Kommissionen;
-b.
-eine Beschaffungsstelle einer andern kantonalen Verwaltung;
-c. * ein vom Anbietenden unabhängiges Treuhandbüro, welches über die notwendige Fachkompetenz und Unabhängigkeit für Revisionen verfügt.
+Anbietende haben mit jedem Angebot eine Bestätigung beizubringen, dass
+sie die im Gesetz vom 3. Juni 19992) über öffentliche Beschaffungen vorgesehenen Auflagen erfüllen und die vertraglichen Verpflichtungen nach § 22a dieses Gesetzes eingehen. *
+a. * …
+b. * …
+c. * …
 3
-Die Beschaffungsstellen und das KIGA können von den Paritätischen Kommissionen Aufschluss über deren zweckmässige Organisation verlangen.
+Bestätigungen nach Absatz 1 ohne Angabe einer Gültigkeitsdauer dürfen bei
+Einreichung des Angebots nicht älter als 6 Monate sein. *
 4
-Für Subunternehmen, Unterakkordantinnen und Unterakkordanten sowie
-temporäre Arbeitskräfte haben die Anbietenden die Bestätigung vor Beginn des
-Arbeitseinsatzes beizubringen.
+…*
 5
-Bei temporären Arbeitskräften hat sie sich auf Arbeitszeit, Löhne einschliesslich Entschädigungen für Ferien und Feiertage, Lohnzuschläge und den Schutz
-vor Lohnausfall bei Krankheit zu erstrecken.
+…*
 6
-Bestätigungen ohne Angabe einer Gültigkeitsdauer dürfen bei Einreichung
-des Angebotes nicht älter als 6 Monate sein.
-1) SGS 100, GS 29.276
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1090
-
-2
-
-420.11
-
+…*
 § 2
 Nachweis der Einhaltung des Gleichstellungsgesetzes
 1
 Der Nachweis der Gewährleistung des Bundesgesetzes über Gleichstellung
 für Frau und Mann ist durch eine Selbstdeklaration zu erbringen.
-§ 3*
-Kontrollen, Kontrollstellen und Kosten
-1
-Die Kontrolle der Einhaltung der GAV bzw. der geltenden orts- und branchenüblichen Arbeitsbedingungen obliegt dem Kantonalen Amt für Industrie,
-Gewerbe und Arbeit (KIGA).
-2
-Das KIGA kann eine dafür geeignete Organisation als kontrollierende Stelle
-einsetzen. Diese muss die Anforderungen von § 7 Absatz 3 des Gesetzes vom
-24. Januar 20081) über die Bekämpfung der Schwarzarbeit (GSA) erfüllen. Das
-KIGA regelt die Einzelheiten der Ermächtigung in einer Leistungsvereinbarung.
-3
-Die Auftraggebenden gemäss § 4 des Gesetzes vom 3. Juni 19992) über öffentliche Beschaffungen übermitteln für den Bereich des Bauhaupt- und Baunebengewerbes dem KIGA eine Kopie des rechtskräftigen Zuschlagsentscheides in offenen Verfahren, enthaltend alle für die Kontrolle notwendigen Informationen (Auftraggebender, Auftragnehmender, Projekt/Objekt, Arbeitsgattung, Verfahrensart, Zuschlagssumme und - sofern bekannt - Zeitpunkt der
-Ausführung).
-4
-Das KIGA kann bei den Auftraggebenden punktuell weitere Zuschlagsentscheide einverlangen und den Nachweis der Einhaltung der GAV gemäss § 1
-einfordern.
-5
-Das KIGA kann entsprechende Richtlinien erlassen.
-6
-Die Kontrolle der Einhaltung des Gleichstellungsgesetzes obliegt der Fachstelle für die Gleichstellung von Frau und Mann des Kantons Basel-Landschaft.
-7
-Die kontrollierende Stelle kann für die Kontrollen externe Fachleute beiziehen.
-8
-Die Kontroll- und Abklärungskosten werden den Anbietenden oder Dritten
-auferlegt, wenn sie die Kontrollen und Abklärungen mit unzutreffenden Angaben veranlasst haben.
-9
-Die Kosten werden nach dem effektiven Aufwand berechnet.
-§ 4*
-Nachzahlungspflicht
-1
-Bei festgestellten Verstössen gegen den GAV bzw. gegen die geltenden ortsund branchenüblichen Arbeitsbedingungen, insbesondere bezüglich Arbeitszeit, Löhne, Lohnzuschläge und Sozialleistungen (siehe auch Absatz 3), kann
-das KIGA gegenüber dem betroffenen Auftragnehmenden die daraus resultierenden Nachzahlungen und die Vergütung der Kontroll- und Abklärungskosten
-an die zuständigen Kontrollstellen gemäss § 3 Absatz 1 und 2 verfügen, unter
-Ansetzung einer Zahlungsfrist von 30 Tagen.
-
-1) SGS 814, GS 36.562
-2) SGS 420, GS 33.1062
+1) GS 29.276, SGS 100
+2) GS 33.1062, SGS 420
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1090
 
-3
-
 420.11
 
 2
+§ 3*
 
-Die Zahlungen der Auftragnehmenden an die Kontrollstellen gemäss § 3 Absatz 1 und Absatz 2 sind von diesen wie folgt zu verwenden:
-a.
-zur Deckung der angefallenen Kontroll- und Abklärungskosten;
-b.
-zur Abwicklung der Nachzahlungsmodalitäten im Zusammenhang mit den
-festgestellten GAV-Verstössen bzw. Verstössen gegen die orts- und branchenüblichen Arbeitsbedingungen.
-3
-Die Kontrollstelle gemäss § 3 Absatz 2 informiert das KIGA über die Zahlungseingänge und belegt diesem gegenüber die ordnungsgemässe Verwendung.
-4
-Die Auftragnehmenden haften für Nachzahlungen und die Vergütung der
-Kontroll- und Abklärungskosten von Subunternehmen, Unterakkordantinnen
-und Unterakkordanten sowie an temporäre Arbeitskräfte.
-§ 5*
-Sicherstellungspflicht
+Kontrollen, Kontrollstellen und Kosten ausserhalb der Bereiche
+des Bauhaupt- und Baunebengewerbes *
 1
-In begründeten Fällen kann das KIGA die Auftraggebenden bzw. die Beschaffungsstellen anweisen, bis zu 20% der Auftragssumme zur Sicherstellung von
-Nachzahlungen und Kontroll- und Abklärungskosten zurückzubehalten.
+Die Kontrolle der Einhaltung der Arbeitsbedingungen und weiterer Bestimmungen obliegt dem KIGA (§ 6a Absatz 1 des Gesetzes vom 3. Juni 19993)
+über öffentliche Beschaffungen). *
 2
-Werden vom Auftragnehmenden die vom KIGA verfügten Nachzahlungen und
-Vergütungen von Kontroll- und Abklärungskosten gemäss § 4 Absatz 1 nicht
-innerhalb der verfügten Frist geleistet, so kann das KIGA den Auftraggebenden
-bzw. die Beschaffungsstelle anweisen, ihm die entsprechende Summe aus
-Rückbehalt gemäss Absatz 1, maximal die effektiv zurück behaltene Summe,
-zu überweisen.
+Das KIGA kann dafür nach den Vorgaben des Gesetzes vom 12. Dezember
+20134) über die Bekämpfung der Schwarzarbeit eine geeignete Organisation
+einsetzen. Das KIGA regelt die Einzelheiten in einer Leistungsvereinbarung. *
 3
-Die überwiesene Summe ist vom KIGA wie folgt zu verwenden:
-a.
-zur Deckung der dem KIGA aus dem Verfahren angefallenen Kosten;
-b.
-zur Überweisung an die Kontrollstelle gemäss § 3 Absatz 2 zur Verwendung gemäss § 4 Absatz 2.
+Das KIGA kann bei den Auftraggebenden punktuell Zuschlagsentscheide einverlangen und den Nachweis der Einhaltung der GAV gemäss § 1 einfordern. *
 4
-Nachzahlungspflicht, Sicherstellung und Verwendung des Sicherstellungsrückbehaltes sind in den Ausschreibungsunterlagen und im Vertrag festzuhalten.
+Das KIGA kann entsprechende Richtlinien erlassen. *
+5
+Die Kontroll- und Abklärungskosten werden den Anbietenden oder Dritten
+auferlegt, wenn sie die Kontrollen und Abklärungen mit unzutreffenden Angaben veranlasst haben. *
+6
+Die Kosten werden nach dem effektiven Aufwand berechnet. *
+7
+…*
+8
+…*
+9
+…*
+§ 4*
+
+…
+
+§ 5*
+
+…
+
 § 6
 Ausschluss vom Vergabeverfahren
 1
@@ -152,13 +100,16 @@ Die Beschaffungsstelle entscheidet über den Ausschluss vom Vergabeverfahren.
 3
 Der Entscheid über den zeitlich beschränkten Ausschluss ist den Beschaffungsstellen und den kontrollierenden Stellen mitzuteilen.
 
+3) GS 33.1062, SGS 420
+4) GS 2014.015, SGS 814
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1090
 
 420.11
 
-4
+3
 2 Vergabeverfahren
 
 § 7
@@ -167,29 +118,23 @@ Wahl des Vergabeverfahrens
 Die Wahl des Vergabeverfahrens unterliegt folgenden Beschränkungen: *
 Art des Auftrages:
 
-Das offene oder selektive Verfah- Das Einladungsverfahren ist
-ren ist obligatorisch von mehr
-zulässig bis...
-als...
-
-Aufträge im Bauhauptgewerbe
+Das offene oder selektive
+Verfahren ist obligatorisch
+von mehr als...
+Aufträge im Bauhauptgewerbe CHF 500'000
 (Hoch- u. Tiefbau)
-Aufträge im Baunebengewerbe
+Aufträge im Baunebengewerbe CHF 250'000
 Lieferungen
+CHF 250'000
 Dienstleistungen
+CHF 250'000
 
+Das Einladungsverfahren ist Das freihändige Verfahren ist
+zulässig bis...
+zulässig bis...
 CHF 500'000
 
-CHF 500'000
-
-Das freihändige Verfahren
-ist zulässig
-bis...
 CHF 300'000
-
-CHF 250'000
-CHF 250'000
-CHF 250'000
 
 CHF 250'000
 CHF 250'000
@@ -199,25 +144,28 @@ CHF 150'000
 CHF 100'000
 CHF 150'000
 
-2
-
 Das offene und das selektive Verfahren sind bei jedem Auftragswert zulässig,
 das Einladungsverfahren auch im Anwendungsbereich des freihändigen Verfahrens.
+2
+
 § 8
 Einladungsverfahren
 1
 Sofern es genügend geeignete Anbieterinnen und Anbieter gibt, beträgt die
 Mindestzahl der Aufforderungen zur Einreichung von Angeboten im Einladungsverfahren:
 a.
-bei einem Auftragswert bis CHF 100'000: 3 Einladungen
+bei einem Auftragswert bis CHF 100'000:
+3 Einladungen;
 b.
-bei einem Auftragswert bis CHF 250'000: 5 Einladungen
+bei einem Auftragswert bis CHF 250'000:
+5 Einladungen;
 c.
-bei einem Auftragswert bis CHF 500'000 (nur im Bauhauptgewerbe möglich): 7 Einladungen
+bei einem Auftragswert bis CHF 500'000 (nur im Bauhauptgewerbe möglich):
+7 Einladungen.
 2
-In der Regel ist mindestens eine auswärtige Anbieterinnen oder ein auswärtiger Anbieter zur Angebotsabgabe einzuladen.
+In der Regel ist mindestens 1 auswärtige Anbieterin oder 1 auswärtiger Anbieter zur Angebotsabgabe einzuladen.
 § 9
-Schwellenwerte nach GATT/WTO- Übereinkommen
+Schwellenwerte nach GATT/WTO-Übereinkommen
 1
 Anpassungen der Schwellenwerte für die Anwendbarkeit des GATT/WTOÜbereinkommens und der Interkantonalen Vereinbarung über das öffentliche
 Beschaffungswesen werden im Amtsblatt bekannt gegeben.
@@ -230,17 +178,16 @@ Als massgebender Wert gilt der Wert des einzelnen Auftrages ohne Mehrwertsteuer.
 2
 Für die Anwendbarkeit des GATT/WTO-Übereinkommens über das öffentliche Beschaffungswesen auf Aufträge für ein Bauwerk ist der Gesamtwert des
 Beschaffungsobjektes massgebend.
+3
+Gebühren, Landerwerb und Projektierung sind nicht Bestandteil des massgebenden Wertes eines Bauwerkes.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1090
 
-5
+4
 
 420.11
 
-3
-
-Gebühren, Landerwerb und Projektierung sind nicht Bestandteil des massgebenden Wertes eines Bauwerkes.
 § 11
 Besondere Berechnungsmethoden
 1
@@ -289,22 +236,22 @@ h.
 Ausführungs- und Liefertermine;
 i.
 Stelle, bei der zusätzliche Auskünfte eingeholt werden können;
+j.
+Sprache der Angebote und Unterlagen;
+k.
+Ort und Termin für die Eingabe und die Öffnung des Angebots;
+l.
+Verbindlichkeitsdauer des Angebots;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1090
 
-6
+5
 
 420.11
 
-j.
-k.
-l.
 m.
 
-Sprache der Angebote und Unterlagen;
-Ort und Termin für die Eingabe und die Öffnung des Angebots;
-Verbindlichkeitsdauer des Angebots;
 Zuschlagskriterien in der Reihenfolge ihrer Bedeutung und entsprechend
 ihrer Gewichtung;
 n.
@@ -317,10 +264,7 @@ Bei Ausschreibungen im Anwendungsbereich des GATT/WTO-Übereinkommens über das 
 § 13
 Publikation der Zusammenfassung
 1
-Die vom GATT/WTO-Übereinkommen über das öffentliche Beschaffungswesen vorgeschriebene Zusammenfassung der Ausschreibung in einer der
-Amtssprachen der WTO ist auf der durch den Verein simap.ch 1) elektronisch
-geführten Internetplattform für öffentliche Beschaffungen (www.simap.ch) zu
-veröffentlichen. *
+Die vom GATT/WTO-Übereinkommen über das öffentliche Beschaffungswesen vorgeschriebene Zusammenfassung der Ausschreibung in einer der Amtssprachen der WTO ist auf der durch den Verein simap.ch 5) elektronisch geführten Internetplattform für öffentliche Beschaffungen (www.simap.ch) zu veröffentlichen. *
 2
 Die Zusammenfassung gibt mindestens an:
 a.
@@ -330,7 +274,8 @@ Vergabeverfahren;
 c.
 Gegenstand des Auftrages;
 d.
-die Frist für den Antrag auf Teilnahme am Verfahren oder für die Angebotsabgabe;
+die Frist für den Antrag auf Teilnahme am Verfahren oder für die
+Angebotsabgabe;
 e.
 wo die Ausschreibungsunterlagen bezogen werden können;
 f.
@@ -340,20 +285,8 @@ Gebühren für Ausschreibungsunterlagen
 1
 Die Gebühr für Ausschreibungsunterlagen wird zurückerstattet, wenn innert
 Frist ein vollständiges Angebot eingereicht wird.
-
-1) Verein für ein Informationssystem über das Öffentliche Beschaffungswesen in der Schweiz. - Kompetenzzentrum
-Kanton BL: Zentrale Beschaffungsstelle (ZBS)
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1090
-
-7
-
-420.11
-
 § 15
-Fristen in Verfahren nach GATT/WTO- Übereinkommen
+Fristen in Verfahren nach GATT/WTO-Übereinkommen
 1
 In den Verfahren, die dem GATT/WTO-Übereinkommen über das öffentliche
 Beschaffungswesen unterstehen, dürfen die Fristen in der Regel nicht kürzer
@@ -363,21 +296,32 @@ a.
 b.
 25 Tage von der Ausschreibung an für die Einreichung von Anträgen auf
 Einladung zur Angebotsabgabe im selektiven Verfahren.
-2
+5) Verein für ein Informationssystem über das Öffentliche Beschaffungswesen in der Schweiz. - Kompetenzzentrum
+Kanton BL: Zentrale Beschaffungsstelle (ZBS)
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1090
+
+6
+
+420.11
+
 Die Fristen können in folgenden Fällen verkürzt werden:
 a.
 Wenn eine besondere Anzeige innerhalb von 40 Tagen bis längstens 12
 Monate im voraus erfolgt ist, welche die in der Ausschreibung zu publizierenden Angaben und die Hinweise enthält, dass sich interessierte Anbieterinnen und Anbieter bei der bezeichneten Stelle zu melden haben und
 zusätzlich Auskünfte verlangt werden können. In diesem Fall kann die
 Frist, wenn genügend Zeit zur Ausarbeitung eines Angebotes bleibt, auf
-in der Regel 24 Tage verkürzt werden, in keinem Fall aber auf weniger als
-10 Tage.
+in der Regel 24 Tage verkürzt werden, in keinem Fall aber auf weniger
+als 10 Tage.
 b.
-Wenn es sich um eine zweite oder weitere Ausschreibung von Aufträgen
-wiederkehrender Art handelt, bis auf 24 Tage.
+Wenn es sich um eine 2. oder weitere Ausschreibung von Aufträgen wiederkehrender Art handelt, bis auf 24 Tage.
 c.
 In dringlichen Fällen, welche die Einhaltung der im Regelfall geltenden
 Fristen unpraktikabel machen, auf wenigstens 10 Tage.
+2
+
 § 16
 Sonderfälle
 1
@@ -397,15 +341,6 @@ Wer mit der Ausarbeitung der Ausschreibungsunterlagen betraut wurde, darf
 in der Regel nicht mehr als Anbieterin oder Anbieter am Verfahren teilnehmen.
 2
 Ausnahmen müssen in der Ausschreibung bekanntgegeben werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1090
-
-8
-
-420.11
-
 § 19
 Arbeitsgemeinschaften
 1
@@ -416,16 +351,25 @@ Durch die Bildung von Arbeitsgemeinschaften darf ein ausreichender Wettbewerb ni
 Zuschlagskriterien
 1
 Das wirtschaftlich günstigste Angebot ist jenes mit dem besten Preis-/Leistungs-Verhältnis.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1090
+
+7
+
+420.11
+
 Die Zuschlagskriterien sind für jedes Beschaffungsobjekt aus fachlicher, ökologischer und ökonomischer Sicht festzulegen.
 3
 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliesslich
 nach dem Kriterium des niedrigsten Preises erfolgen.
+2
+
 § 21
 Währung
 1
 Wenn die Ausschreibungsunterlagen nichts anderes bestimmen, muss das
-Angebot auf Schweizer Franken lauten.
+Angebot auf Schweizer Franken6) lauten.
 § 22
 Varianten
 1
@@ -441,23 +385,15 @@ Varianten von Anbietenden, die kein vollständiges, den Ausschreibungsunterlagen
 Vor Ablauf der Eingabefrist darf kein Angebot geöffnet werden.
 2
 Im Protokoll über die Öffnung der Angebote sind mindestens die Namen der
-Vertreterinnen und Vertreter der Beschaffungsstelle, die Namen der Anbietenden sowie das Eingangsdatum und der Netto-Gesamtpreis der einzelnen Angebote festgehalten.
+Vertreterinnen und Vertreter der Beschaffungsstelle, die Namen der Anbietenden sowie das Eingangsdatum und der Netto-Gesamtpreis der einzelnen
+Angebote festgehalten.
 3
 Den Anbietenden sowie den in den gesamtarbeitsvertraglichen Bestimmungen vorgesehenen Vollzugsorganen wird auf Verlangen Einsicht gewährt.
 § 24
 Prüfung der Angebote
 1
 Zur Prüfung der Angebote können Sachverständige beigezogen werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1090
-
-9
-
-420.11
-
 2
-
 Die Auftraggebenden bzw. die Beschaffungsstellen können zur Prüfung des
 Nachweises der GAV-Einhaltung bzw. der Einhaltung der geltenden orts- und
 branchenüblichen Arbeitsbedingungen das KIGA beiziehen. *
@@ -465,6 +401,17 @@ branchenüblichen Arbeitsbedingungen das KIGA beiziehen. *
 Über die rechtzeitig eingegangenen und vollständigen Angebote ist eine objektive Vergleichstabelle zu erstellen.
 4
 Offensichtliche Irrtümer wie Rechnungs- und Schreibfehler sind zu berichtigen. Die Berichtigungen sind in einer Aktennotiz festzuhalten.
+
+6) Internationaler Code: CHF.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1090
+
+8
+
+420.11
+
 § 25
 Korrektur von Angeboten
 1
@@ -504,22 +451,21 @@ bei Aufträgen über den Schwellenwerten des Einladungsverfahrens: die
 Direktionen;
 c.
 bei allen übrigen Aufträgen: die Dienststellen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1090
-
-10
-
-420.11
-
 2
-
 Die Gemeinden und andere Träger kantonaler und kommunaler Aufgaben bezeichnen die für den Vollzug von Beschaffungsgesetz und Verordnung verantwortlichen Stellen.
 § 28
 Statistik
 1
 Die dem Gesetz unterstellten Beschaffungsstellen führen eine Beschaffungsstatistik, welche alle nach GATT/WTO-Verfahren erteilten Aufträge erfasst.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1090
+
+9
+
+420.11
+
 Die Statistiken enthalten folgende Angaben:
 a.
 den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten des GATT/WTO-Übereinkommens gesamthaft und nach Auftraggeberkategorien;
@@ -527,17 +473,20 @@ b.
 den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten des GATT/WTO-Übereinkommens nach Auftraggeber-Kategorien und
 aufgeteilt nach Bau-, Liefer- und Dienstleistungsaufträgen;
 c.
-den Gesamtwert der Aufträge, die gemäss den in den Anhängen vorgesehenen Abweichungen zum GATT/WTO-Übereinkommen vergeben wurden.
+den Gesamtwert der Aufträge, die gemäss den in den Anhängen vorgesehenen Abweichungen zum GATT/WTO-Übereinkommen vergeben
+wurden.
 3
 Die Beschaffungsstatistik ist jährlich der Bau- und Umweltschutzdirektion bis
 Ende März für das Vorjahr abzuliefern.
 4
 Die Bau- und Umweltschutzdirektion erlässt Richtlinien über die Ausgestaltung der Statistik.
+2
+
 § 29
 Aktenaufbewahrungspflicht
 1
 In Beschaffungsverfahren nach GATT/WTO-Übereinkommen sind die
-einschlägigen Unterlagen für die Dauer von mindestens drei Jahren aufzubewahren.
+einschlägigen Unterlagen für die Dauer von mindestens 3 Jahren aufzubewahren.
 
 6 Schlussbestimmungen
 § 30
@@ -545,27 +494,13 @@ Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Verordnung vom 20. Mai 19691) über die Anwendung der Gesamtarbeitsverträge bei Vergebung öffentlicher und subventionierten Aufträge,
+die Verordnung vom 20. Mai 19697) über die Anwendung der Gesamtarbeitsverträge bei Vergebung öffentlicher und subventionierten Aufträge,
 b.
-Regierungsratsbeschluss vom 14. Oktober 19692) betreffend den Vollzug
+Regierungsratsbeschluss vom 14. Oktober 1969 8) betreffend den Vollzug
 es Regierungsratsbeschlusses über die Anwendung der Gesamtarbeitsverträge bei Vergebung staatlicher und Subventionierung kommunaler
 und privater Arbeiten, Aufträge und Lieferungen vom 20 Mai 1969
-
-1) GS 24.103, SGS 420.11
-2) GS 24.199, SGS 420.12
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1090
-
-11
-
-420.11
-
 c.
-
-Die Verordnung vom 26. Mai 1998 3) über die Schwellenwerte im öffentlichen Beschaffungswesen.
-
+Die Verordnung vom 26. Mai 19989) über die Schwellenwerte im öffentlichen Beschaffungswesen.
 § 31
 Inkrafttreten
 1
@@ -573,8 +508,9 @@ Diese Verordnung tritt mit Ausnahme der § 3, § 4 Absatz 1 und § 24 Absatz 2
 am 1. Februar 2000 in Kraft.
 2
 § 3, § 4 Absatz 1 und § 24 Absatz 2 treten am 1. Januar 2001 in Kraft.
-
-3) GS 33.166, SGS 420.13
+7) GS 24.103, SGS 420.11
+8) GS 24.199, SGS 420.12
+9) GS 33.166, SGS 420.13
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -582,10 +518,10 @@ GS 33.1090
 
 420.11
 
-12
+10
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -675,18 +611,238 @@ geändert
 
 GS 37.1002
 
+08.12.2015
+
+01.12.2015
+
+§1
+
+Titel geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 1 Abs. 2, lit. a.
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 1 Abs. 2, lit. b.
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 1 Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 1 Abs. 3
+
+geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 1 Abs. 4
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 1 Abs. 5
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 1 Abs. 6
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§3
+
+Titel geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 3 Abs. 4
+
+geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 3 Abs. 5
+
+geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 3 Abs. 6
+
+geändert
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 3 Abs. 7
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 3 Abs. 8
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§ 3 Abs. 9
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§4
+
+aufgehoben
+
+GS 2015.076
+
+08.12.2015
+
+01.12.2015
+
+§5
+
+aufgehoben
+
+GS 2015.076
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1090
 
 420.11
 
-13
+11
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -704,6 +860,56 @@ Erstfassung
 
 GS 33.1090
 
+§1
+
+08.12.2015
+
+01.12.2015
+
+Titel geändert
+
+GS 2015.076
+
+§ 1 Abs. 1
+
+08.12.2015
+
+01.12.2015
+
+geändert
+
+GS 2015.076
+
+§ 1 Abs. 2
+
+08.12.2015
+
+01.12.2015
+
+geändert
+
+GS 2015.076
+
+§ 1 Abs. 2, lit. a.
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
+
+§ 1 Abs. 2, lit. b.
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
+
 § 1 Abs. 2, lit. c.
 
 08.02.2000
@@ -713,6 +919,56 @@ GS 33.1090
 geändert
 
 GS 33.1129
+
+§ 1 Abs. 2, lit. c.
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
+
+§ 1 Abs. 3
+
+08.12.2015
+
+01.12.2015
+
+geändert
+
+GS 2015.076
+
+§ 1 Abs. 4
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
+
+§ 1 Abs. 5
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
+
+§ 1 Abs. 6
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
 
 §3
 
@@ -724,7 +980,127 @@ totalrevidiert
 
 GS 37.1002
 
+§3
+
+08.12.2015
+
+01.12.2015
+
+Titel geändert
+
+GS 2015.076
+
+§ 3 Abs. 1
+
+08.12.2015
+
+01.12.2015
+
+geändert
+
+GS 2015.076
+
+§ 3 Abs. 2
+
+08.12.2015
+
+01.12.2015
+
+geändert
+
+GS 2015.076
+
+§ 3 Abs. 3
+
+08.12.2015
+
+01.12.2015
+
+geändert
+
+GS 2015.076
+
+§ 3 Abs. 4
+
+08.12.2015
+
+01.12.2015
+
+geändert
+
+GS 2015.076
+
+§ 3 Abs. 5
+
+08.12.2015
+
+01.12.2015
+
+geändert
+
+GS 2015.076
+
+§ 3 Abs. 6
+
+08.12.2015
+
+01.12.2015
+
+geändert
+
+GS 2015.076
+
+§ 3 Abs. 7
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
+
+§ 3 Abs. 8
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
+
+§ 3 Abs. 9
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
+
 §4
+
+03.07.2012
+
+01.08.2012
+
+totalrevidiert
+
+GS 37.1002
+
+§4
+
+08.12.2015
+
+01.12.2015
+
+aufgehoben
+
+GS 2015.076
+
+§5
 
 03.07.2012
 
@@ -736,13 +1112,13 @@ GS 37.1002
 
 §5
 
-03.07.2012
+08.12.2015
 
-01.08.2012
+01.12.2015
 
-totalrevidiert
+aufgehoben
 
-GS 37.1002
+GS 2015.076
 
 § 7 Abs. 1
 
