@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordinanza del 26 gennaio 2011 sul numero d'identificazione delle imprese (OIDI)"
 short: "OIDI"
 lang: "it"
-version: "2014-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20141215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20141215-it-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20151201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul numero d’identificazione delle imprese
 431.031
 
 (OIDI)
-del 26 gennaio 2011 (Stato 15 dicembre 2014)
+del 26 gennaio 2011 (Stato 1° dicembre 2015)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 18 giugno 20101 sul numero d’identificazione
@@ -39,7 +39,7 @@ beneficiari istituzionali di cui all’articolo 2 capoverso 1 della legge del 22
 3 Non sono unità IDI ai sensi dell’articolo 3 capoverso 1 lettera c numero 6 LIDI le
 
 persone fisiche che detengono animali e che non rientrano nel campo d’applicazione
-degli articoli 7 e 18a dell’ordinanza del 27 giugno 19953 sulle epizoozie.
+degli articoli 7, 18a e 21 dell’ordinanza del 27 giugno 19953 sulle epizoozie.4
 Art. 2
 
 Registrazione dei servizi IDI
@@ -66,6 +66,9 @@ RS 431.03
 RS 192.12
 3
 RS 916.401
+4
+Nuovo testo giusta il n. 1 dell’all. all’O del 28 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4255).
 
 1
 
@@ -73,7 +76,7 @@ RS 916.401
 
 Statistica
 
-b.4 registri settoriali: registri cantonali dell’agricoltura, raccolte di dati degli
+b.5 registri settoriali: registri cantonali dell’agricoltura, raccolte di dati degli
 uffici cantonali di veterinaria, raccolte di dati dei chimici o dei laboratori
 cantonali, registro dell’Ufficio federale dell’agricoltura, registro delle professioni mediche, registro delle professioni sanitarie (NAREG), registri cantonali degli avvocati, albi cantonali dei notai;
 c.
@@ -81,10 +84,10 @@ c.
 registri delle casse di compensazione AVS, registri fiscali cantonali, registro
 IVA;
 
-d.5 altri registri: registro delle imprese e degli stabilimenti dell’UST, raccolte di
+d.6 altri registri: registro delle imprese e degli stabilimenti dell’UST, raccolte di
 dati dell’Amministrazione federale delle dogane concernenti le imprese
 attive in ambito di esportazione o importazione, sistema d’informazione centrale sulla migrazione (SIMIC), registri dell’Istituto nazionale svizzero di
-assicurazione contro gli infortuni (Suva) e degli assicuratori di cui all’articolo 68 della legge federale del 20 marzo 19816 sull’assicurazione contro gli
+assicurazione contro gli infortuni (Suva) e degli assicuratori di cui all’articolo 68 della legge federale del 20 marzo 19817 sull’assicurazione contro gli
 infortuni, il registro delle imprese del Principato del Liechtenstein.
 2 Gli altri servizi IDI hanno la facoltà di notificare unità IDI. La loro notifica è presa
 
@@ -119,9 +122,9 @@ Struttura dell’IDI
 
 L’IDI è composto da:
 
-4
 5
 6
+7
 
 2
 
@@ -238,7 +241,7 @@ c.
 
 categoria di unità IDI;
 
-d.7 i seguenti numeri d’identificazione:
+d.8 i seguenti numeri d’identificazione:
 1. Authorised Economic Operator (AEO),
 2. Data Universal Numbering System (numero D-U-N-S),
 3. Global Location Number (GLN),
@@ -279,7 +282,7 @@ servizi IDI che hanno notificato dati sull’unità IDI;
 m. IDI determinante in caso di soppressione di un doppione.
 2 Nel registro IDI sono iscritte le seguenti caratteristiche del sistema:
 
-7
+8
 
 4
 
@@ -475,7 +478,7 @@ Diritto di consultazione dei servizi IDI
 zionali di tutte le unità IDI.
 2 Il servizio IDI del Principato del Liechtenstein può accedere esclusivamente ai dati
 
-delle unità IDI del proprio territorio.8
+delle unità IDI del proprio territorio.9
 Art. 20
 
 Comunicazione dell’IDI in caso di interrogazioni collettive
@@ -497,7 +500,7 @@ camente gli IDI accessibili pubblicamente.
 5 Per le interrogazioni collettive da parte di privati sono riscossi emolumenti. Questi
 
 ultimi sono stabiliti conformemente all’articolo 1 lettera h dell’ordinanza del
-25 giugno 20039 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+25 giugno 200310 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 Art. 21
 
 Protezione dei dati
@@ -516,8 +519,8 @@ tate.
 
 della Confederazione.
 
-8
 9
+10
 
 Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
 RS 431.09
@@ -595,7 +598,14 @@ Disposizione transitoria relativa al servizio di coordinamento
 
 Il servizio di coordinamento cantonale di cui all’articolo 18 LIDI assicura l’informazione, il coordinamento e la pianificazione e informa l’UST sull’avanzamento
 dell’introduzione.
+
+8
+
+Numero d’identificazione delle imprese. O
+
 Art. 26
+
+431.031
 
 Disposizioni transitorie relative alla modifica del numero del registro
 di commercio
@@ -604,12 +614,6 @@ di commercio
 1 L’UST attribuisce l’IDI alle unità giuridiche iscritte in forma elettronica nel regi-
 
 stro di commercio in base ai dati iscritti nel Registro delle imprese e degli stabilimenti.
-8
-
-Numero d’identificazione delle imprese. O
-
-431.031
-
 2 L’UST notifica l’IDI agli uffici cantonali del registro di commercio competenti,
 
 all’Ufficio federale del registro di commercio e al Foglio ufficiale svizzero di commercio.
@@ -633,9 +637,9 @@ Allegato
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…10
+…11
 
-10
+11
 
 10
 
