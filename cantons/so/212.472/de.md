@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.472"
 title: "Verordnung über die Führung des Grundbuches"
 lang: "de"
-version: "2015-04-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/4423/show_as_json"
+version: "2015-12-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/4425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16337"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Führung des Grundbuches
 
-Vom 26.09.1995 (Stand 01.04.2015)
+Vom 26.09.1995 (Stand 01.12.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -170,13 +170,15 @@ beschliesst:
 
 ###### § 26\* …
 
-###### § 27 Zugriff im Abrufverfahren, Datenbezug, Meldewesen (Art. 28, 29 und 30 GBV)\*
+###### § 27 Zugriff im Abrufverfahren, Datenbezug, Meldewesen, Entzug Berechtigung (Art. 28, 29 und 30 GBV)\*
 
 <sup>1</sup> Das Finanzdepartement bewilligt den Zugriff auf die Daten des informatisierten Grundbuchs im elektronischen Abrufverfahren. Das Finanzdepartement schliesst mit den Zugriffberechtigten eine Vereinbarung nach Art. 29 der Grundbuchverordnung des Bundesrates vom 23. September 2011 (GBV)[^9] ab.\*
 
 <sup>2</sup> Das Grundbuchamt darf die Daten der Grundstücksbeschreibung sowie die Adressen der Personen, denen Rechte an Grundstücken zustehen, auf dem Weg der elektronischen Übermittlung beziehen (Art. 20 Abs. 3 GBV).\*
 
 <sup>3</sup> Meldungen des Grundbuchverwalters nach § 15 dürfen elektronisch übermittelt werden.
+
+<sup>4</sup> Werden die bezogenen Daten missbräuchlich verwendet, so entzieht das Finanzdepartement die Zugriffsberechtigung mittels beschwerdefähiger Verfügung (Art. 30 Abs. 3 GBV).\*
 
 ###### § 28 Meldung von Änderungen (Art. 15 GBV)\*
 
@@ -273,6 +275,8 @@ GS 93, 655
 | 20.10.2014 | 01.04.2015 | § 11 Abs. 1 | geändert | GS 2014, 45 |
 | 20.10.2014 | 01.04.2015 | § 13 Abs. 1 | geändert | GS 2014, 45 |
 | 20.10.2014 | 01.04.2015 | § 21 Abs. 1, a) | geändert | GS 2014, 45 |
+| 15.09.2015 | 01.12.2015 | § 27 | Sachüberschrift geändert | GS 2015, 47 |
+| 15.09.2015 | 01.12.2015 | § 27 Abs. 4 | eingefügt | GS 2015, 47 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -329,9 +333,11 @@ GS 93, 655
 | § 25 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
 | § 26 | 23.10.2006 | 01.01.2007 | aufgehoben | - |
 | § 27 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 27 | 15.09.2015 | 01.12.2015 | Sachüberschrift geändert | GS 2015, 47 |
 | § 27 Abs. 1 | 06.11.2006 | 01.01.2007 | geändert | - |
 | § 27 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 27 Abs. 2 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 27 Abs. 4 | 15.09.2015 | 01.12.2015 | eingefügt | GS 2015, 47 |
 | § 28 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
 | § 28 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 
@@ -346,4 +352,4 @@ GS 93, 655
 [^9]: SR 211.432.1.
 [^10]: GS 75, 152 (BGS 212.471.1).
 [^11]: GS 79, 197 (BGS 212.473.71).
-[^12]: AS 1995, 14ff.
+[^12]: AS 1995, 14 ff.
