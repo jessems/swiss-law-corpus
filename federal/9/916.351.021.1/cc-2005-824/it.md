@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella produzione lattiera (OIgPL)"
 short: "OIgPL"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20130101-it-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20151201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’igiene nella produzione lattiera
 916.351.021.1
 
 (OIgPL)
-del 23 novembre 2005 (Stato 1° gennaio 2013)
+del 23 novembre 2005 (Stato 1° dicembre 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visto l’articolo 2 dell’ordinanza del 20 ottobre 20102 sul controllo del latte;
@@ -70,7 +70,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 20 ott. 2010, in vigore dal 1° 
 916.351.021.1
 Art. 3
 
-Agricoltura
+Produzione agricola
 
 Tenuta e cura degli animali
 
@@ -141,7 +141,7 @@ dopo il carico dell’alpe.
 
 916.351.021.1
 
-Igiene nella produzione lattiera
+Igiene nella produzione lattiera. O del DFI
 
 3 La prova di Schalm può essere sostituita dalla determinazione, per ogni vacca, del
 
@@ -158,9 +158,9 @@ Trattamento con medicamenti
 1 Per i trattamenti medicamentosi vanno osservate le esigenze dell’ordinanza del
 
 18 agosto 20048 sui medicamenti per uso veterinario.
-2 L’obbligo di tenere un registro è retto dagli articoli 25–29 dell’ordinanza del
+2 L’obbligo di tenere un registro è retto dagli articoli 25–29 dell’ordinanza del 18
 
-18 agosto 2004 sui medicamenti per uso veterinario.
+agosto 2004 sui medicamenti per uso veterinario.
 
 Sezione 4: Esigenze relative al latte
 Art. 8
@@ -187,17 +187,18 @@ Sostanze inibitrici
 non accertabili
 
 a
-
-Media geometrica mensile dei risultati di analisi di almeno due campioni per ogni
-mese civile
-b Media geometrica mensile dei risultati di analisi di almeno due campioni per ogni
-mese civile
+b
 
 7
 8
 9
 10
 11
+
+Media geometrica mensile dei risultati di analisi di almeno due campioni per ogni
+mese civile
+Media geometrica mensile dei risultati di analisi di almeno due campioni per ogni
+mese civile
 
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008
 (RU 2008 567).
@@ -213,7 +214,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 20 ott. 2010, in vigore dal 1° 
 
 916.351.021.1
 
-Agricoltura
+Produzione agricola
 
 b.12 Latte di altre specie animali
 Criterio
@@ -224,8 +225,7 @@ Numero di germi a 30 °C (al ml)
 
 < 1 500 000 o < 500 000, purché il
 latte sia destinato alla fabbricazione di
-prodotti di latte crudo senza
-trattamento termico
+prodotti di latte crudo senza trattamento termico
 non accertabili
 
 Sostanze inibitrici
@@ -292,12 +292,13 @@ latte di animali munti meno di due volte al giorno;
 i.
 
 latte di vacche che producono meno di due litri di latte al giorno;
+
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008
 (RU 2008 567).
 Introdotto dal n. I dell’O del DFI del 20 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5025).
 
-Igiene nella produzione lattiera
+Igiene nella produzione lattiera. O del DFI
 
 j.
 
@@ -350,7 +351,10 @@ latte.
 2 Prima dell’inizio della mungitura i capezzoli, la mammella e le parti adiacenti
 
 devono essere puliti.
+3 In fase di premungitura il latte di ogni animale deve essere controllato al fine di
 
+rilevare anomalie organolettiche o fisico-chimiche. Il latte che presenta anomalie
+organolettiche o fisico-chimiche non può essere utilizzato quale derrata alimentare.
 14
 15
 
@@ -362,12 +366,8 @@ Introdotto dal n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 20
 
 916.351.021.1
 
-Agricoltura
+Produzione agricola
 
-3 In fase di premungitura il latte di ogni animale deve essere controllato al fine di
-
-rilevare anomalie organolettiche o fisico-chimiche. Il latte che presenta anomalie
-organolettiche o fisico-chimiche non può essere utilizzato quale derrata alimentare.
 4 I trattamenti per immersione o per vaporizzazione dei capezzoli sono possibili solo
 se autorizzati dall’Istituto svizzero per gli agenti terapeutici.
 
@@ -413,6 +413,7 @@ diverse per la fabbricazione di formaggi. La temperatura d’immagazzinamento no
 può però oltrepassare i 18 °C. Non appena la temperatura di immagazzinamento
 oltrepassa gli 8 °C la trasformazione deve effettuarsi al più tardi 24 ore dopo
 l’ultima mungitura. La sicurezza alimentare deve essere garantita in ogni momento.16
+
 16
 
 6
@@ -420,7 +421,7 @@ l’ultima mungitura. La sicurezza alimentare deve essere garantita in ogni mome
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008
 (RU 2008 567).
 
-Igiene nella produzione lattiera
+Igiene nella produzione lattiera. O del DFI
 
 Art. 15
 
@@ -428,11 +429,9 @@ Art. 15
 
 Trasporto del latte
 
-1 Il
+1 Il latte va trasportato verso l’azienda di trasformazione in modo accurato e igieni-
 
-latte va trasportato verso l’azienda di trasformazione in modo accurato e
-igienico.
-
+co.
 2 La catena del freddo dev’essere mantenuta durante il trasporto e all’arrivo presso
 
 lo stabilimento di destinazione la temperatura del latte non deve superare i 10 °C.
@@ -510,7 +509,7 @@ calda a una temperatura di almeno 85 °C.
 916.351.021.1
 Art. 19
 
-Agricoltura
+Produzione agricola
 
 Qualità dell’acqua
 
@@ -570,7 +569,7 @@ ritiro del latte, ma non per l’immagazzinamento di siero o di latte magro.
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008
 (RU 2008 567).
 
-Igiene nella produzione lattiera
+Igiene nella produzione lattiera. O del DFI
 
 Art. 24
 
@@ -654,13 +653,13 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 
 916.351.021.1
 
-Agricoltura
+Produzione agricola
 
-Allegato 1
+Allegato 119
 (art. 4 cpv. 2)
 
-Alimenti per animali vietati o il cui impiego è soggetto
-a restrizioni
+Alimenti per animali vietati o il cui impiego è soggetto a
+restrizioni
 Al bestiame da latte e agli animali tenuti nelle stalle del bestiame da latte è vietato
 o, autorizzato con restrizioni, somministrare gli alimenti per animali elencati di
 seguito.
@@ -716,7 +715,7 @@ cipolle,
 
 –
 
-alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 199919
+alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 199920
 sul libro dei prodotti destinati all’alimentazione degli animali,
 
 –
@@ -726,6 +725,7 @@ alimenti composti non destinati al bestiame da latte.
 2 Alimenti per animali ammessi in quantità limitate
 
 19
+20
 
 10
 
@@ -738,12 +738,14 @@ cavoli rapa, cavoli bianchi, radici di cicoria: al massimo 10 kg di materia fres
 foglie di cavolo e di cavolo rapa, cavoli da foraggio, colza, ravizzone, spergola, miscele di veccia: al massimo 1/3 della razione complessiva (materia
 secca),
 
+Aggiornato dal n. I dell’O del DFI del 30 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4253).
 [RU 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 n. II 5217 all. n. 7,
 2007 4477 V n. 21, 2008 3663 n. II III, 2009 2853 n. II, 2010 381 2511. RU 2011 5699
-art. 22]. Vedi ora l’O del 26 ott. 2011 concernente la produzione e l’immissione sul mercato degli alimenti per animali, additivi per alimenti per animali e alimenti dietetici per
-animali, in vigore dal 1° gen. 2012 (RS 916.307.1).
+art. 22]. Vedi ora: l’O del DEFR del 26 ott. 2011, in vigore dal 1° gen. 2012 (RS
+916.307.1).
 
-Igiene nella produzione lattiera
+Igiene nella produzione lattiera. O del DFI
 
 –
 
@@ -761,6 +763,9 @@ verde.
 4 Somministrazione di siero e di altri sottoprodotti liquidi del latte
 La somministrazione di siero e di altri sottoprodotti liquidi del latte deve soddisfare
 le seguenti esigenze:
+
+21
+
 –
 
 I prodotti devono essere somministrati all’esterno della stalla e dell’area di
@@ -779,8 +784,9 @@ acciaio al cromo-nickel o di materia plastica.
 
 –
 
-Solo l’azienda che trasforma il latte dell’azienda di produzione può ritirare il
-siero non pastorizzato o gli altri sottoprodotti liquidi del latte non pastorizzati.
+Il siero e altri sottoprodotti liquidi del latte devono essere sottoposti a un
+trattamento termico prima di essere somministrati conformemente alle prescrizioni dell’allegato 5 numero 31a dell’ordinanza del 25 maggio 201121
+concernente l’eliminazione dei sottoprodotti di origine animale.
 
 –
 
@@ -813,11 +819,13 @@ Il siero e gli altri sottoprodotti liquidi del latte ritirati la sera del giorno
 essere somministrati al più tardi entro mezzogiorno (presso le aziende di
 estivazione: entro il giorno stesso).
 
+RS 916.441.22
+
 11
 
 916.351.021.1
 
-Agricoltura
+Produzione agricola
 
 Allegato 2
 (art. 5)
@@ -881,7 +889,7 @@ trebbie di malto fresche,
 
 lievito fresco,
 
-Igiene nella produzione lattiera
+Igiene nella produzione lattiera. O del DFI
 
 916.351.021.1
 
@@ -958,7 +966,7 @@ animali ai quali sono somministrati insilati.
 
 14
 
-Agricoltura
+Produzione agricola
 
 –
 

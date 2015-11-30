@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Verordnung des EDI vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP)"
 short: "VHyMP"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20130101-de-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20151201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 916.351.021.1
 
 (VHyMP)
-vom 23. November 2005 (Stand am 1. Januar 2013)
+vom 23. November 2005 (Stand am 1. Dezember 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf Artikel 2 der Milchprüfungsverordnung vom 20. Oktober 20102
@@ -70,7 +70,7 @@ Fassung gemäss Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2
 916.351.021.1
 Art. 3
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Haltung und Pflege der Tiere
 
@@ -140,7 +140,7 @@ gemelk, die von den Viehzuchtverbänden durchgeführt werden, oder die permanent
 
 916.351.021.1
 
-Hygiene bei der Milchproduktion
+Hygiene bei der Milchproduktion. V des EDI
 
 viertelsweise Leitfähigkeitsmessung als Kontrolle herangezogen werden. Ist die
 Zellzahl der Milch einer Kuh höher als 150 000 oder weicht die Leitfähigkeit der
@@ -216,7 +216,7 @@ Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 
 916.351.021.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Kriterium
 
@@ -265,6 +265,7 @@ Euters oder anderen Wunden, die die Milch nachteilig beeinflussen können;
 g. Milch, die in den ersten acht Tagen nach Beginn der Laktation gewonnen
 wird;
 h. Milch von Tieren, die weniger als zweimal pro Tag gemolken werden;
+
 13
 
 4
@@ -272,7 +273,7 @@ h. Milch von Tieren, die weniger als zweimal pro Tag gemolken werden;
 Eingefügt durch Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5025).
 
-Hygiene bei der Milchproduktion
+Hygiene bei der Milchproduktion. V des EDI
 
 916.351.021.1
 
@@ -335,7 +336,7 @@ Eingefügt durch Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 
 916.351.021.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 4 Zitzenbäder und -sprays dürfen nur verwendet werden, wenn sie vom Schweizeri-
 
@@ -396,14 +397,13 @@ ren.
 Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 (AS 2008 567).
 
-Hygiene bei der Milchproduktion
+Hygiene bei der Milchproduktion. V des EDI
 
 916.351.021.1
 
 2 Während dem Transport muss die Kühlkette aufrechterhalten bleiben, und beim
 
-Eintreffen am Bestimmungsort darf die Milchtemperatur nicht mehr als 10 °C
-betragen.
+Eintreffen am Bestimmungsort darf die Milchtemperatur nicht mehr als 10 °C betragen.
 
 7. Abschnitt: Reinigung und Desinfektion
 Art. 16
@@ -478,7 +478,7 @@ wasser von mindestens 85 °C verwendet werden.
 916.351.021.1
 Art. 19
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Wasserqualität
 
@@ -536,7 +536,7 @@ zur Lagerung von Schotte und Magermilch verwendet werden.
 Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 (AS 2008 567).
 
-Hygiene bei der Milchproduktion
+Hygiene bei der Milchproduktion. V des EDI
 
 Art. 24
 
@@ -615,7 +615,7 @@ Milchproduktion wird aufgehoben.
 916.351.021.1
 Art. 27
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Inkrafttreten
 
@@ -623,10 +623,10 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 10
 
-Hygiene bei der Milchproduktion
+Hygiene bei der Milchproduktion. V des EDI
 
 916.351.021.1
-Anhang 1
+Anhang 119
 (Art. 4 Abs. 2)
 
 Verbotene oder nur beschränkt einsetzbare Futtermittel
@@ -687,13 +687,17 @@ Zwiebelgewächse
 –
 
 Futtermittel, die die Anforderungen der Futtermittelbuch-Verordnung vom
-10. Juni 199919 nicht erfüllen
+10. Juni 199920 nicht erfüllen
 
 –
 
 Mischfuttermittel, die nicht für Milchtiere bestimmt sind
 
 2 Mengenmässig begrenzt einsetzbare Futtermittel
+
+19
+20
+
 –
 
 Kohlrüben, Weissrüben, Zichorienwurzeln: max. 10 kg Frischsubstanz pro
@@ -708,22 +712,28 @@ Wickgemenge: insgesamt max. 1/3 der gesamten Ration (Trockensubstanz)
 
 Lebertran und Lebertranprodukte: max. 50 g pro Tier und Tag
 
-3 Zeitlich begrenzt einsetzbare Futtermittel
-–
-19
-
-Rübenblattsilage: während der Vegetationsperiode verboten
-SR 916.307.1
+Bereinigt gemäss Ziff. I der V des EDI vom 30. Okt. 2015, in Kraft seit 1. Dez. 2015
+(AS 2015 4253).
+[AS 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217, 2007 4477 Ziff. V
+21, 2008 3663, 2009 2853, 2010 381 2511. AS 2011 5699 Art. 22]. Siehe heute: die V des
+WBF vom 26. Okt. 2011 (SR 916.307.1).
 
 11
 
 916.351.021.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
+
+3 Zeitlich begrenzt einsetzbare Futtermittel
+–
+
+Rübenblattsilage: während der Vegetationsperiode verboten
 
 4 Verfütterung von Schotte und anderen flüssigen Milchnebenprodukten
 Bei Verfütterung von Schotte und anderen flüssigen Milchnebenprodukten sind
 folgende Anforderungen einzuhalten:
+
+21
 
 12
 
@@ -744,7 +754,8 @@ oder Kunststoff sein.
 
 –
 
-Unpasteurisierte Schotte oder andere unpasteurisierte flüssige Milchnebenprodukte dürfen nur vom Verarbeitungsbetrieb, der die Milch des Milchproduktionsbetriebes verarbeitet, bezogen werden.
+Schotte und andere flüssige Milchnebenprodukte sind vor der Verfütterung nach den Vorschriften von Anhang 5 Ziffer 31a der Verordnung vom 25.
+Mai 201121 über die Entsorgung von tierischen Nebenprodukten zu erhitzen.
 
 –
 
@@ -776,7 +787,9 @@ Schotte und nicht konservierte andere flüssige Milchnebenprodukte müssen
 bis spätestens am Mittag (in Sömmerungsbetrieben gleichentags) verfüttert
 werden.
 
-Hygiene bei der Milchproduktion
+SR 916.441.22
+
+Hygiene bei der Milchproduktion. V des EDI
 
 916.351.021.1
 Anhang 2
@@ -848,7 +861,7 @@ Zuckerarten und Zuckerwasser als Einzelfuttermittel
 
 916.351.021.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 2.2 Zeitlich begrenzt einsetzbare Futtermittel
 Kartoffelflocken: Während der Vegetationsperiode ist die Verfütterung direkt in die
