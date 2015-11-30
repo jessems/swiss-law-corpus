@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/786"
 title: "Ordinanza del 26 ottobre 2011 sulla protezione dei dati personali del personale federale (OPDPers)"
 short: "OPDPers"
 lang: "it"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130801-it-pdf-a.pdf"
+version: "2015-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20151201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del personale federale
 172.220.111.4
 
 (OPDPers)
-del 26 ottobre 2011 (Stato 1° agosto 2013)
+del 26 ottobre 2011 (Stato 1° dicembre 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 27 capoverso 2, 27a capoverso 6, 27c capoverso 7, 27d capoverso 6
@@ -68,7 +68,7 @@ RS 120.4
 
 172.220.111.4
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Sezione 2: Protezione dei dati e sicurezza dei dati
 Art. 4
@@ -135,7 +135,7 @@ art. 29 cpv 1]. Vedi ora l’O del 9 dic. 2011 concernente l’informatica e la 
 Nuovo testo giusta il n. I dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1617).
 
-Protezione dei dati personali
+Protezione dei dati personali del personale federale. O
 
 172.220.111.4
 
@@ -205,17 +205,13 @@ sviluppo del personale per la pianificazione della carriera e dello sviluppo;
 3
 
 172.220.111.4
-
-Personale federale
-
 g.
+
+Consiglio federale e Amministrazione federale
 
 gestione delle indennità per la pianificazione e la determinazione della retribuzione;
 
-h.
-
-gestione degli eventi per l’amministrazione di manifestazioni e corsi;
-
+h.8 gestione dell’apprendimento per l’amministrazione e il sostegno di manifestazioni e corsi, corsi online inclusi;
 i.
 
 calcolo delle spese di viaggio per il rilevamento e la contabilità di viaggi,
@@ -262,7 +258,7 @@ il sistema d’informazione poggia su una base legale;
 b.
 
 il sistema d’informazione è stato notificato all’Incaricato federale della protezione dei dati e della trasparenza, ad eccezione delle collezioni di dati di
-cui all’articolo 18 OLPD8;
+cui all’articolo 18 OLPD9;
 
 c.
 
@@ -274,14 +270,16 @@ dei dati.
 
 colare protezione dei loro impiegati ai fini dell’amministrazione del personale nel
 loro ambito.
-
 8
+9
 
 4
 
+Nuovo testo giusta il n. I dell’O del 21 ott. 2015, in vigore dal 1° dic. 2015
+(RU 2015 4095).
 RS 235.11
 
-Protezione dei dati personali
+Protezione dei dati personali del personale federale. O
 
 Art. 12
 
@@ -341,7 +339,7 @@ dei candidati.
 172.220.111.4
 Art. 18
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Informazione sui test della personalità
 
@@ -404,7 +402,7 @@ lizzati.
 
 6
 
-Protezione dei dati personali
+Protezione dei dati personali del personale federale. O
 
 Art. 24
 
@@ -463,7 +461,7 @@ procedura e poi distrutti.
 
 172.220.111.4
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Sezione 2: Sistema d’informazione per gli atti del personale
 Art. 29
@@ -485,8 +483,7 @@ dell’Aggruppamento Difesa.
 2 Questo
 
 sistema è disciplinato negli articoli 72g–72gsexies dell’ordinanza del
-16 dicembre 20099 sui sistemi d’informazione militari.10
-
+16 dicembre 200910 sui sistemi d’informazione militari.11
 Art. 31
 
 Dati ripresi da BV PLUS
@@ -523,8 +520,8 @@ li del trattamento dei dati gestiti da quest’ultimo nel campo di loro pertinen
 salva la responsabilità dei dipartimenti per i propri centri di prestazione di servizi in
 materia di personale. I servizi responsabili badano all’esattezza dei dati.
 3 L’UFIT è responsabile della gestione tecnica del sistema atti del personale BV.
-9
 10
+11
 
 8
 
@@ -532,7 +529,7 @@ RS 510.911
 Nuovo testo giusta il n. III dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013
 (RU 2013 2209).
 
-Protezione dei dati personali
+Protezione dei dati personali del personale federale. O
 
 Art. 35
 
@@ -543,7 +540,7 @@ Diritto d’accesso
 I servizi del personale consentono un accesso limitato nel tempo ai dati del sistema
 atti del personale BV agli impiegati che chiedono di consultare i propri atti.
 
-Capitolo 5:11
+Capitolo 5:12
 Fascicoli della Consulenza sociale del personale
 dell’Amministrazione federale
 Sezione 1: Disposizioni generali
@@ -577,7 +574,7 @@ consigliare e sostenere nell’ambito della gestione dei redditi e della regolaz
 b.
 
 decidere in merito alle domande di prestazioni previste dall’ordinanza del
-18 dicembre 200212 concernente il fondo di soccorso del personale federale;
+18 dicembre 200213 concernente il fondo di soccorso del personale federale;
 
 c.
 
@@ -591,8 +588,8 @@ vate presso l’UFPER per dieci anni dopo la conclusione dell’attribuzione dei
 di custodirli. I dati considerati senza valore archivistico dall’Archivio federale sono
 distrutti.
 
-11
 12
+13
 
 Nuovo testo giusta il n. I dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1617).
@@ -602,7 +599,7 @@ RS 172.222.023
 
 172.220.111.4
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Sezione 2: Sistema d’informazione della CSPers
 Art. 36b
@@ -635,7 +632,7 @@ Responsabilità
 
 CSPers.
 
-Capitolo 6:13 Dati relativi alla salute
+Capitolo 6:14 Dati relativi alla salute
 Sezione 1: Disposizioni generali
 Art. 37
 
@@ -656,14 +653,14 @@ Comunicazione di dati a terzi
 
 comunicate al servizio del personale. Il contenuto dei documenti medici è comunicato al servizio del personale o a terzi soltanto se l’impiegato ha dato previamente il
 suo consenso scritto.
-13
+14
 
 10
 
 Nuovo testo giusta il n. I dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1617).
 
-Protezione dei dati personali
+Protezione dei dati personali del personale federale. O
 
 172.220.111.4
 
@@ -728,7 +725,7 @@ gestione tecnica del sistema informatico del servizio medico e adotta misure org
 
 172.220.111.4
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Capitolo 7: Disposizioni finali
 Art. 42
@@ -737,10 +734,10 @@ Abrogazione e modifica del diritto vigente
 
 1 L’ordinanza
 
-del 3 luglio 200114 concernente la protezione dei dati personali
+del 3 luglio 200115 concernente la protezione dei dati personali
 nell’Amministrazione federale è abrogata.
 
-2 ... 15
+2 ... 16
 
 Art. 43
 
@@ -748,8 +745,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-14
 15
+16
 
 12
 
@@ -758,9 +755,9 @@ La mod. può essere consultata alla RU 2011 5589.
 
 172.220.111.4
 
-Protezione dei dati personali
+Protezione dei dati personali. O
 
-Allegato 116
+Allegato 117
 (art. 8 e 10 cpv. 4)
 
 BV PLUS
@@ -797,7 +794,7 @@ E
 5
 
 Gestione del personale
-Controlling/Approvazione
+Controlling / Approvazione
 Revisioni
 Controlling
 Sostegno della gestione
@@ -810,7 +807,9 @@ Approvazione
 
 Servizio tecnico
 
-16
+17
+
+Nuovo testo giusta il n. II dall’O del 21 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4095).
 
 13
 
@@ -821,14 +820,30 @@ Propri dati
 Propri dati e dati dei collaboratori
 subordinati
 
-Nuovo testo giusta il n. II cpv. 1 dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1617).
-
-172.220.111.4
-
 14
 
+M2)
+6
+A
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
 3
 A
+S
+S
 S
 S
 S
@@ -842,8 +857,11 @@ S
 S
 S
 
+S
 3
 A
+S
+S
 S
 S
 S
@@ -861,25 +879,8 @@ Servizi delle finanze
 
 Servizi del personale
 
-S
-
-Superiori
-
-M2)
-6
-A
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
+Centri di prestazione
+di servizi
 
 Revisori
 
@@ -901,8 +902,10 @@ M1)
 M1)
 M1)
 M1)
+M1)
+M1)
 
-Collaboratori
+Superiori
 
 Solo via portale
 Solo lettura
@@ -914,23 +917,29 @@ Attribuzione organizzativa
 Dati personali
 Stato del conteggio
 Disabilità
-Diritto al congedo
 Indirizzi
 Orario di lavoro teorico
 Retribuzione di base
 Relazioni bancarie
 Versamenti esterni
 Retribuzione e deduzioni ricorrenti
+Pagamenti complementari
+Elementi del contratto
+Privilegi concernenti i viaggi
 
-UFIT-CCSAP (supporto)
+UFIT-CCSAP
+(supporto)
 
-UFPER-CCRU (supporto)
+UFPER-CCRU
+(supporto)
 
 Indicazione
 
-Centri di prestazione di servizi
+Collaboratori
 
-Personale federale
+172.220.111.4
+
+Consiglio federale e Amministrazione federale
 
 S, M3)
 
@@ -941,23 +950,25 @@ D
 S
 S
 M3)
-M3)
 
 1, 2
 E
 S
 S
+S
+
 M3)
+S
+S
 M3)
 
 S
-M3)
 S
 S
-M3)
 
 S
-M3)
+S
+
 S
 S
 
@@ -977,10 +988,14 @@ M
 M
 M
 M
+M
+M
 
 M
-1
+1, 2
 C
+M
+M
 M
 M
 M
@@ -998,10 +1013,23 @@ M
 C
 S
 
+S
+
+S
+
 15
 
 S
+S
 
+S
+
+S
+S
+S
+S
+S
+S
 S
 S
 
@@ -1021,6 +1049,11 @@ M
 M
 M
 M
+M
+M
+M
+
+Superiori
 
 M
 M
@@ -1029,7 +1062,6 @@ M
 M
 M
 M
-DFAE
 M
 M
 M
@@ -1039,21 +1071,26 @@ M
 M
 M
 M
-
-Collaboratori
+M
+M
+M
 
 Servizi delle finanze
 
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
 S
 S
 S
@@ -1062,36 +1099,18 @@ S
 
 Servizi del personale
 
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-Centri di prestazione di servizi
-
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
 M2)
 M2)
 M2)
@@ -1100,23 +1119,36 @@ M2)
 M2)
 M2)
 
-Revisori
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
+Centri di prestazione
+di servizi
 
 CDF
 
-UFIT-CCSAP (supporto)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
 
-Pagamenti complementari
-Elementi del contratto
-Privilegi concernenti i viaggi
+Revisori
+
+UFIT-CCSAP
+(supporto)
+
 Osservanza dei termini
 Famiglia / persona di riferimento
 Formazione
@@ -1128,92 +1160,66 @@ Procure
 Dati interni all’azienda
 Statistiche
 Funzioni aziendali
-Istruzioni
-Assicurazione sociale svizzera
+Assicurazione sociale Svizzera
 Assicurazioni
+Dati fiscali Svizzera
+Supplemento attribuzione organizzativa Svizzera
+Prestiti di documenti
+Indicazione della data
+Prestiti / mutui
+Statuto di dimora
 
-UFPER-CCRU (supporto)
+UFPER-CCRU
+(supporto)
 
 Indicazione
 
-S
+Collaboratori
+
+172.220.111.4
+
+Protezione dei dati personali. O
+
 S
 M3)
 S
 
 S
 
-Superiori
-
-172.220.111.4
-
-Protezione dei dati personali
-
-S
-S
-S
 M3)
 S
 
 S
-S
 
 S
 
 S
 
 S
-
 S
 
 S
 
-172.220.111.4
+S
+S
+S
+S
+S
+S
+S
+
+S
+S
+
+S
+
+S
+S
+S
+S
 
 16
 
-Revisori
-
-Centri di prestazione di servizi
-
-Servizi del personale
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
 S
 S
 S
@@ -1246,116 +1252,36 @@ M
 M
 M
 M
+S
 M
 M
 M
-
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
+S
 
 Superiori
 
-CDF
-
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
-Collaboratori
-
-UFIT-CCSAP (supporto)
-
-Dati fiscali Svizzera
-Prestiti
-Indicazioni sulla data
-Prestiti / mutui
-Statuto di dimora
-Informazione rilevazione presenze
-Affiliazioni
-Versamenti di prestiti / mutui
-Servizio militare / civile
-Compensazione diritti al congedo
-Comunicazione
-Messaggi
-Dati base Cassa pensioni
-Valori individuali Cassa pensioni
-Misure complementari
-Valori default foglio del tempo di lavoro
-Occupazione accessoria
-
-UFPER-CCRU (supporto)
-
-Indicazione
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+S
+M
+M
+M
+S
 
 Servizi delle finanze
 
-Personale federale
-
-S
-S
-S
-
-S
-S
-S
-
-S
-S
-
-S
-
-M3)
-S
-S
-S
-
-M3)
-S
-S
-
-172.220.111.4
-
-17
-
-M2)
-M2)
-
-S
-S
-
-M
-
-M
-
 S
 S
 S
@@ -1366,138 +1292,121 @@ S
 S
 S
 S
-
-M
-M
-M
-M
-S
-M
-M
-M
-M
-M
-M
-
-M
-M
-M
-M
-S
-M
-M
-M
-M
-M
-M
-
 S
 S
-
-M
-M
-
-M
-M
-
-Superiori
-
-M1)
-M1)
-
 S
-
-Collaboratori
-
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
-M2)
+S
+S
+S
+S
+S
+S
 
 Servizi del personale
 
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-M1)
-
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
 S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-S
-
-Centri di prestazione di servizi
-
+M2)
+M2)
+M2)
 M2)
 
-Revisori
-
-M1)
+Centri di prestazione
+di servizi
 
 CDF
 
-UFIT-CCSAP (supporto)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+S
+M1)
+M1)
+M1)
+M1)
 
-Statuto esportazione
+Revisori
+
+UFIT-CCSAP
+(supporto)
+
+Informazione sulla rilevazione delle presenze
+Affiliazioni
+Versamenti di prestiti / mutui
+Servizio militare / civile
+Comunicazione
+Messaggi
+Cassa pensioni, dati base
+Cassa pensioni, valori individuali
+Misure complementari
+Foglio del tempo di lavoro, valori predefiniti
+Occupazione accessoria
 Indennità monte ore
-Informazione sulla trasmissione di dati
 Indennità di residenza Ufficio
+Impostazioni ESS per il giustificativo di retribuzione
+Giustificativo di retribuzione
 Pianificazione costi del personale
 Spese di formazione e perfezionamento Svizzera
 Oggetto (Unità organizzativa, posto in organico)
 Oggetto (posto)
-Collegamento
-Descrizione verbale (Unità organizzativa, posto in organico)
-Stato maggiore (Unità organizzativa, posto in organico)
-Pagamento teorico
-Vacante
-Caratteristiche contabilizzazione (Unità organizzativa, posto in
-organico)
-Tempo di lavoro (Unità organizzativa, posto in organico)
-Gruppo / cerchia di collaboratori
 
-UFPER-CCRU (supporto)
+UFPER-CCRU
+(supporto)
 
 Indicazione
 
-Servizi delle finanze
+Collaboratori
 
-Protezione dei dati personali
+172.220.111.4
 
-S
-
-S
+Consiglio federale e Amministrazione federale
 
 S
 S
 
 S
+
+M3)
+M3)
 S
 
+S
+S
+
+S
+
+S
+
+M3)
+
+S
+
+S
+S
 S
 
 S
@@ -1508,54 +1417,101 @@ S
 
 172.220.111.4
 
-18
+Protezione dei dati personali. O
 
-S
-S
-S
+17
 
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-S
+CDF
 
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-M
-S
+Revisori
 
-S
+Centri di prestazione
+di servizi
 
-Superiori
-
-S
+Servizi del personale
 
 Collaboratori
 
+Superiori
+
+M1)
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+S
+
+S
+
+M1)
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+S
+
+S
+
+M1)
+M1)
+M1)
+M1)
+
+M2)
+M2)
+M2)
+M2)
+
+S
+S
+S
+S
+
+S
+S
+S
+S
+
+M
+M
+M
+M
+
+M
+M
+M
+M
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
 S
 S
 S
@@ -1563,6 +1519,7 @@ S
 S
 S
 S
+
 S
 S
 S
@@ -1570,11 +1527,392 @@ S
 S
 S
 S
+
+M
+M
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+M
+M
+M
+
 S
+
+S
+
+S
+
+S
+
+M1)
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+S
+
+S
+
+M1)
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+S
+
 S
 
 Servizi delle finanze
 
+UFIT-CCSAP
+(supporto)
+
+Collegamento oggetto Unità organizzativa, posto in organico,
+posti, persona, centro di costo
+Descrizione verbale (Unità organizzativa, posto in organico, tipo
+di training)
+Stato maggiore (Unità organizzativa, posto in organico)
+Pagamento teorico (posto in organico)
+Vacante (posto in organico)
+Caratteristiche della contabilizzazione (Unità organizzativa, posto
+in organico)
+Tempo di lavoro (posto in organico)
+Gruppo / cerchia di collaboratori (posto in organico)
+Obsoleto (posto in organico)
+Ripartizione dei costi (Unità organizzativa, posto in organico)
+Prezzi (tipo di training, training, e-Training)
+Potenzialità (tipo di risorse)
+Capacità (training, tipo di curriculum, tipo di risorse) / numero di
+partecipanti
+Periodo di validità (training, tipo di curriculum, qualifica) / validità
+delle competenze
+Informazioni sul training (training, curriculum, programma del
+training) / caratteristiche del corso
+
+UFPER-CCRU
+(supporto)
+
+Indicazione
+
+S
+
+172.220.111.4
+
+Consiglio federale e Amministrazione federale
+
+18
+
+Servizi del personale
+
+Collaboratori
+
+Superiori
+
+M
+
+M
+
+S
+
+S
+
+S
+
+M
+
+M
+
+S
+
+S
+
+S
+S
+
+S
+S
+
+M
+M
+
+M
+M
+
+S
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+S
+S
+S
+S
+S
+S
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+M1)
+
+M2)
+
+S
+
+M1)
+
+M2)
+
+S
+
+M1)
+
+M2)
+
+S
+
+M1)
+M1)
+
+M2)
+M2)
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
+S
+
+Servizi delle finanze
+
+Centri di prestazione
+di servizi
+
+M
+
+CDF
+
+M
+
+UFIT-CCSAP
+(supporto)
+
+S
+
+UFPER-CCRU
+(supporto)
+
+Informazioni supplementari legate al luogo (luogo, Unità organizzativa)
+Indirizzi (Unità organizzativa, posto in organico, posto di lavoro,
+luogo, risorse, ditta, persona esterna)
+Informazioni sul tipo di training (tipo di training, tipo di
+curriculum)
+Procedura
+Indirizzo e-mail (posto di lavoro, persona esterna, Unità organizzativa, posto in organico, ditta)
+Registrazione del nome (persona esterna)
+Svolgimento pratico (training) / programma d'insegnamento
+Informazioni sulla fattura / compensazione (Unità organizzativa)
+Svolgimento teorico (tipo di training) / orari del corso e risultati
+Link su Internet (tipo di training, tipo di curriculum)
+Informazioni sul tipo di training (gruppo di training)
+Assenze
+Presenze
+Supplenze
+Disponibilità
+Monte ore assenze
+Monte ore presenze
+
+Revisori
+
+Indicazione
+
+S
+S
+S
+
+S
+
+M3)
+M3)
+M3)
+M3)
+S
+M3)
+
+G
+S
+M3)
+G, M3)
+S
+G, M3)
+
+19
+
+M2)
+M2)
+
+S
+S
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+S
+S
+
+M
+M
+
+M
+M
+
+Superiori
+
+M1)
+M1)
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+
+Servizi delle finanze
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+Servizi del personale
+
 M2)
 M2)
 M2)
@@ -1592,7 +1930,8 @@ M2)
 M2)
 M2)
 
-Servizi del personale
+Centri di prestazione
+di servizi
 
 CDF
 
@@ -1615,59 +1954,212 @@ M1)
 
 Revisori
 
-UFIT-CCSAP (supporto)
+UFIT-CCSAP
+(supporto)
 
-Ripartizione dei costi (Unità organizzativa, posto in organico)
-Indirizzi (Unità organizzativa)
-Categoria di personale
-Assenze
-Presenze
-Disponibilità
-Monte ore assenze
-Monte ore presenze
 Giustificativi retribuzione
 Eventi tempo
 Default trasferimento tempo
 Correzione monte ore
-Pianificazione dei costi
-Diritti all’estero
-Retribuzione di base informazioni supplementari
-Approvazioni
+Calendario annuale
+Calendario mensile
+Contenuto statico del training (tipo di training, training)
+Informazioni sul tipo di curriculum (tipo di curriculum)
+Contenuto del tipo di training (tipo di training) / descrizione
+Forma del training (tipo di training, tipo di curriculum) / tipo
+Prescrizioni di attuazione (tipo di training)
+Contenuto del training (training, e-training) / descrizione
+Pianificazione costi del personale (Unità organizzativa)
+Pianificazione costi del personale (posto in organico)
+Impostazioni «workflow» (tipo di training, tipo di curriculum)
+«Collaboration Room» (tipo di training, tipo di curriculum) /
+riunione virtuale
+Modello «Collaboration Room» (tipo di training)
+Gestione della rielaborazione (tipo di training, tipo di curriculum) /
+presenza al corso
 
-UFPER-CCRU (supporto)
+UFPER-CCRU
+(supporto)
 
 Indicazione
 
-Centri di prestazione di servizi
+Collaboratori
 
-Personale federale
+172.220.111.4
 
-M3)
-M3)
-M3)
-S
-M3)
+Protezione dei dati personali. O
 
 S
-S
-G, M3)
-S
-G, M3)
-
 M3)
 S
+S
+S
+S
+S
 
 S
 S
 S
+S
+S
+S
 
+S
+S
+S
+S
+
+S
+S
+S
+S
+
+M3)
+
+20
+
+Revisori
+
+Centri di prestazione
+di servizi
+
+Servizi del personale
+
+M2)
+
+S
+
+S
+
+M
+
+M
+
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+M1)
+
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+M2)
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+
+S
+S
+S
+S
+S
+
+M
+M
+M
+M
+M
+S
+M
+M
+M
+M
+M
+
+M
+M
+M
+M
+M
+S
+M
+M
+M
+M
+M
+
+S
+S
+S
+S
+
+Superiori
+
+CDF
+
+M1)
+
+Servizi delle finanze
+
+UFIT-CCSAP
+(supporto)
+
+Gestione corrispondenza (tipo di training, tipo di curriculum) /
+«workflow»
+Opzioni di gestione delle versioni (tipo di training) / ciclo di vita
+Albergo (risorse)
+Dati organizzazione training (ditta) / organizzatore della formazione
+Diritti all’estero
+Retribuzione di base informazioni supplementari
+Approvazioni
+Ruolo / professione / compensazione
+Gruppi di prestazioni (Unità organizzativa, posto in organico)
+Gestione attachment (tipo di training, tipo di curriculum, training)
+Rivalutazione posto in organico
+Categoria di personale (posto in organico)
+
+UFPER-CCRU
+(supporto)
+
+Indicazione
+
+Collaboratori
+
+172.220.111.4
+
+Consiglio federale e Amministrazione federale
+
+S
 S
 M3)
 
 S
 G
 
-Protezione dei dati personali
+S
+S
+S
+
+S
+S
+S
+
+S
+
+Protezione dei dati personali del personale federale. O
 
 172.220.111.4
 Allegato 2
@@ -1692,11 +2184,11 @@ Lettera di motivazione
 Curriculum vitae
 Attestati, diplomi, referenze e altri documenti
 
-19
+21
 
 172.220.111.4
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Allegato 3
 (art. 26)
@@ -1818,9 +2310,9 @@ Valutazione dell’idoneità medica
 
 Certificati medici
 
-20
+22
 
-Protezione dei dati personali
+Protezione dei dati personali del personale federale. O
 
 172.220.111.4
 
@@ -1912,13 +2404,13 @@ Formalità del passaggio
 
 Determinate categorie di personale
 
-21
+23
 
 172.220.111.4
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
-Allegato 417
+Allegato 418
 (art. 36)
 
 Dati dei fascicoli della CSPers
@@ -1979,17 +2471,17 @@ Attribuzione dei fondi per l’integrazione professionale
 
 Domanda al fondo di soccorso del personale federale
 
-17
+18
 
-22
+24
 
 Introdotto dal n. II cpv. 2 dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1617).
 
-Protezione dei dati personali
+Protezione dei dati personali del personale federale. O
 
 172.220.111.4
-Allegato 518
+Allegato 519
 (art. 37)
 
 Dati dei documenti medici
@@ -2046,15 +2538,15 @@ Diagnosi
 
 Idoneità medica
 
-18
+19
 
 Introdotto dal n. II cpv. 2 dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1617).
 
-23
+25
 
 172.220.111.4
 
-24
+26
 
-Personale federale
+Consiglio federale e Amministrazione federale
