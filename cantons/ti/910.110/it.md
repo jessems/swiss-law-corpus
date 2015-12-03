@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2015-07-10"
-source: "https://www.lexfind.ch/tolv/115559/it"
+version: "2015-12-04"
+source: "https://www.lexfind.ch/tolv/115567/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
@@ -25,12 +25,13 @@ TITOLO I
 Generalità
 
 Competenza
-Art. 1
-L’esecuzione del presente Regolamento e della legislazione federale in materia
-agricola è affidata alla Sezione dell’agricoltura (in seguito Sezione) del Dipartimento delle finanze
-e dell’economia (in seguito Dipartimento) in quanto determinate competenze non siano
-espressamente riservate ad altri organi.
 1
+Art. 1
+L’applicazione della legislazione federale e cantonale in materia agricola è affidata alla
+Sezione dell’agricoltura (in seguito Sezione) del Dipartimento delle finanze e dell’economia (in
+seguito Dipartimento) qualora determinate competenze non siano espressamente riservate ad altri
+organi.
+2
 
 Art. 2
 
@@ -40,135 +41,317 @@ Art. 3
 
 …
 
-2
-
-Formazione adeguata
 Art. 4
-È data formazione adeguata se il gestore dell’azienda agricola soddisfa le esigenze
-dell’art. 4 dell’Ordinanza federale sui miglioramenti strutturali nell’agricoltura del 7 dicembre 1998
-(in seguito OMSt).
+
+…
+
+3
+
+4
+
 TITOLO II
 Miglioramenti strutturali
-Disposizioni generali
 Art. 5
-Salvo prescrizioni contrarie del presente Regolamento sono applicabili per analogia le
-disposizioni generali (Capitolo 1) dell’OMSt.
-Beneficiari
+
+5
+
+…
+
+6
+
+Beneficiari e condizioni
+7
+1I beneficiari degli aiuti agli investimenti sono indicati all’art. 7 della legge
 Art. 6
-Possono beneficiare degli aiuti agli investimenti le aziende che adempiono i requisiti di
-cui all’art. 7 della Legge sull’agricoltura.
-Elenco delle opere
-Art. 7
-Sono considerati miglioramenti strutturali gli interventi atti a realizzare nel Cantone le
-seguenti opere:
-a) la costruzione, la trasformazione e il risanamento di edifici di economia rurale, in particolare
-stalle per bovini, ovini, caprini e suini, fienili, rimesse per macchinari agricoli, depositi per i
-mezzi di produzione e per i prodotti, impianti d’evacuazione dei liquami, letamai e fosse per il
-colaticcio, recinti fissi per garantire la pascolazione sicura o per razionalizzare il pascolo;
-b) la costruzione, la trasformazione e il risanamento di abitazioni per il conduttore e il personale
-agricolo commisurate alle loro esigenze minime;
-c) l’esecuzione di bonifiche di terreni agricoli in funzione di un impiego migliore dei mezzi
-meccanici in particolare movimenti di materiale, modellamenti dei terreni, opere di accesso ai
-fondi e di prosciugamento, seminagioni;
+sull’agricoltura.
+2Per i provvedimenti di cui all’art. 6 della legge sull’agricoltura si applica un volume di lavoro
+aziendale corrispondente ad almeno 0,5 unità standard di manodopera (in seguito USM) per le
+aree a rischio.
+3Gli oggetti già sussidiati in precedenza dal Cantone nell’ambito di miglioramenti strutturali
+possono beneficiare di ulteriori aiuti per l’acquisto o il risanamento di edifici di economia rurale a
+condizione che siano trascorsi 20 anni dal pagamento del saldo cantonale o che sia già stato
+rimborsato l’importo calcolato sulla base del rapporto tra la durata di utilizzazione conforme e
+quella effettiva ai sensi dell’art.110.
+4Il termine di 20 anni di cui al cpv. 3 non si applica agli ampliamenti aziendali o alle ricostruzioni di
+edifici rurali e alpestri distrutti dal fuoco o da altre forze della natura, se le condizioni previste dal
+presente regolamento sono adempiute.
 
 1
 
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
 169.
+3
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
+169.
+4
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+5
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+6
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+7
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
 2
-Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
-169.
 
-d)
-
-la costruzione, la trasformazione e il risanamento di edifici alpestri, comprese le installazioni e le
-infrastrutture di base in particolare quelli per il personale, il deposito dei prodotti caseari e il
-ricovero del bestiame come pure le migliorie delle strutture alpestri abbinate alla riorganizzazione
-dello sfruttamento dei pascoli (migliorie integrali);
-e) l’acquisto, in alternativa a nuovi interventi edilizi, di edifici di economia rurale, di case
-coloniche o di edifici alpestri indicati alle lettere a), b) e d);
-f) la dotazione delle aziende e degli alpi di impianti per la mungitura, compresi i relativi piazzali,
-e per la lavorazione del latte;
-g) il miglioramento dei pascoli alpestri in particolare l’allontanamento della vegetazione
-indesiderata e del pietrame;
-h) l’esecuzione o il miglioramento d’impianti per il trasporto di prodotti alpestri, in particolare
-strade d’accesso e teleferiche qualora le vie di comunicazione esistenti fossero insufficienti o
-se motivi di ordine tecnico o economico si opponessero alla costruzione di una nuova strada;
+Elenco delle opere
+8
+Art. 7
+Sono considerati miglioramenti strutturali gli interventi atti a realizzare nel Cantone i
+seguenti provvedimenti:
+a) la costruzione, la trasformazione e il risanamento di edifici di economia rurale compresi gli
+impianti fissi per gli animali da reddito che consumano foraggio grezzo, nonché per suini,
+pollame e volatili. In particolare:
+– stalle
+– fienili
+– rimesse
+– depositi
+– depositi per concimi aziendali ed eventuali relative coperture
+– recinti fissi presso il centro aziendale
+– impianti per la mungitura
+– gru fienile
+– impianti di essicazione foraggio
+– impianti di disidratazione dei concimi aziendali;
+b) la costruzione, la trasformazione e il risanamento dell’abitazione per il capoazienda, al
+massimo un’abitazione per azienda, nelle regioni di montagna nonché la trasformazione e il
+risanamento nelle altre zone;
+c) l’esecuzione di bonifiche di terreni agricoli in funzione di un impiego migliore dei mezzi
+meccanici in particolare movimenti di materiale, modellamenti dei terreni, opere di accesso ai
+fondi e di prosciugamento, seminagioni;
+d) la costruzione, la trasformazione e la ristrutturazione, ove necessario, dei seguenti edifici e
+impianti alpestri:
+– abitazione dell’alpigiano e del personale
+– cantina per i prodotti caseari
+– stalla o ricovero per il bestiame
+– impianto per la gestione dei concimi aziendali incluso il miscelatore
+– locale e impianto per la lavorazione dei prodotti caseari
+– piazzali di attesa prima e dopo la mungitura
+– l’impianto per mungitura fisso o mobile adeguato alle necessità dell’alpe
+– porcile
+– deposito dei concimi aziendali ed eventuali relative coperture
+– deposito materiale
+– impianto di smaltimento di siero
+– lattodotto
+– recinti fissi nei pressi del centro dell’azienda alpestre;
+e) l’acquisto da terzi, che non siano parenti in linea diretta o suoceri del beneficiario, da parte di
+un proprietario o affittuario di un’azienda, in alternativa a nuovi interventi edilizi, di edifici di
+economia rurale, di edifici alpestri, di abitazioni per il capoazienda. Possono essere finanziati
+eventuali piccoli adeguamenti. L’oggetto di acquisto e la maggioranza della superficie agricola
+utile dell’azienda devono essere alla distanza di percorso dal centro aziendale stabilita nelle
+disposizioni sul calcolo del volume di lavoro di cui al capitolo 1 dell’ordinanza federale sui
+miglioramenti strutturali nell’agricoltura del 7 dicembre 1998 (in seguito OMSt);
+f) il miglioramento dei pascoli alpestri e sui maggenghi, in particolare l’allontanamento della
+vegetazione indesiderata e del pietrame;
+g) la costruzione, il risanamento e l’adeguamento di strade, sentieri, teleferiche e altri impianti di
+collegamento ad aziende abitate tutto l’anno, alle aziende d’estivazione e ad altre zone con
+interessenza agricola;
+h) la costruzione, la trasformazione o l’acquisto di strutture per lo stoccaggio, la lavorazione e la
+vendita della produzione agricola, incluse l’impiantistica e le installazioni fisse;
 i)
-gli investimenti fondiari per la raccolta, la lavorazione o lo smercio della produzione agricola;
+l’approvvigionamento idrico limitatamente all’interessenza agricola:
+– acquedotti e abbeveratoi su alpi e maggenghi
+– allacciamenti alla rete dell’acqua potabile delle aziende gestite tutto l’anno, delle aziende
+d’estivazione e quelle site sui maggenghi;
+j)
+l’approvvigionamento di energia limitatamente all’interessenza agricola alle aziende gestite
+tutto l’anno, d’estivazione e site sui maggenghi per mezzo:
+– della costruzione di impianti fissi di produzione di energia rinnovabile e sugli alpeggi di
+generatori
+– degli allacciamenti alla rete di distribuzione di energia;
+8
+
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+
+k) impianti fissi di irrigazione;
 l)
-le opere agricole isolate, quali gli acquedotti alpestri e sui maggenghi di pre e postalpeggio,
-gli allacciamenti delle singole aziende agricole alle reti dell’acqua potabile e dell’energia
-elettrica, gli acquedotti di paese (limitatamente all’interessenza agricola), gli impianti di
-produzione o trasformazione di energia elettrica (limitatamente all’interessenza agricola), le
-prese d’acqua per impianti irrigui, i sentieri d’accesso ai monti e agli alpi, le teleferiche e gli
-altri generi d’impianti per il trasporto di merci e personale agricolo, le opere necessarie per la
-premunizione contro i danni provocati da elementi naturali sui terreni coltivi o quelli dovuti
-all’assestamento degli edifici rurali, l’adeguamento delle strade agricole esistenti alle nuove
-esigenze dei mezzi meccanici agricoli, la manutenzione straordinaria delle strade agricole e il
-ripristino di strade e altre strutture agricole danneggiate da eventi naturali;
-m) il riassetto di opere del genio rurale o di terreni coltivi danneggiati da eventi naturali;
-n) l’acquisto di fondi agricoli per favorire l’entrata in possesso di nuovi terreni nelle vicinanze del
+la conservazione e il miglioramento della struttura e del bilancio idrico del suolo;
+m) il ripristino e la protezione di opere del genio rurale, di terreni coltivi (prati e campi), di pascoli e
+vigneti danneggiati da eventi naturali. Vanno tenute in considerazione le prestazioni assicurative e
+quelle del Fondo Svizzero d’aiuto per danni non assicurabili causati dalle forze della natura. I
+contributi sono ridotti proporzionalmente;
+n) il ripristino periodico inteso come intervento da eseguire a intervalli regolari di 8-12 anni, volto
+a preservare il valore e la sostanza di strade e sentieri a servizio di zone con interessenza
+agricola; i lavori di manutenzione ordinaria eseguiti a brevi intervalli (una o più volte all’anno)
+non danno diritto ai contributi;
+o) l’acquisto di fondi agricoli per favorire l’entrata in possesso di nuovi terreni nelle vicinanze del
 centro aziendale, ritenuta una distanza stradale di 15 km al massimo;
-o) il trasporto con elicottero dei prodotti delle aziende alpestri prive di collegamenti appropriati,
-ritenute al massimo le spese per 3 utilizzazioni per stagione;
-p) il ripristino di manufatti rurali ad alto valore naturalistico e/o paesaggistico, in particolare muri
-a secco e corsi d’acqua;
-q) la costruzione di serre in sostituzione dei tunnel, escluse quelle per la coltivazione di piante
-fuori suolo (hors-sol).
+p) nel caso di mancanza di collegamenti appropriati, le misure atte a favorire il trasporto dei
+prodotti alpestri, del materiale necessario al carico e allo scarico dell’alpe (ritenuti al massimo
+3 utilizzi per stagione), come pure il trasporto del fieno dai maggenghi (ritenuti al massimo 2
+utilizzi per stagione);
+q) il ripristino di opere rurali ad alto valore naturalistico e/o paesaggistico, in particolare muri a
+secco di terrazzi utilizzati a scopo agricolo e sistemazione dei corsi d’acqua al fine di
+un’ottimale utilizzazione dei fondi agricoli;
+r) la costruzione, la ristrutturazione e l’ampliamento di serre con fondamenta fisse per
+l’orticoltura;
+s) la costruzione, la trasformazione o l’ampliamento moderato di edifici agricoli per intraprendere
+un’attività accessoria agrituristica in stretto legame con l’attività svolta nell’azienda agricola,
+ritenuto al massimo una superficie utile di 100 mq. Le prestazioni offerte dall’azienda
+comprendono la ristorazione e il pernottamento nell’azienda. I prodotti venduti devono
+provenire prevalentemente dall’azienda rispettivamente dal territorio cantonale;
+t) la fase di acquisizione dei dati di base concernente i progetti di sviluppo regionale;
+u) la realizzazione dei progetti di sviluppo regionale;
+v) gli studi di fattibilità e progetti relativi a nuove misure e programmi federali o cantonali nel
+campo agricolo, esclusa la loro realizzazione;
+w) l’acquisto di macchinari nuovi per la foraggicoltura a due assi semoventi e le relative
+attrezzature accessorie del valore minimo di fr. 50’000.–.
 Aliquote del contributo
-1Per le opere di cui all’art. 7 sono concessi i seguenti contributi:
+9
+1Per le opere di cui all’art. 7 lett. a) sono concessi i seguenti contributi:
 Art. 8
-a) opere di cui alla lettera a), c), d)
+a) per gli edifici di economia rurale vengono concessi i seguenti contributi forfettari, ritenuto che
+il contributo cantonale non può superare il 50% del preventivo riconosciuto dell’opera:
+Centri aziendali comprendenti stalla, deposito concimi, fienili e
+rimesse
+bovini
+caprini
+ovini
+Contributo di base fr.
+40’000.– 30’000.–
+20’000.–
+Contributo fr./UBG
+9’800.–
+9’000.–
+7’000.–
+
+9
+
+Per singoli elementi
+stalle
+Contributo di base fr.
+Contributo fr./UBG
+
+25’000.–
+6’600.–
+
+deposito concimi aziendali
+Contributo di base fr.
+3
+Contributo fr./m
+
+7’500.–
+69.–
+
+fienili
+Contributo di base fr.
+3
+Contributo fr./m
+
+20’000.–
+55.–
+
+rimesse
+Contributo di base fr.
+2
+Contributo fr./m
+
+13’000.–
+92.–
+
+17’000.–
+5’900.–
+
+13’000.–
+4’600.–
+
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+
+b)
+
+per nuovi edifici inclusi i depositi di foraggio e gli impianti per il deposito dei concimi aziendali:
+– per suini riproduttori, discendenti e verri compresi fr. 3’300.– per unità di bestiame grosso
+(UBG)
+– per suini da ingrasso e suinetti svezzati fr. 1’600.– per UBG
+– per galline ovaiole fr. 2’400.– per UBG
+– per pollame da allevamento e da ingrasso, tacchini compresi fr. 2’800.– per UBG;
+c) sui forfait di cui alla lettera a) e b) sono concessi i seguenti supplementi:
+– nel caso di bovini, caprini, ovini, suini e pollame i contributi per unità sono aumentati al
+massimo del 10% nelle zone di montagna I e II, rispettivamente al massimo del 15% nelle
+zone di montagna III e IV
+– nel caso di bovini da latte i contributi per UBG sono al massimo del 20% e per gli ovini da
+latte e caprini da latte al massimo del 10%
+– nel caso di più supplementi le relative percentuali sono sommate;
+d) per gli altri animali da reddito, limitatamente alle zone di collina e montagna, può essere
+concesso al massimo il 50% del preventivo riconosciuto fino ad un massimo di fr. 100’000.–;
+e) in caso di trasformazione o di utilizzazione di patrimonio edilizio esistente i contributi sono
+ridotti in modo adeguato;
+f) un supplemento è accordato per condizioni particolarmente difficili quali costi di trasporto,
+problemi dell’area edificabile, una configurazione particolare del terreno o esigenze imposte
+legate alla protezione del paesaggio e degli edifici, qualora non vi siano alternative
+all’ubicazione dell’opera. Ai costi supplementari che danno diritto ai contributi si applica
+l’aliquota massima del 50% dei costi supplementari;
+g) i contributi di cui alle lett. a) e b) sono concessi per al massimo 65 UBG;
+h) per gli impianti di economia rurale eseguiti singolarmente e non cumulabili viene concesso un
+contributo del 50% del preventivo riconosciuto.
+2Per le opere di cui all’art. 7 lett. b), segnatamente l’abitazione per il capoazienda, sono concesse
+le seguenti aliquote di contributo:
+–
+per le nuove costruzioni in zona di montagna il 45% del preventivo riconosciuto ma al
+massimo fr. 150’000.–;
+–
+per la trasformazione o il risanamento il 45% del preventivo riconosciuto tenuto in
+considerazione il patrimonio edilizio esistente ma al massimo fr. 130’000.– per le zone di
+pianura e collina e fr. 150’000.– per le zone di montagna.
+3Per le opere di cui alle lett. sotto indicate dell’art. 7 vengono concesse le seguenti percentuali di
+contributo calcolate sul preventivo riconosciuto:
+–
+lett. c) e d)
 50%
-b) opere di cui alla lettera b), f), l), m)
-45%
-c) opere di cui alla lettera e), h), o)
-40%
-d) opere di cui alla lettera i), q)
-35%
-e) opere di cui alla lettera g), p)
+–
+lett. p), t) e v)
 30%
-2Per gli acquedotti di paese e gli impianti di trasformazione e produzione d’energia di cui all’art. 7
-lett. l) sono concessi i seguenti contributi a dipendenza dell’interessenza agricola:
-a) inferiore al 10%
-0%
-b) superiore al 10% fino al 15%
-30%
-c) superiore al 15% fino al 20%
-35%
-d) superiore al 20%
-40%
-Per i comuni finanziariamente deboli sono concessi supplementi di contributo pari al 5% per la
-zona superiore e al 10% per la zona inferiore.
-3Se il contributo è concesso in forma forfetaria non può essere superiore al contributo concesso
-mediante le aliquote massime.
-4Il contributo cantonale non è subordinato alla concessione del sussidio federale.
-5Durante l’esecuzione dei lavori possono essere versati, in base a un piano finanziario, acconti
-fino a un massimo del 90% dell’aiuto finanziario previsto. Il saldo è versato dopo l’approvazione
-della liquidazione finale.
-Interesse credito agricolo
-1Il Cantone assume l’1% del tasso d’interesse per le operazioni di credito agricolo
+–
+lett. h), n) e s)
+40% con un massimo di fr. 200’000.– per le cantine viticole
+–
+lett. f)
+40% ritenuto un contributo massimo di fr. 0.60/mq
+–
+lett. q) e r)
+30%, ritenuto un massimo per le serre di fr. 200’000.–/ha,
+rispettivamente di fr. 400’000.– per azienda
+–
+lett. g), i) e m)
+45%.
+4Per le opere di cui all’art. 7 lett. o) si applicano le aliquote di cui all’art. 9.
+5Per le opere di cui all’art. 7 lett. w) si applicano le aliquote previste dall’art. 8 cpv. 1 lett. c della
+Legge sull’agricoltura.
+6Per i progetti di cui all’art. 7 lett. u) si applicano le aliquote e gli importi forfettari delle singole
+opere mentre per i provvedimenti non previsti dal presente regolamento sono applicate le aliquote
+giusta l’art. 16 OMSt.
+7Il contributo cantonale non è subordinato alla concessione degli aiuti federali.
+8Durante l’esecuzione dei lavori possono essere versati in base a un piano finanziario acconti fino
+ad un massimo del 90% dell’aiuto finanziario previsto. Il saldo è versato dopo l’approvazione della
+liquidazione finale.
+10
+
+Tassi d’interesse per crediti agricoli
+11
+1Nell’ambito dell’applicazione dell’art. 8 cpv. 1 lett. b) della legge sull’agricoltura,
 Art. 9
-concesso dalla Banca dello Stato alle aziende agricole se il tasso è inferiore al 4%.
-2Se il tasso d’interesse supera la soglia del 4% il Cantone assume pure la parte eccedente.
-Ammortamento credito agricolo
+limitatamente alle aziende agricole, il Cantone assume l’1% del tasso d’interesse se il tasso è
+inferiore al 4%.
+2Se il tasso d’interesse supera la soglia del 4% il Cantone assume pure la parte eccedente per un
+massimo di 3 punti percentuali.
+10
+11
 
-1Se l’azienda agricola si trova in condizioni finanziarie particolarmente gravi il Cantone
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+
+3La richiesta deve essere inoltrata all’autorità competente all’apertura del credito di costruzione o
+
+del mutuo.
+4Il tasso d’interesse dell’1% è concesso unicamente per il finanziamento delle opere e dei
+provvedimenti di cui all’art. 6 della legge sull’agricoltura.
 Art. 10
-può assumere parte dell’ammortamento per le operazioni di credito agricolo concesso dalla Banca
-dello Stato.
-2La parte di ammortamento assunta dal Cantone non può superare l’1%.
-3La Sezione valuta l’opportunità della concessione sulla base della situazione finanziaria
-dell’azienda agricola.
 
-Credito d’investimento
-1I crediti d’investimento giusta l’OMSt sono depositati presso la Banca dello Stato.
+…12
+
 Art. 11
-2La Banca dello Stato provvede all’esecuzione delle decisioni della Sezione o del Consiglio di
-Stato come pure al Servizio di contabilità e di cassa.
-3Le modalità d’applicazione del presente articolo sono stabilite da una speciale convenzione tra lo
-Stato e la Banca dello Stato.
+
+…13
+
 Ricostituzione di edifici rurali
 1Sono concessi contributi a favore della ricostruzione di edifici rurali e alpestri distrutti
 Art. 12
@@ -189,87 +372,125 @@ cagionati da fenomeni naturali, in ragione del suo valore di costruzione.
 fondo a coltivare in modo adeguato le terre o a mantenere convenientemente le strutture
 assegnandogli un termine per il riassetto.
 TITOLO III
-Aiuti per la conduzione aziendale
-Obbligo di tenere la contabilità
+14
+…
+15
+
 Art. 14
-Il beneficiario dell’aiuto per la conduzione aziendale nel corso della durata del mutuo
-fornisce annualmente alla Sezione la contabilità aziendale nonché la notifica di tassazione.
-Aiuto cantonale per la conduzione aziendale
-1Per l’aiuto destinato alla conduzione aziendale, il Cantone concede prestazioni
+
+…
+
 Art. 15
-corrispondenti a quelle previste dall’art. 16 dell’Ordinanza federale concernente le misure sociali
-collaterali nell’agricoltura del 26 novembre 2003 (in seguito OMSC).
-2Gli importi sono iscritti annualmente nel preventivo dello Stato.
-Compiti della Banca dello Stato
-1I fondi stanziati in virtù dell’OMSC e del presente Regolamento sono depositati presso
+
+...16
+
 Art. 16
-la Banca dello Stato.
-2La Banca dello Stato provvede all’esecuzione delle decisioni del Consiglio di Stato o della
-Sezione come pure al Servizio di contabilità e di cassa.
-3Le modalità d’applicazione del presente articolo sono stabilite da una speciale convenzione tra lo
-Stato e la Banca dello Stato.
+
+…17
 TITOLO IV
 Promozione dello smercio
+
 Rappresentatività delle organizzazioni
 1Le organizzazioni dei produttori e le organizzazioni di categoria sono riconosciute in
 Art. 17
 base ai criteri definiti dalle disposizioni relative alla rappresentatività dell’Ordinanza federale sulle
 organizzazioni di categoria e sulle organizzazioni di produttori (OOCOP) del 30 ottobre 2002.
-
 2Per prodotto o gruppo di prodotti può essere riconosciuta soltanto un’unica organizzazione dei
-
 produttori e un’unica organizzazione di categoria.
+3Il riconoscimento è verificato almeno una volta ogni 8 anni. 18
+
+12
+
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+14
+Titolo abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+15
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+16
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+17
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+18
+Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+13
+
 Domanda di riconoscimento
+19
 Art. 18
 Le domande di riconoscimento sono inoltrate dalle organizzazioni alla Sezione e
 contengono la prova che i criteri di cui all’art. 17 sono adempiuti; in particolare sono forniti lo
-statuto e l’elenco dei soci dell’organizzazione, i dati statistici necessari nonché nome, qualità e
-domicilio dei rappresentati in seno all’assemblea.
+statuto e l’elenco aggiornato dei soci dell’organizzazione, il nome con relativa funzione e il
+domicilio dei rappresentati in seno all’assemblea, nonché i dati statistici necessari.
 Contributo cantonale
+20
 1Il contributo cantonale per le seguenti attività ammonta a:
 Art. 19
-a) pubbliche relazioni
-30%
-b) promozione delle vendite
-50%
-c) pubblicità generale per l’agricoltura ticinese 30%
-d) manifestazioni e esposizioni
-40%
-e) ricerche di mercato
-30%
-2Per le misure promozionali di prodotti di montagna e di settori agricoli particolarmente deboli il
-contributo è del 30% superiore alle aliquote del cpv. 1.
-3Per settori agricoli particolarmente deboli si intendono gli allevamenti bovino, caprino e ovino.
-4Per costi computabili s’intendono:
-a) l’impiego di strumenti nel settore marketing/comunicazione, ad eccezione dei provvedimenti
-nel settore dell’impostazione grafica dell’imballaggio;
-b) i provvedimenti connessi al marketing/comunicazione nell’ambito della ricerca di mercato;
-c) singoli oneri lavorativi imputabili direttamente al progetto che possono essere ascritti sino a
-una quota del 15% al massimo dei costi computabili.
+a) promozione dei prodotti (pubblicità generale,
+pubbliche relazioni, promozioni delle vendite) 40%;
+b) manifestazioni ed esposizioni
+40%;
+c) studi di mercato
+30%.
+2Per le misure promozionali concernenti i prodotti di montagna e i prodotti d’alpe le aliquote di
+contributo di cui al cpv. 1 sono maggiorate di 10 punti percentuali.
+3Per stabilire il contributo vengono considerati i seguenti costi computabili:
+a) costi pubblicitari, legati a pubbliche relazioni e alla promozione delle vendite;
+b) costi sostenuti nel settore marketing/comunicazione, ad eccezione dei provvedimenti nel
+settore dell’impostazione grafica dell’imballaggio;
+c) singoli oneri lavorativi imputabili direttamente al progetto che sono ascritti nella misura del
+15% dei costi computabili;
+d) gli importi per le indennità di trasferta, pasti e pernottamento ai sensi del regolamento
+concernente le indennità ai dipendenti dello Stato del 27 settembre 2011.
+4Sono escluse le sponsorizzazioni.
+Sostegno alle misure di promozione della qualità
+21
+Art. 19a Il contributo per il sostegno all’istituzione e alla riqualifica di denominazioni di origine o
+di provenienza o marchi di garanzia o per l’adesione a tali iniziative di interesse generale per il
+settore ammonta al 50% delle spese indispensabili per la loro realizzazione, dedotti altri aiuti
+pubblici, ritenuto un massimo di fr. 50’000.–.
 Mercati del bestiame da macello
-3
-1All’Unione dei contadini ticinesi (in seguito UCT) è versato un contributo annuo di
+22
+1L’Unione dei contadini ticinesi (in seguito UCT) è l’associazione di categoria che
 Art. 20
-280’000.-- franchi per l’organizzazione dei mercati del bestiame da macello.
-2Il contributo copre in primo luogo i costi organizzativi dei mercati e di trasporto degli animali alle
-piazze di mercato.
+rappresenta le associazioni di produttori a cui è assegnato il contributo per l’organizzazione dei
+mercati del bestiame da macello.
+2Sono segnatamente considerati costi organizzativi dei mercati:
+a) la logistica per l’allestimento delle piazze di mercato;
+b) il trasporto organizzato degli animali alle piazze di mercato;
+c) gli stipendi del personale impiegato nell’organizzazione e nell’esecuzione dell’evento;
+d) le spese di cancelleria.
 3L’UCT emana un regolamento relativo ai mercati del bestiame da macello che è approvato dal
 Dipartimento.
 4Per il bestiame da macello venduto a terzi sulla piazza di mercato e in seguito macellato è
-versato un contributo unico secondo il regolamento dell’UCT nell’ambito del contributo versato dal
-Cantone.
+versato un premio unico secondo quanto stabilito dal regolamento di cui al cpv. 3.
 5L’UCT presenta alla Sezione entro il 31 marzo un rendiconto finanziario sull’esercizio dell’anno
-precedente che comprende pure il numero dei mercati, dei capi presentati e sussidiati suddivisi
-per specie.
+precedente e il rapporto di attività, che comprende in particolare il numero dei mercati, dei capi
+presentati e sussidiati suddivisi per specie.
 Misure di solidarietà
-4
+23
 1Solo le organizzazioni dei produttori e di categoria riconosciute possono domandare
 Art. 21
 l’estensione dell’obbligo del pagamento dei contributi (in seguito estensione) giusta l’art. 14 della
 legge sull’agricoltura.
 2Spetta all’assemblea dei rappresentanti dell’organizzazione dei produttori o dell’organizzazione di
 categoria accettare le misure promozionali e chiedere al Consiglio di Stato la sua estensione.
+
+19
+
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+21
+Art. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+22
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedente modifica: BU
+2007, 615.
+23
+Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
+20
+
 3Possono essere estese le misure di solidarietà per le attività di cui all’art. 10 cpv. 3 della Legge
+
 sull’agricoltura.
 Domanda di estensione
 1Le organizzazioni dei produttori e le organizzazioni di categoria inoltrano le domande
@@ -280,29 +501,20 @@ a) una descrizione della misura di solidarietà per la quale si richiede l’est
 obiettivi;
 b) un’argomentazione dettagliata in merito alla necessità di estendere la misura e al suo
 interesse pubblico;
-
-3
-4
-
-Art. modificato dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 615.
-Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
-
-il verbale dell’assemblea dei rappresentanti, che attesti che la misura è stata esposta
+c) il verbale dell’assemblea dei rappresentanti, che attesti che la misura è stata esposta
 chiaramente e approvata a ogni livello dalla maggioranza dei due terzi, nonché indichi il
 risultato della votazione relativa alla richiesta di estensione;
 d) i contributi massimi che i non membri interessati dalle misure sono tenuti a versare;
-5
+24
 e) la descrizione dettagliata dell’attuazione, del finanziamento e del controllo della misura;
 f) un preventivo e la descrizione dettagliata della destinazione dei fondi.
 3La Sezione pubblica nel Foglio ufficiale le richieste di estensione delle misure di solidarietà
 presentate dalle organizzazioni dei produttori e dalle organizzazioni di categoria.
 4Chiunque può inoltrare il proprio parere alla Sezione dell’agricoltura nei 15 giorni successivi alla
-6
+25
 pubblicazione.
-c)
-
 Contributi versati dai non membri
-7
+26
 1Nell’allegato al presente regolamento sono fissati:
 Art. 23
 a) i contributi che i non membri interessati dalle misure di solidarietà sono tenuti a versare alle
@@ -318,7 +530,7 @@ dei non membri è ridotto in modo corrispondente.
 3L’organizzazione informa il Dipartimento sulle modifiche dei contributi. Il Dipartimento adegua
 l’allegato in modo corrispondente.
 Obbligo di rendere conto
-8
+27
 Art. 23a Le organizzazioni dei produttori e le organizzazioni di categoria, le cui misure
 promozionali beneficiano di un’estensione, sono tenute a presentare alla Sezione entro il 31
 marzo un rapporto sull’esecuzione e sull’efficacia delle misure dell’anno precedente.
@@ -349,270 +561,564 @@ Albergheria
 1 rappresentante
 m) Consumatrici
 1 rappresentante.
-2La Conferenza nomina tra i suoi membri il presidente e il segretario.
-Compiti della Conferenza agro-alimentare
-Art. 25
-La Conferenza agro-alimentare ha i seguenti compiti:
-a) elaborare le strategie e gli indirizzi programmatici per lo sviluppo dell’agricoltura ticinese;
-b) ricercare e attivare collaborazioni tra i settori economici e le organizzazioni che hanno attività
-collegate all’agricoltura;
-c) favorire il coordinamento dei progetti di promozione dell’agricoltura presentati dalle diverse
-organizzazioni dei produttori e di categoria identificando obiettivi e risorse comuni;
-d) istituire l’Organismo comune per promuovere lo smercio previsto dall’art. 10 cpv. 2 della
-Legge sull’agricoltura.
-5
+2Il presidente della Conferenza è il capo della Sezione dell’agricoltura.28
+24
 
 Lett. modificata dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
 Cpv. introdotto dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
-7
+26
 Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
-8
+27
 Art. introdotto dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
-6
+25
 
+3La Conferenza nomina tra i suoi membri il segretario. 29
+
+Compiti della Conferenza agro-alimentare
+30
+1La Conferenza agro-alimentare ha i seguenti compiti:
+Art. 25
+a) nominare al suo interno un comitato operativo formato da 5 membri;
+b) adottare un proprio regolamento interno;
+c) elaborare le strategie per la promozione dei prodotti dell’agricoltura ticinese;
+d) ricercare e attivare collaborazioni tra i settori economici e le organizzazioni che hanno attività
+collegate all’agricoltura;
+e) favorire il coordinamento e preavvisare alla Sezione dell’agricoltura i progetti di promozione
+presentati dalle diverse organizzazioni dei produttori e di categoria e dalla Conferenza stessa
+identificando obiettivi e risorse comuni;
+f) decidere i contributi a sostegno di singoli progetti promozionali al di fuori delle organizzazioni
+riconosciute ai sensi dell’art. 9 della legge sull’agricoltura.
+2Il comitato operativo, per assolvere i propri compiti, può avvalersi di specialisti esterni.
 TITOLO V
 Avvicendamento generazionale
-Capitolo I
-Azienda gestita da padre e figlio
-Beneficiari
-1Possono beneficiare del contributo le aziende agricole che adempiono i requisiti di cui
+31
+
+Contributo
+32
+1I contributi per l’avvicendamento generazionale vanno richiesti nell’ambito della
 Art. 26
-all’art. 16 della Legge sull’agricoltura.
-2Nel caso il figlio non disponga di una formazione di base quale agricoltore, il contributo può
-essere versato già dal primo anno di cogestione, dei 3 necessari per acquisire la formazione
-adeguata giusta l’art. 4 cpv. 2 OMSt.
-Contributo
-1Il contributo annuo per azienda ammonta:
+procedura per l’ottenimento dell’aiuto iniziale secondo l’art. 43 OMSt.
+2Per chi ha superato il limite di età di cui all’OMSt, la domanda deve contemplare i medesimi
+documenti richiesti nell’ambito dell’aiuto iniziale secondo l’art. 43 OMSt.
+3Il contributo è versato nell’ambito della procedura di iscrizione del trapasso di proprietà a registro
+fondiario.
+33
+
+Credito di formazione
+34
+1Il credito di formazione per la riqualifica professionale di cui all’art. 19 della legge
 Art. 27
-a) nella regione di pianura
-fr. 15'000.-b) nella Ia e IIa zona di montagna
-fr. 17'000.-c) nella IIIa e IVa zona di montagna fr. 20'000.-2Se le superfici dell’azienda si estendono su più zone il contributo è calcolato in rapporto alle parti
-di superficie per zona.
-3A partire dal 6° anno il contributo è ridotto del 50% e a partire dall’ottavo del 75%. 9
-Capitolo II
-Azienda senza successione familiare
-Beneficiari
-1Possono beneficiare del contributo i giovani agricoltori che adempiono i requisiti di cui
+sull’agricoltura ammonta a:
+a) fr. 20’000.– all’anno per 2 anni per persone che seguono un apprendistato nel settore
+agricolo;
+b) fr. 20’000.– complessivi (o per il primo anno) per persone che seguono una formazione sulla
+base della procedura di qualificazione ai sensi dell’art. 33 della legge federale sulla
+formazione professionale (LFPr) del 13 dicembre 2002 ottenendo l’attestato federale di
+capacità giusta l’art. 38 LFPr.
+2Il credito di formazione per la riqualifica professionale va richiesto prima dell’inizio della
+formazione con il progetto di avvicendamento aziendale, il piano finanziario e un accordo di
+principio tra le parti sulla ripresa dell’azienda.
+3Se le trattative per la ripresa dell’azienda non fossero concluse in tempo utile i documenti richiesti
+al cpv. 2 possono essere presentati dopo l’inizio della formazione; in ogni caso il rilevamento
+dell’azienda deve avvenire entro 5 anni dalla conclusione della formazione.
+4Per le aziende rilevate all’interno della famiglia ai sensi dell’art. 16 cpv. 1 della legge
+sull’agricoltura, il credito può essere convertito in sussidio se il trapasso avviene entro 5 anni dalla
+conclusione della formazione.
+
+28
+
 Art. 28
-all’art. 18 della Legge sull’agricoltura.
-2L’aiuto iniziale è concesso fino al compimento del 40° anno di età.
-Contributo
-1L’aiuto iniziale ammonta a:
+
+…35
+
 Art. 29
-a) nella regione di pianura
-fr. 40'000.-b) nella Ia e IIa zona di montagna
-fr. 45'000.-c) nella IIIa e IVa zona di montagna fr. 50'000.-2Se le superfici dell’azienda si estendono su più zone il contributo è calcolato in rapporto alle parti
-di superficie per zona.
-TITOLO VI:
+
+…36
+
+Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+30
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+31
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+32
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+33
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+34
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedente modifica: BU
+2013, 435.
+35
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+36
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+29
+
+TITOLO VI
 Conversione delle aziende all’agricoltura biologica
 Definizione
-1Per agricoltura biologica si intende quella praticata nel rispetto dell’Ordinanza federale
+37
+1Per agricoltura biologica si intende la forma di produzione giusta l’ordinanza
 Art. 30
-sull’agricoltura biologica del 22 settembre 1997 e secondo i principi definiti dall’Associazione
-svizzera delle organizzazioni per l’agricoltura biologica - Bio Suisse.
-2La conversione è considerata compiuta solo quando l’intera azienda agricola è riconosciuta e
-certificata come azienda biologica.
+concernente i pagamenti diretti all’agricoltura (OPD) del 23 ottobre 2013.
+2La conversione è considerata compiuta con l’ottenimento del certificato di azienda biologica dopo
+la prima valutazione aziendale sull’agricoltura biologica da parte dell’ente di certificazione
+riconosciuto dalla Confederazione.
 Beneficiari
+38
 Art. 31
 Il contributo è concesso alle aziende agricole di gestori domiciliati nel Cantone che:
-a) già hanno diritto ai pagamenti diretti generali federali;
-b) hanno iniziato e portato a termine il processo di conversione;
-c) dopo la riconversione mantengono il fabbisogno in unità standard di manodopera (USM)
-dell’azienda nei parametri adottati per il sussidiamento;
-d) possono dimostrare il rispetto delle norme di produzione biologiche nell’azienda agricola in
-base alle normative federali per una durata minima di 10 anni.
+a) già hanno diritto ai pagamenti diretti federali;
+b) sono in possesso del certificato di cui all’art. 30 cpv. 2;
+c) hanno convertito l’intera azienda alla produzione biologica. Per le aziende ai sensi dell’art. 6
+dell’ordinanza sulla terminologia agricola e sul riconoscimento delle forme di azienda (OTerm)
+del 7 dicembre 1998 che non convertono alla produzione biologica il settore viticolo, il
+contributo è ridotto proporzionalmente in funzione delle USM richieste dal settore viticolo.
 Contributo
-
-9
-
-Cpv. introdotto dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 435.
-
-1Il contributo unico iniziale massimo di 15'000.-- franchi è calcolato proporzionalmente
+39
+1Il contributo unico iniziale è calcolato proporzionalmente al numero delle USM
 Art. 32
-al numero delle USM necessarie all’azienda agricola, ritenuto un minimo di 0,25 e un massimo di
-1.0.
-2Il contributo è versato dietro presentazione del rapporto relativo al superamento del primo
-controllo Bio.
-3Le USM sono determinate in base ai dati e ai parametri che reggono la concessione dei
-pagamenti diretti.
-4Se durante il periodo di conversione vi sono modifiche superiori al 20% delle USM, si applica la
-media dei dati registrati in base al cpv. 2.
-5Superfici aziendali servite per raggiungere i parametri di cui al cpv. 1 di aziende agricole in
-conversione non possono più essere computate per nuove richieste di contributi.
-
-Dichiarazione dell’Associazione
+necessarie all’azienda agricola, ritenuto un minimo di 0,2 e un massimo di 2.
+2Il contributo è concesso per i settori della produzione di latte, di carne, della campicoltura, delle
+colture speciali; per la produzione estensiva di carne e l’allevamento estensivo di animali da
+reddito è concesso il 50% del contributo.
+3Il contributo è versato dietro presentazione del rapporto relativo al controllo e alla certificazione
+quale azienda biologica.
+4Le USM corrispondono a quelle determinate per la concessione dei pagamenti diretti dell’anno di
+contribuzione.
+5Dopo la riconversione il fabbisogno in USM dell’azienda utilizzato per il calcolo dell’aiuto
+finanziario non può diminuire più del 30% in media su tre anni, durante i 10 anni dopo
+l’ottenimento del contributo pena la riduzione proporzionale del contributo concesso.
 Art. 33
-Al termine del processo di conversione va presentata una certificazione dell’avvenuta
-conversione da parte dell’Associazione di cui all’art. 30 cpv. 1.
+
+40
+
+…
+
 TITOLO VII
 Pagamenti diretti
 Declività
-1Quale base per la determinazione delle superficie che danno diritto ai contributi di
+1Quale base per la determinazione delle superfici che danno diritto ai contributi di
 Art. 34
-declività fanno stato i dati del modello digitale dell’altimetria DHM25 Level2.
-2In caso di contestazione vale la declività rilevata in loco.
+41
+declività fanno stato i dati rilevati nell’ambito della concessione dei contributi di declività federali.
+2…42
 Contributi cantonali di declività
-1I contributi cantonali di declività in base all’art. 20 della Legge sull’agricoltura
+43
+1I contributi cantonali di declività ammontano per ettaro e anno a:
 Art. 35
-ammontano per ettaro e anno:
-a) terreni con una declività tra il 18 e il 35 per cento fr. 100.-b) terreni con una declività superiore al 35 per cento fr. 250.-2Le condizioni per la concessione dei contributi di cui al cpv. 1 sono uguali a quelle previste per i
-contributi di declività generali dell’Ordinanza federale sui pagamenti diretti del 7 dicembre 1998 (in
-seguito OPD).
+a) terreni con una declività tra il 18 e il 35% fr. 100.–;
+b) terreni con una declività tra il 35 e il 50% fr. 250.–;
+c) terreni con una declività superiore al 50% fr. 250.–;
+d) vigneti con una declività tra il 30 e il 50% fr. 500.–;
+e) vigneti con una declività superiore al 50% e vigneti terrazzati fr. 1000.–.
+2Le condizioni per la concessione dei contributi di cui al cpv. 1 sono uguali a quelle previste per i
+contributi di declività e per i contributi di declività per vigneti dell’ordinanza federale sui pagamenti
+diretti (OPD) del 23 ottobre 2013.
+37
+
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+39
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+40
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+41
+Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+42
+Cpv. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+43
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+38
+
+3I contributi di declività per i vigneti sono ridotti in analogia alle norme sulla limitazione del
+
+contributo di transizione previste dall’OPD.
 Contributi d’estivazione
+44
+1Ai beneficiari dei contributi d’alpeggio previsti dall’OPD è concesso un contributo
 Art. 36
-Su richiesta, gli enti di diritto pubblico che percepiscono contributi d’estivazione in base
-all’Ordinanza federale sui contributi d’estivazione del 29 marzo 2000 (in seguito OCEst) versano
-direttamente ai detentori di bestiame con diritti d’estivazione la quota parte prevista in loro favore
-dal diritto federale.
-Compensazione ecologica
+massimo di fr. 30.– per carico normale di bestiame munto.
+2Per le aziende di estivazione con trasformazione del latte prive di accesso stradale e al beneficio
+dei corrispondenti contributi federali è concesso un contributo massimo di fr. 30.– per carico
+normale di bestiame munto.
+45
+
 Art. 37
-Per i vigneti con una elevata biodiversità ai sensi dell’allegato dell’OPD si intendono le
-superfici vitate che, oltre a rispettare le esigenze indicate dall’OPD, adempiono i seguenti requisiti:
-a) copertura del suolo: tra i filari il suolo dev’essere coperto da una superficie permanentemente
-inerbita, in cui la flora spontanea ricca di specie è predominante rispetto alle seguenti specie
-problematiche: Artemisia, Convolvolo, Coda cavallina, Romice, Ortica, Gramigna comune,
-Gramignone e Panici;
-b) cura in generale: ad eccezione del periodo della vendemmia, lo sfalcio deve avvenire in modo
-alternato, con una attesa di almeno 3 settimane per lo sfalcio tra un filare e l’altro (l’attesa
-minima per lo sfalcio di una medesima superficie è dunque di 6 settimane);
-c) primo sfalcio: non prima del 20 aprile.
-Contributi URA e SSRA
-1La Sezione è competente per accordare le autorizzazioni speciali che l’OURA e
+
+…
+
 Art. 38
-l’OSSRA delegano ai Cantoni.
-2I richiedenti contributi URA e SSRA devono comunicare in forma scritta e senza indugio alla
-Sezione se animali di una categoria notificata nel quadro dei programmi URA o SSRA sono
-regolarmente tenuti in altre aziende (escluse le aziende alpestri).
-Disdette
+
+…46
+
 Art. 39
-Se un agricoltore non intende più rispettare le condizioni previste per l’attribuzione di un
-determinato contributo o vuole rinunciare allo stesso è tenuto ad informarne la Sezione, a mezzo
-raccomandata, prima di intraprendere atti contrari alle condizioni per la concessione del contributo.
+
+…
+
+47
 
 TITOLO VIII
-Qualità ecologica
+48
+Biodiversità e qualità del paesaggio
 Capitolo I
-Disposizioni generali
-Scopo
+49
+…
 Art. 40
-Il Cantone versa ai gestori che già hanno diritto ai pagamenti diretti contributi per la
-gestione di superfici di compensazione ecologica (in seguito SCE) di qualità biologica superiore,
-nonché per l’interconnessione ecologica.
-Condizioni e oneri per la qualità biologica
-e l’interconnessione ecologica
-1Le esigenze minime generali per la qualità biologica e l’interconnessione delle SCE
+
+50
+
+…
+
+51
+
+Condizioni e oneri
+52
+1Le basi cantonali per valutare il livello qualitativo II della biodiversità, rispettivamente
 Art. 41
-sono quelle stabilite dall’OPD e dall’Ordinanza federale sulla qualità ecologica del 4 aprile 2001
-(OQE).
-2La superficie di compensazione ecologica combinata con il frutteto ad alto fusto non deve
-distanziare più di 100 metri da quest’ultimo per essere computabile.
-3La notifica delle superfici dei biotopi indicati negli inventari naturalistici deve essere
-accompagnata da un accordo scritto fra il gestore e l’UPN.
+per l’interconnessione, approvate dall’UFAG, sono emanate quali direttive dalla Sezione
+dell’agricoltura.
+2…
+3…
 Capitolo II
 Interconnessione
 Promotori
-1Possono realizzare un progetto d’interconnessione:
+53
+1I
 Art. 42
-a) il Cantone;
-b) uno o più comuni;
-c) uno o più agricoltori;
-d) istituzioni pubbliche, associazioni o persone giuridiche in collaborazione con gli agricoltori.
-2I promotori sottopongono preliminarmente l’impostazione del progetto d’interconnessione alla
-Sezione, che si esprime sulla sua fattibilità dopo avere sentito l’Ufficio della protezione della natura
-(in seguito UPN).
-3I promotori verificano l’attuazione dei provvedimenti e forniscono la prova della loro realizzazione
-alla Sezione.
-4I promotori, per l’allestimento del progetto possono chiedere alla Sezione e all’UPN una
-consulenza specifica.
-Gruppo operativo
-1I promotori costituiscono un gruppo operativo con un responsabile di riferimento per lo
+promotori
+sottopongono
+preliminarmente
+l’impostazione
+del
+progetto
+d’interconnessione alla Sezione, che si esprime sulla sua fattibilità dopo avere sentito l’Ufficio della
+natura e del paesaggio (in seguito UNP).
+2…
+3…
+4…
 Art. 43
-svolgimento del progetto.
-2Il gruppo operativo è formato nella sua composizione minimale da:
-a) un agricoltore direttamente interessato;
-b) una persona competente in materia di agronomia;
-c) una persona competente in materia di biologia;
-d) un rappresentante di un ente pubblico o associazione.
+
+…54
+
 Approvazione del progetto d’interconnessione
-1Il progetto è inviato alla Sezione che, sentito l’UPN, lo approva.
+55
+1Il progetto d’interconnessione è inviato alla Sezione che, sentito l’UNP, lo approva.
 Art. 44
-2La Sezione invia la documentazione necessaria e la richiesta di contributo all’Ufficio federale
-dell’agricoltura per approvazione.
+2…
+
+44
+
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+46
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+47
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+48
+Titolo modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+49
+Capitolo abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+50
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+51
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+52
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+53
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+54
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+55
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+45
+
 Capitolo III
-Contributo
+56
+…
 Importo dei contributi
-1I contributi per la qualità ecologica ammontano per anno:
+57
 Art. 45
-a) per la qualità biologica
-500.-- fr./ettaro di SCE
-b) per l’interconnessione
-500.-- fr./ettaro di SCE
-c) per albero da frutto ad alto fusto nei campi
-20.-- fr./albero
-
-2Questi importi comprendono pure la partecipazione finanziaria della Confederazione ai contributi
-
-versati dal Cantone.
+I costi computabili per i progetti di qualità del paesaggio corrispondono a fr. 50.–/ha di
+superficie agricola utile (SAU) per la preparazione del progetto e fr. 10.–/ha di SAU una tantum per
+l’accompagnamento durante gli 8 anni previsti.
 TITOLO IX
-10
+58
+Agriturismo
+59
 
-Art. 46-64 …
+Esame cantonale per l’esercizio dell’agriturismo
+60
+1Per essere ammessi agli esami i candidati devono dimostrare di avere sufficienti
+Art. 46
+nozioni di lingua italiana; per contro essi sono esentati dal disporre di un attestato federale di
+capacità o di un titolo equipollente e dalla dimostrazione di un periodo lavorativo nel settore
+dell’albergheria e della ristorazione.
+2L’esame cantonale per l’esercizio dell’agriturismo tratta le seguenti materie:
+a) igiene, conoscenze e legislazione sulle derrate alimentari;
+b) nozioni di diritto, legislazione sugli esercizi pubblici e altre disposizioni applicabili
+all’esercente;
+c) conoscenze del servizio e psicologia di vendita.
+3Per il resto l’esame avviene secondo il regolamento d’esame di cui all’art. 67 del regolamento
+della legge sugli esercizi alberghieri e sulla ristorazione (RLear) del 16 marzo 2011 ed è ritenuto
+superato con il rilascio dell’attestazione da parte della Commissione d’esame secondo l’art. 67
+cpv. 2 lett. e) RLear.
+4È prelevata la tassa d’esame prevista dal regolamento d’esame di cui al cpv. 3.
+61
+
+Richiesta di autorizzazione
+62
+Art. 47
+La richiesta di autorizzazione per l’esercizio di un agriturismo è inoltrata almeno un
+mese prima dell’apertura dell’attività alla Sezione dell’agricoltura, corredata dai seguenti
+documenti e informazioni:
+a) nome del gestore dell’azienda agricola;
+b) attestazione di superamento d’esame cantonale per l’esercizio dell’agriturismo o certificati ad
+essi parificati secondo l’art. 45 della legge sull’agricoltura;
+c) copia della licenza edilizia;
+d) attestazione del municipio sull’idoneità dei locali comprensiva del numero dei posti disponibili;
+e) dichiarazione dell’Ufficio di esecuzione e fallimenti comprovante l’inesistenza di attestati di
+carenza beni o procedure fallimentari a carico del gestore;
+f) prova di assicurazione RC per i danni causati nell’esercizio dell’attività;
+g) estratto del casellario giudiziale;
+h) indicazione del genere d’offerta agrituristica e del numero complessivo dei giorni di apertura
+all’anno.
+63
+
+Offerta minima di prodotti indigeni
+64
+1I prodotti aziendali completati da quelli cantonali costituiscono l’offerta principale di un
+Art. 48
+agriturismo.
+56
+
+Capitolo abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+58
+Titolo introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+59
+Nota marginale reintrodotta dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti
+modifiche: BU 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+60
+Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+61
+Nota marginale reintrodotta dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti
+modifiche: BU 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+62
+Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+63
+Nota marginale reintrodotta dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti
+modifiche: BU 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+64
+Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+57
+
+2L’offerta rimanente è completata preferibilmente con prodotti regionali svizzeri.
+65
+
+Responsabilità del gestore
+66
+Art. 49
+Il gestore è responsabile per una corretta e conforme conduzione dell’agriturismo
+anche durante le sue assenze.
+67
+
+Registro
+68
+1La Sezione polizia amministrativa assume la gestione del registro elettronico per gli
+Art. 50
+agriturismi per conto della Sezione dell’agricoltura, che rimane proprietaria dei dati.
+2Il gestore dell’agriturismo può delegare a terzi i diritti di accesso al registro elettronico; egli resta
+comunque responsabile per l’aggiornamento tempestivo delle informazioni riguardanti la sua
+struttura.
+3Il genere d’offerta annunciato nel registro elettronico è precisato nel modo seguente:
+a) pernottamento;
+b) colazione, pranzo, cena;
+c) offerta riservata a gruppi o aperta al pubblico.
+4La richiesta di correzioni a posteriori dei dati iscritti nel registro vanno inoltrate alla Sezione
+polizia amministrativa tramite il supporto informatico messo a disposizione del sistema informatico
+ad hoc (segnalazione anomalie).
+5La Sezione polizia amministrativa valuta le richieste di correzioni di cui al cpv. 4 e decide se sono
+ammissibili; se del caso sente il preavviso della Sezione dell’agricoltura.
+6Per ogni richiesta di modifica di cui al cpv. 4 la Sezione polizia amministrativa fattura una tassa
+amministrativa di fr. 50.–.
+69
+
+Revoca dell’autorizzazione
+70
+1La decisione di revoca dell’autorizzazione per l’esercizio di un agriturismo è presa
+Art. 51
+dalla Sezione dell’agricoltura, di regola previa comminatoria, da intimare al gestore
+dell’agriturismo.
+2Con la comminatoria il gestore viene diffidato a compiere o ad astenersi da un determinato
+comportamento.
+3La durata minima della revoca è di 15 giorni.
+4La revoca dell’autorizzazione comporta la chiusura del locale e la sospensione dell’attività del
+gestore.
+71
+
+Comunicazione
+72
+Art. 52
+Le decisioni di revoca dell’autorizzazione sono comunicate al Municipio interessato,
+alla Sezione polizia amministrativa e al Laboratorio cantonale, quest’ultimo nel caso di esercizi con
+attività alimentare.
+Art. 53 - 64
+
+73
+
+…
 
 TITOLO X
 Protezione dei vegetali
-Capitolo I
-Protezione fitosanitaria
+65
+
+Nota marginale reintrodotta dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti
+modifiche: BU 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+66
+Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+67
+Nota marginale reintrodotta dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti
+modifiche: BU 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+68
+Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+69
+Nota marginale reintrodotta dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti
+modifiche: BU 2004, 409; BU 2008; 582, BU 2010, 169; BU 2015, 421.
+70
+Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+71
+Nota marginale reintrodotta dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti
+modifiche: BU 2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+72
+Art. reintrodotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedenti modifiche: BU
+2004, 409; BU 2008, 582; BU 2010, 169; BU 2015, 421.
+73
+Art. abrogati dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedenti modifiche: BU 2004,
+409; BU 2008, 582; BU 2010, 169.
+
 Servizio fitosanitario
 Art. 65
 La Sezione, tramite il Servizio fitosanitario, applica le disposizioni federali e cantonali
 concernenti la protezione dei vegetali.
 Osservanza
+74
+1Tutte le persone sono tenute a rispettare le misure di lotta o di prevenzione contro gli
 Art. 66
-Tutte le persone sono tenute a rispettare le misure di lotta contro gli organismi nocivi
-particolarmente pericolosi (organismi di quarantena) inclusi negli allegati dell’Ordinanza federale
-sulla protezione dei vegetali del 28 febbraio 2001 (OPV) e agevolare i controlli della Sezione.
-Focolai d’infezione
-1La Sezione può esigere l’eliminazione di focolai d’infezione, l’esecuzione di adeguati
+organismi nocivi di cui all’art. 29 cpv. 1 e 3 della legge sull’agricoltura e ad agevolare i controlli
+della Sezione.
+2In particolare il gestore di particelle o di vegetali contaminati o, in assenza di un gestore il loro
+proprietario:
+a) effettuano un monitoraggio costante di tali particelle o vegetali;
+b) segnalano immediatamente al Servizio fitosanitario casi sospetti o comprovati della presenza
+di organismi di cui al cpv. 1;
+c) seguono le indicazioni date dal Servizio fitosanitario per evitare l’introduzione, la diffusione e
+la moltiplicazione degli organismi di cui al cpv. 1.
+75
+
+Organismi nocivi per il settore agricolo
+76
 Art. 67
-trattamenti fitosanitari come pure l’estirpazione di alberi da frutta, di ceppi di vite, di altre colture
-agricole o piante ornamentali, che costituiscono manifesti focolai d’infezione.
-2Il proprietario della particella procede alle misure di lotta intimate dalla Sezione entro 10 giorni
-dall’ingiunzione. Scaduto il termine la Sezione può fare eseguire le operazioni richieste a spese
-del trasgressore senza ulteriore ingiunzione.
-3In caso di inosservanza dell’eliminazione dei focolai d’infezione oppure dell’esecuzione di
-adeguati trattamenti, la Sezione può esigere l’estirpazione della particella a spesa del
-trasgressore.
-Capitolo II
-Utilizzazione di prodotti per il trattamento delle piante
-Autorizzazione
+La Sezione dell’agricoltura tiene l’elenco aggiornato degli organismi nocivi per il settore
+agricolo ai sensi dell’art. 29 cpv. 3 della legge sull’agricoltura.
+77
+
+Adeguate misure di lotta o di prevenzione
+78
 Art. 68
-La Scuola agraria, Mezzana (in seguito Scuola) è l’autorità preposta per il rilascio
-dell’autorizzazione speciale per l’impiego di prodotti per il trattamento delle piante giusta
-l’Ordinanza federale concernente l’autorizzazione speciale per l’impiego di prodotti per il
-trattamento delle piante nell’agricoltura del 16 aprile 1993 (in seguito OAA), l’Ordinanza federale
-concernente l’autorizzazione speciale per l’impiego di prodotti per il trattamento delle piante
-nell’orticoltura e nel giardinaggio del 14 aprile 1993 (in seguito OAOG) e l’Ordinanza federale
-concernente l’autorizzazione speciale per l’impiego di prodotti per il trattamento delle piante in
-settori particolari del 16 aprile 1993 (in seguito OASP).
-Compiti della Scuola
+Sono in particolare considerate adeguate misure di lotta o di prevenzione:
+a) la pulizia dei macchinari;
+b) la disinfezione;
+c) la potatura;
+d) lo sfalcio;
+e) l’eliminazione di infiorescenze o dei frutti;
+f) la raccolta e l’eliminazione adeguata del materiale vegetale;
+g) lo smaltimento corretto del suolo contaminato;
+h) la rotazione;
+i)
+il divieto di coltivazione di particolari varietà;
+j)
+il posizionamento di trappole;
+k) il trattamento termico;
+l)
+i trattamenti fitosanitari;
+m) l’estirpazione di piante o di una coltura.
+79
+
+Focolai d’infezione
+80
+1Il gestore di particelle o di vegetali contaminati, o, in assenza di un gestore, il loro
 Art. 69
-La Scuola ha i seguenti compiti:
-a) rilasciare l’autorizzazione alle persone che ne fanno richiesta e che adempiano alle condizioni
-previste dall’OAA; dall’OAOG e dall’OASP;
-b) far riconoscere gli esami per l’autorizzazione «agricoltura» dall’autorità federale;
-c) organizzare gli esami per l’autorizzazione «agricoltura»;
-d) organizzare a dipendenza dei bisogni i corsi di preparazione per questi esami.
-Deroga all’art. 69 lett. a)
+proprietario, procedono alle misure di lotta o di prevenzione loro notificate dalla Sezione entro 10
+giorni dall’intimazione.
+2La potatura dei platani, come pure l’eliminazione delle piante colpite dal cancro colorato, devono
+essere effettuate esclusivamente durante il riposo vegetativo delle piante (completa caduta delle
+foglie).
+3Nel caso della flavescenza dorata le misure di lotta o di prevenzione ordinate sono eseguite
+secondo i termini fissati nelle relative decisioni della Sezione.
+4Scaduti i termini di cui ai capoversi 1, 2 e 3, la Sezione applica l’esecuzione forzata tramite
+esecuzione d’ufficio a spese dell’obbligato, ai sensi dell’art. 56 della legge sulla procedura
+amministrativa (LPamm) del 24 settembre 2013.
+
+74
+
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+76
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+77
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+78
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+79
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+80
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+75
+
+81
+
+Autorizzazione
+82
+1Il Servizio fitosanitario è l’autorità preposta per assumere i compiti previsti per gli
 Art. 70
-In deroga all’art. 69 lett. a) ricevono automaticamente l’autorizzazione le persone che
-hanno superato un esame riconosciuto dal Dipartimento federale dell’interno nel quadro di una
-formazione professionale svolta nel Cantone.
+organi d’esame contemplati dall’ordinanza del DATEC concernente l’autorizzazione speciale per
+l’impiego di prodotti fitosanitari nell’agricoltura, nell’orticoltura e nel giardinaggio (OASAOG) del 28
+giugno 2005.
+2Per l’esecuzione dei compiti di cui al cpv. 1 il Servizio fitosanitario si avvale della collaborazione
+del Centro professionale del verde.
+Contributi
+83
+Art. 70a 1Il Consiglio di Stato può accordare contributi alle aziende agricole beneficiarie dei
+pagamenti diretti, per i costi derivanti da misure di lotta imposte in virtù dell’Ordinanza federale
+sulla protezione dei vegetali (OPV) del 28 febbraio 2001.
+2I contributi riguardano esclusivamente l’estirpazione di piante o di una coltura e la loro
+sostituzione.
+3Il loro ammontare è fissato nell’allegato 3.
+4Il contributo è riferito all’area soggetta alla misura di lotta imposta.
+5Il Cantone non concede contributi:
+a) se il loro importo risulta inferiore a fr. 2’000.–;
+b) se l’ordine di estirpazione è stato dato a seguito di un’inosservanza delle prescrizioni dell’OPV
+o delle istruzioni o decisioni emanate dalla Sezione in base alla legislazione cantonale in
+materia agricola.
+Procedura
+84
+Art. 70b Per ottenere i contributi, il richiedente:
+a) segnala tempestivamente al Servizio fitosanitario la presenza dell’organismo nocivo
+particolarmente pericoloso;
+b) attende l’intimazione dell’ordine della misura di lotta da parte del Servizio fitosanitario;
+c) invia al Servizio fitosanitario una domanda di contributo cantonale allegando il preventivo di
+spesa per l’intervento, comprensivo del numero di piante e della superficie interessati dal
+provvedimento;
+d) procede all’esecuzione delle misure di lotta ordinate;
+e) invia al Servizio fitosanitario il resoconto delle spese e dei relativi giustificativi.
 TITOLO XI
-10
-
-Art. abrogati dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedenti modifiche: BU 2004,
-409; BU 2008, 582; BU 2010, 169.
-
 Obbligo di tollerare la gestione dei terreni incolti
 Procedura
 1Chi intende gestire un terreno incolto, nell’impossibilità di giungere ad un accordo su
@@ -628,7 +1134,22 @@ Decisione
 Art. 72
 pubblico.
 2Se più domande concernono lo stesso terreno, la Sezione considera la domanda del richiedente
-per il quale la gestione del terreno è di maggior utilità per la propria base aziendale.
+per il quale la gestione del terreno è di maggior utilità per una gestione razionale della propria
+85
+azienda.
+
+81
+
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+83
+Art. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+84
+Art. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+85
+Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+82
+
 Rilascio dell’autorizzazione
 1Se la domanda è accolta, la Sezione rilascia l’autorizzazione di coltivare che implica
 Art. 73
@@ -645,46 +1166,82 @@ almeno sei mesi prima, rispettando i termini dell’uso cantonale.
 3La Sezione, se sussistono le condizioni di cui al cpv. 2, dichiara decaduta l’autorizzazione.
 TITOLO XII
 Allevamento di animali
-Specie animali
-Art. 75
-Il presente Regolamento si applica all’allevamento di animali delle specie bovina,
-caprina, ovina, suina ed equina.
-Art. 76
+86
 
-11
+Art. 75
 
 …
 
-Inseminazione dei bovini
-1A copertura dei costi dell’inseminazione artificiale (in seguito IA) dei bovini il Cantone
-Art. 77
-versa alle aziende agricole possessori di bovini un contributo annuo.
-2Il contributo per capo ammonta al 35% del costo dell’IA (sperma, trasferta e messa in posa),
-ritenuto un importo massimo sussidiabile di 100 franchi per inseminazione.
-3La domanda di contributo deve essere presentata alla Sezione entro il 31 marzo, allegando il
-conteggio relativo all’IA dei capi presenti nell’azienda l’anno precedente rilasciato dalle
-organizzazioni IA autorizzate giusta l’Ordinanza federale concernente l’allevamento di animali.
-Esposizioni bestiame minuto
-Art. 78
-Per l’organizzazione dell’esposizione cantonale dei riproduttori maschi e delle
-esposizioni consortili del bestiame minuto alla Federazione ticinese consorzi allevamento caprino
-e ovino è versato un contributo annuo di 7000.-- franchi.
-Contingenti di produzione del latte
-1La vendita e l’affitto di contingenti di produzione del latte fuori cantone da parte dei
-Art. 79
-titolari sono notificati alla Sezione almeno 15 giorni prima della conclusione del contratto.
-2La Sezione pubblica la lista dei contingenti in vendita o in affitto sul Foglio Ufficiale del Cantone
-Ticino.
-11
+Art. 76
 
-Art. abrogato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 731.
+…
+
+Art. 77
+
+…88
+
+87
+
+89
+
+Esposizioni bestiame
+90
+1Per l’organizzazione dell’esposizione cantonale dei riproduttori maschi e delle
+Art. 78
+esposizioni regionali consortili del bestiame ovino e caprino è versato alla Federazione ticinese
+consorzi allevamento caprino e ovino un contributo annuo di fr. 7’000.–. Per l’organizzazione
+dell’esposizione cantonale delle pecore e delle capre può essere concesso un contributo di fr.
+6’000.– per esposizione, ritenuta una frequenza di un’esposizione ogni 4 anni.
+2Per le esposizioni bovine il contributo agli organizzatori è concesso in funzione del numero di capi
+presentati iscritti al libro genealogico, segnatamente per le esposizioni regionali:
+–
+da 50 a 100 capi
+fr. 3’000.– per esposizione
+–
+da 100 a 150 capi fr. 4’000.– per esposizione
+–
+oltre 150 capi
+fr. 5’000.– per esposizione;
+Nel caso di esposizioni cantonali il contributo agli organizzatori è di fr. 6’000.– per esposizione,
+ritenuta una frequenza di un’esposizione ogni 4 anni.
+3Per l’esposizione di carattere nazionale Gotthard Open il contributo agli organizzatori è di fr.
+15’000.– per esposizione.
+4Per le esposizioni equine per il rilascio dei certificati d’origine è versato agli organizzatori un
+contributo di fr. 500.– per esposizione, ritenuta una frequenza massima di due esposizioni
+all’anno.
+5I contributi vanno richiesti entro il 15 novembre con i dati degli animali esposti e i giustificativi
+delle spese sostenute.
+Art. 79
+
+…91
 
 TITOLO XIII
 Condotte veterinarie
 Condotta veterinaria
+92
+1La Condotta veterinaria (in seguito Condotta) è un’associazione di utilità pubblica ai
 Art. 80
-La Condotta veterinaria (in seguito Condotta) è un’associazione di utilità pubblica ai
 sensi dell’art. 37 della Legge di applicazione e complemento al CCS del 18 aprile 1911 (LAC).
+2Gli statuti della Condotta soggiacciono all’approvazione del Dipartimento.
+86
+
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. abrogato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 731.
+88
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+89
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+90
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+91
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+92
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+87
+
+3Le Condotte sono tenute a collaborare tra di loro, in particolare quelle confinanti.
+4La vigilanza sulle Condotte spetta alla Sezione.
+
 Circoscrizione
 1Il territorio del Cantone è suddiviso nelle seguenti Condotte:
 Art. 81
@@ -697,7 +1254,7 @@ f) Condotta veterinaria della Verzasca
 g) Condotta veterinaria Riviera e Bassa Leventina
 h) Condotta veterinaria di Blenio
 i)
-Condotta veterinaria di Leventina
+Condotta veterinaria di Leventina.
 2Il Dipartimento designa i Comuni facenti parte delle singole Condotte.
 Soci
 1Ogni gestore di azienda agricola con bestiame residente nel comprensorio è socio
@@ -706,14 +1263,16 @@ della Condotta.
 2All’assemblea ogni socio ha diritto ad un voto. Può farsi rappresentare da un altro socio o da un
 membro maggiorenne della propria economia domestica. Nessuno può rappresentare più di un
 socio.
+93
 
-Contratto
-1Il contratto disciplina il rapporto d’impiego fra la Condotta e il veterinario, stabilendo
+Mandato di prestazione
+94
+1Il mandato di prestazione disciplina il rapporto fra la Condotta e il veterinario,
 Art. 83
-segnatamente l’indennità versata al titolare e al suo supplente.
+stabilendo segnatamente l’indennità versata al titolare.
 2Le tariffe professionali proposte dall’Ordine dei veterinari ticinesi e approvate dal Dipartimento
-sono parte integrante del contratto.
-3Il contratto deve essere approvato dal Dipartimento.
+sono parte integrante del mandato di prestazione.
+3Il mandato di prestazione soggiace all’approvazione del Dipartimento.
 Veterinario di condotta
 1Il veterinario di Condotta deve essere in possesso del diploma federale in medicina
 Art. 84
@@ -722,12 +1281,18 @@ veterinaria e disporre dell’autorizzazione al libero esercizio nel Cantone.
 3Il veterinario di Condotta può essere chiamato a svolgere, su incarico dell’Ufficio del veterinario
 cantonale, le mansioni ufficiali in conformità alla legislazione federale e cantonale sulla lotta contro
 le epizoozie e l’igiene delle carni.
-Tariffa di condotta
-1La tariffa di Condotta per unità bestiame grosso (in seguito UBG) è stabilita
+4Il veterinario di Condotta collabora nelle campagne cantonali per migliorare la sanità del bestiame
+95
+e per ridurre i costi di cura e attua possibilmente una strategia di cura preventiva.
+96
+
+Competenze della condotta
+97
+1La Condotta stabilisce annualmente la propria tariffa per UBG tenendo conto del
 Art. 85
-annualmente tenendo conto del fabbisogno finanziario della Condotta e delle UBG presenti nel
-comprensorio.
-2Essa soggiace all’approvazione del Dipartimento.
+proprio fabbisogno finanziario e delle UBG presenti nel comprensorio.
+2La tariffa di Condotta soggiace all’approvazione del Dipartimento.
+3Per il calcolo delle UBG fanno stato i coefficienti che figurano nell’allegato all’OTerm.
 Specie animali
 1Al finanziamento delle Condotte concorrono i gestori di aziende agricole con animali
 Art. 86
@@ -735,23 +1300,37 @@ delle specie bovina, ovina, caprina, suina ed equina.
 2Per la determinazione degli effettivi del bestiame la Condotta fa capo ai dati del censimento ai fini
 dei pagamenti diretti.
 Contributo cantonale
-1Il Cantone partecipa in modo sussidiario al finanziamento delle Condotte con un
+98
+1La chiave di riparto per il contributo complementare considera:
 Art. 87
-contributo totale di 400'000.-- franchi.
-2La Sezione determina l’importo del contributo per Condotta, ritenuto un contributo base di
-20'000.-- franchi per Condotta e l’importo rimanente calcolato in funzione di:
-a) numero delle aziende, con fattore di ponderazione 1;
+93
 
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+95
+Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+96
+Nota marginale modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+97
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+98
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+94
+
+a)
 b)
 
-numero ponderato delle UBG al beneficio dei pagamenti diretti, con fattore di ponderazione 4.
-Per il calcolo del numero ponderato delle UBG si tiene conto di un fattore 4 per i bovini e un
-fattore 1 per gli altri animali;
-c) distanza chilometrica delle aziende dal domicilio del veterinario di condotta, con fattore di
+il numero delle aziende, con fattore di ponderazione 1;
+il numero ponderato delle UBG al beneficio dei pagamenti diretti, con fattore di ponderazione
+4. Per il calcolo del numero ponderato delle UBG si tiene conto di un fattore 4 per le UBG da
+latte e di un fattore 1 per le altre;
+c) la distanza chilometrica delle aziende dal domicilio del veterinario di Condotta, con fattore di
 ponderazione 2;
-d) durata del tragitto dal domicilio del veterinario di condotta all’azienda, con fattore di
+d) la durata del tragitto dal domicilio del veterinario di Condotta all’azienda, con fattore di
 ponderazione 3.
-3Il contributo è versato annualmente entro il 30 giugno.
+2Il contributo complessivo per Condotta è versato annualmente entro il 30 giugno.
+3La chiave di riparto di cui al cpv. 1 viene aggiornata ogni 4 anni sulla base dei dati delle aziende e
+UBG al beneficio dei pagamenti diretti federali, la prima volta nel 2016.
 Trasloco del bestiame
 Art. 88
 Il bestiame di una Condotta che temporaneamente viene trasferito in un’altra (alpeggio,
@@ -763,8 +1342,8 @@ Casse di assicurazione del bestiame
 1L’assicurazione del bestiame bovino, ovino e caprino è gestita dalle Casse di
 Art. 89
 assicurazione del bestiame (in seguito Casse).
-2Con l’approvazione dello Statuto da parte del Dipartimento, la Cassa diventa obbligatoria per il
-bestiame della specie determinata del comprensorio.
+2Gli statuti della Cassa soggiacciono all’approvazione del Dipartimento.99
+3La vigilanza sulle Casse spetta alla Sezione. 100
 Costituzione delle Casse
 1Il Dipartimento è competente a decretare la costituzione, la modifica del comprensorio
 Art. 90
@@ -774,10 +1353,13 @@ Sezione convoca l’assemblea preliminare dei possessori di bestiame per la nomi
 commissione, che elabori un progetto di Statuto da presentare all’assemblea costitutiva.
 3L’assemblea costitutiva è convocata dalla Sezione entro 60 giorni dall’assemblea preliminare.
 Soci
+
+101
+
+1Ogni detentore di bestiame con bestiame residente nel comprensorio è socio della
 Art. 91
 Cassa.
-
-Ogni gestore di azienda agricola con bestiame residente nel comprensorio è socio della
+2Il centro aziendale determina l’affiliazione alla Cassa; in caso di contestazione decide la Sezione.
 
 Statuto
 1La Cassa è retta da uno Statuto che definisce:
@@ -801,14 +1383,24 @@ l)
 la nomina di una commissione per l’evasione dei ricorsi proponibili contro le decisioni degli
 organi della Cassa;
 m) lo scioglimento e la relativa devoluzione del patrimonio sociale.
-2Per quanto non stabilito dal presente regolamento sono applicabili le normative sulle società
-cooperative del CO.
-Affiliazione
-Art. 93
-L’affiliazione del bestiame alla Cassa è definita dalla collocazione principale
-dell’azienda. In caso di contestazione decide la Sezione.
-Bestiame non assicurabile
+99
 
+Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+101
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+100
+
+2Per quanto non stabilito dal presente regolamento sono applicabili le normative sulle società
+
+cooperative del CO.
+Art. 93
+
+102
+
+…
+
+Bestiame non assicurabile
 Art. 94
 Non è assicurabile il bestiame:
 a) d’età inferiore a 2 mesi;
@@ -820,8 +1412,9 @@ Stima
 Art. 95
 Ogni capo stimato deve essere identificato con marche auricolari, conformemente alla legislazione
 sulle epizoozie.
-2Il possessore è tenuto a dare ai periti indicazioni ed aiuto utili a definire il valore di stima. Periti e
-possessore firmano il verbale di stima. Se vi è accordo gli effetti assicurativi entrano
+2Il detentore è tenuto a dare ai periti indicazioni ed aiuto utili a definire il valore di stima. Periti e
+detentore firmano il verbale di stima. Se vi è accordo gli effetti assicurativi entrano
+103
 immediatamente in vigore.
 3La stima può essere effettuata annualmente o semestralmente.
 Indennizzo
@@ -842,20 +1435,43 @@ dall’incendio.
 2L’obbligo di stipulare un’assicurazione collettiva decade nel caso in cui tutti i membri della Cassa
 risultano coperti nella stessa misura da un’assicurazione privata.
 Fondo di riserva
+1La Cassa costituisce gradualmente un fondo di riserva, depositato presso un Istituto di
 Art. 98
-La Cassa costituisce gradualmente un fondo di riserva, depositato presso un Istituto di
 credito, in modo che dopo 10 anni esso sia almeno pari al 5% del capitale assicurato.
+2I proventi del fondo di riserva della cassa sono da impiegare a copertura dei rischi aziendali quali
+i risultati d’esercizio annuali negativi oppure l’esecuzione di spese eccezionali relative ai compiti
+104
+stabiliti dalla legge sull’agricoltura.
 Obbligo di informare
 Art. 99
 Le Casse al beneficio del contributo cantonale trasmettono annualmente alla Sezione:
 a) il rendiconto finanziario;
-b) l’ammontare dei contributi versati dai possessori;
-c) il numero dei proprietari di bestiame affiliati;
+105
+b) l’ammontare dei contributi versati dai detentori;
+106
+c) il numero dei detentori di bestiame affiliati;
 d) il numero dei capi e delle unità di bestiame grosso (UBG) assicurati;
 e) il numero dei capi di bestiame indennizzati.
+
+102
+
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+104
+Cpv. introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+105
+Lett. modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+106
+Lett. modificata dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+103
+
 Contributo cantonale
-Art. 100 Il contributo annuo alle Casse è pari al 40% dei contributi versati dai possessori
-nell’anno precedente.
+107
+Art. 100 1Per il calcolo del contributo annuo alle Casse fanno stato i contributi annui versati alla
+singola Cassa dai loro detentori di bestiame nell’anno precedente.
+2Nel caso di costituzione di una nuova Cassa il calcolo del contributo annuo avviene sulla base dei
+contributi annui versati dai detentori di bestiame della nuova Cassa nell’anno della sua
+costituzione.
 TITOLO XV
 Organizzazioni agricole
 Incasso quota per l’UCT
@@ -867,19 +1483,33 @@ giugno l’elenco delle aziende richiedenti i pagamenti diretti. L’UCT fornisc
 2Contestazioni sulla trattenuta di cui al cpv. 1 sono intimate direttamente all’UCT, la quale riversa
 all’avente diritto la trattenuta.
 Organizzazioni agricole nazionali
-
-Art. 102 Sono considerati di interesse generale per il settore agricolo gli enti e le associazioni
+108
+Art. 102 1Sono considerati di interesse generale per il settore agricolo gli enti e le associazioni
 intercantonali o nazionali seguenti:
-a) Associazione svizzera per il promovimento della consulenza agricola (ASCA);
+a) Associazione svizzera per lo sviluppo dell’agricoltura e delle aree rurali (AGRIDEA);
 b) Associazione svizzera per il miglioramento aziendale nell’agricoltura di montagna (SVVB);
 c) Associazione svizzera industria+agricoltura (SVIL);
 d) Associazione svizzera per la costruzione agricola (ALB-CH);
-e) Centrale svizzera del servizio agricolo volontario;
-f) Centrale svizzera di orticoltura;
-g) Organismo intercantonale di certificazione (OIC).
-Adesione e finanziamento
-Art. 103 Alle organizzazioni di cui all’art. 102 del presente Regolamento è data adesione e sono
-assegnati i contributi finanziari richiesti ai rispettivi membri.
+e) Agriviva;
+f) Centrale svizzera dell’orticoltura e delle colture speciali (CSO);
+g) Organismo intercantonale di certificazione Sagl (OIC - Sagl);
+h) Società svizzera di economia alpestre (SAV);
+i)
+Conferenza svizzera delle sezioni dell’agricoltura cantonali (COSAC) e Conferenza dei capi
+delle sezioni dell’agricoltura romande e del Ticino (CCSAR);
+j)
+Associazione svizzera per lo sviluppo rurale (Suissemelio);
+k) Alpinavera;
+l)
+Beratungsforum Schweiz (BFS).
+2Alle organizzazioni di cui al cpv. 1 è data adesione e sono assegnati i contributi finanziari richiesti
+ai rispettivi membri.
+Art. 103
+
+109
+
+…
+
 TITOLO XVI
 Dati delle aziende agricole
 Rilevazioni complementari
@@ -887,65 +1517,76 @@ Art. 104 1La Sezione può estendere la cerchia delle persone e delle aziende sot
 rilevamenti rispetto alle disposizioni federali o cantonali.
 2La Sezione può inoltre condurre indagini statistiche supplementari.
 Forma delle rilevazioni e trasmissioni dei dati
+110
 Art. 105 1La Sezione può impiegare questionari propri o altri mezzi per l’esecuzione delle
-rilevazioni.
+rilevazioni. In particolare può rendere obbligatorio l’interscambio dei dati tramite sistemi elettronici.
 2I dati rilevati dalla Sezione possono essere utilizzati per l’applicazione di disposizioni federali e
 cantonali nell’ambito agricolo, veterinario, fitosanitario e statistico.
-3La Sezione può trasmettere i dati agli uffici dell’amministrazione cantonale per l’adempimento dei
-loro compiti; a questi spetta in tal caso la responsabilità sulla protezione dei dati.
+3La Sezione trasmette ai servizi dell’amministrazione cantonale i dati indispensabili
+all’adempimento dei loro compiti legali, conformemente alle disposizioni della legge sulla
+protezione dei dati personali (LPDP) del 9 marzo 1987.
+107
+
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+109
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+110
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+108
+
 TITOLO XVII
 Protezione giuridica, misure amministrative e disposizioni penali
 Capitolo I
 Protezione giuridica
 Reclamo
-12
-Art. 106 Contro le decisioni della Sezione relative alla concessione di contributi è data facoltà di
-reclamo entro il termine di 30 giorni dalla notifica.
+111
+Art. 106 Contro le decisioni della Sezione relative a contributi è data facoltà di reclamo entro 15
+giorni dall’intimazione.
 Opposizione
-Art. 107 Contro le decisioni della Sezione che riducono il carico usuale in base all’art. 8 OCEst è
-data facoltà di opposizione entro 30 giorni conformemente all’art. 8 cpv. 4 OCEst.
+112
+Art. 107 Contro le decisioni della Sezione che modificano il carico usuale è data facoltà di
+opposizione entro 30 giorni conformemente all’OPD.
 Capitolo II
 Misure amministrative
 In generale
-Art. 108 1Le misure amministrative in violazione del presente Regolamento sono pronunciate
-dal Dipartimento, o dalla Scuola secondo le disposizioni della Legge sull’agricoltura.
+113
+Art. 108 1La Sezione è l’autorità competente per pronunciare le misure amministrative secondo
+le disposizioni della legislazione federale e cantonale sull’agricoltura e della legge sui sussidi
+cantonali del 22 giugno 1994.
 2La Sezione revoca il riconoscimento delle forme di azienda qualora le condizioni definite
-dall’Ordinanza federale sulla terminologia agricola del 7 dicembre 1998 (OTerm) non siano più
-date.
-3Chiunque, intenzionalmente o per negligenza, fornisce indicazioni false o inesatte per
-l’ottenimento dei contributi può essere escluso, per un periodo di 5 anni al massimo, dal diritto ai
-contributi.
-13
-4…
-5Le spese causate da provvedimenti presi a seguito di indicazioni false, inesatte o mancanti sono
+dall’OTerm non siano più date e stabilisce la data in cui la revoca prende effetto, di regola dal
+momento in cui le condizioni per il riconoscimento non sono più adempiute.
+3Le spese causate da provvedimenti presi a seguito di indicazioni false, inesatte o mancanti sono
 a carico dell’ente o della persona responsabile.
-12
-
-Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
-Cpv. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
-169.
-13
-
 Art. 109
 
-14
+114
 
 …
 
 Restituzione dei contributi
-Art. 110 1L’obbligo di restituzione dei contributi versati giusta il Titolo V si estingue dopo un
-periodo di 15 anni a far capo dall’erogazione del sussidio.
-2Nel caso di mancata cessione dell’azienda da parte del padre al figlio, di scioglimento anticipato o
-di inadempimento senza validi motivi del contratto di affitto il gestore è tenuto a restituire tutti i
-sussidi percepiti giusta il Titolo V.
-Postergazione
-Art. 111 1L’ipoteca legale può avere una precedenza di altre ipoteche pari al limite di aggravio.
-2L’ipoteca può essere postergata, unicamente se gli ulteriori prestiti sono preventivamente
-autorizzati dalla Sezione.
+115
+Art. 110 1Per l’importo della restituzione è determinante il rapporto tra la durata di utilizzazione
+conforme e quella effettiva.
+2La durata di utilizzazione conforme è di:
+a) 40 anni nel caso di bonifiche fondiarie;
+b) 30 anni per gli edifici agricoli;
+c) 20 anni per le aziende di trasformazione dell’economia lattiera e gli impianti meccanici come
+teleferiche;
+d) 10 anni per le installazioni, le macchine e i veicoli.
+Art. 111
+
+…116
+
 Capitolo III
 Disposizioni penali
-Contravvenzioni
-Art. 112 Le multe per le contravvenzioni al presente Regolamento sono inflitte dal Dipartimento.
+Art. 112
+
+117
+
+…
+
 TITOLO XVIII
 Disposizioni finali
 Capitolo I
@@ -953,23 +1594,42 @@ Esecuzione
 Collaborazione
 Art. 113 1I Municipi, le Cancellerie comunali, le Amministrazioni patriziali, gli enti, le associazioni
 di categoria e gli Uffici dell’Amministrazione cantonale sono tenuti a collaborare con la Sezione.
+111
+
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedente modifica: BU
+2014, 119.
+112
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+113
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+114
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
+115
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+116
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+117
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+
 2La Sezione può delegare le rilevazioni dei dati delle aziende agricole giusta il Titolo XVI ai
+
 Comuni o a altri Enti, nella misura in cui la protezione dei dati sia garantita.
-3La Sezione è autorizzata a trasmettere all’IVVT, alle Condotte, all’UCT e al Servizio di cui all’art.
-15
-16 cpv. 2 OPD i dati necessari allo svolgimento dei propri compiti.
+3La Sezione trasmette all’Interprofessione della Vite e del Vino Ticinese (IVVT), alle Condotte,
+all’UCT e al Servizio di cui all’art. 16 cpv. 2 OPD i dati indispensabili allo svolgimento dei propri
+118
+compiti legali, conformemente alle disposizioni della LPDP.
 Obbligo di informare
-Art. 114 Il richiedente è tenuto a fornire alle autorità e agli organi competenti all’applicazione del
-Regolamento tutte le informazioni necessarie, a presentare i documenti giustificativi e a
-permettere l’accesso agli edifici e alle superfici e l’esame dei libri contabili e della corrispondenza
-come pure il prelievo di campioni.
+119
+Art. 114 Il richiedente è tenuto a fornire alle autorità e agli organi competenti per l’applicazione
+della legislazione in materia di agricoltura tutte le informazioni necessarie, a presentare i
+documenti giustificativi e a permettere l’accesso agli edifici e alle superfici e l’esame dei libri
+contabili e della corrispondenza come pure il prelievo di campioni.
 Domanda
 Art. 115 1Le domande di riconoscimento delle forme di azienda o di contributi sono inoltrate
 all’autorità competente su modulo ufficiale, corredate dalla documentazione richiesta.
 2Per l’esame della domanda l’autorità competente può ricorrere ad attestati obiettivi e imparziali
 emanati da organizzazioni.
-3L’autorità competente può subordinare la pratica di controllore alla partecipazione di corsi speciali
-d’istruzione e tiene una lista dei controllori qualificati.
+3…120
 Rifiuto della domanda
 Art. 116 L’autorità competente può respingere la domanda se le informazioni richieste non
 vengono fornite in tempo utile, sono incomplete o tendenziose oppure se non vengono concessi
@@ -978,85 +1638,117 @@ Decisioni
 Art. 117 L’autorità competente esamina la domanda, determina l’ammontare di un eventuale
 contributo e comunica la decisione al gestore che ha fatto la domanda.
 Direttive e istruzioni
-14
-15
-
-Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
-Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-
-Art. 118 1Le autorità competenti e gli organi competenti all’applicazione del presente
-Regolamento emanano regolamenti, direttive o istruzioni e conducono rilevamenti relativi ai
-compiti di loro competenza.
+Art. 118 1Le autorità e gli organi competenti per l’applicazione della legislazione in materia
+agricola emanano regolamenti, direttive o istruzioni e conducono rilevamenti relativi ai compiti di
+121
+loro competenza.
 2I regolamenti, le direttive e le istruzioni emanate da enti e associazioni dei produttori o di
 categoria entrano in vigore con l’approvazione del Dipartimento.
-Vigilanza
-Art. 119 La vigilanza sulle Condotte e sulle Casse spetta al Dipartimento, che la esercita tramite
-la Sezione.
+Art. 119
+
+122
+
+…
+
 Capitolo II
 Tasse
 In generale
+123
 Art. 120 1A copertura delle spese, la Sezione può prelevare una tassa corrispondente ad un
-massimo di fr. 100.--.
-2Chi chiede contributi di declività per superfici che non adempiono i relativi presupposti è tenuto a
-pagare una tassa base di fr. 50.-- più 5.-- franchi per particella.
-16
-3-5…
-6La Sezione per il rilascio di certificati fitosanitari per l’esportazione riscuote, a copertura dei costi,
+massimo di fr. 5000.–.
+2I richiami di documenti o informazioni riguardanti rilevamenti nel settore agricolo rimasti inevasi
+per inattività e responsabilità dell’interessato sono soggetti alle seguenti tasse:
+–
+1° richiamo fr. 30.–
+–
+2° richiamo fr. 50.–
+–
+e in seguito tutte le spese per l’acquisizione dei dati non forniti, ritenuta una tariffa di fr. 40.–
+all’ora.
+3Per il rilascio di certificati fitosanitari per l’esportazione la Sezione riscuote, a copertura dei costi,
 una tassa in conformità dell’OPV.
-7I richiedenti sono solidalmente responsabili del pagamento della tassa.
-8La Sezione può esigere un anticipo equivalente alle presunte spese di cui al cpv. 1.
+4Per il rilascio delle autorizzazioni o delle revoche per l’esercizio dell’agriturismo fr. 50.–.
+
+118
+
+Cpv. modificato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+120
+Cpv. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+121
+Cpv. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+122
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+123
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedente modifica: BU
+2015, 421.
+119
+
+5Per ogni controllo e nel caso di irregolarità riscontrate nell’ambito dell’agriturismo è prelevata una
+
+tassa da fr. 50.– a fr. 500.–.
 Art. 121
 
-17
+124
 
 …
 
 Autorizzazione utilizzazione di prodotti
 per il trattamento delle piante
-Art. 122 La Scuola, a copertura dei costi, preleva le seguenti tasse per quanto concerne
-l’autorizzazione e l’utilizzazione di prodotti per il trattamento delle piante:
-a) per il rilascio dell’autorizzazione;
-fr. 50.-b) per l’esame;
-fr. 250.-c) per ogni giornata di corso di preparazione;
-fr. 100.-d) per il materiale didattico del corso di preparazione. fr. 50.-Prestazioni di consulenza
-Art. 123 1Le prestazioni della consulenza sono retribuite come segue:
-a) Abbonamento annuo
-200.-- fr.
-b) Tariffa oraria
-40.-- fr./ora
-c) Tariffa forfetaria per trasferta
-20.-- fr.
-d) Piano di foraggiamento
-10.-- fr./vacca massimo fr. 100.-e) Piano di concimazione
-aziendale
-100.-- fr.
-particellare
-10.-- fr./parcella
-f) Preventivo aziendale (budget)
-250.-- fr.
-g) Perizie, stime, studi agronomici per enti
-pubblici o organizzazioni private
-80.-- fr./ora
-2Per le aziende agricole con abbonamento le tariffe per i piani di foraggiamento e di concimazione
-sono comprese nell’abbonamento mentre quelle per il preventivo aziendale sono ridotte del 50%.
-3Le retribuzioni sono fatturate dalla Sezione.
+125
+Art. 122 La Sezione, a copertura dei costi per i compiti di cui all’art. 70, preleva le seguenti
+tasse:
+a) per l’esame e il rilascio dell’autorizzazione: fr. 50.–;
+b) per ogni giornata di corso di preparazione: fr. 100.–;
+c) per il materiale didattico del corso di preparazione: fr. 50.–.
+Prestazioni di consulenza
+126
+Art. 123 1Le prestazioni di consulenza alle aziende agricole sono retribuite come segue:
+lett. Tipo prestazione
+fr.
+a)
+Piano di concimazione per azienda
+100.–
+b)
+Piano di concimazione per parcella
+20.–
+c)
+Piano dei trattamenti
+100.–
+d)
+Bilancio nutritivo (Suisse-Bilanz)
+50.–
+e)
+Bilancio foraggero (per PLCSI)
+20.–
+f)
+Tariffa forfetaria per trasferta
+30.–
+g)
+Tariffa oraria
+40.–/ora
+h)
+Abbonamento annuale
+200.–/anno
+2Con l’abbonamento annuale le aziende agricole hanno diritto a prestazioni gratuite. Non sono
+inclusi i bilanci nutritivi e foraggeri. Per perizie, stime e rapporti agronomici si applica la tariffa
+oraria.
+3Le prestazioni fornite a enti pubblici, organizzazioni, privati e ditte private sono retribuite secondo
+la tariffa oraria di fr. 80.–/ora.
+4Le retribuzioni sono fatturate dalla Sezione.
 Capitolo III
 Disposizioni transitorie
-Commissione ecologica
-Art. 124 Quale prova del rispetto delle esigenze di cui all’art. 16 OPD, fino al 31 dicembre 2004,
-sono ammessi attestati analoghi rilasciati dalla Commissione Ecologia Agricola.
-16
+127
 
-Cpv. abrogati dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
-Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
-169.
-17
+Art. 124
+
+…
 
 Art. 125
 
-18
-
 …
+
+128
 
 Condotte veterinarie
 Art. 126 Gli Statuti delle Condotte sono da adeguare alle normative del presente Regolamento
@@ -1072,7 +1764,21 @@ di compensazione ecologica nell’agricoltura del 2 luglio 2003;
 d) Regolamento sui dati delle aziende agricole del 28 marzo 1995;
 e) Regolamento sulla consulenza agricola del 3 dicembre 1996;
 f) Regolamento sull’obbligo di tollerare la gestione dei terreni incolti del 17 aprile 1996;
-g) Regolamento sui crediti agricoli d’investimento e gli aiuti per la conduzione aziendale agricola
+124
+
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
+169.
+125
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+126
+Art. modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+127
+Art. abrogato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+128
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2004,
+409.
+
+Regolamento sui crediti agricoli d’investimento e gli aiuti per la conduzione aziendale agricola
 del 17 aprile 1996;
 h) Regolamento concernente l’edilizia rurale, migliorie agricole in genere e migliorie alpestri del
 23 marzo 1983;
@@ -1089,39 +1795,37 @@ q) Decreto esecutivo sui contributi di superficie cantonali per la gestione del 
 17 aprile 1996;
 r) Decreto esecutivo concernente le tasse per il finanziamento della propaganda dei prodotti
 vitivinicoli ticinesi del 24 settembre 2002.
+g)
+
 Capitolo V
 Entrata in vigore
 Entrata in vigore
 Art. 128 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-19
+129
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2004, 3.
 
-18
+130
 
-Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2004,
-409.
-19
-Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
-
-20
-
-Allegato
-Misure di solidarietà
-Misure di solidarietà volte alla promozione dei prodotti viti-vinicoli ticinesi
-Organizzazione di categoria: Interprofessione della vite e del vino ticinese
-
-1. Importo dei contributi
-1.1 I produttori che non sono membri devono versare all’Interprofessione della vite e del vino
-ticinese, quale organizzazione di categoria ai sensi dell’articolo 9 capoverso 3 della Legge
-sull’agricoltura, riconosciuta con risoluzione n. 3174 del 13 luglio 2004 dal Consiglio di Stato
-quale «organizzazione di categoria» per il prodotto «vino», i seguenti contributi annuali
-massimi per quintale di uve trasformate in Ticino in vino commerciale, per finanziare la
+Allegato 1
+1.
+Importo dei contributi
+1.1
+I produttori che non sono membri devono versare all’Interprofessione della vite e del
+vino ticinese (IVVT), quale organizzazione di categoria ai sensi dell’articolo 9 capoverso 3 della
+legge sull’agricoltura, riconosciuta con risoluzione n. 3174 del 13 luglio 2004 dal Consiglio di Stato
+quale «organizzazione di categoria» per il prodotto «vino», i seguenti contributi annuali massimi
+per quintale di uve trasformate in vino commerciale nel Cantone Ticino, per finanziare la
 propaganda dei prodotti vitivinicoli ticinesi:
-a) fr. 10.–/q. per tutte le uve destinate alla produzione di vino commerciale e potenzialmente
-destinabili alla produzione di vini a Denominazione di Origine Controllata;
-b) fr. 5.–/q. per tutte le altre uve destinate alla produzione di vino commerciale.
+a) fr. 10.–/q per tutte le uve, fatta eccezione per le uve citate alle lett. b), c) e d);
+b) fr. 5.–/q per le uve di varietà non definite, destinate alla produzione di vini a indicazione
+geografica tipica o di vini da tavola ai sensi degli art. 22, 23 e 24 dell’ordinanza sulla
+viticoltura e l’importazione di vino del 14 novembre 2007 (ordinanza sul vino);
+c) fr. 5.–/q per le uve dei vitigni che figurano nell’elenco dei vitigni non ammessi per il taglio dei
+vini DOC;
+d) fr. 5.–/q per le uve destinate alla produzione di vini da tavola ai sensi dell’art. 24 cpv. 1
+dell’ordinanza sul vino.
 1.2 L’uso proprio annunciato nell’ambito della dichiarazione della vendemmia, inteso come
 consumo in famiglia, è esentato da queste tasse fino al quantitativo massimo previsto dall’art.
 39 cpv. 1 bis dell’ordinanza sul vino del 14 novembre 2007.
@@ -1130,6 +1834,13 @@ consumo in famiglia, è esentato da queste tasse fino al quantitativo massimo pr
 a) promozioni delle vendite mirate, con creazione di eventi e degustazioni;
 b) manifestazioni ed esposizioni (partecipazione coordinata con i produttori);
 c) pubblicità e sponsoring di manifestazioni legate al vino;
+129
+
+Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
+Allegato modificato dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528; precedente modifica:
+BU 2014, 391.
+130
+
 d) misure di marketing e comunicazione.
 3. Trasmissione di dati
 3.1 La Sezione dell’agricoltura è autorizzata a trasmettere all’IVVT i dati relativi ai quantitativi di
@@ -1148,6 +1859,96 @@ novembre 2008.
 finanze e dell’economia secondo le norme della legge sulla procedura amministrativa del 24
 settembre 2013.
 
-20
+131
 
-Allegato introdotto dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
+Allegato 2
+Organismi nocivi per il settore agricolo ai sensi dell’art. 29 cpv. 3 della legge sull’agricoltura:
+a) Animali:
+–
+Arvicole
+–
+Drosophila suzukii (moscerino del ciliegio)
+–
+Dryocosmus kuriphilus (cinipide del castagno)
+–
+Halyomorpha halys (cimice marmorizzata)
+–
+Harmonia axyridis (coccinella asiatica)
+b) Piante:
+–
+Abutilon teophrasti (cencio molle)
+–
+Asclepias syriaca (albero della seta)
+–
+Aster lanceolatus, A. novi-belgii (aster americani)
+–
+Buddleja davidii (albero delle farfalle)
+–
+Cyperus esculentus (zigolo dolce)
+–
+Erigeron annuus (cespica annua)
+–
+Heliantus tuberosus (topinambur)
+–
+Heracleum mantegazzianum (panace di Mantegazzi)
+–
+Impatiens glandulifera, I. balfourii (balsamine)
+–
+Parthenocissus inserta (vite canadese)
+–
+Phytolacca americana (uva turca)
+–
+Poligoni asiatici (Reynountria spp., Polygonum polystachyum e ibridi)
+–
+Prunus laurocerasus (lauroceraso)
+–
+Pueraria lobata (pueraria)
+–
+Senecio inaequidens (senecione sudafricano)
+–
+Sicyos angulatus (zucca spinosa)
+–
+Solidago canadensis, S. gigantea (verghe d’oro nordamericane)
+c) Funghi:
+–
+Complesso del mal dell’esca
+–
+Armillaria
+–
+Phytophtora spp. (fitoftora)
+d) Fitoplasmi:
+–
+Legno nero
+–
+Scopazzi del melo
+
+131
+
+Allegato introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
+
+132
+
+Allegato 3
+I contributi per i costi derivanti da misure di lotta imposte in virtù dell’ordinanza sulla protezione dei
+vegetali (OPV) del 27 ottobre 2010 di cui all’art. 71 cpv. 3 sono i seguenti:
+
+132
+
+Organismo
+
+Essenza
+
+Flavescenza
+dorata
+
+Vite
+
+Contributo forfettario
+per il solo estirpo
+-.–
+
+Contributo forfettario
+per sostituzione
+2.–/mq
+
+Allegato introdotto dal R 2.12.2015; in vigore dal 4.12.2015 - BU 2015, 528.
