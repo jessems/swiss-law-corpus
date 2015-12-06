@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2015-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151120-fr-pdf-a.pdf"
+version: "2015-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 20 novembre 2015)
+du 22 octobre 2008 (Etat le 7 décembre 2015)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -2175,14 +2175,14 @@ Introduite par le ch. II de l’O du 12 juin 2015, en vigueur depuis le 1er juil
 Entrée et octroi de visas. O
 
 Annexe 3154
-(art. 4, let. b)
+(art. 4, al. 4, let. b)
 
 Etats et collectivités territoriales dont les ressortissants sont
 soumis à l’obligation de visa dès le huitième jour où ils exercent
-une activité lucrative ou dès le premier jour s’ils travaillent dans
-la construction, le génie civil, le second œuvre, l’hôtellerie, la
-restauration, le nettoyage industriel ou domestique, la
-surveillance, la sécurité ou l’industrie du sexe
+une activité lucrative ou dès le premier jour s’ils travaillent
+dans la construction, le génie civil, le second œuvre, l’hôtellerie,
+la restauration, le nettoyage industriel ou domestique,
+la surveillance, la sécurité ou l’industrie du sexe
 Antigua-et-Barbuda
 
 Panama
@@ -2221,21 +2221,24 @@ Timor-Leste
 
 Croatie
 
-Trinité-et-Tobago
+Tonga
 
 Dominique
 
-Uruguay
+Trinité-et-Tobago
 
 El Salvador
 
-Vanuatu
+Uruguay
 
 Emirats arabes unis
 
-Venezuela
+Vanuatu
 
 Etats-Unis
+
+Venezuela
+
 Grenade
 Guatemala
 Honduras
@@ -2248,8 +2251,8 @@ Nicaragua
 
 154
 
-Introduite par le ch. II de l’O du 12 juin 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1867).
+Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
+ch. I de l’O du DFJP du 20 nov. 2015, en vigueur depuis le 7 déc. 2015 (RO 2015 4741).
 
 31
 
