@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "281.1"
 title: "Loi portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/48474/fr"
+version: "2015-12-08"
+source: "https://www.lexfind.ch/tolv/48477/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9139"
 format: "pdf"
 ---
@@ -26,9 +26,8 @@ But et objet
 
 Article premier 1 La présente loi édicte les dispositions d'exécution de la
 loi fédérale sur la poursuite pour dettes et la faillite.
-2
+2 Elle définit l'organisation des offices des poursuites et des faillites, règle
 
-Elle définit l'organisation des offices des poursuites et des faillites, règle
 leur surveillance et arrête des normes de procédure en matière de
 poursuites et faillites.
 Terminologie
@@ -59,42 +58,33 @@ désigne un remplaçant extraordinaire.15)
 1
 
 281.1
-3
+3 Il
 
-Il n'est procédé à la désignation d'un tel remplaçant que si l'Autorité
+n'est procédé à la désignation d'un tel remplaçant que si l'Autorité
 cantonale de surveillance ne peut confier le travail en cause au préposé
 d'un autre district.
-4
-
-et 5 …16)
+4 et 5 …16)
 
 Siège
 
 Art. 58) L'office des poursuites et des faillites est implanté dans le cheflieu du district.
 
-Election,
-nomination et
+Nomination et
 engagement
 
-Art. 6 1 Le préposé est élu par le Parlement pour la législature; il a le
-statut de magistrat.11)
+Art. 617) 1 Le préposé, le substitut et les autres employés des offices sont
+engagés conformément à la législation sur le personnel de l'Etat.
 2
 
-Le substitut et les autres employés des offices sont engagés
-conformément à la législation sur le personnel de l'Etat.15)
-
-3
-
+Si l'Etat est partie à une procédure, ils exercent leurs activités sans
+recevoir d'instructions.
 Récusation et
 actes interdits
 
-…16)
-
 Art. 715) 1 Un préposé, un employé ou un membre de l'autorité de
 surveillance peut être récusé conformément à l'article 10 LP.
-2
+2 Un préposé ou un employé ne peut conclure pour son propre compte,
 
-Un préposé ou un employé ne peut conclure pour son propre compte,
 sous peine de nullité, une affaire touchant des créances en poursuite ou
 des objets à réaliser (art. 11 LP).
 3
@@ -109,27 +99,21 @@ récursoire
 Art. 8 1 L'Etat répond du dommage causé de manière illicite par les
 personnes mentionnées à l'article 5 LP, selon les règles du Code de
 procédure administrative2).
-2
+2 Le lésé n'a aucun droit envers le responsable.
+3 Lorsqu'une action en dommages-intérêts est fondée sur l'acte illicite de
 
-Le lésé n'a aucun droit envers le responsable.
-
-3
-
-Lorsqu'une action en dommages-intérêts est fondée sur l'acte illicite de
 l'Autorité cantonale de surveillance, également lorsqu'elle agit comme
 juge supérieur du concordat, le Tribunal fédéral est seul compétent.
-4
+4 L'Etat possède contre l'auteur du dommage une action récursoire de
 
-L'Etat possède contre l'auteur du dommage une action récursoire de
 droit administratif3).
+Prescription
+
+Art. 9 La prescription est réglée par l'article 6 LP.
 
 2
 
 281.1
-
-Prescription
-
-Art. 9 La prescription est réglée par l'article 6 LP.
 
 Rémunération
 
@@ -153,9 +137,8 @@ compétences
 Art. 14 1 La surveillance des offices des poursuites et des faillites
 incombe au juge civil du Tribunal de première instance et à l'Autorité
 cantonale de surveillance.8)
-2
+2 Le juge civil du Tribunal de première instance10), en sa qualité d'autorité
 
-Le juge civil du Tribunal de première instance10), en sa qualité d'autorité
 inférieure de surveillance, traite certaines plaintes dirigées contre les
 offices des poursuites et des faillites.
 3
@@ -163,9 +146,7 @@ offices des poursuites et des faillites.
 L'Autorité cantonale de surveillance est une section du Tribunal
 cantonal; elle veille à l'application correcte du droit des poursuites et
 faillites.
-4
-
-…9)
+4 …9)
 
 Nomination et
 composition de
@@ -182,19 +163,18 @@ Art. 168) L'Autorité cantonale de surveillance inspecte au moins une fois
 par année les offices des poursuites et des faillites et dresse rapport de
 ses constatations.
 
-2
-
-Elle comprend trois membres.
-
-3
-
-281.1
-
 Mesures
 disciplinaires
 
 Art. 17 1 L'Autorité cantonale de surveillance peut prononcer toutes les
 sanctions prévues à l'article 14 LP.
+
+2 Elle comprend trois membres.
+
+3
+
+281.1
+
 2
 
 La procédure disciplinaire est régie par les dispositions du Code de
@@ -226,40 +206,35 @@ surveillance
 
 Art. 20 1 Toutes les autres plaintes doivent être adressées à l'Autorité
 cantonale de surveillance.
-2
+2 Les plaintes contre les décisions des assemblées des créanciers (art.
 
-Les plaintes contre les décisions des assemblées des créanciers (art.
 235 ss et 252 ss LP) relèvent de la compétence de l'Autorité cantonale de
 surveillance.
-3
+3 Cette dernière connaît des recours selon l'article 18 LP.
 
 d) Procédure de
 plainte
-
-Cette dernière connaît des recours selon l'article 18 LP.
 
 Art. 21 1 Les plaintes et requêtes doivent être adressées par écrit à
 l'autorité compétente en matière de plainte (art. 18 ss). Elles peuvent
 également être déposées oralement au cours de l'audience devant le juge
 civil du Tribunal de première instance et sont alors consignées au procèsverbal.
-2
+2 Si l'autorité saisie est incompétente, elle transmet d'office la plainte ou
 
-Si l'autorité saisie est incompétente, elle transmet d'office la plainte ou
 la requête à l'autorité qu'elle estime compétente.
 e) Droit
 applicable
 
 Art. 22 1 Sous réserve des dispositions du droit fédéral, l'autorité saisie
 de la plainte applique le Code de procédure civile6) par analogie.
+2 Dans la mesure du possible, elle entend les personnes que la décision
+
+est susceptible de toucher dans leurs intérêts juridiquement protégés.
 
 4
 
 281.1
 
-2
-
-Dans la mesure du possible, elle entend les personnes que la décision
-est susceptible de toucher dans leurs intérêts juridiquement protégés.
 f) Procédure
 devant l'autorité
 saisie de la
@@ -269,14 +244,12 @@ Art. 23 1 L'autorité saisie de la plainte communique celle-ci à l'organe de
 poursuite dont la décision est attaquée et l'invite à se prononcer. L'organe
 de poursuite peut, jusqu'à l'envoi de la réponse, procéder à un nouvel
 examen de la décision attaquée.
-2
+2 Si l'organe de poursuite prend une nouvelle mesure, il la notifie sans
 
-Si l'organe de poursuite prend une nouvelle mesure, il la notifie sans
 délai aux intéressés et en donne connaissance à l'autorité saisie de la
 plainte.
-3
+3 L'autorité saisie de la plainte peut ordonner une instruction, notamment
 
-L'autorité saisie de la plainte peut ordonner une instruction, notamment
 lorsque des faits essentiels sont contestés.
 Demande de
 prolongation
@@ -308,10 +281,6 @@ en première instance, et l'Autorité cantonale de surveillance en instance
 supérieure, en matière de concordat et dans les autres procédures de la
 compétence du juge du concordat.
 
-5
-
-281.1
-
 Juge civil du
 Tribunal de
 première
@@ -323,6 +292,10 @@ des dispositions de la présente loi et d'autres dispositions spéciales, en
 particulier celles contenues dans la loi instituant le Conseil de
 prud'hommes13) et la loi instituant le Tribunal des baux à loyer et à
 ferme14).
+
+5
+
+281.1
 
 Droit applicable
 
@@ -339,7 +312,7 @@ SECTION 6 : Dispositions finales
 Modification du
 droit en vigueur
 
-Art. 31 Le Code de procédure civile de la République et Canton du Jura6)
+Art. 31 Le Code de procédure civile de la République et Canton du Jura 6)
 est modifié comme il suit :
 Article 5a
 …7)
@@ -355,16 +328,17 @@ Article 346, alinéa 2
 …7)
 Article 346a
 …7)
-
-6
-
-281.1
 Article 349, deuxième phrase
 …7)
 Article 363, alinéa 1
 …7)
 Article 365
 …7)
+
+6
+
+281.1
+
 Abrogation
 
 Art. 32 La loi du 9 novembre 1978 portant introduction dans le canton du
@@ -388,58 +362,45 @@ Le vice-chancelier : Jean-Claude
 Montavon
 
 1)
-2)
-3)
-
-4)
-
-5)
-6)
-7)
 
 RS 281.1
 RSJU 175.1
-Art. 28 et 29 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires
+3) Art. 28 et 29 de la loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires
 et employés de la République et Canton du Jura (RSJU 173.11)
-Décret du 6 décembre 1978 concernant le traitement des magistrats, fonctionnaires
+4) Décret du 6 décembre 1978 concernant le traitement des magistrats, fonctionnaires
 et employés de la République et Canton du Jura (RSJU 173.411)
-Art. 361 et 362 du Code des obligations (RS 220)
-RSJU 271.1
-Texte inséré dans ledit Code
+5) Art. 361 et 362 du Code des obligations (RS 220)
+6) RSJU 271.1
+7) Texte inséré dans ledit Code
+8) Nouvelle teneur selon le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1 er
+septembre 2009
+9) Abrogé par le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1 er septembre 2009
+10) Nouvelle dénomination selon la loi d'organisation judiciaire du 23 février 2000 (RSJU
+181.1), en vigueur depuis le 1er janvier 2001. Il a été tenu compte de cette
+modification dans toute la présente loi.
+11) Nouvelle teneur selon le ch. XVIII de la loi du 1 er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre
+2010
+12) Nouvelle teneur selon l'article 17, chiffre 4, de la loi d'introduction du Code de
+procédure civile suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier
+2011
+2)
 
 7
 
 281.1
 
-8)
+13) RSJU 182.34
+14) RSJU 182.35
+15) Nouvelle teneur selon le ch. XX de la loi du 1er octobre 2014 portant modification des
 
-Nouvelle teneur selon le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er
-septembre 2009
-9)
-Abrogé par le ch. I de la loi du 27 mai 2009, en vigueur depuis le 1er septembre 2009
-10)
-Nouvelle dénomination selon la loi d'organisation judiciaire du 23 février 2000 (RSJU
-181.1), en vigueur depuis le 1er janvier 2001. Il a été tenu compte de cette
-modification dans toute la présente loi.
-11)
-Nouvelle teneur selon le ch. XVIII de la loi du 1er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre
-2010
-12)
-Nouvelle teneur selon l'article 17, chiffre 4, de la loi d'introduction du Code de
-procédure civile suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier
-2011
-13)
-RSJU 182.34
-14)
-RSJU 182.35
-15)
-Nouvelle teneur selon le ch. XX de la loi du 1er octobre 2014 portant modification des
 actes législatifs liés au changement de statut des magistrats, fonctionnaires,
 employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
-16)
-Abrogé par le ch. XX de la loi du 1er octobre 2014 portant modification des actes
+16) Abrogé par le ch. XX de la loi du 1er octobre 2014 portant modification des actes
 législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
 l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+17) Nouvelle teneur selon le ch. I de la loi du 30 septembre 2015 portant suppression du
+statut de magistrat accordé aux préposés des Offices des poursuites et faillites, en
+vigueur depuis le 8 décembre 2015
 
 8
