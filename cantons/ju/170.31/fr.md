@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.31"
 title: "Loi d’incompatibilité"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/47910/fr"
+version: "2015-12-08"
+source: "https://www.lexfind.ch/tolv/47912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9025"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Incompatibilité à
 l’échelon
 communal
 
-Art. 2 Les incompatibilité à l’échelon communal sont réglées par les articles
+Art. 2 Les incompatibilités à l’échelon communal sont réglées par les articles
 11 à 17 de la loi du 9 novembre 1978 sur les communes2).
 
 Fonctions
@@ -75,7 +75,7 @@ g) …5);
 h) le président de la Commission cantonale des recours en matière
 d’impôts;
 i)
-les préposés aux Offices des poursuites et faillites;
+…20);
 2.16) les secrétaires des ministres, du chancelier et du Service de l'information
 et de la communication, les employés du Parlement, les chefs d'unités
 (services, offices, sections et bureaux), de même que leurs adjoints, le
@@ -292,5 +292,9 @@ et des enseignants, en vigueur depuis le 1er janvier 2015
 Abrogé par le ch. I de la loi du 1er octobre 2014 portant modification des actes législatifs
 liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des
 enseignants, en vigueur depuis le 1er janvier 2015
+20
+Abrogée par le ch. II de la loi du 30 septembre 2015 portant suppression du statut de
+magistrat accordé aux préposés des Offices des poursuites et faillites, en vigueur depuis le
+8 décembre 2015
 
 6
