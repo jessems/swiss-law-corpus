@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2013-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20131204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20131204-it-pdf-a.pdf"
+version: "2015-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20151208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20151208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 30 settembre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
 Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 4 dicembre 2013)
+(Stato 8 dicembre 2015)
 
 Gli Stati partecipanti alla presente Convenzione,
 riconoscendo il diritto d’ogni Stato a sviluppare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi,
@@ -39,6 +39,7 @@ fase di utilizzazione, immagazzinamento e trasporto sul territorio nazionale,
 riconoscendo l’importanza d’assicurare una protezione fisica efficace delle materie
 nucleari impiegate per fini militari, e nella certezza che tali materie sono, e continueranno ad essere, oggetto di una protezione fisica rigorosa,
 hanno convenuto quanto segue:
+
 Art. 1
 Ai fini della presente Convenzione:
 a)
@@ -48,8 +49,7 @@ con «materie nucleari» si intende il plutonio, eccetto quello la cui concentra
 
 RU 1987 505; FF 1985 II 329
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1987 504
 
@@ -589,7 +589,7 @@ di distanza e senza schermo.
 
 Energia nucleare
 
-Campo d’applicazione il 4 dicembre 20133
+Campo d’applicazione l’8 dicembre 20153
 Stati partecipanti
 
 Ratifica
@@ -635,7 +635,6 @@ dell’Energia Atomica
 Congo (Kinshasa)
 Corea (Sud)*
 Costa d’Avorio
-Costa Rica
 
 12 settembre
 5 marzo
@@ -773,25 +772,21 @@ Costa Rica
 21 settembre
 7 aprile
 17 ottobre
-2 maggio
 
 1991
 2004 A
 1982
 2012 A
-2003 A
 
 6 ottobre
 21 ottobre
 8 febbraio
 16 novembre
-1° giugno
 
 1991
 2004
 1987
 2012
-2003
 
 3
 
@@ -799,7 +794,8 @@ Costa Rica
 
 Entrata in vigore
 
-RU 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903 e 2014 123.
+RU 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123 e 2015
+5985.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -814,6 +810,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Costa Rica
 Croazia
 Cuba*
 Danimarca*
@@ -845,6 +842,7 @@ Guyana
 Honduras
 India*
 Indonesia*
+Iraq
 Irlanda**
 Islanda
 Isole Marshall
@@ -852,13 +850,12 @@ Israele*
 Italia* **
 Kazakistan
 Kenya
+Kirghizistan
 Kuwait*
 Laos
 Lesotho
-Lettonia
-Libano
-Libia
 
+2 maggio
 29 settembre
 26 settembre
 6 settembre
@@ -890,6 +887,7 @@ Libia
 28 gennaio
 12 marzo
 5 novembre
+7 luglio
 6 settembre
 18 giugno
 7 febbraio
@@ -897,15 +895,14 @@ Libia
 6 settembre
 2 settembre
 11 febbraio
+15 settembre
 23 aprile
 29 settembre
 29 settembre
-6 novembre
-16 dicembre
-18 ottobre
 
 Entrata in vigore
 
+2003 A
 1992 S
 1997 A
 1991
@@ -937,6 +934,7 @@ Entrata in vigore
 2004 A
 2002 A
 1986
+2014 A
 1991
 2002 A
 2003 A
@@ -944,13 +942,12 @@ Entrata in vigore
 1991
 2005 A
 2002 A
+2015 A
 2004 A
 2010 A
 2010 A
-2002 A
-1997 A
-2000 A
 
+1° giugno
 8 ottobre
 26 ottobre
 6 ottobre
@@ -982,6 +979,7 @@ Entrata in vigore
 27 febbraio
 11 aprile
 8 febbraio
+6 agosto
 6 ottobre
 18 luglio
 9 marzo
@@ -989,13 +987,12 @@ Entrata in vigore
 6 ottobre
 2 ottobre
 13 marzo
+15 ottobre
 23 maggio
 29 settembre
 29 ottobre
-6 dicembre
-15 gennaio
-17 novembre
 
+2003
 1991
 1997
 1991
@@ -1027,6 +1024,7 @@ Entrata in vigore
 2004
 2002
 1987
+2014
 1991
 2002
 2003
@@ -1034,12 +1032,10 @@ Entrata in vigore
 1991
 2005
 2002
+2015
 2004
 2010
 2010
-2002
-1998
-2000
 13
 
 0.732.031
@@ -1053,11 +1049,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lettonia
+Libano
+Libia
 Liechtenstein
 Lituania
 Lussemburgo**
 Macedonia
 Madagascar
+Malawi
 Mali
 Malta
 Marocco
@@ -1093,16 +1093,16 @@ Jersey
 Repubblica Centrafricana
 Romania*
 Russia*
-Saint Kitts e Nevis
-Santa Lucia
-Senegal
-Serbia
 
+6 novembre
+16 dicembre
+18 ottobre
 25 novembre
 7 dicembre
 6 settembre
 20 settembre
 28 ottobre
+17 dicembre
 7 maggio
 16 ottobre
 23 agosto
@@ -1138,20 +1138,20 @@ Serbia
 20 febbraio
 23 novembre
 25 maggio
-29 agosto
-14 settembre
-3 novembre
-5 febbraio
 
 14
 
 Entrata in vigore
 
+2002 A
+1997 A
+2000 A
 1986
 1993 A
 1991
 1996 S
 2003 A
+2013 A
 2002 A
 2003 A
 2002
@@ -1187,16 +1187,16 @@ Entrata in vigore
 2008 A
 1993
 1983
-2008 A
-2012 A
-2003 A
-2002 S
 
+6 dicembre
+15 gennaio
+17 novembre
 8 febbraio
 6 gennaio
 6 ottobre
 17 novembre
 27 novembre
+16 gennaio
 6 giugno
 15 novembre
 22 settembre
@@ -1232,16 +1232,16 @@ Entrata in vigore
 21 marzo
 23 dicembre
 8 febbraio
-28 settembre
-14 ottobre
-3 dicembre
-27 aprile
 
+2002
+1998
+2000
 1987
 1994
 1991
 1991
 2003
+2014
 2002
 2003
 2002
@@ -1277,10 +1277,6 @@ Entrata in vigore
 2008
 1993
 1987
-2008
-2012
-2003
-1992
 
 0.732.031
 
@@ -1293,7 +1289,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Kitts e Nevis
+San Marino
+Santa Lucia
+Senegal
+Serbia
 Seychelles
+Singapore
 Slovacchia
 Slovenia
 Spagna* **
@@ -1319,7 +1321,13 @@ Uzbekistan
 Vietnam
 Yemen
 
+29 agosto
+19 gennaio
+14 settembre
+3 novembre
+5 febbraio
 13 agosto
+22 settembre
 10 febbraio
 7 luglio
 6 settembre
@@ -1347,7 +1355,13 @@ Yemen
 
 Entrata in vigore
 
+2008 A
+2015 A
+2012 A
 2003 A
+2002 S
+2003 A
+2014 A
 1993 S
 1992 S
 1991
@@ -1373,7 +1387,13 @@ Entrata in vigore
 2012 A
 2007 A
 
+28 settembre
+18 febbraio
+14 ottobre
+3 dicembre
+27 aprile
 12 settembre
+22 ottobre
 1° gennaio
 25 giugno
 6 ottobre
@@ -1399,7 +1419,13 @@ Entrata in vigore
 3 novembre
 30 giugno
 
+2008
+2015
+2012
 2003
+1992
+2003
+2014
 1993
 1991
 1991
@@ -1427,24 +1453,23 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, ad eccezione di quella della Svizzera, non sono
-pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet
+Le riserve, dichiarazioni ed obiezioni, ad eccezione di quella della Svizzera, non
+sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet
 dell’International Atomic Energy Agency (IAEA)
-http://ola.iaea.org/OLA/treaties/multi.asp
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
+https://www.iaea.org/publications/documents/treaties oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-Obiezione della Svizzera
-Il Governo della Confederazione Svizzera ha esaminato accuratamente la dichiarazione fatta dal Governo della Repubblica islamica del Pakistan al momento della
-sua adesione alla Convenzione sulla protezione fisica delle materie nucleari relativamente all’articolo 2 comma 2 di tale Convenzione.
-La denominazione assegnata a una dichiarazione, secondo la quale l’effetto legale di
-alcune disposizioni di un trattato è escluso o modificato, non ne determina la qualifi15
+15
 
 0.732.031
 
 Energia nucleare
 
-ca di riserva. Il Governo della Svizzera considera la dichiarazione del Governo della
+Obiezione della Svizzera
+Il Governo della Confederazione Svizzera ha esaminato accuratamente la dichiarazione fatta dal Governo della Repubblica islamica del Pakistan al momento della
+sua adesione alla Convenzione sulla protezione fisica delle materie nucleari relativamente all’articolo 2 comma 2 di tale Convenzione.
+La denominazione assegnata a una dichiarazione, secondo la quale l’effetto legale di
+alcune disposizioni di un trattato è escluso o modificato, non ne determina la qualifica di riserva. Il Governo della Svizzera considera la dichiarazione del Governo della
 Repubblica islamica del Pakistan come una riserva di fatto.
 Secondo il diritto internazionale non sono ammesse riserve incompatibili con
 l’oggetto e lo scopo di un trattato. Il Governo della Svizzera ritiene che la suddetta
