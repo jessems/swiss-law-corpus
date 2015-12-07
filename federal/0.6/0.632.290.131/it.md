@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accordo complementare del 20 luglio 1972 all'Accordo concernente i prodotti orologieri fra la Confederazione Svizzera e la Comunità Economica Europea nonché i suoi Stati membri"
 lang: "it"
-version: "2014-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20140311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20140311-it-pdf-a.pdf"
+version: "2015-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20151208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20151208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 27 settembre 19722
 Istrumento di ratificazione depositato dalla Svizzera il 21 dicembre 1972
 Entrato in vigore il 1° gennaio 1973
 
-(Stato 11 marzo 2014)
+(Stato 8 dicembre 2015)
 
 Il Consiglio federale svizzero
 da una parte,
@@ -37,14 +37,14 @@ Considerando la stretta cooperazione industriale nel campo orologiero fra la Svi
 Prendendo atto della soppressione, all’entrata in vigore del presente Accordo, dei
 premi di razionalizzazione della Ebauches SA e dell’ASUAG, nonché dell’abolizione simultanea del contingente indicato al punto B 3 b) del citato Accordo
 hanno convenuto quanto in appresso:
+
 Art. 1
 Le riduzioni tariffarie previste agli articoli 1 e 5 dell’Accordo del 30 giugno 19675
 entrano in vigore al momento dell’entrata in vigore di questo Accordo.
 
 RU 1972 3153; FF 1972 II 437
 1
-Il testo originale tedesco è pubblicato sotto lo stesso numero nell’edizione ted. della
-presente Raccolta.
+Dal testo originale tedesco.
 2
 RU 1972 2948
 3
@@ -84,7 +84,9 @@ a)
 
 la domanda d’iscrizione all’elenco di nuovi calibri di abbozzi va indirizzata
 alla Camera Svizzera dell’Orologeria da parte degli organismi orologieri della Comunità o di qualsiasi fabbricante di abbozzi con sede nella Comunità.
-La richiesta deve essere accompagnata da una scheda tecnica con la descrizione del calibro degli abbozzi. La Camera Svizzera dell’Orologeria iscrive, senza indugio, il o i nuovi calibri nell’elenco summenzionato. Nel caso in cui l’iscrizione sia richiesta per un calibro di abbozzi già utilizzato in
+La richiesta deve essere accompagnata da una scheda tecnica con la descrizione del calibro degli abbozzi. La Camera Svizzera dell’Orologeria
+iscrive, senza indugio, il o i nuovi calibri nell’elenco summenzionato. Nel
+caso in cui l’iscrizione sia richiesta per un calibro di abbozzi già utilizzato in
 Svizzera e che non abbia superato il controllo tecnico di legge in Svizzera, la
 Camera Svizzera dell’Orologeria può contestare l’iscrizione. In questo caso,
 il richiedente può ricorrere alla procedura prevista al paragrafo 3 di questo
@@ -110,6 +112,7 @@ Ogni domanda di modifica dell’elenco, secondo le lettere a), b) e c) summenzio
 RS 232.119
 
 Prodotti orologieri. Acc. complementare con la CEE
+nonché i suoi Stati membri
 
 0.632.290.131
 
@@ -143,7 +146,6 @@ Art. 5
 L’Accordo sarà concluso e ratificato dalle Parti contraenti secondo le modalità loro
 proprie.
 L’Accordo entra in vigore il 1° gennaio 1973 a condizione che gli strumenti di ratifica delle Parti contraenti siano stati scambiati prima di detta data.
-
 7
 
 RS 0.632.290.13
@@ -162,8 +164,8 @@ Fatto a Bruxelles, il 20 luglio 1972 in due esemplari.
 Per il
 Consiglio federale svizzero:
 
-Per il Consiglio
-delle Comunità Europee:
+Per il
+Consiglio delle Comunità Europee:
 
 Raymond Probst
 
@@ -172,8 +174,10 @@ Th. C. Hijzen
 4
 
 Prodotti orologieri. Acc. complementare con la CEE
+nonché i suoi Stati membri
 
 0.632.290.131
+
 Allegato8
 
 Elenco previsto nell’articolo 2
@@ -230,9 +234,6 @@ France Ebauches
 51/2–63/4 FE 5120
 51/2–63/4 FE 5124
 51/2–63/4 FE 5130
-51/2–63/4 FE 5180
-51/2–63/4 FE 5184
-
 8
 
 Ancre, sans seconde, 21 600 A/h
@@ -257,9 +258,6 @@ Quartz analogique, sans seconde
 Quartz analogique, sans seconde
 Quartz analogique, sans minute, sans seconde, heure sur 24 h
 Quartz analogique, seconde au centre
-Quartz analogique, sans seconde, mise à l’heure électrique
-Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
-électrique
 
 Nuovo testo giusta il n. I 1 della Dec. della Commissione mista orologiera del 4 mag.
 1994 (RU 1994 3149). Aggiornato dalle mod. del 1996 (RU 1996 2866), del 1999 (RU
@@ -268,11 +266,14 @@ Nuovo testo giusta il n. I 1 della Dec. della Commissione mista orologiera del 4
 il 25 nov. 2008 (RU 2008 5397 6259), il 4 ago. 2009 (RU 2009 3881), il 27 ott. 2009
 (RU 2009 5289), il 3 nov. 2009 (RU 2009 5381), il 2 mar. 2010 (RU 2010 791), il 3 ago.
 2010 (RU 2010 3431), il 21 feb. 2012 (RU 2012 821), il 16 apr. 2013 (RU 2013 1081), il
-15 mag. 2013 (RU 2013 1327) e l’11 mar. 2014 (RU 2014 589).
+15 mag. 2013 (RU 2013 1327), l’11 mar. 2014 (RU 2014 589) e l’8 dic. 2015 (RU 2015
+4997).
 
 5
 
 0.632.290.131
+51/2–63/4 FE 5180
+51/2–63/4 FE 5184
 51/2–63/4 FE 6820
 63/4–8 FE 6120
 63/4–8 FE 6130
@@ -327,14 +328,14 @@ il 25 nov. 2008 (RU 2008 5397 6259), il 4 ago. 2009 (RU 2009 3881), il 27 ott. 2
 111/2 FE 11021
 111/2 FE 11030
 111/2 FE 11031
-111/2 FE 11032
-111/2 FE 11522
-111/2 FE 11536
 
 6
 
 Tariffe doganali
 
+Quartz analogique, sans seconde, mise à l’heure électrique
+Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
+électrique
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde
 Quartz analogique, seconde au centre
@@ -391,12 +392,13 @@ l’heure (12 et 24)
 Quartz analogique, sans seconde, date
 Quartz analogique, seconde au centre
 Quartz analogique, seconde au centre, date
-Quartz analogique, seconde au centre, jour et date
-Quartz analogique, seconde au centre, jour et date
-Quartz analogique, seconde au centre, jour, date et mois
 
 Prodotti orologieri. Acc. complementare con la CEE
+nonché i suoi Stati membri
 
+111/2 FE 11032
+111/2 FE 11522
+111/2 FE 11536
 111/2 FE 11539
 111/2 FE 11549
 111/2 FE 11599
@@ -410,6 +412,9 @@ FE 3 DA
 
 0.632.290.131
 
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, jour et date
+Quartz analogique, seconde au centre, jour, date et mois
 Quartz analogique, seconde au centre, jour, date, et phases de lune
 Quartz analogique, seconde au centre, jour, date mois et phases
 de lune
@@ -500,14 +505,12 @@ GMT alarme date réserve de marche quartz analogique
 Alarme date réserve de marche quartz analogique
 Chronographe quartz alarme analogique avec compteur 1/5 de
 8154/220–111/2
-seconde et 30 minutes date et jour par aiguille
-8161/201–111/2
-Chronographe quartz analogique avec compteur 1/5 de seconde et
-30 minutes date
 
 7
 
 0.632.290.131
+
+8161/201–111/2
 8161/202–111/2
 8161/204–111/2
 257/130–51/2
@@ -574,44 +577,41 @@ K83-104
 8172-220
 8173
 
-7¾
-7¾
-8¾
-8¾
-8¾
-8¾
-8¾
-8¾
-8¾
-8¾
-10 ½
-10 ½
-10 ½
-10 ½
-10 ½
-10 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-11 ½
-
-8174-201
-8174-220
-
-11 ½
-11 ½
-
 8
+
+7¾
+7¾
+8¾
+8¾
+8¾
+8¾
+8¾
+8¾
+8¾
+8¾
+10 ½
+10 ½
+10 ½
+10 ½
+10 ½
+10 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
+11 ½
 
 Tariffe doganali
 
+seconde et 30 minutes date et jour par aiguille
+Chronographe quartz analogique avec compteur 1/5 de seconde et
+30 minutes date
 Chronographe quartz analogique avec compteur 1/5 de seconde et
 30 minutes date par aiguille
 Chronographe quartz analogique avec compteur 1/5 de seconde et
@@ -668,14 +668,16 @@ Chronographe quartz analogique, date à aiguille
 Chronographe quartz analogique, date, phase de lune
 Chronographe quartz analogique, jour, date
 Chronographe quartz analogique, 4 aiguilles, date, jour à aiguille,
-alarme
-Chronographe quartz analogique, date, alarme
-Chronographe quartz analogique, jour, date, alarme
 
 Prodotti orologieri. Acc. complementare con la CEE
+nonché i suoi Stati membri
 
+8174-201
+8174-220
 8174/1880
 
+11 ½
+11 ½
 111/2
 
 8175
@@ -756,11 +758,11 @@ Prodotti orologieri. Acc. complementare con la CEE
 
 14'''
 
-2334/1035 143/4
-9516-3030 14'"
-
 0.632.290.131
 
+alarme
+Chronographe quartz analogique, date, alarme
+Chronographe quartz analogique, jour, date, alarme
 Chronographe quartz analogique, 4 aiguilles, petite seconde, date,
 alarme
 Chronographe quartz analogique, 3 aiguilles, date, alarme sport.
@@ -815,14 +817,12 @@ chronographe, 2 time zones, date
 Quartz, anadigit, multifonction, 2 aiguilles indépendantes, alarme,
 chronographe, 2 time zones, date, boussole
 Quartz, anadigit, multifonction, 2 aiguilles indépendantes, worldtimer 24 fuseaux horaires, alarme, jour/date, chronographe, timer
-Quartz analogique, grande date
-Quartz, anadigit, multifonction, 2 aiguilles dépendantes à 2 sens de
-rotation plus petit compteur, Moteur pas à pas bi-rotor breveté,
-alarme, chronographe, 2 time zones, day date.
 
 9
 
 0.632.290.131
+2334/1035 143/4
+9516-3030 14'"
 9500-2240 11 ½'"
 9500-1010 11 ½'"
 9500-1210 11 ½'"
@@ -839,6 +839,10 @@ alarme, chronographe, 2 time zones, day date.
 
 Tariffe doganali
 
+Quartz analogique, grande date
+Quartz, anadigit, multifonction, 2 aiguilles dépendantes à 2 sens de
+rotation plus petit compteur, Moteur pas à pas bi-rotor breveté,
+alarme, chronographe, 2 time zones, day date.
 Quartz, 3 aiguilles indépendantes, Moteur pas à pas bi-rotor
 breveté, Trotteuse centrale, quatre pas par seconde. Fonction
 chrono minute (1 pas toutes les 15 secondes).
@@ -893,9 +897,6 @@ Société Parrenin
 111/2 HP 1640 D
 111/2 HP 1641 D
 12 HP 2640 D
-12 HP 2641 D
-131/2 HP 3640 D
-131/2 HP 3641 D
 
 10
 
@@ -916,13 +917,19 @@ Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
 Echappement à chevilles, trotteuse centrale, 18 000 A/h
 Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
 Echappement à chevilles, trotteuse centrale, 18 000 A/h
+
+Prodotti orologieri. Acc. complementare con la CEE
+nonché i suoi Stati membri
+
+12 HP 2641 D
+131/2 HP 3640 D
+131/2 HP 3641 D
+
+0.632.290.131
+
 Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
 Echappement à chevilles, trotteuse centrale, 18 000 A/h
 Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
-
-Prodotti orologieri. Acc. complementare con la CEE
-
-0.632.290.131
 
 Hanhart GmbH
 19 111
@@ -1019,19 +1026,11 @@ Gesellschaft Comexhor Feba
 63/48 6235
 63/48 62351
 73/4 2721
-83/4 2831
-83/4 2821
-101/2 2021
-111/2 2121
 
 Quartz analog. mit Mittelsekunde angetrieben mit 120 Schritt/min.
 mit Kräftepaar verstärkt
 Quartz analog. mit runden Support  26,2 mm für runde Platte
 angetrieben mit 120 Schritt/min. mit Kräftepaar verstärkt
-Quartz analog. ohne Sekunde mit Datum
-Quartz analog. Mittelsekunde und Datum
-Quartz analog. ohne Sekunde mit Datum
-Quartz analog. ohne Sekunde mit Datum
 Quartz analog. ohne Sekunde mit Datum
 
 11
@@ -1039,6 +1038,16 @@ Quartz analog. ohne Sekunde mit Datum
 0.632.290.131
 
 Tariffe doganali
+
+83/4 2831
+83/4 2821
+101/2 2021
+111/2 2121
+
+Quartz analog. Mittelsekunde und Datum
+Quartz analog. ohne Sekunde mit Datum
+Quartz analog. ohne Sekunde mit Datum
+Quartz analog. ohne Sekunde mit Datum
 
 Société TECHNOTIME
 TT 5820–51/2×63/4
@@ -1123,14 +1132,6 @@ M322-00
 
 M322-01
 
-141/4
-
-M323-00
-
-141/4
-
-M323-01
-
 12
 
 Quartz 3 aiguilles, date, calendrier perpétuel
@@ -1156,12 +1157,17 @@ seconde, date à guichet, chronographe avec retour
 Quartz 6 aiguilles avec affichage heure, minute,
 seconde, date à guichet, chronographe multi cadrans
 avec indicateur linéaire et 2e fuseau horaire.
-Quartz 4 aiguilles, calendrier perpétuel avec affichage
-heure, minute, seconde, jour et date indiqué en format
-hebdomadaire.
-Quartz 6 aiguilles, calendrier perpétuel avec affichage
 
 Prodotti orologieri. Acc. complementare con la CEE
+nonché i suoi Stati membri
+
+141/4
+
+M323-00
+
+141/4
+
+M323-01
 
 141/4
 
@@ -1169,6 +1175,10 @@ M324-00
 
 0.632.290.131
 
+Quartz 4 aiguilles, calendrier perpétuel avec affichage
+heure, minute, seconde, jour et date indiqué en format
+hebdomadaire.
+Quartz 6 aiguilles, calendrier perpétuel avec affichage
 heure, minute, seconde, date, mois et jour.
 Quartz 6 aiguilles avec affichage heure, minute,
 seconde dans 24 villes du monde, date à guichet et
@@ -1201,14 +1211,11 @@ FW98-SAT
 FW98-GD31 16 1/2
 FW98S&24H 16 1/2
 
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
-heure/minute centrale, petite seconde à 6h, indicateur de réserve
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde à 6h, indicateur de réserve
 de marche à 11 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
-heure/minute centrale, petite seconde à 6h, indicateur de réserve
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde à 6h, indicateur de réserve
 de marche à 11 h, phase de lune sous la seconde à 6 h
-Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm,
-heure/minute centrale, découpe squelette intégrale du mouvement
+Mouvement mécanique 17 rubis, 37.20 mm, H. 4.30 mm, heure/minute centrale, découpe squelette intégrale du mouvement
 Mouvement mécanique automatique à masse centrale 17 rubis,
 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde
 à6h
@@ -1227,10 +1234,168 @@ Mouvement mécanique 17 rubis, 37.20 mm, H. 4.50 mm,
 tige 3 heures, indication de l'heure/minute centrale, petite seconde
 à 6 heures, version soignée et indication 12 et 24 heures
 
+Société Soprod SA
+SOP M100 11 1/2'''
+
+Ancre, automatique, heures-minutes-secondes au centre
+(3 aiguilles), quantième à guichet, H 3.60, Ø 25.60, 25 rubis.
+SOP M100BVT 11 1/2''' Ancre, automatique, balancier visible, heures-minutes-secondes
+au centre (3 aiguilles), H 3.60, Ø 25.60, 25 rubis.
+SOP M100SQT 11 1/2'''
+Ancre, automatique, squelette, heures-minutes-secondes au centre
+(3 aiguilles), H 3.60, Ø 25.60, 25 rubis.
+SOP M100DSQT 11 1/2''' Ancre, automatique, disque calendrier squelette à 6H, heuresminutes-secondes au centre (3 aiguilles), H 3.60, Ø 25.60, 25 rubis.
+SOP C100 13 1/4'''
+Ancre, automatique, chronographe, heures-minutes au centre,
+petite seconde à 6H, compteur chrono de 60 secondes au centre,
+compteur chrono 12 heures à 9H, compteur 30 minutes à 3H (6
+aiguilles), quantième à guichet, H 5.80, Ø 30.00, 33 rubis.
+SOP Q656LL
+Quartz, heures-minutes au centre (2 aiguilles), H 2.20,
+5 1/2 × 6 3/4'''
+Ø 13.00 × 15.55, 4 rubis.
+
 13
 
 0.632.290.131
 
+SOP Q656EBS
+5 1/2 × 6 3/4'''
+SOP Q608 8 3/4'''
+
+Tariffe doganali
+
+Quartz, heures-minutes au centre (2 aiguilles), mise à l’heure par le
+fond, H 2.20, Ø 13.00 × 15.55, 4 rubis.
+Quartz, heures-minutes-secondes au centre (3 aiguilles), quantième
+à guichet, H 3.04, Ø 19.40, 7 rubis.
+SOP Q610 10 1/2'''
+Quartz, heures-minutes-secondes au centre (3 aiguilles), quantième
+à guichet, H 3.04, Ø 23.30, 7 rubis.
+SOP Q611 11 1/2'''
+Quartz, heures-minutes-secondes au centre (3 aiguilles), quantième
+à guichet, H 3.04, Ø 25.60, 7 rubis.
+SOP Q610UF 10 1/2'''
+Quartz, heures-minutes au centre (2 aiguilles), H 1.50, Ø 23.70,
+6 rubis.
+SOP Q716-0 16'''
+Quartz, heures-minutes au centre (2 aiguilles), H 5.65, Ø 36.00.
+SOP Q716-0.6 16'''
+Quartz, heures-minutes au centre, fonction à choix à 6H
+(3 aiguilles), H 5.65, Ø 36.00.
+SOP Q716-0.9 16'''
+Quartz, heures-minutes au centre, fonction à choix à 9H
+(3 aiguilles), H 5.65, Ø 36.00.
+SOP Q716-0.12 16'''
+Quartz, heures-minutes au centre, fonction à choix à 12H
+(3 aiguilles), H 5.65, Ø 36.00.
+SOP Q716-6.9.12 16'''
+Quartz, fonctions à choix à 6H-9H-12H (3 aiguilles), H 5.65,
+Ø 36.00.
+SOP Q716-0.6.9 16'''
+Quartz, heures-minutes au centre, fonctions à choix à 6H-9H
+(4 aiguilles), H 5.65, Ø 36.00.
+SOP Q716-0.6.12 16'''
+Quartz, heures-minutes au centre, fonctions à choix à 6H-12H
+(4 aiguilles), H 5.65, Ø 36.00.
+SOP Q716-0.9.12 16'''
+Quartz, heures-minutes au centre, fonctions à choix à 9H-12H
+(4 aiguilles), H 5.65, Ø 36.00.
+SOP Q716-0.9.12 16'''
+Quartz, heures-minutes au centre, fonctions à choix à 6H-9H-12H
+(5 aiguilles), H 5.65, Ø 36.00.
+SOP Q813-0 13 1/4'''
+Quartz, heures-minutes au centre (2 aiguilles), H 5.40, Ø 30.00.
+SOP Q813-00 13 1/4'''
+Quartz, heures-minutes-secondes au centre (3 aiguilles), H 5.40,
+Ø 30.00.
+SOP Q813D-00.45 13 1/4''' Quartz, heures-minutes-secondes au centre, fonction à choix à 4H
+(4 aiguilles), H 5.85, Ø 30.00.
+SOP Q813D-00.75 13 1/4''' Quartz, heures-minutes-secondes au centre, fonction à choix à 7H
+(4 aiguilles), H 5.85, Ø 30.00.
+SOP Q813D-00.45.75
+Quartz, heures-minutes au centre, fonctions à choix à 4H-7H
+13 1/4'''
+(5 aiguilles), H 5.85, Ø 30.00.
+SOP Q813A-00.45 13 1/4''' Quartz, heures-minutes au centre, fonction rétrograde à choix à 4H
+(4 aiguilles), H 5.40, Ø 30.00.
+SOP Q813A-00.75 13 1/4''' Quartz, heures-minutes-secondes au centre, fonction rétrograde
+à choix à 7H (4 aiguilles), H 5.40, Ø 30.00.
+SOP Q813A-00.45.75
+Quartz, heures-minutes-secondes au centre, fonction rétrograde
+13 1/4'''
+à choix à 4H-7H (5 aiguilles), H 5.40, Ø 30.00.
+SOP Q813C6-00.1 13 1/4''' Quartz, heures-minutes-secondes au centre, fonction à choix à 6H
+(4 aiguilles), H 5.85, Ø 30.00.
+SOP Q813C6-00.2 13 1/4''' Quartz, heures-minutes-secondes au centre, fonction à choix à 6H
+(5 aiguilles), H 5.85, Ø 30.00.
+SOP Q813C6-00.1.M
+Quartz, heures-minutes-secondes au centre, fonction à choix à 6H
+13 1/4'''
+(4 aiguilles), indicateur de mode à guichet, H 5.85, Ø 30.00.
+
 14
+
+Prodotti orologieri. Acc. complementare con la CEE
+nonché i suoi Stati membri
+
+SOP C105 11 1/2'''
+SOP C110 11 1/2'''
+SOP C115 11 1/2'''
+SOP C120 11 1/2'''
+SOP C125 11 1/2'''
+SOP C130 11 1/2'''
+SOP C135 13'''
+SOP C136 13'''
+SOP C140 11 1/2'''
+SOP C145T 11 1/2'''
+SOP C150 11 1/2'''
+SOP C155 14 1/4'''
+
+SOP C156 14 1/4'''
+
+0.632.290.131
+
+Ancre, automatique, heures-minutes au centre, petite seconde
+(3 aiguilles), quantième à guichet, phase de lune à guichet, H 5.10,
+Ø 25.60. 33 rubis.
+Ancre, automatique, heures-minutes au centre, petite seconde
+(3 aiguilles), quantième à guichet, H 5.10, Ø 25.60. 29 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, indication
+de réserve de marche, indication 24 heures (5 aiguilles), quantième
+à guichet, H 5.10, Ø 25.60. 31 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, fuseau
+horaire heures-minutes à 6H (5 aiguilles), indication jour-nuit à
+guichet, grande date à guichet à 12H, H 5.10, Ø 25.60. 25 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, 24 heures
+au centre, indication du jour à 12H (4 aiguilles), quantième à
+guichet, H 4.10, Ø 25.60. 25 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, indication
+de réserve de marche à 12H (4 aiguilles), grande date à guichet à
+6H, H 5.10, Ø 25.60. 27 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, GMT au
+centre, indication du jour à 12H (5 aiguilles), quantième à guichet,
+H 5.10, Ø 29. 25 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, indication
+du jour à 12H (4 aiguilles), quantième à guichet, H 4.60, Ø 29.00.
+25 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, indication
+de réserve de marche à 12H (4 aiguilles), quantième à guichet,
+H 5.10, Ø 25.60. 29 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, indication
+de réserve de marche à 12H (4 aiguilles), balancier visible, quantième à guichet, H 5.10, Ø 25.60. 29 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, thermomètres à 9H (4 aiguilles), quantième à guichet, H 5.10, Ø 25.60.
+27 rubis.
+Ancre, automatique, heures-minutes-secondes au centre, profondeur instantanée et maximale de 45/60 mètres au centre avec
+fonction mise à zéro (5 aiguilles), quantième à guichet, H 8.50,
+Ø 32.00.
+Ancre, automatique, heures-minutes-secondes au centre, profondeur instantanée de 45/60 mètres au centre (4 aiguilles), quantième
+à guichet, H 8.50, Ø 32.00.
+
+15
+
+0.632.290.131
+
+16
 
 Tariffe doganali
