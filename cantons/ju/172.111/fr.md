@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/48763/fr"
+version: "2015-12-08"
+source: "https://www.lexfind.ch/tolv/48766/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -1787,18 +1787,18 @@ Office des
 poursuites et
 faillites
 
-Art. 117 1 Un Office des poursuites et faillites est tenu dans chaque district.
+Art. 117 1 Un office des poursuites et faillites est tenu dans chaque district.
 2
 
-Chaque Office est dirigé par un préposé élu par le Parlement.
+Chaque office est dirigé par un préposé.90)
 
 3
 
-Les Offices ont leur siège à Delémont, à Porrentruy et à Saignelégier.
+Les offices ont leur siège à Delémont, à Porrentruy et à Saignelégier.
 
 4
 
-La législation fixe les attributions et le fonctionnement des Offices des
+La législation fixe les attributions et le fonctionnement des offices des
 poursuites et faillites.
 
 Registre de
@@ -1809,7 +1809,7 @@ réserve de
 propriété
 
 Art. 118 1 Les registres de l'engagement du bétail et des pactes de réserve
-de propriété sont tenus, dans chaque district, par le préposé de l'Office des
+de propriété sont tenus, dans chaque district, par le préposé de l'office des
 poursuites et faillites.
 2
 
@@ -2545,6 +2545,10 @@ actes législatifs liés à l'externalisation des forêts domaniales, en vigueur
 2015
 89)
 RSJU 921.11
+90
+Nouvelle teneur selon le ch. III de la loi du 30 septembre 2015 portant suppression du
+statut de magistrat accordé aux préposés des Offices des poursuites et faillites, en vigueur
+depuis le 8 décembre 2015
 
 42
 
