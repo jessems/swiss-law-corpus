@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2013-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20131204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20131204-de-pdf-a.pdf"
+version: "2015-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20151208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20151208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. September 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 4. Dezember 2013)
+(Stand am 8. Dezember 2015)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
@@ -39,13 +39,13 @@ während der innerstaatlichen Nutzung Lagerung und Beförderung,
 in Anerkennung der Bedeutung eines wirksamen physischen Schutzes des für militärische Zwecke genutzten Kernmaterials und davon ausgehend, dass solches Material
 heute und künftig unter strengen physischen Schutz gestellt wird,
 sind wie folgt übereingekommen:
+
 Art. 1
 Im Sinne dieses Übereinkommens bedeutet:
 
 AS 1987 505; BBl 1985 II 361
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltextes.
 2
 AS 1987 504
 
@@ -157,8 +157,7 @@ Ereignisse abhanden gekommenen Kernmaterials.
 
 Die Art der Durchführung dieser Zusammenarbeit wird von den betroffenen Vertragsstaaten bestimmt.
 3. Die Vertragsstaaten arbeiten zusammen und konsultieren einander gegebenenfalls
-unmittelbar oder über internationale Organisationen, um Anleitungen für die Ausgestaltung, Aufrechterhaltung und Verbesserung von Systemen des physischen
-Schutzes von Kernmaterial während des internationalen Transports zu erhalten.
+unmittelbar oder über internationale Organisationen, um Anleitungen für die Ausgestaltung, Aufrechterhaltung und Verbesserung von Systemen des physischen Schutzes von Kernmaterial während des internationalen Transports zu erhalten.
 Art. 6
 1. Die Vertragsstaaten treffen im Einklang mit ihrem innerstaatlichen Recht geeignete Massnahmen, um die Vertraulichkeit aller Informationen zu schützen, die sie
 aufgrund dieses Übereinkommens vertraulich von einem anderen Vertragsstaat oder
@@ -557,7 +556,8 @@ mehr, jedoch weniger
 als 20 %
 – Uran angereichert auf –
 mehr als den natürlichen Gehalt, jedoch
-weniger als 10 % 235 U
+weniger als 10 % 235
+U
 
 10 kg und mehr
 
@@ -615,7 +615,7 @@ als 100 rad/h beträgt.
 
 Physischer Schutz von Kernmaterial. Übereink.
 
-Geltungsbereich am 4. Dezember 20133
+Geltungsbereich am 8. Dezember 20153
 Vertragsstaaten
 
 Ratifikation
@@ -800,9 +800,8 @@ Frankreich* **
 1989
 1991
 
-AS 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903 und 2014 123.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123 und
+2015 5985. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -830,6 +829,7 @@ Guyana
 Honduras
 Indien*
 Indonesien*
+Irak
 Irland**
 Island
 Israel*
@@ -845,6 +845,7 @@ Kap Verde
 Kasachstan
 Katar*
 Kenia
+Kirgisistan
 Kolumbien
 Komoren
 Kongo (Kinshasa)
@@ -860,8 +861,6 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg**
-Madagaskar
-Mali
 
 19. Februar
 2008 B
@@ -882,6 +881,8 @@ Mali
 12. März
 2002 B
 5. November 1986
+7. Juli
+2014 B
 6. September 1991
 18. Juni
 2002 B
@@ -908,6 +909,7 @@ Mali
 2004 B
 11. Februar
 2002 B
+15. September 2015 B
 28. März
 2003 B
 18. Mai
@@ -928,10 +930,6 @@ Mali
 25. November 1986
 7. Dezember 1993 B
 6. September 1991
-28. Oktober
-2003 B
-7. Mai
-2002 B
 
 20. März
 2008
@@ -954,6 +952,8 @@ Mali
 2002
 8. Februar
 1987
+6. August
+2014
 6. Oktober
 1991
 18. Juli
@@ -981,6 +981,8 @@ Mali
 2004
 13. März
 2002
+15. Oktober
+2015
 27. April
 2003
 17. Juni
@@ -1008,9 +1010,6 @@ Mali
 1994
 6. Oktober
 1991
-27. November 2003
-6. Juni
-2002
 
 14
 
@@ -1026,6 +1025,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Madagaskar
+Malawi
+Mali
 Malta
 Marokko
 Marshallinseln
@@ -1058,19 +1060,21 @@ Polen*
 Portugal**
 Rumänien*
 Russland*
-St. Kitts und Nevis
+San Marino
 Saudi-Arabien
 Schweden**
 Schweiz**
 Senegal
 Serbien
 Seychellen
+Singapur
 Slowakei
-Slowenien
-Spanien* **
-St. Lucia
-Südafrika*
 
+28. Oktober
+2003 B
+17. Dezember 2013 B
+7. Mai
+2002 B
 16. Oktober
 2003 B
 23. August
@@ -1126,8 +1130,8 @@ Südafrika*
 23. November 1993
 25. Mai
 1983
-29. August
-2008 B
+19. Januar
+2015 B
 7. Januar
 2009 B
 1. August
@@ -1139,14 +1143,15 @@ Südafrika*
 2002 N
 13. August
 2003 B
+22. September 2014 B
 10. Februar
 1993 N
-7. Juli
-1992 N
-6. September 1991
-14. September 2012 B
-17. September 2007
 
+27. November 2003
+16. Januar
+2014
+6. Juni
+2002
 15. November 2003
 22. September 2002
 9. März
@@ -1203,7 +1208,8 @@ Südafrika*
 23. Dezember 1993
 8. Februar
 1987
-28. September 2008
+18. Februar
+2015
 6. Februar
 2009
 8. Februar
@@ -1214,16 +1220,10 @@ Südafrika*
 27. April
 1992
 12. September 2003
+22. Oktober
+2014
 1. Januar
 1993
-25. Juni
-1991
-6. Oktober
-1991
-14. Oktober
-2012
-17. Oktober
-2007
 15
 
 0.732.031
@@ -1238,6 +1238,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowenien
+Spanien* **
+St. Lucia
+St. Kitts und Nevis
+Südafrika*
 Sudan
 Swasiland
 Tadschikistan
@@ -1264,6 +1269,13 @@ Vietnam
 Zentralafrikanische Republik
 Zypern*
 
+7. Juli
+1992 N
+6. September 1991
+14. September 2012 B
+29. August
+2008 B
+17. September 2007
 18. Mai
 2000 B
 17. April
@@ -1309,6 +1321,15 @@ Zypern*
 23. Juli
 1998 B
 
+25. Juni
+1991
+6. Oktober
+1991
+14. Oktober
+2012
+28. September 2008
+17. Oktober
+2007
 17. Juni
 2000
 17. Mai
@@ -1356,22 +1377,12 @@ Zypern*
 22. August
 1998
 
-*
-**
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen, mit Ausnahme jene der Schweiz werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der
-International Atomic Energy Agency (IAEA) http://ola.iaea.org/OLA/treaties/multi.asp
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
-
-Einwendung der Schweiz
-Die schweizerische Regierung hat die Erklärung aufmerksam geprüft, welche die
-Islamische Republik Pakistan bei ihrem Beitritt zum Übereinkommen über den
-physischen Schutz von Kernmaterial zu dessen Artikel 2 Absatz 2 abgab.
-Die Bezeichnung einer Stellungnahme, durch die die Rechtswirkung gewisser Vertragsbestimmungen ausgeschlossen oder geändert wird, berührt ihre Eigenschaft als
-Vorbehalt zum Übereinkommen nicht. Die schweizerische Regierung ist der Auffas-
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen, mit Ausnahme jene der Schweiz werden
+in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der International Atomic Energy Agency (IAEA)
+https://www.iaea.org/publications/documents/treaties/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 16
 
@@ -1379,7 +1390,12 @@ Physischer Schutz von Kernmaterial. Übereink.
 
 0.732.031
 
-sung, dass die Erklärung der Regierung der Islamischen Republik Pakistan ihrem
+Einwendung der Schweiz
+Die schweizerische Regierung hat die Erklärung aufmerksam geprüft, welche die
+Islamische Republik Pakistan bei ihrem Beitritt zum Übereinkommen über den
+physischen Schutz von Kernmaterial zu dessen Artikel 2 Absatz 2 abgab.
+Die Bezeichnung einer Stellungnahme, durch die die Rechtswirkung gewisser Vertragsbestimmungen ausgeschlossen oder geändert wird, berührt ihre Eigenschaft als
+Vorbehalt zum Übereinkommen nicht. Die schweizerische Regierung ist der Auffassung, dass die Erklärung der Regierung der Islamischen Republik Pakistan ihrem
 Inhalt nach einen Vorbehalt darstellt.
 Gemäss Völkerrecht sind Vorbehalte, die nicht mit Ziel und Zweck des Vertrags
 vereinbar sind, unzulässig. Nach Ansicht der schweizerischen Regierung lässt dieser
