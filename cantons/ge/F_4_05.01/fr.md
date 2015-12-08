@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174591/fr"
+version: "2015-12-09"
+source: "https://www.lexfind.ch/tolv/174592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -16,7 +16,9 @@ l’intervention des sapeurs-pompiers
 
 F 4 05.01
 
+Tableau historique
 du 25 juillet 1990
+
 (Entrée en vigueur : 1er août 1990)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
@@ -181,23 +183,25 @@ a) un chef de corps, son remplaçant et un ou plusieurs officiers;
 b) un sergent-major et un fourrier;
 c) des sergents, caporaux, appointés et sapeurs.
 3 L'organigramme de chaque corps est soumis à l’office cantonal(24).(15)
-Art. 19 Nominations
-
-Officiers
-
+Art. 19 Nomination des officiers(28)
 1 Les nominations et promotions d’officiers sont proposées au département de la sécurité et de l’économie(27) par le
 maire ou le Conseil administratif, conformément à l’article 8 de la loi.
 2 Elles interviennent, en principe, le 1er janvier ou le 1er juillet de chaque année.
-Art. 20 Instructeurs
 
-Les nominations à la fonction d’instructeur sont proposées au département de la sécurité et de l’économie(27) par la
-Fédération des corps de sapeurs-pompiers (ci-après : la fédération).
+Art. 20(28) Nomination des instructeurs
+1 Les nominations à la fonction d’instructeur sont proposées au département de la sécurité et de l’économie par l’office
+
+cantonal.
+2 La Fédération des corps de sapeurs-pompiers (ci-après : la fédération) peut proposer des candidatures à l’office cantonal.
 Art. 21 Dossiers de candidature
 La proposition de nomination pour les officiers et les instructeurs comprend :
 a) le dossier du candidat sur formule ad hoc, dûment remplie et signée;
 b) pour les officiers sapeurs-pompiers, la proposition du grade et de la fonction;
-c) pour les instructeurs, le préavis du chef du corps concerné;
-d) le préavis de l’office cantonal(24).(15)
+
+c) pour les instructeurs, les préavis de la fédération et du chef du corps concerné;(28)
+d) les attestations de formation requises;(28)
+e) le préavis de l’office cantonal(24).(28)
+
 Art. 22 Délai
 Les propositions sont présentées au minimum un mois avant la date de la nomination souhaitée.
 Art. 23 Nomination des sapeurs-pompiers, des sous-officiers et des sous-officiers supérieurs
@@ -205,7 +209,7 @@ Art. 23 Nomination des sapeurs-pompiers, des sous-officiers et des sous-officier
 sous-officiers supérieurs.(4)
 2 La nomination intervient sur préavis écrit du chef de corps.
 
-Art. 24 Conditions de promotion et de nomination
+Art. 24 Conditions de promotion et de nomination des sapeurs-pompiers(28)
 1 Le chef de corps propose au maire ou au Conseil administratif les promotions et nominations.
 Promotion
 
@@ -246,6 +250,15 @@ Dérogation
 10 Le département de la sécurité et de l’économie(27) peut accorder une dérogation, sur demande du maire ou du Conseil
 administratif.(4)
 
+Art. 24A(28) Conditions de promotion et de nomination des instructeurs
+1 Pour être nommé instructeur, le candidat doit avoir accompli la formation de base pour instructeur dispensée par l’office
+
+cantonal ou être issu de l’Ecole suisse d’instructeur sapeur-pompier; le département de la sécurité et de l’économie fixe les
+conditions auxquelles doivent satisfaire les candidats pour entrer dans le cursus de formation.
+
+2 Les instructeurs portent les grades de lieutenant, premier-lieutenant ou capitaine.
+
+3 Le département de la sécurité et de l’économie définit les grades portés en fonction des formations accomplies.
 Art. 25 Décision du Conseil d’Etat
 
 Le Conseil d’Etat décide, sur proposition du département de la sécurité et de l’économie(27), des grades correspondant à la
@@ -264,14 +277,17 @@ motif justificatif, adressée par écrit au chef de corps.
 2 Les congés ne peuvent pas excéder une année.
 
 3 Tout congé excédant 3 mois d’une année civile entraîne la suppression d’une année de service.
-Art. 28 Démissions
-1 Les démissions doivent être adressées par écrit au chef de corps qui les transmet, dûment visées, au maire ou au Conseil
-administratif.
-2 En cas de démission, radiation ou décès, l’équipement reçu doit être restitué au corps.
-Art. 29(15) Mutations
+Art. 28(28) Démissions
+1 Les démissions de sapeurs-pompiers doivent être adressées par écrit au chef de corps qui les transmet, dûment visées, au
+maire ou au Conseil administratif qui, pour les officiers, les fera suivre au département de la sécurité et de l’économie.
+2 Les démissions d’instructeurs doivent être adressées par écrit au département de la sécurité et de l’économie.
 
-Les communes doivent annoncer par écrit à l’office cantonal(24) toutes les mutations (nominations, démissions, transferts,
-notamment) des officiers, sous-officiers et sapeurs.
+3 En cas de démission, exclusion ou décès, l’équipement reçu doit être restitué au corps, ou à l’office cantonal pour les
+instructeurs.
+
+Art. 29(28) Mutations
+Les communes doivent annoncer par écrit à l’office cantonal, dans les 14 jours, toutes les mutations (nominations,
+démissions, transferts, notamment) des officiers, sous-officiers et sapeurs.
 Art. 30 Mesures disciplinaires
 1 Toute infraction à la loi, au présent règlement et aux règles de discipline entraîne les sanctions suivantes :
 
@@ -282,14 +298,16 @@ prime d’ancienneté; le service de remplacement s’effectue obligatoirement a
 d) l’exclusion, notamment pour absence non motivée à 3 exercices.
 Autorités de décision
 
-2 L’application des mesures fixées aux lettres a, b et c ci-dessus est de la compétence du chef de corps; l’application des
+2 L’application des mesures fixées à l’alinéa 1, lettres a, b et c, est de la compétence du chef de corps, respectivement du
 
-mesures fixées à la lettre d est de la compétence de l’autorité de nomination sur la base d’un rapport établi par le chef de
-corps.
+maire ou du Conseil administratif pour les chefs de corps et de l’office cantonal pour les instructeurs.(28)
+3 L’application de la mesure de l’alinéa 1, lettre d, est de la compétence de l’autorité de nomination, sur la base d’un rapport
+établi par le chef de corps, respectivement par le maire ou le Conseil administratif pour les chefs de corps et par l’office
+cantonal pour les instructeurs.(28)
+
 Art. 30A(19) Cartes de légitimation
 1 Sur requête des communes et aux frais de celles-ci, l’office cantonal(24) établit les cartes de légitimation des sapeurspompiers.
 2 Les cartes de légitimation sont établies pour une durée maximale de 10 ans et doivent être restituées à l’office
-
 cantonal(24), pour annulation, dans le mois qui suit notamment toute démission, exclusion ou tout changement de
 compagnie.
 3 L’office cantonal(24) édicte des directives relatives à l’établissement des cartes de légitimation, après approbation du
@@ -331,7 +349,6 @@ a) l’office cantonal(24) soumet à la commission de l'équipement et du matér
 préavis;(15)
 
 b) le département de la sécurité et de l’économie(27) propose aux communes la liste des acquisitions centralisées
-
 possibles ainsi que les conditions d’achat;
 c) l’office cantonal(24) est responsable de l'organisation de ces acquisitions et en contrôle l'utilisation.(15)
 Art. 37 Locaux
@@ -403,22 +420,22 @@ d'incendie et de secours.
 
 Art. 46(22) Facturation
 1 Les catégories d'intervention des services de défense qui, à teneur de l'article 14B de la loi, peuvent donner lieu à une
+
 participation financière à la charge de leur bénéficiaire, ainsi que leurs tarifs, sont fixés comme suit :
 a) le dépannage d’ascenseurs ou l’ouverture de portes : de 100 F à 2 000 F;
 b) la récupération d’insectes ou d’autres animaux : de 100 F à 1 000 F;
 c) la récupération d’objets : de 100 F à 500 F;
 d) le levage et le treuillage : de 400 F à 2 000 F;
-
 e) la lutte contre les inondations qui ne découlent pas des forces de la nature (pompage de l'eau) : de 200 F à
 5 000 F;
 f) la prévention de la chute de matériaux non consécutive à un phénomène météorologique : de 100 F à 2 000 F;
 g) le déclenchement erroné d’alarme automatique : de 500 F à 2 000 F.
-
 2 La facturation tient compte du matériel et du personnel engagés, ainsi que du temps consacré à l'intervention.
 3 La facturation est établie par la commune dont dépend le service de défense qui est intervenu.
 
 Chapitre VII(16) Directives techniques
 Art. 47(22) Etablissement des directives techniques(22)
+
 Le département de la sécurité et de l’économie(27) établit les directives techniques nécessaires à l’application du présent
 règlement.
 
@@ -466,6 +483,7 @@ avant leur impression.(17)
 Cette consigne est destinée aux collaborateurs qui occupent ce poste, en permanence ou non. Elle indique comment :
 – l’alarme est annoncée depuis les chambres, couloirs ou autres locaux (téléphone, etc.);
 – l’alarme est transmise aux sapeurs-pompiers :
+
 par bouton-poussoir d’alarme directe et par appel téléphonique No 118;
 – le personnel de sécurité est alerté;
 
@@ -480,7 +498,6 @@ Cette consigne indique au personnel :
 Cette consigne se trouve dans chaque chambre, affichée en évidence. Elle indique notamment :
 – comment et par quel moyen alarmer la réception si le feu éclate dans la chambre;
 – où sont situés les moyens d’alarme et de lutte contre le feu (extincteurs, etc.);
-
 – par quel système l’évacuation est ordonnée et le comportement à suivre dans ce cas;
 – les chemins de fuite.
 Cette consigne doit rassurer le client en l’informant que la direction a pris toutes les mesures nécessaires pour assurer sa
@@ -1460,3 +1477,10 @@ directives 3.4, 3.6, 3.10, 3.13, 3.14, 3.22, 3.23, 4.2, 4.3, 4.4, 4.8, 5.11, 6.1
 15.05.2014
 
 15.05.2014
+
+28. n. : (d. : 21/d >> 21/e) 21/d, 24A, 30/3;
+n.t. : 19 (note), 20, 21/c, 24 (note), 28, 29, 30/2
+
+02.12.2015
+
+09.12.2015
