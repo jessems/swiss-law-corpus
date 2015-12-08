@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2014-08-27"
-source: "https://www.lexfind.ch/tolv/173978/fr"
+version: "2015-12-09"
+source: "https://www.lexfind.ch/tolv/173979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -139,6 +139,24 @@ commune, le conseil administratif, le maire ou un adjoint dans le cadre de ses f
 2 Les charges liées qui doivent être engagées jusqu’à la décision du conseil municipal ne nécessitent pas de crédit supplémentaire; il en est de même pour toute charge découlant,
 durant la même année, d’un revenu correspondant.
 3 L’utilisation anticipée d’un crédit et les dépassements de crédits doivent être justifiés dans le compte annuel et approuvés par le conseil municipal.
+Art. 29A(20) Douzièmes provisionnels
+1 Lorsque le budget de fonctionnement n’est pas approuvé par le conseil municipal avant le 31 décembre, les charges de fonctionnement sont engagées sur la base et en proportion
+des montants figurant au budget de l'année précédente.
+2 L’ensemble des natures budgétaires constitue le périmètre d’application des douzièmes provisionnels, à l’exception :
+a) des engagements découlant des dispositions du droit fédéral et du droit cantonal;
+b) des subventions aux personnes physiques faisant l’objet d’une loi de portée générale;
+c) des accords internationaux ou intercantonaux;
+d) des provisions, des dépréciations d’actifs et des amortissements;
+e) des intérêts financiers;
+f) des autres charges découlant de l’application des normes comptables.
+3 Les crédits supplémentaires de l’année précédente sont ajoutés aux crédits budgétaires de l’année pour toutes les natures du périmètre d’application.
+4 Les dépassements de budgets attribués sous forme de douzièmes provisionnels doivent faire l'objet d'une autorisation du conseil municipal ou de la commission des finances.
+Art. 29B(20) Exécution budgétaire sous le régime des douzièmes provisionnels
+1 Le conseil administratif ou le maire peut engager les montants relevant de l’accomplissement de son activité ordinaire en respectant les budgets mensuels provisoires prévus.
+2 Tout dépassement des budgets attribués sous forme de douzièmes provisionnels doit faire l’objet d’une autorisation de crédit supplémentaire, en application du présent règlement.
+Art. 29C(20) Vote du budget
+1 Le vote du budget par le conseil municipal rend caduc le budget temporaire construit sur le principe des douzièmes provisionnels.
+2 Les crédits supplémentaires octroyés sont annulés à la fin de la période des douzièmes provisionnels.
 
 Section 3(2) Crédit d’engagement
 Art. 30(2) Définition
@@ -151,6 +169,7 @@ d) l’octroi de prêts et l’acquisition de participations dans le cadre de l�
 e) les transferts du patrimoine financier dans le patrimoine administratif.
 3 Un investissement est une dépense destinée à des biens dont l’existence et l’usage doivent être garantis pendant une certaine durée.
 4 Une dépense d’investissement jusqu’à 100 000 F pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire, sauf lorsque le crédit est prévu pour l’étude et la
+
 réalisation d’installation de vidéosurveillance.(14)
 5 Un crédit doit également être demandé au conseil municipal pour tout placement du patrimoine financier, sous réserve de l’article 48, lettre j, de la loi qui donne la compétence au
 conseil administratif, au maire après consultation de ses adjoints ou à un adjoint dans le cadre de ses fonctions déléguées, d’opérer des placements financiers.
@@ -169,7 +188,6 @@ circonstances et l’importance du crédit, une information peut être faite au 
 Art. 34(2) Amortissement
 1 Tout crédit d’engagement pour des dépenses d’investissement doit prévoir la durée et la période d’amortissement. (19)
 2 La durée d’amortissement des actifs est fixée en fonction de leur dépréciation effective ou selon leur durée d’utilisation. (8)
-
 3 Un crédit d’engagement en cours doit être amorti selon la méthode linéaire sur la base du crédit net voté, pour autant que les annuités ne dépassent pas le montant total engagé à la
 fin de l’exercice concerné.(8)
 4 L’amortissement doit être réajusté dès que le crédit est bouclé, sur les annuités restant à courir.
@@ -233,6 +251,7 @@ bouclement des comptes.
 Art. 42(2) Comptes tenus par le département des finances (5)
 1 Le département des finances (5) tient les comptes relatifs aux opérations financières que les communes effectuent avec l’Etat de Genève.
 2 En fin d’exercice un relevé des comptes communaux et des avances consenties par l’Etat est envoyé aux communes.
+
 Art. 43(2) Comptes communaux
 Contenu
 
@@ -255,7 +274,6 @@ Contenu
 Le compte de fonctionnement comprend :
 a) les charges et revenus d’un exercice;
 b) l’amortissement économique des investissements;
-
 c) les attributions et les prélèvements aux financements spéciaux;
 d) les imputations internes;
 e) le solde du compte de fonctionnement qui modifie exclusivement la fortune nette ou le découvert.
@@ -317,6 +335,7 @@ d) les comptes.
 3 La commission propose au conseil municipal l’approbation ou le refus des délibérations portant sur les objets mentionnés à l’alinéa 1.
 
 Section 3(2) Contrôle fiduciaire
+
 Art. 56(2) Organe de contrôle
 1 Le conseil administratif ou le maire désigne un organe de contrôle fiduciaire, soit :
 a) le service du contrôle financier de la Ville de Genève, pour les comptes de la Ville de Genève;
@@ -334,7 +353,6 @@ Art. 59(2) Remarques de l’organe de contrôle fiduciaire
 2 Si ce délai n’est pas observé, l’organe de contrôle fiduciaire doit en informer le département.
 Art. 60(2) Opérations délictueuses
 Si l’organe de contrôle fiduciaire découvre des opérations délictueuses, au sens du droit pénal, il l’annonce immédiatement et simultanément au conseil administratif ou au maire et au
-
 département.
 Art. 61(2) Contrôle par le département
 Le contrôle effectué par le département, conformément à l’article 73, alinéa 4, de la loi, est facturé annuellement aux communes.
@@ -411,6 +429,7 @@ vigueur
 08.05.2013
 15.05.2014
 20.08.2014
+02.12.2015
 
 03.12.2001
 06.03.2003
@@ -423,6 +442,7 @@ vigueur
 15.05.2013
 15.05.2014
 27.08.2014
+09.12.2015
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -449,3 +469,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 17. n. : 34/6k; a. : 26, 51
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 19. n.t. : 34/1, 34/9
+20. n. : 29A, 29B, 29C
