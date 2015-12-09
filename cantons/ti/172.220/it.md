@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2015-10-23"
-source: "https://www.lexfind.ch/tolv/123377/it"
+version: "2015-12-10"
+source: "https://www.lexfind.ch/tolv/123380/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -3547,51 +3547,6 @@ lotta al razzismo
 
 L
 
-1.3.1.1
-
-18 cpv. 1
-
-convocazione assemblee per l’elezione dei giudici di
-pace
-
-CdS
-
-Divisione della giustizia
-
-NO
-
-L
-
-1.3.1.1
-
-22 cpv. 2
-
-determinazione del numero di uffici elettorali nelle
-elezioni con spoglio cantonale
-
-CdS
-
-Divisione della giustizia
-
-NO
-
-L
-
-1.3.1.1
-
-92
-
-determinazione della data per le elezioni del giudice di
-pace
-
-CdS
-
-Divisione della giustizia
-
-NO
-
-L
-
 1.4.2.1
 
 19
@@ -3795,13 +3750,13 @@ L
 
 30
 
+definizione delle zone di valutazione
+
 DI
 
 SMPP
 
 NO
-
-definizione delle zone di valutazione
 
 L
 
@@ -6392,5 +6347,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 155; BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011,
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
-BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485.
-L’allegato è aggiornato al 23 ottobre 2015.
+BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589.
+L’allegato è aggiornato al 10 dicembre 2015.
