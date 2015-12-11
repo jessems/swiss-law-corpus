@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20151128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20151128-it-pdf-a.pdf"
+version: "2015-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20151212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20151212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 28 novembre 2015)
+del 16 maggio 2007 (Stato 12 dicembre 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -255,16 +255,16 @@ del DFI del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’USAV del 29 mar.
 (RU 2012 1607), dell’11 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439),
 del 29 nov. 2012 (RU 2012 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013
 (RU 2013 1061), del 26 giu. 2013 (RU 2013 2129), del 5 lug. 2013 (RU 2013 2343), del
-14 ago. 2013 (RU 2013 2697), del 30 set. 2013 (RU 2013 3265), dell’11 nov. 2013
-(RU 2013 4089), del 24 gen. 2014 (RU 2014 391), del 13 mar. 2014 (RU 2014 705), del
-26 mag. 2014 (RU 2014 1265), del 30 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU
-2014 3017), del 24 set. 2014 (RU 2014 3139), del 7 ott. 2014 (RU 2014 3191), del 10 dic.
-2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517),
-del 9 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU
-2015 633), del 26 feb. 2015 (RU 2015 725), del 13 mar. 2015 (RU 2015 931), del 15 apr.
-2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211), dell’8 lug. 2015 (RU 2015
-2405), del 5 ago. 2015 (RU 2015 2707), del 20 ago. 2015 (RU 2015 2911) e del 26 ott.
-2015 (RU 2015 4193) e del 26 nov. 2015, in vigore dal 28 nov. 2015 (RU 2015 4989).
+14 ago. 2013 (RU 2013 2697), del 30 set. 2013 (RU 2013 3265), del 24 gen. 2014 (RU
+2014 391), del 13 mar. 2014 (RU 2014 705), del 26 mag. 2014 (RU 2014 1265), del 30
+lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 7 ott. 2014 (RU 2014
+3191), del 10 dic. 2014 (RU 2014 4679), del 4 dic. 2014 (RU 2014 4517), del 9 feb. 2015
+(RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015 633), del 26
+feb. 2015 (RU 2015 725), del 13 mar. 2015 (RU 2015 931), del 15 apr. 2015 (RU 2015
+1141), del 22 apr. 2015 (RU 2015 1211), dell’8 lug. 2015 (RU 2015 2405), del 5 ago.
+2015 (RU 2015 2707), del 20 ago. 2015 (RU 2015 2911) e del 26 ott. 2015 (RU 2015
+4193), del 26 nov. 2015 (RU 2015 4989) e del 9 dic. 2015, in vigore dal 12 dic. 2015
+(RU 2015 5935).
 
 916.443.106
 
@@ -329,7 +329,7 @@ importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/1884, GU L 276 del 21.10.2015, pag. 28.
+2015/2258, GU L 321 del 5.12.2015, pag. 23.
 Decisione 2011/163/UE della Commissione, del 16 marzo
 2011, relativa all’approvazione dei piani presentati da paesi
 terzi a norma dell’articolo 29 della direttiva 96/23/CE del
@@ -393,8 +393,8 @@ Decisione 2008/636/CE della Commissione, del 22 luglio
 membri autorizzano l’importazione di ovuli ed embrioni della
 specie suina, versione della GU L 206 del 2.08.2008, pag. 32.
 
-10. volatili diversi
-dal pollame
+10. volatili diversi dal
+pollame
 
 Regolamento (UE) n. 139/2013 della Commissione, del
 7 gennaio 2013, che stabilisce le condizioni di polizia sanitaria
@@ -407,7 +407,7 @@ l’influenza aviaria ad alta patogenicità e ai movimenti di
 volatili al seguito dei rispettivi proprietari all’interno della
 Comunità, GU L 8 del 13.1.2007, pag. 29;
 modificata in ultimo dalla decisione di esecuzione
-2013/635/UE, GU L 293 del 5.11.2013, pag. 40.
+(UE) 2015/2225, GU L 316 del 2.12.2015, pag. 14.
 
 6
 
@@ -715,8 +715,8 @@ pag. 94.
 
 O sui controlli OITE
 
-3. Elenco dei testi normativi dell’Unione europea concernenti
-i certificati veterinari ufficiali
+3. Elenco dei testi normativi dell’Unione europea concernenti i
+certificati veterinari ufficiali
 Categoria
 
 Testo normativo dell’UE
@@ -833,11 +833,12 @@ selvatica; uova e ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
-territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base
-di pollame e che definisce le condizioni di certificazione
+territori, zone o compartimenti da cui sono consentiti le
+importazioni e il transito nella Comunità di pollame e prodotti
+a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/1884, GU L 276 del 21.10.2015, pag. 28.
+2015/2258, GU L 321 del 5.12.2015, pag. 23.
 
 8. embrioni di bovini
 
@@ -908,8 +909,8 @@ pag. 54;
 modificata in ultimo dal regolamento di esecuzione (UE)
 n. 846/2014, GU L 232 del 5.8.2014, pag. 5.
 
-13. volatili diversi
-dal pollame
+13. volatili diversi dal
+pollame
 
 Regolamento (UE) n. 139/2013 della Commissione, del
 7 gennaio 2013, che stabilisce le condizioni di polizia sanitaria
@@ -922,7 +923,7 @@ l’influenza aviaria ad alta patogenicità e ai movimenti di
 volatili al seguito dei rispettivi proprietari all’interno della
 Comunità, GU L 8 del 13.1.2007, pag. 29;
 modificata in ultimo dalla decisione di esecuzione
-2013/635/UE, GU L 293 del 5.11.2013, pag. 40.
+(UE) 2015/2225, GU L 316 del 2.12.2015, pag. 14.
 
 13
 
@@ -1277,10 +1278,10 @@ modificato da ultimo dal regolamento di esecuzione (UE)
 4. prodotti della pesca e
 dell’acquacoltura
 
-Decisione 2004/225/CE della Commissione, del 2 marzo 2004,
-recante misure di protezione per quanto riguarda alcuni animali
-vivi e prodotti animali originari o provenienti dall’Albania,
-versione della GU L 68 del 6.3.2004, pag. 34.
+Decision Decisione 2004/225/CE della Commissione, del 2
+marzo 2004, recante misure di protezione per quanto riguarda
+alcuni animali vivi e prodotti animali originari o provenienti
+dall’Albania, versione della GU L 68 del 6.3.2004, pag. 34.
 Decisione 2007/82/CE della Commissione, del
 2 febbraio 2007, relativa a misure di emergenza che
 sospendono le importazioni di prodotti della pesca destinati al
@@ -1291,17 +1292,9 @@ Decisione 2007/642/CE della Commissione, del
 ai prodotti della pesca importati dall’Albania e destinati al
 consumo umano, versione della GU L 260 del 5.10.2007,
 pag. 21.
-Decisione 2008/630/CE della Commissione, del
-24 luglio 2008, relativa a misure urgenti da applicare ai
-crostacei importati dal Bangladesh destinati al consumo
-umano, GU L 205 dell’1.8.2008, pag. 49;
-modificata da ultimo dalla decisione di esecuzione
-2011/742/UE, GU L 297 del 16.11.2011, pag. 68.
 Decisione 2008/866/CE della Commissione, del
-12 novembre 2008, relativa a misure di emergenza che
-sospendono le importazioni dal Perù di determinati molluschi
-bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
-pag. 9;
+12 novembre 2008, relativa a misure di emergenza che sospendono le importazioni dal Perù di determinati molluschi bivalvi
+destinati al consumo umano, GU L 307 del 18.11.2008, pag. 9;
 modificata da ultimo dalla decisione di esecuzione (UE)
 2015/2022, GU L 295 del 12.11.2015, pag. 45.
 Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
@@ -1310,11 +1303,20 @@ dell’acquicoltura importati dall’India e destinati al consumo
 umano, GU L 174 del 9.7.2010, pag. 51;
 modificata da ultimo dalla decisione di esecuzione
 2012/690/UE, GU L 308 dell’8.11.2012, pag. 21.
-Regolamento di esecuzione (UE) n. 743/2013 della
-Commissione, del 31 luglio 2013, recante misure di
-protezione sulle importazioni di molluschi bivalvi originari
-della Turchia destinati al consumo umano, GU L 205
-dell’1.8.2013, pag. 1;
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
+importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1;
+modificato da ultimo dal regolamento di esecuzione (UE)
+2015/1205, GU L 196 del 24.7.2015, pag. 2.
+
+5. pesci vivi e prodotti
+dell’acquacoltura
+
+Regolamento (CE) n. 1252/2008 della Commissione del
+12 dicembre 2008 che deroga al regolamento (CE)
+n. 1251/2008 e sospende le importazioni dalla Malaysia nella
+Comunità delle partite di alcuni animali d’acquacoltura,
+versione della GU L 337 del 16.12.2008, pag. 76.
 
 19
 
@@ -1325,17 +1327,6 @@ Categoria
 Produzione agricola
 
 Testo normativo dell’UE
-
-modificato da ultimo dal regolamento di esecuzione (UE)
-2015/1205, GU L 196 del 24.7.2015, pag. 2.
-5. pesci vivi e prodotti
-dell’acquacoltura
-
-Regolamento (CE) n. 1252/2008 della Commissione del
-12 dicembre 2008 che deroga al regolamento (CE)
-n. 1251/2008 e sospende le importazioni dalla Malaysia nella
-Comunità delle partite di alcuni animali d’acquacoltura,
-versione della GU L 337 del 16.12.2008, pag. 76.
 
 6. ...
 7. prodotti di origine
@@ -1388,11 +1379,11 @@ della GU L 55 del 25.2.2006, pag. 44.
 12. artiodattili e equidi;
 alimenti per animali
 
-Decisione di esecuzione 2014/689/UE della Commissione,
-del 29 settembre 2014, relativa a misure volte a impedire
-l’introduzione nell’Unione del virus dell’afta epizootica
-dall’Algeria, dalla Libia, dal Marocco e dalla Tunisia, versione
-della GU L 287 del 1.10.2014, pag. 27.
+Decisione di esecuzione (UE) 2015/2217 della Commissione,
+del 27 novembre 2015, relativa a misure volte a impedire
+l’introduzione nell’Unione del virus dell’afta epizootica dalla
+Libia e dal Marocco, versione della GU L 314 del 1.12.2015,
+pag. 60.
 
 20
 
