@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20151128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20151128-fr-pdf-a.pdf"
+version: "2015-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20151212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20151212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 28 novembre 2015)
+du 16 mai 2007 (Etat le 12 décembre 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -256,17 +256,16 @@ l’O du DFI du 13 fév. 2012 (RO 2012 807), le ch. I des O de l’OSAV du 29 ma
 (RO 2012 1607), du 11 juin 2012 (RO 2012 3469), du 16 nov. 2012 (RO 2012 6439),
 du 29 nov. 2012 (RO 2012 6883), du 28 fév. 2013 (RO 2013 801), du 26 mars 2013
 (RO 2013 1061), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du
-14 août 2013 (RO 2013 2697), du 30 sept. 2013 (RO 2013 3265), du 11 nov. 2013
-(RO 2013 4089), du 24 janv. 2014 (RO 2014 391), du 13 mars 2014 (RO 2014 705), du
-26 mai 2014 (RO 2014 1265), du 30 juil. 2014 (RO 2014 2469), du 15 sept. 2014
-(RO 2014 3017), du 24 sept. 2014 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du
-10 déc. 2014 (RO 2014 4679), du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014
-(RO 2014 4517), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015 565), du
-17 fév. 2015 (RO 2015 633), du 26 fév. 2015 (RO 2015 725), du 13 mars 2015
-(RO 2015 931), du 15 avr. 2015 (RO 2015 1141), du 22 avr. 2015 (RO 2015 1211), du
-8 juil. 2015 (RO 2015 2405), du 5 août 2015 (RO 2015 2707), du 20 août 2015
-(RO 2015 2911), du 26 oct. 2015 (RO 2015 4193) et du 26 nov. 2015, en vigueur depuis
-le 28 nov. 2015 (RO 2015 4989).
+14 août 2013 (RO 2013 2697), du 30 sept. 2013 (RO 2013 3265), du 24 janv. 2014
+(RO 2014 391), du 13 mars 2014 (RO 2014 705), du 26 mai 2014 (RO 2014 1265), du
+30 juil. 2014 (RO 2014 2469), du 15 sept. 2014 (RO 2014 3017), du 7 oct. 2014
+(RO 2014 3191), du 4 déc. 2014 (RO 2014 4517), du 9 fév. 2015 (RO 2015 561), du
+10 fév. 2015 (RO 2015 565), du 17 fév. 2015 (RO 2015 633), du 26 fév. 2015
+(RO 2015 725), du 13 mars 2015 (RO 2015 931), du 15 avr. 2015 (RO 2015 1141), du
+22 avr. 2015 (RO 2015 1211), du 8 juil. 2015 (RO 2015 2405), du 5 août 2015
+(RO 2015 2707), du 20 août 2015 (RO 2015 2911), du 26 oct. 2015 (RO 2015 4193), du
+26 nov. 2015 (RO 2015 4989) et du 9 déc. 2015, en vigueur depuis le 12 déc. 2015
+(RO 2015 5935).
 
 916.443.106
 
@@ -325,7 +324,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/1884, JO L 276 du 21.10.2015, p. 28.
+2015/2258, JO L 321 du 5.12.2015, p. 23.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -391,16 +390,17 @@ d’embryons de l’espèce porcine, version du JO L 206 du
 des volailles
 
 Règlement d’exécution (UE) no 139/2013 de la Commission du
-7 janvier 2013 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans l’Union et les
-conditions de quarantaine qui leur sont applicables, version du
-JO L 47 du 20.2.2013, p. 1.
+7 janvier 2013 fixant les conditions de police sanitaire
+applicables aux importations de certains oiseaux dans l’Union
+et les conditions de quarantaine qui leur sont applicables,
+version du JO L 47 du 20.2.2013, p. 1.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par la décision d’exécution
-2013/635/UE, JO L 293 du 5.11.2013, p. 40.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/2225, JO L 316 du 2.12.2015, p. 14.
 
 11. viandes de lapins
 d’élevage, de léporidés sauvages et de mammifères
@@ -797,11 +797,14 @@ et de gibier à plumes sauvage,
 œufs et ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
-établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits
-de volailles peuvent être importés dans la Communauté et
-transiter par celle-ci ainsi que les règles en matière de certification vétérinaire, JO L 226 du 23.8.2008, p. 1;
+établissant une liste des pays tiers, territoires, zones ou
+compartiments en provenance desquels les volailles et les
+produits de volailles peuvent être importés dans la
+Communauté et transiter par celle-ci ainsi que les règles en
+matière de certification vétérinaire, JO L 226 du 23.8.2008,
+p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/1884, JO L 276 du 21.10.2015, p. 28.
+2015/2258, JO L 321 du 5.12.2015, p. 23.
 
 8. embryons d’animaux de
 l’espèce bovine
@@ -883,8 +886,8 @@ relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par la décision d’exécution
-2013/635/UE, JO L 293 du 5.11.2013, p. 40.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/2225, JO L 316 du 2.12.2015, p. 14.
 
 13
 
@@ -1217,24 +1220,22 @@ de l’aquaculture
 
 Décision 2004/225/CE de la Commission du 2 mars 2004
 relative à des mesures de protection à l’égard de certains
-animaux vivants et produits animaux originaires ou en provenance d’Albanie, version du JO L 68 du 6.3.2004, p. 34.
+animaux vivants et produits animaux originaires ou en
+provenance d’Albanie, version du JO L 68 du 6.3.2004, p. 34.
 Décision 2007/82/CE de la Commission du 2 février 2007
 relative à des mesures d’urgence aux fins de la suspension des
-importations de produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée,
-version du JO L 28 du 3.2.2007, p. 25.
+importations de produits de la pêche destinés à la
+consommation humaine en provenance de la République de
+Guinée, version du JO L 28 du 3.2.2007, p. 25.
 Décision 2007/642/CE de la Commission du 4 octobre 2007
 relative à des mesures d’urgence applicables aux produits de la
 pêche importés d’Albanie et destinés à la consommation
 humaine, version du JO L 260 du 5.10.2007, p. 21.
-Décision 2008/630/CE de la Commission du 24 juillet 2008
-relative à des mesures d’urgence applicables aux crustacés
-importés du Bangladesh et destinés à la consommation humaine, JO L 205 du 1.8.2008, p. 49;
-modifiée en dernier lieu par la décision d’exécution
-2011/742/UE, JO L 297 du 16.11.2011, p. 68.
 Décision 2008/866/CE de la Commission du
-12 novembre 2008 concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés à la
-consommation humaine en provenance du Pérou, JO L 307 du
-18.11.2008, p. 9;
+12 novembre 2008 concernant des mesures d’urgence
+suspendant l’importation de certains mollusques bivalves
+destinés à la consommation humaine en provenance du Pérou,
+JO L 307 du 18.11.2008, p. 9;
 modifiée en dernier lieu par la décision d’exécution (UE)
 2015/2022, JO L 295 du 12.11.2015, p. 45.
 Décision 2010/381/UE de la Commission du 8 juillet 2010
@@ -1243,8 +1244,8 @@ produits de l’aquaculture importés d’Inde et destinés à la
 consommation humaine, JO L 174 du 9.7.2010, p. 51;
 modifiée en dernier lieu par la décision d’exécution
 2012/690/UE, JO L 308 du 8.11.2012, p. 21.
-Règlement d’exécution (UE) no 743/2013 de la Commission
-du 31 juillet 2013 concernant des mesures de protection sur les
+Règlement d’exécution (UE) no 743/2013 de la Commission du
+31 juillet 2013 concernant des mesures de protection sur les
 importations de mollusques bivalves de Turquie destinés à la
 consommation humaine, JO L 205 du 1.8.2013, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
@@ -1266,22 +1267,22 @@ relative à certaines mesures de protection à l’égard de certains
 produits d’origine animale destinés à l’alimentation animale et
 importés d’Ukraine, version du JO L 278 du 16.10.2002, p. 24.
 
-19
-
-916.443.106
-
-Production agricole
-
-Catégorie
-
-Texte législatif de l’UE
-
 8. chiens de prairie, rongeurs
 non domestiques et écureuils
 
 Décision 2003/459/CE de la Commission du 20 juin 2003
 concernant certaines mesures de protection contre le virus de la
 variole du singe, version du JO L 154 du 21.6.2003, p. 112.
+
+19
+
+916.443.106
+
+Catégorie
+
+Production agricole
+
+Texte législatif de l’UE
 
 9. ruminants, leur sperme,
 Décision 2003/845/CE de la Commission du 5 décembre 2003
@@ -1310,11 +1311,11 @@ d’Australie, version du JO L 55 du 25.2.2006, p. 44.
 12. artiodactyles et équidés;
 aliments pour animaux
 
-Décision d’exécution 2014/689/UE de la Commission du
-29 septembre 2014 relative à des mesures visant à prévenir
+Décision d’exécution (UE) 2015/2217 de la Commission du
+27 novembre 2015 relative à des mesures visant à prévenir
 l’introduction du virus de la fièvre aphteuse dans l’Union à
-partir de l’Algérie, de la Libye, du Maroc et de la Tunisie,
-version du JO L 287 du 1.10.2014, p. 27.
+partir de la Libye et du Maroc, version du JO L 314 du
+1.12.2015, p. 60.
 
 20
 
