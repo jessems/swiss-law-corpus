@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/2613/show_as_json"
+version: "2015-12-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/510.100/versions/3636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt
 
 (Polizeigesetz, PolG[^1])
 
-Vom 13. November 1996 (Stand 1. Juli 2013)
+Vom 13. November 1996 (Stand 13. Dezember 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -163,12 +163,12 @@ beschliesst:
 <sup>1</sup> Die Kantonspolizei besteht aus:
 
 - 1. Polizeibeamtinnen und Polizeibeamten (Angehörige des Polizeikorps)
-- 2. Polizeidienstangestellten (Angehörige des Polizeikorps)
+- 2. \* Sicherheitsassistentinnen und Sicherheitsassistenten (Angehörige des Polizeikorps)
 - 3. Zivilpersonal
 
 <sup>2</sup> Den Polizeibeamtinnen und Polizeibeamten stehen bei der Erfüllung ihrer Aufgaben die gemäss der Gesetzgebung der Kantonspolizei zugewiesenen Befugnisse zu. Sie unterliegen einer besonderen Treuepflicht gegenüber dem Staat und legen ein Gelübde ab.
 
-<sup>3</sup> Die Polizeidienstangestellten üben polizeiliche Handlungen in einem Teilbereich aus (z. B. Verkehrsdienst). Sie legen ein Gelübde ab.
+<sup>3</sup> Die Sicherheitsassistentinnen und Sicherheitsassistenten üben polizeiliche Handlungen in einem Teilbereich aus. Sie legen ein Gelübde ab. \*
 
 <sup>4</sup> Zivilpersonal kann überall dort eingesetzt werden, wo keine polizeiliche Ausbildung notwendig ist bzw. keine polizeilichen Vollzugsmassnahmen anzuordnen oder auszuführen sind.
 
@@ -238,7 +238,7 @@ beschliesst:
 
 <sup>2</sup> Die Polizeibeamtinnen und Polizeibeamten versehen ihren Dienst bewaffnet.
 
-<sup>3</sup> Die Polizeidienstangestellten leisten den Dienst uniformiert und unbewaffnet.
+<sup>3</sup> Die Sicherheitsassistentinnen und Sicherheitsassistenten leisten den Dienst uniformiert und unbewaffnet. Sicherheitsassistentinnen und Sicherheitsassistenten mit besonderen Aufgaben, namentlich für Bewachung und Transport, leisten den Dienst bewaffnet. \*
 
 ###### § 30 Rechtsschutz
 
@@ -747,12 +747,18 @@ KB 16.11.1996
 | 16.01.2013 | 01.07.2013 | § 33a | eingefügt | - |
 | 16.01.2013 | 01.07.2013 | § 33b | eingefügt | - |
 | 10.04.2013 | 26.05.2013 | § 43a Abs. 3 | geändert | - |
+| 28.10.2015 | 13.12.2015 | § 20 Abs. 1, lit. 2. | geändert | KB 31.10.2015 |
+| 28.10.2015 | 13.12.2015 | § 20 Abs. 3 | geändert | KB 31.10.2015 |
+| 28.10.2015 | 13.12.2015 | § 29 Abs. 3 | geändert | KB 31.10.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.11.1996 | 01.07.1997 | Erstfassung | KB 16.11.1996 |
+| § 20 Abs. 1, lit. 2. | 28.10.2015 | 13.12.2015 | geändert | KB 31.10.2015 |
+| § 20 Abs. 3 | 28.10.2015 | 13.12.2015 | geändert | KB 31.10.2015 |
+| § 29 Abs. 3 | 28.10.2015 | 13.12.2015 | geändert | KB 31.10.2015 |
 | § 33a | 16.01.2013 | 01.07.2013 | eingefügt | - |
 | § 33b | 16.01.2013 | 01.07.2013 | eingefügt | - |
 | § 37a | 21.03.2007 | 01.07.2007 | eingefügt | - |
