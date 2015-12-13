@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2015-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151207-fr-pdf-a.pdf"
+version: "2015-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151214-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 7 décembre 2015)
+du 22 octobre 2008 (Etat le 14 décembre 2015)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -2219,26 +2219,27 @@ Costa Rica
 
 Timor-Leste
 
-Croatie
+Colombie
 
 Tonga
 
-Dominique
+Croatie
 
 Trinité-et-Tobago
 
-El Salvador
+Dominique
 
 Uruguay
 
-Emirats arabes unis
+El Salvador
 
 Vanuatu
 
-Etats-Unis
+Emirats arabes unis
 
 Venezuela
 
+Etats-Unis
 Grenade
 Guatemala
 Honduras
@@ -2248,11 +2249,10 @@ Macao
 Maurice
 Mexique
 Nicaragua
-
 154
 
 Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
-ch. I de l’O du DFJP du 20 nov. 2015, en vigueur depuis le 7 déc. 2015 (RO 2015 4741).
+ch. I de l’O du DFJP du 24 nov. 2015, en vigueur depuis le 14 déc. 2015 (RO 2015 4871).
 
 31
 
