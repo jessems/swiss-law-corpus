@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordinanza dell'UFCL del 10 settembre 2014 sulla designazione di atti normativi d'esecuzione e atti normativi delegati europei relativi a prodotti da costruzione"
 lang: "it"
-version: "2015-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20150215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20150215-it-pdf-a.pdf"
+version: "2015-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20151215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20151215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ da costruzione
 
 933.011.3
 
-del 10 settembre 2014 (Stato 15 febbraio 2015)
+del 10 settembre 2014 (Stato 15 dicembre 2015)
 
 L’Ufficio federale delle costruzioni e della logistica (UFCL),
 previa consultazione della Segreteria di Stato dell’economia (SECO) e della
@@ -54,8 +54,8 @@ Allegato 15
 (art. 1)
 
 Atti normativi d’esecuzione dell’Unione europea secondo
-l’articolo 65 capoverso 2 del regolamento (UE) n. 305/2011
-con riferimento alla direttiva 89/106/CEE abrogata
+l’articolo 65 capoverso 2 del regolamento (UE) n. 305/2011 con
+riferimento alla direttiva 89/106/CEE abrogata
 Gli atti normativi d’esecuzione applicabili nell’Unione europea in virtù dell’articolo 65 capoverso 2 del regolamento (UE) n. 305/20116 sono elencati nell’allegato 1, capitolo 16, sezione I dell’Accordo del 21 giugno 19997 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di
 valutazione della conformità in quanto atti normativi dell’Unione europea. Fintanto
 che sono validi anche nell’Unione europea, questi atti normativi d’esecuzione sono
@@ -84,8 +84,8 @@ relativi a prodotti da costruzione. O dell’UFCL
 Allegato 29
 (art. 1)
 
-Atti normativi d’esecuzione e atti normativi delegati
-dell’Unione europea secondo il regolamento (UE) n. 305/2011
+Atti normativi d’esecuzione e atti normativi delegati dell’Unione
+europea secondo il regolamento (UE) n. 305/2011
 Gli atti normativi d’esecuzione qui appresso sono disposizioni d’esecuzione ai sensi
 dell’articolo 35 capoverso 3 LProdC10.
 Categoria
@@ -95,70 +95,125 @@ Atto normativo dell’Unione europea
 Classificazione di prodotti da
 costruzione senza prove in
 determinati livelli o classi di
-prestazione
-(art. 3 lett. b OProdC)
+prestazione (art. 3 lett. b
+OProdC)
 
 Regolamento delegato (UE) n. 1293/2014 della Commissione, del 17 luglio 2014, relativo alle condizioni per la
-classificazione, senza prove, dei profili e dei bordi di
-metallo per intonaco interno oggetto della norma armonizzata EN 13658-1, dei profili e dei bordi di metallo per
-intonaco esterno oggetto della norma EN 13658-2 e dei
-profili metallici oggetto della norma EN 14353, per quanto
-riguarda la loro reazione all’azione dell’incendio, GU L 349
-del 5.12.2014, pag. 29
+classificazione, senza prove, dei profili e dei bordi di metallo
+per intonaco interno oggetto della norma armonizzata EN
+13658-1, dei profili e dei bordi di metallo per intonaco
+esterno oggetto della norma EN 13658-2 e dei profili metallici oggetto della norma EN 14353, per quanto riguarda la loro
+reazione all’azione dell’incendio, GU L 349 del 5.12.2014,
+pag. 29
 
 Classificazione di prodotti da
 costruzione senza prove in
 determinati livelli o classi di
-prestazione
-(art. 3 lett. b OProdC)
+prestazione (art. 3 lett. b
+OProdC)
 
 Regolamento delegato (UE) n. 1292/2014 della Commissione, del 17 luglio 2014, relativo alle condizioni per la
-classificazione senza ulteriori prove di alcune pavimentazioni in legno non verniciate conformi alla norma EN
-14342 per quanto riguarda la loro reazione al fuoco,
-GU L 349 del 5.12.2014, pag. 27
+classificazione senza ulteriori prove di alcune pavimentazioni
+in legno non verniciate conformi alla norma EN 14342 per
+quanto riguarda la loro reazione al fuoco, GU L 349 del
+5.12.2014, pag. 27
 
 Classificazione di prodotti da
 costruzione senza prove in
 determinati livelli o classi di
-prestazione
-(art. 3 lett. b OProdC)
+prestazione (art. 3 lett. b
+OProdC)
 
 Regolamento delegato (UE) n. 1291/2014 della Commissione, del 16 luglio 2014, relativo alle condizioni di classificazione, senza prove, dei pannelli a base di legno oggetto
 della norma EN 13986 e dei rivestimenti e pannelli in legno
-massiccio oggetto della norma EN 14915 per quanto
-riguarda la loro capacità di protezione dal fuoco se impiegati come rivestimento per pareti e soffitti, GU L 349 del
-5.12.2014, pag. 25
+massiccio oggetto della norma EN 14915 per quanto riguarda
+la loro capacità di protezione dal fuoco se impiegati come
+rivestimento per pareti e soffitti, GU L 349 del 5.12.2014,
+pag. 25
 
-Condizioni per la messa a
-disposizione della
-dichiarazione di prestazione su
-un sito web
-(art. 9 cpv. 4 lett. a OProdC)
+Definizione dei sistemi di
+valutazione e verifica della
+costanza della prestazione
+applicabili a prodotti da
+costruzione, a famiglie di
+prodotti da costruzione o a
+una determinata caratteristica
+essenziale (art. 4 cpv. 2
+OProdC)
 
-Regolamento delegato (UE) n. 157/2014 della Commissione, del 30 ottobre 2013, relativo alle condizioni per
-rendere disponibile su un sito web una dichiarazione di
-prestazione per i prodotti da costruzione, GU L 52 del
-21.2.2014, pag. 1
-
-Definizione del formato delle
-valutazioni tecniche europee
-(art. 20 cpv. 2 OProdC)
-
-Regolamento di esecuzione (UE) n. 1062/2013 della Commissione, del 30 ottobre 2013, relativo al formato della
-valutazione tecnica europea per i prodotti da costruzione,
-GU L 289 del 31.10.2013, pag. 42
+Decisione delegata (UE) 2015/1959 della Commissione, del
+1° luglio 2015, relativa ai sistemi applicabili per la
+valutazione e la verifica della costanza della prestazione dei
+prodotti per il trattamento delle acque reflue a norma del
+regolamento (UE) n. 305/2011 del Parlamento europeo e del
+Consiglio, GU L 284 del 30.10.2015, pag. 184
 
 9
 10
 
-Originario all. Nuovo testo giusta il n. I dell’O dell’UFCL del 2 feb. 2015, in vigore dal
-15 feb. 2015 (RU 2015 515).
+Originario all. Nuovo testo giusta il n. I dell’O dell’UFCL del 30 nov. 2015, in vigore dal
+15 dic. 2015 (RU 2015 4993).
 RS 933.0
 
 3
 
 933.011.3
 
+Edilizia
+
+Categoria
+
+Atto normativo dell’Unione europea
+
+Definizione dei sistemi di
+valutazione e verifica della
+costanza della prestazione
+applicabili a prodotti da
+costruzione, a famiglie di
+prodotti da costruzione o a
+una determinata caratteristica
+essenziale (art. 4 cpv. 2
+OProdC)
+
+Decisione delegata (UE) 2015/1958 della Commissione, del
+1° luglio 2015, relativa ai sistemi applicabili per la
+valutazione e la verifica della costanza della prestazione dei
+prodotti geosintetici e dei prodotti correlati a norma del
+regolamento (UE) n. 305/2011 del Parlamento europeo e del
+Consiglio, GU L 284 del 30.10.2015, pag. 181
+
+Definizione dei sistemi di
+valutazione e verifica della
+costanza della prestazione
+applicabili a prodotti da
+costruzione, a famiglie di
+prodotti da costruzione o a
+una determinata caratteristica
+essenziale (art. 4 cpv. 2
+OProdC)
+
+Decisione delegata (UE) 2015/1936 della Commissione,
+dell’8 luglio 2015, relativa ai sistemi applicabili per la
+valutazione e la verifica della costanza della prestazione dei
+condotti e dei tubi di ventilazione dell’aria a norma del
+regolamento (UE) n. 305/2011 del Parlamento europeo e del
+Consiglio, GU L 282 del 28.10.2015, pag. 34
+
+Condizioni per la messa a
+Regolamento delegato (UE) n. 157/2014 della Commissione,
+disposizione della dichiarazione del 30 ottobre 2013, relativo alle condizioni per rendere
+di prestazione per i prodotti
+disponibile su un sito web una dichiarazione di prestazione
+per i prodotti da costruzione, GU L 52 del 21.2.2014, pag. 1
+da costruzione su un sito web
+(art. 9 cpv. 4 lett. a OProdC)
+Definizione del formato delle
+valutazioni tecniche europee
+(art. 20 cpv. 2 OProdC)
+
 4
 
-Edilizia
+Regolamento di esecuzione (UE) n. 1062/2013 della
+Commissione, del 30 ottobre 2013, relativo al formato della
+valutazione tecnica europea per i prodotti da costruzione,
+GU L 289 del 31.10.2013, pag. 42

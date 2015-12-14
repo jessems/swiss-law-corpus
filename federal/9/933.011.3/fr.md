@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordonnance de l'OFCL du 10 septembre 2014 sur la désignation d'actes d'exécution et d'actes délégués européens concernant les produits de construction"
 lang: "fr"
-version: "2015-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20150215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20150215-fr-pdf-a.pdf"
+version: "2015-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20151215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20151215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFCL
 sur la désignation d’actes d’exécution et d’actes délégués
 européens concernant les produits de construction
-du 10 septembre 2014 (Etat le 15 février 2015)
+du 10 septembre 2014 (Etat le 15 décembre 2015)
 
 L’Office fédéral des constructions et de la logistique (OFCL),
 après avoir consulté le Secrétariat d’Etat à l’économie (SECO) et la Commission
@@ -83,7 +83,7 @@ les produits de construction. O de l’OFCL
 933.011.3
 
 Annexe 29
-(art. 1)
+art. 1)
 
 Actes d’exécution et actes délégués de l’Union européenne fondés
 sur le règlement (UE) no 305/2011
@@ -100,73 +100,110 @@ niveau ou une certaine classe
 de performance sans essais
 (art. 3, let. b, OPCo)
 
-Règlement délégué (UE) no 1293/2014 de la Commission
-du 17 juillet 2014 sur les conditions de classification, sans
+Règlement délégué (UE) no 1293/2014 de la Commission du
+17 juillet 2014 sur les conditions de classification, sans
 essais, des lattis et cornières métalliques destinés à l’application d’enduits intérieurs relevant de la norme harmonisée
 EN 13658-1, des lattis et cornières métalliques destinés à
-l’application d’enduits extérieurs relevant de la norme
-harmonisée EN 13658-2, ainsi que des cornières et profilés
+l’application d’enduits extérieurs relevant de la norme harmonisée EN 13658-2, ainsi que des cornières et profilés
 métalliques relevant de la norme harmonisée EN 14353, en
 ce qui concerne leurs caractéristiques de réaction au feu,
 JO L 349 du 5.12.2014, p. 29
 
-Conditions dans lesquelles un
-produit de construction est
+Conditions dans lesquelles
+un produit de construction est
 présumé atteindre un certain
-niveau ou une certaine classe de
-performance sans essais
+niveau ou une certaine classe
+de performance sans essais
 (art. 3, let. b, OPCo)
 
-Règlement délégué (UE) no 1292/2014 de la Commission
-du 17 juillet 2014 concernant les conditions de la classification, sans essais complémentaires, de certains planchers et
-parquets en bois non revêtus conformes à la norme
-EN 14342 en ce qui concerne leur réaction au feu, JO L 349
-du 5.12.2014, p. 27
+Règlement délégué (UE) no 1292/2014 de la Commission du
+17 juillet 2014 concernant les conditions de la classification,
+sans essais complémentaires, de certains planchers et parquets en bois non revêtus conformes à la norme EN 14342 en
+ce qui concerne leur réaction au feu, JO L 349 du 5.12.2014,
+p. 27
 
-Conditions dans lesquelles un
-produit de construction est
+Conditions dans lesquelles
+un produit de construction est
 présumé atteindre un certain
-niveau ou une certaine classe de
-performance sans essais
+niveau ou une certaine classe
+de performance sans essais
 (art. 3, let. b, OPCo)
 
-Règlement délégué (UE) no 1291/2014 de la Commission
-du 16 juillet 2014 relatif aux conditions de classification,
-sans essais, des panneaux à base de bois relevant de la
-norme EN 13986 et des lambris et bardages en bois relevant
-de la norme EN 14915 en ce qui concerne leur capacité de
-protection contre l’incendie, lorsqu’ils sont utilisés pour le
-revêtement des murs et plafonds, JO L 349 du 5.12.2014,
-p. 25
+Règlement délégué (UE) no 1291/2014 de la Commission du
+16 juillet 2014 relatif aux conditions de classification, sans
+essais, des panneaux à base de bois relevant de la norme
+EN 13986 et des lambris et bardages en bois relevant de la
+norme EN 14915 en ce qui concerne leur capacité de protection contre l’incendie, lorsqu’ils sont utilisés pour le revêtement des murs et plafonds, JO L 349 du 5.12.2014, p. 25
 
-Conditions de la mise à disposition de la déclaration des performances sur un site Internet
-(art. 9, al. 4, let. a, OPCo)
+Systèmes d’évaluation et de
+vérification de la constance des
+performances applicables à un
+produit de construction, à une
+famille de produits de construction ou à une caractéristique
+essentielle (art. 4, al. 2, OPCo)
 
-Règlement délégué (UE) no 157/2014 de la Commission du
-30 octobre 2013 concernant les conditions de publication
-sur un site internet d’une déclaration des performances
-relative à des produits de construction, JO L 52 du
-21.2.2014, p. 1
-
-Format des évaluations techniques européennes
-(art. 20, al. 2, OPCo)
-
-Règlement d’exécution (UE) no 1062/2013 de la
-Commission du 30 octobre 2013 relatif au format de
-l’évaluation technique européenne pour les produits de
-construction, JO L 289 du 31.10.2013, p. 42
+Décision déléguée (UE) 2015/1959 de la Commission du
+1er juillet 2015 relative aux systèmes applicables pour
+l’évaluation et la vérification de la constance des performances des produits d’assainissement en vertu du règlement
+(UE) no 305/2011 du Parlement européen et du Conseil,
+JO L 284 du 30.10.2015, p. 184
 
 9
 10
 
-Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du
-2 fév. 2015, en vigueur depuis le 15 fév. 2015 (RO 2015 515).
+Anciennement annexe. Nouvelle teneur selon le ch. I de l’O de l’OFCL du 30 nov. 2015,
+en vigueur depuis le 15 déc. 2015 (RO 2015 4993).
 RS 933.0
 
 3
 
 933.011.3
 
-4
-
 Industrie de la construction
+
+Catégorie
+
+Acte de l’Union européenne
+
+Systèmes d’évaluation et de
+vérification de la constance des
+performances applicables à un
+produit de construction, à une
+famille de produits de construction ou à une caractéristique
+essentielle (art. 4, al. 2, OPCo)
+
+Décision déléguée (UE) 2015/1958 de la Commission du
+1er juillet 2015 relative aux systèmes applicables pour
+l’évaluation et la vérification de la constance des performances des géosynthétiques et des produits connexes en
+vertu du règlement (UE) no 305/2011 du Parlement européen
+et du Conseil, JO L 284 du 30.10.2015, p. 181
+
+Systèmes d’évaluation et de
+vérification de la constance des
+performances applicables à un
+produit de construction, à une
+famille de produits de construction ou à une caractéristique
+essentielle (art. 4, al. 2, OPCo)
+
+Décision déléguée (UE) 2015/1936 de la Commission du
+8 juillet 2015 relative aux systèmes applicables pour
+l’évaluation et la vérification de la constance des performances des conduits et gaines de ventilation d’air en vertu du
+règlement (UE) no 305/2011 du Parlement européen et du
+Conseil, JO L 282 du 28.10.2015, p. 34
+
+Conditions de la mise à disposition de la déclaration des
+performances sur un site Internet (art. 9, al. 4, let. a, OPCo)
+
+Règlement délégué (UE) no 157/2014 de la Commission du
+30 octobre 2013 concernant les conditions de publication sur
+un site internet d’une déclaration des performances relative à
+des produits de construction, JO L 52 du 21.2.2014, p. 1
+
+Format des évaluations techniques européennes
+(art. 20, al. 2, OPCo)
+
+Règlement d’exécution (UE) no 1062/2013 de la Commission
+du 30 octobre 2013 relatif au format de l’évaluation technique européenne pour les produits de construction, JO L 289
+du 31.10.2013, p. 42
+
+4
