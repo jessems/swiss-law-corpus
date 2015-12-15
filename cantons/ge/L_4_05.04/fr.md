@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/170963/fr"
+version: "2015-12-16"
+source: "https://www.lexfind.ch/tolv/170964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -34,15 +34,21 @@ présentant un intérêt biologique ou paysager.
 3 La suppression d’arbres n’est pas soumise à autorisation dans les pépinières et les vergers de culture intensive (basses tiges).
 Art. 3 Autorisation
 1 Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département de l’environnement, des
-transports et de l’agriculture(7) (ci-après : département).
-2 La taille d'entretien régulière des arbres créant un risque de propagation de maladies phytosanitaires (ci-après : arbres « à risque ») est soumise à autorisation du département. (2)
+transports et de l’agriculture (ci-après : département), sous réserve de l’alinéa 2.(10)
+2 N'est pas soumis à autorisation l'abattage, par leur propriétaire, des arbres de moins de 45 cm de circonférence, mesurés à 1 m de hauteur du tronc. Une autorisation reste toutefois
+requise :
+a) pour les arbres désignés par le département dans une directive qu'il édicte;
+b) pour la végétation mentionnée comme à sauvegarder et à créer dans les plans localisés de quartier, en application de l'article 8;
+c) pour les végétaux de compensation au sens de l'article 17;
+d) pour les plantations nouvelles financées par le fonds de compensation prévu à l'article 18A. (10)
+3 La taille d'entretien régulière des arbres créant un risque de propagation de maladies phytosanitaires (ci-après : arbres « à risque ») est soumise à autorisation du département. (10)
 
 Chapitre II Procédure
 Art. 4 Requête en abattage ou en défrichage
 1 La requête doit être adressée au département et comporter les indications suivantes :
 a) le nom, le prénom ou la raison sociale et l’adresse du propriétaire;
 b) le nom, le prénom ou la raison sociale et l’adresse du requérant si celui-ci est autre que le propriétaire;
-c) le nom, le prénom ou la raison sociale et l’adresse du mandataire;
+c) (10)
 d) l’adresse des travaux (nom de la commune, nom et numéro de l’artère, numéro de la parcelle);
 e) la localisation, sur un plan, des arbres à abattre, de la haie vive ou du boqueteau à couper ou défricher, permettant leur identification formelle;
 f) les motifs de l’intervention requise;
@@ -55,7 +61,7 @@ b) être accompagnée d’un plan précis, élaboré sur la base des directives 
 Art. 5 Publication
 1 Les requêtes visées à l'article 4 sont publiées dans la Feuille d'avis officielle, à l'exception :
 a) de celles liées à des demandes d'autorisation de construire soumises à la procédure d'autorisation accélérée; et
-b) de celles relatives à des cas de peu d'importance au sens de l'article 10 ou à des arbres dangereux au sens de l'article 11. (9)
+b) de celles non liées à des projets de construction. (10)
 2 La publication des requêtes en autorisation de construire impliquant des abattages d’arbres vaut publication au sens de l’alinéa 1.
 Art. 6 Observations
 Pendant un délai de 30 jours à compter de la publication de la requête, les tiers intéressés, la commune du lieu de situation et les associations d’importance cantonale ou actives
@@ -88,21 +94,24 @@ Art. 11 Arbres dangereux
 a) qu'un arbre présente un danger imminent pour les personnes, les biens ou les milieux naturels sis alentour;
 b) qu'un arbre cause un danger d'infection ou de propagation d'une maladie à la végétation arborée;
 c) qu'un arbre est mort.(2)
+
 2 Le département notifie aux intéressés, par lettre recommandée, les mesures qu’il ordonne et fixe un délai pour leur exécution, à moins qu’il n’invoque l’urgence.
 3 Les articles 50 à 55 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (ci-après : la loi), relatifs, en particulier, à la procédure de mise en demeure et
 de travaux d’office, sont applicables.
 Art. 12 Requête en élagage
 1 La requête doit être adressée au département et comporter les indications suivantes :
 a) le nom, le prénom ou la raison sociale et l’adresse du propriétaire;
-
 b) le nom, le prénom et l’adresse ou la raison sociale du requérant si celui-ci est autre que le propriétaire;
-c) le nom, le prénom et l’adresse ou la raison sociale du mandataire;
+c) (10)
 d) l’adresse des travaux à effectuer (nom de la commune, nom et numéro de l’artère);
 e) la localisation, sur un plan, des arbres à élaguer, permettant leur identification formelle;
 f) les motifs de l’élagage.
 2 Les travaux d’élagage doivent être exécutés selon les directives édictées par le département.
 3 Pour des élagages nécessitant un soin tout particulier, le département peut recommander des entreprises agréées.
 4 La taille d'entretien régulière des arbres, telle que précisée dans les directives, n'est pas soumise à requête, sauf pour les espèces désignées « à risque » par le département. (2)
+Art. 12A(10) Exception
+Sont dispensés de requête en élagage le canton, les communes et les établissements publics qui en dépendent, dans la mesure où ils disposent du personnel compétent ayant suivi le
+cours annuel spécialisé dispensé par le département ou par le formateur désigné par ce dernier.
 Art. 13 Caducité
 1 L’autorisation devient caduque si les abattages, coupes, défrichages ou élagages ne sont pas entrepris dans le délai de deux ans dès son entrée en force; l’article 4, alinéa 6, de la loi
 sur les constructions et les installations diverses, du 14 avril 1988, est réservé.
@@ -168,6 +177,7 @@ Art. 19 Responsabilité
 compensatoires.
 2 En cas de changement de propriétaire, cette responsabilité incombe au nouveau propriétaire.
 Art. 20 Commission des arbres
+
 1 Une commission technique de 5 spécialistes assiste le département en matière de conservation et de renouvellement du patrimoine arboré. (8)
 2 En particulier, elle participe à l’élaboration des directives émises par le département.
 3 Elle accompagne le département pour le suivi et le contrôle des mesures réalisées en application de l'article 17A. (8)
@@ -212,6 +222,14 @@ considérés d'intérêt général, les écoles, les garderies d'enfants, les é
 6 Toute modification d'une facture établie en vertu de l'alinéa 1, après l'envoi d'un rappel au débiteur, peut être soumise à un émolument supplémentaire de 50 F. (5)
 
 Chapitre V Mesures, sanctions et recours
+Art. 21A(10) Chenilles processionnaires
+1 Tout propriétaire, locataire, usufruitier, fermier ou exploitant est tenu de procéder à l'enlèvement et à la destruction des nids de chenilles processionnaires, ou de mettre en place des
+mesures visant à éviter la propagation de ces insectes, dès leur apparition et jusqu'au 15 février de chaque année.
+2 Les mesures visées à l'alinéa 1 s'appliquent aux espèces telles que les pins, les cèdres et les chênes, qui se trouvent dans un périmètre à risque autour de lieux destinés à l'accueil
+du public, tels que crèches, écoles, places et parcs publics, places de jeux et piscines.
+3 Ces mesures sont en principe à la charge du propriétaire des arbres.
+4 Le département édicte des directives en matière d'information de la population au sujet des risques liés à la présence des chenilles processionnaires ainsi que des mesures de
+précaution à respecter et des travaux à réaliser.
 Art. 22 Mesures administratives et sanctions
 Les articles 50 à 61 de la loi sont applicables en cas de violation des dispositions du présent règlement ou des directives du département.
 Art. 22A(5) Surveillance et accès
@@ -251,6 +269,7 @@ Entrée en vigueur
 15.05.2014
 15.10.2014
 28.01.2015
+09.12.2015
 
 11.11.2008
 18.05.2010
@@ -259,6 +278,7 @@ Entrée en vigueur
 15.05.2014
 01.01.2015
 04.02.2015
+16.12.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8/4, 9/1)
@@ -272,3 +292,6 @@ a. : 18/3
 7. n.t. : rectification selon 7C/1, B 2 05 (3/1, 8/4, 9/1)
 8. n. : 17A, 20/3; n.t. : 20/1
 9. n.t. : 5/1, 9
+10. n. : (d. : 3/2 >> 3/3) 3/2, 12A, 21A;
+n.t. : 3/1, 5/1b;
+a. : 4/1c, 12/1c
