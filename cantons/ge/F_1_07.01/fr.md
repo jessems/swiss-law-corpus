@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/179606/fr"
+version: "2015-12-16"
+source: "https://www.lexfind.ch/tolv/179607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -92,9 +92,10 @@ n) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'applicat
 o) loi sur l'énergie, du 18 septembre 1986; (4)
 p) règlement sur la police rurale, du 20 décembre 1955; (4)
 q) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969; (4)
-r) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990. (4)
-Art. 9 (7) Droit fédéral
+r) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990; (4)
+s) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les chenilles processionnaires. (8)
 
+Art. 9 (7) Droit fédéral
 1 Les agents de la police municipale sont habilités à traiter les délits et contraventions :
 a) à la loi fédérale sur la circulation routière, du 19 décembre 1958;
 b) aux articles 19a et 19b de la loi fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951;
@@ -176,6 +177,7 @@ Entrée en vigueur
 21.08.2013
 16.04.2014
 19.08.2015
+09.12.2015
 
 01.06.2010
 30.08.2011
@@ -184,6 +186,7 @@ Entrée en vigueur
 01.09.2013
 23.04.2014
 01.09.2015
+16.12.2015
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
@@ -193,3 +196,4 @@ Modifications :
 5. n. : 3A, 11/3; n.t. : 9, chap. V, 12, 13, 15/1
 6. n.t. : 8/h
 7. n.t. : 9, 12, 15/3; a. : 11/3
+8. n. : 8/s
