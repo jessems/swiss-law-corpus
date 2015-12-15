@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2014-11-05"
-source: "https://www.lexfind.ch/tolv/179653/fr"
+version: "2015-12-16"
+source: "https://www.lexfind.ch/tolv/179654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -60,8 +60,15 @@ Art. 7 Prélèvements de marchandises
 les branches suivantes, ils doivent être estimés en règle générale comme suit :
 a) boulangers et pâtissiers
 
-Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
+Adultes
+
+Enfants jusqu’à 6 ans
+
+plus de 6 ans
 jusqu’à 13 ans
+
+plus de 13 ans jusqu’à 18 ans
+
 Par an
 
 3 000 F
@@ -87,8 +94,15 @@ ajoutés à ces montants. Si l'exploitation sert aussi des repas, les normes pou
 2° Lorsque d’autres denrées alimentaires sont également vendues dans une mesure étendue, les normes pour détaillants en denrées alimentaires sont applicables.
 b) détaillants en denrées alimentaires
 
-Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
+Adultes
+
+Enfants jusqu’à 6 ans
+
+plus de 6 ans
 jusqu’à 13 ans
+
+plus de 13 ans jusqu’à 18 ans
+
 Par an
 
 5 280 F
@@ -669,14 +683,14 @@ le marché immobilier entre le 1er janvier de l’année précédant l’année 
 notamment lorsque le nombre de transactions constatées durant la période est très faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du logement et de la planification foncière. (6)
-Année fiscale 2014
+Année fiscale 2015
 
-3 Pour l'année fiscale 2014, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 5,17% pour les immeubles de logements;
+3 Pour l'année fiscale 2015, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 5,41% pour les immeubles de logements;
 b) 6,50% pour les immeubles HBM, HLM, HCM et HM;
-c) 3,30% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
-d) 4,10% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
-e) 5,26% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (7)
+c) 3,26% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
+d) 4,02% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
+e) 5,29% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (8)
 Commission d'experts
 
 4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le Conseil d'Etat. Elle comprend :
@@ -718,6 +732,7 @@ Entrée en vigueur
 30.10.2013
 25.06.2014
 29.10.2014
+09.12.2015
 
 11.11.2010
 11.11.2010
@@ -726,6 +741,7 @@ Entrée en vigueur
 06.11.2013
 02.07.2014
 05.11.2014
+16.12.2015
 
 Modifications :
 1. n.t. : 20/2
@@ -735,3 +751,4 @@ Modifications :
 5. n.t. : 25/3
 6. n.t. : 25/2
 7. n. : 25/4; n.t. : 25/3
+8. n.t. : 25/3
