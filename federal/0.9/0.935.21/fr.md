@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuts du 27 septembre 1970 de l'Organisation mondiale du tourisme (OMT) (avec annexe)"
 short: "OMT"
 lang: "fr"
-version: "2008-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20080618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20080618-fr-pdf-a.pdf"
+version: "2015-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20151218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20151218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -472,8 +472,9 @@ Organisation mondiale du tourisme. Statuts
 0.935.21
 
 Langues et interprétation
-Art. 382
-Les langues officielles de l’Organisation sont le français, l’anglais, l’arabe, l’espagnol et le russe.
+Art. 38
+Les langues officielles de l’Organisation sont le français, l’anglais, l’espagnol et le
+russe.
 Art. 39
 Les textes français, anglais, espagnol et russe des présents Statuts font également foi.
 
@@ -498,10 +499,8 @@ ou groupes de territoires non responsables de leurs relations extérieures mais 
 les organismes nationaux de tourisme étaient Membres effectifs de l’UIOOT au
 moment de l’adoption des présents Statuts, et qui par conséquent, ont droit à la qualité de Membre associé et qui ont adopté les présents Statuts sous réserve
 d’approbation par l’Etat qui assume la responsabilité de leurs relations extérieures,
-2
-
-Nouvelle teneur selon la mod. du 25 sept. 1979, en vigueur depuis le 18 juin 2008
-(RO 2017 3395).
+peuvent participer aux activités de l’Organisation en bénéficiant des droits et des
+obligations inhérents à la qualité de Membre associé.
 
 11
 
@@ -509,8 +508,6 @@ Nouvelle teneur selon la mod. du 25 sept. 1979, en vigueur depuis le 18 juin 200
 
 Services
 
-peuvent participer aux activités de l’Organisation en bénéficiant des droits et des
-obligations inhérents à la qualité de Membre associé.
 Art. 44
 A partir de l’entrée en vigueur des présents Statuts, les droits et obligations de
 l’UIOOT sont dévolus à l’Organisation.
@@ -621,7 +618,7 @@ Robert C. Lonati
 
 Organisation mondiale du tourisme. Statuts
 
-Champ d’application le 18 décembre 20153
+Champ d’application le 18 décembre 20152
 Etats parties
 
 Ratification
@@ -823,7 +820,7 @@ Chypre
 1981
 1975
 
-3
+2
 
 Entrée en vigueur
 
@@ -1362,6 +1359,8 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
+Zambie
+Zimbabwe
 
 10 février
 11 novembre
@@ -1428,6 +1427,8 @@ Yémen
 20 juin
 26 mars
 9 mars
+31 août
+30 juin
 
 1971
 2007
@@ -1446,8 +1447,14 @@ Yémen
 1974
 1981
 1971
+1973
+1981
+
+a
 
 18
+
+Membre associé en application de l’art. 6, par. 2.
 
 Entrée en vigueur
 
@@ -1492,6 +1499,8 @@ Entrée en vigueur
 2 janvier
 17 septembre
 2 janvier
+2 janvier
+17 septembre
 
 1976
 1976
@@ -1534,38 +1543,25 @@ Entrée en vigueur
 1975
 1981
 1975
-
-0.935.21
+1975
+1981
 
 Organisation mondiale du tourisme. Statuts
 
 Etats parties
 
-Ratification
-Déclaration de
-succession (S)
-
-Zambie
-Zimbabwe
-
-31 août
-30 juin
-
-a
 b
 c
 d
 
+Ratification
+Déclaration de
+succession (S)
+
+0.935.21
+
 Entrée en vigueur
 
-1973
-1981
-
-2 janvier
-1975
-17 septembre 1981
-
-Membre associé en application de l’art. 6, par. 2.
 A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
 (RAS) de la République populaire de Chine.
 A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS)
