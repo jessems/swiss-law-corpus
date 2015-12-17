@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuten vom 27. September 1970 der Weltorganisation für Tourismus (WTO) (mit Anhang)"
 short: "WTO"
 lang: "de"
-version: "2008-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20080618/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20080618-de-pdf-a.pdf"
+version: "2015-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20151218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20151218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -87,8 +87,8 @@ Bewerbung von der Generalversammlung mit Zweidrittelmehrheit der anwesenden
 und abstimmenden Vollmitglieder genehmigt wird, wobei diese Mehrheit derjenigen
 der Vollmitglieder der Organisation entsprechen muss.
 Art. 6
-1. Die assoziierte Mitgliedschaft in der Organisation kann von allen Hoheitsgebieten oder Gruppen von Hoheitsgebieten erworben werden, die nicht selbst für
-ihre auswärtigen Beziehungen verantwortlich sind.
+1. Die assoziierte Mitgliedschaft in der Organisation kann von allen Hoheitsgebieten oder Gruppen von Hoheitsgebieten erworben werden, die nicht selbst für ihre
+auswärtigen Beziehungen verantwortlich sind.
 2. Hoheitsgebiete oder Gruppen von Hoheitsgebieten, deren eigene Organisationen
 für Tourismus bei der Annahme dieser Statuten durch die ausserordentliche Generalversammlung der IUOTO Vollmitglieder der IUOTO sind, haben das Recht, ohne
 das Erfordernis einer Abstimmung assoziierte Mitglieder der Organisation zu werden, sofern diejenigen Staaten, die für die auswärtigen Beziehungen dieser Hoheitsgebiete oder Gruppen von Hoheitsgebieten verantwortlich sind, ihre Mitgliedschaft
@@ -254,7 +254,8 @@ Beschlüsse über Anträge auf Mitgliedschaft entsprechend diesen Statuten.
 
 Art. 13
 1. Die Versammlung wählt zu Beginn jeder Tagung ihren Präsidenten und die Vizepräsidenten.
-2. Der Präsident leitet die Versammlung und nimmt die ihm obliegenden Pflichten wahr.
+2. Der Präsident leitet die Versammlung und nimmt die ihm obliegenden Pflichten
+wahr.
 3. Der Präsident ist während der Tagung gegenüber der Versammlung verantwortlich.
 4. Der Präsident vertritt die Organisation für die Dauer seiner Amtszeit in allen
 Veranstaltungen, in denen dies notwendig ist.
@@ -342,23 +343,20 @@ anwesenden und abstimmenden Vollmitglieder der Versammlung für die Dauer von
 vier Jahren ernannt. Seine Wiederernennung ist zulässig.
 Art. 23
 1. Der Generalsekretär ist der Versammlung und dem Rat verantwortlich.
-2. Der Generalsekretär hat die Weisungen der Versammlung und des Rates auszuführen. Er legt dem Rat die Berichte über die Tätigkeit der Organisation, die
-Rechnungslegung, den Entwurf des allgemeinen Arbeitsprogramms und den Haushaltsvoranschlag der Organisation vor.
+2. Der Generalsekretär hat die Weisungen der Versammlung und des Rates auszuführen. Er legt dem Rat die Berichte über die Tätigkeit der Organisation, die Rechnungslegung, den Entwurf des allgemeinen Arbeitsprogramms und den Haushaltsvoranschlag der Organisation vor.
 3. Der Generalsekretär nimmt die rechtliche Vertretung der Organisation wahr.
 Art. 24
 1. Der Generalsekretär stellt das Sekretariatspersonal entsprechend dem von der
 Versammlung genehmigten Personalreglement ein.
 2. Das Personal der Organisation untersteht dem Generalsekretär.
-3. Bei der Einstellung des Personals und bei der Bestimmung des Dienstverhältnisses ist insbesondere dem Erfordernis Rechnung zu tragen, ein Höchstmass an
-Leistungsfähigkeit, Fachwissen und Zuverlässigkeit zu gewährleisten. Abgesehen
+3. Bei der Einstellung des Personals und bei der Bestimmung des Dienstverhältnisses ist insbesondere dem Erfordernis Rechnung zu tragen, ein Höchstmass an Leistungsfähigkeit, Fachwissen und Zuverlässigkeit zu gewährleisten. Abgesehen von
 7
 
 0.935.21
 
 Dienstleistungsgewerbe
 
-von diesem Erfordernis ist bei der Einstellung des Personals gebührend auf eine
-möglichst weite geographische Verteilung zu achten.
+diesem Erfordernis ist bei der Einstellung des Personals gebührend auf eine möglichst weite geographische Verteilung zu achten.
 4. Bei der Erfüllung ihrer Aufgaben dürfen der Generalsekretär und das Personal
 von einer Regierung oder einer anderen Stelle ausserhalb der Organisation weder
 Weisungen annehmen noch um solche ersuchen. Sie haben sich jeder Tätigkeit zu
@@ -469,9 +467,8 @@ hinterlegt.
 2. Die Schweizer Regierung notifiziert allen hierzu berechtigten Staaten den Eingang dieser Erklärungen und das Datum des Inkrafttretens dieser Statuten.
 
 Auslegung und Sprachen
-Art. 383
-Die Amtssprachen der Organisation sind Französisch, Englisch, Arabisch, Spanisch
-und Russisch.
+Art. 38
+Die Amtssprachen der Organisation sind Englisch, Französisch, Russisch und Spanisch.
 Art. 39
 Der englische, französische, russische und spanische Wortlaut dieser Statuten gilt als
 gleichermassen verbindlich.
@@ -489,10 +486,8 @@ Erfordernis einer Abstimmung Vollmitglieder der Organisation zu werden, indem
 sie förmlich erklären, dass sie deren Statuten annehmen und die sich aus der Mitgliedschaft ergebenden Verpflichtungen eingehen.
 Art. 42
 Während des auf das Inkrafttreten dieser Statuten folgenden Jahres können Staaten,
-deren eigene Organisationen für Tourismus bei der Annahme dieser Statuten Mit3
-
-Fassung gemäss Beschluss vom 25. Sept. 1979, in Kraft seit 18. Juni 2008
-(AS 2017 3395).
+deren eigene Organisationen für Tourismus bei der Annahme dieser Statuten Mitglieder der IUOTO waren und die diese Statuten unter dem Vorbehalt der Genehmigung angenommen haben, mit den Rechten und Pflichten eines Vollmitglieds an der
+Arbeit der Organisation teilnehmen.
 
 11
 
@@ -500,8 +495,6 @@ Fassung gemäss Beschluss vom 25. Sept. 1979, in Kraft seit 18. Juni 2008
 
 Dienstleistungsgewerbe
 
-glieder der IUOTO waren und die diese Statuten unter dem Vorbehalt der Genehmigung angenommen haben, mit den Rechten und Pflichten eines Vollmitglieds an der
-Arbeit der Organisation teilnehmen.
 Art. 43
 Während des auf das Inkrafttreten dieser Statuten folgenden Jahres können Hoheitsgebiete oder Gruppen von Hoheitsgebieten, die nicht selbst für ihre auswärtigen
 Beziehungen verantwortlich sind, deren Organisationen für Tourismus jedoch Vollmitglied der IUOTO waren und deshalb Anspruch auf assoziierte Mitgliedschaft
@@ -613,14 +606,13 @@ Robert C. Lonati
 
 Weltorganisation für Tourismus. Statuten
 
-Geltungsbereich am 18. Dezember 20154
+Geltungsbereich am 18. Dezember 20153
 Vertragsstaaten
 
 Ratifikation
+Nachfolgeerklärung (N)
 
 Inkrafttreten
-
-Nachfolgeerklärung (N)
 
 Afghanistan
 Ägypten
@@ -640,7 +632,7 @@ Bangladesch
 Barbados
 Belarus
 Belgien
-Region Flandern a
+Region Flanderna
 Benin
 Bhutan
 Bolivien
@@ -653,14 +645,13 @@ Burkina Faso
 Burundi
 Chile
 China
-Hongkong a b
-Macau a c
+Hongkonga b
+Macaua c
 Costa Rica
 Côte d’Ivoire
 Deutschland
 Dominikanische Republik
 Dschibuti
-4
 
 8. Mai
 1973
@@ -797,6 +788,8 @@ Dschibuti
 24. Oktober
 1997
 
+3
+
 AS 1976 96, 1978 1431, 1982 1904, 1985 952, 1988 590, 1989 2378, 1992 986,
 2005 2097, 2008 2385 und 2016 469. Eine aktualisierte Fassung des Geltungsbereiches
 findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
@@ -805,15 +798,14 @@ findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.935.21
 
-Vertragsstaaten
-
 Dienstleistungsgewerbe
 
+Vertragsstaaten
+
 Ratifikation
+Nachfolgeerklärung (N)
 
 Inkrafttreten
-
-Nachfolgeerklärung (N)
 
 Ecuador
 El Salvador
@@ -829,7 +821,7 @@ Guatemala
 Guinea
 Guinea-Bissau
 Haiti
-Heiliger Stuhl d
+Heiliger Stuhld
 Honduras
 Indien
 Indonesien
@@ -859,7 +851,6 @@ Kuwait
 Laos
 Lesotho
 Libanon
-16
 
 11. Februar
 1975
@@ -1016,6 +1007,8 @@ Libanon
 2. Januar
 1975
 
+16
+
 0.935.21
 
 Weltorganisation für Tourismus. Statuten
@@ -1023,10 +1016,9 @@ Weltorganisation für Tourismus. Statuten
 Vertragsstaaten
 
 Ratifikation
+Nachfolgeerklärung (N)
 
 Inkrafttreten
-
-Nachfolgeerklärung (N)
 
 Liberia
 Libyen
@@ -1069,7 +1061,9 @@ Peru
 Philippinen
 Polen
 Portugal
-Madeira a
+Madeiraa
+Ruanda
+Rumänien
 
 14. Oktober
 2011
@@ -1192,6 +1186,9 @@ Madeira a
 1976
 11. November 1976
 21. November 1994
+6. Juni
+1975
+13. September 1974
 
 5. September 1979
 5. September 1979
@@ -1217,22 +1214,23 @@ Madeira a
 11. November 1976
 21. Oktober
 1995
-
+6. Juni
+1975
+2. Januar
+1975
 17
 
 0.935.21
 
-Vertragsstaaten
-
 Dienstleistungsgewerbe
 
-Inkrafttreten
+Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung (N)
 
-Ruanda
-Rumänien
+Inkrafttreten
+
 Russland
 Sambia
 Samoa
@@ -1272,13 +1270,9 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Staaten
-Puerto Rico a
+Puerto Ricoa
+Vietnam
 
-18
-
-6. Juni
-1975
-13. September 1974
 29. Dezember 1975
 31. August
 1973
@@ -1340,10 +1334,6 @@ Puerto Rico a
 20. Juni
 1974
 
-6. Juni
-1975
-2. Januar
-1975
 29. Dezember 1975
 2. Januar
 1975
@@ -1413,12 +1403,16 @@ Puerto Rico a
 1975
 
 20. Mai
+26. März
 
 20. Mai
+2002
+17. September 1981
+
+18
 
 2002
-
-2002
+1981
 
 0.935.21
 
@@ -1427,28 +1421,25 @@ Weltorganisation für Tourismus. Statuten
 Vertragsstaaten
 
 Ratifikation
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Nachfolgeerklärung (N)
-
-Vietnam
 Zentralafrikanische Republik
 Zypern
+
+29. September 1995
+4. September 1974
+
+21. Oktober
+12. Januar
+
 a
 b
 c
 d
 
-26. März
-1981
-29. September 1995
-4. September 1974
-
-17. September 1981
-21. Oktober
 1995
-12. Januar
 1975
 
 Assoziiertes Mitglied nach Art. 6 Abs. 2

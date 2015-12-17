@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuti del 27 settembre 1970 dell'Organizzazione mondiale del turismo (OMT) (con All.)"
 short: "OMT"
 lang: "it"
-version: "2008-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20080618/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20080618-it-pdf-a.pdf"
+version: "2015-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20151218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20151218-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -480,8 +480,9 @@ Organizzazione mondiale del turismo. Statuti
 0.935.21
 
 Lingue ed interpretazione
-Art. 383
-Le lingue ufficiali dell’Organizzazione sono il francese, l’inglese, l’arabo, lo spagnolo e il russo.
+Art. 38
+Le lingue ufficiali dell’Organizzazione sono il francese, l’inglese, lo spagnolo e il
+russo.
 Art. 39
 I testi francese, inglese, spagnolo e russo dei presenti Statuti fanno parimente fede.
 
@@ -507,10 +508,8 @@ gruppi di territori non responsabili delle loro relazioni esterne ma i cui organ
 nazionali del turismo erano Membri effettivi dell’UIOUT al momento dell’accettazione dei presenti Statuti, e che, conseguentemente, hanno diritto alla qualità di
 Membro associato e hanno accettato i presenti Statuti con riserva d’approvazione da
 parte dello Stato che assume la responsabilità delle loro relazioni esterne, possono
-3
-
-Nuovo testo giusta la mod. dell’OMT del 25 set. 1979, in vigore dal 18 giu. 2008
-(RU 2017 3395).
+partecipare alle attività dell’Organizzazione beneficiando dei diritti e degli obblighi
+inerenti alla qualità di Membro associato.
 
 11
 
@@ -518,8 +517,6 @@ Nuovo testo giusta la mod. dell’OMT del 25 set. 1979, in vigore dal 18 giu. 20
 
 Servizi
 
-partecipare alle attività dell’Organizzazione beneficiando dei diritti e degli obblighi
-inerenti alla qualità di Membro associato.
 Art. 44
 A contare dall’entrata in vigore dei presenti Statuti, i diritti e gli obblighi
 dell’UIOUT sono devoluti all’Organizzazione.
@@ -532,17 +529,14 @@ Il Presidente
 dell’Assemblea generale straordinaria,
 Presidente dell’Unione internazionale
 degli organismi ufficiali del turismo:
+Georges Faddoul
+
+12
 
 Il Segretario generale
 dell’Unione internazionale
-degli organismi ufficiali
-del turismo:
-
-Georges Faddoul
-
+degli organismi ufficiali del turismo:
 Robert C. Lonati
-
-12
 
 Organizzazione mondiale del turismo. Statuti
 
@@ -613,23 +607,20 @@ Il Presidente
 dell’Assemblea generale straordinaria,
 Presidente dell’Unione internazionale
 degli organismi ufficiali del turismo:
+Georges Faddoul
+
+14
 
 Il Segretario generale
 dell’Unione internazionale
-degli organismi ufficiali
-del turismo:
-
-Georges Faddoul
-
+degli organismi ufficiali del turismo:
 Robert C. Lonati
-
-14
 
 0.935.21
 
 Organizzazione mondiale del turismo. Statuti
 
-Campo d’applicazione il 18 dicembre 20154
+Campo d’applicazione il 18 dicembre 20153
 Stati partecipanti
 
 Ratifica
@@ -826,7 +817,7 @@ Macao a c
 1999
 1981
 
-4
+3
 
 Entrata in vigore
 
