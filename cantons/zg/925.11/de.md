@@ -1,23 +1,23 @@
 ---
 jurisdiction: "ZG"
 number: "925.11"
-title: "Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz"
+title: "Vollziehungsverordnung zum Tierseuchengesetz"
 lang: "de"
-version: "2013-05-18"
-source: "https://bgs.zg.ch/api/de/texts_of_law/925.11/versions/1156/show_as_json"
+version: "2015-12-19"
+source: "https://bgs.zg.ch/api/de/texts_of_law/925.11/versions/1516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19997"
 format: "lexwork"
 ---
 
 925.11
 
-Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz
+Vollziehungsverordnung zum Tierseuchengesetz \*
 
-Vom 21. November 1989 (Stand 18. Mai 2013)
+Vom 21. November 1989 (Stand 19. Dezember 2015)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf Art. 59 des eidgenössischen Tierseuchengesetzes (TSG) vom 1. Juli 1966[^1], die eidgenössische Tierseuchenverordnung (TSV) vom 27. Juni 1995[^2] sowie § 32 der interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) vom 13. September 1943[^3],
+gestützt auf Art. 59 des Tierseuchengesetzes (TSG) vom 1. Juli 1966[^1] sowie die Tierseuchenverordnung (TSV) vom 27. Juni 1995[^2], \*
 
 beschliesst:
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Organe
 
-<sup>1</sup> Das Tierseuchengesetz vom 1. Juli 1966 und die eidgenössische Tierseuchenverordnung vom 27. Juni 1995 werden durch folgende Organe vollzogen: \*
+<sup>1</sup> Das Tierseuchengesetz vom 1. Juli 1966 und die Tierseuchenverordnung vom 27. Juni 1995 werden durch folgende Organe vollzogen: \*
 
 - a) \* die Gesundheitsdirektion;
 - b) \* die Kantonstierärztin oder den Kantonstierarzt;
@@ -34,7 +34,7 @@ beschliesst:
 - e) \* die amtlichen Tierärztinnen und die amtlichen Tierärzte;
 - f) \* …
 - g) \* die Bieneninspektorin oder den Bieneninspektor;
-- h) ...[^4]
+- h) ...[^3]
 - i) \* …
 - k) \* den Gemeinderat;
 - l) \* die Polizei.
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt bestimmt auf Antrag der Tierhalterin oder des Tierhalters für jeden Rindviehbestand eine Kontrolltierärztin oder einen Kontrolltierarzt. Die Kontrolltierärztin oder der Kontrolltierarzt wird mit der Durchführung gewisser Aufgaben auf dem Gebiet der Tierseuchenbekämpfung beauftragt. \*
 
-<sup>2</sup> Er ernennt auch Kontrolltierärzte für Tierexporte.
+<sup>2</sup> Sie oder er ernennt auch Kontrolltierärztinnen und Kontrolltierärzte für Tierexporte. \*
 
 ###### § 5 Tierärztinnen und Tierärzte \*
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>2</sup> Die Bieneninspektorin oder der Bieneninspektor vollzieht unter der Leitung der Kantonstierärztin oder des Kantonstierarztes die Vorschriften zur Bekämpfung der Bienenkrankheiten. \*
 
-###### § 9 ...[^5]
+###### § 9 ...[^4]
 
 ###### § 10 \* …
 
@@ -87,9 +87,9 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Begleitdokumente gemäss Art. 12 TSV[^6] können bei den Kontrolltierärztinnen und Kontrolltierärzten bezogen werden. \*
+<sup>2</sup> Begleitdokumente gemäss Art. 12 TSV[^5] können bei den Kontrolltierärztinnen und Kontrolltierärzten bezogen werden. \*
 
-<sup>3</sup> Die Gebühren richten sich nach dem im Anhang festgelegten Tarif.
+<sup>3</sup> Die Begleitdokumente werden vom Veterinärdienst beschafft und den Kontrolltierärztinnen und Kontrolltierärzten zur Verfügung gestellt. Die Kosten werden aufgrund der aktuellen Druckkosten in Rechnung gestellt. Die Kontrolltierärztinnen und Kontrolltierärzte geben die Begleitdokumente zum Selbstkostenpreis ab. \*
 
 <sup>4</sup> … \*
 
@@ -115,7 +115,7 @@ beschliesst:
 
 <sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt ist die zuständige kantonale Stelle für den Vollzug der Vorschriften über den Viehhandel, einschliesslich der Erteilung und des Entzugs der Viehhandelspatente. \*
 
-<sup>3</sup> Die Gebühren richten sich nach dem im Anhang festgelegten Tarif.
+<sup>3</sup> … \*
 
 ###### § 17 Wanderschafherden
 
@@ -125,7 +125,7 @@ beschliesst:
 
 <sup>1</sup> Alle Hunde sind nach den Vorschriften der Tierseuchengesetzgebung des Bundes zu kennzeichnen und zu registrieren.
 
-<sup>2</sup> Melde- und Registrierungsstelle für die mit der Kennzeichnung erhobenen Daten ist die Animal Identity Service AG (ANIS).
+<sup>2</sup> Die Gesundheitsdirektion bezeichnet die Stelle, welche die mit der Kennzeichnung von Hunden erhobenen Daten in der zentralen Datenbank erfasst. Sie kann Dritte damit beauftragen. \*
 
 ###### § 18a \* Zugriffsberechtigungen
 
@@ -135,13 +135,7 @@ beschliesst:
 
 <sup>3</sup> Kostenlosen Zugang zur Datenbank für die Abfrage von einzelnen Kennzeichnungsnummern erhalten die Kantonstierärztin oder der Kantonstierarzt, das Amt für Wald und Wild, die im Kanton tätigen Tierärztinnen und Tierärzte, die Polizeidienststellen, die Einwohnergemeinden und die kantonale Meldestelle für Findeltiere. \*
 
-###### § 18b \* Gebühren
-
-<sup>1</sup> Die Kosten für die Kennzeichnung und die Registrierung trägt die Hundehalterin oder der Hundehalter.
-
-<sup>2</sup> Die Tierärztin oder der Tierarzt stellt der Halterin oder dem Halter die Registrierungsgebühr zusammen mit den Kosten der Kennzeichnung des Hundes in Rechnung. Die Registrierungsgebühr ist an die ANIS zu überweisen.
-
-<sup>3</sup> Die ANIS kann für telefonische Auskünfte an Hundehalterinnen und Hundehalter sowie andere Private ausserhalb der Bürozeiten eine gebührenpflichtige Telefonnummer betreiben (max. Fr. 1.50 in der Minute).
+###### § 18b \* …
 
 ###### § 19 Schlachtanlagen
 
@@ -157,7 +151,7 @@ beschliesst:
 
 <sup>4</sup> Der Kanton verrechnet den Gemeinden die Kosten der Tierkörperbeseitigung. Die Gemeinden können ihre Kosten auf den Verursacher überwälzen.
 
-<sup>5</sup> Die Kosten der Tierkörperbeseitigung bei Tierverlusten gemäss Art. 32 Abs. 1 TSG[^7] trägt der Kanton. \*
+<sup>5</sup> Die Kosten der Tierkörperbeseitigung bei Tierverlusten gemäss Art. 32 Abs. 1 TSG[^6] trägt der Kanton. \*
 
 ###### § 21 \* …
 
@@ -183,7 +177,23 @@ beschliesst:
 
 ###### § 26 Entschädigung für Tierverluste
 
-<sup>1</sup> Tierverluste, die auf eine in der eidgenössischen Tierseuchengesetzgebung bezeichnete Tierseuche zurückzuführen sind, werden gemäss den Bestimmungen der Gesetzgebung über den Entschädigungsfonds für Tierverluste[^8] entschädigt. \*
+<sup>1</sup> Tierverluste, die auf eine in der eidgenössischen Tierseuchengesetzgebung bezeichnete Tierseuche zurückzuführen sind, werden gemäss den Bestimmungen der Gesetzgebung über den Entschädigungsfonds für Tierverluste[^7] entschädigt. \*
+
+# 3a. Gebühren \*
+
+###### § 26a \*
+
+<sup>1</sup> Die Gebühr für das Viehhandelspatent beträgt Fr. 210.– pro Kalenderjahr.
+
+<sup>2</sup> Die Gesundheitsdirektion legt die Höhe der Gebühr für die Registrierung von Hunden fest. Diese beträgt höchstens Fr. 30.–.
+
+<sup>3</sup> Für die Ausstellung nachstehender Bewilligungen werden folgende Gebühren erhoben:
+
+- a) Bewilligung zur Durchführung der künstlichen Besamung:
+  -  bei Rindern: Fr. 50.–;
+  -  bei Schweinen: Fr. 30.–;
+- b) Bewilligung zum Treiben einer Wanderschafherde: Fr. 30.–;
+- c) weitere Bewilligungen auf dem Gebiet der Tierseuchenbekämpfung: nach Aufwand Fr. 30.– bis Fr. 200.–.
 
 # 4. Straf-, Rechtsschutz- und Schlussbestimmungen
 
@@ -195,19 +205,19 @@ beschliesst:
 
 ###### § 28 Zustellung der Urteile
 
-<sup>1</sup> Sämtliche im Kanton Zug in Anwendung des Tierseuchengesetzes ergangenen Urteile, Strafentscheide der Gerichtsbehörde und Einstellungsbeschlüsse sind der Bundesanwaltschaft[^9] und der Gesundheitsdirektion zuzustellen. \*
+<sup>1</sup> Sämtliche im Kanton Zug in Anwendung des Tierseuchengesetzes ergangenen Urteile, Strafentscheide der Gerichtsbehörde und Einstellungsbeschlüsse sind der Bundesanwaltschaft[^8] und der Gesundheitsdirektion zuzustellen. \*
 
 ###### § 29 Rechtsschutz
 
 <sup>1</sup> Gegen Verfügungen der Organe der Tierseuchenbekämpfung kann innert 20 Tagen seit der Zustellung bei der verfügenden Stelle schriftlich Einsprache erhoben werden.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^10].
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^9].
 
 ###### § 30 Inkrafttreten, Aufhebung bisherigen Rechts
 
 <sup>1</sup> Diese Vollziehungsverordnung tritt nach Genehmigung durch den Bundesrat auf den 1. Januar 1990 in Kraft.
 
-<sup>2</sup> Auf diesen Zeitpunkt werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die kantonale Vollziehungsverordnung über die Bekämpfung von Tierseuchen vom 6. Dezember 1968[^11] mit den bisherigen Änderungen vom 1. März 1976[^12], 3. Januar 1978[^13] und 14. November 1978[^14] sowie die Verordnung über die Bekämpfung von Bienenseuchen vom 10. Januar 1961[^15].
+<sup>2</sup> Auf diesen Zeitpunkt werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die kantonale Vollziehungsverordnung über die Bekämpfung von Tierseuchen vom 6. Dezember 1968[^10] mit den bisherigen Änderungen vom 1. März 1976[^11], 3. Januar 1978[^12] und 14. November 1978[^13] sowie die Verordnung über die Bekämpfung von Bienenseuchen vom 10. Januar 1961[^14].
 
 Vom Schweizerischen Bundesrat genehmigt am 29. Januar 1990
 
@@ -287,13 +297,26 @@ GS 23, 467
 | 14.05.2013 | 18.05.2013 | § 25 Abs. 4 | geändert | GS 2013/019 |
 | 14.05.2013 | 18.05.2013 | § 26 Abs. 1 | geändert | GS 2013/019 |
 | 14.05.2013 | 18.05.2013 | § 28 Abs. 1 | geändert | GS 2013/019 |
+| 15.12.2015 | 19.12.2015 | Erlasstitel | geändert | GS 2015/068 |
+| 15.12.2015 | 19.12.2015 | Ingress | geändert | GS 2015/068 |
+| 15.12.2015 | 19.12.2015 | § 1 Abs. 1 | geändert | GS 2015/068 |
+| 15.12.2015 | 19.12.2015 | § 4 Abs. 2 | geändert | GS 2015/068 |
+| 15.12.2015 | 19.12.2015 | § 13 Abs. 3 | geändert | GS 2015/068 |
+| 15.12.2015 | 19.12.2015 | § 16 Abs. 3 | aufgehoben | GS 2015/068 |
+| 15.12.2015 | 19.12.2015 | § 18 Abs. 2 | geändert | GS 2015/068 |
+| 15.12.2015 | 19.12.2015 | § 18b | aufgehoben | GS 2015/068 |
+| 15.12.2015 | 19.12.2015 | Titel 3a. | eingefügt | GS 2015/068 |
+| 15.12.2015 | 19.12.2015 | § 26a | eingefügt | GS 2015/068 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.11.1989 | 01.01.1990 | Erstfassung | GS 23, 467 |
+| Erlasstitel | 15.12.2015 | 19.12.2015 | geändert | GS 2015/068 |
+| Ingress | 15.12.2015 | 19.12.2015 | geändert | GS 2015/068 |
 | § 1 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 1 Abs. 1 | 15.12.2015 | 19.12.2015 | geändert | GS 2015/068 |
 | § 1 Abs. 1, a) | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 1 Abs. 1, a) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 1 Abs. 1, b) | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
@@ -311,6 +334,7 @@ GS 23, 467
 | § 3 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 4 | 14.05.2013 | 18.05.2013 | Titel geändert | GS 2013/019 |
 | § 4 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 4 Abs. 2 | 15.12.2015 | 19.12.2015 | geändert | GS 2015/068 |
 | § 5 | 14.05.2013 | 18.05.2013 | Titel geändert | GS 2013/019 |
 | § 5 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 6 | 14.05.2013 | 18.05.2013 | Titel geändert | GS 2013/019 |
@@ -329,6 +353,7 @@ GS 23, 467
 | § 13 Abs. 1 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
 | § 13 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 13 Abs. 2 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 13 Abs. 3 | 15.12.2015 | 19.12.2015 | geändert | GS 2015/068 |
 | § 13 Abs. 4 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
 | § 14 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 14 Abs. 2 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
@@ -337,8 +362,10 @@ GS 23, 467
 | § 15 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 16 Abs. 1 | 14.05.2013 | 18.05.2013 | aufgehoben | GS 2013/019 |
 | § 16 Abs. 2 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| § 16 Abs. 3 | 15.12.2015 | 19.12.2015 | aufgehoben | GS 2015/068 |
 | § 17 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 18 | 28.11.2006 | 01.01.2007 | totalrevidiert | GS 28, 873 |
+| § 18 Abs. 2 | 15.12.2015 | 19.12.2015 | geändert | GS 2015/068 |
 | § 18a | 28.11.2006 | 01.01.2007 | eingefügt | GS 28, 873 |
 | § 18a Abs. 2 | 11.11.2008 | 01.01.2009 | geändert | GS 29, 961 |
 | § 18a Abs. 2 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
@@ -346,6 +373,7 @@ GS 23, 467
 | § 18a Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 18a Abs. 3 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 18b | 28.11.2006 | 01.01.2007 | eingefügt | GS 28, 873 |
+| § 18b | 15.12.2015 | 19.12.2015 | aufgehoben | GS 2015/068 |
 | § 19 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 20 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 20 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
@@ -360,21 +388,22 @@ GS 23, 467
 | § 25 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 25 Abs. 4 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 | § 26 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
+| Titel 3a. | 15.12.2015 | 19.12.2015 | eingefügt | GS 2015/068 |
+| § 26a | 15.12.2015 | 19.12.2015 | eingefügt | GS 2015/068 |
 | § 27 Abs. 2 | 14.12.2010 | 01.01.2011 | aufgehoben | GS 30, 801 |
 | § 28 Abs. 1 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/019 |
 
 [^1]: SR 916.40
 [^2]: SR 916.401
-[^3]: BGS 925.21
+[^3]: Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
 [^4]: Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
-[^5]: Obsolet; die Funktion eines kantonalen Desinfektors gibt es nicht mehr.
-[^6]: SR 916.401
-[^7]: SR 916.40
-[^8]: BGS 925.16
-[^9]: SR 312.3
-[^10]: BGS 162.1
-[^11]: GS 19, 523
-[^12]: GS 20, 643
-[^13]: GS 21, 111
-[^14]: GS 21, 211
-[^15]: GS 18, 157
+[^5]: SR 916.401
+[^6]: SR 916.40
+[^7]: BGS 925.16
+[^8]: SR 312.3
+[^9]: BGS 162.1
+[^10]: GS 19, 523
+[^11]: GS 20, 643
+[^12]: GS 21, 111
+[^13]: GS 21, 211
+[^14]: GS 18, 157
