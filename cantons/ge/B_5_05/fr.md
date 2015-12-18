@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/174236/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/174237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -261,12 +261,14 @@ Art. 30(9) Recours contre une sanction disciplinaire
 1 Le membre du personnel qui fait l’objet d’un blâme peut porter l’affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d’Etat chargé du département ou la direction
 générale de l’établissement.
 2 Le membre du personnel qui fait l’objet d’une sanction disciplinaire peut recourir à la chambre administrative de la Cour de justice (21).
-3 En cas de révocation, l'article 31 s'applique, sauf si la chambre administrative de la Cour de justice (21) constate l'absence de violation des devoirs de service.
 Art. 31 Recours contre une décision de résiliation des rapports de service
 1 Peut recourir à la chambre administrative de la Cour de justice (21) pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés.
-2 Si la chambre administrative de la Cour de justice (21) retient que la résiliation des rapports de service est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.
-3 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (21) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et
-supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant un employé, l'indemnité ne peut être supérieure à 6 mois.(9)
+2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la
+réintégration.(25)
+3 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. (25)
+4 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être
+inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l’exclusion de tout autre élément de rémunération; concernant un employé, l’indemnité ne peut être supérieure à 6
+mois.(25)
 Art. 31A(1) Recours en matière de certificat de travail
 Tout membre du personnel peut recourir à la chambre administrative de la Cour de justice (21) contre les décisions relatives à un certificat de travail le concernant.
 Art. 32 Procédure
@@ -367,6 +369,8 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 29.08.2013
 24. n.t. : 1/1a
 23.01.2015
+25. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3
+16.10.2015
 
 01.01.2000
 16.08.2001
@@ -396,3 +400,4 @@ Modifications :
 01.01.2012
 01.04.2014
 21.03.2015
+19.12.2015
