@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178707/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/178708/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31732"
 format: "pdf"
 ---
@@ -58,11 +58,10 @@ c) le pharmacien cantonal.
 concernée par l'affaire en cause.
 6 Pour les affaires vétérinaires, le vétérinaire cantonal assiste aux séances, sans droit de vote.
 Art. 4 Nomination
-1 Les membres de la commission de surveillance sont nommés pour une période de 4 ans. (6)
-2 Le président et les membres visés par l'article 3, alinéas 3 et 4, de la présente loi sont nommés par le Conseil d'Etat, à l'exception des membres visés à l'article 3, alinéa 3, lettre i, qui
-sont nommés par le Grand Conseil.(6)
-3 Deux des membres visés à l'article 3, alinéa 3, lettres a à c, doivent être choisis hors des établissements publics médicaux. (6)
-4 Simultanément à la nomination des membres, il est procédé à la désignation d'un nombre égal de suppléants, choisis selon les mêmes règles.
+1 Le président et les membres visés par l'article 3, alinéas 3 et 4, de la présente loi sont nommés par le Conseil d'Etat, à l'exception des membres visés à l'article 3, alinéa 3, lettre i, qui
+sont nommés par le Grand Conseil.(9)
+2 Deux des membres visés à l'article 3, alinéa 3, lettres a à c, doivent être choisis hors des établissements publics médicaux. (9)
+3 Simultanément à la nomination des membres, il est procédé à la désignation d'un nombre égal de suppléants, choisis selon les mêmes règles. (9)
 Art. 5 Suppléance
 En cas d'empêchement durable ou de récusation, les membres titulaires de la commission de surveillance sont remplacés par un suppléant.
 Art. 6 Greffe
@@ -177,8 +176,8 @@ Art. 22 Recours
 justice(5), laquelle a accès au dossier médical du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles elle a
 ainsi accès.(2)
 2 Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions administratives prononcées par la commission de surveillance.
-
 3 Lorsque la commission de surveillance a statué dans le cadre d’un concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de
+
 santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, la chambre administrative de la Cour de justice (5) doit
 inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2)
 [Art. 23, 24, 25, 26, 27, 28, 29, 30] (6)
@@ -231,9 +230,11 @@ Entrée en vigueur
 
 14.03.2014
 15.05.2014
+15.10.2015
 
 10.05.2014
 15.05.2014
+19.12.2015
 
 Modifications :
 1. n.t. : 7/1b, 19
@@ -247,3 +248,4 @@ n.t. : 1/2b, 3, 4/1, 4/2, 4/3, 7/1a, 7/1c, 7/2, 7/4, 12, 16/5, 18/1, 18/4, 20/2;
 a. : 1/3, 7/1c, 7/1d, 7/1e, 7/1f ( d. : 7/1g >> 7/1c), 10/2d, 18/2d, chap. V du titre III, 23, 24, 25, 26, 27, 28, 29, 30
 7. n.t. : 10/1, 10/3
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+9. a. : 4/1 (d. : 4/2-4 >> 4/1-3)
