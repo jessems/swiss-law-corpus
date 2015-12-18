@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/170878/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/170879/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -507,7 +507,7 @@ d) le legs fait par un maître à son domestique, à concurrence de 1 000 F.
 Art. 110A(19) Exonération de certaines successions d’étrangers
 1 Les successions des étrangers à la Suisse, qui n’y sont pas nés, n’y exercent pas et n’y ont jamais exercé d’activité lucrative, ouvertes dans le canton dès le 1 er janvier 1937, sont
 exonérées de tous droits de mutation pour les successibles de la première et de la seconde catégorie (héritiers en ligne directe et époux sans enfants).
-2 L’exonération n’est accordée que pour autant que le conjoint réalise lui-même les conditions prévues par l’alinéa précédent.
+2 L’exonération n’est accordée que pour autant que le conjoint réalise lui‑même les conditions prévues par l’alinéa précédent.
 3 L’exonération ne s’applique pas aux immeubles sis dans le canton.
 Art. 111 (244)
 
@@ -526,7 +526,7 @@ Donataire héritier du donateur
 3 De même, lorsque le donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le
 legs mais, dans ce cas, sous déduction des charges qui peuvent avoir été antérieurement imposées au donataire.
 4 Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations antérieures pour le calcul des droits, quand il s’est écoulé un délai de plus de
-dix ans depuis la dernière donation.
+10 ans depuis la dernière donation.
 Art. 114 Donation par contrat de mariage
 Dans toute donation faite par contrat de mariage aux futurs époux ou à l’un d’eux, il n’est dû que le demi-droit.
 Art. 115 Donation en cas de survie
@@ -1472,8 +1472,9 @@ La taxe professionnelle communale de chaque contribuable est établie sur la bas
 immeubles, locaux et terrains qu’il occupe professionnellement et à l’effectif annuel des personnes travaillant dans son entreprise.
 Art. 303 (150) Répartition des éléments de taxation
 1 La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour chaque commune sur les éléments de taxation afférents à chacune d’elles.
-2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. La décision du département peut
-faire l’objet d’un recours au Tribunal administratif de première instance(236), conformément à l’article 315. (226)
+2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. Le contribuable ou l'autorité de
+taxation peuvent recourir au Tribunal administratif de première instance contre la décision du département, dans les 30 jours dès sa notification conformément aux articles 44 à 52 de la
+loi de procédure fiscale, du 4 octobre 2001.(245)
 Art. 303A(150) Double imposition
 Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une commune genevoise exerce également son activité dans d’autres cantons ou à l’étranger, par
 l’intermédiaire d’un siège, d’un établissement stable ou d’une autre forme de base d’activité, telle que décrite à l’article 301, alinéa 1, lettre e, les éléments de taxation directement
@@ -1527,7 +1528,6 @@ Art. 307B(150) Calcul des coefficients sur le chiffre des affaires
 Principes
 
 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en
-
 considération.
 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans.
 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des
@@ -1612,39 +1612,22 @@ Art. 311 (150) Autorité de taxation
 2 Cette autorité peut déléguer sa fonction à un adjoint du maire ou à un service municipal placé sous sa responsabilité.
 3 Cependant, elle ne peut déléguer sa compétence d’accorder des remises de taxe professionnelle communale au sens de l’article 317 ainsi que des allégements fiscaux au sens de
 l’article 310C.
-Art. 312 (150) Commission de réclamation
-1 Il est institué dans chaque commune une commission chargée de connaître des réclamations sur les bordereaux de taxe professionnelle communale.
-2 Les membres de l’autorité de taxation ne peuvent faire partie de la commission de réclamation.
-3 Cette commission est composée de :
-a) 9 membres pour les communes de plus de 10 000 habitants;
-b) 5 membres pour les autres communes.
-4 Le mode de nomination des commissaires est le suivant :
-a) dans les communes de plus de 10 000 habitants, 2 membres sont nommés par le Conseil d’Etat, 2 par le conseil administratif et 5 par le conseil municipal;
-b) dans les autres communes, 1 membre est nommé par le Conseil d’Etat, 1 par le conseil administratif ou le maire et ses adjoints et 3 par le conseil municipal.
-
-5 Les commissaires peuvent être pris en dehors de ces autorités, mais ils doivent être choisis parmi les citoyens éligibles au conseil municipal. Le mandat de celui qui cesse d’être
-éligible dans la commune prend fin après un délai de 3 mois.
-6 Les membres désignent leur président et leur secrétaire lors de leur première séance. (234)
-7 Il est pourvu aux vacances qui peuvent survenir. Le commissaire nommé en remplacement d’un autre n’est élu que pour la période pendant laquelle le membre qu’il remplace devait
-exercer ses fonctions.
+Art. 312 (245)
 Art. 313 (150) Secret fiscal et devoirs de fonction
 1 Les membres de l’autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de remplir leurs fonctions avec zèle et impartialité et de garder
 le secret le plus absolu sur toutes les déclarations, documents, opérations et communications dont ils ont eu connaissance.
 2 Toutefois, l’autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à l’application de la loi sur le tourisme, du 24 juin 1993, respectivement et
 exclusivement au personnel de l’autorité de perception des taxes de séjour et de tourisme.(181)
-3 Les membres de la commission de réclamation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de garder le secret le plus absolu sur toutes les
-déclarations et communications dont ils ont eu connaissance, ainsi que sur leurs délibérations.(181)
-4 Tout membre de la commission de réclamation qui enfreint le secret peut être révoqué de ses fonctions par le Conseil d’Etat et n’est pas rééligible. (181)
+
 Art. 314 (150) Réclamation
 1 Tout contribuable peut présenter une réclamation au sujet de sa taxation.
-2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation à l’intention de la commission de réclamation, dans un délai de 30 jours à compter de la réception
-des bordereaux de taxe professionnelle communale, sous peine de forclusion.
-3 L’autorité de taxation soumet les réclamations à la commission qui se prononce à la majorité absolue des membres présents. Ses décisions sont immédiatement transmises au
-département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale.
-4 Il doit être tenu un procès-verbal des délibérations et des décisions prises lors de chaque séance.
+2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation, dans un délai de 30 jours à compter de la réception des bordereaux de taxe professionnelle
+communale, sous peine de forclusion. (245)
+3 L’autorité de taxation se prononce sur la réclamation. Ses décisions sont immédiatement transmises au département lorsque celui-ci est chargé du recouvrement de la taxe
+professionnelle communale.(245)
 Art. 315 (226) Recours au Tribunal administratif de première instance (236)
-1 Le contribuable ou l’autorité de taxation peuvent recourir au Tribunal administratif de première instance (236) contre la décision de la commission de réclamation, dans les 30 jours
-dès sa notification et comme il est prévu aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001.
+1 Le contribuable peut recourir au Tribunal administratif de première instance contre la décision sur réclamation de l'autorité de taxation, dans les 30 jours dès sa notification
+conformémentaux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001. (245)
 2 Sur leur demande, le Tribunal administratif de première instance (236) doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune
 intéressée.
 3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal administratif de première instance (236), ils ne peuvent être
@@ -1668,9 +1651,8 @@ Art. 318A(150) Recouvrement par le canton
 1 Lorsque le département procède au recouvrement de la taxe professionnelle communale, les communes concernées lui fournissent à cet effet leur rôle définitif et les montants des
 bordereaux à percevoir.
 2 En fin d’année, le département remet à ces communes le détail du compte de chaque contribuable.
-Art. 318B(150) Frais
-Les frais occasionnés par la tenue du rôle des contribuables, leur taxation et la perception de la taxe professionnelle communale, ainsi que par l’organisation et le fonctionnement des
-commissions de réclamation, sont à la charge des communes.
+Art. 318B(245) Frais
+Les frais occasionnés par la tenue du rôle des contribuables, leur taxation et la perception de la taxe professionnelle communale sont à la charge des communes.
 Art. 318C(225) Troisième partie de la loi
 L'article 370 de la présente loi ainsi que les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du
 26 juin 2008, et de la loi de procédure fiscale, du 4 octobre 2001, sont applicables directement ou par analogie à la taxe professionnelle communale.
@@ -1695,7 +1677,6 @@ Titre V(210)
 
 Titre VI Perception(225)
 [Art. 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A](225)
-
 [Art. 368, 369] (210)
 Art. 370 Répartition aux communes et frais à leur charge
 1 Les impôts, taxes et centimes additionnels perçus par l’Etat pour le compte des communes sont répartis entre celles-ci et l’Etat par le département conformément à la loi.
@@ -1709,6 +1690,7 @@ Titre VII Recouvrement d’avances
 Art. 372 Recouvrement d’avances
 1 Le recouvrement des frais faits par l’Etat, pour travaux exécutés d’office pour le compte de particuliers, en vertu des lois en vigueur, est poursuivi contre la partie d’après le mode fixé
 par le recouvrement des contributions directes.
+
 2 Les frais faits d'office par les communes pour l'entretien ou la correction des chemins privés sont privilégiés sur l'immeuble et recouvrés conformément à l'article 36 de la loi relative à
 la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008.(225)
 
@@ -1777,7 +1759,6 @@ Art. 391 (237) Autorité de taxation et de perception
 L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances, soit pour lui l'administration fiscale cantonale.
 Art. 392 (237) Principes
 1 Le détenteur de chien (ci-après : détenteur) au sens de la loi sur les chiens, du 18 mars 2011, domicilié dans le canton, est soumis à un impôt annuel.
-
 2 L'impôt est dû à compter du trimestre dans lequel le chien atteint l'âge de 6 mois et pour autant que la détention ait duré au moins un trimestre durant l'année.
 3 Lorsque la détention du chien prend fin en cours d'exercice, il est accordé un remboursement correspondant aux trimestres restant à courir, tout trimestre entamé restant dû.
 4 Les centimes additionnels communaux, ainsi que les taxes destinées à lutter contre les épizooties, au sens de la loi sur le fonds cantonal des épizooties, du 18 juin 1938, et à la
@@ -1793,6 +1774,7 @@ Art. 394 (237) Exonérations
 1 Sont exonérés de l'impôt :
 a) les détenteurs de chiens d'assistance aux handicapés;
 b) les personnes morales, reconnues d'utilité publique, actives dans la protection des animaux et ayant pour but l'accueil de chiens momentanément sans détenteur en vue de
+
 leur placement;
 c) les détenteurs de chiens utilitaires affectés à des tâches militaires, de police, de douanes, de garde des frontières, de garde de l'environnement et de sauvetage.
 2 Sont réservés les privilèges fiscaux accordés en vertu de l'article 2, alinéa 2, de la loi fédérale sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières
@@ -1851,7 +1833,6 @@ Art. 415 (209) Voitures de tourisme
 1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur
 calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230)
 2 Le barème est le suivant :
-
 a) jusqu’à 31 kW
 
 165 F
@@ -1877,9 +1858,10 @@ détenteur du véhicule d’amener la preuve de la puissance inférieure de son 
 4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa –
 un coefficient multiplicateur selon le barème suivant :
 émissions de CO2
-a)
 
 coefficient-multiplicateur bonus/malus
+
+a)
 
 ≤ 120 g/km
 
@@ -1996,6 +1978,7 @@ Art. 425 Divisibilité
 au montant afférent à 30 jours. De même, il n’est pas accordé de dégrèvement d’un montant inférieur à celui de l’impôt dû pour 30 jours.
 2 (228)
 3 L’article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
+
 Art. 426 (209) Exonération
 1 Sont exonérés de l’impôt les véhicules immatriculés au nom de la Confédération et de l’Etat.
 2 Le Conseil d’Etat a la faculté d’exonérer de tout ou en partie de l’impôt :
@@ -2095,6 +2078,7 @@ Art. 435 (115) Exemption, réduction de l’impôt
 1 Sont exemptés de l’impôt les bateaux dont le détenteur est une autorité fédérale, cantonale ou communale, ainsi que ceux des sociétés de sauvetage reconnues.
 2 Les bateaux de location et ceux servant au transport professionnel de personnes bénéficient d’une réduction de 50%.
 Art. 436 (209) Non-paiement de l’impôt
+
 1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de
 5% est dû dès l’échéance du rappel.
 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, la direction générale des véhicules (243) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police,
@@ -2150,10 +2134,13 @@ la dernière augmentation légale ultérieure du montant de la contribution en c
 
 5e partie(234) Dispositions finales et transitoires
 Art. 459 (234) Dispositions transitoires
-
-Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en vigueur de la présente modification restent en fonction jusqu’au 31 mai
+1 Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en vigueur de la présente modification restent en fonction jusqu’au 31 mai
 2011. Le mandat suivant court du 1er juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce qui est prévu par l’article 2, alinéa
 2, de la loi sur les commissions officielles, du 18 septembre 2009.
+Modification du 15 octobre 2015
+
+2 Les commissions de réclamation en matière de taxe professionnelle communale sont dissoutes de plein droit dès l'entrée en vigueur de la loi 11458. Les réclamations pendantes
+devant ces commissions et formées avant son entrée en vigueur sont transmises d'office aux autorités de taxation en matière de taxe professionnelle communale.(245)
 
 Extrait des dispositions transitoires de la modification du 16 octobre 1986
 Art. 4 Dispositions transitoires
@@ -2841,6 +2828,9 @@ a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 242. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2)
 243. n.t. : rectification selon 7C/1, B 2 05 (266, 404, 424, 429/2, 436/2)
 244. n.t. : 112; a. : 111, 122, 127
+245. n. : 459/2;
+n.t. : 303/2, 314/2, 314/3, 315/1, 318B;
+a. : 312, 313/3, 313/4, 314/4
 
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
@@ -2848,3 +2838,4 @@ a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 04.03.2013 04.03.2013
 15.05.2014 15.05.2014
 23.01.2015 21.03.2015
+15.10.2015 19.12.2015
