@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05"
 title: "Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2008-06-24"
-source: "https://www.lexfind.ch/tolv/173268/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/173269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31224"
 format: "pdf"
 ---
@@ -47,9 +47,14 @@ g) du commandant des sapeurs-pompiers professionnels de la Ville de Genève;
 h) du président de la Fédération des corps de sapeurs-pompiers (ci-après : fédération);
 i) le chef du service de sécurité de l’aéroport;
 j) le chef du service de sécurité et salubrité des constructions.
-Art. 5 Mission
+Art. 5 Mission générale(6)
 La commission donne son avis sur les orientations générales de l’Etat et des communes sur les projets de construction, les problèmes techniques et l’organisation de la prévention et
 de la défense.
+Art. 5A (6) Mission particulière
+1 La commission, en composition restreinte, est également chargée d’examiner les projets de budgets de fonctionnement et d’investissement du service d’incendie et de secours de la
+Ville de Genève et d’adresser un rapport à l’Association des communes genevoises, au Conseil administratif de la Ville de Genève et au département.
+2 Les représentants désignés à l'article 4, alinéa 2, lettres c, d, f, g et h, font partie de cette composition restreinte.
+3 La présidence est assumée par un des représentants de l'Association des communes genevoises.
 Art. 6 Autorités compétentes
 1 Les communes sont compétentes pour prendre les mesures de défense contre les sinistres sur leur territoire sous réserve des compétences dévolues à d’autres autorités.
 Délégation
@@ -92,6 +97,7 @@ Les services de défense du canton comprennent :
 a) un service permanent formé de sapeurs-pompiers professionnels capables d’intervenir 24 heures sur 24, soit le service d’incendie et de secours;
 b) des corps de sapeurs-pompiers volontaires communaux non permanents;
 c) le service de sécurité de l’aéroport, dont les missions prioritaires sont fixées par les normes internationales et par la législation fédérale en la matière.
+
 Art. 13 Service de défense des entreprises
 1 Le département peut exiger des entreprises présentant des risques qu’elles organisent un service de défense interne.
 Equipements et matériels
@@ -99,7 +105,6 @@ Equipements et matériels
 2 Ces entreprises acquièrent à leurs frais les équipements et les matériels nécessaires qui doivent en principe répondre aux normes édictées par le département.
 Art. 14 Missions
 1 Les services de défense, en collaboration avec les autres services, sont notamment chargés :
-
 a) du sauvetage des personnes, des animaux, des biens mobiliers et immobiliers, en cas de sinistre;
 b) des mesures propres à empêcher la propagation du feu ou d’autres substances dangereuses et les risques d’explosion;
 c) de l’extinction du feu;
@@ -136,12 +141,7 @@ g) conclut une assurance en responsabilité civile pour couvrir les dégâts év
 Art. 18 Participation financière
 1 La participation financière des communes aux frais de fonctionnement et aux investissements du service d’incendie et de secours est fixée conventionnellement. (4)
 2 L’Etat peut participer financièrement à l’équipement et à l’instruction des corps de sapeurs-pompiers.
-Art. 19 Commission technique et financière
-1 Il est créé, sous la présidence d’un représentant de l’Association des communes genevoises, une commission technique et financière comprenant 2 représentants des communes et
-un représentant de la Ville de Genève, l’inspecteur cantonal du service du feu, le commandant des sapeurs-pompiers professionnels de la Ville de Genève et un représentant de la
-fédération.
-2 La commission est chargée d’examiner les projets de budgets de fonctionnement et d’investissement du service d’incendie et de secours de la Ville de Genève et d’adresser un
-rapport à l’Association des communes genevoises, au conseil administratif de la Ville de Genève et au département.
+Art. 19(6)
 Art. 20 Acquisitions
 1 Le département peut, d’entente avec les communes, procéder à des acquisitions centralisées d’équipements, de matériels et véhicules destinés aux corps de sapeurs-pompiers.
 2 Il peut, après avoir entendu les communes intéressées, déclarer obligatoire l’utilisation de certains équipements, matériels ou véhicules; il participe alors aux frais d’acquisition.
@@ -180,9 +180,9 @@ Art. 28 Formation
 1 Les programmes de formation des sapeurs-pompiers, des spécialistes et des cadres sont élaborés par le département avec le concours de la fédération.
 2 Les cours de base, ainsi que les services d’avancement sont obligatoires.
 3 Leur durée est fonction du type du cours. En principe, ils se déroulent durant les jours ouvrables.
+
 Art. 29 Normes uniformes
 Le département, en collaboration avec la fédération, établit des normes uniformes pour les équipements, le matériel et les véhicules utilisés par les services de défense.
-
 Art. 30 Avancement
 Toute promotion est subordonnée à la vacance du poste et à la réussite du service d’avancement approprié.
 Art. 31 Exclusion
@@ -276,12 +276,14 @@ Entrée en vigueur
 11.06.1999
 30.11.2007
 25.04.2008
+15.10.2015
 
 01.01.1995
 29.11.1997
 01.01.2000
 29.01.2008
 24.06.2008
+19.12.2015
 
 Modifications :
 1. n.t. : 35/2b-c
@@ -289,3 +291,4 @@ Modifications :
 3. a. : 44
 4. n.t. : 18/1
 5. n. : 14A, 14B
+6. n. : 5A; n.t. : 5 (note); a. : 19
