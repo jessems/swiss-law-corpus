@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/171192/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/171193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -343,15 +343,14 @@ le fonctionnaire de police auquel il est reproché un manquement incompatible av
 5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance de l'Etat de Genève sont réservés. (63)
 Art. 40(48) Recours
 Le Conseil d'Etat peut prévoir des recours préalables hiérarchiques pour les décisions concernant les fonctionnaires soumis à la présente loi.
-Art. 40A(48) Proposition de réintégration par la chambre administrative
-de la Cour de justice (60)
-1 La chambre administrative de la Cour de justice (60) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, peut proposer à
-l'autorité compétente la réintégration.
-2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (60) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et
-supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est en période d'épreuve, l'indemnité ne peut être supérieure à 6
-mois.
-3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque la chambre administrative de la Cour de justice (60) a constaté l'absence de violation des devoirs
-de service.
+Art. 40A(68) Recours contre une décision de résiliation des rapports de service
+1 Si la chambre administrative de la Cour de justice retient que la résiliation ou le non-renouvellement des rapports de service ne repose pas sur un motif fondé, elle ordonne à l’autorité
+compétente la réintégration.
+2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité
+compétente la réintégration.
+3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être
+inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est en période d’épreuve, l’indemnité ne peut
+être supérieure à 6 mois.
 Art. 41(28) Réserve en faveur du droit commun
 1 En cas de démission, un fonctionnaire de police ne peut se retirer qu’après avoir subi la peine qui lui a été infligée.
 2 Les punitions prévues dans la présente loi le sont sans préjudice de peines plus fortes ou de dommages-intérêts en cas de contraventions, délits ou crimes.
@@ -708,7 +707,9 @@ n.t. : 28
 64. n. : 21A, 21B, 22
 65. n.t. : rectification selon 7C/1, B 2 05 (25A/1)
 66. n.t. : rectification selon 7C/1, B 2 05 (1, 3/1e)
-67. a. : 21A/2, 21B, 22 (Arrêt TF 1C_518/2013)
+67. a. : 21A/2, 21B, 22
+(Arrêt TF 1C_518/2013)
+68. n.t. : 40A
 
 18.05.2010
 31.08.2010
@@ -732,3 +733,7 @@ n.t. : 28
 09.09.2013
 15.05.2014
 01.10.2014
+
+16.10.2015
+
+19.12.2015
