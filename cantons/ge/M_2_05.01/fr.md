@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/178247/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/178248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
@@ -40,8 +40,8 @@ d) d’agir en tant qu'organe de conseil de la marque de garantie « Genève Ré
 e) de faire toute proposition utile s'inscrivant dans le cadre de la souveraineté alimentaire.
 Composition et fonctionnement
 
-3 La commission de promotion est composée de 11 membres, nommés par le Conseil d'Etat pour une période de 4 ans, avant le 30 juin de l'année suivant le début de la législature et
-comprend :
+3 La commission de promotion est composée de 11 membres, nommés par le Conseil d'Etat pour une période de 5 ans, avant le 1 er décembre de l'année suivant le début de la
+législature et comprend :(14)
 a) 1 représentant d'AgriGenève;
 b) 1 représentant de la grande culture;
 c) 1 représentant de la viticulture;
@@ -180,8 +180,8 @@ Art. 17 Révocation des prêts
 Les prêts peuvent être révoqués par la direction générale (3), conformément aux conditions prévues dans les ordonnances fédérales visées à l'article 11 et dans le présent règlement,
 et, notamment, en cas de cessation d'exploitation, d'aliénation partielle ou totale de cette dernière, ou de non-respect des conditions et charges stipulées.
 Art. 18 Remboursement des prêts
-1 La direction générale (3) peut fixer un remboursement annuel inférieur au montant prévu par la Confédération.
 
+1 La direction générale (3) peut fixer un remboursement annuel inférieur au montant prévu par la Confédération.
 2 Elle peut compenser les remboursements annuels avec les prestations de la Confédération et du canton versées à l'emprunteur. (12)
 3 En matière d'aide initiale, le remboursement du prêt doit intervenir dans un délai maximal de 12 ans, mais au plus tard l'année au cours de laquelle l'exploitant atteint l'âge de
 l'AVS.(12)
@@ -273,8 +273,8 @@ Art. 26 Caractéristiques des vignes prises en considération
 1 Les vignes concernées par les primes à l'arrachage sont définies à l'article 1 de l'ordonnance fédérale sur la viticulture et l'importation de vin, du 14 novembre 2007 (ci-après :
 l’ordonnance sur le vin), et à l'article 7, alinéa 1, de la loi sur la viticulture, du 17 mars 2000 (ci-après : la loi sur la viticulture). (5)
 2 Ces vignes doivent être situées sur le territoire du canton de Genève, être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d’une zone à
-bâtir.
 
+bâtir.
 3 Elles doivent être peu propices à la culture de la vigne, soit ne pas répondre aux critères énoncés à l'article 2, alinéa 2, de l'ordonnance sur le vin. Peuvent également être prises en
 considération, à titre exceptionnel, les vignes qui, même si elles répondent aux dits critères, ne font pas partie d'une entité viticole significative, en regard du cadastre viticole.(5)
 4 Elles doivent être plantées depuis au moins 3 ans et être entretenues.
@@ -353,8 +353,8 @@ Elle s’élève, en principe, à :
 a) 8 F/m2 en cas de perte définitive de la surface agricole utile;
 b) 3 F/m2 dans tous les autres cas. (9)
 4 La compensation est exigible dès l’ouverture du chantier.
-5 La direction générale (3) perçoit les compensations financières auprès de la Confédération et des communes sur la base des déclarations d’ouverture de chantier qui lui sont
 
+5 La direction générale (3) perçoit les compensations financières auprès de la Confédération et des communes sur la base des déclarations d’ouverture de chantier qui lui sont
 communiquées par le département de l’aménagement, du logement et de l’énergie(13). Les entités du canton qui doivent s’acquitter d’une compensation financière la versent
 spontanément à la direction générale(3) dès qu’elle est exigible.
 
@@ -543,3 +543,5 @@ n.t. : 1, 3/1, 3/2, 3/3, 3/4, 12/1, 19/a, 19/f, 21/1, chap. V, section 4 du chap
 a. : 4/3 (d. : 4/4 >> 4/3), 21/2 ( d. : 21/3 >> 21/2)
 13. n.t. : rectification selon 7C/1, B 2 05 (35/5)
 15.02.2014 15.02.2014
+14. n.t. : 2/3 phr. 1
+16.12.2015 19.12.2015
