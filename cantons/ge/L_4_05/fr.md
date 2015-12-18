@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/170603/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/170604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30961"
 format: "pdf"
 ---
@@ -384,7 +384,6 @@ a) l'allocation de subventions cantonales destinées à encourager la restaurati
 b) l'engagement ou l'achèvement d'études ou de recensements permettant à l'autorité de prendre les mesures de protection instituées par la présente loi, en particulier le
 recensement et l'inscription à l'inventaire d'immeubles dignes d'être protégés.
 2 La loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, est applicable.
-3 Tous les 2 ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution.
 Art. 42C Bâtiments dignes d’intérêt(22)
 Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en principe entendre :
 – tout bâtiment classé, inscrit à l’inventaire, situé dans une zone protégée ou formant un ensemble protégé de la fin du XIX e siècle ou du début du XX e siècle, qui de ce fait doit
@@ -394,10 +393,8 @@ Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en pri
 historique.
 Art. 42D(26) Utilisation du crédit
 Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles.
-Art. 42E Commission d’attribution(22)
-1 La commission chargée de préaviser l'attribution de subventions est composée des membres du conseil consultatif du Fonds cantonal des monuments, de la nature et des sites,
-auxquels sont adjoints trois membres représentant respectivement les milieux immobiliers, de la construction et des locataires.
-2 Ces trois membres sont nommés par le Conseil d'Etat.
+Art. 42E (40) Commission d’attribution (22)
+La commission des monuments, de la nature et des sites est chargée de préaviser l'attribution de subventions.
 Art. 42F Ayants droit(22)
 1 Les propriétaires d’immeubles qui ont déposé une demande d’autorisation de construire pour des travaux de rénovation peuvent demander l’octroi d’une subvention, jusqu’à
 l’ouverture du chantier.
@@ -409,7 +406,7 @@ Art. 42G Modalités (22)
 2 La subvention accordée ne pourra pas être répercutée sur les loyers.
 3 La subvention est fixée avant les travaux; elle est payée après que le département a contrôlé la conformité des travaux réalisés avec ceux autorisés.
 Art. 42H Décision (22)
-1 Le département, sur préavis de la commission d’attribution, statue sur chaque demande de subvention.
+1 Le département, sur préavis de la commission des monuments, de la nature et des sites, statue sur chaque demande de subvention. (40)
 Voie de recours
 
 2 Cette décision est susceptible d’un recours au Conseil d’Etat dans les 10 jours dès sa notification. (31)
@@ -431,7 +428,7 @@ b) 3 membres sur proposition de l’Association des communes genevoises, dont 1 
 c) au maximum 11 membres titulaires et 3 membres suppléants, dont une majorité des membres titulaires et suppléants doivent être des délégués d'associations d'importance
 cantonale poursuivant les buts énoncés à l'article 1, les autres membres comprenant un délégué d'AgriGenève et des spécialistes des domaines soumis à l'appréciation de la
 commission. (32)
-3 La commission est présidée par l’un de ses membres, élu pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable. (b)
+3 La commission est présidée par l'un de ses membres, élu pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable. (40)
 Art. 47 Compétence
 1 La commission est consultative. Elle donne son préavis sur tous les objets qui, à raison de la matière, sont de son ressort.
 2 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi.
@@ -455,11 +452,11 @@ d) la remise en état, la réparation, le remplacement et la modification d’un
 e) la suppression d’une installation ou d’une chose.
 Art. 51 Procédure
 L’autorité compétente notifie aux intéressés, par lettre recommandée, les mesures qu’elle ordonne. Elle fixe un délai pour leur exécution, à moins qu’elle n’invoque l’urgence.
-
 Art. 52 Surveillance et accès
 1 Les propriétaires ou leurs mandataires, les entrepreneurs et les usagers doivent se conformer aux mesures ordonnées par l’autorité compétente.
 2 Ils sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la présente loi et de ses règlements; ils doivent répondre sans délai à toute demande de
 renseignement.
+
 Art. 53 Travaux d’office
 1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d’office.
 2 Toutefois, en cas de dommage imminent, l’autorité compétente prend immédiatement les mesures nécessaires. Elle en informe les intéressés dans les délais les plus courts.
@@ -541,6 +538,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 Chapitre XI(21) Dispositions transitoires
 Art. 70(21) Immeubles classés selon la loi de 1920
+
 Sont et demeurent classés, en vertu de la présente loi, les monuments et les sites classés en vertu de la loi pour la conservation des monuments et la protection des sites, du 19 juin
 1920.
 Art. 71(21) Immeubles maintenus selon un plan de site
@@ -647,6 +645,7 @@ Entrée en vigueur
 16.11.2012
 04.10.2013
 24.01.2014
+15.10.2015
 
 27.01.2007
 01.01.2008
@@ -660,6 +659,7 @@ Entrée en vigueur
 12.01.2013
 01.01.2014
 04.02.2015
+19.12.2015
 
 Modifications et commentaires :
 a. ad 62/4b : FAO du 16.07.1976
@@ -714,3 +714,4 @@ a. : 39A
 37. n. : 1/f
 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77
 39. n. : 47/4
+40. n.t. : 42E, 42H/1, 46/3; a. : 42B/3
