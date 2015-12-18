@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 06.01"
 title: "Règlement d'exécution de la loi pour la construction de logements d'utilité publique"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179565/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/179566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31834"
 format: "pdf"
 ---
@@ -93,8 +93,8 @@ Art. 14 Commission d’attribution
 du logement bon marché et de l’habitat coopératif, les associations professionnelles représentatives de l’immobilier et de la construction, les milieux de défense des locataires et
 l’Association des communes genevoises présentent au minimum chacun 2 candidats pour siéger à la commission d’attribution.
 
-2 Le département nomme les membres de la commission d’attribution parmi les propositions faites par les entités représentées, pour une durée de 4 ans. Il peut radier les membres en
-cas de faute grave ou de non présence répétée à la commission d’attribution.
+2 Le département nomme les membres de la commission d’attribution parmi les propositions faites par les entités représentées, pour une durée de 5 ans. Il peut radier les membres en
+cas de faute grave ou de non-présence répétée à la commission d’attribution. (4)
 3 La commission d’attribution siège en fonction des besoins à la demande du président, mais au minimum 3 fois par an.
 4 Elle rend un préavis d’attribution de prestations au département.
 5 Les membres de la commission d’attribution perçoivent une rémunération pour les séances auxquelles ils participent. Son montant est fixé par le département.
@@ -209,12 +209,15 @@ Entrée en vigueur
 04.04.2012
 03.09.2012
 15.05.2014
+16.12.2015
 
 14.04.2012
 03.09.2012
 15.05.2014
+19.12.2015
 
 Modifications :
 1. n. : 16/2
 2. n.t. : rectification selon 7C/1, B 2 05 (14/1)
 3. n.t. : rectification selon 7C/1, B 2 05 (14/1)
+4. n.t. : 14/2
