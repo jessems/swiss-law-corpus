@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi sur les commissions officielles"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/169531/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/169532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ b) aux commissions internes à l’administration entièrement composées de mem
 c) aux structures ou groupes de travail dépendant de l’administration non institués par une loi, un règlement ou un arrêté;
 d) aux corporations et établissements de droit public ainsi qu’aux commissions dépendant de ceux-ci, qui font l’objet d’une législation distincte.
 Art. 2 Durée du mandat
-1 La durée du mandat des membres des commissions est de 4 ans.
-2 Le mandat commence au 1 er juin de l’année suivant celle du renouvellement du Grand Conseil et du Conseil d’Etat.
+1 La durée du mandat des membres des commissions est de 5 ans. (8)
+2 Le mandat commence au 1 er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat. (8)
 3 Les commissaires désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci.
 Art. 3 Renouvellement en cours de mandat
 Il n’est procédé à des désignations complémentaires en raison de vacances en cours de mandat (décès, incapacité, révocation, démission) qu’à défaut de suppléants désignés au
@@ -58,11 +58,8 @@ discriminations liées au sexe, à l’âge ou à la nationalité des candidats.
 Art. 6 Nombre maximal de membres
 1 Les commissions entrant dans le champ d’application de la présente loi ne doivent pas comporter plus de 20 membres titulaires.
 2 Font exception les commissions suivantes :
-a) la conférence de l’instruction publique, instituée par la loi sur l’instruction publique, du 6 novembre 1940;
-b) la commission consultative de l’intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés, instituée par la loi sur l'intégration des enfants et des jeunes à
-besoins éducatifs particuliers ou handicapés, du 14 novembre 2008;
-c) le conseil interprofessionnel pour la formation, ainsi que les commissions de formation professionnelle, institués par la loi sur la formation professionnelle, du 15 juin 2007;
-d) la commission consultative cantonale pour l’aménagement du territoire, instituée par la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
+a) le conseil interprofessionnel pour la formation, ainsi que les commissions de formation professionnelle, institués par la loi sur la formation professionnelle, du 15 juin 2007; (8)
+b) la commission consultative cantonale pour l’aménagement du territoire, instituée par la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (8)
 Art. 7 Conditions de nomination
 Conditions et qualités
 
@@ -98,13 +95,16 @@ d’Etat, qui peut déléguer cette compétence à l’un de ses membres.
 4 Les dispositions légales relatives au secret fiscal et à ses exceptions sont réservées.
 5 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (3)
 6 Les alinéas 1 et 3 s’appliquent également à toute personne participant aux travaux de la commission, de ses sous-commissions ou des groupes de travail en dépendant, y compris les
-
 personnes auditionnées qui doivent en être informées au préalable.
+
 Art. 12 Récusation
 L’article 15 de la loi sur la procédure administrative, du 12 septembre 1985, s’applique à la récusation des membres des commissions.
 Art. 13 Exhortation
 Lors de l’entrée en fonction des commissaires, le président de la commission doit attirer expressément leur attention sur les obligations mentionnées dans le présent chapitre et sur le
 fait qu’ils s’exposent à des sanctions en cas de violation de ces devoirs.
+Art. 13A(8) Convocation des membres
+1 Les commissions se réunissent selon les rythmes définis par les lois spéciales.
+2 Elles sont convoquées par leur président, ou à la demande d’un quart de leurs membres.
 
 Chapitre IV Fonctionnement de la commission et rémunération de ses membres
 Art. 14 Publicité
@@ -168,6 +168,10 @@ Modification du 13 septembre 2012
 2014. Le mandat du conseil de la Fondation genevoise pour l'animation socioculturelle (FASe) et du conseil de la Fondation en faveur de la formation professionnelle et continue dure
 jusqu'au 31 mai 2014.(6)
 7 L'alinéa 6 prime toute disposition légale contraire. (6)
+Modification du 15 octobre 2015
+
+8 Les mandats des entités visées à l’alinéa 6, ainsi que ceux des commissions soumises à la présente loi, renouvelés dès le 1 er juin 2014, prennent fin le 30 novembre 2018. (8)
+9 L’alinéa 8 prime toute disposition légale contraire. (8)
 
 RSG
 
@@ -192,6 +196,7 @@ Entrée en vigueur
 24.02.2012
 13.09.2012
 12.10.2012
+15.10.2015
 
 31.08.2010
 01.01.2011
@@ -200,6 +205,7 @@ Entrée en vigueur
 29.02.2012
 01.10.2012
 01.01.2013
+19.12.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (14/4)
@@ -209,3 +215,6 @@ Modifications :
 5. n. : 23/5
 6. n. : 23/6, 23/7
 7. n. : 15/3
+8. n. : 13A, 23/8, 23/9;
+n.t. : 2/1, 2/2;
+a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
