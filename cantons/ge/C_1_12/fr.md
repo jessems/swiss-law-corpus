@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12"
 title: "Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/179591/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/179592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31837"
 format: "pdf"
 ---
@@ -75,7 +75,7 @@ c) la prise en charge en structure de jour ou à caractère résidentiel dans un
 2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres
 moyens entre leur domicile et l'établissement scolaire et/ou le lieu de thérapie.
 3 Le catalogue des mesures de pédagogie spécialisée dans une école ordinaire ou dans une école spécialisée est fixé par le règlement. Ce catalogue est soumis, annuellement, à la
-commission consultative de l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés pour consultation.
+commission consultative et de suivi de l’école inclusive pour consultation.(4)
 Art. 8 Signalement précoce et information
 Afin de garantir les meilleures chances d’autonomie à la majorité :
 a) toutes les personnes responsables de la prise en charge d'un enfant ou d'un jeune, quel que soit son âge, sont tenues d’informer les parents du handicap qu'elles observent
@@ -86,22 +86,18 @@ qu’une évaluation des besoins de l’enfant ou du jeune puisse être effectu�
 c) en l'absence de signalement précoce, il incombe aux autorités scolaires d'informer le secrétariat à la pédagogie spécialisée et de décider des mesures transitoires;
 d) lorsque l'enfant atteint l’âge de scolarité obligatoire, les parents l’inscrivent à l’école conformément aux articles 21 à 23 du règlement de l’enseignement primaire, du 7 juillet
 1993.
-Art. 9 Commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés
-1 Une commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés est chargée de :
-a) fournir des préavis au département de l’instruction publique, de la culture et du sport (1) (ci-après : département) en matière de politique d’intégration des bénéficiaires;
-b) étudier et proposer au département toute mesure de nature à favoriser l’intégration;
+Art. 9 (4) Commission consultative et de suivi de l’école inclusive
+1 Une commission consultative et de suivi de l’école inclusive est chargée de :
+a) fournir des préavis au département de l’instruction publique, de la culture et du sport (ci-après : département) dans le cadre du développement d’une école inclusive qui vise à
+maintenir ou à intégrer à l’école ordinaire les élèves à besoins spécifiques ou souffrant d’un handicap et à soutenir tous les élèves quelles que soient leurs difficultés ou leurs
+capacités;
+b) étudier et proposer au département toute mesure de nature à favoriser l’intégration ou le maintien des élèves en école ordinaire et à les soutenir dans leurs difficultés ou leurs
+capacités;
 c) veiller à la coordination des efforts fournis en la matière.
-2 Le Conseil d'Etat nomme les 14 membres de cette commission consultative présidée par le chef du département ou son représentant, soit :
-a) 4 représentants de l'Etat;
-b) 3 représentants d'associations réunissant les personnes handicapées, les parents ou les proches des personnes handicapées et 2 représentants d'associations de parents
-d'élèves;
-c) 1 représentant de la petite enfance;
-d) 1 représentant médical, pédiatre ou pédopsychiatre;
-e) 1 représentant des associations professionnelles de logopédie ou de psychomotricité;
-f) 1 représentant professionnel des institutions de pédagogie spécialisée privées;
-
-g) 1 représentant pour l'intégration professionnelle des enfants et des jeunes handicapés ou à besoins éducatifs particuliers.
+2 Le Conseil d'Etat nomme les membres de cette commission consultative ainsi que son président ou sa présidente. La composition et le fonctionnement de cette commission sont fixés
+par voie réglementaire.
 Art. 10 Voies de recours
+
 1 Les décisions rendues par le secrétariat à la pédagogie spécialisée peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (2), dans un délai de
 30 jours à compter de leur notification.
 2 Toutes décisions du département relatives au projet d'intégration des enfants et des jeunes peuvent faire l'objet d'un recours conformément aux dispositions de la loi sur l'instruction
@@ -140,12 +136,15 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 04.10.2013
+15.10.2015
 
 18.05.2010
 01.01.2011
 01.01.2014
+19.12.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/1a)
 2. n.t. : rectification selon 7C/1, B 2 05 (10/1)
 3. n.t. : 5/1
+4. n.t. : 7/3, 9
