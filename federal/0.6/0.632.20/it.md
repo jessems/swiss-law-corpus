@@ -4,24 +4,23 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Accordo del 15 aprile 1994 che istituisce l'Organizzazione mondiale del commercio (con allegati)"
 lang: "it"
-version: "2013-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20131207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20131207-it-pdf-a.pdf"
+version: "2015-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20151219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20151219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.632.20
 
 Accordo
-che istituisce l’Organizzazione mondiale
-del commercio
+che istituisce l’Organizzazione mondiale del commercio
 Concluso a Marrakech il 15 aprile 1994
-Approvato dall’Assemblea federale il 16 dicembre 19942
+Approvato dall’Assemblea federale il 16 dicembre 19941
 Ratificato dalla Svizzera con strumenti depositati il 1° giugno 1995
 Entrato in vigore per la Svizzera il 1° luglio 1995
 
-(Stato 7 dicembre 2013)
+(Stato 1° gennaio 2019)
 
 Le Parti del presente Accordo
 riconoscendo che le loro relazioni nel campo del commercio e delle attività economiche dovrebbero essere finalizzate ad innalzare il tenore di vita, a garantire la piena
@@ -47,8 +46,6 @@ convengono quanto segue:
 
 RU 1995 2117; FF 1994 IV 1
 1
-Dal testo originale francese.
-2
 RU 1995 2113
 
 1
@@ -76,7 +73,7 @@ appresso denominati «Accordi commerciali plurilaterali») fanno anch’essi par
 presente Accordo per i Membri che li hanno accettati, per i quali sono impegnativi.
 Gli Accordi commerciali plurilaterali non comportano obblighi né diritti per i Membri che non li hanno accettati.
 4. L’Accordo generale sulle tariffe doganali e sul commercio 1994 riportato nell’allegato 1A (in appresso denominato «GATT 1994») è giuridicamente distinto
-dall’Accordo generale sulle tariffe doganali e sul commercio datato 30 ottobre 19473
+dall’Accordo generale sulle tariffe doganali e sul commercio datato 30 ottobre 19472
 allegato all’Atto finale adottato alla conclusione della seconda sessione del Comitato
 preparatorio della Conferenza delle Nazioni Unite sul commercio e sull’occupazione, come successivamente rettificato, emendato o modificato (in appresso denominato «GATT 1947»).
 Art. III
@@ -95,7 +92,7 @@ risultati di tali negoziati, secondo le modalità eventualmente decise da una Co
 risoluzione delle controversie (in appresso denominata «Intesa sulla risoluzione delle
 controversie» o «DSU» ) riportata nell’allegato 2 del presente Accordo.
 
-3
+2
 
 2
 
@@ -209,7 +206,7 @@ b)
 le misure da adottare nei confronti dei Membri in ritardo sui pagamenti.
 
 I regolamenti finanziari si basano, per quanto possibile, sui regolamenti e sulle prassi
-del GATT 19474.
+del GATT 19473.
 3. Il Consiglio generale adotta i regolamenti finanziari e il bilancio preventivo
 annuale con una maggioranza di due terzi che comprenda più della metà dei Membri
 dell’OMC.
@@ -229,7 +226,7 @@ rappresentanti dei suoi Membri sono analoghi ai privilegi e alle immunità previ
 dalla Convenzione sui privilegi e sulle immunità delle agenzie specializzate approvata dall’Assemblea generale delle Nazioni Unite il 21 novembre 1947.
 5. L’OMC può concludere un accordo per quanto riguarda la sede.
 
-4
+3
 
 RS 0.632.21
 
@@ -243,12 +240,12 @@ Tariffe doganali
 Processo decisionale
 
 1. L’OMC si attiene alla prassi delle decisioni adottate all’unanimità in vigore nel
-quadro del GATT 19475 6. Salvo disposizioni diverse, qualora risulti impossibile
+quadro del GATT 19474 5. Salvo disposizioni diverse, qualora risulti impossibile
 adottare una decisione all’unanimità, la decisione relativa alla questione in discussione viene posta ai voti. Nelle riunioni della Conferenza dei Ministri e del Consiglio
 generale, ogni Membro dell’OMC ha un voto. Qualora le Comunità europee esercitino il loro diritto di voto, esse hanno un numero di voti pari al numero dei loro Stati
-membri7 Membri dell’OMC. Le decisioni della Conferenza dei Ministri e del Consiglio generale sono prese in base alla maggioranza dei voti espressi, salvo diverse
+membri6 Membri dell’OMC. Le decisioni della Conferenza dei Ministri e del Consiglio generale sono prese in base alla maggioranza dei voti espressi, salvo diverse
 disposizioni del presente Accordo o dell’Accordo commerciale multilaterale in
-questione8.
+questione7.
 2. La Conferenza dei Ministri e il Consiglio generale hanno l’autorità esclusiva di
 adottare interpretazioni del presente Accordo e degli Accordi commerciali multilaterali. Nel caso dell’interpretazione di uno degli Accordi commerciali multilaterali di
 cui all’allegato 1, essi esercitano la loro autorità sulla base di una raccomandazione
@@ -257,17 +254,17 @@ adottare un’interpretazione è presa con una maggioranza dei tre quarti dei Me
 Il presente paragrafo non viene utilizzato in modo tale da pregiudicare le disposizioni dell’articolo X in materia di emendamenti.
 3. In circostanze eccezionali, la Conferenza dei Ministri può decidere di concedere
 una deroga a un obbligo imposto a un Membro dal presente Accordo o da un Accordo commerciale multilaterale, a condizione che tale decisione sia presa da tre
-quarti9 dei Membri, salvo diverse disposizioni del presente paragrafo.
+quarti8 dei Membri, salvo diverse disposizioni del presente paragrafo.
 
+4
 5
-6
 
+6
 7
+
 8
 
 9
-
-10
 
 6
 
@@ -277,7 +274,7 @@ Una richiesta di deroga relativa al presente Accordo è sottoposta all’esame
 della Conferenza dei Ministri conformemente alla prassi di decisione
 all’unanimità. La Conferenza dei Ministri stabilisce un periodo, non superiore ai 90 giorni, per esaminare la richiesta. Se entro tale periodo non si
 raggiunge l’unanimità, la decisione di concedere la deroga viene presa da tre
-quarti10 dei Membri.
+quarti9 dei Membri.
 
 b)
 
@@ -337,11 +334,6 @@ dei Membri. Fatte salve le disposizioni dei paragrafi 2, 5 e 6, all’emendament
 proposto si applicano le disposizioni del paragrafo 3, a meno che la Conferenza dei
 Ministri decida con una maggioranza di tre quarti dei Membri che si applicano le
 disposizioni del paragrafo 4.
-2. Gli emendamenti alle disposizioni del presente articolo e alle disposizioni degli
-articoli sotto elencati entrano in vigore solo previa accettazione da parte di tutti i
-Membri:
-articolo IX del presente Accordo;
-articoli I e II del GATT 1994;
 
 7
 
@@ -349,6 +341,11 @@ articoli I e II del GATT 1994;
 
 Tariffe doganali
 
+2. Gli emendamenti alle disposizioni del presente articolo e alle disposizioni degli
+articoli sotto elencati entrano in vigore solo previa accettazione da parte di tutti i
+Membri:
+articolo IX del presente Accordo;
+articoli I e II del GATT 1994;
 articolo II, paragrafo 1 del GATS;
 articolo 4 dell’Accordo TRIPS.
 3. Gli emendamenti alle disposizioni del presente Accordo, o degli Accordi commerciali multilaterali di cui agli allegati 1A e 1C, diversi da quelli di cui ai paragrafi
@@ -381,24 +378,24 @@ accettazione stabilito dalla Conferenza dei Ministri.
 disposizioni degli Accordi commerciali multilaterali di cui agli allegati 2 e 3 presentando una proposta in tal senso alla Conferenza dei Ministri. La decisione di
 approvare emendamenti all’Accordo commerciale multilaterale di cui all’allegato 2
 è presa all’unanimità e gli emendamenti entrano in vigore per tutti i Membri una
-volta approvati dalla Conferenza dei Ministri. Le decisioni di approvare emendamenti all’Accordo commerciale multilaterale di cui all’allegato 3 entrano in vigore
-per tutti i Membri una volta approvate dalla Conferenza dei Ministri.
-9. Su richiesta dei Membri parti di un accordo commerciale, la Conferenza dei
-Ministri può decidere esclusivamente all’unanimità di aggiungere tale accordo
-all’allegato 4. Su richiesta dei Membri parti di un Accordo commerciale plurilate8
+volta approvati dalla Conferenza dei Ministri. Le decisioni di approvare emenda8
 
 Acc. istituente l’OMC
 
 0.632.20
 
-rale, la Conferenza dei Ministri può decidere di eliminare detto accordo dall’allegato 4.
+menti all’Accordo commerciale multilaterale di cui all’allegato 3 entrano in vigore
+per tutti i Membri una volta approvate dalla Conferenza dei Ministri.
+9. Su richiesta dei Membri parti di un accordo commerciale, la Conferenza dei
+Ministri può decidere esclusivamente all’unanimità di aggiungere tale accordo
+all’allegato 4. Su richiesta dei Membri parti di un Accordo commerciale plurilaterale, la Conferenza dei Ministri può decidere di eliminare detto accordo dall’allegato 4.
 10. Gli emendamenti ad un Accordo commerciale plurilaterale sono disciplinati
 dalle disposizioni di tale accordo.
 Art. XI
 
 Membri originali
 
-1. Le Parti contraenti del GATT 194711 alla data di entrata in vigore del presente
+1. Le Parti contraenti del GATT 194710 alla data di entrata in vigore del presente
 Accordo e le Comunità europee, che accettano il presente Accordo e gli Accordi
 commerciali multilaterali, i cui elenchi delle concessioni e degli impegni sono allegati al GATT 1994 e i cui elenchi di impegni specifici sono allegati al GATS, diventano Membri originali dell’OMC.
 2. I paesi meno avanzati riconosciuti tali dalle Nazioni Unite saranno tenuti ad
@@ -425,14 +422,9 @@ determinati Membri
 1. Il presente Accordo e gli Accordi commerciali multilaterali di cui agli Allegati 1
 e 2 non si applicano tra un Membro e un altro Membro se l’uno o l’altro, nel
 momento in cui l’uno o l’altro diventa Membro, non acconsente a tale applicazione.
-2. Il paragrafo 1 può essere invocato tra Membri originali dell’OMC che erano già
-Parti contraenti del GATT 194712 solo nei casi in cui l’articolo XXXV di tale accordo sia stato invocato in precedenza e sia in vigore tra le suddette Parti contraenti al
-momento dell’entrata in vigore per tali Membri del presente Accordo.
 
-11
-12
+10
 
-RS 0.632.21
 RS 0.632.21
 
 9
@@ -441,6 +433,9 @@ RS 0.632.21
 
 Tariffe doganali
 
+2. Il paragrafo 1 può essere invocato tra Membri originali dell’OMC che erano già
+Parti contraenti del GATT 194711 solo nei casi in cui l’articolo XXXV di tale accordo sia stato invocato in precedenza e sia in vigore tra le suddette Parti contraenti al
+momento dell’entrata in vigore per tali Membri del presente Accordo.
 3. Il paragrafo 1 si applica tra un Membro e un altro Membro che ha aderito ai sensi
 dell’articolo XII solo se il Membro che non acconsente all’applicazione lo ha notificato alla Conferenza dei Ministri prima che quest’ultima abbia approvato l’accordo
 sulle condizioni di adesione.
@@ -452,7 +447,7 @@ Art. XIV
 Accettazione, entrata in vigore e deposito
 
 1. Il presente Accordo è aperto all’accettazione, tramite firma o con altre modalità,
-delle Parti contraenti del GATT 194713 e delle Comunità europee che soddisfano le
+delle Parti contraenti del GATT 194712 e delle Comunità europee che soddisfano le
 condizioni per diventare Membri originali dell’OMC conformemente all’articolo XI
 del presente Accordo. Detta accettazione si applica al presente Accordo e agli
 Accordi commerciali multilaterali ad esso allegati. Il presente Accordo e gli Accordi
@@ -473,23 +468,25 @@ indugio a tutti i governi e alle Comunità europee che hanno accettato il presen
 Accordo una copia certificata conforme del presente Accordo e degli Accordi commerciali multilaterali e una notifica di ciascuna accettazione degli stessi. A decorrere
 dall’entrata in vigore del presente Accordo, il presente Accordo e gli Accordi commerciali multilaterali, nonché tutti i relativi emendamenti, sono depositati presso il
 Direttore generale dell’OMC.
+
+11
+12
+
+10
+
+RS 0.632.21
+RS 0.632.21
+
+Acc. istituente l’OMC
+
+0.632.20
+
 4. L’accettazione e l’entrata in vigore di un Accordo commerciale plurilaterale sono
 disciplinate dalle disposizioni di detto accordo. I suddetti Accordi sono depositati
 presso il Direttore generale delle Parti contraenti del GATT 1947. A decorrere
 dall’entrata in vigore del presente Accordo, i suddetti Accordi sono depositati presso
 il Direttore generale dell’OMC.
-
-13
-
-10
-
-RS 0.632.21
-
-Acc. istituente l’OMC
-
 Art. XV
-
-0.632.20
 
 Recesso
 
@@ -504,7 +501,7 @@ Disposizioni varie
 
 1. Salvo diverse disposizioni del presente Accordo o degli Accordi commerciali
 multilaterali, l’OMC si attiene alle decisioni, alle procedure e alle prassi abituali
-seguite dalle Parti contraenti del GATT 194714 e dagli organi istituiti nel quadro del
+seguite dalle Parti contraenti del GATT 194713 e dagli organi istituiti nel quadro del
 GATT 1947.
 2. Nella misura del possibile, il Segretariato del GATT 1947 diventa il Segretariato
 dell’OMC e il Direttore generale delle Parti contraenti del GATT 1947 funge da
@@ -524,13 +521,7 @@ dello Statuto delle Nazioni Unite.
 Fatto a Marrakech, il quindici aprile millenovecentonovantaquattro, in un unico
 esemplare, in lingua inglese, francese e spagnola, ciascun testo facente fede.
 
-Note esplicative:
-Nel presente Accordo e negli Accordi commerciali multilaterali si utilizzano le espressioni
-«paese» e «paesi» per designare qualsiasi territorio doganale a sé stante Membro dell’OMC.
-Nel caso di un territorio doganale a sé stante Membro dell’OMC, il termine «nazionale» connesso a un’espressione del presente Accordo o degli Accordi commerciali multilaterali si
-intende come un riferimento a quel territorio doganale, salvo indicazioni diverse.
-
-14
+13
 
 RS 0.632.21
 
@@ -539,6 +530,12 @@ RS 0.632.21
 0.632.20
 
 Tariffe doganali
+
+Note esplicative:
+Nel presente Accordo e negli Accordi commerciali multilaterali si utilizzano le espressioni
+«paese» e «paesi» per designare qualsiasi territorio doganale a sé stante Membro dell’OMC.
+Nel caso di un territorio doganale a sé stante Membro dell’OMC, il termine «nazionale» connesso a un’espressione del presente Accordo o degli Accordi commerciali multilaterali si
+intende come un riferimento a quel territorio doganale, salvo indicazioni diverse.
 
 Elenco degli allegati
 Allegato 1
@@ -560,6 +557,7 @@ Accordo relativo alle regole in materia di origine
 Accordo relativo alle procedure in materia di licenze d’importazione
 Accordo sulle sovvenzioni e sulle misure compensative
 Accordo sulle misure di salvaguardia
+Accordo sull’agevolazione degli scambi
 Allegato 1B:
 Accordo generale sugli scambi di servizi
 Allegato 1C:
@@ -571,32 +569,23 @@ Meccanismo di esame delle politiche commerciali
 Allegato 4
 Accordi commerciali plurilaterali
 Accordo relativo agli scambi di aeromobili civili
-Accordo sugli appalti pubblici15
-Accordo internazionale sui prodotti lattiero-caseari16
-Accordo internazionale sulle carni bovine17
-
-15
-16
-17
-
 12
-
-RS 0.632.231.422
-RS 0.632.231.51
-RS 0.632.231.52
 
 Acc. istituente l’OMC
 
 0.632.20
-Allegato 1A
 
-Accordi multilaterali
-sugli scambi di merci
+Accordo sugli appalti pubblici14
+Accordo internazionale sui prodotti lattiero-caseari15
+Accordo internazionale sulle carni bovine16
 
-Nota generale sull’interpretazione dell’allegato 1A
-In caso di conflitto tra una disposizione dell’Accordo generale sulle tariffe doganali
-e sul commercio 1994 e una disposizione di un altro Accordo compreso nell’allegato
-1 A dell’Accordo che istituisce l’Organizzazione mondiale del commercio (denominato negli Accordi dell’allegato 1A l’«Accordo OMC»), prevale, per quanto riguarda quel conflitto, la disposizione dell’altro Accordo.
+14
+15
+16
+
+RS 0.632.231.422
+RS 0.632.231.51
+RS 0.632.231.52
 
 13
 
@@ -604,6 +593,20 @@ e sul commercio 1994 e una disposizione di un altro Accordo compreso nell’alle
 
 Tariffe doganali
 
+Allegato 1A
+
+Accordi multilaterali sugli scambi di merci
+
+Nota generale sull’interpretazione dell’allegato 1A
+In caso di conflitto tra una disposizione dell’Accordo generale sulle tariffe doganali
+e sul commercio 1994 e una disposizione di un altro Accordo compreso nell’allegato
+1 A dell’Accordo che istituisce l’Organizzazione mondiale del commercio (denominato negli Accordi dell’allegato 1A l’«Accordo OMC»), prevale, per quanto riguarda quel conflitto, la disposizione dell’altro Accordo.
+
+14
+
+Acc. istituente l’OMC
+
+0.632.20
 Allegato 1A.1
 
 Accordo generale
@@ -612,15 +615,13 @@ sulle tariffe doganali e sul commercio 1994
 1. L’Accordo generale sulle tariffe doganali e sul commercio 1994 («GATT 1994»)
 comprende:
 
+17
 18
-19
-
-14
 
 a)
 
 le disposizioni dell’Accordo generale sulle tariffe doganali e sul commercio,
-datato 30 ottobre 194718, allegato all’Atto finale adottato alla conclusione
+datato 30 ottobre 194717, allegato all’Atto finale adottato alla conclusione
 della seconda sessione del Comitato per la preparazione della Conferenza
 delle Nazioni Unite sul commercio e sull’occupazione (escluso il protocollo
 di applicazione provvisoria), come successivamente rettificato, emendato o
@@ -637,7 +638,7 @@ ii) i protocolli di adesione (escluse le disposizioni a) relative all’applicaz
 in base alle quali la Parte II del GATT 1947 è applicabile a titolo provvisorio per quanto compatibile con la legislazione esistente alla data del
 Protocollo);
 iii) le decisioni sulle deroghe concesse ai sensi dell’articolo XXV del
-GATT 1947 e ancora in essere alla data di entrata in vigore dell’Accordo OMC19;
+GATT 1947 e ancora in essere alla data di entrata in vigore dell’Accordo OMC18;
 iv) le altre decisioni delle Parti contraenti del GATT 1947;
 
 c)
@@ -645,21 +646,20 @@ c)
 le intese qui di seguito elencate:
 i) Intesa sull’interpretazione dell’articolo II, paragrafo 1, lettera b) dell’Accordo generale sulle tariffe doganali e sul commercio 1994;
 ii) Intesa sull’interpretazione dell’articolo XVII dell’Accordo generale sulle tariffe doganali e sul commercio 1994;
+iii) Intesa sulle disposizioni relative alla bilancia dei pagamenti dell’Accordo generale sulle tariffe doganali e sul commercio 1994;
 
 RS 0.632.21
 Le deroghe oggetto di questa disposizione sono elencate nella nota 7 alle pagine 11 e 12,
-della Parte II del documento MTN/FA del 15 dicembre 1993 e nel documento
-MTN/FA/Corr.6 del 21 marzo 1994. In occasione della sua prima sessione, la Conferenza
-dei Ministri stabilirà un elenco aggiornato delle deroghe oggetto di questa disposizione,
-aggiungendo le eventuali deroghe concesse ai sensi del GATT 1947 dopo il
-15 dicembre 1993 e prima della data di entrata in vigore dell’Accordo OMC ed
-eliminando le deroghe scadute prima di tale data.
+della Parte II del documento MTN/FA del 15 dic. 1993 e nel documento MTN/FA/Corr.6
+del 21 mar. 1994. In occasione della sua prima sessione, la Conferenza dei Ministri stabilirà un elenco aggiornato delle deroghe oggetto di questa disposizione, aggiungendo le
+eventuali deroghe concesse ai sensi del GATT 1947 dopo il 15 dic. 1993 e prima della data di entrata in vigore dell’Acc. OMC ed eliminando le deroghe scadute prima di tale data.
 
-Acc. istituente l’OMC
+15
 
 0.632.20
 
-iii) Intesa sulle disposizioni relative alla bilancia dei pagamenti dell’Accordo generale sulle tariffe doganali e sul commercio 1994;
+Tariffe doganali
+
 iv) Intesa sull’interpretazione dell’articolo XXIV dell’Accordo generale
 sulle tariffe doganali e sul commercio 1994;
 v) Intesa relativa alle deroghe agli obblighi previsti dall’Accordo generale
@@ -705,17 +705,14 @@ non diminuisce la conformità della disposizione alla Parte II del GATT
 sensi degli atti legislativi di cui sopra notificati e specificati prima della data
 di entrata in vigore dell’Accordo OMC. Qualora tali atti legislativi siano
 successivamente modificati in modo tale da ridurne la conformità alla Parte
-
-15
-
-0.632.20
-
-Tariffe doganali
-
 II del GATT 1994, essi cessano di rientrare nel campo di applicazione del
 presente paragrafo.
 
 16
+
+Acc. istituente l’OMC
+
+0.632.20
 
 b)
 
@@ -743,16 +740,17 @@ e)
 La presente esenzione non pregiudica le soluzioni relative a specifici aspetti
 degli atti legislativi contemplati dalla presente esenzione negoziate in accordi settoriali o in altra sede.
 
+17
+
 0.632.20
 
-Acc. istituente l’OMC
+Tariffe doganali
 
 Allegato 1.A.1.a
 
 Intesa
-sull’interpretazione dell’articolo II, paragrafo 1,
-lettera b), dell’Accordo generale sulle tariffe doganali
-e sul commercio 1994
+sull’interpretazione dell’articolo II, paragrafo 1, lettera b),
+dell’Accordo generale sulle tariffe doganali e sul commercio 1994
 
 I Membri concordano quanto segue:
 1. Al fine di garantire la trasparenza dei diritti e degli obblighi giuridici derivanti
@@ -766,7 +764,7 @@ Elenchi ai livelli applicabili a tale data. Ad ogni successiva rinegoziazione di
 concessione o negoziazione di una nuova concessione, la data di applicazione della
 voce tariffaria in questione diventa la data di incorporazione della nuova concessione nel relativo elenco. Nella colonna 6 degli elenchi a fogli mobili, comunque,
 continuerà ad essere registrata anche la data dell’atto con cui una concessione relativa a una determinata voce tariffaria è stata originariamente incorporata nel GATT
-194720 o nel GATT 1994.
+194719 o nel GATT 1994.
 3. Si registrano gli «altri dazi o oneri» per tutti i consolidamenti tariffari.
 4. Qualora una voce tariffaria sia già stata oggetto di una concessione, il livello
 degli «altri dazi o oneri» registrato nel relativo elenco non può essere superiore al
@@ -780,15 +778,15 @@ compatibilità con i diritti e con gli obblighi derivanti dal GATT 1994, fatta e
 in qualsiasi momento, la compatibilità di qualsiasi «altro dazio o onere» con tali
 obblighi.
 
-20
+19
+
+18
 
 RS 0.632.21
 
-17
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 6. Ai fini della presente Intesa, si applicano le disposizioni degli articoli XXII e
 XXIII del GATT 1994 specificate ed applicate dall’Intesa sulla risoluzione delle
@@ -806,11 +804,12 @@ concessione ai fini dell’articolo II, paragrafo 1, lettera b) del GATT 1994 so
 e annulla la decisione relativa alla data di applicazione adottata il 26 marzo 1980
 (BISD 27S/24).
 
-18
-
-Acc. istituente l’OMC
+19
 
 0.632.20
+
+Tariffe doganali
+
 Allegato 1A.1.b
 
 Intesa
@@ -846,12 +845,11 @@ di Stato, tenendo conto delle disposizioni della presente Intesa. Nello svolgere
 analisi, ciascun Membro dovrebbe tener presente l’esigenza di garantire la massima
 trasparenza possibile nelle proprie notifiche, al fine di consentire una chiara valutazione delle modalità di gestione delle imprese oggetto della notifica e degli effetti
 delle loro operazioni sul commercio internazionale.
+20
 
-19
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 3. Le notifiche sono compilate in conformità con il questionario sul commercio di
 Stato adottato il 24 maggio 1960 (BISD 9S/184-185), fermo restando che i Membri
@@ -875,19 +873,20 @@ Segretariato fornisce al gruppo di lavoro un documento generale di inquadramento
 sulle attività delle imprese commerciali di Stato che interessano gli scambi internazionali. La partecipazione al gruppo di lavoro è aperta a tutti i Membri che manifestano la loro volontà di farne parte. Il gruppo di lavoro si riunisce entro un anno a
 decorrere dalla data di entrata in vigore dell’Accordo OMC e successivamente
 almeno una volta all’anno e presenta annualmente una relazione al Consiglio per gli
-scambi di merci.21
-
-21
+scambi di merci.20
 
 20
 
 Le attività di questo gruppo di lavoro sono coordinate con quelle del gruppo di lavoro di
 cui alla Sezione III della Decisione dei Ministri sulle procedure di notifica adottata il
-15 aprile 1994.
+15 apr. 1994.
 
-Acc. istituente l’OMC
+21
 
 0.632.20
+
+Tariffe doganali
+
 Allegato 1A.1.c
 
 Intesa
@@ -899,8 +898,9 @@ I Membri,
 riconoscendo le disposizioni dell’articolo XII e dell’articolo XVIII, lettera B del
 GATT 1994 e la Dichiarazione sulle misure commerciali adottate per motivi di
 bilancia dei pagamenti adottata il 28 novembre 1979 (BISD 26S/205-209, denominata nella presente Intesa «la Dichiarazione del 1979») e al fine di chiarificare le
-suddette disposizioni22,
+suddette disposizioni21,
 concordano quanto segue:
+
 Applicazione delle misure
 1. I Membri confermano il loro impegno ad annunciare pubblicamente, il più presto
 possibile, il calendario per l’abolizione delle misure restrittive alle importazioni
@@ -915,24 +915,22 @@ si ripercuotono sul prezzo delle merci importate. Resta inteso che, nonostante l
 disposizioni dell’articolo II, le misure basate sui prezzi adottate per motivi di bilancia dei pagamenti possono essere applicate da un Membro in aggiunta ai dazi iscritti
 nel suo elenco. Il Membro in questione, inoltre, indica chiaramente e distintamente
 di quanto la misura basata sul prezzo eccede il dazio consolidato secondo le procedure di notifica delle presente Intesa.
-3. I Membri cercano di evitare di imporre nuove restrizioni quantitative per motivi
-di bilancia dei pagamenti a meno che, a causa di una situazione critica della bilancia
+
+21
 
 22
 
 Nessun elemento della presente Intesa intende modificare i diritti e gli obblighi dei
-Membri previsti dall’articolo XII o dall’articolo XVIII, lettera B del GATT 1994.
-Le disposizioni degli articoli XXII e XXIII del GATT 1994 sviluppate e applicate
-dall’Intesa sulla risoluzione delle controversie possono essere invocate in relazione a
-qualsiasi questione derivante dall’applicazione di misure restrittive all’importazione
-adottate per motivi di bilancia dei pagamenti.
+Membri previsti dall’ar. XII o dall’art. XVIII, lett. B del GATT 1994.
+Le disposizioni degli art. XXII e XXIII del GATT 1994 sviluppate e applicate dall’Intesa
+sulla risoluzione delle controversie possono essere invocate in relazione a qualsiasi questione derivante dall’applicazione di misure restrittive all’importazione adottate per motivi di bilancia dei pagamenti.
 
-21
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
+3. I Membri cercano di evitare di imporre nuove restrizioni quantitative per motivi
+di bilancia dei pagamenti a meno che, a causa di una situazione critica della bilancia
 dei pagamenti, le misure basate sui prezzi non possano arrestare un brusco deterioramento della situazione dei pagamenti con l’estero. Qualora un Membro applichi
 restrizioni quantitative, esso giustifica i motivi per cui le misure basate sui prezzi
 non costituiscono uno strumento adeguato per affrontare la situazione della bilancia
@@ -956,6 +954,7 @@ fattori produttivi necessari per la produzione. Nell’amministrazione delle res
 quantitative, i Membri ricorrono al rilascio discrezionale delle licenze solo quando è
 inevitabile ed eliminano progressivamente tale regime. Si forniscono adeguate giustificazioni in merito ai criteri utilizzati per determinare le quantità o i valori di
 importazioni accettabili.
+
 Procedure per le consultazioni relative alle bilancie dei pagamenti
 5. Il Comitato restrizioni per motivi di bilancia dei pagamenti (denominato nella
 presente Intesa il «Comitato») tiene consultazioni per esaminare tutte le misure
@@ -968,15 +967,15 @@ restrizioni in vigore intensificando sostanzialmente le misure, avvia consultazi
 con il Comitato entro quattro mesi dall’adozione di tali misure. Il Membro che
 adotta tali misure può richiedere che si tengano consultazioni ai sensi dell’articolo
 XII, paragrafo 4, lettera a) o, a seconda dei casi, dell’articolo XVIII, paragrafo 12,
-lettera a). Qualora non vengano presentate richieste in tal senso, il Presidente del
-Comitato invita il Membro a tenere tali consultazioni. Tra i fattori che possono
-essere esaminati nell’ambito delle consultazioni rientrano l’introduzione di nuovi
-22
-
-Acc. istituente l’OMC
+23
 
 0.632.20
 
+Tariffe doganali
+
+lettera a). Qualora non vengano presentate richieste in tal senso, il Presidente del
+Comitato invita il Membro a tenere tali consultazioni. Tra i fattori che possono
+essere esaminati nell’ambito delle consultazioni rientrano l’introduzione di nuovi
 tipi di misure restrittive ai fini della bilancia dei pagamenti, un innalzamento del
 livello delle restrizioni o un aumento del numero dei prodotti coperti.
 7. Tutte le restrizioni applicate per motivi di bilancia dei pagamenti sono soggette a
@@ -993,6 +992,7 @@ questi casi, la decisione se ricorrere o meno alle procedure di consultazione co
 1979. Fatta eccezione per il caso dei paesi meno avanzati Membri, non si possono
 svolgere più di due consultazioni successive secondo le procedure di consultazione
 semplificate.
+
 Notifica e documentazione
 9. I Membri notificano al Consiglio generale l’introduzione di misure restrittive
 sulle importazioni per motivi di bilancia dei pagamenti o qualsiasi cambiamento
@@ -1010,16 +1010,16 @@ o alla valutazione della necessità di una consultazione ai sensi dell’articol
 paragrafo 4, lettera a) o dell’articolo XVIII, paragrafo 12, lettera a). I Membri che
 hanno motivo di credere che una misura restrittiva sulle esportazioni applicata da un
 altro Membro sia stata adottata per motivi di bilancia dei pagamenti possono sottoporre la questione all’attenzione del Comitato. Il Presidente del Comitato richiede
+24
+
+Acc. istituente l’OMC
+
+0.632.20
+
 informazioni sulla misura in questione e le mette a disposizione di tutti i Membri.
 Fatto salvo il diritto di ogni membro del Comitato di chiedere adeguati chiarimenti
 nel corso delle consultazioni, si possono presentare anticipatamente domande al
 Membro con cui si tengono le consultazioni.
-23
-
-0.632.20
-
-Tariffe doganali
-
 11. Il Membro con cui si tengono le consultazioni predispone un Documento di base
 per le consultazioni che, oltre ad ogni altra informazione ritenuta pertinente, dovrebbe comprendere: a) una rassegna della situazione e delle prospettive della bilancia
 dei pagamenti, ivi compresa un’analisi dei fattori interni ed esterni che incidono
@@ -1038,6 +1038,7 @@ dell’ambiente commerciale esterno sulla situazione della bilancia dei pagament
 sulle previsioni del Membro con cui si tengono le consultazioni. Su richiesta di un
 paese in via si sviluppo Membro, i servizi di assistenza tecnica del Segretariato
 coadiuvano nella preparazione dei documenti per le consultazioni.
+
 Conclusione delle consultazioni relative alla bilancia dei pagamenti
 13. Il Comitato presenta una relazione al Consiglio generale in merito alle proprie
 consultazioni. Quando si sono utilizzate procedure di consultazione complete, la
@@ -1052,10 +1053,16 @@ Membro sia considerato in regola con i suoi obblighi previsti dal GATT 1994 a
 condizione che rispetti detto calendario. Ogniqualvolta il Consiglio generale ha
 formulato specifiche raccomandazioni, i diritti e gli obblighi dei Membri sono valutati alla luce di tali raccomandazioni. In assenza di specifiche proposte di raccomandazione del Consiglio generale, le conclusioni del Comitato dovrebbero riportare le
 diverse opinioni espresse in seno al Comitato. Qualora si siano utilizzate le procedure di consultazione semplificate, la relazione deve comprendere una sintesi dei
+25
+
+0.632.20
+
+Tariffe doganali
+
 principali elementi discussi in seno al Comitato e una decisione sull’eventuale
 necessità di procedure di consultazione complete.
 
-24
+26
 
 Acc. istituente l’OMC
 
@@ -1070,7 +1077,7 @@ e sul commercio 1994
 I Membri,
 viste le disposizioni dell’articolo XXIV del GATT 1994,
 riconoscendo che le unioni doganali e le zone di libero scambio sono notevolmente
-aumentate di numero e per importanza dall’istituzione del GATT 194723 e coprono
+aumentate di numero e per importanza dall’istituzione del GATT 194722 e coprono
 attualmente una quota significativa del commercio mondiale;
 riconoscendo altresì che tale contributo aumenta se l’eliminazione dei dazi e degli
 altri regolamenti commerciali restrittivi tra i territori costituenti si estende a tutti gli
@@ -1089,22 +1096,22 @@ derivanti dall’articolo XXIV, paragrafo 12,
 concordano quanto segue:
 1. Per essere conformi all’articolo XXIV, le unioni doganali, le zone di libero scambio e gli accordi interinali che portano alla formazione di un’unione doganale o di
 una zona di libero scambio devono soddisfare, tra l’altro, le disposizioni dei paragrafi da 5 a 8 di tale articolo.
-Art. XXIV, paragrafo 5
-2. La valutazione ai sensi dell’articolo XXIV, paragrafo 5, lettera a) dell’incidenza
-generale dei dazi e degli altri regolamenti commerciali applicabili prima e dopo la
-formazione di un’unione doganale si basa, per quanto riguarda i dazi e gli oneri, su
-una stima complessiva della media ponderata delle aliquote tariffarie e dei dazi
 
-23
+22
 
 RS 0.632.21
 
-25
+27
 
 0.632.20
 
 Tariffe doganali
 
+Art. XXIV, paragrafo 5
+2. La valutazione ai sensi dell’articolo XXIV, paragrafo 5, lettera a) dell’incidenza
+generale dei dazi e degli altri regolamenti commerciali applicabili prima e dopo la
+formazione di un’unione doganale si basa, per quanto riguarda i dazi e gli oneri, su
+una stima complessiva della media ponderata delle aliquote tariffarie e dei dazi
 doganali riscossi. Detta stima si basa sulle statistiche delle importazioni relative a un
 periodo rappresentativo precedente fornite dall’unione doganale, a livello di linea
 tariffaria, per valori e per quantitativi, suddivise per paese OMC d’origine. Il Segretariato calcola le medie ponderate delle aliquote tariffarie e dei dazi doganali riscossi
@@ -1118,6 +1125,7 @@ interessati.
 un accordo interinale ritengono che 10 anni siano insufficienti, essi devono fornire al
 Consiglio per gli scambi di merci una spiegazione esauriente della necessità di un
 periodo più lungo.
+
 Art. XXIV, paragrafo 6
 4. L’articolo XXIV, paragrafo 6 stabilisce le procedure da seguire quando un Membro che forma un’unione doganale intende aumentare un’aliquota di dazio consolidata. A questo proposito, i Membri ribadiscono che la procedura specificata
 nell’articolo XXVIII, sviluppata negli orientamenti adottati il 10 novembre 1980
@@ -1133,18 +1141,18 @@ rimanga inaccettabile, si devono proseguire i negoziati. Se, nonostante tali ten
 non si riesce a raggiungere un accordo nei negoziati sugli adeguamenti compensativi
 svolti ai sensi dell’articolo XXVIII, sviluppato dall’Intesa sull’interpretazione
 dell’articolo XXVIII del GATT 1994, entro un termine ragionevole a decorrere
-dall’inizio dei negoziati, l’unione doganale è comunque libera di modificare o revocare le concessioni; i Membri interessati sono in tal caso liberi di revocare concessioni sostanzialmente equivalenti conformemente all’articolo XXVIII.
-
-26
+dall’inizio dei negoziati, l’unione doganale è comunque libera di modificare o revo28
 
 Acc. istituente l’OMC
 
 0.632.20
 
+care le concessioni; i Membri interessati sono in tal caso liberi di revocare concessioni sostanzialmente equivalenti conformemente all’articolo XXVIII.
 6. Il GATT 1994 non impone ai Membri che beneficiano di una riduzione dei dazi a
 seguito della formazione di un’unione doganale o della conclusione di un accordo
 interinale che porta alla formazione di un’unione doganale alcun obbligo di fornire
 adeguamenti compensativi ai suoi costituenti.
+
 Esame delle unioni doganali e delle zone di libero scambio
 7. Tutte le notifiche effettuate ai sensi dell’articolo XXIV, paragrafo 7, lettera a)
 sono esaminate da un gruppo di lavoro alla luce delle disposizioni pertinenti del
@@ -1171,16 +1179,18 @@ Consiglio del GATT 1947 relative alle relazioni sugli accordi regionali (BISD
 periodicamente al Consiglio per gli scambi di merci relazioni sul funzionamento
 dell’accordo in questione. Qualsiasi significativo cambiamento e/o sviluppo degli
 accordi va segnalato appena si verifica.
+
 Risoluzione delle controversie
 12. Le disposizioni degli articoli XXII e XXIII del GATT 1994, sviluppate e applicate dall’Intesa sulla risoluzione delle controversie, possono essere invocate in relazione a qualsiasi questione derivante dall’applicazione delle disposizioni dell’articolo XXIV relative alle unioni doganali, alle zone di libero scambio o agli accordi
-interinali che portano alla formazione di un’unione doganale o di una zona di libero
-scambio.
 
-27
+29
 
 0.632.20
 
 Tariffe doganali
+
+interinali che portano alla formazione di un’unione doganale o di una zona di libero
+scambio.
 
 Art. XXIV, paragrafo 12
 13. Nell’ambito del GATT 1994, ciascun Membro è pienamente responsabile del
@@ -1194,7 +1204,7 @@ altri obblighi.
 15. Ciascun Membro si impegna a considerare favorevolmente le osservazioni proposte da un altro Membro in relazione alle misure che incidono sul funzionamento
 del GATT 1994 prese nel territorio del primo Membro e ad offrire adeguate occasioni di consultazione in proposito.
 
-28
+30
 
 Acc. istituente l’OMC
 
@@ -1202,9 +1212,8 @@ Acc. istituente l’OMC
 Allegato 1A.1.e
 
 Intesa
-relativa alle deroghe agli obblighi previsti
-dall’Accordo generale sulle tariffe doganali
-e sul commercio 1994
+relativa alle deroghe agli obblighi previsti dall’Accordo generale
+sulle tariffe doganali e sul commercio 1994
 
 I Membri concordano quanto segue:
 1. Una richiesta di deroga o di proroga di una deroga già in essere descrive le misure che il Membro intende adottare, gli specifici obiettivi politici che il Membro si
@@ -1229,7 +1238,7 @@ di una deroga
 
 può invocare le disposizioni dell’articolo XXIII del GATT 1994, sviluppate e applicate dall’Intesa sulla risoluzione delle controversie.
 
-29
+31
 
 0.632.20
 
@@ -1238,9 +1247,8 @@ Tariffe doganali
 Allegato 1A.1.f
 
 Intesa
-sull’interpretazione dell’articolo XXVIII
-dell’Accordo generale sulle tariffe doganali
-e sul commercio 1994
+sull’interpretazione dell’articolo XXVIII dell’Accordo generale
+sulle tariffe doganali e sul commercio 1994
 
 I Membri concordano quanto segue:
 1. Ai fini della modifica o della revoca di una concessione, si considera che il Membro che ha la più alta percentuale di esportazioni interessate da quella concessione
@@ -1268,13 +1276,13 @@ beneficiare di tale trattamento preferenziale, assumendo pertanto carattere di s
 NPF, al momento della negoziazione della modifica o della revoca della concessione, o lo faranno entro la conclusione dei negoziati.
 4. Quando viene modificata o revocata una concessione tariffaria relativa a un prodotto nuovo (vale a dire a un prodotto per il quale non siano disponibili statistiche
 commerciali triennali) si considera che il Membro cui spettano i diritti in quanto
-negoziatore originale relativi alla linea tariffaria sotto la quale il prodotto è o era precedentemente classificato abbia un diritto in quanto negoziatore originale sulla con30
+negoziatore originale relativi alla linea tariffaria sotto la quale il prodotto è o era pre32
 
 Acc. istituente l’OMC
 
 0.632.20
 
-cessione in questione. Per determinare l’interesse in quanto fornitore principale e
+cedentemente classificato abbia un diritto in quanto negoziatore originale sulla concessione in questione. Per determinare l’interesse in quanto fornitore principale e
 l’interesse sostanziale e per il calcolo della compensazione si tiene conto, tra l’altro,
 della capacità produttiva e degli investimenti relativi al prodotto interessato nel
 Membro esportatore e delle stime di crescita delle esportazioni, nonché delle previsioni sulla domanda del prodotto nel Membro importatore. Ai fini del presente paragrafo, l’espressione «prodotto nuovo» si intende come comprensiva di una voce
@@ -1302,7 +1310,1306 @@ paragrafo 1 della presente Intesa o dell’articolo XXVIII paragrafo 1, in relaz
 una concessione modificata o revocata si riconosce un diritto in quanto negoziatore
 originale nelle concessioni compensative, a meno che i Membri interessati non concordino un’altra forma di compensazione.
 
-31
+33
+
+0.632.20
+
+Tariffe doganali
+
+Allegato 1A.1.g23
+
+Dichiarazione sull’ampliamento del commercio dei prodotti
+delle tecnologie dell’informazione
+Conclusa il 28 luglio 2015
+Entrata in vigore per la Svizzera il 7 luglio 2017
+
+I seguenti membri dell’Organizzazione mondiale del commercio («OMC»), che
+hanno convenuto di ampliare il commercio mondiale dei prodotti delle tecnologie
+dell’informazione («le Parti»):
+Albania
+Australia
+Canada
+Cina
+Corea
+Costa Rica
+Filippine
+Giappone
+Guatemala
+Hong Kong, Cina
+Islanda
+Israele
+dichiarano quanto segue:
+
+Malaysia
+Montenegro
+Norvegia
+Nuova Zelanda
+Singapore
+Svizzera24
+Territorio doganale separato di Taiwan,
+Penghu, Kinmen e Matsu
+Tailandia
+Stati Uniti
+Unione europea
+
+1. Le Parti consolidano e sopprimono i dazi doganali e tutti i diritti e imposizioni di
+qualsiasi genere, ai sensi dell’articolo II, paragrafo 1, lettera b), dell’Accordo generale sulle tariffe e sul commercio del 199425, secondo le modalità sotto indicate, nei
+confronti di:
+a)
+
+23
+
+24
+
+25
+
+34
+
+tutti i prodotti classificati nelle sottovoci del sistema armonizzato («SA»)
+2007 figuranti nell’elenco di cui all’allegato A della presente Dichiarazione;
+e
+
+Introdotto dalla Dichiarazione ministeriale del 16 dic. 2015, approvata dall’AF il
+17 mar. 2017, applicata provvisoriamente dalla Svizzera dal 1° lug. 2017, in vigore per la
+Svizzera dal 19 ott. 2017 (RU 2018 3389 3385; FF 2017 693 917).
+A nome dell’Unione doganale tra la Svizzera e il Liechtenstein. La Lista LIX-SvizzeraLiechtenstein non è pubblicata nella RU. È disponibile unicamente in francese e solo tale
+versione è vincolante. Le mod. in questione sono state pubblicate nel FF 2017 951. La Lista può essere richiesta in forma di estratto o consultata presso la Direzione generale delle
+dogane, Sezione Tariffa doganale, 3003 Berna (RU 2018 3387).
+RS 0.632.20, allegato 1A.1
+
+Acc. istituente l’OMC
+
+b)
+
+0.632.20
+
+tutti i prodotti specificati nell’allegato B della presente Dichiarazione, a prescindere dalla loro inclusione nell’elenco di cui all’allegato A.
+
+Soppressione progressiva dei dazi
+2. Le Parti applicano una soppressione progressiva standard dei dazi doganali in tre
+anni, sotto forma di quattro riduzioni annuali uguali a partire dal 2016 e fino al 2019,
+se non diversamente convenuto dalle Parti, e riconoscono che, in circostanze limitate, potrebbe essere necessario protrarre i tempi di tali riduzioni. In ogni fase,
+l’aliquota ridotta dovrebbe essere arrotondata alla prima cifra decimale. Le Parti
+riportano gli impegni in materia di soppressione progressiva dei dazi per ciascun
+prodotto nei rispettivi elenchi delle concessioni all’accordo generale sulle tariffe
+doganali e sul commercio del 1994 («elenco delle concessioni»).
+
+Attuazione
+3. Se non diversamente convenuto dalle Parti e fatto salvo il completamento delle
+prescrizioni procedurali nazionali, le Parti sopprimono tutti i dazi doganali, diritti e
+imposizioni di qualsiasi genere per i prodotti elencati negli allegati come segue:
+a)
+
+soppressione dei dazi doganali sotto forma di riduzioni uguali, rendendo
+effettiva la prima riduzione entro il 1° luglio 2016, la seconda entro il
+1° luglio 2017 e la terza entro il 1° luglio 2018; la soppressione dei dazi
+doganali è effettivamente completata entro il 1° luglio 2019; e
+
+b)
+
+soppressione dei diritti e delle imposizioni di qualsiasi genere, ai sensi
+dell’articolo II, paragrafo 1, lettera b), dell’accordo generale sulle tariffe e
+sul commercio del 1994, da completare entro il 1° luglio 2016.
+
+Attuazione accelerata
+4. Le Parti incoraggiano la soppressione autonoma immediata dei dazi doganali o
+l’attuazione accelerata prima delle date di cui al punto 3, ad esempio per i prodotti
+soggetti a dazi doganali relativamente bassi.
+
+Calendario di presentazione degli elenchi
+5. Le Parti forniscono alle altre Parti quanto prima, e comunque entro il 30°ottobre
+2015, un progetto di elenco recante: a) dettagli sulla modalità di pubblicazione
+dell’adeguato trattamento tariffario nel proprio elenco delle concessioni, e b) un
+elenco delle sottovoci del SA dettagliate interessate per i prodotti specificati
+nell’allegato B, comprensivo altresì di una nota introduttiva in cui si dichiara che tali
+prodotti sono esenti da dazi indipendentemente dalla loro classificazione nel SA.
+Ciascun progetto di elenco è riveduto e approvato dalle Parti, mediante consenso,
+tenendo conto delle preoccupazioni espresse dalle Parti durante i negoziati. Tale
+processo di revisione andrebbe completato entro il 4 dicembre 2015.
+6. Una volta completato il processo di revisione per ogni progetto di elenco di una
+Parte, quest’ultima presenta il proprio elenco approvato, purché siano state espletate
+35
+
+0.632.20
+
+Tariffe doganali
+
+le prescrizioni procedurali nazionali, come modifica del proprio elenco delle concessioni, conformemente alla decisione del 26 marzo 1980 sulle procedure di modifica
+e rettifica degli elenchi delle concessioni tariffarie (BISD 27S/25).
+7. Le Parti attuano i punti 3 e 6 della presente Dichiarazione dopo che saranno stati
+riveduti e approvati, mediante consenso, progetti di elenco che rappresentino circa il
+90 per cento del commercio mondiale26 dei prodotti qui contemplati.
+
+Formato del progetto di elenchi delle concessioni
+8. Al fine di realizzare il consolidamento e la soppressione dei dazi doganali e di
+diritti e imposizioni di qualsiasi genere per i prodotti elencati negli allegati, le modifiche apportate da ogni Parte al proprio elenco di concessioni:
+a)
+
+per i prodotti classificati nelle sottovoci del SA 2007 elencate nell’allegato
+A, introducono, ove opportuno, suddivisioni nell’elenco delle concessioni a
+livello della linea tariffaria nazionale; e
+
+b)
+
+per i prodotti specificati nell’allegato B, accludono all’elenco delle concessioni un allegato comprensivo di tutti i prodotti di cui all’allegato B allo scopo di specificare la classificazione tariffaria dettagliata di tali prodotti a
+livello della linea tariffaria nazionale o a livello di 6 cifre del SA.
+
+Accettazione
+9. La Dichiarazione è aperta all’accettazione di tutti i membri dell’OMC ed è notificata per iscritto al direttore generale dell’OMC, che ne dà comunicazione a tutte le
+Parti.
+
+Ostacoli non tariffari
+10. Le Parti convengono di intensificare le consultazioni sugli ostacoli non tariffari
+nel settore delle tecnologie dell’informazione e sostengono a tal fine l’eventuale
+elaborazione di un programma di lavoro aggiornato su ostacoli non tariffari.
+
+Considerazioni finali
+11. Le Parti si riuniscono periodicamente, almeno un anno prima delle regolari
+modifiche della nomenclatura del sistema armonizzato da parte dell’Organizzazione
+mondiale delle dogane, e comunque entro gennaio 2018, per rivedere i prodotti contemplati negli allegati e valutare se, alla luce degli sviluppi tecnologici, dell’esperienza maturata nell’applicazione delle concessioni tariffarie o delle modifiche della
+
+26
+
+36
+
+Da calcolare a cura del segretariato dell’OMC e comunicare alle Parti in base ai dati
+disponibili più recenti.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+nomenclatura del SA, gli allegati non vadano aggiornati al fine di inserire ulteriori
+prodotti.
+12. Le Parti riconoscono che i risultati di questi negoziati implicano concessioni che
+andrebbero tenute in considerazione negli attuali negoziati multilaterali in materia di
+accesso al mercato per i prodotti non agricoli nel quadro dell’agenda di Doha per lo
+sviluppo.
+
+Allegati della presente Dichiarazione
+Nell’elenco di cui all’allegato B figurano prodotti specifici da contemplare nella
+presente Dichiarazione indipendentemente dalla loro classificazione nel SA 2007.
+Nell’elenco di cui all’allegato B figurano prodotti specifici da contemplare nella
+presente Dichiarazione indipendentemente dalla loro classificazione nel SA 2007.
+(Seguono le firme)
+
+37
+
+0.632.20
+
+Tariffe doganali
+
+Allegato A
+Voce
+
+SA2007
+
+ex*
+
+Designazione delle merci
+
+001
+
+350691
+
+ex
+
+002
+
+370130
+
+003
+004
+005
+006
+
+370199
+370590
+370790
+390799
+
+ex
+
+007
+
+841459
+
+ex
+
+008
+
+841950
+
+ex
+
+009
+
+842010
+
+ex
+
+010
+
+842129
+
+ex
+
+011
+
+842139
+
+ex
+
+012
+
+842199
+
+ex
+
+013
+
+842320
+
+ex
+
+014
+
+842330
+
+ex
+
+015
+
+842381
+
+ex
+
+016
+
+842382
+
+ex
+
+017
+
+842389
+
+ex
+
+018
+
+842390
+
+ex
+
+019
+
+842489
+
+ex
+
+Pellicole adesive trasparenti e adesivi liquidi trasparenti vulcanizzabili del tipo usato unicamente o principalmente per la fabbricazione
+di dispositivi di visualizzazione a schermo piatto o pannelli con
+schermi tattili
+Altre lastre e pellicole la cui dimensione di almeno un lato è superiore a 255 mm
+Altre
+Altre
+Altri
+Copolimeri termoplastici di cristalli liquidi a base di poliestere
+aromatico
+Ventilatori dei tipi usati esclusivamente o principalmente per raffreddare microprocessori, apparecchiature per le telecomunicazioni,
+macchine automatiche per l’elaborazione dell’informazione o unità
+di macchine automatiche per l’elaborazione dell’informazione
+Scambiatori di calore di fluoropolimeri e con fori per i tubi di entrata
+e di uscita aventi un diametro interno non superiore a 3 cm
+Laminatoi a rullo dei tipi usati esclusivamente o principalmente per
+la fabbricazione di circuiti stampati o di sostrati di circuiti stampati
+Apparecchi per filtrare o depurare i liquidi, di fluoropolimeri e in cui
+lo spessore della membrana del filtro o del depuratore non supera
+140 micron
+Apparecchi per filtrare o depurare i gas, con alloggiamento di
+acciaio inossidabile e con fori per i tubi di entrata e di uscita di
+diametro interno non superiore a 1,3 cm
+Parti di apparecchi per filtrare o depurare i liquidi, di fluoropolimeri
+e in cui lo spessore della membrana del filtro o del depuratore non
+supera 140 micron; parti di apparecchi per filtrare o depurare i gas,
+con alloggiamento di acciaio inossidabile e con fori per i tubi di
+entrata e di uscita di diametro interno non superiore a 1,3 cm
+Basculle per la pesatura continua su trasportatori, che utilizzano
+strumenti elettronici per misurare pesi
+Basculle a pesata costante e bilance e basculle insaccatrici o dosatrici, che utilizzano strumenti elettronici per misurare pesi
+Altri apparecchi e strumenti per pesare, di portata inferiore o uguale
+a 30 kg, che utilizzano strumenti elettronici per misurare pesi
+Altri apparecchi e strumenti per pesare, di portata superiore a 30 kg
+ma inferiore o uguale a 5000 kg, che utilizzano strumenti elettronici
+per misurare pesi, escluse macchine per pesare autoveicoli
+Altri apparecchi e strumenti per pesare, di portata superiore a
+5000 kg, che utilizzano strumenti elettronici per misurare pesi
+Parti di apparecchi e strumenti per pesare che utilizzano strumenti
+elettronici per misurare pesi, escluse parti di macchine per pesare
+autoveicoli
+Apparecchi meccanici per spruzzare, cospargere o polverizzare dei
+tipi usati esclusivamente o principalmente per la fabbricazione di
+circuiti stampati o assemblaggi di circuiti stampati
+
+38
+
+0.632.20
+
+Acc. istituente l’OMC
+
+Voce
+
+SA2007
+
+ex*
+
+Designazione delle merci
+
+020
+
+842490
+
+ex
+
+021
+022
+023
+
+844230
+844240
+844250
+
+024
+
+844331
+
+025
+
+844332
+
+026
+027
+
+844339
+844391
+
+028
+029
+
+844399
+845610
+
+ex
+
+030
+
+846693
+
+ex
+
+031
+
+847210
+
+Parti di apparecchi meccanici per spruzzare, cospargere o polverizzare dei tipi usati esclusivamente o principalmente per la fabbricazione di circuiti stampati o assemblaggi di circuiti stampati
+Macchine, apparecchi e materiale
+Parti di macchine, apparecchi e materiale
+Cliché, lastre, cilindri ed altri organi per la stampa; pietre litografiche, lastre, placche e cilindri preparati per la stampa (per esempio:
+levigati, graniti, lucidati)
+Macchine che presentano almeno due delle funzioni seguenti:
+stampa, copia o trasmissione di fax, collegabili ad una macchina
+automatica per l’elaborazione dell’informazione o ad una rete
+Altre, collegabili ad una macchina automatica per l’elaborazione
+dell’informazione o ad una rete
+Altre
+Parti ed accessori di macchine e apparecchi per stampare con lastre,
+cilindri o altri organi per la stampa della voce 84.42
+Altri
+Macchine utensili operanti con laser o altri fasci di luce o di fotoni,
+dei tipi usati esclusivamente o principalmente per la fabbricazione di
+circuiti stampati, assemblaggi di circuiti stampati, parti della voce
+8517, o parti di macchine automatiche per l’elaborazione
+dell’informazione
+Parti ed accessori di macchine utensili operanti con laser o altri fasci
+di luce o di fotoni, dei tipi usati esclusivamente o principalmente per
+la fabbricazione di circuiti stampati, assemblaggi di circuiti stampati,
+parti della voce 8517, o parti di macchine automatiche per
+l’elaborazione dell’informazione; parti ed accessori di macchine
+utensili operanti con ultrasuoni, dei tipi usati esclusivamente o
+principalmente per la fabbricazione di circuiti stampati, assemblaggi
+di circuiti stampati, parti della voce 8517, o parti di macchine
+automatiche per l’elaborazione dell’informazione; parti ed accessori
+di centri di lavorazione, dei tipi usati esclusivamente o principalmente per la fabbricazione di parti della voce 8517, o parti di macchine automatiche per l’elaborazione dell’informazione; parti ed
+accessori di (altri torni) a comando numerico, dei tipi usati esclusivamente o principalmente per la fabbricazione di parti della voce 8517, o parti di macchine automatiche per l’elaborazione
+dell’informazione; parti ed accessori di (altre foratrici) a comando
+numerico, dei tipi usati esclusivamente o principalmente per la
+fabbricazione di parti della voce 8517, o parti di macchine automatiche per l’elaborazione dell’informazione; parti ed accessori di (altre
+fresatrici) a comando numerico, dei tipi usati esclusivamente o
+principalmente per la fabbricazione di parti della voce 8517, o parti
+di macchine automatiche per l’elaborazione dell’informazione; parti
+ed accessori di macchine per segare o troncare, dei tipi usati esclusivamente o principalmente per la fabbricazione di parti della
+voce 8517, o parti di macchine automatiche per l’elaborazione
+dell’informazione; parti ed accessori di macchine utensili operanti
+per elettroerosione, dei tipi usati esclusivamente o principalmente
+per la fabbricazione di circuiti stampati, assemblaggi di circuiti
+stampati, parti della voce 8517, o parti di macchine automatiche per
+l’elaborazione dell’informazione
+Duplicatori
+
+39
+
+0.632.20
+
+Tariffe doganali
+
+Voce
+
+SA2007
+
+032
+033
+034
+035
+036
+037
+038
+039
+
+847290
+847310
+847340
+847521
+847590
+847689
+847690
+847989
+
+ex
+ex
+ex
+ex
+
+040
+
+847990
+
+ex
+
+041
+
+848610
+
+042
+
+848620
+
+043
+
+848630
+
+044
+045
+046
+047
+048
+049
+
+848640
+848690
+850440
+850450
+850490
+850590
+
+ex
+
+050
+
+851430
+
+ex
+
+051
+
+851490
+
+ex
+
+052
+
+851519
+
+ex
+
+053
+
+851590
+
+ex
+
+054
+055
+
+851761
+851762
+
+056
+057
+058
+059
+060
+
+851769
+851770
+851810
+851821
+851822
+
+40
+
+ex*
+
+Designazione delle merci
+
+Altre
+Parti ed accessori di macchine della voce 84.69
+Parti ed accessori di macchine della voce 84.72
+Macchine per la fabbricazione di fibre ottiche e dei loro sbozzati
+Parti di macchine della sottovoce 847521
+Macchine per cambiare in moneta spicciola
+Parti di macchine per cambiare in moneta spicciola
+Macchine automatizzate per il posizionamento di componenti
+elettronici dei tipi usati esclusivamente o principalmente per la
+fabbricazione di assemblaggi di circuiti stampati
+Parti di macchine automatizzate per il posizionamento di componenti elettronici dei tipi usati esclusivamente o principalmente per la
+fabbricazione di assemblaggi di circuiti stampati
+Macchine e apparecchi per la fabbricazione dei lingotti o delle
+placchette
+Macchine e apparecchi per la fabbricazione di dispositivi a semiconduttore o di circuiti integrati elettronici
+Macchine e apparecchi per la fabbricazione di dispositivi di visualizzazione a schermo piatto
+Macchine e apparecchi di cui alla nota 9 C) del presente capitolo
+Parti ed accessori
+Convertitori statici
+Altre bobine di reattanza e di autoinduzione
+Parti
+Elettromagneti dei tipi usati esclusivamente o principalmente per gli
+apparecchi di diagnosi ad immagine a risonanza magnetica, diversi
+dagli elettromagneti della voce 90.18
+Altri forni, dei tipi usati esclusivamente o principalmente per la
+fabbricazione di circuiti stampati o di assemblaggi di circuiti stampati
+Parti di altri forni, dei tipi usati esclusivamente o principalmente per
+la fabbricazione di circuiti stampati o di assemblaggi di circuiti
+stampati
+Altre saldatrici a onda, dei tipi usati esclusivamente o principalmente per la fabbricazione di assemblaggi di circuiti stampati
+Parti di altre saldatrici a onda, dei tipi usati esclusivamente o principalmente per la fabbricazione di assemblaggi di circuiti stampati
+Stazioni fisse
+Apparecchi per la ricezione, la conversione o la rigenerazione della
+voce, di immagini o di altri dati, compresi gli apparecchi di commutazione e di routing
+Altri
+Parti
+Microfoni e loro supporti
+Altoparlante unico montato nella sua cassa acustica
+Altoparlanti multipli montati in una stessa cassa acustica
+
+0.632.20
+
+Acc. istituente l’OMC
+
+Voce
+
+SA2007
+
+061
+062
+
+851829
+851830
+
+063
+064
+065
+066
+067
+068
+069
+070
+071
+072
+073
+074
+
+851840
+851850
+851890
+851981
+851989
+852110
+852190
+852290
+852321
+852329
+852340
+852351
+
+075
+076
+077
+078
+079
+080
+081
+082
+083
+084
+085
+
+852352
+852359
+852380
+852550
+852560
+852580
+852610
+852691
+852692
+852712
+852713
+
+086
+087
+
+852719
+852721
+
+088
+089
+
+852729
+852791
+
+090
+
+852792
+
+091
+092
+093
+
+852799
+852849
+852871
+
+ex*
+
+ex
+
+Designazione delle merci
+
+Altri
+Cuffie e auricolari, anche combinati con un microfono, ed insiemi e
+assortimenti costituiti da un microfono e da uno o più altoparlanti
+Amplificatori elettrici a bassa frequenza
+Apparecchi elettrici di amplificazione del suono
+Parti
+Muniti di supporto magnetico, ottico o a semiconduttori
+Altri
+A nastri magnetici
+Altri
+Altri
+Schede munite di una pista magnetica
+Altri
+Supporti ottici
+Dispositivi di memorizzazione non volatile dei dati a base di semiconduttori
+Schede intelligenti («smart cards»)
+Altri
+Altri
+Apparecchi trasmittenti
+Apparecchi trasmittenti muniti di un apparecchio ricevente
+Telecamere; apparecchi fotografici numerici e «camescopes»
+Apparecchi di radiorilevamento o di radioscandaglio (radar)
+Apparecchi di radionavigazione
+Apparecchi di radiotelecomando
+Radiocassette tascabili
+Altri apparecchi combinati con un apparecchio per la registrazione o
+la riproduzione del suono
+Altri
+Apparecchi riceventi per la radiodiffusione che possono funzionare
+unicamente con una sorgente di energia esterna, del tipo utilizzato
+negli autoveicoli, combinati con un apparecchio per la registrazione
+o la riproduzione del suono, capaci di ricevere e decodificare dei
+segnali RDS (sistema di decodificazione di informazioni stradali)
+Altri
+Combinati con un apparecchio per la registrazione o la riproduzione
+del suono
+Non combinati con un apparecchio per la registrazione o la riproduzione del suono ma combinati con un apparecchio di orologeria
+Altri
+Altri
+Non concepiti per incorporare un dispositivo di visualizzazione o
+uno schermo video
+
+41
+
+0.632.20
+
+Tariffe doganali
+
+Voce
+
+SA2007
+
+094
+
+852910
+
+095
+
+852990
+
+ex
+
+096
+097
+098
+099
+100
+
+853180
+853190
+853630
+853650
+853690
+
+ex
+
+101
+
+853810
+
+102
+
+853939
+
+103
+
+854231
+
+104
+105
+106
+107
+108
+109
+
+854232
+854233
+854239
+854290
+854320
+854330
+
+ex
+
+110
+
+854370
+
+ex
+
+111
+112
+
+854370
+854370
+
+ex
+ex
+
+113
+114
+
+854370
+854370
+
+ex
+ex
+
+115
+
+854370
+
+ex
+
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125
+
+854390
+880260
+880390
+880521
+880529
+900120
+900190
+900219
+900220
+900290
+
+42
+
+ex*
+
+ex
+
+ex
+
+ex
+ex
+
+Designazione delle merci
+
+Antenne e riflettori di antenne di ogni tipo; parti riconoscibili come
+destinate ad essere utilizzate insieme a tali oggetti
+Altri, esclusi i moduli e i pannelli a diodi organici emettitori di luce
+(OLED) per gli apparecchi delle sottovoci 8528.72 o 8528.73
+Altri apparecchi, esclusi suonerie, cicalini, carillon di porte e simili
+Parti
+Altri apparecchi per la protezione dei circuiti elettrici
+Altri interruttori, sezionatori e commutatori
+Altri apparecchi, esclusi i morsetti per batterie dei tipi usati per gli
+autoveicoli delle voci 8702, 8703, 8704 o 8711
+Quadri, pannelli, mensole, banchi, armadi ed altri supporti della
+voce 8537, sprovvisti dei loro apparecchi
+Lampade fluorescenti a catodi freddi (CCFL) per la retroilluminazione di dispositivi di visualizzazione a schermo piatto
+Processori e dispositivi di controllori (controllers), anche combinati
+con memorie, convertitori, circuiti logici, amplificatori, orologi,
+circuiti di sincronizzazione o altri circuiti
+Memorie
+Amplificatori
+Altri
+Parti
+Generatori di segnali
+Macchine per la galvanoplastica e l’elettrolisi dei tipi usati esclusivamente o principalmente per la fabbricazione di circuiti stampati
+Articoli specificamente progettati per essere connessi ad apparecchi
+o strumenti telegrafici o telefonici o a reti telegrafiche o telefoniche
+Amplificatori di microonde
+Dispositivi senza filo a raggi infrarossi per il comando a distanza per
+console per videogiochi
+Registratori digitali di dati di volo
+Lettore elettronico portatile a batteria per la registrazione e la riproduzione di testi, immagini fisse o elementi audio
+Apparecchio per l’elaborazione di segnali digitali in grado di connettersi a una rete con o senza filo per missaggio suono
+Parti
+Satelliti per telecomunicazioni
+Parti di satelliti per le telecomunicazioni
+Simulatori di combattimento aereo e loro parti
+Altri
+Materie polarizzanti in fogli o in lastre
+Altri
+Altri
+Filtri
+Altri
+
+0.632.20
+
+Acc. istituente l’OMC
+
+Voce
+
+SA2007
+
+ex*
+
+126
+
+901050
+
+127
+128
+
+901060
+901090
+
+ex
+
+129
+130
+131
+132
+133
+134
+
+901110
+901180
+901190
+901210
+901290
+901310
+
+ex
+
+135
+136
+
+901320
+901390
+
+ex
+
+137
+138
+
+901410
+901420
+
+139
+140
+141
+142
+143
+144
+145
+146
+147
+148
+149
+150
+151
+152
+
+901480
+901490
+901510
+901520
+901540
+901580
+901590
+901811
+901812
+901813
+901819
+901820
+901850
+901890
+
+153
+154
+155
+
+902150
+902190
+902212
+
+156
+157
+158
+159
+160
+161
+
+902213
+902214
+902219
+902221
+902229
+902230
+
+ex
+
+Designazione delle merci
+
+Altri apparecchi e materiale per laboratori fotografici o cinematografici; negatoscopi
+Schermi per proiezioni
+Parti ed accessori di apparecchi e materiale delle sottovoci 901050 o
+901060
+Microscopi stereoscopici
+Altri microscopi
+Parti ed accessori
+Microscopi, diversi da quelli ottici; diffrattografi
+Parti ed accessori
+Cannocchiali per macchine, apparecchi o strumenti di questo capitolo o della sezione XVI
+Laser, diversi dai diodi laser
+Parti ed accessori, diversi da quelli per cannocchiali con mirino di
+puntamento per armi o per periscopi
+Bussole, comprese quelle di navigazione
+Strumenti ed apparecchi per la navigazione aerea o spaziale (diversi
+dalle bussole)
+Altri strumenti ed apparecchi
+Parti ed accessori
+Telemetri
+Teodoliti e tacheometri
+Strumenti ed apparecchi di fotogrammetria
+Altri strumenti ed apparecchi
+Parti ed accessori
+Elettrocardiografi
+Apparecchi di diagnosi a scansione ultrasonica
+Apparecchi di diagnosi ad immagine, a risonanza magnetica
+Altri
+Apparecchi a raggi ultravioletti o infrarossi
+Altri strumenti ed apparecchi per l’oftalmologia
+Strumenti ed apparecchi elettrochirurgici o elettromedicali e loro
+parti e accessori
+Stimolatori cardiaci («pacemakers») escluse le parti ed accessori
+Altri
+Apparecchi di tomografia pilotati da una macchina per il trattamento
+dell’informazione
+Apparecchi per uso odontoiatrico
+Altri, per uso medico, chirurgico o veterinario
+Per altri usi
+Per uso medico, chirurgico, odontoiatrico o veterinario
+Per altri usi
+Tubi a raggi X
+
+43
+
+0.632.20
+
+Tariffe doganali
+
+Voce
+
+SA2007
+
+ex*
+
+Designazione delle merci
+
+162
+163
+
+902290
+902300
+
+ex
+
+164
+165
+166
+167
+168
+169
+170
+171
+172
+173
+174
+
+902410
+902480
+902490
+902519
+902590
+902710
+902780
+902790
+902830
+902890
+903010
+
+175
+176
+177
+178
+
+903020
+903031
+903032
+903033
+
+ex
+
+179
+180
+181
+182
+183
+184
+185
+186
+187
+188
+189
+190
+
+903039
+903084
+903089
+903090
+903110
+903149
+903180
+903190
+903220
+903281
+950410
+950430
+
+ex
+
+191
+
+950490
+
+ex
+
+Parti ed accessori di apparecchi a raggi X
+Strumenti, apparecchi e modelli progettati per la dimostrazione (per
+esempio: nell’insegnamento o nelle esposizioni), non suscettibili di
+altri usi
+Macchine ed apparecchi per prove su metalli
+Altre macchine ed apparecchi
+Parti ed accessori
+Altri
+Parti ed accessori
+Analizzatori di gas o di fumi
+Altri strumenti ed apparecchi
+Microtomi; parti ed accessori
+Contatori di elettricità
+Parti ed accessori
+Strumenti e apparecchi per la misura o la rilevazione di radiazioni
+ionizzanti
+Oscilloscopi ed oscillografi
+Multimetri, senza dispositivo registratore
+Multimetri, con dispositivo registratore
+Altri, senza dispositivo registratore, esclusi gli strumenti per la
+misura della resistenza
+Altri, con dispositivo registratore
+Altri, con dispositivo registratore
+Altri
+Parti ed accessori
+Macchine per l’equilibratura delle parti meccaniche
+Altri
+Altri strumenti, apparecchi e macchine
+Parti ed accessori
+Manostati (pressostati)
+Idraulici o pneumatici
+Videogiochi dei tipi utilizzabili con un ricevitore della televisione
+Altri giochi a monete, banconote, carta bancaria, gettoni o qualsiasi
+altro mezzo di pagamento, esclusi i giochi di birilli automatici
+(bowlings) e i giochi di azzardo che erogano immediatamente una
+vincita in denaro
+Console e apparecchi per videogiochi, diversi da quelli della sottovoce 950430
+
+* Le sottovoci contemplate parzialmente sono contrassegnate dal simbolo «ex».
+
+44
+
+Acc. istituente l’OMC
+
+0.632.20
+
+Allegato B
+192
+
+Circuiti integrati multicomponenti: una combinazione di uno o più circuiti
+integrati monolitici, ibridi o multichip aventi almeno uno dei seguenti componenti: sensori, attuatori, oscillatori, risonatori a base di silicio o relative
+combinazioni o componenti che eseguono le funzioni degli articoli classificabili nelle voci 8532, 8533 e 8541, o degli induttori classificabili nella
+voce 8504, e che costituiscono a tutti gli effetti un corpo unico come un circuito integrato, per formare un componente del tipo utilizzato per l’assemblaggio su un circuito stampato o su altro supporto, mediante il collegamento
+di piedini (pin), conduttori, punti di saldatura, piazzole, piattine o attenuatori. Ai fini della presente definizione:
+1. I «componenti» possono essere separati, fabbricati indipendentemente
+gli uni dagli altri e successivamente assemblati in un circuito integrato
+multicomponenti o integrati in altri componenti.
+2. L’espressione «a base di silicio» indica che il componente è installato
+su un substrato di silicio o costituito da materiali di silicio oppure è fabbricato su un chip di circuito integrato.
+3.a) I «sensori a base di silicio» sono costituiti da strutture microelettroniche
+o meccaniche create nella massa o sulla superficie di un semiconduttore
+e la cui funzione consiste nel rilevare quantità fisiche o chimiche e convertirle in segnali elettrici quando si producono variazioni delle proprietà elettriche o si verifica una deformazione di una struttura meccanica.
+Le «quantità fisiche o chimiche» si riferiscono a fenomeni reali quali la
+pressione, le onde acustiche, l’accelerazione, la vibrazione, il movimento, l’orientamento, la tensione, l’intensità di campo magnetico,
+l’intensità di campo elettrico, la luce, la radioattività, l’umidità, il flusso, la concentrazione delle sostanze chimiche e così via.
+3.b) Gli «attuatori a base di silicio» sono costituiti da strutture microelettroniche e meccaniche create nella massa o sulla superficie di un semiconduttore e la cui funzione consiste nel convertire i segnali elettrici in
+movimento fisico.
+3.c) I «risonatori a base di silicio» sono componenti costituiti da strutture
+microelettroniche o meccaniche create nella massa o sulla superficie di
+un semiconduttore e la cui funzione consiste nel generare un’oscillazione meccanica o elettrica di frequenza predefinita che dipende dalla
+geometria fisica di tali strutture in risposta a un input esterno.
+3.d) Gli «oscillatori a base di silicio» sono componenti attivi costituiti da
+strutture microelettroniche o meccaniche create nella massa o sulla superficie di un semiconduttore e la cui funzione consiste nel generare
+un’oscillazione meccanica o elettrica di frequenza predefinita che dipende dalla geometria fisica di tali strutture.
+
+45
+
+0.632.20
+
+Tariffe doganali
+
+193
+
+Moduli di retroilluminazione a diodi emettitori di luce (LED), che sono
+fonti di illuminazione consistenti in uno o più LED e uno o più connettori,
+montati su un circuito stampato o altri sostrati simili, e altri componenti passivi, anche combinati con componenti ottici o diodi di protezione, usati come
+retroilluminazione negli schermi a cristalli liquidi (LCD).
+
+194
+
+Dispositivi di inserimento di dati sensibili al tocco (cosiddetti schermi
+tattili) senza capacità di visualizzazione, destinati a essere incorporati in apparecchiature munite di schermi, che funzionano mediante la rilevazione della presenza e la localizzazione di un tocco entro la superficie dello schermo.
+Il rilevamento del tocco può avvenire tramite resistenza, capacità elettrostatica, riconoscimento di impulsi acustici, luci infrarosse o altra tecnologia
+sensibile al tocco.
+
+195
+
+Cartucce d’inchiostro (con o senza testina di stampa integrata) da inserire
+negli apparecchi di cui alle sottovoci 844331, 844332 o 844339 e contenenti
+componenti meccanici o elettrici; cartucce di toner termoplastiche o elettrostatiche (con o senza parti mobili), da inserire negli apparecchi di cui alle
+sottovoci 844331, 844332 o 844339; inchiostro solido in formati progettati
+per essere inseriti negli apparecchi di cui alle sottovoci 844331, 844332 o
+844339.
+
+196
+
+Stampati che danno diritto di accesso, installazione, riproduzione o altro
+utilizzo di programmi informatici (inclusi giochi), dati, contenuto o servizi
+internet (incluso il contenuto integrato nei giochi o nelle applicazioni), o servizi per le telecomunicazioni (inclusi servizi mobili)**.
+
+197
+
+Tamponi lucidanti autoadesivi di forma circolare del tipo utilizzato per la
+fabbricazione di dischi (wafer) a semiconduttore.
+
+198
+
+Scatole, casse, casellari e oggetti simili, di materie plastiche, appositamente
+costruiti per il trasporto o l’imballaggio di dischi (wafer) a semiconduttore,
+maschere o reticoli, delle sottovoci 392310 o 848690.
+
+199
+
+Pompe a vuoto dei tipi usati esclusivamente o principalmente per la fabbricazione di semiconduttori o di dispositivi di visualizzazione a schermo piatto.
+
+200
+
+Macchine per la pulizia al plasma destinate a rimuovere i contaminanti
+organici dai campioni e portacampioni per microscopi elettronici.
+
+46
+
+Acc. istituente l’OMC
+
+0.632.20
+
+201
+
+Dispositivi educativi elettronici, interattivi e portatili, concepiti principalmente per i bambini.
+
+**
+
+La soppressione dei dazi per gli stampati incide unicamente sui diritti e sugli
+obblighi in relazione al commercio di beni e non incide pertanto sull’accesso
+dei Partecipanti al mercato per aspetti che esulano dai dazi. Nessun elemento
+dell’Accordo sull’ampliamento dell’ITA (Accordo sulle tecnologie
+dell’informazione) impedisce a un membro del medesimo di disciplinare il
+contenuto di tali merci compresi, tra l’altro, i contenuti Internet. Nessuna disposizione dell’accordo sull’ampliamento dell’ITA incide sui diritti e sugli
+obblighi delle Parti di accesso al mercato in materia di commercio di servizi
+o impedisce a un membro di disciplinare il proprio mercato dei servizi.
+
+47
 
 0.632.20
 
@@ -1315,12 +2622,12 @@ dell’Accordo generale sulle tariffe doganali
 e sul commercio 1994
 
 I Membri,
-avendo condotto negoziati nell’ambito del GATT 194724, conformemente alla
+avendo condotto negoziati nell’ambito del GATT 194727, conformemente alla
 Dichiarazione dei Ministri sull’Uruguay Round,
 concordano quanto segue:
 1. L’elenco relativo a un Membro allegato al presente Protocollo diventa l’Elenco
 del GATT 1994 relativo a quel Membro il giorno in cui l’Accordo OMC entra in
-vigore per quel Membro25. Gli elenchi presentati in conformità della Decisione dei
+vigore per quel Membro28. Gli elenchi presentati in conformità della Decisione dei
 Ministri sulle misure a favore dei paesi meno avanzati si considerano allegati al presente protocollo.
 2. Salvo diverse indicazioni nell’Elenco di un Membro, le riduzioni tariffarie concordate da ciascun Membro sono introdotte attraverso cinque riduzioni identiche
 delle aliquote, la prima delle quali diviene applicabile alla data di entrata in vigore
@@ -1341,10 +2648,10 @@ allegati al presente protocollo e soggetta ad esame multilaterale da parte dei M
 fatti salvi i diritti e gli obblighi dei Membri derivanti dagli Accordi figuranti
 all’allegato 1A dell’Accordo OMC.
 
-24
-25
+27
+28
 
-32
+48
 
 RS 0.632.21
 L’elenco svizzero degli impegni e delle concessioni riguardanti i prodotti industriali e
@@ -1392,7 +2699,7 @@ applicano unicamente all’Egitto, al Perù, al Sudafrica e all’Uruguay.
 spagnola, cosi come e specificato in ciascun elenco.
 9. La data del presente protocollo e il 15 aprile 1994.
 
-33
+49
 
 0.632.20
 
@@ -1400,7 +2707,7 @@ Tariffe doganali
 
 Allegato 1A.3
 
-Accordo sull’agricoltura26
+Accordo sull’agricoltura29
 
 I Membri,
 Avendo deciso di porre le basi per l’avvio di un processo di riforma degli scambi
@@ -1430,9 +2737,9 @@ considerando i possibili effetti negativi dell’attuazione del programma di rif
 paesi in via di sviluppo meno avanzati e importatori netti di prodotti alimentari,
 Hanno convenuto quanto segue:
 
-26
+29
 
-34
+50
 
 L’elenco svizzero degli impegni e delle concessioni riguardanti i prodotti industriali e
 agricoli è disponibile solo in lingua francese presso l’Ufficio centrale federale degli
@@ -1487,7 +2794,7 @@ e)
 per «sovvenzioni all’esportazione» si intendono le sovvenzioni in funzione
 delle esportazioni, comprese le sovvenzioni all’esportazione elencate all’articolo 9 del presente Accordo;
 
-35
+51
 
 0.632.20
 
@@ -1546,7 +2853,7 @@ sezione I della Parte IV del suo Elenco.
 3. Fatte salve le disposizioni dell’articolo 9, paragrafi 2, lettera b) e 4, un Membro
 non concede le sovvenzioni all’esportazione ai sensi dell’articolo 9, paragrafo 1 per i
 prodotti agricoli o gruppi di prodotti precisati nella sezione II della Parte IV del suo
-36
+52
 
 Acc. istituente l’OMC
 
@@ -1564,7 +2871,7 @@ Accesso al mercato
 1. Le concessioni in materia di accesso al mercato contenute negli Elenchi riguardano consolidamenti e riduzioni delle tariffe, nonché altri impegni in materia di
 accesso al mercato ivi specificati.
 2. I Membri non mantengono, adottano, né ripristinano nessuna misura del tipo di
-quelle di cui sia stata disposta la trasformazione in dazi doganali ordinari27, salvo
+quelle di cui sia stata disposta la trasformazione in dazi doganali ordinari30, salvo
 diversa disposizione dell’articolo 5 e dell’allegato 5.
 Art. 5
 
@@ -1579,7 +2886,7 @@ come oggetto di una concessione per la quale possono essere invocate le disposiz
 del presente articolo, se:
 a)
 
-27
+30
 
 il volume delle importazioni del prodotto in questione nel territorio doganale
 del Membro che accorda la concessione durante un qualsiasi anno supera un
@@ -1592,11 +2899,10 @@ discrezionali, misure non tariffarie mantenute tramite imprese commerciali di St
 autolimitazione delle esportazioni e misure analoghe alla frontiera eccetto i dazi doganali
 ordinari, mantenute o meno in virtù di deroghe per singolo paese alle disposizioni del
 GATT 1947 (RS 0.632.21), ma non le misure mantenute in virtù di disposizioni adottate
-ai fini della bilancia dei pagamenti o di altre disposizioni generali, non specificamente
-relative all’agricoltura, del GATT 1994 o degli altri accordi commerciali multilaterali di
-cui all’allegato 1A dell’accordo OMC.
+ai fini della bilancia dei pagamenti o di altre disposizioni generali, non specificamente relative all’agricoltura, del GATT 1994 o degli altri Acc. commerciali multilaterali di cui
+all’all. 1A dell’Acc. OMC.
 
-37
+53
 
 0.632.20
 b)
@@ -1604,7 +2910,7 @@ b)
 Tariffe doganali
 
 il prezzo al quale le importazioni del prodotto in questione possono penetrare nel territorio doganale del Membro contraente che accorda la concessione, quale determinato in base al prezzo all’importazione cif della spedizione interessata espresso in moneta nazionale, è inferiore ad un prezzo
-limite pari al prezzo medio di riferimento nel periodo dal 1986 al 198828 per
+limite pari al prezzo medio di riferimento nel periodo dal 1986 al 198831 per
 il prodotto in questione.
 
 2. Le importazioni oggetto di impegni in materia di accesso corrente e minimo stabiliti come parte di una concessione di cui al paragrafo 1 sono contabilizzate ai fini
@@ -1619,7 +2925,7 @@ tale anno.
 4. Il dazio addizionale imposto in virtù del paragrafo 1, lettera a) può essere mantenuto soltanto fino alla fine dell’anno in cui è stato imposto e può essere riscosso
 soltanto ad un livello non superiore ad un terzo del livello del dazio doganale ordinario in vigore nell’anno in cui la misura è stata presa. Il livello limite viene stabilito
 secondo il seguente schema basato sulle possibilità di accesso al mercato definite
-come le importazioni quali percentuale del corrispondente consumo interno29 nei tre
+come le importazioni quali percentuale del corrispondente consumo interno32 nei tre
 anni precedenti per i quali sono disponibili dati:
 a)
 
@@ -1642,11 +2948,11 @@ Membro che accorda la concessione è superiore alla somma di (x), livello limite
 base di cui sopra moltiplicato per il quantitativo medio di importazioni nei tre anni
 precedenti per i quali sono disponibili dati, e di (y), variazione del volume assoluto
 
-28
+31
 
-29
+32
 
-38
+54
 
 Il prezzo di riferimento utilizzato per invocare il presente comma è in generale il valore
 unitario medio CIF del prodotto in questione oppure un prezzo appropriato in relazione
@@ -1711,7 +3017,7 @@ di applicazione delle misure in questione. I Membri che prendono misure in base 
 paragrafo 1, lettera b) ne informano per iscritto, fornendo i dati pertinenti, il Comitato agricoltura entro 10 giorni dall’attuazione della prima di tali misure oppure, per
 i prodotti deperibili e stagionali, della prima misura di qualsiasi periodo. I Membri si
 impegnano, per quanto possibile, a non avvalersi delle disposizioni del paragrafo 1,
-lettera b) quando il volume delle importazioni dei prodotti interessati sia in diminu39
+lettera b) quando il volume delle importazioni dei prodotti interessati sia in diminu55
 
 0.632.20
 
@@ -1747,7 +3053,7 @@ produttori agricoli espresso in termini di MAS totale corrente non superi il cor
 del suo Elenco.
 4. a)
 
-40
+56
 
 Un Membro non è tenuto a inserire nel calcolo della sua MAS totale corrente
 né a ridurre:
@@ -1820,7 +3126,7 @@ Impegni in materia di sovvenzioni all’esportazione
 
 1. Sono soggette a impegni di riduzione nel quadro del presente Accordo le seguenti
 sovvenzioni all’esportazione:
-41
+57
 
 0.632.20
 
@@ -1885,7 +3191,7 @@ dall’inizio del periodo di attuazione all’anno in questione, non siano
 superiori agli importi cumulativi che sarebbero risultati dalla piena
 osservanza dei relativi livelli d’impegno annui in materia di spesa spe-
 
-42
+58
 
 Acc. istituente l’OMC
 
@@ -1930,7 +3236,7 @@ assicurazione soltanto conformemente ad esse.
 3. Qualora un Membro sostenga che un quantitativo esportato oltre il livello di un
 impegno di riduzione non è oggetto di sovvenzioni, deve provare che per il quantitativo in questione non è stata concessa alcuna sovvenzione all’esportazione, elencata o meno all’articolo 9.
 
-43
+59
 
 0.632.20
 
@@ -1953,7 +3259,7 @@ c)
 
 gli aiuti siano forniti per quanto possibile a titolo di dono o a condizioni non
 meno agevolate di quelle di cui all’articolo IV della convenzione relativa
-all’aiuto alimentare del 198630.
+all’aiuto alimentare del 198633.
 
 Art. 11
 
@@ -1988,11 +3294,12 @@ fornisce, su richiesta, all’altro Membro le necessarie informazioni.
 2. Le disposizioni del presente articolo non si applicano ai paesi in via di sviluppo
 Membri, a meno che la misura non venga presa da un paese in via di sviluppo Membro, che sia esportatore netto del prodotto alimentare in questione.
 
-30
+33
 
-44
+60
 
-RS 0.916.111.311
+[RU 1986 2049, 1987 1815, 1989 1541, 1991 800 801, 1994 356 357. RU 1996 2642]
+Vedi ora l’Acc. internazionale sui cereali del 1995 (RS 0.916.111.311).
 
 Acc. istituente l’OMC
 
@@ -2006,12 +3313,12 @@ Cautela
 Durante il periodo di attuazione, in deroga alle disposizioni del GATT 1994 e
 dell’Accordo sulle sovvenzioni e sulle misure compensative (denominato nel presente articolo «Accordo sulle sovvenzioni»):
 
-31
+34
 
 a)
 
 le misure interne di sostegno interamente conformi alle disposizioni dell’allegato 2 del presente Accordo sono:
-i) sovvenzioni che non danno diritto ad azione legale agli effetti dell’applicazione dei dazi compensativi31;
+i) sovvenzioni che non danno diritto ad azione legale agli effetti dell’applicazione dei dazi compensativi34;
 ii) non soggette ad azione basata sull’articolo XVI del GATT 1994 e sulla
 Parte III dell’Accordo sulle sovvenzioni; e
 iii) non soggette ad azione basata sull’annullamento o sulla riduzione in
@@ -2041,11 +3348,11 @@ c)
 le sovvenzioni all’esportazione interamente conformi alle disposizioni della
 parte V del presente Accordo, quali risultano nell’Elenco di ciascun Membro:
 
-Ai fini del presente articolo, per «dazi compensativi» si intendono quelli di cui
-all’articolo VI del GATT 1994 e alla Parte V dell’Accordo sulle sovvenzioni e sulle
+Ai fini del presente art., per «dazi compensativi» si intendono quelli di cui
+all’art. VI del GATT 1994 e alla Parte V dell’Acc. sulle sovvenzioni e sulle
 misure compensative.
 
-45
+61
 
 0.632.20
 
@@ -2093,7 +3400,7 @@ sui paesi meno avanzati e sui paesi in via di sviluppo importatori netti di prod
 alimentari.
 2. Il Comitato agricoltura controllerà, nel modo adeguato, il seguito dato alla suddetta decisione.
 
-46
+62
 
 Acc. istituente l’OMC
 
@@ -2140,7 +3447,7 @@ Proseguimento del processo di riforma
 
 Riconoscendo che l’obiettivo a lungo termine di riduzioni progressive sostanziali del
 sostegno e della protezione ai fini di una riforma fondamentale è un processo continuo, i Membri convengono che un anno prima della fine del periodo di attuazione si
-47
+63
 
 0.632.20
 
@@ -2178,86 +3485,120 @@ cui all’allegato 1A dell’Accordo OMC si applicano fatte salve le disposizion
 presente Accordo.
 2. Gli allegati del presente Accordo ne costituiscono parte integrante.
 
-48
+64
 
 0.632.20
 
 Acc. istituente l’OMC
 
 Allegato 1
-
 Prodotti contemplati dall’Accordo
+
 1. Il presente Accordo si applica ai seguenti prodotti:
 i)
 
-Capitoli SA 1-24, salvo pesci e pesci preparati, più32
+Capitoli SA 1-24, salvo pesci e pesci preparati, più35
 
 ii)
 
 Codice SA
-Codice SA
-Voce SA
-Voci SA
 
 2905.43
-2905.44
-33.01
-da 35.01 a 35.05
+
+(mannitolo)
 
 Codice SA
-Codice SA
-Voci SA
+
+2905.44
+
+(sorbitolo)
+
 Voce SA
+
+33.01
+
+(oli essenziali)
+
 Voci SA
-Voci SA
-Voci SA
+
+da 35.01 a
+35.05
+
+(sostanze albuminoidi; prodotti a base
+di amidi o di fecole modificati; colle)
+
+Codice SA
 
 3809.10
+
+(agenti d’apprettatura o di finitura)
+
+Codice SA
+
 3823.60
-da 41.01 a 41.03
-43.01
-da 50.01 a 50.03
-da 51.01 a 51.03
-da 52.01 a 52.03
+
+(sorbitolo, n.d.a)
+
+Voci SA
+
+da 41.01 a
+41.03
+
+(pelli)
 
 Voce SA
+
+(pelli da pellic- (pelli da pellicceria gregge)
+ceria gregge)
+
+Voci SA
+
+da 50.01 a
+50.03
+
+(seta greggia e cascami di seta)
+
+Voci SA
+
+51.01 a 51.03
+
+(lane e peli)
+
+Voci SA
+
+52.01 a 52.03
+
+(cotone greggio, cascami e cotone
+cardato o pettinato)
+
 Voce SA
 
 53.01
+
+(lino greggio)
+
+Voce SA
+
 53.02
 
-(mannitolo)
-(sorbitolo)
-(oli essenziali)
-(sostanze albuminoidi; prodotti a
-base di amidi o di fecole
-modificati; colle)
-(agenti d’apprettatura o di finitura)
-(sorbitolo, n.d.a)
-(pelli)
-(pelli da pellicceria gregge)
-(seta greggia e cascami di seta)
-(lane e peli)
-(cotone greggio, cascami e cotone
-cardato o pettinato)
-(lino greggio)
 (canapa greggia)
 
 2. Quanto precede non comporta limitazioni per quanto riguarda i prodotti contemplati dall’Accordo sull’applicazione delle misure sanitarie e fitosanitarie.
 
-32
+35
 
 La designazione dei prodotti tra parentesi non è necessariamente esauriente.
 
-49
+65
 
 0.632.20
 
 Tariffe doganali
 
 Allegato 2
+Sostegno interno:
+Base per l’esonero dagli impegni di riduzione
 
-Sostegno interno: base per l’esonero dagli impegni di riduzione
 1. Le misure di sostegno interno per le quali si chiede l’esonero dagli impegni di
 riduzione devono soddisfare il requisito fondamentale di non avere, se non eventualmente a livello minimo, effetti distorsivi degli scambi o effetti sulla produzione.
 Pertanto, tutte le misure per le quali si chiede l’esonero devono rispondere ai seguenti criteri di base:
@@ -2279,7 +3620,7 @@ forniscono servizi o benefici all’agricoltura o alla comunità rurale. Esse no
 soddisfano i criteri generali di cui sopra al paragrafo 1 e, ove precisate, condizioni
 connesse alle singole politiche:
 
-50
+66
 
 a)
 
@@ -2310,22 +3651,22 @@ f)
 servizi di marketing e promozione, ivi comprese informazioni di mercato,
 consulenza e promozione per particolari prodotti, ma escluse le spese a fini
 non precisati che potrebbero essere utilizzate dai venditori per ridurre il loro
-prezzo di vendita o conferire un vantaggio economico diretto agli acquirenti;
-e
-
-g)
-
-servizi infrastrutturali comprendenti: reti elettriche, strade e altri mezzi di
-trasporto, strutture commerciali e portuali, approvvigionamento idrico, dighe
 
 Acc. istituente l’OMC
 
 0.632.20
 
+prezzo di vendita o conferire un vantaggio economico diretto agli acquirenti;
+e
+g)
+
+servizi infrastrutturali comprendenti: reti elettriche, strade e altri mezzi di
+trasporto, strutture commerciali e portuali, approvvigionamento idrico, dighe
 e reti fognarie e lavori infrastrutturali connessi a programmi ambientali. In
 ogni caso la spesa deve essere destinata unicamente alla fornitura o costruzione di opere permanenti, e non deve comprendere la fornitura sovvenzionata di installazioni nelle aziende tranne per l’erogazione dei pubblici servizi
 normalmente disponibili. Non deve comprendere inoltre sovvenzioni per fattori di produzione o costi d’esercizio, né prezzi di utenza preferenziali.
-3. Stoccaggio pubblico a fini di sicurezza alimentare33 34
+
+3. Stoccaggio pubblico a fini di sicurezza alimentare36 37
 Spese (o agevolazioni) relative alla costituzione e conservazione di scorte di prodotti
 nel quadro di un programma di sicurezza alimentare previsto dalla legislazione
 nazionale. Può anche trattarsi di un aiuto statale allo stoccaggio privato di prodotti
@@ -2336,7 +3677,7 @@ essere finanziariamente trasparente. L’acquisto delle derrate da parte dello S
 deve essere effettuato ai prezzi correnti di mercato e il prezzo di vendita dei prodotti
 stoccati non deve essere inferiore al prezzo corrente del prodotto e della qualità in
 questione sul mercato interno.
-4. Aiuto alimentare interno35
+4. Aiuto alimentare interno38
 Spese (o agevolazioni) per la fornitura di aiuti alimentari interni alle fasce bisognose
 della popolazione.
 L’ammissibilità all’aiuto alimentare è subordinata a criteri chiaramente definiti connessi a obiettivi nutrizionali. L’aiuto consiste nella fornitura diretta di viveri agli
@@ -2344,39 +3685,36 @@ interessati o nella fornitura dei mezzi atti a consentire a coloro che rispondon
 criteri stabiliti di acquistare i prodotti a prezzi di mercato o sovvenzionati.
 L’acquisto delle derrate da parte dello Stato deve essere effettuato ai prezzi correnti
 di mercato e il finanziamento e la gestione dell’aiuto devono essere trasparenti.
-5. Pagamenti diretti ai produttori
-Il sostegno fornito mediante pagamenti diretti (o agevolazioni, compresi pagamenti
-in natura) ai produttori per i quali viene chiesto l’esonero dagli impegni di riduzione
-deve soddisfare i criteri di base di cui sopra al paragrafo 1, nonché i criteri specifici
 
-33
+36
 
-34
+37
 
-35
+38
 
-Ai fini del par. 3 del presente allegato, si considerano conformi alle disposizioni in esso
+Ai fini del par. 3 del presente all., si considerano conformi alle disposizioni in esso
 contenute i programmi statali di stoccaggio a fini di sicurezza alimentare nei paesi in via
 di sviluppo attuati in modo trasparente e gestiti secondo orientamenti e criteri oggettivi
 pubblicati ufficialmente, compresi i programmi nell’ambito dei quali le scorte di derrate a
-fini di sicurezza alimentare sono acquistate e fornite a prezzi amministrati, purché la
-differenza tra il prezzo d’acquisto e il prezzo di riferimento esterno sia conteggiata nella
+fini di sicurezza alimentare sono acquistate e fornite a prezzi amministrati, purché la differenza tra il prezzo d’acquisto e il prezzo di riferimento esterno sia conteggiata nella
 MAS.
-Ai fini dei par. 3 e 4 del presente allegato, la fornitura di prodotti alimentari a prezzi
-sovvenzionati al fine di soddisfare il fabbisogno alimentare delle popolazioni urbane e
+Ai fini dei par. 3 e 4 del presente all., la fornitura di prodotti alimentari a prezzi sovvenzionati al fine di soddisfare il fabbisogno alimentare delle popolazioni urbane e
 rurali bisognose dei paesi in via di sviluppo su base regolare a prezzi equi si ritiene
 conforme alle disposizioni del presente paragrafo.
-Ai fini dei par. 3 e 4 del presente allegato, la fornitura di prodotti alimentari a prezzi
-sovvenzionati al fine di soddisfare il fabbisogno alimentare delle popolazioni urbane e
+Ai fini dei par. 3 e 4 del presente all., la fornitura di prodotti alimentari a prezzi sovvenzionati al fine di soddisfare il fabbisogno alimentare delle popolazioni urbane e
 rurali bisognose dei paesi in via di sviluppo su base regolare a prezzi equi si ritiene
 conforme alle disposizioni del presente paragrafo.
 
-51
+67
 
 0.632.20
 
 Tariffe doganali
 
+5. Pagamenti diretti ai produttori
+Il sostegno fornito mediante pagamenti diretti (o agevolazioni, compresi pagamenti
+in natura) ai produttori per i quali viene chiesto l’esonero dagli impegni di riduzione
+deve soddisfare i criteri di base di cui sopra al paragrafo 1, nonché i criteri specifici
 per i singoli tipi di pagamento diretto di cui ai paragrafi da 6 a 13. Qualora l’esonero
 dalla riduzione sia chiesto per un tipo di pagamento diretto esistente o nuovo, diverso da quelli di cui ai paragrafi da 6 a 13, esso deve essere conforme, oltre che ai
 criteri generali di cui al paragrafo 1, ai criteri di cui al paragrafo 6, lettere da b) a e).
@@ -2408,7 +3746,7 @@ Nessuna produzione è richiesta per ricevere i pagamenti.
 7. Partecipazione finanziaria dello Stato a programmi di assicurazione e di garanzia
 del reddito
 
-52
+68
 
 a)
 
@@ -2433,16 +3771,16 @@ alcun rapporto con il tipo o il volume della produzione (compresi i capi di
 bestiame) attuata dal produttore, con i prezzi, interni o internazionali, di tale
 produzione, né con i fattori di produzione utilizzati.
 
+Acc. istituente l’OMC
+
 d)
+
+0.632.20
 
 Se un produttore riceve nello stesso anno pagamenti ai sensi del presente
 paragrafo e del paragrafo 8 (soccorso in caso di calamità naturali), il totale di
 detti pagamenti deve essere inferiore al 100 per cento della perdita che egli
 ha complessivamente subìto.
-
-Acc. istituente l’OMC
-
-0.632.20
 
 8. Pagamenti (diretti o mediante partecipazione finanziaria dello Stato a sistemi di
 assicurazione dei raccolti) in seguito a calamità naturali
@@ -2499,6 +3837,12 @@ L’ammissibilità ai pagamenti in questione deve essere determinata in base a
 criteri chiaramente definiti nell’ambito di programmi intesi a ritirare terra o
 altre risorse, comprese quelle zootecniche, dalla produzione agricola commerciabile.
 
+69
+
+0.632.20
+
+Tariffe doganali
+
 b)
 
 I pagamenti sono condizionati, per la terra, al ritiro dalla produzione agricola
@@ -2508,12 +3852,8 @@ cessione permanente e definitiva.
 c)
 
 I pagamenti non comportano obblighi né indicazioni circa impieghi alternativi della terra o delle altre risorse implicanti la produzione di prodotti agricoli commerciabili.
-53
 
-0.632.20
 d)
-
-Tariffe doganali
 
 I pagamenti non possono essere connessi al tipo o alla quantità della produzione né ai prezzi, interni o internazionali, di produzioni attuate utilizzando
 la terra o altre risorse rimaste in produzione.
@@ -2564,24 +3904,24 @@ L’importo del pagamento deve essere limitato ai costi supplementari o alla
 perdita di reddito derivanti dall’osservanza del programma statale.
 
 13. Pagamenti nel quadro di programmi di assistenza regionale
-
-54
-
 a)
 
+70
+
 L’ammissibilità ai pagamenti in questione è limitata ai produttori delle
-regioni svantaggiate. Ciascuna di queste deve essere un’area geografica contigua chiaramente designata con un’identità economica e amministrativa definibile, considerata svantaggiata in base a criteri neutrali e oggettivi chiaramente precisati in leggi o regolamenti e tali da indicare che le difficoltà della
-regione derivano da circostanze non soltanto provvisorie.
-
-b)
-
-L’importo dei pagamenti in un dato anno non può essere stabilito in relazione o in base al tipo o al volume della produzione (ivi compresi i capi di
+regioni svantaggiate. Ciascuna di queste deve essere un’area geografica contigua chiaramente designata con un’identità economica e amministrativa de-
 
 Acc. istituente l’OMC
 
 0.632.20
 
+finibile, considerata svantaggiata in base a criteri neutrali e oggettivi chiaramente precisati in leggi o regolamenti e tali da indicare che le difficoltà della
+regione derivano da circostanze non soltanto provvisorie.
+b)
+
+L’importo dei pagamenti in un dato anno non può essere stabilito in relazione o in base al tipo o al volume della produzione (ivi compresi i capi di
 bestiame) attuata dal produttore in un anno successivo al periodo di riferimento, salvo per ridurre tale produzione.
+
 c)
 
 L’importo dei pagamenti in un dato anno non può essere stabilito in relazione o in base ai prezzi, interni o internazionali, di produzioni attuate in un
@@ -2602,15 +3942,16 @@ f)
 
 I pagamenti sono limitati ai costi supplementari o alla perdita di reddito connessi all’esercizio dell’agricoltura nell’area indicata.
 
-55
+71
 
 0.632.20
 
 Tariffe doganali
 
 Allegato 3
+Sostegno interno:
+Calcolo della misura aggregata di sostegno
 
-Sostegno interno: Calcolo della misura aggregata di sostegno
 1. Fatte salve le disposizioni dell’articolo 6, una misura aggregata di sostegno
 (MAS) viene calcolata singolarmente per ciascun prodotto agricolo di base che
 benefici di un sostegno dei prezzi di mercato, di pagamenti diretti non esenti o di
@@ -2638,16 +3979,16 @@ tener conto delle differenze di qualità nella misura necessaria.
 10. Pagamenti diretti non esenti: i pagamenti diretti non esenti che dipendono da
 una differenza di prezzo si calcolano o sulla base del divario tra il prezzo fisso di
 riferimento e il prezzo amministrato applicato moltiplicato per la quantità di produzione ammissibile al prezzo amministrato o sulla base delle spese di bilancio.
-11. Il prezzo fisso di riferimento è determinato sulla base degli anni dal 1986 al
-1988 ed è generalmente costituito dal prezzo reale utilizzato per determinare i tassi
-di pagamento.
 
-56
+72
 
 Acc. istituente l’OMC
 
 0.632.20
 
+11. Il prezzo fisso di riferimento è determinato sulla base degli anni dal 1986 al
+1988 ed è generalmente costituito dal prezzo reale utilizzato per determinare i tassi
+di pagamento.
 12. I pagamenti diretti non esenti connessi a fattori diversi dal prezzo si misurano
 sulla base delle spese di bilancio.
 13. Altre misure non esenti, in particolare sovvenzioni per fattori di produzione e
@@ -2657,15 +3998,16 @@ del divario tra il prezzo del prodotto o servizio sovvenzionato e un prezzo di m
 rappresentativo per un prodotto o servizio simile moltiplicato per la quantità del
 prodotto o servizio.
 
-57
+73
 
 0.632.20
 
 Tariffe doganali
 
 Allegato 4
+Sostegno interno:
+Calcolo della misura equivalente di sostegno
 
-Sostegno interno: Calcolo della misura equivalente di sostegno
 1. Fatte salve le disposizioni dell’articolo 6, si calcolano misure equivalenti di sostegno in relazione a tutti i prodotti agricoli di base per i quali, nei casi in cui esiste un
 sostegno dei prezzi di mercato quale definito nell’allegato 3, non sia possibile calcolare tale componente della MAS. Per i prodotti in questione il livello di base per
 l’attuazione degli impegni di riduzione del sostegno interno consiste di una componente corrispondente al sostegno dei prezzi di mercato espressa in termini di misure
@@ -2687,14 +4029,16 @@ di base in questione. Le misure destinate alle imprese di trasformazione sono co
 prodotti agricoli di base. Specifiche imposte o tasse agricole pagate dai produttori
 riducono le misure equivalenti di sostegno di un importo corrispondente.
 
-58
+74
 
 Acc. istituente l’OMC
 
 0.632.20
-Allegato 5
 
-Trattamento speciale in relazione all’articolo 4, paragrafo 2
+Allegato 5
+Trattamento
+speciale in relazione all’articolo 4, paragrafo 2
+
 Sezione A
 1. Le disposizioni dell’articolo 4, paragrafo 2 non si applicano a decorrere
 dall’entrata in vigore dell’Accordo OMC ai prodotti agricoli di base né ai relativi
@@ -2736,14 +4080,14 @@ anno del periodo di attuazione viene mantenuto nell’Elenco del Membro in quest
 3. Eventuali negoziazioni sulla possibilità di mantenere il trattamento speciale di cui
 al paragrafo 1 dopo la fine del periodo di attuazione saranno portate a termine entro
 lo stesso periodo di attuazione nell’ambito dei negoziati di cui all’articolo 20 del
-presente Accordo, tenendo conto dei fattori inerenti ad aspetti di carattere non commerciale.
 
-59
+75
 
 0.632.20
 
 Tariffe doganali
 
+presente Accordo, tenendo conto dei fattori inerenti ad aspetti di carattere non commerciale.
 4. Se in seguito alla negoziazione di cui al paragrafo 3 si conviene che un Membro
 può continuare ad applicare il trattamento speciale, tale Membro procede a concessioni supplementari e accettabili, quali determinate nel quadro della medesima negoziazione.
 5. Se il trattamento speciale non può essere prolungato oltre la fine del periodo di
@@ -2758,16 +4102,16 @@ nell’Elenco del Membro interessato e applicati, dall’inizio dell’anno in c
 periodo di attuazione in uguali frazioni annue. I dazi in questione sono stabiliti in
 base ed equivalenti tariffari da calcolare secondo le indicazioni accluse al presente
 allegato.
+
 Sezione B
 7. Le disposizioni dell’articolo 4, paragrafo 2 non sono inoltre applicabili a decorrere dall’entrata in vigore dell’Accordo OMC ad un prodotto agricolo di base che
 costituisca la componente principale della dieta tradizionale di un paese in via di
 sviluppo Membro e in relazione al quale sussistano, oltre alle condizioni di cui al
 paragrafo 1 lettere da a) a d), nella misura in cui si applicano ai prodotti in questione,
 le seguenti condizioni:
-
-60
-
 a)
+
+76
 
 le possibilità minime di accesso in relazione ai prodotti in questione, quali
 specificate nella sezione I-B della Parte I dell’Elenco del paese in via di sviluppo Membro interessato, corrispondono all’1 per cento del consumo interno dei medesimi prodotti nel periodo di riferimento a decorrere dall’inizio
@@ -2779,14 +4123,14 @@ di riferimento fino all’inizio del decimo anno. Successivamente, il livello
 delle possibilità minime di accesso risultante da questa formula nel decimo
 anno viene mantenuto nell’Elenco del paese in via di sviluppo Membro interessato;
 
+Acc. istituente l’OMC
+
 b)
+
+0.632.20
 
 appropriate possibilità di accesso al mercato sono state previste in relazione
 ad altri prodotti nel quadro del presente Accordo.
-
-Acc. istituente l’OMC
-
-0.632.20
 
 8. Eventuali negoziati sulla possibilità di un proseguimento del trattamento speciale
 di cui al paragrafo 7 oltre la fine del decimo anno dall’inizio del periodo di attuazione sono avviati e portati a termine entro il decimo anno dall’inizio del periodo di
@@ -2800,16 +4144,16 @@ Membro interessato. Per altri aspetti si applicano le disposizioni del paragrafo
 quali modificate dal pertinente trattamento speciale e differenziato riservato ai paesi
 in via di sviluppo Membri nel quadro del presente Accordo.
 
-61
+77
 
 0.632.20
 
 Tariffe doganali
 
 Appendice dell’allegato 5
+Indicazioni per il calcolo degli equivalenti tariffari ai fini specifici di cui
+ai paragrafi 6 e 10 del presente allegato
 
-Indicazioni per il calcolo degli equivalenti tariffari
-ai fini specifici di cui ai paragrafi 6 e 10 del presente allegato
 1. Il calcolo degli equivalenti tariffari, siano essi espressi come dazi ad valorem o
 come dazi specifici, si effettua utilizzando la differenza reale tra prezzi interni ed
 esterni secondo un criterio di trasparenza. Si utilizzano dati relativi agli anni dal
@@ -2855,8 +4199,7 @@ iniziale può corrispondere a tale dazio o essere stabilito sulla base delle off
 7. Qualora si proceda ad un adeguamento del livello di un equivalente tariffario
 risultato dall’applicazione di quanto sopra, il Membro interessato offre, su richiesta,
 ampie opportunità di consultazione al fine di negoziare soluzioni appropriate.
-
-62
+78
 
 Acc. istituente l’OMC
 
@@ -2865,7 +4208,7 @@ Acc. istituente l’OMC
 Decisione ministeriale:
 Memorandum d’intesa sulle disposizioni relative all’amministrazione
 dei contingenti tariffari per i prodotti agricoli come stabilito
-nell’articolo 2 dell’Accordo sull’agricoltura36
+nell’articolo 2 dell’Accordo sull’agricoltura39
 Adottata il 7 dicembre 2013
 Entrata in vigore per la Svizzera il 7 dicembre 2013
 
@@ -2873,9 +4216,10 @@ La Conferenza ministeriale,
 visto il paragrafo 1 dell’articolo IX dell’Accordo di Marrakech che istituisce
 l’Organizzazione mondiale del commercio,
 decide quanto segue:
+
 Senza pregiudicare la conclusione globale dei negoziati del ciclo di Doha basati sul
 principio dell’impegno unico e sul proseguimento del processo di riforma previsto
-dall’articolo 20 dell’Accordo sull’agricoltura e dal Programma di Doha sullo sviluppo per quanto concerne i negoziati sull’agricoltura37, i Membri concordano quanto
+dall’articolo 20 dell’Accordo sull’agricoltura e dal Programma di Doha sullo sviluppo per quanto concerne i negoziati sull’agricoltura40, i Membri concordano quanto
 segue:
 1. L’amministrazione dei contingenti tariffari iscritti negli elenchi sarà considerata
 un caso di «licenza d’importazione» ai sensi dell’Accordo relativo alle procedure in
@@ -2896,14 +4240,13 @@ Accordo, il periodo previsto per esaminare le domande non deve superare i 30 gio
 se le domande vengono prese in considerazione gradualmente all’atto del ricevimento, ossia in base all’ordine in cui pervengono, e non essere superiore a 60 giorni se
 vengono esaminate contemporaneamente. Le licenze saranno dunque rilasciate al più
 tardi alla data dell’apertura effettiva del contingente tariffario in questione, salvo nel
-
-36
-37
+39
+40
 
 RU 2015 1603
 Par. 13 della Dichiarazione ministeriale di Doha (documento WT/MIN(01)/DEC/1).
 
-63
+79
 
 0.632.20
 
@@ -2938,12 +4281,12 @@ alle procedure enunciate nell’Allegato A.
 13. Entro quattro anni dall’adozione della presente decisione, il suo funzionamento
 sarà sottoposto a un esame che terrà debitamente conto dell’esperienza maturata fino
 a quel momento. L’obiettivo di tale esame sarà di promuovere un processo di miglioramento continuo dell’utilizzo dei contingenti tariffari. Nell’ambito di questo
-esame il Consiglio generale formulerà raccomandazioni all’attenzione della dodicesima Conferenza ministeriale38, precisando se e (in caso affermativo) come riaffermare o modificare il paragrafo 4 dell’Allegato A ai fini del suo funzionamento
+esame il Consiglio generale formulerà raccomandazioni all’attenzione della dodicesima Conferenza ministeriale41, precisando se e (in caso affermativo) come riaffermare o modificare il paragrafo 4 dell’Allegato A ai fini del suo funzionamento
 futuro.
 
-38
+41
 
-64
+80
 
 Se la dodicesima Conferenza ministeriale non dovesse svolgersi il 31 dic. 2019, il
 Consiglio generale deciderà in merito alle raccomandazioni risultanti dall’esame al più
@@ -2962,23 +4305,24 @@ paragrafo 4 dell’Allegato A in assenza di una decisione che ne prolunghi la va
 eccetto i Membri che intendono riservarsi il diritto di non continuare ad applicarle e
 che figurano nell’Allegato B.
 
-65
+81
 
 0.632.20
 
 Tariffe doganali
 
 Allegato A
+
 1. Se un Membro importatore non notifica il tasso di utilizzo nel primo anno di
 monitoraggio o se questo tasso risulta inferiore al 65 per cento, un altro Membro potrà sollevare in seno al Comitato dell’agricoltura una questione specifica concernente
 un impegno in materia di contingenti tariffari, facendolo iscrivere in un registro di
 tracciabilità tenuto dalla Segreteria. Il Membro importatore discuterà dell’amministrazione del contingente tariffario con tutti i Membri interessati al fine di capire le
 questioni che sono state sollevate e di consentire ai Membri di meglio comprendere
-qual è la situazione di mercato39, come viene gestito il contingente tariffario e se
+qual è la situazione di mercato42, come viene gestito il contingente tariffario e se
 determinati aspetti amministrativi concorrono a causarne il sottoutilizzo. Ciò avviene
 attraverso la fornitura di dati oggettivi e pertinenti riguardanti la questione specifica
 e, in particolare, la situazione di mercato. I Membri interessati esamineranno in
-dettaglio tutta la documentazione messa a loro disposizione dal Membro importatore40. Quest’ultimo trasmetterà per iscritto al Comitato dell’agricoltura un sommario di tutti i documenti trasmessi ai Membri interessati. Questi ultimi comunicheranno al Comitato dell’agricoltura se la questione può essere considerata risolta. Se
+dettaglio tutta la documentazione messa a loro disposizione dal Membro importatore43. Quest’ultimo trasmetterà per iscritto al Comitato dell’agricoltura un sommario di tutti i documenti trasmessi ai Membri interessati. Questi ultimi comunicheranno al Comitato dell’agricoltura se la questione può essere considerata risolta. Se
 rimane irrisolta, i Membri interessati sottoporranno al Comitato dell’agricoltura una
 dichiarazione chiara dei motivi per cui ritengono che la questione debba essere
 considerata più a fondo, basandosi sulle discussioni intercorse e sui documenti
@@ -2986,27 +4330,24 @@ presentati. Tali informazioni e documenti potranno essere trasmessi allo stesso 
 nella seconda e terza tappa del meccanismo previsto in caso di sottoutilizzo al fine di
 tener conto delle preoccupazioni dei Membri e di rispondervi.
 2. Se dopo l’avvio del meccanismo previsto in caso di sottoutilizzo il tasso di utilizzo rimane inferiore al 65 per cento per due anni consecutivi o se in questo periodo
-non viene presentata alcuna notifica, un Membro potrà chiedere attraverso il Comitato dell’agricoltura che il Membro importatore adotti almeno una misura specifica41
+non viene presentata alcuna notifica, un Membro potrà chiedere attraverso il Comitato dell’agricoltura che il Membro importatore adotti almeno una misura specifica44
 volta a modificare l’amministrazione del contingente tariffario in questione. Il Membro importatore adotterà la misura o le misure specifiche richieste o, sulla base delle
 discussioni avute precedentemente con i Membri interessati, la misura o le misure
 che ritiene più adatte a migliorare effettivamente il tasso di utilizzo del contingente
-tariffario. Se la misura o le misure adottate dal Membro importatore fanno salire il
-tasso di utilizzo al di sopra del 65 per cento o se, dopo le discussioni fondate che
-avranno avuto luogo, i Membri interessati giungono alla conclusione che alla luce
 
-39
+42
 
-40
+43
 
-41
+44
 
-66
+82
 
 La situazione di mercato presa in considerazione può comprendere, tra l’altro, l’aspetto
 dei prezzi, la produzione e altri fattori che influiscono su domanda e offerta sul mercato
 interno e sui mercati internazionali, nonché altri elementi che incidono sugli scambi, tra
-cui l’esistenza di misure SPS adottate da un Membro importatore conformemente
-all’Accordo sulle misure sanitarie e fitosanitarie.
+cui l’esistenza di misure SPS adottate da un Membro importatore conformemente all’Acc.
+sulle misure sanitarie e fitosanitarie.
 Questi documenti possono contenere informazioni sull’amministrazione dei contingenti
 tariffari nonché dati che avvalorano la spiegazione fornita dal Membro sulla situazione di
 mercato relativa al contingente tariffario in questione e/o sull’esistenza di misure SPS per
@@ -3018,6 +4359,9 @@ Acc. istituente l’OMC
 
 0.632.20
 
+tariffario. Se la misura o le misure adottate dal Membro importatore fanno salire il
+tasso di utilizzo al di sopra del 65 per cento o se, dopo le discussioni fondate che
+avranno avuto luogo, i Membri interessati giungono alla conclusione che alla luce
 della situazione di mercato i tassi di utilizzo inferiori al 65 per cento sono effettivamente imputabili alla situazione del mercato, questo fatto sarà annotato nel registro
 di tracciabilità della Segreteria e la questione contrassegnata con la dicitura «risolta», per cui non sarà più oggetto di monitoraggio (salvo che in un momento futuro il
 processo sia rilanciato, nel qual caso si tratterebbe però di un nuovo ciclo di tre
@@ -3034,7 +4378,7 @@ b.
 se in ciascuno dei tre anni il tasso di utilizzo non abbia fatto registrare aumenti annui:
 i. di almeno 8 punti percentuali in presenza di un tasso di utilizzo superiore al 40 per cento,
 ii. di almeno 12 punti percentuali in presenza di un tasso di utilizzo uguale
-o inferiore al 40 per cento42; e
+o inferiore al 40 per cento45; e
 
 c.
 
@@ -3046,7 +4390,7 @@ d.
 un Membro interessato dichiari al Comitato dell’agricoltura di voler avviare
 l’ultima fase del meccanismo previsto in caso di sottoutilizzo.
 
-4. Il Membro importatore accorderà allora senza indugio un accesso privo di ostacoli attraverso uno dei seguenti metodi di amministrazione dei contingenti tariffari43:
+4. Il Membro importatore accorderà allora senza indugio un accesso privo di ostacoli attraverso uno dei seguenti metodi di amministrazione dei contingenti tariffari46:
 Il principio unico del «primo arrivato, primo servito» (alla frontiera) o un sistema di
 licenze automatiche e incondizionate rilasciate su richiesta nei limiti del contingente
 tariffario. Per decidere quale delle due opzioni adottare il Membro consulterà i
@@ -3057,32 +4401,33 @@ sviluppo possono scegliere un metodo di amministrazione dei contingenti alternat
 o mantenere il metodo in uso. La scelta di un metodo di amministrazione alternativo
 sarà notificata al Comitato dell’agricoltura secondo le disposizioni di questo meccanismo. Il metodo scelto sarà attuato dal Membro importatore per almeno due anni,
 dopodiché, se il tasso di utilizzo sarà aumentato di due terzi rispetto agli aumenti
-annuali di cui al paragrafo 3 b), sarà annotato nel registro di tracciabilità della Segreteria e la questione contrassegnata con la dicitura «chiusa».
 
-42
-43
+45
+46
 
 Se in un anno il tasso di utilizzo sale al di sopra del livello specificato al punto 3 b) ii),
 l’anno seguente l’incremento annuo sarà quello di cui al punto 3 b) i).
 Le iniziative e misure correttive adottate dal Membro importatore non modificano i diritti
 di un Membro che detiene un’allocazione per Paese per il contingente in questione.
 
-67
+83
 
 0.632.20
 
 Tariffe doganali
 
+annuali di cui al paragrafo 3 b), sarà annotato nel registro di tracciabilità della Segreteria e la questione contrassegnata con la dicitura «chiusa».
 5. La disponibilità di questo meccanismo e il ricorso ad esso da parte di qualsiasi
 Membro non pregiudicano i diritti e gli obblighi dei Membri derivanti dagli accordi
 contemplati relativamente a ogni questione trattata da tale meccanismo e, in caso di
 conflitto, le disposizioni di tali accordi prevalgono.
 
-68
+84
 
 Acc. istituente l’OMC
 
 0.632.20
+
 Allegato B
 
 Barbados
@@ -3091,14 +4436,14 @@ Guatemala
 Repubblica Dominicana
 Stati Uniti d’America
 
-69
+85
 
 0.632.20
 
 Tariffe doganali
 
 Decisione ministeriale:
-Stoccaggio pubblico ai fini della sicurezza alimentare44
+Stoccaggio pubblico ai fini della sicurezza alimentare47
 Adottata il 7 dicembre 2013
 Entrata in vigore per la Svizzera il 7 dicembre 2013
 
@@ -3107,30 +4452,30 @@ visto il paragrafo 1 dell’articolo IX dell’Accordo di Marrakech che istituis
 l’Organizzazione mondiale del commercio;
 decide quanto segue:
 1. I Membri convengono di istituire un meccanismo provvisorio, come definito qui
-di seguito, e di negoziare un accordo per una soluzione permanente45 circa la questione dello stoccaggio pubblico ai fini della sicurezza alimentare per adozione da
+di seguito, e di negoziare un accordo per una soluzione permanente48 circa la questione dello stoccaggio pubblico ai fini della sicurezza alimentare per adozione da
 parte dell’undicesima Conferenza ministeriale.
 2. Durante il periodo provvisorio, ossia prima che sia trovata una soluzione permanente, e premesso che le condizioni enunciate qui di seguito siano soddisfatte, i
 Membri si astengono dal contestare attraverso il meccanismo di composizione delle
 controversie dell’OMC il mancato rispetto da parte di un paese in via di sviluppo
-Membro degli obblighi stabiliti dagli articoli 6:3 e 7:2 b) dell’Accordo sull’agricoltura46 relativamente al sostegno accordato alle tradizionali colture alimentari di
-base47 nell’intento di portare avanti i programmi di stoccaggio pubblico ai fini della
+Membro degli obblighi stabiliti dagli articoli 6:3 e 7:2 b) dell’Accordo sull’agricoltura49 relativamente al sostegno accordato alle tradizionali colture alimentari di
+base50 nell’intento di portare avanti i programmi di stoccaggio pubblico ai fini della
 sicurezza alimentare esistenti alla data della presente decisione e compatibili con i
 criteri di cui al paragrafo 3, nota a piè di pagina 5 e note a piè di pagina 5 e 6
 dell’Allegato 2 dell’Accordo sull’agricoltura, purché il paese in via di sviluppo
-Membro rispetti quanto disposto nella presente decisione48.
+Membro rispetti quanto disposto nella presente decisione51.
 
 Notifica e trasparenza
 3. Per beneficiare della presente decisione, un paese in via di sviluppo Membro
 deve:
 a.
 
-44
-45
-46
 47
 48
+49
+50
+51
 
-70
+86
 
 aver notificato al Comitato dell’agricoltura di oltrepassare o rischiare di
 oltrepassare uno o entrambi i limiti della Misura globale di sostegno (MGS)
@@ -3141,7 +4486,7 @@ RS 0.632.20 all. 1A.3
 Questo termine si riferisce ai prodotti agricoli primari che sono derrate di base predominanti nel regime alimentare tradizionale del paese in via di sviluppo Membro.
 La presente decisione non vieta ai paesi in via di sviluppo Membri di adottare programmi
 di stoccaggio pubblico ai fini della sicurezza alimentare in conformità alle disposizioni
-pertinenti dell’Accordo sull’agricoltura.
+pertinenti dell’Acc. sull’agricoltura.
 
 Acc. istituente l’OMC
 
@@ -3186,7 +4531,7 @@ nell’ambito del Comitato sull’agricoltura per proseguire l’esame della que
 nell’intento di formulare raccomandazioni per una soluzione permanente. Tale programma di lavoro terrà conto delle proposte avanzate attualmente e in futuro dai
 Membri.
 
-71
+87
 
 0.632.20
 
@@ -3198,11 +4543,12 @@ più tardi entro la data di svolgimento dell’undicesima Conferenza ministerial
 10. Il Consiglio generale farà rapporto alla decima Conferenza ministeriale ai fini di
 una valutazione del funzionamento della presente decisione, informandola in particolare sui progressi raggiunti sul fronte del programma di lavoro.
 
-72
+88
 
 Acc. istituente l’OMC
 
 0.632.20
+
 Allegato
 
 Modello
@@ -3247,7 +4593,7 @@ Informazioni statistiche (secondo l’appendice statistica seguente).
 
 Qualsiasi informazione ritenuta rilevante, compresi i riferimenti a siti internet.
 
-73
+89
 
 0.632.20
 
@@ -3288,7 +4634,7 @@ n. Totale importazioni (quantità)
 o. Totale esportazioni (valore)
 p. Totale esportazioni (quantità)
 
-74
+90
 
 [1° anno]
 
@@ -3299,11 +4645,536 @@ p. Totale esportazioni (quantità)
 Acc. istituente l’OMC
 
 0.632.20
+
+Decisione ministeriale:52
+Concorrenza all’esportazione
+Adottata il 19 dicembre 2015
+Approvata dall’Assemblea federale il 15 dicembre 201753
+Entrata retroattivamente in vigore per la Svizzera il 19 dicembre 2015
+
+La Conferenza ministeriale,
+visto il capoverso 1 dell’articolo IX dell’Accordo di Marrakech che istituisce
+l’Organizzazione mondiale del commercio,
+decide quanto segue:
+
+Considerazioni generali
+1. I membri riaffermano il loro impegno, assunto attraverso la Dichiarazione ministeriale di Bali del 2013 sulla concorrenza all’esportazione54, di usare la massima
+moderazione nell’adottare qualsiasi forma di sovvenzione all’esportazione o misura
+d’esportazione di effetto equivalente.
+2. Nessuna disposizione della presente Decisione può essere interpretata in modo da
+conferire a un membro il diritto di accordare, direttamente o indirettamente, sovvenzioni all’esportazione che eccedano quanto specificato negli elenchi di impegni
+specifici dei membri o da derogare in altro modo agli obblighi stabiliti all’articolo 8
+dell’Accordo sull’agricoltura. Inoltre, nessuna disposizione può essere interpretata in
+modo da implicare una qualsiasi modifica degli obblighi e dei diritti derivanti
+dall’articolo 10.1 dell’Accordo sull’agricoltura né da ridurre in un qualsiasi modo
+altri obblighi derivanti dall’Accordo sull’agricoltura o da altri accordi dell’OMC.
+3. Inoltre, nessuna disposizione della presente Decisione può essere interpretata in
+modo da ridurre gli impegni vigenti derivanti dalla Decisione ministeriale di Marrakech dell’aprile 1994 sulle misure relative ai possibili effetti negativi del programma
+di riforma sui Paesi meno avanzati e sui Paesi in via di sviluppo importatori netti di
+prodotti alimentari e dalla Decisione del 14 novembre 200155 sulle questioni e le
+problematiche connesse all’attuazione concernente, tra l’altro, i livelli d’impegno in
+materia di aiuti alimentari, la fornitura di aiuti alimentari da parte dei donatori,
+l’assistenza tecnica e finanziaria nel contesto dei programmi d’aiuto volti a migliorare la produttività e l’infrastruttura agricole, e il finanziamento dei normali livelli
+d’importazione commerciale di prodotti alimentari di base. Né può essere interpretata in modo da modificare il riesame periodico di queste decisioni da parte della
+Conferenza ministeriale e il monitoraggio da parte del Comitato per l’agricoltura.
+
+52
+53
+54
+55
+
+RU 2019 587
+RU 2018 3939
+Documenti WT/MIN(13)/40 e WT/L/915.
+Documento WT/MIN(01)/17.
+
+91
+
+0.632.20
+
+Tariffe doganali
+
+4. Il Comitato per l’agricoltura sorveglia l’attuazione della presente Decisione da
+parte dei membri conformemente alle prescrizioni vigenti in materia di notifica
+previste dall’Accordo sull’agricoltura, integrate dalle disposizioni enunciate nell’allegato della presente Decisione.
+5. Durante le sue riunioni ordinarie, il Comitato per l’agricoltura riesamina ogni tre
+anni le disposizioni della presente Decisione al fine di rafforzarle per impedire
+qualsiasi elusione degli impegni di eliminazione delle sovvenzioni all’esportazione
+assunti ed evitare che possano essere disattesi attraverso il ricorso a transazioni non
+commerciali.
+
+Sovvenzioni all’esportazione
+6. A partire dalla data di adozione della presente Decisione i Paesi membri sviluppati eliminano senza indugio le loro rimanenti possibilità di concedere sovvenzioni
+all’esportazione riportate negli elenchi.56 57
+7. I Paesi membri in via di sviluppo eliminano le loro possibilità di concedere
+sovvenzioni all’esportazione entro la fine del 2018.58
+8. I Paesi membri in via di sviluppo continuano a beneficiare delle disposizioni
+dell’articolo 9.4 dell’Accordo sull’agricoltura fino alla fine del 2023, vale a dire fino
+a cinque anni dopo la data finale prevista per l’eliminazione di ogni forma di sovvenzione all’esportazione. I Paesi meno avanzati e i Paesi in via di sviluppo importatori netti di prodotti alimentari elencati nel documento G/AG/5/Rev.10 continuano a
+beneficiare delle disposizioni dell’articolo 9.4 dell’Accordo sull’agricoltura fino alla
+fine del 2030.
+
+56
+
+57
+
+58
+
+92
+
+Il presente paragrafo non si applica alle quantità che contravvengono agli impegni di
+riduzione delle sovvenzioni all’esportazione individuate dall’Organo di composizione delle controversie nelle sue raccomandazioni e decisioni adottate nelle controversie DS265,
+DS266, e DS283, relativamente al programma vigente che scade il 30 settembre 2017, per
+i prodotti interessati da tali controversie.
+Il presente paragrafo non si applica ai prodotti trasformati, ai latticini e alla carne di
+maiale di un Paese membro sviluppato che conviene di eliminare, a partire dal 1° gennaio
+2016, qualsiasi sovvenzione all’esportazione per i prodotti destinati ai Paesi meno avanzati e che ha notificato le sovvenzioni all’esportazione per tali prodotti o categorie di prodotti in una delle sue tre ultime notifiche concernenti le sovvenzioni all’esportazione esaminate dal Comitato per l’agricoltura prima dell’adozione della presente Decisione. Per
+questi prodotti le sovvenzioni all’esportazione iscritte negli elenchi saranno eliminate entro la fine del 2020 e il livello degli impegni in materia di quantità saranno applicati a titolo di status quo fino alla fine del 2020 agli attuali livelli di quantità medi del periodo di riferimento 2003-2005. Inoltre, non saranno applicate ulteriori sovvenzioni all’esportazione
+a nuovi mercati o prodotti.
+Nonostante il presente paragrafo, un Paese membro in via di sviluppo eliminerà le sue
+possibilità di concedere sovvenzioni all’esportazione entro la fine del 2022 per i prodotti o
+i gruppi di prodotti per i quali ha notificato le sovvenzioni all’esportazione in una delle
+sue tre ultime notifiche concernenti le sovvenzioni all’esportazione esaminate dal Comitato per l’agricoltura prima dell’adozione della presente Decisione.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+9. I membri non applicheranno sovvenzioni all’esportazione attraverso modalità
+volte a eludere l’obbligo di ridurre ed eliminare qualsiasi sovvenzione all’esportazione.
+10. I membri si impegneranno a non aumentare le proprie sovvenzioni all’esportazione per prodotto oltre il livello medio degli ultimi cinque anni.
+11. I membri provvederanno affinché le loro sovvenzioni all’esportazione producano, tuttalpiù, distorsioni commerciali minime e non dirottino né impediscano le
+esportazioni di un altro membro. A tal fine i membri che applicano sovvenzioni
+all’esportazione prenderanno in debita considerazione gli effetti che esse producono
+sugli altri membri e si consulteranno, se così richiesto, con ogni altro membro che in
+qualità di esportatore nutre un particolare interesse per le questioni concernenti tali
+sovvenzioni. Il membro che applica le sovvenzioni all’esportazione fornisce al
+membro interessato, su richiesta di quest’ultimo, tutte le informazioni pertinenti.
+
+Cotone
+12. Per quanto riguarda il cotone, le disposizioni e gli impegni contemplati dalla
+presente Decisione sono attuati immediatamente a partire dalla data di adozione
+della presente Decisione dai Paesi membri sviluppati e al più tardi il 1° gennaio
+2017 dai Paesi membri in via di sviluppo.
+
+Crediti all’esportazione, garanzie del credito all’esportazione
+o programmi di assicurazione
+Definizione
+13. Oltre a rispettare qualsiasi altro obbligo in materia di sovvenzioni all’esportazione derivante dall’Accordo sull’agricoltura o da ogni altro accordo preso in considerazione59, i membri si impegnano a non concedere crediti all’esportazione60,
+garanzie del credito all’esportazione o programmi di assicurazione per
+l’esportazione dei prodotti elencati nell’allegato 1 dell’Accordo sull’agricoltura (di
+seguito «prodotti agricoli»), se non in conformità con la presente Decisione. I crediti
+all’esportazione, le garanzie del credito all’esportazione e i programmi di assicurazione (di seguito «supporto al finanziamento delle esportazioni») comprendono:
+
+59
+
+60
+
+a)
+
+il sostegno finanziario diretto, compresi i crediti/finanziamenti diretti,
+i rifinanziamenti e gli interventi sui tassi d’interesse;
+
+b)
+
+la copertura dei rischi, comprese le assicurazioni, le riassicurazioni o le garanzie dei crediti all’esportazione;
+
+Tuttavia, il secondo paragrafo della lettera (k) dell’allegato I dell’Accordo sulle sovvenzioni e sulle misure compensative (di seguito «elenco illustrativo») non è applicato ai
+prodotti agricoli.
+I crediti all’esportazione definiti nel presente paragrafo non comprendono il finanziamento del capitale circolante per i fornitori.
+
+93
+
+0.632.20
+
+Tariffe doganali
+
+c)
+
+gli accordi intergovernativi di credito sull’importazione di prodotti agricoli
+provenienti dal Paese creditore nell’ambito dei quali il Paese esportatore si
+assume una parte o tutto il rischio; e
+
+d)
+
+ogni altra forma di supporto governativo al finanziamento delle esportazioni,
+diretto o indiretto, comprese la fatturazione differita e la copertura dei rischi
+di cambio.
+
+14. Le disposizioni della presente Decisione si applicano ai sostegni finanziari di cui
+al paragrafo 13 accordati da Governi o organismi pubblici ai sensi dell’articolo 1.1
+a) 1) dell’Accordo sulle sovvenzioni e sulle misure compensative.
+
+Modalità e condizioni
+15. Il supporto al finanziamento delle esportazioni è concesso conformemente alle
+modalità e condizioni seguenti:
+a)
+
+Termine di rimborso massimo: ai sensi della presente Decisione, il termine
+di rimborso massimo per il supporto al finanziamento delle esportazioni –
+vale a dire il periodo che decorre dal punto di partenza del credito61 fino alla
+data dell’ultimo pagamento convenuta per contratto – non deve superare i
+18 mesi. Per i Paesi membri sviluppati questa disposizione si applica a partire dall’ultimo giorno del 2017. I contratti già esistenti che sono stati conclusi
+prima dell’adozione della presente Decisione per un periodo superiore a
+18 mesi restano validi fino alla loro scadenza contrattuale, purché siano stati
+notificati al Comitato per l’agricoltura e rimangano immutati.
+
+b)
+
+Autofinanziamento: i programmi di garanzia del credito all’esportazione, di
+assicurazione e riassicurazione nonché gli altri programmi di copertura dei
+rischi di cui al paragrafo 13 lettere (b), (c) e (d) devono essere autofinanziati
+e coprire sul lungo periodo i costi e le perdite di gestione di un programma ai
+sensi della lettera (j) dell’elenco illustrativo dell’allegato I dell’Accordo sulle
+sovvenzioni e sulle misure compensative.
+
+Trattamento speciale e differenziato
+16. I Paesi membri in via di sviluppo fornitori di supporto al finanziamento delle
+esportazioni possono beneficiare dei seguenti trattamenti:
+Termine di rimborso massimo: i Paesi membri in via di sviluppo beneficiano di un
+periodo di applicazione progressivo di 4 anni a decorrere dal primo giorno del periodo di attuazione62, al termine del quale attuano pienamente il termine di rimborso
+massimo di 18 mesi. Questo obiettivo è raggiunto nel modo seguente:
+
+61
+
+62
+
+94
+
+Il «punto di partenza del credito» è, al più tardi, la data media ponderata o la data di arrivo
+effettiva della merce nel Paese destinatario nel caso in cui il contratto preveda che essa sia
+fornita in qualsiasi periodo ininterrotto di sei mesi.
+Ai fini del presente paragrafo, il periodo di attuazione è definito come il periodo che
+inizia nel 2016 e termina il 31 dic. 2020.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+a)
+
+il primo giorno di attuazione il termine di rimborso massimo per ogni nuovo
+supporto accordato è di 36 mesi;
+
+b)
+
+due anni dopo l’attuazione il termine di rimborso massimo per ogni nuovo
+supporto accordato è di 27 mesi;
+
+c)
+
+quattro anni dopo l’attuazione si applica il termine di rimborso massimo di
+18 mesi.
+
+Resta inteso che, dopo ciascuna delle date rilevanti, gli eventuali accordi di supporto
+preesistenti conclusi entro i limiti stabiliti alle lettere (a)–(c) si applicano fino alla
+scadenza inizialmente prevista.
+17. In deroga alle modalità e alle condizioni enunciate ai capoversi 15 lettera (a) e
+16, i Paesi meno avanzati e i Paesi in via di sviluppo importatori netti di prodotti
+alimentari elencati nel documento G/AG/5/Rev.10 beneficiano di un trattamento
+differenziato e più favorevole comprendente la possibilità, per quanto li riguarda, di
+un termine di rimborso di 36–54 mesi per l’acquisto di prodotti alimentari di base.63
+Un Paese membro può beneficiare di una proroga del periodo in questione se circostanze eccezionali gli impediscono di finanziare l’importazione di prodotti alimentari a livelli normali e/o di ottenere prestiti da istituti finanziari multilaterali e/o regionali entro tali periodi. In questi casi si applicano le disposizioni standard sul
+monitoraggio e la sorveglianza risultanti dalla presente Decisione.64
+
+Imprese commerciali di Stato esportatrici di prodotti agricoli
+18. I membri provvedono affinché le imprese commerciali di Stato esportatrici di
+prodotti agricoli siano gestite conformemente alle disposizioni specificate ai paragrafi 20 e 21 e conformemente all’articolo XVII, all’Intesa sull’interpretazione
+dell’articolo XVII e alle altre disposizioni pertinenti del GATT 1994, dell’Accordo
+sull’agricoltura e di altri accordi dell’OMC.
+19. Ai fini delle seguenti disposizioni della presente Decisione, un’impresa commerciale di Stato esportatrice di prodotti agricoli è un’impresa ai sensi della definizione pratica dell’Intesa sull’interpretazione dell’articolo XVII del GATT 1994,
+attiva nell’esportazione dei prodotti elencati nell’allegato 1 dell’Accordo sull’agricoltura.65
+
+63
+64
+
+65
+
+Questa disposizione si applica anche a Belize, Ecuador, Guatemala, Guyana, Isole Figi,
+Nicaragua, Papuasia Nuova Guinea, Stato Plurinazionale della Bolivia e Suriname.
+Se Cuba divenisse membro beneficiario di questa situazione, il termine potrebbe superare
+i 54 mesi. In tal caso non si effettuerebbe nessun monitoraggio né sorveglianza senza il
+previo ed esplicito consenso di questo Paese.
+«Imprese governative e non governative, ivi compresi gli organismi per la commercializzazione, cui sono stati concessi privilegi o diritti speciali o esclusivi, ivi compresi poteri
+statutari o costituzionali, nell’esercizio dei quali esse influenzano tramite i loro acquisti o
+le loro vendite il livello o la direzione delle importazioni o delle esportazioni». Resta inteso che quando viene fatto riferimento ai «privilegi o diritti» che «influenzano … il livello
+o la direzione delle importazioni», queste importazioni non rientrano di per sé nel campo
+d’applicazione della presente Decisione, che si riferisce, di fatto, alle sole esportazioni
+come definite nella frase precedente.
+
+95
+
+0.632.20
+
+Tariffe doganali
+
+20. I membri provvedono affinché le imprese commerciali di Stato esportatrici di
+prodotti agricoli non operino in maniera da eludere altre disposizioni enunciate dalla
+presente Decisione.
+21. I membri si adoperano per garantire che, nell’esercizio dei loro poteri monopolistici, le imprese commerciali di Stato esportatrici di prodotti agricoli agiscano in
+modo da minimizzare gli effetti di distorsione degli scambi e non dirottino o impediscano le esportazioni di un altro membro.
+
+Aiuti alimentari internazionali
+22. I membri ribadiscono il loro impegno a mantenere un livello adeguato di aiuti
+alimentari internazionali, a prendere in considerazione gli interessi dei destinatari di
+tali aiuti e a garantire che le seguenti disposizioni non impediscano involontariamente la fornitura di aiuti alimentari in situazioni d’emergenza. Per impedire o ridurre al
+minimo i dirottamenti commerciali, i membri garantiscono che gli aiuti alimentari
+internazionali siano forniti in piena conformità con le disposizioni specificate ai
+paragrafi 23–32, contribuendo così all’obiettivo di impedire qualsiasi dirottamento
+commerciale.
+23. I membri provvedono affinché gli aiuti alimentari internazionali:
+a)
+
+rispondano a una necessità;
+
+b)
+
+siano forniti esclusivamente sotto forma di donazioni;
+
+c)
+
+non siano legati direttamente o indirettamente alle esportazioni commerciali
+di prodotti agricoli o di altri beni o servizi;
+
+d)
+
+non siano legati agli obiettivi di sviluppo dei mercati dei membri donatori;
+e affinché
+
+e)
+
+i prodotti agricoli forniti a titolo di aiuti alimentari internazionali non siano
+riesportati in nessuna forma, salvo nel caso in cui venga negata loro
+l’importazione nel Paese destinatario oppure se sono giudicati inadeguati o
+non più necessari allo scopo per il quale sono stati ricevuti nel Paese destinatario o se sotto il profilo logistico la riesportazione è necessaria per accelerare la fornitura di aiuti alimentari a un altro Paese che versa in una situazione
+di emergenza. Ogni riesportazione conforme al presente paragrafo va effettuata in modo da non compromettere i tradizionali mercati commerciali ben
+funzionanti di prodotti agricoli del Paese in cui gli alimenti sono riesportati.
+
+24. Nel fornire aiuti alimentari i membri tengono conto delle condizioni vigenti sul
+mercato locale dei medesimi prodotti o dei prodotti sostitutivi. I membri si astengono dal fornire aiuti alimentari internazionali in natura in situazioni in cui è facilmente prevedibile che causerebbero un effetto avverso sulla produzione locale66 o regionale dei medesimi prodotti o dei prodotti sostitutivi. I membri si adoperano, inoltre,
+
+66
+
+96
+
+Il termine «locale» può riferirsi al livello sia nazionale sia subnazionale.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+affinché gli aiuti alimentari internazionali non compromettano i tradizionali mercati
+commerciali ben funzionanti di prodotti agricoli.
+25. I membri che forniscono esclusivamente aiuti alimentari in contanti sono incoraggiati a continuare a farlo. Anche gli altri membri sono incoraggiati a fornire aiuti
+alimentari internazionali in contanti o in natura in situazioni di emergenza, di crisi
+prolungate (come definite dalla FAO67) o in situazioni di aiuto alimentare non urgente per lo sviluppo/il potenziamento delle capacità, in cui i Paesi destinatari o gli
+organismi di aiuto umanitario riconosciuti o di aiuto alimentare internazionale, come
+l’Organizzazione delle Nazioni Unite, hanno richiesto un tale aiuto.
+26. I membri sono anche incoraggiati a procurarsi in misura crescente aiuti alimentari internazionali da fonti locali o regionali, nei limiti del possibile e a condizione
+che la disponibilità e i prezzi degli alimenti di base su questi mercati non ne risultino
+compromessi.
+27. I membri monetizzano gli aiuti alimentari internazionali soltanto dove sussiste
+una necessità di monetizzazione comprovata ai fini del trasporto e della fornitura
+degli aiuti alimentari o quando la monetizzazione dell’aiuto alimentare internazionale è finalizzata a rimediare a una penuria alimentare a corto e/o a lungo termine o a
+situazioni di insufficienza della produzione agricola che provocano fame cronica e
+malnutrizione nei Paesi meno avanzati e nei Paesi in via di sviluppo importatori netti
+di prodotti alimentari.68
+28. Prima di ogni monetizzazione viene effettuata un’analisi del mercato locale o
+regionale per tutti gli aiuti alimentari internazionali da monetizzare che comprenda
+la valutazione delle necessità alimentari del Paese destinatario, dei dati sul mercato
+degli organismi locali delle Nazioni Unite e dei normali livelli d’importazione e
+consumo del prodotto da monetizzare e che sia compatibile con i rapporti previsti
+dalla Convenzione sull’assistenza alimentare. Organismi terzi commerciali o nonprofit indipendenti saranno impiegati per monetizzare gli aiuti alimentari internazionali in natura al fine di garantire che gli aiuti alimentari internazionali in natura siano
+venduti in regime di libera concorrenza di mercato.
+29. Nel ricorrere a organismi terzi commerciali o non-profit indipendenti ai fini del
+capoverso precedente, i membri provvedono affinché al momento di monetizzare
+l’aiuto alimentare internazionale gli eventuali effetti distorsivi sui mercati locali o
+regionali, tra cui gli impatti sulla produzione, siano minimizzati o eliminati. Garantiscono inoltre che la vendita dei prodotti a scopi di assistenza alimentare si svolga
+nell’ambito di un processo trasparente, competitivo e aperto e tramite gara d’appalto
+pubblica.69
+
+67
+
+68
+69
+
+La FAO definisce le crisi prolungate nel modo seguente: «Situazioni in cui una parte
+importante della popolazione è esposta a un elevato rischio di morte, malattia e deterioramento dei suoi mezzi di sussistenza».
+Questa disposizione si applica anche a Belize, Ecuador, Guatemala, Guyana, Isole Figi,
+Nicaragua, Papuasia Nuova Guinea, Stato Plurinazionale della Bolivia e Suriname.
+Se la vendita non può essere effettuata mediante gara d’appalto pubblica, è possibile
+ricorrere a una vendita negoziata.
+
+97
+
+0.632.20
+
+Tariffe doganali
+
+30. I membri si impegnano a garantire la massima flessibilità per consentire ogni
+tipo di aiuto alimentare internazionale volto a mantenere i livelli necessari, pur
+sforzandosi di orientarsi verso forme di aiuti alimentari svincolati in contanti conformemente alla Convenzione sull’assistenza alimentare.
+31. I membri riconoscono il ruolo che i Governi rivestono, entro la loro giurisdizione, nel processo decisionale in merito agli aiuti alimentari internazionali. Riconoscono inoltre che il Governo di un Paese destinatario di aiuti alimentari internazionali può scegliere di non percepire tali aiuti in forma monetizzata.
+32. I membri convengono di riesaminare le disposizioni sugli aiuti alimentari internazionali di cui ai capoversi precedenti nell’ambito del regolare Comitato per
+l’agricoltura che vigila sull’attuazione della Decisione ministeriale di Marrakech
+dell’aprile 1994 sulle misure relative ai possibili effetti negativi del programma di
+riforma sui Paesi meno avanzati e sui Paesi importatori netti di prodotti alimentari.
+
+98
+
+0.632.20
+
+Acc. istituente l’OMC
+
+Allegato70
+
+Sovvenzioni all’esportazione
+In conformità con la Decisione ministeriale di Bali sulla concorrenza all’esportazione71 e in aggiunta agli obblighi annuali di notifica stabiliti dalle disposizioni
+pertinenti dell’Accordo sull’agricoltura e dalle relative decisioni, i membri continuano a fornire informazioni sulle sovvenzioni all’esportazione nel contesto di un
+processo d’esame annuale, secondo la seguente struttura:
+1.
+
+fornire informazioni su modifiche operazionali delle misure.
+
+Crediti all’esportazione, garanzie di credito all’esportazione o
+programmi di assicurazione (finanziamento all’esportazione)
+In conformità con la Decisione ministeriale di Bali sulla concorrenza all’esportazione, i membri continuano a fornire informazioni sui crediti all’esportazione, sulle
+garanzie di credito all’esportazione o sui programmi di assicurazione nel contesto di
+un processo d’esame annuale, secondo la seguente struttura:
+
+70
+
+71
+
+1.
+
+descrivere il programma (classificazione all’interno delle seguenti categorie:
+sostegno finanziario diretto, copertura dei rischi, accordi di credito intergovernativi o qualsiasi altra forma di sostegno pubblico del credito all’esportazione) e legislazione pertinente;
+
+2.
+
+descrivere l’entità di finanziamento all’esportazione;
+
+3.
+
+indicare il valore totale delle esportazioni di prodotti agricoli coperte da crediti all’esportazione, garanzie di credito all’esportazione o programmi di assicurazione e utilizzo per programma;
+
+4.
+
+indicare la media annuale dei tassi di premio/delle commissioni per programma;
+
+5.
+
+indicare il termine di rimborso massimo per programma;
+
+6.
+
+indicare i termini di rimborso annui medi per programma;
+
+7.
+
+indicare la destinazione o i gruppi di destinazioni per programma;
+
+8.
+
+indicare l’utilizzo del programma per prodotto o gruppi di prodotti.
+
+In deroga al par. 4 della presente Dec., I Paesi membri in via di sviluppo mettono in atto
+questo all. entro cinque anni dalla data di adozione della presente Dec., salvo che siano
+nelle condizioni di farlo prima.
+Decisioni WT/MIN(13)/40 e WT/L/915.
+
+99
+
+0.632.20
+
+Tariffe doganali
+
+Aiuto alimentare
+In conformità con la Decisione ministeriale di Bali sulla concorrenza all’esportazione, i membri continuano a fornire informazioni sugli aiuti alimentari internazionali nel contesto di un processo d’esame annuale, secondo la seguente struttura:
+1.
+
+descrivere il prodotto;
+
+2.
+
+indicare la quantità e/o il valore dell’aiuto fornito;
+
+3.
+
+indicare se l’aiuto alimentare è stato fornito in natura o svincolato in contanti
+e se è stata autorizzata la monetizzazione;
+
+4.
+
+indicare se l’aiuto alimentare è stato fornito completamente sotto forma di
+donazioni o a condizioni preferenziali;
+
+5.
+
+descrivere la relativa valutazione delle necessità (e da chi è stata effettuata) e
+indicare se l’aiuto alimentare è stato fornito in risposta a una dichiarazione o
+a un appello di emergenza (e da parte di chi);
+
+6.
+
+indicare se le disposizioni sulla fornitura dell’aiuto alimentare contemplano
+la possibilità di una riesportazione.
+
+Imprese commerciali di stato esportatrici di prodotti agricoli
+In conformità con la Decisione ministeriale di Bali sulla concorrenza all’esportazione, i membri continuano a fornire informazioni sulle imprese commerciali di
+Stato esportatrici di prodotti agricoli nel contesto di un processo d’esame annuale,
+secondo la seguente struttura:
+1.
+
+elencare le imprese commerciali di Stato
+– identificare le imprese commerciali di Stato,
+– descrivere i prodotti interessati (indicando le voci tariffarie corrispondenti);
+
+2.
+
+descrivere la ragione e la finalità
+– indicare i motivi per cui l’impresa commerciale di Stato è stata costituita e/o viene mantenuta in essere,
+– indicare in modo succinto la base giuridica per la concessione di privilegi o diritti speciali o esclusivi, comprese le disposizioni legali e una
+sintesi dei poteri statutari o costituzionali;
+
+3.
+
+descrivere il funzionamento dell’impresa commerciale di Stato
+– fornire una panoramica sommaria delle operazioni svolte dall’impresa
+commerciale di Stato,
+– specificare i privilegi o i diritti speciali o esclusivi di cui gode l’impresa
+commerciale di Stato.
+
+100
+
+Acc. istituente l’OMC
+
+0.632.20
+
+Informazioni supplementari sotto riserva delle usuali considerazioni sulla confidenzialità commerciale:
+1.
+
+esportazioni (valore/volume);
+
+2.
+
+prezzi all’esportazione;
+
+3.
+
+destinazione dell’esportazione.
+
+101
+
+0.632.20
+
+Tariffe doganali
+
 Allegato 1A.4
 
 Accordo
-sull’applicazione delle misure sanitarie
-e fitosanitarie
+sull’applicazione delle misure sanitarie e fitosanitarie
 
 I Membri,
 ribadendo che ciascun Membro ha il diritto di adottare o applicare le misure necessarie ad assicurare la tutela della vita o della salute dell’uomo, degli animali o dei
@@ -3326,15 +5197,15 @@ Membri, e di conseguenza nell’accesso ai mercati, nonché nell’elaborazione 
 nell’applicazione delle misure sanitarie o fitosanitarie nel loro territorio, e desiderosi
 di sostenere tali paesi nelle loro iniziative al riguardo;
 
-75
+102
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 desiderosi quindi di elaborare regole per l’applicazione delle disposizioni del GATT
 1994 relative all’applicazione delle misure sanitarie o fitosanitarie, in particolare le
-disposizioni dell’articolo XX, lettera b)49,
+disposizioni dell’articolo XX, lettera b)72,
 hanno convenuto quanto segue:
 Art. 1
 
@@ -3345,7 +5216,7 @@ misure devono essere elaborate e applicate conformemente alle disposizioni del p
 2. Ai fini del presente Accordo si applicano le definizioni di cui all’allegato A.
 3. Gli allegati costituiscono parte integrante del presente Accordo.
 4. Nessuna disposizione del presente Accordo compromette i diritti dei Membri ai
-sensi dell’Accordo relativo agli ostacoli tecnici al commercio50 in relazione alle
+sensi dell’Accordo relativo agli ostacoli tecnici al commercio73 in relazione alle
 misure non contemplate dal presente Accordo.
 Art. 2
 
@@ -3365,20 +5236,19 @@ Membri. Le misure sanitarie e fitosanitarie non si applicano in modo tale da cos
 delle disposizioni del GATT 1994 relative all’applicazione delle misure sanitarie o
 fitosanitarie, in particolare le disposizioni dell’articolo XX, lettera b).
 
-49
-50
+72
+73
 
-76
+Ai fini del presente Acc., il riferimento all’art. XX, lett. b) comprende anche il relativo
+cappello.
+All. 1A.6
 
-Ai fini del presente Accordo, il riferimento all’articolo XX, lettera b) comprende anche il
-relativo cappello.
-Allegati 1A.6
-
-Acc. istituente l’OMC
-
-Art. 3
+103
 
 0.632.20
+Art. 3
+
+Tariffe doganali
 
 Armonizzazione
 
@@ -3392,7 +5262,7 @@ salute dell’uomo, degli animali o dei vegetali e si presumono compatibili con 
 comportino un livello di protezione sanitaria o fitosanitaria più elevato di quello che
 si otterrebbe con misure basate sulle pertinenti norme, direttive o raccomandazioni
 internazionali, qualora esista una giustificazione scientifica o in funzione del livello
-di protezione sanitaria o fitosanitaria che essi considerano appropriato conformemente alle pertinenti disposizioni dell’articolo 5, paragrafi da 1 a 851. In deroga a
+di protezione sanitaria o fitosanitaria che essi considerano appropriato conformemente alle pertinenti disposizioni dell’articolo 5, paragrafi da 1 a 874. In deroga a
 quanto precede, tutte le misure che comportino un livello di protezione sanitaria o
 fitosanitaria diverso da quello che si otterrebbe con misure basate sulle norme,
 direttive o raccomandazioni internazionali non possono essere incompatibili con
@@ -3413,7 +5283,9 @@ Equivalenza
 1. Un Membro accetta come equivalenti le misure sanitarie o fitosanitarie degli altri
 Membri, anche se esse differiscono dalle proprie o da quelle applicate da altri Membri che commerciano nello stesso prodotto, se il Membro esportatore dimostra oggettivamente al Membro importatore che le sue misure raggiungono il livello di protezione sanitaria o fitosanitaria ritenuto appropriato dallo stesso Membro importatore.
 
-51
+74
+
+104
 
 Ai fini dell’art. 3, par. 3, esiste una giustificazione scientifica se, sulla base di un esame e
 di una valutazione delle informazioni scientifiche disponibili conformemente alle
@@ -3421,19 +5293,16 @@ pertinenti disposizioni del presente Acc., un Membro stabilisce che le pertinent
 direttive o raccomandazioni internazionali non sono sufficienti per raggiungere il livello
 di protezione sanitaria o fitosanitaria che esso ritiene appropriato
 
-77
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 A tale scopo quest’ultimo otterrà su richiesta l’accesso necessario per ispezioni,
 prove e altre pertinenti procedure.
 2. Su richiesta, i Membri procedono a consultazioni per raggiungere accordi bilaterali e multilaterali sul riconoscimento dell’equivalenza di determinate misure sanitarie o fitosanitarie.
 Art. 5
 
-Valutazione dei rischi e determinazione del livello di protezione
-sanitaria o fitosanitaria adeguato
+Valutazione dei rischi e determinazione del livello di protezione sanitaria o fitosanitaria adeguato
 
 1. I Membri fanno in modo che le loro misure sanitarie o fitosanitarie siano basate
 su una valutazione, secondo le circostanze, dei rischi per la vita o la salute
@@ -3462,14 +5331,14 @@ dei rischi per la salute umana cui le persone si espongono volontariamente.
 fitosanitarie al fine di raggiungere il livello di protezione sanitaria o fitosanitaria
 adeguato, i Membri fanno in modo che dette misure non siano più restrittive degli
 
-78
-
-Acc. istituente l’OMC
+105
 
 0.632.20
 
+Tariffe doganali
+
 scambi di quanto non sia necessario per il conseguimento di tale livello, tenuto conto
-della fattibilità tecnica ed economica52.
+della fattibilità tecnica ed economica75.
 7. Nei casi in cui le pertinenti prove scientifiche non siano sufficienti un Membro
 può temporaneamente adottare misure sanitarie o fitosanitarie sulla base delle informazioni pertinenti disponibili, comprese quelle provenienti dalle competenti organizzazioni internazionali nonché dalle misure sanitarie o fitosanitarie applicate da
 altri Membri. In tali casi, i Membri cercano di ottenere le informazioni supplementari necessarie per una valutazione dei rischi più obiettiva e procedono quindi ad una
@@ -3500,19 +5369,20 @@ importatore che le zone in questione sono, e probabilmente rimarranno, rispettiv
 tal fine, al Membro importatore verrà consentito, su richiesta, l’accesso necessario
 per ispezioni, prove e altre procedure pertinenti.
 
-52
+75
+
+106
 
 Ai fini dell’art. 5, par. 6, una misura è più restrittiva degli scambi di quanto sia necessario
 soltanto se esiste un’altra misura ragionevolmente attuabile tenuto conto della fattibilità
 tecnica ed economica, che consenta di raggiungere il livello di protezione sanitaria o
 fitosanitaria adeguato e sia notevolmente meno restrittiva degli scambi.
 
-79
+Acc. istituente l’OMC
 
-0.632.20
 Art. 7
 
-Tariffe doganali
+0.632.20
 
 Trasparenza
 
@@ -3559,11 +5429,11 @@ deroghe specifiche e limitate nel tempo per l’insieme o per una parte degli ob
 derivanti dall’Accordo, tenendo conto delle loro esigenze in materia di finanze,
 commercio e sviluppo.
 
-80
-
-Acc. istituente l’OMC
+107
 
 0.632.20
+
+Tariffe doganali
 
 4. I Membri dovrebbero promuovere e facilitare la presenza attiva dei paesi in via di
 sviluppo Membri nelle competenti organizzazioni internazionali.
@@ -3604,11 +5474,11 @@ presente Accordo e assicurare che sia evitata un’indebita duplicazione delle i
 4. Il Comitato metterà a punto una procedura per seguire il processo di armonizzazione internazionale e l’uso delle norme, direttive o raccomandazioni internazionali.
 A tal fine, di concerto con le competenti organizzazioni internazionali, il Comitato
 dovrebbe compilare un elenco delle norme, direttive o raccomandazioni internazionali relative a misure sanitarie o fitosanitarie di cui stabilisca la forte incidenza sul
-81
+108
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 commercio. L’elenco dovrebbe comprendere un’indicazione da parte dei Membri
 delle norme, direttive o raccomandazioni internazionali che essi applicano quali
@@ -3647,13 +5517,12 @@ o gli enti pubblici locali, ad operare in modo incompatibile con le disposizioni
 presente Accordo. I Membri fanno in modo di avvalersi, per l’attuazione delle misure sanitarie o fitosanitarie, dei servizi degli organismi non governativi soltanto se
 questi ultimi si conformano alle disposizioni del presente Accordo.
 
-82
-
-Acc. istituente l’OMC
-
-Art. 14
+109
 
 0.632.20
+Art. 14
+
+Tariffe doganali
 
 Disposizioni finali
 
@@ -3667,15 +5536,15 @@ dell’Accordo OMC per quanto riguarda le loro misure sanitarie o fitosanitarie 
 delle suddette disposizioni sia ostacolata dalla mancanza di competenza tecnica, di
 infrastrutture tecniche o di risorse.
 
-83
+110
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 Allegato A
+Definizioni76
 
-Definizioni53
 1. Per misura sanitaria o fitosanitaria s’intende ogni misura applicata al fine di:
 a)
 
@@ -3707,9 +5576,7 @@ degli animali o dei vegetali, o ai materiali necessari per la loro sopravvivenza
 fitosanitarie comuni da parte di Membri diversi.
 3. Norme, direttive e raccomandazioni internazionali:
 
-53
-
-84
+76
 
 a)
 
@@ -3728,9 +5595,11 @@ il termine «vegetali» comprende foreste e flora selvatica, il termine «parass
 le erbe infestanti e il termine «contaminanti» comprende i residui di antiparassitari e di
 medicinali veterinari e i corpi estranei.
 
-Acc. istituente l’OMC
+111
 
 0.632.20
+
+Tariffe doganali
 
 c)
 
@@ -3765,23 +5634,24 @@ come tale un intero paese, parte di un paese oppure l’insieme o parti di più 
 individuata dalle autorità competenti, in cui vi sono manifestazioni limitate di un
 parassita o di una malattia particolari e che è soggetta ad efficaci misure di sorveglianza, lotta o eradicazione.
 
-85
+112
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 Allegato B
-
 Trasparenza dei regolamenti sanitari e fitosanitari
+
 Pubblicazione dei regolamenti
-1. I Membri provvedono che tutti i regolamenti sanitari e fitosanitari54 adottati vengano pubblicati senza indugio in modo che i Membri interessati possano prenderne
+1. I Membri provvedono che tutti i regolamenti sanitari e fitosanitari77 adottati vengano pubblicati senza indugio in modo che i Membri interessati possano prenderne
 conoscenza.
 2. Tranne in circostanze urgenti, i Membri concedono un ragionevole periodo di
 tempo tra la pubblicazione di un regolamento sanitario o fitosanitario e la sua entrata
 in vigore per consentire ai produttori dei Membri esportatori, e in particolare dei
 paesi in via di sviluppo Membri, di adattare i loro prodotti e metodi di produzione ai
 requisiti del Membro importatore.
+
 Uffici informazioni
 3. Ciascun Membro predispone un ufficio informazioni incaricato di rispondere a
 tutti i quesiti pertinenti posti dai Membri interessati nonché di fornire la documentazione circa:
@@ -3810,15 +5680,10 @@ e fitosanitari regionali e internazionali, nonché agli accordi e alle intese bi
 di tali accordi e intese.
 
 4. I Membri assicurano che la documentazione eventualmente richiesta da un Membro interessato venga a questo fornita, qualora non sia gratuita, allo stesso prezzo, al
-netto delle spese di spedizione, praticato nei confronti dei loro cittadini55.
-Procedure di notifica
-5. Nei casi in cui una norma, direttiva o raccomandazione internazionale non esista,
-o il contenuto di un regolamento sanitario o fitosanitario proposto non sia sostan-
+netto delle spese di spedizione, praticato nei confronti dei loro cittadini78.
 
-54
-55
-
-86
+77
+78
 
 Misure sanitarie e fitosanitarie quali leggi, decreti o ordinanze di applicazione generale.
 Ai fini del presente Acc., per «cittadini» si intendono, nel caso di un distinto territorio
@@ -3826,11 +5691,15 @@ doganale Membro dell’OMC, le persone, fisiche o giuridiche, che sono domicilia
 hanno uno stabilimento industriale commerciale effettivo e serio nel medesimo territorio
 doganale.
 
-Acc. istituente l’OMC
+113
 
 0.632.20
 
-zialmente uguale a quello di una norma, direttiva o raccomandazione internazionale
+Tariffe doganali
+
+Procedure di notifica
+5. Nei casi in cui una norma, direttiva o raccomandazione internazionale non esista,
+o il contenuto di un regolamento sanitario o fitosanitario proposto non sia sostanzialmente uguale a quello di una norma, direttiva o raccomandazione internazionale
 e qualora il regolamento possa influire in modo significativo sugli scambi commerciali di altri Membri, i Membri:
 a)
 
@@ -3877,22 +5746,20 @@ dei documenti oppure, qualora si tratti di documenti voluminosi, riassunti dei m
 9. Il Segretariato diffonde senza indugio copia della notifica a tutti i Membri e alle
 organizzazioni internazionali interessate e richiama l’attenzione dei paesi in via di
 sviluppo Membri su qualsiasi notifica relativa a prodotti che rivestono per essi particolare interesse.
+
+114
+
+Acc. istituente l’OMC
+
+0.632.20
+
 10. I Membri designano un unico organo del governo centrale quale responsabile
 dell’attuazione, a livello nazionale, delle disposizioni riguardanti le procedure di
 notifica conformemente ai paragrafi 5, 6, 7 e 8 del presente allegato.
 
-87
-
-0.632.20
-
-Tariffe doganali
-
 Riserve generali
 11. Nessuna delle disposizioni del presente Accordo verrà interpretata nel senso di
 imporre:
-
-88
-
 a)
 
 la comunicazione di particolari o del testo dei progetti oppure la pubblicazione di testi in una lingua diversa da quella del Membro, fatte salve le
@@ -3902,18 +5769,17 @@ b)
 
 la comunicazione ad opera dei Membri di informazioni riservate che impedirebbero l’applicazione della normativa sanitaria o fitosanitaria o comprometterebbero i legittimi interessi commerciali di determinate imprese.
 
+115
+
 0.632.20
 
-Acc. istituente l’OMC
+Tariffe doganali
 
 Allegato C
+Procedure di controllo, ispezione e autorizzazione79
 
-Procedure di controllo, ispezione e autorizzazione56
 1. In relazione alle procedure intese a controllare e garantire l’osservanza delle
 misure sanitarie o fitosanitarie i Membri fanno in modo che:
-
-56
-
 a)
 
 dette procedure siano avviate e portate a termine senza eccessivo ritardo e in
@@ -3960,17 +5826,19 @@ del servizio;
 g)
 
 per la collocazione delle installazioni utilizzate per le procedure e per il prelievo di campioni di prodotti importati siano adottati gli stessi criteri seguiti
-per i prodotti nazionali così da minimizzare gli inconvenienti per i richiedenti, gli importatori, gli esportatori o i loro agenti;
+
+79
+
+116
 
 Le procedure di controllo, ispezione e autorizzazione comprendono tra l’altro le
 procedure di campionamento, prova e certificazione.
 
-89
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
+per i prodotti nazionali così da minimizzare gli inconvenienti per i richiedenti, gli importatori, gli esportatori o i loro agenti;
 h)
 
 ogniqualvolta le specificazioni di un prodotto siano modificate in seguito a
@@ -3996,15 +5864,15 @@ necessaria per facilitare tale controllo nonché l’operato delle autorità ad 
 3. Nessuna disposizione del presente Accordo impedisce ai Membri di eseguire
 ragionevoli controlli sul loro territorio.
 
-90
-
-Acc. istituente l’OMC
+117
 
 0.632.20
+
+Tariffe doganali
+
 Allegato 1A.5
 
-Accordo
-sui tessili e sull’abbigliamento
+Accordo sui tessili e sull’abbigliamento
 
 I Membri,
 ricordando che a Punta del Este i Ministri hanno convenuto che l’obiettivo di negoziati sui tessili e sull’abbigliamento è quello di definire le modalità più opportune
@@ -4024,27 +5892,27 @@ durante un periodo transitorio per inserire il settore dei tessili e dell’abbi
 nel GATT 1994.
 2. I Membri convengono di ricorrere all’articolo 2, paragrafo 18, e all’articolo 6,
 paragrafo 6, lettera b) in modo da aumentare in maniera rilevante le possibilità di
-accesso per i piccoli fornitori e da sviluppare opportunità di scambio commercialmente significative per i nuovi Membri nel settore dei tessili e dell’abbigliamento57.
+accesso per i piccoli fornitori e da sviluppare opportunità di scambio commercialmente significative per i nuovi Membri nel settore dei tessili e dell’abbigliamento80.
 3. I Membri terranno nel dovuto conto la situazione dei Membri che non hanno
 accettato i protocolli che prorogano l’Accordo sul commercio internazionale dei
 tessili (denominato nel presente accordo l’«AMF») dal 1986 e, se del caso, accorderanno loro un trattamento speciale nell’applicazione del presente Accordo.
 4. I Membri convengono che gli interessi particolari dei Membri che producono ed
 esportano cotone si devono riflettere, in consultazione con i medesimi, nell’attuazione del presente Accordo.
+5. Al fine di agevolare l’inserimento del settore dei tessili e dell’abbigliamento nel
+GATT 1994, i Membri devono prevedere un adeguamento industriale autonomo
+continuo ed un’accresciuta concorrenza sui loro mercati.
 
-57
+80
+
+118
 
 Per quanto possibile, anche le esportazioni originarie di un paese meno avanzato Membro
 beneficiano di tale disposizione.
 
-91
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-5. Al fine di agevolare l’inserimento del settore dei tessili e dell’abbigliamento nel
-GATT 1994, i Membri devono prevedere un adeguamento industriale autonomo
-continuo ed un’accresciuta concorrenza sui loro mercati.
 6. Sempre che non dispongano diversamente, le disposizioni del presente Accordo
 lasciano impregiudicati i diritti e gli obblighi dei Membri a norma dell’accordo
 OMC e degli accordi commerciali multilaterali.
@@ -4058,7 +5926,7 @@ inclusi i livelli di restrizione, i coefficienti di crescita e le disposizioni i
 flessibilità, dai Membri che mantengono tali restrizioni, all’Organo di controllo dei
 tessili previsto dall’articolo 8 (denominato nel presente Accordo «OCT»). I Membri
 convengono che a partire dalla data di entrata in vigore dell’Accordo OMC, tutte le
-restrizioni del tipo sopraccitato sussistenti tra le parti contraenti del GATT 194758 e
+restrizioni del tipo sopraccitato sussistenti tra le parti contraenti del GATT 194781 e
 in forza il giorno precedente l’entrata in vigore dell’Accordo saranno disciplinate
 dalle disposizioni del presente Accordo.
 2. A titolo informativo, l’OCT comunica tali notificazioni a tutti i Membri. Qualsiasi Membro può formulare all’attenzione dell’OCT, entro 60 giorni dalla comunicazione delle notificazioni, le osservazioni che ritenga opportune. Le osservazioni
@@ -4067,28 +5935,28 @@ saranno comunicate agli altri Membri per conoscenza. L’OCT può esprimere appr
 paragrafo 1 non coincide con il periodo di 12 mesi immediatamente precedente la
 data di entrata in vigore dell’Accordo OMC, i Membri interessati devono decidere di
 comune accordo le modalità necessarie ad allineare il periodo delle restrizioni con
-l’anno dell’Accordo59, e a calcolare i livelli di base di tali restrizioni al fine di attuare le disposizioni del presente articolo. I Membri interessati convengono di avviare
+l’anno dell’Accordo82, e a calcolare i livelli di base di tali restrizioni al fine di attuare le disposizioni del presente articolo. I Membri interessati convengono di avviare
 tempestivamente consultazioni, su richiesta, al fine di raggiungere una decisione
 comune. Eventuali accordi di questo genere dovranno tenere conto, inter alia, delle
 caratteristiche stagionali delle spedizioni negli ultimi anni. I risultati di tali consultazioni saranno notificati all’OCT che farà le appropriate raccomandazioni ai Membri
 interessati.
 4. Le restrizioni notificate ai sensi del paragrafo 1 saranno considerate come le
-restrizioni complessive di questo tipo applicate dai rispettivi Membri il giorno precedente l’entrata in vigore dell’Accordo OMC. Non verranno introdotte nuove restri-
+restrizioni complessive di questo tipo applicate dai rispettivi Membri il giorno precedente l’entrata in vigore dell’Accordo OMC. Non verranno introdotte nuove restrizioni in termini di prodotti o di Membri, se non ai sensi delle disposizioni del pre-
 
-58
-59
-
-92
+81
+82
 
 RS 0.632.21
 Per «anno dell’Accordo» si intendono il periodo di 12 mesi a decorrere dalla data di
-entrata in vigore dell’Accordo OMC e i successivi intervalli di 12 mesi.
+entrata in vigore dell’Acc. OMC e i successivi intervalli di 12 mesi.
 
-Acc. istituente l’OMC
+119
 
 0.632.20
 
-zioni in termini di prodotti o di Membri, se non ai sensi delle disposizioni del presente Accordo o delle pertinenti disposizioni del GATT60. Le restrizioni non notificate entro 60 giorni dalla data di entrata in vigore dell’Accordo OMC saranno
+Tariffe doganali
+
+sente Accordo o delle pertinenti disposizioni del GATT83. Le restrizioni non notificate entro 60 giorni dalla data di entrata in vigore dell’Accordo OMC saranno
 immediatamente eliminate.
 5. Eventuali misure unilaterali adottate ai sensi dell’articolo 3 dell’AMF prima della
 data di entrata in vigore dell’Accordo OMC possono rimanere in vigore per la durata
@@ -4108,9 +5976,6 @@ delle importazioni complessive dei Membri nel 1990 dei prodotti riportati in all
 devono comprendere prodotti appartenenti a ciascuno dei quattro gruppi seguenti:
 nastri e filati, tessuti, prodotti tessili confezionati e prodotti dell’abbigliamento.
 7. Le misure da adottare ai sensi del paragrafo 6 devono essere notificate in dettaglio dai Membri interessati secondo le seguenti modalità:
-
-60
-
 a)
 
 i Membri che mantengono restrizioni di cui al paragrafo 1 si impegnano,
@@ -4129,19 +5994,22 @@ fine del dodicesimo mese dall’entrata in vigore del presente Accordo.
 L’OCT comunicherà tali notificazioni agli altri Membri, a titolo informativo,
 e le esaminerà come disposto dal paragrafo 21.
 
-Le pertinenti disposizioni del GATT 1994 non includono l’articolo XIX per quanto
-riguarda i prodotti non ancora integrati nel GATT 1994, salvo specifiche disposizioni del
-paragrafo 3 dell’allegato.
-
-93
-
-0.632.20
-
-Tariffe doganali
-
 8. I rimanenti prodotti, vale a dire i prodotti non inclusi nel GATT 1994 ai sensi del
 paragrafo 6, saranno inseriti, in termini di voci o categorie del Sistema armonizzato,
 in tre fasi, come qui di seguito riportato:
+
+83
+
+120
+
+Le pertinenti disposizioni del GATT 1994 non includono l’art. XIX per quanto riguarda i
+prodotti non ancora integrati nel GATT 1994, salvo specifiche disposizioni del par. 3
+dell’all.
+
+Acc. istituente l’OMC
+
+0.632.20
+
 a)
 
 il primo giorno del 37° mese dall’entrata in vigore dell’Accordo OMC, i
@@ -4175,14 +6043,14 @@ devono essere quelli definiti al paragrafo 1.
 13. Durante la prima fase del presente Accordo (dalla data di entrata in vigore
 dell’Accordo OMC al 36° mese di applicazione incluso) il livello di ciascuna restrizione ai sensi degli accordi bilaterali AMF in vigore per il periodo di 12 mesi precedente l’entrata in vigore dell’Accordo OMC sarà soggetto ad un aumento annuale
 non inferiore al coefficiente di crescita fissato per le rispettive restrizioni, maggiorato del 16 per cento.
+14. Salvo i casi in cui il Consiglio per gli scambi di merci o l’Organo di conciliazione decidano diversamente ai sensi dell’articolo 8, paragrafo 12, nelle fasi successive del presente Accordo il livello di ciascuna delle rimanenti restrizioni sarà soggetto ad un aumento annuo non inferiore ai valori seguenti:
 
-94
-
-Acc. istituente l’OMC
+121
 
 0.632.20
 
-14. Salvo i casi in cui il Consiglio per gli scambi di merci o l’Organo di conciliazione decidano diversamente ai sensi dell’articolo 8, paragrafo 12, nelle fasi successive del presente Accordo il livello di ciascuna delle rimanenti restrizioni sarà soggetto ad un aumento annuo non inferiore ai valori seguenti:
+Tariffe doganali
+
 a)
 
 per la seconda fase (dal 37° all’84° mese di applicazione dell’Accordo OMC
@@ -4221,13 +6089,14 @@ notificati all’OCT.
 venisse adottata da un Membro ai sensi dell’articolo XIX del GATT 1994 nei confronti di un determinato prodotto durante l’anno immediatamente successivo
 all’inserimento del prodotto in questione nel GATT 1994, conformemente a quanto
 disposto dal presente articolo, si applicano le disposizioni dell’articolo XIX,
-95
+
+122
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-nell’interpretazione fornita dall’Accordo sulle misure di salvaguardia61, fuorché nei
+nell’interpretazione fornita dall’Accordo sulle misure di salvaguardia84, fuorché nei
 casi illustrati al paragrafo 20.
 20. Qualora una tale misura venisse applicata utilizzando strumenti non tariffari, il
 Membro importatore interessato applica la misura secondo le modalità previste
@@ -4245,7 +6114,7 @@ qualsiasi Membro, esamina eventuali questioni particolari con riferimento all’
 comunica inoltre le raccomandazioni o le conclusioni appropriate al Membro o ai
 Membri interessati, dopo averne sollecitato la partecipazione.
 Art. 3
-1. Entro 60 giorni dall’entrata in vigore dell’Accordo OMC, i Membri che mantengono restrizioni62 sui prodotti tessili e dell’abbigliamento (diverse dalle restrizioni
+1. Entro 60 giorni dall’entrata in vigore dell’Accordo OMC, i Membri che mantengono restrizioni85 sui prodotti tessili e dell’abbigliamento (diverse dalle restrizioni
 mantenute ai sensi dell’AMF e contemplate dalle disposizioni dell’articolo 2), che
 siano o meno compatibili con il GATT 1994, devono a) comunicare nei dettagli
 all’OCT o b) fornire all’OCT le notificazioni ad esse relative già presentate ad altri
@@ -4254,10 +6123,8 @@ materia di eventuali giustificazioni per le restrizioni ai sensi del GATT 1994, 
 le disposizioni del GATT 1944 sulle quali si fondano.
 2. I Membri che mantengono restrizioni di cui al paragrafo 1, eccetto quelle giustificate da una disposizione GATT 1994 devono:
 
-61
-62
-
-96
+84
+85
 
 a)
 
@@ -4271,13 +6138,15 @@ Membro che mantiene le restrizioni non oltre sei mesi dopo l’entrata in
 vigore dell’Accordo OMC. Detto programma deve prevedere che tutte le
 restrizioni siano eliminate gradualmente nell’arco di un periodo che non
 
-Allegati 1A.14
-Per restrizioni si intendono tutte le restrizioni quantitative unilaterali, gli accordi bilaterali
-e le altre misure di effetto equivalente.
+All. 1A.14
+Per restrizioni si intendono tutte le restrizioni quantitative unilaterali, gli Acc. bilaterali e
+le altre misure di effetto equivalente.
 
-Acc. istituente l’OMC
+123
 
 0.632.20
+
+Tariffe doganali
 
 supera la durata del presente Accordo. L’OCT può fare raccomandazioni al
 Membro interessato riguardo al programma in questione.
@@ -4313,11 +6182,11 @@ convengono inoltre che qualora non fosse possibile effettuare consultazioni prim
 dell’attuazione, il Membro che intende introdurre tali modifiche, su richiesta del
 Membro interessato, si consulta, possibilmente entro 60 giorni, con i Membri interessati ai fini di raggiungere una soluzione reciprocamente soddisfacente per un
 adeguamento appropriato ed equo. Se non si raggiunge una soluzione reciprocamente soddisfacente, qualsiasi Membro interessato può deferire la questione
-97
+124
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 all’OCT per ottenerne le raccomandazioni come prevede l’articolo 8. Nel caso in cui
 l’OCT non abbia avuto l’opportunità di esaminare una controversia relativa a modifiche di questo genere introdotte prima dell’entrata in vigore dell’Accordo OMC, la
@@ -4354,11 +6223,11 @@ al paese o al luogo effettivo di origine e alle circostanze di tale elusione), i
 convengono che devono essere intraprese le azioni appropriate, nella misura necessaria ad affrontare il problema. Tali azioni possono includere il rifiuto di accesso alle
 merci o, qualora le merci già si trovassero nel Paese, tenuto conto delle circostanze
 
-98
-
-Acc. istituente l’OMC
+125
 
 0.632.20
+
+Tariffe doganali
 
 effettive e del ruolo del paese o del luogo di origine effettivo, l’adeguamento delle
 imputazioni ai livelli di restrizione in maniera da riflettere il paese o il luogo di
@@ -4395,15 +6264,15 @@ mantenere il diritto di utilizzare le disposizioni dell’articolo suddetto. I M
 non hanno accettato i protocolli che dal 1986 ampliano l’AMF devono comunicare
 tali notificazioni entro sei mesi dall’entrata in vigore dell’Accordo OMC. La salvaguardia transitoria deve essere applicata in modo limitato, compatibilmente con le
 
-99
+126
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 disposizioni del presente articolo e con l’effettiva attuazione del processo di integrazione previsto dal presente Accordo.
 2. Ai sensi del presente articolo è possibile intraprendere azioni di salvaguardia
-qualora, in base ad un accertamento da parte di un Membro63 sia stato dimostrato
+qualora, in base ad un accertamento da parte di un Membro86 sia stato dimostrato
 che un determinato prodotto viene importato nel territorio in questione in quantità
 talmente accresciute da causare un grave pregiudizio o un’effettiva minaccia di pregiudizio, all’industria nazionale che produce prodotti simili e/o in diretta concorrenza. Si deve dimostrare che il pregiudizio grave o l’effettiva minaccia di pregiudizio sono causati dall’accresciuta quantità delle importazioni complessive del prodotto e non da fattori diversi quali mutamenti tecnologici o cambiamenti nelle preferenze dei consumatori.
 3. Nel determinare l’esistenza di un grave pregiudizio o dell’effettiva minaccia di
@@ -4417,7 +6286,7 @@ fornire indicazioni decisive.
 devono essere applicate ad ogni Membro singolarmente. Il Membro o i Membri ai
 quali è arrecato il grave pregiudizio, o l’effettiva minaccia di pregiudizio di cui ai
 paragrafi 2 e 3, devono essere determinati in base a un drastico e considerevole
-aumento nelle importazioni, effettivo o imminente64, dal Membro o dai singoli
+aumento nelle importazioni, effettivo o imminente87, dal Membro o dai singoli
 Membri in questione, e in base al livello di importazioni in confronto con le importazioni provenienti da altre fonti, con la quota di mercato e con i prezzi
 all’importazione e nazionali ad un livello commerciale paragonabile; nessuno di
 questi fattori, presi singolarmente o combinati con altri fattori è necessariamente in
@@ -4427,18 +6296,14 @@ sottoposte a restrizione ai sensi del presente Accordo.
 5. Il periodo di validità dell’accertamento di un grave pregiudizio o dell’effettiva
 minaccia dello stesso ai fini della richiesta di azioni di salvaguardia non deve superare i 90 giorni dalla data della prima notifica, come specificato al paragrafo 7.
 
-63
+86
 
-64
-
-100
+87
 
 Un’unione doganale può applicare una misura di salvaguardia come entità unica o a nome
 di uno Stato membro. Quando un’unione doganale applica una misura di salvaguardia
 come entità unica, tutti i requisiti per l’accertamento di un grave pregiudizio o della
-minaccia effettiva di pregiudizio ai sensi del presente Accordo si devono basare sulle
-condizioni globali esistenti nell’unione doganale. Quando una misura di salvaguardia è
-applicata a nome di uno Stato membro, tutti i requisiti per l’accertamento di un
+minaccia effettiva di pregiudizio ai sensi del presente Acc. si devono basare sulle condizioni globali esistenti nell’unione doganale. Quando una misura di salvaguardia è applicata a nome di uno Stato membro, tutti i requisiti per l’accertamento di un
 pregiudizio grave o dell’effettiva minaccia di pregiudizio devono basarsi sulle condizioni
 esistenti nello Stato membro in questione e la misura deve essere limitata a quello Stato
 membro.
@@ -4446,9 +6311,11 @@ Un aumento imminente deve essere quantificabile e non determinato in base ad
 asserzioni, congetture o semplici possibilità dettate, ad esempio, dall’esistenza di capacità
 di produzione negli esportatori membri.
 
-Acc. istituente l’OMC
+127
 
 0.632.20
+
+Tariffe doganali
 
 6. Nell’applicare la salvaguardia transitoria, si devono tenere in particolare considerazione gli interessi degli esportatori Membri, nei termini qui di seguito riportati:
 a)
@@ -4494,11 +6361,11 @@ riferimento indicato al paragrafo 8. Il Membro che richiede l’azione deve anch
 indicare il livello specifico a cui si propone di limitare le importazioni del prodotto
 in questione dal Membro o dai Membri interessati; tale livello non deve essere infe-
 
-101
+128
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 riore a quello di cui al paragrafo 8. Nel contempo, il Membro che richiede le consultazioni deve comunicare al presidente dell’OCT la richiesta di consultazioni,
 includendo tutte le informazioni concrete pertinenti di cui ai paragrafi 3 e 4, unitamente al livello di restrizione proposto. Il presidente informa i membri dell’OCT in
@@ -4535,11 +6402,11 @@ informato della conclusione delle consultazioni e in ogni caso non più tardi di
 60 giorni dalla data di realizzazione dell’azione. L’OCT esamina tempestivamente la
 questione e propone le raccomandazioni appropriate ai Membri interessati entro
 30 giorni. Nel caso in cui le consultazioni portino ad un accordo, i Membri informano l’OCT al momento della conclusione e in ogni caso non più tardi di 90 giorni
-102
-
-Acc. istituente l’OMC
+129
 
 0.632.20
+
+Tariffe doganali
 
 dalla data di realizzazione dell’azione. L’OCT può formulare delle raccomandazioni
 che ritiene appropriate ai Membri interessati.
@@ -4586,11 +6453,11 @@ appropriati che a) tengono pienamente conto di fattori quali la classificazione 
 transazioni all’esportazione e all’importazione, sia per quanto riguarda la composizione in fibre sia in termini di competizione per lo stesso segmento del mercato
 nazionale e b) evitino una categorizzazione eccessiva. La richiesta di consultazioni
 di cui ai paragrafi 7 o 11 deve includere tutte le informazioni relative a tali accordi.
-103
+130
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Art. 7
 1. Nell’ambito del processo di integrazione e in relazione agli impegni specifici
@@ -4634,11 +6501,11 @@ l’attuazione del presente Accordo, di esaminare tutte le misure prese ai sensi
 specificatamente assegnategli dal presente Accordo. L’OCT è composto da un presidente e da dieci membri. La scelta dei componenti è equilibrata e generalmente rappresentativa dei Membri ed è prevista una rotazione dei Membri ad intervalli appropriati. I Membri sono nominati da Membri designati dal Consiglio per gli scambi di
 merci per prestare servizio nell’OCT, svolgendo le proprie funzioni ad personam.
 
-104
-
-Acc. istituente l’OMC
+131
 
 0.632.20
+
+Tariffe doganali
 
 2. L’OCT stabilisce le proprie norme procedurali. Rimane tuttavia inteso che il consenso nell’ambito dell’OCT non richiede l’assenso od il concorso di Membri nominati da Membri coinvolti in una disputa irrisolta in corso di esame da parte
 dell’OCT.
@@ -4673,11 +6540,11 @@ rimane irrisolta, ciascuno dei Membri può deferire la questione all’organo di
 procedure che disciplinano la risoluzione delle controversie.
 11. Al fine di sorvegliare l’attuazione del presente Accordo, il Consiglio per gli
 scambi di merci effettua un esame approfondito prima della fine di ciascuna fase del
-105
+132
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 processo d’integrazione. Come contributo all’esame in questione, almeno cinque
 mesi prima della fine di ciascuna fase, l’OCT trasmette al Consiglio per gli scambi
@@ -4700,14 +6567,15 @@ avere efficacia il primo giorno del 121° mese dall’entrata in vigore dell’A
 OMC, data alla quale il settore dei tessili e dell’abbigliamento sarà completamente
 integrato nel GATT 1994. Il presente Accordo non sarà prorogato.
 
-106
-
-Acc. istituente l’OMC
+133
 
 0.632.20
-Allegato
 
+Tariffe doganali
+
+Allegato
 Elenco dei prodotti considerati nel presente accordo
+
 1. Il presente allegato elenca i tessili e i loro manufatti secondo il Sistema armonizzato di designazione e codificazione delle merci (SA), a livello di posizioni a sei
 cifre.
 2. Le misure relative alle azioni di salvaguardia enunciate nell’articolo 6 saranno
@@ -4732,21 +6600,21 @@ c)
 ai prodotti di pura seta.
 
 Per questi prodotti, si applicano le disposizioni dell’articolo XIX del GATT del
-1994, quali le interpreta l’Accordo sulle misure di salvaguardia.65
+1994, quali le interpreta l’Accordo sulle misure di salvaguardia.88
 
-65
+88
 
-Allegati 1A.14
+134
 
-107
+All. 1A.14
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-Prodotti figuranti alla Sezione XI (Materie tessili e loro manufatti)
-della Nomenclatura del Sistema armonizzato di designazione
-e codificazione delle merci (SA)
+Prodotti figuranti alla Sezione XI (Materie tessili e loro manufatti) della
+Nomenclatura del Sistema armonizzato di designazione e codificazione
+delle merci (SA)
 Codice NC
 
 Designazione delle merci
@@ -4783,14 +6651,12 @@ Lana cardata
 Lana pettinata alla rinfusa
 Altra lana pettinata, diversa dalla lana pettinata alla rinfusa
 Peli fini, cardati o pettinati
-Filati di lana cardata, contenenti almeno 85 % in peso di lana,
-non condizionati per la vendita al minuto
-Filati di lana cardata, contenenti meno di 85 % in peso di lana,
-non condizionati per la vendita al minuto
-Filati di lana pettinata, contenenti almeno 85 % in peso di lana,
-non condizionati per la vendita al minuto
-Filati di lana pettinata, contenenti meno di 85 % in peso di lana,
-non condizionati per la vendita al minuto
+Filati di lana cardata, contenenti almeno 85 % in peso di lana, non condizionati per la vendita al minuto
+Filati di lana cardata, contenenti meno di 85 % in peso di lana, non condizionati per la vendita al minuto
+Filati di lana pettinata, contenenti almeno 85 % in peso di lana, non
+condizionati per la vendita al minuto
+Filati di lana pettinata, contenenti meno di 85 % in peso di lana, non
+condizionati per la vendita al minuto
 Filati di peli fini cardati, non condizionati per la vendita al minuto
 Filati di peli fini pettinati, non condizionati per la vendita al minuto
 Filati di lana/di peli fini, contenenti almeno 85 % in peso di lana o di
@@ -4825,11 +6691,11 @@ lana o di peli fini, misti con fibre sintetiche o artificiali
 5111.20
 5111.30
 
-108
-
-Acc. istituente l’OMC
+135
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
@@ -4864,30 +6730,26 @@ non condizionati per la vendita al minuto
 Filati per cucire di cotone, contenenti meno di 85 % in peso di cotone,
 non condizionati per la vendita al minuto
 Filati per cucire di cotone, condizionati per la vendita al minuto
-Filati di cotone, contenenti almeno 85 %, semplici, di fibre non
-pettinate, aventi un titolo di 714,29 decitex o più, non condizionati per
-la vendita al minuto
-Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici,
-di fibre non pettinate, aventi un titolo inferiore a 714,29, ma non a
-232,56 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici,
-di fibre non pettinate, aventi un titolo inferiore a 232,56, ma non a
-192,31 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici,
-di fibre non pettinate, aventi un titolo inferiore a 192,31, ma non a
-125 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici,
-di fibre non pettinate, aventi un titolo inferiore a 125 decitex,
-non condizionati per la vendita al minuto
-Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo di 714,29 o più decitex,
-non condizionati per la vendita al minuto
-Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo inferiore a 714,29, ma non a
-232,56 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo inferiore a 232,56, ma non a
-192,31 decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti almeno 85 %, semplici, di fibre non pettinate, aventi un titolo di 714,29 decitex o più, non condizionati per la
+vendita al minuto
+Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici, di
+fibre non pettinate, aventi un titolo inferiore a 714,29, ma non a 232,56
+decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici, di
+fibre non pettinate, aventi un titolo inferiore a 232,56, ma non a 192,31
+decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici, di
+fibre non pettinate, aventi un titolo inferiore a 192,31, ma non a 125
+decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici, di
+fibre non pettinate, aventi un titolo inferiore a 125 decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo di 714,29 o più decitex, non condizionati
+per la vendita al minuto
+Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo inferiore a 714,29, ma non a 232,56 decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo inferiore a 232,56, ma non a 192,31 decitex, non condizionati per la vendita al minuto
 
 5112.11
 5112.19
@@ -4906,11 +6768,11 @@ di fibre pettinate, aventi un titolo inferiore a 232,56, ma non a
 5205.22
 5205.23
 
-109
+136
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
@@ -4918,50 +6780,48 @@ Designazione delle merci
 
 5205.24
 
-Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo inferiore a 192,31, ma non a
-125 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo inferiore a 125 decitex,
+Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo inferiore a 192,31, ma non a 125 decitex,
 non condizionati per la vendita al minuto
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti,
-di fibre non pettinate, aventi un titolo di filati semplici di 714,29 decitex
-o più, non condizionati per la vendita al minuto, n.s.a.
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti,
-di fibre non pettinate, aventi un titolo di filati semplici inferiore a
-714,29, ma non a 232,56 decitex, non condizionati per la vendita al
-minuto, n.s.a.
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti,
-di fibre non pettinate, aventi un titolo di filati semplici inferiore a
-232,56, ma non a 192,31 decitex, non condizionati per la vendita al
-minuto, n.s.a.
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti
-i fibre non pettinate, aventi un titolo di filati semplici inferiore a 192,31,
-ma non a 125 decitex, non condizionati per la vendita al minuto, n.s.a.
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti,
-di fibre non pettinate, aventi un titolo di filati semplici inferiore a 125
-decitex, non condizionati per la vendita al minuto, n.s.a.
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici di 714,29 decitex o
+Filati di cotone, contenenti almeno 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo inferiore a 125 decitex, non condizionati
+per la vendita al minuto
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti, di
+fibre non pettinate, aventi un titolo di filati semplici di 714,29 decitex o
 più, non condizionati per la vendita al minuto, n.s.a.
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici inferiore a 714,29,
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti, di
+fibre non pettinate, aventi un titolo di filati semplici inferiore a 714,29,
 ma non a 232,56 decitex, non condizionati per la vendita al minuto,
 n.s.a.
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici inferiore a 232,56,
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti, di
+fibre non pettinate, aventi un titolo di filati semplici inferiore a 232,56,
 ma non a 192,31 decitex, non condizionati per la vendita al minuto,
 n.s.a.
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici inferiore a
-192,31, ma non a 125 decitex, non condizionati per la vendita al minuto,
-n.s.a.
-Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici inferiore a
-125 decitex, non condizionati per la vendita al minuto, n.s.a.
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre non pettinate, aventi un titolo di 714,29 decitex o più,
-non condizionati per la vendita al minuto
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti i fibre
+non pettinate, aventi un titolo di filati semplici inferiore a 192,31, ma
+non a 125 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti, di
+fibre non pettinate, aventi un titolo di filati semplici inferiore a 125 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici di 714,29 decitex o più,
+non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici inferiore a 714,29, ma
+non a 232,56 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici inferiore a 232,56, ma
+non a 192,31 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici inferiore a 192,31, ma
+non a 125 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti almeno 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici inferiore a 125 decitex,
+non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre non pettinate, aventi un titolo di 714,29 decitex o più, non condizionati per la vendita al minuto
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre non pettinate, aventi un titolo inferiore a 714,29, ma non a 232,56
+decitex, non condizionati per la vendita al minuto
 
 5205.25
 5205.31
@@ -4973,90 +6833,13 @@ non condizionati per la vendita al minuto
 5205.35
 5205.41
 5205.42
-
 5205.43
-
 5205.44
-
 5205.45
 5206.11
-
-110
-
-Acc. istituente l’OMC
-
-0.632.20
-
-Codice NC
-
-Designazione delle merci
-
 5206.12
 
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre non pettinate, aventi un titolo inferiore a 714,29, ma non a
-232,56 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre non pettinate, aventi un titolo inferiore a 232,56, ma non a
-192,31 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre non pettinate, aventi un titolo inferiore a 192,31, ma non a
-125 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre non pettinate, aventi un titolo inferiore a 125 decitex,
-non condizionati per la vendita al minuto
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo di 714,29 decitex o più,
-non condizionati per la vendita al minuto
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo inferiore a 714,29, ma non a
-232,56 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo inferiore a 232,56, ma non a
-192,31 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo inferiore a 192,31, ma non a
-125 decitex, non condizionati per la vendita al minuto
-Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici,
-di fibre pettinate, aventi un titolo inferiore a 125 decitex,
-non condizionati per la vendita al minuto
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre non pettinate, aventi un titolo di filati semplici di 714,29 decitex
-o più, non condizionati per la vendita al minuto, n.s.a.
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre non pettinate, aventi un titolo di filati semplici inferiore a
-714,29, ma non a 232,56, non condizionati per la vendita al minuto,
-n.s.a.
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre non pettinate, aventi un titolo di filati semplici inferiore a
-232,56, ma non a 192,31 decitex, non condizionati per la vendita al
-minuto, n.s.a.
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre non pettinate, aventi un titolo di filati semplici inferiore a
-192,31 decitex, ma non a 125 decitex, non condizionati per la vendita al
-minuto, n.s.a.
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre non pettinate, aventi un titolo di filati semplici inferiore a
-125 decitex, non condizionati per la vendita al minuto, n.s.a.
-
-5206.13
-5206.14
-5206.15
-5206.21
-5206.22
-5206.23
-5206.24
-5206.25
-5206.31
-5206.32
-
-5206.33
-
-5206.34
-
-5206.35
-
-111
+137
 
 0.632.20
 
@@ -5066,25 +6849,88 @@ Codice NC
 
 Designazione delle merci
 
-5206.41
+5206.13
 
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici di 714,29 decitex o
-più, non condizionati per la vendita al minuto, n.s.a
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici inferiore a
-714,29, ma non a 232,56 decitex, non condizionati per la vendita al
-minuto, n.s.a.
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici inferiore a 232,56,
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre non pettinate, aventi un titolo inferiore a 232,56, ma non a 192,31
+decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre non pettinate, aventi un titolo inferiore a 192,31, ma non a 125
+decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre non pettinate, aventi un titolo inferiore a 125 decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo di 714,29 decitex o più, non condizionati
+per la vendita al minuto
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo inferiore a 714,29, ma non a 232,56 decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo inferiore a 232,56, ma non a 192,31 decitex, non condizionati per la vendita al minuto
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo inferiore a 192,31, ma non a 125 decitex,
+non condizionati per la vendita al minuto
+Filati di cotone, contenenti meno di 85 % in peso di cotone, semplici, di
+fibre pettinate, aventi un titolo inferiore a 125 decitex, non condizionati
+per la vendita al minuto
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre non pettinate, aventi un titolo di filati semplici di 714,29 decitex o
+più, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre non pettinate, aventi un titolo di filati semplici inferiore a 714,29,
+ma non a 232,56, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre non pettinate, aventi un titolo di filati semplici inferiore a 232,56,
 ma non a 192,31 decitex, non condizionati per la vendita al minuto,
 n.s.a.
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici inferiore a 192,31,
-ma non a 125 decitex, non condizionati per la vendita al minuto, n.s.a.
-Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti,
-di fibre pettinate, aventi un titolo di filati semplici inferiore a
-125 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre non pettinate, aventi un titolo di filati semplici inferiore a 192,31
+decitex, ma non a 125 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre non pettinate, aventi un titolo di filati semplici inferiore a 125 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici di 714,29 decitex o più,
+non condizionati per la vendita al minuto, n.s.a
+
+5206.14
+5206.15
+5206.21
+5206.22
+5206.23
+5206.24
+5206.25
+5206.31
+5206.32
+5206.33
+
+5206.34
+
+5206.35
+5206.41
+
+138
+
+Acc. istituente l’OMC
+
+0.632.20
+
+Codice NC
+
+Designazione delle merci
+
+5206.42
+
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici inferiore a 714,29, ma
+non a 232,56 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici inferiore a 232,56, ma
+non a 192,31 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici inferiore a 192,31, ma
+non a 125 decitex, non condizionati per la vendita al minuto, n.s.a.
+Filati di cotone, contenenti meno di 85 % in peso di cotone, ritorti, di
+fibre pettinate, aventi un titolo di filati semplici inferiore a 125 decitex,
+non condizionati per la vendita al minuto, n.s.a.
 Filati di cotone (diversi dai filati per cucire) contenenti almeno 85 % in
 peso di cotone, condizionati per la vendita al minuto
 Filati di cotone (diversi dai filati per cucire) contenenti meno di 85 % in
@@ -5092,8 +6938,8 @@ peso di cotone, condizionati per la vendita al minuto
 Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
 cotone, di peso inferiore o uguale a 100 g/m2, greggi
 Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
-cotone, di peso superiore o uguale a 100 g/m2, ma non superiore
-a 200 g/m2, greggi
+cotone, di peso superiore o uguale a 100 g/m2, ma non superiore a 200
+g/m2, greggi
 Tessuti di cotone ad armatura saia, contenenti almeno 85 % in peso di
 cotone, di peso inferiore o uguale a 200 g/m2, greggi
 Tessuti di cotone, contenenti almeno 85 % in peso di cotone, di peso
@@ -5101,8 +6947,7 @@ inferiore o uguale a 200 g/m2, greggi, n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
 cotone, di peso inferiore o uguale a 100 g/m2, imbianchiti
 Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
-cotone, di peso superiore a 100 g/m2, ma inferiore a 200 g/m2,
-imbianchiti
+cotone, di peso superiore a 100 g/m2, ma inferiore a 200 g/m2, imbianchiti
 Tessuti di cotone ad armatura saia, contenenti almeno 85 % in peso di
 cotone, di peso inferiore o uguale a 200 g/m2, imbianchiti
 Tessuti di cotone, contenenti almeno 85 % in peso di cotone, di peso
@@ -5113,11 +6958,12 @@ Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
 cotone, di peso superiore a 100g/m2, ma non superiore a 200g/m2, tinti
 Tessuti di cotone ad armatura saia, contenenti almeno 85 % in peso di
 cotone, di peso inferiore o uguale a 200 g/m2, tinti
-
-5206.42
+Tessuti di cotone, contenenti almeno 85 % in peso di cotone, di peso
+inferiore o uguale a 200 g/m2, tinti, n.s.a.
+Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
+cotone, di peso inferiore o uguale a 100 g/m2, di filati di diversi colori
 
 5206.43
-
 5206.44
 5206.45
 5207.10
@@ -5133,26 +6979,24 @@ cotone, di peso inferiore o uguale a 200 g/m2, tinti
 5208.31
 5208.32
 5208.33
+5208.39
+5208.41
 
-112
-
-Acc. istituente l’OMC
+139
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5208.39
+5208.42
 
-Tessuti di cotone, contenenti almeno 85 % in peso di cotone, di peso
-inferiore o uguale a 200 g/m2, tinti, n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
-cotone, di peso inferiore o uguale a 100 g/m2, di filati di diversi colori
-Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
-cotone, di peso superiore a 100 g/m2, ma non superiore a 200 g/m2,
-di filati di diversi colori
+cotone, di peso superiore a 100 g/m2, ma non superiore a 200 g/m2, di
+filati di diversi colori
 Tessuti di cotone ad armatura saia, contenenti almeno 85 % in peso di
 cotone, di peso inferiore o uguale a 200 g/m2, di filati di diversi colori
 Tessuti di cotone, contenenti almeno 85 % in peso di cotone, di peso
@@ -5186,13 +7030,14 @@ Tessuti di cotone, contenenti almeno 85 % in peso di cotone, di peso
 superiore a 200 g/m2, tinti, n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
 cotone, di peso superiore a 200 g/m2, di filati di diversi colori
-Tessuti detti «denim» di cotone, contenenti almeno 85 % in peso di
-cotone, di peso superiore a 200 g/m2
+Tessuti detti «denim» di cotone, contenenti almeno 85 % in peso di cotone, di peso superiore a 200 g/m2
 Altri tessuti di cotone ad armatura saia, contenenti almeno 85 % in peso
 di cotone, di peso superiore a 200 g/m2, di filati di diversi colori
+Tessuti di cotone, contenenti almeno 85 % in peso di cotone, di peso
+superiore a 200 g/m2, di filati di diversi colori, n.s.a.
+Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
+cotone, di peso superiore a 200 g/m2, stampati
 
-5208.41
-5208.42
 5208.43
 5208.49
 5208.51
@@ -5211,23 +7056,21 @@ di cotone, di peso superiore a 200 g/m2, di filati di diversi colori
 5209.41
 5209.42
 5209.43
+5209.49
+5209.51
 
-113
+140
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5209.49
+5209.52
 
-Tessuti di cotone, contenenti almeno 85 % in peso di cotone, di peso
-superiore a 200 g/m2, di filati di diversi colori, n.s.a.
-Tessuti di cotone ad armatura a tela, contenenti almeno 85 % in peso di
-cotone, di peso superiore a 200 g/m2, stampati
 Tessuti di cotone ad armatura saia, contenenti almeno 85 % in peso di
 cotone, di peso superiore a 200 g/m2, stampati
 Tessuti di cotone, contenenti almeno 85 % in peso di cotone, di peso
@@ -5239,8 +7082,7 @@ Tessuti di cotone ad armatura saia, contenenti meno di 85 % in peso di
 cotone, misti con fibre sintetiche o artificiali, di peso inferiore o uguale
 a 200 g/m2, greggi
 Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
-fibre sintetiche o artificiali, di peso inferiore o uguale a 200 g/m2,
-greggi, n.s.a.
+fibre sintetiche o artificiali, di peso inferiore o uguale a 200 g/m2, greggi, n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti meno di 85 % in peso di
 cotone, misti con fibre sintetiche o artificiali, di peso inferiore o uguale
 a 200 g/m2, imbianchiti
@@ -5248,8 +7090,7 @@ Tessuti di cotone ad armatura saia, contenenti meno di 85 % in peso di
 cotone, misti con fibre sintetiche o artificiali, di peso inferiore o uguale
 a 200 g/m2, imbianchiti
 Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
-fibre sintetiche o artificiali, di peso inferiore o uguale a 200 g/m2,
-imbianchiti, n.s.a.
+fibre sintetiche o artificiali, di peso inferiore o uguale a 200 g/m2, imbianchiti, n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti meno di 85 % in peso di
 cotone, misti con fibre sintetiche o artificiali, di peso inferiore o uguale
 a 200 g/m2, tinti
@@ -5266,11 +7107,12 @@ Tessuti di cotone ad armatura saia, contenenti meno di 85 % in peso di
 cotone, misti con fibre sintetiche o artificiali, di peso inferiore o uguale
 a 200g/m2, di filati di diversi colori
 Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
-fibre sintetiche o artificiali, di peso inferiore o uguale a 200g/m2,
-di filati di diversi colori, n.s.a.
+fibre sintetiche o artificiali, di peso inferiore o uguale a 200g/m2, di
+filati di diversi colori, n.s.a.
+Tessuti di cotone ad armatura a tela, contenenti meno di 85 % in peso di
+cotone, misti con fibre sintetiche o artificiali, di peso inferiore o uguale
+a 200 g/m2, stampati
 
-5209.51
-5209.52
 5209.59
 5210.11
 5210.12
@@ -5284,64 +7126,63 @@ di filati di diversi colori, n.s.a.
 5210.41
 5210.42
 5210.49
+5210.51
 
-114
-
-Acc. istituente l’OMC
+141
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5210.51
+5210.52
 
-Tessuti di cotone ad armatura a tela, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso inferiore o uguale
-a 200 g/m2, stampati
 Tessuti di cotone ad armatura saia, contenenti meno di 85 % in peso di
 cotone, misti con fibre sintetiche o artificiali, di peso inferiore o uguale
 a 200g/m2, stampati
 Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
-fibre sintetiche o artificiali, di peso inferiore o uguale a 200g/m2,
-stampati, n.s.a.
+fibre sintetiche o artificiali, di peso inferiore o uguale a 200g/m2, stampati, n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2, greggi
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2, greggi
 Tessuti di cotone ad armatura saia, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2, greggi
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2, greggi
 Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
 fibre sintetiche o artificiali, di peso superiore a 200g/m2, greggi, n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2, imbianchiti
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2, imbianchiti
 Tessuti di cotone ad armatura saia, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2, imbianchiti
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2, imbianchiti
 Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
 fibre sintetiche o artificiali, di peso superiore a 200 g/m2, imbianchiti,
 n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2, tinti
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2, tinti
 Tessuti di cotone ad armatura saia, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2, tinti
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2, tinti
 Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
 fibre sintetiche o artificiali, di peso superiore a 200 g/m2, tinti, n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2, di filati di diversi colori
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2, di filati di diversi colori
 Tessuti detti «denim» di cotone, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2
 Altri tessuti di cotone ad armatura saia, contenenti meno di 85 % in
 peso di cotone, misti con fibre sintetiche o artificiali, di peso superiore a
 200 g/m2, di filati di diversi colori
+Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
+fibre sintetiche o artificiali, di peso superiore a 200 g/m2, di filati di
+diversi colori, n.s.a.
 
-5210.52
 5210.59
 5211.11
 5211.12
@@ -5355,38 +7196,35 @@ peso di cotone, misti con fibre sintetiche o artificiali, di peso superiore a
 5211.41
 5211.42
 5211.43
+5211.49
 
-115
+142
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5211.49
+5211.51
 
 5212.25
 
-Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
-fibre sintetiche o artificiali, di peso superiore a 200 g/m2, di filati di
-diversi colori, n.s.a.
 Tessuti di cotone ad armatura a tela, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2, stampati
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2, stampati
 Tessuti di cotone ad armatura saia, contenenti meno di 85 % in peso di
-cotone, misti con fibre sintetiche o artificiali, di peso superiore a
-200 g/m2, stampati
+cotone, misti con fibre sintetiche o artificiali, di peso superiore a 200
+g/m2, stampati
 Tessuti di cotone, contenenti meno di 85 % in peso di cotone, misti con
 fibre sintetiche o artificiali, di peso superiore a 200g/m2, stampati, n.s.a.
 Tessuti di cotone, di peso inferiore o uguale a 200 g/m2, greggi, n.s.a.
 Tessuti di cotone, di peso inferiore o uguale a 200 g/m2, imbianchiti,
 n.s.a.
 Tessuti di cotone, di peso inferiore o uguale a 200 g/m2, tinti, n.s.a.
-Tessuti di cotone, di peso inferiore o uguale a 200g/m2, di filati di
-diversi colori, n.s.a.
+Tessuti di cotone, di peso inferiore o uguale a 200g/m2, di filati di diversi colori, n.s.a.
 Tessuti di cotone, di peso inferiore o uguale a 200 g/m2, stampati, n.s.a.
 Tessuti di cotone, di peso superiore a 200 g/m2, greggi, n.s.a.
 Tessuti di cotone, di peso superiore a 200 g/m2, imbianchiti, n.s.a.
@@ -5404,6 +7242,11 @@ Altre fibre tessili vegetali; filati di carta e tessuti di filati di carta
 5307.10
 5307.20
 
+5309.29
+5310.10
+5310.90
+5311.00
+
 Filati di lino, semplici
 Filati di lino, ritorti o ritorti su ritorto (cablés)
 Filati di iuta o di altre fibre tessili liberiane, semplici
@@ -5413,14 +7256,25 @@ Filati di canapa
 Filati di altre fibre tessili vegetali
 Tessuti, contenenti, in peso, almeno 85 % di lino, greggi o imbianchiti
 Altri tessuti, contenenti, in peso, almeno 85 % di lino
-Tessuti di lino, contenenti meno di 85 % in peso di lino, greggi o
-imbianchiti
+Tessuti di lino, contenenti meno di 85 % in peso di lino, greggi o imbianchiti
 Altri tessuti di lino, contenenti meno di 85 % in peso di lino
 Tessuti di iuta o di altre fibre tessili liberiane, greggi
 Altri tessuti di iuta o di altre fibre tessili liberiane
 Tessuti di altre fibre tessili vegetali; tessuti di filati di carta
 
-5211.51
+Cap. 54
+
+Filamenti sintetici o artificiali
+
+5401.10
+5401.20
+5402.10
+
+Filati per cucire, di filamenti sintetici
+Filati per cucire, di filamenti artificiali
+Filati ad alta tenacità (diversi dai filati per cucire), di nylon o di altre
+poliammidi, non condizionati per la vendita al minuto
+
 5211.52
 5211.59
 5212.11
@@ -5438,35 +7292,21 @@ Tessuti di altre fibre tessili vegetali; tessuti di filati di carta
 5309.11
 5309.19
 5309.21
-5309.29
-5310.10
-5310.90
-5311.00
 
-116
-
-Acc. istituente l’OMC
+143
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-Cap. 54
+5402.20
 
-Filamenti sintetici o artificiali
-
-5401.10
-5401.20
-5402.10
-
-Filati per cucire, di filamenti sintetici
-Filati per cucire, di filamenti artificiali
-Filati ad alta tenacità (diversi dai filati per cucire), di nylon o di altre
-poliammidi, non condizionati per la vendita al minuto
-Filati ad alta tenacità (diversi dai filati per cucire), di poliesteri,
-non condizionati per la vendita al minuto
+Filati ad alta tenacità (diversi dai filati per cucire), di poliesteri, non
+condizionati per la vendita al minuto
 Filati testurizzati n.s.a., di nylon o di altre poliammidi, con titolo di filati
 semplici inferiore o uguale a 50 tex, non condizionati per la vendita al
 minuto
@@ -5476,10 +7316,9 @@ Filati testurizzati n.s.a., di poliesteri, non condizionati per la vendita al
 minuto
 Filati testurizzati di filamenti sintetici, n.s.a., non condizionati per la
 vendita al minuto
-Filati di nylon o di altre poliammidi, semplici, non torti, n.s.a.,
-non condizionati per la vendita al minuto
-Filati di poliesteri, parzialmente orientati, semplici, n.s.a.,
-non condizionati per la vendita al minuto
+Filati di nylon o di altre poliammidi, semplici, non torti, n.s.a., non
+condizionati per la vendita al minuto
+Filati di poliesteri, parzialmente orientati, semplici, n.s.a., non condizionati per la vendita al minuto
 Filati di poliesteri, semplici, non torti, n.s.a., non condizionati per la
 vendita al minuto
 Filati di filamenti sintetici, semplici, non torti, n.s.a., non condizionati
@@ -5492,20 +7331,23 @@ Filati di filamenti sintetici, semplici, con torsione superiore a 50 giri per
 metro, n.s.a., non condizionati per la vendita al minuto
 Filati di nylon o di altre poliammidi, ritorti, n.s.a., non condizionati per
 la vendita al minuto
-Filati di poliesteri, ritorti, n.s.a., non condizionati per la vendita al
-minuto
+Filati di poliesteri, ritorti, n.s.a., non condizionati per la vendita al minuto
 Filati di filamenti sintetici, ritorti, n.s.a., non condizionati per la vendita
 al minuto
-Filati ad alta tenacità (diversi dai filati per cucire), di rayon viscosa,
-non condizionati per la vendita al minuto
+Filati ad alta tenacità (diversi dai filati per cucire), di rayon viscosa, non
+condizionati per la vendita al minuto
 Filati testurizzati n.s.a., di filamenti artificiali, non condizionati per la
 vendita al minuto
-Filati di viscosa rayon viscosa, semplici, non torti, n.s.a.,
-non condizionati per la vendita al minuto
+Filati di viscosa rayon viscosa, semplici, non torti, n.s.a., non condizionati per la vendita al minuto
 Filati di rayon viscosa, semplici, con torsione superiore a 120 giri per
 metro, n.s.a., non condizionati per la vendita al minuto
+Filati di acetato di cellulosa, semplici, n.s.a., non condizionati per la
+vendita al minuto
+Filati di filamenti artificiali, semplici, n.s.a., non condizionati per la
+vendita al minuto
+Filati di rayon viscosa, ritorti, n.s.a., non condizionati per la vendita al
+minuto
 
-5402.20
 5402.31
 5402.32
 5402.33
@@ -5524,35 +7366,27 @@ metro, n.s.a., non condizionati per la vendita al minuto
 5403.20
 5403.31
 5403.32
+5403.33
+5403.39
+5403.41
 
-117
+144
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5403.33
+5403.42
 
-Filati di acetato di cellulosa, semplici, n.s.a., non condizionati per la
-vendita al minuto
-Filati di filamenti artificiali, semplici, n.s.a., non condizionati per la
-vendita al minuto
-Filati di rayon viscosa, ritorti, n.s.a., non condizionati per la vendita al
-minuto
-Filati di acetato di cellulosa, ritorti, n.s.a., non condizionati per la
-vendita al minuto
-Filati di filamenti artificiali, ritorti, n.s.a., non condizionati per la
-vendita al minuto
-Monofilamenti sintetici di 67 decitex o più, di cui la più grande
-dimensione della sezione trasversale non è superiore a 1 mm
-Lamelle e forme simili, di materie tessili sintetiche, di larghezza
-apparente non superiore a 5 mm
-Monofilamenti artificiali di 67 decitex o più, di cui la più grande
-dimensione della sezione trasversale non è superiore a 1 mm; lamelle e
+Filati di acetato di cellulosa, ritorti, n.s.a., non condizionati per la vendita al minuto
+Filati di filamenti artificiali, ritorti, n.s.a., non condizionati per la vendita al minuto
+Monofilamenti sintetici di 67 decitex o più, di cui la più grande dimensione della sezione trasversale non è superiore a 1 mm
+Lamelle e forme simili, di materie tessili sintetiche, di larghezza apparente non superiore a 5 mm
+Monofilamenti artificiali di 67 decitex o più, di cui la più grande dimensione della sezione trasversale non è superiore a 1 mm; lamelle e
 forme simili, di materie tessili artificiali, di larghezza apparente non
 superiore a 5 mm
 Filati di filamenti sintetici (diversi dai filati per cucire), condizionati per
@@ -5562,8 +7396,7 @@ per la vendita al minuto
 Tessuti ottenuti con filati ad alta tenacità di nylon o di altre poliammidi
 o di poliesteri
 Tessuti ottenuti con lamelle e forme simili di materie tessili sintetiche
-«Tessuti» previsti nella Nota 9 Sezione XI (nappe di fili tessili
-parallelizzati sovrapposti)
+«Tessuti» previsti nella Nota 9 Sezione XI (nappe di fili tessili parallelizzati sovrapposti)
 Tessuti contenenti almeno 85 %, in peso, di filamenti di nylon o di altre
 poliammidi, greggi o imbianchiti, n.s.a.
 Tessuti, contenenti almeno 85 %, in peso, di filamenti di nylon o di altre
@@ -5582,10 +7415,13 @@ Tessuti, contenenti almeno 85 %, in peso, di filamenti di poliesteri
 testurizzati, stampati, n.s.a.
 Tessuti, contenenti almeno 85 %, in peso, di filamenti di poliesteri non
 testurizzati, n.s.a.
+Tessuti, contenenti almeno 85 %, in peso, di filamenti sintetici, greggi o
+imbianchiti, n.s.a.
+Tessuti, contenenti almeno 85 %, in peso, di filamenti sintetici, tinti,
+n.s.a.
+Tessuti, contenenti almeno 85 %, in peso, di filamenti sintetici, di filati
+di diversi colori, n.s.a.
 
-5403.39
-5403.41
-5403.42
 5403.49
 5404.10
 5404.90
@@ -5605,35 +7441,27 @@ testurizzati, n.s.a.
 5407.53
 5407.54
 5407.60
+5407.71
+5407.72
+5407.73
 
-118
-
-Acc. istituente l’OMC
+145
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5407.71
+5407.74
 
-Tessuti, contenenti almeno 85 %, in peso, di filamenti sintetici, greggi o
-imbianchiti, n.s.a.
-Tessuti, contenenti almeno 85 %, in peso, di filamenti sintetici, tinti,
-n.s.a.
-Tessuti, contenenti almeno 85 %, in peso, di filamenti sintetici, di filati
-di diversi colori, n.s.a.
-Tessuti, contenenti almeno 85 %, in peso, di filamenti sintetici,
-stampati, n.s.a.
-Tessuti di filamenti sintetici, contenenti meno di 85 %, in peso,
-di filamenti sintetici e misti con cotone, greggi o imbianchiti, n.s.a.
-Tessuti di filamenti sintetici, contenenti meno di 85 %, in peso,
-di filamenti sintetici e misti con cotone, tinti, n.s.a.
-Tessuti di filamenti sintetici, contenenti meno di 85 %, in peso,
-di filamenti sintetici e misti con cotone, di filati di diversi colori, n.s.a.
-Tessuti di filamenti sintetici, contenenti meno di 85 %, in peso,
-di filamenti sintetici e misti con cotone, stampati, n.s.a.
+Tessuti, contenenti almeno 85 %, in peso, di filamenti sintetici, stampati, n.s.a.
+Tessuti di filamenti sintetici, contenenti meno di 85 %, in peso, di filamenti sintetici e misti con cotone, greggi o imbianchiti, n.s.a.
+Tessuti di filamenti sintetici, contenenti meno di 85 %, in peso, di filamenti sintetici e misti con cotone, tinti, n.s.a.
+Tessuti di filamenti sintetici, contenenti meno di 85 %, in peso, di filamenti sintetici e misti con cotone, di filati di diversi colori, n.s.a.
+Tessuti di filamenti sintetici, contenenti meno di 85 %, in peso, di filamenti sintetici e misti con cotone, stampati, n.s.a.
 Tessuti di filamenti sintetici, greggi o imbianchiti, n.s.a.
 Tessuti di filamenti sintetici, tinti, n.s.a.
 Tessuti di filamenti sintetici, di filati di diversi colori, n.s.a.
@@ -5651,14 +7479,9 @@ Tessuti contenenti meno di 85 % di filamenti o lamelle artificiali, greggi
 o imbianchiti, n.s.a.
 Tessuti contenenti meno di 85 % di filamenti o lamelle artificiali, tinti,
 n.s.a.
-Tessuti contenenti meno di 85 % di filamenti o lamelle artificiali,
-di filati di diversi colori, n.s.a.
-Tessuti contenenti meno di 85 % di filamenti o lamelle artificiali,
-stampati, n.s.a.
+Tessuti contenenti meno di 85 % di filamenti o lamelle artificiali, di filati di diversi colori, n.s.a.
+Tessuti contenenti meno di 85 % di filamenti o lamelle artificiali, stampati, n.s.a.
 
-5407.72
-5407.73
-5407.74
 5407.81
 5407.82
 5407.83
@@ -5686,6 +7509,11 @@ Fibre sintetiche o artificiali in fiocco
 5501.90
 5502.00
 5503.10
+5503.20
+5503.30
+5503.40
+5503.90
+5504.10
 
 Fasci di filamenti di nylon o di altre poliammidi
 Fasci di filamenti di poliesteri
@@ -5693,28 +7521,24 @@ Fasci di filamenti acrilici o modacrilici
 Fasci di filamenti sintetici, n.s.a.
 Fasci di filamenti artificiali
 Fibre in fiocco di nylon o altre poliammidi, non cardate né pettinate
-119
-
-0.632.20
-
-Tariffe doganali
-
-Codice NC
-
-Designazione delle merci
-
-5503.20
-5503.30
-5503.40
-5503.90
-5504.10
-5504.90
-
 Fibre in fiocco di poliesteri, non cardate né pettinate
 Fibre in fiocco di fibre acriliche o modacriliche, non cardate né pettinate
 Fibre in fiocco di polipropilene, non cardate né pettinate
 Fibre sintetiche in fiocco, non cardate né pettinate, n.s.a.
 Fibre in fiocco di rayon viscosa, non cardate né pettinate
+
+146
+
+Acc. istituente l’OMC
+
+0.632.20
+
+Codice NC
+
+Designazione delle merci
+
+5504.90
+
 Fibre artificiali in fiocco, diverse da quelle di rayon viscosa, non cardate
 né pettinate
 Cascami di fibre sintetiche
@@ -5744,16 +7568,19 @@ Filati contenenti almeno 85 %, in peso, di altre fibre sintetiche in fiocco,
 ritorti, non condizionati per la vendita al minuto, n.s.a.
 Filati di fibre in fiocco di poliestere misti con fibre artificiali in fiocco,
 non condizionati per la vendita al minuto, n.s.a.
-Filati di fibre in fiocco di poliestere misti con lana o con peli fini,
-non condizionati per la vendita al minuto, n.s.a.
+Filati di fibre in fiocco di poliestere misti con lana o con peli fini, non
+condizionati per la vendita al minuto, n.s.a.
 Filati di fibre in fiocco di poliestere misti con cotone, non condizionati
 per la vendita al minuto, n.s.a.
 Filati di fibre in fiocco di poliestere, non condizionati per la vendita al
 minuto, n.s.a.
-Filati di fibre acriliche in fiocco misti con lana o con peli fini,
-non condizionati per la vendita al minuto, n.s.a.
+Filati di fibre acriliche in fiocco misti con lana o con peli fini, non condizionati per la vendita al minuto, n.s.a.
 Filati di fibre acriliche in fiocco misti con cotone, non condizionati per
 la vendita al minuto, n.s.a.
+Filati di fibre acriliche in fiocco, non condizionati per la vendita al minuto, n.s.a.
+Filati di altre fibre sintetiche in fiocco misti con lana o con peli fini,
+n.s.a.
+Filati di altre fibre sintetiche in fiocco misti con cotone, non condizionati per la vendita al minuto, n.s.a.
 
 5505.10
 5505.20
@@ -5778,42 +7605,34 @@ la vendita al minuto, n.s.a.
 5509.59
 5509.61
 5509.62
+5509.69
+5509.91
+5509.92
 
-120
-
-Acc. istituente l’OMC
+147
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5509.69
+5509.99
 
-Filati di fibre acriliche in fiocco, non condizionati per la vendita al
-minuto, n.s.a.
-Filati di altre fibre sintetiche in fiocco misti con lana o con peli fini,
-n.s.a.
-Filati di altre fibre sintetiche in fiocco misti con cotone, non condizionati per la vendita al minuto, n.s.a.
 Filati di altre fibre sintetiche in fiocco, non condizionati per la vendita al
 minuto, n.s.a.
-Filati contenenti almeno 85 %, in peso, di fibre artificiali in fiocco,
-semplici, non condizionati per la vendita al minuto n.s.a.
-Filati contenenti almeno 85 %, in peso, di fibre artificiali in fiocco,
-ritorti, non condizionati per la vendita al minuto, n.s.a.
-Filati di fibre artificiali in fiocco misti con lana o con peli fini,
-non condizionati per la vendita al minuto, n.s.a.
+Filati contenenti almeno 85 %, in peso, di fibre artificiali in fiocco, semplici, non condizionati per la vendita al minuto n.s.a.
+Filati contenenti almeno 85 %, in peso, di fibre artificiali in fiocco, ritorti, non condizionati per la vendita al minuto, n.s.a.
+Filati di fibre artificiali in fiocco misti con lana o con peli fini, non condizionati per la vendita al minuto, n.s.a.
 Filati di fibre artificiali in fiocco misti con cotone, non condizionati per
 la vendita al minuto, n.s.a.
-Filati di fibre artificiali in fiocco, non condizionati per la vendita al
-minuto, n.s.a.
-Filati contenenti almeno 85 %, in peso, di fibre sintetiche in fiocco,
-diversi dai filati per cucire, condizionati per la vendita al minuto
+Filati di fibre artificiali in fiocco, non condizionati per la vendita al minuto, n.s.a.
+Filati contenenti almeno 85 %, in peso, di fibre sintetiche in fiocco, diversi dai filati per cucire, condizionati per la vendita al minuto
 Filati contenenti meno di 85 %, in peso, di fibre sintetiche in fiocco,
 condizionati per la vendita al minuto, n.s.a.
-Filati di fibre artificiali in fiocco (diversi dai filati per cucire),
-condizionati per la vendita al minuto
+Filati di fibre artificiali in fiocco (diversi dai filati per cucire), condizionati per la vendita al minuto
 Tessuti, contenenti almeno 85 %, in peso, di fibre in fiocco di poliestere, greggi o imbianchiti
 Altri tessuti, contenenti almeno 85 %, in peso, di fibre in fiocco di
 poliestere
@@ -5825,19 +7644,22 @@ Tessuti, contenenti almeno 85 %, in peso, di fibre sintetiche in fiocco,
 greggi o imbianchiti
 Altri tessuti, contenenti almeno 85 %, in peso, di fibre sintetiche in
 fiocco
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
 greggi o imbianchiti, ad armatura a tela
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
 greggi o imbianchiti, ad armatura saia
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
 greggi o imbianchiti, n.s.a.
+Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+greggi o imbianchiti
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+ad armatura a tela, tinti
 
-5509.91
-5509.92
-5509.99
 5510.11
 5510.12
 5510.20
@@ -5855,67 +7677,67 @@ greggi o imbianchiti, n.s.a.
 5513.11
 5513.12
 5513.13
+5513.19
+5513.21
 
-121
+148
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5513.19
-
-Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-greggi o imbianchiti
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-ad armatura a tela, tinti
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-ad armatura saia, tinti
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-tinti, n.s.a.
-Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-tinti
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-ad armatura a tela, di filati di diversi colori
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-ad armatura saia, di filati di diversi colori
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-di filati di diversi colori, n.s.a.
-Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-di filati di diversi colori
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-ad armatura a tela, stampati
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-ad armatura saia, stampati
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-stampati, n.s.a.
-Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
-stampati
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-ad armatura a tela, greggi o imbianchiti
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-ad armatura saia, greggi o imbianchiti
-
-5513.21
 5513.22
+
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+ad armatura saia, tinti
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+tinti, n.s.a.
+Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+tinti
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+ad armatura a tela, di filati di diversi colori
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+ad armatura saia, di filati di diversi colori
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2, di
+filati di diversi colori, n.s.a.
+Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2, di
+filati di diversi colori
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+ad armatura a tela, stampati
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+ad armatura saia, stampati
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+stampati, n.s.a.
+Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso non superiore a 170 g/m2,
+stampati
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, ad
+armatura a tela, greggi o imbianchiti
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, ad
+armatura saia, greggi o imbianchiti
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
+greggi o imbianchiti, n.s.a.
+Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
+greggi o imbianchiti
+
 5513.23
 5513.29
 5513.31
@@ -5928,67 +7750,65 @@ ad armatura saia, greggi o imbianchiti
 5513.49
 5514.11
 5514.12
+5514.13
+5514.19
 
-122
-
-Acc. istituente l’OMC
+149
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5514.13
+5514.21
 
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-greggi o imbianchiti, n.s.a.
-Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-greggi o imbianchiti
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-ad armatura a tela, tinti
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-ad armatura saia, tinti
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, misti con cotone, di peso superiore a 170 g/m2, tinti
-Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-tinti
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-ad armatura a tela, di filati di diversi colori
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-ad armatura saia, di filati di diversi colori
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-di filati di diversi colori n.s.a.
-Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-di filati di diversi colori
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-ad armatura a tela, stampati
-Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
-ad armatura saia, stampati
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, ad
+armatura a tela, tinti
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, ad
+armatura saia, tinti
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, misti con cotone, di peso superiore a 170 g/m2, tinti
+Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, tinti
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, ad
+armatura a tela, di filati di diversi colori
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, ad
+armatura saia, di filati di diversi colori
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, di
+filati di diversi colori n.s.a.
+Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, di
+filati di diversi colori
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, ad
+armatura a tela, stampati
+Tessuti di fibre in fiocco di poliestere, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2, ad
+armatura saia, stampati
 Tessuti di fibre in fiocco di poliestere contenenti meno di 85 %, in peso,
 di tali fibre, miste con cotone, di peso superiore a 170 g/m2, stampati,
 n.s.a.
-Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %,
-in peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
+Tessuti di altre fibre sintetiche in fiocco, contenenti meno di 85 %, in
+peso, di tali fibre, miste con cotone, di peso superiore a 170 g/m2,
 stampati
 Tessuti di fibre in fiocco di poliestere misti con fibre in fiocco di rayon
 viscosa, n.s.a.
-Tessuti di fibre in fiocco di poliestere misti con filamenti sintetici o
-artificiali, n.s.a.
+Tessuti di fibre in fiocco di poliestere misti con filamenti sintetici o artificiali, n.s.a.
+Tessuti di fibre in fiocco di poliestere misti con lana o con peli fini,
+n.s.a.
+Tessuti di fibre in fiocco di poliestere, n.s.a.
+Tessuti di fibre acriliche in fiocco, misti con filamenti sintetici o artificiali, n.s.a.
+Tessuti di fibre acriliche in fiocco, misti con lana o peli fini, n.s.a.
+Tessuti di fibre acriliche o modacriliche in fiocco, n.s.a.
 
-5514.19
-5514.21
 5514.22
 5514.23
 5514.29
@@ -6002,26 +7822,23 @@ artificiali, n.s.a.
 5514.49
 5515.11
 5515.12
+5515.13
+5515.19
+5515.21
+5515.22
+5515.29
+150
 
-123
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5515.13
+5515.91
 
-Tessuti di fibre in fiocco di poliestere misti con lana o con peli fini,
-n.s.a.
-Tessuti di fibre in fiocco di poliestere, n.s.a.
-Tessuti di fibre acriliche in fiocco, misti con filamenti sintetici o
-artificiali, n.s.a.
-Tessuti di fibre acriliche in fiocco, misti con lana o peli fini, n.s.a.
-Tessuti di fibre acriliche o modacriliche in fiocco, n.s.a.
 Tessuti di altre fibre sintetiche in fiocco, misti con filamenti sintetici o
 artificiali, n.s.a.
 Tessuti di altre fibre sintetiche in fiocco, misti con lana o peli fini, n.s.a.
@@ -6030,42 +7847,40 @@ Tessuti, contenenti almeno 85 %, in peso, di fibre artificiali in fiocco,
 greggi o imbianchiti
 Tessuti, contenenti almeno 85 %, in peso, di fibre artificiali in fiocco,
 tinti
-Tessuti, contenenti almeno 85 %, in peso, di fibre artificiali in fiocco,
-di filati di diversi colori
+Tessuti, contenenti almeno 85 %, in peso, di fibre artificiali in fiocco, di
+filati di diversi colori
 Tessuti, contenenti almeno 85 %, in peso, di fibre artificiali in fiocco,
 stampati
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con filamenti sintetici o artificiali, greggi o
-imbianchiti
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con filamenti sintetici o artificiali, tinti
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con filamenti sintetici o artificiali, di filati di diversi
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con filamenti sintetici o artificiali, greggi o imbianchiti
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con filamenti sintetici o artificiali, tinti
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con filamenti sintetici o artificiali, di filati di diversi
 colori
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con filamenti sintetici o artificiali, stampati
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con lana o peli fini, greggi o imbianchiti
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con lana o peli fini, tinti
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con lana o peli fini, di filati di diversi colori
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con lana o peli fini, stampati
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con cotone, greggi o imbianchiti
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con cotone, tinti
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con cotone, di filati di diversi colori
-Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso,
-di tali fibre, misti con cotone, stampati
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con filamenti sintetici o artificiali, stampati
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con lana o peli fini, greggi o imbianchiti
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con lana o peli fini, tinti
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con lana o peli fini, di filati di diversi colori
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con lana o peli fini, stampati
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con cotone, greggi o imbianchiti
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con cotone, tinti
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con cotone, di filati di diversi colori
+Tessuti di fibre artificiali in fiocco, contenenti meno di 85 %, in peso, di
+tali fibre, misti con cotone, stampati
+Tessuti di fibre artificiali in fiocco, greggi o imbianchiti, n.s.a.
+Tessuti di fibre artificiali in fiocco, tinti, n.s.a.
+Tessuti di fibre artificiali in fiocco, di filati di diversi colori, n.s.a.
+Tessuti di fibre artificiali in fiocco, stampati, n.s.a.
 
-5515.19
-5515.21
-5515.22
-5515.29
-5515.91
 5515.92
 5515.99
 5516.11
@@ -6084,26 +7899,20 @@ di tali fibre, misti con cotone, stampati
 5516.42
 5516.43
 5516.44
-
-124
-
-Acc. istituente l’OMC
-
-0.632.20
-
-Codice NC
-
-Designazione delle merci
-
 5516.91
 5516.92
 5516.93
 5516.94
 
-Tessuti di fibre artificiali in fiocco, greggi o imbianchiti, n.s.a.
-Tessuti di fibre artificiali in fiocco, tinti, n.s.a.
-Tessuti di fibre artificiali in fiocco, di filati di diversi colori, n.s.a.
-Tessuti di fibre artificiali in fiocco, stampati, n.s.a.
+151
+
+0.632.20
+
+Tariffe doganali
+
+Codice NC
+
+Designazione delle merci
 
 Cap. 56
 
@@ -6111,6 +7920,8 @@ Ovatte, feltri e stoffe non tessute; filati speciali; spago, corde e funi
 ecc.
 
 5601.10
+
+5609.00
 
 Assorbenti e tamponi igienici, pannolini per bambini piccoli (bébés) ed
 oggetti igienici simili, di ovatta
@@ -6121,13 +7932,12 @@ Borre di cimatura, nodi e groppetti di materie tessili
 Feltri all’ago e prodotti cuciti con punto a maglia
 Altri feltri, di lana o di peli fini, non impregnati né spalmati, né ricoperti
 ecc.
-Altri feltri, di altre materie tessili, non impregnati né spalmati,
-né ricoperti ecc.
+Altri feltri, di altre materie tessili, non impregnati né spalmati, né ricoperti ecc.
 Altri feltri di materie tessili, n.s.a.
 Stoffe non tessute, anche impregnate, spalmate, ricoperte o stratificate
 Fili e corde di gomma, ricoperti di materie tessili
-Filati ad alta tenacità di poliesteri, di nylon o di altre poliammidi,
-di rayon viscosa, impregnati ecc.
+Filati ad alta tenacità di poliesteri, di nylon o di altre poliammidi, di
+rayon viscosa, impregnati ecc.
 Filati tessili, lamelle o forme simili, impregnati, spalmati, ricoperti o
 rivestiti di gomma o di materia plastica, n.s.a.
 Filati metallici, e filati metallizzati, costituiti da filati tessili combinati
@@ -6148,6 +7958,16 @@ di materie tessili sintetiche o artificiali
 Reti a maglie annodate di spago, corde o funi, n.s.a., e reti confezionate
 di altre materie tessili
 Manufatti di filati, di lamelle, di spago, corde e funi, n.s.a.
+
+Cap. 57
+
+Tappeti ed altri rivestimenti del suolo di materie tessili
+
+5701.10
+5701.90
+
+Tappeti di lana o di peli fini, a punti annodati
+Tappeti di altre materie tessili, a punti annodati
 
 5601.21
 5601.22
@@ -6174,49 +7994,36 @@ Manufatti di filati, di lamelle, di spago, corde e funi, n.s.a.
 5608.11
 5608.19
 5608.90
-5609.00
 
-125
+152
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-Cap. 57
-
-Tappeti ed altri rivestimenti del suolo di materie tessili
-
-5701.10
-5701.90
 5702.10
 
 5704.90
 5705.00
 
-Tappeti di lana o di peli fini, a punti annodati
-Tappeti di altre materie tessili, a punti annodati
-Tappeti detti «Kelim» o «Kilim», «Schumacks» o «Soumak»,
-«Karamanie» e tappeti simili tessuti a mano
+Tappeti detti «Kelim» o «Kilim», «Schumacks» o «Soumak», «Karamanie» e tappeti simili tessuti a mano
 Rivestimenti del suolo di cocco
 Tappeti di lana o di peli fini, vellutati, non confezionati n.s.a.
-Tappeti di materie tessili sintetiche o artificiali, vellutati,
-non confezionati, n.s.a.
+Tappeti di materie tessili sintetiche o artificiali, vellutati, non confezionati, n.s.a.
 Tappeti di altre materie tessili, vellutati, non confezionati, n.s.a.
 Tappeti di lana o peli fini, vellutati, confezionati, n.s.a.
 Tappeti di materie tessili sintetiche o artificiali, vellutati, confezionati,
 n.s.a.
 Tappeti di altre materie tessili, vellutati, confezionati, n.s.a.
 Tappeti di lana o di peli fini, non vellutati né confezionati, n.s.a.
-Tappeti di materie tessili sintetiche o artificiali, non vellutati né
-confezionati, n.s.a.
+Tappeti di materie tessili sintetiche o artificiali, non vellutati né confezionati, n.s.a.
 Tappeti di altre materie tessili, non vellutati né confezionati, n.s.a.
 Tappeti di lana o di peli fini, non vellutati, confezionati, n.s.a.
-Tappeti di materie tessili sintetiche o artificiali, non vellutati,
-confezionati, n.s.a.
+Tappeti di materie tessili sintetiche o artificiali, non vellutati, confezionati, n.s.a.
 Tappeti di altre materie tessili, non vellutati, confezionati, n.s.a.
 Tappeti di lana o di peli fini, «tufted»
 Tappeti di nylon o di altre poliammidi, «tufted»
@@ -6240,10 +8047,13 @@ voce 5806
 Velluti e felpe a trama, tagliati, a coste, di cotone, diversi dai manufatti
 della voce 5806
 Velluti e felpe a trama, di cotone, n.s.a.
-Velluti e felpe a catena, rigati, di cotone, non tagliati, diversi dai
-manufatti della voce 5806
+Velluti e felpe a catena, rigati, di cotone, non tagliati, diversi dai manufatti della voce 5806
 Velluti e felpe a catena di cotone, tagliati, diversi dai manufatti della
 voce 5806
+Tessuti di ciniglia di cotone, diversi dai manufatti della voce 5806
+Velluti e felpe a trama di fibre artificiali o sintetiche, non tagliati, diversi dai manufatti della voce 5806
+Velluti e felpe a trama, tagliati, a coste, di fibre sintetiche o artificiali,
+diversi dai manufatti della voce 5806
 
 5702.20
 5702.31
@@ -6269,25 +8079,23 @@ voce 5806
 5801.23
 5801.24
 5801.25
+5801.26
+5801.31
+5801.32
 
-126
-
-Acc. istituente l’OMC
+153
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5801.26
-5801.31
+5801.33
+5801.34
 
-Tessuti di ciniglia di cotone, diversi dai manufatti della voce 5806
-Velluti e felpe a trama di fibre artificiali o sintetiche, non tagliati,
-diversi dai manufatti della voce 5806
-Velluti e felpe a trama, tagliati, a coste, di fibre sintetiche o artificiali,
-diversi dai manufatti della voce 5806
 Velluti e felpe a trama di fibre sintetiche o artificiali, n.s.a.
 Velluti e felpe a catena di fibre sintetiche o artificiali, rigati, diversi dai
 manufatti della voce 5806
@@ -6314,8 +8122,7 @@ Pizzi a macchina di altre materie tessili, in pezza, in strisce o in motivi
 Pizzi a mano, in pezza, in strisce o in motivi
 Arazzi tessuti a mano ed arazzi fatti all’ago, anche confezionati
 Nastri, galloni e simili, di velluti, di felpe, di tessuti di ciniglia
-Nastri, galloni e simili, contenenti, in peso, 5 % o più di filati di
-elastomeri o di fili di gomma, n.s.a.
+Nastri, galloni e simili, contenenti, in peso, 5 % o più di filati di elastomeri o di fili di gomma, n.s.a.
 Nastri, galloni e simili di cotone, n.s.a.
 Nastri, galloni e simili di fibre sintetiche o artificiali, n.s.a.
 Nastri, galloni e simili di altre materie tessili, n.s.a.
@@ -6325,13 +8132,13 @@ Etichette, scudetti e manufatti simili, non tessuti, di materie tessili, n.s.a.
 Trecce in pezza
 Altri manufatti di passamaneria, diversi da quelli a maglia; ghiande,
 fiocchetti (pompons) e simili
-Tessuti di fili metallici e tessuti di filati metallici o di filati tessili
-metallizzati, dei tipi utilizzati per l’abbigliamento o per usi simili, ecc,
+Tessuti di fili metallici e tessuti di filati metallici o di filati tessili metallizzati, dei tipi utilizzati per l’abbigliamento o per usi simili, ecc,
+n.s.a.
+Ricami chimici o aeriennes, e ricami a fondo tagliato, in pezza, in strisce o in motivi
+Ricami di cotone, in pezza, in strisce o in motivi, n.s.a.
+Ricami di fibre sintetiche o artificiali, in pezza, in strisce o in motivi,
 n.s.a.
 
-5801.32
-5801.33
-5801.34
 5801.35
 5801.36
 5801.90
@@ -6357,27 +8164,23 @@ n.s.a.
 5808.10
 5808.90
 5809.00
+5810.10
+5810.91
+5810.92
 
-127
+154
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5810.10
-
 5810.99
 5811.00
 
-Ricami chimici o aeriennes, e ricami a fondo tagliato, in pezza, in
-strisce o in motivi
-Ricami di cotone, in pezza, in strisce o in motivi, n.s.a.
-Ricami di fibre sintetiche o artificiali, in pezza, in strisce o in motivi,
-n.s.a.
 Ricami di altre materie tessili, in pezza, in strisce o in motivi, n.s.a.
 Prodotti tessili in pezza, impunturati, trapuntati o altrimenti riuniti
 
@@ -6393,12 +8196,10 @@ Tele per decalco, tele preparate per la pittura, bugrane e tessuti simili
 rigidi dei tipi utilizzati per cappelleria ecc.
 Nappe a trama per pneumatici ottenute da filati ad alta tenacità di nylon
 o di altre poliammidi
-Nappe a trama per pneumatici ottenute da filati ad alta tenacità di
-poliestere
+Nappe a trama per pneumatici ottenute da filati ad alta tenacità di poliestere
 Nappe a trama per pneumatici ottenute da filati ad alta tenacità di rayon
 viscosa
-Tessuti impregnati, spalmati o ricoperti di policloruro di vinile,
-o stratificati con tale sostanza n.s.a.
+Tessuti impregnati, spalmati o ricoperti di policloruro di vinile, o stratificati con tale sostanza n.s.a.
 Tessuti impregnati, spalmati o ricoperti di poliuretano, o stratificati con
 tale sostanza, n.s.a.
 Tessuti impregnati, spalmati o ricoperti di materia plastica, o stratificati
@@ -6414,19 +8215,17 @@ Tessuti gommati, a maglia, n.s.a.
 Tessuti gommati, n.s.a.
 Tessuti impregnati, spalmati o ricoperti, n.s.a.; tele dipinte per scenari di
 teatri ecc.
-Lucignoli tessuti, per lampade, fornelli, accendini, ecc; reticelle ad
-incandescenza e stoffe tubolari a maglia occorrenti per la loro
-fabbricazione
+Lucignoli tessuti, per lampade, fornelli, accendini, ecc; reticelle ad incandescenza e stoffe tubolari a maglia occorrenti per la loro fabbricazione
 Tubi per pompe e simili, di materie tessili
 Nastri trasportatori e cinghie di trasmissione di materie tessili
 Tessuti dei tipi utilizzati nella fabbricazione di guarniture per scardassi e
 manufatti simili per altri usi tecnici
 Veli e tele da buratti, anche confezionati
-Tessuti e feltri dei tipi utilizzati nelle macchine per cartiere o per
-macchine simili, di peso inferiore a 650 g/m2
-
-5810.91
-5810.92
+Tessuti e feltri dei tipi utilizzati nelle macchine per cartiere o per macchine simili, di peso inferiore a 650 g/m2
+Tessuti e feltri dei tipi utilizzati nelle macchine per cartiere o per macchine simili, di peso uguale o superiore a 650 g/m2
+Tessuti per bruscole e fiscoli dei tipi utilizzati per le presse di oleifici o
+per usi tecnici simili, compresi quelli di capelli
+Prodotti e manufatti tessili per usi tecnici, n.s.a.
 
 5902.10
 5902.20
@@ -6448,27 +8247,20 @@ macchine simili, di peso inferiore a 650 g/m2
 5911.10
 5911.20
 5911.31
+5911.32
+5911.40
+5911.90
 
-128
-
-Acc. istituente l’OMC
+155
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-5911.32
-
-Tessuti e feltri dei tipi utilizzati nelle macchine per cartiere o per
-macchine simili, di peso uguale o superiore a 650 g/m2
-Tessuti per bruscole e fiscoli dei tipi utilizzati per le presse di oleifici o
-per usi tecnici simili, compresi quelli di capelli
-Prodotti e manufatti tessili per usi tecnici, n.s.a.
-
-5911.40
-5911.90
 Cap. 60
 
 Stoffe a maglia
@@ -6498,11 +8290,11 @@ Stoffe a maglia a ricci, di altre materie tessili
 Altre stoffe a maglia, di cotone, n.s.a.
 Altre stoffe a maglia, di fibre sintetiche o artificiali, n.s.a.
 Altre stoffe a maglia, di altre materie tessili, n.s.a.
-Stoffe a maglia, di larghezza inferiore o uguale a 30 cm, contenenti,
-in peso, 5 % o più di filati di elastomeri o di fili di gomma, n.s.a.
+Stoffe a maglia, di larghezza inferiore o uguale a 30 cm, contenenti, in
+peso, 5 % o più di filati di elastomeri o di fili di gomma, n.s.a.
 Stoffe a maglia, di larghezza inferiore o uguale a 30 cm, n.s.a.
-Stoffe a maglia, di larghezza superiore a 30 cm, contenenti, in peso,
-5 % o più di filati di elastomeri o di fili di gomma, n.s.a.
+Stoffe a maglia, di larghezza superiore a 30 cm, contenenti, in peso, 5 %
+o più di filati di elastomeri o di fili di gomma, n.s.a.
 Maglieria a catena, di lana o di peli fini, n.s.a.
 Maglieria a catena, di cotone, n.s.a.
 Maglieria a catena, di fibre sintetiche o artificiali, n.s.a.
@@ -6532,6 +8324,12 @@ Cappotti, giacconi, mantelli, giacche a vento per donna o ragazza ecc.,
 di cotone, a maglia
 Cappotti, giacconi, mantelli, giacche a vento per donna o ragazza ecc.,
 di fibre sintetiche o artificiali, a maglia
+Cappotti, giacconi, mantelli, giacche a vento per donna o ragazza ecc.,
+di altre materie tessili, a maglia
+Vestiti o completi per uomo o ragazzo, di lana o di peli fini, a maglia
+Vestiti o completi per uomo o ragazzo, di fibre sintetiche, a maglia
+Vestiti o completi per uomo o ragazzo, di altre materie tessili, a maglia
+Insiemi per uomo o ragazzo, di lana o di peli fini, a maglia
 
 6002.20
 6002.30
@@ -6542,25 +8340,34 @@ di fibre sintetiche o artificiali, a maglia
 6102.10
 6102.20
 6102.30
+6102.90
+6103.11
+6103.12
+6103.19
+6103.21
 
-129
+156
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6102.90
+6103.22
+6103.23
+6103.29
+6103.31
+6103.32
+6103.33
+6103.39
+6103.41
+6103.42
+6103.43
+6103.49
 
-Cappotti, giacconi, mantelli, giacche a vento per donna o ragazza ecc.,
-di altre materie tessili, a maglia
-Vestiti o completi per uomo o ragazzo, di lana o di peli fini, a maglia
-Vestiti o completi per uomo o ragazzo, di fibre sintetiche, a maglia
-Vestiti o completi per uomo o ragazzo, di altre materie tessili, a maglia
-Insiemi per uomo o ragazzo, di lana o di peli fini, a maglia
 Insiemi per uomo o ragazzo, di cotone, a maglia
 Insiemi per uomo o ragazzo, di fibre sintetiche, a maglia
 Insiemi per uomo o ragazzo, di altre materie tessili, a maglia
@@ -6571,15 +8378,13 @@ Giacche per uomo o ragazzo, di altre materie tessili, a maglia
 Pantaloni e «shorts» per uomo o ragazzo, di lana o di peli fini, a maglia
 Pantaloni e «shorts» per uomo o ragazzo, di cotone, a maglia
 Pantaloni e «shorts» per uomo o ragazzo, di fibre sintetiche, a maglia
-Pantaloni e «shorts» per uomo o ragazzo, di altre materie tessili,
-a maglia
-Abiti a giacca (tailleurs) per donna o ragazza, di lana o di peli fini,
-a maglia
+Pantaloni e «shorts» per uomo o ragazzo, di altre materie tessili, a maglia
+Abiti a giacca (tailleurs) per donna o ragazza, di lana o di peli fini, a
+maglia
 Abiti a giacca (tailleurs) per donna o ragazza, di cotone, a maglia
-Abiti a giacca (tailleurs) per donna o ragazza, di fibre sintetiche,
-a maglia
-Abiti a giacca (tailleurs) per donna o ragazza, di altre materie tessili,
-a maglia
+Abiti a giacca (tailleurs) per donna o ragazza, di fibre sintetiche, a maglia
+Abiti a giacca (tailleurs) per donna o ragazza, di altre materie tessili, a
+maglia
 Insiemi per donna o ragazza, di lana o di peli fini, a maglia
 Insiemi per donna o ragazza, di cotone, a maglia
 Insiemi per donna o ragazza, di fibre sintetiche, a maglia
@@ -6600,22 +8405,12 @@ Gonne per donna o ragazza, di altre materie tessili, a maglia
 Pantaloni e «shorts» per donna o ragazza, di lana o di peli fini, a maglia
 Pantaloni e «shorts» per donna o ragazza, di cotone, a maglia
 Pantaloni e «shorts» per donna o ragazza, di fibre sintetiche, a maglia
+Pantaloni e «shorts» per donna o ragazza, di altre materie tessili, a maglia
+Camice e camicette per uomo o ragazzo, di cotone, a maglia
+Camice e camicette per uomo o ragazzo, di fibre sintetiche o artificiali,
+a maglia
+Camice e camicette per uomo o ragazzo, di altre materie tessili, a maglia
 
-6103.11
-6103.12
-6103.19
-6103.21
-6103.22
-6103.23
-6103.29
-6103.31
-6103.32
-6103.33
-6103.39
-6103.41
-6103.42
-6103.43
-6103.49
 6104.11
 6104.12
 6104.13
@@ -6640,67 +8435,64 @@ Pantaloni e «shorts» per donna o ragazza, di fibre sintetiche, a maglia
 6104.61
 6104.62
 6104.63
-130
+6104.69
+6105.10
+6105.20
+6105.90
 
-Acc. istituente l’OMC
+157
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6104.69
+6106.10
 
-Pantaloni e «shorts» per donna o ragazza, di altre materie tessili,
-a maglia
-Camice e camicette per uomo o ragazzo, di cotone, a maglia
-Camice e camicette per uomo o ragazzo, di fibre sintetiche o artificiali,
-a maglia
-Camice e camicette per uomo o ragazzo, di altre materie tessili,
-a maglia
-Camicette, bluse e bluse-camicette per donna o ragazza, di cotone,
-a maglia
-Camicette, bluse e bluse-camicette per donna o ragazza, di fibre
-sintetiche o artificiali, a maglia
+Camicette, bluse e bluse-camicette per donna o ragazza, di cotone, a
+maglia
+Camicette, bluse e bluse-camicette per donna o ragazza, di fibre sintetiche o artificiali, a maglia
 Camicette, bluse e bluse-camicette per donna o ragazza, di altre materie
 tessili, a maglia
 Slips e mutande per uomo o ragazzo, di cotone, a maglia
-Slips e mutande per uomo o ragazzo, di fibre sintetiche o artificiali,
-a maglia
+Slips e mutande per uomo o ragazzo, di fibre sintetiche o artificiali, a
+maglia
 Slips e mutande per uomo o ragazzo, di altre materie tessili, a maglia
 Camicie da notte e pigiami per uomo o ragazzo, di cotone, a maglia
 Camicie da notte e pigiami per uomo o ragazzo, di fibre sintetiche o
 artificiali, a maglia
-Camicie da notte e pigiami per uomo o ragazzo, di altre materie tessili,
-a maglia
+Camicie da notte e pigiami per uomo o ragazzo, di altre materie tessili, a
+maglia
 Accappatoi, vestaglie ecc. per uomo o ragazzo, di cotone, a maglia
-Accappatoi, vestaglie ecc. per uomo o ragazzo, di fibre sintetiche o
-artificiali, a maglia
-Accappatoi, vestaglie ecc. per uomo o ragazzo, di altre materie tessili,
-a maglia
-Sottovesti o sottabiti e sottogonne per donna o ragazza, di fibre
-sintetiche o artificiali, a maglia
+Accappatoi, vestaglie ecc. per uomo o ragazzo, di fibre sintetiche o artificiali, a maglia
+Accappatoi, vestaglie ecc. per uomo o ragazzo, di altre materie tessili, a
+maglia
+Sottovesti o sottabiti e sottogonne per donna o ragazza, di fibre sintetiche o artificiali, a maglia
 Sottovesti o sottabiti e sottogonne per donna o ragazza, di altre materie
 tessili, a maglia
 Slips e mutandine per donna o ragazza, di cotone, a maglia
-Slips e mutandine per donna o ragazza, di fibre sintetiche o artificiali,
-a maglia
+Slips e mutandine per donna o ragazza, di fibre sintetiche o artificiali, a
+maglia
 Slips e mutandine per donna o ragazza, di altre materie tessili, a maglia
 Camicie da notte e pigiami per donna o ragazza, di cotone, a maglia
 Camicie da notte e pigiami per donna o ragazza, di fibre sintetiche o
 artificiali, a maglia
 Camicie da notte e pigiami per donna o ragazza, di altre materie tessili,
 a maglia
-Vestaglie, accappatoi da bagno, ecc., per donna o ragazza, di cotone,
-a maglia
-Vestaglie, accappatoi da bagno, ecc., per donna o ragazza, di fibre
-sintetiche o artificiali, a maglia
+Vestaglie, accappatoi da bagno, ecc., per donna o ragazza, di cotone, a
+maglia
+Vestaglie, accappatoi da bagno, ecc., per donna o ragazza, di fibre sintetiche o artificiali, a maglia
+Vestaglie, accappatoi da bagno, ecc., per donna o ragazza, di altre materie tessili, a maglia
+T-shirts e canottiere (magliette), di cotone, a maglia
+T-shirts e canottiere (magliette), di altre materie tessili, a maglia
+Maglioni (golf), pullover, cardigan, gilè e manufatti simili di lana o di
+peli fini, a maglia
+Maglioni (golf), pullover, cardigan, gilè e manufatti simili di cotone, a
+maglia
 
-6105.10
-6105.20
-6105.90
-6106.10
 6106.20
 6106.90
 6107.11
@@ -6722,31 +8514,26 @@ sintetiche o artificiali, a maglia
 6108.39
 6108.91
 6108.92
+6108.99
+6109.10
+6109.90
+6110.10
+6110.20
 
-131
+158
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6108.99
+6110.30
 
-Vestaglie, accappatoi da bagno, ecc., per donna o ragazza, di altre
-materie tessili, a maglia
-T-shirts e canottiere (magliette), di cotone, a maglia
-T-shirts e canottiere (magliette), di altre materie tessili, a maglia
-Maglioni (golf), pullover, cardigan, gilè e manufatti simili di lana o di
-peli fini, a maglia
-Maglioni (golf), pullover, cardigan, gilè e manufatti simili di cotone,
-a maglia
-Maglioni (golf), pullover, cardigan, gilè e manufatti simili di fibre
-sintetiche o artificiali, a maglia
-Maglioni (golf), pullover, cardigan, gilè e manufatti simili di altre
-materie tessili, a maglia
+Maglioni (golf), pullover, cardigan, gilè e manufatti simili di fibre sintetiche o artificiali, a maglia
+Maglioni (golf), pullover, cardigan, gilè e manufatti simili di altre materie tessili, a maglia
 Indumenti e accessori di abbigliamento per bambini, di lana o di peli
 fini, a maglia
 Indumenti e accessori di abbigliamento per bambini, di cotone, a maglia
@@ -6758,16 +8545,11 @@ Tute sportive (trainings), di cotone, a maglia
 Tute sportive (trainings), di fibre sintetiche, a maglia
 Tute sportive (trainings), di altre materie tessili, a maglia
 Combinazioni da sci, di materie tessili, a maglia
-Costumi, mutandine e slips da bagno per uomo o ragazzo, di fibre
-sintetiche, a maglia
-Costumi, mutandine e slips da bagno per uomo o ragazzo, di altre
-materie tessili, a maglia
-Costumi, mutandine e slips da bagno per donna o ragazza, di fibre
-sintetiche, a maglia
-Costumi, mutandine e slips da bagno per donna o ragazza, di altre
-materie tessili, a maglia
-Indumenti confezionati con stoffa a maglia impregnata, spalmata,
-ricoperta o stratificata
+Costumi, mutandine e slips da bagno per uomo o ragazzo, di fibre sintetiche, a maglia
+Costumi, mutandine e slips da bagno per uomo o ragazzo, di altre materie tessili, a maglia
+Costumi, mutandine e slips da bagno per donna o ragazza, di fibre sintetiche, a maglia
+Costumi, mutandine e slips da bagno per donna o ragazza, di altre materie tessili, a maglia
+Indumenti confezionati con stoffa a maglia impregnata, spalmata, ricoperta o stratificata
 Altri indumenti, di lana o di peli fini, a maglia, n.s.a.
 Altri indumenti, di cotone, a maglia, n.s.a.
 Altri indumenti, di fibre sintetiche o artificiali, a maglia, n.s.a.
@@ -6777,14 +8559,18 @@ inferiore a 67 decitex, a maglia
 Calzemaglie (collants), di fibre sintetiche con titolo, in filati semplici,
 uguale o superiore a 67 decitex, a maglia
 Calzemaglie (collants), di altre materie tessili, a maglia
-Calze e calzettoni da donna, con titolo, in filati semplici, inferiore
-a 67 decitex, a maglia
+Calze e calzettoni da donna, con titolo, in filati semplici, inferiore a 67
+decitex, a maglia
+Altri indumenti confezionati con stoffa a maglia, di lana o di peli fini,
+n.s.a.
+Altri indumenti confezionati con stoffa a maglia, di cotone, n.s.a.
+Altri indumenti confezionati con stoffa a maglia, di fibre sintetiche,
+n.s.a.
+Altri indumenti confezionati con stoffa a maglia, di altre materie tessili,
+n.s.a.
+Guanti impregnati, spalmati o ricoperti di materia plastica o di gomma,
+a maglia
 
-6109.10
-6109.90
-6110.10
-6110.20
-6110.30
 6110.90
 6111.10
 6111.20
@@ -6807,49 +8593,38 @@ a 67 decitex, a maglia
 6115.12
 6115.19
 6115.20
+6115.91
+6115.92
+6115.93
+6115.99
+6116.10
 
-132
-
-Acc. istituente l’OMC
+159
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6115.91
-
-Altri indumenti confezionati con stoffa a maglia, di lana o di peli fini,
-n.s.a.
-Altri indumenti confezionati con stoffa a maglia, di cotone, n.s.a.
-Altri indumenti confezionati con stoffa a maglia, di fibre sintetiche,
-n.s.a.
-Altri indumenti confezionati con stoffa a maglia, di altre materie tessili,
-n.s.a.
-Guanti impregnati, spalmati o ricoperti di materia plastica o di gomma,
-a maglia
-Altri guanti, di lana o di peli fini, a maglia, n.s.a.
-Altri guanti, di cotone, a maglia, n.s.a.
-Altri guanti, di fibre sintetiche, a maglia, n.s.a.
-Altri guanti, di altre materie tessili, a maglia, n.s.a.
-Scialli, sciarpe, foulards, veli, di materie tessili, a maglia
-Cravatte, cravatte a farfalla e sciarpe-cravatte, di materie tessili,
-a maglia
-Altri accessori, di materie tessili, a maglia, n.s.a.
-Parti di indumenti o di accessori per indumenti, di materie tessili,
-a maglia
-
-6115.92
-6115.93
-6115.99
-6116.10
 6116.91
 6116.92
 6116.93
 6116.99
 6117.10
 6117.20
+
+Altri guanti, di lana o di peli fini, a maglia, n.s.a.
+Altri guanti, di cotone, a maglia, n.s.a.
+Altri guanti, di fibre sintetiche, a maglia, n.s.a.
+Altri guanti, di altre materie tessili, a maglia, n.s.a.
+Scialli, sciarpe, foulards, veli, di materie tessili, a maglia
+Cravatte, cravatte a farfalla e sciarpe-cravatte, di materie tessili, a maglia
+Altri accessori, di materie tessili, a maglia, n.s.a.
+Parti di indumenti o di accessori per indumenti, di materie tessili, a maglia
+
 6117.80
 6117.90
 Cap. 62
@@ -6862,26 +8637,26 @@ Cappotti, giacconi, giubbotti e simili per uomo o ragazzo, di lana o peli
 fini, diversi da quelli a maglia
 Cappotti, giacconi, giubbotti e simili per uomo o ragazzo, di cotone,
 diversi da quelli a maglia
-Cappotti, giacconi, giubbotti e simili per uomo o ragazzo, di fibre
-sintetiche o artificiali, diversi da quelli a maglia
-Cappotti, giacconi, giubbotti e simili per uomo o ragazzo, di altre
-materie tessili, diverse da quelle a maglia
+Cappotti, giacconi, giubbotti e simili per uomo o ragazzo, di fibre sintetiche o artificiali, diversi da quelli a maglia
+Cappotti, giacconi, giubbotti e simili per uomo o ragazzo, di altre materie tessili, diverse da quelle a maglia
 Giacche a vento (anoraks) e simili per uomo o ragazzo, di lana o peli
 fini, diverse da quelle a maglia
-Giacche a vento (anoraks) e simili per uomo o ragazzo, di cotone,
-diverse da quelle a maglia
-Giacche a vento (anoraks) e simili per uomo o ragazzo, di fibre
-sintetiche o artificiali, diverse da quelle a maglia
+Giacche a vento (anoraks) e simili per uomo o ragazzo, di cotone, diverse da quelle a maglia
+Giacche a vento (anoraks) e simili per uomo o ragazzo, di fibre sintetiche o artificiali, diverse da quelle a maglia
 Giacche a vento (anoraks) e simili per uomo o ragazzo, di altre materie
 tessili, diverse da quelle a maglia
 Cappotti, giacconi, giubbotti e simili per donna o ragazza, di lana o peli
 fini, diversi da quelli a maglia
 Cappotti, giacconi, giubbotti e simili per donna o ragazza, di cotone,
 diversi da quelli a maglia
-Cappotti, giacconi, giubbotti e simili per donna o ragazza, di fibre
-sintetiche o artificiali, diversi da quelli a maglia
-Cappotti, giacconi, giubbotti e simili per donna o ragazza, di altre
-materie tessili, diversi da quelli a maglia
+Cappotti, giacconi, giubbotti e simili per donna o ragazza, di fibre sintetiche o artificiali, diversi da quelli a maglia
+Cappotti, giacconi, giubbotti e simili per donna o ragazza, di altre materie tessili, diversi da quelli a maglia
+Giacche a vento (anoraks) e simili per donna o ragazza, di lana o peli
+fini, diverse da quelle a maglia
+Giacche a vento (anoraks) e simili per donna o ragazza, di cotone, diverse da quelle a maglia
+Giacche a vento (anoraks) e simili per donna o ragazza, di fibre sintetiche o artificiali, diverse da quelle a maglia
+Giacche a vento (anoraks) e simili per donna o ragazza, di altre materie
+tessili, diverse da quelle a maglia
 
 6201.12
 6201.13
@@ -6894,27 +8669,23 @@ materie tessili, diversi da quelli a maglia
 6202.12
 6202.13
 6202.19
+6202.91
+6202.92
+6202.93
+6202.99
 
-133
+160
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6202.91
+6203.11
 
-Giacche a vento (anoraks) e simili per donna o ragazza, di lana o peli
-fini, diverse da quelle a maglia
-Giacche a vento (anoraks) e simili per donna o ragazza, di cotone,
-diverse da quelle a maglia
-Giacche a vento (anoraks) e simili per donna o ragazza, di fibre
-sintetiche o artificiali, diverse da quelle a maglia
-Giacche a vento (anoraks) e simili per donna o ragazza, di altre materie
-tessili, diverse da quelle a maglia
 Vestiti o completi per uomo o ragazzo, di lana o di peli fini, diversi da
 quelli a maglia
 Vestiti o completi per uomo o ragazzo, di fibre sintetiche, diversi da
@@ -6930,33 +8701,34 @@ maglia
 Giacche per uomo o ragazzo, di lana o di peli fini, diverse da quelle a
 maglia
 Giacche per uomo o ragazzo, di cotone, diverse da quelle a maglia
-Giacche per uomo o ragazzo, di fibre sintetiche, diverse da quelle
-a maglia
-Giacche per uomo o ragazzo, di altre materie tessili, diverse da quelle
-a maglia
+Giacche per uomo o ragazzo, di fibre sintetiche, diverse da quelle a maglia
+Giacche per uomo o ragazzo, di altre materie tessili, diverse da quelle a
+maglia
 Pantaloni e «shorts» per uomo o ragazzo, di lana o di peli fini, diversi
 da quelli a maglia
-Pantaloni e «shorts» per uomo o ragazzo, di cotone, diversi da quelli
-a maglia
+Pantaloni e «shorts» per uomo o ragazzo, di cotone, diversi da quelli a
+maglia
 Pantaloni e «shorts» per uomo o ragazzo, di fibre sintetiche, diversi da
 quelli a maglia
 Pantaloni e «shorts» per uomo o ragazzo, di altre materie tessili, diversi
 da quelli a maglia
-Abiti a giacca (tailleurs) per donna o ragazza, di lana o di peli fini,
-diversi da quelli a maglia
+Abiti a giacca (tailleurs) per donna o ragazza, di lana o di peli fini, diversi da quelli a maglia
 Abiti a giacca (tailleurs) per donna o ragazza, di cotone, diversi da
 quelli a maglia
 Abiti a giacca (tailleurs) per donna o ragazza, di fibre sintetiche, diversi
 da quelli a maglia
 Abiti a giacca (tailleurs) per donna o ragazza, di altre materie tessili,
 diversi da quelli a maglia
-Insiemi per donna o ragazza, di lana o di peli fini, diversi da quelli
-a maglia
+Insiemi per donna o ragazza, di lana o di peli fini, diversi da quelli a
+maglia
+Insiemi per donna o ragazza, di cotone, diversi da quelli a maglia
+Insiemi per donna o ragazza, di fibre sintetiche, diversi da quelli a maglia
+Insiemi per donna o ragazza, di altre materie tessili, diversi da quelli a
+maglia
+Giacche per donna o ragazza, di lana o di peli fini, diverse da quelle a
+maglia
+Giacche per donna o ragazza, di cotone, diverse da quelle a maglia
 
-6202.92
-6202.93
-6202.99
-6203.11
 6203.12
 6203.19
 6203.21
@@ -6976,68 +8748,65 @@ a maglia
 6204.13
 6204.19
 6204.21
+6204.22
+6204.23
+6204.29
+6204.31
+6204.32
 
-134
-
-Acc. istituente l’OMC
+161
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6204.22
-6204.23
+6204.33
 
-Insiemi per donna o ragazza, di cotone, diversi da quelli a maglia
-Insiemi per donna o ragazza, di fibre sintetiche, diversi da quelli a maglia
-Insiemi per donna o ragazza, di altre materie tessili, diversi da quelli
-a maglia
-Giacche per donna o ragazza, di lana o di peli fini, diverse da quelle
-a maglia
-Giacche per donna o ragazza, di cotone, diverse da quelle a maglia
-Giacche per donna o ragazza, di fibre sintetiche, diverse da quelle
-a maglia
-Giacche per donna o ragazza, di altre materie tessili, diverse da quelle
-a maglia
-Abiti interi per donna o ragazza, di lana o di peli fini, diversi da quelli
-a maglia
+Giacche per donna o ragazza, di fibre sintetiche, diverse da quelle a
+maglia
+Giacche per donna o ragazza, di altre materie tessili, diverse da quelle a
+maglia
+Abiti interi per donna o ragazza, di lana o di peli fini, diversi da quelli a
+maglia
 Abiti interi per donna o ragazza, di cotone, diversi da quelli a maglia
-Abiti interi per donna o ragazza, di fibre sintetiche, diversi da quelli
-a maglia
-Abiti interi per donna o ragazza, di fibre artificiali, diversi da quelli
-a maglia
+Abiti interi per donna o ragazza, di fibre sintetiche, diversi da quelli a
+maglia
+Abiti interi per donna o ragazza, di fibre artificiali, diversi da quelli a
+maglia
 Abiti interi per donna o ragazza, di altre materie tessili, diversi da quelli
 a maglia
-Gonne per donna o ragazza, di lana o di peli fini, diverse da quelle
-a maglia
+Gonne per donna o ragazza, di lana o di peli fini, diverse da quelle a
+maglia
 Gonne per donna o ragazza, di cotone, diverse da quelle a maglia
-Gonne per donna o ragazza, di fibre sintetiche, diverse da quelle
-a maglia
-Gonne per donna o ragazza, di altre materie tessili, diverse da quelle
-a maglia
+Gonne per donna o ragazza, di fibre sintetiche, diverse da quelle a maglia
+Gonne per donna o ragazza, di altre materie tessili, diverse da quelle a
+maglia
 Pantaloni e «shorts» per donna o ragazza, di lana o di peli fini, diversi
 da quelli a maglia
-Pantaloni e «shorts» per donna o ragazza, di cotone, diversi da quelli
-a maglia
+Pantaloni e «shorts» per donna o ragazza, di cotone, diversi da quelli a
+maglia
 Pantaloni e «shorts» per donna o ragazza, di fibre sintetiche, diversi da
 quelli a maglia
 Pantaloni e «shorts» per donna o ragazza, di altre materie tessili, diversi
 da quelli a maglia
 Camice e camicette per uomo o ragazzo, di lana o di peli fini, diverse da
 quelle a maglia
-Camice e camicette per uomo o ragazzo, di cotone, diverse da quelle
-a magli
+Camice e camicette per uomo o ragazzo, di cotone, diverse da quelle a
+magli
 Camice e camicette per uomo o ragazzo, di fibre sintetiche o artificiali,
 diverse da quelle a maglia
 Camice e camicette per uomo o ragazzo, di altre materie tessili, diverse
 da quelle a maglia
+Camicette, bluse e bluse-camicette per donna o ragazza, di seta o di cascami di seta, diverse da quelle a maglia
+Camicette, bluse e bluse-camicette per donna o ragazza, di lana o di peli
+fini, diverse da quelle a maglia
+Camicette, bluse e bluse-camicette per donna o ragazza, di cotone, diverse da quelle a maglia
+Camicette, bluse e bluse-camicette per donna o ragazza, di fibre sintetiche o artificiali, diverse da quelle a maglia
 
-6204.29
-6204.31
-6204.32
-6204.33
 6204.39
 6204.41
 6204.42
@@ -7056,31 +8825,26 @@ da quelle a maglia
 6205.20
 6205.30
 6205.90
+6206.10
+6206.20
+6206.30
+6206.40
 
-135
+162
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6206.10
+6206.90
 
-Camicette, bluse e bluse-camicette per donna o ragazza, di seta o di
-cascami di seta, diverse da quelle a maglia
-Camicette, bluse e bluse-camicette per donna o ragazza, di lana o di peli
-fini, diverse da quelle a maglia
-Camicette, bluse e bluse-camicette per donna o ragazza, di cotone,
-diverse da quelle a maglia
-Camicette, bluse e bluse-camicette per donna o ragazza, di fibre
-sintetiche o artificiali, diverse da quelle a maglia
 Camicette, bluse e bluse-camicette per donna o ragazza, di altre materie
 tessili, diverse da quelle a maglia
-Slips e mutande per uomo o ragazzo, di cotone, diversi da quelli
-a maglia
+Slips e mutande per uomo o ragazzo, di cotone, diversi da quelli a maglia
 Slips e mutande per uomo o ragazzo, di altre materie tessili, diversi da
 quelli a maglia
 Camicie da notte e pigiami per uomo o ragazzo, di cotone, diversi da
@@ -7091,12 +8855,10 @@ Camicie da notte e pigiami per uomo o ragazzo, di altre materie tessili,
 diversi da quelli a maglia
 Accappatoi, vestaglie ecc. per uomo o ragazzo, di cotone, diversi da
 quelli a maglia
-Accappatoi, vestaglie ecc. per uomo o ragazzo, di fibre sintetiche o
-artificiali, diversi da quelli a maglia
+Accappatoi, vestaglie ecc. per uomo o ragazzo, di fibre sintetiche o artificiali, diversi da quelli a maglia
 Accappatoi, vestaglie ecc. per uomo o ragazzo, di altre materie tessili,
 diversi da quelli a maglia
-Sottovesti o sottabiti e sottogonne per donna o ragazza, di fibre
-sintetiche o artificiali, diversi da quelli a maglia
+Sottovesti o sottabiti e sottogonne per donna o ragazza, di fibre sintetiche o artificiali, diversi da quelli a maglia
 Sottovesti o sottabiti e sottogonne per donna o ragazza, di altre materie
 tessili, diversi da quelli a maglia
 Camicie da notte e pigiami per donna o ragazza, di cotone, diversi da
@@ -7113,11 +8875,16 @@ Mutandine, accappatoi da bagno, ecc., per donna o ragazza, di altre
 materie tessili, diversi da quelli a maglia
 Indumenti e accessori di abbigliamento per bambini, di lana o peli fini,
 diversi da quelli a maglia
+Indumenti e accessori di abbigliamento per bambini, di cotone, diversi
+da quelli a maglia
+Indumenti e accessori di abbigliamento per bambini, di fibre sintetiche,
+diversi da quelli a maglia
+Indumenti e accessori di abbigliamento per bambini, di altre materie
+tessili, diversi da quelli a maglia
+Indumenti confezionati con prodotti delle voci 5602 e 5603
+Altri indumenti del tipo di quelli considerati nelle sottovoci da 6201 11
+a 6201 19
 
-6206.20
-6206.30
-6206.40
-6206.90
 6207.11
 6207.19
 6207.21
@@ -7135,28 +8902,24 @@ diversi da quelli a maglia
 6208.92
 6208.99
 6209.10
+6209.20
+6209.30
+6209.90
+6210.10
+6210.20
 
-136
-
-Acc. istituente l’OMC
+163
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6209.20
+6210.30
 
-Indumenti e accessori di abbigliamento per bambini, di cotone, diversi
-da quelli a maglia
-Indumenti e accessori di abbigliamento per bambini, di fibre sintetiche,
-diversi da quelli a maglia
-Indumenti e accessori di abbigliamento per bambini, di altre materie
-tessili, diversi da quelli a maglia
-Indumenti confezionati con prodotti delle voci 5602 e 5603
-Altri indumenti del tipo di quelli considerati nelle sottovoci da 6201 11
-a 6201 19
 Altri indumenti del tipo di quelli considerati nelle sottovoci da 6201 11
 a 6201 19
 Indumenti per uomo o ragazzo n.s.a.
@@ -7166,16 +8929,13 @@ Costumi, mutandine e slips da bagno per donna o ragazza, a maglia
 Combinazioni da sci, di materie tessili, diverse da quelle a maglia
 Indumenti per uomo o ragazzo n.s.a., di lana o di peli fini, diversi da
 quelli a maglia
-Indumenti per uomo o ragazzo n.s.a., di cotone, diversi da quelli
-a maglia
-Indumenti per uomo o ragazzo n.s.a., di fibre sintetiche o artificiali,
-diversi da quelli a maglia
+Indumenti per uomo o ragazzo n.s.a., di cotone, diversi da quelli a maglia
+Indumenti per uomo o ragazzo n.s.a., di fibre sintetiche o artificiali, diversi da quelli a maglia
 Indumenti per uomo o ragazzo n.s.a., di altre materie tessili, diversi da
 quelli a maglia
 Indumenti per donna o ragazza n.s.a., di lana o di peli fini, diversi da
 quelli a maglia
-Indumenti per donna o ragazza n.s.a., di cotone, diversi da quelli
-a maglia
+Indumenti per donna o ragazza n.s.a., di cotone, diversi da quelli a maglia
 Indumenti per donna o ragazza n.s.a., di fibre sintetiche o artificiali,
 diversi da quelli a maglia
 Indumenti per donna o ragazza n.s.a., di altre materie tessili, diversi da
@@ -7191,14 +8951,14 @@ Scialli, sciarpe, foulards, veli e manufatti simili di seta o di cascami di
 seta, diversi da quelli a maglia
 Scialli, sciarpe, foulards, veli e manufatti simili di lana o di peli fini,
 diversi da quelli a maglia
-Scialli, sciarpe, foulards, veli e manufatti simili di fibre sintetiche,
+Scialli, sciarpe, foulards, veli e manufatti simili di fibre sintetiche, diversi da quelli a maglia
+Scialli, sciarpe, foulards, veli e manufatti simili di fibre artificiali, diversi da quelli a maglia
+Scialli, sciarpe, foulards, veli e manufatti simili, di altre materie tessili,
 diversi da quelli a maglia
+Cravatte, cravatte a farfalla e sciarpe-cravatte, di seta o di cascami di
+seta, diverse da quelle a maglia
+Cravatte, cravatte a farfalla e sciarpe-cravatte, di fibre sintetiche o artificiali, diverse da quelle a maglia
 
-6209.30
-6209.90
-6210.10
-6210.20
-6210.30
 6210.40
 6210.50
 6211.11
@@ -7222,46 +8982,36 @@ diversi da quelli a maglia
 6214.10
 6214.20
 6214.30
+6214.40
+6214.90
+6215.10
+6215.20
 
-137
+164
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6214.40
+6215.90
 
-Scialli, sciarpe, foulards, veli e manufatti simili di fibre artificiali,
-diversi da quelli a maglia
-Scialli, sciarpe, foulards, veli e manufatti simili, di altre materie tessili,
-diversi da quelli a maglia
-Cravatte, cravatte a farfalla e sciarpe-cravatte, di seta o di cascami
-di seta, diverse da quelle a maglia
-Cravatte, cravatte a farfalla e sciarpe-cravatte, di fibre sintetiche o
-artificiali, diverse da quelle a maglia
 Cravatte, cravatte a farfalla e sciarpe-cravatte, di altre materie tessili,
 diverse da quelle a maglia
 Guanti di materie tessili, diversi da quelli a maglia
 Altri accessori di abbigliamento confezionati, di materie tessili, diversi
 da quelli a maglia, n.s.a.
-Altre parti di indumenti o di accessori di abbigliamento, di materie
-tessili, diverse da quelle a maglia, n.s.a.
+Altre parti di indumenti o di accessori di abbigliamento, di materie tessili, diverse da quelle a maglia, n.s.a.
 
-6214.90
-6215.10
-6215.20
-6215.90
 6216.00
 6217.10
 6217.90
 Cap. 63
 
-Altri manufatti tessili confezionati; assortimenti; oggetti da
-rigattiere e stracci
+Altri manufatti tessili confezionati; assortimenti; oggetti da rigattiere e stracci
 
 6301.10
 6301.20
@@ -7293,6 +9043,13 @@ cotone
 Altra biancheria da toletta o da cucina, di cotone, n.s.a.
 Altra biancheria da toletta o da cucina, di lino
 Altra biancheria da toletta o da cucina, di fibre sintetiche o artificiali
+Altra biancheria da toletta o da cucina, di altre materie tessili
+Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto, di
+cotone, a maglia
+Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto, di
+fibre sintetiche, a maglia
+Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto, di
+altre materie tessili, a maglia
 
 6301.30
 6301.40
@@ -7313,32 +9070,29 @@ Altra biancheria da toletta o da cucina, di fibre sintetiche o artificiali
 6302.91
 6302.92
 6302.93
-138
+6302.99
+6303.11
+6303.12
+6303.19
 
-Acc. istituente l’OMC
+165
 
 0.632.20
+
+Tariffe doganali
 
 Codice NC
 
 Designazione delle merci
 
-6302.99
-6303.11
+6303.91
 
-Altra biancheria da toletta o da cucina, di altre materie tessili
-Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto,
-di cotone, a maglia
-Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto,
-di fibre sintetiche, a maglia
-Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto,
-di altre materie tessili, a maglia
-Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto,
-di cotone, diversi da quelli a maglia
-Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto,
-di fibre sintetiche, diversi da quelli a maglia
-Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto,
-di altre materie tessili, diversi da quelli a maglia
+Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto, di
+cotone, diversi da quelli a maglia
+Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto, di
+fibre sintetiche, diversi da quelli a maglia
+Tendine, tende e tendaggi per interni, mantovane e tendaggi per letto, di
+altre materie tessili, diversi da quelli a maglia
 Copriletto di materie tessili, n.s.a., a magli
 Copriletto di materie tessili, n.s.a., diversi da quelli a maglia
 Manufatti per l’arredamento n.s.a., di materie tessili, a maglia
@@ -7349,8 +9103,7 @@ Manufatti per l’arredamento n.s.a., di altre materie tessili, diversi da
 quelli a maglia
 Sacchi e sacchetti da imballaggio, di iuta o di altre fibre tessili liberiane
 Sacchi e sacchetti da imballaggio, di cotone
-Sacchi e sacchetti da imballaggio, confezionati con lamelle di
-polietilene o di polipropilene
+Sacchi e sacchetti da imballaggio, confezionati con lamelle di polietilene o di polipropilene
 Sacchi e sacchetti da imballaggio, di altre materie tessili sintetiche o
 artificiali
 Sacchi e sacchetti da imballaggio, di altre materie tessili
@@ -7366,15 +9119,15 @@ Materassi pneumatici, di cotone
 Materassi pneumatici, di altre materie tessili
 Altri oggetti per campeggio, di cotone, n.s.a.
 Altri oggetti per campeggio, di altre materie tessili, n.s.a.
-Tele e strofinacci, anche scamosciati, e articoli simili per le pulizie,
-di materie tessili
+Tele e strofinacci, anche scamosciati, e articoli simili per le pulizie, di
+materie tessili
 Cinture e giubbotti di salvataggio, di materie tessili
 Altri manufatti confezionati, di materie tessili, compresi i modelli di
 vestiti, n.s.a.
+Assortimenti costituiti da pezzi di tessuto e di filati per la confezione di
+tappeti, arazzi ecc.
+Oggetti da rigattiere
 
-6303.12
-6303.19
-6303.91
 6303.92
 6303.99
 6304.11
@@ -7403,24 +9156,14 @@ vestiti, n.s.a.
 6307.10
 6307.20
 6307.90
+6308.00
+6309.00
 
-139
+166
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
-
-Codice NC
-
-Designazione delle merci
-
-6308.00
-
-Assortimenti costituiti da pezzi di tessuto e di filati per la confezione di
-tappeti, arazzi ecc.
-Oggetti da rigattiere
-
-6309.00
 
 Prodotti tessili e capi di abbigliamento dei Capitoli 30-49 e 64-96
 Codice NC
@@ -7453,8 +9196,6 @@ ex 9404.90
 9502.91
 ex 9612.10
 
-140
-
 Designazione delle merci
 
 Ovatte, garze, bende e prodotti analoghi
@@ -7470,8 +9211,7 @@ Calzature con suole e tomaie di feltro di lana
 Tomaie per calzature aventi il 50% o più della superficie esterna di
 materie tessili
 Scaldamuscoli e ghette di materie tessili
-Campane non formate, né cerchiate, dischi o piatti, manicotti o
-cilindri di feltro per cappelli
+Campane non formate, né cerchiate, dischi o piatti, manicotti o cilindri di feltro per cappelli
 Campane o forme per cappelli, ottenute per intreccio o fabbricate
 unendo fra loro strisce di qualsiasi materia
 Cappelli, copricapo ed altre acconciature di feltro
@@ -7493,9 +9233,11 @@ Indumenti per bambole
 Nastri di fibre sintetiche o artificiali, diversi da quelli di larghezza
 inferiore a 30 mm e permanentemente confezionati in cartucce
 
+167
+
 0.632.20
 
-Acc. istituente l’OMC
+Tariffe doganali
 
 Allegato 1A.6
 
@@ -7529,12 +9271,13 @@ di valutazione della conformità ai regolamenti tecnici e alle norme, e desidero
 sostenere tali paesi nelle loro iniziative al riguardo;
 hanno convenuto quanto segue:
 
-141
+168
 
-0.632.20
+Acc. istituente l’OMC
+
 Art. 1
 
-Tariffe doganali
+0.632.20
 
 Disposizioni generali
 
@@ -7549,7 +9292,7 @@ alle disposizioni del presente Accordo bensì a quelle dell’accordo sugli appa
 pubblici, nei limiti del suo campo di applicazione.
 1.5 Le disposizioni del presente Accordo non si applicano alle misure sanitarie e
 fitosanitarie, quali definite nell’allegato A dell’accordo sull’applicazione delle
-misure sanitarie e fitosanitarie.66
+misure sanitarie e fitosanitarie.89
 1.6 Tutti i riferimenti fatti nel presente Accordo a regolamenti tecnici, a norme e a
 procedure di valutazione della conformità saranno interpretati come recanti le modifiche che vi verranno apportate, comprese le aggiunte alle norme degli stessi o ai
 prodotti che vi sono contemplati, ad eccezione delle modifiche e delle aggiunte di
@@ -7572,15 +9315,15 @@ restrittivi agli effetti degli scambi di quanto sia necessario per conseguire un
 di tale obiettivo. Sono considerati obiettivi legittimi, tra l’altro: le esigenze in materia di sicurezza nazionale; la prevenzione di pratiche ingannevoli; la tutela della
 salute o della sicurezza delle persone, la protezione della salute o della vita del
 
-66
+89
 
-142
+All. 1A.4
 
-Allegati 1A.4
-
-Acc. istituente l’OMC
+169
 
 0.632.20
+
+Tariffe doganali
 
 mondo animale o vegetale e dell’ambiente. Nel valutare tali rischi si deve tener
 conto, tra l’altro: dei dati tecnici e scientifici disponibili, delle relative tecniche di
@@ -7624,11 +9367,12 @@ oggetto del previsto regolamento tecnico, indicando brevemente lo scopo e
 la «ratio» dello stesso. Tale notifica deve avvenire con adeguato anticipo,
 perché si possa tener conto di eventuali osservazioni e inserire eventuali
 modifiche;
-143
+
+170
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 2.9.3
 
@@ -7671,11 +9415,11 @@ siano notificati in conformità delle disposizioni dell’articolo 2, paragrafo 
 regolamenti tecnici il cui contenuto tecnico sia sostanzialmente identico a quello dei
 regolamenti tecnici precedentemente notificati dagli enti pubblici centrali del Membro in questione.
 
-144
-
-Acc. istituente l’OMC
+171
 
 0.632.20
+
+Tariffe doganali
 
 3.3 I Membri hanno facoltà di chiedere che i contatti con altri Membri, tra cui le
 notifiche, le informazioni da fornire, le osservazioni e le discussioni di cui all’articolo 2, paragrafi 9 e 10, avvengano attraverso l’amministrazione centrale.
@@ -7707,23 +9451,24 @@ caso in cui questi ultimi non accettino il codice di procedura.
 Conformità ai regolamenti tecnici e alle norme
 Art. 5
 
-Procedure di valutazione della conformità da parte degli enti
-del governo centrale
+Procedure di valutazione della conformità da parte degli enti del
+governo centrale
 
 5.1 Nei casi in cui sia richiesta un’esplicita assicurazione di conformità a regolamenti tecnici o a norme, i Membri faranno sì che gli enti del loro governo centrale
 applichino le seguenti disposizioni ai prodotti originari del territorio di altri Membri:
 5.1.1
+
+172
 
 Le procedure di valutazione della conformità saranno elaborate, adottate e
 applicate in modo tale da consentire ai fornitori di analoghi prodotti originari
 dei territori di altri Membri di accedervi a condizioni non meno favorevoli di
 quelle riservate a fornitori di analoghi prodotti di origine nazionale od originari di un qualsiasi altro paese, in una situazione comparabile; l’accesso
 implica il diritto del fornitore di ottenere una valutazione di conformità
-145
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 secondo le norme della procedura ed inoltre, ove ciò sia previsto dalla procedura stessa, la possibilità di ottenere che le attività di valutazione di conformità si svolgano nel luogo in cui si trovano le installazioni di prova e la
 possibilità di ricevere il marchio del sistema;
@@ -7779,11 +9524,11 @@ comunicazione, trasporto o altro dovute al fatto che le installazioni di prova
 del richiedente non sono situate nello stesso luogo dell’organismo preposto
 alla valutazione di conformità;
 
-146
-
-Acc. istituente l’OMC
+173
 
 0.632.20
+
+Tariffe doganali
 
 5.2.6
 
@@ -7834,11 +9579,11 @@ brevemente lo scopo e la «ratio» della stessa. Tale notifica deve avvenire con
 adeguato anticipo, perché si possa tener conto di eventuali osservazioni e
 inserire eventuali modifiche;
 
-147
+174
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 5.6.3
 
@@ -7893,14 +9638,13 @@ siano diverse dalle proprie, purché siano convinti che esse garantiscono un’a
 consultazioni preventive al fine di giungere ad un’intesa reciprocamente soddisfacente, rispetto, in particolare:
 6.1.1
 
-148
-
 all’adeguata e duratura competenza tecnica degli enti preposti, nel paese del
 Membro esportatore, alla valutazione della conformità; competenza che dia
-
-Acc. istituente l’OMC
+175
 
 0.632.20
+
+Tariffe doganali
 
 fiducia nell’affidabilità permanente dei risultati delle procedure di valutazione della conformità attuate da tali enti; a tal proposito, un’indicazione di
 adeguata competenza tecnica potrà essere costituita dall’osservanza delle
@@ -7943,11 +9687,11 @@ all’articolo 5, paragrafi 6 e 7, avvengano attraverso l’amministrazione cent
 locali posti sotto la loro giurisdizione territoriale ad agire in modo incompatibile con
 le disposizioni degli articoli 5 e 6.
 
-149
+176
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 7.5 A norma del presente accordo, ai Membri compete la piena responsabilità
 dell’osservanza di tutte le disposizioni degli articoli 5 e 6. Essi dovranno elaborare e
@@ -7987,18 +9731,17 @@ cui questi siano conformi alle disposizioni degli articoli 5 e 6, secondo pertin
 Informazione e assistenza
 Art. 10
 
-Informazioni sui regolamenti tecnici, le norme e le procedure
-di valutazione della conformità
+Informazioni sui regolamenti tecnici, le norme e le procedure di valutazione della conformità
 
 10.1 Ogni Membro farà in modo che sia istituito un punto di informazione in grado
 di rispondere a qualsiasi ragionevole quesito di parti interessate all’interno di altri
 Membri e in grado di fornire documentazione riguardante:
 
-150
-
-Acc. istituente l’OMC
+177
 
 0.632.20
+
+Tariffe doganali
 
 10.1.1 regolamenti tecnici che abbiano adottato o che prevedano di adottare,
 nell’ambito della loro giurisdizione territoriale, enti del governo centrale,
@@ -8031,11 +9774,11 @@ membri o alla cui attività partecipino;
 10.3.2 procedure di valutazione della conformità, esistenti o previste, applicate
 nell’ambito della loro giurisdizione territoriale da organismi non governativi
 o da organismi regionali di cui i primi siano membri o alla cui attività partecipino; e
-151
+178
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 10.3.3 l’appartenenza e la partecipazione di organismi non governativi competenti
 nel suo territorio a organismi internazionali e regionali di normalizzazione e
@@ -8047,7 +9790,7 @@ e accordi.
 che, in caso di richiesta di copie di documenti da parte di altri Membri o di parti
 interessate all’interno di altri Membri, conformemente al presente accordo, tali copie
 vengano fornite ai richiedenti (ove non siano gratuite) ad un prezzo equo che sia lo
-stesso, maggiorato dei soli costi effettivi di spedizione, riservato ai cittadini67 del
+stesso, maggiorato dei soli costi effettivi di spedizione, riservato ai cittadini90 del
 Membro interessato o di qualsiasi altro Membro.
 10.5 Su richiesta di altri Membri, i paesi sviluppati Membri forniranno la traduzione
 – in inglese, francese o spagnolo – dei documenti oggetto di una determinata notifica
@@ -8072,17 +9815,17 @@ sia da essi considerata contraria agli interessi essenziali della loro sicurezza
 10.10 I Membri dovranno designare un’unica autorità del loro governo centrale che
 sia preposta all’attuazione, a livello nazionale, delle disposizioni relative alle procedure di notifica previste dal presente Accordo, salvo quelle di cui all’allegato 3.
 
-67
-
-152
+90
 
 Per «cittadino» s’intende, nel caso di un Membro rientrante in un territorio doganale
 distinto dell’OMC, qualsiasi persona, fisica o giuridica, domiciliata o avente una reale ed
 effettiva azienda industriale o commerciale in quel territorio doganale.
 
-Acc. istituente l’OMC
+179
 
 0.632.20
+
+Tariffe doganali
 
 10.11 Tuttavia, qualora per motivi di ordine legale o amministrativo la responsabilità delle procedure di notifica fosse suddivisa tra due o più autorità centrali, il
 Membro interessato dovrà fornire agli altri Membri informazioni complete e inequivocabili sull’ambito di competenza di ciascuna di tali autorità.
@@ -8118,11 +9861,11 @@ sviluppo, e forniranno loro assistenza tecnica, a condizioni convenute di comune
 accordo, per quanto concerne la creazione delle istituzioni e del quadro giuridico che
 consentano loro di adempiere gli obblighi derivanti dalla loro appartenenza o partecipazione a tali sistemi.
 
-153
+180
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 11.7 Qualora venga loro richiesto, i Membri incoraggeranno gli organismi, posti
 sotto la loro giurisdizione territoriale, che siano membri o che partecipino all’attività
@@ -8133,8 +9876,7 @@ partecipazione a tali sistemi.
 11.8 Nel fornire consulenza e assistenza tecnica agli altri Membri a norma dei paragrafi da 1 a 7, i Membri daranno priorità alle necessità dei paesi meno avanzati.
 Art. 12
 
-Trattamento speciale e differenziato a favore dei paesi in via
-di sviluppo Membri
+Trattamento speciale e differenziato a favore dei paesi in via di sviluppo Membri
 
 12.1 I Membri accorderanno ai paesi in via di sviluppo Membri un trattamento
 differenziato e più favorevole, ai sensi delle disposizioni che seguono e di quelle
@@ -8161,11 +9903,11 @@ conto dei particolari problemi dei paesi in via di sviluppo Membri.
 12.6 I Membri adotteranno ogni ragionevole misura in loro potere affinché, su
 richiesta dei paesi in via di sviluppo Membri, gli organismi internazionali di normalizzazione prendano in esame la possibilità di elaborare e, se possibile, elaborino
 norme internazionali riguardanti prodotti di particolare interesse per questi paesi.
-154
-
-Acc. istituente l’OMC
+181
 
 0.632.20
+
+Tariffe doganali
 
 12.7 Conformemente all’articolo 11, i Membri forniranno assistenza tecnica ai paesi
 in via di sviluppo Membri per far sì che l’elaborazione e l’applicazione di regolamenti tecnici, di norme e di procedure di valutazione della conformità non creino
@@ -8208,11 +9950,11 @@ Il comitato per gli ostacoli tecnici agli scambi
 
 13.1 È istituito un comitato per gli ostacoli tecnici agli scambi, composto di rappresentanti di ciascuno dei Membri. Il comitato eleggerà il suo presidente e si riunirà
 ogniqualvolta sia necessario, e comunque almeno una volta all’anno, per dare ai
-Membri la possibilità di consultarsi su questioni relative all’applicazione del pre155
+Membri la possibilità di consultarsi su questioni relative all’applicazione del pre182
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 sente Accordo o al conseguimento dei suoi obiettivi. Il comitato eserciterà le funzioni conferitegli a norma del presente Accordo o dai Membri.
 13.2 Il comitato istituirà gruppi di lavoro o altri organi appropriati, che svolgeranno
@@ -8225,7 +9967,7 @@ Art. 14
 Consultazione e risoluzione delle controversie
 
 14.1 Le consultazioni e la risoluzione di controversie relativamente a questioni attinenti all’applicazione del presente Accordo avverranno sotto gli auspici dell’organismo preposto alla risoluzione delle controversie, conformemente, mutatis mutandis, alle disposizioni degli articoli XXII e XXIII del GATT 1994, elaborate e
-applicate dall’intesa sulla risoluzione delle controversie.68
+applicate dall’intesa sulla risoluzione delle controversie.91
 14.2 Su richiesta di una delle parti in causa, o di propria iniziativa, un gruppo speciale potrà istituire un gruppo di esperti perché intervenga in questioni di ordine tecnico che richiedano la valutazione di esperti.
 14.3 L’operato dei gruppi di esperti è disciplinato dalle procedure di cui all’allegato 2.
 14.4 Le disposizioni sopra enunciate relativamente alla risoluzione delle controversie potranno essere invocate nei casi in cui un Membro ritenga che un altro Membro
@@ -8246,15 +9988,15 @@ Membro dovrà informare il comitato sulle misure in vigore o adottate per assicu
 l’attuazione e la gestione dell’Accordo stesso, notificando inoltre al comitato ogni
 successiva modifica di tali misure.
 
-68
+91
 
-156
+All. 2
 
-Allegato 2
-
-Acc. istituente l’OMC
+183
 
 0.632.20
+
+Tariffe doganali
 
 15.3 Il comitato procederà ogni anno ad un esame dell’attuazione e del funzionamento del presente Accordo, tenendo conto dei suoi obiettivi.
 15.4 Al più tardi alla scadenza del terzo anno dalla data di entrata in vigore
@@ -8268,15 +10010,15 @@ merci, ove ciò sia opportuno, proposte di emendamenti al testo.
 Allegati
 15.5 Gli allegati al presente Accordo ne sono parte integrante.
 
-157
+184
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 Allegato 1
-
 Termini e definizioni ai fini del presente Accordo
+
 I termini contenuti nella sesta edizione della guida ISO/CEI 2, 1991, «Termini generali e relative definizioni riguardanti la normalizzazione e le attività connesse», se
 usati nel presente Accordo hanno lo stesso significato espresso nelle definizioni
 della suddetta guida, tenendo presente che i servizi sono esclusi dall’ambito del presente Accordo.
@@ -8307,11 +10049,11 @@ anche documenti non basati sul consenso.
 3. Procedure di valutazione della conformità
 Procedure utilizzate, in forma diretta o indiretta, al fine di accertare che siano soddisfatti i requisiti pertinenti dei regolamenti tecnici o delle norme.
 
-158
-
-Acc. istituente l’OMC
+185
 
 0.632.20
+
+Tariffe doganali
 
 Nota esplicativa
 Le procedure di valutazione della conformità comprendono, tra l’altro, procedure di
@@ -8341,15 +10083,15 @@ Organismo diverso da un ente del governo centrale o da un ente pubblico locale,
 compreso un organismo non governativo legalmente autorizzato a far rispettare un
 regolamento tecnico.
 
-159
+186
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 Allegato 2
-
 Gruppi di esperti
+
 Le procedure che seguono si applicano ai gruppi di esperti istituiti conformemente
 all’articolo 14.
 1. I gruppi di esperti dipendono dai gruppi speciali, i quali decidono le loro attribuzioni e la definizione delle procedure di lavoro. Ad essi rispondono i gruppi di
@@ -8380,15 +10122,16 @@ ha trasmesse.
 per ottenere le loro osservazioni e tenerne conto, secondo opportunità, nella relazione finale che sarà inviata ai Membri interessati al momento della presentazione al
 gruppo speciale.
 
-160
-
-Acc. istituente l’OMC
+187
 
 0.632.20
-Allegato 3
 
-Codice di procedura per l’elaborazione, l’adozione
-e l’applicazione di norme
+Tariffe doganali
+
+Allegato 3
+Codice di procedura per l’elaborazione, l’adozione e l’applicazione di
+norme
+
 Disposizioni generali
 A. Ai fini del presente codice si applicano le definizioni di cui all’allegato 1 al presente Accordo.
 B. Questo codice può essere adottato da qualsiasi ente di normalizzazione entro la
@@ -8403,6 +10146,7 @@ deve indicare nome e indirizzo dell’ente interessato e l’ambito della sua at
 prevista attività di normalizzazione. La notifica può essere fatta direttamente al
 Centro d’informazioni ISO/CEI o tramite l’organismo nazionale che ne fa parte
 ovvero, di preferenza, tramite il competente membro nazionale o affiliato internazionale di ISONET, secondo i casi.
+
 Disposizioni sostanziali
 D. In relazione alle norme, l’ente di normalizzazione deve accordare ai prodotti originari del territorio di altri Membri dell’OMC un trattamento non meno favorevole
 di quello riservato ad analoghi prodotti di origine nazionale o ad analoghi prodotti
@@ -8415,14 +10159,14 @@ internazionali o parti pertinenti delle stesse risultino inefficaci o inadeguate
 ad esempio, dell’insufficiente livello di protezione che consentono, o a causa di fondamentali fattori climatici o geografici, o a causa di fondamentali problemi tecnologici.
 G. Al fine di armonizzare quanto più possibile le norme, l’ente di normalizzazione
 deve partecipare pienamente, nel modo più adeguato ed entro i limiti delle sue
-risorse, alla elaborazione, da parte dei competenti enti internazionali di normalizzazione, di norme internazionali concernenti argomenti per i quali esso abbia adottato,
-o preveda di adottare delle norme. Per gli enti di normalizzazione entro la giurisdi161
+188
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-zione territoriale di un Membro, la partecipazione ad una determinata attività internazionale di normalizzazione deve avvenire, ove possibile, attraverso una delegazione che rappresenti tutti gli enti di normalizzazione, ubicati nel territorio, che
+risorse, alla elaborazione, da parte dei competenti enti internazionali di normalizzazione, di norme internazionali concernenti argomenti per i quali esso abbia adottato,
+o preveda di adottare delle norme. Per gli enti di normalizzazione entro la giurisdizione territoriale di un Membro, la partecipazione ad una determinata attività internazionale di normalizzazione deve avvenire, ove possibile, attraverso una delegazione che rappresenti tutti gli enti di normalizzazione, ubicati nel territorio, che
 abbiano adottato o prevedano di adottare norme sull’argomento al quale si riferisce
 l’attività internazionale di normalizzazione.
 H. L’ente di normalizzazione situato entro la giurisdizione territoriale di un Membro farà quanto in suo potere per evitare duplicazioni di o sovrapposizioni con
@@ -8454,15 +10198,15 @@ enti di normalizzazione faranno quanto in loro potere per associarsi con il memb
 ISONET.
 L. Prima di adottare una norma, l’ente di normalizzazione lascerà trascorrere un
 termine di almeno 60 giorni per la presentazione di osservazioni sul progetto di
-norma da parte degli interessati entro la giurisdizione territoriale di un Membro
-dell’OMC. Tuttavia, tale termine può ridursi ove si pongano, o rischino di porsi,
-urgenti problemi di sicurezza, salute o ambiente. Al più tardi all’inizio del periodo di
-162
-
-Acc. istituente l’OMC
+189
 
 0.632.20
 
+Tariffe doganali
+
+norma da parte degli interessati entro la giurisdizione territoriale di un Membro
+dell’OMC. Tuttavia, tale termine può ridursi ove si pongano, o rischino di porsi,
+urgenti problemi di sicurezza, salute o ambiente. Al più tardi all’inizio del periodo di
 raccolta delle osservazioni, l’ente di normalizzazione deve far uscire, nella pubblicazione di cui al paragrafo J, un avviso in cui si annuncia l’apertura del periodo di raccolta delle osservazioni, indicando, ove possibile, se il progetto di norma si distacca
 dalle relative norme internazionali.
 M. Su richiesta degli interessati entro la giurisdizione territoriale di un Membro
@@ -8484,17 +10228,16 @@ consultazioni riguardanti esternazioni, relative al funzionamento del presente c
 da parte di altri enti di normalizzazione che lo hanno adottato e dedicherà un serio
 impegno alla soluzione di eventuali reclami.
 
-163
+190
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
-
 Allegato 1A.7
 
 Accordo
-sulle misure relative agli investimenti che incidono
-sugli scambi commerciali
+sulle misure relative agli investimenti che incidono sugli scambi
+commerciali
 
 I Membri,
 considerando che i Ministri, nella dichiarazione di Punta del Este, hanno concordato
@@ -8529,13 +10272,12 @@ Eccezioni
 
 Alle disposizioni del presente Accordo si applicheranno, se del caso, tutte le eccezioni previste dal GATT 1994.
 
-164
-
-Acc. istituente l’OMC
-
-Art. 4
+191
 
 0.632.20
+Art. 4
+
+Tariffe doganali
 
 Paesi in via di sviluppo Membri
 
@@ -8551,7 +10293,7 @@ Notifica e disposizioni transitorie
 
 1. Entro 90 giorni dalla data di entrata in vigore dell’Accordo OMC, i membri provvederanno a notificare al Consiglio per gli scambi di merci tutte le TRIM adottate
 che non siano conformi alle disposizioni del presente Accordo, di applicazione
-generale o specifica, unitamente alle rispettive caratteristiche principali.69
+generale o specifica, unitamente alle rispettive caratteristiche principali.92
 2. I Membri provvederanno ad eliminare tutte le TRIM notificate a norma del paragrafo 1 entro due anni dalla data di entrata in vigore dell’Accordo OMC nel caso di
 paesi industrializzati Membri, entro cinque anni nel caso di paesi emergenti Membri,
 entro sette anni nel caso di paesi meno avanzati Membri.
@@ -8571,17 +10313,17 @@ esistenti soggette ad una TRIM notificata ai sensi del paragrafo 1, i Membri pot
 a quelli delle imprese esistenti e (ii) ove ciò si renda necessario per evitare distorsioni nelle condizioni di concorrenza tra il nuovo investimento e le imprese già esistenti. Una TRIM applicata ad un nuovo investimento dovrà essere notificata al
 Consiglio per gli scambi di merci; le sue condizioni saranno equivalenti, per quanto
 
-69
+92
+
+192
 
 Nel caso di TRIM applicate in base ad autorizzazioni discrezionali dovrà essere notificata
 ogni singola applicazione specifica. Non sarà necessario divulgare informazioni che
 arrecherebbero pregiudizio ai legittimi interessi commerciali di particolari imprese.
 
-165
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 concerne gli effetti sulla concorrenza, a quelle applicabili alle imprese già esistenti, e
 sarà revocata nello stesso momento.
@@ -8617,20 +10359,19 @@ Art. 8
 
 Consultazione e risoluzione delle controversie
 
-Le consultazioni e la risoluzione delle controversie70 ai sensi del presente Accordo
+Le consultazioni e la risoluzione delle controversie93 ai sensi del presente Accordo
 sono soggette alle disposizioni degli articoli XXII e XXIII del GATT 1994, elaborate ed applicate dalla relativa intesa.
 
-70
+93
 
-166
+All. 2
 
-Allegato 2
-
-Acc. istituente l’OMC
-
-Art. 9
+193
 
 0.632.20
+Art. 9
+
+Tariffe doganali
 
 Esame del Consiglio per gli scambi di merci
 
@@ -8639,15 +10380,15 @@ Consiglio per gli scambi di merci procederà ad un esame del funzionamento del p
 al testo. Nel corso di tale verifica, il Consiglio per gli scambi di merci valuterà se
 l’Accordo debba essere integrato con clausole sulla politica in materia di investimenti e di concorrenza.
 
-167
+194
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 Allegato
-
 Elenco illustrativo
+
 1. Le TRIM incompatibili con l’obbligo di trattamento nazionale previsto
 all’articolo III, paragrafo 4, del GATT 1994, comprendono quelle obbligatorie o
 applicabili a norma di leggi nazionali o di decisioni amministrative, o la cui osservanza sia necessaria per ottenere un vantaggio, e che impongono:
@@ -8680,11 +10421,12 @@ c)
 
 l’esportazione o la vendita per l’esportazione da parte di un’impresa di prodotti, specificata in termini di particolari prodotti, in termini di volume o valore dei prodotti, o in termini di una percentuale del volume o del valore della sua produzione locale.
 
-168
-
-Acc. istituente l’OMC
+195
 
 0.632.20
+
+Tariffe doganali
+
 Allegato 1A.8
 
 Accordo
@@ -8700,7 +10442,7 @@ Art. 1
 Principi
 
 Una misura antidumping si applica soltanto nei casi previsti dall’articolo VI del
-GATT 1994 e a seguito di inchieste aperte71 e condotte in conformità con il presente
+GATT 1994 e a seguito di inchieste aperte94 e condotte in conformità con il presente
 Accordo. Le disposizioni che seguono disciplinano l’applicazione dell’articolo VI
 del GATT 1994 per provvedimenti presi ai sensi della legislazione o dei regolamenti
 antidumping.
@@ -8713,17 +10455,17 @@ cioè immesso in commercio da un paese in un altro a prezzo inferiore al suo val
 normale, se il prezzo di esportazione di tale prodotto, esportato da un paese all’altro,
 è inferiore a quello comparabile, praticato nell’ambito di normali operazioni commerciali, per un prodotto simile destinato al consumo nel paese di esportazione.
 2.2 Se nel corso delle normali operazioni commerciali sul mercato interno del paese
-esportatore non avvengono vendite di un prodotto simile, o se, a causa della particolare situazione di mercato o del basso volume di vendite su tale mercato interno72,
+esportatore non avvengono vendite di un prodotto simile, o se, a causa della particolare situazione di mercato o del basso volume di vendite su tale mercato interno95,
 tali vendite non permettono un valido confronto, il margine di dumping è determinato in rapporto al prezzo comparabile del prodotto simile esportato in un paese
-terzo, sempreché tale prezzo sia rappresentativo, ovvero in rapporto al costo di pro-
+terzo, sempreché tale prezzo sia rappresentativo, ovvero in rapporto al costo di produzione nel paese di origine, maggiorato di un equo importo per spese di vendita,
+amministrative e altre e per gli utili.
 
-71
+94
+95
 
-72
+196
 
-Così come impiegato nel presente Accordo, il termine «aperta» si riferisce all’azione
-procedurale con la quale un Membro avvia formalmente un’inchiesta a norma
-dell’articolo 5.
+Così come impiegato nel presente Acc., il termine «aperta» si riferisce all’azione procedurale con la quale un Membro avvia formalmente un’inchiesta a norma dell’art. 5.
 Le vendite del prodotto simile destinato al consumo sul mercato interno del paese
 esportatore sono di norma considerate un quantitativo sufficiente per la determinazione
 del valore normale se rappresentano almeno il 5 per cento delle vendite del prodotto
@@ -8731,18 +10473,14 @@ interessato al Membro importatore, fermo restando che è accettabile anche una
 percentuale inferiore se i fatti dimostrano che questa rappresenta comunque un volume di
 vendite interne di entità sufficiente per un adeguato confronto.
 
-169
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-duzione nel paese di origine, maggiorato di un equo importo per spese di vendita,
-amministrative e altre e per gli utili.
 2.2.1 Le vendite del prodotto simile sul mercato interno del paese esportatore o a un
 paese terzo a prezzi inferiori ai costi unitari (fissi e variabili) di produzione, maggiorati delle spese di vendita, amministrative e generali possono essere trattate come
-non rientranti nell’ambito di normali operazioni commerciali e quindi non considerate ai fini della determinazione del valore normale soltanto se le autorità73 accertano
-che si sono verificate nell’arco di un periodo prolungato74, in quantitativi consistenti75 e a prezzi che non consentono il rientro di tutti i costi entro un congruo
+non rientranti nell’ambito di normali operazioni commerciali e quindi non considerate ai fini della determinazione del valore normale soltanto se le autorità96 accertano
+che si sono verificate nell’arco di un periodo prolungato97, in quantitativi consistenti98 e a prezzi che non consentono il rientro di tutti i costi entro un congruo
 periodo di tempo. Si riterrà che i prezzi inferiori ai costi unitari all’epoca della vendita consentano il rientro dei costi entro un termine congruo se sono comunque
 superiori alla media ponderata dei costi unitari nel periodo dell’inchiesta.
 2.2.1.1 Ai fini del paragrafo 2, i costi sono di norma calcolati sulla base delle scritture tenute dall’esportatore o dal produttore oggetto dell’inchiesta, fermo restando
@@ -8755,21 +10493,23 @@ decidere i periodi e le quote di ammortamento delle spese in conto capitale e di
 costi di sviluppo. Se tale adeguamento non è già contemplato nel meccanismo di
 imputazione di cui al presente comma, i costi devono essere adeguatamente rettificati per tener conto delle voci di spesa una tantum attinenti alla produzione futura
 e/o attuale, o di situazioni in cui sui costi del periodo oggetto d’inchiesta incidono
-operazioni di avviamento.76
+operazioni di avviamento.99
 2.2.2 Ai fini del paragrafo 2, l’importo delle spese di vendita, amministrative e
 generali e del margine di profitto deve basarsi su dati effettivi attinenti alla produzione e alla vendita, nell’ambito di normali operazioni commerciali, del prodotto
 simile da parte dell’esportatore o produttore sottoposto a inchiesta. Se non è possibile determinare tale importo come sopra indicato, la determinazione può avvenire con
 riferimento:
+i)
 
-73
-74
-75
+96
+97
+98
 
-76
+99
 
-170
+agli effettivi importi di spesa sostenuti e di profitto realizzati dall’esportatore
+o produttore in questione in relazione alla produzione e alla vendita, sul
 
-Nel presente Accordo, il termine «autorità» indica le autorità di livello specifico
+Nel presente Acc., il termine «autorità» indica le autorità di livello specifico
 superiore.
 Per periodo prolungato s’intende di norma un anno, e comunque un periodo non inferiore
 ai sei mesi.
@@ -8784,16 +10524,13 @@ costi al termine del periodo di avviamento ovvero, se tale periodo si estende ol
 durata dell’inchiesta, i costi più recenti di cui le autorità possano ragionevolmente tener
 conto nel corso dell’inchiesta.
 
-Acc. istituente l’OMC
+197
 
 0.632.20
 
-i)
+Tariffe doganali
 
-agli effettivi importi di spesa sostenuti e di profitto realizzati dall’esportatore
-o produttore in questione in relazione alla produzione e alla vendita, sul
 mercato interno del paese di origine, di prodotti appartenenti alla stessa categoria generale;
-
 ii)
 
 alla media ponderata degli importi di spesa sostenuti e di profitto realizzati
@@ -8812,7 +10549,7 @@ le autorità ritengano opportuni.
 2.4 Tra il prezzo all’esportazione e il valore normale deve essere effettuato un confronto equo, con riferimento allo stesso stadio commerciale che di solito è quello del
 prodotto franco fabbrica, e per vendite effettuate a date il più possibile ravvicinate.
 Nel merito, si tengono nel debito conto le differenze in materia di condizioni di vendita, tassazione, stadio commerciale, quantitativi, caratteristiche fisiche e quant’altro
-risulti influire sulla comparabilità dei prezzi77. Nei casi di cui al paragrafo 3, si deve
+risulti influire sulla comparabilità dei prezzi100. Nei casi di cui al paragrafo 3, si deve
 inoltre tener conto delle spese, tra cui dazi e imposte, sostenute tra il momento
 dell’importazione e la successiva rivendita, nonché del profitto conseguito. Qualora,
 nei casi citati, la comparabilità dei prezzi ne abbia risentito, le autorità determinano
@@ -8821,27 +10558,27 @@ prezzo presunto all’esportazione, o tenendo conto delle voci specificate nel p
 paragrafo. Spetta alle autorità indicare alle parti interessate le informazioni che
 devono fornire per consentire un equo confronto, senza imporre alle stesse un eccessivo onere di prova.
 2.4.1 Se il confronto di cui al paragrafo 4 richiede una conversione di valute, il tasso
-di cambio deve essere quello della data di vendita78, salvo quando la vendita di
+di cambio deve essere quello della data di vendita101, salvo quando la vendita di
 valuta straniera sui mercati a termine sia direttamente collegata all’esportazione in
 questione, nel qual caso il tasso da utilizzare è quello della vendita a termine. Non si
 deve tener conto delle oscillazioni dei cambi; in caso di inchiesta, le autorità danno
+agli esportatori un termine di almeno 60 giorni per rettificare i prezzi all’esporta-
 
-77
-78
+100
 
 Poiché alcuni di questi fattori possono sovrapporsi, le autorità dovranno fare attenzione a
 non duplicare rettifiche già effettuate ai sensi di questa disposizione.
-Di solito la data di vendita coincide con la data del contratto, dell’ordine d’acquisto,
+101 Di solito la data di vendita coincide con la data del contratto, dell’ordine d’acquisto,
 della conferma d’ordine, della fattura o comunque del documento che contiene le effettive
 condizioni di vendita.
 
-171
+198
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-agli esportatori un termine di almeno 60 giorni per rettificare i prezzi all’esportazione in modo tale da tener conto di sensibili variazioni dei cambi nel periodo
+zione in modo tale da tener conto di sensibili variazioni dei cambi nel periodo
 dell’inchiesta.
 2.4.2 Ferme restando le disposizioni del paragrafo 4 relative all’equo confronto,
 l’esistenza di margini di dumping nel corso dell’inchiesta è di norma accertata sulla
@@ -8864,7 +10601,7 @@ vicine a quelle del prodotto considerato.
 relativa all’articolo VI, paragrafo 1 dell’allegato I del GATT 1994.
 Art. 3
 
-Determinazione del pregiudizio79
+Determinazione del pregiudizio102
 
 3.1 La determinazione di un pregiudizio ai fini dell’articolo VI del GATT 1994
 deve basarsi su elementi di prova diretti e comportare un esame obiettivo a) del
@@ -8874,21 +10611,21 @@ nazionali di tali prodotti.
 incaricate dell’inchiesta esaminano se c’è stato un considerevole aumento di tali
 importazioni, sia in quantità assoluta sia in rapporto alla produzione o al consumo
 dell’importatore Membro. Quanto all’effetto delle importazioni oggetto di dumping
+sui prezzi, le autorità inquirenti esaminano se tali importazioni sono avvenute a
 
-79
-
-172
+102
 
 Nel presente Acc., il termine «pregiudizio» indica, salvo indicazione contraria, un
 pregiudizio grave causato ad un’industria nazionale, o il rischio di un pregiudizio grave a
 danno di un’industria nazionale, o un sensibile ritardo nella creazione di tale industria;
 il termine è da interpretarsi in conformità con le disposizione del presente articolo.
 
-Acc. istituente l’OMC
+199
 
 0.632.20
 
-sui prezzi, le autorità inquirenti esaminano se tali importazioni sono avvenute a
+Tariffe doganali
+
 prezzi sensibilmente inferiori rispetto a quelli di un prodotto simile dell’importatore
 Membro, oppure se tali importazioni hanno comunque l’effetto di far scendere notevolmente i prezzi o di impedirne sensibili aumenti che altrimenti si sarebbero verificati. Uno solo o diversi criteri tra quelli citati non costituiscono necessariamente una
 base di giudizio determinante.
@@ -8925,14 +10662,15 @@ di individuare separatamente tale produzione sulla base di criteri quali i proce
 produzione, i risultati di vendita e il profitto dei produttori. Se non è possibile individuare separatamente tale produzione, gli effetti delle importazioni oggetto di dumping sono da accertare esaminando la produzione del gruppo o la gamma di prodotti
 più ristretta possibile, comprendente anche il prodotto simile, per la quale possono
 essere forniti i dati necessari.
-173
+
+200
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 3.7 Il rischio di un pregiudizio grave deve essere determinato sulla base di fatti e
-non su semplici presunzioni, congetture o remote possibilità. Un mutamento di circostanze atto a creare una situazione nella quale il dumping causerebbe un pregiudizio deve essere oggetto di una chiara previsione e deve configurarsi come imminente80. Nel decidere se sussista un pericolo di grave pregiudizio, le autorità debbono verificare, tra gli altri, i seguenti fattori:
+non su semplici presunzioni, congetture o remote possibilità. Un mutamento di circostanze atto a creare una situazione nella quale il dumping causerebbe un pregiudizio deve essere oggetto di una chiara previsione e deve configurarsi come imminente103. Nel decidere se sussista un pericolo di grave pregiudizio, le autorità debbono verificare, tra gli altri, i seguenti fattori:
 i)
 
 un notevole incremento, sul mercato interno, di prodotti importati a prezzi di
@@ -8960,21 +10698,21 @@ Definizione di industria nazionale
 
 4.1 Ai fini del presente Accordo, l’espressione «industria nazionale» intende indicare l’insieme dei produttori nazionali di prodotti simili, o quelli tra essi la cui produzione complessiva rappresenta una quota preponderante della produzione nazionale totale di tali prodotti, fermo restando che:
 
-80
-
-174
+103
 
 A titolo esemplificativo, ma non esclusivo, vi potrebbe essere fondato motivo per ritenere
 che nell’immediato futuro si verifichi un sensibile incremento delle importazioni del
 prodotto in questione a prezzi di dumping.
 
-Acc. istituente l’OMC
+201
 
 0.632.20
 
+Tariffe doganali
+
 i)
 
-ove i produttori siano collegati81 agli esportatori o agli importatori, oppure
+ove i produttori siano collegati104 agli esportatori o agli importatori, oppure
 siano essi stessi importatori del prodotto presuntamente oggetto di dumping,
 l’espressione «industria nazionale» può intendersi come indicante il resto dei
 produttori;
@@ -8994,11 +10732,11 @@ importazioni causino pregiudizio ai produttori della totalità o quasi della
 produzione di quel mercato.
 
 4.2 Nei casi in cui per industria nazionale s’intendono i produttori di una determinata zona, e cioè di un mercato secondo la definizione del paragrafo 1, lettera ii), la
-riscossione82 dei dazi antidumping riguarda soltanto i prodotti in questione inviati in
-tale zona per il consumo finale. Se il diritto costituzionale dell’importatore Membro
-non consente la riscossione dei dazi antidumping sulla base di tale criterio, l’importatore può riscuotere i dazi antidumping senza limitazione solo nei seguenti casi: a)
-se è stata data agli esportatori la possibilità di cessare l’esportazione a prezzi di
-dumping nella zona interessata, ovvero di dare garanzie a norma dell’articolo 8,
+riscossione105 dei dazi antidumping riguarda soltanto i prodotti in questione inviati
+in tale zona per il consumo finale. Se il diritto costituzionale dell’importatore Membro non consente la riscossione dei dazi antidumping sulla base di tale criterio,
+l’importatore può riscuotere i dazi antidumping senza limitazione solo nei seguenti
+casi: a) se è stata data agli esportatori la possibilità di cessare l’esportazione a prezzi
+di dumping nella zona interessata, ovvero di dare garanzie a norma dell’articolo 8,
 senza che siano state date tempestivamente adeguate garanzie in tal senso, e b) se
 l’impossibilità di riscuotere tali dazi riguarda soltanto i prodotti di determinati produttori che riforniscono la zona in questione.
 4.3 Qualora due o più paesi abbiano raggiunto, ai sensi del paragrafo 8, lettera a)
@@ -9007,28 +10745,26 @@ caratteristiche di un unico mercato unificato, è da considerarsi industria nazi
 sensi del paragrafo 1 quella dell’intera zona di integrazione.
 4.4 Al presente articolo si applicano le disposizioni dell’articolo 3, paragrafo 6.
 
-81
+104
 
-82
-
-Ai fini del presente paragrafo, i produttori s’intendono collegati a esportatori o importatori
-solo qualora: (a) uno di essi controlli l’altro in forma diretta o indiretta; oppure
+Ai fini del presente par., i produttori s’intendono collegati a esportatori o importatori solo
+qualora: (a) uno di essi controlli l’altro in forma diretta o indiretta; oppure
 (b) entrambi siano controllati in forma diretta o indiretta da un terzo; oppure (c) assieme
 controllino in forma diretta o indiretta un terzo, sempreché vi siano motivi per ritenere o
 sospettare che a seguito di tale rapporto il produttore in questione sia indotto a
 comportarsi in modo diverso rispetto ai produttori non collegati. Ai fini del presente
-paragrafo, s’intende sussistere un rapporto di controllo fra due soggetti quando il primo è
-in grado, giuridicamente oppure operativamente, di imporre limitazioni od orientamenti al
+par., s’intende sussistere un rapporto di controllo fra due soggetti quando il primo è in
+grado, giuridicamente oppure operativamente, di imporre limitazioni od orientamenti al
 secondo.
-Il termine «riscuotere» è usato nel presente Accordo per indicare l’imposizione o la
-riscossione di un diritto o di un’imposta a titolo definitivo e inappellabile.
+105 Il termine «riscuotere» è usato nel presente Acc. per indicare l’imposizione o la riscossione di un diritto o di un’imposta a titolo definitivo e inappellabile.
 
-175
+202
 
-0.632.20
+Acc. istituente l’OMC
+
 Art. 5
 
-Tariffe doganali
+0.632.20
 
 Inizio della procedura e successiva inchiesta
 
@@ -9074,13 +10810,13 @@ un’inchiesta.
 5.4 Un’inchiesta a norma del paragrafo 1 può essere aperta solo se le autorità hanno
 accertato, dopo aver esaminato il grado di sostegno o di opposizione alla domanda
 
-176
-
-Acc. istituente l’OMC
+203
 
 0.632.20
 
-espresso83 dai produttori nazionali del prodotto simile, che la domanda stessa è presentata dall’industria nazionale84 o per suo conto. La domanda s’intende presentata
+Tariffe doganali
+
+espresso106 dai produttori nazionali del prodotto simile, che la domanda stessa è presentata dall’industria nazionale107 o per suo conto. La domanda s’intende presentata
 «dall’industria nazionale o per suo conto» se riceve il sostegno di quei produttori
 nazionali il cui prodotto complessivo costituisce oltre il 50 per cento della produzione totale del prodotto simile facente capo a quella parte di industria nazionale che
 ha espresso sostegno od opposizione alla domanda. Tuttavia, l’inchiesta non può
@@ -9109,22 +10845,20 @@ del 3 percento delle importazioni del prodotto simile verso l’importatore Memb
 non rappresentino collettivamente più del 7 per cento delle importazioni del prodotto
 simile verso l’importatore Membro.
 
-83
-
-84
+106
 
 Nel caso di industrie frammentate, composte di un numero estremamente elevato di
 produttori, le autorità possono basarsi, per accertare il sostegno o l’opposizione alla domanda, su tecniche di campionatura statisticamente valide.
-I Membri sono a conoscenza del fatto che nel territorio di determinati altri Membri la
-domanda di apertura di un’inchiesta a norma del paragrafo 1 può essere presentata o
+107 I Membri sono a conoscenza del fatto che nel territorio di determinati altri Membri la
+domanda di apertura di un’inchiesta a norma del par. 1 può essere presentata o
 sostenuta dai dipendenti dei produttori nazionali del prodotto simile o dai rappresentanti
 di tali dipendenti.
 
-177
+204
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 5.9 La procedura antidumping non osta allo sdoganamento.
 5.10 Salvo casi particolari, le inchieste devono concludersi entro un anno, e al più
@@ -9137,7 +10871,7 @@ Elementi di prova
 informazioni richieste dalle autorità e ampie possibilità di presentare in forma scritta
 tutti gli elementi di prova che esse ritengano pertinenti rispetto all’inchiesta in questione.
 6.1.1 Gli esportatori o i produttori stranieri che ricevono il questionario relativo ad
-un’inchiesta antidumping hanno un termine di almeno 30 giorni per la risposta85.
+un’inchiesta antidumping hanno un termine di almeno 30 giorni per la risposta108.
 L’eventuale richiesta di proroga del termine di 30 giorni riceve la debita attenzione
 e, se adeguatamente motivata, darà luogo alla concessione della proroga nei limiti
 del possibile.
@@ -9145,10 +10879,10 @@ del possibile.
 prova presentati in forma scritta da una delle parti interessate sono tempestivamente
 trasmessi alle altre parti coinvolte nell’inchiesta.
 6.1.3 Non appena avviata un’inchiesta, le autorità trasmettono il testo integrale della
-domanda scritta ricevuta a norma dell’articolo 5, paragrafo 1 agli esportatori noti86 e
-alle autorità dell’esportatore Membro, mettendolo, su richiesta, a disposizione anche
-delle altre parti interessate. L’esigenza di tutelare le informazioni riservate è tenuta
-nel debito conto, come previsto dal paragrafo 5.
+domanda scritta ricevuta a norma dell’articolo 5, paragrafo 1 agli esportatori noti109
+e alle autorità dell’esportatore Membro, mettendolo, su richiesta, a disposizione
+anche delle altre parti interessate. L’esigenza di tutelare le informazioni riservate è
+tenuta nel debito conto, come previsto dal paragrafo 5.
 6.2 Per tutta la durata dell’inchiesta antidumping, le parti interessate hanno ampie
 possibilità di difendere i propri interessi. A tal fine, le autorità daranno, su richiesta,
 a tutte le parti interessate la possibilità di incontrarsi con le parti avverse, in modo
@@ -9161,24 +10895,22 @@ informazioni oralmente, giustificandone il motivo.
 paragrafo 2 solo nella misura in cui queste siano poi messe per iscritto e fornite alle
 altre parti interessate, secondo il disposto del comma 1.2.
 
-85
-
-86
-
-178
+108
 
 Di norma, per gli esportatori il termine decorre dalla data di ricevimento del questionario,
 che a tal fine s’intende ricevuto a una settimana dalla data di spedizione all’intervistato o
 di trasmissione alla competente rappresentanza diplomatica dell’esportatore Membro
 oppure, nel caso di un paese membro dell’OMC con un territorio doganale separato, alla
 rappresentanza ufficiale del territorio di esportazione.
-Fermo restando che, qualora il numero degli esportatori interessati sia particolarmente
+109 Fermo restando che, qualora il numero degli esportatori interessati sia particolarmente
 elevato, il testo integrale della domanda scritta dovrà essere trasmesso solo alle autorità
 dell’esportatore Membro o alla relativa associazione di categoria.
 
-Acc. istituente l’OMC
+205
 
 0.632.20
+
+Tariffe doganali
 
 6.4 Nei limiti del possibile, le autorità danno tempestivamente a tutte le parti interessate la possibilità di prendere visione di tutte le informazioni che non siano di
 natura riservata secondo la definizione del paragrafo 5, che siano pertinenti per la
@@ -9186,14 +10918,14 @@ preparazione delle loro argomentazioni e utilizzate dalle autorità nell’ambit
 un’inchiesta antidumping, consentendo alle parti di predisporre le loro argomentazioni sulla base di tali informazioni.
 6.5 Tutti i dati che per loro stessa natura sono riservati (ad es. perché la loro divulgazione garantirebbe un notevole vantaggio competitivo a un concorrente o, al contrario, pregiudicherebbe gravemente il soggetto che ha fornito l’informazione o la
 persona dalla quale l’ha ottenuta), o che sono stati forniti in via riservata dalle parti
-interessate dall’inchiesta devono, previa presentazione di fondati motivi, essere trattati come riservati dalle autorità, né devono essere divulgati senza l’espresso consenso della parte che li ha forniti87.
+interessate dall’inchiesta devono, previa presentazione di fondati motivi, essere trattati come riservati dalle autorità, né devono essere divulgati senza l’espresso consenso della parte che li ha forniti110.
 6.5.1 Le autorità chiedono alle parti che hanno fornito informazioni di natura riservata di farne un compendio non riservato, sufficientemente dettagliato da consentire
 un’adeguata comprensione del merito delle informazioni fornite in via riservata. In
 casi eccezionali, le parti possono specificare che le informazioni in questione non si
 prestano ad essere riassunte, fornendo al tempo stesso i motivi che giustificano tale
 impossibilità.
 6.5.2 Nei casi in cui le autorità ritengano che la richiesta di riservatezza non sia giustificata e la parte che ha fornito le informazioni non sia disposta a renderle pubbliche o ad autorizzarne la divulgazione in forma generalizzata o sintetica, esse possono non tener conto di tali informazioni, salvo dimostrazione convincente, da parte
-di fonti attendibili, dell’esattezza delle stesse88.
+di fonti attendibili, dell’esattezza delle stesse111.
 6.6 Salvo nei casi di cui al paragrafo 8, le autorità devono accertarsi, nel corso di
 un’inchiesta, dell’esattezza delle informazioni fornite dalle parti interessate e sulle
 quali basano le proprie conclusioni.
@@ -9203,22 +10935,20 @@ opponga all’indagine. Alle indagini svolte nel territorio di altri Membri si a
 le procedure descritte nell’allegato I. Salvo restando l’obbligo di tutelare le informazioni di natura riservata, le autorità devono rendere disponibili i risultati di tali indagini o garantirne la divulgazione, ai sensi del paragrafo 9, alle aziende alle quali si
 riferiscono, oltre a metterli a disposizione dei richiedenti.
 
-87
-
-88
+110
 
 I Membri sono a conoscenza del fatto che nel territorio di determinati altri Membri la
-domanda di apertura di un’inchiesta a norma del paragrafo 1 può essere presentata o
+domanda di apertura di un’inchiesta a norma del par. 1 può essere presentata o
 sostenuta dai dipendenti dei produttori nazionali del prodotto simile o dai rappresentanti
 di tali dipendenti.
-I Membri convengono che le richieste di trattamento riservato non debbano essere
+111 I Membri convengono che le richieste di trattamento riservato non debbano essere
 respinte in modo arbitrario.
 
-179
+206
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 6.8 Se una parte interessata rifiuta l’accesso alle necessarie informazioni o comunque non le fornisce entro un termine ragionevole, oppure impedisce le indagini, le
 decisioni, in via preliminare e definitiva, di natura positiva o negativa, possono
@@ -9264,11 +10994,11 @@ interessate soggetti nazionali o stranieri diversi da quelli sopra indicati.
 6.12 Le autorità danno agli utilizzatori industriali del prodotto oggetto d’inchiesta,
 nonché alle associazioni che rappresentano i consumatori nel caso di un prodotto
 
-180
-
-Acc. istituente l’OMC
+207
 
 0.632.20
+
+Tariffe doganali
 
 normalmente distribuito al dettaglio, la possibilità di fornire informazioni di pertinenza per l’inchiesta, relative al dumping, al pregiudizio e al nesso di causalità.
 6.13 Le autorità tengono nel debito conto eventuali difficoltà incontrate dalle parti
@@ -9306,16 +11036,18 @@ diventare, rispettivamente, di sei e nove mesi.
 7.5 Per l’applicazione delle misure provvisorie valgono le pertinenti disposizioni
 dell’articolo 9.
 
-181
+208
 
-0.632.20
+Acc. istituente l’OMC
+
 Art. 8
 
-Tariffe doganali
+0.632.20
 
 Impegni relativi ai prezzi
 
-8.1 La procedura può89 essere sospesa o chiusa senza l’applicazione di misure provvisorie o di dazi antidumping se l’esportatore assume volontariamente un soddisfacente impegno a rivedere i suoi prezzi o a cessare le esportazioni a prezzi di dumping nella zona in questione, in modo tale che le autorità giungano alla conclusione
+8.1 La procedura può112 essere sospesa o chiusa senza l’applicazione di misure
+provvisorie o di dazi antidumping se l’esportatore assume volontariamente un soddisfacente impegno a rivedere i suoi prezzi o a cessare le esportazioni a prezzi di dumping nella zona in questione, in modo tale che le autorità giungano alla conclusione
 che non sussiste più l’effetto pregiudizievole del dumping. Gli aumenti di prezzo
 conseguenti all’assunzione di tale impegno non devono essere più elevati di quanto
 sia necessario per eliminare il margine di dumping. Ove tali aumenti siano sufficienti ad eliminare il pregiudizio a carico dell’industria nazionale, è auspicabile che
@@ -9349,16 +11081,16 @@ cui hanno accettato l’assunzione d’impegno, di fornire informazioni periodic
 l’adempimento di tale impegno e di consentire la verifica dei dati pertinenti. In caso
 di violazione dell’impegno assunto, le autorità dell’importatore Membro possono, a
 
-89
-
-182
+112
 
 La parola «può» non deve essere interpretata nel senso di autorizzare contemporaneamente la prosecuzione della procedura e l’applicazione di impegni relativi ai
-prezzi, salvo quanto disposto dal paragrafo 4.
+prezzi, salvo quanto disposto dal par. 4.
 
-Acc. istituente l’OMC
+209
 
 0.632.20
+
+Tariffe doganali
 
 norma del presente Accordo e in conformità delle sue disposizioni, prendere provvedimenti d’urgenza che possono consistere nell’applicazione immediata di misure
 provvisorie, sulla base delle informazioni note più attendibili. In tali casi, possono
@@ -9382,8 +11114,8 @@ tutti i fornitori, oppure, se ciò non è possibile, di tutti i paesi interessat
 9.3 L’importo del dazio antidumping non può superare il margine di dumping fissato a norma dell’articolo 2.
 9.3.1 Nei casi in cui il dazio antidumping è applicato retroattivamente, la determinazione dell’obbligo tassativo di pagamento deve avvenire al più presto, di norma
 entro 12 mesi e comunque non oltre i 18 mesi dalla data dell’accertamento definitivo
-dell’importo del dazio antidumping da applicare90. Eventuali rimborsi devono essere
-effettuati con tempestività, di norma non oltre 90 giorni dalla determinazione
+dell’importo del dazio antidumping da applicare113. Eventuali rimborsi devono
+essere effettuati con tempestività, di norma non oltre 90 giorni dalla determinazione
 dell’obbligo tassativo di pagamento effettuata a norma del presente comma. Ove il
 rimborso non avvenga entro 90 giorni, le autorità devono comunque fornire, su
 richiesta, una spiegazione.
@@ -9392,17 +11124,16 @@ deve prevedere il tempestivo rimborso, su richiesta, dell’eventuale maggior im
 pagato rispetto al margine di dumping. Il rimborso di tale maggior importo corrisposto deve di norma avvenire entro 12 mesi e comunque non oltre i 18 mesi dalla data
 della richiesta di rimborso, debitamente documentata, presentata da un importatore
 
-90
+113
 
-Resta inteso che l’osservanza del termine indicato in questo comma e nel paragrafo 3,
-comma 2 può risultare impossibile se il prodotto in questione è sottoposto a procedimento
-di revisione giudiziaria.
+210
 
-183
+Resta inteso che l’osservanza del termine indicato in questo comma e nel par. 3, comma 2
+può risultare impossibile se il prodotto in questione è sottoposto a procedimento di revisione giudiziaria.
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 del prodotto soggetto al dazio antidumping. Il rimborso autorizzato deve di norma
 avvenire entro 90 giorni dalla suddetta decisione.
@@ -9443,13 +11174,12 @@ Membro importatore. Nel periodo in cui è in corso l’esame non sono applicati 
 antidumping sulle importazioni provenienti dagli esportatori o produttori in questione. Tuttavia, le autorità hanno facoltà di sospendere la valutazione e/o di richiedere garanzie volte ad assicurare la possibilità di riscuotere i dazi antidumping retroattivamente, a partire dalla data di avvio dell’esame, qualora tale esame accerti
 l’esistenza del dumping da parte dei produttori o degli esportatori in questione.
 
-184
-
-Acc. istituente l’OMC
-
-Art. 10
+211
 
 0.632.20
+Art. 10
+
+Tariffe doganali
 
 Retroattività
 
@@ -9493,11 +11223,11 @@ dal paragrafo 6, ad esempio sospendere la valutazione o procedere ad accertament
 se lo ritengono necessario per riscuotere i dazi antidumping in via retroattiva e se
 hanno elementi sufficienti per ritenere che sussistano le condizioni descritte in tale
 paragrafo.
-185
+212
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 10.8 Non possono essere riscossi dazi retroattivi a norma del paragrafo 6 sui prodotti destinati al consumo in data precedente a quella di apertura dell’inchiesta.
 Art. 11
@@ -9509,7 +11239,7 @@ neutralizzare il dumping che è causa del pregiudizio.
 11.2 Qualora vi siano motivi per farlo, le autorità riesaminano la necessità di tenere
 in essere il dazio agendo di propria iniziativa ovvero, trascorso un congruo periodo
 di tempo dall’imposizione del dazio antidumping definitivo, su richiesta di una parte
-interessata che motivi la necessità di tale riesame con dati precisi91. Le parti interessate hanno il diritto di richiedere alle autorità di esaminare se sia necessario mantenere il dazio per neutralizzare il dumping, se sussista la probabilità che il pregiudizio
+interessata che motivi la necessità di tale riesame con dati precisi114. Le parti interessate hanno il diritto di richiedere alle autorità di esaminare se sia necessario mantenere il dazio per neutralizzare il dumping, se sussista la probabilità che il pregiudizio
 continui o si ripeta una volta revocato il dazio, o entrambe le ipotesi. Qualora, a
 seguito del riesame a norma del presente paragrafo, le autorità accertino che il dazio
 antidumping non è più giustificato, esso viene soppresso immediatamente.
@@ -9521,7 +11251,7 @@ accertamento da parte delle autorità, nel corso di un riesame avviato prima di 
 data, di propria iniziativa o su richiesta debitamente motivata presentata, con un
 congruo anticipo rispetto a tale data, dall’industria nazionale o per conto della stessa,
 che l’eliminazione del dazio possa portare alla prosecuzione o alla reiterazione del
-dumping e del pregiudizio92. Il dazio può rimanere in vigore in attesa dell’esito del
+dumping e del pregiudizio115. Il dazio può rimanere in vigore in attesa dell’esito del
 riesame.
 11.4 All’eventuale riesame effettuato ai sensi del presente articolo si applicano le
 disposizioni dell’articolo 6 relative agli elementi di prova e alla procedura. Il riesame deve avvenire in tempi rapidi e concludersi di norma entro 12 mesi dalla data
@@ -9534,27 +11264,22 @@ Notifica pubblica e spiegazione delle decisioni
 12.1 Le autorità, ove siano convinte che gli elementi di prova addotti siano sufficienti a giustificare l’apertura di un’inchiesta antidumping a norma dell’articolo 5,
 ne danno notifica pubblica, oltre ad informarne il Membro o i Membri i cui prodotti
 
-91
-
-92
-
-186
+114
 
 La determinazione dell’obbligo tassativo di pagamento di dazi antidumping, secondo il
-disposto dell’articolo 9, paragrafo 3, non costituisce di per sé una revisione ai sensi del
-presente articolo.
-Nei casi in cui l’importo del dazio antidumping è applicato retroattivamente, qualora
-risulti dal più recente accertamento ai sensi dell’articolo 9, paragrafo 3, comma 1 che non
-è applicabile alcun dazio, tale constatazione non obbliga di per sé le autorità a revocare il
-dazio definitivo.
+disposto dell’art. 9, par. 3, non costituisce di per sé una revisione ai sensi del presente articolo.
+115 Nei casi in cui l’importo del dazio antidumping è applicato retroattivamente, qualora
+risulti dal più recente accertamento ai sensi dell’art. 9, par. 3, comma 1 che non è applicabile alcun dazio, tale constatazione non obbliga di per sé le autorità a revocare il dazio definitivo.
 
-Acc. istituente l’OMC
+213
 
 0.632.20
 
+Tariffe doganali
+
 sono oggetto dell’inchiesta, nonché le altre parti che, secondo quanto risulta alle
 autorità inquirenti, sono interessate all’inchiesta.
-12.1.1 La notifica pubblica dell’apertura di un’inchiesta deve contenere, o comunque rendere note con rapporto separato93, informazioni adeguate su quanto segue:
+12.1.1 La notifica pubblica dell’apertura di un’inchiesta deve contenere, o comunque rendere note con rapporto separato116, informazioni adeguate su quanto segue:
 i)
 
 nome del paese o paesi esportatori e del prodotto interessato;
@@ -9597,19 +11322,17 @@ iv) le considerazioni relative alla determinazione del pregiudizio ai sensi
 dell’articolo 3;
 v)
 
-93
+116
+
+214
 
 i motivi principali che hanno portato alla determinazione.
 
-Ove le informazioni e le spiegazioni previste dal presente articolo siano fornite con un
-rapporto separato, le autorità devono fare in modo che il rapporto sia di facile accesso al
-pubblico.
+Ove le informazioni e le spiegazioni previste dal presente art. siano fornite con un rapporto separato, le autorità devono fare in modo che il rapporto sia di facile accesso al pubblico.
 
-187
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 12.2.2 La pubblica notifica della conclusione o sospensione di un’inchiesta nel caso
 di accertamento dell’esistenza del dumping e di decisione di applicare un dazio definitivo o di accettare un impegno in materia di prezzi deve contenere, o comunque
@@ -9647,11 +11370,11 @@ effetti del presunto dumping sull’industria interessata del paese terzo, consi
 nel suo complesso; ciò significa che il pregiudizio non viene valutato solo in rapporto all’effetto del supposto dumping sulle esportazioni dell’industria interessata verso
 il paese importatore, o sul complesso delle esportazioni di tale industria.
 
-188
-
-Acc. istituente l’OMC
+215
 
 0.632.20
+
+Tariffe doganali
 
 14.4 La decisione di dar seguito o meno alla domanda spetta al paese importatore.
 Qualora il paese importatore decida di intraprendere l’azione antidumping, è lasciato
@@ -9690,17 +11413,18 @@ concordato.
 16.5 Ogni Membro deve notificare al Comitato a) le proprie autorità competenti per
 l’apertura e la conduzione delle inchieste di cui all’articolo 5, e b) le proprie procedure interne relative all’apertura e alla conduzione di tali inchieste.
 
-189
+216
 
-0.632.20
+Acc. istituente l’OMC
+
 Art. 17
 
-Tariffe doganali
+0.632.20
 
 Consultazioni e risoluzione delle controversie
 
 17.1 Salvo disposizioni contrarie del presente accordo, alle consultazioni e alla
-risoluzione delle controversie94 a norma del presente Accordo si applica l’intesa in
+risoluzione delle controversie117 a norma del presente Accordo si applica l’intesa in
 materia.
 17.2 Ogni Membro considera favorevolmente le dichiarazioni di un altro Membro
 in merito a questioni concernenti il funzionamento del presente Accordo, accogliendo la richiesta di consultazioni al riguardo.
@@ -9732,6 +11456,9 @@ fatti comunicati alle autorità del Membro importatore conformemente alle
 sue procedure interne.
 
 17.6 Nell’esaminare la vertenza di cui al paragrafo 5, il gruppo speciale:
+
+117
+
 i)
 
 valuta gli elementi di fatto per determinare se le autorità abbiano correttamente appurato i fatti e se la loro valutazione degli stessi sia stata imparziale
@@ -9744,15 +11471,13 @@ ii)
 interpreta le pertinenti disposizioni dell’Accordo secondo le abituali norme
 d’interpretazione di diritto pubblico internazionale. Ove appuri che la relativa disposizione dell’Accordo dia adito a più di una possibile interpreta-
 
-94
+All. 2
 
-190
-
-Allegato 2
-
-Acc. istituente l’OMC
+217
 
 0.632.20
+
+Tariffe doganali
 
 zione, il gruppo speciale giudica la misura presa dalle autorità conforme
 all’Accordo se basata su una di tali interpretazioni ammissibili.
@@ -9768,7 +11493,7 @@ Disposizioni finali
 
 18.1 Contro il dumping delle esportazioni di un altro Membro non possono essere
 prese misure particolari che non siano conformi alle disposizioni del GATT 1994,
-così come interpretato dal presente accordo95.
+così come interpretato dal presente accordo118.
 18.2 Non si possono formulare riserve nei confronti delle disposizioni del presente
 Accordo senza il consenso degli altri Membri.
 18.3 Fatto salvo il paragrafo 3, commi 1 e 2, le disposizioni del presente Accordo si
@@ -9786,31 +11511,31 @@ Membro in questione.
 18.5 Ogni Membro informa il Comitato circa le modifiche apportate alle sue leggi e
 regolamenti, nonché all’applicazione di tali leggi e regolamenti, che siano di pertinenza del presente Accordo.
 
-95
+118
+
+218
 
 Tale disposizione non osta ad alcuna azione intrapresa a titolo di altre disposizioni
 pertinenti del GATT 1994.
 
-191
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 18.6 Il Comitato procede all’esame annuo dell’applicazione e del funzionamento del
 presente Accordo, tenendo conto dei suoi obiettivi. Ogni anno il Comitato informa il
 Consiglio per gli scambi di merci circa gli sviluppi intervenuti nel periodo esaminato.
 18.7 Gli allegati al presente Accordo ne costituiscono parte integrante.
 
-192
-
-Acc. istituente l’OMC
+219
 
 0.632.20
-Allegato I
 
-Procedure per le inchieste sul posto a norma dell’articolo 6,
-paragrafo 7
+Tariffe doganali
+
+Allegato I
+Procedure per le inchieste sul posto a norma dell’articolo 6, paragrafo 7
+
 1. All’atto dell’apertura di un’inchiesta, le autorità dell’esportatore Membro e le
 imprese che risultano interessate devono essere informate dell’intenzione di svolgere
 inchieste sul posto.
@@ -9837,16 +11562,15 @@ informazioni già ottenute.
 esportatori Membri e di importanza fondamentale per il buon esito dell’inchiesta sul
 posto devono, nei limiti del possibile, ricevere risposta prima che avvenga la visita.
 
-193
+220
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 Allegato II
+Le migliori informazioni disponibili ai sensi dell’articolo 6, paragrafo 8
 
-Le migliori informazioni disponibili ai sensi dell’articolo 6,
-paragrafo 8
 1. Dopo l’apertura dell’inchiesta, le autorità inquirenti devono specificare al più presto e dettagliatamente le informazioni che ciascuna delle parti interessate deve fornire, nonché il modo in cui ogni parte interessata deve strutturare tali informazioni
 nella sua risposta. Le autorità devono inoltre assicurarsi che la parte interessata sia a
 conoscenza del fatto che, se le informazioni non sono fornite entro un termine ragionevole, le autorità sono libere di prendere le loro decisioni basandosi sui fatti disponibili, tra cui quelli indicati nella domanda di apertura dell’inchiesta, presentata
@@ -9870,14 +11594,15 @@ linguaggio informatico richiesti non viene considerata un serio impedimento all�
 sotto forma di materiale scritto o in qualunque altra forma gradita alle autorità.
 5. Anche se le informazioni fornite non sono complete sotto tutti gli aspetti, le autorità non possono per questo ignorarle, sempreché nel fornirle la parte interessata
 abbia fatto del suo meglio.
-6. In caso di non accettazione di informazioni o elementi di prova, la parte che li ha
-forniti deve essere immediatamente informata del motivo e avere la possibilità di
-194
 
-Acc. istituente l’OMC
+221
 
 0.632.20
 
+Tariffe doganali
+
+6. In caso di non accettazione di informazioni o elementi di prova, la parte che li ha
+forniti deve essere immediatamente informata del motivo e avere la possibilità di
 dare ulteriori spiegazioni entro un termine congruo, tenendo nel debito conto le scadenze dell’inchiesta. Ove le autorità ritengano tali spiegazioni non soddisfacenti, i
 motivi che hanno indotto al rifiuto delle informazioni o degli elementi di prova in
 questione devono essere indicati nelle eventuali decisioni pubblicate.
@@ -9892,12 +11617,11 @@ non collabora e in tal modo le autorità non giungono in possesso di informazion
 pertinenti, ciò può risolversi per la parte in questione in un esito meno favorevole
 che se avesse collaborato.
 
-195
+222
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
-
 Allegato 1A.9
 
 Accordo
@@ -9936,11 +11660,11 @@ Entrambi questi metodi presentano alcune difficoltà e, per tale motivo, l’imp
 ha il diritto, secondo quanto disposto dall’articolo 4, di scegliere l’ordine nel quale i
 due metodi saranno applicati.
 
-196
-
-Acc. istituente l’OMC
+223
 
 0.632.20
+
+Tariffe doganali
 
 4. L’articolo 7 enuncia il modo di determinare il valore in dogana nei casi in cui non
 sia possibile determinarlo in base alle disposizioni degli articoli precedenti.
@@ -9968,6 +11692,8 @@ effettivamente pagato o da pagare per le merci all’atto della vendita per l’
 8, a condizione che:
 a)
 
+224
+
 non esistano restrizioni in merito alla cessione o l’utilizzazione delle merci
 da parte del compratore, oltre alle restrizioni che
 i) sono imposte o richieste dalla legge o dalle autorità pubbliche del paese
@@ -9975,15 +11701,14 @@ d’importazione;
 ii) limitano l’area geografica nella quale le merci possono essere rivendute; oppure
 iii) non incidono sostanzialmente sul valore delle merci;
 
+Acc. istituente l’OMC
+
+0.632.20
+
 b)
 
 la vendita o il prezzo non siano subordinati a condizioni o prestazioni il cui
 valore non possa essere determinato in relazione alle merci da valutare;
-197
-
-0.632.20
-
-Tariffe doganali
 
 c)
 
@@ -10024,15 +11749,15 @@ in occasione di vendite a compratori collegati.
 
 c)
 
-198
-
 I criteri di cui al paragrafo 2, lettera b) devono essere utilizzati su iniziativa
 dell’importatore e soltanto a fini comparativi. Non possono essere stabiliti
 valori sostitutivi in applicazione del paragrafo 2, lettera b).
 
-Acc. istituente l’OMC
+225
 
 0.632.20
+
+Tariffe doganali
 
 Art. 2
 1. a)
@@ -10082,11 +11807,11 @@ elementi di prova documentati che ne dimostrino chiaramente la ragionevolezza ed
 2. Quando i costi e le spese di cui all’articolo 8, paragrafo 2 sono compresi nel
 valore di transazione, detto valore è rettificato per tener conto di eventuali differenze
 significative tra i costi e le spese concernenti, da un lato, le merci importate e,
-199
+226
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 dall’altro, le merci simili considerate, derivanti da differenze nelle distanze e nei
 modi di trasporto.
@@ -10124,11 +11849,11 @@ da valutare, e comunque entro 90 giorni dall’importazione.
 paese di importazione nello stato in cui sono importate, il valore in dogana si basa,
 su richiesta dell’importatore, sul prezzo unitario al quale, dopo l’ulteriore lavorazione o trasformazione, le merci importate vengono vendute nel quantitativo complessivo maggiore, a compratori nel paese d’importazione non collegati ai venditori,
 tenendo debitamente conto del valore aggiunto connesso alla lavorazione o alla trasformazione, nonché delle deduzioni di cui al paragrafo 1, lettera a).
-200
-
-Acc. istituente l’OMC
+227
 
 0.632.20
+
+Tariffe doganali
 
 Art. 6
 1. Il valore in dogana delle merci importate, a norma del presente articolo, si basa su
@@ -10192,11 +11917,11 @@ g)
 
 di valori arbitrari o fittizi.
 
-201
+228
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 3. Ove ne faccia richiesta, l’importatore sarà informato per iscritto del valore in
 dogana stabilito a norma del presente articolo, nonché del metodo utilizzato per
@@ -10253,12 +11978,11 @@ merci importate fino al porto o luogo d’importazione; e
 c)
 
 il costo dell’assicurazione.
-
-202
-
-Acc. istituente l’OMC
+229
 
 0.632.20
+
+Tariffe doganali
 
 3. Le aggiunte al prezzo effettivamente pagato o da pagare sono effettuate a norma
 del presente articolo esclusivamente sulla base di dati oggettivi e quantificabili.
@@ -10289,11 +12013,11 @@ Art. 12
 Le leggi, i regolamenti, nonché le decisioni giudiziarie ed amministrative di applicazione generale che danno effetto al presente Accordo saranno pubblicati dal paese
 d’importazione interessato conformemente all’articolo X del GATT 1994.
 
-203
+230
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Art. 13
 Ove, nel corso della determinazione del valore in dogana di merci importate, si
@@ -10344,11 +12068,11 @@ le espressioni «merci identiche» e «merci simili» non si applicano alle merc
 che incorporano o comportano, a seconda dei casi, lavori di progettazione e
 di studio, d’arte o di design, o piani e schizzi per i quali non sono state operate rettifiche a norma dell’articolo 8, paragrafo 1, lettera b), punto iv) poiché tali lavori sono stati eseguiti nel paese di importazione;
 
-204
-
-Acc. istituente l’OMC
+231
 
 0.632.20
+
+Tariffe doganali
 
 d)
 
@@ -10411,11 +12135,11 @@ Nulla di quanto contenuto nel presente Accordo sarà interpretato come inteso a
 limitare o contestare i diritti di una amministrazione doganale di accertare la veridicità o l’esattezza di ogni affermazione, documento o dichiarazione presentati ai fini
 della valutazione in dogana.
 
-205
+232
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Parte II
 Gestione dell’Accordo, consultazioni e risoluzione delle controversie
@@ -10444,7 +12168,7 @@ Consultazioni e risoluzione delle controversie
 
 1. Salvo quanto diversamente disposto nel presente articolo, alle consultazioni e alla
 composizione delle controversie a norma del presente Accordo si applica l’Intesa
-sulla risoluzione delle controversie.96
+sulla risoluzione delle controversie.119
 2. Nel caso in cui un Membro ritenga che un vantaggio ad esso derivante, direttamente o indirettamente, dal presente Accordo, risulti annullato o compromesso,
 ovvero che la realizzazione di uno degli obiettivi di detto Accordo risulti compromessa in conseguenza di azioni di un altro o di altri Membri, la parte in questione ha
 facoltà di richiedere che siano avviate consultazioni con l’altro o gli altri Membri,
@@ -10459,15 +12183,15 @@ all’esame di questioni che richiedono una valutazione tecnica. Il gruppo speci
 definirà il mandato del Comitato tecnico in relazione a quella particolare controversia e fisserà una scadenza per la presentazione del rapporto del Comitato tecnico, sul
 quale si dovrà basare nell’esame della questione. Nel caso in cui il Comitato tecnico
 
-96
+119
 
-206
+All. 2
 
-Allegato 2
-
-Acc. istituente l’OMC
+233
 
 0.632.20
+
+Tariffe doganali
 
 non sia in grado di raggiungere il consenso su una questione ad esso deferita a
 norma del presente paragrafo, il gruppo speciale dovrà offrire alle parti interessate
@@ -10482,10 +12206,11 @@ Trattamento speciale e differenziato
 Art. 20
 1. I paesi in via di sviluppo Membri che non sono parti contraenti dell’Accordo
 sull’applicazione dell’articolo VII dell’Accordo generale sulle tariffe doganali e sul
-commercio stipulato il 12 aprile 197997, possono differire l’applicazione delle disposizioni del presente Accordo per un periodo non superiore a cinque anni a decorrere
-dalla data di entrata in vigore dell’Accordo OMC nei loro confronti. I paesi in via di
-sviluppo Membri che opteranno per l’applicazione differita del presente accordo
-dovranno effettuare una notifica in tal senso al Direttore generale dell’OMC.
+commercio stipulato il 12 aprile 1979120, possono differire l’applicazione delle
+disposizioni del presente Accordo per un periodo non superiore a cinque anni a
+decorrere dalla data di entrata in vigore dell’Accordo OMC nei loro confronti. I
+paesi in via di sviluppo Membri che opteranno per l’applicazione differita del presente accordo dovranno effettuare una notifica in tal senso al Direttore generale
+dell’OMC.
 2. Oltre a quanto disposto dal paragrafo 1, i paesi in via di sviluppo Membri che non
 sono parti contraenti dell’Accordo sull’applicazione dell’articolo VII dell’Accordo
 generale sulle tariffe doganali e sul commercio stipulato il 12 aprile 1979, possono
@@ -10500,15 +12225,15 @@ personale, assistenza nell’elaborazione di misure di attuazione, accesso alle 
 informazione sulla metodologia in materia di determinazione del valore in dogana,
 nonché consulenze sull’applicazione delle disposizioni del presente Accordo.
 
-97
+120
+
+234
 
 RS 0.632.231.3
 
-207
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Parte IV
 Disposizioni finali
@@ -10541,14 +12266,15 @@ Le funzioni di segreteria del presente Accordo sono svolte dal Segretariato
 dell’OMC, salvo per quanto concerne le attribuzioni specificamente conferite al Comitato tecnico, per il quale le funzioni di segreteria sono espletate dal Segretariato
 del CCD.
 
-208
-
-Acc. istituente l’OMC
+235
 
 0.632.20
-Allegato I
 
+Tariffe doganali
+
+Allegato I
 Note interpretative
+
 Nota generale
 Ordine di applicazione dei metodi di valutazione
 1. Gli articoli da 1 a 7 incluso definiscono come determinare a norma del presente
@@ -10566,6 +12292,7 @@ seguito risulta impossibile determinare il valore in dogana in base alle disposi
 dell’articolo 6, la determinazione deve avvenire applicando, se possibile, le disposizioni dell’articolo 5.
 4. Quando non può essere determinato a norma di uno degli articoli da 1 a 6 incluso,
 il valore in dogana deve essere stabilito applicando le disposizioni dell’articolo 7.
+
 Applicazione di principi di contabilità generalmente ammessi
 1. Per «principi di contabilità generalmente ammessi» si intendono quelli che sono
 oggetto in un paese, e in un momento determinato, di un consenso riconosciuto o di
@@ -10577,17 +12304,18 @@ modo, e quali siano i rendiconti finanziari da preparare. Tali norme possono con
 procedure particolareggiate.
 2. Ai fini del presente Accordo, l’amministrazione doganale di ciascun Membro utilizza le informazioni raccolte in modo compatibile con i principi di contabilità generalmente ammessi nel paese di riferimento per l’articolo in questione. Ad esempio, la
 determinazione degli utili e delle spese generali correnti ai sensi dell’articolo 5, sarà
-effettuata in base ad informazioni raccolte compatibilmente con i principi di contabilità generalmente ammessi nel paese di importazione. Per contro, la determinazione degli utili e delle spese generali correnti ai sensi dell’articolo 6, avverrà in
-base alle informazioni raccolte compatibilmente con i principi di contabilità gene209
+effettuata in base ad informazioni raccolte compatibilmente con i principi di contabilità generalmente ammessi nel paese di importazione. Per contro, la determina236
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-ralmente ammessi nel paese di produzione. Altro esempio: la determinazione di un
+zione degli utili e delle spese generali correnti ai sensi dell’articolo 6, avverrà in
+base alle informazioni raccolte compatibilmente con i principi di contabilità generalmente ammessi nel paese di produzione. Altro esempio: la determinazione di un
 elemento contemplato dall’articolo 8, paragrafo 1, lettera b), punto ii), compiuta nel
 paese di importazione, sarà effettuata utilizzando le informazioni compatibilmente
 con i principi di contabilità generalmente ammessi nel paese in questione.
+
 Nota relativa all’articolo 1
 Prezzo effettivamente pagato o da pagare
 1. Il prezzo effettivamente pagato o da pagare è l’importo totale versato o da versare
@@ -10618,23 +12346,24 @@ diritti e imposte applicati nel paese di importazione.
 importate. Non rientrano pertanto nel valore in dogana i trasferimenti di dividendi o
 altri pagamenti effettuati dal compratore a favore del venditore che non si riferiscono
 alle merci importate.
+
 Paragrafo 1, lettera a), punto iii)
 Tra le restrizioni che non renderebbero inaccettabile un prezzo effettivamente pagato
 o da pagare, figurano quelle che non incidono sostanzialmente sul valore delle
 merci. Un esempio può essere il caso in cui un venditore chieda ad un compratore di
 automobili di non rivenderle, né esporle prima di una determinata data, che corrisponde al momento dell’immissione sul mercato dei modelli dell’anno.
+
+237
+
+0.632.20
+
+Tariffe doganali
+
 Paragrafo 1, lettera b)
 1. Se la vendita o il prezzo sono soggetti a condizioni o a prestazioni il cui valore,
 nel caso delle merci da valutare, non può essere determinato, il valore di transazione
 non sarà accettabile ai fini doganali. Seguono alcuni esempi di situazioni di questo
 tipo:
-
-210
-
-Acc. istituente l’OMC
-
-0.632.20
-
 a)
 
 il venditore fissa il prezzo delle merci importate subordinandolo alla condizione che il compratore acquisti anche determinate quantità di altre merci;
@@ -10655,6 +12384,7 @@ una determinata quantità di prodotti finiti.
 Ad esempio, il fatto che il compratore fornisca lavori di progettazione o piani effettuati nel paese di importazione non comporta il rifiuto del valore di transazione ai
 fini dell’articolo 1. Analogamente, se il compratore intraprende per conto proprio,
 anche nel quadro di un accordo con il venditore, attività inerenti alla commercializzazione delle merci importate, nel valore in dogana non rientra il valore di tali attività, che non comportano il rifiuto del valore di transazione.
+
 Paragrafo 2
 1. I paragrafi 2, lettera a) e 2 lettera b) prevedono mezzi diversi per stabilire l’accettabilità di un valore di transazione.
 2. Il paragrafo 2, lettera a) prevede che, nel caso in cui il compratore e il venditore
@@ -10669,17 +12399,16 @@ possesso di informazioni particolareggiate concernenti il compratore e il vendit
 ed essere già certa, sulla base di tale verifica o di tali informazioni, che il legame non
 ha influito sul prezzo.
 3. Quando l’amministrazione doganale non è in grado di accettare il valore di transazione senza complemento di indagine, essa dovrebbe dare all’importatore la possibilità di fornire tutte le informazioni particolareggiate che potrebbero essere necessarie per consentirle di esaminare le circostanze della vendita. A questo riguardo,
-l’amministrazione doganale dovrebbe essere disposta ad esaminare gli aspetti pertinenti della transazione, ivi compreso il modo in cui il compratore e il venditore
-organizzano i loro rapporti commerciali e le modalità secondo le quali è stato deciso
-il prezzo in questione, allo scopo di determinare se il legame tra le parti abbia influito sul prezzo. Se è possibile provare che il compratore e il venditore, benché collegati ai sensi dell’articolo 15, commerciano tra loro come se non lo fossero, ciò vale
-come dimostrazione del fatto che il legame non ha influito sul prezzo. Ad esempio,
+l’amministrazione doganale dovrebbe essere disposta ad esaminare gli aspetti perti238
 
-211
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
+nenti della transazione, ivi compreso il modo in cui il compratore e il venditore
+organizzano i loro rapporti commerciali e le modalità secondo le quali è stato deciso
+il prezzo in questione, allo scopo di determinare se il legame tra le parti abbia influito sul prezzo. Se è possibile provare che il compratore e il venditore, benché collegati ai sensi dell’articolo 15, commerciano tra loro come se non lo fossero, ciò vale
+come dimostrazione del fatto che il legame non ha influito sul prezzo. Ad esempio,
 se il prezzo fosse stabilito secondo modalità compatibili con le normali prassi di
 determinazione dei prezzi nel settore produttivo in questione, o secondo le modalità
 in base alle quali il venditore stabilisce i prezzi per la vendita a compratori non
@@ -10699,6 +12428,7 @@ approfondite, che è soddisfatto uno dei criteri previsti al paragrafo 2, letter
 non avrà motivo di esigere dall’importatore che ne apporti la prova. Nel paragrafo 2,
 lettera b), con l’espressione «compratori non collegati» si intendono compratori che
 non sono collegati al venditore in nessun caso particolare.
+
 Paragrafo 2, lettera b)
 Per determinare se un valore sia «estremamente vicino» ad un altro valore è necessario prendere in considerazione vari elementi. Si tratta, in particolare, della natura
 delle merci importate, della natura del settore produttivo considerato, della stagione
@@ -10710,9 +12440,17 @@ Ad esempio, nel determinare se il valore di transazione sia estremamente vicino 
 valori di riferimento indicati all’articolo 1, paragrafo 2, lettera b), una piccola differenza di valore potrebbe risultare inaccettabile in un caso riguardante un determinato
 tipo di merce, mentre una differenza rilevante potrebbe risultare accettabile in un
 caso concernente un altro tipo di merce.
+
 Nota relativa all’articolo 2
 1. Nell’applicare l’articolo 2, l’amministrazione doganale si riferirà, ogni volta che
 sarà possibile, ad una vendita di merci identiche effettuata allo stesso livello commerciale e sostanzialmente della stessa quantità della vendita delle merci da valutare.
+
+239
+
+0.632.20
+
+Tariffe doganali
+
 In mancanza di tali vendite, sarà possibile riferirsi a una vendita di merci identiche
 che avvenga in una qualsiasi delle tre circostanze seguenti:
 a)
@@ -10723,13 +12461,7 @@ b)
 
 vendita ad un livello commerciale differente, ma riguardante quantità sostanzialmente uguali; oppure
 
-212
-
-Acc. istituente l’OMC
-
 c)
-
-0.632.20
 
 vendita ad un livello commerciale differente e riguardante quantità differenti.
 
@@ -10767,6 +12499,7 @@ che una vendita di 10 unità abbia avuto luogo purché si sia stabilito, a segui
 vendite di quantità differenti, che il listino prezzi è veritiero ed effettivo. Tuttavia, in
 mancanza di un criterio obiettivo di questo tipo, la determinazione del valore in
 dogana secondo le disposizioni dell’articolo 2 non è adeguata.
+
 Nota relativa all’articolo 3
 1. Nell’applicare l’articolo 3, l’amministrazione doganale si riferirà, ogni volta che
 sarà possibile, ad una vendita di merci simili effettuata allo stesso livello commerciale e sostanzialmente nelle stesse quantità della vendita delle merci da valutare. In
@@ -10780,19 +12513,18 @@ b)
 
 vendita ad un livello commerciale differente, ma riguardante quantità sostanzialmente uguali; oppure
 
+240
+
+Acc. istituente l’OMC
+
 c)
+
+0.632.20
 
 vendita ad un livello commerciale differente e riguardante quantità differenti.
 
 2. Ove si individui una vendita che rispecchi una qualsiasi delle tre circostanze
 sopra citate, saranno apportate rettifiche per tener conto, a seconda del caso:
-
-213
-
-0.632.20
-
-Tariffe doganali
-
 a)
 
 unicamente del fattore quantità;
@@ -10824,11 +12556,19 @@ applicabile ad una vendita di 10 unità. A questo proposito, non è necessario c
 vendita di 10 unità abbia avuto luogo purché si sia stabilito, a seguito di vendite di
 quantità differenti, che il listino prezzi è veritiero ed effettivo. Tuttavia, in mancanza
 di un criterio obiettivo di questo tipo, la determinazione del valore in dogana secondo le disposizioni dell’articolo 3 non è adeguata.
+
 Nota relativa all’articolo 5
 1. Con l’espressione «prezzo unitario corrispondente alle vendite... nel quantitativo
 complessivo maggiore» s’intende il prezzo al quale viene venduto il maggior numero di unità in occasione di vendite a soggetti non collegati alle persone da cui acquistano le merci in questione, al primo livello commerciale successivo all’importazione al quale si effettuano tali vendite.
 2. Per fare un esempio, alcune merci sono vendute sulla base di un listino prezzi che
 prevede prezzi unitari favorevoli per acquisti in quantità piuttosto elevate.
+
+241
+
+0.632.20
+
+Tariffe doganali
+
 Quantità per vendita
 
 Prezzo unitario
@@ -10846,28 +12586,27 @@ prezzo
 65
 
 11-25 unità
-più di 25 unità
 
 95
+
+più di 25 unità
+
 90
 
-10 vendite di 5 unità
-5 vendite di 3 unità
+10 vendite
+di 5 unità
+5 vendite
+di 3 unità
 5 vendite di 11 unità
-1 vendita di 30 unità
-1 vendita di 50 unità
+1 vendita
+di 30 unità
+1 vendita
+di 50 unità
 
 55
 80
 
 Il numero più elevato di unità vendute ad un determinato prezzo è 80; di conseguenza, il prezzo unitario corrispondente al quantitativo complessivo maggiore è 90.
-
-214
-
-0.632.20
-
-Acc. istituente l’OMC
-
 3. Per fare un altro esempio, si considerino due diverse vendite. Nel primo caso,
 500 unità sono vendute al prezzo di 95 unità monetarie ciascuna. Nel secondo caso,
 400 unità vengono vendute al prezzo di 90 unità monetarie ciascuna. In questo
@@ -10879,6 +12618,8 @@ prezzi differenti.
 a)
 
 b)
+
+242
 
 Vendite
 Quantità per vendita
@@ -10916,6 +12657,10 @@ Prezzo unitario
 100
 105
 
+Acc. istituente l’OMC
+
+0.632.20
+
 In questo esempio, il numero più elevato di unità vendute ad un determinato prezzo
 è 65; di conseguenza, il prezzo unitario corrispondente al quantitativo complessivo
 maggiore è 90.
@@ -10928,12 +12673,6 @@ dovrebbero essere considerati come un’unica entità. La cifra considerata ai f
 tale deduzione dovrebbe essere determinata in base alle informazioni fornite dall’importatore o a suo nome, a meno che le cifre dell’importatore siano incompatibili con
 quelle normalmente corrispondenti alle vendite nel paese di importazione di merci
 importate della stessa categoria o dello stesso tipo. In questo caso, l’importo da considerare per gli utili e le spese generali può basarsi su informazioni pertinenti, diverse da quelle fornite dall’importatore o a suo nome.
-215
-
-0.632.20
-
-Tariffe doganali
-
 7. Le «spese generali» comprendono i costi diretti e indiretti della commercializzazione delle merci in questione.
 8. Le imposte locali da pagare a seguito della vendita delle merci per le quali non è
 ammessa la deduzione ai sensi delle disposizioni dell’articolo 5, paragrafo 1, lettera
@@ -10956,13 +12695,20 @@ trasformazione si devono basare su dati oggettivi e quantificabili relativi al c
 tale lavoro. I calcoli vengono effettuati in base a formule, prescrizioni e metodi di
 interpretazione ammessi nel settore di produzione, nonché ad altre pratiche del settore.
 12. È riconosciuto che il metodo di valutazione previsto dall’articolo 5, paragrafo 2
-non sarebbe di norma applicabile qualora, in seguito a una lavorazione o a una trasformazione successiva, le merci importate avessero perso la loro identità. Tuttavia,
+non sarebbe di norma applicabile qualora, in seguito a una lavorazione o a una tra243
+
+0.632.20
+
+Tariffe doganali
+
+sformazione successiva, le merci importate avessero perso la loro identità. Tuttavia,
 vi possono essere casi in cui, benché le merci importate abbiano perso la loro identità, il valore aggiunto per effetto della lavorazione o della trasformazione può essere
 determinato con precisione e senza eccessiva difficoltà. Viceversa, possono anche
 verificarsi casi nei quali le merci importate conservano la loro identità, ma costituiscono un elemento talmente secondario nell’ambito delle merci vendute nel paese di
 importazione che il ricorso a questo metodo di valutazione non sarebbe giustificato.
 Alla luce delle considerazioni che precedono, le situazioni di questo tipo devono
 essere considerate caso per caso.
+
 Nota relativa all’articolo 6
 1. Di norma, il valore in dogana è determinato, ai sensi del presente Accordo, in
 base ad informazioni immediatamente disponibili nel paese d’importazione. Tuttavia, al fine di determinare un valore calcolato, potrà essere necessario esaminare i
@@ -10970,13 +12716,6 @@ costi di produzione delle merci da valutare, nonché altre informazioni che dovr
 essere ottenute al di fuori del paese d’importazione. Inoltre, nella maggior parte dei
 casi, il produttore delle merci non sarà assoggettato alla giurisdizione delle autorità
 del paese di importazione. Il ricorso al metodo del valore calcolato sarà, in generale,
-
-216
-
-Acc. istituente l’OMC
-
-0.632.20
-
 limitato ai casi nei quali compratore e venditore sono collegati e nei quali il produttore è disposto a comunicare alle autorità del paese di importazione i dati necessari
 relativi alla determinazione dei costi, nonché ad agevolare ogni ulteriore verifica che
 possa risultare necessaria.
@@ -10997,6 +12736,12 @@ delle merci da valutare, effettuate da produttori del paese d’esportazione per
 l’esportazione nel paese d’importazione.
 5. Occorre notare a questo proposito che «l’importo per gli utili e le spese generali»
 deve considerarsi come un’unica entità. Ne deriva che, se in un caso particolare
+244
+
+Acc. istituente l’OMC
+
+0.632.20
+
 l’utile del produttore è esiguo e le sue spese generali elevate, il suo utile e le sue
 spese generali considerati nel loro insieme possono essere comunque compatibili
 con quelli normalmente corrispondenti alle vendite di merci della stessa categoria o
@@ -11009,13 +12754,7 @@ loro prezzi a causa di una diminuzione imprevista della domanda, o ancora nel ca
 in cui essi vendessero merci per completare una gamma di merci prodotte nel paese
 d’importazione, accontentandosi di un utile esiguo per salvaguardare la loro competitività. Quando le cifre relative agli utili e alle spese generali fornite dal produttore
 non sono compatibili con quelle normalmente corrispondenti alle vendite di merci
-della stessa categoria o dello stesso tipo delle merci da valutare, effettuate da pro217
-
-0.632.20
-
-Tariffe doganali
-
-duttori del paese d’esportazione per l’esportazione nel paese d’importazione, l’importo degli utili e delle spese generali potrà basarsi su informazioni pertinenti diverse da quelle fornite dal produttore delle merci o a suo nome.
+della stessa categoria o dello stesso tipo delle merci da valutare, effettuate da produttori del paese d’esportazione per l’esportazione nel paese d’importazione, l’importo degli utili e delle spese generali potrà basarsi su informazioni pertinenti diverse da quelle fornite dal produttore delle merci o a suo nome.
 6. Quando, per determinare un valore calcolato, vengano utilizzate informazioni
 diverse da quelle fornite dal produttore o a suo nome, le autorità del paese
 d’importazione comunicheranno all’importatore, qualora questi ne faccia richiesta,
@@ -11032,11 +12771,18 @@ dovrebbe procedere ad un esame delle vendite per l’esportazione, destinate al 
 d’importazione, del gruppo, o gamma, di merci più limitato comprendente le merci
 da valutare, per le quali possono essere fornite le necessarie informazioni. Ai fini
 dell’articolo 6, le «merci della stessa categoria o dello stesso tipo» debbono provenire dallo stesso paese delle merci da valutare.
+
 Nota relativa all’articolo 7
 1. I valori in dogana determinati a norma dell’articolo 7 dovrebbero, nella maggior
 misura possibile, basarsi su valori in dogana determinati in precedenza.
 2. I metodi di valutazione da utilizzare a norma dell’articolo 7 dovrebbero essere
 quelli definiti agli articoli da 1 a 6 incluso; tuttavia una ragionevole elasticità
+245
+
+0.632.20
+
+Tariffe doganali
+
 nell’applicazione di tali metodi risulterebbe conforme agli obiettivi e alle disposizioni dell’articolo 7.
 3. Seguono alcuni esempi intesi ad illustrare che cosa debba intendersi per ragionevole elasticità:
 a)
@@ -11053,13 +12799,7 @@ valutare potrebbe essere interpretata con elasticità; merci importate simili
 prodotte in un paese diverso da quello di esportazione delle merci da valutare potrebbero fornire la base per la valutazione in dogana; si potrebbero utilizzare valori in dogana di merci importate simili già determinati a norma
 degli articoli 5 o 6;
 
-218
-
-Acc. istituente l’OMC
-
 c)
-
-0.632.20
 
 metodo deduttivo: la prescrizione in base alla quale le merci dovranno essere
 state vendute «nello stato in cui sono importate», di cui all’articolo 5, paragrafo 1, lettera a) potrebbe essere interpretata con elasticità; il termine di
@@ -11070,6 +12810,7 @@ Paragrafo 1, lettera a), punto i)
 Per «commissioni d’acquisto» si intendono le somme versate da un importatore al
 suo agente per il servizio da questi fornito nel rappresentarlo all’estero per l’acquisto
 delle merci da valutare.
+
 Paragrafo 1, lettera b), punto ii)
 1. Due considerazioni intervengono nell’attribuzione degli elementi precisati
 all’articolo 8, paragrafo 1, lettera b), punto ii) alle merci importate, e cioè il valore
@@ -11080,6 +12821,13 @@ determinato costo da un venditore al quale non è collegato, detto costo rappres
 valore dell’elemento. Se l’elemento è stato prodotto dall’importatore o da una persona ad esso collegata, il suo valore è dato dal costo di produzione. Se l’elemento è
 stato utilizzato in precedenza dall’importatore, a prescindere dal fatto che questi
 l’abbia acquistato o prodotto, il costo iniziale di acquisto o di produzione dovrebbe
+
+246
+
+Acc. istituente l’OMC
+
+0.632.20
+
 essere ridotto per tener conto di detto utilizzo nella determinazione del valore
 dell’elemento.
 3. Una volta determinato, il valore dell’elemento dev’essere attribuito alle merci
@@ -11093,15 +12841,10 @@ attribuzione utilizzato dipenderà dalla documentazione fornita dall’importato
 produttore uno stampo da utilizzare per la produzione delle merci da importare e che
 concluda con lo stesso un contratto di acquisto di 10i000 unità. Al momento dell’arrivo del primo invio, di 1000 unità, il produttore ha già fabbricato 4000 unità. L’importatore può chiedere all’amministrazione doganale di attribuire il valore dello
 stampo a 1000, 4000 o 10i000 unità.
+
 Paragrafo 1, lettera b), punto iv)
 1. I valori da aggiungere per gli elementi specificati all’articolo 8, paragrafo 1, lettera b), punto iv), dovrebbero basarsi su dati oggettivi e quantificabili. Al fine di
 ridurre al minimo, per l’importatore e per l’amministrazione doganale, il lavoro connesso con la determinazione dei valori da aggiungere, sarebbe opportuno utilizzare,
-219
-
-0.632.20
-
-Tariffe doganali
-
 nella misura del possibile, i dati immediatamente disponibili nel sistema di scritture
 commerciali del compratore.
 2. Per gli elementi forniti dal compratore e da questi acquistati o noleggiati, il valore
@@ -11121,11 +12864,19 @@ attribuirli a prodotti specifici. In tal caso, sarebbe possibile operare, a norm
 totale dei costi del centro di progettazione all’intera produzione che beneficia dei
 servizi del centro stesso e aggiungendo i costi così attribuiti al prezzo delle merci
 importate in funzione del numero di unità.
+
+247
+
+0.632.20
+
+Tariffe doganali
+
 6. Eventuali variazioni rispetto alle circostanze sopra citate richiederanno naturalmente la valutazione di fattori diversi per la determinazione del metodo di attribuzione più appropriato.
 7. Nei casi in cui la produzione dell’elemento in questione coinvolga un certo
 numero di paesi e avvenga nell’arco di un determinato periodo di tempo, la rettifica
 dovrebbe essere limitata al valore effettivamente aggiunto a tale elemento al di fuori
 del paese d’importazione.
+
 Paragrafo 1, lettera c)
 1. I corrispettivi e i diritti di licenza di cui all’articolo 8, paragrafo 1, lettera c) possono comprendere tra l’altro i pagamenti effettuati per brevetti, marchi di fabbrica o
 di commercio e diritti di riproduzione. Tuttavia, in occasione della determinazione
@@ -11136,14 +12887,9 @@ pagare per le merci importate.
 di rivendita delle merci importate non saranno aggiunti al prezzo effettivamente pagato o da pagare per le merci importate, se questi pagamenti non costituiscono una
 condizione della vendita per l’esportazione nel paese d’importazione delle merci
 importate.
+
 Paragrafo 3
 In mancanza di dati oggettivi e quantificabili sugli elementi da aggiungere conformemente alle disposizioni dell’articolo 8, il valore di transazione non può essere
-220
-
-Acc. istituente l’OMC
-
-0.632.20
-
 determinato applicando le disposizioni dell’articolo 1. A titolo illustrativo di quanto
 precede: un corrispettivo viene versato sulla base del prezzo di vendita nel paese
 d’importazione di un litro di un determinato prodotto, importato al kg e trasformato
@@ -11155,12 +12901,20 @@ del corrispettivo non possa essere distinto da speciali accordi finanziari concl
 il compratore e il venditore) sarebbe inappropriato cercare di aggiungere un elemento corrispondente a detto corrispettivo. Tuttavia, se l’importo del corrispettivo si
 basa unicamente sulle merci importate e può essere facilmente quantificato, si può
 apportare un’aggiunta al prezzo effettivamente pagato o da pagare.
+
 Nota relativa all’articolo 9
 Ai fini dell’articolo 9, il «momento dell’importazione» può essere quello della
 dichiarazione in dogana.
+
 Nota relativa all’articolo 11
 1. L’articolo 11 conferisce all’importatore un diritto di appello nei confronti di una
 determinazione del valore effettuata dall’amministrazione doganale a proposito delle
+248
+
+Acc. istituente l’OMC
+
+0.632.20
+
 merci da valutare. Dapprima si potrà ricorrere ad un’autorità superiore dell’amministrazione doganale, ma l’importatore avrà il diritto, in ultima istanza, di interporre
 appello dinanzi agli organi giudiziari.
 2. «Non comportante alcuna penalità» significa che l’importatore non sarà passibile
@@ -11169,24 +12923,26 @@ diritto di appello. Le normali spese giudiziarie e gli onorari degli avvocati no
 saranno considerati un’ammenda.
 3. Tuttavia, nessuna delle disposizioni dell’articolo 11 impedirà ad un Membro di
 esigere che i dazi doganali stabiliti siano integralmente pagati prima dell’interposizione dell’appello.
+
 Nota relativa all’articolo 15
 Paragrafo 4
 Ai fini dell’articolo 15, il termine «persone» si applica, se del caso, ad una persona
 giuridica.
+
 Paragrafo 4, lettera e)
 Ai fini del presente accordo, si ritiene che una persona controlli un’altra, ove la
 prima sia in grado di esercitare, di diritto o di fatto, un potere di costrizione o di
 orientamento sulla seconda.
 
-221
+249
 
 0.632.20
 
 Tariffe doganali
 
 Allegato II
-
 Comitato tecnico per la valutazione in dogana
+
 1. Conformemente all’articolo 18 del presente Accordo, il Comitato tecnico sarà
 istituito sotto gli auspici del CCD allo scopo di garantire, a livello tecnico, l’uniformità di interpretazione e di applicazione del presente Accordo.
 2. Le attribuzioni del Comitato tecnico saranno le seguenti:
@@ -11236,19 +12992,18 @@ scadenza specifica per il ricevimento di un rapporto del Comitato tecnico, il qu
 dovrà provvedere a fornire il rapporto entro tale scadenza.
 4. Nello svolgimento della sua attività, il Comitato tecnico sarà opportunamente
 assistito dal segretariato del CCD.
+
 Rappresentanza
 5. Ciascun Membro avrà il diritto di essere rappresentato nel Comitato tecnico e
 potrà designare un delegato e uno o più supplenti per rappresentarlo nel Comitato
-tecnico. Ogni Membro così rappresentato nel Comitato tecnico è qui di seguito
-denominato «membro del Comitato tecnico». I rappresentanti dei membri del Comi-
-
-222
+250
 
 Acc. istituente l’OMC
 
 0.632.20
 
-tato tecnico potranno avvalersi dell’opera di consulenti. Il Segretariato dell’OMC
+tecnico. Ogni Membro così rappresentato nel Comitato tecnico è qui di seguito
+denominato «membro del Comitato tecnico». I rappresentanti dei membri del Comitato tecnico potranno avvalersi dell’opera di consulenti. Il Segretariato dell’OMC
 potrà anch’esso assistere alle riunioni del Comitato in qualità di osservatore.
 6. I membri del CCD che non sono Membri dell’OMC potranno farsi rappresentare
 alle riunioni del Comitato tecnico da un delegato e uno o più supplenti. Tali rappresentanti assisteranno come osservatori alle riunioni del Comitato tecnico.
@@ -11259,6 +13014,7 @@ nonché rappresentanti di organizzazioni governative e professionali internazion
 ad assistere in qualità di osservatori alle riunioni del Comitato tecnico.
 8. Le designazioni dei delegati, dei supplenti e dei consulenti chiamati a partecipare
 alle riunioni del Comitato tecnico saranno trasmesse al segretario generale.
+
 Riunioni del Comitato tecnico
 9. Il Comitato tecnico si riunirà quando sarà necessario, e comunque almeno due
 volte l’anno. La data di ciascuna riunione sarà fissata dal Comitato tecnico nella sessione precedente. La data della riunione potrà essere modificata sia su richiesta di un
@@ -11271,6 +13027,7 @@ del presente Accordo.
 decisione contraria.
 11. Fatta eccezione per i casi urgenti, il segretario generale informerà almeno
 30 giorni prima della data di apertura di ciascuna sessione tutti i membri del Comitato tecnico, nonché i partecipanti di cui ai paragrafi 6 e 7.
+
 Ordine del giorno
 12. Il segretario generale redigerà un ordine del giorno provvisorio per ciascuna sessione e lo comunicherà ai membri del Comitato tecnico ed ai partecipanti di cui ai
 paragrafi 6 e 7, almeno 30 giorni prima della sessione, fatta eccezione per i casi
@@ -11280,18 +13037,17 @@ presidente su sua iniziativa, nonché tutti i punti la cui iscrizione sia stata 
 segretario generale, dal Comitato o da un membro del Comitato tecnico.
 13. Il Comitato tecnico adotterà il proprio ordine del giorno in apertura di ciascuna
 sessione. Nel corso della stessa, l’ordine del giorno potrà essere modificato in qualsiasi momento dal Comitato tecnico.
-Cariche e regolamento interno
-14. Il Comitato tecnico elegge tra i delegati dei suoi membri un presidente e uno o
-più vicepresidenti. Il mandato del presidente e dei vicepresidenti ha la durata di un
-anno. Il presidente e i vicepresidenti uscenti sono rieleggibili. Il mandato di un pre-
 
-223
+251
 
 0.632.20
 
 Tariffe doganali
 
-sidente, o vicepresidente, che non rappresenta più un membro del Comitato tecnico
+Cariche e regolamento interno
+14. Il Comitato tecnico elegge tra i delegati dei suoi membri un presidente e uno o
+più vicepresidenti. Il mandato del presidente e dei vicepresidenti ha la durata di un
+anno. Il presidente e i vicepresidenti uscenti sono rieleggibili. Il mandato di un presidente, o vicepresidente, che non rappresenta più un membro del Comitato tecnico
 cessa automaticamente.
 15. In caso di assenza del presidente ad una riunione, o a parte della stessa, un vicepresidente assumerà la presidenza, con gli stessi poteri e gli stessi doveri del presidente.
 16. Il presidente della riunione parteciperà ai lavori del Comitato tecnico in qualità
@@ -11303,6 +13059,7 @@ discussione su qualsivoglia questione. In questo caso, il presidente prenderà u
 decisione immediata. In caso di contestazione nei confronti di tale decisione, il presidente la metterà ai voti. Se non viene respinta, la decisione verrà mantenuta tale e
 quale.
 19. Il segretario generale, o i funzionari del segretariato designati dallo stesso segretario, svolgeranno le funzioni di segreteria nelle riunioni del Comitato tecnico.
+
 Quorum e scrutini
 20. Il quorum sarà costituito dai rappresentanti della maggioranza semplice dei
 membri del Comitato tecnico.
@@ -11316,29 +13073,33 @@ speciale, le decisioni del Comitato tecnico saranno prese per accordo unanime. O
 non raggiunga un accordo al suo interno su una questione presentata da un gruppo
 speciale, il Comitato tecnico fornirà un rapporto dettagliato dei fatti in questione in
 cui siano indicate le opinioni dei membri.
+
 Lingue e documenti
-22. Le lingue ufficiali del Comitato tecnico saranno il francese, l’inglese e lo spagnolo. Gli interventi o le dichiarazioni pronunciati in una di queste tre lingue saranno immediatamente tradotti nelle altre lingue ufficiali, a meno che tutte le delegazioni abbiano deciso di rinunciare alla loro traduzione. Gli interventi o le dichiarazioni pronunciati in un’altra lingua saranno tradotti in francese, in inglese e in spagnolo alle stesse condizioni, ma in tal caso spetterà alla delegazione interessata fornirne la traduzione in francese, in inglese o in spagnolo. Il francese, l’inglese e lo
-spagnolo saranno le uniche lingue utilizzate nei documenti ufficiali del Comitato
-tecnico. Le memorie e la corrispondenza sottoposte all’esame del Comitato tecnico
-dovranno essere presentate in una delle lingue ufficiali.
-224
+22. Le lingue ufficiali del Comitato tecnico saranno il francese, l’inglese e lo spagnolo. Gli interventi o le dichiarazioni pronunciati in una di queste tre lingue saran-
+
+252
 
 Acc. istituente l’OMC
 
 0.632.20
 
+no immediatamente tradotti nelle altre lingue ufficiali, a meno che tutte le delegazioni abbiano deciso di rinunciare alla loro traduzione. Gli interventi o le dichiarazioni pronunciati in un’altra lingua saranno tradotti in francese, in inglese e in spagnolo alle stesse condizioni, ma in tal caso spetterà alla delegazione interessata fornirne la traduzione in francese, in inglese o in spagnolo. Il francese, l’inglese e lo
+spagnolo saranno le uniche lingue utilizzate nei documenti ufficiali del Comitato
+tecnico. Le memorie e la corrispondenza sottoposte all’esame del Comitato tecnico
+dovranno essere presentate in una delle lingue ufficiali.
 23. Il Comitato tecnico redigerà un rapporto su ciascuna delle sessioni e, se il presidente lo riterrà necessario, anche processi verbali o resoconti analitici delle sue
 riunioni. Il presidente, o una persona da questi designata, presenterà un rapporto sui
 lavori del Comitato tecnico a ciascuna riunione del Comitato e a ciascuna riunione
 del CCD.
 
-225
+253
 
 0.632.20
 
 Tariffe doganali
 
 Allegato III
+
 1. Il termine di cinque anni previsto dall’articolo 20, paragrafo 1, per l’applicazione
 dell’accordo da parte dei paesi in via di sviluppo Membri potrebbe rivelarsi nella
 pratica insufficiente per alcuni di questi paesi. In tal caso, un paese in via di sviluppo
@@ -11372,20 +13133,20 @@ richiesta di detti Membri, allo scopo di trovare soluzioni adeguate.
 amministrazioni doganali di informarsi in merito alla veridicità o all’esattezza di
 ogni affermazione, documento o dichiarazione presentati ai fini della determinazione
 del valore in dogana. L’articolo pertanto dà atto del fatto che possono essere condotte indagini allo scopo, per esempio, di verificare se sono completi e corretti gli
-elementi relativi al valore dichiarati o presentati in dogana ai fini della determinazione del valore in dogana. I Membri, con riserva delle rispettive leggi e procedure
-nazionali, hanno il diritto di contare sulla piena cooperazione degli importatori in
-indagini di questo tipo.
-226
+254
 
 Acc. istituente l’OMC
 
 0.632.20
 
+elementi relativi al valore dichiarati o presentati in dogana ai fini della determinazione del valore in dogana. I Membri, con riserva delle rispettive leggi e procedure
+nazionali, hanno il diritto di contare sulla piena cooperazione degli importatori in
+indagini di questo tipo.
 7. Il prezzo effettivamente pagato o da pagare comprende la totalità dei pagamenti
 eseguiti o da eseguire, come condizione della vendita delle merci importate, dal
 compratore a favore del venditore, ovvero dal compratore a favore di una terza persona per soddisfare un’obbligazione del venditore.
 
-227
+255
 
 0.632.20
 
@@ -11428,7 +13189,7 @@ Ambito di applicazione –Definizioni
 1. Il presente Accordo si applica a tutte le attività di ispezione pre-imbarco svolte
 nel territorio dei Membri, appaltate o comunque affidate dal governo o da un organismo governativo di un Membro.
 2. Per «Membro utilizzatore» si intende un Membro il cui governo o un cui organismo governativo appalta o comunque affida la pratica di attività di ispezione preimbarco.
-228
+256
 
 Acc. istituente l’OMC
 
@@ -11439,7 +13200,7 @@ verifica di qualità, quantità e prezzo, ivi compresi tasso di cambio e condizi
 finanziarie, e/o la classificazione delle merci da esportare nel territorio del Membro
 utilizzatore.
 4. Per «ente per le ispezioni pre-imbarco» si intende qualsiasi ente al quale un
-Membro appalta o comunque affida l’incarico di effettuare ispezioni pre-imbarco98.
+Membro appalta o comunque affida l’incarico di effettuare ispezioni pre-imbarco121.
 Art. 2
 
 Obblighi dei Membri utilizzatori
@@ -11464,18 +13225,17 @@ parti, nel territorio doganale nel quale le merci vengono prodotte.
 Norme
 4. I Membri utilizzatori devono altresì garantire che le ispezioni sulla quantità e la
 qualità siano effettuate in conformità delle norme definite da venditore e compratore
-nel contratto di acquisto e che, in assenza di tali norme, si applichino le norme internazionali pertinenti99.
+nel contratto di acquisto e che, in assenza di tali norme, si applichino le norme internazionali pertinenti122.
 
-98
-99
+121
 
 Resta inteso che questa clausola non obbliga i Membri a consentire ad organismi
 governativi di altri Membri di effettuare ispezioni pre-imbarco sul loro territorio.
-Con «norma internazionale» s’intende una norma adottata da un organismo governativo o
+122 Con «norma internazionale» s’intende una norma adottata da un organismo governativo o
 non governativo al quale possono aderire tutti i Membri, e la cui attività nel campo della
 normalizzazione è riconosciuta.
 
-229
+257
 
 0.632.20
 
@@ -11516,7 +13276,7 @@ pubbliche o private.
 11. I Membri utilizzatori garantiscono che gli enti per le ispezioni pre-imbarco non
 divulghino a terzi informazioni commerciali confidenziali, fermo restando che tali
 enti possono comunicare le informazioni agli organi governativi dai quali hanno
-230
+258
 
 Acc. istituente l’OMC
 
@@ -11579,7 +13339,7 @@ Ritardi
 15. I Membri utilizzatori garantiscono che gli enti per le ispezioni pre-imbarco evitino inutili ritardi nell’ispezione delle spedizioni. I Membri utilizzatori assicurano
 inoltre che una volta concordata con l’esportatore la data dell’ispezione, l’ente per
 
-231
+259
 
 0.632.20
 
@@ -11588,7 +13348,7 @@ Tariffe doganali
 l’ispezione provveda ad effettuare l’ispezione in tale data, salvo che la stessa venga
 modificata di comune accordo da esportatore ed ente per le ispezioni pre-imbarco, o
 che a quest’ultimo venga impedito di procedere dall’esportatore o per cause di forza
-maggiore100.
+maggiore123.
 16. I Membri utilizzatori assicurano che, successivamente al ricevimento dei documenti finali e al completamento dell’ispezione, gli enti per le ispezioni pre-imbarco
 provvedano, entro cinque giorni lavorativi, ad emettere una relazione fattuale che
 consenta il nullaosta all’imbarco, o una nota esplicativa scritta che specifichi in dettaglio i motivi della mancata emissione. I Membri utilizzatori garantiscono altresì
@@ -11613,18 +13373,18 @@ far pervenire l’informazione corretta alle parti interessate il più rapidamen
 Verifica del prezzo
 20. I Membri utilizzatori garantiscono che, al fine di impedire casi di fatturazioni al
 di sotto o al di sopra del prezzo effettivo e frodi, gli enti per le ispezioni pre-imbarco
-provvedano ad effettuare verifiche dei prezzi101 in base alle seguenti indicazioni:
+provvedano ad effettuare verifiche dei prezzi124 in base alle seguenti indicazioni:
 
-100
+123
 
 Resta inteso che questa clausola non obbliga i Membri a consentire ad organismi
 governativi di altri Membri di effettuare ispezioni pre-imbarco sul loro territorio.
-101 Gli obblighi dei Membri utilizzatori rispetto ai servizi forniti dagli enti per le ispezioni
+124 Gli obblighi dei Membri utilizzatori rispetto ai servizi forniti dagli enti per le ispezioni
 pre-imbarco in relazione alla valutazione in dogana saranno gli obblighi che gli stessi
-hanno accettato nel GATT 1994 e negli altri accordi commerciali multilaterali inclusi
-nell’allegato 1A dell’accordo OMC.
+hanno accettato nel GATT 1994 e negli altri Acc. commerciali multilaterali inclusi
+nell’all. 1A dell’Acc. OMC.
 
-232
+260
 
 Acc. istituente l’OMC
 
@@ -11668,7 +13428,7 @@ d)
 
 la verifica dei costi di trasporto si riferirà esclusivamente al prezzo convenuto del modo di trasporto nel paese di esportazione, come indicato nel contratto di vendita;
 
-233
+261
 
 0.632.20
 e)
@@ -11718,7 +13478,7 @@ Obbligo di non discriminazione
 regolamentari in materia di ispezioni pre-imbarco siano applicate in maniera non
 discriminatoria.
 
-234
+262
 
 Acc. istituente l’OMC
 
@@ -11730,7 +13490,7 @@ vigenti in relazione alle attività di ispezione pre-imbarco, in maniera tale da
 Assistenza tecnica
 3. I Membri esportatori propongono di fornire ai Membri utilizzatori, su richiesta, la
 necessaria assistenza tecnica ai fini della realizzazione degli obiettivi del presente
-Accordo, a condizioni reciprocamente concordate102.
+Accordo, a condizioni reciprocamente concordate125.
 Art. 4
 
 Procedure per l’esame indipendente
@@ -11762,7 +13522,7 @@ L’elenco sarà disponibile al pubblico, verrà notificato al Segretariato e di
 
 c)
 
-102
+125
 
 un esportatore o un ente per le ispezioni pre-imbarco che desideri sollevare
 una vertenza dovrà contattare l’ente indipendente di cui al comma a) e
@@ -11771,7 +13531,7 @@ richiedere l’istituzione di un gruppo speciale (panel). L’ente indipendente 
 Resta inteso che questa clausola non obbliga i Membri a consentire ad organismi
 governativi di altri Membri di effettuare ispezioni pre-imbarco sul loro territorio.
 
-235
+263
 
 0.632.20
 
@@ -11829,7 +13589,7 @@ I Membri presentano al Segretariato copie delle leggi e dei regolamenti concerne
 l’applicazione del presente Accordo, nonché copie di altre leggi e regolamenti relativi alle ispezioni pre-imbarco, al momento dell’entrata in vigore dell’Accordo OMC
 nei confronti del Membro interessato. Nessuna modifica a leggi e regolamenti relativi alle ispezioni pre-imbarco entrerà in vigore prima di essere stata oggetto di pubblicazione ufficiale. Immediatamente dopo la pubblicazione, le modifiche saranno
 
-236
+264
 
 Acc. istituente l’OMC
 
@@ -11851,7 +13611,7 @@ Consultazioni
 
 I Membri si consultano reciprocamente, su richiesta, in merito a questioni concernenti il funzionamento dell’Accordo. In tali casi, si applicano al presente Accordo le
 disposizioni dell’articolo XXII del GATT 1994, così come formulate ed applicate
-nel quadro dell’Intesa sulla risoluzione delle controversie.103
+nel quadro dell’Intesa sulla risoluzione delle controversie.126
 Art. 8
 
 Risoluzione delle controversie
@@ -11859,7 +13619,7 @@ Risoluzione delle controversie
 Eventuali controversie che insorgano tra i Membri relativamente al funzionamento
 del presente Accordo sono soggette alle disposizioni dell’articolo XXIII del GATT
 1994, così come formulate ed applicate nel quadro dell’Intesa sulla risoluzione delle
-controversie104.
+controversie127.
 Art. 9
 
 Disposizioni finali
@@ -11869,13 +13629,13 @@ presente Accordo.
 2. I Membri si impegnano a garantire che le loro leggi e i loro regolamenti non
 siano contrari alle disposizioni del presente Accordo.
 
-103
-104
+126
+127
 
-Allegato 2
-Allegato 2
+All. 2
+All. 2
 
-237
+265
 
 0.632.20
 
@@ -11908,7 +13668,9 @@ desiderosi di armonizzare e rendere più chiare le regole in materia di origine,
 hanno concordato quanto segue:
 
 Parte I
+
 Definizioni e ambito di applicazione
+
 Art. 1
 
 Regole in materia di origine
@@ -11919,7 +13681,8 @@ di ambito generale applicate dai Membri per determinare il paese di origine dell
 merci, purché tali regole in materia di origine non siano connesse a disposizioni
 contrattuali o regimi commerciali autonomi che comportano la concessione di tariffe
 preferenziali al di là dell’applicazione dell’articolo 1, paragrafo 1 del GATT 1994.
-238
+
+266
 
 Acc. istituente l’OMC
 
@@ -11929,10 +13692,12 @@ Acc. istituente l’OMC
 relative a tale materia utilizzate in strumenti non preferenziali di politica commerciale, ad esempio nell’applicazione di quanto segue: trattamento della nazione più
 favorita, ai sensi degli articoli I, II, III, XI e XIII del GATT 1994; dazi antidumping
 e dazi compensativi ai sensi dell’articolo VI del GATT 1994; misure di salvaguardia, ai sensi dell’articolo XIX del GATT 1994; obblighi in materia di marchi
-d’origine, ai sensi dell’articolo IX del GATT 1994; restrizioni quantitative o contingenti tariffari discriminatori. Esse comprendono inoltre le regole in materia di origine utilizzate per gli appalti pubblici e le statistiche commerciali.105
+d’origine, ai sensi dell’articolo IX del GATT 1994; restrizioni quantitative o contingenti tariffari discriminatori. Esse comprendono inoltre le regole in materia di origine utilizzate per gli appalti pubblici e le statistiche commerciali.128
 
 Parte II
+
 Disciplina di applicazione delle regole in materia d’origine
+
 Art. 2
 
 Disciplina per il periodo di transizione
@@ -11940,7 +13705,7 @@ Disciplina per il periodo di transizione
 Fino al completamento del programma di lavoro per l’armonizzazione delle regole
 in materia di origine, illustrato nella Parte IV, i Membri garantiscono che:
 
-105
+128
 
 a)
 
@@ -11967,27 +13732,25 @@ le regole in materia di origine non danno origine di per sé stesse ad effetti d
 restrizione, di distorsione o di grave disturbo degli scambi internazionali e
 non impongono requisiti eccessivamente severi, né richiedono l’osservanza
 di determinate condizioni non connesse alla produzione o alla lavorazione, a
-titolo di requisito essenziale per la determinazione del paese d’origine. Tuttavia, i costi non direttamente connessi alla fabbricazione o lavorazione pos-
+titolo di requisito essenziale per la determinazione del paese d’origine. Tuttavia, i costi non direttamente connessi alla fabbricazione o lavorazione possono essere inclusi ai fini dell’applicazione del criterio della percentuale ad
+valorem compatibilmente con quanto definito al comma a);
 
 Resta inteso che questa clausola non pregiudica le determinazioni effettuate ai fini della
-definizione di «industria nazionale» o «prodotti analoghi dell’industria nazionale»
-o termini simili, ogniqualvolta si applichino.
+definizione di «industria nazionale» o «prodotti analoghi dell’industria nazionale» o termini simili, ogniqualvolta si applichino.
 
-239
+267
 
 0.632.20
 
 Tariffe doganali
 
-sono essere inclusi ai fini dell’applicazione del criterio della percentuale ad
-valorem compatibilmente con quanto definito al comma a);
 d)
 
 le regole in materia di origine applicate alle importazioni e alle esportazioni
 non sono più severe delle regole applicate al fine di stabilire se una merce si
 possa ritenere nazionale e non sono discriminatorie nei confronti di altri
 Membri, a prescindere dai rapporti di affiliazione dei produttori delle merci
-in questione;106
+in questione;129
 
 e)
 
@@ -12010,7 +13773,7 @@ h)
 
 su richiesta di un esportatore, di un importatore o di qualsivoglia persona
 con un fondato motivo, gli accertamenti dell’origine accordati a una merce
-sono emessi al più presto e comunque non oltre 150 giorni107 dalla richiesta
+sono emessi al più presto e comunque non oltre 150 giorni130 dalla richiesta
 in tal senso purché siano stati forniti tutti gli elementi necessari. Le richieste
 di accertamento saranno accettate prima che venga avviato il commercio delle merci in questione e successivamente potranno essere accettate in qualsiasi momento. Gli accertamenti restano validi per tre anni, purché i fatti e le
 condizioni, ivi comprese le regole in materia di origine, in base ai quali sono
@@ -12030,27 +13793,26 @@ j)
 
 qualsiasi azione di tipo amministrativo intrapresa in relazione alla determinazione dell’origine è prontamente assoggettabile a una revisione da parte di
 tribunali, o nell’ambito di procedimenti giudiziari, arbitrali o amministrativi
+indipendenti dall’autorità che ha effettuato la determinazione, che potrà dare
+luogo alla modifica o all’annullamento della determinazione;
 
-106
+129
 
 Per quanto concerne le regole in materia d’origine applicate ai fini dei mercati pubblici,
 questa disposizione non implica obblighi supplementari rispetto a quelli già assunti dai
 Membri in conformità del GATT 1994.
-107 Per quanto concerne le richieste presentate durante il primo anno dall’entrata in vigore
-dell’Accordo OMC, i Membri saranno tenuti esclusivamente ad emettere al più presto tali
-accertamenti.
+130 Per quanto concerne le richieste presentate durante il primo anno dall’entrata in vigore
+dell’Acc. OMC, i Membri saranno tenuti esclusivamente ad emettere al più presto tali accertamenti.
 
-240
+268
 
 Acc. istituente l’OMC
 
-0.632.20
-
-indipendenti dall’autorità che ha effettuato la determinazione, che potrà dare
-luogo alla modifica o all’annullamento della determinazione;
 k)
 
 Art. 3
+
+0.632.20
 
 tutte le informazioni di natura confidenziale o che siano fornite a titolo confidenziale ai fini dell’applicazione delle regole in materia di origine sono
 trattate come strettamente riservate dalle autorità interessate, che si asterranno dal divulgarle senza l’espressa autorizzazione della persona o del
@@ -12102,13 +13864,13 @@ momento. Gli accertamenti restano validi per tre anni, purché i fatti e le cond
 effettuati, non subiscano variazioni di rilievo. Purché le parti interessate
 vengano informate in anticipo, tali accertamenti non s’intendono più validi
 qualora venga presa una decisione contraria all’accertamento in occasione di
-241
+un esame come indicato al comma h). Gli accertamenti saranno resi disponibili al pubblico, con riserva di quanto disposto dal comma i);
+269
 
 0.632.20
 
 Tariffe doganali
 
-un esame come indicato al comma h). Gli accertamenti saranno resi disponibili al pubblico, con riserva di quanto disposto dal comma i);
 g)
 
 in caso di modifiche alle regole in materia di origine, ovvero di introduzione
@@ -12128,8 +13890,8 @@ trattate come strettamente riservate dalle autorità interessate, che si asterra
 governo che le ha fornite, salvo nella misura in cui si renda necessario divulgarle nell’ambito di un procedimento giudiziario.
 
 Parte III
-Procedure in materia di notifiche, esami, consultazioni
-e composizione delle controversie
+Procedure in materia di notifiche, esami, consultazioni e composizione
+delle controversie
 Art. 4
 
 Istituzioni
@@ -12148,15 +13910,15 @@ Comitato.
 denominato «il Comitato tecnico») posto sotto gli auspici del Consiglio di cooperazione doganale («CCD»), come indicato nell’allegato I. Il Comitato tecnico svolge il
 lavoro tecnico richiesto dalla Parte IV e previsto dall’allegato I. Se del caso, il Comitato tecnico può chiedere informazioni e consulenze al Comitato su questioni attinenti al presente Accordo. Il Comitato tecnico può inoltre chiedere altri interventi da
 parte del Comitato secondo quanto ritenga opportuno per il perseguimento degli
+obiettivi sopra citati del presente Accordo. Il Segretariato del CCD svolgerà le funzioni di segreteria del Comitato tecnico.
 
-242
+270
 
 Acc. istituente l’OMC
 
-0.632.20
-
-obiettivi sopra citati del presente Accordo. Il Segretariato del CCD svolgerà le funzioni di segreteria del Comitato tecnico.
 Art. 5
+
+0.632.20
 
 Informazioni e procedure per la modifica e l’introduzione di nuove
 regole in materia di origine
@@ -12191,24 +13953,28 @@ meccanismo per la valutazione e la proposta di emendamenti ai risultati del lavo
 armonizzazione, tenendo conto degli obiettivi e dei principi esposti all’articolo 9, ad
 esempio nei casi in cui sia necessario rendere più funzionali le regole, o aggiornarle
 per tener conto dei nuovi processi di produzione determinati dall’evoluzione tecnologica.
-
-243
-
-0.632.20
 Art. 7
-
-Tariffe doganali
 
 Consultazioni
 
 Al presente Accordo si applicano le disposizioni dell’articolo XXII del GATT 1994,
-quali elaborate ed applicate dall’Intesa sulla risoluzione delle controversie108.
+quali elaborate ed applicate dall’Intesa sulla risoluzione delle controversie131.
+
+131
+
+All. 2
+
+271
+
+0.632.20
 Art. 8
+
+Tariffe doganali
 
 Risoluzione delle controversie
 
 Al presente Accordo si applicano le disposizioni dell’articolo XXIII del GATT
-1994, quali elaborate ed applicate dall’Intesa sulla risoluzione delle controversie109.
+1994, quali elaborate ed applicate dall’Intesa sulla risoluzione delle controversie132.
 
 Parte IV
 Armonizzazione delle regola in materia di origine
@@ -12254,18 +14020,6 @@ e)
 le regole in materia di origine dovrebbero essere amministrabili in maniera
 coerente, uniforme, imparziale e ragionevole;
 
-108
-109
-
-244
-
-Allegato 2
-Allegato 2
-
-Acc. istituente l’OMC
-
-0.632.20
-
 f)
 
 le regole in materia di origine dovrebbero essere coerenti;
@@ -12275,6 +14029,16 @@ g)
 le regole in materia di origine dovrebbero basarsi su criteri positivi; i criteri
 negativi possono essere utilizzati esclusivamente a scopo di chiarimento di
 un criterio positivo.
+
+132
+
+272
+
+All. 2
+
+Acc. istituente l’OMC
+
+0.632.20
 
 Programma di lavoro
 2. a)
@@ -12316,21 +14080,25 @@ iii) Trasformazione sostanziale – Criteri aggiuntivi
 Al termine del lavoro di cui al comma ii) per ciascun settore di
 prodotti o per le singole categorie di prodotto dove l’uso esclusivo
 della nomenclatura SA non consente di esprimere la trasformazione sostanziale, il Comitato tecnico:
+– prenderà in considerazione e studierà, sulla base del criterio della
+trasformazione sostanziale, l’uso a titolo aggiuntivo o esclusivo di
+altri requisiti, ivi comprese le percentuali ad valorem133 e/o pro-
 
-245
+133
+
+Ove sia previsto il criterio ad valorem, le regole in materia di origine devono indicare il
+metodo per il calcolo della percentuale.
+
+273
 
 0.632.20
 
 Tariffe doganali
 
 –
-
-–
 –
 
-prenderà in considerazione e studierà, sulla base del criterio della
-trasformazione sostanziale, l’uso a titolo aggiuntivo o esclusivo di
-altri requisiti, ivi comprese le percentuali ad valorem110 e/o processi di fabbricazione o lavorazione111, nella formulazione delle
+cessi di fabbricazione o lavorazione134, nella formulazione delle
 regole in materia di origine per particolari prodotti o per un settore
 di prodotti;
 fornirà spiegazioni in merito alle sue proposte;
@@ -12354,26 +14122,24 @@ Comitato valuterà i risultati in termini di coerenza generale.
 
 Risultati del lavoro di armonizzazione e interventi successivi
 4. La Conferenza dei Ministri definirà i risultati del lavoro di armonizzazione in un
-allegato che formerà parte integrante del presente Accordo112, e stabilirà i tempi per
+allegato che formerà parte integrante del presente Accordo135, e stabilirà i tempi per
 l’entrata in vigore di tale allegato.
 
-110
+134
 
-Ove sia previsto il criterio ad valorem, le regole in materia di origine devono indicare il
-metodo per il calcolo della percentuale.
-111 Ove sia previsto il criterio dei processi di fabbricazione o lavorazione, l’operazione che
+Ove sia previsto il criterio dei processi di fabbricazione o lavorazione, l’operazione che
 conferisce l’origine al prodotto dev’essere specificata con precisione.
-112 Nel contempo, saranno presi in considerazione accordi concernenti la risoluzione di
-controversie relative alla classificazione doganale.
+135 Nel contempo, saranno presi in considerazione Acc. concernenti la risoluzione di controversie relative alla classificazione doganale.
 
-246
+274
 
 Acc. istituente l’OMC
 
 0.632.20
-Allegato I
 
+Allegato I
 Comitato tecnico per le regole in materia di origine
+
 Attribuzioni
 1. Le attribuzioni correnti del Comitato tecnico sono le seguenti:
 a)
@@ -12400,6 +14166,7 @@ il Comitato.
 3. Il Comitato tecnico cercherà di concludere entro un termine ragionevolmente
 breve i suoi lavori su questioni specifiche, in particolare su quelle che gli saranno
 state sottoposte dai Membri o dal Comitato.
+
 Rappresentanza
 4. Ciascun Membro avrà il diritto di essere rappresentato nel Comitato tecnico e
 potrà designare un delegato e uno o più supplenti per rappresentarlo nel Comitato
@@ -12416,28 +14183,31 @@ nonché rappresentanti di organizzazioni governative e professionali internazion
 ad assistere in qualità di osservatori alle riunioni del Comitato tecnico.
 7. Le designazioni dei delegati, dei supplenti e dei consulenti chiamati a partecipare
 alle riunioni del Comitato tecnico saranno trasmesse al Segretario generale.
-Riunioni
-8. Il Comitato tecnico si riunirà quando sarà necessario, e comunque almeno una
-volta all’anno.
-247
+
+275
 
 0.632.20
 
 Tariffe doganali
 
+Riunioni
+8. Il Comitato tecnico si riunirà quando sarà necessario, e comunque almeno una
+volta all’anno.
+
 Procedure
 9. Il Comitato tecnico eleggerà il suo presidente e definirà le procedure alle quali
 attenersi.
 
-248
+276
 
 Acc. istituente l’OMC
 
 0.632.20
-Allegato II
 
-Dichiarazione congiunta concernente le regole preferenziali
-in materia di origine
+Allegato II
+Dichiarazione congiunta concernente le regole preferenziali in materia
+di origine
+
 1. Riconoscendo che alcuni Membri applicano regole preferenziali in materia di origine, distinte da quelle non preferenziali, i Membri concordano quanto segue.
 2. Ai fini della presente dichiarazione congiunta, con l’espressione regole preferenziali in materia di origine s’intendono le leggi, i regolamenti e le prescrizioni amministrative di ambito generale applicate da un Membro per determinare se una merce
 possegga i requisiti per godere di un trattamento preferenziale ai sensi di disposizioni contrattuali o regimi commerciali autonomi che comportano la concessione di
@@ -12477,13 +14247,13 @@ su richiesta di un esportatore, di un importatore o di qualsivoglia persona
 con un fondato motivo, gli accertamenti dell’origine preferenziale accordati
 a una merce siano emessi quanto prima possibile e comunque non oltre
 
-249
+277
 
 0.632.20
 
 Tariffe doganali
 
-150 giorni113 dalla richiesta in tal senso purché siano stati forniti tutti gli elementi necessari. Le richieste di accertamento saranno accettate prima che
+150 giorni136 dalla richiesta in tal senso purché siano stati forniti tutti gli elementi necessari. Le richieste di accertamento saranno accettate prima che
 venga avviato il commercio delle merci in questione e successivamente
 potranno essere accettate in qualsiasi momento. Gli accertamenti restano
 validi per tre anni, purché i fatti e le condizioni, ivi comprese le regole preferenziali in materia di origine, in base ai quali sono stati effettuati non subiscano variazioni di rilievo. Purché le parti interessate vengano informate in
@@ -12522,12 +14292,12 @@ l’eventuale introduzione di nuove regole preferenziali. Gli elenchi delle info
 ricevute e disponibili presso il Segretariato saranno distribuiti a tutti i Membri dal
 Segretariato stesso.
 
-113
+136
 
-250
+278
 
 Per quanto attiene alle richieste presentate nel corso del primo anno dall’entrata in vigore
-dell’Accordo OMC, i Membri avranno esclusivamente l’obbligo di emettere gli
+dell’Acc. OMC, i Membri avranno esclusivamente l’obbligo di emettere gli
 accertamenti al più presto.
 
 0.632.20
@@ -12537,8 +14307,7 @@ Acc. istituente l’OMC
 Allegato 1A.12
 
 Accordo
-relativo alle procedure in materia di licenze
-d’importazione
+relativo alle procedure in materia di licenze d’importazione
 
 I Membri,
 in considerazione dei negoziati commerciali multilaterali;
@@ -12568,7 +14337,7 @@ rapida, efficace ed equa risoluzione delle controversie che potrebbero sorgere n
 quadro del presente Accordo,
 hanno concordato quanto segue:
 
-251
+279
 
 0.632.20
 Art. 1
@@ -12577,7 +14346,7 @@ Tariffe doganali
 
 Disposizioni generali
 
-1. Ai fini del presente Accordo, per licenze d’importazione si intendono le procedure amministrative114 usate per la messa in atto di regimi di licenze di importazione
+1. Ai fini del presente Accordo, per licenze d’importazione si intendono le procedure amministrative137 usate per la messa in atto di regimi di licenze di importazione
 che richiedono, come condizione preliminare all’importazione sul territorio doganale
 del Membro importatore, la presentazione di una domanda o di altri documenti
 (diversi dai documenti necessari ai fini doganali) all’organo amministrativo competente.
@@ -12586,7 +14355,7 @@ regimi di licenze d’importazione siano conformi alle relative disposizioni del
 1994, nonché dei suoi allegati e protocolli, così come sono interpretate dal presente
 Accordo, al fine di impedire distorsioni nei flussi commerciali che potrebbero derivare da un’inadeguata attuazione di queste procedure, tenendo conto degli obiettivi
 di sviluppo economico e delle esigenze finanziarie e commerciali dei paesi in via di
-sviluppo Membri.115
+sviluppo Membri.138
 3. Le norme che regolano le procedure in materia di licenze di importazione devono
 essere neutre nella loro applicazione ed essere gestite in modo giusto ed equo.
 4. a)
@@ -12596,7 +14365,7 @@ fisiche, società o istituzioni a presentare domanda, gli organi amministrativi
 ai quali rivolgersi, e gli elenchi dei prodotti soggetti al dispositivo della
 licenza, sono pubblicate nelle fonti notificate al Comitato per le licenze
 d’importazione previsto all’articolo 4 (nel presente Accordo denominato «il
-Comitato») in modo da permettere ai governi116 e agli operatori commerciali
+Comitato») in modo da permettere ai governi139 e agli operatori commerciali
 di prenderne conoscenza. La pubblicazione avviene, se possibile, 21 giorni
 prima della data di entrata in vigore del dispositivo, e in ogni caso non oltre
 tale data. Eventuali eccezioni, deroghe o modifiche alle norme concernenti le
@@ -12613,17 +14382,17 @@ possibilità di discuterne, su richiesta. Il Membro interessato tiene nella dovu
 buon funzionamento del regime di licenze possono essere richiesti al momento della
 presentazione della domanda.
 
-114
+137
 
 Quelle designate con il termine «licenze», nonché altre analoghe procedure
 amministrative.
-115 Nulla di quanto contenuto nel presente Accordo deve ritenersi implicare che la base,
+138 Nulla di quanto contenuto nel presente Acc. deve ritenersi implicare che la base,
 la portata o la durata di una misura attuata mediante una procedura di licenza siano
 soggette a contestazione ai sensi del presente Accordo.
-116 Ai fini del presente Accordo con il termine «governo» si comprendono le autorità
+139 Ai fini del presente Acc. con il termine «governo» si comprendono le autorità
 competenti delle Comunità europee.
 
-252
+280
 
 Acc. istituente l’OMC
 
@@ -12653,19 +14422,19 @@ o comunque essere contraria all’interesse pubblico o pregiudicare i legittimi 
 commerciali di imprese pubbliche e private.
 Art. 2
 
-Licenze automatiche di importazione117
+Licenze automatiche di importazione140
 
 1. Con il termine «licenze automatiche di importazione» si intendono le licenze di
 importazione per le quali l’approvazione della domanda è accordata in tutti i casi, e
 che sono conformi alle disposizioni del paragrafo 2, lettera a).
 
-117
+140
 
 Le procedure relative a licenze di importazione soggette a cauzione che non producono
 effetti restrittivi sulle importazioni devono essere considerate come rientranti nell’ambito
-dei paragrafi 1 e 2.
+dei par. 1 e 2.
 
-253
+281
 
 0.632.20
 
@@ -12673,7 +14442,7 @@ Tariffe doganali
 
 2. Oltre a quanto disposto nei paragrafi da 1 a 11 dell’articolo 1, e nel paragrafo 1
 del presente articolo, alle licenze automatiche di importazione si applicano le
-seguenti disposizioni118:
+seguenti disposizioni141:
 a)
 
 le procedure di licenza automatica di importazione non devono essere
@@ -12705,16 +14474,16 @@ si applicano alle procedure di licenza di importazione non automatiche, vale a d
 alle procedure in materia di licenze di importazione che non rientrano nella definizione enunciata al paragrafo 1 dell’articolo 2.
 2. Le licenze di importazione non automatiche non devono esercitare effetti restrittivi o di distorsione del commercio, che si aggiungano a quelli causati dall’imposizione della restrizione. Le procedure in materia di licenze non automatiche corrispondono, per ambito di applicazione e durata, alla misura alla quale danno attuazione, e non comportano oneri amministrativi maggiori di quelli che siano indispensabili per gestire la misura.
 
-118
+141
 
-254
+282
 
 I paesi in via di sviluppo Membri, diversi dai paesi in via di sviluppo Membri già parti
-contraenti dell’accordo sulle procedure in materia di licenze di importazione
-(RS 0.632.231.43) stipulato il 12 aprile 1979, ai quali le disposizioni dei commi a) (ii) e
-(iii) causino particolari difficoltà possono, previa notifica al Comitato, differire
-l’applicazione di tali commi per un periodo non superiore a due anni dalla data di entrata
-in vigore dell’Accordo OMC per quanto li concerne.
+contraenti dell’Acc. sulle procedure in materia di licenze di importazione
+(RS 0.632.231.43) stipulato il 12 apr. 1979, ai quali le disposizioni dei commi a) (ii) e (iii)
+causino particolari difficoltà possono, previa notifica al Comitato, differire l’applicazione
+di tali commi per un periodo non superiore a due anni dalla data di entrata in vigore
+dell’Acc. OMC per quanto li concerne.
 
 Acc. istituente l’OMC
 
@@ -12767,7 +14536,7 @@ qualsiasi persona fisica, società o istituzione che soddisfi i requisiti legali
 amministrativi previsti dall’importatore Membro ha diritto, a eguali condizioni, a presentare domanda per una licenza di importazione e a vederla presa in considerazione. Qualora la domanda non venga accolta, le motivazioni
 saranno comunicate, su richiesta, al richiedente, che avrà diritto d’appello o
 
-255
+283
 
 0.632.20
 
@@ -12813,7 +14582,7 @@ quelli meno avanzati;
 k)
 
 nel caso di contingenti gestiti per mezzo di licenze e non suddivisi tra i paesi
-fornitori, i detentori di licenze119 sono liberi di scegliere le fonti di importazione. Nel caso di contingenti suddivisi tra i paesi fornitori, la licenza deve
+fornitori, i detentori di licenze142 sono liberi di scegliere le fonti di importazione. Nel caso di contingenti suddivisi tra i paesi fornitori, la licenza deve
 indicare chiaramente il paese o i paesi fornitori;
 
 l)
@@ -12821,9 +14590,9 @@ l)
 nell’applicazione dell’articolo 1, paragrafo 8, sarà possibile effettuare aggiustamenti nella futura attribuzione delle licenze, onde compensare casi di
 importazioni superiori al livello previsto da una licenza precedente.
 
-119
+142
 
-256
+284
 
 A volte denominati «detentori di contingenti».
 
@@ -12896,7 +14665,7 @@ esso ha facoltà di portare la questione all’attenzione di tale altro Membro. 
 notifica non venga effettuata immediatamente, tale Membro può procedere direttamente alla notifica della procedura di licenza o di eventuali modifiche ivi apportate,
 nonché di tutte le informazioni pertinenti e disponibili.
 
-257
+285
 
 0.632.20
 Art. 6
@@ -12918,7 +14687,7 @@ all’esame dell’attuazione e del funzionamento del presente Accordo, alla luc
 suoi obiettivi, nonché dei diritti e degli obblighi in esso contenuti.
 2. Come riferimento per l’esame del Comitato, il Segretariato prepara un rapporto
 fattuale, sulla base delle informazioni fornite ai sensi dell’articolo 5, delle risposte al
-questionario annuale sulle procedure in materia di licenze di importazione120 e di
+questionario annuale sulle procedure in materia di licenze di importazione143 e di
 altre informazioni pertinenti ed attendibili a sua disposizione. Il rapporto fornisce un
 riassunto delle informazioni sopra citate, indicando in particolare eventuali cambiamenti o sviluppi intervenuti nel corso del periodo in esame, e includendo altre
 informazioni concordate dal Comitato.
@@ -12945,11 +14714,11 @@ Ciascun Membro provvede ad informare il Comitato in merito a qualsiasi
 modifica apportata a leggi e regolamenti nazionali attinenti al presente
 Accordo, nonché all’amministrazione di tali leggi e regolamenti.
 
-120
+143
 
-258
+286
 
-Distribuito per la prima volta in quanto documento del GATT 1947; il 23 marzo 1971,
+Distribuito per la prima volta in quanto documento del GATT 1947; il 23 mar. 1971,
 nel listino L/3515.
 
 Acc. istituente l’OMC
@@ -12960,19 +14729,18 @@ Allegato 1A.13
 Accordo
 sulle sovvenzioni e sulle misure compensative
 
-I Membri
-concordano quanto segue:
+I Membri concordano quanto segue:
 
 Parte I
+
 Disposizioni generali
+
 Art. 1
 
 Definizione di sovvenzione
 
 1.1 Ai fini del presente Accordo, s’intende sussistere una sovvenzione qualora:
 a)
-
-121
 
 1)
 
@@ -12982,27 +14750,16 @@ contributo finanziario, ossia nei casi in cui:
 i) una prassi governativa implichi il trasferimento diretto di fondi (ad
 es. sussidi, prestiti, iniezioni di capitale), potenziali trasferimenti
 diretti di fondi o obbligazioni (ad es. garanzie su prestiti);
-ii) un governo rinunci o non proceda alla riscossione di entrate altrimenti dovute (ad es. con incentivi fiscali quali crediti d’imposta)121;
+ii) un governo rinunci o non proceda alla riscossione di entrate altrimenti dovute (ad es. con incentivi fiscali quali crediti d’imposta)144;
 iii) un governo fornisca merci o servizi diversi da infrastrutture generali ovvero proceda all’acquisto di merci;
 iv) un governo effettui dei versamenti ad un meccanismo di finanziamento, o incarichi o dia ordine ad un organismo privato di svolgere
 una o più funzioni tra quelle illustrate ai punti da i) a iii) che precedono, che di norma spetterebbero al governo e la prassi seguita
 non differisca per nessun aspetto dalle prassi normalmente adottate
 dai governi; o
 
-Conformemente alle disposizioni dell’articolo XVI del GATT 1994 (Nota all’articolo
-XVI) e alle disposizioni degli allegati da I a III del presente Accordo, l’esenzione di un
-prodotto esportato da dazi o imposte che gravano sul medesimo prodotto se destinato al
-consumo interno, ovvero l’esonero da dazi o imposte per importi non superiori a quelli
-maturati non sono da ritenersi sovvenzioni.
-
-259
-
-0.632.20
 a)
 
 2)
-
-Tariffe doganali
 
 venga posta in essere una qualsivoglia forma di sostegno al reddito o ai
 prezzi ai sensi dell’articolo XVI del GATT 1994;
@@ -13010,7 +14767,19 @@ prezzi ai sensi dell’articolo XVI del GATT 1994;
 e
 b)
 
+144
+
 venga conferito un vantaggio.
+
+Conformemente alle disposizioni dell’art. XVI del GATT 1994 (Nota all’art. XVI) e alle
+disposizioni degli all. da I a III del presente Acc., l’esenzione di un prodotto esportato da
+dazi o imposte che gravano sul medesimo prodotto se destinato al consumo interno, ovvero l’esonero da dazi o imposte per importi non superiori a quelli maturati non sono da ritenersi sovvenzioni.
+
+287
+
+0.632.20
+
+Tariffe doganali
 
 1.2 Le sovvenzioni, come definite al paragrafo 1, saranno soggette alle disposizioni
 della Parte II ovvero alle disposizioni della Parte III o V soltanto ove si tratti di sovvenzioni specifiche conformemente alle disposizioni dell’articolo 2.
@@ -13029,7 +14798,7 @@ tale sovvenzione s’intende specifica.
 
 b)
 
-Ove l’autorità concedente, ovvero la legislazione ai sensi della quale la stessa opera, stabilisca criteri o condizioni oggettivi122 che disciplinano l’idoneità a ricevere una sovvenzione e l’ammontare della stessa non sussiste il
+Ove l’autorità concedente, ovvero la legislazione ai sensi della quale la stessa opera, stabilisca criteri o condizioni oggettivi145 che disciplinano l’idoneità a ricevere una sovvenzione e l’ammontare della stessa non sussiste il
 requisito della specificità, purché l’idoneità sia automatica e tali criteri e
 condizioni siano rigidamente osservati. I criteri o le condizioni devono
 essere esposti chiaramente in leggi, regolamenti o altri documenti ufficiali,
@@ -13043,37 +14812,37 @@ ritenere che si tratti in realtà di una sovvenzione specifica, potranno essere
 presi in considerazione altri fattori, quali l’utilizzo di un programma di sovvenzioni da parte di un numero limitato di imprese, l’uso predominante da
 parte di certe imprese, la concessione di sovvenzioni sproporzionatamente
 elevate a certe imprese, e il modo in cui l’autorità concedente ha esercitato il
-proprio potere discrezionale nella decisione di concedere una sovvenzione123. Nell’applicazione del presente comma, si terrà presente il grado di
+proprio potere discrezionale nella decisione di concedere una sovvenzione146. Nell’applicazione del presente comma, si terrà presente il grado di
 diversificazione delle attività economiche nella giurisdizione dell’autorità
 concedente, nonché da quanto tempo è in atto il programma di sovvenzione.
 
 2.2 S’intende specifica una sovvenzione limitata a certe imprese ubicate in una
 determinata area geografica nell’ambito della giurisdizione dell’autorità concedente.
+Resta inteso che la definizione o la modifica di aliquote d’imposta di applicazione
+generale, introdotta da qualsiasi livello governativo che abbia titolo a farlo, non sarà
+da ritenersi una sovvenzione specifica ai fini del presente Accordo.
+2.3 Le sovvenzioni che rientrano nelle disposizioni dell’articolo 3 s’intendono specifiche.
 
-122
+145
 
-Ai fini del presente Accordo, per «criteri o condizioni oggettivi» s’intendono criteri o
-condizioni neutri, che non favoriscano determinate imprese rispetto ad altre, e che siano di
-natura economica e di applicazione orizzontale, quali il numero di dipendenti o la
+Ai fini del presente Acc., per «criteri o condizioni oggettivi» s’intendono criteri o condizioni neutri, che non favoriscano determinate imprese rispetto ad altre, e che siano di natura economica e di applicazione orizzontale, quali il numero di dipendenti o la
 dimensione dell’impresa.
-123 A questo proposito, in particolare, saranno prese in considerazione informazioni sulla
+146 A questo proposito, in particolare, saranno prese in considerazione informazioni sulla
 frequenza con la quale vengono rifiutate o approvate richieste di sovvenzione e i motivi di
 tali decisioni.
 
-260
+288
 
 Acc. istituente l’OMC
 
 0.632.20
 
-Resta inteso che la definizione o la modifica di aliquote d’imposta di applicazione
-generale, introdotta da qualsiasi livello governativo che abbia titolo a farlo, non sarà
-da ritenersi una sovvenzione specifica ai fini del presente Accordo.
-2.3 Le sovvenzioni che rientrano nelle disposizioni dell’articolo 3 s’intendono specifiche.
 2.4 La determinazione della specificità ai sensi del presente articolo sarà chiaramente suffragata da elementi di prova diretti.
 
 Parte II
+
 Sovvenzioni vietate
+
 Art. 3
 
 Divieto
@@ -13082,9 +14851,9 @@ Divieto
 sovvenzioni, ai sensi dell’articolo 1:
 a)
 
-sovvenzioni condizionate, di diritto o di fatto124, singolarmente o nel quadro
+sovvenzioni condizionate, di diritto o di fatto147, singolarmente o nel quadro
 di altre condizioni generali, ai risultati di esportazione, ivi comprese quelle
-illustrate nell’allegato I125;
+illustrate nell’allegato I148;
 
 b)
 
@@ -13106,30 +14875,32 @@ sovvenzione in questione.
 sospettato di accordare o tenere in essere la sovvenzione in questione deve avviare le
 consultazioni nel più breve tempo possibile. Lo scopo delle consultazioni sarà quello
 di chiarire la situazione e di pervenire ad una soluzione definita di comune accordo.
+4.4 Ove entro 30 giorni149 dalla richiesta di procedere a consultazioni non sia stata
+raggiunta una soluzione di comune gradimento, i Membri che sono parti interessate
+alle consultazioni hanno facoltà di deferire la questione all’Organo di conciliazione
+(«DSB») per l’immediata costituzione di un gruppo speciale, salvo che tale Organo
+non stabilisca per accordo unanime di non costituirlo.
 
-124
+147
 
 Questa norma viene soddisfatta qualora i fatti dimostrino che la concessione di una
 sovvenzione, che non sia legalmente condizionata ai risultati di esportazione, in realtà sia
 legata alle esportazioni o ai proventi derivanti dalle esportazioni, effettivi o previsti.
 Una sovvenzione non sarà considerata una sovvenzione all’esportazione nel senso della
 presente disposizione per il semplice fatto di essere accordata ad imprese esportatrici.
-125 Le misure che nell’allegato I non vengono indicate come sovvenzioni all’esportazione
-non saranno vietate ai sensi di questa o di altre disposizioni del presente Accordo.
+148 Le misure che nell’all. I non vengono indicate come sovvenzioni all’esportazione non
+saranno vietate ai sensi di questa o di altre disposizioni del presente Accordo.
+149 I periodi di tempo citati nel presente art. possono essere prorogati di comune
+accordo.
 
-261
+289
 
 0.632.20
 
 Tariffe doganali
 
-4.4 Ove entro 30 giorni126 dalla richiesta di procedere a consultazioni non sia stata
-raggiunta una soluzione di comune gradimento, i Membri che sono parti interessate
-alle consultazioni hanno facoltà di deferire la questione all’Organo di conciliazione
-(«DSB») per l’immediata costituzione di un gruppo speciale, salvo che tale Organo
-non stabilisca per accordo unanime di non costituirlo.
 4.5 All’atto della sua costituzione, il gruppo speciale può richiedere l’assistenza del
-gruppo permanente di esperti127 (nel presente Accordo denominato «GPE») allo
+gruppo permanente di esperti150 (nel presente Accordo denominato «GPE») allo
 scopo di verificare se la misura in questione sia una sovvenzione vietata. Su richiesta, il GPE procede immediatamente all’esame degli elementi di prova relativi
 all’esistenza e alla natura della misura in questione, fornendo al Membro che la applica
 o la tiene in essere l’opportunità di dimostrare che non si tratta di una sovvenzione
@@ -13155,37 +14926,40 @@ scritta i motivi del ritardo, unitamente ad una previsione del termine entro il 
 presenterà la relazione. In nessun caso il procedimento può superare i 60 giorni. La
 relazione d’appello è adottata dall’Organo di conciliazione e accettata senza riserve
 dalle parti interessate nella controversia, salvo che il DSB non decida per accordo
-unanime di non adottare la relazione entro 20 giorni dalla sua diffusione ai Membri128.
+unanime di non adottare la relazione entro 20 giorni dalla sua diffusione ai Membri151.
+4.10 Qualora la raccomandazione del DSB di conciliazione non venga osservata entro
+il termine specificato dal gruppo speciale, con decorrenza dalla data di adozione della
+relazione del gruppo speciale o dell’organismo d’appello, il DSB concede al Membro
+che si ritiene danneggiato l’autorizzazione a prendere contromisure adeguate152, salvo
+che lo stesso Organo non decida per accordo unanime di respingere la richiesta.
 
-126
+150
+151
 
-I periodi di tempo citati nel presente articolo possono essere prorogati di comune
-accordo.
-127 Come definito nell’articolo 24.
-128 Anche se per questo periodo non è prevista una riunione dell’Organo di conciliazione,
+Come definito nell’art. 24.
+Anche se per questo periodo non è prevista una riunione dell’Organo di conciliazione,
 una riunione sarà comunque tenuta a questo proposito.
+152 Con questa espressione non s’intende consentire l’applicazione di contromisure eccessive
+alla luce del fatto che le sovvenzioni considerate nelle presenti disposizioni sono vietate.
 
-262
+290
 
 Acc. istituente l’OMC
 
 0.632.20
 
-4.10 Qualora la raccomandazione del DSB di conciliazione non venga osservata entro
-il termine specificato dal gruppo speciale, con decorrenza dalla data di adozione della
-relazione del gruppo speciale o dell’organismo d’appello, il DSB concede al Membro
-che si ritiene danneggiato l’autorizzazione a prendere contromisure adeguate129, salvo
-che lo stesso Organo non decida per accordo unanime di respingere la richiesta.
 4.11 Qualora una parte interessata alla controversia faccia richiesta di arbitrato ai
 sensi dell’articolo 22, paragrafo 6 dell’Intesa sulla risoluzione delle controversie
-(«DSU»)130, sarà l’arbitro a determinare se le contromisure sono adeguate131.
+(«DSU»)153, sarà l’arbitro a determinare se le contromisure sono adeguate154.
 4.12 Ai fini delle vertenze condotte ai sensi del presente articolo, eccezion fatta per
 le scadenze specificamente indicate nello stesso, i termini applicabili a norma della
 DSU per la condotta di tali vertenze corrispondono alla metà dei termini previsti
 nella stessa Intesa.
 
 Parte III
+
 Sovvenzioni passibili di azione legale
+
 Art. 5
 
 Effetti pregiudizievoli
@@ -13194,33 +14968,40 @@ Il ricorso, da parte dei Membri, a sovvenzioni di cui ai paragrafi 1 e 2 dell’
 non deve provocare effetti pregiudizievoli per gli interessi di altri Membri, quali:
 a)
 
-danno all’industria nazionale di un altro Membro132;
+danno all’industria nazionale di un altro Membro155;
 
 b)
 
 annullamento o compromissione di vantaggi derivanti, direttamente o indirettamente, ad altri Membri ai sensi del GATT 1994, in particolare i vantaggi
-di concessioni vincolate a norma dell’articolo II del GATT 1994133;
+di concessioni vincolate a norma dell’articolo II del GATT 1994156;
 
 c)
 
-grave pregiudizio agli interessi di un altro Membro134.
+grave pregiudizio agli interessi di un altro Membro157.
 
 Il presente articolo non si applica a sovvenzioni riguardanti prodotti agricoli, come
-previsto all’articolo 13 dell’Accordo sull’agricoltura135.
+previsto all’articolo 13 dell’Accordo sull’agricoltura158.
+Art. 6
 
-129
-130
-131
-132
-133
+Grave pregiudizio
 
-134
+6.1 Esiste un grave pregiudizio ai sensi dell’articolo 5, lettera c) nel caso di:
+a)
 
-135
+153
+154
+155
+156
 
-Con questa espressione non s’intende consentire l’applicazione di contromisure eccessive
-alla luce del fatto che le sovvenzioni considerate nelle presenti disposizioni sono vietate.
-Allegato 2
+157
+
+158
+159
+160
+
+sovvenzionamento totale ad valorem159 di un prodotto che superi il 5 per cento160;
+
+All. 2
 Con questa espressione non s’intende consentire l’applicazione di contromisure eccessive
 alla luce del fatto che le sovvenzioni considerate nelle presenti disposizioni sono vietate.
 L’espressione «danno all’industria nazionale» è qui utilizzata con lo stesso significato con
@@ -13232,21 +15013,17 @@ conformità con la prassi di applicazione delle presenti disposizioni.
 Nel presente Acc. l’espressione «grave pregiudizio agli interessi di un altro Membro» è
 utilizzata con lo stesso significato con cui ricorre nel par. 1 dell’art. XVI del GATT 1994,
 e comprende il rischio di grave pregiudizio.
-Allegati 1A.3
+All. 1A.3
+Il sovvenzionamento totale ad valorem sarà calcolato conformemente alle disposizioni
+dell’all. IV._
+Poiché si prevede che il settore degli aeromobili civili sarà soggetto a regole specifiche
+multilaterali, la soglia indicata nel presente comma non si applica agli aeromobili civili.
 
-263
+291
 
 0.632.20
-Art. 6
 
 Tariffe doganali
-
-Grave pregiudizio
-
-6.1 Esiste un grave pregiudizio ai sensi dell’articolo 5, lettera c) nel caso di:
-a)
-
-sovvenzionamento totale ad valorem136 di un prodotto che superi il 5 per cento137;
 
 b)
 
@@ -13261,7 +15038,7 @@ formulazione di soluzioni a lungo termine e per evitare gravi problemi sociali;
 d)
 
 remissione diretta di debiti, ossia remissione di debiti verso lo Stato, nonché
-sussidi a copertura del rimborso di debiti138.
+sussidi a copertura del rimborso di debiti161.
 
 6.2 In deroga alle disposizioni del paragrafo 1, non sussiste grave pregiudizio ove il
 Membro sovvenzionante dimostri che la sovvenzione in questione non abbia causato
@@ -13286,26 +15063,8 @@ d)
 
 la sovvenzione ha come effetto l’aumento della quota di mercato mondiale
 del Membro sovvenzionante per quanto concerne un particolare prodotto di
-base o una materia prima139 sovvenzionati, rispetto alla quota media detenuta nel triennio precedente, e tale incremento segue un andamento costante
+base o una materia prima162 sovvenzionati, rispetto alla quota media detenuta nel triennio precedente, e tale incremento segue un andamento costante
 nell’arco di tempo durante il quale sono state accordate sovvenzioni.
-
-136
-
-Il sovvenzionamento totale ad valorem sarà calcolato conformemente alle disposizioni
-dell’allegato IV._
-137 Poiché si prevede che il settore degli aeromobili civili sarà soggetto a regole specifiche
-multilaterali, la soglia indicata nel presente comma non si applica agli aeromobili civili.
-138 I Membri riconoscono che, qualora un finanziamento di un programma relativo ad aeromobili civili, basato sul meccanismo delle royalties, non venga rimborsato completamente
-poiché il livello delle vendite effettive risulta inferiore a quello delle vendite previste,
-ciò non costituisce di per sé un grave pregiudizio ai fini del presente comma.
-139 Salvo che al commercio del prodotto o della materia prima in questione non si applichino
-altre norme specifiche concordate su base multilaterale.
-
-264
-
-Acc. istituente l’OMC
-
-0.632.20
 
 6.4 Ai fini del paragrafo 3, lettera b), l’espressione «dirottare o ostacolare le esportazioni» si riferisce ai casi in cui, ferme le disposizioni del paragrafo 7, sia stato
 dimostrato un cambiamento nelle quote di mercato relative, a svantaggio del prodotto simile non sovvenzionato (nell’arco di un periodo di tempo adeguatamente rappresentativo, sufficiente a dimostrare chiare tendenze nello sviluppo del mercato per
@@ -13313,6 +15072,21 @@ il prodotto interessato, che normalmente equivale almeno ad un anno). Con l’es
 seguenti situazioni: a) la quota di mercato del prodotto sovvenzionato registra un
 incremento; b) la quota di mercato del prodotto sovvenzionato rimane costante in
 circostanze nelle quali, in assenza della sovvenzione, sarebbe diminuita; c) la quota
+
+161
+
+I Membri riconoscono che, qualora un finanziamento di un programma relativo ad aeromobili civili, basato sul meccanismo delle royalties, non venga rimborsato completamente
+poiché il livello delle vendite effettive risulta inferiore a quello delle vendite previste,
+ciò non costituisce di per sé un grave pregiudizio ai fini del presente comma.
+162 Salvo che al commercio del prodotto o della materia prima in questione non si applichino
+altre norme specifiche concordate su base multilaterale.
+
+292
+
+Acc. istituente l’OMC
+
+0.632.20
+
 di mercato del prodotto sovvenzionato diminuisce, ma ad un ritmo più lento di come
 sarebbe stato in mancanza della sovvenzione.
 6.5 Ai fini del paragrafo 3, lettera c), l’espressione «vendita a prezzi inferiori» comprende i casi in cui la vendita a prezzi inferiori sia stata dimostrata mediante un
@@ -13327,9 +15101,9 @@ disponibili alle parti di una controversia insorta ai sensi dell’articolo 7, e
 speciale costituito ai sensi dell’articolo 7, paragrafo 4, tutte le informazioni pertinenti che si possono ottenere in merito ai cambiamenti nelle quote di mercato delle
 parti in causa, nonché riguardo ai prezzi dei prodotti interessati.
 6.7 Non si riscontreranno casi di «dirottamento o impedimento» risultanti in un
-grave pregiudizio ai sensi del paragrafo 3, ove sussista140 una delle seguenti circostanze nell’arco del periodo in questione:
+grave pregiudizio ai sensi del paragrafo 3, ove sussista163 una delle seguenti circostanze nell’arco del periodo in questione:
 
-140
+163
 
 a)
 
@@ -13350,16 +15124,6 @@ maggiore che incidano in misura sostanziale sulla produzione, le qualità, le
 quantità o i prezzi del prodotto disponibile per l’esportazione da parte del
 Membro che si ritiene danneggiato;
 
-Il fatto che determinate circostanze vengano citate nel presente paragrafo non conferisce
-di per sé alle stesse uno status legale ai sensi del GATT 1994 o del presente Acc.
-Tali circostanze non debbono essere isolate, sporadiche o comunque poco significative.
-
-265
-
-0.632.20
-
-Tariffe doganali
-
 d)
 
 esistenza di accordi che limitano le esportazioni dal Membro che si ritiene
@@ -13377,10 +15141,20 @@ f)
 
 mancata conformità con le norme e altri regolamenti nel paese importatore.
 
+Il fatto che determinate circostanze vengano citate nel presente par. non conferisce di per
+sé alle stesse uno status legale ai sensi del GATT 1994 o del presente Acc.
+Tali circostanze non debbono essere isolate, sporadiche o comunque poco significative.
+
+293
+
+0.632.20
+
+Tariffe doganali
+
 6.8 In assenza delle circostanze citate al paragrafo 7, l’esistenza di un grave pregiudizio dovrebbe essere determinata sulla base delle informazioni presentate al gruppo
 speciale o ottenute dallo stesso, ivi comprese le informazioni fornite conformemente
 alle disposizioni dell’allegato V.
-6.9 Il presente articolo non si applica alle sovvenzioni mantenute per i prodotti agricoli, come previsto dall’articolo 13 dell’Accordo sull’agricoltura141.
+6.9 Il presente articolo non si applica alle sovvenzioni mantenute per i prodotti agricoli, come previsto dall’articolo 13 dell’Accordo sull’agricoltura164.
 Art. 7
 
 Mezzi di tutela
@@ -13391,41 +15165,44 @@ pregiudizio, esso ha facoltà di chiedere che si proceda a consultazioni con tal
 Membro.
 7.2 Ogni richiesta di consultazioni ai sensi del paragrafo 1 dovrà includere una relazione sugli elementi di prova disponibili in merito a) all’esistenza e alla natura della
 sovvenzione in questione e b) al danno causato all’industria nazionale, ovvero
-all’annullamento o compromissione, o al grave pregiudizio142 causato agli interessi
+all’annullamento o compromissione, o al grave pregiudizio165 causato agli interessi
 del Membro che richiede di procedere a consultazioni.
 7.3 A seguito di una richiesta di consultazioni ai sensi del paragrafo 1, il Membro
 sospettato di accordare o tenere in essere la sovvenzione in questione deve avviare le
 consultazioni nel più breve tempo possibile. Lo scopo delle consultazioni sarà quello di
 chiarire la situazione e di pervenire ad una soluzione stabilita di comune accordo.
-7.4 Ove entro 60 giorni143 le consultazioni non sfocino in una soluzione di comune
+7.4 Ove entro 60 giorni166 le consultazioni non sfocino in una soluzione di comune
 gradimento, i Membri che sono parti interessate alle consultazioni hanno facoltà di
 deferire la questione all’Organo di conciliazione (DSB) per l’immediata costituzione
 di un gruppo speciale, salvo che lo stesso DSB non decida per accordo unanime di
 non costituirlo. La composizione del gruppo speciale e le sue attribuzioni saranno
 fissate entro quindici giorni dalla data della sua costituzione.
-
-141
-142
-
-Allegati 1A.3
-Qualora la richiesta si riferisca ad una sovvenzione che si ritiene debba sfociare in un
-grave pregiudizio ai sensi del par. 1 dell’art. 6, gli elementi di prova a dimostrazione
-di tale grave pregiudizio si possono limitare alle prove disponibili in merito al fatto che
-siano state o meno soddisfatte le condizioni del par. 1 dell’art. 6.
-143 I periodi di tempo citati nel presente articolo possono essere prorogati di comune accordo.
-
-266
-
-Acc. istituente l’OMC
-
-0.632.20
-
 7.5 Il gruppo speciale procede all’esame della questione e presenta una relazione
 finale alle parti interessate nella controversia. La relazione è diffusa a tutti i Membri
 entro 120 giorni dalla data della composizione e della definizione delle attribuzioni
 concesse al gruppo speciale.
 7.6 Entro 30 giorni dalla sua distribuzione a tutti i Membri, la relazione del gruppo
-speciale è adottata dal DSB144, a meno che una delle parti implicate nella controversia non notifichi formalmente allo stesso la sua decisione di interporre appello,
+speciale è adottata dal DSB167, a meno che una delle parti implicate nella controver-
+
+164
+165
+
+All. 1A.3
+Qualora la richiesta si riferisca ad una sovvenzione che si ritiene debba sfociare in un
+grave pregiudizio ai sensi del par. 1 dell’art. 6, gli elementi di prova a dimostrazione
+di tale grave pregiudizio si possono limitare alle prove disponibili in merito al fatto che
+siano state o meno soddisfatte le condizioni del par. 1 dell’art. 6.
+166 I periodi di tempo citati nel presente art. possono essere prorogati di comune accordo.
+167 Anche se per questo periodo non è prevista una riunione del DSB ne sarà comunque
+tenuta una a tale proposito.
+
+294
+
+Acc. istituente l’OMC
+
+0.632.20
+
+sia non notifichi formalmente allo stesso la sua decisione di interporre appello,
 ovvero che il DSB decida per accordo unanime di non adottare la relazione.
 7.7 In caso di appello contro la relazione del gruppo speciale, l’organismo di appello emette la sua decisione entro 60 giorni dalla data alla quale la parte in causa
 notifica formalmente la sua intenzione di interporre appello. Ove l’organismo di
@@ -13435,7 +15212,7 @@ unitamente ad una previsione del termine entro il quale presenterà la relazione
 nessun caso il procedimento potrà superare i 90 giorni. La relazione d’appello è
 adottata dal DSB e accettata senza riserve dalle parti implicate nella controversia,
 salvo che il DSB non decida per accordo unanime di non adottare tale relazione
-entro 20 giorni dalla sua diffusione ai Membri145.
+entro 20 giorni dalla sua diffusione ai Membri168.
 7.8 Qualora venga adottata la relazione del gruppo speciale o dell’organismo di
 appello, nella quale si specifichi che una sovvenzione abbia causato effetti pregiudizievoli per gli interessi di un altro Membro ai sensi dell’articolo 5, il Membro che
 accorda o mantiene tale sovvenzione prende misure adeguate per eliminare tali
@@ -13446,89 +15223,74 @@ alla quale l’Organo di conciliazione adotta la relazione del gruppo speciale o
 adeguate contromisure, commisurate al grado e alla natura degli effetti pregiudizievoli di cui si sia accertata l’esistenza, a meno che lo stesso Organo di conciliazione
 non stabilisca per accordo unanime di respingere la richiesta.
 7.10 Qualora una parte implicata nella controversia faccia richiesta di arbitrato ai
-sensi dell’articolo 22, paragrafo 6, dell’Intesa sulla risoluzione delle controversie146,
+sensi dell’articolo 22, paragrafo 6, dell’Intesa sulla risoluzione delle controversie169,
 sarà l’arbitro a determinare se le contromisure sono commisurate al grado e alla
 natura degli effetti pregiudizievoli di cui si sia accertata l’esistenza.
 
-144
-
-Anche se per questo periodo non è prevista una riunione del DSB ne sarà comunque
-tenuta una a tale proposito.
-145 Anche se in questo periodo non è prevista una riunione del DSB ne sarà comunque tenuta
-una a tale proposito.
-146 Allegato 2
-
-267
-
-0.632.20
-
-Tariffe doganali
-
 Parte IV
+
 Sovvenzioni non passibili di azione legale
+
 Art. 8
 
 Definizione di sovvenzioni non passibili di azione legale
 
-8.1 Sono da considerarsi non passibili di azione legale le seguenti sovvenzioni147:
+8.1 Sono da considerarsi non passibili di azione legale le seguenti sovvenzioni170:
 a)
 
 sovvenzioni che non siano specifiche ai sensi dell’articolo 2;
 
+168
+
+Anche se in questo periodo non è prevista una riunione del DSB ne sarà comunque tenuta
+una a tale proposito.
+169 All. 2
+170 Si dà atto che l’assistenza governativa per diversi scopi è ampiamente fornita dai Membri
+e che il semplice fatto che tale assistenza non si possa qualificare come trattamento non
+suscettibile di azione legale ai sensi del presente art. non limita di per sé la facoltà dei
+Membri di fornirla.
+
+295
+
+0.632.20
 b)
+
+Tariffe doganali
 
 sovvenzioni specifiche ai sensi dell’articolo 2, ma che soddisfino le condizioni previste al paragrafo 2, lettere a), b) o c) che seguono.
 
 8.2 In deroga alle disposizioni delle Parti III e V, non sono passibili di azione legale
 le seguenti sovvenzioni:
-
-147
-
-268
-
-Si dà atto che l’assistenza governativa per diversi scopi è ampiamente fornita dai Membri
-e che il semplice fatto che tale assistenza non si possa qualificare come trattamento non
-suscettibile di azione legale ai sensi del presente articolo non limita di per sé la facoltà dei
-Membri di fornirla.
-
-Acc. istituente l’OMC
-
 a)
 
-148
-149
+171
+172
 
-150
+173
 
-151
+174
 
-152
+175
 
-153
+176
 
-154
+177
 
-0.632.20
+296
 
 assistenza per attività di ricerca svolte da imprese o da istituti di formazione
-di istruzione superiore o di ricerca sulla base di contratti stipulati con imprese, ove148 149 150 l’assistenza non rappresenti151 più del 75 per cento dei costi
-di ricerca industriale152, ovvero il 50 per cento dei costi dell’attività di svi
-luppo precompetitiva153 154; e purché tale assistenza sia limitata esclusivamente a quanto segue:
+di istruzione superiore o di ricerca sulla base di contratti stipulati con imprese, ove171 172 173 l’assistenza non rappresenti174 più del 75 per cento dei costi
+di ricerca industriale175, ovvero il 50 per cento dei costi dell’attività di sviluppo precompetitiva176 177; e purché tale assistenza sia limitata esclusivamente a quanto segue:
 i) costo del personale (ricercatori, tecnici e altro personale di supporto,
 impiegato esclusivamente nell’attività di ricerca);
 ii) costo di strumenti, attrezzature, terreni ed edifici utilizzati in forma
 esclusiva e permanente (salvo quando alienati su base commerciale) per
 l’attività di ricerca;
-iii) costi di consulenza e servizi equivalenti utilizzati esclusivamente per
-l’attività di ricerca, ivi compresa l’acquisizione di dati di ricerche, conoscenze tecniche, brevetti, ecc.;
-iv) spese generali aggiuntive sostenute in conseguenza diretta dell’attività
-di ricerca;
 
 Poiché si prevede che il settore degli aeromobili civili sarà soggetto a regole specifiche
 multilaterali, la soglia indicata nel presente comma non si applica agli aeromobili civili.
-Al più tardi 18 mesi dopo l’entrata in vigore dell’Accordo OMC, il Comitato per le
-sovvenzioni e le misure compensative, previsto all’art. 24 (denominato nel presente Acc.
-il «Comitato») verificherà il funzionamento delle disposizioni del comma 2 a) nell’intento
+Al più tardi 18 mesi dopo l’entrata in vigore dell’Acc. OMC, il Comitato per le sovvenzioni e le misure compensative, previsto all’art. 24 (denominato nel presente Acc. il
+«Comitato») verificherà il funzionamento delle disposizioni del comma 2 a) nell’intento
 di apportare tutte le modifiche necessarie per migliorarlo. Nel considerare possibili
 modifiche, il Comitato esaminerà con attenzione le definizioni delle categorie elencate nel
 presente comma, alla luce dell’esperienza acquisita dai Membri nel quadro di programmi
@@ -13537,7 +15299,7 @@ Le disposizioni del presente Acc. non si applicano ad attività di ricerca di ba
 autonomamente da istituti di istruzione superiore o di ricerca. Con il termine «ricerca di
 base» s’intende un ampliamento delle conoscenze generali scientifiche e tecniche non
 connesso ad obiettivi industriali o commerciali.
-I livelli consentiti di assistenza non passibile di azione legale di cui al presente paragrafo
+I livelli consentiti di assistenza non passibile di azione legale di cui al presente par.
 saranno definiti con riferimento ai costi totali riconosciuti, sostenuti nell’arco della durata
 di un singolo progetto.
 Con il termine «ricerca industriale» s’intende una ricerca pianificata o un’indagine critica
@@ -13561,25 +15323,24 @@ supererà la media semplice dei livelli consentiti di assistenza non soggetta a 
 applicabili alle due categorie che precedono, calcolati sulla base di tutti i costi riconosciuti
 indicati alle voci da i) a v) del presente comma.
 
-269
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-v)
-
-altri costi di gestione (ad es. per materiali, forniture e simili) sostenute
+iii) costi di consulenza e servizi equivalenti utilizzati esclusivamente per
+l’attività di ricerca, ivi compresa l’acquisizione di dati di ricerche, conoscenze tecniche, brevetti, ecc.;
+iv) spese generali aggiuntive sostenute in conseguenza diretta dell’attività
+di ricerca;
+v) altri costi di gestione (ad es. per materiali, forniture e simili) sostenute
 in conseguenza diretta dell’attività di ricerca;
-
 b)
 
-assistenza a favore di regioni svantaggiate nel territorio di un Membro, fornita nell’ambito di un quadro generale di sviluppo regionale155, di carattere
-non specifico (ai sensi dell’art. 2) e limitata a regioni in possesso dei requisiti, fermo restando che:
+assistenza a favore di regioni svantaggiate nel territorio di un Membro, fornita nell’ambito di un quadro generale di sviluppo regionale178, di carattere
+non specifico (ai sensi dell’Art. 2) e limitata a regioni in possesso dei requisiti, fermo restando che:
 i) ciascuna regione svantaggiata dev’essere un’area geografica continua
 chiaramente delimitata con un’identità amministrativa ed economica
 ben definibile;
-ii) la regione è considerata svantaggiata sulla base di criteri neutri e oggettivi156, dai quali risulta evidente che le difficoltà dell’area non derivano
+ii) la regione è considerata svantaggiata sulla base di criteri neutri e oggettivi179, dai quali risulta evidente che le difficoltà dell’area non derivano
 da circostanze temporanee; i criteri devono essere enunciati chiaramente in leggi, regolamenti o altri documenti ufficiali, in modo da poter
 essere verificati;
 iii) i criteri devono includere una valutazione dello sviluppo economico,
@@ -13591,23 +15352,14 @@ cento della media del territorio interessato;
 la valutazione deve riguardare un periodo di tre anni e può comunque essere
 composita ed includere altri fattori;
 
-c)
-
-155
-
-assistenza finalizzata a promuovere l’adeguamento degli impianti esistenti157
-ai nuovi obblighi in materia ambientale imposti da leggi e/o regolamenti e
-che risultano in maggiori vincoli e oneri finanziari per le imprese, purché
-tale assistenza:
-i) sia una misura una tantum e non ricorrente; e
-ii) sia limitata al 20 per cento del costo dell’adattamento; e
+178
 
 Con l’espressione «quadro generale di sviluppo regionale» s’intende che i programmi
 regionali di sovvenzione rientrano in una politica di sviluppo regionale organica e di
 applicazione generale e che le sovvenzioni per lo sviluppo regionale non vengono
 concesse in aree geografiche isolate che non hanno, neppure potenzialmente, alcuna
 influenza sullo sviluppo della regione.
-156 Con l’espressione «criteri neutri e oggettivi» s’intendono criteri che non favoriscono
+179 Con l’espressione «criteri neutri e oggettivi» s’intendono criteri che non favoriscono
 determinate regioni al di là di quanto sia opportuno ai fini dell’eliminazione o della
 riduzione di disparità regionali nel quadro della politica di sviluppo regionale. A questo
 proposito, i programmi di sovvenzione regionali prevedono dei tetti all’ammontare
@@ -13618,24 +15370,30 @@ lavoro. Nell’ambito di tali tetti, la ripartizione dell’assistenza sarà suf
 ed equa, in modo da evitare l’uso predominante di una sovvenzione da parte di certe
 imprese, o la concessione di importi eccessivamente elevati a favore di certe imprese,
 come previsto all’art. 2.
-157 Con l’espressione «impianti esistenti » s’intendono gli impianti già operativi da almeno
-due anni al momento dell’imposizione di nuovi obblighi in materia ambientale.
 
-270
-
-Acc. istituente l’OMC
+297
 
 0.632.20
+c)
 
+Tariffe doganali
+
+assistenza finalizzata a promuovere l’adeguamento degli impianti esistenti180
+ai nuovi obblighi in materia ambientale imposti da leggi e/o regolamenti e
+che risultano in maggiori vincoli e oneri finanziari per le imprese, purché
+tale assistenza:
+i) sia una misura una tantum e non ricorrente; e
+ii) sia limitata al 20 per cento del costo dell’adattamento; e
 iii) non copra il costo di sostituzione e di gestione dell’investimento assistito, che dev’essere totalmente a carico delle imprese; e
 iv) sia direttamente collegata e proporzionata alla riduzione delle nocività e
 dell’inquinamento pianificata dall’impresa, e non si riferisca a eventuali
 risparmi ottenibili nei costi di produzione;
 v) sia disponibile per tutte le imprese che possono adottare le nuove attrezzature e/o i nuovi processi di produzione.
+
 8.3 Un programma di sovvenzioni per il quale si invochino le disposizioni del paragrafo 2 deve essere notificato al Comitato prima della sua attuazione, conformemente alle disposizioni della Parte VII. La notifica deve essere sufficientemente dettagliata, al fine di consentire agli altri Membri di valutare la conformità del programma con le condizioni e i criteri esposti nelle disposizioni pertinenti del paragrafo 2. I Membri inoltre provvedono a fornire al Comitato aggiornamenti annuali di
 tali notifiche, in particolare fornendo informazioni in merito alla spesa globale per
 ciascun programma e a eventuali modifiche apportate al programma. Gli altri Membri hanno il diritto di chiedere informazioni su singoli casi di sovvenzioni concesse a
-norma di un programma oggetto di notifica158.
+norma di un programma oggetto di notifica181.
 8.4 Su richiesta di un Membro, il Segretariato procede all’esame di una notifica
 effettuata ai sensi del paragrafo 3 e, ove necessario, chiede ulteriori informazioni al
 Membro sovvenzionante in merito al programma notificato oggetto di esame, provvedendo in seguito a comunicare le proprie conclusioni al Comitato. Quest’ultimo,
@@ -13649,24 +15407,26 @@ su richiesta, a eventuali modifiche sostanziali di un programma notificate negli
 aggiornamenti annuali di cui al paragrafo 3.
 8.5 Su richiesta di un Membro, l’accertamento effettuato dal comitato, di cui al
 paragrafo 4, ovvero il mancato accertamento da parte dello stesso, nonché la violazione, in singoli casi, delle condizioni esposte in un programma oggetto di notifica
+
+180
+
+Con l’espressione «impianti esistenti » s’intendono gli impianti già operativi da almeno
+due anni al momento dell’imposizione di nuovi obblighi in materia ambientale.
+181 Si dà atto del fatto che nulla di quanto contenuto in questa disposizione richiede la
+divulgazione di informazioni confidenziali, ivi comprese informazioni commerciali
+riservate.
+
+298
+
+Acc. istituente l’OMC
+
+0.632.20
+
 sono sottoposti a procedura vincolante di arbitrato. Il collegio arbitrale presenta le
 sue conclusioni ai Membri entro 120 giorni dalla data in cui la questione è stata
 sottoposta ad arbitrato. Salvo per quanto diversamente disposto nel presente paragrafo, le procedure di arbitrato che si tengono a norma dello stesso sono soggette
-all’Intesa sulla risoluzione delle controversie159.
-
-158
-
-Si dà atto del fatto che nulla di quanto contenuto in questa disposizione richiede la
-divulgazione di informazioni confidenziali, ivi comprese informazioni commerciali
-riservate.
-159 Allegato 2
-
-271
-
-0.632.20
+all’Intesa sulla risoluzione delle controversie182.
 Art. 9
-
-Tariffe doganali
 
 Consultazioni e mezzi di tutela autorizzati
 
@@ -13689,39 +15449,28 @@ conferirà al Membro richiedente l’autorizzazione a prendere adeguate contromi
 commisurate al grado e alla natura degli effetti pregiudizievoli di cui si sia accertata
 l’esistenza.
 
-Parte V
-Misure compensative
-Art. 10
+182
 
-Applicazione dell’articolo VI del GATT 1994160
+All. 2
 
-I Membri prendono tutte le misure necessarie per garantire che l’imposizione di un
-dazio compensativo161 su qualsivoglia prodotto del territorio di un Membro, impor-
-
-160
-
-272
-
-Le disposizioni delle Parti II o III possono essere invocate in parallelo con le disposizioni
-della Parte V; tuttavia, per quanto concerne gli effetti di una particolare sovvenzione sul
-mercato nazionale del Membro importatore, è ammessa solo una forma di compensazione
-(un dazio compensativo, ove siano soddisfatti i requisiti della Parte V, o una contromisura
-ai sensi degli art. 4 o 7). Le disposizioni delle Parti III e V non possono essere invocate in
-relazione a misure considerate non passibili di azione legale conformemente alle
-disposizioni della Parte IV. Tuttavia le misure citate all’art. 8, par. 1 lett. a), sono soggette
-a verifica al fine di determinare se si tratta di misure specifiche ai sensi dell’art. 2. Inoltre,
-nel caso di una sovvenzione di cui all’art. 8, par. 2, concessa nell’ambito di un programma
-che non sia stato notificato in conformità all’art. 8, par. 3, le disposizioni delle Parti III e
-V possono comunque essere invocate, ma tale sovvenzione sarà considerata non passibile
-di azione legale, ove risulti conforme alle norme indicate all’art. 8, par. 2.
-
-Acc. istituente l’OMC
+299
 
 0.632.20
 
-tato nel territorio di un altro Membro, sia conforme alle disposizioni dell’articolo VI
-del GATT 1994 e ai termini del presente Accordo. Si potranno istituire dazi compensativi esclusivamente a seguito di inchieste aperte162 e condotte conformemente
-alle disposizioni del presente Accordo e dell’Accordo sull’agricoltura163.
+Tariffe doganali
+
+Parte V
+
+Misure compensative
+
+Art. 10
+
+Applicazione dell’articolo VI del GATT 1994183
+
+I Membri prendono tutte le misure necessarie per garantire che l’imposizione di un
+dazio compensativo184 su qualsivoglia prodotto del territorio di un Membro, importato nel territorio di un altro Membro, sia conforme alle disposizioni dell’articolo VI
+del GATT 1994 e ai termini del presente Accordo. Si potranno istituire dazi compensativi esclusivamente a seguito di inchieste aperte185 e condotte conformemente
+alle disposizioni del presente Accordo e dell’Accordo sull’agricoltura186.
 Art. 11
 
 Inizio della procedura e successiva inchiesta
@@ -13736,15 +15485,43 @@ considerarsi sufficiente a soddisfare i requisiti imposti dal presente paragrafo
 domanda deve contenere tutte le informazioni di cui il richiedente possa ragionevolmente disporre relativamente a quanto segue:
 i)
 
+183
+
 identità del richiedente con una descrizione del volume e del valore della
 produzione nazionale del prodotto simile da parte del richiedente stesso. Ove
 la domanda scritta venga presentata per conto dell’industria nazionale, essa
 deve definire l’industria per conto della quale è presentata la domanda sulla
 base di un elenco di tutti i produttori nazionali noti (ovvero associazioni di
+
+Le disposizioni delle Parti II o III possono essere invocate in parallelo con le disposizioni
+della Parte V; tuttavia, per quanto concerne gli effetti di una particolare sovvenzione sul
+mercato nazionale del Membro importatore, è ammessa solo una forma di compensazione
+(un dazio compensativo, ove siano soddisfatti i requisiti della Parte V, o una contromisura
+ai sensi degli art. 4 o 7). Le disposizioni delle Parti III e V non possono essere invocate in
+relazione a misure considerate non passibili di azione legale conformemente alle
+disposizioni della Parte IV. Tuttavia le misure citate all’art. 8, par. 1 lett. a), sono soggette
+a verifica al fine di determinare se si tratta di misure specifiche ai sensi dell’art. 2. Inoltre,
+nel caso di una sovvenzione di cui all’art. 8, par. 2, concessa nell’ambito di un programma
+che non sia stato notificato in conformità all’art. 8, par. 3, le disposizioni delle Parti III e
+V possono comunque essere invocate, ma tale sovvenzione sarà considerata non passibile
+di azione legale, ove risulti conforme alle norme indicate all’art. 8, par. 2.
+184 Con l’espressione «dazio compensativo» si deve intendere un diritto speciale applicato al
+fine di neutralizzare una sovvenzione accordata, direttamente o indirettamente,
+alla fabbricazione, alla produzione o all’esportazione di qualsiasi merce, in conformità del
+par. 3 dell’art. VI del GATT 1994.
+185 Il termine «aperta», usato in appresso, si riferisce all’atto procedurale con il quale un
+Membro apre formalmente un’inchiesta come previsto all’art. 11.
+186 All. 1A.3
+
+300
+
+Acc. istituente l’OMC
+
+0.632.20
+
 produttori nazionali) del prodotto similare e, nei limiti del possibile, una
 descrizione del volume e del valore della produzione nazionale del prodotto
 simile facente capo a tali produttori;
-
 ii)
 
 descrizione completa del prodotto ritenuto sovvenzionato, nome del paese o
@@ -13756,23 +15533,6 @@ iv) prove del fatto che un presunto danno ad un’industria nazionale sia dovuto
 agli effetti delle sovvenzioni accordate a determinate importazioni sovvenzionate; tali prove comprendono informazioni sull’evoluzione del volume
 delle importazioni in presunto regime di sovvenzione, sul loro effetto sui
 prezzi del prodotto simile sul mercato nazionale e sul conseguente impatto di
-
-161
-
-Con l’espressione «dazio compensativo» si deve intendere un diritto speciale applicato al
-fine di neutralizzare una sovvenzione accordata, direttamente o indirettamente,
-alla fabbricazione, alla produzione o all’esportazione di qualsiasi merce, in conformità del
-par. 3 dell’art. VI del GATT 1994.
-162 Il termine «aperta», usato in appresso, si riferisce all’atto procedurale con il quale un
-Membro apre formalmente un’inchiesta come previsto all’articolo 11.
-163 Allegato 1A.3
-
-273
-
-0.632.20
-
-Tariffe doganali
-
 tali importazioni sull’industria nazionale, effetti evidenziati dai pertinenti
 fattori e indici che influiscono sull’andamento dell’industria nazionale, come
 quelli elencati all’articolo 15, paragrafi 2 e 4.
@@ -13781,8 +15541,8 @@ prova addotti nella domanda per determinare se siano sufficienti a giustificare
 l’apertura di un’inchiesta.
 11.4 Un’inchiesta a norma del paragrafo 1 può essere aperta solo se le autorità
 hanno accertato, dopo aver esaminato il grado di sostegno o di opposizione alla
-domanda espresso164 dai produttori nazionali del prodotto simile, che la domanda
-stessa è presentata dall’industria nazionale o per suo conto165. La domanda s’intende
+domanda espresso187 dai produttori nazionali del prodotto simile, che la domanda
+stessa è presentata dall’industria nazionale o per suo conto188. La domanda s’intende
 presentata «dall’industria nazionale o per suo conto» se riceve il sostegno di quei
 produttori nazionali il cui prodotto complessivo costituisce oltre il 50 per cento della
 produzione totale del prodotto simile facente capo a quella parte di industria nazionale che ha espresso sostegno o opposizione alla domanda. Tuttavia, l’inchiesta non
@@ -13791,6 +15551,21 @@ domanda rappresentino meno del 25 per cento della produzione totale del prodotto
 simile facente capo all’industria nazionale.
 11.5 Salvo nel caso in cui sia stata presa la decisione di avviare l’inchiesta, le autorità devono astenersi dal pubblicizzare la domanda di avvio dell’inchiesta.
 11.6 Qualora, in casi particolari, le autorità interessate decidano di avviare un’inchiesta senza aver ricevuto una domanda scritta in tal senso da un’industria nazionale o per suo conto, esse procedono solo in presenza di sufficienti elementi di prova
+
+187
+
+Nel caso di industrie frammentate, composte da un numero estremamente elevato di
+produttori, le autorità possono basarsi, per accertare il sostegno o l’opposizione alla domanda, su tecniche di campionatura statisticamente valide.
+188 I Membri sono a conoscenza del fatto che nel territorio di determinati Membri i dipendenti di produttori nazionali del prodotto simile, ovvero rappresentanti dei dipendenti,
+possono presentare o sostenere una domanda per l’apertura di un’inchiesta ai sensi del
+par. 1.
+
+301
+
+0.632.20
+
+Tariffe doganali
+
 dell’esistenza della sovvenzione, del pregiudizio e del nesso di causalità di cui al
 paragrafo 2, che giustifichino l’apertura dell’inchiesta.
 11.7 Degli elementi di prova dell’esistenza della sovvenzione e del pregiudizio si
@@ -13805,21 +15580,6 @@ d’origine e il Membro importatore.
 11.9 Le autorità devono respingere una domanda presentata ai sensi del paragrafo 1
 e chiudere tempestivamente la relativa inchiesta non appena si convincano che gli
 elementi di prova relativi alla sovvenzione o al pregiudizio non sono sufficienti a
-
-164
-
-Nel caso di industrie frammentate, composte da un numero estremamente elevato di
-produttori, le autorità possono basarsi, per accertare il sostegno o l’opposizione alla domanda, su tecniche di campionatura statisticamente valide.
-165 I Membri sono a conoscenza del fatto che nel territorio di determinati Membri i dipendenti di produttori nazionali del prodotto simile, ovvero rappresentanti dei dipendenti,
-possono presentare o sostenere una domanda per l’apertura di un’inchiesta ai sensi del
-par. 1.
-
-274
-
-Acc. istituente l’OMC
-
-0.632.20
-
 giustificare la prosecuzione della procedura. La chiusura dell’inchiesta sarà immediata qualora l’ammontare della sovvenzione sia minimo o qualora il volume delle
 importazioni sovvenzionate, effettive o potenziali, o il pregiudizio, siano di entità
 trascurabile. Ai fini del presente paragrafo, l’ammontare della sovvenzione è considerato minimo se inferiore all’1 per cento ad valorem.
@@ -13834,46 +15594,42 @@ Elementi di prova
 di presentare in forma scritta tutti gli elementi di prova che esse ritengano pertinenti
 rispetto all’inchiesta in questione.
 12.1.1 Gli esportatori, i produttori stranieri o i Membri interessati che riceveranno il
-questionario relativo ad un’inchiesta in merito a dazi compensativi avranno un termine di almeno 30 giorni per la risposta166. L’eventuale richiesta di proroga del termine di 30 giorni riceverà la debita attenzione e, se adeguatamente motivata, darà
+questionario relativo ad un’inchiesta in merito a dazi compensativi avranno un termine di almeno 30 giorni per la risposta189. L’eventuale richiesta di proroga del termine di 30 giorni riceverà la debita attenzione e, se adeguatamente motivata, darà
 luogo alla concessione della proroga nei limiti del possibile.
 12.1.2 Fermo restando l’obbligo di tutelare le informazioni riservate, gli elementi di
 prova presentati in forma scritta da uno dei Membri o da una delle parti interessate
 sono tempestivamente trasmessi agli altri Membri o parti coinvolti nell’inchiesta.
-12.1.3 Non appena avviata un’inchiesta, le autorità trasmettono il testo integrale
-della domanda scritta ricevuta a norma dell’articolo 11, paragrafo 1 agli esportatori
-noti167 e alle autorità del Membro esportatore, mettendolo, su richiesta, a disposizione anche delle altre parti interessate. L’esigenza di tutelare le informazioni riservate sarà tenuta nel debito conto, come previsto dal paragrafo 4.
-12.2 I Membri interessati e le parti interessate hanno inoltre il diritto, giustificandone il motivo, di presentare le informazioni oralmente. In tal caso, a tali Membri e
-parti interessati sarà richiesto in seguito di trasporre in forma scritta le rispettive
-dichiarazioni. La decisione delle autorità inquirenti si potrà basare esclusivamente su
-informazioni ed argomenti contenuti nelle registrazioni scritte dell’autorità fornite ai
-Membri interessati e alle parti interessate coinvolti nell’inchiesta, tenendo in debito
-conto l’esigenza di tutelare le informazioni confidenziali.
 
-166
+189
+
+302
 
 Di norma, per gli esportatori il termine decorre dalla data di ricevimento del questionario,
 che a tal fine s’intende ricevuto a una settimana dalla data di spedizione all’intervistato o
 di trasmissione alla competente rappresentanza diplomatica dell’esportatore Membro
 oppure, nel caso di un Membro dell’OMC con un territorio doganale separato,
 alla rappresentanza ufficiale del territorio di esportazione.
-167 Fermo restando che, qualora il numero degli esportatori interessati sia particolarmente
-elevato, il testo integrale della domanda scritta dovrà essere trasmesso solo alle autorità
-dell’esportatore Membro o alla relativa associazione di categoria che in seguito
-provvederà a inoltrarne copia agli esportatori interessati.
 
-275
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
+12.1.3 Non appena avviata un’inchiesta, le autorità trasmettono il testo integrale
+della domanda scritta ricevuta a norma dell’articolo 11, paragrafo 1 agli esportatori
+noti190 e alle autorità del Membro esportatore, mettendolo, su richiesta, a disposizione anche delle altre parti interessate. L’esigenza di tutelare le informazioni riservate sarà tenuta nel debito conto, come previsto dal paragrafo 4.
+12.2 I Membri interessati e le parti interessate hanno inoltre il diritto, giustificandone il motivo, di presentare le informazioni oralmente. In tal caso, a tali Membri e
+parti interessati sarà richiesto in seguito di trasporre in forma scritta le rispettive
+dichiarazioni. La decisione delle autorità inquirenti si potrà basare esclusivamente su
+informazioni ed argomenti contenuti nelle registrazioni scritte dell’autorità fornite ai
+Membri interessati e alle parti interessate coinvolti nell’inchiesta, tenendo in debito
+conto l’esigenza di tutelare le informazioni confidenziali.
 12.3 Nei limiti del possibile, le autorità danno tempestivamente a tutti i Membri
 interessati e alle parti interessate la possibilità di prendere visione di tutte le informazioni che non siano di natura riservata secondo la definizione del paragrafo 4, che
 siano pertinenti per la preparazione delle loro argomentazioni e utilizzate dalle autorità nell’ambito di un’inchiesta in materia di dazi compensativi, consentendo alle
 parti di predisporre le loro difese sulla base di tali informazioni.
 12.4 Tutti i dati che per loro stessa natura sono riservati (ad es. perché la loro divulgazione garantirebbe un notevole vantaggio competitivo a un concorrente o, al contrario, pregiudicherebbe gravemente il soggetto che ha fornito l’informazione o la
 persona dalla quale l’ha ottenuta), o che sono stati forniti in via riservata dalle parti
-interessate dall’inchiesta, previa presentazione di fondati motivi devono essere trattati come tali dalle autorità, e non dovranno essere divulgati senza l’espresso consenso della parte che li ha forniti168.
+interessate dall’inchiesta, previa presentazione di fondati motivi devono essere trattati come tali dalle autorità, e non dovranno essere divulgati senza l’espresso consenso della parte che li ha forniti191.
 12.4.1 Le autorità chiedono ai Membri o alle parti interessate che hanno fornito
 informazioni di natura riservata di farne un compendio non riservato, sufficientemente dettagliato da consentire un’adeguata comprensione della sostanza delle
 informazioni fornite in via riservata. In casi eccezionali, tali Membri o parti possono
@@ -13882,8 +15638,26 @@ dovranno allora fornire i motivi che giustificano tale impossibilità.
 12.4.2 Ove le autorità ritengano che la richiesta di riservatezza non sia giustificata e
 la parte che ha fornito le informazioni non sia disposta a renderle pubbliche o ad
 autorizzarne la divulgazione in forma generalizzata o sintetica, esse possono non
+
+190
+
+Fermo restando che, qualora il numero degli esportatori interessati sia particolarmente
+elevato, il testo integrale della domanda scritta dovrà essere trasmesso solo alle autorità
+dell’esportatore Membro o alla relativa associazione di categoria che in seguito
+provvederà a inoltrarne copia agli esportatori interessati.
+191 I Membri sono a conoscenza del fatto che nel territorio di determinati Membri i
+dipendenti di produttori nazionali del prodotto simile, ovvero rappresentanti dei
+dipendenti, possono presentare o sostenere una domanda per l’apertura di un’inchiesta ai
+sensi del par. 1.
+
+303
+
+0.632.20
+
+Tariffe doganali
+
 tener conto di tali informazioni, salvo dimostrazione convincente, da parte di fonti
-attendibili, dell’esattezza delle stesse169.
+attendibili, dell’esattezza delle stesse192.
 12.5 Salvo nei casi di cui al paragrafo 7, le autorità devono accertarsi, nel corso di
 un’inchiesta, dell’esattezza delle informazioni fornite dai Membri interessati o dalle
 parti interessate e sulle quali basano le proprie conclusioni.
@@ -13896,24 +15670,6 @@ restando l’obbligo di tutelare le informazioni di natura riservata, le autorit
 rendere disponibili o garantire la divulgazione dei risultati di tali indagini, ai sensi
 del paragrafo 8, alle aziende alle quali si riferiscono, oltre a metterli a disposizione
 dei richiedenti.
-
-168
-
-I Membri sono a conoscenza del fatto che nel territorio di determinati Membri i
-dipendenti di produttori nazionali del prodotto simile, ovvero rappresentanti dei
-dipendenti, possono presentare o sostenere una domanda per l’apertura di un’inchiesta ai
-sensi del paragrafo 1.
-169 I Membri convengono che le richieste di trattamento riservato non debbano essere
-respinte in modo arbitrario. I Membri convengono inoltre che l’autorità inquirente può
-richiedere la rinuncia al trattamento riservato solo per quanto concerne informazioni di
-pertinenza per il procedimento.
-
-276
-
-Acc. istituente l’OMC
-
-0.632.20
-
 12.7 Ove un Membro interessato o una parte interessata rifiuti o comunque non dia
 accesso alle necessarie informazioni entro un termine ragionevole, ovvero impedisca
 le indagini, le decisioni, in via preliminare e definitiva, di natura positiva o negativa,
@@ -13939,6 +15695,20 @@ L’elenco che precede non impedisce ai Membri di consentire che in tale elenco 
 inclusi come parti interessate soggetti nazionali o stranieri diversi da quelli sopra
 indicati.
 12.10 Le autorità danno agli utenti industriali del prodotto oggetto d’inchiesta, nonché alle organizzazioni che rappresentano i consumatori se si tratta di un prodotto
+
+192
+
+304
+
+I Membri convengono che le richieste di trattamento riservato non debbano essere
+respinte in modo arbitrario. I Membri convengono inoltre che l’autorità inquirente può
+richiedere la rinuncia al trattamento riservato solo per quanto concerne informazioni di
+pertinenza per il procedimento.
+
+Acc. istituente l’OMC
+
+0.632.20
+
 normalmente distribuito al dettaglio, la possibilità di fornire informazioni di pertinenza per l’inchiesta, relative alla sovvenzione, al pregiudizio e al nesso di causalità.
 12.11 Le autorità tengono nel debito conto eventuali difficoltà incontrate dalle parti
 interessate, e in particolare dalle piccole imprese, nel fornire le informazioni richieste, e offrono ogni possibile assistenza.
@@ -13956,16 +15726,9 @@ cui prodotti possano essere oggetto di tale inchiesta saranno invitati a procede
 consultazioni, nell’intento di chiarire la situazione in ordine alle questioni di cui
 all’articolo 11, paragrafo 2, e di pervenire ad una soluzione definita di comune
 accordo.
-
-277
-
-0.632.20
-
-Tariffe doganali
-
 13.2 Inoltre, per tutta la durata dell’inchiesta, ai Membri i cui prodotti ne siano
 oggetto è offerta un’adeguata possibilità di proseguire le consultazioni, al fine di
-chiarire la situazione di fatto e di pervenire ad una soluzione concordata170.
+chiarire la situazione di fatto e di pervenire ad una soluzione concordata193.
 13.3 Salvo restando l’obbligo di concedere una ragionevole opportunità di procedere a consultazioni, le presenti disposizioni in materia non sono intese a impedire
 alle autorità di un Membro di procedere con celerità all’apertura di un’inchiesta, di
 giungere a decisioni preliminari o definitive, di segno positivo o negativo, o di
@@ -13974,10 +15737,22 @@ applicare misure provvisorie o definitive, in conformità delle disposizioni del
 di prendere conoscenza di elementi di prova non riservati, ivi compreso il compendio non riservato di informazioni confidenziali, utilizzati per l’apertura o lo svolgimento dell’inchiesta.
 Art. 14
 
-Calcolo dell’importo della sovvenzione in termini di vantaggio
-conferito al beneficiario
+Calcolo dell’importo della sovvenzione in termini di vantaggio conferito al beneficiario
 
 Ai fini della Parte V, qualsiasi metodo utilizzato dall’autorità inquirente per calcolare il vantaggio derivante al beneficiario ai sensi dell’articolo 1, paragrafo 1, è previsto nella legislazione nazionale ovvero nei regolamenti di attuazione del Membro
+
+193
+
+È particolarmente importante, conformemente alle disposizioni del presente par., che non
+si pervenga a decisioni di segno positivo, in via preliminare o definitiva, senza aver concesso un’adeguata possibilità di procedere a consultazioni, nelle quali si possono definire
+le basi per il procedimento a norma delle disposizioni di cui alle Parti II, III o X.
+
+305
+
+0.632.20
+
+Tariffe doganali
+
 interessato, e la sua applicazione per ciascun caso particolare è trasparente e adeguatamente illustrata. Inoltre, il metodo è conforme alle indicazioni che seguono:
 a)
 
@@ -14001,34 +15776,41 @@ l’importo che la stessa avrebbe versato su un prestito commerciale comparabile
 corrisponderà alla differenza tra i due importi, rettificata in base a eventuali
 differenze nelle commissioni;
 
-170
-
-278
-
-È particolarmente importante, conformemente alle disposizioni del presente paragrafo,
-che non si pervenga a decisioni di segno positivo, in via preliminare o definitiva, senza
-aver concesso un’adeguata possibilità di procedere a consultazioni, nelle quali si possono
-definire le basi per il procedimento a norma delle disposizioni di cui alle Parti II, III o X.
-
-Acc. istituente l’OMC
-
 d)
-
-Art. 15
-
-0.632.20
 
 la fornitura di merci o servizi ovvero l’acquisto di merci da parte di un
 governo non s’intende conferire un vantaggio a meno che tale fornitura venga effettuata a fronte di un compenso inferiore all’importo che sarebbe adeguato, ovvero che l’acquisto venga effettuato a fronte di un compenso superiore all’importo che sarebbe adeguato. L’adeguatezza del compenso sarà
 determinata in relazione alle condizioni di mercato vigenti relativamente alla
 merce o al servizio in questione nel paese in cui ha luogo la fornitura o
 l’acquisto (ivi compresi prezzo, qualità, disponibilità, commerciabilità, trasporto e altre condizioni di acquisto o di vendita).
-Determinazione del danno171
+
+Art. 15
+
+Determinazione del danno194
 
 15.1 La determinazione di un danno ai fini dell’articolo VI del GATT 1994 deve
 basarsi su elementi di prova diretti e comportare un esame obiettivo a) del volume
-delle importazioni sovvenzionate e del loro effetto sui prezzi dei prodotti simili172
+delle importazioni sovvenzionate e del loro effetto sui prezzi dei prodotti simili195
 sul mercato interno e b) della conseguente incidenza di tali importazioni sui produttori nazionali di tali prodotti.
+
+194
+
+Nel presente Acc., il termine «danno» indica, salvo indicazione contraria, un danno
+rilevante causato ad un’industria nazionale, o la minaccia di un danno rilevante per
+un’industria nazionale, o un sensibile ritardo nella creazione di tale industria; il termine è
+da interpretarsi in conformità delle disposizioni del presente art.
+195 Nel presente Acc. il termine «prodotto simile» («produit similaire») è da intendersi nel
+senso di un prodotto identico, cioè simile sotto tutti gli aspetti al prodotto considerato
+oppure, in assenza di un siffatto prodotto, nel senso di un prodotto che, pur non essendo
+simile sotto tutti gli aspetti, presenta caratteristiche molto vicine a quelle del prodotto
+considerato.
+
+306
+
+Acc. istituente l’OMC
+
+0.632.20
+
 15.2 Per quanto riguarda il volume delle importazioni sovvenzionate, le autorità
 incaricate dell’inchiesta esaminano se c’è stato un considerevole aumento di tali
 importazioni, sia in termini assoluti che in rapporto alla produzione o al consumo
@@ -14042,25 +15824,6 @@ un’inchiesta in materia di dazi compensativi, le autorità inquirenti possono 
 a quello minimo definito dall’articolo 11, paragrafo 9, a fronte di un volume d’importazione non trascurabile da ciascuno dei paesi interessati e (b) è opportuno procedere all’accertamento cumulativo degli effetti delle importazioni alla luce delle
 condizioni di concorrenza esistenti tra i prodotti importati e tra questi e il prodotto
 interno simile.
-
-171
-
-Nel presente Acc., il termine «danno» indica, salvo indicazione contraria, un danno
-rilevante causato ad un’industria nazionale, o la minaccia di un danno rilevante per
-un’industria nazionale, o un sensibile ritardo nella creazione di tale industria; il termine è
-da interpretarsi in conformità delle disposizioni del presente art.
-172 Nel presente Acc. il termine «prodotto simile» («produit similaire») è da intendersi nel
-senso di un prodotto identico, cioè simile sotto tutti gli aspetti al prodotto considerato
-oppure, in assenza di un siffatto prodotto, nel senso di un prodotto che, pur non essendo
-simile sotto tutti gli aspetti, presenta caratteristiche molto vicine a quelle del prodotto
-considerato.
-
-279
-
-0.632.20
-
-Tariffe doganali
-
 15.4 L’esame dell’incidenza delle importazioni sovvenzionate sull’industria nazionale interessata deve comportare una valutazione di tutti i fattori e indici economici
 pertinenti che influiscono sul suo andamento, come la diminuzione reale o potenziale della produzione, delle vendite, della quota di mercato, dei profitti, della produttività, della redditività degli investimenti o dell’utilizzazione della capacità; dei
 fattori che incidono sui prezzi interni; degli effetti negativi, reali e potenziali, sul
@@ -14068,7 +15831,7 @@ flusso di cassa, sulle scorte, sull’occupazione, sui salari, sulla crescita, s
 dell’onere sui programmi di sostegno governativi. Questo elenco non è esauriente,
 né i criteri citati, singolarmente o combinati, costituiscono necessariamente una base
 di giudizio determinante.
-15.5 Il fatto che le importazioni sovvenzionate siano causa, per gli effetti173 delle
+15.5 Il fatto che le importazioni sovvenzionate siano causa, per gli effetti196 delle
 sovvenzioni stesse, di un danno nel senso indicato nel presente Accordo, deve essere
 dimostrato. La dimostrazione del nesso causale tra le importazioni sovvenzionate e il
 danno arrecato all’industria nazionale deve basarsi sull’esame di tutti i pertinenti
@@ -14079,6 +15842,17 @@ l’altro: il volume e i prezzi di importazioni non sovvenzionate del prodotto i
 pratiche restrittive degli scambi messe in atto da produttori nazionali e stranieri e
 concorrenza fra gli stessi, sviluppi tecnologici nonché le prestazioni dell’industria
 nazionale in materia di esportazioni e produttività.
+
+196
+
+Come indicato ai par. 2 e 4.
+
+307
+
+0.632.20
+
+Tariffe doganali
+
 15.6 L’effetto delle importazioni sovvenzionate deve essere accertato in relazione
 alla produzione nazionale del prodotto simile, ove i dati disponibili permettano di
 individuare separatamente tale produzione sulla base di criteri quali i processi di
@@ -14099,16 +15873,6 @@ ii)
 
 notevole incremento, sul mercato interno, di importazioni sovvenzionate,
 indice del probabile sostanziale incremento delle importazioni;
-
-173
-
-280
-
-Come indicato ai par. 2 e 4.
-
-Acc. istituente l’OMC
-
-0.632.20
 
 iii) una sufficiente disponibilità di capacità da parte dell’esportatore, ovvero
 l’imminente e sensibile aumento della medesima, ad indicare il probabile
@@ -14131,32 +15895,20 @@ Definizione di industria nazionale
 
 16.1 Ai fini del presente Accordo, l’espressione «industria nazionale» intende indicare, salvo per quanto disposto dal paragrafo 2 che segue, l’insieme dei produttori
 nazionali di prodotti simili, o quelli tra essi la cui produzione complessiva rappresenta una quota preponderante della produzione nazionale totale di tali prodotti,
-fermo restando che ove i produttori siano collegati174 agli esportatori o agli importatori, ovvero siano essi stessi importatori del prodotto presuntamente sovvenzionato,
+
+308
+
+Acc. istituente l’OMC
+
+0.632.20
+
+fermo restando che ove i produttori siano collegati197 agli esportatori o agli importatori, ovvero siano essi stessi importatori del prodotto presuntamente sovvenzionato,
 l’espressione «industria nazionale» può intendersi come indicante il resto dei produttori.
 16.2 In casi eccezionali, il territorio di un Membro può essere suddiviso, per la produzione in questione, in due o più mercati in concorrenza tra loro, e in tal caso i
 produttori all’interno di ciascuno di tali mercati possono essere considerati un’industria separata se: a) i produttori che operano all’interno di tale mercato vendono la
 totalità o quasi della loro produzione del prodotto in questione in quello stesso mercato, e b) la domanda di quel mercato non è soddisfatta in misura determinante dai
 produttori del prodotto in questione con sede in altra parte del territorio. Nei casi
-suddetti il danno potrà ritenersi sussistente anche se gran parte dell’industria nazionale complessiva non ne sia stata interessata, a condizione che vi sia una concentrazione di importazioni sovvenzionate in quel singolo mercato e che inoltre tali im-
-
-174
-
-Ai fini del presente par., i produttori s’intendono collegati a esportatori o importatori solo
-qualora: (a) uno di essi controlli l’altro in forma diretta o indiretta; oppure (b) entrambi
-siano controllati in forma diretta o indiretta un terzo; oppure (c) assieme controllino in
-forma diretta o indiretta un terzo, sempreché vi siano motivi per ritenere o sospettare che
-a seguito di tale rapporto il produttore in questione sia indotto a comportarsi in modo
-diverso rispetto ai produttori non collegati. Ai fini del presente par., s’intende sussistere
-un rapporto di controllo fra due soggetti quando il primo è in grado, giuridicamente o
-operativamente, di imporre limitazioni o orientamenti al secondo.
-
-281
-
-0.632.20
-
-Tariffe doganali
-
-portazioni causino danno ai produttori della totalità o quasi della produzione di quel
+suddetti il danno potrà ritenersi sussistente anche se gran parte dell’industria nazionale complessiva non ne sia stata interessata, a condizione che vi sia una concentrazione di importazioni sovvenzionate in quel singolo mercato e che inoltre tali importazioni causino danno ai produttori della totalità o quasi della produzione di quel
 mercato.
 16.3 Nei casi in cui per industria nazionale s’intendono i produttori di una determinata zona, e cioè di un mercato secondo la definizione del paragrafo 2 che precede,
 la riscossione dei dazi compensativi riguarda soltanto i prodotti in questione inviati
@@ -14175,6 +15927,24 @@ Art. 17
 Misure provvisorie
 
 17.1 Potranno essere applicate misure provvisorie solo qualora:
+
+197
+
+Ai fini del presente par., i produttori s’intendono collegati a esportatori o importatori solo
+qualora: (a) uno di essi controlli l’altro in forma diretta o indiretta; oppure (b) entrambi
+siano controllati in forma diretta o indiretta un terzo; oppure (c) assieme controllino in
+forma diretta o indiretta un terzo, sempreché vi siano motivi per ritenere o sospettare che
+a seguito di tale rapporto il produttore in questione sia indotto a comportarsi in modo
+diverso rispetto ai produttori non collegati. Ai fini del presente par., s’intende sussistere
+un rapporto di controllo fra due soggetti quando il primo è in grado, giuridicamente o
+operativamente, di imporre limitazioni o orientamenti al secondo.
+
+309
+
+0.632.20
+
+Tariffe doganali
+
 a)
 
 sia stata avviata un’inchiesta in conformità delle disposizioni dell’articolo
@@ -14199,18 +15969,11 @@ provvisoriamente stimato.
 che non superi i quattro mesi.
 17.5 Per l’applicazione delle misure provvisorie valgono le pertinenti disposizioni
 dell’articolo 19.
-
-282
-
-Acc. istituente l’OMC
-
 Art. 18
-
-0.632.20
 
 Impegni
 
-18.1 La procedura potrà175 essere sospesa o chiusa senza l’applicazione di misure
+18.1 La procedura potrà198 essere sospesa o chiusa senza l’applicazione di misure
 provvisorie o di dazi compensativi all’atto dell’assunzione volontaria di impegni
 soddisfacenti in base ai quali:
 a)
@@ -14230,6 +15993,19 @@ un pregiudizio arrecato dalla stessa e, nel caso di impegni assunti da esportato
 abbiano ottenuto il consenso dell’esportatore Membro.
 18.3 Gli impegni offerti non debbono necessariamente essere accettati ove le autorità dell’importatore Membro ritengano impossibile la loro accettazione, ad esempio
 se il numero di esportatori effettivi o potenziali è troppo elevato o per altri motivi,
+
+198
+
+310
+
+Il termine «potrà» non si deve intendere nel senso di autorizzare contemporaneamente la
+prosecuzione della procedura e l’applicazione di impegni, salvo quanto disposto dal
+par. 4.
+
+Acc. istituente l’OMC
+
+0.632.20
+
 tra cui quelli di ordine generale. Se del caso, e ove possibile, le autorità comunicheranno all’esportatore i motivi che le hanno indotte a ritenere inopportuna l’accettazione dell’impegno, consentendogli, nella misura del possibile, di presentare le sue
 osservazioni in merito.
 18.4 Nel caso in cui l’impegno venga accettato, l’inchiesta sull’esistenza della sovvenzione e del danno sarà comunque portata a termine se l’esportatore Membro lo
@@ -14244,19 +16020,6 @@ disposizioni del presente Accordo.
 fatto che il governo o l’esportatore non assumano tali impegni o non accettino la
 proposta di farlo non può in alcun modo pregiudicare l’esame della vertenza. Tuttavia, le autorità sono libere di decidere che la minaccia di un danno sia più probabile
 se continuano le importazioni sovvenzionate.
-
-175
-
-Il termine «potrà» non si deve intendere nel senso di autorizzare contemporaneamente la
-prosecuzione della procedura e l’applicazione di impegni, salvo quanto disposto dal
-par. 4.
-
-283
-
-0.632.20
-
-Tariffe doganali
-
 18.6 Le autorità di un importatore Membro possono richiedere ad un governo o ad
 un esportatore di cui hanno accettato l’assunzione d’impegno, di fornire informazioni periodiche circa l’adempimento di tale impegno e di consentire la verifica dei
 dati pertinenti. In caso di violazione dell’impegno assunto, le autorità dell’importatore Membro possono, a norma del presente Accordo e in conformità con le sue
@@ -14278,8 +16041,14 @@ sovvenzioni.
 19.2 La decisione di imporre o meno un dazio compensativo nei casi in cui sussistano tutti i presupposti, così come la decisione di applicare un dazio compensativo
 pari o inferiore all’importo della sovvenzione, spetta alle autorità dell’importatore
 Membro. È opportuno che l’applicazione sia facoltativa nella giurisdizione territoriale di tutti i Membri e che l’importo del dazio sia inferiore all’importo totale della
+311
+
+0.632.20
+
+Tariffe doganali
+
 sovvenzione, se tale minor importo è comunque sufficiente ad eliminare il pregiudizio per l’industria nazionale, e che si adottino procedure che consentano alle autorità
-interessate di tenere in debito conto le dichiarazioni delle parti nazionali interessate176 i cui interessi possano risentire negativamente dell’imposizione di un dazio
+interessate di tenere in debito conto le dichiarazioni delle parti nazionali interessate199 i cui interessi possano risentire negativamente dell’imposizione di un dazio
 compensativo.
 19.3 Una volta applicato ad un qualsiasi prodotto, il dazio compensativo verrà
 riscosso, per l’importo adeguato al caso e senza discriminazione, su tutte le importazioni di quel prodotto che sono risultate sovvenzionate e causa di danno, qualunque
@@ -14289,18 +16058,7 @@ in materia di prezzi ai sensi del presente Accordo. Un esportatore le cui esport
 siano soggette ad un dazio compensativo definitivo ma che non sia stato effettivamente sottoposto ad inchiesta per motivi diversi da un rifiuto a collaborare, avrà
 diritto ad un rapido esame affinché le autorità inquirenti stabiliscano prontamente
 un’aliquota individuale per il dazio compensativo da applicare a tale esportatore.
-
-176
-
-284
-
-Ai fini del presente par., l’espressione «parti nazionali interessate» comprende consumatori e utilizzatori industriali del prodotto importato oggetto di inchiesta.
-
-Acc. istituente l’OMC
-
-0.632.20
-
-19.4 L’importo del dazio compensativo riscosso177 su un prodotto importato non
+19.4 L’importo del dazio compensativo riscosso200 su un prodotto importato non
 potrà superare l’importo della sovvenzione di cui si sia constatata l’esistenza, calcolato in termini di sovvenzione per unità di prodotto sovvenzionato ed esportato.
 Art. 20
 
@@ -14319,6 +16077,19 @@ in contanti o cauzione, la differenza non sarà riscossa. Se il dazio definitivo
 un danno o di un sensibile ritardo (senza che il danno si sia ancora verificato), il
 dazio compensativo definitivo potrà essere applicato solo a partire dalla data di
 accertamento della minaccia di danno o di sensibile ritardo; l’eventuale deposito in
+
+199
+
+Ai fini del presente par., l’espressione «parti nazionali interessate» comprende consumatori e utilizzatori industriali del prodotto importato oggetto di inchiesta.
+200 Nel presente Acc. il termine «riscuotere» è usato per indicare l’imposizione o la
+riscossione di un diritto o di un’imposta a titolo definitivo e inappellabile
+
+312
+
+Acc. istituente l’OMC
+
+0.632.20
+
 contanti effettuato nel periodo di applicazione delle misure provvisorie sarà tempestivamente restituito così come le eventuali cauzioni prestate in tale periodo.
 20.5 L’eventuale deposito in contanti effettuato nel periodo di applicazione delle
 misure provvisorie sarà tempestivamente restituito così come le eventuali cauzioni
@@ -14330,18 +16101,7 @@ del GATT 1994 e del presente Accordo, e ove appaia necessario, onde impedire il
 verificarsi di tale danno, imporre retroattivamente dazi compensativi su tali importazioni, il dazio compensativo definitivo potrà essere imposto sulle importazioni
 destinate al consumo non oltre 90 giorni prima della data di applicazione delle
 misure provvisorie.
-
-177
-
-Nel presente Acc. il termine «riscuotere» è usato per indicare l’imposizione o la
-riscossione di un diritto o di un’imposta a titolo definitivo e inappellabile
-
-285
-
-0.632.20
 Art. 21
-
-Tariffe doganali
 
 Durata e riesame dei dazi compensativi e degli impegni
 
@@ -14357,9 +16117,23 @@ le autorità accertino che il dazio compensativo non è più giustificato, esso 
 sono da revocare non oltre cinque anni dalla loro imposizione (o dalla data del più
 recente riesame a norma del paragrafo 2, ove il riesame abbia riguardato sia la sovvenzione che il danno, ovvero a norma del presente paragrafo) salvo accertamento
 da parte delle autorità, nel corso di una revisione avviata prima di tale data, di propria iniziativa o su richiesta debitamente motivata presentata con un congruo anticipo rispetto a tale data dall’industria nazionale o per conto della stessa, che la rimozione del dazio possa portare alla prosecuzione o alla reiterazione della sovvenzione
-e del danno178. Il dazio può restare in essere in attesa dell’esito del riesame.
+e del danno201. Il dazio può restare in essere in attesa dell’esito del riesame.
 21.4 All’eventuale riesame effettuato ai sensi del presente articolo si applicano le
-disposizioni dell’articolo 12 relative agli elementi di prova e alla procedura. Il riesame deve avvenire in tempi rapidi e concludersi di norma entro dodici mesi dalla
+disposizioni dell’articolo 12 relative agli elementi di prova e alla procedura. Il rie-
+
+201
+
+Nei casi in cui l’importo del dazio compensativo sia applicato retroattivamente, qualora
+risulti dal più recente accertamento che non è applicabile alcun dazio, tale constatazione
+non obbliga di per sé le autorità a revocare il dazio definitivo.
+
+313
+
+0.632.20
+
+Tariffe doganali
+
+same deve avvenire in tempi rapidi e concludersi di norma entro dodici mesi dalla
 data del suo inizio.
 21.5 Le disposizioni del presente articolo si applicano, mutatis mutandis, agli impegni accettati ai sensi dell’articolo 18.
 Art. 22
@@ -14371,21 +16145,7 @@ a giustificare l’apertura di un’inchiesta a norma dell’articolo 11, ne dan
 pubblica, oltre a darne notifica al Membro o ai Membri i cui prodotti sono oggetto
 dell’inchiesta, nonché alle altre parti che, secondo quanto risulta alle autorità inquirenti, sono interessate all’inchiesta.
 22.2 La notifica pubblica dell’apertura di un’inchiesta deve contenere, o comunque
-rendere note con rapporto separato179, informazioni adeguate su quanto segue:
-
-178
-
-Nei casi in cui l’importo del dazio compensativo sia applicato retroattivamente, qualora
-risulti dal più recente accertamento che non è applicabile alcun dazio, tale constatazione
-non obbliga di per sé le autorità a revocare il dazio definitivo.
-179 Nei casi in cui, a norma del presente articolo, le autorità forniscano informazioni e
-spiegazioni in un rapporto separato, esse garantiranno che tale rapporto sia facilmente
-accessibile al pubblico.
-
-286
-
-Acc. istituente l’OMC
-
+rendere note con rapporto separato202, informazioni adeguate su quanto segue:
 i)
 
 nome del paese o paesi esportatori e del prodotto interessato;
@@ -14393,8 +16153,6 @@ nome del paese o paesi esportatori e del prodotto interessato;
 ii)
 
 data di apertura dell’inchiesta;
-
-0.632.20
 
 iii) descrizione della pratica o pratiche di sovvenzione oggetto dell’inchiesta;
 iv) sintesi dei fattori su cui si basa il supposto danno;
@@ -14418,10 +16176,22 @@ danno, con indicazione degli elementi di fatto e di diritto che hanno condotto a
 in particolare, tenuto debito conto dell’esigenza di tutelare le informazioni riservate:
 i)
 
+202
+
+314
+
 i nomi dei fornitori oppure, qualora ciò non sia possibile, i nomi dei paesi
 fornitori interessati;
 
+Nei casi in cui, a norma del presente art., le autorità forniscano informazioni e
+spiegazioni in un rapporto separato, esse garantiranno che tale rapporto sia facilmente
+accessibile al pubblico.
+
+Acc. istituente l’OMC
+
 ii)
+
+0.632.20
 
 una descrizione del prodotto, sufficientemente completa ai fini doganali;
 
@@ -14437,13 +16207,6 @@ una decisione di applicare un diritto definitivo o di accettare un impegno deve 
 dell’esigenza di tutelare le informazioni riservate. In particolare, la notifica o il rapporto devono contenere le informazioni descritte al paragrafo 4, nonché i motivi
 dell’accettazione o del rifiuto delle relative argomentazioni o ragioni addotte dai
 Membri interessati e dagli esportatori e importatori.
-
-287
-
-0.632.20
-
-Tariffe doganali
-
 22.6 La pubblica notifica di cessazione o sospensione di un’inchiesta a seguito
 dell’accettazione di un impegno a norma dell’articolo 18 deve contenere, o comunque rendere nota con rapporto separato, la parte non riservata di tale impegno.
 22.7 Le disposizioni del presente articolo si applicano, mutatis mutandis, all’avvio e
@@ -14461,16 +16224,23 @@ tutte le parti interessate che partecipino al procedimento amministrativo e sian
 interessate, direttamente e singolarmente, dalle azioni amministrative.
 
 Parte VI
+
 Istituzioni
+
 Art. 24
 
-Comitato per le sovvenzioni e le misure compensative e organi
-sussidiari
+Comitato per le sovvenzioni e le misure compensative e organi sussidiari
 
 24.1 È istituito un Comitato per le sovvenzioni e le misure compensative, composto
 di rappresentanti di ciascuno dei Membri. Il Comitato elegge il suo presidente e si
 riunisce almeno due volte l’anno, nonché su richiesta di qualsiasi Membro conformemente alle relative disposizioni del presente Accordo. Il Comitato espleta le funzioni che gli saranno attribuite a norma del presente Accordo o dai Membri ed è a
-disposizione dei Membri per consultazioni su qualunque questione attinente al funzionamento dell’Accordo o al conseguimento dei suoi obiettivi. Il Segretariato
+disposizione dei Membri per consultazioni su qualunque questione attinente al fun315
+
+0.632.20
+
+Tariffe doganali
+
+zionamento dell’Accordo o al conseguimento dei suoi obiettivi. Il Segretariato
 dell’OMC funge da segretariato del Comitato.
 24.2 Il Comitato può istituire gli organi sussidiari opportuni.
 24.3 Il Comitato istituisce un gruppo permanente di esperti composto da cinque persone indipendenti, altamente qualificate in materia di sovvenzioni e relazioni commerciali. Gli esperti saranno eletti dal Comitato e ogni anno uno di essi sarà sostituito. Al gruppo permanente può essere chiesto di assistere un gruppo speciale,
@@ -14481,18 +16251,14 @@ fornire pareri sulla natura di eventuali sovvenzioni che tale Membro intenda int
 procedimenti a norma dell’articolo 7.
 24.5 Nell’esercizio delle loro funzioni, il Comitato e gli eventuali organi sussidiari
 possono consultarsi e chiedere informazioni a qualsiasi soggetto ritenuto opportuno.
-288
-
-Acc. istituente l’OMC
-
-0.632.20
-
 Tuttavia, prima di chiedere informazioni a un soggetto rientrante nella giurisdizione
 di un Membro, il Comitato o l’organo sussidiario in questione dovrà informarne il
 Membro interessato.
 
 Parte VII
+
 Notifica e vigilanza
+
 Art. 25
 
 Notifiche
@@ -14507,7 +16273,7 @@ tenuta in essere nell’ambito dei rispettivi territori.
 25.3 Il contenuto delle notifiche dovrebbe essere sufficientemente specifico in modo
 da consentire agli altri Membri di valutare gli effetti commerciali e di comprendere
 il funzionamento dei programmi di sovvenzione notificati. A questo proposito, e
-salvo restando il contenuto e la forma del questionario sulle sovvenzioni180, i Membri garantiranno che le rispettive notifiche contengano le seguenti informazioni:
+salvo restando il contenuto e la forma del questionario sulle sovvenzioni203, i Membri garantiranno che le rispettive notifiche contengano le seguenti informazioni:
 i)
 
 forma della sovvenzione (sussidio, prestito, agevolazione fiscale, ecc.);
@@ -14516,6 +16282,17 @@ ii)
 
 importo unitario della sovvenzione o, nei casi dove non sia possibile, importo totale o importo annuale preventivato per la sovvenzione (indicando, ove
 possibile, la sovvenzione media unitaria nell’anno precedente);
+
+203
+
+316
+
+Il Comitato costituirà un gruppo di lavoro per l’esame del contenuto e della forma del
+questionario presentato in BISD 9S/193-194.
+
+Acc. istituente l’OMC
+
+0.632.20
 
 iii) obiettivo e/o scopo politico della sovvenzione;
 iv) durata della sovvenzione e/o eventuali altre scadenze relative alla stessa;
@@ -14530,18 +16307,6 @@ dovrà fornire una spiegazione in merito.
 25.6 Ove ritengano che nei rispettivi territori non sussistano misure da notificare a
 norma del paragrafo 1 dell’articolo XVI del GATT 1994 e del presente Accordo, i
 Membri ne daranno comunicazione scritta al Segretariato.
-
-180
-
-Il Comitato costituirà un gruppo di lavoro per l’esame del contenuto e della forma del
-questionario presentato in BISD 9S/193-194.
-
-289
-
-0.632.20
-
-Tariffe doganali
-
 25.7 I Membri riconoscono che la notifica di una misura non pregiudica il suo status
 giuridico a norma del GATT 1994 e del presente Accordo, i suoi effetti ai sensi del
 presente Accordo, né la natura della misura stessa.
@@ -14566,7 +16331,13 @@ redatte su un apposito modulo standard concordato.
 competenti per l’apertura e la conduzione delle inchieste di cui all’articolo 11 e b)
 quali siano le proprie procedure interne che disciplinano l’apertura e la conduzione
 di tali inchieste.
+
+317
+
+0.632.20
 Art. 26
+
+Tariffe doganali
 
 Vigilanza
 
@@ -14577,14 +16348,10 @@ occasione delle riunioni periodiche del Comitato.
 26.2 Il Comitato esamina le relazioni presentate a norma dell’articolo 25, paragrafo
 11, in occasione delle sue riunioni periodiche.
 
-290
-
-Acc. istituente l’OMC
-
-0.632.20
-
 Parte VIII
+
 Paesi in via di sviluppo Membri
+
 Art. 27
 
 Trattamento speciale e differenziato dei paesi in via di sviluppo
@@ -14608,32 +16375,34 @@ avanzati Membri per un periodo di otto anni dalla data di entrata in vigore dell
 27.4 I paesi in via di sviluppo Membri, di cui al paragrafo 2, lettera b, provvedono
 ad eliminare gradualmente le rispettive sovvenzioni alle esportazioni nell’arco del
 periodo di otto anni, preferibilmente in maniera progressiva. Fermo restando, tuttavia, che tali paesi in via di sviluppo Membri si asterranno dall’aumentare il livello
-delle rispettive sovvenzioni all’esportazione181, e provvederanno ad eliminarle entro
+delle rispettive sovvenzioni all’esportazione204, e provvederanno ad eliminarle entro
 un termine più breve rispetto a quello previsto nel presente paragrafo, ove il ricorso
 a tali sovvenzioni all’esportazione sia incompatibile con le loro esigenze di sviluppo.
 Qualora un paese in via di sviluppo Membro ritenga necessario mantenere tali sovvenzioni oltre il termine di 8 anni, al più tardi un anno prima della scadenza di tale
 termine esso deve avviare consultazioni con il Comitato, che stabilirà se la concessione di una proroga è giustificata, dopo aver esaminato le esigenze economiche,
 finanziarie e di sviluppo del Membro in questione. Se il Comitato stabilisce che la
 proroga è giustificata, il Membro interessato procede a consultazioni annuali con il
-comitato al fine di verificare la necessità di mantenere le sovvenzioni. Ove il Comitato non riscontri tale necessità, il Membro in questione provvede ad eliminare gradualmente le restanti sovvenzioni all’esportazione, entro due anni dalla scadenza
+comitato al fine di verificare la necessità di mantenere le sovvenzioni. Ove il Comi-
+
+204
+
+318
+
+Per quanto concerne i paesi in via di sviluppo Membri che non prevedono sovvenzioni
+all’esportazione alla data di entrata in vigore dell’Acc. OMC, il presente par. si applica
+sulla base del livello di sovvenzioni all’esportazione concesse nel 1986.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+tato non riscontri tale necessità, il Membro in questione provvede ad eliminare gradualmente le restanti sovvenzioni all’esportazione, entro due anni dalla scadenza
 dell’ultimo termine autorizzato.
 27.5 I paesi in via di sviluppo Membri che siano divenuti competitivi nelle esportazioni di un determinato prodotto eliminano gradualmente le sovvenzioni all’esportazione relativamente a tale prodotto nell’arco di un periodo di due anni. Tuttavia, nel
 caso dei paesi in via di sviluppo Membri indicati nell’allegato VII che siano divenuti
 competitivi nelle esportazioni di uno o più prodotti, le sovvenzioni all’esportazione
 relativamente a tali prodotti saranno soppresse gradualmente nell’arco di un periodo
 di 8 anni.
-181
-
-Per quanto concerne i paesi in via di sviluppo Membri che non prevedono sovvenzioni
-all’esportazione alla data di entrata in vigore dell’Accordo OMC, il presente paragrafo si
-applica sulla base del livello di sovvenzioni all’esportazione concesse nel 1986.
-
-291
-
-0.632.20
-
-Tariffe doganali
-
 27.6 Un paese in via di sviluppo Membro si può definire competitivo nelle esportazioni di un prodotto nel caso in cui tali esportazioni raggiungano una quota pari almeno al 3,25 per cento del commercio mondiale di tale prodotto per due anni civili
 consecutivi. La competitività delle esportazioni viene accertata (a) sulla base di una
 notifica in tal senso da parte del paese in via di sviluppo Membro o (b) sulla base di
@@ -14669,10 +16438,15 @@ b)
 il volume delle importazioni sovvenzionate rappresenta meno del 4 per cento
 delle importazioni totali del prodotto simile nell’importatore Membro, a
 meno che le importazioni provenienti dai paesi in via di sviluppo Membri, le
+319
+
+0.632.20
+
+Tariffe doganali
+
 cui quote individuali sul totale delle importazioni rappresentano meno del 4
 per cento, nel loro insieme non superino il 9 per cento delle importazioni
 totali del prodotto simile nell’importatore Membro.
-
 27.11 Per i paesi in via di sviluppo Membri di cui al paragrafo 2, lettera b), che
 abbiano soppresso le sovvenzioni all’esportazione prima della scadenza del termine
 di 8 anni dalla data di entrata in vigore dell’Accordo OMC, nonché per i paesi in via
@@ -14680,13 +16454,6 @@ di sviluppo Membri indicati nell’allegato VII, la cifra di cui al paragrafo 10
 a) è 3 per cento invece che 2 per cento. La presente disposizione si applica a partire
 dalla data in cui viene notificata al Comitato la soppressione delle sovvenzioni
 all’esportazione, e resta in vigore fintanto che il paese in via di sviluppo Membro
-
-292
-
-Acc. istituente l’OMC
-
-0.632.20
-
 che ha effettuato la notifica non concede sovvenzioni all’esportazione. La presente
 clausola scade otto anni dopo la data di entrata in vigore dell’Accordo OMC.
 27.12 La determinazione dell’importo minimo di cui all’articolo 15, paragrafo 3 è
@@ -14704,7 +16471,9 @@ all’esame di una specifica misura di compensazione, al fine di verificare la s
 sviluppo Membro in questione.
 
 Parte IX
+
 Disposizioni transitorie
+
 Art. 28
 
 Programmi esistenti
@@ -14722,6 +16491,12 @@ resi conformi alle disposizioni del presente Accordo entro tre anni dalla data
 di entrata in vigore dell’Accordo OMC per quanto concerne tale Membro e
 fino ad allora non saranno soggetti alla Parte II.
 
+320
+
+Acc. istituente l’OMC
+
+0.632.20
+
 28.2 I Membri si astengono dall’ampliare la portata dei programmi di cui sopra, che
 non saranno rinnovati alla scadenza.
 Art. 29
@@ -14730,15 +16505,7 @@ Trasformazione in una economia di mercato
 
 29.1 I Membri la cui economia è in fase di trasformazione, da una economia a pianificazione centralizzata ad un’economia di mercato e libera impresa, possono applicare programmi e provvedimenti necessari ai fini di tale trasformazione.
 29.2 Per quanto concerne tali Membri, i programmi di sovvenzione che rientrano
-nell’ambito dell’articolo 3, e notificati in conformità del paragrafo 3, sono gradual-
-
-293
-
-0.632.20
-
-Tariffe doganali
-
-mente eliminati o resi conformi all’articolo 3 entro un termine di sette anni dalla data
+nell’ambito dell’articolo 3, e notificati in conformità del paragrafo 3, sono gradualmente eliminati o resi conformi all’articolo 3 entro un termine di sette anni dalla data
 di entrata in vigore dell’Accordo OMC. In tal caso, l’articolo 4 non si applica. Resta
 altresì inteso che, nello stesso periodo:
 a)
@@ -14760,13 +16527,17 @@ consentire di derogare dai programmi e dalle misure oggetto di notifica, nonché
 tempi previsti, ove tali deroghe siano ritenute necessarie ai fini del processo di trasformazione.
 
 Parte X
+
 Risoluzione delle controversie
+
 Art. 30
 Le consultazioni e la composizione delle controversie a norma del presente Accordo
 sono soggette alle disposizioni degli articoli XXII e XXIII del GATT 1994, elaborate e applicate dall’Intesa sulla risoluzione delle controversie, salvo specifica disposizione contraria contenuta nel presente Accordo.
 
 Parte XI
+
 Disposizioni finali
+
 Art. 31
 
 Applicazione provvisoria
@@ -14774,21 +16545,21 @@ Applicazione provvisoria
 Le disposizioni dell’articolo 6, paragrafo 1, e degli articoli 8 e 9 si applicano per un
 periodo di cinque anni a partire dalla data di entrata in vigore dell’Accordo OMC. Al
 più tardi 180 giorni prima del termine di tale periodo, il Comitato procede all’esame
-del funzionamento delle disposizioni di cui sopra, al fine di stabilire se prorogarne
-l’applicazione, nella stesura attuale o in forma modificata, per un ulteriore periodo.
 
-294
-
-Acc. istituente l’OMC
-
-Art. 32
+321
 
 0.632.20
+
+Tariffe doganali
+
+del funzionamento delle disposizioni di cui sopra, al fine di stabilire se prorogarne
+l’applicazione, nella stesura attuale o in forma modificata, per un ulteriore periodo.
+Art. 32
 
 Altre disposizioni finali
 
 32.1 Contro una sovvenzione di un altro Membro non possono essere presi provvedimenti specifici che non siano conformi alle disposizioni del GATT 1994, come
-interpretato dal presente Accordo182.
+interpretato dal presente Accordo205.
 32.2 Non si possono formulare riserve nei confronti delle disposizioni del presente
 Accordo senza il consenso degli altri Membri.
 32.3 Fatto salvo il paragrafo 4, le disposizioni del presente Accordo si applicano
@@ -14809,20 +16580,22 @@ informa il Consiglio per gli scambi di merci circa gli sviluppi intervenuti nel 
 esaminato.
 32.8 Gli allegati al presente Accordo ne costituiscono parte integrante.
 
-182
+205
 
-Il presente paragrafo non osta ad alcuna azione intrapresa a titolo di altre disposizioni
-pertinenti del GATT 1994, ove opportuno.
+322
 
-295
+Il presente par. non osta ad alcuna azione intrapresa a titolo di altre disposizioni pertinenti
+del GATT 1994, ove opportuno.
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-Allegato I183
-
+Allegato I206
 Elenco illustrativo di sovvenzioni all’esportazione
+
+206
+
 a)
 
 Concessione da parte dello Stato di sovvenzioni dirette ad imprese o industrie in funzione dei risultati di esportazione.
@@ -14873,19 +16646,16 @@ tuttavia, che l’esonero, l’esenzione o il rinvio di imposte indirette a casc
 riscosse a stadi anteriori possono essere accordati per prodotti esportati
 anche ove non lo siano per prodotti simili venduti per il consumo interno,
 qualora tali imposte indirette a cascata riscosse a stadi anteriori siano prelevate su fattori produttivi utilizzati per la realizzazione del prodotto esportato
-(tenuto conto del normale scarto)d. Quanto precede è da interpretarsi in con-
 
-183
+Per il testo delle note a), b), c), d) vedi alla fine del presente all.
 
-296
-
-Per il testo delle note a), b), c), d) vedi alla fine del presente allegato.
-
-Acc. istituente l’OMC
+323
 
 0.632.20
 
-formità delle direttive sul consumo di fattori produttivi nel processo produttivo contenute nell’allegato II.
+Tariffe doganali
+
+(tenuto conto del normale scarto)d. Quanto precede è da interpretarsi in conformità delle direttive sul consumo di fattori produttivi nel processo produttivo contenute nell’allegato II.
 i)
 
 Remissione o rimborso di oneri sulle importazioni (drawback)b superiori a
@@ -14919,15 +16689,14 @@ i tassi di interesse, qualsiasi prassi seguita in materia di credito all’espor
 
 l)
 
+324
+
 Ogni altro onere a carico del bilancio dello Stato che costituisca una sovvenzione all’esportazione ai sensi dell’articolo XVI del GATT 1994.
 
-297
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
-Testo delle note
 a
 
 Con l’espressione «commercialmente disponibili» s’intende che la scelta tra
@@ -14969,15 +16738,16 @@ compensazioni fiscali alla frontiera in sua vece; il problema dell’eccessiva
 remissione delle imposte sul valore aggiunto è disciplinato esclusivamente
 dal par. g).
 
-298
-
-Acc. istituente l’OMC
+325
 
 0.632.20
-Allegato II
 
+Tariffe doganali
+
+Allegato II
 Direttive sul consumo di fattori immessi nel processo
-produttivo184
+produttivo207
+
 I
 1. I sistemi di rimborso delle imposte indirette prevedono l’esenzione, la remissione
 o il rinvio di imposte indirette a cascata riscosse a stadi anteriori sui fattori produttivi
@@ -15000,22 +16770,23 @@ II
 Nel verificare il consumo dei fattori produttivi utilizzati per la realizzazione del prodotto esportato, nell’ambito di una inchiesta in merito all’imposizione di dazi compensativi ai sensi del presente Accordo, le autorità inquirenti si baseranno sulla
 seguente procedura:
 1. Ove si presuma che un sistema di rimborso di imposte indirette, ovvero un regime di restituzione del dazio, dia luogo a una sovvenzione a causa dell’importo
-eccessivo del rimborso o della restituzione di imposte indirette o oneri sulle importazioni in relazione a fattori immessi nella produzione del prodotto esportato, le autorità inquirenti dovranno innanzitutto verificare se il governo dell’esportatore Membro ha istituito ed applica un meccanismo o una procedura che consente di stabilire
-quali fattori produttivi sono utilizzati nella fabbricazione del prodotto esportato e in
+eccessivo del rimborso o della restituzione di imposte indirette o oneri sulle importa-
 
-184
+207
+
+326
 
 Per fattori immessi nel processo produttivo s’intendono materiali incorporati
 materialmente nel prodotto, nonché energia, combustibili e carburanti utilizzati nel
 processo produttivo, e catalizzatori consumati in abbinamento agli stessi per ottenere il
 prodotto esportato.
 
-299
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
+zioni in relazione a fattori immessi nella produzione del prodotto esportato, le autorità inquirenti dovranno innanzitutto verificare se il governo dell’esportatore Membro ha istituito ed applica un meccanismo o una procedura che consente di stabilire
+quali fattori produttivi sono utilizzati nella fabbricazione del prodotto esportato e in
 che quantità. Nei casi in cui venga accertata l’applicazione di un siffatto meccanismo, o procedura, le autorità inquirenti procederanno ad un esame per verificare se
 sia adeguato e rispondente al suo scopo, e basato su prassi commerciali generalmente accettate nel paese di esportazione. Le autorità incaricate dell’inchiesta possono
 ritenere necessaria l’effettuazione di test pratici, in conformità all’articolo 12, paragrafo 6, al fine di verificare le informazioni o di convincersi che il meccanismo, o
@@ -15040,15 +16811,16 @@ inquirenti dovrebbero tener conto del processo di produzione, dell’esperienza 
 dell’industria nel paese di esportazione, e di altri fattori tecnici, se del caso. Le autorità incaricate dell’inchiesta dovrebbero tenere presente che un aspetto importante è
 il fatto che le autorità dell’esportatore Membro abbiano effettuato un calcolo ragionevole della quantità dello scarto, nei casi in cui tale quantità viene inclusa nel calcolo del rimborso o della remissione in relazione a imposte o dazi.
 
-300
-
-Acc. istituente l’OMC
+327
 
 0.632.20
-Allegato III
 
-Direttive per la determinazione di sistemi di restituzione del
-dazio su sostituzioni a titolo di sovvenzione all’esportazione
+Tariffe doganali
+
+Allegato III
+Direttive per la determinazione di sistemi di restituzione del dazio su
+sostituzioni a titolo di sovvenzione all’esportazione
+
 I
 I sistemi di restituzione del dazio (drawback) prevedono il rimborso o la restituzione
 degli oneri sulle importazioni nel caso di fattori produttivi consumati per la fabbricazione di un altro prodotto e nel caso in cui, all’atto della riesportazione, quest’ultimo contenga fattori produttivi nazionali di qualità e caratteristiche analoghe a
@@ -15075,15 +16847,15 @@ governo dell’esportatore Membro ha istituito ed applica un meccanismo o una pr
 se sia adeguato e rispondente al suo scopo, e basato su prassi commerciali generalmente accettate nel paese di esportazione. Le autorità incaricate dell’inchiesta possono ritenere necessaria l’effettuazione di test pratici, in conformità all’articolo 12,
 paragrafo 6, al fine di verificare le informazioni o di assicurarsi che il meccanismo, o
 procedura, venga applicato in modo efficace.
-3. Ove le procedure di verifica non esistano o risultino inadeguate ovvero, pur
-essendo istituite e ritenute adeguate, non vengano applicate in modo efficace,
 
-301
+328
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
+3. Ove le procedure di verifica non esistano o risultino inadeguate ovvero, pur
+essendo istituite e ritenute adeguate, non vengano applicate in modo efficace,
 potrebbe configurarsi una sovvenzione. In tal caso, si renderà necessario un ulteriore
 esame da parte dell’esportatore Membro sulla base delle effettive transazioni interessate, al fine di determinare se sia stato effettuato un pagamento eccessivo. Qualora le
 autorità inquirenti lo ritengano necessario, sarà condotta un’ulteriore verifica in
@@ -15096,69 +16868,69 @@ dovrebbe essere considerata come risultante in una sovvenzione.
 importazioni, ai sensi del paragrafo i), ove i governi versino interessi su importi rimborsati a norma di schemi di restituzione del dazio, nella misura degli interessi
 effettivamente versati o dovuti.
 
-302
-
-Acc. istituente l’OMC
+329
 
 0.632.20
-Allegato IV
 
-Calcolo della sovvenzione totale ad valorem
-(art. 6, par. 1, lett. a)185
+Tariffe doganali
+
+Allegato IV
+Calcolo della sovvenzione totale ad valorem (art. 6, par. 1, lett. a)208
+
 1. Il calcolo dell’importo di una sovvenzione ai fini dell’articolo 6, paragrafo 1, lettera a) sarà effettuato in termini di costi per il governo concedente.
 2. Salvo per quanto disposto ai paragrafi da 3 a 5, per determinare se la quota globale della sovvenzione supera il 5 per cento del valore del prodotto, quest’ultimo
-sarà calcolato in termini di valore totale del fatturato dell’azienda beneficiaria186 nei
+sarà calcolato in termini di valore totale del fatturato dell’azienda beneficiaria209 nei
 dodici mesi più recenti per i quali sono disponibili dati sulle vendite, precedenti il
-periodo nel quale viene accordata la sovvenzione187.
+periodo nel quale viene accordata la sovvenzione210.
 3. Ove la sovvenzione sia vincolata alla produzione o alla vendita di un dato prodotto, il valore dello stesso sarà calcolato in termini di valore totale delle vendite di
 tale prodotto, effettuate dall’azienda beneficiaria nei dodici mesi più recenti per i
 quali sono disponibili dati sulle vendite e che precedono il periodo in cui viene
 accordata la sovvenzione.
 4. Ove l’azienda beneficiaria sia in fase di avviamento, s’intende sussistere un grave
 danno se la quota globale della sovvenzione supera il 15 per cento del totale dei
-fondi investiti. Ai fini del presente paragrafo, il periodo di avviamento non si estenderà oltre il primo anno di produzione188.
+fondi investiti. Ai fini del presente paragrafo, il periodo di avviamento non si estenderà oltre il primo anno di produzione211.
 5. Ove l’azienda beneficiaria sia ubicata in un paese con una economia a tendenza
 inflazionistica, il valore del prodotto sarà calcolato in termini di fatturato totale
 dell’azienda beneficiaria (ovvero di vendite del prodotto di pertinenza, se la sovvenzione è vincolata) nell’anno civile precedente indicizzato in base al tasso di inflazione registrato nei dodici mesi precedenti quello in cui dev’essere accordata la sovvenzione.
 6. Per determinare la quota globale di sovvenzioni in un dato anno, bisognerà sommare le sovvenzioni concesse in base a diversi programmi e da autorità diverse nel
 territorio di un Membro.
-7. Le sovvenzioni concesse prima dell’entrata in vigore dell’Accordo OMC, ma che
-andranno a beneficio della produzione futura, saranno incluse nella quota globale di
-sovvenzione.
 
-185
+208
 
 I Membri dovrebbero raggiungere un’intesa, opportunamente formulata, su questioni che
-non sono specificate nel presente allegato o che necessitano di ulteriore chiarimento ai fini
-dell’articolo 6, paragrafo 1, lettera a).
-186 Per azienda beneficiaria s’intende un’azienda nel territorio del Membro sovvenzionante.
-187 Nel caso di sovvenzioni in relazione ad imposte, il valore del prodotto sarà calcolato come
+non sono specificate nel presente all. o che necessitano di ulteriore chiarimento ai fini
+dell’art. 6, par. 1, lett. a).
+209 Per azienda beneficiaria s’intende un’azienda nel territorio del Membro sovvenzionante.
+210 Nel caso di sovvenzioni in relazione ad imposte, il valore del prodotto sarà calcolato come
 valore totale del fatturato dell’azienda beneficiaria nell’esercizio fiscale in cui è stata
 applicata la misura.
-188 Le situazioni di avviamento comprendono casi in cui sono già stati assunti impegni
+211 Le situazioni di avviamento comprendono casi in cui sono già stati assunti impegni
 finanziari per lo sviluppo del prodotto o la costruzione di impianti per la fabbricazione di
 prodotti che beneficiano della sovvenzione, anche se la produzione non è ancora
 cominciata.
 
-303
+330
+
+Acc. istituente l’OMC
+
+0.632.20
+
+7. Le sovvenzioni concesse prima dell’entrata in vigore dell’Accordo OMC, ma che
+andranno a beneficio della produzione futura, saranno incluse nella quota globale di
+sovvenzione.
+8. Le sovvenzioni non passibili di azione legale a norma di disposizioni pertinenti
+del presente Accordo non saranno incluse nel calcolo dell’importo della sovvenzione
+ai fini dell’articolo 6, paragrafo 1, lettera a).
+
+331
 
 0.632.20
 
 Tariffe doganali
 
-8. Le sovvenzioni non passibili di azione legale a norma di disposizioni pertinenti
-del presente Accordo non saranno incluse nel calcolo dell’importo della sovvenzione
-ai fini dell’articolo 6, paragrafo 1, lettera a).
-
-304
-
-Acc. istituente l’OMC
-
-0.632.20
 Allegato V
+Procedure per la raccolta di informazioni concernenti il grave danno
 
-Procedure per la raccolta di informazioni concernenti il grave
-danno
 1. Ciascun Membro è tenuto a collaborare nella raccolta di elementi di prova da
 sottoporre all’esame di un gruppo speciale nell’ambito delle procedure indicate
 all’articolo 7, paragrafi da 4 a 6. Le parti di una controversia ed eventuali paesi terzi
@@ -15169,11 +16941,11 @@ responsabile per l’amministrazione di tali situazioni nei rispettivi territori
 dal governo del Membro sovvenzionante le informazioni necessarie per determinare
 l’esistenza e l’importo della sovvenzione, il valore del fatturato totale delle aziende
 sovvenzionate, nonché le informazioni necessarie per analizzare gli effetti negativi
-causati dal prodotto sovvenzionato189. Nel corso di tale procedura, ove necessario,
+causati dal prodotto sovvenzionato212. Nel corso di tale procedura, ove necessario,
 saranno poste domande al governo del Membro sovvenzionante e al governo del
 Membro che ha richiesto l’apertura dell’inchiesta, per raccogliere informazioni e per
 chiarire e approfondire i dati disponibili alle parti interessate nella controversia,
-attraverso le procedure di notifica illustrate nella Parte VII190
+attraverso le procedure di notifica illustrate nella Parte VII213
 3. In caso di effetti sui mercati di paesi terzi, una parte interessata nella controversia
 potrà raccogliere, anche ponendo domande al governo del paese terzo, informazioni
 necessarie per analizzare gli effetti pregiudizievoli, che altrimenti non sarebbero
@@ -15188,22 +16960,22 @@ valori dichiarati dei prodotti interessati, ecc.). Tuttavia, ove una parte inter
 nella controversia effettui a proprie spese un’analisi di mercato dettagliata, il compito della persona o dell’azienda incaricata di svolgere tale analisi sarà facilitato
 dalle autorità del paese terzo e tale persona o azienda avrà accesso a tutte le informazioni che normalmente non sono mantenute riservate dal governo.
 4. L’Organo di conciliazione (DSB) nominerà un rappresentante incaricato di facilitare il processo di raccolta delle informazioni. Tale rappresentante avrà l’esclusiva
-funzione di garantire la raccolta puntuale delle informazioni necessarie per favorire
 
-189
-190
+212
+213
+
+332
 
 Nei casi in cui si debba dimostrare l’esistenza di un grave danno.
 Il processo di raccolta delle informazioni da parte dell’Organo di conciliazione terrà in
 debito conto l’esigenza di proteggere le informazioni di natura confidenziale o fornite
 a titolo riservato dai Membri interessati.
 
-305
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
+funzione di garantire la raccolta puntuale delle informazioni necessarie per favorire
 un rapido esame multilaterale della controversia. In particolare, il rappresentante può
 suggerire metodi per ottenere con la massima efficienza le informazioni necessarie,
 nonché per incoraggiare la collaborazione delle parti.
@@ -15235,15 +17007,16 @@ documentazione, qualora tali informazioni andassero a sostegno della posizione d
 una particolare parte in causa e la mancanza di tali informazioni nella documentazione derivasse da un irragionevole atteggiamento di non collaborazione assunto da
 tale parte nel processo di raccolta delle informazioni.
 
-306
-
-Acc. istituente l’OMC
+333
 
 0.632.20
-Allegato VI
 
-Procedure per le inchieste sul posto a norma
-dell’articolo 12, paragrafo 6
+Tariffe doganali
+
+Allegato VI
+Procedure per le inchieste sul posto a norma dell’articolo 12,
+paragrafo 6
+
 1. All’atto dell’apertura di un’inchiesta, le autorità dell’esportatore Membro e le
 imprese che risultano interessate dovrebbero essere informate dell’intenzione di
 svolgere inchieste sul posto.
@@ -15271,17 +17044,20 @@ esportatori Membri e di importanza essenziale per il buon esito dell’inchiesta
 posto dovrebbero, nei limiti del possibile, ricevere risposta prima che avvenga la
 visita.
 
-307
+334
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 Allegato VII
+Paesi in via di sviluppo Membri ai quali si fa riferimento nell’articolo
+27, paragrafo 2, lettera a)
 
-Paesi in via di sviluppo Membri ai quali si fa riferimento
-nell’articolo 27, paragrafo 2, lettera a)
 I paesi in via di sviluppo Membri non soggetti alle disposizioni dell’articolo 3, paragrafo 1, lettera a), a norma dell’articolo 27, paragrafo 2, lettera a) sono i seguenti:
+
+214
+
 a)
 
 paesi meno avanzati indicati come tali dalle Nazioni Unite e che siano
@@ -15292,21 +17068,20 @@ b)
 ciascuno dei seguenti paesi in via di sviluppo Membri dell’OMC s’intenderà
 soggetto alle disposizioni applicabili ad altri paesi in via di sviluppo Membri
 ai sensi dell’articolo 27, paragrafo 2, lettera b), quando il PNL pro capite
-abbia raggiunto 1.000 USD annui191: Bolivia, Camerun, Congo, Costa
+abbia raggiunto 1.000 USD annui214: Bolivia, Camerun, Congo, Costa
 d’Avorio, Repubblica Dominicana, Egitto, Ghana, Guatemala, Guyana,
 India, Indonesia, Kenya, Marocco, Nicaragua, Nigeria, Pakistan, Filippine,
 Senegal, Sri Lanka e Zimbabwe.
 
-191
+L’inserimento dei paesi in via di sviluppo Membri nell’elenco del par. b) si basa sui dati
+più recenti forniti dalla Banca mondiale sul PNL pro capite.
 
-308
-
-L’inserimento dei paesi in via di sviluppo Membri nell’elenco del paragrafo b) si basa sui
-dati più recenti forniti dalla Banca mondiale sul PNL pro capite.
-
-Acc. istituente l’OMC
+335
 
 0.632.20
+
+Tariffe doganali
+
 Allegato 1A.14
 
 Accordo
@@ -15332,30 +17107,30 @@ Art. 2
 
 Condizioni
 
-1. Un Membro192 potrà applicare una misura di salvaguardia ad un prodotto soltanto
+1. Un Membro215 potrà applicare una misura di salvaguardia ad un prodotto soltanto
 ove abbia determinato, ai sensi delle disposizioni che seguono, che tale prodotto
 viene importato nel suo territorio in quantità talmente elevate, in assoluto o in relazione alla produzione nazionale, e a condizioni tali da arrecare o minacciare di arrecare un grave pregiudizio ai produttori nazionali di prodotti simili o direttamente
 concorrenti.
 
-192
+215
+
+336
 
 Un’unione doganale può applicare una misura di salvaguardia in quanto entità singola o
 per conto di uno Stato membro. Nel caso in cui un’unione doganale applichi una misura
 di salvaguardia in quanto entità singola, tutti i requisiti per la determinazione
-dell’esistenza o della minaccia di grave pregiudizio a norma del presente Accordo si
+dell’esistenza o della minaccia di grave pregiudizio a norma del presente Acc. si
 baseranno sulle condizioni esistenti nell’unione doganale nel suo complesso. Nel caso in
 cui una misura di salvaguardia venga applicata per conto di uno Stato membro, tutti i
 requisiti per la determinazione dell’esistenza o della minaccia di grave pregiudizio si
 baseranno sulle condizioni esistenti in quello Stato membro e la misura applicata sarà
-limitata allo stesso. Nulla di quanto contenuto nel presente Accordo s’intende
-pregiudicare l’interpretazione del rapporto tra l’articolo XIX e il paragrafo 8
-dell’articolo XXIV del GATT 1994.
+limitata allo stesso. Nulla di quanto contenuto nel presente Acc. s’intende
+pregiudicare l’interpretazione del rapporto tra l’art. XIX e il par. 8
+dell’art. XXIV del GATT 1994.
 
-309
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 2. Le misure di salvaguardia si applicheranno ad un prodotto importato indipendentemente dalla sua fonte.
 Art. 3
@@ -15402,11 +17177,11 @@ ai fini della determinazione dell’esistenza o della minaccia di pregiudizio,
 l’espressione «industria nazionale» comprende l’insieme dei produttori di
 prodotti simili o direttamente concorrenti operanti nel territorio di un Membro, ovvero quelli la cui produzione di prodotti simili o direttamente concorrenti rappresenti, nell’insieme, una quota consistente della produzione nazionale complessiva di tali prodotti.
 
-310
-
-Acc. istituente l’OMC
+337
 
 0.632.20
+
+Tariffe doganali
 
 2. a)
 
@@ -15460,11 +17235,12 @@ b)
 
 Un Membro potrà derogare alle disposizioni del paragrafo 2, lettera a), purché si svolgano consultazioni a norma dell’articolo 12, paragrafo 3, sotto gli
 auspici del comitato per le misure di salvaguardia previsto all’articolo 13,
-311
+
+338
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 paragrafo 1, e purché al comitato sia fornita una chiara dimostrazione del fatto che i) le importazioni provenienti da determinati Membri sono aumentate
 in percentuale sproporzionata rispetto all’incremento totale delle importazioni del prodotto in questione nell’arco di un periodo rappresentativo, ii) i
@@ -15504,11 +17280,11 @@ iniziale ed eventuali proroghe dello stesso, non dovrà superare gli otto anni.
 una misura di salvaguardia, notificata a norma delle disposizioni dell’articolo 12,
 paragrafo 1, sia superiore ad un anno, il Membro che la applica provvederà a liberalizzarla progressivamente, ad intervalli regolari, nel corso del periodo di applicazione. Ove la durata della misura superi i tre anni, il Membro che la applica riesaminerà
 la situazione entro metà termine e, se del caso, revocherà la misura o aumenterà il
-312
-
-Acc. istituente l’OMC
+339
 
 0.632.20
+
+Tariffe doganali
 
 ritmo della liberalizzazione. Una misura prorogata ai sensi del paragrafo 2 non potrà
 essere più restrittiva di quanto non fosse al termine del periodo iniziale, e dovrebbe
@@ -15559,14 +17335,14 @@ originari di paesi in via di sviluppo Membri, fintanto che la loro quota sul tot
 delle importazioni del prodotto in questione da parte del Membro importatore non
 supera il 3 per cento, purché i paesi in via di sviluppo Membri e che forniscono una
 
-313
+340
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
-
 quota di importazioni inferiore al 3 per cento nel loro insieme non rappresentino più
-del 9 per cento del totale delle importazioni del prodotto in questione.193
+del 9 per cento del totale delle importazioni del prodotto in questione.216
 2. I paesi in via di sviluppo Membri avranno il diritto di prorogare il periodo di
 applicazione di una misura di salvaguardia fino a due anni oltre il periodo massimo
 previsto all’articolo 7, paragrafo 3. In deroga a quanto disposto dall’articolo 7, paragrafo 5, i paesi in via di sviluppo Membri avranno il diritto di applicare nuovamente
@@ -15579,7 +17355,7 @@ Art. 10
 Misure già in atto ai sensi dell’articolo XIX
 
 I Membri revocheranno tutte le misure di salvaguardia adottate ai sensi dell’articolo
-XIX del GATT 1947194 che fossero in atto alla data di entrata in vigore dell’Accordo
+XIX del GATT 1947217 che fossero in atto alla data di entrata in vigore dell’Accordo
 OMC al più tardi entro otto anni dalla data di applicazione iniziale o cinque anni
 dalla data di entrata in vigore dell’Accordo OMC, se successiva.
 Art. 11
@@ -15597,7 +17373,7 @@ nell’osservanza del presente Accordo.
 b)
 
 I Membri dovranno inoltre astenersi dal perseguire, adottare o tenere in essere restrizioni volontarie all’esportazione, accordi di commercializzazione
-regolata o altre misure analoghe concernenti l’esportazione o l’importazione195,196 ivi compresi provvedimenti adottati da un singolo Membro o
+regolata o altre misure analoghe concernenti l’esportazione o l’importazione218,219 ivi compresi provvedimenti adottati da un singolo Membro o
 ai sensi di accordi, impegni e intese stipulati da due o più Membri. Eventuali
 misure di questo tipo in vigore alla data di entrata in vigore dell’Accordo
 OMC saranno rese conformi alle disposizioni del presente Accordo o eliminate gradualmente secondo quanto disposto dal paragrafo 2.
@@ -15608,24 +17384,24 @@ Il presente Accordo non si applica a misure perseguite, adottate o tenute in
 essere da un Membro ai sensi di disposizioni del GATT 1994 diverse
 dall’articolo XIX, accordi commerciali multilaterali nell’allegato 1A diversi
 
-193
+216
 
 I Membri provvederanno a notificare immediatamente al Comitato per le misure di
-salvaguardia una misura adottata a norma del paragrafo 1 dell’articolo 9.
-194 RS 0.632.21
-195 Un contingente di importazione applicato a titolo di misura di salvaguardia
+salvaguardia una misura adottata a norma del par. 1 dell’art. 9.
+217 RS 0.632.21
+218 Un contingente di importazione applicato a titolo di misura di salvaguardia
 conferme-mente alle relative disposizioni del GATT e del presente Acc. potrà essere
 gestito di comune accordo, dall’esportatore Membro.
-196 Esempi di misure di questo tipo includono interventi di contenimento delle esportazioni,
+219 Esempi di misure di questo tipo includono interventi di contenimento delle esportazioni,
 sistemi di controllo dei prezzi per l’esportazione o l’importazione, vigilanza su
 esportazioni o importazioni, cartelli di importazione obbligatori e regimi facoltativi di
 licenze di esportazione o di importazione, che offrono una certa tutela.
 
-314
-
-Acc. istituente l’OMC
+341
 
 0.632.20
+
+Tariffe doganali
 
 dal presente Accordo, o ai sensi di protocolli e accordi o intese conclusi
 nell’ambito del GATT 1994.
@@ -15634,7 +17410,7 @@ base a calendari che i Membri interessati dovranno presentare al comitato per le
 misure di salvaguardia al più tardi 180 giorni dopo la data di entrata in vigore
 dell’Accordo OMC. Tali calendari si riferiranno a tutte le misure indicate al paragrafo 1, da revocare gradualmente o rendere conformi al presente Accordo entro un
 termine non superiore a quattro anni dalla data di entrata in vigore dell’Accordo
-OMC, fatta eccezione per non più di una misura specifica per ogni Membro importatore197, la cui durata non potrà estendersi oltre il 31 dicembre 1999. Eventuali eccezioni dovranno essere concordate dai Membri direttamente interessati e notificate al
+OMC, fatta eccezione per non più di una misura specifica per ogni Membro importatore220, la cui durata non potrà estendersi oltre il 31 dicembre 1999. Eventuali eccezioni dovranno essere concordate dai Membri direttamente interessati e notificate al
 comitato per le misure di salvaguardia per l’esame e l’approvazione entro 90 giorni
 dall’entrata in vigore dell’Accordo OMC. Nell’allegato è indicata una misura approvata come rientrante nell’eccezione.
 3. I Membri si asterranno dall’incoraggiare o sostenere l’adozione o il mantenimento, da parte di imprese pubbliche e private, di misure non governative equivalenti a quelle indicate al paragrafo 1.
@@ -15671,16 +17447,16 @@ necessarie.
 dare adeguato spazio a consultazioni preliminari con altri Membri che abbiano un
 interesse sostanziale in quanto esportatori del prodotto in questione, al fine, tra l’al-
 
-197
+220
+
+342
 
 L’unica eccezione di questo tipo alla quale hanno diritto le Comunità europee è indicata
-nell’allegato del presente Accordo.
+nell’all. del presente Accordo.
 
-315
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 tro, di esaminare le informazioni fornite ai sensi del paragrafo 2, scambiare opinioni
 sulla misura da attuare e raggiungere un’intesa sui modi per conseguire l’obiettivo
@@ -15717,14 +17493,14 @@ sotto l’autorità del Consiglio per gli scambi di merci, aperto alla partecipa
 qualsiasi Membro che esprima il desiderio di farne parte. Il Comitato avrà le seguenti funzioni:
 a)
 
-316
-
 controllare l’attuazione generale del presente Accordo e fornire raccomandazioni per migliorarla, provvedendo a trasmettere ogni anno al Consiglio per
 gli scambi di merci una relazione in merito;
 
-Acc. istituente l’OMC
+343
 
 0.632.20
+
+Tariffe doganali
 
 b)
 
@@ -15768,25 +17544,27 @@ Art. 14
 Risoluzione delle controversie
 
 Le disposizioni degli articoli XXII e XXIII del GATT 1994, elaborate ed applicate
-dall’Intesa sulla risoluzione delle controversie198 si applicano alle consultazioni e
+dall’Intesa sulla risoluzione delle controversie221 si applicano alle consultazioni e
 alla definizione dei contenziosi che possano sorgere nel quadro del presente Accordo.
 
-198
+221
 
-Allegato 2
+344
 
-317
+All. 2
 
 0.632.20
 
-Tariffe doganali
+Acc. istituente l’OMC
 
 Allegato
-
 Eccezione citata al paragrafo 2 dell’articolo 11
+
 Membri interessati
 
 Prodotto
+
+Scadenza
 
 CE/Giappone
 
@@ -15796,13 +17574,1631 @@ leggeri, autocarri leggeri
 (fino a 5 tonnellate), e gli stessi veicoli
 completamente smontati (set CKD)
 
-318
+345
 
-Scadenza
+0.632.20
+
+Tariffe doganali
+
+Allegato 1A.15222
+
+Accordo sull’agevolazione degli scambi
+Concluso a Ginevra il 27 novembre 2014
+Approvato dall’Assemblea federale il 20 marzo 2015223
+Ratificato dalla Svizzera con strumento depositato il 2 settembre 2015
+Entrato in vigore per la Svizzera il 22 febbraio 2017
+
+Preambolo
+I Paesi membri,
+tenuto conto dei negoziati avviati in seguito alla Dichiarazione ministeriale di Doha;
+richiamando e riaffermando il mandato e i principi sanciti nel paragrafo 27 della
+Dichiarazione ministeriale di Doha (WT/MIN(01)/DEC/1), nell’allegato D della
+Decisione sul programma di lavoro di Doha adottata dal Consiglio generale il
+1° agosto 2004 (WT/L/579) e nel paragrafo 33 dell’allegato E della Dichiarazione
+ministeriale di Hong Kong (WT/MIN(05)/DEC);
+animati dal desiderio di chiarire e migliorare aspetti rilevanti degli articoli V, VIII e
+X del GATT 1994 e nell’intento di accelerare ulteriormente la circolazione, lo
+svincolo e lo sdoganamento delle merci, comprese le merci in transito;
+riconoscendo le particolari esigenze dei Paesi membri in sviluppo e soprattutto dei
+Paesi membri meno avanzati e animati dal desiderio di accrescere l’assistenza e il
+sostegno per il rafforzamento delle capacità (capacity building) in quest’ambito;
+riconoscendo la necessità di un’effettiva cooperazione tra i Paesi membri sulle
+questioni inerenti l’agevolazione degli scambi e il rispetto delle esigenze in materia
+doganale,
+convengono quanto segue:
+
+Sezione I
+Art. 1
+
+Pubblicazione e disponibilità delle informazioni
+
+1 Pubblicazione
+1.1 Ogni Paese membro pubblica tempestivamente le informazioni seguenti in
+modo non discriminatorio e facilmente accessibile al fine di consentire ai Governi, ai
+commercianti e ad altre parti interessate di prenderne conoscenza:
+
+222
+223
+
+346
+
+RU 2017 2105; FF 2015 1273 1393
+RU 2017 2103
+
+Acc. istituente l’OMC
+
+0.632.20
+
+(a) procedure d’importazione, esportazione e transito (incluse le procedure nei
+porti, negli aeroporti e negli altri punti di entrata) e moduli e documenti richiesti;
+(b) aliquote di dazio applicate e tasse di qualsiasi tipo applicate all’importazione
+o all’esportazione o in occasione dell’importazione o dell’esportazione;
+(c) tariffe e imposizioni applicate da o per organismi governativi all’importazione, all’esportazione o al transito o in occasione dell’importazione, dell’esportazione o del transito;
+(d) norme per la classificazione o la valutazione dei prodotti a scopi doganali;
+(e) leggi, regolamenti e decisioni amministrative di applicazione generale relative alle regole d’origine;
+(f) restrizioni o divieti d’importazione, esportazione o transito;
+(g) sanzioni previste in caso di inosservanza delle formalità d’importazione,
+esportazione o transito;
+(h) procedure di ricorso o di riesame;
+(i)
+
+accordi o parti di accordi conclusi con uno o più Paesi per quanto riguarda
+l’importazione, l’esportazione o il transito; e
+
+(j)
+
+procedure relative all’amministrazione dei contingenti doganali.
+
+1.2 Nessun punto delle presenti disposizioni è interpretato come un obbligo di
+pubblicare o di fornire informazioni in una lingua diversa da quella del Paese membro, fatte salve le disposizioni del sottoparagrafo 2.2.
+2 Informazioni disponibili su Internet
+2.1 Ogni Paese membro mette a disposizione su Internet e aggiorna, per quanto
+possibile e se opportuno, le informazioni seguenti:
+(a) una descrizione224 delle sue procedure d’importazione, esportazione e transito, comprese le procedure di ricorso o di riesame, che informi i Governi, i
+commercianti e altre parti interessate sulle formalità pratiche necessarie ai
+fini dell’importazione, dell’esportazione e del transito;
+(b) i moduli e i documenti richiesti per l’importazione verso o l’esportazione dal
+suo territorio o per il transito attraverso il suo territorio;
+(c) le coordinate del suo punto o dei suoi punti d’informazione.
+2.2 Ogniqualvolta ciò sia possibile, la descrizione di cui al sottoparagrafo 2.1 lettera (a) è anche messa a disposizione in una lingua ufficiale dell’OMC.
+2.3 I Paesi membri sono invitati a mettere a disposizione su Internet altre informazioni relative al commercio, compresi la legislazione rilevante in materia di commercio e gli altri elementi di cui al sottoparagrafo 1.1.
+
+224
+
+Ogni Paese membro è libero di indicare sul suo sito Internet i limiti giuridici di questa
+descrizione.
+
+347
+
+0.632.20
+
+Tariffe doganali
+
+3 Punti d’informazione
+3.1 Ogni Paese membro istituisce o mantiene, nel limite delle risorse di cui dispone,
+uno o più punti d’informazione per rispondere a richieste pertinenti presentate da
+Governi, commercianti e altre parti interessate sulle questioni di cui al sottoparagrafo 1.1 e per fornire i moduli e i documenti richiesti di cui al sottoparagrafo 1.1 lettera
+(a).
+3.2 I Paesi membri che fanno parte di un’unione doganale o che partecipano a un
+processo d’integrazione regionale possono istituire o mantenere punti d’informazione comuni a livello regionale per adempiere la disposizione di cui al sottoparagrafo 3.1 relativa alle procedure comuni.
+3.3 I Paesi membri sono invitati a non esigere il pagamento di una tariffa per le
+risposte alle richieste di informazioni o per la trasmissione dei moduli e dei documenti richiesti. All’occorrenza, i Paesi membri limitano l’importo delle tariffe e
+delle imposizioni applicate al costo approssimativo dei servizi resi.
+3.4 I punti d’informazione rispondono alle richieste di informazioni e forniscono i
+moduli e i documenti entro un termine ragionevole fissato da ciascun Paese membro,
+che può variare secondo la natura o la complessità della richiesta.
+4 Notifica
+Ogni Paese membro notifica al Comitato per l’agevolazione degli scambi istituito in
+base all’articolo 23 sottoparagrafo 1.1 (denominato nel presente Accordo «Comitato»):
+(a) il o i luoghi ufficiali in cui sono pubblicate le informazioni di cui al sottoparagrafo 1.1 lettere (a)–(j);
+(b) l’indirizzo URL del o dei siti Internet di cui al sottoparagrafo 2.1; e
+(c) le coordinate dei punti d’informazione di cui al sottoparagrafo 3.1.
+Art. 2
+
+Possibilità di presentare osservazioni e informazioni prima
+dell’entrata in vigore e consultazioni
+
+1 Possibilità di presentare osservazioni e informazioni prima dell’entrata in vigore
+1.1 Ogni Paese membro offre ai commercianti e alle altre parti interessate, per
+quanto possibile e compatibilmente con il suo diritto nazionale e il suo sistema
+giuridico, delle possibilità e un termine adeguato per presentare osservazioni sulle
+proposte di introduzione o di modifica di leggi e regolamenti di applicazione generale relative alla circolazione, allo svincolo e allo sdoganamento delle merci, comprese
+le merci in transito.
+1.2 Ogni Paese membro garantisce, per quanto possibile e compatibilmente con il
+suo diritto nazionale e il suo sistema giuridico, che le leggi e i regolamenti di applicazione generale nuove o modificate relative alla circolazione, allo svincolo e allo
+sdoganamento delle merci, comprese le merci in transito, siano pubblicate o che le
+informazioni in merito siano altrimenti messe a disposizione del pubblico il più
+presto possibile prima della loro entrata in vigore, in modo da consentire ai commercianti e alle altre parti interessate di prenderne conoscenza.
+348
+
+Acc. istituente l’OMC
+
+0.632.20
+
+1.3 Le modifiche delle aliquote di dazio o delle aliquote tariffarie, le misure di
+attenuazione, le misure la cui efficacia sarebbe ridotta in seguito al rispetto dei
+sottoparagrafi 1.1 o 1.2, le misure applicate in caso d’urgenza o minime modifiche
+del diritto nazionale e del sistema giuridico sono escluse dai sottoparagrafi 1.1 e 1.2.
+2 Consultazioni
+Ogni Paese membro prevede, se opportuno, regolari consultazioni tra i suoi organismi di frontiera e i commercianti o le altre parti interessate insediate sul suo territorio.
+Art. 3
+
+Decisioni anticipate
+
+1. Ogni Paese membro pronuncia una decisione anticipata in modo ragionevole,
+entro un termine adeguato, all’attenzione del richiedente che ha presentato una
+richiesta scritta contenente tutte le informazioni necessarie. Se un Paese membro si
+rifiuta di pronunciare una decisione anticipata, lo notifica tempestivamente al richiedente per iscritto indicando i fatti rilevanti e la base su cui si fonda la sua decisione.
+2. Un Paese membro può rifiutarsi di pronunciare una decisione anticipata
+all’attenzione del richiedente se la questione sollevata nella richiesta:
+(a) è già oggetto di una procedura avviata dal richiedente presso un organismo
+governativo, una corte di appello o un tribunale; o
+(b) è già stata oggetto di una decisione di una corte di appello o di un tribunale.
+3. La decisione anticipata è valida per un periodo ragionevole dopo che è stata
+pronunciata, a meno che il diritto, i fatti o le circostanze che l’hanno motivata non
+siano cambiati.
+4. Se un Paese membro annulla, modifica o invalida la decisione anticipata, lo
+notifica per iscritto al richiedente indicando i fatti rilevanti e la base su cui si fonda
+la sua decisione. Un Paese membro può annullare, modificare o invalidare con
+effetto retroattivo la decisione anticipata soltanto se tale decisione era basata su
+informazioni incomplete, inesatte, false o fuorvianti.
+5. Una decisione anticipata pronunciata da un Paese membro è vincolante per
+quest’ultimo nei confronti del richiedente che l’ha chiesta. Il Paese membro può
+prevedere che la decisione anticipata sia vincolante per il richiedente.
+6. Ogni Paese membro pubblica almeno:
+(a) i requisiti relativi all’applicazione di una decisione anticipata, comprese le
+informazioni che devono essere fornite e la forma della loro presentazione;
+(b) il termine entro il quale pronuncerà una decisione anticipata; e
+(c) la durata di validità della decisione anticipata.
+
+349
+
+0.632.20
+
+Tariffe doganali
+
+7. Ogni Paese membro provvede affinché, su domanda scritta di un richiedente, si
+proceda a un riesame della decisione anticipata o della decisione di annullarla,
+modificarla o invalidarla.225
+8. Ogni Paese membro si sforza di rendere pubblicamente accessibili tutte le informazioni sulle decisioni anticipate che ritiene possano risultare di particolare interesse anche per le altre parti coinvolte, tenendo conto della necessità di tutelare le
+informazioni commerciali confidenziali.
+9. Definizioni e campo d’applicazione
+(a) Con l’espressione «decisione anticipata» s’intende una decisione scritta comunicata da un Paese membro al richiedente prima dell’importazione di una
+merce a cui si riferisce la richiesta, che stabilisce il trattamento accordato dal
+Paese membro alla merce al momento dell’importazione per quanto riguarda:
+(i) la classificazione tariffaria della merce; e
+(ii) l’origine della merce.226
+(b) Oltre alle decisioni anticipate definite alla lettera (a), i Paesi membri sono
+invitati a pronunciare decisioni anticipate per quanto riguarda:
+(i) il metodo o i criteri adeguati da utilizzare per determinare il valore doganale in base a un insieme particolare di fatti, e la loro applicazione;
+(ii) l’applicazione dei requisiti del Paese membro in materia di sgravi o
+esenzioni dai dazi doganali;
+(iii) l’applicazione dei requisiti del Paese membro in materia di contingenti,
+compresi i contingenti tariffari; e
+(iv) qualsiasi altra questione per la quale un Paese membro considera opportuno pronunciare una decisione anticipata.
+(c) Con il termine «richiedente» s’intende un esportatore, un importatore o qualsiasi persona che presenti validi motivi, o il suo rappresentante.
+(d) Un Paese membro può esigere che il richiedente abbia un rappresentante legale o che sia registrato sul suo territorio. Per quanto possibile, tali prescrizioni non limitano le categorie di persone che possono chiedere di beneficia-
+
+225
+
+Ai sensi del presente paragrafo: (a) un riesame può essere effettuato, prima o dopo che si
+è dato seguito alla decisione, dal funzionario, dal servizio o dall’autorità che ha pronunciato la decisione, da un’autorità amministrativa superiore o indipendente, da un’autorità
+giudiziaria; e (b) un Paese membro non è tenuto ad accordare al richiedente la possibilità
+di invocare l’articolo 4 paragrafo 1.
+226 Resta inteso che una decisione anticipata sull’origine di una merce può essere una valutazione dell’origine ai fini dell’Accordo sulle regole d’origine se la decisione soddisfa le
+prescrizioni del presente Accordo e dell’Accordo sulle regole d’origine. Allo stesso modo,
+una valutazione dell’origine ai sensi dell’Accordo sulle regole d’origine può essere una
+decisione anticipata sull’origine di una merce ai fini del presente Accordo se la decisione
+soddisfa le prescrizioni dei due Accordi. I Paesi membri non sono tenuti a stabilire accordi distinti ai sensi della presente disposizione oltre a quelli stabiliti conformemente
+all’Accordo sulle regole d’origine per quanto riguarda la valutazione dell’origine, a condizione che siano adempiute le prescrizioni del presente articolo.
+
+350
+
+Acc. istituente l’OMC
+
+0.632.20
+
+re di decisioni anticipate, tenuto conto in particolare delle esigenze specifiche delle piccole e medie imprese. Questi requisiti devono essere chiare e
+trasparenti e non devono costituire un mezzo di discriminazione arbitraria o
+ingiustificata.
+Art. 4
+
+Procedure di ricorso o di riesame
+
+1. Ogni Paese membro prevede che qualsiasi persona oggetto di una decisione
+amministrativa227 pronunciata dalle dogane abbia diritto, sul suo territorio:
+a)
+
+a presentare ricorso o a richiedere un riesame amministrativo presso
+un’autorità amministrativa superiore al funzionario o al servizio che ha pronunciato la decisione, o indipendente da questi ultimi;
+e/o
+
+(b) a presentare ricorso o a richiedere un riesame giudiziario in merito alla decisione.
+2. La legislazione di un Paese membro può esigere che, prima che venga presentato
+un ricorso o avviato un riesame giudiziario, abbia luogo un ricorso o un riesame
+amministrativo.
+3. Ogni Paese membro garantisce che le sue procedure di ricorso o di riesame siano
+applicate in modo non discriminatorio.
+4. Ogni Paese membro garantisce che, nel caso in cui la decisione sul ricorso o sul
+riesame ai sensi del paragrafo 1 lettera (a) non sia stata pronunciata:
+(a) entro i termini prefissati specificati nelle sue leggi o regolamenti; o
+(b) senza indebito ritardo,
+il richiedente abbia il diritto di presentare un altro ricorso o di richiedere un altro
+riesame presso l’autorità amministrativa o l’autorità giudiziaria, o di adire in altro
+modo l’autorità giudiziaria.228
+5. Ogni Paese membro garantisce che la persona di cui al paragrafo 1 sia informata
+sui motivi della decisione amministrativa affinché possa avviare le procedure di
+ricorso o di riesame nel caso in cui ciò sia necessario.
+
+227
+
+Ai fini del presente articolo, con l’espressione «decisione amministrativa» s’intende una
+decisione che produce un effetto giuridico che influisce sui diritti e sugli obblighi di una
+persona specifica in un determinato caso. Resta inteso che ai fini del presente articolo
+l’espressione «decisione amministrativa» copre una misura amministrativa ai sensi
+dell’articolo X del GATT 1994 o l’assenza di misure o di decisioni amministrative conformemente al diritto nazionale e al sistema giuridico di un Paese membro. Per far fronte
+a questa lacuna, i Paesi membri possono mantenere un altro meccanismo amministrativo o
+un ricorso giudiziario per ordinare alle autorità doganali di pronunciare tempestivamente
+una decisione amministrativa invece del diritto di ricorso o di riesame previsto al paragrafo 1 lettera (a).
+228 Nessuna disposizione del presente paragrafo impedisce a un Paese membro di riconoscere
+un silenzio amministrativo in merito a un ricorso o un riesame come una decisione a favore del richiedente conformemente alle sue leggi e regolamenti.
+
+351
+
+0.632.20
+
+Tariffe doganali
+
+6. Ogni Paese membro è invitato a rendere applicabili le disposizioni del presente
+articolo a una decisione amministrativa pronunciata da un organismo di frontiera
+competente che non siano le dogane.
+Art. 5
+
+Altre misure volte a rafforzare l’imparzialità, la non-discriminazione
+e la trasparenza
+
+1 Notifiche di controlli o di ispezioni rafforzati
+Se un Paese membro adotta o mantiene un sistema di emissione di notifiche o istruzioni alle sue autorità interessate al fine di innalzare il livello dei controlli o delle
+ispezioni alla frontiera per quanto riguarda i prodotti alimentari, le bevande o i
+mangimi che sono oggetto di notifiche o istruzioni ai fini della protezione della vita
+e della salute delle persone e degli animali o della preservazione dei vegetali sul suo
+territorio, alle modalità di emissione, abrogazione o sospensione di queste notifiche
+o istruzioni si applicano le seguenti norme:
+(a) il Paese membro può, se opportuno, emettere la notifica o l’istruzione in base al rischio;
+(b) il Paese membro può emettere la notifica o l’istruzione in modo che sia uniformemente applicabile soltanto ai punti di entrata in cui vigono le condizioni sanitarie e fitosanitarie sulle quali si basa la notifica o l’istruzione;
+(c) il Paese membro abroga la notifica o l’istruzione o la sospende tempestivamente se le circostanze che l’hanno motivata non sussistono più o se le nuove circostanze possono essere affrontate in modo meno restrittivo per il
+commercio; e
+(d) un Paese membro che decida di annullare o di sospendere la notifica o
+l’istruzione pubblica tempestivamente, se opportuno, l’annuncio dell’annullamento o della sospensione della notifica o dell’istruzione in modo non discriminatorio e facilmente accessibile, o informa il Paese membro esportatore o l’importatore.
+2 Ritenzione di merci
+Un Paese membro informa tempestivamente il trasportatore o l’importatore nel caso
+in cui merci dichiarate per l’importazione siano trattenute a scopo d’ispezione dalle
+dogane o da qualsiasi altra autorità competente.
+3 Procedure di prova
+3.1 Su richiesta, un Paese membro può offrire la possibilità di una seconda prova in
+caso di esito sfavorevole della prima, effettuata su un campione di merci dichiarate
+per l’importazione prelevato all’arrivo.
+3.2 Un Paese membro pubblica, in modo non discriminatorio e facilmente accessibile, il nome e l’indirizzo del laboratorio in cui la prova può essere effettuata o fornisce queste informazioni all’importatore quando questa possibilità è prevista ai sensi
+del sottoparagrafo 3.1.
+
+352
+
+Acc. istituente l’OMC
+
+0.632.20
+
+3.3 Un Paese membro esamina l’esito dell’eventuale seconda prova effettuata ai
+sensi del sottoparagrafo 3.1 per lo svincolo e lo sdoganamento delle merci e, se
+opportuno, accetta tale esito.
+Art. 6
+
+Norme in materia di tariffe e imposizioni applicate all’importazione
+e all’esportazione o in occasione dell’importazione e
+dell’esportazione nonché di sanzioni
+
+1 Norme generali in materia di tariffe e imposizioni applicate all’importazione e
+all’esportazione o in occasione dell’importazione e dell’esportazione nonché di
+sanzioni
+1.1 Le disposizioni del paragrafo 1 si applicano a tutte le tariffe e le imposizioni che
+non siano i dazi all’importazione e all’esportazione e le tasse di cui all’articolo III
+del GATT 1994 applicate dai Paesi membri all’importazione o all’esportazione o in
+occasione dell’importazione e dell’esportazione di merci.
+1.2 Le informazioni su tariffe e imposizioni sono pubblicate conformemente
+all’articolo 1. Esse includono le tariffe e le imposizioni che saranno applicate, il
+motivo di tali tariffe e imposizioni, l’autorità responsabile e il momento e le modalità del pagamento.
+1.3 Tra la pubblicazione di tariffe e imposizioni nuove o modificate e la loro entrata in vigore è accordato un termine adeguato, salvo in caso d’urgenza. Tali tariffe e
+imposizioni non sono applicate finché non siano state pubblicate informazioni in
+merito.
+1.4 Ogni Paese membro esamina periodicamente le sue tariffe e imposizioni al fine
+di ridurne, per quanto possibile, il numero e la varietà.
+2 Norme specifiche in materia di tariffe e imposizioni ai fini del trattamento doganale applicate all’importazione e all’esportazione o in occasione dell’importazione e
+dell’esportazione
+Le tariffe e le imposizioni ai fini del trattamento doganale:
+(i)
+
+sono limitate all’importo corrispondente al costo approssimativo dei servizi
+resi per l’operazione d’importazione o di esportazione specifica in questione
+o in occasione di tale operazione; e
+
+(ii) non sono obbligatoriamente legate a un’operazione d’importazione o di
+esportazione specifica, a condizione che siano riscosse per servizi strettamente legati al trattamento doganale delle merci.
+3 Norme in materia di sanzioni
+3.1 Ai fini del paragrafo 3, con il termine «sanzioni» s’intendono le sanzioni applicate dall’amministrazione doganale di un Paese membro in caso di violazioni di
+leggi, regolamenti o prescrizioni procedurali.
+3.2 Ogni Paese membro garantisce che le sanzioni previste in caso di violazioni
+leggi, regolamenti o prescrizioni procedurali in materia doganale siano applicate
+
+353
+
+0.632.20
+
+Tariffe doganali
+
+unicamente alla o alle persone responsabili della violazione ai sensi della sua legislazione.
+3.3 La sanzione applicata dipende dai fatti e dalle circostanze del caso ed è proporzionale al grado e alla gravità della violazione.
+3.4 Ogni Paese membro garantisce che manterrà misure per evitare:
+(a) i conflitti d’interesse nella determinazione e nella riscossione di sanzioni e
+dazi; e
+(b) la creazione di un incentivo per la determinazione o la riscossione di una
+sanzione incompatibile con il sottoparagrafo 3.3.
+3.5 Ogni Paese membro garantisce che, qualora sia applicata una sanzione per
+violazione di leggi, regolamenti o prescrizioni procedurali in materia doganale, sia
+fornita alla o alle persone a cui è applicata la sanzione una spiegazione scritta che
+specifichi il tipo di violazione e la legge, il regolamento o la procedura in base alle
+quali sono stati prescritti l’importo o il tipo di sanzione.
+3.6 Se una persona divulga volontariamente all’amministrazione doganale di un
+Paese membro le circostanze di una violazione di una legge, un regolamento o una
+prescrizione procedurale in materia doganale prima che l’amministrazione doganale
+sia venuta a conoscenza della violazione, il Paese membro è invitato, se opportuno, a
+considerare questo fatto come una potenziale attenuante nei confronti di questa
+persona.
+3.7 Le disposizioni del presente paragrafo si applicano alle sanzioni concernenti il
+traffico in transito di cui al sottoparagrafo 3.1.
+Art. 7
+
+Svincolo e sdoganamento delle merci
+
+1 Trattamento prima dell’arrivo
+1.1 Ogni Paese membro adotta o mantiene procedure che consentano di presentare
+la documentazione relativa all’importazione e le altre informazioni richieste, compresi i manifesti, per poter iniziare il trattamento prima dell’arrivo delle merci al fine
+di accelerare lo svincolo di queste ultime al loro arrivo.
+1.2 Ogni Paese membro prevede, se opportuno, il previo deposito di documenti in
+forma elettronica per il trattamento prima dell’arrivo di tali documenti.
+2 Pagamento elettronico
+Ogni Paese membro adotta o mantiene, per quanto possibile, procedure che consentano di pagare per via elettronica dazi, tasse, tariffe e imposizioni riscossi dalle
+dogane all’importazione e all’esportazione.
+3 Separazione dello svincolo dalla determinazione finale di dazi doganali, tasse,
+tariffe e imposizioni
+3.1 Ogni Paese membro adotta o mantiene procedure che consentano lo svincolo
+delle merci prima della determinazione finale di dazi doganali, tasse, tariffe e imposizioni se questi elementi non sono stati determinati prima dell’arrivo, all’arrivo, o il
+
+354
+
+Acc. istituente l’OMC
+
+0.632.20
+
+più rapidamente possibile dopo l’arrivo e a condizione che siano adempiute tutte le
+altre prescrizioni regolamentari.
+3.2 Come condizione di questo svincolo, un Paese membro può esigere:
+(a) il pagamento di dazi doganali, tasse, tariffe e imposizioni determinati prima
+o al momento dell’arrivo delle merci e una garanzia per qualsiasi importo
+non ancora determinato, sotto forma di una cauzione, un deposito o un altro
+strumento adeguato previsto nelle sue leggi e regolamenti; o
+(b) una garanzia sotto forma di una cauzione, un deposito o un altro strumento
+adeguato previsto nelle sue leggi e regolamenti.
+3.3 La garanzia non supera l’importo richiesto dal Paese membro per garantire il
+pagamento di dazi doganali, tasse, tariffe e imposizioni dovuti in definitiva per le
+merci coperte dalla garanzia.
+3.4 Nel caso in cui sia individuata una violazione passibile di sanzione pecuniaria o
+di multa, può essere richiesta una garanzia per le sanzioni e le multe applicabili.
+3.5 La garanzia di cui ai sottoparagrafi 3.2 e 3.4 è liberata quando non è più richiesta.
+3.6 Nessun punto delle presenti disposizioni pregiudica il diritto di un Paese membro di esaminare, trattenere, sequestrare o confiscare le merci o di trattarle in modo
+che non sia altrimenti incompatibile con i diritti e gli obblighi dei Paesi membri
+nell’ambito dell’OMC.
+4 Gestione dei rischi
+4.1 Ogni Paese membro adotta o mantiene, per quanto possibile, un sistema di
+gestione dei rischi per i controlli doganali.
+4.2 Ogni Paese membro concepisce e applica la gestione dei rischi in modo da
+evitare discriminazioni arbitrarie e ingiustificate o restrizioni dissimulate al commercio internazionale.
+4.3 Ogni Paese membro concentra i controlli doganali e, per quanto possibile, gli
+altri controlli rilevanti alla frontiera sulle spedizioni ad alto rischio e accelera lo
+svincolo delle spedizioni a basso rischio. Un Paese membro può anche selezionare,
+su base casuale, delle spedizioni da sottoporre a tali controlli nell’ambito del suo
+sistema di gestione dei rischi.
+4.4 Ogni Paese membro basa la gestione dei rischi su una valutazione dei rischi
+fondata su criteri di selezione adeguati. Tali criteri possono includere, tra l’altro, il
+codice del Sistema armonizzato, la natura e la descrizione delle merci, il Paese
+d’origine, il Paese dal quale sono spedite le merci, il valore delle merci, il livello di
+rispetto delle prescrizioni da parte dei commercianti e il tipo di mezzi di trasporto.
+5 Controllo dopo lo sdoganamento
+5.1 Al fine di accelerare lo svincolo delle merci, ogni Paese membro adotta o mantiene un controllo dopo lo sdoganamento per garantire il rispetto delle leggi e dei
+regolamenti doganali e di altre leggi e regolamenti connessi.
+
+355
+
+0.632.20
+
+Tariffe doganali
+
+5.2 Ai fini del controllo dopo lo sdoganamento, ogni Paese membro seleziona una
+persona o una spedizione in funzione dei rischi, il che può includere adeguati criteri
+di selezione. Ogni Paese membro effettua in modo trasparente i controlli dopo lo
+sdoganamento. Se la persona è coinvolta nel processo di controllo e i risultati ottenuti sono convincenti, il Paese membro notifica senza indugio alla persona il cui dossier è stato controllato i risultati, i suoi diritti e i suoi obblighi e i motivi alla base dei
+risultati.
+5.3 Le informazioni ottenute al momento del controllo dopo lo sdoganamento
+possono essere utilizzate nelle ulteriori procedure amministrative o giudiziarie.
+5.4 Per applicare la gestione dei rischi i Paesi membri utilizzano, se possibile,
+l’esito del controllo dopo lo sdoganamento.
+6 Determinazione e pubblicazione dei tempi medi necessari allo svincolo
+6.1 I Paesi membri sono invitati a misurare e a pubblicare il tempo medio di cui
+necessitano per lo svincolo delle merci, periodicamente e in modo sistematico, per
+mezzo di strumenti quali, tra gli altri, lo studio sui tempi necessari allo svincolo
+dell’Organizzazione mondiale delle dogane (denominata nel presente Accordo
+«OMD»).229
+6.2 I Paesi membri sono invitati a condividere con il Comitato le loro esperienze
+nella misurazione dei tempi medi necessari allo svincolo, compresi i metodi utilizzati, le strozzature individuate e qualsiasi ripercussione sull’efficienza.
+7 Misure di agevolazione degli scambi per gli operatori autorizzati
+7.1 Ogni Paese membro prevede misure supplementari di agevolazione degli scambi
+per quanto riguarda le formalità e le procedure d’importazione, esportazione o
+transito, conformemente al sottoparagrafo 7.3, per gli operatori che soddisfano
+criteri specificati, di seguito denominati operatori autorizzati. Un Paese membro può
+anche offrire tali misure di agevolazione degli scambi tramite procedure doganali
+generalmente disponibili per tutti gli operatori, senza essere tenuto a stabilire un
+sistema distinto.
+7.2 I criteri specificati da soddisfare per poter essere considerato un operatore
+autorizzato sono legati al rispetto, o al rischio di inosservanza, delle prescrizioni
+specificate nelle leggi, nei regolamenti o nelle procedure di un Paese membro.
+(a) Questi criteri sono pubblicati e possono includere:
+(i) un adeguato livello di rispetto delle leggi e dei regolamenti doganali e
+di altre leggi e regolamenti connessi;
+(ii) un sistema di gestione dei dossier che consenta di effettuare i controlli
+interni necessari;
+(iii) la solvibilità finanziaria, compresa, se opportuno, la fornitura di una
+sufficiente cauzione o garanzia; e
+
+229
+
+356
+
+Ogni Paese membro può determinare la portata e il metodo utilizzati per questa misurazione del tempo medio necessario allo svincolo in funzione delle sue esigenze e delle sue
+capacità.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+(iv) la sicurezza della catena di approvvigionamento.
+(b) Questi criteri:
+(i) non sono concepiti né applicati in modo da consentire o da creare una
+discriminazione arbitraria o ingiustificata tra gli operatori per i quali vigono le stesse condizioni; e
+(ii) per quanto possibile, non limitano la partecipazione delle piccole e medie imprese.
+7.3 Le misure di agevolazione degli scambi previste conformemente al sottoparagrafo 7.1 includono almeno tre delle misure seguenti:230
+(a) ridotti requisiti in materia di documenti e di dati, se del caso;
+(b) un basso tasso di ispezioni materiali e di esami, se del caso;
+(c) uno svincolo rapido, se del caso;
+(d) il pagamento differito di dazi, tasse, tariffe e imposizioni;
+(e) l’utilizzo di garanzie globali o di garanzie ridotte;
+(f) un’unica dichiarazione doganale per tutte le importazioni o esportazioni in
+un determinato periodo; e
+(g) lo sdoganamento delle merci presso i locali dell’operatore autorizzato o in
+un altro luogo autorizzato dalle dogane.
+7.4 I Paesi membri sono invitati a elaborare sistemi di operatori autorizzati in base a
+norme internazionali, se tali norme sono disponibili, tranne nel caso in cui queste
+norme siano inadeguate o inefficaci per realizzare gli obiettivi legittimi perseguiti.
+7.5 Al fine di migliorare le misure di agevolazione degli scambi previste per gli
+operatori, i Paesi membri accordano agli altri Paesi membri la possibilità di negoziare il reciproco riconoscimento dei sistemi di operatori autorizzati.
+7.6 I Paesi membri si scambiano, nell’ambito del Comitato, informazioni rilevanti
+sui sistemi di operatori autorizzati in vigore.
+8 Spedizioni accelerate
+8.1 Ogni Paese membro adotta o mantiene procedure che consentano lo svincolo
+accelerato almeno per le merci entranti attraverso impianti aeroportuali alle persone
+che richiedono un tale trattamento, mantenendo tuttavia il controllo doganale.231 Se
+un Paese membro utilizza criteri232 limitativi per quanto riguarda le persone che
+possono richiedere un tale trattamento, esso potrà esigere nei criteri pubblicati che,
+
+230
+
+Una misura indicata al paragrafo 7.3 lettere (a)–(g) è prevista per gli operatori autorizzati
+se è generalmente disponibile per tutti gli operatori.
+231 Nel caso in cui un Paese membro applichi una procedura che prevede il trattamento
+di cui al paragrafo 8.2, la presente disposizione non obbliga tale Paese membro a introdurre procedure distinte di svincolo accelerato.
+232 Questi eventuali criteri in materia di richiesta si aggiungono alle prescrizioni del Paese
+membro applicabili a tutte le merci o le spedizioni entranti attraverso impianti
+aeroportuali.
+
+357
+
+0.632.20
+
+Tariffe doganali
+
+come condizioni di autorizzazione per l’applicazione del trattamento descritto al
+sottoparagrafo 8.2 alle sue spedizioni accelerate, il richiedente:
+(a) fornisca l’infrastruttura adeguata e garantisca il pagamento delle spese doganali legate al trattamento delle spedizioni accelerate nel caso in cui il richiedente adempia le prescrizioni del Paese membro per l’esecuzione di questo
+trattamento in un apposito impianto;
+(b) presenti prima dell’arrivo di una spedizione accelerata le informazioni necessarie allo svincolo;
+(c) versi tariffe il cui ammontare è limitato al costo approssimativo dei servizi
+resi per garantire il trattamento descritto al sottoparagrafo 8.2;
+(d) mantenga un grado elevato di controllo sulle spedizioni accelerate garantendo la sicurezza, la logistica e la tecnologia di tracciatura interne, dal ritiro alla consegna;
+(e) garantisca la spedizione accelerata dal ritiro alla consegna;
+(f) assuma la responsabilità del pagamento di tutti i dazi doganali, tasse, tariffe
+e imposizioni all’autorità doganale per le merci;
+(g) abbia dei buoni precedenti in materia di rispetto di leggi e regolamenti doganali e di altre leggi e regolamenti connessi;
+(h) soddisfi le altre condizioni direttamente legate all’applicazione effettiva delle leggi, dei regolamenti e delle prescrizioni procedurali del Paese membro,
+specificamente riferite alla concessione del trattamento descritto al sottoparagrafo 8.2.
+8.2 Fatti salvi i sottoparagrafi 8.1 e 8.3, i Paesi membri:
+(a) riducono al minimo la documentazione richiesta per lo svincolo delle spedizioni accelerate, conformemente all’articolo 10 paragrafo 1 e, per quanto
+possibile, prevedono lo svincolo in base a una presentazione unica di informazioni concernenti determinate spedizioni;
+(b) prevedono in circostanze normali lo svincolo delle spedizioni accelerate il
+più rapidamente possibile dopo l’arrivo, a condizione che siano state presentate le informazioni richieste per lo svincolo;
+(c) si sforzano di applicare il trattamento previsto alle lettere (a) e (b) alle spedizioni, qualunque sia il loro peso o il loro valore, riconoscendo che un Paese
+membro è autorizzato a prescrivere procedure di entrata supplementari,
+compresi la presentazione di dichiarazioni e relativi giustificativi e il pagamento di dazi e tasse, e di limitare questo trattamento in base al tipo di merci
+a condizione che il trattamento non sia limitato a merci di scarso valore quali
+per esempio documenti; e
+(d) prevedono, per quanto possibile, un valore di spedizione o un importo imponibile de minimis, per i quali non sono riscossi né dazi doganali né tasse,
+tranne che per alcune merci prescritte. Le tasse interne, come le tasse sul valore aggiunto e le accise, applicate alle importazioni conformemente
+all’articolo III del GATT 1994, non sono soggette alla presente disposizione.
+358
+
+Acc. istituente l’OMC
+
+0.632.20
+
+8.3 Nessuna disposizione dei sottoparagrafi 8.1 e 8.2 influisce sul diritto di un Paese
+membro di esaminare, trattenere, sequestrare o confiscare merci o di rifiutarne
+l’entrata, o di effettuare controlli dopo lo sdoganamento, anche in relazione
+all’utilizzo di sistemi di gestione dei rischi. Inoltre, nessuna disposizione dei sottoparagrafi 8.1 e 8.2 impedisce a un Paese membro di esigere, come condizione dello
+svincolo, la presentazione di informazioni supplementari e il rispetto delle prescrizioni in materia di licenze non automatiche.
+9 Merci deperibili233
+9.1 Al fine di impedire qualsiasi perdita o deterioramento evitabili di merci deperibili e a condizione che siano adempiute tutte le prescrizioni regolamentari, ogni
+Paese membro prevede di accordare lo svincolo delle merci deperibili:
+(a) in circostanze normali, il più rapidamente possibile; e
+(b) in circostanze eccezionali, se del caso, al di fuori degli orari d’apertura degli
+uffici doganali e delle altre autorità competenti.
+9.2 Ogni Paese membro accorda il grado di priorità adeguato alle merci deperibili
+quando pianifica gli esami che possono essere richiesti.
+9.3 Ogni Paese membro adotta disposizioni, o autorizza un importatore ad adottare
+disposizioni, per l’adeguato immagazzinamento delle merci deperibili nell’attesa del
+loro svincolo. Il Paese membro può esigere che gli impianti di immagazzinamento
+predisposti dall’importatore siano stati autorizzati o designati dalle sue autorità
+competenti. La circolazione delle merci verso questi impianti di immagazzinamento,
+compresa l’autorizzazione rilasciata all’operatore per la circolazione delle merci,
+può essere soggetta, se necessario, all’approvazione delle autorità competenti. Se
+possibile e compatibilmente con la legislazione nazionale, su richiesta dell’importatore, il Paese membro prevede le procedure necessarie all’esecuzione dello svincolo in questi impianti di immagazzinamento.
+9.4 In caso di importanti ritardi nello svincolo delle merci deperibili, e su richiesta
+scritta, il Paese membro importatore comunica, per quanto possibile, i motivi del
+ritardo.
+Art. 8
+
+Cooperazione tra organismi di frontiera
+
+1. Ogni Paese membro garantisce che le sue autorità e i suoi organismi responsabili
+dei controlli e delle procedure alla frontiera concernenti l’importazione, l’esportazione e il transito di merci coordinino le loro attività al fine di agevolare gli scambi.
+2. Ogni Paese membro coopera, per quanto possibile, secondo modalità reciprocamente convenute con altri Paesi membri con i quali ha una frontiera in comune, al
+fine di coordinare le procedure ai valichi di frontiera per agevolare il commercio
+transfrontaliero. La cooperazione e il coordinamento possono includere:
+
+233
+
+Ai fini di questa disposizione, le merci deperibili sono merci che si decompongono
+rapidamente a causa delle loro caratteristiche naturali, in particolare in assenza di condizioni di immagazzinamento adeguate.
+
+359
+
+0.632.20
+
+Tariffe doganali
+
+(a) l’armonizzazione dei giorni e delle ore di lavoro;
+(b) l’armonizzazione delle procedure e delle formalità;
+(c) lo sviluppo e la condivisione di impianti comuni;
+(d) controlli congiunti;
+(e) l’istituzione di un posto di controllo unico alla frontiera.
+Art. 9
+
+Circolazione delle merci destinate all’importazione
+sotto controllo doganale
+
+Ogni Paese membro autorizza, per quanto possibile e a condizione che siano adempiute tutte le prescrizioni regolamentari, la circolazione sul suo territorio di merci
+destinate all’importazione sotto controllo doganale da un ufficio doganale di entrata
+a un altro ufficio doganale sul suo territorio da cui sarebbe effettuato lo svincolo o lo
+sdoganamento.
+Art. 10
+
+Formalità relative all’importazione, all’esportazione e al transito
+
+1 Formalità e prescrizioni in materia di documentazione richiesta
+1.1 Al fine di ridurre al minimo gli effetti e la complessità delle formalità d’importazione, esportazione e transito e di ridurre e semplificare le prescrizioni in materia
+di documentazione richiesta per l’importazione, l’esportazione e il transito, e tenendo conto degli obiettivi politici legittimi e di altri fattori quali il cambiamento delle
+circostanze, le nuove informazioni rilevanti, le pratiche commerciali, le tecniche e la
+tecnologia disponibili, le migliori pratiche internazionali e i contributi delle parti
+interessate, ogni Paese membro esamina queste formalità e prescrizioni in materia di
+documentazione richiesta e, in base ai risultati dell’esame, fa in modo, se opportuno,
+che tali formalità e prescrizioni in materia di documentazione richiesta:
+(a) siano adottate e/o applicate al fine di garantire uno svincolo e uno sdoganamento rapidi delle merci, in particolare delle merci deperibili;
+(b) siano adottate e/o applicate in modo tale da ridurre i tempi e i costi sostenuti
+dai commercianti e dagli operatori per ottemperare alle medesime;
+(c) costituiscano la misura scelta meno restrittiva per il commercio se due o più
+opzioni sono ragionevolmente disponibili per raggiungere l’obiettivo o gli
+obiettivi di politica in questione; e
+(d) non siano mantenute, anche soltanto in parte, se non sono più necessarie.
+1.2 Il Comitato elabora, se del caso, procedure di condivisione tra i Paesi membri
+delle informazioni rilevanti e delle migliori pratiche.
+2 Accettazione di copie
+2.1 Ogni Paese membro si sforza, se opportuno, di accettare le copie in forma
+cartacea o elettronica dei giustificativi richiesti per le formalità d’importazione,
+esportazione o transito.
+
+360
+
+Acc. istituente l’OMC
+
+0.632.20
+
+2.2 Se un organismo governativo di un Paese membro detiene già l’originale di un
+tale documento, qualsiasi altro organismo di questo Paese membro accetta, ove
+applicabile, invece dell’originale, una copia in forma cartacea o elettronica rilasciata
+dall’organismo che detiene l’originale.
+2.3 Un Paese membro non esige come condizione dell’importazione l’originale o la
+copia delle dichiarazioni di esportazione presentate alle autorità doganali del Paese
+membro esportatore.234
+3 Uso delle norme internazionali
+3.1 I Paesi membri sono invitati a utilizzare le norme internazionali rilevanti o parti
+di esse come base per le loro formalità e procedure d’importazione, esportazione o
+transito, salvo disposizione contraria del presente Accordo.
+3.2 I Paesi membri sono invitati a partecipare, nei limiti delle loro risorse, all’elaborazione e all’esame periodico delle norme internazionali rilevanti mediante organizzazioni internazionali appropriate.
+3.3 Il Comitato elabora, se opportuno, procedure di condivisione tra i Paesi membri
+delle informazioni rilevanti e delle migliori pratiche concernenti l’attuazione delle
+norme internazionali. Il Comitato può anche invitare le organizzazioni internazionali
+rilevanti a discutere dei loro lavori sulle norme internazionali. Se opportuno, il
+Comitato può individuare le norme specifiche di particolare interesse per i Paesi
+membri.
+4 Sportello unico
+4.1 Paesi membri si sforzano di istituire o mantenere uno sportello unico che consenta ai commercianti di presentare alle autorità o agli organismi partecipanti la
+documentazione e/o i dati necessari all’importazione, all’esportazione o al transito di
+merci a un punto di entrata unico. Dopo che le autorità o gli organismi partecipanti
+hanno esaminato la documentazione e/o i dati, i risultati sono notificati tempestivamente ai richiedenti tramite lo sportello unico.
+4.2 Nel caso in cui la documentazione e/o i dati richiesti siano già stati ricevuti dallo
+sportello unico, questa stessa documentazione e/o i dati non sono richiesti dalle
+autorità o dagli organismi partecipanti, salvo in casi d’urgenza e fatte salve altre
+limitate eccezioni rese pubbliche.
+4.3 I Paesi membri notificano al Comitato i dettagli del funzionamento dello sportello unico.
+4.4 I Paesi membri utilizzano, per quanto possibile e praticabile, le tecnologie
+d’informazione a sostegno dello sportello unico.
+
+234
+
+Nessun punto della presente disposizione impedisce a un Paese membro di esigere documenti quali certificati, permessi o licenze come condizione per l’importazione di merci
+controllate o regolamentate.
+
+361
+
+0.632.20
+
+Tariffe doganali
+
+5 Ispezione prima della spedizione
+5.1 I Paesi membri non esigono che si ricorra a ispezioni prima della spedizione in
+relazione alla classificazione tariffaria e alla valutazione doganale.
+5.2 Fatto salvo il diritto dei Paesi membri di utilizzare altri tipi di ispezione prima
+della spedizione non contemplati dal sottoparagrafo 5.1, i Paesi membri sono invitati
+a non introdurre né applicare nuove prescrizioni concernenti il loro utilizzo.235
+6 Ricorso agli spedizionieri doganali
+6.1 Fatte salve importanti considerazioni di politica generale di alcuni Paesi membri
+che mantengono attualmente un ruolo speciale per gli spedizionieri doganali, con
+l’entrata in vigore del presente Accordo i Paesi membri non introducono il ricorso
+obbligatorio a spedizionieri doganali.
+6.2 Ogni Paese membro notifica al Comitato e pubblica le sue misure concernenti il
+ricorso a spedizionieri doganali. Qualsiasi ulteriore modifica di tali misure è tempestivamente notificata e pubblicata.
+6.3 Per quanto riguarda il rilascio di licenze a spedizionieri doganali, i Paesi membri
+applicano norme trasparenti e obiettive.
+7 Procedure comuni alla frontiera e prescrizioni uniformi in materia di documentazione richiesta
+7.1 Fatto salvo il sottoparagrafo 7.2, ogni Paese membro applica procedure doganali
+comuni e prescrizioni uniformi in materia di documentazione richiesta per lo svincolo e lo sdoganamento delle merci su tutto il suo territorio.
+7.2 Nessuna disposizione del presente articolo impedisce a un Paese membro:
+(a) di differenziare le sue procedure e le sue prescrizioni in materia di documentazione richiesta in funzione della natura e del tipo di merci o del relativo
+mezzo di trasporto;
+(b) di differenziare le sue procedure e le sue prescrizioni in materia di documentazione richiesta per le merci in base alla gestione dei rischi;
+(c) di differenziare le sue procedure e le sue prescrizioni in materia di documentazione richiesta per prevedere un’esenzione totale o parziale dai dazi o dalle
+tasse all’importazione;
+(d) di praticare il deposito o il trattamento elettronici; o
+(e) di differenziare le sue procedure e le sue prescrizioni in materia di documentazione richiesta compatibilmente con l’Accordo sull’applicazione delle misure sanitarie e fitosanitarie.
+
+235
+
+362
+
+Il presente paragrafo fa riferimento alle ispezioni prima della spedizione contemplate
+dall’Accordo sulle ispezioni prima della spedizione e non impedisce le ispezioni prima
+della spedizione a scopi sanitari e fitosanitari (all. 1A.10).
+
+Acc. istituente l’OMC
+
+0.632.20
+
+8 Merci respinte
+8.1 Se le merci presentate per l’importazione sono respinte dall’autorità competente
+di un Paese membro a causa dell’inosservanza delle norme sanitarie o fitosanitarie o
+dei regolamenti tecnici prescritti, il Paese membro, fatti salvi le sue leggi e regolamenti e conformemente ad essi, autorizza l’importatore a riconsegnare o a rinviare
+all’esportatore o a un’altra persona designata dall’esportatore le merci respinte.
+8.2 Se all’importatore è data la possibilità di cui al sottoparagrafo 8.1 e quest’ultimo
+non la utilizza entro un termine ragionevole, l’autorità competente può adottare per
+queste merci non conformi una soluzione diversa.
+9 Ammissione temporanea di merci e perfezionamento attivo e passivo
+9.1 Ammissione temporanea di merci
+Ogni Paese membro autorizza, conformemente alle sue leggi e regolamenti,
+l’ammissione di merci sul suo territorio doganale, con esenzione condizionale, totale
+o parziale, dai dazi e dalle tasse all’importazione, se queste merci sono ammesse sul
+suo territorio doganale con uno scopo specifico e destinate ad essere riesportate
+entro un termine prestabilito senza aver subito alcuna modifica, salvo il deprezzamento e l’usura normali dovuti all’utilizzo che ne viene fatto.
+9.2 Perfezionamento attivo e passivo
+(a) Ogni Paese membro autorizza, conformemente alle sue leggi e regolamenti,
+il perfezionamento attivo e passivo di merci. Le merci autorizzate per il perfezionamento passivo possono essere reimportate con esenzione totale o parziale dai dazi e dalle tasse all’importazione conformemente alle leggi e ai regolamenti del Paese membro.
+(b) Ai fini del presente articolo, per «perfezionamento attivo» s’intende la procedura doganale in base alla quale talune merci possono essere ammesse sul
+territorio doganale di un Paese membro con esenzione condizionale, totale o
+parziale dai dazi e dalle tasse all’importazione, o possono beneficiare di una
+restituzione dei dazi, a condizione che siano destinate a subire una lavorazione, trasformazione o riparazione e a essere successivamente esportate.
+(c) Ai fini del presente articolo, per «perfezionamento passivo» s’intende la
+procedura doganale in base alla quale talune merci che circolano liberamente
+in un territorio doganale di un Paese membro possono essere temporaneamente esportate per subire una lavorazione, trasformazione o riparazione e
+successivamente reimportate.
+Art. 11
+
+Libertà di transito
+
+1. Le regolamentazioni o formalità relative al traffico in transito applicate da un
+Paese membro:
+(a) non sono mantenute se le circostanze o gli obiettivi che hanno motivato la
+loro adozione hanno cessato di esistere o hanno subito un cambiamento tale
+che è possibile rispondervi in un modo ragionevole e meno restrittivo per gli
+scambi;
+363
+
+0.632.20
+
+Tariffe doganali
+
+(b) non sono applicate in modo da costituire una restrizione dissimulata al traffico in transito.
+2. Il traffico in transito non è subordinato alla riscossione di tariffe o imposizioni
+applicate per quanto riguarda il transito, a eccezione delle spese di trasporto o delle
+tariffe e imposizioni corrispondenti alle spese amministrative causate dal transito o
+al costo dei servizi resi.
+3. I Paesi membri non cercano di adottare, né adottano o mantengono misure di
+autolimitazione o qualsiasi altra misura simile relativa al traffico in transito. Sono
+fatti salvi le regolamentazioni nazionali e gli accordi bilaterali o multilaterali esistenti e futuri relativi alla regolamentazione del trasporto e compatibili con le norme
+dell’OMC.
+4. Ogni Paese membro accorda ai prodotti che transitano sul territorio di qualsiasi
+altro Paese membro un trattamento non meno favorevole di quello riservato a questi
+prodotti se fossero trasportati dal loro luogo d’origine al loro luogo di destinazione
+senza passare attraverso il territorio di quest’altro Paese membro.
+5. I Paesi membri sono invitati, per quanto possibile, a mettere a disposizione
+un’infrastruttura fisicamente distinta (come strade, posti di ormeggio e simili) per il
+traffico in transito.
+6. Le formalità, le prescrizioni in materia di documentazione richiesta e i controlli
+doganali relativi al traffico in transito non sono più gravosi del necessario per:
+(a) identificare le merci; e
+(b) garantire il rispetto delle prescrizioni in materia di transito.
+7. Dopo che le merci sono state sottoposte a una procedura di transito e ne è stato
+autorizzato il trasporto a partire dal punto d’origine situato sul territorio di un Paese
+membro, esse non sono soggette a imposizioni doganali né a inutili ritardi o restrizioni finché il transito al punto di destinazione sul territorio del Paese membro non
+sia stato concluso.
+8. I Paesi membri non applicano alle merci in transito regolamenti tecnici o procedure di valutazione della conformità ai sensi dell’Accordo sugli ostacoli tecnici al
+commercio.
+9. I Paesi membri consentono e prevedono il deposito e il trattamento anticipati
+della documentazione e dei dati relativi al transito prima dell’arrivo delle merci.
+10. Dopo che il traffico in transito è arrivato all’ufficio doganale attraverso il quale
+lascia il territorio di un Paese membro, questo ufficio termina tempestivamente
+l’operazione di transito se le prescrizioni in materia di transito sono adempiute.
+11. Se un Paese membro richiede una garanzia sotto forma di cauzione, deposito o
+altro strumento monetario o non monetario236 adeguato al traffico in transito, tale
+
+236
+
+364
+
+Nessun punto della presente disposizione impedisce a un Paese membro di mantenere
+procedure esistenti in base alle quali il mezzo di trasporto può essere utilizzato come
+garanzia per il traffico in transito.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+garanzia si limita unicamente ad assicurarsi che le prescrizioni derivanti da questo
+traffico in transito siano adempiute.
+12. Dopo che il Paese membro ha determinato che le sue prescrizioni in materia di
+transito sono state adempiute, la garanzia è liberata senza indugio.
+13. Ogni Paese membro accorda, compatibilmente con le sue leggi e regolamenti,
+garanzie globali comprendenti transazioni multiple per gli stessi operatori o il rinnovo delle garanzie senza liberazione per le ulteriori spedizioni.
+14. Ogni Paese membro mette a disposizione del pubblico le informazioni rilevanti
+che utilizza per determinare la garanzia, comprese le garanzie che coprono transazioni uniche e, per quanto possibile, le garanzie che coprono transazioni multiple.
+15. Ogni Paese membro può esigere l’uso di convogli doganali o di scorte doganali
+per il traffico in transito unicamente in circostanze che presentano rischi elevati o se
+l’utilizzo di garanzie non consente di garantire il rispetto delle leggi e dei regolamenti doganali. Le norme generali applicabili ai convogli doganali o alle scorte
+doganali sono pubblicate conformemente all’articolo 1.
+16. I Paesi membri si sforzano di cooperare e di coordinare le loro attività al fine di
+rafforzare la libertà di transito. Questa cooperazione e questo coordinamento possono includere, ma non esclusivamente, un’intesa concernente:
+(a) le imposizioni;
+(b) le formalità e le prescrizioni giuridiche; e
+(c) il funzionamento pratico del regime di transito.
+17. Ogni Paese membro si sforza di nominare un coordinatore nazionale del transito
+al quale possono essere indirizzate tutte le richieste d’informazione e le proposte
+formulate da altri Paesi membri in relazione al buon funzionamento delle operazioni
+di transito.
+Art. 12
+
+Cooperazione doganale
+
+1 Misure che promuovono il rispetto delle prescrizioni e la cooperazione
+1.1 I Paesi membri convengono che è importante fare in modo che i commercianti
+conoscano i loro obblighi in materia di rispetto delle prescrizioni, incoraggiare il
+rispetto volontario delle medesime per consentire agli importatori, in circostanze
+adeguate, di effettuare rettifiche senza sanzioni, e applicare misure volte a garantire
+il rispetto delle prescrizioni al fine di adottare misure più severe nei confronti dei
+commercianti inadempienti.237
+1.2 I Paesi membri sono invitati a scambiarsi informazioni sulle migliori pratiche
+relative alla gestione del rispetto delle prescrizioni in materia doganale, anche tramite il Comitato. Essi sono invitati a cooperare per quanto riguarda gli orientamenti
+tecnici o l’assistenza e il sostegno per il rafforzamento delle capacità ai fini del-
+
+237
+
+L’obiettivo generale è di ridurre la frequenza dei casi di inosservanza e, quindi, la necessità di scambiarsi informazioni per far rispettare le esigenze.
+
+365
+
+0.632.20
+
+Tariffe doganali
+
+l’amministrazione delle misure volte a garantire il rispetto delle prescrizioni e per
+migliorare l’efficacia di queste misure.
+2 Scambio di informazioni
+2.1 Su richiesta e fatte salve le disposizioni del presente articolo, i Paesi membri si
+scambiano le informazioni di cui al sottoparagrafo 6.1 lettere (b) e/o (c) ai fini della
+verifica di una dichiarazione d’importazione o di esportazione in determinati casi in
+cui vi sono motivi ragionevoli di dubitare della veridicità o dell’esattezza della
+dichiarazione.
+2.2 Ogni Paese membro notifica al Comitato le coordinate del suo servizio di contatto per lo scambio di queste informazioni.
+3 Verifica
+Un Paese membro presenta una richiesta di informazioni soltanto dopo aver effettuato le adeguate procedure di verifica di una dichiarazione d’importazione o di esportazione e dopo aver ispezionato la documentazione rilevante disponibile.
+4 Richiesta
+4.1 Il Paese membro richiedente presenta al Paese membro al quale è indirizzata la
+richiesta una richiesta scritta, in forma cartacea o elettronica, in una lingua ufficiale
+dell’OMC o in un’altra lingua reciprocamente convenuta, che indica:
+(a) la questione di cui si tratta, compreso, se opportuno e disponibile, il numero
+che identifica la dichiarazione di esportazione corrispondente alla dichiarazione d’importazione in questione;
+(b) lo scopo per il quale il Paese membro richiedente desidera ottenere le informazioni o i documenti, nonché i nomi e le coordinate delle persone alle quali
+si riferisce la richiesta, se tali informazioni sono note;
+(c) se il Paese membro al quale è indirizzata la richiesta lo richiede, e se opportuno, la conferma238 della verifica;
+(d) le informazioni o i documenti specifici richiesti;
+(e) l’identità dell’ufficio all’origine della richiesta;
+(f) un rinvio alle disposizioni di diritto nazionale e del sistema giuridico del
+Paese membro richiedente che reggono l’acquisizione, la protezione, l’utilizzo, la divulgazione, la conservazione e la distruzione delle informazioni
+confidenziali e dei dati personali.
+4.2 Se il Paese membro richiedente non è in grado di rispettare una qualsiasi disposizione del sottoparagrafo 4.1, lo specifica nella richiesta.
+
+238
+
+366
+
+Possono essere incluse le informazioni rilevanti relative alla verifica effettuata in base al
+paragrafo 3. Queste informazioni sono soggette al livello di protezione e confidenzialità
+specificato dal Paese membro che effettua la verifica.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+5 Protezione e confidenzialità
+5.1 Fatto salvo il sottoparagrafo 5.2, il Paese membro richiedente:
+(a) mantiene strettamente confidenziali tutte le informazioni o i documenti forniti dal Paese membro al quale è indirizzata la richiesta e accorda loro almeno lo stesso livello di protezione e confidenzialità garantito in base al diritto
+nazionale e al sistema giuridico del Paese membro al quale è indirizzata la
+richiesta, così come è descritto da quest’ultimo conformemente alle disposizioni del sottoparagrafo 6.1 lettere (b) o (c);
+(b) fornisce informazioni o documenti unicamente alle autorità doganali incaricate della questione di cui si tratta e li utilizza esclusivamente ai fini indicati
+nella richiesta, a meno che il Paese membro al quale è indirizzata la richiesta
+non convenga altrimenti per iscritto;
+(c) non divulga le informazioni o i documenti senza un’autorizzazione scritta
+specifica del Paese membro al quale è indirizzata la richiesta;
+(d) non utilizza informazioni o documenti non verificati forniti dal Paese membro al quale è indirizzata la richiesta come elemento determinante per dissipare i dubbi in determinate circostanze;
+(e) rispetta le condizioni definite per un caso specifico dal Paese membro al
+quale è indirizzata la richiesta per quanto riguarda la conservazione e la distruzione di informazioni o documenti confidenziali e di dati personali; e
+(f) su richiesta, informa il Paese membro al quale è indirizzata la richiesta sulle
+decisioni e le azioni intraprese in merito alla questione di cui si tratta in base
+alle informazioni o ai documenti forniti.
+5.2 Tenuto conto del suo diritto nazionale e del suo sistema giuridico, un Paese
+membro richiedente può non essere in grado di rispettare una qualsiasi disposizione
+del sottoparagrafo 5.1. In tal caso il Paese membro richiedente lo specifica nella
+richiesta.
+5.3 Il Paese membro al quale è indirizzata la richiesta accorda a qualsiasi richiesta o
+informazione relativa alla verifica ricevuta ai sensi del paragrafo 4 almeno lo stesso
+livello di protezione e confidenzialità garantito alle proprie informazioni simili.
+6 Fornitura di informazioni
+6.1 Fatte salve le disposizioni del presente articolo, e tempestivamente, il Paese
+membro al quale è indirizzata la richiesta:
+(a) risponde per iscritto, in forma cartacea o elettronica;
+(b) fornisce le informazioni specifiche menzionate nella dichiarazione d’importazione o di esportazione, o la dichiarazione, se sono disponibili, nonché una
+descrizione del livello di protezione e confidenzialità richiesti dal Paese
+membro richiedente;
+(c) su richiesta, fornisce, se disponibili, le informazioni specifiche menzionate
+nei documenti seguenti, o i documenti stessi, presentati a sostegno della dichiarazione d’importazione o di esportazione: fattura commerciale, distinta
+
+367
+
+0.632.20
+
+Tariffe doganali
+
+del carico, certificato d’origine e bolla d’accompagnamento, nella forma in
+cui sono stati presentati, cartacea o elettronica, nonché una descrizione
+del livello di protezione e confidenzialità richiesti dal Paese membro richiedente;
+(d) conferma che i documenti forniti sono copie conformi;
+(e) fornisce le informazioni o risponde in altro modo alla richiesta, per quanto
+possibile, entro un termine di 90 giorni dopo la data della richiesta.
+6.2 Prima di fornire le informazioni, il Paese membro al quale è indirizzata la richiesta può esigere, in base al suo diritto nazionale e al suo sistema giuridico, la
+garanzia che le informazioni specifiche non siano utilizzate come elementi di prova
+nell’ambito di inchieste penali, procedure giudiziarie o altre procedure che non siano
+quelle doganali senza la sua autorizzazione scritta specifica. Se il Paese membro
+richiedente non è in grado di rispettare questa prescrizione, dovrebbe specificarlo al
+Paese membro al quale è indirizzata la richiesta.
+7 Differimento della risposta o rifiuto di rispondere a una richiesta
+7.1 Un Paese membro al quale è indirizzata una richiesta può differire la sua risposta o rifiutarsi di rispondere all’intera richiesta di informazioni o a una sua parte e ne
+indica i motivi al Paese membro richiedente se:
+(a) la richiesta sarebbe contraria all’interesse pubblico iscritto nel diritto nazionale e nel sistema giuridico del Paese membro al quale essa è indirizzata;
+(b) il suo diritto nazionale e il suo sistema giuridico impediscono il rilascio di
+informazioni. In tal caso, fornisce al Paese membro richiedente una copia del
+riferimento specifico rilevante;
+(c) il rilascio delle informazioni sarebbe d’ostacolo all’applicazione delle leggi o
+interferirebbe in altro modo con un’inchiesta, un perseguimento o una procedura amministrativa o giudiziaria in corso;
+(d) il consenso dell’importatore o dell’esportatore è richiesto dal suo diritto nazionale e dal suo sistema giuridico, che reggono l’acquisizione, la protezione, l’utilizzo, la divulgazione, la conservazione e la distruzione delle informazioni confidenziali o dei dati personali, e tale consenso non è dato; o
+(e) la richiesta di informazioni è ricevuta dopo la scadenza della prescrizione
+giuridica del Paese membro al quale è indirizzata la richiesta relativa alla
+conservazione dei documenti.
+7.2 Nelle circostanze previste ai sottoparagrafi 4.2, 5.2 o 6.2, l’esecuzione di una
+tale richiesta è affidata alla discrezione del Paese membro al quale essa è indirizzata.
+8 Reciprocità
+Se il Paese membro richiedente ritiene che non sarebbe in grado di rispondere a una
+richiesta simile presentata dal Paese membro al quale è indirizzata, o se non ha
+ancora attuato il presente articolo, lo indica nella sua richiesta. L’esecuzione di una
+tale richiesta è affidata alla discrezione del Paese membro al quale essa è indirizzata.
+9 Onere amministrativo
+368
+
+Acc. istituente l’OMC
+
+0.632.20
+
+9.1 Nel rispondere alle richieste di informazioni il Paese membro richiedente tiene
+conto delle risorse necessarie e dei costi che ne derivano per il Paese membro al
+quale è indirizzata la richiesta. Il Paese membro richiedente valuta la proporzionalità
+tra il suo interesse finanziario a presentare la richiesta e gli sforzi che il Paese membro al quale essa è indirizzata deve compiere per fornire le informazioni.
+9.2 Se il Paese membro al quale è indirizzata la richiesta riceve un numero ingestibile di richieste di informazioni o una richiesta di informazioni di una portata ingestibile da parte di uno o più Paesi membri e non è in grado di rispondere a dette
+richieste entro un termine ragionevole, esso può chiedere a uno o più Paesi membri
+richiedenti di stabilire un ordine di priorità al fine di convenire un limite pratico
+tenuto conto delle risorse di cui dispone. In assenza di un approccio reciprocamente
+convenuto, l’esecuzione delle richieste è affidata alla discrezione del Paese membro
+al quale sono indirizzate in base all’ordine di priorità che avrà esso stesso stabilito.
+10 Limitazioni
+Il Paese membro al quale è indirizzata la richiesta non è tenuto:
+(a) a modificare il modello delle sue dichiarazioni o delle sue procedure
+d’importazione o di esportazione;
+(b) a richiedere documenti diversi da quelli che sono stati presentati con la dichiarazione d’importazione o di esportazione e che sono menzionati al sottoparagrafo 6.1 lettera (c);
+(c) a effettuare ricerche per ottenere le informazioni;
+(d) a modificare il periodo di conservazione delle informazioni;
+(e) a utilizzare documentazione cartacea se è già stata adottata la forma elettronica;
+(f) a tradurre le informazioni;
+(g) a verificare l’esattezza delle informazioni; o
+(h) a fornire informazioni che pregiudicherebbero gli interessi commerciali legittimi di talune imprese pubbliche o private.
+11 Utilizzo o divulgazione non autorizzati
+11.1 In caso di violazione delle condizioni di utilizzo o di divulgazione delle informazioni scambiate ai sensi del presente articolo, il Paese membro richiedente che ha
+ricevuto le informazioni comunica tempestivamente al Paese membro al quale è
+indirizzata la richiesta e che ha fornito le informazioni i dettagli relativi all’utilizzo o
+alla divulgazione non autorizzati e:
+(a) adotta le misure necessarie per rimediare alla violazione;
+(b) adotta le misure necessarie per impedire qualsiasi violazione futura; e
+(c) notifica al Paese membro al quale è indirizzata la richiesta le misure adottate
+ai sensi delle lettere (a) e (b).
+
+369
+
+0.632.20
+
+Tariffe doganali
+
+11.2 Il Paese membro al quale è indirizzata la richiesta può sospendere i suoi obblighi nei confronti del Paese membro richiedente ai sensi del presente articolo finché
+non siano state adottate le misure previste al sottoparagrafo 11.1.
+12 Accordi bilaterali e regionali
+12.1 Nessuna disposizione del presente articolo impedisce a un Paese membro di
+concludere o mantenere un accordo bilaterale, plurilaterale o regionale ai fini della
+condivisione o dello scambio di dati e informazioni doganali, anche con mezzi sicuri
+e rapidi, per esempio in modo automatico o prima dell’arrivo della spedizione.
+12.2 Nessuna disposizione del presente articolo è interpretata in modo da modificare o da influire sui diritti o gli obblighi dei Paesi membri ai sensi di tali accordi
+bilaterali, plurilaterali o regionali né da reggere gli scambi di dati e informazioni
+doganali ai sensi di altri accordi di questo tipo.
+
+Sezione II
+Disposizioni relative al trattamento speciale e differenziato per i Paesi
+membri in sviluppo e i Paesi membri meno avanzati
+Art. 13
+
+Principi generali
+
+1. Le disposizioni degli articoli 1–12 del presente Accordo sono attuate dai Paesi
+membri in sviluppo e dai Paesi membri meno avanzati conformemente alla presente
+sezione, che è basata sulle modalità convenute nell’allegato D dell’Accordo quadro
+del luglio 2004 (WT/L/579) e nel paragrafo 33 dell’allegato E della Dichiarazione
+ministeriale di Hong Kong (WT/MIN(05)/DEC).
+2. Al fine di aiutare i Paesi membri in sviluppo e i Paesi membri meno avanzati ad
+attuare le disposizioni del presente Accordo, conformemente alla loro natura e alla
+loro portata, dovrebbero essere forniti loro assistenza e sostegno per il rafforzamento
+delle loro capacità.239 L’estensione e il momento dell’attuazione delle disposizioni
+del presente Accordo sono legati alle capacità di attuazione di questi Paesi. Se un
+Paese membro in sviluppo o un Paese membro meno avanzato continua a non avere
+le capacità necessarie, l’attuazione della o delle disposizioni in questione non è
+richiesta finché queste capacità di attuazione non siano state acquisite.
+3. I Paesi membri meno avanzati sono tenuti a contrarre obblighi unicamente nella
+misura compatibile con le esigenze dello sviluppo, delle finanze e del commercio di
+ciascuno di essi o con le loro capacità amministrative e istituzionali.
+4. Questi principi sono applicati mediante le disposizioni stabilite nella sezione II.
+
+239
+
+370
+
+Ai fini del presente Accordo «l’assistenza e il sostegno per il rafforzamento delle capacità» possono assumere la forma di un’assistenza tecnica o finanziaria o qualsiasi altra
+forma reciprocamente convenuta.
+
+Acc. istituente l’OMC
+
+Art. 14
+
+0.632.20
+
+Categorie di disposizioni
+
+1. Vi sono tre categorie di disposizioni:
+(a) La categoria A include le disposizioni che un Paese membro in sviluppo o
+un Paese membro meno avanzato decide di attuare al momento dell’entrata
+in vigore del presente Accordo o, nel caso di un Paese membro meno avanzato, entro il termine di un anno dall’entrata in vigore, secondo quanto previsto all’articolo 15.
+(b) La categoria B include le disposizioni che un Paese membro in sviluppo o un
+Paese membro meno avanzato decide di attuare a una data successiva a un
+periodo di transizione dopo l’entrata in vigore del presente Accordo, secondo quanto previsto all’articolo 16.
+(c) La categoria C include le disposizioni che un Paese membro in sviluppo o un
+Paese membro meno avanzato decide di attuare a una data successiva a un
+periodo di transizione dopo l’entrata in vigore del presente Accordo e che
+esigono l’acquisizione delle capacità di attuazione in seguito all’ottenimento
+dell’assistenza e del sostegno per il rafforzamento delle capacità, secondo
+quanto previsto all’articolo 16.
+2. Ogni Paese membro in sviluppo o Paese membro meno avanzato stabilisce individualmente le disposizioni da includere in ciascuna delle categorie A, B e C.
+Art. 15
+
+Notifica e attuazione della categoria A
+
+1. A partire dall’entrata in vigore del presente Accordo ogni Paese membro in
+sviluppo attua i suoi obblighi della categoria A. Gli obblighi inclusi nella categoria
+A costituiscono quindi parte integrante del presente Accordo.
+2. Un Paese membro meno avanzato può notificare al Comitato le disposizioni
+incluse nella categoria A entro un anno dall’entrata in vigore del presente Accordo.
+Gli obblighi inclusi nella categoria A di ogni Paese membro meno avanzato costituiscono quindi parte integrante del presente Accordo.
+Art. 16
+
+Notifica delle date definitive per l’attuazione delle categorie B e C
+
+1. Per quanto riguarda le disposizioni che non ha incluso nella categoria A, un Paese
+membro in sviluppo può differire l’attuazione conformemente al processo indicato
+nel presente articolo.
+Categoria B per i Paesi membri in sviluppo
+(a) Con l’entrata in vigore del presente Accordo ogni Paese membro in sviluppo
+notifica al Comitato le disposizioni che ha incluso nella categoria B e le rispettive date indicative per l’attuazione.240
+
+240
+
+Le notifiche presentate possono includere anche le altre informazioni che il Paese membro notificante ritiene adeguate. I Paesi membri sono invitati a fornire informazioni
+sull’ente o l’organismo interno incaricato dell’attuazione.
+
+371
+
+0.632.20
+
+Tariffe doganali
+
+(b) Al più tardi un anno dopo l’entrata in vigore del presente Accordo ogni Paese membro in sviluppo notifica al Comitato le date definitive per l’attuazione
+delle disposizioni che ha incluso nella categoria B. Se un Paese membro in
+sviluppo, prima della scadenza di questo termine, ritiene di necessitare di più
+tempo per notificare le date definitive, esso può chiedere che il Comitato gli
+accordi una proroga sufficiente per notificare le sue date.
+Categoria C per i Paesi membri in sviluppo
+(c) Con l’entrata in vigore del presente Accordo ogni Paese membro in sviluppo
+notifica al Comitato le disposizioni che ha incluso nella categoria C e le rispettive date indicative per l’attuazione. A scopo di trasparenza, le notifiche
+presentate includono informazioni relative all’assistenza e al sostegno per il
+rafforzamento delle capacità richieste dal Paese membro per l’attuazione.241
+(d) Entro un anno dall’entrata in vigore del presente Accordo i Paesi membri in
+sviluppo e i Paesi membri donatori interessati, tenuto conto degli accordi già
+esistenti, delle notifiche presentate ai sensi dell’articolo 22 paragrafo 1 e delle informazioni presentate ai sensi della lettera (c), forniscono al Comitato le
+informazioni sugli accordi mantenuti o conclusi ai fini dell’assistenza e del
+sostegno per il rafforzamento delle capacità volte a consentire l’attuazione
+della categoria C.242 Il Paese membro in sviluppo partecipante informa tempestivamente il Comitato su tali accordi. Il Comitato invita inoltre i Paesi
+donatori non membri a fornire informazioni sugli accordi esistenti o conclusi.
+(e) Entro 18 mesi dalla data della trasmissione delle informazioni di cui alla lettera (d) i Paesi membri donatori e i rispettivi Paesi membri in sviluppo informano il Comitato sui progressi relativi all’assistenza e al sostegno per il
+rafforzamento delle capacità. Ogni Paese membro in sviluppo notifica nel
+contempo il suo elenco di date definitive per l’attuazione.
+2. Per quanto riguarda le disposizioni che non ha incluso nella categoria A, un Paese
+membro meno avanzato può differire l’attuazione conformemente al processo indicato nel presente articolo.
+Categoria B per i Paesi membri meno avanzati
+(a) Al più tardi un anno dopo l’entrata in vigore del presente Accordo un Paese
+membro meno avanzato notifica al Comitato le sue disposizioni della categoria B e può notificare le rispettive date indicative per l’attuazione, tenendo
+conto delle flessibilità massime accordate ai Paesi membri meno avanzati.
+
+241
+
+I Paesi membri possono anche includere informazioni sui piani o i progetti nazionali di
+attuazione in materia di agevolazione degli scambi, sull’ente o l’organismo interno incaricato dell’attuazione e sugli eventuali donatori con i quali hanno concluso un accordo relativo all’assistenza.
+242 Questi accordi sono conclusi secondo modalità reciprocamente convenute, a livello
+bilaterale o tramite adeguate organizzazioni internazionali, conformemente all’articolo 21
+paragrafo 3.
+
+372
+
+Acc. istituente l’OMC
+
+0.632.20
+
+(b) Al più tardi due anni dopo la data di notifica di cui alla lettera (a) ogni Paese
+membro meno avanzato presenta una notifica al Comitato per confermare le
+disposizioni che ha stabilito e le date per l’attuazione. Se un Paese membro
+meno avanzato, prima della scadenza di questo termine, ritiene di necessitare
+di più tempo per notificare le date definitive, esso può chiedere che il Comitato gli accordi una proroga sufficiente per notificare le sue date.
+Categoria C per i Paesi membri meno avanzati
+(c) A scopo di trasparenza e per agevolare gli accordi con i donatori, un anno
+dopo l’entrata in vigore del presente Accordo ogni Paese membro meno
+avanzato notifica al Comitato le disposizioni che ha incluso nella categoria
+C, tenendo conto delle flessibilità massime accordate ai Paesi membri meno
+avanzati.
+(d) Un anno dopo la data di cui alla lettera (c) i Paesi membri meno avanzati notificano le informazioni relative all’assistenza e al sostegno per il rafforzamento delle capacità di cui il Paese membro necessita per l’attuazione.243
+(e) Al più tardi due anni dopo la notifica di cui alla lettera (d) i Paesi membri
+meno avanzati e i Paesi membri donatori interessati, tenendo conto delle informazioni presentate ai sensi della lettera (d), forniscono al Comitato informazioni sugli accordi mantenuti o conclusi ai fini dell’assistenza e del sostegno per il rafforzamento delle capacità volte a consentire l’attuazione
+della categoria C.244 Il Paese membro meno avanzato partecipante notifica
+nel contempo le sue date indicative per l’attuazione dei rispettivi obblighi
+della categoria C contemplati dagli accordi relativi all’assistenza e al sostegno. Il Comitato invita inoltre i Paesi donatori non membri a fornire informazioni sugli accordi esistenti e conclusi.
+(f) Al più tardi 18 mesi dopo la data della trasmissione delle informazioni di cui
+alla lettera (e) i Paesi membri donatori interessati e i rispettivi Paesi membri
+meno avanzati informano il Comitato sui progressi relativi all’assistenza e al
+sostegno per il rafforzamento delle capacità. Ogni Paese membro meno
+avanzato notifica nel contempo al Comitato il suo elenco di date definitive
+per l’attuazione.
+3. I Paesi membri in sviluppo e i Paesi membri meno avanzati che hanno difficoltà a
+comunicare le date definitive per l’attuazione entro i termini indicati ai paragrafi 1 e
+2, causa la mancanza di sostegno di un donatore o l’assenza di progressi relativi
+all’assistenza e al sostegno per il rafforzamento delle capacità, dovrebbero notificare
+tali difficoltà al Comitato il più presto possibile prima della scadenza dei termini. I
+Paesi membri convengono di cooperare per far fronte a queste difficoltà, tenendo
+
+243
+
+I Paesi membri possono anche includere informazioni sui piani o i progetti nazionali di
+attuazione in materia di agevolazione degli scambi, sull’ente o l’organismo interno incaricato dell’attuazione e sugli eventuali donatori con i quali hanno concluso un accordo relativo all’assistenza.
+244 Questi accordi sono conclusi secondo modalità reciprocamente convenute, a livello
+bilaterale o tramite adeguate organizzazioni internazionali, conformemente all’articolo 21
+paragrafo 3.
+
+373
+
+0.632.20
+
+Tariffe doganali
+
+conto delle particolari circostanze e dei problemi specifici del Paese membro interessato. Se opportuno, il Comitato avvia un’azione per far fronte a queste difficoltà,
+se necessario anche prorogando i termini per la notifica delle date definitive da parte
+del Paese membro interessato.
+4. Tre mesi prima della scadenza del termine di cui al paragrafo 1 lettere (b) o (e) o,
+nel caso di un Paese membro meno avanzato, al paragrafo 2 lettere (b) o (f), il Segretariato invia un richiamo al Paese membro se questo non ha notificato una data
+stabilita per l’attuazione delle disposizioni che ha incluso nelle categorie B o C. Se il
+Paese membro non invoca il paragrafo 3 o, nel caso di un Paese membro in sviluppo,
+il paragrafo 1 lettera (b) o, nel caso di un Paese membro meno avanzato, il paragrafo
+2 lettera (b), ai fini di una proroga del termine, senza tuttavia notificare una data
+definitiva per l’attuazione, esso attua le disposizioni entro un anno dalla scadenza
+del termine di cui al paragrafo 1 lettere (b) o (e) o, nel caso di un Paese membro
+meno avanzato, al paragrafo 2 lettere (b) o (f), o il termine prorogato in base al
+paragrafo 3.
+5. Al più tardi 60 giorni dopo le date fissate per la notifica delle date definitive per
+l’attuazione delle disposizioni delle categorie B e C conformemente ai paragrafi 1, 2
+o 3 il Comitato prende nota degli allegati contenenti le date definitive di ogni Paese
+membro per l’attuazione delle disposizioni delle categorie B e C, comprese tutte le
+date fissate conformemente al paragrafo 4; tali allegati costituiscono parte integrante
+del presente Accordo.
+Art. 17
+
+Meccanismo di avvertimento rapido: differimento delle date
+di attuazione per le disposizioni delle categorie B e C
+
+1. (a)
+
+Un Paese membro in sviluppo o un Paese membro meno avanzato che ritiene
+di avere difficoltà ad attuare una disposizione che ha incluso nelle categorie
+B o C entro la data definitiva fissata conformemente all’articolo 16 paragrafo
+1 lettere (b) o (e) o, nel caso di un Paese membro meno avanzato, all’articolo
+16 paragrafo 2 lettere (b) o (f), dovrebbe presentare una notifica al Comitato.
+I Paesi membri in sviluppo presentano una notifica al Comitato al più tardi
+120 giorni prima della scadenza del periodo di attuazione. I Paesi membri
+meno avanzati presentano una notifica al Comitato al più tardi 90 giorni
+prima di questa data.
+
+(b) La notifica al Comitato indica la nuova data entro la quale il Paese membro
+in sviluppo o il Paese membro meno avanzato ritiene di poter attuare la disposizione in questione. La notifica indica anche i motivi del ritardo previsto
+nell’attuazione. Questi motivi possono includere una necessità di assistenza
+e sostegno per il rafforzamento delle capacità che non ha potuto essere prevista o un’assistenza e un sostegno supplementari per contribuire al rafforzamento delle capacità.
+2. Se la richiesta di un termine supplementare presentata da un Paese membro in
+sviluppo per l’attuazione non supera i 18 mesi o se la richiesta di un termine supplementare presentata da un Paese membro meno avanzato non supera i tre anni, il
+Paese membro richiedente può beneficare di questa proroga senza altre azioni da
+parte del Comitato.
+374
+
+Acc. istituente l’OMC
+
+0.632.20
+
+3. Se un Paese in sviluppo o un Paese membro meno avanzato ritiene di necessitare
+di una prima proroga più lunga di quella prevista al paragrafo 2, di una seconda o di
+un’ulteriore proroga, esso presenta al Comitato una richiesta a tale scopo contenente
+le informazioni di cui al paragrafo 1 lettera (b) al più tardi 120 giorni, nel caso di un
+Paese membro in sviluppo, e 90 giorni, nel caso di un Paese membro meno avanzato, prima della scadenza definitiva iniziale del periodo di attuazione o della scadenza
+del periodo di attuazione ulteriormente prorogato.
+4. Il Comitato esamina la possibilità di acconsentire alle richieste di proroga dando
+prova di comprensione e tenendo conto delle circostanze specifiche in cui si trova il
+Paese membro che presenta la richiesta. Tali circostanze possono includere difficoltà
+e ritardi nell’ottenimento di assistenza e sostegno per il rafforzamento delle capacità.
+Art. 18
+
+Attuazione delle categorie B e C
+
+1. Conformemente all’articolo 13 paragrafo 2, se un Paese membro in sviluppo o un
+Paese membro meno avanzato, dopo aver adempiuto le procedure stabilite all’articolo 16 paragrafi 1 o 2 e all’articolo 17, e se una proroga richiesta non è stata accordata o se il Paese membro in sviluppo o il Paese membro meno avanzato deve far
+fronte ad altre circostanze impreviste che impediscono la concessione di una proroga
+ai sensi dell’articolo 17, constata esso stesso che la sua capacità di attuare una disposizione della categoria C rimane insufficiente, tale Paese membro notifica al Comitato la sua incapacità di attuare la disposizione rilevante.
+2. Il Comitato istituisce immediatamente un gruppo di esperti e, in ogni caso, entro
+e non oltre un termine di 60 giorni dopo che il Comitato ha ricevuto la notifica del
+Paese membro in sviluppo o del Paese membro meno avanzato interessato. Il gruppo
+di esperti esamina la questione e indirizza una raccomandazione al Comitato entro
+120 giorni dalla sua istituzione.
+3. Il gruppo di esperti è composto da cinque persone indipendenti altamente qualificate negli ambiti dell’agevolazione degli scambi e dell’assistenza e del sostegno per
+il rafforzamento delle capacità. La composizione del gruppo di esperti garantisce
+l’equilibrio tra i cittadini di Paesi membri in sviluppo e di Paesi membri sviluppati.
+Se è coinvolto un Paese membro meno avanzato, il gruppo di esperti include almeno
+un cittadino di un Paese membro meno avanzato. Se il Comitato non raggiunge un
+accordo sulla composizione del gruppo di esperti entro 20 giorni dalla sua istituzione, il direttore generale, in consultazione con il presidente del Comitato, determina
+la composizione del gruppo di esperti conformemente al presente paragrafo.
+4. Il gruppo di esperti esamina l’autovalutazione del Paese membro relativa alla
+mancanza di capacità e indirizza una raccomandazione al Comitato. Nell’esaminare
+la raccomandazione del gruppo di esperti concernente un Paese membro meno
+avanzato, il Comitato avvia, se opportuno, un’azione che faciliti l’acquisizione di
+capacità di attuazione sostenibili.
+5. Il Paese membro non è soggetto a procedure in merito, ai sensi dell’Intesa sulle
+norme e sulle procedure che disciplinano la risoluzione delle controversie, dal momento in cui il Paese membro in sviluppo notifica al Comitato la sua incapacità di
+attuare la disposizione rilevante entro la data della prima riunione del Comitato dopo
+che questo ha ricevuto la raccomandazione del gruppo di esperti. Nel corso di questa
+375
+
+0.632.20
+
+Tariffe doganali
+
+riunione il Comitato esamina la raccomandazione del gruppo di esperti. Per un Paese
+membro meno avanzato le procedure ai sensi dell’Intesa sulle norme e sulle procedure che disciplinano la risoluzione delle controversie non si applicano per la disposizione in questione a partire dalla data in cui esso notifica al Comitato la sua incapacità di attuare la disposizione e finché il Comitato non abbia preso una decisione
+in merito o, se questo periodo è più breve, nei 24 mesi successivi alla data della
+prima riunione del Comitato di cui sopra.
+6. Se un Paese membro meno avanzato non è più in grado di adempiere un obbligo
+della categoria C, esso può informarne il Comitato e seguire le procedure stabilite
+nel presente articolo.
+Art. 19
+
+Trasferimento tra le categorie B e C
+
+1. I Paesi membri in sviluppo e i Paesi membri meno avanzati che hanno notificato
+le disposizioni relative alle categorie B e C possono trasferire disposizioni da una
+categoria all’altra presentando una notifica al Comitato. Se un Paese membro propone di trasferire una disposizione dalla categoria B alla categoria C, esso fornisce
+informazioni sull’assistenza e sul sostegno richiesti per rafforzare le capacità.
+2. Nel caso in cui sia richiesto un termine supplementare per attuare una disposizione trasferita dalla categoria B alla categoria C, il Paese membro:
+(a) può applicare le disposizioni dell’articolo 17, compresa la possibilità di ottenere una proroga automatica; o
+(b) può chiedere al Comitato di esaminare la sua richiesta volta a ottenere un
+termine supplementare per attuare la disposizione e, se necessario, assistenza
+e sostegno per rafforzare le capacità, compresa la possibilità di un riesame e
+di una raccomandazione da parte del gruppo di esperti, conformemente
+all’articolo 18; o
+(c) se si tratta di un Paese membro meno avanzato, richiede l’approvazione del
+Comitato per qualsiasi nuova data di attuazione fissata a più di quattro anni
+dalla data inizialmente notificata nella categoria B. Inoltre, un Paese membro
+meno avanzato continua a poter applicare l’articolo 17. Resta inteso che per
+un Paese membro meno avanzato che effettua un tale trasferimento sono richiesti assistenza e sostegno per il rafforzamento delle capacità.
+Art. 20
+
+Periodo di grazia per l’applicazione dell’Intesa sulle norme e sulle
+procedure che disciplinano la risoluzione delle controversie
+
+1. Per un periodo di due anni dall’entrata in vigore del presente Accordo, le disposizioni degli articoli XXII e XXIII del GATT 1994, precisate e applicate dall’Intesa
+sulle norme e sulle procedure che disciplinano la risoluzione delle controversie, non
+si applicano alla risoluzione delle controversie nei confronti di un Paese membro in
+sviluppo per quanto riguarda le disposizioni che tale Paese membro ha incluso nella
+categoria A.
+2. Per un periodo di sei anni dall’entrata in vigore del presente Accordo, le disposizioni degli articoli XXII e XXIII del GATT 1994, precisate e applicate dall’Intesa
+
+376
+
+Acc. istituente l’OMC
+
+0.632.20
+
+sulle norme e sulle procedure che disciplinano la risoluzione delle controversie, non
+si applicano alla risoluzione delle controversie nei confronti di un Paese membro
+meno avanzato per quanto riguarda le disposizioni che tale Paese membro ha incluso
+nella categoria A.
+3. Per un periodo di otto anni dall’attuazione di una disposizione relativa alle categorie B o C da parte di un Paese membro meno avanzato, le disposizioni degli
+articoli XXII e XXIII del GATT 1994, precisate e applicate dall’Intesa sulle norme e
+sulle procedure che disciplinano la risoluzione delle controversie, non si applicano
+alla risoluzione delle controversie nei confronti di un Paese membro meno avanzato
+per quanto riguarda tale disposizione.
+4. Nonostante il periodo di grazia per l’applicazione dell’Intesa sulle norme e sulle
+procedure che disciplinano la risoluzione delle controversie, prima di chiedere
+l’avvio di consultazioni conformemente agli articoli XXII o XXIII del GATT 1994,
+e in tutte le fasi delle procedure di risoluzione delle controversie concernenti una
+misura di un Paese membro meno avanzato, un Paese membro accorda particolare
+attenzione alla situazione specifica dei Paesi membri meno avanzati. A questo proposito, i Paesi membri danno prova di moderazione nel sollevare questioni concernenti Paesi membri meno avanzati ai sensi dell’Intesa sulle norme e sulle procedure
+che disciplinano la risoluzione delle controversie.
+5. Su richiesta, durante il periodo di grazia accordato ai sensi del presente articolo,
+ogni Paese membro accorda agli altri Paesi membri adeguate possibilità di discussione sulle questioni relative all’attuazione del presente Accordo.
+Art. 21
+
+Assistenza e sostegno per il rafforzamento delle capacità
+
+1. I Paesi membri donatori convengono sulla necessità di agevolare l’assistenza e il
+sostegno per il rafforzamento delle capacità forniti ai Paesi in sviluppo e ai Paesi
+membri meno avanzati, a condizioni reciprocamente convenute sul piano bilaterale o
+tramite adeguate organizzazioni internazionali. L’obiettivo è di aiutare i Paesi membri in sviluppo e i Paesi membri meno avanzati ad attuare le disposizioni della sezione I del presente Accordo.
+2. Considerate le particolari esigenze dei Paesi membri meno avanzati, dovrebbero
+essere forniti a questi Paesi un’assistenza e un sostegno mirati per aiutarli a rafforzare in modo sostenibile la loro capacità di adempiere i loro obblighi. Tramite i meccanismi di cooperazione allo sviluppo pertinenti e conformi ai principi di assistenza
+tecnica e di sostegno per il rafforzamento delle capacità di cui al paragrafo 3, i
+partner di sviluppo si sforzano di fornire assistenza e sostegno per il rafforzamento
+delle capacità in quest’ambito senza compromettere le priorità previste in materia di
+sviluppo.
+3. Nel fornire assistenza e sostegno per il rafforzamento delle capacità nell’ambito
+dell’attuazione del presente Accordo i Paesi membri si sforzano di applicare i seguenti principi:
+(a) tenere conto, nell’ambito dello sviluppo globale dei Paesi e delle regioni beneficiari e, se pertinente e opportuno, dei programmi di riforma e di assistenza tecnica in corso;
+377
+
+0.632.20
+
+Tariffe doganali
+
+(b) includere, se pertinente e opportuno, attività volte a far fronte alle difficoltà
+incontrate a livello regionale e sub-regionale e promuovere l’integrazione a
+questi livelli;
+(c) garantire che le attività di riforma in corso nel settore privato in materia di
+agevolazione degli scambi siano prese in considerazione nelle attività di
+assistenza;
+(d) promuovere il coordinamento tra i Paesi membri, tra le altre istituzioni rilevanti e tra gli uni e gli altri, comprese le comunità economiche regionali,
+affinché l’assistenza sia il più possibile efficace e produca un massimo di
+risultati. A tale scopo:
+(i) il coordinamento, principalmente nel Paese o nella regione in cui deve
+essere fornita l’assistenza, tra Paesi membri partner e donatori e tra donatori bilaterali e multilaterali, dovrebbe essere volto a evitare sovrapposizioni e doppioni nei programmi di assistenza e incoerenze nelle
+attività di riforma, mediante uno stretto coordinamento degli interventi
+in materia di assistenza tecnica e di rafforzamento delle capacità,
+(ii) per i Paesi membri meno avanzati, il Quadro integrato rafforzato per
+l’assistenza relativa al commercio a favore dei Paesi meno avanzati dovrebbe rientrare in questo processo di coordinamento, e
+(iii) i Paesi membri dovrebbero inoltre promuovere un coordinamento interno tra i loro funzionari incaricati del commercio e dello sviluppo, nelle
+capitali e a Ginevra, per l’attuazione del presente Accordo e per l’assistenza tecnica;
+(e) incoraggiare l’utilizzo delle strutture di coordinamento esistenti nei Paesi e
+nelle regioni, come le tavole rotonde e i gruppi consultivi, al fine di coordinare e monitorare le attività di attuazione; e
+(f) invitare i Paesi membri in sviluppo a contribuire al rafforzamento delle capacità di altri Paesi membri in sviluppo e Paesi membri meno avanzati e
+considerare, se possibile, l’eventualità di sostenere tali attività.
+4. Il Comitato tiene almeno un’apposita sessione all’anno per:
+(a) discutere di tutti i problemi relativi all’attuazione di disposizioni o parti di
+disposizioni del presente Accordo;
+(b) esaminare i progressi relativi all’assistenza e al sostegno per il rafforzamento
+delle capacità a sostegno dell’attuazione del presente Accodo, anche per
+quanto riguarda i Paesi membri in sviluppo o i Paese membri meno avanzati
+che non ne beneficino in modo adeguato;
+(c) scambiarsi esperienze e informazioni sui programmi di assistenza e sostegno
+per il rafforzamento delle capacità e sui programmi di attuazione in corso,
+comprese le difficoltà incontrate e i successi ottenuti;
+(d) esaminare le notifiche presentate dai donatori ai sensi dell’articolo 22; e
+(e) esaminare il funzionamento del paragrafo 2.
+
+378
+
+Acc. istituente l’OMC
+
+Art. 22
+
+0.632.20
+
+Informazioni concernenti l’assistenza e il sostegno
+per il rafforzamento delle capacità che devono essere presentate
+al Comitato
+
+1. Al fine di garantire trasparenza ai Paesi membri in sviluppo e ai Paesi membri
+meno avanzati in merito all’assistenza e al sostegno per il rafforzamento delle capacità volte all’attuazione della sezione I, ogni Paese membro donatore che fornisce il
+proprio aiuto per l’attuazione del presente Accordo a questi Paesi presenta al Comitato, al momento dell’entrata in vigore del presente Accordo e in seguito ogni anno,
+le seguenti informazioni concernenti l’assistenza e il sostegno per il rafforzamento
+delle capacità che ha erogato nei 12 mesi precedenti e, se tali informazioni sono
+disponibili, che si è impegnato a fornire nei 12 mesi successivi245:
+(a) una descrizione dell’assistenza e del sostegno per il rafforzamento delle capacità;
+(b) lo stato di avanzamento e gli importi stanziati/erogati;
+(c) le procedure di erogazione in materia di assistenza e sostegno;
+(d) il Paese membro o, eventualmente, la regione beneficiari; e
+(e) l’organismo incaricato dell’attuazione del Paese membro che fornisce assistenza e sostegno.
+Le informazioni sono fornite secondo il modello che compare nell’allegato 1. Nel
+caso dei membri dell’Organizzazione per la cooperazione e lo sviluppo (denominata
+nel presente Accordo «OCSE»), possono basarsi sulle informazioni rilevanti del
+Sistema di notifica dei Paesi creditori dell’OCSE. I Paesi membri in sviluppo che si
+dichiarano in grado di fornire assistenza e sostegno per il rafforzamento delle capacità sono invitati a trasmettere le informazioni di cui sopra.
+2. I Paesi membri donatori che forniscono assistenza a Paesi membri in sviluppo e a
+Paesi membri meno avanzati comunicano al Comitato:
+(a) i servizi di contatto dei loro organismi incaricati di fornire assistenza e sostegno per il rafforzamento delle capacità in relazione all’attuazione della
+sezione I del presente Accordo, comprese, per quanto possibile, informazioni
+su questi servizi di contatto nel Paese o nella regione in cui devono essere
+forniti l’assistenza e il sostegno; e
+(b) informazioni sui processi e i meccanismi di richiesta di assistenza e sostegno
+per il rafforzamento delle capacità.
+I Paesi membri in sviluppo che si dichiarano in grado di fornire assistenza e sostegno
+sono invitati a fornire le informazioni di cui sopra.
+3. I Paesi membri in sviluppo e i Paesi membri meno avanzati che intendono chiedere assistenza e sostegno per il rafforzamento delle capacità in materia di agevolazione degli scambi forniscono al Comitato informazioni sul o sui servizi di contatto
+
+245
+
+Le informazioni fornite rispecchiano il fatto che l’assistenza e il sostegno per il rafforzamento delle capacità sono determinati dalla richiesta.
+
+379
+
+0.632.20
+
+Tariffe doganali
+
+del o dei servizi incaricati di coordinare l’assistenza e il sostegno e di stabilirne le
+priorità.
+4. I Paesi membri possono fornire le informazioni di cui ai paragrafi 2 e 3 tramite
+siti Internet e aggiornano le informazioni secondo la necessità. Il Segretariato mette
+tutte queste informazioni a disposizione del pubblico.
+5. Il Comitato invita le organizzazioni internazionali e regionali rilevanti (quali il
+Fondo monetario internazionale, l’OCSE, la Conferenza delle Nazioni Unite per il
+commercio e lo sviluppo, l’OMD, le Commissioni regionali dell’ONU, la Banca
+mondiale, o i loro organi sussidiari, e le banche per lo sviluppo regionale) e altri
+organismi di cooperazione a fornire le informazioni di cui ai paragrafi 1, 2 e 4.
+
+Sezione III
+Disposizioni istituzionali e disposizioni finali
+Art. 23
+
+Disposizioni istituzionali
+
+1 Comitato per l’agevolazione degli scambi
+1.1 È istituito un Comitato per l’agevolazione degli scambi.
+1.2 Il Comitato è aperto alla partecipazione di tutti i Paesi membri ed elegge il
+proprio presidente. Si riunisce in funzione della necessità e conformemente alle
+disposizioni rilevanti del presente Accordo, ma almeno una volta all’anno, per dare
+ai Paesi membri la possibilità di procedere a consultazioni su qualsiasi questione
+relativa al funzionamento del presente Accordo o alla realizzazione dei suoi obiettivi. Il Comitato assume le responsabilità che gli vengono affidate in base al presente
+Accordo o dai Paesi membri. Il Comitato stabilisce il proprio regolamento interno.
+1.3 Il Comitato può istituire gli organi sussidiari necessari. Tutti questi organi fanno
+rapporto al Comitato.
+1.4 Il Comitato elabora, se opportuno, procedure per lo scambio, da parte dei Paesi
+membri, delle informazioni rilevanti e delle migliori pratiche.
+1.5 Il Comitato mantiene strette relazioni con altre organizzazioni internazionali,
+come l’OMD, nell’ambito dell’agevolazione degli scambi, al fine di ottenere la
+migliore consulenza possibile per l’attuazione e l’amministrazione del presente
+Accordo e al fine di evitare inutili sovrapposizioni delle attività. A tale scopo, il
+Comitato può invitare rappresentanti di queste organizzazioni o loro organi sussidiari:
+(a) ad assistere alle riunioni del Comitato; e
+(b) a discutere questioni specifiche relative all’attuazione del presente Accordo.
+1.6 Il Comitato esamina il funzionamento e l’attuazione del presente Accordo dopo
+quattro anni dalla sua entrata in vigore e, in seguito, periodicamente.
+1.7 I Paesi membri sono invitati a sottoporre al Comitato le questioni relative
+all’attuazione e all’applicazione del presente Accordo.
+
+380
+
+Acc. istituente l’OMC
+
+0.632.20
+
+1.8 Il Comitato incoraggia e facilita le discussioni tra i Paesi membri su questioni
+specifiche soggette al presente Accordo al fine di giungere tempestivamente a una
+soluzione reciprocamente soddisfacente.
+2 Comitato nazionale per l’agevolazione degli scambi
+Ogni Paese membro istituisce e/o mantiene un comitato nazionale per l’agevolazione
+degli scambi, o designa un meccanismo esistente, per agevolare nel contempo il
+coordinamento e l’attuazione delle disposizioni del presente Accordo sul piano
+interno.
+Art. 24
+
+Disposizioni finali
+
+1. Ai fini del presente Accordo, con il termine «Paese membro» s’intende anche
+l’autorità competente del Paese membro.
+2. Tutte le disposizioni del presente Accordo sono vincolanti per tutti i Paesi membri.
+3. I Paesi membri attuano il presente Accordo a partire dalla sua entrata in vigore. I
+Paesi membri in sviluppo e i Paesi membri meno avanzati che scelgono di avvalersi
+delle disposizioni della sezione II attuano il presente Accordo conformemente alla
+sezione II.
+4. Un Paese membro che accetta il presente Accordo dopo la sua entrata in vigore
+attua i suoi obblighi delle categorie B e C con decorso dei termini rilevanti a partire
+dalla data di entrata in vigore del presente Accordo.
+5. I Paesi membri che fanno parte di un’unione doganale o di un accordo economico
+regionale possono adottare approcci regionali per contribuire all’attuazione dei loro
+obblighi ai sensi del presente Accordo, anche attraverso l’istituzione e l’impiego di
+organismi regionali.
+6. Nonostante la Nota generale sull’interpretazione dell’allegato 1A dell’Accordo di
+Marrakech che istituisce l’Organizzazione mondiale del commercio, nessuna disposizione del presente Accordo è interpretata nel senso di una riduzione degli obblighi
+dei Paesi membri previsti dal GATT 1994. Inoltre, nessuna disposizione del presente
+Accordo è interpretata nel senso di una riduzione dei diritti e degli obblighi dei Paesi
+membri previsti dall’Accordo sugli ostacoli tecnici al commercio e dall’Accordo
+sull’applicazione di misure sanitarie e fitosanitarie.
+7. Tutte le eccezioni e le esenzioni246 ai sensi del GATT 1994 si applicano alle
+disposizioni del presente Accordo. Le deroghe applicabili al GATT 1994 o a una
+qualsiasi delle sue Parti, accordate conformemente agli articoli IX:3 e IX:4
+dell’Accordo di Marrakech che istituisce l’Organizzazione mondiale del commercio
+e tutte le relative modifiche intervenute alla data di entrata in vigore del presente
+Accordo si applicano alle disposizioni di quest’ultimo.
+
+246
+
+Sono inclusi gli articoli V:7 e X:1 del GATT 1994 e la nota supplementare relativa
+all’articolo VIII del GATT 1994.
+
+381
+
+0.632.20
+
+Tariffe doganali
+
+8. Le disposizioni degli articoli XXII e XXIII del GATT 1994, precisate e applicate
+dall’Intesa sulle norme e sulle procedure che disciplinano la risoluzione delle controversie, si applicano alle consultazioni e alla risoluzione delle controversie nell’ambito del presente Accordo, salvo espressa disposizione contraria del presente
+Accordo.
+9. Senza il consenso degli altri Paesi membri non possono essere formulate riserve
+in merito a una qualsiasi disposizione del presente Accordo.
+10. Gli obblighi della categoria A assunti dai Paesi membri in sviluppo e dai Paesi
+membri meno avanzati e allegati al presente Accordo conformemente all’articolo 15
+paragrafi 1 e 2 costituiscono parte integrante del presente Accordo.
+11. Gli obblighi delle categorie B e C assunti dai Paesi membri in sviluppo e dai
+Paesi membri meno avanzati di cui il Comitato ha preso atto e allegati al presente
+Accordo conformemente all’articolo 16 paragrafo 5 costituiscono parte integrante
+del presente Accordo.
+
+382
 
 0.632.20
 
 Acc. istituente l’OMC
+
+Allegato 1
+Modello di notifica ai sensi dell’articolo 22 paragrafo 1
+Paese membro donatore:
+Periodo coperto dalla notifica:
+Descrizione Stato di avanzamento
+dell’assistenza
+e importi
+tecnica e
+finanziaria e stanziati/erogati
+delle risorse
+per il rafforzamento delle
+capacità
+
+Paese beneficiario/
+regione
+(se necessario)
+
+Procedure di
+Organismo
+erogazione
+incaricato
+dell’attuazione dell’assistenza
+del Paese membro che fornisce
+assistenza
+
+383
+
+0.632.20
+
+Tariffe doganali
 
 Allegato 1.B
 
@@ -15888,19 +19284,22 @@ Disposizioni costituzionali
 Articolo XXII
 Articolo XXIII
 Articolo XXIV
-Articolo XXV
-Articolo XXVI
 
 Consultazioni
 Risoluzione delle controversie ed esecuzione di provvedimenti
 Consiglio per gli scambi di servizi
-Assistenza tecnica
-Rapporti con altre organizzazioni internazionali
-319
+
+384
 
 0.632.20
 
-Tariffe doganali
+Acc. istituente l’OMC
+
+Articolo XXV
+Articolo XXVI
+
+Assistenza tecnica
+Rapporti con altre organizzazioni internazionali
 
 Parte VI
 
@@ -15932,7 +19331,7 @@ Allegato
 Allegato
 Allegato
 
-Accordo generale sugli scambi di servizi199
+Accordo generale sugli scambi di servizi247
 I Membri,
 prendendo atto della crescente importanza del commercio dei servizi per la crescita e
 lo sviluppo dell’economia mondiale,
@@ -15950,24 +19349,27 @@ normativa sui servizi nei diversi paesi, la particolare necessità dei paesi in 
 sviluppo di esercitare tale diritto,
 desiderosi di favorire la crescente partecipazione dei paesi in via di sviluppo agli
 scambi di servizi, nonché l’espansione delle loro esportazioni nel campo dei servizi,
-tra le altre cose attraverso il rafforzamento della capacità del settore terziario nazionale, nonché della sua efficienza e competitività, tenendo conto in particolare delle
-gravi difficoltà dei paesi meno avanzati alla luce della loro specifica situazione economica e delle loro esigenze finanziarie, commerciali e di sviluppo,
-199
 
-320
+247
 
-L’elenco degli impegni specifici e l’elenco finale delle esenzioni dell’articolo II (NPF)
-della Svizzera sono ottenibili presso l’Ufficio centrale federale degli stampati e del
+L’elenco degli impegni specifici e l’elenco finale delle esenzioni dell’art. II (NPF) della
+Svizzera sono ottenibili presso l’Ufficio centrale federale degli stampati e del
 materiale, sezione gestione, 3000 Berna.
 
-Acc. istituente l’OMC
+385
 
 0.632.20
 
+Tariffe doganali
+
+tra le altre cose attraverso il rafforzamento della capacità del settore terziario nazionale, nonché della sua efficienza e competitività, tenendo conto in particolare delle
+gravi difficoltà dei paesi meno avanzati alla luce della loro specifica situazione economica e delle loro esigenze finanziarie, commerciali e di sviluppo,
 hanno concordato quanto segue:
 
 Parte I
+
 Ambito di applicazione e definizioni
+
 Art. I
 
 Ambito di applicazione e definizioni
@@ -16016,19 +19418,21 @@ c)
 l’espressione «un servizio fornito nell’esercizio dei poteri governativi» indica un servizio che non viene fornito su base commerciale, né in concorrenza
 con uno o più fornitori di servizi.
 
+386
+
+Acc. istituente l’OMC
+
 Parte II
+
 Obblighi e norme generali
+
 Art. II
 
 Trattamento della nazione più favorita
 
-1. Per quanto concerne le misure contemplate dal presente Accordo, ciascun Membro è tenuto ad accordare ai servizi e ai prestatori di servizi di un qualsiasi altro
-321
-
 0.632.20
 
-Tariffe doganali
-
+1. Per quanto concerne le misure contemplate dal presente Accordo, ciascun Membro è tenuto ad accordare ai servizi e ai prestatori di servizi di un qualsiasi altro
 Membro, in via immediata e incondizionata, un trattamento non meno favorevole di
 quello accordato ad analoghi servizi e prestatori di servizi di qualsiasi altro paese.
 2. I Membri possono tenere in essere misure incompatibili con il paragrafo 1, purché tali misure siano elencate nell’allegato sulle esenzioni a norma dell’articolo II, e
@@ -16060,21 +19464,20 @@ potrà essere concordata con adeguata flessibilità. Tali centri non devono nece
 5. Ciascun Membro può notificare al Consiglio per gli scambi di servizi eventuali
 misure adottate da un altro Membro che a suo parere incidono sul funzionamento del
 presente Accordo.
+
+387
+
+0.632.20
 Art. IIIbis
+
+Tariffe doganali
 
 Divulgazione di informazioni confidenziali
 
 Nulla di quanto contenuto nel presente Accordo s’intende richiedere ai Membri di
 fornire informazioni confidenziali, la cui divulgazione impedirebbe l’applicazione
 della legge, o comunque sarebbe in contrasto con l’interesse pubblico o pregiudicherebbe i legittimi interessi commerciali di particolari imprese, pubbliche o private.
-
-322
-
-Acc. istituente l’OMC
-
 Art. IV
-
-0.632.20
 
 Crescente partecipazione dei paesi in via di sviluppo
 
@@ -16120,12 +19523,9 @@ Integrazione economica
 
 1. Il presente Accordo non impedisce ai suoi Membri di sottoscrivere o stipulare un
 accordo che liberalizzi gli scambi di servizi tra le parti contraenti, purché tale accordo:
-
-200
-
 a)
 
-copra un numero sostanziale di settori,200 e
+copra un numero sostanziale di settori,248 e
 
 b)
 
@@ -16133,20 +19533,25 @@ preveda l’assenza o l’eliminazione, in misura sostanziale, di qualsivoglia
 discriminazione, ai sensi dell’articolo XVII, tra le parti contraenti, nei settori
 di applicazione di cui alla lettera a), attraverso
 i) la revoca di misure discriminatorie esistenti e/o
-ii) il divieto di introdurre misure discriminatorie nuove o più severe,
-all’entrata in vigore dell’accordo stesso o nell’arco di un congruo
-periodo di tempo, salvo per misure consentite ai sensi degli articoli XI,
-XII, XIV e XIVbis.
+
+248
+
+388
 
 Questa condizione è da intendersi in termini di numero di settori, volume di scambi
-interessati e modalità di fornitura. Per soddisfarla, gli accordi non dovrebbero prevedere
+interessati e modalità di fornitura. Per soddisfarla, gli Acc. non dovrebbero prevedere
 l’esclusione a priori di determinate modalità di fornitura.
 
-323
+Acc. istituente l’OMC
+
+ii)
 
 0.632.20
 
-Tariffe doganali
+il divieto di introdurre misure discriminatorie nuove o più severe,
+all’entrata in vigore dell’accordo stesso o nell’arco di un congruo
+periodo di tempo, salvo per misure consentite ai sensi degli articoli XI,
+XII, XIV e XIVbis.
 
 2. Nel valutare se sono soddisfatte le condizioni di cui al paragrafo 1, lettera b),
 l’accordo potrà essere considerato in rapporto ad un più ampio processo di integrazione economica o liberalizzazione degli scambi tra i paesi interessati.
@@ -16194,20 +19599,19 @@ c)
 
 Sulla base dei rapporti dei gruppi di lavoro di cui alle lettere a) e b), il Consiglio può formulare raccomandazioni alle parti, ove lo ritenga opportuno.
 
-8. I Membri che sono parti contraenti di un accordo di cui al paragrafo 1 non possono richiedere un indennizzo per vantaggi commerciali che possano derivare ad
-altri Membri da tale accordo.
-
-324
-
-Acc. istituente l’OMC
-
-Art. Vbis
+389
 
 0.632.20
 
+Tariffe doganali
+
+8. I Membri che sono parti contraenti di un accordo di cui al paragrafo 1 non possono richiedere un indennizzo per vantaggi commerciali che possano derivare ad
+altri Membri da tale accordo.
+Art. Vbis
+
 Accordi per l’integrazione dei mercati del lavoro
 
-Il presente Accordo non impedisce ai suoi Membri di stipulare accordi che sanciscano la piena integrazione201 dei mercati del lavoro tra le parti contraenti degli
+Il presente Accordo non impedisce ai suoi Membri di stipulare accordi che sanciscano la piena integrazione249 dei mercati del lavoro tra le parti contraenti degli
 stessi, purché tali accordi:
 a)
 
@@ -16247,24 +19651,25 @@ richiedente, le autorità competenti del Membro forniscono, senza inutili ritard
 informazioni concernenti la situazione della pratica.
 4. Nell’intento di garantire che le misure relative a requisiti obbligatori e procedure,
 nonché alle norme tecniche e agli obblighi di licenza non costituiscano inutili ostacoli agli scambi di servizi, il Consiglio per gli scambi di servizi formula, attraverso
-organismi opportunamente costituiti, le norme che possano risultare necessarie,
-finalizzate a garantire che tali obblighi, tra l’altro:
-a)
 
-201
+249
 
-siano basati su criteri oggettivi e trasparenti, quali la competenza e la capacità di fornire il servizio,
+390
 
-Di norma, questo tipo di accordo di integrazione conferisce ai cittadini delle parti
+Di norma, questo tipo di Acc. di integrazione conferisce ai cittadini delle parti
 interessate il diritto di libero ingresso nel mercato del lavoro delle parti contraenti e
 prevede misure concernenti le condizioni di retribuzione, altre condizioni di lavoro e
 benefici previdenziali.
 
-325
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
+organismi opportunamente costituiti, le norme che possano risultare necessarie,
+finalizzate a garantire che tali obblighi, tra l’altro:
+a)
+
+siano basati su criteri oggettivi e trasparenti, quali la competenza e la capacità di fornire il servizio,
 
 b)
 
@@ -16289,7 +19694,7 @@ in questione.
 
 b)
 
-Nel determinare se un Membro è conforme agli obblighi previsti al paragrafo 5, lettera a), si terrà conto delle norme stabilite da organizzazioni internazionali pertinenti202 applicate da tale Membro.
+Nel determinare se un Membro è conforme agli obblighi previsti al paragrafo 5, lettera a), si terrà conto delle norme stabilite da organizzazioni internazionali pertinenti250 applicate da tale Membro.
 
 6. Nei settori in cui vengono assunti impegni specifici relativamente a servizi professionali, ciascun Membro deve prevedere procedure adeguate per la verifica della
 competenza dei professionisti di un altro Membro.
@@ -16306,22 +19711,23 @@ con il paese interessato o potrà essere accordato unilateralmente.
 con tale Membro. Ove il riconoscimento venga accordato autonomamente da un
 Membro, quest’ultimo offre adeguate opportunità a qualsivoglia altro Membro di
 dimostrare che la formazione, l’esperienza e le licenze o certificati ottenuti o i requisiti soddisfatti nel suo territorio debbano essere riconosciuti.
+
+250
+
+Il termine «organizzazioni internazionali pertinenti» si riferisce a organismi internazionali
+ai quali possono aderire gli organi pertinenti di almeno tutti i Membri dell’OMC.
+
+391
+
+0.632.20
+
+Tariffe doganali
+
 3. I Membri si astengono dall’accordare il riconoscimento secondo modalità che
 costituirebbero un mezzo di discriminazione tra paesi nell’applicazione di norme o
 criteri per l’autorizzazione, la concessione di licenze o certificati dei prestatori di
 servizi, ovvero una limitazione dissimulata agli scambi di servizi.
 4. Ciascun Membro provvede:
-202
-
-326
-
-Il termine «organizzazioni internazionali pertinenti» si riferisce a organismi internazionali
-ai quali possono aderire gli organi pertinenti di almeno tutti i Membri dell’OMC.
-
-Acc. istituente l’OMC
-
-0.632.20
-
 a)
 
 entro 12 mesi dalla data di entrata in vigore dell’Accordo OMC per quanto
@@ -16363,17 +19769,17 @@ sua posizione di monopolio per operare nel suo territorio in maniera incompatibi
 con tali impegni.
 3. Su richiesta di un Membro che abbia motivo di ritenere che un fornitore monopolista di un altro Membro operi in modo incompatibile con il paragrafo 1 o 2, il Consiglio per gli scambi di servizi può chiedere al Membro che nomina, tiene in essere o
 autorizza tale fornitore, di fornire informazioni specifiche in merito alle attività pertinenti.
+
+392
+
+Acc. istituente l’OMC
+
+0.632.20
+
 4. Ove, successivamente alla data di entrata in vigore dell’Accordo OMC, un Membro conceda diritti di monopolio per la fornitura di un servizio oggetto dei suoi
 impegni specifici, tale Membro deve darne notifica al Consiglio per gli scambi di
 servizi, al più tardi tre mesi prima della data prevista per la concessione dei diritti di
 monopolio, restando inteso che si applicano le disposizioni dell’articolo XXI, paragrafi 2, 3 e 4.
-
-327
-
-0.632.20
-
-Tariffe doganali
-
 5. Le disposizioni del presente articolo si applicano inoltre ai casi di prestatori
 esclusivi di servizi, ove un Membro, in via formale o di fatto a) autorizzi o nomini
 un numero limitato di prestatori di servizi e b) impedisca in misura sostanziale la
@@ -16414,19 +19820,19 @@ Pagamenti e trasferimenti
 1. Tranne che nelle circostanze previste all’articolo XII, i Membri si astengono
 dall’imporre restrizioni ai trasferimenti e ai pagamenti internazionali per transazioni
 correnti relative agli impegni specifici assunti.
+
+393
+
+0.632.20
+
+Tariffe doganali
+
 2. Nulla di quanto contenuto nel presente Accordo influisce sui diritti e sugli obblighi dei membri del Fondo monetario internazionale ai sensi degli accordi statutari
 del Fondo, ivi compreso il ricorso a provvedimenti valutari in conformità degli
 accordi statutari, purché i Membri si astengano dall’imporre restrizioni a transazioni
 in capitale contrariamente ai rispettivi impegni specifici concernenti tali transazioni,
 salvo per quanto disposto dall’articolo XII o su richiesta del Fondo.
-
-328
-
-Acc. istituente l’OMC
-
 Art. XII
-
-0.632.20
 
 Restrizioni a salvaguardia della bilancia dei pagamenti
 
@@ -16466,12 +19872,18 @@ proteggere un particolare settore dei servizi.
 generale.
 5. a)
 
+394
+
 Ove applichino le disposizioni del presente articolo, i Membri consultano
 sollecitamente il comitato sulle restrizioni per motivi di bilancia dei pagamenti in merito alle restrizioni adottate a norma dello stesso.
 
+Acc. istituente l’OMC
+
+0.632.20
+
 b)
 
-La Conferenza dei Ministri definisce le procedure203 per tenere consultazioni
+La Conferenza dei Ministri definisce le procedure251 per tenere consultazioni
 periodiche che consentano di fornire raccomandazioni al Membro interessato, ove lo ritenga opportuno.
 
 c)
@@ -16480,23 +19892,10 @@ Le consultazioni servono a valutare la situazione della bilancia dei pagamenti d
 del presente articolo, tenendo conto, tra l’altro, di fattori quali:
 i) natura e portata delle difficoltà in materia di bilancia dei pagamenti o di
 posizione finanziaria esterna;
-
-203
-
-Resta inteso che le procedure ai sensi del paragrafo 5 corrisponderanno alle procedure
-previste dal GATT 1994.
-
-329
-
-0.632.20
-
-Tariffe doganali
-
-ii)
-
-ambiente esterno economico e commerciale del Membro che chiede la
+ii) ambiente esterno economico e commerciale del Membro che chiede la
 consultazione;
 iii) interventi correttivi alternativi a disposizione.
+
 d)
 
 Nelle consultazioni viene presa in considerazione la conformità di eventuali
@@ -16531,7 +19930,18 @@ presente Accordo è inteso ad impedire l’adozione o l’applicazione da parte 
 Membri di misure:
 a)
 
-necessarie a salvaguardare la morale pubblica o a mantenere l’ordine pubblico;204
+251
+
+necessarie a salvaguardare la morale pubblica o a mantenere l’ordine pubblico;252
+
+Resta inteso che le procedure ai sensi del par. 5 corrisponderanno alle procedure previste
+dal GATT 1994.
+
+395
+
+0.632.20
+
+Tariffe doganali
 
 b)
 
@@ -16545,29 +19955,14 @@ incompatibili con le disposizioni del presente articolo, ivi compresi quelli
 relativi:
 i) alla prevenzione di pratiche ingannevoli e fraudolente o al trattamento
 degli effetti di un’inadempienza rispetto a contratti di servizi;
-
-204
-
-330
-
-L’eccezione in materia di ordine pubblico può essere invocata esclusivamente ove uno
-degli interessi fondamentali della società sia esposto ad un rischio reale e sufficientemente
-grave._
-
-Acc. istituente l’OMC
-
-0.632.20
-
-ii)
-
-alla tutela della vita privata di persone fisiche in relazione all’elaborazione e alla diffusione di dati personali nonché alla protezione della
+ii) alla tutela della vita privata di persone fisiche in relazione all’elaborazione e alla diffusione di dati personali nonché alla protezione della
 riservatezza di registri e documenti contabili di persone fisiche;
 iii) alla sicurezza;
 
 d)
 
 incompatibili con l’articolo XVII, purché il trattamento differenziato sia
-finalizzato a garantire l’imposizione o la riscossione equa o efficace205 di
+finalizzato a garantire l’imposizione o la riscossione equa o efficace253 di
 imposte dirette per quanto concerne i servizi o i prestatori di servizi di altri
 Membri;
 
@@ -16584,23 +19979,14 @@ Eccezioni in materia di sicurezza
 
 1. Nulla di quanto contenuto nel presente Accordo può essere interpretato nel senso
 di:
+252
 
-205
-
-a)
-
-imporre ad un Membro di fornire informazioni la cui divulgazione sia ritenuta contraria ai suoi interessi essenziali in materia di sicurezza; o
-
-b)
-
-impedire ad un Membro di prendere provvedimenti che lo stesso ritenga
-necessari ai fini della tutela dei suoi interessi essenziali in materia di sicurezza:
-i) relativamente alla fornitura di servizi prestati, direttamente o indirettamente, allo scopo di approvvigionare un’installazione militare;
-ii) relativamente a materiali fissili e per la fusione, ovvero a materiali derivati dagli stessi;
-
-Le misure finalizzate a garantire l’equa o efficace imposizione o riscossione delle imposte
+L’eccezione in materia di ordine pubblico può essere invocata esclusivamente ove uno
+degli interessi fondamentali della società sia esposto ad un rischio reale e sufficientemente
+grave._
+253 Le misure finalizzate a garantire l’equa o efficace imposizione o riscossione delle imposte
 dirette comprendono i provvedimenti adottati da un Membro a norma del suo regime
-fiscale, che
+fiscale, che:
 i) si applicano a prestatori di servizi non residenti, alla luce del fatto che l’imposta
 dovuta da soggetti non residenti viene determinata con riferimento a elementi imponibili provenienti dal territorio del Membro o ubicati nello stesso; o
 ii) si applicano a soggetti non residenti al fine di garantire l’imposizione o la riscossione
@@ -16615,16 +20001,27 @@ imponibile; o
 vi) determinano, attribuiscono o suddividono reddito, utili, guadagni, perdite, deduzioni o
 crediti di soggetti residenti o filiali o tra soggetti collegati o filialo dello stesso
 soggetto, al fine di salvaguardare la base imponibile del Membro.
-I termini o i concetti di natura fiscale contenuti nell’articolo XIV, paragrafo d) e nella
-presente nota sono determinati in base a definizioni e concetti fiscali, o definizioni e concetti equivalenti o similari, a norma delle leggi interne del Membro che adotta la misura.
+I termini o i concetti di natura fiscale contenuti nell’art. XIV, par.agrafo d) e nella presente nota sono determinati in base a definizioni e concetti fiscali, o definizioni e concetti
+equivalenti o similari, a norma delle leggi interne del Membro che adotta la misura.
 
-331
+396
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
+a)
 
+imporre ad un Membro di fornire informazioni la cui divulgazione sia ritenuta contraria ai suoi interessi essenziali in materia di sicurezza; o
+
+b)
+
+impedire ad un Membro di prendere provvedimenti che lo stesso ritenga
+necessari ai fini della tutela dei suoi interessi essenziali in materia di sicurezza:
+i) relativamente alla fornitura di servizi prestati, direttamente o indirettamente, allo scopo di approvvigionare un’installazione militare;
+ii) relativamente a materiali fissili e per la fusione, ovvero a materiali derivati dagli stessi;
 iii) adottati in periodo di guerra o comunque di crisi nelle relazioni internazionali; o
+
 c)
 
 impedire ad un Membro di prendere provvedimenti nell’adempimento dei
@@ -16639,7 +20036,7 @@ Art. XV
 Sovvenzioni
 
 1. I Membri riconoscono che, in particolari circostanze, le sovvenzioni possono provocare distorsioni negli scambi di servizi e avviano negoziati nell’intento di formulare una normativa multilaterale finalizzata ad evitare tali effetti di distorsione del
-commercio.206 I negoziati affrontano inoltre il tema dell’adeguatezza delle misure
+commercio.254 I negoziati affrontano inoltre il tema dell’adeguatezza delle misure
 compensative. Nell’ambito dei negoziati si tiene conto del ruolo delle sovvenzioni in
 relazione ai programmi di crescita dei paesi in via di sviluppo, nonché delle esigenze
 di flessibilità dei Membri, in particolare di quelli che sono paesi in via di sviluppo,
@@ -16649,35 +20046,28 @@ tutte le sovvenzioni relative agli scambi di servizi concesse a soggetti naziona
 un altro Membro, può chiedere di procedere a consultazioni con tale Membro
 sull’argomento. La richiesta sarà esaminata con comprensione.
 
+254
+
+Un programma di lavoro futuro stabilirà le modalità e i tempi per lo svolgimento dei
+negoziati su tale normativa multilaterale.
+
+397
+
+0.632.20
+
+Tariffe doganali
+
 Parte III
-Impegni specifici207
+
+Impegni specifici255
+
 Art. XVI
 
 Accesso al mercato
 
 1. Per quanto concerne l’accesso al mercato attraverso le modalità di fornitura definite all’articolo I, ciascun Membro accorderà ai servizi e ai prestatori di servizi di un
 altro Membro un trattamento non meno favorevole di quello previsto a norma dei
-termini, delle limitazioni e delle condizioni concordate e specificate nel suo Elenco.208
-
-206
-
-Un programma di lavoro futuro stabilirà le modalità e i tempi per lo svolgimento dei
-negoziati su tale normativa multilaterale.
-207 L’elenco degli impegni specifici e l’elenco finale delle esenzioni dell’articolo II (NPF)
-della Svizzera sono ottenibili presso l’Ufficio centrale federale degli stampati e del
-materiale, sezione gestione, 3000 Berna.
-208 Se un Membro assume un impegno in materia di accesso al mercato relativamente alla
-fornitura di un servizio secondo le modalità di cui all’articolo I, comma 2(a), e se il
-trasferimento di capitali oltre confine rappresenta una parte essenziale del servizio stesso,
-il Membro è tenuto a consentire tale movimento di capitali. Se un Membro assume un
-impegno in relazione alla fornitura di un servizio secondo le modalità di cui all’articolo I,
-
-332
-
-Acc. istituente l’OMC
-
-0.632.20
-
+termini, delle limitazioni e delle condizioni concordate e specificate nel suo Elenco.256
 2. In settori oggetto di impegni in materia di accesso al mercato, le misure che un
 Membro dovrà astenersi dal tenere in essere o dall’adottare, a livello regionale o per
 l’intero territorio nazionale, salvo quanto diversamente specificato nel suo Elenco,
@@ -16697,7 +20087,7 @@ c)
 
 limitazioni al numero complessivo di imprese di servizi o alla produzione
 totale di servizi espressa in termini di unità numeriche definite sotto forma di
-contingenti o di imposizione di una verifica della necessità economica209;
+contingenti o di imposizione di una verifica della necessità economica257;
 
 d)
 
@@ -16717,29 +20107,35 @@ f)
 limitazioni alla partecipazione di capitale estero in termini di limite percentuale massimo alle partecipazioni straniere o di valore totale di investimenti
 stranieri singoli o complessivi.
 
+255
+
+L’elenco degli impegni specifici e l’elenco finale delle esenzioni dell’art. II (NPF) della
+Svizzera sono ottenibili presso l’Ufficio centrale federale degli stampati e del
+materiale, sezione gestione, 3000 Berna.
+256 Se un Membro assume un impegno in materia di accesso al mercato relativamente alla
+fornitura di un servizio secondo le modalità di cui all’art. I, comma 2(a), e se il
+trasferimento di capitali oltre confine rappresenta una parte essenziale del servizio stesso,
+il Membro è tenuto a consentire tale movimento di capitali. Se un Membro assume un
+impegno in relazione alla fornitura di un servizio secondo le modalità di cui all’art. I,
+comma 2(c), esso è tenuto a consentire i relativi trasferimenti di capitale nel suo
+territorio.
+257 Il comma 2(c) non riguarda misure adottate da un Membro che limitano i fattori produttivi
+necessari per la fornitura di servizi.
+
+398
+
+Acc. istituente l’OMC
+
 Art. XVII
+
+0.632.20
 
 Trattamento nazionale
 
 1. Nei settori inseriti nel suo Elenco e ferme restando eventuali condizioni e requisiti indicati nello stesso, ciascun Membro accorda ai servizi e ai prestatori di servizi di
-un altro Membro un trattamento non meno favorevole di quello accordato ad analoghi servizi e fornitori di servizi nazionali,210 per quanto riguarda tutte le misure concernenti la fornitura di servizi.
+un altro Membro un trattamento non meno favorevole di quello accordato ad analoghi servizi e fornitori di servizi nazionali,258 per quanto riguarda tutte le misure concernenti la fornitura di servizi.
 2. Un Membro può adempiere all’obbligo di cui al paragrafo 1 accordando ai servizi
 e ai fornitori di servizi di qualsiasi altro Membro un trattamento formalmente identico o formalmente diverso rispetto a quello accordato ad analoghi servizi e prestatori di servizi nazionali.
-
-comma 2(c), esso è tenuto a consentire i relativi trasferimenti di capitale nel suo
-territorio.
-209 Il comma 2(c) non riguarda misure adottate da un Membro che limitano i fattori produttivi
-necessari per la fornitura di servizi.
-210 Gli impegni specifici assunti a norma del presente articolo non sono da interpretarsi nel
-senso di imporre ai Membri di compensare eventuali svantaggi di tipo concorrenziale
-derivanti dal fatto che i servizi o fornitori pertinenti sono stranieri.
-
-333
-
-0.632.20
-
-Tariffe doganali
-
 3. Un trattamento formalmente identico o formalmente diverso è considerato meno
 favorevole qualora esso modifichi le condizioni della concorrenza a favore di servizi
 o fornitori di servizi del Membro rispetto ad analoghi servizi o prestatori di servizi di
@@ -16754,7 +20150,9 @@ comprese quelle relative a requisiti, norme o concessioni di licenze. Tali impeg
 sono inseriti nell’Elenco del Membro interessato.
 
 Parte IV
+
 Liberalizzazione progressiva
+
 Art. XIX
 
 Negoziazione di impegni specifici
@@ -16769,6 +20167,19 @@ globale di diritti e obblighi.
 2. Il processo di liberalizzazione si svolge nel debito rispetto degli obiettivi di politica nazionale e del livello di sviluppo dei singoli Membri, sul piano generale e in
 singoli settori. È riservata un’adeguata flessibilità ai singoli paesi in via di sviluppo
 Membri per quanto concerne l’apertura di un numero più limitato di settori, la liberalizzazione di un numero inferiore di transazioni, l’ampliamento progressivo
+
+258
+
+Gli impegni specifici assunti a norma del presente art. non sono da interpretarsi nel senso
+di imporre ai Membri di compensare eventuali svantaggi di tipo concorrenziale
+derivanti dal fatto che i servizi o fornitori pertinenti sono stranieri.
+
+399
+
+0.632.20
+
+Tariffe doganali
+
 dell’accesso ai loro mercati, in linea con i rispettivi livelli di sviluppo e, nel rendere
 accessibili a fornitori esteri i loro mercati, l’applicazione di condizioni per l’accesso
 finalizzate alla realizzazione degli obiettivi di cui all’articolo IV.
@@ -16780,13 +20191,6 @@ trattamento delle misure di liberalizzazione adottate unilateralmente dai Membri
 dopo i precedenti negoziati, nonché per il trattamento speciale da riservare ai paesi
 meno avanzati Membri a norma delle disposizioni dell’articolo IV, paragrafo 3.
 4. Il processo di liberalizzazione progressiva è portato avanti in ciascun ciclo attraverso negoziati bilaterali, plurilaterali o multilaterali finalizzati ad aumentare il
-
-334
-
-Acc. istituente l’OMC
-
-0.632.20
-
 livello generale degli impegni specifici assunti dai Membri ai sensi del presente
 Accordo.
 Art. XX
@@ -16839,6 +20243,12 @@ scambi di servizi la sua intenzione di modificare o revocare un impegno ai
 sensi del presente articolo, al più tardi tre mesi prima della data proposta per
 la modifica o la revoca.
 
+400
+
+Acc. istituente l’OMC
+
+0.632.20
+
 2. a)
 
 Su richiesta di un Membro i cui vantaggi a norma del presente Accordo possano risultare pregiudicati da una modifica o una revoca notificata a norma
@@ -16856,16 +20266,10 @@ nazione più favorita.
 3. a)
 
 ) Se il Membro che apporta modifiche e il Membro danneggiato non raggiungono un accordo entro il termine previsto per i negoziati, quest’ultimo
-
-335
-
-0.632.20
-
-Tariffe doganali
-
 può sottoporre la questione ad arbitrato. Qualsiasi Membro danneggiato che
 desideri far valere un suo diritto ad un risarcimento dovrà partecipare
 all’arbitrato.
+
 b)
 
 Se nessun Membro danneggiato ha presentato richiesta di arbitrato il Membro che apporta modifiche è libero di attuare la modifica o la revoca proposta.
@@ -16889,7 +20293,9 @@ impegni a norma del presente articolo provvede a modificare il proprio Elenco
 conformemente a tali procedure.
 
 Parte V
+
 Disposizioni istituzionali
+
 Art. XXII
 
 Consultazioni
@@ -16897,7 +20303,18 @@ Consultazioni
 1. Ogni Membro esamina con comprensione le dichiarazioni di un altro Membro in
 merito a questioni concernenti il funzionamento del presente Accordo, prestandosi di
 buon grado a consultazioni al riguardo. A tali consultazioni si applica l’Intesa sulla
-risoluzione delle controversie211.
+risoluzione delle controversie259.
+
+259
+
+All. 2
+
+401
+
+0.632.20
+
+Tariffe doganali
+
 2. Su richiesta di un Membro, il Consiglio per gli scambi di servizi o l’Organo di
 conciliazione (DSB) possono procedere a consultazioni con un Membro o più Membri su questioni in merito alle quali non è stato possibile trovare una soluzione soddisfacente nel corso delle consultazioni di cui al paragrafo 1.
 3. Un Membro non può invocare l’articolo XVII, a norma del presente articolo o
@@ -16905,18 +20322,7 @@ dell’articolo XXIII, in merito ad una misura adottata da un altro Membro che r
 nell’ambito di un accordo internazionale stipulato con lo stesso per evitare la doppia
 imposizione. In caso di disaccordo tra i Membri nello stabilire se una misura rientri
 o meno nell’ambito di un siffatto accordo da loro stipulato, ciascun Membro ha
-
-211
-
-336
-
-Allegato 2
-
-Acc. istituente l’OMC
-
-0.632.20
-
-facoltà di sottoporre la questione al Consiglio per gli scambi di servizi212, che la
+facoltà di sottoporre la questione al Consiglio per gli scambi di servizi260, che la
 deferirà ad arbitrato. La decisione dell’arbitro è definitiva e vincolante per i Membri.
 Art. XXIII
 
@@ -16928,7 +20334,7 @@ ricorrere all’Intesa sulla risoluzione delle controversie, nell’intento di g
 soluzione della questione che sia di reciproca soddisfazione.
 2. Qualora abbia motivo di ritenere che le circostanze sono sufficientemente gravi
 da giustificare tale provvedimento, il DSB autorizzerà uno o più Membri a sospendere l’applicazione degli obblighi e degli impegni specifici nei confronti di qualsivoglia altro Membro o Membri, in conformità dell’articolo 22 dell’Intesa sulla
-risoluzione delle controversie213.
+risoluzione delle controversie261.
 3. Qualora un Membro consideri che un beneficio che a suo avviso potrebbe ragionevolmente derivargli da un impegno specifico assunto da un altro Membro ai sensi
 della Parte III del presente Accordo risulta annullato o compromesso in seguito
 all’applicazione di una misura che non contrasta con le disposizioni del presente Accordo, esso può ricorrere all’Intesa sulla risoluzione delle controversie. Ove il DSB
@@ -16942,6 +20348,20 @@ Consiglio per gli scambi di servizi
 1. Il Consiglio per gli scambi di servizi espleta le funzioni che gli sono attribuite per
 facilitare il funzionamento del presente Accordo e perseguirne gli obiettivi. Il Consiglio può istituire eventuali organi sussidiari che ritenga opportuni per l’efficace
 svolgimento delle sue funzioni.
+
+260
+
+Per quanto concerne gli Acc. contro la doppia imposizione già in atto alla data di entrata
+in vigore dell’Acc. OMC, la questione può essere sottoposta al Consiglio per gli scambi di
+servizi solo con il consenso di entrambe le parti contraenti.
+261 All. 2
+
+402
+
+Acc. istituente l’OMC
+
+0.632.20
+
 2. Il Consiglio e, salvo decisione contraria dello stesso, i suoi organi sussidiari sono
 aperti alla partecipazione di rappresentanti di tutti i Membri.
 3. Il presidente del Consiglio è eletto dai Membri.
@@ -16952,19 +20372,7 @@ Assistenza tecnica
 1. I fornitori di servizi di Membri che necessitano di un’assistenza di questo tipo
 hanno accesso ai servizi dei punti di contatto di cui al paragrafo 2 dell’articolo IV.
 2. L’assistenza tecnica a favore dei paesi in via di sviluppo è fornita a livello multilaterale dal Segretariato e deliberata dal Consiglio per gli scambi di servizi.
-212
-
-Per quanto concerne gli accordi contro la doppia imposizione già in atto alla data di
-entrata in vigore dell’Accordo OMC, la questione può essere sottoposta al Consiglio per
-gli scambi di servizi solo con il consenso di entrambe le parti contraenti.
-213 Allegato 2
-
-337
-
-0.632.20
 Art. XXVI
-
-Tariffe doganali
 
 Rapporti con altre organizzazioni internazionali
 
@@ -16973,7 +20381,9 @@ collaborazione con le Nazioni Unite e le relative agenzie specializzate, nonché
 altre organizzazioni intergovernative che si occupano di servizi.
 
 Parte VI
+
 Disposizioni finali
+
 Art. XXVII
 
 Rifiuto di accordare benefici
@@ -17003,6 +20413,13 @@ oppone il rifiuto non applica l’Accordo OMC.
 
 Art. XXVIII Definizioni
 Ai fini del presente Accordo:
+
+403
+
+0.632.20
+
+Tariffe doganali
+
 a)
 
 «misura» significa qualsiasi misura adottata da un Membro, sotto forma di
@@ -17018,17 +20435,8 @@ c)
 i) acquisto, pagamento o utilizzo di un servizio;
 ii) accesso e ricorso in occasione della fornitura di un servizio, a servizi
 che tali Membri chiedono siano offerti al pubblico in generale;
-
-338
-
-Acc. istituente l’OMC
-
-0.632.20
-
 iii) presenza, ivi compresa la presenza commerciale, di soggetti di un
 Membro per la fornitura di un servizio nel territorio di un altro Membro;
-
-214
 
 d)
 
@@ -17053,7 +20461,21 @@ altro Membro;
 
 g)
 
-«prestatore di servizi» significa qualsiasi soggetto che fornisce un servizio214;
+«prestatore di servizi» significa qualsiasi soggetto che fornisce un servizio262;
+
+262
+
+404
+
+Nel caso in cui il servizio non venga fornito direttamente da una persona giuridica bensì
+attraverso altre forme di presenza commerciale, quali una filiale o un ufficio di
+rappresentanza, al prestatore di servizi (ossia la persona giuridica) sarà comunque
+accordato, in virtù di tale presenza, il trattamento previsto per i fornitori di servizi a norma
+del presente Accordo. Tale trattamento sarà esteso all’entità attraverso la quale il servizio
+
+Acc. istituente l’OMC
+
+0.632.20
 
 h)
 
@@ -17068,20 +20490,6 @@ servizio;
 j)
 
 «persona» significa una persona fisica o una persona giuridica;
-
-Nel caso in cui il servizio non venga fornito direttamente da una persona giuridica bensì
-attraverso altre forme di presenza commerciale, quali una filiale o un ufficio di
-rappresentanza, al prestatore di servizi (ossia la persona giuridica) sarà comunque
-accordato, in virtù di tale presenza, il trattamento previsto per i fornitori di servizi a norma
-del presente Accordo. Tale trattamento sarà esteso all’entità attraverso la quale il servizio
-viene fornito e non necessariamente ad altre parti facenti capo al fornitore al di fuori del
-territorio dove ha luogo la fornitura del servizio.
-
-339
-
-0.632.20
-
-Tariffe doganali
 
 k)
 
@@ -17119,13 +20527,24 @@ ii) nel caso della fornitura di un servizio attraverso una presenza commerciale,
 n)
 
 una persona giuridica è:
-i) «posseduta» da persone di un Membro se più del 50 per cento del suo
+
+viene fornito e non necessariamente ad altre parti facenti capo al fornitore al di fuori del
+territorio dove ha luogo la fornitura del servizio.
+
+405
+
+0.632.20
+
+Tariffe doganali
+
+i)
+
+«posseduta» da persone di un Membro se più del 50 per cento del suo
 capitale di rischio è di piena proprietà delle persone di tale Membro;
 ii) «controllata» da persone di un Membro, se queste ultime hanno il potere di nominare la maggioranza dei suoi amministratori o comunque di
 dirigere legalmente il suo operato;
 iii) «affiliata» ad un’altra persona, se una di esse controlla l’altra, o
 entrambe sono controllate da una stessa persona;
-
 o)
 
 l’espressione «imposte dirette» comprende tutte le imposte sul reddito complessivo, sul capitale complessivo o su elementi del reddito o del capitale, ivi
@@ -17133,17 +20552,17 @@ comprese imposte sui redditi da alienazione di beni, imposte su proprietà
 immobiliari, eredità e donazioni, nonché imposte sul monte salari versato
 dalle imprese, e le imposte sulle plusvalenze.
 
-340
-
-Acc. istituente l’OMC
-
 Art. XXIX
-
-0.632.20
 
 Allegati
 
 Gli allegati al presente Accordo costituiscono parte integrante del medesimo.
+
+406
+
+Acc. istituente l’OMC
+
+0.632.20
 
 Allegato sulle esenzioni dagli obblighi a norma dell’articolo II
 Ambito di applicazione
@@ -17152,6 +20571,7 @@ norma dell’articolo II, paragrafo 1.
 2. Eventuali nuove esenzioni richieste successivamente alla data di entrata in vigore
 dell’Accordo OMC saranno trattate a norma dell’articolo IX, paragrafo 3 di tale
 Accordo.
+
 Riesame
 3. Il Consiglio per gli scambi di servizi riesaminerà tutte le esenzioni concesse per
 un periodo superiore a 5 anni. La prima di tali verifiche avrà luogo al più tardi 5 anni
@@ -17175,16 +20595,17 @@ commercio.
 7. Alla scadenza del periodo di esenzione, il Membro interessato comunicherà al
 Consiglio per gli scambi di servizi che la misura incompatibile è stata resa conforme
 all’articolo II, paragrafo 1 dell’Accordo.
+
 Elenco delle esenzioni a norma dell’articolo II
 [Gli elenchi concordati di esenzioni a norma dell’articolo II, paragrafo 2 saranno
-allegati in questo punto della copia di negoziato dell’Accordo OMC215.]
+allegati in questo punto della copia di negoziato dell’Accordo OMC263.]
 
-215
+263
 
 L’elenco finale delle esenzioni dell’art. II (NPF) della Svizzera è ottenibile presso
 l’Ufficio centrale federale degli stampati e del materiale, sezione gestione, 3000, Berna.
 
-341
+407
 
 0.632.20
 
@@ -17205,36 +20626,41 @@ oggetto di un impegno specifico sarà consentito di fornire il servizio in confo
 delle condizioni e modalità di tale impegno.
 4. L’Accordo non impedisce ai Membri di applicare misure per regolamentare l’ingresso, o il soggiorno temporaneo, di persone fisiche nei rispettivi territori, ivi comprese le misure che fossero necessarie per tutelare l’integrità dei confini e garantirne
 il regolare attraversamento da parte di persone fisiche, purché tali misure non siano
-applicate in maniera tale da annullare o compromettere i vantaggi derivanti ai Membri dalle condizioni e modalità di un impegno specifico216.
+applicate in maniera tale da annullare o compromettere i vantaggi derivanti ai Membri dalle condizioni e modalità di un impegno specifico264.
 
-216
+264
 
-342
+408
 
 Il solo fatto di richiedere un visto a persone fisiche di determinati Membri e non a quelle
 di altri non s’intenderà annullare né compromettere i vantaggi derivanti da un impegno
 specifico.
 
-0.632.20
-
 Acc. istituente l’OMC
 
+0.632.20
+
 Terzo Protocollo
-relativo all’Allegato sulla circolazione delle
-persone fisiche che forniscono servizi finanziari ai sensi
-dell’Accordo generale sugli scambi di servizi217
+relativo all’Allegato sulla circolazione delle persone fisiche che
+forniscono servizi finanziari ai sensi dell’Accordo generale sugli scambi
+di servizi265
 Concluso a Ginevra il 6 ottobre 1995
 Entrato in vigore per la Svizzera il 29 dicembre 1996
 
-Traduzione218
+Traduzione266
 I Membri dell’Organizzazione mondiale del commercio i cui Elenchi degli impegni
-specifici allegati all’Accordo generale sugli scambi di servizi in materia di circolazione delle persone fisiche sono allegati al presente Protocollo219,
+specifici allegati all’Accordo generale sugli scambi di servizi in materia di circolazione delle persone fisiche sono allegati al presente Protocollo267,
 avendo svolto negoziati, in conformità della Decisione ministeriale sui negoziati
 concernenti la circolazione delle persone fisiche adottata a Marrakech il 15 aprile
 1994,
 considerati i risultati di detti negoziati,
 considerata la Decisione sulla circolazione delle persone fisiche adottata dal Consiglio per gli scambi di servizi il 30 giugno 1995,
 concordano quanto segue:
+
+265
+266
+267
+
 1.
 
 Gli impegni concernenti la circolazione delle persone fisiche allegati al presente Protocollo e relativi ad un Membro sostituiranno o completeranno le
@@ -17252,26 +20678,22 @@ Il presente Protocollo entrerà in vigore il trentesimo giorno successivo al
 1° gennaio 1996 per i Membri che l’avranno accettato a tale data e, per quelli che l’accetteranno dopo tale data e al più tardi il 30 giugno 1996, entrerà in
 vigore il trentesimo giorno successivo alla data di ciascuna accettazione. Se
 un Membro il cui Elenco è allegato al presente Protocollo non lo ha accettato
-
-217
-218
+entro tale data, la questione sarà sottoposta per esame al Consiglio per gli
+scambi di servizi affinché adotti adeguate disposizioni.
 
 RU 1998 2047
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-219 Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno
+Dal testo originale francese.
+Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno
 riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements
 spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale
 federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
 
-343
+409
 
 0.632.20
 
 Tariffe doganali
 
-entro tale data, la questione sarà sottoposta per esame al Consiglio per gli
-scambi di servizi affinché adotti adeguate disposizioni.
 4.
 
 Il presente Protocollo sarà depositato presso il Direttore generale dell’Organizzazione mondiale del commercio, il quale farà sollecitamente pervenire
@@ -17287,13 +20709,15 @@ Fatto a Ginevra il 6 ottobre 1995 in un’unica copia nelle lingue inglese, fran
 spagnola, ogni testo facente egualmente fede, salvo disposizioni contrarie relative
 agli Elenchi allegati al presente Protocollo.
 
-344
+410
 
 Acc. istituente l’OMC
 
 0.632.20
 
-Allegato sui servizi di trasporto aereo
+Allegato
+sui servizi di trasporto aereo
+
 1. Il presente allegato si applica alle misure riguardanti il commercio dei servizi di
 trasporto aereo, di linea e non di linea, nonché i servizi ausiliari. Resta inteso che
 eventuali impegni specifici o obblighi assunti a norma del presente Accordo non
@@ -17347,17 +20771,17 @@ c)
 
 per «sistemi telematici di prenotazione (CRS)» s’intendono i servizi forniti
 tramite sistemi computerizzati contenenti informazioni su orari dei vettori
-aerei, disponibilità, tariffe e norme tariffarie, attraverso i quali è possibile
-efettuare prenotazioni o emettere biglietti;
-
-345
+411
 
 0.632.20
-d)
-
-346
 
 Tariffe doganali
+
+aerei, disponibilità, tariffe e norme tariffarie, attraverso i quali è possibile
+efettuare prenotazioni o emettere biglietti;
+d)
+
+412
 
 per «diritti di traffico» s’intende il diritto per i servizi aerei, di linea e non di
 linea, di operare e/o di trasportare passeggeri, merci e posta a fronte di corrispettivo o nolo, da, verso, all’interno o attraverso il territorio di un Membro,
@@ -17370,7 +20794,9 @@ Acc. istituente l’OMC
 
 0.632.20
 
-Allegato sui servizi finanziari
+Allegato
+sui servizi finanziari
+
 1. Ambito e definizione
 a)
 
@@ -17420,6 +20846,12 @@ Membri di divulgare informazioni relative agli affari e alla contabilità di
 singoli clienti ovvero informazioni confidenziali o di proprietà riservata in
 possesso di enti pubblici.
 
+413
+
+0.632.20
+
+Tariffe doganali
+
 3. Riconoscimento
 a)
 
@@ -17428,12 +20860,6 @@ determinare le modalità di applicazione delle rispettive misure relative ai
 servizi finanziari. Tale riconoscimento, ottenibile attraverso procedure di
 armonizzazione o in altro modo, si può basare su un accordo o un’intesa con
 il paese interessato o essere accordato autonomamente.
-
-347
-
-0.632.20
-
-Tariffe doganali
 
 b)
 
@@ -17452,6 +20878,7 @@ di un altro paese, non si applica l’articolo VII, paragrafo 4, lettera b).
 4. Risoluzione delle controversie
 I gruppi speciali per le controversie su aspetti prudenziali e altre questioni finanziarie devono avere la necessaria competenza in merito al servizio finanziario specifico
 oggetto della controversia.
+
 5. Definizioni
 Ai fini del presente allegato:
 a)
@@ -17460,6 +20887,7 @@ per servizio finanziario s’intende qualsiasi servizio di natura finanziaria
 offerto da un prestatore di servizi finanziari di un Membro. I servizi finanziari comprendono tutti i servizi assicurativi e connessi, nonché tutti i servizi
 bancari e altri servizi finanziari (esclusa l’assicurazione) e includono le
 seguenti attività:
+
 Servizi assicurativi e connessi
 i) assicurazione diretta (ivi compresa la coassicurazione)
 A) ramo vita
@@ -17470,22 +20898,20 @@ iv) servizi accessori, quali consulenza, calcolo attuariale, valutazione del
 rischio e liquidazione sinistri.
 Servizi bancari e altri servizi finanziari
 (esclusa l’assicurazione)
+
+414
+
+Acc. istituente l’OMC
+
+0.632.20
+
 v) accettazione dal pubblico di depositi e altri fondi rimborsabili;
 vi) prestiti di qualsiasi tipo, ivi compresi crediti al consumo, crediti ipotecari, linee di credito, factoring e finanziamenti di operazioni commerciali;
 vii) leasing finanziario;
 viii) tutti i servizi di pagamento e trasferimento di denaro, ivi comprese carte
 di credito e di addebito, «traveller’s cheques» (assegni turistici) e bonifici bancari;
 ix) garanzie e impegni;
-
-348
-
-Acc. istituente l’OMC
-
-0.632.20
-
-x)
-
-compravendita, scambi per contro proprio o di clienti, sul mercato dei
+x) compravendita, scambi per contro proprio o di clienti, sul mercato dei
 cambi, sul mercato ristretto o altrimenti, di
 A) strumenti del mercato monetario (ivi compresi assegni, cambiali,
 certificati di deposito);
@@ -17508,7 +20934,6 @@ xvi) servizi finanziari di consulenza, intermediazione e altro, relativamente a
 tutte le attività elencate nei commi da v) a xv), ivi compresi referenze
 bancarie e informazioni commerciali, ricerche e consulenze in merito
 ad investimenti e portafoglio, consulenze su acquisizioni e ristrutturazioni e strategie aziendali.
-
 b)
 
 Per prestatore di servizi finanziari s’intende una persona fisica o giuridica di
@@ -17519,18 +20944,28 @@ c)
 Per «ente pubblico» s’intende:
 i) un governo, una banca centrale o un’autorità monetaria di un Membro,
 o un’entità posseduta o controllata da un Membro, che svolge principalmente funzioni governative o attività a fini governativi, ad esclusione
-quindi di enti operanti principalmente nel settore dei servizi finanziari
-su base commerciale; o
-ii) un ente privato che svolge funzioni normalmente espletate da una banca
-centrale o un’autorità monetaria, nel momento in cui esercita tali funzioni.
-
-349
+415
 
 0.632.20
 
 Tariffe doganali
 
-Secondo allegato sui servizi finanziari
+ii)
+
+quindi di enti operanti principalmente nel settore dei servizi finanziari
+su base commerciale; o
+un ente privato che svolge funzioni normalmente espletate da una banca
+centrale o un’autorità monetaria, nel momento in cui esercita tali funzioni.
+
+416
+
+Acc. istituente l’OMC
+
+0.632.20
+
+Secondo allegato
+sui servizi finanziari
+
 1. In deroga all’articolo II dell’Accordo e ai paragrafi 1 e 2 dell’allegato sulle esenzioni dagli obblighi a norma dell’articolo II, nell’arco di un periodo di 60 giorni a
 partire da quattro mesi dopo la data di entrata in vigore dell’Accordo OMC, un
 Membro può elencare in tale allegato misure concernenti servizi finanziari che siano
@@ -17540,23 +20975,23 @@ partire da quattro mesi dopo la data di entrata in vigore dell’Accordo OMC, un
 Membro può migliorare, modificare o revocare, in tutto o in parte, gli impegni specifici assunti in materia di servizi finanziari inseriti nel rispettivo Elenco.
 3. Il Consiglio per gli scambi di servizi definisce le procedure necessarie per l’applicazione dei paragrafi 1 e 2.
 
-350
-
-Acc. istituente l’OMC
+417
 
 0.632.20
 
+Tariffe doganali
+
 Secondo Protocollo
-relativo al Secondo Allegato sui servizi finanziari
-dell’Accordo generale sugli scambi di servizi220
+relativo al Secondo Allegato sui servizi finanziari dell’Accordo generale
+sugli scambi di servizi268
 Concluso a Ginevra il 6 ottobre 1995
 Entrato in vigore per la Svizzera il 1° settembre 1996
 
-Traduzione221
+Traduzione269
 I Membri dell’Organizzazione mondiale del commercio (qui di seguito denominata
 «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui
 all’articolo II dell’Accordo generale sugli scambi di servizi in materia di servizi
-finanziari sono allegati al presente Protocollo222 (qui di seguito denominati «Membri
+finanziari sono allegati al presente Protocollo270 (qui di seguito denominati «Membri
 interessati»),
 avendo svolto negoziati, in conformità della Decisione ministeriale sui servizi finanziari adottata a Marrakech il 15 aprile 1994,
 considerato il Secondo Allegato sui servizi finanziari e la Decisione sull’applicazione di tale allegato, adottata dal Consiglio per gli scambi di Servizi il 30 giugno
@@ -17583,29 +21018,29 @@ entro il 1° luglio 1996, non sia stato accettato da tutti i Membri interessati,
 Membri che lo hanno accettato prima di tale data possono decidere della sua
 entrata in vigore entro un periodo di trenta giorni.
 
-220
-221
-
-RU 1998 2045
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-222 Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno
-riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements
-spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale
-federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
-
-351
-
-0.632.20
-
-Tariffe doganali
-
 4.
 
 Il presente Protocollo sarà depositato presso il Direttore generale dell’OMC,
 il quale farà sollecitamente pervenire a ciascuno dei Membri dell’OMC una
-copia autenticata del presente Protocollo e le relative notifiche di accettazione, in conformità con il paragrafo 3.
 
+268
+269
+270
+
+418
+
+RU 1998 2045
+Dal testo originale francese.
+Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno
+riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements
+spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale
+federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+copia autenticata del presente Protocollo e le relative notifiche di accettazione, in conformità con il paragrafo 3.
 5.
 
 Il presente Protocollo sarà registrato in conformità con le disposizioni
@@ -17615,14 +21050,15 @@ Fatto a Ginevra il 6 ottobre 1995 in un’unica copia nelle lingue inglese, fran
 spagnola, ogni testo facente egualmente fede, salvo disposizioni contrarie relative
 agli Elenchi allegati al presente Protocollo.
 
-352
-
-Acc. istituente l’OMC
+419
 
 0.632.20
 
-Allegato concernente i negoziati sui servizi di trasporto
-marittimo
+Tariffe doganali
+
+Allegato
+concernente i negoziati sui servizi di trasporto marittimo
+
 1. L’articolo II e l’allegato sulle esenzioni dagli obblighi a norma dell’articolo II,
 compreso l’obbligo di riportare nell’allegato qualsiasi misura mantenuta da un Membro che sia incompatibile con il trattamento della nazione più favorita entrano in
 vigore per i trasporti marittimi internazionali, i servizi accessori e l’accesso, nonché
@@ -17644,25 +21080,28 @@ attuazione, un Membro può migliorare, modificare o revocare in tutto o in parte
 propri impegni specifici assunti in questo settore senza obblighi di adeguamenti
 compensativi, in deroga alle disposizioni dell’articolo XXI.
 
-353
+420
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
+Allegato
+sulle telecomunicazioni
 
-Allegato sulle telecomunicazioni
 1. Obiettivi
 Riconoscendo la specificità del settore delle telecomunicazioni e, in particolare, il
 suo duplice ruolo di settore distinto dell’attività economica e di mezzo di trasmissione fondamentale per altre attività economiche, i Membri hanno concordato il testo
 del seguente allegato nell’intento di approfondire le disposizioni dell’Accordo per
 quanto concerne le misure riguardanti l’accesso a reti e servizi pubblici di telecomunicazione e il loro utilizzo. Pertanto, il presente allegato contiene note e disposizioni
 aggiuntive in relazione all’Accordo.
+
 2. Ambito di applicazione
 a)
 
 Il presente allegato si applica a tutte le misure adottate da un Membro che
 riguardano l’accesso a reti e servizi pubblici di telecomunicazione e il loro
-utilizzo223.
+utilizzo271.
 
 b)
 
@@ -17685,7 +21124,18 @@ siano offerti al pubblico in generale.
 Ai fini del presente allegato:
 a)
 
+271
+
 «Telecomunicazione» significa la comunicazione a distanza di segnali trasmessi e ricevuti con mezzi elettromagnetici.
+
+Il presente par. va inteso nel senso che ciascun Membro garantirà che gli obblighi derivanti dal presente all. siano eseguiti nei confronti di fornitori di reti e servizi pubblici di
+trasporto di telecomunicazioni, mediante l’adozione di qualsivoglia misura.
+
+421
+
+0.632.20
+
+Tariffe doganali
 
 b)
 
@@ -17694,18 +21144,6 @@ esplicita o di fatto sia offerto al pubblico in generale. Tali servizi possono
 includere, tra l’altro, telegrafo, telefono, telex e trasmissioni di dati che di
 norma implicano il trasferimento in tempo reale di informazioni fornite dal
 cliente tra due o più punti collegati senza che intervengano cambiamenti nella forma o nel contenuto dell’informazione del cliente.
-
-223
-
-354
-
-Il presente paragrafo va inteso nel senso che ciascun Membro garantirà che gli obblighi
-derivanti dal presente allegato siano eseguiti nei confronti di fornitori di reti e servizi
-pubblici di trasporto di telecomunicazioni, mediante l’adozione di qualsivoglia misura.
-
-Acc. istituente l’OMC
-
-0.632.20
 
 c)
 
@@ -17736,16 +21174,25 @@ merito all’accesso a reti e servizi pubblici di trasporto di telecomunicazioni
 utilizzo, ivi compresi: tariffe e altri termini e condizioni di servizio; specifiche tecniche di interfaccia con tali reti e servizi; informazioni su organismi responsabili della
 formulazione e dell’adozione di norme relative a tale accesso e utilizzo; condizioni
 che si applicano al collegamento di terminali o altre apparecchiature; infine, notifiche, ed eventuali obblighi di registrazione o licenza.
-5. Accesso a reti e servizi pubblici di trasporto di telecomunicazioni e relativo
-utilizzo
 
-224
-
+5. Accesso a reti e servizi pubblici di trasporto di telecomunicazioni e
+relativo utilizzo
 a)
+
+272
+
+422
 
 Ciascun Membro garantisce che a qualsiasi fornitore di servizi di un altro
 Membro sia consentito l’accesso e l’utilizzo di reti e servizi pubblici di trasporto di telecomunicazioni a termini e condizioni ragionevoli e non discriminatorie, ai fini della fornitura di un servizio incluso nell’Elenco di tale
-Membro. Il presente obbligo si applica, tra l’altro, a quanto espresso alle lettere da b) a f)224.
+Membro. Il presente obbligo si applica, tra l’altro, a quanto espresso alle lettere da b) a f)272.
+
+Il termine «non discriminatorio» è da intendersi con riferimento al trattamento della
+nazione più favorita e al trattamento nazionale, come definiti nell’Acc., nonché con
+
+Acc. istituente l’OMC
+
+0.632.20
 
 b)
 
@@ -17753,22 +21200,7 @@ Ciascun Membro garantisce che i fornitori di servizi di qualsiasi altro Membro a
 i) di acquistare o affittare e collegare terminali e altre apparecchiature che
 fungano da interfaccia con la rete e che siano necessarie per la fornitura
 dei servizi;
-
-Il termine «non discriminatorio» è da intendersi con riferimento al trattamento della
-nazione più favorita e al trattamento nazionale, come definiti nell’Accordo, nonché con
-riferimento all’uso specifico settoriale del termine, nel senso di «termini e condizioni che
-non siano meno favorevoli di quelli accordati a qualsiasi altro utente di analoghe reti o
-servizi pubblici di trasporto di telecomunicazioni in circostanze analoghe».
-
-355
-
-0.632.20
-
-Tariffe doganali
-
-ii)
-
-di collegare circuiti privati, affittati o di proprietà, a reti e servizi pubblici di trasporto di telecomunicazioni, o a circuiti affittati o di proprietà
+ii) di collegare circuiti privati, affittati o di proprietà, a reti e servizi pubblici di trasporto di telecomunicazioni, o a circuiti affittati o di proprietà
 di un altro fornitore di servizi; e
 iii) di utilizzare protocolli operativi di loro scelta nel fornire un servizio,
 diversi da quelli necessari per garantire la disponibilità di reti e servizi
@@ -17801,6 +21233,16 @@ telecomunicazioni; o
 iii) garantire che i prestatori di servizi di qualsiasi altro Membro non forniscano servizi che non siano consentiti in base agli impegni indicati
 nell’Elenco del Membro.
 
+riferimento all’uso specifico settoriale del termine, nel senso di «termini e condizioni che
+non siano meno favorevoli di quelli accordati a qualsiasi altro utente di analoghe reti o
+servizi pubblici di trasporto di telecomunicazioni in circostanze analoghe».
+
+423
+
+0.632.20
+
+Tariffe doganali
+
 f)
 
 Purché siano soddisfatti i criteri di cui alla lettera e), le condizioni per
@@ -17810,18 +21252,10 @@ ii) obbligo di utilizzare specifiche interfacce tecniche, ivi compresi protocoll
 iii) requisiti, ove necessario, per l’interoperabilità di tali servizi e per promuovere il raggiungimento degli obiettivi indicati al paragrafo 7, lettera
 a);
 iv) omologazione del terminale o altra apparecchiatura che funge da interfaccia con la rete e requisiti tecnici relativi al collegamento dell’apparecchiatura alle reti;
-
-356
-
-Acc. istituente l’OMC
-
-0.632.20
-
-v)
-
-limitazioni al collegamento di circuiti privati, in affitto o di proprietà, a
+v) limitazioni al collegamento di circuiti privati, in affitto o di proprietà, a
 tali reti o servizi, nonché a circuiti affittati o di proprietà di un altro fornitore di servizi; o
 vi) obblighi di notifica, registrazione e licenza.
+
 g)
 
 In deroga a quanto disposto nei precedenti paragrafi della presente sezione,
@@ -17854,8 +21288,14 @@ c)
 
 In collaborazione con le organizzazioni internazionali competenti, i Membri
 mettono a disposizione dei paesi in via di sviluppo, ove possibile, informazioni concernenti i servizi di telecomunicazione e gli sviluppi nel campo delle telecomunicazioni e della tecnologia dell’informazione, al fine di assisterli
-nel rafforzamento dei rispettivi settori nazionali dei servizi di telecomunicazione.
 
+424
+
+Acc. istituente l’OMC
+
+0.632.20
+
+nel rafforzamento dei rispettivi settori nazionali dei servizi di telecomunicazione.
 d)
 
 I Membri riserveranno particolare attenzione alle possibilità per i paesi meno
@@ -17872,23 +21312,20 @@ di telecomunicazione e si impegnano a promuovere la formulazione di tali
 norme attraverso l’attività di organismi internazionali pertinenti, tra cui
 l’Unione internazionale delle telecomunicazioni e l’Organizzazione internazionale per la standardizzazione (ISO).
 
-357
-
-0.632.20
 b)
-
-358
-
-Tariffe doganali
 
 I Membri riconoscono il ruolo svolto da organizzazioni e accordi intergovernativi e non governativi nel garantire il funzionamento efficiente di servizi di telecomunicazione a livello nazionale e mondiale, in particolare
 l’Unione internazionale delle telecomunicazioni. I Membri prendono opportuni accordi, se del caso, per procedere a consultazioni con tali organizzazioni su questioni derivanti dall’attuazione del presente allegato.
 
-Acc. istituente l’OMC
+425
 
 0.632.20
 
-Allegato concernente i negoziati sulle telecomunicazioni di base
+Tariffe doganali
+
+Allegato
+concernente i negoziati sulle telecomunicazioni di base
+
 1. L’articolo II e l’allegato sulle esenzioni dagli obblighi a norma dell’articolo II,
 compreso l’obbligo di riportare nell’allegato qualsiasi misura che sia incompatibile
 con il trattamento della nazione più favorita che un Membro intende mantenere, si
@@ -17905,28 +21342,33 @@ gruppo negoziale sulle telecomunicazioni di base previsto nella stessa decisione
 
 2. Il paragrafo 1 non si applica ad eventuali impegni specifici in materia di telecomunicazioni di base inseriti nell’Elenco di un Membro.
 
-359
+426
+
+Acc. istituente l’OMC
 
 0.632.20
-
-Tariffe doganali
 
 Quarto Protocollo
 relativo all’Allegato concernente i negoziati
 sulle telecomunicazioni di base dell’Accordo generale
-sugli scambi di servizi225
+sugli scambi di servizi273
 Concluso a Ginevra il 15 aprile 1997
 Entrato in vigore per la Svizzera il 5 febbraio 1998
 
-Traduzione226
+Traduzione274
 I Membri dell’Organizzazione mondiale del commercio (qui di seguito denominata
 «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui
-all’articolo II dell’Accordo generale sugli scambi di servizi in materia di telecomunicazioni di base sono allegati al presente Protocollo227 (qui di seguito denominati
+all’articolo II dell’Accordo generale sugli scambi di servizi in materia di telecomunicazioni di base sono allegati al presente Protocollo275 (qui di seguito denominati
 «Membri interessati»),
 avendo svolto negoziati, in conformità della Decisione ministeriale concernente i
 negoziati sulle telecomunicazioni di base adottata a Marrakech il 15 aprile 1994,
 considerato l’Allegato concernente i negoziati sulle telecomunicazioni di base,
 concordano quanto segue:
+
+273
+274
+275
+
 1.
 
 Un Elenco degli impegni specifici ed un Elenco delle esenzioni di cui all’articolo II sulle telecomunicazioni di base allegati al presente Protocollo e
@@ -17951,22 +21393,18 @@ accettato a tale data possono decidere della sua entrata in vigore entro il
 Il presente Protocollo sarà depositato presso il Direttore generale dell’OMC,
 il quale farà sollecitamente pervenire a ciascuno dei Membri dell’OMC una
 
-225
-226
-
 RU 1998 2049
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-227 Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno
+Dal testo originale francese.
+Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno
 riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements
 spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale
 federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
 
-360
-
-Acc. istituente l’OMC
+427
 
 0.632.20
+
+Tariffe doganali
 
 copia autenticata del presente Protocollo e le relative notifiche di accettazione, in conformità con il presente Protocollo.
 5.
@@ -17978,17 +21416,17 @@ Fatto a Ginevra il 15 aprile 1997 in un’unica copia nelle lingue inglese, fran
 spagnola, ogni testo facente egualmente fede, salvo disposizioni contrarie relative
 agli Elenchi allegati al presente Protocollo.
 
-361
+428
 
 0.632.20
 
-Tariffe doganali
+Acc. istituente l’OMC
 
-Allegato 1.C
+Allegato 1.C276
 
 Accordo
 sugli aspetti dei diritti di proprietà intellettuale
-attinenti al commercio
+attinenti al commercio (TRIPS)
 
 Parte I
 
@@ -17996,43 +21434,26 @@ Disposizioni generali e principi fondamentali
 
 Parte II
 
-Norme relative all’esistenza, all’ambito e all’esercizio dei diritti
-di proprietà intellettuale
-
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-
-Diritto d’autore e diritti connessi
-Marchi
-Indicazioni geografiche
-Disegni industriali
-Brevetti
-Topografie di prodotti a semiconduttori
-Protezione di informazioni segrete
-Controllo delle pratiche anticoncorrenziali nel campo delle licenze
+Norme relative all’esistenza, all’ambito e all’esercizio dei dirittidi
+proprietà intellettuale
+1. Diritto d’autore e diritti connessi
+2. Marchi
+3. Indicazioni geografiche
+4. Disegni industriali
+5. Brevetti
+6. Topografie di prodotti a semiconduttori
+7. Protezione di informazioni segrete
+8. Controllo delle pratiche anticoncorrenziali nel campo delle licenze
 contrattuali
 
 Parte III
 
 Tutela dei diritti di proprietà intellettuale
-
-1.
-2.
-3.
-4.
-5.
-
-Obblighi generali
-Procedimenti e rimedi civili e amministrativi
-Misure provvisorie
-Disposizioni speciali in materia di misure alla frontiera
-Procedimenti penali
+1. Obblighi generali
+2. Procedimenti e rimedi civili e amministrativi
+3. Misure provvisorie
+4. Disposizioni speciali in materia di misure alla frontiera
+5. Procedimenti penali
 
 Parte IV
 
@@ -18051,14 +21472,19 @@ Parte VII
 
 Disposizioni istituzionali; disposizioni finali
 
-362
+276
 
-Acc. istituente l’OMC
+Aggiornato dalla Dec. WT/L/641 del Consiglio generale dell’OMC del 6 dic. 2005, in
+vigore per la Svizzera dal 23 gen. 2017 (RU 2017 679).
+
+429
 
 0.632.20
 
-Accordo sugli aspetti dei diritti di proprietà intellettuale
-attinenti al commercio
+Tariffe doganali
+
+Accordo
+sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio
 I Membri,
 desiderosi di ridurre le distorsioni e gli impedimenti nel commercio internazionale e
 tenendo conto della necessità di promuovere una protezione sufficiente ed efficace
@@ -18102,17 +21528,19 @@ l’Organizzazione mondiale della proprietà intellettuale (in appresso denomina
 OMPI) e altre competenti organizzazioni internazionali,
 hanno convenuto quanto segue:
 
-363
+430
 
-0.632.20
-
-Tariffe doganali
+Acc. istituente l’OMC
 
 Parte I
+
 Disposizioni generali e principi fondamentali
+
 Art. 1
 
 Natura e ambito degli obblighi
+
+0.632.20
 
 1. I Membri danno esecuzione alle disposizioni del presente Accordo. Essi hanno la
 facoltà, ma non l’obbligo, di attuare nelle loro legislazioni una protezione più ampia
@@ -18122,11 +21550,11 @@ delle rispettive legislazioni e procedure.
 2. Ai fini del presente Accordo, l’espressione «proprietà intellettuale» comprende
 tutte le categorie di proprietà intellettuale di cui alla parte II, sezioni da 1 a 7.
 3. Ciascun Membro accorda il trattamento previsto dal presente Accordo ai cittadini
-degli altri Membri228. Per quanto riguarda il relativo diritto di proprietà intellettuale,
+degli altri Membri277. Per quanto riguarda il relativo diritto di proprietà intellettuale,
 si considerano cittadini degli altri Membri le persone fisiche o giuridiche che soddisfano i criteri di ammissibilità alla protezione di cui alla Convenzione di Parigi
 (1967), alla Convenzione di Berna (1971), alla Convenzione di Roma e al Trattato
 sulla proprietà intellettuale in materia di semiconduttori, sempreché tutti i Membri
-dell’OMC fossero membri di tali convenzioni229. I Membri che si avvalgono delle
+dell’OMC fossero membri di tali convenzioni278. I Membri che si avvalgono delle
 possibilità di cui all’articolo 5, paragrafo 3 o all’articolo 6, paragrafo 2 della Convenzione di Roma ne danno notifica conformemente a dette disposizioni al Consiglio per gli aspetti dei diritti di proprietà intellettuale attinenti al commercio («Consiglio TRIPS»).
 Art. 2
 
@@ -18134,40 +21562,37 @@ Convenzioni in materia di proprietà intellettuale
 
 1. In relazione alle parti II, III e IV del presente Accordo, i Membri si conformano
 agli articoli da 1 a 12 e all’articolo 19 della Convenzione di Parigi (1967).
-
-228
-
-Ai fini del presente Accordo per «cittadini» si intendono, nel caso di un distinto territorio
-doganale Membro dell’OMC, le persone, fisiche o giuridiche, che sono domiciliate o che
-hanno uno stabilimento industriale o commerciale effettivo e serio in tale territorio
-doganale.
-229 Ai fini del presente Accordo per «Convenzione di Parigi» si intende la Convenzione di
-Parigi per la protezione della proprietà industriale, per «Convenzione di Parigi (1967)» il
-suo atto di Stoccolma del 14 luglio 1967 (RS 0.232.04), per «Convenzione di Berna» la
-Convenzione di Berna per la protezione delle opere letterarie e artistiche, per
-«Convenzione di Berna (1971)» il suo atto di Parigi del 24 luglio 1971 (RS 0.231.15), per
-«Convenzione di Roma» la Convenzione internazionale per la protezione degli artisti
-interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione
-firmata a Roma il 26 ottobre 1961 (RS 0.231.171), per «Trattato sulla proprietà intellettuale in materia di semiconduttori» (Trattato IPIC) il Trattato sulla proprietà intellettuale
-in materia di semiconduttori firmato a Washington il 26 maggio 1989 e per «Accordo
-OMC» l’accordo che istituisce l’OMC.
-
-364
-
-Acc. istituente l’OMC
-
-0.632.20
-
 2. Nessuna disposizione delle parti da I a IV del presente Accordo pregiudica gli
 eventuali obblighi reciproci incombenti ai Membri in forza della Convenzione di
 Parigi, della Convenzione di Berna, della Convenzione di Roma e del Trattato sulla
 proprietà intellettuale in materia di semiconduttori.
+
+277
+
+Ai fini del presente Acc. per «cittadini» si intendono, nel caso di un distinto territorio
+doganale Membro dell’OMC, le persone, fisiche o giuridiche, che sono domiciliate o che
+hanno uno stabilimento industriale o commerciale effettivo e serio in tale territorio
+doganale.
+278 Ai fini del presente Acc. per «Convenzione di Parigi» si intende la Conv. di Parigi per la
+protezione della proprietà industriale, per «Convenzione di Parigi (1967)» il suo atto di
+Stoccolma del 14 lug. 1967 (RS 0.232.04), per «Convenzione di Berna» la Conv. di Berna
+per la protezione delle opere letterarie e artistiche, per «Convenzione di Berna (1971)» il
+suo atto di Parigi del 24 lug. 1971 (RS 0.231.15), per «Convenzione di Roma» la Conv.
+internazionale per la protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione firmata a Roma il 26 ott. 1961 (RS
+0.231.171), per «Trattato sulla proprietà intellettuale in materia di semiconduttori» (Trattato IPIC) il Trattato sulla proprietà intellettuale in materia di semiconduttori firmato a
+Washington il 26 mag. 1989 e per «Accordo OMC» l’Acc. che istituisce l’OMC.
+
+431
+
+0.632.20
 Art. 3
+
+Tariffe doganali
 
 Trattamento nazionale
 
 1. Ciascun Membro accorda ai cittadini degli altri Membri un trattamento non meno
-favorevole di quello da esso accordato ai propri cittadini in materia di protezione230
+favorevole di quello da esso accordato ai propri cittadini in materia di protezione279
 della proprietà intellettuale, fatte salve le deroghe già previste, rispettivamente, nella
 Convenzione di Parigi (1967), nella Convenzione di Berna (1971), nella Convenzione di Roma o nel Trattato sulla proprietà intellettuale in materia di semiconduttori. Per quanto riguarda gli artisti interpreti o esecutori, i produttori di fonogrammi
 e gli organismi di radiodiffusione, l’obbligo in questione si applica soltanto in relazione ai diritti contemplati dal presente Accordo. I Membri che facciano uso delle
@@ -18185,9 +21610,6 @@ Trattamento della nazione più favorita
 Per quanto riguarda la protezione della proprietà intellettuale, tutti i vantaggi, benefici, privilegi o immunità accordati da un Membro ai cittadini di qualsiasi altro paese
 sono immediatamente e senza condizioni estesi ai cittadini di tutti gli altri Membri.
 Sono esenti da questo obbligo tutti i vantaggi, benefici, privilegi o immunità accordati da un Membro:
-
-230
-
 a)
 
 derivanti da accordi internazionali in materia di assistenza giudiziaria o
@@ -18201,17 +21623,6 @@ della Convenzione di Roma in virtù delle quali il trattamento accordato può
 essere funzione non del trattamento nazionale bensì del trattamento concesso
 in un altro paese;
 
-Ai fini degli articoli 3 e 4, il termine «protezione» comprende questioni riguardanti
-l’esistenza, l’acquisto, l’ambito, il mantenimento e la tutela dei diritti di proprietà
-intellettuale nonché questioni riguardanti l’uso dei diritti di proprietà intellettuale
-specificamente contemplati nel presente Accordo.
-
-365
-
-0.632.20
-
-Tariffe doganali
-
 c)
 
 relativi ai diritti degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione non contemplati dal presente
@@ -18222,9 +21633,22 @@ d)
 derivanti da accordi internazionali relativi alla protezione della proprietà
 intellettuale entrati in vigore prima dell’entrata in vigore dell’Accordo OMC,
 purché tali accordi siano notificati al Consiglio TRIPS e non costituiscano
+
+279
+
+432
+
+Ai fini degli art. 3 e 4, il termine «protezione» comprende questioni riguardanti
+l’esistenza, l’acquisto, l’ambito, il mantenimento e la tutela dei diritti di proprietà
+intellettuale nonché questioni riguardanti l’uso dei diritti di proprietà intellettuale
+specificamente contemplati nel presente Accordo.
+
+Acc. istituente l’OMC
+
+0.632.20
+
 una discriminazione arbitraria o ingiustificata contro i cittadini degli altri
 Membri.
-
 Art. 5
 
 Accordi multilaterali in materia di acquisizione o mantenimento
@@ -18256,22 +21680,26 @@ d’importanza fondamentale per il loro sviluppo socioeconomico e tecnologico, p
 Accordo, possono essere necessarie per impedire l’abuso dei diritti di proprietà intellettuale da parte dei titolari o il ricorso a pratiche che comportino un’ingiustificata
 restrizione del commercio o pregiudichino il trasferimento internazionale di tecnologia.
 
-366
-
-Acc. istituente l’OMC
-
-0.632.20
-
 Parte II
-Norme relative all’esistenza, all’ambito e all’esercizio dei diritti
-di proprietà intellettuale
-Sezione 1: Diritto d’autore e diritti connessi
+Sezione 1
+
+Norme relative all’esistenza, all’ambito e all’esercizio dei
+diritti di proprietà intellettuale
+Diritto d’autore e diritti connessi
+
 Art. 9
 
 Rapporto con la Convenzione di Berna
 
 1. I Membri si conformano agli articoli da 1 a 21 della Convenzione di Berna
 (1971) e al suo annesso. Tuttavia essi non hanno diritti né obblighi in virtù del
+
+433
+
+0.632.20
+
+Tariffe doganali
+
 presente Accordo in relazione ai diritti conferiti dall’articolo 6bis della medesima
 Convenzione o ai diritti da esso derivanti.
 2. La protezione del diritto d’autore copre le espressioni e non le idee, i procedimenti, i metodi di funzionamento o i concetti matematici in quanto tali.
@@ -18307,13 +21735,7 @@ persona fisica, tale durata non può essere inferiore a 50 anni dalla fine dell�
 civile di pubblicazione autorizzata dell’opera, oppure, qualora tale pubblicazione
 non intervenga nei 50 anni successivi alla realizzazione dell’opera, a 50 anni dalla
 fine dell’anno civile di realizzazione.
-
-367
-
-0.632.20
 Art. 13
-
-Tariffe doganali
 
 Limitazioni ed eccezioni
 
@@ -18326,6 +21748,13 @@ Protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi (r
 
 1. Per quanto riguarda la fissazione della loro esecuzione su un fonogramma, gli
 artisti interpreti o esecutori hanno la facoltà di impedire, salvo proprio consenso, la
+
+434
+
+Acc. istituente l’OMC
+
+0.632.20
+
 fissazione della loro esecuzione non fissata e la riproduzione di tale fissazione, nonché la radiodiffusione e la comunicazione al pubblico della loro esecuzione dal vivo.
 2. I produttori di fonogrammi godono del diritto di autorizzare o di vietare la riproduzione diretta o indiretta dei loro fonogrammi.
 3. Gli organismi di radiodiffusione hanno il diritto di vietare, salvo proprio consenso, le seguenti azioni: la fissazione, la riproduzione di fissazioni e la riemissione
@@ -18350,14 +21779,10 @@ condizioni, limitazioni, deroghe e riserve entro i limiti consentiti dalla Conve
 di Roma. Tuttavia, le disposizioni dell’articolo 18 della Convenzione di Berna
 (1971) si applicano, mutatis mutandis, anche ai diritti degli artisti interpreti o esecutori e dei produttori di fonogrammi sui fonogrammi.
 
-368
+Sezione 2
 
-Acc. istituente l’OMC
-
-0.632.20
-
-Sezione 2:
 Marchi
+
 Art. 15
 
 Oggetto della protezione
@@ -18369,6 +21794,13 @@ di tali segni, sono idonei ad essere registrati come marchi d’impresa. Qualora
 non siano istrionescamente atti a distinguere i corrispondenti beni o servizi, i Membri possono condizionare la registrabilità al carattere distintivo conseguito con l’uso.
 Essi inoltre possono prescrivere, come condizione per la registrazione, che i segni
 siano visivamente percettibili.
+
+435
+
+0.632.20
+
+Tariffe doganali
+
 2. Il paragrafo 1 non va interpretato nel senso di impedire ai Membri di escludere
 dalla registrazione un marchio d’impresa per altri motivi, purché questi non pregiudichino le disposizioni della Convenzione di Parigi (1967).
 3. I Membri possono condizionare la registrabilità all’uso. Tuttavia, l’uso effettivo
@@ -18398,13 +21830,6 @@ Membro in questione conseguente alla promozione del marchio.
 3. L’articolo 6bis della Convenzione di Parigi (1967) si applica, mutatis mutandis, ai
 prodotti o servizi non affini a quelli per i quali un marchio è stato registrato, purché
 l’uso di tale marchio in relazione a detti prodotti o servizi indichi un nesso tra i
-
-369
-
-0.632.20
-
-Tariffe doganali
-
 medesimi prodotti o servizi e il titolare del marchio registrato e purché esista il
 rischio che tale uso possa pregiudicare gli interessi del titolare del marchio registrato.
 Art. 17
@@ -18420,7 +21845,13 @@ Durata della protezione
 La registrazione iniziale e ciascun rinnovo della registrazione di un marchio hanno
 effetto per un periodo non inferiore a sette anni. La registrazione di un marchio è
 rinnovabile indefinitamente.
+436
+
+Acc. istituente l’OMC
+
 Art. 19
+
+0.632.20
 
 Requisito dell’uso
 
@@ -18451,14 +21882,10 @@ marchi, restando inteso che la licenza obbligatoria non è consentita e che il t
 di un marchio registrato ha il diritto di trasferire il marchio contestualmente o meno
 all’azienda cui il marchio appartiene.
 
-370
+Sezione 3
 
-Acc. istituente l’OMC
-
-0.632.20
-
-Sezione 3:
 Indicazioni geografiche
+
 Art. 22
 
 Protezione delle indicazioni geografiche
@@ -18474,7 +21901,12 @@ a)
 l’uso nella designazione o presentazione di un prodotto di ogni elemento che
 indichi o suggerisca che il prodotto in questione è originario di un’area geografica diversa dal vero luogo d’origine in modo tale da ingannare il pubblico sull’origine geografica del prodotto;
 
+437
+
+0.632.20
 b)
+
+Tariffe doganali
 
 qualsiasi uso che costituisca un atto di concorrenza sleale ai sensi dell’articolo 10bis della Convenzione di Parigi (1967).
 
@@ -18492,21 +21924,10 @@ alcolici
 
 1. Ciascun Membro prevede i mezzi legali atti a consentire alle parti interessate di
 impedire l’uso di un’indicazione geografica che identifichi dei vini per vini non originari del luogo indicato dall’indicazione geografica in questione, o di un’indicazione geografica che identifichi degli alcolici per alcolici non originari del luogo
-indicato dall’indicazione geografica in questione, anche se la vera origine dei prodotti è indicata o se l’indicazione geografica è tradotta o è accompagnata da espressioni quali «genere», «tipo», «stile», «imitazione» o simili231.
+indicato dall’indicazione geografica in questione, anche se la vera origine dei prodotti è indicata o se l’indicazione geografica è tradotta o è accompagnata da espressioni quali «genere», «tipo», «stile», «imitazione» o simili280.
 2. La registrazione di un marchio per vini che contenga o consista in un’indicazione
 geografica che identifichi dei vini o di un marchio per alcolici che contenga o consista in un’indicazione geografica che identifichi degli alcolici è rifiutata o dichiarata
 nulla, ex officio se la legislazione di un Membro lo consente o su richiesta di una
-231
-
-In deroga all’articolo 42, prima frase, i Membri possono prevedere, ai fini dell’osservanza
-di questi obblighi, misure amministrative.
-
-371
-
-0.632.20
-
-Tariffe doganali
-
 parte interessata, per i vini o gli alcolici la cui origine non corrisponda alle indicazioni.
 3. Nel caso di indicazioni geografiche omonime relative a vini, la protezione viene
 accordata a ciascuna indicazione, fatte salve le disposizioni dell’articolo 22, paragrafo 4. Ciascun Membro determina le condizioni pratiche alle quali le indicazioni
@@ -18515,7 +21936,19 @@ di fare in modo che i produttori interessati ricevano un trattamento equo e che 
 4. Al fine di facilitare la protezione delle indicazioni geografiche per i vini, verranno intrapresi negoziati in seno al Consiglio TRIPS riguardo alla creazione di un
 sistema multilaterale di notifica e registrazione delle indicazioni geografiche per i
 vini ammissibili alla protezione nei Membri partecipanti al sistema.
+
+280
+
+438
+
+In deroga all’art. 42, prima frase, i Membri possono prevedere, ai fini dell’osservanza di
+questi obblighi, misure amministrative.
+
+Acc. istituente l’OMC
+
 Art. 24
+
+0.632.20
 
 Negoziati internazionali. Eccezioni
 
@@ -18541,13 +21974,6 @@ l’uso continuato e simile di una particolare indicazione geografica di un altr
 cittadini o di residenti nel suo territorio che abbiano utilizzato tale indicazione geografica in modo continuato per gli stessi prodotti o servizi o per prodotti o servizi ad
 essi affini nel territorio di detto Membro (a) per almeno dieci anni prima del
 15 aprile 1994 o (b) in buona fede prima di tale data.
-
-372
-
-Acc. istituente l’OMC
-
-0.632.20
-
 5. Se un marchio è stato chiesto o registrato in buona fede o se i diritti al marchio
 sono stati acquistati con l’uso in buona fede:
 a)
@@ -18570,6 +21996,12 @@ applicarne le disposizioni in relazione ad un’indicazione geografica di qualsi
 Membro per vini per i quali la pertinente indicazione sia identica alla denominazione
 comune di una varietà d’uva esistente nel territorio di detto Membro alla data di
 entrata in vigore dell’Accordo OMC.
+439
+
+0.632.20
+
+Tariffe doganali
+
 7. Un Membro può disporre che qualsiasi richiesta fatta ai sensi della presente
 sezione in relazione all’uso o alla registrazione di un marchio debba essere presentata entro cinque anni dalla data in cui l’uso pregiudizievole dell’indicazione protetta
 sia divenuto comunemente noto nel Membro stesso o dalla data di registrazione del
@@ -18582,8 +22014,10 @@ da ingannare il pubblico.
 9. Non sussiste alcun obbligo ai sensi del presente Accordo di proteggere le indicazioni geografiche che non siano o cessino di essere protette nel loro paese d’origine,
 o che siano ivi cadute in disuso.
 
-Sezione 4:
+Sezione 4
+
 Disegni industriali
+
 Art. 25
 
 Requisiti per la protezione
@@ -18591,12 +22025,6 @@ Requisiti per la protezione
 1. I Membri assicurano la protezione dei disegni industriali creati indipendentemente, che siano nuovi o originali. Essi possono stabilire che i disegni non sono
 nuovi o originali se non differiscono in modo significativo da disegni noti o da combinazioni di disegni noti. I Membri possono inoltre disporre che la protezione non
 copra i disegni dettati essenzialmente da considerazioni di carattere tecnico o funzionale.
-373
-
-0.632.20
-
-Tariffe doganali
-
 2. Ciascun Membro fa in modo che i requisiti per la protezione dei disegni tessili, in
 particolare a livello di costi, esame o pubblicazione, non compromettano in modo
 ingiustificato la possibilità di chiedere e ottenere tale protezione. I Membri hanno la
@@ -18615,14 +22043,22 @@ sfruttamento dei disegni industriali protetti e non pregiudichino in modo ingius
 interessi dei terzi.
 3. La protezione è accordata per una durata non inferiore a 10 anni.
 
-Sezione 5:
+440
+
+Acc. istituente l’OMC
+
+Sezione 5
+
 Brevetti
+
 Art. 27
 
 Oggetto del brevetto
 
+0.632.20
+
 1. Fatte salve le disposizioni dei paragrafi 2 e 3, possono costituire oggetto di brevetto le invenzioni, di prodotto o di procedimento, in tutti i campi della tecnologia,
-che siano nuove, implichino un’attività inventiva e siano atte ad avere un’applicazione industriale232. Fatti salvi l’articolo 65, paragrafo 4, l’articolo 70, paragrafo 8 e
+che siano nuove, implichino un’attività inventiva e siano atte ad avere un’applicazione industriale281. Fatti salvi l’articolo 65, paragrafo 4, l’articolo 70, paragrafo 8 e
 il paragrafo 3 del presente articolo, il conseguimento dei brevetti e il godimento dei
 relativi diritti non sono soggetti a discriminazioni in base al luogo d’invenzione, al
 settore tecnologico e al fatto che i prodotti siano d’importazione o di fabbricazione
@@ -18634,22 +22070,10 @@ dettata unicamente dal fatto che lo sfruttamento è vietato dalle loro legislazi
 3. I Membri possono inoltre escludere dalla brevettabilità:
 a)
 
-232
-
-374
-
 i metodi diagnostici, terapeutici e chirurgici per la cura dell’uomo o degli
 animali;
 
-Ai fini del presente articolo, le espressioni «che implichino un’attività inventiva» e «atte
-ad avere un’applicazione industriale» possono essere ritenute da un Membro sinonimi
-rispettivamente di «non ovvie» e «utili».
-
-Acc. istituente l’OMC
-
 b)
-
-0.632.20
 
 i vegetali e gli animali, tranne i microorganismi, e i processi essenzialmente
 biologici per la produzione di vegetali o animali, tranne i processi non
@@ -18665,13 +22089,28 @@ Diritti conferiti
 a)
 
 se oggetto del brevetto è un prodotto, il diritto di vietare ai terzi, salvo suo
-consenso, di produrre, utilizzare, mettere in commercio, vendere o importare233 a tali fini il prodotto in questione;
+consenso, di produrre, utilizzare, mettere in commercio, vendere o importare282 a tali fini il prodotto in questione;
 
 b)
 
 se oggetto del brevetto è un procedimento, il diritto di vietare ai terzi, salvo
 suo consenso, di usare il procedimento, nonché di usare, mettere in commercio, vendere o importare a tali fini almeno il prodotto direttamente ottenuto
 con il processo in questione.
+
+281
+
+Ai fini del presente art., le espressioni «che implichino un’attività inventiva» e «atte ad
+avere un’applicazione industriale» possono essere ritenute da un Membro sinonimi
+rispettivamente di «non ovvie» e «utili».
+282 Questo diritto, come tutti gli altri diritti conferiti ai sensi del presente Acc. in
+relazione all’uso, alla vendita, all’importazione o ad altre forme di distribuzione di
+prodotti, è soggetto alle disposizioni dell’art. 6.
+
+441
+
+0.632.20
+
+Tariffe doganali
 
 2. Il titolare ha inoltre il diritto di cedere, o di trasmettere agli eredi, il brevetto e di
 concedere licenze.
@@ -18693,23 +22132,11 @@ Eccezioni ai diritti conferiti
 I Membri possono prevedere limitate eccezioni ai diritti esclusivi conferiti da un
 brevetto, purché tali eccezioni non siano indebitamente in contrasto con un normale
 sfruttamento del brevetto e non pregiudichino in modo ingiustificato i legittimi interessi del titolare, tenuto conto dei legittimi interessi dei terzi.
-
-233
-
-Questo diritto, come tutti gli altri diritti conferiti ai sensi del presente Accordo in
-relazione all’uso, alla vendita, all’importazione o ad altre forme di distribuzione di
-prodotti, è soggetto alle disposizioni dell’articolo 6.
-
-375
-
-0.632.20
 Art. 31
-
-Tariffe doganali
 
 Altri usi senza il consenso del titolare
 
-Qualora la legislazione di un Membro consenta altri usi234 dell’oggetto di un brevetto senza il consenso del titolare, ivi compreso l’uso da parte della pubblica amministrazione o di terzi da questa autorizzati si applicano le seguenti disposizioni:
+Qualora la legislazione di un Membro consenta altri usi283 dell’oggetto di un brevetto senza il consenso del titolare, ivi compreso l’uso da parte della pubblica amministrazione o di terzi da questa autorizzati si applicano le seguenti disposizioni:
 a)
 
 l’autorizzazione dell’uso in questione si considera nei suoi aspetti peculiari;
@@ -18727,9 +22154,20 @@ per sapere che un brevetto valido è o sarà utilizzato da o per la pubblica amm
 c)
 
 l’ambito e la durata dell’uso in questione sono limitati allo scopo per il quale
-esso è stato autorizzato; nel caso della tecnologia dei semiconduttori lo scopo è unicamente l’uso pubblico non commerciale oppure quello di correggere un comportamento, risultato in seguito a procedimento giudiziario o
-amministrativo, anticoncorrenziale;
+esso è stato autorizzato; nel caso della tecnologia dei semiconduttori lo scopo è unicamente l’uso pubblico non commerciale oppure quello di cor-
 
+283
+
+442
+
+Per «altri usi» si intendono usi diversi da quelli di cui all’art. 30.
+
+Acc. istituente l’OMC
+
+0.632.20
+
+reggere un comportamento, risultato in seguito a procedimento giudiziario o
+amministrativo, anticoncorrenziale;
 d)
 
 l’uso in questione non è esclusivo;
@@ -18765,16 +22203,6 @@ j)
 qualsiasi decisione relativa al compenso previsto per l’uso in oggetto è sottoposta a controllo giurisdizionale o altro controllo esterno da parte di una
 distinta autorità superiore del Membro in questione;
 
-234
-
-376
-
-Per «altri usi» si intendono usi diversi da quelli di cui all’articolo 30.
-
-Acc. istituente l’OMC
-
-0.632.20
-
 k)
 
 i Membri non sono tenuti ad applicare le condizioni di cui alle lettere b) e f)
@@ -18797,18 +22225,65 @@ e
 iii) l’uso autorizzato in relazione al primo brevetto non è alienabile fuorché
 con la cessione del secondo brevetto.
 
+443
+
+0.632.20
+
+Tariffe doganali
+
+Art. 31bis
+1. Gli obblighi di un membro esportatore a norma dell’articolo 31, lettera f), non si
+applicano relativamente alla concessione da parte dello stesso di una licenza obbligatoria nella misura necessaria ai fini della fabbricazione di un prodotto o di prodotti
+farmaceutici e della sua esportazione verso un membro importatore ammissibile,
+conformemente alle condizioni indicate al paragrafo 2 dell’allegato del presente
+accordo.
+2. Qualora una licenza obbligatoria sia rilasciata da un membro esportatore nel
+quadro del sistema precisato nel presente articolo e nell’allegato del presente accordo, verrà corrisposto un equo compenso conformemente all’articolo 31, lettera h), a
+quel membro, tenuto conto del valore economico per il membro importatore
+dell’utilizzazione che è stata autorizzata nel membro esportatore. Qualora una licenza obbligatoria venga rilasciata per gli stessi prodotti nel membro importatore
+ammissibile, l’obbligo di quel membro a norma dell’articolo 31, lettera h), non si
+applicherà relativamente ai prodotti per i quali il compenso conformemente alla
+prima frase del presente paragrafo viene corrisposto al membro esportatore.
+3. Al fine di promuovere le economie di scala onde migliorare il potere d’acquisto,
+e agevolare la produzione locale, di prodotti farmaceutici: qualora un membro
+dell’OMC meno avanzato o in via di sviluppo sia parte contraente di un accordo
+commerciale regionale ai sensi dell’articolo XXIV del GATT 1994 e della decisione
+del 28 novembre 1979 sul trattamento differenziale e più favorevole, sulla reciprocità e sulla più piena partecipazione dei paesi in via di sviluppo (L/4903), di cui almeno la metà dei membri attuali è composta da paesi attualmente sull’elenco delle
+Nazioni Unite dei paesi meno avanzati, l’obbligo di quel membro a norma
+dell’articolo 31, lettera f), non si applicherà nella misura necessaria a consentire che
+un prodotto farmaceutico fabbricato o importato in virtù di una licenza obbligatoria
+in quel membro venga esportato sui mercati degli altri paesi meno avanzati o in via
+di sviluppo che partecipano all’accordo commerciale regionale e condividono il
+problema sanitario in questione. Resta inteso che tale disposizione non pregiudicherà
+la natura territoriale dei diritti di brevetto in questione.
+4. I membri non metteranno in questione alcuna delle misure adottate conformemente alle disposizioni del presente articolo e all’allegato del presente accordo nel
+quadro dei commi 1b) e 1c) dell’articolo XXIII del GATT 1994.
+5. Il presente articolo e l’allegato del presente accordo non pregiudicano i diritti,
+gli obblighi e le flessibilità che i membri hanno in virtù delle disposizioni del
+presente accordo all’infuori delle lettere f) e h) dell’articolo 31, compresi quelli
+riaffermati dalla dichiarazione sull’accordo TRIPS e sulla sanità pubblica
+[WT/MIN(01)/DEC/2] e la relativa interpretazione. Essi non pregiudicano inoltre la
+misura in cui i prodotti farmaceutici fabbricati in virtù di una licenza obbligatoria
+possono essere esportati a norma delle disposizioni dell’articolo 31, lettera f).
 Art. 32
 
 Revoca/Decadenza
 
 Qualsiasi decisione di revoca o decadenza di un brevetto può essere sottoposta a
 controllo giurisdizionale.
+
+444
+
+Acc. istituente l’OMC
+
 Art. 33
+
+0.632.20
 
 Durata della protezione
 
 La durata della protezione concessa non può terminare prima della scadenza di un
-periodo di 20 anni computati dalla data del deposito235.
+periodo di 20 anni computati dalla data del deposito284.
 Art. 34
 
 Brevetti di procedimento: obbligo della prova
@@ -18818,19 +22293,6 @@ cui all’articolo 28, paragrafo 1, lettera b), se oggetto di un brevetto è un 
 imporre al convenuto di provare che il procedimento per ottenere un prodotto identico è diverso dal procedimento brevettato. Pertanto, i Membri dispongono, almeno in
 uno dei casi sottoindicati, che un prodotto identico, fabbricato senza il consenso del
 titolare del brevetto, si considera, salvo prova contraria, ottenuto mediante il procedimento brevettato:
-
-235
-
-È inteso che i Membri i quali non hanno un sistema di concessione iniziale possono
-prevedere che la durata della protezione sia computata dalla data del deposito nel sistema
-di concessione iniziale.
-
-377
-
-0.632.20
-
-Tariffe doganali
-
 a)
 
 se il prodotto ottenuto mediante il procedimento brevettato è nuovo;
@@ -18846,8 +22308,10 @@ alla lettera a) o soltanto se sussiste la condizione di cui alla lettera b).
 legittimo interesse del convenuto alla protezione dei suoi segreti di fabbricazione e
 commerciali.
 
-Sezione 6:
+Sezione 6
+
 Topografie di prodotti a semiconduttori
+
 Art. 35
 
 Rapporto con il trattato IPIC
@@ -18859,7 +22323,21 @@ Art. 36
 
 Ambito della protezione
 
-Fatte salve le disposizioni dell’articolo 37, paragrafo 1, i Membri considerano illegali, se eseguite senza il consenso del titolare236, le seguenti operazioni: importazione, vendita o altra forma di distribuzione a fini commerciali di una topografia
+Fatte salve le disposizioni dell’articolo 37, paragrafo 1, i Membri considerano illegali, se eseguite senza il consenso del titolare285, le seguenti operazioni: importa-
+
+284
+
+È inteso che i Membri i quali non hanno un sistema di concessione iniziale possono
+prevedere che la durata della protezione sia computata dalla data del deposito nel sistema
+di concessione iniziale.
+
+445
+
+0.632.20
+
+Tariffe doganali
+
+zione, vendita o altra forma di distribuzione a fini commerciali di una topografia
 protetta, di un prodotto a semiconduttori in cui sia incorporata una topografia protetta o di un articolo che incorpori un siffatto prodotto soltanto nella misura in cui
 continui a contenere una topografia riprodotta illegalmente.
 Art. 37
@@ -18872,19 +22350,6 @@ incorpori una topografia riprodotta illegalmente o ad un articolo che incorpori 
 acquistare il prodotto a semiconduttori o l’articolo in cui esso è incorporato non
 sapeva e non aveva una ragione valida per sapere che il prodotto in questione conteneva una topografia riprodotta illegalmente. I Membri dispongono che tale persona,
 una volta adeguatamente avvisata che la topografia è stata riprodotta illegalmente,
-
-236
-
-378
-
-The term «right holder» in this Section shale be understood as having the same meaning
-as the term «holder of the right» in the IPIC Treaty. (La presente nota non è tradotta in
-quanto la versione del Trattato in lingua italiana non è disponibile).
-
-Acc. istituente l’OMC
-
-0.632.20
-
 può eseguire gli atti suddetti in relazione alle scorte o alla merce ordinata prima di
 ricevere l’informazione, ma è tenuta a corrispondere al titolare una somma equivalente ad un’equa royalty, quale sarebbe pagabile in virtù di una licenza negoziata
 liberamente per la medesima topografia.
@@ -18902,17 +22367,30 @@ sfruttamento commerciale in una qualsiasi parte del mondo.
 3. In deroga ai paragrafi 1 e 2, un Membro può prescrivere che la protezione decada
 quindici anni dopo la creazione della topografia.
 
-Sezione 7:
+Sezione 7
+
 Protezione di informazioni segrete
+
 Art. 39
 1. Nell’assicurare un’efficace protezione contro la concorrenza sleale ai sensi
-dell’articolo 10bis della Convenzione di Parigi (1967), i Membri assicurano la protezione delle informazioni segrete conformemente al paragrafo 2 e quella dei dati forniti alle autorità pubbliche o agli organismi pubblici conformemente al paragrafo 3.
+dell’articolo 10bis della Convenzione di Parigi (1967), i Membri assicurano la prote-
+
+285
+
+446
+
+The term «right holder» in this Section shale be understood as having the same meaning
+as the term «holder of the right» in the IPIC Treaty. (La presente nota non è tradotta in
+quanto la versione del Trattato in lingua italiana non è disponibile).
+
+Acc. istituente l’OMC
+
+0.632.20
+
+zione delle informazioni segrete conformemente al paragrafo 2 e quella dei dati forniti alle autorità pubbliche o agli organismi pubblici conformemente al paragrafo 3.
 2. Le persone fisiche e giuridiche hanno la facoltà di vietare che, salvo proprio consenso, le informazioni sottoposte al loro legittimo controllo siano rivelate a terzi
 oppure acquisite o utilizzate da parte di terzi in un modo contrario a leali pratiche
-commerciali237 nella misura in cui tali informazioni:
-
-237
-
+commerciali286 nella misura in cui tali informazioni:
 a)
 
 siano segrete nel senso che non sono, nel loro insieme o nella precisa configurazione e combinazione dei loro elementi, generalmente note o facilmente
@@ -18923,18 +22401,7 @@ b)
 
 abbiano valore commerciale in quanto segrete; e
 
-Ai fini della presente disposizione per «modo contrario a leali pratiche commerciali» si
-intendono almeno pratiche quali violazione di contratto, abuso di fiducia e istigazione alla
-violazione; l’espressione inoltre comprende l’acquisizione di informazioni segrete da
-parte di terzi che sapevano, o hanno commesso una grave negligenza nel non sapere,
-che l’acquisizione implicava tali pratiche.
-
-379
-
-0.632.20
 c)
-
-Tariffe doganali
 
 siano state sottoposte, da parte della persona al cui legittimo controllo sono
 soggette, a misure adeguate nel caso in questione intese a mantenerle segrete.
@@ -18947,9 +22414,11 @@ commerciali. Essi inoltre proteggono detti dati dalla divulgazione, salvo nei ca
 cui risulti necessaria per proteggere il pubblico o a meno che non vengano prese
 misure atte a garantire la protezione dei dati contro sleali usi commerciali.
 
-Sezione 8:
-Controllo delle pratiche anticoncorrenziali nel campo delle licenze
-contrattuali
+Sezione 8
+
+Controllo delle pratiche anticoncorrenziali nel campo
+delle licenze contrattuali
+
 Art. 40
 1. I Membri convengono che alcune modalità o condizioni per la concessione di
 licenze sui diritti di proprietà intellettuale che limitano la concorrenza possono avere
@@ -18958,7 +22427,23 @@ effetti negativi sul commercio e impedire il trasferimento e la diffusione di te
 nelle loro legislazioni le pratiche o condizioni che potrebbero in determinati casi
 costituire un abuso dei diritti di proprietà intellettuale con effetto negativo sulla concorrenza nel mercato corrispondente. Come previsto sopra, un Membro può adottare,
 compatibilmente con le altre disposizioni del presente Accordo, opportune misure
-intese ad impedire o controllare tali pratiche, tra cui ad esempio concessioni esclusive al licenziante, condizioni che impediscono contestazioni della validità e imposizione di licenze globali, alla luce delle pertinenti disposizioni legislative e regolamentari del Membro in questione.
+intese ad impedire o controllare tali pratiche, tra cui ad esempio concessioni esclusive al licenziante, condizioni che impediscono contestazioni della validità e imposi-
+
+286
+
+Ai fini della presente disposizione per «modo contrario a leali pratiche commerciali» si
+intendono almeno pratiche quali violazione di contratto, abuso di fiducia e istigazione alla
+violazione; l’espressione inoltre comprende l’acquisizione di informazioni segrete da
+parte di terzi che sapevano, o hanno commesso una grave negligenza nel non sapere,
+che l’acquisizione implicava tali pratiche.
+
+447
+
+0.632.20
+
+Tariffe doganali
+
+zione di licenze globali, alla luce delle pertinenti disposizioni legislative e regolamentari del Membro in questione.
 3. Ciascun Membro avvia, su richiesta, consultazioni con qualsiasi altro Membro
 che abbia motivo di ritenere che il titolare di un diritto di proprietà intellettuale, cittadino del Membro al quale è stata rivolta la richiesta di consultazioni o ivi residente, stia attuando pratiche contrarie alle disposizioni legislative e regolamentari
 del Membro richiedente sull’oggetto della presente sezione e desideri garantire l’osservanza di dette disposizioni, fatte salve qualsiasi azione ai sensi di legge e la piena
@@ -18967,22 +22452,17 @@ viene rivolta la richiesta di consultazioni mostra di buon grado la massima disp
 collabora inoltre fornendo informazioni non riservate pubblicamente disponibili
 pertinenti al problema in questione e altre informazioni a sua disposizione, fatte
 salve le normative nazionali e la conclusione di accordi reciprocamente soddisfacenti in ordine alla tutela del loro carattere riservato da parte del Membro richiedente.
-
-380
-
-Acc. istituente l’OMC
-
-0.632.20
-
 4. Qualora cittadini di un Membro o residenti nel suo territorio siano soggetti in un
 altro Membro a procedimenti per presunta violazione delle disposizioni legislative e
 regolamentari di quest’ultimo relative all’oggetto della presente sezione, al primo
 Membro viene concessa, su richiesta, dall’altro Membro la possibilità di consultazioni alle condizioni di cui al paragrafo 3.
 
 Parte III
+Sezione 1
+
 Tutela dei diritti di proprietà intellettuale
-Sezione 1:
 Obblighi generali
+
 Art. 41
 1. I Membri fanno in modo che le loro legislazioni prevedano le procedure di tutela
 di cui alla presente parte in modo da consentire un’azione efficace contro qualsiasi
@@ -18998,6 +22478,12 @@ iscritto e motivate. Esse sono rese accessibili almeno alle parti del procedimen
 senza indebito indugio. Le decisioni sul merito di una controversia sono basate soltanto sugli elementi di prova in relazione ai quali è stata concessa alle parti la possibilità di essere sentite.
 4. Le parti di un procedimento hanno la possibilità di promuovere un riesame da
 parte di un’autorità giudiziaria delle decisioni amministrative definitive e, fatte salve
+448
+
+Acc. istituente l’OMC
+
+0.632.20
+
 le disposizioni giurisdizionali della legislazione di un Membro relative all’importanza di un procedimento, almeno degli aspetti giuridici delle decisioni giudiziarie
 iniziali sul merito della controversia. Tuttavia, non vi è alcun obbligo di prevedere
 un’opportunità di riesame delle assoluzioni nelle cause penali.
@@ -19008,19 +22494,15 @@ applicare le rispettive leggi in generale. Nessuna disposizione della presente p
 crea alcun obbligo riguardo alla distribuzione delle risorse tra i mezzi per la tutela
 dei diritti di proprietà intellettuale e i mezzi per l’applicazione della legge in generale.
 
-381
+Sezione 2
 
-0.632.20
-
-Tariffe doganali
-
-Sezione 2:
 Procedimenti e rimedi civili e amministrativi
+
 Art. 42
 
 Procedure leali ed eque
 
-I Membri assicurano ai titolari di diritti238 la possibilità di ricorrere a procedimenti
+I Membri assicurano ai titolari di diritti287 la possibilità di ricorrere a procedimenti
 giudiziari civili per la tutela dei diritti di proprietà intellettuale contemplati dal presente Accordo. I convenuti hanno diritto ad un avviso scritto tempestivo e contenente sufficienti dati, ivi compreso il fondamento delle affermazioni. Le parti possono essere rappresentate da avvocati indipendenti e le procedure non impongono
 condizioni eccessivamente gravose riguardo a comparizioni personali obbligatorie.
 Tutte le parti dei procedimenti in questione sono debitamente autorizzate a provare
@@ -19040,6 +22522,18 @@ motivo valido l’accesso a informazioni necessarie o non fornisca tali informaz
 entro un termine ragionevole, o ancora ostacoli in modo significativo un procedimento relativo ad un’azione intentata per far valere un diritto, un Membro può concedere all’autorità giudiziaria la facoltà di emettere decisioni preliminari e definitive,
 affermative o negative, in base alle informazioni ad essa fornite, ivi compresi la
 denuncia o i fatti a sostegno presentati dalla parte lesa dal negato accesso
+
+287
+
+Ai fini della presente parte, il termine «titolari» comprende federazioni e associazioni
+legalmente idonee a rivendicare tali diritti.
+
+449
+
+0.632.20
+
+Tariffe doganali
+
 all’informazione, a condizione di dare alle parti la possibilità di essere intese riguardo ai fatti addotti o agli elementi di prova.
 Art. 44
 
@@ -19051,18 +22545,6 @@ di proprietà intellettuale, subito dopo lo sdoganamento di dette merci. I Membr
 sono tenuti a concedere tale facoltà per un oggetto protetto acquistato o ordinato da
 una persona prima di sapere o di avere motivi validi per sapere che commerciare in
 tale oggetto avrebbe comportato la violazione di un diritto di proprietà intellettuale.
-
-238
-
-382
-
-Ai fini della presente parte, il termine «titolari» comprende federazioni e associazioni
-legalmente idonee a rivendicare tali diritti.
-
-Acc. istituente l’OMC
-
-0.632.20
-
 2. In deroga alle altre disposizioni della presente parte e fatta salva l’osservanza
 delle disposizioni della parte II specificamente relative all’uso da parte della pubblica amministrazione, o di terzi da essa autorizzati, senza il consenso del titolare, i
 Membri possono limitare i rimedi possibili contro tale uso al pagamento di un compenso conformemente all’articolo 31, lettera h). In altri casi, si applicano i rimedi
@@ -19093,6 +22575,12 @@ siano, senza risarcimento di alcun genere, rimossi dai circuiti commerciali in m
 da ridurre al minimo i rischi di ulteriori violazioni. Nell’esaminare tali richieste, si
 tiene conto del fatto che i provvedimenti ordinati devono essere proporzionali alla
 gravità della violazione e si considerano gli interessi dei terzi. Per quanto riguarda le
+450
+
+Acc. istituente l’OMC
+
+0.632.20
+
 merci contraddistinte da marchi contraffatti, la semplice rimozione del marchio
 apposto illegalmente non è sufficiente, tranne in casi eccezionali, per consentire
 l’immissione delle merci nei circuiti commerciali.
@@ -19105,13 +22593,7 @@ non sia sproporzionato rispetto alla gravità della violazione, di ordinare all�
 della violazione di comunicare al titolare del diritto l’identità di terzi implicati nella
 produzione e nella distribuzione dei prodotti o servizi costituenti violazione, nonché
 i loro circuiti commerciali.
-
-383
-
-0.632.20
 Art. 48
-
-Tariffe doganali
 
 Indennizzo del convenuto
 
@@ -19131,8 +22613,10 @@ Nella misura in cui un provvedimento civile può essere disposto in seguito a pr
 conformi a principi sostanzialmente equivalenti a quelli enunciati nella presente
 sezione.
 
-Sezione 3:
+Sezione 3
+
 Misure provvisorie
+
 Art. 50
 1. L’autorità giudiziaria ha la facoltà di ordinare misure provvisorie immediate ed
 efficaci:
@@ -19148,6 +22632,13 @@ per preservare elementi di prova pertinenti riguardo alla presunta violazione.
 
 2. L’autorità giudiziaria ha la facoltà di adottare misure provvisorie inaudita altera
 parte nei casi in cui se ne ravvisi l’opportunità, in particolare quando un ritardo
+
+451
+
+0.632.20
+
+Tariffe doganali
+
 possa arrecare un pregiudizio irreparabile al titolare del diritto o quando esista un
 rischio dimostrabile che gli elementi di prova possano essere distrutti.
 3. L’autorità giudiziaria ha la facoltà di fare obbligo all’attore di fornire qualsiasi
@@ -19158,13 +22649,6 @@ o una garanzia equivalente sufficiente a proteggere il convenuto e a impedire ab
 4. Nei casi in cui misure provvisorie siano state adottate inaudita altera parte, le
 parti interessate sono informate senza indugio al più tardi dopo l’esecuzione delle
 misure. Un riesame, comprendente il diritto ad essere inteso, potrà aver luogo su
-
-384
-
-Acc. istituente l’OMC
-
-0.632.20
-
 richiesta del convenuto allo scopo di decidere, entro un termine ragionevole dopo la
 notifica delle misure, se queste vadano modificate, revocate o confermate.
 5. L’attore può essere tenuto a fornire altre informazioni necessarie per l’identificazione dei prodotti in questione da parte dell’autorità che eseguirà le misure provvisorie.
@@ -19181,21 +22665,23 @@ giudiziaria ha la facoltà di ordinare all’attore, su richiesta del convenuto,
 dalle misure in questione.
 8. Nella misura in cui una misura provvisoria può essere ordinata in seguito a procedure amministrative, tali procedure sono conformi a principi sostanzialmente equivalenti a quelli enunciati nella presente sezione.
 
-385
+452
+
+Acc. istituente l’OMC
 
 0.632.20
 
-Tariffe doganali
+Sezione 4
 
-Sezione 4:
-Disposizioni speciali in materia di misure alla frontiera239
+Disposizioni speciali in materia di misure alla frontiera288
+
 Art. 51
 
 Sospensione dello svincolo da parte delle autorità doganali
 
-I Membri adottano, conformemente alle disposizioni che seguono, procedure240
+I Membri adottano, conformemente alle disposizioni che seguono, procedure289
 intese a consentire al titolare di un diritto, che abbia valide ragioni per sospettare che
-possa verificarsi l’importazione di merci contraffatte o di merci usurpative241 di presentare alle autorità competenti, amministrative o giudiziarie, una richiesta scritta di
+possa verificarsi l’importazione di merci contraffatte o di merci usurpative290 di presentare alle autorità competenti, amministrative o giudiziarie, una richiesta scritta di
 sospensione da parte delle autorità doganali dell’immissione in libera pratica delle
 merci interessate. I Membri possono consentire che una tale richiesta sia avanzata
 per merci nelle quali si ravvisino altre violazioni dei diritti di proprietà intellettuale,
@@ -19212,17 +22698,22 @@ di un suo diritto di proprietà intellettuale e a presentare una descrizione suf
 parte delle autorità doganali. Le autorità competenti comunicano al richiedente entro
 un termine ragionevole se hanno accolto o meno la domanda e, qualora spetti ad esse
 determinarlo, il periodo per il quale le autorità doganali prenderanno provvedimenti.
+Art. 53
 
-239
+Cauzione o garanzia equivalente
+
+1. Le autorità competenti hanno la facoltà di fare obbligo ad un richiedente di costituire una cauzione o una garanzia equivalente sufficiente per proteggere il convenuto
+
+288
 
 Un Membro che abbia sostanzialmente eliminato tutti i controlli sulla circolazione delle
 merci attraverso la sua frontiera con un altro Membro con cui forma parte di un’unione
 doganale non è tenuto ad applicare le disposizioni della presente sezione alla frontiera in
 questione.
-240 È inteso che non vi è alcun obbligo di applicare queste procedure alle importazioni di
+289 È inteso che non vi è alcun obbligo di applicare queste procedure alle importazioni di
 merci immesse sul mercato in un altro paese dal titolare del diritto o con il suo consenso
 né alle merci in transito.
-241 Ai fini del presente accordo si intendono per:
+290 Ai fini del presente Acc. si intendono per:
 a) «merci contraffatte» le merci, compreso il loro imballaggio, su cui sia stato apposto
 senza autorizzazione un marchio che è identico al marchio validamente registrato per
 dette merci o che non ne può essere distinto nei suoi aspetti essenziali e che pertanto
@@ -19230,21 +22721,16 @@ viola i diritti del titolare del marchio in questione ai sensi della legislazion
 d’importazione;
 b) «merci usurpative» le merci costituite da riproduzioni realizzate senza il consenso del
 titolare del diritto o di una persona da questi validamente autorizzata nel paese di
-produzione e ottenute direttamente o indirettamente da un articolo qualora la
+produzione e ottenute direttamente o indirettamente da un art. qualora la
 realizzazione di tale riproduzione avrebbe costituito una violazione del diritto d’autore
 o di un diritto connesso ai sensi della legislazione del paese d’importazione.
 
-386
-
-Acc. istituente l’OMC
-
-Art. 53
+453
 
 0.632.20
 
-Cauzione o garanzia equivalente
+Tariffe doganali
 
-1. Le autorità competenti hanno la facoltà di fare obbligo ad un richiedente di costituire una cauzione o una garanzia equivalente sufficiente per proteggere il convenuto
 e le autorità competenti e per impedire abusi. Tale cauzione o garanzia equivalente
 non può indebitamente dissuadere dal ricorso alle procedure in questione.
 2. Qualora in seguito ad una domanda ai sensi della presente sezione l’immissione
@@ -19281,17 +22767,17 @@ Le autorità competenti hanno la facoltà di imporre al richiedente di corrispon
 all’importatore, al destinatario e al proprietario delle merci un adeguato risarcimento
 dell’eventuale pregiudizio arrecato loro dalla ritenzione ingiustificata delle merci o
 dalla ritenzione delle merci svincolate a norma dell’articolo 55.
-
-387
-
-0.632.20
 Art. 57
-
-Tariffe doganali
 
 Diritto di ispezione e di informazione
 
-Fatta salva la protezione delle informazioni riservate, i Membri accordano alle autorità competenti la facoltà di concedere al titolare un’adeguata possibilità di far ispezionare le merci detenute dalle autorità doganali per comprovare la validità delle sue
+Fatta salva la protezione delle informazioni riservate, i Membri accordano alle autorità competenti la facoltà di concedere al titolare un’adeguata possibilità di far ispe454
+
+Acc. istituente l’OMC
+
+0.632.20
+
+zionare le merci detenute dalle autorità doganali per comprovare la validità delle sue
 affermazioni. Le autorità competenti hanno altresì la facoltà di concedere all’importatore un’equivalente opportunità di far ispezionare dette merci. In caso di determinazione positiva sul merito di una controversia, i Membri possono accordare alle
 autorità competenti la facoltà di comunicare al titolare del diritto nome e indirizzo
 dello speditore, dell’importatore e del destinatario nonché la quantità delle merci in
@@ -19335,27 +22821,31 @@ Importazioni de minimis
 I Membri possono escludere dall’applicazione delle disposizioni che precedono i
 piccoli quantitativi di merci a carattere non commerciale contenute nel bagaglio personale dei viaggiatori o inviate in piccole spedizioni.
 
-388
+Sezione 5
 
-Acc. istituente l’OMC
-
-0.632.20
-
-Sezione 5:
 Procedimenti penali
+
 Art. 61
 I Membri prevedono procedimenti penali e sanzioni da applicare almeno nei casi di
 contraffazione intenzionale di un marchio o di violazione del diritto d’autore su scala
 commerciale. I possibili provvedimenti comprendono pene detentive e/o pecuniarie
 sufficienti per costituire un mezzo di dissuasione, coerentemente con il livello delle
+455
+
+0.632.20
+
+Tariffe doganali
+
 sanzioni applicate per reati di corrispondente gravità. Ove opportuno, i possibili
 provvedimenti comprendono anche il sequestro, la confisca e la distruzione dei prodotti costituenti violazione e di qualsiasi materiale e strumento principalmente utilizzato nell’esecuzione del reato. I Membri possono prevedere procedimenti penali e
 sanzioni da applicare in altri casi di violazione dei diritti di proprietà intellettuale, in
 particolare se si tratta di atti commessi deliberatamente e su scala commerciale.
 
 Parte IV
-Acquisto e mantenimento dei diritti di proprietà intellettuale e relative
-procedure inter partes
+
+Acquisto e mantenimento dei diritti di proprietà
+intellettuale e relative procedure inter partes
+
 Art. 62
 1. I Membri possono richiedere, come condizione per l’acquisizione o il mantenimento dei diritti di proprietà intellettuale di cui alla Parte II, sezioni da 2 a 6, l’osservanza di ragionevoli procedure e formalità. Tali procedure e formalità devono
 essere compatibili con le disposizioni del presente Accordo.
@@ -19374,14 +22864,10 @@ vi è alcun obbligo di prevedere una possibilità di riesame delle decisioni in 
 opposizione infruttuosa o di revoca amministrativa, purché i motivi di tali procedure
 possano costituire oggetto di procedure di annullamento.
 
-389
-
-0.632.20
-
-Tariffe doganali
-
 Parte V
+
 Prevenzione e risoluzione delle controversie
+
 Art. 63
 
 Trasparenza
@@ -19389,6 +22875,12 @@ Trasparenza
 1. Le disposizioni legislative e regolamentari, nonché le decisioni giudiziarie definitive e le decisioni amministrative di applicazione generale, rese esecutive da un
 Membro in relazione all’oggetto del presente Accordo (esistenza, ambito, acquisizione, tutela e prevenzione dell’abuso) dei diritti di proprietà intellettuale sono pubblicate oppure, qualora la pubblicazione sia impossibile, messe a disposizione del
 pubblico, in lingua nazionale, in modo da consentire ai governi e ai titolari dei diritti
+456
+
+Acc. istituente l’OMC
+
+0.632.20
+
 di venirne a conoscenza. Sono altresì pubblicati gli accordi relativi all’oggetto del
 presente Accordo vigenti tra il governo o un ente pubblico di un Membro e il governo o un ente pubblico di un altro Membro.
 2. I Membri notificano le disposizioni legislative e regolamentari di cui al paragrafo
@@ -19417,19 +22909,21 @@ disposizioni contrarie di quest’ultimo.
 2. L’articolo XXIII, paragrafo 1, lettere b) e c) del GATT 1994 non si applica alla
 risoluzione delle controversie nel quadro del presente Accordo per un periodo di
 cinque anni dalla data di entrata in vigore dell’Accordo OMC.
-390
-
-Acc. istituente l’OMC
-
-0.632.20
-
 3. Durante il periodo di cui al paragrafo 2, il Consiglio TRIPS esamina ambito e
 modalità per le rimostranze del tipo previsto all’articolo XXIII, paragrafo 1, lettere
 b) e c) del GATT 1994 presentate a norma del presente Accordo e sottopone le sue raccomandazioni all’approvazione della Conferenza ministeriale. La decisione della Conferenza ministeriale di approvare tali raccomandazioni o di prorogare il periodo di cui
 al paragrafo 2 viene presa soltanto per consenso e le raccomandazioni approvate diventano efficaci per tutti i Membri senza un ulteriore processo di accettazione formale.
 
+457
+
+0.632.20
+
+Tariffe doganali
+
 Parte VI
+
 Disposizioni transitorie
+
 Art. 65
 
 Disposizioni transitorie
@@ -19461,13 +22955,6 @@ dei loro condizionamenti sul piano economico, finanziario e amministrativo e del
 loro bisogno di flessibilità per crearsi una base tecnologica efficiente, non sono
 tenuti ad applicare le disposizioni del presente Accordo, salvo gli articoli 3, 4 e 5,
 per un periodo di dieci anni dalla data di applicazione quale definita all’articolo 65,
-
-391
-
-0.632.20
-
-Tariffe doganali
-
 paragrafo 1. Su richiesta di un paese meno avanzato Membro debitamente motivata,
 il Consiglio TRIPS concede proroghe di tale periodo.
 2. I paesi industrializzati Membri offrono incentivi alle imprese e istituzioni dei loro
@@ -19478,13 +22965,21 @@ Art. 67
 
 Cooperazione tecnica
 
-Al fine di facilitare l’attuazione del presente Accordo, i paesi industrializzati Membri offrono, su richiesta e a condizioni e modalità reciprocamente concordate, cooperazione tecnica e finanziaria a favore dei paesi in via di sviluppo e dei paesi meno
+Al fine di facilitare l’attuazione del presente Accordo, i paesi industrializzati Membri offrono, su richiesta e a condizioni e modalità reciprocamente concordate, coope458
+
+Acc. istituente l’OMC
+
+0.632.20
+
+razione tecnica e finanziaria a favore dei paesi in via di sviluppo e dei paesi meno
 avanzati Membri. Tale cooperazione comprende assistenza nell’elaborazione di
 leggi e regolamenti sulla protezione e la tutela giurisdizionale dei diritti di proprietà
 intellettuale e sulla prevenzione dell’abuso di tali diritti, nonché sostegno per la creazione o il rafforzamento di uffici o enti nazionali competenti in materia, ivi compresa la formazione di personale.
 
 Parte VII
+
 Disposizioni istituzionali; disposizioni finali
+
 Art. 68
 
 Consiglio per gli aspetti dei diritti di proprietà intellettuale attinenti
@@ -19507,14 +23002,7 @@ I Membri convengono di cooperare tra loro per eliminare il commercio internazion
 essi istituiscono e notificano punti di contatto nelle loro amministrazioni e sono
 disposti a scambiarsi informazioni sul commercio di tali merci. In particolare, promuovono lo scambio di informazioni e la cooperazione tra le autorità doganali
 riguardo allo scambio di merci contraffatte e usurpative.
-
-392
-
-Acc. istituente l’OMC
-
 Art. 70
-
-0.632.20
 
 Protezione di oggetti esistenti
 
@@ -19530,6 +23018,13 @@ della Convenzione di Berna (1971) e gli obblighi in relazione ai diritti dei pro
 di fonogrammi e degli artisti interpreti o esecutori su fonogrammi esistenti sono
 determinati unicamente a norma dell’articolo 18 della Convenzione di Berna (1971)
 quale applicabile ai sensi dell’articolo 14, paragrafo 6 del presente Accordo.
+
+459
+
+0.632.20
+
+Tariffe doganali
+
 3. Non è obbligatorio ripristinare la protezione per un oggetto che alla data di applicazione del presente Accordo per il Membro in questione sia caduto in pubblico dominio.
 4. Per quanto riguarda atti relativi a specifici oggetti incorporanti elementi oggetto di
 protezione, che diventino atti costituenti violazione in virtù di norme conformi al presente Accordo e che siano iniziati, o per i quali sia stato effettuato un investimento
@@ -19556,12 +23051,6 @@ in deroga alle disposizioni della Parte VI, dà modo, dalla data di entrata in
 vigore dell’Accordo OMC, di presentare domande di brevetto relative a tali
 invenzioni;
 
-393
-
-0.632.20
-
-Tariffe doganali
-
 b)
 
 applica a dette domande, dalla data di applicazione del presente Accordo, i
@@ -19577,6 +23066,12 @@ Accordo, per le domande che soddisfano i criteri di protezione di cui alla lette
 al paragrafo 8, lettera a), diritti esclusivi di commercializzazione sono concessi, in
 deroga alle disposizioni della Parte VI, per un periodo di cinque anni dopo l’ottenimento del benestare alla commercializzazione in tale Membro o fino a quando il
 brevetto non viene concesso o rifiutato nel medesimo Membro, a seconda di quale
+460
+
+Acc. istituente l’OMC
+
+0.632.20
+
 periodo sia più breve, purché, successivamente all’entrata in vigore dell’Accordo
 OMC, sia stata depositata una domanda di brevetto e sia stato concesso un brevetto
 per il prodotto in questione in un altro Membro e sia stato ottenuto in quest’ultimo
@@ -19605,14 +23100,8 @@ Eccezioni riguardanti la sicurezza
 Nessuna disposizione del presente Accordo può essere interpretata nel senso di:
 a)
 
-394
-
 obbligare un Membro a fornire informazioni la cui divulgazione sia da esso
 ritenuta contraria ai suoi essenziali interessi in materia di sicurezza; o
-
-Acc. istituente l’OMC
-
-0.632.20
 
 b)
 
@@ -19629,7 +23118,176 @@ c)
 impedire ad un Membro di prendere misure conformemente ai suoi obblighi
 ai sensi della Carta delle Nazioni Unite per il mantenimento della pace e della sicurezza internazionale.
 
-395
+461
+
+0.632.20
+
+Tariffe doganali
+
+Allegato dell’Accordo TRIPS
+1. Ai fini dell’articolo 31bis e del presente allegato, si intende per:
+a)
+
+«prodotto farmaceutico», qualsiasi prodotto brevettato o qualsiasi prodotto
+fabbricato attraverso un procedimento brevettato del settore farmaceutico,
+necessario ad affrontare i problemi di sanità pubblica indicati al paragrafo 1
+della dichiarazione sull’accordo TRIPS e sulla sanità pubblica
+[WT/MIN(01)/DEC/2]. Resta inteso che saranno inclusi gli ingredienti attivi
+necessari alla sua fabbricazione come pure gli strumenti diagnostici necessari alla sua utilizzazione291;
+
+b)
+
+«membro importatore ammissibile», qualsiasi paese membro meno avanzato
+e qualsiasi altro membro che abbia notificato292 al consiglio TRIPS la sua intenzione di utilizzare il sistema stabilito nell’articolo 31bis e nel presente allegato («sistema») come importatore, essendo inteso che un membro possa
+notificare in qualunque momento la sua intenzione di utilizzare il sistema
+nella sua totalità o in parte, ad esempio soltanto nel caso di un’emergenza
+nazionale o di altre circostanze di estrema urgenza o nei casi di utilizzazione
+pubblica non commerciale. Va notato che alcuni membri non utilizzeranno il
+sistema come membri importatori293 e che altri membri hanno dichiarato che
+utilizzerebbero il sistema soltanto in situazioni di emergenza nazionale o in
+altre circostanze di urgenza estrema;
+
+c)
+
+«membro esportatore», un membro che utilizza il sistema per produrre prodotti farmaceutici per un membro importatore ammissibile ed esportarveli.
+
+2. Le condizioni di cui al paragrafo 1 dell’articolo 31bis stabiliscono quanto segue:
+a)
+
+291
+292
+
+lo Stato membro importatore ammissibile294 ha reso al consiglio TRIPS una
+notifica nella quale:
+i) specifica i nomi e le quantità previste del prodotto o dei prodotti necessari295,
+ii) conferma che il membro importatore ammissibile in questione, diverso
+da un paese membro meno avanzato, ha stabilito di avere capacità di
+produzione nel settore farmaceutico insufficienti o inesistenti per il prodotto o i prodotti in questione, secondo una delle modalità indicate
+nell’appendice del presente allegato, e
+
+Il presente comma non pregiudica il comma 1b).
+Resta inteso che questa notifica non deve essere approvata da un organismo OMC perché
+si possa utilizzare il sistema.
+293 Australia, Canada, le Comunità europee con, ai fini dell’articolo 31bis e del presente
+allegato, i loro Stati membri, l’Islanda, il Giappone, la Nuova Zelanda, la Norvegia, la
+Svizzera e gli Stati Uniti.
+294 Le notifiche congiunte che forniscono le informazioni prescritte dal presente comma
+possono essere fatte dalle organizzazioni regionali di cui al paragrafo 3 dell’articolo 31bis
+a nome dei membri importatori ammissibili utilizzando il sistema che hanno sottoscritto,
+con l’accordo di quelle parti.
+295 La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina
+sul sito web dell’OMC riservata al sistema.
+
+462
+
+Acc. istituente l’OMC
+
+0.632.20
+
+iii) conferma che, ove un prodotto farmaceutico sia brevettato sul suo territorio, ha rilasciato o intende rilasciare una licenza obbligatoria conformemente agli articoli 31 e 31bis del presente accordo e alle disposizioni
+del presente allegato296;
+b)
+
+la licenza obbligatoria rilasciata dal membro esportatore nel quadro del sistema deve prevedere le seguenti condizioni:
+i) può essere fabbricato in virtù della licenza soltanto il quantitativo necessario per soddisfare le esigenze di uno o più membri importatori
+ammissibili e la totalità di questa produzione viene esportata nel membro o nei membri che hanno notificato le proprie necessità al consiglio
+TRIPS,
+ii) i prodotti fabbricati in virtù della licenza sono chiaramente identificati
+come fabbricati nel quadro del sistema attraverso un’apposita etichettatura o marcatura. I fornitori devono distinguere tali prodotti mediante
+un imballaggio speciale e/o il colore o la forma speciale dei prodotti
+stessi, purché tale distinzione sia fattibile e non incida in maniera significativa sul prezzo, e
+iii) prima che incominci la spedizione, il titolare della licenza pubblica su
+un sito web297 le seguenti informazioni:
+– i quantitativi che vengono forniti ad ogni destinazione indicata al
+punto i), e
+– le caratteristiche particolari del prodotto o dei prodotti di cui al
+punto ii);
+
+c)
+
+il membro esportatore notifica298 al consiglio TRIPS la concessione della
+licenza, comprese le condizioni ad essa accluse299. Le informazioni fornite
+comprendono il nome e l’indirizzo del titolare della licenza, il prodotto o i
+prodotti per i quali la licenza è stata rilasciata, il quantitativo o i quantitativi
+per i quali è stata rilasciata, il paese o i paesi per i quali il prodotto o i
+prodotti devono essere forniti nonché la durata della licenza. La notifica
+specifica inoltre l’indirizzo del sito web di cui alla lettera b), punto iii).
+
+3. Per garantire che i prodotti importati nel quadro del sistema siano utilizzati per gli
+scopi di sanità pubblica che giustificano la loro importazione, i membri importatori
+ammissibili adottano congrue misure nell’ambito delle loro possibilità, proporzionate alle loro capacità amministrative e al rischio di deviazione commerciale, per
+impedire la riesportazione dei prodotti che sono stati effettivamente importati nei
+loro territori nel quadro del sistema. Qualora un membro importatore ammissibile
+che è un paese membro in via di sviluppo o meno avanzato incontri difficoltà nel
+rispettare questa disposizione, i paesi membri sviluppati offrono, su richiesta e a
+
+296
+297
+
+Il presente comma non pregiudica l’articolo 66, paragrafo 1, del presente accordo.
+Il titolare della licenza può utilizzare a tale scopo il proprio sito web o, con l’assistenza
+del segretariato dell’OMC, la pagina sul sito web dell’OMC riservata al sistema.
+298 Resta inteso che questa notifica non deve essere approvata da un organismo OMC per
+utilizzare il sistema.
+299 La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina
+sul sito web dell’OMC riservata al sistema.
+
+463
+
+0.632.20
+
+Tariffe doganali
+
+condizioni e modalità reciprocamente concordate, cooperazione tecnica e finanziaria
+per facilitare la sua attuazione.
+4. I membri assicurano la disponibilità di strumenti giuridici efficaci per impedire
+l’importazione e la vendita all’interno dei loro territori di prodotti fabbricati nel
+quadro del sistema e deviati sui loro mercati in violazione delle sue disposizioni,
+utilizzando gli strumenti già prescritti dal presente accordo. Qualora un membro
+ritenga che tali misure si stiano rivelando insufficienti a tal fine, la questione può
+essere riesaminata in seno al consiglio TRIPS su richiesta di tale membro.
+5. Al fine di promuovere le economie di scala onde migliorare il potere d’acquisto e
+agevolare la produzione locale di prodotti farmaceutici, si riconosce l’opportunità di
+promuovere lo sviluppo di sistemi che prevedono la concessione di brevetti regionali
+da applicare nei membri di cui al paragrafo 3 dell’articolo 31bis. A tal fine, i paesi
+membri sviluppati si impegnano a fornire la cooperazione tecnica conformemente
+all’articolo 67 del presente accordo, eventualmente anche in collaborazione con altre
+organizzazioni intergovernative competenti.
+6. I membri riconoscono l’opportunità di promuovere il trasferimento di tecnologia
+e di capacità nel settore farmaceutico per risolvere il problema cui sono confrontati i
+membri le cui capacità di produzione nel settore farmaceutico sono insufficienti o
+inesistenti. A tal fine, i membri importatori ammissibili e i membri esportatori sono
+incoraggiati ad utilizzare il sistema secondo modalità che promuovano
+quest’obiettivo. I membri si impegnano a collaborare prestando particolare attenzione al trasferimento di tecnologia e di capacità nel settore farmaceutico nell’ambito
+del lavoro da intraprendere conformemente all’articolo 66, paragrafo 2, del presente
+accordo, al paragrafo 7 della Dichiarazione sull’accordo TRIPS e sulla sanità pubblica e a qualsiasi altro lavoro pertinente del consiglio TRIPS.
+7. Il consiglio TRIPS riesamina annualmente il funzionamento del sistema al fine di
+assicurarne l’efficace funzionamento e riferisce annualmente al Consiglio generale.
+
+Appendice all’allegato dell’Accordo TRIPS
+Valutazione delle capacità di fabbricazione nel settore farmaceutico
+Si considera che i paesi membri meno avanzati abbiano capacità di fabbricazione nel
+settore farmaceutico insufficienti o inesistenti.
+Per gli altri membri importatori ammissibili, le capacità di fabbricazione insufficienti o inesistenti per il prodotto o i prodotti in questione possono essere stabilite in uno
+dei due seguenti modi:
+i)
+
+il membro in questione ha stabilito di non possedere alcuna capacità di fabbricazione nel settore farmaceutico; oppure
+
+ii)
+
+qualora il membro abbia una certa capacità di fabbricazione in questo settore, esso ha esaminato questa capacità e ha stabilito che, fatta eccezione per
+eventuali capacità appartenenti al titolare del brevetto o dallo stesso controllate, essa è attualmente insufficiente a soddisfare le sue esigenze. Qualora
+
+464
+
+Acc. istituente l’OMC
+
+0.632.20
+
+venga stabilito che tale capacità è diventata sufficiente per soddisfare le esigenze del membro, il sistema non si applica più.
+
+465
 
 0.632.20
 
@@ -19673,7 +23331,7 @@ Amministrazione
 1. Si costituisce l’Organo di conciliazione per amministrare le suddette norme e procedure e, fatte salve eventuali disposizioni diverse di uno degli Accordi contemplati,
 le disposizioni in materia di consultazione e di risoluzione delle controversie degli
 Accordi contemplati. Il DSB è dunque abilitato a costituire panel, adottare le relazioni dei panel e dell’Organo d’appello, vigilare sull’applicazione delle decisioni e
-396
+466
 
 Acc. istituente l’OMC
 
@@ -19689,13 +23347,13 @@ partecipare alle decisioni o alle iniziative adottate dal DSB in relazione a tal
 competenza.
 3. Il DSB si riunisce ogniqualvolta è necessario per svolgere le sue funzioni nei termini previsti dalla presente Intesa.
 4. Quando le norme e le procedure della presente Intesa prevedono che il DSB
-prenda una decisione, tale decisione viene presa all’unanimità242.
+prenda una decisione, tale decisione viene presa all’unanimità300.
 Art. 3
 
 Disposizioni generali
 
 1. I Membri dichiarano di aderire ai principi per la gestione delle controversie sino
-ad ora applicati ai sensi degli articoli XXII e XXIII del GATT 1947243, nonché alle
+ad ora applicati ai sensi degli articoli XXII e XXIII del GATT 1947301, nonché alle
 norme e alle procedure ulteriormente sviluppate e modificate nella presente Intesa.
 2. Il sistema di risoluzione delle controversie dell’OMC svolge un ruolo essenziale
 nell’assicurare certezza e prevedibilità al sistema commerciale multilaterale. I Membri riconoscono che esso serve a tutelare i diritti e gli obblighi dei Membri derivanti
@@ -19710,14 +23368,14 @@ dalla presente Intesa e dagli Accordi contemplati.
 5. Tutte le soluzioni di questioni formalmente sollevate ai sensi delle disposizioni in
 materia di consultazione e di risoluzione delle controversie degli Accordi contem-
 
-242
+300
 
 Una decisione del DSB relativa a una questione sottoposta al suo esame si considera presa
 all’unanimità se nessuno dei Membri presenti alla riunione del DSB in cui si prende la
 decisione si oppone formalmente alla decisione proposta.
-243 RS 0.632.21
+301 RS 0.632.21
 
-397
+467
 
 0.632.20
 
@@ -19755,14 +23413,14 @@ consultazioni ai sensi delle disposizioni in materia di consultazione degli Acco
 contemplati presentate alla data di entrata in vigore dell’Accordo OMC o successivamente. Per quanto riguarda le controversie per le quali la richiesta di consultazioni
 è stata presentata ai sensi del GATT 1947 o di un accordo precursore degli Accordi
 contemplati precedentemente all’entrata in vigore dell’Accordo OMC, continuano
-398
+468
 
 Acc. istituente l’OMC
 
 0.632.20
 
 ad applicarsi le relative norme e procedure di risoluzione delle controversie in vigore
-immediatamente prima della data di entrata in vigore dell’Accordo OMC244.
+immediatamente prima della data di entrata in vigore dell’Accordo OMC302.
 12. In deroga alle disposizioni del paragrafo 11, qualora un paese in via di sviluppo
 Membro sporga un reclamo basato su uno degli Accordi contemplati nei confronti di
 un paese sviluppato Membro, la Parte che sporge il reclamo ha diritto ad appellarsi,
@@ -19778,7 +23436,7 @@ Consultazioni
 l’efficacia delle procedure di consultazione utilizzate dai Membri.
 2. Ciascun Membro si impegna a considerare favorevolmente le osservazioni proposte da un altro Membro in relazione alle misure che incidono sul funzionamento di
 un Accordo contemplato prese nel territorio del primo Membro e ad offrire adeguate
-occasioni di consultazione in proposito245.
+occasioni di consultazione in proposito303.
 3. Quando viene presentata una richiesta di consultazioni ai sensi di un Accordo
 contemplato, il Membro al quale viene presentata tale richiesta vi risponde, salvo
 reciproco accordo in senso diverso, entro dieci giorni dalla data del suo ricevimento
@@ -19792,23 +23450,21 @@ consultazioni è presentata per iscritto ed illustra i motivi della richiesta, i
 l’indicazione precisa delle misure in questione e della base giuridica del reclamo.
 5. Nel corso delle consultazioni avviate in conformità delle disposizioni di un
 Accordo contemplato, prima di ricorrere a ulteriori iniziative previste dalla presente
+Intesa, i Membri dovrebbero cercare di trovare una soluzione soddisfacente alla questione.
+302
 
-244
-
-Il presente paragrafo si applica anche alle controversie per le quali non sono state ancora
+Il presente par. si applica anche alle controversie per le quali non sono state ancora
 approvate o pienamente applicate le relazioni dei panel.
-245 In caso di divergenza tra le disposizioni di un altro Accordo contemplato relative alle
-misure adottate da amministrazioni o da autorità regionali o locali sul territorio di un
-Membro e quelle del presente paragrafo, prevalgono le disposizioni dell’altro Accordo
-contemplato in questione.
+303 In caso di divergenza tra le disposizioni di un altro Acc. contemplato relative alle misure
+adottate da amministrazioni o da autorità regionali o locali sul territorio di un Membro e
+quelle del presente par., prevalgono le disposizioni dell’altro Acc. contemplato in questione.
 
-399
+469
 
 0.632.20
 
 Tariffe doganali
 
-Intesa, i Membri dovrebbero cercare di trovare una soluzione soddisfacente alla questione.
 6. Le consultazioni sono riservate e lasciano impregiudicati i diritti di ogni Membro
 in eventuali procedure successive.
 7. Qualora le consultazioni non permettano di risolvere una controversia entro sessanta giorni dalla data di ricevimento della richiesta di consultazioni, la Parte che ha
@@ -19825,37 +23481,37 @@ Parte che ha sporto reclamo può chiedere la costituzione di un panel.
 11. Ogniqualvolta un Membro diverso dai Membri impegnati nelle consultazioni
 ritenga di avere un interesse commerciale sostanziale nelle consultazioni in corso ai
 sensi dell’articolo XXII, paragrafo 1 del GATT 1994, dell’articolo XXII, paragrafo 1
-del GATS o delle disposizioni corrispondenti di altri Accordi contemplati246, il suddetto membro può notificare ai Membri impegnati nelle consultazioni e al DSB,
+del GATS o delle disposizioni corrispondenti di altri Accordi contemplati304, il suddetto membro può notificare ai Membri impegnati nelle consultazioni e al DSB,
 entro dieci giorni dalla data in cui è stata fatta circolare la richiesta di consultazioni
 ai sensi di tale articolo, il suo desiderio di essere ammesso a partecipare alle consultazioni. Il suddetto Membro è ammesso a partecipare alle consultazioni, a condizione che il Membro al quale è stata presentata la richiesta di consultazioni ammetta
 la fondatezza dell’interesse sostanziale rivendicato. In questo caso, i Membri in questione ne informano il DSB. Qualora la richiesta di essere ammesso a partecipare
+alle consultazioni non sia accettata, il Membro che ha presentato tale richiesta ha
+facoltà di richiedere consultazioni ai sensi dell’articolo XXII, paragrafo 1 o dell’articolo XXIII, paragrafo 1 del GATT 1994, dell’articolo XXII, paragrafo 1 o dell’arti-
 
-246
+304
 
-400
+470
 
 Si riportano in appresso le disposizioni corrispondenti in materia di consultazioni degli
-Accordi contemplati: Accordo sull’agricoltura, articolo 19; Accordo sull’applicazione
-delle misure sanitarie e fitosanitarie, articolo 11, paragrafo 1; Accordo sui tessili e
-sull’abbigliamento, articolo 8, paragrafo 4; Accordo sugli ostacoli tecnici agli scambi,
-articolo 14, paragrafo 1; Accordo sulle misure relative agli investimenti che incidono
-sugli scambi commerciali, articolo 8; Accordo relativo all’applicazione dell’articolo VI
-del GATT 1994, articolo 17, paragrafo 2; Accordo relativo all’applicazione
-dell’articolo VII del GATT 1994, articolo 19, paragrafo 2; Accordo sulle ispezioni
-pre-imbarco, articolo 7; Accordo relativo alle regole in materia d’origine, articolo 7;
-Accordo relativo alle procedure in materia di licenze d’importazione, articolo 6; Accordo
-sulle sovvenzioni e sulle misure compensative, articolo 30; Accordo sulle misure di
-salvaguardia, articolo 14; Accordo sugli aspetti dei diritti di proprietà intellettuale
-attinenti al commercio, articolo 64.1; nonché tutte le disposizioni in materia di
-consultazioni corrispondenti degli Accordi commerciali plurilaterali determinate dagli
-organi competenti di ciascun Accordo e notificate al DSB.
+Acc. contemplati: Acc. sull’agricoltura, art. 19; Acc. sull’applicazione
+delle misure sanitarie e fitosanitarie, art. 11, par. 1; Acc. sui tessili e sull’abbigliamento,
+art. 8, par. 4; Acc. sugli ostacoli tecnici agli scambi,
+art. 14, par. 1; Acc. sulle misure relative agli investimenti che incidono
+sugli scambi commerciali, art. 8; Acc. relativo all’applicazione dell’art. VI del GATT
+1994, art. 17, par. 2; Acc. relativo all’applicazione dell’art. VII del GATT 1994, art. 19,
+par. 2; Acc. sulle ispezioni pre-imbarco, art. 7; Acc. relativo alle regole in materia
+d’origine, art. 7; Acc. relativo alle procedure in materia di licenze d’importazione, art. 6;
+Acc. sulle sovvenzioni e sulle misure compensative, art. 30; Acc. sulle misure di
+salvaguardia, art. 14; Acc. sugli aspetti dei diritti di proprietà intellettuale
+attinenti al commercio, art. 64.1; nonché tutte le disposizioni in materia di
+consultazioni corrispondenti degli Acc. commerciali plurilaterali determinate dagli
+organi competenti di ciascun Acc. e notificate al DSB.
 
 Acc. istituente l’OMC
 
 0.632.20
 
-alle consultazioni non sia accettata, il Membro che ha presentato tale richiesta ha
-facoltà di richiedere consultazioni ai sensi dell’articolo XXII, paragrafo 1 o dell’articolo XXIII, paragrafo 1 del GATT 1994, dell’articolo XXII, paragrafo 1 o dell’articolo XXIII, paragrafo 1 del GATS, o delle disposizioni corrispondenti degli altri
+colo XXIII, paragrafo 1 del GATS, o delle disposizioni corrispondenti degli altri
 Accordi contemplati.
 Art. 5
 
@@ -19883,23 +23539,30 @@ buoni uffici, di conciliazione o di mediazione possono continuare mentre procedo
 i lavori del panel.
 6. Il Direttore generale, operando d’ufficio, può offrire i suoi buoni uffici o svolgere
 opera di conciliazione o di mediazione per assistere i Membri nel risolvere una controversia.
-
-401
-
-0.632.20
 Art. 6
-
-Tariffe doganali
 
 Costituzione dei panel
 
 1. A richiesta della Parte che ha sporto reclamo, si costituisce un panel al più tardi
 alla riunione del DSB successiva a quella in cui la richiesta compare per la prima
 volta all’ordine del giorno del DSB, a meno che in tale riunione il DSB decida
-all’unanimità di non costituire un panel247.
+all’unanimità di non costituire un panel305.
 2. La richiesta di costituzione di un panel viene presentata per iscritto e deve indicare se si sono svolte consultazioni, individuare le specifiche misure in questione e
 contenere una breve sintesi della base giuridica del reclamo sufficiente a illustrare
 chiaramente il problema. Qualora il richiedente chieda la costituzione di un panel
+
+305
+
+A richiesta della Parte che presenta reclamo, si convoca un’apposita riunione del DSB
+entro quindici giorni dalla richiesta, a condizione che sia dato un preavviso della riunione
+di almeno dieci giorni.
+
+471
+
+0.632.20
+
+Tariffe doganali
+
 con un mandato diverso dal mandato tipo, la richiesta scritta comprende il testo del
 mandato speciale proposto.
 Art. 7
@@ -19927,31 +23590,32 @@ Composizione del panel
 1. I panel sono composti di persone qualificate, appartenenti o meno a una pubblica
 amministrazione, comprese persone che hanno già fatto parte di un panel o hanno
 presentato un caso a un panel, che sono state rappresentanti di un Membro o di una
-Parte contraente del GATT 1947248 o rappresentanti presso il Consiglio o il Comitato di un Accordo contemplato o dell’accordo che lo ha preceduto, o presso il
+Parte contraente del GATT 1947306 o rappresentanti presso il Consiglio o il Comitato di un Accordo contemplato o dell’accordo che lo ha preceduto, o presso il
 Segretariato, che hanno insegnato o pubblicato lavori nel settore del diritto commerciale internazionale o della politica commerciale internazionale, o che hanno lavorato in qualità di responsabili della politica commerciale di un Membro.
-
-247
-
-A richiesta della Parte che presenta reclamo, si convoca un’apposita riunione del DSB
-entro quindici giorni dalla richiesta, a condizione che sia dato un preavviso della riunione
-di almeno dieci giorni.
-248 RS 0.632.21
-
-402
-
-Acc. istituente l’OMC
-
-0.632.20
-
 2. I membri dei panel andrebbero selezionati in modo da garantire la loro indipendenza, una provenienza e una preparazione abbastanza diverse e una vasta gamma di
 esperienze.
-3. I cittadini dei Membri i cui governi249 sono parti della controversia o terzi ai sensi
+3. I cittadini dei Membri i cui governi307 sono parti della controversia o terzi ai sensi
 della definizione dell’articolo 10, paragrafo 2 non fanno parte del panel competente
 per quella controversia, salvo diversi accordi tra le Parti della controversia.
 4. Per facilitare la scelta dei partecipanti ai panel, il Segretariato tiene un elenco
 indicativo di persone appartenenti o meno a pubbliche amministrazioni in possesso
 delle qualifiche definite al paragrafo 1, dal quale si possono attingere i membri dei
 panel a seconda delle necessità. Detto elenco comprende il registro delle persone
+
+306
+307
+
+472
+
+RS 0.632.21
+Nel caso in cui unioni doganali o mercati comuni sono Parti di una controversia, la
+presente disposizione si applica ai cittadini di tutti i paesi membri di tali unioni doganali o
+mercati comuni.
+
+Acc. istituente l’OMC
+
+0.632.20
+
 non appartenenti a pubbliche amministrazioni istituito il 30 novembre 1984 (BISD
 31S/9), nonché gli altri registri ed elenchi indicativi istituiti ai sensi di uno degli Accordi contemplati e riprende i nomi delle persone figuranti in tali registri ed elenchi
 indicativi al momento dell’entrata in vigore dell’Accordo OMC. I Membri possono
@@ -19976,19 +23640,6 @@ della composizione del panel così costituito entro dieci giorni dalla data in c
 Presidente ha ricevuto la suddetta richiesta.
 8. I Membri si impegnano, in linea generale, a consentire ai loro funzionari di fare
 parte dei panel.
-
-249
-
-Nel caso in cui unioni doganali o mercati comuni sono Parti di una controversia, la
-presente disposizione si applica ai cittadini di tutti i paesi membri di tali unioni doganali o
-mercati comuni.
-
-403
-
-0.632.20
-
-Tariffe doganali
-
 9. I partecipanti ai panel operano a titolo personale, e non come rappresentanti di
 pubbliche amministrazioni, né di qualsiasi organizzazione. I Membri pertanto non
 impartiscono loro istruzioni, né cercano di influenzarli a livello personale per quanto
@@ -20003,6 +23654,13 @@ Procedure per i reclami multipli
 
 1. Quando più di un Membro chiede la costituzione di un panel in relazione alla
 stessa questione, si può costituire un unico panel per esaminare questi reclami
+
+473
+
+0.632.20
+
+Tariffe doganali
+
 tenendo conto dei diritti di tutti i Membri interessati. Ogniqualvolta possibile, si
 dovrebbe istituire un singolo panel per esaminare tali reclami.
 2. Il singolo panel organizza la sua analisi e presenta le sue constatazioni al DSB in
@@ -20031,12 +23689,6 @@ riunione del panel.
 4. Se un terzo ritiene che una misura già oggetto di un procedimento del panel
 annulli o pregiudichi i benefici che le derivano da un Accordo contemplato, quel
 Membro può fare ricorso alle normali procedure di risoluzione delle controversie
-404
-
-Acc. istituente l’OMC
-
-0.632.20
-
 previste dalla presente Intesa. Di tale controversia viene investito, per quanto possibile, il panel originale.
 Art. 11
 
@@ -20048,7 +23700,14 @@ compresa una valutazione oggettiva dei fatti in questione, dell’applicabilità
 Accordi contemplati pertinenti e della compatibilità con tali Accordi, e procedere
 alle ulteriori constatazioni che possono aiutare il DSB a formulare le raccomandazioni o le decisioni previste negli Accordi contemplati. I panel dovrebbero procedere
 a regolari consultazioni con le Parti della controversia e offrire loro adeguate occasioni per elaborare una soluzione reciprocamente soddisfacente.
+
+474
+
+Acc. istituente l’OMC
+
 Art. 12
+
+0.632.20
 
 Procedure dei panel
 
@@ -20067,15 +23726,7 @@ di cui al paragrafo 3 e previa consultazione con le Parti della controversia, ch
 Parti devono presentare le loro comunicazioni simultaneamente. Quando è previsto
 che le prime comunicazioni debbano essere presentate in successione, il panel stabilisce un termine preciso entro il quale deve ricevere la comunicazione della Parte
 chiamata a rispondere. Le comunicazioni scritte successive sono presentate simultaneamente.
-7. Quando le Parti della controversia non sono riuscite a trovare una soluzione reciprocamente soddisfacente, il panel presenta le sue constatazioni sotto forma di relazione scritta al DSB. In questi casi, la relazione di un panel espone le sue constata-
-
-405
-
-0.632.20
-
-Tariffe doganali
-
-zioni sui fatti, sull’applicabilità delle disposizioni pertinenti e sulla logica cui si ispirano le sue constatazioni ed eventuali raccomandazioni. Quando si è trovata una
+7. Quando le Parti della controversia non sono riuscite a trovare una soluzione reciprocamente soddisfacente, il panel presenta le sue constatazioni sotto forma di relazione scritta al DSB. In questi casi, la relazione di un panel espone le sue constatazioni sui fatti, sull’applicabilità delle disposizioni pertinenti e sulla logica cui si ispirano le sue constatazioni ed eventuali raccomandazioni. Quando si è trovata una
 soluzione della questione tra le Parti della controversia, la relazione del panel si
 limita ad una breve descrizione del caso e all’indicazione che si è trovata una soluzione.
 8. Per rendere le procedure più efficienti, il periodo nel corso del quale il panel
@@ -20084,6 +23735,13 @@ merci deperibili, il panel cerca di presentare la sua relazione alle Parti della
 9. Qualora il panel ritenga di non poter presentare la sua relazione entro sei mesi, o
 entro tre mesi nei casi urgenti, informa per iscritto il DSB dei motivi del ritardo,
 indicando nel contempo il termine entro il quale prevede di poterlo fare. In nessun
+
+475
+
+0.632.20
+
+Tariffe doganali
+
 caso il periodo compreso tra la costituzione del panel e la presentazione della relazione ai Membri deve superare i nove mesi.
 10. Nel contesto delle consultazioni relative a una misura adottata da un paese in via
 di sviluppo Membro, le Parti possono concordare di prorogare i periodi di cui all’articolo 4, paragrafi 7 e 8. Se, una volta trascorso il periodo in questione, le Parti
@@ -20108,12 +23766,6 @@ Diritto di chiedere informazioni
 1. Ciascun panel ha diritto di chiedere informazioni e consulenze tecniche a qualunque persona o organismo ritenga opportuno. Prima di chiedere tali informazioni o
 consulenze a qualsiasi persona o organismo sottoposto alla giurisdizione di un
 Membro, tuttavia, un panel ne informa le autorità di quel Membro. Un Membro
-406
-
-Acc. istituente l’OMC
-
-0.632.20
-
 dovrebbe rispondere in modo tempestivo ed esauriente ad ogni siffatta richiesta di
 informazioni di un panel che quest’ultimo ritenga necessaria e opportuna. Le informazioni riservate fornite non sono divulgate senza autorizzazione formale della persona, dell’organismo o delle autorità del Membro che le ha fornite.
 2. I panel possono chiedere informazioni a qualsiasi fonte pertinente e possono consultare esperti per chiedere loro un’opinione su determinati aspetti della questione.
@@ -20121,7 +23773,14 @@ Per quanto riguarda un aspetto fattuale relativo a una questione scientifica o t
 d’altro genere sollevata da una Parte di una controversia, un panel può richiedere
 una relazione di consulenza scritta a un gruppo di studio di esperti. Le norme per la
 costituzione di tali gruppi e le loro procedure sono illustrate nell’Appendice 4.
+
+476
+
+Acc. istituente l’OMC
+
 Art. 14
+
+0.632.20
 
 Riservatezza
 
@@ -20152,13 +23811,6 @@ Adozione delle relazioni dei panel
 1. Al fine di dare ai Membri il tempo sufficiente per valutare le relazioni dei panel,
 tali relazioni vengono sottoposte all’adozione del DSB solo dopo venti giorni dalla
 data in cui sono state distribuite ai Membri.
-
-407
-
-0.632.20
-
-Tariffe doganali
-
 2. I Membri che hanno obiezioni a una relazione di un panel espongono per iscritto
 le motivazioni delle loro obiezioni, che vengono fatte circolare almeno dieci giorni
 prima della riunione del DSB in cui dev’essere esaminata la relazione del panel.
@@ -20166,7 +23818,20 @@ prima della riunione del DSB in cui dev’essere esaminata la relazione del pane
 della relazione del panel da parte del DSB, e le loro opinioni vengono debitamente
 registrate.
 4. Entro sessanta giorni dalla data in cui la relazione di un panel è stata distribuita ai
-Membri, tale relazione viene adottata nel corso di una riunione del DSB250, a meno
+Membri, tale relazione viene adottata nel corso di una riunione del DSB308, a meno
+
+308
+
+Qualora entro questo periodo non sia in programma una riunione del DSB in una data che
+consenta di soddisfare i requisiti dell’art. 16, par. 1 e 4, si tiene a questo scopo
+un’apposita riunione del DSB.
+
+477
+
+0.632.20
+
+Tariffe doganali
+
 che una Parte della controversia notifichi formalmente al DSB la sua decisione di
 presentare appello o che il DSB decida all’unanimità di non adottare la relazione. Se
 una Parte ha notificato la sua decisione di presentare appello, la relazione del panel
@@ -20195,19 +23860,6 @@ parte dell’Organo d’appello sono a disposizione in qualsiasi momento e con u
 breve preavviso e si tengono al corrente delle attività in materia di risoluzione delle
 controversie e delle altre attività pertinenti dell’OMC. Esse non partecipano
 all’esame di controversie suscettibili di creare conflitti di interessi diretti o indiretti.
-
-250
-
-408
-
-Qualora entro questo periodo non sia in programma una riunione del DSB in una data che
-consenta di soddisfare i requisiti dell’articolo 16, paragrafi 1 e 4, si tiene a questo scopo
-un’apposita riunione del DSB.
-
-Acc. istituente l’OMC
-
-0.632.20
-
 4. Solo le Parti di una controversia, e non i terzi, possono appellarsi contro la relazione di un panel. I terzi che hanno notificato al DSB un interesse sostanziale in una
 questione ai sensi dell’articolo 10, paragrafo 2 possono presentare comunicazioni
 scritte all’Organo d’appello, e può essere loro offerta la possibilità di esporre a tale
@@ -20219,6 +23871,13 @@ delle disposizioni dell’articolo 4, paragrafo 9. Qualora l’Organo d’appell
 non poter presentare la sua relazione entro sessanta giorni, informa per iscritto il
 DSB dei motivi del ritardo, indicando nel contempo il termine entro il quale prevede
 di poterlo fare. In nessun caso le procedure superano i novanta giorni.
+
+478
+
+Acc. istituente l’OMC
+
+0.632.20
+
 6. Un appello si limita alle questioni giuridiche contemplate nella relazione del
 panel e alle interpretazioni giuridiche sviluppate dal panel.
 7. L’Organo d’appello è dotato dell’opportuno sostegno amministrativo e giuridico
@@ -20242,14 +23901,7 @@ conclusioni giuridiche del panel.
 Adozione delle relazioni dell’Organo d’appello
 14. Una relazione dell’Organo d’appello viene adottata dal DSB e accettata incondizionatamente dalle Parti della controversia a meno che il DSB decida all’unanimità
 di non adottare la relazione dell’Organo d’appello entro il termine di trenta giorni da
-
-409
-
-0.632.20
-
-Tariffe doganali
-
-quando è stata distribuita ai Membri251. Tale procedura di adozione lascia impregiudicato il diritto dei Membri di esprimere le loro opinioni su una relazione dell’Organo d’appello.
+quando è stata distribuita ai Membri309. Tale procedura di adozione lascia impregiudicato il diritto dei Membri di esprimere le loro opinioni su una relazione dell’Organo d’appello.
 Art. 18
 
 Comunicazioni con il panel o con l’Organo d’appello
@@ -20262,13 +23914,25 @@ Nessun elemento della presente Intesa impedisce a una Parte di una controversia 
 rendere pubbliche dichiarazioni relative alla propria posizione. I Membri trattano
 come informazioni riservate le informazioni fornite al panel o all’Organo d’appello
 da un altro Membro e così designate da tale Membro. Una Parte di una controversia
+
+309
+
+Qualora in questo periodo non sia in programma una riunione del DSB, si tiene a questo
+scopo un’apposita riunione del DSB.
+
+479
+
+0.632.20
+
+Tariffe doganali
+
 fornisce inoltre, a richiesta di un Membro, una sintesi non riservata delle informazioni contenute nelle sue comunicazioni scritte che può essere divulgata.
 Art. 19
 
 Raccomandazioni dei panel e dell’Organo d’appello
 
 1. Qualora un panel o l’Organo d’appello giunga alla conclusione che una misura è
-incompatibile con un Accordo contemplato, esso raccomanda che il Membro interessato252 renda tale misura conforme all’Accordo253. Oltre a formulare le proprie
+incompatibile con un Accordo contemplato, esso raccomanda che il Membro interessato310 renda tale misura conforme all’Accordo311. Oltre a formulare le proprie
 raccomandazioni, il panel o l’Organo d’appello può suggerire i modi in cui il Membro interessato potrebbe ottemperare a tali raccomandazioni.
 2. Conformemente all’articolo 3, paragrafo 2, nelle loro constatazioni e raccomandazioni il panel e l’Organo d’appello non possono ampliare né ridurre i diritti e gli
 obblighi previsti dagli Accordi contemplati.
@@ -20283,23 +23947,7 @@ se non viene presentato appello alla relazione del panel, o i dodici mesi in cas
 appello. Qualora il panel o l’Organo d’appello abbiano preso disposizioni, conformemente all’articolo 12, paragrafo 9 o all’articolo 17, paragrafo 5, per prorogare i
 termini per la presentazione delle rispettive relazioni, si aggiunge ai termini di cui
 sopra un periodo corrispondente a tali proroghe.
-
-251
-
-Qualora in questo periodo non sia in programma una riunione del DSB, si tiene a questo
-scopo un’apposita riunione del DSB.
-252 Per «Membro interessato» si intende la Parte della controversia cui sono indirizzate le
-raccomandazioni del panel o dell’Organo d’appello.
-253 Per quanto riguarda le raccomandazioni relative a casi che non comportano una
-violazione del GATT 1994 o di altri Accordi contemplati, cfr. articolo 26.
-
-410
-
-Acc. istituente l’OMC
-
 Art. 21
-
-0.632.20
 
 Verifica dell’applicazione delle raccomandazioni e delle decisioni
 
@@ -20308,11 +23956,27 @@ Membri è essenziale che le raccomandazioni e le decisioni del DSB siano prontam
 2. Si dovrebbe prestare particolare attenzione alle questioni che toccano gli interessi
 dei paesi in via di sviluppo Membri, per quanto riguarda le misure che sono state
 oggetto delle procedure di risoluzione delle controversie.
-3. Nel corso di una riunione del DSB da tenersi entro trenta giorni254 dalla data di
+3. Nel corso di una riunione del DSB da tenersi entro trenta giorni312 dalla data di
 adozione della relazione di un panel o dell’Organo d’appello, il Membro interessato
 informa il DSB delle sue intenzioni per quanto riguarda l’applicazione delle raccomandazioni e delle decisioni del DSB. Qualora non gli sia possibile ottemperare
 immediatamente a tali raccomandazioni e decisioni, il Membro interessato può farlo
 entro un periodo ragionevole. Tale periodo ragionevole è:
+
+310
+
+Per «Membro interessato» si intende la Parte della controversia cui sono indirizzate le
+raccomandazioni del panel o dell’Organo d’appello.
+311 Per quanto riguarda le raccomandazioni relative a casi che non comportano una
+violazione del GATT 1994 o di altri Acc. contemplati, cfr. art. 26.
+312 Qualora in questo periodo non sia in programma una riunione del DSB, si tiene a questo
+scopo un’apposita riunione del DSB.
+
+480
+
+Acc. istituente l’OMC
+
+0.632.20
+
 a)
 
 il periodo proposto dal Membro interessato, a condizione che detto periodo
@@ -20327,8 +23991,8 @@ decisioni, oppure, in assenza di tale accordo,
 c)
 
 un periodo stabilito tramite un arbitrato vincolante entro novanta giorni dalla
-data di adozione delle raccomandazioni o delle decisioni255. In tale arbitrato,
-l’arbitro256 dovrebbe attenersi al criterio che un periodo ragionevole per
+data di adozione delle raccomandazioni o delle decisioni313. In tale arbitrato,
+l’arbitro314 dovrebbe attenersi al criterio che un periodo ragionevole per
 applicare le raccomandazioni o le decisioni di un panel o dell’Organo
 d’appello non dovrebbe superare i quindici mesi dalla data di adozione della
 relazione di un panel o dell’Organo d’appello. Tale periodo, comunque, può
@@ -20344,22 +24008,6 @@ periodo corrispondente a tali proroghe, a condizione che il periodo complessivo 
 superi i diciotto mesi, a meno che le Parti della controversia concordino che esistono
 circostanze eccezionali.
 5. In caso di disaccordo sull’esistenza o sulla compatibilità con un Accordo contemplato delle misure prese per ottemperare alle raccomandazioni e alle decisioni, tale
-
-254
-
-Qualora in questo periodo non sia in programma una riunione del DSB, si tiene a questo
-scopo un’apposita riunione del DSB.
-255 Qualora le Parti non riescano a concordare un arbitro entro dieci giorni da quando la
-questione è stata sottoposta ad arbitrato, l’arbitro viene designato dal Direttore generale,
-entro dieci giorni, previa consultazione delle Parti.
-256 L’espressione «arbitro» può riferirsi a una o più persone.
-
-411
-
-0.632.20
-
-Tariffe doganali
-
 controversia si risolve facendo ricorso alle presenti procedure di risoluzione delle
 controversie, ricorrendo anche, ove possibile, al panel originale. Il panel rende pubblica la sua relazione entro novanta giorni dalla data in cui è stato investito della
 questione. Qualora il panel ritenga che non gli è possibile presentare la sua relazione
@@ -20374,6 +24022,20 @@ ragionevole conformemente al paragrafo 3 e rimane all’ordine del giorno del DS
 finché non è risolta. Almeno dieci giorni prima di ogni riunione di questo tipo del
 DSB, il Membro interessato presenta al DSB una relazione di aggiornamento scritta
 sui suoi progressi nell’applicazione delle raccomandazioni o delle decisioni.
+
+313
+
+Qualora le Parti non riescano a concordare un arbitro entro dieci giorni da quando la
+questione è stata sottoposta ad arbitrato, l’arbitro viene designato dal Direttore generale,
+entro dieci giorni, previa consultazione delle Parti.
+314 L’espressione «arbitro» può riferirsi a una o più persone.
+
+481
+
+0.632.20
+
+Tariffe doganali
+
 7. Qualora la questione sia stata sollevata da un paese in via di sviluppo Membro, il
 DSB esamina quali ulteriori iniziative adeguate alle circostanze esso potrebbe prendere.
 8. Qualora il caso sia stato sollevato da un paese in via di sviluppo Membro, nel
@@ -20399,18 +24061,8 @@ non sia stata convenuta una compensazione reciprocamente accettabile, qualsiasi
 Parte abbia invocato le procedure di risoluzione delle controversie può chiedere al
 DSB l’autorizzazione a sospendere l’applicazione di concessioni o altri obblighi
 derivanti dagli Accordi contemplati nei confronti del Membro interessato.
-
-412
-
-Acc. istituente l’OMC
-
-0.632.20
-
 3. Nel considerare quali concessioni o altri obblighi sospendere, la Parte che sporge
 reclamo applica i principi e le procedure seguenti:
-
-257
-
 a)
 
 il principio generale è che la Parte che sporge reclamo dovrebbe in primo
@@ -20436,10 +24088,21 @@ concessioni o altri obblighi derivanti da un altro Accordo contemplato;
 d)
 
 nell’applicazione dei principi di cui sopra, la Parte in questione tiene conto:
-i) degli scambi nel settore o nel quadro dell’Accordo in relazione al quale
+
+482
+
+Acc. istituente l’OMC
+
+i)
+
+ii)
+
+0.632.20
+
+degli scambi nel settore o nel quadro dell’Accordo in relazione al quale
 il panel o l’Organo d’appello hanno rilevato una violazione o altre forme di annullamento o pregiudizio dei benefici, e dell’importanza di tali
 scambi per detta Parte;
-ii) degli elementi economici più generali legati all’annullamento o al pregiudizio dei benefici e delle più generali conseguenze economiche della
+degli elementi economici più generali legati all’annullamento o al pregiudizio dei benefici e delle più generali conseguenze economiche della
 sospensione delle concessioni o di altri obblighi;
 
 e)
@@ -20455,19 +24118,12 @@ ai fini del presente paragrafo, per «settore» si intende:
 i) per quanto riguarda le merci, tutte le merci;
 ii) per quanto riguarda i servizi, un settore principale quale individuato
 nella «Classificazione dei settori dei servizi» aggiornata che specifica
-tali settori257;
+tali settori315;
 iii) per quanto riguarda i diritti di proprietà intellettuale attinenti al commercio, ciascuna delle categorie dei diritti di proprietà intellettuale di
 cui alle Sezioni 1, 2, 3, 4, 5, 6 o 7 della Parte II, o degli obblighi di cui
 alle Parti III o IV dell’Accordo TRIPS.
 
-Nell’elenco del documento MTN.GNS/W/120 figurano undici settori.
-
-413
-
-0.632.20
 g)
-
-Tariffe doganali
 
 ai fini del presente paragrafo, per «Accordo» si intende:
 i) per quanto riguarda le merci, gli Accordi figuranti nell’Allegato 1A
@@ -20485,8 +24141,18 @@ scadenza del periodo ragionevole a meno che il DSB decida all’unanimità di re
 paragrafo 3 nei casi in cui una Parte che ha sporto reclamo ha chiesto di essere
 autorizzata a sospendere concessioni o altri obblighi conformemente al paragrafo 3,
 lettera b) o c), la questione è sottoposta ad arbitrato. Tale arbitrato è svolto dal panel
-originale, se i suoi membri sono disponibili, o da un arbitro258 designato dal Direttore generale e si conclude entro sessanta giorni dalla scadenza del periodo ragionevole. Nel corso dell’arbitrato non si sospendono concessioni o altri obblighi.
-7. L’arbitro259 che opera ai sensi del paragrafo 6 non esamina la natura delle concessioni o degli altri obblighi oggetto della sospensione, ma stabilisce se il livello di
+315
+
+Nell’elenco del documento MTN.GNS/W/120 figurano undici settori.
+
+483
+
+0.632.20
+
+Tariffe doganali
+
+originale, se i suoi membri sono disponibili, o da un arbitro316 designato dal Direttore generale e si conclude entro sessanta giorni dalla scadenza del periodo ragionevole. Nel corso dell’arbitrato non si sospendono concessioni o altri obblighi.
+7. L’arbitro317 che opera ai sensi del paragrafo 6 non esamina la natura delle concessioni o degli altri obblighi oggetto della sospensione, ma stabilisce se il livello di
 tale sospensione è equivalente al livello di annullamento o pregiudizio dei benefici.
 L’arbitro può inoltre stabilire se la sospensione di concessioni o di altri obblighi
 proposta è consentita dall’Accordo contemplato. Tuttavia, se la questione sottoposta
@@ -20500,20 +24166,6 @@ richiesta.
 8. La sospensione di concessioni o altri obblighi è provvisoria e si applica soltanto
 finché non viene abolita la misura giudicata incompatibile con un Accordo contemplato o finché il Membro che deve applicare le raccomandazioni o le decisioni non
 trova una soluzione all’annullamento o al pregiudizio dei benefici, o finché non si
-
-258
-259
-
-414
-
-L’espressione «arbitro» può riferirsi a una o più persone.
-L’espressione «arbitro» può riferirsi a una o più persone o ai membri del panel originale
-qualora quest’ultimo funga da arbitro.
-
-Acc. istituente l’OMC
-
-0.632.20
-
 trova una soluzione reciprocamente soddisfacente. Conformemente all’articolo 21,
 paragrafo 6, il DSB continua a tenere sotto controllo l’applicazione delle raccomandazioni o delle decisioni adottate, anche nei casi in cui è stata fornita una compensazione o sono stati sospesi concessioni o altri obblighi ma non sono state applicate le
 raccomandazioni per rendere una misura conforme agli Accordi contemplati.
@@ -20524,8 +24176,25 @@ Accordo contemplato, il Membro responsabile adotta le misure ragionevoli in suo
 potere affinché tale disposizione sia rispettata. Nei casi in cui non è stato possibile
 garantire il rispetto di tali disposizioni, si applicano le disposizioni degli Accordi
 contemplati e della presente Intesa relative alla compensazione e alla sospensione di
-concessioni o altri obblighi260.
+concessioni o altri obblighi318.
+
+316
+317
+
+L’espressione «arbitro» può riferirsi a una o più persone.
+L’espressione «arbitro» può riferirsi a una o più persone o ai membri del panel originale
+qualora quest’ultimo funga da arbitro.
+318 Qualora le disposizioni di un Acc. contemplato relative a misure prese da amministrazioni
+o da autorità regionali o locali sul territorio di un Membro contengano disposizioni
+diverse dalle disposizioni del presente par., prevalgono le disposizioni dell’Acc. contemplato in questione.
+
+484
+
+Acc. istituente l’OMC
+
 Art. 23
+
+0.632.20
 
 Consolidamento del sistema multilaterale
 
@@ -20534,9 +24203,6 @@ annullamento o pregiudizio dei benefici previsti dagli Accordi contemplati o per
 impedimento al conseguimento di un obiettivo degli Accordi contemplati, i Membri
 utilizzano e rispettano le norme e procedure della presente Intesa.
 2. In tali casi, i Membri:
-
-260
-
 a)
 
 non concludono che si è verificata una violazione, che sono stati annullati o
@@ -20556,16 +24222,7 @@ sospensione delle concessioni o di altri obblighi e per ottenere l’autorizzazi
 alla mancata applicazione delle raccomandazioni e delle decisioni entro il
 suddetto periodo ragionevole da parte del Membro interessato.
 
-Qualora le disposizioni di un Acc. contemplato relative a misure prese da amministrazioni
-o da autorità regionali o locali sul territorio di un Membro contengano disposizioni
-diverse dalle disposizioni del presente par., prevalgono le disposizioni dell’Acc. contemplato in questione.
-
-415
-
-0.632.20
 Art. 24
-
-Tariffe doganali
 
 Procedure speciali relative ai paesi meno avanzati Membri
 
@@ -20583,7 +24240,13 @@ delle consultazioni, il Direttore generale o il Presidente del DSB offrono, a ri
 di un paese meno avanzato Membro, i loro buoni uffici, la loro opera di conciliazione e mediazione per aiutare le Parti a risolvere la loro controversia, prima che
 venga presentata una richiesta di costituzione di un panel. Nel prestare tale assistenza, il Direttore generale o il Presidente del DSB possono consultare qualsiasi
 fonte che l’uno o l’altro ritenga opportuno consultare.
+
+485
+
+0.632.20
 Art. 25
+
+Tariffe doganali
 
 Arbitrato
 
@@ -20608,13 +24271,6 @@ Non violazione
 Quando a un Accordo contemplato sono applicabili le disposizioni dell’articolo
 XXIII, paragrafo 1, lettera b) del GATT 1994, un panel o l’Organo d’appello possono emettere decisioni e raccomandazioni solo nella misura in cui una Parte della
 controversia ritiene che un beneficio che le deriva direttamente o indirettamente
-
-416
-
-Acc. istituente l’OMC
-
-0.632.20
-
 dall’Accordo contemplato pertinente sia annullato o pregiudicato o che sia impedito
 il conseguimento di un obiettivo di quell’Accordo a causa dell’applicazione da parte
 di un Membro di una misura, contraria o meno alle disposizioni del suddetto Accordo. Se e nella misura in cui detta Parte ritiene e un panel o l’Organo d’appello stabilisce che un caso riguarda una misura che non è in conflitto con le disposizioni di un
@@ -20638,9 +24294,15 @@ c)
 in deroga alle disposizioni dell’articolo 21, l’arbitrato di cui all’articolo 21,
 paragrafo 3 può comprendere, a richiesta dell’una o dell’altra Parte, una
 determinazione del livello di benefici che sono stati annullati o pregiudicati e
+
+486
+
+Acc. istituente l’OMC
+
+0.632.20
+
 suggerire modi per trovare una soluzione reciprocamente soddisfacente, che
 non è vincolante per le Parti della controversia;
-
 d)
 
 in deroga alle disposizioni dell’articolo 22, paragrafo 1, la compensazione
@@ -20665,17 +24327,13 @@ la Parte che ha sporto reclamo presenta una giustificazione particolareggiata
 a sostegno di ciascun punto sollevato in relazione alle questioni contemplate
 dal presente paragrafo;
 
-417
-
-0.632.20
 b)
-
-Art. 27
-
-Tariffe doganali
 
 nei casi relativi alle questioni contemplate dal presente paragrafo, se un panel constata che determinati casi riguardano anche questioni relative alla risoluzione delle controversie diverse da quelle contemplate dal presente
 paragrafo, il panel presenta al DSB una relazione in cui affronta tali questioni e una relazione distinta sulle questioni contemplate dal presente paragrafo.
+
+Art. 27
+
 Compiti del Segretariato
 
 1. Il Segretariato ha il compito di assistere i panel, in particolare per quanto riguarda
@@ -20686,19 +24344,26 @@ risoluzione delle controversie. A tal fine, il Segretariato mette a disposizione
 qualsiasi paese in via di sviluppo Membro che ne faccia richiesta un esperto giuridico qualificato dei servizi di cooperazione tecnica dell’OMC. Tale esperto assiste il
 paese in via di sviluppo Membro in modo tale da garantire la costante imparzialità
 del Segretariato.
+
+487
+
+0.632.20
+
+Tariffe doganali
+
 3. Il Segretariato organizza speciali corsi di formazione per i Membri interessati
 sulle presenti procedure e prassi di risoluzione delle controversie, per consentire agli
 esperti dei Membri di acquisire una migliore preparazione in questo campo.
 
-418
-
-0.632.20
+488
 
 Acc. istituente l’OMC
 
-Appendice 1
+0.632.20
 
+Appendice 1
 Accordi contemplati dalla presente Intesa
+
 A) Accordo che istituisce l’Organizzazione Mondiale del Commercio
 B) Accordi commerciali multilaterali
 Allegato 1A:
@@ -20713,32 +24378,32 @@ Intesa sulle norme e sulle procedure che disciplinano la risoluzione
 delle controversie
 C) Accordi commerciali plurilaterali
 Allegato 4:Accordo sul commercio di aeromobili civili
-Accordo sugli appalti pubblici261
-Accordo internazionale sui prodotti lattiero-caseari262
-Accordo internazionale sulle carni bovine263
+Accordo sugli appalti pubblici319
+Accordo internazionale sui prodotti lattiero-caseari320
+Accordo internazionale sulle carni bovine321
 L’applicabilità della presente Intesa agli Accordi commerciali plurilaterali è soggetta
 all’adozione di una decisione delle Parti di ciascun Accordo che specifichi le condizioni di applicabilità dell’Intesa a quello specifico Accordo, compresa qualsiasi
 norma o procedura aggiuntiva o speciale da inserire nell’Appendice 2, nella forma
 notificata al DSB.
 
-261
-262
-263
+319
+320
+321
 
 RS 0.632.231.422
 RS 0.632.231.51
 RS 0.632.231.52
 
-419
+489
 
 0.632.20
 
 Tariffe doganali
 
 Appendice 2
+Norme e procedure speciali o aggiuntive contenute negli accordi
+contemplati
 
-Norme e procedure speciali o aggiuntive contenute
-negli accordi contemplati
 Accordo
 
 Norme e procedure
@@ -20755,11 +24420,7 @@ capoverso 4, articolo 5 capoversi 2, 4 e 6,
 articolo 6 capoversi 9, 10 e 11, articolo 8
 capoversi 1–12
 
-Accordo sugli ostacoli tecnici agli
-scambi
-
-articolo 14 capoversi 2–4, Allegato 2
-
+Accordo sugli ostacoli tecnici agli scambi articolo 14 capoversi 2–4, Allegato 2
 Accordo relativo all’applicazione
 dell’articolo VI del GATT 1994
 
@@ -20771,15 +24432,12 @@ dell’articolo VII del GATT 1994
 articolo 19 capoversi 3-5, Allegato II
 capoverso 2 lettera f e capoversi 3, 9 e 21
 
-Accordo sulle sovvenzioni e sulle
-misure compensative
-
-articolo 4 capoversi 2–12, articolo 6
+Accordo sulle sovvenzioni e sulle misure articolo 4 capoversi 2–12, articolo 6
+compensative
 capoverso 6, articolo 7 capoversi 2–10,
 articolo 8 capoverso 5, nota 35, articolo
 24 capoverso 4, articolo 27 capoverso 7,
 Allegato V
-
 Accordo generale sugli scambi di servizi articolo XXII capoverso 3 e articolo
 XXIII capoverso 3
 Allegato sui servizi finanziari
@@ -20790,23 +24448,24 @@ Allegato sui servizi di trasporto aereo
 
 capoverso 4
 
-Decisione relativa ad alcune procedure articoli 1–5
-di risoluzione delle controversie per
-quanto riguarda l’Accordo generale sugli
-scambi di servizi
+Decisione relativa ad alcune procedure di articoli 1–5
+risoluzione delle controversie per quanto
+riguarda l’Accordo generale sugli scambi
+di servizi
 L’elenco di norme e procedure della presente Appendice comprende disposizioni per
 le quali solo una parte della disposizione può essere pertinente in questo contesto.
 Eventuali norme o procedure aggiuntive o speciali degli Accordi commerciali plurilaterali determinate dagli organismi competenti di ciascun Accordo e notificate al
 DSB.
 
-420
+490
 
 Acc. istituente l’OMC
 
 0.632.20
-Appendice 3
 
+Appendice 3
 Procedure di lavoro
+
 1. Nei suoi lavori, il panel si attiene alle disposizioni pertinenti della presente Intesa.
 Si applicano inoltre le seguenti procedure di lavoro.
 2. Il panel si riunisce a porte chiuse. Le Parti della controversia, e le Parti interessate, presenziano alle riunioni solo su invito del panel a comparire dinanzi al panel.
@@ -20838,29 +24497,27 @@ scritta delle loro dichiarazioni orali.
 Inoltre le comunicazioni scritte di ciascuna Parte, comprese eventuali osservazioni
 sulla sezione descrittiva della relazione e le risposte alle domande formulate dal
 panel, sono messe a disposizione della controparte o delle controparti.
-11. Ogni procedura aggiuntiva specifica del panel.
-
-421
+491
 
 0.632.20
 
 Tariffe doganali
 
+11. Ogni procedura aggiuntiva specifica del panel.
 12. Calendario proposto per i lavori del panel:
 a)
 
-ricevimento delle prime comunicazioni scritte delle Parti:
+Ricevimento delle prime comunicazioni scritte delle Parti:
 1) Parte che ha sporto reclamo
-
-3–6 settimane
-
 2) Parte nei confronti della quale si è sporto reclamo
 
+3–6 settimane
 2–3 settimane
 
-data, ora e luogo della prima riunione di merito
-con le Parti; sessione con i terzi:
+b)
 
+data, ora e luogo della prima riunione di merito con le Parti;
+sessione con i terzi:
 1–2 settimane
 
 c)
@@ -20871,67 +24528,59 @@ ricevimento delle contestazioni scritte delle Parti:
 
 d)
 
-data, ora e luogo della seconda riunione di merito
-con le Parti:
-
-1–2 settimane
+data, ora e luogo della seconda riunione di merito con le Parti: 1–2 settimane
 
 e)
 
 invio alle Parti della sezione descrittiva della relazione:
 
-2–4 settimane
-
 f)
 
-ricevimento delle osservazioni delle Parti sulla
-sezione descrittiva della relazione:
-
+ricevimento delle osservazioni delle Parti sulla sezione descrittiva della relazione:
 2 settimana
 
-presentazione della relazione interinale,
-comprensiva di constatazioni e conclusioni, alle Parti:
+g)
 
+presentazione della relazione interinale, comprensiva di constatazioni e conclusioni, alle Parti:
 2–4 settimane
 
-termine entro il quale le Parti possono richiedere
-la revisione di una o più sezioni della relazione:
+h)
 
+termine entro il quale le Parti possono richiedere la revisione
+di una o più sezioni della relazione:
 1 settimane
 
-periodo di revisione da parte del panel,
-comprese eventuali ulteriori riunioni con le Parti:
+i)
 
+periodo di revisione da parte del panel, comprese eventuali
+ulteriori riunioni con le Parti:
 2 settimane
 
-presentazione della relazione finale alle Parti
-della controversia:
+j)
 
+presentazione della relazione finale alle Partidella controversia:
 2 settimane
+
+k)
 
 distribuzione ai Membri della relazione finale:
 
+2–4 settimane
+
 3 settimane
-
-b)
-
-g)
-h)
-i)
-j)
-k)
 
 Il calendario di cui sopra può essere modificato alla luce di sviluppi imprevisti. Se
 necessario si convocano ulteriori riunioni con le Parti.
 
-422
+492
 
 Acc. istituente l’OMC
 
 0.632.20
-Appendice 4
 
+Appendice 4
 Gruppi di studio di esperti
+
 Ai gruppi di studio di esperti istituiti conformemente alle disposizioni dell’articolo
 13, paragrafo 2 si applicano le norme e le procedure seguenti:
 1. I gruppi di studio di esperti operano sotto l’autorità del panel. I loro mandati e le
@@ -20961,18 +24610,19 @@ relazione al fine di raccogliere le loro osservazioni e di tenerne eventualmente
 nella relazione finale, che viene presentata anche alle Parti della controversia quando
 viene presentata al panel. La relazione finale del gruppo di studio di esperti ha unicamente valore consultivo.
 
-423
+493
 
 0.632.20
 
 Tariffe doganali
 
-Allegato 3
+Allegato 3322
 
 Meccanismo di esame
 delle politiche commerciali
 
 I Membri concordano quanto segue:
+
 A. Obiettivi
 i)
 
@@ -21000,6 +24650,19 @@ B. Trasparenza interna
 I Membri riconoscono il valore intrinseco, tanto per le economie dei Membri quanto
 per il sistema commerciale multilaterale, della trasparenza interna dei processi decisionali dei governi per quanto riguarda le questioni di politica commerciale e concordano di favorire e promuovere una maggiore trasparenza dei loro rispettivi sistemi, fermo restando che l’attuazione della trasparenza interna deve avvenire per
 libera scelta e tener conto del sistema giuridico e politico di ciascun Membro.
+
+322
+
+494
+
+Aggiornato dal n. 1 della Dec. del Consiglio generale del 26 lug. 2017 (Emendamento del
+meccanismo di esame delle politiche commerciali), in vigore per la Scizzera dal
+1° gen. 2019 (RU 2019 379).
+
+Acc. istituente l’OMC
+
+0.632.20
+
 C. Procedure d’esame
 i)
 
@@ -21011,24 +24674,19 @@ ii)
 
 Le politiche e prassi commerciali di tutti i Membri sono regolarmente sottoposte ad esame. Il fattore determinante per stabilire la frequenza di tali esami
 è l’incidenza dei singoli Membri sul funzionamento del sistema commerciale
-
-424
-
-Acc. istituente l’OMC
-
-0.632.20
-
 multilaterale, definita in base alla loro quota degli scambi mondiali in un
 periodo rappresentativo recente. Le prime quattro entità commerciali in tal
 modo stabilite (contando come un’unica entità le Comunità europee) sono
-sottoposte ad esame ogni due anni. Le sedici entità successive sono sottoposte ad esame ogni quattro anni. Gli altri Membri sono sottoposti ad esame
-ogni sei anni, fatta eccezione per i paesi meno avanzati Membri, per i quali
-si può stabilire un periodo più lungo. Resta inteso che l’esame di entità che
+sottoposte ad esame ogni tre anni. Le sedici entità successive sono sottoposte
+ad esame ogni cinque anni. Gli altri Membri sono sottoposti ad esame ogni
+sette anni, fatta eccezione per i paesi meno avanzati Membri, per i quali si
+può stabilire un periodo più lungo. Resta inteso che l’esame di entità che
 hanno una politica estera comune che si applica a più di un Membro comprende tutte le componenti di tale politica che incidono sul commercio, ivi
 comprese le politiche e le prassi pertinenti dei singoli Membri. In via eccezionale, in caso di cambiamenti delle politiche o prassi commerciali di un
 Membro che possono avere significative ripercussioni per le sue controparti
 commerciali, il Membro interessato può essere invitato dal TPRB, previa
 consultazione, ad anticipare il suo esame successivo.
+
 iii) Le discussioni nelle riunioni del TPRB si ispirano agli obiettivi di cui alla
 lettera A. Tali discussioni si concentrano sulle politiche e sulle prassi commerciali del Membro in questione che sono oggetto della valutazione prevista dal meccanismo d’esame.
 iv) Il TPRB stabilisce un piano di base per lo svolgimento degli esami. Esso può
@@ -21048,19 +24706,21 @@ prassi commerciali.
 vi) Le relazioni del Membro oggetto dell’esame e del Segretariato, corredate dai
 verbali della relativa riunione del TPRB, sono pubblicate subito dopo
 l’esame.
-vii) I suddetti documenti sono inviati alla Conferenza dei Ministri, che ne prende
-atto.
-D. Relazioni
-Al fine di conseguire la massima trasparenza possibile, ciascun Membro presenta
-periodicamente una relazione al TPRB. Le relazioni complete descrivono le politiche e le prassi commerciali seguite dal Membro o dai Membri interessati seguendo
-uno schema concordato deciso dal TPRB. Tale schema si basa inizialmente sul
-modello per le relazioni dei paesi istituito dalla decisione del 19 luglio 1989 (BISD
-425
+
+495
 
 0.632.20
 
 Tariffe doganali
 
+vii) I suddetti documenti sono inviati alla Conferenza dei Ministri, che ne prende
+atto.
+
+D. Relazioni
+Al fine di conseguire la massima trasparenza possibile, ciascun Membro presenta
+periodicamente una relazione al TPRB. Le relazioni complete descrivono le politiche e le prassi commerciali seguite dal Membro o dai Membri interessati seguendo
+uno schema concordato deciso dal TPRB. Tale schema si basa inizialmente sul
+modello per le relazioni dei paesi istituito dalla decisione del 19 luglio 1989 (BISD
 36S/406-409), modificato come necessario per estendere l’oggetto delle relazioni a
 tutti gli aspetti delle politiche commerciali contemplati dagli Accordi commerciali
 multilaterali dell’Allegato 1 e, se del caso, dagli Accordi commerciali plurilaterali.
@@ -21072,8 +24732,9 @@ Segretariato mette a loro disposizione assistenza tecnica. Le informazioni conte
 nelle relazioni dovrebbero essere coordinate per quanto possibile con le notifiche
 effettuate ai sensi delle disposizioni degli Accordi commerciali multilaterali e, se del
 caso, degli Accordi commerciali plurilaterali.
-E. Relazioni con le disposizioni del GATT 1994 e del GATS in materia di bilancia
-dei pagamenti
+
+E. Relazioni con le disposizioni del GATT 1994 e del GATS in materia
+di bilancia dei pagamenti
 I Membri riconoscono la necessità di ridurre al minimo gli oneri per i Governi che
 devono partecipare anche a procedure di consultazione complete conformemente
 alle disposizioni del GATT 1994 e del GATS in materia di bilancia dei pagamenti. A
@@ -21083,345 +24744,258 @@ dei pagamenti, soluzioni amministrative che armonizzino la cadenza normale degli
 esami delle politiche commerciali con il calendario delle consultazioni in materia di
 bilancia dei pagamenti, senza tuttavia posticipare di più di dodici mesi l’esame delle
 politiche commerciali.
+
 F. Analisi del meccanismo
 Il TPRB procede a una valutazione del TPRM entro cinque anni dall’entrata in
 vigore dell’Accordo che istituisce l’OMC. I risultati di tale valutazione sono presentati alla Conferenza dei Ministri. Successivamente, il TPRB può procedere a valutazioni del TPRM a intervalli stabiliti di sua iniziativa o a richiesta della Conferenza
 dei Ministri.
+
+496
+
+Acc. istituente l’OMC
+
+0.632.20
+
 G. Panoramica degli sviluppi dell’ambiente commerciale internazionale
 Il TPRB procede inoltre a una panoramica annuale degli sviluppi dell’ambiente
 commerciale internazionale che incidono sul sistema commerciale multilaterale. A
 tale panoramica contribuisce una relazione annuale del Direttore generale che illustra le principali attività dell’OMC ed evidenzia le maggiori questioni politiche che
 interessano il sistema commerciale.
 
-426
-
-Acc. istituente l’OMC
+497
 
 0.632.20
+
+Tariffe doganali
+
 Allegato 4
 
 Accordi
 commerciali plurilaterali
 
+498
+
+Acc. istituente l’OMC
+
+0.632.20
 Allegato 4.a
 
 Accordo
 relativo agli scambi di aeromobili civili
 
 L’Accordo relativo agli scambi di aeromobili civili stipulato a Ginevra il 12 aprile
-1979264, come successivamente modificato, rettificato o emendato.
-Allegato 4.b
+1979323, come successivamente modificato, rettificato o emendato.
 
-Accordo
-sugli appalti pubblici265
-
-Allegato 4.c
-
-Accordo internazionale
-sui prodotti lattiero-caseari266
-
-Allegato 4.d
-
-264
-265
-266
+323
 
 RS 0.632.231.8
-RS 0.632.231.422
-[RU 1995 2555. RU 1998 2698]
 
-427
+499
 
 0.632.20
 
+Tariffe doganali
+
+Allegato 4.b
+
 Accordo
-internazionale sulle carni bovine267
+sugli appalti pubblici324
 
-267
+324
 
-428
+500
 
-[RU 1995 2597. RU 1998 2699]
+RS 0.632.231.422
+
+Acc. istituente l’OMC
+
+0.632.20
+Allegato 4.c
+
+Accordo internazionale
+sui prodotti lattiero-caseari325
+
+325
+
+[RU 1995 2555. RU 1998 2698]
+
+501
+
+0.632.20
 
 Tariffe doganali
+
+Allegato 4.d
+
+Accordo
+internazionale sulle carni bovine326
+
+326
+
+502
+
+[RU 1995 2597. RU 1998 2699]
 
 0.632.20
 
 Acc. istituente l’OMC
 
-Campo d’applicazione il 15 ottobre 2013268
-Governi
+Campo d’applicazione l’8 marzo 2017
+Stati partecipanti
 
+Ratifica
+
+Afghanistan
 Albania
-Angola
-Antigua e Barbuda
 Arabia Saudita
-Argentina
-Armenia
 Australia
 Austria
 Bahrein
 Bangladesh
-Barbados
 Belgio
 Belize
-Benin
-Bolivia
 Botswana
 Brasile
 Brunei
 Bulgaria
-Burkina Faso
-Burundi
 Cambogia
-Camerun
 Canada
-Capo Verde
-Ceca, Repubblica
 Ciad
 Cile
 Cina
-Hong Konga
-Macaob
+Cina-Hong Kong
+Cina-Macao
+Cina-Taiwan (Taipei cinese)
 Cipro
-Colombia
-Congo (Brazzaville)
-Congo (Kinshasa)
-
-268
-
-Ratifica
-
-Entrata in vigore
-Statuto di Membro
-
-8 settembre
-1° dicembre
-1° gennaio
-11 dicembre
-1° gennaio
-5 febbraio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-22 febbraio
-13 settembre
-31 maggio
-1° gennaio
-1° gennaio
-1° dicembre
-3 giugno
-23 luglio
-13 ottobre
-13 dicembre
-1° gennaio
-23 luglio
-1° gennaio
-19 ottobre
-1° gennaio
-11 dicembre
-1° gennaio
-1° gennaio
-30 luglio
-30 aprile
-27 marzo
-1° gennaio
-
-2000
-1996
-1995
-2005
-1995
-2003
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1996
-1995
-1995
-1995
-1995
-1996
-1995
-1995
-2004
-1995
-1995
-2008
-1995
-1996
-1995
-2001
-1995
-1995
-1995
-1995
-1997
-1997
-
-RU 1996 112, 2005 1223, 2009 513, 2013 3531.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-429
-
-0.632.20
-
-Governi
-
 Corea (Sud)
-Costa Rica
-Côte d'Ivoire
 Croazia
-Cuba
+Costa d’Avorio
 Danimarca
 Dominica
-Dominicana, Repubblica
-Ecuador
-Egitto
 El Salvador
 Emirati Arabi Uniti
 Estonia
-Figi
 Filippine
 Finlandia
 Francia
 Gabon
-Gambia
 Georgia
 Germania
 Ghana
 Giamaica
 Giappone
-Gibuti
 Giordania
-Grecia
-Grenada
-Guatemala
-Guinea
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-India
-Indonesia
-Irlanda
-Islanda
-Israele
-Italia
-Kenya
-Kirghizistan
 
-430
-
-Tariffe doganali
-
-Ratifica
-
-Entrata in vigore
-Statuto di Membro
-
-1° gennaio
-1° gennaio
-1° gennaio
-30 novembre
-20 aprile
-1° gennaio
-1° gennaio
-9 marzo
-21 gennaio
-30 giugno
-7 maggio
-10 aprile
-13 novembre
-14 gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-23 ottobre
-14 giugno
-1° gennaio
-1° gennaio
-9 marzo
-1° gennaio
-31 maggio
-11 aprile
-1° gennaio
+29 luglio
+10 maggio
+28 luglio
+9 giugno
+5 ottobre
+23 settembre
+27 settembre
+5 ottobre
+2 settembre
+18 giugno
+29 marzo
+15 dicembre
+5 ottobre
+12 febbraio
+16 dicembre
 22 febbraio
-21 luglio
-25 ottobre
-31 maggio
-1° gennaio
-30 gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-21 aprile
-1° gennaio
-1° gennaio
-20 dicembre
+21 novembre
+4 settembre
+8 dicembre
+11 aprile
+17 agosto
+5 ottobre
+30 luglio
+5 ottobre
+8 dicembre
+5 ottobre
+28 novembre
+4 luglio
+18 aprile
+5 ottobre
+27 ottobre
+5 ottobre
+5 ottobre
+5 dicembre
+4 gennaio
+5 ottobre
+4 gennaio
+19 gennaio
+1 giugno
+22 febbraio
 
-1995
-1995
-1995
-2000
-1995
-1995
-1995
-1995
-1996
-1995
-1995
-1996
-1999
-1996
-1995
-1995
-1995
-1995
-1996
-2000
-1995
-1995
-1995
-1995
-1995
-2000
-1995
-1996
-1995
-1995
-1995
-1995
-1996
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1998
+327
+
+Entrata in vigore327
+
+2016
+2016
+2016
+2015
+2015
+2016
+2016
+2015
+2015
+2015
+2016
+2015
+2015
+2016
+2016
+2017
+2016
+2015
+2014
+2016
+2015
+2015
+2015
+2015
+2015
+2015
+2016
+2016
+2016
+2015
+2016
+2015
+2015
+2016
+2016
+2015
+2017
+2016
+2015
+2017
+
+L’Acc. sull’agevolazione degli scambi è entrato in vigore il 22 feb. 2017 per gli Stati
+partecipanti menzionati nel campo d’applicazione.
+
+503
 
 0.632.20
 
-Acc. istituente l’OMC
+Tariffe doganali
 
-Governi
+Stati partecipanti
 
-Kuwait
+Ratifica
+
+Grecia
+Grenada
+Guyana
+Honduras
+India
+Irlanda
+Islanda
+Italia
+Kazakistan
+Kenya
+Kirghizistan
 Laos
 Lesotho
 Lettonia
@@ -21430,13 +25004,9 @@ Lituania
 Lussemburgo
 Macedonia
 Madagascar
-Malawi
 Malaysia
-Maldive
 Mali
 Malta
-Marocco
-Mauritania
 Maurizio
 Messico
 Moldova
@@ -21444,7 +25014,6 @@ Mongolia
 Montenegro
 Mozambico
 Myanmar
-Namibia
 Nepal
 Nicaragua
 Niger
@@ -21453,294 +25022,212 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
-Curaçao
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Sint Maarten
 Pakistan
 Panama
-Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
+Portogallo
+Regno Unito
+Repubblica Ceca
+Repubblica dominicana
 
-Ratifica
+5 ottobre
+8 dicembre
+30 novembre
+14 luglio
+22 aprile
+5 ottobre
+31 ottobre
+5 ottobre
+26 maggio
+10 dicembre
+6 dicembre
+29 settembre
+4 gennaio
+5 ottobre
+18 settembre
+5 ottobre
+5 ottobre
+19 ottobre
+20 giugno
+26 maggio
+20 gennaio
+5 ottobre
+5 marzo
+26 luglio
+24 giugno
+28 novembre
+10 maggio
+6 gennaio
+16 dicembre
+24 gennaio
+4 agosto
+6 agosto
+16 gennaio
+16 dicembre
+29 settembre
+22 febbraio
+5 ottobre
+27 ottobre
+17 novembre
+1 marzo
+27 luglio
+5 ottobre
+5 ottobre
+5 ottobre
+5 ottobre
+28 febbraio
+
+504
 
 Entrata in vigore
-Statuto di Membro
 
-1° gennaio
-2 febbraio
-31 maggio
-10 febbraio
-1° settembre
-31 maggio
-1° gennaio
-4 aprile
-17 novembre
-31 maggio
-1° gennaio
-31 maggio
-31 maggio
-1° gennaio
-1° gennaio
-31 maggio
-1° gennaio
-1° gennaio
-26 luglio
-29 gennaio
-29 aprile
-26 agosto
-1° gennaio
-1° gennaio
-23 aprile
-3 settembre
-13 dicembre
-1° gennaio
-1° gennaio
-1° gennaio
-9 novembre
-1° gennaio
-1° gennaio
-
-1995
-2013
-1995
-1999
-1995
-2001
-1995
-2003
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-2001
-1997
-2012
-1995
-1995
-1995
-2004
-1995
-1996
-1995
-1995
-1995
-2000
-1995
-1995
-
-1° gennaio
-1° gennaio
-1° gennaio
-6 settembre
-9 giugno
-1° gennaio
-1° gennaio
-1° luglio
-
-1995
-1995
-1995
-1997
-1996
-1995
-1995
-1995
-
-431
+2015
+2015
+2015
+2016
+2016
+2015
+2016
+2015
+2016
+2015
+2016
+2015
+2016
+2015
+2015
+2015
+2015
+2015
+2016
+2015
+2016
+2015
+2015
+2016
+2016
+2016
+2016
+2017
+2015
+2017
+2015
+2015
+2017
+2015
+2015
+2017
+2015
+2015
+2015
+2016
+2016
+2015
+2015
+2015
+2015
+2017
 
 0.632.20
 
-Governi
+Acc. istituente l’OMC
 
-Portogallo
-Qatar
-Regno Unito
-Rep. Centrafricana
+Stati partecipanti
+
+Ratifica
+
 Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
-Saint Lucia
 Saint Vincent e Grenadine
-Salomone, Isole
+Samoa
+Santa Lucia
+Seicelle
 Senegal
-Sierra Leone
 Singapore
 Slovacchia
 Slovenia
 Spagna
 Sri Lanka
 Stati Uniti
-Sudafrica
-Suriname
 Svezia
 Svizzera
 Swaziland
-Taipei cinesec
-Tagikistan
-Tanzania
 Thailandia
 Togo
-Tonga
 Trinidad e Tobago
-Tunisia
 Turchia
 Ucraina
-Uganda
 Ungheria
-Unione Europea
 Uruguay
-Vanuatu
-Venezuela
-
-432
-
-Tariffe doganali
-
-Ratifica
-
-1° giugno
-
-Entrata in vigore
-Statuto di Membro
-
-1995
-
-1° gennaio
-13 gennaio
-1° gennaio
-31 maggio
-1° gennaio
-22 maggio
-22 agosto
-21 febbraio
-1° gennaio
-1° gennaio
-26 luglio
-1° gennaio
-23 luglio
-1° gennaio
-1° gennaio
-30 luglio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° luglio
-1° gennaio
-1° gennaio
-2 marzo
-1° gennaio
-1° gennaio
-31 maggio
-27 luglio
-1° marzo
-29 marzo
-26 marzo
-16 maggio
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-24 agosto
-1° gennaio
-
-1995
-1996
-1995
-1995
-1995
-1996
-2012
-1996
-1995
-1995
-1996
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-2002
-2013
-1995
-1995
-1995
-2007
-1995
-1995
-1995
-2008
-1995
-1995
-1995
-1995
-2012
-1995
-
-0.632.20
-
-Acc. istituente l’OMC
-
-Governi
-
 Vietnam
 Zambia
-Zimbabwe
-a
 
-b
-
-c
-
-Ratifica
+5 ottobre
+22 febbraio
+22 aprile
+17 giugno
+9 gennaio
+21 aprile
+8 dicembre
+11 gennaio
+24 agosto
+8 gennaio
+5 ottobre
+5 ottobre
+5 ottobre
+31 maggio
+23 gennaio
+5 ottobre
+2 settembre
+21 novembre
+5 ottobre
+1 ottobre
+27 luglio
+16 marzo
+16 dicembre
+5 ottobre
+30 agosto
+15 dicembre
+16 dicembre
 
 Entrata in vigore
-Statuto di Membro
 
-11 gennaio
-1° gennaio
-3 marzo
+2015
+2017
+2016
+2016
+2017
+2016
+2015
+2016
+2016
+2015
+2015
+2015
+2015
+2016
+2015
+2015
+2015
+2016
+2015
+2015
+2015
+2016
+2015
+2015
+2016
+2015
+2015
 
-2007
-1995
-1995
-
-Dal 1° gen. 1995 al 30 giu. 1997, Hong Kong era un membro fondatore dell’Organizzazione mondiale del commercio (OMC) come Colonia della Corona del Regno Unito.
-Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
-Repubblica Popolare Cinese e ha ritenuta lo statuto di Territorio doganale a sé stante. Hong
-Kong rimane membro dell'OMC colla denominazione Hong Kong, Cina.
-Dal 1 gen. 1995 al 19 dic. 1999, Macao era un membro fondatore dell’Organizzazione
-mondiale del commercio nella sua qualità de colonia del Portogallo. Dal 20 dic. 1999,
-Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. Però Macao rimane membro dell'OMC colla denominazione Macao, Cina.
-Dal 1° gen. 2002 il Territorio doganale a sé stante Taiwan, Penghu, Kinmen e Matsu è
-membro dell’Organizzazione mondiale del commercio (OMC) colla denominazione Taipei
-cinese.
-
-433
+505
 
 0.632.20
 
-434
+506
 
 Tariffe doganali
