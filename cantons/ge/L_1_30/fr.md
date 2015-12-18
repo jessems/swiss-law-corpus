@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2015-08-29"
-source: "https://www.lexfind.ch/tolv/172439/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/172440/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -59,27 +59,27 @@ Projet de schéma directeur cantonal
 
 4 Se fondant sur le concept de l'aménagement cantonal et les études de base, le département établit des cartes et des fiches de mesures dont l'ensemble constitue le schéma
 directeur cantonal.
-Art. 4 Commission pour l’aménagement du territoire
+Art. 4 (68) Commission pour l’aménagement du territoire
 1 Il est institué une commission consultative cantonale pour l'aménagement du territoire (ci-après : la commission) qui participe avec le département à la définition des projets de
-concept de l'aménagement cantonal et de schéma directeur cantonal. (48)
-2 La commission est également chargée de participer, avec le département, au développement du Projet d’agglomération franco-valdo-genevois. Dans ce cadre, elle a pour mission :
-a) de se tenir informée quant à la mise en œuvre du Projet d'agglomération franco-valdo-genevois;
+concept de l'aménagement cantonal et de schéma directeur cantonal.
+2 La commission est également chargée de participer, avec le département, au développement du Projet d’agglomération franco-valdo-genevois et du plan directeur cantonal. Dans ce
+cadre, elle a pour mission :
+a) de se tenir informée quant à la mise en œuvre du Projet d'agglomération franco-valdo-genevois et du plan directeur cantonal;
 b) d’assurer un accompagnement de ce projet;
 c) de veiller à la diffusion la plus large possible des informations sur les enjeux et étapes de réalisation du projet auprès des institutions et associations qu'elle représente;
-d) de faire des propositions au conseiller d'Etat chargé de la coprésidence du comité de pilotage du projet. (47)
-3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat. (52) Elle est composée des membres suivants :
-a) le conseiller d’Etat chargé du département;
+d) de faire des propositions au conseiller d'Etat chargé de la coprésidence du comité de pilotage du projet.
+3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat. Elle est composée des membres suivants :
+a) le conseiller d'Etat chargé du département;
 b) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
-c) les présidents et vice-présidents de la commission d’aménagement du canton et de la commission des affaires communales, régionales, et internationales;
-d) 2 membres désignés en son sein par la commission d’urbanisme;
-e) 2 membres désignés en son sein par la commission des monuments, de la nature et des sites;
-f) 1 membre désigné sur proposition de la Ville de Genève;
-g) 12 membres désignés sur proposition de l’Association des communes genevoises, dont 2 au moins à titre de représentants des communes de plus de 3 000 habitants autres
-que la Ville de Genève,en veillant à assurer une représentation équilibrée des communes frontalières;
-h) 20 membres représentatifs des organismes et milieux intéressés par les questions touchant à l’aménagement du territoire et à l’agglomération transfrontalière. (47)
-4 Des représentants des départements et des établissements de droit public concernés par les travaux de la commission assistent, avec voix consultative, aux séances de celle-ci. (47)
+c) 1 membre désigné en son sein par la commission d’urbanisme;
+d) 1 membre désigné en son sein par la commission des monuments, de la nature et des sites;
+e) 1 membre désigné sur proposition de la Ville de Genève;
+f) 6 membres désignés sur proposition de l’Association des communes genevoises, dont 2 au moins à titre de représentants des communes de plus de 3 000 habitants autres que
+la Ville de Genève, en veillant à assurer une représentation équilibrée des communes frontalières;
+g) 10 membres représentatifs des organismes et milieux intéressés par les questions touchant à l’aménagement du territoire et à l’agglomération transfrontalière.
+4 Des représentants des départements et des établissements de droit public concernés par les travaux de la commission assistent, avec voix consultative, aux séances de celle-ci.
 5 La commission peut constituer des sous-commissions dont la composition, les attributions et le mode de fonctionnement sont fixés selon la nature des objets et documents qu’elles
-ont à traiter. Les dossiers traités par les sous-commissions font l’objet d’un rapport soumis à la commission plénière. (47)
+ont à traiter. Les dossiers traités par les sous-commissions font l’objet d’un rapport soumis à la commission plénière.
 Art. 5 (48) Information, consultation et adoption
 1 Le projet de concept de l'aménagement cantonal et le projet de schéma directeur cantonal font l'objet d'une large information du public, en particulier par la voie de la presse, de
 manière consécutive ou simultanée.
@@ -102,8 +102,8 @@ Art. 6 (48) Modification du plan directeur cantonal
 cet effet au Conseil d’Etat.
 2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 5).
 3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique
-
 pour approbation à l’office fédéral compétent.
+
 4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
 Art. 7 (48) Réexamen
 1 Tous les 10 ans, le plan directeur cantonal est réexaminé intégralement et, au besoin, remanié.
@@ -200,7 +200,6 @@ Art. 12(1) Plans de zones
 a) les zones ordinaires;
 b) les zones de développement;
 c) les zones protégées.
-
 Zones ordinaires
 
 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent.
@@ -295,8 +294,8 @@ aboutissant au dépôt d’un projet de loi au Grand Conseil.
 Proposition du Grand Conseil
 
 5 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un avant-projet conformément à l’alinéa 2 et en liaison avec la commission d’aménagement du
-
 canton. Sans retard, le département s’assure de la conformité du projet, sur le plan formel, par rapport aux exigences légales, notamment au plan directeur cantonal, apporte, le cas
+
 échéant, les adaptations nécessaires après en avoir informé la commission d’aménagement du canton et met l’avant-projet de loi à l’enquête publique, selon la procédure prévue à
 l’article 16. (30)
 Art. 16 Préconsultation
@@ -397,8 +396,8 @@ Plans localisés agricoles
 4 A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les principes fixés par ce document, la délivrance d’autorisations de construire
 portant sur des constructions et installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, est subordonnée à l’adoption préalable,
 par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(57)
-
 5 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
+
 16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
 plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
 suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(57)
@@ -484,8 +483,8 @@ Hors des zones à bâtir, en dérogation à l’article 20, une autorisation ne 
 a) si l’emplacement de la construction prévue est imposé par sa destination, et,
 b) si elle ne lèse aucun intérêt prépondérant, notamment du point de vue de la protection de la nature et des sites et du maintien de la surface agricole utile pour l’entreprise
 agricole.
-
 Art. 27A(36) Changement d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation
+
 Les changements d’affectation hors de la zone à bâtir ne nécessitant pas de travaux de transformation sont autorisés en application de l'article 24a de la loi fédérale et aux conditions
 fixées par cette disposition.
 Art. 27B(36) Activités accessoires non agricoles hors de la zone à bâtir
@@ -575,9 +574,9 @@ de 60 jours ne commence à courir qu’après réception de cet avis et de la co
 suivant cette notification, notifie à son tour aux parties liées par l’acte :
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
-
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de cette offre;
 d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
+
 1933.
 Remboursement des frais
 
@@ -657,9 +656,9 @@ Les restrictions au droit de propriété instituées par l’article 19, alinéa
 département(43) dès l’approbation des plans d’affectation par le Grand Conseil.
 
 Titre V(3) Dispositions finales et voies de recours
-
 Art. 32(3) Plans de zones
 1 Les plans de zones de construction au sens de l’article 10 de la loi originale sur les constructions et les installations diverses, du 25 mars 1961, ayant force de loi au moment de
+
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
@@ -901,6 +900,7 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 65. n.t. : 30D/3
 66. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 67. n.t. : 19/2b
+68. n.t. : 4
 
 03.04.2009
 
@@ -945,9 +945,11 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 04.10.2013
 15.05.2014
 05.06.2015
+15.10.2015
 
 01.01.2014
 15.05.2014
 29.08.2015
+19.12.2015
 
 Modifications et commentaire :
