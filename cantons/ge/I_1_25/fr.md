@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 25"
 title: "Loi relative au Laboratoire d’horlogerie et de microtechnique de Genève"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/177700/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/177701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31628"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Art. 3 Statut juridique
 2 Le conseil de fondation compte 9 membres désignés par le Conseil d'Etat, dont :
 a) 3 représentants proposés par le département de l'instruction publique, de la culture et du sport (1), dont au moins 1 proposé par l'école d'horlogerie du centre de formation
 professionnelle technique et 1 proposé par la Haute école de Genève;
-b) 2 représentants proposés par le département des affaires régionales, de l’économie et de la santé (1);
+b) 2 représentants proposés par le département de la sécurité et de l’économie (3);
 c) 1 représentant proposé par le département des finances;
 d) 3 représentants des milieux horlogers genevois proposés par l'Union des fabricants d'horlogerie de Genève, Vaud et Valais.
 3 Le siège est dans le canton de Genève.
@@ -70,15 +70,15 @@ l'incapacité de bien gérer ou un manquement grave à sa mission, un conflit d'
 échéant par le conseil de fondation.
 4 Le conseil de fondation statue à la majorité des membres présents sur les cas ponctuels de récusation.
 Art. 6 Commission technique du poinçon de Genève
-1 L'activité du poinçon de Genève est placée sous la direction technique d'une commission de 7 membres, nommés pour leurs compétences et connaissances tous les 4 ans par le
-conseil de fondation.
+1 L'activité du poinçon de Genève est placée sous la direction technique d'une commission de 7 membres, nommés pour leurs compétences et connaissances tous les 5 ans par le
+conseil de fondation. (4)
 2 Elle est présidée par le directeur ou la directrice du centre de formation professionnelle technique qui peut déléguer cette compétence à un autre membre de la direction.
 Art. 7 Mission de la commission technique du poinçon de Genève
 1 La commission du poinçon de Genève est chargée de déterminer le degré de bienfacture exigé par les différentes parties techniques de la montre.
 2 En outre, elle est chargée de désigner la pièce du mouvement qui doit recevoir le poinçon.
-Art. 8 Commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique
+Art. 8 (4) Commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique
 L'activité de l'unité de compétences en horlogerie et en microtechnique est placée sous la direction technique et scientifique d'une commission de 5 membres, nommés pour leurs
-compétences et connaissances tous les 4 ans par le conseil de fondation.
+compétences et connaissances tous les 5 ans par le conseil de fondation.
 Art. 9 Mission de la commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique
 1 La commission technique et scientifique est chargée d'examiner les projets de recherche et développement, d'y apporter son expertise et de les valider.
 2 Elle est présidée par l'un de ses membres désigné par le conseil de fondation.
@@ -121,6 +121,8 @@ Entrée en vigueur
 
 18.05.2010
 01.04.2014
+15.05.201415.05.2014
+15.10.2015
 
 18.05.2010
 01.04.2014
@@ -128,3 +130,7 @@ Entrée en vigueur
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 3/2b, 3/4, 13)
 2. n.t. : rectification selon 7C/1, B 2 05 (4°cons.)
+3. n.t. : rectification selon 7C/1, B 2 05 (3/2b)
+4. n.t. : 6/1, 8
+
+19.12.2015
