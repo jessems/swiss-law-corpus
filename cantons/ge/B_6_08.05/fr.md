@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 08.05"
 title: "Statuts du Fonds intercommunal"
 lang: "fr"
-version: "2009-11-26"
-source: "https://www.lexfind.ch/tolv/179542/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/179543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31831"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Art. 9 Conseil
 4 A l’exception du représentant de la Ville de Genève, désigné par le Conseil administratif de celle-ci, les membres du conseil sont désignés par l'Association des communes
 genevoises parmi les magistrats communaux en exercice.
 Art. 10 Durée des fonctions
-1 Les membres du conseil sont désignés pour un mandat de 4 ans, renouvelable.
+1 Les membres du conseil sont désignés pour un mandat de 5 ans, renouvelable. (1)
 2 En cas de vacance, il est procédé au remplacement pour la durée résiduelle du mandat.
 3 Les membres du conseil sont rémunérés par jetons de présence dont le montant est fixé par le conseil du Fonds intercommunal.
 Art. 11 Bureau et secrétariat
@@ -127,10 +127,17 @@ B 6 08.05
 
 Statuts du Fonds intercommunal
 
-Modification : néant
-
 Date d'adoption
-03.04.2009
 
 Entrée en vigueur
+
+03.04.2009
+
 26.11.2009
+
+15.10.2015
+
+19.12.2015
+
+Modification :
+1. n.t. : 10/1
