@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d'application de la loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2014-01-22"
-source: "https://www.lexfind.ch/tolv/176338/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/176339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
@@ -140,7 +140,7 @@ c) de proposer et conduire des études sur les impacts de la loi;
 d) de proposer des adaptations du dispositif cantonal prévu dans la loi et le présent règlement dans le respect des contraintes budgétaires, des législations fédérales et des
 accords intercantonaux.
 Art. 22(1) Nominations et composition
-1 La commission comprend 11 membres nommés pour 4 ans par le Conseil d'Etat.
+1 La commission comprend 11 membres nommés pour 5 ans par le Conseil d'Etat. (2)
 2 Elle est composée des personnes suivantes :
 a) le secrétaire général ou la secrétaire générale du département de l'instruction publique, de la culture et du sport qui la préside (ci-après : la présidence);
 b) la personne représentant la direction générale de l'office pour l'orientation, la formation professionnelle et continue;
@@ -182,8 +182,11 @@ Entrée en vigueur
 01.06.2012
 
 15.01.2014
+16.12.2015
 
 22.01.2014
+19.12.2015
 
 Modifications :
 1. n. : (d. : chap. V >> chap. VI) chap. V, ( d. : 20 >> 24) 20, ( d. : 21 >> 25) 21, 22, 23
+2. n.t. : 22/1
