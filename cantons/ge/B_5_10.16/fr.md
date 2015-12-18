@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2014-04-02"
-source: "https://www.lexfind.ch/tolv/172513/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/172514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -1139,7 +1139,7 @@ représentants du corps enseignant, dont 6 choisis parmi le corps professoral et
 d’autres personnes en qualité d’experts.(2)
 4 Le secrétariat de la commission est assuré par la direction générale de la Haute Ecole de Genève. (2)
 Art. 105 Durée, désignation, élection
-1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er mars suivant.(2)
+1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er décembre suivant.(32)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
 3 La nomination des représentantes et représentants du corps enseignant est faite sur proposition commune des associations ou fédération d'associations professionnelles concernées
 qui veillent, de manière concertée, à une représentation équitable des écoles HES ainsi que des deux sexes.(2)
@@ -1249,6 +1249,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 29. n. : 57
 30. n.t. : 49/2, 49/5
 31. n.t. : 31/6
+32. n.t. : 105/1
 
 22.10.2003 30.10.2003
 
@@ -1284,6 +1285,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 21.12.2011
 18.01.2012
 26.03.2014
+16.12.2015
 
 01.01.2009
 09.04.2009
@@ -1303,3 +1305,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 29.12.2011
 25.01.2012
 02.04.2014
+19.12.2015
