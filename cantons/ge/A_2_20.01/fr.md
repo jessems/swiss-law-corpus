@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2015-06-24"
-source: "https://www.lexfind.ch/tolv/179770/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/179771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -23,57 +23,50 @@ vu la loi sur les commissions officielles, du 18 septembre 2009 (ci-après : la 
 arrête :
 
 Chapitre I Rattachement des commissions
-Art. 1 (23) Présidence
+Art. 1 (33) Département présidentiel
 Dépendent du département présidentiel :
 a) le conseil de la statistique cantonale;
-b) les commissions de réclamation en matière de taxe professionnelle communale;
-c) le conseil du développement durable;
-d) la commission consultative de l'égalité entre femmes et hommes; (24)
-e) la commission consultative sur les relations avec la Genève internationale;
-f) la commission consultative de la solidarité internationale;
-g) le conseil de la politique de cohésion sociale en milieu urbain;
-h) le comité de coordination de la politique de cohésion sociale en milieu urbain;
-i) la commission consultative en matière de protection des données, de transparence et d'archives publiques;
-j) l’organe cantonal de répartition des bénéfices de la Loterie de la Suisse romande.
+b) le conseil du développement durable;
+c) la commission consultative de l'égalité entre femmes et hommes;
+d) la commission consultative sur les violences domestiques;
+e) la commission consultative de la solidarité internationale;
+f) la commission consultative en matière de protection des données, de transparence et d'archives publiques;
+g) l’organe cantonal de répartition des bénéfices de la Loterie de la Suisse romande.
 Art. 2 (23) Département des finances
 Dépendent du département des finances :
 a) la commission permanente chargée de proposer les coefficients applicables aux chiffres d'affaires des différents groupes professionnels;
 b) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs;
 c) la commission consultative en matière d'impôt à la source;
-d) la commission d'agrément en matière de dation en paiement;
+d) (33)
 e) la commission consultative instituée par le règlement sur la passation des marchés publics.
-Art. 3 (23) Département de l’instruction publique, de la culture et du sport
+Art. 3 (33) Département de l’instruction publique, de la culture et du sport
 Dépendent du département de l’instruction publique, de la culture et du sport :
-a) la conférence de l'instruction publique;
-b) la commission consultative de soutien scolaire aux élèves en difficultés;
-c) la commission cantonale pour l’éducation et l’enseignement artistiques;
-d) la commission consultative du Fonds cantonal d'art contemporain;
-e) le conseil consultatif du sport; (27)
-f) la commission cantonale d’aide au sport;
-g) la commission cantonale de la petite enfance, de l’enfance et de la jeunesse;
-h) la commission consultative d'éducation routière;
-i) la commission de l'éducation spécialisée;
-j) la commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés;
-k) le conseil interprofessionnel pour la formation;
-l) le groupe pour le développement de la politique de formation continue à des fins professionnelles;
-m) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle;
-n) la commission de formation professionnelle du pôle « Arts appliqués »;
-o) la commission de formation professionnelle du pôle « Commerce »;
-p) la commission de formation professionnelle du pôle « Construction »;
-q) la commission de formation professionnelle du pôle « Services et Hôtellerie/Restauration »;
-r) la commission de formation professionnelle du pôle « Nature et environnement »;
-s) la commission de formation professionnelle du pôle « Santé et social »;
-t) la commission de formation professionnelle du pôle « Technique »;
-u) la commission d'examen pour l'obtention du brevet professionnel de clerc;
-v) la commission consultative en matière de bourses et prêts d’études;
-w) le conseil consultatif de la culture. (30)
+a) la commission consultative et de suivi de l'école inclusive;
+b) la commission consultative du Fonds cantonal d'art contemporain;
+c) le conseil consultatif du sport;
+d) la commission cantonale d’aide au sport;
+e) la commission cantonale de la petite enfance, de l’enfance et de la jeunesse;
+f) la commission de l'éducation spécialisée;
+g) le conseil interprofessionnel pour la formation;
+h) le groupe pour le développement de la politique de formation continue à des fins professionnelles;
+i) le groupe pour l'encouragement à la qualification et à l'insertion professionnelle;
+j) la commission de formation professionnelle du pôle « Arts appliqués »;
+k) la commission de formation professionnelle du pôle « Commerce »;
+l) la commission de formation professionnelle du pôle « Construction »;
+m) la commission de formation professionnelle du pôle « Services et Hôtellerie/Restauration »;
+n) la commission de formation professionnelle du pôle « Nature et environnement »;
+o) la commission de formation professionnelle du pôle « Santé et social »;
+p) la commission de formation professionnelle du pôle « Technique »;
+q) la commission d'examen pour l'obtention du brevet professionnel de clerc;
+r) la commission consultative en matière de bourses et prêts d’études;
+s) le conseil consultatif de la culture.
 Art. 4 (23) Département de la sécurité et de l’économie
 Dépendent du département de la sécurité et de l’économie :
-a) la commission consultative sur les violences domestiques;
+a) (33)
 b) la commission de préavis en matière de médiation civile et pénale;
 c) la commission consultative de sécurité municipale;
 d) la commission d'évaluation de la dangerosité;
-e) la commission consultative de l'intégration;
+e) (33)
 f) la commission de la protection de la population;
 g) la commission cantonale de tir;
 h) (28)
@@ -81,7 +74,7 @@ i) la commission paritaire de gestion des fonds communaux affectés à l'assaini
 j) la commission pour la protection des biens culturels en cas de conflit armé;
 k) la commission consultative sur le ramonage et les contrôles spécifiques des émanations de fumée;
 l) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers;
-m) la commission technique et financière concernant le service du feu;
+m) (33)
 n) la commission de l'équipement et du matériel des sapeurs-pompiers;
 o) la commission tripartite pour l'économie;
 p) le conseil de surveillance du marché de l'emploi;
@@ -108,13 +101,13 @@ a) la commission consultative cantonale pour l'aménagement du territoire;
 b) la commission d’attribution du fonds de compensation instituée par le règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire;
 c) la commission d'urbanisme;
 d) la commission d'architecture;
-
 e) la chambre des architectes et des ingénieurs;
-f) la commission d'attribution des subventions à la restauration des bâtiments à vocation d'habitation;
+f) (33)
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la commission consultative sur les questions énergétiques;
 i) la commission du standard énergétique;
 j) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les économies d’énergie;
+
 k) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
 l) la commission des monuments, de la nature et des sites;
 m) le conseil consultatif du fonds cantonal des monuments, de la nature et des sites;
@@ -123,7 +116,7 @@ o) la commission consultative tripartite sur les rendements des fonds propres. (
 Art. 6 (23) Département de l’environnement, des transports et de l’agriculture
 Dépendent du département de l’environnement, des transports et de l’agriculture :
 a) le conseil des déplacements;
-b) la commission des pistes cyclables;
+b) (33)
 c) la commission de gestion globale des déchets;
 d) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers;
 e) la commission cantonale de protection contre le bruit;
@@ -140,7 +133,7 @@ o) la commission d'affermage agricole;
 p) la commission d'attribution du fonds de promotion agricole;
 q) la commission d'attribution du fonds de compensation agricole;
 r) la commission consultative d'experts du cadastre viticole;
-s) la commission interprofessionnelle des vins de Genève;
+s) (33)
 t) la commission de dégustation des AOC;
 u) la commission de dégustation chargée de procéder à la contre-expertise;
 v) le conseil du transport privé professionnel de marchandises. (32)
@@ -200,11 +193,11 @@ alinéa 6, de la loi.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
 Art. 14 Règlement interne
-
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
 La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
+
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
 d) représente, cas échéant, la commission.
@@ -281,11 +274,11 @@ Art. 28 Remboursement de frais
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 10 (31).
-
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
+
 indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
 100 000 F.
 
@@ -382,6 +375,7 @@ Entrée en vigueur
 13.05.2015
 15.05.2015
 17.06.2015
+16.12.2015
 
 29.08.2012
 01.01.2013
@@ -403,6 +397,7 @@ Entrée en vigueur
 20.05.2015
 15.05.2015
 24.06.2015
+19.12.2015
 
 Modifications :
 1. n. : 7/k
@@ -441,3 +436,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 30. n. : 3/w
 31. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
 32. n. : 6/v
+33. n.t. : 1, 3; a. : 2/d, 4/a, 4/e, 4/m, 5/f, 6/b, 6/s
