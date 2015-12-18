@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.04"
 title: "Règlement instituant une commission paritaire des membres du corps de police"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/174741/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/174742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31354"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ soit au total 8 représentants des organisations syndicales et 4 suppléants.
 Art. 3 Nomination – Durée
 1 Le Conseil d’Etat nomme par arrêté les 16 membres de la commission et les 4 suppléants.
 2 La nomination des représentants syndicaux et de leurs suppléants est faite sur proposition des organisations syndicales.
-3 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat.
+3 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil d’Etat. (6)
 Art. 4 Congé
 Les membres de la commission paritaire représentant le personnel sont mis au bénéfice d’un congé de 5 jours ouvrables par année, sans retenue de traitement, pour l’exercice de leur
 mandat.
@@ -73,12 +73,14 @@ Entrée en vigueur
 03.09.2012
 21.08.2013
 15.05.2014
+16.12.2015
 
 28.02.2006
 18.05.2010
 03.09.2012
 28.08.2013
 15.05.2014
+19.12.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
@@ -86,3 +88,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (1/b, 2/1 phr. 1, 2/1a, 2/2)
 4. n.t. : 2/1a, 2/1b
 5. n.t. : rectification selon 7C/1, B 2 05 (1/b, 2/1 phr. 1, 2/1a, 2/2)
+6. n.t. : 3/3
