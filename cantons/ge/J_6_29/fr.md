@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/178143/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/178144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31676"
 format: "pdf"
 ---
@@ -121,8 +121,8 @@ Art. 16 Commission cantonale
 la petite enfance.
 3 Elle est composée entres autre autres de représentants de l'Etat, des communes, des professionnels concernés, des milieux de la petite enfance, des syndicats et des parents.
 Art. 17(5)
-Art. 18 Rapport d’évaluation
-Le Conseil d'Etat présente un rapport d’évaluation en termes qualitatif et quantitatif tous les 4 ans. Le premier rapport intervient fin 2005.
+Art. 18(7) Rapport d’évaluation
+Le Conseil d'Etat présente un rapport d’évaluation en termes qualitatif et quantitatif tous les 5 ans. Le premier rapport intervient fin 2005.
 Art. 19 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 20 Entrée en vigueur
@@ -158,6 +158,10 @@ Entrée en vigueur
 01.01.2011
 01.09.2011
 
+15.10.2015
+
+19.12.2015
+
 Modifications :
 1. n.t. : 15
 2. n.t. : 4/2; a. : 3/2, 12
@@ -166,3 +170,4 @@ Modifications :
 5. a. : 17
 6. n. : (d. : 11 >> 12) 11;
 n.t. : intitulé de la loi, 1/a, 2/2, 3/1, 4, 7/1, 9, 10, 12/3, 12/4
+7. n.t. : 18
