@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2015-05-20"
-source: "https://www.lexfind.ch/tolv/173808/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/173809/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -1381,7 +1381,7 @@ d’experts.
 Art. 163 (20) Décharge
 Les membres de la commission paritaire sont mis au bénéfice d’une décharge pour l’exercice de leur mandat.
 Art. 164 (20) Durée, désignation, élection
-1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er avril suivant.
+1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er décembre suivant.(41)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
 3 La nomination des représentantes et représentants du corps enseignant est faite sur proposition du cartel intersyndical qui veille à une représentation équitable des associations
 professionnelles intéressées.
@@ -1532,3 +1532,5 @@ a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 9
 14.01.2015 21.01.2015
 40. n.t. : 33/1, 33/2, 33/6
 13.05.2015 20.05.2015
+41. n.t. : 164/1
+16.12.2015 19.12.2015
