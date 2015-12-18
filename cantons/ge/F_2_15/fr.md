@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 15"
 title: "Loi d’application de la loi fédérale sur l’asile"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172052/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/172053/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31102"
 format: "pdf"
 ---
@@ -35,27 +35,7 @@ Art. 3 Hospice général
 2 Il est chargé du recouvrement des prestations d’assistance.
 3 Il peut proposer à l’office cantonal de la population et des migrations (6), dans des cas d’espèce, l’assignation à un lieu de séjour ou à un logement, pour des motifs tirés de
 l’assistance.
-Art. 4 Commission de préavis
-1 Il est institué une commission de préavis en matière de requérants d’asile.
-2 Elle est chargée de préaviser les recours contre des décisions fédérales de renvoi prononcées par le délégué aux réfugiés, ainsi que les demandes de révision déclarées recevables
-par le Département fédéral de justice et police.
-3 Les membres de la commission sont nommés par le Conseil d’Etat pour une période de 4 ans.
-4 Le Conseil d’Etat est fondé à lui attribuer d’autres tâches.
-Art. 5 Commission consultative
-1 Il est institué une commission consultative des problèmes des réfugiés, formée :
-a) de la délégation du Conseil d’Etat aux réfugiés;
-b) d’un représentant du département de l’emploi, des affaires sociales et de la santé (6);
-c) du secrétaire de la délégation du Conseil d’Etat au logement;
-d) du directeur de l’office cantonal de la population et des migrations (6);
-e) du directeur de l’office cantonal de l’emploi;
-f) du directeur de l’Hospice général;
-g) des représentants de 3 à 8 organisations d’aide aux réfugiés, proposés par celles-ci.
-2 Les membres de la commission sont nommés par le Conseil d’Etat pour une période de 4 ans.
-3 La présidence est assurée par le conseiller d’Etat qui préside la délégation aux réfugiés.
-4 La commission donne des avis à l’intention du Conseil d’Etat et des organismes concernés sur les problèmes relatifs aux réfugiés dans le cadre des compétences cantonales. Elle
-peut également formuler des observations à l’intention des autorités fédérales compétentes.
-5 La commission se réunit au moins 2 fois par an sur convocation de son président. Elle est en outre convoquée à la demande de 5 de ses membres au moins.
-6 La commission peut, en cas de besoin, faire appel à d’autres représentants de services privés ou officiels.
+[Art. 4, 5] (7)
 Art. 6 Centres d’accueil
 1 Le Conseil d’Etat peut encourager et soutenir la création de centres d’accueil pour requérants d’asile par des organismes privés.
 2 Il peut également décider la création de tels centres.
@@ -110,6 +90,7 @@ Entrée en vigueur
 28.02.2006
 25.04.2008
 15.05.2014
+15.10.2015
 
 15.08.1988
 25.05.1993
@@ -117,6 +98,7 @@ Entrée en vigueur
 28.02.2006
 24.06.2008
 15.05.2014
+19.12.2015
 
 Modifications :
 1. n.t. : 10
@@ -125,3 +107,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (5/1b)
 5. n.t. : 10
 6. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 3/3, 5/1b, 5/1d)
+7. a. : 4, 5
