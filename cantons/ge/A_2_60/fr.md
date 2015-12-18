@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 60"
 title: "Loi sur l’action publique en vue d’un développement durable (Agenda 21)"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/173553/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/173554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31248"
 format: "pdf"
 ---
@@ -36,14 +36,14 @@ de la planète et qui préserve les facultés des générations futures de satis
 Art. 2 Convergence des politiques publiques
 Le Grand Conseil et le Conseil d’Etat veillent à la cohérence des objectifs poursuivis et des modalités adoptées, dans tous les domaines de l’action publique, avec la perspective d’un
 développement durable.
-Art. 3 Orientation pluriannuelle
-Le Grand Conseil détermine les objectifs spécifiques de l’Etat en vue d’un développement durable (chapitre II de la présente loi). Ils sont revus et actualisés au moins tous les 4 ans,
+Art. 3 (6) Orientation pluriannuelle
+Le Grand Conseil détermine les objectifs spécifiques de l’Etat en vue d’un développement durable (chapitre II de la présente loi). Ils sont revus et actualisés au moins tous les 5 ans,
 durant la première année de chaque législature.
 Art. 4 (3) Calendrier de législature
 1 Le Conseil d'Etat publie et tient à jour un calendrier de législature des actions spécifiquement mises en œuvre en vue d'atteindre les objectifs déterminés par le Grand Conseil.
 2 Une évaluation de l’impact des actions mises en œuvre est réalisée en fin de législature.
 Art. 5 Evaluation
-Le Conseil d’Etat rend public, en début de législature, un rapport d’évaluation sur la mise en oeuvre de la stratégie en vue d’un développement durable durant la législature précédente.
+Le Conseil d’Etat rend public, en début de législature, un rapport d’évaluation sur la mise en œuvre de la stratégie en vue d’un développement durable durant la législature précédente.
 Art. 6 Concertation
 1 Le conseil du développement durable institué par la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997, est chargé de favoriser la concertation,
 la motivation et la participation de la société civile dans la perspective d'un développement durable.(2)
@@ -141,6 +141,10 @@ Entrée en vigueur
 16.06.2012
 21.03.2015
 
+15.10.2015
+
+19.12.2015
+
 Modifications :
 1. n. : 6A, 11A, 15A;
 n.t. : 6/2c, chap. II, 9, 11, 12-13, 15, 17
@@ -152,3 +156,4 @@ a. : 6A/d ( d. : 6A/e >> 6A/d)
 4. n. : 8A
 5. n. : (d. : 2-5°cons. >> 3-6°cons.) 2°cons., 8B;
 n.t. : 5°cons., 6°cons., chap. II, 17
+6. n.t. : 3
