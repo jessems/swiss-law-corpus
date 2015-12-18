@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/176394/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/176395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -518,19 +518,19 @@ formation continue des adultes.
 
 2 Les compétences du conseil interprofessionnel pour la formation s’étendent à l’ensemble des professions et des filières de formation régies par la loi fédérale ainsi que par la
 présente loi.
-3 Le conseil interprofessionnel pour la formation est composé de 30 membres et d’un nombre égal de suppléants et de suppléantes nommés pour 4 ans par le Conseil d’Etat, soit :
+3 Le conseil interprofessionnel pour la formation est composé de 30 membres et d’un nombre égal de suppléants et de suppléantes nommés par le Conseil d’Etat, soit : (16)
 a) 10 personnes représentant les associations professionnelles d’employeurs et d'employeuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant des
 milieux de la formation;
 b) 10 personnes représentant les associations professionnelles de travailleurs et de travailleuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant
 des milieux de la formation;
 c) 10 personnes représentant l’Etat choisies au sein des départements et des établissements de droit public concernés.
 Art. 75 Bureau et secrétariat du conseil interprofessionnel pour la formation
-1 Le conseil interprofessionnel pour la formation désigne pour 2 ans un bureau de 9 membres, composé de :
+1 Le conseil interprofessionnel pour la formation désigne pour 2 ans et 6 mois un bureau de 9 membres, composé de :
 a) 3 personnes représentant les associations professionnelles d'employeurs et d'employeuses et une personne suppléante;
 b) 3 personnes représentant les associations professionnelles de travailleurs et de travailleuses et une personne suppléante;
-c) 3 personnes représentant l’Etat et une personne suppléante.
-2 Parmi les membres du bureau, il désigne pour 2 ans, alternativement parmi les personnes représentant les associations professionnelles d'employeurs et d'employeuses ainsi que les
-associations professionnelles de travailleurs et de travailleuses, un président ou une présidente et un vice-président ou une vice-présidente.
+c) 3 personnes représentant l’Etat et une personne suppléante. (16)
+2 Parmi les membres du bureau, il désigne pour 2 ans et 6 mois, alternativement parmi les personnes représentant les associations professionnelles d'employeurs et d'employeuses
+ainsi que les associations professionnelles de travailleurs et de travailleuses, un président ou une présidente et un vice-président ou une vice-présidente. (16)
 3 L’office assure le secrétariat du conseil, lequel est chargé notamment d’assurer :
 a) le bon fonctionnement du conseil, de son bureau et des commissions constituées;
 b) la conduite des études en concertation étroite avec les services et les institutions concernés.
@@ -601,8 +601,8 @@ différends de droit civil entre un employeur ou une employeuse et une personne 
 Chapitre II Dispositions pénales et disciplinaires
 Art. 85 Infractions à la loi et abus de titres
 1 Est puni de l’amende quiconque :
-a) forme des personnes sans en avoir obtenu l’autorisation de la part de l’office;
 
+a) forme des personnes sans en avoir obtenu l’autorisation de la part de l’office;
 b) forme des personnes sans avoir conclu un contrat d’apprentissage, sans avoir soumis le contrat d’apprentissage à l’approbation de l’office ou en le lui soumettant tardivement;
 c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
 d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente.
@@ -669,6 +669,7 @@ L sur la formation professionnelle
 04.10.2013
 15.02.2014
 27.08.2015
+15.10.2015
 
 01.01.2011
 01.01.2011
@@ -676,6 +677,7 @@ L sur la formation professionnelle
 01.01.2014
 15.02.2014
 01.09.2013
+19.12.2015
 
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
@@ -696,3 +698,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 13. n.t. : 61/1b
 14. n.t. : rectification selon 7C/1, B 2 05 (60/5)
 15. n.t. : 71A
+16. n.t. : 74/3 phr. 1, 75/1, 75/2
