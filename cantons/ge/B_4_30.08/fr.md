@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 30.08"
 title: "Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale"
 lang: "fr"
-version: "2014-11-05"
-source: "https://www.lexfind.ch/tolv/174309/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/174310/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31319"
 format: "pdf"
 ---
@@ -98,8 +98,8 @@ l’alinéa 1.(3)
 Chapitre IV Commission de santé et de sécurité au travail au sein de l'administration(3)
 Art. 10 Commission de santé et de sécurité au travail (3)
 1 Le Conseil d’Etat crée une commission de santé et de sécurité au travail (ci‑après : la commission) dont il nomme le président. Cette commission comprend des représentants de
-chaque département et des services spécialisés, ainsi que des représentants du personnel choisis au sein de l'administration. Le mandat de la commission est de 4 ans. Le secrétariat
-de la commission est assuré par l'office du personnel.(3)
+chaque département et des services spécialisés, ainsi que des représentants du personnel choisis au sein de l'administration. Le mandat de la commission est de 5 ans. Le secrétariat
+de la commission est assuré par l'office du personnel.(8)
 2 La commission établit périodiquement un rapport sur les activités en matière d'hygiène, de protection de la santé et de sécurité au travail au sein de l'administration. (3)
 3 La commission a pour mission :
 a) d’assister le Conseil d’Etat dans la définition et la mise en œuvre d’une politique coordonnée de prévention des risques professionnels dans l’administration publique. A cet
@@ -146,6 +146,7 @@ Entrée en vigueur
 24.04.2013
 15.05.2014
 29.10.2014
+16.12.2015
 
 28.02.2006
 11.11.2008
@@ -154,6 +155,7 @@ Entrée en vigueur
 01.05.2013
 15.05.2014
 05.11.2014
+19.12.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (7/5)
@@ -163,3 +165,4 @@ Modifications :
 5. n.t. : Remplacement de « service de santé de la jeunesse » par « service de santé de l'enfance et de la jeunesse » : 7/5
 6. n.t. : rectification selon 7C/1, B 2 05 (7/5)
 7. n.t. : 7/5
+8. n.t. : 10/1
