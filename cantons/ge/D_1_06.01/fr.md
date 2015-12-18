@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/169511/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/169512/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
@@ -107,8 +107,8 @@ Art. 10 Instruction et décision
 1 Le département instruit les demandes reçues. Il peut solliciter du requérant tout renseignement ou pièce complémentaires ainsi que faire examiner le projet présenté par un expert
 indépendant.
 2 Sur la base de son examen, le département est habilité à octroyer toute subvention inférieure ou égale à 60 000 F.
-3 Les dossiers portant sur un montant supérieur sont soumis au préavis de la commission consultative visée à l’article 11 ou du groupe interdépartemental aux affaires internationales
-(GIAI) pour les projets et actions visés à l'article 3, alinéa 1, lettre d. Ils sont ensuite transmis au Conseil d’Etat pour décision.(1)
+3 Les dossiers portant sur un montant supérieur sont soumis au préavis de la commission consultative visée à l’article 11 pour les projets et actions visés à l'article 3, alinéa 1, lettre d.
+Ils sont ensuite transmis au Conseil d’Etat pour décision.(9)
 4 Les décisions du Conseil d’Etat ou du département portant sur l’octroi, la quotité ou le refus d’une subvention ou d’une quelconque prestation sont définitives et ne sont pas
 susceptibles de recours. Elles peuvent être assorties de charges ou de conditions.
 Art. 11(7) Commission consultative
@@ -217,6 +217,7 @@ Entrée en vigueur
 04.03.2013
 05.03.2014
 28.05.2014
+16.12.2015
 
 18.05.2010
 07.07.2011
@@ -224,6 +225,7 @@ Entrée en vigueur
 04.03.2013
 12.03.2014
 01.06.2014
+19.12.2015
 
 Modifications :
 1. n. : 3/1f, 3/1g, 5/5, 9/3, 21/3;
@@ -236,3 +238,4 @@ n.t. : 11/3
 6. n.t. : rectification selon 7C/1, B 2 05 (4/2, 9/3)
 7. n. : 5/6, 5/7; n.t. : 4/1, 4/3, 5/4, 8/2, 8/5, 11
 8. n.t. : 14/4
+9. n.t. : 10/3
