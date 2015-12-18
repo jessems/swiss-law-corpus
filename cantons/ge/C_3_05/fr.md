@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 3 05"
 title: "Loi sur la culture"
 lang: "fr"
-version: "2013-07-27"
-source: "https://www.lexfind.ch/tolv/172383/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/172385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31140"
 format: "pdf"
 ---
@@ -37,8 +37,7 @@ Art. 3 Principes
 Chapitre II Compétences
 Art. 4 Rôle du canton
 1 En concertation avec les villes et les communes, le canton établit une politique culturelle coordonnée notamment par la répartition des compétences entre les collectivités publiques.
-2 Sur cette base, le canton fixe les grandes orientations et les priorités de sa politique culturelle ainsi que les mesures de financement y relatives, tous les 4 ans, dans le programme de
-législature.
+2 Sur cette base, le canton fixe les grandes orientations et les priorités de sa politique culturelle ainsi que les mesures de financement y relatives dans le programme de législature. (1)
 3 Il instaure, avec la Ville de Genève et les autres communes, la consultation des milieux culturels par le biais du conseil consultatif de la culture prévu au chapitre IV.
 4 Il veille à ce que le principe de concertation énoncé à l’alinéa 1 soit respecté.
 Art. 5 Tâches
@@ -58,7 +57,7 @@ Art. 7 Formes de soutien
 2 Les subventions cantonales sont prioritairement destinées au financement des institutions d’intérêt stratégique.
 3 Le canton peut soutenir les artistes et promouvoir la relève artistique notamment en allouant des bourses, des prix ainsi que des aides à la création ou en mettant à disposition des
 ateliers et résidences d’artistes en Suisse ou à l’étranger.
-4 Le cantonpeut allouer des aides individuelles dans le cadre de l’accès et de l’encouragement à la culture.
+4 Le canton peut allouer des aides individuelles dans le cadre de l’accès et de l’encouragement à la culture.
 5 Le canton peut commander et acquérir des œuvres, mobiles ou intégrées aux bâtiments et espaces publics, conformément à la loi relative au Fonds cantonal d’art contemporain, du 7
 mai 2010.
 Art. 8 Infrastructures des institutions et lieux culturels
@@ -114,10 +113,17 @@ C 3 05
 
 L sur la culture
 
-Modification : néant
-
 Date d'adoption
-16.05.2013
 
 Entrée en vigueur
+
+16.05.2013
+
 27.07.2013
+
+15.10.2015
+
+19.12.2015
+
+Modification :
+1. n.t. : 4/2
