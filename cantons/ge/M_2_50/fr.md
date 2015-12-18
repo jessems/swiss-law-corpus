@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50"
 title: "Loi sur la viticulture"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178322/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/178323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31692"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ b) de protéger le vignoble;
 c) d’encourager une production viti-vinicole de qualité.
 Art. 2 Autorités compétentes
 1 Le département chargé de l'agriculture (ci-après : département) applique la présente loi sous réserve des compétences du département chargé de la santé. (1)
-2 Le département est assisté dans sa tâche par diverses commissions nommées par le Conseil d’Etat, ainsi que par la communauté interprofessionnelle des vins de Genève (ci-après :
+2 Le département est assisté dans sa tâche par diverses commissions nommées par le Conseil d’Etat, ainsi que par l’Interprofession du vignoble et des vins de Genève (7) (ci-après :
 l’Interprofession).
 Art. 3 Compétences du département
 Le département a notamment pour tâches :
@@ -51,8 +51,7 @@ b) pour la production non vineuse : de s’assurer que le raisin provenant de su
 Art. 5 (1)
 Art. 6 Compétences de l’Interprofession
 1 L’Interprofession est un organe consultatif de droit privé, habilité à formuler des propositions.
-2 Le Conseil d’Etat peut lui confier des tâches spécifiques en matière de viticulture. Lorsque tel est le cas, les représentants de l'Interprofession sont soumis à la loi sur les
-commissions officielles, du 18 septembre 2009. (4)
+2 Le Conseil d’Etat peut lui confier des tâches spécifiques en matière de viticulture. (6)
 Art. 7 Définitions
 1 On entend par vigne toute surface, au sens de l’article 1 de l’ordonnance fédérale sur la viticulture, du 7 décembre 1998 (ci-après : l’ordonnance fédérale), destinée à la production de
 raisins, à des fins vinicoles ou non vinicoles.
@@ -94,7 +93,6 @@ chargé de la protection de la nature et avoir consulté l’Interprofession.
 Art. 13 Reconstitution
 Toute reconstitution de vigne doit être annoncée au département, dans le cadre de la mise à jour annuelle du registre des vignes.
 Art. 14 Cépages et porte-greffes
-
 Le Conseil d’Etat fixe par voie réglementaire la liste des cépages et porte-greffes autorisés sur le territoire cantonal, après avoir consulté l’Interprofession.
 
 Chapitre III Protection du vignoble
@@ -175,8 +173,8 @@ sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas, de prime abord, quelles sont les personnes
 responsables.
 3 L'action pénale se prescrit par 7 ans. (2)
-
 Art. 33 Dispositions pénales
+
 1 Les autorités compétentes, au sens des articles 3 à 5 de la présente loi, peuvent dénoncer au Ministère public les infractions aux dispositions pénales fédérales. (5)
 2 (2)
 3 La confiscation des gains et avantages procurés par l’infraction est réservée.
@@ -214,11 +212,15 @@ Entrée en vigueur
 11.11.2008
 02.07.2010
 26.09.2010
+15.10.2015
+19.12.2015
 
 27.01.2007
 11.11.2008
 31.08.2010
 01.01.2011
+19.12.2015
+19.12.2015
 
 Modifications :
 1. n. : 3/e;
@@ -228,3 +230,5 @@ a. : 5
 3. n.t. : rectification selon 7C/1, B 2 05 (3/d)
 4. n.t. : 6/2
 5. n.t. : 33/1
+6. n.t. : 6/2
+7. n.t. : rectification selon 7C/1, B 2 05 (2/2)
