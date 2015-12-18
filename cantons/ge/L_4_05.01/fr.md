@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/172250/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/172251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -98,12 +98,13 @@ l) donner son préavis sur les projets de plans de site établis par l’un des 
 m) donner son préavis sur tout projet de travaux concernant un immeuble situé dans le périmètre d’un plan de site;
 n) donner son préavis sur tout projet d’emploi de procédés publicitaires sur un immeuble classé ou protégé; (6)
 o) donner son préavis sur les mesures conservatoires nécessaires (art. 5 et 32 de la loi);
-p) intéresser par divers moyens l’opinion publique à la protection des monuments, de la nature et des sites (art. 1 de la loi).
+p) intéresser par divers moyens l’opinion publique à la protection des monuments, de la nature et des sites (art. 1 de la loi);
+q) donner son préavis sur les attributions de subvention à la restauration (art. 42E de la loi). (29)
 3 Il appartient au département de saisir la commission ou les sous-commissions concernées des projets pour lesquels un préavis ou des propositions sont requis en application de
 l’alinéa 2.(6)
 4 Lorsqu'une demande d'autorisation est soumise à la procédure d'autorisation accélérée, la commission délègue d'office ses pouvoirs au service compétent, à l'exception des
-demandes d'autorisation portant sur des constructions, installations ou sites classés. Le département peut toutefois consulter la commission lorsque l'importance du dossier l'exige. (28)
 
+demandes d'autorisation portant sur des constructions, installations ou sites classés. Le département peut toutefois consulter la commission lorsque l'importance du dossier l'exige. (28)
 [Art. 6, 7] (11)
 Art. 8 (21)
 
@@ -182,8 +183,8 @@ a) la situation et la propriété de l’immeuble ou du meuble;
 b) les motifs de protection;
 c) l’état de conservation de l’objet de la proposition.
 2 Elle est accompagnée des pièces justificatives utiles.
-Art. 22(1) Examen et préavis
 
+Art. 22(1) Examen et préavis
 1 La procédure de classement au sens de l’article 12 de la loi est ouverte :
 a) sans autre, lorsqu’il s’agit d’une demande de classement au sens de l’article 10, alinéa 2, de la loi;
 b) sur décision du département, lorsque la proposition émane de la commission ou d’une personne n’ayant pas qualité pour déposer une demande. Dans ce dernier cas, la
@@ -268,7 +269,6 @@ c) de présenter toute suggestion sur l’emploi du fonds.
 Composition
 
 3 Le conseil est composé de 7 membres, soit :
-
 a) 2 membres désignés par chacun des départements;
 b) 3 membres désignés par la commission des monuments, de la nature et des sites.
 4 Le conseil, qui désigne son président, s’organise librement.
@@ -284,29 +284,12 @@ Art. 39 Compte rendu
 Les opérations concernant ce fonds figurent chaque année au rapport de gestion du Conseil d’Etat.
 
 Section 6A (15) Subvention à la restauration de bâtiments à vocation d'habitation
-Art. 39A(15) Affectation
+Art. 39A(29) Affectation
 Le crédit ouvert au titre de subvention cantonale est mis à la disposition du département pour encourager la restauration et/ou la réhabilitation de bâtiments à vocation d'habitation
-dignes d'intérêt au sens de l'article 42C de la loi.
-Art. 39B(15) Commission d'attribution
-Compétence
-
-1 La commission est consultative. Elle donne son préavis sur toutes les demandes de subvention à la restauration adressées au département, ainsi que sur les propositions de
-subvention que celui-ci formule.
-Composition
-
-2 La commission d'attribution est composée de dix membres, soit :
-a) 7 membres du conseil consultatif du Fonds cantonal des monuments, de la nature et des sites;
-b) 3 membres représentant chacune des entités énoncées à l'article 42E de la loi.
-3 La commission élit son président pour une année. Ce mandat est renouvelable. La commission peut déléguer ses compétences à une sous-commission permanente ou
-occasionnelle.
-Mandat
-
-4 Les membres sont soumis aux dispositions de la loi sur les commissions officielles, du 18 septembre 2009. (21)
-Fonctionnement
-
-5 La commission se réunit aussi souvent que nécessaire. Le département assure le secrétariat et tient la comptabilité du crédit de subvention. Les frais de fonctionnement sont
-supportés par la subvention cantonale.(21)
-6 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (21)
+dignes d'intérêt au sens de l'article 42C de la loi. Le département tient la comptabilité du crédit de subvention.
+Art. 39B(29) Commission d'attribution
+La commission donne son préavis sur toutes les demandes de subvention à la restauration adressées au département, ainsi que sur les propositions de subvention que celui-ci
+formule.
 Art. 39C(15) Demande de subvention
 1 Ne peuvent faire l'objet d'une subvention que les travaux au bénéfice d'une autorisation de construire.
 2 Les demandes de subvention sont établies en fonction de la valeur patrimoniale du bâtiment et doivent être accompagnées de toutes pièces utiles et complémentaires à celles déjà
@@ -326,8 +309,7 @@ subvention.(25)
 rapportent.(25)
 Art. 39E (15) Autre subvention
 L'octroi d'une subvention au sens des articles 42A à 42H de la loi exclut, en principe, le bénéfice de celle instituée par l'article 22 de ladite loi.
-Art. 39F(15) Compte rendu
-La commission établit chaque année à l'intention du Conseil d'Etat un rapport sur son activité durant l'exercice écoulé.
+Art. 39F(29)
 
 Chapitre III Dispositions finales et transitoires
 Art. 40 Clause abrogatoire
@@ -410,6 +392,7 @@ Entrée en vigueur
 24.07.2013
 15.05.2014
 28.01.2015
+16.12.2015
 
 18.05.2010
 14.04.2011
@@ -418,6 +401,7 @@ Entrée en vigueur
 31.07.2013
 15.05.2014
 04.02.2015
+19.12.2015
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -454,3 +438,4 @@ a. : 4/2, 4/5, 8
 26. n.t. : 1
 27. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
 28. n. : 5/4
+29. n. : 5/2q; n.t. : 39A, 39B; a. : 39F
