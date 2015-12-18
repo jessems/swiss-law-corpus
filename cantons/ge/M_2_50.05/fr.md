@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2013-07-31"
-source: "https://www.lexfind.ch/tolv/179471/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/179472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -36,14 +36,12 @@ Art. 3 Autorités compétentes
 présent règlement, sous réserve des compétences du département chargé du service de la consommation et des affaires vétérinaires.
 2 Les autorités cantonales compétentes peuvent, le cas échéant, collaborer avec le contrôle suisse du commerce des vins (CSCV) et d'autres organismes.
 Art. 4 Interprofession
-1 La communauté interprofessionnelle des vins de Genève (ci-après : l'Interprofession) communique au département le nom de ses représentants, au sens de l'article 6, alinéa 2, de la
-loi.(1)
-2 L'Interprofession est consultée pour donner des avis et peut formuler des propositions sur toutes les questions relatives à la viti-viniculture, ainsi que sur tous les projets de
-modification de la législation et de la réglementation en la matière.
+1 (5)
+2 L’Interprofession du vignoble et des vins de Genève (ci-après : l'Interprofession) est consultée pour donner des avis et peut formuler des propositions sur toutes les questions
+relatives à la viti-viniculture, ainsi que sur tous les projets de modification de la législation et de la réglementation en la matière.(5)
 3 Lorsqu'elle est saisie de tâches spécifiques par le département, un représentant de la direction générale assiste à ses travaux et tient un procès-verbal de ses séances. En fonction
 des objets traités, il peut être fait appel à des représentants des milieux de la consommation, de la restauration ou du service de la consommation et des affaires vétérinaires, lesquels
 sont habilités également à assister aux séances.
-4 Les membres de l’Interprofession sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 Art. 5 Commission consultative d'experts du cadastre viticole
 1 La commission consultative d'experts du cadastre viticole (ci-après : la commission du cadastre) est composée de :
 a) 5 viticulteurs répartis par région, soit 2 dont l'exploitation se situe sur la rive droite, 1 dans la région Arve-Lac et 2 dans la région Arve-Rhône;
@@ -96,9 +94,9 @@ Le plan du cadastre viticole, au sens de l'article 8 de la loi, est établi par 
 Art. 10 Registre des vignes
 1 Le registre des vignes complète le plan et décrit les particularités des surfaces plantées en vigne ou en cours de reconstitution, sises sur le territoire du canton de Genève et sur les
 parcelles en France pouvant prétendre à l'AOC Genève. Il est mis à jour annuellement. (2)
-
 2 A cette fin, chaque exploitant doit fournir à la direction générale, sur une formule ad hoc, les données suivantes :
 a) son nom et celui du propriétaire foncier;
+
 b) les indications cadastrales (numéro de la parcelle, surface totale en ares, commune, lieu-dit);
 c) la surface plantée en vigne ou en reconstitution, en distinguant les parcelles destinées à une production vinicole ou non vinicole;
 d) l'année de plantation ou d'arrachage;
@@ -178,8 +176,8 @@ Art. 24 Mise à ban – Interdiction de pénétrer dans les vignes
 
 Titre III Appellations et désignations des vins
 Chapitre I Dispositions générales
-
 Art. 25 Classement des vins
+
 1 Les vins sont classés de la manière suivante :
 a) vins d'appellation d'origine contrôlée (AOC);
 b) vins de pays;
@@ -270,9 +268,9 @@ cette période supplémentaire est nécessaire pour l'évaluation des résultats
 4 En fonction de l'aptitude de la nouvelle variété à produire des vins de qualité, le requérant peut solliciter auprès de la direction générale l'introduction de cette nouvelle variété dans la
 liste cantonale des cépages autorisés en AOC.
 Art. 34 Méthodes de culture autorisées
-
 1 La densité de plantation doit s'élever à 4 000 pieds/hectare au minimum ou le système de conduite doit permettre d'obtenir un rapport feuille/fruit correspondant au minimum à 1 m 2
 de surface folière exposée (SFE) par kilo de raisin produit.
+
 2 La vigne doit être plantée et cultivée uniformément sur l'ensemble de la surface.
 Art. 35 Méthodes de vinification autorisées
 Seules les pratiques et traitements œnologiques figurant à l'annexe 1 de l'ordonnance du DFI sur les boissons alcooliques, du 23 novembre 2005, selon état au 1 er janvier 2009, sont
@@ -350,8 +348,8 @@ périmètre et d'une proposition d'appellation.
 2 Les plans, après avoir été soumis à la commission du cadastre pour préavis, sont mis à l'enquête publique pendant 30 jours, par publication dans la Feuille d'avis officielle.
 3 A la fin de l'enquête publique, le département, après avoir traité les oppositions et obtenu le préavis de la commission du cadastre sur ces dernières, approuve le périmètre.
 4 La décision du département est publiée dans la Feuille d'avis officielle.
-
 5 Toute modification des périmètres est soumise à la même procédure.
+
 Art. 53 Critères de délimitation
 1 Le périmètre nécessaire pour l'obtention d'une AOC Premier cru doit avoir en principe une surface totale minimale de 1 hectare, si possible d'un seul tenant.
 2 Seules peuvent être prises en considération les parcelles orientées du nord-est au nord-ouest en passant par le sud, à l'exclusion de celles qui sont orientées au nord.
@@ -362,76 +360,55 @@ haies, bois ou ravins.
 6 Pour une désignation « coteau », le vignoble doit être situé sur le versant d'une colline reconnue comme telle par sa configuration géographique.
 Art. 54 Teneurs naturelles en sucre
 Les vins bénéficiant de la mention AOC Premier cru doivent être issus de vendanges dont les teneurs naturelles minimales en sucre sont les suivantes :
-% Brix
-1°
-
-° Oechslé
-
-vins tranquilles
-
-2°
-
+% Brix ° Oechslé
+1° vins tranquilles
 a)
+b)
+c)
+d)
 
 chasselas et riesling-sylvaner
+gamay
+autres cépages blancs
+autres cépages rouges
 
 17,6%
 
 72,4°
 
-b)
-
-gamay
-
 19,8%
 
 82,1°
 
-c)
-
-autres cépages blancs
-
 19,8%
 
 82,1°
-
-d)
-
-autres cépages rouges
 
 20,2%
 
 83,9°
 
-vins mousseux
-a)
-
-cépages blancs
-
 15,2%
 
 62,0°
-
-b)
-
-cépages rouges
 
 17,0%
 
 69,6°
 
-Art. 55 Normes de limitation de la production
-Le rendement autorisé est limité à :
+2° vins mousseux
 a)
-
-chasselas et riesling-sylvaner
-
-80 hl/hectare
-
 b)
 
-autres cépages
+cépages blancs
+cépages rouges
 
+Art. 55 Normes de limitation de la production
+Le rendement autorisé est limité à :
+a) chasselas et riesling-sylvaner
+b) autres cépages
+
+80 hl/hectare
 70 hl/hectare
 
 Art. 56 Elaboration et conditionnement
@@ -469,74 +446,57 @@ régionale ou communale pouvant être indiquée sur l'étiquette d'un vin AOC Ge
 5 Toute mention du nom d'une région française pour les vins issus de raisins en provenance du territoire français est exclue. (2)
 Art. 60 Teneurs naturelles en sucre
 Les vins bénéficiant de la mention AOC Genève doivent être issus de vendanges dont les teneurs naturelles minimales en sucre sont les suivantes :
-% Brix
-1°
-
-2°
-
-° Oechslé
-
-vins tranquilles
+% Brix ° Oechslé
+1° vins tranquilles
 a)
+b)
+c)
+d)
+e)
+f)
 
 chasselas
+riesling-sylvaner
+gamay
+dornfelder, dunkelfelder, galotta
+autres cépages blancs
+autres cépages rouges
+
+2° vins mousseux
 
 15,2%
 
 62,0°
-
-b)
-
-riesling-sylvaner
 
 16,0%
 
 65,4°
 
-c)
-
-gamay
-
 17,0%
 
 69,6°
-
-d)
-
-dornfelder, dunkelfelder, galotta
 
 17,2%
 
 70,6°
 
-e)
-
-autres cépages blancs
-
 17,6%
 
 72,4°
-
-f)
-
-autres cépages rouges
 
 18,2%
 
 75,0°
 
-vins mousseux
 a)
+b)
 
 cépages blancs
+cépages rouges
 
 15,2%
 
 62,0°
-
-b)
-
-cépages rouges
 
 17,0%
 
@@ -544,41 +504,27 @@ cépages rouges
 
 Art. 61 Normes de limitation de la production
 Le rendement autorisé est limité à :
-1°
-
-2°
-
-vins tranquilles
+1° vins tranquilles
 a)
-
-chasselas et riesling-sylvaner
-
-95 hl/hectare
-
 b)
-
-gamay
-
-90 hl/hectare
-
 c)
 
+chasselas et riesling-sylvaner
+gamay
 autres cépages blancs et rouges
 
+95 hl/hectare
+90 hl/hectare
 80 hl/hectare
 
-vins mousseux
-
+2° vins mousseux
 a)
-
-cépages blancs
-
-112 hl/hectare
-
 b)
 
+cépages blancs
 cépages rouges
 
+112 hl/hectare
 96 hl/hectare
 
 Titre IV Contrôle de la vendange
@@ -644,6 +590,7 @@ c) étalonner ses réfractomètres;
 d) déterminer le volume des récipients qui seront utilisés pour encaver la vendange et inscrire le résultat sur ces derniers, de manière indélébile.
 
 Chapitre IV Opérations pendant la vendange
+
 Art. 72 Obligations de l'encaveur
 L'encaveur doit :
 a) déterminer la quantité du lot de vendange en kilogrammes;
@@ -663,7 +610,6 @@ b) l'exactitude des mesures de la teneur naturelle en sucre;
 c) le classement qualitatif des moûts;
 d) l'établissement correct des bulletins de contrôle;
 e) la véracité des données figurant sur ledit bulletin.
-
 Art. 74 Arbitrage
 Tout litige entre l'encaveur et l'exploitant relatif à la mesure de la teneur naturelle en sucre est arbitré par le service de la consommation et des affaires vétérinaires, qui rend une
 décision définitive dans un délai maximum d'une demi-journée.
@@ -737,6 +683,7 @@ b) métaux (fer et cuivre);
 c) polyphénols totaux, intensité colorante et anthocyanes;
 d) recherche de l'origine des troubles;
 e) mise en culture, comptage des germes totaux;
+
 f) tests de stabilité;
 g) essais de collage.
 Art. 82 Analyses spécifiques
@@ -751,7 +698,6 @@ Art. 85 Expertises viticoles
 Les expertises viticoles ont pour but de chiffrer le montant d'un préjudice causé à un vignoble.
 
 Titre VI Economie viti-vinicole
-
 Chapitre I Gestion de la production
 Art. 86 Paiement à la qualité
 Le paiement de la vendange doit être effectué de manière à favoriser sa qualité.
@@ -815,18 +761,22 @@ Titre VII Emoluments
 Art. 98 Perception
 La direction générale est autorisée à percevoir des émoluments conformément aux dispositions du présent règlement.
 Art. 99 Programme d'analyses de vin
+
 L'émolument perçu pour les travaux liés au programme d'analyses de vin et aux analyses et prestations complémentaires est fixé forfaitairement, par échantillon déposé à la direction
 générale, à :
 a)
 b)
 c)
 
+8,50 F
+
 programme complet
+
+7F
+
 programme partiel, par groupe
 analyses et prestations complémentaires
 
-8,50 F
-7F
 11 F
 
 Art. 100 Analyses spécifiques
@@ -834,15 +784,12 @@ L'émolument perçu pour les travaux liés aux analyses spécifiques de raisins,
 Art. 101 Interprétations des analyses de sol
 Les interprétations des analyses de sol font l'objet d'un émolument en fonction du tarif suivant :
 a)
-
-analyses périodiques, par interprétation
-
-15 F
-
 b)
 
+analyses périodiques, par interprétation
 analyses de reconstitution, par interprétation
 
+15 F
 25 F
 
 Art. 102 Expertises viticoles
@@ -955,6 +902,7 @@ Art. 109 Clause abrogatoire
 Le règlement d'application de la loi sur la viticulture, du 25 juillet 2001, ainsi que le règlement sur les vins genevois, du 28 juin 2000, sont abrogés.
 Art. 110 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
 Art. 111 Dispositions transitoires
 1 Les cépages à l'essai au sens de l'article 33 sont admis en AOC Premier cru jusqu'au millésime 2011.
 2 Les vins des millésimes 2009 et 2010 issus des aires géographiques de production communales et régionales au sens des articles 58 et 59 peuvent être étiquetés, en remplacement
@@ -991,9 +939,11 @@ Entrée en vigueur
 
 03.09.2012
 24.07.2013
+16.12.2015
 
 03.09.2012
 31.07.2013
+19.12.2015
 
 Modifications :
 1. n. : 4/4, 5/5, 6/4, 7/3; n.t. : 4/1
@@ -1001,3 +951,4 @@ Modifications :
 n.t. : 10/1, 10/4, 57, 58/1, 59/1
 3. n.t. : rectification selon 7C/1, B 2 05 (5/1c)
 4. n. : 111/4
+5. n.t. : 4/2; a. : 4/1, 4/4
