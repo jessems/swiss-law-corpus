@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 65"
 title: "Loi sur les relations et le développement de la Genève internationale"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/175414/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/175416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31421"
 format: "pdf"
 ---
@@ -29,11 +29,8 @@ organisations internationales non gouvernementales (ONG) et les organisations in
 2 Elle vise à développer des relations harmonieuses avec ces dernières et à leur procurer des solutions adéquates et concertées aux problèmes qu’elles peuvent rencontrer, ainsi qu’à
 assurer un dialogue permanent en vue d’anticiper et de résoudre toute question qui pourrait se poser dans le cadre de leurs activités locales.
 3 Elle a également pour objectif de mettre à disposition du Conseil d’Etat une cellule de réflexion sur l’évolution de la Genève internationale.
-Art. 2 Mise en œuvre
-Pour mettre en œuvre les buts de la présente loi, le Conseil d’Etat s’appuie sur les organes suivants :
-a) le délégué aux relations de la Genève internationale;
-b) le groupe interdépartemental aux affaires internationales (ci-après : groupe);
-c) la commission consultative en relation avec la Genève internationale (ci‑après : commission).
+Art. 2 (2) Mise en œuvre
+Pour mettre en œuvre les buts de la présente loi, le Conseil d’Etat s’appuie sur le délégué aux relations de la Genève internationale.
 
 Chapitre II Délégué
 Art. 3 Nomination et tâches
@@ -49,39 +46,12 @@ régies et les institutions pédagogiques et de formation.
 4 Il est consulté sur tout projet relatif aux affaires internationales et propose toute modification légale ou réglementaire susceptible d’améliorer les relations entre le canton et les
 organisations internationales.
 5 Il peut s’associer ou mandater des experts extérieurs à l’administration pour mener à bien certaines missions ou atteindre des objectifs précis et concrets.
-6 Il présente tous les 4 ans au Grand Conseil un rapport portant sur ses activités ainsi que sur celles du groupe interdépartemental et de la commission consultative sur les relations
-avec la Genève internationale.
+6 Il présente tous les 5 ans au Grand Conseil un rapport portant sur ses activités. (2)
 Art. 4 Moyens
-1 Le délégué dispose des moyens budgétaires et des ressources humaines nécessaires à son activité.
-2 Il préside le groupe et assiste aux travaux de la commission.
+Le délégué dispose des moyens budgétaires et des ressources humaines nécessaires à son activité.
 
-Chapitre III Groupe interdépartemental
-Art. 5 Composition
-1 Le groupe se compose des hauts fonctionnaires liés à la Genève internationale dans chacun des départements.
-2 Ses membres sont désignés par les chefs de département.
-3 Le délégué le préside.
-Art. 6 Compétences
-Le groupe assiste le délégué en proposant des solutions adéquates et coordonnées aux problèmes qui relèvent de l’accueil, de l’implantation et du maintien des organisations
-internationales à Genève.
-Art. 7 Réunions
-Le groupe se réunit au minimum chaque trimestre, sur convocation du délégué.
-
-Chapitre IV Commission consultative sur les relations avec la Genève internationale
-Art. 8 Nomination et réunions
-1 Il est constitué une commission composée de 7 à 11 membres, présidée par le délégué.
-2 Ses membres sont nommés par le Conseil d’Etat.
-3 Elle se réunit au moins deux fois par an.
-Art. 9 Composition
-1 La commission est composée des principaux partenaires de la Genève internationale.
-2 Des représentants des organisations internationales gouvernementales peuvent y siéger en qualité de membres invités.
-3 Les représentants de la Confédération, du canton, des communes, de la région et des organismes publics chargés des relations avec les organisations internationales, ainsi que les
-instituts et écoles internationaux, publics et privés, et les structures d’accueil, assistent aux travaux en tant que de besoin.
-Art. 10 Compétences
-La commission conseille le président du Conseil d’Etat et le délégué pour toutes les questions ayant trait à l’accueil, l’implantation et le maintien des organisations internationales dans
-le canton et peut faire toute proposition à cet égard.
-
-Chapitre V Dispositions finales et transitoires
-Art. 11 Règlement d’exécution et entrée en vigueur
+Chapitre III(2) Dispositions finales et transitoires
+Art. 5 (2) Règlement d’exécution et entrée en vigueur
 1 Le Conseil d’Etat édicte les dispositions d’application nécessaires.
 2 Il fixe la date d’entrée en vigueur de la présente loi.
 
@@ -102,8 +72,12 @@ Entrée en vigueur
 01.03.2005
 
 11.11.2008
+15.10.2015
 
 11.11.2008
+19.12.2015
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+2. n.t. : 2, 3/6;
+a. : 4/2, chap. III, chap. IV (d. : chap. V >> chap. III), 5, 6, 7, 8, 9, 10 (d. : 11 >> 5)
