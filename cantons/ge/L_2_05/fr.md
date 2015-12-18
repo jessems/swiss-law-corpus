@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/178006/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/178007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -455,10 +455,10 @@ rapport de gestion des Services industriels. Les comptes annuels d’exploitatio
 commission interne du personnel instituée à l’alinéa 6 ci-après.
 5 L’exploitation du réseau primaire et son bon fonctionnement sont soumis au contrôle du département (33).
 6 Il est institué une commission interne du personnel affecté au réseau primaire ayant notamment pour tâche d’examiner les questions relevant de son exploitation, qui comprend 7
-représentants du personnel concerné élus tous les 4 ans au scrutin proportionnel. Si elle procède à l’examen d’une installation du réseau primaire, elle en avise préalablement le chef
+représentants du personnel concerné élus tous les 5 ans au scrutin proportionnel. Si elle procède à l’examen d’une installation du réseau primaire, elle en avise préalablement le chef
 d’exploitation. La commission se réunit en fonction des besoins ou sur demande des représentants du personnel, mais au moins 10 fois par an. Elle adresse au chef d’exploitation, le
 cas échéant à d’autres autorités, tout rapport qu’elle estime utile sur le fonctionnement du réseau primaire. La commission rencontre régulièrement le chef d’exploitation. Elle nomme
-son président et adopte son règlement interne.
+son président et adopte son règlement interne.(37)
 
 Chapitre III(19) Installations privées et obligations des particuliers
 Art. 64(19) Gestion des eaux pluviales (35)
@@ -934,9 +934,8 @@ a. : 39, titre III, 52, 107/2
 25.01.1990 24.03.1990
 15. n.t. : section 3 du chap. II du titre IV,
 12.03.1993 01.01.1994
-§1 de la section 3 du chap. II du titre IV, 84-88, §2 de la section 3 du chap. II du titre IV, 89-91, §3 de la section 3 du
-chap. II du titre IV, 92, section 4 du
-chap. II du titre IV, §1 de la section 4 du chap. II du titre IV, ( d. : 84-97 >> 93-106);
+§1 de la section 3 du chap. II du titre IV, 84-88, §2 de la section 3 du chap. II du titre IV, 89-91, §3 de la section 3 du chap. II du titre IV, 92, section 4 du chap. II du titre IV, §1
+de la section 4 du chap. II du titre IV, (d. : 84-97 >> 93-106);
 a. : 107-114
 16. n.t. : dénomination du département (3/2-3, 49/2, 59/2, 60/1)
 28.04.1994 25.06.1994
@@ -995,3 +994,5 @@ n.t. : 45/2, 46/1, 47/c, 58/2, 60 (note), 60/1, 64 (note), 64/2, 76 (note), 76/1
 a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV du titre V, chap. V du titre V
 36. n.t. : rectification selon 7C/1, B 2 05 (15/3 phr. 1, 15/6)
 15.02.2014 15.02.2014
+37. n.t. : 63C/6
+15.10.2015 19.12.2015
