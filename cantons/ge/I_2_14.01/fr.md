@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177107/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/177108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ locaux (art. 14A du concordat);(11)
 o) tenir à jour la liste des entreprises de sécurité autorisées; cette liste est publique. (5)
 Art. 5 Commission d’examen pour les entreprises de sécurité
 1 La commission d’examen pour les entreprises de sécurité (ci-après : la commission d’examen) est composée de 2 membres titulaires et de 2 membres suppléants, nommés pour une
-période de 4 ans.
+période de 5 ans.(13)
 2 Elle est notamment compétente pour :
 a) faire passer les examens portant sur la connaissance de la profession d’agent de sécurité privé et de la législation applicable en la matière (art. 8, al. 1, lettre f, et art. 9, al. 2,
 du concordat);
@@ -93,8 +93,8 @@ officielle.
 destruction de la carte.
 3 Les frais d'établissement d'une nouvelle carte de légitimation sont à la charge de l'entreprise.
 Art. 10 Examen pour les chefs d’entreprises et de succursales
-1 L’examen est organisé par le service des armes, explosifs et autorisations selon les besoins, en principe au moins une fois par année.
 
+1 L’examen est organisé par le service des armes, explosifs et autorisations selon les besoins, en principe au moins une fois par année.
 2 Le responsable de l’entreprise de sécurité ou le chef de succursale doit être inscrit à l’examen par l’entreprise de sécurité au moyen de la formule d’inscription adéquate.
 3 Le contenu, le barème et les conditions de réussite de l’examen sont réglés par une directive de la commission concordataire (art. 8, al. 2, du concordat).
 4 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès de la chambre administrative de la Cour de justice (8). Cette dernière ne peut contrôler que la légalité
@@ -215,6 +215,7 @@ Entrée en vigueur
 03.09.2012
 12.03.2014
 15.05.2014
+16.12.2015
 
 30.05.2006
 12.10.2006
@@ -227,6 +228,7 @@ Entrée en vigueur
 03.09.2012
 01.04.2014
 15.05.2014
+19.12.2015
 
 Modifications :
 1. n. : 2/2d, 3/e;
@@ -243,3 +245,4 @@ a. : chap. II, 6, 8-9, 11
 10. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 11. n.t. : 4/i, 4/j, 4/k, 4/l, 4/n, 7, 8/1, 13/1f
 12. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+13. n.t. : 5/1
