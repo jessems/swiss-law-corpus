@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/178396/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/178398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -251,16 +251,18 @@ Art. 22 Montant des subsides
 3 L’état civil de l’assuré ne peut être un critère d’attribution.
 4 Plusieurs paliers progressifs sont constitués. (18)
 5 Le montant des subsides ne peut être supérieur à la prime de l’assurance obligatoire des soins.
-6 Les bénéficiaires de prestations complémentaires à l'AVS/AI ont droit à un subside égal au montant de leur prime d'assurance obligatoire des soins, mais au maximum au montant
-correspondant à la prime moyenne cantonale fixée par le département fédéral de l'intérieur.(25)
+6 Les bénéficiaires d’une prestation annuelle, fédérale et/ou cantonale, complémentaire à l’AVS/AI versée par le service ont droit à un subside égal au montant de leur prime
+d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur. Les personnes qui ont un
+excédent de ressources inférieur à la prime moyenne cantonale ont droit à un subside équivalent à la différence entre la prime moyenne cantonale et l’excédent de ressources. (30)
 7 Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l'excédent des dépenses, mais au
 maximum à la prime moyenne cantonale incluse dans les dépenses reconnues pour le calcul des prestations complémentaires familiales.(25)
 8 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
 départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.(25)
+9 Le Conseil d’Etat détermine par règlement les conditions d’application de l’alinéa 6. (30)
 Art. 23(7) Procédure d'attribution des subsides et attestation
+
 1 L'administration fiscale cantonale transmet au service de l'assurance-maladie, sur support informatique, une liste des contribuables dont les ressources sont comprises dans les
 limites de revenu fixées conformément à l'article 21. Cette liste est établie sur la base de la dernière taxation.
-
 2 Le droit aux subsides est ouvert pour l'année civile à venir. (14)
 3 Le service de l'assurance-maladie établit le fichier des ayants droit. Il fait parvenir à chaque assureur la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de
 leurs primes.
@@ -339,8 +341,8 @@ Art. 34(7) Incitation
 Les assurés, en particulier ceux recevant des subsides, sont incités à choisir les assureurs proposant dans le canton les primes les plus modiques.
 
 Chapitre VII Voies de droit
-Section 1(9) Opposition, recours, révision et reconsidération
 
+Section 1(9) Opposition, recours, révision et reconsidération
 Art. 35(5) Opposition
 1 Les décisions prises par les organes d'exécution de la LAMal et de la présente loi peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès
 de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure.
@@ -377,9 +379,9 @@ administrative, du 12 septembre 1985. (24)
 Section 3 Tribunal arbitral
 Art. 39 Compétences, nominations
 1 Un Tribunal arbitral (ci-après : tribunal) est chargé aux termes de l'article 27bis de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de l'article 89 de la loi fédérale sur
-l'assurance-maladie, du 18 mars 1994, de l'article 57 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, et de l'article 27 de la loi fédérale sur l'assurance militaire, du 19 juin
-1992, de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat, sur proposition des organismes et groupements
-intéressés.(28)
+l'assurance-maladie, du 18 mars 1994, de l'article 57 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, et de l'article 27 de la loi fédérale sur l'assurance militaire, du 19
+juin 1992, de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 5 ans par le Conseil d'Etat, sur proposition des organismes et groupements
+intéressés.(31)
 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
 Art. 40 Membres
 1 Le tribunal comprend :
@@ -423,9 +425,9 @@ Art. 45 Procédure
 à toute mesure probatoire utile. Il établit les faits d’office et apprécie librement les preuves.
 4 Les règles générales de procédure de la loi sur la procédure administrative, du 12 septembre 1985, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des
 membres du tribunal et l’établissement des faits.
+
 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à
 l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
-
 Art. 46 Frais
 1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments
 d’écriture), ainsi qu’un émolument global n'excédant pas 15 000 F. (21)
@@ -564,9 +566,13 @@ Entrée en vigueur
 
 12.10.2012
 05.06.2014
+18.12.2014
+15.10.2015
 
 08.12.2012
 06.09.2014
+01.07.2015
+19.12.2015
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -610,3 +616,5 @@ n.t. : section 5 du chap. III, 10, 11, 31;
 a. : 23A/5
 28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1
 29. n.t. : 21/2
+30. n. : 22/9; n.t. : 22/6
+31. n.t. : 39/1
