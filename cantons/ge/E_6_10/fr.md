@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/174826/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/174827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -110,8 +110,8 @@ c) 3 membres nommés par le Conseil d’Etat.
 2 Deux des membres mentionnés aux lettres b et c sont choisis parmi les magistrats de carrière du pouvoir judiciaire et 2 au moins des autres membres sont choisis en dehors de la
 profession d’avocat.
 Art. 16 Nomination
-1 Il est procédé tous les 4 ans, au début de l’année qui suit celle du renouvellement du Grand Conseil et du Conseil d’Etat, à la désignation des membres de la commission du barreau.
-Ces membres entrent en fonctions le 1er mars de cette année. Ils ne sont pas rééligibles au-delà de 12 ans.
+1 Il est procédé au début de la législature à la désignation des membres de la commission du barreau. Ces membres entrent en fonctions le 1 er décembre. Ils ne sont pas rééligibles
+au-delà de 10 ans. (13)
 2 Il est procédé simultanément à la désignation d’un nombre égal de suppléants, choisis selon les mêmes règles que les titulaires.
 3 Le Grand Conseil élit des membres titulaires et suppléants de partis différents. Le Conseil d’Etat veille à ce que les partis au Grand Conseil soient équitablement représentés au sein
 de la commission, tant en ce qui concerne les titulaires que les suppléants.
@@ -369,102 +369,200 @@ l’Ecole d’avocature. Cette commission sera dissoute de plein droit lorsqu’
 officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur
 les commissions officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la préparation et la correction des examens écrits. (2)
 
-Liste des infractions devant être considérées comme graves au sens de l’article 8A
-1. Art. 111 (meurtre)
-2. Art. 112 (assassinat)
-3. Art. 113 (meurtre passionnel)
-4. Art. 114 (meurtre sur la demande de la victime)
-5. Art. 115 (incitation et assistance au suicide)
-6. Art. 116 (infanticide)
-7. Art. 117 (homicide par négligence)
-8. Art. 122 (lésions corporelles graves)
-9. Art. 127 (exposition)
-10. Art. 129 (mise en danger de la vie d’autrui)
-11. Art. 134 (agression dans l’hypothèse de la mort ou d’une lésion corporelle grave)
-12. Art. 138 ch.1 (abus de confiance avec plancher de 100 000 F)
-13. Art. 138 ch. 2 (abus de confiance aggravé)
-14. Art. 139 ch. 2 (vol aggravé avec plancher de 100 000 F)
-15. Art. 139 ch. 3 (vol en bande, auteur qui s’est muni d’une arme à feu ou autre arme dangereuse ou auteur particulièrement dangereux avec plancher de 100 000 F)
-16. Art. 140 ch. 1 (brigandage avec plancher de 100 000 F)
-17. Art. 140 ch. 2 (brigandage où l’auteur s’est muni d’une arme à feu ou d’une autre arme dangereuse)
-18. Art. 140 ch. 3 (brigandage en bande ou auteur particulièrement dangereux)
-19. Art. 140 ch. 4 (brigandage où l’auteur a mis la victime en danger de mort, lui a fait subir une lésion corporelle grave ou l’a traitée avec cruauté)
-20. Art. 144 al. 3 (dommage à la propriété)
-21. Art. 146 al. 1 (escroquerie avec plancher de 100 000 F)
-22. Art. 146 al. 2 (escroquerie par métier)
-23. Art. 147 al. 1 (utilisation frauduleuse d’un ordinateur avec plancher de 100 000 F)
-24. Art. 147 al. 2 (utilisation frauduleuse d’un ordinateur aggravée)
-25. Art. 156 ch. 1 (extorsion et chantage avec plancher de 100 000 F)
-26. Art. 156 ch. 2 (extorsion et chantage par métier)
-27. Art. 156 ch. 3 (extorsion et chantage aggravés)
-28. Art. 156 ch. 4 (extorsion et chantage aggravés)
-29. Art. 158 ch. 1 al. 3 (gestion déloyale aggravée)
-30. Art. 158 ch. 2 (gestion déloyale avec abus du pouvoir de représentation et plancher de 100 000 F)
-31. Art. 160 (recel avec plancher de 100 000 F)
-32. Art. 160 ch. 2 (recel aggravé)
-33. Art. 163 ch. 1 (banqueroute frauduleuse et fraude dans la saisie avec plancher de 100 000 F)
-34. Art. 164 ch. 1 (diminution effective de l’actif au préjudice des créanciers avec plancher de 100 000 F)
-35. Art. 165 (gestion fautive avec plancher de 100 000 F)
-36. Art. 182 (traite d’êtres humains)
-37. Art. 183 (séquestration et enlèvement)
-38. Art. 184 (séquestration et enlèvement aggravés)
-39. Art. 185 (prise d’otage)
-40. Art. 187 (actes d’ordre sexuel avec des enfants)
-41. Art. 188 (actes d’ordre sexuel avec des personnes dépendantes)
-42. Art. 189 (contrainte sexuelle)
-43. Art. 190 (viol)
-44. Art. 191 (actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance)
-45. Art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
-46. Art. 193 (abus de la détresse)
+Liste des infractions devant être considérées comme graves au sens de l’article 8A (8)
+1.
+Art. 111 (meurtre)
+2.
+Art. 112 (assassinat)
+3.
+Art. 113 (meurtre passionnel)
+4.
+Art. 114 (meurtre sur la demande de la victime)
+5.
+Art. 115 (incitation et assistance au suicide)
+6.
+Art. 116 (infanticide)
+7.
+Art. 117 (homicide par négligence)
+8.
+Art. 122 (lésions corporelles graves)
+9.
+Art. 127 (exposition)
+10.
+Art. 129 (mise en danger de la vie d’autrui)
+11.
+Art. 134 (agression dans l’hypothèse de la mort ou d’une lésion corporelle grave)
+12.
+Art. 138 ch.1 (abus de confiance avec plancher de 100 000 F)
+13.
+Art. 138 ch. 2 (abus de confiance aggravé)
+14.
+Art. 139 ch. 2 (vol aggravé avec plancher de 100 000 F)
+15.
+Art. 139 ch. 3 (vol en bande, auteur qui s’est muni d’une arme à feu ou autre arme dangereuse ou auteur particulièrement dangereux avec plancher de 100 000 F)
+16.
+Art. 140 ch. 1 (brigandage avec plancher de 100 000 F)
+17.
+Art. 140 ch. 2 (brigandage où l’auteur s’est muni d’une arme à feu ou d’une autre arme dangereuse)
+18.
+Art. 140 ch. 3 (brigandage en bande ou auteur particulièrement dangereux)
+19.
+Art. 140 ch. 4 (brigandage où l’auteur a mis la victime en danger de mort, lui a fait subir une lésion corporelle grave ou l’a traitée avec cruauté)
+20.
+Art. 144 al. 3 (dommage à la propriété)
+21.
+Art. 146 al. 1 (escroquerie avec plancher de 100 000 F)
+22.
+Art. 146 al. 2 (escroquerie par métier)
+23.
+Art. 147 al. 1 (utilisation frauduleuse d’un ordinateur avec plancher de 100 000 F)
+24.
+Art. 147 al. 2 (utilisation frauduleuse d’un ordinateur aggravée)
+25.
+Art. 156 ch. 1 (extorsion et chantage avec plancher de 100 000 F)
+26.
+Art. 156 ch. 2 (extorsion et chantage par métier)
 
-47. Art. 195 (encouragement à la prostitution)
-48. Art. 221 al. 1 (incendie intentionnel)
-49. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
-50. Art. 223 ch. 1 al. 1 (explosion)
-51. Art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques)
-52. Art. 226 bis (danger imputable à l’énergie nucléaire, à la radioactivité et au rayonnement ionisant)
-53. Art. 226 ter (acte préparatoire punissable)
-54. Art. 227 ch. 1 al. 1 (inondation et écroulement)
-55. Art. 228 ch. 1 1 re phr. (dommage aux installations électriques, travaux hydrauliques et ouvrages de protection)
-56. Art. 230 bis al. 1 (mise en danger par des organismes génétiquement modifiés ou pathogènes)
-57. Art. 231 ch. 1 (propagation d’une maladie de l’homme)
-58. Art. 232 ch. 1 al. 2 (propagation d’une épizootie)
-59. Art. 233 ch. 1 al. 2 (propagation d’un parasite dangereux)
-60. Art. 237 ch. 1 al. 2 (entrave à la circulation publique)
-61. Art. 238 al. 1 (entrave au service des chemins de fer)
-62. Art. 240 al. 1 (fabrication de fausse monnaie avec plancher de 10 000 F)
-63. Art. 241 al. 1 (falsification de la monnaie avec plancher de 10 000 F)
-64. Art. 242 al. 1 (mise en circulation de fausse monnaie avec plancher de 10 000 F)
-65. Art. 260 bis al. 1 et 3 (actes préparatoires délictueux)
-66. Art. 260 ter (organisation criminelle)
-67. Art. 260 quater (mise en danger de la sécurité publique au moyen d’armes)
-68. Art. 260 quinquies al. 1 (financement du terrorisme)
-69. Art. 264 (génocide)
-70. Art. 265 (haute trahison)
-71. Art. 266 (atteinte à l’indépendance de la Confédération)
-72. Art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
-73. Art. 267 ch. 1 (trahison diplomatique)
-74. Art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
-75. Art. 272 ch. 2 (service de renseignements politiques)
-76. Art. 273 (service de renseignements économiques – cas graves)
-77. Art. 274 ch. 1 in fine (service de renseignements militaires)
-78. Art. 275 (atteintes à l’ordre constitutionnel)
-79. Art. 276 ch. 2 (provocation et incitation à la violation des devoirs militaires)
-80. Art. 305 al. 1 et 2 (entrave à l’action pénale)
-81. Art. 305 bis ch. 1 (blanchiment d’argent avec plancher de 100 000 F)
-82. Art. 305 bis ch. 2 (blanchiment d’argent aggravé)
-83. Art. 306 al. 1 et 2 (fausse déclaration d’une partie en justice)
-84. Art. 307 al. 2 (faux témoignage, faux rapport, fausse traduction en justice)
-85. Art. 312 (abus d’autorité)
-86. Art. 314 (gestion déloyale des intêrets publics)
-87. Art. 320 (violation du secret de fonction)
-88. Art. 321 (violation du secret professionnel)
-89. Art. 322 ter (corruption active)
-90. Art. 322 quater (corruption passive)
-91. Art. 322 septies (corruption active d’agent public étranger)
-92. 19 ch. 2 LStup (avec plancher de la quantité de 70 g pour la cocaïne, de 120 g pour l’héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l’ecstasy)
-93. LCD (violation de la loi sur la concurrence déloyale avec plancher de 100 000 F)
-94. 90 al. 3 LCR (violation intentionnelle des règles fondamentales de la circulation) (10)
+27.
+Art. 156 ch. 3 (extorsion et chantage aggravés)
+28.
+Art. 156 ch. 4 (extorsion et chantage aggravés)
+29.
+Art. 158 ch. 1 al. 3 (gestion déloyale aggravée)
+30.
+Art. 158 ch. 2 (gestion déloyale avec abus du pouvoir de représentation et plancher de 100 000 F)
+31.
+Art. 160 (recel avec plancher de 100 000 F)
+32.
+Art. 160 ch. 2 (recel aggravé)
+33.
+Art. 163 ch. 1 (banqueroute frauduleuse et fraude dans la saisie avec plancher de 100 000 F)
+34.
+Art. 164 ch. 1 (diminution effective de l’actif au préjudice des créanciers avec plancher de 100 000 F)
+35.
+Art. 165 (gestion fautive avec plancher de 100 000 F)
+36.
+Art. 182 (traite d’êtres humains)
+37.
+Art. 183 (séquestration et enlèvement)
+38.
+Art. 184 (séquestration et enlèvement aggravés)
+39.
+Art. 185 (prise d’otage)
+40.
+Art. 187 (actes d’ordre sexuel avec des enfants)
+41.
+Art. 188 (actes d’ordre sexuel avec des personnes dépendantes)
+42.
+Art. 189 (contrainte sexuelle)
+43.
+Art. 190 (viol)
+44.
+Art. 191 (actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance)
+45.
+Art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
+46.
+Art. 193 (abus de la détresse)
+47.
+Art. 195 (encouragement à la prostitution)
+48.
+Art. 221 al. 1 (incendie intentionnel)
+49.
+Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
+50.
+Art. 223 ch. 1 al. 1 (explosion)
+51.
+Art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques)
+52.
+Art. 226 bis (danger imputable à l’énergie nucléaire, à la radioactivité et au rayonnement ionisant)
+53.
+Art. 226 ter (acte préparatoire punissable)
+54.
+Art. 227 ch. 1 al. 1 (inondation et écroulement)
+55.
+
+Art. 228 ch. 1 1 re phr. (dommage aux installations électriques, travaux hydrauliques et ouvrages de protection)
+
+56.
+Art. 230 bis al. 1 (mise en danger par des organismes génétiquement modifiés ou pathogènes)
+57.
+Art. 231 ch. 1 (propagation d’une maladie de l’homme)
+58.
+Art. 232 ch. 1 al. 2 (propagation d’une épizootie)
+59.
+Art. 233 ch. 1 al. 2 (propagation d’un parasite dangereux)
+60.
+Art. 237 ch. 1 al. 2 (entrave à la circulation publique)
+61.
+Art. 238 al. 1 (entrave au service des chemins de fer)
+62.
+Art. 240 al. 1 (fabrication de fausse monnaie avec plancher de 10 000 F)
+63.
+Art. 241 al. 1 (falsification de la monnaie avec plancher de 10 000 F)
+64.
+Art. 242 al. 1 (mise en circulation de fausse monnaie avec plancher de 10 000 F)
+65.
+Art. 260 bis al. 1 et 3 (actes préparatoires délictueux)
+66.
+Art. 260 ter (organisation criminelle)
+67.
+Art. 260 quater (mise en danger de la sécurité publique au moyen d’armes)
+68.
+Art. 260 quinquies al. 1 (financement du terrorisme)
+69.
+Art. 264 (génocide)
+70.
+Art. 265 (haute trahison)
+71.
+Art. 266 (atteinte à l’indépendance de la Confédération)
+72.
+Art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
+
+73.
+Art. 267 ch. 1 (trahison diplomatique)
+74.
+Art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
+75.
+Art. 272 ch. 2 (service de renseignements politiques)
+76.
+Art. 273 (service de renseignements économiques – cas graves)
+77.
+Art. 274 ch. 1 in fine (service de renseignements militaires)
+78.
+Art. 275 (atteintes à l’ordre constitutionnel)
+79.
+Art. 276 ch. 2 (provocation et incitation à la violation des devoirs militaires)
+80.
+Art. 305 al. 1 et 2 (entrave à l’action pénale)
+81.
+Art. 305 bis ch. 1 (blanchiment d’argent avec plancher de 100 000 F)
+82.
+Art. 305 bis ch. 2 (blanchiment d’argent aggravé)
+83.
+Art. 306 al. 1 et 2 (fausse déclaration d’une partie en justice)
+84.
+Art. 307 al. 2 (faux témoignage, faux rapport, fausse traduction en justice)
+85.
+Art. 312 (abus d’autorité)
+86.
+Art. 314 (gestion déloyale des intêrets publics)
+87.
+Art. 320 (violation du secret de fonction)
+88.
+Art. 321 (violation du secret professionnel)
+89.
+Art. 322 ter (corruption active)
+90.
+Art. 322 quater (corruption passive)
+91.
+Art. 322 septies (corruption active d’agent public étranger)
+92.
+19 ch. 2 LStup (avec plancher de la quantité de 70 g pour la cocaïne, de 120 g pour l’héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l’ecstasy)
+93.
+LCD (violation de la loi sur la concurrence déloyale avec plancher de 100 000 F)
+94.
+
+90 al. 3 LCR (violation intentionnelle des règles fondamentales de la circulation) (10)
 
 RSG
 
@@ -512,8 +610,10 @@ Entrée en vigueur
 01.10.2014
 
 15.05.2014
+15.10.2015
 
 15.05.2014
+19.12.2015
 
 Modifications :
 1. n.t. : 42/3, 51
@@ -533,3 +633,4 @@ a. : 33/2, 38, 41
 11. n. : (d. : 8A/2-4 >> 8A/3-5) 8A/2;
 n.t. : 41A
 12. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
+13. n.t. : 16/1
