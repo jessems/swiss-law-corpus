@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.04"
 title: "Règlement instituant une commission de réexamen en matière d'évaluation des fonctions"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/175873/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/175875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31461"
 format: "pdf"
 ---
@@ -24,13 +24,13 @@ arrête :
 
 Chapitre I Commission de réexamen
 Art. 1 (1) Champ d’application
-1 Une commission de réexamen (ci-après : commission) est instituée. Elle permet aux membres du personnel de l’Etat et des établissements publics médicaux de demander le
+1 Une commission de réexamen (ci-après : la commission) est instituée. Elle permet aux membres du personnel de l’Etat et des établissements publics médicaux de demander le
 réexamen des décisions relatives à l’évaluation des fonctions (rangement, cotation, classification).
 2 Le département, le Grand Conseil, le pouvoir judiciaire ou l’établissement concerné, peut aussi saisir la commission en pareil cas. (5)
 
 Chapitre II Organisation
 Art. 2 Composition
-1 La commission est désignée pour une période de 4 ans par le collège des secrétaires généraux. (1)
+1 La commission est désignée pour une période de 5 ans par le collège des secrétaires généraux. (7)
 2 Elle est composée de 6 membres désignés parmi les secrétaires généraux, les responsables des ressources humaines ou les hauts fonctionnaires en activité ou à la retraite. (3)
 3 Elle siège à 3 membres. (3)
 4 Le collège des secrétaires généraux nomme, parmi les membres désignés, le président et le vice-président de la commission pour une durée de 2 ans, le vice-président devenant
@@ -119,11 +119,13 @@ Entrée en vigueur
 06.11.2002
 04.05.2005
 06.04.2011
+16.12.2015
 
 01.01.2001
 09.11.2002
 12.05.2005
 14.04.2011
+19.12.2015
 
 Modifications :
 1. n. : (d. : 2/3 >> 2/4) 2/3;
@@ -135,3 +137,4 @@ n.t. : 2/2-4, 9/2-3, 11/3-4
 4. n.t. : 1/2, 5
 5. n.t. : 1/2
 6. n.t. : 3
+7. n.t. : 2/1
