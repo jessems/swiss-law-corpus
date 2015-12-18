@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.65"
 title: "Règlement du centre de Lullier"
 lang: "fr"
-version: "2015-06-03"
-source: "https://www.lexfind.ch/tolv/176037/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/176038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31472"
 format: "pdf"
 ---
@@ -49,8 +49,8 @@ précise les règles de vie communautaire.(3)
 Art. 2 Egalité entre homme et femme
 Au sens du présent règlement, toute désignation de personne, de statut et de fonction vise indifféremment l’homme ou la femme.
 Art. 3 Commission consultative
-1 La commission consultative, nommée par le Conseil d’Etat pour 4 ans, comprend 16 membres choisis parmi les milieux professionnels concernés. Le directeur du centre fait partie
-d’office de la commission.
+1 La commission consultative, nommée par le Conseil d’Etat pour 5 ans, comprend 16 membres choisis parmi les milieux professionnels concernés. Le directeur du centre fait partie
+d’office de la commission.(9)
 2 La commission est présidée par le conseiller ou la conseillère d’Etat chargé du département ou par son représentant.
 Art. 4 Attributions
 1 La commission consultative se réunit aussi souvent que l’exige la marche du centre, mais au moins une fois par année. Elle donne son préavis sur toutes les questions qui lui sont
@@ -299,12 +299,14 @@ Entrée en vigueur
 18.05.2010
 04.03.2013
 27.05.2015
+16.12.2015
 
 15.10.2005
 01.04.2008
 18.05.2010
 04.03.2013
 03.06.2015
+19.12.2015
 
 Modifications :
 1. n. : 10°cons., 1/2, 5/2, 28A, 37A;
@@ -319,3 +321,4 @@ n.t. : 13/1
 6. n.t. : rectification selon 7C/1, B 2 05 (1/3, 13/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (24/2, 25, 33/2, 34)
 8. n.t. : 7°cons., 20
+9. n.t. : 3/1
