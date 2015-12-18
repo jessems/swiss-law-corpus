@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/173019/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/173020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -156,8 +156,8 @@ début de l'examen.
 Art. 17 Examens professionnels cantonaux
 1 Les associations professionnelles qui organisent des filières de formation supérieure conduisant à l’obtention d’un brevet cantonal établissent un règlement d’examen qui est soumis à
 l’approbation du département après consultation du conseil interprofessionnel pour la formation.
-2 L'organisation de l'examen professionnel cantonal est confiée à une commission d'examen. Ses membres sont nommés par le Conseil d'Etat pour un mandat de 4 ans. Ils sont
-rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.(6)
+2 L'organisation de l'examen professionnel cantonal est confiée à une commission d'examen. Ses membres sont nommés par le Conseil d'Etat pour un mandat de 5 ans. Ils sont
+rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.(10)
 3 Le règlement d’examen fixe en particulier :
 a) la composition et les attributions de la commission d’examen;
 b) les conditions d’admission à l’examen;
@@ -302,7 +302,7 @@ b) la qualité de la formation professionnelle telle que définie à l'article 3
 a) par les représentants et les représentantes des commissions de formation professionnelle;
 b) par les représentants et représentantes des associations professionnelles agissant dans le cadre d'un contrat de prestations conclu avec le département.
 3 Les personnes visées à l’alinéa 2 (ci-après : commissaires visiteurs ou visiteuses) doivent remplir les conditions posées à l’article 81, alinéa 1, de la loi. Les commissaires visiteurs ou
-visiteuses sont nommés pour 4 ans par le département.
+visiteuses sont nommés pour 5 ans par le département. (10)
 4 Conformément à l'article 50, alinéa 2, de la loi, l'office supplée un éventuel manque dans l'exécution des tâches de surveillance confiées aux commissions de formation
 professionnelle ou aux associations professionnelles.
 Art. 34 Critères de la qualité de la formation professionnelle scolaire
@@ -506,8 +506,8 @@ Art. 63 Composition du conseil
 a) 2 personnes représentant l'Etat, à savoir :
 – le directeur général ou la directrice générale de l'office,
 – 1 personne représentant le département (3);
-b) 2 personnes représentant les associations d'employeurs et d’employeuses proposées par le conseil interprofessionnel pour la formation et nommées pour 4 ans;
-c) 2 personnes représentant les associations de travailleurs et de travailleuses proposées par le conseil interprofessionnel pour la formation et nommées pour 4 ans.
+b) 2 personnes représentant les associations d'employeurs et d’employeuses proposées par le conseil interprofessionnel pour la formation et nommées pour 5 ans; (10)
+c) 2 personnes représentant les associations de travailleurs et de travailleuses proposées par le conseil interprofessionnel pour la formation et nommées pour 5 ans. (10)
 2 Le conseil désigne pour un an son président ou sa présidente et son vice-président ou sa vice-présidente choisis successivement parmi les représentants des employeurs ou
 employeuses, des travailleurs ou travailleuses et de l'Etat.
 3 Les membres sont tenus au secret de fonction. (2)
@@ -593,8 +593,8 @@ Les frais administratifs résultant de l’administration de la fondation (1) so
 
 Titre X Autorités consultatives
 Chapitre I Conseil interprofessionnel pour la formation (CIF)
-Art. 79 Membres et suppléants ou suppléantes
-Les membres du conseil interprofessionnel pour la formation (ci-après : conseil interprofessionnel) et leurs suppléants ou suppléantes sont nommés pour 4 ans par le Conseil d'Etat;
+Art. 79(10) Membres et suppléants ou suppléantes
+Les membres du conseil interprofessionnel pour la formation (ci-après : conseil interprofessionnel) et leurs suppléants ou suppléantes sont nommés pour 5 ans par le Conseil d'Etat;
 leur mandat est renouvelable.
 Art. 80 Séances et décisions
 1 Sur convocation de son président ou de sa présidente, le conseil interprofessionnel se réunit aussi souvent qu'il est nécessaire, en principe une fois par trimestre; 10 de ses membres
@@ -624,7 +624,7 @@ b) de proposer toutes mesures qui favorisent notamment :
 5° la transparence de l’offre par une information relative au dispositif mis en place;
 c) de prendre en compte les besoins du marché du travail.
 Art. 85 Nomination et composition
-1 Le groupe comprend 14 membres nommés pour 4 ans par le Conseil d'Etat, sur proposition du conseil interprofessionnel.
+1 Le groupe comprend 14 membres nommés pour 5 ans par le Conseil d'Etat, sur proposition du conseil interprofessionnel. (10)
 2 Il est composé :
 a) de 2 personnes représentant le bureau du conseil interprofessionnel désignées parmi les personnes représentant les associations professionnelles d’employeurs et
 d’employeuses ainsi que les associations professionnelles de travailleurs et travailleuses;
@@ -638,7 +638,7 @@ h) de 2 personnes représentant les institutions privées de formation continue.
 Art. 86 Séance et secrétariat
 1 Sur convocation de son président ou de sa présidente, le groupe se réunit au moins 3 fois par année.
 2 Le groupe peut constituer des sous-groupes en fonction de la nature des thèmes examinés.
-3 La présidence du groupe est assurée, en alternance tous les 2 ans, par les personnes représentant le bureau du conseil interprofessionnel.
+3 La présidence du groupe est assurée, en alternance tous les 2 ans et demi, par les personnes représentant le bureau du conseil interprofessionnel. (10)
 4 L'office apporte son soutien logistique et participe à titre d'expert aux travaux du groupe. Le groupe peut faire appel à des experts.
 5 Les membres du groupe et des sous-groupes sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (2)
 
@@ -655,7 +655,7 @@ d) de développer, diffuser et mettre à jour l'information sur les prestations 
 e) d'identifier les lacunes de couverture de l'offre sur la base d'un système ad hoc et de proposer des mesures aux instances compétentes;
 f) de publier annuellement un rapport sur la qualification des jeunes en rupture en y intégrant les données satistiques.
 Art. 86C(6) Nomination et composition
-1 Le groupe EQIP comprend 13 membres nommés pour 4 ans par le Conseil d'Etat, sur proposition du conseil interprofessionnel.
+1 Le groupe EQIP comprend 13 membres nommés pour 5 ans par le Conseil d'Etat, sur proposition du conseil interprofessionnel. (10)
 2 Il est composé :
 a) de 2 personnes représentant le bureau du conseil interprofessionnel, désignées parmi les personnes représentant les associations professionnelles d'employeurs et
 d'employeuses ainsi que les associations professionnelles de travailleurs et de travailleuses;
@@ -672,7 +672,7 @@ k) d'une personne représentant la direction du service de la recherche en éduc
 Art. 86D(6) Séance et secrétariat
 1 Sur convocation de son président ou de sa présidente, le groupe EQIP se réunit au moins 4 fois par année.
 2 Le groupe EQIP peut constituer des sous-groupes en fonction de la nature des thèmes examinés.
-3 La présidence du groupe EQIP est assurée, en alternance tous les 2 ans, par les personnes représentant le bureau du conseil interprofessionnel.
+3 La présidence du groupe EQIP est assurée, en alternance tous les 2 ans et demi, par les personnes représentant le bureau du conseil interprofessionnel. (10)
 4 L'office apporte son soutien logistique et participe à titre d'expert aux travaux du groupe EQIP, qui peut faire appel également à d'autres experts.
 5 Les membres du groupe EQIP et des sous-groupes sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 
@@ -767,3 +767,5 @@ n.t. : 16, 17/2, 18, 25/3, 28/1, 31, 39, 52/3, chap. II du titre X, 93
 24.04.2013 01.05.2013
 9. n.t. : 67
 28.05.2014 01.06.2014
+10. n.t. : 17/2, 33/3, 63/1b, 63/1c, 79, 85/1, 86/3, 86C/1, 86D/3
+16.12.2015 19.12.2015
