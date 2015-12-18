@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/180027/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/180028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -490,20 +490,8 @@ Subventions à l'achat, à la construction, à l'agrandissement ou à la transfo
 3 Les subventions à l'achat, à la construction, à l'agrandissement ou à la transformation d'un bâtiment s'effectuent selon les mêmes modalités que celles prévues par le règlement
 d'application de la loi sur la coordination, le contrôle et l'octroi de subventions aux institutions genevoises d'éducation spécialisée pour mineurs et jeunes adultes, du 2 novembre 1994.
 
-Chapitre VIII Commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs
-particuliers ou handicapés
-Art. 40 Fonctionnement
-1 La commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés (ci-après : la commission) mène ses travaux en collaboration avec la
-commission de soutien scolaire aux élèves en difficultés instaurée aux articles 10 et suivants du règlement d'application de certaines dispositions de la loi sur l'instruction publique, du
-12 janvier 2011, notamment en vue de contribuer à la planification des mesures publiques ou privées favorisant l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou
-handicapés dans les divers degrés d'enseignement et la formation préprofessionnelle et professionnelle.
-2 En vue d'anticiper les besoins de prise en charge des personnes adultes handicapées, la commission transmet au département de l'emploi, des affaires sociales et de la santé (3), soit
-pour lui la direction générale de l'action sociale, toute information relative à la planification qualitative et quantitative des besoins concernant les enfants et jeunes à besoins éducatifs
-particuliers ou handicapés. (1)
-3 Le président de la commission convoque celle-ci au moins 4 fois par an et aussi souvent que nécessaire. (1)
-4 5 membres peuvent demander la convocation de la commission. (1)
-5 La commission peut désigner des groupes de travail permanents ou ponctuels. Dans ce cadre, elle peut faire appel à des spécialistes extérieurs. (1)
-6 Le secrétariat de la commission est assuré par l'office médico-pédagogique. (1)
+Chapitre VIII(7)
+Art. 40(7)
 
 Chapitre IX Voies de recours
 Art. 41 Décisions des autorités
@@ -518,7 +506,6 @@ Art. 43 Dispositions transitoires
 Logopédistes et thérapeutes en psychomotricité
 
 1 Les logopédistes et les thérapeutes en psychomotricité déjà en exercice au moment de l'entrée en vigueur du présent règlement sont d'ores et déjà accrédités.
-
 Allocation pour impotent
 
 2 Jusqu'au 31 décembre 2011, lorsque l'enfant ou le jeune à besoins éducatifs particuliers ou handicapé est pris en charge dans une structure à caractère résidentiel, accréditée et
@@ -530,6 +517,7 @@ Le présent règlement entre en vigueur le lendemain de sa publication dans la F
 ANNEXE I
 
 Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci est disponible
+
 – 5-méthyltétrahydrofolate-homocystéine S-méthyltransférase
 – Acrodermatite entéropatique avec déficit en zinc (E 83.2)
 – Acidurie 4-hydroxybutyrique
@@ -624,7 +612,6 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Camera-Lituania-Cohen (Q 87.8)
 – Syndrome de Cantalamessa-Baldini-Ambrosi
 – Syndrome de Caratalo-Cilio-Pessagno
-
 – Syndrome de Carpenter-Waziri
 – Syndrome de Cayler (Q 38.6)
 – Syndrome de Christian
@@ -640,6 +627,7 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Cornelia de Lange (Q 87.1)
 – Syndrome de Costeff (E 71.1)
 – Syndrome de Costello (Q 87.8)
+
 – Syndrome de Da Silva
 – Syndrome de David
 – Syndrome de De Barsy
@@ -734,7 +722,6 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Medrano-Roldan
 – Syndrome de MEHMO
 – Syndrome de Menkes (E 83.0)
-
 – Syndrome de Mietens
 – Syndrome de Miller-Dieker (Q 04.3
 – Syndrome de Mirhosseini-Holmes-Walton
@@ -750,6 +737,7 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome de Nelson
 – Syndrome de Neuhauser-Eichner-Opitz
 – Syndrome de Nicolaides-Baraitser
+
 – Syndrome de Pallister-Killian (Q 99.8)
 – Syndrome de Pallister W
 – Syndrome de Partington
@@ -844,7 +832,6 @@ Liste des maladies génétiques et code CIM-10 correspondant, lorsque celui-ci e
 – Syndrome NARP/MILS
 – Syndrome Ohaha (G 11.1)
 – Syndrome PEHO
-
 – Syndrome PIBIDS (Q 80.8)
 – Syndrome SCARF
 – Syndrome SeSAME
@@ -977,7 +964,6 @@ d)
 Troubles de la tonalité
 
 R 49.2 : Hypernasalité et hyponasalité
-
 e)
 
 Symptômes et signes relatifs au langage et à la voix
@@ -1133,7 +1119,6 @@ G 10 / G 11 / G 12 →
 OIC
 F 84.2
 383 : Affections hérédo-dégénératives du SNC
-
 G 80 à G 83
 
 →
@@ -1181,6 +1166,7 @@ et de la jeunesse » : 4, 5/3, 7/3, 28/3, 28/4, 29/2, 30, 31/2, 32, 41
 4. n.t. : 38
 5. n.t. : 31/1c
 6. n.t. : 10/2, 10/4, 37
+7. a. : chap. VIII, 40
 
 09.11.2011 17.11.2011
 24.04.2013 01.05.2013
@@ -1191,8 +1177,10 @@ Modifications :
 23.07.2014
 19.11.2014
 25.03.2015
+16.12.2015
 
 15.05.2014
 30.07.2014
 26.11.2014
 01.04.2015
+19.12.2015
