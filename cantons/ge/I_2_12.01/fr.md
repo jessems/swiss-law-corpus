@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d’exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175280/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/175281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
@@ -92,9 +92,9 @@ Art. 18 Renseignements fournis aux détectives privés par l’administration
 1 Les départements sont autorisés à fournir aux détectives privés, pour les besoins de leur activité professionnelle, moyennant finance, des renseignements d’ordre administratif. Ils ne
 peuvent cependant le faire lorsqu’il s’agit de renseignements secrets (art. 320 CPS) ou lorsqu’il peut en résulter un préjudice quelconque pour des tiers.
 2 En cas d’abus, cette faculté est supprimée temporairement ou définitivement, sans préjudice des sanctions administratives ou pénales pouvant en découler (art. 16 de la loi).
-Art. 19 Commission de surveillance des agents en fonds de commerce
-Tous les 4 ans(2), les agents en fonds de commerce sont convoqués en temps utile par le département (11) pour élire deux membres titulaires et un suppléant de la commission de
-surveillance (art. 10 de la loi).
+Art. 19(21) Commission de surveillance des agents en fonds de commerce
+Tous les 5 ans, les agents en fonds de commerce sont convoqués en temps utile par le département pour élire 2 membres titulaires et 1 suppléant de la commission de surveillance
+(art. 10 de la loi).
 Art. 20 Election (12)
 1 Ne sont électeurs et éligibles que les agents en fonds de commerce et les agents d'affaires inscrits sur le tableau officiel dressé par le département. (12)
 2 L’élection a lieu au bulletin secret. Sont élus ceux qui obtiennent le plus grand nombre de voix. En cas d’égalité, le candidat le plus âgé l’emporte.
@@ -170,11 +170,13 @@ Entrée en vigueur
 03.09.2012
 11.11.2013
 15.05.2014
+16.12.2015
 
 01.01.2011
 03.09.2012
 11.11.2013
 15.05.2014
+19.12.2015
 
 Modifications :
 1. d.t. : 26 devenu sans objet
@@ -188,7 +190,7 @@ Modifications :
 9. n.t. : dénomination du département (7/1, 8, 14/1, 15/1-2, 17, 19, 21, 23/3, 25)
 10. n.t. : 1/1d
 11. n.t. : rectification selon 7C/1, B 2 05 (7, 8, 14, 15, 17, 19, 21, 23, 25)
-12. 2, 5 (note), 20 (note);
+12. n. : 2, 5 (note), 20 (note);
 n.t. : 1, 4, 5/1, 6, 7/1, 7/2, 16/3, 16/4, 20/1;
 a. : 8
 13. n.t. : 1
@@ -200,3 +202,4 @@ n.t. : 1
 18. n.t. : rectification selon 7C/1, B 2 05 (1)
 19. n.t. : rectification selon 7C/1, B 2 05 (2/1d)
 20. n.t. : rectification selon 7C/1, B 2 05 (1)
+21. n.t. : 19
