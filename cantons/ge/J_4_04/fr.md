@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/179028/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/179029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -353,8 +353,8 @@ Chapitre III(6) Insertion professionnelle
 Art. 42A(6) Principe
 1 Toute personne majeure bénéficiant de prestations d'aide financière met tout en œuvre pour retrouver un emploi.
 
-2 A cette fin, elle peut bénéficier des mesures d'insertion professionnelle mises en place par l'Etat dans le cadre des dispositifs prévus par la présente loi ainsi que de l'allocation de
-retour en emploi et du programme d'emplois de solidarité sur le marché complémentaire prévus par la loi en matière de chômage, du 11 novembre 1983.
+2 A cette fin, elle peut bénéficier des mesures d’insertion professionnelle mises en place par l’Etat dans le cadre des dispositifs prévus par la présente loi ainsi que de l’allocation de
+retour en emploi et des emplois de solidarité sur le marché complémentaire prévus par la loi en matière de chômage, du 11 novembre 1983.(11)
 3 Dans la mise en place des mesures d'insertion professionnelle, l'Etat veille à éviter toute concurrence tant avec les entreprises commerciales genevoises, en particulier celles régies
 par des conventions collectives de travail, qu'au sein du secteur public ou subventionné.
 4 Les bénéficiaires de prestations complémentaires familiales, au sens de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assuranceinvalidité, du 25 octobre 1968, peuvent bénéficier, à leur demande, des prestations prévues par le présent chapitre.
@@ -569,6 +569,7 @@ a. : 19
 8. n.t. : rectification selon 7C/1, B 2 05 (3/1, 45/3)
 9. n. : (d. : 23/4 >> 23/5) 23/4; n.t. : 22, 23/1
 10. n.t. : 4°cons.
+11. n.t. : 42A/2
 
 26.06.2008
 11.11.2008
@@ -587,8 +588,10 @@ a. : 19
 15.05.2014
 05.06.2014
 23.01.2015
+18.09.2015
 
 01.11.2012
 15.05.2014
 06.09.2014
 21.03.2015
+19.12.2015
