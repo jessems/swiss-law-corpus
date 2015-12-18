@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2015-12-09"
-source: "https://www.lexfind.ch/tolv/174592/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/174593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -16,9 +16,7 @@ l’intervention des sapeurs-pompiers
 
 F 4 05.01
 
-Tableau historique
 du 25 juillet 1990
-
 (Entrée en vigueur : 1er août 1990)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
@@ -50,9 +48,9 @@ Art. 2 Commission consultative
 3 Elle peut solliciter le concours d’experts.
 
 4 Le secrétariat est assuré par l’office cantonal(24).(15)
-Art. 3 Commission technique et financière
-1 La commission est convoquée par son président pour l’examen annuel du budget de fonctionnement et d’investissement
-du service d’incendie et de secours.
+Art. 3 Commission en composition restreinte(29)
+1 La commission en composition restreinte prévue par l'article 5A de la loi est convoquée par son président pour l’examen
+annuel du budget de fonctionnement et d’investissement du service d’incendie et de secours.(29)
 2 Elle établit un rapport qu’elle adopte à la majorité de ses membres; le président départage en cas d’égalité des voix.
 3 Elle peut solliciter le concours d’experts.
 
@@ -509,6 +507,7 @@ fuite, les sorties de secours et, dans la mesure du possible, les places de rass
 minimum A4, sont affichés en complément des consignes respectivement susmentionnées ou combinés avec ces dernières.
 Les emplacements des moyens d’alarme et de lutte contre le feu, ainsi que les cheminements de fuite et les sorties de
 secours sont alors reportés en couleurs sur ces plans de la manière suivante :
+
 Moyens d’alarme
 
 ¤ Boutons-poussoirs
@@ -626,7 +625,6 @@ Le message est diffusé au moyen d’un circuit numérisé, par exemple sur supp
 tout autre système passif ne pouvant pas être effacé par l’utilisateur.
 Le lecteur est exclusivement destiné à cet usage.
 Le message est clair et concis. Il est précédé et intercalé par un son percutant d’une durée de 7 à 10 secondes et de 2
-
 secondes entre chaque répétition destiné à attirer l’attention. Si nécessaire, le message est traduit en plusieurs langues et,
 dans ce cas, le français est diffusé au départ de l’annonce et inséré entre chaque communication étrangère.
 Le texte du message est adapté au genre de l’établissement concerné.
@@ -635,6 +633,7 @@ Exemple de message :
 de notre personnel. »
 Un microphone doit pouvoir être utilisé à condition d’être enclenché au moyen d’un bouton-poussoir type « impulsion ». Ce
 dernier relâché, le message continue automatiquement.
+
 2.5. Trompes-klaxons
 Le son est intermittent, d’une fréquence d’une seconde environ. Il doit être audible dans l’ensemble des locaux.
 2.6. Gongs
@@ -703,18 +702,17 @@ Dans les salles de spectacle, à la commande de l’évacuation, sont asservis :
 – l’interruption de la projection pour les salles de cinéma.
 
 Directive No 3(9) Prévention et sécurité incendie
-
 Service de défense interne
 Intervention, évacuation
 3.1. Bases légales
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
+
 du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 à 16 et 47(25);(21)
 – directive N° 2;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).(7)
-
 3.2. Champ d’application, généralités
 Tous les établissements publics, les entreprises et exploitations publiques ou privées, ainsi que les ouvrages particuliers (ciaprès : entreprises) présentant des risques spéciaux en matière de défense contre l’incendie déterminés à l’article 5 du
 règlement susmentionné sont tenus d’être à même de combattre tout début de sinistre dès son apparition jusqu’à l’arrivée
@@ -778,7 +776,6 @@ toujours direct.
 L’équipe d’intervention réagit rapidement à toute alarme la concernant et intervient à l’aide des moyens appropriés mis à sa
 disposition. Son chef informe le responsable de l’évacuation sur l’état de la situation.
 Dès l’arrivée des secours officiels (sapeurs-pompiers professionnels et non permanents), l’équipe d’intervention leur est
-
 subordonnée. Elle doit notamment :
 – les réceptionner;
 – les informer sur l’état de l’évacuation;
@@ -788,6 +785,7 @@ subordonnée. Elle doit notamment :
 
 En fonction du genre de l’entreprise, l’office cantonal de la protection de la population et des affaires militaires(24) peut
 demander un équipement minimum tel que salopette ou veste, bottes et casque, conformes aux normes imposées chez les
+
 sapeurs-pompiers.
 Les membres de l’équipe de lutte contre le feu peuvent être distingués par le port d’un brassard rouge.
 3.11. Matériel
@@ -854,11 +852,10 @@ Des exercices doivent être organisés périodiquement, mais au moins une fois l
 combinés avec la participation de l’équipe d’intervention.
 
 Selon le type et l’importance de l’entreprise, l’office cantonal de la protection de la population et des affaires militaires(24)
-
 peut demander à la direction d’organiser des exercices d’évacuation totale avec le public.
-
 Dans tous les cas, l’office cantonal de la protection de la population et des affaires militaires(24) est informé en temps
 opportun de la date de ces exercices et peut y assister.
+
 3.23. Cas particuliers, mesures compensatoires
 Dans les établissements où le personnel ne peut remplir les conditions de l’effectif nécessaire à assurer la sécurité des
 personnes, l’évacuation est alors ordonnée automatiquement par l’installation de détection incendie.
@@ -934,7 +931,6 @@ Les commandants des corps de sapeurs-pompiers sont responsables dans leur commun
 instruisent leur personnel en conséquence.
 
 Directive No 5(9) Prévention et sécurité incendie
-
 Bâtiments scolaires et assimilés (crèches, garderies, jardins
 d'enfants et tous lieux où des cours sont donnés)
 5.1. Bases légales
@@ -942,11 +938,11 @@ d'enfants et tous lieux où des cours sont donnés)
 10, lettres a et d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
 du 25 juillet 1990, articles 4, 5, alinéa 2, lettre e, et 47(25);(21)
+
 – demeurent réservées, les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, et
 de son règlement d’application, du 27 février 1978;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).
-
 5.2. Assujettissement
 Les bâtiments scolaires et assimilés sont classés en deux catégories :
 – catégorie 1 : bâtiments jusqu’à 8 locaux occupés;
@@ -1012,7 +1008,6 @@ Le personnel chargé de l’entretien doit être formé à la lutte contre le fe
 Le personnel enseignant, le personnel soignant, les concierges et tous les responsables qui ont la charge d’élèves, de
 pensionnaires, de patients doivent être instruits en matière de prévention et de sécurité incendie, ainsi qu’aux consignes
 d’évacuation du bâtiment qu’ils occupent.
-
 5.10. Moyens d’ordonner une évacuation
 Les moyens d’alarme sont décrits dans la directive N° 2; ils sont étendus et adaptés lors de constructions annexes ou
 provisoires.
@@ -1020,6 +1015,7 @@ provisoires.
 Des exercices d’évacuation doivent être organisés annuellement dans tous les cas au début de la période scolaire
 (septembre-octobre).
 L’office cantonal de la protection de la population et des affaires militaires(24) est avisé de la date de ces exercices en
+
 temps opportun et peut y assister.
 
 Directive No 6(9) Prévention et sécurité incendie
@@ -1093,7 +1089,6 @@ sont libres d’accès.
 Les extincteurs sont répartis judicieusement, en suffisance et signalés au moyen des signes conventionnels visibles de loin.
 En cas de sinistre, les organisateurs sont responsables de l’alarme des secours officiels et de la première intervention. Pour
 cette dernière, ils peuvent solliciter une garde de préservation.
-
 6.8. Garde de préservation
 Compétences :
 – en ville de Genève : service d’incendie et de secours;
@@ -1175,7 +1170,6 @@ d) changement de pente :
 – rayon vertical convexe : min. 15 m,
 – rayon vertical concave : min. 40 m.
 Ces valeurs ne sont valables que dans un seul plan et ne tiennent pas compte des dévers;
-
 e) divers :
 – le passage d'un trottoir ou d'une bordure jusqu'à 12 cm de hauteur est admis, les angles vifs sont interdits,
 – la voie d'accès peut être réalisée en deux bandes de roulement de 1,25 m chacune au minimum et d'une bande
@@ -1185,6 +1179,7 @@ de verdure centrale de maximum 1 m,
 
 a) résistance : la résistance du sol de la zone de travail doit être de 8 kg/cm2 (pose des vérins);
 b) forme :
+
 – la largeur de la zone de travail doit être de 5 m au minimum,
 – la longueur de la zone de travail doit être de 12 m au minimum,
 – pour les bâtiments de grande longueur, plusieurs places de travail doivent être aménagées, elles doivent être
@@ -1195,7 +1190,6 @@ distantes d'au maximum 20 m,
 – 5 à 8 m pour un bâtiment dont la dernière dalle est < 26 m.
 La dernière dalle correspond à la dernière dalle à atteindre pour le sauvetage.
 c) déclivité : la pente maximum doit être de 11%.
-
 7.6. Stationnement et signalisation
 Les chaussées réservées à l'accès des engins du service du feu doivent être fermées par des potelets ou des chaînes
 pourvus d'une serrure (ou d'un cadenas) type « FEU » des Services industriels de Genève ou d’une clé N° 8 « SCHINDLER »
@@ -1222,6 +1216,7 @@ b = distance entre la façade et l'axe de la zone de travail :
 – min. 5 m à max. 12 m si h < 9 m
 – min. 5 m à max. 10 m si h < 22 m
 – min. 5 m à max. 8 m si h < 26 m
+
 c = min. 3,50 m pour les accès en ligne droite
 d = hauteur libre sous obstacle 4,50 m
 r = rayon intérieur de la chaussée
@@ -1484,3 +1479,9 @@ n.t. : 19 (note), 20, 21/c, 24 (note), 28, 29, 30/2
 02.12.2015
 
 09.12.2015
+
+29. n.t. : 3 (note), 3/1
+
+16.12.2015
+
+19.12.2015
