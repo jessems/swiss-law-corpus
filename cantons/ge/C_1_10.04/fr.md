@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.04"
 title: "Règlement d’application de l’article 16 de la loi sur l’instruction publique"
 lang: "fr"
-version: "2015-11-11"
-source: "https://www.lexfind.ch/tolv/174375/fr"
+version: "2015-12-19"
+source: "https://www.lexfind.ch/tolv/174376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31325"
 format: "pdf"
 ---
@@ -100,43 +100,13 @@ Art. 10 Durée
 2 A l'échéance de la période fixée, de nouveaux contrats sont négociés sur la base des résultats de l'évaluation conduite conformément à l'article 9, alinéa 2.
 
 Chapitre IV Veille stratégique et coordination
-Art. 11 Commission cantonale pour l'éducation et l'enseignement artistiques
-1 Dans l'accomplissement de ses tâches dans le secteur concerné, le Conseil d'Etat est assisté par une commission consultative et de préavis.
-2 La commission se compose de 20 membres. (3)
-3 En font partie :
-a) la conseillère ou le conseiller d'Etat chargé du département ou son représentant, qui la préside;
-b) 1 membre de la direction du service cantonal de la culture;
-c) 4 membres des organismes accrédités, représentant les différents domaines, désignés par la confédération des écoles genevoises de musique;
-d) 2 représentants de l'Association du personnel enseignant, administratif et technique de la Confédération des écoles genevoises de musique; (1)
-e) 2 représentants de l'Association des parents d'élèves et des élèves majeurs des écoles genevoises de musique;
-f) 1 représentant de la section cantonale de l'Association suisse des écoles de musique;
-g) 1 représentant du degré primaire, 1 représentant du degré secondaire I et 1 représentant du degré secondaire II désignés par leur direction générale; (3)
-h) 1 représentant de la Haute école de musique;
-i) 1 représentant de l'Institut universitaire de formation des enseignants;
-j) 2 représentants des milieux de la petite enfance (commission cantonale et programme d'éveil culturel et artistique de la petite enfance);
-k) 2 représentants des communes désignés par l'Association des communes genevoises.
-4 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature.
-5 La commission élit un bureau, chargé des affaires courantes, formé, outre du président, d'un vice-président, d'un secrétaire et d'un membre. Elle peut créer des groupes de travail
-ayant une mission limitée dans le temps. Elle peut également s'adjoindre des experts avec voix consultative.
-6 Le secrétariat de la commission est assuré par le département.
-Art. 12 Compétences
-1 La commission exerce les missions suivantes :
-a) donner son avis au Conseil d'Etat dans l'élaboration, la mise en œuvre et l'évaluation de la politique relative à l'éducation et à l'enseignement dans les domaines considérés;
-b) veiller à l'évolution du dispositif en termes de qualité et de complémentarité;
-c) favoriser et veiller au développement et à l'entretien des liens entre les organismes accrédités et les différents degrés d'enseignement de l'école publique, des hautes écoles
-concernées et de l'université (musicologie, formation des enseignants);
-d) veiller à la cohérence générale du dispositif et à l'égalité de traitement;
-e) veiller à la promotion de l'innovation et à la préservation du patrimoine dans un souci de diversité;
-f) proposer toute mesure utile à l'amélioration des prestations offertes par les institutions concernées.
-2 Dans l'accomplissement de sa mission, la commission procède notamment à l'évaluation périodique régulière de l'offre et de la demande dans les domaines concernés, en vue de
-s'assurer de l'adaptation continue de l'offre d'enseignement à l'évolution de la demande.
-Art. 13 Confédération des écoles genevoises de musique (CEGM)
+Art. 11(5) Confédération des écoles genevoises de musique (CEGM)
 1 La Confédération des écoles genevoises de musique (ci-après : la confédération) est une association au sens des articles 60 et suivants du code civil constituée par les organismes
 accrédités pour remplir les missions définies par la loi.
 2 Elle est représentative des domaines concernés par l'enseignement délégué.
 3 Elle est liée au département par une convention d'objectifs.
 4 Les statuts de l'association sont communiqués au département.
-Art. 14 Compétences
+Art. 12(5) Compétences
 La confédération a notamment pour tâches de :
 a) piloter et coordonner les tâches communes et transversales;
 b) promouvoir et mettre en œuvre les concepts de qualité, diversité, complémentarité, équité et continuité ayant servi de base à l'accréditation de ses membres;
@@ -144,21 +114,21 @@ c) garantir l'articulation de l'offre de formation des domaines concernés en co
 d) assurer l'organisation et la gestion optimales des services et ressources mis en commun.
 
 Chapitre V Encouragement à la formation professionnelle
-Art. 15 Principes
+Art. 13(5) Principes
 1 Le département favorise l'émergence de jeunes talents dans les domaines de la musique, de la rythmique, de la danse et du théâtre en mettant en place un dispositif d'études
 aménagées.
 2 Il charge les organismes accrédités et la confédération de gérer la formation intensive et préprofessionnelle dans les domaines concernés.
 
 Chapitre VI Surveillance
-Art. 16 Secrétariat général du département
+Art. 14(5) Secrétariat général du département
 Le secrétariat général du département, soit pour lui le service cantonal de la culture, veille à l'application du présent règlement.
 
 Chapitre VII Dispositions finales et transitoires
-Art. 17 Clause abrogatoire
+Art. 15(5) Clause abrogatoire
 Le règlement d’application de l’article 16 de la loi sur l’instruction publique, du 3 juin 1998, est abrogé.
-Art. 18 Entrée en vigueur
+Art. 16(5) Entrée en vigueur
 Le présent règlement entre en vigueur le 9 juin 2010.
-Art. 19(4) Disposition transitoire
+Art. 17(5) Disposition transitoire
 1 En dérogation à l'article 2, alinéa 7, les accréditations prononcées le 9 juin 2010, valables jusqu'au 8 juin 2017, sont prolongées au 31 décembre 2022.
 2 Toute nouvelle procédure d'accréditation est gelée jusqu'au 31 décembre 2020.
 
@@ -182,14 +152,17 @@ Entrée en vigueur
 01.01.2011
 03.10.2012
 04.11.2015
+16.12.2015
 
 23.09.2010
 01.01.2011
 10.10.2012
 11.11.2015
+19.12.2015
 
 Modifications :
 1. n.t. : 11/2, 11/3d
 2. n.t. : rectification selon 7C/1, B 2 05 (2/6)
 3. n.t. : 11/2, 11/3g
 4. n. : 19
+5. a. : 11, 12 (d. : 13-19 >> 11-17)
