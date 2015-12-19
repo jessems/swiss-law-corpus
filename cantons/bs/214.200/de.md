@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.200"
 title: "Verordnung über die Behandlung von Fundsachen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/14802/de"
+version: "2015-12-20"
+source: "https://www.lexfind.ch/tolv/14805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3529"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Fundsachen: Verordnung
 
 Verordnung über die Behandlung von Fundsachen
 (Fundsachenverordnung)
-Vom 2. Juli 2007 (Stand 1. Januar 2009)
+Vom 2. Juli 2007 (Stand 20. Dezember 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die Art. 720–722 des Schweizerischen Zivilgesetzbuches
 vom 10. Dezember 1907 1) und auf § 185 des Einführungsgesetzes zum
@@ -95,9 +95,7 @@ Haus- und Anstaltsfunde
 
 Haus- und Anstaltsfunde werden weder vom Bereich Bevölkerungsdienste und Migration noch von der Kantonspolizei entgegengenommen.
 2
-Ausgenommen sind in Fahrzeugen und Liegenschaften der Basler
-Verkehrsbetriebe (BVB) aufgefundene Gegenstände. Diese werden
-von den BVB dem Fundbüro übergeben und durch dieses aufbewahrt.
+… 4)
 1
 
 § 7.
@@ -118,7 +116,12 @@ durch die Kantonspolizei entgegengenommen und aufbewahrt werden, werden nach Abl
 Eigentümer nicht innert obgenannter Frist meldet.
 1
 
+4)
+
 2
+
+Aufgehoben am 15. Dezember 2015, wirksam seit 20. Dezember 2015 (KB
+19.12.2015)
 
 Fundsachen: Verordnung
 
@@ -142,7 +145,7 @@ halten. Analoges gilt im Falle der Verwertung oder des Freihandverkaufs für den
 1
 
 V. Verwertung von Fundgegenständen
-§ 9. 4)
+§ 9. 5)
 
 Auskündung und Verwertung
 
@@ -160,7 +163,7 @@ Fundgegenstände, welche dem raschen Verderben ausgesetzt sind
 oder die einen kostspieligen Unterhalt erfordern, dürfen mit Genehmigung der Leiterin oder des Leiters des Bereichs Bevölkerungsdienste und Migration nach vorgängiger öffentlicher Auskündung sofort öffentlich versteigert werden. Der Erlös tritt an Stelle der Fundsache.
 1
 
-4)
+5)
 
 § 9 in der Fassung von § 3 Ziff. 21 der Zuständigkeitsverordnung vom 9. 12.
 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
@@ -261,11 +264,11 @@ Das Reglement über die Behandlung von Fundsachen vom 21. Oktober 1931 wird mit 
 § 18.
 1
 
-5)
+6)
 
 Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 5)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 6)
 
 Wirksam seit 8. 7. 2007.
 
