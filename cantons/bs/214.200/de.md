@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.200"
 title: "Verordnung über die Behandlung von Fundsachen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.200/versions/3310/show_as_json"
+version: "2015-12-20"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.200/versions/3640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3529"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Behandlung von Fundsachen
 
 (Fundsachenverordnung)
 
-Vom 2. Juli 2007 (Stand 1. Januar 2009)
+Vom 2. Juli 2007 (Stand 20. Dezember 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>1</sup> Haus- und Anstaltsfunde werden weder vom Bereich Bevölkerungsdienste und Migration noch von der Kantonspolizei entgegengenommen.
 
-<sup>2</sup> Ausgenommen sind in Fahrzeugen und Liegenschaften der Basler Verkehrsbetriebe (BVB) aufgefundene Gegenstände. Diese werden von den BVB dem Fundbüro übergeben und durch dieses aufbewahrt.
+<sup>2</sup> … \*
 
 ###### § 7 Aufbewahrungsfristen
 
@@ -146,6 +146,7 @@ KB 07.07.2007
 | 02.07.2007 | 08.07.2007 | Erlass | Erstfassung | KB 07.07.2007 |
 | 09.12.2008 | 01.01.2009 | § 1 | totalrevidiert | - |
 | 09.12.2008 | 01.01.2009 | § 9 | totalrevidiert | - |
+| 15.12.2015 | 20.12.2015 | § 6 Abs. 2 | aufgehoben | KB 19.12.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -153,6 +154,7 @@ KB 07.07.2007
 |---|---|---|---|---|
 | Erlass | 02.07.2007 | 08.07.2007 | Erstfassung | KB 07.07.2007 |
 | § 1 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 6 Abs. 2 | 15.12.2015 | 20.12.2015 | aufgehoben | KB 19.12.2015 |
 | § 9 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 
 [^1]: SR 210.
