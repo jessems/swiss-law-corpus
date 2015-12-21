@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordinanza del DFI del 15 agosto 2012 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG)"
 short: "OSG"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20151001-it-pdf-a.pdf"
+version: "2015-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20151222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20151222-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la sicurezza dei giocattoli
 817.023.11
 
 (Ordinanza sui giocattoli, OSG)
-del 15 agosto 2012 (Stato 1° ottobre 2015)
+del 15 agosto 2012 (Stato 22 dicembre 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 31 capoverso 5, 43 capoverso 5 e 76 capoverso 1 dell’ordinanza del
@@ -1890,6 +1890,7 @@ e corrigendum AC:2013
 con emendamento A12:2015
 
 35
+
 36
 
 Sicurezza dei giocattoli – Parte 3: Migrazione di alcuni elementi
@@ -1908,9 +1909,11 @@ cosmetici e giochi gustativi
 Sicurezza dei giocattoli – Parte 14: Trampolini per uso domestico
 Sicurezza dei giocattoli elettrici
 
-Nuovo testo giusta il n. II cpv. 2 dell’O dell’UFSP del 14 set. 2015, in vigore dal 1° ott.
-2015 (RU 2015 3459).
-Le norme menzionate possono essere ottenute presso l’Associazione svizzera di normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Nuovo testo giusta il n. II cpv. 2 dell’O dell’UFSP del 14 set. 2015, in vigore dal
+1° ott. 2015 (RU 2015 3459). La correzione del 22 dic. 2015 concerne soltanto il testo
+francese (RU 2015 5923).
+Le norme menzionate possono essere ottenute presso l’Associazione svizzera di
+normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 27
 

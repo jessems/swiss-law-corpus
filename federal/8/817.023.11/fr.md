@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordonnance du DFI du 15 août 2012 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20151001-fr-pdf-a.pdf"
+version: "2015-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20151222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20151222-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.023.11
 
 (Ordonnance sur les jouets, OSJo)
-du 15 août 2012 (Etat le 1er octobre 2015)
+du 15 août 2012 (Etat le 22 décembre 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, 43, al. 5, et 76, al. 1, de l’ordonnance du 23 novembre 2005
@@ -697,7 +697,7 @@ Annexe 1
 
 Listes des objets usuels auxquels la présente ordonnance ne
 s’applique pas
-I
+I.
 
 Objets usuels qui ne sont pas considérés comme des jouets au
 sens de l’art. 43, al. 1, ODAlOUs
@@ -810,7 +810,7 @@ Transformateurs électriques pour jouets.
 Accessoires de mode pour enfants, non destinés à être utilisés à des fins de
 jeu.
 
-II
+II.
 
 Jouets au sens de l’art. 43, al. 1, ODAlOUs auxquels la présente
 ordonnance ne s’applique pas
@@ -1979,12 +1979,14 @@ SN EN 71-12:2013
 SN EN 71-13:2014
 SN EN 71-14:2014
 SN EN 62115:2005 avec
-amendement A2:2011 et
-rectificatif AC:2011 avec
-amendement A11:2012 et
-rectificatif AC:2013
+amendement A2:2011
+et rectificatif AC:2011
+avec amendement A11:2012
+et rectificatif AC:2013
+avec amendement A12:2015
 
 35
+
 36
 
 Sécurité des jouets – Partie 3: Migration de certains éléments
@@ -2004,7 +2006,8 @@ Sécurité des jouets – Partie 14: Trampolines à usage familial
 Jouets électriques – Sécurité
 
 Nouvelle teneur selon le ch. II al. 2 de l’O de l’OSAV du 14 sept. 2015, en vigueur depuis
-le 1er oct. 2015 (RO 2015 3459).
+le 1er oct. 2015 (RO 2015 3459). Mise à jour selon l’erratum du 22 déc. 2015
+(RO 2015 5923).
 Les normes mentionnées peuvent être obtenues ou consultées auprès de l’Association
 suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
 
