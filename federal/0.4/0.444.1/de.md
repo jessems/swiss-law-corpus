@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Übereinkommen vom 14. November 1970 über die Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr, Ausfuhr und Übereignung von Kulturgut"
 lang: "de"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20130531-de-pdf-a.pdf"
+version: "2015-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20151222/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20151222-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. Oktober 2003
 In Kraft getreten für die Schweiz am 3. Januar 2004
 
-(Stand am 31. Mai 2013)
+(Stand am 22. Dezember 2015)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -68,6 +68,7 @@ Punkt 19 auf der Tagesordnung der Tagung stehen,
 eingedenk des auf ihrer 15. Tagung gefassten Beschlusses, dieses Thema zum Inhalt
 eines internationalen Übereinkommens zu machen,
 nimmt dieses Übereinkommen am 14. November 1970 an.
+
 Art. 1
 Im Sinne dieses Übereinkommens gilt als Kulturgut das von jedem Staat aus religiösen oder weltlichen Gründen als für Archäologie, Vorgeschichte, Geschichte,
 Literatur, Kunst oder Wissenschaft bedeutungsvoll bezeichnete Gut, das folgenden
@@ -491,14 +492,12 @@ Ausfuhr und Übereignung von Kulturgut. Übereink.
 
 0.444.1
 
-Geltungsbereich am 31. Mai 20134
+Geltungsbereich am 22. Dezember 20154
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
-
-Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -511,6 +510,7 @@ Armenien
 Aserbaidschan
 Australien*
 Bahamas
+Bahrain
 Bangladesch
 Barbados
 Belarus
@@ -522,6 +522,7 @@ Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Burkina Faso
+Chile*
 China
 Costa Rica
 Côte d’Ivoire
@@ -536,66 +537,84 @@ Estland
 Finnland*
 Frankreich*
 
-8. September 2005 B
+8. September
 5. April
-1973
 13. Juni
-2002
 24. Juni
-1974
-7. November 1991
-17. September 2010
+7. November
+17. September
 11. Januar
-1973
-5. September 1993 N
+5. September
 25. August
-1999
 30. Oktober
-1989
 9. Oktober
-1997
-9. Dezember 1987
-10. April
-2002
-28. April
-1988
-31. März
-2009
-26. Januar
-1990
-26. September 2002 B
-4. Oktober
-1976
-12. Juli
-1993 N
-16. Februar
-1973
-15. September 1971
-7. April
-1987
-28. November 1989
-6. März
-1996
-30. Oktober
-1990
-26. März
-2003
-17. April
-2008
-27. Mai
-2004
-30. November 2007
 7. März
-1973
+9. Dezember
+10. April
+28. April
+31. März
+26. Januar
+26. September
+4. Oktober
+12. Juli
+16. Februar
+15. September
+7. April
+18. April
+28. November
+6. März
+30. Oktober
+26. März
+17. April
+27. Mai
+30. November
+7. März
 24. März
-1971
 20. Februar
-1978
 27. Oktober
-1995
 14. Juni
-1999
 7. Januar
+
+4
+
+Inkrafttreten
+
+2005 B
+1973
+2002
+1974
+1991
+2010
+1973
+1993 N
+1999
+1989
+1997
+2014
+1987
+2002
+1988
+2009
+1990
+2002 B
+1976
+1993 N
+1973
+1971
+1987
+2014
+1989
+1996
+1990
+2003
+2008
+2004
+2007
+1973
+1971
+1978
+1995
+1999
 1997
 
 8. Dezember 2005
@@ -603,7 +622,8 @@ Frankreich*
 1973
 13. September 2002
 24. September 1974
-7. Februar 1992
+7. Februar
+1992
 17. September 2010
 11. April
 1973
@@ -613,6 +633,8 @@ Frankreich*
 1990
 9. Januar
 1998
+7. Juni
+2014
 9. März
 1988
 10. Juli
@@ -634,7 +656,10 @@ Frankreich*
 1972
 7. Juli
 1987
-28. Februar 1990
+18. Juli
+2014
+28. Februar
+1990
 6. Juni
 1996
 30. Januar
@@ -645,7 +670,8 @@ Frankreich*
 2008
 27. Mai
 2004
-29. Februar 2008
+29. Februar
+2008
 7. Juni
 1973
 24. April
@@ -658,9 +684,7 @@ Frankreich*
 7. April
 1997
 
-4
-
-AS 2004 2881, 2005 1519, 2008 661, 2010 2139 und 2013 1591.
+AS 2004 2881, 2005 1519, 2008 661, 2010 2139, 2013 1591 und 2016 49.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -675,8 +699,6 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
-
-Inkrafttreten
 
 Gabun
 Georgien
@@ -706,9 +728,11 @@ Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
+Lesotho
 Libanon
 Libyen
 Litauen
+Luxemburg
 Madagaskar
 Mali
 Marokko
@@ -719,88 +743,98 @@ Mexiko*
 Moldau*
 Mongolei
 Montenegro
-Nepal
-Neuseelanda *
 
 29. August
-2003
-4. November 1992 N
-10. September 1992
+4. November
+10. September
 5. Juni
-1981
 14. Januar
-1985
 18. März
-1979
 8. Februar
-2010
 19. März
-1979
 24. Januar
-1977
 12. Februar
-1973
 27. Januar
-1975
-9. November 2004 B
+9. November
 2. Oktober
-1978
-9. September 2002
+9. September
 15. März
-1974
-26. September 1972
+26. September
 24. Mai
-1972
 28. März
-1978
 9. Februar
-2012
 20. April
-1977
 3. Juli
-1995
 24. Mai
-1988
-23. September 1974
+23. September
 13. Mai
-1983
 14. Februar
-1983
 6. Juli
-1992 N
 30. Januar
-1980
 22. Juni
-1972
+17. Juli
 25. August
-1972
 9. Januar
-1973
 27. Juli
-1998
-21. Juni
-1989
-6. April
-1987
 3. Februar
-2003
+21. Juni
+6. April
+3. Februar
 27. April
-1977
 27. Februar
-1978
 30. April
-1997 N
 4. Oktober
-1972
-14. September 2007
+14. September
 23. Mai
-1991
 26. April
+
+12
+
+Inkrafttreten
+
+2003
+1992 N
+1992
+1981
+1985
+1979
+2010
+1979
+1977
+1973
+1975
+2004 B
+1978
+2002
+1974
+1972
+1972
+1978
+2012
+1977
+1995
+1988
+1974
+1983
+1983
+1992 N
+1980
+1972
+2013
+1972
+1973
+1998
+2015
+1989
+1987
+2003
+1977
+1978
+1997 N
+1972
+2007
+1991
 2007 N
-23. Juni
-1976
-1. Februar
-2007 B
 
 29. November 2003
 9. April
@@ -821,7 +855,8 @@ Neuseelanda *
 1973
 27. April
 1975
-9. Februar 2005
+9. Februar
+2005
 2. Januar
 1979
 9. Dezember 2002
@@ -836,7 +871,8 @@ Neuseelanda *
 2012
 20. Juli
 1977
-3. Oktober 1995
+3. Oktober
+1995
 24. August
 1988
 23. Dezember 1974
@@ -849,10 +885,15 @@ Neuseelanda *
 30. April
 1980
 22. September 1972
+17. Oktober
+2013
 25. November 1972
 9. April
 1973
-27. Oktober 1998
+27. Oktober
+1998
+3. Mai
+2015
 21. September 1989
 6. Juli
 1987
@@ -870,16 +911,9 @@ Neuseelanda *
 1991
 3. Juni
 2006
-23. September 1976
-1. Mai
-2007
-
-12
 
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
 Ausfuhr und Übereignung von Kulturgut. Übereink.
-
-0.444.1
 
 Vertragsstaaten
 
@@ -887,14 +921,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Myanmar
+Nepal
+Neuseelanda *
 Nicaragua
 Niederlande
 Niger
 Nigeria
 Norwegen
 Oman
+Österreich
 Pakistan
 Palästina
 Panama
@@ -928,91 +964,107 @@ Tunesien
 Türkei
 Ukraine*
 Ungarn*
-Uruguay
-Usbekistan
-Venezuela
-Vereinigte Staaten*
 
+5. September
+23. Juni
+1. Februar
 19. April
-1977
 17. Juli
-2009
 16. Oktober
-1972
 24. Januar
-1972
 16. Februar
-2007
 2. Juni
-1978
+15. Juli
 30. April
-1981
 22. März
-2012
 13. August
-1973
-9. November 2004 B
+9. November
 24. Oktober
-1979
 31. Januar
-1974
-9. Dezember 1985
-25. September 2001
-6. Dezember 1993
+9. Dezember
+25. September
+6. Dezember
 28. April
-1988
 21. Juni
-1985
-8. September 1976
+8. September
 13. Januar
-2003
 3. Oktober
-2003
-9. Dezember 1984
-11. September 2001 N
+9. Dezember
+11. September
 28. Mai
-2004 B
 30. Mai
-2006
 31. März
-1993 N
-5. November 1992 N
+5. November
 10. Januar
-1986
 7. April
-1981
-18. Dezember 2003
+18. Dezember
 30. Oktober
-2012
 21. Februar
-1975
 28. August
-1992 N
 2. August
-1977
 17. Juni
-2008
 26. März
-1993 N
 10. März
-1975
 21. April
-1981
 28. April
-1988
 23. Oktober
-1978
-9. August
-1977
-15. März
-1996
-21. März
-2005
-2. September 1983
 
+0.444.1
+
+Inkrafttreten
+
+2013
+1976
+2007 B
+1977
+2009
+1972
+1972
+2007
+1978
+2015
+1981
+2012
+1973
+2004 B
+1979
+1974
+1985
+2001
+1993
+1988
+1985
+1976
+2003
+2003
+1984
+2001 N
+2004 B
+2006
+1993 N
+1992 N
+1986
+1981
+2003
+2012
+1975
+1992 N
+1977
+2008
+1993 N
+1975
+1981
+1988
+1978
+
+5. Dezember 2013
+23. September 1976
+1. Mai
+2007
 19. Juli
 1977
-17. Oktober 2009
+17. Oktober
+2009
 16. Januar
 1973
 24. April
@@ -1020,12 +1072,15 @@ Vereinigte Staaten*
 16. Mai
 2007
 2. September 1978
+15. Oktober
+2015
 30. Juli
 1981
 9. Mai
 2012
 13. November 1973
-9. Februar 2005
+9. Februar
+2005
 24. Januar
 1980
 30. April
@@ -1078,12 +1133,6 @@ Vereinigte Staaten*
 1988
 23. Januar
 1979
-9. November 1977
-15. Juni
-1996
-21. Juni
-2005
-2. Dezember 1983
 13
 
 0.444.1
@@ -1096,21 +1145,41 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Uruguay
+Usbekistan
+Venezuela
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+9. August
+15. März
+21. März
+2. September
 1. August
-2002
-20. September 2005 B
+20. September
 1. Februar
-1972
 19. Oktober
+
+Inkrafttreten
+
+1977
+1996
+2005
+1983
+2002
+2005 B
+1972
 1979
 
+9. November 1977
+15. Juni
+1996
+21. Juni
+2005
+2. Dezember 1983
 1. November 2002
 20. Dezember 2005
 1. Mai
@@ -1118,15 +1187,11 @@ Zypern
 19. Januar
 1980
 
-*
-
-a
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO):
+www.unesco.org/new/fr/unesco/resources/publications/ eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereinkommen gilt nicht für Tokelau.
 
 14
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Organisation der Vereinten
-Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org
-(siehe conventions & recommandations) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für Tokelau.
