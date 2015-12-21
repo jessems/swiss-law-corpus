@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convenzione del 14 novembre 1970 concernente le misure da adottare per interdire e impedire l'illecita importazione, esportazione e trasferimento di proprietà dei beni culturali"
 lang: "it"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20130531-it-pdf-a.pdf"
+version: "2015-12-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20151222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20151222-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 12 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 3 ottobre 2003
 Entrata in vigore per la Svizzera il 3 gennaio 2004
 
-(Stato 31 maggio 2013)
+(Stato 22 dicembre 2015)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -48,10 +48,10 @@ morali universalmente riconosciuti,
 considerando che l’importazione, l’esportazione e il trasferimento illeciti di proprietà di beni culturali recano danno alla comprensione reciproca tra le nazioni, che
 l’UNESCO ha il dovere di favorire, raccomandando tra l’altro agli Stati interessati
 convenzioni internazionali a tale scopo,
+
 RU 2004 2881; FF 2002 457
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2004 2879
 
@@ -70,6 +70,7 @@ avendo ricevuto nuove proposte concernenti le misure da adottare per l’importa
 dopo avere deciso, nella sua quindicesima sessione, che tale questione sarà oggetto
 di una convenzione internazionale,
 adotta, il quattordici novembre 1970, la presente Convenzione.
+
 Art. 1
 Ai fini della presente Convenzione vengono considerati beni culturali i beni che, a
 titolo religioso o profano, sono designati da ciascuno Stato come importanti per
@@ -119,8 +120,8 @@ h)
 manoscritti rari e incunaboli, libri, documenti e pubblicazioni antichi d’interesse particolare (storico, artistico, scientifico, letterario, ecc.) isolati o in
 collezioni;
 
-Misure da adottare per interdire e impedire
-l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
+Misure da adottare per interdire e impedire l’illecita importazione,
+esportazione e trasferimento di proprietà dei beni culturali. Conv.
 
 0.444.1
 
@@ -251,8 +252,8 @@ a portare in modo appropriato a conoscenza del pubblico questa proibizione,
 e in particolare a conoscenza di quelle persone che potrebbero esportare o
 importare beni culturali.
 
-Misure da adottare per interdire e impedire
-l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
+Misure da adottare per interdire e impedire l’illecita importazione,
+esportazione e trasferimento di proprietà dei beni culturali. Conv.
 
 0.444.1
 
@@ -357,19 +358,19 @@ c)
 a consentire un’azione di rivendicazione dei beni culturali perduti o rubati
 esercitata dal proprietario legittimo o in suo nome;
 
-Misure da adottare per interdire e impedire
-l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
-
 d)
-
-0.444.1
 
 a riconoscere inoltre, il diritto imprescrittibile di ciascuno Stato parte della
 presente Convenzione, di classificare e dichiarare inalienabili alcuni beni
 culturali che per questo motivo non devono essere esportati, e a facilitare il
+
+Misure da adottare per interdire e impedire l’illecita importazione,
+esportazione e trasferimento di proprietà dei beni culturali. Conv.
+
+0.444.1
+
 recupero di tali beni da parte dello Stato interessato nel caso in cui essi siano
 stati esportati.
-
 Art. 14
 Per prevenire le esportazioni illecite e far fronte agli obblighi comportati dall’esecuzione delle disposizioni della presente Convenzione, ciascuno Stato parte di detta
 Convenzione dovrà, in base alle proprie possibilità, dotare i servizi nazionali di
@@ -409,15 +410,15 @@ relativi alla circolazione illecita di beni culturali.
 3. A tale scopo l’Organizzazione delle Nazioni Unite per l’educazione, la scienza e
 la cultura può egualmente ricorrere alla cooperazione di qualsiasi organizzazione
 non governativa competente.
+4. L’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura
+potrà, di propria iniziativa, fare proposte agli Stati parte, per l’applicazione della
+presente Convenzione.
 7
 
 0.444.1
 
 Arti. Cultura
 
-4. L’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura
-potrà, di propria iniziativa, fare proposte agli Stati parte, per l’applicazione della
-presente Convenzione.
 5. Su richiesta di almeno due Stati parte della presente Convenzione, fra i quali è
 sorta una controversia relativamente alla sua applicazione, l’UNESCO può offrire i
 suoi buoni uffici per il raggiungimento di un accordo tra di essi.
@@ -450,16 +451,17 @@ non solo ai loro territori metropolitani, ma anche ai territori per le cui relaz
 internazionali essi sono responsabili; essi si impegnano a consultare, se necessario, i
 governi o le altre autorità competenti di detti territori al momento della ratifica,
 dell’accettazione o dell’adesione o in precedenza, al fine di ottenere l’applicazione
-della Convenzione a tali territori, nonché a notificare al Direttore generale dell’Or8
+della Convenzione a tali territori, nonché a notificare al Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura, i territori
+ai quali la Convenzione verrà applicata. Tale ratifica entrerà in vigore tre mesi dopo
+la data della sua ricezione.
 
-Misure da adottare per interdire e impedire
-l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
+8
+
+Misure da adottare per interdire e impedire l’illecita importazione,
+esportazione e trasferimento di proprietà dei beni culturali. Conv.
 
 0.444.1
 
-ganizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura, i territori
-ai quali la Convenzione verrà applicata. Tale ratifica entrerà in vigore tre mesi dopo
-la data della sua ricezione.
 Art. 23
 1. Ciascuno degli Stati parti della presente Convenzione avrà la facoltà di denunciare le presente Convenzione in nome proprio oppure in nome di tutto il territorio per
 le cui relazioni internazionali è responsabile.
@@ -483,11 +485,12 @@ nuova Convenzione non disponga altrimenti, la presente Convenzione cesserà di
 essere aperta alla ratifica, all’accettazione o all’adesione, a partire dalla data di
 entrata in vigore della nuova Convenzione revisionata.
 Art. 26
-Conformemente all’articolo 102 della Carta delle Nazioni Unite3, la presente
-Convenzione sarà registrata presso il Segretariato delle Nazioni Unite su richiesta
-del Direttore Generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
+Conformemente all’articolo 102 della Carta delle Nazioni Unite3, la presente Convenzione sarà registrata presso il Segretariato delle Nazioni Unite su richiesta del
+Direttore Generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura.
-
+In fede di che hanno firmato il diciassette novembre 1970.
+Fatto a Parigi, il diciassette novembre 1970, in due esemplari autentici, recanti la
+firma del Presidente della Conferenza generale riunita nella sua sedicesima sessione
 3
 
 RS 0.120
@@ -498,9 +501,6 @@ RS 0.120
 
 Arti. Cultura
 
-In fede di che hanno firmato il diciassette novembre 1970.
-Fatto a Parigi, il diciassette novembre 1970, in due esemplari autentici, recanti la
-firma del Presidente della Conferenza generale riunita nella sua sedicesima sessione
 e del Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura, che saranno depositati presso gli archivi dell’Organizzazione
 delle Nazioni Unite per l’educazione, la scienza e la cultura, e le cui copie certificate
@@ -513,12 +513,12 @@ che è stata dichiarata chiusa il quattordici novembre 1970.
 
 10
 
-Misure da adottare per interdire e impedire
-l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
-
 0.444.1
 
-Campo d’applicazione il 31 maggio 20134
+Misure da adottare per interdire e impedire l’illecita importazione,
+esportazione e trasferimento di proprietà dei beni culturali. Conv.
+
+Campo d’applicazione il 22 dicembre 20154
 Stati partecipanti
 
 Ratifica
@@ -534,8 +534,10 @@ Arabia Saudita
 Argentina
 Armenia
 Australia*
+Austria
 Azerbaigian
 Bahamas
+Bahrein
 Bangladesh
 Barbados
 Belarus
@@ -552,6 +554,7 @@ Camerun
 Canada
 Ceca, Repubblica
 Ciad
+Cile*
 Cina
 Cipro
 Colombia
@@ -560,8 +563,6 @@ Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d’Ivoire
-Croazia
-Cuba*
 
 8 settembre
 13 giugno
@@ -571,8 +572,10 @@ Cuba*
 11 gennaio
 5 settembre
 30 ottobre
+15 luglio
 25 agosto
 9 ottobre
+7 marzo
 9 dicembre
 10 aprile
 28 aprile
@@ -589,6 +592,7 @@ Cuba*
 28 marzo
 26 marzo
 17 giugno
+18 aprile
 28 novembre
 19 ottobre
 24 maggio
@@ -597,8 +601,6 @@ Cuba*
 14 febbraio
 6 marzo
 30 ottobre
-6 luglio
-30 gennaio
 
 4
 
@@ -612,8 +614,10 @@ Entrata in vigore
 1973
 1993 S
 1989
+2015
 1999
 1997
+2014
 1987
 2002
 1988
@@ -630,6 +634,7 @@ Entrata in vigore
 1978
 1993 S
 2008
+2014
 1989
 1979
 1988
@@ -638,8 +643,6 @@ Entrata in vigore
 1983
 1996
 1990
-1992 S
-1980
 
 8 dicembre
 13 settembre
@@ -649,8 +652,10 @@ Entrata in vigore
 11 aprile
 22 settembre
 30 gennaio
+15 ottobre
 25 novembre
 9 gennaio
+7 giugno
 9 marzo
 10 luglio
 28 luglio
@@ -667,6 +672,7 @@ Entrata in vigore
 28 giugno
 1° gennaio
 17 settembre
+18 luglio
 28 febbraio
 19 gennaio
 24 agosto
@@ -675,8 +681,6 @@ Entrata in vigore
 14 maggio
 6 giugno
 30 gennaio
-25 giugno
-30 aprile
 
 2005
 2002
@@ -686,8 +690,10 @@ Entrata in vigore
 1973
 1991
 1990
+2015
 1999
 1998
+2014
 1988
 2002
 1988
@@ -704,6 +710,7 @@ Entrata in vigore
 1978
 1993
 2008
+2014
 1990
 1980
 1988
@@ -712,10 +719,8 @@ Entrata in vigore
 1983
 1996
 1991
-1991
-1980
 
-RU 2004 2881, 2005 1519, 2008 661, 2010 2139 e 2013 1591.
+RU 2004 2881, 2005 1519, 2008 661, 2010 2139, 2013 1591 e 2016 49.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -732,6 +737,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Croazia
+Cuba*
 Danimarca*
 Faeröer, Isole
 Groenlandia
@@ -762,20 +769,20 @@ Italia
 Kazakistan
 Kirghizistan
 Kuwait
+Lesotho
 Libano
 Libia
 Lituania
+Lussemburgo
 Macedonia
 Madagascar
 Mali
 Marocco
 Mauritania
 Maurizio
-Messico*
-Moldova*
-Mongolia
-Montenegro
 
+6 luglio
+30 gennaio
 26 marzo
 17 aprile
 27 maggio
@@ -806,24 +813,24 @@ Montenegro
 9 febbraio
 3 luglio
 22 giugno
+17 luglio
 25 agosto
 9 gennaio
 27 luglio
+3 febbraio
 30 aprile
 21 giugno
 6 aprile
 3 febbraio
 27 aprile
 27 febbraio
-4 ottobre
-14 settembre
-23 maggio
-26 aprile
 
 12
 
 Entrata in vigore
 
+1992 S
+1980
 2003
 2008
 2004
@@ -854,20 +861,20 @@ Entrata in vigore
 2012
 1995
 1972
+2013
 1972
 1973
 1998
+2015
 1997 S
 1989
 1987
 2003
 1977
 1978
-1972
-2007
-1991
-2007 S
 
+25 giugno
+30 aprile
 26 giugno
 17 aprile
 27 maggio
@@ -898,20 +905,20 @@ Entrata in vigore
 9 maggio
 3 ottobre
 22 settembre
+17 ottobre
 25 novembre
 9 aprile
 27 ottobre
+3 maggio
 17 novembre
 21 settembre
 6 luglio
 3 maggio
 27 luglio
 27 maggio
-4 gennaio
-14 dicembre
-23 agosto
-3 giugno
 
+1991
+1980
 2003
 2008
 2004
@@ -942,22 +949,22 @@ Entrata in vigore
 2012
 1995
 1972
+2013
 1972
 1973
 1998
+2015
 1991
 1989
 1987
 2003
 1977
 1978
-1973
-2007
-1991
-2006
 
-Misure da adottare per interdire e impedire
-l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
+0.444.1
+
+Misure da adottare per interdire e impedire l’illecita importazione,
+esportazione e trasferimento di proprietà dei beni culturali. Conv.
 
 Stati partecipanti
 
@@ -966,6 +973,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Messico*
+Moldova*
+Mongolia
+Montenegro
+Myanmar
 Nepal
 Nicaragua
 Niger
@@ -1004,12 +1016,12 @@ Tagikistan
 Tanzania
 Tunisia
 Turchia
-Ucraina*
-Ungheria*
-Uruguay
-Uzbekistan
-Venezuela
 
+4 ottobre
+14 settembre
+23 maggio
+26 aprile
+5 settembre
 23 giugno
 19 aprile
 16 ottobre
@@ -1048,16 +1060,14 @@ Venezuela
 2 agosto
 10 marzo
 21 aprile
-28 aprile
-23 ottobre
-9 agosto
-15 marzo
-21 marzo
-
-0.444.1
 
 Entrata in vigore
 
+1972
+2007
+1991
+2007 S
+2013
 1976
 1977
 1972
@@ -1096,12 +1106,12 @@ Entrata in vigore
 1977
 1975
 1981
-1988
-1978
-1977
-1996
-2005
 
+4 gennaio
+14 dicembre
+23 agosto
+3 giugno
+5 dicembre
 23 settembre
 19 luglio
 16 gennaio
@@ -1140,12 +1150,12 @@ Entrata in vigore
 2 novembre
 10 giugno
 21 luglio
-28 luglio
-23 gennaio
-9 novembre
-15 giugno
-21 giugno
 
+1973
+2007
+1991
+2006
+2013
 1976
 1977
 1973
@@ -1184,11 +1194,6 @@ Entrata in vigore
 1977
 1975
 1981
-1988
-1979
-1977
-1996
-2005
 13
 
 0.444.1
@@ -1202,35 +1207,59 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ucraina*
+Ungheria*
+Uruguay
+Uzbekistan
+Venezuela
 Vietnam
 Zambia
 Zimbabwe
 
+28 aprile
+23 ottobre
+9 agosto
+15 marzo
+21 marzo
 20 settembre
 21 giugno
 30 maggio
 
 Entrata in vigore
 
+1988
+1978
+1977
+1996
+2005
 2005 A
 1985
 2006
 
+28 luglio
+23 gennaio
+9 novembre
+15 giugno
+21 giugno
 20 dicembre
 21 settembre
 30 agosto
 
+1988
+1979
+1977
+1996
+2005
 2005
 1985
 2006
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
-Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org
-(vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
+la scienza e la cultura (UNESCO): www.unesco.org/new/fr/unesco/resources/publications/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 a La Conv. non si applica a Tokelau.
-*
 
 14
