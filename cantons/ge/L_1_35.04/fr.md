@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.04"
 title: "Annexe au règlement d’application de la loi générale sur les zones de développement (RGZD2)Règlement de quartierProjet type"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176745/fr"
+version: "2015-12-23"
+source: "https://www.lexfind.ch/tolv/176746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31536"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ suffisantes (servitudes, cessions fiduciaires) ne soient fournies.
 Art. 3 Garages et stationnement(5)
 1 Des places de stationnement et des garages pour véhicules à moteur seront prévus en nombre suffisant, ainsi que des garages pour les cycles et les chars d’enfant.
 2 Les garages doivent être construits en sous-sol.
-3 Les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 23 juillet 2008, sont applicables. (5)
+3 Les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 16 décembre 2015 (9), sont applicables. (5)
 Art. 4 Espaces libres
 1 Les espaces libres entre les constructions, y compris les toitures des garages en sous-sol, doivent être engazonnés et plantés.
 2 Les places de stationnement et garages sont aménagés de manière à réserver le plus d’espaces verts.
@@ -108,6 +108,7 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+23.12.2015
 
 19.10.1989
 01.01.1994
@@ -117,6 +118,7 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+23.12.2015
 
 Modifications :
 1. n.t. : 1, 7/2, 13; a. : 12, 17
@@ -127,3 +129,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 7. n.t. : rectification selon 7C/1, B 2 05 (1/2, 6)
 8. n.t. : rectification selon 7C/1, B 2 05 (1/2, 6)
+9. n.t. : rectification selon 7C/1, B 2 05 (3/3)
