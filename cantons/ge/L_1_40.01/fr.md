@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40.01"
 title: "Règlement d’application de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171622/fr"
+version: "2015-12-23"
+source: "https://www.lexfind.ch/tolv/171624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31052"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ Les squares et les cours doivent être accessibles pour les services publics (no
 Art. 13 Bâtiments publics
 L’emplacement de tout bâtiment public doit faire l’objet d’une étude de quartier approuvée par le département (16).
 Art. 13A(18) Garages et stationnement
-En matière de garage et de stationnement, les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 23 juillet 2008, sont applicables.
+En matière de garage et de stationnement, les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 16 décembre 2015 (23), sont applicables.
 
 Section 2(4) Exécution des travaux
 Art. 14 Plan de zone et tableau de contribution
@@ -256,6 +256,7 @@ ou localités
 18.05.2010
 03.09.2012
 15.05.2014
+23.12.2015
 
 23.11.1995
 30.05.2006
@@ -265,6 +266,7 @@ ou localités
 18.05.2010
 03.09.2012
 15.05.2014
+23.12.2015
 
 Modifications :
 1. n.t. : 28
@@ -274,7 +276,7 @@ Modifications :
 a. : 29;
 n.t. : intitulé du règlement, 3/1a, 19 phr. 1, ( d. : 28/1-5 >> 28-32),
 (d. : 30 >> 33)
-Création du RSG
+Création du rs/GE
 5. a. : 28-32
 6. n.t. : 19 phr. 1
 7. a. : 25
@@ -294,3 +296,4 @@ Création du RSG
 20. n.t. : rectification selon 7C/1, B 2 05 (1)
 21. n.t. : rectification selon 7C/1, B 2 05 (1)
 22. n.t. : rectification selon 7C/1, B 2 05 (1, 3/1a, 23/2)
+23. n.t. : rectification selon 7C/1, B 2 05 (13A)
