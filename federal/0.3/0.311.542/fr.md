@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2014-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20140911/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20140911-fr-pdf-a.pdf"
+version: "2015-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20151223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20151223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,12 +22,12 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 11 septembre 2014)
+(Etat le 23 décembre 2015)
 
 Préambule
 Les Etats parties au présent Protocole,
-déclarant qu’une action efficace visant à prévenir et combattre la traite des personnes, en particulier des femmes et des enfants, exige de la part des pays d’origine, de
-transit et de destination une approche globale et internationale, comprenant des
+déclarant qu’une action efficace visant à prévenir et combattre la traite des personnes, en particulier des femmes et des enfants, exige de la part des pays d’origine,
+de transit et de destination une approche globale et internationale, comprenant des
 mesures destinées à prévenir une telle traite, à punir les trafiquants et à protéger les
 victimes de cette traite, notamment en faisant respecter leurs droits fondamentaux
 internationalement reconnus,
@@ -113,7 +113,8 @@ l’un quelconque des moyens énoncés à l’al. a) a été utilisé;
 
 c)
 
-le recrutement, le transport, le transfert, l’hébergement ou l’accueil d’un enfant aux fins d’exploitation sont considérés comme une «traite des personnes» même s’ils ne font appel à aucun des moyens énoncés à l’al. a) du présent article;
+le recrutement, le transport, le transfert, l’hébergement ou l’accueil d’un enfant aux fins d’exploitation sont considérés comme une «traite des personnes» même s’ils ne font appel à aucun des moyens énoncés à l’al. a) du
+présent article;
 
 d)
 
@@ -542,7 +543,7 @@ des femmes et des enfants. Prot. add.
 
 0.311.542
 
-Champ d’application le 11 septembre 20145
+Champ d’application le 23 décembre 20155
 Etats parties
 
 Ratification
@@ -565,6 +566,7 @@ Autriche
 Azerbaïdjan*
 Bahamas*
 Bahreïn*
+Barbade
 Bélarus
 Belgique*
 Belize
@@ -585,7 +587,6 @@ Chine*
 Macao
 Chypre
 Colombie*
-Congo (Kinshasa)
 
 15 août
 20 février
@@ -602,6 +603,7 @@ Congo (Kinshasa)
 30 octobre
 26 septembre
 7 juin
+11 novembre
 25 juin
 11 août
 26 septembre
@@ -622,7 +624,6 @@ Congo (Kinshasa)
 8 février
 6 août
 4 août
-28 octobre
 
 5
 
@@ -643,6 +644,7 @@ Entrée en vigueur
 2003
 2008
 2004 A
+2014
 2003
 2004
 2003 A
@@ -663,7 +665,6 @@ Entrée en vigueur
 2010
 2003
 2004
-2005 A
 
 14 septembre
 21 mars
@@ -680,6 +681,7 @@ Entrée en vigueur
 25 décembre
 26 octobre
 7 juillet
+11 décembre
 25 décembre
 10 septembre
 25 décembre
@@ -700,7 +702,6 @@ Entrée en vigueur
 10 mars
 25 décembre
 3 septembre
-27 novembre
 
 2014
 2004
@@ -717,6 +718,7 @@ Entrée en vigueur
 2003
 2008
 2004
+2014
 2003
 2004
 2003
@@ -737,10 +739,9 @@ Entrée en vigueur
 2010
 2003
 2004
-2005
 
 RO 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465,
-2014 3197.
+2014 3197, 2016 45.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -757,6 +758,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Congo (Kinshasa)
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -798,9 +801,9 @@ Israël
 Italie
 Jamaïque
 Jordanie
-Kazakhstan
-Kenya
 
+28 octobre
+5 novembre
 9 septembre
 25 octobre
 24 janvier
@@ -842,13 +845,13 @@ Kenya
 2 août
 29 septembre
 11 juin
-31 juillet
-5 janvier
 
 12
 
 Entrée en vigueur
 
+2005 A
+2015
 2003
 2012 A
 2003
@@ -890,9 +893,9 @@ Entrée en vigueur
 2006
 2003
 2009 A
-2008 A
-2005 A
 
+27 novembre
+5 décembre
 25 décembre
 24 novembre
 25 décembre
@@ -934,9 +937,9 @@ Entrée en vigueur
 1er septembre
 25 décembre
 11 juillet
-30 août
-4 février
 
+2005
+2015
 2003
 2012
 2003
@@ -978,8 +981,6 @@ Entrée en vigueur
 2006
 2003
 2009
-2008
-2005
 
 Prévention, répression et punition de la traite des personnes, en particulier
 des femmes et des enfants. Prot. add.
@@ -991,6 +992,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kazakhstan
+Kenya
 Kirghizistan
 Kiribati
 Koweït
@@ -1031,9 +1034,9 @@ Oman
 Ouzbékistan*
 Panama
 Paraguay
-Pays-Bas c
-Aruba
 
+31 juillet
+5 janvier
 2 octobre
 15 septembre
 12 mai
@@ -1074,13 +1077,13 @@ Aruba
 12 août
 18 août
 22 septembre
-27 juillet
-18 janvier
 
 0.311.542
 
 Entrée en vigueur
 
+2008 A
+2005 A
 2003
 2005 A
 2006 A
@@ -1121,9 +1124,9 @@ Entrée en vigueur
 2008
 2004
 2004
-2005
-2007
 
+30 août
+4 février
 25 décembre
 15 octobre
 11 juin
@@ -1164,9 +1167,9 @@ Entrée en vigueur
 11 septembre
 17 septembre
 22 octobre
-26 août
-18 janvier
 
+2008
+2005
 2003
 2005
 2006
@@ -1207,15 +1210,22 @@ Entrée en vigueur
 2008
 2004
 2004
-2005
-2007
 
 13
 
 0.311.542
 
+Répression de certains délits
+
 Etats parties
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Pays-Bas c
+Aruba
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Pérou
@@ -1225,6 +1235,7 @@ Portugal
 Qatar*
 République centrafricaine
 République dominicaine
+République tchèque
 Roumanie
 Royaume-Uni
 Russie
@@ -1238,8 +1249,11 @@ Sénégal
 Serbie
 Seychelles
 Sierra Leone
+Singapour*
 Slovaquie
 Slovénie
+Soudan
+Sri Lanka*
 Suède
 Suisse
 Suriname
@@ -1253,21 +1267,18 @@ Timor-Leste
 Togo
 Trinité-et-Tobago
 Tunisie*
-Turkménistan
-Turquie
-Ukraine
-Union européenne*
-Uruguay
-Venezuela
 
-14
+27 juillet
+18 janvier
 
-Répression de certains délits
+2005
+2007
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
+26 août
+18 janvier
+
+2005
+2007
 
 10 octobre
 23 janvier
@@ -1277,6 +1288,7 @@ succession (S)
 29 mai
 6 octobre
 5 février
+17 décembre
 4 décembre
 9 février
 26 mai
@@ -1290,8 +1302,11 @@ succession (S)
 6 septembre
 22 juin
 12 août
+28 septembre
 21 septembre
 21 mai
+2 décembre
+15 juin
 1er juillet
 27 octobre
 25 mai
@@ -1305,14 +1320,6 @@ succession (S)
 8 mai
 6 novembre
 14 juillet
-28 mars
-25 mars
-21 mai
-6 septembre
-4 mars
-13 mai
-
-Entrée en vigueur
 
 2010
 2002
@@ -1322,6 +1329,7 @@ Entrée en vigueur
 2009 A
 2006 A
 2008
+2014
 2002
 2006
 2004
@@ -1335,8 +1343,11 @@ Entrée en vigueur
 2001
 2004
 2014
+2015 A
 2004
 2004
+2014 A
+2015
 2004
 2006
 2007 A
@@ -1350,12 +1361,6 @@ Entrée en vigueur
 2009
 2007
 2003
-2005 A
-2003
-2004
-2006
-2005
-2002
 
 10 octobre
 25 décembre
@@ -1365,6 +1370,7 @@ Entrée en vigueur
 28 juin
 5 novembre
 6 mars
+16 janvier
 25 décembre
 11 mars
 25 juin
@@ -1378,8 +1384,11 @@ Entrée en vigueur
 25 décembre
 22 juillet
 11 septembre
+28 octobre
 21 octobre
 20 juin
+1er janvier
+15 juillet
 31 juillet
 26 novembre
 24 juin
@@ -1393,12 +1402,6 @@ Entrée en vigueur
 7 juin
 6 décembre
 25 décembre
-27 avril
-25 décembre
-20 juin
-6 octobre
-3 avril
-25 décembre
 
 2010
 2003
@@ -1408,6 +1411,7 @@ Entrée en vigueur
 2009
 2006
 2008
+2015
 2003
 2006
 2004
@@ -1421,8 +1425,11 @@ Entrée en vigueur
 2003
 2004
 2014
+2015
 2004
 2004
+2015
+2015
 2004
 2006
 2007
@@ -1436,12 +1443,10 @@ Entrée en vigueur
 2009
 2007
 2003
-2005
-2003
-2004
-2006
-2005
-2003
+
+14
+
+Entrée en vigueur
 
 Prévention, répression et punition de la traite des personnes, en particulier
 des femmes et des enfants. Prot. add.
@@ -1453,44 +1458,67 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Turkménistan
+Turquie
+Ukraine*
+Union européenne*
+Uruguay
+Venezuela
 Vietnam*
 Zambie
 Zimbabwe*
 
+28 mars
+25 mars
+21 mai
+6 septembre
+4 mars
+13 mai
 8 juin
 24 avril
 13 décembre
-
-*
-
-a
-b
-c
 
 0.311.542
 
 Entrée en vigueur
 
+2005 A
+2003
+2004
+2006
+2005
+2002
 2012 A
 2005 A
 2013 A
 
+27 avril
+25 décembre
+20 juin
+6 octobre
+3 avril
+25 décembre
 8 juillet
 24 mai
 12 janvier
 
+2005
+2003
+2004
+2006
+2005
+2003
 2012
 2005
 2014
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas aux Iles Féroé et au Groenland.
-Le protocole ne s’applique pas à Tokélaou.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Le Prot. ne s’applique pas aux Iles Féroé et au Groenland.
+b Le Prot. ne s’applique pas à Tokélaou.
+c Pour le Royaume en Europe.
 
 15
 

@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2014-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20140911/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20140911-de-pdf-a.pdf"
+version: "2015-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20151223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20151223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 11. September 2014)
+(Stand am 23. Dezember 2015)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -44,7 +44,7 @@ im Hinblick auf die Resolution 53/111 der Generalversammlung vom 9. Dezember
 Kriminalität auszuarbeiten und unter anderem die Ausarbeitung einer internationalen
 Übereinkunft zur Bekämpfung des Frauen- und Kinderhandels zu erörtern,
 überzeugt, dass die Ergänzung des Übereinkommens der Vereinten Nationen gegen
-die grenzüberschreitende organisierte Kriminalität3 durch eine internationale Übereinkunft zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insAS 2006 5917; BBl 2005 6693
+die grenzüberschreitende organisierte Kriminalität3 durch eine internationale ÜberAS 2006 5917; BBl 2005 6693
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
@@ -59,7 +59,7 @@ SR 0.311.54
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-besondere des Frauen- und Kinderhandels, für die Verhütung und Bekämpfung
+einkunft zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels, für die Verhütung und Bekämpfung
 dieser Art der Kriminalität von Nutzen sein wird,
 sind wie folgt übereingekommen:
 
@@ -525,7 +525,7 @@ befugten Bevollmächtigten dieses Protokoll unterschrieben.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 11. September 20148
+Geltungsbereich am 23. Dezember 20158
 Vertragsstaaten
 
 Ratifikation
@@ -548,6 +548,7 @@ Aserbaidschan*
 Australien*
 Bahamas*
 Bahrain*
+Barbados
 Belarus
 Belgien*
 Belize
@@ -571,7 +572,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador*
-Eritrea*
 
 15. August
 2014 B
@@ -597,6 +597,7 @@ Eritrea*
 26. September 2008
 7. Juni
 2004 B
+11. November 2014
 25. Juni
 2003
 11. August
@@ -637,7 +638,6 @@ Eritrea*
 17. September 2002
 18. März
 2004
-25. September 2014 B
 
 14. September 2014
 4. April
@@ -661,6 +661,7 @@ Eritrea*
 2008
 7. Juli
 2004
+11. Dezember 2014
 25. Dezember 2003
 10. September 2004
 25. Dezember 2003
@@ -694,15 +695,14 @@ Eritrea*
 25. Dezember 2003
 17. April
 2004
-25. Oktober
-2014
 
 8
 
 12
 
-AS 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465
-und 2014 3197. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2006 5917, 2008 655, 2009 59 3869, 2010 787, 2011 3577, 2012 4145, 2013 2465,
+2014 3197 und 2016 45. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.311.542
 
@@ -717,6 +717,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Eritrea*
 Estland
 Europäische Union*
 Finnland
@@ -753,14 +754,14 @@ Kirgisistan
 Kiribati
 Kolumbien*
 Kongo (Kinshasa)
+Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
 Laos*
 Lesotho
-Lettland
-Libanon
 
+25. September 2014 B
 12. Mai
 2004
 6. September 2006
@@ -823,6 +824,7 @@ Libanon
 2004
 28. Oktober
 2005 B
+5. November 2015
 24. Januar
 2003
 20. Juni
@@ -831,11 +833,9 @@ Libanon
 2006 B
 26. September 2003 B
 24. September 2003
-25. Mai
-2004
-5. Oktober
-2005
 
+25. Oktober
+2014
 11. Juni
 2004
 6. Oktober
@@ -898,6 +898,7 @@ Libanon
 2005
 3. September 2004
 27. November 2005
+5. Dezember 2015
 25. Dezember 2003
 20. Juli
 2013
@@ -905,9 +906,6 @@ Libanon
 2006
 25. Dezember 2003
 25. Dezember 2003
-24. Juni
-2004
-4. November 2005
 13
 
 0.311.542
@@ -922,6 +920,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Lettland
+Libanon
 Liberia
 Libyen
 Liechtenstein
@@ -963,9 +963,11 @@ Peru
 Philippinen
 Polen
 Portugal
-Ruanda
-Rumänien
 
+25. Mai
+2004
+5. Oktober
+2005
 22. September 2004 B
 24. September 2004
 20. Februar
@@ -1015,6 +1017,9 @@ Rumänien
 18. Januar
 2007
 
+24. Juni
+2004
+4. November 2005
 22. Oktober
 2004
 24. Oktober
@@ -1081,8 +1086,6 @@ Rumänien
 26. September 2003
 10. Mai
 2004
-26. September 2003
-4. Dezember 2002
 
 10. Oktober
 2010
@@ -1102,8 +1105,6 @@ Rumänien
 25. Dezember 2003
 9. Juni
 2004
-25. Dezember 2003
-25. Dezember 2003
 
 14
 
@@ -1120,6 +1121,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ruanda
+Rumänien
 Russland
 Sambia
 San Marino
@@ -1132,13 +1135,16 @@ Serbien
 Seychellen
 Sierra Leone
 Simbabwe*
+Singapur*
 Slowakei
 Slowenien
 Spanien
+Sri Lanka*
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika*
+Sudan
 Suriname
 Swasiland
 Syrien*
@@ -1149,19 +1155,18 @@ Timor-Leste
 Togo
 Trinidad und Tobago
 Tschad
+Tschechische Republik
 Tunesien*
 Türkei
 Turkmenistan
-Ukraine
+Ukraine*
 Ungarn
 Uruguay
 Usbekistan*
 Venezuela
-Vereinigte Arabische Emirate*
-Vereinigte Staaten*
-Vereinigtes Königreich
-Vietnam*
 
+26. September 2003
+4. Dezember 2002
 26. Mai
 2004
 24. April
@@ -1184,11 +1189,14 @@ Vietnam*
 12. August
 2014
 13. Dezember 2013 B
+28. September 2015 B
 21. September 2004
 21. Mai
 2004
 1. März
 2002
+15. Juni
+2015
 21. Mai
 2004 B
 16. Juli
@@ -1197,6 +1205,7 @@ Vietnam*
 2010
 20. Februar
 2004
+2. Dezember 2014 B
 25. Mai
 2007 B
 24. September 2012
@@ -1214,6 +1223,7 @@ Vietnam*
 6. November 2007
 18. August
 2009 B
+17. Dezember 2014
 14. Juli
 2003
 25. März
@@ -1229,14 +1239,9 @@ Vietnam*
 2008
 13. Mai
 2002
-21. Januar
-2009 B
-3. November 2005
-9. Februar
-2006
-8. Juni
-2012 B
 
+25. Dezember 2003
+25. Dezember 2003
 25. Juni
 2004
 24. Mai
@@ -1256,11 +1261,15 @@ Vietnam*
 11. September 2014
 12. Januar
 2014
+28. Oktober
+2015
 21. Oktober
 2004
 20. Juni
 2004
 25. Dezember 2003
+15. Juli
+2015
 20. Juni
 2004
 15. August
@@ -1268,6 +1277,8 @@ Vietnam*
 28. November 2010
 21. März
 2004
+1. Januar
+2015
 24. Juni
 2007
 24. Oktober
@@ -1283,6 +1294,8 @@ Vietnam*
 2009
 6. Dezember 2007
 17. September 2009
+16. Januar
+2015
 25. Dezember 2003
 25. Dezember 2003
 27. April
@@ -1295,14 +1308,6 @@ Vietnam*
 2005
 11. September 2008
 25. Dezember 2003
-20. Februar
-2009
-3. Dezember 2005
-11. März
-2006
-8. Juli
-2012
-
 15
 
 0.311.542
@@ -1315,32 +1320,43 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Vereinigte Arabische Emirate*
+Vereinigte Staaten*
+Vereinigtes Königreich
+Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+21. Januar
+2009 B
+3. November 2005
+9. Februar
+2006
+8. Juni
+2012 B
 6. Oktober
-6. August
-
-*
-
-a
-b
-c
-
-16
-
-Inkrafttreten
-
 2006 B
+6. August
 2003
 
+20. Februar
+2009
+3. Dezember 2005
+11. März
+2006
+8. Juli
+2012
 5. November 2006
 25. Dezember 2003
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Das Protokoll gilt nicht für die Färöer und für Grönland.
-Das Protokoll gilt nicht für Tokelau.
-Für das Königreich in Europa.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Protokoll gilt nicht für die Färöer und für Grönland.
+b Das Protokoll gilt nicht für Tokelau.
+c Für das Königreich in Europa.
+
+16
