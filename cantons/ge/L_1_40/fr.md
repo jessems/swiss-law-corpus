@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2015-05-15"
-source: "https://www.lexfind.ch/tolv/173519/fr"
+version: "2015-12-23"
+source: "https://www.lexfind.ch/tolv/173521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -87,8 +87,8 @@ différents de ceux pouvant figurer sur le plan mais situées dans les secteurs 
 espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation. (44)
 6 Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de
 quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif
-aux places de stationnement sur fonds privés, du 23 juillet 2008, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à
-l’adoption de ce plan.(44)
+aux places de stationnement sur fonds privés, du 16 décembre 2015(47), en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues
+postérieurement à l’adoption de ce plan.(44)
 Déclaration d’utilité publique
 
 7 L’aliénation des droits et immeubles nécessaires à la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2 est déclarée d’utilité publique au sens de l’article
@@ -106,8 +106,8 @@ au plus tard à l’ouverture du chantier. Ceux-ci, une fois commencés, doivent
 10 La commune dispose d’un délai d’un mois pour produire l’engagement visé à l’alinéa précédent. (44)
 11 A défaut, les propriétaires peuvent demander au département (33) de mettre la commune défaillante en demeure de les réaliser. Si la sommation demeure sans suite, les
 propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 5 juillet 1961, soit de
-leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département.(44)
 
+leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département.(44)
 12 Dans les deux cas prévus à l’alinéa 11, les propriétaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher
 constructibles dont chaque parcelle dispose selon le plan. Dans un délai d’un an à compter de l’achèvement des travaux d’équipement à charge de la commune, celle-ci rembourse aux
 propriétaires la totalité de leurs avances de frais, y compris les intérêts.(44)
@@ -165,11 +165,15 @@ procédure d’opposition ou de procédure menée simultanément avec celle rela
 L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle.(30)
 10 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
 celle-ci sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 9. (30)
-Recours11 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (30)
-Concours avec une modification du régime des zones 12 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la
-loi fédérale sur l’aménagement du territoire, du 4 juin 1987, le département peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant
-sur un périmètre situé à l’intérieur de la nouvelle zone à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette
-hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(30)
+Recours
+
+11 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (30)
+Concours avec une modification du régime des zones
+
+12 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
+1987, le département peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant sur un périmètre situé à l’intérieur de la nouvelle zone
+à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette hypothèse, le Conseil d’Etat ne peut toutefois pas approuver
+le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(30)
 Modification
 
 13 Le plan fait l’objet d’un réexamen périodique. Sa modification ou son abrogation est soumise à la même procédure. (30)
@@ -198,10 +202,10 @@ Art. 11
 En cas d’expropriation, il ne peut être opposé à l’Etat aucun bail de plus de 5 ans portant sur tout ou partie d’immeuble grevé de l’interdiction de bâtir et postérieur à l’adoption par le
 Grand Conseil d’un plan d’extension.
 Art. 12
+
 1 A partir de l’approbation par le Grand Conseil d’un plan d’extension, il ne peut être construit ou reconstruit aucun bâtiment qui nuirait d’une manière quelconque à l’exécution du plan.
 2 Il ne peut être fait aux bâtiments existants sur l’emplacement des voies projetées que des réparations d’entretien proprement dit. Il ne peut être fait exception à cette règle que dans
 les cas d’incendie. Sur la demande des intéressés, le département(33) peut les autoriser à construire sur l’emplacement des voies projetées, mais sans qu’il en résulte, en cas
-
 d’expropriation, une aggravation quelconque des charges de l’Etat ou des communes.
 Art. 13
 1 Les restrictions au droit de bâtir résultant de l’article 12 sont d’une durée indéterminée. Toutefois, dès l’approbation des plans de voies nouvelles par le Grand Conseil, l’Etat est tenu
@@ -279,10 +283,10 @@ projetées.
 Art. 20
 1 Avant de commencer les travaux, l’administration compétente détermine les limites de la zone qui bénéficie de l’opération projetée. Elle dépose le plan de cette zone, ainsi que le
 tableau de contribution de plus-value dans les mairies des communes respectives pendant 30 jours au moins.
+
 2 Elle avise en même temps les propriétaires intéressés du dépôt du plan et du tableau des contributions.
 3 En cas de contestation, les propriétaires ont les droits de recours prévus aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. (16)
 4 Ils peuvent les exercer pendant les 30 jours qui s’écoulent après le terme du dépôt des plans.
-
 5 Pour tous les propriétaires qui n’ont pas formulé d’opposition dans les délais prévus par la loi, le plan de zone et le tableau de contribution deviennent définitifs à l’expiration du délai
 de recours.
 Art. 21
@@ -357,6 +361,7 @@ Art. 41
 Sont abrogées toutes les dispositions de lois antérieures qui sont en contradiction avec la présente loi, notamment la loi sur le plan d’extension des voies de communication, du 17
 mars 1900, et les articles 2 et 3 de la loi du 28 mai 1919 créant un bureau du plan d’extension.
 Art. 42(4)
+
 La présente loi entre en vigueur le 1 er mars 1929.
 
 RSG
@@ -479,9 +484,11 @@ Entrée en vigueur
 
 23.01.2015
 15.05.2015
+23.12.2015
 
 21.03.2015
 15.05.2015
+23.12.2015
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -539,3 +546,4 @@ n.t. : 1/2, 1/3, 3/1a, 3/1c, 3/1e, 3/3 phr. 1, 3/4, 3/5, 3/12, 3/13;
 a. : 35/1
 45. n.t. : 4/1
 46. n.t. : rectification selon 7C/1, B 2 05 (35/2)
+47. n.t. : rectification selon 7C/1, B 2 05 (3/6)
