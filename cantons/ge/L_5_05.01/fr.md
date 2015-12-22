@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2015-11-04"
-source: "https://www.lexfind.ch/tolv/176301/fr"
+version: "2015-12-23"
+source: "https://www.lexfind.ch/tolv/176302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -167,8 +167,8 @@ présentée;(78)
 j) pour les constructions et installations faisant l'objet d'un concept énergétique au sens de la loi sur l'énergie, du 18
 septembre 1986, le cahier des charges de ce concept et ses annexes;(103)
 k) les éléments du calcul du ratio des places de parcs et au besoin les pièces nécessaires à l’octroi d’une éventuelle
-dérogation à ce calcul, selon les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 23
-juillet 2008 (2 ex.);(98)
+dérogation à ce calcul, selon les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 16
+décembre 2015 (122) (2 ex.);(98)
 
 l) pour les constructions et les installations visées par l'article 15A, alinéa 3, de la loi d'application de la loi fédérale sur la
 
@@ -1992,6 +1992,7 @@ Modifications du 28 janvier 2015
 3 Les modifications du 28 janvier 2015 s'appliquent à toutes les demandes d'autorisation déposées après leur entrée en
 vigueur.(119)
 
+Annexes : Croquis I à X
 Croquis I
 
 Croquis II
@@ -2137,7 +2138,6 @@ D
 H
 
 D
-
 1ère ZONE
 2ème ZONE
 
@@ -3091,3 +3091,9 @@ a. : 7/2g, 9/2p, 9/2r, 10/2e, 10B/2j
 28.10.2015
 
 04.11.2015
+
+122. n.t. : rectification selon 7C/1, B 2 05 (7/2k)
+
+23.12.2015
+
+23.12.2015
