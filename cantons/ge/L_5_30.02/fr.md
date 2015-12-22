@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 30.02"
 title: "Règlement d’application de la loi fédérale sur les substances explosibles (matières explosives et engins pyrotechniques)"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171415/fr"
+version: "2015-12-23"
+source: "https://www.lexfind.ch/tolv/171416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31033"
 format: "pdf"
 ---
@@ -113,12 +113,13 @@ b) statuer en matière de délivrance de permis d'acquisition et d'autorisation 
 c) statuer en matière de délivrance d'autorisation de vente de pièces d'artifice;
 d) assurer la surveillance et le contrôle du commerce de substances explosibles;
 e) ordonner la mise sous séquestre de substances explosibles sous réserve des compétences des autorités pénales. (10)
-Art. 8B (7) Importation de pièces d'artifice
+Art. 8B (12) Importation de pièces d'artifice
 Peuvent être importés sans autorisation dans le trafic touristique les pièces d'artifice des catégories 1 à 3 jusqu'à un poids total brut de 2,5 kilogrammes, à l'exception des pièces
-d'artifice détonant au sol.
+d'artifice détonant au sol dont la longueur excède 22 millimètres ou dont le diamètre est supérieur à 3 millimètres.
 Art. 9 Conditions de vente, restrictions et stockage (5)
 1 Les pièces d'artifice doivent être munies d'un mode d'emploi rédigé en français. (7)
-2 Il est interdit de faire le commerce de pièces d’artifice détonant au sol.
+2 Il est interdit de faire le commerce de pièces d'artifice détonant au sol, à l'exception des pièces dont la longueur n'excède pas 22 millimètres ou dont le diamètre n'est pas supérieur à
+3 millimètres.(12)
 3 La vente de pièces d'artifice est interdite : (7)
 a) à l’intérieur de locaux dont la surface accessible au public est supérieure à 400 m 2 de plancher;
 b) à l’intérieur de galeries marchandes;
@@ -162,7 +163,7 @@ Art. 14(7) Conditions d’emploi et restrictions
 2 Il est interdit d'allumer :
 a) des pièces d'artifice et des flammes de Bengale à proximité de personnes;
 b) des pièces d'artifice détonantes dans des quartiers d'habitation;
-c) des pièces d'artifice détonant au sol;
+c) des pièces d'artifice détonant au sol, à l'exception de celles dont la longueur n'excède pas 22 millimètres ou dont le diamètre n'est pas supérieur à 3 millimètres; (12)
 d) à des fins de divertissement, des engins pyrotechniques des catégories T et P ainsi que d'autres substances explosibles.
 Art. 15(7) Autres conditions et restrictions
 Le Conseil d'Etat peut en tout temps soumettre le commerce de détail des pièces d'artifice et des engins pyrotechniques à d'autres conditions. Il peut également interdire la vente et
@@ -256,8 +257,10 @@ Entrée en vigueur
 01.01.2014
 
 15.05.2014
+16.12.2015
 
 15.05.2014
+23.12.2015
 
 a. approuvé par le Conseil fédéral le 18.01.1988
 Modifications :
@@ -278,3 +281,4 @@ a. : 4°cons.
 n.t. : 8A/2;
 a. : titre III (d. : titre IV >> titre III)
 11. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 2/4)
+12. n.t. : 8B, 9/2, 14/2c
