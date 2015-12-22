@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/176551/fr"
+version: "2015-12-23"
+source: "https://www.lexfind.ch/tolv/176552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -108,8 +108,8 @@ différents de ceux pouvant figurer sur le plan mais situées dans les secteurs 
 espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation. (40)
 7 Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de
 quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif
-aux places de stationnement sur fonds privés, du 23 juillet 2008, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à
-l’adoption de ce plan.(40)
+aux places de stationnement sur fonds privés, du 16 décembre 2015(42), en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues
+postérieurement à l’adoption de ce plan.(40)
 Déclaration d’utilité publique
 
 8 L’aliénation des droits et immeubles nécessaires à la réalisation des éléments de base du programme d’équipement visés à l’alinéa 3 est déclarée d’utilité publique au sens de l’article
@@ -434,8 +434,10 @@ Entrée en vigueur
 21.03.2015
 
 23.01.2015
+23.12.2015
 
 21.03.2015
+23.12.2015
 
 Modifications et commentaire :
 1. n.t. : 1, 7
@@ -491,3 +493,4 @@ a. annulation de la loi 11141
 n.t. : 2/3, 3/1a, 3/1c, 3/1e, 3/3b, 3/5, 3/6, 3/8, 3/13, 3/14, 4/1d, 4/4, 5A/1, 5A/2, 12/2;
 a. : 12/1
 41. n.t. : 4B/1
+42. n.t. : rectification selon 7C/1, B 2 05 (3/7)
