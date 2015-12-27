@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2015-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151214-de-pdf-a.pdf"
+version: "2015-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 14. Dezember 2015)
+vom 22. Oktober 2008 (Stand am 28. Dezember 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -2143,69 +2143,72 @@ Einreise und Visumerteilung. V
 Anhang 3154
 (Art. 4 Abs. 4 Bst. b)
 
-Staaten und Gebietskörperschaften, deren Angehörige ab dem
-achten Tag der Erwerbstätigkeit oder ab dem ersten Tag der
-Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe,
+Staaten und Gebietskörperschaften, deren Angehörige
+ab dem achten Tag der Erwerbstätigkeit oder ab dem ersten Tag
+der Erwerbstätigkeit im Bauhaupt- oder Baunebengewerbe,
 im Gastgewerbe, im Reinigungsgewerbe, in Betrieben oder
-Haushalten, im Überwachungs- und Sicherheitsdienst oder im
-Erotikgewerbe der Visumpflicht unterliegen
+Haushalten, im Überwachungs- und Sicherheitsdienst oder
+im Erotikgewerbe der Visumpflicht unterliegen
 Antigua und Barbuda
 
-Republik Korea
+Paraguay
 
 Argentinien
 
-Samoa
+Republik Korea
 
 Australien
 
-Seychellen
+Samoa
 
 Bahamas
 
-St. Kitts und Nevis
+Seychellen
 
 Barbados
 
-St. Lucia
+St. Kitts und Nevis
 
 Brasilien
 
-St. Vincent und die Grenadinen
+St. Lucia
 
 Chile
 
-Timor-Leste
+St. Vincent und die Grenadinen
 
 Costa Rica
 
-Tonga
+Timor-Leste
 
 Dominica
 
-Trinidad und Tobago
+Tonga
 
 El Salvador
 
-Uruguay
+Trinidad und Tobago
 
 Grenada
 
-Vanuatu
+Uruguay
 
 Guatemala
 
-Venezuela
+Vanuatu
 
 Honduras
 
-Vereinigte Arabische Emirate
+Venezuela
 
 Hongkong
 
-Vereinigte Staaten
+Vereinigte Arabische Emirate
 
 Israel
+
+Vereinigte Staaten
+
 Kanada
 Kolumbien
 Kroatien
@@ -2213,12 +2216,12 @@ Macau
 Mauritius
 Mexiko
 Nicaragua
+Palau
 Panama
-Paraguay
 154
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015 (AS 2015 1867). Fassung gemäss Ziff. I
-der V des EJPD vom 24. Nov. 2015, in Kraft seit 14. Dez. 2015 (AS 2015 4871).
+der V des EJPD vom 11. Dez. 2015, in Kraft seit 28. Dez. 2015 (AS 2015 5559).
 
 33
 

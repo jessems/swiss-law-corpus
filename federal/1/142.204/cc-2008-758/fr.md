@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2015-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151214-fr-pdf-a.pdf"
+version: "2015-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 14 décembre 2015)
+du 22 octobre 2008 (Etat le 28 décembre 2015)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -2185,33 +2185,37 @@ la restauration, le nettoyage industriel ou domestique,
 la surveillance, la sécurité ou l’industrie du sexe
 Antigua-et-Barbuda
 
-Panama
+Palaos
 
 Argentine
 
-Paraguay
+Panama
 
 Australie
 
-République de Corée
+Paraguay
 
 Bahamas
 
-Sainte-Lucie
+République de Corée
 
 Barbade
 
-Saint-Kitts-et-Nevis
+Sainte-Lucie
 
 Brésil
 
-Saint-Vincent-et-les-Grenadines
+Saint-Kitts-et-Nevis
 
 Canada
 
-Samoa
+Saint-Vincent-et-les-Grenadines
 
 Chili
+
+Samoa
+
+Colombie
 
 Seychelles
 
@@ -2219,27 +2223,26 @@ Costa Rica
 
 Timor-Leste
 
-Colombie
+Croatie
 
 Tonga
 
-Croatie
+Dominique
 
 Trinité-et-Tobago
 
-Dominique
+El Salvador
 
 Uruguay
 
-El Salvador
+Emirats arabes unis
 
 Vanuatu
 
-Emirats arabes unis
+Etats-Unis
 
 Venezuela
 
-Etats-Unis
 Grenade
 Guatemala
 Honduras
@@ -2252,7 +2255,7 @@ Nicaragua
 154
 
 Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
-ch. I de l’O du DFJP du 24 nov. 2015, en vigueur depuis le 14 déc. 2015 (RO 2015 4871).
+ch. I de l’O du DFJP du 11 déc. 2015, en vigueur depuis le 28 déc. 2015 (RO 2015 5559).
 
 31
 
