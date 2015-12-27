@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2015-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151214-it-pdf-a.pdf"
+version: "2015-12-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20151228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20151228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 14 dicembre 2015)
+del 22 ottobre 2008 (Stato 28 dicembre 2015)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -2087,80 +2087,86 @@ Allegato 3154
 (art. 4 cpv. 4 lett. b)
 
 Stati e entità o autorità territoriali i cui cittadini sono soggetti
-all’obbligo del visto dall’ottavo giorno di attività oppure dal
-primo giorno d’attività se svolgono un’attività nell’edilizia, ivi
-compresi il genio civile o i rami edilizi accessori, nella
-ristorazione, nei lavori di pulizia in aziende o a domicilio, nei
-servizi di sorveglianza e di sicurezza, o nel settore a luci rosse
+all’obbligo del visto dall’ottavo giorno di attività oppure
+dal primo giorno d’attività se svolgono un’attività nell’edilizia,
+ivi compresi il genio civile o i rami edilizi accessori,
+nella ristorazione, nei lavori di pulizia in aziende o a domicilio,
+nei servizi di sorveglianza e di sicurezza, o nel settore a luci rosse
 Antigua e Barbuda
 
-Paraguay
+Palau
 
 Argentina
 
-Repubblica di Corea
+Panama
 
 Australia
 
-Saint Kitts e Nevis
+Paraguay
 
 Bahamas
 
-Saint Lucia
+Repubblica di Corea
 
 Barbados
 
-Saint Vincent e Grenadine
+Saint Kitts e Nevis
 
 Brasile
 
-Samoa
+Saint Lucia
 
 Canada
 
-Seicelle
+Saint Vincent e Grenadine
 
 Cile
 
-Stati Uniti d’America
+Samoa
 
 Colombia
 
-Timor-Leste
+Seicelle
 
 Costa Rica
 
-Tonga
+Stati Uniti d’America
 
 Croazia
 
-Trinidad e Tobago
+Timor-Leste
 
 Dominica
 
-Uruguay
+Tonga
 
 El Salvador
 
-Vanuatu
+Trinidad e Tobago
 
 Emirati Arabi Uniti
 
-Venezuela
+Uruguay
 
 Grenada
+
+Vanuatu
+
 Guatemala
+
+Venezuela
+
 Honduras
 Hong Kong
 Israele
 Macao
 Maurizio
-Maurizio
+Messico
 Nicaragua
-Panama
+
 154
 
 30
 
 Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1867). Nuovo testo giusta il n. I
-dell’O del DFGP del 24 nov. 2015, in vigore dal 14 dic. 2015 (RU 2015 4871).
+dell’O del DFGP dell’11 dic. 2015, in vigore dal 28 dic. 2015 (RU 2015 5559).
