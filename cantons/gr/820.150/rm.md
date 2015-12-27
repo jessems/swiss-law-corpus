@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.150"
 title: "Kantonale Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "rm"
-version: "2009-11-12"
-source: "https://www.lexfind.ch/tolv/41385/rm"
+version: "2015-12-28"
+source: "https://www.lexfind.ch/tolv/41387/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7906"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun chantunala davart l'examinaziun ecologica
 (OCEE)
-dals 07-07-2009 (versiun dals 12-11-2009)
+dals 07-07-2009 (versiun dals 28-12-2015)
 
 sa basond sin l'art. 45 al. 1 e sin l'art. 81 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 7 da fanadur 2009
@@ -241,18 +241,22 @@ publitgada en il FUC dals 12 da november 2009
 Tabella da las modificaziuns - tenor conclus
 Conclus
 07-07-2009
+19-10-2015
 
 Entrada en vigur
 12-11-2009
+28-12-2015
 
 Element
 relasch
+Agiunta 1
 
 Modificaziun
 emprima versiun
+midada dal cuntegn
 
 Publicaziun en la CUL
--
+2015-052
 
 5
 
@@ -261,27 +265,29 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Agiunta 1
 
 6
 
 Conclus
 07-07-2009
+19-10-2015
 
 Entrada en vigur
 12-11-2009
+28-12-2015
 
 Modificaziun
 emprima versiun
+midada dal cuntegn
 
 Publicaziun en la CUL
--
+2015-052
 
 820.150-A1
-
 Agiunta 1: Stabiliments EE e proceduras decisivas en il
 chantun Grischun (art. 3 al. 2)
-(versiun dals 12-11-2009)
-
+(Versiun dals 28-12-2015)
 (pertutga mo quels stabiliments che stattan tenor il dretg federal en il champ da cumpetenzas
 dal chantun; per ils ulteriurs stabiliments EE vala il dretg federal)
 Nr.
@@ -294,61 +300,55 @@ Tip da stabiliment 1)
 
 Traffic
 Traffic sin via
-*) vias principalas che
-vegnan renovadas cun agid
-federal (art. 12 da la lescha
-federala dals 22 da mars
-1985 davart l'utilisaziun da
-la taglia sin l'ieli mineral
-ch'è liada ad in intent
-specific 2))
-autras vias d'auta prestaziun
-e vias principalas
-chasas da parcar e parcadis
-per passa 500 vehichels a
-motor
+* vias principalas che vegnan
+renovadas cun agid federal (art.
+12 da la lescha federala davart
+l'utilisaziun da la taglia sin l'ieli
+mineral ch'è liada ad in intent
+specific e davart la taxa da las
+vias naziunalas 2))
+autras vias d'auta prestaziun e vias
+principalas
+chasas da parcar e parcadis per
+passa 500 vehichels a motor
 
 11.3
 11.4
 
 Procedura decisiva
 
+procedura chantunala per
+l'approvaziun dal project
+(art. 20 ss. lescha davart las
+vias, LVias 3))
+
 Autoritad
 cumpetenta
 
-procedura chantunala per
-l'approvaziun dal project
-(art. 20 ss. da la lescha
-davart las vias 3))
-
 regenza
 
-procedura per
-l'approvaziun da l'urden
-fundamental (art. 49
+procedura per l'approvaziun da regenza
+l'urden fundamental (art. 49
 LPTGR 4)), sche quella
 pussibilitescha ina
 examinaziun cumplessiva
+en ils ulteriurs cas: procedura
+per il plan da quartier (art. 53
+LPTGR) u procedura per la
+permissiun da construcziun
+(art. 86 al. 1 LPTGR)
 
-regenza
-
-en ils ulteriurs cas:
 vischnanca
-procedura per il plan da
-quartier (art. 53 LPTGR) u
-procedura per la permissiun da construcziun (art.
-86 al. 1 LPTGR)
 
 1)
 
-2)
-3)
-4)
-
-sch'il project pertutga in tip da stabiliment segnà cun ina *), sto vegnir tadlà en la procedura
+sch'il project pertutga in tip da stabiliment segnà cun ina * , sto vegnir tadlà en la procedura
 decisiva er l'uffizi federal d'ambient (UFAM, art. 10c al. 2 LPAmb)
+2)
 CS 725.116.2
+3)
 DG 807.100
+4)
 DG 801.100
 
 1
@@ -356,7 +356,6 @@ DG 801.100
 820.150-A1
 13
 13.2
-
 13.3
 
 2
@@ -372,58 +371,49 @@ DG 801.100
 
 Navigaziun
 ports d'industria cun indrizs
-stabels per chargiar e per
-stgargiar
-ports da bartgas cun passa
-100 plazzas en lais u cun
-passa 50 plazzas en auas
-currentas
-
-procedura per la
-permissiun da
-construcziun resp.
-procedura da permissiun
-EOZ (art. 86 al. 1 ed art.
-87 LPTGR 1))
-
+stabels per chargiar e per stgargiar
+ports da bartgas cun passa 100
+plazzas en lais u cun passa 50
+plazzas en auas currentas
 Energia
 Producir energia
-*) implants per producir
-procedura per la
-energia termica cun ina
-permissiun da
-prestaziun da combustiun u construcziun resp.
-cun ina prestaziun pirolitica procedura da permissiun
-da:
-EOZ (art. 86 al. 1 ed art.
-2)
-- passa 100 MWth en cas 87 LPTGR )
-da purtaders d'energia
-fossila;
-- passa 20 MWth en cas
-da purtaders d'energia
-regenerabla;
-- passa 20 MWth en cas
-da purtaders d'energia
-cumbinada (fossila e
-regenerabla)
-implants da fermentar cun
-ina capacitad da tractar da
-passa 5 000 t substrat
-(substanza frestga) per onn
+* implants per producir energia
+termica cun ina prestaziun da
+combustiun u cun ina prestaziun
+pirolitica da:
+a. passa 50 MWth en cas da
+purtaders d'energia fossila
+b. passa 20 MWth en cas da
+purtaders d'energia regenerabla
+c. passa 20 MWth en cas da
+purtaders d'energia cumbinada
+implants da fermentar cun ina
+capacitad da tractar da passa 5000 t
+substrat (substanza frestga) per onn
 
 DG 801.100
 DG 801.100
+
+procedura per la permissiun
+da construcziun resp.
+procedura da permissiun
+EOZ (art. 86 al. 1 ed art. 87
+LPTGR 1))
 
 vischnanca/
 uffizi per il
 svilup dal
 territori
 
+procedura per la permissiun
+da construcziun resp.
+procedura da permissiun
+EOZ (art. 86 al. 1 ed art. 87
+LPTGR 2))
+
 vischnanca/
-uffizi per il
-svilup dal
-territori
+uffizi per il svilup
+dal territori
 
 820.150-A1
 21.3
@@ -431,458 +421,476 @@ territori
 21.4
 
 21.6
-
 21.7
 
-1)
-2)
-
-3)
-4)
-5)
-
-*) ovras d'accumulaziun,
-ovras idroelectricas dad aua
-currenta sco er ovras
-d'accumulaziun a pumpa cun
-ina prestaziun installada da
-passa 3 MW
-
-EE da plirs stgalims:
+EE da plirs stgalims 2)
+regenza
 1. stgalim:
-procedura per
-l'approvaziun da la
-concessiun (art. 52 ss. da
-la lescha davart il dretg da
-las auas, LDA 1)) 2)
+procedura per l'approvaziun
+da la concessiun (art. 52 ss.
+da la lescha davart il dretg da
+las auas, LDAG 3)) 4)
+regenza
 2. stgalim:
-procedura per
-l'approvaziun dal project
-(art. 57 ss. da la lescha
-davart il dretg da las auas,
-LDA)
-stabiliments per utilisar la
-procedura per la
-chalur da la terra (inclusiv la permissiun da
-chalur da l'aua sutterrana)
-construcziun resp.
-cun passa 5 MWth
+procedura per l'approvaziun
+dal project (art. 57 ss. da la
+lescha davart il dretg da las
+auas, LDAG)
+stabiliments per utilisar la chalur
+procedura per la permissiun vischnanca/
+da la terra (inclusiv la chalur da
+da construcziun resp.
+uffizi per il svilup
+l'aua sutterrana) cun passa 5 MWth procedura da permissiun
+dal territori
+EOZ (art. 86 al. 1 ed art. 87
+5)
+LPTGR )
+* raffinarias da petroli e da gas
+procedura per la permissiun vischnanca/
+uffizi per il svilup
+implants per explotar petroli, gas u da construcziun resp.
 procedura da permissiun
-EOZ (art. 86 al. 1 ed art.
-87 LPTGR 3))
-*) raffinarias da petroli
-procedura per la
-permissiun da
-construcziun resp.
-procedura da permissiun
-EOZ (art. 86 al. 1 ed art.
-87 LPTGR 4))
-implants per explotar petroli, sch'i na vegn fatg nagina
-gas u charvun
-procedura per la permissiun da construcziun:
-procedura per l'approvaziun dal plan (art. 7
-LL 5))
-
-regenza
-
-regenza
-
-vischnanca/
-uffizi per il
-svilup dal
-territori
-
-vischnanca/
-uffizi per il
-svilup dal
-territori
-
+dal territori
+charvun
+EOZ (art. 86 al. 1 ed art. 87
+LPTGR 6))
 uffizi per
 industria,
-mastergn e
-lavur
+sch'i na vegn fatg nagina
+procedura per la permissiun mastergn e lavur
+da construcziun: procedura
+per l'approvaziun dal plan
+(art. 7 LL 7))
+ovras d'accumulaziun, ovras
+idroelectricas dad aua currenta sco
+er ovras d'accumulaziun a pumpa
+cun ina prestaziun installada da
+passa 3 MW
+b. * a las autras auas 1)
 
+1)
+
+Il tip d'implant nr. 21.3 lit. a cuntegna ovras ad auas internaziunalas sco er a trajects d'aua
+che sa chattan en differents chantuns e tar ils quals ils chantuns na van betg d'accord davart
+la concessiun dals dretgs d'aua; el pertutga il champ da cumpetenza da la confederaziun.
+2)
+Sa basond sin l'art. 58 al. 2 lescha davart il dretg da las auas (LDAG, DG 810.100) po la EE
+er vegnir realisada mo sin in stgalim (procedura d'approvaziun da la concessiun cun
+approvaziun dal project integrada).
+3)
 DG 810.100
-Las vischnancas concessiunarias pon pretender il giudicament dal rapport dal post spezialisà, avant che dar la concessiun. Per quest intent po il post spezialisà tractar directamain
-cun las participadas e cun ils participads a la procedura. Per il cas da questa procedura
-anticipada procuran las vischnancas concessiunarias per la communicaziun dal rapport ed
+4)
+Las vischnancas concessiunarias pon pretender ch'il post spezialisà giuditgeschia il rapport,
+avant che dar la concessiun. Per quest intent po il post spezialisà tractar directamain cun las
+participadas e cun ils participads a la procedura. Per il cas da questa procedura anticipada
+procuran las vischnancas concessiunarias per la communicaziun dal rapport ed
 eventualmain dal giudicament per mauns da las votantas e dals votants communals (questa
 communicaziun na vala betg sco exposiziun publica en il senn da l'art. 7 OCEE).
+5)
 DG 801.100
+6)
 DG 801.100
+7)
 CS 822.11
 
 3
 
 820.150-A1
 21.8
-
 21.9
-
-stabiliments per utilisar
-l'energia dal vent cun ina
-prestaziun installada da
-passa 5 MW
-indrizs fotovoltaics cun ina
-prestaziun installada da
-passa 5 MW che n'èn betg
-installads vi d'edifizis
-
-procedura per
-l'approvaziun da l'urden
-fundamental (art. 49
-LPTGR 1)), sche quella
-pussibilitescha ina
-examinaziun cumplessiva
-en ils ulteriurs cas:
-procedura per la
-permissiun da
-construcziun resp.
-procedura da permissiun
-EOZ (art. 86 al. 1 ed art.
-87 LPTGR)
 
 22
 22.3
 
-Transmetter e conservar energia
-deposits per gas, per comprocedura per la
-bustibels e per carburants
-permissiun da
-che cuntegnan sut circumconstrucziun resp.
-stanzas normalas passa
-procedura da permissiun
-50 000 m³ gas resp. 5 000 m³ EOZ (art. 86 al. 1 ed art.
-liquid
-87 LPTGR 2))
-
-3
-30.1
-
-Correcziun dals curs d'aua
-ovras per regular il stadi da
-l'aua u la defluenza da lais
-natirals cun ina surfatscha
-media da passa 3 km2
-inclusiv las prescripziuns
-d'utilisaziun
-
 1)
 2)
-3)
-4)
 
 4
 
+stabiliments per utilisar l'energia
+dal vent cun ina prestaziun
+installada da passa 5 MW
+indrizs fotovoltaics cun ina
+prestaziun installada da passa 5
+MW che n'èn betg installads vi
+d'edifizis
+
+Transmetter e conservar energia
+deposits per gas, per combustibels
+e per carburants che cuntegnan sut
+circumstanzas normalas passa
+50 000 m³ gas resp. 5000 m³ liquid
+
 DG 801.100
 DG 801.100
-DG 807.700
-DG 801.100
+
+procedura per l'approvaziun
+da l'urden fundamental (art.
+49 LPTGR 1)), sche quella
+pussibilitescha ina
+examinaziun cumplessiva
 
 regenza
 
-vischnanca/
-uffizi per il
-svilup dal
-territori
+en ils ulteriurs cas: procedura vischnanca/uffizi
+per il svilup dal
+per la permissiun da
+construcziun resp. procedura territori
+da permissiun EOZ (art. 86
+al. 1 ed art. 87 LPTGR)
 
-procedura chantunala per
-l'approvaziun dal project
-(art. 10 ss.da la lescha
-davart la correcziun dals
-curs d'aua, LCCA 3)),
-sch'i vegn realisà ina tala
-
-regenza
-
-en ils ulteriurs cas:
-procedura per la
-permissiun da
-construcziun resp.
+procedura per la permissiun
+da construcziun resp.
 procedura da permissiun
-EOZ (art. 86 al. 1 ed art.
-87 LPTGR 4))
+EOZ (art. 86 al. 1 ed art. 87
+LPTGR 2))
 
 vischnanca/
-uffizi per il
-svilup dal
-territori
+uffizi per il svilup
+dal territori
 
 820.150-A1
+3
+30.1
+
 30.2
 
 30.3
 
 30.4
 
-mesiras per curreger curs
-d'aua, sco: rempars,
-limitaziuns, correcziuns,
-stabiliments per retegnair
-gera ed auas grondas cun in
-preventiv da passa 10
-milliuns francs
-emplenidas en lais da passa
-10 000 m3
+Correcziun dals curs d'aua
 
-explotaziuns da gera, da
-sablun e d'auter material
-d'auas da passa 50 000 m3
-per onn (senza prelevaziuns
-unicas per motivs da la
-segirezza d'auas grondas)
+ovras per regular il nivel da
+l'aua u la defluenza da lais
+natirals cun ina surfatscha
+media da passa 3 km2 inclusiv
+las prescripziuns d'utilisaziun
 
 procedura chantunala per
-l'approvaziun dal project
-(art. 10 ss. da la lescha
-davart la correcziun dals
-curs d'aua, LCCA 1))
-
 regenza
-
-procedura chantunala per
-l'approvaziun dal project
-(art. 10 ss. da la lescha
-davart la correcziun dals
-curs d'aua, LCCA 2)),
-sch'i vegn realisà ina tala
-
-regenza
-
-en ils ulteriurs cas:
-procedura per la
-permissiun da
-construcziun resp.
-procedura da permissiun
-EOZ (art. 86 al. 1 ed art.
-87 LPTGR 3))
-
-vischnanca/
-uffizi per il
-svilup dal
+l'approvaziun dal project (art.
+10 ss. da la lescha davart la
+correcziun dals curs d'aua,
+LCCA 1)), sch'i vegn realisà
+ina tala
+vischnanca/uffizi
+en ils ulteriurs cas: procedura per il svilup dal
 territori
-
-procedura per
+per la permissiun da
+construcziun resp. procedura
+da permissiun EOZ (art. 86
+al. 1 ed art. 87 LPTGR 2))
 regenza
-l'approvaziun da l'urden
-fundamental (art. 49
-LPTGR 4)), sche quella
-pussibilitescha ina
+procedura chantunala per
+l'approvaziun dal project (art.
+10 ss. da la lescha davart la
+correcziun dals curs d'aua,
+LCCA 3))
+
+mesiras per curreger curs d'aua,
+sco: rempars, limitaziuns,
+correcziuns, stabiliments per
+retegnair gera ed auas grondas cun
+in preventiv da passa 10 milliuns
+francs
+emplenidas en lais da passa 10 000 procedura chantunala per
+regenza
+m3
+l'approvaziun dal project (art.
+10 ss. da la lescha davart la
+correcziun dals curs d'aua,
+LCCA 4)), sch'i vegn realisà
+ina tala
+vischnanca/uffizi
+en ils ulteriurs cas: procedura per il svilup dal
+territori
+per la permissiun da
+construcziun resp. procedura
+da permissiun EOZ (art. 86
+al. 1 ed art. 87 LPTGR 5))
+explotaziuns da gera, da sablun e
+procedura per l'approvaziun regenza
+d'auter material d'auas da passa
+da l'urden fundamental (art.
+50 000 m3 per onn (senza
+49 LPTGR 6)), sche quella
+prelevaziuns unicas per motivs da pussibilitescha ina
+la segirezza d'auas grondas)
 examinaziun cumplessiva
-en ils ulteriurs cas:
-procedura per la
-permissiun da
-construcziun resp.
-procedura da permissiun
-EOZ (art. 86 al. 1 ed art.
-87 LPTGR)
+en ils ulteriurs cas: procedura vischnanca/uffizi
+per la permissiun da
+per il svilup dal
+construcziun resp. procedura territori
+da permissiun EOZ (art. 86
+al. 1 ed art. 87 LPTGR)
 
 1)
-2)
+
+DG 807.700
+DG 801.100
 3)
+DG 807.700
 4)
-
-vischnanca/
-uffizi per il
-svilup dal
-territori
-
 DG 807.700
-DG 807.700
+5)
 DG 801.100
+6)
 DG 801.100
+2)
 
 5
 
 820.150-A1
 4
 40.4
-
 40.5
 40.6
 40.7
 
+40.8
+40.9
+
+6
+60.2
+60.3
+60.4
+60.5
+60.6
+
+1)
+2)
+
+6
+
 Dismessa
-deponias da materias inertas
-cun in volumen da deponia
-da passa 500 000 m3
+deponias da materias inertas cun in
+volumen da deponia da passa
+500 000 m3
 deponias bioactivas
 deponias per materia restanta
 stabiliments per dismetter ils
 ruments:
-a. indrizs per la separaziun u
-per il tractament mecanic
-da passa 10 000 t rument
+a. indrizs per la separaziun u per il
+tractament mecanic da passa
+10 000 t rument per onn
+b. indrizs per il tractament biologic
+da passa 5000 t rument per onn
+c. indrizs per il tractament termic u
+chemic da passa 1000 t rument
 per onn
-b. indrizs per il tractament
-biologic da passa 5 000 t
-rument per onn
-
-c. indrizs per il tractament
-
-40.8
-
-40.9
-
-1)
-
-6
-
-termic u chemic da passa
-1 000 t rument per onn
-deposit temporar per ruments spezials da passa
-5 000 t
-sereneras per ina capacitad
-da passa 20 000 valurs
-d'abitants
+deposit temporar per ruments
+spezials da passa 5000 t
+sereneras per ina capacitad da
+passa 20 000 valurs d'abitants
+Sport, turissem e temp liber
+runals per avrir novas parts da la
+cuntrada u per colliar territoris da
+sport da naiv
+midadas dal terren da passa
+5000 m2 per stabiliments da sport
+da naiv
+indrizs d'ennavar, sche la
+surfatscha ennavabla surpassa
+50 000 m2
+stadions da sport cun ina tribuna
+stabla per passa 20 000
+aspectaturas ed aspectaturs
+parcs da divertiment cun ina
+surfatscha da passa 75 000 m2 u
+per ina capacitad da passa 4000
+visitadras e visitaders per di
 
 DG 801.100
+DG 801.100
 
-procedura per
-l'approvaziun da l'urden
-fundamental (art. 49
-LPTGR 1)), sche quella
+procedura per l'approvaziun
+da l'urden fundamental (art.
+49 LPTGR 1)), sche quella
 pussibilitescha ina
 examinaziun cumplessiva
 
 regenza
 
-en ils ulteriurs cas:
-procedura per la
-permissiun da
-construcziun resp.
-procedura da permissiun
-EOZ (art. 86 al. 1 ed art.
-87 LPTGR)
+en ils ulteriurs cas: procedura vischnanca/uffizi
+per il svilup dal
+per la permissiun da
+construcziun resp. procedura territori
+da permissiun EOZ (art. 86
+al. 1 ed art. 87 LPTGR)
 
-vischnanca/
-uffizi per il
-svilup dal
-territori
+procedura per l'approvaziun
+da l'urden fundamental (art.
+49 LPTGR 2)), sche quella
+pussibilitescha ina
+examinaziun cumplessiva
+
+regenza
+
+en ils ulteriurs cas: procedura vischnanca/uffizi
+per il svilup dal
+per la permissiun da
+construcziun resp. procedura territori
+da permissiun EOZ (art. 86
+al. 1 ed art. 87 LPTGR)
 
 820.150-A1
-6
-60.2
-
-60.3
-
-60.4
-
-60.5
-
-60.6
-
 60.7
 60.8
 
-1)
+plazzas da golf cun nov foras e
+passa
+implants da pistas per occurrenzas
+da sport a motor
 
-Sport, turissem e temp liber
-runals per avrir novas parts procedura per l'approvaziun
-da la cuntrada u per colliar da l'urden fundamental (art.
-territoris da sport da naiv
+procedura per l'approvaziun
+da l'urden fundamental (art.
 49 LPTGR 1)), sche quella
 pussibilitescha ina
-midadas dal terren da
 examinaziun cumplessiva
-passa 5 000 m2 per
-stabiliments da sport da
-en ils ulteriurs cas:
-naiv
-procedura per la permissiun
-indrizs d'ennavar, sche la
-da construcziun resp.
-procedura da permissiun
-surfatscha ennavabla
-EOZ (art. 86 al. 1 ed art. 87
-surpassa 50 000 m2
-LPTGR)
-stadions da sport cun ina
-tribuna stabla per passa
-20 000 aspectaturas ed
-aspectaturs
-parcs da divertiment cun
-ina surfatscha da passa
-75 000 m2 u per ina
-capacitad da passa 4 000
-visitadras e visitaders per
-di
-plazzas da golf cun nov
-foras e passa
-implants da pistas per
-occurrenzas da sport a
-motor
 
 regenza
 
-vischnanca/
-uffizi per il
-svilup dal
-territori
-
-DG 801.100
-
-7
-
-820.150-A1
+en ils ulteriurs cas: procedura vischnanca/uffizi
+per il svilup dal
+per la permissiun da
+construcziun resp. procedura territori
+da permissiun EOZ (art. 86
+al. 1 ed art. 87 LPTGR)
 7
 70.1
 70.2
 70.3
 70.4
 
+Manaschis industrials
+* chamonas d'aluminium
+interpresas d'atschal
+interpresas da metals nunferrads
+stabiliments per tractar e per
+elavurar ferramenta e metal vegl
 70.5
-
-70.5a
-
+stabiliments per la sintesa da
+products chemics cun ina
+surfatscha dal manaschi da passa
+5000 m² u cun ina capacitad da
+producziun da passa 1000 t per
+onn
+70.5a stabiliments per la sintesa da
+substanzas da meds per la
+protecziun da plantas, da biocids e
+da medicaments cun ina capacitad
+da producziun da passa 100 t per
+onn
 70.6
-
+stabiliments per l'elavuraziun da
+products chemics tenor ils tips da
+stabiliment nr. 70.5 e 70.5a cun
+ina surfatscha dal manaschi da
+passa 5000 m2 u cun ina capacitad
+da producziun da passa 10 000 t
+per onn
 70.7
-
+deposits da chemicalias cun ina
+capacitad da deposit da passa
+1000 t
 70.8
+fabricas da materias explosivas e
+da muniziun
+70.10 fabricas da cement
+70.10a fabricas da catram cun ina
+capacitad da producziun da passa
+20 000 t per onn
+1)
+2)
+3)
+
+procedura per la permissiun
+da construcziun resp.
+procedura da permissiun
+EOZ (art. 86 al. 1 ed art. 87
+LPTGR 2))
+sch'i na vegn fatg nagina
+procedura per la permissiun
+da construcziun: procedura
+per l'approvaziun dal plan
+(art. 7 LL 3))
+
+vischnanca/uffizi
+per il svilup dal
+territori
+uffizi per
+industria,
+mastergn e lavur
+
+DG 801.100
+DG 801.100
+CS 822.11
+
+7
+
+820.150-A1
+70.11
+
+70.12
+70.13
+
+70.14
+70.15
+
+70.16
+
+70.17
+
+70.18
+
+70.19
 
 1)
 2)
 
 8
 
-Manaschis industrials
-*) chamonas d'aluminium
-interpresas d'atschal
-interpresas da metals
-nunferrads
-stabiliments per tractar e
-per elavurar ferramenta e
-metal vegl
-stabiliments per la sintesa
-da products chemics cun
-ina surfatscha dal
-manaschi da passa
-5 000 m2 u cun ina
-capacitad da producziun
-da passa 1 000 t per onn
-
-stabiliments per la sintesa
-da substanzas da meds per
-la protecziun da plantas,
-da biocids e da
-medicaments cun ina
-capacitad da producziun
-da passa 100 t per onn
-stabiliments per
-l'elavuraziun da products
-chemics tenor ils tips da
-stabiliment nr. 70.5 e
-70.5a cun ina surfatscha
-dal manaschi da passa
-5 000 m2 u cun ina
-capacitad da producziun
-da passa 10 000 t per onn
-deposits da chemicalias
-cun ina capacitad da
-deposit da passa 1 000 t
-fabricas da materias
-explosivas e da muniziun
+stabiliments per la producziun da
+vaider inclusiv stabiliments per la
+producziun da fibras da vaider cun
+ina capacitad da fusiun da passa
+20 t per di
+fabricas da cellulosa cun ina
+capacitad da producziun da passa
+50 000 t per onn
+stabiliments industrials per la
+producziun da palpiri e da chartun
+cun ina capacitad da producziun
+da passa 20 t per di
+manaschis da plattas pressadas
+stabiliments per il tractament da
+surfatschas da metals e da materia
+sintetica tras ina procedura
+electrolitica u chemica, sch'il
+volumen dals recipients da
+tractament importa passa 30 m3
+stabiliments per la producziun da
+chaltschina en furns girabels u en
+auters furns cun ina capacitad da
+producziun da passa 50 t per di
+stabiliments per luar materias
+mineralas inclusiv stabiliments per
+la producziun da fibras mineralas
+cun ina capacitad da luar da passa
+20 t per di
+stabiliments per la producziun da
+products cheramics tras arder cun
+ina capacitad da producziun da
+passa 75 t per di u cun ina
+capacitad dal furn da passa 4 m3 e
+cun ina chargia pussaivla per furn
+da passa 300 kg per m3
+stabiliments per il tractament
+preliminar u per il tenscher fibras
+u textilias cun ina capacitad
+d'elavuraziun da passa 20 t per di
 
 DG 801.100
 CS 822.11
@@ -892,260 +900,217 @@ da construcziun resp.
 procedura da permissiun
 EOZ (art. 86 al. 1 ed art. 87
 LPTGR 1))
-
-vischnanca/
-uffizi per il
-svilup dal
-territori
-
 sch'i na vegn fatg nagina
 procedura per la permissiun
 da construcziun: procedura
 per l'approvaziun dal plan
 (art. 7 LL 2))
 
+vischnanca/
+uffizi per il svilup
+dal territori
 uffizi per
 industria,
-mastergn e
-lavur
+mastergn e lavur
 
 820.150-A1
-70.9
+70.20
 
-70.10
-70.10a
+70.21
 
-70.11
+70.22
 
-70.12
-
-70.14
+70.23
 
 8
 80.1
 
-80.2
-
 1)
 2)
 3)
-4)
 
-mazlarias e manaschis
-ch'elavuran charn cun ina
-capacitad da producziun
-da passa 5 000 t per onn
-fabricas da cement
+stabiliments per il tractament da la
+surfatscha da substanzas, d'objects
+u da products, utilisond
+dissolvents organics cun ina
+capacitad d'utilisaziun da passa
+150 kg dissolvents per ura u da
+passa 200 t per onn
+mazlarias e manaschis ch'elavuran
+charn ed ulteriurs manaschis per la
+producziun da products alimentars
+or da materias primas d'animals
+(cun excepziun da latg) cun ina
+capacitad da producziun da passa
+30 t products finids per di
+stabiliments per la producziun da
+products alimentars or da materia
+prima vegetala cun ina capacitad
+da producziun da passa 300 t
+products finids per di (valur media
+trimestriala)
+stabiliments per il tractament e per
+l'elavuraziun da latg, sche la
+quantitad da latg che arriva
+surpassa 200 t per di (valur media
+annuala)
 
 procedura per la permissiun
 da construcziun resp.
 procedura da permissiun
 EOZ (art. 86 al. 1 ed art. 87
 LPTGR 1))
-
-vischnanca/
-uffizi per il
-svilup dal
-territori
-
-fabricas da catram cun ina
-capacitad da producziun
-da passa 20 000 t per onn
-fabricas da vaider cun ina
-capacitad da producziun
-da passa 30 000 t per onn
-fabricas da cellulosa cun
-ina capacitad da
-producziun da passa
-50 000 t per onn
-manaschis da plattas pressadas
-
 sch'i na vegn fatg nagina
 procedura per la permissiun
 da construcziun: procedura
 per l'approvaziun dal plan
 (art. 7 LL 2))
 
-uffizi per
-industria,
-mastergn e
-lavur
-
 Auters stabiliments
 meglieraziuns generalas:
-procedura per l'approvaziun dal project (art.
-a. meglieraziuns
-generalas da passa 44bis ss. da la lescha da
-meglieraziun dal chantun
+procedura per l'approvaziun
+bis
+a. meglieraziuns generalas da passa dal project (art. 44 ss.3)da la
+lescha
+da
+meglieraziun
+)
 400 ha
-Grischun 3))
-b. meglieraziuns
-generalas
-cun
-sauaziuns
-u
-cun
-allontanaments d'aua
-dal terren da cultira da
-passa 20 ha u midadas
-dal terren da passa 5 ha
-c. projects
-generals
-d'avertura agriculs da
-passa 400 ha
-projects d'avertura
-procedura per
-forestals da passa 400 ha
-l'approvaziun dal project
-(art. 14 da la lescha
-chantunala davart il
-guaud 4))
+b. meglieraziuns generalas cun
+sauaziuns u cun allontanaments
+d'aua dal terren da cultira da
+passa 20 ha u midadas dal terren
+da passa 5 ha
+c. projects generals d'avertura
+agriculs da passa 400 ha
+
+vischnanca/
+uffizi per il svilup
+dal territori
+uffizi per
+industria,
+mastergn e lavur
 
 departament
 d'economia
-publica e
-fatgs socials
-
-regenza
+publica e fatgs
+socials
 
 DG 801.100
 CS 822.11
 DG 915.100
-DG 920.100
 
 9
 
 820.150-A1
+80.2
+
+projects d'avertura forestals da
+passa 400 ha
+
 80.3
 
-chavas da gera, da sablun,
-e da crappa ed autras
-explotaziuns dal terren che
-na servan betg a la
-producziun d'energia, cun
-in volumen total
-d'explotaziun da passa
-300 000 m3
+chavas da gera, da sablun e da
+crappa ed autras explotaziuns dal
+terren che na servan betg a la
+producziun d'energia, cun in
+volumen total d'explotaziun da
+passa 300 000 m3
+stabiliments per la tratga d'animals
+da niz per l'agricultura, sche la
+capacitad totala dal manaschi
+surpassa 125 envernantas (Env);
+exceptadas èn stallas dad alp; tenor
+l'ordinaziun davart la terminologia
+agricula 4), quintan animals che
+maglian pavel setg mo cun il mez
+factur Env
+centers da cumpra e martgads
+spezialisads cun ina surfatscha da
+vendita da passa 7500 m²
+plazzas da transtgargiar martganzia
+e centers da distribuziun cun ina
+surfatscha da deposit da passa
+20 000 m2 u cun in volumen da
+deposit da passa 120 000 m3
+indrizs radiofonics stabels (mo
+installaziuns per emetter) cun ina
+capacitad d'emissiun da 500 kW u
+dapli
+manaschis, nua ch'i duai vegnir
+realisada – cun organissems
+modifitgads geneticamain u cun
+organissems patogens – in'activitad
+da la classa 3 u 4 tenor l'ordinaziun
+davart l'utilisaziun serrada 5)
+stabiliments per la tschiffada d'aua
+sutterrana u per la concentraziun
+d'aua sutterrana cun in volumen da
+prelevaziun u d'emplenida annual
+d'almain 10 milliuns m3
 
 80.4
 
-stabiliments per la tratga
-d'animals da niz per l'agricultura, sche la capacitad
-totala dal manaschi surpassa 125 envernantas
-(Env); exceptadas èn stallas dad alp; tenor l'ordinaziun dals 7 da december
-1998 davart la terminologia agricula, OTerm 2),
-quintan animals che maglian pavel setg mo cun il
-mez factur Env
-
-1)
-2)
-3)
-
-10
-
-DG 801.100
-CS 910.91
-CS 822.11
-
-procedura per
-l'approvaziun dal plan
-d'utilisaziun (art. 49
-LPTGR 1)), sche quella
-pussibilitescha ina
-examinaziun cumplessiva
-
-regenza
-
-en ils ulteriurs cas:
-procedura per la
-permissiun da construcziun
-resp. procedura da
-permissiun EOZ (art. 86 al.
-1 ed art. 87 LPTGR)
-
-vischnanca/
-uffizi per il
-svilup dal
-territori
-
-sch'i na vegn fatg nagina
-procedura per la permissiun da construcziun: procedura per l'approvaziun
-dal plan (art. 7 LL 3))
-
-uffizi per
-industria,
-mastergn e
-lavur
-
-820.150-A1
 80.5
-
 80.6
 
 80.7
 
 80.8
 
+80.9
+
 1)
-2)
+
+DG 920.100
+DG 801.100
 3)
+CS 822.11
+4)
+CS 910.91
+5)
+CS 814.912
+6)
+DG 801.100
+2)
 
-centers da cumpra e
-martgads spezialisads cun
-ina surfatscha da vendita
-da passa 7 500 m2
-plazzas da transtgargiar
-martganzia e centers da
-distribuziun cun ina
-surfatscha da deposit da
-passa 20 000 m2 u cun in
-volumen da deposit da
-passa 120 000 m3
-indrizs radiofonics stabels
-(mo installaziuns per
-emetter) cun ina capacitad
-d'emissiun da 500 kW u
-dapli
-manaschis, nua ch'i duai
-vegnir realisada – cun
-organissems modifitgads
-geneticamain u cun organissems patogens – in'activitad da la classa 3 u 4
-tenor l'ordinaziun dals
-25 d'avust 1999 davart
-l'utilisaziun serrada 3)
+10
 
-procedura per
-l'approvaziun dal plan
-d'utilisaziun (art. 49
-LPTGR 1)), sche quella
+procedura per l'approvaziun
+dal project (art. 15 da la
+lescha chantunala davart il
+guaud, LCG 1))
+procedura per l'approvaziun
+dal plan d'utilisaziun (art. 49
+LPTGR 2)), sche quella
 pussibilitescha ina
 examinaziun cumplessiva
 
 regenza
 
-en ils ulteriurs cas:
-procedura per la
-permissiun da construcziun
-resp. procedura da
-permissiun EOZ (art. 86 al.
-1 ed art. 87 LPTGR)
+procedura per la permissiun
+da construcziun resp.
+procedura da permissiun
+EOZ (art. 86 al. 1 ed art. 87
+LPTGR 6))
 
 vischnanca/
-uffizi per il
-svilup dal
-territori
+uffizi per il svilup
+dal territori
 
-sch'i na vegn fatg nagina
-procedura per la permissiun da construcziun: procedura per l'approvaziun
-dal plan (art. 7 LL 2))
+regenza
 
+vischnanca/
+en ils ulteriurs cas: procedura uffizi per il svilup
+dal territori
+per la permissiun da
+construcziun resp. procedura
+da permissiun EOZ (art. 86
+al. 1 ed art. 87 LPTGR)
 uffizi per
 industria,
-mastergn e
-lavur
-
-DG 801.100
-CS 822.11
-CS 814.912
-
-11
+sch'i na vegn fatg nagina
+procedura per la permissiun mastergn e lavur
+da construcziun: procedura
+per l'approvaziun dal plan
+(art. 7 LL 3))
