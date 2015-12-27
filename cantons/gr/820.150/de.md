@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.150"
 title: "Kantonale Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2009-11-12"
-source: "https://www.lexfind.ch/tolv/41385/de"
+version: "2015-12-28"
+source: "https://www.lexfind.ch/tolv/41387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7906"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Kantonale Verordnung über die
 Umweltverträglichkeitsprüfung (KVUVP)
-Vom 7. Juli 2009 (Stand 12. November 2009)
+Vom 7. Juli 2009 (Stand 28. Dezember 2015)
 
 Gestützt auf Art. 45 Abs. 1 und Art. 81 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 7. Juli 2009
@@ -207,18 +207,22 @@ Im KA vom 12. November 2009 publiziert.
 Änderungstabelle - Nach Beschluss
 Beschluss
 07.07.2009
+19.10.2015
 
 Inkrafttreten
 12.11.2009
+28.12.2015
 
 Element
 Erlass
+Anhang 1
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 AGS Fundstelle
--
+2015-052
 
 5
 
@@ -227,29 +231,31 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Anhang 1
 
 6
 
 Beschluss
 07.07.2009
+19.10.2015
 
 Inkrafttreten
 12.11.2009
+28.12.2015
 
 Änderung
 Erstfassung
+Inhalt geändert
 
 AGS Fundstelle
--
+2015-052
 
 820.150-A1
 
 Anhang 1: UVP-Anlagen und massgebliche Verfahren im
 Kanton Graubünden (Art. 3 Abs. 2)
-(Stand 12. November 2009)
-
+(Stand 28. Dezember 2015)
 (betrifft nur diejenigen Anlagen, die nach Bundesrecht in den Zuständigkeitsbereich des Kantons fallen; für die übrigen UVP-Anlagen gilt Bundesrecht)
-
 Nr.
 
 Anlagetyp 1)
@@ -260,31 +266,16 @@ Anlagetyp 1)
 
 Verkehr
 Strassenverkehr
-*) Hauptstrassen, die mit
-Kantonales ProjektgenehBundeshilfe ausgebaut wer- migungsverfahren (Art. 20
-den (Art. 12 des BG vom 21. ff. Strassengesetz 3))
-März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer 2))
+* Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12
+Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer und der Nationalstrassenabgabe 2))
+Andere Hochleistungs- und
+Hauptverkehrsstrassen (HLS und
+HVS)
+Parkhäuser und -plätze für mehr
+als 500 Motorwagen
 
 11.3
-
-Andere Hochleistungs- und
-Hauptverkehrsstrassen (HLS
-und HVS)
-Parkhäuser und -plätze für
-Verfahren zur Genehmimehr als 500 Motorwagen
-gung der Grundordnung
-(Art. 49 KRG 4)), sofern
-dieses eine umfassende
-Prüfung ermöglicht
-
 11.4
-
-massgebliches Verfahren
-
-In den übrigen Fällen
-Quartierplanverfahren
-(Art. 53 KRG) oder Baubewilligungsverfahren
-(Art. 86 Abs. 1 KRG)
 
 1)
 
@@ -292,16 +283,30 @@ Quartierplanverfahren
 3)
 4)
 
-zuständige
+massgebliches Verfahren
+
+Zuständige
 Behörde
 
-Regierung
+Kantonales Projektgenehmigungsverfahren (Art. 20 ff.
+Strassengesetz, StrG 3))
 
 Regierung
+
+Verfahren zur Genehmigung
+der Grundordnung (Art. 49
+KRG 4)), sofern dieses eine
+umfassende Prüfung ermöglicht
+
+Regierung
+
+In den übrigen Fällen Quartierplanverfahren (Art. 53
+KRG) oder Baubewilligungsverfahren (Art. 86 Abs. 1
+KRG)
 
 Gemeinde
 
-Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss im massgeblichen
+Betrifft das Vorhaben einen mit * gekennzeichneten Anlagetyp, so muss im massgeblichen
 Verfahren auch das Bundesamt für Umwelt (BAFU) angehört werden (Art. 10c Abs. 2
 USG).
 SR 725.116.2
@@ -313,33 +318,11 @@ BR 801.100
 820.150-A1
 13
 13.2
-
 13.3
 
 2
 21
 21.2
-
-Schifffahrt
-Industriehafen mit ortsfesten Baubewilligungs- bzw.
-Lade- und EntladeBABEinrichtungen
-Bewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG 1))
-Bootshafen mit mehr als 100
-Bootsplätzen in Seen oder
-mehr als 50 Bootsplätzen in
-Fliessgewässern
-Energie
-Erzeugung von Energie
-*) Anlagen zur thermischen
-Energieerzeugung mit einer
-Feuerungswärmeleistung
-oder einer pyrolytischen
-Leistung
-von mehr als 100 MWth bei
-fossilen Energieträgern
-mehr als 20 MWth bei erneuerbaren Energieträgern
 
 21.2a
 
@@ -348,289 +331,256 @@ mehr als 20 MWth bei erneuerbaren Energieträgern
 
 2
 
-mehr als 20 MWth bei kombinierten Energieträgern
-(fossil und erneuerbar)
-Vergärungsanlagen mit einer
-Behandlungskapazität von
-mehr als 5000 t Substrat
-(Frischsubstanz) pro Jahr
+Schifffahrt
+Industriehafen mit ortsfesten
+Lade- und Entlade-Einrichtungen
+Bootshafen mit mehr als 100
+Bootsplätzen in Seen oder mehr
+als 50 Bootsplätzen in Fliessgewässern
+Energie
+Erzeugung von Energie
+* Anlagen zur thermischen Energieerzeugung mit einer Feuerungswärmeleistung oder einer pyrolytischen Leistung von
+a. mehr als 50 MWth bei fossilen
+Energieträgern
+b. mehr als 20 MWth bei erneuerbaren Energieträgern
+c. mehr als 20 MWth bei kombinierten Energieträgern
+Vergärungsanlagen mit einer Behandlungskapazität von mehr als
+5000 t Substrat (Frischsubstanz)
+pro Jahr
 
 BR 801.100
 BR 801.100
 
 Baubewilligungs- bzw.
-BABBewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG 2))
+BAB-Bewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG 1))
 
 Gemeinde/
-Amt für
-Raumentwicklung
+Amt für Raumentwicklung
+
+Baubewilligungs- bzw.
+BAB-Bewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG 2))
 
 Gemeinde/
-Amt für
-Raumentwicklung
+Amt für Raumentwicklung
 
 820.150-A1
+
 21.3
 
 21.4
 
 21.6
-
 21.7
 
+Speicher- und Laufkraftwerke
+sowie Pumpspeicherwerke mit
+einer installierten Leistung von
+mehr als 3 MW
+b. * an den übrigen Gewässern 1)
+
+Mehrstufige UVP 2)
+Regierung
+1. Stufe:
+Konzessionsgenehmigungsverfahren (Art. 52 ff. Wasserrechtsgesetz, BWRG 3)) 4)
+
+2. Stufe:
+Projektgenehmigungsverfahren (Art. 57 ff. Wasserrechtsgesetz, BWRG)
+Anlagen zur Nutzung der Erdwär- Baubewilligungs- bzw.
+me (einschliesslich der Wärme von BAB-Bewilligungsverfahren
+Grundwasser) mit mehr als
+(Art. 86 Abs. 1 und Art. 87
+5 MWth
+KRG 5))
+* Erdöl- und Gasraffinerien
+Baubewilligungs- bzw.
+Anlagen zur Gewinnung von Erd- BAB-Bewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+öl, Erdgas oder Kohle
+KRG 6))
+
+Regierung
+
+Gemeinde/
+Amt für Raumentwicklung
+Gemeinde/
+Amt für Raumentwicklung
+
+Falls kein Baubewilligungs- Amt für Industrie,
+verfahren durchgeführt wird, Gewerbe und
+Plangenehmigungsverfahren Arbeit
+(Art. 7 ArG 7))
+
+1)
+
+2)
+
+3)
+4)
+
+5)
+6)
+7)
+
+Der Anlagetyp Nr. 21.3 lit. a beinhaltet Werke an internationalen Gewässern sowie an
+Gewässerstrecken, die in verschiedenen Kantonen liegen und bei denen sich die Kantone
+über die Verleihung der Wasserrechte nicht einigen können; er fällt in den Zuständigkeitsbereich des Bundes.
+Gestützt auf Art. 58 Abs. 2 Wasserrechtsgesetz (BWRG, BR 810.100) kann die UVP auch
+einstufig durchgeführt werden (Konzessionsgenehmigungsverfahren mit integrierter Projektgenehmigung).
+BR 810.100
+Die Konzessionsgemeinden können vor der Konzessionserteilung verlangen, dass der Bericht durch die Fachstelle beurteilt wird. Diese kann zu diesem Zweck direkt mit den Verfahrensbeteiligten verkehren. Für den Fall dieses vorgezogenen Verfahrens sorgen die Konzessionsgemeinden für die Bekanntmachung des Berichts und gegebenenfalls der Beurteilung zuhanden der stimmberechtigten Gemeindeeinwohner (diese Bekanntmachung gilt
+nicht als öffentliche Auflage im Sinne von Art. 7 KVUVP).
+BR 801.100
+BR 801.100
+SR 822.11
+
+3
+
+820.150-A1
+
 21.8
+21.9
+
+22
+22.3
 
 1)
 2)
 
+4
+
+Anlagen zur Nutzung der Windenergie mit einer installierten
+Leistung von mehr als 5 MW
+Fotovoltaikanlagen mit einer installierten Leistung von mehr als
+5 MW, die nicht an den Gebäuden
+angebracht sind
+
+Verfahren zur Genehmigung
+der Grundordnung (Art. 49
+KRG 1)), sofern dieses eine
+umfassende Prüfung ermöglicht
+
+Regierung
+
+In den übrigen Fällen Baubewilligungs- bzw. BABBewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG)
+
+Gemeinde/
+Amt für Raumentwicklung
+
+Übertragung und Lagerung von Energie
+Lager für Gas, Brennstoff und
+Baubewilligungs- bzw.
+Gemeinde/
+Treibstoff, die bei NormalbedinBAB-Bewilligungsverfahren Amt für Raumentwicklung
+gungen mehr als 50 000 m3 Gas
+(Art. 86 Abs. 1 und Art. 87
+bzw. 5000 m3 Flüssigkeit enthalten KRG 2))
+
+BR 801.100
+BR 801.100
+
+820.150-A1
+3
+30.1
+
+30.2
+
+30.3
+
+30.4
+
+1)
+2)
 3)
 4)
 5)
 6)
 
-*) Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer installierten
-Leistung von mehr als
-3 MW
-
-Mehrstufige UVP:
-1. Stufe:
-Konzessionsgenehmigungsverfahren (Art. 52 ff.
-Wasserrechtsgesetz,
-BWRG 1)) 2)
-2. Stufe:
-Projektgenehmigungsverfahren (Art. 57 ff. Wasserrechtsgesetz, BWRG)
-Anlagen zur Nutzung der
-Baubewilligungs- bzw.
-Erdwärme (einschliesslich
-BABder Wärme von Grundwas- Bewilligungsverfahren
-ser) mit mehr als 5 MWth
-(Art. 86 Abs. 1 und
-Art. 87 KRG 3))
-*) Erdölraffinerien
-Baubewilligungs- bzw.
-BABBewilligungsverfahren
-1 und
-Anlagen zur Gewinnung von (Art. 86 Abs. 4)
-Art. 87 KRG )
-Erdöl, Erdgas oder Kohle
-Falls kein Baubewilligungsverfahren durchgeführt wird, Plangenehmigungsverfahren
-(Art. 7 ArG 5))
-Anlagen zur Nutzung der
-Verfahren zur GenehmiWindenergie mit einer ingung der Grundordnung
-stallierten Leistung von
-(Art. 49 KRG 6)), sofern
-mehr als 5 MW
-dieses eine umfassende
-
-Regierung
-
-Regierung
-
-Gemeinde/
-Amt für
-Raumentwicklung
-Gemeinde/
-Amt für
-Raumentwicklung
-Amt für
-Industrie,
-Gewerbe
-und Arbeit
-
-Regierung
-
-BR 810.100
-Die Konzessionsgemeinden können vor der Konzessionserteilung die Beurteilung des Berichts durch die Fachstelle verlangen. Diese kann zu diesem Zweck direkt mit den Verfahrensbeteiligten verkehren. Für den Fall dieses vorgezogenen Verfahrens sorgen die Konzessionsgemeinden für die Bekanntmachung des Berichts und gegebenenfalls der Beurteilung
-zuhanden der stimmberechtigten Gemeindeeinwohner (diese Bekanntmachung gilt nicht als
-öffentliche Auflage im Sinne von Art. 7 KVUVP).
-BR 801.100
-BR 801.100
-SR 822.11
-BR 801.100
-
-3
-
-820.150-A1
-21.9
-
-Fotovoltaikanlagen mit einer
-installierten Leistung von
-mehr als 5 MW, die nicht an
-den Gebäuden angebracht
-sind
-
-Prüfung ermöglicht
-In den übrigen Fällen
-Baubewilligungs- bzw.
-BABBewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG 1))
-
-22
-22.3
-
-Übertragung und Lagerung von Energie
-Lager für Gas, Brennstoff
-Baubewilligungs- bzw.
-und Treibstoff, die bei Nor- BABmalbedingungen mehr als
-Bewilligungsverfahren
-50 000 m3 Gas bzw. 5000 m3 (Art. 86 Abs. 1 und
-Flüssigkeit enthalten
-Art. 87 KRG 2))
-
-3
-30.1
-
 Wasserbau
-Werke zur Regulierung des
-Wasserstandes oder des
-Abflusses von natürlichen
-Seen von mehr als 3 km2
-mittlerer Seeoberfläche
+Werke zur Regulierung des Wasserstandes oder des Abflusses von
+natürlichen Seen von mehr als
+3 km2 mittlerer Seeoberfläche
 einschliesslich Betriebsvorschriften
 
-30.2
-
-1)
-2)
-3)
-4)
-5)
-
-4
-
-Wasserbauliche Massnahmen wie: Verbauungen,
-Eindämmungen, Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen im
-Kostenvoranschlag von
+Wasserbauliche Massnahmen wie:
+Verbauungen, Eindämmungen,
+Korrektionen, Geschiebe- und
+Hochwasserrückhalteanlagen mit
+einem Kostenvoranschlag von
 mehr als 10 Millionen Franken
+Schüttungen in Seen von mehr als
+10 000 m3
 
-BR 801.100
-BR 801.100
-BR 807.700
-BR 801.100
-BR 807.700
-
-Kantonales Projektgenehmigungsverfahren
-(Art. 10 ff. Wasserbaugesetz, KWBG 3)), sofern
-ein solches durchgeführt
-wird
-In den übrigen Fällen
-Baubewilligungs- bzw.
-BABBewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG 4))
-Kantonales Projektgenehmigungsverfahren
-(Art. 10 ff. Wasserbaugesetz, KWBG 5))
-
-Gemeinde/
-Amt für
-Raumentwicklung
-
-Regierung
-
-Gemeinde/
-Amt für
-Raumentwicklung
-
-Regierung
-
-820.150-A1
-30.3
-
-30.4
-
-4
-40.4
-
-40.5
-40.6
-40.7
-
-1)
-2)
-3)
-4)
-5)
-
-Schüttungen in Seen von
-mehr als 10 000 m3
-
-Ausbeutung von Kies, Sand
-und anderem Material aus
-Gewässern von mehr als
-50 000 m3 pro Jahr (ohne
-einmalige Entnahme aus
+Ausbeutung von Kies, Sand und
+anderem Material aus Gewässern
+von mehr als 50 000 m3 pro Jahr
+(ohne einmalige Entnahme aus
 Gründen der Hochwassersicherheit)
 
+Kantonales Projektgenehmigungsverfahren (Art. 10 ff.
+Wasserbaugesetz,
+KWBG 1)), sofern ein solches durchgeführt wird
+
+Regierung
+
+In den übrigen Fällen Baubewilligungs- bzw. BABBewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG 2))
 Kantonales Projektgenehmigungsverfahren
-(Art. 10 ff. Wasserbaugesetz, KWBG 1)), sofern
-ein solches durchgeführt
-wird
+(Art. 10 ff. Wasserbaugesetz,
+KWBG 3))
+
+Gemeinde/
+Amt für Raumentwicklung
+
+Kantonales Projektgenehmigungsverfahren (Art. 10 ff.
+Wasserbaugesetz,
+KWBG 4)), sofern ein solches durchgeführt wird
 
 Regierung
 
-In den übrigen Fällen
-Baubewilligungs- bzw.
-BABBewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG 2))
-Verfahren zur Genehmigung der Grundordnung
-(Art. 49 KRG 3)), sofern
-dieses eine umfassende
-Prüfung ermöglicht
+In den übrigen Fällen Baubewilligungs- bzw. BABBewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG 5))
+Verfahren zur Genehmigung
+der Grundordnung (Art. 49
+KRG 6)), sofern dieses eine
+umfassende Prüfung ermöglicht
 
 Gemeinde/
-Amt für
-Raumentwicklung
+Amt für Raumentwicklung
 
-In den übrigen Fällen
-Baubewilligungs- bzw.
-BABBewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG)
+In den übrigen Fällen Baubewilligungs- bzw. BABBewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG)
 
 Gemeinde/
-Amt für
-Raumentwicklung
-
-Entsorgung
-Inertstoffdeponien mit einem Verfahren zur GenehmiDeponievolumen von mehr gung der Grundordnung
-als 500 000 m3
-(Art. 49 KRG 4)), sofern
-dieses eine umfassende
-Prüfung ermöglicht
-
-Reaktordeponien
-Reststoffdeponien
-Abfallanlagen:
-a. Anlagen für die Trennung
-oder mechanische Behandlung von mehr als 10 000 t
-
-In den übrigen Fällen
-Baubewilligungs- bzw.
-BABBewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG 5))
+Amt für Raumentwicklung
 
 Regierung
 
 Regierung
-
-Gemeinde/
-Amt für
-Raumentwicklung
 
 BR 807.700
 BR 801.100
-BR 801.100
+BR 807.700
+BR 807.700
 BR 801.100
 BR 801.100
 
 5
 
 820.150-A1
+4
+40.4
+40.5
+40.6
+40.7
 
 40.8
 40.9
@@ -639,252 +589,320 @@ BR 801.100
 60.2
 
 60.3
-
 60.4
-
 60.5
-
 60.6
 
-60.7
-60.8
-
 1)
+2)
 
 6
 
+Entsorgung
+Inertstoffdeponien mit einem Deponievolumen von mehr als
+500 000 m3
+Reaktordeponien
+Reststoffdeponien
+Abfallanlagen:
+a. Anlagen für die Trennung oder
+mechanische Behandlung von
+mehr als 10 000 t Abfällen pro
+Jahr
+b. Anlagen für die biologische
+Behandlung von mehr als 5000 t
 Abfällen pro Jahr
-b. Anlagen für die biologische Behandlung von
-mehr als 5000 t Abfällen
-pro Jahr
-c. Anlagen für die thermische oder chemische Behandlung von mehr als
-1000 t Abfällen pro Jahr
-Zwischenlager für mehr
-5000 t Sonderabfälle
-Abwasserreinigungsanlagen
-für eine Kapazität von mehr
-als 20 000 Einwohnergleichwerten
+c. Anlagen für die thermische oder
+chemische Behandlung von
+mehr als 1000 t Abfällen pro
+Jahr
+Zwischenlager für mehr als 5000 t
+Sonderabfälle
+Abwasserreinigungsanlagen für
+eine Kapazität von mehr als 20 000
+Einwohnergleichwerten
 Sport, Tourismus und Freizeit
-Skilifte zur Erschliessung Verfahren zur Genehmineuer Geländekammern
-gung der Grundordnung
-oder für den Zusammen(Art. 49 KRG 1)), sofern
-schluss von Schneesportdieses eine umfassende
-gebieten
-Prüfung ermöglicht
-Terrainveränderungen von
-In den übrigen Fällen Baumehr als 5000 m2 für
-bewilligungs- bzw. BABSchneesportanlagen
-Bewilligungsverfahren
-Beschneiungsanlagen,
-(Art. 86 Abs. 1 und Art. 87
-sofern die beschneibare
-KRG)
-2
-Fläche über 50 000 m
-beträgt
-Sportstadien mit ortsfesten
-Tribünenanlagen für mehr
-als 20 000 Zuschauer
-Vergnügungsparks mit
-einer Fläche von mehr als
-75 000 m2 oder für eine
-Kapazität von mehr als
-4000 Besucher pro Tag
-Golfplätze mit neun und
-mehr Löchern
-Pistenanlagen für motorsportliche Veranstaltungen
+Skilifte zur Erschliessung neuer
+Geländekammern oder für den
+Zusammenschluss von Schneesportgebieten
+Terrainveränderungen von mehr
+als 5000 m2 für Schneesportanlagen
+Beschneiungsanlagen, sofern die
+beschneibare Fläche über
+50 000 m2 beträgt
+Sportstadien mit ortsfesten Tribünenanlagen für mehr als 20 000
+Zuschauer
+Vergnügungsparks mit einer Fläche von mehr als 75 000 m2 oder
+für eine Kapazität von mehr als
+4000 Besuchern pro Tag
 
 BR 801.100
+BR 801.100
+
+Verfahren zur Genehmigung
+der Grundordnung (Art. 49
+KRG 1)), sofern dieses eine
+umfassende Prüfung ermöglicht
 
 Regierung
 
-Gemeinde/Amt für
-Raumentwicklung
+In den übrigen Fällen Baubewilligungs- bzw. BABBewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG)
+
+Gemeinde/
+Amt für Raumentwicklung
+
+Verfahren zur Genehmigung
+der Grundordnung (Art. 49
+KRG 2)), sofern dieses eine
+umfassende Prüfung ermöglicht
+
+Regierung
+
+In den übrigen Fällen Baubewilligungs- bzw. BABBewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG)
+
+Gemeinde/
+Amt für Raumentwicklung
 
 820.150-A1
+60.7
+60.8
+
+Golfplätze mit neun und mehr
+Löchern
+Pistenanlagen für motorsportliche
+Veranstaltungen
 
 7
 70.1
-
-Industrielle Betriebe
-*) Aluminiumhütten
-
-Baubewilligungs- bzw.
-BABBewilligungsverfahren
-(Art. 86 Abs. 1 und Art. 87
-KRG 1))
-Falls kein Baubewilligungsverfahren durchgeführt wird, Plangenehmigungsverfahren (Art. 7
-ArG 2))
-
 70.2
 70.3
 70.4
 
+Industrielle Betriebe
+* Aluminiumhütten
+Stahlwerke
+Buntmetallwerke
+Anlagen zur Aufbereitung und
+Verhüttung von Schrott und Altmetallen
 70.5
-
-70.5a
-
+Anlagen mit mehr als 5000 m2
+Betriebsfläche oder einer Produktionskapazität von mehr als 1000 t
+pro Jahr zur Synthese von chemischen Produkten
+70.5a Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr
+zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen
 70.6
-
+Anlagen mit mehr als 5000 m2
+Betriebsfläche oder einer Produktionskapazität von mehr als
+10 000 t pro Jahr für die Verarbeitung von chemischen Produkten
+nach den Anlagetypen Nrn. 70.5
+und 70.5a
 70.7
-
+Chemikalienlager mit einer Lagerkapazität von mehr als 1000 t
 70.8
+Sprengstoff- und Munitionsfabriken
+70.10 Zementfabriken
+70.10a Belagswerke mit einer Produktionskapazität von mehr als 20 000 t
+pro Jahr
+1)
+2)
+3)
+
+Verfahren zur Genehmigung
+der Grundordnung (Art. 49
+KRG 1)), sofern dieses eine
+umfassende Prüfung ermöglicht
+
+Regierung
+
+In den übrigen Fällen Baubewilligungs- bzw. BABBewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG)
+
+Gemeinde/
+Amt für Raumentwicklung
+
+Baubewilligungs- bzw.
+BAB-Bewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG 2))
+
+Gemeinde/
+Amt für Raumentwicklung
+
+Falls kein Baubewilligungs- Amt für Industrie,
+verfahren durchgeführt wird, Gewerbe und
+Plangenehmigungsverfahren Arbeit
+(Art. 7 ArG 3))
+
+BR 801.100
+BR 801.100
+SR 822.11
+
+7
+
+820.150-A1
+70.11
+
+70.12
+70.13
+
+70.14
+70.15
+
+70.16
+
+70.17
+
+70.18
+
+70.19
+
+1)
+2)
+
+8
+
+Anlagen zur Herstellung von Glas
+einschliesslich Anlagen zur Herstellung von Glasfasern mit einer
+Schmelzkapazität von über 20 t
+pro Tag
+Zellstoff- (Zellulose-) Fabriken
+mit einer Produktionskapazität von
+mehr als 50 000 t im Jahr
+Industrieanlagen zur Herstellung
+von Papier und Pappe mit einer
+Produktionskapazität von über 20 t
+pro Tag
+Spanplattenwerke
+Anlagen zur Oberflächenbehandlung von Metallen und Kunststoffen durch ein elektrolytisches oder
+chemisches Verfahren, wenn das
+Volumen der Wirkbäder 30 m3
+übersteigt
+Anlagen zur Herstellung von Kalk
+in Drehrohröfen oder anderen
+Öfen mit einer Produktionskapazität von über 50 t pro Tag
+Anlagen zum Schmelzen mineralischer Stoffe einschliesslich Anlagen zur Herstellung von Mineralfasern mit einer Schmelzkapazität
+von über 20 t pro Tag
+Anlagen zur Herstellung von
+keramischen Erzeugnissen durch
+Brennen mit einer Produktionskapazität von über 75 t pro Tag oder
+einer Ofenkapazität von mehr als
+4 m3 und einer Besatzdichte pro
+Ofen von über 300 kg pro m3
+Anlagen zur Vorbehandlung oder
+zum Färben von Fasern oder Textilien mit einer Verarbeitungskapazität von über 10 t pro Tag
+
+BR 801.100
+SR 822.11
+
+Baubewilligungs- bzw.
+BAB-Bewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG 1))
+
+Gemeinde/
+Amt für Raumentwicklung
+
+Falls kein Baubewilligungs- Amt für Industrie,
+verfahren durchgeführt wird, Gewerbe und
+Plangenehmigungsverfahren Arbeit
+(Art. 7 ArG 2))
+
+820.150-A1
+70.20
+
+70.21
+
+70.22
+
+70.23
+
+8
+80.1
+
+80.2
 
 1)
 2)
 3)
 4)
 
-Stahlwerke
-Buntmetallwerke
-Anlagen zur Aufbereitung
-und Verhüttung von
-Schrott und Altmetallen
-Anlagen mit mehr als
-5000 m2 Betriebsfläche
-oder einer Produktionskapazität von mehr als 1000 t
-pro Jahr zur Synthese von
-chemischen Produkten
-Anlagen mit einer Produktionskapazität von mehr
-als 100 t pro Jahr zur
-Synthese von Pflanzenschutzmittel-, Biozid- und
-Arzneimittelwirkstoffen
-Anlagen mit mehr als 5000
-m2 Betriebsfläche oder
-einer Produktionskapazität
-von mehr als 10 000 t pro
-Jahr für die Verarbeitung
-von chemischen Produkten
-nach den Anlagetypen
-Nrn. 70.5 und 70.5a
-Chemikalienlager mit
-einer Lagerkapazität von
-mehr als 1000 t
-Sprengstoff- und Munitionsfabriken
+Anlagen zur Oberflächenbehandlung von Stoffen, Gegenständen
+oder Erzeugnissen unter Verwendung organischer Lösungsmittel
+mit einer Verbrauchskapazität von
+über 150 kg Lösungsmitteln pro
+Stunde oder von über 200 t pro
+Jahr
+Schlächtereien, fleischverarbeitende Betriebe und weitere Betriebe
+zur Herstellung von Nahrungsmittelerzeugnissen aus tierischen
+Rohstoffen (mit Ausnahme von
+Milch) mit einer Produktionskapazität von über 30 t Fertigerzeugnissen pro Tag
+Anlagen zur Herstellung von
+Nahrungsmittelerzeugnissen aus
+pflanzlichen Rohstoffen mit einer
+Produktionskapazität von über
+300 t Fertigerzeugnissen pro Tag
+(Vierteljahresdurchschnittswert)
+Anlagen zur Behandlung und
+Verarbeitung von Milch, wenn die
+eingehende Milchmenge 200 t pro
+Tag übersteigt (Jahresdurchschnittswert)
+Andere Anlagen
+Gesamtmeliorationen:
+a. Gesamtmeliorationen von mehr
+als 400 ha
+b. Gesamtmeliorationen mit Bewässerungen oder Entwässerungen von Kulturland von mehr als
+20 ha oder Terrainveränderungen
+von mehr als 5 ha
+c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr
+als 400 ha
+Forstliche Erschliessungsprojekte
+von mehr als 400 ha
 
 Baubewilligungs- bzw.
-BABBewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG 3))
-Falls kein Baubewilligungsverfahren durchgeführt wird, Plangenehmigungsverfahren
-(Art. 7 ArG 4))
+BAB-Bewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG 1))
 
 Gemeinde/
-Amt für
-Raumentwicklung
-Amt für
-Wirtschaft,
-Gewerbe
-und Arbeit
+Amt für Raumentwicklung
 
-Gemeinde/
-Amt für
-Raumentwicklung
-Amt für
-Wirtschaft,
-Gewerbe
-und Arbeit
+Falls kein Baubewilligungs- Amt für Industrie,
+verfahren durchgeführt wird, Gewerbe und
+Plangenehmigungsverfahren Arbeit
+(Art. 7 ArG 2))
+
+Projektgenehmigungsverfah- Departement für
+ren (Art. 44bis ff. MelioratiVolkswirtschaft
+onsgesetz 3))
+und Soziales
+
+Projektgenehmigungsverfah- Regierung
+ren (Art. 15 Kantonales
+Waldgesetz, KWaG 4))
 
 BR 801.100
 SR 822.11
-BR 801.100
-SR 822.11
+BR 915.100
+BR 920.100
 
-7
+9
 
 820.150-A1
-70.9
-
-70.10
-70.10a
-
-70.11
-
-70.12
-
-70.14
-8
-80.1
-
-80.2
-
 80.3
 
 80.4
 
-1)
-2)
-3)
-
-8
-
-Schlächtereien und
-fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als
-5000 t im Jahr
-Zementfabriken
-Belagswerke mit einer
-Produktionskapazität von
-mehr als 20 000 t pro Jahr
-Glashütten mit einer Produktionskapazität von
-mehr als 30 000 t im Jahr
-Zellstoff-(Zellulose)Fabriken mit einer Produktionskapazität von
-mehr als 50 000 t im Jahr
-Spanplattenwerke
-Andere Anlagen
-Gesamtmeliorationen:
-Projektgenehmigungsverfahren (Art. 44bis ff. Meli- a.
-des Kantons
-- b.Gesamtmeliorationen morationsgesetz
-Graubünden 1))
-5 ha
-- c.
-400 ha
-Forstliche Erschliessungs- Projektgenehmigungsverprojekte von mehr als
-fahren (Art. 14 des kanto400 ha
-nalen Waldgesetzes 2))
-Kies- und Sandgruben,
-NutzungsplangenehmiSteinbrüche und andere
-gungsverfahren (Art. 49
-nicht der EnergiegewinKRG 3)), sofern dieses eine
-nung dienende Materialumfassende Prüfung erentnahmen aus dem Boden möglicht
-mit einem abbaubaren
-Gesamtvolumen von mehr In den übrigen Fällen Baubewilligungs- bzw. BABals 300 000 m3
-Bewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG)
-Anlagen für die Haltung
-landwirtschaftlicher Nutztiere, wenn die Gesamtka-
-
-BR 915.100
-BR 920.100
-BR 801.100
-
-Falls kein Baubewilligungsverfahren durchgeführt wird, Plangenehmi-
-
-Departement
-für Volkswirtschaft
-und Soziales
-
-Regierung
-
-Regierung
-
-Gemeinde/
-Amt für
-Raumentwicklung
-Amt für
-Industrie,
-Gewerbe
-
-820.150-A1
-
 80.5
-
 80.6
 
 80.7
-
 80.8
+
+80.9
 
 1)
 2)
@@ -892,63 +910,56 @@ Gewerbe
 4)
 5)
 
-pazität des Betriebs 125
-Grossvieheinheiten (GVE)
-übersteigt. Ausgenommen
-sind Alpställe. Raufutter
-verzehrende Tiere zählen
-nur mit dem halben GVEFaktor gemäss der Landwirtschaftlichen Begriffsverordnung, LBV, vom
-7. Dezember 1998 1))
-Einkaufszentren und
-Fachmärkte mit einer
-Verkaufsfläche von mehr
+10
+
+Kies- und Sandgruben, Steinbrüche und andere nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit einem
+abbaubaren Gesamtvolumen von
+mehr als 300 000 m3
+Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die
+Gesamtkapazität des Betriebs 125
+Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe. Raufutter verzehrende Tiere
+zählen nur mit dem halben GVEFaktor gemäss der Landwirtschaftlichen Begriffsverordnung 3)
+Einkaufszentren und Fachmärkte
+mit einer Verkaufsfläche von mehr
 als 7500 m2
-Güterumschlagsplätze und
-Verteilzentren mit einer
-Lagerungsfläche von mehr
-als 20 000 m2 oder einem
-Lagervolumen von mehr
-als 120 000 m3
-Ortsfeste Funkanlagen
-(nur Sendeeinrichtungen)
-mit 500 kW oder mehr
-Senderleistung
-Betriebe, in denen mit
-gentechnisch veränderten
-oder pathogenen Organismen eine Tätigkeit der
-Klasse 3 oder 4 nach der
-Einschliessungsverordnung vom 25. August
-1999 5) durchgeführt werden soll
+Güterumschlagsplätze und Verteilzentren mit einer Lagerungsfläche
+von mehr als 20 000 m2 oder einem Lagervolumen von mehr als
+120 000 m3
+Ortsfeste Funkanlagen (nur Sendeeinrichtungen) mit 500 kW oder
+mehr Senderleistung
+Betriebe, in denen mit gentechnisch veränderten oder pathogenen
+Organismen eine Tätigkeit der
+Klasse 3 oder 4 nach der Einschliessungsverordnung 4) durchgeführt werden soll
+Anlagen zur Grundwasserfassung
+oder Grundwasseranreicherung mit
+einem jährlichen Entnahme- oder
+Auffüllungsvolumen von mindestens 10 Millionen m3
 
-gungsverfahren
-(Art. 7 ArG 2))
-
-und Arbeit
-
-NutzungsplangenehmiRegierung
-gungsverfahren (Art. 49
-KRG 3)), sofern dieses eine
-umfassende Prüfung ermöglicht
-In den übrigen Fällen Baubewilligungs- bzw. BABBewilligungsverfahren
-(Art. 86 Abs. 1 und
-Art. 87 KRG)
-
-Gemeinde/
-Amt für
-Raumentwicklung
-
-Falls kein Baubewilligungsverfahren durchgeführt wird, Plangenehmigungsverfahren
-(Art. 7 ArG 4))
-
-Amt für
-Industrie,
-Gewerbe
-und Arbeit
-
-SR 910.91
-SR 822.11
 BR 801.100
 SR 822.11
+SR 910.91
 SR 814.912
+BR 801.100
 
-9
+Nutzungsplangenehmigungs- Regierung
+verfahren (Art. 49 KRG 1)),
+sofern dieses eine umfassende Prüfung ermöglicht
+In den übrigen Fällen Baubewilligungs- bzw. BABBewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG)
+
+Gemeinde/
+Amt für Raumentwicklung
+
+Falls kein Baubewilligungs- Amt für Industrie,
+verfahren durchgeführt wird, Gewerbe und
+Plangenehmigungsverfahren Arbeit
+(Art. 7 ArG 2))
+
+Baubewilligungs- bzw.
+BAB-Bewilligungsverfahren
+(Art. 86 Abs. 1 und Art. 87
+KRG 5))
+
+Gemeinde/
+Amt für Raumentwicklung
