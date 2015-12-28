@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "644.300"
 title: "Decreto legislativo concernente la concessione di ammortamenti accelerati per nuovi investimenti"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/107251/it"
+version: "2015-12-29"
+source: "https://www.lexfind.ch/tolv/107257/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20311"
 format: "pdf"
 ---
 
-10.2.1.1.2
+644.300
+
 Decreto legislativo
 concernente la concessione di ammortamenti accelerati
 per nuovi investimenti
@@ -17,38 +18,35 @@ per nuovi investimenti
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 20 marzo 1996 n. 4503 del Consiglio di Stato;
-visto il rapporto 16 ottobre 1996 n. 4503 R della Commissione speciale in materia tributaria,
+visto il rapporto 16 ottobre 1996 n. 4503 R della Commissione speciale in materia tributaria;
 decreta:
 1In deroga agli art. 27 cpv. 2 e 71 cpv. 2 della legge tributaria, nell’anno in cui sono
 Art. 1
 eseguiti nuovi investimenti sono ammessi su questi ultimi degli ammortamenti accelerati.
-2…1
+2 …1
 1Il tasso di ammortamento accelerato è il doppio di quello ammesso usualmente.
 Art. 2
 2Esso si applica sull’importo complessivo del nuovo investimento anche quando è avvenuto nel
 corso dell’anno.
 1L’ammortamento accelerato si applica agli investimenti eseguiti dal 1° gennaio 1996 al
 Art. 3
-31 dicembre 2014. La possibilità di effettuare un ammortamento accelerato nel secondo anno
-2
-decade definitivamente al 31 dicembre 2013.
+31 dicembre 2019. La possibilità di effettuare un ammortamento accelerato nel secondo anno
+decade definitivamente al 31 dicembre 2013.2
 2Si applica la prima volta per le persone giuridiche all’imposta del periodo fiscale 1996 e per le
 persone fisiche all’imposta del periodo fiscale 1997-1998.
 
 Art. 4
 Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto legislativo
 è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino e entra in
-3
-vigore con effetto immediato.
+vigore3 con effetto immediato.
 
 Pubblicato nel BU 1996, 500.
 
-1
-
 Cpv. abrogato dal DL 23.9.2014; in vigore dal 1.1.2013 - BU 2014, 491; precedente modifica: BU 2012,
 75.
-2
-Cpv. modificato dal DL 23.9.2014; in vigore dal 1.1.2013 - BU 2014, 491; BU 2015, 17; precedenti
-modifiche: BU 2001, 29; BU 2005, 149; BU 2009, 45; BU 2012, 75.
-3
-Entrata in vigore: 31 dicembre 1996.
+2 Cpv. modificato dal DL 2.11.2015; in vigore dal 29.12.2015 - BU 2015, 573; precedenti modifiche: BU
+2001, 29; BU 2005, 149; BU 2009, 45; BU 2012, 75; BU 2014, 491; BU 2015, 17.
+3 Entrata in vigore: 31 dicembre 1996 - BU 1996, 500.
+1
+
+1
