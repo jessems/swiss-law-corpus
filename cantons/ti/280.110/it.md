@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "280.110"
 title: "Regolamento sull’organizzazione dell’Ufficio di esecuzione e dell’Ufficio dei fallimenti"
 lang: "it"
-version: "2015-08-28"
-source: "https://www.lexfind.ch/tolv/131524/it"
+version: "2015-12-29"
+source: "https://www.lexfind.ch/tolv/131532/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23400"
 format: "pdf"
 ---
 
-3.5.1.4.1
+280.110
+
 Regolamento
 sull’organizzazione dell’Ufficio di esecuzione
 e dell’Ufficio dei fallimenti
@@ -70,7 +71,9 @@ b) straordinaria
 l’Ufficiale o il Supplente delle altre sedi.
 3In casi eccezionali il Dipartimento delle istituzioni designa il Supplente straordinario, sentita
 l’Autorità di vigilanza.
+1
 
+280.110
 Diritti di firma
 1Gli Ufficiali e i Supplenti Ufficiali hanno il diritto di firma individuale per tutti gli atti
 Art. 8
@@ -78,10 +81,9 @@ esecutivi e i formulari previsti dalle norme federali.
 2Gli Ufficiali possono delegare ai propri funzionari il diritto di firma individuale di cui al capoverso 1.
 Promulgano al riguardo un regolamento interno.
 Norma transitoria
-1
-Art. 9
-Fino al 31 dicembre 2015, le operazioni allo sportello, il traffico dei pagamenti e il
-rilascio delle informazioni di cui all’articolo 8a LEF sono disciplinate secondo il diritto previgente.
+Art. 91
+Fino al 31 marzo 2016, le operazioni allo sportello, il traffico dei pagamenti e il rilascio
+delle informazioni di cui all’articolo 8a LEF sono disciplinate secondo il diritto previgente.
 Entrata in vigore
 Art. 10
 Il regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
@@ -89,6 +91,8 @@ entra in vigore il 1° gennaio 2015.
 
 Pubblicato nel BU 2014, 567.
 
+Art. modificato dal R 23.12.2015; in vigore dal 29.12.2015 - BU 2015, 590; precedente modifica: BU
+2015, 448.
 1
 
-Art. modificato dal R 25.8.2015; in vigore dal 28.8.2015 - BU 2015, 448.
+2
