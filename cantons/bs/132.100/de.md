@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2015-03-15"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/3306/show_as_json"
+version: "2015-12-30"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/3653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Wahlen und Abstimmungen[^1]
 
 (Wahlgesetz)
 
-Vom 21. April 1994 (Stand 15. März 2015)
+Vom 21. April 1994 (Stand 30. Dezember 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -266,7 +266,7 @@ beschliesst:[^3]
 - a) die Mitglieder des Regierungsrates;
 - a<sup>bis</sup>) \* die Regierungspräsidentin oder der Regierungspräsident;
 - b) das Mitglied des Ständerates;
-- c) die Präsidentinnen und Präsidenten sowie die Statthalterinnen und Statthalter der ordentlichen Gerichte und deren ständige Mitglieder;
+- c) \* die der Volkswahl unterliegenden Präsidentinnen und Präsidenten der Gerichte.
 - d) \* …
 
 ###### § 32 Stille Wahl
@@ -810,6 +810,7 @@ KB 16.11.1994
 | 13.11.2013 | 01.01.2015 | § 68 | totalrevidiert | - |
 | 13.11.2013 | 15.03.2015 | § 77a | eingefügt | - |
 | 13.11.2013 | 22.06.2014 | § 87 Abs. 2 | geändert | - |
+| 03.06.2015 | 30.12.2015 | § 31 Abs. 1, lit. c) | geändert | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -839,6 +840,7 @@ KB 16.11.1994
 | § 25 Abs. 1 | 15.11.2006 | 13.07.2006 | eingefügt | - |
 | § 28a | 13.11.2013 | 01.01.2015 | eingefügt | - |
 | § 31 Abs. 1, lit. a<sup>bis</sup>) | 27.06.2007 | 13.09.2007 | eingefügt | - |
+| § 31 Abs. 1, lit. c) | 03.06.2015 | 30.12.2015 | geändert | KB 06.06.2015 |
 | § 31 Abs. 1, lit. d) | 15.11.2006 | 13.07.2006 | aufgehoben | - |
 | § 32 Abs. 3 | 21.09.2011 | 06.11.2011 | geändert | - |
 | § 34 | 27.06.2007 | 13.09.2007 | totalrevidiert | - |
