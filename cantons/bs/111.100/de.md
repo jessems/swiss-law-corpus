@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2015-03-15"
-source: "https://www.lexfind.ch/tolv/13595/de"
+version: "2015-12-30"
+source: "https://www.lexfind.ch/tolv/13597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verfassung
 
 Verfassung des Kantons Basel-Stadt 1)
-Vom 23. März 2005 (Stand 15. März 2015)
+Vom 23. März 2005 (Stand 30. Dezember 2015)
 In Verantwortung gegenüber der Schöpfung und im Wissen um die
 Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
 
@@ -306,8 +306,7 @@ des einzelnen Menschen.
 Er wirkt auf die Erhaltung der natürlichen Lebensgrundlagen und
 auf eine nachhaltige Entwicklung hin, die den Bedürfnissen der gegenwärtigen Generation entspricht, aber zugleich die ökologischen,
 wirtschaftlichen und sozialen Bedürfnisse künftiger Generationen und
-ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu
-wählen.
+ihre Möglichkeiten nicht gefährdet, ihre eigene Lebensweise zu wählen.
 3
 Er sorgt für Chancengleichheit und fördert die kulturelle Vielfalt, die
 Integration und die Gleichberechtigung in der Bevölkerung sowie die
@@ -679,12 +678,9 @@ c)
 aus den Mitgliedern des Regierungsrates den Regierungspräsidenten oder die Regierungspräsidentin,
 d)
 die Gerichtspräsidenten und Gerichtspräsidentinnen,
-e)
-die Statthalter und Statthalterinnen der Gerichte,
-f)
-die nebenamtlichen ordentlichen Richter und Richterinnen
-des Appellationsgerichts, des Zivilgerichts, des Strafgerichts
-und des Sozialversicherungsgerichts,
+e) 4) …
+f) 5)
+…
 g)
 die baselstädtischen Mitglieder des National- und Ständerates.
 2
@@ -693,7 +689,7 @@ Die Mitglieder der beiden eidgenössischen Räte werden für die gleiche Amtsdau
 An der Wahl des Mitglieds des Ständerates können sich auch
 Schweizerinnen und Schweizer beteiligen, die im Ausland wohnen
 und in eidgenössischen Angelegenheiten im Kanton Basel-Stadt
-stimmberechtigt sind. 4)
+stimmberechtigt sind. 6)
 1
 
 § 45.
@@ -707,6 +703,26 @@ einen Wahlkreis.
 Das Gesetz regelt die Ausgestaltung der Wahlkreise.
 1
 
+§ 44 Abs. 1 lit. e aufgehoben durch GRB vom 3. 6. 2015, angenommen in der
+Volksabstmmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Geschäftsnr.
+14.0147). Die eidg. Gewährleistung liegt noch nicht vor.
+5)
+§ 44 Abs. 1 lit. f aufgehoben durch GRB vom 3. 6. 2015, angenommen in der
+Volksabstmmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Geschäftsnr.
+14.0147). Die eidg. Gewährleistung liegt noch nicht vor.
+6)
+§ 44 Abs. 3 beigefügt durch GRB vom 13. 11. 2013, angenommen in der
+Volksabstimmung vom 9. 2. 2014 (wirksam seit 15. 3. 2015; Geschäftsnr.
+13.0303); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom
+5. 3. 2013 und des Nationalrats vom 11. 3. 2015.
+4)
+
+10
+
+111.100
+
+Verfassung
+
 § 46.
 
 Wahlverfahren
@@ -717,26 +733,10 @@ mindestens je einen Sitz.
 2
 Das Gesetz bestimmt das für die Zuteilung von Sitzen erforderliche
 Quorum.
-1
-
-4)
-
-§ 44 Abs. 3 beigefügt durch GRB vom 13. 11. 2013, angenommen in der
-Volksabstimmung vom 9. 2. 2014 (wirksam seit 15. 3. 2015; Geschäftsnr.
-13.0303); eidg. Gewährleistung erteilt durch Beschlüsse des Ständerats vom
-5. 3. 2013 und des Nationalrats vom 11. 3. 2015.
-
-10
-
-111.100
-
-Verfassung
-
-Für die Wahl des Regierungsrates, des Regierungspräsidenten oder
-der Regierungspräsidentin, der Gerichtspräsidenten und Gerichtspräsidentinnen, der Statthalter und Statthalterinnen der Gerichte sowie
-der nebenamtlichen ordentlichen Richter und Richterinnen gilt das
-Majorzwahlverfahren.
 3
+Für die Wahl des Regierungsrates, des Regierungspräsidenten oder
+der Regierungspräsidentin, der Gerichtspräsidenten und Gerichtspräsidentinnen gilt das Majorzwahlverfahren. 7)
+1
 
 IV.4. Volksinitiative
 § 47.
@@ -784,18 +784,25 @@ Will der Grosse Rat eine unformulierte Initiative nicht ausformulieren, so ist s
 Haben die Stimmberechtigten die Initiative angenommen oder hat
 der Grosse Rat beschlossen, ihr Folge zu geben, so arbeitet er eine
 Vorlage aus, welche die Anliegen der Initiative erfüllt.
-4
-Der Grosse Rat bestimmt endgültig darüber, ob eine unformulierte
-Initiative auf der Stufe der Verfassung, eines Gesetzes oder eines
-Grossratsbeschlusses ausgearbeitet werden soll.
 1
+
+7)
+
+§ 46 Abs. 3 geändert durch GRB vom 3. 6. 2015, angenommen in der Volks abstmmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015; Geschäftsnr. 14.0147).
+Die eidg. Gewährleistung liegt noch nicht vor.
 
 11
 
 111.100
-§ 50.
 
 Kantonsverfassung
+
+Der Grosse Rat bestimmt endgültig darüber, ob eine unformulierte
+Initiative auf der Stufe der Verfassung, eines Gesetzes oder eines
+Grossratsbeschlusses ausgearbeitet werden soll.
+4
+
+§ 50.
 
 Gegenvorschlag
 
@@ -854,11 +861,6 @@ Nicht dem Referendum unterliegen folgende Grossratsbeschlüsse:
 a)
 personenbezogene Beschlüsse wie insbesondere Wahlen,
 Amnestie und Begnadigung sowie Einbürgerungen,
-b)
-Beschlüsse im Zusammenhang mit der Ausübung von Mitwirkungsrechten des Kantons im Bund,
-c)
-Beschlüsse über das Budget und über die Genehmigung der
-Staatsrechnung,
 1
 
 12
@@ -867,6 +869,8 @@ Staatsrechnung,
 
 Verfassung
 
+b)
+c)
 d)
 e)
 f)
@@ -875,6 +879,9 @@ h)
 
 i)
 
+Beschlüsse im Zusammenhang mit der Ausübung von Mitwirkungsrechten des Kantons im Bund,
+Beschlüsse über das Budget und über die Genehmigung der
+Staatsrechnung,
 Beschlüsse über den Rahmen der Aufnahme von Fremdmitteln,
 Beschlüsse im Zusammenhang mit der Oberaufsicht,
 Beschlüsse betreffend kantonale Anerkennung von Kirchen
@@ -920,7 +927,12 @@ Die Gemeinden (Einwohnergemeinden und Bürgergemeinden) sind
 öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 1
 
+13
+
+111.100
 § 57.
+
+Kantonsverfassung
 
 Gliederung
 
@@ -929,22 +941,16 @@ Stadt Basel und in die Einwohnergemeinden von Bettingen und Riehen.
 2
 Der Kanton besorgt die Geschäfte der Einwohnergemeinde der
 Stadt Basel.
-1
-
-13
-
-111.100
-
-Kantonsverfassung
-
-Auf dem Gebiet jeder Einwohnergemeinde besteht eine Bürgergemeinde.
 3
+Auf dem Gebiet jeder Einwohnergemeinde besteht eine Bürgergemeinde.
+1
 
 § 58.
 
 Bestand
 
 Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
+2
 Zusammenschluss, Aufteilung und Neueinteilung von Gemeinden
 bedürfen der Zustimmung der Stimmberechtigten der betroffenen
 Gemeinden sowie des Kantons.
@@ -952,7 +958,6 @@ Gemeinden sowie des Kantons.
 Grenzbereinigungen zwischen den Einwohnergemeinden Bettingen
 und Riehen unterliegen der Genehmigung durch den Regierungsrat.
 1
-2
 
 V.2. Gemeindeautonomie
 § 59.
@@ -999,6 +1004,12 @@ Anleihen aufnehmen.
 Die Gemeinden verwalten ihre Vermögen selbstständig.
 1
 
+14
+
+111.100
+
+Verfassung
+
 § 62.
 
 Finanzierung der Aufgaben
@@ -1006,14 +1017,7 @@ Finanzierung der Aufgaben
 Der Kanton und die Einwohnergemeinden decken den Aufwand für
 die Erfüllung ihrer Aufgaben je mit ihren eigenen Steuereinnahmen
 und weiteren Einkünften.
-1
-
-14
-
-111.100
-
-Verfassung
-
+2
 Der Kanton berücksichtigt bei der Regelung der Finanzierungsverantwortung zwischen Kanton und Einwohnergemeinden den Grundsatz, wonach Aufgaben von denjenigen Gemeinwesen zu finanzieren
 sind, die sie anordnen und denen sie nützen.
 3
@@ -1022,7 +1026,7 @@ wirtschaftlichem Verhalten geschaffen werden, und berücksichtigt die
 Bedeutung steuerlich attraktiver Wohngemeinden für den Kanton.
 4
 Er gilt den Gemeinden die Erfüllung übertragener Aufgaben angemessen ab.
-2
+1
 
 § 63.
 
@@ -1037,9 +1041,7 @@ V.3. Bürgergemeinden
 
 Aufgaben
 
-Die Bürgergemeinden verleihen das Gemeindebürgerrecht. Sie
-führen ihre Betriebe, verwalten ihre Vermögen und beaufsichtigen die
-ihnen zugeordneten Anstalten, Stiftungen und Korporationen. Es können ihnen weitere Aufgaben von öffentlichem Interesse übertragen
+Die Bürgergemeinden verleihen das Gemeindebürgerrecht. Sie führen ihre Betriebe, verwalten ihre Vermögen und beaufsichtigen die ihnen zugeordneten Anstalten, Stiftungen und Korporationen. Es können ihnen weitere Aufgaben von öffentlichem Interesse übertragen
 werden.
 1
 
@@ -1066,22 +1068,20 @@ sinngemäss.
 Die Gemeinden sind bei der Vorbereitung von Erlassen und Beschlüssen des Grossen Rates und des Regierungsrates, die sie in besonderer Weise betreffen, rechtzeitig anzuhören.
 1
 
+15
+
+111.100
 § 67.
-1
+
+Kantonsverfassung
 
 Zusammenarbeit
 
 Der Kanton fördert die Zusammenarbeit der Gemeinden.
-
-15
-
-111.100
-
-Kantonsverfassung
-
 Die Gemeinden können zur Erfüllung bestimmter Aufgaben im öffentlichen Interesse Zweckverbände oder gemeinsame Anstalten errichten, Verträge mit Gemeinden innerhalb und ausserhalb des
 Kantons sowie mit Gebietskörperschaften des benachbarten Auslandes abschliessen und sich an öffentlichen, gemischtwirtschaftlichen
 und privaten Unternehmungen beteiligen.
+1
 2
 
 § 68.
@@ -1295,8 +1295,7 @@ d)
 
 den Gegenstand der Abgaben, den Kreis der Abgabepflichtigen und die Bemessung der Abgaben mit Ausnahme der Gebühren von geringer Höhe,
 Zweck, Art und Rahmen von kantonalen Leistungen,
-die Grundzüge der Organisation und der Aufgaben der
-Behörden.
+die Grundzüge der Organisation und der Aufgaben der Behörden.
 Dringlichkeit
 
 Gesetze und Beschlüsse, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft gesetzt werden, wenn es der Grosse Rat
@@ -1370,8 +1369,8 @@ Leistungsauftrag.
 
 Wahlen
 
-Der Grosse Rat wählt auf Antrag seiner Kommission die Ersatzrichter und Ersatzrichterinnen des Appellationsgerichts, des Zivilgerichts,
-des Strafgerichts und des Sozialversicherungsgerichts sowie den Beauftragten oder die Beauftragte für das Beschwerdewesen.
+Der Grosse Rat wählt auf Antrag seiner Kommission den Beauftragten oder die Beauftragte für das Beschwerdewesen sowie die Richter
+und Richterinnen, sofern das Gesetz nichts anderes vorsieht. 8)
 2
 Das Gesetz kann dem Grossen Rat weitere Wahlbefugnisse übertragen.
 1
@@ -1404,7 +1403,7 @@ beschliesst über Amnestie und Begnadigungen,
 e)
 entscheidet über Grenzbereinigungen des Kantons- und
 Stadtgebietes,
-f) 5)
+f) 9)
 …
 g)
 entscheidet über die Zulässigkeit von Volksinitiativen oder
@@ -1417,11 +1416,13 @@ und Religionsgemeinschaften.
 Das Gesetz kann dem Grossen Rat weitere Befugnisse übertragen.
 1
 
-5)
-
+§ 89 Abs. 1 geändert durch GRB vom 3. 6. 2015, angenommen in der Volks abstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015, Geschäftsnr.
+14.0147). Die eidg. Gewährleistung liegt noch nicht vor.
+9)
 § 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in der
 Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
 08.2131). Die eidgenössische Gewährleistung liegt noch nicht vor.
+8)
 
 20
 
@@ -1681,7 +1682,7 @@ vorbehalten ist,
 c)
 die Wahlen, soweit sie nicht anderen Organen übertragen
 sind,
-d) 6) die Verleihung des Kantonsbürgerrechts,
+d) 10) die Verleihung des Kantonsbürgerrechts,
 e)
 die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates,
 f)
@@ -1712,7 +1713,7 @@ werden.
 Das Gesetz regelt die Anstellung des Personals der kantonalen Verwaltung.
 1
 
-6)
+10)
 
 § 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in
 der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
@@ -1771,8 +1772,7 @@ Beschwerden wegen Verletzung von verfassungsmässigen
 Rechten der Bundesverfassung und der Kantonsverfassung,
 soweit diese Rüge nicht mit einem anderen Rechtsmittel geltend gemacht werden kann,
 b)
-auf Beschwerde oder auf Vorlage des Grossen Rates die
-Zulässigkeit von Volksinitiativen,
+auf Beschwerde oder auf Vorlage des Grossen Rates die Zulässigkeit von Volksinitiativen,
 c)
 Beschwerden wegen Missachtung von Inhalt und Zweck einer unformulierten Initiative durch den Grossen Rat,
 d)
@@ -2228,4 +2228,30 @@ Ausgabenbeschlüsse (§ 88 Abs. 2)
 Ausgabenbeschlüsse, die nach bisherigem Recht ohne Leistungsauftrag gefasst wurden, bleiben in Kraft, auch wenn das neue Recht solche Ausgaben an einen Leistungsauftrag bindet.
 1
 
+§ 150. 11)
+
+Änderung der Kantonsverfassung vom 3. Juni 2015
+
+Die laufende Amtsdauer der nach bisherigem Recht gewählten Gerichtspräsidentinnen und Gerichtspräsidenten, der Statthalterinnen
+und Statthalter sowie Richterinnen und Richter wird bis zum Beginn
+der Amtsdauer der nach neuem Recht zu wählenden Gerichtspräsidentinnen und Gerichtspäsidenten sowie Richterinnen und Richter
+verlängert.
+1
+
+11)
+
+§ 150 beigefügt durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015, Geschäftsnr. 14.0147). Die
+eidg. Gewährleistung liegt noch nicht vor.
+
 32
+
+Verfassung
+
+111.100
+
+Die laufende Amtsdauer der nach bisherigem Recht gewählten
+Ersatzrichterinnen und Ersatzrichter des Sozialversicherungsgerichts
+wird bis zum Beginn der Amtsdauer der nach neuem Recht zu wählenden Richterinnen und Richter des Sozialversicherungsgerichts verlängert.
+2
+
+33
