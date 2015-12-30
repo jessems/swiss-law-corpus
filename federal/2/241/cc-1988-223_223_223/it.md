@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20140701-it-pdf-a.pdf"
+version: "2015-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20151231-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro la concorrenza sleale
 241
 
 (LCSl)
-del 19 dicembre 1986 (Stato 1° luglio 2014)
+del 19 dicembre 1986 (Stato 31 dicembre 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 96, 97 capoversi 1 e 2 e 122 capoverso 1
@@ -50,6 +50,7 @@ sue relazioni d’affari con affermazioni inesatte, fallaci o inutilmente lesive
 
 b.4 dà indicazioni inesatte o fallaci su se stesso, la propria ditta, la designazione
 della propria impresa, le proprie merci, opere, prestazioni o i loro prezzi, le
+
 RU 1988 223
 1
 RS 101
@@ -276,14 +277,10 @@ Concorrenza sleale. LF
 
 relazione con le sue attività di servizio o d’affari e contrastante coi doveri
 d’ufficio o sottostante al suo potere d’apprezzamento;
-b.
-
-in qualità di lavoratore, associato, mandatario o altro ausiliario di un terzo
-nel settore privato si fa promettere o accetta, per sé o per terzi, un indebito
-vantaggio per commettere un atto o un’omissione in relazione con le sue
-attività di servizio o d’affari e contrastante coi doveri d’ufficio o sottostante
-al suo potere d’apprezzamento.
-
+b.20 in qualità di lavoratore, associato, mandatario o altro ausiliario di un terzo
+nel settore privato domanda, si fa promettere o accetta, per sé o per terzi, un
+indebito vantaggio per commettere un atto o un’omissione in relazione con
+le sue attività di servizio o d’affari e contrastante coi doveri d’ufficio o sottostante al suo potere d’apprezzamento.
 2 Non sono indebiti i vantaggi accettati contrattualmente dal terzo né quelli di esigua
 entità usuali nelle relazioni sociali.
 
@@ -321,7 +318,7 @@ Inosservanza di condizioni di lavoro
 Agisce in modo sleale, segnatamente, chiunque non rispetta condizioni di lavoro
 imposte anche al concorrente da norme giuridiche o per contratto o conformi agli usi
 professionali o locali.
-Art. 820
+Art. 821
 
 Utilizzazione di condizioni commerciali abusive
 
@@ -330,7 +327,10 @@ generali che, violando il principio della buona fede, comportano a detrimento de
 consumatori un notevole e ingiustificato squilibrio tra i diritti e gli obblighi contrattuali.
 
 20
+21
 
+Correzione della CdR dell’AF del 10 dic. 2015, pubblicata il 31 dic. 2015
+(RU 2015 5999).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 2012
 (RU 2011 4909; FF 2009 5337).
 
@@ -340,10 +340,10 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° lug. 201
 
 Concorrenza sleale
 
-Sezione 2: Disposizioni di procedura21
+Sezione 2: Disposizioni di procedura22
 Art. 9
 
-Legittimazione attiva22
+Legittimazione attiva23
 
 1 Chi è leso o minacciato da concorrenza sleale nella clientela, nel credito, nella
 
@@ -364,20 +364,20 @@ di accertare l’illiceità di una lesione che continua a produrre effetti moles
 2 Può in particolare chiedere che una rettificazione o la sentenza sia comunicata a
 
 terzi o pubblicata.
-3 Può inoltre, giusta il Codice delle obbligazioni23, proporre azioni di risarcimento
+3 Può inoltre, giusta il Codice delle obbligazioni24, proporre azioni di risarcimento
 
 del danno, di riparazione morale e di consegna dell’utile conformemente alle disposizioni sulla gestione d’affari senza mandato.
 Art. 10
 
 Legittimazione attiva di clienti e di organizzazioni, nonché della
-Confederazione24
+Confederazione25
 
 1 Le azioni previste nell’articolo 9 possono pure essere proposte da clienti minacciati
 
 o lesi da concorrenza sleale nei loro interessi economici.
 2 Le azioni previste nell’articolo 9 capoversi 1 e 2 possono inoltre essere proposte
 
-da:25
+da:26
 a.
 
 associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri;
@@ -386,17 +386,17 @@ b.
 
 organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
 
-c.26 …
+c.27 …
 3 Le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche
 
 dalla Confederazione, se essa ritiene necessario tutelare l’interesse pubblico, segnatamente se:
 a.
-21
 22
 23
 24
 25
 26
+27
 
 6
 
@@ -421,24 +421,24 @@ b.
 241
 
 sono minacciati o lesi gli interessi di molte persone, di un gruppo di soggetti
-appartenenti a un determinato settore economico oppure altri interessi collettivi.27
+appartenenti a un determinato settore economico oppure altri interessi collettivi.28
 
 4 Qualora sia necessario per tutelare l’interesse pubblico, il Consiglio federale può
 informare l’opinione pubblica sui comportamenti sleali di determinate ditte citandole
 per nome. Quando l’interesse pubblico non sussiste più, le informazioni pubblicate
-sono cancellate.28
+sono cancellate.29
 5 In caso di azioni proposte dalla Confederazione, la presente legge è imperativa-
 
-mente applicata ai sensi dell’articolo 18 della legge federale del 18 dicembre 198729
-sul diritto internazionale privato.30
+mente applicata ai sensi dell’articolo 18 della legge federale del 18 dicembre 198730
+sul diritto internazionale privato.31
 Art. 11
 
 Azioni contro il datore di lavoro
 
 Se la concorrenza sleale è stata fatta da un lavoratore o da un altro ausiliario
 nell’esercizio delle sue incombenze di servizio o d’affari, le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche contro il datore di lavoro.
-Art. 12 e 1331
-Art. 13a32
+Art. 12 e 1332
+Art. 13a33
 
 Inversione dell’onere della prova
 
@@ -446,11 +446,10 @@ Inversione dell’onere della prova
 
 gazioni di fatto contenute nella pubblicità se, tenuto conto degli interessi legittimi
 dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembra appropriata nel singolo caso.
-2 … 33
+2 … 34
 
-Art. 14 e 1534
+Art. 14 e 1535
 
-27
 28
 29
 30
@@ -458,6 +457,7 @@ Art. 14 e 1534
 32
 33
 34
+35
 
 Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
 FF 2009 5337).
@@ -481,20 +481,20 @@ dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 Concorrenza sleale
 
-Capitolo 3: Disposizioni di diritto amministrativo35
+Capitolo 3: Disposizioni di diritto amministrativo36
 Art. 16
 
 Obbligo d’indicare i prezzi
 
 1 Per le merci offerte in vendita ai consumatori devono essere indicati i prezzi da
 
-pagare effettivamente, salvo le eccezioni previste dal Consiglio federale.36 Eccezioni
+pagare effettivamente, salvo le eccezioni previste dal Consiglio federale.37 Eccezioni
 sono in particolare ammissibili per motivi tecnici o di sicurezza. Lo stesso obbligo
 sussiste per le prestazioni di servizi designate dal Consiglio federale.
 2 Il Consiglio federale disciplina l’indicazione dei prezzi e delle mance.
-3 ...37
+3 ...38
 
-Art. 16a38
+Art. 16a39
 
 Indicazione del prezzo unitario per merci e servizi misurabili
 
@@ -536,10 +536,10 @@ Obbligo d’informare
 menti in quanto necessario per l’accertamento dei fatti.
 2 Sottostanno all’obbligo d’informare:
 
-35
 36
 37
 38
+39
 
 8
 
@@ -556,7 +556,7 @@ Concorrenza sleale. LF
 
 241
 
-a.39 le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
+a.40 le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
 b.
 
 le persone e le ditte che offrono servizi, li forniscono, li procurano o ne fanno uso;
@@ -572,11 +572,11 @@ le organizzazioni d’importanza nazionale o regionale che per statuto si dedica
 3 L’obbligo
 
 d’informare decade se la deposizione può essere rifiutata giusta
-l’articolo 42 della legge del 4 dicembre 194740 di procedura civile federale.
+l’articolo 42 della legge del 4 dicembre 194741 di procedura civile federale.
 
 4 Rimangono salve le disposizioni del Codice di procedura penale del 5 ottobre
 
-200741 e le disposizioni cantonali di procedura amministrativa.42
+200742 e le disposizioni cantonali di procedura amministrativa.43
 Art. 20
 
 Esecuzione
@@ -584,7 +584,7 @@ Esecuzione
 1 L’esecuzione compete ai Cantoni, l’alta vigilanza alla Confederazione.
 2 Il Consiglio federale emana le disposizioni esecutive.
 
-Capitolo 3a: Collaborazione con le autorità estere di vigilanza43
+Capitolo 3a: Collaborazione con le autorità estere di vigilanza44
 Art. 21
 
 Collaborazione
@@ -607,11 +607,11 @@ di discrezione.
 2 Il Consiglio federale può concludere accordi internazionali di collaborazione con le
 autorità estere di vigilanza per lottare contro le pratiche d’affari sleali.
 
-39
 40
 41
 42
 43
+44
 
 Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
@@ -655,40 +655,40 @@ il blocco di caselle postali.
 2 Esse possono comunicare i dati se i destinatari garantiscono la reciprocità e assicu-
 
 rano di trattare i dati unicamente per combattere le pratiche d’affari sleali. È fatto
-salvo l’articolo 6 della legge federale del 19 giugno 199244 sulla protezione dei dati.
+salvo l’articolo 6 della legge federale del 19 giugno 199245 sulla protezione dei dati.
 3 Se il destinatario dei dati è un’organizzazione internazionale o un ente internazio-
 
 nale, i dati possono essere comunicati anche in assenza di reciprocità.
 
 Capitolo 4: Disposizioni penali
-Art. 2345
+Art. 2346
 
 Concorrenza sleale
 
 1 Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli
 
 articoli 3, 4, 4a, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre
-anni o con una pena pecuniaria.46
+anni o con una pena pecuniaria.47
 2 Può sporgere querela chiunque è legittimato all’azione civile secondo gli articoli 9
 
 e 10.
-3 La Confederazione ha i diritti procedurali di un accusatore privato.47
+3 La Confederazione ha i diritti procedurali di un accusatore privato.48
 
 Art. 24
 
 Violazione dell’obbligo d’indicare i prezzi al consumatore
 
-1 Chiunque, intenzionalmente:48
+1 Chiunque, intenzionalmente:49
 
-a.49 viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16a);
+a.50 viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16a);
 
-44
 45
-
 46
+
 47
 48
 49
+50
 
 10
 
@@ -723,43 +723,43 @@ d.
 disattende l’obbligo di informare in materia d’indicazione dei prezzi
 (art. 19);
 
-e.50 contravviene alle disposizioni esecutive del Consiglio federale in merito
+e.51 contravviene alle disposizioni esecutive del Consiglio federale in merito
 all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16a
 e 20),
-è punito con una multa sino a 20 000 franchi.51
+è punito con una multa sino a 20 000 franchi.52
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 
-Art. 2552
+Art. 2553
 Art. 26
 
 Infrazioni commesse nell’azienda
 
 Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli articoli
-6 e 7 della legge federale del 22 marzo 197453 sul diritto penale amministrativo.
+6 e 7 della legge federale del 22 marzo 197454 sul diritto penale amministrativo.
 Art. 27
 
 Perseguimento penale
 
 1 Il perseguimento penale spetta ai Cantoni.
 2 Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al
-Dipartimento federale dell’economia, della formazione e della ricerca54, in copia
+Dipartimento federale dell’economia, della formazione e della ricerca55, in copia
 integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e
-tutte le decisioni di non doversi procedere.55
+tutte le decisioni di non doversi procedere.56
 
 Capitolo 5: Disposizioni finali
 Art. 28
 
 Diritto previgente: abrogazione
 
-La legge federale del 30 settembre 194356 sulla concorrenza sleale è abrogata.
+La legge federale del 30 settembre 194357 sulla concorrenza sleale è abrogata.
 
-50
 51
 52
 53
 54
 55
 56
+57
 
 Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
@@ -787,9 +787,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 198857
+Data dell’entrata in vigore: 1° marzo 198858
 
-57
+58
 
 12
 
