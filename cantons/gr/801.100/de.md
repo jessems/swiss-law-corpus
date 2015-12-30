@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.100"
 title: "Raumplanungsgesetz für den Kanton Graubünden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/42283/de"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/42286/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7984"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 801.100
 
 Raumplanungsgesetz für den Kanton Graubünden (KRG)
-Vom 6. Dezember 2004 (Stand 1. Januar 2007)
+Vom 6. Dezember 2004 (Stand 31. Dezember 2015)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 80 der Kantonsverfassung 2),
@@ -159,17 +159,19 @@ kantonalen Interesse liegen und unter fachkundiger Leitung ausgeführt werden.
 Art. 11
 2. Bemessung
 1
-Beiträge an Gemeinden und Regionalverbände werden in der Form von Grundbeiträgen und von Zusatzbeiträgen ausgerichtet.
+Beiträge an Gemeinden und Regionen werden in der Form von Grundbeiträgen und
+von Zusatzbeiträgen ausgerichtet. *
 2
-Die Grundbeiträge werden nach der Finanzkraft der Gemeinden und Regionalver bände und der Art der Leistung abgestuft. Die maximalen Grundbeiträge an die anrechenbaren Kosten betragen für:
+Die Grundbeiträge werden nach der Finanzkraft der Gemeinden und Regionen und
+der Art der Leistung abgestuft. Die maximalen Grundbeiträge an die anrechenbaren
+Kosten betragen für: *
 1.
 Gemeinden:
 a)
 Planungen: 30 %
 b)
 Grundlagen, Projekte: 40 %
-2.
-Regionalverbände:
+2. * Regionen:
 a)
 Grundlagen, Planungen, Projekte: 50 %
 Die Regierung kann Grundbeiträge um 10 - 50 Prozent kürzen, wenn der kantonale
@@ -1824,6 +1826,9 @@ Beschluss
 31.08.2006
 31.08.2006
 31.08.2006
+13.01.2015
+13.01.2015
+13.01.2015
 
 Inkrafttreten
 01.11.2005
@@ -1834,6 +1839,9 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+31.12.2015
+31.12.2015
+31.12.2015
 
 Element
 Erlass
@@ -1844,6 +1852,9 @@ Art. 100 Abs. 2
 Art. 101 Abs. 4
 Art. 102
 Art. 103 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 2, 2.
 
 Änderung
 Erstfassung
@@ -1854,6 +1865,9 @@ geändert
 aufgehoben
 totalrevidiert
 geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 3322
@@ -1863,6 +1877,9 @@ AGS Fundstelle
 2006, 3323
 2006, 3323
 2006, 3323
+2015-005
+2015-005
+2015-005
 
 41
 
@@ -1871,6 +1888,9 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 2, 2.
 Art. 12 Abs. 4
 Art. 12 Abs. 5
 Art. 68 Abs. 2
@@ -1883,6 +1903,9 @@ Art. 103 Abs. 1
 
 Beschluss
 06.12.2004
+13.01.2015
+13.01.2015
+13.01.2015
 31.08.2006
 31.08.2006
 31.08.2006
@@ -1893,6 +1916,9 @@ Beschluss
 
 Inkrafttreten
 01.11.2005
+31.12.2015
+31.12.2015
+31.12.2015
 01.01.2007
 01.01.2007
 01.01.2007
@@ -1904,6 +1930,9 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1912,6 +1941,9 @@ totalrevidiert
 geändert
 
 AGS Fundstelle
+2015-005
+2015-005
+2015-005
 2006, 3322
 2006, 3322
 2006, 3322
