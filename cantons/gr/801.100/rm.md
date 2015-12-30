@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.100"
 title: "Raumplanungsgesetz für den Kanton Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/42283/rm"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/42286/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7984"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart la planisaziun dal territori per il chantun
 Grischun (LPTGR)
-dals 06-12-2004 (versiun dals 01-01-2007)
+dals 06-12-2004 (versiun dals 31-12-2015)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 80 da la constituziun chantunala2),
@@ -192,20 +192,19 @@ l'interess dal chantun e ch'ellas vegnian exequidas sut ina direcziun cumpetenta
 Art. 11
 2. calculaziun
 1
-Contribuziuns a vischnancas ed a corporaziuns regiunalas vegnan pajadas en furma
-da contribuziuns fundamentalas e da contribuziuns supplementaras.
+Contribuziuns a vischnancas ed a regiuns vegnan pajadas en furma da
+contribuziuns fundamentalas e da contribuziuns supplementaras. *
 2
 Las contribuziuns fundamentalas vegnan graduadas tenor la forza finanziala da las
-vischnancas e da las corporaziuns regiunalas e tenor il gener da la prestaziun. Las
-contribuziuns fundamentalas maximalas als custs imputabels importan per:
+vischnancas e da las regiuns e tenor il gener da la prestaziun. Las contribuziuns
+fundamentalas maximalas als custs imputabels importan per: *
 1.
 vischnancas:
 a)
 planisaziuns: 30 %
 b)
 infurmaziuns da basa, projects: 40 %
-2.
-Corporaziuns regiunalas:
+2. * regiuns:
 a)
 infurmaziuns da basa, planisaziuns, projects: 50 %
 La regenza po reducir las contribuziuns fundamentalas per 10 – 50 pertschient, sche
@@ -2302,6 +2301,9 @@ Conclus
 31-08-2006
 31-08-2006
 31-08-2006
+13-01-2015
+13-01-2015
+13-01-2015
 
 44
 
@@ -2314,6 +2316,9 @@ Entrada en vigur
 01-01-2007
 01-01-2007
 01-01-2007
+31-12-2015
+31-12-2015
+31-12-2015
 
 Element
 relasch
@@ -2324,6 +2329,9 @@ Art. 100 al. 2
 Art. 101 al. 4
 Art. 102
 Art. 103 al. 1
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 2, 2.
 
 Modificaziun
 emprima versiun
@@ -2334,6 +2342,9 @@ midada
 aboliziun
 revisiun totala
 midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 3322
@@ -2343,12 +2354,18 @@ Publicaziun en la CUL
 2006, 3323
 2006, 3323
 2006, 3323
+2015-005
+2015-005
+2015-005
 
 801.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 2, 2.
 Art. 12 al. 4
 Art. 12 al. 5
 Art. 68 al. 2
@@ -2359,6 +2376,9 @@ Art. 103 al. 1
 
 Conclus
 06-12-2004
+13-01-2015
+13-01-2015
+13-01-2015
 31-08-2006
 31-08-2006
 31-08-2006
@@ -2369,6 +2389,9 @@ Conclus
 
 Entrada en vigur
 01-11-2005
+31-12-2015
+31-12-2015
+31-12-2015
 01-01-2007
 01-01-2007
 01-01-2007
@@ -2380,6 +2403,9 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+midada
+midada
+midada
 integraziun
 midada
 midada
@@ -2388,6 +2414,9 @@ revisiun totala
 midada
 
 Publicaziun en la CUL
+2015-005
+2015-005
+2015-005
 2006, 3322
 2006, 3322
 2006, 3322
