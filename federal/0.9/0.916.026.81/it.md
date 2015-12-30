@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2015-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20151217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20151217-it-pdf-a.pdf"
+version: "2015-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20151231/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20151231-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 17 dicembre 2015)
+(Stato 31 dicembre 2015)
 
 La Confederazione Svizzera,
 di seguito denominata «la Svizzera», da un lato, e
@@ -1140,8 +1140,8 @@ l’alimentazione animale:
 dente 2 l
 – in recipienti di vetro di capacità ecce86.70 4
 dente 2 l, o in altri recipienti
-esente
 Prosciutti, in salamoia, disossati, insaccati in
+esente
 vescica o in budello artificiale
 
 Quantitativo
@@ -3608,7 +3608,7 @@ lattiera (RU 2005 6667)
 52
 
 Introdotta dall’art. 1 della Dec. n. 1/2007 del Comitato misto per l’agricoltura
-del 15 giu. 2007 (RU 2007 4675).
+del 15 giu. 2007, in vigore per la Svizzera dal 1° lug. 2007 (RU 2007 4675).
 Ora: Dipartimento federale dell’economia, della formazione e della ricerca, DEFR
 (vedi RU 2012 3631).
 Ora: Dipartimento federale dell’economia, della formazione e della ricerca, DEFR
@@ -3641,7 +3641,7 @@ all’alimentazione degli animali, modificata da ultimo il 2 novembre 2006 (RU 2
 38
 
 Nuovo testo giusta l’art. 2 della Dec. n. 1/2007 del Comitato misto per l’agricoltura
-del 15 giu. 2007 (RU 2007 4675).
+del 15 giu. 2007, in vigore per la Svizzera dal 1° lug. 2007 (RU 2007 4675).
 Ora: Dipartimento federale dell’economia, della formazione e della ricerca, DEFR
 (vedi RU 2012 3631).
 
@@ -13373,9 +13373,9 @@ ispezione.78
 
 216
 
-Nuova espr. giusta l’art 1 della Dec. n. 2/2011 del Comitato misto dell’agricoltura, in
+Nuova espr. giusta l’art. 1 della Dec. n. 2/2011 del Comitato misto dell’agricoltura, in
 vigore dal 1° dic. 2011(RU 2011 6335).
-Abrogato dall’art 1 della Dec. n. 2/2011 del Comitato misto dell’agricoltura, con effetto
+Abrogato dall’art. 1 della Dec. n. 2/2011 del Comitato misto dell’agricoltura, con effetto
 dal 1° dic. 2011 (RU 2011 6335).
 Introdotto dall’art. 1 n. 22 dell’Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE, in vigore dal 1° giu. 2009 (RU 2009 4925).
@@ -13439,10 +13439,10 @@ autorità responsabili;
 l’elenco delle decisioni amministrative che autorizzano l’importazione di
 prodotti ottenuti con il metodo di produzione biologico e provenienti da un
 Paese terzo;
-Nuovo testo giusta l’art 1 della Dec. n. 2/2011 del Comitato misto dell’agricoltura,
-in vigore dal 1° dic. 2011(RU 2011 6335).
-Nuovo testo giusta l’art 1 della Dec. n. 2/2011 del Comitato misto dell’agricoltura,
-in vigore dal 1° dic. 2011(RU 2011 6335).
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2011 del Comitato misto dell’agricoltura del 25
+nov. 2011, in vigore dal 1° dic. 2011(RU 2011 6535).
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2011 del Comitato misto dell’agricoltura del 25
+nov. 2011, in vigore dal 1° dic. 2011(RU 2011 6535).
 
 217
 
@@ -13499,44 +13499,44 @@ Commercio di prodotti agricoli. Acc. con la CE
 0.916.026.81
 Appendice 181
 
-Elenco degli atti di cui all’articolo 3 relativi ai prodotti agricoli e
-alle derrate alimentari ottenuti con il metodo di produzione
+Elenco degli atti di cui all’articolo 3 relativi ai prodotti agricoli
+e alle derrate alimentari ottenuti con il metodo di produzione
 biologico
-Disposizioni regolamentari applicabili nell’Unione europea
+Disposizioni regolamentari applicabili nell’Unione europea:
 Regolamento (CE) n. 834/2007 del Consiglio, del 28 giugno 2007, relativo alla
-produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91 (GU L 189 del 20.7.2007, pag. 1), modificato da ultimo
-dal regolamento (CE) n. 967/2008 del Consiglio, del 29 settembre 2008 (GU L 264
-del 3.10.2008, pag. 1).
+produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91 (GU L 189 del 20.7.2007, pag. 1), modificato da ultimo dal
+regolamento (UE) n. 517/2013 del Consiglio, del 13 maggio 2013 (GU L 158 del
+10.6.2013, pag. 1);
 Regolamento (CE) n. 889/2008 della Commissione, del 5 settembre 2008, recante
 modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio relativo
 alla produzione biologica e all’etichettatura dei prodotti biologici, per quanto riguarda la produzione biologica, l’etichettatura e i controlli (GU L 250 del 18.9.2008,
-pag. 1), modificato da ultimo dal regolamento (CE) n. 426/2011 della Commissione,
-del 2 maggio 2011 (GU L 113 del 13.5.2011, pag. 1).
+pag. 1), modificato da ultimo dal regolamento di esecuzione (UE) n. 1358/2014 della
+Commissione, del 18 dicembre 2014 (GU L 365 del 13.5.2011, pag. 97);
 Regolamento (CE) n. 1235/2008 della Commissione, dell’8 dicembre 2008, recante
 modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto
 riguarda il regime di importazione di prodotti biologici dai paesi terzi (GU L 334
-del 12.12.2008, pag. 25), modificato da ultimo dal regolamento (CE) n. 590/2011
-della Commissione, del 20 giugno 2011 (GU L 161 del 21.6.2011, pag. 9).
-Disposizioni applicabili nella Confederazione Svizzera
+del 12.12.2008, pag. 25), modificato da ultimo dal regolamento di esecuzione (UE)
+n. 2015/131 della Commissione, del 23 gennaio 2015 (GU L 23 del 29.1.2015,
+pag. 1).
+Disposizioni applicabili nella Confederazione Svizzera:
 Ordinanza del 22 settembre 1997 sull’agricoltura biologica e la designazione dei
-prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull’agricoltura biologica), modificata da ultimo il 27 ottobre 2010 (RU 2010 5859).
-Ordinanza del DFE82 del 22 settembre 1997 sull’agricoltura biologica, modificata da
-ultimo il 25 maggio 2011 (RU 2011 2369).
-Esclusione dal regime di equivalenza
+prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull’agricoltura biologica), modificata da ultimo il 29 ottobre 2014 (RU 2014 3969);
+Ordinanza del Dipartimento federale dell’economia, della formazione e della ricerca
+(DEFR) del 22 settembre 1997 sull’agricoltura biologica, modificata da ultimo il
+29 ottobre 2014 (RU 2014 3979).
+Esclusione dal regime di equivalenza:
 Prodotti svizzeri a base di componenti prodotti nel quadro della riconversione
-all’agricoltura biologica
+all’agricoltura biologica;
 Prodotti ottenuti dall’allevamento svizzero di caprini qualora gli animali beneficino
-della deroga prevista dall’articolo 39d dell’ordinanza sull’agricoltura biologica e
-la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente
-(RS 910.18).
+della deroga prevista dall’articolo 39d dell’ordinanza sull’agricoltura biologica e la
+designazione dei prodotti e delle derrate alimentari ottenuti biologicamente82.
 
 81
 82
 
-Nuovo testo giusta l’art 2 della Dec. n. 2/2011 del Comitato misto dell’agricoltura,
-in vigore dal 1° dic. 2011(RU 2011 6335).
-Ora: Dipartimento federale dell’economia, della formazione e della ricerca, DEFR
-(vedi RU 2012 3631).
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2015 del Comitato misto dell’agricoltura del 19
+nov. 2015, in vigore dal 31 dic. 2015 (RU 2016 911).
+RS 910.18
 
 219
 
@@ -13547,16 +13547,14 @@ Produzione agricola
 Appendice 283
 
 Modalità di applicazione
-Le norme sull’etichettatura relative agli alimenti biologici per animali in vigore nella
-legislazione della Parte contraente importatrice si applicano alle importazioni
-dell’altra Parte.
+Nessuna
 
 83
 
 220
 
-Nuovo testo giusta l’art 2 della Dec. n. 2/2011 del Comitato misto dell’agricoltura,
-in vigore dal 1° dic. 2011(RU 2011 6335).
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2015 del Comitato misto dell’agricoltura del 19
+nov. 2015, in vigore dal 31 dic. 2015 (RU 2016 911).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -19555,10 +19553,7 @@ IGP
 
 Prodotti di salumeria:
 
-Pain de seigle valaisan/Walliser
-Roggenbrot
-
-DOP
+Pain de seigle valaisan/Walliser Roggenbrot DOP
 
 Prodotti della molitura:
 
