@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/43594/de"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/43598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Verordnung über den kantonalen Finanzhaushalt (FHV)
-Vom 25. September 2012 (Stand 1. Januar 2015)
+Vom 25. September 2012 (Stand 31. Dezember 2015)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 25. September 2012
@@ -275,15 +275,10 @@ gliedern.
 Die Erfolgsrechnung ist dreistufig. Sie zeigt auf der ersten Stufe den operativen
 und auf der zweiten Stufe den ausserordentlichen Erfolg je mit dem Aufwand- oder
 Ertragsüberschuss, und auf der dritten Stufe den Gesamterfolg, welcher den Bilanzüberschuss oder den Bilanzfehlbetrag verändert.
-Art. 19
-Abgrenzung der Kantonssteuern
-1
-Nach dem Steuerabgrenzungsprinzip gemäss Artikel 25 Absatz 3 des Finanzhaushaltsgesetzes werden die Einkommens- und Vermögenssteuern der natürlichen Personen sowie die Gewinn- und Kapitalsteuern der juristischen Personen ausgewiesen.
-2
-Die bis Ende Januar des Folgejahres für das abgelaufene Steuerjahr provisorisch in
-Rechnung gestellten Einkommens- und Vermögenssteuern der natürlichen Personen
-sowie die Gewinn- und Kapitalsteuern der juristischen Personen gemäss provisorischem Rechnungslauf Ende Januar des Folgejahres werden transitorisch abgegrenzt.
-Alle anderen Erträge werden gemäss den in Rechnung gestellten Steuern ausgewie sen.
+Art. 19 *
+
+…
+
 Art. 20
 Investitionsrechnung
 1
@@ -295,12 +290,7 @@ Zuordnung der Investitionen
 1
 Geplante Investitionsausgaben für Sachanlagen bis 200 000 Franken pro Einheit
 werden der Erfolgsrechnung zugeordnet.
-
-6
-
-710.110
 2
-
 Investitionsbeiträge sowie Veränderungen von Beteiligungen und von Darlehen des
 Verwaltungsvermögens sind unabhängig vom Betrag in der Investitionsrechnung zu
 erfassen.
@@ -312,7 +302,12 @@ Geldflussrechnung
 1
 Die Geldflussrechnung gibt Auskunft über die Herkunft und die Verwendung der
 Geldmittel.
+
+6
+
+710.110
 2
+
 Die Geldflussrechnung stellt den Geldfluss aus betrieblicher Tätigkeit (Erfolgsrechnung), den Geldfluss aus Investitionstätigkeit (Investitionsrechnung) und den
 Geldfluss aus Finanzierungstätigkeit gestuft dar.
 3
@@ -342,10 +337,6 @@ mit der Botschaft zum Budget oder zur Jahresrechnung beantragt werden. Ohne gene
 2
 Gebildete Reserven und Vorfinanzierungen sind offen auszuweisen und bestimmungsgemäss zu verwenden. Sie sind zugunsten der Erfolgsrechnung aufzulösen,
 sobald die Voraussetzungen hinfällig sind.
-
-7
-
-710.110
 Art. 25
 Spezialfinanzierungen
 1
@@ -359,6 +350,10 @@ Kanton einen erheblichen Gestaltungsspielraum offen lässt.
 Sofern eine Zinspflicht besteht, werden Verpflichtungen und Vorschüsse der Spezialfinanzierungen zu den vom Departement für Finanzen und Gemeinden festgelegten Zinssätzen verzinst.
 3
 Die Regierung löst jene Spezialfinanzierungen auf, deren Verwendungszweck entfallen ist oder nicht mehr sachgerecht verfolgt werden kann.
+
+7
+
+710.110
 Art. 26
 Anlagenbuchhaltung
 1
@@ -401,11 +396,7 @@ Die Abschreibungen der Anlagen im Verwaltungsvermögen beginnen mit der Nutzung 
 2
 Bei Anlagen mit grösseren Anlageteilen von unterschiedlicher Nutzungsdauer sind
 diese differenziert nach Anlagekategorie abzuschreiben.
-8
-
-710.110
 3
-
 Es gelten folgende Abschreibungssätze:
 a)
 für Hochbauten im Durchschnitt pro Gebäude zwei Prozent;
@@ -421,7 +412,11 @@ Dauerhaft ist die Wertminderung dann, wenn aller Voraussicht nach angenommen
 werden kann, dass der bilanzierte Wert auf absehbare Zeit nicht mehr erreicht werden kann, oder dann, wenn die Position durch Zerstörung, Alterung oder ähnliche
 Umstände den Wert teilweise oder ganz verloren hat beziehungsweise sie nicht mehr
 im bisherigen Ausmass genutzt werden kann.
+8
+
+710.110
 3
+
 Liegt bei den Forderungen ein Verlustrisiko vor, ist ein Delkredere zu bilden. Wesentliche Positionen bei Forderungen werden einzeln bewertet. Die übrigen Positionen können pauschal wertberichtigt werden. Der pauschale Wertberichtigungssatz
 beträgt maximal fünf Prozent.
 
@@ -448,14 +443,8 @@ Art. 31
 Kosten- und Leistungsrechnung
 1
 Dienststellen mit mehreren Produktgruppen haben eine Kosten- und Leistungsrechnung (KLR) zu führen.
-
-9
-
-710.110
 2
-
-Für Dienststellen mit einer Produktgruppe richtet sich der Entscheid über die
-Führung einer KLR insbesondere nach folgenden Kriterien:
+Für Dienststellen mit einer Produktgruppe richtet sich der Entscheid über die Führung einer KLR insbesondere nach folgenden Kriterien:
 a)
 Notwendigkeit für die Ermittlung von Gebühren oder Leistungen gegenüber
 Dritten;
@@ -472,6 +461,9 @@ Globalbudgets, für die Rechnungsstellung gegenüber Dritten sowie für die Verr
 Gerichten notwendig sind.
 3
 Sie sind möglichst zu pauschalieren und auf die effektiven Kosten auszurichten.
+9
+
+710.110
 Art. 33
 Versicherungen
 1
@@ -502,11 +494,7 @@ sind unter Kreditvorbehalt zu stellen und nicht als Rückstellungen zu erfassen.
 3
 Beitragsverpflichtungen aufgrund von mehrjährigen Finanzierungs- und Programmvereinbarungen mit dem Bund sowie ergänzenden Einzelprojekten sind unter
 Kreditvorbehalt zu stellen und nicht als Rückstellungen zu erfassen.
-10
-
-710.110
 4
-
 Auf einem Verpflichtungskredit basierende Verpflichtungen sind gemäss Projektfortschritt zu passivieren. *
 5
 Beitragszusicherungen an Vorhaben mit mehr als zwei Beteiligten und wesentlichen Vorbehalten werden erst passiviert, wenn diese erfüllt sind.
@@ -518,6 +506,10 @@ Beitragsminimum
 Beiträge werden nur ausbezahlt, wenn sie pro Empfänger, Bereich und Jahr mindestens 500 Franken betragen.
 2
 Vorbehalten bleiben Beiträge mit gesetzlicher Verpflichtung sowie Mitgliederbeiträge.
+
+10
+
+710.110
 Art. 36
 Zuständigkeiten für die Beitragsgewährung
 1
@@ -545,13 +537,11 @@ die Erstellung des Budgets, des rollenden Finanzplans und der Jahresrechnung
 zu koordinieren.
 2
 Es setzt jährlich die Zinssätze für die Aktiv- und Passivkapitalien, die Verzugs- und
-Vergütungszinsen, die Mahn- und Inkassogebühren sowie die massgebenden Gebühren für Rückerstattungen fest. Die Verzugszinsen betragen höchstens sechs Prozent, die Gebühren für Mahnungen höchstens 30 Franken, für Betreibungsbegehren
+Vergütungszinsen, die Mahn- und Inkassogebühren sowie die massgebenden Gebühren für Rückerstattungen fest. Die Verzugszinsen betragen höchstens sechs Prozent,
+die Gebühren für Mahnungen höchstens 30 Franken, für Betreibungsbegehren
 höchstens 50 Franken und für Rechtsöffnungsbegehren höchstens 200 Franken.
 3
 Es erteilt Vollmachten an Rechtsanwälte für die Vertretung des Kantons in Forde rungssachen.
-11
-
-710.110
 Art. 38
 Mitberichtsverfahren
 1
@@ -561,6 +551,10 @@ Beschluss dem Departement für Finanzen und Gemeinden für eine Vorprüfung zuzu
 2
 Für das Mitberichtsverfahren sind dem Departement für Finanzen und Gemeinden
 in der Regel zwei Wochen, im Zusammenhang mit Botschaften vier Wochen einzuräumen.
+
+11
+
+710.110
 Art. 39
 Departemente
 1
@@ -598,10 +592,6 @@ f)
 führen ein Inventar der bedeutenden Vermögenswerte;
 g)
 erstellen und kontrollieren die Rechnungsbelege auf ihre materielle und rechnerische Richtigkeit.
-
-12
-
-710.110
 Art. 42
 Bewirtschaftung von Finanzanlagen und Schulden
 1
@@ -610,6 +600,9 @@ Die Regierung erlässt ein Reglement über die Tresorerie.
 Die Finanzverwaltung ist im Rahmen des Reglements zuständig für die umfassen de Verwaltung der Finanzanlagen, der liquiden Mittel und der Schulden. Sie stellt
 die ständige Zahlungsbereitschaft sicher.
 
+12
+
+710.110
 7. Ausgaben- und Einnahmenkompetenz
 Art. 43
 Gebundene Ausgaben
@@ -644,17 +637,11 @@ Verpflichtungen, die zur Schadenabwehr unerlässlich sind, können die Departeme
 ohne Betragslimite beschliessen. *
 3
 Die Dienststellen beschliessen Verpflichtungen bis 50 000 Franken pro Einheit. Sie
-sind ohne Betragslimiten zuständig für nachtragskreditbefreite Verpflichtungen
-gemäss Artikel 20 Absatz 3 Litera a und b des Finanzhaushaltsgesetzes. *
+sind ohne Betragslimiten zuständig für nachtragskreditbefreite Verpflichtungen gemäss Artikel 20 Absatz 3 Litera a und b des Finanzhaushaltsgesetzes. *
 4
 Ohne anderslautende Bestimmungen ab Stufe Departemente gelten die Kompetenzen gemäss Absatz 3 auch für Bilanzkonten. Für den Bau und Unterhalt der Strassen
 verdoppeln sich die Beträge.
-
-13
-
-710.110
 5
-
 Wird die ursprünglich genehmigte Verpflichtung um maximal zehn Prozent überschritten, bestimmt sich die Zuständigkeit zur Genehmigung der Zusatzverpflichtun gen nach den Absätzen 2 bis 4. Ansonsten sind die Gesamtaufwendungen inklusive
 der Zusatzverpflichtungen für die Bestimmung der Zuständigkeit massgebend.
 Art. 45
@@ -663,7 +650,11 @@ Geltungsbereich der Ausgabenkompetenzen
 Die Ausgabenkompetenzen gelten für:
 a)
 die Vergabe von Arbeiten;
+13
+
+710.110
 b)
+
 den Einkauf von Gütern, Waren und Dienstleistungen; den Kauf und Tausch
 von Liegenschaften im Verwaltungsvermögen sowie Dienstbarkeiten;
 c)
@@ -704,11 +695,7 @@ Abschreibung von Forderungen
 Bei einer erfolglosen Eintreibung einer Forderung ist nach Möglichkeit ein Verlustschein zu erwirken. Wenn die Eintreibung einer Forderung aufgrund vorliegender
 Unterlagen aussichtslos erscheint, kann der Ausstand administrativ abgeschrieben
 werden.
-14
-
-710.110
 2
-
 Über administrative Abschreibungen entscheiden im Einzelfall:
 a)
 bis 10 000 Franken die für das Inkasso zuständige Dienststelle;
@@ -716,6 +703,10 @@ b)
 in den übrigen Fällen das Departement für Finanzen und Gemeinden.
 3
 Für sämtliche Abschreibungen aufgrund von Verlustscheinen und von Forderungen, die in Haft umgewandelt werden, sind die mit dem Inkasso beauftragten Dienststellen zuständig. *
+
+14
+
+710.110
 Art. 49
 Berechtigte Personen *
 1
@@ -750,10 +741,6 @@ anzugeben. *
 Einnahmenbelege bedürfen grundsätzlich der Unterschrift einer anweisungsberechtigten Person. *
 3
 Der elektronische Beleg ist dem Beleg in Papierform gleichgestellt. *
-
-15
-
-710.110
 Art. 51
 Vorschuss- und Teilzahlungen
 1
@@ -762,6 +749,10 @@ Vorschusszahlungen sind nicht gestattet. Davon ausgenommen sind vertraglich vere
 Teilzahlungen können soweit geleistet werden, wie die Leistungen erbracht und
 nachgewiesen sind. Sie dürfen die voraussichtlichen Gesamtverpflichtungen des
 Kantons nicht übersteigen.
+
+15
+
+710.110
 Art. 52
 Aufbewahrungspflich
 1
@@ -825,6 +816,7 @@ Beschluss
 16.12.2014
 16.12.2014
 16.12.2014
+15.12.2015
 
 Inkrafttreten
 01.12.2012
@@ -854,6 +846,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+31.12.2015
 
 Element
 Erlass
@@ -883,6 +876,7 @@ Art. 50 Abs. 1
 Art. 50 Abs. 2
 Art. 50 Abs. 3
 Anhang 1
+Art. 19
 
 Änderung
 Erstfassung
@@ -912,6 +906,7 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+aufgehoben
 
 AGS Fundstelle
 2014-039
@@ -940,6 +935,7 @@ AGS Fundstelle
 2014-039
 2014-039
 2014-039
+2015-050
 
 17
 
@@ -950,6 +946,7 @@ Element
 Erlass
 Art. 7 Abs. 4
 Art. 8 Abs. 1
+Art. 19
 Art. 21 Abs. 3
 Art. 27 Abs. 1
 Art. 27 Abs. 1, c)
@@ -981,6 +978,7 @@ Beschluss
 25.09.2012
 16.12.2014
 16.12.2014
+15.12.2015
 16.12.2014
 16.12.2014
 16.12.2014
@@ -1010,6 +1008,7 @@ Inkrafttreten
 01.12.2012
 01.01.2015
 01.01.2015
+31.12.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1039,6 +1038,7 @@ Inkrafttreten
 Erstfassung
 aufgehoben
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1067,6 +1067,7 @@ Inhalt geändert
 AGS Fundstelle
 2014-039
 2014-039
+2015-050
 2014-039
 2014-039
 2014-039
