@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.100"
 title: "Raumplanungsgesetz für den Kanton Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/42283/it"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/42286/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7984"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sulla pianificazione territoriale del Cantone dei
 Grigioni (LPTC)
-del 6 dicembre 2004 (stato 1 gennaio 2007)
+del 6 dicembre 2004 (stato 31 dicembre 2015)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 80 della Costituzione cantonale2),
@@ -161,24 +161,22 @@ cantonale e vengano eseguiti sotto la guida di specialisti.
 Art. 11
 2. Calcolo
 1
-Sussidi a comuni e corporazioni regionali vengono versati sotto forma di sussidi di
-base e sussidi supplementari.
+Sussidi a comuni e regioni vengono versati sotto forma di sussidi di base e sussidi
+supplementari. *
 2
 I sussidi di base vengono commisurati alla capacità finanziaria dei comuni e delle
-corporazioni regionali ed al tipo di prestazione. I sussidi di base massimi alle spese
-computabili ammontano per:
+regioni ed al tipo di prestazione. I sussidi di base massimi alle spese computabili ammontano per: *
 1.
 comuni:
 a)
 basi, progetti al 40%
 b)
 pianificazioni al 30%
-2.
-corporazioni regionali:
+2. * regioni:
 a)
 basi, pianificazioni, progetti al 50%
 Se il bilancio cantonale lo richiede, il Governo può ridurre sussidi di base del 10 - 50
-percento.
+per cento.
 3
 Sussidi supplementari fino ad un massimo del 20 percento delle spese computabili
 vengono concessi, se i lavori sono di particolare importanza dal punto di vista della
@@ -1850,6 +1848,9 @@ Decisione
 31.08.2006
 31.08.2006
 31.08.2006
+13.01.2015
+13.01.2015
+13.01.2015
 
 42
 
@@ -1862,6 +1863,9 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2007
+31.12.2015
+31.12.2015
+31.12.2015
 
 Elemento
 atto normativo
@@ -1872,6 +1876,9 @@ Art. 100 cpv. 2
 Art. 101 cpv. 4
 Art. 102
 Art. 103 cpv. 1
+Art. 11 cpv. 1
+Art. 11 cpv. 2
+Art. 11 cpv. 2, 2.
 
 Cambiamento
 prima versione
@@ -1882,6 +1889,9 @@ modifica
 abrogazione
 revisione totale
 modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2006, 3322
@@ -1891,12 +1901,18 @@ Rimando AGS
 2006, 3323
 2006, 3323
 2006, 3323
+2015-005
+2015-005
+2015-005
 
 801.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 11 cpv. 1
+Art. 11 cpv. 2
+Art. 11 cpv. 2, 2.
 Art. 12 cpv. 4
 Art. 12 cpv. 5
 Art. 68 cpv. 2
@@ -1907,6 +1923,9 @@ Art. 103 cpv. 1
 
 Decisione
 06.12.2004
+13.01.2015
+13.01.2015
+13.01.2015
 31.08.2006
 31.08.2006
 31.08.2006
@@ -1917,6 +1936,9 @@ Decisione
 
 Entrata in vigore
 01.11.2005
+31.12.2015
+31.12.2015
+31.12.2015
 01.01.2007
 01.01.2007
 01.01.2007
@@ -1928,6 +1950,9 @@ Entrata in vigore
 Cambiamento
 prima versione
 modifica
+modifica
+modifica
+modifica
 introduzione
 modifica
 modifica
@@ -1936,6 +1961,9 @@ revisione totale
 modifica
 
 Rimando AGS
+2015-005
+2015-005
+2015-005
 2006, 3322
 2006, 3322
 2006, 3322
