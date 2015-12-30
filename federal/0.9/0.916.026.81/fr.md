@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)"
 lang: "fr"
-version: "2015-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20151217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20151217-fr-pdf-a.pdf"
+version: "2015-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20151231/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20151231-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification déposé par la Suisse le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 17 décembre 2015)
+(Etat le 31 décembre 2015)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse», et
@@ -497,9 +497,8 @@ vins aromatisés et boissons aromatisées
 relative aux produits agricoles et denrées alimentaires obtenus selon le mode de
 production biologique
 Appendice 1
-Liste des actes visés à l’art. 3 relatifs aux produits agricoles
-et denrées alimentaires obtenus selon le mode de production
-biologique
+Liste des actes visés à l’art. 3 relatifs aux produits agricoles et
+denrées alimentaires obtenus selon le mode de production biologique
 Appendice 2
 Modalités d’application
 relative à la reconnaissance des contrôles de conformité aux normes de commercialisation pour les fruits et légumes frais
@@ -13605,43 +13604,43 @@ Production agricole
 
 Appendice 181
 
-Liste des actes visés à l’art. 3 relatifs aux produits
-agricoles et denrées alimentaires obtenus selon le mode de
-production biologique
+Liste des actes visés à l’art. 3 relatifs aux produits agricoles
+et denrées alimentaires obtenus selon le mode de production
+biologique
 Dispositions réglementaires applicables dans l’Union européenne
 Règlement (CE) no 834/2007 du Conseil du 28 juin 2007 relatif à la production
 biologique et à l’étiquetage des produits biologiques et abrogeant le règlement
 (CEE) no 2092/91 (JO L 189 du 20.7.2007, p. 1), modifié en dernier lieu par le
-règlement (CE) no 967/2008 du Conseil du 29 septembre 2008 (JO L 264 du
-3.10.2008, p. 1)
+règlement (UE) no 517/2013 du Conseil du 13 mai 2013 (JO L 158 du 10.6.2013,
+p. 1),
 Règlement (CE) no 889/2008 de la Commission du 5 septembre 2008 portant modalités d’application du règlement (CE) no 834/2007 du Conseil relatif à la production
 biologique et à l’étiquetage des produits biologiques en ce qui concerne la production biologique, l’étiquetage et les contrôles (JO L 250 du 18.9.2008, p. 1), modifié
-en dernier lieu par le règlement (CE) no 426/2011 de la Commission du 2 mai 2011
-(JO L 113 du 13.05.2011, p. 1)
-Règlement (CE) no 1235/2008 de la Commission du 8 décembre 2008 portant
-modalités d’application du règlement (CE) no 834/2007 du Conseil en ce qui
-concerne le régime d’importation de produits biologiques en provenance des pays
-tiers (JO L 334 du 12.12.2008, p. 25), modifié en dernier lieu par le règlement (CE)
-no 590/2011 de la Commission du 20 juin 2011 (JO L 161 du 21.6.2011, p. 9).
+en dernier lieu par le règlement d’exécution (UE) no 1358/2014 de la Commission
+du 18 décembre 2014 (JO L 365 du 19.12.2014, p. 97),
+Règlement (CE) no 1235/2008 de la Commission du 8 décembre 2008 portant modalités d’application du règlement (CE) no 834/2007 du Conseil en ce qui concerne le
+régime d’importation de produits biologiques en provenance des pays tiers (JO L
+334 du 12.12.2008, p. 25), modifié en dernier lieu par le règlement d’exécution (UE)
+2015/131 de la Commission du 23 janvier 2015 (JO L 23 du 29.1.2015, p. 1).
 Dispositions applicables dans la Confédération suisse
 Ordonnance du 22 septembre 1997 sur l’agriculture biologique et la désignation des
-produits et des denrées alimentaires biologiques (ordonnance sur l’agriculture biologique), modifiée en dernier lieu le 27 octobre 2010 (RO 2010 5859)
-Ordonnance du DFE82 du 22 septembre 1997 sur l’agriculture biologique, modifiée
-en dernier lieu le 25 mai 2011 (RO 2011 2369).
+produits et des denrées alimentaires biologiques (Ordonnance sur l’agriculture
+biologique), modifiée en dernier lieu le 29 octobre 2014 (RO 2014 3969),
+Ordonnance du Département fédéral de l’économie, de la formation et de la recherche (DEFR) du 22 septembre 1997 sur l’agriculture biologique, modifiée en
+dernier lieu le 29 octobre 2014 (RO 2014 3979).
 Exclusion du régime d’équivalence
 Produits suisses à base de composants produits dans le cadre du système de conversion vers l’agriculture biologique
 Produits issus de la production caprine suisse lorsque les animaux bénéficient de la
 dérogation prévue à l’art. 39d de l’ordonnance sur l’agriculture biologique et la
-désignation des produits et des denrées alimentaires biologiques (RS 910.18).»
+désignation des produits et des denrées alimentaires biologiques82.
 
 81
 82
 
 218
 
-Nouvelle teneur selon l’art. 1 de la D n° 2/2001 du Comité mixte de l’agriculture du
-25 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 6535).
-Actuellement: DEFR (voir RO 2012 3631).
+Nouvelle teneur selon l’art. 1 de la D no 2/2015 du Comité mixte de l’agriculture du
+19 nov. 2015, en vigueur depuis le 31 déc. 2015 (RO 2016 911).
+RS 910.18
 
 Echanges de produits agricoles. Ac. avec la CE
 
@@ -13649,13 +13648,12 @@ Echanges de produits agricoles. Ac. avec la CE
 Appendice 283
 
 Modalités d’application
-Les règles d’étiquetage relatives aux aliments pour animaux biologiques en vigueur
-dans la législation de la Partie contractante importatrice s’appliquent aux importations de l’autre Partie.».
+Néant.
 
 83
 
-Nouvelle teneur selon l’art. 1 de la D n° 2/2011 du Comité mixte de l’agriculture du
-25 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 6535).
+Nouvelle teneur selon l’art. 1 de la D no 2/2015 du Comité mixte de l’agriculture du
+19 nov. 2015, en vigueur depuis le 31 déc. 2015 (RO 2016 911).
 
 219
 
@@ -14392,12 +14390,9 @@ Appendice 190
 Mesures de lutte/notification des maladies
 I.
 A.
-*
 
 Fièvre aphteuse
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -14434,10 +14429,13 @@ disposition de vaccin contre la fièvre
 aphteuse).
 
 90
+
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du
 17 déc. 2015, en vigueur depuis le 17 déc. 2015, avec effet depuis le 1er janv. 2015
 (RO 2016 819).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 233
 
@@ -14465,12 +14463,9 @@ tâches de ce laboratoire sont celles prévues par l’annexe XVI de la directiv
 
 II.
 A.
-*
 
 Peste porcine classique
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -14494,9 +14489,13 @@ l’animal), 73 et 74 (nettoyage, désinfection et désinfestation), 77 à 98
 (dispositions communes concernant
 les épizooties hautement contagieuses), 116 à 121 (constatation de
 la peste porcine lors de l’abattage,
-mesures spécifiques concernant la
+
+
 
 234
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -14506,6 +14505,7 @@ Union européenne
 
 Suisse
 
+mesures spécifiques concernant la
 lutte contre la peste porcine);
 3. Ordonnance du 28 juin 2000 sur
 l’organisation du Département
@@ -14539,7 +14539,6 @@ dispositions d’exécution de caractère technique en ce qui concerne le contr�
 chapitre IV de l’annexe de la décision 2002/106/CE de la Commission91.
 7. Le laboratoire commun de référence pour la peste porcine classique est: Institut
 für Virologie der Tierärztlichen Hochschule Hannover, 15 Bünteweg 17, 30559
-Hanovre, Allemagne. La Suisse prend en charge les frais qui lui sont imputables au
 91
 
 Décision 2002/106/CE de la Commission du 1er février 2002 portant approbation d’un
@@ -14553,17 +14552,15 @@ de la peste porcine classique (JO L 39 du 9.2.2002, p. 71).
 
 Production agricole
 
+Hanovre, Allemagne. La Suisse prend en charge les frais qui lui sont imputables au
 titre des opérations découlant de cette désignation. Les compétences et les tâches de
 ce laboratoire sont celles prévues par l’annexe IV de la directive 2001/89/CE.
 
 III.
 A.
-*
 
 Peste porcine africaine
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -14598,7 +14595,12 @@ art. 12 (laboratoire de référence);
 4. Ordonnance du 25 mai 2011 concernant l’élimination des sous-produits
 animaux (OESPA; RS 916.441.22).
 
+
+
 236
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -14627,12 +14629,9 @@ loi sur les épizooties.
 
 IV.
 A.
-*
 
 Peste équine
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -14652,12 +14651,15 @@ technique, collaboration internationale);
 27 juin 1995 (OFE; RS 916.401), et
 en particulier ses art. 2 (épizooties
 hautement contagieuses), 49 (manipulation de micro-organismes pathogènes pour l’animal), 73 et 74
-(nettoyage, désinfection et désinfestation), 77 à 98 (dispositions com-
+(nettoyage, désinfection et désinfestation), 77 à 98 (dispositions communes concernant les épizooties
 
 92
+
 
 Décision 2003/422/CE de la Commission du 26 mai 2003 portant approbation du manuel
 de diagnostic de la peste porcine africaine (JO L 143 du 11.6.2003, p. 35).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 237
 
@@ -14669,7 +14671,6 @@ Production agricole
 
 Suisse
 
-munes concernant les épizooties
 hautement contagieuses), 112 à 112f
 (mesures spécifiques concernant la
 lutte contre la peste équine);
@@ -14709,12 +14710,9 @@ Echanges de produits agricoles. Ac. avec la CE
 
 V.
 A.
-*
 
 Influenza aviaire
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -14757,6 +14755,10 @@ laboratoire sont celles prévues par l’annexe VII, point 2, de la directive 20
 2. En vertu de l’art. 97 de l’ordonnance sur les épizooties, la Suisse dispose d’un
 plan d’urgence publié sur le site internet de l’Office fédéral de la sécurité alimentaire
 et des affaires vétérinaires.
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 239
 
@@ -14770,12 +14772,9 @@ loi sur les épizooties.
 
 VI.
 A.
-*
 
 Maladie de Newcastle
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -14805,7 +14804,12 @@ art. 12 (laboratoire de référence);
 4. Ordonnance du 25 mai 2011 concernant l’élimination des sous-produits
 animaux (OESPA; RS 916.441.22).
 
+
+
 240
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -14831,13 +14835,12 @@ sur les épizooties.
 
 VII.
 A.
-*
+
+
 
 Maladies des poissons et des mollusques
-Législations*
+Législations
 
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
 Union européenne
 
 Suisse
@@ -14867,6 +14870,10 @@ pêche), 62 à 76 (mesures de lutte en
 général), 277 à 290 (mesures communes et spécifiques concernant les
 maladies des poissons, laboratoire
 de diagnostic).
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
 241
 
 0.916.026.81
@@ -14901,11 +14908,7 @@ loi sur les épizooties.
 
 VIII. Encéphalopathies spongiformes transmissibles
 A.
-Législations*
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 Union européenne
 
 Suisse
@@ -14921,6 +14924,8 @@ RS 455.1), et en particulier son
 art. 184 (procédés
 d’étourdissement);
 
+
+
 242
 
 2. Ordonnance du 18 avril 2007
@@ -14928,6 +14933,9 @@ concernant l’importation, le transit
 et l’exportation d’animaux et de
 produits animaux (OITE;
 RS 916.443.10);
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -15126,12 +15134,9 @@ matériels à risques spécifiés et les animaux morts à la ferme.
 
 IX.
 A.
-*
 
 Fièvre catarrhale du mouton
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -15159,6 +15164,8 @@ du mouton);
 
 94
 
+
+
 Règlement (CE) no 1069/2009 du Parlement européen et du Conseil du 21 octobre 2009
 établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés
 non destinés à la consommation humaine et abrogeant le règlement (CE) no 1774/2002
@@ -15169,6 +15176,8 @@ sanitaires applicables aux sous-produits animaux et produits dérivés non desti
 consommation humaine et portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués
 aux frontières en vertu de cette Directive (JO L 54 du 26.2.2011, p. 1).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 247
 
@@ -15211,23 +15220,22 @@ X.
 A.
 
 Zoonoses
-Législations*
+Législations
 
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
 Union européenne
 
-1.
+Suisse
 
-Règlement (CE) no 2160/2003 du
+1. Règlement (CE) no 2160/2003 du
 Parlement européen et du Conseil du
 17 novembre 2003 sur le contrôle
 des salmonelles et d’autres agents
 zoonotiques spécifiques présents
 dans la chaîne alimentaire (JO L 325
 du 12.12.2003, p. 1).
+
+1. Loi sur les épizooties du 1er juillet
+1966 (LFE; RS 916.40);
 
 2. Directive 2003/99/CE du Parlement
 européen et du Conseil du 17 novembre 2003 sur la surveillance des
@@ -15237,18 +15245,16 @@ du Conseil et abrogeant la directive
 92/117/CEE du Conseil (JO L 325
 du 12.12.2003, p. 31).
 
-Suisse
+3. Loi fédérale du 9 octobre 1992 sur
+les denrées alimentaires et les objets
+usuels (LDAl; RS 817.0);
 
-1. Loi sur les épizooties du 1er juillet
-1966 (LFE; RS 916.40);
 2. Ordonnance sur les épizooties du
 27 juin 1995 (OFE; RS 916.401), et
 en particulier ses art. 291a à 291e
 (disposition spéciales concernant les
 zoonoses);
-3. Loi fédérale du 9 octobre 1992 sur
-les denrées alimentaires et les objets
-usuels (LDAl; RS 817.0);
+
 4. Ordonnance du 23 novembre 2005
 sur les denrées alimentaires et les
 objets usuels (ODAlOUs;
@@ -15277,18 +15283,23 @@ Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
 3720 BA Bilthoven
 Pays-Bas
 
-–
+
 
-Laboratoire de référence de l’Union européenne pour le contrôle des biotoxines marines:
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
 249
 
 0.916.026.81
+–
 
 Production agricole
 
+Laboratoire de référence de l’Union européenne pour le contrôle des biotoxines marines:
 Agencia Española de Seguridad Alimentaria (AESA)
 36200 Vigo
 Espagne
+
 –
 
 Laboratoire de référence de l’Union européenne pour le contrôle des contaminations bactériologiques et virales des mollusques bivalves:
@@ -15337,18 +15348,18 @@ Istituto Superiore di Sanità (ISS)
 00161 Rome
 Italie
 
+250
+
+0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
+
 –
 
 Laboratoire de référence de l’Union européenne pour la résistance antimicrobienne:
 Danmarks Fødevareforskning (DFVF)
 1790 Copenhague V
 Danemark
-
-250
-
-0.916.026.81
-
-Echanges de produits agricoles. Ac. avec la CE
 
 2. La Suisse prend en charge les frais qui lui sont imputables au titre des opérations
 découlant de ces désignations. Les fonctions et les tâches de ces laboratoires sont
@@ -15365,12 +15376,9 @@ résistance antimicrobienne dans l’Union européenne.
 
 XI.
 A.
-*
 
 Autres maladies
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -15391,18 +15399,18 @@ mesures contre les épizooties hautement contagieuses) et 57 (dispositions d’e
 27 juin 1995 (OFE; RS 916.401), et
 en particulier ses art. 2 (épizooties
 hautement contagieuses), 49 (manipulation de micro-organismes pathogènes pour l’animal), 73 et 74
-(nettoyage, désinfection et désinfestation), 77 à 98 (dispositions communes concernant les épizooties
-hautement contagieuses), 104 à 105
-(mesures spécifiques concernant la
-lutte contre la maladie vésiculeuse
-du porc);
+(nettoyage, désinfection et désinfestation), 77 à 98 (dispositions com-
 
 95
+
+
 
 Règlement (CE) no 882/2004 du Parlement européen et du Conseil du 29 avr. 2004 relatif
 aux contrôles officiels effectués pour s’assurer de la conformité avec la législation sur les
 aliments pour animaux et les denrées alimentaires et avec les dispositions relatives à la
 santé animale et au bien-être des animaux (JO L 165 du 30.4.2004, p. 1).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 251
 
@@ -15414,6 +15422,11 @@ Production agricole
 
 Suisse
 
+munes concernant les épizooties
+hautement contagieuses), 104 à 105
+(mesures spécifiques concernant la
+lutte contre la maladie vésiculeuse
+du porc);
 3. Ordonnance du 28 juin 2000 sur
 l’organisation du Département fédéral de l’intérieur (Org DFI;
 RS 172.212.1), et en particulier son
@@ -15440,13 +15453,10 @@ loi sur les épizooties.
 
 XII.
 A.
-*
 
 Notification des maladies
-Législations*
+Législations
 
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
 Union européenne
 
 Suisse
@@ -15461,7 +15471,12 @@ la Communauté (JO L 378 du
 et obligation d’annoncer) et 57 (dispositions d’exécution de caractère
 technique, collaboration internationale);
 
+
+
 252
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -15497,12 +15512,9 @@ Appendice 296
 Santé animale: Echanges et mise sur le marché
 I.
 A.
-*
 
 Bovins et porcins
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -15535,12 +15547,15 @@ l’exportation d’animaux et de produits animaux (OITE;
 RS 916.443.10).
 
 96
+
 
 254
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du
 17 déc. 2015, en vigueur depuis le 17 déc. 2015, avec effet depuis le 1er janv. 2015
 (RO 2016 819).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 Echanges de produits agricoles. Ac. avec la CE
 
@@ -15804,7 +15819,8 @@ suivantes:
 
 II.
 A.
-*
+
+
 
 Les bovins:
 – sont identifiés à l’aide d’un système d’identification permanente permettant de retrouver leur mère et leur troupeau d’origine et de constater
@@ -15815,9 +15831,7 @@ d’investigation;
 – sont nés après le 1er juin 2001.›
 
 Ovins et caprins
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -15842,6 +15856,9 @@ ovine et caprine), 196 à 199 (agalaxie infectieuse), 217 à 221 (arthrite
 (brucellose du bélier), 301 (autorisation des unités d’élevage, des
 centres d’insémination et de stockage de semence, des unités de transfert d’embryons, les marchés et
 autres établissement ou manifestations semblables);
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 259
 
@@ -15876,12 +15893,9 @@ l’Union européenne et la Suisse sont accompagnés de certificats sanitaires c
 
 III.
 A.
-*
 
 Équidés
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -15901,7 +15915,12 @@ morve), 240 à 244 (métrite contagieuse équine);
 l’exportation d’animaux et de produits animaux (OITE;
 RS 916.443.10).
 
+
+
 260
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -15922,12 +15941,9 @@ loi sur les épizooties.
 
 IV.
 A.
-*
 
 Volailles et œufs à couver
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -15960,6 +15976,10 @@ l’agrément de ses établissements.
 Berne.
 3. A l’art. 8, par. 1, point a) i), de la directive 2009/158/CE, la condition de séjour
 pour les œufs avant expédition est applicable mutatis mutandis à la Suisse.
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 261
 
@@ -16003,12 +16023,9 @@ Echanges de produits agricoles. Ac. avec la CE
 
 V.
 A.
-*
 
 Animaux et produits d’aquaculture
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -16058,13 +16075,18 @@ et à Bonamia ostreae.
 aquatiques ornementaux, d’animaux d’aquaculture destinés à l’élevage, y compris
 dans les zones de reparcage, des pêcheries récréatives avec repeuplement et des
 installations ouvertes détenant des espèces d’ornement, ainsi qu’au repeuplement et
-d’animaux d’aquaculture et de produits animaux destinés à la consommation
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
 263
 
 0.916.026.81
 
 Production agricole
 
+d’animaux d’aquaculture et de produits animaux destinés à la consommation
 humaine sont fixées aux art. 4 à 9 du règlement (CE) no 1251/2008 de la Commission100.
 4. La mise en œuvre des contrôles sur place relève du Comité mixte vétérinaire,
 conformément notamment à l’art. 58 de la directive 2006/88/CE et à l’art. 57 de la
@@ -16072,12 +16094,9 @@ loi sur les épizooties.
 
 VI.
 A.
-*
 
 Embryons bovins
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -16113,11 +16132,15 @@ l’Union européenne et la Suisse sont accompagnés de certificats sanitaires c
 
 100
 
+
+
 264
 
 Règlement (CE) no 1251/2008 de la Commission du 12 décembre 2008 portant application de la directive 2006/88/CE du Conseil en ce qui concerne les conditions et les exigences de certification applicables à la mise sur le marché et à l’importation dans la
 Communauté d’animaux d’aquaculture et de produits issus de ces animaux et établissant
 une liste des espèces vectrices (JO L 337 du 16.12.2008, p. 41).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -16125,13 +16148,10 @@ Echanges de produits agricoles. Ac. avec la CE
 
 VII.
 A.
-*
 
 Sperme bovin
-Législations*
+Législations
 
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
 Union européenne
 
 Suisse
@@ -16167,6 +16187,11 @@ loi sur les épizooties.
 européenne et la Suisse est accompagné de certificats sanitaires conformes au
 modèle figurant à l’annexe D de la directive 88/407/CEE.
 
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
 265
 
 0.916.026.81
@@ -16175,11 +16200,7 @@ Production agricole
 
 VIII. Sperme porcin
 A.
-Législations*
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 Union européenne
 
 Suisse
@@ -16213,7 +16234,12 @@ loi sur les épizooties.
 3. Le sperme porcin faisant l’objet d’échanges entre les États membres de l’Union
 européenne et la Suisse est accompagné de certificats sanitaires conformes au modèle figurant à l’annexe D de la directive 90/429/CEE.
 
+
+
 266
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -16221,12 +16247,9 @@ Echanges de produits agricoles. Ac. avec la CE
 
 IX.
 A.
-*
 
 Autres espèces
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -16247,9 +16270,7 @@ spécifiques visées à l’annexe A section I de la directive 90/425/CEE
 épizooties (OFE; RS 916.401), et en
 particulier ses art. 51 à 55a (insémination artificielle) et 56 à 58a (transfert d’embryons);
 
-2.
-
-Règlement (UE) no 576/2013 du
+2. Règlement (UE) no 576/2013 du
 Parlement européen et du Conseil du
 12 juin 2013 relatif aux mouvements
 non commerciaux d’animaux de
@@ -16282,13 +16303,18 @@ et la Suisse sont accompagnés de certificats sanitaires conformes au modèle fi
 l’attestation figurant à l’art. 6, par. A, point 1 e), de la directive 92/65/CEE.
 4. Les lagomorphes faisant l’objet d’échanges entre les États membres de l’Union
 européenne et la Suisse sont accompagnés de certificats sanitaires conformes au
-modèle figurant à la première partie de l’annexe E de la directive 92/65/CEE, éven267
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
+267
 
 0.916.026.81
 
 Production agricole
 
-tuellement complétés par l’attestation figurant à l’art. 9, par. 2, deuxième alinéa, de
+modèle figurant à la première partie de l’annexe E de la directive 92/65/CEE, éventuellement complétés par l’attestation figurant à l’art. 9, par. 2, deuxième alinéa, de
 la directive 92/65/CEE.
 Cette attestation peut être adaptée par les autorités suisses afin de reprendre in extenso les exigences de l’art. 9 de la directive 92/65/CEE.
 5. L’information prévue à l’art. 9, par. 2, troisième alinéa, de la directive 92/65/CEE
@@ -16316,7 +16342,6 @@ l’annexe E de la directive 92/65/CEE.
 12. Les animaux, spermes, embryons et ovules provenant d’organismes, d’instituts
 ou de centres agréés conformément à l’annexe C de la directive 92/65/CEE faisant
 l’objet d’échanges entre les États membres de l’Union européenne et la Suisse sont
-
 101
 
 Règlement d’exécution (UE) no 577/2013 de la Commission du 28 juin 2013 concernant
@@ -16343,12 +16368,9 @@ prévue au par. 2 dudit article est effectuée au sein du Comité mixte vétéri
 
 X.
 A.
-*
 
 Mouvements non commerciaux des animaux de compagnie
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -16384,6 +16406,11 @@ l’égard des mouvements non commerciaux d’animaux de compagnie à destinatio
 de la Suisse, depuis un État membre de l’Union européenne s’effectuent selon les
 modalités de l’art. 33 du règlement (UE) no 576/2013.
 
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
 269
 
 0.916.026.81
@@ -16395,14 +16422,9 @@ Appendice 3103
 Importation d’animaux vivants, de leur sperme, ovules
 etembryons des pays tiers
 I.
-*
-
 A.
 
-Union européenne – Législation*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
-
+Union européenne – Législation
 Ongulés, à l’exception des équidés
 
 Directive 2004/68/CE du Conseil du 26 avril 2004 établissant les règles de police
@@ -16433,19 +16455,7 @@ police sanitaire applicables aux animaux et aux produits d’aquaculture, et rel
 la prévention de certaines maladies chez les animaux aquatiques et aux mesures de
 lutte contre ces maladies (JO L 328 du 24.11.2006, p. 14).
 
-103
-
-270
-
-Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du
-17 déc. 2015, en vigueur depuis le 17 déc. 2015, avec effet depuis le 1er janv. 2015
-(RO 2016 819).
-
-Echanges de produits agricoles. Ac. avec la CE
-
 E.
-
-0.916.026.81
 
 Embryons bovins
 
@@ -16453,8 +16463,22 @@ Directive 89/556/CEE du Conseil du 25 septembre 1989 fixant les conditions de
 police sanitaire régissant les échanges intracommunautaires et les importations en
 provenance des pays tiers d’embryons d’animaux domestiques de l’espèce bovine
 (JO L 302 du 19.10.1989, p. 1).
+103
+
+
+270
+
+Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du
+17 déc. 2015, en vigueur depuis le 17 déc. 2015, avec effet depuis le 1er janv. 2015
+(RO 2016 819).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
+Echanges de produits agricoles. Ac. avec la CE
 
 F.
+
+0.916.026.81
 
 Sperme bovin
 
@@ -16493,21 +16517,24 @@ animaux vivants et leurs produits et abrogeant les Directives 85/358/CEE et
 86/469/CEE et les Décisions 89/187/CEE et 91/664/CEE (JO L 125 du 23.5.1996,
 p. 10).
 
+II.
+
+Suisse – Législation
+
+1. Loi du 1er juillet 1966 sur les épizooties (LFE; RS 916.40).
+2. Ordonnance du 27 juin 1995 sur les épizooties (OFE; RS 916.401).
+
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
 271
 
 0.916.026.81
 
-II.
-*
-
 Production agricole
 
-Suisse – Législation*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
-
-1. Loi du 1er juillet 1966 sur les épizooties (LFE; RS 916.40).
-2. Ordonnance du 27 juin 1995 sur les épizooties (OFE; RS 916.401).
 3. Ordonnance du 18 avril 2007 concernant l’importation, le transit et l’exportation
 d’animaux et de produits animaux (OITE; RS 916.443.10).
 4. Ordonnance du 18 avril 2007 concernant l’importation et le transit d’animaux par
@@ -16554,11 +16581,8 @@ Appendice 4104
 
 Zootechnie, y compris importations des pays tiers
 A.
-*
 
-Législations*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 
 Union européenne
 
@@ -16594,10 +16618,13 @@ des espèces ovine et caprine reproducteurs de race pure (JO L 153 du
 6.6.1989, p. 30).
 
 104
+
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du
 17 déc. 2015, en vigueur depuis le 17 déc. 2015, avec effet depuis le 1er janv. 2015
 (RO 2016 819).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 273
 
@@ -16677,11 +16704,7 @@ Animaux vivants, sperme, ovules et embryons:
 Contrôles aux frontières et redevances
 Chapitre I Dispositions générales – Système TRACES
 A.
-Législations*
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 Union européenne
 
 Suisse
@@ -16714,12 +16737,15 @@ concernant l’importation, le transit
 et l’exportation d’animaux de compagnie (OITE-AC; RS 916.443.14).
 
 105
+
 
 276
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du
 17 déc. 2015, en vigueur depuis le 17 déc. 2015, avec effet depuis le 1er janv. 2015
 (RO 2016 819).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -16738,12 +16764,7 @@ Chapitre II
 Contrôles vétérinaires et zootechniques applicables dans les échanges
 entre les États membres de l’Union européenne et la Suisse
 A.
-Législations*
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
-
+Législations
 Les contrôles vétérinaires et zootechniques applicables dans les échanges entre les
 États membres de l’Union européenne et la Suisse sont effectués conformément aux
 actes suivants:
@@ -16783,6 +16804,11 @@ concernant les émoluments perçus
 par l’Office fédéral de la sécurité
 alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l’OSAV; RS 916.472).
 
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
 277
 
 0.916.026.81
@@ -16802,10 +16828,8 @@ La mise en œuvre des dispositions prévues aux art. 10, 11 et 16 de la directiv
 vétérinaire.
 
 C.
-
 Modalités particulières d’applicationpour les animaux destinés
 au pacage frontalier
-
 1. Définitions
 Pacage: action de transhumer vers une zone frontalière limitée à 10 km lors de
 l’expédition d’animaux vers un État membre de l’Union européenne ou vers la
@@ -17269,12 +17293,7 @@ Chapitre IV
 Contrôles vétérinaires applicables pour les importations en provenance
 des pays tiers
 A.
-Législations*
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
-
+Législations
 Les contrôles relatifs aux importations des pays tiers sont effectués conformément
 aux actes suivants:
 Union européenne
@@ -17338,6 +17357,11 @@ médicaments vétérinaires (OMédV;
 β-agonistes dans les spéculations
 RS 812.212.27).
 animales et abrogeant les directives
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
 285
 
 0.916.026.81
@@ -17457,12 +17481,7 @@ Chapitre V Dispositions spécifiques
 1.
 Identification du bétail
 A.
-Législations*
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
-
+Législations
 Les contrôles relatifs aux importations des pays tiers sont effectués conformément
 aux actes suivants:
 Union européenne
@@ -17507,20 +17526,22 @@ et à l’art. 57 de la loi sur les épizooties ainsi que de l’art. 1 de l’o
 du 23 octobre 2013 sur la coordination des contrôles dans les exploitations
 agricoles (OCCEA, RS 910.15).
 
-2.
-A.
-*
+
 
 288
 
-Protection des animaux
-Législations*
 Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
 acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
 Echanges de produits agricoles. Ac. avec la CE
+
+2.
+A.
+
+Protection des animaux
+Législations
 
 Union européenne
 
@@ -17549,7 +17570,7 @@ directive 91/628/CEE (JO L 174 du
 
 B.
 
-3.
+
 
 2. Ordonnance du 23 avril 2008 sur la
 protection des animaux (OPAn;
@@ -17589,17 +17610,21 @@ par la Suisse de bovins, de moutons, de chèvres et de porcs, de chevaux
 d’abattage et de volailles d’abattage n’est admis que par le rail ou par avion.
 Cette question sera examinée par le Comité mixte vétérinaire.
 
-Redevances
-
-1. Aucune redevance n’est perçue pour les contrôles vétérinaires des échanges entre
-les États membres de l’Union européenne et la Suisse.
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 289
 
 0.916.026.81
 
+3.
+
 Production agricole
 
+Redevances
+
+1. Aucune redevance n’est perçue pour les contrôles vétérinaires des échanges entre
+les États membres de l’Union européenne et la Suisse.
 2. Pour les contrôles vétérinaires des importations des pays tiers, les autorités
 suisses s’engagent à percevoir les redevances liées aux contrôles officiels prévues
 par le règlement (CE) no 882/2004 du Parlement européen et du Conseil.
@@ -18663,11 +18688,7 @@ Appendice 10112
 Produits animaux: contrôles aux frontières et redevances
 Chapitre I Dispositions générales
 A.
-Législations*
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Législations
 Union européenne
 
 Suisse
@@ -18712,12 +18733,15 @@ Modalités d’application
 et des affaires vétérinaires, intègre la Suisse au système informatique TRACES,
 conformément à la décision 2004/292/CE de la Commission.
 112
+
 
 312
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2015 du Comité mixte vétérinaire du
 17 déc. 2015, en vigueur depuis le 17 déc. 2015, avec effet depuis le 1er janv. 2015
 (RO 2016 819).
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 0.916.026.81
 
@@ -18740,12 +18764,7 @@ Chapitre II
 Contrôles vétérinaires applicables dans les échanges entre les États
 membres de l’Union européenne et la Suisse
 A.
-Législations*
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
-
+Législations
 Les contrôles vétérinaires applicables dans les échanges entre les États membres de
 l’Union européenne et la Suisse sont effectués conformément aux dispositions visées
 ci-après:
@@ -18770,6 +18789,7 @@ les échanges intracommunautaires
 dans la perspective de la réalisation
 du marché intérieur (JO L 395 du
 30.12.1989, p. 13);
+
 
 2. Ordonnance du 18 avril 2007 concernant l’importation, le transit et
 l’exportation d’animaux et de produits animaux (OITE;
@@ -18778,14 +18798,19 @@ RS 916.443.10);
 produits animaux par voie aérienne
 en provenance de pays tiers
 (OITPA; RS 916.443.13);
-4. Ordonnance du DFI du 16 mai 2007
-sur le contrôle de l’importation et du
-transit d’animaux et de produits
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
+
 313
 
 0.916.026.81
 
+Production agricole
+
 Union européenne
+
+Suisse
 
 3. Directive 2002/99/CE du Conseil du
 16 décembre 2002 fixant les règles
@@ -18793,12 +18818,9 @@ de police sanitaire régissant la production, la transformation, la distribution
 d’origine animale destinés à la consommation humaine (JO L 18 du
 23.1.2003, p. 11);
 
-B.
-
-Production agricole
-
-Suisse
-
+4. Ordonnance du DFI du 16 mai 2007
+sur le contrôle de l’importation et du
+transit d’animaux et de produits
 animaux (Ordonnance sur les contrôles OITE; RS 916.443.106);
 5. Ordonnance du 28 novembre 2014
 concernant l’importation, le transit
@@ -18807,6 +18829,8 @@ et l’exportation d’animaux de compagnie (OITE-AC; RS 916.443.14);
 concernant les émoluments perçus
 par l’Office fédéral de la sécurité
 alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l’OSAV; RS 916.472).
+
+B.
 
 Modalités d’application
 
@@ -18828,19 +18852,14 @@ Chapitre III
 Contrôles vétérinaires applicables pour les importations en provenance
 des pays tiers
 A.
-Législations*
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié en dernier lieu.
-
+Législations
 Les contrôles relatifs aux importations des pays tiers sont effectués conformément
 aux dispositions ci-après:
 Union européenne
 
-1.
+Suisse
 
-Règlement (CE) no 136/2004 de la
+1. Règlement (CE) no 136/2004 de la
 Commission du 22 janvier 2004
 fixant les procédures des contrôles
 vétérinaires aux postes d’inspection
@@ -18849,16 +18868,27 @@ de l’importation des produits en
 provenance des pays tiers (JO L 21
 du 28.1.2004, p. 11);
 
+1. Loi du 1er juillet 1966 sur les épizooties (LFE; RS 916.40), et en particulier son art. 57;
+
 2. Règlement (CE) no 206/2009 de la
 Commission du 5 mars 2009 concernant l’introduction dans la Communauté de colis personnels de produits d’origine animale et modifiant
 le règlement (CE) no 136/2004 (JO
 L 77 du 24.3.2009, p. 1);
-3. Règlement (CE) no 854/2004 du
+
+3. Ordonnance du 27 août 2008 concernant l’importation et le transit de
+produits animaux par voie aérienne
+en provenance de pays tiers
+(OITPA; RS 916.443.13);
+
+3.
+
+Règlement (CE) no 854/2004 du
 Parlement européen et du Conseil du
 29 avril 2004 fixant les règles spécifiques d’organisation des contrôles
 officiels concernant les produits
 d’origine animale destinés à la consommation humaine (JO L 139 du
 30.4.2004, p. 206);
+
 4. Règlement (CE) no 882/2004 du
 Parlement européen et du Conseil du
 29 avril 2004 relatif aux contrôles
@@ -18868,17 +18898,12 @@ les aliments pour animaux et les
 denrées alimentaires et avec les dispositions relatives à la santé animale
 et au bien-être des animaux (JO
 L 165 du 30.4.2004, p. 1);
+
 
-Suisse
-
-1. Loi du 1er juillet 1966 sur les épizooties (LFE; RS 916.40), et en particulier son art. 57;
 2. Ordonnance du 18 avril 2007 concernant l’importation, le transit et
 l’exportation d’animaux et de produits animaux (OITE;
 RS 916.443.10).
-3. Ordonnance du 27 août 2008 concernant l’importation et le transit de
-produits animaux par voie aérienne
-en provenance de pays tiers
-(OITPA; RS 916.443.13);
+
 4. Ordonnance du DFI du 16 mai 2007
 sur le contrôle de l’importation et du
 transit d’animaux et de produits
@@ -18891,6 +18916,9 @@ concernant les émoluments perçus
 par l’Office fédéral de la sécurité
 alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l’OSAV; RS 916.472);
 7. Loi du 9 octobre 1992 sur les denrées alimentaires (LDAl; RS 817.0);
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 315
 
@@ -19045,28 +19073,26 @@ Chapitre V
 Conditions sanitaires et conditions de contrôle des importations
 des pays tiers
 1.
-Union européenne – Législation*
-*
-
+Union européenne – Législation
 A.
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
-
 Règles de santé publique
-
 1. Directive 2009/32/CE du Parlement européen et du Conseil du 23 avril 2009
 relative au rapprochement des législations des États membres concernant les solvants d’extraction utilisés dans la fabrication des denrées alimentaires et de leurs
 ingrédients (JO L 141 du 6.6.2009, p. 3).
 2. Règlement (CE) no 1334/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif aux arômes et à certains ingrédients alimentaires possédant des
 propriétés aromatisantes qui sont destinés à être utilisés dans et sur les denrées
+alimentaires et modifiant le règlement (CEE) no 1601/91 du Conseil, les règlements
+
+
 318
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
 
-alimentaires et modifiant le règlement (CEE) no 1601/91 du Conseil, les règlements
 (CE) no 2232/96 et (CE) no 110/2008 et la directive 2000/13/CE (JO L 354 du
 31.12.2008, p. 34).
 3. Règlement (CE) no 470/2009 du Parlement Européen et du Conseil du 6 mai
@@ -19177,11 +19203,8 @@ la prévention de certaines maladies chez les animaux aquatiques et aux mesures 
 lutte contre ces maladies (JO L 328 du 24.11.2006, p. 14).
 
 C.
-*
 
-Autres mesures spécifiques*
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Autres mesures spécifiques
 
 1. Accord intérimaire de commerce et d’union douanière entre la Communauté
 économique européenne et la République de Saint-Marin – Déclaration commune –
@@ -19192,6 +19215,10 @@ Communautés européennes, leurs États membres et la République d’Autriche, 
 République de Finlande, la République d’Islande, la principauté de Liechtenstein, le
 Royaume de Norvège, le Royaume de Suède et la Confédération suisse (JO L 1 du
 3.1.1994, p. 1).
+
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 321
 
@@ -19230,12 +19257,7 @@ République du Chili, d’autre part (JO L 352 du 30.12.2002, p. 1).
 
 2.
 
-Suisse – Législation*
-
-*
-
-Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte tel que modifié avant le 31 décembre 2014.
+Suisse – Législation
 
 A.
 
@@ -19246,7 +19268,12 @@ B.
 Ordonnance du 27 août 2008 concernant l’importation et le transit de produits animaux par voie aérienne en provenance de pays tiers (OITPA;
 RS 916.443.13).
 
+
+
 322
+
+Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
+acte tel que modifié avant le 31 décembre 2014.
 
 Echanges de produits agricoles. Ac. avec la CE
 
