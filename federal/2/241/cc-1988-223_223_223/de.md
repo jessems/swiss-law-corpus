@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20140701-de-pdf-a.pdf"
+version: "2015-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20151231-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ gegen den unlauteren Wettbewerb
 241
 
 (UWG)
-vom 19. Dezember 1986 (Stand am 1. Juli 2014)
+vom 19. Dezember 1986 (Stand am 31. Dezember 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 96, 97 Absätze 1 und 2 und 122 Absatz 1
@@ -100,20 +100,22 @@ den Kunden durch besonders aggressive Verkaufsmethoden in seiner Entscheidungsfr
 i.
 
 die Beschaffenheit, die Menge, den Verwendungszweck, den Nutzen oder
-die Gefährlichkeit von Waren, Werken oder Leistungen verschleiert und dadurch den Kunden täuscht;
+die Gefährlichkeit von Waren, Werken oder Leistungen verschleiert und
+dadurch den Kunden täuscht;
 
 k.5 es bei öffentlichen Auskündigungen über einen Konsumkredit unterlässt,
 seine Firma eindeutig zu bezeichnen oder den Nettobetrag des Kredits, die
 Gesamtkosten des Kredits und den effektiven Jahreszins deutlich anzugeben;
 l.6
 
-4
+es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben;
+
+m.7 im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollstän4
 5
 6
+7
 
 2
-
-es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben;
 
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Nov. 1995
 (AS 1995 4086; BBl 1994 III 442).
@@ -121,12 +123,14 @@ Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkr
 in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 Fassung gemäss Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit,
 in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
+Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum
+Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
 
 Gegen den unlauteren Wettbewerb. BG
 
 241
 
-m.7 im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis,
+dige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis,
 die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der
 Restschuld enthalten;
 n.8 es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder
@@ -148,19 +152,21 @@ Folgendes hinzuweisen:
 spätesten Zeitpunkt der Publikation;
 q.11 für Eintragungen in Verzeichnisse jeglicher Art oder für Anzeigenaufträge
 Rechnungen verschickt, ohne vorgängig einen entsprechenden Auftrag erhalten zu haben;
-
-7
+r.12 jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht stellt, die für diesen hauptsächlich durch die Anwerbung weiterer Personen einen Vorteil bedeuten und
+weniger durch den Verkauf oder Verbrauch von Waren oder Leistungen
+(Schneeball-, Lawinen- oder Pyramidensystem);
 8
 9
 10
 11
+12
 
-Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum
-Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
 Eingefügt durch Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit,
 in Kraft seit 1. Jan. 2003 (AS 2002 3846; BBl 1999 3155).
 Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2006, in Kraft seit 1. April 2007
 (AS 2007 921; BBl 2003 7951).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
+(AS 2011 4909; BBl 2009 6151).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
@@ -172,9 +178,6 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 
 Unlauterer Wettbewerb
 
-r.12 jemandem die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht stellt, die für diesen hauptsächlich durch die Anwerbung weiterer Personen einen Vorteil bedeuten und
-weniger durch den Verkauf oder Verbrauch von Waren oder Leistungen
-(Schneeball-, Lawinen- oder Pyramidensystem);
 s.13 Waren, Werke oder Leistungen im elektronischen Geschäftsverkehr anbietet
 und es dabei unterlässt:
 1. klare und vollständige Angaben über seine Identität und seine Kontaktadresse einschliesslich derjenigen der elektronischen Post zu machen,
@@ -205,15 +208,19 @@ Abnehmer zum Vertragsbruch verleitet, um selber mit ihnen einen Vertrag
 abschliessen zu können;
 
 b.17 …
+c.
 
-12
 13
 14
 15
 16
+17
 
 4
 
+Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur
+Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
+
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
@@ -222,17 +229,13 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
-(AS 2011 4909; BBl 2009 6151).
+Aufgehoben durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
+mit Wirkung seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
 
 Gegen den unlauteren Wettbewerb. BG
 
-c.
-
 241
-
-Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur
-Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
 
 d.18 einen Konsumenten, der einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, um selber mit ihm einen solchen Vertrag
 abzuschliessen.
@@ -250,11 +253,8 @@ dessen dienstlicher oder geschäftlicher Tätigkeit für eine pflichtwidrige ode
 eine im Ermessen stehende Handlung oder Unterlassung zu dessen Gunsten
 oder zu Gunsten eines Dritten einen nicht gebührenden Vorteil anbietet, verspricht oder gewährt;
 
-b.
-
-als Arbeitnehmer, als Gesellschafter, als Beauftragter oder als andere Hilfsperson eines Dritten im privaten Sektor im Zusammenhang mit seiner dienstlichen oder geschäftlichen Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung für sich oder einen Dritten
+b.20 als Arbeitnehmer, als Gesellschafter, als Beauftragter oder als andere Hilfsperson eines Dritten im privaten Sektor im Zusammenhang mit seiner dienstlichen oder geschäftlichen Tätigkeit für eine pflichtwidrige oder eine im Ermessen stehende Handlung oder Unterlassung für sich oder einen Dritten
 einen nicht gebührenden Vorteil fordert, sich versprechen lässt oder annimmt.
-
 2 Keine nicht gebührenden Vorteile sind vertraglich vom Dritten genehmigte sowie
 
 geringfügige, sozial übliche Vorteile.
@@ -263,12 +263,6 @@ Art. 5
 Verwertung fremder Leistung
 
 Unlauter handelt insbesondere, wer:
-
-17
-
-18
-19
-
 a.
 
 ein ihm anvertrautes Arbeitsergebnis wie Offerten, Berechnungen oder Pläne
@@ -286,21 +280,6 @@ das marktreife Arbeitsergebnis eines andern ohne angemessenen eigenen
 Aufwand durch technische Reproduktionsverfahren als solches übernimmt
 und verwertet.
 
-Aufgehoben durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
-Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über
-Korruption, mit Wirkung seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
-Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum
-Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
-Eingefügt durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
-Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
-in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
-
-5
-
-241
-
-Unlauterer Wettbewerb
-
 Art. 6
 
 Verletzung von Fabrikations- und Geschäftsgeheimnissen
@@ -308,13 +287,32 @@ Verletzung von Fabrikations- und Geschäftsgeheimnissen
 Unlauter handelt insbesondere, wer Fabrikations- oder Geschäftsgeheimnisse, die er
 ausgekundschaftet oder sonst wie unrechtmässig erfahren hat, verwertet oder andern
 mitteilt.
+18
+19
+
+20
+
+Fassung gemäss Ziff. II des BG vom 13. Dez. 2013 (Aufhebung der Bestimmungen zum
+Vorauszahlungsvertrag), in Kraft seit 1. Juli 2014 (AS 2014 869; BBl 2013 4631 5793).
+Eingefügt durch Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
+in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
+Die Berichtigung der RedK der BVers vom 10. Dez. 2015, veröffentlicht am
+31. Dez. 2015, betrifft nur den italienischen Text (AS 2015 5999).
+
+5
+
+241
+
+Unlauterer Wettbewerb
+
 Art. 7
 
 Nichteinhaltung von Arbeitsbedingungen
 
 Unlauter handelt insbesondere, wer Arbeitsbedingungen nicht einhält, die durch
 Rechtssatz oder Vertrag auch dem Mitbewerber auferlegt, oder berufs- oder ortsüblich sind.
-Art. 820
+Art. 821
 
 Verwendung missbräuchlicher Geschäftsbedingungen
 
@@ -323,10 +321,10 @@ die in Treu und Glauben verletzender Weise zum Nachteil der Konsumentinnen und
 Konsumenten ein erhebliches und ungerechtfertigtes Missverhältnis zwischen den
 vertraglichen Rechten und den vertraglichen Pflichten vorsehen.
 
-2. Abschnitt: Prozessrechtliche Bestimmungen21
+2. Abschnitt: Prozessrechtliche Bestimmungen22
 Art. 9
 
-Klageberechtigung22
+Klageberechtigung23
 
 1 Wer durch unlauteren Wettbewerb in seiner Kundschaft, seinem Kredit oder beruf-
 
@@ -347,14 +345,24 @@ die Widerrechtlichkeit einer Verletzung festzustellen, wenn sich diese weiterhin
 2 Er kann insbesondere verlangen, dass eine Berichtigung oder das Urteil Dritten
 
 mitgeteilt oder veröffentlicht wird.
-3 Er kann ausserdem nach Massgabe des Obligationenrechts23 auf Schadenersatz und
+3 Er kann ausserdem nach Massgabe des Obligationenrechts24 auf Schadenersatz und
 
 Genugtuung sowie auf Herausgabe eines Gewinnes entsprechend den Bestimmungen über die Geschäftsführung ohne Auftrag klagen.
+Art. 10
 
-20
+Klageberechtigung von Kunden und Organisationen sowie
+des Bundes25
+
+1 Die Klagen gemäss Artikel 9 stehen ebenso den Kunden zu, die durch unlauteren
+
+Wettbewerb in ihren wirtschaftlichen Interessen bedroht oder verletzt sind.
+2 Ferner können nach Artikel 9 Absätze 1 und 2 klagen:
+
 21
 22
 23
+24
+25
 
 6
 
@@ -365,20 +373,12 @@ Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in
 Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 SR 220
+Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in
+Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 Gegen den unlauteren Wettbewerb. BG
 
-Art. 10
-
 241
-
-Klageberechtigung von Kunden und Organisationen sowie
-des Bundes24
-
-1 Die Klagen gemäss Artikel 9 stehen ebenso den Kunden zu, die durch unlauteren
-
-Wettbewerb in ihren wirtschaftlichen Interessen bedroht oder verletzt sind.
-2 Ferner können nach Artikel 9 Absätze 1 und 2 klagen:
 
 a.
 
@@ -390,7 +390,7 @@ b.
 Organisationen von gesamtschweizerischer oder regionaler Bedeutung, die
 sich statutengemäss dem Konsumentenschutz widmen;
 
-c.25 …
+c.26 …
 3 Nach Artikel 9 Absätze 1 und 2 kann auch der Bund klagen, wenn er es zum
 
 Schutz des öffentlichen Interesses als nötig erachtet, namentlich wenn:
@@ -402,16 +402,16 @@ sind; oder
 b.
 
 die Interessen mehrerer Personen oder einer Gruppe von Angehörigen einer
-Branche oder andere Kollektivinteressen bedroht oder verletzt sind.26
+Branche oder andere Kollektivinteressen bedroht oder verletzt sind.27
 
 4 Sofern der Schutz des öffentlichen Interesses es erfordert, kann der Bundesrat unter
 
 Nennung der entsprechenden Firmen die Öffentlichkeit über unlautere Verhaltensweisen informieren. Bei Wegfall des öffentlichen Interesses werden entsprechende
-Publikationen gelöscht.27
+Publikationen gelöscht.28
 5 Bei Klagen des Bundes ist dieses Gesetz im Sinne von Artikel 18 des Bundes-
 
-gesetzes vom 18. Dezember 198728 über das internationale Privatrecht zwingend
-anzuwenden.29
+gesetzes vom 18. Dezember 198729 über das internationale Privatrecht zwingend
+anzuwenden.30
 Art. 11
 
 Klagen gegen den Geschäftsherrn
@@ -419,17 +419,22 @@ Klagen gegen den Geschäftsherrn
 Ist der unlautere Wettbewerb von Arbeitnehmern oder anderen Hilfspersonen bei
 dienstlichen oder geschäftlichen Verrichtungen begangen worden, so kann auch
 gegen den Geschäftsherrn nach Artikel 9 Absätze 1 und 2 geklagt werden.
+Art. 12 und 1331
+Art. 13a32
 
-24
-25
+Beweislastumkehr
 
-26
+1 Der Richter kann vom Werbenden den Beweis für die Richtigkeit von in der Wer-
+
+bung enthaltenen Tatsachenbehauptungen verlangen, wenn dies unter Berücksichti26
+
 27
 28
 29
+30
+31
+32
 
-Fassung gemäss Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, in
-Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Eingefügt durch Ziff. I des BG vom 20. März 1992 (AS 1992 1514; BBl 1992 I 355).
 Aufgehoben durch Ziff. I des BG vom 17. Juni 2011, mit Wirkung seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
@@ -440,6 +445,10 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 SR 291
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
+Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994
+(AS 1994 375; BBl 1993 I 805).
 
 7
 
@@ -447,19 +456,12 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 
 Unlauterer Wettbewerb
 
-Art. 12 und 1330
-Art. 13a31
+gung der berechtigten Interessen des Werbenden und anderer am Verfahren beteiligter Personen im Einzelfall angemessen erscheint.
+2 …33
 
-Beweislastumkehr
+Art. 14 und 1534
 
-1 Der Richter kann vom Werbenden den Beweis für die Richtigkeit von in der Wer-
-
-bung enthaltenen Tatsachenbehauptungen verlangen, wenn dies unter Berücksichtigung der berechtigten Interessen des Werbenden und anderer am Verfahren beteiligter Personen im Einzelfall angemessen erscheint.
-2 …32
-
-Art. 14 und 1533
-
-3. Kapitel: Verwaltungsrechtliche Bestimmungen34
+3. Kapitel: Verwaltungsrechtliche Bestimmungen35
 Art. 16
 
 Pflicht zur Preisbekanntgabe
@@ -470,9 +472,9 @@ lich zu bezahlende Preis bekannt zu geben, soweit der Bundesrat keine Ausnahmen
 vorsieht. Ausnahmen sind insbesondere aus technischen oder Sicherheitsgründen
 zulässig. Dieselbe Pflicht besteht für die vom Bundesrat bezeichneten Dienstleistungen.
 2 Der Bundesrat regelt die Bekanntgabe von Preisen und Trinkgeldern.
-3 …35
+3 …36
 
-Art. 16a36
+Art. 16a37
 
 Grundpreisbekanntgabe für messbare Waren und Dienstleistungen
 
@@ -485,21 +487,27 @@ durch Grundpreisbekanntgabe zu gewährleisten.
 2 Der Bundesrat kann Vorschriften erlassen, deren Einhaltung von der Pflicht zur
 
 Grundpreisbekanntgabe befreit.
+Art. 17
 
-30
-31
-32
+Preisbekanntgabe in der Werbung
+
+Werden Preise oder Preisreduktionen in der Werbung angezeigt, so richtet sich deren
+Bekanntgabe nach den vom Bundesrat zu erlassenden Bestimmungen.
+Art. 18
+
+Irreführende Preisbekanntgabe
+
+Es ist unzulässig, in irreführender Weise:
+a.
 33
 34
 35
 36
+37
 
 8
 
-Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994
-(AS 1994 375; BBl 1993 I 805).
+Preise bekannt zu geben;
 Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit
 Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit
@@ -513,23 +521,6 @@ Eingefügt durch Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Ja
 
 Gegen den unlauteren Wettbewerb. BG
 
-Art. 17
-
-241
-
-Preisbekanntgabe in der Werbung
-
-Werden Preise oder Preisreduktionen in der Werbung angezeigt, so richtet sich deren
-Bekanntgabe nach den vom Bundesrat zu erlassenden Bestimmungen.
-Art. 18
-
-Irreführende Preisbekanntgabe
-
-Es ist unzulässig, in irreführender Weise:
-a.
-
-Preise bekannt zu geben;
-
 b.
 
 auf Preisreduktionen hinzuweisen oder
@@ -539,6 +530,8 @@ c.
 neben dem tatsächlich zu bezahlenden Preis weitere Preise aufzuführen.
 
 Art. 19
+
+241
 
 Auskunftspflicht
 
@@ -567,10 +560,11 @@ sich statutengemäss dem Konsumentenschutz widmen.
 
 3 Die Auskunftspflicht entfällt, wenn nach Artikel 42 des Bundesgesetzes über den
 
-Bundeszivilprozess37 die Aussage verweigert werden kann.
-4 Die Bestimmungen der Strafprozessordnung vom 5. Oktober 200738 sowie die
-Bestimmungen der Kantone über das Verwaltungsverfahren bleiben vorbehalten.39
+Bundeszivilprozess38 die Aussage verweigert werden kann.
+4 Die
 
+Bestimmungen der Strafprozessordnung vom 5. Oktober 200739 sowie die
+Bestimmungen der Kantone über das Verwaltungsverfahren bleiben vorbehalten.40
 Art. 20
 
 Vollzug
@@ -578,22 +572,7 @@ Vollzug
 1 Der Vollzug obliegt den Kantonen, die Oberaufsicht dem Bund.
 2 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-37
-38
-39
-
-SR 273
-SR 312.0
-Fassung gemäss Anhang 1 Ziff. II 7 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-
-9
-
-241
-
-Unlauterer Wettbewerb
-
-3a. Kapitel:40 Zusammenarbeit mit ausländischen Aufsichtsbehörden
+3a. Kapitel:41 Zusammenarbeit mit ausländischen Aufsichtsbehörden
 Art. 21
 
 Zusammenarbeit
@@ -602,6 +581,12 @@ Zusammenarbeit
 
 zuständigen ausländischen Behörden sowie mit internationalen Organisationen oder
 Gremien zusammenarbeiten und insbesondere Erhebungen koordinieren, sofern:
+
+38
+39
+40
+41
+
 a.
 
 dies zur Bekämpfung unlauteren Geschäftsgebarens erforderlich ist; und
@@ -610,6 +595,19 @@ b.
 
 die ausländischen Behörden, internationalen Organisationen oder Gremien
 an das Amtsgeheimnis gebunden sind oder einer entsprechenden Verschwiegenheitspflicht unterliegen.
+
+SR 273
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 7 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
+(AS 2011 4909; BBl 2009 6151).
+
+9
+
+241
+
+Unlauterer Wettbewerb
 
 2 Der Bundesrat kann Staatsverträge über die Zusammenarbeit mit ausländischen
 
@@ -642,38 +640,25 @@ die Sperrung von Postfächern.
 2 Sie können die Daten bekannt geben, wenn die Datenempfänger zusichern, dass sie
 
 Gegenrecht halten und die Daten nur zur Bekämpfung unlauteren Geschäftsgebarens
-bearbeiten. Artikel 6 des Bundesgesetzes vom 19. Juni 199241 über den Datenschutz
+bearbeiten. Artikel 6 des Bundesgesetzes vom 19. Juni 199242 über den Datenschutz
 bleibt vorbehalten.
 3 Handelt es sich beim Datenempfänger um eine internationale Organisation oder ein
 
 internationales Gremium, so können sie die Daten auch ohne Gegenrecht bekannt
 geben.
 
-40
-41
-
-10
-
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
-(AS 2011 4909; BBl 2009 6151).
-SR 235.1
-
-Gegen den unlauteren Wettbewerb. BG
-
-241
-
 4. Kapitel: Strafbestimmungen
-Art. 2342
+Art. 2343
 
 Unlauterer Wettbewerb
 
 1 Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 4a, 5 oder 6 begeht,
 
-wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.43
+wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.44
 2 Strafantrag stellen kann, wer nach den Artikeln 9 und 10 zur Zivilklage berechtigt
 
 ist.
-3 Der Bund hat im Verfahren die Rechte eines Privatklägers.44
+3 Der Bund hat im Verfahren die Rechte eines Privatklägers.45
 
 Art. 24
 
@@ -681,7 +666,28 @@ Verletzung der Pflicht zur Preisbekanntgabe an Konsumenten
 
 1 Wer vorsätzlich:
 
-a.45 die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe
+42
+43
+
+44
+45
+
+10
+
+SR 235.1
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
+in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
+(AS 2011 4909; BBl 2009 6151).
+
+Gegen den unlauteren Wettbewerb. BG
+
+241
+
+a.46 die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe
 (Art. 16a) verletzt;
 b.
 
@@ -696,50 +702,18 @@ d.
 die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19)
 verletzt;
 
-e.46 den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe
+e.47 den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe
 oder die Grundpreisbekanntgabe (Art. 16, 16a und 20) zuwiderhandelt,
-wird mit Busse bis zu 20 000 Franken bestraft.47
+wird mit Busse bis zu 20 000 Franken bestraft.48
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
-Art. 2548
-
-42
-
-43
-44
-45
-46
-47
-48
-
-Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
-Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
-in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
-(AS 2011 4909; BBl 2009 6151).
-Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013
-(AS 2012 6235; BBl 2010 8013).
-Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013
-(AS 2012 6235; BBl 2010 8013).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Nov. 1995
-(AS 1995 4086; BBl 1994 III 442).
-
-11
-
-241
-
-Unlauterer Wettbewerb
-
+Art. 2549
 Art. 26
 
 Widerhandlungen in Geschäftsbetrieben
 
 Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind
-die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197449 anwendbar.
+die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197450 anwendbar.
 Art. 27
 
 Strafverfolgung
@@ -749,14 +723,42 @@ Strafverfolgung
 
 kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der
 Bundesanwaltschaft und dem Eidgenössischen Departement für Wirtschaft, Bildung
-und Forschung50 mit.51
+und Forschung51 mit.52
+
+46
+47
+48
+49
+50
+51
+52
+
+Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013
+(AS 2012 6235; BBl 2010 8013).
+Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013
+(AS 2012 6235; BBl 2010 8013).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Nov. 1995
+(AS 1995 4086; BBl 1994 III 442).
+SR 313.0
+Ausdruck gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
+(AS 2011 4909; BBl 2009 6151).
+
+11
+
+241
+
+Unlauterer Wettbewerb
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. September 194352 über den unlauteren Wettbewerb wird
+Das Bundesgesetz vom 30. September 194353 über den unlauteren Wettbewerb wird
 aufgehoben.
 Art. 29
 
@@ -765,20 +767,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 198853
+Datum des Inkrafttretens: 1. März 198854
 
-49
-50
-51
-52
 53
+54
 
 12
 
-SR 313.0
-Ausdruck gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
-(AS 2011 4909; BBl 2009 6151).
 [BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
 BRB vom 14. Dez. 1987
