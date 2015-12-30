@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/43716/rm"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/43719/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha da finanzas dal chantun Grischun (lescha da
 finanzas; LFC)
-dals 19-10-2011 (versiun dals 01-01-2013)
+dals 19-10-2011 (versiun dals 31-12-2015)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala 2), suenter avair gì invista da
@@ -364,9 +364,7 @@ la fidaivladad, da la cumparegliabladad e da la cuntinuitad.
 Tut ils dabuns e tut las obligaziuns ston vegnir registrads currentamain tenor il
 princip dal duair.
 3
-Las entradas fiscalas ston vegnir registradas tenor il princip da la limitaziun da
-taglia. Las vischnancas dastgan registrar las entradas da taglia er tenor il princip dal
-duair.
+…*
 Art. 26
 Valitaziun da la facultad finanziala e dal chapital ester
 1
@@ -757,6 +755,12 @@ gudogns e perditas or da la nova valitaziun da las retenziuns e da las posiziuns
 transitoricas vegnan attribuids u indebitads directamain a l'agen chapital.
 3
 Las vischnancas na fan betg ina nova valitaziun da la facultad administrativa.
+Art. 53a *
+Incumbensa dal princip da la limitaziun da taglia
+1
+La dissoluziun da la cudeschaziun transitorica activa pervia dal princip da la
+limitaziun da taglia vegn messa a quint directamain a l'agen chapital durant l'onn da
+l'entrada en vigur da la revisiun parziala da l'artitgel 25 alinea 3.
 Art. 54
 Termin transitoric per las vischnancas
 1
@@ -801,24 +805,33 @@ Conclus
 19-10-2011
 04-12-2012
 04-12-2012
+15-12-2015
+15-12-2015
 
 Entrada en vigur
 01-12-2012
 01-01-2013
 01-01-2013
+31-12-2015
+31-12-2015
 
 Element
 relasch
 Art. 38 al. 1
 Art. 38 al. 2
+Art. 25 al. 3
+Art. 53a
 
 Modificaziun
 emprima versiun
 midada
 midada
+aboliziun
+integraziun
 
 Publicaziun en la CUL
--
+2015-049
+2015-049
 
 15
 
@@ -827,25 +840,34 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 25 al. 3
 Art. 38 al. 1
 Art. 38 al. 2
+Art. 53a
 
 16
 
 Conclus
 19-10-2011
+15-12-2015
 04-12-2012
 04-12-2012
+15-12-2015
 
 Entrada en vigur
 01-12-2012
+31-12-2015
 01-01-2013
 01-01-2013
+31-12-2015
 
 Modificaziun
 emprima versiun
+aboliziun
 midada
 midada
+integraziun
 
 Publicaziun en la CUL
--
+2015-049
+2015-049
