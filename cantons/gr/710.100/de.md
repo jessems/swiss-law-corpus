@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/43716/de"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/43719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über den Finanzhaushalt des Kantons Graubünden
 (Finanzhaushaltsgesetz; FHG)
-Vom 19. Oktober 2011 (Stand 1. Januar 2013)
+Vom 19. Oktober 2011 (Stand 31. Dezember 2015)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -325,8 +325,7 @@ Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit.
 2
 Sämtliche Guthaben und Verpflichtungen sind laufend nach dem Sollprinzip zu erfassen.
 3
-Die Steuererträge sind nach dem Steuerabgrenzungsprinzip zu erfassen. Für die
-Gemeinden ist deren Erfassung auch nach dem Sollprinzip zulässig.
+…*
 Art. 26
 Bewertung des Finanzvermögens und des Fremdkapitals
 1
@@ -645,15 +644,11 @@ Aufwertungsgewinne des Finanz- und Verwaltungsvermögens sowie Gewinne oder
 Verluste aus der Neubewertung der Rückstellungen und Rechnungsabgrenzungsposten werden direkt dem Eigenkapital gutgeschrieben oder belastet.
 3
 Die Gemeinden nehmen keine Neubewertung des Verwaltungsvermögens vor.
-Art. 54
-Übergangsfrist für die Gemeinden
+Art. 53a *
+Aufgabe des Steuerabgrenzungsprinzips
 1
-Den Gemeinden wird eine Übergangsfrist bis 31. Dezember 2017 zur Anpassung
-ihres Finanzhaushalts an das Gesetz eingeräumt. Bis zu dieser Anpassung bleibt das
-Gesetz über den Finanzhaushalt und die Finanzaufsicht in der Fassung vom 30. August 2007 gültig.
-2
-Die Überführung von Bilanzpositionen und die Neubewertung der Bilanz werden
-auf den jeweiligen Zeitpunkt der Anpassung vorgenommen.
+Die Auflösung der aktiven Rechnungsabgrenzung aufgrund des Steuerabgrenzungsprinzips wird im Jahr des Inkrafttretens der Aufhebung von Artikel 25 Absatz 3 direkt dem Eigenkapital belastet.
+
 1)
 2)
 
@@ -663,8 +658,16 @@ Der Anhang ist nicht im BR enthalten, siehe KA 2011, S. 3662 ff.
 13
 
 710.100
+Art. 54
+Übergangsfrist für die Gemeinden
+1
+Den Gemeinden wird eine Übergangsfrist bis 31. Dezember 2017 zur Anpassung
+ihres Finanzhaushalts an das Gesetz eingeräumt. Bis zu dieser Anpassung bleibt das
+Gesetz über den Finanzhaushalt und die Finanzaufsicht in der Fassung vom 30. August 2007 gültig.
+2
+Die Überführung von Bilanzpositionen und die Neubewertung der Bilanz werden
+auf den jeweiligen Zeitpunkt der Anpassung vorgenommen.
 3
-
 Die Regierung kann die Übergangsfrist im Zuge eines laufenden Zusammenschlussprojektes um ein Jahr verlängern.
 Art. 55
 Übergangsfrist für den Kanton
@@ -694,24 +697,33 @@ Beschluss
 19.10.2011
 04.12.2012
 04.12.2012
+15.12.2015
+15.12.2015
 
 Inkrafttreten
 01.12.2012
 01.01.2013
 01.01.2013
+31.12.2015
+31.12.2015
 
 Element
 Erlass
 Art. 38 Abs. 1
 Art. 38 Abs. 2
+Art. 25 Abs. 3
+Art. 53a
 
 Änderung
 Erstfassung
 geändert
 geändert
+aufgehoben
+eingefügt
 
 AGS Fundstelle
--
+2015-049
+2015-049
 
 15
 
@@ -720,25 +732,34 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 25 Abs. 3
 Art. 38 Abs. 1
 Art. 38 Abs. 2
+Art. 53a
 
 16
 
 Beschluss
 19.10.2011
+15.12.2015
 04.12.2012
 04.12.2012
+15.12.2015
 
 Inkrafttreten
 01.12.2012
+31.12.2015
 01.01.2013
 01.01.2013
+31.12.2015
 
 Änderung
 Erstfassung
+aufgehoben
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
--
+2015-049
+2015-049
