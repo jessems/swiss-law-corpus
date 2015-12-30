@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.10"
 title: "Règlement général d'exécution de la loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/54056/fr"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/54057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10162"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ général d'exécution de la loi sur la promotion de
 l'agriculture (RELPAgr)
 
 Etat au
-er
-1 janvier 2015
+31 décembre 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 20091);
@@ -1008,10 +1007,10 @@ de l'article 59, alinéa 1.
 
 27)
 
-Introduit selon A du 16 octobre 2013 (FO 2013 N° 43) avec effet rétroactif au 1
-2013
-
 er
+
+Introduit selon A du 16 octobre 2013 (FO 2013 N° 43) avec effet rétroactif du 1
+2013 au 31 décembre 2015
 
 octobre
 
