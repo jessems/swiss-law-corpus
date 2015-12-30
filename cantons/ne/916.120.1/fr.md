@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.1"
 title: "Arrêté concernant les appellations d'origine contrôlée des vins de Neuchâtel"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/60822/fr"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/60824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11510"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les appellations d'origine contrôlée des vins
 de Neuchâtel
 
 Etat au
-er
-1 octobre 2013
+31 décembre 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin),
@@ -384,8 +383,8 @@ er
 (FO 2013 N° 31), avec effet au 1 août 2013.
 11)
 er
-Introduit selon A du 16 octobre 2013 (FO 2013 N° 43) avec effet rétroactif au 1 octobre
-2013
+Introduit selon A du 16 octobre 2013 (FO 2013 N° 43) avec effet rétroactif du 1 octobre
+2013 au 31 décembre 2015
 10)
 
 5
