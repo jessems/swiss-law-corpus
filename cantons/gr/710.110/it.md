@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/43594/it"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/43598/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Ordinanza sulla gestione finanziaria cantonale (OGFC)
-del 25 settembre 2012 (stato 1 gennaio 2015)
+del 25 settembre 2012 (stato 31 dicembre 2015)
 
 emanata dal Governo il 25 settembre 2012
 visto l'art. 45 cpv. 1 della Costituzione cantonale1),
@@ -276,17 +276,10 @@ secondo le prescrizioni nell'allegato alla presente ordinanza.
 Il conto economico è strutturato su tre livelli. Al primo livello presenta il risultato
 operativo e al secondo livello quello straordinario, entrambi con eccedenza di spesa
 o dei ricavi, mentre al terzo livello mostra il risultato globale, che modifica l'ecce denza di bilancio o il disavanzo di bilancio.
-Art. 19
-Delimitazione delle imposte cantonali
-1
-Secondo il principio della limitazione d'imposta conformemente all'articolo 25 capoverso 3 della legge sulla gestione finanziaria, vengono presentate le imposte sul
-reddito e sulla sostanza delle persone fisiche, nonché le imposte sugli utili e sul capi tale delle persone giuridiche.
-2
-Si procede a una determinazione temporale per le imposte sul reddito e sulla sostanza delle persone fisiche dell'anno fiscale trascorso, fatturate provvisoriamente
-fino alla fine di gennaio dell'anno successivo, nonché per le imposte sugli utili e sul
-capitale delle persone giuridiche secondo la procedura di fatturazione provvisoria di
-fine gennaio dell'anno successivo. Tutti gli altri ricavi vengono presentati secondo le
-imposte fatturate.
+Art. 19 *
+
+…
+
 Art. 20
 Conto degli investimenti
 1
@@ -298,12 +291,7 @@ Assegnazione degli investimenti
 1
 Le uscite per investimenti previste per investimenti materiali fino a 200 000 franchi
 per unità vengono attribuite al conto economico.
-
-6
-
-710.110
 2
-
 I contributi per investimenti, nonché le modifiche di partecipazioni e di prestiti dei
 beni amministrativi devono essere registrati nel conto degli investimenti indipendentemente dal loro importo.
 3
@@ -317,7 +305,12 @@ Il conto dei flussi monetari informa sull'origine e sull'impiego dei mezzi finan
 Il conto dei flussi monetari presenta in modo scalare il flusso monetario dall'attività
 d'esercizio (conto economico), il flusso monetario dall'attività d'investimento (conto
 degli investimenti) e il flusso monetario dall'attività di finanziamento.
+
+6
+
+710.110
 3
+
 Il fondo "disponibilità liquide" comprende la cassa, i crediti postali e bancari, non ché mezzi prossimi alle liquidità. I mezzi prossimi alle liquidità sono investimenti fi nanziari che possono essere realizzati entro tre mesi, senza dover prendere in considerazione importanti oscillazioni di valore.
 Art. 23
 Accantonamenti
@@ -347,10 +340,6 @@ la decisione deve essere chiesta con un messaggio separato.
 Le riserve e i prefinanziamenti costituiti devono essere dichiarati in modo chiaro ed
 essere utilizzati conformemente alla loro destinazione. Essi vanno sciolti a favore
 del conto economico non appena vengono meno i presupposti.
-
-7
-
-710.110
 Art. 25
 Finanziamenti speciali
 1
@@ -368,6 +357,10 @@ finanze e dei comuni.
 3
 Il Governo annulla i finanziamenti speciali, il cui scopo di utilizzo è venuto meno o
 non può più essere perseguito in modo adeguato.
+
+7
+
+710.110
 Art. 26
 Contabilità delle immobilizzazioni
 1
@@ -405,12 +398,7 @@ Ammortamento dei beni amministrativi
 1
 Gli ammortamenti degli impianti nei beni amministrativi iniziano con l'utilizzo
 dell'impianto. Nel primo anno di utilizzo si effettua l'ammortamento di un anno.
-
-8
-
-710.110
 2
-
 In caso di impianti con parti di maggiori dimensioni che hanno una durata di utiliz zo differente, queste parti vanno ammortizzate in modo differenziato secondo la categoria.
 3
 Fanno stato le seguenti quote d'ammortamento:
@@ -422,7 +410,12 @@ Art. 29
 Rettifiche del valore
 1
 Se per una posizione dei beni patrimoniali o amministrativi è prevedibile una riduzione permanente del valore, il suo valore a bilancio viene rettificato.
+
+8
+
+710.110
 2
+
 Una riduzione del valore è permanente se con ogni probabilità si può prevedere che
 il valore a bilancio non potrà più essere raggiunto in tempi prevedibili, oppure se a
 seguito di distruzione, invecchiamento o circostanze simili la posizione ha perso del
@@ -455,12 +448,7 @@ Art. 31
 Contabilità analitica
 1
 I servizi con più gruppi di prodotti devono tenere una contabilità analitica (CA).
-
-9
-
-710.110
 2
-
 Per i servizi con un gruppo di prodotti la decisione di tenere una CA si orienta in
 particolare ai criteri seguenti:
 a)
@@ -473,7 +461,11 @@ Compensazioni interne
 Le compensazioni interne sono accrediti e addebiti tra servizi per prestazioni fornite.
 2
 Esse vanno effettuate solo se necessarie per la determinazione causale del preventi vo globale, per la fatturazione nei confronti di terzi, nonché per il conteggio con finanziamenti speciali, con conti speciali e con i tribunali cantonali.
+9
+
+710.110
 3
+
 Esse vanno indicate per quanto possibile tramite forfetarie e orientate ai costi effet tivi.
 Art. 33
 Assicurazioni
@@ -498,12 +490,7 @@ Garanzie di sussidio
 I sussidi cantonali garantiti a singoli progetti di terzi vanno registrati quali accantonamenti al più tardi per la data di chiusura del bilancio, dopo deduzione dei versamenti effettuati. Le garanzie di sussidio vanno dotate di una clausola risolutiva. *
 2
 Le garanzie di sussidio per spese d'esercizio annuali ricorrenti di terzi devono essere subordinate alla concessione del credito e non devono essere registrate quali accantonamenti.
-
-10
-
-710.110
 3
-
 Gli impegni contributivi scaturiti in base ad accordi di finanziamento e di programma pluriennali con la Confederazione, nonché a progetti singoli complementari devono essere subordinati alla concessione del credito e non devono essere registrati
 quali accantonamenti.
 4
@@ -521,6 +508,9 @@ Importo minimo dei sussidi
 I sussidi vengono versati unicamente se ammontano almeno a 500 franchi per beneficiario, settore e anno.
 2
 Sono fatti salvi i sussidi con obbligo legale, nonché le quote sociali.
+10
+
+710.110
 Art. 36
 Competenze per la concessione di sussidi
 1
@@ -549,11 +539,7 @@ conto annuale.
 Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le tasse di diffida e di incasso, nonché le tasse determi nanti per i rimborsi. Gli interessi di mora ammontano al massimo al 6 per cento, le
 tasse di diffida al massimo a 30 franchi, per domande d'esecuzione al massimo a 50
 franchi e per domande di rigetto dell'opposizione al massimo a 200 franchi.
-11
-
-710.110
 3
-
 Esso conferisce procure ad avvocati per rappresentare il Cantone in cause di credito.
 Art. 38
 Procedura di corapporto
@@ -562,6 +548,10 @@ Nuovi affari, risposte a interventi parlamentari, nonché documentazione di cons
 2
 Per la procedura di corapporto devono essere di regola concesse al Dipartimento
 delle finanze e dei comuni due settimane, in combinazione con messaggi quattro set timane.
+
+11
+
+710.110
 Art. 39
 Dipartimenti
 1
@@ -597,14 +587,8 @@ e)
 fanno valere i diritti finanziari nei confronti di terzi;
 f)
 tengono un inventario dei valori patrimoniali importanti;
-
-12
-
-710.110
 g)
-
 allestiscono e controllano i giustificativi delle fatture per quanto riguarda esattezza materiale e aritmetica.
-
 Art. 42
 Amministrazione di investimenti finanziari e debiti
 1
@@ -613,6 +597,9 @@ Il Governo emana un regolamento concernente la tesoreria.
 Nel quadro del regolamento, l'Amministrazione delle finanze è competente per
 l'intera gestione degli investimenti finanziari, delle liquidità e dei debiti. Essa garantisce la solvibilità in ogni momento.
 
+12
+
+710.110
 7. Competenza in materia di uscite e di entrate
 Art. 43
 Uscite vincolate
@@ -647,12 +634,7 @@ di importo. *
 3
 I servizi decidono impegni fino a 50 000 franchi per unità. Essi sono competenti
 senza limiti di importo per gli impegni per i quali non è necessario un credito suppletivo conformemente all'articolo 20 capoverso 3 lettere a e b della legge sulla gestione finanziaria. *
-
-13
-
-710.110
 4
-
 Senza disposizioni di altro tenore, a partire dal livello dei dipartimenti le competenze conformemente al capoverso 3 valgono anche per i conti di bilancio. Per la costruzione e la manutenzione delle strade questi importi si raddoppiano.
 5
 Se l'impegno originariamente approvato viene superato di al massimo il 10 per cento, la competenza per l'autorizzazione degli impegni aggiuntivi si determina in base
@@ -663,7 +645,12 @@ Campo d'applicazione delle competenze in materia di uscite
 Le competenze in materia di uscite sono valide per:
 a)
 l'aggiudicazione di lavori;
+
+13
+
+710.110
 b)
+
 l'acquisto di beni, merci e servizi; l'acquisto e la permuta di immobili nei beni
 amministrativi, nonché di servitù;
 c)
@@ -697,10 +684,6 @@ Si può rinunciare totalmente o parzialmente alla riscossione di crediti solo se
 debitore il pagamento rappresenta un eccessivo rigore.
 3
 I dipartimenti possono concedere rinunce a entrate fino a 20 000 franchi per unità.
-
-14
-
-710.110
 Art. 48
 Ammortamento di crediti
 1
@@ -715,6 +698,10 @@ b)
 negli altri casi il Dipartimento delle finanze e dei comuni.
 3
 Per tutti gli ammortamenti sulla base di attestati di carenza di beni e di crediti commutati in arresto sono competenti i servizi incaricati dell'incasso. *
+
+14
+
+710.110
 Art. 49
 Persone aventi diritto *
 1
@@ -748,11 +735,7 @@ firma di una persona avente diritto di impartire istruzioni. Con la sua firma qu
 persona conferma che l'uscita è stata previamente approvata in modo corretto. Se
 l'importo approvato è superiore al limite conformemente all'articolo 44, va indicata
 la corrispondente base di delega. *
-15
-
-710.110
 2
-
 I documenti giustificativi di entrate necessitano di principio della firma di una persona avente diritto di impartire istruzioni. *
 3
 Il documento giustificativo elettronico è equiparato al documento giustificativo
@@ -764,6 +747,10 @@ Non sono ammessi anticipi. Sono fatti salvi anticipi stabiliti contrattualmente 
 usuali per il settore. Il Governo decide in merito a ulteriori eccezioni.
 2
 Pagamenti parziali possono essere effettuati nella misura in cui le prestazioni ven gono fornite e dimostrate. Essi non possono superare gli impegni complessivi prevedibili del Cantone.
+
+15
+
+710.110
 Art. 52
 Obbligo di conservazione
 1
@@ -828,6 +815,7 @@ Decisione
 16.12.2014
 16.12.2014
 16.12.2014
+15.12.2015
 
 Entrata in vigore
 01.12.2012
@@ -857,6 +845,7 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+31.12.2015
 
 Elemento
 atto normativo
@@ -886,6 +875,7 @@ Art. 50 cpv. 1
 Art. 50 cpv. 2
 Art. 50 cpv. 3
 Allegato 1
+Art. 19
 
 Cambiamento
 prima versione
@@ -915,6 +905,7 @@ modifica
 modifica
 introduzione
 contenuto modificato
+abrogazione
 
 Rimando AGS
 2014-039
@@ -943,6 +934,7 @@ Rimando AGS
 2014-039
 2014-039
 2014-039
+2015-050
 
 17
 
@@ -953,6 +945,7 @@ Elemento
 atto normativo
 Art. 7 cpv. 4
 Art. 8 cpv. 1
+Art. 19
 Art. 21 cpv. 3
 Art. 27 cpv. 1
 Art. 27 cpv. 1, c)
@@ -984,6 +977,7 @@ Decisione
 25.09.2012
 16.12.2014
 16.12.2014
+15.12.2015
 16.12.2014
 16.12.2014
 16.12.2014
@@ -1013,6 +1007,7 @@ Entrata in vigore
 01.12.2012
 01.01.2015
 01.01.2015
+31.12.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1042,6 +1037,7 @@ Cambiamento
 prima versione
 abrogazione
 modifica
+abrogazione
 modifica
 modifica
 modifica
@@ -1070,6 +1066,7 @@ contenuto modificato
 Rimando AGS
 2014-039
 2014-039
+2015-050
 2014-039
 2014-039
 2014-039
