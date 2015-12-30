@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.10"
 title: "Loi d'organisation du Grand Conseil"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/61233/fr"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/61236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11572"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 d'organisation du Grand Conseil (OGC)
 
 Etat au
-er
-1 janvier 2015
+31 décembre 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 52 à 65 et 79 à 82 de la Constitution de la République et Canton
@@ -4280,7 +4279,8 @@ surveillance, LHS.
 
 er
 
-Teneur selon L du 29 avril 2014 (FO 2014 N° 20) avec effet au 1 mai 2014
+Teneur selon L du 29 avril 2014 (FO 2014 N° 20) avec effet du 1 mai 2014 au 31 décembre
+2015
 
 51
 
