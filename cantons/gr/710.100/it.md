@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/43716/it"
+version: "2015-12-31"
+source: "https://www.lexfind.ch/tolv/43719/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sulla gestione finanziaria del Cantone dei Grigioni
 (LGF)
-del 19 ottobre 2011 (stato 1 gennaio 2013)
+del 19 ottobre 2011 (stato 31 dicembre 2015)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2), visto il messaggio del Governo
@@ -326,8 +326,8 @@ Tutti gli averi e gli impegni vanno registrati correntemente secondo il principi
 710.100
 3
 
-I gettiti fiscali vanno registrati secondo il principio della limitazione d'imposta. Per
-i comuni la loro registrazione è ammissibile anche secondo il principio della scadenza.
+…*
+
 Art. 26
 Valutazione dei beni patrimoniali e del capitale di terzi
 1
@@ -661,6 +661,10 @@ delle strade.
 Utili di rivalutazione dei beni finanziari e amministrativi, nonché utili o perdite dovute alla nuova valutazione degli accantonamenti e della limitazione contabile ven gono accreditati o addebitati direttamente al capitale proprio.
 3
 I comuni non procedono a una nuova valutazione dei beni amministrativi.
+Art. 53a *
+Rinuncia al principio della limitazione d'imposta
+1
+Lo scioglimento della limitazione contabile attiva dovuta al principio della limita zione d'imposta viene addebitato direttamente al capitale proprio nell'anno dell'entrata in vigore dell'abrogazione dell'articolo 25 capoverso 3.
 Art. 54
 Termine transitorio per i comuni
 1
@@ -671,11 +675,6 @@ agosto 2007.
 Il trasferimento di voci di bilancio e la nuova valutazione del bilancio vengono effettuati per il rispettivo momento dell'adeguamento.
 3
 Nel corso di un progetto di aggregazione il Governo può prolungare il termine transitorio di un anno.
-Art. 55
-Termine transitorio per il Cantone
-1
-Il conto annuale corrente al momento dell'entrata in vigore della presente legge viene chiuso secondo la legge sulla gestione e sulla vigilanza finanziaria del 30 agosto
-2007.
 1)
 2)
 
@@ -685,6 +684,11 @@ L'appendice non è contenuta nella CSC, vedi FUC 2011, 3705 segg.
 13
 
 710.100
+Art. 55
+Termine transitorio per il Cantone
+1
+Il conto annuale corrente al momento dell'entrata in vigore della presente legge viene chiuso secondo la legge sulla gestione e sulla vigilanza finanziaria del 30 agosto
+2007.
 Art. 56
 Referendum ed entrata in vigore
 1
@@ -708,24 +712,33 @@ Decisione
 19.10.2011
 04.12.2012
 04.12.2012
+15.12.2015
+15.12.2015
 
 Entrata in vigore
 01.12.2012
 01.01.2013
 01.01.2013
+31.12.2015
+31.12.2015
 
 Elemento
 atto normativo
 Art. 38 cpv. 1
 Art. 38 cpv. 2
+Art. 25 cpv. 3
+Art. 53a
 
 Cambiamento
 prima versione
 modifica
 modifica
+abrogazione
+introduzione
 
 Rimando AGS
--
+2015-049
+2015-049
 
 15
 
@@ -734,25 +747,34 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 25 cpv. 3
 Art. 38 cpv. 1
 Art. 38 cpv. 2
+Art. 53a
 
 16
 
 Decisione
 19.10.2011
+15.12.2015
 04.12.2012
 04.12.2012
+15.12.2015
 
 Entrata in vigore
 01.12.2012
+31.12.2015
 01.01.2013
 01.01.2013
+31.12.2015
 
 Cambiamento
 prima versione
+abrogazione
 modifica
 modifica
+introduzione
 
 Rimando AGS
--
+2015-049
+2015-049
