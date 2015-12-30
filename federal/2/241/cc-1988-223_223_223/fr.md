@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20140701-fr-pdf-a.pdf"
+version: "2015-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20151231-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contre la concurrence déloyale
 241
 
 (LCD)
-du 19 décembre 1986 (Etat le 1er juillet 2014)
+du 19 décembre 1986 (Etat le 31 décembre 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, 96, 97, al. 1 et 2, et 122, al. 1, de la Constitution1,2
@@ -46,8 +46,8 @@ qui contrevient de toute autre manière aux règles de la bonne foi et qui influ
 rapports entre concurrents ou entre fournisseurs et clients.
 Art. 3
 
-Méthodes déloyales de publicité et de vente
-et autres comportements illicites
+Méthodes déloyales de publicité et de vente et autres
+comportements illicites
 
 1 Agit de façon déloyale celui qui, notamment:
 
@@ -278,12 +278,9 @@ cette personne ou en faveur d’un tiers, pour l’exécution ou l’omission d�
 acte en relation avec son activité professionnelle ou commerciale et qui soit
 contraire à ses devoirs ou dépende de son pouvoir d’appréciation;
 
-b.
-
-en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant
+b.20 en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant
 qu’autre auxiliaire d’un tiers du secteur privé, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui soit contraire à ses devoirs ou dépende de
 son pouvoir d’appréciation.
-
 2 Ne constituent pas des avantages indus ceux qui sont convenus par contrat de
 
 même que ceux qui, de faible importance, sont conformes aux usages sociaux.
@@ -292,9 +289,17 @@ Art. 5
 Exploitation d’une prestation d’autrui
 
 Agit de façon déloyale celui qui, notamment:
+
+18
+
+19
+
+20
+
 a.
 
-exploite de façon indue le résultat d’un travail qui lui a été confié, par exemple des offres, des calculs ou des plans;
+exploite de façon indue le résultat d’un travail qui lui a été confié, par
+exemple des offres, des calculs ou des plans;
 
 b.
 
@@ -307,23 +312,14 @@ reprend grâce à des procédés techniques de reproduction et sans sacrifice
 correspondant le résultat de travail d’un tiers prêt à être mis sur le marché et
 l’exploite comme tel.
 
-Art. 6
-
-Violation des secrets de fabrication ou d’affaires
-
-Agit de façon déloyale celui qui, notamment, exploite ou divulgue des secrets de
-fabrication ou d’affaires qu’il a surpris ou dont il a eu indûment connaissance d’une
-autre manière.
-18
-
-19
-
 Nouvelle teneur selon le ch. II de la LF du 13 déc. 2013 (Abrogation des dispositions sur
 la vente avec paiements préalables), en vigueur depuis le 1er juil. 2014 (RO 2014 869;
 FF 2013 4139 5221).
 Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de
 la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur
 depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+L’Erratum de la CdR de l’Ass. féd. du 10 déc. 2015, publié le 31 déc. 2015 ne concerne
+que le texte italien (RO 2015 5999).
 
 5
 
@@ -331,6 +327,13 @@ depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
 
 Concurrence déloyale
 
+Art. 6
+
+Violation des secrets de fabrication ou d’affaires
+
+Agit de façon déloyale celui qui, notamment, exploite ou divulgue des secrets de
+fabrication ou d’affaires qu’il a surpris ou dont il a eu indûment connaissance d’une
+autre manière.
 Art. 7
 
 Inobservation des conditions de travail
@@ -338,7 +341,7 @@ Inobservation des conditions de travail
 Agit de façon déloyale celui qui, notamment, n’observe pas les conditions de travail
 légales ou contractuelles qui sont également imposées à la concurrence ou qui sont
 conformes aux usages professionnels ou locaux.
-Art. 820
+Art. 821
 
 Utilisation de conditions commerciales abusives
 
@@ -347,16 +350,16 @@ contradiction avec les règles de la bonne foi prévoient, au détriment du cons
 
 Section 2
 
-Dispositions de procédure21
+Dispositions de procédure22
 
 Art. 9
 
-Qualité pour agir22
+Qualité pour agir23
 
 1 Celui qui, par un acte de concurrence déloyale, subit une atteinte dans sa clientèle,
-
 son crédit ou sa réputation professionnelle, ses affaires ou ses intérêts économiques
 en général ou celui qui en est menacé, peut demander au juge:
+
 a.
 
 de l’interdire, si elle est imminente;
@@ -372,21 +375,11 @@ d’en constater le caractère illicite, si le trouble qu’elle a créé subsis
 2 Il peut en particulier demander qu’une rectification ou que le jugement soit com-
 
 muniqué à des tiers ou publié.
-3 Il peut en outre, conformément au code des obligations23, intenter des actions en
+3 Il peut en outre, conformément au code des obligations24, intenter des actions en
 
 dommages-intérêts et en réparation du tort moral, ainsi qu’exiger la remise du gain
 selon les dispositions sur la gestion d’affaires.
-Art. 10
 
-Qualité pour agir des clients, des organisations
-et de la Confédération24
-
-1 Les actions prévues à l’art. 9 peuvent aussi être intentées par les clients dont les
-
-intérêts économiques sont menacés ou lésés par un acte de concurrence déloyale.
-2 Les actions prévues à l’art. 9, al. 1 et 2, peuvent en outre être intentées par:
-
-20
 21
 22
 23
@@ -401,12 +394,20 @@ depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 Nouvelle teneur selon le ch. II 15 de l’annexe 1 CPC du 19 déc. 2008, en vigueur depuis
 le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 RS 220
-Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur
-depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 Concurrence déloyale. LF
 
+Art. 10
+
 241
+
+Qualité pour agir des clients, des organisations et de
+la Confédération25
+
+1 Les actions prévues à l’art. 9 peuvent aussi être intentées par les clients dont les
+
+intérêts économiques sont menacés ou lésés par un acte de concurrence déloyale.
+2 Les actions prévues à l’art. 9, al. 1 et 2, peuvent en outre être intentées par:
 
 a.
 
@@ -417,7 +418,7 @@ b.
 
 les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs;
 
-c.25 …
+c.26 …
 3 Les actions prévues à l’art. 9, al. 1 et 2, peuvent également être intentées par la
 
 Confédération si elle le juge nécessaire à la protection de l’intérêt public, notamment
@@ -431,16 +432,16 @@ b.
 
 les intérêts de plusieurs personnes, les intérêts d’un groupe de personnes
 appartenant à un secteur économique ou d’autres intérêts collectifs sont
-menacés ou subissent une atteinte.26
+menacés ou subissent une atteinte.27
 
 4 Lorsque la protection de l’intérêt public l’exige, le Conseil fédéral peut informer le
 
 public des pratiques déloyales d’une entreprise en la citant nommément. Lorsque il
-n’y a plus d’intérêt public, les communications en questions sont supprimées.27
+n’y a plus d’intérêt public, les communications en questions sont supprimées.28
 5 Lorsqu’une action est intentée par la Confédération, la présente loi est applicable
 
 de manière impérative conformément à l’art. 18 de la loi fédérale du 18 décembre
-1987 sur le droit international privé28.29
+1987 sur le droit international privé29.30
 Art. 11
 
 Actions contre l’employeur
@@ -450,12 +451,15 @@ autre auxiliaire dans l’accomplissement de son travail, les actions prévues �
 al. 1 et 2, peuvent également être intentées contre l’employeur.
 
 25
-
 26
+
 27
 28
 29
+30
 
+Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur
+depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 Introduite par le ch. I de la LF du 20 mars 1992 (RO 1992 1514; FF 1992 I 339).
 Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er avril 2012
 (RO 2011 4909; FF 2009 5539).
@@ -473,21 +477,21 @@ Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 
 
 Concurrence déloyale
 
-Art. 12 et 1330
-Art. 13a31
+Art. 12 et 1331
+Art. 13a32
 
 Renversement du fardeau de la preuve
 
 1 Le juge peut exiger que l’annonceur apporte des preuves concernant l’exactitude
 
 matérielle des données de fait contenues dans la publicité si, compte tenu des intérêts légitimes de l’annonceur et de toute autre partie à la procédure, une telle exigence paraît appropriée en l’espèce.
-2 ...32
+2 ...33
 
-Art. 14 et 1533
+Art. 14 et 1534
 
 Chapitre 3
 
-Dispositions de droit administratif34
+Dispositions de droit administratif35
 
 Art. 16
 
@@ -495,12 +499,12 @@ Obligation d’indiquer les prix
 
 1 Sauf exception prévue par le Conseil fédéral, le prix à payer effectivement pour les
 
-marchandises offertes au consommateur doit être indiqué.35 Des exceptions sont
+marchandises offertes au consommateur doit être indiqué.36 Des exceptions sont
 notamment admissibles pour des raisons techniques ou de sécurité. La même obligation s’applique aux prestations de services désignées par le Conseil fédéral.
 2 Le Conseil fédéral règle l’indication des prix et des pourboires.
-3 ...36
+3 ...37
 
-Art. 16a37
+Art. 16a38
 
 Indication du prix unitaire pour les marchandises et les services
 mesurables
@@ -512,7 +516,6 @@ comparaison.
 2 Le Conseil fédéral peut édicter des prescriptions qui, si elles sont appliquées,
 
 dispensent d’indiquer le prix unitaire.
-30
 31
 32
 33
@@ -520,6 +523,7 @@ dispensent d’indiquer le prix unitaire.
 35
 36
 37
+38
 
 8
 
@@ -596,10 +600,10 @@ les organisations d’importance nationale ou régionale qui se consacrent statu
 3 L’obligation de renseigner est levée si les déclarations peuvent être refusées en
 
 vertu de l’art. 42 de la loi fédérale de procédure civile fédérale du 4 décembre
-194738.
-4 Les dispositions du code de procédure pénale du 5 octobre 200739 ainsi que les
+194739.
+4 Les dispositions du code de procédure pénale du 5 octobre 200740 ainsi que les
 
-dispositions cantonales sur la procédure administrative sont réservées.40
+dispositions cantonales sur la procédure administrative sont réservées.41
 Art. 20
 
 Exécution
@@ -607,9 +611,9 @@ Exécution
 1 L’exécution incombe aux cantons, la haute surveillance à la Confédération.
 2 Le Conseil fédéral édicte les dispositions d’exécution.
 
-38
 39
 40
+41
 
 RS 273
 RS 312.0
@@ -623,8 +627,8 @@ le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Concurrence déloyale
 
 Chapitre 3a
-Collaboration avec les autorités de surveillance étrangères41
-Art. 2142
+Collaboration avec les autorités de surveillance étrangères42
+Art. 2143
 
 Collaboration
 
@@ -644,7 +648,7 @@ l’autorité étrangère, l’organisation internationale ou l’organisme inte
 2 Le Conseil fédéral peut conclure des traités internationaux de collaboration avec
 
 les autorités de surveillance étrangères afin de lutter contre les pratiques commerciales déloyales.
-Art. 2243
+Art. 2244
 
 Communication de données
 
@@ -671,15 +675,16 @@ la fermeture de cases postales.
 
 2 Elles peuvent communiquer les données si les destinataires garantissent qu’ils
 
-accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. L’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données44 est réservé.
+accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. L’art. 6 de la loi fédérale du 19 juin 1992 sur la
+protection des données45 est réservé.
 3 Lorsque le destinataire des données est une organisation ou un organisme interna-
 
 tional, les données peuvent lui être communiquées même s’il n’accorde pas la réciprocité.
 
-41
 42
 43
 44
+45
 
 10
 
@@ -697,7 +702,7 @@ Chapitre 4
 
 Dispositions pénales
 
-Art. 2345
+Art. 2346
 
 Concurrence déloyale
 
@@ -706,11 +711,11 @@ Concurrence déloyale
 1 Quiconque, intentionnellement, se rend coupable de concurrence déloyale au sens
 
 des art. 3, 4, 4a, 5 ou 6 est, sur plainte, puni d’une peine privative de liberté de trois
-ans au plus ou d’une peine pécuniaire.46
+ans au plus ou d’une peine pécuniaire.47
 2 Peut porter plainte celui qui a qualité pour intenter une action civile selon les art. 9
 
 et 10.
-3 Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.47
+3 Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.48
 
 Art. 24
 
@@ -718,7 +723,7 @@ Violation de l’obligation d’indiquer les prix au consommateur
 
 1 Quiconque, intentionnellement:
 
-a.48 viole l’obligation d’indiquer les prix (art. 16) et le prix unitaire (art. 16a);
+a.49 viole l’obligation d’indiquer les prix (art. 16) et le prix unitaire (art. 16a);
 b.
 
 contrevient aux prescriptions sur l’indication des prix dans la publicité
@@ -733,21 +738,21 @@ d.
 ne satisfait pas à l’obligation de renseigner en vue de l’établissement des
 faits (art. 19);
 
-e.49 contrevient aux dispositions d’exécution du Conseil fédéral relatives à
+e.50 contrevient aux dispositions d’exécution du Conseil fédéral relatives à
 l’indication du prix et à l’indication du prix unitaire (art. 16, 16a et 20);
-est puni de l’amende jusqu’à 20 000 francs.50
+est puni de l’amende jusqu’à 20 000 francs.51
 2 Si l’auteur a agi par négligence, la peine sera l’amende.
 
-Art. 2551
-
-45
+Art. 2552
 
 46
+
 47
 48
 49
 50
 51
+52
 
 Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en
 œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en
@@ -775,7 +780,7 @@ Art. 26
 
 Infractions commises dans une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif52
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif53
 s’appliquent aux infractions commises dans une entreprise, par un mandataire, etc.
 Art. 27
 
@@ -786,7 +791,7 @@ Poursuite pénale
 
 sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu
 au Ministère public de la Confédération et au Département fédéral de l’économie, de
-la formation et de la recherche53.54
+la formation et de la recherche54.55
 
 Chapitre 5
 
@@ -796,7 +801,7 @@ Art. 28
 
 Abrogation du droit fédéral
 
-La loi fédérale du 30 septembre 194355 sur la concurrence déloyale est abrogée.
+La loi fédérale du 30 septembre 194356 sur la concurrence déloyale est abrogée.
 Art. 29
 
 Référendum et entrée en vigueur
@@ -804,13 +809,13 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mars 198856
+Date de l’entrée en vigueur: 1er mars 198857
 
-52
 53
 54
 55
 56
+57
 
 12
 
