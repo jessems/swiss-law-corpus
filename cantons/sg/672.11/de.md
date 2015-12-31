@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/71194/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/71198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14094"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur eidgenössischen
 Umweltschutzgesetzgebung
-vom 13. Dezember 2011 (Stand 1. Januar 2012)
+vom 13. Dezember 2011 (Stand 1. Januar 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -90,8 +90,7 @@ b) die Erstellung der Sanierungsprojekte für Kantonsstrassen;
 c) die Berichterstattung an den Bund über den Stand der geplanten und ausgeführten Sanierungen und Schallschutzmassnahmen;
 d) den Abschluss von Vereinbarungen mit dem Bund über die Mittelzuteilung
 für Kantons- und Gemeindestrassen als Finanzierungsprogramme;
-e) Sanierungen und Schallschutzmassnahmen bei Verkehrsanlagen des Kantons
-mit Ausnahme der Gewährung von Erleichterungen und soweit keine besonderen Vorschriften bestehen;
+e)* die Umsetzung von rechtskräftig erlassenen Sanierungsprojekten und Schallschutzmassnahmen bei Verkehrsanlagen des Kantons;
 f) Verfügungen und Abschluss von Vereinbarungen mit Grundeigentümern
 über Schallschutzmassnahmen, wenn der Bund für die Emissionsbegrenzung
 und Sanierung zuständig ist;
@@ -485,30 +484,40 @@ nGS 34–112 (sGS 672.533).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 6, Abs. 1, e)
 
 Änderungstyp
 Grunderlass
+geändert
 
 nGS-Fundstelle
 47–22
+2016-014
 
 Erlassdatum Vollzugsbeginn
 13.12.2011
 01.01.2012
+24.11.2015
+01.01.2016
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
 13.12.2011
 01.01.2012
+24.11.2015
+01.01.2016
 
 Bestimmung
 Erlass
+Art. 6, Abs. 1, e)
 
 Änderungstyp
 Grunderlass
+geändert
 
 nGS-Fundstelle
 47–22
+2016-014
 
 9
 
