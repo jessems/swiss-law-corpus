@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/41484/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/41493/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7917"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Lescha introductiva tar la lescha federala davart la
 protecziun da l'ambient (lescha chantunala davart la
 protecziun da l'ambient, LCPAmb)
-dals 02-12-2001 (versiun dals 01-01-2011)
+dals 02-12-2001 (versiun dals 01-01-2016)
 
 sa basond sin ils art. 36 e 65 al. 1 da la lescha federala davart la protecziun da
 l'ambient (lescha davart la protecziun da l'ambient, LPAmb) dals 7 d'october 19831)
@@ -141,7 +141,22 @@ federala2), taxas per disposiziuns, per controllas e per servetschs spezials.
 2
 L'ordinaziun da taxas vegn relaschada en il chantun da la regenza, en las
 vischnancas da l'autoritad ch'è cumpetenta tenor il dretg communal.
+Art. 11a *
+Contribuziuns chantunalas a projects innovativs
+1
+Il chantun po conceder contribuziuns a projects ed a stabiliments innovativs, sche
+quels gidan substanzialmain a proteger las resursas natiralas u a mitigiar la grevezza
+per l'ambient.
 
+1)
+2)
+
+DG 210.100
+CS 814.01
+
+3
+
+820.100
 2. Protecziun cunter immissiuns
 2.1. IMPESTAZIUNS DA L'ARIA
 Art. 12
@@ -154,16 +169,6 @@ Las vischnancas procuran en il rom da la procedura per la permissiun da
 construcziun che las prescripziuns davart las limitaziuns d'emissiuns vegnian
 observadas tar stabiliments staziunars novs e tar tals ch'èn vegnids midads e che
 chaschunan impestaziuns da l'aria.
-
-1)
-2)
-
-DG 210.100
-CS 814.01
-
-3
-
-820.100
 Art. 13
 b) stabiliments che impesteschan l'aria considerablamain
 1
@@ -202,6 +207,9 @@ d'installaziuns da combustiun.
 Il post spezialisà fixescha ils detagls da las controllas e da las mesiraziuns
 periodicas da las emissiuns. El po, en il rom dal dretg federal, ordinar la frequenza
 da l'execuziun respectivamain la repetiziun da la controlla e da las mesiraziuns.
+4
+
+820.100
 Art. 16
 b) sanaziun
 1
@@ -215,12 +223,7 @@ La regenza fa, sche las immissiuns tras l'impestaziun da l'aria èn smesiradas, 
 plan da mesiras en collavuraziun cun las vischnancas pertutgadas. Ella fa las
 dumondas correspundentas, sche las mesiras èn en la cumpetenza da la
 confederaziun u d'auters chantuns.
-
-4
-
-820.100
 2
-
 Ella procura per la realisaziun dal plan da mesiras, spezialmain per la basa legala
 ed organisatorica necessaria per quest intent. Ella controlla periodicamain las
 mesiras introducidas.
@@ -254,6 +257,10 @@ Sch'in project è suttamess ad ina lescha speziala per la procedura d'approvaziu
 la concessiun, dal project u dals plans, è l'autoritad d'approvaziun cumpetenta per la
 limitaziun da las emissiuns e per l'ordinaziun da mesiras d'isolaziun cunter canera vi
 da stabiliments existents. L'emprim consultescha ella il post spezialisà.
+
+5
+
+820.100
 Art. 21
 
 Sanaziun da stabiliments stabels existents
@@ -271,10 +278,6 @@ Il post spezialisà è cumpetent per la controlla da las sanaziuns realisadas.
 Il chantun po pajar a las vischnancas contribuziuns per mesiras da protecziun e
 d'isolaziun cunter la canera. L'autezza da las contribuziuns sa drizza tenor
 l'efficacitad da las mesiras e tenor la forza finanziala da la vischnanca. *
-
-5
-
-820.100
 Art. 22
 2. ulteriurs stabiliments
 1
@@ -312,6 +315,9 @@ previsas en il dretg federal, sto la permissiun da construcziun avair il consent
 dal post spezialisà. Las pretensiuns e las cundiziuns dal post spezialisà ston vegnir
 integradas en la permissiun da construcziun avant che conceder la permissiun da
 construcziun.
+6
+
+820.100
 Art. 26
 Occurrenzas cun effects da suns e radis da laser
 1
@@ -321,9 +327,6 @@ cunter effects da suns e radis da laser che pericliteschan la sanadad.
 La regenza po surdar al post spezialisà tschertas incumbensas executivas per
 distgargiar las vischnancas.
 
-6
-
-820.100
 2.3. RADIS NUNIONISANTS
 Art. 27
 Limitaziuns d'emissiuns tar stabiliments novs e midads
@@ -360,6 +363,9 @@ Las vischnancas surveglian che las limitaziuns temporalas e localas e ch'ils
 scumonds da ladar sco er d'utilisar meds per proteger plantas e lain ordaifer il guaud
 vegnian resguardads.
 
+7
+
+820.100
 4. Ruments
 4.1. PLANISAZIUN ED OBLIGAZIUN DA DISMETTER ILS
 RUMENTS
@@ -371,10 +377,6 @@ vischnancas e las corporaziuns per economisar ils ruments.
 2
 Ils stabiliments per dismetter ils ruments da muntada chantunala e regiunala ston
 vegnir integrads confurm a la planisaziun dals ruments en il plan directiv chantunal.
-
-7
-
-820.100
 Art. 31 *
 
 Intschess
@@ -417,7 +419,12 @@ a)
 la dismessa dals ruments che derivan da l'intschess è tuttina garantida;
 b)
 ils ruments vegnan transportads tant sco pussaivel cun la viafier.
+
+8
+
+820.100
 3
+
 La permissiun da la confederaziun per l'import da ruments da l'exteriur resta
 resalvada. *
 Art. 33a *
@@ -436,13 +443,9 @@ ils custs per construir, per manar e per mantegnair ils stabiliments;
 c)
 las amortisaziuns ch'èn necessarias per mantegnair la substanza dals
 stabiliments;
-8
-
-820.100
 d)
-e)
-
 ils tschains;
+e)
 il basegn d'investiziun ch'è planisà per las lavurs da mantegniment, da
 sanaziun e da substituziun sco er per las adattaziuns a las pretensiuns legalas e
 per las optimaziuns dal manaschi;
@@ -479,7 +482,11 @@ per construir e per manar ils stabiliments necessaris per dismetter ils ruments;
 c)
 endrizzar posts per rimnar pitschnas quantitads da ruments spezials che
 derivan da las chasadas e da la mastergnanza.
+9
+
+820.100
 3
+
 Las vischnancas pon surdar questa incumbensa a corporaziuns dal dretg public u ad
 interpresas privatas adattadas.
 Art. 36
@@ -494,10 +501,6 @@ quartiers.
 Sch'igl è pussaivel e raschunaivel mainan ellas in stabiliment da cumpostar per
 ruments cumpostabels che na pon betg vegnir cumpostads decentralmain u che na
 pon betg vegnir reciclads autramain en moda ecologica.
-
-9
-
-820.100
 Art. 37
 Finanziaziun
 1
@@ -532,6 +535,10 @@ economisar ils ruments prendan per evitar e per dismetter ils ruments.
 2
 Per exequir il dretg federal po ella relaschar prescripziuns davart la dismessa dal
 rument.
+
+10
+
+820.100
 Art. 41
 Incumbensas spezialas dal post spezialisà
 1
@@ -546,10 +553,6 @@ possessura u sch'il possessur n'ha betg accumplì il duair da dismessa malgrà i
 cumond.
 4
 El surveglia ils stabiliments per dismetter ils ruments.
-
-10
-
-820.100
 Art. 42
 
 Permissiun da stabiliments per dismetter ils ruments (permissiun da
@@ -593,7 +596,12 @@ Il chantun po, sch'igl è necessari per la protecziun da l'ambient u sch'i resul
 avantatgs considerabels per l'economia generala, construir sez stabiliments per
 dismetter ils ruments, manar quels u sa participar finanzialmain ad els. El po
 incumbensar persunas privatas da construir e da manar tals stabiliments.
+
+11
+
+820.100
 2
+
 Per quest intent po la regenza expropriar ils dretgs necessaris u surdar quest dretg a
 terzas persunas.
 Art. 45
@@ -602,29 +610,22 @@ Art. 45
 Il chantun pretenda, a norma dal dretg federal per la construcziun, per il manaschi e
 per il mantegniment d'agens stabiliments, taxas che cuvran ils custs e ch'èn
 confurmas al chaschunader.
+Art. 46 *
 
-11
+…
 
-820.100
-Art. 46
-Contribuziuns chantunalas a stabiliments per dismetter ils ruments
-1
-Il chantun conceda contribuziuns a stabiliments per dismetter ils ruments a norma
-da la lescha chantunala davart la protecziun da las auas 1).
 Art. 47
-Gulivaziun dals custs da transport
+Contribuziuns chantunalas a transports da viafier *
 1
-Il chantun presta a corporaziuns per economisar ils ruments, en cumpensaziun da
-chargias spezialmain grevas per il transport a lunga distanza dals ruments chasans,
-pajaments da gulivaziun da maximalmain 50 pertschient dals custs da transport che
-surpassan la media chantunala.
+Il chantun paja contribuziuns da maximalmain 250 000 francs per onn al transport
+da ruments chasans cun la viafier, e quai davent da las staziuns respectivas da
+transtgargiada fin al stabiliment per dismetter ruments a Trimmis *
 2
-A la gulivaziun èn suttamessas tut las expensas per il transport dals ruments
-chasans cun la viafier davent da la staziun da transtgargia fin tar il stabiliment per
-arder rument. Transports sin via han mo il dretg da cumpensaziun, sch'i n'exista
-nagina colliaziun da viafier.
+L'autezza da las singulas contribuziuns dependa da la quantitad dals ruments
+transportads e da la distanza tranter la staziun da transtgargiada ed il stabiliment per
+dismetter ruments. *
 3
-La regenza determinescha ils custs imputabels e regla la procedura da contribuziun.
+La regenza fixescha las contribuziuns e regla la procedura da contribuziun. *
 
 4.4. LIEUS ENGREVGIADS CUN RUMENTS
 Art. 48
@@ -640,27 +641,20 @@ permissiun da construcziun avant che conceder la permissiun da construcziun.
 Art. 49
 Adossament dals custs
 1
-Il chantun conceda a las sanaziuns da deponias veglias sustegnidas da la
-confederaziun, en las qualas èn vegnids depositads per gronda part ruments chasans,
-contribuziuns da maximalmain 40 pertschient dals custs imputabels. Las
-contribuziuns vegnan graduadas tenor la forza finanziala da las vischnancas.
+…*
 2
-Sch'ins na po betg eruir las chaschunadras u ils chaschunaders ch'èn obligads da
-pajar per ina deponia veglia, u sche tals èn insolvents, vegnan ils custs da sanaziun
-surpigliads dal chantun e da las vischnancas da staziunament, suenter avair deducì
-las cumpensaziuns da la confederaziun.
+Sch'ins na po betg eruir, tgi che ha chaschunà in lieu contaminà, ubain sche las
+chaschunadras u sch'ils chaschunaders èn insolvents, surpiglian il chantun e las
+vischnancas da staziunament mintgamai per la mesadad ils custs ch'ellas e ch'els
+stuessan surpigliar per mesiras ch'èn necessarias per examinar, per survegliar e per
+sanar lieus contaminads (custs da perdita), e quai suenter avair deducì las
+cumpensaziuns da la confederaziun. *
 3
-Las vischnancas da staziunament ston sa participar a norma da lur forza finanziala
-cun 20 fin 60 pertschient als custs da sanaziun restants.
+…*
 4
-La regenza relascha prescripziuns davart la consideraziun da la forza finanziala e la
-part dals custs da las vischnancas e regla la procedura da contribuziun.
-
-1)
+…*
 
 12
-
-DG 815.100
 
 820.100
 5. Contaminaziuns dal terren
@@ -701,7 +695,7 @@ Cunter disposiziuns dal post spezialisà che stattan en connex cun ina permissiu
 construcziun po vegnir fatg recurs entaifer 30 dis tar la dretgira administrativa. *
 2
 Autras disposiziuns dal post spezialisà suttastattan al recurs administrativ tenor la
-lescha davart la giurisdicziun administrativa 2). *
+lescha davart la giurisdicziun administrativa2). *
 
 1)
 2)
@@ -752,24 +746,25 @@ Aboliziun dal dretg vertent
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha per economisar ils
 ruments dals 24 da settember 19894).
+Art. 59
 
 1)
 2)
 3)
 4)
+5)
 
 14
+
+Midada dal dretg vertent5)
 
 CS 313.0
 CS 814.01
 DG 820.110
 CUL 1989, 2207; CUL 1995, 3411
+Las midadas dal dretg vertent na vegnan betg inditgadas.
 
 820.100
-Art. 59
-
-Midada dal dretg vertent1)
-
 Art. 59a *
 Contracts vertents
 1
@@ -787,16 +782,14 @@ onns suenter l'entrada en vigur da questa lescha.
 Art. 61
 Entrada en vigur
 1
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 2) suenter
-l'approvaziun da las disposiziuns en il senn da l'artitgel 37 da la lescha federala3) tras
+La regenza fixescha il termin da l'entrada en vigur da questa lescha 1) suenter
+l'approvaziun da las disposiziuns en il senn da l'artitgel 37 da la lescha federala2) tras
 la confederaziun.
 
 1)
+
 2)
 
-3)
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
 messa en vigur cun CR dals 13 d'avust 2002 per il 1. da settember 2002; approvada dal
 DATEC, ils 5 da mars 2002
 CS 814.01
@@ -822,6 +815,16 @@ Conclus
 11-12-2008
 11-12-2008
 23-12-2010
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 
 16
 
@@ -841,6 +844,16 @@ Entrada en vigur
 01-10-2009
 01-10-2009
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -858,6 +871,16 @@ Art. 33 al. 3
 Art. 33a
 Art. 59a
 Art. 54 al. 1
+Art. 11a
+Art. 46
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 47 al. 3
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 4
 
 Modificaziun
 emprima versiun
@@ -875,6 +898,16 @@ integraziun
 integraziun
 integraziun
 midada
+integraziun
+aboliziun
+midada dal titel
+midada
+midada
+midada
+aboliziun
+midada
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
 2006, 3326
@@ -882,12 +915,23 @@ Publicaziun en la CUL
 2006, 3326
 2007, 1628
 2010, 2412
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 
 820.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 11a
 Art. 21 al. 4
 Art. 31
 Art. 31 al. 3
@@ -897,6 +941,15 @@ Art. 32 al. 3
 Art. 33
 Art. 33 al. 3
 Art. 33a
+Art. 46
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 47 al. 3
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 4
 Art. 53 al. 1
 Art. 53 al. 2
 Art. 53 al. 3
@@ -905,6 +958,7 @@ Art. 59a
 
 Conclus
 02-12-2001
+18-11-2014
 18-04-2007
 11-12-2008
 11-12-2008
@@ -914,6 +968,15 @@ Conclus
 11-12-2008
 11-12-2008
 11-12-2008
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
 21-12-2006
 21-12-2006
 21-12-2006
@@ -922,6 +985,7 @@ Conclus
 
 Entrada en vigur
 01-09-2002
+01-01-2016
 01-01-2008
 01-10-2009
 01-10-2009
@@ -931,6 +995,15 @@ Entrada en vigur
 01-10-2009
 01-10-2009
 01-10-2009
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2007
 01-01-2007
 01-01-2007
@@ -940,6 +1013,7 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 integraziun
+integraziun
 revisiun totala
 integraziun
 integraziun
@@ -948,6 +1022,15 @@ aboliziun
 revisiun totala
 integraziun
 integraziun
+aboliziun
+midada dal titel
+midada
+midada
+midada
+aboliziun
+midada
+aboliziun
+aboliziun
 midada
 midada
 aboliziun
@@ -955,7 +1038,17 @@ midada
 integraziun
 
 Publicaziun en la CUL
+2014-031
 2007, 1628
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 2006, 3326
 2006, 3326
 2006, 3326
