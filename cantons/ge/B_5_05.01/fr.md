@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2015-01-21"
-source: "https://www.lexfind.ch/tolv/169613/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/169614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -84,7 +84,7 @@ Personnel à temps partiel
 
 Les membres du personnel occupés à temps partiel ne peuvent exercer une activité incompatible avec leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs de
 service.
-Art. 10A(29)Nationalité suisse
+Art. 10A(30)Nationalité suisse
 Les fonctionnaires de police, au sens de l'article 26 de la loi sur la police, du 26 octobre 1957, et les membres du personnel qui sont chargés de procéder à une enquête sur la
 personnalité du candidat à la naturalisation genevoise et sur celle des membres de sa famille, selon l’article 14 de la loi sur la nationalité genevoise, du 13 mars 1992, doivent posséder
 la nationalité suisse.
@@ -242,8 +242,9 @@ Art. 29 Dates et plans
 permettent ou l'exigent.(15)
 4 Les vacances annuelles sont prises en une seule fois lorsque les conditions du service le permettent; elles peuvent toutefois être fractionnées en plusieurs périodes et à condition que
 l’une d’elles représente au moins 3 semaines. En cas de nécessité, un étalement des vacances et une rotation entre les collaborateurs sont organisés.
-5 Les vacances doivent être prises en totalité dans l’année pour laquelle elles sont accordées, à moins que les besoins du service ne le permettent pas; dans ce cas, le report ne peut
-se faire sur plus d’une année.
+5 Les vacances doivent être prises en totalité dans l'année pour laquelle elles sont accordées, à moins que les besoins du service ne le permettent pas; dans ce cas, le report ne peut
+se faire au-delà du 31 août de l'année suivante. Une prolongation exceptionnelle de ce report pour une durée limitée peut être accordée par le secrétaire général, respectivement le
+chef du département.(29)
 Art. 30 Droits et obligations
 1 En cas de maladie ou d’accident survenant pendant les vacances, les jours ainsi perdus, attestés par un certificat médical, ne sont pas considérés comme jours de vacances.
 2 Tant que durent les rapports de service, il est interdit de remplacer les vacances par des prestations en argent ou d’autres avantages.
@@ -259,8 +260,8 @@ absence, notamment pour maladie, maternité, accident, service militaire, servic
 expressément prévus par le présent règlement sont soumis aux dispositions relatives aux congés extraordinaires.
 Art. 32 Congés officiels
 1 Les jours de congés officiels sont :
-a) le 1 er janvier ou le 2 janvier, si le 1 er janvier tombe un dimanche;
 
+a) le 1 er janvier ou le 2 janvier, si le 1 er janvier tombe un dimanche;
 b) le Vendredi Saint;
 c) les lundis de Pâques et de Pentecôte;
 d) l’Ascension;
@@ -277,7 +278,8 @@ Art. 33 Congés spéciaux
 1 Les membres du personnel ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
 
-5 jours (9)
+5
+jours (9)
 
 b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint ou du partenaire enregistré
 
@@ -285,11 +287,13 @@ b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint
 
 c) pour le père : naissance ou adoption d’un enfant, durant l’année qui suit la naissance ou l’accueil de l’enfant
 
-10 jours (17)
+10
+jours (17)
 
 d) dècès du conjoint ou partenaire enregistré
 
-5 jours (9)
+5
+jours (9)
 
 e) décès d’un ascendant ou d’un descendant au 1 er degré
 
@@ -301,7 +305,7 @@ f) décès d’un ascendant ou descendant au 2 e degré
 
 g) décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
-2 jours (9)
+2
 
 h) décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
@@ -327,9 +331,10 @@ m) déménagement (une seule fois par an)
 
 2 jours
 
-n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
-obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants
-jusqu’à 6 ans)
+jours (9)
+
+n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une obligation
+d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6 ans)
 ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 34 Congé maternité
@@ -375,6 +380,7 @@ Art. 38 Remise des pièces
 1 Le membre du personnel régulier et l’agent spécialisé reçoivent, au moment de leur engagement, un exemplaire de toute loi et tout règlement fixant le statut et la rémunération du
 personnel de l’administration ainsi que les prestations sociales.
 2 Chaque membre du personnel reçoit tout document pouvant lui être utile pour l’accomplissement de sa tâche.
+
 Art. 39 Certificat
 A la fin des rapports de service, le membre du personnel reçoit un certificat de sa hiérarchie portant sur la nature et la durée du travail ainsi que sur la qualité de son travail et son
 comportement. A la demande expresse du membre du personnel, le certificat ne porte que sur la nature et la durée du travail.
@@ -452,12 +458,12 @@ Art. 47(15) Procédure
 4 La décision de nomination fait l'objet d'une lettre à l'intéressé.
 Art. 48(15) Lettre de nomination
 1 La lettre de nomination mentionne notamment :
+
 a) la fonction occupée par le fonctionnaire;
 b) le taux d'activité;
 c) la classe et le traitement correspondant.
 2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'une nouvelle lettre du chef du département pour les lettres a et c, du secrétaire général, respectivement
 du directeur général, avec accord du secrétaire général, lorsque cet accord est exigé par le chef du département, pour la lettre b.
-
 Art. 49(15)
 
 Chapitre III Mise au concours des fonctions permanentes
@@ -535,6 +541,7 @@ Art. 59 Absence pour cause de maladie ou d’accident
 a) réduit de moitié, en cas d’absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
+
 b) supprimé après 3 mois d’absence continue ou discontinue.
 2 En cas d'abus ou lorsque la maladie est due à une faute grave de l'employé, le traitement peut être réduit ou supprimé. (15)
 3 En cas d’accident ou lorsque les rapports de service ont duré plus d’une année, les dispositions de l’article 54 sont applicables.
@@ -608,11 +615,11 @@ Art. 75 Durée
 1 La durée du stage est de 6 mois à 2 ans au maximum.
 2 Elle est fixée au début du stage par l’office du personnel qui, dans des cas spéciaux, peut la prolonger ou l’abréger sur préavis du directeur de stage.
 3 En principe, le stagiaire doit tout son temps à l’Etat.
+
 Art. 76(15) Engagement
 L'engagement fait l'objet d'une lettre de l'office du personnel qui mentionne notamment :
 a) le genre de formation à acquérir;
 b) la durée du stage;
-
 c) la désignation du directeur de stage;
 d) le cas échéant, le montant de l'indemnité;
 e) la durée des vacances;
@@ -691,10 +698,10 @@ f) veiller au respect des dispositions relatives aux inventions, aux suggestions
 g) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents;
 h) participer aux efforts de réadaptation des invalides;
 i) participer aux efforts de réhabilitation et de réintégration des auxiliaires sous patronage;
+
 j) veiller à l’exercice normal des droits syndicaux au sein de l’administration.
 Art. 90 Composition
 1 La commission paritaire est composée d’un président et de 18 membres, soit 9 représentants du Conseil d’Etat et 9 représentants du personnel de l’administration.
-
 2 Elle est présidée par un fonctionnaire rattaché au département responsable de l’office du personnel. Le président et son suppléant sont désignés par le Conseil d’Etat. (3)
 3 Les membres de la commission paritaire sont choisis au sein de l’administration.
 4 Le secrétariat de la commission est assuré par l’office du personnel.
@@ -702,7 +709,7 @@ Art. 91(3) Congé
 En plus du temps nécessaire pour participer aux séances de travail, les membres de la commission paritaire représentant le personnel sont mis au bénéfice d’un congé de 5 jours
 ouvrables par année, sans retenue de traitement, pour l’exercice de leur mandat.
 Art. 92 Durée – Désignation
-1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonctions le 1 er avril suivant.
+1 La commission paritaire est constituée pour une durée de 5 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonctions le 1 er décembre suivant.(31)
 2 Le Conseil d’Etat nomme par arrêté les membres de la commission paritaire en veillant à une représentation équitable des départements.
 3 La nomination de 7 représentants du personnel est faite sur proposition du Cartel intersyndical du personnel de l’Etat qui veille à une représentation équitable des divers
 groupements.
@@ -795,7 +802,9 @@ vigueur
 26.03.2014
 26.03.2014
 30.04.2014
+24.09.2014
 14.01.2015
+16.12.2015
 
 31.08.2010
 15.03.2011
@@ -807,7 +816,9 @@ vigueur
 02.04.2014
 02.04.2014
 07.05.2014
+01.01.2016
 21.01.2015
+19.12.2015
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -849,4 +860,6 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 26. n.t. : 11
 27. n.t. : 34A
 28. n. : 10A
-29. n.t. : 10A
+29. n.t. : 29/5
+30. n.t. : 10A
+31. n.t. : 92/1
