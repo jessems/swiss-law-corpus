@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/96617/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/96619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2015 (en vigueur)
+Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -66,21 +66,19 @@ tableaux annexés au présent règlement.
 3
 L'absence manifeste de confort du logement ou un environnement exceptionnellement défavorable sont des éléments qui,
 s'ils sont réalisés, ont chacun pour effet une réduction de 10 % de la valeur locative.
-Art. 4 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14
+Art. 4 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15
 1
 
 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est fixé à 23% (indice
 123) pour la période fiscale 2001-2002, respectivement à 27% (indice 127) pour la période fiscale 2003.
 2
 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 2000 est fixé à :
-– 5% (indice 105) pour la période fiscale 2004 ;
-– 6% (indice 106) pour la période fiscale 2005 ;
-– 7% (indice 107) pour la période fiscale 2006 ;
-– 9% (indice 109) pour la période fiscale 2007 ;
+– 5 % (indice 105) pour la période fiscale 2004 ;
+– 6 % (indice 106) pour la période fiscale 2005 ;
+– 7 % (indice 107) pour la période fiscale 2006 ;
+– 9 % (indice 109) pour la période fiscale 2007 ;
 
 642.11.9.1
-–
-–
 –
 –
 –
@@ -90,14 +88,12 @@ Le taux d'adaptation de la valeur locative fondée sur les données du recenseme
 
 R. détermination de la valeur locative
 
-11% (indice 111) pour la période fiscale 2008 ;
-14% (indice 114) pour la période fiscale 2009 ;
-15% (indice 115) pour la période fiscale 2010 ;
-16% (indice 116) pour la période fiscale 2011 ;
-17% (indice 117) pour la période fiscale 2012 ;
-17% (indice 117) pour la période fiscale 2013 ;
-17% (indice 117) pour la période fiscale 2014 ;
-18% (indice 118) pour la période fiscale 2015.
+11 % (indice 111) pour la période fiscale 2008 ;
+14 % (indice 114) pour la période fiscale 2009 ;
+15 % (indice 115) pour la période fiscale 2010 ;
+16 % (indice 116) pour la période fiscale 2011 ;
+17 % (indice 117) pour les périodes fiscales 2012 à 2014 ;
+18% (indice 118) pour les périodes fiscales 2015 et 2016.
 
 3
 
@@ -921,7 +917,7 @@ Yvorne
 0.85
 
 en vigueur
-Etat au 01.01.2015
+Etat au 01.01.2016
 
 Tableau des modifications ( RVLoc )
 
