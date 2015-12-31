@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.114"
 title: "Reglement betreffend das Übertrittsverfahren"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/107713/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/107720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20367"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Reglement
 betreffend das Übertrittsverfahren *
-Vom 17. Dezember 1991 (Stand 1. August 2013)
+Vom 17. Dezember 1991 (Stand 1. Januar 2016)
 
 Der Bildungsrat des Kantons Zug,
 gestützt auf § 30 Abs. 5 des Schulgesetzes vom 27. September 19901),
@@ -72,6 +72,11 @@ c) die Neigungen und Interessen des Schülers.
 3
 Die diesbezüglichen Feststellungen sind von der Lehrperson in den Beobachtungs- und Beurteilungsunterlagen des Amts für gemeindliche Schulen
 (nachfolgend Beobachtungs- und Beurteilungsunterlagen genannt) festzuhalten. *
+4
+Für den Eintritt ins Langzeitgymnasium gilt ein Orientierungswert von
+5.2, welcher sich aus dem Durchschnitt der Fächer Deutsch, Mathematik sowie Mensch und Umwelt bildet. *
+5
+Die Durchschnittsnote gemäss Absatz 4 wird ausgewiesen. *
 § 4bis *
 Standardaufgaben
 1
@@ -83,13 +88,14 @@ Ergebnisse der Standardaufgaben dürfen nicht zur Berechnung der Zeugnisnoten ve
 Meldung an die Übertrittskommission I *
 1
 Der Rektor meldet der Übertrittskommission I bis Ende Januar die voraussichtliche zahlenmässige Verteilung der Schüler auf die Schularten der Sekundarstufe I. *
-2
-Zwei Tage nach dem 15. März meldet der Rektor der Übertrittskommission I die definitive zahlenmässige Verteilung der Schüler auf die Schularten
-der Sekundarstufe I sowie die fehlenden Einigungen. *
 
 2
 
 412.114
+2
+
+Zwei Tage nach dem 15. März meldet der Rektor der Übertrittskommission I die definitive zahlenmässige Verteilung der Schüler auf die Schularten
+der Sekundarstufe I sowie die fehlenden Einigungen. *
 § 6
 Wiederholung der 6. Primarklasse
 1
@@ -121,15 +127,15 @@ Orientierungsgespräche und Zuweisungsgespräch
 Die Lehrperson der 5. Klasse der Primarstufe orientiert im zweiten Semester in einem Gespräch die Erziehungsberechtigten und ihr Kind über die
 Leistungsanforderungen, die Leistungserfüllung, den Lernfortschritt und die
 Leistungsentwicklung in den Fachkompetenzen sowie in den Lern-, Selbstund Sozialkompetenzen. Sie orientiert auf der Grundlage der Beobachtungsund Beurteilungsunterlagen. *
-2
-Sofern sich die schulische Situation und die Leistungen des Schülers wesentlich verändern, führt sie im ersten Semester der 6. Klasse der Primarstufe ein weiteres Orientierungsgespräch mit den Erziehungsberechtigten und
-dem Kind. *
 
 3
 
 412.114
-3
+2
 
+Sofern sich die schulische Situation und die Leistungen des Schülers wesentlich verändern, führt sie im ersten Semester der 6. Klasse der Primarstufe ein weiteres Orientierungsgespräch mit den Erziehungsberechtigten und
+dem Kind. *
+3
 Die Lehrperson der 6. Klasse der Primarstufe ermittelt im Zuweisungsgespräch mit den Erziehungsberechtigten bis spätestens 15. März, welche
 Schulart der Sekundarstufe I den Fähigkeiten, Interessen und der mutmasslichen Entwicklung des Schülers entspricht. *
 4
@@ -168,7 +174,6 @@ Bei fehlender Einigung hat der Schüler an einem Abklärungstest teilzunehmen.
 4
 Die Übertrittskommission I trifft nach eingehender Prüfung der Vorakten
 und aufgrund eigener Abklärungen bis spätestens Mitte Mai den beschwerdefähigen Zuweisungsentscheid.
-
 4
 
 412.114
@@ -236,6 +241,12 @@ Schulen vom 5. Juni 19823) aufgehoben.
 Inkrafttreten
 1
 Dieses Reglement tritt am 1. August 1992 in Kraft.
+§ 19 *
+Übergangsbestimmung
+1
+Die Ausführungen zum Orientierungswert im Zusammenhang mit dem
+Übertrittsverfahren gelten erstmals für die Schülerinnen und Schüler der
+5. Klassen im Schuljahr 2015/16.
 
 3)
 
@@ -464,6 +475,9 @@ Beschluss
 20.03.2013
 20.03.2013
 20.03.2013
+02.09.2015
+02.09.2015
+02.09.2015
 
 8
 
@@ -492,6 +506,9 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 5 Abs. 1
@@ -518,6 +535,9 @@ Titel 3.
 § 13 Abs. 3
 § 14
 § 17
+§ 4 Abs. 4
+§ 4 Abs. 5
+§ 19
 
 Änderung
 geändert
@@ -544,6 +564,9 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2013/045
@@ -570,6 +593,9 @@ GS 2013/045
 GS 2013/045
 GS 2013/045
 GS 2013/045
+GS 2015/049
+GS 2015/049
+GS 2015/049
 
 412.114
 
@@ -594,6 +620,8 @@ Erlasstitel
 § 4 Abs. 2, a)
 § 4 Abs. 2, b)
 § 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 5
 § 4bis
 §5
 § 5 Abs. 1
@@ -609,8 +637,6 @@ Erlasstitel
 §9
 § 9 Abs. 1
 § 9 Abs. 2
-§ 9 Abs. 3
-§ 9 Abs. 4
 
 Beschluss
 17.12.1991
@@ -632,6 +658,8 @@ Beschluss
 20.03.2013
 20.03.2013
 20.03.2013
+02.09.2015
+02.09.2015
 18.02.2003
 20.03.2013
 20.03.2013
@@ -645,8 +673,6 @@ Beschluss
 20.03.2013
 20.03.2013
 18.02.2003
-20.03.2013
-20.03.2013
 20.03.2013
 20.03.2013
 
@@ -670,6 +696,8 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2016
+01.01.2016
 01.03.2003
 01.08.2013
 01.08.2013
@@ -683,8 +711,6 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.03.2003
-01.08.2013
-01.08.2013
 01.08.2013
 01.08.2013
 
@@ -709,6 +735,8 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -721,8 +749,6 @@ Titel geändert
 Titel geändert
 geändert
 totalrevidiert
-geändert
-geändert
 geändert
 geändert
 
@@ -746,6 +772,8 @@ GS 2013/045
 GS 2013/045
 GS 2013/045
 GS 2013/045
+GS 2015/049
+GS 2015/049
 GS 27, 653
 GS 2013/045
 GS 2013/045
@@ -761,13 +789,13 @@ GS 2013/045
 GS 27, 653
 GS 2013/045
 GS 2013/045
-GS 2013/045
-GS 2013/045
 
 9
 
 412.114
 Element
+§ 9 Abs. 3
+§ 9 Abs. 4
 § 10 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 2
@@ -792,10 +820,13 @@ Titel 3.
 § 14
 § 15
 § 17
+§ 19
 
 10
 
 Beschluss
+20.03.2013
+20.03.2013
 31.08.1999
 20.03.2013
 18.02.2003
@@ -820,8 +851,11 @@ Beschluss
 20.03.2013
 31.08.1999
 20.03.2013
+02.09.2015
 
 Inkrafttreten
+01.08.2013
+01.08.2013
 01.08.2000
 01.08.2013
 01.03.2003
@@ -846,8 +880,11 @@ Inkrafttreten
 01.08.2013
 01.08.2000
 01.08.2013
+01.01.2016
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -872,8 +909,11 @@ totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 
 GS Fundstelle
+GS 2013/045
+GS 2013/045
 GS 26, 393
 GS 2013/045
 GS 27, 653
@@ -898,3 +938,4 @@ GS 26, 393
 GS 2013/045
 GS 26, 393
 GS 2013/045
+GS 2015/049
