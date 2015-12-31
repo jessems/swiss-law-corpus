@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Ordinanza dell'UFT del 14 maggio 2012 concernente l'accesso alla rete ferroviaria (OARF-UFT)"
 short: "OARF-UFT"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20130101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ alla rete ferroviaria
 742.122.4
 
 (OARF-UFT)
-del 14 maggio 2012 (Stato 1° gennaio 2013)
+del 14 maggio 2012 (Stato 1° gennaio 2016)
 
 L’Ufficio federale dei trasporti (UFT),
 visti gli articoli 10 capoverso 2 e 19 dell’ordinanza del 25 novembre 19981
 concernente l’accesso alla rete ferroviaria (OARF),
 ordina:
+
 Art. 1
 
 Prezzo di base
@@ -62,7 +63,6 @@ di trasporto sulle tratte e nelle stazioni di cui all’allegato 2.
 2 Il supplemento viene riscosso anche per la fermata di fine corsa e per quella di
 
 inizio corsa.
-
 RU 2012 3233
 1
 RS 742.122
@@ -111,6 +111,8 @@ fattore 1,15 per le altre corse.
 
 (FFS), fino al 31 dicembre 2015 è concessa alle imprese di trasporto una riduzione
 del 10 per cento sul prezzo dell’energia elettrica per i treni che danno diritto a indennità, i treni navetta per autoveicoli e i treni merci.2
+6 La durata di validità del capoverso 5 è prorogata sino al 31 dicembre 2016.3
+
 Art. 4
 
 Riduzione ETCS
@@ -131,26 +133,26 @@ Flüelen–Chiasso.
 2 La domanda, da presentare all’UFT, va rinnovata ogni anno.
 3 Essa deve comprendere:
 
-2
-
-2
-
 a.
+2
+3
+
+2
 
 l’elenco dei veicoli per cui viene richiesta la riduzione ETCS;
+Introdotto dal n. I dell’O dell’UFT del 25 gen. 2013, in vigore dal 1° gen. 2013
+(RU 2013 395).
+Introdotto dal n. I dell’O dell’UFT del 10 dic. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5689).
+
+O concernente l’accesso alla rete ferroviaria. O dell’UFT
 
 b.
 
+742.122.4
+
 la documentazione attestante che questi veicoli sono impiegati regolarmente
 su una delle tratte indicate al capoverso 1.
-
-Introdotto dal n. I dell’O dell’UFT del 25 gen. 2013, in vigore dal 1° gen. 2013
-(RU 2013 395).
-
-Ordinanza dell’UFT relativa all’ordinanza concernente l’accesso
-alla rete ferroviaria
-
-742.122.4
 
 4 In base all’autorizzazione dell’UFT, il gestore dell’infrastruttura della tratta inte-
 
@@ -200,7 +202,7 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-Le disposizioni esecutive del 7 giugno 19993 dell’ordinanza sull’accesso alla rete
+Le disposizioni esecutive del 7 giugno 19994 dell’ordinanza sull’accesso alla rete
 ferroviaria sono abrogate.
 Art. 9
 
@@ -208,7 +210,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
-3
+4
 
 [RU 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
 
@@ -279,8 +281,7 @@ nessuna
 
 4
 
-Ordinanza dell’UFT relativa all’ordinanza concernente l’accesso
-alla rete ferroviaria
+O concernente l’accesso alla rete ferroviaria. O dell’UFT
 
 a. Scartamento normale:
 
@@ -342,6 +343,7 @@ Bussigny/Renens VD
 210.1 Yverdon-les-Bains – Neuchâtel
 211 Orbe – Chavornay
 220 (Neuchâtel –) Kerzers – Bern
+226 Delémont – Moutier
 
 3. Categoria B con fattore domanda 1
 101 Lausanne-Flon – Echallens – Bercher
@@ -364,6 +366,7 @@ Bussigny/Renens VD
 611 Andermatt – Disentis/Mustér
 612 Andermatt – Göschenen
 615 Oberwald – Gletsch – Realp
+635 Lugano – Ponte Tresa
 
 5
 
@@ -375,7 +378,6 @@ a. Scartamento normale:
 
 b. Scartamento ridotto:
 
-226
 229
 230
 232
@@ -386,7 +388,6 @@ b. Scartamento ridotto:
 297
 298
 
-635
 643
 644
 655
@@ -396,7 +397,6 @@ b. Scartamento ridotto:
 910
 940
 
-Delémont – Moutier
 Basel SBB GB St. Jakob – Ruchfeld
 Delémont – Basel SBB
 Lengnau – Grenchenberg – Moutier
@@ -451,6 +451,7 @@ Brugg Süd (– Lupfig)
 705 Bülach – Winterthur
 711 Zürich Altstetten (– Zug Chollermüli)
 712 Zürich HB – Sihlbrugg
+713 (Uetliberg –) Ringlikon – Zürich
 
 6
 
@@ -458,7 +459,6 @@ Brugg Süd (– Lupfig)
 959
 960
 
-Lugano – Ponte Tresa
 Aarau – Schöftland
 Aarau – Menziken
 Wohlen – Bremgarten – Dietikon
@@ -472,8 +472,7 @@ Klosters – Sagliains
 Sagliains Abzweigung Sasslatschtunnel – Sasslatsch Abzweigung
 Samedan – Pontresina
 
-Ordinanza dell’UFT relativa all’ordinanza concernente l’accesso
-alla rete ferroviaria
+O concernente l’accesso alla rete ferroviaria. O dell’UFT
 
 a. Scartamento normale:
 
@@ -481,17 +480,14 @@ a. Scartamento normale:
 
 b. Scartamento ridotto:
 
-713
-
-(Uetliberg –) Ringlikon – Zürich
 Giesshübel
-721 Pfäffikon SZ – Ziegelbrücke
-735 Meilen – Rapperswil
-736 Rapperswil – Uznach
-755 Wettingen – Würenlos
-757 Effretikon – Wetzikon – Bäretswil
-760 Oberglatt – Bülach
-770 (Waldshut –) frontiera – Trasadingen
+Pfäffikon SZ – Ziegelbrücke
+Meilen – Rapperswil
+Rapperswil – Uznach
+Wettingen – Würenlos
+Effretikon – Wetzikon – Bäretswil
+Oberglatt – Bülach
+(Waldshut –) frontiera – Trasadingen
 – Schaffhausen – Thayngen – frontiera
 (– Singen)
 820 Kreuzlingen – Romanshorn – Rorschach
@@ -511,6 +507,14 @@ Romanshorn West (– Rorschach)
 880 Rorschach – St. Margrethen – Sargans
 900 Ziegelbrücke – Sargans
 905 Sargans – Chur
+721
+735
+736
+755
+757
+760
+770
+
 4. Categoria C
 102 Renens VD TL – Lausanne-Flon
 111 Puidoux-Chexbres – Vevey
@@ -535,6 +539,9 @@ Delémont
 Fribourg
 254 Romont – Bulle
 255.1 Ins – Muntelier (– Murten)
+255.2 Murten – Givisiez (– Fribourg)
+411 Moutier – Solothurn West
+415 Busswil – Büren an der Aare
 
 4. Categoria C
 112 Vevey – Blonay
@@ -558,6 +565,9 @@ Tramelan – Tavannes
 313 Grütschalp – Mürren
 413 Solothurn – Niederbipp – Oensingen
 414 Niederbipp – Langenthal – St. Urban
+Ziegelei
+474 Meiringen – Innertkirchen
+502 Liestal – Waldenburg
 
 7
 
@@ -569,40 +579,9 @@ a. Scartamento normale:
 
 b. Scartamento ridotto:
 
-255.2 Murten – Givisiez (– Fribourg)
-411 Moutier – Solothurn West
-415 Busswil – Büren an der Aare
-443 Sumiswald-Grünen – Wasen i.E.
-444 Sumiswald-Grünen – Affoltern-Weier
-– Huttwil
-445 Langenthal – Huttwil – Wolhusen
-460 Langnau – Fluhmühle (– Luzern)
-503 Sissach – Läufelfingen – Olten Nord
-511 Triengen-Winikon – Sursee
-602 (Luzern –) Gütsch – Immensee
-631 Cadenazzo Ovest – frontiera (– Luino)
-645 (Lenzburg –) Gruemet – Wettingen
-651 Lenzburg – Hübeli LU (– Emmenbrücke)
-652 Villmergen – Wohlen
-701 (Waldshut –) frontiera – Koblenz –
-Turgi
-706 Stein-Säckingen – Koblenz – Eglisau
-736 Uznach – Ziegelbrücke – Glarus –
-Linthal
-754 Winterthur Grüze – Bauma – Rüti
-757 Bäretswil – Bauma
-761 Niederweningen – Oberglatt
-818 Etzwilen – Ramsen – frontiera
-(– Singen)
-820 Schaffhausen – Kreuzlingen
-821 Oberwinterthur – Etzwilen
-830 Wil – Weinfelden – Kreuzlingen
-870 Wattwil – Nesslau-Neu St. Johann
-872 Wil – Lichtensteig (– Wattwil)
+443
+444
 
-Ziegelei
-474 Meiringen – Innertkirchen
-502 Liestal – Waldenburg
 505 Basel Dreispitz– Aesch BL Dorf
 506.1 Rodersdorf – Basel Heuwaage
 506.2 Basel Ruchfeld– Dornach
@@ -620,8 +599,60 @@ Ziegelei
 950 St. Moritz – Campocologno – Tirano
 960 Bever – Scuol-Tarasp
 
+445
+460
+503
+511
+602
+631
+645
+651
+652
+701
+706
+736
+754
+757
+761
+818
+820
+821
+830
+870
+872
+
+Sumiswald-Grünen – Wasen i.E.
+Sumiswald-Grünen – Affoltern-Weier
+– Huttwil
+Langenthal – Huttwil – Wolhusen
+Langnau – Fluhmühle (– Luzern)
+Sissach – Läufelfingen – Olten Nord
+Triengen-Winikon – Sursee
+(Luzern –) Gütsch – Immensee
+Cadenazzo Ovest – frontiera (– Luino)
+(Lenzburg –) Gruemet – Wettingen
+Lenzburg – Hübeli LU (– Emmenbrücke)
+Villmergen – Wohlen
+(Waldshut –) frontiera – Koblenz –
+Turgi
+Stein-Säckingen – Koblenz – Eglisau
+Uznach – Ziegelbrücke – Glarus –
+Linthal
+Winterthur Grüze – Bauma – Rüti
+Bäretswil – Bauma
+Niederweningen – Oberglatt
+Etzwilen – Ramsen – frontiera
+(– Singen)
+Schaffhausen – Kreuzlingen
+Oberwinterthur – Etzwilen
+Wil – Weinfelden – Kreuzlingen
+Wattwil – Nesslau-Neu St. Johann
+Wil – Lichtensteig (– Wattwil)
+
 5. Categoria D
 nessuna
+
+8
 
 5. Categoria D
 Reti tranviarie di Zurigo, Basilea, Berna,
@@ -631,18 +662,15 @@ Riffelalp – Hotel Riffelalp;
 Basel Bhf SBB – Münchensteinerstrasse e
 Basel Schänzli – Pratteln (BLT)
 
-8
-
 742.122.4
 
-Ordinanza dell’UFT relativa all’ordinanza concernente l’accesso
-alla rete ferroviaria
+O concernente l’accesso alla rete ferroviaria. O dell’UFT
 
 Allegato 2
 (art. 2)
 
-Tratte e stazioni con supplemento per le fermate
-ai sensi dell’articolo 19a capoverso 4 OARF
+Tratte e stazioni con supplemento per le fermate ai sensi
+dell’articolo 19a capoverso 4 OARF
 1. Tratte
 a. Scartamento normale:
 
@@ -694,6 +722,7 @@ b. Scartamento ridotto:
 514 Zofingen – Suhr – Lenzburg
 520 (Basel SBB –) Basel Nord – Basel Bad. Bf.
 550 Rupperswil – Brugg AG
+600.2 (Altdorf –) Rynächt – GBT – Giustizia (– Bellinzona),
 
 nessuna
 
@@ -703,7 +732,6 @@ nessuna
 
 a. Scartamento normale:
 
-600.2 (Altdorf –) Rynächt – GBT – Giustizia (– Bellinzona),
 dall’entrata in servizio
 601.1 Biasca – Bellinzona – Lugano – Chiasso
 601.2 Erstfeld – Göschenen – Biasca
@@ -759,8 +787,7 @@ b. Scartamento ridotto:
 
 742.122.4
 
-Ordinanza dell’UFT relativa all’ordinanza concernente l’accesso
-alla rete ferroviaria
+O concernente l’accesso alla rete ferroviaria. O dell’UFT
 
 2. Stazioni
 a. Scartamento normale:
@@ -821,6 +848,7 @@ Thalwil
 Turgi
 Vevey
 Wädenswil
+Weinfelden
 
 nessuna
 
@@ -830,7 +858,6 @@ nessuna
 
 a. Scartamento normale:
 
-Weinfelden
 Wetzikon
 Wil SG
 Winterthur
@@ -849,16 +876,14 @@ Ferrovie
 
 b. Scartamento ridotto:
 
-Ordinanza dell’UFT relativa all’ordinanza concernente l’accesso
-alla rete ferroviaria
+O concernente l’accesso alla rete ferroviaria. O dell’UFT
 
 742.122.4
-
 Allegato 3
 (art. 5)
 
-Stazioni di smistamento con prestazioni supplementari
-di smistamento
+Stazioni di smistamento con prestazioni supplementari di
+smistamento
 1.
 
 Stazione di smistamento di frontiera Basel RB
