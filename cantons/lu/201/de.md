@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "201"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/56150/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/56151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10572"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 201
 Verordnung
 über das Zivilstandswesen
-vom 25. September 2001 (Stand 1. Januar 2014)
+vom 25. September 2001 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 20001,
@@ -39,15 +39,10 @@ Gemeinden, in denen kein Zivilstandsamt besteht, bezeichnen für die Entgegennah
 und Weiterleitung von Todesanzeigen über die in der Wohngemeinde verstorbenen Personen eine Amtsstelle.
 1
 
-§ 2
-1
-
 1
 
 *
 
-Finanzierung
-Die Gemeinde trägt die Kosten des Zivilstandswesens.
 SRL Nr. 200
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
@@ -56,6 +51,18 @@ G 2001 437
 2
 
 Nr. 201
+
+§ 1c *
+
+Einbürgerungsverfahren für ausländische Personen
+Das zuständige Zivilstandsamt nimmt ausländische Personen vor dem Einbürgerungsverfahren in das Schweizerische Personenstandsregister auf.
+1
+
+§ 2
+1
+
+Finanzierung
+Die Gemeinde trägt die Kosten des Zivilstandswesens.
 
 2
 
@@ -103,18 +110,8 @@ a.
 das Zivilstandsamt am luzernischen Wohnsitz einer der betroffenen Personen,
 b.
 das Zivilstandsamt am luzernischen Heimatort einer der betroffenen Personen,
-c.
-das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
-2
-Verwaltungsverfügungen des Bundes werden vom Zivilstandsamt am Heimatort einer
-der betroffenen Personen beurkundet.
 1
 
-3
-
-Die Gerichte und die Verwaltungsbehörden legen fest, welches Zivilstandsamt gemäss
-Absatz 1a oder b für die Beurkundung zuständig ist, und teilen diesem ihr Urteil oder
-ihre Verfügung nach Eintritt der Rechtskraft mit.
 2
 3
 
@@ -133,6 +130,17 @@ SR 211.112.2 (Zivilstandsverordnung vom 28. April 2004)
 Nr. 201
 
 3
+
+c.
+das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
+2
+Verwaltungsverfügungen des Bundes werden vom Zivilstandsamt am Heimatort einer
+der betroffenen Personen beurkundet.
+3
+
+Die Gerichte und die Verwaltungsbehörden legen fest, welches Zivilstandsamt gemäss
+Absatz 1a oder b für die Beurkundung zuständig ist, und teilen diesem ihr Urteil oder
+ihre Verfügung nach Eintritt der Rechtskraft mit.
 
 2 Geschäftsführung
 § 5
@@ -191,6 +199,7 @@ Erlass
 §1
 § 1a
 § 1b
+§ 1c
 § 2 Abs. 2
 § 3 Abs. 2
 § 3 Abs. 3
@@ -207,6 +216,7 @@ Beschlussdatum
 10.05.2005
 10.05.2005
 11.11.2003
+22.09.2015
 11.11.2003
 11.11.2003
 11.11.2003
@@ -223,6 +233,7 @@ Inkrafttreten
 01.07.2005
 01.07.2005
 01.01.2004
+01.01.2016
 01.01.2004
 01.01.2004
 01.01.2004
@@ -240,6 +251,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -255,6 +267,7 @@ G 2001 437
 G 2005 186
 G 2005 186
 G 2003 383
+G 2015 237
 G 2003 383
 G 2003 383
 G 2003 383
@@ -286,6 +299,7 @@ Beschlussdatum
 10.05.2005
 10.05.2005
 04.12.2012
+22.09.2015
 
 Inkrafttreten
 01.01.2002
@@ -302,6 +316,7 @@ Inkrafttreten
 01.07.2005
 01.07.2005
 01.01.2013
+01.01.2016
 
 Element
 Erlass
@@ -318,6 +333,7 @@ Erlass
 §4
 § 4a
 Anhang 1
+§ 1c
 
 Änderung
 Erstfassung
@@ -334,6 +350,7 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+eingefügt
 
 Fundstelle G
 G 2001 437
@@ -350,6 +367,7 @@ G 2005 186
 G 2005 186
 G 2005 186
 G 2012 349
+G 2015 237
 
 Nr. 201-A1
 
