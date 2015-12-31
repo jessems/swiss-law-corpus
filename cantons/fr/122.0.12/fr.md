@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/18757/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/18758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -39,22 +39,31 @@ La Direction de l’instruction publique, de la culture et du sport a dans ses
 attributions :
 a) l’enseignement obligatoire ;
 b) l’enseignement du degré secondaire 2 de formation générale ;
-
+c) …
 1
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
-c) l’enseignement professionnel du degré tertiaire dans le domaine santésocial ;
-d) la formation professionnelle du personnel enseignant ;
-e) les affaires universitaires ;
-f) l’orientation scolaire et professionnelle ;
-g) …
-h) la formation des adultes ;
-i) l’octroi de subsides de formation ;
-j) la promotion des activités culturelles ;
-k) les institutions culturelles de l’Etat ;
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+
+la formation professionnelle du personnel enseignant ;
+les affaires universitaires ;
+l’orientation scolaire et professionnelle ;
+…
+la formation des adultes ;
+l’octroi de subsides de formation ;
+la promotion des activités culturelles ;
+les institutions culturelles de l’Etat, à l’exception des Archives de
+l’Etat ;
 l) la conservation des sites archéologiques et des biens culturels ainsi que
 la protection des curiosités naturelles mobilières ;
 m) l’éducation physique et la promotion du sport,
@@ -80,6 +89,7 @@ kbis)la médiation en matière civile et pénale ;
 l) l’application et l’exécution des sanctions pénales ;
 lbis) la probation ;
 m) le barreau et le notariat ;
+
 2
 
 Attributions des Directions et de la Chancellerie – O
@@ -118,35 +128,31 @@ p) les forêts, les mesures de protection contre les catastrophes naturelles et
 la faune ;
 q) les vignes de l’Etat,
 et les autres tâches placées dans sa compétence.
-Art. 5
-
-Direction de l’économie et de l’emploi
-
+Art. 5 Direction de l’économie et de l’emploi
 La Direction de l’économie et de l’emploi a dans ses attributions :
 a) le développement économique ;
-
+b) la politique de l’emploi et la lutte contre le chômage ;
 3
 
 Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
-b)
 c)
 d)
 e)
 f)
 g)
 
-la politique de l’emploi et la lutte contre le chômage ;
 les relations du travail ;
 la protection des travailleurs ;
 le registre du commerce ;
 la formation professionnelle ;
-l’enseignement professionnel initial dans les domaines de l’artisanat, de
-l’industrie, du commerce, de la technique, de la santé, du social et des
-arts visuels, ainsi que le perfectionnement professionnel ;
-h) la formation supérieure et postgrade en technique et gestion ;
+l’enseignement professionnel initial et supérieur dans les domaines de
+l’artisanat, de l’industrie, du commerce, de la technique, de la santé, du
+social et des arts visuels, ainsi que le perfectionnement professionnel ;
+h) l’enseignement professionnel et la recherche appliquée de degré
+tertiaire A ;
 i) …
 j) l’énergie ;
 k) les relations avec les Entreprises électriques fribourgeoises ;
@@ -157,7 +163,9 @@ o) les relations politiques et économiques avec les entreprises de transport
 du courrier et de télécommunications,
 et les autres tâches placées dans sa compétence.
 Art. 6
+
 Direction de la santé et des affaires sociales
+
 La Direction de la santé et des affaires sociales a dans ses attributions :
 a) la promotion de la santé et la prévention ;
 b) la planification sanitaire ;
@@ -171,6 +179,7 @@ i) l’aide sociale ;
 j) les assurances sociales ;
 k) le bien-être des personnes âgées ;
 l) l’intégration sociale des personnes handicapées ;
+
 4
 
 Attributions des Directions et de la Chancellerie – O
@@ -251,7 +260,7 @@ b) les relations entre le Conseil d’Etat et le Grand Conseil, en
 collaboration avec le Secrétariat du Grand Conseil ;
 c) l’information et le droit d’accès aux documents ;
 cbis)la protection des données ;
-d) les publications officielles ;
+cter) l’archivage des documents des organes publics ;
 
 6
 
@@ -259,6 +268,7 @@ Attributions des Directions et de la Chancellerie – O
 
 122.0.12
 
+d) les publications officielles ;
 e) le service des langues ;
 f) la coordination des relations extérieures ;
 g) les achats de matériel et les imprimés ;
