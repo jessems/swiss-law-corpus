@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Bundesgesetz vom 11. Dezember 2009 über die Kulturförderung (Kulturförderungsgesetz, KFG)"
 short: "KFG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20130101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ Bundesgesetz
 442.1
 
 (Kulturförderungsgesetz, KFG)
-vom 11. Dezember 2009 (Stand am 1. Januar 2013)
+vom 11. Dezember 2009 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 69 Absatz 2 und 70 Absatz 3 der Bundesverfassung1,
+gestützt auf die Artikel 67a Absätze 1 und 3, 69 Absatz 2 und 70 Absatz 3
+der Bundesverfassung1,2
 nach Einsicht in die Botschaften des Bundesrats vom 8. Juni 2007 zum
-Kulturförderungsgesetz2 und zum Pro-Helvetia-Gesetz3,
+Kulturförderungsgesetz3 und zum Pro-Helvetia-Gesetz4,
 beschliesst:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -53,30 +54,31 @@ Geltungsbereich
 halten:
 a.
 
-Nationalbibliotheksgesetz vom 18. Dezember 19924;
+Nationalbibliotheksgesetz vom 18. Dezember 19925;
 
 b.
 
-Museums- und Sammlungsgesetz vom 12. Juni 20095;
+Museums- und Sammlungsgesetz vom 12. Juni 20096;
 
 c.
 
-Bundesgesetz vom 6. Oktober 19956 über Finanzhilfen für die Erhaltung und
+Bundesgesetz vom 6. Oktober 19957 über Finanzhilfen für die Erhaltung und
 Förderung der rätoromanischen und italienischen Sprache und Kultur;
 
 AS 2011 6127
 1
 SR 101
 2
-BBl 2007 4819
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
 3
-BBl 2007 4857
+BBl 2007 4819
 4
-SR 432.21
+BBl 2007 4857
 5
-SR 432.30
+SR 432.21
 6
-[AS 1996 2280 2514. AS 2009 6605 Anhang Ziff. I].
+SR 432.30
 
 1
 
@@ -86,16 +88,17 @@ Kulturförderung
 
 d.
 
-Filmgesetz vom 14. Dezember 20017;
+Filmgesetz vom 14. Dezember 20018;
 
 e.
 
-Kulturgütertransfergesetz vom 20. Juni 20038;
+Kulturgütertransfergesetz vom 20. Juni 20039;
 
 f.
 
-Bundesgesetz vom 1. Juli 19669 über den Natur- und Heimatschutz.
+Bundesgesetz vom 1. Juli 196610 über den Natur- und Heimatschutz;
 
+g.11 Schweizerschulengesetz vom 21. März 201412.
 2 Von diesem Vorbehalt ausgenommen sind die Finanzierungsbestimmungen nach
 
 Artikel 27 dieses Gesetzes.
@@ -142,30 +145,36 @@ erforderlich mit ihnen zusammen.
 
 rung zusammenarbeiten sowie privatrechtlichen Körperschaften beitreten.
 
+7
+8
+9
+10
+11
+12
+
+2
+
+[AS 1996 2280 2514. AS 2009 6605 Anhang Ziff. I].
+SR 443.1
+SR 444.1
+SR 451
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+SR 418.0
+
+Kulturförderungsgesetz
+
+442.1
+
 2. Kapitel: Kulturförderung
 1. Abschnitt: Allgemeine Voraussetzungen
 Art. 6
 
 Gesamtschweizerisches Interesse
 
-1 Der Bund unterstützt nur Projekte, Institutionen und Organisationen, an denen ein
+1 Der Bund unterstützt unter Vorbehalt von Artikel 12 nur Projekte, Institutionen
 
-gesamtschweizerisches Interesse besteht.
-
-7
-8
-9
-
-2
-
-SR 443.1
-SR 444.1
-SR 451
-
-442.1
-
-Bundesgesetz
-
+und Organisationen, an denen ein gesamtschweizerisches Interesse besteht.13
 2 Ein gesamtschweizerisches Interesse liegt insbesondere vor, wenn:
 
 a.
@@ -210,6 +219,9 @@ Art. 8
 Priorisierung
 
 Der Bund unterstützt bevorzugt Projekte, die:
+
+13
+
 a.
 
 der Bevölkerung den Zugang zur Kultur ermöglichen oder erleichtern;
@@ -219,8 +231,17 @@ b.
 einen besonderen Beitrag zur Bewahrung oder Entwicklung der kulturellen
 oder sprachlichen Vielfalt leisten.
 
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+
+3
+
+442.1
+
+Kulturförderung
+
 2. Abschnitt: Förderungs- und Unterstützungsmassnahmen
-Art. 910
+Art. 914
 
 Soziale Sicherheit der Kulturschaffenden
 
@@ -234,22 +255,16 @@ die Pensionskasse der Person, welche die Finanzhilfe erhält; oder
 b.
 
 eine andere Vorsorgeform nach Artikel 82 Absatz 2 des Bundesgesetzes
-vom 25. Juni 198211 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge dieser Person.
+vom 25. Juni 198215 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge dieser Person.
 
 2 Der Bundesrat legt den prozentualen Anteil fest.
 
-10
-11
+Art. 9a16
 
-Dieser Art. ist am 1. Jan. 2013 in Kraft getreten (AS 2012 6077).
-SR 831.40
+Kulturelle Teilhabe
 
-3
-
-442.1
-
-Kulturförderung
-
+Der Bund kann Vorhaben zur Stärkung der Teilhabe der Bevölkerung am kulturellen
+Leben unterstützen.
 Art. 10
 
 Massnahmen zur Bewahrung des kulturellen Erbes
@@ -272,7 +287,43 @@ Art. 12
 
 Förderung der musikalischen Bildung
 
-Der Bund fördert in Ergänzung zu kantonalen und kommunalen Bildungsmassnahmen die musikalische Bildung.
+1 Der Bund fördert in Ergänzung zu kantonalen und kommunalen Bildungsmassnah-
+
+men die musikalische Bildung.
+
+14
+15
+16
+
+4
+
+Dieser Art. ist am 1. Jan. 2013 in Kraft getreten (AS 2012 6077).
+SR 831.40
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+
+Kulturförderungsgesetz
+
+442.1
+
+2 Er fördert die Aus- und Weiterbildung von Leiterinnen und Leitern sowie das
+
+Angebot an Musiklagern und Musikkursen für Kinder und Jugendliche. Dazu führt
+er das Programm «Jugend und Musik».17
+3 Er kann den Vollzug des Programms «Jugend und Musik» auf Dritte übertragen.18
+
+Art. 12a19
+
+Tarife an Musikschulen
+
+1 Musikschulen, die von Kantonen oder Gemeinden unterstützt werden, sehen für
+
+alle Kinder und Jugendlichen bis zum Abschluss der Sekundarstufe II Tarife vor, die
+deutlich unter den Tarifen für Erwachsene liegen.
+2 Sie berücksichtigen bei der Festlegung der Tarife die wirtschaftliche Situation der
+Eltern oder anderer Unterhaltspflichtiger sowie den erhöhten Ausbildungsbedarf
+musikalisch Begabter.
+
 Art. 13
 
 Preise, Auszeichnungen und Ankäufe
@@ -298,10 +349,13 @@ Der Bund kann Organisationen von Kulturschaffenden und von kulturell tätigen
 Laien unterstützen.
 Art. 15
 
-Leseförderung
+Lese- und Literaturförderung20
 
-Der Bund kann Massnahmen treffen, die der Bekämpfung des Illettrismus und der
+1 Der Bund kann Massnahmen treffen, die der Bekämpfung des Illettrismus und der
+
 Förderung des Lesens dienen.
+2 Er kann Massnahmen zur Förderung der Literatur treffen.21
+
 Art. 16
 
 Kulturelle Anlässe und Projekte
@@ -309,9 +363,30 @@ Kulturelle Anlässe und Projekte
 1 Der Bund kann kulturelle Anlässe durchführen oder sich an deren Organisation
 
 und Finanzierung beteiligen.
-2 Er kann Projekte unterstützen, die:
+17
+18
+19
+20
+21
 
-4
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+Eingefügt durch Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+
+5
+
+442.1
+
+Kulturförderung
+
+2 Er kann Projekte unterstützen, die:
 
 a.
 
@@ -321,10 +396,6 @@ ein breites Publikum ansprechen; oder
 b.
 
 besonders innovativ und geeignet sind, neue kulturelle Impulse zu geben.
-
-442.1
-
-Bundesgesetz
 
 Art. 17
 
@@ -379,6 +450,9 @@ Internationale Zusammenarbeit
 
 Der Bundesrat kann zur Förderung der internationalen Beziehungen völkerrechtliche
 oder privatrechtliche Verträge abschliessen über:
+
+6
+
 a.
 
 die kulturelle Zusammenarbeit;
@@ -387,21 +461,17 @@ b.
 
 die finanzielle Beteiligung an internationalen Kulturförderungsmassnahmen.
 
+Kulturförderungsgesetz
+
 Art. 23
-
-Unterstützungsmassnahmen
-
-1 Für die Massnahmen nach den Artikeln 10, 12, 13, 14, 15, 16 Absätze 1 und 2
-
-Buchstabe a, 17 und 18 sowie die damit in unmittelbarem Zusammenhang stehenden
-Vermittlungsmassnahmen ist das Bundesamt für Kultur zuständig.
-
-5
 
 442.1
 
-Kulturförderung
+Unterstützungsmassnahmen
 
+1 Für die Massnahmen nach den Artikeln 9a, 10, 12–15, 16 Absätze 1 und 2 Buch-
+
+stabe a, 17 und 18 sowie die damit in unmittelbarem Zusammenhang stehenden Vermittlungsmassnahmen ist das Bundesamt für Kultur zuständig.22
 2 Für die Massnahmen nach den Artikeln
 
 11, 16 Absatz 2 Buchstabe b, 19, 20 und
@@ -428,7 +498,7 @@ sowie durch die Übernahme von Patronaten oder durch andere nicht geldwerte
 Leistungen erfolgen.
 3 Finanzhilfen können auch durch einen Leistungsvertrag im Sinne von Artikel 16
 
-Absatz 2 des Subventionsgesetzes vom 5. Oktober 199012 gewährt werden.
+Absatz 2 des Subventionsgesetzes vom 5. Oktober 199023 gewährt werden.
 Art. 26
 
 Verfahrensrechtliche Bestimmungen
@@ -439,6 +509,19 @@ behalt von Absatz 2, nach den allgemeinen Bestimmungen der Bundesrechtspflege.
 Bei Beschwerden gegen Finanzhilfen bis und mit 100 000 Franken kommt ein
 vereinfachtes und verkürztes Verfahren zur Anwendung, mit dem der Verwaltungsaufwand und die Kosten deutlich niedriger ausfallen.
 2 In Beschwerdeverfahren ist die Rüge der Unangemessenheit unzulässig.
+
+22
+23
+
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+SR 616.1
+
+7
+
+442.1
+
+Kulturförderung
 
 5. Abschnitt: Finanzierung und Steuerung
 Art. 27
@@ -452,25 +535,11 @@ Schwerpunkte für diesen Zeitraum.
 2 Der Bund hört die Kantone, Städte und Gemeinden sowie die interessierten Kreise
 
 vorgängig an.
-
-12
-
-6
-
-SR 616.1
-
-442.1
-
-Bundesgesetz
-
 3 Die Bundesversammlung bewilligt folgende Zahlungsrahmen und Verpflichtungs-
 
 kredite:
-a.
-
-je einen Zahlungsrahmen für die Massnahmen nach den Artikeln 10, 12, 13,
-14, 15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18 sowie für die Massnahmen nach den Artikeln 11, 16 Absatz 2 Buchstabe b, 19, 20 und 21;
-
+a.24 je einen Zahlungsrahmen für die Massnahmen nach den Artikeln 9a, 10,
+12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18 sowie für die Massnahmen nach den Artikeln 11, 16 Absatz 2 Buchstabe b und 19–21;
 b.
 
 die Zahlungsrahmen für die spezialgesetzlichen Förderungsbereiche;
@@ -478,7 +547,7 @@ die Zahlungsrahmen für die spezialgesetzlichen Förderungsbereiche;
 c.
 
 einen Rahmenkredit nach Artikel 16a des Bundesgesetzes vom 1. Juli
-196613 über den Natur- und Heimatschutz für den Bereich Heimatschutz und
+196625 über den Natur- und Heimatschutz für den Bereich Heimatschutz und
 Denkmalpflege.
 
 Art. 28
@@ -487,7 +556,7 @@ Förderungskonzepte
 
 1 Das EDI erlässt Förderungskonzepte für einzelne Bereiche der Kulturförderung
 
-nach den Artikeln 10, 12, 13, 14, 15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18.
+nach den Artikeln 9a, 10, 12–15, 16 Absätze 1 und 2 Buchstabe a, 17 und 18.26
 2 Die
 
 Förderungskonzepte legen die Förderungsziele, die Förderungsinstrumente
@@ -513,22 +582,28 @@ Statistik und Evaluation
 1 Das Bundesamt für Statistik führt eine Kulturstatistik. Diese gibt insbesondere
 
 Auskunft über die Subventionen der öffentlichen Hand und die Beiträge von Privaten an die Kultur.
+24
+25
+26
+
+8
+
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+SR 451
+Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5587; BBl 2015 497).
+
+Kulturförderungsgesetz
+
+442.1
+
 2 Der Bund überprüft periodisch die Wirksamkeit seiner Kulturpolitik und der ge-
 
 troffenen Förderungsmassnahmen.
 3 Die Ergebnisse der Überprüfung werden veröffentlicht. Das Bundesamt für Kultur
 
 gibt den interessierten Kreisen Gelegenheit, zu den Ergebnissen Stellung zu nehmen.
-
-13
-
-SR 451
-
-7
-
-442.1
-
-Kulturförderung
 
 3. Kapitel: Stiftung Pro Helvetia
 1. Abschnitt: Allgemeine Bestimmungen
@@ -584,12 +659,17 @@ werden.
 3 Der Bundesrat kann die Mitglieder des Stiftungsrats aus wichtigen Gründen abbe-
 
 rufen.
+
+9
+
+442.1
+
+Kulturförderung
+
 4 Die Mitglieder des Stiftungsrats wahren die Interessen der Stiftung. Bei einem
 
 Interessenkonflikt tritt das betreffende Mitglied in den Ausstand. Dauerhafte Interessenkonflikte schliessen eine Mitgliedschaft aus.
 5 Der Stiftungsrat hat folgende Aufgaben:
-
-8
 
 a.
 
@@ -599,10 +679,6 @@ Ziele und erstattet dem Bundesrat Bericht über deren Erreichung.
 b.
 
 Er verabschiedet das Budget.
-
-442.1
-
-Bundesgesetz
 
 c.
 
@@ -635,7 +711,7 @@ Er erlässt die Geschäftsordnung und die Beitragsverordnung der Stiftung.
 6 Für das Honorar der Mitglieder des Stiftungsrats und für weitere mit diesen Per-
 
 sonen vereinbarte Vertragsbedingungen gilt Artikel 6a des Bundespersonalgesetzes
-vom 24. März 200014 (BPG) sinngemäss.
+vom 24. März 200027 (BPG) sinngemäss.
 Art. 35
 
 Geschäftsleitung
@@ -669,26 +745,25 @@ Art. 36
 Revisionsstelle
 
 1 Die Revisionsstelle wird vom Bundesrat gewählt.
+27
+
+10
+
+SR 172.220.1
+
+Kulturförderungsgesetz
+
+442.1
+
 2 Der Prüfauftrag, die Stellung, Befähigung, Unabhängigkeit, Amtsdauer und Be-
 
-richterstattung der Revisionsstelle richten sich, unter Vorbehalt von Absatz 3, sinngemäss nach den Artikeln 727–731a des Obligationenrechts15.
+richterstattung der Revisionsstelle richten sich, unter Vorbehalt von Absatz 3, sinngemäss nach den Artikeln 727–731a des Obligationenrechts28.
 3 Die Revisionsstelle erstattet dem Stiftungsrat und dem Bundesrat Bericht über das
 
 Ergebnis der Prüfung.
 4 Der Bundesrat kann die Revisionsstelle aus wichtigen Gründen abberufen.
 
-14
-15
-
-SR 172.220.1
-SR 220
-
-9
-
-442.1
 Art. 37
-
-Kulturförderung
 
 Fachkommission
 
@@ -720,7 +795,7 @@ Personal
 1 Das Personal der Stiftung und die Mitglieder der Geschäftsleitung werden privat-
 
 rechtlich angestellt.
-2 Die Stiftung berücksichtigt bei ihrer Personalpolitik die Artikel 4 und 5 BPG16.
+2 Die Stiftung berücksichtigt bei ihrer Personalpolitik die Artikel 4 und 5 BPG29.
 3 Für den Lohn der Direktorin oder des Direktors und der übrigen Mitglieder der
 
 Geschäftsleitung sowie für weitere mit diesen Personen vereinbarte Vertragsbedingungen gilt Artikel 6a BPG sinngemäss.
@@ -730,6 +805,18 @@ sonalreglement geregelt.
 5 Das Personal der Stiftung ist bei der Pensionskasse des Bundes (PUBLICA) ver-
 
 sichert.
+
+28
+29
+
+SR 220
+SR 172.220.1
+
+11
+
+442.1
+
+Kulturförderung
 
 3. Abschnitt: Finanzen
 Art. 40
@@ -745,17 +832,6 @@ stabe a bewilligten Mittel jährliche Beiträge.
 3 Zuwendungen von dritter Seite, die nicht mit besonderer Zweckbestimmung ver-
 
 bunden sind, werden zum Stiftungsvermögen geschlagen.
-
-16
-
-10
-
-SR 172.220.1
-
-442.1
-
-Bundesgesetz
-
 Art. 41
 
 Tresorerie
@@ -793,6 +869,8 @@ Steuern
 1 Die Stiftung ist von der Besteuerung durch Bund, Kantone und Gemeinden befreit.
 2 Vorbehalten bleiben folgende Bundessteuern:
 
+12
+
 a.
 
 die Mehrwertsteuer;
@@ -805,6 +883,10 @@ c.
 
 die Stempelabgaben.
 
+Kulturförderungsgesetz
+
+442.1
+
 4. Abschnitt: Wahrung der Bundesinteressen
 Art. 44
 
@@ -815,13 +897,7 @@ Aufsicht
 
 tungsrats, die Genehmigung des Geschäftsberichts und des Personalreglements
 sowie durch die Entlastung des Stiftungsrats aus.
-
-11
-
-442.1
 Art. 45
-
-Kulturförderung
 
 Strategische Ziele
 
@@ -851,20 +927,20 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 201217
-Art. 9: 1. Januar 201318
+Inkrafttreten: 1. Januar 201230
+Art. 9: 1. Januar 201331
 
-17
-18
-
-12
+30
+31
 
 BRB vom 20. Dez. 2011
 V vom 7. Nov. 2012
 
+13
+
 442.1
 
-Bundesgesetz
+Kulturförderung
 
 Anhang
 (Art. 47)
@@ -874,48 +950,50 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 19. Dezember 200319 über die Ausrichtung von Finanzhilfen an die Stiftung Bibliomedia;
+Bundesgesetz vom 19. Dezember 200332 über die Ausrichtung von Finanzhilfen an die Stiftung Bibliomedia;
 
 2.
 
-Bundesgesetz vom 20. März 200820 über die Ausrichtung von Finanzhilfen
+Bundesgesetz vom 20. März 200833 über die Ausrichtung von Finanzhilfen
 an das Verkehrshaus der Schweiz;
 
 3.
 
-Bundesgesetz vom 16. Dezember 200521 über die Ausrichtung von Finanzhilfen an den Verein Memoriav;
+Bundesgesetz vom 16. Dezember 200534 über die Ausrichtung von Finanzhilfen an den Verein Memoriav;
 
 4.
 
-Bundesbeschluss vom 22. Dezember 188722 betreffend die Förderung und
+Bundesbeschluss vom 22. Dezember 188735 betreffend die Förderung und
 Hebung der schweizerischen Kunst;
 
 5.
 
-Bundesbeschluss vom 18. Dezember 191723 betreffend die Förderung und
+Bundesbeschluss vom 18. Dezember 191736 betreffend die Förderung und
 Hebung der angewandten (industriellen und gewerblichen) Kunst;
 
 6.
 
-Bundesgesetz vom 17. Dezember 196524 betreffend die Stiftung Pro Helvetia;
+Bundesgesetz vom 17. Dezember 196537 betreffend die Stiftung Pro Helvetia;
 
 7.
 
-Bundesgesetz vom 7. Oktober 199425 betreffend die Stiftung «Zukunft für
+Bundesgesetz vom 7. Oktober 199438 betreffend die Stiftung «Zukunft für
 Schweizer Fahrende».
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-…26
+…39
 
-19
-20
-21
-22
-23
-24
-25
-26
+32
+33
+34
+35
+36
+37
+38
+39
+
+14
 
 [AS 2004 2077, 2008 319]
 [AS 2008 3517]
@@ -925,11 +1003,3 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [AS 1966 665, 1981 821, 1993 879 Anhang 3 Ziff. 10, 2006 2197 Anhang Ziff. 42]
 [AS 1996 3040]
 Die Änderungen können unter AS 2011 6127 konsultiert werden.
-
-13
-
-442.1
-
-14
-
-Kulturförderung

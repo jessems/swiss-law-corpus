@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Legge federale dell' 11 dicembre 2009 sulla promozione della cultura (Legge sulla promozione della cultura, LPCu)"
 short: "LPCu"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20130101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ sulla promozione della cultura
 442.1
 
 (Legge sulla promozione della cultura, LPCu)
-dell’11 dicembre 2009 (Stato 1° gennaio 2013)
+dell’11 dicembre 2009 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 69 capoverso 2 e 70 capoverso 3 della Costituzione federale1;
+visti gli articoli 67a capoversi 1 e 3, 69 capoverso 2 e 70 capoverso 3
+della Costituzione federale1,2
 visti i messaggi del Consiglio federale dell’8 giugno 2007 concernenti la legge sulla
-promozione della cultura2 e la legge Pro Helvetia3,
+promozione della cultura3 e la legge Pro Helvetia4,
 decreta:
 
 Capitolo 1: Disposizioni generali
@@ -37,7 +38,7 @@ seguenti:
 1. salvaguardia del patrimonio culturale,
 2. creazione artistica e culturale, compresa la promozione delle nuove
 leve,
-3.4 mediazione dell’arte e della cultura,
+3.5 mediazione dell’arte e della cultura,
 4. scambi tra le comunità culturali e linguistiche in Svizzera,
 5. scambi culturali con l’estero;
 
@@ -54,26 +55,27 @@ Campo d’applicazione
 leggi speciali seguenti:
 a.
 
-legge del 18 dicembre 19925 sulla Biblioteca nazionale;
+legge del 18 dicembre 19926 sulla Biblioteca nazionale;
 
 b.
 
-legge del 12 giugno 20096 sui musei e le collezioni;
+legge del 12 giugno 20097 sui musei e le collezioni;
 
 RU 2011 6127
 1
 RS 101
 2
-FF 2007 4421
+Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5587; FF 2015 447).
 3
-FF 2007 4459
+FF 2007 4421
 4
+FF 2007 4459
+5
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
-5
-RS 432.21
 6
-RS 432.30
+RS 432.21
 
 1
 
@@ -83,21 +85,22 @@ Promozione della cultura
 
 c.
 
-legge federale del 6 ottobre 19957 sugli aiuti finanziari per la salvaguardia e
+legge federale del 6 ottobre 19958 sugli aiuti finanziari per la salvaguardia e
 la promozione della lingua e cultura romancia e italiana;
 
 d.
 
-legge del 14 dicembre 20018 sul cinema;
+legge del 14 dicembre 20019 sul cinema;
 
 e.
 
-legge del 20 giugno 20039 sul trasferimento dei beni culturali;
+legge del 20 giugno 200310 sul trasferimento dei beni culturali;
 
 f.
 
-legge federale del 1° luglio 196610 sulla protezione della natura e del paesaggio.
+legge federale del 1° luglio 196611 sulla protezione della natura e del paesaggio;
 
+g.12 legge del 21 marzo 201413 sulle scuole svizzere all’estero.
 2 Sono tuttavia applicabili le disposizioni concernenti il finanziamento di cui all’articolo 27.
 
 Art. 3
@@ -147,17 +150,24 @@ diritto pubblico o privato, nonché aderire a enti di diritto privato.
 8
 9
 10
+11
+12
+13
 
 2
 
+RS 432.30
 [RU 1996 2280 2514. RU 2009 6605 all. n. I]
 RS 443.1
 RS 444.1
 RS 451
+Introdotta n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587;
+FF 2015 447).
+RS 418.0
+
+L sulla promozione della cultura
 
 442.1
-
-Legge federale
 
 Capitolo 2: Promozione della cultura
 Sezione 1: Condizioni generali
@@ -165,9 +175,9 @@ Art. 6
 
 Interesse nazionale
 
-1 La Confederazione sostiene soltanto progetti, istituzioni e organizzazioni d’inte-
+1 Fatto salvo l’articolo 12, la Confederazione sostiene soltanto progetti, istituzioni e
 
-resse nazionale.
+organizzazioni d’interesse nazionale.14
 2 L’interesse nazionale è dato segnatamente se:
 
 a.
@@ -190,7 +200,7 @@ d.
 un’organizzazione fornisce un contributo essenziale all’interattività fra operatori culturali, professionisti o no, di diverse regioni linguistiche o di
 diverse aree della Svizzera;
 
-e.11 un progetto è particolarmente innovativo negli ambiti della creazione artistica o della mediazione culturale;
+e.15 un progetto è particolarmente innovativo negli ambiti della creazione artistica o della mediazione culturale;
 f.
 
 una manifestazione culturale è unica nel suo genere e ha rilevanza a livello
@@ -212,7 +222,8 @@ Progetti prioritari
 
 La Confederazione sostiene a titolo prioritario progetti che:
 
-11
+14
+15
 
 a.
 
@@ -222,6 +233,8 @@ b.
 
 contribuiscono in modo particolare a salvaguardare o a sviluppare la pluralità culturale o linguistica.
 
+Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5587; FF 2015 447).
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
 
@@ -232,7 +245,7 @@ RS 171.10).
 Promozione della cultura
 
 Sezione 2: Misure promozionali e di sostegno
-Art. 912
+Art. 916
 
 Sicurezza sociale degli operatori culturali
 
@@ -245,10 +258,16 @@ alla cassa pensioni dell’operatore culturale che riceve l’aiuto finanziario;
 
 b.
 
-a un’altra forma previdenziale dello stesso ai sensi dell’articolo 82 capoverso 2 della legge federale del 25 giugno 198213 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+a un’altra forma previdenziale dello stesso ai sensi dell’articolo 82 capoverso 2 della legge federale del 25 giugno 198217 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 2 Il Consiglio federale stabilisce la percentuale di cui al capoverso 1.
 
+Art. 9a18
+
+Partecipazione culturale
+
+La Confederazione può sostenere progetti volti a rafforzare la partecipazione della
+popolazione alla vita culturale.
 Art. 10
 
 Misure di salvaguardia del patrimonio culturale
@@ -271,19 +290,48 @@ Art. 12
 
 Promozione della formazione musicale
 
-La Confederazione promuove la formazione musicale a complemento delle misure
+1 La Confederazione promuove la formazione musicale a complemento delle misure
+
 prese dai Cantoni e dai Comuni.
+
+16
+17
+18
+
+4
+
+In vigore dal 1° gen. 2013.
+RS 831.40
+Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587;
+FF 2015 447).
+
+L sulla promozione della cultura
+
+442.1
+
+2 Promuove la formazione e la formazione continua dei monitori nonché le offerte di
+
+campi e corsi di musica per bambini e giovani. A tale scopo gestisce il programma
+Gioventù e Musica.19
+3 Può affidare a terzi l’attuazione del programma Gioventù e Musica.20
+
+Art. 12a21
+
+Tariffe delle scuole di musica
+
+1 Le scuole di musica sostenute da Cantoni o Comuni prevedono per tutti i bambini e
+
+giovani fino alla conclusione del livello secondario II tariffe chiaramente inferiori a
+quelle applicate agli adulti.
+2 Nel fissare le tariffe tengono conto della situazione economica dei genitori o di
+
+altre persone che hanno un obbligo di mantenimento e del maggiore fabbisogno
+formativo dei talenti musicali.
 Art. 13
 
 Premi, riconoscimenti e acquisti
 
 La Confederazione può:
-
-12
-13
-
-4
-
 a.
 
 assegnare premi;
@@ -296,13 +344,6 @@ c.
 
 acquistare opere d’arte.
 
-In vigore dal 1° gen. 2013.
-RS 831.40
-
-442.1
-
-Legge federale
-
 Art. 14
 
 Sostegno di organizzazioni culturali
@@ -311,10 +352,13 @@ La Confederazione può sostenere organizzazioni di operatori culturali, professi
 o no.
 Art. 15
 
-Promozione della lettura
+Promozione della lettura e della letteratura22
 
-La Confederazione può prendere misure destinate a combattere l’illetteratismo e a
+1 La Confederazione può prendere misure destinate a combattere l’illetteratismo e a
+
 promuovere la lettura.
+2 Può prendere misure destinate a promuovere la letteratura.23
+
 Art. 16
 
 Manifestazioni culturali e progetti
@@ -322,6 +366,29 @@ Manifestazioni culturali e progetti
 1 La Confederazione può organizzare manifestazioni culturali o partecipare alla loro
 
 organizzazione e al loro finanziamento.
+19
+20
+21
+22
+23
+
+Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587;
+FF 2015 447).
+Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587;
+FF 2015 447).
+Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587;
+FF 2015 447).
+Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5587; FF 2015 447).
+Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587;
+FF 2015 447).
+
+5
+
+442.1
+
+Promozione della cultura
+
 2 Può sostenere progetti che:
 
 a.
@@ -348,7 +415,7 @@ culturali particolari che essa fornisce in quanto sede dell’Assemblea federale
 Consiglio federale.
 Art. 19
 
-Promozione della mediazione artistica14
+Promozione della mediazione artistica24
 
 La Confederazione può prendere misure affinché un’opera o una produzione artistica sia resa più accessibile al pubblico.
 Art. 20
@@ -356,9 +423,6 @@ Art. 20
 Creazione artistica
 
 La Confederazione promuove la creazione artistica, segnatamente mediante:
-
-14
-
 a.
 
 contributi per la realizzazione di opere;
@@ -371,15 +435,7 @@ c.
 
 contributi per la realizzazione di progetti.
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-
-5
-
-442.1
 Art. 21
-
-Promozione della cultura
 
 Sostegno degli scambi culturali
 
@@ -398,6 +454,17 @@ Art. 22
 Collaborazione internazionale
 
 Il Consiglio federale può, al fine di promuovere le relazioni internazionali, concludere accordi di diritto internazionale o contratti di diritto privato concernenti:
+24
+
+6
+
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+
+L sulla promozione della cultura
+
+442.1
+
 a.
 
 la collaborazione culturale;
@@ -411,10 +478,10 @@ Art. 23
 
 Misure di sostegno
 
-1 Le misure di cui agli articoli 10, 12, 13, 14, 15, 16 capoversi 1 e 2 lettera a, 17 e 18
+1 Le misure di cui agli articoli 9a, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18
 
 nonché le misure di mediazione a esse direttamente connesse sono di competenza
-dell’Ufficio federale della cultura.15
+dell’Ufficio federale della cultura.25
 2 Le misure di cui agli articoli 11, 16 capoverso 2 lettera b, 19, 20 e 21 sono di com-
 
 petenza della Fondazione Pro Helvetia (art. 31–45).
@@ -435,25 +502,13 @@ Aiuti finanziari e altre forme di sostegno
 
 buti a fondo perso, garanzie di deficit, contributi in conto interessi, fideiussioni,
 prestazioni in natura o mutui rimborsabili condizionatamente.
-
-15
-
-6
-
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
-RS 171.10).
-
-442.1
-
-Legge federale
-
 2 Un sostegno può essere accordato anche in forma di consulenza o di raccomanda-
 
 zioni, nonché mediante l’assunzione di patronati o mediante altre prestazioni non
 finanziarie.
 3 Gli aiuti finanziari possono essere accordati anche mediante un contratto di presta-
 
-zioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 199016 sui
+zioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 199026 sui
 sussidi.
 Art. 26
 
@@ -465,6 +520,19 @@ franchi è retta dalle disposizioni generali sull’amministrazione della giusti
 una procedura semplificata e abbreviata che comporti oneri amministrativi e spese
 nettamente inferiori.
 2 Nella procedura di ricorso non può essere invocata l’inadeguatezza.
+
+25
+26
+
+Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5587; FF 2015 447).
+RS 616.1
+
+7
+
+442.1
+
+Promozione della cultura
 
 Sezione 5: Finanziamento e controllo
 Art. 27
@@ -479,12 +547,8 @@ saggio concernente il finanziamento della promozione culturale della Confederazi
 città e i Comuni nonché le cerchie interessate.
 3 L’Assemblea federale autorizza i seguenti limiti di spesa e crediti d’impegno:
 
-a.
-
-limiti di spesa rispettivamente per le misure di cui agli articoli 10, 12, 13, 14,
-15, 16 capoversi 1 e 2 lettera a, 17 e 18 e per le misure di cui agli articoli 11,
-16 capoverso 2 lettera b, 19, 20 e 21;
-
+a.27 limiti di spesa rispettivamente per le misure di cui agli articoli 9a, 10, 12–15,
+16 capoversi 1 e 2 lettera a, 17 e 18 nonché per le misure di cui agli articoli 11, 16 capoverso 2 lettera b e 19–21;
 b.
 
 limiti di spesa per i settori della promozione disciplinati in leggi speciali;
@@ -492,31 +556,18 @@ limiti di spesa per i settori della promozione disciplinati in leggi speciali;
 c.
 
 un credito quadro secondo l’articolo 16a della legge federale del 1° luglio
-196617 sulla protezione della natura e del paesaggio per il settore della protezione del paesaggio e della conservazione dei monumenti storici.
+196628 sulla protezione della natura e del paesaggio per il settore della protezione del paesaggio e della conservazione dei monumenti storici.
 
 Art. 28
 
 Strategie promozionali
 
-1 Il DFI elabora strategie promozionali per singoli settori della promozione della cul-
+1 Il DFI elabora strategie promozionali per singoli ambiti della promozione della
 
-tura di cui agli articoli 10, 12, 13, 14, 15, 16 capoversi 1 e 2 lettera a, 17 e 18.
+cultura di cui agli articoli 9a, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18.29
 2 Le strategie definiscono gli obiettivi promozionali, gli strumenti promozionali e i
 
 criteri determinanti per la promozione.
-
-16
-17
-
-RS 616.1
-RS 451
-
-7
-
-442.1
-
-Promozione della cultura
-
 3 Esse sono emanate in forma di ordinanza, di regola per la durata di validità dei
 
 decreti sul finanziamento di cui all’articolo 27 capoverso 3.
@@ -537,6 +588,23 @@ Statistica e valutazione
 1 L’Ufficio federale di statistica tiene una statistica della cultura. La stessa informa
 
 segnatamente sui sussidi degli enti pubblici e sui contributi di privati alla cultura.
+
+27
+28
+29
+
+8
+
+Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5587; FF 2015 447).
+RS 451
+Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5587; FF 2015 447).
+
+L sulla promozione della cultura
+
+442.1
+
 2 La Confederazione esamina periodicamente l’efficacia della sua politica culturale e
 
 delle misure promozionali prese.
@@ -565,12 +633,6 @@ Compiti
 zione artistica e culturale svizzera, promuove la cultura popolare e intrattiene scambi
 culturali.
 2 La Fondazione adempie i suoi compiti autonomamente.
-
-8
-
-442.1
-
-Legge federale
 
 Sezione 2: Organi e personale
 Art. 33
@@ -602,8 +664,14 @@ quattro regioni linguistiche. Ogni membro può essere rieletto una volta.
 3 Il Consiglio federale può revocare i membri del consiglio di fondazione per gravi
 
 motivi.
-4 I membri del consiglio di fondazione tutelano gli interessi della Fondazione. Il
 
+9
+
+442.1
+
+Promozione della cultura
+
+4 I membri del consiglio di fondazione tutelano gli interessi della Fondazione. Il
 membro che si trova in conflitto d’interessi deve astenersi. Un conflitto d’interessi
 permanente esclude l’appartenenza al consiglio di fondazione.
 5 Il consiglio di fondazione ha i compiti seguenti:
@@ -645,21 +713,10 @@ i.
 
 emana il regolamento interno e l’ordinanza sui sussidi della Fondazione.
 
-6 L’articolo 6a della legge del 24 marzo 200018 sul personale federale (LPers) si
+6 L’articolo 6a della legge del 24 marzo 200030 sul personale federale (LPers) si
 
 applica per analogia agli onorari e alle altre condizioni contrattuali convenute con i
 membri del consiglio di fondazione.
-
-18
-
-RS 172.220.1
-
-9
-
-442.1
-
-Promozione della cultura
-
 Art. 35
 
 Direzione
@@ -693,10 +750,20 @@ Art. 36
 Ufficio di revisione
 
 1 L’ufficio di revisione è nominato dal Consiglio federale.
+30
+
+10
+
+RS 172.220.1
+
+L sulla promozione della cultura
+
+442.1
+
 2 Il mandato, lo statuto, le qualifiche, l’indipendenza, la durata del mandato e il ren-
 
 diconto dell’ufficio di revisione sono retti per analogia dagli articoli 727–731a del
-Codice delle obbligazioni19, fatto salvo il capoverso 3.
+Codice delle obbligazioni31, fatto salvo il capoverso 3.
 3 L’ufficio di revisione rende conto del risultato della sua verifica al consiglio di
 
 fondazione e al Consiglio federale.
@@ -716,17 +783,6 @@ entità e i programmi di una certa importanza propri alla Fondazione.
 4 L’organizzazione e il funzionamento della commissione di esperti sono definiti nel
 
 regolamento interno della Fondazione.
-
-19
-
-10
-
-RS 220
-
-442.1
-
-Legge federale
-
 Art. 38
 
 Segreteria
@@ -745,7 +801,7 @@ Personale
 contratti di diritto privato.
 2 La Fondazione tiene conto, nella sua politica del personale, degli articoli 4 e 5
 
-LPers20.
+LPers32.
 3 L’articolo 6a LPers si applica per analogia allo stipendio e alle altre condizioni
 contrattuali convenute con il direttore e con gli altri membri della direzione.
 4 La rimunerazione, le prestazioni accessorie e le altre condizioni contrattuali sono
@@ -754,6 +810,18 @@ disciplinate nel regolamento del personale.
 5 Il personale della Fondazione è affiliato alla Cassa pensioni della Confederazione
 
 (PUBLICA).
+
+31
+32
+
+RS 220
+RS 172.220.1
+
+11
+
+442.1
+
+Promozione della cultura
 
 Sezione 3: Finanze
 Art. 40
@@ -780,17 +848,7 @@ dizioni di mercato per garantirle la solvibilità necessaria all’adempimento d
 3 I dettagli sono disciplinati in un contratto di diritto pubblico tra la Confederazione
 
 e la Fondazione.
-
-20
-
-RS 172.220.1
-
-11
-
-442.1
 Art. 42
-
-Promozione della cultura
 
 Presentazione dei conti
 
@@ -816,6 +874,8 @@ Imposte
 zione, dei Cantoni e dei Comuni.
 2 Sono fatte salve le imposte federali seguenti:
 
+12
+
 a.
 
 l’imposta sul valore aggiunto;
@@ -827,6 +887,10 @@ l’imposta preventiva;
 c.
 
 le tasse di bollo.
+
+L sulla promozione della cultura
+
+442.1
 
 Sezione 4: Tutela degli interessi della Confederazione
 Art. 44
@@ -850,12 +914,6 @@ Tiene conto della libertà operativa e artistica della Fondazione.
 
 basandosi sul rapporto del consiglio di fondazione e su eventuali altre verifiche.
 
-12
-
-442.1
-
-Legge federale
-
 Capitolo 4: Disposizioni finali
 Art. 46
 
@@ -874,11 +932,11 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 201221
-Art. 9: 1° gennaio 201322
+Data dell’entrata in vigore: 1° gennaio 201233
+Art. 9: 1° gennaio 201334
 
-21
-22
+33
+34
 
 DCF del 20 dic. 2011
 DCF del 7 nov. 2012 (RU 2012 6077).
@@ -897,49 +955,49 @@ I
 Sono abrogati:
 1.
 
-la legge federale del 19 dicembre 200323 sull’erogazione di aiuti finanziari
+la legge federale del 19 dicembre 200335 sull’erogazione di aiuti finanziari
 alla Fondazione Bibliomedia;
 
 2.
 
-la legge federale del 20 marzo 200824 sull’erogazione di aiuti finanziari al
+la legge federale del 20 marzo 200836 sull’erogazione di aiuti finanziari al
 Museo svizzero dei trasporti;
 
 3.
 
-la legge federale del 16 dicembre 200525 sull’erogazione di aiuti finanziari
+la legge federale del 16 dicembre 200537 sull’erogazione di aiuti finanziari
 all’Associazione Memoriav;
 
 4.
 
-la risoluzione federale del 22 dicembre 188726 per il promovimento e l’incoraggiamento delle arti nella Svizzera;
+la risoluzione federale del 22 dicembre 188738 per il promovimento e l’incoraggiamento delle arti nella Svizzera;
 
 5.
 
-il decreto federale del 18 dicembre 191727 sull’incoraggiamento e l’incremento dell’arte applicata (arte decorativa e industriale);
+il decreto federale del 18 dicembre 191739 sull’incoraggiamento e l’incremento dell’arte applicata (arte decorativa e industriale);
 
 6.
 
-la legge federale del 17 dicembre 196528 concernente la Fondazione «Pro
+la legge federale del 17 dicembre 196540 concernente la Fondazione «Pro
 Helvetia»;
 
 7.
 
-la legge federale del 7 ottobre 199429 concernente la Fondazione «Un futuro
+la legge federale del 7 ottobre 199441 concernente la Fondazione «Un futuro
 per i nomadi svizzeri».
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-…30
+…42
 
-23
-24
-25
-26
-27
-28
-29
-30
+35
+36
+37
+38
+39
+40
+41
+42
 
 14
 
