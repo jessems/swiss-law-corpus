@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1788/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/1807/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.08.2015)
+Vom 21.03.2006 (Stand 01.01.2016)
 
 Der Regierungsrat,
 
@@ -612,7 +612,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Erbschaftswesen
   -  Abteilung Soziale Dienste
   -  Sozialhilfe (bildet das Grundangebot und wird in drei Stützpunkten Nord, Mitte, Süd angeboten)
-  -  Alimenteninkassostelle
+  -  Alimentenhilfe
   -  Opferberatungsstelle
   -  strafrechtliche Mandate
   -  zivilrechtliche Mandate
@@ -714,6 +714,7 @@ SBE IX/6 318
 | 16.12.2014 | 01.01.2015 | Art. A2-5 Abs. 1, b., 3.3. | aufgehoben | SBE 2014 69 |
 | 16.12.2014 | 01.01.2015 | Art. A2-5 Abs. 1, b., 3.4. | aufgehoben | SBE 2014 69 |
 | 03.02.2015 | 01.04.2015 | Art. 26 Abs. 4 | eingefügt | SBE 2015 02 |
+| 24.06.2015 | 01.01.2016 | Art. A2-5 Abs. 1, c., 2.2. | geändert | SBE 2015 36 |
 | 02.07.2015 | 01.08.2015 | Art. A1-3 Abs. 1, q. | eingefügt | SBE 2015 25 |
 | 02.07.2015 | 01.08.2015 | Art. A2-3 Abs. 1, b., 0.5. | eingefügt | SBE 2015 25 |
 
@@ -766,6 +767,7 @@ SBE IX/6 318
 | Art. A2-5 Abs. 1, b., 3.3. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
 | Art. A2-5 Abs. 1, b., 3.4. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
 | Art. A2-5 Abs. 1, c., 0.1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-5 Abs. 1, c., 2.2. | 24.06.2015 | 01.01.2016 | geändert | SBE 2015 36 |
 | Art. A2-5 Abs. 1, d. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-5 Abs. 1, d., 1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-5 Abs. 1, d., 2. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
