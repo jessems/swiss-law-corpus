@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.6"
 title: "Gesetz über die Kantonsbeiträge an Institutionen zur Förderung der Eingliederung von invaliden Personen"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/852.6/versions/221/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/852.6/versions/1070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2545"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Kantonsbeiträge an Institutionen zur Förderung der Einglie
 
 (KFEG)
 
-vom 24.09.2007 (Stand 01.01.2008)
+vom 24.09.2007 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt den Vollzug dieses Gesetzes und kann Vereinbarungen abschliessen. Die Institutionen und Behindertenorganisationen werden angehört.
 
-<sup>2</sup> Das Departement Gesundheit vollzieht dieses Gesetz.
+<sup>2</sup> Das Departement Gesundheit und Soziales vollzieht dieses Gesetz. \*
 
 ###### Art. 10 Erstellung eines Konzepts
 
@@ -125,12 +125,14 @@ Lf. Nr. / Abl. 1005
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | 1005 |
+| 11.05.2015 | 01.01.2016 | Art. 9 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | 1005 |
+| Art. 9 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: KV (bGS 111.1)
 [^2]: ATSG (SR 830.1)
