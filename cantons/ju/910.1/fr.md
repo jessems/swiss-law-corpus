@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "910.1"
 title: "Loi sur le développement rural"
 lang: "fr"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/47854/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/47858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9013"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ du 20 juin 2001
 
 Le Parlement de la République et Canton du Jura,
 vu l'article 178 de la loi fédérale du 29 avril 1998 sur l'agriculture (LAgr)1),
-vu les articles 12, 40, 45, 46, 47 et 51 de la Constitution cantonale2),
+vu les articles 12, 40, 45, 46, 47 et 51 de la Constitution cantonale 2),
 arrête :
 
 SECTION 1 : Dispositions générales
@@ -65,15 +65,10 @@ développement rural.
 
 L'Etat assure la formation professionnelle de base en agriculture et en
 économie familiale.
-3
+3 Il assure la formation continue en agriculture et en économie familiale. 7)
+4 Il peut confier tout ou partie de ces tâches à des organisations agricoles, à
 
-Il assure la formation continue en agriculture et en économie familiale.7)
-
-4
-
-Il peut confier tout ou partie de ces tâches à des organisations agricoles, à
 des collectivités ou à des établissements.7)
-
 Orientation de
 la formation
 
@@ -82,9 +77,7 @@ a) le développement régional et rural;
 b) la connaissance des marchés et des techniques de commercialisation;
 c) la gestion des entreprises agricoles et des associations professionnelles;
 d) la sauvegarde et la mise en valeur du patrimoine naturel.
-2
-
-La formation en économie familiale prend en compte notamment :
+2 La formation en économie familiale prend en compte notamment :
 
 a) l'éducation à la consommation;
 b) la connaissance des besoins alimentaires;
@@ -104,25 +97,28 @@ plantes
 Art. 6 1 Dans le cadre des prescriptions fédérales, l'Etat soutient la protection
 des cultures contre les maladies et les parasites présentant un danger
 général, tout en sauvegardant au mieux l'équilibre biologique.
-
-2
-
-910.1
-
 2
 
 Il peut soutenir, par des conseils et des subventions, la lutte contre les
 parasites et les ravageurs importants.
 
-3
+2
 
-Il peut favoriser les mesures prises en vue de la prévention efficace des
+910.1
+3 Il peut favoriser les mesures prises en vue de la prévention efficace des
+
 dommages dus aux éléments.
-4
+4 Il gère une station phytosanitaire qui garantit notamment l'exécution correcte
 
-Il gère une station phytosanitaire qui garantit notamment l'exécution correcte
 des mesures de lutte prises dans le pays contre les organismes nuisibles.
+Organismes
+génétiquement
+modifiés
+
+Art. 6a11) L'utilisation d'organismes génétiquement modifiés sur les surfaces
+agricoles utiles ainsi que sur les surfaces d'estivage est interdite.
 SECTION 4 : Production animale
+
 Encouragement
 
 Art. 7 L'Etat encourage le développement et la diversification des productions
@@ -138,9 +134,7 @@ montagne bénéficient de subventions plus élevées.
 
 L'écoulement du bétail et, en région de montagne, l'assainissement des
 troupeaux peuvent être encouragés par des mesures spéciales.
-3
-
-Des subventions peuvent être accordées en faveur de l'aviculture.
+3 Des subventions peuvent être accordées en faveur de l'aviculture.
 
 SECTION 5 : Agriculture biologique
 Encouragement
@@ -169,9 +163,8 @@ Encouragement
 
 Art. 11 1 L'Etat favorise l'amélioration des structures foncières et des
 bâtiments.
-2
+2 Il encourage la sauvegarde du patrimoine rural, notamment du patrimoine
 
-Il encourage la sauvegarde du patrimoine rural, notamment du patrimoine
 bâti.
 SECTION 8 : Droit foncier
 Propriété
@@ -186,9 +179,8 @@ Contrat de travail
 Art. 13 1 Le Gouvernement établit, conformément à l'article 359, alinéa 2, du
 Code des obligations3), des contrats-types de travail pour les employés
 d'exploitation et de maison dans l'agriculture.
-2
+2 L'employeur est tenu de remettre à l'employé un exemplaire du contrat-type
 
-L'employeur est tenu de remettre à l'employé un exemplaire du contrat-type
 au moment où commence le rapport de service.
 SECTION 10 : Développement endogène
 Diversification
@@ -214,12 +206,11 @@ Art. 16 1 L'Etat encourage l'économie laitière et la mise en valeur du lait.
 
 910.1
 
-2
+2 Il participe aux mesures prises par la Confédération et les organisations de
 
-Il participe aux mesures prises par la Confédération et les organisations de
 l'industrie laitière pour améliorer la qualité du lait et des produits laitiers en
 application de l'ordonnance fédérale du 7 décembre 1998 concernant
-l'assurance et le contrôle de la qualité dans l'économie laitière4). A cet effet, il
+l'assurance et le contrôle de la qualité dans l'économie laitière 4). A cet effet, il
 alloue des subventions, notamment en faveur des services d'inspection et de
 consultation en matière d'économie laitière.
 Activités
@@ -232,26 +223,20 @@ SECTION 11 : Dispositions particulières
 Mesures sociales
 
 Art. 18 1 L'Etat contribue à l'amélioration des conditions de vie en milieu rural.
-2
+2 Il encourage l'entraide agricole sur le plan social et sur le plan professionnel.
+3 Il
 
-Il encourage l'entraide agricole sur le plan social et sur le plan professionnel.
-
-3
-
-Il peut notamment prêter son concours à l'encaissement de contributions
+peut notamment prêter son concours à l'encaissement de contributions
 professionnelles en faveur d'organisations chargées de la promotion générale
 de l'agriculture cantonale et concernées par l'application de la présente loi.
-
 Prévention des
 accidents
 
 Art. 19 1 En vue de prévenir les accidents, l'agriculteur prend les mesures
 dictées par l'expérience, les conditions de la technique et les circonstances.
-2
+2 L'information relative à la prévention des accidents incombe au Département
 
-L'information relative à la prévention des accidents incombe au Département
 de l'Economie.
-
 Préposés à
 l'agriculture
 
@@ -262,7 +247,6 @@ tâches qui sont confiées aux préposés.
 
 Le champ d'activité des préposés s'étend en principe au territoire de
 plusieurs communes.
-
 Organisations
 agricoles
 
@@ -281,14 +265,11 @@ développement
 rural
 
 Art. 22 1 L'Etat contribue de manière suffisante à l'aide aux exploitations.
-2
-
-…8)
-
+2 …8)
 3
 
 Les crédits d'investissements, l'aide aux exploitations et les prêts de
-développement rural font l'objet d'une législation spéciale.9)
+développement rural font l'objet d'une législation spéciale. 9)
 Subventions
 
 Art. 23 1 L'Etat verse les subventions prévues par la présente loi et par la
@@ -298,7 +279,7 @@ Rapport avec
 les subventions
 fédérales
 
-2
+2 L'Etat accorde des subventions au moins égales à celles qu'exige de lui la
 
 Expositions
 agricoles
@@ -314,18 +295,15 @@ Art. 25 1 Pour bénéficier de contributions cantonales en matière de crédits
 d'investissements et d'améliorations des structures, le requérant doit avoir
 une formation professionnelle appropriée.
 
-L'Etat accorde des subventions au moins égales à celles qu'exige de lui la
 législation fédérale dans tous les cas où des subventions cantonales sont la
 condition de l'octroi de subventions fédérales.
 
-2
+2 La formation professionnelle du requérant est considérée comme appropriée
 
-La formation professionnelle du requérant est considérée comme appropriée
 lorsqu'il est détenteur d'un certificat fédéral de capacité en agriculture ou d'un
 diplôme décerné par une école d'agriculture.
-3
+3 Une expérience de cinq ans au moins dans l'exploitation et la gestion d'une
 
-Une expérience de cinq ans au moins dans l'exploitation et la gestion d'une
 entreprise agricole peut être assimilée à une formation professionnelle
 appropriée.
 
@@ -338,7 +316,7 @@ Recours
 
 Art. 26 Les décisions du Département de l'Economie peuvent être portées
 par voie de recours dans les 30 jours devant la Cour administrative,
-conformément aux dispositions du Code de procédure administrative5); les
+conformément aux dispositions du Code de procédure administrative 5); les
 décisions de la Cour administrative peuvent, pour autant que le recours soit
 possible en application des articles 166 et 167 de la loi fédérale sur
 l'agriculture1), être portées dans les 30 jours devant les instances fédérales
@@ -354,11 +332,15 @@ l'agriculture1).
 Législation
 d'application
 
-Art. 28 Les mesures à prendre en matière de formation professionnelle, de
+Art. 28 1 Les mesures à prendre en matière de formation professionnelle, de
 production végétale, de production animale, d'améliorations foncières et de
 droit foncier rural font l'objet d'une législation spéciale édictée par le
 Parlement.
+2 Le Parlement règle, par voie de décret, la participation des exploitants aux
 
+frais des contrôles auxquels le versement des paiements directs et des autres
+contributions prévues par la loi fédérale sur l'agriculture 1) et ses dispositions
+d'exécution est subordonné.10)
 Exécution
 
 Art. 29 1 Le Gouvernement exécute la présente loi; il édicte à cet effet les
@@ -399,27 +381,23 @@ Le président : Marcel Hubleur
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-8)
-9)
 
 RS 910.1
 RSJU 101
-RS 220
-RS 916.351.0
-RSJU 175.1
-1er septembre 2001
-Nouvelle teneur selon l'article 26, alinéa 1, de la loi du 19 mai 2004 sur la formation
+3) RS 220
+4) RS 916.351.0
+5) RSJU 175.1
+6) 1er septembre 2001
+7) Nouvelle teneur selon l'article 26, alinéa 1, de la loi du 19 mai 2004 sur la formation
 professionnelle en agriculture et en économie familiale (RSJU 915.11), en vigueur depuis
 le 1er août 2004
-Abrogé par le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er mars 2005
-Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er mars
+8) Abrogé par le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1 er mars 2005
+9) Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1 er mars
 2005
+10) Introduit par le ch. l de la loi du 17 décembre 2014 portant modification des actes législatifs
+liés à des mesures d'économie dans le domaine de l'agriculture, en vigueur depuis le
+1er janvier 2016
+11) Introduit par le ch. l de la loi du 30 septembre 2015, en vigueur depuis le 1er janvier 2016
+2)
 
 8
