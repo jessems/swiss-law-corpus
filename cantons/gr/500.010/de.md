@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45860/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Verordnung zum Gesundheitsgesetz
-Vom 16. Dezember 2008 (Stand 1. Januar 2014)
+Vom 16. Dezember 2008 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 der Kantonsverfassung vom 18. Mai / 14. September 20031)
 von der Regierung erlassen am 16. Dezember 2008
@@ -482,7 +482,7 @@ Bei Komplikationen während der Schwangerschaft, der Geburt oder des Wochenbette
 2
 Aussergewöhnliche Befunde bei Mutter und Kind hat sie beziehungsweise er unverzüglich einer Ärztin beziehungsweise einem Arzt zu melden.
 3
-Bei Totgeburten ist die Hebamme beziehungsweise der Entbindungspfleger verpflichtet, den Bezirksarzt beziehungsweise die Bezirksärztin zu benachrichtigen.
+Bei Totgeburten ist die Hebamme beziehungsweise der Entbindungspfleger verpflichtet, den Amtsarzt beziehungsweise die Amtsärztin zu benachrichtigen. *
 Art. 27
 
 Naturheilpraktikerin/Naturheilpraktiker
@@ -887,6 +887,24 @@ AGS Fundstelle
 15
 
 500.010
+Beschluss
+23.06.2015
+
+16
+
+Inkrafttreten
+01.01.2016
+
+Element
+Art. 26 Abs. 3
+
+Änderung
+geändert
+
+AGS Fundstelle
+2015-019
+
+500.010
 
 Änderungstabelle - Nach Artikel
 Element
@@ -945,14 +963,12 @@ Art. 23a
 Art. 24
 Art. 25
 Art. 26
+Art. 26 Abs. 3
 Art. 31
 Art. 32
 Art. 33a
 Titel 5.
 Art. 37
-Art. 38a
-
-16
 
 Beschluss
 16.12.2008
@@ -1010,10 +1026,10 @@ Beschluss
 21.12.2010
 21.12.2010
 21.12.2010
+23.06.2015
 21.05.2013
 21.12.2010
 17.12.2013
-18.12.2012
 18.12.2012
 18.12.2012
 
@@ -1073,10 +1089,10 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 01.06.2013
 01.01.2011
 01.01.2014
-01.01.2013
 01.01.2013
 01.01.2013
 
@@ -1136,16 +1152,33 @@ eingefügt
 aufgehoben
 aufgehoben
 Titel geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
 geändert
 Titel geändert
+
+AGS Fundstelle
+2015-019
+-
+
+17
+
+500.010
+Element
+Art. 38a
+
+18
+
+Beschluss
+18.12.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
 totalrevidiert
 
 AGS Fundstelle
 -
-
-500.010
-
-17

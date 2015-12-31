@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/45860/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45862/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinanza relativa alla legge sull'igiene pubblica
-del 16 dicembre 2008 (stato 1 gennaio 2014)
+del 16 dicembre 2008 (stato 1 gennaio 2016)
 
 emanata dal Governo il 16 dicembre 2008
 visto l'art. 45 della Costituzione cantonale del 18 maggio / 14 settembre 2003 1)
@@ -467,7 +467,7 @@ ha l'obbligo di chiamare a consulto un medico.
 2
 Gli stati anomali riscontrati nella madre e nel bambino devono essere immediata mente notificati a un medico.
 3
-In caso di bambini nati morti la levatrice è tenuta a informare il medico distrettuale.
+In caso di bambini nati morti la levatrice è tenuta a informare il medico delegato. *
 Art. 27
 
 Terapeuta naturalista
@@ -881,6 +881,24 @@ Rimando AGS
 -
 
 500.010
+Decisione
+23.06.2015
+
+Entrata in vigore
+01.01.2016
+
+Elemento
+Art. 26 cpv. 3
+
+Cambiamento
+modifica
+
+Rimando AGS
+2015-019
+
+15
+
+500.010
 
 Tabella modifiche - Secondo articolo
 Elemento
@@ -939,12 +957,14 @@ Art. 23a
 Art. 24
 Art. 25
 Art. 26
+Art. 26 cpv. 3
 Art. 31
 Art. 32
 Art. 33a
 Titolo 5.
 Art. 37
-Art. 38a
+
+16
 
 Decisione
 16.12.2008
@@ -1002,10 +1022,10 @@ Decisione
 21.12.2010
 21.12.2010
 21.12.2010
+23.06.2015
 21.05.2013
 21.12.2010
 17.12.2013
-18.12.2012
 18.12.2012
 18.12.2012
 
@@ -1065,10 +1085,10 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 01.06.2013
 01.01.2011
 01.01.2014
-01.01.2013
 01.01.2013
 01.01.2013
 
@@ -1128,18 +1148,31 @@ introduzione
 abrogazione
 abrogazione
 modifica titolo
+modifica
 abrogazione
 abrogazione
 introduzione
 modifica
 modifica titolo
+
+Rimando AGS
+2015-019
+-
+
+500.010
+Elemento
+Art. 38a
+
+Decisione
+18.12.2012
+
+Entrata in vigore
+01.01.2013
+
+Cambiamento
 revisione totale
 
 Rimando AGS
 -
 
-15
-
-500.010
-
-16
+17
