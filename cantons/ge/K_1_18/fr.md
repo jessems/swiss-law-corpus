@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/179504/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/179506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31826"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ e) les maisons de jeux;
 f) les commerces, les centres commerciaux et les galeries marchandes;
 g) les établissements d'exécution des peines et des mesures;
 h) les véhicules de transports publics et les autres transports professionnels de personnes;
-i) les établissements au sens de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
+i) les établissements soumis à la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015. (5)
 Art. 4 Exceptions
 Lieux privatifs
 
@@ -79,13 +79,13 @@ Chapitre III Autorités compétentes et sanctions
 Art. 7 Contrôles
 1 Le département est chargé de l'application de la présente loi.
 2 Il peut procéder ou faire procéder aux contrôles et inspections nécessaires en requérant la collaboration des forces publiques et de tous les autres agents publics chargés d'appliquer
-les prescriptions de police relevant de la sécurité, de la propreté et de la salubrité publiques ainsi que de l'exploitation des établissements voués à la restauration et au débit de boissons
-au sens de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987.
+les prescriptions de police relevant de la sécurité, de la propreté et de la salubrité publiques ainsi que de l'exploitation des entreprises vouées à la restauration et au débit de boissons au
+sens de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015.(5)
 3 Ces agents publics sont habilités à dresser les rapports et constats de contraventions y relatifs.
 4 Les rapports et constats établis sont transmis au département.
 5 La compétence de l’office cantonal de l’inspection et des relations du travail est réservée, en ce qui concerne la protection des travailleurs. (2)
 Art. 8 Sanctions pénales
-1 Est passible d'une amende de 100 à 1 000 F :
+1 Est passible d'une amende de 100 francs à 1 000 francs :
 a) celui qui contrevient à l'interdiction de fumer;
 b) l'exploitant ou le responsable des lieux publics qui viole ses obligations de signaler l'interdiction de fumer et/ou de laisser libre accès à ses locaux, telles que définies par la
 présente loi;
@@ -94,13 +94,13 @@ c) l'exploitant ou le responsable des lieux publics qui aménage des lieux ou de
 3 Les jugements pénaux rendus en vertu de la présente loi sont communiqués au département.
 4 Le département informe le propriétaire des lieux publics des injonctions adressées à l'exploitant ou au responsable ainsi que des sanctions prononcées en application de la présente
 loi.
-Art. 8A (3) Mesures et sanctions administratives
-Tout exploitant ou responsable d'un établissement soumis à la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, est en outre soumis aux mesures et
-sanctions administratives prévues par cette dernière législation en cas d'infraction à la présente loi.
+Art. 8A (5) Mesures et sanctions administratives
+Tout exploitant ou responsable d'un établissement soumis à la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015, est en outre soumis aux
+mesures et sanctions administratives prévues par cette dernière législation en cas d'infraction à la présente loi.
 
 Chapitre IV Dispositions finales et transitoires
-Art. 9 Dispositions d'application
 
+Art. 9 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 10 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
@@ -128,14 +128,17 @@ Entrée en vigueur
 20.09.2013
 29.11.2013
 23.01.2015
+19.03.2015
 
 01.05.2012
 16.11.2013
 01.02.2014
 21.03.2015
+01.01.2016
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 2. n. : 7/5
 3. n. : 8A
 4. n.t. : cons., 1/1
+5. n.t. : 3/i, 7/2, 8A
