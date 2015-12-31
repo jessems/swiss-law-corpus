@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.40"
 title: "Ostschweizer Spitalvereinbarung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/89159/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/89165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18016"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 832.40
 
 Ostschweizer Spitalvereinbarung
-vom 17. August 2011 (Stand 1. Januar 2015)
+vom 17. August 2011 (Stand 1. Januar 2016)
 
 von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der
 GDK–Ost (AI, AR, GL, GR, SG, SH, TG und ZH) beschlossen1)
@@ -101,11 +101,13 @@ Die anrechenbaren Fälle ergeben sich aufgrund der medizinisch notwendigen Behan
 einzelnen Kantone die folgenden Ansprüche und Verpflichtungen (Beträge in
 Fr. 1 000.– gerundet):
 Kantone
-Fallbezoge- EinwohBeiträge
+Fallbezoge- Einwohner Beiträge
 Beiträge
 Beiträge
-ne Beiträge nerbezoge- für ausser- für eigene netto
-für Unispi- ne Beiträge kantonale Zentrumstäler
+ne Beiträge bezogene
+für ausser- für eigene netto
+für Unispi- Beiträge
+kantonale Zentrumstäler
 für Unispi- Zentrums- spitäler
 täler
 spitäler
@@ -203,7 +205,8 @@ bei nicht medizinisch bedingten Hospitalisationen von Personen aus Nichtvereinba
 c.
 bei nicht medizinisch bedingten ausserkantonalen Hospitalisationen von Personen aus Vereinbarungskantonen von den Patienten beziehungsweise deren
 Versicherern.
-2 Bei Patienten aus Kantonen, die sich im Rahmen anderweitiger Vereinbarungen angemessen an den Kosten für universitäre Lehre und Forschung beteiligen, können
+2 Bei Patienten aus Kantonen, die sich im Rahmen anderweitiger Vereinbarungen
+angemessen an den Kosten für universitäre Lehre und Forschung beteiligen, können
 die Spitäler auf die Erhebung der Zuschläge gemäss Absatz 1 litera a verzichten.
 Art. 7
 Inkrafttreten / Dauer
@@ -225,8 +228,8 @@ den 31. Dezember 2014. Kündigt ein Kanton die Vereinbarung, so können die übr
 
 1)
 
-Mit RRB vom 16. Dezember 2014 wurde die Geltungsdauer der Artikel 4 und 6 bis am
-31. Dezember 2015 verlängert.
+Mit RRB vom 22. Dezember 2015 wurde die Geltungsdauer der Artikel 4 und 6 bis am
+31. Dezember 2016 verlängert.
 
 5
 
