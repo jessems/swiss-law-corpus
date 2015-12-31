@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.11"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/50100/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9464"
 format: "pdf"
 ---
@@ -418,6 +418,10 @@ subvenir aux besoins publics des communes.
 Ils doivent être gérés d'une manière telle qu'ils ne courent aucun risque et,
 pour autant que leur destination le permet, qu'ils fournissent un rendement
 convenable.
+3
+
+Le prix de vente des terrains à bâtir propriété de la commune doit être fixé
+de manière à couvrir au moins le prix de revient.37)
 2. Biens à
 destination
 déterminée
@@ -2295,8 +2299,7 @@ la protection des minorités.
 190.11
 
 B. Ordonnances
-du
-Gouvernement
+du Gouvernement
 
 Art. 137 1 Le Gouvernement édicte les dispositions nécessaires en vue de
 l'exécution de la présente loi et des décrets du Parlement.
@@ -2308,6 +2311,17 @@ a) la procédure applicable à l'établissement, à la modification et à
 l'approbation des règlements communaux;
 b) l'installation et l'administration des archives communales;
 c) l'orthographe des noms des communes et les armoiries de ces dernières.
+Délégué aux
+affaires
+communales
+
+Art. 137a38) 1 Les tâches dévolues au Service des communes par la
+législation cantonale sont attribuées au délégué aux affaires communales.
+2
+
+Le Gouvernement peut, par voie d'ordonnance, attribuer certaines de ces
+tâches à une autre unité administrative.
+
 C. Entrée en
 vigueur
 
@@ -2321,26 +2335,36 @@ Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
 1)
+2)
+3)
+4)
+5)
+
+6)
+
+7)
+
+8)
 
 RSJU 101
 RS 210
-3)
 RSJU 211.1
-4)
 RSJU 161.1
-5)
 Introduit par l'art. 13, al. 2, de la loi d'incompatibilité du 29 avril 1982, en vigueur depuis le
 1er janvier 1983 (RSJU 170.31)
-6)
 Nouvelle teneur selon l'art. 13, al. 2, de la loi d'incompatibilité du 29 avril 1982, en vigueur
 depuis le 1er janvier 1983 (RSJU 170.31)
-7)
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
 172.111)
-8)
-RSJU 173.11.
+RSJU 173.11
+
+38
+
+190.11
+
 9)
+
 Nouvelle teneur selon le ch. II de la loi du 13 septembre 2000 modifiant les actes législatifs
 liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
 10)
@@ -2352,14 +2376,7 @@ Nouvelle teneur selon le ch. II de la loi du 5 juillet 1984, en vigueur depuis l
 RSJU 175.1
 13)
 RS 311.0
-2)
-
-38
-
-190.11
-
 14)
-
 Nouvelle teneur selon le ch. I de la loi du 18 novembre 1998, en vigueur depuis le 1er
 février 1999.
 15)
@@ -2424,6 +2441,13 @@ l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 36)
 Nouvelle dénomination selon l'article 75, alinéa 2, de la loi d'organisation judiciaire, en
 vigueur depuis le 1er janvier 2011 (RSJU 181.1)
+37)
+Introduit par le ch. II de la loi du 9 septembre 2015 portant adaptation de la législation en
+matière de gestion de la zone à bâtir, en vigueur depuis le 1er janvier 2016
+38)
+Introduit par le ch. V de la loi du 17 décembre 2014 portant modification des actes
+législatifs liés à la création de postes de délégués dans l'administration cantonale, en
+vigueur depuis le 1er janvier 2016
 
 39
 
