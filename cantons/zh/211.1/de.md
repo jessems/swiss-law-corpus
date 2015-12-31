@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2015-06-01"
-source: "https://zh.odat.ch/cc/211.1-089.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/211.1-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -1070,14 +1070,20 @@ Bild- und Tonaufnahmen innerhalb von Gerichtsgebäuden sowie Aufnahmen von Verfa
 
 Endentscheide in der Sache unterzeichnen im ordentlichen und vereinfachten Verfahren ein Mitglied des Gerichts und die Gerichtsschreiberin oder der Gerichtsschreiber. Andere Entscheide unterzeichnet ein Mitglied des Gerichts oder die Gerichtsschreiberin oder der Gerichtsschreiber.
 
+###### § 136a[^46] Amtliche Meldepflichten
+
+Die Gerichte melden Regelungen betreffend die elterliche Sorge über minderjährige Personen unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen der sorgeberechtigten Personen.
+
 ### B. Besondere Aufgaben des Einzelgerichts
 
 ###### § 137 Erbrechtliche Geschäfte – a. Aufgaben
 
-Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
+Das Einzelgericht gemäss
+
+§ 24 ist die zuständige Behörde für
 
 - a. die Anordnung des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB[^8]),
-- b. [^19] Massregeln zur Sicherung des Erbganges (Art. 551 ZGB), soweit dies nicht Sache der KESB ist (§ 125 Abs. 2 EG ZGB[^33]), sowie die Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB),
+- b. [^19] Massregeln zur Sicherung des Erbganges (Art. 551 ZGB), soweit dies nicht Sache der KESB ist ( § 125 Abs. 2 EG ZGB[^33]), sowie die Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB),
 - c. die Eröffnung von letztwilligen Verfügungen und Erbverträgen sowie die Benachrichtigung der Willensvollstreckerin oder des Willensvollstreckers (Art. 556–558 und 517 ZGB),
 - d. die Ausstellung des Erbscheines an gesetzliche und eingesetzte Erbinnen und Erben (Art. 559 ZGB),
 - e. die Entgegennahme von Ausschlagungserklärungen und die erforderlichen Anordnungen (Art. 570 und 574–576 ZGB),
@@ -1194,7 +1200,7 @@ Das Obergericht entscheidet über die Ermächtigung zur Strafverfolgung von Beam
 
 ###### § 151 Mitteilungsrechte und -pflichten
 
-<sup>1</sup> Strafbehörden dürfen andere Behörden über von ihnen geführte Verfahren informieren, wenn die Voraussetzungen von § 17 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^46] erfüllt sind.
+<sup>1</sup> Strafbehörden dürfen andere Behörden über von ihnen geführte Verfahren informieren, wenn die Voraussetzungen von § 17 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^47] erfüllt sind.
 
 <sup>2</sup> Mitteilungsrechte und -pflichten nach besonderen Bestimmungen bleiben vorbehalten.
 
@@ -1532,7 +1538,8 @@ Die Bestimmungen über das Geschworenengericht, seine Mitglieder und sein Person
 [^43]: LS 213.23.
 [^44]: SR 311.1.
 [^45]: Eingefügt durch G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
-[^46]: LS 170.4.
-[^47]: SR 741.03.
-[^48]: SR 741.031.
-[^49]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^46]: Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. §§ 118–120 werden auf den 1. Januar 2021 geändert.
+[^47]: LS 170.4.
+[^48]: SR 741.03.
+[^49]: SR 741.031.
+[^50]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
