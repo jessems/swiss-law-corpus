@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2015-03-13"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/904/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (Steuerverordnung)
 
-vom 08.08.2000 (Stand 13.03.2015)
+vom 08.08.2000 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -101,9 +101,7 @@ verordnet:
 
 <sup>1</sup> Sind die für die direkte Bundessteuer verlangten Voraussetzungen erfüllt, gelten gleichartige Kapitalabfindungen des Arbeitgebers bei definitiver Aufgabe der Erwerbstätigkeit als Einkünfte aus beruflicher Vorsorge.
 
-###### Art. 12 Lotteriegewinn (Art. 26 Abs. 1 lit. e StG)
-
-<sup>1</sup> Als Einkunft gilt die Differenz zwischen dem Erlös und den nachgewiesenen Einsätzen in der gleichen Lotterie während der Steuerperiode.
+###### Art. 12 \* …
 
 ###### Art. 13 Kapitalzahlungen bei Stellenwechsel (Art. 27 lit. c StG)
 
@@ -157,17 +155,13 @@ verordnet:
 
 <sup>3</sup> Der Nachweis höherer notwendiger Kosten bleibt vorbehalten.
 
-###### Art. 20 Weiterbildungs- und Umschulungskosten (Art. 29 Abs. 1 lit. d, Art. 30 Abs. 2 lit. e StG)
+###### Art. 20 Weiterbildungs- und Umschulungskosten \*
 
-<sup>1</sup> Umschulungskosten sind abziehbar, wenn die Umschulung aufgrund eines äusseren Zwanges erfolgt. Als äusserer Zwang gelten gesundheitliche oder arbeitsmarktliche Gründe.
+<sup>1</sup> … \*
 
 <sup>2</sup> Bei der Anschaffung von Personalcomputern, Zubehör und Software mit Bezug zur beruflichen Tätigkeit wird vermutet, dass die Hälfte der Aufwendungen nicht zur Weiterbildung erfolgt.
 
-###### Art. 21 \* …
-
-###### Art. 22 Wiedereinstiegskosten (Art. 29 Abs. 1 lit. f StG)
-
-<sup>1</sup> Abzugsfähig sind diejenigen Kosten, die bei gleichzeitiger Ausübung eines Berufes als Weiterbildungs- oder Umschulungskosten anerkannt würden.
+###### Art. 21–22 \* …
 
 ###### Art. 23 \* Ersatzbeschaffung (Art. 32 StG)
 
@@ -191,7 +185,7 @@ verordnet:
 
 ###### Art. 26 Allgemeine Abzüge (Art. 35 lit. a StG) a) Schuldzinsen
 
-<sup>1</sup> Abzugsfähig sind die aufgelaufenen Schuldzinsen, einschliesslich der Baukreditzinsen, sofern deren Bezahlung wahrscheinlich ist.
+<sup>1</sup> Abzugsfähig sind Schuldzinsen, einschliesslich der Baukreditzinsen, sofern deren Bezahlung wahrscheinlich ist. \*
 
 ###### Art. 27 b) Renten und Unterhaltsleistungen (Art. 35 lit. b und c StG)
 
@@ -403,7 +397,9 @@ verordnet:
 
 ###### Art. 50 Bezugsprovision (Art. 116 StG)
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 1 Prozent des abgelieferten Steuerbetrages. Für Kapitalleistungen und Leistungen an Organe juristischer Personen beträgt die Bezugsprovision 1 Prozent des abgelieferten Steuerbetrages, jedoch höchstens Fr. 50.- pro Kapitalleistung oder pro Leistung an Organe juristischer Personen. \*
+<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 1 Prozent des abgelieferten Steuerbetrages. \*
+
+<sup>2</sup> Für Kapitalleistungen, Leistungen an Organe juristischer Personen und geldwerten Vorteilen aus Mitarbeiterbeteiligungen beträgt die Bezugsprovision 1 Prozent des abgelieferten Steuerbetrages, jedoch höchstens Fr. 50.– pro steuerbare Leistung. \*
 
 ## (1.4.) 4. Grundstückgewinnsteuer
 
@@ -485,6 +481,10 @@ verordnet:
 
 <sup>3</sup> Die Gemeinde kann auf die Eröffnung aller Veranlagungsverfügungen oder von Veranlagungsverfügungen, die einzelne Kategorien von steuerpflichtigen Personen betreffen, ihr gegenüber verzichten.
 
+###### Art. 60a \* Kosten im Nachsteuerverfahren (Art. 195 Abs. 1 StG)
+
+<sup>1</sup> Die Kosten im Nachsteuerverfahren richten sich nach dem Gesetz über die Gebühren in Verwaltungssachen[^8].
+
 ## (1.7.) 7. Steuerbezug, Steuersicherung und Steuererlass
 
 ### (1.7.1.) A. Steuerbezug
@@ -535,9 +535,11 @@ verordnet:
 
 <sup>2</sup> Über den Rückkauf von Verlustscheinen entscheidet die Bezugsbehörde abschliessend.
 
+<sup>3</sup> Bezahlt die gesuchstellende Person ohne Vorbehalt die vom Erlassgesuch betroffenen Steuern, Zinsen oder Bussen ganz oder teilweise, während das Gesuch bei der Erlassbehörde hängig ist, so wird das Erlassverfahren im Umfang der Zahlung gegenstandslos. \*
+
 ###### Art. 67a \* Grundlagen (Art. 222 StG)
 
-<sup>1</sup> Die Bestimmungen der Steuererlassverordnung[^8] werden sinngemäss angewendet.
+<sup>1</sup> Die Bestimmungen des Bundesgesetzes über die direkte Bundessteuer[^9] und der Verordnung des EFD über die Behandlung von Erlassgesuchen für die direkte Bundessteuer[^10] werden sinngemäss angewendet. \*
 
 ###### Art. 68 Stundung (Art. 222 StG)
 
@@ -694,6 +696,16 @@ Lf. Nr. / Abl. 1125
 | 10.03.2015 | 13.03.2015 | Art. 31 Abs. 1 | geändert | 1284 / 2015, S. 297 |
 | 10.03.2015 | 13.03.2015 | Art. 31 Abs. 2 | geändert | 1284 / 2015, S. 297 |
 | 10.03.2015 | 13.03.2015 | Art. 31 Abs. 3 | eingefügt | 1284 / 2015, S. 297 |
+| 15.12.2015 | 01.01.2016 | Art. 12 | aufgehoben | 1298 / 2015, S. 1475 |
+| 15.12.2015 | 01.01.2016 | Art. 20 | Titel geändert | 1298 / 2015, S. 1475 |
+| 15.12.2015 | 01.01.2016 | Art. 20 Abs. 1 | aufgehoben | 1298 / 2015, S. 1475 |
+| 15.12.2015 | 01.01.2016 | Art. 22 | aufgehoben | 1298 / 2015, S. 1475 |
+| 15.12.2015 | 01.01.2016 | Art. 26 Abs. 1 | geändert | 1298 / 2015, S. 1475 |
+| 15.12.2015 | 01.01.2016 | Art. 50 Abs. 1 | geändert | 1298 / 2015, S. 1475 |
+| 15.12.2015 | 01.01.2016 | Art. 50 Abs. 2 | eingefügt | 1298 / 2015, S. 1475 |
+| 15.12.2015 | 01.01.2016 | Art. 60a | eingefügt | 1298 / 2015, S. 1475 |
+| 15.12.2015 | 01.01.2016 | Art. 67 Abs. 3 | eingefügt | 1298 / 2015, S. 1475 |
+| 15.12.2015 | 01.01.2016 | Art. 67a Abs. 1 | geändert | 1298 / 2015, S. 1475 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -706,13 +718,18 @@ Lf. Nr. / Abl. 1125
 | Art. 11 Abs. 2 | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 11 Abs. 3 | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
 | Art. 11a | 08.12.2009 | 01.01.2010 | eingefügt | 1124 / 2009, S. 1638 |
+| Art. 12 | 15.12.2015 | 01.01.2016 | aufgehoben | 1298 / 2015, S. 1475 |
 | Art. 14 | 04.12.2012 | 01.01.2013 | Titel geändert | 1244 / 2012, S. 1468 |
 | Art. 14 Abs. 1 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
+| Art. 20 | 15.12.2015 | 01.01.2016 | Titel geändert | 1298 / 2015, S. 1475 |
+| Art. 20 Abs. 1 | 15.12.2015 | 01.01.2016 | aufgehoben | 1298 / 2015, S. 1475 |
 | Art. 21 | 04.12.2012 | 01.01.2013 | aufgehoben | 1244 / 2012, S. 1468 |
+| Art. 22 | 15.12.2015 | 01.01.2016 | aufgehoben | 1298 / 2015, S. 1475 |
 | Art. 23 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
 | Art. 25 Abs. 3 | 03.02.2009 | 01.01.2009 | aufgehoben | 1101 / 2009, S. 157 |
 | Art. 25 Abs. 4 | 03.02.2009 | 01.01.2009 | eingefügt | 1101 / 2009, S. 157 |
 | Art. 25 Abs. 4 | 08.12.2009 | 01.01.2010 | aufgehoben | 1124 / 2009, S. 1638 |
+| Art. 26 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | 1298 / 2015, S. 1475 |
 | Art. 28a | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
 | Art. 29 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
 | Art. 30 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
@@ -761,6 +778,8 @@ Lf. Nr. / Abl. 1125
 | Titel 1.3.2. | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
 | Art. 49 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
 | Art. 50 Abs. 1 | 11.11.2014 | 01.01.2015 | geändert | 1276 / 2014, S. 1228 |
+| Art. 50 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | 1298 / 2015, S. 1475 |
+| Art. 50 Abs. 2 | 15.12.2015 | 01.01.2016 | eingefügt | 1298 / 2015, S. 1475 |
 | Art. 52 Abs. 1 | 21.12.2004 | 01.01.2005 | geändert | 895 / 2004, S. 1144 |
 | Art. 52 Abs. 2 | 08.12.2009 | 01.01.2010 | geändert | 1124 / 2009, S. 1638 |
 | Art. 52 Abs. 3 | 21.12.2004 | 01.01.2005 | aufgehoben | 895 / 2004, S. 1144 |
@@ -768,9 +787,12 @@ Lf. Nr. / Abl. 1125
 | Art. 56 Abs. 2 | 08.12.2009 | 01.01.2010 | eingefügt | 1124 / 2009, S. 1638 |
 | Art. 57 | 08.12.2009 | 01.01.2010 | aufgehoben | 1124 / 2009, S. 1638 |
 | Art. 57a | 04.12.2012 | 01.01.2013 | eingefügt | 1244 / 2012, S. 1468 |
+| Art. 60a | 15.12.2015 | 01.01.2016 | eingefügt | 1298 / 2015, S. 1475 |
 | Art. 62 | 19.12.2000 | 01.01.2001 | totalrevidiert | 744 / 2000, S. 952 |
 | Art. 63 | 21.12.2004 | 01.01.2005 | totalrevidiert | 895 / 2004, S. 1144 |
+| Art. 67 Abs. 3 | 15.12.2015 | 01.01.2016 | eingefügt | 1298 / 2015, S. 1475 |
 | Art. 67a | 04.12.2007 | 01.01.2008 | eingefügt | 1047 / 2007, S. 1305 |
+| Art. 67a Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | 1298 / 2015, S. 1475 |
 
 [^1]: StG (bGS 621.11)
 [^2]: Vgl. Fussnote zu Art. 1 lit. a StG
@@ -779,4 +801,6 @@ Lf. Nr. / Abl. 1125
 [^5]: SR 220
 [^6]: IVG (SR 831.20)
 [^7]: AHVV (SR 831.101)
-[^8]: SR 642.121
+[^8]: bGS 233.2
+[^9]: DBG (SR 642.11)
+[^10]: Steuererlassverordnung (SR 642.121)
