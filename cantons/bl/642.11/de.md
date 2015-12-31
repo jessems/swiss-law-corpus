@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/7407/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/7409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Sekundarschule
-Vom 13. Mai 2003 (Stand 1. August 2014)
+Vom 13. Mai 2003 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -508,10 +508,9 @@ i.
 das Vorgehen in Konfliktfällen;
 j.
 den Einsatz der finanziellen Mittel;
-k.
-die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
-und der Gleichstellung der Geschlechter.
-
+k. * die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
+und der Gleichstellung der Geschlechter;
+l. * das Medienkonzept.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -1016,8 +1015,8 @@ d.
 Versetzung in eine andere Klasse,
 *
 e.
-Androhung des Antrages an den Schulrat auf Schulausschluss bis zu
-acht Wochen mit gleichzeitiger Information der Kindes- und Erwachsenenschutzbehörde.
+Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
+Wochen mit gleichzeitiger Information der Kindes- und Erwachsenenschutzbehörde.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -1028,8 +1027,9 @@ GS 34.0968
 
 § 53a * Massnahmen des Schulrates
 1
-Der Schulrat kann auf Antrag der Schulleitung einen befristeten Schulausschluss von bis zu acht Wochen anordnen. Zur Sicherstellung der angemessenen Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem
-Ziel der Wiedereingliederung hört der Schulrat vorgängig die Kindes- und Erwachsenenschutzbehörde an. *
+Der Schulrat kann auf Antrag der Schulleitung einen befristeten Schulausschluss von bis zu 8 Wochen anordnen. Zur Sicherstellung der angemessenen
+Betreuung und Beschäftigung der Schülerin oder des Schülers mit dem Ziel der
+Wiedereingliederung hört der Schulrat vorgängig die Kindes- und Erwachsenenschutzbehörde an. *
 2
 Der Schulrat kann auf Antrag der Schulleitung und in Absprache mit der Kindes- und Erwachsenenschutzbehörde fehlbare Schülerinnen und Schüler aus
 der Schule ausschliessen. *
@@ -1051,10 +1051,9 @@ Schulrats gemäss § 53 und § 53a sind auch die Erziehungsberechtigten anzuhör
 § 54
 Spezielle Förderung an der Sekundarschule
 1
-Bis zur Einführung des zweijährigen Werkjahres wird das Werkjahr im 9.
-Schuljahr geführt.
+Bis zur Einführung des 2-jährigen Werkjahres wird das Werkjahr im 9. Schuljahr geführt.
 2
-Bis zur Einführung des zweijährigen Werkjahres werden die Schülerinnen und
+Bis zur Einführung des 2-jährigen Werkjahres werden die Schülerinnen und
 Schüler im Niveau A vom 6. bis zum 8. Schuljahr in Kleinklassen oder an ihrer
 Stelle mit Integrativer Schulung in Regelklassen gefördert. 1)
 
@@ -1074,20 +1073,20 @@ Aufhebung bisherigen Rechts
 1
 Mit dieser Verordnung werden aufgehoben:
 a.
-Regierungsratsverordnung vom 16. April 1963 1) über die Aufsicht und das
+Regierungsratsverordnung vom 16. April 1963 2) über die Aufsicht und das
 Besuchsrecht der Rektoren der Gymnasien in den Sekundarschulen;
 b.
-Regierungsratsverordnung vom 4. Dezember 1984 2) über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
+Regierungsratsverordnung vom 4. Dezember 1984 3) über den Hauswirtschaftsunterricht und die hauswirtschaftlichen Fortbildungskurse;
 c.
-Verordnung vom 28. August 20013) über das Werkjahr.
+Verordnung vom 28. August 20014) über das Werkjahr.
 § 56
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-1) GS 22.426, SGS 647.22
-2) GS 28.773, SGS 642.13
-3) GS 34.250, SGS 642.53
+2) GS 22.426, SGS 647.22
+3) GS 28.773, SGS 642.13
+4) GS 34.250, SGS 642.53
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1418,6 +1417,26 @@ geändert
 
 wg. GS 2014.073
 
+22.12.2015
+
+01.01.2016
+
+§ 28 Abs. 2, lit. k.
+
+geändert
+
+GS 2015.097
+
+22.12.2015
+
+01.01.2016
+
+§ 28 Abs. 2, lit. l.
+
+eingefügt
+
+GS 2015.097
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0968
@@ -1596,6 +1615,26 @@ GS 35.863
 aufgehoben
 
 GS 35.290
+
+§ 28 Abs. 2, lit. k.
+
+22.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.097
+
+§ 28 Abs. 2, lit. l.
+
+22.12.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.097
 
 § 39a
 
