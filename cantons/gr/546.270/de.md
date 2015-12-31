@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/44460/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/44461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum kantonalen
 Unterstützungsgesetz * (ABzUG)
-Vom 8. November 2005 (Stand 1. Mai 2015)
+Vom 8. November 2005 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
 von der Regierung erlassen am 8. November 2005
@@ -83,9 +83,13 @@ Fr. 1834.–
 
 Fr. 2110.–
 
-pro weitere Person
+5 Personen *
 
-Fr. 276.–
+Fr. 2386.– *
+
+pro weitere Person *
+
+Fr. 200.–
 
 Art. 4
 Einkommensfreibetrag
@@ -143,28 +147,15 @@ Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens ei
 Art. 6
 Integrationszulage
 1
-Nicht erwerbstätigen Personen ist wie folgt eine Integrationszulage auszurichten:
-a)
-wenn sie an einem von der Gemeinde anerkannten Beschäftigungs-, Einsatzoder Aus-, Fort- und Weiterbildungsprogramm teilnehmen
-1.
-150 Franken monatlich bei einem Umfang von fünf Halbtagen pro Woche;
-2.
-300 Franken monatlich bei einem Umfang von fünf Tagen pro Woche.
-b) * wenn sie nachweislich eine von der zuständigen Gemeinde zugewiesene oder
-anerkannte gemeinnützige Arbeit ausüben
-1.
-100 Franken bei einer Tätigkeit von 20 bis 40 Stunden pro Monat;
-2.
-200 Franken bei einer Tätigkeit von 41 bis 70 Stunden pro Monat;
-3.
-300 Franken bei einer Tätigkeit von mehr als 70 Stunden pro Monat.
+Mit der Integrationszulage werden Leistungen nicht erwerbstätiger Personen für
+ihre soziale und/oder berufliche Integration finanziell anerkannt. *
+a) * …
+b) * …
 2
-Personen, denen trotz ausgewiesener Bereitschaft von der zuständigen Gemeinde
-kein ihren physischen und psychischen Fähigkeiten entsprechendes Integrationsangebot unterbreitet werden kann, ist eine Integrationszulage von 100 Franken pro
-Monat auszurichten.
+Die Integrationszulage beträgt je nach erbrachter Leistung und deren Bedeutung in
+der Regel zwischen 100 und 300 Franken pro Person und Monat. *
 3
-Allein erziehenden Personen ist bis zum vollendeten dritten Altersjahr des jüngsten
-Kindes eine Integrationszulage von 200 Franken pro Monat auszurichten. *
+…*
 Art. 7
 Obergrenze für Einkommensfreibeträge und Integrationszulagen
 1
@@ -184,12 +175,7 @@ Motorfahrzeug
 1
 Wer ein Motorfahrzeug im Eigentum hat, ohne darauf aus beruflichen oder gesundheitlichen Gründen angewiesen zu sein, dem wird der Vermögenswert, der über dem
 Vermögensfreibetrag liegt, angerechnet. *
-
-3
-
-546.270
 2
-
 Wer ein Motorfahrzeug regelmässig benutzt, ohne darauf aus beruflichen oder ge sundheitlichen Gründen angewiesen zu sein, hat zu belegen, dass er nicht über zusätzliches Einkommen oder Vermögen verfügt und die Unterstützung nicht zweckentfremdet wird. Kann dies nicht belegt werden, wird das Budget neu berechnet oder
 werden betreffend die Benützung des Motorfahrzeuges Auflagen erlassen. *
 Art. 10
@@ -198,7 +184,11 @@ Jugendliche und junge Erwachsene
 Für die Berechnung des Unterstützungsanspruchs von Jugendlichen und jungen Erwachsenen bis zum 25. Altersjahr sind die finanziellen Verhältnisse der Eltern und
 der Lebensbedarf des elterlichen Haushaltes massgebend. In die Berechnung des
 Lebensbedarfs der Eltern sind mit Ausnahme der in Artikel 2 Litera g und h aufgeführten Fälle keine separaten Wohnkosten für Jugendliche und jugendliche Erwachsene einzubeziehen.
+3
+
+546.270
 2
+
 Jugendlichen und jungen Erwachsenen steht ein selbstständiger Unterstützungsanspruch zu, wenn sie verheiratet sind oder das Wohnen im elterlichen Haushalt unzumutbar ist. Für die Berechnung des Unterstützungsanspruches von Jugendlichen und
 jungen Erwachsenen mit einem selbständigen Unterstützungsanspruch sind die effektiven Kosten, maximal aber die Ansätze für den Zweipersonenhaushalt umge rechnet auf die Einzelperson anzuwenden.
 3
@@ -221,10 +211,6 @@ ausgerichtet und beinhaltet Obdach, Nahrung, bei Bedarf medizinische Notfallvers
 3
 Darüber hinaus besteht kein Anspruch auf Unterstützungsleistungen gemäss diesen
 Ausführungsbestimmungen.
-
-4
-
-546.270
 Art. 10c *
 Personen mit Kurzaufenthaltsbewilligung
 1
@@ -233,35 +219,38 @@ kein Anspruch auf Sozialhilfe.
 2
 Ist die Rückreise aus medizinischer Sicht möglich, beschränkt sich die Nothilfe auf
 die Unterstützung bei der Rückkehr in den Wohnsitz-, Aufenthalts- oder Heimat staat.
+
+4
+
+546.270
 3
+
 Diese Bestimmung gilt auch für Arbeitssuchende nach Artikel 2 Absatz 1 Anhang I
 zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit 1) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum
 Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation2).
 Art. 11
 Kürzung von Unterstützungsleistungen
 1
-Der Grundbedarf für den Lebensunterhalt ist von der zuständigen Gemeinde für die
-Dauer von maximal zwölf Monaten um fünf bis 15 Prozent zu kürzen:
-a) * bei ungenügenden Integrationsanstrengungen, insbesondere wenn eine Person
-nicht bereit ist, eine von der Gemeinde zugewiesene, ihren physischen und
-psychischen Fähigkeiten entsprechende Arbeit auszuführen oder an einem von
-der Gemeinde angeordneten Beschäftigungs-, Einsatz- oder Aus-, Fort- und
-Weiterbildungsprogramm teilzunehmen;
-b)
-bei grober Pflichtverletzung;
+Der Grundbedarf für den Lebensunterhalt ist unter Beachtung des Grundsatzes der
+Verhältnismässigkeit um 5 bis 30 Prozent zu kürzen: *
+a) * bei ungenügenden Integrationsanstrengungen;
+b) * bei Pflichtverletzung;
 c)
 bei Rechtsmissbrauch.
+2
+Eine Kürzung von 20 bis 30 Prozent ist auf maximal sechs Monate, eine solche bis
+19 Prozent auf maximal zwölf Monate zu befristen. *
 Art. 12
 Meldepflicht der Sozialdienste
 1
 Die Sozialdienste sind verpflichtet, Informationen, die zu einer Kürzung des Unterstützungsbeitrages von unterstützten Personen führen können, der zuständigen
 Gemeinde umgehend zu melden.
 Art. 13
-In-Kraft-Treten
+Schluss- und Übergangsbestimmung *
 1
 Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
 2
-Laufende Unterstützungsfälle sind ab 1. März 2006 nach diesen Ausführungsbestimmungen abzuwickeln.
+Laufende Unterstützungsfälle sind ab 1. April 2016 nach den ab 1. Januar 2016 geltenden Bestimmungen abzuwickeln. *
 
 1)
 2)
@@ -292,8 +281,7 @@ Beschluss
 18.06.2013
 14.04.2015
 14.04.2015
-
-6
+15.12.2015
 
 Inkrafttreten
 01.01.2006
@@ -313,6 +301,41 @@ Inkrafttreten
 01.08.2013
 01.05.2015
 01.05.2015
+01.01.2016
+
+15.12.2015
+
+01.01.2016
+
+15.12.2015
+
+01.01.2016
+
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+6
 
 Element
 Erlass
@@ -332,6 +355,24 @@ Art. 9a Abs. 1
 Art. 9a Abs. 2
 Erlasstitel
 Art. 10c
+Art. 3 Abs. 1, Tabelle, "5
+Personen"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person"
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a)
+Art. 11 Abs. 1, b)
+Art. 11 Abs. 2
+Art. 13
+Art. 13 Abs. 2
 
 Änderung
 Erstfassung
@@ -351,10 +392,44 @@ geändert
 eingefügt
 geändert
 eingefügt
+umbenannt
 
 AGS Fundstelle
 2015-016
 2015-016
+2015-048
+
+geändert
+
+2015-048
+
+eingefügt
+
+2015-048
+
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
 
 546.270
 
@@ -363,8 +438,20 @@ Element
 Erlass
 Erlasstitel
 Art. 3
+Art. 3 Abs. 1, Tabelle, "5
+Personen"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person"
 Art. 4 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 1, a)
 Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 2
+Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 9a
 Art. 9a Abs. 1
@@ -376,15 +463,60 @@ Art. 10b
 Art. 10b
 Art. 10b Abs. 1
 Art. 10c
+Art. 11 Abs. 1
 Art. 11 Abs. 1, a)
+Art. 11 Abs. 1, a)
+Art. 11 Abs. 1, b)
+Art. 11 Abs. 2
+Art. 13
+Art. 13 Abs. 2
 
 Beschluss
 08.11.2005
 14.04.2015
 06.11.2012
+15.12.2015
+
+Inkrafttreten
+01.01.2006
+01.05.2015
+01.01.2013
+01.01.2016
+
+Änderung
+Erstfassung
+geändert
+totalrevidiert
+umbenannt
+
+AGS Fundstelle
+2015-016
+2015-048
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+2015-048
+
+15.12.2015
+
+01.01.2016
+
+eingefügt
+
+2015-048
+
 12.12.2006
+15.12.2015
+15.12.2015
 12.12.2006
+15.12.2015
+15.12.2015
 12.12.2006
+15.12.2015
 24.01.2012
 18.06.2013
 18.06.2013
@@ -395,15 +527,22 @@ Beschluss
 11.12.2007
 25.09.2012
 14.04.2015
+15.12.2015
 12.12.2006
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
+15.12.2015
 
-Inkrafttreten
-01.01.2006
-01.05.2015
-01.01.2013
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2007
+01.01.2016
 01.02.2012
 01.08.2013
 01.08.2013
@@ -414,15 +553,22 @@ Inkrafttreten
 01.01.2008
 01.11.2012
 01.05.2015
+01.01.2016
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
-Änderung
-Erstfassung
-geändert
-totalrevidiert
 geändert
 geändert
+aufgehoben
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -434,10 +580,24 @@ Titel geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
 
-AGS Fundstelle
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
 2015-016
-2015-016
--
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
 
 7

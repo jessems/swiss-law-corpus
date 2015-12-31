@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/44460/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/44461/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposiziuns executivas tar la lescha chantunala da
 sustegn * (DEtLS)
-dals 08-11-2005 (versiun dals 01-05-2015)
+dals 08-11-2005 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 18 da la lescha
 chantunala da sustegn2)
@@ -84,9 +84,13 @@ fr. 1834.–
 
 fr. 2110.–
 
-per mintga ulteriura persuna
+5 persunas *
 
-fr. 276.–
+fr. 2386.– *
+
+per mintga ulteriura persuna *
+
+fr. 200.–
 
 Art. 4
 Import d'entrada liber da taglia
@@ -151,33 +155,15 @@ da la facultad.
 Art. 6
 Supplement d'integraziun
 1
-A persunas senza activitad da gudogn sto vegnir pajà in supplement d'integraziun
-sco suonda:
-a)
-sch'ellas sa participeschan ad in program d'occupaziun, d'engaschament u da
-scolaziun, da perfecziunament e da furmaziun supplementara renconuschì da
-la vischnanca:
-1.
-150 francs per mais tar ina dimensiun da tschintg mezs dis per emna;
-2.
-300 francs per mais tar ina dimensiun da tschintg dis per emna;
-b) * sch'ellas exequeschan cumprovadamain ina lavur d'utilitad publica attribuida u
-renconuschida da la vischnanca cumpetenta:
-1.
-100 francs en cas d'ina activitad da 20 fin 40 uras per mais;
-2.
-200 francs en cas d'ina activitad da 41 fin 70 uras per mais;
-3.
-300 francs en cas d'ina activitad da passa 70 uras per mais.
+Cun il supplement d'integraziun vegnan renconuschidas finanzialmain prestaziuns
+da persunas senza activitad da gudogn per lur integraziun sociala e/u professiunala. *
+a) * …
+b) * …
 2
-A persunas, a las qualas la vischnanca cumpetenta na po betg offrir ina purschida
-d'integraziun che correspunda a lur capacitads fisicas e psichicas, malgrà ch'ellas
-fissan cumprovadamain prontas da prestar il servetsch, sto vegnir pajà in supplement
-d'integraziun da 100 francs per mais.
+Tut tenor la prestaziun furnida e tut tenor sia impurtanza importa il supplement
+d'integraziun per regla tranter 100 e 300 francs per persuna e per mais. *
 3
-A persunas ch'educheschan sulettas sto vegnir pajada ina contribuziun d'integraziun
-da 200 francs per mais, e quai fin che l'uffant il pli giuven ha accumplì ses terz onn
-da vegliadetgna. *
+…*
 Art. 7
 
 Limita superiura per ils imports d'entrada libers da taglia e per ils
@@ -204,17 +190,16 @@ Vehichel a motor
 A tgi ch'è proprietari d'in vehichel a motor, senza esser dependent da quel per
 motivs professiunals u da sanadad, vegn mess a quint la valur da facultad che
 surpassa l'import da facultad liber da taglia. *
-
-3
-
-546.270
 2
-
 Tgi che fa regularmain diever d'in vehichel a motor, senza esser dependent da quel
 per motivs professiunals u da sanadad, sto cumprovar ch'el na dispona betg d'ina
 entrada u da facultad supplementara e ch'il sustegn na vegn betg utilisà per in auter
 intent che quel previs. Sche quai na po betg vegnir cumprovà, vegn il budget calculà
 da nov u vegnan relaschadas cundiziuns per l'utilisaziun dal vehichel a motor. *
+
+3
+
+546.270
 Art. 10
 Giuvenils e persunas giuvnas creschidas
 1
@@ -260,16 +245,18 @@ basegn – provediment medicinal urgent e sustegn persunal elementar.
 3
 Sur quai ora n'exista nagin dretg sin prestaziuns da sustegn tenor questas
 disposiziuns executivas.
-4
-
-546.270
 Art. 10c *
 Persunas cun permissiun da dimora curta
 1
 Persunas che han ina permissiun da dimora curta survegnan da la vischnanca
 exclusivamain l'agid d'urgenza tenor l'artitgel 12 da la constituziun federala. Ultra da
 quai n'exista nagin dretg da survegnir agid social.
+
+4
+
+546.270
 2
+
 Sch'il viadi da return è pussaivel ord vista medicinala, sa restrenscha l'agid
 d'urgenza al sustegn tar il return en il stadi da domicil, da segiurn u d'origin.
 3
@@ -281,19 +268,15 @@ persunas1) e tenor l'artitgel 2 alinea 1 agiunta K supplement 1 tar la convenziu
 Art. 11
 Reducziun da prestaziuns da sustegn
 1
-Il basegn fundamental per l'existenza sto vegnir reducì da la vischnanca
-cumpetenta durant maximalmain dudesch mais, e quai per tschintg fin 15
-pertschient:
-a) * en cas da stentas d'integraziun insuffizientas, en spezial, sch'ina persuna n'è
-betg pronta da prestar ina lavur ch'è vegnida attribuida ad ella da la
-vischnanca e che correspunda a sias capacitads fisicas e psichicas u sch'ella
-n'è betg pronta da sa participar ad in program d'occupaziun, d'engaschament u
-ad in program da scolaziun, da perfecziunament e da furmaziun
-supplementara ch'è vegnì ordinà da la vischnanca;
-b)
-en cas da greva violaziun da las obligaziuns;
+Resguardond il princip da commensurabladad sto il basegn fundamental per
+l'existenza vegnir reducì per 5 fin 30 pertschient: *
+a) * en cas da stentas d'integraziun insuffizientas;
+b) * en cas d'ina violaziun da l'obligaziun;
 c)
 en cas d'abus da dretg.
+2
+Ina reducziun da 20 fin 30 pertschient dastga durar maximalmain 6 mais, ina tala
+fin 19 pertschient maximalmain 12 mais. *
 Art. 12
 Obligaziun d'annunzia dals servetschs socials
 1
@@ -301,12 +284,12 @@ Ils servetschs socials èn obligads d'annunziar directamain a la vischnanca
 cumpetenta las infurmaziuns che pudessan chaschunar ina reducziun da la
 contribuziun da sustegn da las persunas sustegnidas.
 Art. 13
-Entrada en vigur
+Disposiziun finala e transitorica *
 1
 Questas disposiziuns executivas entran en vigur il 1. da schaner 2006.
 2
-Ils cas da sustegn pendents ston vegnir liquidads tenor questas disposiziuns
-executivas a partir dal 1. da mars 2006.
+Cas da sustegn currents vegnan liquidads a partir dal 1. d'avrigl 2016 tenor las
+disposiziuns che valan a partir dal 1. da schaner 2016. *
 
 1)
 2)
@@ -337,8 +320,7 @@ Conclus
 18-06-2013
 14-04-2015
 14-04-2015
-
-6
+15-12-2015
 
 Entrada en vigur
 01-01-2006
@@ -358,6 +340,41 @@ Entrada en vigur
 01-08-2013
 01-05-2015
 01-05-2015
+01-01-2016
+
+15-12-2015
+
+01-01-2016
+
+15-12-2015
+
+01-01-2016
+
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+
+6
 
 Element
 relasch
@@ -377,6 +394,25 @@ Art. 9a al. 1
 Art. 9a al. 2
 titel dal relasch
 Art. 10c
+Art. 3 al. 1, tabella, "5
+persunas"
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna"
+Art. 6 al. 1
+Art. 6 al. 1, a)
+Art. 6 al. 1, b)
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 11 al. 1
+Art. 11 al. 1, a)
+Art. 11 al. 1, b)
+Art. 11 al. 2
+Art. 13
+Art. 13 al. 2
 
 Modificaziun
 emprima versiun
@@ -396,10 +432,44 @@ midada
 integraziun
 midada
 integraziun
+nova denominaziun
 
 Publicaziun en la CUL
 2015-016
 2015-016
+2015-048
+
+midada
+
+2015-048
+
+integraziun
+
+2015-048
+
+midada
+aboliziun
+aboliziun
+midada
+aboliziun
+midada
+midada
+midada
+integraziun
+midada dal titel
+midada
+
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
 
 546.270
 
@@ -408,8 +478,21 @@ Element
 relasch
 titel dal relasch
 Art. 3
+Art. 3 al. 1, tabella, "5
+persunas"
+Art. 3 al. 1, tabella, "5
+persunas" / "pauschala
+per mais"
+Art. 3 al. 1, tabella, "per
+mintga ulteriura
+persuna"
 Art. 4 al. 1
+Art. 6 al. 1
+Art. 6 al. 1, a)
 Art. 6 al. 1, b)
+Art. 6 al. 1, b)
+Art. 6 al. 2
+Art. 6 al. 3
 Art. 6 al. 3
 Art. 9a
 Art. 9a al. 1
@@ -421,15 +504,60 @@ Art. 10b
 Art. 10b
 Art. 10b al. 1
 Art. 10c
+Art. 11 al. 1
 Art. 11 al. 1, a)
+Art. 11 al. 1, a)
+Art. 11 al. 1, b)
+Art. 11 al. 2
+Art. 13
+Art. 13 al. 2
 
 Conclus
 08-11-2005
 14-04-2015
 06-11-2012
+15-12-2015
+
+Entrada en vigur
+01-01-2006
+01-05-2015
+01-01-2013
+01-01-2016
+
+Modificaziun
+emprima versiun
+midada
+revisiun totala
+nova denominaziun
+
+Publicaziun en la CUL
+2015-016
+2015-048
+
+15-12-2015
+
+01-01-2016
+
+midada
+
+2015-048
+
+15-12-2015
+
+01-01-2016
+
+integraziun
+
+2015-048
+
 12-12-2006
+15-12-2015
+15-12-2015
 12-12-2006
+15-12-2015
+15-12-2015
 12-12-2006
+15-12-2015
 24-01-2012
 18-06-2013
 18-06-2013
@@ -440,15 +568,22 @@ Conclus
 11-12-2007
 25-09-2012
 14-04-2015
+15-12-2015
 12-12-2006
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
+15-12-2015
 
-Entrada en vigur
-01-01-2006
-01-05-2015
-01-01-2013
 01-01-2007
+01-01-2016
+01-01-2016
 01-01-2007
+01-01-2016
+01-01-2016
 01-01-2007
+01-01-2016
 01-02-2012
 01-08-2013
 01-08-2013
@@ -459,15 +594,22 @@ Entrada en vigur
 01-01-2008
 01-11-2012
 01-05-2015
+01-01-2016
 01-01-2007
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
-Modificaziun
-emprima versiun
-midada
-revisiun totala
 midada
 midada
+aboliziun
 midada
+aboliziun
+midada
+midada
+aboliziun
 integraziun
 midada
 integraziun
@@ -479,10 +621,24 @@ midada dal titel
 midada
 integraziun
 midada
+midada
+midada
+midada
+integraziun
+midada dal titel
+midada
 
-Publicaziun en la CUL
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
 2015-016
-2015-016
--
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
+2015-048
 
 7
