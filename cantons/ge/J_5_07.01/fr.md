@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/178264/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/178266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ Art. 7 Frais d'administration
 une assurance en cas de maternité et d'adoption par les caisses de compensation doivent être intégralement couverts.
 2 Le fonds cantonal de compensation de l'assurance-maternité rembourse les frais de gestion de chaque caisse pratiquant l'assurance cantonale en cas de maternité et d'adoption.
 3 Le taux de participation aux frais d'administration des caisses de compensation s'élève à 0,0064% des salaires et/ou revenus soumis à cotisation AVS, à l'exception du taux de
-participation aux frais d'administration de la caisse cantonale genevoise de compensation, lequel s'élève à 0,0116% des salaires et/ou revenus soumis à cotisation AVS. (4)
+participation aux frais d'administration de la caisse cantonale genevoise de compensation, lequel s'élève à 0,0124% des salaires et/ou revenus soumis à cotisation AVS. (10)
 4 Il est adapté par le Conseil d'Etat sur proposition du conseil d'administration du fonds cantonal de compensation de l'assurance-maternité.
 Art. 8 Fonds cantonal de compensation de l'assurance-maternité
 1 Le fonds cantonal de compensation de l'assurance-maternité :
@@ -99,7 +99,7 @@ Art. 12 Paiement des prestations
 paiement par les soins de la caisse de compensation.
 Art. 13 Dénonciation
 Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption et le fonds de compensation de l'assurance-maternité ont le devoir de
-dénoncer les infractions dont ils ont connaissance au département de l’emploi, des affaires sociales et de la santé(9).(2)
+dénoncer les infractions dont ils ont connaissance au département de l’emploi, des affaires sociales et de la santé(9).
 
 Chapitre VI Voies de droit
 Art. 14 Procédure d'opposition
@@ -163,6 +163,7 @@ Entrée en vigueur
 14.11.2012
 18.12.2013
 15.02.2014
+25.11.2015
 
 01.01.2006
 28.02.2006
@@ -173,6 +174,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2014
 15.02.2014
+01.01.2016
 
 Modifications :
 1. n.t. : 2/2, 7/3
@@ -184,3 +186,4 @@ Modifications :
 7. n.t. : 2/2
 8. n.t. : 2/2
 9. n.t. : rectification selon 7C/1, B 2 05 (13)
+10. n.t. : 7/3
