@@ -1,174 +1,177 @@
 ---
 jurisdiction: "FR"
 number: "923.17"
-title: "Verordnung über die Wasserläufe für die Aufzucht von Fischen in den Jahren 2010–2015"
+title: "Verordnung über die Wasserläufe für die Aufzucht von Fischen in den Jahren 2016-2021"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/22133/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/22140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5052"
 format: "pdf"
 ---
 
 923.17
-Ordonnance
-du 9 février 2010
+Ordonnance déterminant les cours d'eau affectés à l'élevage
+pour la période 2016–2021 (OElevage)
+du 12.10.2015 (version entrée en vigueur le 01.01.2016)
 
-déterminant les cours d’eau affectés à l’élevage pour la
-période 2010–2015
+Le Conseil d'Etat du canton de Fribourg
+Vu l'article 3 de la loi fédérale du 21 juin 1991 sur la pêche;
+Vu les articles 5, 6 et 9 let. e de la loi du 15 mai 1979 sur la pêche;
+Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
-Le Conseil d’Etat du canton de Fribourg
-Vu l’article 3 de la loi fédérale du 21 juin 1991 sur la pêche ;
-Vu les articles 5, 6 et 9 let. e de la loi du 15 mai 1979 sur la pêche ;
-Sur la proposition de la Direction des institutions, de l’agriculture et des
-forêts,
-
-Arrête :
+Arrête:
 Art. 1
-1 Les cours d’eau affectés à l’élevage et mis à la disposition de sociétés de
-pêche sont énumérés dans une liste annexée à la présente ordonnance
-(annexe 1).
-2 La Direction des institutions, de l’agriculture et des forêts fixe les
-modalités d’exploitation des cours d’eau d’élevage mis à la disposition de
-sociétés de pêche.
+1
+Les cours d'eau affectés à l'élevage et mis à la disposition de sociétés de
+pêche sont énumérés dans l'annexe 1 de la présente ordonnance.
+2
+La Direction des institutions, de l'agriculture et des forêts fixe les modalités d'exploitation des cours d'eau d'élevage mis à la disposition de sociétés
+de pêche.
 Art. 2
+1
 Sont considérées comme sociétés de pêche la Fédération fribourgeoise des
-sociétés de pêche (ci-après : la FFSP) elle-même, une société de pêche
-affiliée à la FFSP ou une société de pêche non affiliée.
+sociétés de pêche (ci-après: la FFSP) elle-même, une société de pêche affiliée à la FFSP ou une société de pêche non affiliée.
 Art. 3
-Les cours d’eau exploités par le Service des forêts et de la faune (ci-après :
-le Service) pour l’élevage sont énumérés dans une liste également annexée
-à la présente ordonnance (annexe 2). Toutefois, le Service peut exploiter
-encore d’autres cours d’eau. Il peut notamment reprendre des ruisseaux
-d’élevage abandonnés ou procéder à des essais de repeuplement ou
-d’élevage dans des cours d’eau non affectés.
-
+1
+Les cours d'eau exploités par le Service des forêts et de la faune (ci-après:
+le Service) pour l'élevage sont énumérés dans l'annexe 2 de la présente ordonnance. Toutefois, le Service peut exploiter encore d'autres cours d'eau. Il
+peut notamment reprendre des ruisseaux d'élevage abandonnés ou procéder
+à des essais de repeuplement ou d'élevage dans des cours d'eau non affectés.
+Art. 4
+1
+Toute contravention aux dispositions d'application de la présente ordonnance est, sous réserve des autres sanctions prévues par la loi, punie de
+l'amende.
 1
 
-Cours d'eau affectés à l'élevage – O
-
 923.17
-
-Art. 4
-Toute contravention aux dispositions d’application de la présente
-ordonnance est, sous réserve des autres sanctions prévues par la loi, punie
-de l’amende.
 Art. 5
-L’ordonnance du 21 octobre 2003 déterminant les cours d’eau affectés à
-l’élevage pour la période 2004–2009 (RSF 923.17) est abrogée.
-Art. 6
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er janvier
-2010 et porte effet jusqu’au 31 décembre 2015.
+1
+Cette ordonnance entre en vigueur le 1 er janvier 2016 et porte effet jusqu'au 31 décembre 2021.
 
-Approbation
-Les articles 1 et 3 et les annexes 1 et 2 de cette ordonnance ont été
-approuvés par le Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication le 8.4.2010.
+ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+Annexe 1:
+
+Annexe 2:
+
+Liste des cours d’eau affectés à l’élevage et mis à la disposition de sociétés de pêche pour la période 2016–2021 (art. 1 al.
+1)
+Liste des cours d’eau exploités par le Service des forêts et de
+la faune pour l’élevage durant la période 2016–2021 (art. 3 al.
+1)
 
 2
 
-Cours d'eau affectés à l'élevage – O
+923.17
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+12.10.2015
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.01.2016
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.2016
+
+Source (ROF depuis 2002)
+
+2015_103
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+12.10.2015
+
+3
+
+2015_103
 
 923.17
 
+Cours d'eau affectés à l'élevage – O
+
 ANNEXE 1
 Liste des cours d’eau affectés à l’élevage et mis à la disposition
-de sociétés de pêche pour la période 2010–2015
+de sociétés de pêche pour la période 2016–2021 (art. 1 al. 1)
+
 1. District de la Sarine
-101.
-
-102.
-103.
-
-105.
-
-106.
-
-107.
-
-108.
-
-109.
-
-110.
-
-111.
-
 Le ruisseau de la Crausa
+101.
 De la limite inférieure de la forêt des Noutes à la limite
 communale Villarsel-sur-Marly–Praroman-Le Mouret
 Le ruisseau de Chésalles
+102.
 Du passage de la route d’accès au Bugnon jusqu’à sa source
 Le Roule
+103.
 De la limite inférieure du Bois-des-Roules, à Marly, jusqu’à ses
 sources
 Le ruisseau du Rüdigraben
+105.
 En aval de la Bruggera jusqu’à ses sources, excepté l’affluent rive
 gauche en amont de la Kenelmatte
 La Bagne
+106.
 De son embouchure dans la Glâne jusqu’au lieu dit Fatta, inclus
 son affluent en rive droite jusqu’aux Allys
 Le ruisseau de Zénauva
+107.
 De la route Zénauva–Montévraz jusque dans la partie inférieure
 du Burgerwald
 Le ruisseau de Copy
+108.
 Du seuil infranchissable en aval de la limite communale Marly–
 Ependes jusqu’à la route Sales–Ependes et le bras ouest provenant
 du Château
 Le ruisseau du Pratzey
+109.
 De la route cantonale Le Mouret–La Roche jusqu’à sa source,
 incluse la partie inférieure de deux affluents en rive gauche
-Le Tiguelet
-De la chute en amont de la voie ferrée jusqu’à l’entrée dans la
-forêt de Verdilloud
-Le ruisseau de Cottens
-De la station d’épuration, à Cottens, jusqu’au lieu dit Les Places,
-au sud des marais de Cottens
-
-3
-
-Cours d'eau affectés à l'élevage – O
+2. District de la Singine
+St. Silvesterbach
+202.
+Von der Mündung in die Ärgera bis zu seiner Quelle
+Eichholzbach
+203.
+Von der Mündung in die Ärgera bis zu seiner Quelle
+1
 
 923.17
 
-2. District de la Singine
-202.
-203.
+Cours d'eau affectés à l'élevage – O
+
 204.
-
 205.
-
-207.
-
 210.
-
-212.
-
 213.
-
 214.
 
-215.
-
-St. Silvesterbach
-Von der Mündung in die Ärgera bis zu seiner Quelle
-Eichholzbach
-Von der Mündung in die Ärgera bis zu seiner Quelle
 Düdingerbach
-Von der Mündung in den Schiffenensee bis zum Weg Mariahilf–
-Horia, mit Ausnahme des Teilstücks zwischen der Eisenbahlinie
-und dem Schiessstand beim Horiawald
+Von der Eisenbahnbrücke bis zum Weg Mariahilf–Horia
 Vogelshausbach
 Von der Mündung in die Saane bis nach Wilera, inklusive des
 unteren, bewaldeten Teils des Litzistorfbächleins
-Räschbach
-Von der Mündung in den Schiffenensee bis unterhalb der
-Strassenquerung in Räsch
 Moosbach
 Von der Strassenquerung im Weiler Ledäu bis zu seiner Quelle,
 inklusive des unteren Teils eines Mooskanals
-Brünisriedbach
-Von der Mündung in die Sense bis zu seiner Quelle, inklusive
-Zufluss unterhalb von Riedgarten (Graben)
 Würibach
 Von seiner Mündung in die Taverna bis Obermettlen, inklusive
 Zufluss von Steinhus
@@ -176,290 +179,221 @@ Tütschbach
 Vom natürlichen Wanderhindernis in Fura bis zum
 Oberschrotwald bei Untere Tschüppleren und Allmetsried,
 inklusive Salibächli
-Galtera
-Von der Strasse Rechthalten–Brünisried bis zur Gemeindegrenze
-Plasselb–Rechthalten in der Guglera
 
 3. District de la Gruyère
-301.
-
 Le ruisseau du Monte-Pente
-De son embouchure dans la Trême jusqu’à sa source, excepté
-l’affluent provenant de la Grosse Obeca
-
-4
-
-Cours d'eau affectés à l'élevage – O
-
-303.
-304.
-305.
-306.
-
-313.
-314.
-
-316.
-317.
-318.
-
-923.17
-
+301.
+De son embouchure dans la Trême jusqu’au passage du chemin
+forestier à la Petite-Obeca, excepté l’affluent provenant de la
+Grosse-Obeca
 Le ruisseau de la Pisciculture
+303.
 De son embouchure dans la Jogne jusqu’au pont du Roc
 Le ruisseau des Ciernes
+304.
 Depuis les Ciernes jusqu’à sa source
 L’Ondine (Enney)
+305.
 En amont de la route Epagny–Enney jusqu’à sa source
 Les ruisseaux des Colombettes et de Pra-Lassey
+306.
 Le ruisseau des Colombettes : de sa confluence avec le Diron
 jusqu’à l’Adrey
 Le ruisseau de Pra-Lassey : de sa confluence avec le Diron jusque
 dans la partie inférieure de la forêt du Devin
 Le ruisseau des Fourches
+313.
 De son embouchure dans le lac de la Gruyère jusqu’à la Patte
 Le ruisseau des Branches (Hauteville)
+314.
 De son embouchure dans le lac de la Gruyère jusqu’à la
 confluence des trois affluents dans la partie aval des communs
 d’Impart
-Le ruisseau des Oyes
-Du lieu dit Les Oyes jusqu’au bois de Bouleyres
-Le ruisseau du Châtelet
-De son embouchure dans la Sarine jusqu’à sa source
+2
+
+923.17
+
+Cours d'eau affectés à l'élevage – O
+
+318.
+
 Eichbach
 Von der Mündung des Zuflusses vom Buechewald bis zum Weiler
 Zur Eich
 
 4. District du Lac
-401.
-
-403.
-
-405.
-
 Courtepinbach
+401.
 Von der Strasse nach Le Bergou bis zu seiner Quelle oberhalb von
 Cournillens
 Gurwolfbach
-Von der Mündung in den Murtensee bis zu seiner Quelle ohne das
+403.
+Von der Mündung in den Murtensee bis zu seiner Quelle, ohne das
 Teilstück zwischen «Le Moulin» und dem Waldrand in
 «Boulatey» in Courgevaux und ohne den Mühlekanal in Greng
 Le Nitou
+405.
 De son embouchure dans le Chandon jusqu’à sa source
-
-5
-
-Cours d'eau affectés à l'élevage – O
-
-407.
-
-408.
-409.
-
-923.17
-
 Le ruisseau de la Râpe
+407.
 De son embouchure dans le Chandon jusqu’au passage de la voie
 ferrée
 Prehlbach
-Von Pra Pury bis zur Kantonsgrenze in Münchenwiler
+408.
+Von Pra-Pury bis zur Kantonsgrenze in Münchenwiler
 Cordastbach
+409.
 Von der Mündung in die Bibera bis zu seiner Quelle
-
 5. District de la Glâne
-502.
-
-503.
-
-506.
-508.
-
-509.
-511.
-
 La Jogne-de-Siviriez
+502.
 De son embouchure dans la Glâne à la limite communale de
 Siviriez
 Le ruisseau de Billens
+503.
 Du premier passage sous la route en amont de son embouchure
 dans le Glâney jusqu’à sa source, inclus son affluent au nord de
 l’Hôpital
-Le ruisseau de Champbotty 3
-De son embouchure dans la Glâne jusqu’à sa source
 Le ruisseau de Massonnens
+508.
 De son embouchure dans la Neirigue jusqu’à sa source, inclus le
 ruisseau du Planet le long de la limite communale de Massonnens
 Le ruisseau d’Orsonnens
+509.
 De son embouchure dans la Neirigue jusque dans le bois de Forel
-Le ruisseau de Promasens
-De son embouchure dans la Broye jusqu’à la route Promasens–
-Oron-la-Ville
-
-6. District de la Broye
-601.
-603.
-605.
-
-Le ruisseau des Chaudeires
-De son embouchure dans l’Arbogne jusqu’à sa source
 La Longive
+513.
 De son embouchure dans la Broye à la voie ferrée
-Le ruisseau de Surpierre
-De la route cantonale, à Villeneuve, jusqu’au bois des Meules au
-lieu dit Le Basset
 
-6
-
-Cours d'eau affectés à l'élevage – O
-
-607.
-608.
-
-609.
-
-611.
-612.
-
-615.
+3
 
 923.17
 
+Cours d'eau affectés à l'élevage – O
+
+6. District de la Broye
+Le ruisseau des Chaudeires
+601.
+De son embouchure dans l’Arbogne jusqu’à sa source
+Le ruisseau de Surpierre
+605.
+De la route cantonale, à Villeneuve, jusqu’au bois des Meules au
+lieu dit Le Basset
 Le ruisseau de Grandvau
-Du lieu dit Pot-de-Fer, à Vesin, jusque dans le Grand-Bois
+607.
+Depuis le passage sous la route menant à La Cote jusqu’au
+passage sous la route reliant Les Chintres à Aumont
 Le ruisseau d’Aumont
-De la limite inférieure de la forêt de Chênefou, à Grands-Champs,
-jusqu’à sa source
+608.
+D’une centaine de mètres en aval de la limite inférieure de la forêt
+de Chênefou, à Grands-Champs, jusqu’à sa source
 Le ruisseau de Coppet
+609.
 De la limite cantonale en aval du hameau de Coppet jusqu’à sa
 source, y compris le tronçon inférieur du ruisseau de la Scie
-Le ruisseau de la Gottaz
-De la route Fétigny–Ménières jusqu’à sa source
 Le ruisseau du Moulin
-De la route Fétigny–Brit jusqu’à la hauteur des dernières maisons
+612.
+De la route Fétigny–Brit jusqu’aux premières maisons du centre
 du village de Ménières
 Le ruisseau de Pra-Laurent
+615.
 De son embouchure dans l’Arbogne jusqu’à la route Montagnyles-Monts–Cousset
-
 7. District de la Veveyse
-702.
-
-703.
-
 Le Corjon supérieur
+702.
 En amont de la route nationale avec ses deux branches, l’une
 jusqu’à la partie inférieure de la forêt Plan-Cuénoud, l’autre
 jusqu’en aval de Crêt-Mory
 Le Maflon
+703.
 De la limite de district au Clos–Champ d’Illens jusqu’à la route
 Porsel–Vauderens
 
-7
-
-Cours d'eau affectés à l'élevage – O
+4
 
 923.17
+
+Cours d'eau affectés à l'élevage – O
 
 ANNEXE 2
 Liste des cours d’eau exploités par le Service des forêts et de la faune
-pour l’élevage durant la période 2010–2015
+pour l’élevage durant la période 2016–2021 (art. 3 al. 1)
+
 District de la Sarine
-130.
-
-131.
-
-132.
-
 Le ruisseau d’Autigny
+130.
 De son embouchure dans la Glâne jusqu’à ses sources (commune
 de Villarsel-le-Gibloux)
 Les Riaux (Lossy)
+131.
 De son embouchure dans la Sonnaz jusqu’à la route communale
 Lossy–La Corbaz
 Le ruisseau de Vivy
+132.
 De son embouchure dans le lac de Schiffenen jusqu’à la route
 Petit-Vivy–Grand-Vivy
-
+Le ruisseau de Prassason
+133.
+De la Sarine jusqu’à sa source
 District de la Gruyère
-330.
-
-331.
-332.
-333.
-
-334.
-
-335.
-
-336.
-
 Le Niclement
+330.
 De son embouchure dans la Sarine à la route située entre Lessoc et
 Grandvillard
 Les Beys-d’Estavannens
-De son embouchure dans la Sarine au pont sous la Fin
+331.
+De son embouchure dans la Sarine au pont Sous-la-Fin
 L’Ondine
+332.
 De son embouchure dans la Sionge jusqu’à l’étang Sur-le-Verdel
 Le ruisseau des Bugnons
+333.
 Du pont du chemin menant au Petit-Prary jusqu’à la limite
 communale située directement en aval du marais des Bugnons
 Le ruisseau de Maumochy
+334.
 De sa confluence avec le ruisseau du Béveret jusque sous le chalet
 de Chavutier, sans ses affluents
 La Sionge supérieure
+335.
 De l’embouchure du Diron jusqu’à la limite inférieure de la forêt,
 à La Râpa
-Les Riaux (Cerniat)
-Du Javroz avec les trois branches suivantes : jusqu’à la hauteur de
-la Rosseneyre, jusqu’à la route alpestre Les Molards–En Allières
-et jusqu’à la route alpestre Les Riaux–Le Frassillet
-8
 
-Cours d'eau affectés à l'élevage – O
+1
 
 923.17
 
+Cours d'eau affectés à l'élevage – O
+
 District du Lac
-430.
-
 Löwenbergbach
-Vom Murtensee bis nach Altavilla ohne den Zufluss aus dem
+430.
+Vom Murtensee bis nach Altavilla, ohne den Zufluss aus dem
 Burggraben
-
 District de la Broye
-630.
-
-631.
-
-632.
-
-633.
-
-634.
-
-635.
-
-636.
-
 Le ruisseau de Portalban (ruisseau de la Contentenette)
+630.
 De son embouchure dans le lac de Neuchâtel jusqu’à sa source,
 avec ses affluents
 Le ruisseau de Forel
+631.
 De son embouchure dans le lac de Neuchâtel jusqu’à la route
 Forel–Le Montet
 Le ruisseau d’Autavaux
+632.
 De son embouchure dans le lac de Neuchâtel jusqu’à la confluence
 des deux affluents en aval du village d’Autavaux
-Le Ruz-des-Vua
-De son embouchure dans le lac de Neuchâtel jusqu’à la déviation
-du canal des Usiniers (route de contournement d’Estavayer-leLac)
 Le ruisseau du Moulin
+634.
 De la déviation du canal des Usiniers (route de contournement
 d’Estavayer-le-Lac) à la route Lully–Bollion, à Mussillens
 Le ruisseau de Font
+635.
 De son embouchure dans le lac de Neuchâtel jusqu’à la route
 cantonale à Font
 Le ruisseau de la Croix-à-Cheyres
+636.
 De son embouchure dans le lac de Neuchâtel jusqu’à la limite
 cantonale, avec ses affluents
 
-9
+2
