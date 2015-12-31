@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Legge federale del 23 giugno 2006 sugli investimenti collettivi di capitale (Legge sugli investimenti collettivi, LICol)"
 short: "LICol"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20150701-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli investimenti collettivi di capitale
 951.31
 
 (Legge sugli investimenti collettivi, LICol)
-del 23 giugno 2006 (Stato 1° luglio 2015)
+del 23 giugno 2006 (Stato 1° gennaio 2016)
 
 L’Assemblea federale della Confederazione Svizzera;
 visti gli articoli 98 capoversi 1 e 2, nonché 122 capoverso 1 della Costituzione
@@ -67,8 +67,6 @@ f.
 le persone che rappresentano in Svizzera investimenti collettivi di capitale
 esteri.3
 
-2 Non sono sottoposti alla presente legge segnatamente:
-
 RU 2006 5379
 1
 RS 101
@@ -83,6 +81,8 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 951.31
 
 Istituti di credito
+
+2 Non sono sottoposti alla presente legge segnatamente:
 
 a.
 
@@ -115,7 +115,9 @@ g.
 
 le associazioni e le fondazioni ai sensi del Codice civile4;
 
-h.5 i gestori patrimoniali di investimenti collettivi di capitale i cui investitori
+h.5
+
+i gestori patrimoniali di investimenti collettivi di capitale i cui investitori
 sono qualificati ai sensi dell’articolo 10 capoverso 3, 3bis o 3ter e che soddisfano una delle condizioni seguenti:
 1. i valori patrimoniali gestiti, compresi quelli acquisiti mediante l’effetto
 leva, non superano complessivamente i 100 milioni di franchi,
@@ -123,6 +125,7 @@ leva, non superano complessivamente i 100 milioni di franchi,
 superano i 500 milioni di franchi e sono costituiti da investimenti collettivi non finanziati mediante l’effetto leva per i quali non è previsto il diritto di riscatto per i primi cinque anni a contare dall’investimento
 iniziale in ciascuno degli investimenti collettivi di capitale,
 3. sono esclusivamente società del gruppo imprenditoriale al quale appartiene il gestore patrimoniale.
+
 2bis I gestori patrimoniali di investimenti collettivi di capitale di cui al capoverso 2
 lettera h possono assoggettarsi alla presente legge se lo esige il Paese in cui l’investimento collettivo di capitale è costituito o distribuito. Il Consiglio federale disciplina i dettagli. A prescindere dall’assoggettamento alla presente legge, può prevedere
 un obbligo di registrazione allo scopo di raccogliere dati rilevanti per l’economia
@@ -1067,7 +1070,6 @@ regolamento di organizzazione.
 5 Le persone responsabili della direzione del fondo e della banca depositaria devono
 
 essere reciprocamente indipendenti.
-
 51
 52
 53
@@ -1509,14 +1511,14 @@ c.
 prime broker forniscano alla FINMA tutte le informazioni e tutti i documenti
 necessari all’adempimento del suo compito.
 
-Art. 45
+Art. 4571
 
-Relazione con la legge sulle borse
+Relazione con la legge sull’infrastruttura finanziaria
 
-Le disposizioni della legislazione sulle borse sulle offerte pubbliche di acquisto
-(art. 22 segg. della L del 24 mar. 199571 sulle borse) non si applicano alla SICAV.
+Le disposizioni sulle offerte pubbliche di acquisto (art. 125–141 della legge del
+19 giugno 201572 sull’infrastruttura finanziaria) non si applicano alla SICAV.
 
-Sezione 2: Diritti e obblighi degli azionisti72
+Sezione 2: Diritti e obblighi degli azionisti73
 Art. 46
 
 Diritti societari
@@ -1530,16 +1532,16 @@ SICAV.
 azionisti possono rappresentare personalmente le loro azioni all’assemblea
 generale o farle rappresentare da un terzo. Sempreché lo statuto non preveda altrimenti, non è necessario che i terzi siano azionisti.
 
-3 La SICAV tiene un registro delle azioni d’imprenditore nel quale sono iscritti i
-nomi e indirizzi. Essa tiene inoltre conformemente all’articolo 697l del Codice delle
-
 70
 71
 72
+73
 
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
-RS 954.1
+Nuovo testo giusta il n. 9 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in
+vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+RS 958.1
 Nuovo testo giusta il n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle
 Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
 1° lug. 2015 (RU 2015 1389; FF 2014 563).
@@ -1550,22 +1552,24 @@ Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore d
 
 Istituti di credito
 
-obbligazioni73 un elenco degli aventi economicamente diritto alle azioni degli azionisti imprenditori.74
+3 La SICAV tiene un registro delle azioni d’imprenditore nel quale sono iscritti i
+nomi e indirizzi. Essa tiene inoltre conformemente all’articolo 697l del Codice delle
+obbligazioni74 un elenco degli aventi economicamente diritto alle azioni degli azionisti imprenditori.75
 4 Lo statuto può prevedere che gli azionisti imprenditori e gli azionisti investitori
 
 abbiano entrambi diritto ad almeno un seggio nel consiglio di amministrazione sia
-nelle SICAV con gestione autonoma che in quelle con gestione di terzi.75
-Art. 46a76
+nelle SICAV con gestione autonoma che in quelle con gestione di terzi.76
+Art. 46a77
 
 Obbligo di annunciare degli azionisti imprenditori
 
 1 Gli azionisti imprenditori le cui azioni non sono quotate in borsa sottostanno
 
-all’obbligo di annunciare di cui all’articolo 697j del Codice delle obbligazioni77.
+all’obbligo di annunciare di cui all’articolo 697j del Codice delle obbligazioni78.
 2 Le conseguenze dell’inosservanza dell’obbligo di annunciare sono rette dall’ar-
 
 ticolo 697m del Codice delle obbligazioni.
-Art. 4778
+Art. 4779
 
 Diritti di voto
 
@@ -1578,29 +1582,22 @@ Art. 48
 Diritti di controllo
 
 Sempreché la presente legge non disponga altrimenti, i diritti di controllo sono retti
-dalle disposizioni del Codice delle obbligazioni79 sui diritti di controllo degli azionisti.
+dalle disposizioni del Codice delle obbligazioni80 sui diritti di controllo degli azionisti.
 Art. 49
 
 Altri diritti
 
 Per il rimanente sono applicabili le disposizioni degli articoli 78 segg.
 
-Sezione 3: Organizzazione
-Art. 50
-
-Assemblea generale
-
-1 L’organo supremo della SICAV è l’assemblea generale degli azionisti.
-
-73
 74
-
 75
-76
 
+76
 77
+
 78
 79
+80
 
 22
 
@@ -1620,6 +1617,12 @@ L sugli investimenti collettivi
 
 951.31
 
+Sezione 3: Organizzazione
+Art. 50
+
+Assemblea generale
+
+1 L’organo supremo della SICAV è l’assemblea generale degli azionisti.
 2 L’assemblea
 
 generale ha luogo ogni anno entro quattro mesi dalla chiusura
@@ -1627,8 +1630,8 @@ dell’esercizio annuale.
 
 3 Per quanto il Consiglio federale non preveda altrimenti, per il rimanente si applica-
 
-no le disposizioni del Codice delle obbligazioni80 sull’assemblea generale della
-società anonima.81
+no le disposizioni del Codice delle obbligazioni81 sull’assemblea generale della
+società anonima.82
 Art. 51
 
 Consiglio di amministrazione
@@ -1644,25 +1647,25 @@ o parzialmente a singoli membri o a terzi la gestione e la rappresentanza confor
 reciprocamente indipendenti.
 4 Il consiglio di amministrazione elabora il prospetto, nonché le informazioni chiave
 
-per gli investitori o il prospetto semplificato.82
+per gli investitori o il prospetto semplificato.83
 5 L’amministrazione della SICAV può essere delegata soltanto a una direzione del
 
 fondo autorizzata ai sensi degli articoli 28 segg.
 6 Per quanto il Consiglio federale non preveda altrimenti, per il rimanente si applica-
 
-no le disposizioni del Codice delle obbligazioni83 sul consiglio di amministrazione
-della società anonima.84
+no le disposizioni del Codice delle obbligazioni84 sul consiglio di amministrazione
+della società anonima.85
 Art. 52
 
 Società di audit
 
 La SICAV designa una società di audit (art. 126 segg.).
 
-80
 81
 82
 83
 84
+85
 
 RS 220
 Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
@@ -1855,7 +1858,7 @@ loro mandatari e da persone fisiche e giuridiche loro vicine, né cedere loro ta
 valori.
 4 In singoli casi motivati la FINMA può concedere nell’interesse degli investitori
 deroghe al divieto di concludere negozi con persone vicine di cui ai capoversi 2 e 3.
-Il Consiglio federale stabilisce i criteri di deroga.85
+Il Consiglio federale stabilisce i criteri di deroga.86
 
 Art. 64
 
@@ -1863,7 +1866,7 @@ Periti incaricati delle stime
 
 1 La direzione del fondo e la SICAV designano almeno due persone fisiche o una
 
-persona giuridica come periti incaricati delle stime. L’incarico necessita dell’approvazione della FINMA.86
+persona giuridica come periti incaricati delle stime. L’incarico necessita dell’approvazione della FINMA.87
 2 L’approvazione è concessa se i periti incaricati delle stime:
 
 a.
@@ -1874,14 +1877,14 @@ b.
 
 sono indipendenti;
 
-c.87 ...
+c.88 ...
 3 I periti incaricati delle stime devono effettuarle con la diligenza di un perito ordina-
 
 rio e qualificato.
 
-85
 86
 87
+88
 
 26
 
@@ -1899,7 +1902,7 @@ L sugli investimenti collettivi
 4 La
 
 FINMA può fare dipendere l’approvazione dalla conclusione di un’assicurazione di responsabilità civile professionale o dalla prova dell’esistenza di garanzie
-finanziarie.88
+finanziarie.89
 
 5 Essa può stabilire ulteriori esigenze relative ai periti incaricati delle stime e definire
 
@@ -1952,7 +1955,7 @@ Investimenti autorizzati
 
 particolare ammessi investimenti in valori mobiliari, metalli preziosi, immobili,
 
-88
+89
 
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
@@ -2032,8 +2035,8 @@ Organizzazione
 
 1 La banca depositaria deve essere una banca ai sensi della legge dell’8 novembre
 
-193489 sulle banche e deve disporre di un’organizzazione adeguata alla sua attività
-di banca depositaria di investimenti collettivi di capitale.90
+193490 sulle banche e deve disporre di un’organizzazione adeguata alla sua attività
+di banca depositaria di investimenti collettivi di capitale.91
 2 Oltre alle persone responsabili della gestione, anche le persone incaricate di svol-
 
 gere i compiti della banca depositaria devono adempiere le esigenze di cui all’articolo 14 capoverso 1 lettera a.
@@ -2047,11 +2050,11 @@ al riscatto delle quote e gestisce il traffico dei pagamenti.
 2 La banca depositaria può trasferire la custodia del patrimonio del fondo a deposi-
 
 tari terzi e collettivi in Svizzera o all’estero, sempreché ciò sia nell’interesse di una
-custodia adeguata. L’investitore deve essere informato nel prospetto sui rischi connessi.91
+custodia adeguata. L’investitore deve essere informato nel prospetto sui rischi connessi.92
 2bis Nel caso di strumenti finanziari, la custodia può essere trasferita secondo il capoverso 2 soltanto a depositari terzi e collettivi soggetti a vigilanza. È eccettuata la
 custodia imperativa in un luogo in cui il trasferimento a un depositario terzo o collettivo non è possibile, in particolare in forza di norme giuridiche cogenti o a causa
 delle modalità del prodotto d’investimento. Nella documentazione relativa al prodotto, gli investitori vanno informati circa la custodia da parte di depositari terzi o
-collettivi non soggetti a vigilanza.92
+collettivi non soggetti a vigilanza.93
 3 La banca depositaria provvede al rispetto della legge e del regolamento del fondo
 
 da parte della direzione del fondo o della SICAV. Essa controlla se:
@@ -2071,12 +2074,12 @@ il risultato è utilizzato conformemente al regolamento del fondo.
 
 4 Il Consiglio federale disciplina i requisiti per le attività della banca depositaria e
 
-può introdurre direttive per la protezione dei depositi in titoli.93
-89
+può introdurre direttive per la protezione dei depositi in titoli.94
 90
 91
 92
 93
+94
 
 RS 952.0
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
@@ -2107,7 +2110,7 @@ to scritto e della previa approvazione della FINMA.
 
 Sezione 2:
 Prospetto, informazioni chiave per gli investitori e prospetto
-semplificato94
+semplificato95
 Art. 75
 
 Prospetto
@@ -2123,7 +2126,7 @@ stabilisce quali ulteriori indicazioni devono figurare nel prospetto.
 3 Il prospetto deve essere messo gratuitamente a disposizione su richiesta delle per-
 
 sone interessate prima della conclusione del contratto o prima della sottoscrizione.
-Art. 7695
+Art. 7696
 
 Informazioni chiave per gli investitori e prospetto semplificato
 
@@ -2144,8 +2147,8 @@ petto. È redatto in modo facilmente comprensibile.
 FINMA può concretizzare le indicazioni essenziali tenendo conto degli sviluppi
 internazionali.
 
-94
 95
+96
 
 30
 
@@ -2162,7 +2165,7 @@ L sugli investimenti collettivi
 
 gratuitamente a disposizione delle persone interessate prima della sottoscrizione del
 prodotto e prima della conclusione del contratto d’acquisto del prodotto.
-Art. 7796
+Art. 7797
 
 Disposizioni comuni
 
@@ -2211,7 +2214,7 @@ limitato al mercato.
 
 per cinque anni.
 
-96
+97
 
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° giu. 2013
 (RU 2013 585; FF 2012 3229).
@@ -2283,8 +2286,8 @@ sulle basi di calcolo del valore netto di inventario per quota.
 
 operazioni della direzione del fondo o della SICAV, come l’esercizio dei diritti
 societari o di creditore, o sulla gestione dei rischi, queste ultime forniscono loro in
-ogni momento le informazioni richieste.97
-97
+ogni momento le informazioni richieste.98
+98
 
 32
 
@@ -2334,7 +2337,7 @@ Art. 87
 Obbligo di tenere una contabilità
 
 Per ogni investimento collettivo di capitale aperto è tenuta una contabilità separata.
-Sono applicabili gli articoli 662 segg. del Codice delle obbligazioni98 sempreché la
+Sono applicabili gli articoli 662 segg. del Codice delle obbligazioni99 sempreché la
 presente legge o le disposizioni di esecuzione non dispongano altrimenti.
 Art. 88
 
@@ -2348,7 +2351,7 @@ accessibile al pubblico devono essere valutati in funzione dei corsi pagati sul 
 funzione del prezzo che potrebbe essere ottenuto se fossero venduti con diligenza al
 momento della valutazione.
 
-98
+99
 
 RS 220. Ora: gli art. 957 segg. CO.
 
@@ -2401,7 +2404,7 @@ indicazioni su affari di particolare importanza economica o giuridica, segnatame
 2. questioni essenziali di interpretazione della legge e del regolamento del
 fondo,
 3. cambiamenti di direzione del fondo e di banca depositaria,
-4.99 cambiamenti di persone responsabili della direzione del fondo, della
+4.100 cambiamenti di persone responsabili della direzione del fondo, della
 SICAV o del gestore patrimoniale di investimenti collettivi di capitale,
 5. contenzioso;
 
@@ -2420,15 +2423,15 @@ nel caso dei fondi immobiliari, anche le indicazioni di cui all’articolo 90.
 essere allestiti in base ai valori venali.
 3 Un rapporto semestrale deve essere pubblicato entro due mesi dalla fine della pri-
 
-ma metà dell’esercizio. Esso contiene un conto patrimoniale non sottoposto a verifica100 o un bilancio non sottoposto a verifica e un conto economico, come pure le
+ma metà dell’esercizio. Esso contiene un conto patrimoniale non sottoposto a verifica101 o un bilancio non sottoposto a verifica e un conto economico, come pure le
 indicazioni di cui al capoverso 1 lettere b, c ed e.
 4 I rapporti annuali e semestrali devono essere inoltrati alla FINMA al più tardi
 contemporaneamente alla loro pubblicazione.
-99
+100
 
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
-100 Nuova espressione giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
+101 Nuova espressione giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
 mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Di detta mod. è tenuto conto in tutto il presente testo.
 
@@ -2500,10 +2503,10 @@ terzi la SICAV deve indicare la limitazione di responsabilità a un determinato 
 Istituti di credito
 
 ne non viene indicata. Sono fatti salvi gli articoli 55 e 100 capoverso 1 del Codice
-delle obbligazioni101.
+delle obbligazioni102.
 
 Sezione 6: Ristrutturazione e scioglimento
-Art. 95102
+Art. 95103
 
 Ristrutturazione
 
@@ -2523,7 +2526,7 @@ giuridica;
 
 c.
 
-nel caso della SICAV, il trasferimento di patrimonio ai sensi degli articoli 69–77 della legge del 3 ottobre 2003103 sulla fusione.
+nel caso della SICAV, il trasferimento di patrimonio ai sensi degli articoli 69–77 della legge del 3 ottobre 2003104 sulla fusione.
 
 2 Una ristrutturazione ai sensi del capoverso 1 lettere b e c può essere iscritta nel
 
@@ -2553,8 +2556,8 @@ per decisione della FINMA:
 
 2 La SICAV è sciolta:
 
-101
 102
+103
 
 a.
 
@@ -2573,7 +2576,7 @@ terzi delle azioni di imprenditore emesse,
 RS 220
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
-103 RS 221.301
+104 RS 221.301
 
 36
 
@@ -2609,7 +2612,7 @@ del ricavo della liquidazione.
 3 Gli azionisti investitori della SICAV hanno diritto a una quota proporzionale del
 
 risultato della liquidazione. Gli azionisti imprenditori sono collocati nel grado successivo. Per il rimanente sono applicabili gli articoli 737 segg. del Codice delle
-obbligazioni104.
+obbligazioni105.
 
 Titolo terzo: Investimenti collettivi di capitale chiusi
 Capitolo 1: Società in accomandita per investimenti collettivi di capitale
@@ -2624,13 +2627,13 @@ scopo esclusivo è l’investimento collettivo di capitale. Un socio almeno è i
 
 sono operare come accomandatari in una sola società in accomandita per investimenti collettivi di capitale.
 2bis Le condizioni di autorizzazione di cui all’articolo 14 si applicano per analogia
-agli accomandatari.105
+agli accomandatari.106
 3 Gli accomandanti devono essere investitori qualificati ai sensi dell’articolo 10
 
 capoverso 3.
 
-104
 105
+106
 
 RS 220
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
@@ -2647,7 +2650,7 @@ Art. 99
 Relazione con il Codice delle obbligazioni
 
 Sempreché la presente legge non preveda altrimenti, si applicano le disposizioni del
-Codice delle obbligazioni106 relative alla società in accomandita.
+Codice delle obbligazioni107 relative alla società in accomandita.
 Art. 100
 
 Registro di commercio
@@ -2657,7 +2660,7 @@ Registro di commercio
 
 tutti gli accomandatari al registro di commercio, oppure essergli inoltrata per scritto,
 munita delle loro firme legalizzate.
-Art. 101107
+Art. 101108
 
 Ditta
 
@@ -2720,8 +2723,8 @@ Investimenti
 
 1 La società effettua investimenti in capitale di rischio.
 2 Il Consiglio federale può autorizzare anche altri investimenti.
-106
 107
+108
 
 38
 
@@ -2753,7 +2756,7 @@ Ingresso e uscita degli accomandanti
 1 Sempreché il contratto di società lo preveda, l’accomandatario può decidere in
 
 merito all’ingresso e all’uscita degli accomandanti.
-2 Sono fatte salve le disposizioni del Codice delle obbligazioni108 relative all’esclusione dei soci della società in accomandita.
+2 Sono fatte salve le disposizioni del Codice delle obbligazioni109 relative all’esclusione dei soci della società in accomandita.
 3 Il Consiglio federale può prescrivere l’esclusione coatta. Essa è retta dall’artico-
 
 lo 82.
@@ -2788,7 +2791,7 @@ Scioglimento
 
 La società è sciolta:
 
-108
+109
 
 a.
 
@@ -2816,7 +2819,7 @@ Definizione
 
 1 La società di investimento a capitale fisso (SICAF) è una società anonima ai sensi
 
-del Codice delle obbligazioni109 (art. 620 segg. CO):
+del Codice delle obbligazioni110 (art. 620 segg. CO):
 a.
 
 il cui scopo esclusivo è l’investimento collettivo di capitali;
@@ -2832,7 +2835,7 @@ la quale non è quotata in una borsa svizzera.
 
 2 Tra i mezzi propri e il patrimonio complessivo della SICAF deve sussistere un
 
-adeguato rapporto. Il Consiglio federale disciplina tale rapporto.110
+adeguato rapporto. Il Consiglio federale disciplina tale rapporto.111
 Art. 111
 
 Ditta
@@ -2840,34 +2843,34 @@ Ditta
 1 La ditta della società deve contenere la designazione della forma giuridica o la sua
 
 abbreviazione (SICAF).
-2 Per il rimanente si applicano le disposizioni del Codice delle obbligazioni111 relative alla ditta della società anonima.
+2 Per il rimanente si applicano le disposizioni del Codice delle obbligazioni112 relative alla ditta della società anonima.
 
 Art. 112
 
 Relazione con il Codice delle obbligazioni
 
 Sempreché la presente legge non preveda altrimenti, si applicano le disposizioni del
-Codice delle obbligazioni112 relative alla società anonima.
+Codice delle obbligazioni113 relative alla società anonima.
 Art. 113
 
 Azioni
 
 1 Le azioni sono interamente liberate.
-2 È vietata l’emissione di azioni con diritto di voto privilegiato113, di buoni di partecipazione, di buoni di godimento e di azioni privilegiate.
+2 È vietata l’emissione di azioni con diritto di voto privilegiato114, di buoni di partecipazione, di buoni di godimento e di azioni privilegiate.
 3 Il Consiglio federale può prescrivere il riscatto coatto. Esso è retto dall’articolo 82.
 
-Art. 114114
+Art. 114115
 
 Banca depositaria
 
 La SICAF deve far capo a una banca depositaria ai sensi degli articoli 72–74.
 
-109
 110
 111
 112
 113
 114
+115
 
 40
 
@@ -2954,12 +2957,12 @@ Obbligo di approvazione
 1 La distribuzione in Svizzera o a partire dalla Svizzera di investimenti collettivi di
 
 capitale esteri a investitori non qualificati necessita dell’approvazione preventiva
-della FINMA. Il rappresentante sottopone alla FINMA i relativi documenti determinanti, come il prospetto di vendita, lo statuto o il contratto del fondo.115
+della FINMA. Il rappresentante sottopone alla FINMA i relativi documenti determinanti, come il prospetto di vendita, lo statuto o il contratto del fondo.116
 2 L’approvazione è conferita se:
 
-a.116 l’investimento collettivo di capitale, la direzione del fondo o la società, il gestore patrimoniale dell’investimento collettivo di capitale e l’ente di custodia
+a.117 l’investimento collettivo di capitale, la direzione del fondo o la società, il gestore patrimoniale dell’investimento collettivo di capitale e l’ente di custodia
 sono sottoposti a una vigilanza statale volta a proteggere gli investitori;
-b.117 la direzione del fondo o la società nonché l’ente di custodia sottostanno a
+b.118 la direzione del fondo o la società nonché l’ente di custodia sottostanno a
 una normativa equivalente alle disposizioni della presente legge per quanto
 riguarda l’organizzazione, i diritti degli investitori e la politica di investimento;
 c.
@@ -2971,10 +2974,10 @@ d.
 sono stati designati un rappresentante e un ufficio di pagamento per le quote
 distribuite in Svizzera;
 
-e.118 tra la FINMA e le autorità estere di vigilanza rilevanti per la distribuzione
+e.119 tra la FINMA e le autorità estere di vigilanza rilevanti per la distribuzione
 esiste un accordo sulla collaborazione e lo scambio di informazioni.
 2bis Il rappresentante e l’ufficio di pagamento possono concludere il loro mandato
-soltanto previa approvazione della FINMA.119
+soltanto previa approvazione della FINMA.120
 3 Il Consiglio federale può prevedere una procedura d’approvazione semplificata e
 
 accelerata per gli investimenti collettivi esteri, a condizione che siano già stati
@@ -2983,7 +2986,7 @@ approvati da un’autorità estera di vigilanza e la reciprocità sia garantita.
 
 investimenti collettivi di capitale esteri distribuiti unicamente a investitori
 qualificati non necessitano di alcuna approvazione, ma devono in ogni momento
-adempiere i requisiti di cui al capoverso 2 lettere c e d.120
+adempiere i requisiti di cui al capoverso 2 lettere c e d.121
 
 Art. 121
 
@@ -2991,14 +2994,14 @@ Ufficio di pagamento
 
 1 Come ufficio di pagamento va prevista una banca ai sensi della legge dell’8 no-
 
-vembre 1934121 sulle banche.
-115
+vembre 1934122 sulle banche.
 116
 117
 118
 119
 120
 121
+122
 
 42
 
@@ -3039,7 +3042,7 @@ Mandato
 
 a partire dalla Svizzera soltanto se la direzione del fondo o la società ha incaricato
 previamente un rappresentante di assumere gli obblighi di cui all’articolo 124. È
-fatto salvo l’articolo 122.122
+fatto salvo l’articolo 122.123
 2 La direzione del fondo e la società si impegnano a fornire al rappresentante tutte le
 
 informazioni necessarie all’assunzione dei suoi compiti.
@@ -3065,7 +3068,7 @@ tivo di capitale estero è alla sede del rappresentante.
 2 Esso sussiste alla sede del rappresentante anche dopo la revoca dell’autorizzazione
 o lo scioglimento dell’investimento collettivo di capitale estero.
 
-122
+123
 
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
@@ -3085,8 +3088,8 @@ Mandato
 1 Le seguenti persone incaricano una società di audit abilitata dall’Autorità federale
 
 di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 della legge
-del 16 dicembre 2005123 sui revisori di effettuare una verifica conformemente
-all’articolo 24 della legge del 22 giugno 2007124 sulla vigilanza dei mercati finanziari:125
+del 16 dicembre 2005124 sui revisori di effettuare una verifica conformemente
+all’articolo 24 della legge del 22 giugno 2007125 sulla vigilanza dei mercati finanziari:126
 a.
 
 la direzione del fondo per sé stessa e per i fondi di investimento che amministra;
@@ -3103,12 +3106,12 @@ d.
 
 la SICAF;
 
-e.126 il gestore patrimoniale di investimenti collettivi di capitale;
+e.127 il gestore patrimoniale di investimenti collettivi di capitale;
 f.
 
 il rappresentante di investimenti collettivi di capitale esteri.
 
-2 ...127
+2 ...128
 3 Devono essere controllati dalla medesima società di audit:
 
 a.
@@ -3123,24 +3126,24 @@ la SICAV e, se del caso, la direzione del fondo che essa ha incaricato conformem
 5 Le persone menzionate al capoverso 1, i fondi d’investimento amministrati nonché
 tutte le società immobiliari appartenenti ai fondi immobiliari o alle società d’investimento immobiliare sottopongono il loro conto annuale ed eventualmente il loro
 conto di gruppo alla verifica di un’impresa di revisione sotto sorveglianza statale
-secondo i principi della revisione ordinaria del Codice delle obbligazioni128.129
+secondo i principi della revisione ordinaria del Codice delle obbligazioni129.130
 
-123
 124
 125
-
 126
+
 127
 128
 129
+130
 
 44
 
 RS 221.302
 RS 956.1
 Nuovo testo giusta il n. 4 dell’all. alla L del 20 giu. 2014 (Concentrazione della
-sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
-(RU 2014 4073; FF 2013 5901).
+sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal
+1° gen. 2015 (RU 2014 4073; FF 2013 5901).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
@@ -3157,9 +3160,9 @@ L sugli investimenti collettivi
 6 Il Consiglio federale disciplina i dettagli. Può autorizzare la FINMA a emanare
 
 disposizioni d’esecuzione negli ambiti di portata ridotta, segnatamente negli ambiti
-prevalentemente tecnici.130
-Art. 127 a 129131
-Art. 130132
+prevalentemente tecnici.131
+Art. 127 a 129132
+Art. 130133
 
 Obblighi di informazione
 
@@ -3171,10 +3174,10 @@ inoltre tutte le informazioni necessarie all’adempimento del suo obbligo di ve
 2 La società di audit della banca depositaria e la società di audit degli altri titolari
 dell’autorizzazione si prestano collaborazione reciproca.
 
-Art. 131133
+Art. 131134
 
 Capitolo 2: Vigilanza
-Art. 132134
+Art. 132135
 
 Vigilanza
 
@@ -3184,23 +3187,14 @@ presente legge e sorveglia l’osservanza delle disposizioni legali, contrattual
 2 Essa non controlla l’opportunità politico-commerciale delle decisioni prese dai
 
 titolari dell’autorizzazione.
-Art. 133135
-
-Strumenti di vigilanza
-
-1 In caso di violazione delle disposizioni contrattuali, statutarie e regolamentari sono
-
-applicabili per analogia gli strumenti di vigilanza di cui agli articoli 30–37 della
-legge del 22 giugno 2007136 sulla vigilanza dei mercati finanziari.137
-130
 
 131
 
 132
+
 133
 134
 135
-136
 
 Introdotto dal n. 4 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza
 sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
@@ -3214,16 +3208,20 @@ Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei merc
 con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-RS 956.1
 
 45
 
 951.31
+Art. 133136
 
 Istituti di credito
 
+Strumenti di vigilanza
+
+1 In caso di violazione delle disposizioni contrattuali, statutarie e regolamentari sono
+
+applicabili per analogia gli strumenti di vigilanza di cui agli articoli 30–37 della
+legge del 22 giugno 2007137 sulla vigilanza dei mercati finanziari.138
 2 L’articolo 37 della legge del 22 giugno 2007 sulla vigilanza dei mercati finanziari
 si applica per analogia anche all’approvazione secondo la presente legge.
 3 Se i diritti degli investitori risultano minacciati, la FINMA può obbligare i titolari
@@ -3233,7 +3231,7 @@ dell’autorizzazione a prestare garanzie.
 
 FINMA può, a spese della parte inadempiente, eseguire essa stessa l’operazione
 ordinata.
-Art. 134138
+Art. 134139
 
 Liquidazione
 
@@ -3260,52 +3258,52 @@ di investimento.
 2 Essa può revocare i periti designati dai fondi immobiliari o dalle società immobi-
 
 liari di investimento.
-Art. 137139
+Art. 137140
 
 Dichiarazione di fallimento
 
 1 Ove vi sia un timore fondato che il titolare dell’autorizzazione ai sensi dell’arti-
 
-colo 13 capoverso 2 lettere a–d o f sia eccessivamente indebitato o abbia seri problemi di liquidità e se non vi è alcuna prospettiva di risanamento o il risanamento è
-fallito, la FINMA gli revoca l’autorizzazione, dichiara il fallimento e lo rende pubblico.140
-2 Le disposizioni relative alla procedura concordataria (art. 293–336 della LF dell’11
-
-apr. 1889 sulla esecuzione e sul fallimento141), alla moratoria del diritto della società
+colo 13 capoverso 2 lettere a–d o f sia eccessivamente indebitato o abbia seri pro136
 137
 138
 139
 140
-141
 
 46
 
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+RS 956.1
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in
 vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-RS 281.1
 
 L sugli investimenti collettivi
 
 951.31
 
-anonima (art. 725 e 725a del Codice delle obbligazioni142) e all’avviso al giudice
+blemi di liquidità e se non vi è alcuna prospettiva di risanamento o il risanamento è
+fallito, la FINMA gli revoca l’autorizzazione, dichiara il fallimento e lo rende pubblico.141
+2 Le disposizioni relative alla procedura concordataria (art. 293–336 della LF dell’11
+
+apr. 1889 sulla esecuzione e sul fallimento142), alla moratoria del diritto della società
+anonima (art. 725 e 725a del Codice delle obbligazioni143) e all’avviso al giudice
 (art. 728c cpv. 3 del Codice delle obbligazioni) non si applicano al titolare
 dell’autorizzazione di cui al capoverso 1.
 3 La FINMA nomina uno o più liquidatori del fallimento. Essi sottostanno alla sua
 
-vigilanza e su richiesta le fanno rapporto.143
-Art. 138144
+vigilanza e su richiesta le fanno rapporto.144
+Art. 138145
 
 Effetti e svolgimento
 
 1 Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli
 
-articoli 197–220 della legge federale dell’11 aprile 1889145 sulla esecuzione e sul
+articoli 197–220 della legge federale dell’11 aprile 1889146 sulla esecuzione e sul
 fallimento (LEF).
 2 Fatti
 
@@ -3313,7 +3311,7 @@ salvi gli articoli 138a–138c, il fallimento deve essere liquidato conformement
 
 3 La FINMA può prendere decisioni e disposizioni derogatorie.
 
-Art. 138a146
+Art. 138a147
 
 Assemblea dei creditori e comitato dei creditori
 
@@ -3335,7 +3333,32 @@ un’assemblea dei creditori o istituito un comitato dei creditori per ogni segm
 patrimoniale.
 3 La FINMA non è vincolata alle proposte del liquidatore del fallimento.
 
-Art. 138b147
+141
+142
+143
+144
+145
+146
+147
+
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+RS 281.1
+RS 220
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+RS 281.1
+Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
+FF 2012 3229).
+
+47
+
+951.31
+Art. 138b148
+
+Istituti di credito
 
 Ripartizione e chiusura della procedura
 
@@ -3346,38 +3369,26 @@ FINMA.
 3 La FINMA prende le disposizioni necessarie per chiudere la procedura. Rende
 
 pubblica la chiusura.
-
-142
-143
-144
-145
-146
-147
-
-RS 220
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-RS 281.1
-Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
-FF 2012 3229).
-Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
-FF 2012 3229).
-
-47
-
-951.31
-Art. 138c148
-
-Istituti di credito
+Art. 138c149
 
 Procedure estere di insolvenza
 
-Gli articoli 37f e 37g della legge dell’8 novembre 1934149 sulle banche si applicano
+Gli articoli 37f e 37g della legge dell’8 novembre 1934150 sulle banche si applicano
 per analogia al riconoscimento dei decreti esteri di fallimento e delle misure estere di
 insolvenza nonché al coordinamento con la procedura estera di insolvenza.
-Art. 139150
+Art. 138d151
+
+Ricorso
+
+1 Nella procedura di fallimento i creditori e i proprietari di un titolare dell’autorizza-
+
+zione contemplato dall’articolo 137 capoverso 1 possono interporre ricorso solo
+contro gli atti di realizzazione. È escluso il ricorso secondo l’articolo 17 della legge
+federale dell’11 aprile 1889152 sulla esecuzione e sul fallimento.
+2 I ricorsi nella procedura di fallimento non hanno effetto sospensivo. Su domanda, il
+
+giudice dell’istruzione può accordare l’effetto sospensivo.
+Art. 139153
 
 Obbligo di informazione
 
@@ -3387,7 +3398,7 @@ mettere a disposizione della FINMA tutte le informazioni e i documenti necessari
 all’adempimento del suo compito.
 2 La FINMA può obbligare i titolari dell’autorizzazione a fornirle le informazioni
 
-necessarie all’adempimento del suo compito.151
+necessarie all’adempimento del suo compito.154
 Art. 140
 
 Notificazione delle sentenze
@@ -3395,26 +3406,6 @@ Notificazione delle sentenze
 I tribunali civili cantonali e il Tribunale federale notificano gratuitamente alla
 FINMA copia integrale delle sentenze rese nelle controversie tra le persone o società
 sottoposte alla presente legge e gli investitori.
-Art. 141152
-
-Assistenza amministrativa
-
-In conformità con l’articolo 42 capoversi 2–4 della legge del 22 giugno 2007153 sulla
-vigilanza dei mercati finanziari, la FINMA può trasmettere alle autorità estere di
-vigilanza sui mercati finanziari informazioni e documenti non accessibili al pubblico
-riguardanti titolari dell’autorizzazione ai sensi dell’articolo 13 capoverso 2, se tali
-autorità sono responsabili nel loro territorio della vigilanza sull’attività dei titolari
-dell’autorizzazione.
-Art. 142154
-Art. 143155
-
-Verifiche transfrontaliere
-
-1 In
-
-conformità con l’articolo 43 capoversi 2 lettere a e b e 4 della legge del
-22 giugno 2007156 sulla vigilanza dei mercati finanziari, la FINMA può permettere
-
 148
 149
 150
@@ -3422,40 +3413,29 @@ conformità con l’articolo 43 capoversi 2 lettere a e b e 4 della legge del
 152
 153
 154
-155
-156
 
 48
 
 Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
+Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
+FF 2012 3229).
 RS 952.0
+Introdotto dal n. 9 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore
+dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+RS 281.1
 Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-RS 956.1
-Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-RS 956.1
 
 L sugli investimenti collettivi
 
 951.31
 
-alle autorità estere di vigilanza sui mercati finanziari di effettuare verifiche dirette
-presso titolari dell’autorizzazione ai sensi dell’articolo 13 capoverso 2, se tali autorità sono responsabili nel loro territorio della vigilanza sull’attività dei titolari
-dell’autorizzazione.
-2 Se, nell’ambito di verifiche eseguite direttamente in Svizzera, un’autorità di vigi-
-
-lanza estera intende prendere visione di informazioni che concernono direttamente o
-indirettamente singoli investitori, la FINMA raccoglie essa stessa le informazioni e
-le trasmette all’autorità di vigilanza sui mercati finanziari richiedente. La procedura
-è retta dalla legge federale del 20 dicembre 1968157 sulla procedura amministrativa.
+Art. 141155
+Art. 142156
+Art. 143157
 Art. 144
 
 Rilevamento e notifica di dati158
@@ -3482,6 +3462,14 @@ investitori e ai creditori della società, sempreché non provi che nessuna colp
 imputabile. Possono essere rese responsabili tutte le persone che si occupano della
 costituzione, della gestione, dell’amministrazione patrimoniale, della distribuzione,
 della verifica o della liquidazione appartenenti:
+
+155
+156
+157
+158
+159
+160
+
 a.
 
 alla direzione del fondo;
@@ -3498,15 +3486,17 @@ d.
 
 alla SICAF;
 
-157
-158
-
-RS 172.021
+Abrogato dal n. 9 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, con
+effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Abrogato dal n. 9 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, con
+effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
-159 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
-160 RS 951.11
+RS 951.11
 
 49
 
@@ -3673,9 +3663,8 @@ sfrutta per sé o per altri.
 chiunque, commettendo un atto di cui al capoverso 1 lettera k o l, ottiene per sé o per
 altri un vantaggio patrimoniale.173
 2 È punito con la multa sino a 250 000 franchi chi ha agito per negligenza.
-3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
+3 ...174
 
-pecuniaria è di almeno 45 aliquote giornaliere.174
 Art. 149
 
 Contravvenzioni
@@ -3721,8 +3710,8 @@ Introdotta dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibili
 5357).
 Introdotto dal n. I 1 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale, in vigore dal 1° lug. 2015 (RU 2015 1535; FF 2014 5347
 5357).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Abrogato dal n. 9 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, con
+effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
@@ -3736,9 +3725,7 @@ L sugli investimenti collettivi
 all’articolo 5 capoverso 2 lettera c;
 f.178 non tiene in modo corretto il registro delle azioni di cui all’articolo 46 capoverso 3.
 2 È punito con la multa sino a 150 000 franchi chi ha agito per negligenza.
-3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
-
-è di almeno 10 000 franchi.179
+3 ...179
 4 ...180
 
 Art. 150181
@@ -3779,8 +3766,8 @@ Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza
 finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotta dal n. I 6 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
 1° lug. 2015 (RU 2015 1389; FF 2014 563).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Abrogato dal n. 9 dell’all. alla L del 19 giu. 2015 sull’infrastruttura finanziaria, con
+effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
 con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
