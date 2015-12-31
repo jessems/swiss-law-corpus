@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.6.1"
 title: "Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/28163/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/28169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6003"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ du 28 septembre 1993
 
 sur l’impôt destiné à compenser la diminution de l’aire
 agricole
+
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d’Etat du 17 août 1993 ;
 Sur la proposition de cette autorité,
@@ -23,14 +24,16 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
-
 Objet
-
 L’Etat prélève un impôt destiné à compenser la diminution de l’aire
 agricole (ci-après : l’impôt).
 Art. 2
+
 Affectation
-1 Le produit de l’impôt est versé au Fonds des améliorations foncières (ciaprès : le fonds).
+
+1 Le produit de l’impôt est versé au Fonds des améliorations foncières (ci-
+
+après : le fonds).
 2 L’utilisation du fonds est régie par les articles 188 à 192 de la loi du 30
 mai 1990 sur les améliorations foncières.
 3 Le Conseil d’Etat fait rapport au Grand Conseil sur le produit de la
@@ -52,13 +55,18 @@ pas été prélevé antérieurement.
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
 
+Art. 4
+
 635.6.1
 
-Art. 4
 Aliénation
+
 1 Est considéré comme aliénation tout acte qui confère à un acquéreur la
+
 propriété ou une part de copropriété d’un terrain.
+
 2 Tout acte juridique qui a pour effet de modifier ou liquider une propriété
+
 commune est assimilé à un acte d’aliénation.
 3 La constitution en faveur d’un tiers d’un droit de superficie, d’un droit
 d’exploitation de la substance d’un terrain, notamment les mines, les
@@ -66,17 +74,13 @@ carrières, les gravières et les tourbières, est assimilée à un acte d’ali
 Il en est de même de la cession de tels droits constitués en faveur du
 propriétaire.
 Art. 5
-
 Débiteurs
-
 L’aliénateur est le débiteur de l’impôt.
-S’il y a plusieurs débiteurs, ils sont solidairement responsables du
+2 S’il y a plusieurs débiteurs, ils sont solidairement responsables du
 paiement de l’impôt.
 3 Les héritiers répondent solidairement, jusqu’à concurrence de leur part
 héréditaire, du paiement de l’impôt dû par le défunt.
 1
-
-2
 
 Art. 6
 
@@ -114,7 +118,6 @@ Impôt destiné à compenser la diminution de l’aire agricole – L
 3 En cas de vente immobilière forcée, l’impôt est calculé sur la base des
 
 prestations convenues.
-
 Art. 9
 
 Taux
@@ -123,20 +126,17 @@ L’impôt est prélevé au taux de 4 %.
 CHAPITRE DEUXIÈME
 Autorités d’application
 Art. 10
-
 Autorités
-
 1 Les autorités d’application sont :
-
 a) le Conseil d’Etat ;
 b) la Direction en charge de l’agriculture 1) (ci-après : la Direction) ;
 c) les conservateurs du registre foncier ;
-d) le service chargé de l’encaissement 1).
-1) Actuellement : Service financier cantonal.
+d) le service chargé de l’encaissement 2).
 2 Le Service cantonal des contributions communique sur demande les
 éléments nécessaires à l’application de la présente loi. Ces données peuvent
 être rendues accessibles au moyen d’une procédure d’appel électronique.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
+2) Actuellement : Service financier cantonal.
 
 Art. 11
 
@@ -150,12 +150,9 @@ b) Direction
 
 1 La Direction veille à une application uniforme de la présente loi.
 2 Elle statue sur les cas de remise prévus par la présente loi.
-
-Elle prononce les amendes prévues par la présente loi pour les
+3 Elle prononce les amendes prévues par la présente loi pour les
 contraventions et dénonce les cas qui sont de la compétence du juge pénal
 ordinaire.
-
-3
 
 Art. 13
 
@@ -164,28 +161,29 @@ c) Conservateurs du registre foncier
 1 Les conservateurs du registre foncier sont autorité de taxation et de rappel
 
 pour l’impôt concernant les terrains sis sur le territoire de leur district.
-
 2 Ils statuent sur les demandes en restitution de l’indu.
 
 3
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
 
+Art. 14
+
 635.6.1
 
-Art. 14
 d) Service chargé de l’encaissement
+
 1 Le service chargé de l’encaissement recouvre et comptabilise l’impôt,
+
 l’intérêt moratoire et l’amende.
 2 Il est compétent pour accorder un sursis ou autoriser un versement par
 acomptes et requérir l’inscription de l’hypothèque légale.
 CHAPITRE TROISIÈME
 Taxation
+
 Art. 15
-
 Eléments
-
-La taxation se fait sur la base des pièces justificatives jointes à la
+1 La taxation se fait sur la base des pièces justificatives jointes à la
 réquisition d’inscription au registre foncier.
 2 Elle se fait également à partir des indications complémentaires que
 doivent fournir, sur demande, le débiteur de l’impôt ou son représentant à
@@ -195,8 +193,6 @@ la loi du 6 juin 2000 sur les impôts cantonaux directs sont au surplus
 applicables.
 3 Au besoin, l’autorité de taxation soumet le cas à une commission
 d’estimation.
-1
-
 Art. 16
 
 Forme
@@ -243,15 +239,14 @@ réclamation. Lorsque l’autorité envisage une modification de la décision au
 détriment du réclamant, elle l’en avise et lui fixe un délai pour présenter ses
 observations et produire éventuellement de nouveaux moyens de preuve.
 3 La décision doit être motivée et indiquer la voie de droit utilisable.
-
 Art. 21
 
 Recours
 a) Décisions sujettes à recours
-1 Les décisions sur réclamation peuvent faire l’objet d’un recours au
-Tribunal cantonal.
-2 Les décisions concernant le sursis, le versement par acomptes et la remise
-ne sont pas susceptibles de recours.
+1 Les décisions sur réclamation et les décisions concernant la remise
+peuvent faire l’objet d’un recours au Tribunal cantonal.
+2 Les décisions concernant le sursis et le versement par acomptes ne sont
+pas susceptibles de recours.
 Art. 22
 b) Procédure
 La procédure de recours est régie par le code de procédure et de juridiction
@@ -261,11 +256,8 @@ c) Effet suspensif
 Le recours suspend l’exigibilité de la créance mais non le cours de l’intérêt
 moratoire.
 Art. 24
-
 d) Instruction et retrait du recours
-
 1 Le président de l’autorité de recours procède à l’instruction de la cause. Il
-
 peut déléguer, par voie de compétence générale ou spéciale, ses
 compétences à un autre membre de l’autorité ou à un greffier rapporteur.
 2 L’autorité d’instruction dispose des mêmes compétences que l’autorité de
@@ -282,7 +274,6 @@ du recourant, elle en avise le recourant et l’autorité dont la décision est
 attaquée et elle leur fixe un délai pour présenter leurs observations et
 produire éventuellement de nouveaux moyens de preuve.
 4 L’autorité n’est pas liée par un éventuel retrait du recours.
-
 Art. 25
 Révision
 Les décisions passées en force peuvent être révisées pour les motifs et selon
@@ -297,7 +288,9 @@ Délai de paiement
 L’impôt doit être payé au service chargé de l’encaissement dans un délai de
 trente jours.
 Art. 27
+
 Intérêt moratoire
+
 Pour l’impôt non payé dans le délai, il est dû dès l’échéance un intérêt
 moratoire dont le taux correspond à celui qui est fixé en application de
 l’article 207 al. 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs.
@@ -315,7 +308,6 @@ poursuite peut être introduite.
 ordonné sur tout ou partie de ses biens, une poursuite peut être introduite
 sans sommation préalable.
 4 Les frais de perception sont mis à la charge du débiteur.
-
 Art. 29
 Garantie
 Le paiement de l’impôt est garanti par une hypothèque légale (art. 73
@@ -325,11 +317,14 @@ LACC).
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
 
+Art. 30
+
 635.6.1
 
-Art. 30
 Sursis et acomptes
+
 1 Si le paiement, dans le délai prévu, de l’impôt ou de l’amende prononcée
+
 par la Direction devait avoir pour le débiteur des conséquences
 particulièrement dures, il pourrait être accordé, sur demande motivée, un
 sursis ou la possibilité d’effectuer un versement par acomptes.
@@ -337,13 +332,14 @@ sursis ou la possibilité d’effectuer un versement par acomptes.
 
 Art. 31
 Remise
-1 L’impôt dû et l’intérêt moratoire peuvent, sur demande, être remis
+L’impôt dû et l’intérêt moratoire peuvent, sur demande, être remis
 totalement ou partiellement au débiteur qui est tombé dans le dénuement ou
 qui, pour toute autre raison, se trouve dans une situation telle que le
 paiement aurait pour lui des conséquences trop dures.
 2 La demande de remise doit être écrite, motivée et accompagnée des
 preuves nécessaires.
 3 La demande de remise ne suspend pas le délai de réclamation.
+1
 
 Art. 32
 
@@ -352,9 +348,7 @@ Prescription et péremption de la créance d’impôt
 1 La créance d’impôt se prescrit par cinq ans à compter du jour où elle est
 
 devenue exigible. L’article 7 al. 2 est applicable par analogie.
-
 2 Elle se périme par dix ans à compter de ce jour.
-
 Art. 33
 
 Demande en restitution de l’indu
@@ -369,7 +363,7 @@ de taxation.
 compter du jour du paiement.
 Art. 34
 Rappel
-1 Lorsque, en raison de faits ou de moyens de preuve que l’autorité
+Lorsque, en raison de faits ou de moyens de preuve que l’autorité
 compétente ne pouvait pas connaître, une taxation définitive est restée
 incomplète, même en l’absence de faute du débiteur, l’autorité de taxation
 procède au rappel de l’impôt.
@@ -377,6 +371,7 @@ procède au rappel de l’impôt.
 où la taxation est devenue définitive, sous réserve d’un délai plus long du
 droit de sanctionner.
 3 L’application des dispositions pénales demeure réservée.
+1
 
 7
 
@@ -399,7 +394,6 @@ enfreint intentionnellement ou par négligence une obligation qui lui
 incombe en vertu de la présente loi ou d’une mesure prise en application de
 celle-ci est passible d’une amende de 1000 francs au plus.
 2 Dans les cas graves ou de récidive, l’amende est de 10 000 francs au plus.
-
 Art. 37
 
 Soustraction
@@ -412,15 +406,18 @@ allant de la moitié jusqu’au triple du montant de l’impôt soustrait.
 2 Lorsque le débiteur annonce spontanément la soustraction, l’amende est
 en règle générale réduite jusqu’au cinquième de l’impôt soustrait.
 3 L’impôt éludé est dû en plus de l’amende.
-
 Art. 38
+
 b) Tentative
+
 Celui qui intentionnellement tente de se soustraire à l’impôt est passible
 d’une amende allant jusqu’aux deux tiers de la peine qui serait infligée si la
 soustraction avait été consommée.
 Art. 39
 
 c) Instigation et complicité
+
+1
 
 Celui qui aura intentionnellement incité autrui à commettre une
 soustraction ou lui aura intentionnellement prêté assistance est passible, si
@@ -429,27 +426,28 @@ le débiteur, d’une amende de 10 000 francs au plus. Dans les cas graves ou
 de récidive, l’amende est de 20 000 francs au plus.
 2 En outre, le paiement solidaire de l’impôt soustrait pourra être exigé de
 l’instigateur ou du complice.
-1
-
 8
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
 
 635.6.1
 
+3
+
 La présente disposition est également applicable, par analogie, à la
 personne morales qui aura incité, prêté son assistance ou participé, dans
 l’exercice de son activité, à la soustraction commise par un tiers.
-3
-
 Art. 40
 
 d) Représentant légal ou conventionnel
 
 ...
 Art. 41
+
 Contravention au profit d’une personne morale
+
 1 Lorsque la contravention a été commise au profit d’une personne morale,
+
 celle-ci est passible de l’amende.
 2 L’article 39 est par ailleurs réservé à l’égard des organes ou des
 représentants de la personne morale.
@@ -463,7 +461,6 @@ l’invite à présenter ses observations.
 2 Elle fixe le montant de l’amende en tenant compte du degré de culpabilité,
 des circonstances de l’acte et des conditions personnelles.
 3 Elle notifie sa décision au contrevenant sous pli recommandé.
-
 2. Délits
 Art. 43
 
@@ -475,7 +472,6 @@ de titres faux, falsifiés ou inexacts quant à leur contenu est punissable
 d’une peine privative de liberté de trois ans au plus ou d’une peine
 pécuniaire.
 2 La répression de la soustraction de l’impôt demeure réservée.
-
 Art. 44
 
 Application du droit pénal et de la procédure pénale
@@ -483,20 +479,13 @@ Application du droit pénal et de la procédure pénale
 1 Les dispositions générales du code pénal suisse sont applicables, sous
 
 réserve des règles spéciales figurant aux articles 45 et 46.
-
 2 La poursuite et le jugement des délits fiscaux ont lieu conformément à la
-
 loi sur la justice.
-
 3. Prescription et péremption
 Art. 45
-
 Droit de sanctionner
-
 1 Le droit de sanctionner les infractions prévues à l’article 36 se périme par
-
 cinq ans à compter de la commission de l’infraction.
-
 9
 
 Impôt destiné à compenser la diminution de l’aire agricole – L
@@ -506,10 +495,13 @@ Impôt destiné à compenser la diminution de l’aire agricole – L
 2 Il se périme par quinze ans pour les infractions prévues aux articles 37 à
 
 40 et 43.
-
 Art. 46
+
 Amende
-1 Les amendes prononcées en application des articles 36 à 40 et 43 se
+
+1 Les amendes prononcées en application des articles 36
+
+à 40 et 43 se
 prescrivent par cinq ans à compter du jour où le prononcé est devenu
 définitif ; l’article 7 al. 2 est applicable par analogie.
 2 La péremption est acquise par dix ans à compter du jour où le prononcé
@@ -517,10 +509,10 @@ est devenu définitif.
 CHAPITRE SEPTIÈME
 Dispositions finales
 Art. 47
+...
 
 Droit transitoire
 
-...
 Art. 48
 
 Modifications
