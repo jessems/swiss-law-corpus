@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/73902/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/73905/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14623"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 610.11
 
 Landwirtschaftsverordnung
-vom 17. September 2002 (Stand 1. Januar 2015)
+vom 17. September 2002 (Stand 1. Januar 2016)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -183,7 +183,7 @@ Vgl. Ziff. 4.1 von Anhang 7 der eidgV über die Direktzahlungen an die Landwirts
 3
 
 610.11
-Die Summe aller Landschaftsqualitätsbeiträge zu Gunsten eines Landschaftsqualitätsprojekts beträgt je Jahr höchstens 23:
+Die Summe aller Landschaftsqualitätsbeiträge zu Gunsten eines Landschaftsqualitätsprojekts beträgt je Jahr höchstens23:
 a) je Hektare landwirtschaftliche Nutzfläche im Projektperimeter Fr. 133.33;
 b) je Normalstoss des Normalbesatzes auf Sömmerungs- und Gemeinschaftsweiden im Projektperimeter Fr. 88.89.
 2
@@ -661,8 +661,7 @@ Art. 31*
 Bewilligung und Meldung von Rebpflanzungen
 a) Neuanpflanzung50
 
-Das Gesuch um Bewilligung einer Neuanpflanzung für die Weinerzeugung
-enthält:
+Das Gesuch um Bewilligung einer Neuanpflanzung für die Weinerzeugung enthält:
 a) die Angaben nach Art. 2 Abs. 2 der eidgenössischen Weinverordnung vom
 14. November 2007;51
 b) eine Planskizze samt Parzellen-Nummer und Rebfläche.
@@ -787,7 +786,7 @@ c) Drahtbau in Querterrassenanlagen.
 
 Art. 38*
 
-d) natürlicher Mindestzuckergehalt und Höchstertrag62.
+d) natürlicher Mindestzuckergehalt und Höchstertrag62
 
 AOC-Wein weist den natürlichen Mindestzuckergehalt je Rebsorte sowie den
 Höchstertrag je Flächeneinheit und Rebsorte nach Anhang A dieses Erlasses auf.
@@ -797,9 +796,9 @@ Art. 39*
 
 e) zulässiges Verfahren der Weinherstellung 63
 
-AOC-Wein wird in einem zulässigen önologischen Ver-fahren nach Anhang 1
-der Verordnung des EDI über alkoholische Getränke vom 23. November 2005 64
-hergestellt.
+AOC-Wein wird in einem zulässigen önologischen Verfahren nach Anhang 2 der
+Verordnung des EDI über alkoholische Getränke vom 29. November 201364 und
+Anhang Bbis zu diesem Erlass hergestellt.*
 1
 
 Art. 40*
@@ -837,7 +836,7 @@ Der Kantonschemiker66 erlässt die für die analytische und organoleptische Prü
 66
 
 Art. 21 Abs. 2 Bst. c der eidg Weinverordnung vom 14. November 2007, SR 916.140.
-Art. 21 Abs. 2 Bst. d und e der eidg Weinverordnung vom 14.November 2007, SR 916.140.
+Art. 21 Abs. 2 Bst. d und e der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 Art. 21 Abs. 2 Bst. f der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 SR 817.022.110.
 Art. 21 Abs. 2 Bst. g der eidg Weinverordnung vom 14. November 2007, SR 916.140.
@@ -858,8 +857,7 @@ b) der politischen Gemeinde, wenn der nach Art. 35 dieses Erlasses vorgeschriebe
 und der Rest vollständig aus dem Produktionsgebiet stammt;
 c) des mit einem eigenen Namen bezeichneten Ortsteils einer politischen
 Gemeinde, wenn der Ortsteil wenigstens zwei Drittel der Rebfläche der politischen Gemeinde umfasst und der nach Art. 35 dieses Erlasses vorgeschriebene
-Traubenanteil zu wenigstens 60 Prozent aus dem Ortsteil und der Rest
-vollständig aus dem Produktionsgebiet stammt;
+Traubenanteil zu wenigstens 60 Prozent aus dem Ortsteil und der Rest vollständig aus dem Produktionsgebiet stammt;
 d) der Lage, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil
 zu 100 Prozent aus der Lage stammt.
 1
@@ -1184,11 +1182,11 @@ Art. 36
 Art. 37
 Art. 38
 Art. 39
+Art. 39, Abs. 1
 Art. 40
 Art. 41
 Art. 41a
 Art. 41b
-Art. 42
 
 Änderungstyp
 Grunderlass
@@ -1227,9 +1225,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
-aufgehoben
 
 nGS-Fundstelle
 37–92
@@ -1266,7 +1264,7 @@ nGS-Fundstelle
 45–94
 45–94
 45–94
-45–94
+2016-013
 45–94
 45–94
 45–94
@@ -1307,7 +1305,7 @@ Erlassdatum
 17.08.2010
 17.08.2010
 17.08.2010
-17.08.2010
+10.11.2015
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1348,7 +1346,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
+01.01.2016
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1358,6 +1356,7 @@ keine Angabe
 
 610.11
 Bestimmung
+Art. 42
 Art. 42a
 Art. 42b
 Art. 42c
@@ -1371,9 +1370,12 @@ Art. 47, Abs. 1, b)
 Art. 47, Abs. 1, c)
 Gliederungstitel 6.
 Art. 48, Abs. 1
+Anhang B
+Anhang Bbis
 Anhang C
 
 Änderungstyp
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1387,6 +1389,8 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+Inhalt geändert
+eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -1395,6 +1399,7 @@ nGS-Fundstelle
 45–94
 45–94
 45–94
+45–94
 2015-041
 45–94
 2015-041
@@ -1403,6 +1408,8 @@ nGS-Fundstelle
 2015-041
 2015-041
 2015-041
+2016-013
+2016-013
 2015-041
 
 Erlassdatum
@@ -1411,6 +1418,7 @@ Erlassdatum
 17.08.2010
 17.08.2010
 17.08.2010
+17.08.2010
 09.12.2014
 17.08.2010
 09.12.2014
@@ -1419,6 +1427,8 @@ Erlassdatum
 09.12.2014
 09.12.2014
 09.12.2014
+10.11.2015
+10.11.2015
 09.12.2014
 
 Vollzugsbeginn
@@ -1427,6 +1437,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2015
 keine Angabe
 01.01.2015
@@ -1435,6 +1446,8 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
 01.01.2015
 
 Änderungstyp
@@ -1459,16 +1472,10 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 37–92
 44–84
-45–94
-45–94
-45–94
 45–94
 45–94
 45–94
@@ -1493,9 +1500,6 @@ nGS-Fundstelle
 Erlassdatum
 17.09.2002
 16.06.2009
-17.08.2010
-17.08.2010
-17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1540,9 +1544,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
@@ -1566,12 +1567,12 @@ Art. 41
 Art. 41a
 Art. 41b
 Art. 42
-Art. 42a
-Art. 42b
-Art. 42c
 
 610.11
 Erlassdatum
+17.08.2010
+17.08.2010
+17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1601,12 +1602,18 @@ Erlassdatum
 09.12.2014
 09.12.2014
 09.12.2014
+10.11.2015
+10.11.2015
+10.11.2015
 
 Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1632,8 +1639,14 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
 
 Bestimmung
+Art. 42a
+Art. 42b
+Art. 42c
 Gliederungstitel 4.1.
 Art. 43
 Art. 44
@@ -1663,8 +1676,14 @@ Art. 47, Abs. 1, c)
 Gliederungstitel 6.
 Art. 48, Abs. 1
 Anhang C
+Art. 39, Abs. 1
+Anhang B
+Anhang Bbis
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1693,9 +1712,15 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
+geändert
+Inhalt geändert
 eingefügt
 
 nGS-Fundstelle
+45–94
+45–94
+45–94
 45–94
 45–94
 45–94
@@ -1725,6 +1750,9 @@ nGS-Fundstelle
 2015-041
 2015-041
 2015-041
+2016-013
+2016-013
+2016-013
 
 21
 
@@ -1829,12 +1857,12 @@ Rote Sorten
 Art. 38 dieser Verordnung.
 SR 916.140.
 
-610.11
-Anhang B
+610.11
+Anhang B1
 Festlegung der im Kanton St.Gallen ergänzend geltenden weinspezifischen
 ­Begriffe
 In Ergänzung zu Anhang 1 der eidgenössischen Weinverordnung vom 14. November
-20071 gelten folgende weinspezifische Begriffe:
+20072 gelten folgende weinspezifische Begriffe:
 Bezeichnungen
 
 Weinspezifische Begriffe
@@ -1848,23 +1876,68 @@ Kriterien muss hervorgehen, welches das unterscheidende Merkmal ist. Die Kriteri
 
 Beerenauslese / Sélection
 de grains nobles
-
-AOC-Wein mit mindestens 26,0 ° Brix (110 ° Oe).
-
 Schloss / Château
 
+AOC-Wein mit mindestens 26,0 ° Brix (110 ° Oe).
 Repräsentatives Gebäude, das historisch als Schloss
 bezeichnet wird, mit eigenen oder gepachteten Reben
 im Produktionsgebiet.
 
-Spätlese / Vendage tardive
-
-AOC-Wein aus Trauben, die frühestens 7 Tage nach
+Spätlese / Vendange tardive AOC-Wein aus Trauben, die frühestens 7 Tage nach
 dem für die Bezeichnung und die Rebsorte üblichen
 Erntedatum gelesen wurden. Der natürliche Zuckergehalt muss mindestens 0,7 ° Brix (3 ° Oe) über dem
 Jahresdurchschnitt liegen.
+Reserve / Réserve
 
-1	SR 916.140.
+1
+2
+
+AOC-Wein, der nach einem Reifungsprozess von min­
+destens 18 Monaten ab dem 1. Oktober des Erntejahres
+für Rotweine bzw. von 12 Monaten ab dem 1. Oktober
+des Erntejahres für Weissweine auf den Markt gelangt.
+
+Geändert durch V. Nachtrag vom 10. November 2015, nGS 2016-013.
+SR 916.140.
+
+610.11
+Anhang Bbis1
+
+Zulässige önologische Verfahren und Behandlungen sowie ihre Grenzen
+und Bedingungen2
+In Ergänzung zur Verordnung des EDI über alkoholische Getränke vom 29. November 20133 gelten folgende Regelungen für AOC-Wein:
+1.
+
+Roséwein4
+
+Roséwein darf insgesamt bis höchstens 10 Prozent mit Weisswein verschnitten werden.
+2.
+
+Gehalt an flüchtiger Säure5
+
+Der Gehalt an flüchtiger Säure darf folgende Werte nicht überschreiten:
+a) 30 Milliäquivalent je Liter bei Süsswein;
+b 35 Milliäquivalent je Liter bei Eiswein.
+1 Milliäquivalent entspricht 0,06 g/l flüchtiger Säure.
+3.
+
+Anreicherung6
+
+Wein darf höchstens um 2,5 Volumenprozent auf höchstens 15 Volumenprozent
+Gesamtalkoholgehalt angereichert werden.
+
+1
+Eingefügt durch V. Nachtrag vom 10. November 2015, nGS 2016-013.
+2	Verordnung des EDI über alkoholische Getränke vom 29. November 2013, SR 817.022.110,
+und Art. 39 dieses Erlasses. 
+3
+SR 817.022.110.
+4	Vgl. Art. 8 Abs. 5 der Verordnung des EDI über alkoholische Getränke vom 29. November
+2013, SR 817.022.110.
+5	Vgl. Anlage 10 von Anhang 2 zur Verordnung des EDI über alkoholische Getränke vom 29. No­
+vember 2013, SR 817.022.110.
+6	Vgl. Anlage 14 von Anhang 2 zur Verordnung des EDI über alkoholische Getränke vom 29. No­
+vember 2013, SR 817.022.110.
 
 610.11
 Anhang C1
