@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "922.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/922.1/versions/685/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/922.1/versions/1208/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18334"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
-vom 13.05.1992 (Stand 01.01.1993)
+vom 13.05.1992 (Stand 01.01.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -99,7 +99,7 @@ vom 13.05.1992 (Stand 01.01.1993)
 
 <sup>1</sup> Der Pachtzins ist jährlich im voraus an die Gemeinde zu entrichten.
 
-<sup>2</sup> Zwei Drittel des Pachtzinses stehen der Gemeinde und ein Drittel dem Kanton zu.
+<sup>2</sup> Ein Drittel des Pachtzinses steht der Gemeinde und zwei Drittel stehen dem Kanton zu. \*
 
 ###### § 13 Erlöschen der Pacht
 
@@ -323,6 +323,7 @@ ABl. 20/1992; ABl. 38/1992
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 13.05.1992 | 01.01.1993 | Erstfassung | ABl. 20/1992; ABl. 38/1992 |
+| § 12 Abs. 2 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 
 [^1]: SR 922.0
 [^2]: 922.13
