@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.212"
 title: "Personalverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/9035/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2487"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalverordnung
 (PGV)
-vom 20. November 2007 (Stand 1. Januar 2015)
+vom 20. November 2007 (Stand 1. Januar 2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 73 des Personalgesetzes vom 24. Oktober 20051),
@@ -635,8 +635,8 @@ die Stellvertretung sichergestellt ist und der Schule durch die Wahl des Zeitpun
 4
 
 Das Programm der «Intensiv-Weiterbildung» steht im Zusammenhang mit
-dem Berufsauftrag. Die Schulleitung genehmigt die «IntensivWeiterbildung». Das Departement Bildung erlässt in Zusammenarbeit mit
-den Schulleitungen Richtlinien zur Programmgestaltung.
+dem Berufsauftrag. Die Schulleitung genehmigt die «Intensiv-Weiterbildung». Das Departement Bildung und Kultur erlässt in Zusammenarbeit mit
+den Schulleitungen Richtlinien zur Programmgestaltung. *
 5
 
 Der Lohn sowie die Kosten der Stellvertretung gehen zulasten des
@@ -764,7 +764,7 @@ d)
 
 Anhang 1 für die kantonale Verwaltung;
 Anhang 2 für den Spitalverbund Appenzell Ausserrhoden;
-Anhang 3 für die Lehrenden an kantonalen Schulen;
+…
 Anhang 4 für die Fachpersonen der Logopädie und Psychomotorik.
 
 Art. 31
@@ -1088,22 +1088,27 @@ Ausserrhodische Gesetzessammlung
 Beschluss
 09.12.2014
 09.12.2014
+11.05.2015
 
 Inkrafttreten
 12.12.2014
 01.01.2015
+01.01.2016
 
 Element
 Art. 18 Abs. 4
 Anhang 3
+Art. 23 Abs. 4
 
 Änderung
 geändert
 aufgehoben
+geändert
 
 Lf. Nr. / Abl.
 1278 / 2014, S. 1378
 1277 / 2014, S. 1356
+1287 / 2015, S. 588
 
 19
 
@@ -1114,24 +1119,29 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 18 Abs. 4
+Art. 23 Abs. 4
 Anhang 3
 
 20
 
 Beschluss
 09.12.2014
+11.05.2015
 09.12.2014
 
 Inkrafttreten
 12.12.2014
+01.01.2016
 01.01.2015
 
 Änderung
+geändert
 geändert
 aufgehoben
 
 Lf. Nr. / Abl.
 1278 / 2014, S. 1378
+1287 / 2015, S. 588
 1277 / 2014, S. 1356
 
 Anhang 1
