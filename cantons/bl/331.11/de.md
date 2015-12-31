@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/9947/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Januar 2015)
+Vom 13. Dezember 2005 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
@@ -646,7 +646,7 @@ Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
 Vergütung für Veranlagung (§ 107a StG)
 1
 Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
-Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 30 pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen der Steuerperioden 2013 und 2014.
+Unselbständigerwerbenden und Nichterwerbstätigen beträgt CHF 30 pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung der Steuererklärungen der Steuerperioden 2015 und 2016. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -847,9 +847,9 @@ Gemeinden die Höchstsätze.
 § 19 *
 Vergütungs- und Verzugszins (§§ 135a und 135b StG)
 1
-Der Vergütungszins für das Kalenderjahr 2015 beträgt 0,2%. *
+Der Vergütungszins für das Kalenderjahr 2016 wird bei 0,2% belassen. *
 2
-Der Verzugszins für das Kalenderjahr 2015 beträgt 6,0%. *
+Der Verzugszins für das Kalenderjahr 2016 wird bei 6,0% belassen. *
 § 20 *
 
 Aufteilung von Steuerzahlungen bei Trennung, Scheidung und
@@ -994,23 +994,21 @@ GS 36.292
 
 01.01.2009
 
-§ 3 Abs. 1, lit. a.,
+§ 3 Abs. 1, lit. a., 2.
 
 geändert
 
 GS 36.779
 
-geändert
-
-GS 36.779
-
-2.
 23.09.2008
 
 01.01.2009
 
-§ 3 Abs. 1, lit. a.,
-3.
+§ 3 Abs. 1, lit. a., 3.
+
+geändert
+
+GS 36.779
 
 23.09.2008
 
@@ -1121,6 +1119,36 @@ GS 2014.108
 geändert
 
 GS 2014.108
+
+17.11.2015
+
+01.01.2016
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2015.069
+
+17.11.2015
+
+01.01.2016
+
+§ 19 Abs. 2
+
+geändert
+
+GS 2015.069
+
+08.12.2015
+
+01.01.2016
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2015.084
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1311,6 +1339,16 @@ totalrevidiert
 
 GS 38.292
 
+§ 14 Abs. 1
+
+08.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.084
+
 § 19
 
 12.11.2013
@@ -1331,6 +1369,16 @@ geändert
 
 GS 2014.108
 
+§ 19 Abs. 1
+
+17.11.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.069
+
 § 19 Abs. 2
 
 18.11.2014
@@ -1340,6 +1388,16 @@ GS 2014.108
 geändert
 
 GS 2014.108
+
+§ 19 Abs. 2
+
+17.11.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.069
 
 § 20
 
