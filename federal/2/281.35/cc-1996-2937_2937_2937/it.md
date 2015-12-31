@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937"
 title: "Ordinanza del 23 settembre 1996 sulle tasse riscosse in applicazione della legge federale sulla esecuzione e sul fallimento (OTLEF)"
 short: "OTLEF"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20110101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2937_2937_2937/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2937_2937_2937-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della legge federale sulla esecuzione e sul fallimento
 281.35
 
 (OTLEF)
-del 23 settembre 1996 (Stato 1° gennaio 2011)
+del 23 settembre 1996 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero
 visto l’articolo 16 della legge federale dell’11 aprile 1889 sulla esecuzione e sul
@@ -56,6 +56,8 @@ Calcolo secondo la durata dell’operazione
 1 Quando la tassa è calcolata secondo la durata dell’operazione, il tempo impiegato
 
 per il viaggio o la trasferta non si conta.
+2 Ogni frazione di mezz’ora conta per una mezz’ora.
+
 RU 1996 2937
 1
 RS 281.1
@@ -64,9 +66,8 @@ RS 281.1
 
 281.35
 
-Esecuzione e fallimento
+Procedura ordinaria nell’esecuzione e fallimento
 
-2 Ogni frazione di mezz’ora conta per una mezz’ora.
 3 La durata dell’operazione dev’essere indicata nel verbale relativo all’operazione.
 
 Art. 5
@@ -125,7 +126,9 @@ Art. 102
 Comunicazioni telefoniche e invii per telefax
 
 1 Per ogni comunicazione telefonica può essere riscossa una tassa di 5 franchi.
+2 Per l’invio di un atto via telefax può essere riscossa una tassa di 1 franco. Se l’atto
 
+comprende più di 5 pagine, la tassa è aumentata di 1 franco ogni 5 pagine supplementari.
 2
 
 2
@@ -133,14 +136,12 @@ Comunicazioni telefoniche e invii per telefax
 Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
 procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 
-Tasse riscosse in applicazione della LEF
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
+Art. 11
 
 281.35
-
-2 Per l’invio di un atto via telefax può essere riscossa una tassa di 1 franco. Se l’atto
-
-comprende più di 5 pagine, la tassa è aumentata di 1 franco ogni 5 pagine supplementari.
-Art. 11
 
 Pubblicazioni
 
@@ -186,8 +187,6 @@ polizia e le spese bancarie, devono essere rimborsate. Le spese supplementari oc
 postali così risparmiate.
 3 Non devono essere rimborsate:
 
-3
-
 a.
 
 le spese per il materiale e la poligrafia di documenti sottoposti a tassa;
@@ -196,17 +195,22 @@ b.
 
 le spese generali di telecomunicazione;
 
+c.4 fatto salvo l’articolo 19 capoverso 3, le tasse del conto postale;
+
+3
+4
+
 Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
 civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+Nuovo testo giusta il n. II 20 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2779).
 
 3
 
 281.35
-
-Esecuzione e fallimento
-
-c.4 fatto salvo l’articolo 19 capoverso 3, le tasse del conto postale;
 d.
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 le tasse per l’invio raccomandato in caso di notificazione da parte
 dell’ufficio di un precetto esecutivo, di un avviso di pignoramento o di una
@@ -214,11 +218,11 @@ comminatoria di fallimento;
 
 e.5 le tasse per l’utilizzo del pool e-LEF secondo l’articolo 15a.
 4 Se la notificazione di un precetto esecutivo, di un avviso di pignoramento o di una
+
 comminatoria di fallimento è affidata a un servizio di recapito speciale della Posta
 Svizzera, le spese che superano il prezzo di un invio per raccomandata possono
 essere addebitate alla parte che le ha causate, purché in precedenza sia stato fatto
 almeno un tentativo infruttuoso di notificare l’atto.6
-
 Art. 14
 
 Indennità di trasferta, rimborso delle spese
@@ -253,7 +257,9 @@ Domande d’esecuzione conformi allo standard e-LEF
 
 federale di giustizia (UFG) riscuote una tassa di un franco per caso dall’ufficio di
 esecuzione interessato.
-4
+2 Per l’adesione al pool e-LEF è riscossa una tassa unica di registrazione di 500
+franchi.
+3 La riscossione di tali tasse compete all’UFG o a un servizio da esso incaricato.
 5
 6
 7
@@ -262,8 +268,6 @@ esecuzione interessato.
 
 4
 
-Nuovo testo giusta il n. II 20 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2779).
 Introdotta dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
 civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
@@ -274,13 +278,10 @@ procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 Introdotto dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
 civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
 281.35
-
-Tasse riscosse in applicazione della LEF
-
-2 Per l’adesione al pool e-LEF è riscossa una tassa unica di registrazione di 500
-franchi.
-3 La riscossione di tali tasse compete all’UFG o a un servizio da esso incaricato.
 
 Capitolo 2: Tasse riscosse dall’ufficio d’esecuzione
 Art. 16
@@ -360,19 +361,18 @@ oltre 1000
 5 per mille
 ma al massimo 500.–
 
-5
-
-281.35
-
-Esecuzione e fallimento
-
 2 I versamenti a una cassa di deposito e i prelevamenti dalla stessa effettuati dall’uf-
 
 ficio sono esenti da tassa (art. 9 LEF).
 3 Le spese per il versamento al creditore di somme incassate per lui sono a suo
 
 carico.
+5
+
+281.35
 Art. 20
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 Esecuzione del pignoramento
 
@@ -446,14 +446,7 @@ tore senza completamento del pignoramento è di 6 franchi.
 3 La tassa per la revisione del pignoramento di redditi (art. 93 LEF) è pari alla metà
 
 di quella prevista nell’articolo 20 capoverso 1.
-
-6
-
-Tasse riscosse in applicazione della LEF
-
 Art. 23
-
-281.35
 
 Pignoramento per diversi crediti
 
@@ -461,6 +454,14 @@ Pignoramento per diversi crediti
 
 siderato pignoramento unico. La tassa è calcolata sull’ammontare complessivo dei
 crediti.
+
+6
+
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
+281.35
+
 2 Le tasse e le spese sono ripartite fra le singole esecuzioni in proporzione all’am-
 
 montare dei crediti.
@@ -514,12 +515,6 @@ come spese.
 
 4 In casi speciali, l’autorità di vigilanza può aumentare adeguatamente la tassa.
 
-7
-
-281.35
-
-Esecuzione e fallimento
-
 Art. 28
 
 Stima di pegni
@@ -527,6 +522,12 @@ Stima di pegni
 Le tasse e le spese per la stima di pegni manuali e di fondi nell’esecuzione in via di
 realizzazione del pegno, compresa la stesura del verbale, sono stabilite secondo
 l’articolo 20.
+7
+
+281.35
+
+Procedura ordinaria nell’esecuzione e fallimento
+
 Art. 29
 
 Elenco degli oneri e condizioni d’incanto
@@ -602,13 +603,7 @@ mezz’ora supplementare.
 seguito a pagamento, ritiro della domanda o sospensione dell’esecuzione la realizzazione non ha luogo. Se il ritiro della domanda o il pagamento avviene soltanto
 dopo la pubblicazione, la tassa è stabilita secondo il capoverso 4.
 
-8
-
-Tasse riscosse in applicazione della LEF
-
 Art. 31
-
-281.35
 
 Realizzazione da parecchie esecuzioni
 
@@ -616,7 +611,14 @@ Se oggetti provenienti da diverse esecuzioni sono realizzati contemporaneamente,
 tassa di realizzazione è calcolata sul ricavo totale. L’importo è ripartito fra le singole
 esecuzioni in proporzione al prezzo di vendita dei rispettivi oggetti o, in mancanza di
 un acquirente, in proporzione al valore di stima.
+8
+
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
 Art. 32
+
+281.35
 
 Notificazioni al registro fondiario
 
@@ -668,13 +670,7 @@ Modi di pagamento speciali
 
 L’accertamento che un credito pagabile in contanti è stato pagato in altro modo è
 sottoposto a una tassa di 20 franchi.
-
-9
-
-281.35
 Art. 37
-
-Esecuzione e fallimento
 
 Riserva della proprietà
 
@@ -682,6 +678,17 @@ Riserva della proprietà
 
 di un patto di riserva della proprietà giusta il regolamento del 19 dicembre 191010
 concernente l’iscrizione dei patti di riserva della proprietà deve pagare la tassa seguente:
+
+10
+
+RS 211.413.1
+
+9
+
+281.35
+
+Procedura ordinaria nell’esecuzione e fallimento
+
 Debito scoperto/franchi
 
 a.
@@ -751,18 +758,7 @@ Inventario
 
 La tassa per l’allestimento di un inventario (art. 162 e 163 LEF) è di 40 franchi per
 ogni mezz’ora.
-
-10
-
-10
-
-RS 211.413.1
-
-Tasse riscosse in applicazione della LEF
-
 Art. 41
-
-281.35
 
 Cancellazione di un attestato di carenza di beni
 
@@ -773,6 +769,13 @@ Altre iscrizioni
 
 La tassa per un’iscrizione non espressamente prevista negli articoli 16 a 41 è di 5
 franchi.
+
+10
+
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
+281.35
 
 Capitolo 3: Tasse nella procedura di fallimento
 Art. 43
@@ -837,12 +840,6 @@ b.
 
 20 franchi per una decisione concernente una rivendicazione;
 
-11
-
-281.35
-
-Esecuzione e fallimento
-
 c.
 
 200 franchi per l’allestimento del conto finale, dello stato di ripartizione e
@@ -867,8 +864,12 @@ l’articolo 19 per la riscossione di crediti e il pagamento di debiti della mas
 c.
 
 gli articoli 29, 30, 32 e 36 per la realizzazione dei beni della massa;
+11
 
+281.35
 d.
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 l’articolo 33 per la ripartizione del ricavo.
 
@@ -908,20 +909,6 @@ Se la presente ordinanza non dispone altrimenti, la tassa per le decisioni giudi
 emanate nell’ambito di una procedura sommaria di esecuzione (art. 251 del Codice
 di procedura civile del 19 dic. 200811, CPC), calcolata in base al valore litigioso, è la
 seguente:12
-
-11
-12
-
-12
-
-RS 272
-Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
-procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-
-281.35
-
-Tasse riscosse in applicazione della LEF
-
 Valore litigioso/franchi
 
 oltre
@@ -951,6 +938,23 @@ fino a 1 000 000
 
 Art. 49 e 5013
 
+11
+12
+13
+
+12
+
+RS 272
+Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
+procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+Abrogati dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
+civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
+
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
+281.35
+
 Sezione 2: Cause in materia di esecuzione e fallimento
 Art. 51
 
@@ -976,9 +980,6 @@ Art. 53
 Altre decisioni del giudice del fallimento
 
 La tassa è di 40 a 200 franchi per:
-
-13
-
 a.
 
 i provvedimenti cautelari;
@@ -998,15 +999,6 @@ la revoca del fallimento;
 e.
 
 la chiusura del fallimento.
-
-Abrogati dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
-civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
-
-13
-
-281.35
-
-Esecuzione e fallimento
 
 Sezione 3:
 Procedura di concordato, appuramento dei debiti e moratoria
@@ -1032,6 +1024,13 @@ stabilisce globalmente l’onorario dell’amministrazione del fallimento.
 
 difficoltà e della rilevanza del caso, del volume del lavoro, del tempo impiegato e
 delle spese.
+
+13
+
+281.35
+
+Procedura ordinaria nell’esecuzione e fallimento
+
 Art. 56
 
 Appuramento dei debiti mediante trattative private
@@ -1048,65 +1047,8 @@ Moratoria straordinaria
 Le tasse e gli onorari per la procedura di moratoria straordinaria sono stabiliti per
 analogia secondo gli articoli 40, 54 e 55.
 
-Sezione 4:
-Procedura di moratoria, di fallimento e di concordato concernenti
-le banche
-Art. 58
-
-Moratoria
-
-1 La tassa per le decisioni del giudice della moratoria nella procedura di moratoria
-
-concernente una banca o una cassa di risparmio (art. 29–35 della LF dell’8 nov.
-1934 sulle banche14) è di 7000 franchi al massimo.
-2 Prima di nominare il commissario, il giudice della moratoria si procura di regola
-delle offerte e stabilisce l’onorario una tanum o con aliquote orarie.
-
-14
-
-14
-
-RS 952.0
-
-Tasse riscosse in applicazione della LEF
-
-Art. 59
-
-281.35
-
-Fallimento
-
-1 La tassa per le decisioni del giudice del fallimento nella procedura di fallimento
-
-concernente una banca (art. 36 della LF dell’8 nov. 1934 sulle banche15) è di:
-a.
-
-200–2000 franchi per la dichiarazione di fallimento nei casi non litigiosi;
-
-b.
-
-500–7000 franchi per la dichiarazione di fallimento nei casi litigiosi;
-
-c.
-
-100–1000 franchi per le altre decisioni.
-
-2 Prima di nominare l’amministrazione del fallimento o il commissario che la sosti-
-
-tuisce, il giudice del fallimento si procura di regola delle offerte e stabilisce l’onorario una tantum o con aliquote orarie.
-Art. 60
-
-Concordato
-
-1 La tassa per le decisioni dell’autorità dei concordati nella procedura di concordato
-
-concernente una banca (art. 37 della LF dell’8 nov. 1934 sulle banche16) è di 7000
-franchi al massimo.
-2 Prima della nomina del commissario e del liquidatore, l’autorità dei concordati si
-
-procura di regola delle offerte e stabilisce l’onorario una tantum o con aliquote
-orarie. L’onorario della delegazione dei creditori è pure da essa stabilito una tantum
-o con aliquote orarie.
+Sezione 4: ...
+Art. 58 a 6014
 
 Sezione 5: Ricorso e procedura di reclamo; indennità alle parti
 Art. 61
@@ -1115,57 +1057,65 @@ Tasse
 
 1 L’autorità giudiziaria superiore cui sono deferite le decisioni adottate nell’ambito
 
-di una procedura sommaria in materia di esecuzione (art. 251 CPC17) può riscuotere
-una tassa che ammonta, al massimo, a una volta e mezzo l’importo della tassa prevista per l’autorità di prima istanza.18
+di una procedura sommaria in materia di esecuzione (art. 251 CPC15) può riscuotere
+una tassa che ammonta, al massimo, a una volta e mezzo l’importo della tassa prevista per l’autorità di prima istanza.16
 2 Sono esenti da tassa:
-
-15
-16
-17
-18
 
 a.
 
 la procedura di reclamo e il ricorso contro una decisione sul reclamo
 (art. 17–19 LEF);
 
-b.
-
-la procedura di reclamo davanti al giudice della moratoria, a quello del fallimento e all’autorità dei concordati nella procedura di moratoria, di fallimento o di concordato concernente una banca.
-
-RS 952.0
-RS 952.0
-RS 272
-Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
-procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-
-15
-
-281.35
+b.17 la procedura di reclamo davanti al giudice della moratoria, a quello del fallimento e all’autorità dei concordati nella procedura di moratoria, di fallimento o di concordato concernente una banca.
 Art. 62
-
-Esecuzione e fallimento
 
 Indennità alle parti
 
-1 ...19
+1 ...18
 2 Nella procedura di reclamo giusta gli articoli 17 a 19 LEF non è riconosciuta
 
 nessuna indennità alle parti.
+14
+15
+16
+17
+
+18
+
+14
+
+Abrogati dal n. 3 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, con
+effetto dal 1° gen. 2016 (RU 2015 5413).
+RS 272
+Nuovo testo giusta il n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
+procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+L’art. 60 cpv. 2 lett. b è ora privo d’oggetto. Dal 1° lug. 2004, rispettivamente 1° ago.
+2005, moratoria, di fallimento e concordato concernenti le banche sono regolati negli art.
+33–37g della L sulle banche (RS 952.0).
+Abrogato dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
+civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
+
+Tasse riscosse in applicazione della della legge federale
+sulla esecuzione e sul fallimento. O
+
+281.35
 
 Capitolo 5: Disposizioni finali
 Art. 63
-1 L’ordinanza del 7 luglio 197120 sulle tasse previste dalla legge federale sulla ese-
+1 L’ordinanza del 7 luglio 197119 sulle tasse previste dalla legge federale sulla ese-
 
 cuzione e sul fallimento è abrogata. Essa si applica tuttavia alle operazioni effettuate
 fino al 31 dicembre 1996 e per le quali il conteggio è stabilito più tardi.
 2 La presente ordinanza entra in vigore il 1° gennaio 1997.
 
 19
-20
+
+[RU 1971 1081, 1977 2164, 1983 784, 1987 757, 1989 2409, 1991 1312, 1994 202]
+
+15
+
+281.35
 
 16
 
-Abrogato dal n. II 5 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura
-civile, con effetto dal 1° gen. 2011 (RU 2010 3053).
-[RU 1971 1081, 1977 2164, 1983 784, 1987 757, 1989 2409, 1991 1312, 1994 202]
+Procedura ordinaria nell’esecuzione e fallimento
