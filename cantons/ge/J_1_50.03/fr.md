@@ -1,24 +1,25 @@
 ---
 jurisdiction: "GE"
 number: "J 1 50.03"
-title: "Contrat-type de travail de l’économie domestique"
+title: "Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/177802/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/177804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31641"
 format: "pdf"
 ---
 
-Contrat-type de travail de l’économie domestique
-(CTT-EDom)
+Contrat-type de travail avec salaires minimaux
+impératifs de l’économie domestique (3)
+(CTT‑EDom)
 
 J 1 50.03
 
 Tableau historique
 du 13 décembre 2011 (a)
-(Entrée en vigueur : 1 er janvier 2012)
+(Entrée en vigueur : 1 erjanvier 2012)
 
-Etat au 1 er janvier 2014
+Etat au 1 er janvier 2017
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -30,10 +31,10 @@ Art. 1 Champ d'application
 a) un ménage privé;
 b) une pension ou autre institution non soumise à la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964 (LTr), et qui n’est pas régie par une
 convention collective de travail.
-2 Le présent contrat-type s’applique au personnel affecté aux activités domestiques traditionnelles, notamment aux maîtres d'hôtel, gouvernantes, cuisiniers, cuisinières, valets de
-chambre, femmes de chambre, chauffeurs, jardiniers, jardinières, ainsi qu’aux autres employés de maison affectés notamment au nettoyage, à l’entretien du linge, aux commissions, à
-la prise en charge d’enfants, de personnes âgées, de personnes handicapées et de malades, à l’assistance aux personnes âgées, aux personnes handicapées et aux malades dans la
-vie quotidienne.(1)
+2 Le présent contrat-type s’applique à tout le personnel affecté aux activités domestiques traditionnelles ou nouvelles, notamment aux maîtres d'hôtel, gouvernantes, cuisiniers,
+cuisinières, valets de chambre, femmes de chambre, chauffeurs, jardiniers, jardinières, ainsi qu’aux autres employés de maison affectés notamment au nettoyage, à l’entretien du linge,
+aux commissions, à la prise en charge d’enfants, de personnes âgées, de personnes handicapées et de malades, à l’assistance aux personnes âgées, aux personnes handicapées et
+aux malades dans la vie quotidienne.(3)
 3 Il ne s’applique pas aux époux et aux partenaires enregistrés, aux ascendants et descendants en ligne directe, à leurs conjoints et à leurs partenaires enregistrés, aux concubins.
 4 Le présent contrat-type ne s’applique pas non plus :
 a) aux travailleurs régis par le contrat-type de travail des travailleurs au pair;
@@ -46,7 +47,11 @@ g) aux travailleurs régis par l’ordonnance fédérale sur les conditions d’
 d’immunités et de facilités, du 6 juin 2011;
 h) au personnel soignant (infirmiers-ières, aides soignant(e)s); (1)
 i) aux personnes qui prennent en charge des enfants en dehors de la famille (mamans de jour, accueil à midi);
-j) aux jeunes gens en formation, exerçant une activité occasionnelle (par exemple baby-sitting).
+j) aux jeunes gens en formation, exerçant une activité occasionnelle (par exemple baby-sitting) dans la limite de l’article 34d du règlement sur l'assurance-vieillesse et survivants,
+du 31 octobre 1947;(3)
+k) aux secrétaires personnels, assistants administratifs employés par des personnes physiques ou ménages privés; (3)
+l) aux travailleurs du secteur de l’économie domestique soumis à une convention collective de travail étendue (CCT), si elle s’avère plus favorable (par exemple, CCT du
+nettoyage ou de la location de services). (3)
 Art. 2 Dérogations
 1 Les dispositions auxquelles il ne peut être dérogé que par écrit en défaveur du travailleur sont imprimées en italiques.
 2 Sont réservées les dispositions impératives du droit fédéral et cantonal.
@@ -85,14 +90,11 @@ Chapitre IV Obligations de l’employeur
 Art. 10 Salaires (art. 322, 322c et 360a CO)
 1 Les salaires minimaux sont les suivants :
 F/mois
-a) Jardinier et jardinières qualifiés avec CFC ou porteurs d’un titre ou d’une expérience équivalents
+a) Jardinier et jardinière qualifiés avec CFC ou porteurs d’un titre ou d’une expérience équivalents
 
-4 760 F
+4 831 F
 
-b) Employé qualifié avec CFC ou, dans les métiers ci-après, porteur d’un titre ou d’une expérience de 5 ans équivalents :
-
-4 368 F
-
+b) Employé qualifié avec CFC ou, dans les métiers ci‑après, porteur d’un titre ou d’une expérience de 5 ans équivalents :
 –
 
 cuisiniers/cuisinières et chauffeurs
@@ -101,22 +103,25 @@ cuisiniers/cuisinières et chauffeurs
 
 maîtres d'hôtel et gouvernantes
 
+4 434 F
+
 c) Employé qualifié avec AFP
 
-3 969 F
+4 029 F
 
 d) Employé qualifié porteur d’un autre titre
 
-3 969 F
+4 029 F
 
-e) Employé non qualifié avec au moins 4 ans d’expérience professionnelle dans l’économie domestique
+e) Employé non qualifié avec au moins 4 ans d’expérience professionnelle utile au poste
 
-3 969 F
+4 029 F
 
 f) Employé non qualifié
 
-3 700 F(2)
+3 756 F(3)
 
+1bis Lorsque le travailleur accomplit des veilles de nuit, les salaires minimaux sont majorés d’une indemnité de 7,55 F par heure de veille, pour les heures entre 20 h 00 et 07 h 00. (3)
 2 Le travailleur ne peut prétendre à sa collocation dans l’une des deux premières catégories (a et b) qu’à partir du jour où il a remis à l’employeur toutes les attestations nécessaires.
 3 Les montants ci-dessus comprennent le salaire en nature pour le logement et pour la nourriture. S’il est logé ou nourri par l’employeur, le travailleur reçoit en espèces la différence
 entre ces montants et la valeur du logement ou de la nourriture selon les normes AVS en vigueur, rappelées en annexe au présent contrat-type.
@@ -124,9 +129,14 @@ entre ces montants et la valeur du logement ou de la nourriture selon les normes
 5 L’employeur qui exige des vêtements spéciaux les fournit ou, à défaut, verse au travailleur une indemnité équitable.
 6 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, heures supplémentaires), ainsi que les retenues (notamment AVS, assurances, impôt à la
 source) est remis chaque mois au travailleur.
-7 Les salaires minimaux prévus à l'alinéa 1 ont un caractère impératif au sens de l'article 360a CO pour une durée de travail hebdomadaire de 45 heures. En cas de travail à temps
-partiel, le salaire minimum est calculé prorata temporis.
-8 Le caractère impératif des salaires minimaux est prorogé jusqu'au 31 décembre 2015.
+7 Les salaires minimaux prévus aux alinéas 1 et 1bis ont un caractère impératif au sens de l’article 360a CO pour une durée hebdomadaire de 45 heures. En cas de travail partiel, le
+salaire minimum est calculé prorata temporis.(3)
+8 Le caractère impératif des salaires minimaux est prorogé jusqu’au 31 décembre 2017. (3)
+Art. 10bis (3) Contrat de travail et registre des heures
+1 Il est recommandé d’établir le contrat de travail par écrit avant l’entrée en fonction.
+2 Le travailleur peut exiger la confirmation écrite du contrat de travail (art. 330b CO).
+3 L’employeur tient un registre des heures de travail et des jours de repos effectifs. Le travailleur peut s’informer en tout temps sur ses heures de travail, jours de repos, jours fériés et
+vacances qui lui restent à prendre.
 Art. 11 Logement
 1 Le travailleur logé par l’employeur a droit à une chambre particulière pouvant être fermée à clé, bien éclairée par la lumière naturelle (et par l’artificielle), bien chauffée et disposant
 des meubles nécessaires (lit, table, chaise, armoire à vêtements fermant à clé).
@@ -181,8 +191,9 @@ h) Noël;
 i) 31 Décembre.
 3 Les jours fériés n’entraînent aucune réduction de salaire pour les travailleurs payés au mois. Le 1 er Août n’entraîne aucune réduction de salaire pour les travailleurs payés à l’heure.
 4 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en vigueur.
-5 Les travailleurs payés au mois et obligés par leur service à travailler les jours fériés bénéficient d’un jour de congé payé en compensation, dans la semaine qui précède ou qui suit le
-jour férié. Cette règle s’applique aux travailleurs payés à l’heure et qui travaillent le 1 er août.
+5 Les travailleurs payés au mois et obligés par leur service à travailler les jours fériés bénéficient d’un jour de congé payé en compensation, dans les 4 semaines qui précèdent ou qui
+
+suivent le jour férié. Cette règle s’applique aux travailleurs payés à l’heure et qui travaillent le 1 er août.(3)
 Art. 20 Absences justifiées (art. 329 al. 3 CO)
 1 En plus des jours fériés, l’employeur accorde au travailleur, sans réduction du salaire :
 a) 3 jours de congé en cas de mariage du travailleur ou d’enregistrement de partenariat;
@@ -194,7 +205,6 @@ e) 1 jour de congé en cas de décès d’un oncle ou d’une tante.
 accorde un jour de congé payé supplémentaire.
 3 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en vigueur.
 4 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
-
 Art. 21 Vacances (art. 329a et 329d CO)
 1 La durée des vacances annuelles payées obligatoires est de :
 a) 5 semaines jusqu’à l’âge de 20 ans révolus;
@@ -209,11 +219,12 @@ b) 10,64% du salaire en espèces brut réalisé au cours des 12 derniers mois, s
 c) lorsque le travailleur est logé ou nourri, il a droit à une indemnité pour le salaire en nature, calculée, au minimum, selon les normes AVS en vigueur.
 
 Chapitre V Fin des rapports de travail
-Art. 22 Pendant le temps d’essai (art. 335b CO)
-Les 2 premiers mois dès l’entrée en service sont considérés comme temps d’essai, durant lequel chaque partie peut résilier le contrat moyennant un délai de congé de 5 jours civils
-nets.
+Art. 22(3) Pendant le temps d’essai (art. 335b CO)
+Pendant le temps d’essai, chacune des parties peut résilier le contrat de travail à tout moment moyennant un délai de congé de 7 jours; est considéré comme temps d’essai le premier
+mois de travail.
 Art. 23 Après le temps d’essai (art. 335c CO)
-1 Après le temps d’essai, quelle que soit sa durée, le contrat peut être dénoncé de part et d’autre moyennant un délai de congé d’un mois pour la fin d’un mois.
+1 Après le temps d’essai, le contrat peut être résilié pour la fin d’un mois moyennant un délai de congé d’un mois pendant la première année de service, de deux mois de la deuxième à
+la neuvième année de service, de trois mois ultérieurement.(3)
 2 Le congé doit être donné par écrit. Il est néanmoins valable si l’auteur prouve que le destinataire en a effectivement pris connaissance.
 3 La libération du travailleur a lieu au plus tard le dernier jour du délai de congé à 16 h. Si celui-ci tombe un dimanche ou un jour férié, la libération du travailleur est avancée au jour
 ouvrable précédent.
@@ -232,31 +243,29 @@ Le contrat-type de travail pour les travailleurs de l'économie domestique à te
 Art. 27 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
-Annexe(2)
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p03.html
+Annexe(3)
+Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation
 L'ordonnance fédérale du 6 juin 2011 sur les domestiques privés peut être téléchargée à l'adresse Internet suivante : http://www.admin.ch/ch/f/rs/1/192.126.fr.pdf
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
-Au 1 er janvier 2014, les montants sont les suivants :
+Au 1 er janvier 2016, les montants sont les suivants :
 Par jour
 – petit déjeuner
 
 3,50 F
 
-– repas de midi
-
-10,00 F
-
+– repas de midi 10,00 F
 – repas du soir
 
 8,00 F
-logement 11,50 F
 
-Total journalier
+– logement
 
-33,00 F
+11,50 F
 
-Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés, s’obtient en divisant le salaire mensuel minimum brut par les 195 heures travaillées par
-mois correspondant à un horaire hebdomadaire de 45 heures (ex. employé non qualifié : 3 700 F/mois : 195 heures = 19 F/heure).
+Total journalier 33,00 F
+
+Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés,respectivement pour veilles de nuit, s’obtient en divisant le salaire mensuel minimum brut
+par les 195 heures travaillées par mois correspondant à un horaire hebdomadaire de 45 heures (ex. employé non qualifié : 3 756 F/mois : 195 heures = 19,25 F/heure).
 Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/
 (suivre le lien « Contrats-types de travail »).
 
@@ -272,7 +281,7 @@ vigueur
 
 J 1 50.03
 
-CTT de l’économie domestique
+CTT avec salaires minimaux impératifs de l’économie domestique
 
 13.12.2011
 
@@ -280,9 +289,11 @@ CTT de l’économie domestique
 
 18.12.2012
 07.01.2014
+03.12.2015
 
 01.01.2013
 01.01.2014
+01.01.2016
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 19/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
@@ -290,3 +301,5 @@ et les jours fériés du 10.05.1844)
 Modifications :
 1. n.t. : 1/2, 1/4h, 10/1, 13/1, 24/2, annexe
 2. n.t. : 1/4d, 10/1, annexe
+3. n. : 1/4k, 1/4l, 10/1bis, 10bis;
+n.t. : intitulé du CTT, 1/2, 1/4j, 10/1, 10/7, 10/8, 19/5, 22, 23/1, annexe
