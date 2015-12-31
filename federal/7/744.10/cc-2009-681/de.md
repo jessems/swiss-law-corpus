@@ -2,287 +2,245 @@
 jurisdiction: "CH"
 sr: "744.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/681"
-title: "Bundesgesetz vom 20. März 2009 über die Strassentransportunternehmen (STUG)"
+title: "Bundesgesetz vom 20. März 2009 über die Zulassung als Strassentransportunternehmen (STUG)"
 short: "STUG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/681/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-681-20100101-de-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/681/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2009-681-20160101-de-xml-2.xml"
+format: "akn"
 ---
 
 744.10
-Bundesgesetz
-über die Zulassung als Strassentransportunternehmen
+
+Bundesgesetz <br>über die Zulassung als Strassentransportunternehmen
+
 (STUG)
-vom 20. März 20091 (Stand am 1. Januar 2010)
+
+vom 20. März 2009[^1] (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 63 Absatz 1, 92 und 95 Absatz 1 der Bundesverfassung2,
-nach Einsicht in die Botschaft des Bundesrates vom 23. Februar 20053 und
-die Zusatzbotschaft vom 9. März 20074,
+
+gestützt auf die Artikel 63 Absatz 1, 92 und 95 Absatz 1 der Bundesverfassung[^2], <br>nach Einsicht in die Botschaft des Bundesrates vom 23. Februar 2005[^3] und <br>die Zusatzbotschaft vom 9. März 2007[^4],
+
 beschliesst:
 
-1. Abschnitt: Geltungsbereich
-Art. 1
-1 Dieses Gesetz regelt die Zulassung als Strassentransportunternehmen im Personen-
+# 1. Abschnitt: Geltungsbereich
 
-und im Güterverkehr.
-2 Vorbehalten bleibt das Recht, Reisende regelmässig und gewerbsmässig zu beför-
+###### Art. 1
 
-dern, das nach den Artikeln 6–8 des Personenbeförderungsgesetzes vom 20. März
-20095 erteilt wird.
+<sup>1</sup> Dieses Gesetz regelt die Zulassung als Strassentransportunternehmen im Personen- und im Güterverkehr.
 
-2. Abschnitt: Zulassung als Strassentransportunternehmen
-Art. 2
+<sup>2</sup> Vorbehalten bleibt das Recht, Reisende regelmässig und gewerbsmässig zu befördern, das nach den Artikeln 6–8 des Personenbeförderungsgesetzes vom 20. März 2009[^5] erteilt wird.
 
-Begriffe
+# 2. Abschnitt: Zulassung als Strassentransportunternehmen
+
+###### Art. 2 Begriffe
 
 In diesem Gesetz gilt als:
-a.
 
-Strassentransportunternehmen im Personenverkehr: jedes Unternehmen, das
-eine der Öffentlichkeit oder bestimmten Benutzergruppen angebotene
-gewerbsmässige Personenbeförderung mit Motorfahrzeugen ausführt, die
-nach ihrem Bau und ihrer Ausrüstung geeignet und dazu bestimmt sind, ausser dem Lenker oder der Lenkerin mehr als acht Personen zu befördern; die
-ausschliessliche Beförderung von Personen mit Motorfahrzeugen zu nicht
-gewerbsmässigen Zwecken und die Beförderung seiner Angestellten durch
-ein Unternehmen des Nichttransportgewerbes gelten nicht als Tätigkeit im
-Sinne dieser Begriffsbestimmung;
+- a. *Strassentransportunternehmen im Personenverkehr:* jedes Unternehmen, das eine der Öffentlichkeit oder bestimmten Benutzergruppen angebotene gewerbsmässige Personenbeförderung mit Motorfahrzeugen ausführt, die nach ihrem Bau und ihrer Ausrüstung geeignet und dazu bestimmt sind, ausser dem Lenker oder der Lenkerin mehr als acht Personen zu befördern; die ausschliessliche Beförderung von Personen mit Motorfahrzeugen zu nicht gewerbsmässigen Zwecken und die Beförderung seiner Angestellten durch ein Unternehmen des Nichttransportgewerbes gelten nicht als Tätigkeit im Sinne dieser Begriffsbestimmung;
+- b.[^6] *Strassentransportunternehmen im Güterverkehr:*jedes Unternehmen, das gewerbsmässig die Güterbeförderung mit Lastwagen, Sattelmotorfahrzeugen oder Fahrzeugkombinationen ausführt, deren Gesamtgewicht nach Fahrzeugausweis 3,5 Tonnen übersteigt;
+- c. *Motorfahrzeug:* jedes Fahrzeug im Sinne von Artikel 7 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^7];
+- d.[^8] *Verkehrsleiter oder Verkehrsleiterin:* eine natürliche Person, die die Verkehrstätigkeiten eines Strassentransportunternehmens tatsächlich und dauerhaft leitet.
 
-AS 2009 5651
-1
-Anhang 2 des BG vom 20. März 2009 über die Bahnreform 2 (AS 2009 5597).
-2
-SR 101
-3
-BBl 2005 2415
-4
-BBl 2007 2681
-5
-SR 745.1
+###### Art. 3 Zulassungsbewilligung
 
-1
+<sup>1</sup> Wer die Tätigkeit als Strassentransportunternehmen im Personen- oder im Güterverkehr ausüben will, benötigt eine Zulassungsbewilligung.
 
-744.10
+<sup>2</sup> Die Bewilligung wird vom Bundesamt für Verkehr (BAV) erteilt.
 
-Automobilunternehmen und Trolleybusunternehmen
+<sup>3</sup> Auf jedem Fahrzeug des Unternehmens muss stets eine beglaubigte Kopie der Zulassungsbewilligung mitgeführt werden.
 
-b.
+<sup>4</sup> Der Bundesrat kann Ausnahmen von der Zulassungspflicht vorsehen. Er berücksichtigt dabei insbesondere die Bestimmungen des Abkommens vom 21. Juni 1999[^9] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und Strasse (Landverkehrsabkommen).[^10]
 
-Strassentransportunternehmen im Güterverkehr: jedes Unternehmen, das
-gewerbsmässig die Güterbeförderung mit Lastwagen oder Sattelmotorfahrzeugen ausführt;
+###### Art. 3a[^11] Grenzüberschreitender Personen- und Güterverkehr
 
-c.
+<sup>1</sup> Der Bundesrat kann ausserhalb des Anwendungsbereichs des Landverkehrsabkommens[^12] mit Drittstaaten Vereinbarungen über den grenzüberschreitenden gewerbsmässigen Personen- und Güterverkehr, mit Ausnahme der Kabotage innerhalb der Schweiz, abschliessen.
 
-Motorfahrzeug: jedes Fahrzeug im Sinne von Artikel 7 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 19586.
+<sup>2</sup> Er kann in den Vereinbarungen festlegen, von welchen Voraussetzungen nach diesem Gesetz die ausländischen Strassentransportunternehmen abweichen können.
 
-Art. 3
+###### Art. 4[^13] Voraussetzungen
 
-Zulassungsbewilligung
+<sup>1</sup>
 
-1 Wer die Tätigkeit als Strassentransportunternehmen im Personen- oder im Güter-
+Wer eine Zulassungsbewilligung als Strassentransportunternehmen erlangen will, muss:
 
-verkehr ausüben will, benötigt eine Zulassungsbewilligung.
-2 Die Bewilligung wird vom Bundesamt für Verkehr (BAV) erteilt.
-3 Auf jedem Fahrzeug des Unternehmens muss stets eine beglaubigte Kopie der
+- a. zuverlässig sein (Art. 5);
+- b. finanziell leistungsfähig sein (Art. 6); und
+- c. fachlich geeignet sein (Art. 7).
 
-Zulassungsbewilligung mitgeführt werden.
-4 Das BAV führt ein öffentliches Register über die Inhaberinnen und Inhaber von
+<sup>2</sup>
 
-Zulassungsbewilligungen.
-Art. 4
+Für die Zulassung eines Unternehmens müssen die Voraussetzungen nach Absatz 1 Buchstaben a und c von einem Verkehrsleiter oder einer Verkehrsleiterin erfüllt werden, der oder die:
 
-Voraussetzungen
+- a. in einem Anstellungs- oder Auftragsverhältnis zum Unternehmen steht; und
+- b. den Wohnsitz oder Arbeitsort in der Schweiz hat.
 
-1 Wer eine Bewilligung erlangen will, muss:
+<sup>3</sup> Für die Zulassung einer natürlichen Person muss diese zusätzlich zu den Voraussetzungen nach Absatz 1 Verkehrsleiter oder Verkehrsleiterin sein.
 
-a.
+<sup>4</sup> Die Aufgaben und Verantwortlichkeiten einer als Verkehrsleiter oder Verkehrsleiterin angestellten oder beauftragten Person sind in einer schriftlichen Vereinbarung festzuhalten.
 
-zuverlässig sein (Art. 5);
+<sup>5</sup> Ein Verkehrsleiter oder eine Verkehrsleiterin darf im Auftragsverhältnis höchstens vier Unternehmen mit einer Fahrzeugflotte von insgesamt 50 Fahrzeugen leiten. Der Bundesrat kann die Zahl der Unternehmen oder Fahrzeuge weiter einschränken.
 
-b.
+###### Art. 5 Zuverlässigkeit
 
-finanziell leistungsfähig sein (Art. 6); und
+<sup>1</sup>
 
-c.
+Eine Person gilt als zuverlässig, wenn sie in den letzten zehn Jahren:
 
-fachlich geeignet sein (Art. 7).
+- a. nicht wegen eines Verbrechens verurteilt worden ist;
+- b.
+  keine schweren und wiederholten Widerhandlungen begangen hat gegen die Vorschriften:
+  - 1. über die für den Berufszweig geltenden Entlöhnungs- und Arbeitsbedingungen, insbesondere die Lenk- und Ruhezeiten der Fahrer und Fahrerinnen,
+  - 2. über die Sicherheit im Strassenverkehr,
+  - 3. über Bau und Ausrüstung der Strassenfahrzeuge, insbesondere über die Masse und Gewichte.
 
-2 Wird der Antrag nicht von einer natürlichen Person gestellt, so müssen die Voraus-
+<sup>2</sup> Es dürfen zudem keine anderen Gründe vorliegen, die ernsthafte Zweifel an der Zuverlässigkeit der betreffenden Person wecken.
 
-setzungen der Zuverlässigkeit und der fachlichen Eignung von einer Person erfüllt
-werden, die der Unternehmensleitung angehört oder eine leitende Funktion für die
-Erbringung der Transportdienstleistung ausübt.
-Art. 5
+<sup>3</sup> Der Bundesrat kann die Anforderungen an die Zuverlässigkeit näher umschreiben. Er berücksichtigt dabei das europäische Recht im Personen- und Güterverkehr.[^14]
 
-Zuverlässigkeit
+###### Art. 6 Finanzielle Leistungsfähigkeit
 
-1 Eine Person gilt als zuverlässig, wenn sie in den letzten zehn Jahren:
+<sup>1</sup> Die finanzielle Leistungsfähigkeit eines Unternehmens ist gewährleistet, wenn Eigenkapital und Reserven zusammen einen bestimmten Betrag erreichen. Massgebend zu dessen Berechnung ist die Anzahl Fahrzeuge*.*
 
-a.
+<sup>2</sup> Der Bundesrat legt die Grundbeträge fest.
 
-nicht wegen eines Verbrechens verurteilt worden ist;
+###### Art. 7 Fachliche Eignung
 
-b.
+<sup>1</sup> Zum Nachweis der fachlichen Eignung muss der Verkehrsleiter oder die Verkehrsleiterin eine Prüfung über die zur Ausübung der Tätigkeit erforderlichen Kenntnisse ablegen; wer die Prüfung bestanden hat, erhält einen Fachausweis.[^15]
 
-keine schweren und wiederholten Widerhandlungen begangen hat gegen die
-Vorschriften:
-1. über die für den Berufszweig geltenden Entlöhnungs- und Arbeitsbedingungen, insbesondere die Lenk- und Ruhezeiten der Fahrer und
-Fahrerinnen,
-2. über die Sicherheit im Strassenverkehr,
-3. über Bau und Ausrüstung der Strassenfahrzeuge, insbesondere über die
-Masse und Gewichte.
+<sup>2</sup> Der Bundesrat bezeichnet die für die Durchführung der Prüfung zuständige Behörde und die zu prüfenden Fächer. Er kann Berufsverbände oder ähnliche Organisationen mit der Durchführung betrauen, die der Aufsicht des für Berufsbildung zuständigen Bundesamtes unterstehen.
 
-2 Es dürfen zudem keine anderen Gründe vorliegen, die ernsthafte Zweifel an der
+<sup>3</sup> Die mit der Durchführung der Prüfung betraute Behörde oder Organisation erstellt ein Prüfungsreglement, das der Genehmigung durch die zuständige Bundesbehörde bedarf. Das Prüfungsreglement regelt insbesondere die Zusammensetzung der Prüfungskommission, das Anmeldeverfahren, den Prüfungsstoff und die Art und Dauer der Prüfung in den einzelnen Fächern, die Notengebung und die Bedingungen für das Bestehen der Prüfung.
 
-Zuverlässigkeit der betreffenden Person wecken.
-6
+<sup>4</sup> Das für die Berufsbildung zuständige Bundesamt bezeichnet die Fachausweise und Diplome, deren Inhaber und Inhaberinnen in bestimmten Fächern keine Prüfung ablegen müssen. Die Befreiung erstreckt sich auf die Fächer, deren Sachgebiet durch den Fachausweis oder das Diplom abgedeckt ist.
 
-2
+<sup>5</sup> …[^16]
 
-SR 741.01
+<sup>6</sup> Von der Prüfung befreit sind Personen, die eine Berufsprüfung oder höhere Fachprüfung im Sachgebiet des Strassenverkehrs erfolgreich abgelegt haben.
 
-Zulassung als Strassentransportunternehmen
+###### Art. 8 Entzug und Widerruf der Zulassungsbewilligung
 
-Art. 6
+<sup>1</sup> Das BAV prüft regelmässig, mindestens jedoch alle fünf Jahre, ob ein Strassentransportunternehmen die Zulassungsvoraussetzungen noch erfüllt*.*
 
-744.10
+<sup>1bis</sup> Bestehen konkrete Anhaltspunkte dafür, dass die Zulassungsvoraussetzungen nicht mehr erfüllt sind, so informiert das BAV das Strassentransportunternehmen darüber und setzt ihm eine Frist für den Nachweis, dass die Voraussetzungen erfüllt sind. Erbringt das Unternehmen den Nachweis nicht, so muss es den vorschriftsmässigen Zustand innert sechs Monaten wiederherstellen. Das BAV kann die Frist um höchstens drei Monate verlängern, wenn der Verkehrsleiter oder die Verkehrsleiterin infolge Todes oder Krankheit ersetzt werden muss.[^17]
 
-Finanzielle Leistungsfähigkeit
+<sup>2</sup> Es entzieht oder widerruft die Zulassungsbewilligung entschädigungslos, wenn eine Zulassungsvoraussetzung nicht mehr erfüllt ist oder wenn das Unternehmen wiederholt oder schwerwiegend gegen die Bestimmungen über den Strassenverkehr verstossen hat.
 
-1 Die
+###### Art. 9[^18] Register der Strassentransportunternehmen
 
-finanzielle Leistungsfähigkeit eines Unternehmens ist gewährleistet, wenn
-Eigenkapital und Reserven zusammen einen bestimmten Betrag erreichen. Massgebend zu dessen Berechnung ist die Anzahl Fahrzeuge.
+<sup>1</sup> Das BAV führt ein Register der Strassentransportunternehmen im Personenverkehr und im Güterverkehr.
 
-2 Der Bundesrat legt die Grundbeträge fest.
+<sup>2</sup>
 
-Art. 7
+Das Register enthält:
 
-Fachliche Eignung
+- a. Name und Sitz des Unternehmens;
+- b. Art der Zulassungsbewilligung;
+- c. Name des Verkehrsleiters oder der Verkehrsleiterin;
+- d. Zahl der Fahrzeuge.
 
-1 Die Antragsteller und Antragstellerinnen müssen zum Nachweis der fachlichen
+<sup>3</sup> Das Register ist öffentlich zugänglich.
 
-Eignung eine Prüfung über die zur Ausübung des Berufs erforderlichen Kenntnisse
-ablegen. Wer die Prüfung bestanden hat, erhält einen Fachausweis.
-2 Der
+###### Art. 9a[^19] Register zur Beurteilung der Zuverlässigkeit von Verkehrsleitern und Verkehrsleiterinnen
 
-Bundesrat bezeichnet die für die Durchführung der Prüfung zuständige
-Behörde und die zu prüfenden Fächer. Er kann Berufsverbände oder ähnliche Organisationen mit der Durchführung betrauen, die der Aufsicht des für Berufsbildung
-zuständigen Bundesamtes unterstehen.
+<sup>1</sup> Das BAV führt ein Register zur Beurteilung der Zuverlässigkeit von Verkehrsleitern und Verkehrsleiterinnen.
 
-3 Die mit der Durchführung der Prüfung betraute Behörde oder Organisation erstellt
+<sup>2</sup>
 
-ein Prüfungsreglement, das der Genehmigung durch die zuständige Bundesbehörde
-bedarf. Das Prüfungsreglement regelt insbesondere die Zusammensetzung der Prüfungskommission, das Anmeldeverfahren, den Prüfungsstoff und die Art und Dauer
-der Prüfung in den einzelnen Fächern, die Notengebung und die Bedingungen für
-das Bestehen der Prüfung.
-4 Das für die Berufsbildung zuständige Bundesamt bezeichnet die Fachausweise und
+Es bearbeitet darin folgende Daten:
 
-Diplome, deren Inhaber und Inhaberinnen in bestimmten Fächern keine Prüfung
-ablegen müssen. Die Befreiung erstreckt sich auf die Fächer, deren Sachgebiet durch
-den Fachausweis oder das Diplom abgedeckt ist.
-5 Personen,
+- a. Daten, die zur Identifizierung der betroffenen Person notwendig sind;
+- b. Verurteilungen wegen Straftaten nach Artikel 5 Absatz 1;
+- c. administrative Massnahmen wegen Straftaten nach Artikel 5 Absatz 1;
+- d. Gründe für Zweifel an der Zuverlässigkeit nach Artikel 5 Absatz 2;
+- e. Feststellung im Rahmen einer Prüfung nach Artikel 8 Absatz 1, dass die Person die Anforderungen an die Zuverlässigkeit nicht mehr erfüllt;
+- f. Entzug oder Widerruf der Zulassungsbewilligung des betroffenen Strassentransportunternehmens.
 
-die mindestens fünf Jahre Berufserfahrung in leitender Stellung bei
-einem Strassentransportunternehmen nachweisen, können eine vereinfachte Prüfung
-ablegen.
+<sup>3</sup> Das BAV gibt die Daten nach Absatz 2 Buchstaben a, e und f auf Anfrage den für die Zulassung als Strassentransportunternehmen zuständigen Behörden der EU-Mitgliedstaaten sowie von Drittstaaten nach Massgabe der anwendbaren Abkommen bekannt. Es kann diese Daten im Abrufverfahren zugänglich machen.
 
-6 Von der Prüfung befreit sind Personen, die eine Berufsprüfung oder höhere Fach-
+<sup>4</sup> Es vernichtet die Daten nach zehn Jahren.
 
-prüfung im Sachgebiet des Strassenverkehrs erfolgreich abgelegt haben.
-Art. 8
+<sup>5</sup>
 
-Entzug und Widerruf der Zulassungsbewilligung
+Der Bundesrat regelt insbesondere:
 
-1 Das BAV prüft regelmässig, mindestens jedoch alle fünf Jahre, ob ein Strassen-
+- a. die Modalitäten des Zugriffs im Abrufverfahren;
+- b. die Ausübung des Auskunfts- und Berichtigungsrechts der betroffenen Person;
+- c. die Anforderungen an die Datensicherheit;
+- d. die Fristen für die Löschung und die Vernichtung der Daten.
 
-transportunternehmen die Zulassungsvoraussetzungen noch erfüllt.
-2 Es entzieht oder widerruft die Zulassungsbewilligung entschädigungslos, wenn
+<sup>6</sup> Er kann völkerrechtliche Verträge über die Bekanntgabe der Daten nach Absatz 3 abschliessen.
 
-eine Zulassungsvoraussetzung nicht mehr erfüllt ist oder wenn das Unternehmen
-wiederholt oder schwerwiegend gegen die Bestimmungen über den Strassenverkehr
-verstossen hat.
-
-3
-
-744.10
-
-Automobilunternehmen und Trolleybusunternehmen
-
-Art. 9
-
-Tod oder Handlungsunfähigkeit
-
-1 Im Falle des Todes oder der Handlungsunfähigkeit der natürlichen Person, welche
-
-die Voraussetzungen der Zuverlässigkeit und der fachlichen Eignung erfüllt, darf ein
-Strassentransportunternehmen für die Dauer eines Jahres weitergeführt werden. Das
-BAV kann diese Frist in begründeten Fällen um höchstens sechs Monate verlängern.
-2 Die ständige und tatsächliche Leitung des Unternehmens muss von einer Person
-
-übernommen werden, die zuverlässig ist und mindestens 18 Monate in der
-Geschäftsleitung dieses Betriebes tätig war.
-Art. 10
-
-Beschwerdeverfahren
+###### Art. 10 Beschwerdeverfahren
 
 Das Beschwerdeverfahren richtet sich nach den Vorschriften der Bundesverwaltungsrechtspflege.
 
-3. Abschnitt: Strafbestimmungen
-Art. 11
+# 3. Abschnitt: Strafbestimmungen
 
-Übertretungen
+###### Art. 11[^20] Übertretungen
 
-Mit Busse bis 10 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig:
-a.
+<sup>1</sup> Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich die Tätigkeit als Strassentransportunternehmen im Personen- oder Güterverkehr ohne Zulassungsbewilligung ausführt.
 
-die Tätigkeit als Strassentransportunternehmen im Personen- oder Güterverkehr ohne Bewilligung ausführt;
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 50 000 Franken bestraft.
 
-b.
+<sup>3</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig der Zulassungsbewilligung zuwiderhandelt.
 
-einer auf das Gesetz oder eine Ausführungsvorschrift gestützten Verfügung
-zuwiderhandelt, die unter Hinweis auf die Strafandrohung dieses Artikels an
-ihn oder sie gerichtet wird;
+<sup>4</sup> Der Bundesrat kann Widerhandlungen gegen Ausführungsbestimmungen für strafbar erklären.
 
-c.
+###### Art. 12 Zuständigkeit und Verfahren
 
-einer Ausführungsvorschrift zu diesem Gesetz zuwiderhandelt, deren Übertretung vom Bundesrat für strafbar erklärt wird.
+<sup>1</sup> Das BAV ist zuständig für die Verfolgung und Beurteilung von Verstössen gegen Artikel 11.
 
-Art. 12
+<sup>2</sup> Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^21] über das Verwaltungsstrafrecht.
 
-Zuständigkeit und Verfahren
+# 4. Abschnitt: Schlussbestimmungen[^22]
 
-1 Das BAV ist zuständig für die Verfolgung und Beurteilung von Verstössen gegen
+###### Art. 12a[^23] Übergangsbestimmungen zur Änderung vom 26. September 2014
 
-Artikel 11.
-2 Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 19747 über das
+<sup>1</sup> Bei Inkrafttreten der Änderung vom 26. September 2014 bestehende Zulassungsbewilligungen bleiben nach bisherigem Recht gültig, sofern sie nicht nach neuem Recht entzogen oder widerrufen werden.
 
-Verwaltungsstrafrecht.
+<sup>2</sup>
 
-7
+Nach Inkrafttreten dieser Änderung gelten als Verkehrsleiter oder Verkehrsleiterin natürliche Personen, die:
 
-4
+- a. als Strassentransportunternehmen die Voraussetzungen nach Artikel 4 Absatz 1[^24] bisherigen Rechts erfüllen;
+- b. als leitende Person in einem Strassentransportunternehmen die Voraussetzungen nach Artikel 4 Absatz 2[^25] bisherigen Rechts erfüllen.
 
-SR 313.0
+<sup>3</sup> Strassentransportunternehmen, deren Verkehrsleiter oder Verkehrsleiterin die Voraussetzungen nach Artikel 4 Absatz 2 nicht erfüllt, müssen dem BAV innerhalb eines Jahres nach Inkrafttreten dieser Änderung eine Person melden, welche die Voraussetzungen erfüllt.
 
-Zulassung als Strassentransportunternehmen
+<sup>4</sup> Für die Güterbeförderung mit Fahrzeugen mit einem Gesamtgewicht zwischen 3,5 und 6 Tonnen ist während zwei Jahren nach Inkrafttreten dieser Änderung keine Zulassung erforderlich.
 
-744.10
+###### Art. 13 Vollzug[^26]
 
-4. Abschnitt: Schlussbestimmung, Vollzug
-Art. 13
 Der Bundesrat erlässt die Ausführungsvorschriften.
-Datum des Inkrafttretens: 1. Januar 20108
 
-8
+Datum des Inkrafttretens: 1. Januar 2010[^27]
 
-BRB vom 4. Nov. 2009 (AS 2009 5629)
-
-5
-
-744.10
-
-6
-
-Automobilunternehmen und Trolleybusunternehmen
+[^1]: Anhang 2 des BG vom 20. März 2009 über die Bahnreform 2 (AS 2009 5597).
+[^2]: SR 101
+[^3]: BBl 2005 2415
+[^4]: BBl 2007 2681
+[^5]: SR 745.1
+[^6]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^7]: SR 741.01
+[^8]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^9]: SR 0.740.72
+[^10]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^11]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^12]: SR 0.740.72
+[^13]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^14]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^15]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^16]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2014, mit Wirkung seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^17]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^18]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^19]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^20]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^21]: SR 313.0
+[^22]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^23]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^24]: AS 2009 5651
+[^25]: AS 2009 5651
+[^26]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3191; BBl 2013 7185).
+[^27]: BRB vom 4. Nov. 2009 (AS 2009 5629)
