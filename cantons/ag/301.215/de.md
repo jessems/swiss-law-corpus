@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.215"
 title: "Pflegeverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/6068/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1596"
 format: "pdf"
 ---
@@ -12,30 +12,30 @@ format: "pdf"
 301.215
 
 Pflegeverordnung (PflV)
-Vom 21. November 2012 (Stand 1. Januar 2015)
+Vom 21. November 2012 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 4 Abs. 4, 5a Abs. 3, 6 Abs. 8, 12 Abs. 3, 12c Abs. 3, 13 Abs. 4,
-14a Abs. 5, 14c Abs. 4 und 5, 19 Abs. 3 und 24 des Pflegegesetzes (PflG) vom
-26. Juni 2007 1) sowie § 2 Abs. 1 lit. a Ziff. 1 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007 2),
+gestützt auf die §§ 4 Abs. 4, 6 Abs. 8, 12 Abs. 3, 12c Abs. 3, 13 Abs. 4, 14a Abs. 5,
+14c Abs. 4 und 5, 19 Abs. 3 und 24 des Pflegegesetzes (PflG) vom 26. Juni 2007 1)
+sowie § 2 Abs. 1 lit. a Ziff. 1 des Gesetzes über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung im Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Geltungsbereich
-1
 Diese Verordnung enthält Bestimmungen
 a)
 zum Bewilligungsverfahren und zum Leistungsangebot für Leistungserbringer
-der Langzeitpflege, die nicht unter das Gesundheitsgesetz (GesG) vom 20. Januar 2009 3) fallen,
+der Langzeitpflege, die nicht unter das Gesundheitsgesetz (GesG) vom
+20. Januar 2009 3) fallen,
 b)
 zu den Abrechnungsmodalitäten und Finanzierungsgrundsätzen der ambulanten und stationären Langzeitpflege,
 c)
 zu den spezialisierten Angeboten,
 d)
 zum Mindestangebot im Bereich Krankenpflege und Hilfe zu Hause,
-e)
-zur Ausbildungsverpflichtung,
+e) * …
 f)
 zur Qualitätssicherung,
 g)
@@ -44,6 +44,7 @@ h)
 zur Datenerhebung und -veröffentlichung,
 i)
 zu Massnahmen und Gebühren.
+1
 
 1)
 2)
@@ -61,9 +62,8 @@ AGS 2012/7-36
 301.215
 § 2
 Zuständige Behörde
+Das Departement Gesundheit und Soziales (Departement) ist für den Vollzug dieser Verordnung zuständig, soweit nicht eine andere Behörde bezeichnet wird.
 1
-Das Departement Gesundheit und Soziales (Departement) ist für den Vollzug dieser
-Verordnung zuständig, soweit nicht eine andere Behörde bezeichnet wird.
 
 2. Gemeinsame Bestimmungen zum Bewilligungs- und
 Meldeverfahren
@@ -77,17 +77,18 @@ b)
 Anbietende von ambulanten oder stationären Tages- oder Nachtstrukturen mit
 Pflegeangebot.
 2
-Nicht unter die Bewilligungspflicht fällt die Betreuung und Pflege von Personen im
-Rahmen der Verwandten- und Nachbarschaftshilfe sowie der Ehegattin oder des
+Nicht unter die Bewilligungspflicht fällt die Betreuung und Pflege von Personen
+im Rahmen der Verwandten- und Nachbarschaftshilfe sowie der Ehegattin oder des
 Ehegatten, der Lebenspartnerin oder des Lebenspartners und der eingetragenen Partnerin oder des eingetragenen Partners.
 3
 Nicht unter die Bewilligungspflicht fällt weiter die Betreuung und einfache Grundpflege durch eine im Privathaushalt angestellte Person.
 § 4
 Bewilligungsgesuch
 1
-Das Gesuch ist dem Departement schriftlich zusammen mit den erforderlichen Angaben und Unterlagen einzureichen.
+Das Gesuch ist dem Departement schriftlich zusammen mit den erforderlichen
+Angaben und Unterlagen einzureichen.
 2
-Die Gesuchstellung hat immer im Einzelfall pro Standort und bewilligungspflichti gem Leistungserbringer zu erfolgen.
+Die Gesuchstellung hat immer im Einzelfall pro Standort und bewilligungspflichtigem Leistungserbringer zu erfolgen.
 § 5
 Prüfung des Bewilligungsgesuchs
 1
@@ -105,11 +106,12 @@ Fachexpertinnen und Fachexperten beizuziehen.
 3
 Der Betrieb darf erst aufgenommen werden, wenn die Bewilligung vorliegt.
 4
-Wird die Bewilligung mehr als ein Jahr nicht aktiv verwendet, muss erneut ein or dentliches Bewilligungsverfahren durchlaufen werden.
+Wird die Bewilligung mehr als ein Jahr nicht aktiv verwendet, muss erneut ein
+ordentliches Bewilligungsverfahren durchlaufen werden.
 § 6
 Meldepflicht; Änderung der Verhältnisse; Mutationen
-1
 Bewilligungsrelevante und bewilligungspflichtige Änderungen sind dem Departement umgehend schriftlich unter Beilage der erforderlichen Unterlagen zu melden.
+1
 
 2
 
@@ -149,12 +151,11 @@ bei der Planung von Um- und Neubauten unterstützt.
 3.1. Bewilligungsverfahren
 § 8
 Bewilligungsvoraussetzungen
-1
 Die Institutionsleitung (operative Führung) muss folgende Voraussetzungen erfüllen:
-a)
-abgeschlossene Ausbildung als Heimleiterin beziehungsweise Heimleiter. Personen mit einem anderen Ausbildungsportfolio können beim Departement ein
-Äquivalenzverfahren beantragen. Das Departement kann zur Beurteilung der
-Äquivalenz mit Dritten zusammenarbeiten,
+a) * abgeschlossene Ausbildung als Institutionsleiterin beziehungsweise -leiter.
+Personen mit einem anderen Ausbildungsportfolio können beim Departement
+ein Äquivalenzverfahren beantragen. Das Departement kann zur Beurteilung
+der Äquivalenz mit Dritten zusammenarbeiten,
 b)
 Führungserfahrung,
 c)
@@ -162,6 +163,7 @@ kein Vorliegen von persönlichen Hindernissen, die einer fachgerechten Führung 
 d)
 genügend Führungsressourcen. Diese sind anhand des Betriebskonzepts oder
 anderer aussagekräftiger Unterlagen nachvollziehbar auszuweisen.
+1
 
 3
 
@@ -177,8 +179,8 @@ Die Stellvertretung der Pflegedienstleitung muss über die in Absatz 2 genannte
 Ausbildung oder über einen anerkannten Abschluss als Fachfrau beziehungsweise
 Fachmann Langzeitpflege und -betreuung verfügen.
 4
-Der Stellenplan für das Fach- und Assistenzpersonal muss in Bezug auf die Stellenprozente und die beruflichen Qualifikationen auf die Betreuungs- und Pflegebedürfnisse der Bewohnerinnen und Bewohner abgestimmt sein. Das Departement erlässt
-hierzu Richtlinien, welche insbesondere einen Richtstellenplan enthalten.
+Der Stellenplan für das Fach- und Assistenzpersonal muss in Bezug auf die Stellenprozente und die beruflichen Qualifikationen auf die Betreuungs- und Pflegebedürfnisse der Bewohnerinnen und Bewohner abgestimmt sein. Das Departement
+erlässt hierzu Richtlinien, welche insbesondere einen Richtstellenplan enthalten.
 5
 Die bau-, feuer- und lebensmittelpolizeilichen Anforderungen müssen erfüllt sein.
 6
@@ -187,21 +189,23 @@ Pensenplan vorliegen.
 7
 Das Gebäude und die Ausstattung müssen derart sein, dass eine einwandfreie Pflege und Betreuung jederzeit gewährleistet ist. Die Anforderungen sind im Reglement
 über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen beschrieben
-(Anhang 1).
+(Anhang 1). *
 § 9
 Gesuch
 1
 Das Gesuch um Erteilung der Bewilligung zur Eröffnung und zum Betrieb einer
 stationären Pflegeeinrichtung muss folgende Angaben und Unterlagen enthalten:
 a)
-Betriebskonzept mit Angaben über Art und Umfang der aufzunehmenden Personengruppen, das Betreuungs- und Pflegeangebot sowie die Organisationsund Führungsstruktur,
+Betriebskonzept mit Angaben über Art und Umfang der aufzunehmenden
+Personengruppen, das Betreuungs- und Pflegeangebot sowie die Organisations- und Führungsstruktur,
 b)
 Statuten oder Stiftungsurkunde der Trägerschaft und Personalien der Mitglieder des geschäftsführenden Trägerschaftsorgans,
 c)
 Personalien, Qualifikation und Strafregisterauszug der Heimleitung und der
 Pflegedienstleitung sowie Angaben zu deren Stellvertretungen,
 d)
-Stellenplan inklusive Angaben zu Stellenprozenten und Qualifikation des Personals,
+Stellenplan inklusive Angaben zu Stellenprozenten und Qualifikation des
+Personals,
 e)
 Anzahl Plätze,
 f)
@@ -220,7 +224,8 @@ Tarife und Taxen.
 301.215
 2
 
-Bei geplanten Neu-, Um- oder Anbauten muss ein Gesuch auf Vorprüfung der Einhaltung des Reglements über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen gestellt werden. Das Departement hält das Resultat in einem verbindlichen Entscheid fest.
+Bei geplanten Neu-, Um- oder Anbauten muss ein Gesuch auf Vorprüfung der
+Einhaltung des Reglements über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen gestellt werden. Das Departement hält das Resultat in einem verbindlichen Entscheid fest.
 
 3.2. Spezialisierte Angebote gemäss § 4 Abs. 4 PflG
 § 10
@@ -244,7 +249,6 @@ In spezialisierten gerontopsychiatrischen Einrichtungen beziehungsweise Abteilun
 3.3. Pflegeheimliste
 § 13
 Voraussetzungen
-1
 Voraussetzungen für die Aufnahme einer stationären Pflegeeinrichtung auf die
 Pflegeheimliste des Kantons Aargau sind:
 a)
@@ -258,6 +262,8 @@ a)
 demographische und gesellschaftliche Entwicklung,
 b)
 Anzahl der bestehenden und geplanten Betten in stationären Pflegeeinrichtungen,
+1
+
 5
 
 301.215
@@ -275,7 +281,6 @@ Restkostenanspruch generieren.
 Für die Bedarfsberechnung und die Angebotsplanung können sich Regionalplanungsgruppen gemäss § 16 zu einer Versorgungsregion zusammenschliessen.
 § 14
 Gesuch
-1
 Das Gesuch um Aufnahme auf die Pflegeheimliste ist dem Departement schriftlich
 einzureichen und muss folgende Angaben und Unterlagen enthalten:
 a)
@@ -298,10 +303,13 @@ schriftlich zu informieren.
 Bestehen Anzeichen, dass das Projekt nicht oder nur mit erheblicher Verzögerung
 realisiert wird oder unterbleibt die Information gemäss Absatz 3, trifft das Departement geeignete Massnahmen. Insbesondere kann es die provisorische Zusicherung
 widerrufen.
+1
+
 § 15
 Zuständigkeit
 1
-Das Departement erlässt die Pflegeheimliste im Rahmen der vom Regierungsrat erstellten Pflegeheimkonzeption.
+Das Departement erlässt die Pflegeheimliste im Rahmen der vom Regierungsrat
+erstellten Pflegeheimkonzeption.
 2
 Das Departement wird damit beauftragt, dem Regierungsrat ein Mal im Jahr über
 Änderungen der Pflegeheimliste Bericht zu erstatten.
@@ -340,9 +348,10 @@ Die stationären Pflegeeinrichtungen stellen detaillierte, nach Zeitraum, Pflege
 und Positionen (Pflegetarif, Pensionstaxe, Betreuungstaxe, weitere Leistungen) gegliederte, verständliche Rechnungen aus. Die Pflegekosten sind nach den Kostenträgern Krankenversicherer, Gemeinde und anspruchsberechtigte Person aufzuteilen.
 2
 Der Pflegetarif deckt die Pflegeleistungen gemäss Art. 7 der Verordnung des EDI
-über Leistungen in der obligatorischen Krankenpflegeversicherung (KrankenpflegeLeistungsverordnung, KLV) vom 29. September 1995 1) ab. An den Pflegekosten beteiligten sich gemäss Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2) die Krankenversicherer im Rahmen von Art. 7a
-KLV, die anspruchsberechtigte Person mit der Patientenbeteiligung (§ 14a Abs. 1
-PflG) und die zuständige Gemeinde im Rahmen der Restkosten.
+über Leistungen in der obligatorischen Krankenpflegeversicherung (KrankenpflegeLeistungsverordnung, KLV) vom 29. September 1995 1) ab. An den Pflegekosten
+beteiligten sich gemäss Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 2) die Krankenversicherer im Rahmen von
+Art. 7a KLV, die anspruchsberechtigte Person mit der Patientenbeteiligung (§ 14a
+Abs. 1 PflG) und die zuständige Gemeinde im Rahmen der Restkosten.
 3
 Die Pensionstaxe beinhaltet Hotellerieleistungen mit Vollpension.
 4
@@ -365,32 +374,35 @@ SR 832.10
 301.215
 6
 
-Die Leistungserbringer sind verpflichtet, der Clearingstelle monatlich bis Mitte des
-jeweils folgenden Monats eine Abrechnung für alle Bewohnerinnen und Bewohner
-gemäss den Vorgaben des Departements einzureichen.
+Die Leistungserbringer sind verpflichtet, der Clearingstelle monatlich bis zum
+Ende des jeweils folgenden Monats eine Abrechnung für alle Bewohnerinnen und
+Bewohner gemäss den Vorgaben des Departements einzureichen. Verspätete Abrechnungen sind zu begründen. *
 7
 Pensions- und Betreuungstaxe sowie weitere zusätzliche, branchenunübliche Leistungen, insbesondere im Komfort- und Wellnessbereich, können der anspruchsberechtigten Person in Rechnung gestellt werden.
 § 20
 Rechnungslegung
+Die stationären Leistungserbringer führen eine Leistungserfassung sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Rechnungslegung sind die Handbücher «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime 2011» sowie «Anlagebuchhaltung für
+Alters- und Pflegeheime» von Curaviva, H+ die Spitäler der Schweiz und SenéSuisse massgebend. Bei Bedarf kann das Departement konkretisierende Erläuterungen
+dazu erlassen.
 1
-Die stationären Leistungserbringer führen eine Leistungserfassung sowie eine
-Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger
-umfasst. Für die Rechnungslegung sind die Handbücher «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime 2011» sowie «Anlagebuchhaltung für Alters- und Pflegeheime» von Curaviva, H+ die Spitäler der Schweiz und SenéSuisse
-massgebend. Bei Bedarf kann das Departement konkretisierende Erläuterungen dazu
-erlassen.
+
 § 21
 Revision
+Die Leistungserbringer können vom Departement verpflichtet werden, die Revision auf die Kostenrechnung und die Frage nach der Kostenbasierung der Taxen auszuweiten.
+
 1
-Die Leistungserbringer können vom Departement verpflichtet werden, die Revision
-auf die Kostenrechnung und die Frage nach der Kostenbasierung der Taxen auszuweiten.
 
 3.6. Ausrichtung Restkosten; zuständige Gemeinde
 § 22
 Grundsatz
 1
-Zuständig für die Übernahme der Restkosten ist diejenige Gemeinde, in der die anspruchsberechtigte Person vor dem Eintritt in die Pflegeeinrichtung Wohnsitz hatte.
+Zuständig für die Übernahme der Restkosten ist diejenige Gemeinde, in der die
+anspruchsberechtigte Person vor dem Eintritt in die Pflegeeinrichtung Wohnsitz
+hatte.
 2
-Gleiches gilt, wenn die anspruchsberechtigte Person eine der Pflegeeinrichtung angegliederte Einrichtung mit dem Angebot betreutes Wohnen wählt und die PflegeDienstleistungen der Pflegeeinrichtung von Anfang an in Anspruch nimmt. Die damit begründete Zuständigkeit bleibt auch bei einem späteren Übertritt in die Pflegeeinrichtung erhalten.
+Gleiches gilt, wenn die anspruchsberechtigte Person eine der Pflegeeinrichtung
+angegliederte Einrichtung mit dem Angebot betreutes Wohnen wählt und die PflegeDienstleistungen der Pflegeeinrichtung von Anfang an in Anspruch nimmt. Die
+damit begründete Zuständigkeit bleibt auch bei einem späteren Übertritt in die Pflegeeinrichtung erhalten.
 § 23
 Anwendungsbereich
 1
@@ -405,8 +417,8 @@ der Pflegeeinrichtung im Kanton Aargau befinden.
 4.1. Bewilligungsverfahren
 § 24
 Bewilligungsvoraussetzungen
-1
-Stationäre Pflegeeinrichtungen mit integriertem Angebot Tages- oder Nachtstrukturen (stationäre Tages- oder Nachtstrukturen) haben folgende Voraussetzungen zu erfüllen:
+Stationäre Pflegeeinrichtungen mit integriertem Angebot Tages- oder Nachtstrukturen (stationäre Tages- oder Nachtstrukturen) haben folgende Voraussetzungen zu
+erfüllen:
 a)
 Vorliegen einer Bewilligung als stationäre Pflegeeinrichtung,
 b) * die Gesamtverantwortung obliegt einer Fachperson, welche über eine abgeschlossene und vom Bundesamt für Berufsbildung und Technologie (BBT),
@@ -414,35 +426,34 @@ vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) oder
 vom Schweizerischen Roten Kreuz anerkannte Diplom-Ausbildung in Pflege
 verfügt. Sie oder eine adäquate Vertretung müssen vor Ort sein,
 c)
-die Stellenprozente und die berufliche Qualifikationen des Fach- und
-Assistenzpersonals müssen auf den Betreuungs- und Pflegebedarf der anspruchsberechtigten Personen abgestimmt sein.
+die Stellenprozente und die berufliche Qualifikationen des Fach- und Assistenzpersonals müssen auf den Betreuungs- und Pflegebedarf der anspruchsberechtigten Personen abgestimmt sein.
 2
 Ambulante Pflegeeinrichtungen mit Angebot Tages- oder Nachtstrukturen (ambulante Tages- oder Nachtstrukturen) haben die folgenden Voraussetzungen zu erfüllen:
-a) * die Leitung muss über eine abgeschlossene und vom Bundesamt für Berufsbildung und Technologie (BBT), vom Staatssekretariat für Bildung, Forschung
-und Innovation (SBFI) oder vom Schweizerischen Roten Kreuz anerkannte
-Diplom-Ausbildung in Pflege und über eine mindestens zweijährige praktische Berufserfahrung verfügen. Es dürfen keine persönlichen Hindernisse vorliegen, die einer fachgerechten Führung der Einrichtung entgegenstehen. Sie
-oder eine adäquate Vertretung müssen vor Ort sein,
+a) * die Leitung muss über eine abgeschlossene und vom Bundesamt für Berufsbildung und Technologie (BBT), vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI) oder vom Schweizerischen Roten Kreuz anerkannte Diplom-Ausbildung in Pflege und über eine mindestens zweijährige
+praktische Berufserfahrung verfügen. Es dürfen keine persönlichen Hindernisse vorliegen, die einer fachgerechten Führung der Einrichtung entgegenstehen.
+Sie oder eine adäquate Vertretung müssen vor Ort sein,
 b)
 die Stellvertretung der Leitung muss über die in Litera a genannte Ausbildung
 verfügen,
 c)
-die Stellenprozente und die beruflichen Qualifikationen des Fach- und
-Assistenzpersonals müssen auf den Betreuungs- und Pflegebedarf der anspruchsberechtigten Personen abgestimmt sein,
+die Stellenprozente und die beruflichen Qualifikationen des Fach- und Assistenzpersonals müssen auf den Betreuungs- und Pflegebedarf der anspruchsberechtigten Personen abgestimmt sein,
 d)
 das Reglement über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen (Anhang 1) muss eingehalten sein,
 e)
-die bau, feuer- und lebensmittelpolizeilichen Anforderungen müssen erfüllt
+die bau-, feuer- und lebensmittelpolizeilichen Anforderungen müssen erfüllt
 sein.
+1
+
+9
+
+301.215
+
 § 25
 Gesuch
-1
 Das Gesuch stationärer Pflegeeinrichtungen um Erteilung der Bewilligung muss
 folgende Angaben und Unterlagen enthalten:
 a)
 Personalien und Qualifikation der Pflegefachperson, welcher die Gesamtverantwortung obliegt sowie Angaben zu deren Stellvertretung,
-9
-
-301.215
 b)
 Angaben zu Stellenprozenten und Qualifikation des Personals,
 c)
@@ -450,7 +461,8 @@ Anzahl der Tages- oder Nachtplätze.
 2
 Das Gesuch ambulanter Einrichtungen um Erteilung der Bewilligung muss folgende Angaben und Unterlagen enthalten:
 a)
-Betriebskonzept mit Angaben über Art und Umfang der aufzunehmenden Personengruppen, das Betreuungs- und Pflegeangebot sowie die Organisationsund Führungsstruktur,
+Betriebskonzept mit Angaben über Art und Umfang der aufzunehmenden
+Personengruppen, das Betreuungs- und Pflegeangebot sowie die Organisations- und Führungsstruktur,
 b)
 Statuten oder Stiftungsurkunde der Trägerschaft und Personalien der Mitglieder des geschäftsführenden Trägerschaftsorgans,
 c)
@@ -468,7 +480,9 @@ Angaben zur Pflege- und Betreuungsqualität,
 i)
 Tarife und Taxen.
 3
-Bei geplanten Neu-, Um- oder Anbauten muss ein Gesuch auf Vorprüfung der Einhaltung des Reglements über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen gestellt werden. Das Departement hält das Resultat in einem verbindlichen Entscheid fest.
+Bei geplanten Neu-, Um- oder Anbauten muss ein Gesuch auf Vorprüfung der
+Einhaltung des Reglements über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen gestellt werden. Das Departement hält das Resultat in einem verbindlichen Entscheid fest.
+1
 
 4.2. Finanzierung und Controlling
 § 26
@@ -477,25 +491,26 @@ Rechnungslegung und -stellung, Revision
 Es gelten die Regelungen für stationäre Pflegeeinrichtungen gemäss den §§ 19 ff.
 § 27
 Zahlungsverkehr
-1
 Die Restkosten gemäss der kantonalen Tarifordnung in Anhang 2 werden den Leistungserbringern auf Rechnung hin direkt von der kantonalen Clearingstelle vergütet,
 die diese ihrerseits der zuständigen Gemeinde weiterverrechnet (Forderungsabtretung).
-2
-Die Leistungserbringer sind verpflichtet, der Clearingstelle die monatliche Abrechnung der Restkosten bis Mitte des jeweils folgenden Monats gemäss den Vorgaben
-des Departements einzureichen.
+
+1
 
 10
 
 301.215
+2
+
+Die Leistungserbringer sind verpflichtet, der Clearingstelle die monatliche Abrechnung der Restkosten bis zum Ende des jeweils folgenden Monats gemäss den
+Vorgaben des Departements einzureichen. Verspätete Abrechnungen sind zu begründen. *
+
 5. Krankenpflege und Hilfe zu Hause
 5.1. Leistungsumfang
 § 28
 Grundsätze
-1
-Die Gemeinden richten das Angebot im Bereich Krankenpflege und Hilfe zu Hause
-darauf aus, Personen aller Altersgruppen, die Hilfe und/oder Pflege benötigen, das
-Verbleiben zu Hause zu ermöglichen, solange es für sie und ihr persönliches Umfeld
-realisierbar und ihre Sicherheit gewährleistet ist.
+Die Gemeinden richten das Angebot im Bereich Krankenpflege und Hilfe zu Hause darauf aus, Personen aller Altersgruppen, die Hilfe und/oder Pflege benötigen,
+das Verbleiben zu Hause zu ermöglichen, solange es für sie und ihr persönliches
+Umfeld realisierbar und ihre Sicherheit gewährleistet ist.
 2
 Das Angebot orientiert sich am Bedarf und umfasst sowohl Langzeit- als auch
 Akutsituationen.
@@ -505,9 +520,10 @@ Das Angebot muss im Weiteren spezialisierte Pflegeangebote in den Bereichen Kind
 Schliessen Leistungserbringer mit Leistungsvereinbarung gemäss § 12 Abs. 1 lit. a
 und c PflG mit Organisationen für spezialisierte Pflegeangebote Leistungsvereinbarungen ab, gelten die entsprechenden Organisationen als Leistungserbringer mit
 Leistungsvereinbarung gemäss § 12b PflG.
+1
+
 § 29
 Inhaltliches Mindestangebot
-1
 Das Mindestangebot im Bereich Hilfe zu Hause umfasst
 a)
 Hilfe und Unterstützung im Haushalt (hauswirtschaftliche Leistungen),
@@ -524,7 +540,14 @@ b)
 Unterstützung in der Behandlung und im Umgang mit Auswirkungen von
 Krankheiten und deren Therapien,
 c)
-Beratung und Begleitung pflegender Angehöriger sowie Koordination der notwendigen Leistungen.
+Beratung und Begleitung pflegender Angehöriger sowie Koordination der
+notwendigen Leistungen.
+1
+
+11
+
+301.215
+
 § 30
 Zeitliches Mindestangebot
 1
@@ -532,17 +555,13 @@ Leistungen der Hilfe zu Hause sind tagsüber anzubieten
 a)
 von Montag bis Freitag,
 b)
-am Wochenende, soweit dies zur Entlastung des betreuenden Umfelds erfor derlich ist.
+am Wochenende, soweit dies zur Entlastung des betreuenden Umfelds erforderlich ist.
 2
 Leistungen der Krankenpflege zu Hause sind anzubieten
 a)
 tagsüber während mindestens 12 Stunden an allen Wochentagen,
 b)
 abends und nachts ausschliesslich bei bestehenden Betreuungsverhältnissen.
-
-11
-
-301.215
 § 31
 Gemeinwirtschaftliche Leistungen
 1
@@ -558,24 +577,29 @@ stationären Einrichtung.
 5.2. Finanzierung und Controlling
 § 32
 Patientenbeteiligung
-1
 Die anspruchsberechtigte Person hat sich an den Kosten der Pflege zu Hause im
 Umfang von 20 % pro rata temporis pro Leistungsart gemäss Art. 7a Abs. 1 lit. a–c
 KLV zu beteiligen, jedoch maximal mit Fr. 15.95 pro Tag.
 2
 Sind bei der anspruchsberechtigten Person mehrere Leistungserbringer im Einsatz,
 haben sich diese untereinander abzusprechen, damit die Patientenbeteiligung nicht
-mehrfach erhoben wird.
+mehrfach erhoben wird. Können sich die Leistungserbringer nicht einigen, haben
+Leistungserbringer ohne Leistungsvereinbarung bei der Erhebung der Patientenbeteiligung Vorrang. *
+1
+
 § 33
 Rechnungslegung
-1
 Die ambulanten Leistungserbringer führen eine Leistungserfassung sowie eine
 Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger
 umfasst. Für die Rechnungslegung ist das Finanzmanual 2011 des Spitex Verbands
 Schweiz massgebend. Bei Bedarf kann das Departement konkretisierende Erläuterungen dazu erlassen.
+1
+
+12
+
+301.215
 § 34
 Zahlungsverkehr für Leistungserbringer ohne Leistungsvereinbarung
-1
 Die Restkosten gemäss der kantonalen Tarifordnung in Anhang 3 werden den Leistungserbringern auf Rechnung hin direkt von der kantonalen Clearingstelle vergütet,
 welche diese ihrerseits der zuständigen Gemeinde weiterverrechnet (Forderungsabtretung).
 2
@@ -587,33 +611,60 @@ c) * Leistungserbringung durch selbständig tätige Pflegefachpersonen.
 2bis
 Das Departement nimmt die Zuordnung in die Tarifkategorien gemäss Absatz
 2 lit. a und b vor. *
-12
-
-301.215
+2ter
+Die Regelung gemäss Absatz 1 gilt auch für Leistungserbringer für spezialisierte
+Pflegeleistungen gemäss § 28 Abs. 3. *
 3
+Die Leistungserbringer sind verpflichtet, der Clearingstelle die monatliche Abrechnung der Restkosten bis zum Ende des jeweils folgenden Monats gemäss den
+Vorgaben des Departements einzureichen. Verspätete Abrechnungen sind zu begründen. *
+1
 
-Die Leistungserbringer sind verpflichtet, der Clearingstelle die monatliche Abrechnung der Restkosten bis Mitte des jeweils folgenden Monats gemäss den Vorgaben
-des Departements einzureichen.
 § 35
 Rechnungsstellung für Leistungserbringer ohne Leistungsvereinbarung
 1
 Die Leistungserbringer stellen detaillierte, nach Kostenträgern sowie Leistungskategorien und Zeiteinheiten gemäss Art. 7a Abs. 1 und 2 KLV gegliederte, verständliche Rechnungen aus.
 
-6. Ausbildung
-§ 36
-
-Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe gemäss
-§ 5a PflG
+5bis Akut- und Übergangspflege *
+§ 35a * Zulassungsvoraussetzungen
 1
-Für die Sicherstellung genügender Ausbildungsplätze für nicht-universitäre Gesundheitsberufe müssen stationäre Pflegeeinrichtungen, ambulante Pflegeeinrichtungen mit Angebot Tages- oder Nachtstrukturen und Organisationen der Hilfe und
-Pflege zu Hause den Nachweis der Ausbildung oder des entsprechenden Einkaufs einer angemessenen Zahl von Gesundheitsfachpersonen erbringen. Die Anforderungen
-ergeben sich aus Anhang 1 der Spitalverordnung (SpiV) vom 2. November 2011 1).
+Leistungen der Akut- und Übergangspflege dürfen abgerechnet werden von
+a)
+stationären Pflegeeinrichtungen gemäss Art. 39 Abs. 3 KVG,
+b)
+Organisationen der Krankenpflege und Hilfe zu Hause gemäss Art. 51 der
+Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995 1),
+c)
+selbstständigen Pflegefachpersonen gemäss Art. 49 KVV.
 2
-Das Department ist verantwortlich für die Umsetzung des Reglements und sorgt für
-eine standardisierte Auswertung der Daten. Mit der Auswertung kann es Dritte be auftragen.
-3
-Den Leistungserbringern wird in geeigneter Form Kenntnis von der Auswertung
-gegeben.
+Es muss ein Konzept bestehen, das namentlich Angaben macht
+a)
+zur Zusammenarbeit mit beteiligten Fachpersonen und zum Zugang zu Spezialhilfsmitteln,
+b)
+zu den Stellenprozenten und zur beruflichen Qualifikation des Fachpersonals,
+c)
+zum Notfall- und Verfügbarkeitsmanagement.
+
+1)
+
+SR 832.102
+
+13
+
+301.215
+§ 35b * Tarifverfahren
+Die Bestimmungen zum Tarifverfahren für Spitäler und Kliniken gemäss Spitalverordnung (SpiV) vom 2. November 2011 1) kommen analog zu Anwendung.
+1
+
+§ 35c * Rechnungslegung und Rechnungsstellung
+Für die Rechnungslegung gelten die Regelungen der entsprechenden Leistungserbringer.
+2
+Die Leistungserbringer stellen detaillierte, nach Kostenträgern gegliederte, verständliche Rechnungen aus.
+1
+
+6. … *
+§ 36 *
+
+…
 
 7. Qualität
 § 37
@@ -623,35 +674,41 @@ Das Departement setzt für die Sicherstellung der Qualitäts- und Leistungsfähi
 im ambulanten und im stationären Bereich eine aus Vertretungen des Kantons und
 der Leistungserbringer paritätisch zusammengesetzte Steuerungsgruppe ein.
 2
-Die Leistungserbringer der ambulanten und stationären Langzeitpflege sind verpflichtet, dem Departement jährlich ein gemäss den Vorgaben der Steuerungsgruppe
-Qualität erstelltes Qualitäts-Reporting einzureichen.
+Die Leistungserbringer der ambulanten und stationären Langzeitpflege reichen
+dem Departement jährlich ein Qualitäts-Reporting gemäss dessen Vorgaben ein. Das
+Departement kann Dritte mit der Erhebung beauftragen. *
 3
-Die Leistungserbringer sind verpflichtet, sich auf ihre Kosten und gemäss den Vorgaben der Steuerungsgruppe extern auditieren zu lassen.
+Die Leistungserbringer sind verpflichtet, sich auf ihre Kosten und gemäss den
+Vorgaben der Steuerungsgruppe extern auditieren zu lassen.
 4
-Das Departement sorgt für eine standardisierte Auswertung des Qualitäts-Reportings und der Audits. Es kann damit Dritte beauftragen.
-1)
-
-SAR 331.212
-
-13
-
-301.215
+Das Departement sorgt für eine standardisierte Auswertung des QualitätsReportings und der Audits. Es kann damit Dritte beauftragen. Die Leistungserbringer können an den Kosten der Auswertung beteiligt werden. *
 5
-
 Den Leistungserbringern wird in geeigneter Form Kenntnis von der Auswertung
 gegeben.
 
 8. Verschiedene Gremien
 § 38
 Gemeindegremium gemäss § 14c Abs. 5 PflG
-1
 Das Gemeindegremium setzt sich aus je einem Vertreter aus den Verbänden der
 Gemeindeammänner, der Gemeindeschreiber und der Leiter Finanzen zusammen.
+
+1
+
+1)
+
+14
+
+SAR 331.212
+
+301.215
 2
+
 Es prüft im Rahmen einer Revision insbesondere die Geschäftsführung der Clearingstelle, die Abrechnungen zwischen Leistungserbringern und den Gemeinden und
 den verrechneten Aufwand der Clearingstelle gegenüber den Gemeinden.
 3
-Das Gemeindegremium kann einen Dritten mit der Revision der Clearingstelle beauftragen. In diesem Fall hat es die Revisorin beziehungsweise den Revisor zu instruieren und den Revisionsbericht abzunehmen.
+Das Gemeindegremium kann einen Dritten mit der Revision der Clearingstelle
+beauftragen. In diesem Fall hat es die Revisorin beziehungsweise den Revisor zu
+instruieren und den Revisionsbericht abzunehmen.
 4
 Die Revision erfolgt jährlich im ersten Quartal des Folgejahres.
 § 39
@@ -662,15 +719,14 @@ Das Forum für Altersfragen umfasst maximal 20 Mitglieder.
 Die Mitglieder werden vom Departement berufen.
 3
 Bei der Zusammensetzung ist eine ausgewogene Vertretung der Interessengruppen
-(wie zum Beispiel Seniorenorganisationen, Institutionen der Langzeitpflege,
-Gemeinden, Verwaltung und Politik) und der Regionen zu gewährleisten.
+(wie zum Beispiel Seniorenorganisationen, Institutionen der Langzeitpflege, Gemeinden, Verwaltung und Politik) und der Regionen zu gewährleisten.
 
 9. Besondere Bestimmungen
 § 40
 Datenerhebung
 1
-Die ambulanten und stationären Leistungserbringer sind verpflichtet, dem Departement bis Ende Mai des dem Geschäftsjahr folgenden Jahres die folgenden Daten
-einzureichen
+Die ambulanten und stationären Leistungserbringer sind verpflichtet, dem Departement bis Ende März des dem Geschäftsjahr folgenden Jahres die folgenden Daten
+einzureichen *
 a)
 die Leistungsdaten gemäss Art. 22a KVG, soweit diese nicht direkt von den
 eidgenössischen oder kantonalen statistischen Ämtern erhältlich sind,
@@ -680,48 +736,50 @@ eine standardisierte Auswertung der Kostenrechnungen. Es kann Dritte damit
 beauftragen.
 2
 Die stationären Leistungserbringer sind zudem verpflichtet, dem Departement
-a)
-bis Ende Oktober die Betreuungs- und Pensionstaxen sowie die Taxen der
-Nebenleistung bekannt zu geben, die für das folgende Jahr gelten sollen,
+a) * bis Ende November die Betreuungs- und Pensionstaxen, die Taxen der Nebenleistung und die Anzahl Ferienbetten bekannt zu geben, die für das folgende
+Jahr gelten sollen,
 b)
 nach einer erweiterten Revision gemäss § 21 den internen Revisionsbericht
 einzureichen.
-
-14
-
-301.215
 3
-
 Das Departement kann weitere Informationen und Daten einholen, soweit diese zur
 Erfüllung seiner Aufgaben notwendig sind. Diese Daten dürfen ausschliesslich zur
 Erfüllung dieser Aufgaben verwendet werden.
+
+15
+
+301.215
+
 § 41
 Veröffentlichung von Listen und Daten
-1
-Das Departement veröffentlicht die nach Leistungsaufträgen in Kategorien geglie derte Pflegeheimliste sowie Listen mit den zugelassenen Anbietern von Akut- und
-Übergangspflege sowie von Tages- oder Nachtstrukturen oder macht diese auf andere Weise zugänglich.
+Das Departement veröffentlicht *
+a) * die nach Leistungsaufträgen in Kategorien gegliederte Pflegeheimliste,
+b) * Listen mit den zugelassenen Anbietern von Akut- und Übergangspflege und
+von Tages- oder Nachtstrukturen,
+c) * Listen mit den zugelassenen Anbietern der ambulanten Krankenpflege,
+d) * eine Liste mit den Ferienbetten, die in den einzelnen stationären Pflegeeinrichtungen zur Verfügung stehen.
+1bis
+Anstelle einer Veröffentlichung kann das Departement die Listen auch auf andere Weise zugänglich machen. *
 2
-Es sorgt für die Veröffentlichung von Tarifen und Taxen und stellt diese so dar, dass
-ein Vergleich zwischen den Leistungserbringern möglich ist. Es kann gegenüber den
-Leistungserbringern Standards, Indikatoren und Kriterien für die Benchmark-Vergleiche vorgeben.
+Es sorgt für die Veröffentlichung von Tarifen und Taxen und stellt diese so dar,
+dass ein Vergleich zwischen den Leistungserbringern möglich ist. Es kann gegenüber den Leistungserbringern Standards, Indikatoren und Kriterien für die Benchmark-Vergleiche vorgeben.
 3
-Es teilt den betroffenen Leistungserbringern Vorgaben, Reglemente und Richtlinien
-sowie allfällige Änderungen rechtzeitig in geeigneter Form mit.
+Das Departement teilt den betroffenen Leistungserbringern Vorgaben und Richtlinien sowie allfällige Änderungen rechtzeitig in geeigneter Form mit. *
 4
 Es stellt den Gemeinden die für deren Aufgabenerfüllung erforderlichen Daten in
-geeigneter Form zur Verfügung. Vorbehalten bleiben die in Leistungsvereinbarungen
-getroffenen Abmachungen über die Auskunftspflicht der Leistungserbringer gegenüber den Gemeinden.
+geeigneter Form zur Verfügung. Vorbehalten bleiben die in Leistungsvereinbarungen getroffenen Abmachungen über die Auskunftspflicht der Leistungserbringer
+gegenüber den Gemeinden.
+1
+
 § 42
 Anerkannte Tagestaxen gemäss § 2 Abs. 1 lit. a Ziff. 1 ELG-AG
-1
 Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben (in
 Heimen oder Spitälern lebende Personen), wird gemäss § 2 Abs.1 lit. a Ziff. 1 ELGAG als Ausgabe eine Tagestaxe von maximal Fr. 160.– anerkannt.
 2
 Personen, bei denen der anrechenbare Betrag gemäss Absatz 1 zur Begleichung der
 Kosten für Pension und Betreuung nicht ausreicht und deshalb eine Sozialhilfeabhängigkeit droht, können bei der Wohnsitzgemeinde einen begründeten Antrag auf
 Anerkennung einer Tagestaxe von maximal Fr. 200.– stellen. Der geprüfte Antrag
-und die entsprechend ermittelte Tagestaxe werden an die SVA Aargau weitergeleitet.
-Die Wohnsitzgemeinde kann auch von sich einen Antrag auf Erhöhung der aner kannten Tagestaxe stellen. Nach Gutheissung des Antrags durch die SVA erfolgt die
+und die entsprechend ermittelte Tagestaxe werden an die SVA Aargau weitergeleitet. Die Wohnsitzgemeinde kann auch von sich einen Antrag auf Erhöhung der anerkannten Tagestaxe stellen. Nach Gutheissung des Antrags durch die SVA erfolgt die
 Anpassung der Tagestaxe im Folgemonat. Sie gilt für mindestens 12 Monate.
 3
 Relevant bei der Prüfung des Antrags gemäss Absatz 2 sind namentlich:
@@ -731,6 +789,11 @@ b)
 das aktuelle Pflegeangebot,
 c)
 das Betreutenwohl.
+1
+
+16
+
+301.215
 § 43
 Massnahmen
 1
@@ -739,37 +802,28 @@ a)
 Beschwerung der Bewilligung mit Auflagen oder Bedingungen,
 b)
 Aufnahmestopp,
-15
-
-301.215
 c)
-d)
-e)
-f)
-g)
-
 die Untersagung der Benutzung von Räumlichkeiten,
+d)
 Sistierung, Befristung oder Entzug der Bewilligung,
+e)
 Betriebsschliessung,
+f)
 Zahlungsaufschub bei Verweigerung der Bekanntgabe der Kostenrechnungen;
 die vorübergehend ungedeckten Kosten dürfen nicht der anspruchsberechtigten Person verrechnet werden,
+g)
 Auditierung bei Verweigerung der Einreichung des Qualitäts-Reportings.
+§ 44 *
 
-§ 44
-Gebühren
-1
-Für die Amtshandlungen des Departements bei der Ausübung der Aufsichts-,
-Kontroll- und Vollstreckungsfunktionen können der Adressatin oder dem Adressaten
-der Verfügung Gebühren in der Höhe von Fr. 50.– bis Fr. 5‘000.–, bei ausserordentlich hohem Aufwand bis Fr. 30‘000.–, auferlegt werden.
+…
 
 10. Übergangs- und Schlussbestimmungen
 § 45
 Übergangsrecht
-1
 Die vor Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben grundsätzlich gültig.
 2
-Für die vor dem 1. Januar 2013 bewilligten Heimleitungen sind § 8 Abs. 1 lit. a–c
-nicht anwendbar. Bei einem späteren Wechsel der Leitung müssen die Voraussetzungen gemäss § 8 Abs. 1 lit. a–c jedoch vollständig erfüllt sein.
+Für die vor dem 1. Januar 2013 bewilligten Institutionsleitungen sind § 8 Abs. 1 lit.
+a–c nicht anwendbar. Bei einem späteren Wechsel der Leitung müssen die Voraussetzungen gemäss § 8 Abs. 1 lit. a–c jedoch vollständig erfüllt sein. *
 3
 Bei bestehenden bewilligten stationären Pflegeeinrichtungen gilt für die Erfüllung
 der Voraussetzungen gemäss § 8 Abs. 1 lit. d eine Übergangsfrist von einem Jahr ab
@@ -780,28 +834,32 @@ nicht anwendbar. Bei einem späteren Wechsel der Pflegedienstleitung müssen die
 Voraussetzungen gemäss § 8 Abs. 2 jedoch vollständig erfüllt sein
 5
 Für bestehende Einrichtungen, die im Zeitpunkt des Inkrafttretens dieser Verordnung entweder über eine Bewilligung verfügen oder bereits ein Bewilligungsgesuch
-eingereicht haben, gilt für die Erfüllung des Reglements über die bauliche und
-betriebliche Infrastruktur in Pflegeeinrichtungen eine Übergangsfrist von fünf
-Jahren.
+eingereicht haben, gilt für die Erfüllung des Reglements über die bauliche und betriebliche Infrastruktur in Pflegeeinrichtungen eine Übergangsfrist von fünf Jahren.
 6
 Stationäre Pflegeeinrichtungen, die im Zeitpunkt des Inkrafttretens dieser Verordnung über eine Bewilligung gemäss Gesetz über die öffentliche Sozialhilfe und die
 soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2011 1)
 verfügen, haben innert Jahresfrist beim Departement um eine Bewilligung gemäss
-Pflegegesetz beziehungsweise nach dieser Verordnung nachzusuchen. Absatz 5 gilt
-auch für diese Institutionen.
+Pflegegesetz beziehungsweise gemäss dieser Verordnung nachzusuchen. Absatz 5
+gilt auch für diese Institutionen.
+*
+1
 
 1)
 
-16
-
 SAR 851.200
+
+17
 
 301.215
 7
 
-Per 1. Januar 2013 gelten für alle Leistungserbringer die Pflegetarife gemäss Art.
-7a KLV mit Ausnahme der Organisation der Krankenpflege und Hilfe zu Hause mit
-räumlich begrenzter Leistungserbringung. Hier kommt ein reduzierter KLV-Tarif gemäss Tarifordnung in Anhang 3 zur Anwendung.
+Per 1. Januar 2013 gelten für alle Leistungserbringer die Pflegetarife gemäss
+Art. 7a KLV mit Ausnahme der Organisation der Krankenpflege und Hilfe zu Hause
+mit räumlich begrenzter Leistungserbringung. Hier kommt ein reduzierter KLVTarif gemäss Tarifordnung in Anhang 3 zur Anwendung.
+§ 45a * Übergangsrecht zur Änderung vom 4. November 2015
+1
+Der kantonale Anteil zur Vergütung der Akut- und Übergangspflege für das Jahr
+2016 beträgt 55%.
 § 46
 Inkrafttreten
 1
@@ -815,7 +873,7 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-17
+18
 
 301.215
 
@@ -831,8 +889,38 @@ Beschluss
 06.11.2013
 06.11.2013
 10.09.2014
-
-18
+12.08.2015
+12.08.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 
 Inkrafttreten
 01.01.2014
@@ -845,6 +933,38 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 8 Abs. 2
@@ -857,6 +977,38 @@ Element
 Anhang 2
 Anhang 3
 Anhang 2
+Anhang 2
+Anhang 3
+Ingress
+§ 1 Abs. 1, lit. e)
+Titel 6.
+§ 36
+§ 8 Abs. 1, lit. a)
+§ 8 Abs. 7
+§ 19 Abs. 6
+§ 27 Abs. 2
+§ 32 Abs. 2
+§ 34 Abs. 2ter
+§ 34 Abs. 3
+Titel 5bis
+§ 35a
+§ 35b
+§ 35c
+§ 37 Abs. 2
+§ 37 Abs. 4
+§ 40 Abs. 1
+§ 40 Abs. 2, lit. a)
+§ 41 Abs. 1
+§ 41 Abs. 1, lit. a)
+§ 41 Abs. 1, lit. b)
+§ 41 Abs. 1, lit. c)
+§ 41 Abs. 1, lit. d)
+§ 41 Abs. 1bis
+§ 41 Abs. 3
+§ 44
+§ 45 Abs. 2
+§ 45 Abs. 6
+§ 45a
 
 Änderung
 geändert
@@ -869,6 +1021,38 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2013/7-24
@@ -881,47 +1065,186 @@ AGS 2013/7-24
 AGS 2013/7-24
 AGS 2013/7-24
 AGS 2014/5-7
+AGS 2015/5-3
+AGS 2015/5-3
+AGS 2015/6-19
+AGS 2015/6-19
+AGS 2015/6-19
+AGS 2015/6-19
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+
+19
 
 301.215
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
+§ 1 Abs. 1, lit. e)
+§ 8 Abs. 1, lit. a)
 § 8 Abs. 2
+§ 8 Abs. 7
+§ 19 Abs. 6
 § 24 Abs. 1, lit. b)
 § 24 Abs. 2, lit. a)
+§ 27 Abs. 2
+§ 32 Abs. 2
 § 34 Abs. 2, lit. a)
 § 34 Abs. 2, lit. b)
 § 34 Abs. 2, lit. c)
 § 34 Abs. 2bis
+§ 34 Abs. 2ter
+§ 34 Abs. 3
+Titel 5bis
+§ 35a
+§ 35b
+§ 35c
+Titel 6.
+§ 36
+§ 37 Abs. 2
+§ 37 Abs. 4
+§ 40 Abs. 1
+§ 40 Abs. 2, lit. a)
+§ 41 Abs. 1
+§ 41 Abs. 1, lit. a)
+§ 41 Abs. 1, lit. b)
+§ 41 Abs. 1, lit. c)
+§ 41 Abs. 1, lit. d)
+§ 41 Abs. 1bis
+§ 41 Abs. 3
+§ 44
+§ 45 Abs. 2
+§ 45 Abs. 6
+§ 45a
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 3
+Anhang 3
+
+20
 
 Beschluss
+28.10.2015
+28.10.2015
+04.11.2015
+06.11.2013
+04.11.2015
+04.11.2015
+06.11.2013
+06.11.2013
+04.11.2015
+04.11.2015
 06.11.2013
 06.11.2013
 06.11.2013
 06.11.2013
-06.11.2013
-06.11.2013
-06.11.2013
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+28.10.2015
+28.10.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
+04.11.2015
 06.11.2013
 10.09.2014
+12.08.2015
 06.11.2013
+12.08.2015
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2016
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2014
 01.01.2015
+01.01.2016
 01.01.2014
+01.01.2016
 
 Änderung
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -929,23 +1252,78 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2015/6-19
+AGS 2015/6-19
+AGS 2015/6-21
+AGS 2013/7-24
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2013/7-24
+AGS 2013/7-24
+AGS 2015/6-21
+AGS 2015/6-21
 AGS 2013/7-24
 AGS 2013/7-24
 AGS 2013/7-24
 AGS 2013/7-24
-AGS 2013/7-24
-AGS 2013/7-24
-AGS 2013/7-24
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-19
+AGS 2015/6-19
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
+AGS 2015/6-21
 AGS 2013/7-24
 AGS 2014/5-7
+AGS 2015/5-3
 AGS 2013/7-24
-
-19
+AGS 2015/5-3
 
 301.215
 
@@ -1572,24 +1950,26 @@ Aarau, 21. November 2012
 Departement Gesundheit und Soziales
 Abteilung Gesundheitsversorgung
 
-SAR 301.215
+301.215
 
-ANHANG 2 1
+1
+
+ANHANG 2 (Stand 1. Januar 2016)
 Kantonale Tarifordnung für stationäre Pflegeeinrichtungen und Einrichtungen mit dem Angebot Tages- oder Nachtstrukturen
-Gültig ab 1. Januar 2015 2
+Gültig ab 1. Januar 2016
 Pflegebedarfsstufe
 
 Zeitwert
-(Min.)
+(Minuten)
 
 Bewohner
-(Fr.)
+(in Franken)
 
 Restkosten Gemeinde
-(Fr.)
+(in Franken)
 
-Preis pro Stufe*
-(Fr.)
+Preis pro Stufe *
+(in Franken)
 
 bis 20
 21-40
@@ -1606,7 +1986,7 @@ bis 20
 
 Versicherer
 gem. Art. 7a Abs. 3 KLV
-(Fr.)
+(in Franken)
 9.00
 18.00
 27.00
@@ -1633,8 +2013,8 @@ gem. Art. 7a Abs. 3 KLV
 11-k
 12-l-a
 
-1.10
-12.20
+1.20
+12.70
 21.60
 21.60
 21.60
@@ -1648,29 +2028,29 @@ gem. Art. 7a Abs. 3 KLV
 
 0.00
 0.00
-1.70
-12.80
-23.90
-35.00
-46.10
-57.20
-68.30
-79.40
-90.50
-101.60
+2.60
+14.00
+25.50
+37.00
+48.40
+59.90
+71.40
+82.80
+94.30
+105.80
 
-10.10
-30.20
-50.30
-70.40
-90.50
-110.60
-130.70
-150.80
-170.90
-191.00
-211.10
-231.20
+10.20
+30.70
+51.20
+71.60
+92.10
+112.60
+133.00
+153.50
+174.00
+194.40
+214.90
+235.40
 
 12-l-b (121) BESA
 12-l-b (122) BESA
@@ -1696,16 +2076,16 @@ ab 321
 21.60
 21.60
 
-121.70
-141.80
-161.90
-182.00
+126.20
+146.70
+167.20
+187.60
 nach Aufwand
 
-251.30
-271.40
-291.50
-311.60
+255.80
+276.30
+296.80
+317.20
 **
 
 12-l-b (126) RAI / RMC
@@ -1724,22 +2104,19 @@ nach Aufwand
 21.60
 21.60
 
-117.60
-153.80
-294.50
+122.10
+159.00
+302.20
 
-247.20
-283.40
-424.10
+251.70
+288.60
+431.80
 
-* Stundensatz von Fr. 60.30
-** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 60.30
+* Stundensatz von Fr. 61.40
+** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 61.40
 1
-2
 
 Anhang 2 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
-AGS 2014/5-7
-
 Seite 1 von 2
 
 Zuschlag für die spezialisierte Leistung Demenz
@@ -1748,8 +2125,6 @@ Restkosten einen zusätzlichen Betrag von Fr. 20.–, wenn folgende Voraussetzun
 a) Vorliegen eines Fachkonzepts für die spezialisierte Pflege von an Demenz erkrankten Personen (separativ oder integrativ),
 b) Nachweis der Personalressourcen im Stellenplan im Umfang von 0.2 Stellen pro an Demenz erkrankter Person,
 c) angepasste Infrastruktur für die spezialisierte Pflege von an Demenz erkrankten Personen (separativ oder integrativ),
-d) Nachweis der Entlastung der an Demenz erkrankten Person von Fr. 20.– pro Tag bei der Betreuungstaxe.
-
 Zuschlag für die spezialisierte Leistung Gerontopsychiatrie
 Stationäre Pflegeeinrichtungen mit einem Leistungsauftrag des Kantons für spezialisierte Leistungen der Gerontopsychiatrie erhalten pro
 Person und pro Tag als Restkosten einen zusätzlichen Betrag von Fr. 50.–.
@@ -1757,101 +2132,146 @@ Person und pro Tag als Restkosten einen zusätzlichen Betrag von Fr. 50.–.
 Seite 2 von 2
 
 301.215
-Anhang 3 1) (Stand 1. Januar 2014)
-Kantonale Tarifordnung für Leistungserbringer der Pflege zu
-Hause ohne Leistungsvereinbarung mit Gemeinde
-Gültig ab 1. Januar 2014
-Dezentrale Leistungserbringung durch Organisationen der
-Krankenpflege und Hilfe zu Hause
-Leistungsart
-gemäss KLV
-Art. 7 Abs. 2 lit. a
-Art. 7 Abs. 2 lit. b
-Art. 7 Abs. 2 lit. c
-
-Normkosten / Versichererbeitrag /
-Std. in Fr.
-Std. in Fr.
-95.50
-86.90
-76.00
-
-79.80
-65.40
-54.60
-
-Differenz
 
 1
 
-15.70
-21.50
-21.40
+ANHANG 3 (Stand 1. Januar 2016)
+Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2016)
+Dezentrale Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu Hause
+Leistungsart gemäss
 
-Räumlich begrenzte Leistungserbringung durch Organisationen der
-Krankenpflege und Hilfe zu Hause
-Leistungsart
-gemäss KLV
+Normkosten /
+
+Versichererbeitrag /
+
+Stunden in Franken
+
+Stunden in Franken
+
 Art. 7 Abs. 2 lit. a
+
+100.80
+
+79.80
+
+21.00
+
 Art. 7 Abs. 2 lit. b
+
+91.50
+
+65.40
+
+26.10
+
 Art. 7 Abs. 2 lit. c
 
-Normkosten / Versichererbeitrag /
-Std. in Fr.
-Std. in Fr.
+81.00
+
+54.60
+
+26.40
+
+KLV
+
+Differenz
+
+2
+
+Räumlich begrenzte Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu
+Hause
+Leistungsart gemäss
+
+Normkosten /
+
+Versichererbeitrag /
+
+Differenz
+
+Stunden in Franken
+
+Stunden in Franken
+
+Maximal
+
+Art. 7 Abs. 2 lit. a
+
 79.80
+
+gemäss Versicherertarif
+
+12.00
+
+Art. 7 Abs. 2 lit. b
+
 65.40
+
+gemäss Versicherertarif
+
+9.80
+
+Art. 7 Abs. 2 lit. c
+
 54.60
 
 gemäss Versicherertarif
-gemäss Versicherertarif
-gemäss Versicherertarif
 
-Differenz
-Maximal
-12.00
-9.80
 8.20
 
-1
+KLV
+
+2
 
 Leistungserbringung durch selbständig tätige Pflegefachpersonen
-Leistungsart
-gemäss KLV
+Leistungsart gemäss
+
+Normkosten /
+
+Versichererbeitrag /
+
+Stunden in Franken
+
+Stunden in Franken
+
 Art. 7 Abs. 2 lit. a
+
+95.50
+
+79.80
+
+15.70
+
 Art. 7 Abs. 2 lit. b
+
+86.90
+
+65.40
+
+21.50
+
 Art. 7 Abs. 2 lit. c
 
-Normkosten / Versichererbeitrag /
-Std. in Fr.
-Std. in Fr.
-91.90
-79.80
-83.60
-65.40
-73.20
+76.00
+
 54.60
+
+21.40
+
+KLV
 
 Differenz
 
+2
+
+2
+
+Die Differenz zwischen den Normkosten und dem Beitrag der Versicherer wird durch die anspruchsberechtigte Person und
+die Wohnsitzgemeinde getragen. Die Patientenbeteiligung beträgt 20 % des Beitrags des Versicherers, jedoch höchstens den
+Differenzbetrag. Zusätzlich wird die Patientenbeteiligung gemäss § 32 Abs. 1 der Pflegeverordnung auf Fr. 15.95 pro Tag
+limitiert.
+
 1
-
-12.10
-18.20
-18.60
-
-1
-
-Die Differenz zwischen den Normkosten und dem Beitrag der Versicherer
-wird durch die anspruchsberechtigte Person und die Wohnsitzgemeinde
-getragen. Die Patientenbeteiligung beträgt 20% des Beitrages des
-Versicherers, jedoch höchstens den Differenzbetrag. Zusätzlich wird die
-Patientenbeteiligung gemäss § 32 Abs. 1 der Pflegeverordnung auf
-Fr. 15.95 pro Tag limitiert.
-
-1)
 
 Anhang 3 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
-(AGS 2013/7-24)
 
-1
+1 von 1
