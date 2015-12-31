@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/47_47_47"
 title: "Bundesgesetz vom 4. Oktober 1991 über den Bau der schweizerischen Eisenbahn-Alpentransversale (Alpentransit-Gesetz, AtraG)"
 short: "AtraG"
 lang: "de"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-20090901-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/47_47_47/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-47_47_47-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Eisenbahn-Alpentransversale1
 742.104
 
 (Alpentransit-Gesetz, AtraG)
-vom 4. Oktober 1991 (Stand am 1. September 2009)
+vom 4. Oktober 1991 (Stand am 1. Januar 2016)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 81, 87 und 196 Ziffer 3 der Bundesverfassung2,3
@@ -46,12 +46,12 @@ Schiene abwickelt.
 AS 1993 47
 1
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
 2
 SR 101
 3
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
 4
 BBl 1990 II 1075
 5
@@ -100,7 +100,6 @@ Ceneri-Basistunnel zwischen den Räumen Sant’Antonino/Cadenazzo und
 Lugano (Massagno)/Vezia einschliesslich der Verknüpfungen an die Stammlinien erweitert. Darin inbegriffen sind die Bahnstromversorgung sowie die
 Arbeiten zur Inbetriebnahme dieser Werke. Die Baustellenerschliessung in
 der Surselva erfolgt über das bestehende Eisenbahnnetz, das nach den entsprechenden Bedürfnissen auszubauen ist.
-
 7
 8
 9
@@ -110,18 +109,20 @@ der Surselva erfolgt über das bestehende Eisenbahnnetz, das nach den entspreche
 
 2
 
-Aufgehoben durch Ziff. I des BB vom 20. März 1998 (AS 1999 769; BBl 1996 IV 638).
+Aufgehoben durch Ziff. I des BB vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
+(AS 1999 769; BBl 1996 IV 638).
 Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
-Aufgehoben durch Ziff. I des BB vom 20. März 1998 (AS 1999 769; BBl 1996 IV 638).
+Aufgehoben durch Ziff. I des BB vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
+(AS 1999 769; BBl 1996 IV 638).
 Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
 
-Alpentransit-Beschluss
+Alpentransit-Gesetz
 
 b.
 
@@ -177,13 +178,14 @@ Linien entstehen, bis spätestens zu deren Inbetriebnahme an.
 18
 
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
-Aufgehoben durch Ziff. I des BB vom 20. März 1998 (AS 1999 769; BBl 1996 IV 638).
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
+Aufgehoben durch Ziff. I des BB vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
+(AS 1999 769; BBl 1996 IV 638).
 Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 SR 700
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
 Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 
@@ -237,7 +239,6 @@ Vorprojekte
 1 Die Vorprojekte für die neuen Linien des NEAT-Konzeptes geben Aufschluss ins-
 
 besondere über die Linienführung, die Anschlussstellen, das Ausmass der Bahnhofund Terminalbereiche und die Kreuzungsbauwerke.25
-
 19
 20
 21
@@ -248,21 +249,22 @@ besondere über die Linienführung, die Anschlussstellen, das Ausmass der Bahnho
 
 4
 
-Aufgehoben durch Ziff. I des BB vom 20. März 1998 (AS 1999 769; BBl 1996 IV 638).
+Aufgehoben durch Ziff. I des BB vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
+(AS 1999 769; BBl 1996 IV 638).
 Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
 Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
 Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
 Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 
-Alpentransit-Beschluss
+Alpentransit-Gesetz
 
 742.104
 
@@ -287,21 +289,7 @@ Verkehr, Energie und Kommunikation27 entscheidet über Einwände Dritter. Die
 Eigentümer sind gemäss dem Enteignungsgesetz vom 20. Juni 193028 vorgängig zu
 orientieren. Entschädigungsrechtliche Folgen richten sich nach der eidgenössischen
 Enteignungsgesetzgebung.
-Art. 12
-
-Auflageprojekte
-
-1 Die
-
-Auflageprojekte für die neuen Linien des NEAT-Konzeptes samt Nebenanlagen unterliegen dem Bundesbeschluss vom 21. Juni 199129 über das Plangenehmigungsverfahren für Eisenbahn-Grossprojekte.30
-
-2 Der Bundesrat kann zur Vermeidung von Doppelspurigkeiten mit dem Vorprojekt-
-
-verfahren gemäss Artikel 11 den Verzicht auf das verwaltungsinterne Vorprüfungsverfahren gemäss den Artikeln 3–9 des Bundesbeschlusses vom 21. Juni 1991 über
-das Plangenehmigungsverfahren für Eisenbahn-Grossprojekte anordnen.
-3 Die Auflageprojekte enthalten einen detaillierten Umweltverträglichkeitsbericht auf
-
-der Basis der festgelegten Linienführung.
+Art. 1229
 Art. 13
 
 Freier Wettbewerb
@@ -313,6 +301,18 @@ und Bau den freien Wettbewerb für die einzelnen Teilstücke sicher.
 
 verlangen.
 
+4. Abschnitt: Finanzierung
+Art. 1430
+
+Finanzierungsbedingungen
+
+1 Der Bund stellt den betroffenen Bahnen die benötigten Mittel in Form von markt-
+
+gemäss verzinslichen oder von variabel verzinslichen bedingt rückzahlbaren Darlehen sowie in Form von A-fonds-perdu-Beiträgen zur Verfügung.
+2 Marktgemäss verzinsliche Darlehen dürfen höchstens bis zu 25 Prozent der Pro-
+
+jektkosten (einschliesslich der Kapitalkosten) gewährt werden. Diese Darlehen
+
 26
 27
 28
@@ -323,7 +323,8 @@ Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 SR 711
-[AS 1991 1319. AS 1999 3071 SchlB Änd. 18.6.1999 Abs. 1]. Siehe heute das Eisenbahngesetz vom 20. Dez. 1957 (SR 742.101).
+Aufgehoben durch Anhang Ziff. 3 des BG vom 26. Sept. 2014, mit Wirkung seit
+1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
 Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 
@@ -333,26 +334,15 @@ Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 
 Eisenbahnen
 
-4. Abschnitt: Finanzierung
-Art. 1431
-
-Finanzierungsbedingungen
-
-1 Der Bund stellt den betroffenen Bahnen die benötigten Mittel in Form von markt-
-
-gemäss verzinslichen oder von variabel verzinslichen bedingt rückzahlbaren Darlehen sowie in Form von A-fonds-perdu-Beiträgen zur Verfügung.
-2 Marktgemäss verzinsliche Darlehen dürfen höchstens bis zu 25 Prozent der Pro-
-
-jektkosten (einschliesslich der Kapitalkosten) gewährt werden. Diese Darlehen
 werden in der Bestandesrechnung verbucht. Bis zur Inbetriebnahme von Bauabschnitten werden die Darlehenszinsen aktiviert und verzinst.
 3 Bundesrat und Bahnen regeln die Einzelheiten der Gewährung von Darlehen und
 
 A-fonds-perdu-Beiträgen in einer Vereinbarung.
 4 Die Mittel aus dem Treibstoffzollertrag nach Artikel 36ter Absatz 1 Buchstabe c der
 
-Bundesverfassung32 werden den Bahnen à-fonds-perdu gewährt. Der Bundesrat verteilt die Mittel auf die Basislinien.
-Art. 1533
-Art. 1634
+Bundesverfassung31 werden den Bahnen à-fonds-perdu gewährt. Der Bundesrat verteilt die Mittel auf die Basislinien.
+Art. 1532
+Art. 1633
 
 Verpflichtungskredite
 
@@ -365,34 +355,13 @@ Sonderrechnung
 
 1 Für die Projektierung, den Bau und den Betrieb der Linien am Gotthard und am
 
-Lötschberg führen die SBB und die BLS eigene Rechnungen.35
+Lötschberg führen die SBB und die BLS eigene Rechnungen.34
 2 Der Bundesrat erlässt die notwendigen Vorschriften.
-
-31
-32
-33
-34
-35
-
-6
-
-Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 769 774; BBl 1996 IV 638).
-SR 101
-Aufgehoben durch Ziff. I des BB vom 20. März 1998 (AS 1999 769; BBl 1996 IV 638).
-Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 769 774; BBl 1996 IV 638).
-Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
-Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (SR 742.140.2).
-
-Alpentransit-Beschluss
-
-742.104
 
 5. Abschnitt:
 Koordination, Kontrolle, Berichterstattung
-Art. 1836
-Art. 1937
+Art. 1835
+Art. 1936
 
 Aufsicht und Kontrolle
 
@@ -400,9 +369,36 @@ Aufsicht und Kontrolle
 2 Er kann ein Beratungsorgan einsetzen, das er mit der Beurteilung zentraler Pro-
 
 jektaufgaben beauftragt.
+
+31
+32
+33
+34
+35
+36
+
+6
+
+[AS 1996 1491]. Siehe heute: Art. 86 Abs. 3 Bst. b der Bundesverfassung vom
+18. April 1999 (SR 101).
+Aufgehoben durch Ziff. I des BB vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
+(AS 1999 769; BBl 1996 IV 638).
+Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 769 774; BBl 1996 IV 638).
+Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2009 über die zukünftige
+Entwicklung der Bahninfrastruktur, in Kraft seit 1. Sept. 2009 (AS 2009 4219).
+Aufgehoben durch Ziff. I des BB vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
+(AS 1999 769; BBl 1996 IV 638).
+Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 769 774; BBl 1996 IV 638).
+
+Alpentransit-Gesetz
+
 Art. 20
 
-Berichterstattung und Oberaufsicht38
+742.104
+
+Berichterstattung und Oberaufsicht37
 
 1 Der Bundesrat orientiert die eidgenössischen Räte ab 1992 jährlich über:
 
@@ -433,12 +429,23 @@ die auf den neuesten Stand gebrachte Wirtschaftlichkeitsrechnung.
 
 Diese setzt sich aus Mitgliedern der Finanzkommissionen, der Geschäftsprüfungskommissionen und der Kommissionen für Verkehr und Fernmeldewesen beider Räte
 zusammen. Der NEAT-Aufsichtsdelegation stehen im Rahmen dieses Beschlusses
-die Rechte und Pflichten gemäss den Artikeln 51, 154 und 155 des Parlamentsgesetzes vom 13. Dezember 200239 zu.40 41
+die Rechte und Pflichten gemäss den Artikeln 51, 154 und 155 des Parlamentsgesetzes vom 13. Dezember 200238 zu.39 40
 4 Die Finanzkommissionen, die Geschäftsprüfungskommissionen und die Kommissionen für Verkehr und Fernmeldewesen beider Räte bezeichnen je zwei Mitglieder
 in die NEAT-Aufsichtsdelegation. Der Vorsitz wechselt jährlich zwischen einem
 Mitglied des Nationalrates und des Ständerates. Im übrigen konstituiert sich die
-NEAT-Aufsichtsdelegation selbst.42
-36
+NEAT-Aufsichtsdelegation selbst.41
+5 Die
+
+NEAT-Aufsichtsdelegation legt den Finanzkommissionen, den Geschäftsprüfungskommissionen und den Kommissionen für Verkehr und Fernmeldewesen
+beider Räte jährlich einen Bericht über ihre Aufsichtstätigkeit vor.42
+
+6. Abschnitt: Schlussbestimmungen
+Art. 21
+
+Vollzug
+
+Der Bundesrat vollzieht diesen Beschluss. Er erlässt die Ausführungsbestimmungen.
+
 37
 38
 39
@@ -446,14 +453,13 @@ NEAT-Aufsichtsdelegation selbst.42
 41
 42
 
-Aufgehoben durch Ziff. I des BB vom 20. März 1998 (AS 1999 769; BBl 1996 IV 638).
-Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 769 774; BBl 1996 IV 638).
 Fassung gemäss Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 SR 171.10
 Fassung des letzten Satzes gemäss Anhang Ziff. II 9 des BG vom 13. Dez. 2002 über die
-Bundesversammlung, in Kraft seit 1. Dez. 2003 (SR 171.10).
+Bundesversammlung, in Kraft seit 1. Dez. 2003 (AS 2003 3543).
+Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
+(AS 1999 769 774; BBl 1996 IV 638).
 Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 (AS 1999 769 774; BBl 1996 IV 638).
 Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
@@ -462,21 +468,9 @@ Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
 7
 
 742.104
+Art. 22
 
 Eisenbahnen
-
-5 Die
-
-NEAT-Aufsichtsdelegation legt den Finanzkommissionen, den Geschäftsprüfungskommissionen und den Kommissionen für Verkehr und Fernmeldewesen
-beider Räte jährlich einen Bericht über ihre Aufsichtstätigkeit vor.43
-
-6. Abschnitt: Schlussbestimmungen
-Art. 21
-
-Vollzug
-
-Der Bundesrat vollzieht diesen Beschluss. Er erlässt die Ausführungsbestimmungen.
-Art. 22
 
 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -484,17 +478,15 @@ Referendum, Inkrafttreten und Geltungsdauer
 
 dum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
-3 …44
+3 …43
 
-Datum des Inkrafttretens: 1. Dezember 199245
+Datum des Inkrafttretens: 1. Dezember 199244
 
 43
 44
-45
 
 8
 
-Eingefügt durch Ziff. I des BB vom 20. März 1998, in Kraft seit 1. Jan. 1999
-(AS 1999 769 774; BBl 1996 IV 638).
-Aufgehoben durch Ziff. I des BB vom 20. März 1998 (AS 1999 769; BBl 1996 IV 638).
-BRB vom 30. Nov. 1992 (AS 1992 53)
+Aufgehoben durch Ziff. I des BB vom 20. März 1998, mit Wirkung seit 1. Jan. 1999
+(AS 1999 769; BBl 1996 IV 638).
+BRB vom 30. Nov. 1992
