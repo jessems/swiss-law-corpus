@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "700.101"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/73877/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/73879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14622"
 format: "pdf"
 ---
@@ -60,6 +60,10 @@ I. Grundsatz
 II. Zeitliche
 Verzögerungen
 
+Grundsätze 3)
+
+2
+
 Nachweis der Erschliessung
 
 § 4
@@ -78,15 +82,7 @@ nicht über mehr als zwei Jahre erstrecken.
 BauG).
 3 Der Bauherrschaft kann die finanzielle Sicherstellung der noch zu
 erfüllenden Erschliessungsaufgaben auferlegt werden.
-3)
-
-Grundsätze
-
-2
-
-3)
-
-§ 6
+§ 6 3)
 1
 Zufahrten sind Verbindungen von Grundstücken und darauf bestehenden oder vorgesehenen Bauten und Anlagen mit dem
 Strassennetz der Groberschliessung; nicht unter diesen Begriff fallen die von der Zufahrt zur Haustüre führenden Eingänge.
@@ -103,13 +99,10 @@ Notzufahrt besteht in einem Zufahrtsweg oder einer entsprechend
 ausgestalteten tragfähigen Fahrspur. Auf eine Notzufahrt kann
 verzichtet werden, soweit der Notfalleinsatz der öffentlichen Dienste anderweitig gewährleistet ist.
 
-3)
-
-§ 7
+§ 7 3)
 1 Zufahrten sind hinreichend, wenn sie
 Besondere
-3)
-Anforderungen
+Anforderungen 3)
 a) baulich und verkehrstechnisch der zu erwartenden Beanspruchung genügen oder ein mit zunehmender Beanspruchung erforderlicher Ausbau möglich ist,
 b) ihre Benützung auch durch Motorfahrzeuge rechtlich gesichert
 ist und die Mittel der öffentlichen Dienste fachgerecht eingesetzt werden können,
@@ -124,9 +117,7 @@ nach der Länge der Zufahrt, dem zu erwartenden Verkehr und den
 3 Für Bauten und Anlagen mit grossem Verkehrsaufkommen, wie
 bei Dienstleistungs- und Gewerbebetrieben, Industrieanlagen und
 Grossparkanlagen, werden die Anforderungen an die Zugänglichkeit im Einzelfall festgelegt.
-bis 4)
-
-§7
+§ 7bis 4)
 1 Wenn es aufgrund der tatsächlichen Verhältnisse unerlässlich ist, Erleichterungen
 kann die Bewilligungsbehörde im Einzelfall unter Vorbehalt der
 Notzufahrt oder einer anderweitigen Gewährleistung der Notfalleinsätze geringere Anforderungen stellen, insbesondere:
@@ -147,11 +138,10 @@ Verordnung zum Baugesetz (BauV)
 
 e) bei separat geführter Rad- oder Fusswegerschliessung,
 f) in Fussgängerzonen.
-ter 4)
 
 Verkehrsberuhigung
 
-§7
+§ 7ter 4)
 Zufahrten können in der Weise erstellt werden, dass Verkehrsführung und bauliche Gestaltung die Fahrzeuglenker zu zurückhaltender Fahrweise zwingen.
 2 Das Strassenverkehrsrecht und die Anforderungen an die Notzufahrt bleiben vorbehalten.
 1
@@ -168,8 +158,7 @@ Trinkwasserversorgung
 
 § 9
 Die Baubewilligungsbehörde kann eine von § 8 abweichende
-Trinkwasserversorgung gestatten, wenn die Bauherrschaft mit einem auf ihre Kosten erstellten Gutachten des Interkantonalen La6)
-bors nachweist, dass das in Aussicht genommene ausreichend
+Trinkwasserversorgung gestatten, wenn die Bauherrschaft mit einem auf ihre Kosten erstellten Gutachten des Interkantonalen Labors 6) nachweist, dass das in Aussicht genommene ausreichend
 vorhandene Trinkwasser hygienisch einwandfrei ist.
 
 3. Anderer
@@ -187,9 +176,8 @@ Verordnung über den Brandschutz (Brandschutzverordnung) entsprechen.
 § 11
 1 Die Voraussetzung der Versorgung mit Energie ist erfüllt, wenn
 die auf dem Grundstück vorgesehenen Bauten und Anlagen ausreichend mit Energie versorgt werden können.
-2 Bei der Verwendung von leitungsgebundener Energie für zonenkonforme oder standortgebundene Bauten und Anlagen ausserhalb des Baugebiets hat die Bauherrschaft bei der Einreichung des
-Baugesuchs mit einer Bestätigung des Energieversorgungsunternehmens nachzuweisen, dass das Leitungsnetz dem zusätzlichen
-Energieverbrauch genügt.
+2 Bei der Verwendung von leitungsgebundener Energie für zonenkonforme oder standortgebundene Bauten und Anlagen ausserhalb des Baugebiets hat die Bauherrschaft bei der Einreichung
+des Baugesuchs mit einer Bestätigung des Energieversorgungsunternehmens nachzuweisen, dass das Leitungsnetz dem zusätzlichen Energieverbrauch genügt.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -204,8 +192,7 @@ füllt, wenn das Grundstück über eine bestehende Kanalisation der
 Gemeinde an die Abwasserreinigungsanlage angeschlossen werden kann.
 § 13
 Bei Bauten und Anlagen ausserhalb des Bereichs öffentlicher Ka- 2. Sonderfälle
-nalisation ordnet das Baudepartement nach Anhörung des Inter6)
-kantonalen Labors in der Baubewilligung die dem Stand der
+nalisation ordnet das Baudepartement nach Anhörung des Interkantonalen Labors 6) in der Baubewilligung die dem Stand der
 Technik entsprechenden Massnahmen zur Beseitigung des Abwassers an.
 § 14
 1 Die Voraussetzung der einwandfreien Abfallbeseitigung ist erfüllt, VII. Abfallbeseitigung
@@ -262,7 +249,8 @@ Rahmen der Vorprüfung (Art. 6 Abs. 2 BauG) eine nachgeführte
 
 § 17
 Die Gemeinden und andere öffentlichrechtliche Körperschaften
-haben den Anschluss von Grundstücken, die ausserhalb der Bauzonen liegen, an ihre Erschliessungsanlagen zu verweigern.
+haben den Anschluss von Grundstücken, die ausserhalb der
+Bauzonen liegen, an ihre Erschliessungsanlagen zu verweigern.
 2 Vorbehalten bleiben Sonderregelungen für zonenkonforme oder
 standortgebundene Bauten und Anlagen.
 1
@@ -308,9 +296,7 @@ Bezug auf Raum-, Wohnungs- und Fenstergrössen, Besonnung,
 Belichtung, Belüftung, Trockenheit, Wärmedämmung und Schallschutz.
 
 D. Diverse Bestimmungen 7)
-bis 8)
-
-§ 20
+§ 20bis 8)
 1 Der gesuchstellende Mobilfunkbetreiber hat in einem Abde- Standortnachckungsplan den Suchkreis für einen neuen Standort auszuweisen. weis Mobilfunk
 2 Liegt der Suchkreis sowohl in einer reinen Wohnzone, Dorf-,
 Kern- oder Altstadtzone als auch in einer weiteren Bauzone, ist für
@@ -323,16 +309,12 @@ Nachweis zu erbringen.
 4
 Liegt der Suchkreis vollständig in einer reinen Wohnzone, Dorf-,
 Kern- oder Altstadtzone, ist kein Nachweis zu erbringen.
-ter 8)
-
-§ 20
-1 Verlangt die zuständige Baubewilligungsbehörde eine Standort- Standortevaluaevaluation, hat der gesuchstellende Mobilfunkbetreiber drei Stand- tion Mobilfunk
+§ 20ter 8)
+1 Verlangt die zuständige Baubewilligungsbehörde eine Standorte- Standortevaluavaluation, hat der gesuchstellende Mobilfunkbetreiber drei Stand- tion Mobilfunk
 orte abzuklären.
 2 Eine Standortevaluation entfällt, wenn ein bestehender Standort
 genutzt werden kann.
-quater 8)
-
-§ 20
+§ 20quater 8)
 1
 Thermische Solaranlagen sind gemäss Baugesetz bewilligungs- Technische
 Normen
@@ -343,7 +325,7 @@ Photovoltaikanlagen sind gemäss Baugesetz bewilligungsfrei,
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 7
 
@@ -352,20 +334,20 @@ Schaffhauser Rechtsbuch 1997
 Verordnung zum Baugesetz (BauV)
 wenn sie nach den Normen IEC 61215, IEC 61646 oder IEC 61730
 geprüft sind.
-7)
 
 Rebhütten und
 andere
-7)
-Kleinbauten
+Kleinbauten 7)
 
-§ 21
+Aufsichtsbehörde gemäss
+Zweitwohnungsgesetz
+
+§ 21 7)
 1
 Das Planungs- und Naturschutzamt ist zuständig für die Bewilligung von Rebhütten und anderen Kleinbauten ausserhalb der
 Bauzonen und ausserhalb des Waldes wie erdverlegte Leitungen,
 Kleinantennenanlagen und dergleichen.
-2 Als Rebhütten gelten eingeschossige Bauten mit einer Grundflä2
-che von höchstens 12 m und einem gedeckten Vorplatz von
+2 Als Rebhütten gelten eingeschossige Bauten mit einer Grundfläche von höchstens 12 m2 und einem gedeckten Vorplatz von
 höchstens 1 m Tiefe, welche ausschliesslich als Abstellraum für
 Material und Geräte zur Bewirtschaftung eines Rebgrundstückes
 sowie als Unterstand für Personen zum vorübergehenden Schutz
@@ -376,44 +358,47 @@ sind nicht erlaubt.
 entsprechenden Bedingungen und Auflagen zu verknüpfen, insbesondere mit der Auflage, dass Rebhütten, welche nicht mehr dem
 ursprünglichen Zweck dienen, ohne Entschädigungsanspruch zu
 entfernen sind.
+§ 21bis 9)
+Das Planungs- und Naturschutzamt ist Aufsichtsbehörde gemäss
+Art. 15 des Bundesgesetzes über Zweitwohnungen vom 20. März
+2015 (Zweitwohnungsgesetz).
 
 E. Übertragung von Bewilligungskompetenzen 7)
-5)
 
 Bauvorhaben
 gemäss Art. 57
-7)
-BauG
+BauG 7)
 1. Umfang der
 Übertragung
 
-2. Gesuch
-
-8
-
-§ 22
-1 Das Planungs- und Naturschutzamt ist zuständig für die Erteilung
+§ 22 5)
+1
+Das Planungs- und Naturschutzamt ist zuständig für die Erteilung
 von Ausnahmebewilligungen sowie von Bewilligungen gemäss Art.
 57 Abs. 1 BauG.
 3
 Das Planungs- und Naturschutzamt bzw. die nach Art. 66 Abs. 1
 BauG zuständige Behörde entscheidet, ob ein Bauvorhaben der
 Umweltverträglichkeitsprüfung unterliegt.
+
+2. Gesuch
+
 § 23
-1
-Der Gemeinderat hat das Gesuch um Übertragung der Zuständigkeit für die Bewilligung von industriellen, gewerblichen und
-landwirtschaftlichen Bauvorhaben, Bauten und Anlagen mit grosser Personenbelegung sowie Einstellhallen für Motorfahrzeuge,
-Tiefgaragen und Garagen für gewerbliche Zwecke beim Baudepartement einzureichen. Ein auf konkrete Bauvorhaben oder einzelne
-Kategorien der übertragbaren Bauvorhaben beschränktes Gesuch
-ist nicht zulässig.
+1 Der Gemeinderat hat das Gesuch um Übertragung der Zuständigkeit für die Bewilligung von industriellen, gewerblichen und
+
+8
+
 Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Baugesetz (BauV)
 
 700.101
 
-2
-Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
+landwirtschaftlichen Bauvorhaben, Bauten und Anlagen mit grosser Personenbelegung sowie Einstellhallen für Motorfahrzeuge,
+Tiefgaragen und Garagen für gewerbliche Zwecke beim Baudepartement einzureichen. Ein auf konkrete Bauvorhaben oder einzelne
+Kategorien der übertragbaren Bauvorhaben beschränktes Gesuch
+ist nicht zulässig.
+2 Das Gesuch hat insbesondere folgende Unterlagen zu enthalten:
 a) ein Organigramm, aus dem die Abläufe bei der Bearbeitung der
 Baugesuche ersichtlich sind, namentlich die anstelle des Baudepartementes auszuübenden Koordinationsaufgaben gemäss
 Art. 66 BauG;
@@ -421,7 +406,6 @@ b) eine Liste des mit der Bearbeitung von Baugesuchen beauftragten Fachpersonals
 c) bei der Übertragung von Vollzugsaufgaben im Sinne von Art.
 82 BauG die Leistungsvereinbarung mit einer für mehrere Gemeinden tätigen Bauverwaltung oder den Vertrag mit der privatrechtlich organisierten Fachstelle.
 3 Das Baudepartement prüft das Gesuch, holt allenfalls nötige Zusatzinformationen ein und stellt dem Regierungsrat innert längstens zwei Monaten seit der Einreichung der erforderlichen Unterlagen Antrag.
-
 § 24
 Der Antrag des Baudepartementes an den Regierungsrat enthält 3. Antrag
 eine Stellungnahme zum Gesuch, die für eine ordnungsgemässe
@@ -437,23 +421,23 @@ fentlicht und in die kantonale Gesetzessammlung aufgenommen.
 Der Gemeinderat erstattet dem Baudepartement jährlich Bericht 5. Aufsicht
 über die von ihm erteilten Bewilligungen für Bauvorhaben gemäss
 Art. 57 Abs. 1 lit. c - f BauG.
-2
-Das Baudepartement ordnet die zur Beseitigung von allfälligen
+2 Das Baudepartement ordnet die zur Beseitigung von allfälligen
 Mängeln nötigen Massnahmen an.
-3 Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende
-Mängel innert der angesetzten Frist zu beheben, beantragt das
-Baudepartement dem Regierungsrat den Entzug der übertragenen
-Bewilligungskompetenz.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2016
 
 9
 
 700.101
 
 Verordnung zum Baugesetz (BauV)
+3
+Zeigt sich der Gemeinderat nicht in der Lage, schwerwiegende
+Mängel innert der angesetzten Frist zu beheben, beantragt das
+Baudepartement dem Regierungsrat den Entzug der übertragenen
+Bewilligungskompetenz.
 
 6. Rückgabe der
 Bewilligungskompetenz
@@ -497,11 +481,6 @@ Fussnoten:
 März 2008 (Amtsblatt 2008, S. 245).
 5) Fassung gemäss RRB vom 2. September 2008, in Kraft getreten am
 1. Oktober 2008 (Amtsblatt 2008, S. 1249).
-6) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli 2010 (Amtsblatt 2010, S. 726).
-7) Fassung gemäss RRB vom 14. Dezember 2010, in Kraft getreten
-am 1. Januar 2011 (Amtsblatt 2010, S. 1817).
-8) Eingefügt durch RRB vom 14. Dezember 2010, in Kraft getreten am
-1. Januar 2011 (Amtsblatt 2010, S. 1817).
 
 10
 
@@ -509,11 +488,19 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Baugesetz (BauV)
 
-Schaffhauser Rechtsbuch 1997
-
 700.101
 
-1/2011
+6) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli 2010 (Amtsblatt 2010, S. 726).
+7) Fassung gemäss RRB vom 14. Dezember 2010, in Kraft getreten
+am 1. Januar 2011 (Amtsblatt 2010, S. 1817).
+8) Eingefügt durch RRB vom 14. Dezember 2010, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 1817).
+9) Eingefügt durch RRB vom 15. Dezember 2015, in Kraft getreten am
+1. Januar 2016 (Amtsblatt 2015, S. 1979).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2016
 
 11
 
@@ -531,7 +518,7 @@ Schaffhauser Rechtsbuch 1997
 
 700.101
 
-1/2011
+1/2016
 
 13
 
@@ -549,7 +536,7 @@ Schaffhauser Rechtsbuch 1997
 
 700.101
 
-1/2011
+1/2016
 
 15
 
@@ -567,7 +554,7 @@ Schaffhauser Rechtsbuch 1997
 
 700.101
 
-1/2011
+1/2016
 
 17
 
@@ -585,7 +572,7 @@ Schaffhauser Rechtsbuch 1997
 
 700.101
 
-1/2011
+1/2016
 
 19
 
@@ -603,7 +590,7 @@ Schaffhauser Rechtsbuch 1997
 
 700.101
 
-1/2011
+1/2016
 
 21
 
@@ -621,7 +608,7 @@ Schaffhauser Rechtsbuch 1997
 
 700.101
 
-1/2011
+1/2016
 
 23
 
@@ -639,7 +626,7 @@ Schaffhauser Rechtsbuch 1997
 
 700.101
 
-1/2011
+1/2016
 
 25
 
@@ -657,7 +644,7 @@ Schaffhauser Rechtsbuch 1997
 
 700.101
 
-1/2011
+1/2016
 
 27
 
