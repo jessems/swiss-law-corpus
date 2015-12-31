@@ -4,315 +4,153 @@ sr: "642.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363"
 title: "Ordinanza del DFF del 10 febbraio 1993 sulla deduzione delle spese professionali delle persone esercitanti un'attività lucrativa dipendente ai fini dell'imposta federale diretta (Ordinanza sulle spese professionali)"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20090101-it-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1363_1363_1363/20160101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1363_1363_1363-20160101-it-xml-1.xml"
+format: "akn"
 ---
 
 642.118.1
-Ordinanza del DFF
-sulla deduzione delle spese professionali delle persone
-esercitanti un’attività lucrativa dipendente ai fini
-dell’imposta federale diretta
-(Ordinanza sulle spese professionali)1
-del 10 febbraio 1993 (Stato 1° gennaio 2009)
+
+Ordinanza del DFF<br>sulla deduzione delle spese professionali delle persone <br>esercitanti un’attività lucrativa dipendente ai fini dell’imposta federale diretta
+
+(Ordinanza sulle spese professionali)**[^1]**
+
+del 10 febbraio 1993 (Stato 1° gennaio 2016)
 
 Il Dipartimento federale delle finanze,
-visto l’articolo 26 della legge federale del 14 dicembre 19902 sull’imposta federale
-diretta (LIFD);
-visto l’articolo 1 lettera a dell’ordinanza del Consiglio federale del
-18 dicembre 19913 su deleghe di competenza al Dipartimento delle finanze per
-quanto concerne l’imposta federale diretta,
+
+visto l’articolo 26 della legge federale del 14 dicembre 1990[^2] sull’imposta federale diretta (LIFD);<br>visto l’articolo 1 lettera a dell’ordinanza del Consiglio federale del<br>18 dicembre 1991[^3] su deleghe di competenza al Dipartimento delle finanze per quanto concerne l’imposta federale diretta,
+
 ordina:
-Art. 1
 
-Principio
+###### Art. 1 Principio
 
-1 A titolo di spese professionali delle persone esercitanti un’attività lucrativa dipen-
+<sup>1</sup> A titolo di spese professionali delle persone esercitanti un’attività lucrativa dipendente, il contribuente può dedurre le spese necessarie al conseguimento del proprio reddito e in rapporto di causalità diretta con lo stesso reddito.
 
-dente, il contribuente può dedurre le spese necessarie al conseguimento del proprio
-reddito e in rapporto di causalità diretta con lo stesso reddito.
-2 Non possono essere dedotte le spese prese a carico dal datore di lavoro o da terzi,
+<sup>2</sup> Non possono essere dedotte le spese prese a carico dal datore di lavoro o da terzi, le spese private causate dalla posizione professionale del contribuente (spese private dette di rappresentanza) nonché per il mantenimento del contribuente e della sua famiglia (art. 34 lett. a LIFD).
 
-le spese private causate dalla posizione professionale del contribuente (spese private
-dette di rappresentanza) nonché per il mantenimento del contribuente e della sua
-famiglia (art. 34 lett. a LIFD).
-Art. 2
+###### Art. 2 Coniuge
 
-Coniuge
+Le deduzioni per spese professionali sono accordate a ciascun coniuge che eserciti un’attività lucrativa dipendente. Se un coniuge aiuta l’altro nella professione, nel commercio o nell’impresa, le deduzioni sono ammesse se esiste un rapporto di servizio che preveda conteggi con le assicurazioni sociali.
 
-Le deduzioni per spese professionali sono accordate a ciascun coniuge che eserciti
-un’attività lucrativa dipendente. Se un coniuge aiuta l’altro nella professione, nel
-commercio o nell’impresa, le deduzioni sono ammesse se esiste un rapporto di servizio che preveda conteggi con le assicurazioni sociali.
-Art. 34
+###### Art. 3[^4] Fissazione delle deduzioni forfettarie e della deduzione<br>per l’uso di un veicolo privato
 
-Fissazione delle deduzioni forfettarie
+Il Dipartimento federale delle finanze fissa in appendice le deduzioni forfettarie (art. 6 cpv. 1 e 2, art. 7 cpv. 1, art. 9 cpv. 2 e art. 10) e la deduzione per l’uso di un veicolo privato (art. 5 cpv. 2 lett. b).
 
-Il Dipartimento federale delle finanze fissa le deduzioni forfettarie (art. 5 cpv. 3,
-art. 6 cpv. 1 e 2, art. 7 cpv. 1, art. 9 cpv. 2 e art. 10) e le pubblica in appendice alla
-presente ordinanza.
-RU 1993 1363
-1
-Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4887).
-2
-RS 642.11
-3
-RS 642.118
-4
-Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4887).
+###### Art. 4[^5] Giustificazione delle spese che superano le deduzioni forfettarie
 
-1
+Il contribuente che, in luogo di una deduzione forfettaria giusta l’articolo 7 capoverso 1 e l’articolo 10, fa valere spese più elevate deve giustificare la totalità delle spese effettive e la loro necessità professionale.
 
-642.118.1
-Art. 4
+###### Art. 5[^6] Spese di trasporto
 
-Imposte
+<sup>1</sup> A titolo di spese necessarie per il trasporto dal luogo di domicilio a quello di lavoro il contribuente può dedurre un importo massimo di 3000 franchi (art. 26 cpv. 1 lett. a LIFD).
 
-Giustificazione delle spese che superano le deduzioni forfettarie
+<sup>2</sup>
 
-Il contribuente che, in luogo di una deduzione forfettaria giusta l’articolo 5 capoverso 3, l’articolo 7 capoverso 1 e l’articolo 10 fa valere spese più elevate, deve
-giustificare la totalità delle spese effettive e la loro necessità professionale.
-Art. 5
+Sono considerati costi deducibili:
 
-Spese di trasporto
+- a. le spese necessarie per l’uso di mezzi di trasporto pubblici; o
+- b. i costi necessari sostenuti per ogni chilometro percorso con l’uso di un veicolo privato, se non è disponibile un mezzo di trasporto pubblico o non è ragionevole pretendere che il contribuente ne faccia uso.
 
-1 A titolo di spese per il trasporto dal luogo di domicilio a quello di lavoro il contri-
+###### Art. 6 Spese supplementari per pasti
 
-buente che usa mezzi di trasporto pubblici può dedurre le spese effettive.
-2 In caso di uso di un veicolo privato il contribuente può dedurre come spese neces-
+<sup>1</sup>
 
-sarie al conseguimento del reddito le spese del mezzo di trasporto pubblico.
-3 Se non è disponibile un mezzo di trasporto pubblico o non è ragionevole preten-
+Nel caso di spese supplementari per pasti, è concessa esclusivamente la deduzione forfettaria di cui all’articolo 3:
 
-dere che il contribuente ne faccia uso, possono essere dedotte le spese del veicolo
-privato secondo le deduzioni forfettarie di cui all’articolo 3. È salva la giustificazione di spese professionali più elevate (art. 4).
-4 L’autorità fiscale può ordinare una tariffa graduale delle deduzioni forfettarie giu-
+- a. quando il contribuente non può prendere il pasto principale a casa propria poiché il luogo di domicilio e quello di lavoro si trovano a notevole distanza o perché la pausa per il pasto è troppo breve; o
+- b. in caso di lavoro a turni o notturno a orario continuo.[^7]
 
-sta l’articolo 3, per le spese di trasporto in rapporto ai chilometri percorsi. La deduzione (chilometrica) per il viaggio di andata e ritorno a mezzogiorno è limitata alla
-deduzione massima accordata per pasti presi fuori casa (art. 6 cpv. 1).
-Art. 6
+<sup>2</sup> Se per ridurre il prezzo il datore di lavoro fornisce facilitazioni che non sono contributi in contanti (distribuzione di buoni) o se il pasto è preso in una mensa, in un ristorante del personale o in un ristorante del datore di lavoro è concessa soltanto la metà della deduzione.[^8]
 
-Spese supplementari per pasti
+<sup>3</sup> Nessuna deduzione è ammessa, data la mancanza di spese supplementari, quando la valutazione delle prestazioni in natura operata dal datore di lavoro è inferiore alle aliquote fissate dall’autorità fiscale o quando il contribuente può ristorarsi ad un prezzo inferiore a dette aliquote.
 
-1 Nel caso di spese supplementari per pasti, è concessa esclusivamente la deduzione
+<sup>4</sup> Il lavoro a turni è equiparato al lavoro a orario irregolare se i due pasti principali non possono essere presi a domicilio all’ora consueta.
 
-forfettaria di cui all’articolo 3:
-a.
+<sup>5</sup> Su domanda, il datore di lavoro deve attestare il totale dei giorni di lavoro a turni o notturno nonché il luogo di lavoro.[^9]
 
-quando il contribuente non può prendere il pasto principale a casa propria
-poiché il luogo di domicilio e quello di lavoro si trovano a notevole distanza
-o perché la pausa per il pasto è troppo breve; o
+<sup>6</sup> Le deduzioni forfettarie di cui ai capoversi 1 o 2 non possono essere rivendicate contemporaneamente con quelle indicate all’articolo 9 capoverso 2.
 
-b.
+###### Art. 7 Altre spese professionali
 
-in caso di lavoro a turni o notturno a orario continuo.5
+<sup>1</sup> Sono considerate altre spese professionali per le quali è possibile rivendicare la deduzione forfettaria di cui all’articolo 3, le spese richieste dall’esercizio dell’attività professionale per attrezzi e strumenti di lavoro (compresi hardware e software EED), riviste e libri specializzati, l’uso di una camera privata per scopi professionali, abiti di lavoro, l’usura particolare delle scarpe e degli abiti nonché per lavori pesanti. È salva la giustificazione di spese più elevate (art. 4).[^10]
 
-2 Se per ridurre il prezzo il datore di lavoro fornisce facilitazioni che non sono con-
+<sup>2</sup> La deduzione forfettaria va ridotta in modo adeguato se l’attività lucrativa dipendente è esercitata solamente durante una parte dell’anno o a tempo parziale.
 
-tributi in contanti (distribuzione di buoni) o se il pasto è preso in una mensa, in un
-ristorante del personale o in un ristorante del datore di lavoro è concessa soltanto la
-metà della deduzione.6
-3 Nessuna deduzione è ammessa, data la mancanza di spese supplementari, quando
+###### Art. 8[^11]
 
-la valutazione delle prestazioni in natura operata dal datore di lavoro è inferiore alle
-aliquote fissate dall’autorità fiscale o quando il contribuente può ristorarsi ad un
-prezzo inferiore a dette aliquote.
-4 Il lavoro a turni è equiparato al lavoro a orario irregolare se i due pasti principali
+###### Art. 9 Soggiorno fuori domicilio
 
-non possono essere presi a domicilio all’ora consueta.
+<sup>1</sup> I contribuenti che durante i giorni lavorativi risiedono al luogo di lavoro e vi passano di conseguenza la notte ma che, i giorni festivi, rientrano regolarmente al proprio domicilio fiscale, possono dedurre le spese supplementari del soggiorno fuori domicilio.
 
-5
-6
+<sup>2</sup> Per le spese supplementari causate dai pasti presi fuori casa sono fissate deduzioni forfettarie (art. 3). È esclusa la giustificazione di spese più elevate.
 
-2
+<sup>3</sup> Per le spese supplementari causate dall’alloggio possono essere dedotte le spese per una camera, conformemente alle pigioni usuali nel luogo di soggiorno.
 
-Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4887).
-Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4887).
+<sup>4</sup> Sono considerate spese di trasporto necessarie le spese per il rientro regolare al domicilio fiscale nonché quelle per il trasporto dalla propria abitazione al luogo di lavoro. Esse sono deducibili fino all’importo massimo di cui all’articolo 5 capoverso 1.[^12]
 
-O sulle spese professionali
+###### Art. 10[^13] Professione accessoria
 
-642.118.1
+È ammessa una deduzione forfettaria giusta l’articolo 3 per le spese professionali connesse con l’esercizio di un’attività lucrativa accessoria. È salva la giustificazione di spese più elevate (art. 4).
 
-5 Su domanda, il datore di lavoro deve attestare il totale dei giorni di lavoro a turni o
+###### Art. 11 Disposizioni finali
 
-notturno nonché il luogo di lavoro.7
-6 Le deduzioni forfettarie di cui ai capoversi 1 o 2 non possono essere rivendicate
+<sup>1</sup> L’ordinanza del Dipartimento federale delle finanze del 7 maggio 1992[^14] sulla deduzione delle spese professionali ai fini dell’imposta federale diretta è abrogata.
 
-contemporaneamente con quelle indicate all’articolo 9 capoverso 2.
-Art. 7
+<sup>2</sup> La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Altre spese professionali
+# Disposizione transitoria della modifica del 3 novembre 2006[^15]
 
-1 Sono considerate altre spese professionali per le quali è possibile rivendicare la
+Per i casi eccezionali nei quali il vecchio certificato di salario è utilizzato per l’anno fiscale 2007, il diritto previgente è applicabile fino al 31 dicembre 2007.
 
-deduzione forfettaria di cui all’articolo 3, le spese richieste dall’esercizio dell’attività
-professionale per attrezzi e strumenti di lavoro (compresi hard e software EED),
-riviste e libri specializzati, l’uso di una camera privata per scopi professionali, abiti
-di lavoro, l’usura particolare delle scarpe e degli abiti, lavori pesanti, ecc. Sono salve
-la giustificazione di spese più elevate (art. 4) nonché la deduzione di spese di perfezionamento o di riqualificazione professionale (art. 8).
-2 La deduzione forfettaria va ridotta in modo adeguato se l’attività lucrativa dipen-
+Appendice
 
-dente è esercitata solamente durante una parte dell’anno o a tempo parziale.
-Art. 8
-
-Spese per il perfezionamento o la riqualificazione professionale
-
-Le spese per il perfezionamento e la riqualificazione professionale connessi con
-l’esercizio dell’attuale attività professionale sono deducibili. Non è ammessa la
-deduzione per le spese di formazione vere e proprie (art. 34 lett. b LIFD).
-Art. 9
-
-Soggiorno fuori domicilio
-
-1 I contribuenti che durante i giorni lavorativi risiedono al luogo di lavoro e vi pas-
-
-sano di conseguenza la notte ma che, i giorni festivi, rientrano regolarmente al proprio domicilio fiscale, possono dedurre le spese supplementari del soggiorno fuori
-domicilio.
-2 Per le spese supplementari causate dai pasti presi fuori casa sono fissate deduzioni
-forfettarie (art. 3). È esclusa la giustificazione di spese più elevate.
-3 Per le spese supplementari causate dall’alloggio possono essere dedotte le spese
-
-per una camera, conformemente alle pigioni usuali nel luogo di soggiorno.
-4 A titolo di spese di trasporto sono deducibili le spese per il rientro regolare al
-
-domicilio fiscale nonché quelle per il trasporto dalla propria abitazione al luogo di
-lavoro giusta l’articolo 5.
-Art. 108
-
-Professione accessoria
-
-È ammessa una deduzione forfettaria giusta l’articolo 3 per le spese professionali
-connesse con l’esercizio di un’attività lucrativa accessoria. È salva la giustificazione
-di spese più elevate (art. 4).
-7
-8
-
-Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4887).
-Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4887).
-
-3
-
-642.118.1
-Art. 11
-
-Imposte
-
-Disposizioni finali
-
-1 L’ordinanza del Dipartimento federale delle finanze del 7 maggio 19929 sulla
-
-deduzione delle spese professionali ai fini dell’imposta federale diretta è abrogata.
-2 La presente ordinanza entra in vigore il 1° gennaio 1995.
-
-Disposizione transitoria della modifica del 3 novembre 200610
-Per i casi eccezionali nei quali il vecchio certificato di salario è utilizzato per l’anno
-fiscale 2007, il diritto previgente è applicabile fino al 31 dicembre 2007.
-
-9
-10
-
-4
-
-[RU 1992 1166]
-RU 2006 4887
-
-642.118.1
-
-O sulle spese professionali
-
-Appendice11
 (art. 3)
-A partire dall’anno fiscale 2009, le deduzioni forfetarie secondo l’articolo 3
-ammontano a:
-Spese di trasporto del veicolo privato
-(art. 5 cpv. 3)
-– bicicletta,
-ciclomotore e motocicletta
-con targa di controllo su l’anno
-fondo giallo
-– motocicletta con targa di il km12
-controllo su fondo bianco
-– automobile
-il km12
-Spese supplementari per pasti
-a. Per i pasti presi fuori casa, rispettivamente in caso
-di lavoro a turni o notturno
-(art. 6 cpv. 1 e 2)
-– deduzione intera
-per ogni pasto principale
-rispettivamente al giorno
-l’anno
-– mezza deduzione
-per ogni pasto principale
-rispettivamente al giorno
-l’anno
-b. Per soggiorno fuori domicilio
-(art. 9 cpv. 2)
-– deduzione intera
-al giorno
-l’anno
-13
-al giorno
-– deduzione parziale
-l’anno
-Altre spese professionali
-(art. 7 cpv. 1)
 
-Professione accessoria
-(art. 10)
+# 1. Deduzioni forfettarie a partire dall’anno fiscale 2016
 
-11
-12
+|  |  |  | Fr. |  |
+|---|---|---|---|---|
+| Spese supplementari per pasti |  |  |  |  |
+| a. Per i pasti presi fuori casa, rispettivamente <br>*in caso di lavoro a turni o notturno*<br>(art. 6 cpv. 1 e 2) | [tab] |  |  |  |
+| – deduzione <br>intera | per ogni pasto principale<br>rispettivamente al giorno |  | <br> 15.— |  |
+|  | all’anno |  | 3200.— |  |
+| – mezza deduzione | per ogni pasto principale<br>rispettivamente al giorno |  | <br> 7.50 |  |
+|  | all’anno |  | 1600.— |  |
+| b. *Per soggiorno fuori domicilio*<br>(art. 9 cpv. 2) | [tab] |  |  |  |
+| – deduzione <br>intera | al giorno<br>all’anno |  | 30.—<br>6400.— |  |
+| – deduzione parziale[^16] | al giorno<br>all’anno |  | 22.50<br>4800.— |  |
+| **Altre spese professionali** <br>(art. 7 cpv. 1) |  |  |  |  |
+|  | 3 % del salario netto,<br>minimo all’anno |  | <br>2000.— |  |
+|  | massimo all’anno |  | 4000.— |  |
+| **Professione accessoria** <br>(art. 10) |  |  |  |  |
+|  | 20 % del reddito netto, <br>minimo all’anno |  | <br> 800.— |  |
+|  | massimo all’anno |  | 2400.— |  |
 
-13
+# 2. Deduzione per l’uso di un veicolo privato a partire <br>dall’anno fiscale 2016
 
-Fr.
+L’importo massimo della deduzione ammonta a 3000 franchi all‘anno.
 
-700.—
-–.40
-–.70
+|  |  |  | Fr. |  |
+|---|---|---|---|---|
+| **Deduzione per l’uso di un veicolo privato** <br>(art. 5 cpv. 2 lett. b) |  |  |  |  |
+| – bicicletta, <br>ciclomotore e motocicletta<br>con targa di controllo su <br>fondo giallo | <br><br><br>all’anno |  | <br><br><br>700.— |  |
+| – motocicletta con targa di controllo su fondo bianco | <br>il km |  | –.40 |  |
+| – automobile | il km |  | –.70 |  |
 
-15.—
-3200.—
-7.50
-1600.—
-30.—
-6400.—
-22.50
-4800.—
-
-3 % del salario netto,
-minimo l’anno
-massimo l’anno
-
-2000.—
-4000.—
-
-20 % del reddito netto,
-minimo l’anno
-massimo l’anno
-
-800.—
-2400.—
-
-Introdotta dal n. I dell’O del DFF del 29 giu. 1994 (RU 1994 1673). Nuovo testo giusta il
-n. I dell’O del DFF del 21 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 4077).
-È salvo l’art. 5 cpv. 4 (tariffa graduale delle deduzioni forfetarie in rapporto ai chilometri
-percorsi, deduzione per il viaggio di andata e ritorno a mezzogiorno limitata
-alla deduzione massima accordata per pasti presi fuori casa).
-La deduzione parziale dev’essere applicata se, conformemente all’art. 6 cpv. 2, per uno
-dei pasti principali è concessa soltanto la mezza deduzione.
-
-5
-
-642.118.1
-
-6
-
-Imposte
+[^1]: RU 1993 1363 Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^2]: RS 642.11
+[^3]: RS 642.118
+[^4]: Nuovo testo giusta il n. I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
+[^5]: Nuovo testo giusta il n. I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
+[^6]: Nuovo testo giusta il n. I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
+[^7]: Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^8]: Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^9]: Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^10]: Nuovo testo giusta il n. I dell’O del DFF del 16 apr. 2014, in vigore dal 1° gen. 3026 (RU 2014 1109).
+[^11]: Abrogato dal n. I dell’O del DFF del 16 apr. 2014, con effetto dal 1° gen. 2016 (RU 2014 1109).
+[^12]: Nuovo testo giusta il n. I dell’O del DFF del 6 mar. 2015, in vigore dal 1° gen. 2016 (RU 2015 861).
+[^13]: Nuovo testo giusta il n. I dell’O del DFF del 3 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4887).
+[^14]: [RU 1992 1166]
+[^15]: RU 2006 4887
+[^16]: La deduzione parziale dev’essere applicata se, conformemente all’art. 6 cpv. 2, per uno dei pasti principali è concessa soltanto la mezza deduzione.
