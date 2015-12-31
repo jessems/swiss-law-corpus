@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/23109/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/23112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -2898,9 +2898,9 @@ indice de novembre 2007
 Indemnité de piquet (art. 57)
 – par jour ou nuit
 
-15 francs
+25 francs
 
-indice de novembre 2007
+indice de novembre 2010
 
 Indemnité de garde (art. 58)
 – par heure accomplie la nuit

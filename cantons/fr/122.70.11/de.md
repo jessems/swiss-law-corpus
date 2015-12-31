@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/23109/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/23112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -3094,9 +3094,9 @@ Index November 2007
 Entschädigung für Pikettdienst (Art. 57)
 – Je Tag oder Nacht
 
-15 Fr.
+25 Fr.
 
-Index November 2007
+Index November 2010
 
 Entschädigung für Präsenzdienst (Art. 58)
 – Für jede in der Nacht
