@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.21"
 title: "Verordnung über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131998/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/132002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23498"
 format: "pdf"
 ---
@@ -41,10 +41,10 @@ a. Einrichtungen, die intern oder an dezentral ausgelagerten Arbeitsplätzen meh
 b. Betriebe, die mit dem Ziel der Integration auch Arbeitsplätze für
 invalide Menschen anbieten.
 2 Mit den Beschäftigten werden Einzelarbeitsverträge nach dem
-Schweizerischem Obligationenrecht abgeschlossen. Die Beschäftigten
+Schweizerischen Obligationenrecht abgeschlossen. Die Beschäftigten
 arbeiten nach geregelten Arbeitszeiten und werden gemäss ihrer Leistung entlöhnt.
 
-1. 1. 12 - 75
+1. 1. 16 - 91
 
 1
 
@@ -120,23 +120,23 @@ C. Planung, Steuerung und Finanzierung
 § 11. Neben den Regelungen gemäss § 14 Abs. 2 IEG enthalten Leistungsdie mit den Einrichtungen abgeschlossenen Leistungsvereinbarungen vereinbarungen
 Vorgaben über die Qualität und Wirtschaftlichkeit der Leistungen und (§ 14 IEG)
 über die Anzahl der zur Verfügung zu stellenden Plätze der Einrichtung.
+§ 11 a.8 1 Die Abgeltung an die Einrichtungen erfolgt durch Pau- Leistungsabgeltung
+schalen. Diese bemessen sich nach
+(§ 14 IEG)
+a. dem individuellen Betreuungsbedarf (IBB) der betreuten Personen,
+b. dem Grad der Hilflosigkeit dieser Personen gemäss Bundesgesetz
+vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)3,
+c. dem Betreuungsaufwand in vergleichbaren Einrichtungen.
+2 Wurden einer Einrichtung Subventionen an Bauvorhaben gemäss
+§ 15 IEG gewährt, wird die Abgeltung nach Massgabe der eingesparten Abschreibungs- und Kapitalkosten gekürzt.
 § 12. 1 Als genehmigungspflichtige Bauvorhaben und Anschaf- Bauvorhaben
 fungen im Sinne von § 15 Abs. 1 IEG gelten Neubauten, Umbauten, und AnschafErweiterungsbauten, Instandsetzungen und Anschaffungen, deren Kos- fungen
 (§ 15 IEG)
 ten mindestens Fr. 50 000 betragen. Bei Investitionsprojekten unter a. Genehmigung
 Fr. 50 000 sind die entsprechenden Richtlinien des Kantonalen Sozialamtes zu beachten.
 2 Bei genehmigungspflichtigen Bauvorhaben erstellt die Baudirektion zuhanden des Kantonalen Sozialamtes ein bauliches Gutachten.
-3 Die Genehmigung wird erteilt, wenn
-a. das Bauvorhaben oder die Anschaffung der Bedarfsplanung nach
-§ 13 IEG entspricht,
-b. die Finanzierung des Bauvorhabens oder der Anschaffung sichergestellt ist,
-c. bei Bauvorhaben der Bau und die Räumlichkeiten den Bedürfnissen der invaliden Menschen entsprechen und einer zweckmässigen
-und wirtschaftlichen Betriebsführung dienen.
-§ 13.5 1 Mit der Genehmigung des Bauvorhabens oder der An- b. Subventionen
-schaffung werden die anrechenbaren Ausgaben und die Beitragshöhe
-durch das Kantonale Sozialamt festgelegt.
 
-1. 1. 12 - 75
+1. 1. 16 - 91
 
 3
 
@@ -144,6 +144,18 @@ durch das Kantonale Sozialamt festgelegt.
 
 IEV
 
+3
+
+Die Genehmigung wird erteilt, wenn
+a. das Bauvorhaben oder die Anschaffung der Bedarfsplanung nach
+§ 13 IEG entspricht,
+b. die Finanzierung des Bauvorhabens oder der Anschaffung sichergestellt ist,
+c. bei Bauvorhaben der Bau und die Räumlichkeiten den Bedürfnissen der invaliden Menschen entsprechen und einer zweckmässigen
+und wirtschaftlichen Betriebsführung dienen.
+b. Subventionen
+
+§ 13.5 1 Mit der Genehmigung des Bauvorhabens oder der Anschaffung werden die anrechenbaren Ausgaben und die Beitragshöhe
+durch das Kantonale Sozialamt festgelegt.
 2 Anrechenbar sind Ausgaben für Bauvorhaben und Anschaffungen, die direkt zur Erfüllung der vereinbarten Leistungen notwendig
 sind. Nicht anrechenbar sind
 a. die Kosten für Bauten und Einrichtungen für ausschliesslich berufliche Eingliederungsmassnahmen der Invalidenversicherung,
@@ -164,11 +176,17 @@ mit den Bauarbeiten nicht begonnen und dürfen keine bindenden Kaufverpflichtung
 vor Beginn der betreffenden Arbeiten zu genehmigen.
 3 Die Subventionen können gekürzt werden, wenn Auflagen, Vorschriften dieser Verordnung oder Richtlinien des Kantonalen Sozialamtes missachtet werden.
 
-Rechnungslegung (§ 16
-Abs. 2 IEG)
+4
+
+IEV
+
+855.21
 
 § 15. 1 Die Einrichtungen führen Rechnung. Diese soll
-a. ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens- und Ertragslage der Einrichtung vermitteln,
+Rechnungs(§ 16
+a. ein den tatsächlichen Verhältnissen entsprechendes Bild der Ver- legung
+Abs. 2 IEG)
+mögens- und Ertragslage der Einrichtung vermitteln,
 b. in der Darstellung und der Bewertung stetig sein,
 c. klar und vollständig sein,
 d. dem Bruttoprinzip folgen,
@@ -176,12 +194,6 @@ e. periodengerecht sein,
 f. dem Vorsichtsprinzip folgen.
 2 Die Jahresrechnung umfasst mindestens Bilanz, Betriebsrechnung,
 Anhang und Bericht der Revisionsstelle.
-
-4
-
-IEV
-
-855.21
 
 D. Weitere Bestimmungen
 § 16. 1 Die Ausrichtung von Subventionen an Organisationen Subventionen
@@ -203,17 +215,7 @@ Person und Jahr,
 c. die Höhe des Selbstbehalts und den Grenzbetrag pro Fahrt gemäss
 § 16 d lit. b und c,
 d. den Kostenanteil an ProMobil gemäss § 22 b Abs. 4 IEG.
-§ 16 b.6 Das Kantonale Sozialamt regelt das Verfahren zum Nach- Nachweis der
-Mobilitätsweis der Mobilitätsbehinderung.
-behinderung
-
-§ 16 c.6 1 Die Beurteilung der finanziellen Verhältnisse einer mo- Einkommensbilitätsbehinderten Person richtet sich nach dem steuerbaren Einkom- und Vermögensgrenzen
-men
-– dieser Person, oder
-– des Ehepaares, wenn sie in ungetrennter Ehe lebt, oder
-– der eingetragenen Partner, wenn sie in einer eingetragenen Partnerschaft lebt, oder
-– der Eltern oder des Elternteils, bei dem sie lebt, wenn sie minderjährig ist.
-1. 1. 12 - 75
+1. 1. 16 - 91
 
 5
 
@@ -221,6 +223,18 @@ men
 
 IEV
 
+Nachweis der
+Mobilitätsbehinderung
+
+§ 16 b.6 Das Kantonale Sozialamt regelt das Verfahren zum Nachweis der Mobilitätsbehinderung.
+
+Einkommensund Vermögensgrenzen
+
+§ 16 c.6 1 Die Beurteilung der finanziellen Verhältnisse einer mobilitätsbehinderten Person richtet sich nach dem steuerbaren Einkommen
+– dieser Person, oder
+– des Ehepaares, wenn sie in ungetrennter Ehe lebt, oder
+– der eingetragenen Partner, wenn sie in einer eingetragenen Partnerschaft lebt, oder
+– der Eltern oder des Elternteils, bei dem sie lebt, wenn sie minderjährig ist.
 2 Dieses steuerbare Einkommen, vermehrt um 1/10 des Fr. 100 000
 übersteigenden entsprechenden steuerbaren Vermögens, bildet das
 massgebliche Einkommen für die Bestimmung der Fahransprüche.
@@ -243,37 +257,30 @@ haben.
 5 Personen, die bereits vor Erreichen des AHV-Alters anspruchsberechtigt waren, behalten im AHV-Alter die Anspruchsberechtigung
 gemäss bisherigen Einkommens- und Vermögensgrenzen.
 
-Beteiligung der
-anspruchsberechtigten
-Person an den
-Kosten
-
-§ 16 d.6 Der Anteil an den Kosten der Transportdienstleistung,
-den die anspruchsberechtigte Person selbst tragen muss, setzt sich zusammen aus
-a. einem Grundbetrag in der Höhe eines Einzelbilletts für Erwachsene für 1–2 Zonen, 2. Klasse, des Zürcher Verkehrsverbundes,
-b. einem Selbstbehalt von höchstens 15% der Kosten, soweit diese
-unter dem vereinbarten Grenzbetrag liegen,
-c. den Kosten, soweit sie den Grenzbetrag übersteigen.
-
-Beitragsberechtigte
-Fahrten
-
-§ 16 e.6 Beitragsberechtigt sind Freizeitfahrten von mobilitätsbehinderten Personen, soweit die Transportdienstleistungen unter Beachtung der Voraussetzungen von § 16 f Abs. 1 erbracht werden.
-
-Anschluss bei
-ProMobil
-
-§ 16 f.6 1 Anbieter von Transportdienstleistungen können sich bei
-ProMobil anschliessen, wenn sie
-a. eine Taxikonzession besitzen oder gemeinnützig tätig sind,
-b. Transportdienstleistungen zugunsten von mobilitätsbehinderten
-Personen wirtschaftlich erbringen und
 6
 
 IEV
 
 855.21
 
+§ 16 d.6 Der Anteil an den Kosten der Transportdienstleistung, Beteiligung der
+den die anspruchsberechtigte Person selbst tragen muss, setzt sich zu- anspruchsberechtigten
+sammen aus
+Person an den
+a. einem Grundbetrag in der Höhe eines Einzelbilletts für Erwach- Kosten
+sene für 1–2 Zonen, 2. Klasse, des Zürcher Verkehrsverbundes,
+b. einem Selbstbehalt von höchstens 15% der Kosten, soweit diese
+unter dem vereinbarten Grenzbetrag liegen,
+c. den Kosten, soweit sie den Grenzbetrag übersteigen.
+§ 16 e.6 Beitragsberechtigt sind Freizeitfahrten von mobilitäts- Beitragsbehinderten Personen, soweit die Transportdienstleistungen unter Be- berechtigte
+Fahrten
+achtung der Voraussetzungen von § 16 f Abs. 1 erbracht werden.
+§ 16 f.6 1 Anbieter von Transportdienstleistungen können sich bei Anschluss bei
+ProMobil
+ProMobil anschliessen, wenn sie
+a. eine Taxikonzession besitzen oder gemeinnützig tätig sind,
+b. Transportdienstleistungen zugunsten von mobilitätsbehinderten
+Personen wirtschaftlich erbringen und
 c. über die zum Transport von mobilitätsbehinderten Personen erforderlichen Fahrzeuge und das dafür geschulte Personal verfügen.
 2 ProMobil schliesst mit den Anbietern Leistungsvereinbarungen
 ab. Diese regeln das Nähere insbesondere über Inhalt und Umfang
@@ -285,10 +292,24 @@ ten und gemäss § 22 b Abs. 5 IEG um Subventionen ersuchen, gelten Anbieter
 die Voraussetzungen von § 16 f Abs. 1 lit. a–c sinngemäss.
 2 Das Kantonale Sozialamt regelt das Nähere in Leistungsvereinbarungen.
 
+Übergangsbestimmung zur Änderung vom 1. Juli 2015 (OS 70, 318)
+Die Anpassung der heutigen Leistungsabgeltungen an § 11a erfolgt
+in zwei gleichen Schritten auf den 1. Januar 2016 und den 1. Januar
+2018.
+
+1. 1. 16 - 91
+
+7
+
+855.21
+
+IEV
+
 F. Übergangsbestimmung7
-§ 17. Hat eine Einrichtung nach bisherigem Recht Betriebsbei- Übergangsträge von Bund und Kanton erhalten, werden diese bei gleichbleiben- bestimmung
+Übergangsbestimmung
 (§ 24 IEG)
-den Leistungen in der bisherigen Höhe bis Ende 2010 ausgerichtet.
+
+§ 17. Hat eine Einrichtung nach bisherigem Recht Betriebsbeiträge von Bund und Kanton erhalten, werden diese bei gleichbleibenden Leistungen in der bisherigen Höhe bis Ende 2010 ausgerichtet.
 § 18. Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 Inkrafttreten
@@ -305,8 +326,8 @@ seit 1. Juli 2010.
 In Kraft seit 1. Januar 2012.
 7 Fassung gemäss RRB vom 28. September 2011 (OS 66, 870; ABl 2011, 2839).
 In Kraft seit 1. Januar 2012.
+8 Eingefügt durch RRB vom 1. Juli 2015 (OS 70, 318; ABl 2015-07-10). In Kraft
+seit 1. Januar 2016.
 2
 
-1. 1. 12 - 75
-
-7
+8
