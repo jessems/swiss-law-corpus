@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordonnance du 2 juillet 2008 sur les armes, les accessoires d'armes et les munitions (Ordonnance sur les armes, OArm)"
 short: "OArm"
 lang: "fr"
-version: "2014-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20140315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20140315-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-767-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les armes, les accessoires d’armes et les munitions
 (Ordonnance sur les armes, OArm)
-du 2 juillet 2008 (Etat le 15 mars 2014)
+du 2 juillet 2008 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu la loi du 20 juin 1997 sur les armes (LArm)1,
@@ -24,10 +24,12 @@ arrête:
 
 Chapitre 1
 Section 1
-Art. 1
 
 Dispositions générales
 Définitions
+
+Art. 1
+
 Sprays
 (art. 4, al. 1, let. b, LArm)
 
@@ -55,6 +57,10 @@ pour les pistolets:
 2. la culasse,
 3. le canon;
 
+b.
+
+pour les revolvers:
+
 RO 2008 5525
 1
 RS 514.54
@@ -69,14 +75,13 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 
 1
 
 514.541
+1.
+2.
 
 Equipement
 
-b.
-
-pour les revolvers:
-1. la carcasse,
-2. le canon;
+la carcasse,
+le canon;
 
 c.
 
@@ -466,9 +471,11 @@ transmet une copie de l’autorisation à l’autorité compétente du dernier d
 disposant.
 
 Section 2
-Art. 18
 
 Acquisition d’armes ne nécessitant pas de permis
+
+Art. 18
+
 Devoir de diligence
 (art.10a et 11 LArm)
 
@@ -491,8 +498,9 @@ de deux ans.
 
 3 Si les circonstances font douter l’aliénateur que les conditions permettant pour
 
-l’aliénation soient remplies, il doit exiger de l’acquéreur un extrait du casier judiciaire suisse établi trois mois au plus avant l’aliénation ou demander, avec l’accord écrit
-de l’acquéreur, les informations nécessaires aux autorités ou aux personnes compétentes.
+l’aliénation soient remplies, il doit exiger de l’acquéreur un extrait du casier judiciaire suisse établi trois mois au plus avant l’aliénation ou demander, avec l’accord
+écrit de l’acquéreur, les informations nécessaires aux autorités ou aux personnes
+compétentes.
 4 L’extrait du casier judiciaire suisse doit être conservé avec le contrat écrit. Une
 
 copie de ces deux documents doit être transmise au service cantonal d’enregistrement.9
@@ -637,13 +645,20 @@ l’art. 8, al. 2, LArm.
 3 Si des motifs visés à l’art. 8, al. 2, LArm s’appliquent au représentant légal, il
 
 revient à la société de tir de conserver les armes remises en prêt.
+4 La société de tir concernée veille à la conservation des armes visées à l’art 5, al. 1,
+
+let. b et c, de l’ordonnance sur le tir, qui ont été prêtées à des personnes n’ayant pas
+encore atteint l’âge de 17 ans révolus.14
 
 12
 13
+14
 
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
 (RO 2010 2827).
 RS 512.31
+Introduit par le ch. III de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5071).
 
 9
 
@@ -671,14 +686,15 @@ s’il n’y a pas d’indice contraire, et
 
 b.
 
-si l’acquéreur présente pour une arme donnée une autorisation exceptionnelle ou un permis d’acquisition qui lui a été délivré il y a moins de deux ans ou
-une carte européenne d’arme à feu en cours de validité.
+si l’acquéreur présente pour une arme donnée une autorisation exceptionnelle ou un permis d’acquisition qui lui a été délivré il y a moins de deux ans
+ou une carte européenne d’arme à feu en cours de validité.
 
 3 Si
 
 les circonstances font douter l’aliénateur que les conditions permettant
-l’aliénation soient remplies, il doit exiger de l’acquéreur un extrait du casier judiciaire suisse établi trois mois au plus avant l’aliénation ou demander, avec l’accord écrit
-de l’acquéreur, les informations nécessaires aux autorités ou aux personnes compétentes.
+l’aliénation soient remplies, il doit exiger de l’acquéreur un extrait du casier judiciaire suisse établi trois mois au plus avant l’aliénation ou demander, avec l’accord
+écrit de l’acquéreur, les informations nécessaires aux autorités ou aux personnes
+compétentes.
 
 Chapitre 3
 
@@ -776,16 +792,18 @@ l’écrasement du projectile après le tir est supérieur à 10 % de la longueu
 projectile avant le tir.
 
 Chapitre 4
-Art. 28
 
 Commerce et fabrication d’armes
+
+Art. 28
+
 Demande de patente de commerce d’armes
 (art. 17 LArm)
 
-1 Quiconque veut obtenir une patente de commerce d’armes doit remplir le formulai-
+1 Quiconque veut obtenir une patente de commerce d’armes doit remplir le formu-
 
-re prévu à cet effet et le remettre à l’autorité cantonale compétente, accompagné des
-documents suivants:
+laire prévu à cet effet et le remettre à l’autorité cantonale compétente, accompagné
+des documents suivants:
 a.
 
 un extrait du casier judiciaire suisse établi trois mois au plus avant le dépôt
@@ -827,7 +845,7 @@ est titulaire d’un certificat fédéral de capacité d’armurier.
 
 en Suisse si l’intéressé est titulaire d’une patente de commerce d’armes étrangère
 valable et qu’il en fournit une copie certifiée conforme à l’autorité cantonale compétente.
-Art. 28a14
+Art. 28a15
 
 Demande d’attribution d’un numéro de marquage
 
@@ -845,7 +863,7 @@ Personnes morales
 questions relevant de la loi sur les armes doit être titulaire d’une patente de commerce d’armes.
 2 Il s’assure que les dispositions légales sont respectées.
 
-Art. 3015
+Art. 3016
 
 Inventaire comptable
 (art. 21 LArm)
@@ -856,15 +874,15 @@ sement les documents mentionnés à l’art. 21, al. 2, LArm.
 2 Ils doivent tenir à jour l’inventaire comptable au sens de l’art. 21, al. 1, LArm en
 
 tant que registre dans lequel doivent figurer:
-a.16 la quantité, le type, la désignation, le fabricant, le pays ou le lieu de fabrication, l’Etat exportateur, le calibre, le numéro et les marquages des armes à
+a.17 la quantité, le type, la désignation, le fabricant, le pays ou le lieu de fabrication, l’Etat exportateur, le calibre, le numéro et les marquages des armes à
 feu, des éléments essentiels d’armes à feu et des accessoires d’armes à feu,
 ainsi que la date de la fabrication, de l’acquisition, de l’aliénation, de la
 réparation, du marquage et de l’introduction sur le territoire suisse ou de
 l’exportation;
 
-14
 15
 16
+17
 
 12
 
@@ -898,7 +916,7 @@ le stock.
 quel moment. La consultation doit être refusée aux tiers.
 Art. 31
 
-Marquage des armes à feu17
+Marquage des armes à feu18
 (art. 18a LArm)
 
 1 Les titulaires d’une patente de commerce d’armes font figurer immédiatement et de
@@ -918,7 +936,7 @@ le pays ou le lieu de fabrication;
 
 d.
 
-l’année de fabrication.18
+l’année de fabrication.19
 
 2 En plus du marquage conformément à l’al. 1, les titulaires d’une patente de com-
 
@@ -935,19 +953,19 @@ le numéro de marquage conformément à l’art. 28a;
 
 c.
 
-les deux derniers numéros de l’année durant laquelle les objets ont été introduits en Suisse.19
+les deux derniers numéros de l’année durant laquelle les objets ont été introduits en Suisse.20
 
-3 Pour les armes à feu assemblées, le marquage d’un élément essentiel suffit.20
+3 Pour les armes à feu assemblées, le marquage d’un élément essentiel suffit.21
 4 Les armes à feu, les éléments essentiels d’armes à feu et les accessoires d’armes à
 
 feu ne portant pas les marquages prescrits peuvent être introduits sur le territoire
 suisse aux fins:
 
-17
 18
 19
 20
 21
+22
 
 a.
 
@@ -955,7 +973,7 @@ de perfectionnement;
 
 b.
 
-d’exposition et de démonstration.21
+d’exposition et de démonstration.22
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6781).
@@ -975,9 +993,9 @@ Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 
 Equipement
 
 5 L’OCA peut autoriser d’autres exceptions. L’autorisation doit être limitée dans le
-temps.22
+temps.23
 
-Art. 31a23
+Art. 31a24
 
 Marquage des munitions
 (art. 18b LArm)
@@ -1032,8 +1050,8 @@ Autorisation exceptionnelle pour les modifications interdites
 ros d’armes peuvent être délivrées pour remplacer un élément essentiel d’une arme
 marquée:
 
-22
 23
+24
 
 14
 
@@ -1193,14 +1211,14 @@ les munitions
 1 Les demandes d’autorisation générale visées à l’art. 24c LArm pour l’introduction
 
 sur le territoire suisse à titre professionnel d’armes, de munitions ou d’éléments de
+munitions doivent être adressées à l’OCA, au moyen du formulaire prévu à cet effet,
+et accompagnées d’une copie de la patente de commerce d’armes.
 16
 
 514.541
 
 O sur les armes
 
-munitions doivent être adressées à l’OCA, au moyen du formulaire prévu à cet effet,
-et accompagnées d’une copie de la patente de commerce d’armes.
 2 L’OCA vérifie si les conditions de délivrance de l’autorisation sont remplies.
 3 L’autorisation est valable pendant douze mois.
 
@@ -1258,14 +1276,17 @@ reprises d’au maximum trois armes et des munitions afférentes.
 
 vraisemblable le motif du voyage, notamment en présentant une invitation à participer à une activité en relation avec la chasse ou à une manifestation de tir sportif, et
 que les armes à feu transportées sont inscrites sur la carte européenne d’arme à feu.
+4 …25
+
+25
+
+Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 28 juil. 2010 (RO 2010 2827).
 
 17
 
 514.541
 
 Equipement
-
-4 …24
 
 Art. 41
 
@@ -1303,7 +1324,7 @@ c.
 
 les agents de sécurité mandatés par un Etat dans le cadre des visites officielles annoncées;
 
-d.25 les collaborateurs des autorités étrangères chargées de la surveillance des
+d.26 les collaborateurs des autorités étrangères chargées de la surveillance des
 frontières qui participent en Suisse, en compagnie de collaborateurs d’autorités suisses de surveillance des frontières, à des engagements opérationnels
 aux frontières extérieures de l’espace Schengen.
 Art. 43
@@ -1313,29 +1334,29 @@ déclarer lors de leur introduction sur le territoire douanier suisse
 (art. 23 LArm)
 
 Sont libérés de l’obligation de conduire et de déclarer les marchandises au sens des
-art. 21 et 25 de la loi du 18 mars 2005 sur les douanes26:
+art. 21 et 25 de la loi du 18 mars 2005 sur les douanes27:
 a.
 
-24
-25
 26
+27
+28
 
 18
 
 les membres étrangers du personnel des représentations diplomatiques et
 consulaires, des missions permanentes auprès des organisations internationales et des missions spéciales, si les armes, les éléments essentiels d’armes,
 les munitions et les éléments de munitions sont considérés comme des objets
-Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au le 28 juil. 2010 (RO 2010 2827).
+à usage personnel au sens de la Convention du 26 juin 1990 relative à
+l’admission temporaire28;
 Introduite par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6781).
 RS 631.0
+RS 0.631.24
 
 514.541
 
 O sur les armes
 
-à usage personnel au sens de la Convention du 26 juin 1990 relative à
-l’admission temporaire27;
 b.
 
 les agents de sécurité mandatés par des Etats étrangers lors de visites officielles annoncées, s’ils introduisent sur le territoire douanier suisse leurs
@@ -1347,7 +1368,7 @@ les agents de sécurité mandatés par la Suisse lors de visites officielles
 annoncées à l’étranger, s’ils réintroduisent sur le territoire douanier suisse
 leurs armes et les munitions afférentes;
 
-cbis.28 les collaborateurs des autorités étrangères chargées de la surveillance des
+cbis.29 les collaborateurs des autorités étrangères chargées de la surveillance des
 frontières qui participent en Suisse, en compagnie de collaborateurs d’autorités suisses de surveillance des frontières, à des engagements opérationnels
 aux frontières extérieures de l’espace Schengen;
 d.
@@ -1367,7 +1388,7 @@ Section 4
 
 Exportation
 
-Art. 4429
+Art. 4430
 
 Obligation d’informer et document de suivi
 (art. 22b LArm)
@@ -1377,10 +1398,6 @@ Obligation d’informer et document de suivi
 essentiels vers un Etat Schengen doit en informer l’OCA à l’aide du formulaire
 prévu à cet effet.
 2 L’information doit contenir les indications suivantes:
-
-27
-28
-29
 
 a.
 
@@ -1403,7 +1420,15 @@ e.
 
 le jour d’expédition et le jour d’arrivée prévu.
 
-RS 0.631.24
+3 Si les engins sont exportés par le titulaire d’une patente de commerce d’armes vers
+
+un lieu de destination où se trouve une personne habilitée à faire le commerce
+d’armes, les indications demandées à l’al. 2, let. d et e, ne sont pas nécessaires.
+4 L’OCA établit le document de suivi:
+
+29
+30
+
 Introduite par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6781).
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
@@ -1414,12 +1439,6 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 
 514.541
 
 Equipement
-
-3 Si les engins sont exportés par le titulaire d’une patente de commerce d’armes vers
-
-un lieu de destination où se trouve une personne habilitée à faire le commerce
-d’armes, les indications demandées à l’al. 2, let. d et e, ne sont pas nécessaires.
-4 L’OCA établit le document de suivi:
 
 a.
 
@@ -1432,7 +1451,7 @@ si le requérant présente une attestation officielle de l’Etat de destination
 5 Si l’attestation visée à l’al. 4, let. b, ne peut être fournie, l’OCA peut en délivrer
 
 une.
-Art. 4530
+Art. 4531
 Art. 46
 
 Carte européenne d’arme à feu
@@ -1467,16 +1486,6 @@ droit de posséder sur la carte européenne d’arme à feu.
 
 être prolongée deux fois de deux ans.
 
-30
-
-20
-
-Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 28 juil. 2010 (RO 2010 2827).
-
-514.541
-
-O sur les armes
-
 Chapitre 6
 Conservation, port et transport d’armes et de munitions, port abusif
 d’objets dangereux
@@ -1490,16 +1499,28 @@ formée en arme à feu semi-automatique doit être conservée séparément du re
 l’arme et sous clef.
 2 Les dispositions spéciales de la législation militaire sont réservées.
 
+31
+
+20
+
+Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 28 juil. 2010 (RO 2010 2827).
+
+514.541
+
+O sur les armes
+
 Section 2
-Art. 48
 
 Port d’armes
+
+Art. 48
+
 Permis de port d’armes
 (art. 27 LArm)
 
 1 Quiconque veut obtenir un permis de port d’armes doit remplir le formulaire prévu
-à cet effet et le remettre à l’autorité cantonale compétente, accompagné des documents suivants:
 
+à cet effet et le remettre à l’autorité cantonale compétente, accompagné des documents suivants:
 a.
 
 un extrait du casier judiciaire suisse établi trois mois au plus avant le dépôt
@@ -1524,7 +1545,7 @@ Elle n’a pas besoin de repasser l’examen théorique à cette même condition
 autant que les dispositions légales n’aient pas subi de modification significative et
 qu’il ne fasse aucun doute qu’elle dispose des connaissances suffisantes sur les
 conditions juridiques d’utilisation d’une arme.
-Art. 4931
+Art. 4932
 
 Permis de port d’armes pour les diplomates et les agents de sécurité
 mandatés par un gouvernement étranger
@@ -1532,18 +1553,7 @@ mandatés par un gouvernement étranger
 
 1 Les permis de port d’armes pour les membres étrangers du personnel des représen-
 
-tations diplomatiques et consulaires, des missions permanentes auprès des organisa31
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-
-21
-
-514.541
-
-Equipement
-
-tions internationales et des missions spéciales sont délivrés par l’Office fédéral de la
+tations diplomatiques et consulaires, des missions permanentes auprès des organisations internationales et des missions spéciales sont délivrés par l’Office fédéral de la
 police (fedpol). Celui-ci consulte au préalable le Département fédéral des affaires
 étrangères.
 2 Les permis de port d’armes pour les agents de sécurité mandatés par un gouverne-
@@ -1563,10 +1573,18 @@ compétente les autorisations générales visées à l’art. 27a, al. 2, LArm.
 2 L’autorisation générale règle en particulier:
 
 a.
+32
 
 l’exercice de fonctions de sécurité dans les aéroports;
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
 
+21
+
+514.541
 b.
+
+Equipement
 
 la protection des équipages sur le chemin qui les mène de l’aéroport à leur
 logement;
@@ -1606,8 +1624,6 @@ Conditions générales relatives aux autorisations, formulaires
 
 1 Les autorisations visées dans la LArm sont délivrées si le requérant, notamment:
 
-22
-
 a.
 
 apporte la preuve de son identité;
@@ -1620,10 +1636,6 @@ c.
 
 jouit d’un état de santé physique et mentale n’entraînant pas de risque élevé
 lors de la manipulation d’arme;
-
-514.541
-
-O sur les armes
 
 d.
 
@@ -1640,9 +1652,20 @@ listes (art. 12, al. 3, 15, al. 1, 28, al. 1, 34, al. 1, 35, al. 1, 36, al. 1, 3
 l’aliénation d’une arme ou d’un élément essentiel d’arme sans permis d’acquisition
 d’armes (art. 11, al. 1, LArm). Les formulaires et le contrat-type sont disponibles
 auprès de l’autorité cantonale compétente ou de l’Office fédéral des constructions et
-de la logistique (OFCL).32
+de la logistique (OFCL).33
 3 Les formulaires qui sont remis ou retournés aux autorités compétentes doivent être
 détruits après quinze ans.
+
+33
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
+(RO 2010 2827).
+
+514.541
+
+O sur les armes
 
 Art. 53
 
@@ -1667,39 +1690,15 @@ Art. 54
 
 Procédure après séquestre sans possibilité de restitution
 
-(art. 31, al. 5, LArm)33
+(art. 31, al. 5, LArm)34
 
 1 Si l’objet mis sous séquestre en vertu de l’art. 31 LArm est réalisable, l’autorité
 
-compétente peut en disposer librement.34
+compétente peut en disposer librement.35
 2 Si l’objet n’est pas réalisable, l’autorité compétente peut le conserver, le détruire
 
-ou le remettre à un service scientifique de police criminelle ou à un musée appartenant à une collectivité publique.35
-3 Le propriétaire doit être indemnisé si l’objet ne peut lui être restitué.36
-
-32
-33
-34
-35
-36
-
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
-(RO 2010 2827).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
-(RO 2010 2827).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
-(RO 2010 2827).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
-(RO 2010 2827).
-Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
-(RO 2010 2827).
-
-23
-
-514.541
-
-Equipement
-
+ou le remettre à un service scientifique de police criminelle ou à un musée appartenant à une collectivité publique.36
+3 Le propriétaire doit être indemnisé si l’objet ne peut lui être restitué.37
 4 Si l’objet est vendu, l’indemnité est égale au montant du produit de la réalisation.
 
 Dans les autres cas, elle correspond à la valeur effective de l’objet. Les frais de
@@ -1707,12 +1706,34 @@ conservation et, le cas échéant, de réalisation sont déduits.
 5 S’il n’est pas possible de procéder à l’indemnisation, notamment parce que le
 
 propriétaire est inconnu ou a disparu, le produit de la réalisation est dévolu à l’Etat.
-Art. 54a37
+Art. 54a38
 
 Confiscation définitive en cas d’absence de marquage
 (art. 31 LArm)
 
 L’autorité compétente confisque définitivement les armes à feu, les éléments essentiels d’armes à feu et les accessoires d’armes à feu qui ont été introduits sur le territoire suisse et qui, de manière illégale, n’ont pas été pourvus de marquage conformément à l’art. 31, al. 2.
+34
+35
+36
+37
+38
+
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
+(RO 2010 2827).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
+(RO 2010 2827).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
+(RO 2010 2827).
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010
+(RO 2010 2827).
+Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er juil. 2013
+(RO 2012 6781).
+
+23
+
+514.541
+
+Equipement
 
 Chapitre 8
 
@@ -1730,7 +1751,7 @@ Art. 56
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments38 s’appliquent, sauf disposition particulière de la présente ordonnance.
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments39 s’appliquent, sauf disposition particulière de la présente ordonnance.
 Art. 57
 
 Encaissement
@@ -1743,28 +1764,17 @@ Chapitre 9
 
 Office central des armes
 
-Art. 5839
+Art. 5840
 
 Tâches
 (art. 31c LArm)
 
 1 L’OCA est notamment chargé:
 
-37
-38
 39
+40
 
 24
-
-Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er juil. 2013
-(RO 2012 6781).
-RS 172.041.1
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-
-514.541
-
-O sur les armes
 
 a.
 
@@ -1793,6 +1803,14 @@ f.
 
 de délivrer des autorisations générales aux compagnies aériennes étrangères
 (art. 31c, al. 2, let. f, LArm);
+
+RS 172.041.1
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+
+514.541
+
+O sur les armes
 
 g.
 
@@ -1825,17 +1843,14 @@ l.
 de mettre à la disposition de l’OFCL et des autorités cantonales compétentes, sous forme informatisée, les formulaires prévus par la loi.
 
 Chapitre 10 Traitement et protection des données
-Art. 5940
+Art. 5941
 
 Contenu du DARUE
 
-1 Le fichier DARUE contient les données suivantes à propos des titulaires de paten-
+1 Le fichier DARUE contient les données suivantes à propos des titulaires de pa-
 
-tes de commerce d’armes qui pratiquent le commerce d’armes à feu, d’éléments
+tentes de commerce d’armes qui pratiquent le commerce d’armes à feu, d’éléments
 essentiels d’armes à feu et d’accessoires d’armes à feu:
-
-40
-
 a.
 
 leurs nom, prénom, nom de naissance, date de naissance, adresse et nationalité;
@@ -1843,15 +1858,6 @@ leurs nom, prénom, nom de naissance, date de naissance, adresse et nationalité
 b.
 
 leur numéro de marquage;
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-
-25
-
-514.541
-
-Equipement
 
 c.
 
@@ -1868,11 +1874,26 @@ la référence du fabricant et la représentation graphique du marquage.
 titulaires de patentes de commerce d’armes qui pratiquent le commerce
 d’armes à feu, d’éléments essentiels d’armes à feu et d’accessoires d’armes à feu
 doivent communiquer à l’OCA les données énumérées à l’al. 1, let. a et d.
-Art. 59a41
+Art. 59a42
 
 Contenu du DANTRAG
 
 Le fichier DANTRAG contient:
+
+41
+42
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+
+25
+
+514.541
+
+Equipement
+
 a.
 
 les données concernant la délivrance et le renouvellement d’autorisations
@@ -1888,7 +1909,7 @@ c.
 les données en relation avec la coordination des activités des autorités
 cantonales d’exécution.
 
-Art. 6042
+Art. 6043
 
 Coordonnées et autres données contenues dans les fichiers
 (art. 32b LArm)
@@ -1916,7 +1937,7 @@ dans le DAWA: des données sur le fabricant et le calibre, ainsi que la date
 de la reprise de l’arme à feu par le service compétent de l’administration
 militaire.
 
-Art. 6143
+Art. 6144
 
 Droits d’accès
 
@@ -1924,23 +1945,6 @@ Droits d’accès
 
 consulter en ligne les données du DEWA, du DEBBWA, du DAWA, du DARUE et
 du DANTRAG:
-41
-42
-43
-
-26
-
-Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-
-514.541
-
-O sur les armes
-
 a.
 
 fedpol;
@@ -1957,6 +1961,12 @@ les autorités douanières.
 
 outre, les autorités suivantes peuvent consulter en ligne les données du
 DEBBWA:
+
+43
+44
+
+26
+
 a.
 
 la Base logistique de l’armée;
@@ -1976,6 +1986,14 @@ la Sécurité militaire;
 e.
 
 la Division de la protection des informations et des objets;
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+
+514.541
+
+O sur les armes
 
 f.
 
@@ -1983,16 +2001,16 @@ les commandements cantonaux d’arrondissement.
 
 3 Aux fins d’exécution de leurs tâches en vertu de la loi fédérale du 7 octobre 1994
 
-sur les Offices centraux de police criminelle de la Confédération44, du code de procédure pénale45 et de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins46, la Police judiciaire fédérale et la Division principale
+sur les Offices centraux de police criminelle de la Confédération45, du code de procédure pénale46 et de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins47, la Police judiciaire fédérale et la Division principale
 Coopération policière internationale de fedpol peuvent consulter en ligne les données du DEWA, du DEBBWA, du DAWA et du DANTRAG.
 4 Seul l’OCA est autorisé à accéder aux données du DEWS.
 5 Les droits d’accès sont réglés à l’annexe 3.
 
-Art. 62 à 6347
+Art. 62 à 6348
 Art. 64
 
 Communication des données à un Etat qui n’est lié par aucun des
-accords d’association à Schengen48
+accords d’association à Schengen49
 (art. 32e LArm)
 
 Il y a protection adéquate de la personne concernée au sens de l’art. 32e LArm,
@@ -2000,11 +2018,11 @@ quand des garanties suffisantes, résultant notamment de clauses contractuelles 
 portant sur les données transmises et leur traitement, sont fournies sur les points
 suivants:
 
-44
 45
 46
 47
 48
+49
 
 a.
 
@@ -2018,19 +2036,6 @@ c.
 
 les données ne sont traitées que pour la finalité de la communication des
 données;
-
-RS 360
-RS 312.0
-RS 312.2
-Abrogés par le ch. I de l’O du 4 juin 2010, avec effet au 28 juil. 2010 (RO 2010 2827).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-
-27
-
-514.541
-
-Equipement
 
 d.
 
@@ -2060,39 +2065,71 @@ j.
 
 la sécurité des données est garantie;
 
+RS 360
+RS 312.0
+RS 312.2
+Abrogés par le ch. I de l’O du 4 juin 2010, avec effet au 28 juil. 2010 (RO 2010 2827).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+
+27
+
+514.541
 k.
 
-la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière illicite.
+Equipement
+
+la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière
+illicite.
 
 Art. 65
 
 Droits des personnes concernées
 
 Les droits des personnes concernées sont régis par les dispositions de la loi fédérale
-du 19 juin 1992 sur la protection des données49.
-Art. 6650
+du 19 juin 1992 sur la protection des données50.
+Art. 6651
 
 Durée de conservation des données
 (art. 32c, al. 4, LArm)
 
 1 Les données du DEWA, du DEWS, du DEBBWA, du DAWA, de l’ASWA, du
 
-DARUE et du DANTRAG sont conservées pendant 50 ans.51
+DARUE et du DANTRAG sont conservées pendant 50 ans.52
 2 Les données du système d’information cantonal relatif à l’acquisition d’armes à feu
 
 sont conservées pendant au moins 30 ans.
-Art. 66a52
+Art. 66a53
 
 Journalisation
 
 Le traitement de données dans les fichiers visés à l’art. 32a, al. 1, LArm et dans le
 fichier visé à l’art. 59a de la présente ordonnance est journalisé. Les procès-verbaux
 sont conservés pendant un an.
+Art. 66b54
 
-49
+Archivage
+
+Les données personnelles issues du fichier électronique visé à l’art. 59a sont proposées aux Archives fédérales suisses conformément à l’art. 21 de la loi fédérale du
+19 juin 1992 sur la protection des données55 et à l’art. 6 de la loi fédérale du 26 juin
+1998 sur l’archivage56.
+Art. 66c57
+
+Sécurité des données
+
+1 La sécurité des données est garantie conformément à l’ordonnance du 14 juin 1993
+
+relative à la loi fédérale sur la protection des données58, à l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale59 et aux directives du
 50
 51
 52
+53
+54
+55
+56
+57
+58
+59
 
 28
 
@@ -2103,31 +2140,25 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1e
 (RO 2012 6781).
 Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6781).
+Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+RS 235.1
+RS 152.1
+Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+RS 235.11
+RS 172.010.58
 
 514.541
 
 O sur les armes
 
-Art. 66b53
-
-Archivage
-
-Les données personnelles issues du fichier électronique visé à l’art. 59a sont proposées aux Archives fédérales suisses conformément à l’art. 21 de la loi fédérale du
-19 juin 1992 sur la protection des données54 et à l’art. 6 de la loi fédérale du 26 juin
-1998 sur l’archivage55.
-Art. 66c56
-
-Sécurité des données
-
-1 La sécurité des données est garantie conformément à l’ordonnance du 14 juin 1993
-
-relative à la loi fédérale sur la protection des données57, à l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale58 et aux directives du
 Conseil de l’informatique de la Confédération du 27 septembre 2004 concernant la
-sécurité informatique dans l’administration fédérale59.
+sécurité informatique dans l’administration fédérale60.
 2 L’OCA prend les mesures nécessaires du point de vue organisationnel pour empê-
 
 cher les accès non autorisés aux données.
-Art. 66d60
+Art. 66d61
 
 Règlement de traitement
 
@@ -2148,37 +2179,6 @@ douanière.
 d’introduire des armes sur le territoire suisse celles dont elle a donné entière
 décharge. Si l’autorité qui a délivré les autorisations lui en fait la demande, elle lui
 communique des renseignements sur les armes introduites sur le territoire suisse.
-
-53
-54
-55
-56
-57
-58
-59
-
-60
-
-Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-RS 235.1
-RS 152.1
-Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-RS 235.11
-RS 172.010.58
-Ces directives peuvent être consultées sur Internet à l’adresse suivante:
-www.isb.admin.ch > Thèmes > Sécurité > Bases de la sécurité > Directive de la sécurité
-informatique
-Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-
-29
-
-514.541
-
-Equipement
-
 3 Si
 
 l’administration des douanes constate lors de contrôles que des infractions
@@ -2188,7 +2188,7 @@ réprimées par l’art. 33 LArm ont été commises, elle empêche la personne d
 
 l’administration des douanes, après avoir informé la police des faits, établit le procès-verbal de constat et le remet, avec les objets mis sous séquestre, aux autorités
 d’instruction compétentes en vue de l’ouverture d’une procédure pénale.
-Art. 6861
+Art. 6862
 
 Communications des autorités cantonales à l’OCA
 (art. 30a et 32k LArm)
@@ -2198,6 +2198,26 @@ Communications des autorités cantonales à l’OCA
 
 ainsi que les motifs qui y ont conduit, doivent être immédiatement communiqués à
 l’OCA dans le cadre de la procédure automatisée.
+
+60
+
+61
+62
+
+Ces directives peuvent être consultées sur Internet à l’adresse suivante:
+www.isb.admin.ch > Thèmes > Sécurité > Bases de la sécurité > Directive de la sécurité
+informatique
+Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+
+29
+
+514.541
+
+Equipement
+
 3 La délivrance et la révocation de patentes de commerce d’armes doivent être
 
 immédiatement communiquées à l’OCA dans le cadre de la procédure automatisée.
@@ -2212,17 +2232,10 @@ d’arrondissement communiquent à l’OCA dans le cadre de la procédure automa
 les données suivantes sur les personnes qui se sont vu remettre en propriété à leur
 sortie de l’armée une arme, un élément essentiel d’arme ou un composant d’arme
 spécialement conçu ou qui se sont vu retirer leur arme personnelle ou l’arme qui leur
-a été remise en prêt:62
-a.63 le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et le
+a été remise en prêt:63
+a.64 le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et le
 numéro d’assuré AVS de la personne ainsi que, en cas de retrait de l’arme,
 les circonstances qui ont justifié cette décision;
-
-61
-62
-63
-
-30
-
 b.
 
 le type, le fabricant, la désignation, le calibre et le numéro de l’arme, ainsi
@@ -2232,18 +2245,7 @@ c.
 
 la date de la saisie des données dans le fichier.
 
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6781).
-
-514.541
-
-O sur les armes
-
-Art. 7064
+Art. 7065
 Art. 71
 
 Autorisations exceptionnelles
@@ -2271,6 +2273,23 @@ les couteaux prohibés qui sont utilisés par des personnes handicapées et cert
 personnes titulaires d’une patente de commerce d’armes peuvent se voir
 accorder une autorisation de courtage en Suisse pour plus d’une arme, plus d’un
 élément essentiel d’arme, plus d’un composant d’arme spécialement conçu visé à
+
+63
+64
+65
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6781).
+Abrogé par le ch. I de l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
+
+514.541
+
+O sur les armes
+
 l’art. 5, al. 1, let. a, LArm, ou pour plus d’un accessoire d’arme, si ces personnes
 peuvent prouver que:
 a.
@@ -2294,21 +2313,17 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 12 décembre 2008.
 
-64
-
-Abrogé par le ch. I de l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).
-
 31
 
 514.541
 
 Equipement
 
-Annexe 165
+Annexe 166
 (art. 55)
 
 Emoluments pour le traitement des demandes d’autorisation,
-de permis, de patente, d'homologation et d'attestation et pour la
+de permis, de patente, d'homologation et d’attestation et pour la
 conservation des armes mises sous séquestre
 Les émoluments suivants sont perçus pour le traitement des demandes d’autorisation, de permis, de patente, d’homologation et d’attestation et pour la conservation
 des armes mises sous séquestre:
@@ -2316,14 +2331,7 @@ Francs
 
 a.
 
-b.
-c.
-
-d.
-e.
-f.
-
-65
+66
 
 32
 
@@ -2334,15 +2342,12 @@ permis d’acquisition pour:
 4. autres armes
 5. éléments essentiels d’armes
 
-20.—
-50.—
-50.—
-20.—
+b.
 
 prolongation de l’autorisation d’introduction sur le territoire suisse
 et du permis d’acquisition
 
-20.—
+c.
 
 autorisation exceptionnelle d’acquisition, de courtage ou
 d’introduction sur le territoire suisse:
@@ -2350,38 +2355,46 @@ d’introduction sur le territoire suisse:
 2. des armes visées à l’art. 4, al. 1, let. d, LArm
 3. des armes visées à l’art. 4, al. 1, let. e, LArm
 4. des armes visées à l’art. 5, al. 1, let. a, LArm
-5. des éléments essentiels d’armes et des éléments
-d’armes spécialement conçus visés à l’art. 5, al. 1, let. a
-et b, LArm
+5. des éléments essentiels d’armes et des éléments d’armes spécialement conçus visés à l’art. 5, al. 1, let. a et b, LArm
 6. des armes visées à l’art. 5, al. 1, let. f, LArm
 7. des armes visées à l’art. 5, al. 1, let. b, LArm
 8. d’accessoires d’armes
 
+20.—
+50.—
+50.—
+20.—
+20.—
+
+20.—
+50.—
+50.—
+150.—
 50.—
 120.—
 150.—
 100.—
 
-autorisation exceptionnelle de tirer au moyen d’armes à feu
-automatiques (art. 5, al. 4, LArm)
+d.
+
+autorisation exceptionnelle de tirer au moyen d’armes à feu automatiques (art. 5, al. 4, LArm)
 
 100.—
+
+e.
 
 autorisation exceptionnelle pour les ressortissants de certains Etats
 (art. 7, al. 2, LArm)
 
 150.—
 
+f.
+
 autorisation exceptionnelle de fabrication, de transformation et de
 modifications interdites (plus frais effectifs facturés par l’expert)
 (art. 19 et 20 LArm)
 
 100.—
-
-20.—
-50.—
-50.—
-150.—
 
 Mise à jour selon le ch. II al. 1 de l’O du 4 juin 2010 (RO 2010 2827) et le ch. II de l’O
 du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
@@ -2394,10 +2407,8 @@ Francs
 
 g.
 
-attestation de l’Office central des armes
-(art. 6b, al. 2, et art. 9a, al. 2, LArm et art. 58, let. a)
-
-50.—
+attestation de l’Office central des armes (art. 6b, al. 2, et art. 9a,
+al. 2, LArm et art. 58, let. a)
 
 h.
 
@@ -2427,6 +2438,8 @@ i.
 
 j.
 
+50.—
+
 conservation d’armes:
 1. par arme
 2. conservation cas par cas
@@ -2448,19 +2461,24 @@ prolongation d’une autorisation unique
 
 m. autorisation générale pour les armes autres que des armes à feu
 (art. 37)
-n.
 
 150.—
+
+n.
 
 autorisation générale pour les armes, les éléments essentiels et les
 munitions (art. 38)
 
 150.—
 
+o.
+
 autorisation pour l’introduction sur le territoire suisse à titre non
 professionnel d’armes ou de munitions (art. 39)
 
 50.—
+
+p.
 
 prolongation de l’autorisation visée aux art. 25a, al. 1, et 39, al. 2,
 LArm
@@ -2508,8 +2526,12 @@ prolongation de la durée de validité de la carte européenne d’armes
 
 100.—
 
-o.
-p.
+x.
+
+inscription de l’autorisation sur la carte européenne d’armes à feu
+(art. 25a, al. 2, LArm)
+
+50.—
 
 t.
 u.
@@ -2522,16 +2544,9 @@ Equipement
 
 Francs
 
-34
-
-x.
-
-inscription de l’autorisation sur la carte européenne d’armes à feu
-(art. 25a, al. 2, LArm)
-
-50.—
-
 y.
+
+34
 
 délivrance d’un document de suivi (art. 44, al. 1)
 
@@ -2567,7 +2582,7 @@ CR (dibenz(b,f)-1,4-oxazépine).
 
 Equipement
 
-Annexe 366
+Annexe 367
 (art. 61, al. 5)
 
 Droits d’accès
@@ -2583,111 +2598,109 @@ pas d’accès
 
 Autorités fédérales
 Etat-major fedpol
-DEWA
-
-DEWS
-
-DEBBWA
-
-DAWA
-
-DARUE
-
-DANTRAG
-
-A
-
-A
-
-A
-
-A*
-
-A
-
-A
-
-DEWA
-
-DEWS
-
-DEBBWA
-
-DAWA
-
-DARUE
-
-DANTRAG
-
-B
-
-B
-
-B
-
-A
-
-B
-
-B
-
 Conseiller à la
 protection des données
 
-Services fedpol
+DEWA
 
+DEWS
+
+DEBBWA
+
+DAWA
+
+DARUE
+
+DANTRAG
+
+A
+
+A
+
+A
+
+A*
+
+A
+
+A
+
+DEWA
+
+DEWS
+
+DEBBWA
+
+DAWA
+
+DARUE
+
+DANTRAG
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+Services fedpol
 Office central des armes
 
 Fournisseur de prestations informatiques fedpol
-DEWA
-
-DEWS
-
-DEBBWA
-
-DAWA
-
-DARUE
-
-DANTRAG
-
-A
-
-A
-
-A
-
-A*
-
-A
-
-A
-
-DEWA
-
-DEWS
-
-DEBBWA
-
-DAWA
-
-DARUE
-
-DANTRAG
-
-A
-
-A*
-
 Chef de projet et
 administrateur système
 
+DEWA
+
+DEWS
+
+DEBBWA
+
+DAWA
+
+DARUE
+
+DANTRAG
+
+A
+
+A
+
+A
+
+A*
+
+A
+
+A
+
+DEWS
+
+DEBBWA
+
+DAWA
+
+DARUE
+
+DANTRAG
+
+A
+
+A*
+
 Police judiciaire fédérale
+DEWA
 
 Division Enquêtes
 Engagements spéciaux
 
-66
+67
 
 36
 
@@ -2814,20 +2827,20 @@ I
 Sont abrogées:
 1.
 
-l’ordonnance du 21 septembre 1998 sur les armes67;
+l’ordonnance du 21 septembre 1998 sur les armes68;
 
 2.
 
 l’ordonnance du DFJP du 1er février 2002 sur les munitions soumises à
-interdiction68.
+interdiction69.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…69
+…70
 
-67
 68
 69
+70
 
 38
 
