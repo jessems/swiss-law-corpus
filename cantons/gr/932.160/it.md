@@ -1,46 +1,52 @@
 ---
 jurisdiction: "GR"
 number: "932.160"
-title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
+title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "it"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/39833/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/39839/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
 
 932.160
 
-Ordinanza sulla promozione dello sviluppo economico nel
-Cantone dei Grigioni (Ordinanza sullo sviluppo economico)
-del 14 agosto 2007 (stato 1 marzo 2009)
+Ordinanza sulla promozione dello sviluppo economico nei
+Grigioni (OSE, Ordinanza sullo sviluppo economico)
+del 22 dicembre 2015 (stato 1 gennaio 2016)
 
-emanata dal Governo il 14 agosto 2007
-visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 20 della legge sulla promozione dello sviluppo economico nel Cantone dei Grigioni 2)
+visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 32 cpv. 1 della legge sulla
+promozione dello sviluppo economico nei Grigioni 2)
+emanata dal Governo il 22 dicembre 2015
 
-1. Competenze
+1. Disposizioni generali
 Art. 1
-Dipartimento, Servizio
+Competenze
 1
-Il dipartimento competente per la promozione dello sviluppo economico è il Dipartimento dell'economia pubblica e socialità (Dipartimento). Il servizio cantonale è
-l'Ufficio dell'economia e del turismo (UET).
+Il Dipartimento dell'economia pubblica e socialità (Dipartimento) e l'Ufficio
+dell'economia e del turismo (Ufficio) sono competenti per la promozione dello svi luppo economico.
 2
-Il Dipartimento competente per i nuovi collegamenti di trasporto secondo l'articolo 17b della legge sullo sviluppo economico 3) è il Dipartimento costruzioni, trasporti
-e foreste.
-
-2. Misure generali
+Le domande di prestazioni promozionali devono essere inoltrate all'Ufficio insieme
+a tutta la documentazione necessaria per la valutazione.
 Art. 2
-Studi e concetti
+Mutui
 1
-Possono venire accordati sussidi a studi e concetti se affrontano tematiche che si
-prospettano proficue ai fini dell'economia pubblica o se con essi possono venire promossi progetti importanti per l'economia pubblica.
-
+I mutui vanno assicurati.
+Art. 3
+Attività proprie
+1
+Il Cantone può attuare misure proprie nel quadro di misure federali, dello sviluppo
+regionale, di istituzioni e organizzazioni, della promozione regionale, del marchio
+regionale e di studi e strategie.
+Art. 4
+Fideiussioni per PMI
+1
+Le fideiussioni possono essere concesse se sono state esaurite interamente le possibilità offerte dalle disposizioni legislative su cui si basa la CF OST-SUD cooperativa
+di fideiussione per PMI.
 1)
 2)
-3)
 
 CSC 110.100
-CSC 932.100
 CSC 932.100
 
 * Tabelle con le modifiche in fondo all'atto normativo
@@ -48,406 +54,348 @@ CSC 932.100
 1
 
 932.160
-Art. 3
-Ricerca e sviluppo
-1
-Possono venire accordati sussidi a progetti di ricerca se il progetto è promosso di
-regola anche dalla Confederazione, dall'Unione Europea, dal Fondo nazionale svizzero o da istituzioni simili.
 2
-Possono venire accordati sussidi allo sviluppo di prodotti e servizi se il progetto è
-particolarmente innovativo o di particolare importanza per l'economia regionale.
-Art. 4
-Formazione e perfezionamento professionali riferiti a progetti
-1
-Possono venire accordati sussidi alla formazione ed al perfezionamento professionali riferiti a progetti se con essi
-a)
-viene promosso il trasferimento di conoscenze e di tecnologia tra economia e
-formazione;
-b)
-risultano facilitati in modo determinante nuovi insediamenti o lo sviluppo di
-rami imprenditoriali innovativi oppure
-c)
-può essere promosso lo sviluppo di nuovi settori economici.
+
+La fideiussione può ammontare a un massimo di 500 000 franchi per progetto.
+
 Art. 5
-Istituzioni
+Fondi
 1
-Possono venire accordati sussidi ad istituzioni se
+Sono considerate ubicazioni dotate di potenziale economico le ubicazioni nelle
+quali sono dati i presupposti per uno sviluppo industriale o turistico.
+2
+L'urbanizzazione deve:
 a)
-con ciò vengono create le basi di economia politica o aziendale per lo sviluppo di strategie e concetti di realizzazione per settori, regioni e PMI e se
+corrispondere alle esigenze della prevista utilizzazione; e
 b)
-viene osservato l'accordo di prestazioni da verificare periodicamente.
-2
-Possono venire accordati sussidi ad istituzioni di ricerca se queste sono di particolare importanza per la piazza economica dei Grigioni e se di regola sono riconosciu te a livello internazionale.
+presentare un'elevata qualità.
 3
-Possono venire accettate adesioni che si trovano in correlazione diretta con gli
-obiettivi della legge sullo sviluppo economico.
+Gli investimenti complessivi in fondi devono presentare un adeguato rendimento
+del capitale.
+4
+I fondi vengono trasferiti in diritto di superficie o in proprietà a:
+a)
+imprese che dimostrano una particolare intensità di valore aggiunto e una produttività elevata;
+b)
+istituzioni che contribuiscono al rafforzamento della competitività del Cantone; oppure
+c)
+imprese, istituzioni o enti responsabili per progetti turistici che fanno parte
+della strategia regionale di sviluppo della piazza economica.
 Art. 6
-Premi di incentivazione
+Misure federali
 1
-Possono venire assegnati premi di incentivazione per prestazioni eccellenti per il
-rafforzamento dell'economia grigionese.
-Art. 7
-Progetti di cooperazione
-1
-Possono venire accordati sussidi a progetti di cooperazione interaziendali se questi
-hanno carattere innovativo e contribuiscono ad aumentare la competitività delle imprese coinvolte.
+Possono essere concessi contributi e mutui in base agli accordi di programma relativi alla politica regionale e ad altri programmi di promozione della Confederazione.
 2
-Il Cantone può sostenere progetti di cooperazione con attività proprie.
+Possono essere concessi contributi a organizzazioni internazionali per programmi e
+progetti relativi alla collaborazione transfrontaliera se:
+a)
+viene promosso lo sviluppo economico del Cantone; oppure se
+b)
+vengono consolidate le relazioni internazionali.
+Art. 7
+Strategia regionale di sviluppo della piazza economica
+1
+Le strategie regionali di sviluppo della piazza economica comprendono misure
+coordinate tra i corrispondenti comuni finalizzate al loro sviluppo economico, in
+particolare per quanto concerne le infrastrutture.
+2
+Le misure concernenti le infrastrutture turistiche devono essere accordate agli
+orientamenti strategici della destinazione turistica (strategia di destinazione).
+3
+Le misure vanno classificate secondo gradi di priorità.
+Art. 8
+Inizio anticipato dei lavori o dell'edificazione
+1
+Se in via eccezionale l'istanza competente non può decidere in anticipo in merito
+alla concessione di prestazioni promozionali, essa può autorizzare un inizio anticipato dei lavori o dell'edificazione.
 
 2
 
 932.160
-3. Marketing regionale
-Art. 8
-Promozione regionale
-1
-Il Cantone pianifica e realizza attività di marketing per rafforzare la regione abitativa e la piazza economica dei Grigioni.
-2
-Vengono forniti i servizi necessari per l'insediamento di nuove imprese e per la
-cura delle imprese esistenti.
-3
-I compiti possono essere realizzati anche da organizzazioni partner o in collabora zione con terzi.
+2. Innovazione
 Art. 9
+Progetti innovativi
+1
+Possono essere concessi contributi e mutui a progetti innovativi se questi ultimi:
+a)
+contribuiscono al rafforzamento di un settore o alla diversificazione della
+struttura economica; e se
+b)
+rafforzano lo sviluppo e l'interconnessione delle conoscenze.
+Art. 10
+Reti di competenza
+1
+Possono essere concessi contributi a reti di competenza se:
+a)
+ne possono trarre vantaggio varie imprese;
+b)
+con il coinvolgimento di altre politiche settoriali si sviluppa un valore aggiunto per le imprese; e se
+c)
+viene presentato un finanziamento a lungo termine per il suo esercizio.
+Art. 11
+Trasferimento di conoscenze e tecnologie
+1
+Possono essere concessi contributi a progetti nel quadro della strategia della Confederazione se:
+a)
+ne possono trarre vantaggio varie imprese;
+b)
+i progetti si basano sullo stato più attuale della scienza; e se
+c)
+mirano a un collegamento sovraregionale.
+Art. 12
+Istituti di ricerca
+1
+Possono essere concessi contributi e mutui a istituti di ricerca esistenti se:
+a)
+vengono trattati nuovi temi di ricerca; oppure se
+b)
+viene istituita e sviluppata la collaborazione tematica e istituzionale tra ricerca
+ed economia.
+2
+Possono essere concessi contributi e mutui a nuovi istituti di ricerca se:
+a)
+viene reso possibile un collegamento tra ricerca, formazione e insegnamento;
+e se
+b)
+imprese sostengono finanziariamente la loro costituzione.
+
+3. Sviluppo della piazza economica
+Art. 13
 Sviluppo regionale
 1
-Possono venire accordati sussidi a progetti di sviluppo regionale se
+Possono essere concessi contributi e mutui a progetti di sviluppo della piazza economica se in questo modo:
 a)
-con essi viene aumentata l'attrattività o la competitività di regioni, comuni o
-settori e se
-b)
-vengono creati posti di lavoro.
-2
-Il Cantone può sostenere progetti di sviluppo regionale con attività proprie.
-Art. 10
-Marchio Grigioni
-1
-Possono venire accordati sussidi a progetti o istituzioni per la promozione e la cura
-del marchio regionale Grigioni se
-a)
-questi corrispondono alla strategia e agli obiettivi del Marchio Grigioni e se
-b)
-viene osservato l'accordo di prestazioni da verificare periodicamente.
-2
-Il Cantone può sostenere progetti per la promozione e la gestione del marchio regionale Grigioni con attività proprie.
-
-4. Turismo e impianti sportivi
-4.1. GRIGIONI VACANZE
-Art. 11
-Rappresentanza
-1
-Il Cantone ha diritto ad un seggio nel consiglio di direzione e nell'ufficio di revisione dell'ente Grigioni vacanze.
-Art. 12
-Accordo di prestazioni
-1
-Il Dipartimento conclude con l'ente Grigioni vacanze un accordo di prestazioni che
-è valido di regola per almeno tre anni. Le prestazioni fornite e la loro efficacia ven gono valutate annualmente.
+viene aumentata l'attrattività o la competitività di comuni, regioni o settori; e
+se
 
 3
 
 932.160
-4.2. MANIFESTAZIONI
-Art. 13
-Sussidi, presupposti
-1
-Possono venire accordati sussidi a manifestazioni se
-a)
-queste aumentano il grado di notorietà della regione turistica dei Grigioni ed il
-valore turistico;
 b)
-sono di importanza sovraregionale;
-c)
-coinvolgono il marchio Grigioni nel concetto di comunicazione dell'organizzatore e se
-d)
-sono esaurite le prestazioni proprie dell'organizzatore ed i contributi di terzi.
+
+vengono sviluppate le basi o i presupposti affinché le imprese possano creare
+valore aggiunto e posti di lavoro attrattivi.
 2
-Il Dipartimento disciplina i dettagli della concessione.
-
-4.3. SETTORE ALBERGHIERO
-Art. 14
-Sussidi o mutui, presupposti
-1
-Possono venire accordati sussidi o mutui a progetti di esercizi ricettivi se
+Possono essere concessi contributi e mutui a progetti per il rafforzamento di centri
+regionali se:
 a)
-si tratta di un progetto significativo per l'economia regionale o particolarmente
-innovativo;
+contribuiscono all'ulteriore sviluppo a lungo termine del centro quale piazza di
+lavoro e abitativa;
 b)
-il progetto contribuisce in modo determinante ad assicurare un'offerta turistica
-competitiva nella regione;
+contribuiscono all'approvvigionamento regionale per quanto concerne servizi
+generali, servizi pubblici e infrastrutture;
 c)
-è assicurato un adeguato impiego di capitale proprio ed
+sono previsti dalla strategia regionale di sviluppo della piazza economica;
 d)
-è assicurato un finanziamento di base a prezzi di mercato.
-2
-Il Dipartimento disciplina i dettagli della concessione.
-
-4.4. INFRASTRUTTURE
-Art. 15
-
-Sussidi, presupposti
-1. In generale
-1
-Possono venire accordati sussidi alla costruzione ed al rinnovo di infrastrutture se
-a)
-la promozione del turismo nel comune e nella regione corrisponde ad un'esi genza economica regionale;
-b)
-con il progetto si raggiunge una promozione del turismo;
-c)
-il progetto corrisponde a concetti regionali, viene coordinato con altre misure
-di promozione e tiene conto delle infrastrutture esistenti;
-d)
-sono state fornite prestazioni proprie ragionevoli e le possibili prestazioni di
-terzi sono state esaurite;
+la loro pianificazione e attuazione sono orientate a lungo termine; e se
 e)
-le infrastrutture da costruire sono di regola accessibili a chiunque e se
+la procedura è stata coordinata tra i comuni interessati.
+3
+I centri regionali sono definiti nella pianificazione direttrice.
+Art. 14
+Enti responsabili regionali
+1
+Possono essere concessi contributi a enti responsabili regionali se questi ultimi promuovono lo sviluppo economico sul proprio territorio tramite le loro attività e i loro
+progetti.
+2
+La promozione avviene tramite un mandato di prestazioni del Dipartimento.
+Art. 15
+Infrastrutture di rilevanza sistemica
+1
+Possono essere concessi contributi a infrastrutture di rilevanza sistemica se:
+a)
+si tratta di un progetto particolarmente innovativo o di un progetto che porta
+un beneficio economico particolare;
+b)
+vengono tenute in considerazione le infrastrutture esistenti;
+c)
+vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili
+prestazioni di terzi;
+d)
+esiste un piano aziendale;
+e)
+viene illustrata la sostenibilità economico-aziendale del progetto; e se
 f)
-esiste un concetto aziendale.
+le infrastrutture sono di norma accessibili al pubblico.
+2
+Il progetto risponde a un'esigenza di tutta l'economia se inoltre:
+a)
+grazie al suo effetto e alla sua efficacia rafforza lo sviluppo economico;
+b)
+presenta un potenziale per la creazione di posti di lavoro nell'economia priva ta, nonché per l'incremento del valore aggiunto lungo una catena di valore aggiunto;
+c)
+porta un beneficio economico per diverse imprese a monte e a valle della catena; e se
+d)
+porta un particolare beneficio economico per l'economia regionale.
 
 4
 
 932.160
-2
-
-Per i progetti della Concezione degli impianti sportivi di importanza nazionale (CISIN) e della Concezione degli impianti sportivi di importanza cantonale (CISIC)
-fanno stato le specifiche disposizioni.
 Art. 16
-2. Impianti di risalita e impianti di innevamento
+Impianti sportivi
 1
-Sono accordati sussidi alla costruzione ed al rinnovo di impianti di risalita e impianti di innevamento se questi soddisfano i criteri stabiliti dal Dipartimento.
-Art. 17
-3. CISIN
-1
-Sono accordati sussidi alla costruzione ed al rinnovo di impianti sportivi di importanza nazionale se questi sono contenuti nella CISIN e sostenuti dalla Confederazio ne.
-Art. 18
-4. CISIC
-1
-Possono venire accordati sussidi alla costruzione ed al rinnovo di impianti sportivi
-di importanza cantonale se questi sono contenuti nella CISIC decisa dal Governo.
+Possono essere concessi contributi alla costruzione e al rinnovo di impianti sportivi
+di importanza nazionale se questi ultimi:
+a)
+sono contenuti nella Concezione degli impianti sportivi di importanza nazionale (CISIN);
+b)
+vengono sostenuti dalla Confederazione; e se
+c)
+corrispondono ai principi della Concezione degli impianti sportivi di impor tanza cantonale (CISIC).
+2
+Possono essere concessi contributi alla costruzione e al rinnovo di impianti sportivi
+di importanza cantonale o regionale se questi sono contenuti nella Concezione degli
+impianti sportivi di importanza cantonale (CISIC) del Governo.
 
-5. Industria, artigianato, servizi
-Art. 19
-Sviluppo di PMI
+4. Turismo
+Art. 17
+
+Infrastrutture
+1. Attività ricettiva
 1
-Progetti di PMI esistenti o di nuova costituzione che hanno un potenziale di sviluppo possono essere sostenuti con sussidi o mutui se
+Possono essere concessi contributi e mutui a progetti di strutture ricettive se:
 a)
-vengono creati nuovi posti di lavoro o rivalutati quelli esistenti;
+si tratta di un progetto significativo per l'economia regionale o innovativo;
 b)
-con essi si promuovono innovazioni in settori di particolare interesse per l'economia pubblica grigionese;
+in questo modo si può aumentare la qualità dell'offerta;
 c)
-i mercati di sbocco dell'impresa o del ramo produttivo sono prevalentemente
-situati al di fuori del Cantone;
+è garantito un adeguato impiego di capitale proprio; e se
 d)
-le possibilità di successo del progetto sono indicate in un business plan e
-e)
-è assicurato un finanziamento di base a prezzi di mercato.
-2
-Il Dipartimento disciplina i dettagli della concessione.
-Art. 20
-Apertura verso mercati esteri
+è assicurato un finanziamento di base a condizioni di mercato.
+Art. 18
+2. Impianti di risalita
 1
-Possono venire accordati sussidi per l'apertura verso mercati esteri se
+Possono essere concessi contributi o mutui alla costruzione, al rinnovo e all'ulteriore sviluppo di impianti di trasporto e di innevamento se:
 a)
-con il progetto si creano nuovi posti di lavoro o si rivalutano quelli esistenti;
+in questo modo viene ottimizzata l'offerta generale e viene aumentata la qualità;
 b)
-vi è un concetto di commercializzazione per prodotti e servizi e
+vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili
+prestazioni di terzi; e se
 c)
-si tratta di una prima attività commerciale all'estero.
-2
-Il Cantone può sostenere progetti per l'apertura verso i mercati esteri con attività
-proprie.
+viene illustrata la sostenibilità economico-aziendale.
+Art. 19
+3. Altre infrastrutture turistiche
+1
+Possono essere concessi contributi o mutui alla costruzione, al rinnovo e all'ulteriore sviluppo di altre infrastrutture turistiche se:
+a)
+il progetto porta un beneficio economico oppure è innovativo;
+b)
+il progetto tiene conto di infrastrutture esistenti;
+c)
+vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili
+prestazioni di terzi;
+d)
+esiste un piano aziendale; e se
+e)
+viene illustrata la sostenibilità economico-aziendale del progetto.
 
 5
 
 932.160
-6. Tecnologie dell'informazione e della comunicazione
-Art. 21
-Allacciamento
+Art. 20
+Manifestazioni
 1
-Possono venire accordati sussidi o mutui per l'allacciamento a infrastrutture di tele comunicazione se
+Possono essere concessi contributi a manifestazioni nei Grigioni se:
 a)
-il progetto è di importanza regionale e
+aumentano il valore aggiunto turistico;
 b)
-la redditività del progetto viene presentata in un business plan.
-Art. 22
-Gestione
-1
-Possono venire accordati sussidi per la gestione di servizi di telecomunicazione, in
-particolare per la loro diffusione, se
-a)
-sono di importanza sovraregionale o interessano almeno una destinazione turistica;
-b)
-portano un importante beneficio all'economia pubblica oppure contribuiscono
-al rafforzamento di un settore e
+sono di importanza sovraregionale;
 c)
-le tasse usuali nel settore e altre entrate non sono sufficienti per finanziare i
-servizi.
+presentano un potenziale di sviluppo;
+d)
+sono conformi alla strategia di destinazione;
+e)
+coinvolgono il marchio graubünden nella strategia di comunicazione dell'organizzatore; e se
+f)
+sono esaurite le prestazioni proprie dell'organizzatore e i contributi di terzi.
+Art. 21
+Grigioni Vacanze
+1
+Il Dipartimento stipula un mandato di prestazioni con l'associazione Grigioni Vacanze per la durata di almeno tre anni. La valutazione delle prestazioni avviene annualmente.
+2
+Il mandato di prestazioni comprende attività di commercializzazione in ambito turistico, in particolare nei settori dello sviluppo dei mercati e dei prodotti, del marketing tematico nonché dell'innovazione di sistema.
 
-7. Misure federali
+5. Altri provvedimenti
+Art. 22
+Istituzioni e organizzazioni
+1
+Possono essere concessi contributi a istituzioni e organizzazioni se esse creano le
+basi di economia pubblica o aziendale per lo sviluppo di strategie e piani di attuazio ne per settori, regioni e imprese.
+2
+La promozione avviene tramite un mandato di prestazioni del Dipartimento.
 Art. 23
-Aiuto agli investimenti
+Promozione regionale
 1
-Il Cantone sostiene le organizzazioni regionali nell'elaborazione e nella realizzazio ne di concetti di sviluppo regionali e dei programmi pluriennali conformemente alla
-legge federale sull'aiuto agli investimenti nelle regioni montane (LIM) 1).
+Possono essere concessi contributi a progetti per la pubblicizzazione della piazza
+economica e abitativa dei Grigioni.
 Art. 24
-Programmi di promozione delle strutture
+Marchio regionale
 1
-Il Cantone promuove la partecipazione a programmi di promozione delle strutture
-della Confederazione.
-2
-Il Cantone può erogare sussidi alle spese per i programmi di promozione delle
-strutture anche quando la Confederazione non richiede aiuti finanziari.
+Il trasferimento della gestione del marchio a un terzo avviene tramite un mandato
+di prestazioni del Dipartimento.
 Art. 25
-Nuova politica regionale
+Cooperazioni
 1
-Il Cantone può promuovere progetti sulla base del programma di attuazione della
-Nuova politica regionale. Esso può partecipare a tali progetti, consigliare i responsabili del progetto e sostenerli con sussidi. Esso assolve i compiti assegnatigli dalla
-Confederazione.
-2
-Il Dipartimento disciplina i dettagli della concessione.
-
-1)
+Possono essere concessi contributi a progetti di cooperazione interaziendale dal carattere innovativo e che contribuiscono ad aumentare la competitività delle imprese
+coinvolte.
 
 6
 
-SR 901.1
-
 932.160
-8. Programmi di organizzazioni internazionali
 Art. 26
-Organizzazioni internazionali
+Studi e strategie
 1
-Vengono accordati sussidi a programmi e progetti di organizzazioni internazionali,
-se con il progetto vengono rafforzate relazioni internazionali o viene promosso lo
-sviluppo economico delle regioni.
-2
-Il Cantone può partecipare attivamente a questi progetti.
-3
-Il Cantone può aderire a programmi e progetti di organizzazioni internazionali.
-
-9. Organizzazioni regionali
+Possono essere concessi contributi a studi e strategie, se questi lasciano supporre risultati significativi dal punto di vista economico o costituiscono la base per progetti
+degni di promozione.
 Art. 27
-Prestazioni
+Tecnologie dell'informazione e della comunicazione
 1
-Possono venire accordati sussidi ad organizzazioni regionali se
+Possono essere concessi contributi o mutui per l'allacciamento a tecnologie
+dell'informazione e della comunicazione se:
 a)
-questo permette un management regionale efficiente e se
+con il progetto vengono allacciate varie imprese nelle immediate vicinanze; e
+se
 b)
-viene osservato l'accordo di prestazioni da verificare periodicamente.
-2
-Il Cantone può versare sussidi alle spese di organizzazioni regionali, anche quando
-non sono possibili aiuti finanziari da parte della Confederazione.
-3
-Il Cantone può sostenere le organizzazioni regionali e la collaborazione interregionale con attività proprie.
-Art. 28
-Ammontare dei sussidi
-1
-L'ammontare dei sussidi è determinato
-a)
-dal contenuto e dal successo delle misure concordate con l'UET;
-b)
-dalla produttività del servizio commerciale nel settore della promozione dello
-sviluppo economico.
-
-10. Progetti innovativi
-Art. 29
-Infrastrutture turistiche concorrenziali
-1
-Possono venire accordati sussidi per la costituzione di organizzazioni di gestione
-delle destinazioni (OGD), organizzazioni turistiche future (OTf) o per il riorientamento di Grigioni Vacanze se
-a)
-questi corrispondono al concetto d'attuazione "Strutture concorrenziali e ripartizione dei compiti nel turismo grigionese" e se
-b)
-l'accordo di prestazioni viene rispettato.
-2
-Possono venire accordati sussidi a studi e concetti se questi corrispondono al concetto d'attuazione "Strutture concorrenziali e ripartizione dei compiti nel turismo grigionese".
+tali imprese sono di importanza regionale.
 
 7
-
-932.160
-3
-
-Il Cantone può sostenere progetti per la promozione di infrastrutture turistiche concorrenziali con attività proprie.
-
-11. Procedura
-Art. 30
-Domande
-1
-Domande per prestazioni secondo la presente ordinanza sono da inoltrare all'UET.
-2
-I richiedenti sono tenuti a fornire tutte le informazioni necessarie alla valutazione.
-Art. 30a *
-Inizio anticipato dei lavori o dei lavori di costruzione
-1
-Se, in via eccezionale, la decisione concernente la concessione di prestazioni non
-può essere presa prima, è possibile autorizzare un inizio anticipato dei lavori o dei
-lavori di costruzione.
-2
-In merito decide l'autorità competente per la concessione di prestazioni.
-
-12. Disposizioni finali
-Art. 31
-Abrogazione del diritto previgente
-1
-L'ordinanza sulla promozione dello sviluppo economico nel Cantone dei Grigioni
-del 26 ottobre 20041) è abrogata.
-Art. 32
-Entrata in vigore
-1
-La presente ordinanza entra in vigore insieme alla revisione parziale della legge
-sulla promozione dello sviluppo economico nel Cantone dei Grigioni del 17 aprile
-2007.2)
-
-1)
-2)
-
-8
-
-AGS 2004, FUC 3683
-Entrata in vigore il 1° set. 2007
 
 932.160
 
 Tabella modifiche - Secondo decisione
 Decisione
-14.08.2007
-24.02.2009
+22.12.2015
+
+8
 
 Entrata in vigore
-01.09.2007
-01.03.2009
+01.01.2016
 
 Elemento
 atto normativo
-Art. 30a
 
 Cambiamento
 prima versione
-introduzione
 
 Rimando AGS
--
-
-9
+2015-057
 
 932.160
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-Art. 30a
-
-10
 
 Decisione
-14.08.2007
-24.02.2009
+22.12.2015
 
 Entrata in vigore
-01.09.2007
-01.03.2009
+01.01.2016
 
 Cambiamento
 prima versione
-introduzione
 
 Rimando AGS
--
+2015-057
+
+9
