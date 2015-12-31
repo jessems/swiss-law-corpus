@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.24"
 title: "Verordnung des Kantonsrates zum Asylwesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/9086/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/9088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2505"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 des Kantonsrates zum Asylwesen
 (KR AsylVo)
-vom 24. September 2007 (Stand 1. Januar 2013)
+vom 24. September 2007 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf die Asylgesetzgebung des Bundes und auf das Gesetz vom 24.
@@ -28,7 +28,7 @@ I. Zweck, Geltungsbereich
 Art. 1
 1
 
-Diese Verordnung regelt den Aufenthalt von Asylpersonen2) sowie vorläufig
+Diese Verordnung regelt den Aufenthalt von Asylpersonen 2) sowie vorläufig
 Aufgenommenen3) im Kanton Appenzell Ausserrhoden bis zum Vollzug des
 Entscheides der Bundesbehörden über Gewährung oder Verweigerung des
 Asyls.
@@ -88,11 +88,10 @@ Departemente
 
 1
 
-Das Departement Inneres und Kultur sowie das Departement Sicherheit
-und Justiz beaufsichtigen in ihren Bereichen den Vollzug.
+Das Departement Gesundheit und Soziales sowie das Departement Inneres und Sicherheit beaufsichtigen in ihren Bereichen den Vollzug. *
 2
 
-Das Departement Inneres und Kultur
+Das Departement Gesundheit und Soziales *
 
 a)
 
@@ -103,8 +102,8 @@ e)
 3
 
 sorgt im Kanton für die Bereitstellung von Zentren oder Unterkünften
-des Kantons für Asylpersonen und kann zu diesem Zweck Verträge
-mit öffentlichrechtlichen oder privatrechtlichen Institutionen abschliessen,
+des Kantons für Asylpersonen und kann zu diesem Zweck Verträge mit
+öffentlichrechtlichen oder privatrechtlichen Institutionen abschliessen,
 sorgt für die Koordination zwischen dem Kanton und den Gemeinden,
 namentlich im Bereich der Sozialhilfe und Betreuung,
 unterstützt die Gemeinden bei der Betreuung von Asylpersonen und
@@ -112,7 +111,7 @@ vorläufig Aufgenommenen,
 erlässt Weisungen über das Abrechnungswesen,
 sorgt für eine angemessene Öffentlichkeitsarbeit.
 
-Das Departement Sicherheit und Justiz kann Weisungen über das Asylverfahren und über den Vollzug von Asylentscheiden erlassen.
+Das Departement Inneres und Sicherheit kann Weisungen über das Asylverfahren und über den Vollzug von Asylentscheiden erlassen. *
 
 2
 
@@ -127,8 +126,8 @@ a) Allgemein
 
 1
 
-Der Betreuungsdienst des Departements Inneres und Kultur sowie das Amt
-für Ausländerfragen des Departements Sicherheit und Justiz
+Der Betreuungsdienst des Departements Gesundheit und Soziales sowie
+das Amt für Ausländerfragen des Departements Inneres und Sicherheit *
 a)
 b)
 
@@ -158,7 +157,8 @@ betroffenen Gemeinden ein angemessenes Mitspracherecht ein,
 nimmt die Zuweisungen nach Art. 11 vor und entscheidet über die Aufhebung und Änderung einer Zuweisung,
 unterstützt die Gemeindebehörden im Einzelfall bei Schwierigkeiten
 mit zugewiesenen Asylpersonen und vorläufig Aufgenommenen und
-vertritt dabei gegenüber den Bundesbehörden die Interessen der Gemeinden,
+vertritt dabei gegenüber den Bundesbehörden die Interessen der
+Gemeinden,
 ist zuständig für die kantonale Koordination im Bereich der Rückkehrhilfe und -beratung,
 bestimmt für unbegleitete minderjährige Asylsuchende nach deren Zuweisung in den Kanton unverzüglich eine Vertrauensperson, welche
 deren Interessen im Asylverfahren bis zum Vollzug des Asylentscheides übernimmt.
@@ -281,8 +281,8 @@ Asylpersonen aufgrund der Angaben des Betreuungsdienstes.
 2
 
 Können sich die Gemeinden nicht einigen oder übersteigt die Zahl der
-Asylpersonen diejenige der bereitgestellten Unterkünfte, setzt das Departement Inneres und Kultur die Anzahl der Zuweisungen pro Gemeinde nach
-Massgabe der Bevölkerungszahl fest.
+Asylpersonen diejenige der bereitgestellten Unterkünfte, setzt das Departement Gesundheit und Soziales die Anzahl der Zuweisungen pro Gemeinde
+nach Massgabe der Bevölkerungszahl fest. *
 Art. 12
 
 Unterstützung
@@ -294,8 +294,8 @@ Die Gemeinden sind verantwortlich für die Unterstützungsleistungen zugunsten d
 2
 
 Einzelne Unterstützungsleistungen können in begründeten Fällen, insbesondere der Wirtschaftlichkeit oder einer einheitlichen Praxis wegen, zentral
-durch den Kanton wahrgenommen werden. Das Departement Inneres und
-Kultur hört vor seinem Entscheid die Gemeinden an.
+durch den Kanton wahrgenommen werden. Das Departement Gesundheit
+und Soziales hört vor seinem Entscheid die Gemeinden an. *
 3
 
 Der Kanton ist verantwortlich für die Unterstützungsleistungen in seinen
@@ -367,8 +367,7 @@ Integrationsleistungen sollen vorläufig Aufgenommene bei ihrer sozialen
 und arbeitsmarktlichen Eingliederung unterstützen.
 2
 
-Das Departement Inneres und Kultur kann für den Vollzug Dritte beiziehen
-oder diese Aufgabe an Dritte übertragen.
+Das Departement Gesundheit und Soziales kann für den Vollzug Dritte beiziehen oder diese Aufgabe an Dritte übertragen. *
 
 6
 
@@ -390,7 +389,8 @@ mit den bestehenden Angeboten des sozialen sowie arbeitsmarktlichen Bereiches zu
 3
 
 Bei denjenigen Personen, bei denen sich kein dauernder Aufenthalt in der
-Schweiz abzeichnet, insbesondere während eines laufenden Asylverfahrens, sind Bildungs- und Beschäftigungsprogramme rückkehrorientiert auszugestalten.
+Schweiz abzeichnet, insbesondere während eines laufenden Asylverfahrens,
+sind Bildungs- und Beschäftigungsprogramme rückkehrorientiert auszugestalten.
 Art. 18
 
 Rückkehrberatung und Rückkehrhilfe
@@ -444,8 +444,7 @@ Grundsatz
 
 1
 
-Der Betreuungsdienst erfasst unter Vorbehalt von Art. 21 sämtliche Aufwendungen von Kanton und Gemeinden nach den Abschnitten III. und V.
-sowie Art. 16 und 18. Der Regierungsrat bestimmt,
+Der Betreuungsdienst erfasst unter Vorbehalt von Art. 21 sämtliche Aufwendungen von Kanton und Gemeinden nach den Abschnitten III. und V. sowie Art. 16 und 18. Der Regierungsrat bestimmt,
 a)
 b)
 
@@ -529,20 +528,55 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.02.2012
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
 
 10
 
 Inkrafttreten
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Art. 22 Abs. 2
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 2
+Art. 16 Abs. 2
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 Lf. Nr. / Abl.
 1207 / 2012, S. 262
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 
 Ausserrhodische Gesetzessammlung
 
@@ -550,18 +584,53 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 2
+Art. 16 Abs. 2
 Art. 22 Abs. 2
 
 Beschluss
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
+11.05.2015
 20.02.2012
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2013
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Lf. Nr. / Abl.
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
 1207 / 2012, S. 262
 
 11
