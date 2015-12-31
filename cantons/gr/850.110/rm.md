@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/41110/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/41112/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.110
 
 Ordinaziun davart las stimaziuns uffizialas (OSU)
-dals 19-12-2006 (versiun dals 01-01-2015)
+dals 19-12-2006 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 4 da la lescha davart las stimaziuns uffizialas 1)
 relaschada da la regenza ils 19 da december 2006
@@ -123,32 +123,20 @@ Districts da stimaziun
 1. divisiun
 1
 Il chantun vegn dividì en ils suandants districts da stimaziun:
-a)
-district da stimaziun 1: circuls da Cuira, da Churwalden, dals Tschintg Vitgs,
-da Maiavilla, da Razén, dal Scanvetg, vischnancas da Tumein e da Favugn;
+a) * district da stimaziun 1: regiuns Plaun (senza las vischnancas da Flem e da
+Trin), Landquart e Plessur;
 2
 
 850.110
-b)
-c)
-d)
-e)
-f)
-
-district da stimaziun 2: circuls d'Avras, da la Calanca, da la Tumleastga, da
-Mesauc, da Valragn, da Roveredo, da Schons, da Tusaun, vischnanca da Vaz;
-district da stimaziun 3: circuls d'Alvaschagn (senza vischnanca da Vaz), da
-Belfort, da Bravuogn, da Tavau, da Jenaz, da Claustra, da Küblis, da Luzein,
-da Schiers, da Seewis, da Surses;
-district da stimaziun 4: circuls da la Cadi, da la Foppa, da la Lumnezia, da
-Rueun, da Stussavgia, vischnancas da Flem e da Trin;
-district da stimaziun 5: circuls da la Bregaglia, da Brusio, da l'Engiadin'auta
-(senza las vischnancas da La Punt-Chamues-ch, da Madulain, da S-chanf e da
-Zuoz), dal Puschlav;
-district da stimaziun 6: circuls da Ramosch, da Suot Tasna, da Sur Tasna, da la
-Val Müstair, vischnancas da La Punt-Chamues-ch, da Madulain, da S-chanf e
-da Zuoz.
-
+b) * district da stimaziun 2: regiuns Moesa e Viamala, vischnancas da Surses e da
+Vaz;
+c) * district da stimaziun 3: regiuns Alvra (senza las vischnancas da Surses e da
+Vaz) e Partenz/Tavau;
+d) * district da stimaziun 4: regiun Surselva, vischnancas da Flem e da Trin;
+e) * district da stimaziun 5: regiuns Bernina e Malögia (senza las vischnancas da
+La Punt-Chamues-ch, da Madulain, da S-chanf e da Zuoz);
+f) * district da stimaziun 6: regiun Engiadina bassa/Val Müstair, vischnancas da La
+Punt-Chamues-ch, da Madulain, da S-chanf e da Zuoz.
 Art. 6
 2. cumpetenza
 1
@@ -187,6 +175,7 @@ cumissiun sulet.
 3
 Per stimaziuns che pretendan enconuschientschas spezialas pon vegnir consultads
 experts.
+
 3
 
 850.110
@@ -732,6 +721,12 @@ Conclus
 02-12-2014
 02-12-2014
 02-12-2014
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
 
 14
 
@@ -751,6 +746,12 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -768,6 +769,12 @@ Art. 9 al. 1
 Art. 9 al. 3
 Art. 9 al. 3, a)
 Art. 9 al. 3, b)
+Art. 5 al. 1, a)
+Art. 5 al. 1, b)
+Art. 5 al. 1, c)
+Art. 5 al. 1, d)
+Art. 5 al. 1, e)
+Art. 5 al. 1, f)
 
 Modificaziun
 emprima versiun
@@ -785,12 +792,24 @@ midada
 midada
 integraziun
 integraziun
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2014-034
 2014-034
 2014-034
 2014-034
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 
 850.110
 
@@ -798,6 +817,12 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 5
+Art. 5 al. 1, a)
+Art. 5 al. 1, b)
+Art. 5 al. 1, c)
+Art. 5 al. 1, d)
+Art. 5 al. 1, e)
+Art. 5 al. 1, f)
 Art. 6 al. 4
 Art. 7
 Art. 7 al. 1
@@ -815,6 +840,12 @@ Art. 41 al. 2
 Conclus
 19-12-2006
 24-08-2010
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
+23-06-2015
 28-10-2008
 15-11-2011
 15-11-2011
@@ -832,6 +863,12 @@ Conclus
 Entrada en vigur
 01-01-2007
 01-11-2010
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2009
 01-01-2012
 01-01-2012
@@ -850,6 +887,12 @@ Modificaziun
 emprima versiun
 revisiun totala
 midada
+midada
+midada
+midada
+midada
+midada
+midada
 midada dal titel
 midada
 midada
@@ -864,6 +907,12 @@ midada
 midada
 
 Publicaziun en la CUL
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 2014-034
 2014-034
 2014-034

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/41110/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/41112/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.110
 
 Ordinanza sulle stime ufficiali (OStim)
-del 19 dicembre 2006 (stato 1 gennaio 2015)
+del 19 dicembre 2006 (stato 1 gennaio 2016)
 
 emanata dal Governo il 19 dicembre 2006
 visto l'art. 4 della legge sulle stime ufficiali 1)
@@ -113,27 +113,19 @@ Circondari di stima
 1. Suddivisione
 1
 Il Cantone viene suddiviso nei seguenti circondari di stima:
-a)
-Circondario di stima 1: Circoli di Coira, Churwalden, Fünf Dörfer, Maienfeld,
-Rhäzüns, Schanfigg, Comuni di Tamins e Felsberg;
+a) * Circondario di stima 1: regioni Imboden (senza i Comuni di Flims e Trin),
+Landquart e Plessur;
 
 2
 
 850.110
-b)
-c)
-d)
-e)
-f)
-
-Circondario di stima 2: Circoli di Avers, Calanca, Domleschg, Mesocco, Rheinwald, Roveredo, Schams, Thusis, Comune di Vaz/Obervaz;
-Circondario di stima 3: Circoli di Alvaschein (senza il Comune di Vaz/Obervaz), Belfort, Bergün, Davos, Jenaz, Klosters, Küblis, Luzein, Schiers,
-Seewis, Surses;
-Circondario di stima 4: Circoli di Disentis, Ilanz, Lugnez, Ruis, Safien, Comuni di Flims e Trin;
-Circondario di stima 5: Circoli di Bregaglia, Brusio, Engadina Alta, (senza i
-Comuni di La Punt-Chamues-ch, Madulain, S-chanf e Zuoz), Poschiavo;
-Circondario di stima 6: Circoli di Ramosch, Suot Tasna, Sur Tasna, Val Mü stair, Comuni di La Punt-Chamues-ch, Madulain, S-chanf e Zuoz.
-
+b) * Circondario di stima 2: regioni Moesa e Viamala, Comuni di Surses e
+Vaz/Obervaz;
+c) * Circondario di stima 3: regioni Albula (senza i Comuni di Surses e Vaz/Obervaz) e Prettigovia/Davos;
+d) * Circondario di stima 4: regione Surselva, Comuni di Flims e Trin;
+e) * Circondario di stima 5: regioni Bernina e Maloja (senza i Comuni di La PuntChamues-ch, Madulain, S-chanf e Zuoz);
+f) * Circondario di stima 6: regione Engiadina Bassa/Val Müstair, Comuni di La
+Punt-Chamues-ch, Madulain, S-chanf e Zuoz.
 Art. 6
 2. Competenza
 1
@@ -647,6 +639,12 @@ Decisione
 02.12.2014
 02.12.2014
 02.12.2014
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 
 Entrata in vigore
 01.01.2007
@@ -664,6 +662,12 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -681,6 +685,12 @@ Art. 9 cpv. 1
 Art. 9 cpv. 3
 Art. 9 cpv. 3, a)
 Art. 9 cpv. 3, b)
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, b)
+Art. 5 cpv. 1, c)
+Art. 5 cpv. 1, d)
+Art. 5 cpv. 1, e)
+Art. 5 cpv. 1, f)
 
 Cambiamento
 prima versione
@@ -698,12 +708,24 @@ modifica
 modifica
 introduzione
 introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2014-034
 2014-034
 2014-034
 2014-034
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 
 13
 
@@ -713,6 +735,12 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 5
+Art. 5 cpv. 1, a)
+Art. 5 cpv. 1, b)
+Art. 5 cpv. 1, c)
+Art. 5 cpv. 1, d)
+Art. 5 cpv. 1, e)
+Art. 5 cpv. 1, f)
 Art. 6 cpv. 4
 Art. 7
 Art. 7 cpv. 1
@@ -732,6 +760,12 @@ Art. 41 cpv. 2
 Decisione
 19.12.2006
 24.08.2010
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 28.10.2008
 15.11.2011
 15.11.2011
@@ -749,6 +783,12 @@ Decisione
 Entrata in vigore
 01.01.2007
 01.11.2010
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2009
 01.01.2012
 01.01.2012
@@ -767,6 +807,12 @@ Cambiamento
 prima versione
 revisione totale
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica titolo
 modifica
 modifica
@@ -781,6 +827,12 @@ modifica
 modifica
 
 Rimando AGS
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
+2015-019
 2014-034
 2014-034
 2014-034
