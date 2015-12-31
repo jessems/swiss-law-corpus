@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "329.500"
 title: "Pflegeheim-Rahmenvertrag für die Jahre 2012 bis 2016"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/15850/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/15851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3698"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Pflegeheim-Rahmenvertrag
 329.500
 
 Pflegeheim-Rahmenvertrag für die Jahre 2012 bis 2016 1) 2)
-Vom 15. Dezember 2011 (Stand 1. Januar 2015)
+Vom 15. Dezember 2011 (Stand 1. Januar 2016)
 Der Kanton Basel-Stadt, vertreten durch das Gesundheitsdepartement (nachfolgend Fachdepartement genannt) und der Verband der
 gemeinnützigen Basler Alters- und Pflegeheime (nachfolgend VAP
 genannt),
@@ -411,7 +411,7 @@ Ziffer 5.3
 
 329.500
 
-Tagestaxen 11)
+Tagestaxen 11) 12)
 
 Per 1. Januar 2012 wird der Taxanteil Liegenschaftskosten für die
 Vertragsheime auf CHF 30.00 festgesetzt. Die Erträge aus dem Taxanteil Liegenschaftskosten dürfen ausschliesslich für Liegenschaftszwecke verwendet werden (vgl. Ziffer 6).
@@ -465,8 +465,10 @@ Austrittstag gelten nicht als vorübergehende Abwesenheit.
 1
 
 11)
+12)
 
-Ziffer 5.3: Änderungen siehe Nachträge 1 + 2.
+Ziffer 5.3: Änderungen siehe Nachträge 1, 2 und 3.
+Fassung vom 1. Dezember 2015, wirksam seit 1. Januar 2016 (KB 12.12.2015)
 
 7
 
@@ -723,13 +725,13 @@ Personelles
 
 Ziffer 8.1
 
-Personaldotation 12)
+Personaldotation 13)
 
 1
 
 a)
 
-12)
+13)
 
 Pflege und Betreuung: 0,13 Stelle pro Pflegeplatz, plus 0,369
 Stellen pro RUG-Punkt
@@ -1286,3 +1288,41 @@ Der Präsident: Richard Widmer
 Die Geschäftsführerin: Claudia Roche
 
 2
+
+Pflegeheim-Rahmenvertrag für die Jahre 2012-2016
+
+Nachtrag 3
+
+329.500
+
+Nachtrag 3 zum Pflegeheim-Rahmenvertrag für die Jahre 2012
+bis 20161)
+Vom 1. Dezember / 13. November 2015
+Der Kanton Basel-Stadt, vertreten durch das Gesundheitsdepartement des
+Kantons Basel-Stadt, und der Verband der gemeinnützigen Basler Altersund Pflegeheime (VAP) beschliessen:
+
+I.
+Ziffer 5.3 Tagestaxen (Änderung)
+Per 1. Januar 2016 wird der Taxanteil Liegenschaftskosten für die Vertragsheime auf Fr. 40 festgesetzt. Die Erträge aus dem Taxanteil Liegenschaftskosten dürfen ausschliesslich für Liegenschaftszwecke verwendet
+werden.
+Per 1. Januar 2016 wird der Einheitswert des Taxanteils Pflege auf der
+Basis des CH-Index 2012 BS auf Fr 121.20 festgesetzt.
+
+II.
+Dieser Nachtrag Nr. 3 wird in drei Originalen ausgefertigt und unterzeichnet. Beide Vertragsparteien erhalten je ein Original, ein Original ist für die
+Staatskanzlei bestimmt.
+Dieser Nachtrag ist zu publizieren; er wird am 1. Januar 2016 wirksam.
+
+Basel, 1. Dezember 2015
+Gesundheitsdepartement des Kantons Basel-Stadt
+Regierungsrat, Vorsteher: Dr. Lukas Engelberger
+Der Leiter Gesundheitsversorgung: Dr. Peter Indra
+Basel, 13. November 2015
+Verband der gemeinnützigen Basler Alters- und Pflegeheime
+Der Präsident: Richard Widmer
+Die Geschäftsführerin: Claudia Roche
+
+1)
+
+Vom Regierungsrat genehmigt am 1. 12. 2015.
+1
