@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.212"
 title: "Spitalverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.212/versions/1834/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.212/versions/2176/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1548"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Spitalverordnung
 
 (SpiV)
 
-Vom 02.11.2011 (Stand 01.08.2013)
+Vom 02.11.2011 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -70,20 +70,9 @@ beschliesst:
 
 <sup>2</sup> Die Rechnungsstellung gegenüber dem Kanton erfolgt entsprechend der Regelung im Vertrag.
 
-# 4. Ausbildung
+# 4. … \*
 
-###### § 8 Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe gemäss § 7 Abs. 3 SpiG
-
-<sup>1</sup> Für die Sicherstellung genügender Ausbildungsplätze für nicht-universitäre Gesundheitsberufe erlässt der Regierungsrat ein Reglement. Dieses regelt
-
-- a) die Aufgaben der Steuerungskommission,
-- b) welche Berufe unter die Ausbildungsverpflichtung fallen,
-- c) für welche Berufe die einzelnen Institutionen Ausbildungsplätze anbieten müssen und wie viele,
-- d) die finanziellen Konsequenzen für eine über- oder unterdurchschnittliche Ausbildungsleistung im Rahmen eines Bonus-Malus-Systems.
-
-<sup>2</sup> Das Department ist verantwortlich für die Umsetzung des Reglements und sorgt für eine standardisierte Auswertung der Daten. Mit der Auswertung kann es Dritte beauftragen.
-
-<sup>3</sup> Den Leistungserbringern wird in geeigneter Form Kenntnis von der Auswertung gegeben.
+###### § 8 \* …
 
 # 5. Tarifverfahren
 
@@ -171,7 +160,7 @@ Dr. Peter Grünenfelder
 
 # Anhänge
 
-- [Anhang 01: Anhang 1](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/6466)
+- [Anhang 01: Anhang 1](#)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -179,13 +168,19 @@ Dr. Peter Grünenfelder
 |---|---|---|---|---|
 | 02.11.2011 | 01.01.2012 | Erlass | Erstfassung | 2011/6-17 |
 | 10.04.2013 | 01.08.2013 | § 9 Abs. 1 | geändert | 2013/3-19 |
+| 28.10.2015 | 01.01.2016 | Titel 4. | aufgehoben | 2015/6-19 |
+| 28.10.2015 | 01.01.2016 | § 8 | aufgehoben | 2015/6-19 |
+| 28.10.2015 | 01.01.2016 | Anhang 01 | aufgehoben | 2015/6-19 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.11.2011 | 01.01.2012 | Erstfassung | 2011/6-17 |
+| Titel 4. | 28.10.2015 | 01.01.2016 | aufgehoben | 2015/6-19 |
+| § 8 | 28.10.2015 | 01.01.2016 | aufgehoben | 2015/6-19 |
 | § 9 Abs. 1 | 10.04.2013 | 01.08.2013 | geändert | 2013/3-19 |
+| Anhang 01 | 28.10.2015 | 01.01.2016 | aufgehoben | 2015/6-19 |
 
 [^1]: SAR 331.200
 [^2]: SAR 153.100
