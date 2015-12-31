@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://zh.odat.ch/cc/730.1-085.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/730.1-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -191,7 +191,18 @@ Der Regierungsrat kann für bestimmte Bauten die Erstellung eines Gebäudeenergi
 
 <sup>2</sup> Ausgenommen sind Akte des Regierungsrates.
 
-## 2. Förderung[^14]
+## 2. Stromangebot aus erneuerbaren Energien[^17]
+
+###### § 14a[^17]
+
+<sup>1</sup> Die Stromlieferanten bieten den Endverbraucherinnen und Endverbrauchern im Kanton Zürich in erster Linie ein Produkt aus erneuerbaren Energien an.
+
+<sup>2</sup> Das Produkt kann bei entsprechendem Hinweis auch Strom enthalten, der erzeugt wird:
+
+- a. von Kehrichtverbrennungsanlagen,
+- b. mit Abwärme aus industriellen Prozessen, die nicht hauptsächlich der Energieproduktion dienen.
+
+## 3.[^18] Förderung[^14]
 
 ###### § 15 Gemeinden
 
@@ -201,7 +212,7 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 <sup>1</sup> Der Kanton[^1] kann die Energieplanung, Massnahmen zur rationellen Energienutzung und zur Nutzung von Abwärme und erneuerbaren Energien, die Ausarbeitung von Unterlagen für die Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
 
-<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann[^17]
+<sup>2</sup> Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann[^19]
 
 - a. bis zur Hälfte der beitragsberechtigten Ausgaben
   - 1. an die Energieplanung der Gemeinden,
@@ -217,9 +228,9 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 <sup>2</sup> Die Verordnung bedarf der Genehmigung durch den Kantonsrat.
 
-###### § 18[^10] Strafbestimmung
+###### § 18 Strafbestimmung
 
-<sup>1</sup> Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b, 12 und 13 a Abs. 1 dieses Gesetzes, der dazugehörigen Ausführungsbestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.
+<sup>1</sup> Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b, 12, 13 a Abs. 1 und 14 a dieses Gesetzes, der dazugehörigen Ausführungsbestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.[^18]
 
 <sup>2</sup> Bei Gewinnsucht kann Busse in unbeschränkter Höhe ausgefällt werden.
 
@@ -231,18 +242,18 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 ###### § 19 Änderung bisherigen Rechts
 
-Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^18]
+Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^20]
 
 ###### § 20 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^19].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^21].
 
-# Übergangsbestimmungen[^20]
+# Übergangsbestimmungen[^22]
 
-- 1. [^21]
-- 2. [^7] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^22] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
+- 1.12
+- 2. [^7] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^23] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
 - 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
 
 # Übergangsbestimmung zur Änderung vom 28. Oktober 2013
@@ -267,12 +278,14 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^14]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
 [^15]: Eingefügt durch G vom 11. Juli 2011 (OS 68, 178; ABl 2010, 371). In Kraft seit 1. Juni 2013.
 [^16]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-[^17]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010; (OS 66, 747ABl 2009, 172). In Kraft seit 1. Januar 2012.
-[^18]: Text siehe OS 48, 757.
-[^19]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
-[^20]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
-[^21]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
-[^22]: Aufgehoben per 1. Januar 1999.
-[^23]: LS 700.1.
-[^24]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^25]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^17]: Eingefügt durch G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft seit 1. Januar 2016.
+[^18]: Fassung gemäss G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft seit 1. Januar 2016.
+[^19]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010; (OS 66, 747ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^20]: Text siehe OS 48, 757.
+[^21]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
+[^22]: Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
+[^23]: Aufgehoben per 1. Januar 1999.
+[^24]: LS 700.1.
+[^25]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
+[^26]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^27]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
