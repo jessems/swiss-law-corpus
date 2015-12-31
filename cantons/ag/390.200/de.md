@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "390.200"
 title: "Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/390.200/versions/1748/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/390.200/versions/2222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1396"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Tierseuchengesetz
 
 (EG TSG)
 
-Vom 06.05.2008 (Stand 01.08.2013)
+Vom 06.05.2008 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -57,7 +57,7 @@ beschliesst:
 
 ###### § 4 Lastenverteilung; Grundsatz
 
-<sup>1</sup> Die jährlich anfallenden Kosten der Tierseuchenbekämpfung werden zu 50 % vom Kanton unter Anrechnung der vom Bund geleisteten Beiträge getragen. 50 % der Kosten werden über Tierhalterbeiträge und Viehhandelsgebühren gedeckt.
+<sup>1</sup> Die jährlich anfallenden Kosten der Tierseuchenbekämpfung werden zu 50 % vom Kanton unter Anrechnung der vom Bund geleisteten Beiträge getragen. 50 % der Kosten werden über Tierhalterbeiträge gedeckt. \*
 
 ###### § 5 Tierhalterbeiträge
 
@@ -86,13 +86,11 @@ beschliesst:
 
 <sup>5</sup> Mit Zustimmung der beitragspflichtigen Personen können Tierhalterbeiträge mit zugesicherten landwirtschaftsrechtlichen Ansprüchen verrechnet werden.
 
-###### § 6 Viehhandelsgebühren
-
-<sup>1</sup> Viehhändlerinnen und Viehhändler sind nach den Bestimmungen der Interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) vom 13. September 1943[^3] zur Leistung einer Kaution verpflichtet und haben die vom Regierungsrat im Rahmen der Konkordatsbestimmungen festgesetzten Grund- und Umsatzgebühren zu entrichten.
+###### § 6 \* …
 
 ###### § 7 Finanzierung \*
 
-<sup>1</sup> Für die Tierseuchenbekämpfung werden zweckgebundene Erträge gemäss § 15 Abs. 2 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^4] im Globalbudget verwendet. \*
+<sup>1</sup> Für die Tierseuchenbekämpfung werden zweckgebundene Erträge gemäss § 15 Abs. 2 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^3] im Globalbudget verwendet. \*
 
 <sup>2</sup> … \*
 
@@ -117,9 +115,9 @@ beschliesst:
 
 <sup>1</sup> Als zweckgebundener Ertrag innerhalb des Globalbudgets gelten \*
 
-- a) Beiträge von Bund und Kanton entsprechend den jährlichen Einnahmen gemäss Litera b und c,
+- a) \* Beiträge von Bund und Kanton entsprechend den jährlichen Einnahmen gemäss Litera b,
 - b) Tierhalterbeiträge gemäss § 5,
-- c) Viehhandelsgebühren gemäss § 6,
+- c) \* …
 - d) Erlöse aus der Verwertung jener Tiere, für die der Kanton eine Entschädigung bezahlt,
 - e) alle weiteren Gebühren, die im Zusammenhang mit der Tierseuchenbekämpfung erhoben werden.
 
@@ -202,7 +200,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 20. Oktober 2008*
 
-*Inkrafttreten: 1. Januar 2009*[^5]
+*Inkrafttreten: 1. Januar 2009*[^4]
 
 2008 S. 438
 
@@ -225,12 +223,18 @@ Schmid
 | 05.06.2012 | 01.08.2013 | § 9 Abs. 3 | geändert | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 16 Abs. 2 | geändert | 2013/1-09 |
 | 05.06.2012 | 01.08.2013 | § 17 | aufgehoben | 2013/1-09 |
+| 24.06.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | 2016/2-03 |
+| 24.06.2015 | 01.01.2016 | § 6 | aufgehoben | 2016/2-03 |
+| 24.06.2015 | 01.01.2016 | § 9 Abs. 1, lit. a) | geändert | 2016/2-03 |
+| 24.06.2015 | 01.01.2016 | § 9 Abs. 1, lit. c) | aufgehoben | 2016/2-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2008 | 01.01.2009 | Erstfassung | 2008 S. 438 |
+| § 4 Abs. 1 | 24.06.2015 | 01.01.2016 | geändert | 2016/2-03 |
+| § 6 | 24.06.2015 | 01.01.2016 | aufgehoben | 2016/2-03 |
 | § 7 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
 | § 7 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 7 Abs. 2 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
@@ -241,6 +245,8 @@ Schmid
 | § 8 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 9 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
 | § 9 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 9 Abs. 1, lit. a) | 24.06.2015 | 01.01.2016 | geändert | 2016/2-03 |
+| § 9 Abs. 1, lit. c) | 24.06.2015 | 01.01.2016 | aufgehoben | 2016/2-03 |
 | § 9 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 9 Abs. 3 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 16 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
@@ -248,6 +254,5 @@ Schmid
 
 [^1]: SR 916.40
 [^2]: SR 916.441.22
-[^3]: SAR 396.100
-[^4]: SAR 612.300
-[^5]: RRB vom 19. November 2008 (AGS 2008 S. 446)
+[^3]: SAR 612.300
+[^4]: RRB vom 19. November 2008 (AGS 2008 S. 446)
