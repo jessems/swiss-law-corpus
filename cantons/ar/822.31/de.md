@@ -3,129 +3,85 @@ jurisdiction: "AR"
 number: "822.31"
 title: "Gesetz über den Sonntagsverkauf"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/6762/de"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.31/versions/1060/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1866"
-format: "pdf"
+format: "lexwork"
 ---
 
 822.31
 
-Gesetz
-über den Sonntagsverkauf
-vom 19. September 2011 (Stand 1. Januar 2012)
+Gesetz<br>über den Sonntagsverkauf
+
+vom 19.09.2011 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Auserrhoden,
-gestützt auf Art. 43 der Verfassung des Kantons Appenzell A.Rh. vom 30.
-April 19951),
+
+gestützt auf Art. 43 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995[^1],
+
 beschliesst:
-Art. 1
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-1
+<sup>1</sup> An Sonntagen und staatlich anerkannten Feiertagen[^2] bleiben sämtliche Verkaufsgeschäfte geschlossen. Ausnahmen bedürfen einer Bewilligung der Gemeinde. Vorbehalten bleibt Absatz 2.
 
-An Sonntagen und staatlich anerkannten Feiertagen2) bleiben sämtliche
-Verkaufsgeschäfte geschlossen. Ausnahmen bedürfen einer Bewilligung der
-Gemeinde. Vorbehalten bleibt Absatz 2.
-2
+<sup>2</sup> Die Gemeinden können für jedes Jahr höchstens vier Sonntage bezeichnen, an welchen das Offenhalten der Verkaufsgeschäfte auf ihrem Gebiet, sowie die Beschäftigung der Arbeitnehmenden bewilligungsfrei zulässig sind. Davon ausgeschlossen sind Ostersonntag, Pfingstsonntag, 1. August sowie die den Sonntagen gleichgestellten Feiertage[^3]. Die Gemeinde orientiert das kantonale Arbeitsinspektorat frühzeitig über die Daten.
 
-Die Gemeinden können für jedes Jahr höchstens vier Sonntage bezeichnen, an welchen das Offenhalten der Verkaufsgeschäfte auf ihrem Gebiet,
-sowie die Beschäftigung der Arbeitnehmenden bewilligungsfrei zulässig
-sind. Davon ausgeschlossen sind Ostersonntag, Pfingstsonntag, 1. August
-sowie die den Sonntagen gleichgestellten Feiertage 3). Die Gemeinde orientiert das kantonale Arbeitsinspektorat frühzeitig über die Daten.
-Art. 2
+###### Art. 2 Bewilligung
 
-Bewilligung
+<sup>1</sup> Die Gemeinde kann das Offenhalten von Verkaufsgeschäften an Sonntagen ganz oder teilweise bewilligen, sofern
 
-1
+- a) die Verhältnisse es rechtfertigen, und
+- b) das Verkaufsgeschäft einer Betriebsart angehört, für die das Bundesrecht die Beschäftigung von Arbeitnehmenden an Sonntagen ohne behördliche Bewilligung zulässt.[^4]
 
-Die Gemeinde kann das Offenhalten von Verkaufsgeschäften an Sonntagen ganz oder teilweise bewilligen, sofern
-a)
+<sup>2</sup> Die Gemeinde holt die Stellungnahme des kantonalen Arbeitsinspektorats zur Bewilligungsfähigkeit nach Absatz 1 Buchstabe b ein.
 
-1)
+###### Art. 3 Rechtsschutz
 
-die Verhältnisse es rechtfertigen, und
+<sup>1</sup> Gegen letztinstanzliche Verfügungen der Gemeindebehörden über Bewilligungen kann innert 20 Tagen beim Departement Bau und Volkswirtschaft Rekurs erhoben werden. \*
 
-KV (bGS 111.1)
-Art. 7 V zum BG vom 13. März 1964 über Arbeit in Industrie, Gewerbe und Handel
-(Arbeitsgesetz) (bGS 822.11)
-3)
-Art. 7 V zum BG vom 13. März 1964 über Arbeit in Industrie, Gewerbe und Handel
-(Arbeitsgesetz) (bGS 822.11)
-* vgl. Änderungstabelle am Schluss des Erlasses
-Lf. Nr. 1195 / Abl. 2011, S. 371
-1
-2)
+<sup>2</sup> Gegen Rekursentscheide des Departements Bau und Volkswirtschaft kann innert 30 Tagen beim Obergericht Beschwerde erhoben werden. \*
 
-822.31
-b)
+###### Art. 4 Strafbestimmung
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Wer den Bestimmungen dieses Gesetzes zuwiderhandelt, wird mit einer Busse bestraft.
 
-das Verkaufsgeschäft einer Betriebsart angehört, für die das Bundesrecht die Beschäftigung von Arbeitnehmenden an Sonntagen ohne behördliche Bewilligung zulässt.1)
+###### Art. 5 Aufhebung und Änderung bisherigen Rechts
 
-2
+<sup>1</sup> Das Gesetz vom 25. April 1920 über den Sonntags-Ladenschluss[^5] wird aufgehoben.
 
-Die Gemeinde holt die Stellungnahme des kantonalen Arbeitsinspektorats
-zur Bewilligungsfähigkeit nach Absatz 1 Buchstabe b ein.
-Art. 3
+<sup>2</sup> Das Gesetz vom 25. April 1948 über den Werktags-Ladenschluss[^6] wird wie folgt geändert:[^7]
 
-Rechtsschutz
+###### Art. 6 Schlussbestimmung
 
-1
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^8]
 
-Gegen letztinstanzliche Verfügungen der Gemeindebehörden über Bewilligungen kann innert 20 Tagen beim Departement Volks- und Landwirtschaft
-Rekurs erhoben werden.
-2
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^9]
 
-Gegen Rekursentscheide des Departements Volks- und Landwirtschaft
-kann innert 30 Tagen beim Obergericht Beschwerde erhoben werden.
-Art. 4
+Lf. Nr. / Abl. 1195 / 2011, S. 371
 
-Strafbestimmung
+# Änderungstabelle - Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 19.09.2011 | 01.01.2012 | Erlass | Erstfassung | 1195 / 2011, S. 371 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 
-Wer den Bestimmungen dieses Gesetzes zuwiderhandelt, wird mit einer
-Busse bestraft.
-Art. 5
+# Änderungstabelle - Nach Artikel
 
-Aufhebung und Änderung bisherigen Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 19.09.2011 | 01.01.2012 | Erstfassung | 1195 / 2011, S. 371 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 3 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
-1
-
-Das Gesetz vom 25. April 1920 über den Sonntags-Ladenschluss 2) wird
-aufgehoben.
-2
-
-Das Gesetz vom 25. April 1948 über den Werktags-Ladenschluss3) wird
-wie folgt geändert:4)
-Art. 6
-
-Schlussbestimmung
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.5)
-
-2
-
-Der Regierungsrat bestimmt das Inkrafttreten.6)
-
-1)
-
-Arbeitsgesetz (SR 822.11) und V 2 zum Arbeitsgesetz (SR 822.112)
-aGS I/71
-3)
-bGS 822.32
-4)
-Die Änderung wurde in den betreffenden Erlass eingefügt.
-5)
-Die Referendumsfrist ist am 22. November 2011 unbenützt abgelaufen (Abl. 2011,
-S. 1419).
-6)
-1. Januar 2012 (Abl. 2011, S. 1419)
-2)
-
-2
+[^1]: KV (bGS 111.1)
+[^2]: Art. 7 V zum BG vom 13. März 1964 über Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) (bGS 822.11)
+[^3]: Art. 7 V zum BG vom 13. März 1964 über Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) (bGS 822.11)
+[^4]: Arbeitsgesetz (SR 822.11) und V 2 zum Arbeitsgesetz (SR 822.112)
+[^5]: aGS I/71
+[^6]: bGS 822.32
+[^7]: Die Änderung wurde in den betreffenden Erlass eingefügt.
+[^8]: Die Referendumsfrist ist am 22. November 2011 unbenützt abgelaufen (Abl. 2011, S. 1419).
+[^9]: 1. Januar 2012 (Abl. 2011, S. 1419)
