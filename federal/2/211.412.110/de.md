@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904"
 title: "Verordnung vom 4. Oktober 1993 über das bäuerliche Bodenrecht (VBB)"
 short: "VBB"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20140101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2904_2904_2904/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2904_2904_2904-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 211.412.110
 
 (VBB)
-vom 4. Oktober 1993 (Stand am 1. Januar 2014)
+vom 4. Oktober 1993 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 7 Absatz 1, 10 Absatz 2 und 86 Absatz 2 des Bundesgesetzes
@@ -83,16 +83,13 @@ Nutzungen, Rechte, Lasten und Dienstbarkeiten zu berücksichtigen.
 
 1a. Abschnitt:8 Berechnung der Standardarbeitskraft
 Art. 2a
-1 Für die Festlegung der Betriebsgrösse nach Standardarbeitskräften (SAK) gelten
-die Faktoren von Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 19989.
+1 Für
+
+die Berechnung des Umfangs an Standardarbeitskräften (SAK) je Betrieb
+gelten die Faktoren nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom
+7. Dezember 19989. Bis zum 1. Juli 2016 sind für die Berechnung des Umfangs an
+SAK je Betrieb die Faktoren nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung anwendbar, die bis Ende 2015 galten.10
 2 Ergänzend zu Absatz 1 sind folgende Zuschläge und Faktoren zu berücksichtigen:
-
-7
-8
-9
-10
-
-2
 
 a.
 
@@ -170,37 +167,44 @@ für Pflanzen in Behältern
 
 m. Christbaumkulturen
 
+7
+8
+9
+10
+
+2
+
 0,045 SAK/ha
-
-n.
-
-0,012 SAK/ha.10
-
-betriebseigener Wald
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Febr. 2004
 (AS 2003 4539).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003 , in Kraft seit 1. Jan. 2004
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4539).
 SR 910.91
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3705).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2106
+(AS 2015 4487).
+
+211.412.110
 
 Bäuerliches Bodenrecht. V
 
-211.412.110
+n.
+
+betriebseigener Wald
+
+0,012 SAK/ha.11
 
 3 Auf Sömmerungsbetrieben können eigene und fremde Tiere nach Absatz 2 Buch-
 
 staben a und b nur dann angerechnet werden, wenn der zum Betrieb gehörende
-Sömmerungsbetrieb auf eigene Rechnung und Gefahr bewirtschaftet wird.11
+Sömmerungsbetrieb auf eigene Rechnung und Gefahr bewirtschaftet wird.12
 4 Für die Aufbereitung, die Lagerung und den Verkauf selbstproduzierter landwirt-
 
 schaftlicher Erzeugnisse auf dem Produktionsbetrieb in bereits bestehenden Anlagen
-bemisst sich der Zuschlag in SAK nach dem effektiven Arbeitsaufwand.12
+bemisst sich der Zuschlag in SAK nach dem effektiven Arbeitsaufwand.13
 5 Für Kulturen des produzierenden Gartenbaus sind die SAK-Faktoren und Zuschlä-
 
-ge nach den Absätzen 1 und 2 sinngemäss anwendbar.13
+ge nach den Absätzen 1 und 2 sinngemäss anwendbar.14
 
 2. Abschnitt: Anmerkung im Grundbuch
 Art. 3
@@ -210,7 +214,7 @@ Ausnahmen von der Anmerkungspflicht
 1 Anmerkungen nach Artikel 86 Absatz 1 Buchstabe b BGBB dürfen nur unterblei-
 
 ben, wenn die nichtlandwirtschaftliche Nutzung nach dem Raumplanungsgesetz vom
-22. Juni 1979 (RPG)14 bewilligt wurde.
+22. Juni 1979 (RPG)15 bewilligt wurde.
 2 Grundstücke, die zu einem nichtlandwirtschaftlichen Nebengewerbe im Sinne von
 
 Artikel 3 Absatz 2 BGBB gehören, unterstehen der Anmerkungspflicht immer.
@@ -218,7 +222,7 @@ Art. 4
 
 Löschung der Anmerkungen von Amtes wegen
 
-1 Die Behörden, die nach dem RPG15 Nutzungspläne erlassen, ordnen die Löschung
+1 Die Behörden, die nach dem RPG16 Nutzungspläne erlassen, ordnen die Löschung
 
 der Anmerkungen von Amtes wegen an, wenn diese aufgrund einer rechtskräftigen
 Änderung des Nutzungsplans gegenstandslos werden.
@@ -233,7 +237,10 @@ wegen an, soweit diese gegenstandslos werden.
 13
 14
 15
+16
 
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3705).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3705).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
@@ -249,15 +256,15 @@ SR 700
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-3. Abschnitt: Verfahrenskoordination und Rechtspflege16
-Art. 4a17
+3. Abschnitt: Verfahrenskoordination und Rechtspflege17
+Art. 4a18
 
 Verfahrenskoordination
 
 1 Im Verfahren um Bewilligung von Ausnahmen vom Realteilungs- und Zerstücke-
 
 lungsverbot und im Verfahren um Erlass einer entsprechenden Feststellungsverfügung oder einer solchen über die Nicht-Anwendbarkeit des BGBB stellt die Bewilligungsbehörde nach diesem Gesetz der kantonalen Behörde, die für den Entscheid
-über Bauvorhaben ausserhalb der Bauzonen zuständig ist (Art. 25 Abs. 2 RPG18), die
+über Bauvorhaben ausserhalb der Bauzonen zuständig ist (Art. 25 Abs. 2 RPG19), die
 Akten zum Erlass einer Verfügung zu, wenn auf einem betroffenen Grundstück eine
 Baute oder Anlage besteht und sich diese ausserhalb einer Bauzone im Sinne des
 Raumplanungsrechts befindet.
@@ -276,21 +283,21 @@ das betroffene Grundstück dem BGBB unterstellt bleiben muss.
 
 Art. 5
 
-Zuständigkeit des Bundesamtes für Justiz19
+Zuständigkeit des Bundesamtes für Justiz20
 
 1 Das Bundesamt für Justiz ist berechtigt, Beschwerde beim Bundesgericht zu erhe-
 
 ben gegen letztinstanzliche kantonale Beschwerdeentscheide, die sich auf das BGBB
-oder auf das Bundesgesetz vom 4. Oktober 198520 über die landwirtschaftliche Pacht
-stützen.21
+oder auf das Bundesgesetz vom 4. Oktober 198521 über die landwirtschaftliche Pacht
+stützen.22
 2 Letztinstanzliche kantonale Entscheide sind dem Bundesamt für Justiz zu eröffnen.
 
-16
 17
 18
 19
 20
 21
+22
 
 4
 
@@ -317,37 +324,37 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 28. Dezember 195122 über die Schätzung des landwirtschaftlichen Ertragswerts;
+die Verordnung vom 28. Dezember 195123 über die Schätzung des landwirtschaftlichen Ertragswerts;
 
 b.
 
-die Verordnung vom 16. November 194523 über die Entschuldung landwirtschaftlicher Heimwesen;
+die Verordnung vom 16. November 194524 über die Entschuldung landwirtschaftlicher Heimwesen;
 
 c.
 
-die Verordnung vom 16. November 194524 über die Verhütung der Überschuldung landwirtschaftlicher Liegenschaften;
+die Verordnung vom 16. November 194525 über die Verhütung der Überschuldung landwirtschaftlicher Liegenschaften;
 
 d.
 
-die Artikel 37–44 der Verordnung vom 30. Oktober 191725 betreffend die
+die Artikel 37–44 der Verordnung vom 30. Oktober 191726 betreffend die
 Viehverpfändung.
 
 Art. 7
 
 Änderung bisherigen Rechts
 
-…26
+…27
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-22
 23
 24
 25
 26
+27
 
 [AS 1951 1287, 1979 804, 1986 975]
 [BS 9 112, AS 1952 1120, 1962 1273 Art. 54 Abs. 1 Ziff. 4]
@@ -361,21 +368,22 @@ Die Änderungen können unter AS 1993 2904 konsultiert werden.
 
 Ergänzungs- und Ausführungserlasse zum ZGB
 
-Anhang 127
+Anhang 128
 
-27
+28
 
 6
 
-Der Anhang und seine Änd. wird in der Amtlichen Sammlung (AS) nicht veröffentlicht,
-kann aber beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, bezogen werden (siehe AS 1995 5147, 2003 4539).
+Der Anhang wird in der AS nicht veröffentlicht, kann aber beim Bundesamt für Bauten
+und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, bezogen werden
+(AS 1995 5147, 2003 4539).
 
 Bäuerliches Bodenrecht. V
 
 211.412.110
-Anhang 228
+Anhang 229
 
-28
+29
 
 Eingefügt durch Ziff. II der V vom 25. Okt. 1995 (AS 1995 5147). Aufgehoben durch
 Ziff. II Abs. 2 der V vom 26. Nov. 2003, mit Wirkung seit 1. Febr. 2004 (AS 2003 4539).
