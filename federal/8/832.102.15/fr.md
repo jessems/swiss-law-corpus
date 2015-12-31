@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI)"
 short: "ORe-DFI"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20140101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur les réserves dans l’assurance-maladie sociale
 832.102.15
 
 (ORe-DFI)
-du 18 octobre 2011 (Etat le 1er janvier 2014)
+du 18 octobre 2011 (Etat le 1er janvier 2016)
 
 Le Département fédéral de l’intérieur (DFI),
-vu les art. 78, al. 5, 78a, al. 2, et 78c, al. 3, de l’ordonnance du 27 juin 1995
-sur l’assurance-maladie (OAMal)1,
+vu les art. 10, al. 5, 11, al. 2, et 13, al. 3, de l’ordonnance du 18 novembre 2015
+sur la surveillance de l’assurance-maladie sociale (OSAMal)1,2
 arrête:
 
 Section 1
@@ -36,7 +36,7 @@ Evaluation des actifs
 marché sûre les espèces, les emprunts d’Etat et les actions cotées en bourse.
 2 Seuls les instruments financiers cotés sont considérés comme actifs comparables
 
-au sens de l’art. 78, al. 2, OAMal.
+au sens de l’art. 10, al. 2, OSAMal3.
 3 S’il n’existe pas d’actifs comparables, la valeur proche du marché peut être déter-
 
 minée sur la base d’un modèle:
@@ -70,13 +70,19 @@ risques des placements de capitaux.
 
 RO 2011 4767
 1
-RS 832.102
+RS 832.121
+2
+Nouvelle teneur selon l’art. 3 de l’O du DFI du 25 nov. 2015 sur les régions de primes, en
+vigueur depuis le 1er janv. 2016 (RO 2015 5099).
+3
+Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du
+18 juin 2004 sur les publications officielles (RS 170.512).
 
 1
 
 832.102.15
 
-Assurance-maladie
+Assurance en cas de maladie et d’accidents
 
 Section 2
 
@@ -91,7 +97,8 @@ Risque actuariel
 
 est calculé séparément pour l’assurance obligatoire des soins, l’assurance
 d’indemnités journalières (individuelle et collective) et pour la réassurance selon
-l’art. 12, al. 4, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)2.
+l’art. 28 de la loi fédérale du 26 septembre 2014 sur l’assurance-maladie sociale
+(LSAMal)4 5.
 
 3 La répartition du résultat actuariel possible est estimée sur la base d’une loi de
 
@@ -99,9 +106,9 @@ Gauss. Sa moyenne correspond au résultat prévu par l’assureur au début de l
 La variance est calculée pour chaque branche d’assurance mentionnée à l’al. 2, en
 tenant compte du risque de fluctuations aléatoires dans les prestations ainsi que
 d’une évolution inattendue des prestations et de la compensation des risques.
-4 Si l’assureur a fait réassurer des prestations selon l’art. 14 LAMal, la diminution du
+4 Si l’assureur a fait réassurer des prestations selon l’art. 28 LSAMal6, la diminution
+du risque qui en résulte sera prise en compte.
 
-risque qui en résulte sera prise en compte.
 Art. 4
 
 Risque de marché
@@ -133,23 +140,29 @@ Scénarios
 1 Afin de couvrir les risques qui ont des effets plus négatifs sur l’évaluation des
 
 actifs ou des passifs que les risques d’une année normale, des événements
+
+4
+5
+6
+
+2
+
+RS 832.12
+Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du
+18 juin 2004 sur les publications officielles (RS 170.512).
+Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du
+18 juin 2004 sur les publications officielles (RS 170.512).
+
+Réserves dans l’assurance-maladie sociale. O du DFI
+
+832.102.15
+
 hypothétiques ou des combinaisons d’événements (scénarios) sont définis et leurs
 probabilités respectives de survenance sont déterminées.
 2 L’Office fédéral de la santé publique (OFSP) peut autoriser un assureur, à sa
 
 demande, à évaluer les scénarios selon des méthodes simplifiées.
-
-2
-
-2
-
-RS 832.10
-
-Réserves dans l’assurance-maladie sociale. O du DFI
-
 Art. 7
-
-832.102.15
 
 Procédure d’agrégation
 
@@ -165,7 +178,7 @@ lités de survenance.
 réserves disponibles au début de l’année, compte tenu de la répartition du risque
 agrégé selon les al. 1 et 2, et déduction faite d’un montant couvrant le risque de
 crédit.
-Art. 83
+Art. 87
 
 Formulaire électronique
 
@@ -197,7 +210,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-3
+7
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6257).
@@ -206,17 +219,17 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depui
 
 832.102.15
 
-Assurance-maladie
+Assurance en cas de maladie et d’accidents
 
-Annexe4
+Annexe8
 (art. 8)
 
-Formulaire électronique pour le calcul
-du niveau minimal des réserves5
+Formulaire électronique pour le calcul du niveau minimal
+des réserves9
 
-4
+8
 
-5
+9
 
 4
 

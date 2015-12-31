@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Verordnung des EDI vom 18. Oktober 2011 über die Reserven in der sozialen Krankenversicherung (ResV-EDI)"
 short: "ResV-EDI"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20140101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung des EDI
 über die Reserven in der sozialen Krankenversicherung
 (ResV-EDI)
-vom 18. Oktober 2011 (Stand am 1. Januar 2014)
+vom 18. Oktober 2011 (Stand am 1. Januar 2016)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf die Artikel 78 Absatz 5, 78a Absatz 2 und 78c Absatz 3 der Verordnung
-vom 27. Juni 19951 über die Krankenversicherung (KVV),
+gestützt auf die Artikel 10 Absatz 5, 11 Absatz 2 und 13 Absatz 3 der soziale
+Krankenversicherungsaufsichtsverordnung vom 18. November 20151 (KVAV),2
 verordnet:
 
 1. Abschnitt: Bewertung der Aktiven und der Verpflichtungen
@@ -29,7 +29,7 @@ Bewertung der Aktiven
 1 Als Aktiven, für die ein sicherer Marktwert vorhanden ist, gelten insbesondere
 
 Barmittel, Staatsanleihen und kotierte Aktien.
-2 Als vergleichbare Aktiven im Sinne von Artikel 78 Absatz 2 KVV dürfen nur
+2 Als vergleichbare Aktiven im Sinne von Artikel 10 Absatz 2 KVAV3 dürfen nur
 
 kotierte Finanzinstrumente berücksichtigt werden.
 3 Existieren keine vergleichbaren Aktiven, so ist ein marktnaher Wert durch ein
@@ -64,13 +64,19 @@ beinhalten.
 
 AS 2011 4767
 1
-SR 832.102
+SR 832.121
+2
+Fassung gemäss Art. 3 der V des EDI vom 25. Nov. 2015 über die Prämienregionen, in
+Kraft seit 1. Jan. 2016 (AS 2015 5099).
+3
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
 
 1
 
 832.102.15
 
-Krankenversicherung
+Kranken- und Unfallversicherung
 
 2. Abschnitt: Modell zur Ermittlung der Mindesthöhe der Reserven
 Art. 3
@@ -81,14 +87,15 @@ Versicherungstechnisches Risiko
 2 Es wird für die obligatorische Krankenpflegeversicherung, für die Taggeldversi-
 
 cherung (Einzel- und Kollektivversicherung) sowie für die Rückversicherung nach
-Artikel 12 Absatz 4 des Bundesgesetzes vom 18. März 19942 über die Krankenversicherung (KVG) separat ermittelt.
+Artikel 28 des Krankenversicherungsaufsichtsgesetzes vom 26. September 20144
+(KVAG)5 separat ermittelt.
 3 Die Verteilung des möglichen versicherungstechnischen Erfolgs wird durch eine
 
 Normalverteilung approximiert. Deren Mittelwert entspricht dem vom Versicherer
 am Anfang des Jahres erwarteten Erfolg. Die Varianz wird für die einzelnen Versicherungszweige nach Absatz 2 errechnet; dabei werden das Risiko zufälliger
 Schwankungen der Leistungen sowie eine unerwartete Entwicklung von Leistungen
 und Risikoausgleich berücksichtigt.
-4 Hat der Versicherer Leistungen nach Artikel 14 KVG rückversichern lassen, so
+4 Hat der Versicherer Leistungen nach Artikel 28 KVAG6 rückversichern lassen, so
 
 wird dem dadurch verminderten Risiko Rechnung getragen.
 Art. 4
@@ -115,23 +122,29 @@ Szenarien
 1 Zur Abdeckung von Risiken, die sich auf die Bewertung der Aktiven oder der
 
 Passiven der Krankenversicherer ungünstiger als die Risiken eines Normaljahrs
+
+4
+5
+6
+
+2
+
+SR 832.12
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
+
+Reserven in der sozialen Krankenversicherung. V des EDI
+
+832.102.15
+
 auswirken, werden hypothetische Ereignisse oder die Kombination von Ereignissen
 (Szenarien) sowie entsprechende Eintrittswahrscheinlichkeiten vorgegeben.
 2 Das Bundesamt für Gesundheit (BAG) kann dem einzelnen Versicherer auf dessen
 
 Antrag vereinfachte Methoden zur Auswertung der Szenarien gestatten.
-
-2
-
-2
-
-SR 832.10
-
-Reserven in der sozialen Krankenversicherung. V des EDI
-
 Art. 7
-
-832.102.15
 
 Aggregationsverfahren
 
@@ -146,7 +159,7 @@ scheinlichkeiten berücksichtigt.
 Verteilung der möglichen Reservebestände am Jahresende unter Berücksichtigung
 der nach den Absätzen 1 und 2 aggregierten Risikoverteilung und abzüglich eines
 Betrags zur Deckung des Kreditrisikos.
-Art. 83
+Art. 87
 
 Elektronisches Formular
 
@@ -172,7 +185,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-3
+7
 
 Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6257).
@@ -181,17 +194,17 @@ Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 20
 
 832.102.15
 
-Krankenversicherung
+Kranken- und Unfallversicherung
 
-Anhang4
+Anhang8
 (Art. 8)
 
 Elektronisches Formular zur Ermittlung
-der Mindesthöhe der Reserven5
+der Mindesthöhe der Reserven9
 
-4
+8
 
-5
+9
 
 4
 
