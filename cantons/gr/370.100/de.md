@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51065/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 370.100
 
 Gesetz über die Verwaltungsrechtspflege (VRG)
-Vom 31. August 2006 (Stand 1. Januar 2011)
+Vom 31. August 2006 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 der Kantonsverfassung2),
@@ -31,10 +31,11 @@ Sonderbestimmungen in anderen Erlassen bleiben vorbehalten.
 Private werden einer Verwaltungsbehörde gleichgestellt, soweit sie in Erfüllung der
 ihnen vom Kanton übertragenen öffentlichen Aufgaben entscheiden.
 Art. 2
-Kreis- und Gemeindebehörden
+Regional- und Gemeindebehörden *
 1
-Auf das Verwaltungsverfahren vor Kreis- und Gemeindebehörden finden die allgemeinen Verfahrensgrundsätze sowie die Bestimmungen über die Erläuterung, die
-Berichtigung, die Revision und die Vollstreckung Anwendung.
+Auf das Verwaltungsverfahren vor Regional- und Gemeindebehörden finden die
+allgemeinen Verfahrensgrundsätze sowie die Bestimmungen über die Erläuterung,
+die Berichtigung, die Revision und die Vollstreckung Anwendung. *
 
 1)
 2)
@@ -802,8 +803,7 @@ Mit der Beschwerde können geltend gemacht werden:
 a)
 Verletzungen von verfassungsmässigen und politischen Rechten sowie des
 Grundsatzes des Vorrangs von übergeordnetem Recht;
-b)
-Verletzungen der Autonomie der Gemeinden, der Kreise und anderer öffentlichrechtlicher Körperschaften sowie der Landeskirchen.
+b) * Verletzungen der Autonomie der Gemeinden, der Regionen und anderer öffentlich-rechtlicher Körperschaften sowie der Landeskirchen.
 Art. 60
 Frist
 1
@@ -1230,6 +1230,9 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
+13.01.2015
+13.01.2015
 
 Inkrafttreten
 01.01.2007
@@ -1257,6 +1260,9 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -1284,6 +1290,9 @@ Art. 43 Abs. 2
 Art. 43 Abs. 2, c)
 Art. 43 Abs. 2, d)
 Art. 43 Abs. 3
+Art. 2
+Art. 2 Abs. 1
+Art. 59 Abs. 1, b)
 
 Änderung
 Erstfassung
@@ -1311,6 +1320,9 @@ geändert
 eingefügt
 eingefügt
 geändert
+Titel geändert
+geändert
+geändert
 
 AGS Fundstelle
 2010, 2551
@@ -1325,6 +1337,9 @@ AGS Fundstelle
 2010, 2551
 2010, 2551
 2010, 2551
+2015-005
+2015-005
+2015-005
 
 25
 
@@ -1333,6 +1348,8 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2
+Art. 2 Abs. 1
 Titel 2.1.
 Titel 2.1.2.
 Art. 6a
@@ -1345,6 +1362,7 @@ Art. 43 Abs. 2
 Art. 43 Abs. 2, c)
 Art. 43 Abs. 2, d)
 Art. 43 Abs. 3
+Art. 59 Abs. 1, b)
 Art. 63 Abs. 1, c)
 Art. 63 Abs. 1, d)
 Art. 63 Abs. 1, e)
@@ -1362,6 +1380,8 @@ Art. 85 Abs. 4
 
 Beschluss
 31.08.2006
+13.01.2015
+13.01.2015
 16.06.2010
 16.06.2010
 16.06.2010
@@ -1374,6 +1394,7 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
 05.12.2006
 05.12.2006
 05.12.2006
@@ -1389,6 +1410,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1401,6 +1424,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 01.05.2007
 01.05.2007
 01.05.2007
@@ -1416,6 +1440,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1432,6 +1458,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1442,6 +1469,8 @@ geändert
 eingefügt
 
 AGS Fundstelle
+2015-005
+2015-005
 2010, 2551
 2010, 2551
 2010, 2551
@@ -1454,4 +1483,5 @@ AGS Fundstelle
 2010, 2551
 2010, 2551
 2010, 2551
+2015-005
 -

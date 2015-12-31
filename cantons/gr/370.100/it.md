@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "370.100"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/51065/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/51066/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 370.100
 
 Legge sulla giustizia amministrativa (LGA)
-del 31 agosto 2006 (stato 1 gennaio 2011)
+del 31 agosto 2006 (stato 1 gennaio 2016)
 
 Il Gran Consiglio del Cantone dei Grigioni 1),
 visto l'art. 31 della Costituzione cantonale2);
@@ -29,10 +29,10 @@ Sono fatte salve disposizioni speciali contenute in altri atti normativi.
 3
 I privati vengono equiparati ad un'autorità amministrativa, nella misura in cui decidano nell'adempimento di compiti pubblici delegati loro dal Cantone.
 Art. 2
-Autorità di circolo e comunali
+Autorità regionali e comunali *
 1
-Alla procedura amministrativa dinanzi ad autorità di circolo e comunali si applicano i principi generali della procedura, nonché le disposizioni sulla spiegazione, la
-rettifica, le revisione e l'esecuzione.
+Alla procedura amministrativa dinanzi ad autorità regionali e comunali si applicano
+i principi generali della procedura, nonché le disposizioni sulla spiegazione, la rettifica, le revisione e l'esecuzione. *
 
 1)
 2)
@@ -784,8 +784,8 @@ Motivi di ricorso
 Possono essere fatte valere mediante ricorso:
 a)
 violazioni di diritti costituzionali e politici, nonché del principio della preminenza del diritto di rango superiore;
-b)
-violazioni dell'autonomia dei comuni, dei circoli e di altri enti di diritto pubblico, nonché delle Chiese riconosciute dallo Stato.
+b) * violazioni dell'autonomia dei comuni, delle regioni e di altri enti di diritto
+pubblico, nonché delle Chiese riconosciute dallo Stato.
 Art. 60
 Termine
 1
@@ -1206,6 +1206,9 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
+13.01.2015
+13.01.2015
 
 Entrata in vigore
 01.01.2007
@@ -1233,6 +1236,9 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -1260,6 +1266,9 @@ Art. 43 cpv. 2
 Art. 43 cpv. 2, c)
 Art. 43 cpv. 2, d)
 Art. 43 cpv. 3
+Art. 2
+Art. 2 cpv. 1
+Art. 59 cpv. 1, b)
 
 Cambiamento
 prima versione
@@ -1287,6 +1296,9 @@ modifica
 introduzione
 introduzione
 modifica
+modifica titolo
+modifica
+modifica
 
 Rimando AGS
 2010, 2551
@@ -1301,6 +1313,9 @@ Rimando AGS
 2010, 2551
 2010, 2551
 2010, 2551
+2015-005
+2015-005
+2015-005
 
 25
 
@@ -1309,6 +1324,8 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2
+Art. 2 cpv. 1
 Titolo 2.1.
 Titolo 2.1.2.
 Art. 6a
@@ -1321,6 +1338,7 @@ Art. 43 cpv. 2
 Art. 43 cpv. 2, c)
 Art. 43 cpv. 2, d)
 Art. 43 cpv. 3
+Art. 59 cpv. 1, b)
 Art. 63 cpv. 1, c)
 Art. 63 cpv. 1, d)
 Art. 63 cpv. 1, e)
@@ -1338,6 +1356,8 @@ Art. 85 cpv. 4
 
 Decisione
 31.08.2006
+13.01.2015
+13.01.2015
 16.06.2010
 16.06.2010
 16.06.2010
@@ -1350,6 +1370,7 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+13.01.2015
 05.12.2006
 05.12.2006
 05.12.2006
@@ -1365,6 +1386,8 @@ Decisione
 
 Entrata in vigore
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1377,6 +1400,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2016
 01.05.2007
 01.05.2007
 01.05.2007
@@ -1392,6 +1416,8 @@ Entrata in vigore
 
 Cambiamento
 prima versione
+modifica titolo
+modifica
 modifica
 modifica
 introduzione
@@ -1408,6 +1434,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 modifica
 introduzione
@@ -1418,6 +1445,8 @@ modifica
 introduzione
 
 Rimando AGS
+2015-005
+2015-005
 2010, 2551
 2010, 2551
 2010, 2551
@@ -1430,4 +1459,5 @@ Rimando AGS
 2010, 2551
 2010, 2551
 2010, 2551
+2015-005
 -
