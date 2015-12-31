@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.00.1"
 title: "Décret fixant les coefficients de l'impôt cantonal et communal sur le bénéfice et le capital des personnes morales"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/64518/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/64520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12372"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ le bénéfice et le capital des personnes morales
 
 Etat au
 er
-1 janvier 2015
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 3a de la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -33,14 +33,13 @@ capital des
 personnes
 morales
 
-Article premier2) 1Pour les années 2014 et 2015, le coefficient de l'impôt
-cantonal sur le bénéfice et le capital des personnes morales est fixé à 123%
-de l'impôt de base selon les articles 3a, 94, 94d, 94e et 108 LCdir.
+Article premier2) 1Pour les années 2014, 2015 et 2016, le coefficient de
+l'impôt cantonal sur le bénéfice et le capital des personnes morales est fixé à
+123% de l'impôt de base selon les articles 3a, 94, 94d, 94e et 108 LCdir.
 2
 
-Pour l'année 2016, le coefficient de l'impôt cantonal sur le bénéfice et le
-capital des personnes morales est fixé à 120% de l'impôt de base selon les
-articles 3a, 94, et 108 LCdir.
+Abrogé.
+
 3
 
 Dès l'entrée en vigueur de la modification de la loi sur la péréquation
@@ -56,14 +55,13 @@ morales
 
 1
 
-Art. 23) Pour les années 2014 et 2015, le coefficient de l'impôt communal sur
-le bénéfice et le capital des personnes morales est fixé à 77% de l'impôt de
-base selon les articles 3a, 94, 94d, 94e et 108 LCdir.
+Art. 23) Pour les années 2014, 2015 et 2016, le coefficient de l'impôt
+communal sur le bénéfice et le capital des personnes morales est fixé à 77%
+de l'impôt de base selon les articles 3a, 94, 94d, 94e et 108 LCdir.
 2
 
-Pour l'année 2016, le coefficient de l'impôt communal sur le bénéfice et le
-capital des personnes morales est fixé à 80% de l'impôt de base selon les
-articles 3a, 94, et 108 LCdir.
+Abrogé.
+
 3
 
 Dès l'entrée en vigueur de la modification de la loi sur la péréquation
@@ -82,11 +80,15 @@ RSN 631.0
 2)
 er
 Teneur selon L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47) avec effet au 1 janvier
-2015
+er
+er
+2015 et L du 1 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
 3)
 er
 Teneur selon L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47) avec effet au 1 janvier
-2015
+er
+er
+2015 et L du 1 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
 4)
 Chiffre IV de la loi portant harmonisation des clés de répartition des impôts par l'Etat et les
 communes, du 2 décembre 2013 (FO 2013 N° 51).
