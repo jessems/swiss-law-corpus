@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.01"
 title: "Règlement d'exécution de la loi sur l'action sociale"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/57123/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/57125/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10816"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'action sociale
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2016
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la compétence en matière d'assistance des personnes
@@ -530,12 +530,15 @@ Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 jan
 6
 
 831.01
-
 Intérêt
 
-Art. 27 Lorsque l'aide matérielle a été obtenue indûment, l'intérêt de la dette
-à rembourser est calculé au taux de 5% l'an (art. 44 LASoc).
+Art. 2726) 1Lorsque l'aide matérielle a été obtenue indûment, l'intérêt de la
+dette à rembourser est calculé au taux de 5% l'an (art. 44 LASoc).
+2
 
+Pour les personnes qui, entre le 1er janvier et le 31 décembre 2016,
+annoncent spontanément à l'autorité d'aide sociale percevoir ou avoir perçu
+une aide indue, l'intérêt de la dette à rembourser est réduit à 0%.
 Incessibilité et
 insaisissabilité
 
@@ -562,7 +565,7 @@ Abrogation
 
 Art. 30 L'arrêté concernant la prise en charge des frais d'exécution des
 mesures pénales et leur remboursement aux autorités d'assistance, du
-24 novembre 199326), est abrogé.
+24 novembre 199327), est abrogé.
 
 Entrée en vigueur
 
@@ -579,6 +582,11 @@ neuchâteloise.
 
 26)
 
+er
+
+Teneur selon A du 11 janvier 2016 (FO 2016 N° 2) avec effet au 1 janvier 2016 (les effets
+de l'al. 2 cessent après le 31 décembre 2016)
+27)
 FO 1993 N° 93
 
 7
