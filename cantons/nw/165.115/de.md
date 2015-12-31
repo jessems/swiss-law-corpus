@@ -3,163 +3,132 @@ jurisdiction: "NW"
 number: "165.115"
 title: "Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/67635/de"
+version: "2016-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.115/versions/618/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13183"
-format: "pdf"
+format: "lexwork"
 ---
 
-165.115 Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen
-(Parkplatzbenützungsverordnung)
-vom 01. Dezember 1998 1
+165.115
+
+Vollzugsverordnung<br>zum Personalgesetz betreffend die Benützung von Parkplätzen \*
+
+(Parkplatzbenützungsverordnung, ParkBV)
+
+vom 01.12.1998 (Stand 01.01.2016)
+
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 84 Ziff. 15 des Gesetzes vom 3. Juni
-1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz) 2 ,
+
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 84 Ziff. 15 des Gesetzes vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)[^1],
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNG
+# 1 Allgemeine Bestimmung
 
-§ 1
+###### § 1 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Diese Verordnung regelt die Benützung aller Autoparkplätze, welche der Kanton auf eigenen oder fremden Liegenschaften seinem Personal zur Verfügung stellt.
 
-Diese Verordnung regelt die Benützung aller Autoparkplätze, welche der Kanton auf eigenen oder fremden
-Liegenschaften seinem Personal zur Verfügung stellt.
-II.
+# 2 Parkplatzbenützung
 
-PARKPLATZBENÜTZUNG
+###### § 2 Berechtigung
 
-§ 2
+<sup>1</sup> Ein Rechtsanspruch auf die Benützung eines Parkplatzes besteht nicht.
 
-Berechtigung
+<sup>2</sup> Soweit Parkplätze zur Verfügung stehen, werden sie nach folgender Priorität zugeteilt:
 
-1 Ein Rechtsanspruch auf die Benützung eines Parkplatzes besteht nicht.
-2 Soweit Parkplätze zur Verfügung stehen, werden sie nach folgender Priorität zugeteilt:
+- 1. körperbehinderte Mitarbeiterinnen und Mitarbeiter, die auf die Benützung eines Motorfahrzeuges angewiesen sind;
+- 2. Mitarbeiterinnen und Mitarbeiter, die zur Erfüllung ihrer Aufgaben regelmässig das private Fahrzeug benötigen und eine entsprechende Bestätigung der Direktionsvorsteherin oder des ‑vorstehers besitzen;
+- 3. Mitarbeiterinnen und Mitarbeiter mit unregelmässigem Arbeitseinsatz, denen vor Arbeitsbeginn oder nach Arbeitsschluss kein öffentliches Verkehrsmittel zur Verfügung steht;
+- 4. übrige Mitarbeiterinnen und Mitarbeiter; dabei wird der Zeitaufwand für den Weg vom Wohnort zum Arbeitsort mit öffentlichem beziehungsweise privatem Verkehrsmittel berücksichtigt. Fahrgemeinschaften werden bevorzugt.
 
-1.
+<sup>3</sup> Die Benützungsberechtigung ist persönlich. Sie wird entzogen, wenn die persönlichen oder sachlichen Voraussetzungen gemäss Absatz 2 nicht mehr erfüllt sind.
 
-körperbehinderte Mitarbeiterinnen und Mitarbeiter, die auf die Benützung eines Motorfahrzeuges angewiesen sind;
+###### § 3 Reservierte Parkfelder
 
-2.
+<sup>1</sup> Ein Anspruch auf ein reserviertes Parkfeld besteht nicht.
 
-Mitarbeiterinnen und Mitarbeiter, die zur Erfüllung ihrer Aufgaben regelmässig das private Fahrzeug benötigen und
-eine entsprechende Bestätigung der Direktionsvorsteherin oder des -vorstehers besitzen;
+<sup>2</sup> Die Liegenschaftsverwaltung kann im Einvernehmen und auf Antrag der Direktionen bei berechtigten Interessen einer Mitarbeiterin oder einem Mitarbeiter mit einer Berechtigung gemäss § 2 Abs. 2 Ziff. 1 oder 2 ein bestimmtes Parkfeld zuweisen.
 
-3.
+###### § 4 Parkzeitbeschränkungen
 
-Mitarbeiterinnen und Mitarbeiter mit unregelmässigem Arbeitseinsatz, denen vor Arbeitsbeginn oder nach
-Arbeitsschluss kein öffentliches Verkehrsmittel zur Verfügung steht;
+<sup>1</sup> Die Benützung eines oberirdischen Parkplatzes ist nur während den entsprechend signalisierten Zeiten erlaubt. Während der übrigen Zeit sind die Parkplätze öffentlich; es können Gebühren mittels Zahlautomaten erhoben werden.
 
-4.
+###### § 5 Haftpflicht
 
-übrige Mitarbeiterinnen und Mitarbeiter; dabei wird der Zeitaufwand für den Weg vom Wohnort zum Arbeitsort mit
-öffentlichem beziehungsweise privatem Verkehrsmittel berücksichtigt. Fahrgemeinschaften werden bevorzugt.
+<sup>1</sup> Für Schäden an parkierten Fahrzeugen haftet der Kanton nur im Rahmen seiner Haftpflicht.
 
-3 Die Benützungsberechtigung ist persönlich. Sie wird entzogen, wenn die persönlichen oder sachlichen
-Voraussetzungen gemäss Absatz 2 nicht mehr erfüllt sind.
+# 3 Verfahren und Gebühren
 
-§ 3
+###### § 6 \* Gesuche
 
-Reservierte Parkfelder
+<sup>1</sup> Die Berechtigung zur Benützung der Parkplätze und die Zuteilung der oberirdischen Parkplätze beziehungsweise Parkplätze in Tiefgaragen werden auf schriftlichen Antrag durch die Liegenschaftsverwaltung erteilt.
 
-1 Ein Anspruch auf ein reserviertes Parkfeld besteht nicht.
-2 Die Liegenschaftsverwaltung kann im Einvernehmen und auf Antrag der Direktionen bei berechtigten Interessen
-einer Mitarbeiterin oder einem Mitarbeiter mit einer Berechtigung gemäss § 2 Abs. 2 Ziff. 1 oder 2 ein bestimmtes
-Parkfeld zuweisen.
+###### § 7 Vignette und Einfahrtkarten
 
-§ 4
+<sup>1</sup> Mit der Berechtigung wird eine Vignette beziehungsweise eine Einfahrtkarte für die Tiefgarage abgegeben.
 
-Parkzeitbeschränkungen
+<sup>2</sup> Die Liegenschaftsverwaltung führt über die abgegebenen Vignetten und Einfahrtkarten ein Verzeichnis.
 
-Die Benützung eines oberirdischen Parkplatzes ist nur während den entsprechend signalisierten Zeiten erlaubt. Während
-der übrigen Zeit sind die Parkplätze öffentlich; es können Gebühren mittels Zahlautomaten erhoben werden.
-§ 5
+<sup>3</sup> Bei Verlust einer Vignette oder einer Einfahrtkarte wird diese gegen Bezahlung der tatsächlichen Kosten und einer Gebühr für den administrativen Aufwand ersetzt.
 
-Haftpflicht
+<sup>4</sup> Die Vignette ist gut sichtbar im Fahrzeug anzubringen.
 
-Für Schäden an parkierten Fahrzeugen haftet der Kanton nur im Rahmen seiner Haftpflicht.
-III.
+###### § 8 Gebühren
 
-VERFAHREN UND GEBÜHREN
+<sup>1</sup> Die monatliche Benützungsgebühr beträgt für einen oberirdischen Parkplatz Fr. 30.– und für einen Parkplatz in den Tiefgaragen Fr. 60.–.
 
-§ 6
+<sup>2</sup> Die Jahresgebühr beträgt je nach Beschäftigungsgrad:
 
-Gesuche 4
+- 1. bis zu einem 1/3-Pensum, max. 700 Stunden: Fr. 110.– bzw. Fr. 220.–;
+- 2. bis zu einem 2/3-Pensum, max. 1'400 Stunden: Fr. 220.– bzw. Fr. 440.–;
+- 3. \* über einem 2/3-Pensum, max. 2'100 Stunden: Fr. 330.– bzw. Fr. 660.–.
 
-Die Berechtigung zur Benützung der Parkplätze und die Zuteilung der oberirdischen Parkplätze beziehungsweise
-Parkplätze in Tiefgaragen wird auf schriftlichen Antrag durch die Liegenschaftsverwaltung erteilt; diese entscheidet
-endgültig.
-§ 7
+<sup>3</sup> Mehrstunden je Jahr in den Tiefgaragen sind mit Fr. –.50 je Stunde separat zu entschädigen, wobei Beträge unter Fr. 10.– nicht erhoben werden. \*
 
-Vignette und Einfahrtkarten
+<sup>4</sup> Die Benützungsberechtigung für einen Parkplatz in einer Tiefgarage schliesst die zeitlich begrenzte Benützung eines oberirdischen Parkplatzes ein. \*
 
-1 Mit der Berechtigung wird eine Vignette beziehungsweise eine Einfahrtkarte für die Tiefgarage abgegeben.
-2 Die Liegenschaftsverwaltung führt über die abgegebenen Vignetten und Einfahrtkarten ein Verzeichnis.
+<sup>5</sup> Für Mitarbeiterinnen und Mitarbeiter, die aufgrund einer dauernden körperlichen Behinderung auf die Fahrzeugbenützung angewiesen sind, können die Gebühren durch die Liegenschaftsverwaltung im Einvernehmen mit dem Personalamt ganz oder teilweise erlassen werden. \*
 
-3 Bei Verlust einer Vignette oder einer Einfahrtkarte wird diese gegen Bezahlung der tatsächlichen Kosten und einer
-Gebühr für den administrativen Aufwand ersetzt.
-4 Die Vignette ist gut sichtbar im Fahrzeug anzubringen.
+<sup>6</sup> Die Gebühren werden mit der Entlöhnung verrechnet. \*
 
-§ 8
+# 4 Schlussbestimmung
 
-Gebühren
+###### § 9 Inkrafttreten
 
-1 Die monatliche Benützungsgebühr beträgt für einen oberirdischen Parkplatz Fr. 30.– und für einen Parkplatz in den
-Tiefgaragen Fr. 60.–.
-2 Die Jahresgebühr beträgt je nach Beschäftigungsgrad:
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-1.
-
-bis zu einem 1/3-Pensum, max. 700 Stunden: Fr. 110.– bzw. Fr. 220.–;
-
-2.
-
-bis zu einem 2/3-Pensum, max. 1‘400 Stunden: Fr. 220.– bzw. Fr. 440.–;
-
-3.
-
-über einem 2/3-Pensum, max. 2‘100 Stunden: Fr. 330.– bzw. 660.–. 5
-
-3 Mehrstunden je Jahr in den Tiefgaragen sind mit Fr. –.50 je Stunde separat zu entschädigen, wobei Beträge unter Fr.
-10.– nicht erhoben werden. 5
-4 Die Benützungsberechtigung für einen Parkplatz in einer Tiefgarage schliesst die zeitlich begrenzte Benützung eines
-oberirdischen Parkplatzes ein. 5
-5 Für Mitarbeiterinnen und Mitarbeiter, die aufgrund einer dauernden körperlichen Behinderung auf die
-Fahrzeugbenützung angewiesen sind, können die Gebühren durch die Liegenschaftsverwaltung im Einvernehmen mit
-dem Personalamt ganz oder teilweise erlassen werden. 5
-6 Die Gebühren werden mit der Entlöhnung verrechnet. 5
-
-IV.
-
-SCHLUSSBESTIMMUNG
-
-§ 9
-
-Inkrafttreten
-
-1 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die
-Gesetzessammlung aufzunehmen.
-2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 21. Juli
-
-1997 betreffend die Benützung von Parkplätzen durch das Personal des Kantons (Parkplatzbenützungsreglement) 3 .
-Endnoten
-1
+<sup>2</sup> Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 21. Juli 1997 betreffend die Benützung von Parkplätzen durch das Personal des Kantons (Parkplatzbenützungsreglement)[^2].
 
 A 1998, 2245
 
-2
+# Änderungstabelle - Nach Beschluss
 
-NG 165.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.12.1998 | 01.01.1999 | Erlass | Erstfassung | A 1998, 2245 |
+| 13.11.2007 | 01.01.2008 | § 6 | totalrevidiert | A 2007, 1878 |
+| 22.12.2009 | 01.01.2010 | § 8 Abs. 2, 3. | totalrevidiert | A 2010, 12 |
+| 22.12.2009 | 01.01.2010 | § 8 Abs. 3 | geändert | A 2010, 12 |
+| 22.12.2009 | 01.01.2010 | § 8 Abs. 4 | geändert | A 2010, 12 |
+| 22.12.2009 | 01.01.2010 | § 8 Abs. 5 | geändert | A 2010, 12 |
+| 22.12.2009 | 01.01.2010 | § 8 Abs. 6 | geändert | A 2010, 12 |
+| 03.11.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 6 | totalrevidiert | A 2015, 1771 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-A 1997, 1181
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.1998 | 01.01.1999 | Erstfassung | A 1998, 2245 |
+| Erlasstitel | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 6 | 13.11.2007 | 01.01.2008 | totalrevidiert | A 2007, 1878 |
+| § 6 | 03.11.2015 | 01.01.2016 | totalrevidiert | A 2015, 1771 |
+| § 8 Abs. 2, 3. | 22.12.2009 | 01.01.2010 | totalrevidiert | A 2010, 12 |
+| § 8 Abs. 3 | 22.12.2009 | 01.01.2010 | geändert | A 2010, 12 |
+| § 8 Abs. 4 | 22.12.2009 | 01.01.2010 | geändert | A 2010, 12 |
+| § 8 Abs. 5 | 22.12.2009 | 01.01.2010 | geändert | A 2010, 12 |
+| § 8 Abs. 6 | 22.12.2009 | 01.01.2010 | geändert | A 2010, 12 |
 
-4
-
-Fassung gemäss Regierungsratsbeschluss vom 13. November 2007, A 2007, 1878; in Kraft seit 1. Januar 2008
-
-5
-
-Fassung gemäss Regierungsratsbeschluss vom 22. Dezember 2009, A 2010, 12; in Kraft seit 1. Januar 2010
+[^1]: NG 165.1
+[^2]: A 1997, 1181
