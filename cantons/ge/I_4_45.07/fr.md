@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 45.07"
 title: "Arrêté déterminant les catégories de logements où sévit la pénurie en vue de l’application de l’article 207 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/176794/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/176795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31538"
 format: "pdf"
 ---
@@ -18,23 +18,23 @@ suisse et d’autres lois fédérales en matière civile
 I 4 45.07
 
 Tableau historique
-du 14 janvier 2015
-(Entrée en vigueur : 1 er janvier 2015)
+du 13 janvier 2016
+(Entrée en vigueur : 1 er janvier 2016)
 
 Le CONSEIL D’ÉTAT,
 vu l’article 207 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012;
 vu l’article 1 du règlement relatif à la pénurie en matière d’habitations et de locaux commerciaux, du 27 juin 1990;
 attendu qu’en vertu de l’article 1, alinéa 2, dudit règlement le Conseil d’Etat désigne chaque année les catégories de logements où sévit la pénurie;
-attendu que, selon la dernière estimation effectuée par l’office cantonal de la statistique, il y avait dans le canton de Genève, au 1 er juin 2014, 224 358 appartements et, parmi eux, 863
-recensés comme vacants, de sorte que le taux moyen de vacance s’élève à 0,39%;
+attendu que, selon la dernière estimation effectuée par l’office cantonal de la statistique, il y avait dans le canton de Genève, au 1 er juin 2015, 226 190 appartements et, parmi eux, 921
+recensés comme vacants, de sorte que le taux moyen de vacance s’élève à 0,41%;
 attendu que, notamment pour les logements de 1 à 7 pièces et plus, le taux de vacance par catégorie est le suivant :
 – 1 et 2 pièces
 
-0,37%
+0,48%
 
 – 2½ et 3 pièces
 
-0,33%
+0,31%
 
 – 4 pièces
 
@@ -42,18 +42,18 @@ attendu que, notamment pour les logements de 1 à 7 pièces et plus, le taux de 
 
 – 5 pièces
 
-0,30%
+0,36%
 
 – 6 pièces
 
-0,59%
+0,53%
 
-– 7 pièces ou plus 1,08%;
+– 7 pièces ou plus 1,11%;
 attendu que, pour chacune des catégories de logements précitées, le taux de vacance est inférieur à 2%,
 arrête :
 1 Il y a pénurie au sens de l’article 207 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile dans toutes les catégories de logements de 1 à 7 pièces et
 plus.
-2 Le présent arrêté est valable pour l’ensemble de l’année 2015.
+2 Le présent arrêté est valable pour l’ensemble de l’année 2016.
 
 RSG
 
@@ -72,6 +72,6 @@ d'adoption
 Entrée en
 vigueur
 
-14.01.2015
+13.01.2016
 
-01.01.2015
+01.01.2016
