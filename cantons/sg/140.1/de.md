@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2014-11-18"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/1795/show_as_json"
+version: "2016-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Staatsverwaltungsgesetz
 
 (StVG)
 
-vom 16.06.1994 (Stand 18.11.2014)
+vom 16.06.1994 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -184,44 +184,56 @@ als Gesetz:[^4]
 
 ###### Art. 16b\* Schwerpunktplanung
 
-<sup>1</sup> Die Regierung beschliesst bis Ende des ersten Jahres der Amtsdauer die Schwerpunktplanung, die strategische Ziele der Staatstätigkeit während der nächsten vier Jahre enthält.
+<sup>1</sup> Die Regierung beschliesst bis Ende des ersten Jahres der Amtsdauer die Schwerpunktplanung. Diese enthält die strategischen Ziele und Strategien für die Staatstätigkeit während der nächsten zehn Jahre.\*
 
-<sup>2</sup> Sie veröffentlicht die Schwerpunktplanung.
+<sup>2</sup> Der Kantonsrat nimmt von der Schwerpunktplanung Kenntnis.\*
 
 ###### Art. 16c\* …
 
 ###### Art. 16d\* Aufgaben- und Finanzplan a) Zuständigkeit
 
-<sup>1</sup> Die Regierung erstellt jährlich den Aufgaben- und Finanzplan für die drei dem Voranschlag folgenden Kalenderjahre.
+<sup>1</sup> Die Regierung erstellt jährlich den Aufgaben- und Finanzplan.\*
 
 <sup>2</sup> Der Kantonsrat genehmigt den Aufgaben- und Finanzplan.
 
 ###### Art. 16e\* b) Inhalt
 
-<sup>1</sup> Der Aufgaben- und Finanzplan enthält:
+<sup>1</sup> Der Aufgaben- und Finanzplan enthält die für die mittelfristige Planung und Steuerung der Staatstätigkeit notwendigen Informationen. Er berücksichtigt zudem:\*
 
-- a) für die bestehenden Staatsaufgaben Ertrag und Aufwand der laufenden Rechnung sowie Einnahmen und Ausgaben der Investitionsrechnung;
+- a)\* …
+- a<sup>bis</sup>)\* die Entwicklungen des Umfelds, die finanzpolitischen Rahmenbedingungen und die Perspektiven des Kantons;
+- a<sup>ter</sup>)\* die zur Erreichung der strategischen Ziele der Schwerpunktplanung relevanten Leistungsbereiche und eine Einschätzung ihrer Auswirkungen auf die Ressourcen;
 - b) …
-- c) die Gesetzesvorhaben und ihre Folgen für die laufende Rechnung und die Investitionsrechnung;
-- d) die Vorhaben von grosser finanzieller Tragweite und ihre Folgen für die laufende Rechnung und die Investitionsrechnung.
+- b<sup>bis</sup>)\* das priorisierte Investitionsprogramm;
+- c)\* für die drei dem Budget folgenden Kalenderjahre:
+  -  Ertrag und Aufwand der Erfolgsrechnung sowie Einnahmen und Ausgaben der Investitionsrechnung;
+  -  Gesetzesvorhaben und ihre Folgen für die Erfolgsrechnung und die Investitionsrechnung.
+- d)\* …
 
-###### Art. 16f\* Controlling a) Regierungscontrolling
+###### Art. 16f\* Regierungscontrolling\*
 
 <sup>1</sup> Das Regierungscontrolling umfasst die Überprüfung:
 
 - a) der Erreichung der in der Schwerpunktplanung festgelegten Ziele;
 - b) …
 - c) der Umsetzung der Gesetzesvorhaben;
-- d) der Umsetzung der Vorhaben von grosser finanzieller Tragweite.
+- d)\* der Umsetzung von Projekten im Auftrag der Regierung.
 
-###### Art. 16g\* b) Departementscontrolling
+###### Art. 16g\* …
 
-<sup>1</sup> Departemente und Staatskanzlei überprüfen nach den Weisungen der Regierung, ob die Staatsaufgaben:
+###### Art. 16h\* Planung und Steuerung der Departemente a) Departementsstrategien
 
-- a) notwendig und finanzierbar sind;
-- b) wirtschaftlich und wirksam erfüllt werden.
+<sup>1</sup> Departemente und Staatskanzlei verfügen zur strategischen Planung und Steuerung ihrer Aufgabenerfüllung über Departementsstrategien.
 
-<sup>2</sup> Die Überprüfung erstreckt sich auf die Arbeitsweise der Dienststellen sowie die Durchführung der Projekte.
+<sup>2</sup> Sie überarbeiten die Departementsstrategien alle vier Jahre basierend auf der Schwerpunktplanung.
+
+<sup>3</sup> Die Regierung genehmigt die Departementsstrategien.
+
+###### Art. 16i\* b) Departementscontrolling
+
+<sup>1</sup> Departemente und Staatskanzlei stellen in ihrem Zuständigkeitsbereich das Departementscontrolling nach den Weisungen der Regierung sicher.
+
+<sup>2</sup> Die Überprüfung erstreckt sich auf die Tätigkeit der Dienststellen sowie die Umsetzung der Projekte der Departemente und der Staatskanzlei.
 
 <sup>3</sup> Departemente und Staatskanzlei berichten der Regierung über die Ergebnisse.
 
@@ -315,7 +327,7 @@ als Gesetz:[^4]
 - a) leitet das Generalsekretariat;
 - b) ist für den Geschäftsverkehr des Departementes verantwortlich;
 - c) sorgt für den Personaldienst des Departementes;
-- d) leitet die Erstellung des Voranschlags des Departementes;
+- d)\* leitet die Erstellung des Budgets des Departementes;
 - e) stellt das Departementscontrolling sicher;
 - f) sorgt für die Öffentlichkeitsarbeit;
 - g) erfüllt weitere ihm vom Departementsvorsteher übertragene Aufgaben.
@@ -387,6 +399,7 @@ als Gesetz:[^4]
 <sup>2</sup> Der Dienst für politische Planung und Controlling:
 
 - a) erarbeitet nach Weisung der Regierung die Grundlagen für die Schwerpunktplanung und deren Umsetzung;
+- a<sup>bis</sup>)\* koordiniert die Überarbeitung der Departementsstrategien;
 - b) erfüllt nach Weisung der Regierung Aufgaben des Regierungscontrollings;
 - c) beantragt der Regierung Wirksamkeitsüberprüfungen, stellt deren Durchführung sicher und berichtet über die Ergebnisse;
 - d) führt zuhanden der Regierung eine Übersicht über:
@@ -446,7 +459,7 @@ als Gesetz:[^4]
 
 ###### Art. 42e\* Personal
 
-<sup>1</sup> Der Leiter der Finanzkontrolle stellt im Rahmen des vom Kantonsrat beschlossenen Voranschlags das erforderliche Personal ein und erlässt die das Dienstverhältnis betreffenden Verfügungen.
+<sup>1</sup> Der Leiter der Finanzkontrolle stellt im Rahmen des vom Kantonsrat beschlossenen Budgets das erforderliche Personal ein und erlässt die das Dienstverhältnis betreffenden Verfügungen.\*
 
 ###### Art. 42f\* Beizug von Dritten
 
@@ -454,7 +467,7 @@ als Gesetz:[^4]
 
 ###### Art. 42g\* Finanzen
 
-<sup>1</sup> Die Finanzkontrolle erstellt ihren Abschnitt des Voranschlags selbständig. Die Regierung nimmt die Kreditanträge der Finanzkontrolle in den Voranschlagsentwurf zuhanden des Kantonsrates auf. Die Finanzkontrolle vollzieht den Voranschlag in eigener Kompetenz unter sachgemässer Beachtung der allgemeinen Bestimmungen über den Finanzhaushalt.
+<sup>1</sup> Die Finanzkontrolle erstellt ihren Abschnitt des Budgets selbständig. Die Regierung nimmt die Kreditanträge der Finanzkontrolle in den Budgetentwurf zuhanden des Kantonsrates auf. Die Finanzkontrolle vollzieht das Budget in eigener Kompetenz unter sachgemässer Beachtung der allgemeinen Bestimmungen über den Finanzhaushalt.\*
 
 ## (2<sup>bis</sup>.2.) 2. Prüfungsgrundsätze und Aufgaben\*
 
@@ -576,11 +589,11 @@ als Gesetz:[^4]
 
 <sup>1</sup> Die Verwaltungsrechnung enthält Einnahmen und Ausgaben eines Kalenderjahres, die unmittelbar der Erfüllung staatlicher Aufgaben dienen.
 
-<sup>2</sup> Sie setzt sich zusammen aus der laufenden und der Investitionsrechnung.
+<sup>2</sup> Sie setzt sich zusammen aus der Erfolgsrechnung und der Investitionsrechnung.\*
 
-###### Art. 48 b) laufende Rechnung[^12]
+###### Art. 48 b) Erfolgsrechnung[^12]\*
 
-<sup>1</sup> Die laufende Rechnung enthält Ertrag und Aufwand einschliesslich Abschreibungen.
+<sup>1</sup> Die Erfolgsrechnung enthält Ertrag und Aufwand einschliesslich Abschreibungen.\*
 
 ###### Art. 49 c) Investitionsrechnung[^13]
 
@@ -592,7 +605,7 @@ als Gesetz:[^4]
 
 ###### Art. 50 d) Abschreibungen[^15]
 
-<sup>1</sup> Das Verwaltungsvermögen wird planmässig abgeschrieben. Gleichzeitig mit der Beschlussfassung über Investitionen wird der Abschreibungsplan festgelegt. Mit dem Voranschlag können zusätzliche Abschreibungen vorgesehen werden.
+<sup>1</sup> Das Verwaltungsvermögen wird planmässig abgeschrieben. Gleichzeitig mit der Beschlussfassung über Investitionen wird der Abschreibungsplan festgelegt. Mit dem Budget können zusätzliche Abschreibungen vorgesehen werden.\*
 
 <sup>2</sup> Die Abschreibung richtet sich nach Höhe der Ausgaben, Wertbeständigkeit der Investition sowie bestehenden und zu erwartenden finanziellen Verpflichtungen des Staates. Ihre Dauer darf in der Regel 25 Jahre nicht übersteigen.
 
@@ -608,17 +621,17 @@ als Gesetz:[^4]
 
 ###### Art. 52 Kredite a) Arten
 
-<sup>1</sup> Jede Ausgabe bedarf eines Voranschlagskredites.
+<sup>1</sup> Jede Ausgabe bedarf eines Budgetkredites.\*
 
-<sup>2</sup> Besteht für eine Ausgabe kein Voranschlagskredit oder reicht dieser nicht aus, ist ein Nachtragskredit erforderlich.
+<sup>2</sup> Besteht für eine Ausgabe kein Budgetkredit oder reicht dieser nicht aus, ist ein Nachtragskredit erforderlich.\*
 
-<sup>3</sup> Sonderkredite sind erforderlich für Ausgaben, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze erreichen. Die auf ein Kalenderjahr entfallenden Ausgaben aus Sonderkrediten werden in den Voranschlag aufgenommen.
+<sup>3</sup> Sonderkredite sind erforderlich für Ausgaben, welche die für das allgemeine fakultative Finanzreferendum massgebende Betragsgrenze erreichen. Die auf ein Kalenderjahr entfallenden Ausgaben aus Sonderkrediten werden in das Budget aufgenommen.\*
 
 ###### Art. 53 b) Verwendung
 
 <sup>1</sup> Ein Kredit darf nur seiner Bestimmung gemäss und im vorgesehenen zeitlichen Rahmen verwendet werden.
 
-<sup>2</sup> Voranschlagskredite können ausnahmsweise für ein Jahr reserviert werden. Sind wesentliche Vollzugsmassnahmen bereits getroffen, kann die Reservierung verlängert werden.
+<sup>2</sup> Budgetkredite können ausnahmsweise für ein Jahr reserviert werden. Sind wesentliche Vollzugsmassnahmen bereits getroffen, kann die Reservierung verlängert werden.\*
 
 ###### Art. 54\* Kreditüberschreitung
 
@@ -642,17 +655,17 @@ als Gesetz:[^4]
 
 <sup>1</sup> Leistungen an Dritte, auf die kein gesetzlicher Rechtsanspruch besteht, dürfen im Rahmen der gewährten Kredite zugesichert und ausgerichtet werden.
 
-## (3.3.) 3. Voranschlag und Staatsrechnung\*
+## (3.3.) 3. Budget und Staatsrechnung\*
 
 ###### Art. 59\* …
 
-###### Art. 60 Voranschlag a) Inhalt[^17]
+###### Art. 60 Budget a) Inhalt[^17]\*
 
-<sup>1</sup> Für die Verwaltungsrechnung wird ein jährlicher Voranschlag der laufenden und der Investitionsrechnung erstellt.
+<sup>1</sup> Für die Verwaltungsrechnung wird ein jährliches Budget der Erfolgsrechnung und der Investitionsrechnung erstellt.\*
 
 ###### Art. 61\* b) Ausgleich
 
-<sup>1</sup> Der Staatssteuerfuss wird so festgesetzt, dass der Aufwandüberschuss im Voranschlag der laufenden Rechnung den geschätzten Ertrag von 3 Prozent der einfachen Steuer nicht übersteigt. Der Beizug von Eigenkapital ist zulässig, derjenige von besonderem Eigenkapital jedoch höchstens im Umfang der vorgesehenen Zugriffsmöglichkeiten.
+<sup>1</sup> Der Staatssteuerfuss wird so festgesetzt, dass der Aufwandüberschuss im Budget der Erfolgsrechnung den geschätzten Ertrag von 3 Prozent der einfachen Steuer nicht übersteigt. Der Beizug von Eigenkapital ist zulässig, derjenige von besonderem Eigenkapital jedoch höchstens im Umfang der vorgesehenen Zugriffsmöglichkeiten.\*
 
 <sup>2</sup> Der Staatssteuerfuss kann gesenkt werden, wenn das freie Eigenkapital den geschätzten Ertrag von 20 Prozent der einfachen Steuer übersteigt.
 
@@ -662,16 +675,16 @@ als Gesetz:[^4]
 
 <sup>1</sup> Die Staatsrechnung enthält für ein Kalenderjahr insbesondere:
 
-- a) den Abschluss der Verwaltungsrechnung mit Ausweis der Abweichungen vom Voranschlag;
+- a)\* den Abschluss der Verwaltungsrechnung mit Ausweis der Abweichungen vom Budget;
 - b) die reservierten Kredite;
 - c) die Bestandesrechnung;
 - d) die Rechnungen der vom Staat verwalteten Vermögensbestände.
 
 ###### Art. 64\* b) Überschüsse
 
-<sup>1</sup> Der Ertragsüberschuss der laufenden Rechnung wird zur Bildung von freiem Eigenkapital verwendet. Er kann auch für zusätzliche Abschreibungen eingesetzt werden.
+<sup>1</sup> Der Ertragsüberschuss der Erfolgsrechnung wird zur Bildung von freiem Eigenkapital verwendet. Er kann auch für zusätzliche Abschreibungen eingesetzt werden.\*
 
-<sup>2</sup> Der Aufwandüberschuss der laufenden Rechnung wird dem Voranschlag des übernächsten Jahres belastet, soweit er nicht durch freies Eigenkapital gedeckt werden kann.
+<sup>2</sup> Der Aufwandüberschuss der Erfolgsrechnung wird dem Budget des übernächsten Jahres belastet, soweit er nicht durch freies Eigenkapital gedeckt werden kann.\*
 
 ## (3.4.) 4. Zuständigkeit
 
@@ -679,10 +692,10 @@ als Gesetz:[^4]
 
 <sup>1</sup> Der Kantonsrat beschliesst unter Vorbehalt der Volksrechte über:
 
-- a) Voranschlag und Nachtragskredite;
+- a)\* Budget und Nachtragskredite;
 - b) Sonderkredite;
 - c) die Genehmigung der Staatsrechnung einschliesslich Kreditüberschreitungen;
-- d) die Verwendung des Ertragsüberschusses der laufenden Rechnung;
+- d)\* die Verwendung des Ertragsüberschusses der Erfolgsrechnung;
 - e) Erwerb und Veräusserung von Grundstücken im Verwaltungsvermögen, soweit nicht die Regierung zuständig ist;
 - f) Darlehen und Beteiligungen im Verwaltungsvermögen.
 
@@ -698,7 +711,7 @@ als Gesetz:[^4]
 
 <sup>3</sup> Sie bestimmt durch Verordnung die Zuständigkeit der Departemente und der Staatskanzlei sowie weiterer Dienststellen bei:
 
-- 1. Vorbereitung und Vollzug des Voranschlags;
+- 1.\* Vorbereitung und Vollzug des Budgets;
 - 2. Zusicherung und Ausrichtung von Staatsbeiträgen;
 - 3. Geltendmachung sowie Stundung und Erlass von Forderungen des Staates.
 
@@ -891,17 +904,35 @@ nGS 29–68
 | Art. 16 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 16a | eingefügt | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 16b | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
+| Art. 16b, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16b, Abs. 2 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 16c | aufgehoben | 46–1 | 16.11.2010 | *keine Angabe* |
 | Art. 16d | eingefügt | 43–108 | 10.06.2008 | *keine Angabe* |
+| Art. 16d, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 16e | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
+| Art. 16e, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16e, Abs. 1, a) | aufgehoben | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16e, Abs. 1, a<sup>bis</sup>) | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16e, Abs. 1, a<sup>ter</sup>) | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16e, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16e, Abs. 1, c) | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16e, Abs. 1, c), 1. | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16e, Abs. 1, c), 2. | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16e, Abs. 1, d) | aufgehoben | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 16f | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
+| Art. 16f | Artikeltitel geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16f, Abs. 1, d) | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 16g | eingefügt | 46–1 | 16.11.2010 | *keine Angabe* |
+| Art. 16g | aufgehoben | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16h | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 16i | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 17 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 18 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 20 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 23, Abs. 1, b) | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 27 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 28 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
+| Art. 28, Abs. 1, d) | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 30 | geändert | 35–15 | 01.07.1999 | *keine Angabe* |
 | Art. 31 | aufgehoben | 35–15 | 01.07.1999 | *keine Angabe* |
 | Art. 32 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
@@ -911,6 +942,7 @@ nGS 29–68
 | Art. 38 | aufgehoben | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 39 | aufgehoben | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 40 | geändert | 46–1 | 16.11.2010 | *keine Angabe* |
+| Art. 40, Abs. 2, a<sup>bis</sup>) | eingefügt | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 41 | aufgehoben | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 42 | aufgehoben | 43–108 | 10.06.2008 | *keine Angabe* |
 | Gliederungstitel 2<sup>bis</sup>. | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
@@ -920,8 +952,10 @@ nGS 29–68
 | Art. 42c | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42d | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42e | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
+| Art. 42e, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 42f | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42g | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
+| Art. 42g, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Gliederungstitel 2<sup>bis</sup>.2. | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42h | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Art. 42i | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
@@ -938,12 +972,30 @@ nGS 29–68
 | Art. 42q | eingefügt | 42–100 | 31.07.2007 | *keine Angabe* |
 | Gliederungstitel 3. | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 46<sup>bis</sup> | eingefügt | 41-45 | 24.01.2006 | *keine Angabe* |
+| Art. 47, Abs. 2 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 48 | Artikeltitel geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 48, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 50, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 52, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 52, Abs. 2 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 52, Abs. 3 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 53, Abs. 2 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 54 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Gliederungstitel 3.3. | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
+| Gliederungstitel 3.3. | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 59 | aufgehoben | 43–108 | 10.06.2008 | *keine Angabe* |
+| Art. 60 | Artikeltitel geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 60, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 61 | aufgehoben | 41-45 | 24.01.2006 | *keine Angabe* |
+| Art. 61, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 63, Abs. 1, a) | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 64 | geändert | 41-45 | 24.01.2006 | *keine Angabe* |
+| Art. 64, Abs. 1 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 64, Abs. 2 | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 65 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
+| Art. 65, Abs. 1, a) | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 65, Abs. 1, d) | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
+| Art. 66, Abs. 3, 1. | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
 | Art. 67 | aufgehoben | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 68 | aufgehoben | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 69 | aufgehoben | 47–31 | 25.01.2011 | *keine Angabe* |
@@ -1106,6 +1158,45 @@ nGS 29–68
 | 26.06.2012 | *keine Angabe* | Art. 94h | eingefügt | 47–79 |
 | 18.11.2014 | 18.11.2014 | Art. 3 | aufgehoben | 2015-003 |
 | 18.11.2014 | 18.11.2014 | Art. 42l, Abs. 5 | eingefügt | 2015-003 |
+| 02.02.2016 | 01.01.2016 | Art. 16b, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16b, Abs. 2 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16d, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16e, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16e, Abs. 1, a) | aufgehoben | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16e, Abs. 1, a<sup>bis</sup>) | eingefügt | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16e, Abs. 1, a<sup>ter</sup>) | eingefügt | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16e, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16e, Abs. 1, c) | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16e, Abs. 1, c), 1. | eingefügt | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16e, Abs. 1, c), 2. | eingefügt | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16e, Abs. 1, d) | aufgehoben | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16f | Artikeltitel geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16f, Abs. 1, d) | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16g | aufgehoben | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16h | eingefügt | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 16i | eingefügt | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 28, Abs. 1, d) | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 40, Abs. 2, a<sup>bis</sup>) | eingefügt | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 42e, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 42g, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 47, Abs. 2 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 48 | Artikeltitel geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 48, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 50, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 52, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 52, Abs. 2 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 52, Abs. 3 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 53, Abs. 2 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Gliederungstitel 3.3. | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 60 | Artikeltitel geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 60, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 61, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 63, Abs. 1, a) | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 64, Abs. 1 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 64, Abs. 2 | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 65, Abs. 1, a) | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 65, Abs. 1, d) | geändert | 2016-022 |
+| 02.02.2016 | 01.01.2016 | Art. 66, Abs. 3, 1. | geändert | 2016-022 |
 
 [^1]: ABl 1993, 758.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
