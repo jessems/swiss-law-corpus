@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.0"
 title: "Einführungsverordnung zum eidgenössischen Lebensmittelgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/105010/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/105016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20096"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zum eidgenössischen Lebensmittelgesetz (EV
 LMG)
-vom 21.09.1994 (Stand 01.01.2011)
+vom 21.09.1994 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 39 ff., 50 und 53 des Bundesgesetzes vom 9. Oktober 1992
@@ -34,15 +34,15 @@ landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion
 (Landwirtschaftliche Deklarationsverordnung, LDV4)). *
 2
 
-Ausgenommen sind die Bereiche Tierhaltung in Schlachtbetrieben, Schlachtung sowie Schlachttier- und Fleischuntersuchung; in diesen Bereichen richtet
-sich der Vollzug nach der Fleischkontrollverordnung vom 23. Oktober 1996
-(FlKV5)). *
+Ausgenommen sind die Bereiche Primärproduktion von Lebensmitteln tierischer Herkunft und Schlachtung; in diesen Bereichen richtet sich der Vollzug
+nach den bundesrechtlichen Bestimmungen sowie der Fleischkontrollverordnung vom 23. Oktober 1996 (FIKV)5). *
 
 2 Organisation
 Art. 2 *
 Kantonales Laboratorium
 1
-Das Kantonale Laboratorium vollzieht diese Verordnung unter Aufsicht der Gesundheits- und Fürsorgedirektion.
+Das Kantonale Laboratorium vollzieht diese Verordnung unter Aufsicht der
+Gesundheits- und Fürsorgedirektion.
 
 1)
 
@@ -58,14 +58,13 @@ BSG 817.191
 94-96
 2)
 
-2
-
 817.0
 
 2
 
-Es ernennt die kantonalen Lebensmittelinspektorinnen und -inspektoren sowie
-die kantonalen Lebensmittelkontrolleurinnen und -kontrolleure. *
+2
+
+Es ernennt die kantonalen Lebensmittelinspektorinnen und -inspektoren sowie die kantonalen Lebensmittelkontrolleurinnen und -kontrolleure. *
 3
 
 Die Kantonschemikerin oder der Kantonschemiker leitet das Kantonale Laboratorium und koordiniert die Tätigkeit der unterstellten Laboratorien, Lebensmittelinspektorinnen und Lebensmittelinspektoren sowie der Lebensmittelkontrolleurinnen und Lebensmittelkontrolleure.
@@ -101,8 +100,8 @@ Kontrollaufgaben beiziehen.
 4
 
 Das Kantonale Laboratorium führt die vom Veterinärdienst des Amtes für
-Landwirtschaft und Natur beantragten chemischen und mikrobiologischen Untersuchungen von Proben aus dem Bereich Schlachtung durch, soweit es dazu
-in der Lage ist. *
+Landwirtschaft und Natur beantragten chemischen und mikrobiologischen Untersuchungen von Proben aus den Bereichen Primärproduktion von Lebensmitteln tierischer Herkunft und Schlachtung durch, soweit es dazu in der Lage
+ist. *
 Art. 4 *
 
 …*
@@ -139,8 +138,7 @@ Art. 9 *
 Art. 10
 Rechtsschutz
 1
-Verfügungen über Massnahmen im Rahmen der Lebensmittelkontrolle können
-nach den Vorschriften des LMG mit Einsprache angefochten werden. *
+Verfügungen über Massnahmen im Rahmen der Lebensmittelkontrolle können nach den Vorschriften des LMG mit Einsprache angefochten werden. *
 2
 
 Das Beschwerdeverfahren richtet sich unter Vorbehalt der Spezialgesetzgebung nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
@@ -152,8 +150,9 @@ Das Beschwerdeverfahren richtet sich unter Vorbehalt der Spezialgesetzgebung nac
 Art. 11
 Strafverfolgung
 1
-Die für die Lebensmittelkontrolle zuständigen Organe des Kantonalen Laboratoriums üben im Bereich der Lebensmittelgesetzgebung die Befugnisse von Organen der gerichtlichen Polizei im Sinne von Artikel 22 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung (EG ZSJ2)) aus. *
+Die für die Lebensmittelkontrolle zuständigen Organe des Kantonalen Laboratoriums üben im Bereich der Lebensmittelgesetzgebung die Befugnisse von
+Organen der gerichtlichen Polizei im Sinne von Artikel 22 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung
+und zur Jugendstrafprozessordnung (EG ZSJ2)) aus. *
 2
 
 Das Kantonale Laboratorium zeigt Widerhandlungen gegen Vorschriften des
@@ -163,8 +162,9 @@ Lebensmittelrechts der Strafverfolgungsbehörde an. In besonders leichten Fälle
 Art. 12
 Ortsexpertinnen und Ortsexperten
 1
-Das Kantonale Laboratorium stellt nach altem Recht ausgebildeten Ortsexpertinnen und Ortsexperten ein Attest für die Zulassung als Lebensmittelkontrolleurin oder Lebensmittelkontrolleur aus, falls sie den Einführungskurs zur neuen
-Lebensmittelgesetzgebung absolviert und eine entsprechende Prüfung bestanden haben.
+Das Kantonale Laboratorium stellt nach altem Recht ausgebildeten Ortsexpertinnen und Ortsexperten ein Attest für die Zulassung als Lebensmittelkontrolleurin oder Lebensmittelkontrolleur aus, falls sie den Einführungskurs zur
+neuen Lebensmittelgesetzgebung absolviert und eine entsprechende Prüfung
+bestanden haben.
 Art. 13
 Aufhebung von Erlassen
 1
@@ -180,17 +180,14 @@ Gebrauchsgegenständen,
 BSG 155.21
 BSG 271.1
 
+817.0
+2.
+3.
+
 4
 
-817.0
-
-2.
-
-Verordnung vom 11. März 1969 über das Inverkehrbringen und die Anwendung von Schädlingsbekämpfungsmitteln, insbesondere von persistenten
-chlorierten Kohlenwasserstoffen,
+Verordnung vom 11. März 1969 über das Inverkehrbringen und die Anwendung von Schädlingsbekämpfungsmitteln, insbesondere von persistenten chlorierten Kohlenwasserstoffen,
 Verordnung vom 1. Dezember 1982 über den Handel mit Wein.
-
-3.
 
 Art. 14
 Inkrafttreten
@@ -248,6 +245,8 @@ Beschluss
 21.10.2009
 21.10.2009
 27.10.2010
+04.11.2015
+04.11.2015
 
 Inkrafttreten
 01.07.1995
@@ -284,6 +283,8 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2011
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -320,6 +321,8 @@ Art. 1 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 4
 Art. 11 Abs. 1
+Art. 1 Abs. 2
+Art. 3 Abs. 4
 
 Änderung
 Erstfassung
@@ -354,6 +357,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 
@@ -392,10 +397,12 @@ BAG-Fundstelle
 09-125
 09-125
 10-108
-
-6
+15-91
+15-91
 
 817.0
+
+6
 
 Änderungstabelle - nach Artikel
 Element
@@ -406,11 +413,13 @@ Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 1 Abs. 2
 Art. 2
 Art. 2 Abs. 2
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 3 Abs. 2
+Art. 3 Abs. 4
 Art. 3 Abs. 4
 Art. 3 Abs. 4
 Art. 4
@@ -442,6 +451,7 @@ Beschluss
 23.10.1996
 05.09.2001
 21.10.2009
+04.11.2015
 05.09.2001
 21.03.2007
 22.10.2003
@@ -449,6 +459,7 @@ Beschluss
 21.10.2009
 22.10.2003
 21.10.2009
+04.11.2015
 05.09.2001
 05.09.2001
 21.03.2007
@@ -478,6 +489,7 @@ Inkrafttreten
 01.01.1997
 01.01.2002
 01.01.2010
+01.01.2016
 01.01.2002
 01.01.2008
 01.01.2004
@@ -485,6 +497,7 @@ Inkrafttreten
 01.01.2010
 01.01.2004
 01.01.2010
+01.01.2016
 01.01.2002
 01.01.2002
 01.01.2008
@@ -518,11 +531,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
 geändert
 Titel geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -550,6 +565,7 @@ BAG-Fundstelle
 96-96
 01-67
 09-125
+15-91
 01-67
 07-40
 03-97
@@ -557,6 +573,7 @@ BAG-Fundstelle
 09-125
 03-97
 09-125
+15-91
 01-67
 01-67
 07-40

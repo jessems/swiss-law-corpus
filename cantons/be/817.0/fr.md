@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.0"
 title: "Einführungsverordnung zum eidgenössischen Lebensmittelgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/105010/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/105016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20096"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la loi fédérale sur les denrées alimentaires
 (OiLDA)
-du 21.09.1994 (état au 01.01.2011)
+du 21.09.1994 (état au 01.01.2016)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 39 ss, 50 et 53 de la loi fédérale du 9 octobre 1992 sur les
@@ -37,9 +37,9 @@ déclaration de produits issus de modes de production interdits en Suisse
 (ordonnance agricole sur la déclaration, OAgrD4)). *
 2
 
-Sont exclus de la présente ordonnance la détention des animaux dans les
-abattoirs, l’abattage, ainsi que l’inspection du bétail de boucherie et des
-viandes; dans ces domaines, l’exécution est réglée par l’ordonnance du 23
+Sont exclus de la présente ordonnance la production primaire de denrées
+alimentaires d’origine animale et l’abattage; dans ces domaines, l’exécution est
+régie par les dispositions de droit fédéral ainsi que par l’ordonnance du 23
 octobre 1996 sur le contrôle des viandes (OCoV)5). *
 
 1)
@@ -56,9 +56,9 @@ RSB 817.191
 94-96
 2)
 
-2
-
 817.0
+
+2
 
 2 Organisation
 Art. 2 *
@@ -78,8 +78,8 @@ denrées alimentaires ainsi que des contrôleurs et contrôleuses des denrées
 alimentaires qui lui sont subordonnés.
 4
 
-Le Laboratoire cantonal a notamment les tâches et attributions suivantes dans
-le domaine qui lui a été attribué:
+Le Laboratoire cantonal a notamment les tâches et attributions suivantes
+dans le domaine qui lui a été attribué:
 a
 b
 c
@@ -114,22 +114,22 @@ des contrôles particuliers.
 
 Dans la mesure du possible, le Laboratoire cantonal réalise les analyses
 chimiques et microbiologiques demandées par le Service vétérinaire de l'Office
-de l'agriculture et de la nature sur des échantillons relevant de l'abattage. *
+de l'agriculture et de la nature sur des échantillons relevant de la production
+primaire de denrées alimentaires d'origine animale et de l'abattage. *
 Art. 4 *
-
-…*
-
-Art. 5 *
-
-…
-
 1)
 
 RS 817.0
 
+…*
+
 3
 
 817.0
+
+Art. 5 *
+
+…
 
 Art. 6 *
 
@@ -152,8 +152,8 @@ Art. 10
 Voies de droit
 1
 Les décisions portant sur des mesures ordonnées dans le cadre du contrôle
-des denrées alimentaires peuvent faire l'objet d'une opposition selon les formes
-prescrites par la LDAI. *
+des denrées alimentaires peuvent faire l'objet d'une opposition selon les
+formes prescrites par la LDAI. *
 2
 
 La procédure de recours est régie par la loi du 23 mai 1989 sur la procédure
@@ -170,8 +170,8 @@ Les organes du Laboratoire cantonal chargés du contrôle des denrées
 alimentaires exercent les attributions des organes de la police judiciaire dans le
 domaine de la législation sur les denrées alimentaires au sens de l’article 22 de
 la loi du 11 juin 2009 portant introduction du code de procédure civile, du code
-de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
-(LiCPM)2). *
+de procédure pénale et de la loi sur la procédure pénale applicable aux
+mineurs (LiCPM)2). *
 2
 
 Le Laboratoire cantonal dénonce les infractions aux dispositions de la
@@ -185,9 +185,9 @@ avertissement à l'auteur de l'infraction.
 RSB 155.21
 RSB 271.1
 
-4
-
 817.0
+
+4
 
 4 Dispositions transitoires et finales
 Art. 12
@@ -206,11 +206,11 @@ Les actes législatifs suivants sont abrogés:
 2.
 3.
 
-l'ordonnance du 22 mai 1974 sur le commerce des denrées alimentaires et
-de divers objets usuels;
-l'ordonnance du 11 mars 1969 concernant la mise en circulation et l'emploi
-des produits antiparasitaires, en particulier d'hydrocarbures chlorés
-persistants;
+l'ordonnance du 22 mai 1974 sur le commerce des denrées alimentaires
+et de divers objets usuels;
+l'ordonnance du 11 mars 1969 concernant la mise en circulation et
+l'emploi des produits antiparasitaires, en particulier d'hydrocarbures
+chlorés persistants;
 l'ordonnance du 1er décembre 1982 sur le commerce des vins.
 
 Art. 14
@@ -265,6 +265,8 @@ Décision
 21.10.2009
 21.10.2009
 27.10.2010
+04.11.2015
+04.11.2015
 
 Entrée en
 vigueur
@@ -302,6 +304,8 @@ vigueur
 01.01.2010
 01.01.2010
 01.01.2011
+01.01.2016
+01.01.2016
 
 Elément
 
@@ -343,6 +347,8 @@ Art. 1 al. 2
 Art. 3 al. 2
 Art. 3 al. 4
 Art. 11 al. 1
+Art. 1 al. 2
+Art. 3 al. 4
 
 première version
 modifié
@@ -376,6 +382,8 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
 modifié
 modifié
 
@@ -413,10 +421,12 @@ modifié
 09-125
 09-125
 10-108
-
-6
+15-91
+15-91
 
 817.0
+
+6
 
 Tableau des modifications par disposition
 Elément
@@ -430,11 +440,13 @@ Art. 1 al. 1
 Art. 1 al. 2
 Art. 1 al. 2
 Art. 1 al. 2
+Art. 1 al. 2
 Art. 2
 Art. 2 al. 2
 Art. 3 al. 1
 Art. 3 al. 2
 Art. 3 al. 2
+Art. 3 al. 4
 Art. 3 al. 4
 Art. 3 al. 4
 Art. 4
@@ -465,6 +477,7 @@ Art. 11 al. 1
 23.10.1996
 05.09.2001
 21.10.2009
+04.11.2015
 05.09.2001
 21.03.2007
 22.10.2003
@@ -472,6 +485,7 @@ Art. 11 al. 1
 21.10.2009
 22.10.2003
 21.10.2009
+04.11.2015
 05.09.2001
 05.09.2001
 21.03.2007
@@ -502,6 +516,7 @@ vigueur
 01.01.1997
 01.01.2002
 01.01.2010
+01.01.2016
 01.01.2002
 01.01.2008
 01.01.2004
@@ -509,6 +524,7 @@ vigueur
 01.01.2010
 01.01.2004
 01.01.2010
+01.01.2016
 01.01.2002
 01.01.2002
 01.01.2008
@@ -545,11 +561,13 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
 modifié
 titre modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -576,6 +594,7 @@ modifié
 96-96
 01-67
 09-125
+15-91
 01-67
 07-40
 03-97
@@ -583,6 +602,7 @@ modifié
 09-125
 03-97
 09-125
+15-91
 01-67
 01-67
 07-40
