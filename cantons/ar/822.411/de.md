@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "822.411"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2014-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/822.411/versions/821/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/822.411/versions/1061/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1861"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen
 
 (V zum FamZG)
 
-vom 16.12.2008 (Stand 01.01.2014)
+vom 16.12.2008 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -27,7 +27,7 @@ verordnet:
 
 ###### Art. 1 Zuständiges Departement
 
-<sup>1</sup> Das Departement Inneres und Kultur ist zuständiges Departement im Sinne des EG zum FamZG.
+<sup>1</sup> Das Departement Gesundheit und Soziales ist zuständiges Departement im Sinne des EG zum FamZG. \*
 
 # (2.) II. Anerkennung von Familienausgleichskassen
 
@@ -163,12 +163,14 @@ Lf. Nr. / Abl. 1099
 | 18.06.2013 | 01.01.2014 | Art. 14 Abs. 1 | geändert | 1256 / 2013, 472 |
 | 18.06.2013 | 01.07.2013 | Art. 15 | Titel geändert | 1256 / 2013, 472 |
 | 18.06.2013 | 01.07.2013 | Art. 15 Abs. 2 | eingefügt | 1256 / 2013, 472 |
+| 11.05.2015 | 01.01.2016 | Art. 1 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 16.12.2008 | 01.01.2009 | Erstfassung | 1099 |
+| Art. 1 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 14 Abs. 1 | 29.06.2010 | 01.01.2011 | geändert | 1163 / 2010, S. 837 |
 | Art. 14 Abs. 1 | 18.06.2013 | 01.01.2014 | geändert | 1256 / 2013, 472 |
 | Art. 15 | 18.06.2013 | 01.07.2013 | Titel geändert | 1256 / 2013, 472 |
