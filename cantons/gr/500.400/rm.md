@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.400"
 title: "Gesetz über öffentliche Schutzimpfungen gegen übertragbare Krankheiten"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/45719/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45723/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8534"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart las vaccinaziuns preventivas publicas cunter
 malsognas transmissiblas (lescha da vaccinaziun)
-dals 13-10-1957 (versiun dals 01-12-2012)
+dals 13-10-1957 (versiun dals 01-01-2016)
 
 acceptada dal pievel ils 13 d'october 19571)
 Art. 1
@@ -31,9 +31,9 @@ Vaccinaziuns publicas
 1
 Las vaccinaziuns publicas vegnan organisadas sco vaccinaziuns en massa.
 2
-Il departament da sanitad fixescha il program da vaccinaziun. El numna – en
-enclegientscha cun las vischnancas – las medias ed ils medis da vaccinaziun sco er
-ils lieus da vaccinaziun.
+Il departament da giustia, segirezza e sanadad fixescha il program da vaccinaziun.
+El numna – en enclegientscha cun las vischnancas – las medias ed ils medis da
+vaccinaziun sco er ils lieus da vaccinaziun.
 3
 Las vischnancas ston prender las mesiras necessarias per realisar las vaccinaziuns
 publicas. Ad ellas poi spezialmain vegnir surdà da manar ina glista da vaccinaziun,
@@ -61,8 +61,9 @@ M dals 18 d'avrigl 1957, 141; PCG 1957, 125 e 130
 2
 
 La realisaziun da vaccinaziuns publicas cunter la tuberculosa è per regla chaussa
-dal servetsch medicinal da scola da las vischnancas. 1) Il departament da sanitad la po
-surdar ad organisaziuns renconuschidas da l'assistenza da tuberculosa.
+dal servetsch medicinal da scola da las vischnancas. 1) Il departament da giustia,
+segirezza e sanadad la po surdar ad organisaziuns renconuschidas da l'assistenza da
+tuberculosa.
 Art. 6
 
 Vaccinaziuns cunter poliomielitis
@@ -92,14 +93,15 @@ Vaccinaziuns privatas cunter poliomielitis
 1
 Per promover vaccinaziuns privatas cunter la poliomielitis ordaifer il program da
 vaccinaziun che vala per las vaccinaziuns publicas en massa po la regenza reducir il
-pretsch dal vaccin. Il departament da sanitad consegna il vaccin a las medias ed als
-medis che pratitgeschan en il Grischun. El fixescha las cundiziuns da la consegna. 3)
+pretsch dal vaccin. Il departament da giustia, segirezza e sanadad consegna il vaccin
+a las medias ed als medis che pratitgeschan en il Grischun. El fixescha las
+cundiziuns da la consegna. 3)
 Art. 10
 Vaccinaziun cunter la virola
 1
 Il chantun organisescha vaccinaziuns preventivas publicas cunter la virola. El porta
 ils custs che resultan da quai. La realisaziun da questas vaccinaziuns è chaussa da las
-medias e dals medis districtuals.
+medias uffizialas e dals medis uffizials. *
 2
 Sche necessari po la regenza declerar la vaccinaziun cunter la virola sco
 obligatorica per la populaziun da tut il chantun u da singulas regiuns.
@@ -112,8 +114,8 @@ obligatorica per la populaziun da tut il chantun u da singulas regiuns.
 
 cf. latiers il regulativ da la regenza davart il servetsch medicinal da scola, DG 421.750
 cf. latiers OCF davart las contribuziuns federalas tenor la lescha d'epidemias, CS 818.161.1
-cf. en quest connex la disposiziun dal departament da sanitad davart la consegna dal vaccin
-cunter la poliomielitis epidemica, FUC 1958, 238
+cf. en quest connex la disposiziun dal departament da giustia, segirezza e sanadad davart la
+consegna dal vaccin cunter la poliomielitis epidemica, FUC 1958, 238
 
 500.400
 Art. 11
@@ -162,23 +164,27 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 13-10-1957
 19-10-2011
+13-01-2015
 
 4
 
 Entrada en vigur
 01-01-1958
 01-12-2012
+01-01-2016
 
 Element
 relasch
 Art. 2
+Art. 10 al. 1
 
 Modificaziun
 emprima versiun
 revisiun totala
+midada
 
 Publicaziun en la CUL
--
+2015-005
 
 500.400
 
@@ -186,20 +192,24 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 2
+Art. 10 al. 1
 
 Conclus
 13-10-1957
 19-10-2011
+13-01-2015
 
 Entrada en vigur
 01-01-1958
 01-12-2012
+01-01-2016
 
 Modificaziun
 emprima versiun
 revisiun totala
+midada
 
 Publicaziun en la CUL
--
+2015-005
 
 5
