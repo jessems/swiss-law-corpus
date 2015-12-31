@@ -5,277 +5,185 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/470"
 title: "Ordinanza del 29 giugno 2011 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata per provvedimenti nel traffico aereo (OMinTA)"
 short: "OMinTA"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-470-20110801-it-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/470/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2011-470-20160101-it-xml-10.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente l’utilizzazione dell’imposta
-sugli oli minerali a destinazione vincolata
-per provvedimenti nel traffico aereo
-
 725.116.22
+
+Ordinanza <br>concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata per provvedimenti nel traffico aereo
 
 (OMinTA)
-del 29 giugno 2011 (Stato 1° agosto 2011)
+
+del 29 giugno 2011 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
-visti gli articoli 37a capoverso 2, 37b capoverso 3 e 37c capoverso 2
-della legge federale del 22 marzo 19851 concernente l’utilizzazione dell’imposta
-sugli oli minerali a destinazione vincolata (LUMin),
+
+visti gli articoli 37*a* capoverso 2, 37*b* capoverso 3 e 37*c* capoverso 2 della legge federale del 22 marzo 1985[^1] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (LUMin),
+
 ordina:
 
-Sezione 1: In generale
-Art. 1
+# Sezione 1: In generale
 
-Oggetto
+###### Art. 1[^2] Oggetto e campo d’applicazione
 
-La presente ordinanza disciplina la ripartizione e la concessione di contributi ai
-provvedimenti di cui all’articolo 37a capoverso 1 LUMin.
-Art. 2
+<sup>1</sup> La presente ordinanza disciplina la concessione di contributi ai provvedimenti di cui all’articolo 37*a* capoverso 1 LUMin.
 
-Applicabilità della legge sui sussidi
+<sup>2</sup>
 
-La legge del 5 ottobre 19902 sui sussidi è applicabile.
+Gli articoli 6, 7, 8, 9, 10 capoversi 1, 3 e 4 non si applicano:
 
-Sezione 2: Chiave di ripartizione e importo dei contributi
-Art. 3
+- a. ai contributi alle istruzioni elencate nell’ordinanza del 1° luglio 2015[^3] sugli aiuti finanziari all’istruzione aeronautica (OAFA);
+- b. ai contributi della Confederazione per la sicurezza di avvicinamento e di decollo negli aerodromi regionali di cui agli articoli 29–30 dell’ordinanza del 18 dicembre 1995[^4] concernente il servizio della sicurezza aerea.
 
-Chiave di ripartizione
+###### Art. 2 Applicabilità della legge sui sussidi
 
-1 Il periodo durante il quale la chiave di ripartizione di cui all’articolo 37a LUMin
+La legge del 5 ottobre 1990[^5] sui sussidi è applicabile.
 
-deve essere rispettata è di otto anni.
-2 L’Ufficio federale dell’aviazione civile (UFAC) può derogare temporaneamente
+# Sezione 2: Chiave di ripartizione e importo dei contributi
 
-alla chiave di ripartizione:
-a.
+###### Art. 3 Chiave di ripartizione
 
-per sostenere evoluzioni importanti, soprattutto giuridiche e tecnologiche,
-all’interno dei tre settori di compiti;
+<sup>1</sup> Il periodo durante il quale la chiave di ripartizione di cui all’articolo 37*a* LUMin deve essere rispettata è di 12 anni.[^6]
 
-b.
+<sup>2</sup>
 
-in caso di eventi eccezionali che rendono necessari provvedimenti immediati
-a favore della sicurezza e della protezione dell’ambiente nel settore del traffico aereo.
+L’Ufficio federale dell’aviazione civile (UFAC) può derogare temporaneamente alla chiave di ripartizione:
 
-RU 2011 3473
-1
-RS 725.116.2
-2
-RS 616.1
+- a. per sostenere evoluzioni importanti, soprattutto giuridiche e tecnologiche, all’interno dei tre settori di compiti;
+- b. in caso di eventi eccezionali che rendono necessari provvedimenti immediati a favore della sicurezza e della protezione dell’ambiente nel settore del traffico aereo.
 
-1
+<sup>3</sup> In caso di deroga alla chiave di ripartizione, occorre assicurare che questa sia rispettata durante il periodo di cui al capoverso 1.
 
-725.116.22
+###### Art. 4 Requisiti fondamentali dei provvedimenti
 
-Lavori pubblici
+<sup>1</sup> L’UFAC può concedere contributi solo per provvedimenti adeguati ed efficaci conformemente agli articoli 37*d*–37*f* LUMin.
 
-3 In caso di deroga alla chiave di ripartizione, occorre assicurare che questa sia
+<sup>2</sup> Concede i contributi sulla base di un programma pluriennale.
 
-rispettata durante il periodo di cui al capoverso 1.
-Art. 4
+<sup>3</sup> I provvedimenti di cui agli articoli 37*d*–37*f* LUMin devono conseguire i loro effetti o i loro benefici in Svizzera.
 
-Requisiti fondamentali dei provvedimenti
+###### Art. 5 Programma pluriennale
 
-1 L’UFAC può concedere contributi solo per provvedimenti adeguati ed efficaci
+<sup>1</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni definisce il programma pluriennale d’intesa con il Dipartimento federale delle finanze e previa consultazione delle cerchie interessate. Il programma pluriennale contiene una pianificazione finanziaria a medio termine e definisce le priorità di cui all’articolo 37*a* capoverso 3 LUMin.
 
-conformemente agli articoli 37d–37f LUMin.
-2 Concede i contributi sulla base di un programma pluriennale.
-3 I provvedimenti di cui agli articoli 37d–37f LUMin devono conseguire i loro effetti
+<sup>2</sup> Il programma pluriennale definisce aliquote massime comprese fra il 40 e l’80 per cento per il calcolo dei contributi ai provvedimenti di cui agli articoli 37*d*, 37*e* e 37*f* lettere b–e LUMin, sempreché ai contributi di cui all’articolo 37*f* lettera e LUMin non sia applicabile il tasso massimo previsto nell’articolo 4 capoverso 1 OAFA[^7].[^8]
 
-o i loro benefici in Svizzera.
-Art. 5
+<sup>3</sup> La durata del programma pluriennale è di quattro anni.
 
-Programma pluriennale
+###### Art. 6 Costi computabili
 
-1 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
+<sup>1</sup>
 
-cazioni definisce il programma pluriennale d’intesa con il Dipartimento federale
-delle finanze e previa consultazione delle cerchie interessate. Il programma pluriennale contiene una pianificazione finanziaria a medio termine e definisce le priorità di
-cui all’articolo 37a capoverso 3 LUMin.
-2 Il programma pluriennale definisce aliquote massime comprese fra il 40 e l’80 per
+Non sono computabili quali costi relativi a un provvedimento in particolare:
 
-cento per il calcolo dei contributi ai provvedimenti di cui agli articoli 37d, 37e e 37f
-lettere b–d LUMin.
-3 La durata del programma pluriennale è di quattro anni.
+- a. gli emolumenti e le altre tasse versati alle autorità;
+- b. i costi per l’acquisizione e la rimunerazione del capitale.
 
-Art. 6
+<sup>2</sup> Il richiedente deve documentare i costi. Qualora provvedimenti ricorrenti comportino costi più o meno costanti, i costi computabili possono essere definiti sulla base di valori empirici.
 
-Costi computabili
+###### Art. 7 Calcolo dei contributi
 
-1 Non sono computabili quali costi relativi a un provvedimento in particolare:
+<sup>1</sup>
 
-a.
+L’importo dei singoli contributi è calcolato in base:
 
-gli emolumenti e le altre tasse versati alle autorità;
+- a. ai benefici del provvedimento in relazione all’obiettivo della corrispondente categoria di provvedimenti;
+- b. alla capacità economica del richiedente;
+- c. all’interesse proprio del richiedente.
 
-b.
+<sup>2</sup> I contributi sono concessi per un anno civile.
 
-i costi per l’acquisizione e la rimunerazione del capitale.
+<sup>3</sup> Per i provvedimenti la cui durata si estende oltre l’anno civile sono fissati contributi parziali per ogni anno civile.
 
-2 Il richiedente deve documentare i costi. Qualora provvedimenti ricorrenti compor-
+# Sezione 3: Procedura
 
-tino costi più o meno costanti, i costi computabili possono essere definiti sulla base
-di valori empirici.
-Art. 7
+###### Art. 8[^9] Richiesta di contributo
 
-Calcolo dei contributi
+<sup>1</sup> La richiesta di contributo deve essere presentata all’UFAC mediante un modulo apposito. Il modulo è messo a disposizione dall’UFAC.
 
-1 L’importo dei singoli contributi è calcolato in base:
+<sup>2</sup>
 
-a.
+La richiesta di contributo deve contenere i seguenti dati:
 
-ai benefici del provvedimento in relazione all’obiettivo della corrispondente
-categoria di provvedimenti;
+- a. nome e indirizzo oppure ragione sociale e sede del richiedente;
+- b. dati sulla capacità economica del richiedente;
+- c. descrizione del provvedimento e della sua efficacia;
+- d. descrizione dell’interesse proprio del richiedente in relazione all’attuazione del provvedimento;
+- e. importo del contributo richiesto;
+- f. elenco dettagliato dei costi;
+- g. prova dei mezzi propri e delle prestazioni esterne;
+- h. ulteriori fonti di finanziamento e prestazioni di terzi;
+- i. inizio e fine del provvedimento;
+- j. per i richiedenti che hanno sede o residenza all’estero: un attestato equivalente all’estratto del registro di commercio svizzero;
+- k. per le associazioni non iscritte nel registro di commercio: la copia degli statuti;
+- l. estratto del registro delle esecuzioni;
+- m. firma del richiedente.
 
-b.
+<sup>3</sup> L’UFAC può chiedere altri documenti.
 
-alla capacità economica del richiedente;
+<sup>4</sup> La richiesta deve essere presentata al più tardi il 30 novembre per l’anno successivo. Se sono già fissati i contributi per provvedimenti pluriennali conformemente all’articolo 7 capoverso 3, la richiesta non deve essere presentata ogni anno.
 
-c.
+<sup>5</sup> Se un provvedimento per il quale è già stato chiesto o assegnato un contributo subisce modifiche sostanziali, le modifiche devono essere comunicate all’UFAC.
 
-all’interesse proprio del richiedente.
+###### Art. 9 Ordine di priorità
 
-2 I contributi sono concessi per un anno civile.
-3 Per i provvedimenti la cui durata si estende oltre l’anno civile sono fissati contri-
+<sup>1</sup> Se l’importo complessivo delle richieste che adempiono i requisiti definiti negli articoli 4 e 8 supera i mezzi disponibili per l’anno civile in questione, l’UFAC definisce un ordine di priorità sulla base del programma pluriennale.
 
-buti parziali per ogni anno civile.
+<sup>2</sup> Comunica l’ordine di priorità alle cerchie interessate.
 
-2
+###### Art. 10 Assegnazione dei contributi
 
-Utilizzazione dell’imposta sugli oli minerali
-a destinazione vincolata per provvedimenti nel traffico aereo
+<sup>1</sup> L’UFAC si pronuncia sulla richiesta di contributo mediante decisione.
 
-725.116.22
+<sup>2</sup> Se il contributo richiesto supera i cinque milioni di franchi, l’UFAC decide d’intesa con l’Amministrazione federale delle finanze.[^10]
 
-Sezione 3: Procedura
-Art. 8
+<sup>3</sup>
 
-Richiesta di contributo
+La decisione indica:
 
-1 La
+- a. il provvedimento;
+- b. i costi computabili;
+- c. l’importo assegnato o, in caso di versamenti parziali su più anni civili, gli importi parziali e l’importo globale;
+- d.[^11] le condizioni e gli oneri applicabili al versamento del contributo, in particolare i termini per l’inizio dell’attuazione e la conclusione del provvedimento;
+- e. la data in cui il contributo dev’essere versato.
 
-richiesta di contributo deve essere firmata dal richiedente e presentata
-all’UFAC in duplice copia.
+<sup>4</sup> Se l’attuazione del provvedimento non inizia entro il termine definito nella decisione di assegnazione e se la conclusione non può più avvenire entro il termine stabilito, l’UFAC revoca l’assegnazione del contributo.[^12]
 
-2 Deve contenere i seguenti dati:
+###### Art. 11 Versamento
 
-a.
+<sup>1</sup> L’UFAC ordina il versamento dei contributi.
 
-nome e indirizzo oppure ragione sociale e sede del richiedente;
+<sup>2</sup> Per i provvedimenti la cui durata si estende oltre l’anno civile, il corrispondente importo parziale è versato ogni anno.
 
-b.
+# Sezione 4: Disposizioni finali
 
-descrizione del provvedimento;
+###### Art. 12 Modifica del diritto vigente
 
-c.
+…[^13]
 
-elenco dettagliato dei costi;
+###### Art. 13[^14] Disposizioni transitorie
 
-d.
+<sup>1</sup> Il 1° gennaio 2012 inizia il primo periodo in cui la chiave di ripartizione deve essere rispettata (art. 3).
 
-importo del contributo richiesto;
+<sup>2</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni può, d’intesa con il Dipartimento federale delle finanze, prolungare fino a sei anni al massimo la durata del programma pluriennale in corso al momento dell’entrata in vigore della modifica del 18 novembre 2015.
 
-e.
-
-prova dei mezzi propri;
-
-f.
-
-ulteriori fonti di finanziamento e prestazioni di terzi;
-
-g.
-
-inizio e fine del provvedimento.
-
-3 L’UFAC può chiedere altri documenti.
-4 La richiesta deve essere presentata prima della fine di marzo per l’anno in corso.
-
-Se sono già fissati i contributi per provvedimenti pluriennali conformemente all’articolo 7 capoverso 4, la richiesta non deve essere presentata ogni anno.
-5 Se un provvedimento per il quale è già stato chiesto o assegnato un contributo
-
-subisce modifiche sostanziali, occorre presentare una nuova richiesta all’UFAC.
-Art. 9
-
-Ordine di priorità
-
-1 Se l’importo complessivo delle richieste che adempiono i requisiti definiti negli
-
-articoli 4 e 8 supera i mezzi disponibili per l’anno civile in questione, l’UFAC
-definisce un ordine di priorità sulla base del programma pluriennale.
-2 Comunica l’ordine di priorità alle cerchie interessate.
-
-Art. 10
-
-Assegnazione dei contributi
-
-1 L’UFAC si pronuncia sulla richiesta di contributo mediante decisione.
-2 Se il contributo richiesto supera i tre milioni di franchi, l’UFAC decide d’intesa
-
-con l’Amministrazione federale delle finanze.
-3 La decisione indica:
-
-a.
-
-il provvedimento;
-
-b.
-
-i costi computabili;
-
-c.
-
-l’importo assegnato o, in caso di versamenti parziali su più anni civili, gli
-importi parziali e l’importo globale;
-
-3
-
-725.116.22
-
-Lavori pubblici
-
-d.
-
-le condizioni e gli oneri applicabili al versamento del contributo, in particolare il termine per l’esecuzione del provvedimento;
-
-e.
-
-la data in cui il contributo dev’essere versato.
-
-4 L’assegnazione del contributo decade se l’attuazione del provvedimento non inizia
-
-entro il termine definito nella decisione di assegnazione.
-Art. 11
-
-Versamento
-
-1 L’UFAC ordina il versamento dei contributi.
-2 Per i provvedimenti la cui durata si estende oltre l’anno civile, il corrispondente
-
-importo parziale è versato ogni anno.
-
-Sezione 4: Disposizioni finali
-Art. 12
-
-Modifica del diritto vigente
-
-...3
-Art. 13
-
-Disposizione transitoria
-
-Il 1° gennaio 2012 inizia il primo periodo di otto anni in cui la chiave di ripartizione
-deve essere rispettata (art. 3).
-Art. 14
-
-Entrata in vigore
+###### Art. 14 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2011.
 
-3
-
-4
-
-La mod. può essere consultata alla RU 2011 3473.
+[^1]: RS 725.116.2
+[^2]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^3]: RS 748.03
+[^4]: RS 748.132.1
+[^5]: RS 616.1
+[^6]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^7]: RS 748.03
+[^8]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^9]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^10]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^11]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^12]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
+[^13]: La mod. può essere consultata alla RU 2011 3473.
+[^14]: Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4941).
