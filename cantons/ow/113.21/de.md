@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "113.21"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer sowie zum Asylgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/113.21/versions/170/show_as_json"
+version: "2016-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/113.21/versions/1010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12827"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung<br>zum Bundesgesetz über die Ausländerinnen und Auslän
 
 (Verordnung zum Ausländerrecht)
 
-vom 30.11.2007 (Stand 01.01.2011)
+vom 30.11.2007 (Stand 01.01.2016)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -55,9 +55,9 @@ beschliesst:
 
 <sup>2</sup> Die vom Bund nicht übernommenen Sozialhilfekosten für Personen, die in Art. 22 Abs. 1 Bst. b dieser Verordnung aufgeführt sind, werden je zur Hälfte vom Kanton und den Einwohnergemeinden getragen. Die Aufteilung der Kosten des Rechnungsjahres unter den Einwohnergemeinden erfolgt nach Massgabe der Wohnbevölkerung gemäss Stand der Einwohnerkontrolle am 31. Dezember des Vorjahres.
 
-<sup>3</sup> Die Einwohnergemeinden tragen die Sozialhilfekosten für Flüchtlinge mit Niederlassungsbewilligung und für vorläufig aufgenommene Personen ausserhalb der Bundeszuständigkeit. Sie tragen die Nothilfekosten für Personen mit Nichteintretensentscheiden und für rechtskräftig abgewiesene Asylsuchende gemäss Art. 5 ff. des Sozialhilfegesetzes[^5].
+<sup>3</sup> Die Einwohnergemeinden tragen die Sozialhilfekosten für ausserhalb der Bundeszuständigkeit stehende Flüchtlinge und vorläufig aufgenommene Personen. Sie tragen die Nothilfekosten für Personen mit Nichteintretensentscheiden und für rechtskräftig abgewiesene Asylsuchende gemäss Art. 5 ff. des Sozialhilfegesetzes[^5]. \*
 
-<sup>4</sup> Für die angemessene Beteiligung an den Integrationskosten gemäss Art. 91 Abs. 4 AsylG ist für Personen, die in Art. 22 Abs. 1 dieser Verordnung aufgeführt sind, der Kanton zuständig. Für Kosten für vorläufig aufgenommene Personen, die nicht mehr in die Bundeszuständigkeit fallen, sowie für Flüchtlinge mit Niederlassungsbewilligung sind die Einwohnergemeinden zuständig.
+<sup>4</sup> Für die angemessene Beteiligung an den Integrationskosten gemäss Art. 91 Abs. 4 AsylG ist für Personen, die in Art. 22 Abs. 1 dieser Verordnung aufgeführt sind, der Kanton zuständig. Für Kosten für ausserhalb der Bundeszuständigkeit stehende Flüchtlinge und vorläufig aufgenommene Personen sind die Einwohnergemeinden zuständig. \*
 
 ###### Art. 6 Ergänzendes Recht
 
@@ -316,7 +316,8 @@ geändert durch
 
 - die Verordnung über das Einwohnerregister (Einwohnerregisterverordnung) vom 4. Dezember 2008, in Kraft seit 15. Januar 2009 (OGS 2008, 110),
 - die Verordnung über eine Fachstelle für Gesellschaftsfragen vom 11. März 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 17),
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 1., OGS 2010, 41)
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 1., OGS 2010, 41),
+- Nachtrag vom 22. Oktober 2015, Botschaft und Antrag des Regierungsrats vom 11. August 2015, Kantonsratssitzung vom 22. Oktober 2015 (23.15.05), in Kraft seit 1. Januar 2016 (OGS 2015, 54)
 
 OGS 2007, 81
 
@@ -335,6 +336,8 @@ OGS 2007, 81
 | 21.05.2010 | 01.01.2011 | Art. 25 Abs. 1 | geändert | OGS 2010, 33 |
 | 21.05.2010 | 01.01.2010 | Art. 26 | totalrevidiert | OGS 2010, 33 |
 | 21.05.2010 | 01.01.2011 | Art. 35 Abs. 1 | geändert | OGS 2010, 33 |
+| 22.10.2015 | 01.01.2016 | Art. 5 Abs. 3 | geändert | OGS 2015, 54 |
+| 22.10.2015 | 01.01.2016 | Art. 5 Abs. 4 | geändert | OGS 2015, 54 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -343,6 +346,8 @@ OGS 2007, 81
 | Erlass | 30.11.2007 | 01.01.2008 | Erstfassung | OGS 2007, 81 |
 | Art. 1 Abs. 1 | 04.12.2008 | 15.01.2009 | geändert | OGS 2008, 110 |
 | Art. 1 Abs. 2 | 04.12.2008 | 15.01.2009 | eingefügt | OGS 2008, 110 |
+| Art. 5 Abs. 3 | 22.10.2015 | 01.01.2016 | geändert | OGS 2015, 54 |
+| Art. 5 Abs. 4 | 22.10.2015 | 01.01.2016 | geändert | OGS 2015, 54 |
 | Art. 18 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 19 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 19 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
