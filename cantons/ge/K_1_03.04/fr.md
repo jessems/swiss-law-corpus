@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé et ses services"
 lang: "fr"
-version: "2015-04-29"
-source: "https://www.lexfind.ch/tolv/178789/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/178790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -31,14 +31,12 @@ a) autorisation de pratiquer une profession de la santé :
 
 900 F
 
-2° autre profession, à l'exception des assistants pharmaciens, des droguistes, des opticiens, des optométristes et des
-préparateurs en pharmacie
+2° autre profession, à l'exception des assistants pharmaciens, des droguistes, des opticiens, des optométristes et des préparateurs en pharmacie
 
 500 F
 
 Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
-3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la
-modification)
+3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
 
 100 à 400 F (4)
 
@@ -51,8 +49,7 @@ modification)
 50 F(4)
 
 b) autorisation d'exploiter une institution de santé :
-1° toute institution de santé, à l'exception des pharmacies, drogueries, commerces d'optique et laboratoires d'analyses
-médicales
+1° toute institution de santé, à l'exception des pharmacies, drogueries, commerces d'optique et laboratoires d'analyses médicales
 2° organisation d'aide et de soins à domicile
 3° modification d'autorisation d'exploiter toute institution de santé (selon nature de la modification)
 
@@ -61,9 +58,9 @@ médicales
 200 à 500 F (1)
 
 c) procréation médicalement assistée :
-1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des
-ovules imprégnés ou de pratiquer la cession de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale
-sur la procréation médicalement assistée (ci-après : le règlement)
+1° pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou
+de pratiquer la cession de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale sur la procréation médicalement assistée
+(ci-après : le règlement)
 
 400 F
 
@@ -88,8 +85,8 @@ e) dépôt de dossiers de patients auprès du médecin cantonal :
 
 5 000 F
 
-Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en
-courrier recommandé et contre remboursement selon le tarif postal effectif.(1)
+Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en courrier recommandé et
+contre remboursement selon le tarif postal effectif.(1)
 f) inspections de tout lieu de pratique :
 par heure d'inspection et par inspecteur
 
@@ -156,6 +153,14 @@ facturation en fonction du temps consacré à la prestation selon le barême sui
 80 F
 
 3° expertises extérieures : à charge du requérant de l'autorisation (4)
+n) événements de divertissement de grande affluence :
+1° par heure d’analyse consacrée au concept de prévention
+
+250 F
+
+2° par heure d’intervention lors de mesures non déployées
+
+150 F (14)
 
 Art. 2 Service du pharmacien cantonal
 1 Le département de l’emploi, des affaires sociales et de la santé (12), soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
@@ -191,8 +196,8 @@ Au cas où l'autorisation est limitée dans le temps, un émolument inférieur p
 
 200 à 500 F (1)
 
-c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du
-27 juin 2007 :
+c) autorisation relative aux stupéfiants selon le règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, du 27 juin
+2007 :
 1° délivrance de l'autorisation
 
 300 F
@@ -210,8 +215,8 @@ d) autorisation relative à l'utilisation de fluides frigorigènes dans les inst
 100 F (2)
 
 e) médicaments, sang et produits sanguins :
-1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits
-sanguins selon le règlement sur les produits thérapeutiques du 22 août 2006
+1° pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon
+le règlement sur les produits thérapeutiques du 22 août 2006
 2° pour le renouvellement ou la modification de l'autorisation précitée
 
 200 F
@@ -262,9 +267,11 @@ par heure d'inspection et par inspecteur
 
 k) inspection effectuée en raison d'une infraction à la législation :
 par heure d'inspection et par inspecteur
-l) tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
 
 250 F (2)
+
+l) tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
+
 200 F (2)
 
 m) émoluments divers :
@@ -300,14 +307,13 @@ Art. 3 (3) Service de la consommation et des affaires vétérinaires
 1 Le département de l’emploi, des affaires sociales et de la santé (12), soit pour lui le service de la consommation et des affaires vétérinaires, est autorisé à percevoir les émoluments
 suivants :
 a) contrôle officiel des denrées alimentaires et des objets usuels :
-1° les analyses qui ont donné lieu à contestation sont facturées selon le tarif pour le contrôle officiel des denrées alimentaires établi
-par l'Association des chimistes cantonaux de Suisse(10)
-2° les inspections qui ont donné lieu à contestation sont facturées selon le tarif pour le contrôle officiel des denrées alimentaires établi
-par l'Association des chimistes cantonaux de Suisse(10)
-3° dans les cas des chiffres 1 et 2, des émoluments administratifs sont perçus en sus et sont calculés selon le barème horaire prévu à
-la lettre g(10)
-b) inspection des animaux avant et après l'abattage (ces tarifs peuvent êtres réduits selon le nombre et la fréquence de ces abattages de manière
-à correspondre aux coûts effectifs du contrôle) :
+1° les analyses qui ont donné lieu à contestation sont facturées selon le tarif pour le contrôle officiel des denrées alimentaires établi par l'Association des
+chimistes cantonaux de Suisse(10)
+2° les inspections qui ont donné lieu à contestation sont facturées selon le tarif pour le contrôle officiel des denrées alimentaires établi par l'Association des
+chimistes cantonaux de Suisse(10)
+3° dans les cas des chiffres 1 et 2, des émoluments administratifs sont perçus en sus et sont calculés selon le barème horaire prévu à la lettre g (10)
+b) inspection des animaux avant et après l'abattage (ces tarifs peuvent êtres réduits selon le nombre et la fréquence de ces abattages de manière à
+correspondre aux coûts effectifs du contrôle) :
 1° taxe de base perçue par établissement visité
 
 20 F
@@ -334,19 +340,18 @@ c) délivrance de certificats d’exportation à la demande de tiers :
 30 F(10)
 
 d) abattoirs et établissements de découpe :
-1° l'autorisation d'exploitation est soumise à émolument selon le barème horaire prévu à la lettre g en prenant en compte le temps
-consacré à l'examen des plans (approbation) et au contrôle des installations
-2° toutes les inspections des établissements de découpe, même en cas de conformité, sont soumises aux émoluments prévus à la
-lettre a(10)
+1° l'autorisation d'exploitation est soumise à émolument selon le barème horaire prévu à la lettre g en prenant en compte le temps consacré à l'examen des
+plans (approbation) et au contrôle des installations
+2° toutes les inspections des établissements de découpe, même en cas de conformité, sont soumises aux émoluments prévus à la lettre a (10)
 e) analyses et expertises effectuées à la demande de tiers :
-1° les prestations, qui font l'objet d'un devis, sont facturées selon le tarif établi par l'Association des chimistes cantonaux de Suisse
-pour le contrôle officiel et le barème horaire (lettre g)
-2° sur la base d'une directive du service, un rabais, qui ne peut excéder 50%, peut être consenti en fonction du nombre d'échantillons
-et du temps consacré aux analyses et expertises
+1° les prestations, qui font l'objet d'un devis, sont facturées selon le tarif établi par l'Association des chimistes cantonaux de Suisse pour le contrôle officiel
+et le barème horaire (lettre g)
+2° sur la base d'une directive du service, un rabais, qui ne peut excéder 50%, peut être consenti en fonction du nombre d'échantillons et du temps consacré
+aux analyses et expertises
 f) affaires vétérinaires :
 1° autorisation de détention d'animaux domestiques ou sauvages
-2° autorisation, décision, test de maîtrise et de comportement canin effectué par le service de la consommation et des affaires
-vétérinaires, évaluation, dispense et intervention prévus par la loi sur les chiens, du 18 mars 2011
+2° autorisation, décision, test de maîtrise et de comportement canin effectué par le service de la consommation et des affaires vétérinaires, évaluation,
+dispense et intervention prévus par la loi sur les chiens, du 18 mars 2011
 
 100 F
 100 F à 5 000 F (8)
@@ -360,8 +365,7 @@ vétérinaires, évaluation, dispense et intervention prévus par la loi sur les
 100 F à 5 000 F
 
 5° autorisation de commerce d'animaux, d'exhibition et publicité y relative
-6° pièce officielle, authentification de certificat, authentification de passeport, annonce TRACES, déclaration sanitaire ou autre type de
-certificat
+6° pièce officielle, authentification de certificat, authentification de passeport, annonce TRACES, déclaration sanitaire ou autre type de certificat
 
 100 F à 200 F
 30 F à 90 F
@@ -374,21 +378,22 @@ certificat
 
 25 F
 
-9° contrôle, intervention et décision en matière de commerce, d'exposition, de détention ou de transport d'animaux, de pharmacie
-vétérinaire, de remise de médicament vétérinaire, de pratique interdite ou d'hygiène de la production primaire, examen particulier,
-épidémiosurveillance, frais de dossiers ou autre prestation effectuée à la demande de tiers : selon le barème horaire (lettre g)
-10° autorisation et décision pour la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers
-ou un commerce zoologique
+9° contrôle, intervention et décision en matière de commerce, d'exposition, de détention ou de transport d'animaux, de pharmacie vétérinaire, de remise de
+médicament vétérinaire, de pratique interdite ou d'hygiène de la production primaire, examen particulier, épidémiosurveillance, frais de dossiers ou autre
+prestation effectuée à la demande de tiers : selon le barème horaire (lettre g)
+
+10° autorisation et décision pour la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers ou un commerce
+zoologique
 
 350 F
 
-11° modification de l'autorisation concernant la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur
-des ruchers ou un commerce zoologique
+11° modification de l'autorisation concernant la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers ou un
+commerce zoologique
 
 100 F
 
-12° autorisation, préavis, inspection, intervention et mesure conformément à l'ordonnance concernant l'élimination des sous-produits
-animaux, du 25 mai 2011
+12° autorisation, préavis, inspection, intervention et mesure conformément à l'ordonnance concernant l'élimination des sous-produits animaux, du 25 mai
+2011
 
 200 F à 2 000 F (10)
 
@@ -404,10 +409,10 @@ animaux, du 25 mai 2011
 50 F
 
 les frais vétérinaires, s’il y a lieu, sont facturés à part (6)
-g) le temps consacré, y compris le temps nécessaire au déplacement, à toutes prestations, interventions et contrôles spéciaux, non effectués
-d'office et ayant occasionné plus de travail que les contrôles habituels, ou à des interventions non prévues par le tarif pour le contrôle officiel des
-denrées alimentaires établi par l'Association des chimistes cantonaux de Suisse ou effectuées à la demande de tiers ou aux tâches
-administratives, est facturé selon le barème horaire suivant :(10)
+g) le temps consacré, y compris le temps nécessaire au déplacement, à toutes prestations, interventions et contrôles spéciaux, non effectués d'office et ayant
+occasionné plus de travail que les contrôles habituels, ou à des interventions non prévues par le tarif pour le contrôle officiel des denrées alimentaires établi
+par l'Association des chimistes cantonaux de Suisse ou effectuées à la demande de tiers ou aux tâches administratives, est facturé selon le barème horaire
+suivant :(10)
 1° intervention du chimiste cantonal, de son adjoint, du vétérinaire cantonal, du vétérinaire cantonal délégué ou du vétérinaire désigné
 
 200 F (6)
@@ -468,10 +473,10 @@ h) émoluments divers :
 25 F(10)
 
 i) indemnités :
-1° les indemnités versées aux vétérinaires et aux inspecteurs des ruchers pour les vacations officielles ordonnées par le vétérinaire
-cantonal sont versées selon le barème horaire (lettre g)
-2° l'indemnité kilométrique est fixée selon l'article 3, alinéa 1, du règlement fixant les débours, frais de représentation et de
-déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007(10)
+1° les indemnités versées aux vétérinaires et aux inspecteurs des ruchers pour les vacations officielles ordonnées par le vétérinaire cantonal sont versées
+selon le barème horaire (lettre g)
+2° l'indemnité kilométrique est fixée selon l'article 3, alinéa 1, du règlement fixant les débours, frais de représentation et de déplacement et autres
+dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007(10)
 2 La taxe sur la valeur ajoutée est perçue sur les prestations effectuées à la demande de tiers. (10)
 Art. 3A (11) Commission cantonale d'éthique de la recherche
 1 Le département de l'emploi, des affaires sociales et de la santé, soit pour lui la commission cantonale d'éthique de la recherche, est autorisé à percevoir les émoluments suivants
@@ -533,15 +538,11 @@ m) procédures simplifiées
 4 000 F
 
 n) décisions présidentielles
-
-400 à 800 F
-
 o) études multicentriques
-
 p) travaux spéciaux
 
+400 à 800 F
 2 000 à 7 000 F
-
 200 F par heure (13)
 
 2 La commission cantonale d'éthique de la recherche peut renoncer à percevoir des émoluments pour des protocoles qui ne disposent d'aucun financement.
@@ -609,8 +610,10 @@ ses services
 15.02.2014
 
 22.04.2015
+28.10.2015
 
 29.04.2015
+01.01.2016
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
@@ -633,3 +636,4 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 12. n.t. : rectification selon 7C/1, B 2 05
 (intitulé du règlement, 1 phr. 1, 2/1 phr. 1, 3/1 phr. 1, 3A/1 phr. 1, 4)
 13. n.t. : 3A/1
+14. n. : 1/n
