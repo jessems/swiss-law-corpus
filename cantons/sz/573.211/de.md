@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "573.211"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/86080/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/86084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17510"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ Arzneimittelinformationen und den dafür verwendeten Anpreisungen, bevor sie
 diese Arzneimittel in den Verkehr bringen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
@@ -195,7 +195,7 @@ c) unblutige Körperfunktionsmessungen im Bereich der Gesundheitsvorsorge
 sowie klinisch-chemische Analysen mittels Kapillarblutentnahmen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
@@ -211,9 +211,8 @@ dokumentieren.
 Arzneimittel sind so zu kennzeichnen, dass sie identifiziert werden können.
 
 C. Patientenapotheken
-§ 13
-Die Führung einer Patientenapotheke durch Medizinalpersonen bedarf einer
-kantonalen Bewilligung.
+§ 13 6
+Die Führung einer Patientenapotheke durch Medizinalpersonen und Naturheilpraktiker bedarf einer kantonalen Bewilligung.
 2
 Diese wird zusammen mit der Berufsausübungsbewilligung vom Amt für Gesundheit und Soziales erteilt, wenn die Voraussetzungen dafür erfüllt sind.
 3
@@ -251,18 +250,16 @@ Arzneimittel der Abgabekategorie D und E herstellen und abgeben sowie nicht
 verschreibungspflichtige Medizinprodukte abgeben.
 2
 Drogisten in Ortschaften ohne Apotheke ist mit Bewilligung des Kantonsapothekers die Abgabe von Arzneimittel der Kategorie C gestattet, wenn die nächste
-öffentliche Apotheke mit einem öffentlichen Verkehrsmittel nicht innerhalb von
-20 Minuten erreichbar ist.
 1
 
 4
 
 573.211
+öffentliche Apotheke mit einem öffentlichen Verkehrsmittel nicht innerhalb von
+20 Minuten erreichbar ist.
+3
 Sie dürfen keine Rezepte von Medizinalpersonen für Arzneimittel annehmen
 oder ausführen.
-
-3
-
 § 17
 
 Weitere Befugnisse
@@ -271,14 +268,12 @@ Drogisten dürfen im Bereich der Gesundheitsvorsorge unblutige Körperfunktionsm
 aktuellen Stand der Wissenschaft auszuführen.
 
 IV. Verfahren und Rechtsschutz
-
 § 18
 
 Befugnisse der Kontrollorgane
 
 Dem Kantonsapotheker und den weiteren Kontrollorganen ist bei Inspektionen
 Auskunft zu geben und sie haben Zutritt zu allen Geschäfts-, Betriebs-, Lagerund Praxisräumen und können Einsicht in die Unterlagen nehmen.
-
 § 19
 
 Verwaltungsmassnahmen
@@ -299,7 +294,7 @@ trägt der Betrieb, sofern sich die Massnahme als berechtigt erweist.
 Verfahren und Rechtsschutz
 
 Das Verfahren für den Erlass und die Anfechtung von Verfügungen richtet sich
-nach dem Verwaltungsrechtspflegegesetz 6.
+nach dem Verwaltungsrechtspflegegesetz 7.
 2
 Gegen Verfügungen des Amtes für Gesundheit und Soziales sowie des Kantonsapothekers kann innert 20 Tagen seit Eröffnung beim Regierungsrat Beschwerde erhoben werden.
 1
@@ -310,7 +305,8 @@ Gebühren
 
 Der Regierungsrat legt die Gebühren für die Erteilung von Bewilligungen sowie
 für andere Verrichtungen fest.
-SRSZ 1.1.2015
+
+SRSZ 1.2.2016
 
 5
 
@@ -335,7 +331,7 @@ Bis zur Bestätigung dürfen sie weiter abgegeben werden.
 
 Änderung eines Erlasses
 
-Die Vollzugsverordnung zur Gesundheitsverordnung 7 wird wie folgt geändert:
+Die Vollzugsverordnung zur Gesundheitsverordnung 8 wird wie folgt geändert:
 
 § 7 Bst. s (neu)
 [Eine Berufsausübungsbewilligung benötigen folgende medizinische Fachpersonen, sofern sie ihre Tätigkeit in eigener fachlicher Verantwortung ausüben (§ 18
@@ -375,7 +371,7 @@ unter fachlicher Aufsicht ausgeübt haben.
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft. 8
+Diese Verordnung tritt am 1. Januar 2011 in Kraft. 9
 Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 1
@@ -383,7 +379,9 @@ Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsa
 
 1
 
-GS 22-133 mit Änderungen vom 11. Februar 2014 (GS 24-1b).
+GS 22-133 mit Änderungen vom 11. Februar 2014 (GS 24-1b) und vom 9. Dezember 2015
+(GesV, GS 24-59a).
+2
 Bundesgesetz über die Arzneimittel und Medizinprodukte vom 15. Dezember 2000, HMG, SR
 812.21, und gestützt darauf erlassenes Verordnungsrecht.
 3
@@ -393,14 +391,15 @@ Verordnung über die Bewilligungen im Arzneimittelbereich vom 17. Oktober 2001 (
 5
 Neu eingefügt am 11. Februar 2014.
 6
-SRSZ 234.110.
+Abs. 1 in der Fassung vom 9. Dezember 2015.
 7
-SRSZ 571.111; GS 20-492.
+SRSZ 234.110.
 8
-Abl 2010 2777; Änderungen vom 11. Februar 2014 am 1. April 2014 in Kraft getreten (Abl
-2014 534).
-2
+SRSZ 571.111; GS 20-492.
+9
+Abl 2010 2777; Änderungen vom 11. Februar 2014 am 1. April 2014 und vom 9. Dezember
+2015 am 1. Januar 2016 (Abl 2015 2836) in Kraft getreten (Abl 2014 534).
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 7
