@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.106"
 title: "Verordnung über die Finanzierung der Sonderschulung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/131938/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/131942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23485"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Schulheimen Pauschalen fest.8
 3 Die zuständigen Gemeindeorgane arbeiten zusammen. Sie bestimmen, wer den Vertrag mit dem Schulheim abschliesst.
 § 5.13
 
-1. 7. 14 - 85
+1. 4. 16 - 92
 
 1
 
@@ -110,7 +110,15 @@ Verordnung über die Finanzierung der Sonderschulung (VFiSo)
 3 Die private Trägerschaft trägt die nicht beitragsberechtigten Kosten und übernimmt in der Regel die Vorfinanzierung des Betriebs. Das
 Volksschulamt kann Teilzahlungen gewähren.
 
-§ 12.6 1 Als beitragsberechtigte Investitionen gelten Schulhaus- c. Investitionsanlagen mit Schulhäusern einschliesslich die für den Schulbetrieb not- beiträge
+§ 11 a.15 1 Das Volksschulamt kann im Einvernehmen mit der pri- c. Leistungsvaten Trägerschaft anstelle der Kostenanteile gemäss § 11 pauscha- bezogene
+Kostenanteile
+lierte, leistungsbezogene Kostenanteile ausrichten.
+2 Die Berechnung der Pauschale beruht auf den Normlohnkosten
+für die Zahl der beitragsberechtigten Stellen gemäss § 8 Abs. 3 und
+einem prozentualen Anteil für Sachaufwand abzüglich der Versorgertaxe gemäss § 10.
+3 Die Leistungsvereinbarung regelt insbesondere die Anforderungen an die Auslastung der Angebote, die Leistungsabgeltung und die
+Folgen einer Über- oder Unterdeckung aus der Pauschalabgeltung.
+§ 12.6 1 Als beitragsberechtigte Investitionen gelten Schulhaus- d.16 Investitionsanlagen mit Schulhäusern einschliesslich die für den Schulbetrieb not- beiträge
 wendigen Nebengebäude und die für den Schulunterricht erforderlichen
 Aussenanlagen.
 2 Die Bildungsdirektion und die Baudirektion erlassen gemeinsame
@@ -128,20 +136,8 @@ Betriebsführung anfallen.
 gestützt auf das Rahmenkonzept fest.
 3 Die Personalkosten werden nur so weit vergütet, als die Löhne
 gemäss Lehrpersonalverordnung5 und Personalverordnung2 für die entsprechenden Lehr- und Fachpersonen ausgerichtet werden.
-§ 14.9 1 Die Bildungsdirektion legt für die Kosten der Sonder- Versorgertaxe
-schulung im Schulheim eine Versorgertaxe fest. Übersteigt die Versorgertaxe die dafür budgetierten Kosten, senkt das Volksschulamt die
-Versorgertaxe.
-2 Das Schulheim stellt die Versorgertaxe den zuweisenden Behörden aus dem Kanton Zürich in Rechnung.
-3 Die zuweisende Behörde kann die für eine Schülerin oder einen
-Schüler gemäss § 10 der Spitalschulverordnung4 ausgerichtete Versorgertaxe abziehen.14
-§ 15.9 1 Das Volksschulamt richtet den Schulheimen einen Kos- Kostenanteile
-tenanteil aus für die Sonderschulung von Schülerinnen und Schülern des Kantons
-a. An die
-mit zivilrechtlichem Wohnsitz im Kanton Zürich.
 
-Betriebskosten
-
-1. 7. 14 - 85
+1. 4. 16 - 92
 
 3
 
@@ -149,6 +145,21 @@ Betriebskosten
 
 Verordnung über die Finanzierung der Sonderschulung (VFiSo)
 
+Versorgertaxe
+
+§ 14.9 1 Die Bildungsdirektion legt für die Kosten der Sonderschulung im Schulheim eine Versorgertaxe fest. Übersteigt die Versorgertaxe die dafür budgetierten Kosten, senkt das Volksschulamt die
+Versorgertaxe.
+2 Das Schulheim stellt die Versorgertaxe den zuweisenden Behörden aus dem Kanton Zürich in Rechnung.
+3 Die zuweisende Behörde kann die für eine Schülerin oder einen
+Schüler gemäss § 10 der Spitalschulverordnung4 ausgerichtete Versorgertaxe abziehen.14
+
+Kostenanteile
+des Kantons
+a. An die
+Betriebskosten
+
+§ 15.9 1 Das Volksschulamt richtet den Schulheimen einen Kostenanteil aus für die Sonderschulung von Schülerinnen und Schülern
+mit zivilrechtlichem Wohnsitz im Kanton Zürich.
 2 Es entrichtet an den Unterricht in Tagessonderschulen von Schulheimen einen Kostenanteil für Schülerinnen und Schülern mit Aufenthaltsort im Kanton Zürich.
 3 Der Kostenanteil wird aufgrund der beitragsberechtigten Betriebskosten berechnet. Davon werden abgezogen:
 a. Beiträge der einweisenden Behörden und des Bundes,
@@ -174,6 +185,13 @@ Volksschulamt festgelegten Zahl an beitragsberechtigten Stellen,
 b. den Liegenschaften- und den Sachaufwand einschliesslich der
 Fremdkapitalkosten,
 c. die anrechenbaren Erträge und Aufwandminderungen.
+
+4
+
+Verordnung über die Finanzierung der Sonderschulung (VFiSo)
+
+412.106
+
 3 Bei der Budgetierung der Erträge aus der Belegung ist von folgender Auslastung auszugehen:
 a. 95% in Schulheimen im Behindertenbereich,
 b. 90% in allen anderen Schulheimen.
@@ -181,24 +199,14 @@ b. 90% in allen anderen Schulheimen.
 5 Bei Zuweisungen aus anderen Kantonen bildet das Budget die
 Grundlage für Vorschusszahlungen des Wohnkantons gemäss der IVSERichtlinie LAKORE.
 
-Teilzahlungen
-und Schlussabrechnung
-
-§ 18.9 1 Das Volksschulamt genehmigt innert dreier Monate das
-Budget und legt den voraussichtlichen Kostenanteil fest. Es leistet für
-das laufende Jahr Teilzahlungen höchstens im Umfang des voraussichtlichen Kostenanteils. Diese werden in der Regel hälftig per Ende März
+§ 18.9 1 Das Volksschulamt genehmigt innert dreier Monate das Teilzahlungen
+Budget und legt den voraussichtlichen Kostenanteil fest. Es leistet für und Schlussdas laufende Jahr Teilzahlungen höchstens im Umfang des voraussicht- abrechnung
+lichen Kostenanteils. Diese werden in der Regel hälftig per Ende März
 und Ende Juli geleistet.
-4
-
-Verordnung über die Finanzierung der Sonderschulung (VFiSo)
-
-412.106
-
 2 Das Volksschulamt verfügt die definitive Höhe des Kostenanteils
 nach erfolgter Berichterstattung gemäss § 19. Es berücksichtigt dabei
 die finanzielle Leistungsfähigkeit der Trägerschaft.
 3 Die Bildungsdirektion kann Richtlinien zur Ausrichtung der Kostenanteile erlassen.
-
 § 19.9 1 Die Trägerschaft führt für jedes von ihr betriebene Schul- Rechnungsheim eine eigene Kostenrechnung. Die Rechnungslegung richtet sich legung und
 Berichtnach der IVSE-Richtlinie LAKORE.
 erstattung
@@ -215,10 +223,24 @@ D. Integrierte Sonderschulung in der Verantwortung der Regelschule
 (ISR)11
 § 20.11 Beitragsberechtigt sind die Kosten für Unterricht, Therapie Beitragsberechtigte Kosten
 und Betreuung.
-§ 21.11 1 Der Gemeindeanteil entspricht der Versorgertaxe gemäss Gemeindeanteil
+
+1. 4. 16 - 92
+
+5
+
+412.106
+
+Verordnung über die Finanzierung der Sonderschulung (VFiSo)
+
+Gemeindeanteil
+
+§ 21.11 1 Der Gemeindeanteil entspricht der Versorgertaxe gemäss
 § 10 Abs. 1.
 2 Er wird anteilmässig für die Dauer der ISR berechnet.
-§ 22.11 1 Das Volksschulamt legt Obergrenzen für Beträge nach Kostenanteil
+
+Kostenanteil
+
+§ 22.11 1 Das Volksschulamt legt Obergrenzen für Beträge nach
 § 65 Abs. 3 VSG für folgende Angebote fest:
 a. Lern-, Verhaltens- und Sprachbehinderungen,
 b. Körper- und Sinnesbehinderungen,
@@ -227,15 +249,8 @@ c. geistige Behinderungen.
 a. den Pensenpool gemäss § 8 Abs. 3,
 b. den durchschnittlichen beitragsberechtigten Sachaufwand.
 
-1. 7. 14 - 85
-
-5
-
-412.106
 Gesuch,
 Auszahlung
-
-Verordnung über die Finanzierung der Sonderschulung (VFiSo)
 
 § 23.11 1 Die Gemeinde reicht dem Volksschulamt das Gesuch um
 Erstattung des Kostenanteils für das vergangene Schuljahr bis spätestens 31. August ein.
@@ -262,8 +277,16 @@ Fassung vom 5. Dezember 2007 per 31. Dezember 2011 geäufneten
 Mittel werden bei der Ausrichtung der Kostenanteile berücksichtigt.
 2 Sie sind gesondert zu bilanzieren.
 
+6
+
+Verordnung über die Finanzierung der Sonderschulung (VFiSo)
+
+412.106
+
 Übergangsbestimmung zur Änderung vom 30. April 2014 (OS 69, 253)
 Gesuche gemäss § 20 sind für das Schuljahr 2013/2014 bis am 30. September 2014 dem Volksschulamt einzureichen.
+
+Anhang6
 
 1
 
@@ -272,19 +295,7 @@ LS 177.11.
 3 LS 412.100.
 4 LS 412.107.
 5 LS 412.311.
-2
-
-6
-
-Verordnung über die Finanzierung der Sonderschulung (VFiSo)
-
-412.106
-
-Anhang6
-
-6
-
-Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886). In
+6 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886). In
 Kraft seit 1. Januar 2012.
 7 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886).
 In Kraft seit 1. Januar 2012.
@@ -301,6 +312,12 @@ Kraft seit 1. August 2013.
 Kraft seit 1. August 2013.
 14 Eingefügt durch RRB vom 28. August 2013 (OS 68, 516; ABl 2013-09-06). In
 Kraft seit 1. Januar 2014.
-1. 7. 14 - 85
+15 Eingefügt durch RRB vom 27. Januar 2016 (OS 71, 105; ABl 2016-02-05). In
+Kraft seit 1. Januar 2016.
+16 Fassung gemäss RRB vom 27. Januar 2016 (OS 71, 105; ABl 2016-02-05). In
+Kraft seit 1. Januar 2016.
+2
+
+1. 4. 16 - 92
 
 7
