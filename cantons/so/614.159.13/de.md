@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.13"
 title: "Steuerverordnung Nr. 13 - Abzüge für Berufskosten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/76089/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/76091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15203"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.159.13
 Steuerverordnung Nr. 13: Abzüge für
 Berufskosten*
-Vom 19. Mai 1987 (Stand 1. Januar 2009)
+Vom 19. Mai 1987 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 32 Buchstabe f, 33, 41 Absatz 1 Buchstaben c und d, 118
@@ -24,32 +24,37 @@ beschliesst:
 Bei unselbständiger Erwerbstätigkeit können als Berufskosten jene Aufwendungen vom Einkommen abgezogen werden, die für die Erzielung des
 Einkommens erforderlich sind und in einem direkten ursächlichen Zusammenhang dazu stehen, nämlich2)*
 a)
-die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
+die notwendigen Kosten für Fahrten zwischen Wohn- und
+Arbeitsstätte;
 b)
 die notwendigen Mehrkosten für Verpflegung ausserhalb der
 Wohnstätte und bei Schichtarbeit im Rahmen von §§ 4 und 5 dieser
 Verordnung;
 c)
 die übrigen für die Berufsausübung erforderlichen Kosten;
-d)
-die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten.
+d)* …
 2
 …*
+3
+Die Berufskosten können nur abgezogen werden, soweit der Arbeitgeber
+die entsprechenden Auslagen nicht vergütet.*
 § 2
 II. Pauschalabzüge
 1
-In dieser Verordnung werden Pauschalansätze für die Berufskosten nach
-§ 1 Absatz 1 Buchstaben a - c festgelegt. Bei den Weiterbildungs- und Umschulungskosten kann nur der tatsächliche Aufwand abgezogen werden.*
+Diese Verordnung legt für den Abzug der Berufskosten Pauschalansätze
+fest. Die Pauschalabzüge werden ohne besonderen Nachweis gewährt.*
 2
-Die Pauschalabzüge können nur beansprucht werden, soweit entsprechende Auslagen vom Arbeitgeber nicht vergütet werden.
+…*
 3
 Die Pauschalabzüge, die nicht im Verhältnis zum Einkommen festgesetzt
-werden, sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres, als Teilzeitarbeit oder im Nebenberuf ausgeübt wird. Für die Dauer der Arbeitslosigkeit wird der Abzug nach § 6 dieser Verordnung nicht gekürzt.*
+werden, sind angemessen zu kürzen, wenn die unselbständige Erwerbstätigkeit bloss während eines Teils des Jahres, als Teilzeitarbeit oder
+im Nebenberuf ausgeübt wird. Für die Dauer der Arbeitslosigkeit wird der
+Abzug nach § 6 dieser Verordnung nicht gekürzt.*
 4
-Die Pauschalabzüge werden ohne besonderen Nachweis gewährt. Verlangt der Steuerpflichtige höhere Abzüge, so hat er die entsprechenden
-tatsächlichen Auslagen nachzuweisen. Für die Mehrkosten auswärtiger
-Verpflegung und für Schichtarbeit gelten in jedem Fall die Ansätze nach §§
-4 und 5 dieser Verordnung.
+Anstelle des Pauschalabzuges können die Steuerpflichtigen die übrigen
+für die Berufsausübung erforderlichen Kosten nach § 1 Absatz 1 Buchstabe
+c bzw. § 6 nach tatsächlichem Aufwand abziehen. In diesem Fall sind die
+gesamten Auslagen und deren berufliche Notwendigkeit nachzuweisen.*
 
 1)
 2)
@@ -62,10 +67,10 @@ GS 90, 865
 1
 
 614.159.13
-Die Pauschalabzüge gelten auch für den unselbständigerwerbenden Ehegatten. Bei Mitarbeit im Beruf oder im Betrieb des Ehegatten sind die Abzüge aber nur zulässig, wenn ein Arbeitsverhältnis nachgewiesen werden
-kann, das den Rahmen der ehelichen Beistandspflicht eindeutig übersteigt.
 5
 
+Die Pauschalabzüge gelten auch für den unselbständigerwerbenden Ehegatten. Bei Mitarbeit im Beruf oder im Betrieb des Ehegatten sind die
+Abzüge aber nur zulässig, wenn ein Arbeitsverhältnis nachgewiesen werden kann, das den Rahmen der ehelichen Beistandspflicht eindeutig übersteigt.
 § 3
 
 III. Berufskosten
@@ -73,19 +78,20 @@ III. Berufskosten
 1
 Als Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können abgezogen werden:1)
 a)
-bei Benützung eines öffentlichen Verkehrsmittels (Bahn, Tram, Autobus usw.) oder eines Verkehrsmittels, das von einem Dritten geführt wird (Mitfahrt): die tatsächlichen Kosten;
+bei Benützung eines öffentlichen Verkehrsmittels (Bahn, Tram, Autobus usw.) oder eines Verkehrsmittels, das von einem Dritten geführt
+wird (Mitfahrt): die tatsächlichen Kosten;
 b)*
 bei Benützung eines Fahrrades bis 700 Franken;
 c)*
-bei Benützung eines Motorfahrrades oder eines Motorrades mit gelbem Kontrollschild, wenn die Entfernung zwischen Wohn- und Arbeitsstätte mindestens 1 km (einfache Wegstrecke) beträgt: bis
+bei Benützung eines Motorfahrrades oder eines Motorrades mit gelbem Kontrollschild, wenn die Entfernung zwischen Wohn- und
+Arbeitsstätte mindestens 1 km (einfache Wegstrecke) beträgt: bis
 700 Franken;
 d)
 bei Benützung eines Motorrades oder eines Privatautos, wenn die
-Entfernung zwischen Wohn- und Arbeitsstätte mindestens 1 km
-(einfache Wegstrecke) beträgt: der Betrag, den der Steuerpflichtige
-bei Benützung des zur Verfügung stehenden öffentlichen Verkehrsmittels hätte auslegen müssen; steht kein solches zur Verfügung
-oder kann dessen Benützung dem Steuerpflichtigen aus beachtlichen Gründen nicht zugemutet werden (z.B. wegen Gebrechlichkeit,
-beachtenswerter Entfernung der Wohn- oder Arbeitsstätte von der
+Entfernung zwischen Wohn- und Arbeitsstätte mindestens 1 km (einfache Wegstrecke) beträgt: der Betrag, den der Steuerpflichtige bei
+Benützung des zur Verfügung stehenden öffentlichen Verkehrsmittels hätte auslegen müssen; steht kein solches zur Verfügung oder
+kann dessen Benützung dem Steuerpflichtigen aus beachtlichen
+Gründen nicht zugemutet werden (z.B. wegen Gebrechlichkeit, beachtenswerter Entfernung der Wohn- oder Arbeitsstätte von der
 nächsten Haltestelle; ungünstigen Fahrplanes usw.) so können abgezogen werden:
 1.*
 für Motorräder mit weissem Kontrollschild: 40 Rappen/km;
@@ -105,8 +111,7 @@ Wenn der Steuerpflichtige das Motorrad oder das Privatauto zur Berufsausübung b
 den Ansätzen von Absatz 1 Buchstabe d abgezogen werden, soweit die
 Kosten nicht vom Arbeitgeber vergütet werden.
 4
-Steuerpflichtige, die in einer Steuerperiode den Abzug der tatsächlichen
-Fahrtkosten geltend machen, können in den folgenden vier Steuerperioden nicht mehr den Pauschalabzug beanspruchen.*
+…*
 
 1)
 
@@ -156,7 +161,8 @@ wenn das Mittagessen durch den Arbeitgeber verbilligt wird
 (Kantine, Kostenbeitrag, Naturalleistung des Arbeitgebers), so
 wird für diese Mahlzeit nur der halbe Abzug (7.50 Franken)
 gewährt, somit gesamthaft 22.50 Franken im Tag und 4'800
-Franken im Jahr; in den Fällen von § 4 Absatz 2 wird kein Abzug gewährt;
+Franken im Jahr; in den Fällen von § 4 Absatz 2 wird kein
+Abzug gewährt;
 1)
 2)
 
@@ -167,11 +173,12 @@ Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 
 614.159.13
 b)*
-c)
 
-für die Kosten der Unterkunft: die tatsächlichen Kosten für ein auswärtiges Zimmer oder eine auswärtige Wohnung, höchstens aber
-für zwei Raumeinheiten;
+für die Kosten der Unterkunft: die tatsächlichen Kosten für ein auswärtiges Zimmer oder eine auswärtige Wohnung, höchstens aber für
+zwei Raumeinheiten;
 für die Kosten der wöchentlichen Heimkehr: die notwendigen Fahrtkosten, in der Regel die Kosten des öffentlichen Verkehrsmittels.
+
+c)
 
 § 6*
 4. Übrige Berufskosten
@@ -185,23 +192,12 @@ Fachliteratur, privates Arbeitszimmer, Berufskleider, besonderen Schuhund Kleide
 3
 Die Kosten des privaten Arbeitszimmers können Steuerpflichtige abziehen, die nachweisbar ein Zimmer ihrer Privatwohnung hauptsächlich und
 regelmässig für ihre Berufsarbeit benützen müssen, weil am Arbeitsort
-kein entsprechender Raum zur Verfügung steht. Abziehbar sind die Aufwendungen für Miete beziehungsweise der Anteil Mietwert sowie die Kosten für Heizung, Beleuchtung und Reinigung. Wer die tatsächlichen Kosten
-des Arbeitszimmers abzieht, kann die Pauschale nach Absatz 1 nicht beanspruchen.
-§ 6bis* 5. Weiterbildungs- und Umschulungskosten
-1
-Als Weiterbildungskosten können die Aufwendungen für jene Weiterbildung abgezogen werden, die objektiv mit der gegenwärtigen Berufsausübung zusammenhängt, zur Erhaltung und Sicherung der beruflichen Stellung und dem beruflichen Fortkommen dient.
-2
-Nicht abgezogen werden können die Kosten der Erstausbildung sowie
-der Weiterbildung, die Voraussetzung ist für den Aufstieg in eine eindeutig höhere Berufsstellung.
-3
-Als Umschulungskosten können die Aufwendungen für die durch äussere
-Umstände veranlasste Umschulung auf einen neuen Beruf im Hinblick auf
-eine spätere hauptberufliche Tätigkeit abgezogen werden.*
-4
-Voraussetzung ist eine abgeschlossene Erstausbildung in einem öffentlich
-anerkannten Beruf (abgeschlossenes Studium, Lehrabschluss) oder eine Anlehre mit mindestens 3jähriger Tätigkeit im angelernten Beruf.
-5
-Weiterbildungs- und Umschulungskosten können nicht abgezogen werden, soweit sie von Dritten (Arbeitgeber, Arbeitslosenversicherung, Invalidenversicherung) getragen werden oder durch Stipendien gedeckt sind.
+kein entsprechender Raum zur Verfügung steht. Abziehbar sind die Aufwendungen für Miete beziehungsweise der Anteil Mietwert sowie die
+Kosten für Heizung, Beleuchtung und Reinigung.*
+§ 6bis*
+
+…
+
 § 7
 IV. Unkosten bei Nebenerwerb
 1
@@ -211,28 +207,31 @@ dieser niedrigere Betrag abgezogen werden.*
 2
 Dieser Abzug umfasst sämtliche durch die Nebenerwerbstätigkeit bedingten Berufsauslagen, also alle Kosten gemäss § 33 Absatz 1 des Gesetzes;
 der Nachweis höherer Kosten bleibt aber vorbehalten.
-
-4
-
-614.159.13
+3
 Als Nebenerwerbstätigkeit gilt1)
 a)
 eine Erwerbstätigkeit, die neben einer Haupterwerbstätigkeit ausgeübt wird;
 b)
 eine bloss gelegentliche und unregelmässige Erwerbstätigkeit.
 4
-Nicht zulässig ist dieser Pauschalabzug für Einkommen aus einer regelmässig, aber nur teilzeitlich (z.B. halbtags, tageweise) ausgeübten Erwerbstätigkeit. Handelt es sich hierbei um eine selbständige Tätigkeit, so kommt
-der Abzug der tatsächlichen Kosten in Betracht; bei unselbständiger Tätigkeit dagegen sind die angemessen gekürzten Abzüge nach §§ 3–6 dieser
-Verordnung anzuwenden.*
+Nicht zulässig ist dieser Pauschalabzug für Einkommen aus einer regelmässig, aber nur teilzeitlich (z.B. halbtags, tageweise) ausgeübten Erwerbstätigkeit. Handelt es sich hierbei um eine selbständige Tätigkeit, so
+kommt der Abzug der tatsächlichen Kosten in Betracht; bei unselbständiger Tätigkeit dagegen sind die angemessen gekürzten Abzüge nach §§ 3–6
+dieser Verordnung anzuwenden.*
 5
-Der Pauschalabzug ist ebenfalls nicht zulässig für Einkommen aus der Tätigkeit im Verwaltungsrat einer Kapitalgesellschaft oder Genossenschaft,
+Der Pauschalabzug ist ebenfalls nicht zulässig für Einkommen aus der
+Tätigkeit im Verwaltungsrat einer Kapitalgesellschaft oder Genossenschaft,
 da die damit verbundenen Unkosten in der Regel gesondert vergütet werden.
-3
-
 § 8*
+
+1)
+
+4
 
 …
 
+Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+
+614.159.13
 § 9*
 
 …
@@ -244,19 +243,18 @@ da die damit verbundenen Unkosten in der Regel gesondert vergütet werden.
 § 11
 VIII. Inkrafttreten
 1
-Diese Verordnung tritt rückwirkend am 1. Januar 1987 in Kraft. Sie ersetzt für die Steuerjahre 1987 und folgende die Steuerverordnung Nr. 13
-vom 28. Januar 19862).
+Diese Verordnung tritt rückwirkend am 1. Januar 1987 in Kraft. Sie ersetzt
+für die Steuerjahre 1987 und folgende die Steuerverordnung Nr. 13 vom
+28. Januar 19861).
 
 1)
-2)
 
-Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
 GS 90, 376.
 
 5
 
 614.159.13
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 09.09.1991
 22.09.1992
@@ -322,8 +320,24 @@ Inkrafttreten
 01.01.2009
 
 23.09.2008
+31.08.2015
+31.08.2015
+31.08.2015
+31.08.2015
+31.08.2015
+31.08.2015
+31.08.2015
+31.08.2015
 
 01.01.2009
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 6
 
@@ -360,6 +374,14 @@ Erlasstitel
 § 3 Abs. 1, d),
 5.
 § 6 Abs. 1
+§ 1 Abs. 1, d)
+§ 1 Abs. 3
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 4
+§ 3 Abs. 4
+§ 6 Abs. 3
+§ 6bis
 
 Änderung
 geändert
@@ -403,17 +425,37 @@ geändert
 -
 
 geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
 
--
+GS 2015, 39
+GS 2015, 39
+GS 2015, 39
+GS 2015, 39
+GS 2015, 39
+GS 2015, 39
+GS 2015, 39
+GS 2015, 39
 
 614.159.13
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
 § 1 Abs. 1
+§ 1 Abs. 1, d)
 § 1 Abs. 2
+§ 1 Abs. 3
 § 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 2
 § 2 Abs. 3
+§ 2 Abs. 4
 § 3 Abs. 1, b)
 § 3 Abs. 1, c)
 § 3 Abs. 1, d),
@@ -421,6 +463,7 @@ Erlasstitel
 § 3 Abs. 1, d),
 5.
 § 3 Abs. 2
+§ 3 Abs. 4
 § 3 Abs. 4
 § 4 Abs. 1
 § 4 Abs. 1, a)
@@ -434,6 +477,8 @@ Erlasstitel
 § 5 Abs. 1, b)
 §6
 § 6 Abs. 1
+§ 6 Abs. 3
+§ 6bis
 § 6bis
 § 6bis Abs. 3
 § 7 Abs. 1
@@ -445,9 +490,14 @@ Erlasstitel
 Beschluss
 26.10.1994
 26.10.1994
+31.08.2015
 22.08.2000
+31.08.2015
 26.10.1994
+31.08.2015
+31.08.2015
 22.08.2000
+31.08.2015
 22.08.2000
 23.09.2008
 23.09.2008
@@ -455,14 +505,24 @@ Beschluss
 Inkrafttreten
 01.01.1995
 01.01.1995
+01.01.2016
 01.01.2001
+01.01.2016
 01.01.1995
+01.01.2016
+01.01.2016
 01.01.2001
+01.01.2016
 01.01.2001
 01.01.2009
 01.01.2009
 
 Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -473,6 +533,11 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2015, 39
+GS 2015, 39
+GS 2015, 39
+GS 2015, 39
+GS 2015, 39
 -
 
 23.09.2008
@@ -485,6 +550,7 @@ geändert
 
 23.09.1997
 22.08.2000
+31.08.2015
 22.08.2000
 30.10.2006
 30.10.2006
@@ -494,6 +560,7 @@ geändert
 
 01.01.1998
 01.01.2001
+01.01.2016
 01.01.2001
 01.01.2007
 01.01.2007
@@ -503,6 +570,7 @@ geändert
 
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -510,6 +578,7 @@ geändert
 geändert
 geändert
 
+GS 2015, 39
 -
 
 30.10.2006
@@ -523,7 +592,9 @@ geändert
 09.09.1991
 26.10.1994
 23.09.2008
+31.08.2015
 26.10.1994
+31.08.2015
 22.08.2000
 30.10.2006
 22.09.1992
@@ -534,7 +605,9 @@ geändert
 01.01.1992
 01.01.1995
 01.01.2009
+01.01.2016
 01.01.1995
+01.01.2016
 01.01.2001
 01.01.2007
 01.01.1993
@@ -545,7 +618,9 @@ geändert
 geändert
 totalrevidiert
 geändert
+geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -553,6 +628,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 
+GS 2015, 39
+GS 2015, 39
 -
 
 7
