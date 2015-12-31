@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20150101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 1. Januar 2015)
+vom 21. Mai 2008 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -1320,9 +1320,6 @@ mitgeteilt werden.
 1bis Für die Geobasisdaten, die öffentlich-rechtliche Eigentumsbeschränkungen
 abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 200922 über
 den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.23
-2 Für den Wechsel des Lagebezugssystems und -rahmens von CH1903/LV03 zu
-
-CH1903+/LV95 werden folgende Übergangsfristen festgelegt:
 
 22
 23
@@ -1336,6 +1333,9 @@ Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der �
 
 Militärische Organisation und Verwaltung
 
+2 Für den Wechsel des Lagebezugssystems und -rahmens von CH1903/LV03 zu
+
+CH1903+/LV95 werden folgende Übergangsfristen festgelegt:
 a.
 
 für den Wechsel bei den Referenzdaten bis zum 31. Dezember 2016;
@@ -1495,10 +1495,12 @@ Zugangsberechtigungsstufe
 
 Katalog der Geobasisdaten des Bundesrechts
 
-Fasung gemäss Ziff. II der V vom 28. März 2012 (AS 2012 1791). Bereinigt gemäss Ziff.
-II 2 der V vom 27. Juni 2012 (AS 2012 3683 4169), Art. 30 Ziff. 2 der V vom 23. Okt.
-2013 über Informationssysteme im Bereich der Landwirtschaft (AS 2013 4009) und Anhang Ziff. II 2 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten
-Konfikten, bei Katastrophen und in Notlagen, in Kraft seit 1. Jan. 2015 (AS 2014 3555).
+Fassung gemäss Ziff. II der V vom 28. März 2012 (AS 2012 1791). Bereinigt gemäss
+Ziff. II 2 der V vom 27. Juni 2012 (AS 2012 3683 4169), Art. 30 Ziff. 2 der V vom
+23. Okt. 2013 über Informationssysteme im Bereich der Landwirtschaft (AS 2013 4009),
+Anhang Ziff. II 2 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konfikten, bei Katastrophen und in Notlagen (AS 2014 3555), Ziff. III der V
+vom 28. Okt. 2015 (AS 2015 4581) und Anhang 6 Ziff. 1 der Abfallverordnung vom
+4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
 
 19
 
@@ -3081,18 +3083,7 @@ X
 
 114
 
-Kantone
-[BAFU]
-
-A
-
-X
-
-115
-
 Abfallanlagen
-
-Deponieverzeichnis
 
 Kataster der belasteten
 Standorte
@@ -3117,6 +3108,8 @@ Ergebnisse Nationale
 Beobachtung Bodenbelastung (NABO)
 Ergebnisse Kantonale
 Überwachung Bodenbelastung
+Lärmbelastungskataster
+für Eisenbahnanlagen
 
 28
 
@@ -3127,10 +3120,7 @@ SR 814.012
 Art. 16
 SR 814.01 Art. 31
 SR 814.600
-Art. 17, 18
-SR 814.01 Art. 31
-SR 814.600
-Art. 23
+Art. 4, 6
 SR 814.01
 Art. 32c
 SR 814.680 Art. 5
@@ -3267,28 +3257,31 @@ A
 
 125
 
-510.620
-
-Download-Dienst
-
-Identifikator
-
-Lärmbelastungskataster
-für Eisenbahnanlagen
-
 SR 814.01 Art. 44 BAV
 [BAFU]
 SR 814.41
 Art. 37, 45
-SR 814.01 Art. 46 BAFU
-Abs. 2
-SR 814.017 Art. 8
 
 A
 
 X
 
 126
+
+510.620
+
+Download-Dienst
+
+Identifikator
+
+Register über die Freisetzung von Schadstoffen
+sowie den Transfer von
+Abfällen und von Schadstoffen in Abwasser
+Regionale Entwässerungsplanung REP
+
+SR 814.01 Art. 46 BAFU
+Abs. 2
+SR 814.017 Art. 8
 
 A
 
@@ -3343,10 +3336,6 @@ X
 
 130
 
-Register über die Freisetzung von Schadstoffen
-sowie den Transfer von
-Abfällen und von Schadstoffen in Abwasser
-Regionale Entwässerungsplanung REP
 Kommunale Entwässerungsplanung GEP
 Gewässerschutzbereiche
 
@@ -3368,6 +3357,8 @@ Trinkwasserversorgung
 (Erhebungen von
 gesamtschweizerischem
 Interesse)
+Trinkwasserversorgung
+(weitere Erhebungen)
 
 Zuständige
 Stelle
@@ -3423,21 +3414,27 @@ SR 814.20 Art. 58 Kantone
 SR 814.20 Art. 57 BAFU
 SR 721.100
 Art. 13
+
+B
+A
+
 SR 814.20 Art. 58 Kantone
 [BAFU]
 SR 721.100
 Art. 14
 SR 814.20 Art. 57 BAFU
 
+A
+
+SR 814.20 Art. 58 Kantone
+[BAFU]
+
 B
+
 A
 
 134
 X
-
-A
-
-A
 
 135
 
@@ -3447,9 +3444,29 @@ X
 
 137
 
+138
+
 29
 
 510.620
+
+Download-Dienst
+
+Identifikator
+
+Inventar über Grundwasservorkommen und
+Wasserversorgungsanlagen
+Inventar der bestehenden
+Wasserentnahmen
+
+SR 814.20 Art. 58 Kantone
+[BAFU]
+
+A
+
+X
+
+139
 
 Kantone
 [BAFU]
@@ -3462,28 +3479,18 @@ Grundwasseraustritte,
 Lärmbelastungskataster
 für Nationalstrassen
 
+SR 721.80
+Art. 29a
+SR 814.20 Art. 82
+SR 814.201
+Art. 36, 40
+SR 814.201
+Art. 30
+
 Kantone
 [BAFU]
 
 A
-
-SR 814.41
-Art. 37, 45
-SR 814.01 Art. 41
-SR 814.41
-Art. 37, 45
-SR 814.01 Art. 44
-SR 814.41
-Art. 37, 45
-SR 814.01 Art. 44
-SR 814.41
-Art. 43
-SR 814.911
-Art. 56 Abs. 1
-SR 910.1 Art. 4
-SR 912.1 Art. 1, 5
-SR 910.1 Art. 16
-SR 910.12 Art. 13
 
 ASTRA
 [BAFU]
@@ -3500,14 +3507,6 @@ Kantone
 
 A
 
-SR 910.1 Art. 61,
-178 Abs. 5
-SR 916.140 Art. 4
-SR 910.1
-Art. 178 Abs. 5
-SR 910.13
-Art. 43, 45
-
 Lärmbelastungskataster
 für Militärflugplätze
 Lärmbelastungskataster
@@ -3517,6 +3516,7 @@ Lärmempfindlichkeitsstufen (in Nutzungszonen)
 Verzeichnis der bewilligten Freisetzungsversuche
 Landwirtschaftlicher
 Produktionskataster
+
 Register Ursprungsbezeichnungen (GUB) und
 geografische Angaben
 (GGA)
@@ -3526,40 +3526,23 @@ Hanglagen
 
 30
 
-Kantone
-[BAFU]
-BAFU
-
-B
-A
-
-X
-
-A
-
-Identifikator
-
-SR 814.20 Art. 58 Kantone
-[BAFU]
-SR 814.20 Art. 58 Kantone
-[BAFU]
-
-Zugangsberechtigungsstufe
-
-Trinkwasserversorgung
-(weitere Erhebungen)
-Inventar über Grundwasservorkommen und
-Wasserversorgungsanlagen
-Inventar der bestehenden
-Wasserentnahmen
-
-SR 721.80
-Art. 29a
-SR 814.20 Art. 82
-SR 814.201
-Art. 36, 40
-SR 814.201
-Art. 30
+SR 814.41
+Art. 37, 45
+SR 814.01 Art. 41
+SR 814.41
+Art. 37, 45
+SR 814.01 Art. 44
+SR 814.41
+Art. 37, 45
+SR 814.01 Art. 44
+SR 814.41
+Art. 43
+SR 814.911
+Art. 56 Abs. 1
+SR 910.1 Art. 4
+und 178 Abs. 5
+SR 912.1 Art. 1
+und 5
 
 Zuständige
 Stelle
@@ -3567,6 +3550,10 @@ Stelle
 Art. 8 Abs. 1)
 [Fachstelle des
 Bundes]
+
+Kantone
+[BAFU]
+BAFU
 
 ÖREB Kataster
 
@@ -3576,14 +3563,13 @@ Georeferenzdaten
 
 Bezeichnung
 
-Download-Dienst
+Zugangsberechtigungsstufe
 
 Militärische Organisation und Verwaltung
 
-138
 X
 
-139
+A
 
 140
 
@@ -3613,7 +3599,8 @@ X
 
 149
 
-BLW
+SR 910.1 Art. 16 BLW
+SR 910.12 Art. 13
 
 A
 
@@ -3621,17 +3608,20 @@ X
 
 150
 
-Kantone
+SR 910.1 Art. 61, Kantone
+178 Abs. 5
 [BLW]
+SR 916.140 Art. 4
+SR 910.1 Art. 178 BLW
+Abs. 5
+SR 910.13
+Art. 43 und 45
 
 A
 
 X
 
 151
-
-Kantone
-[BLW]
 
 A
 
@@ -4215,15 +4205,14 @@ X
 
 Kantone
 [BFE]
+Kantone
+[BAFU]
 
 A
 
 X
 
 194
-
-Kantone
-[BAFU]
 
 A
 
@@ -4235,9 +4224,11 @@ Stauanlagen unter Bundesaufsicht
 
 Stauanlagen unter
 kantonaler Aufsicht
-
 Ruhezonen für Wildtiere
 (inkl. Routennetz)
+
+28
+29
 
 34
 
@@ -4248,14 +4239,13 @@ Art. 83b
 SR 814.201
 Art. 41f, 42b
 SR 923.01 Art. 9b
-SR 721.10
-Art. 3bis
-SR 721.102
-Art. 1, 21
-SR 721.10
-Art. 3bis
-SR 721.102
-Art. 1, 21
+SR 721.101
+Art. 2, 3 Abs. 2,
+22, 24
+SR 721.101.1
+Art. 2928
+SR 721.101
+Art. 2, 23, 2429
 SR 922.01
 Art. 4bis
 
@@ -4283,6 +4273,11 @@ Bezeichnung
 
 192
 
+Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) angepasst.
+
 Geoinformationsverordnung
 
 510.620
@@ -4291,9 +4286,9 @@ Anhang 2
 
 Änderungen bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…28
+…30
 
-28
+30
 
 Die Änderungen können unter AS 2008 2809 konsultiert werden.
 
