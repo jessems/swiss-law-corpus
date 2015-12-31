@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/174982/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/174983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -62,8 +62,7 @@ Chapitre III Education et formation
 Art. 8 Intégration des enfants et adolescents handicapés
 1 L'Etat, par le biais du département compétent, favorise les mesures visant à l'intégration des personnes handicapées dès la naissance, en fonction de leurs besoins et dans tous les
 cas où ces mesures sont bénéfiques pour elles.
-2 Les dispositions de la loi sur l'instruction publique, du 6 novembre 1940, ainsi que celles de la loi sur l’intégration des enfants et des jeunes à besoins éducatifs particuliers ou
-handicapés, du 14 novembre 2008, sont réservées.(9)
+2 Les dispositions de la loi sur l’instruction publique, du 17 septembre 2015, sont réservées. (17)
 
 Chapitre IV Etablissements accueillant des personnes handicapées adultes(4)
 Section 1 Généralités
@@ -177,8 +176,8 @@ Art. 22 Conditions
 Afin d'encourager toute forme d'investissement en faveur des personnes handicapées, l'Etat peut accorder une subvention d'investissement pour autant que l'établissement :
 a) réponde aux conditions relatives à l'autorisation d'exploitation fixées par l'article 13;
 b) réponde aux conditions de subventionnement fixées par l'article 21;
-
 c) réponde aux autres conditions fixées par la législation genevoise, notamment en matière d'aménagement du territoire et de police des constructions;
+
 d) présente un projet architectural, répondant aux capacités et besoins des personnes accueillies, conforme au règlement du Conseil d'Etat et aux directives départementales. (6)
 Art. 23(6) Modalités d'octroi
 1 Sur la base d'un programme d'investissement, le Conseil d'Etat peut proposer au Grand Conseil d'accorder des subventions d'investissement selon les modalités suivantes :
@@ -262,8 +261,8 @@ Art. 32(4) Surveillance
 1 Les EPI sont soumis à la haute surveillance du Conseil d’Etat, exercée pour lui par le département.
 2 Elle porte sur le respect des lois par les EPI, ainsi que sur l’accomplissement de ses activités de manière conforme à ses buts.
 Art. 33(4) Organes
-
 Les organes des EPI sont :
+
 a) le conseil d’administration;
 b) la direction;
 c) l’organe de révision.
@@ -537,6 +536,7 @@ vigueur
 11.10.2012
 04.10.2013
 15.02.2014
+17.09.2015
 
 11.11.2008
 13.01.2009
@@ -548,6 +548,7 @@ vigueur
 01.01.2013
 01.01.2014
 15.02.2014
+01.01.2016
 
 Modifications :
 1. n.t. : 39/1
@@ -570,3 +571,4 @@ a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 14. n.t. : 24/4
 15. n.t. : 20/2, 21/f
 16. n.t. : rectification selon 7C/1, B 2 05 (7/1)
+17. n.t. : 8/2
