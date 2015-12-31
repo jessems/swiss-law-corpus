@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "340.31"
 title: "Verordnung des Regierungsrates über den Justizvollzug"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/340.31/versions/573/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/340.31/versions/1212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über den Justizvollzug
 
 (Justizvollzugsverordnung)
 
-vom 12.12.2006 (Stand 01.01.2013)
+vom 12.12.2006 (Stand 01.01.2016)
 
 # 1. Geltungsbereich, Behörden und Einrichtungen
 
@@ -27,49 +27,57 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 <sup>1</sup> Der Vollzug rechtskräftiger Strafurteile und Strafverfügungen steht unter der Aufsicht des Departementes für Justiz und Sicherheit.
 
-<sup>2</sup> Soweit sich das Departement im Vollzugsverfahren Entscheide selber vorbehält, unterbreitet der Straf- und Massnahmenvollzug die Akten samt Antrag.
+<sup>2</sup> Es entscheidet über Rekurse gegen Entscheide des Amtes für Justizvollzug sowie seiner Abteilungen und Betriebe. \*
 
-###### § 3 Straf- und Massnahmenvollzug
+<sup>3</sup> Soweit sich das Departement im Vollzugsverfahren Entscheide selber vorbehält, unterbreitet das Amt für Justizvollzug die Akten samt Antrag. \*
 
-<sup>1</sup> Soweit das Einführungsgesetz zum Schweizerischen Strafrecht (EG StGB)[^1] dem Departement im Zusammenhang mit konkreten Vollzugsfällen Aufgaben zuweist, werden die notwendigen Anordnungen und Entscheide durch den Straf- und Massnahmenvollzug getroffen.
+###### § 3 Amt für Justizvollzug \*
 
-<sup>2</sup> Das Kantonalgefängnis und die regionalen Untersuchungsgefängnisse sind dem Straf- und Massnahmenvollzug unterstellt. Er verkehrt mit den privaten Institutionen, welche Strafen und Massnahmen vollziehen.
+<sup>1</sup> Das Amt für Justizvollzug besteht aus den Abteilungen und Betrieben Vollzugs- und Bewährungsdienste, Massnahmenzentrum Kalchrain und Gefängnisse. \*
 
-###### § 4 Bewährungsdienst
+<sup>2</sup> Soweit das Einführungsgesetz zum Schweizerischen Strafrecht (EG StGB)[^1] dem Departement im Zusammenhang mit konkreten Vollzugsfällen Aufgaben zuweist, trifft das Amt für Justizvollzug die notwendigen Anordnungen und Entscheide. Dessen Abteilungen und Betriebe sind in ihrem Aufgabenbereich befugt, für das Amt zu entscheiden. \*
 
-<sup>1</sup> Der Bewährungsdienst
+<sup>3</sup> Es verkehrt mit den privaten Institutionen, welche Strafen und Massnahmen vollziehen. \*
 
-- 1. ist zuständig für die Durchführung der Bewährungshilfe im Sinne von Artikel 93 des Schweizerischen Strafgesetzbuches (StGB)[^2];
-- 2. sorgt auf Ersuchen der Betroffenen, der zuständigen Behörden oder der Angehörigen für die soziale Betreuung von erwachsenen Personen während des Strafverfahrens und des Strafvollzugs gemäss Artikel 96 StGB;
-- 3. führt den Sozialdienst im Kantonalgefängnis und in den regionalen Untersuchungsgefängnissen;
-- 4. betreut Angehörige von straffälligen Personen;
-- 5. befasst sich mit der Sanierung der finanziellen Verhältnisse der Betreuten;
-- 6. klärt auf Verlangen von Gerichten und Vollzugsbehörden die soziale Situation ab und erstattet Bericht;
-- 7. kann freiwillige Helferinnen und Helfer einsetzen;
-- 8. kann bei Bedarf Lernprogramme und Kurse anbieten.
+###### § 4 Vollzugs- und Bewährungsdienste \*
+
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste \*
+
+- 1. \* sind zuständig für sämtliche Entscheide im Bereich des Straf- und Massnahmenvollzuges, die weder gemäss Bundesrecht noch nach kantonalem Recht einer gerichtlichen Behörde oder einer anderen Stelle obliegen;
+- 1a. \* sorgen für Kontrolle und Bericht bei gerichtlich angeordneten Ersatzmassnahmen nach Artikel 237 der Schweizerischen Strafprozessordnung, (Strafprozessordnung, StPO)[^2];
+- 1b. \* sind zuständig für die Durchführung der Bewährungshilfe im Sinne von Artikel 93 des Schweizerischen Strafgesetzbuches (StGB)[^3];
+- 2. \* sorgen auf Ersuchen der Betroffenen, der zuständigen Behörden oder der Angehörigen für die soziale Betreuung von erwachsenen Personen während des Strafverfahrens und des Strafvollzugs gemäss Artikel 96 StGB;
+- 3. \* führen den Sozialdienst im Kantonalgefängnis und in den regionalen Untersuchungsgefängnissen;
+- 4. \* betreuen Angehörige von straffälligen Personen;
+- 5. \* befassen sich mit der Sanierung der finanziellen Verhältnisse der Betreuten;
+- 6. \* klären auf Verlangen von Gerichten und Vollzugsbehörden die soziale Situation ab und erstatten Bericht;
+- 7. \* können freiwillige Helferinnen und Helfer einsetzen;
+- 8. \* können bei Bedarf Lernprogramme und Kurse anbieten.
 
 ###### § 5 Jugendanwaltschaft
 
-<sup>1</sup> Die Jugendanwaltschaft ist zuständig für den Vollzug von Schutzmassnahmen und Strafen bei Jugendlichen. Sie übt die Bewährungshilfe aus.
+<sup>1</sup> Die Jugendanwaltschaft ist zuständig für den Vollzug von Schutzmassnahmen und Strafen bei Jugendlichen. Sie übt die Begleitung während der Probezeit aus. \*
 
-###### § 6 Massnahmenzentrum für junge Erwachsene Kalchrain
+###### § 6 Massnahmenzentrum Kalchrain \*
 
-<sup>1</sup> Ins Massnahmenzentrum für junge Erwachsene (MZE) Kalchrain werden aufgenommen:
+<sup>1</sup> Ins Massnahmenzentrum (MZ) Kalchrain werden aufgenommen: \*
 
 - 1. zu einer Massnahme gemäss Artikel 61 StGB verurteilte junge Erwachsene;
-- 2. zu einer Schutzmassnahme gemäss Artikel 15 des Bundesgesetzes über das Jugendstrafrecht (Jugendstrafgesetz, JStG)[^3] verurteilte Jugendliche ab 17 Jahren;
-- 3. zu einer Freiheitsstrafe gemäss Artikel 25 Absatz 1 JStG verurteilte Jugendliche ab 17 Jahren;
-- 4. \* Jugendliche ab 17 Jahren zum Vollzug von Massnahmen des Kindesschutzes und der fürsorgerischen Unterbringung gemäss Artikel 310 und 314b des Schweizerischen Zivilgesetzbuches (ZGB)[^4].
+- 1a. \* zu einer stationären Massnahme oder Behandlung gemäss Artikel 61 StGB in Verbindung mit den Artikeln 59 oder 60 StGB verurteilte junge Erwachsene;
+- 2. zu einer Schutzmassnahme gemäss Artikel 15 des Bundesgesetzes über das Jugendstrafrecht (Jugendstrafgesetz, JStG)[^4] verurteilte Jugendliche ab 17 Jahren;
+- 3. \* zu einem Freiheitsentzug gemäss Artikel 25 Absatz 1 JStG verurteilte Jugendliche ab 17 Jahren;
+- 4. \* Jugendliche ab 17 Jahren zum Vollzug von Massnahmen des Kindesschutzes und der fürsorgerischen Unterbringung gemäss Artikel 310 und 314b des Schweizerischen Zivilgesetzbuches (ZGB)[^5];
+- 5. \* junge Erwachsene zum Vollzug der fürsorgerischen Unterbringung gemäss Artikel 426 ZGB.
 
-<sup>2</sup> Das MZE Kalchrain sorgt für die notwendige berufliche Ausbildung und fördert die eingewiesenen Personen in ihrer persönlichen Entwicklung.
+<sup>2</sup> Das MZ Kalchrain sorgt für die notwendige berufliche Ausbildung und fördert die eingewiesenen Personen in ihrer persönlichen Entwicklung. \*
 
-###### § 7 \* Kantonalgefängnis und regionale Untersuchungsgefängnisse
+###### § 7 \* Gefängnisse \*
 
 <sup>1</sup> Inhaftierungen werden im Kantonalgefängnis und in den regionalen Untersuchungsgefängnissen Bischofszell, Frauenfeld und Kreuzlingen vollzogen.
 
 ###### § 8 Hausordnungen
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug erlässt die Hausordnungen für das Kantonalgefängnis und die regionalen Untersuchungsgefängnisse. Die Direktion des MZE Kalchrain erlässt die Hausordnung für ihre Einrichtung.
+<sup>1</sup> Das Amt für Justizvollzug erlässt die Hausordnungen für das MZ Kalchrain, das Kantonalgefängnis und die regionalen Untersuchungsgefängnisse. \*
 
 <sup>2</sup> Die Hausordnungen sind durch das Departement für Justiz und Sicherheit zu genehmigen.
 
@@ -81,64 +89,70 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 9 Einweisung
 
-<sup>1</sup> Niemand darf ohne entsprechenden Entscheid in das MZE Kalchrain, das Kantonalgefängnis oder ein regionales Untersuchungsgefängnis eingewiesen werden.
+<sup>1</sup> Niemand darf ohne entsprechenden Entscheid in das MZ Kalchrain, das Kantonalgefängnis oder ein regionales Untersuchungsgefängnis eingewiesen werden. \*
 
 <sup>2</sup> Als Einweisungsentscheide gelten:
 
-- 1. \* Haftbefehle, polizeilicher Gewahrsam und vorläufige Festnahmen durch die Polizei;
+- 1. \* polizeilicher Gewahrsam und vorläufige Festnahmen durch die Polizei;
+- 1a. \* Haftbefehle der Staatsanwaltschaft und Haftanordnungen des Zwangsmassnahmengerichts;
 - 2. Vollzugsaufträge von Vollzugsbehörden und Jugendanwaltschaften;
 - 3. \* polizeiliche Transportbefehle;
 - 4. Anordnungen des Migrationsamtes betreffend ausländerrechtlicher Freiheitsentzüge;
+- 4a. \* fürsorgerische Unterbringungen durch die Kindes- und Erwachsenenschutzbehörden;
 - 5. militärische Arrestbefehle.
 
 ###### § 10 Zustellung von Urteilen und Strafverfügungen
 
-<sup>1</sup> Die Strafgerichte stellen dem Straf- und Massnahmenvollzug ihre Urteile, Vollzugsentscheide und Strafverfügungen unverzüglich zu, wenn diese
+<sup>1</sup> Die Strafgerichte stellen den Vollzugs- und Bewährungsdiensten ihre Urteile, Vollzugsentscheide und Strafbefehle unverzüglich zu, wenn diese \*
 
 - 1. auf eine unbedingte Freiheits- oder Nebenstrafe oder auf eine bedingte Freiheitsstrafe verbunden mit Bewährungshilfe oder Weisungen lauten und
 - 2. rechtskräftig oder vor Eintritt der Rechtskraft vollziehbar sind.
 
-<sup>2</sup> Wurde eine bedingte Strafe verbunden mit einer Bewährungshilfe angeordnet, ist ein Exemplar des betroffenen Entscheides zusätzlich dem Bewährungsdienst zuzustellen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Wurde ein psychiatrisches Gutachten erstellt, ist dieses ebenfalls dem Straf- und Massnahmenvollzug einzureichen.
+<sup>3</sup> Wurde ein psychiatrisches Gutachten erstellt, ist dieses ebenfalls den Vollzugs- und Bewährungsdiensten einzureichen. \*
 
-<sup>4</sup> Wird Sicherheitshaft oder deren Fortsetzung angeordnet, informiert das Gericht den Straf- und Massnahmenvollzug sofort durch Zustellung des Urteilsdispositivs und des Haftbefehls.
+<sup>4</sup> Wird Sicherheitshaft oder deren Fortsetzung angeordnet, informiert das Gericht die Vollzugs- und Bewährungsdienste sofort durch Zustellung des Urteilsdispositivs und des Haftbefehls. \*
 
-<sup>5</sup> Lautet das Urteil oder der Vollzugsentscheid auf eine ambulante oder stationäre Massnahme und ist die verurteilte Person mit dem sofortigen Vollzugsantritt einverstanden, teilt das Gericht dem Straf- und Massnahmenvollzug diesen Entscheid unter Beilage der Akten unverzüglich mit.
+<sup>5</sup> Lautet das Urteil oder der Vollzugsentscheid auf eine ambulante oder stationäre Massnahme und ist die verurteilte Person mit dem sofortigen Vollzugsantritt einverstanden, teilt das Gericht den Vollzugs- und Bewährungsdiensten diesen Entscheid unter Beilage der Akten unverzüglich mit. \*
 
 ###### § 11 Vorprüfung
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug prüft seine Zuständigkeit, die Vollstreckbarkeit und die Frage offener Sanktionen in anderen Kantonen und regelt die Vollzugsübernahme oder -abtretung.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste prüfen ihre Zuständigkeit, die Vollstreckbarkeit und die Frage offener Sanktionen in anderen Kantonen und regeln die Vollzugsübernahme oder -abtretung. \*
 
-<sup>2</sup> Ist die Verbüssung in verschiedenen Vollzugsformen möglich, orientiert der Straf- und Massnahmenvollzug die verurteilte Person und setzt ihr Frist zur Gesuchsstellung an.
+<sup>2</sup> Ist die Verbüssung in verschiedenen Vollzugsformen möglich, orientieren die Vollzugs- und Bewährungsdienste die verurteilte Person und setzen ihr Frist zur Gesuchsstellung an. \*
 
-###### § 12 Prüfung der Gemeingefährlichkeit bei Vollzugsbeginn
+###### § 12 Prüfung der Gemeingefährlichkeit \*
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug prüft die Frage der Gemeingefährlichkeit bei Verurteilten, die auf Grund eines der im Anhang zu den Richtlinien der Ostschweizer Strafvollzugskommission über den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen bei gemeingefährlichen Straftätern und Straftäterinnen aufgeführten Delikte eine freiheitsentziehende Sanktion zu verbüssen haben. Dabei berücksichtigt er insbesondere die bisherige Kriminalitätsentwicklung, die Tatmotive, das Tatvorgehen, persönliche und psychiatrische Merkmale wie Alter, Geschlecht, Einsicht in das Unrecht der Tat, Reue, Verantwortungsübernahme, Beziehungsfähigkeit, Absprachefähigkeit, soziales Umfeld, Diagnose, Krankheitseinsicht oder Behandelbarkeit.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste prüfen die Frage der Gemeingefährlichkeit bei Verurteilten, die auf Grund eines der im Anhang zu den Richtlinien der Ostschweizerischen Strafvollzugskommission über den Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen bei potenziell gefährlichen Straftätern und Straftäterinnen aufgeführten Delikte eine freiheitsentziehende Sanktion zu verbüssen haben. Dabei berücksichtigen sie insbesondere die Analyse der Anlasstat, das Tatmotiv und Tatvorgehen, die Kriminalitätsentwicklung, eine psychische Störung, die Persönlichkeit und entsprechende Problembereiche, spezifisches Konfliktverhalten, soziale Kompetenzen, die Entwicklung seit dem Delikt betreffend Delinquenz, das Verhalten im Vollzug, Beziehungsfähigkeit, Absprachefähigkeit, Entwicklungen in der Therapie, Einsicht, Verantwortungsübernahme für das Delikt sowie die grundsätzliche Behandelbarkeit, die Therapiemotivation und den sozialen Empfangsraum bei Vollzugsöffnungen. \*
 
-<sup>2</sup> Bestehen Hinweise auf eine Gefahr für Dritte, unterzieht der Straf- und Massnahmenvollzug auch andere Verurteilte einer solchen Beurteilung.
+<sup>2</sup> Bestehen Hinweise auf eine Gefahr für Dritte, unterziehen die Vollzugs- und Bewährungsdienste auch andere Verurteilte einer solchen Beurteilung. Dabei richten sie sich nach den Prinzipien und Arbeitsinstrumenten des risikoorientierten Sanktionenvollzugs. \*
 
 <sup>3</sup> Diese Grundsätze werden auf Personen im vorzeitigen Straf- und Massnahmenvollzug sinngemäss angewendet.
 
-###### § 13 Prüfung der Gemeingefährlichkeit während des Vollzugs
+###### § 13 Vollzugsöffnungen \*
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug überprüft die Beurteilung bei als gemeingefährlich eingestuften Straftäterinnen und Straftätern
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste analysieren das konkrete Risiko für eine neue Straftat vor der Bewilligung einer Vollzugsöffnung. \*
 
-- 1. im Hinblick auf die Verlegung aus einer geschlossenen Vollzugseinrichtung in eine Einrichtung, welche eine Öffnung des bisherigen Vollzugs zur Folge hat;
-- 2. vor dem Entscheid über Vollzugsöffnungen wie erstmalige Gewährung eines begleiteten oder unbegleiteten Ausgangs oder Urlaubs aus einer geschlossenen Einrichtung, Straf- und Massnahmenunterbruch, Zulassung zum Arbeitsexternat aus einer geschlossenen Vollzugseinrichtung, bedingte Entlassung aus einer geschlossenen Vollzugseinrichtung;
-- 3. in der Regel aber spätestens nach drei Jahren.
+<sup>2</sup> Als Vollzugsöffnungen gelten sämtliche Aufenthalte von eingewiesenen Personen ausserhalb des Sicherheitsbereichs einer geschlossenen Vollzugseinrichtung, einer geschlossenen Abteilung einer offenen Vollzugseinrichtung oder des Areals einer offenen Vollzugseinrichtung. Als konkrete Vollzugsöffnungsschritte sind insbesondere zu betrachten: \*
 
-<sup>2</sup> Bei als nicht gemeingefährlich eingestuften Straftäterinnen und Straftätern wird die Beurteilung wiederholt, wenn sich die Grundlagen der Beurteilung verändert haben, beispielsweise weil neue Erkenntnisse vorliegen oder auf Grund des Vollzugsverhaltens begründete Zweifel an der früheren Beurteilung bestehen.
+- 1. \* die Beschäftigung ausserhalb des Sicherheitsbereichs einer geschlossenen Vollzugseinrichtung;
+- 2. \* die Versetzung aus einer geschlossenen in eine offene Vollzugseinrichtung;
+- 3. \* die Beschäftigung bei einem privaten Arbeitgeber und externe Arbeitstrainings;
+- 4. \* die Arbeitsexternate sowie die Wohn- und Arbeitsexternate;
+- 5. \* die bedingte Entlassung.
+
+<sup>3</sup> Bei als nicht gemeingefährlich eingestuften Straftäterinnen und Straftätern wird die Beurteilung wiederholt, wenn sich die Grundlagen der Beurteilung verändert haben, beispielsweise weil neue Erkenntnisse vorliegen oder auf Grund des Vollzugsverhaltens begründete Zweifel an der früheren Beurteilung bestehen. \*
 
 ###### § 14 Vollzugsort
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug entscheidet, in welcher Einrichtung der Vollzug erfolgt.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste entscheiden, in welcher Einrichtung der Vollzug erfolgt. \*
 
-<sup>2</sup> Der Straf- und Massnahmenvollzug stellt der mit dem Vollzug betrauten Einrichtung den mit den wesentlichen Vollzugsdaten versehenen Vollzugsauftrag sowie eine Kopie des begründeten Urteils und die weiteren, zur Durchführung des Vollzugs erforderlichen Informationen zur Verfügung.
+<sup>2</sup> Sie stellen der mit dem Vollzug betrauten Einrichtung den mit den wesentlichen Vollzugsdaten versehenen Vollzugsauftrag sowie die weiteren zur Durchführung des Vollzugs erforderlichen Informationen gemäss den Richtlinien der Ostschweizer Strafvollzugskommission über die Laufakte zur Verfügung. \*
 
 ###### § 15 Vorladung zum Straf- und Massnahmenantritt
 
-<sup>1</sup> Verurteilte, die sich in Freiheit befinden, sind mit eingeschriebenem Brief zum Strafantritt vorzuladen. Der Strafantrittstermin ist so festzulegen, dass eine angemessene Zeit für die erforderliche Regelung beruflicher und privater Angelegenheiten verbleibt. Der Strafantritt hat gemäss § 14 EG StGB[^5] innerhalb einer Frist von zwei Monaten zu erfolgen.
+<sup>1</sup> Verurteilte, die sich in Freiheit befinden, sind mit eingeschriebenem Brief zum Strafantritt vorzuladen. Der Strafantrittstermin ist so festzulegen, dass eine angemessene Zeit für die erforderliche Regelung beruflicher und privater Angelegenheiten verbleibt. Der Strafantritt hat gemäss § 14 EG StGB[^6] innerhalb einer Frist von zwei Monaten zu erfolgen.
 
 ###### § 16 Verhaftung und polizeiliche Zuführung
 
@@ -148,13 +162,13 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 17 Strafaufschub
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug befindet über Strafaufschubsgesuche. In Zweifelsfällen hat er die Weisung des Departements einzuholen.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste befinden über Strafaufschubsgesuche. \*
 
 ###### § 18 Vorzeitiger Straf- und Massnahmenvollzug
 
-<sup>1</sup> Auf Gesuch der beschuldigten Person und im Einvernehmen mit dem Straf- und Massnahmenvollzug kann die Verfahrensleitung gemäss Artikel 236 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO[^6] die Einweisung in eine Anstalt zum vorzeitigen Straf- oder Massnahmenantritt bewilligen. Für dessen Durchführung gelten dieselben Bestimmungen wie für den ordentlichen Straf- und Massnahmenvollzug. \*
+<sup>1</sup> Auf Gesuch der beschuldigten Person und im Einvernehmen mit den Vollzugs- und Bewährungsdiensten kann die Verfahrensleitung gemäss Artikel 236 StPO[^7] die Einweisung in eine Anstalt zum vorzeitigen Straf- oder Massnahmenantritt bewilligen. Für dessen Durchführung gelten dieselben Bestimmungen wie für den ordentlichen Straf- und Massnahmenvollzug. \*
 
-<sup>2</sup> Über Gesuche um Entlassung aus dem vorzeitigen Straf- und Massnahmenvollzug entscheidet der Präsident des Zwangsmassnahmengerichtes in Analogie zum Verfahren gemäss Artikel 228 Absätze 1 bis 4 und Artikel 230 StPO. \*
+<sup>2</sup> Über Gesuche um Entlassung aus dem vorzeitigen Straf- und Massnahmenvollzug entscheidet die Präsidentin oder der Präsident des Zwangsmassnahmengerichtes in Analogie zum Verfahren gemäss Artikel 228 Absätze 1 – 4 und Artikel 230 StPO. \*
 
 ###### § 19 Vollzugsplanung
 
@@ -164,19 +178,19 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 20 Strafunterbruch
 
-<sup>1</sup> Über Gesuche um Unterbrechung des Vollzugs im Sinne von Artikel 92 StGB[^7] entscheidet der Straf- und Massnahmenvollzug.
+<sup>1</sup> Über Gesuche um Unterbrechung des Vollzugs im Sinne von Artikel 92 StGB[^8] entscheiden die Vollzugs- und Bewährungsdienste. \*
 
 <sup>2</sup> Die Bewilligung des Strafunterbruchs kann mit Auflagen über Verhalten, Beschäftigung, Aufenthaltsort, Meldepflicht sowie der Anordnung einer Beaufsichtigung oder Betreuung verbunden werden.
 
 ###### § 21 Entweichung
 
-<sup>1</sup> Entweichungen von inhaftierten Personen sind unverzüglich dem Polizeikommando zur Fahndung und Zuführung zu melden. Dem Departement und der einweisenden Behörde ist unverzüglich Bericht zu erstatten.
+<sup>1</sup> Entweichungen von inhaftierten Personen sind dem Polizeikommando zur Fahndung und Zuführung zu melden. Dem Departement und der einweisenden Behörde ist Bericht zu erstatten. \*
 
 ## 2.2. Arbeits- und Wohnexternat
 
 ###### § 22 Grundsatz
 
-<sup>1</sup> Das Arbeits- und das Wohnexternat sind Vorstufen zur Entlassung, dienen der schrittweisen Eingliederung der eingewiesenen Person und sind damit Teil des Vollzugsplans. Die eingewiesene Person arbeitet ausserhalb der Vollzugseinrichtung und verbringt ihre Ruhe- und Freizeit in der Vollzugseinrichtung. Bewährt sie sich im Arbeitsexternat, kann sie bei langen Strafen auch ausserhalb der Vollzugseinrichtung wohnen.
+<sup>1</sup> Das Arbeits- und das Wohn- und Arbeitsexternat sind Vorstufen zur Entlassung, dienen der schrittweisen Eingliederung der eingewiesenen Person und sind damit Teil des Vollzugsplans. Die eingewiesene Person arbeitet ausserhalb der Vollzugseinrichtung und verbringt ihre Ruhe- und Freizeit in der Vollzugseinrichtung. Bewährt sie sich im Arbeitsexternat, kann sie bei langen Strafen auch ausserhalb der Vollzugseinrichtung wohnen. \*
 
 <sup>2</sup> Arbeitsexternat und Wohnexternat werden zeitlich begrenzt.
 
@@ -186,9 +200,9 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 24 Zuständigkeit
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug entscheidet über die Bewilligung und den Abbruch des Arbeitsexternats und des Wohnexternats und bestimmt den Vollzugsort. Er kann diese Kompetenz an die Vollzugseinrichtung delegieren.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste entscheiden über die Bewilligung und den Abbruch des Arbeitsexternats und des Wohnexternats und bestimmen den Vollzugsort. Sie können diese Kompetenz an die Vollzugseinrichtung delegieren. \*
 
-<sup>2</sup> Die Vollzugseinrichtung entscheidet über den Einsatz der eingewiesenen Person bei einer privaten oder öffentlichen Arbeitgeberin oder einem entsprechenden Arbeitgeber. Der Straf- und Massnahmenvollzug kann sich diese Kompetenz vorbehalten.
+<sup>2</sup> Die Vollzugseinrichtung entscheidet über den Einsatz der eingewiesenen Person bei einer privaten oder öffentlichen Arbeitgeberin oder einem entsprechenden Arbeitgeber. Die Vollzugs- und Bewährungsdienste können sich diese Kompetenz vorbehalten. \*
 
 <sup>3</sup> Die Bewilligung des Arbeitsexternats, des Wohnexternats und der Beschäftigung bei einer privaten oder öffentlichen Arbeitgeberin oder einem entsprechenden Arbeitgeber kann mit Bedingungen und Auflagen verbunden werden, insbesondere auch mit der Pflicht zur Erfüllung finanzieller Verpflichtungen.
 
@@ -248,7 +262,7 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 <sup>2</sup> Der von der eingewiesenen Person bei der externen Arbeit erzielte Lohn wird der Vollzugseinrichtung überwiesen. Diese legt zusammen mit der eingewiesenen Person ein Budget fest und bestimmt in Berücksichtigung der Fähigkeiten der eingewiesenen Person und der Vollzugsdaten, wieweit die eingewiesene Person über das Lohnguthaben verfügen kann. Dabei berücksichtigt sie, dass die laufenden Kosten gedeckt, familiäre Unterhalts- und Unterstützungspflichten soweit möglich erfüllt werden und die Sanierung der Schulden eingeleitet oder weitergeführt wird.
 
-<sup>3</sup> Sie sorgt dafür, dass dem Straf- und Massnahmenvollzug rechtzeitig ein Gesuch um bedingte Entlassung samt Führungsbericht über die eingewiesene Person eingereicht wird.
+<sup>3</sup> Sie sorgt dafür, dass den Vollzugs- und Bewährungsdiensten rechtzeitig ein Gesuch um bedingte Entlassung samt Führungsbericht über die eingewiesene Person eingereicht wird. \*
 
 ###### § 32 Beziehungen zur Aussenwelt
 
@@ -270,17 +284,17 @@ vom 12.12.2006 (Stand 01.01.2013)
 - 2. das Zimmer oder die Wohnung periodisch kontrolliert wird;
 - 3. die eingewiesene Person ihre Verpflichtungen einhält.
 
-<sup>3</sup> Der Bewährungsdienst wird, soweit zweckmässig, in die Betreuung einbezogen.
+<sup>3</sup> Die Vollzugs- und Bewährungsdienste werden, soweit zweckmässig, in die Betreuung einbezogen. \*
 
 ###### § 34 Disziplinarwesen
 
-<sup>1</sup> Die Vollzugseinrichtung meldet dem Straf- und Massnahmenvollzug Unregelmässigkeiten unverzüglich, insbesondere wenn die eingewiesene Person der Arbeit unberechtigterweise fernbleibt oder gegen den Vollzugsplan, die Hausordnung oder besondere Anordnungen schwerwiegend oder wiederholt verstösst. Der Straf- und Massnahmenvollzug entscheidet über die Rückversetzung in den Normalvollzug.
+<sup>1</sup> Die Vollzugseinrichtung meldet den Vollzugs- und Bewährungsdiensten Unregelmässigkeiten, insbesondere wenn die eingewiesene Person der Arbeit unberechtigterweise fernbleibt oder gegen den Vollzugsplan, die Hausordnung oder besondere Anordnungen schwerwiegend oder wiederholt verstösst. Die Vollzugs- und Bewährungsdienste entscheiden über die Rückversetzung in den Normalvollzug. \*
 
 ###### § 35 Kosten
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug leistet der Vollzugseinrichtung ein Kostgeld gemäss Kostengutsprache. Die Vollzugseinrichtung zieht den Kostenbeitrag der eingewiesenen Person direkt ein.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste leisten der Vollzugseinrichtung ein Kostgeld gemäss Kostengutsprache. Die Vollzugseinrichtung zieht den Kostenbeitrag der eingewiesenen Person direkt ein. \*
 
-<sup>2</sup> Ein Gesuch um Reduktion oder Erlass des Kostenbeitrags hat die eingewiesene Person beim Straf- und Massnahmenvollzug einzureichen.
+<sup>2</sup> Ein Gesuch um Reduktion oder Erlass des Kostenbeitrags hat die eingewiesene Person bei den Vollzugs- und Bewährungsdiensten einzureichen. \*
 
 ## 2.3. Bedingte Entlassung
 
@@ -304,13 +318,13 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 39 Einleitung des Verfahrens
 
-<sup>1</sup> Die bedingte Entlassung wird auf Gesuch der rechtskräftig verurteilten Person oder von Amtes wegen geprüft. Die Leitung der Vollzugseinrichtung reicht einen Führungsbericht ein und stellt Antrag.
+<sup>1</sup> Die bedingte Entlassung wird auf Gesuch der rechtskräftig verurteilten Person oder von Amtes wegen geprüft. Die Vollzugseinrichtung reicht einen Führungsbericht ein und gibt Empfehlungen ab. \*
 
-<sup>2</sup> Wird die Anordnung der Bewährungshilfe oder die Erteilung von Weisungen beantragt oder vom Straf- und Massnahmenvollzug vorgesehen oder hat der Bewährungsdienst die verurteilte Person bereits betreut, unterbreitet die Vollzugseinrichtung oder der Straf- und Massnahmenvollzug Gesuch und Bericht dem Bewährungsdienst oder der für die Bewährungshilfe beziehungsweise die Weisungskontrolle des Vollzugskantons zuständigen Stelle zur Vernehmlassung. An Stelle einer Vernehmlassung kann der Straf- und Massnahmenvollzug vom Bewährungsdienst auch einen Bericht einholen.
+<sup>2</sup> Wird die Anordnung der Bewährungshilfe oder die Erteilung von Weisungen beantragt oder für den Entscheid vorgesehen oder hat die für die Bewährungshilfe zuständige Stelle die verurteilte Person bereits betreut, unterbreiten die Vollzugseinrichtung oder die Vollzugs- und Bewährungsdienste Gesuch und Bericht der für die Bewährungshilfe beziehungsweise die Weisungskontrolle des Vollzugskantons zuständigen Stelle zur Vernehmlassung. An Stelle einer Vernehmlassung kann auch ein Bericht eingeholt werden. \*
 
 ###### § 40 Anhörung
 
-<sup>1</sup> Bevor der Straf- und Massnahmenvollzug über die ordentliche bedingte Entlassung nach Verbüssung von zwei Dritteln der Strafe, die ausserordentliche bedingte Entlassung bei oder nach der Strafhälfte sowie die jährliche Neuprüfung der bedingten Entlassung nach einer Abweisung der ordentlichen bedingten Entlassung entscheidet, ist die verurteilte Person anzuhören, wenn die bedingte Entlassung nicht ohne Weiteres bewilligt werden kann oder die verurteilte Person im Gesuch um bedingte Entlassung eine Anhörung ausdrücklich, auch für den Fall der Gutheissung des Gesuchs, verlangt.
+<sup>1</sup> Bevor die Vollzugs- und Bewährungsdienste über die ordentliche bedingte Entlassung nach Verbüssung von zwei Dritteln der Strafe, die ausserordentliche bedingte Entlassung bei oder nach der Strafhälfte sowie die jährliche Neuprüfung der bedingten Entlassung nach einer Abweisung der ordentlichen bedingten Entlassung entscheiden, ist die verurteilte Person anzuhören, wenn die bedingte Entlassung nicht ohne Weiteres bewilligt werden kann oder die verurteilte Person im Gesuch um bedingte Entlassung eine Anhörung ausdrücklich, auch für den Fall der Gutheissung des Gesuchs, verlangt. \*
 
 ###### § 41 Ausschaffung von ausländischen Personen
 
@@ -318,9 +332,9 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 42 Eintragung im Strafregister
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug übermittelt die Gerichtsurteile an die kantonale Koordinationsstelle. Diese nimmt die Eintragungen in das automatisierte Strafregister vor.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste nehmen die Eintragungen in das automatisierte Strafregister vor. \*
 
-<sup>2</sup> Die kantonale Koordinationsstelle leitet die Gerichtsurteile an die zuständige Abteilung der Staatsanwaltschaft weiter. Diese erstellt die Judizialkostennote und überweist die Akten wieder an den Straf- und Massnahmenvollzug. \*
+<sup>2</sup> … \*
 
 # 3. Vollzugsformen
 
@@ -332,23 +346,23 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 44 Grundsatz
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug bestimmt Art und Form der zu leistenden gemeinnützigen Arbeit. Die mit der gemeinnützigen Arbeit verbundene Belastung muss mit jener anderer Strafen insgesamt vergleichbar sein.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste bestimmen Art und Form der zu leistenden gemeinnützigen Arbeit. Die mit der gemeinnützigen Arbeit verbundene Belastung muss mit jener anderer Strafen insgesamt vergleichbar sein. \*
 
-<sup>2</sup> Der Straf- und Massnahmenvollzug bestimmt den Zeitraum, innerhalb welchem die verurteilte Person die gemeinnützige Arbeit zu leisten hat. Er kann die gemeinnützige Arbeit mit Auflagen und Bedingungen verbinden.
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste bestimmen den Zeitraum, innerhalb welchem die verurteilte Person die gemeinnützige Arbeit zu leisten hat. Sie können die gemeinnützige Arbeit mit Auflagen und Bedingungen verbinden. \*
 
 <sup>3</sup> Die verurteilte Person trägt die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, wie namentlich die Auslagen für Arbeitsweg und Verpflegung.
 
 ###### § 45 Verfahren
 
-<sup>1</sup> Das Verhältnis zwischen dem Straf- und Massnahmenvollzug, der verurteilten Person und der arbeitgebenden Institution wird in der Regel in einer Vereinbarung festgelegt. Diese enthält:
+<sup>1</sup> Das Verhältnis zwischen den Vollzugs- und Bewährungsdiensten, der verurteilten Person und der arbeitgebenden Institution wird in der Regel in einer Vereinbarung festgelegt. Diese enthält: \*
 
 - 1. Name der verurteilten Person;
 - 2. Name der arbeitgebenden Institution;
 - 3. Art und Dauer der gemeinnützigen Arbeit;
 - 4. Vollzugsbeginn und Arbeitszeit;
-- 5. Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige Arbeit zu überwachen sowie die Verletzung der Arbeitspflicht und den Abschluss des Arbeitseinsatzes dem Straf- und Massnahmenvollzug zu melden.
+- 5. \* Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige Arbeit zu überwachen sowie die Verletzung der Arbeitspflicht und den Abschluss des Arbeitseinsatzes den Vollzugs- und Bewährungsdiensten zu melden.
 
-<sup>2</sup> Der Straf- und Massnahmenvollzug kann der verurteilten Person eine geeignete Tätigkeit zuweisen und einen Einsatz unter Bedingungen und Auflagen bewilligen. Er kann im Einzelfall ausnahmsweise den Einsatz zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste können der verurteilten Person eine geeignete Tätigkeit zuweisen und einen Einsatz unter Bedingungen und Auflagen bewilligen. Sie können im Einzelfall ausnahmsweise den Einsatz zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist. \*
 
 ###### § 46 Unfallversicherung
 
@@ -356,11 +370,11 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 47 Überwachung
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug überwacht die Ausführung der gemeinnützigen Arbeit. Er kann Kontrollen am Arbeitsplatz durchführen.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste überwachen die Ausführung der gemeinnützigen Arbeit. Sie können Kontrollen am Arbeitsplatz durchführen. \*
 
 ###### § 48 Informationspflicht
 
-<sup>1</sup> Die arbeitgebende Institution informiert den Straf- und Massnahmenvollzug umgehend über jegliche Verletzung der Arbeitspflicht oder über Vorkommnisse, die die verurteilte Person während der Erfüllung ihrer Aufgaben verursacht oder erleidet.
+<sup>1</sup> Die arbeitgebende Institution informiert die Vollzugs- und Bewährungsdienste über jegliche Verletzung der Arbeitspflicht oder über Vorkommnisse, die die verurteilte Person während der Erfüllung ihrer Aufgaben verursacht oder erleidet. \*
 
 ###### § 49 Haftung
 
@@ -376,9 +390,9 @@ vom 12.12.2006 (Stand 01.01.2013)
 - 2. den Einsatzplan der Institution trotz Mahnung nicht einhält;
 - 3. die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den Abmachungen oder Auflagen leistet.
 
-<sup>2</sup> Zuständig für die Erteilung von Mahnungen ist der Straf- und Massnahmenvollzug.
+<sup>2</sup> Zuständig für die Erteilung von Mahnungen sind die Vollzugs- und Bewährungsdienste. \*
 
-<sup>3</sup> Er beantragt dem zuständigen Gericht die Umwandlung in eine Geld- oder Freiheitsstrafe beziehungsweise die Vollstreckung der Busse.
+<sup>3</sup> Sie beantragen dem zuständigen Gericht die Umwandlung in eine Geld- oder Freiheitsstrafe beziehungsweise die Vollstreckung der Busse. \*
 
 ## 3.2. Halbgefangenschaft
 
@@ -392,25 +406,25 @@ vom 12.12.2006 (Stand 01.01.2013)
 - 4. die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit oder einer anerkannten Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
 - 5. die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen der Halbgefangenschaft und die Hausordnung der Vollzugseinrichtung einhält.
 
-<sup>2</sup> Für die Zulassung ist die Dauer der vom Gericht ausgesprochenen Gesamtstrafe massgebend. Untersuchungs- und Sicherheitshaft sowie die im vorzeitigen Strafvollzug oder wegen Anrechung von Massnahmenvollzug entstandene Strafzeit werden nicht abgezogen; vorbehalten bleiben Reststrafen im Sinne von Artikel 79 Absatz 1 StGB[^8] von weniger als sechs Monaten. Verschiedene Freiheitsstrafen werden gemeinsam vollzogen und deren Dauer zusammengerechnet.
+<sup>2</sup> Für die Zulassung ist die Dauer der vom Gericht ausgesprochenen Gesamtstrafe massgebend. Untersuchungs- und Sicherheitshaft sowie die im vorzeitigen Strafvollzug oder wegen Anrechung von Massnahmenvollzug entstandene Strafzeit werden nicht abgezogen; vorbehalten bleiben Reststrafen im Sinne von Artikel 79 Absatz 1 StGB[^9] von weniger als sechs Monaten. Verschiedene Freiheitsstrafen werden gemeinsam vollzogen und deren Dauer zusammengerechnet.
 
 <sup>3</sup> Die verurteilte Person setzt die bisherige Arbeit oder die begonnene Ausbildung während des Vollzugs fort und verbringt die Ruhe- und Freizeit in der Anstalt.
 
 ###### § 52 Verfahren
 
-<sup>1</sup> Die verurteilte Person hat innert der vom Straf- und Massnahmenvollzug gesetzten Frist ein Gesuch um Bewilligung der Halbgefangenschaft sowie eine Bestätigung des Arbeitgebers, einen Ausweis für eine selbständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort oder Ausbildungsstätte und Arbeits- oder Unterrichtszeiten einzureichen.
+<sup>1</sup> Die verurteilte Person hat innert der von den Vollzugs- und Bewährungsdiensten gesetzten Frist ein Gesuch um Bewilligung der Halbgefangenschaft sowie eine Bestätigung des Arbeitgebers, einen Ausweis für eine selbständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort oder Ausbildungsstätte und Arbeits- oder Unterrichtszeiten einzureichen. \*
 
-<sup>2</sup> Der Straf- und Massnahmenvollzug entscheidet über den Abschluss einer Vollzugsvereinbarung beziehungsweise über die Bewilligung der Halbgefangenschaft. Die Bewilligung kann unter Bedingungen und Auflagen erteilt werden.
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste entscheiden über den Abschluss einer Vollzugsvereinbarung beziehungsweise über die Bewilligung der Halbgefangenschaft. Die Bewilligung kann unter Bedingungen und Auflagen erteilt werden. \*
 
-<sup>3</sup> Der Straf- und Massnahmenvollzug legt den Termin des Strafantritts fest und bestimmt den Vollzugsort. Dabei nimmt er auf den Wohn- und Arbeits- oder Ausbildungsort der verurteilten Person Rücksicht.
+<sup>3</sup> Die Vollzugs- und Bewährungsdienste legen den Termin des Strafantritts fest und bestimmen den Vollzugsort. Dabei nehmen sie auf den Wohn- und Arbeits- oder Ausbildungsort der verurteilten Person Rücksicht. \*
 
 ###### § 53 Kostgeld
 
 <sup>1</sup> Die verurteilte Person behält ihren Arbeitserwerb. Sie entrichtet ein Kostgeld und stellt dieses mit regelmässigen Barvorschüssen sicher.
 
-<sup>2</sup> Die Höhe der Barvorschüsse wird vom Straf- und Massnahmenvollzug festgelegt.
+<sup>2</sup> Die Höhe der Barvorschüsse werden von den Vollzugs- und Bewährungsdiensten festgelegt. \*
 
-<sup>3</sup> Der Straf- und Massnahmenvollzug kann den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person darum ersucht und ihre Notlage nachweist, insbesondere wenn die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde.
+<sup>3</sup> Die Vollzugs- und Bewährungsdienste können den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person darum ersucht und ihre Notlage nachweist, insbesondere wenn die Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt würde. \*
 
 ###### § 54 Unterbringung
 
@@ -437,11 +451,32 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 <sup>1</sup> Beim Eintritt in eine Vollzugseinrichtung werden die verurteilten Personen in einer ihnen verständlichen Sprache über ihre Rechte und Pflichten informiert. Die massgeblichen Vollzugsbestimmungen der Vollzugseinrichtung werden ihnen abgegeben.
 
-<sup>2</sup> Die verurteilten Personen erhalten nach ihrem Eintritt Gelegenheit zum Gespräch mit der Leitung der Vollzugseinrichtung oder dem Bewährungsdienst.
+<sup>2</sup> Die verurteilten Personen erhalten nach ihrem Eintritt Gelegenheit zum Gespräch mit einer Vertretung der Vollzugseinrichtung oder der Vollzugs- und Bewährungsdienste. \*
 
-###### § 57 Ärztliche Untersuchung
+###### § 57 Ärztliche Untersuchung bei Eintritt \*
 
-<sup>1</sup> Der Gesundheitszustand der verurteilten Personen wird, sofern gewünscht oder angeordnet, durch medizinisches Fachpersonal abgeklärt.
+<sup>1</sup> Der Gesundheitszustand der verurteilten Personen wird bei Eintritt in die Vollzugseinrichtung, sofern gewünscht oder angeordnet, durch medizinisches Fachpersonal abgeklärt. \*
+
+###### § 57a \* Medizinische Massnahmen während des Freiheitsentzugs
+
+<sup>1</sup> Medizinische Behandlungen oder andere medizinisch indizierte Vorkehren während eines Straf- oder Massnahmenvollzugs bedürfen der Zustimmung der betroffenen Person.
+
+<sup>2</sup> Wenn keine andere Massnahme zur Verfügung steht, die weniger einschneidend ist, dürfen medizinische Massnahmen ohne Zustimmung oder gegen den Willen der betroffenen Person durchgeführt werden:
+
+- 1. im Rahmen einer strafrechtlichen Massnahme gestützt auf Artikel 59 – 61, 63 oder 64 StGB[^10], oder
+- 2. falls eine Notfallsituation vorliegt, in der die betroffene Person bezüglich ihrer Behandlungsbedürftigkeit nicht urteilsfähig ist und ohne Behandlung das Leben oder die körperliche Integrität von sich selbst oder von Dritten ernsthaft gefährdet.
+
+<sup>3</sup> Ist keine Gefahr in Verzug, wird die betroffene Person über die geplante Massnahme aufgeklärt.
+
+###### § 57b \* Hungerstreik
+
+<sup>1</sup> Die Vollzugseinrichtung orientiert das medizinische Fachpersonal, wenn die verurteilte Person aus Protest fastet oder die Aufnahme von Essen und Trinken verweigert.
+
+<sup>2</sup> Das medizinische Fachpersonal klärt die verurteilte Person über die Risiken von längerem Fasten auf. Ist eine klare und sichere Verständigung zwischen dem medizinischen Fachpersonal und der verurteilten Person nicht möglich, wird eine Übersetzerin oder ein Übersetzer oder eine andere geeignete Hilfsperson beigezogen.
+
+<sup>3</sup> Wenn die verurteilte Person unterschriftlich bestätigt, dass sie medizinische Zwangsmassnahmen, namentlich eine zwangsweise künstliche Ernährung auch bei Verlust des Bewusstseins ablehnt, wird dieser Wunsch respektiert, so lange von einer freien Willensbestimmung und Urteilsfähigkeit ausgegangen werden kann.
+
+<sup>4</sup> Trotz der geäusserten Verweigerung der Nahrungsaufnahme werden der verurteilten Person dreimal täglich die Mahlzeiten angeboten und der jederzeitige Zugang zu Getränken sichergestellt. Zudem gilt § 15 Absatz 2 der Verordnung des Regierungsrates über die Rechtsstellung der Patienten und Patientinnen[^11] sinngemäss.
 
 ###### § 58 Kontrollen
 
@@ -471,7 +506,7 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 62 Grundsatz
 
-<sup>1</sup> Die eingewiesene Person erhält für ihre Arbeit ein von den Anforderungen des Arbeitsplatzes und seiner Leistung abhängiges Entgelt.
+<sup>1</sup> Die eingewiesene Person erhält für ihre Arbeit ein von den Anforderungen des Arbeitsplatzes und ihrer Leistung abhängiges Entgelt. \*
 
 <sup>2</sup> Dieses soll ihr ermöglichen, ihre persönlichen Auslagen während des Vollzugs zu decken, ihren sozialen Verpflichtungen nachzukommen, Wiedergutmachungsleistungen zu erbringen und sich ein Startkapital für die Zeit nach der Entlassung zu ersparen.
 
@@ -497,14 +532,15 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 <sup>1</sup> Auf dem Sperrkonto wird für die Zeit nach der Entlassung eine Rücklage gebildet. Dem Sperrkonto werden zwischen 30 bis 50 Prozent des Arbeitsentgelts gutgeschrieben.
 
-<sup>2</sup> Das Guthaben wird am Entlassungstag nach Vereinbarung mit den zuständigen Betreuungsorganen der eingewiesenen Person oder zu ihren Gunsten der von der Kindes- und Erwachsenenschutzbehörde eingesetzten Betreuungsperson oder dem Bewährungsdienst auf ein Konto überwiesen oder ausnahmsweise bar ausbezahlt. Vorbehalten bleibt eine von den zuständigen Behörden verfügte Kostenbeteiligung. Ergeben sich Anstände, entscheidet die Anstaltsleitung. \*
+<sup>2</sup> Das Guthaben wird in der Regel am Entlassungstag nach Vereinbarung mit den zuständigen Betreuungsorganen der eingewiesenen Person oder zu ihren Gunsten der von der Kindes- und Erwachsenenschutzbehörde eingesetzten Betreuungsperson oder den Vollzugs- und Bewährungsdiensten auf ein Konto überwiesen oder ausnahmsweise bar ausbezahlt. Vorbehalten bleibt eine von den zuständigen Behörden verfügte Kostenbeteiligung. Ergeben sich Anstände, entscheidet die Leitung der Vollzugseinrichtung. \*
 
-<sup>3</sup> Wenn auf dem Sperrkonto ein Mindestbetrag von Fr. 3 000.– verbleibt, kann die Anstaltsleitung während des Freiheitsentzugs Bezüge vom Sperrkonto bewilligen, insbesondere:
+<sup>3</sup> Wenn auf dem Sperrkonto der Mindestbetrag gemäss den Richtlinien der Ostschweizer Strafvollzugskommission über das Arbeitsentgelt in den Strafvollzugsanstalten verbleibt, kann die Leitung der Vollzugseinrichtung während des Freiheitsentzugs Bezüge vom Sperrkonto bewilligen, insbesondere: \*
 
 - 1. zur Unterstützung der Ehefrau oder des Ehemannes, der Lebenspartnerin oder des Lebenspartners und der Kinder der eingewiesenen Person;
 - 2. für besondere Aus- und Weiterbildungen;
 - 3. für Leistungen an Geschädigte oder zur Abzahlung von Schulden;
-- 4. für Zahnbehandlungen.
+- 3a. \* für Mietkautionen und notwendige Grundausstattungen für eine Wohnung;
+- 4. \* für Zahlungen betreffend Schadenersatz und Genugtuung gemäss Strafurteil, verfügte Kostenbeteiligungen, beispielsweise im Zusammenhang mit der Heimschaffung, Krankenkassenprämien, Franchise, Selbstbehalte und Spitalbeiträge, Zahnbehandlungskosten, Kosten für medizinische Hilfsmittel, die nicht von der Krankenkasse gedeckt werden, Mindestbeiträge an die AHV oder schuldhaft verursachte Schäden.
 
 ###### § 67 Freikonto
 
@@ -540,7 +576,7 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 <sup>1</sup> Die Einweisungsbehörde entscheidet über die Bewilligung von Ausgang und Urlaub. Sie kann diese Kompetenz an die Vollzugseinrichtung delegieren.
 
-<sup>2</sup> Einer eingewiesenen Person im vorzeitigen Straf- und Massnahmenvollzug kann Ausgang und Urlaub nur bewilligt werden, wenn die zuständige Strafverfolgungsbehörde zustimmt beziehungsweise keinen Einspruch erhebt.
+<sup>2</sup> Einer eingewiesenen Person im vorzeitigen Straf- und Massnahmenvollzug kann Ausgang und Urlaub nur bewilligt werden, wenn die zuständige Verfahrensleitung gemäss Artikel 236 StPO[^12] zustimmt beziehungsweise keinen Einspruch erhebt. \*
 
 <sup>3</sup> Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden. Insbesondere können eine Begleitung während des Ausgangs und Urlaubs angeordnet oder die Einhaltung eines Urlaubsprogramms verlangt werden. Die Vollzugseinrichtung überprüft die von der eingewiesenen Person angegebene Urlaubsadresse.
 
@@ -554,7 +590,7 @@ vom 12.12.2006 (Stand 01.01.2013)
 - 4. Grund zur Annahme besteht, dass sie rechtzeitig in die Vollzugseinrichtung zurückkehrt, sich an die durch die zuständige Behörde festgelegten Bedingungen und Auflagen hält und während des Urlaubes das in sie gesetzte Vertrauen nicht missbraucht;
 - 5. sie über genügend Mittel verfügt, um die Kosten des Ausgangs oder Urlaubs zu bezahlen.
 
-<sup>2</sup> Im Massnahmenvollzug richtet sich der Zeitpunkt der Ausgangs- und Urlaubsgewährung nach dem Behandlungskonzept und dem Vollzugsplan; dauert die Abwesenheit von der Vollzugseinrichtung länger als 48 Stunden, ist die Zustimmung der Einweisungsbehörde einzuholen.
+<sup>2</sup> Im Massnahmenvollzug richtet sich der Zeitpunkt der Ausgangs- und Urlaubsgewährung nach dem Behandlungskonzept, dem Vollzugsplan und der Entwicklung der eingewiesenen Person. Dauert die Abwesenheit von der Vollzugseinrichtung länger als 48 Stunden, ist die Zustimmung der Einweisungsbehörde einzuholen. \*
 
 <sup>3</sup> Die Ablehnung eines Ausgangs- oder Urlaubsgesuches wird der eingewiesenen Person kurz begründet.
 
@@ -625,7 +661,7 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 80 Aufnahme und Entlassung
 
-<sup>1</sup> Die Aufnahme in den Vollzug von Untersuchungs- oder Sicherheitshaft erfolgt auf Grund einer Anordnung der zuständigen Strafverfolgungsbehörde, des zuständigen Strafgerichts oder des Straf- und Massnahmenvollzugs. Die Entlassung erfolgt gemäss Entscheid der gleichen Behörde.
+<sup>1</sup> Die Aufnahme in den Vollzug von Untersuchungs- oder Sicherheitshaft erfolgt auf Grund einer Anordnung der zuständigen Strafverfolgungsbehörde, des zuständigen Strafgerichts oder der Vollzugs- und Bewährungsdienste. Die Entlassung erfolgt gemäss Entscheid der gleichen Behörde. \*
 
 ###### § 81 Unterbringung in Einzelhaft
 
@@ -635,11 +671,11 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 82 Sozialberatung
 
-<sup>1</sup> Die inhaftierten Personen können zur Behandlung persönlicher Probleme im Zusammenhang mit der Haft oder der Vorbereitung der Entlassung Sozialberatung durch den Bewährungsdienst beantragen.
+<sup>1</sup> Die inhaftierten Personen können zur Behandlung persönlicher Probleme im Zusammenhang mit der Haft oder der Vorbereitung der Entlassung Sozialberatung durch die Vollzugs- und Bewährungsdienste beantragen. \*
 
-<sup>2</sup> Die Gefängnisleitung, die Strafverfolgungsbehörde oder das Strafgericht teilen dem Bewährungsdienst mit, wenn eine inhaftierte Person der Sozialberatung bedarf.
+<sup>2</sup> Die Vollzugseinrichtung, die Strafverfolgungsbehörde oder das Strafgericht teilen den Vollzugs- und Bewährungsdiensten mit, wenn eine inhaftierte Person der Sozialberatung bedarf. \*
 
-<sup>3</sup> Die Kontakte des Bewährungsdienstes mit den inhaftierten Personen erfolgen unbeaufsichtigt; vorbehalten bleiben besondere Anordnungen der Strafverfolgungsbehörde. Durch die Mitarbeiterinnen und Mitarbeiter des Bewährungsdienstes herzustellende Kontakte zu Drittpersonen bedürfen der Zustimmung der Strafverfolgungsbehörde.
+<sup>3</sup> Die Kontakte der Vollzugs- und Bewährungsdienste mit den inhaftierten Personen erfolgen unbeaufsichtigt; vorbehalten bleiben besondere Anordnungen der Strafverfolgungsbehörde. Durch die Mitarbeiterinnen und Mitarbeiter der Vollzugs- und Bewährungsdienste herzustellende Kontakte zu Drittpersonen bedürfen der Zustimmung der Strafverfolgungsbehörde. \*
 
 <sup>4</sup> Die Strafverfolgungsbehörde erteilt Auskünfte über wichtige soziale Probleme und gewährt, soweit notwendig und vertretbar, Einsicht in die Strafakten.
 
@@ -683,7 +719,7 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 90 Strafkompetenzen
 
-<sup>1</sup> Der Straf- und Massnahmenvollzug und die Direktion des MZE Kalchrain können sämtliche Disziplinarstrafen, die Leiterinnen und Leiter des Kantonalgefängnisses und der regionalen Untersuchungsgefängnisse können Disziplinarstrafen gemäss § 22 Ziffer 1 bis 4 EG StGB[^9] anordnen.
+<sup>1</sup> Die Leiterinnen und Leiter des Amtes für Justizvollzug, seiner Abteilungen und Betriebe sowie die von ihnen bestimmten Personen können sämtliche Disziplinarstrafen, die Leiterinnen und Leiter der regionalen Untersuchungsgefängnisse können Disziplinarstrafen gemäss § 22 Ziffer 1 – 4 EG StGB[^13] anordnen. \*
 
 ###### § 91 Arrest
 
@@ -719,7 +755,7 @@ vom 12.12.2006 (Stand 01.01.2013)
 - 2. Förderung der sozialen Integration;
 - 3. Förderung der sozialen Kompetenz.
 
-<sup>2</sup> Der Bewährungsdienst leistet oder vermittelt im Rahmen der angeordneten Bewährungshilfe die notwendige Sozialberatung und Fachhilfe.
+<sup>2</sup> Die Vollzugs- und Bewährungsdienste leisten oder vermitteln im Rahmen der angeordneten Bewährungshilfe die notwendige Sozialberatung und Fachhilfe. \*
 
 ###### § 96 Anordnung, Begründung
 
@@ -727,7 +763,7 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 97 \* Erwachsenenschutzmassnahmen
 
-<sup>1</sup> Eine bestehende Erwachsenenschutzmassnahme entbindet nicht von der Prüfung, ob Bewährungshilfe anzuordnen ist. Der Bewährungsdienst kann das Betreuungsmandat nach Absprache, soweit sinnvoll und zweckmässig, der von der Kindes- und Erwachsenenschutzbehörde eingesetzten Betreuerin oder dem Betreuer übertragen.
+<sup>1</sup> Eine bestehende Erwachsenenschutzmassnahme entbindet nicht von der Prüfung, ob Bewährungshilfe anzuordnen ist. Die Vollzugs- und Bewährungsdienste können das Betreuungsmandat nach Absprache, soweit sinnvoll und zweckmässig, der von der Kindes- und Erwachsenenschutzbehörde eingesetzten Betreuungsperson übertragen. \*
 
 ###### § 98 Dauer
 
@@ -741,21 +777,21 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 ###### § 99 Akteneinsicht
 
-<sup>1</sup> Die Behörden gewähren dem Bewährungsdienst im Rahmen seiner Aufgaben Akteneinsicht.
+<sup>1</sup> Die Behörden gewähren den Vollzugs- und Bewährungsdiensten im Rahmen ihrer Aufgaben Akteneinsicht. \*
 
 ###### § 100 Finanzielle Mittel
 
-<sup>1</sup> Zur Sicherung der finanziellen Verhältnisse und zur Ausrichtung von Überbrückungsbeiträgen kann der Bewährungsdienst zinslose Darlehen gemäss den Bestimmungen des Schweizerischen Obligationenrechts (OR)[^10] gewähren.
+<sup>1</sup> Zur Sicherung der finanziellen Verhältnisse und zur Ausrichtung von Überbrückungsbeiträgen können die Vollzugs- und Bewährungsdienste zinslose Darlehen gemäss den Bestimmungen des Schweizerischen Obligationenrechts (OR)[^14] gewähren. \*
 
-<sup>2</sup> Über die Ausrichtung solcher Darlehen von über Fr. 1 000.– entscheidet das Departement.
+<sup>2</sup> Über die Ausrichtung solcher Darlehen von über Fr. 1 000.– entscheidet das Amt für Justizvollzug. \*
 
 ###### § 101 Meldung an die zuständige Behörde
 
-<sup>1</sup> Der Bewährungsdienst erstattet der zuständigen Behörde Bericht und Antrag, wenn sich die betreute Person der Bewährungshilfe entzieht oder Abmachungen und Anordnungen nicht einhält.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste erstatten der zuständigen Behörde Bericht und Antrag, wenn sich die betreute Person der Bewährungshilfe entzieht oder Abmachungen und Anordnungen nicht einhält. \*
 
 ###### § 102 Ausschreibung
 
-<sup>1</sup> Der Bewährungsdienst kann betreute Personen, welche sich der Bewährungshilfe entziehen, zur polizeilichen Aufenthaltsnachforschung ausschreiben lassen.
+<sup>1</sup> Die Vollzugs- und Bewährungsdienste können betreute Personen, die sich der Bewährungshilfe entziehen, zur polizeilichen Aufenthaltsnachforschung ausschreiben lassen. \*
 
 ###### § 103 Freiwillige Betreuung
 
@@ -763,25 +799,13 @@ vom 12.12.2006 (Stand 01.01.2013)
 
 # 9. Übergangs- und Schlussbestimmungen
 
-###### § 104 Gemeinnützige Arbeit
-
-<sup>1</sup> Für unbedingte Freiheitsstrafen bis zu drei Monaten, die vor Inkrafttreten des neuen Rechts ausgefällt wurden, kann der Straf- und Massnahmenvollzug gestützt auf Artikel 388 Absatz 1 StGB[^11] auch nach dem 1. Januar 2007 die gemeinnützige Arbeit nach bisherigem Recht bewilligen und vollziehen. Bei Scheitern der gemeinnützigen Arbeit bleibt der Straf- und Massnahmenvollzug zuständig.
-
-<sup>2</sup> Wenn der Straf- und Massnahmenvollzug die Bewilligung der gemeinnützigen Arbeit widerruft, gilt für den weiteren Vollzug der Freiheitsstrafe das neue Recht, insbesondere Artikel 79 Absatz 1 StGB, wonach solche Kurzstrafen in der Regel in Form der Halbgefangenschaft vollzogen werden.
-
-###### § 105 \* …
-
-###### § 106 Bussen
-
-<sup>1</sup> Die Bussen, die in Anwendung des alten Rechts verhängt wurden, werden nach bisherigem Recht vollzogen.
+###### § 104–106 \* …
 
 ###### § 107 Mehrere Freiheitsstrafen
 
 <sup>1</sup> Für die bedingte Entlassung bei gleichzeitig vollziehbaren Freiheitsstrafen, die teilweise vor und teilweise nach Inkrafttreten des neuen Rechts ausgefällt wurden, gilt sowohl bezüglich frühestem Zeitpunkt als auch bezüglich Verfahren und Widerruf das neue Recht.
 
-###### § 108 Nebenstrafen
-
-<sup>1</sup> Der Straf- und Massnahmenvollzug hat sicherzustellen, dass die noch laufenden Nebenstrafen wie Amtsunfähigkeit, Entziehung der elterlichen Sorge und der Vormundschaft, Landesverweisung und Wirtshausverbot nach Inkrafttreten des neuen Rechts aufgehoben und entsprechende Registereinträge gelöscht werden. Dies gilt insbesondere für alle Landesverweisungen, die in EDV-Fahndungssystemen ausgeschrieben sind.
+###### § 108 \* …
 
 ###### § 109 Aufhebung bisherigen Rechtes
 
@@ -798,26 +822,144 @@ ABl. 51/2006
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 12.12.2006 | 01.01.2007 | Erstfassung | ABl. 51/2006 |
+| § 2 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 2 Abs. 3 | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 3 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
+| § 3 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 3 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 3 Abs. 3 | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 4 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
+| § 4 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 4 Abs. 1, 1. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 4 Abs. 1, 1a. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 4 Abs. 1, 1b. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 4 Abs. 1, 2. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 4 Abs. 1, 3. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 4 Abs. 1, 4. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 4 Abs. 1, 5. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 4 Abs. 1, 6. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 4 Abs. 1, 7. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 4 Abs. 1, 8. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 5 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 6 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
+| § 6 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 6 Abs. 1, 1a. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 6 Abs. 1, 3. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 6 Abs. 1, 4. | 04.12.2012 | 01.01.2013 | geändert | ABl. 49/2012 |
+| § 6 Abs. 1, 4. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 6 Abs. 1, 5. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 6 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 7 | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
+| § 7 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
+| § 8 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 9 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 9 Abs. 2, 1. | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
+| § 9 Abs. 2, 1. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 9 Abs. 2, 1a. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
 | § 9 Abs. 2, 3. | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
+| § 9 Abs. 2, 4a. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 10 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 10 Abs. 2 | 08.12.2015 | 01.01.2016 | aufgehoben | ABl. 50/2015 |
+| § 10 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 10 Abs. 4 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 10 Abs. 5 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 11 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 11 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 12 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
+| § 12 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 12 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 13 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
+| § 13 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 13 Abs. 1, 1. | 08.12.2015 | 01.01.2016 | aufgehoben | ABl. 50/2015 |
+| § 13 Abs. 1, 2. | 08.12.2015 | 01.01.2016 | aufgehoben | ABl. 50/2015 |
+| § 13 Abs. 1, 3. | 08.12.2015 | 01.01.2016 | aufgehoben | ABl. 50/2015 |
+| § 13 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 13 Abs. 2, 1. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 13 Abs. 2, 2. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 13 Abs. 2, 3. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 13 Abs. 2, 4. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 13 Abs. 2, 5. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 13 Abs. 3 | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 14 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 14 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 17 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 18 Abs. 1 | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
+| § 18 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 18 Abs. 2 | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
+| § 18 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 20 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 21 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 22 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 24 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 24 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 31 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 33 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 34 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 35 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 35 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 39 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 39 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 40 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 42 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 42 Abs. 2 | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
+| § 42 Abs. 2 | 08.12.2015 | 01.01.2016 | aufgehoben | ABl. 50/2015 |
+| § 44 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 44 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 45 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 45 Abs. 1, 5. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 45 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 47 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 48 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 50 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 50 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 52 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 52 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 52 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 53 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 53 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 56 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 57 | 08.12.2015 | 01.01.2016 | Titel geändert | ABl. 50/2015 |
+| § 57 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 57a | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 57b | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 62 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 66 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | ABl. 49/2012 |
+| § 66 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 66 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 66 Abs. 3, 3a. | 08.12.2015 | 01.01.2016 | eingefügt | ABl. 50/2015 |
+| § 66 Abs. 3, 4. | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 71 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 72 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 80 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 82 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 82 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 82 Abs. 3 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 85 | 04.12.2012 | 01.01.2013 | geändert | ABl. 49/2012 |
+| § 90 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 95 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
 | § 97 | 04.12.2012 | 01.01.2013 | geändert | ABl. 49/2012 |
+| § 97 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 99 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 100 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 100 Abs. 2 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 101 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 102 Abs. 1 | 08.12.2015 | 01.01.2016 | geändert | ABl. 50/2015 |
+| § 104 | 08.12.2015 | 01.01.2016 | aufgehoben | ABl. 50/2015 |
 | § 105 | 04.12.2007 | 08.12.2007 | aufgehoben | ABl. 49/2007 |
+| § 106 | 08.12.2015 | 01.01.2016 | aufgehoben | ABl. 50/2015 |
+| § 108 | 08.12.2015 | 01.01.2016 | aufgehoben | ABl. 50/2015 |
 
 [^1]: 311.1
-[^2]: SR 311.0
-[^3]: SR 311.1
-[^4]: SR 210
-[^5]: 311.1
-[^6]: SR 312.1
-[^7]: SR 311.0
+[^2]: SR 312.0
+[^3]: SR 311.0
+[^4]: SR 311.1
+[^5]: SR 210
+[^6]: 311.1
+[^7]: SR 312.0
 [^8]: SR 311.0
-[^9]: 311.1
-[^10]: SR 220
-[^11]: SR 311.0
+[^9]: SR 311.0
+[^10]: SR 311.0
+[^11]: 811.314
+[^12]: SR 312.0
+[^13]: 311.1
+[^14]: SR 220
