@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/372"
 title: "Verordnung vom 25. Mai 2011 über tierische Nebenprodukte (VTNP)"
 short: "VTNP"
 lang: "de"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20151201-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-372-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Entsorgung von tierischen Nebenprodukten
 (VTNP)
-vom 25. Mai 2011 (Stand am 1. Dezember 2015)
+vom 25. Mai 2011 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 1, 10a, 22 und 53 Absatz 1
@@ -2405,7 +2405,7 @@ SR 916.307
 Entsorgung von tierischen Nebenprodukten. V
 
 916.441.22
-Anhang 7
+Anhang 751
 (Art. 25 Abs. 2)
 
 Anforderungen an Plätze zum Vergraben von Tierkörpern und
@@ -2416,8 +2416,10 @@ Standort
 
 11
 
-Plätze zum Vergraben von Tierkörpern dürfen nicht in Grundwasserschutzzonen (Zonen S 1, S 2, S 3) und in Grundwasserschutzarealen liegen. Werden grosse Mengen von Tierkörpern vergraben, so darf der Platz nicht in den
-besonders gefährdeten Bereichen nach Artikel 29 Absatz 1 der Gewässerschutzverordnung vom 28. Oktober 199851 liegen.
+Plätze zum Vergraben von Tierkörpern dürfen nicht in Grundwasserschutzzonen und in Grundwasserschutzarealen liegen. Werden grosse Mengen von
+Tierkörpern vergraben, so darf der Platz nicht in den besonders gefährdeten
+Bereichen nach Artikel 29 Absatz 1 der Gewässerschutzverordnung vom
+28. Oktober 199852 liegen.
 
 12
 
@@ -2449,7 +2451,10 @@ Tierfriedhöfe müssen eingezäunt oder sonst in geeigneter Weise von der
 Umgebung abgegrenzt sein.
 
 51
+52
 
+Bereinigt gemäss Anhang Ziff. 5 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4791).
 SR 814.201
 
 37
@@ -2463,13 +2468,13 @@ Anhang 8
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 23. Juni 200452 über die Entsorgung von tierischen Nebenprodukten wird aufgehoben.
+Die Verordnung vom 23. Juni 200453 über die Entsorgung von tierischen Nebenprodukten wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…53
+…54
 
-52
 53
+54
 
 38
 
