@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "931.1"
 title: "Gesetz über den Wald"
 lang: "de"
-version: "1997-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/931.1/versions/454/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/931.1/versions/1081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1751"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wald
 
 (Kantonales Waldgesetz)
 
-vom 28.04.1996 (Stand 01.01.1997)
+vom 28.04.1996 (Stand 01.01.2016)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -117,7 +117,7 @@ beschliesst:
 
 ###### Art. 14 Nachteilige Nutzungen
 
-<sup>1</sup> Nachteilige Nutzungen, wie Weidgang, Streuenutzung, Niederhaltung oder andere schädliche Einwirkungen, sind innerhalb von drei Jahren seit Bekanntwerden durch das Departement Volks- und Landwirtschaft abzulösen; in begründeten Fällen kann die Frist verlängert werden.
+<sup>1</sup> Nachteilige Nutzungen, wie Weidgang, Streuenutzung, Niederhaltung oder andere schädliche Einwirkungen, sind innerhalb von drei Jahren seit Bekanntwerden durch das Departement Bau und Volkswirtschaft abzulösen; in begründeten Fällen kann die Frist verlängert werden. \*
 
 <sup>2</sup> Nachteilige Nutzungen dürfen nur bewilligt werden, sofern sie die Waldfunktionen nicht übermässig beeinträchtigen.
 
@@ -290,12 +290,14 @@ Lf. Nr. / Abl. 590
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 28.04.1996 | 01.01.1997 | Erlass | Erstfassung | 590 |
+| 11.05.2015 | 01.01.2016 | Art. 14 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 28.04.1996 | 01.01.1997 | Erstfassung | 590 |
+| Art. 14 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: KV (bGS 111.1)
 [^2]: Waldgesetz (WaG; 921.0), im folgenden kurz: Bundesgesetz
