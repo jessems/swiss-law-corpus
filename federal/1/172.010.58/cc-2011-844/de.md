@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/844"
 title: "Verordnung vom 9. Dezember 2011 über die Informatik und Telekommunikation in der Bundesverwaltung (Bundesinformatikverordnung, BinfV)"
 short: "BinfV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20120101-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/844/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-844-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Bundesverwaltung
 172.010.58
 
 (Bundesinformatikverordnung, BinfV)
-vom 9. Dezember 2011 (Stand am 1. Januar 2012)
+vom 9. Dezember 2011 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -73,7 +73,7 @@ SR 172.010.1
 172.010.58
 Art. 3
 
-Organisation der Bundesverwaltung
+Bundesrat und Bundesverwaltung
 
 Begriffe
 
@@ -208,16 +208,16 @@ Leistungsbezug
 1 Die Departemente und die Bundeskanzlei beziehungsweise die Verwaltungsein-
 
 heiten führen den IKT-Einsatz in ihren Bereichen.
-2 Das Departement oder die Bundeskanzlei entscheidet nach Konsultation der betrof-
+2 Das Departement oder die Bundeskanzlei entscheidet nach Konsultation der be-
 
-fenen Leistungsbezüger, der betroffenen internen Leistungserbringer sowie aufgrund
-externer Marktanalysen und Benchmarkings:
+troffenen Leistungsbezüger, der betroffenen internen Leistungserbringer sowie
+aufgrund externer Marktanalysen und Benchmarkings:
 
 3
 
 172.010.58
 
-Organisation der Bundesverwaltung
+Bundesrat und Bundesverwaltung
 
 a.
 
@@ -356,14 +356,14 @@ operativer Geschäftssicht (IKT-Interessen der Geschäftsprozesse).
 
 172.010.58
 
-Organisation der Bundesverwaltung
+Bundesrat und Bundesverwaltung
 
 2 Sie wirkt insbesondere bei der Vorbereitung geschäftspolitisch relevanter Bundes-
 
 ratsgeschäfte zur IKT mit.
 Art. 16
 
-Eidgenössisches Finanzdepartementes
+Eidgenössisches Finanzdepartement
 
 1 Das EFD erarbeitet die IKT-Strategie des Bundes.
 2 Es erlässt im Rahmen seiner Aufgaben Verwaltungsverordnungen.
@@ -378,8 +378,7 @@ Informatiksteuerungsorgan des Bundes
 
 a.
 
-Es bereitet die IKT-Geschäfte des Bundesrates vor und vollzieht die sich
-daraus für das ISB ergebenden Aufträge des Bundesrates.
+Es bereitet die IKT-Geschäfte des Bundesrates vor und vollzieht die sich daraus für das ISB ergebenden Aufträge des Bundesrates.
 
 b.
 
@@ -484,22 +483,26 @@ Ausschuss Informatiksicherheit
 1 Der Ausschuss Informatiksicherheit (A-IS) setzt sich aus den Informatiksicher-
 
 heitsbeauftragten der Departemente und der Bundeskanzlei zusammen.
-2 Mit beratender Stimme können je ein Vertreter oder eine Vertreterin der Eidgenös-
 
-sischen Finanzkontrolle (EFK), des EDÖB sowie der Parlamentsdienste teilnehmen.
-Fallweise können weitere Personen beratend beigezogen werden.
 3
+
 4
 
-SR 172.056.15
+[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093
+Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012
+(SR 172.056.15).
 SR 172.215.1
 
 7
 
 172.010.58
 
-Organisation der Bundesverwaltung
+Bundesrat und Bundesverwaltung
 
+2 Mit beratender Stimme können je ein Vertreter oder eine Vertreterin der Eidgenös-
+
+sischen Finanzkontrolle (EFK), des EDÖB sowie der Parlamentsdienste teilnehmen.
+Fallweise können weitere Personen beratend beigezogen werden.
 3 Der A-IS wird von dem oder der Informatiksicherheitsbeauftragten des Bundes
 
 geleitet.
@@ -538,7 +541,7 @@ amtes für Informatik und Telekommunikation (BIT) sowie der Führungsunterstütz
 SASP dient der amtsübergreifenden Absprache und Entscheidfindung der
 EFV, des EPA, des BBL, der Logistik & Immobilien VBS und des ISB bezüglich
 der IKT-Unterstützung der bundesweit eingesetzten Supportprozesse Finanzen,
-Personal, Bauten, Logistik und Immobilienverwaltung.
+Personal, Bauten, Logistik, Beschaffungscontrolling und Immobilienverwaltung.5
 
 2. Abschnitt: Leistungsbezüger
 Art. 21
@@ -557,6 +560,18 @@ Aufgaben der Leistungsbezüger
 1 Die Leistungsbezüger setzen die IKT wirtschaftlich ein und budgetieren dement-
 
 sprechend.
+
+5
+
+8
+
+Fassung gemäss Ziff. III 2 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 4873).
+
+Bundesinformatikverordnung
+
+172.010.58
+
 2 Sie schliessen mit den Leistungserbringern Projekt- und Leistungsvereinbarungen
 
 ab und erstellen ein Portfolio ihrer Studien, Projekte und Anwendungen (IKTPortfolio).
@@ -565,12 +580,6 @@ ab und erstellen ein Portfolio ihrer Studien, Projekte und Anwendungen (IKTPortf
 gewährleisten durch ein geeignetes Controlling, dass den übergeordneten
 Stellen jederzeit die erforderlichen Führungs- und Steuerungsinformationen zur
 Verfügung stehen.
-
-8
-
-Bundesinformatikverordnung
-
-172.010.58
 
 3. Abschnitt: Interne Leistungserbringer
 Art. 23
@@ -609,38 +618,34 @@ Verfahren
 
 folgenden Erlassen:
 
-5
 6
 7
-8
 
 a.
 
-Bundesgesetz vom 16. Dezember 19945 über das öffentliche Beschaffungswesen;
+Bundesgesetz vom 16. Dezember 19946 über das öffentliche Beschaffungswesen;
 
 b.
 
-Verordnung vom 11. Dezember 19956 über das öffentliche Beschaffungswesen;
-
-c.
-
-Verordnung vom 22. November 20067 über die Organisation des öffentlichen Beschaffungswesens des Bundes;
-
-d.
-
-Verordnung vom 5. Dezember 20088 über das Immobilienmanagement und
-die Logistik des Bundes.
+Verordnung vom 11. Dezember 19957 über das öffentliche Beschaffungswesen;
 
 SR 172.056.1
 SR 172.056.11
-SR 172.056.15
-SR 172.010.21
 
 9
 
 172.010.58
 
-Organisation der Bundesverwaltung
+Bundesrat und Bundesverwaltung
+
+c.
+
+Verordnung vom 22. November 20068 über die Organisation des öffentlichen Beschaffungswesens des Bundes;
+
+d.
+
+Verordnung vom 5. Dezember 20089 über das Immobilienmanagement und
+die Logistik des Bundes.
 
 2 Die IKT-Vorgaben sind beim Bezug von Leistungen bei einem externen Leis-
 
@@ -663,7 +668,7 @@ Finanzielle Führung der IKT
 
 1 Die Budgetierung und die Verrechnung der IKT-Mittel erfolgt grundsätzlich de-
 
-zentral nach den Vorgaben des Finanzhaushaltgesetzes vom 7. Oktober 20059.
+zentral nach den Vorgaben des Finanzhaushaltgesetzes vom 7. Oktober 200510.
 2 Das ISB führt zentral eingestellte Mittel zur Bereitstellung von Standarddiensten.
 
 Der Betrieb der Standarddienste wird in der Regel dezentral durch die Leistungsbezüger budgetiert und diesen entsprechend dem Leistungsbezug verrechnet. Die
@@ -681,27 +686,32 @@ Informatikrevision
 
 zur Informatikrevision vorschlagen.
 
-7. Kapitel: Schlussbestimmungen
-Art. 29
-
-Aufhebung und Änderung bisherigen Rechts
-
-1 Die Bundesinformatikverordnung vom 26. September 200310 wird aufgehoben.
-2 Die Änderung bisherigen Rechts ist im Anhang geregelt.
+8
 
 9
 10
 
 10
 
+[AS 2006 5613, 2009 6149 Ziff. III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093
+Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012
+(SR 172.056.15).
+SR 172.010.21
 SR 611.0
-[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491]
 
 Bundesinformatikverordnung
 
-Art. 30
-
 172.010.58
+
+7. Kapitel: Schlussbestimmungen
+Art. 29
+
+Aufhebung und Änderung bisherigen Rechts
+
+1 Die Bundesinformatikverordnung vom 26. September 200311 wird aufgehoben.
+2 Die Änderung bisherigen Rechts ist im Anhang geregelt.
+
+Art. 30
 
 Inkrafttreten
 
@@ -709,18 +719,22 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 11
 
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491]
+
+11
+
 172.010.58
 
-Organisation der Bundesverwaltung
+Bundesrat und Bundesverwaltung
 
 Anhang
 (Art. 29 Abs. 2)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…11
+…12
 
-11
+12
 
 12
 
