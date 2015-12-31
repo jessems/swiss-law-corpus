@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "rm"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/52242/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/52244/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha introductiva tar il cudesch da
 procedura penala svizzer (ORtLItCPP)
-dals 21-12-2010 (versiun dals 01-01-2014)
+dals 21-12-2010 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) sco er sin ils art. 7 al. 4, 11
 al. 2, 29 al. 2, 34 al. 1 lit. c e d, 34 al. 2, 37 al. 4 lit. a e 41 al. 2 da la lescha
@@ -264,8 +264,7 @@ Art. 10
 1
 La renconuschientscha sco expertas ed experts uffizials u nominads
 permanentamain vala per ils suandants secturs:
-a)
-medias e medis districtuals:
+a) * medias e medis uffizials:
 1.
 scleriment simpel da mortoris extraordinaris (examinaziun da la bara).
 b)
@@ -482,21 +481,25 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 21-12-2010
 26-11-2013
+23-06-2015
 
 Entrada en vigur
 01-01-2011
 01-01-2014
+01-01-2016
 
 Element
 relasch
 Art. 2 al. 2
+Art. 10 al. 1, a)
 
 Modificaziun
 emprima versiun
 midada
+midada
 
 Publicaziun en la CUL
--
+2015-019
 
 9
 
@@ -506,20 +509,24 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 2 al. 2
+Art. 10 al. 1, a)
 
 10
 
 Conclus
 21-12-2010
 26-11-2013
+23-06-2015
 
 Entrada en vigur
 01-01-2011
 01-01-2014
+01-01-2016
 
 Modificaziun
 emprima versiun
 midada
+midada
 
 Publicaziun en la CUL
--
+2015-019

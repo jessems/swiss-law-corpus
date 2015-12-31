@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.110"
 title: "Verordnung zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/52242/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/52244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (RVzEGzStPO)
-Vom 21. Dezember 2010 (Stand 1. Januar 2014)
+Vom 21. Dezember 2010 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) sowie Art. 7 Abs. 4,
 Art. 11 Abs. 2, Art. 29 Abs. 2, Art. 34 Abs. 1 lit. c und d, Art. 34 Abs. 2,
@@ -247,8 +247,7 @@ Art. 10
 2. Fachbereiche
 1
 Die Anerkennung als amtliche oder dauernd bestellte Sachverständige gilt für fol gende Bereiche:
-a)
-Bezirksärztinnen und -ärzte:
+a) * Amtsärztinnen und -ärzte:
 1.
 einfache Abklärung von aussergewöhnlichen Todesfällen (Legalinspektion).
 b)
@@ -442,21 +441,25 @@ Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 Beschluss
 21.12.2010
 26.11.2013
+23.06.2015
 
 Inkrafttreten
 01.01.2011
 01.01.2014
+01.01.2016
 
 Element
 Erlass
 Art. 2 Abs. 2
+Art. 10 Abs. 1, a)
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 AGS Fundstelle
--
+2015-019
 
 9
 
@@ -466,20 +469,24 @@ AGS Fundstelle
 Element
 Erlass
 Art. 2 Abs. 2
+Art. 10 Abs. 1, a)
 
 10
 
 Beschluss
 21.12.2010
 26.11.2013
+23.06.2015
 
 Inkrafttreten
 01.01.2011
 01.01.2014
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
+geändert
 
 AGS Fundstelle
--
+2015-019
