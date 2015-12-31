@@ -3,217 +3,138 @@ jurisdiction: "GR"
 number: "430.150"
 title: "Verordnung über die Subventionierung von Bauten in der Berufsbildung, in weiterführenden Bildungsangeboten und an Hochschulen"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/46668/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/263285/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8762"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-430.150
+Ordinanza sul sovvenzionamento di edifici per la formazione professionale, per offerte di formazione continua e per scuole universitarie (Ordinanza sulle costruzioni LFPFC)
 
-Ordinanza sul sovvenzionamento di edifici per la
-formazione professionale, per offerte di formazione
-continua e per scuole universitarie (Ordinanza sulle
-costruzioni LFPFC)
-del 22 maggio 2012 (stato 1 agosto 2012)
+del 22 maggio 2012 (stato 1 gennaio 2016)
 
 emanata dal Governo il 22 maggio 2012
-visto l'art. 45 cpv. 1 della legge sulla formazione professionale e sulle offerte di for mazione continua (LFPFC)1)
 
-1. Disposizioni generali
-Art. 1
-Campo d'applicazione
-1
-La presente ordinanza si applica a costruzioni e impianti aventi diritto a contributi
-conformemente alla legge sulla formazione professionale e sulle offerte di formazio ne continua (LFPFC).
-Art. 2
-Competenze
-1
-Il Governo esercita la vigilanza sul sovvenzionamento di costruzioni e stabilisce
-l'ammontare dei contributi edilizi.
-2
-Il Dipartimento competente è il Dipartimento dell'educazione, cultura e protezione
-dell'ambiente.
-3
-L'Ufficio della formazione professionale provvede all'esecuzione della presente ordinanza nel settore della formazione professionale di base.
-4
-Nel settore della formazione professionale superiore e delle scuole universitarie,
-l'esecuzione compete all'Ufficio della formazione medio-superiore.
-5
-L'Ufficio edile è chiamato a consulto per la verifica tecnica.
+visto l'art. 45 cpv. 1 della legge sulla formazione professionale e sulle offerte di formazione continua (LFPFC)[^1]
 
-1)
+# 1. Disposizioni generali
 
-CSC 430.000
+###### Art. 1 Campo d'applicazione
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> La presente ordinanza si applica a costruzioni e impianti aventi diritto a contributi conformemente alla legge sulla formazione professionale e sulle offerte di formazione continua (LFPFC).
 
-1
+###### Art. 2 Competenze
 
-430.150
-2. Presentazione ed evasione delle domande
-Art. 3
-Fasi
-1
-La procedura si articola di norma nella fase I "basi/programma degli spazi" e nella
-fase II "progetto preliminare".
-Art. 4
-Fase I, basi e programma degli spazi
-1
-Nella fase I, l'ente responsabile deve dimostrare la necessità del progetto di costruzione. La documentazione necessaria a questo scopo va inoltrata secondo le direttive
-dell'ufficio competente.
-2
-La necessità viene riconosciuta se sono soddisfatte in particolare le condizioni seguenti:
-a)
-la necessità in base al numero di allievi e utenti è dimostrata;
-b)
-la copertura della necessità attraverso un utilizzo cooperativo di infrastrutture
-esistenti con altre istituzioni è esclusa;
-c)
-le lacune edilizie in relazione all'offerta sono dimostrate.
-3
-Dopo aver esaminato la documentazione di domanda e la necessità, il Governo approva il programma degli spazi e impartisce le raccomandazioni e le istruzioni necessarie all'ulteriore elaborazione del progetto.
-4
-L'approvazione della fase I perde la sua validità se la documentazione necessaria
-per il riconoscimento della fase II (progetto preliminare) non viene presentata entro
-tre anni.
-Art. 5
-Fase II, progetto preliminare e garanzia di contributo
-1
-Sulla base della fase I approvata dal Governo, l'ente responsabile deve presentare la
-documentazione necessaria per il progetto preliminare, secondo le direttive dell'ufficio competente.
-2
-Il Governo approva il progetto preliminare, determina i costi aventi diritto a contributi e garantisce il corrispondente contributo cantonale.
-3
-La garanzia di contributo decade se i lavori di costruzione non vengono iniziati entro tre anni.
+<sup>1</sup> Il Governo esercita la vigilanza sul sovvenzionamento di costruzioni e stabilisce l'ammontare dei contributi edilizi.
 
-3. Diritto a contributi e contributo
-Art. 6
-Diritto a contributi
-1
-Hanno diritto a contributi le seguenti spese, che conformemente all'ordinanza sulla
-gestione finanziaria cantonale vengono attribuite agli investimenti:
-a)
-gli spazi, gli impianti e le attrezzature di cui l'istituzione necessita per la pro pria offerta, nonché un'adeguata riserva di spazio;
+<sup>2</sup> Il Dipartimento competente è il Dipartimento formazione, ambiente e cultura.
 
-2
+<sup>3</sup> L'Ufficio della formazione professionale provvede all'esecuzione della presente ordinanza nel settore della formazione professionale di base.
 
-430.150
-b)
+<sup>4</sup> Nel settore della formazione professionale superiore e delle scuole universitarie, l'esecuzione compete all'Ufficio delle scuole medie superiori e della formazione terziaria.
 
-gli spazi che servono anche a scopi estranei a quelli della formazione secondo
-la presente ordinanza, in misura dell'utilizzo per la formazione;
-c)
-le trasformazioni di spazi esistenti, se in tal modo si ottiene un sostanziale miglioramento di un'offerta insufficiente;
-d)
-i lavori di urbanizzazione e i lavori esterni nel perimetro del fondo necessario,
-se necessari per l'istituzione;
-e)
-gli impianti d'esercizio e le attrezzature di cui l'istituzione necessita negli spazi
-aventi diritto a contributi che vengono acquistati in relazione alla costruzione.
-2
-Non hanno diritto a contributi i costi per l'acquisto del fondo.
-Art. 7
-Costi computabili
-1
-I costi computabili vengono calcolati sulla base di indicatori o del preventivo.
-Art. 8
-Aliquota e contributo
-1
-I contributi per costruzioni ammontano in percento dei costi computabili:
-a)
-all'80 percento per costruzioni che servono direttamente alla formazione;
-b)
-al 50 percento per le altre costruzioni.
+<sup>5</sup> L'Ufficio edile è chiamato a consulto per la verifica tecnica.
 
-4. Esecuzione dei lavori e versamento
-Art. 9
-Esecuzione dei lavori
-1
-Vengono sovvenzionati unicamente costruzioni, attrezzature e impianti realizzati in
-modo adeguato e a regola d'arte.
-Art. 10
-Modifiche al progetto
-1
-Modifiche sostanziali al progetto di costruzione, nonché modifiche che potrebbero
-comportare un adeguamento dei contributi, vanno comunicate senza indugio all'ufficio competente. Per un adeguamento della garanzia di contributo va presentata una
-corrispondente domanda.
-Art. 11
-Versamento del contributo
-1
-Per il versamento del contributo e il conteggio finale va inoltrata la documentazione necessaria secondo le direttive dell'ufficio competente.
-2
-Su richiesta dell'ente responsabile, vengono versati acconti in base al progresso dei
-lavori.
-3
-Il versamento a saldo viene effettuato dopo verifica del conteggio finale e della re lativa documentazione.
+# 2. Presentazione ed evasione delle domande
 
-3
+###### Art. 3 Fasi
 
-430.150
-Art. 12
-Inizio anticipato dei lavori
-1
-Se dei lavori di costruzione imprevedibili vanno effettuati senza indugio, il Governo può eccezionalmente autorizzare l'inizio anticipato dei lavori, facendo salva la
-concessione di contributi.
+<sup>1</sup> La procedura si articola di norma nella fase I "basi/programma degli spazi" e nella fase II "progetto preliminare".
 
-5. Disposizioni finali
-Art. 13
+###### Art. 4 Fase I, basi e programma degli spazi
 
-Modifica del diritto previgente1)
+<sup>1</sup> Nella fase I, l'ente responsabile deve dimostrare la necessità del progetto di costruzione. La documentazione necessaria a questo scopo va inoltrata secondo le direttive dell'ufficio competente.
 
-Art. 14
-Disposizione transitoria
-1
-Per le domande pendenti al momento dell'entrata in vigore della presente ordinanza
-fa stato la procedura secondo il nuovo diritto.
-Art. 15
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1° agosto 2012.
+<sup>2</sup> La necessità viene riconosciuta se sono soddisfatte in particolare le condizioni seguenti:
 
-1)
+- a) la necessità in base al numero di allievi e utenti è dimostrata;
+- b) la copertura della necessità attraverso un utilizzo cooperativo di infrastrutture esistenti con altre istituzioni è esclusa;
+- c) le lacune edilizie in relazione all'offerta sono dimostrate.
 
-4
+<sup>3</sup> Dopo aver esaminato la documentazione di domanda e la necessità, il Governo approva il programma degli spazi e impartisce le raccomandazioni e le istruzioni necessarie all'ulteriore elaborazione del progetto.
 
-Le modifiche del diritto previgente non vengono indicate.
+<sup>4</sup> L'approvazione della fase I perde la sua validità se la documentazione necessaria per il riconoscimento della fase II (progetto preliminare) non viene presentata entro tre anni.
 
-430.150
+###### Art. 5 Fase II, progetto preliminare e garanzia di contributo
+
+<sup>1</sup> Sulla base della fase I approvata dal Governo, l'ente responsabile deve presentare la documentazione necessaria per il progetto preliminare, secondo le direttive dell'ufficio competente.
+
+<sup>2</sup> Il Governo approva il progetto preliminare, determina i costi aventi diritto a contributi e garantisce il corrispondente contributo cantonale.
+
+<sup>3</sup> La garanzia di contributo decade se i lavori di costruzione non vengono iniziati entro tre anni.
+
+# 3. Diritto a contributi e contributo
+
+###### Art. 6 Diritto a contributi
+
+<sup>1</sup> Hanno diritto a contributi le seguenti spese, che conformemente all'ordinanza sulla gestione finanziaria cantonale vengono attribuite agli investimenti:
+
+- a) gli spazi, gli impianti e le attrezzature di cui l'istituzione necessita per la propria offerta, nonché un'adeguata riserva di spazio;
+- b) gli spazi che servono anche a scopi estranei a quelli della formazione secondo la presente ordinanza, in misura dell'utilizzo per la formazione;
+- c) le trasformazioni di spazi esistenti, se in tal modo si ottiene un sostanziale miglioramento di un'offerta insufficiente;
+- d) i lavori di urbanizzazione e i lavori esterni nel perimetro del fondo necessario, se necessari per l'istituzione;
+- e) gli impianti d'esercizio e le attrezzature di cui l'istituzione necessita negli spazi aventi diritto a contributi che vengono acquistati in relazione alla costruzione.
+
+<sup>2</sup> Non hanno diritto a contributi i costi per l'acquisto del fondo.
+
+###### Art. 7 Costi computabili
+
+<sup>1</sup> I costi computabili vengono calcolati sulla base di indicatori o del preventivo.
+
+###### Art. 8 Aliquota e contributo
+
+<sup>1</sup> I contributi per costruzioni ammontano in percento dei costi computabili:
+
+- a) \* fino al 100 percento per costruzioni che servono direttamente alla formazione;
+- b) al 50 percento per le altre costruzioni.
+
+# 4. Esecuzione dei lavori e versamento
+
+###### Art. 9 Esecuzione dei lavori
+
+<sup>1</sup> Vengono sovvenzionati unicamente costruzioni, attrezzature e impianti realizzati in modo adeguato e a regola d'arte.
+
+###### Art. 10 Modifiche al progetto
+
+<sup>1</sup> Modifiche sostanziali al progetto di costruzione, nonché modifiche che potrebbero comportare un adeguamento dei contributi, vanno comunicate senza indugio all'ufficio competente. Per un adeguamento della garanzia di contributo va presentata una corrispondente domanda.
+
+###### Art. 11 Versamento del contributo
+
+<sup>1</sup> Per il versamento del contributo e il conteggio finale va inoltrata la documentazione necessaria secondo le direttive dell'ufficio competente.
+
+<sup>2</sup> Su richiesta dell'ente responsabile, vengono versati acconti in base al progresso dei lavori.
+
+<sup>3</sup> Il versamento a saldo viene effettuato dopo verifica del conteggio finale e della relativa documentazione.
+
+###### Art. 12 Inizio anticipato dei lavori
+
+<sup>1</sup> Se dei lavori di costruzione imprevedibili vanno effettuati senza indugio, il Governo può eccezionalmente autorizzare l'inizio anticipato dei lavori, facendo salva la concessione di contributi.
+
+# 5. Disposizioni finali
+
+###### Art. 13 Modifica del diritto previgente[^2]
+
+###### Art. 14 Disposizione transitoria
+
+<sup>1</sup> Per le domande pendenti al momento dell'entrata in vigore della presente ordinanza fa stato la procedura secondo il nuovo diritto.
+
+###### Art. 15 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° agosto 2012.
 
 Tabella modifiche - Secondo decisione
-Decisione
-22.05.2012
 
-Entrata in vigore
-01.08.2012
-
-Elemento
-atto normativo
-
-Cambiamento
-prima versione
-
-Rimando AGS
--
-
-5
-
-430.150
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 22.05.2012 | 01.08.2012 | atto normativo | prima versione | - |
+| 30.06.2015 | 01.01.2016 | Art. 8 cpv. 1, a) | modifica | 2015-021 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
 
-6
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 22.05.2012 | 01.08.2012 | prima versione | - |
+| Art. 8 cpv. 1, a) | 30.06.2015 | 01.01.2016 | modifica | 2015-021 |
 
-Decisione
-22.05.2012
-
-Entrata in vigore
-01.08.2012
-
-Cambiamento
-prima versione
-
-Rimando AGS
--
+[^1]: CSC 430.000
+[^2]: Le modifiche del diritto previgente non vengono indicate.
