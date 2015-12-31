@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.02"
 title: "Steuerverordnung Nr. 2: Organisation des kantonalen Steuerwesens für die Veranlagung der Grundstückgewinnsteuer"
 lang: "de"
-version: "2004-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.02/versions/3403/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.02/versions/4431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16126"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 2: Organisation des kantonalen Steuerwesens für die Veranlagung der Grundstückgewinnsteuer
 
-Vom 23.12.1986 (Stand 01.01.2004)
+Vom 23.12.1986 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### § 4 4. Gesetzliches Grundpfand a) Hinweise der Amtschreiberei
 
-<sup>1</sup> Die Amtschreiberei macht die Parteien ausdrücklich darauf aufmerksam, dass am veräusserten Grundstück ein gesetzliches Pfandrecht ohne Eintragung im Grundbuch besteht, das jeder eingetragenen Belastung vorgeht. Zusätzlich erwähnt sie, dass das Steueramt für noch nicht bezahlte Grundstückgewinnsteuern aus Handänderungen vor dem 1. Januar 2004 innert drei Monaten seit Fälligkeit der Steuer die Errichtung eines gesetzlichen Pfandrechtes am veräusserten Grundstück verlangen kann.\*
+<sup>1</sup> Die Amtschreiberei macht die Parteien ausdrücklich darauf aufmerksam, dass am veräusserten Grundstück ein gesetzliches Pfandrecht ohne Eintragung im Grundbuch besteht, das jeder eingetragenen Belastung vorgeht.\*
 
 <sup>2</sup> Die Amtschreiberei macht den Erwerber ferner darauf aufmerksam, dass er bei der Veranlagungsbehörde am Ort der gelegenen Sache Auskunft über die veranlagten, aber noch nicht bezahlten Grundstückgewinnsteuern verlangen kann, ebenso über allenfalls hängige Veranlagungs-, Einsprache- und Rekursverfahren.
 
@@ -75,6 +75,7 @@ GS 90, 718
 | 22.08.2000 | 01.01.2001 | § 3 Abs. 2<sup>bis</sup> | eingefügt | - |
 | 22.08.2000 | 01.01.2001 | § 3 Abs. 4 | eingefügt | - |
 | 23.09.2003 | 01.01.2004 | § 4 Abs. 1 | geändert | - |
+| 31.08.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | GS 2015, 34 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -88,6 +89,7 @@ GS 90, 718
 | § 3 Abs. 3 | 16.09.1997 | 01.01.1998 | geändert | - |
 | § 3 Abs. 4 | 22.08.2000 | 01.01.2001 | eingefügt | - |
 | § 4 Abs. 1 | 23.09.2003 | 01.01.2004 | geändert | - |
+| § 4 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 34 |
 
 [^1]: BGS 614.11.
 [^2]: Amtsbezeichnung im ganzen Erlass Fassung vom 22. August 2000.
