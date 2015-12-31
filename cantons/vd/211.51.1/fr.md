@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.51.1"
 title: "RÈGLEMENT d'exécution de la loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger"
 lang: "fr"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/133160/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/133164/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23718"
 format: "pdf"
 ---
 
-Adopté le 17.02.1987, entrée en vigueur le 01.07.1987 - Etat au 01.03.2015 (en vigueur)
+Adopté le 17.02.1987, entrée en vigueur le 01.07.1987 - Etat au 01.01.2016 (en vigueur)
 
 RÈGLEMENT
 211.51.1
@@ -51,12 +51,12 @@ Les requêtes d'autorisation ou de constatation de non-assujettissement sont adr
 foncière, section II (art. 9 LVAIE) A.
 2
 Le département peut imposer l'usage de formules pour faciliter l'instruction et la gestion des dossiers.
-Art. 6
+Art. 6 14
 1
 
 Lorsqu'un transfert immobilier relève à la fois de la législation foncière rurale et de celle concernant les personnes à
-l'étranger, le dossier est transmis au Service de l'agriculture qui le fait suivre au Secrétariat général du département (art. 10
-LVAIE) A.
+l'étranger, le dossier est transmis au service en charge de l'agricultureAqui le fait suivre au Secrétariat général du
+département (art. 10 LVAIE)B.
 Art. 7
 1
 
@@ -114,7 +114,7 @@ Ecovets – Chesières – Villars – Arveyes
 (sous réserve des restrictions introduites par l'arrêté du 01.06.2011)
 
 en vigueur
-Etat au 01.03.2015
+Etat au 01.01.2016
 
 Tableau des modifications ( RLVLFAIE )
 
@@ -429,10 +429,37 @@ Annexe
 
 Alinéa(s)
 
+211.51.1-14
+
 En vigueur le
+
+modif. en
+bloc le 16.12.2015
 
 Etat
 Introduction
+
+(RA/FAO 12.01.2016)
+
+historique
+
+ev le 01.01.2016
+
+(RA/FAO 12.01.2016)
+Actes liés
+
+Modiﬁcation résultant de l'arrêté du 16 décembre 2015 sur l'adaptation terminologique suite à la réorganisation du Service de l'agriculture
+(RSV 172.115).
+Art.
+6
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
 
 historique
 
@@ -486,6 +513,8 @@ Art. 6
 lien vers article
 
 Comm. A : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
+par des personnes à l'étranger (RSV 211.51)
+Comm. B : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
 par des personnes à l'étranger (RSV 211.51)
 
 Liste annexe (art. 1)
