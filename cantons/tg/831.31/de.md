@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/1107/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/1205/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-vom 11.12.2007 (Stand 01.01.2015)
+vom 11.12.2007 (Stand 01.01.2016)
 
 # 1. Allgemeine Bestimmungen
 
@@ -77,23 +77,21 @@ vom 11.12.2007 (Stand 01.01.2015)
 
 ###### § 6 Maximal anrechenbare Tagestaxe \*
 
-<sup>1</sup> Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden höchstens folgende Tagestaxen für Hotellerie und Betreuung vergütet: \*
+<sup>1a</sup> Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 165.– angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. \*
+
+<sup>1</sup> Bei Aufenthalt in einem anderen inner- oder ausserkantonal anerkannten Heim werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: \*
 
 - 1. \* Kinderheim oder heimähnliche Institution wie Pflegefamilie, die eine professionelle Betreuung von Kindern garantiert:
 - 2. \* andere Pflegefamilie:
-- 3. \* Alters- und Pflegeheim ohne Pflegeeinstufung:
+- 3. \* …
 - 4. \* von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot:
 - 5. \* Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
-- 6. \* Heim oder Spital bei Pflegebedürftigkeit nach Artikel 7a Absatz 3 Buchstaben a bis l Krankenpflege-Leistungsverordnung (KLV), die den Pflegestufen 1 bis 12 entsprechen:
-  -  Pflegestufen 1-2:
-  -  Pflegestufen 3-4:
-  -  Pflegestufen 5-6:
-  -  Pflegestufen 7-12:
+- 6. \* …
 - 7. \* Frauen-/Männerhaus
   -  volljährige Person:
   -  zusätzlich pro minderjähriges Kind:
 
-<sup>2</sup> Bestandteil der maximalen Tagestaxe gemäss Absatz 1 Ziffer 6 bilden die Leistungen der Hotellerie und Betreuung sowie der Eigenanteil der versicherten Person an die Pflege. Beiträge der Versicherer aus der obligatorischen Krankenpflegeversicherung an die Pflegeleistungen werden bei den Ergänzungsleistungen einnahmeseitig nicht angerechnet. \*
+<sup>2</sup> Beiträge der Versicherer aus der obligatorischen Krankenpflegeversicherung an die Pflegeleistungen werden bei den Ergänzungsleistungen einnahmeseitig nicht angerechnet. \*
 
 ###### § 7 Kuraufenthalte
 
@@ -245,14 +243,19 @@ ABl. 50/2007
 | § 5a Abs. 2 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
 | § 5b | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
 | § 6 | 28.10.2014 | 01.01.2015 | Titel geändert | 44/2014 |
+| § 6 Abs. 1a | 10.11.2015 | 01.01.2016 | eingefügt | 46/2015 |
 | § 6 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
 | § 6 Abs. 1, 1. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 6 Abs. 1, 2. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1, 2. | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
 | § 6 Abs. 1, 3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 3. | 10.11.2015 | 01.01.2016 | aufgehoben | 46/2015 |
 | § 6 Abs. 1, 4. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 6 Abs. 1, 5. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 6 Abs. 1, 6. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
 | § 6 Abs. 1, 6. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 6. | 10.11.2015 | 01.01.2016 | aufgehoben | 46/2015 |
 | § 6 Abs. 1, 6., 6.1. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
 | § 6 Abs. 1, 6., 6.1. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
 | § 6 Abs. 1, 6., 6.2. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
@@ -265,6 +268,7 @@ ABl. 50/2007
 | § 6 Abs. 1, 7., 7.1. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
 | § 6 Abs. 1, 7., 7.2. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
 | § 6 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 6 Abs. 2 | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
 | § 7 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 9a | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
 | § 10 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
