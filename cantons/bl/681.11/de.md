@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2015-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/1413/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/1445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.08.2015)
+Vom 17.03.2009 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -162,9 +162,7 @@ beschliesst:
 
 <sup>2</sup> Es kann diese Aufgaben ganz oder teilweise kantonalen Berufsfachschulen oder privatrechtlichen Organisationen übertragen.
 
-###### § 16 Beiträge an die Prüfungskosten
-
-<sup>1</sup> An den Kosten, die dem Lehrbetrieb im Zusammenhang mit dem Qualifikationsverfahren entstehen, richtet das Amt für Berufsbildung und Berufsberatung dem Lehrbetrieb eine pauschale Vergütung von 200 Fr. pro durchgeführter Lehrabschluss- oder Attestprüfung aus.
+###### § 16 \* …
 
 ## 2.5 Kurse für Berufsbildnerinnen und Berufsbildner
 
@@ -300,7 +298,8 @@ beschliesst:
 - h. die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
 - i. das Vorgehen in Konfliktfällen;
 - j. den Einsatz der finanziellen Mittel;
-- k. die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter.
+- k. \* die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter;
+- l. \* das Medienkonzept.
 
 ## 3.4 Interne Evaluation
 
@@ -758,9 +757,12 @@ GS 36.1022
 | 07.06.2011 | 01.08.2011 | § 38 Abs. 1 | geändert | GS 37.557 |
 | 13.03.2012 | 01.08.2012 | § 21a | eingefügt | GS 37.858 |
 | 11.06.2013 | 01.08.2014 | § 62 Abs. 1, Bst. g. | aufgehoben | wg. GS 38.147 |
+| 30.06.2015 | 01.01.2016 | § 16 | aufgehoben | GS 2015.041 |
 | 10.11.2015 | 01.08.2015 | § 11 Abs. 2, Bst. d. | geändert | GS 2015.067 |
 | 10.11.2015 | 01.08.2015 | § 12 Abs. 1, Bst. a. | geändert | GS 2015.067 |
 | 10.11.2015 | 01.08.2015 | § 12 Abs. 1, Bst. b. | aufgehoben | GS 2015.067 |
+| 22.12.2015 | 01.01.2016 | § 26 Abs. 2, Bst. k. | geändert | GS 2015.094 |
+| 22.12.2015 | 01.01.2016 | § 26 Abs. 2, Bst. l. | eingefügt | GS 2015.094 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -773,10 +775,13 @@ GS 36.1022
 | § 11 Abs. 2, Bst. d. | 10.11.2015 | 01.08.2015 | geändert | GS 2015.067 |
 | § 12 Abs. 1, Bst. a. | 10.11.2015 | 01.08.2015 | geändert | GS 2015.067 |
 | § 12 Abs. 1, Bst. b. | 10.11.2015 | 01.08.2015 | aufgehoben | GS 2015.067 |
+| § 16 | 30.06.2015 | 01.01.2016 | aufgehoben | GS 2015.041 |
 | § 18 Abs. 1 <sup>bis</sup> | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 18 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 21a | 13.03.2012 | 01.08.2012 | eingefügt | GS 37.858 |
 | § 22 | 07.06.2011 | 01.08.2011 | totalrevidiert | GS 37.557 |
+| § 26 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.094 |
+| § 26 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.094 |
 | § 35 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
 | § 36 Abs. 1 <sup>bis</sup> | 07.06.2011 | 01.08.2011 | eingefügt | GS 37.557 |
 | § 37 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | GS 37.557 |
