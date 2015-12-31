@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/6390/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/6391/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Vergütungs-, Ausgleichs- und Verzugszinsen
 (Zinsverordnung)
-Vom 6. November 2013 (Stand 1. Januar 2015)
+Vom 6. November 2013 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 223a Abs. 4 und 224a Abs. 4 des Steuergesetzes (StG) vom
@@ -65,18 +65,23 @@ GRÜNENFELDER
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.11.2014
+04.11.2015
 
 Inkrafttreten
 01.01.2015
+01.01.2016
 
 Element
+Anhang 1
 Anhang 1
 
 Änderung
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/6-15
+AGS 2015/6-22
 
 3
 
@@ -85,24 +90,29 @@ AGS 2014/6-15
 Änderungstabelle - Nach Paragraph
 Element
 Anhang 1
+Anhang 1
 
 4
 
 Beschluss
 05.11.2014
+04.11.2015
 
 Inkrafttreten
 01.01.2015
+01.01.2016
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/6-15
+AGS 2015/6-22
 
-SAR 651.313
+651.313
 
-Anhang 1) (Stand 1. Januar 2015)
+Anhang 1) (Stand 1. Januar 2016)
 
 1)
 
@@ -129,6 +139,14 @@ Verzugszins
 0,5 %
 
 5,5 %
+
+2016
+
+0,1 %
+
+0,1 %
+
+5,1 %
 
 Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen (Zinsverordnung) vom 6. November 2013 (SAR 651.313)
 
