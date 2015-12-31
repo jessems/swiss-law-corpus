@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/126982/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/126983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ tersteht der Genehmigung durch den Kantonsrat.
 
 a. Zuständigkeit
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 1
 
@@ -143,7 +143,7 @@ tigkeiten betreffend das Anschlussrecht gemäss § 8 c Abs. 1 und 3.
 2 Der Regierungsrat entscheidet über Rekurse betreffend diejenigen Anteile im Elektrizitätstarif, die Abgaben und Leistungen an das
 Gemeinwesen darstellen.
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 3
 
@@ -223,7 +223,7 @@ kann.
 Leistungsgrösse kann mit der Auflage zur Erstellung einer Wärme- Wärmekraftkopplungskraftkopplungsanlage verbunden werden.
 anlagen
 
-1. 7. 14 - 85
+1. 1. 16 - 91
 
 5
 
@@ -258,18 +258,14 @@ Rechtsschutz
 in erster Instanz durch das Baurekursgericht entschieden.
 2 Ausgenommen sind Akte des Regierungsrates.
 
-2. Förderung7
-Gemeinden9
-
-§ 15. Die Gemeinden fördern die Information und die Beratung
-in Energiefragen.
-
-Kanton16
-
-§ 16.13 1 Der Kanton16 kann die Energieplanung, Massnahmen
-zur rationellen Energienutzung und zur Nutzung von Abwärme und
-erneuerbaren Energien, die Ausarbeitung von Unterlagen für die
-Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
+2. Stromangebot aus erneuerbaren Energien26
+§ 14 a.26 1 Die Stromlieferanten bieten den Endverbraucherinnen
+und Endverbrauchern im Kanton Zürich in erster Linie ein Produkt
+aus erneuerbaren Energien an.
+2 Das Produkt kann bei entsprechendem Hinweis auch Strom enthalten, der erzeugt wird:
+a. von Kehrichtverbrennungsanlagen,
+b. mit Abwärme aus industriellen Prozessen, die nicht hauptsächlich
+der Energieproduktion dienen.
 
 6
 
@@ -277,6 +273,13 @@ Energiegesetz (EnerG)
 
 730.1
 
+3.27 Förderung7
+§ 15. Die Gemeinden fördern die Information und die Beratung Gemeinden9
+in Energiefragen.
+§ 16.13 1 Der Kanton16 kann die Energieplanung, Massnahmen Kanton16
+zur rationellen Energienutzung und zur Nutzung von Abwärme und
+erneuerbaren Energien, die Ausarbeitung von Unterlagen für die
+Energieversorgung sowie die Information und die berufliche Weiterbildung auf den Gebieten der Energieversorgung und -nutzung fördern.
 2 Der Kantonsrat bewilligt einen Rahmenkredit, aus dem der Regierungsrat oder die zuständige Direktion Subventionen gewähren kann21
 a. bis zur Hälfte der beitragsberechtigten Ausgaben
 1. an die Energieplanung der Gemeinden,
@@ -295,8 +298,19 @@ der Beteiligten im Sinne von § 5. Ebenso regelt er die Einzelheiten und
 Übergangsbestimmungen zu den besondern Massnahmen gemäss
 Abschnitt III.
 2 Die Verordnung bedarf der Genehmigung durch den Kantonsrat.
-§ 18.23 1 Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b, Straf12 und 13 a Abs. 1 dieses Gesetzes, der dazugehörigen Ausführungs- bestimmung
-bestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.
+
+1. 1. 16 - 91
+
+7
+
+730.1
+
+Energiegesetz (EnerG)
+
+Strafbestimmung
+
+§ 18. 1 Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b, 12,
+13 a Abs. 1 und 14 a dieses Gesetzes, der dazugehörigen Ausführungsbestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.27
 2 Bei Gewinnsucht kann Busse in unbeschränkter Höhe ausgefällt
 werden.
 3 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft. In
@@ -306,14 +320,6 @@ besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 sowie Inhaberinnen und Inhaber von Einzelfirmen haften solidarisch
 für Bussen und Kosten, die ihren Organen oder Hilfspersonen auferlegt werden. Im Verfahren stehen ihnen die gleichen Rechte wie den
 Beschuldigten zu.
-
-1. 7. 14 - 85
-
-7
-
-730.1
-
-Energiegesetz (EnerG)
 
 Änderung
 bisherigen
@@ -335,6 +341,12 @@ Energiegesetzes keine Anwendung.
 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre
 nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
 
+8
+
+Energiegesetz (EnerG)
+
+730.1
+
 Übergangsbestimmung zur Änderung vom 28. Oktober 2013
 (OS 69, 262)
 Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hängigen Rechtsmittel bestimmt sich nach bisherigem Recht.
@@ -350,17 +362,7 @@ LS 700.1.
 4 Aufgehoben per 1. Januar 1999.
 5 Text siehe OS 48, 757.
 6 In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
-2
-
-8
-
-Energiegesetz (EnerG)
-
-730.1
-
-7
-
-Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
+7 Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
 (OS 53, 302).
 8 Fassung gemäss G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
 (OS 53, 302).
@@ -381,7 +383,19 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 16 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-17 Fassung gemäss G vom 31. August 2009 (OS 65, 460; ABl 2008, 758). In Kraft
+2
+
+1. 1. 16 - 91
+
+9
+
+730.1
+
+17
+
+Energiegesetz (EnerG)
+
+Fassung gemäss G vom 31. August 2009 (OS 65, 460; ABl 2008, 758). In Kraft
 seit 1. September 2010.
 18 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
@@ -399,6 +413,9 @@ Kraft seit 1. März 2011.
 seit 1. Juni 2013.
 25 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
 ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-1. 7. 14 - 85
+26 Eingefügt durch G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft
+seit 1. Januar 2016.
+27 Fassung gemäss G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft
+seit 1. Januar 2016.
 
-9
+10
