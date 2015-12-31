@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.19"
 title: "Contrat-type de travail des monteurs de stands"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/189754/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/174922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31370"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 14 mars 2014 (a)
 (Entrée en vigueur : 1 er avril 2014)
 
-Etat au 1 er avril 2014
+Etat au 1 er janvier 2016
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999, et 20A, alinéa 3, du
