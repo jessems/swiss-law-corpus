@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "880"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/880/versions/2636/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/880/versions/2643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11006"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
 
-vom 07.09.1992 (Stand 01.06.2013)
+vom 07.09.1992 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -206,6 +206,8 @@ beschliesst:
 
 <sup>1</sup> Vor Erlass der Mindestbeiträge ist gemäss Artikel 11 Absatz 2 AHVG der Gemeinderat am Wohnsitz der Versicherten anzuhören.
 
+<sup>2</sup> Die Gemeinde am Wohnsitz der Versicherten trägt die Hälfte der erlassenen Mindestbeiträge. \*
+
 # 3 … \*
 
 ###### § 23 \* …
@@ -237,6 +239,7 @@ K 1992 2005 | G 1992 309
 | § 6 Abs. 1 | 26.06.2001 | 01.01.2003 | geändert | G 2002 305 |
 | § 12 Abs. 1 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 | § 15 Abs. 1 | 26.06.2001 | 01.01.2003 | geändert | G 2002 305 |
+| § 22 Abs. 2 | 01.12.2014 | 01.01.2016 | eingefügt | G 2015 68 |
 | Titel 3 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 23 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 
@@ -250,6 +253,7 @@ K 1992 2005 | G 1992 309
 | 10.09.2007 | 01.01.2008 | Titel 3 | aufgehoben | G 2007 342 |
 | 10.09.2007 | 01.01.2008 | § 23 | aufgehoben | G 2007 342 |
 | 10.09.2012 | 01.01.2013 | § 12 Abs. 1 | geändert | G 2012 247 |
+| 01.12.2014 | 01.01.2016 | § 22 Abs. 2 | eingefügt | G 2015 68 |
 
 [^1]: SR 831.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: GR 1992 600
