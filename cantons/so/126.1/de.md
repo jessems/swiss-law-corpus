@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/79414/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/79416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "pdf"
 ---
 
 126.1
 Gesetz über das Staatspersonal
-Vom 27. September 1992 (Stand 1. Juli 2014)
+Vom 27. September 1992 (Stand 1. Januar 2016)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 86 und 98 der Kantonsverfassung vom 8. Juni 1986
@@ -361,8 +361,9 @@ a)
 die Arbeitsstelle aufgehoben wird und die Zuweisung eines andern
 Arbeitsbereiches nicht möglich ist;
 b)
-der oder die Angestellte wegen mangelnder Eignung (Fach-, Führungs- oder Sozialkompetenz) nicht in der Lage ist, seine oder ihre
-Aufgaben zu erfüllen oder wenn er oder sie ungenügende Leistungen erbringt oder sein oder ihr Verhalten zu berechtigten Klagen
+der oder die Angestellte wegen mangelnder Eignung (Fach-,
+Führungs- oder Sozialkompetenz) nicht in der Lage ist, seine oder
+ihre Aufgaben zu erfüllen oder wenn er oder sie ungenügende Leistungen erbringt oder sein oder ihr Verhalten zu berechtigten Klagen
 Anlass gibt;
 c)
 der oder die Angestellte eine strafbare Handlung begangen hat, die
@@ -380,7 +381,8 @@ dem Obligationenrecht.
 § 27bis* Kündigung zur Unzeit
 1
 Nach Ablauf der Probezeit gilt bei Arbeitsverhinderung wegen Krankheit
-oder Unfall eine Sperrfrist von zwölf Monaten. Im Übrigen sind die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit sinngemäss anzuwenden.
+oder Unfall eine Sperrfrist von zwölf Monaten. Im Übrigen sind die Bestimmungen des Obligationenrechts über die Kündigung zur Unzeit
+sinngemäss anzuwenden.
 § 27ter* Missbräuchliche und nichtige Kündigung
 1
 Jede Kündigung ohne wesentlichen Grund ist missbräuchlich.
@@ -575,7 +577,8 @@ b)
 Mitgliedschaften in kommunalen, kantonalen, schweizerischen und
 ausländischen Interessengruppen;
 c)
-Mitgliedschaften in der Verwaltung von Organisationen mit gemeinnützigem oder ideellem Zweck;
+Mitgliedschaften in der Verwaltung von Organisationen mit
+gemeinnützigem oder ideellem Zweck;
 d)
 Vertretungen des Kantons in Organisationen des öffentlichen und
 privaten Rechts.
@@ -598,15 +601,12 @@ Einkommens dem Spital abzuliefern. Die Abgabe kann linear oder progressiv festge
 4
 Der Kantonsrat regelt auf Antrag der Finanzkommission die Besoldungen
 und die Entschädigungen für die Mitglieder des Regierungsrates.*
+5
+…*
 
 11
 
 126.1
-5
-
-Mitglieder des Regierungsrates, welche nicht wiedernominiert oder nicht
-wiedergewählt werden und ohne Anspruch auf Leistungen nach der Verordnung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-für die Mitglieder des Regierungsrates 1) aus dem Amt ausscheiden, erhalten eine Abgangsentschädigung von sechs Monatslöhnen.*
 § 45bis* Gesamtarbeitsvertrag
 1
 Der Regierungsrat kann mit den Personalverbänden für das Staatspersonal einen Gesamtarbeitsvertrag (GAV) abschliessen. Die Personalverbände
@@ -643,17 +643,14 @@ bereichert ist. Der Kanton darf seine Forderung mit Leistungen aus dem
 Dienstverhältnis verrechnen.
 2
 Die Verjährung richtet sich nach Artikel 67 Absatz 1 OR.
-1)
-
-12
-
-BGS 126.581.1.
-
-126.1
 § 45quater* Verjährung von Forderungen aus dem Dienstverhältnis
 1
 Die Verjährung von Forderungen aus dem Dienstverhältnis richtet sich
 nach den Artikeln 127 und 128 OR.
+
+12
+
+126.1
 § 46* Alters-, Invaliden- und Hinterlassenenvorsorge
 1
 Der Regierungsrat ordnet die berufliche Alters-, Invaliden- und Hinterlassenenvorsorge für das Staatspersonal. Er errichtet zu diesem Zweck eine
@@ -694,15 +691,14 @@ die gesetzlich vorgesehenen Leistungen im Krankheitsfall erbringt.
 Mutterschaftsurlaub
 1
 Das weibliche Staatspersonal hat Anspruch auf einen bezahlten Mutterschaftsurlaub von 16 Wochen. Der Regierungsrat regelt die Dauer des Mutterschaftsurlaubs für das befristet angestellte Personal.*
+2
+Der Regierungsrat kann den Anspruch auf Mutterschaftsurlaub erweitern,
+wenn im privaten oder öffentlichen Dienstverhältnis ein höherer Anspruch
+als 16 Wochen üblich ist.
 
 13
 
 126.1
-2
-
-Der Regierungsrat kann den Anspruch auf Mutterschaftsurlaub erweitern,
-wenn im privaten oder öffentlichen Dienstverhältnis ein höherer Anspruch
-als 16 Wochen üblich ist.
 § 49
 Besoldungsnachgenuss
 1
@@ -743,13 +739,12 @@ Der Kantonsrat bewilligt die dafür nötigen Mittel.
 § 51* Personalverbände
 1
 Die Staatsbediensteten haben ein Mitspracherecht zu allen sie betreffenden Fragen. Sie nehmen dieses Recht durch die Personalverbände oder persönlich wahr.
+2
+Die Personalverbände sind das Bindeglied zwischen den Staatsbediensteten und dem Regierungsrat. Sie haben das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen und dem Regierungsrat Anträge über Erlass oder Vollzug solcher Bestimmungen zu stellen.
 
 14
 
 126.1
-2
-
-Die Personalverbände sind das Bindeglied zwischen den Staatsbediensteten und dem Regierungsrat. Sie haben das Recht, zu allen Entwürfen personalrechtlicher Erlasse Stellung zu nehmen und dem Regierungsrat Anträge über Erlass oder Vollzug solcher Bestimmungen zu stellen.
 § 51bis* Kommission für Besoldungs- und Personalfragen
 1
 Der Regierungsrat wählt auf Vorschlag der Personalverbände eine Kommission zur Vorberatung von Besoldungs- und Personalfragen grundsätzlicher Art. Der Vorsteher oder die Vorsteherin des Finanzdepartementes
@@ -793,15 +788,15 @@ nicht andere Behörden zuständig sind.
 
 …
 
-15
-
-126.1
 § 56
 Praktikanten, insbesondere Rechtspraktikanten
 1
 Das zuständige Departement kann Praktikanten auf beschränkte Zeit in
 staatliche Stellen zur Ausbildung oder zur Vorbereitung auf staatliche Prüfungen aufnehmen. Der Regierungsrat regelt die Voraussetzungen und die
 Entschädigung.
+15
+
+126.1
 § 57*
 
 …
@@ -846,7 +841,11 @@ Teilrevision vom 8. November 2000
 1
 Alle am 31. Juli 2001 bestehenden Dienstverhältnisse der Beamten und
 Beamtinnen, ausgenommen die vom Volk oder vom Kantonsrat gewählten, werden am 1. August 2001 in Anstellungsverhältnisse nach diesem Gesetz überführt. Das Dienstverhältnis der davon betroffenen Staatsbediensteten richtet sich ab diesem Zeitpunkt nach den für die Angestellten geltenden Vorschriften.
-
+2
+Das Dienstverhältnis von Beamten oder Beamtinnen, welche gestützt auf
+die vor dem 1. August 2001 geltenden Gesetzesvorschriften für die Amtsdauer 2001-2005 provisorisch wiedergewählt worden sind, wird am 1. August 2001 in ein Anstellungsverhältnis mit Probezeit überführt. Die Probezeit beginnt am 1. August 2001 und dauert mindestens drei Monate. Die
+Anstellungsbehörde kann diese im Sinne von § 18bis um drei Monate verlängern. Die Kündigung des Anstellungsverhältnisses richtet sich nach
+§18bis Absatz 4 dieses Gesetzes. § 28 dieses Gesetzes bleibt vorbehalten.
 1)
 2)
 
@@ -856,12 +855,6 @@ GS 75, 337; 80, 102; 82, 138; 85, 138.
 GS 64, 484; 77, 61.
 
 126.1
-2
-
-Das Dienstverhältnis von Beamten oder Beamtinnen, welche gestützt auf
-die vor dem 1. August 2001 geltenden Gesetzesvorschriften für die Amtsdauer 2001-2005 provisorisch wiedergewählt worden sind, wird am 1. August 2001 in ein Anstellungsverhältnis mit Probezeit überführt. Die Probezeit beginnt am 1. August 2001 und dauert mindestens drei Monate. Die
-Anstellungsbehörde kann diese im Sinne von § 18bis um drei Monate verlängern. Die Kündigung des Anstellungsverhältnisses richtet sich nach
-§18bis Absatz 4 dieses Gesetzes. § 28 dieses Gesetzes bleibt vorbehalten.
 § 65
 
 Anrechnung der Dauer der Befristung laufender befristeter Anstellungsverhältnisse
@@ -1223,6 +1216,7 @@ abis)
 24.01.2012
 03.07.2013
 18.03.2014
+08.12.2015
 
 01.09.2011
 01.09.2011
@@ -1231,6 +1225,7 @@ abis)
 01.08.2012
 01.01.2014
 01.07.2014
+01.01.2016
 
 § 26 Abs. 1
 § 26bis
@@ -1239,6 +1234,7 @@ abis)
 § 3 Abs. 1
 § 47 Abs. 3
 § 43 Abs. 1
+§ 45 Abs. 5
 
 Änderung
 totalrevidiert
@@ -1286,6 +1282,7 @@ aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 
 GS 9, 2011
 GS 9, 2011
@@ -1295,6 +1292,7 @@ GS 9, 2011
 GS 2012, 5
 GS 2013, 29
 GS 2014, 12
+GS 2015, 58
 
 19
 
@@ -1534,6 +1532,7 @@ Element
 § 45
 § 45 Abs. 4
 § 45 Abs. 5
+§ 45 Abs. 5
 § 45bis
 § 45bis Abs. 3
 § 45bis Abs. 4
@@ -1578,6 +1577,7 @@ Beschluss
 21.02.2001
 31.01.2007
 31.01.2007
+08.12.2015
 21.02.2001
 23.06.2004
 19.06.2002
@@ -1622,6 +1622,7 @@ Inkrafttreten
 01.01.2003
 25.05.2007
 25.05.2007
+01.01.2016
 01.08.2001
 01.08.2005
 01.07.2002
@@ -1666,6 +1667,7 @@ totalrevidiert
 totalrevidiert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -1697,6 +1699,7 @@ aufgehoben
 
 GS Fundstelle
 GS 2014, 12
+GS 2015, 58
 GS 2013, 29
 -
 
