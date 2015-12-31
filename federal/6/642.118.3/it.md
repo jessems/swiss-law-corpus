@@ -5,69 +5,45 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/471"
 title: "Ordinanza del DFF del 3 ottobre 2000 sulla deduzione di spese professionali particolari di espatriati ai fini dell'imposta federale diretta (Ordinanza concernente gli espatriati, Oespa)"
 short: "Oespa"
 lang: "it"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/471/20010101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-471-20010101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/471/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-471-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+Ordinanza del DFF
+
 642.118.3
 
-Ordinanza
-
-sulla deduzione di spese professionali particolari di impiegati
-con funzione dirigenziale e di specialisti attivi temporaneamente
-in Svizzera ai fini dell’imposta federale diretta
+sulla deduzione di spese professionali particolari di espatriati ai fini
+dell’imposta federale diretta1
 (Ordinanza concernente gli espatriati, Oespa)
-del 3 ottobre 2000 (Stato 12 dicembre 2000)
+del 3 ottobre 2000 (Stato 1° gennaio 2016)
 
-Il Dipartimento federale delle finanze,
-visto l’articolo 26 della legge federale del 14 dicembre 19901 sull’imposta federale
+Il Dipartimento federale delle finanze (DFF),
+visto l’articolo 26 della legge federale del 14 dicembre 19902 sull’imposta federale
 diretta (LIFD);
-visto l’articolo 1 lettera a dell’ordinanza del 18 dicembre 19912 su deleghe di competenza al Dipartimento delle finanze per quanto concerne l’imposta federale diretta,
+visto l’articolo 1 lettera a dell’ordinanza del 18 dicembre 19913 su deleghe di competenza al Dipartimento delle finanze per quanto concerne l’imposta federale diretta,
 ordina:
 
-Art. 1
+Art. 14
 
-Campo d’applicazione
+Principio
 
-1 La presente ordinanza è applicabile alle seguenti persone (espatriati):
+1 Gli impiegati con funzione dirigenziale e gli specialisti con particolari qualifiche
 
-a.
+professionali, distaccati temporaneamente in Svizzera dal loro datore di lavoro
+straniero (espatriati), possono dedurre ai fini dell’imposta federale diretta le spese
+professionali particolari, in aggiunta alle spese professionali secondo l’ordinanza del
+10 febbraio 19935 sulle spese professionali. Queste spese professionali particolari
+sono considerate come altre spese professionali ai sensi dell’articolo 26 capoverso 1
+lettera c LIFD.
+2 Un’attività lucrativa è considerata temporanea se è esercitata per un periodo di
 
-impiegati con funzione dirigenziale distaccati temporaneamente in Svizzera
-dal loro datore di lavoro straniero;
+cinque anni al massimo.
+3 Il diritto alla deduzione delle spese professionali particolari si estingue in ogni caso
 
-b.
-
-specialisti di ogni genere che svolgono in Svizzera un compito temporaneo.
-Per specialisti si intendono lavoratori che, grazie alle loro particolari qualifiche professionali, sono usualmente impiegati in campo internazionale, nonché persone che nello Stato di domicilio esercitano un’attività indipendente
-e sono attivi in Svizzera come salariati al fine di svolgere un compito concreto temporaneo.
-
-2 L’esercizio di un’attività lucrativa provvisoria o temporanea può provocare, ri-
-
-spetto alle normali attività dipendenti, spese professionali supplementari ai sensi
-dell’articolo 26 LIFD, che nel confronto con le spese professionali di carattere generale disciplinate nell’ordinanza del 10 febbraio 19933 sulla deduzione delle spese
-professionali delle persone esercitanti un’attività lucrativa dipendente ai fini dell’imposta federale diretta sono qualificate come spese professionali particolari.
-3 Un’attività lucrativa è considerata provvisoria o temporanea se è esercitata per un
-
-periodo di cinque anni al massimo. Il diritto alla subordinazione alla presente ordinanza si estingue in ogni caso quando l’attività lucrativa temporanea viene sostituita
-da un’attività permanente.
-
-RU 2000 2792
-1
-RS 642.11
-2
-RS 642.118
-3
-RS 642.118.1
-
-1
-
-642.118.3
-
+quando l’attività lucrativa temporanea viene sostituita da un’attività permanente.
 Art. 2
-
-Imposte
 
 Spese professionali particolari
 
@@ -75,34 +51,57 @@ Spese professionali particolari
 
 a.
 
-le spese correnti di viaggio tra il domicilio all’estero e la Svizzera;
+le spese necessarie per i viaggi tra il domicilio all’estero e la Svizzera; e
 
 b.
 
-le spese necessarie per l’alloggio in Svizzera;
+le adeguate spese di abitazione in Svizzera in caso di mantenimento di
+un’abitazione permanente all’estero per uso proprio.6
 
-c.
+RU 2000 2792
+1
+Nuovo testo giusta il n. I dell’O del DFF del 9 gen. 2015, in vigore dal 1° gen. 2016
+(RU 2015 311).
+2
+RS 642.11
+3
+RS 642.118
+4
+Nuovo testo giusta il n. I dell’O del DFF del 9 gen. 2015, in vigore dal 1° gen. 2016
+(RU 2015 311).
+5
+RS 642.118.1
+6
+Nuovo testo giusta il n. I dell’O del DFF del 9 gen. 2015, in vigore dal 1° gen. 2016
+(RU 2015 311).
 
-le adeguate spese di abitazione in Svizzera qualora sia comprovato il mantenimento di un’abitazione permanente all’estero.
+1
+
+642.118.3
+
+Imposte
 
 2 Sono considerate spese professionali particolari di espatriati domiciliati in Svizzera:
 
 a.
 
-le spese di trasloco in Svizzera e di ritorno nello Stato di domicilio precedente nonché le spese di viaggio di andata e ritorno dell’espatriato e della
-sua famiglia all’inizio e al termine del rapporto di lavoro;
+le spese necessarie di trasloco in Svizzera e di ritorno nello Stato di domicilio precedente nonché le spese di viaggio di andata e ritorno dell’espatriato e
+della sua famiglia all’inizio e al termine del rapporto di lavoro;
 
 b.
 
-le adeguate spese di abitazione in Svizzera qualora sia comprovato il mantenimento di un’abitazione permanente all’estero;
+le adeguate spese di abitazione in Svizzera in caso di mantenimento di
+un’abitazione permanente all’estero per uso proprio;
 
 c.
 
-le spese ordinarie per la frequentazione da parte dei figli minorenni di una
-scuola privata in lingua straniera, sempre che le scuole pubbliche non offrano un insegnamento adeguato.
+le spese per la frequentazione da parte dei figli minorenni di lingua straniera
+di una scuola privata in lingua straniera, sempre che le scuole pubbliche non
+offrano un insegnamento nella loro lingua.7
 
-3 La deduzione delle spese professionali particolari di cui ai capoversi 1 e 2 è ammessa se queste sono pagate dall’espatriato stesso e il datore di lavoro:
+3 La deduzione delle spese professionali particolari di cui ai capoversi 1 e 2 è am-
 
+messa se queste sono pagate dall’espatriato stesso e il datore di lavoro:
 a.
 
 non le rimborsa;
@@ -112,8 +111,9 @@ b.
 le rimborsa sotto forma di indennità forfettaria. Tale indennità va cumulata
 al salario lordo imponibile.
 
-4 Non è ammessa alcuna deduzione di spese professionali particolari ai sensi dei capoversi 1 e 2 se queste:
+4 Non è ammessa alcuna deduzione di spese professionali particolari ai sensi dei ca-
 
+poversi 1 e 2 se queste:
 a.
 
 sono pagate direttamente dal datore di lavoro;
@@ -123,16 +123,14 @@ b.
 pur essendo pagate dall’espatriato stesso sono in seguito effettivamente rimborsate dal datore di lavoro dietro presentazione dei giustificativi.
 
 5 La rifusione di spese professionali particolari da parte del datore di lavoro deve
-essere attestata nel certificato di salario.
 
+essere attestata nel certificato di salario.
 Art. 3
 
 Spese non deducibili
 
 Per spese professionali non deducibili si intendono segnatamente:
 a.
-
-2
 
 le spese per il mantenimento dell’abitazione permanente all’estero;
 
@@ -149,44 +147,56 @@ d.
 
 le spese per la consulenza giuridica e fiscale.
 
-Ordinanza concernente gli espatriati
-
-Art. 4
-
-642.118.3
+Art. 48
 
 Deduzione delle spese professionali particolari
 
-1 Le spese professionali particolari di cui all’articolo 2 possono essere dedotte in
+1 Qualora
 
-aggiunta alle spese ordinarie secondo l’ordinanza del 10 febbraio 19934 sulla deduzione delle spese professionali delle persone esercitanti un’attività lucrativa dipendente ai fini dell’imposta federale diretta.
-2 Possono essere dedotti come spese professionali particolari di cui all’articolo 2
+sussista un diritto alla deduzione delle spese per l’alloggio secondo
+l’articolo 2 capoverso 1 lettera b o capoverso 2 lettera b, in luogo dei costi secondo
+l’articolo 2 capoverso 1 o capoverso 2 lettere a e b può essere dedotto un importo
+forfettario mensile di 1500 franchi.
 
-capoverso 1 o capoverso 2 lettere a e b:
-a.
+7
+8
 
-un importo forfettario mensile di 1500 franchi; oppure
+2
 
-b.
+Nuovo testo giusta il n. I dell’O del DFF del 9 gen. 2015, in vigore dal 1° gen. 2016
+(RU 2015 311).
+Nuovo testo giusta il n. I dell’O del DFF del 9 gen. 2015, in vigore dal 1° gen. 2016
+(RU 2015 311).
 
-le spese effettive, per quanto esaustivamente comprovate.
+O concernente gli espatriati
 
-3 In ogni caso, le spese per la frequentazione di una scuola secondo l’articolo 2 capoverso 2 lettera c possono essere dedotte soltanto se comprovate.
-4 Nella procedura d’imposizione alla fonte il datore di lavoro riduce della deduzione
+642.118.3
 
-forfettaria secondo il capoverso 2 lettera a il salario lordo determinante per il calcolo
-dell’imposta. La deduzione di spese effettive più elevate nonché delle spese per la
-frequentazione di una scuola possono essere fatte valere dall’espatriato stesso nell’ambito dell’applicazione dell’articolo 90 capoverso 2 o 137 LIFD, per quanto
-esaustivamente comprovate.
+2 Nella procedura d’imposizione alla fonte il datore di lavoro riduce della deduzione
+
+forfettaria secondo il capoverso 1 il salario lordo determinante per il calcolo
+dell’imposta. La deduzione di spese effettive più elevate può essere fatta valere
+dall’espatriato nell’ambito dell’applicazione dell’articolo 90 capoverso 2 o dell’articolo 137 LIFD.
+Art. 4a9
+
+Disposizione transitoria della modifica del 9 gennaio 2015
+
+Le persone che al momento dell’entrata in vigore della modifica del 9 gennaio 2015
+sono considerate espatriate ai sensi dell’articolo 1 capoverso 1 secondo la versione
+del 3 ottobre 200010, conservano questo statuto fino alla fine dell’attività lucrativa
+provvisoria.
 Art. 5
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-4
+9
+10
 
-RS 642.118.1
+Introdotto dal n. I dal n. I dell’O del DFF del 9 gen. 2015, in vigore dal 1° gen. 2016
+(RU 2015 311).
+RU 2000 2792
 
 3
 
