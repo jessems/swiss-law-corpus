@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.14"
 title: "Weisungen zur Organisation der Sekundarstufe I"
 lang: "de"
-version: "2012-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/411.14/versions/735/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/411.14/versions/991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2663"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisungen<br>zur Organisation der Sekundarstufe I
 
-vom 19.06.2012 (Stand 01.08.2012)
+vom 19.06.2012 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -51,7 +51,7 @@ erlässt:
 
 ###### Art. 3 Grundsatz
 
-<sup>1</sup> Die Sekundarstufe I kann im kooperativen, im integrierten oder im separativen Modell geführt werden[^2]. Das Departement Bildung kann andere Organisationsmodelle bewilligen[^3].
+<sup>1</sup> Die Sekundarstufe I kann im kooperativen, im integrierten oder im separativen Modell geführt werden[^2]. Das Departement Bildung und Kultur kann andere Organisationsmodelle bewilligen[^3]. \*
 
 ###### Art. 4 Das separative Modell
 
@@ -81,13 +81,13 @@ erlässt:
 
 <sup>1</sup> Das gewählte Modell der Sekundarschule gewährleistet eine verlässliche Schulorganisation.
 
-<sup>2</sup> Der Wechsel des Organisationsmodells setzt die Genehmigung durch das Departement Bildung voraus. Dabei können Auflagen gemacht werden.
+<sup>2</sup> Der Wechsel des Organisationsmodells setzt die Genehmigung durch das Departement Bildung und Kultur voraus. Dabei können Auflagen gemacht werden. \*
 
 <sup>3</sup> Die Führung des separativen oder kooperativen Modells setzt mindestens 40 Lernende pro Jahrgang voraus. Die Stammklasseneinteilung erfolgt nach festgelegten Leistungskriterien und nicht nach Quoten.
 
 <sup>4</sup> Die Bandbreite der pro Lernende resp. Lernenden eingesetzten personellen Ressourcen (ohne Schulische Heilpädagogik) liegt in allen Organisationsmodellen zwischen den Richtwerten von 7.5 und 9.5 Stellenprozenten.
 
-<sup>5</sup> Das Departement Bildung überprüft periodisch den Leistungsstand der Lernenden und erhebt die Schul- und Berufslaufbahn der Lernenden im Anschluss an die Volksschule.
+<sup>5</sup> Das Departement Bildung und Kultur überprüft periodisch den Leistungsstand der Lernenden und erhebt die Schul- und Berufslaufbahn der Lernenden im Anschluss an die Volksschule. \*
 
 ###### Art. 8 Inkrafttreten
 
@@ -100,12 +100,18 @@ Lf. Nr. / Abl. 1226 / 2012, S. 799
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 19.06.2012 | 01.08.2012 | Erlass | Erstfassung | 1226 / 2012, S. 799 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 7 Abs. 5 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 19.06.2012 | 01.08.2012 | Erstfassung | 1226 / 2012, S. 799 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 7 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: Schulverordnung (bGS 411.1)
 [^2]: Art. 6 Abs. 2 Schulverordnung
