@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "3"
 title: "Kantonale Bürgerrechtsverordnung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/54895/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/54896/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10324"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 3
 Verordnung
 zum Bürgerrechtsgesetz
 (kBüV)
-vom 9. Mai 1995 (Stand 1. August 2008)
+vom 9. Mai 1995 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 6 Absatz 3, 11 Absatz 2, 27 Absatz 3, 33 und 36 des Bürgerrechtsgesetzes vom 21. November 19941 sowie auf § 148 des Stimmrechtsgesetzes vom 25. Oktober 19882,
@@ -28,12 +28,6 @@ Zuständigkeit
 Sofern das Bürgerrechtsgesetz oder diese Verordnung und die rechtsetzenden Erlasse
 der Gemeinde nichts anderes regeln, ist die für das Bürgerrechtswesen zuständige Stelle
 der Gemeinde der Gemeinderat.
-1
-
-§ 2
-
-Gesuchsunterlagen
-Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind der Familienausweis oder der Personenstandsausweis, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen. *
 1
 
 1
@@ -51,12 +45,20 @@ G 1995 147
 
 Nr. 3
 
+§ 2
+
+Gesuchsunterlagen
+Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind die erforderlichen Auszüge aus dem Schweizerischen Personenstandsregister, ein Auszug aus dem
+eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen. Ausländische Personen haben sich zu diesem Zweck vor der Gesuchseinreichung beim zuständigen Zivilstandsamt in das Schweizerische Personenstandsregister aufnehmen zu lassen. *
+1
+
 2
 
 Für Gesuchsteller und Gesuchstellerinnen der gleichen Familie genügt ein einziger Familienausweis. *
 3
 
-Die Gemeinde kann die Unterlagen auch selber einfordern. Sie verrechnet den Gesuchstellenden die dadurch entstehenden Kosten. *
+Die Gemeinde kann die Gesuchsunterlagen, mit Ausnahme der Auszüge aus dem
+Schweizerischen Personenstandsregister, auch selber einfordern. Sie stellt den Gesuchstellenden die dadurch entstehenden Kosten in Rechnung. *
 
 § 3*
 
@@ -84,6 +86,15 @@ sind darauf hinzuweisen, dass die Einbürgerung erst rechtsgültig wird, wenn di
 
 Der Entscheid über die Zusicherung des Gemeindebürgerrechts ist dem Justiz- und Sicherheitsdepartement mit allen Gesuchsunterlagen zuzustellen.
 
+3
+
+Departementsbezeichnung in den §§ 4 und 21 gemäss Änderung des Organisationsgesetzes vom
+17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+
+Nr. 3
+
+3
+
 1.2 Mitteilungen
 § 5*
 
@@ -101,18 +112,6 @@ Bei ausländischen Gesuchstellerinnen und Gesuchstellern macht das Justiz- und S
 Mitteilung an den Sektionschef
 Die Heimatgemeinde meldet Bürgerrechtsveränderungen dem Sektionschef, wenn Personen im dienstpflichtigen Alter betroffen sind.
 1
-
-3
-
-4
-
-Departementsbezeichnung in den §§ 4 und 21 gemäss Änderung des Organisationsgesetzes vom
-17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-SRL Nr. 201
-
-Nr. 3
-
-3
 
 § 7*
 
@@ -145,6 +144,14 @@ mit dem Einbürgerungsentscheid auch den Verlust der betreffenden luzernischen B
 Der Gemeinderat entscheidet über das Einbürgerungsgesuch auch dann, wenn eine Erklärung gemäss Absatz 2 unterbleibt oder wenn diese ungenügend ist. Gleichzeitig stellt
 er fest, welche luzernischen Bürgerrechte mit der Einbürgerung entfallen sind. *
 
+4
+
+SRL Nr. 201
+
+4
+
+Nr. 3
+
 § 10
 
 Rechtswirksamkeit der Einbürgerung
@@ -165,11 +172,6 @@ wurde, über den Verbleib und den Verlust der luzernischen Gemeindebürgerrechte
 
 Haben die in einem andern Kanton eingebürgerten Kantonsbürger oder Kantonsbürgerinnen nebst dem erworbenen Kantonsbürgerrecht kein weiteres ausserkantonales, mindestens aber zwei luzernische Bürgerrechte, fordert die Behörde sie gemäss Absatz 1
 auf, binnen 30 Tagen zu erklären, welches luzernische Gemeindebürgerrecht sie beibehalten wollen.
-
-4
-
-Nr. 3
-
 3
 
 Widersprechen die vorliegenden Bestimmungen des kantonalen Rechts denjenigen des
@@ -200,6 +202,10 @@ Einbürgerungskantons, so hat sich der Gemeinderat gemäss Absatz 1 mit der zust
 
 …
 
+Nr. 3
+
+5
+
 2 Korporationsbürgerrecht
 § 18
 
@@ -221,10 +227,6 @@ des Vermögens auszugehen.
 
 Die mit dem Korporationsbürgerrecht verbundenen ideellen Werte sind zusätzlich zu
 berücksichtigen.
-
-Nr. 3
-
-5
 
 § 19
 
@@ -256,6 +258,10 @@ die Eigentümerinnen und Eigentümer der berechtigten Grundstücke.
 Es kann weitere Angaben enthalten, soweit sie für die Stimmberechtigung von Bedeutung sind (§ 7 Stimmrechtsgesetz).
 1
 
+6
+
+Nr. 3
+
 3 Gebühren
 § 21
 1
@@ -276,9 +282,9 @@ Die Verordnung tritt am 1. Juni 1995 in Kraft. Sie ist zu veröffentlichen.
 SRL Nr. 687 (G 2010 296)
 SRL Nr. 681
 
-6
-
 Nr. 3
+
+7
 
 Änderungstabelle - nach Paragraf
 Element
@@ -286,7 +292,9 @@ Erlass
 Ingress
 §1
 § 2 Abs. 1
+§ 2 Abs. 1
 § 2 Abs. 2
+§ 2 Abs. 3
 § 2 Abs. 3
 §3
 §5
@@ -313,8 +321,10 @@ Beschlussdatum
 19.12.2006
 11.12.2007
 19.12.2006
+22.09.2015
 19.12.2006
 11.12.2007
+22.09.2015
 11.12.2007
 19.12.2006
 11.12.2007
@@ -340,8 +350,10 @@ Inkrafttreten
 01.01.2007
 01.01.2008
 01.01.2007
+01.01.2016
 01.01.2007
 01.01.2008
+01.01.2016
 01.01.2008
 01.01.2007
 01.01.2008
@@ -373,6 +385,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -394,8 +408,10 @@ G 1995 147
 G 2006 466
 G 2007 445
 G 2006 466
+G 2015 233
 G 2006 466
 G 2007 445
+G 2015 233
 G 2007 445
 G 2006 466
 G 2007 445
@@ -416,9 +432,9 @@ G 2006 466
 G 2006 466
 G 2006 466
 
-Nr. 3
+8
 
-7
+Nr. 3
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -447,6 +463,8 @@ Beschlussdatum
 19.08.2008
 19.08.2008
 19.08.2008
+22.09.2015
+22.09.2015
 
 Inkrafttreten
 01.06.1995
@@ -474,6 +492,8 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -501,6 +521,8 @@ Titel 1.4
 § 9 Abs. 4
 § 11 Abs. 1
 § 11 Abs. 3
+§ 2 Abs. 1
+§ 2 Abs. 3
 
 Änderung
 Erstfassung
@@ -518,6 +540,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -555,3 +579,5 @@ G 2008 356
 G 2008 356
 G 2008 356
 G 2008 356
+G 2015 233
+G 2015 233
