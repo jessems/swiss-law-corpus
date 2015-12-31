@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.500"
 title: "Gesetz über die Finanzierung der Sonderlasten"
 lang: "de"
-version: "2005-12-31"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.500/versions/653/show_as_json"
+version: "2016-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.500/versions/2156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1068"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Finanzierung der Sonderlasten
 
 (G Sonderlasten)
 
-Vom 16.08.2005 (Stand 31.12.2005)
+Vom 16.08.2005 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -56,7 +56,8 @@ beschliesst:
 - d) die zusätzlichen Erträge als Folge einer längerfristigen Änderung der Gewinnausschüttung bei Beteiligungen des Kantons,
 - e) ein weiterer durch Gesetz festgelegter ordentlicher Ertrag,
 - f) die Mittel, die der Grosse Rat mit dem Budget oder dem Jahresbericht der Spezialfinanzierung zuweist,
-- g) der Finanzertrag aus der Verpflichtung gegenüber der Spezialfinanzierung.
+- g) \* der Finanzertrag aus der Verpflichtung gegenüber der Spezialfinanzierung,
+- h) \* die Heimfallverzichtsentschädigungen bei Neukonzessionierungen von Wasserkraftwerken.
 
 ###### § 5 Erträge der Schweizerischen Nationalbank
 
@@ -100,12 +101,16 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 16.08.2005 | 31.12.2005 | Erlass | Erstfassung | 2005 S. 626 |
+| 30.06.2015 | 01.01.2016 | § 4 Abs. 1, lit. g) | geändert | 2015/6-09 |
+| 30.06.2015 | 01.01.2016 | § 4 Abs. 1, lit. h) | eingefügt | 2015/6-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.08.2005 | 31.12.2005 | Erstfassung | 2005 S. 626 |
+| § 4 Abs. 1, lit. g) | 30.06.2015 | 01.01.2016 | geändert | 2015/6-09 |
+| § 4 Abs. 1, lit. h) | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-09 |
 
 [^1]: SAR 413.310
 [^2]: RRB vom 23. November 2005 (AGS 2005 S. 629)
