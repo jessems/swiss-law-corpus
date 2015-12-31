@@ -4,8 +4,8 @@ sr: "831.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/576"
 title: "Ordonnance 15 du 15 octobre 2014 sur les adaptations à l'évolution des salaires et des prix dans le régime de l'AVS, de l'AI et des APG"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/576/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-576-20150101-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/576/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-576-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance 15
 sur les adaptations à l’évolution des salaires et des prix
 dans le régime de l’AVS, de l’AI et des APG
-du 15 octobre 2014 (Etat le 1er janvier 2015)
+du 15 octobre 2014 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 9bis, 10, al. 1, et 33ter de la loi fédérale du 20 décembre 1946
@@ -145,12 +145,12 @@ Niveau de l’indice
 Le montant maximum de l’allocation totale est inchangé et correspond à un indice
 de 2218 points de l’indice des salaires établi par l’Office fédéral de la statistique
 (juin 1939 = 100).
-Art. 9
+Art. 94
 
 Cotisation minimale
 
 La cotisation minimale des assurés n’exerçant aucune activité lucrative, prévue à
-l’art. 27, al. 2, LAPG, est inchangée et s’élève à 23 francs par an.
+l’art. 27, al. 2, LAPG, s’élève à 21 francs par an.
 
 Section 4
 
@@ -161,17 +161,23 @@ Art. 10
 Abrogation d’un autre acte
 
 L’ordonnance 13 du 21 septembre 2012 sur les adaptations à l’évolution des salaires
-et des prix dans le régime de l’AVS, de l’AI et des APG4 est abrogée.
+et des prix dans le régime de l’AVS, de l’AI et des APG5 est abrogée.
 Art. 11
 
 Entrée en vigueur et durée de validité
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2015.
-2 L’art. 9 a effet jusqu’au 31 décembre 2015.
+2 L’art. 9 a effet jusqu’au 31 décembre 2020.6
 
 4
+5
+6
 
+Nouvelle teneur selon le ch. II de l’O du 2 sept. 2015, en vigueur du 1er janv. 2016 au
+31 déc. 2020 (RO 2015 3079).
 [RO 2012 6333]
+Nouvelle teneur selon le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 3079).
 
 3
 
