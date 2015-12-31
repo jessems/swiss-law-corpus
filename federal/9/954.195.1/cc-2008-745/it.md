@@ -5,1985 +5,942 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/745"
 title: "Ordinanza commissionale del 21 agosto 2008 sulle offerte pubbliche di acquisto (Ordinanza commissionale OPA, O-COPA)"
 short: "O-COPA"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-745-20130501-it-pdf-a.pdf"
-format: "pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2008-745-20160101-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza commissionale
-sulle offerte pubbliche di acquisto
-
 954.195.1
+
+Ordinanza commissionale <br>sulle offerte pubbliche di acquisto
 
 (Ordinanza commissionale OPA, O-COPA)
-del 21 agosto 2008 (Stato 1° maggio 2013)
-Approvata il 24 settembre 2008 dalla Commissione federale delle banche1
+
+del 21 agosto 2008 (Stato 1° gennaio 2016)
+
+Approvata il 24 settembre 2008 dalla Commissione federale delle banche[^1]
 
 La Commissione delle offerte pubbliche di acquisto (Commissione),
-visti gli articoli 23, 28, 29 capoverso 3, 30 capoverso 2, 31 capoversi 3 e 5, 32
-capoverso 2 e 33a della legge del 24 marzo 19952 sulle borse (LBVM),
+
+visti gli articoli 126, 131, 132 capoverso 3, 133 capoverso 2, 134 capoversi 3 e 5, 136 capoverso 1 e 138 della legge del 19 giugno 2015[^2] sull’infrastruttura finanziaria (LInFi),[^3]
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Scopo
-(art. 1 e 28 lett. c LBVM)
+###### Art. 1 Scopo (art. 1 e 131 lett. c LInFi)[^4]
 
 L’ordinanza ha per scopo di assicurare la lealtà e la trasparenza delle offerte pubbliche di acquisto nonché la parità di trattamento degli investitori.
-Art. 2
 
-Definizioni
-(art. 2 lett. a ed e LBVM)
+###### Art. 2[^5] Definizioni (art. 2 lett. b, c e i LInFi)
 
 Ai sensi della presente ordinanza si intendono per:
-a.
 
-titoli di partecipazione: azioni, buoni di partecipazione e buoni di godimento;
+- a. *titoli di partecipazione:* azioni, buoni di partecipazione e buoni di godimento;
+- b. *derivati su titoli di partecipazione:* derivati su titoli di partecipazione ai sensi dell’articolo 15 dell’ordinanza FINMA del 3 dicembre 2015[^6] sull’infrastruttura del mercato finanziario (OInFi-FINMA).
 
-b.
+###### Art. 3 Compito (art. 126 cpv. 3, 136 cpv. 1 e 138 cpv. 1 LInFi)[^7]
 
-strumenti finanziari: strumenti finanziari ai sensi dell’articolo 15
-dell’ordinanza dell’Autorità federale di vigilanza sui mercati finanziari del
-25 ottobre 20083 sulle borse e il commercio di valori mobiliari (OBVMFINMA).
+<sup>1</sup> La Commissione sorveglia di volta in volta l’osservanza delle disposizioni applicabili alle offerte pubbliche di acquisto (offerte).
 
-Art. 3
+<sup>2</sup> Le sue deliberazioni hanno la forma di decisione.
 
-Compito
-(art. 23 cpv. 3, 32 cpv. 2 e 33a cpv. 1 LBVM)
+###### Art. 4 Deroghe (art. 131 LInFi)[^8]
 
-1 La Commissione sorveglia di volta in volta l’osservanza delle disposizioni appli-
+<sup>1</sup> La Commissione può, d’ufficio o su domanda, autorizzare deroghe a talune disposizioni della presente ordinanza, sempre che interessi preponderanti lo giustifichino.
 
-cabili alle offerte pubbliche di acquisto (offerte).
-2 Le sue deliberazioni hanno la forma di decisione.
+<sup>2</sup>
 
-RU 2008 5277
-1
-Ora: Autorità federale di vigilanza sui mercati finanziari.
-2
-RS 954.1
-3
-RS 954.193
+In particolare può esonerare l’offerente dall’osservanza di singole disposizioni sulle offerte pubbliche di acquisto, se la sua offerta riguarda propri titoli di partecipazione e se:
 
-1
+- a. la parità di trattamento, la trasparenza, la lealtà e la buona fede sono assicurate; e
+- b. non esistono sospetti di un’elusione della LInFi o di altre disposizioni legali.[^9]
 
-954.195.1
-Art. 4
+# Capitolo 2: Annuncio preliminare dell’offerta
 
-Borse e commercio di valori mobiliari
+###### Art. 5 Principio e contenuto (art. 131 lett. a LInFi)[^10]
 
-Deroghe
-(art. 28 LBVM)
+<sup>1</sup> L’offerente può annunciare un’offerta prima della pubblicazione del prospetto dell’offerta.
 
-1 La Commissione può, d’ufficio o su domanda, autorizzare deroghe a talune dispo-
+<sup>2</sup>
 
-sizioni della presente ordinanza, sempre che interessi preponderanti lo giustifichino.
-2 In particolare può esonerare l’offerente dall’osservanza di singole disposizioni
+L’annuncio preliminare contiene le seguenti indicazioni:
 
-sulle offerte pubbliche di acquisto, se la sua offerta riguarda propri titoli di partecipazione e se:
-a.
+- a. la ragione sociale e la sede dell’offerente;
+- b. la ragione sociale e la sede della società bersaglio[^11];
+- c.[^12] i titoli di partecipazione e i derivati su titoli di partecipazione oggetto dell’offerta;
+- d. il prezzo dell’offerta;
+- e. i termini per la pubblicazione dell’offerta e la durata dell’offerta;
+- f. le eventuali condizioni cui è subordinata l’offerta.
 
-la parità di trattamento, la trasparenza, la lealtà e la buona fede sono assicurate; e
+###### Art. 6[^13] Lingue (art. 131 lett. a e b LInFi)[^14]
 
-b.
+<sup>1</sup> L’annuncio preliminare deve essere redatto in lingua tedesca e francese.
 
-non esistono sospetti di un’elusione della LBVM o di altre disposizioni legali.
+<sup>2</sup> Se l’annuncio preliminare è pubblicato o fatto circolare tra gli investitori in un’altra lingua, questa versione deve corrispondere al testo in lingua tedesca e francese e anche tutti gli altri documenti dell’offerta devono essere redatti in questa lingua. I documenti dell’offerta in quest’altra lingua devono essere pubblicati contemporaneamente.[^15]
 
-Capitolo 2: Annuncio preliminare dell’offerta
-Art. 5
+<sup>3</sup> L’offerente è responsabile della corrispondenza tra le varie versioni linguistiche.
 
-Principio e contenuto
-(art. 28 lett. a LBVM)
+###### Art. 6a e 6b[^16]
 
-1 L’offerente
+###### Art. 7[^17] Pubblicazione (art. 131 lett. a e b LInFi)
 
-può annunciare un’offerta prima della pubblicazione del prospetto
+<sup>1</sup>
 
-dell’offerta.
-2 L’annuncio preliminare contiene le seguenti indicazioni:
+L’offerente pubblica l’annuncio preliminare:
 
-a.
+- a. rendendolo accessibile sul suo sito Internet o su un sito Internet dedicato all’offerta pubblica;
+- b. trasmettendolo ai principali media svizzeri, alle principali agenzie di stampa attive in Svizzera nonché ai principali media elettronici che diffondono informazioni borsistiche (fornitori di informazioni); e
+- c. trasmettendolo alla Commissione.
 
-la ragione sociale e la sede dell’offerente;
+<sup>2</sup> L’annuncio preliminare deve essere pubblicato almeno 90 minuti prima dell’inizio o dopo la fine delle negoziazioni della borsa presso la quale sono quotati i titoli di partecipazione della società bersaglio.
 
-b.
+<sup>3</sup> I destinatari dell’offerta devono poter accedere all’annuncio preliminare sul sito Internet dell’offerente o su un sito Internet dedicato all’offerta pubblica fino all’esecuzione dell’offerta.
 
-la ragione sociale e la sede della società mirata;
+<sup>4</sup> La Commissione riproduce l’annuncio preliminare sul suo sito Internet.
 
-c.
+<sup>5</sup> Unitamente all’annuncio preliminare bisogna comunicare alla Commissione il nome del rappresentante della società in Svizzera.
 
-i titoli di partecipazione e gli strumenti finanziari oggetto dell’offerta;
+<sup>6</sup> Sono fatte salve le disposizioni sulla pubblicità *ad hoc*.
 
-d.
+###### Art. 8[^18] Effetti (art. 131 lett. a LInFi)
 
-il prezzo dell’offerta;
+<sup>1</sup> Entro le sei settimane che seguono l’annuncio preliminare, l’offerente deve pubblicare un prospetto dell’offerta che soddisfi le condizioni di tale annuncio. Sempre che interessi preponderanti lo giustifichino, la Commissione può prorogare questo termine, segnatamente quando l’offerente deve ottenere un’autorizzazione da parte di un’autorità, in particolare da un’autorità in materia di concorrenza.
 
-e.
+<sup>2</sup> Il prospetto dell’offerta può essere modificato rispetto all’annuncio preliminare solo se le modifiche sono nel complesso favorevoli ai destinatari (p. es. aumento del prezzo dell’offerta, soppressione di condizioni).
 
-i termini per la pubblicazione dell’offerta e la durata dell’offerta;
+<sup>3</sup>
 
-f.
+Il momento della pubblicazione dell’annuncio preliminare è determinante per:
 
-le eventuali condizioni cui è subordinata l’offerta.
+- a. il calcolo del prezzo minimo (art. 135 cpv. 2 LInFi; art. 9 cpv. 6 della presente ordinanza);
+- b. l’obbligo di dichiarazione delle transazioni (art. 134 LInFi; art. 38–43 della presente ordinanza);
+- c. i provvedimenti di difesa della società bersaglio (art. 132 cpv. 2 e 3 LInFi; art. 35–37 della presente ordinanza);
+- d. l’obbligo dell’offerente di osservare il Best Price Rule (art. 10);
+- e. il calcolo del termine secondo l’articolo 19 capoverso 1 lettera g.;
+- f. l’obbligo di offrire un’alternativa in contanti (art. 9*a*).
 
-Art. 64
+# Capitolo 3: Offerta
 
-Lingue
-(art. 28 lett. a e b LBVM)
+###### Art. 9[^19] Principio della parità di trattamento (art. 127 cpv. 2 e 131 lett. c LInFi)
 
-1 L’annuncio preliminare deve essere redatto in lingua tedesca e francese.
-2 Se l’annuncio preliminare è pubblicato o fatto circolare tra gli investitori in un’altra
+<sup>1</sup> Il principio della parità di trattamento si applica a tutte le categorie di titoli di partecipazione e a tutti i derivati su titoli di partecipazione cui l’offerta si riferisce.
 
-lingua, questa versione deve corrispondere al testo in lingua tedesca e francese e
-anche tutti gli altri documenti dell’offerta devono essere redatti in questa lingua. I
-documenti dell’offerta in quest’altra lingua devono essere pubblicati in forma
-elettronica secondo l’articolo 6a.
-3 L’offerente è responsabile della corrispondenza tra le varie versioni linguistiche.
+<sup>2</sup> L’offerta deve estendersi a tutte le categorie di titoli di partecipazione quotati della società bersaglio. Se l’offerta si estende inoltre a titoli di partecipazione non quotati della società bersaglio o a derivati su titoli di partecipazione, il principio della parità di trattamento si applica anche ad essi.
 
-4
+<sup>3</sup> L’offerente deve badare che sia garantito un adeguato rapporto tra i prezzi offerti per i differenti titoli di partecipazione e derivati su titoli di partecipazione.
 
-2
+<sup>4</sup> L’offerta deve estendersi anche a titoli di partecipazione provenienti da derivati su titoli di partecipazione sino alla fine del termine suppletivo (art. 14 cpv. 5), ma non necessariamente ai derivati su titoli di partecipazione stessi.
 
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+<sup>5</sup> Se l’offerta riguarda titoli di partecipazione il cui acquisto non esigerebbe l’obbligo di sottoporre un’offerta, l’offerente può fissare liberamente il prezzo dell’offerta. Al riguardo deve badare che sia garantito un adeguato rapporto tra i prezzi offerti per i differenti titoli di partecipazione e derivati su titoli di partecipazione. Se non può soddisfare tutte le dichiarazioni di accettazione, l’offerente le deve prendere in considerazione proporzionalmente.
 
-Ordinanza commissionale OPA
+<sup>6</sup> Se riguarda titoli di partecipazione il cui acquisto esigerebbe l’obbligo di sottoporre un’offerta (offerta di cambiamento di controllo), l’offerta deve estendersi a tutti i titoli di partecipazione quotati della società bersaglio. Il prezzo dell’offerta deve essere conforme alle regole sull’offerta obbligatoria, ad eccezione dell’articolo 45 capoverso 2 OInFi-FINMA[^20].
 
-Art. 6a5
+###### Art. 9a[^21] Offerte di permuta volontarie (art. 127 cpv. 2 e 131 lett. c LInFi)[^22]
 
-954.195.1
+<sup>1</sup> Per le offerte volontarie il cui prezzo è costituito interamente o parzialmente da valori mobiliari, l’offerente deve offrire agli azionisti un pagamento integrale in contanti (alternativa in contanti), se tra la pubblicazione dell’offerta e la sua esecuzione acquista, pagandoli in contanti, titoli di partecipazione della società bersaglio.
 
-Pubblicazione elettronica
-(art. 28 lett. a e b LBVM)
+<sup>2</sup> Per le offerte di cambiamento di controllo il cui prezzo è costituito interamente o parzialmente da valori mobiliari, l’offerente deve offrire agli azionisti un’alternativa in contanti, se nei 12 mesi precedenti la pubblicazione dell’offerta ha acquistato, pagandoli in contanti, titoli di partecipazione della società bersaglio che rappresentano il 10 per cento o più del capitale azionario o di partecipazione della società bersaglio.
 
-1 L’annuncio preliminare è diffuso mediante:
+###### Art. 9b[^23] Valore dell’alternativa in contanti (art. 127 cpv. 2 e 131 lett. c LInFi)[^24]
 
-a.
+Per tutte le offerte di permuta i valori mobiliari e l’alternativa in contanti offerti possono avere un valore distinto.
 
-pubblicazione sul sito Internet dell’offerente o su un sito Internet dedicato
-all’offerta pubblica;
+###### Art. 10 Best Price Rule (art. 127 cpv. 2 e 131 lett. c LInFi)[^25]
 
-b.
+<sup>1</sup> Se, dalla pubblicazione dell’offerta fino a sei mesi dopo la scadenza del termine suppletivo, l’offerente acquista titoli di partecipazione della società bersaglio a un prezzo superiore a quello dell’offerta, deve estendere tale prezzo a tutti i destinatari dell’offerta (Best Price Rule).
 
-trasmissione ad almeno due dei principali media elettronici che diffondono
-informazioni borsistiche (fornitori di informazioni); e
+<sup>2</sup> Il Best Price Rule si applica anche all’acquisto di derivati su titoli di partecipazione e a offerte riguardanti derivati su titoli di partecipazione.[^26]
 
-c.
+###### Art. 11 Operazioni effettuate d’intesa o come gruppi organizzati (art. 127 cpv. 3 e 131 lett. f LInFi)[^27]
 
-trasmissione alla Commissione.
+<sup>1</sup> Alle persone che, in vista di un’offerta, agiscono d’intesa o come gruppo organizzato con l’offerente si applica per analogia l’articolo 12 capoverso 1 OInFi-FINMA[^28].[^29]
 
-2 L’annuncio preliminare deve essere pubblicato almeno 90 minuti prima dell’inizio
+<sup>2</sup> Non si presume che il rappresentante dell’offerente agisca d’intesa o in un gruppo organizzato con l’offerente.
 
-o dopo la fine delle negoziazioni della borsa presso la quale sono quotati i titoli di
-partecipazione della società mirata.
-3 I destinatari dell’offerta devono poter accedere all’annuncio preliminare sul sito
+###### Art. 12 Obblighi delle persone che collaborano con l’offerente (art. 127 cpv. 3 e 131 lett. f LInFi)[^30]
 
-Internet dell’offerente o su un sito Internet dedicato all’offerta pubblica fino
-all’esecuzione dell’offerta.
-4 La Commissione riproduce l’annuncio preliminare sul suo sito Internet.
-5 Unitamente
+<sup>1</sup>
 
-all’annuncio preliminare bisogna comunicare alla Commissione il
-nome del rappresentante della società in Svizzera.
+Le persone che collaborano con l’offerente conformemente all’articolo 11 devono rispettare:
 
-6 Sono fatte salve le disposizioni sulla pubblicità ad hoc.
+- a. le norme in materia di trasparenza (art. 23);
+- b.[^31] le norme concernenti la parità di trattamento, in particolare l’obbligo di offrire un’alternativa in contanti e il *Best Price Rule* (art. 9*a* e 10);
+- c. le norme di lealtà (art. 13 cpv. 1);
+- d. le regole concernenti l’obbligo di dichiarazione delle transazioni (capitolo 8).
 
-Art. 6b6
+<sup>2</sup> Salvo avviso contrario nell’offerta, le persone che collaborano con l’offerente non sono tenute a pagare il prezzo dell’offerta.
 
-Pubblicazione nei giornali
-(art. 28 lett. a e b LBVM)
+<sup>3</sup> Le partecipazioni alla società bersaglio delle persone che collaborano con l’offerente vengono cumulate alla partecipazione dell’offerente (art. 19 cpv. 1 lett. f e g, 44 cpv. 3 e 47).
 
-Al più tardi il terzo giorno di borsa che segue la pubblicazione elettronica,
-l’annuncio preliminare è pubblicato contemporaneamente in almeno un giornale di
-lingua tedesca e in uno di lingua francese in modo tale da raggiungere una diffusione
-nazionale.
-Art. 7
+###### Art. 13 Condizioni dell’offerta (art. 131 lett. b LInFi)[^32]
 
-Effetti
-(art. 28 lett. a LBVM)
+<sup>1</sup> In caso di interesse giustificato da parte dell’offerente, l’offerta può essere subordinata a condizioni. Alle offerte obbligatorie si applica l’articolo 38 OInFi-FINMA[^33].[^34]
 
-1 Entro le sei settimane che seguono l’annuncio preliminare, l’offerente deve pubbli-
+<sup>2</sup> In linea di massima, l’offerta può essere subordinata solo a condizioni sulla cui realizzazione l’offerente stesso non può esercitare un’influenza determinante.
 
-care un prospetto dell’offerta che soddisfi le condizioni di tale annuncio. Sempre che
-interessi preponderanti lo giustifichino, la Commissione può prorogare questo termine, segnatamente quando l’offerente deve ottenere un’autorizzazione da parte di
-un’autorità, in particolare da un’autorità in materia di concorrenza.
-2 Il prospetto dell’offerta può essere modificato rispetto all’annuncio preliminare
+<sup>3</sup> Se per la natura delle condizioni deve contribuire al loro compimento, l’offerente deve prendere tutte le misure ragionevoli affinché le condizioni si realizzino.
 
-solo se le modifiche sono nel complesso favorevoli ai destinatari (ad es. aumento del
-prezzo dell’offerta, soppressione di condizioni).
-3 Il momento dell’annuncio preliminare è determinante per:
+<sup>4</sup> L’offerente può rinunciare, in ogni momento, a singole o a tutte le condizioni. L’esecuzione dell’offerta comporta la rinuncia a tutte le condizioni ancora in sospeso.
 
-5
-6
+<sup>5</sup>
 
-Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
-FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
-FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+In linea di massima, con l’annuncio definitivo dell’esito intermedio (art. 44 cpv. 2), l’offerente deve constatare:[^35]
 
-3
+- a. che le condizioni dell’offerta sono adempiute; o
+- b. che egli rinuncia a una o più condizioni.
 
-954.195.1
+<sup>6</sup>
 
-Borse e commercio di valori mobiliari
+Egli può sospendere questa constatazione fino all’esecuzione dell’offerta, a condizione che:
 
-a.
+- a. dimostri l’esistenza di un interesse preponderante; e
+- b. la Commissione approvi la sospensione.
 
-il calcolo del prezzo minimo (art. 32 LBVM; art. 9 cpv. 6 della presente ordinanza);
+###### Art. 14 Durata dell’offerta (art. 130 cpv. 2 e 131 lett. e LInFi)[^36]
 
-b.
+<sup>1</sup> L’offerta può essere accettata solo dopo un termine di carenza.
 
-l’obbligo di dichiarazione delle transazioni (art. 31 LBVM; art. 38–43 della
-presente ordinanza);
+<sup>2</sup> Di regola il termine di carenza è di dieci giorni di borsa a decorrere dalla pubblicazione del prospetto dell’offerta. Esso può essere prolungato o ridotto dalla Commissione.[^37]
 
-c.
+<sup>3</sup>
 
-i provvedimenti di difesa della società mirata (art. 29 cpv. 2 e 3 LBVM;
-art. 35–37 della presente ordinanza);
+L’offerta deve restare aperta almeno 20 giorni di borsa. Su richiesta dell’offerente questo termine è ridotto fino a dieci giorni di borsa se:
 
-d.
+- a. prima della pubblicazione dell’offerta l’offerente detiene la maggioranza dei diritti di voto della società bersaglio; e
+- b. il rapporto del consiglio di amministrazione della società bersaglio è pubblicato nel prospetto dell’offerta.
 
-l’obbligo dell’offerente di osservare il Best Price Rule (art. 10);
+<sup>4</sup> L’offerta può restare aperta al massimo durante 40 giorni di borsa. Un termine di offerta più breve può essere prolungato fino a 40 giorni di borsa, se l’offerente si è riservato questa facoltà nell’offerta. Per un prolungamento oltre 40 giorni di borsa è necessaria l’approvazione della Commissione. La Commissione può adeguare lo scadenzario di un’offerta, se interessi preponderanti lo giustificano.
 
-e.
+<sup>5</sup> Se l’offerta ha un esito positivo, l’offerente deve concedere il diritto di accettarla successivamente durante dieci giorni di borsa dopo l’annuncio definitivo dell’esito intermedio (termine suppletivo). Ciò vale anche in caso di offerta incondizionata.[^38]
 
-il calcolo del termine secondo l’articolo 19 capoverso 1 lettera g.;
+<sup>6</sup> Di regola l’esecuzione dell’offerta deve avere luogo al più tardi il decimo giorno di borsa dopo lo spirare del termine suppletivo. Se l’offerta rimane subordinata a condizioni (art. 13 cpv. 5), previa approvazione della Commissione, l’offerta può essere sospesa. Il momento dell’esecuzione dell’offerta deve essere indicato nel prospetto dell’offerta.
 
-f.7
+###### Art. 15 Modifica dell’offerta (art. 131 lett. e LInFi)[^39]
 
-l’obbligo di offrire un’alternativa in contanti (art. 9a).
+<sup>1</sup> Un’offerta pubblicata può essere modificata solo se questa modifica è globalmente favorevole ai destinatari (ad es. aumento del prezzo dell’offerta, soppressione di condizioni).
 
-Art. 8
+<sup>2</sup> Alla pubblicazione della modifica dell’offerta si applica l’articolo 18.[^40]
 
-Momento determinante
-(art. 28 lett. a LBVM)
+<sup>3</sup> La modifica deve essere pubblicata al più tardi l’ultimo giorno di borsa del termine dell’offerta che precede l’apertura della borsa.
 
-1 L’annuncio preliminare esplica gli effetti giuridici di cui all’articolo 7 di principio
+<sup>4</sup> Tuttavia, se la modifica è pubblicata meno di dieci giorni di borsa prima dello spirare dell’offerta, il termine dell’offerta è prolungato in modo che dal momento della pubblicazione della modifica l’offerta resti aperta ancora dieci giorni di borsa. Entrambi i termini vengono ridotti a cinque giorni di borsa, se il rapporto del consiglio di amministrazione della società bersaglio è pubblicato con la modifica.
 
-al momento della sua pubblicazione nei giornali.
-2 L’annuncio preliminare esplica questi effetti giuridici al momento della sua pub-
+<sup>5</sup> Per il rispetto dei termini è determinante la pubblicazione elettronica.[^41]
 
-blicazione elettronica, se la sua pubblicazione nei giornali avviene entro il termine di
-cui all’articolo 6b.8
+###### Art. 16 Termine di recesso in caso di offerta vietata (art. 129 e 131 lett. b LInFi)[^42]
 
-Capitolo 3: Offerta
-Art. 9
+Se un’offerta è vietata, il destinatario dell’offerta può, entro il termine di un anno dal momento in cui la decisione è cresciuta in giudicato, recedere per scritto dal contratto o annullare una vendita già eseguita.
 
-Principio della parità di trattamento
-(art. 24 cpv. 2 e 28 lett. c LBVM)
+# Capitolo 4: Prospetto dell’offerta
 
-1 Il principio della parità di trattamento si applica a tutte le categorie di titoli di
+## Sezione 1: In generale
 
-partecipazione e a tutti gli strumenti finanziari cui l’offerta si riferisce.
-2 L’offerta deve estendersi a tutte le categorie di titoli di partecipazione quotati della
+###### Art. 17 Principi (art. 127 cpv. 1 e 131 lett. b LInFi)[^43]
 
-società mirata. Se l’offerta si estende inoltre a titoli di partecipazione non quotati
-della società mirata o a strumenti finanziari, il principio della parità di trattamento si
-applica anche ad essi.
-3 L’offerente deve badare che sia garantito un adeguato rapporto tra i prezzi offerti
+<sup>1</sup> Il prospetto dell’offerta contiene tutte le informazioni necessarie per permettere ai destinatari dell’offerta di decidere con cognizione di causa.
 
-per i differenti titoli di partecipazione e strumenti finanziari.
-4 L’offerta deve estendersi anche a titoli di partecipazione provenienti da strumenti
+<sup>2</sup> Se nel corso dell’offerta viene a conoscenza di informazioni importanti per i destinatari dell’offerta, l’offerente deve completare il prospetto dell’offerta.
 
-finanziari fino alla fine del termine suppletivo (art. 14 cpv. 5), ma non necessariamente agli strumenti finanziari stessi.
-5 Se l’offerta riguarda titoli di partecipazione il cui acquisto non esigerebbe l’obbligo
+<sup>3</sup> L’offerente deve sottoporre il prospetto ed eventuali aggiunte alla verifica della Commissione al più tardi il giorno della pubblicazione.
 
-di sottoporre un’offerta, l’offerente può fissare liberamente il prezzo dell’offerta. Al
-riguardo deve badare che sia garantito un adeguato rapporto tra i prezzi offerti per i
-7
-8
+###### Art. 18[^44] Pubblicazione del prospetto dell’offerta
 
-4
+L’offerente pubblica il prospetto dell’offerta secondo gli articoli 6 e 7.
 
-Introdotta dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
-FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+## Sezione 2: Contenuto
 
-Ordinanza commissionale OPA
+###### Art. 19 Informazioni sull’offerente (art. 127 cpv. 1 e 131 lett. b LInFi)[^45]
 
-954.195.1
+<sup>1</sup>
 
-differenti titoli di partecipazione e strumenti finanziari. Se non può soddisfare tutte
-le dichiarazioni di accettazione, l’offerente le deve prendere in considerazione
-proporzionalmente.
-6 Se riguarda titoli di partecipazione il cui acquisto esigerebbe l’obbligo di sotto-
+Il prospetto dell’offerta contiene le seguenti informazioni:
 
-porre un’offerta (offerta di cambiamento di controllo), l’offerta deve estendersi a
-tutti i titoli di partecipazione quotati della società mirata. Il prezzo dell’offerta deve
-essere conforme alle regole sull’offerta obbligatoria, ad eccezione dell’articolo 43
-capoverso 2 OBVM-FINMA9.10
-Art. 9a11
+- a. la ragione sociale, la sede, il capitale e l’attività principale dell’offerente;
+- b. le generalità degli azionisti o dei gruppi di azionisti che detengono più del 3 per cento dei diritti di voto, nonché la percentuale della loro partecipazione;
+- c. indicazioni sugli azionisti che controllano direttamente o indirettamente l’offerente;
+- d. indicazioni sulle persone che agiscono d’intesa con l’offerente (art. 11);
+- e. il luogo in cui è ottenibile rapidamente e gratuitamente l’ultimo conto annuale pubblicato dall’offerente;
+- f. la partecipazione dell’offerente, quanto a diritti di voto e a capitale, alla società bersaglio, indipendentemente dal fatto che tali diritti siano esercitabili o no;
+- g.[^46] il numero dei titoli di partecipazione della società bersaglio e dei derivati su titoli di partecipazione riferiti a tali titoli acquistati o venduti dall’offerente nei dodici mesi precedenti l’offerta, con indicazione del prezzo più elevato degli acquisti.
 
-Offerte di permuta volontarie
-(art. 24 cpv. 2, 28 lett. c LBVM)
+<sup>2</sup> Per le indicazioni di cui al capoverso 1 lettere f e g, i derivati su titoli di partecipazione e le indicazioni secondo l’articolo 22 capoversi 2 e 3 OInFi-FINMA[^47] devono essere presentati separatamente.[^48]
 
-1 Per le offerte volontarie il cui prezzo è costituito interamente o parzialmente da
+<sup>3</sup> Per le offerte di permuta, le informazioni secondo il capoverso 1 lettera g devono essere indicate separatamente per i titoli di partecipazione acquistati in contanti e quelli acquistati in cambio di valori mobiliari.[^49]
 
-valori mobiliari, l’offerente deve offrire agli azionisti un pagamento integrale in
-contanti (alternativa in contanti), se tra la pubblicazione dell’offerta e la sua esecuzione acquista, pagandoli in contanti, titoli di partecipazione della società mirata.
-2 Per le offerte di cambiamento di controllo il cui prezzo è costituito interamente o
+###### Art. 20 Informazioni sull’oggetto e sul prezzo dell’offerta (art. 127 cpv. 1 e 131 lett. b LInFi)[^50]
 
-parzialmente da valori mobiliari, l’offerente deve offrire agli azionisti un’alternativa
-in contanti, se nei 12 mesi precedenti la pubblicazione dell’offerta ha acquistato,
-pagandoli in contanti, titoli di partecipazione della società mirata che rappresentano
-il 10 per cento o più del capitale azionario o di partecipazione della società mirata.
-Art. 9b12
+<sup>1</sup> Il prospetto dell’offerta contiene le informazioni essenziali sul finanziamento dell’offerta nonché un’attestazione del controllore a conferma che l’offerente ha adottato le misure adeguate, affinché il giorno dell’esecuzione siano disponibili i mezzi finanziari necessari.
 
-Valore dell’alternativa in contanti
-(art. 24 cpv. 2, 28 lett. c LBVM)
+<sup>2</sup> Se vengono offerti in permuta valori mobiliari non ancora disponibili, il controllore deve attestare che l’offerente ha preso tutte le misure necessarie, affinché tali valori siano disponibili il giorno dell’esecuzione.
 
-Per tutte le offerte di permuta i valori mobiliari e l’alternativa in contanti offerti
-possono avere un valore distinto.
-Art. 10
+###### Art. 21[^51] Informazioni sull’oggetto e sul prezzo dell’offerta (art. 127 cpv. 1 e 131 lett. b LInFi)
 
-Best Price Rule
-(art. 24 cpv. 2 e 28 lett. c LBVM)
+<sup>1</sup> Il prospetto dell’offerta contiene dati riguardanti il capitale della società bersaglio e indica i titoli di partecipazione nonché i derivati su titoli di partecipazione che sono oggetto dell’offerta; in caso di offerta parziale, esso indica anche il numero massimo di titoli di partecipazione e derivati su titoli di partecipazione che dovrebbero essere acquistati.
 
-1 Se, dalla pubblicazione dell’offerta fino a sei mesi dopo la scadenza del termine
+<sup>2</sup> Il prospetto indica il prezzo offerto per titolo di partecipazione e derivato su titoli di partecipazione, oppure, in caso di un’offerta pubblica di permuta, il tasso di conversione.
 
-suppletivo, l’offerente acquista titoli di partecipazione della società mirata a un
-prezzo superiore a quello dell’offerta, deve estendere tale prezzo a tutti i destinatari
-dell’offerta (Best Price Rule).
-2 Il Best Price Rule si applica anche all’acquisto di strumenti finanziari e a offerte
+###### Art. 22[^52] Offerta concernente diverse categorie di titoli di partecipazione e derivati su titoli di partecipazione (art. 127 cpv. 1 e 131 lett. b LInFi)
 
-riguardanti strumenti finanziari.
+<sup>1</sup> Il prospetto dell’offerta precisa come sono stati stabiliti i rapporti tra i prezzi e il tasso di conversione delle diverse categorie di titoli di partecipazione e derivati su titoli di partecipazione.
 
-9
-10
-11
-12
+<sup>2</sup> Il controllore deve attestare l’adeguatezza di questi rapporti.
 
-RS 954.193
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
-FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
-FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+###### Art. 23 Informazioni sulla società bersaglio (art. 127 cpv. 1 e 131 lett. b LInFi)[^53]
 
-5
+<sup>1</sup>
 
-954.195.1
-Art. 11
+Il prospetto dell’offerta contiene indicazioni su:
 
-Borse e commercio di valori mobiliari
+- a. le intenzioni di principio dell’offerente in merito alla società bersaglio;
+- b. gli accordi tra l’offerente e la società bersaglio, i suoi organi e i suoi azionisti.
 
-Operazioni effettuate d’intesa o come gruppi organizzati
-(art. 24 cpv. 3 e 28 lett. f LBVM)
+<sup>2</sup> L’offerente deve confermare nel prospetto dell’offerta che la società bersaglio non gli ha comunicato, né direttamente né indirettamente, informazioni riservate su sé stessa che potrebbero influenzare in modo determinante la decisione dei destinatari.
 
-1 Alle persone che, in vista di un’offerta, agiscono d’intesa o come gruppo organiz-
+###### Art. 24 Informazioni supplementari in caso di offerte pubbliche di permuta (art. 127 cpv. 1 e 131 lett. b LInFi)[^54]
 
-zato con l’offerente si applica per analogia l’articolo 10 capoversi 1 e 2 OBVMFINMA13.
-2 Non si presume che il rappresentante dell’offerente agisca d’intesa o in un gruppo
+<sup>1</sup> Il prospetto dell’offerta descrive i diritti legati ai valori mobiliari offerti in permuta, segnatamente i diritti societari, i diritti finanziari e la trasferibilità dei valori mobiliari.
 
-organizzato con l’offerente.
-Art. 12
+<sup>2</sup>
 
-Obblighi delle persone che collaborano con l’offerente
-(art. 24 cpv. 3 e 28 lett. f LBVM)
+Se i valori mobiliari offerti in permuta sono quotati in borsa, il prospetto dell’offerta contiene almeno le seguenti indicazioni:
 
-1 Le persone che collaborano con l’offerente conformemente all’articolo 11 devono
+- a. luogo della quotazione;
+- b. eventuali intenzioni dell’offerente di dequotare i valori mobiliari e i principi della procedura;
+- c. valori soglia per la pubblicazione delle partecipazioni;
+- d. gli azionisti importanti, purché l’offerente ne sia a conoscenza;
+- e. valori soglia per cui subentra l’obbligo di presentare un’offerta;
+- f. evoluzione dei corsi dei valori mobiliari offerti in permuta durante gli ultimi tre anni.
 
-rispettare:
-a.
+<sup>3</sup> Il prospetto dell’offerta indica ove possono essere ottenuti rapidamente e gratuitamente gli ultimi tre rapporti annuali della società, i cui valori mobiliari sono offerti in permuta, nonché l’ultimo rapporto intermedio.
 
-le norme in materia di trasparenza (art. 23);
+<sup>4</sup> Il prospetto dell’offerta contiene inoltre indicazioni su cambiamenti importanti della situazione patrimoniale, finanziaria e reddituale nonché delle prospettive commerciali della società i cui valori mobiliari sono offerti in permuta, subentrati dopo l’ultimo rapporto annuale o dopo l’ultimo rapporto intermedio. Se non è intervenuto nessun cambiamento di questo genere, il prospetto dell’offerta lo deve attestare espressamente.
 
-b.14 le norme concernenti la parità di trattamento, in particolare l’obbligo di
-offrire un’alternativa in contanti e il Best Price Rule (art. 9a e 10);
-c.
+<sup>5</sup> Il prospetto dell’offerta contiene indicazioni sulle ripercussioni attese di un’offerta riuscita sulla situazione patrimoniale, finanziaria e reddituale della società i cui valori mobiliari sono offerti in permuta.
 
-le norme di lealtà (art. 13 cpv. 1);
+<sup>6</sup> In caso di offerta di permuta di valori mobiliari non quotati in borsa o il cui mercato è illiquido, il prospetto dell’offerta deve contenere una valutazione dei valori mobiliari offerti in permuta (art. 46 OInFi-FINMA[^55]).[^56]
 
-d.
+<sup>7</sup> I valori mobiliari offerti in permuta quotati in una borsa estera, sono considerati «quotati in borsa» ai sensi del presente articolo solo se le condizioni per la quotazione nella borsa estera sono equivalenti a quelle per la quotazione in una borsa svizzera.
 
-le regole concernenti l’obbligo di dichiarazione delle transazioni (capitolo 8).
+###### Art. 25 Ulteriori informazioni (art. 127 cpv. 1 e 131 lett. b LInFi)[^57]
 
-2 Salvo avviso contrario nell’offerta, le persone che collaborano con l’offerente non
+<sup>1</sup> In caso di verifica preliminare dell’offerta (art. 59), il prospetto dell’offerta contiene il dispositivo della decisione della Commissione.
 
-sono tenute a pagare il prezzo dell’offerta.
-3 Le partecipazioni alla società mirata delle persone che collaborano con l’offerente
+<sup>2</sup>
 
-vengono cumulate alla partecipazione dell’offerente (art. 19 cpv. 1 lett. f e g, 44
-cpv. 3 e 47).
-Art. 13
+Se del caso, il prospetto dell’offerta indica entro quale termine e a quali condizioni un azionista che dimostra di detenere una partecipazione di almeno il 3 per cento dei diritti di voto della società bersaglio, esercitabili o no:[^58]
 
-Condizioni dell’offerta
-(art. 28 lett. b LBVM)
+- a. può chiedere la qualità di parte;
+- b. può fare opposizione contro la decisione della Commissione.
 
-1 In caso di interesse giustificato da parte dell’offerente, l’offerta può essere subor-
+<sup>3</sup> La Commissione può esigere che l’offerente fornisca nel prospetto dell’offerta informazioni essenziali supplementari per il destinatario dell’offerta.
 
-dinata a condizioni. Alle offerte obbligatorie si applica l’articolo 36 OBVMFINMA15.
-2 In linea di massima, l’offerta può essere subordinata solo a condizioni sulla cui
+# Capitolo 5: Verifica dell’offerta
 
-realizzazione l’offerente stesso non può esercitare un’influenza determinante.
-3 Se per la natura delle condizioni deve contribuire al loro compimento, l’offerente
+###### Art. 26[^59] Controllore (art. 128 e 131 lett. d LInFi)
 
-deve prendere tutte le misure ragionevoli affinché le condizioni si realizzino.
-4 L’offerente può rinunciare, in ogni momento, a singole o a tutte le condizioni.
+<sup>1</sup> I commercianti di valori mobiliari e le società di revisione abilitate a controllare i commercianti di valori mobiliari (art. 9*a* cpv. 1 della legge del 16 dicembre 2005[^60] sui revisori) sono autorizzati a verificare le offerte.
 
-L’esecuzione dell’offerta comporta la rinuncia a tutte le condizioni ancora in sospeso.
+<sup>2</sup> Il controllore deve essere indipendente dall’offerente, dalla società bersaglio e dalle persone che agiscono d’intesa con essi.
 
-13
-14
-15
+###### Art. 27 Compiti del controllore prima della pubblicazione dell’offerta (art. 128 e 131 lett. d LInFi)[^61]
 
-6
+<sup>1</sup>
 
-RS 954.193
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-RS 954.193
+Il controllore verifica prima della pubblicazione dell’offerta se il prospetto dell’offerta è conforme alla LInFi e alle ordinanze nonché a eventuali decisioni della Commissione in relazione all’offerta. Esso verifica in particolare:[^62]
 
-Ordinanza commissionale OPA
+- a. la completezza e la veridicità del prospetto dell’offerta;
+- b. il rispetto della parità di trattamento dei destinatari dell’offerta;
+- c. il finanziamento dell’offerta e la disponibilità dei mezzi;
+- d. la disponibilità di eventuali valori mobiliari offerti in permuta.
 
-954.195.1
+<sup>2</sup> Il controllore allestisce un breve rapporto. L’offerente deve pubblicare questo rapporto nel prospetto dell’offerta.
 
-5 In linea di massima, con l’annuncio definitivo dell’esito intermedio (art. 44 cpv. 2),
+<sup>3</sup> Se l’offerente modifica l’offerta o completa il prospetto dell’offerta (art. 15 e 17 cpv. 2), il controllore allestisce anche in questo caso un breve rapporto. Questo rapporto deve essere pubblicato con le aggiunte o le modifiche.
 
-l’offerente deve constatare:16
-a.
+###### Art. 28 Compiti del controllore dopo la pubblicazione dell’offerta (art. 128 e 131 lett. d LInFi)[^63]
 
-che le condizioni dell’offerta sono adempiute; o
+<sup>1</sup>
 
-b.
+Dopo la pubblicazione dell’offerta il controllore verifica se le disposizioni della LInFi e delle ordinanze nonché delle eventuali decisioni della Commissione in relazione all’offerta sono state rispettate per tutta la durata dell’offerta. Esso verifica in particolare:[^64]
 
-che egli rinuncia a una o più condizioni.
+- a.[^65] le dichiarazioni delle transazioni secondo l’articolo 134 LInFi;
+- b. le pubblicazioni degli esiti intermedi e finali;
+- c. se l’offerta con esito positivo si è svolta correttamente;
+- d.[^66] il rispetto degli articoli 9*a* e 10.
 
-6 Egli può sospendere questa constatazione fino all’esecuzione dell’offerta, a condi-
+<sup>2</sup> Il controllore allestisce un rapporto esaustivo all’intenzione della Commissione, indicando le basi su cui ha fondato la sua verifica.
 
-zione che:
-a.
+###### Art. 29 Cooperazione con la Commissione (art. 128 e 131 lett. d LInFi)[^67]
 
-dimostri l’esistenza di un interesse preponderante; e
+<sup>1</sup> Il controllore trasmette alla Commissione tutte le informazioni che essa esige per adempiere i suoi compiti.
 
-b.
+<sup>2</sup> Se il controllore ha motivo di pensare che la LInFi, le ordinanze o eventuali decisioni della Commissione in relazione all’offerta siano state violate dopo la pubblicazione dell’offerta, lo deve segnalare immediatamente alla Commissione e le presenta un rapporto speciale.[^68]
 
-la Commissione approvi la sospensione.
+<sup>3</sup> La Commissione può incaricare il controllore di effettuare verifiche speciali e di presentargli un pertinente rapporto.
 
-Art. 14
+# Capitolo 6: Rapporto del consiglio di amministrazione della società bersaglio
 
-Durata dell’offerta
-(art. 27 cpv. 2 e 28 lett. e LBVM)
+###### Art. 30 Principi (art. 132 cpv. 1 e 3 LInFi)[^69]
 
-1 L’offerta può essere accettata solo dopo un termine di carenza.
-2 Di regola il termine di carenza è di dieci giorni di borsa a decorrere dalla pubbli-
+<sup>1</sup> Il rapporto del consiglio di amministrazione della società bersaglio («rapporto») contiene tutte le informazioni necessarie per permettere ai destinatari dell’offerta di prendere la loro decisione con cognizione di causa. Il rapporto spiega in particolare le ripercussioni dell’offerta sulla società bersaglio e sui suoi azionisti. In caso di evoluzioni importanti deve essere completato.
 
-cazione del prospetto dell’offerta nei giornali. Esso può essere prolungato o ridotto
-dalla Commissione.17
-3 L’offerta deve restare aperta almeno 20 giorni di borsa. Su richiesta dell’offerente
+<sup>2</sup> Le informazioni pubblicate devono essere veritiere e complete. Se contiene indicazioni concrete sui risultati attesi della società bersaglio, il rapporto deve presentare le basi di queste informazioni e le ipotesi più importanti su cui si fondano le previsioni.
 
-questo termine è ridotto fino a dieci giorni di borsa se:
-a.
+<sup>3</sup> Il rapporto può raccomandare di accettare o di respingere l’offerta; può tuttavia anche presentare i vantaggi e gli svantaggi dell’offerta, senza formulare raccomandazioni.
 
-prima della pubblicazione dell’offerta l’offerente detiene la maggioranza dei
-diritti di voto della società mirata; e
+<sup>4</sup> Il rapporto comprende una motivazione chiara e indica tutti gli elementi essenziali che hanno influenzato la presa di posizione del consiglio di amministrazione. Esso indica il rapporto dei voti.[^70]
 
-b.
+<sup>5</sup> Se la raccomandazione del consiglio di amministrazione si fonda su una valutazione di terzi (*fairness opinion*), questa costituirà parte integrante del rapporto. Le basi e il metodo di valutazione nonché i parametri applicati dovranno essere resi noti. Il rapporto contiene l’indirizzo esatto del sito Internet attraverso cui è possibile accedere gratuitamente alla *fairness opinion* nonché il luogo in cui è disponibile rapidamente e gratuitamente.[^71]
 
-il rapporto del consiglio di amministrazione della società mirata è pubblicato
-nel prospetto dell’offerta.
+<sup>6</sup> I terzi incaricati di allestire una *fairness opinion* devono essere particolarmente qualificati e indipendenti dall’offerente, dalla società bersaglio e dalle persone che agiscono d’intesa con essi.
 
-4 L’offerta può restare aperta al massimo durante 40 giorni di borsa. Un termine di
+###### Art. 31 Informazioni particolari (art. 132 cpv. 1 e 3 LInFi)[^72]
 
-offerta più breve può essere prolungato fino a 40 giorni di borsa, se l’offerente si è
-riservato questa facoltà nell’offerta. Per un prolungamento oltre 40 giorni di borsa è
-necessaria l’approvazione della Commissione. La Commissione può adeguare lo
-scadenzario di un’offerta, se interessi preponderanti lo giustificano.
-5 Se l’offerta ha un esito positivo, l’offerente deve concedere il diritto di accettarla
+<sup>1</sup> Il rapporto indica le intenzioni di tutti gli azionisti che detengono più del 3 per cento dei diritti di voto, sempre che il consiglio di amministrazione sia a conoscenza di queste intenzioni.
 
-successivamente durante dieci giorni di borsa dopo l’annuncio definitivo dell’esito
-intermedio (termine suppletivo). Ciò vale anche in caso di offerta incondizionata.18
-6 Di regola l’esecuzione dell’offerta deve avere luogo al più tardi il decimo giorno di
+<sup>2</sup> Il rapporto indica, all’occorrenza, i provvedimenti di difesa che la società bersaglio intende prendere o che ha già preso e le deliberazioni che sono state prese dall’assemblea generale in applicazione dell’articolo 132 capoverso 2 LInFi.[^73]
 
-borsa dopo lo spirare del termine suppletivo. Se l’offerta rimane subordinata a
-condizioni (art. 13 cpv. 5), previa approvazione della Commissione, l’offerta può
-essere sospesa. Il momento dell’esecuzione dell’offerta deve essere indicato nel
-prospetto dell’offerta.
+<sup>3</sup> Con il consenso della Commissione, singole informazioni possono essere omesse, se il revisore legale della società bersaglio attesta che interessi societari manifestamente preponderanti giustificano questa omissione e descrive questi interessi.
 
-16
-17
-18
+###### Art. 32 Conflitti di interessi (art. 132 cpv. 1 e 3 LInFi)[^74]
 
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+<sup>1</sup> Il rapporto precisa se per membri del consiglio di amministrazione o della direzione generale sussistano eventuali conflitti di interessi.
 
-7
+<sup>2</sup>
 
-954.195.1
-Art. 15
+In particolare deve indicare se i singoli membri del consiglio di amministrazione:
 
-Borse e commercio di valori mobiliari
+- a. hanno accordi contrattuali o altri legami con l’offerente;
+- b. sono stati nominati su proposta dell’offerente;
+- c. devono essere nuovamente nominati;
+- d. sono organi o impiegati dell’offerente o di una società che intrattiene importanti relazioni d’affari con l’offerente;
+- e. esercitano il loro mandato secondo le istruzioni dell’offerente.
 
-Modifica dell’offerta
-(art. 28 lett. e LBVM)
+<sup>3</sup> Il rapporto indica pure le conseguenze dell’offerta per i singoli membri del consiglio di amministrazione e della direzione generale, in particolare riguardo all’indennizzo in caso di continuazione o cessazione della loro attività.
 
-1 Un’offerta pubblicata può essere modificata solo se questa modifica è globalmente
+<sup>4</sup> In caso di conflitti di interessi, il rapporto indica le misure che la società bersaglio ha adottato per impedire che questi conflitti pregiudichino i destinatari dell’offerta.
 
-favorevole ai destinatari (ad es. aumento del prezzo dell’offerta, soppressione di
-condizioni).
-2 Alla pubblicazione della modifica dell’offerta si applica l’articolo 18.19
-3 La modifica deve essere pubblicata al più tardi l’ultimo giorno di borsa del termine
+###### Art. 33[^75] Pubblicazione del rapporto
 
-dell’offerta che precede l’apertura della borsa.
-4 Tuttavia, se la modifica è pubblicata meno di dieci giorni di borsa prima dello
+<sup>1</sup> Il rapporto può essere pubblicato nel prospetto dell’offerta.
 
-spirare dell’offerta, il termine dell’offerta è prolungato in modo che dal momento
-della pubblicazione della modifica l’offerta resti aperta ancora dieci giorni di borsa.
-Entrambi i termini vengono ridotti a cinque giorni di borsa, se il rapporto del consiglio di amministrazione della società mirata è pubblicato con la modifica.
-5 Per il rispetto dei termini è determinante la pubblicazione elettronica.20
+<sup>2</sup> Se non è pubblicato nel prospetto dell’offerta, la società bersaglio pubblica il rapporto al più tardi il quindicesimo giorno di borsa che segue la pubblicazione del prospetto dell’offerta.
 
-Art. 16
+<sup>3</sup> Si applicano gli articoli 6 e 7.
 
-Termine di recesso in caso di offerta vietata
-(art. 26 e 28 lett. b LBVM)
+<sup>4</sup> I capoversi 1 e 2 si applicano anche alla pubblicazione delle aggiunte al rapporto.
 
-Se un’offerta è vietata, il destinatario dell’offerta può, entro il termine di un anno dal
-momento in cui la decisione è cresciuta in giudicato, recedere per scritto dal contratto o annullare una vendita già eseguita.
+###### Art. 34[^76] Modifica dell’offerta (art. 132 cpv. 1 e 3 LInFi)
 
-Capitolo 4: Prospetto dell’offerta
-Sezione 1: In generale
-Art. 17
+<sup>1</sup> Un’aggiunta al rapporto del consiglio d’amministrazione deve essere pubblicata dopo ogni modifica dell’offerta. Questa aggiunta può essere breve.
 
-Principi
-(art. 24 cpv. 1 e 28 lett. b LBVM)
+<sup>2</sup> L’aggiunta può essere pubblicata con l’offerta modificata.
 
-1 Il prospetto dell’offerta contiene tutte le informazioni necessarie per permettere ai
+<sup>3</sup> Se l’aggiunta non viene pubblicata con l’offerta modificata, la società bersaglio la pubblica entro otto giorni di borsa dalla pubblicazione del prospetto dell’offerta.
 
-destinatari dell’offerta di decidere con cognizione di causa.
-2 Se nel corso dell’offerta viene a conoscenza di informazioni importanti per i desti-
+<sup>4</sup> Si applicano gli articoli 6 e 7.
 
-natari dell’offerta, l’offerente deve completare il prospetto dell’offerta.
-3 L’offerente deve sottoporre il prospetto ed eventuali aggiunte alla verifica della
+# Capitolo 7: Provvedimenti di difesa della società bersaglio
 
-Commissione al più tardi il giorno della pubblicazione.
+###### Art. 35 Obbligo di notifica (art. 132 cpv. 2 e 3 LInFi)[^77]
 
-19
-20
+Dal momento in cui un’offerta viene pubblicata, la società bersaglio notifica preventivamente alla Commissione tutti i provvedimenti di difesa che intende prendere.
 
-8
+###### Art. 36 Provvedimenti di difesa illeciti (art. 132 cpv. 2 LInFi)[^78]
 
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
-FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+<sup>1</sup> Gli attivi e i passivi della società bersaglio includono anche le posizioni fuori bilancio, segnatamente quelle che risultano da contratti che comportano rischi o obblighi importanti.
 
-Ordinanza commissionale OPA
+<sup>2</sup>
 
-Art. 1821
+La società bersaglio agisce in modo illecito, quando in assenza di una deliberazione dell’assemblea generale:
 
-954.195.1
+- a. vende o acquista beni il cui valore o prezzo corrisponde a oltre il 10 per cento della somma di bilancio o beni che contribuiscono per oltre il 10 per cento alla redditività (sulla base dell’ultimo conto annuale o intermedio, all’occorrenza consolidato);
+- b. vende o impegna parti dell’impresa o di valori immateriali che costituiscono l’oggetto principale dell’offerta e che sono stati indicati come tali dall’offerente;
+- c. conclude, con i membri del consiglio di amministrazione o della direzione generale, contratti che prevedono compensi inusitatamente elevati in caso di una loro partenza dalla società;
+- d. emette azioni sulla base del capitale autorizzato senza diritto di opzione degli azionisti, nella misura in cui la decisione dell’assemblea generale, che istituisce il capitale autorizzato, non preveda espressamente l’emissione di azioni nel caso di un’offerta. Questa disposizione si applica pure all’emissione di obbligazioni con diritti di conversione o d’opzione sulla base di un capitale condizionale, senza diritto di sottoscrizione prioritario degli azionisti;
+- e.[^79] vende o acquista titoli di partecipazione propri o valori mobiliari della società i cui valori mobiliari sono offerti in permuta, nonché derivati basati su di essi;
+- f. emette o conferisce diritti per l’acquisto di titoli di partecipazione propri, in particolare diritti di conversione o di opzione.
 
-Pubblicazione del prospetto dell’offerta
+<sup>3</sup>
 
-1 Al prospetto dell’offerta si applicano gli articoli 6–6b.
-2 In luogo del prospetto integrale dell’offerta, l’offerente può pubblicare nei giornali
-un annuncio, che contenga:
+Le transazioni ai sensi del capoverso 2 lettere e ed f sono ammesse, se risultano:
 
-a.
+- a. da un programma di partecipazione dei collaboratori; oppure
+- b. dall’adempimento di impegni relativi a derivati assunti prima della pubblicazione dell’offerta.[^80]
 
-le indicazioni secondo l’articolo 5 capoverso 2;
+###### Art. 37[^81] Provvedimenti di difesa inammissibili (art. 132 cpv. 3 lett. b LInFi)
 
-b.
+I provvedimenti di difesa che violano in modo manifesto il diritto societario costituiscono provvedimenti inammissibili ai sensi dell’articolo 132 capoverso 3 lettera b LInFi.
 
-le indicazioni secondo l’articolo 30 capoverso 3, purché il rapporto del consiglio di amministrazione sia contenuto nel prospetto dell’offerta;
+# Capitolo 8: Dichiarazione delle transazioni
 
-c.
+###### Art. 38[^82] Dichiarazione delle parti (art. 134 cpv. 1 e 2 LInFi)
 
-l’indirizzo esatto del sito Internet attraverso cui è possibile accedere gratuitamente al prospetto integrale dell’offerta nonché il luogo in cui è disponibile rapidamente e gratuitamente;
+<sup>1</sup>
 
-d.
+Dal momento della pubblicazione dell’offerta sino allo spirare del termine suppletivo tutte le parti coinvolte nella procedura dichiarano alla Commissione e al competente organo per la pubblicità:
 
-in caso di verifica preliminare dell’offerta (art. 59): il dispositivo della decisione della Commissione;
+- a. tutte le transazioni effettuate dalle parti su titoli di partecipazione della società bersaglio e sui derivati su titoli di partecipazione basati su di essi;
+- b. in caso di un’offerta pubblica di permuta, anche tutte le transazioni sui valori mobiliari offerti in permuta e sui derivati su titoli di partecipazione basati su di essi.
 
-e.
+<sup>2</sup> Lo stesso obbligo di dichiarazione incombe a chiunque agisca d’intesa con l’offerente (art. 11).
 
-se del caso, le indicazioni secondo l’articolo 25 capoverso 2;
+###### Art. 39[^83] Obbligo di dichiarazione degli azionisti principali (art. 134 cpv. 1–3 e 5 LInFi)
 
-f.
+Sottostà all’obbligo di dichiarazione anche:
 
-ulteriori indicazioni richieste dalla Commissione.
+- a. chiunque detiene direttamente o indirettamente una partecipazione di almeno il 3 per cento dei diritti di voto, esercitabili o no, della società bersaglio o della società, i cui valori mobiliari sono offerti in permuta;
+- b. chiunque agisce d’intesa con terzi ai sensi dell’articolo 12 OInFi-FINMA[^84] e detiene quindi una partecipazione di almeno il 3 per cento ai sensi della lettera a.
 
-Sezione 2: Contenuto
-Art. 19
+###### Art. 40[^85] Applicazione dell’OInFi-FINMA (art. 134 LInFi)
 
-Informazioni sull’offerente
-(art. 24 cpv. 1 e 28 lett. b LBVM)
+Gli articoli 10–19 OInFi-FINMA[^86] si applicano per analogia all’obbligo di dichiarazione previsto nel presente capitolo.
 
-1 Il prospetto dell’offerta contiene le seguenti informazioni:
+###### Art. 41[^87] Contenuto della dichiarazione (art. 134 cpv. 5 LInFi)
 
-21
+La dichiarazione deve essere fatta quotidianamente e per ogni transazione contiene le indicazioni seguenti:
 
-a.
+- a. oggetto della transazione (titoli di partecipazione o derivati su titoli di partecipazione con le indicazioni di cui all’art. 22 OInFi-FINMA[^88]);
+- b. genere della transazione (acquisto, alienazione, prestiti su titoli e operazioni simili, esercizio di derivati su titoli di partecipazione ecc.);
+- c. prezzo;
+- d. ora della chiusura;
+- e. esecuzione in borsa o fuori borsa e identità del commerciante di valori mobiliari;
+- f. genere e numero di tutti i titoli di partecipazione o derivati su titoli di partecipazione e dei diritti di voto ad essi legati, detenuti alla fine della giornata dalla persona assoggettata all’obbligo di dichiarazione.
 
-la ragione sociale, la sede, il capitale e l’attività principale dell’offerente;
+###### Art. 42 Momento della dichiarazione (art. 134 cpv. 5 LInFi)[^89]
 
-b.
+Le dichiarazioni devono pervenire alla Commissione e al competente organo per la pubblicità al più tardi alle ore 12 del giorno di borsa che segue la transazione.
 
-le generalità degli azionisti o dei gruppi di azionisti che detengono più del
-3 per cento dei diritti di voto, nonché la percentuale della loro partecipazione;
-
-c.
-
-indicazioni sugli azionisti che controllano direttamente o indirettamente
-l’offerente;
-
-d.
-
-indicazioni sulle persone che agiscono d’intesa con l’offerente (art. 11);
-
-e.
-
-il luogo in cui è ottenibile rapidamente e gratuitamente l’ultimo conto annuale pubblicato dall’offerente;
-
-f.
-
-la partecipazione dell’offerente, quanto a diritti di voto e a capitale, alla società mirata, indipendentemente dal fatto che tali diritti siano esercitabili
-o no;
-
-g.
-
-il numero dei titoli di partecipazione della società mirata e degli strumenti finanziari riferiti a tali titoli acquistati o venduti dall’offerente nei dodici mesi
-precedenti l’offerta, con indicazione del prezzo più elevato degli acquisti.
-
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-
-9
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
-2 Per le indicazioni di cui al capoverso 1 lettere f e g, gli strumenti finanziari e le
-
-indicazioni secondo l’articolo 21 capoversi 2 e 3 OBVM-FINMA22 devono essere
-presentati separatamente.
-3 Per le offerte di permuta, le informazioni secondo il capoverso 1 lettera g devono
-
-essere indicate separatamente per i titoli di partecipazione acquistati in contanti e
-quelli acquistati in cambio di valori mobiliari.23
-Art. 20
-
-Informazioni sul finanziamento dell’offerta
-(art. 24 cpv. 1 e 28 lett. b LBVM)
-
-1 Il
-
-prospetto dell’offerta contiene le informazioni essenziali sul finanziamento
-dell’offerta nonché un’attestazione del controllore a conferma che l’offerente ha
-adottato le misure adeguate, affinché il giorno dell’esecuzione siano disponibili i
-mezzi finanziari necessari.
-
-2 Se vengono offerti in permuta valori mobiliari non ancora disponibili, il controllore
-
-deve attestare che l’offerente ha preso tutte le misure necessarie, affinché tali valori
-siano disponibili il giorno dell’esecuzione.
-Art. 21
-
-Informazioni sull’oggetto e sul prezzo dell’offerta
-(art. 24 cpv. 1 e 28 lett. b LBVM)
-
-1 Il prospetto dell’offerta contiene dati riguardanti il capitale della società mirata e
-
-indica i titoli di partecipazione nonché gli strumenti finanziari che sono oggetto
-dell’offerta; in caso di offerta parziale, esso indica anche il numero massimo di titoli
-di partecipazione e strumenti finanziari che dovrebbero essere acquistati.
-2 Il prospetto indica il prezzo offerto per titolo di partecipazione e strumento finan-
-
-ziario, oppure, in caso di un’offerta pubblica di permuta, il tasso di conversione.
-Art. 22
-
-Offerta concernente diverse categorie di titoli di partecipazione e
-strumenti finanziari
-(art. 24 cpv. 1 e 28 lett. b LBVM)
-
-1 Il prospetto dell’offerta precisa come sono stati stabiliti i rapporti tra i prezzi e il
-
-tasso di conversione delle diverse categorie di titoli di partecipazione e strumenti
-finanziari.
-2 Il controllore deve attestare l’adeguatezza di questi rapporti.
-
-Art. 23
-
-Informazioni sulla società mirata
-(art. 24 cpv. 1 e 28 lett. b LBVM)
-
-1 Il prospetto dell’offerta contiene indicazioni su:
-
-22
-23
-
-10
-
-a.
-
-le intenzioni di principio dell’offerente in merito alla società mirata;
-
-b.
-
-gli accordi tra l’offerente e la società mirata, i suoi organi e i suoi azionisti.
-
-RS 954.193
-Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
-FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-
-Ordinanza commissionale OPA
-
-954.195.1
-
-2 L’offerente deve confermare nel prospetto dell’offerta che la società mirata non gli
-
-ha comunicato, né direttamente né indirettamente, informazioni riservate su sé stessa
-che potrebbero influenzare in modo determinante la decisione dei destinatari.
-Art. 24
-
-Informazioni supplementari in caso di offerte pubbliche di permuta
-(art. 24 cpv. 1 e 28 lett. b LBVM)
-
-1 Il prospetto dell’offerta descrive i diritti legati ai valori mobiliari offerti in permuta,
-
-segnatamente i diritti societari, i diritti finanziari e la trasferibilità dei valori mobiliari.
-2 Se
-
-i valori mobiliari offerti in permuta sono quotati in borsa, il prospetto
-dell’offerta contiene almeno le seguenti indicazioni:
-a.
-
-luogo della quotazione;
-
-b.
-
-eventuali intenzioni dell’offerente di dequotare i valori mobiliari e i principi
-della procedura;
-
-c.
-
-valori soglia per la pubblicazione delle partecipazioni;
-
-d.
-
-gli azionisti importanti, purché l’offerente ne sia a conoscenza;
-
-e.
-
-valori soglia per cui subentra l’obbligo di presentare un’offerta;
-
-f.
-
-evoluzione dei corsi dei valori mobiliari offerti in permuta durante gli ultimi
-tre anni.
-
-3 Il prospetto dell’offerta indica ove possono essere ottenuti rapidamente e gratuita-
-
-mente gli ultimi tre rapporti annuali della società, i cui valori mobiliari sono offerti
-in permuta, nonché l’ultimo rapporto intermedio.
-4 Il prospetto dell’offerta contiene inoltre indicazioni su cambiamenti importanti
-
-della situazione patrimoniale, finanziaria e reddituale nonché delle prospettive
-commerciali della società i cui valori mobiliari sono offerti in permuta, subentrati
-dopo l’ultimo rapporto annuale o dopo l’ultimo rapporto intermedio. Se non è intervenuto nessun cambiamento di questo genere, il prospetto dell’offerta lo deve attestare espressamente.
-5 Il prospetto dell’offerta contiene indicazioni sulle ripercussioni attese di un’offerta
-
-riuscita sulla situazione patrimoniale, finanziaria e reddituale della società i cui
-valori mobiliari sono offerti in permuta.
-6 In caso di offerta di permuta di valori mobiliari non quotati in borsa o il cui merca-
-
-to è illiquido, il prospetto dell’offerta deve contenere una valutazione dei valori
-mobiliari offerti in permuta (art. 44 OBVM-FINMA24).
-7 I valori mobiliari offerti in permuta quotati in una borsa estera, sono considerati
-
-«quotati in borsa» ai sensi del presente articolo solo se le condizioni per la quotazione nella borsa estera sono equivalenti a quelle per la quotazione in una borsa
-svizzera.
-
-24
-
-RS 954.193
-
-11
-
-954.195.1
-Art. 25
-
-Borse e commercio di valori mobiliari
-
-Ulteriori informazioni
-(art. 24 cpv. 1 e 28 lett. b LBVM)
-
-1 In caso di verifica preliminare dell’offerta (art. 59), il prospetto dell’offerta contie-
-
-ne il dispositivo della decisione della Commissione.
-2 Se del caso, il prospetto dell’offerta indica entro quale termine e a quali condizioni
-
-un azionista che dimostra di detenere una partecipazione di almeno il 3 per cento dei
-diritti di voto della società mirata, esercitabili o no:25
-a.
-
-può chiedere la qualità di parte;
-
-b.
-
-può fare opposizione contro la decisione della Commissione.
-
-3 La Commissione può esigere che l’offerente fornisca nel prospetto dell’offerta
-
-informazioni essenziali supplementari per il destinatario dell’offerta.
-
-Capitolo 5: Verifica dell’offerta
-Art. 26
-
-Controllore
-(art. 25 e 28 lett. d LBVM)
-
-1 I commercianti di valori mobiliari e le società di revisione abilitate a controllare i
-
-commercianti di valori mobiliari (art. 26 della LF del 22 giu. 200726 sulla vigilanza
-dei mercati finanziari, LFINMA) sono autorizzati a verificare le offerte.
-2 Il controllore deve essere indipendente dall’offerente, dalla società mirata e dalle
-persone che agiscono d’intesa con essi.
-
-Art. 27
-
-Compiti del controllore prima della pubblicazione dell’offerta
-(art. 25 e 28 lett. d LBVM)
-
-1 Il
-
-controllore verifica prima della pubblicazione dell’offerta se il prospetto
-dell’offerta è conforme alla LBVM e alle ordinanze nonché a eventuali decisioni
-della Commissione in relazione all’offerta. Esso verifica in particolare:
-a.
-
-la completezza e la veridicità del prospetto dell’offerta;
-
-b.
-
-il rispetto della parità di trattamento dei destinatari dell’offerta;
-
-c.
-
-il finanziamento dell’offerta e la disponibilità dei mezzi;
-
-d.
-
-la disponibilità di eventuali valori mobiliari offerti in permuta.
-
-2 Il
-
-controllore allestisce un breve rapporto. L’offerente deve pubblicare questo
-rapporto nel prospetto dell’offerta.
-
-3 Se l’offerente modifica l’offerta o completa il prospetto dell’offerta (art. 15 e 17
-
-cpv. 2), il controllore allestisce anche in questo caso un breve rapporto. Questo
-rapporto deve essere pubblicato con le aggiunte o le modifiche.
-25
-26
-
-12
-
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-RS 956.1
-
-Ordinanza commissionale OPA
-
-Art. 28
-
-954.195.1
-
-Compiti del controllore dopo la pubblicazione dell’offerta
-(art. 25 e 28 lett. d LBVM)
-
-1 Dopo la pubblicazione dell’offerta il controllore verifica se le disposizioni della
-
-LBVM e delle ordinanze nonché delle eventuali decisioni della Commissione in
-relazione all’offerta sono state rispettate per tutta la durata dell’offerta. Esso verifica
-in particolare:
-a.
-
-le dichiarazioni delle transazioni secondo l’articolo 31 LBVM;
-
-b.
-
-le pubblicazioni degli esiti intermedi e finali;
-
-c.
-
-se l’offerta con esito positivo si è svolta correttamente;
-
-d.27
-
-il rispetto degli articoli 9a e 10.
-
-2
-
-Il controllore allestisce un rapporto esaustivo all’intenzione della Commissione,
-indicando le basi su cui ha fondato la sua verifica.
-Art. 29
-
-Cooperazione con la Commissione
-(art. 25 e 28 lett. d LBVM)
-
-1 Il controllore trasmette alla Commissione tutte le informazioni che essa esige per
-
-adempiere i suoi compiti.
-2 Se il controllore ha motivo di pensare che la LBVM, le ordinanze o eventuali
-
-decisioni della Commissione in relazione all’offerta siano state violate dopo la
-pubblicazione dell’offerta, lo deve segnalare immediatamente alla Commissione e le
-presenta un rapporto speciale.
-3 La Commissione può incaricare il controllore di effettuare verifiche speciali e di
-
-presentargli un pertinente rapporto.
-
-Capitolo 6:
-Rapporto del consiglio di amministrazione della società mirata
-Art. 30
-
-Principi
-(art. 29 cpv. 1 e 3 LBVM)
-
-1 Il
-
-rapporto del consiglio di amministrazione della società mirata («rapporto»)
-contiene tutte le informazioni necessarie per permettere ai destinatari dell’offerta di
-prendere la loro decisione con cognizione di causa. Il rapporto spiega in particolare
-le ripercussioni dell’offerta sulla società mirata e sui suoi azionisti. In caso di evoluzioni importanti deve essere completato.
-
-2 Le informazioni pubblicate devono essere veritiere e complete. Se contiene indica-
-
-zioni concrete sui risultati attesi della società mirata, il rapporto deve presentare le
-basi di queste informazioni e le ipotesi più importanti su cui si fondano le previsioni.
-
-27
-
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-
-13
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
-3 Il rapporto può raccomandare di accettare o di respingere l’offerta; può tuttavia
-
-anche presentare i vantaggi e gli svantaggi dell’offerta, senza formulare raccomandazioni.
-4 Il rapporto comprende una motivazione chiara e indica tutti gli elementi essenziali
-
-che hanno influenzato la presa di posizione. Esso indica il rapporto dei voti.
-5 Se la raccomandazione del consiglio di amministrazione si fonda su una valuta-
-
-zione di terzi (fairness opinion), questa costituirà parte integrante del rapporto. Le
-basi e il metodo di valutazione nonché i parametri applicati dovranno essere resi
-noti. Il rapporto contiene l’indirizzo esatto del sito Internet attraverso cui è possibile
-accedere gratuitamente alla fairness opinion nonché il luogo in cui è disponibile
-rapidamente e gratuitamente.28
-6 I terzi incaricati di allestire una fairness opinion devono essere particolarmente
-
-qualificati e indipendenti dall’offerente, dalla società mirata e dalle persone che
-agiscono d’intesa con essi.
-Art. 31
-
-Informazioni particolari
-(art. 29 cpv. 1 e 3 LBVM)
-
-1 Il rapporto indica le intenzioni di tutti gli azionisti che detengono più del 3 per
-
-cento dei diritti di voto, sempre che il consiglio di amministrazione sia a conoscenza
-di queste intenzioni.
-2 Il rapporto indica, all’occorrenza, i provvedimenti di difesa che la società mirata
-
-intende prendere o che ha già preso e le deliberazioni che sono state prese
-dall’assemblea generale in applicazione dell’articolo 29 capoverso 2 LBVM.
-3 Con il consenso della Commissione, singole informazioni possono essere omesse,
-
-se il revisore legale della società mirata attesta che interessi societari manifestamente
-preponderanti giustificano questa omissione e descrive questi interessi.
-Art. 32
-
-Conflitti di interessi
-(art. 29 cpv. 1 e 3 LBVM)
-
-1 Il rapporto precisa se per membri del consiglio di amministrazione o della dire-
-
-zione generale sussistano eventuali conflitti di interessi.
-2 In particolare deve indicare se i singoli membri del consiglio di amministrazione:
-
-28
-
-14
-
-a.
-
-hanno accordi contrattuali o altri legami con l’offerente;
-
-b.
-
-sono stati nominati su proposta dell’offerente;
-
-c.
-
-devono essere nuovamente nominati;
-
-d.
-
-sono organi o impiegati dell’offerente o di una società che intrattiene importanti relazioni d’affari con l’offerente;
-
-e.
-
-esercitano il loro mandato secondo le istruzioni dell’offerente.
-
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-
-Ordinanza commissionale OPA
-
-954.195.1
-
-3 Il rapporto indica pure le conseguenze dell’offerta per i singoli membri del consi-
-
-glio di amministrazione e della direzione generale, in particolare riguardo all’indennizzo in caso di continuazione o cessazione della loro attività.
-4 In caso di conflitti di interessi, il rapporto indica le misure che la società mirata ha
-
-adottato per impedire che questi conflitti pregiudichino i destinatari dell’offerta.
-Art. 3329
-
-Pubblicazione del rapporto
-
-1 Il rapporto può essere pubblicato nel prospetto dell’offerta.
-2 Se non è pubblicato nel prospetto dell’offerta, il rapporto deve essere pubblicato al
-
-più tardi il quindicesimo giorno di borsa che segue la pubblicazione elettronica del
-prospetto dell’offerta. Al rapporto si applicano gli articoli 6–6b. La società mirata
-pubblica il rapporto negli stessi giornali in cui è stata pubblicata l’offerta. Per il
-rispetto dei termini è determinante la pubblicazione elettronica.
-3 In luogo del rapporto integrale può essere pubblicato, negli stessi giornali in cui è
-
-stata pubblicata l’offerta, un rapporto in forma abbreviata, che contenga le indicazioni seguenti:
-a.
-
-la ragione sociale e la sede dell’offerente e della società mirata;
-
-b.
-
-le indicazioni secondo l’articolo 30 capoverso 3;
-
-c.
-
-l’indirizzo esatto del sito Internet attraverso cui è possibile accedere gratuitamente al rapporto integrale nonché il luogo in cui è disponibile rapidamente e gratuitamente.
-
-4 Alla pubblicazione delle aggiunte al rapporto si applicano i capoversi 1 e 2.
-
-Art. 34
-
-Modifica dell’offerta
-(art. 29 cpv. 1 e 3 LBVM)
-
-1 Un nuovo rapporto del consiglio d’amministrazione deve essere pubblicato dopo
-
-ogni modifica dell’offerta. Questo rapporto può essere breve.
-2 Il nuovo rapporto può essere pubblicato con l’offerta modificata.
-3 Se il rapporto non viene pubblicato con l’offerta modificata, il termine di pubblicazione di cui all’articolo 33 capoverso 2 è ridotto a otto giorni di borsa.
-
-Capitolo 7: Provvedimenti di difesa della società mirata
-Art. 35
-
-Obbligo di notifica
-(art. 29 cpv. 2 e 3 LBVM)
-
-Dal momento in cui un’offerta viene pubblicata, la società mirata notifica preventivamente alla Commissione tutti i provvedimenti di difesa che intende prendere.
-
-29
-
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-
-15
-
-954.195.1
-Art. 36
-
-Borse e commercio di valori mobiliari
-
-Provvedimenti di difesa illeciti
-(art. 29 cpv. 2 LBVM)
-
-1 Gli attivi e i passivi della società mirata includono anche le posizioni fuori bilan-
-
-cio, segnatamente quelle che risultano da contratti che comportano rischi o obblighi
-importanti.
-2 La società mirata agisce in modo illecito, quando in assenza di una deliberazione
-
-dell’assemblea generale:
-a.
-
-vende o acquista beni il cui valore o prezzo corrisponde a oltre il 10 per cento della somma di bilancio o beni che contribuiscono per oltre il 10 per cento
-alla redditività (sulla base dell’ultimo conto annuale o intermedio,
-all’occorrenza consolidato);
-
-b.
-
-vende o impegna parti dell’impresa o di valori immateriali che costituiscono l’oggetto principale dell’offerta e che sono stati indicati come tali
-dall’offerente;
-
-c.
-
-conclude, con i membri del consiglio di amministrazione o della direzione
-generale, contratti che prevedono compensi inusitatamente elevati in caso di
-una loro partenza dalla società;
-
-d.
-
-emette azioni sulla base del capitale autorizzato senza diritto di opzione degli azionisti, nella misura in cui la decisione dell’assemblea generale, che istituisce il capitale autorizzato, non preveda espressamente l’emissione di
-azioni nel caso di un’offerta. Questa disposizione si applica pure
-all’emissione di obbligazioni con diritti di conversione o d’opzione sulla base di un capitale condizionale, senza diritto di sottoscrizione prioritario degli
-azionisti;
-
-e.
-
-vende o acquista titoli di partecipazione propri o valori mobiliari della società i cui valori mobiliari sono offerti in permuta, nonché strumenti finanziari
-basati su di essi;
-
-f.
-
-emette o conferisce diritti per l’acquisto di titoli di partecipazione propri, in
-particolare diritti di conversione o di opzione.
-
-3 Le transazioni ai sensi del capoverso 2 lettere e ed f sono ammesse, se risultano:
-
-a.
-
-da un programma di partecipazione dei collaboratori; oppure
-
-b.
-
-dall’adempimento di impegni relativi a strumenti finanziari assunti prima
-della pubblicazione dell’offerta.
-
-Art. 37
-
-Provvedimenti di difesa inammissibili
-(art. 29 cpv. 3 LBVM)
-
-I provvedimenti di difesa che violano in modo manifesto il diritto societario costituiscono provvedimenti inammissibili ai sensi dell’articolo 29 capoverso 3 LBVM.
-
-16
-
-Ordinanza commissionale OPA
-
-954.195.1
-
-Capitolo 8: Dichiarazione delle transazioni
-Art. 38
-
-Dichiarazione delle parti
-(art. 31 cpv. 1 e 2 LBVM)
-
-1 Dal momento della pubblicazione dell’offerta sino allo spirare del termine supple-
-
-tivo tutte le parti coinvolte nella procedura dichiarano alla Commissione e al competente organo per la pubblicità:
-a.
-
-tutte le transazioni effettuate dalle parti su titoli di partecipazione della società mirata e sugli strumenti finanziari basati su di essi;
-
-b.
-
-in caso di un’offerta pubblica di permuta, anche tutte le transazioni sui valori
-mobiliari offerti in permuta e sugli strumenti finanziari basati su di essi.
-
-2 Lo
-
-stesso obbligo di dichiarazione incombe a chiunque agisca d’intesa con
-l’offerente (art. 11).
-Art. 39
-
-Obbligo di dichiarazione degli azionisti principali
-(art. 31 cpv. 1- 3 e 5 LBVM)
-
-Sottostanno all’obbligo di dichiarazione anche:30
-a.
-
-chiunque detiene direttamente o indirettamente una partecipazione di almeno
-il 3 per cento dei diritti di voto, esercitabili o no, della società mirata o della
-società, i cui valori mobiliari sono offerti in permuta;
-
-b.
-
-chiunque agisce d’intesa con terzi ai sensi dell’articolo 10 OBVM-FINMA31
-e detiene quindi una partecipazione di almeno il 3 per cento ai sensi della
-lettera a.
-
-Art. 40
-
-Applicazione dell’OBVM-FINMA sulle borse
-(art. 31 LBVM)
-
-Gli articoli 9–18 OBVM-FINMA32 si applicano per analogia all’obbligo di dichiarazione previsto nel presente capitolo.
-Art. 41
-
-Contenuto della dichiarazione
-(art. 31 cpv. 5 LBVM)
-
-La dichiarazione deve essere fatta quotidianamente e per ogni transazione contiene
-le indicazioni seguenti:
-
-30
-31
-32
-33
-
-a.
-
-oggetto della transazione (titoli di partecipazione o strumenti finanziari con
-le indicazioni di cui all’art. 21 cpv. 2 e 3 OBVM-FINMA33);
-
-b.
-
-genere della transazione (acquisto, alienazione, prestiti su titoli e operazioni
-simili di cui all’art. 14 OBVM-FINMA, esercizio di strumenti finanziari ecc.);
-
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-RS 954.193
-RS 954.193
-RS 954.193
-
-17
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
-c.
-
-prezzo;
-
-d.
-
-ora della chiusura;
-
-e.
-
-esecuzione in borsa o fuori borsa e identità del commerciante di valori mobiliari;
-
-f.
-
-genere e numero di tutti i titoli di partecipazione o strumenti finanziari e dei
-diritti di voto ad essi legati, detenuti alla fine della giornata dalla persona assoggettata all’obbligo di dichiarazione.
-
-Art. 42
-
-Momento della dichiarazione
-(art. 31 cpv. 5 LBVM)
-
-Le dichiarazioni devono pervenire alla Commissione e al competente organo per la
-pubblicità al più tardi alle ore 12 del giorno di borsa che segue la transazione.
-Art. 43
-
-Pubblicazione
-(art. 28 lett. c e 31 LBVM)
+###### Art. 43 Pubblicazione (art. 131 lett. c e 134 LInFi)[^90]
 
 La Commissione pubblica sul suo sito Internet le transazioni annunciate.
 
-Capitolo 9: Pubblicazione dell’esito
-Art. 44
+# Capitolo 9: Pubblicazione dell’esito
 
-Pubblicazione dell’esito intermedio
-(art. 27 e 28 lett. c LBVM)
+###### Art. 44[^91] Pubblicazione dell’esito intermedio (art. 130 e 131 lett. c LInFi)
 
-1 Il primo giorno di borsa che segue lo spirare dell’offerta l’offerente ne comunica
+<sup>1</sup> Il primo giorno di borsa che segue lo spirare dell’offerta l’offerente pubblica l’annuncio provvisorio dell’esito intermedio determinato nel modo più esatto possibile. Egli trasmette questo annuncio al competente organo per la pubblicità.
 
-nel modo più esatto possibile l’esito intermedio all’organo per la pubblicità e lo
-pubblica secondo l’articolo 6a (annuncio provvisorio dell’esito intermedio). La
-Commissione riproduce l’annuncio provvisorio dell’esito intermedio sul suo sito
-Internet.34
-2 L’annuncio definitivo dell’esito intermedio deve essere pubblicato secondo l’arti-
+<sup>2</sup> L’offerente pubblica l’annuncio definitivo dell’esito intermedio al più tardi il quarto giorno di borsa dopo lo spirare dell’offerta.
 
-colo 6b al più tardi il quarto giorno di borsa dopo lo spirare dell’offerta. La Commissione riproduce l’annuncio definitivo dell’esito intermedio sul suo sito Internet.35
-3 L’annuncio dell’esito intermedio deve indicare:
+<sup>3</sup>
 
-34
-35
+L’annuncio dell’esito intermedio deve indicare:
 
-18
+- a. il numero di titoli di partecipazione offerti all’offerente nel quadro dell’offerta: in cifre assolute e in percento dei titoli di partecipazione cui si riferisce l’offerta (tasso di esito positivo);
+- b. la partecipazione globale dell’offerente alla società bersaglio allo spirare dell’offerta (diritti di voto – esercitabili o no – e capitale): in percento di tutti i titoli di partecipazione della società bersaglio (tasso di partecipazione).
 
-a.
+<sup>4</sup> Queste indicazioni devono essere pubblicate per ogni categoria di titoli di partecipazione e ogni derivato su titoli di partecipazione cui si estende l’offerta nonché per il capitale globale.
 
-il numero di titoli di partecipazione offerti all’offerente nel quadro
-dell’offerta, in cifre assolute e in percento dei titoli di partecipazione cui si
-riferisce l’offerta (tasso di esito positivo);
+<sup>5</sup> Gli articoli 6 e 7 si applicano alla pubblicazione dell’esito intermedio.
 
-b.
+###### Art. 45[^92] Offerta condizionale (art. 130 e 131 lett. c LInFi)[^93]
 
-la partecipazione globale dell’offerente alla società mirata allo spirare
-dell’offerta (diritti di voto – esercitabili o no – e capitale) in percento di tutti
-i titoli di partecipazione della società mirata (tasso di partecipazione).
+In caso di offerta condizionale, nell’annuncio definitivo dell’esito intermedio e dell’esito finale occorre indicare di volta in volta se le condizioni sono adempiute.
 
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+###### Art. 46[^94] Termine suppletivo (art. 130 cpv. 2 e 131 lett. c LInFi)[^95]
 
-Ordinanza commissionale OPA
+<sup>1</sup> Se l’offerta ha esito positivo, l’annuncio deve menzionare il diritto di accettare successivamente l’offerta entro dieci giorni di borsa (art. 14 cpv. 5).
 
-954.195.1
+<sup>2</sup> Tale termine suppletivo di dieci giorni di borsa decorre dalla pubblicazione dell’annuncio definitivo dell’esito intermedio.
 
-4 Queste indicazioni devono essere pubblicate per ogni categoria di titoli di parteci-
+###### Art. 47 Pubblicazione dell’esito finale (art. 130 e 131 lett. c LInFi)[^96]
 
-pazione e ogni strumento finanziario cui si estende l’offerta nonché per il capitale
-globale.
-5 L’articolo 6 si applica alla pubblicazione dell’esito intermedio.36
+<sup>1</sup>
 
-Art. 4537
+Dopo il termine suppletivo sono da pubblicare:
 
-Offerta condizionale
-(art. 27 e 28 lett. c LBVM)
+- a. la partecipazione globale dell’offerente nella società bersaglio (diritti di voto – esercitabili o no – e capitale) in percento di tutti i titoli di partecipazione della società bersaglio (quota di partecipazione); e
+- b. genere e quantità dei titoli di partecipazione detenuti.
 
-In caso di offerta condizionale, nell’annuncio definitivo dell’esito intermedio e
-dell’esito finale occorre indicare di volta in volta se le condizioni sono adempiute.
-Art. 4638
+<sup>2</sup> Per il resto si applicano gli articoli 6, 7 e 44.[^97]
 
-Termine suppletivo
-(art. 27 cpv. 2 e 28 lett. c LBVM)
+# Capitolo 10: Offerte concorrenti
 
-1 Se l’offerta ha esito positivo, l’annuncio deve menzionare il diritto di accettare
+###### Art. 48 Principi in caso di diverse offerte (art. 133 LInFi)[^98]
 
-successivamente l’offerta entro dieci giorni di borsa (art. 14 cpv. 5).
-2 Tale
+<sup>1</sup> Se vengono pubblicate diverse offerte per l’acquisto di titoli di partecipazione, l’ultima offerta è denominata «offerta concorrente» e l’offerta precedente è denominata «offerta iniziale».
 
-termine suppletivo di dieci giorni di borsa decorre dalla pubblicazione
-dell’annuncio definitivo dell’esito intermedio.
-Art. 47
+<sup>2</sup> Salvo eccezioni previste nel presente capitolo, l’offerta concorrente è sottoposta a tutte le disposizioni applicabili alle offerte pubbliche di acquisto.
 
-Pubblicazione dell’esito finale
-(art. 27 e 28 lett. c LBVM)
+<sup>3</sup>
 
-1 Dopo il termine suppletivo sono da pubblicare:
+Se le disposizioni relative al prezzo minimo si applicano all’offerta concorrente, il corso della borsa secondo l’articolo 135 capoverso 2 LInFi corrisponde al corso medio ponderato in funzione del volume delle chiusure borsistiche degli ultimi 60 giorni prima:[^99]
 
-a.
+- a. della pubblicazione dell’annuncio preliminare dell’offerta iniziale; oppure
+- b. della pubblicazione del prospetto dell’offerta iniziale, se non è stato pubblicato nessun annuncio preliminare.
 
-la partecipazione globale dell’offerente nella società mirata (diritti di voto –
-esercitabili o no – e capitale) in percento di tutti i titoli di partecipazione della società mirata (quota di partecipazione); e
+<sup>4</sup> Nonostante l’ordine di pubblicazione, i destinatari delle offerte devono poter scegliere liberamente tra le diverse offerte.
 
-b.
+<sup>5</sup> La durata complessiva non deve protrarsi in modo eccessivo. La Commissione può in particolare fissare una durata massima delle diverse offerte e ridurre i termini entro i quali le offerte possono essere modificate.
 
-genere e quantità dei titoli di partecipazione detenuti.
+###### Art. 49 Parità di trattamento degli offerenti da parte della società bersaglio (art. 133 LInFi)[^100]
 
-2 Per il resto si applica l’articolo 44.
+<sup>1</sup> La società bersaglio salvaguarda il principio della parità di trattamento nei confronti di tutti gli offerenti, segnatamente fornendo a tutti le stesse informazioni.
 
-Capitolo 10: Offerte concorrenti
-Art. 48
+<sup>2</sup> Una disparità di trattamento dei singoli offerenti è ammissibile solo previo consenso della Commissione, se la società bersaglio dimostra l’esistenza di un interesse societario preponderante.
 
-Principi in caso di diverse offerte
-(art. 30 LBVM)
+###### Art. 50 Pubblicazione (art. 133 LInFi)[^101]
 
-1 Se vengono pubblicate diverse offerte per l’acquisto di titoli di partecipazione,
+<sup>1</sup> Un’offerta concorrente può essere pubblicata mediante annuncio preliminare o prospetto dell’offerta al più tardi l’ultimo giorno di borsa del termine dell’offerta iniziale.
 
-l’ultima offerta è denominata «offerta concorrente» e l’offerta precedente è denominata «offerta iniziale».
-2 Salvo eccezioni previste nel presente capitolo, l’offerta concorrente è sottoposta a
+<sup>2</sup> Se un’offerta concorrente è pubblicata mediante annuncio preliminare, il prospetto dell’offerta deve essere pubblicato al più tardi il quinto giorno di borsa successivo. La Commissione può prorogare il termine per motivi importanti.
 
-tutte le disposizioni applicabili alle offerte pubbliche di acquisto.
-36
-37
-38
+<sup>2bis</sup> Si applicano gli articoli 6–7.[^102]
 
-Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
-FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+<sup>3</sup> L’offerta concorrente dura quanto l’offerta iniziale, ma almeno dieci giorni di borsa.
 
-19
+###### Art. 51 Effetti (art. 133 LInFi)[^103]
 
-954.195.1
+<sup>1</sup> Se l’offerta concorrente spira dopo l’offerta iniziale, la scadenza di questa offerta è prorogata senz’altro fino allo spirare dell’offerta concorrente. Ciò vale anche quando l’offerta iniziale spira dopo l’offerta concorrente.
 
-Borse e commercio di valori mobiliari
+<sup>2</sup> In caso di pubblicazione di un’offerta concorrente, i destinatari possono revocare le loro dichiarazioni di accettazione dell’offerta iniziale fino al suo spirare.
 
-3 Se le disposizioni relative al prezzo minimo si applicano all’offerta concorrente, il
+<sup>3</sup> L’offerta iniziale può essere modificata alle condizioni dell’articolo 52. L’offerta iniziale e l’offerta concorrente possono essere prorogate solo previo consenso della Commissione.
 
-corso della borsa secondo l’articolo 32 capoverso 4 LBVM corrisponde al corso
-medio ponderato in funzione del volume delle chiusure borsistiche degli ultimi
-60 giorni prima:
-a.
+###### Art. 52 Modifica dell’offerta iniziale e dell’offerta concorrente (art. 133 LInFi)[^104]
 
-della pubblicazione dell’annuncio preliminare dell’offerta iniziale; oppure
+<sup>1</sup> Un’offerta può essere modificata al più tardi il quinto giorno di borsa che precede il suo spirare, eventualmente prorogato secondo l’articolo 51 capoverso 1.
 
-b.
+<sup>2</sup> La modifica di un’offerta soggiace a tutte le altre disposizioni applicabili alla pubblicazione di un’offerta.
 
-della pubblicazione del prospetto dell’offerta iniziale, se non è stato pubblicato nessun annuncio preliminare.
+<sup>3</sup> In linea di massima, l’offerta modificata deve rimanere aperta durante dieci giorni di borsa. Può essere prorogata solo con il consenso della Commissione.
 
-4 Nonostante
+# Capitolo 11: Offerta potenziale
 
-l’ordine di pubblicazione, i destinatari delle offerte devono poter
-scegliere liberamente tra le diverse offerte.
+###### Art. 53 (art. 131 lett. a LInFi)[^105]
 
-5 La durata complessiva non deve protrarsi in modo eccessivo. La Commissione può
+<sup>1</sup>
 
-in particolare fissare una durata massima delle diverse offerte e ridurre i termini
-entro i quali le offerte possono essere modificate.
-Art. 49
+Se una persona rende noto pubblicamente che considera la possibilità di sottoporre un’offerta pubblica (offerente potenziale), la Commissione può obbligare questa persona, entro un termine determinato, a:
 
-Parità di trattamento degli offerenti da parte della società mirata
-(art. 30 LBVM)
+- a. pubblicare un’offerta per la società bersaglio, o
+- b. dichiarare pubblicamente che durante un periodo di sei mesi non presenterà alcun offerta né supererà il valore soglia della quota di partecipazione che provoca l’obbligo di presentare un’offerta.
 
-1 La società mirata salvaguarda il principio della parità di trattamento nei confronti
+<sup>2</sup> La Commissione sente in precedenza l’offerente potenziale e la società bersaglio.
 
-di tutti gli offerenti, segnatamente fornendo a tutti le stesse informazioni.
-2 Una disparità di trattamento dei singoli offerenti è ammissibile solo previo consen-
+<sup>3</sup> Essa può esonerare l’offerente potenziale dall’obbligo di cui al capoverso 1 lettera b, in particolare se terzi presentano un’offerta per la società bersaglio.
 
-so della Commissione, se la società mirata dimostra l’esistenza di un interesse societario preponderante.
-Art. 50
+<sup>4</sup>
 
-Pubblicazione
-(art. 30 LBVM)
+Se le ripercussioni sono favorevoli al destinatario dell’offerta, un’offerta pubblicata più tardi dall’offerente potenziale è considerata come annunciata preliminarmente al momento della comunicazione di cui al capoverso 1, quando l’offerente potenziale:
 
-1 Un’offerta concorrente può essere pubblicata mediante annuncio preliminare o
+- a. non rispetta l’obbligo della Commissione di cui al capoverso 1;
+- b. non rispetta la sua dichiarazione di cui al capoverso 1 lettera b.
 
-prospetto dell’offerta al più tardi l’ultimo giorno di borsa del termine dell’offerta
-iniziale.
-2 Se un’offerta concorrente è pubblicata mediante annuncio preliminare, il prospetto
+# Capitolo 12: Procedura
 
-dell’offerta deve essere pubblicato al più tardi il quinto giorno di borsa successivo.
-La Commissione può prorogare il termine per motivi importanti.
-2bis Sono applicabili gli articoli 6–6b. Per il rispetto dei termini è determinante la
-pubblicazione elettronica.39
-3 L’offerta concorrente dura quanto l’offerta iniziale, ma almeno dieci giorni di
-borsa.
+###### Art. 54 Delegazioni (art. 126 cpv. 1 e 5, 131 lett. g LInFi)[^106]
 
-Art. 51
+<sup>1</sup> Le decisioni della Commissione sono emanate da una delegazione. Essa è di regola composta di tre membri. La delegazione agisce in nome della Commissione.
 
-Effetti
-(art. 30 LBVM)
+<sup>2</sup> Il presidente della Commissione nomina la delegazione e ne designa il presidente ed eventualmente il sostituto. Il presidente della Commissione o della delegazione può nominare uno o due membri supplenti.
 
-1 Se l’offerta concorrente spira dopo l’offerta iniziale, la scadenza di questa offerta è
+<sup>3</sup> La delegazione adotta le decisioni nella procedura per cui è stata costituita.
 
-prorogata senz’altro fino allo spirare dell’offerta concorrente. Ciò vale anche quando
-l’offerta iniziale spira dopo l’offerta concorrente.
-39
+<sup>4</sup> La delegazione può sempre consultare la Commissione riguardo a singole questioni.
 
-20
+###### Art. 55 Segretariato (art. 126 cpv. 1 e 131 lett. g LInFi)[^107]
 
-Introdotto dal n. I dell’O della Commissione delle OPA del 28 gen. 2013, approvata dalla
-FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+<sup>1</sup> La Commissione dispone di un segretariato permanente.
 
-Ordinanza commissionale OPA
+<sup>2</sup> Il segretariato prepara gli affari della Commissione, formula proposte alla sua attenzione ed esegue le sue decisioni. Esso corrisponde direttamente con le parti coinvolte, i terzi e le autorità.
 
-954.195.1
+<sup>3</sup> La Commissione può incaricare il segretariato di verificare ulteriori affari.
 
-2 In caso di pubblicazione di un’offerta concorrente, i destinatari possono revocare le
+<sup>4</sup>
 
-loro dichiarazioni di accettazione dell’offerta iniziale fino al suo spirare.
-3 L’offerta iniziale può essere modificata alle condizioni dell’articolo 52. L’offerta
+Il segretariato può rilasciare informazioni sull’interpretazione della LInFi e delle disposizioni di ordinanze che disciplinano il settore delle offerte pubbliche di acquisto, qualora la persona interessata:[^108]
 
-iniziale e l’offerta concorrente possono essere prorogate solo previo consenso della
-Commissione.
-Art. 52
+- a. fornisca al segretariato le precisazioni necessarie sul caso specifico; e
+- b. dimostri un interesse fondato all’ottenimento di tali informazioni.
 
-Modifica dell’offerta iniziale e dell’offerta concorrente
-(art. 30 LBVM)
+<sup>5</sup> Le informazioni del segretariato non vincolano la Commissione.
 
-1 Un’offerta può essere modificata al più tardi il quinto giorno di borsa che precede
+###### Art. 56 Parti (art. 126 cpv. 1 e 5, 131 lett. g, 139 cpv. 2 e 3 LInFi)[^109]
 
-il suo spirare, eventualmente prorogato secondo l’articolo 51 capoverso 1.
-2 La modifica di un’offerta soggiace a tutte le altre disposizioni applicabili alla
+<sup>1</sup> L’offerente, le persone che agiscono d’intesa con l’offerente (art. 11) e la società bersaglio hanno qualità di parti nella procedura.
 
-pubblicazione di un’offerta.
-3 In linea di massima, l’offerta modificata deve rimanere aperta durante dieci giorni
+<sup>2</sup> In caso di diverse offerte, ogni offerente ha qualità di parte nella procedura.
 
-di borsa. Può essere prorogata solo con il consenso della Commissione.
+<sup>3</sup>
 
-Capitolo 11: Offerta potenziale
-Art. 53
-(art. 28 lett. a LBVM)
-1 Se una persona rende noto pubblicamente che considera la possibilità di sottoporre
+L’azionista che dimostra di detenere una partecipazione di almeno il 3 per cento dei diritti di voto della società bersaglio, esercitabili o no (azionista qualificato), ha qualità di parte se:[^110]
 
-un’offerta pubblica (offerente potenziale), la Commissione può obbligare questa
-persona, entro un termine determinato, a:
-a.
+- a. ne fa richiesta alla Commissione conformemente all’articolo 57; oppure
+- b. fa opposizione conformemente all’articolo 58.
 
-pubblicare un’offerta per la società mirata, o
+<sup>4</sup>
 
-b.
+La partecipazione secondo il capoverso 3 deve essere detenuta:
 
-dichiarare pubblicamente che durante un periodo di sei mesi non presenterà
-alcun offerta né supererà il valore soglia della quota di partecipazione che
-provoca l’obbligo di presentare un’offerta.
+- a. nelle procedure concernenti la verifica dell’offerta (art. 59 e 60): dal momento della pubblicazione dell’annuncio preliminare o, se non è stato pubblicato nessun annuncio preliminare, dal momento della pubblicazione del prospetto dell’offerta;
+- b. in tutte le altre procedure (art. 61): dal momento della pubblicazione della prima decisione.[^111]
 
-2 La Commissione sente in precedenza l’offerente potenziale e la società mirata.
-3 Essa può esonerare l’offerente potenziale dall’obbligo di cui al capoverso 1 lette-
+###### Art. 57 Richiesta di un azionista qualificato (art. 139 cpv. 3 LInFi)[^112]
 
-ra b, in particolare se terzi presentano un’offerta per la società mirata.
-4 Se le ripercussioni sono favorevoli al destinatario dell’offerta, un’offerta pubblica-
+<sup>1</sup>
 
-ta più tardi dall’offerente potenziale è considerata come annunciata preliminarmente
-al momento della comunicazione di cui al capoverso 1, quando l’offerente potenziale:
-a.
+La richiesta di un azionista qualificato di ottenere la qualità di parte deve essere presentata alla Commissione entro cinque giorni di borsa:
 
-non rispetta l’obbligo della Commissione di cui al capoverso 1;
+- a. dalla pubblicazione del prospetto dell’offerta o, se l’offerta è oggetto di una prima decisione della Commissione pubblicata prima del prospetto dell’offerta, dalla pubblicazione della decisione; oppure
+- b. in tutte le altre procedure dal momento della pubblicazione della prima decisione (art. 61).[^113]
 
-b.
+<sup>1bis</sup> La pubblicazione sul sito Internet della Commissione determina l’inizio della decorrenza del termine.[^114]
 
-non rispetta la sua dichiarazione di cui al capoverso 1 lettera b.
+<sup>2</sup> Con la richiesta deve essere fornita la prova della partecipazione del richiedente.
 
-21
+<sup>3</sup> La Commissione può esigere ad ogni momento dall’azionista la prova che detiene sempre almeno il 3 per cento dei diritti di voto della società bersaglio, esercitabili o no.[^115]
 
-954.195.1
+<sup>4</sup> La qualità di parte sussiste anche per altre eventuali decisioni in relazione alla relativa offerta, purché sia data la partecipazione di cui all’articolo 56 capoverso 3.
 
-Borse e commercio di valori mobiliari
+###### Art. 58 Opposizione di un azionista qualificato (art. 126 cpv. 1 e 5, 131 lett. g LInFi)[^116]
 
-Capitolo 12: Procedura
-Art. 54
+<sup>1</sup>
 
-Delegazioni
-(art. 23 cpv. 1 e 5, 28 lett. g LBVM)
+Un azionista qualificato che sinora non ha preso parte alla procedura può fare opposizione presso la Commissione:
 
-1 Le decisioni della Commissione sono emanate da una delegazione. Essa è di regola
+- a. contro la prima decisione della Commissione relativa all’offerta: entro cinque giorni di borsa dalla pubblicazione di tale decisione;
+- b. in tutte le altre procedure (art. 61): entro cinque giorni di borsa dalla pubblicazione della decisione.[^117]
 
-composta di tre membri. La delegazione agisce in nome della Commissione.
-2 Il presidente della Commissione nomina la delegazione e ne designa il presidente
+<sup>2</sup> Un azionista qualificato, che ha richiesto tempestivamente la qualità di parte ma non ha potuto essere sentito prima della decisione, può fare opposizione entro cinque giorni di borsa dalla pubblicazione della stessa.
 
-ed eventualmente il sostituto. Il presidente della Commissione o della delegazione
-può nominare uno o due membri supplenti.
-3 La delegazione adotta le decisioni nella procedura per cui è stata costituita.
-4 La delegazione può sempre consultare la Commissione riguardo a singole que-
+<sup>3</sup> L’opposizione deve contenere una conclusione, una motivazione sommaria nonché la prova della partecipazione di cui all’articolo 56 capoversi 3 e 4.
 
-stioni.
-Art. 55
+<sup>4</sup> Se si entra nel merito dell’opposizione, la Commissione emana una decisione dopo aver sentito le parti.
 
-Segretariato
-(art. 23 cpv. 1 e 28 lett. g LBVM)
+###### Art. 59 Verifica preliminare dell’offerta (art. 126 cpv. 1 e 5, 131 lett. g LInFi)[^118]
 
-1 La Commissione dispone di un segretariato permanente.
-2 Il segretariato prepara gli affari della Commissione, formula proposte alla sua
+<sup>1</sup> L’offerente può sottoporre per verifica alla Commissione il progetto dell’annuncio preliminare o il prospetto dell’offerta prima della pubblicazione.
 
-attenzione ed esegue le sue decisioni. Esso corrisponde direttamente con le parti
-coinvolte, i terzi e le autorità.
-3 La Commissione può incaricare il segretariato di verificare ulteriori affari.
-4 Il segretariato può rilasciare informazioni sull’interpretazione della LBVM e delle
+<sup>2</sup> La Commissione avvia una procedura e invita la società bersaglio a prendere posizione. Dopo aver sentito le parti, la Commissione emana una decisione e la pubblica sul suo sito Internet.
 
-disposizioni di ordinanze che disciplinano il settore delle offerte pubbliche di acquisto, qualora la persona interessata:
-a.
+###### Art. 60 Verifica successiva dell’offerta (art. 126 cpv. 1 e 5, 131 lett. g LInFi)[^119]
 
-fornisca al segretariato le precisazioni necessarie sul caso specifico; e
+<sup>1</sup> Se l’annuncio preliminare o il prospetto dell’offerta sono pubblicati senza verifica preliminare, la Commissione avvia una procedura e invita le parti a prendere posizione.
 
-b.
+<sup>2</sup> Dopo aver sentito le parti, la Commissione emana una decisione e la pubblica sul suo sito Internet.
 
-dimostri un interesse fondato all’ottenimento di tali informazioni.
+###### Art. 61[^120] Altre procedure (art. 131 lett. g e 136 cpv. 1 LInFi; art. 41 OInFi-FINMA<sup>[^121]</sup>)
 
-5 Le informazioni del segretariato non vincolano la Commissione.
+<sup>1</sup> In tutte le altre procedure, in particolare se viene inoltrata alla Commissione una richiesta di concessione di una deroga all’obbligo di presentare un’offerta o una richiesta di constatazione di non esistenza di tale obbligo oppure se essa verifica d’ufficio una simile questione, la Commissione avvia una procedura e invita le parti a prendere posizione.
 
-Art. 56
+<sup>1bis</sup> Prima della notifica della decisione, la società bersaglio può presentare una presa di posizione del suo consiglio di amministrazione che intende pubblicare contemporaneamente alla decisione della Commissione.
 
-Parti
-(art. 23 cpv. 1 e 5, 28 lett. g, 33b cpv. 2 e 3 LBVM)
+<sup>2</sup> La Commissione emana una decisione e la pubblica sul suo sito Internet.
 
-1 L’offerente, le persone che agiscono d’intesa con l’offerente (art. 11) e la società
+<sup>3</sup>
 
-mirata hanno qualità di parti nella procedura.
-2 In caso di diverse offerte, ogni offerente ha qualità di parte nella procedura.
-3 L’azionista che dimostra di detenere una partecipazione di almeno il 3 per cento
+La società bersaglio pubblica:
 
-dei diritti di voto della società mirata, esercitabili o no (azionista qualificato), ha
-qualità di parte se:40
+- a. l’eventuale presa di posizione del suo consiglio di amministrazione (presa di posizione);
+- b. il dispositivo della decisione della Commissione; e
+- c. il termine e le condizioni nei quali un azionista qualificato può fare opposizione contro la decisione della Commissione.
 
-40
+<sup>4</sup> Gli articoli 6–7 si applicano alla pubblicazione.
 
-22
+###### Art. 62 Denuncia (art. 126 cpv. 1 e 131 lett. g LInFi)[^122]
 
-a.
+<sup>1</sup> Chiunque può denunciare presso la Commissione casi specifici rilevanti dal punto di vista del diritto in materia di acquisti.
 
-ne fa richiesta alla Commissione conformemente all’articolo 57; oppure
+<sup>2</sup> La Commissione conferma alla persona denunciante di aver ricevuto la denuncia.
 
-b.
+<sup>3</sup> Questa persona non ha qualità di parte.
 
-fa opposizione conformemente all’articolo 58.
+###### Art. 63 Principi di procedura (art. 126 cpv. 1 e 5, 131 lett. g, 139 cpv. 4 e 5 LInFi)[^123]
 
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+<sup>1</sup> La procedura è semplice e tiene conto dei tempi brevi entro i quali devono essere emanate le decisioni.
 
-Ordinanza commissionale OPA
+<sup>2</sup> In linea di principio la procedura è scritta.
 
-954.195.1
+<sup>3</sup> La delegazione o il presidente della Commissione informa le parti sullo svolgimento della procedura.
 
-4 La partecipazione secondo il capoverso 3 deve essere detenuta:
+<sup>4</sup> Il presidente della Commissione o il presidente della delegazione può convocare le parti e il controllore dell’offerta, che verifica l’offerta, ai fini di una trattativa. È tenuto un verbale della trattativa. Esso è trasmesso ai partecipanti.[^124]
 
-a.
+<sup>5</sup> Gli articoli 139 capoverso 5 LInFi e 8 OInFi-FINMA[^125] si applicano alle particolarità dello scambio di lettere.[^126]
 
-nella procedura concernente la verifica dell’offerta (art. 59 e 60): dal
-momento della pubblicazione elettronica dell’annuncio preliminare o, se non
-è stato pubblicato nessun annuncio preliminare, dal momento della pubblicazione elettronica del prospetto dell’offerta;
+<sup>6</sup> Le disposizioni legali concernenti la sospensione dei termini non sono applicabili.
 
-b.
+<sup>7</sup> I dibattiti della Commissione e delle sue delegazioni non sono aperti né al pubblico né alle parti.
 
-nella procedura concernente l’obbligo di presentare un’offerta (art. 61): dal
-momento della pubblicazione elettronica della presa di posizione del consiglio di amministrazione.41
-
-Art. 57
-
-Richiesta di un azionista qualificato
-(art. 33b cpv. 3 LBVM)
-
-1 La richiesta di un azionista qualificato di ottenere la qualità di parte deve essere
-
-presentata alla Commissione entro cinque giorni di borsa:
-a.
-
-dalla pubblicazione del prospetto dell’offerta nei giornali o, se l’offerta è
-oggetto di una prima decisione della Commissione pubblicata prima del prospetto dell’offerta, dalla pubblicazione del dispositivo della decisione nei
-giornali; oppure
-
-b.
-
-dalla pubblicazione della presa di posizione del consiglio di amministrazione
-della società mirata nei giornali nella procedura concernente l’obbligo di
-presentare un’offerta (art. 61).42
-
-2 Con la richiesta deve essere fornita la prova della partecipazione del richiedente.
-3 La Commissione può esigere ad ogni momento dall’azionista la prova che detiene
-
-sempre almeno il 3 per cento dei diritti di voto della società mirata, esercitabili o
-no.43
-4 La qualità di parte sussiste anche per altre eventuali decisioni in relazione alla
-relativa offerta, purché sia data la partecipazione di cui all’articolo 56 capoverso 3.
-
-Art. 58
-
-Opposizione di un azionista qualificato
-(art. 23 cpv. 1 e 5, 28 lett. g LBVM)
-
-1 Un azionista qualificato che sinora non ha preso parte alla procedura può fare
-
-opposizione presso la Commissione:
-
-41
-42
-43
-
-a.
-
-contro la prima decisione della Commissione relativa all’offerta: entro cinque giorni di borsa dalla pubblicazione del suo dispositivo nei giornali;
-
-b.
-
-contro una decisione relativa all’obbligo di presentare un’offerta (art. 61):
-entro cinque giorni di borsa dalla pubblicazione del suo dispositivo nei
-giornali.44
-
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-
-23
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
-2 Un azionista qualificato, che ha richiesto tempestivamente la qualità di parte ma
-
-non ha potuto essere sentito prima della decisione, può fare opposizione entro cinque
-giorni di borsa dalla pubblicazione della stessa.
-3 L’opposizione deve contenere una conclusione, una motivazione sommaria nonché
-
-la prova della partecipazione di cui all’articolo 56 capoversi 3 e 4.
-4 Se si entra nel merito dell’opposizione, la Commissione emana una decisione dopo
-
-aver sentito le parti.
-Art. 59
-
-Verifica preliminare dell’offerta
-(art. 23 cpv. 1 e 5, 28 lett. g LBVM)
-
-1 L’offerente può sottoporre per verifica alla Commissione il progetto dell’annuncio
-preliminare o il prospetto dell’offerta prima della pubblicazione.
-2 La Commissione avvia una procedura e invita la società mirata a prendere posi-
-
-zione. Dopo aver sentito le parti, la Commissione emana una decisione e la pubblica
-sul suo sito Internet.
-Art. 60
-
-Verifica successiva dell’offerta
-(art. 23 cpv. 1 e 5, 28 lett. g LBVM)
-
-1 Se l’annuncio preliminare o il prospetto dell’offerta sono pubblicati senza verifica
-
-preliminare, la Commissione avvia una procedura e invita le parti a prendere posizione.
-2 Dopo aver sentito le parti, la Commissione emana una decisione e la pubblica sul
-
-suo sito Internet.
-Art. 61
-
-Procedura concernente l’obbligo di presentare un’offerta
-
-(art. 28 lett. g, 32 cpv. 2 LBVM; art. 39 OBVM-FINMA45)
-
-1 Qualora venga inoltrata alla Commissione una richiesta di concessione di una
-
-deroga all’obbligo di presentare un’offerta o alla constatazione di non esistenza di
-tale obbligo, la Commissione avvia una procedura e invita le parti a prendere posizione.
-2 La Commissione emana una decisione e la pubblica sul suo sito Internet.
-3 La società mirata pubblica:46
-
-44
-45
-46
-
-24
-
-a.
-
-la presa di posizione del suo consiglio di amministrazione (presa di posizione);
-
-b.
-
-il dispositivo della decisione della Commissione; e
-
-c.
-
-entro quale termine e a quali condizioni un azionista qualificato può fare opposizione contro la decisione della Commissione.
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-RS 954.193
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-
-Ordinanza commissionale OPA
-
-954.195.1
-
-4 Gli articoli 6–6b si applicano alla presa di posizione.47
-5 In luogo di una presa di posizione integrale può essere pubblicata nei giornali una
-
-presa di posizione in forma abbreviata, che contenga le seguenti indicazioni:48
-a.
-
-la ragione sociale e la sede della società mirata nonché le indicazioni sui richiedenti;
-
-b.
-
-l’oggetto della richiesta e la relativa decisione del consiglio di amministrazione;
-
-c.49 l’indirizzo esatto del sito Internet attraverso cui è possibile accedere gratuitamente alla presa di posizione integrale nonché il luogo in cui è disponibile
-rapidamente e gratuitamente;
-d.
-
-il dispositivo della decisione della Commissione;
-
-e.
-
-entro quale termine e a quali condizioni un azionista qualificato può fare opposizione contro la decisione della Commissione.
-
-6 La presa di posizione integrale e un’eventuale presa di posizione in forma abbre-
-
-viata devono inoltre essere trasmesse ad almeno due fornitori di informazioni. La
-notifica avviene almeno 90 minuti prima dell’inizio o dopo la fine delle negoziazioni
-della borsa presso la quale sono quotati i titoli di partecipazione della società mirata.
-La Commissione pubblica la presa di posizione integrale e l’eventuale presa di
-posizione in forma abbreviata sul suo sito Internet.
-Art. 62
-
-Denuncia
-(art. 23 cpv. 1 e 28 lett. g LBVM)
-
-1 Chiunque può denunciare presso la Commissione casi specifici rilevanti dal punto
-
-di vista del diritto in materia di acquisti.
-2 La Commissione conferma alla persona denunciante di aver ricevuto la denuncia.
-3 Questa persona non ha qualità di parte.
-
-Art. 63
-
-Principi di procedura
-(art. 23 cpv. 1 e 5, 28 lett. g, 33b cpv. 4 e 5 LBVM)
-
-1 La procedura è semplice e tiene conto dei tempi brevi entro i quali devono essere
-emanate le decisioni.
-2 In linea di principio la procedura è scritta.
-3 La delegazione o il presidente della Commissione informa le parti sullo svolgimen-
-
-to della procedura.
-
-47
-48
-49
-
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-
-25
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
-4 Il presidente della Commissione o il presidente della delegazione può convocare le
-
-parti e il controllore dell’offerta, che verifica l’offerta, ai fini di una trattativa. È
-tenuto un verbale della trattativa. Esso è trasmesso alle parti.
-5 L’articolo 33b capoverso 5 LBVM e l’articolo 7 OBVM-FINMA50 si applicano
-alle particolarità dello scambio di lettere.
-6 Le disposizioni legali concernenti la sospensione dei termini non sono applicabili.
-7 I dibattiti della Commissione e delle sue delegazioni non sono aperti né al pubblico
-
-né alle parti.
-Art. 64
-
-Segreto d’ufficio
-(art. 23 cpv. 1 e 5, 28 lett. g LBVM)
+###### Art. 64 Segreto d’ufficio (art. 126 cpv. 1 e 5, 131 lett. g LInFi)[^127]
 
 La Commissione e i suoi collaboratori tutelano il segreto d’ufficio.
-Art. 65
 
-Pubblicazioni
-(art. 23 cpv. 1 e 5, 28 lett. g LBVM)
+###### Art. 65 Pubblicazioni (art. 126 cpv. 1 e 5, 131 lett. g LInFi)[^128]
 
-1 La Commissione pubblica la sua prassi.
-2 Se del caso può pubblicare circolari, comunicazioni e prese di posizione.
+<sup>1</sup> La Commissione pubblica la sua prassi.
 
-Art. 66
+<sup>2</sup> Se del caso può pubblicare circolari, comunicazioni e prese di posizione.
 
-Lingue
-(art. 23 cpv. 1 e 5, 28 lett. g LBVM)
+###### Art. 66 Lingue (art. 126 cpv. 1 e 5, 131 lett. g LInFi)[^129]
 
-1 Le lingue di lavoro della Commissione sono l’italiano, il tedesco, il francese e
+<sup>1</sup> Le lingue di lavoro della Commissione sono l’italiano, il tedesco, il francese e l’inglese.
 
-l’inglese.
-2 Le decisioni sono redatte in una lingua ufficiale, di regola nella lingua parlata
+<sup>2</sup> Le decisioni sono redatte in una lingua ufficiale, di regola nella lingua parlata presso la sede svizzera della società bersaglio.
 
-presso la sede svizzera della società mirata.
-Art. 67
+###### Art. 67 Termini (art. 126 cpv. 1 e 131 lett. g LInFi)[^130]
 
-Termini
-(art. 23 cpv. 1 e 28 lett. g LBVM)
+<sup>1</sup> Per il calcolo dei termini si applica l’articolo 9 OInFi-FINMA[^131].[^132]
 
-1 Per il calcolo dei termini si applica l’articolo 8 OBVM-FINMA51.
-2 La negoziazione avviene per tempo se è stata effettuata prima delle ore 24.00, ora
+<sup>2</sup> La negoziazione avviene per tempo se è stata effettuata prima delle ore 24.00, ora svizzera, dell’ultimo giorno del termine.
 
-svizzera, dell’ultimo giorno del termine.
-Art. 68
+###### Art. 68[^133] Impugnabilità delle decisioni (art. 140 LInFi)
 
-Impugnabilità delle decisioni
-(art. 33c LBVM)
+Le decisioni della Commissione possono essere impugnate mediante ricorso dinanzi all’Autorità federale di vigilanza sui mercati finanziari (FINMA) conformemente all’articolo 140 LInFi.
 
-Le decisioni della Commissione possono essere impugnate mediante ricorso dinanzi
-all’Autorità federale di vigilanza sui mercati finanziari (FINMA) conformemente
-all’articolo 33c LBVM.
+###### Art. 69[^134]
 
-50
-51
+###### Art. 70 Regolamento (art. 126 cpv. 1 e 131 lett. g LInFi)[^135]
 
-26
+La Commissione emana il proprio regolamento e lo sottopone per approvazione alla FINMA.
 
-RS 954.193
-RS 954.193
+# Capitolo 13: Entrata in vigore
 
-Ordinanza commissionale OPA
+###### Art. 71 Diritto previgente: abrogazione (art. 126 cpv. 1 e 131 lett. g LInFi)[^136]
 
-Art. 69
+L’ordinanza commissionale del 21 luglio 1997[^137] sulle offerte pubbliche di acquisto è abrogata.
 
-954.195.1
-
-Emolumenti
-(art. 23 cpv. 1 e 5, 28 lett. g LBVM)
-
-1 Per la verifica dell’offerta al momento della sua sottomissione la Commissione
-
-preleva emolumenti da ogni offerente.
-2 L’emolumento è calcolato proporzionalmente al valore della transazione:52
-
-a.
-
-0,5 per mille fino a 250 milioni di franchi;
-
-b.
-
-0,2 per mille da 250 a 625 milioni di franchi;
-
-c
-
-0,1 per mille dell’importo che supera 625 milioni di franchi.53
-
-3 L’emolumento ammonta al minimo a 50 000 franchi e al massimo a 250 000
-franchi. In casi particolari, a seconda dell’entità e della complessità della transazione, l’emolumento può essere ridotto o aumentato del 50 per cento al massimo.54
-4 Se vengono offerti valori mobiliari in permuta che sono quotati in una borsa,
-
-l’importo complessivo dell’offerta è determinato sulla base del corso medio ponderato in funzione del volume delle chiusure borsistiche degli ultimi 60 giorni che
-precedono la sottomissione dell’offerta o l’annuncio preliminare alla Commissione.
-Per valori mobiliari illiquidi o non quotati, l’emolumento è determinato sulla base
-della valutazione effettuata dal controllore.
-5 In casi particolari, segnatamente quando la società mirata o un azionista qualificato
-
-causa alla Commissione lavori supplementari, la Commissione può obbligare anche
-la società mirata e l’azionista qualificato a versare un emolumento. Tale emolumento ammonta almeno a 20 000 franchi ma non può superare l’importo pagato
-dall’offerente.
-6 La Commissione riscuote un emolumento anche quando decide in altri casi, in
-
-particolare in merito all’obbligo di presentare un’offerta. Può essere riscosso un
-emolumento anche per la verifica di richieste di informazione. A seconda dell’entità
-e della complessità del caso, tale emolumento ammonta fino a 50 000 franchi. Qualora il richiedente presenti un’offerta dopo che la delegazione ha deciso, la Commissione può detrarre questo emolumento da quello previsto nei capoversi 1–4.55
-7 La Commissione può esigere dalle parti un anticipo dell’emolumento previsto.
-
-Art. 70
-
-Regolamento
-(art. 23 cpv. 1 e 28 lett. g LBVM)
-
-La Commissione emana il proprio regolamento e lo sottopone per approvazione alla
-FINMA.
-
-52
-53
-54
-55
-
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 26 feb. 2010,
-approvata dalla FINMA il 22 aprile 2010, in vigore dal 1° giu. 2010 (RU 2010 2105).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 28 gen. 2013,
-approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
-Nuovo testo giusta il n. I dell’O della Commissione delle OPA del 26 feb. 2010,
-approvata dalla FINMA il 22 aprile 2010, in vigore dal 1° giu. 2010 (RU 2010 2105).
-
-27
-
-954.195.1
-
-Borse e commercio di valori mobiliari
-
-Capitolo 13: Entrata in vigore
-Art. 71
-
-Diritto previgente: abrogazione
-(art. 23 cpv. 1 e 28 lett. g LBVM)
-
-L’ordinanza commissionale del 21 luglio 199756 sulle offerte pubbliche di acquisto è
-abrogata.
-
-Art. 72
-
-Entrata in vigore
-(art. 23 cpv. 1 e 28 lett. g LBVM)
+###### Art. 72 Entrata in vigore (art. 126 cpv. 1 e 131 lett. g LInFi)[^138]
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-56
-
-28
-
-[RU 1997 2061, 1998 1541]
+[^1]: Ora: Autorità federale di vigilanza sui mercati finanziari.
+[^2]: RS 954.1
+[^3]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^4]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^5]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^6]: RS 958.111
+[^7]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^8]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^9]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^10]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^11]: Nuova espr. giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319). Di detta mod. è tenuto conto in tutto il presente testo.
+[^12]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^13]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^14]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^15]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^16]: Introdotti dal n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013 (RU 2013 1119). Abrogati dal n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5319).
+[^17]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^18]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^19]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^20]: RS 958.111
+[^21]: Introdotto dal n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^22]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^23]: Introdotto dal n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^24]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^25]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^26]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^27]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^28]: RS 958.111
+[^29]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^30]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^31]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^32]: Nuovo testo giusta il n. I dell’O della Commissione el 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^33]: RS 958.111
+[^34]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^35]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^36]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^37]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^38]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^39]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^40]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^41]: Introdotto dal n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^42]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^43]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^44]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^45]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^46]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^47]: RS 958.111
+[^48]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^49]: Introdotto dal n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^50]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^51]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^52]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^53]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^54]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^55]: RS 958.111
+[^56]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^57]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^58]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^59]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^60]: RS 221.302
+[^61]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^62]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^63]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^64]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^65]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^66]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^67]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^68]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^69]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^70]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^71]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^72]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^73]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^74]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^75]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^76]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^77]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^78]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^79]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^80]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^81]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^82]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^83]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^84]: RS 958.111
+[^85]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^86]: RS 958.111
+[^87]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^88]: RS 958.111
+[^89]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^90]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^91]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^92]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^93]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^94]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^95]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^96]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^97]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^98]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^99]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^100]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^101]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^102]: Introdotto dal n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013 (RU 2013 1119). Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^103]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^104]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^105]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^106]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^107]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^108]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^109]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^110]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^111]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^112]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^113]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^114]: Introdotto dal n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^115]: Nuovo testo giusta il n. I dell’O della Commissione del 28 gen. 2013, approvata dalla FINMA il 25 feb. 2013, in vigore dal 1° mag. 2013 (RU 2013 1119).
+[^116]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^117]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^118]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^119]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^120]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^121]: RS 958.111
+[^122]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^123]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^124]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^125]: RS 958.111
+[^126]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^127]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^128]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^129]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^130]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^131]: RS 958.111
+[^132]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^133]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^134]: Abrogato dal n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, con effetto dal 1° gen. 2016 (RU 2015 5319).
+[^135]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^136]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
+[^137]: [RU 1997 2061, 1998 1541]
+[^138]: Nuovo testo giusta il n. I dell’O della Commissione del 19 ott. 2015, approvata dalla FINMA il 3 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5319).
