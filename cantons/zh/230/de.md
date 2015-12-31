@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/123091/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/123104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 1
 
@@ -113,10 +113,10 @@ Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR23).
 IV. Handelsregisteramt
 § 42.39 1 Das Handelsregisteramt führt das Handelsregister und
 das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
-(Art. 9e und 10b Schlusstitel ZGB20).
+(Art. 9 e und 10 b Schlusstitel ZGB20).
 2 Es verwahrt das geschlossene Güterrechtsregister.
 3 Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates28.
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 3
 
@@ -192,7 +192,7 @@ Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
 soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
 bestehen, aus den Statuten ersichtlich ist.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 5
 
@@ -238,7 +238,10 @@ Abs. 1 und 333 Abs. 3 ZGB20.
 2 Das Adoptionsgesuch ist der KESB am Wohnsitz der Adoptiveltern einzureichen. Im Übrigen richtet sich das Verfahren nach dem
 Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom
 25. Juni 2012 (EG KESR)3.
-§ 56 b.74
+§ 56 b.74, 76 Die Zivilstandsämter melden die zusammen mit der Amtliche
+Anerkennung abgegebene Erklärung über die gemeinsame elterliche Meldepflichten
+Sorge unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen
+der sorgeberechtigten Personen.
 
 Abis. Eherecht51
 § 57. 1 Die für die Wohnsitzgemeinde der unterhaltsberechtigten
@@ -256,10 +259,8 @@ PartG22).59
 §§ 66–69.
 § 70.74
 § 71.53
-§ 72.53
-§§ 73–75.74
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 7
 
@@ -267,6 +268,8 @@ PartG22).59
 
 EG ZGB
 
+§ 72.53
+§§ 73–75.74
 §§ 76–81.74
 § 82.74
 §§ 83 und 84.74
@@ -277,7 +280,7 @@ EG ZGB
 §§ 102–107.74
 §§ 108–116.74
 § 117.74
-§ 117 a–117 m.74
+§§ 117 a–117 m.74
 
 C. Findelkinder
 § 118. 1 Findelkinder erhalten das Gemeindebürgerrecht derjenigen Gemeinde, in welcher sie gefunden worden sind.
@@ -292,14 +295,13 @@ D. Betreibungsrechtliche Bestimmungen
 Eigenschuld betrieben und ist sein Anteil am Gesamtgut gepfändet
 worden, teilt dies der Betreibungsbeamte der unteren Aufsichtsbehörde
 in Betreibungssachen mit.
-§ 121.38
-
 8
 
 EG ZGB
 
 230
 
+§ 121.38
 § 122.73 1 Der Konkurs- oder Betreibungsbeamte befragt den
 Schuldner in jedem Konkurs- oder Pfändungsfall, ob gegen ihn zugunsten folgender Personen Eigentums- oder Forderungsansprüche bestehen:
 a. Kinder unter seiner elterlichen Sorge,
@@ -326,7 +328,7 @@ Gemeinde abzugeben.
 Abis.38
 § 124 a.38
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 9
 
@@ -393,7 +395,7 @@ der Einsprachen einzelner Erben anordnen.
 § 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB20
 erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG2.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 11
 
@@ -467,7 +469,7 @@ I. Recht zu bauen und zu graben
 § 168. Wird jemand dadurch, dass ein Grundeigentümer sein
 Eigentumsrecht überschreitet (Art. 679 und 684 ZGB20), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 13
 
@@ -539,7 +541,7 @@ V. Einfriedigung
 Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt,
 jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 15
 
@@ -605,7 +607,7 @@ nicht verpflichtet, im Interesse des Fusswegberechtigten, welcher hohe
 Lasten tragen will, die Bäume längs des Fussweges höher als zwei
 Meter aufzustücken.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 17
 
@@ -674,7 +676,7 @@ und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Priva
 der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz12),
 a.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 19
 
@@ -752,7 +754,7 @@ werden.
 2 Der Verpfänder ist berechtigt, das Pfand jederzeit durch Zahlung
 des Darlehens und der Zinsen einzulösen.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 21
 
@@ -817,7 +819,7 @@ Beurkundung herstellen (Art. 948 ZGB20).
 2 Das Obergericht erlässt die näheren Vorschriften über die Art der
 Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 23
 
@@ -880,7 +882,7 @@ Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 25
 
@@ -957,7 +959,7 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 27
 
@@ -1010,7 +1012,7 @@ Dritter Titel: Übergangs- und Schlussbestimmungen
 I. Eheliches Güterrecht
 § 251.39 Erklärungen über die Beibehaltung des bisherigen ordentlichen Güterstandes sowie über die Unterstellung unter den neuen
 ordentlichen Güterstand können beim Handelsregisteramt abgegeben
-werden (Art. 9e und 10b Schlusstitel ZGB20).
+werden (Art. 9 e und 10 b Schlusstitel ZGB20).
 
 II. Persönliches Eherecht
 § 252.
@@ -1023,7 +1025,7 @@ IV. Vormundschaftsrecht
 § 257. Vormundschaften über Personen, deren Aufenthalt unbekannt ist, werden als Beistandschaften fortgeführt.
 § 258.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 29
 
@@ -1089,7 +1091,7 @@ entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
 ZGB20).
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 31
 
@@ -1168,7 +1170,7 @@ LS 211.1.
 4 LS 242.
 2
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 33
 
@@ -1270,7 +1272,7 @@ Kraft seit 1. Januar 2008.
 60 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
 
-1. 1. 14 - 83
+1. 1. 16 - 91
 
 35
 
@@ -1310,5 +1312,7 @@ vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 2013.
 75 Eingefügt durch G vom 25. November 2012 (OS 68, 311; ABl 2010, 2402). In
 Kraft seit 1. November 2013.
+76 Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
+11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
 
 36
