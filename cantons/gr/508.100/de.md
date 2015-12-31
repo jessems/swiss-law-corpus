@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "508.100"
 title: "Verordnung über das Bestattungswesen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45179/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8419"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 508.100
 
 Verordnung über das Bestattungswesen
-Vom 27. Oktober 1998 (Stand 1. Januar 2007)
+Vom 27. Oktober 1998 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 5 des Gesetzes über das Gesundheitswesen des Kantons Graubünden vom 2. Dezember 19841)
 von der Regierung erlassen am 27. Oktober 1998
@@ -59,19 +59,19 @@ Die Exhumierung einer Leiche vor Ablauf der Grabesruhefrist ist verboten.
 Das zuständige Amt kann auf begründetes Gesuch der Angehörigen oder der
 Gemeinde eine Ausnahmebewilligung erteilen. *
 Art. 6
-Mitwirkung des Bezirksarztes
+Mitwirkung des Amtsarztes *
 1
-Vor der Exhumierung ist der Bezirksarzt beizuziehen, der die notwendigen sanitätspolizeilichen Anordnungen trifft.
+Vor der Exhumierung ist der Amtsarzt beizuziehen, der die notwendigen sanitätspolizeilichen Anordnungen trifft. *
 Art. 7
 Transport von exhumierten Leichen
 1
-Eine exhumierte Leiche darf nur mit Bewilligung und nach Weisung des Bezirks arztes transportiert werden.
+Eine exhumierte Leiche darf nur mit Bewilligung und nach Weisung des Amtsarztes transportiert werden. *
 
 3. Leichenpass
 Art. 8
 Ausstellung
 1
-Leichenpässe werden von den Bezirksärzten und deren Stellvertretern ausgestellt.
+Leichenpässe werden von den Amtsärzten und deren Stellvertretern ausgestellt. *
 
 4. Schlussbestimmung
 Art. 9
@@ -95,21 +95,41 @@ AGS 1984, 1241 und AGS 1993, 2885
 Beschluss
 27.10.1998
 24.10.2006
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 
 Inkrafttreten
 01.12.1998
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
 Art. 5 Abs. 2
+Art. 6
+Art. 6 Abs. 1
+Art. 7 Abs. 1
+Art. 8 Abs. 1
 
 Änderung
 Erstfassung
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 4297
+2015-019
+2015-019
+2015-019
+2015-019
 
 3
 
@@ -119,20 +139,40 @@ AGS Fundstelle
 Element
 Erlass
 Art. 5 Abs. 2
+Art. 6
+Art. 6 Abs. 1
+Art. 7 Abs. 1
+Art. 8 Abs. 1
 
 4
 
 Beschluss
 27.10.1998
 24.10.2006
+23.06.2015
+23.06.2015
+23.06.2015
+23.06.2015
 
 Inkrafttreten
 01.12.1998
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 4297
+2015-019
+2015-019
+2015-019
+2015-019
