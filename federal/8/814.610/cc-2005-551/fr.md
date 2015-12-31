@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/551"
 title: "Ordonnance du 22 juin 2005 sur les mouvements de déchets (OMoD)"
 short: "OMoD"
 lang: "fr"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-551-20140501-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/551/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-551-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mouvements de déchets
 814.610
 
 (OMoD1)
-du 22 juin 2005 (Etat le 1er mai 2014)
+du 22 juin 2005 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu les art. 30b, al. 1, 30f, al. 1 à 3, 30g, al. 1, 39, al. 1, et 46, al. 2, de la loi
@@ -67,6 +67,11 @@ b.
 
 aux eaux usées dont le déversement dans les égouts est autorisé;
 
+c.
+
+aux déchets radioactifs soumis à la législation sur la radioprotection ou à la
+législation sur l’énergie nucléaire;
+
 RO 2005 4199
 1
 RO 2005 4423
@@ -83,12 +88,8 @@ Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1e
 1
 
 814.610
-c.
 
 Protection de l’équilibre écologique
-
-aux déchets radioactifs soumis à la législation sur la radioprotection ou à la
-législation sur l’énergie nucléaire;
 
 d.6 aux sous-produits animaux selon l’ordonnance du 23 juin 2004 concernant
 l’élimination des sous-produits animaux7.
@@ -103,10 +104,7 @@ b.
 les dispositions de la législation sur les explosifs concernant le commerce
 d’explosifs.
 
-c.
-
-...8
-
+c.8 …
 Art. 2
 
 Listes des déchets et des procédés d’élimination9
@@ -243,8 +241,9 @@ Protection de l’équilibre écologique
 
 ciaux avant de les remettre si cette opération n’a pas pour but de soumettre les
 déchets à des prescriptions moins sévères en réduisant leur teneur en polluants.
-5 Le mélange et la dilution d’autres déchets soumis à contrôle sont régis par les prescriptions de l’ordonnance du 10 décembre 1990 sur le traitement des déchets12.
+5 Le mélange et la dilution d’autres déchets soumis à contrôle sont régis par les
 
+prescriptions de l’ordonnance du 4 décembre 2015 sur les déchets12.13
 Art. 6
 
 Documents de suivi pour les déchets spéciaux
@@ -299,10 +298,13 @@ Etiquetage des déchets spéciaux
 lages servant au transport de déchets spéciaux:
 
 12
+13
 
 4
 
 RS 814.600
+Nouvelle teneur selon le ch. 8 de l’annexe 6 de l’O du 4 déc. 2015 sur les déchets, en
+vigueur depuis le 1er janv. 2016 (RO 2015 5699).
 
 Mouvements de déchets. O
 
@@ -348,7 +350,7 @@ b.
 les entreprises qui réceptionnent uniquement des piles ou des accumulateurs
 qu’elles sont tenues de reprendre aux termes de l’annexe 2.15 de
 l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits
-chimiques13 et qui se bornent à les stocker provisoirement;
+chimiques14 et qui se bornent à les stocker provisoirement;
 
 c.
 
@@ -372,7 +374,7 @@ Demande d’autorisation
 
 La demande d’autorisation doit fournir des indications sur:
 
-13
+14
 
 a.
 
@@ -423,7 +425,7 @@ manière respectueuse de l’environnement.
 3 Elle octroie l’autorisation pour cinq ans au plus.
 4 Elle envoie aussitôt une copie de l’autorisation à l’Office fédéral de l’environne-
 
-ment (OFEV).14
+ment (OFEV).15
 Art. 11
 
 Contrôle à la réception de déchets spéciaux
@@ -449,15 +451,15 @@ l’entreprise remettante.
 3 La réception se fait auprès de l’entreprise d’élimination. Cette dernière peut aussi
 procéder à la réception auprès de l’entreprise remettante, à condition qu’il s’agisse
 de déchets de production générés régulièrement à cet endroit, dont la composition
-est connue et stable.15
+est connue et stable.16
 4 Si une entreprise d’élimination constate qu’elle n’est pas habilitée à réceptionner
 
 les déchets spéciaux remis ou que ceux-ci ne correspondent pas aux indications
 figurant dans les documents de suivi, elle les renvoie à l’entreprise remettante ou se
 charge, d’entente avec cette entreprise, de les remettre à un tiers habilité. Si les
 
-14
 15
+16
 
 6
 
@@ -470,14 +472,14 @@ Mouvements de déchets. O
 
 814.610
 
-déchets présentent un danger pour l’environnement, elle en informe l’autorité cantonale.16
-Art. 1217
+déchets présentent un danger pour l’environnement, elle en informe l’autorité cantonale.17
+Art. 1218
 
 Obligation de déclarer
 
 1 Toute entreprise d’élimination qui réceptionne des déchets spéciaux et doit dispo-
 
-ser pour cela d’une autorisation est tenue de déclarer à l’OFEV et à l’autorité cantonale la réception de déchets spéciaux accompagnés de documents de suivi18 ou pour
+ser pour cela d’une autorisation est tenue de déclarer à l’OFEV et à l’autorité cantonale la réception de déchets spéciaux accompagnés de documents de suivi19 ou pour
 lesquels l’entreprise remettante doit conserver une pièce justificative, en fournissant
 les indications suivantes:
 a.
@@ -498,7 +500,7 @@ les codes des procédés d’élimination utilisés;
 
 e.
 
-le numéro du document de suivi19.
+le numéro du document de suivi20.
 
 2 Toute entreprise d’élimination qui réceptionne d’autres déchets soumis à contrôle
 
@@ -532,10 +534,10 @@ Art. 13
 
 ser qu’il s’agit de déchets spéciaux à remettre avec des documents de suivi que si:
 a.
-16
 17
 18
 19
+20
 
 les documents de suivi requis au sens de l’annexe 1 sont joints;
 Introduit par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014
@@ -582,7 +584,7 @@ Art. 14
 1 L’exportation de déchets au sens de la Convention de Bâle n’est autorisée que vers
 
 des pays:
-a.20 qui sont membres de l’OCDE ou de l’UE; et
+a.21 qui sont membres de l’OCDE ou de l’UE; et
 b.
 
 qui sont signataires de la Convention de Bâle ou avec lesquels il a été passé
@@ -594,8 +596,8 @@ partir de pays qui sont signataires de la Convention de Bâle ou avec lesquels i
 passé un accord au sens de l’art. 11 de la Convention de Bâle.
 3 Sont considérés comme des déchets au sens de la Convention de Bâle:
 
-20
 21
+22
 
 8
 
@@ -614,7 +616,7 @@ d’autres déchets qui remplissent une des conditions suivantes:
 de Bâle et présentent une caractéristique de danger au sens de
 l’annexe III de cette convention,
 2. ils figurent à l’annexe II ou à l’annexe VIII de la Convention de Bâle,
-3.21 ils figurent sur la liste orange de la Décision du Conseil de l’OCDE.
+3.22 ils figurent sur la liste orange de la Décision du Conseil de l’OCDE.
 
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014
 (RO 2014 193).
@@ -633,7 +635,7 @@ Autorisation obligatoire
 
 814.610
 
-1 Quiconque exporte des déchets doit disposer d’une autorisation de l’OFEV22. Une
+1 Quiconque exporte des déchets doit disposer d’une autorisation de l’OFEV23. Une
 
 copie de l’autorisation doit être présentée à la douane suisse au passage de la frontière.
 2 Aucune autorisation n’est requise pour exporter des déchets:
@@ -652,7 +654,7 @@ b.
 dans un pays membre de l’OCDE ou de l’UE, s’il s’agit d’échantillons de
 déchets exportés pour vérifier les possibilités techniques de leur élimination;
 il n’est permis d’exporter que le nombre d’échantillons nécessaire et aucun
-ne doit peser plus de 25 kg.23
+ne doit peser plus de 25 kg.24
 
 3 Le DETEC définit dans une ordonnance les procédés d’élimination considérés
 
@@ -662,21 +664,21 @@ comme une valorisation; il se fonde sur la Convention de Bâle.
 tion au sens de l’al. 2 que s’il s’est procuré au préalable des documents attestant que
 la valorisation prévue est respectueuse de l’environnement. Il est tenu de conserver
 les documents pendant un an au moins à compter de la date d’exportation.
-Art. 1624
+Art. 1625
 
 Demande
 
 1 La demande d’autorisation d’exporter doit comprendre les documents suivants:
 
-a.25 la preuve que les conditions régissant l’autorisation d’exporter mentionnées
+a.26 la preuve que les conditions régissant l’autorisation d’exporter mentionnées
 à l’art. 17, let. a à f, sont remplies;
 b.
 
-22
-
 23
+
 24
 25
+26
 
 une copie du contrat au sens de l’annexe 2 passé entre l’exportateur et
 l’entreprise d’élimination située à l’étranger et, en cas de transmission des
@@ -713,7 +715,7 @@ d’obtenir leur accord.
 4 L’OFEV informe le canton où les déchets à exporter se situent de la réception de la
 demande.
 
-Art. 1726
+Art. 1727
 
 Conditions régissant l’autorisation d’exporter
 
@@ -727,13 +729,17 @@ b.
 si l’élimination est respectueuse de l’environnement et correspond à l’état de
 la technique;
 
-c.
-
-des déchets urbains, mâchefers d’incinération des déchets urbains, déchets
-de la voirie, déchets provenant des stations publiques d’épuration des eaux et
-déchets de chantier combustibles, non triés, s’ils ne peuvent pas être éliminés en Suisse ou si leur exportation est régie par un accord passé dans le cadre d’une collaboration régionale transfrontière;
-
-d.27 si les déchets ne sont pas exportés en vue d’être stockés définitivement dans
+c.28 si les déchets ci-après ne peuvent pas être éliminés en Suisse ou si leur
+exportation est régie par un accord passé dans le cadre d’une collaboration
+régionale transfrontière:
+1. les déchets urbains et les déchets de composition analogue provenant
+des entreprises,
+2. les mâchefers provenant d’installations où sont incinérés des déchets
+urbains ou des déchets de composition analogue,
+3. les déchets de la voirie et des stations publiques d’épuration des eaux
+usées,
+4. les déchets de chantier combustibles non triés;
+d.29 si les déchets ne sont pas exportés en vue d’être stockés définitivement dans
 une décharge; font exception à cette disposition:
 1. les déchets exportés dans le cadre d’une collaboration régionale transfrontière régie par un contrat,
 2. les mâchefers d’incinération de déchets urbains importés dont la reprise
@@ -741,41 +747,38 @@ a été requise dans la demande d’importation,
 3. les déchets destinés à être mis en décharge souterraine,
 4. les matériaux d’excavation et déblais de découverte et de percement
 non pollués destinés à être stockés dans des décharges des zones frontalières;
-e.
-
-s’il a reçu l’accord du pays d’importation et des pays de transit requis par la
-Convention de Bâle et la Décision du Conseil de l’OCDE;
-
-f.28 si une garantie financière suffisante au sens de l’art. 20 a été fournie.
-
-26
 27
 28
+29
 
 10
 
 Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6259).
+Nouvelle teneur selon le ch. 8 de l’annexe 6 de l’O du 4 déc. 2015 sur les déchets, en
+vigueur depuis le 1er janv. 2016 (RO 2015 5699).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014
-(RO 2014 193).
-Introduite par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014
 (RO 2014 193).
 
 Mouvements de déchets. O
 
-Art. 18
+e.
 
 814.610
+
+s’il a reçu l’accord du pays d’importation et des pays de transit requis par la
+Convention de Bâle et la Décision du Conseil de l’OCDE;
+
+f.30 si une garantie financière suffisante au sens de l’art. 20 a été fournie.
+Art. 18
 
 Limitation de la validité de l’autorisation
 
 1 L’OFEV limite la validité de l’autorisation à un an au plus.
-2 Si
+2 Si l’entreprise d’élimination située dans le pays d’importation dispose d’un con-
 
-l’entreprise d’élimination située dans le pays d’importation dispose d’un
-consentement préalable d’importation au sens du chapitre II D, ch. 2, cas 2, de la
-Décision du Conseil de l’OCDE, l’OFEV peut limiter la validité de l’autorisation à
-trois ans au plus.
+sentement préalable d’importation au sens du chapitre II D, ch. 2, cas 2, de la Décision du Conseil de l’OCDE, l’OFEV peut limiter la validité de l’autorisation à trois
+ans au plus.
 Art. 19
 
 Délais de traitement et information du canton concerné
@@ -785,11 +788,11 @@ Délais de traitement et information du canton concerné
 par l’autorité compétente du pays d’importation, d’un accusé de réception de la notification.
 2 Si la législation du pays d’importation ou d’un pays de transit prévoit des délais
 
-prolongés pour envoyer l’accord à l’importation ou au transit, l’OFEV rend sa décision au plus tard cinq jours après avoir reçu l’avis de ce pays. 29
+prolongés pour envoyer l’accord à l’importation ou au transit, l’OFEV rend sa décision au plus tard cinq jours après avoir reçu l’avis de ce pays. 31
 3 L’OFEV envoie une copie de la décision au canton dans lequel se trouvent les
 
 déchets qu’il est prévu d’exporter.
-Art. 2030
+Art. 2032
 
 Garantie financière
 
@@ -817,12 +820,12 @@ leur élimination (y compris les analyses).
 
 5 La garantie financière doit être souscrite pour une durée couvrant au moins la
 
-période de validité de l’autorisation et les 360 jours suivants. L’OFEV lève la garantie à la demande de l’exportateur dès que celui-ci prouve, au moyen de la confirmation d’élimination visée à l’annexe 2, ch. 1, let. e, que l’élimination des déchets à
-l’étranger a bien eu lieu.
+période de validité de l’autorisation et les 360 jours suivants. L’OFEV lève la garan30
+31
+32
 
-29
-30
-
+Introduite par le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014
+(RO 2014 193).
 Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6259).
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014
@@ -831,9 +834,12 @@ Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1
 11
 
 814.610
-Art. 21
 
 Protection de l’équilibre écologique
+
+tie à la demande de l’exportateur dès que celui-ci prouve, au moyen de la confirmation d’élimination visée à l’annexe 2, ch. 1, let. e, que l’élimination des déchets à
+l’étranger a bien eu lieu.
+Art. 21
 
 Obligation d’informer
 
@@ -868,16 +874,16 @@ b.
 si ceux-ci proviennent d’un pays membre de l’OCDE ou de l’UE, s’il s’agit
 d’échantillons de déchets importés pour vérifier les possibilités techniques
 de leur élimination; il n’est permis d’importer que le nombre d’échantillons
-nécessaire et aucun ne doit peser plus de 25 kg.31
+nécessaire et aucun ne doit peser plus de 25 kg.33
 
-Art. 2332
+Art. 2334
 
 Conditions régissant l’accord
 
 1 L’OFEV donne son accord à l’importation:
 
-31
-32
+33
+34
 
 12
 
@@ -896,6 +902,14 @@ reprise a été requise dans la demande d’exportation;
 c.
 
 si les capacités pour éliminer les déchets sont suffisantes;
+Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014
+(RO 2014 193).
+Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6259).
+
+Mouvements de déchets. O
+
+814.610
 
 d.
 
@@ -908,23 +922,15 @@ si l’entreprise d’élimination concernée dispose des autorisations nécessa
 f.
 
 s’il a reçu un formulaire de notification dûment rempli;
-Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014
-(RO 2014 193).
-Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6259).
-
-Mouvements de déchets. O
 
 g.
-
-814.610
 
 s’il a reçu un contrat écrit, au sens de l’annexe 2, passé entre l’exportateur
 situé à l’étranger et l’entreprise d’élimination.
 
 2 L’OFEV consulte au préalable les cantons concernés.
 
-Art. 2433
+Art. 2435
 
 Limitation de la validité de l’accord
 
@@ -970,11 +976,7 @@ Confirmation de l’élimination
 
 Sur le document de suivi, l’entreprise d’élimination doit confirmer à l’exportateur,
 aux autorités compétentes du pays d’exportation et des pays de transit ainsi qu’à
-l’OFEV, dans les 30 jours suivant l’achèvement de l’élimination, mais au plus tard
-un an après la livraison des déchets, que ces derniers ont été éliminés de manière
-respectueuse de l’environnement.
-
-33
+35
 
 Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6259).
@@ -984,6 +986,10 @@ Nouvelle teneur selon le ch. I de l’O du 11 nov. 2009, en vigueur depuis le 1e
 814.610
 
 Protection de l’équilibre écologique
+
+l’OFEV, dans les 30 jours suivant l’achèvement de l’élimination, mais au plus tard
+un an après la livraison des déchets, que ces derniers ont été éliminés de manière
+respectueuse de l’environnement.
 
 Section 4
 
@@ -996,7 +1002,7 @@ Contrôle lors du transit
 1 Le transit de déchets par la Suisse n’est admis que si ce transit a été notifié à
 
 l’OFEV et que celui-ci ne l’a pas interdit dans les 30 jours après que l’autorité
-compétente du pays d’importation a accusé réception du formulaire de notification.34
+compétente du pays d’importation a accusé réception du formulaire de notification.36
 1bis Aucune notification n’est nécessaire pour le transit de déchets destinés à être
 valorisés et qui figurent:
 
@@ -1006,7 +1012,7 @@ dans la liste verte de la Décision du Conseil de l’OCDE; ou
 
 b.
 
-dans l’annexe IX de la Convention de Bâle. 35
+dans l’annexe IX de la Convention de Bâle. 37
 
 2 L’OFEV accuse réception du formulaire de notification, dans un délai de trois
 
@@ -1045,11 +1051,10 @@ a.
 
 la Convention de Bâle;
 
-b. 36 l'appendice 8 de la Décision du Conseil de l’OCDE; ou
-
-34
-35
+b. 38 l'appendice 8 de la Décision du Conseil de l’OCDE; ou
 36
+37
+38
 
 14
 
@@ -1064,11 +1069,10 @@ Mouvements de déchets. O
 
 814.610
 
-c.37 annexes IA et IB du règlement (CE) no 1013/200638.
+c.39 annexes IA et IB du règlement (CE) no 1013/200640.
 2 L’OFEV met à disposition les formulaires de notification et les documents de
-
-suivi39 de la Convention de Bâle et de la Décision du Conseil de l’OCDE
-dans une banque de données électronique. 40
+suivi41 de la Convention de Bâle et de la Décision du Conseil de l’OCDE dans une
+banque de données électronique. 42
 3 Quiconque exporte des déchets doit:
 
 a.
@@ -1120,14 +1124,14 @@ transit des déchets ne doivent pas être notifiés à l’OFEV.
 8 Quiconque effectue une exportation ou une importation de déchets non soumise à
 
 autorisation au sens de l’art. 15, al. 2, ou de l’art. 22, al. 2, doit, si leur quantité
-dépasse 20 kg, veiller à ce que les déchets soient accompagnés du formulaire figurant à l’annexe VII du règlement (CE) no 1013/2006 dûment rempli.41
-
-37
-38
+dépasse 20 kg, veiller à ce que les déchets soient accompagnés du formulaire figurant à l’annexe VII du règlement (CE) no 1013/2006 dûment rempli.43
 
 39
 40
+
 41
+42
+43
 
 Nouvelle teneur selon le ch. I de l’O du 18 déc. 2013, en vigueur depuis le 1er mai 2014
 (RO 2014 193).
@@ -1150,13 +1154,17 @@ Protection de l’équilibre écologique
 
 Étiquetage des déchets spéciaux
 
-1 Les déchets spéciaux destinés à être importés doivent, pour leur transport en Suis-
+1 Les
 
-se, être étiquetés au sens de l’art. 7 ou porter une mention équivalente en usage dans
-le pays d’origine, en langue française, allemande, italienne ou anglaise.
-2 Les déchets spéciaux destinés à être exportés doivent, pour leur transport en Suis-
+déchets spéciaux destinés à être importés doivent, pour leur transport en
+Suisse, être étiquetés au sens de l’art. 7 ou porter une mention équivalente en usage
+dans le pays d’origine, en langue française, allemande, italienne ou anglaise.
 
-se, être étiquetés au sens de l’art. 7.
+2 Les
+
+déchets spéciaux destinés à être exportés doivent, pour leur transport en
+Suisse, être étiquetés au sens de l’art. 7.
+
 3 La responsabilité de l’étiquetage incombe:
 
 a.
@@ -1213,8 +1221,7 @@ En cas de trafic illicite
 
 avis de l’autorité compétente du pays d’importation, l’OFEV oblige
 l’exportateur dont le comportement est de nature à faire considérer le mouvement
-transfrontière effectué comme un trafic illicite au sens de l’art. 9, al. 1, de la
-Convention de Bâle à reprendre les déchets exportés.
+transfrontière effectué comme un trafic illicite au sens de l’art. 9, al. 1, de la Convention de Bâle à reprendre les déchets exportés.
 
 16
 
@@ -1301,7 +1308,7 @@ Protection de l’équilibre écologique
 
 vertu de la présente ordonnance que s’il a reçu l’autorisation ou l’accord de l’autre
 autorité fédérale.
-Art. 3942
+Art. 3944
 
 Aides à l’exécution
 
@@ -1324,11 +1331,11 @@ veillent à ce que les entreprises d’élimination qui entretiennent des sites
 d’exploitation sur leur territoire respectent l’obligation de déclarer.
 
 3 Ils apportent leur concours aux services douaniers pour le prélèvement et l’analyse
-d’échantillons de déchets. 43
+d’échantillons de déchets. 45
 4 Si une reprise des déchets est requise en vertu de la présente ordonnance, les can-
 
 tons compétents au sens de l’al. 5 veillent à ce que les déchets soient éliminés dans
-le respect de l’environnement. 44
+le respect de l’environnement. 46
 5 Est compétent en matière d’élimination des déchets:
 
 a.
@@ -1340,7 +1347,7 @@ b.
 le canton où le détenteur de ces déchets a son siège, lorsque leur origine
 n’est pas connue ou qu’ils proviennent de plusieurs cantons, ou le canton
 frontalier concerné, lorsque le siège du détenteur des déchets est situé à
-l’étranger. 45
+l’étranger. 47
 
 Art. 41
 
@@ -1352,10 +1359,10 @@ au sens de l’art. 12 et les données concernant les exportations de déchets s
 2 Pour toute exportation de déchets spéciaux, il saisit dans la banque de données les
 
 informations suivantes:
-42
-43
 44
 45
+46
+47
 
 18
 
@@ -1467,8 +1474,8 @@ Protection de l’équilibre écologique
 3 Si les services douaniers s’opposent à l’exportation, à l’importation ou au transit de
 
 déchets, ils en informent l’OFEV. Ce dernier prend alors une décision concernant la
-reprise ou le refoulement des déchets. 46
-4 ...47
+reprise ou le refoulement des déchets. 48
+4 …49
 
 Chapitre 5
 
@@ -1490,13 +1497,13 @@ ordonnance restent valables dans les délais indiqués:
 a.
 
 les autorisations délivrées en vertu de l’art. 16 de l’ordonnance du
-12 novembre 1986 sur les mouvements de déchets spéciaux48;
+12 novembre 1986 sur les mouvements de déchets spéciaux50;
 
 b.
 
 les autorisations délivrées en vertu de l’art. 7 de l’ordonnance du 14 janvier
 1998 sur la restitution, la reprise et l’élimination des appareils électriques et
-électroniques49.
+électroniques51.
 
 2 Les autorisations d’exporter délivrées par l’OFEV avant l’entrée en vigueur de la
 
@@ -1514,10 +1521,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-46
-47
 48
 49
+50
+51
 
 20
 
@@ -1527,15 +1534,14 @@ Abrogé par le ch. I de l’O du 11 nov. 2009, avec effet au 1er janv. 2010 (RO 
 [RO 1987 55, 2005 2695 ch. II 12]
 RS 814.620
 
-814.610
-
 Mouvements de déchets. O
 
+814.610
 Annexe 1
 (art. 6, al. 1; 11, al. 2; 13, al. 1 et 2)
 
-Documents de suivi pour les mouvements de déchets spéciaux
-à l’intérieur de la Suisse
+Documents de suivi pour les mouvements de déchets spéciaux à
+l’intérieur de la Suisse
 1
 
 Contenu, utilisation et forme
@@ -1589,6 +1595,7 @@ remettante dans les 25 jours ouvrables suivant la livraison des déchets spécia
 L’entreprise remettante doit conserver durant cinq ans au moins le document
 de suivi rempli avant le début du transport et celui qui a été renvoyé par
 l’entreprise d’élimination.
+
 21
 
 814.610
@@ -1603,7 +1610,7 @@ ultérieurement.
 
 1.7
 
-L’OFEV définit la forme des documents de suivi50.
+L’OFEV définit la forme des documents de suivi52.
 
 2
 
@@ -1647,7 +1654,12 @@ avant le début du transport:
 5. le nom et l’adresse de l’entreprise d’élimination,
 6. la signature de l’entreprise remettante et celle du transporteur.
 
-50
+2.4
+
+L’entreprise d’élimination confirme la réception des déchets par sa signature; elle doit conserver le document de suivi collectif durant cinq ans au
+moins.
+
+52
 
 22
 
@@ -1657,11 +1669,6 @@ et de la logistique, Vente des publications fédérales, 3003 Berne.
 Mouvements de déchets. O
 
 814.610
-
-2.4
-
-L’entreprise d’élimination confirme la réception des déchets par sa signature; elle doit conserver le document de suivi collectif durant cinq ans au
-moins.
 
 2.5
 
@@ -1769,13 +1776,13 @@ Annexe 3
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 12 novembre 1986 sur les mouvements de déchets spéciaux
-(ODS)51 est abrogée.
+(ODS)53 est abrogée.
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-... 52
+…54
 
-51
-52
+53
+54
 
 [RO 1987 55, 1991 169 art. 47 ch. 1 1981 ch. II 1, 1992 1749 ch. II 5, 1995 5505 ch. II 1,
 1996 903, 2005 2695 ch. II 12]
