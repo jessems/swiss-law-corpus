@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20151201-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° dicembre 2015)
+del 4 aprile 2007 (Stato 1° gennaio 2016)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -735,65 +735,25 @@ del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del 21 ago. 20
 2015 309), della DGD del 22 gen. 2015 (RU 2015 363), del 27 mar. 2015 (RU 2015 995)
 del 23 apr. 2015 (RU 2015 1247), del 26 mag. 2015 (RU 2015 1641), del 25 giu. 2015
 (RU 2015 2257), del 19 ago. 2015 (RU 2015 2945), del 24 set. 2015 (RU 2015 3757), del
-23 ott. 2015 (RU 2015 4247) e del 20 nov. 2015, in vigore dal 1° dic. 2015 (RU 2015
-4931).
+23 ott. 2015 (RU 2015 4247), del 20 nov. 2015 (RU 2015 4931) e del 22 dic. 2015, in
+vigore dal 1° gen. 2016 (RU 2016 35).
 RS 632.10 all.
 
 11
 
 631.012
 
-0103.
-
 Ordinamento generale delle dogane
 
+Voce di tariffa
+
+Designazione della merce
+
+Impiego
+
+0103.
+
 Animali della specie suina, vivi
-10 90
-91 90
-
-0201.
-
-Muscoli di manzo preparati, disossati,
-30 99 freschi o refrigerati
-0202.
-Muscoli di manzo preparati, disossati,
-30 99 congelati
-0206.
-Frattaglie commestibili di animali delle
-22 90 specie bovina, suina e ovina, congelate
-29 90
-41 91
-41 99
-49 91
-49 99
-90 90
-
-0206.
-
-Cotenna di maiale fresca, refrigerata o
-30 91 congelata
-49 91
-0207.
-Carni e frattaglie commestibili di
-14 99 animali di volatili della voce 0105,
-27 99 congelate
-45 99
-55 99
-60 99
-
-0208.
-
-Carni e frattaglie commestibili di
-10 00 conigli o di lepri o di selvaggina,
-90 10 congelate
-
-0301.
-
-Piccole trote arcobaleno (Onco91 00 rhynchus mykiss) d’un peso unitario
-non eccedente 100 g e d’una lunghezza
-non superiore a 20 cm
-
-12
 
 per la ricerca o la medicina
 
@@ -842,6 +802,57 @@ di pesci destinati al
 consumo
 
 —.10
+
+10 90
+91 90
+0201.
+
+Muscoli di manzo preparati, disossati,
+30 99 freschi o refrigerati
+0202.
+Muscoli di manzo preparati, disossati,
+30 99 congelati
+0206.
+Frattaglie commestibili di animali delle
+22 90 specie bovina, suina e ovina, congelate
+29 90
+41 91
+41 99
+49 91
+49 99
+90 90
+
+0206.
+
+Cotenna di maiale fresca, refrigerata o
+30 91 congelata
+49 91
+0207.
+Carni e frattaglie commestibili di
+14 99 animali di volatili della voce 0105,
+27 99 congelate
+45 99
+55 99
+60 99
+
+0208.
+
+Carni e frattaglie commestibili di
+10 00 conigli o di lepri o di selvaggina,
+90 10 congelate
+
+0301.
+
+Piccole trote arcobaleno (Onco91 00 rhynchus mykiss) d’un peso unitario
+non eccedente 100 g e d’una lunghezza
+non superiore a 20 cm
+
+12
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
 
 1190.––
 —.10
@@ -1245,21 +1256,19 @@ residui per il foraggiamento
 per la fabbricazione di
 derrate alimentari, con
 residui per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
-foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
+per la fabbricazione di
+derrate alimentari, con
+residui per il foraggiamento
+per la fabbricazione di
+derrate alimentari, con
+residui per il foraggiamento
+per la fabbricazione di
+derrate alimentari, con
+residui per il
 foraggiamento
 per la fabbricazione di
 derrate alimentari, con
 residui per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
-foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1277,6 +1286,15 @@ per il foraggiamento
 1008.
 
 1008.
+
+1008.
+
+1008.
+
+1102.
+1102.
+1102.
+1103.
 
 10 29
 
@@ -1288,7 +1306,13 @@ per il foraggiamento
 
 50 29
 
-1008.
+60 39
+
+90 27
+
+20 10
+90 51
+90 61
 
 Miglio
 
@@ -1299,20 +1323,6 @@ Fonio (Digitaria spp.)
 Quinoa (Chenopodium quinoa)
 
 Triticale
-60 39
-
-1008.
-
-1102.
-1102.
-1102.
-1103.
-
-90 27
-
-20 10
-90 51
-90 61
 
 Altri cereali
 
@@ -1349,13 +1359,13 @@ esente
 
 1.50
 
-7.––
+5.50
 
-7.––
+5.50
 
-8.00
+7.50
 
-7.––
+5.50
 
 20.—
 20.—
@@ -1533,10 +1543,9 @@ peso lordo
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
-foraggiamento
+per la fabbricazione di
+derrate alimentari, con
+residui per il foraggiamento
 per la fabbricazione di
 prodotti finiti di avena
 per l’alimentazione
@@ -1565,10 +1574,9 @@ residui per il foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il
-foraggiamento
+per la fabbricazione di
+derrate alimentari, con
+residui per il foraggiamento
 
 ––.35
 
@@ -1585,13 +1593,13 @@ sgrassatura parziale
 
 10.—
 
-10.––
+8.80
 
 10.—
 ––.20
 
 10.—
-13.20
+12.60
 
 10.—
 10.—
