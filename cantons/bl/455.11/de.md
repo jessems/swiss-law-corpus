@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "455.11"
 title: "Verordnung über die Wasserversorgung sowie die Nutzung und den Schutz des Grundwassers"
 lang: "de"
-version: "1998-02-01"
-source: "https://www.lexfind.ch/tolv/8744/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/192383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2420"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Verordnung
 über die Wasserversorgung sowie die Nutzung und den
 Schutz des Grundwassers
-Vom 13. Januar 1998 (Stand 1. Februar 1998)
+Vom 13. Januar 1998 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841) und
-§ 2 Absatz 4 und 5 des Wasserversorgungsgesetzes vom 3. April 19672),
+gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) und
+§ 2 Abs. 4 und 5 des Wasserversorgungsgesetzes vom 3. April 19672),
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -49,8 +49,8 @@ in einer der Lebensmittelgesetzgebung entsprechenden Qualität, in ausreichender
 Die Wasserversorgung und die Grundwasserbewirtschaftung sollen sicher,
 zweckmässig, wirtschaftlich und umweltschonend sein.
 
-1) SGS 100, GS 29.276
-2) SGS 455, GS 23.439
+1) SGS 100
+2) SGS 455
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -66,7 +66,7 @@ Zusammenarbeit
 Der Kanton arbeitet bei der Wasserversorgung und der Grundwasserbewirtschaftung mit den Gemeinden und, falls notwendig, mit den Nachbarkantonen
 zusammen.
 2
-Er informiert die Gemeinden und Nachbarkantone über sie betreffende Angelegenheiten und sorgt wenn nötig für die Koordination.
+Er informiert die Gemeinden und Nachbarkantone über sie betreffende Angelegenheiten und sorgt, wenn nötig, für die Koordination.
 § 5
 Wasserstatistik
 1
@@ -99,7 +99,7 @@ Trinkwasserqualität verzichtet werden kann.
 2.1 Aufgaben des Kantons
 § 7
 
-Generelle Wasserversorgungsplanung des Kantons Basel-Landschaft
+Generelle Wasserversorgungsplanung des Kantons BaselLandschaft
 1
 Für die Sicherstellung des regionalen Wasserbedarfs erarbeitet der Kanton
 eine Generelle Wasserversorgungsplanung.
@@ -120,25 +120,19 @@ GS 33.0002
 
 Überbindung der Selbstkosten von kantonalen Wassergewinnungsanlagen
 1
-Die Selbstkosten von kantonalen Anlagen für die regionale Wasserbeschaffung nach § 2 Absatz 2 Buchstabe c des Wasserversorgungsgesetzes vom
+Die Selbstkosten von kantonalen Anlagen für die regionale Wasserbeschaffung nach § 2 Abs. 2 Bst. c des Wasserversorgungsgesetzes vom
 3. April 19671) sind von den nutzniessenden Gemeinden, Wasserversorgungen
 und Privaten zu tragen.
 2
 Der Regierungsrat legt den Kreis der Nutzniessenden, die von diesen zu tragenden Kosten und die Bezugsrechte (Kontingente) in einem Nutzungsperimeter fest.
 3
-Ausserordentliche
-Beitragsleistungen
-gemäss
-§ 34 Absatz 3
-des
-Grundwassergesetzes vom 3. April 19672) werden von den der Selbstkostenberechnung zugrunde liegenden Investitionskosten abgezogen.
+Ausserordentliche Beitragsleistungen gemäss § 34 Abs. 3 des Grundwassergesetzes vom 3. April 19672) werden von den der Selbstkostenberechnung zugrunde liegenden Investitionskosten abgezogen.
 4
 Die Kostenanteile der einzelnen Nutzniessenden werden entsprechend dem
 eingeräumten Vorteil (Grundpreis) und der bezogenen Wassermenge (Arbeitspreis) berechnet.
 § 9
 
-Überbindung der Selbstkosten von kantonalen Anlagen zur
-Anreicherung von Grundwasser
+Überbindung der Selbstkosten von kantonalen Anlagen zur Anreicherung von Grundwasser
 1
 Die Nutzniessenden tragen die Selbstkosten von kantonalen Anlagen zur Anreicherung von Grundwasser.
 2
@@ -165,8 +159,8 @@ gilt die durchschnittliche Verzinsung der Staatsschuld),
 e.
 Amortisation der Anlagen nach betriebswirtschaftlichen Grundsätzen,
 allfällige Rückstellungen,
-1) SGS 455, GS 23.434
-2) SGS 454, GS 23.439
+1) SGS 455
+2) SGS 454
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -198,9 +192,8 @@ organisatorischen Massnahmen.
 § 12
 Jährliche Wasserbezugsgebühr und Grundgebühr
 1
-Die Gemeinden übertragen die Kosten der öffentlichen Wasserversorgung auf
-die Wasserbezüger und Wasserbezügerinnen in Form einer jährlichen Gebühr.
-Diese bemisst sich nach der bezogenen Wassermenge.
+Die Gemeinden übertragen die Kosten der öffentlichen Wasserversorgung
+auf die Wasserbezüger und Wasserbezügerinnen in Form einer jährlichen Gebühr. Diese bemisst sich nach der bezogenen Wassermenge.
 2
 Für die Finanzierung von Fixkosten können die Gemeinden zudem eine jährliche Grundgebühr erheben.
 § 13
@@ -261,7 +254,7 @@ Die Bau- und Umweltschutzdirektion ist für die Koordination der Genehmigungsver
 Für die Aufsicht gelten sinngemäss die §§ 166–171 des Gemeindegesetzes
 vom 28. Mai 19701).
 
-1) SGS 180, GS 24.293
+1) SGS 180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -303,16 +296,16 @@ Bewilligungsgesuche sind dem Amt für Umweltschutz und Energie einzureichen.
 Die Bewilligung wird erteilt, wenn das Grundwasser quantitativ und qualitativ
 nicht gefährdet wird.
 § 20
-Gebietsbeschränkung für Erdsondenanlage
+
+Gebietsbeschränkung für Erdsondenanlagen zur Wärmegewinnung *
 1
-Erdsondenanlagen zur Wärmegewinnung sind in den Gewässerschutzbereichen S und A nicht gestattet.
+Erdsondenanlagen zur Wärmegewinnung sind in den Grundwasserschutzzonen nicht gestattet. *
 2
-Ausnahmen können in Randgebieten des Gewässerschutzbereiches A bewilligt werden, wenn mit einem hydrogeologischen Gutachten nachgewiesen wird,
-dass die für die Trinkwasserversorgung nutzbaren Grundwasservorkommen
-nicht gefährdet sind.
+In den Gewässerschutzbereichen AU und AO können solche Erdsondenanlagen bewilligt werden, wenn dadurch die für die Trinkwasserversorgung nutzbaren Grundwasservorkommen nicht gefährdet werden. *
 3
-Ausnahmebewilligungen können auch entlang von Flüssen und Bächen erteilt
-werden, sofern der Gewässerschutzbereich A einzig zum Schutz der Oberflächengewässer ausgeschieden wurde.
+Die Bewilligungsbehörde kann von Gesuchstellenden ein hydrogeologisches
+Gutachten verlangen, das die Auswirkungen der zur Bewilligung beantragten
+Erdsondenanlage auf das zu Trinkwasserzwecken nutzbare Grundwasservorkommen aufgezeigt. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -347,7 +340,7 @@ Der Kanton kann gegen angemessene Vergütung Bohrungen übernehmen,
 falls deren Erhaltung im öffentlichen Interesse liegt. Er vergütet höchstens die
 Differenz zwischen dem Rücknahmewert des Materials und den Demontagekosten der übernommenen Einrichtung.
 3
-Wird später aufgrund der Sondierungen eine Konzession erteilt, kann der Regierungsrat bestimmen, dass Einrichtungen vorangegangener Sondierungen
+Wird später aufgrund der Sondierungen eine Konzession erteilt, kann der Re gierungsrat bestimmen, dass Einrichtungen vorangegangener Sondierungen
 zulasten des Konzessionsinhabers erhalten bleiben.
 3.3 Konzession
 § 24
@@ -399,7 +392,8 @@ Jedermann ist verpflichtet, alle nach den Umständen gebotenen Massnahmen zu tre
 Besondere Grundwasserschutzmassnahmen
 1
 Im Rahmen von Baubewilligungs- und Plangenehmigungsverfahren legt das
-Amt für Umweltschutz und Energie die erforderlichen Grundwasserschutzmassnahmen, insbesondere für Deponien, Materialentnahmen, Hoch- und Tiefbauten, fest.
+Amt für Umweltschutz und Energie die erforderlichen Grundwasserschutzmassnahmen, insbesondere für Deponien, Materialentnahmen, Hoch- und
+Tiefbauten, fest.
 § 30
 Abwasseranlagen
 1
@@ -480,7 +474,7 @@ müssen die erforderlichen Schutzmassnahmen gegen Verunreinigungen auf
 ihre Kosten ermitteln und mit den Betroffenen privatrechtlich regeln.
 2
 Falls eine privatrechtliche Regelung nicht gelingt, können die Gemeinden das
-öffentlich-rechtliche Verfahren gemäss den §§ 32 bis 34 durchführen.
+öffentlich-rechtliche Verfahren gemäss den §§ 32–34 durchführen.
 
 4 Gebühren
 § 36
@@ -498,7 +492,7 @@ Wärmenutzungen aus dem Boden,
 d.
 die Ausfuhr von Wasser über die Kantonsgrenzen hinaus.
 2
-Der Rückzug des Gesuches ist gebührenpflichtig gemäss Absatz 1.
+Der Rückzug des Gesuches ist gebührenpflichtig gemäss Abs. 1.
 3
 Die Gebühren sind im Anhang zu dieser Verordnung aufgeführt.
 § 37
@@ -506,10 +500,10 @@ Zusatzgebühren
 1
 Zusatzgebühren entsprechend dem Zeitaufwand werden erhoben, wenn:
 a.
-der für die Bearbeitung eines Gesuchs nötige Aufwand den mit der ordentlichen Gebühr abgegoltenen Aufwand wesentlich übersteigt,
+der für die Bearbeitung eines Gesuchs nötige Aufwand den mit der ordentlichen Gebühr abgegoltenen Aufwand wesentlich übersteigt;
 b.
 Arbeiten wegen mangelhafter Gesuchsunterlagen wiederholt werden
-müssen,
+müssen;
 c.
 nach der Erteilung der Konzession oder Bewilligung geänderte Unterlagen zur Prüfung vorgelegt werden.
 § 38
@@ -535,16 +529,16 @@ a.
 Regierungsratsverordnung vom 17. Februar 1977 1) über die Delegation
 der regionalen Wasserbeschaffung;
 b.
-Verordnung vom 5. Juli 19772) über die Gebühren für die Nutzung der
+Verordnung vom 5. Juli 1977 2) über die Gebühren für die Nutzung der
 Gewässer;
 c.
 Regierungsratsverordnung vom 28. August 1979 3) über den Schutz von
 Grundwasser und Quellen;
 d.
-Regierungsratsverordnung vom 18. November 19804) über die Bewilligungsgebühren für die Ausfuhr von Quell- und Grundwasser über die
+Regierungsratsverordnung vom 18. November 1980 4) über die Bewilligungsgebühren für die Ausfuhr von Quell- und Grundwasser über die
 Kantonsgrenze hinaus;
 e.
-Verordnung vom 9. Juni 1993 5) über die Bewilligungsgebühren für Grundwasserkonzessionen, Sondierungen und Wärmenutzungen aus Wasser
+Verordnung vom 9. Juni 19935) über die Bewilligungsgebühren für Grundwasserkonzessionen, Sondierungen und Wärmenutzungen aus Wasser
 und Boden.
 § 40
 Inkrafttreten
@@ -592,6 +586,46 @@ Erstfassung
 
 GS 33.0002
 
+15.12.2015
+
+01.01.2016
+
+§ 20
+
+Titel geändert
+
+GS 2015.091
+
+15.12.2015
+
+01.01.2016
+
+§ 20 Abs. 1
+
+geändert
+
+GS 2015.091
+
+15.12.2015
+
+01.01.2016
+
+§ 20 Abs. 2
+
+geändert
+
+GS 2015.091
+
+15.12.2015
+
+01.01.2016
+
+§ 20 Abs. 3
+
+geändert
+
+GS 2015.091
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0002
@@ -620,6 +654,46 @@ Erlass
 Erstfassung
 
 GS 33.0002
+
+§ 20
+
+15.12.2015
+
+01.01.2016
+
+Titel geändert
+
+GS 2015.091
+
+§ 20 Abs. 1
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.091
+
+§ 20 Abs. 2
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.091
+
+§ 20 Abs. 3
+
+15.12.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.091
 
 * Änderungstabellen am Schluss des Erlasses
 
