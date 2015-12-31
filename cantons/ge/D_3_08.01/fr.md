@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2015-12-16"
-source: "https://www.lexfind.ch/tolv/179654/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/179656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -23,33 +23,24 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu notamment les articles 14, 34, lettre d, 50, lettre a, et 68 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (ci-après : LIPP),
 arrête :
 
-Chapitre I Imposition d’après la dépense
-(art. 14 LIPP)
-Art. 1 Base de calcul
-1 L’impôt fondé sur la dépense est calculé en fonction des frais annuels occasionnés, pendant la période fiscale, par le train de vie du contribuable et des personnes à sa charge vivant
-en Suisse.
-2 La dépense ne saurait être inférieure à :
-a) cinq fois le montant du loyer annuel ou, à défaut, de la valeur locative des locaux non meublés dont le contribuable dispose pour lui et sa famille. Dans le calcul de la valeur
-locative, la limite correspondant au taux d’effort prévu à l’article 24, alinéa 2, LIPP n’est pas applicable;
-b) deux fois le prix de pension annuel lorsque le contribuable vit à l’hôtel ou en pension, pour lui et son conjoint, et les trois quarts du prix de pension annuel pour les personnes
-considérées comme charges de famille au sens de la loi.
-3 La dépense est en principe égale, au minimum, à 300 000 F.
-4 S’il résulte de l’article 14, alinéa 3, LIPP un impôt plus élevé, celui-ci prévaut.
-Art. 2 Calcul de contrôle visé à l’article 14, alinéa 3, LIPP
-1 Le calcul de l’impôt visé à l’article 14, alinéa 3, LIPP permet de déduire :
+Chapitre I(10) Imposition d'après la dépense (art. 14 LIPP)
+Art. 1 (9)
+Art. 2 Déductions dans le cadre du calcul de l'impôt visé à l’article 14, alinéa 6, LIPP (10)
+1 Le calcul de l’impôt visé à l’article 14, alinéa 6, LIPP permet de déduire : (10)
 a) les frais d’entretien des immeubles, conformément à l’article 34, lettre d, LIPP;
 b) les frais usuels d’administration des capitaux mobiliers (art. 34, lettre c, LIPP), pour autant que leur rendement soit imposé.
 2 D’autres déductions, notamment les intérêts passifs, les rentes et les charges durables, ne sont pas autorisées.
-Art. 3 Exclusion des déductions sociales
-Les déductions sociales visées aux articles 39 et 40 LIPP ne sont pas autorisées lorsque l’impôt est fondé sur la dépense.
-Art. 4 Barème applicable – Calcul du taux
-L’impôt annuel sur la dépense est calculé selon les dispositions de l’article 41 LIPP.
-Art. 5 Modification de l’imposition d’après la dépense selon certaines conventions de double imposition
-Si des revenus provenant d’un Etat ne sont exonérés des impôts de cet Etat que si la Suisse impose ces revenus seuls ou avec d’autres revenus au taux du revenu total, le
-contribuable doit acquitter l’impôt non seulement sur les revenus mentionnés à l’article 14, alinéa 3, LIPP, mais aussi sur tous les éléments du revenu provenant de l’Etat-source et qui
-ont été attribués à la Suisse en vertu de la convention correspondante de double imposition. Ne sont déductibles que les frais visés à l’article 2, alinéa 1, du présent règlement.
-Art. 6 Résultats de la taxation
-Le résultat de la taxation notifié est toujours le montant le plus élevé résultant des articles 1, 2 ou 5.
+Art. 3 (10) Exclusion des déductions sociales
+Les déductions sociales visées aux articles 39 et 40 LIPP ne sont pas autorisées dans le cadre de l'imposition d'après la dépense.
+Art. 4 (10) Calcul du taux
+En dérogation à l’article 6, alinéa 1, LIPP, le revenu et la fortune du contribuable qui n’entrent pas dans le champ d’application de l’article 14, alinéa 6, LIPP ne sont pas pris en compte
+pour la fixation du taux.
+Art. 5 (10) Imposition d'après l'article 14, alinéa 7, LIPP
+1 Dans le cadre de l’imposition d’après la dépense au sens de l’article 14, alinéa 7, LIPP (imposition modifiée d’après la dépense), seuls les frais visés à l’article 2, alinéa 1, du présent
+règlement sont déductibles.
+2 Le taux d’imposition applicable aux revenus au sens de l’article 14, alinéa 7, LIPP est fixé sur la base du revenu mondial conformément à l’article 6, alinéa 1, LIPP.
+Art. 6 (10) Résultats de la taxation
+L'autorité de taxation notifie toujours le résultat de la taxation le plus élevé calculé conformément à l'article 14, alinéas 3 à 7, LIPP.
 
 Chapitre II Impôt sur le revenu
 Section 1 Estimation des revenus en nature
@@ -60,15 +51,8 @@ Art. 7 Prélèvements de marchandises
 les branches suivantes, ils doivent être estimés en règle générale comme suit :
 a) boulangers et pâtissiers
 
-Adultes
-
-Enfants jusqu’à 6 ans
-
-plus de 6 ans
+Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
 jusqu’à 13 ans
-
-plus de 13 ans jusqu’à 18 ans
-
 Par an
 
 3 000 F
@@ -94,15 +78,8 @@ ajoutés à ces montants. Si l'exploitation sert aussi des repas, les normes pou
 2° Lorsque d’autres denrées alimentaires sont également vendues dans une mesure étendue, les normes pour détaillants en denrées alimentaires sont applicables.
 b) détaillants en denrées alimentaires
 
-Adultes
-
-Enfants jusqu’à 6 ans
-
-plus de 6 ans
+Adultes Enfants jusqu’à 6 ans plus de 6 ans plus de 13 ans jusqu’à 18 ans
 jusqu’à 13 ans
-
-plus de 13 ans jusqu’à 18 ans
-
 Par an
 
 5 280 F
@@ -510,11 +487,11 @@ Déjeuner
 Dîner
 8 F 240 F 2 880 F
 Souper
-
 21,50 F 645 F 7 740 F
 Pension complète
 11,50 F 345 F 4 140 F
 Logement (chambre)
+
 33 F 990 F 11 880 F
 Pension complète avec logement
 
@@ -677,7 +654,9 @@ que le rendement de la fortune mobilière et immobilière.
 
 Chapitre III Impôt sur la fortune
 Art. 25 Taux de capitalisation servant à l'estimation des immeubles locatifs (art. 50, lettre a, LIPP) (2)
+
 Principes(2)
+
 1 Les taux de capitalisation servant à calculer la valeur fiscale des immeubles locatifs, conformément à l’article 50, lettre a, LIPP, sont fixés sur la base des transactions constatées sur
 le marché immobilier entre le 1er janvier de l’année précédant l’année fiscale et le 30 juin de l’année fiscale. Une période d'observation plus longue peut être prise en considération
 notamment lorsque le nombre de transactions constatées durant la période est très faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
@@ -705,9 +684,15 @@ b) le règlement d’application de la loi sur l’imposition des personnes phys
 c) le règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur le revenu (revenu imposable), du 14 novembre 2001;
 d) le règlement d’application de la loi sur l’imposition des personnes physiques – Impôt sur la fortune, du 19 décembre 2001;
 e) le règlement d’application de la loi sur l’imposition des personnes physiques – Détermination du revenu net – Calcul de l’impôt et rabais d’impôt – Compensation des effets de
-la progression à froid, du 19 décembre 2001.
+la progression à froid, du 19 décembre 2001;
+f) le règlement provisoire relatif à l'imposition d'après la dépense selon le droit fédéral harmonisé, du 16 décembre 2015. (10)
 Art. 27 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
+Art. 28 (9) Dispositions transitoires
+Modifications du 16 décembre 2015
+
+Pour les personnes physiques qui sont imposées d'après la dépense le 1 er janvier 2016, le chapitre I du présent règlement, dans sa teneur au 31 décembre 2015, est applicable
+jusqu'à l'année fiscale 2020.
 
 RSG
 
@@ -733,6 +718,7 @@ Entrée en vigueur
 25.06.2014
 29.10.2014
 09.12.2015
+16.12.2015
 
 11.11.2010
 11.11.2010
@@ -742,6 +728,11 @@ Entrée en vigueur
 02.07.2014
 05.11.2014
 16.12.2015
+01.01.2016
+
+27.07.2016
+
+01.01.2016
 
 Modifications :
 1. n.t. : 20/2
@@ -752,3 +743,9 @@ Modifications :
 6. n.t. : 25/2
 7. n. : 25/4; n.t. : 25/3
 8. n.t. : 25/3
+9. n. : 28;
+n.t. : cons., chap. I, 2 (note), 2/1 phr. 1, 4, 5, 6;
+a. : 1
+10. n. : 26/f;
+n.t. : chap. I, 2 (note), 2/1 phr. 1, 3, 4, 5, 6;
+a. : 2°cons.
