@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.512"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/116750/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/116756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21278"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 zum Gesetz über soziale Einrichtungen
 (SEV)
-Vom 16. November 2010 (Stand 1. Januar 2013)
+Vom 16. November 2010 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung1) und § 33 des Gesetzes über soziale Einrichtungen (SEG)2),
@@ -285,8 +285,8 @@ Für die Gewährung von Investitionsbeiträgen des Kantons kommen die
 Bestimmungen des Generellen Ablaufplans Dritte (GAP Dritte) 5) zur Anwendung.
 2
 Eine Einrichtung, die Investitionsbeiträge des Kantons erhält und Personen
-mit ausserkantonalem Wohnsitz aufnimmt, hat einen Investitionszuschlag
-zu verrechnen und diesen dem Kanton zurückzuerstatten.
+mit ausserkantonalem Wohnsitz aufnimmt, hat einen Investitionszuschlag zu
+verrechnen und diesen dem Kanton zurückzuerstatten.
 
 1)
 2)
@@ -338,16 +338,18 @@ Notwendigkeit des Aufenthalts
 1
 Die zuständige Gemeinde begründet die Notwendigkeit des Aufenthalts in
 der Einrichtung, in dem sie die Problemstellung, bisherige Massnahmen sowie Zielsetzung der angezeigten Massnahme darlegt.
-§ 28
+2
+Nicht als Personen mit besonderen Betreuungsbedürfnissen im Sinne von
+§ 4 Abs. 1 Bst. b SEG gelten Personen mit suchtbedingten Störungen. *
 
 8
 
+861.512
+§ 28
+
 Eignung, Qualität und Wirtschaftlichkeit einer ausserkantonalen
 Einrichtung
-
-861.512
 1
-
 Eine individuelle Kostenübernahmegarantie für den Aufenthalt in einer
 Einrichtung, die nicht in den Geltungsbereich der IVSE 1) fällt, wird
 gewährt, wenn:
@@ -376,7 +378,6 @@ Für die Arbeit in Werkstätten wird keine Eigenleistung erhoben.
 3
 Für Personen mit einer Rente der Invalidenversicherung (IV) in einer stationären Einrichtung berechnet sich die Eigenleistung entsprechend den maximal anrechenbaren Kosten für Tagestaxen im Rahmen der Ergänzungsleistungen (EL) gemäss dem Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 (EG ELG)3).
-
 1)
 2)
 3)
@@ -401,7 +402,7 @@ von der Einrichtung zu dokumentieren.
 9. Schlussbestimmungen
 § 32
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts4)
 
 § 33
 Inkrafttreten
@@ -409,7 +410,7 @@ Inkrafttreten
 Diese Verordnung tritt zusammen mit dem Gesetz am 1. Januar 2011 in
 Kraft.
 
-1)
+4)
 
 10
 
@@ -422,26 +423,31 @@ Beschluss
 16.11.2010
 27.11.2012
 27.11.2012
+25.08.2015
 
 Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2016
 
 Element
 Erlass
 § 14 Abs. 1
 § 22 Abs. 1
+§ 27 Abs. 2
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 
 GS Fundstelle
 GS 30, 691
 GS 31, 687
 GS 31, 687
+GS 2015/055
 
 11
 
@@ -452,6 +458,7 @@ Element
 Erlass
 § 14 Abs. 1
 § 22 Abs. 1
+§ 27 Abs. 2
 
 12
 
@@ -459,18 +466,22 @@ Beschluss
 16.11.2010
 27.11.2012
 27.11.2012
+25.08.2015
 
 Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2013
+01.01.2016
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 
 GS Fundstelle
 GS 30, 691
 GS 31, 687
 GS 31, 687
+GS 2015/055
