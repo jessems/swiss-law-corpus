@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/50696/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/50699/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Costituzione del Cantone dei Grigioni
-del 14 settembre 2003 (stato 1 marzo 2014)
+del 14 settembre 2003 (stato 1 gennaio 2016)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -60,8 +60,9 @@ Grigioni.
 Il Cantone e i comuni sostengono e prendono i provvedimenti necessari per la salvaguardia e l'incentivazione delle lingue romancia e italiana. Essi promuovono la
 comprensione e gli scambi fra le comunità linguistiche.
 3
-I comuni e i circoli determinano le loro lingue ufficiali e scolastiche nel quadro delle loro competenze e in cooperazione con il Cantone. Al riguardo essi prestano attenzione alla composizione linguistica tradizionale e hanno riguardo per le minoranze
-linguistiche autoctone.
+I comuni determinano le loro lingue ufficiali e scolastiche nel quadro delle loro
+competenze e in cooperazione con il Cantone. Al riguardo essi prestano attenzione
+alla composizione linguistica tradizionale e hanno riguardo per le minoranze linguistiche autoctone. *
 Art. 4
 Separazione e limitazione dei poteri
 1
@@ -131,12 +132,9 @@ i membri del Gran Consiglio nonché le loro e i loro supplenti;
 i membri del Governo;
 3.
 i membri grigioni del Consiglio nazionale e del Consiglio degli Stati;
-4.
-i membri dei tribunali distrettuali;
-5.
-le e i presidenti di circolo nonché le loro e i loro supplenti;
-6.
-le e i presidenti delle corporazioni regionali;
+4. * i membri dei tribunali regionali;
+5. * …
+6. * …
 7.
 i membri delle autorità comunali, a norma di legge;
 8.
@@ -234,7 +232,7 @@ dieci milioni di franchi nonché a nuove spese annualmente ricorrenti fra
 2
 Il Gran Consiglio può sottoporre a referendum facoltativo decreti di sua esclusiva e
 definitiva competenza. I decreti concernenti il tasso fiscale, il preventivo, il conto
-consuntivo, nonché le competenze giudiziarie e le elezioni non possono essere sottoposti a referendum.
+annuale, nonché le competenze giudiziarie e le elezioni non possono essere sottoposti a referendum.
 3
 La domanda di svolgimento della votazione popolare dev'essere inoltrata entro
 90 giorni dalla pubblicazione ufficiale del decreto.
@@ -318,10 +316,10 @@ Le autorità e i tribunali informano regolarmente il pubblico sulle loro attivit
 Art. 26
 Responsabilità dello Stato
 1
-Il Cantone, i distretti, i circoli e i comuni nonché le altre corporazioni di diritto
-pubblico e gli altri istituti autonomi rispondono, indipendentemente dalla colpa, dei
-danni che i loro organi e le persone a loro sottoposte hanno illecitamente causato
-nell'esercizio delle attività connesse al servizio.
+Il Cantone, le regioni e i comuni nonché le altre corporazioni di diritto pubblico e
+gli altri istituti autonomi rispondono, indipendentemente dalla colpa, dei danni che i
+loro organi e le persone a loro sottoposte hanno illecitamente causato nell'esercizio
+delle attività connesse al servizio. *
 2
 La legge può prevedere deroghe come pure una responsabilità fondata sull'equità
 per danni causati da un atto lecito.
@@ -335,7 +333,8 @@ Il Gran Consiglio è composto di 120 membri.
 2
 L'elezione avviene secondo il sistema maggioritario.
 3
-I circondari formano i circondari elettorali.
+Il Cantone è suddiviso in al massimo 39 circondari elettorali. La legge disciplina
+l'appartenenza dei comuni ai circondari elettorali, nonché le conseguenze di aggregazioni di comuni sul numero di circondari elettorali. *
 4
 I seggi sono ripartiti tra i circondari elettorali in proporzione alla popolazione svizzera ivi residente.
 5
@@ -421,7 +420,7 @@ Art. 35
 Finanze
 1
 Il Gran Consiglio fissa il preventivo tenendo conto del piano finanziario e approva
-il consuntivo. La legge può prevedere delle deroghe. *
+il conto annuale. La legge può prevedere delle deroghe. *
 2
 Determina l'ammontare delle imposte in conformità alla legislazione fiscale.
 3
@@ -518,8 +517,8 @@ pure competente per la loro stipulazione, per quanto esse rientrino nella sua co
 Art. 46
 Finanze
 1
-Il Governo elabora il piano finanziario e trasmette il preventivo e il consuntivo al
-Gran Consiglio.
+Il Governo elabora il piano finanziario e trasmette il preventivo e il conto annuale
+al Gran Consiglio.
 
 10
 
@@ -735,68 +734,45 @@ La vigilanza si limita al controllo della legalità, salvo diversa disposizione 
 3
 Un comune può essere sottoposto a curatela in gravi casi di amministrazione irregolare.
 
-5.2. CIRCOLI, DISTRETTI E CORPORAZIONI REGIONALI
+5.2. REGIONI *
 5.2.1. Suddivisione del territorio cantonale
 Art. 68
-Distretti e circoli
+Regioni *
 1
-Il Cantone è suddiviso nei Distretti e nei Circoli seguenti:
-1.
-Albula (Circoli di Alvaschein, Belfort, Bergün e Surses);
-2.
-Bernina (Circoli di Brusio e Poschiavo);
-3.
-Hinterrhein (Circoli di Avers, Domleschg, Rheinwald, Schams e Thusis);
-4.
-Imboden (Circoli di Rhäzüns e Trins);
-5.
-Inn (Circoli di Ramosch, Suot Tasna, Sur Tasna e Val Müstair);
-6.
-Landquart (Circoli Fünf Dörfer e di Maienfeld);
-7.
-Maloja (Circoli di Bregaglia e Engadina Alta);
-8.
-Moesa (Circoli di Calanca, Mesocco e Roveredo);
-9.
-Plessur (Circoli di Coira, Churwalden e Schanfigg);
-
+Il Cantone è suddiviso nelle regioni seguenti: *
+1. * Albula;
+2. * Bernina;
+3. * Engiadina Bassa/Val Müstair;
+4. * Imboden;
+5. * Landquart;
+6. * Maloja;
+7. * Moesa;
+8. * Plessur;
+9. * Prättigau/Davos;
+10. * Surselva;
 15
 
 110.100
-10.
+11. * Viamala.
+2
+La legge disciplina l'appartenenza dei comuni alle regioni. *
+Art. 69 *
 
-Prettigovia/Davos (Circoli di Davos, Jenaz, Klosters, Küblis, Luzein, Schiers
-e Seewis);
-11. Surselva (Circoli di Disentis, Ilanz, Lumnezia/Lugnez, Ruis e Safien).
-2
-Con l'approvazione del Gran Consiglio, i circoli di un medesimo distretto possono
-aggregarsi fra loro.
-Art. 69
-Corporazioni regionali
-1
-Per assolvere compiti regionali, i comuni si aggregano costituendo corporazioni regionali.
-2
-Le corporazioni regionali vanno delimitate in modo che siano in grado di assolvere
-i loro compiti in maniera opportuna ed economica.
+…
 
 5.2.2. Stato giuridico e compiti
-Art. 70
-Circoli
-1
-I circoli sono corporazioni del diritto pubblico cantonale con personalità giuridica
-propria.
-2
-Assolvono i compiti loro assegnati dal Cantone o dai comuni.
-3
-Formano i circondari elettorali per le elezioni del Gran Consiglio.
-4
-Il Cantone promuove l'aggregazione di circoli.
+Art. 70 *
+
+…
+
 Art. 71
-Distretti
+Regioni *
 1
-I distretti costituiscono le circoscrizioni giudiziarie per la giurisdizione civile e penale.
+Le regioni sono corporazioni del diritto pubblico cantonale e assolvono esclusivamente i compiti loro assegnati dal Cantone o dai comuni. *
 2
-Lo stato giuridico dei distretti è disciplinato dalla legge.
+L'organizzazione delle regioni e i diritti politici si conformano alla legge. *
+3
+Le regioni costituiscono le circoscrizioni giudiziarie per i tribunali regionali. *
 Art. 72
 Corporazioni regionali
 1
@@ -813,12 +789,7 @@ Organi obbligatori dei circoli e delle corporazioni regionali sono:
 1.
 l'insieme delle e degli aventi diritto di voto che esercitano i loro diritti politici
 tramite votazione per urna o votazione per alzata di mano nell'assemblea popolare dei cittadini;
-
-16
-
-110.100
 2.
-
 il consiglio del circolo rispettivamente le o i delegati della corporazione regionale;
 3.
 la o il presidente del circolo rispettivamente della corporazione regionale;
@@ -830,10 +801,15 @@ dei diritti politici.
 Art. 74
 Vigilanza
 1
-Il Governo esercita, nei limiti previsti dal diritto cantonale, la vigilanza sui circoli,
-sui distretti e sulle corporazioni regionali. Fa eccezione la vigilanza sulla giustizia.
+Il Governo esercita, nei limiti previsti dal diritto cantonale, la vigilanza sulle regioni. Fa eccezione la vigilanza sulla giustizia. *
+
+16
+
+110.100
 2
-Per quanto attiene ai compiti che i comuni hanno delegato ai circoli e alle corpora zioni regionali, la vigilanza si limita al controllo della legalità, salvo diversa disposizione di legge.
+
+Per quanto attiene ai compiti che i comuni hanno delegato alle regioni, la vigilanza
+si limita al controllo della legalità, salvo diversa disposizione di legge. *
 
 6. Compiti pubblici
 6.1. DISPOSIZIONI GENERALI
@@ -854,17 +830,12 @@ Competenza e collaborazione
 Il Cantone e i comuni assolvono i compiti di interesse pubblico, per quanto l'offerta
 privata non sia sufficiente. I compiti sono stabiliti dalla costituzione e dalla legge.
 2
-Il Cantone, le corporazioni regionali, i circoli e i comuni cooperano fra loro
-nell'adempimento dei compiti pubblici. Nel limite del possibile si deve favorire la
-collaborazione con i privati.
+Il Cantone, le regioni e i comuni cooperano fra loro nell'adempimento dei compiti
+pubblici. Nel limite del possibile si deve favorire la collaborazione con i privati. *
 Art. 77
 Adempimento decentralizzato dei compiti
 1
 Il Cantone adempie ai compiti pubblici in maniera decentralizzata, se lo consentono in particolare il tipo di compiti, l'impiego economico delle risorse o l'assolvimen to efficace dei compiti.
-
-17
-
-110.100
 Art. 78
 Esame dei compiti
 1
@@ -879,6 +850,9 @@ Il Cantone e i comuni garantiscono l'ordine e la sicurezza pubblici.
 2
 Adottano misure per la protezione della popolazione da catastrofi e per il mantenimento delle funzioni importanti dello Stato in situazioni di emergenza.
 
+17
+
+110.100
 6.3. PIANIFICAZIONE TERRITORIALE, AMBIENTE, ENERGIA,
 TRASPORTI E TELECOMUNICAZIONI
 Art. 80
@@ -909,12 +883,7 @@ energie rinnovabili.
 3
 Provvedono ad una regolamentazione della circolazione che corrisponde ai bisogni,
 rispettosa dell'ambiente ed economica e promuovono i trasporti pubblici.
-
-18
-
-110.100
 4
-
 Il Cantone promuove la collaborazione fra i comuni e le regioni e garantisce la perequazione finanziaria.
 Art. 83
 Acque
@@ -928,7 +897,11 @@ Art. 84
 Politica economica
 1
 Il Cantone e i comuni creano condizioni quadro favorevoli ad un'economia effi ciente e sostenibile. Promuovono attivamente l'economia.
+18
+
+110.100
 2
+
 Promuovono gli sforzi dell'economia in vista della creazione e del mantenimento di
 posti di lavoro.
 3
@@ -962,11 +935,7 @@ Integrazione
 1
 Il Cantone e i comuni provvedono a una sufficiente assistenza, un sostegno e ad
 una reintegrazione di persone bisognose di aiuto.
-19
-
-110.100
 2
-
 Promuovono l'integrazione sociale e professionale di persone svantaggiate a causa
 di un handicap, di una malattia o per altri motivi.
 3
@@ -982,6 +951,10 @@ Il Cantone disciplina la sanità pubblica.
 Il Cantone e i comuni provvedono ad un'adeguata, economica e sufficiente assistenza e cure mediche.
 3
 Promuovono e sostengono la prevenzione sanitaria e delle tossicodipendenze.
+
+19
+
+110.100
 Art. 88
 Famiglia
 1
@@ -1011,9 +984,6 @@ Attività ricreative e sport
 1
 Il Cantone e i comuni sostengono le attività ricreative ragionevoli, le attività giova nili e lo sport.
 
-20
-
-110.100
 6.7. COLLABORAZIONE INTERNAZIONALE
 Art. 92
 Collaborazione transfrontaliera e aiuto umanitario
@@ -1028,7 +998,11 @@ Principi
 1
 Le risorse pubbliche devono essere impiegate in modo parsimonioso, economico
 ed efficace.
+20
+
+110.100
 2
+
 A media scadenza deve essere garantita una gestione finanziaria equilibrata tenendo conto dello sviluppo economico.
 3
 Ogni uscita presuppone una base legale, un decreto di concessione del credito e
@@ -1061,10 +1035,6 @@ delle prestazioni dei comuni e delle regioni.
 La legge può prevedere contributi supplementari per ridurre gli squilibri regionali,
 per consentire a un comune o a una regione di svolgere particolari funzioni o per
 promuovere determinati compiti.
-
-21
-
-110.100
 Art. 97
 Vigilanza sulle finanze
 1
@@ -1079,8 +1049,14 @@ La Chiesa evangelica-riformata e la Chiesa cattolica-romana sono corporazioni ri
 2
 La Chiesa evangelica-riformata di Stato e i loro comuni parrocchiali nonché la
 Chiesa cattolica di Stato sono corporazioni di diritto pubblico.
+
+21
+
+110.100
 3
+
 La legge può conferire lo statuto di diritto pubblico ad altre comunità religiose.
+
 Art. 99
 Autonomia
 1
@@ -1228,6 +1204,16 @@ I circoli che assolvono compiti loro delegati dai comuni continuano a esistere f
 ad al massimo due anni dopo l'entrata in vigore della suddivisione del Cantone in regioni quali corporazioni del diritto pubblico cantonale. La durata di carica delle e dei
 presidenti, nonché delle e dei loro supplenti dei circoli rimanenti è prorogata fino al
 momento dell'abrogazione. *
+2
+Fino alla fine del 2016, i distretti costituiscono le circoscrizioni giudiziarie per la
+giurisdizione civile e penale. Il loro stato giuridico si conforma alla legge. *
+3
+A partire dall'entrata in vigore della suddivisione del Cantone in regioni, non sarà
+più ammesso assegnare compiti ai circoli e alle corporazioni regionali. *
+4
+La responsabilità dello Stato per i circoli, i distretti e le corporazioni regionali, nonché la vigilanza su di essi sono garantite per l'intera durata della loro esistenza nella
+misura prevista dalla Costituzione del Cantone dei Grigioni del 18 maggio 2003/14
+settembre 2003. *
 
 25
 
@@ -1247,6 +1233,39 @@ Decisione
 11.03.2012
 23.09.2012
 03.03.2013
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 
 26
 
@@ -1263,6 +1282,39 @@ Entrata in vigore
 01.01.2013
 01.03.2014
 01.05.2013
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Elemento
 atto normativo
@@ -1277,6 +1329,39 @@ Art. 84 cpv. 4
 Art. 9 cpv. 2
 Art. 108 cpv. 1
 Art. 16 cpv. 1, 6.
+Art. 3 cpv. 3
+Art. 11 cpv. 1, 4.
+Art. 11 cpv. 1, 5.
+Art. 11 cpv. 1, 6.
+Art. 26 cpv. 1
+Art. 27 cpv. 3
+Titolo 5.2.
+Art. 68
+Art. 68 cpv. 1
+Art. 68 cpv. 1, 1.
+Art. 68 cpv. 1, 2.
+Art. 68 cpv. 1, 3.
+Art. 68 cpv. 1, 4.
+Art. 68 cpv. 1, 5.
+Art. 68 cpv. 1, 6.
+Art. 68 cpv. 1, 7.
+Art. 68 cpv. 1, 8.
+Art. 68 cpv. 1, 9.
+Art. 68 cpv. 1, 10.
+Art. 68 cpv. 1, 11.
+Art. 68 cpv. 2
+Art. 69
+Art. 70
+Art. 71
+Art. 71 cpv. 1
+Art. 71 cpv. 2
+Art. 71 cpv. 3
+Art. 74 cpv. 1
+Art. 74 cpv. 2
+Art. 76 cpv. 2
+Art. 108 cpv. 2
+Art. 108 cpv. 3
+Art. 108 cpv. 4
 
 Cambiamento
 prima versione
@@ -1291,59 +1376,229 @@ introduzione
 modifica
 introduzione
 abrogazione
+modifica
+modifica
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
 
 110.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 3 cpv. 3
 Art. 9 cpv. 2
+Art. 11 cpv. 1, 4.
+Art. 11 cpv. 1, 5.
+Art. 11 cpv. 1, 6.
 Art. 16 cpv. 1, 6.
 Art. 21 cpv. 1
 Art. 21 cpv. 3
+Art. 26 cpv. 1
+Art. 27 cpv. 3
 Art. 35 cpv. 1
 Art. 50 cpv. 3
 Art. 51a
 Art. 54 cpv. 1, 3.
 Art. 55 cpv. 2
+Titolo 5.2.
+Art. 68
+Art. 68 cpv. 1
+Art. 68 cpv. 1, 1.
+Art. 68 cpv. 1, 2.
+Art. 68 cpv. 1, 3.
+Art. 68 cpv. 1, 4.
+Art. 68 cpv. 1, 5.
+Art. 68 cpv. 1, 6.
+Art. 68 cpv. 1, 7.
+Art. 68 cpv. 1, 8.
+Art. 68 cpv. 1, 9.
+Art. 68 cpv. 1, 10.
+Art. 68 cpv. 1, 11.
+Art. 68 cpv. 2
+Art. 69
+Art. 70
+Art. 71
+Art. 71 cpv. 1
+Art. 71 cpv. 2
+Art. 71 cpv. 3
+Art. 74 cpv. 1
+Art. 74 cpv. 2
+Art. 76 cpv. 2
 Art. 84 cpv. 4
 Art. 108 cpv. 1
+Art. 108 cpv. 2
+Art. 108 cpv. 3
+Art. 108 cpv. 4
 
 Decisione
 14.09.2003
+13.01.2015
 11.03.2012
+13.01.2015
+13.01.2015
+13.01.2015
 03.03.2013
 26.11.2006
 26.11.2006
+13.01.2015
+13.01.2015
 26.09.2004
 24.09.2006
 26.11.2006
 17.05.2009
 26.11.2006
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
+13.01.2015
 29.01.2012
 23.09.2012
+13.01.2015
+13.01.2015
+13.01.2015
 
 Entrata in vigore
 01.01.2004
+01.01.2016
 01.01.2013
+01.01.2016
+01.01.2016
+01.01.2016
 01.05.2013
 01.01.2007
 01.01.2007
+01.01.2016
+01.01.2016
 01.01.2005
 01.01.2007
 01.01.2007
 01.01.2011
 01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 29.01.2012
 01.03.2014
+01.01.2016
+01.01.2016
+01.01.2016
 
 Cambiamento
 prima versione
 modifica
+modifica
+modifica
 abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -1351,10 +1606,69 @@ introduzione
 introduzione
 abrogazione
 modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 introduzione
 introduzione
 
 Rimando AGS
--
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
+2015-001
 
 27
