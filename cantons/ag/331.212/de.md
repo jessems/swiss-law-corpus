@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.212"
 title: "Spitalverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/5899/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/5900/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1548"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 331.212
 
 Spitalverordnung (SpiV)
-Vom 2. November 2011 (Stand 1. August 2013)
+Vom 2. November 2011 (Stand 1. Januar 2016)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf §§ die 7 Abs. 3, 8 Abs. 2 und 23 Abs. 4 des Spitalgesetzes (SpiG) vom
@@ -25,7 +25,8 @@ beschliesst:
 § 1
 Grundsatz
 1
-Das Departement Gesundheit und Soziales (Departement) ist für den Vollzug dieser Verordnung zuständig, soweit nicht eine andere Behörde bezeichnet wird.
+Das Departement Gesundheit und Soziales (Departement) ist für den Vollzug dieser
+Verordnung zuständig, soweit nicht eine andere Behörde bezeichnet wird.
 
 2. Verhältnis zwischen Kanton und Spitälern
 § 2
@@ -54,10 +55,11 @@ AGS 2011/6-17
 § 3
 Controlling
 1
-Das Spital ist verpflichtet, dem Departement die folgenden Daten zur Verfügung
-zu stellen:
+Das Spital ist verpflichtet, dem Departement die folgenden Daten zur Verfügung zu
+stellen:
 a)
-spätestens drei Monate nach Abschluss des Halbjahrs die Leistungsdaten gemäss Art. 22a KVG 1),
+spätestens drei Monate nach Abschluss des Halbjahrs die Leistungsdaten
+gemäss Art. 22a KVG 4),
 b)
 die vertraglich vereinbarten Daten.
 2
@@ -74,10 +76,9 @@ Sie erfolgen als Akontozahlung und nach Massgabe der Finanzkraft gemäss § 23
 Abs. 3 SpiG.
 § 5
 Akontozahlungen
+1
 Die monatlichen Akontozahlungen betragen einen Zwölftel der budgetierten Beiträge der öffentlichen Hand an sämtliche Spitäler für den Bereich der stationären
 Grundversorgung.
-1
-
 § 6
 Schlussabrechnung
 1
@@ -85,45 +86,24 @@ Das Departement erstellt nach Abschluss des Rechnungsjahres eine Schlussabrechnu
 Gemeinde kann beim Departement eine detaillierte Abrechnung verlangen.
 § 7
 Spezialkliniken
+1
 Gemeindebeiträge gemäss § 23 Abs. 5 SpiG werden vom Spital der zuständigen
 Gemeinde direkt in Rechnung gestellt.
 2
 Die Rechnungsstellung gegenüber dem Kanton erfolgt entsprechend der Regelung
 im Vertrag.
-1
 
-1)
+4. … *
+§ 8*
+4)
 
 2
+
+…
 
 SR 832.10
 
 331.212
-4. Ausbildung
-§ 8
-
-Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe gemäss
-§ 7 Abs. 3 SpiG
-1
-Für die Sicherstellung genügender Ausbildungsplätze für nicht-universitäre Gesundheitsberufe erlässt der Regierungsrat ein Reglement. Dieses regelt
-a)
-die Aufgaben der Steuerungskommission,
-b)
-welche Berufe unter die Ausbildungsverpflichtung fallen,
-c)
-für welche Berufe die einzelnen Institutionen Ausbildungsplätze anbieten
-müssen und wie viele,
-d)
-die finanziellen Konsequenzen für eine über- oder unterdurchschnittliche
-Ausbildungsleistung im Rahmen eines Bonus-Malus-Systems.
-2
-Das Department ist verantwortlich für die Umsetzung des Reglements und sorgt
-für eine standardisierte Auswertung der Daten. Mit der Auswertung kann es Dritte
-beauftragen.
-3
-Den Leistungserbringern wird in geeigneter Form Kenntnis von der Auswertung
-gegeben.
-
 5. Tarifverfahren
 5.1. Tarifgenehmigung
 § 9
@@ -136,6 +116,7 @@ Sämtliche Regelungen zwischen den Tarifparteien, die direkt oder indirekt tarif
 Die Genehmigung hat konstitutive Wirkung.
 § 10
 Gesuch
+1
 Die Leistungserbringer haben das Gesuch um Genehmigung des Tarifvertrags dem
 Departement bis spätestens 31. August des Vorjahrs schriftlich einzureichen.
 2
@@ -152,25 +133,17 @@ e)
 Schätzungen über die Mengenentwicklung,
 f)
 eine nachvollziehbare Begründung bei Tariferhöhungen.
-1
-
 3
-
-331.212
-3
-
-Das Gesuch wird materiell erst bearbeitet, wenn alle Angaben und Unterlagen
-vorliegen.
+Das Gesuch wird materiell erst bearbeitet, wenn alle Angaben und Unterlagen vorliegen.
 § 11
 Prüfung des Gesuchs
+1
 Das Departement ist im Rahmen der Gesuchsprüfung insbesondere berechtigt
 a)
 von der Trägerschaft oder der Leitung weitere Unterlagen einzufordern oder
 die Tarifpartner vorzuladen,
 b)
 Fachexpertinnen und Fachexperten beizuziehen.
-
-1
 
 5.2 Tariffestsetzung
 § 12
@@ -181,8 +154,15 @@ Tarife werden vom Regierungsrat jeweils für ein Kalenderjahr festgesetzt.
 Die Tariffestsetzung hat konstitutive Wirkung.
 § 13
 Gesuch
-Können sich die Tarifparteien für das kommende Jahr nicht auf einen Tarif einigen, hat der betroffene Leistungserbringer dem Departement bis spätestens 31. August des Vorjahrs schriftlich ein Gesuch um Tariffestsetzung zu stellen.
+1
+Können sich die Tarifparteien für das kommende Jahr nicht auf einen Tarif einigen,
+hat der betroffene Leistungserbringer dem Departement bis spätestens 31. August
+des Vorjahrs schriftlich ein Gesuch um Tariffestsetzung zu stellen.
+3
+
+331.212
 2
+
 Das Gesuch muss folgende Angaben und Unterlagen enthalten:
 a)
 alle ausführlichen Verhandlungsprotokolle,
@@ -194,22 +174,15 @@ d)
 weitere verfahrensrelevante Unterlagen.
 3
 Das Departement kann das Verfahren auch von sich aus aufnehmen.
-1
-
 § 14
 Anhörung
-Vor der Tariffestsetzung hört das Departement die Tarifparteien an. In diesem
-Zusammenhang ist es berechtigt
+1
+Vor der Tariffestsetzung hört das Departement die Tarifparteien an. In diesem Zusammenhang ist es berechtigt
 a)
 von den Tarifparteien weitere Unterlagen einzufordern oder die Tarifparteien
 vorzuladen,
 b)
 Fachexpertinnen und Fachexperten beizuziehen.
-1
-
-4
-
-331.212
 
 6. Schlussbestimmung
 § 15
@@ -228,54 +201,74 @@ DR. URS HOFMANN
 Staatsschreiber
 DR. PETER GRÜNENFELDER
 
-5
+4
 
 331.212
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 10.04.2013
-
-6
+28.10.2015
+28.10.2015
+28.10.2015
 
 Inkrafttreten
 01.08.2013
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 § 9 Abs. 1
+Titel 4.
+§8
+Anhang 01
 
 Änderung
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2013/3-19
+AGS 2015/6-19
+AGS 2015/6-19
+AGS 2015/6-19
+
+5
 
 331.212
 
 Änderungstabelle - Nach Paragraph
 Element
+Titel 4.
+§8
 § 9 Abs. 1
+Anhang 01
+
+6
 
 Beschluss
+28.10.2015
+28.10.2015
 10.04.2013
+28.10.2015
 
 Inkrafttreten
+01.01.2016
+01.01.2016
 01.08.2013
+01.01.2016
 
 Änderung
+aufgehoben
+aufgehoben
 geändert
+aufgehoben
 
 AGS Fundstelle
+AGS 2015/6-19
+AGS 2015/6-19
 AGS 2013/3-19
-
-7
-
-SAR 331.212
-Anhang 1 1) (Stand 1. Januar 2012)
-Der Anhang wird durch Verweisung publiziert. Er kann bei der Abteilung Gesundheitsversorgung des Departements oder bei der Staatskanzlei eingesehen und bezogen werden.
-
-1)
-
-Anhang 1 zur Spitalverordnung (SpiV) vom 2. November 2011 (SAR 331.212)
-
-1
+AGS 2015/6-19
