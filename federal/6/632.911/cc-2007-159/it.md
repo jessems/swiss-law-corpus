@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20150101-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° gennaio 2015)
+del 16 marzo 2007 (Stato 1° gennaio 2016)
 
 Il Consiglio federale svizzero,
 visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
@@ -48,13 +48,11 @@ dazio preferenziali di cui all’allegato 2.
 
 stione viene prodotta una prova dell’origine secondo le disposizioni dell’ordinanza
 del 30 marzo 20113 sulle regole d’origine.
-Art. 44
+3 Ai tessili che figurano nell’allegato 1 dell’ordinanza del 18 novembre 20154 sulla
 
-Contingenti doganali
+riduzione temporanea delle aliquote di dazio per tessili si applicano le aliquote di
+dazio ivi fissate.5
 
-1 Le merci il cui quantitativo annuo importato con trattamento preferenziale è limi-
-
-tato (contingenti doganali) sono indicate nell’allegato 2.5
 RU 2007 875
 1
 RS 632.91
@@ -64,22 +62,28 @@ RS 632.10
 RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del
 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 4
-Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
-(RU 2007 7053).
+RS 632.102.1
 5
-Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
-(RU 2009 1149).
+Introdotto dal n. 1 dell’all 2 all’O del 18 nov. 2015 sulla riduzione temporanea delle
+aliquote di dazio per tessili, in vigore dal 1° gen. 2016 con effetto sino al 31 dicembre
+2019 (RU 2015 4935).
 
 1
 
 632.911
+Art. 46
 
 Tariffe doganali
 
+Contingenti doganali
+
+1 Le merci il cui quantitativo annuo importato con trattamento preferenziale è limi-
+
+tato (contingenti doganali) sono indicate nell’allegato 2.7
 2 In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
 
-federale dell’economia, della formazione e della ricerca (DEFR)6 può aumentare
-temporaneamente i contingenti per le merci delle voci di tariffa 1701.1300/14007
+federale dell’economia, della formazione e della ricerca (DEFR)8 può aumentare
+temporaneamente i contingenti per le merci delle voci di tariffa 1701.1300/14009
 dopo aver sentito gli ambienti interessati.
 3 Dopo aver sentito gli ambienti interessati, il DEFR può aumentare o ridurre i
 
@@ -109,7 +113,7 @@ provenienti da altri Paesi in sviluppo.
 2 Condizione per la sospensione di preferenze tariffali è la competitività sul mercato
 
 internazionale del Paese in questione in una sezione della nomenclatura dell’allegato
-alla convenzione internazionale del 14 giugno 19838 sul Sistema armonizzato di
+alla convenzione internazionale del 14 giugno 198310 sul Sistema armonizzato di
 designazione e di codificazione delle merci (SA) (nomenclatura). Un Paese è
 considerato competitivo sul mercato internazionale quando la sua quota delle
 esportazioni mondiali nella sezione corrispondente supera il 3,25 per cento; è
@@ -117,23 +121,19 @@ determinante il valore medio delle esportazioni negli ultimi tre anni.
 3 Nei confronti del medesimo Paese, le preferenze tariffali possono essere sospese
 
 per merci di diverse sezioni del SA.
-4 Le sospensioni delle preferenze tariffali di cui al capoverso 1 sono indicate nel-
-
-l’allegato 1.
-Art. 6
-
-Regime speciale per i Paesi in sviluppo meno progrediti
-
-1 L’importazione di prodotti originari dai Paesi in sviluppo meno progrediti (LDC,
-
-Least Developed Countries) (allegato 1 colonna C) è esente da dazio.
 6
-
 7
 8
 
+9
+10
+
 2
 
+Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2007 7053).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1149).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
@@ -145,6 +145,16 @@ O sulle preferenze tariffali
 
 632.911
 
+4 Le sospensioni delle preferenze tariffali di cui al capoverso 1 sono indicate nel-
+
+l’allegato 1.
+Art. 6
+
+Regime speciale per i Paesi in sviluppo meno progrediti
+
+1 L’importazione di prodotti originari dai Paesi in sviluppo meno progrediti (LDC,
+
+Least Developed Countries) (allegato 1 colonna C) è esente da dazio.
 2I
 
 Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del
@@ -158,7 +168,7 @@ Cooperazione amministrativa
 1 L’assistenza
 
 amministrativa e la cooperazione amministrativa sono rette dagli
-articoli 38–45 dell’ordinanza del 30 marzo 20119 sulle regole d’origine.
+articoli 38–45 dell’ordinanza del 30 marzo 201111 sulle regole d’origine.
 
 2 Il
 
@@ -189,43 +199,41 @@ di cui all’allegato 2 sono applicabili per la durata della sospensione, per qu
 concerne le linee tariffali interessate, a tutti i Paesi beneficiari di preferenze speciali
 ai sensi dell’articolo 6.
 4 Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno
-198210 sulle misure economiche esterne, il Consiglio federale presenta un rapporto
+198212 sulle misure economiche esterne, il Consiglio federale presenta un rapporto
 all’Assemblea federale sulle misure adottate secondo il capoverso 1.
 
-Art. 9
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 29 gennaio 199711 concernente le aliquote di dazio preferenziali a
-favore dei Paesi in sviluppo è abrogata.
-
-9
-10
 11
+12
 
 RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17
 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 RS 946.201
-[RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004
-1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
 
 3
 
 632.911
+Art. 9
 
 Tariffe doganali
 
-Art. 1012
+Diritto previgente: abrogazione
+
+L’ordinanza del 29 gennaio 199713 concernente le aliquote di dazio preferenziali a
+favore dei Paesi in sviluppo è abrogata.
+Art. 1014
 Art. 11
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-12
+13
+14
 
 4
 
+[RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004
+1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
 Abrogato dal n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa
 doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
 
@@ -233,7 +241,7 @@ doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
 
 O sulle preferenze tariffali
 
-Allegato 113
+Allegato 115
 (art. 2, 5 cpv. 4, 6 cpv. 1 e 2)
 
 Elenco dei Paesi e territori in sviluppo
@@ -300,8 +308,10 @@ Bielorussia
 Belize
 Repubblica Democratica
 del Congo
+Repubblica centrafricana
 
-13
+CF
+15
 
 D E
 
@@ -318,6 +328,7 @@ doganale svizzera non sono applicabili
 alle merci originarie di questo Paese.
 X
 X
+X
 
 Nuovo testo giusta il n. I dell’O del 15 ago. 2012 (RU 2012 4331). Aggiornato dal n. I
 dell’O del 17 set. 2010 (RU 2010 4097, 2014 1463), dal n. I dell’O del 20 ago. 2014
@@ -328,15 +339,10 @@ dell’O del 17 set. 2010 (RU 2010 4097, 2014 1463), dal n. I dell’O del 20 ag
 
 632.911
 
-Tariffe doganali
-
 A
 
 B
 
-C
-
-CF
 CG
 CI
 CK
@@ -377,7 +383,6 @@ KM
 KN
 KP
 
-Repubblica centrafricana
 Repubblica del Congo
 Costa d’Avorio
 Isole Cook
@@ -419,9 +424,11 @@ Saint Kitts e Nevis
 Repubblica popolare
 democratica di Corea
 
-X
-
 6
+
+Tariffe doganali
+
+C
 
 D E
 
@@ -454,6 +461,7 @@ svizzera (materie tessili, articoli di
 dette materie e calzature), della voce di
 tariffa 9405.9912 (paralumi) e della
 voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini per bambini
+piccoli e articoli simili di materie
 
 632.911
 
@@ -467,7 +475,6 @@ C
 
 D E
 
-piccoli e articoli simili di materie
 tessili) non sono applicabili alle merci
 originarie di questo Paese, eccettuate
 le merci delle voci di tariffa
@@ -513,6 +520,7 @@ PK
 PW
 PY
 RW
+SB
 
 Kazakistan
 Laos
@@ -545,6 +553,7 @@ Pakistan
 Palau
 Paraguay
 Ruanda
+Isole Salomone
 
 X
 X
@@ -558,20 +567,16 @@ X
 X
 X
 
+X
 X
 7
 
 632.911
 
-Tariffe doganali
-
 A
 
 B
 
-C
-
-SB
 SC
 SD
 SH
@@ -607,7 +612,6 @@ YE
 ZM
 ZW
 
-Isole Salomone
 Seicelle
 Sudan
 Sant’Elena
@@ -643,9 +647,11 @@ Yemen
 Zambia
 Zimbabwe
 
-X
-
 8
+
+Tariffe doganali
+
+C
 
 D E
 
@@ -679,11 +685,11 @@ X
 
 O sulle preferenze tariffali
 
-Allegato 214
+Allegato 216
 (art. 3 e 4)
 
 Elenco delle preferenze
-Voce di tariffa15
+Voce di tariffa17
 
 Aliquota di dazio preferenziale
 
@@ -714,9 +720,9 @@ esente
 esente
 esente
 
-14
+16
 
-15
+17
 
 10.—
 10.—
@@ -790,7 +796,7 @@ RS 632.10, allegato
 
 632.911
 
-Voce di tariffa15
+Voce di tariffa17
 
 Tariffe doganali
 
@@ -915,7 +921,7 @@ Contingenti doganali; disposizioni particolari
 
 O sulle preferenze tariffali
 
-Voce di tariffa15
+Voce di tariffa17
 
 Aliquota di dazio preferenziale
 
@@ -986,11 +992,11 @@ esente
 esente
 esente
 
-16
+18
 
 25.—
 5.—
-em16
+em18
 em
 em
 em
@@ -1033,7 +1039,7 @@ elemento mobile
 
 632.911
 
-Voce di tariffa15
+Voce di tariffa17
 
 Tariffe doganali
 
@@ -1157,7 +1163,7 @@ Contingenti doganali; disposizioni particolari
 
 O sulle preferenze tariffali
 
-Voce di tariffa15
+Voce di tariffa17
 
 Aliquota di dazio preferenziale
 
@@ -1280,7 +1286,7 @@ esente
 
 632.911
 
-Voce di tariffa15
+Voce di tariffa17
 
 Tariffe doganali
 
@@ -1397,7 +1403,7 @@ Contingenti doganali; disposizioni particolari
 
 O sulle preferenze tariffali
 
-Voce di tariffa15
+Voce di tariffa17
 
 Aliquota di dazio preferenziale
 
@@ -1520,7 +1526,7 @@ per usi tecnici
 
 632.911
 
-Voce di tariffa15
+Voce di tariffa17
 
 Tariffe doganali
 
@@ -1674,7 +1680,7 @@ per usi tecnici
 
 O sulle preferenze tariffali
 
-Voce di tariffa15
+Voce di tariffa17
 
 Aliquota di dazio preferenziale
 
@@ -1793,7 +1799,7 @@ funghi, capperi e olive
 
 632.911
 
-Voce di tariffa15
+Voce di tariffa17
 
 Tariffe doganali
 
@@ -1934,7 +1940,7 @@ prugne
 
 O sulle preferenze tariffali
 
-Voce di tariffa15
+Voce di tariffa17
 
 Aliquota di dazio preferenziale
 
@@ -2049,7 +2055,7 @@ em
 
 632.911
 
-Voce di tariffa15
+Voce di tariffa17
 
 Tariffe doganali
 
@@ -2100,7 +2106,6 @@ meno
 3826. 00 90
 3901. 10 00/
 4911. 99 00
-5004. 00 10/
 
 20
 
@@ -2135,7 +2140,6 @@ esente
 esente
 esente
 esente
-
 esente
 
 1.—
@@ -2148,7 +2152,7 @@ Contingenti doganali; disposizioni particolari
 
 O sulle preferenze tariffali
 
-Voce di tariffa15
+Voce di tariffa17
 
 Aliquota di dazio preferenziale
 
@@ -2157,6 +2161,7 @@ Contingenti doganali; disposizioni particolari
 applicabile Aliquota normale
 meno
 
+5004. 00 10/
 5007. 90 30
 5104. 00 00/
 5109. 90 00
@@ -2229,9 +2234,9 @@ esente
 
 Tariffe doganali
 
-Allegato 2a17
+Allegato 2a19
 
-17
+19
 
 22
 
