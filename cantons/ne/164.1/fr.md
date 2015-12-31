@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "164.1"
 title: "Décret fixant le tarif des frais, des émoluments de chancellerie et des dépens en matière civile, pénale et administrative"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/61160/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/61163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11563"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ des dépens en matière civile, pénale et administrative
 (TFrais)
 
 Etat au
-1er janvier 2013
+er
+1 janvier 2016
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités de protection de l'enfant et de l'adulte
@@ -57,7 +58,9 @@ Art. 2 Toutes les sommes perçues par les autorités en application du présent
 décret doivent être comptabilisées et versées à la caisse de l'Etat,
 conformément aux directives élaborées par le département en charge des
 finances.
-FO 2012 No 46
+o
+
+FO 2012 N 46
 1)
 RSN 213.32
 2)
@@ -199,11 +202,17 @@ de
 1.000.000.– de
 
 Fr.
-400.– jusqu'à
-400.– jusqu'à
-1.000.– jusqu'à
-3.000.– jusqu'à
-20.000.- jusqu'à
+400.–
+400.–
+1.000.–
+3.000.–
+20.000.-
+
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
+jusqu'à
 
 Fr.
 800.–
@@ -219,7 +228,7 @@ Sont réservées les exceptions découlant des dispositions suivantes.
 Procédure
 sommaire
 
-Art. 13 1Dans les affaires soumises à la procédure sommaire, hormis les
+Art. 13 Dans les affaires soumises à la procédure sommaire, hormis les
 affaires relevant de la juridiction gracieuse, l'émolument forfaitaire de décision
 est fixé entre 200 et 10.000 francs.
 
@@ -323,19 +332,22 @@ al. 3 CPC)
 Art. 23 La rémunération de l'expert est fixée en fonction de l'importance et de
 la difficulté du travail, sur proposition préalable de l'expert.
 
-Audition
-de Art. 24 1Lorsqu'une audition est confiée à une tierce personne, la
-l'enfant (art. 314a rémunération est fixée en fonction de l'importance et de la difficulté du mandat,
+Audition de
+l'enfant (art. 314a
 CC, art. 298 CPC)
 
+Art. 24 1Lorsqu'une audition est confiée à une tierce personne, la
+rémunération est fixée en fonction de l'importance et de la difficulté du mandat,
 sur proposition préalable de sa part.
 2
 
 Lorsqu'une audition est confiée au service en charge de la protection des
 enfants, la rémunération est fixée forfaitairement à 500 francs.
-Enquête (art. 446 Art. 25 1Lorsqu'une enquête est confiée à une tierce personne, la
-CC, art.9 DPMin) rémunération est fixée en fonction de l'importance et de la difficulté du mandat,
+Enquête (art. 446
+CC, art.9 DPMin)
 
+Art. 25 1Lorsqu'une enquête est confiée à une tierce personne, la
+rémunération est fixée en fonction de l'importance et de la difficulté du mandat,
 sur proposition préalable de sa part.
 2
 
@@ -355,11 +367,10 @@ b) enquête concernant un adulte
 164.1
 CHAPITRE 4
 Frais de traduction – frais de représentation de l'enfant
-Rémunération (art. Art. 26
+Rémunération (art. Art. 26 La rémunération des traducteurs et des interprètes, ainsi que celle du
 95 CPC)
-
-La rémunération des traducteurs et des interprètes, ainsi que celle du
 curateur de l'enfant ou de son représentant est fixée en fonction de
+
 l'importance et de la difficulté du travail, sur proposition préalable de leur part.
 
 CHAPITRE 5
@@ -418,8 +429,8 @@ d'un
 représentant
 de
 la
-communauté héréditaire),
-par
+communauté
+héréditaire), par
 décision ou mesure
 
 jusqu'à 10.000 francs
@@ -499,10 +510,10 @@ a) pour la procédure de conciliation: de 50 à 1.000 francs;
 b) pour la procédure d'instruction, la procédure de l'ordonnance pénale et les
 autres procédures: de 100 à 10.000 francs.
 
-Tribunal pénal des Art. 34
+Tribunal pénal des
 mineurs
 
-Les causes traitées par le Tribunal pénal des mineurs donnent lieu à
+Art. 34 Les causes traitées par le Tribunal pénal des mineurs donnent lieu à
 la perception de l'émolument suivant:
 a) pour l'instruction de la cause et le jugement par le juge des mineurs: de 50
 à 1.000 francs;
@@ -537,13 +548,11 @@ Art. 38 Les recours et les appels traités par la Cour des mesures de
 protection de l'enfant et de l'adulte donnent lieu à la perception d'un
 émolument de 100 à 2.000 francs.
 
-Autorité de recours Art. 39
-en matière pénale
-
-Les recours traités par l'Autorité de recours en matière pénale
-donnent lieu à la perception d'un émolument de 100 à 3.000 francs.
-
+Autorité de recours Art. 39 Les recours traités par l'Autorité de recours en matière
+en matière pénale donnent lieu à la perception d'un émolument de 100 à 3.000 francs.
 Cour pénale
+
+pénale
 
 Art. 40 Les causes traitées par la Cour pénale donnent lieu à la perception de
 l'émolument suivant:
@@ -668,18 +677,27 @@ TITRE 7
 Assistance judiciaire et défenseur d'office: Rémunération
 Tarif horaire
 
-Art. 55 1La rémunération du défenseur d'office, du conseil juridique gratuit, du
-conseil juridique commis d'office ou de l'avocat chargé du mandat d'assistance
-(ci-après: défenseur d'office) est calculée à 180 francs de l'heure, taxe sur la
-valeur ajoutée (TVA) non comprise.
+Art. 559) 1La rémunération du défenseur d'office, du conseil juridique gratuit,
+du conseil juridique commis d'office ou de l'avocat chargé du mandat
+d'assistance (ci-après: défenseur d'office) est calculée à 180 francs de l'heure,
+taxe sur la valeur ajoutée (TVA) non comprise.
 2
 
 Lorsque la fonction de défenseur d'office est assumée par une avocatestagiaire ou un avocat-stagiaire, la rémunération est calculée à 110 francs de
 l'heure, taxe sur la valeur ajoutée (TVA) non comprise.
+9)
 
 8
 
+er
+
+Teneur selon D du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+
 164.1
+2bis
+
+Le tarif horaire mentionné aux alinéas 1 et 2 est réduit de 50% taxe sur la
+valeur ajoutée (TVA) non comprise pour le temps consacré aux déplacements.
 3
 
 L'autorité saisie peut appliquer un tarif horaire inférieur à la rémunération du
@@ -749,8 +767,6 @@ si la valeur litigieuse est:
 –
 –
 –
-–
-–
 
 inférieure à
 de
@@ -759,8 +775,6 @@ de
 de
 de
 de
-de
-en dessus de
 
 Fr.
 8.000.–
@@ -770,8 +784,6 @@ Fr.
 100.001.– à
 200.001.– à
 500.001.– à
-1.000.001.– à
-2.000.000.–
 
 Fr.
 20.000,–
@@ -780,10 +792,7 @@ Fr.
 200.000.–
 500.000.–
 1.000.000.–
-2.000.000.–
 
-jusqu'à
-jusqu'à
 jusqu'à
 jusqu'à
 jusqu'à
@@ -800,14 +809,24 @@ Fr.
 25.000.–
 35.000.–
 45.000.–
-55.000.–
-3%
-
 9
 
 164.1
+– de
+– en dessus de
 3. Droit de la
 famille
+
+1.000.001.– à
+2.000.000.–
+
+2.000.000.–
+
+jusqu'à
+jusqu'à
+
+55.000.–
+3%
 
 Art. 62 Pour les causes relevant du droit de la famille au sens des titres III à
 XII du code civil, les honoraires sont fixés à 15.000 francs au plus, taxe sur la
@@ -881,16 +900,16 @@ Lorsque la partie plaignante fait valoir des conclusions civiles, les
 dispositions du présent décret relatives aux dépens en matière civile sont
 applicables.
 
+10
+
+164.1
 CHAPITRE 3
 En matière administrative
 Droit applicable
 
-10
-
 Art. 69 Les dispositions du présent décret relatives aux dépens en matière
 civile sont applicables, sous réserve des dispositions qui suivent.
 
-164.1
 Honoraires
 
 Art. 70 Si l'indemnité de dépens n'est pas mise à la charge de la personne
@@ -902,7 +921,7 @@ Application du
 nouveau droit
 
 Art. 71 Le présent décret est applicable à toutes les causes pendantes
-devant les autorités à son entrée en vigueur.
+devant les autorités dès son entrée en vigueur.
 
 Référendum
 facultatif
@@ -916,7 +935,7 @@ Art. 73
 
 1
 
-Le présent décret entre en vigueur le 1 er janvier 2013.
+Le présent décret entre en vigueur le 1er janvier 2013.
 
 2
 
@@ -924,5 +943,13 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 Décret promulgué par le Conseil d'Etat le 14 novembre 2012.
+
+Disposition transitoire à la modification du 3 décembre 201510)
+Le présent décret est applicable à toutes les causes pendantes devant les
+autorités dès son entrée en vigueur.
+
+10)
+
+FO 2015 N° 50
 
 11
