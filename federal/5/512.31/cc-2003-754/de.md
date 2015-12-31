@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Verordnung vom 5. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung)"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20130301-de-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20160101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 512.31
 
 (Schiessverordnung)
-vom 5. Dezember 2003 (Stand am 1. März 2013)
+vom 5. Dezember 2003 (Stand am 1. Januar 2016)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 63 Absätze 3 und 4, 125 Absatz 3 und 150 Absatz 1
@@ -65,6 +65,9 @@ Durchführung
 1 Die anerkannten Schiessvereine führen die obligatorischen und freiwilligen aus-
 
 serdienstlichen Schiessübungen durch.
+2 Ausserdienstliche Schiessübungen dürfen nur auf den dafür vorgesehenen und von
+
+den zuständigen Militärbehörden anerkannten Schiessanlagen oder auf den von den
 
 AS 2003 5119
 1
@@ -74,15 +77,38 @@ SR 510.10
 
 512.31
 
-Ausbildung
+Militärische Ausbildung
 
-2 Ausserdienstliche Schiessübungen dürfen nur auf den dafür vorgesehenen und von
-
-den zuständigen Militärbehörden anerkannten Schiessanlagen oder auf den von den
 zuständigen eidgenössischen Schiessoffizieren bewilligten Schiessgeländen durchgeführt werden.
 3 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
-(VBS) erlässt Vorschriften über den Schiessbetrieb der Schiessvereine, die obligatorischen und freiwilligen ausserdienstlichen Schiessübungen, die von den Schiesspflichtigen verlangten Mindestleistungen und die zugelassenen Waffen und Munitionsarten.
+(VBS) erlässt und veröffentlicht für das ausserdienstliche Schiesswesen Vorschriften
+über:
+a.
+
+den Schiessbetrieb der Schiessvereine;
+
+b.
+
+die obligatorischen und freiwilligen ausserdienstlichen Schiessübungen;
+
+c.
+
+die historischen Schiessen;
+
+d.
+
+die von den Schiesspflichtigen verlangten Mindestleistungen;
+
+e.
+
+die zugelassenen Waffen, Munitionsarten und Hilfsmittel.2
+
+4 Es
+
+kann die Zuständigkeit zum Erlass eines Verzeichnisses der zugelassenen
+Hilfsmittel nach Absatz 3 Buchstabe e an die Gruppe Verteidigung delegieren.3
+
 Art. 4
 
 Begriffsbestimmungen
@@ -90,6 +116,13 @@ Begriffsbestimmungen
 1 Als Schiessübungen und Ausbildungskurse im Interesse der Landesverteidigung
 
 gelten:
+
+2
+3
+4
+
+2
+
 a.
 
 die Bundesübungen:
@@ -99,7 +132,7 @@ die Bundesübungen:
 b.
 
 die freiwilligen Schiessübungen:
-1.2 Vereinstrainings, Schiesswettkämpfe und Vorübungen zu den Bundesübungen. Nach Massgabe der Grösse der Schiessanlage, der Anzahl sie
+1.4 Vereinstrainings, Schiesswettkämpfe und Vorübungen zu den Bundesübungen. Nach Massgabe der Grösse der Schiessanlage, der Anzahl sie
 benützenden Schützen, der Mitgliederzahl der darauf trainierenden
 Schiessvereine sowie der Lärmbelastung kann ausgegangen werden von
 jährlich:
@@ -115,130 +148,109 @@ die Schiesskurse:
 3. Schützenmeister- und Jungschützenleiter-Wiederholungskurse,
 4. Jungschützenkurse,
 5. Nachschiesskurse,
-6. Verbliebenenkurse.
-
-2 Als Ordonnanzwaffen gelten die folgenden, unveränderten, von der armasuisse für
-
-die Armee beschafften Waffen:
-a.
-
-2
-
-2
-
-Handfeuerwaffen:
-1. Langgewehre 11 und 96/11,
-2. Karabiner 11,
-
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6795).
 
 Schiessverordnung
 
-3.
-4.
-5.
-b.
+6.
 
 512.31
 
-Karabiner 31,
-Sturmgewehr 57,
-Sturmgewehr 90;
+Verbliebenenkurse.
+
+2 Als Ordonnanzwaffen gelten die folgenden in der Armee verwendeten, unverän-
+
+derten persönlichen Waffen und Leihwaffen:
+a.
+
+Handfeuerwaffen:
+1. das Sturmgewehr 57,
+2. das Sturmgewehr 90;
+
+b.
 
 Faustfeuerwaffen:
-1. Pistole 00,
-2. Pistole 06,
-3. Pistole 06/29,
-4. Pistole 49 (SIG P 210),
-5. Pistole 75 (SIGSAUER P 220),
-6. Pistole 03 (SIG Pro SPC 2009).3
+1. die Pistole 49 (SIG P 210),
+2. die Pistole 75 (SIGSAUER P 220),
+3. die Pistole 03 (SIG Pro SPC 2009).5
 
 3 Als
 
 Ordonnanzwaffen gelten auch die entsprechenden P-gestempelten Waffen,
 welche den Angehörigen der Armee beim Ausscheiden aus der Armee zu Eigentum
-überlassen werden.4
+überlassen werden.6
 
 4 Als Ordonnanzmunition gelten:
 
 a.
 
-Gewehrpatronen 11 und 90;
+die Gewehrpatronen 11 und 90;
 
 b.
 
-Pistolenpatronen 03 und 41.
-
-Art. 5
-
+die Pistolenpatrone 14.7
 Abgabe von Ordonnanzwaffen
+
+Art. 58
 
 1 Ordonnanzwaffen werden abgegeben:
 
-3
-4
-5
-
 a.
 
-als persönliche Waffen:
-1. Sturmgewehre, leihweise, als Teil der persönlichen Ausrüstung,
-2. Pistolen, leihweise, als Teil der persönlichen Ausrüstung;
+als persönliche Waffen;
 
 b.
 
-als persönliche Leihwaffen an:
-1. schiesspflichtige Offiziere zur Erfüllung der Schiesspflicht,
-2. Mitglieder anerkannter Schiessvereine mit einem Schiessnachweis,
-3. Funktionärinnen und Funktionäre im Schiesswesen ausser Dienst für
-die Dauer ihres Amtes;
+als persönliche Leihwaffen;
 
 c.
 
-als unpersönliche Leihwaffen:
-1. Sturmgewehre 90, an Schiessvereine für Jungschützenkurse,
-2. Pistolen 75, an Pistolensektionen zur Ausbildung von Juniorinnen und
-Junioren im Pistolenschiessen,
-3.5 Sturmgewehre 90, an Schiessvereine für ausländische Vereinsmitglieder mit Niederlassungsbewilligung;
+als unpersönliche Leihwaffen.
 
+2 Personen, die nicht oder nicht mehr in der Armee eingeteilt sind, erhalten die
+
+Ordonnanzwaffe nur nach Vorlage eines gültigen Waffenerwerbsscheins nach
+Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 19979.
+3 Das VBS erlässt die Bestimmungen zur Abgabe von Ordonnanzwaffen.
+
+Art. 610
+
+5
+6
+7
+8
+9
+10
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6795).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6795).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6497).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+SR 514.54
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 5071).
 
 3
 
 512.31
-d.
 
-Ausbildung
+Militärische Ausbildung
 
-als P-gestempelte Ordonnanzwaffen, welche den Angehörigen der Armee
-beim Ausscheiden aus der Armee zu Eigentum überlassen werden.
-
-2 Personen nach Absatz 1 Buchstabe b Ziffern 2 und 3, die nicht oder nicht mehr in
-
-der Armee eingeteilt sind, erhalten die persönliche Leihwaffe nach Vorlage eines
-gültigen Waffenerwerbsscheins gemäss Artikel 8 Absatz 1 des Waffengesetzes vom
-20. Juni 19976.7
-Art. 68
-
-Überlassung von Leihwaffen zu Eigentum
-
-1 Wer ein Sturmgewehr 57 als persönliche Leihwaffe besitzt, kann dieses zu Eigen-
-
-tum erhalten.9
-2 Die Bestimmungen der Artikel 11 Absatz 1 Buchstaben c und d, 2 Buchstabe a und
-
-3 sowie Artikel 14 und 15 der Verordnung vom 5. Dezember 200310 über die persönliche Ausrüstung der Armeeangehörigen gelten sinngemäss.
-Art. 7
+Art. 711
 
 Handel mit Ordonnanzmunition
 
 Der Handel mit Ordonnanzmunition im Schiesswesen ausser Dienst ist verboten.
+Das VBS regelt die Ausnahmen.
 Art. 8
 
 Jugendschiessen
@@ -261,27 +273,6 @@ Subalternoffiziere, Unteroffiziere und Angehörige der Mannschaft erfüllen bis 
 vollenden, jährlich eine obligatorische Schiessübung.
 
 4 Kostenlos ist die Teilnahme an:
-
-6
-7
-8
-9
-10
-
-4
-
-SR 514.54
-Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6497).
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6497).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6191).
-SR 514.10
-
-Schiessverordnung
-
-512.31
 
 a.
 
@@ -312,7 +303,19 @@ müssen sie das Obligatorische Programm 300 m schiessen.
 sie ihrer Schiesspflicht nicht oder nicht vorschriftsgemäss in einem
 Schiessverein nach, so müssen sie die Schiesspflicht in einem Nachschiesskurs mit
 dem Sturmgewehr erfüllen.
-Art. 10a11
+
+11
+
+4
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+
+Schiessverordnung
+
+Art. 10a12
+
+512.31
 
 Ausnahmen von der Schiesspflicht
 
@@ -331,8 +334,10 @@ Angehörige der Armee, die nicht als am Sturmgewehr ausgebildet gelten;
 
 d.
 
-das militärische Personal der Militärischen Sicherheit.
+das militärische Personal der Militärischen Sicherheit;
 
+e.13 das militärische Personal des Armeeaufklärungsdetachementes 10;
+f.14 Subalternoffiziere in der Funktion Arzt.
 Art. 11
 
 Dispensation
@@ -356,8 +361,6 @@ Freiwillige Teilnahme
 
 1 Zur Teilnahme an Bundesübungen können zugelassen werden:
 
-11
-
 a.
 
 Schweizerinnen und Schweizer, die nicht der Armee angehören;
@@ -368,23 +371,39 @@ Ausländerinnen und Ausländer mit Niederlassungsbewilligung, sofern dem
 betreffenden Schiessverein für deren Teilnahme eine Bewilligung durch die
 kantonale Militärbehörde erteilt worden ist;
 
+c.15 Ausländerinnen und Ausländer ohne Niederlassungsbewilligung, sofern:
+1. sie der kantonalen Militärbehörde eine amtliche Bestätigung nach Artikel 9a Absatz 1bis des Waffengesetzes vom 20. Juni 199716 vorgelegt
+haben,
+2. die für das Waffengesetz zuständige Behörde die Echtheit der Bestätigung nach Ziffer 1 bestätigt hat, und
+3. die kantonale Militärbehörde dem betreffenden Schiessverein eine Bewilligung für die Teilnahme der Ausländerinnen und Ausländer erteilt
+hat.
+
+12
+13
+14
+15
+16
+
 Eingefügt durch Ziff. I der V vom 21. Nov. 2007 (AS 2007 6795). Fassung gemäss Ziff. I
 der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6191).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+Eingefügt durch Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+SR 514.54
 
 5
 
 512.31
 
-Ausbildung
+Militärische Ausbildung
 
-c.12 Ausländerinnen und Ausländer ohne Niederlassungsbewilligung, sofern sie
-der zuständigen kantonalen Behörde eine amtliche Bestätigung nach Artikel 9a Absatz 1bis des Waffengesetzes vom 20. Juni 199713 vorgelegt haben
-und diese Behörde dem betreffenden Schiessverein für deren Teilnahme eine
-Bewilligung erteilt hat.
 2 Staatsangehörige, deren Heimatstaaten in Artikel 12 Absatz 1 der Waffenverord-
 
-nung vom 2. Juli 200814 aufgeführt sind, benötigen zusätzlich eine Bewilligung der
-zuständigen kantonalen Behörde.15
+nung vom 2. Juli 200817 aufgeführt sind, benötigen zusätzlich eine Bewilligung der
+zuständigen kantonalen Behörde.18
 
 3. Abschnitt: Schiesskurse
 Art. 13
@@ -416,44 +435,16 @@ a.
 
 die Zulassungsvoraussetzungen nach Absatz 2 erfüllen;
 
-b.
-
-über eine kantonale Bewilligung zur Teilnahme an Bundesübungen nach Artikel 12 verfügen; und
-
-c.16 über eine kantonale Bewilligung zum Besitz von Seriefeuerwaffen und zum
-Schiessen mit Seriefeuerwaffen nach Artikel 5 Absatz 4 des Waffengesetzes
-vom 20. Juni 199717 verfügen.
+b.19 über eine Bewilligung der kantonalen Militärbehörde zur Teilnahme an
+Bundesübungen nach Artikel 12 verfügen; und
+c.20 über einen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 199721 verfügen.
 Art. 14
 
 Schützenmeister- und Jungschützenleiter-Wiederholungskurse
 
 Das VBS erlässt Vorschriften über die Durchführung von Schützenmeister- und
 Jungschützenleiter-Wiederholungskursen.
-
-12
-13
-14
-15
-16
-17
-
-6
-
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6191).
-SR 514.54
-SR 514.541
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6191).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6191).
-SR 514.54
-
-Schiessverordnung
-
 Art. 15
-
-512.31
 
 Jungschützenkurse
 
@@ -462,9 +453,30 @@ Jungschützenkurse
 Bund unterstützt die Durchführung von Jungschützenkursen 300 m durch
 anerkannte Schiessvereine.
 
+17
+18
+19
+20
+21
+
+6
+
+SR 514.541
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6191).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+SR 514.54
+
+Schiessverordnung
+
+512.31
+
 2 Zu Jungschützenkursen werden Schweizerinnen und Schweizer ab dem Jahr zuge-
 
-lassen, in dem sie das 17. Altersjahr vollenden, bis zum Eintritt in die Rekrutenschule, längstens jedoch bis zu dem Jahr, in dem sie das 20. Altersjahr vollenden.
+lassen, in dem sie das 15. Altersjahr vollenden, bis zum Eintritt in die Rekrutenschule, längstens jedoch bis zu dem Jahr, in dem sie das 20. Altersjahr vollenden.22
 Art. 16
 
 Nachschiesskurse
@@ -488,7 +500,7 @@ Anerkennung und Aufgaben der Landesschützenverbände
 
 a.
 
-eine Rechtsform nach den Artikeln 60 ff. des Zivilgesetzbuches18 aufweisen;
+eine Rechtsform nach den Artikeln 60 ff. des Zivilgesetzbuches23 aufweisen;
 
 b.
 
@@ -512,7 +524,8 @@ in mehreren Landesteilen vertreten sind.
 
 2 Die anerkannten Landesschützenverbände überwachen die Durchführung:
 
-18
+22
+23
 
 a.
 
@@ -526,13 +539,15 @@ c.
 
 der freiwilligen Schiessanlässe.
 
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
 SR 210
 
 7
 
 512.31
 
-Ausbildung
+Militärische Ausbildung
 
 Art. 19
 
@@ -546,7 +561,7 @@ Schiesskommission und den zuständigen eidgenössischen Schiessoffizier an.
 
 a.
 
-eine Rechtsform nach den Artikeln 60 ff. des Zivilgesetzbuches19 aufweisen;
+eine Rechtsform nach den Artikeln 60 ff. des Zivilgesetzbuches24 aufweisen;
 
 b.
 
@@ -605,13 +620,15 @@ Zulassungspflicht
 
 1 Anerkannte Schiessvereine sind verpflichtet, die Angehörigen der Armee an den
 
-Bundesübungen kostenlos teilnehmen zu lassen.20
+Bundesübungen kostenlos teilnehmen zu lassen.25
 2 Sie können in begründeten Fällen, insbesondere wenn die betrieblichen Kapazitä-
 
 ten der Schiessanlage aus Gründen des Lärmschutzes beschränkt sind, Schiesspflichtigen mit Wohnsitz in einer anderen Gemeinde die Teilnahme verweigern.
+3 Schiesspflichtige können aus wichtigen Gründen, insbesondere wenn sie sich den
 
-19
-20
+Anordnungen der zuständigen Vereins- und Aufsichtsorganen widersetzen, dauernd
+24
+25
 
 8
 
@@ -623,11 +640,8 @@ Schiessverordnung
 
 512.31
 
-3 Schiesspflichtige können aus wichtigen Gründen, insbesondere wenn sie sich den
-
-Anordnungen der zuständigen Vereins- und Aufsichtsorganen widersetzen, dauernd
 oder vorübergehend von der weiteren Teilnahme an Schiessübungen im Verein ausgeschlossen werden.
-Art. 2221
+Art. 2226
 
 5. Abschnitt: Schiessbetrieb
 Art. 23
@@ -640,20 +654,14 @@ sen Schiess- und Verwaltungsbetrieb.
 2 Er ist verantwortlich für die korrekte Standblattführung, den Eintrag der geschos-
 
 senen Resultate in den Leistungsausweis oder in das Schiessbüchlein und die vorschriftsgemässe Berichterstattung.
-Art. 2422
+Art. 2427
 
 Waffen und Munition
 
 Die Bundesübungen dürfen nur mit Ordonnanzwaffen und den weiteren vom VBS
 zugelassenen Waffen sowie den erlaubten Hilfsmitteln und nur mit unveränderter
 Ordonnanzmunition geschossen werden.
-Art. 25
-
-Obligatorisches Programm für Handfeuerwaffen
-
-Das obligatorische Programm für Handfeuerwaffen ist grundsätzlich in einer
-300-m-Anlage zu schiessen; es kann auch auf Anlagen kürzerer Distanz geschossen
-werden, die das VBS bewilligt hat.
+Art. 2528
 Art. 26
 
 Schützenmeisterinnen und Schützenmeister sowie
@@ -669,21 +677,7 @@ setzt die Mindestzahl der für die Schiessübungen erforderlichen Schützenmeist
 3 Die Leitung des Schiessbetriebes darf nur Schützenmeisterinnen oder Schützen-
 
 meistern anvertraut werden.
-
-21
-22
-
-Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012
-(AS 2011 6191).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6795).
-
-9
-
-512.31
 Art. 27
-
-Ausbildung
 
 Zeitliche Festlegung der Schiesshalbtage
 für das obligatorische Programm
@@ -691,6 +685,23 @@ für das obligatorische Programm
 1 Die Bundesübungen und Jungschützenkurse müssen am 31. August beendet sein.
 
 Das VBS kann bei Verzögerungen im Neu- oder Umbau von Schiessanlagen, bei
+26
+27
+28
+
+Aufgehoben durch Ziff. I der V vom 16. Nov. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 6191).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6795).
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016
+(AS 2015 5071).
+
+9
+
+512.31
+
+Militärische Ausbildung
+
 Epidemien oder aus anderen zwingenden Gründen auf Gesuch hin einen späteren
 Termin bewilligen.
 2 Die
@@ -744,13 +755,20 @@ Art. 31
 Gruppe Verteidigung
 
 1 Das Schiesswesen ausser Dienst untersteht im VBS der Gruppe Verteidigung.
-2 Die Gruppe Verteidigung beaufsichtigt das Schiesswesen ausser Dienst.
+2 Die Gruppe Verteidigung beaufsichtigt das Schiesswesen ausser Dienst und erlässt
+
+die notwendigen Weisungen.29
+
+29
 
 10
 
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+
 Schiessverordnung
 
-Art. 3223
+Art. 3230
 
 512.31
 
@@ -821,7 +839,7 @@ Art. 35
 Kantonale Schiesskreise
 
 Die Kantone bilden die kantonalen Schiesskreise.
-23
+30
 
 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6191).
@@ -831,7 +849,7 @@ Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 512.31
 Art. 36
 
-Ausbildung
+Militärische Ausbildung
 
 Kantonale Schiesskommissionen
 
@@ -861,10 +879,7 @@ a.
 
 Gratismunition für die Bundesübungen, für Jungschützenkurse und für Finals von Jungschützenwettkämpfen auf nationaler Ebene;
 
-b.
-
-Kaufmunition zum Einheitspreis;
-
+b.31 Ordonnanzmunition zum vom VBS festgelegten Kaufpreis;
 c.
 
 Entschädigungen an die Kosten des Verwaltungs- und Schiessbetriebes sowie des Versicherungsschutzes.
@@ -882,6 +897,8 @@ Bemessung der Bundesleistungen
 
 ment:
 
+31
+
 12
 
 a.
@@ -891,6 +908,9 @@ die Ansätze für die Entschädigungen an die Vereine und Landesschützenverbän
 b.
 
 die Ansätze für die Entschädigungen und Vergütungen an die eidgenössischen Schiessoffiziere und an die Mitglieder der kantonalen Schiesskommissionen;
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
 
 Schiessverordnung
 
@@ -902,7 +922,7 @@ die Ansätze für die Entschädigungen und Vergütungen an die Teilnehmerinnen u
 
 2 Die Entschädigungen nach Absatz 1 Buchstabe a bemessen sich nach der Zahl:
 
-a.24 der am obligatorischen Programm 25/50/300 m teilnehmenden:
+a.32 der am obligatorischen Programm 25/50/300 m teilnehmenden:
 1. Angehörigen der Armee, ohne die der Armee zugewiesenen Personen,
 2. eidgenössischen Schiessoffiziere,
 3. Mitglieder der kantonalen Schiesskommissionen,
@@ -920,68 +940,67 @@ der Teilnehmenden an Jungschützenkursen.
 3 Als Teilnehmerin oder Teilnehmer nach Absatz 2 gilt nur, wer die Bundesübungen
 
 mit dem Sturmgewehr 90, der Pistole 75 oder, sofern damit ausgerüstet, mit dem
-Sturmgewehr 57 oder der Pistole 49 absolviert.
-Art. 41
+Sturmgewehr 57, der Pistole 49 oder der Pistole 03 absolviert.33
+Art. 4134
 
-Berechnung der Munitionskosten
+Munitionspreis
 
-1 Der Verkaufspreis der Gewehr- und Pistolenpatronen für die freiwilligen Übungen
+1 Die Ordonnanzmunition für die freiwilligen Übungen des Schiesswesens ausser
 
-des ausserdienstlichen Schiesswesens entspricht den variablen Selbstkosten des
-Bundes für die Wiederbeschaffung und einem Amortisationskostenanteil. Letzterer
-entspricht dem für das ausserdienstliche Schiesswesen anzurechnenden Anteil der
-Abschreibungskosten inklusive der Verzinsung des für die Munitionsherstellung
-betriebsnotwendigen Kapitals.
-2 Der Preis der Ordonnanzmunition für Hand- und Faustfeuerwaffen wird im An-
+Dienst kann zu einem niedrigeren als dem Einkaufspreis abgegeben werden.
+2 Der Verkaufspreis der Ordonnanzmunition für Hand- und Faustfeuerwaffen wird
 
-hang festgelegt. Das VBS kann den Preis jeweils frühestens nach zwei Jahren anpassen.25
+durch das VBS festgelegt.
 Art. 42
 
 Versicherungsschutz
 
 1 Die Teilnehmerinnen und Teilnehmer an Bundesübungen und Vorübungen dazu
 
-sowie an Schiesskursen sind nach dem Bundesgesetz vom 19. Juni 199226 über die
+sowie an Schiesskursen sind nach dem Bundesgesetz vom 19. Juni 199235 über die
 Militärversicherung versichert.
 2 Die Teilnehmerinnen und Teilnehmer an Bundesübungen und Vorübungen dazu
 
 sowie an Schiesskursen (mit Ausnahme der Nachschiess- und Verbliebenenkurse)
-sind gegen die Folgen von Sachschäden und die Haftpflicht bei der Unfallversicherung Schweizerischer Schützenvereine versichert. Der Bund richtet den Schiessver24
-25
-26
+sind gegen die Folgen von Sachschäden und die Haftpflicht bei der Unfallversicherung Schweizerischer Schützenvereine versichert. Der Bund richtet den Schiessvereinen entsprechende Entschädigungen nach den Artikeln 38 Buchstabe c und 40
+Absatz 2 aus.
+
+32
+33
+34
+35
 
 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6191).
-Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6191).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
 SR 833.1
 
 13
 
 512.31
-
-Ausbildung
-
-einen entsprechende Entschädigungen nach den Artikeln 38 Buchstabe c und 40
-Absatz 2 aus.
 Art. 43
+
+Militärische Ausbildung
 
 Gebührenfreiheit
 
 Für Verfügungen, die das Schiesswesen ausser Dienst betreffen, dürfen keine Gebühren erhoben werden.
 
 9. Abschnitt: Abgaben und Verkauf von Munition
-Art. 44
+Art. 4436
 
 Sportbeitrag
 
-1 Für die Tätigkeit der Landesschützenverbände, insbesondere zur Unterstützung der
+1 Für die Tätigkeit der Landesschützenverbände kann auf der verkauften Ordon-
 
-Schiessausbildung, kann auf der Kaufmunition ein Sportbeitrag von höchstens fünf
-Rappen pro Schuss erhoben werden.
+nanzmunition zur Unterstützung der Schiessausbildung ein Sportbeitrag von höchstens fünf Rappen pro Schuss erhoben werden.
 2 Die für die Landesschützenverbände bestimmten Beträge abzüglich einer Inkasso-
 
-gebühr werden durch die Gruppe Verteidigung auf Ende des Jahres überwiesen.
+gebühr und Steuern werden durch die Gruppe Verteidigung auf Ende des Jahres
+überwiesen.
 Art. 45
 
 Verkauf von Ordonnanzmunition
@@ -993,21 +1012,24 @@ dann gestattet, wenn Munitionspreis und Schussgeld einzeln zur Kenntnis gebracht
 werden.
 2 Die maximale Höhe des Schussgeldes richtet sich nach der Verordnung des VBS
 
-vom 12. Dezember 199527 über die Verwaltung der Armee.
+vom 12. Dezember 199537 über die Verwaltung der Armee.
 
 10. Abschnitt: Verwaltungsverfahren
-Art. 46 und 4728
-Art. 4829
+Art. 46 und 4738
+Art. 4839
 Die Gruppe Verteidigung entscheidet über streitige Ansprüche vermögensrechtlicher
 Art des Bundes oder gegen den Bund betreffend das Schiesswesen ausser Dienst.
 
-27
-28
+36
+37
+38
 
-29
+39
 
 14
 
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
 SR 510.301.1
 Aufgehoben durch Ziff. II 37 der V vom 8. Nov. 2006 über die Anpassung von
 Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
@@ -1047,13 +1069,20 @@ nicht nachkommen.
 2 Diese Massnahmen können unabhängig von einer allfälligen Bestrafung getroffen
 
 werden.
-Art. 50
+Art. 5040
 
 Massnahmen gegen Schützenmeisterinnen und Schützenmeister
 sowie Jungschützenleiterinnen und Jungschützenleiter
 
-Schützenmeisterinnen und Schützenmeistern sowie Jungschützenleiterinnen und
-Jungschützenleitern wird durch die Gruppe Verteidigung die Anerkennung entzogen, wenn sie einen Wiederholungskurs nicht besuchen oder einer Bezugseinschränkung für Leihwaffen unterliegen.
+1 Schützenmeisterinnen und Schützenmeistern sowie Jungschützenleiterinnen und
+
+Jungschützenleitern wird durch die Gruppe Verteidigung die Anerkennung entzogen, wenn sie einen Wiederholungskurs nicht besuchen, einer Bezugseinschränkung
+für Leihwaffen unterliegen oder anderweitig gegen Vorschriften des Schiesswesens
+ausser Dienst verstossen.
+2 Entzieht die Gruppe Verteidigung die Anerkennung als Schützenmeisterin und
+
+Schützenmeister oder Jungschützenleiterinnen und Jungschützenleiter, so hebt sie
+die entsprechende Zuweisung zur Armee auf.
 Art. 51
 
 Massnahmen gegen Schiessvereine
@@ -1069,6 +1098,9 @@ die Anerkennung entziehen.
 ihrer Aufgabe nicht nachkommen, sich den Weisungen der zuständigen kantonalen
 Schiesskommission widersetzen oder in der administrativen oder schiesstechnischen
 Leitung wiederholt beanstandet werden mussten. Sie kann:
+
+40
+
 a.
 
 Schiessvereine unter besondere Aufsicht stellen;
@@ -1085,24 +1117,25 @@ d.
 
 Munition nur gegen Vorauszahlung liefern.
 
+Fassung gemäss Ziff. I der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016
+(AS 2015 5071).
+
+15
+
+512.31
 Art. 52
+
+Militärische Ausbildung
 
 Massnahmen gegen Landesschützenverbände
 
 1 Das VBS kann Landesschützenverbänden, welche die Vorschriften dieser Verord-
 
 nung oder die Anordnungen der Gruppe Verteidigung nicht befolgen, die Anerkennung entziehen.
-
-15
-
-512.31
-
-Ausbildung
-
 2 Die Gruppe Verteidigung kann das Zurückbehalten oder den Entzug von Bundes-
 
 leistungen anordnen.
-Art. 5330
+Art. 5341
 
 Massnahmen gegen eidgenössische Schiessoffiziere sowie
 Präsidentinnen, Präsidenten und Mitglieder von kantonalen
@@ -1111,7 +1144,7 @@ Schiesskommissionen
 Bei mangelhafter Erledigung administrativer Arbeiten oder bei der Missachtung von
 Fristen kann den eidgenössischen Schiessoffizieren sowie den Präsidentinnen,
 Präsidenten und Mitgliedern von kantonalen Schiesskommissionen die Taggeldentschädigung für administrative Aufwendungen durch die Gruppe Verteidigung gekürzt oder gestrichen werden.
-Art. 53a31
+Art. 53a42
 
 Massnahmen gegen Besitzer einer Leihwaffe
 
@@ -1119,12 +1152,12 @@ Massnahmen gegen Besitzer einer Leihwaffe
 
 oder Dritte mit der Leihwaffe gefährden könnte, oder bestehen andere Anzeichen für
 oder Hinweise auf einen drohenden Missbrauch der Leihwaffe, so ordnet der Kreiskommandant die vorsorgliche Abnahme der Leihwaffe an. Er kann das kantonale
-Polizeikorps beauftragen, die Leihwaffe zu seinen Handen einzuziehen.32
+Polizeikorps beauftragen, die Leihwaffe zu seinen Handen einzuziehen.43
 2 Behörden des Bundes, der Kantone und der Gemeinden, behandelnde oder begut-
 
 achtende Ärztinnen, Ärzte, Psychologinnen und Psychologen, denen in Absatz 1
 genannte Anzeichen oder Hinweise bekannt werden, können diese dem Führungsstab der Armee oder dem Militärärztlichen Dienst melden. Schützen und Schützinnen können entsprechende Kenntnisse dem Vorstand ihres Schützenvereins melden.
-Dieser leitet in begründeten Fällen umgehend die erforderlichen Massnahmen ein.33
+Dieser leitet in begründeten Fällen umgehend die erforderlichen Massnahmen ein.44
 3 Der Führungsstab der Armee kann, wenn er Kenntnis von Anzeichen oder Hinwei-
 
 sen gemäss Absatz 1 erhält, den Kreiskommandanten schriftlich begründet mit der
@@ -1132,16 +1165,12 @@ vorsorglichen Abnahme der Leihwaffe beauftragen.
 4 Unter Angabe der Gründe können auch Dritte, die Zugang zur Leihwaffe haben,
 
 diese bei Anzeichen oder Hinweisen gemäss Absatz 1 bei einem Armeelogistikcenter oder einer Retablierungsstelle der Logistikbasis der Armee oder der Polizei zur
-vorsorglichen Hinterlegung abliefern.34
-5 Der Führungsstab der Armee entscheidet, ob die Leihwaffe definitiv zurückge-
-
-nommen oder dem vorherigen Besitzer wieder ausgehändigt wird.
-
-30
-31
-32
-33
-34
+vorsorglichen Hinterlegung abliefern.45
+41
+42
+43
+44
+45
 
 16
 
@@ -1158,9 +1187,12 @@ Fassung gemäss Ziff. I der V vom 23. Jan. 2013, in Kraft seit 1. März 2013
 
 Schiessverordnung
 
-Art. 53b35
-
 512.31
+
+5 Der Führungsstab der Armee entscheidet, ob die Leihwaffe definitiv zurückge-
+
+nommen oder dem vorherigen Besitzer wieder ausgehändigt wird.
+Art. 53b46
 
 Weitere Massnahmen
 
@@ -1173,7 +1205,7 @@ Auftrag ist schriftlich zu begründen.
 3 Der Kreiskommandant ordnet den Einzug der Leihwaffe an. Er kann das kantonale
 
 Polizeikorps mit dem Einzug beauftragen.
-Art. 53c36
+Art. 53c47
 
 Rückgabe und Einzug der persönlichen Leihwaffe
 
@@ -1199,46 +1231,55 @@ Art. 56
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Februar 199137 über das Schiesswesen ausser Dienst wird
+Die Verordnung vom 27. Februar 199148 über das Schiesswesen ausser Dienst wird
 aufgehoben.
-Art. 57
 
-Änderung bisherigen Rechts
-
-…38
-Art. 58
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-35
-36
-37
-38
+46
+47
+48
 
 Eingefügt durch Ziff. I der V vom 23. Jan. 2013, in Kraft seit 1. März 2013
 (AS 2013 555).
 Eingefügt durch Ziff. I der V vom 23. Jan. 2013, in Kraft seit 1. März 2013
 (AS 2013 555).
 [AS 1991 662, 1996 759, 1997 2624]
-Die Änderung kann unter AS 2003 5119 konsultiert werden.
 
 17
 
 512.31
+Art. 57
 
-Ausbildung
+Militärische Ausbildung
 
-Anhang39
-(Art. 41 Abs. 2)
+Änderung bisherigen Rechts
 
-Verkaufspreis für Ordonnanzmunition
-Der Verkaufspreis der Ordonnanzmunition für Hand- und Faustfeuerwaffen beträgt
-30 Rappen je Patrone.
+…49
+Art. 58
 
-39
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+
+49
 
 18
 
-Eingefügt durch Ziff. II der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6191).
+Die Änderung kann unter AS 2003 5119 konsultiert werden.
+
+Schiessverordnung
+
+512.31
+Anhang50
+
+50
+
+Eingefügt durch Ziff. II der V vom 16. Nov. 2011 (AS 2011 6191). Aufgehoben durch
+Ziff. II der V vom 18. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5071).
+
+19
+
+512.31
+
+20
+
+Militärische Ausbildung
