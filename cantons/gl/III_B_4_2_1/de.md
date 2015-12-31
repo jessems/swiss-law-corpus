@@ -3,119 +3,98 @@ jurisdiction: "GL"
 number: "III B/4/2/1"
 title: "Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/38271/de"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20B/4/2/1/versions/1883/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7522"
-format: "pdf"
+format: "lexwork"
 ---
 
 III B/4/2/1
-Gebührentarif der Ostschweizer BVG- und
-Stiftungsaufsicht
-Vom 26. November 2010 (Stand 1. Januar 2011)
+
+Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht
+
+Vom 26.11.2010 (Stand 01.01.2016)
 
 Die Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht,
-in Anwendung von Artikel 11 Buchstabe h der Interkantonalen Vereinbarung
-vom 26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht1),
-erlässt folgenden Tarif:
-Art. 1
-1
 
-Gebührenansätze
+in Anwendung von Artikel 11 Buchstabe h der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht[^1], \*
 
-Für Vorsorgeeinrichtungen gelten folgende Gebührenansätze:
+erlässt:
 
-Nr.
-Franken
-10 jährliche Berichterstattungen
-500 bis 5000
-11 Registrierung oder Streichung im Re- 300 bis 5000
-gister für berufliche Vorsorge
-12 Unterstellung unter die gesetzliche 300 bis 5000
-Aufsicht
-13 Neuschrift der Stiftungsurkunde oder 300 bis 5000
-der Statuten
-14 Zusammenschluss (Fusion) oder Auf- 1‰ des übertragenen Vermögens, wehebung
-nigstens 300 und höchstens 5000
-15 Vermögensübertragungen oder -auf- 1‰ des übertragenen Vermögens, wehebungen
-nigstens 300 und höchstens 5000
-16 Genehmigung von Reglementen über 300 bis 5000
-Teilliquidationen
-17 zusätzliche Amtshandlungen wie
-150 bis 5000
-Mahnungen
-18 aufsichtsrechtliche Massnahmen
-300 bis 5000
+###### Art. 1 Gebührenansätze
 
-Art. 2
+<sup>1</sup> Für Vorsorgeeinrichtungen gelten folgende Gebührenansätze:
 
-Weiterbelastung von Kosten aus der Oberaufsicht
+| Nr. | Franken |
+|---|---|
+| 10 jährliche Berichterstattungen | 500 bis 62'500 \* |
+| 11 Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten Vorsorgeeinrichtungen \* | 300 bis 5000 |
+| 12 Unterstellung unter die gesetzliche Aufsicht | 300 bis 5000 |
+| 13 Neuschrift der Stiftungsurkunde oder der Statuten | 300 bis 5000 |
+| 14 Zusammenschluss (Fusion) oder Aufhebung | 1‰ des übertragenen Vermögens, wenigstens 300 und höchstens 5000 |
+| 15 Vermögensübertragungen oder -aufhebungen | 1‰ des übertragenen Vermögens, wenigstens 300 und höchstens 5000 |
+| 16 Genehmigung von Reglementen über Teilliquidationen | 300 bis 5000 |
+| 17 zusätzliche Amtshandlungen wie Mahnungen | 150 bis 5000 |
+| 18 aufsichtsrechtliche Massnahmen | 300 bis 5000 |
 
-1
+###### Art. 2 Weiterbelastung von Kosten aus der Oberaufsicht
 
-Die Vorsorgeeinrichtungen tragen die tatsächlichen Kosten, die der Ostschweizer BVG- und Stiftungsaufsicht nach den bundesrechtlichen Bestimmungen über die Oberaufsicht als jährliche Aufsichtsabgabe sowie als Gebühren für Verfügungen und Dienstleistungen in Rechnung gestellt werden.
-2
-Für die Weiterbelastung von Aufsichtsabgabe und Gebühren werden die
-für die Bemessung der jährlichen Aufsichtsabgabe geltenden bundesrechtlichen Bestimmungen sachgemäss angewendet.
+<sup>1</sup> Die Vorsorgeeinrichtungen tragen die tatsächlichen Kosten, die der Ostschweizer BVG- und Stiftungsaufsicht nach den bundesrechtlichen Bestimmungen über die Oberaufsicht als jährliche Aufsichtsabgabe sowie als Gebühren für Verfügungen und Dienstleistungen in Rechnung gestellt werden.
 
-1)
+<sup>2</sup> Für die Weiterbelastung von Aufsichtsabgabe und Gebühren werden die für die Bemessung der jährlichen Aufsichtsabgabe geltenden bundesrechtlichen Bestimmungen sachgemäss angewendet.
 
-GS III B/4/2
+###### Art. 3 Kostentragung der klassischen Stiftungen
+
+<sup>1</sup> Für klassische Stiftungen gelten folgende Gebührenansätze:
+
+| Nr. | Franken |
+|---|---|
+| 20 jährliche Berichterstattungen | 250 bis 2500 |
+| 21 Unterstellung unter die gesetzliche Aufsicht | 150 bis 2500 |
+| 22 Neuschrift der Stiftungsurkunde | 150 bis 2500 |
+| 23 Zusammenschluss (Fusion) oder Aufhebung | 1‰ des übertragenen Vermögens, wenigstens 150 und höchstens 2500 |
+| 24 Vermögensübertragungen oder -aufteilungen | 1‰ des übertragenen Vermögens, wenigstens 150 und höchstens 2500 |
+| 25 zusätzliche Amtshandlungen wie Mahnungen | 150 bis 2500 |
+| 26 aufsichtsrechtliche Massnahmen | 150 bis 2500 |
+
+###### Art. 4 Erhöhte Gebührenansätze
+
+<sup>1</sup> Die Gebühren nach den Artikeln 1 und 3 dieses Erlasses können für aussergewöhnlich komplizierte aufsichtsbehördliche Amtshandlungen bis auf das Doppelte des Höchstansatzes festgesetzt werden.
+
+###### Art. 5 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Gebührentarif vom 26. November 2010 der Ostschweizer BVG- und Stiftungsaufsicht wird per 31. Dezember 2015 aufgehoben. \*
+
+###### Art. 6 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2016 angewendet. \*
+
+<sup>2</sup> Dieser Erlass wird nach Artikel 7 der Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht in den Vereinbarungskantonen publiziert. \*
 
 SBE XII/1 1
 
-1
+# Änderungstabelle - Nach Beschluss
 
-III B/4/2/1
-Art. 3
-1
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 26.11.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XII/1 1 |
+| 08.07.2015 | 01.01.2016 | Ingress | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 1 Abs. 1, Tabelle, "10 jährliche Berichterstattungen" / "Franken" | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 6 Abs. 1 | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 6 Abs. 2 | geändert | SBE 2015 37 |
+| 08.07.2015 | 01.01.2016 | Art. 1 Abs. 1, Tabelle, "11 Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten Vorsorgeeinrichtungen" | umbenannt | SBE 2016 18 |
 
-Kostentragung der klassischen Stiftungen
+# Änderungstabelle - Nach Artikel
 
-Für klassische Stiftungen gelten folgende Gebührenansätze:
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.11.2010 | 01.01.2011 | Erstfassung | SBE XII/1 1 |
+| Ingress | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
+| Art. 1 Abs. 1, Tabelle, "10 jährliche Berichterstattungen" / "Franken" | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
+| Art. 1 Abs. 1, Tabelle, "11 Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der Liste der nicht registrierten Vorsorgeeinrichtungen" | 08.07.2015 | 01.01.2016 | umbenannt | SBE 2016 18 |
+| Art. 5 Abs. 1 | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
+| Art. 6 Abs. 1 | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
+| Art. 6 Abs. 2 | 08.07.2015 | 01.01.2016 | geändert | SBE 2015 37 |
 
-Nr.
-Franken
-20 jährliche Berichterstattungen
-250 bis 2500
-21 Unterstellung unter die gesetzliche 150 bis 2500
-Aufsicht
-22 Neuschrift der Stiftungsurkunde
-150 bis 2500
-23 Zusammenschluss (Fusion) oder Auf- 1‰ des übertragenen Vermögens, wehebung
-nigstens 150 und höchstens 2500
-24 Vermögensübertragungen oder -auf- 1‰ des übertragenen Vermögens, weteilungen
-nigstens 150 und höchstens 2500
-25 zusätzliche Amtshandlungen wie
-150 bis 2500
-Mahnungen
-26 aufsichtsrechtliche Massnahmen
-150 bis 2500
-
-Art. 4
-
-Erhöhte Gebührenansätze
-
-1
-
-Die Gebühren nach den Artikeln 1 und 3 dieses Erlasses können für aussergewöhnlich komplizierte aufsichtsbehördliche Amtshandlungen bis auf
-das Doppelte des Höchstansatzes festgesetzt werden.
-Art. 5
-
-Aufhebung bisherigen Rechts
-
-1
-
-Der Gebührentarif vom 19. April 2007 der Ostschweizer BVG- und Stiftungsaufsicht wird aufgehoben.
-Art. 6
-1
-
-Vollzugsbeginn
-
-Dieser Erlass wird ab 1. Januar 2011 angewendet.
-2
-Dieser Erlass wird nach Artikel 7 der Interkantonalen Vereinbarung vom
-26. September 2005 über die Ostschweizer BVG- und Stiftungsaufsicht in
-den Vereinbarungskantonen publiziert.
-
-2
+[^1]: GS III B/4/2
