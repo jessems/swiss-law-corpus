@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/102859/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/102873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)
-vom 11.06.2001 (Stand 01.01.2014)
+vom 11.06.2001 (Stand 01.01.2016)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -25,8 +25,8 @@ beschliesst:
 Art. 1
 Zweck
 1
-Die Sozialhilfe nach diesem Gesetz sichert die gemeinsame Wohlfahrt der Bevölkerung und ermöglicht jeder Person die Führung eines menschenwürdigen
-und eigenverantwortlichen Lebens.
+Die Sozialhilfe nach diesem Gesetz sichert die gemeinsame Wohlfahrt der
+Bevölkerung und ermöglicht jeder Person die Führung eines menschenwürdigen und eigenverantwortlichen Lebens.
 Art. 2
 Wirkungsbereiche
 1
@@ -68,17 +68,19 @@ in diesem Gesetz vorgesehenen Massnahmen getroffen.
 * Änderungstabellen am Schluss des Erlasses
 01-84
 
-2
-
 860.1
 
 2
 
-Zu den Massnahmen gehören insbesondere das Bereitstellen der Leistungsangebote der individuellen und der institutionellen Sozialhilfe sowie das Gewähren von Leistungen.
+2
+
+Zu den Massnahmen gehören insbesondere das Bereitstellen der Leistungsangebote der individuellen und der institutionellen Sozialhilfe sowie das
+Gewähren von Leistungen.
 Art. 5
 Wirkungsorientierung
 1
-Die Leistungsangebote der Sozialhilfe sind allgemein zugänglich, qualitativ angemessen und wirkungsorientiert.
+Die Leistungsangebote der Sozialhilfe sind allgemein zugänglich, qualitativ
+angemessen und wirkungsorientiert.
 2
 
 Sie werden regelmässig auf das Erreichen der Ziele und auf das Kosten-Nutzen-Verhältnis hin überprüft.
@@ -176,7 +178,7 @@ c
 4)
 
 die zuständigen Ausländerbehörden aufgrund einer Anfrage gemäss Artikel 97 Absatz 2 des Bundesgesetzes vom 16. Dezember 2005 über die
-Ausländerinnen und Ausländer (AuG) 2) und unaufgefordert nach Artikel 97
+Ausländerinnen und Ausländer (AuG)2) und unaufgefordert nach Artikel 97
 Absatz 3 Buchstabe d AuG gemäss den Ausführungsbestimmungen des
 Bundesrats,
 die Steuerbehörden des Kantons und der Gemeinden im Rahmen von Artikel 155 des Steuergesetzes vom 21. Mai 2000 (StG) 3),
@@ -188,30 +190,29 @@ SR 142.20
 BSG 661.11
 SR 281.1
 
-4
-
 860.1
+
+4
 
 d*
 
 die Kindes- und Erwachsenenschutzbehörden im Rahmen von Artikel 364
 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937
-(StGB)1), Artikel 443 des Schweizerischen Zivilgesetzbuches (ZGB) 2) und
+(StGB)1), Artikel 443 des Schweizerischen Zivilgesetzbuches (ZGB)2) und
 Artikel 25 Absatz 2 des Gesetzes vom 1. Februar 2012 über den Kindesund Erwachsenenschutz (KESG)3),
 e* …
 f
 die Polizeiorgane des Kantons und der Gemeinden nach Artikel 50 Absatz
-4 des Polizeigesetzes vom 8. Juni 1997 (PolG) 4) ungeachtet der besonderen Geheimhaltungspflicht,
+4 des Polizeigesetzes vom 8. Juni 1997 (PolG)4) ungeachtet der besonderen Geheimhaltungspflicht,
 g
 die Einrichtungen und Organe der Sozialversicherungen, soweit das Bundesrecht es vorsieht,
 h
-andere mit der individuellen Sozialhilfe im Sinne dieses Gesetzes befasste
-Behörden des Kantons oder der Gemeinden nach Artikel 2 des Gemeindegesetzes vom 16. März 1998 (GG)5),
+andere mit der individuellen Sozialhilfe im Sinne dieses Gesetzes befasste Behörden des Kantons oder der Gemeinden nach Artikel 2 des
+Gemeindegesetzes vom 16. März 1998 (GG)5),
 i
 die mit dem Vollzug der öffentlichen Sozialhilfe befassten Behörden des
 Bundes und anderer Kantone, sofern die Mitteilungen zur Erfüllung der
-Sozialhilfeaufgaben zwingend erforderlich sind und die anfragende Behörde aufgrund besonderer gesetzlicher Bestimmungen zu deren Bearbeitung
-befugt ist.
+Sozialhilfeaufgaben zwingend erforderlich sind und die anfragende Behörde aufgrund besonderer gesetzlicher Bestimmungen zu deren Bearbeitung befugt ist.
 3
 Informationen dürfen nur weitergegeben werden, wenn die anfragenden Behörden und Privatpersonen den Gegenstand der gewünschten oder verlangten
 Informationen genau bezeichnen und die Zulässigkeit der Weitergabe nachweisen.
@@ -226,8 +227,7 @@ Die Einrichtung elektronischer oder automatisierter Abrufverfahren bedarf einer 
 Art. 8b *
 Informationsbeschaffung
 1
-Informationen sind in der Regel im Rahmen der Mitwirkungspflicht nach Artikel
-28 bei der betroffenen Person zu beschaffen.
+Informationen sind in der Regel im Rahmen der Mitwirkungspflicht nach Artikel 28 bei der betroffenen Person zu beschaffen.
 1)
 2)
 3)
@@ -251,9 +251,8 @@ nachstehenden Bestimmungen direkt bei Dritten eingeholt werden.
 3
 
 Für Informationen, die gestützt auf die nachstehenden Bestimmungen nicht
-beschafft werden können, holen die mit dem Vollzug dieses Gesetzes betrauten
-Personen von den betroffenen Personen zum Zeitpunkt der Einreichung des
-Gesuchs um Gewährung von Sozialhilfe eine Vollmacht ein.
+beschafft werden können, holen die mit dem Vollzug dieses Gesetzes betrauten Personen von den betroffenen Personen zum Zeitpunkt der Einreichung
+des Gesuchs um Gewährung von Sozialhilfe eine Vollmacht ein.
 Art. 8c *
 Auskunftspflichten und Mitteilungsrecht
 1
@@ -292,15 +291,15 @@ Person, die Leistungen der öffentlichen Sozialhilfe beansprucht,
 die Strassenverkehrsbehörden im Rahmen von Artikel 104 Absatz 5 des
 Strassenverkehrsgesetzes vom 19. Dezember 1958 (SVG)2),
 die Polizeiorgane des Kantons und der Gemeinden,
-die Steuerbehörden betreffend Steuerdaten derjenigen Personen, die Leistungen der individuellen oder der institutionellen Sozialhilfe beanspruchen,
-beantragen oder beansprucht haben,
+die Steuerbehörden betreffend Steuerdaten derjenigen Personen, die
+Leistungen der individuellen oder der institutionellen Sozialhilfe beanspruchen, beantragen oder beansprucht haben,
 die Einrichtungen und Organe der Sozialversicherungen.
 BSG 155.21
 SR 741.01
 
-6
-
 860.1
+
+6
 
 3
 
@@ -329,8 +328,8 @@ Die Sozialhilfe beachtet den Grundsatz der Subsidiarität.
 2
 
 Subsidiarität in der individuellen Sozialhilfe bedeutet, dass Hilfe nur gewährt
-wird, wenn und soweit eine bedürftige Person sich nicht selber helfen kann oder
-wenn Hilfe von dritter Seite nicht oder nicht rechtzeitig erhältlich ist.
+wird, wenn und soweit eine bedürftige Person sich nicht selber helfen kann
+oder wenn Hilfe von dritter Seite nicht oder nicht rechtzeitig erhältlich ist.
 3
 
 Subsidiarität in der institutionellen Sozialhilfe bedeutet, dass Kanton und
@@ -418,9 +417,9 @@ Sie unterstützen die Gesundheits- und Fürsorgedirektion beim Bereitstellen
 von institutionellen Leistungsangeboten und stellen mit deren Ermächtigung
 solche Angebote bereit.
 
-8
-
 860.1
+
+8
 
 3
 
@@ -437,8 +436,7 @@ Jede Einwohnergemeinde und jede gemischte Gemeinde hat eine Sozialbehörde.
 Sofern die Gemeinde nichts anderes bestimmt, ist der Gemeinderat die Sozialbehörde.1) *
 3
 
-Die Gemeinden können mit anderen Gemeinden gemeinsame Sozialbehörden
-bilden.2) *
+Die Gemeinden können mit anderen Gemeinden gemeinsame Sozialbehörden bilden.2) *
 4
 
 Gemeinden mit einem gemeinsamen Sozialdienst bilden eine einzige Sozialbehörde. *
@@ -471,8 +469,7 @@ b
 1)
 2)
 
-grundsätzliche Fragen zur Ausrichtung von Leistungen der wirtschaftlichen
-Hilfe beurteilt und entscheidet,
+grundsätzliche Fragen zur Ausrichtung von Leistungen der wirtschaftlichen Hilfe beurteilt und entscheidet,
 konsultativ Stellung zu Fragen aus dem Zuständigkeitsbereich des Sozialdienstes nimmt.
 Fassung vom 24. 1. 2011
 Fassung vom 24. 1. 2011
@@ -498,12 +495,11 @@ Sozialdienst
 1. Organisation
 1
 Jede Einwohnergemeinde und jede gemischte Gemeinde führt einen eigenen
-Sozialdienst, betreibt mit anderen Gemeinden einen gemeinsamen Sozialdienst
-oder schliesst sich dem Sozialdienst einer anderen Gemeinde an.
+Sozialdienst, betreibt mit anderen Gemeinden einen gemeinsamen Sozialdienst oder schliesst sich dem Sozialdienst einer anderen Gemeinde an.
 2
 
-Die Gemeinden sorgen für eine zweckmässige und effiziente Organisation des
-Sozialdienstes. *
+Die Gemeinden sorgen für eine zweckmässige und effiziente Organisation
+des Sozialdienstes. *
 3
 
 a
@@ -543,9 +539,9 @@ Leistungsvertrages zwischen der Trägerschaft und der Gesundheits- und Fürsorge
 
 Die Trägerschaften der Sozialdienste erstatten der Gesundheits- und Fürsorgedirektion regelmässig Bericht und liefern ihr die erforderlichen Daten.
 
-10
-
 860.1
+
+10
 
 Art. 19a * Sozialinspektorat
 1
@@ -568,8 +564,8 @@ Der Kanton und die Gemeinden können Institutionen des privaten Rechts errichten
 ff. durchführen.
 Art. 19b * Interinstitutionelle Zusammenarbeit
 1
-Die Sozialdienste arbeiten mit andern Institutionen zusammen, um die Eingliederung von Personen und deren finanzielle Unabhängigkeit zu fördern. Dazu
-gehören insbesondere die Organe der Arbeitslosenversicherung, der Invalidenversicherung und der Berufs-, Studien- und Laufbahnberatung.
+Die Sozialdienste arbeiten mit andern Institutionen zusammen, um die Eingliederung von Personen und deren finanzielle Unabhängigkeit zu fördern.
+Dazu gehören insbesondere die Organe der Arbeitslosenversicherung, der Invalidenversicherung und der Berufs-, Studien- und Laufbahnberatung.
 2
 
 Die mitwirkenden Institutionen stimmen ihre Angebote an Eingliederungsmassnahmen nach Möglichkeit aufeinander ab.
@@ -580,8 +576,9 @@ Der Regierungsrat regelt das Nähere durch Verordnung.
 Art. 20 *
 Zusammenarbeit Kanton und Gemeinden
 1
-Zur Förderung der Zusammenarbeit von Kanton und Gemeinden sowie zur Erörterung von Fragen, die den Kanton und die Gemeinden gemeinsam betreffen,
-bestehen das Kontaktgremium Kanton–Gemeinden und eine konsultative Kommission.
+Zur Förderung der Zusammenarbeit von Kanton und Gemeinden sowie zur
+Erörterung von Fragen, die den Kanton und die Gemeinden gemeinsam betreffen, bestehen das Kontaktgremium Kanton–Gemeinden und eine konsultative
+Kommission.
 2
 
 Das Kontaktgremium befasst sich insbesondere mit Fragen der Aufgabenteilung zwischen Kanton und Gemeinden.
@@ -626,8 +623,8 @@ Jede Person hat Anspruch auf Zugang zum Sozialdienst der Gemeinde.
 Art. 24
 Persönliche Integrität
 1
-Die Mitarbeiterinnen und Mitarbeiter der Sozialdienste sowie die Empfängerinnen und Empfänger der Sozialhilfe achten gegenseitig die Menschenwürde und
-die persönliche Integrität.
+Die Mitarbeiterinnen und Mitarbeiter der Sozialdienste sowie die Empfängerinnen und Empfänger der Sozialhilfe achten gegenseitig die Menschenwürde
+und die persönliche Integrität.
 Art. 25
 Individualisierung
 1
@@ -642,9 +639,9 @@ sie ihnen den Zuzug erschweren oder verwehren.
 Bei Widerhandlung hat die fehlbare Gemeinde der Hilfe gewährenden
 Gemeinde sämtliche Kosten zu ersetzen. Der Kostenersatz ist vom Lastenausgleich ausgeschlossen.
 
-12
-
 860.1
+
+12
 
 3
 
@@ -653,14 +650,15 @@ Aus- und Wegweisung und die Heimschaffung vorbehalten.
 Art. 27
 Gewährung der Hilfe
 1
-Die persönliche und die wirtschaftliche Hilfe werden auf der Basis einer individuellen Zielvereinbarung gewährt.
+Die persönliche und die wirtschaftliche Hilfe werden auf der Basis einer indivi duellen Zielvereinbarung gewährt.
 2
 
 Die Gewährung der Sozialhilfe ist mit Weisungen zu verbinden, soweit dadurch die Bedürftigkeit vermieden, behoben oder vermindert oder eigenverantwortliches Handeln gefördert wird.
 Art. 28
 Pflichten
 1
-Personen, die Sozialhilfe beanspruchen, haben dem Sozialdienst die erforderlichen Auskünfte über ihre persönlichen und wirtschaftlichen Verhältnisse zu geben und Änderungen der Verhältnisse unaufgefordert und unverzüglich mitzuteilen.
+Personen, die Sozialhilfe beanspruchen, haben dem Sozialdienst die erforderlichen Auskünfte über ihre persönlichen und wirtschaftlichen Verhältnisse zu
+geben und Änderungen der Verhältnisse unaufgefordert und unverzüglich mitzuteilen.
 2
 
 a
@@ -670,9 +668,8 @@ c
 Sie sind verpflichtet
 Weisungen des Sozialdienstes zu befolgen,
 das zum Vermeiden, Beheben oder Vermindern der Bedürftigkeit Erforderliche selber vorzukehren,
-eine zumutbare Arbeit anzunehmen oder an einer geeigneten Integrationsmassnahme teilzunehmen. Zumutbar ist eine Arbeit, die dem Alter, dem
-Gesundheitszustand, den persönlichen Verhältnissen und den Fähigkeiten
-der bedürftigen Person angemessen ist.
+eine zumutbare Arbeit anzunehmen oder an einer geeigneten Integrationsmassnahme teilzunehmen. Zumutbar ist eine Arbeit, die dem Alter,
+dem Gesundheitszustand, den persönlichen Verhältnissen und den Fähigkeiten der bedürftigen Person angemessen ist.
 
 3.2 Persönliche Hilfe
 Art. 29
@@ -684,9 +681,8 @@ Information gewährt.
 Art. 30
 Grundsatz
 1
-Die wirtschaftliche Hilfe deckt der bedürftigen Person den Grundbedarf für den
-Lebensunterhalt und ermöglicht ihr die angemessene Teilnahme am sozialen
-Leben.
+Die wirtschaftliche Hilfe deckt der bedürftigen Person den Grundbedarf für
+den Lebensunterhalt und ermöglicht ihr die angemessene Teilnahme am sozialen Leben.
 
 13
 
@@ -750,18 +746,11 @@ Auf Antrag eines Ehegatten oder einer in eingetragener Partnerschaft lebenden Pe
 Die Bevorschussung von Unterhaltsbeiträgen für Kinder und die Inkassohilfe
 richten sich nach der besonderen Gesetzgebung.
 
-14
-
 860.1
+Art. 33 *
 
-Art. 33
-Besondere Hilfe
-1
-Für bedürftige Personen mit Anspruch auf Leistungen der Alters-, Hinterlassenen- und Invalidenversicherung richten die Gemeinden an Stelle der in diesem
-Gesetz vorgesehenen wirtschaftlichen Hilfe besondere Zuschüsse aus.
-2
-
-Der Grosse Rat regelt das Nähere durch Dekret.
+14
+…
 
 Art. 34 *
 
@@ -769,11 +758,11 @@ Hilfe bei vorhandenem Vermögen oder im Hinblick auf Leistungen
 Dritter
 1
 Wirtschaftliche Hilfe kann ausnahmsweise auch gewährt werden, wenn Vermögenswerte vorhanden sind, deren Realisierung zum Zeitpunkt des Gesuchs
-nicht möglich oder nicht zumutbar ist oder wenn Ansprüche auf Leistungen Dritter bestehen, diese Leistungen aber noch nicht erfolgt sind.
+nicht möglich oder nicht zumutbar ist oder wenn Ansprüche auf Leistungen
+Dritter bestehen, diese Leistungen aber noch nicht erfolgt sind.
 2
 
-Die Hilfe kann von der Abtretung von Forderungen an die Gemeinde abhängig
-gemacht werden.
+Die Hilfe kann von der Abtretung von Forderungen an die Gemeinde abhängig gemacht werden.
 3
 
 Wenn der Sozialdienst Sozialversicherungsleistungen bevorschusst hat, kann
@@ -798,15 +787,15 @@ Therapien.
 
 Erbringt die bedürftige Person die mit dem Sozialdienst vereinbarte Eigenleistung im Rahmen einer Massnahme zur beruflichen und sozialen Integration, ist
 dies bei der Bemessung der wirtschaftlichen Hilfe angemessen zu berücksichtigen.
+Art. 36
+Kürzungen
+1
+Die wirtschaftliche Hilfe wird bei Pflichtverletzungen oder bei selbstverschuldeter Bedürftigkeit gekürzt. In leichten, begründeten Fällen kann von einer Kürzung abgesehen werden.
 
 15
 
 860.1
 
-Art. 36
-Kürzungen
-1
-Die wirtschaftliche Hilfe wird bei Pflichtverletzungen oder bei selbstverschuldeter Bedürftigkeit gekürzt. In leichten, begründeten Fällen kann von einer Kürzung abgesehen werden.
 2
 
 Die Leistungskürzung muss dem Fehlverhalten der bedürftigen Person angemessen sein und darf den absolut nötigen Existenzbedarf nicht berühren. Sie
@@ -824,8 +813,9 @@ Vorbehalten bleiben die Bestimmungen von Staatsverträgen, des Bundesgesetzes vo
 Art. 38
 2. Festsetzung der Beiträge
 1
-Ist der Unterhalts- oder Unterstützungsbeitrag noch nicht vertraglich oder richterlich festgesetzt oder soll ein festgesetzter Beitrag erhöht werden, trifft der Sozialdienst mit der pflichtigen Person nach Möglichkeit eine Vereinbarung über
-Art und Umfang der von ihr zu erbringenden Leistung.
+Ist der Unterhalts- oder Unterstützungsbeitrag noch nicht vertraglich oder richterlich festgesetzt oder soll ein festgesetzter Beitrag erhöht werden, trifft der
+Sozialdienst mit der pflichtigen Person nach Möglichkeit eine Vereinbarung
+über Art und Umfang der von ihr zu erbringenden Leistung.
 2
 
 Kommt keine Vereinbarung zu Stande, klagt der Sozialdienst den Anspruch
@@ -836,8 +826,14 @@ Sicherung des Verwendungszwecks
 Zur Sicherung des Verwendungszwecks kann der Sozialdienst die wirtschaftliche Hilfe für die bedürftige Person auch an Dritte ausrichten.
 2
 
-Die wirtschaftliche Hilfe darf nicht verpfändet oder abgetreten werden. Sie darf
-mit Ausnahme von Rückerstattungsforderungen auch nicht mit Gegenforderungen der Gemeinde verrechnet werden.
+Die wirtschaftliche Hilfe darf nicht verpfändet oder abgetreten werden. Sie
+darf mit Ausnahme von Rückerstattungsforderungen auch nicht mit Gegenforderungen der Gemeinde verrechnet werden.
+
+3.4 Rückerstattung
+Art. 40 *
+Leistungsempfängerinnen und Leistungsempfänger
+1
+Personen, die wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung verpflichtet, sobald sich ihre wirtschaftlichen Verhältnisse wesentlich verbessert haben.
 
 1)
 2)
@@ -845,24 +841,18 @@ mit Ausnahme von Rückerstattungsforderungen auch nicht mit Gegenforderungen der
 SR 851.1
 BSG 213.22
 
-16
-
 860.1
 
-3.4 Rückerstattung
-Art. 40 *
-Leistungsempfängerinnen und Leistungsempfänger
-1
-Personen, die wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung verpflichtet, sobald sich ihre wirtschaftlichen Verhältnisse wesentlich verbessert haben.
+16
+
 2
 
-Personen, die wirtschaftliche Hilfe bei vorhandenem Vermögen beziehen, sind
-zu deren Rückerstattung verpflichtet, sobald die Vermögenswerte realisierbar
-oder realisiert werden.
+Personen, die wirtschaftliche Hilfe bei vorhandenem Vermögen beziehen,
+sind zu deren Rückerstattung verpflichtet, sobald die Vermögenswerte realisierbar oder realisiert werden.
 3
 
-Personen, die im Hinblick auf bevorstehende Leistungen Dritter wirtschaftliche
-Hilfe bezogen haben, sind zu deren Rückerstattung verpflichtet, sobald die Ansprüche realisiert werden können.
+Personen, die im Hinblick auf bevorstehende Leistungen Dritter wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung verpflichtet, sobald die
+Ansprüche realisiert werden können.
 4
 
 Personen, die ihre Bedürftigkeit in grober Weise selbst verschuldet haben,
@@ -888,23 +878,23 @@ Die wirtschaftliche Hilfe, die eine verstorbene Person zu Lebzeiten bezogen
 hat, ist zurückzuerstatten *
 a
 
-1)
-
 von den Erbinnen und Erben sowie Vermächtnisnehmerinnen und Vermächtnisnehmern, wenn der Nachlass nicht überschuldet ist und soweit
 sie aus dem Nachlass bereichert sind,
+b
+von Personen, die aus einer mit dem Ableben der verstorbenen Person
+fällig gewordenen Leistung einer Lebensversicherung begünstigt sind.
+2
+Die persönlichen Verhältnisse der bereicherten Personen und ihre Beziehung
+zur verstorbenen Person sind angemessen zu berücksichtigen.
+
+1)
+
 SR 211.231
 
 17
 
 860.1
 
-b
-
-von Personen, die aus einer mit dem Ableben der verstorbenen Person
-fällig gewordenen Leistung einer Lebensversicherung begünstigt sind.
-2
-Die persönlichen Verhältnisse der bereicherten Personen und ihre Beziehung
-zur verstorbenen Person sind angemessen zu berücksichtigen.
 Art. 43 *
 Befreiung von der Rückerstattungspflicht
 1
@@ -920,8 +910,7 @@ b
 während der Dauer der Teilnahme an einer Integrationsmassnahme gemäss Artikel 72 bezogen worden ist, unter Ausnahme der Bevorschussungen von Sozialversicherungsleistungen, Stipendien, Familienzulagen und
 ähnlichen für den Unterhalt bestimmten Leistungen.
 3
-Auf Antrag hin kann in Härtefällen auf eine Rückerstattung ganz oder teilweise
-verzichtet werden.
+Auf Antrag hin kann in Härtefällen auf eine Rückerstattung ganz oder teilweise verzichtet werden.
 4
 
 Der Regierungsrat regelt durch Verordnung die Kriterien für das Vorliegen eines Härtefalls gemäss Absatz 3.
@@ -940,16 +929,15 @@ pflichtigen Person nach Möglichkeit eine Vereinbarung über die Rückerstattung
 Kommt keine Vereinbarung zu Stande, verfügt der Sozialdienst die Rückerstattung.
 4
 
-Der Sozialdienst informiert andere Sozialdienste im Kanton Bern, die ebenfalls
-Anrecht auf eine Rückerstattung haben.
-
-18
-
-860.1
-
+Der Sozialdienst informiert andere Sozialdienste im Kanton Bern, die ebenfalls Anrecht auf eine Rückerstattung haben.
 Art. 44a * Inkasso
 1
 Die Gemeinden erhalten eine Inkassoprovision als Anreiz für die Inkassobemühungen ihrer Sozialdienste.
+
+860.1
+
+18
+
 2
 
 Der Regierungsrat bestimmt die Höhe der Inkassoprovision und die Erträge,
@@ -991,7 +979,8 @@ für die das Strafrecht eine längere Verjährung vorschreibt, so gilt diese auc
 den Rückerstattungsanspruch.
 5
 
-Der Rückerstattungsanspruch, der durch ein Grundpfand sichergestellt ist, unterliegt keiner Verjährung.
+Der Rückerstattungsanspruch, der durch ein Grundpfand sichergestellt ist,
+unterliegt keiner Verjährung.
 
 19
 
@@ -1022,7 +1011,8 @@ Art. 46a * 2. Personen des Asylbereichs und Staatenlose
 Die Zuständigkeit nach Artikel 46 Absätze 1 und 2 gilt auch für folgende Personen des Asylbereichs:
 a*
 
-Flüchtlinge und anerkannte Staatenlose, sofern der Bund für sie keine Beiträge für die Sozialhilfe mehr ausrichtet,
+Flüchtlinge und anerkannte Staatenlose, sofern der Bund für sie keine
+Beiträge für die Sozialhilfe mehr ausrichtet,
 b
 Schutzbedürftige mit Aufenthaltsbewilligung, sofern der Bund für sie keine
 Beiträge für die Sozialhilfe mehr ausrichtet,
@@ -1052,9 +1042,9 @@ Personen des Asylbereichs nach dem EG AuG und AsylG.
 
 BSG 122.20
 
-20
-
 860.1
+
+20
 
 3
 
@@ -1062,8 +1052,7 @@ Vorbehalten bleibt die Zuständigkeit des Kantons gemäss besonderer Gesetzgebun
 Art. 46c * Übertragung an Dritte
 1
 Die Gesundheits- und Fürsorgedirektion und die Gemeinden können die
-Gewährung der Sozialhilfe gemäss Artikel 46a und 46b in ihrem Zuständigkeitsbereich mit einem Leistungsvertrag an öffentliche oder private Trägerschaften
-übertragen. Diese können im Rahmen der übertragenen Zuständigkeiten Verfügungen erlassen.
+Gewährung der Sozialhilfe gemäss Artikel 46a und 46b in ihrem Zuständigkeitsbereich mit einem Leistungsvertrag an öffentliche oder private Trägerschaften übertragen. Diese können im Rahmen der übertragenen Zuständigkeiten Verfügungen erlassen.
 2
 
 Die Bestimmungen von Artikel 62 bis 64 gelten sinngemäss.
@@ -1084,7 +1073,8 @@ der burgerlichen Sozialhilfe zurücktreten. Der Regierungsrat regelt das Verfahr
 Art. 48
 2. Burgergutsbeitrag
 1
-Burgergemeinden und Burgerkorporationen, die nicht die burgerliche Sozialhilfe ausüben, haben der Gesundheits- und Fürsorgedirektion jährlich einen Burgergutsbeitrag zu leisten.
+Burgergemeinden und Burgerkorporationen, die nicht die burgerliche Sozialhilfe ausüben, haben der Gesundheits- und Fürsorgedirektion jährlich einen
+Burgergutsbeitrag zu leisten.
 2
 
 Die Burgergutsbeiträge der Burgergemeinden und Burgerkorporationen sind
@@ -1126,10 +1116,10 @@ medizinische Abklärungen erforderlich sind, so kann der Sozialdienst eine ärzt
 4
 
 Er kann mit den Ärztinnen und Ärzten entsprechende Verträge abschliessen. *
-
 5
 
-Er ist zur Übermittlung der erforderlichen Daten an die Ärztinnen und Ärzte berechtigt. *
+Er ist zur Übermittlung der erforderlichen Daten an die Ärztinnen und Ärzte
+berechtigt. *
 Art. 50a *
 
 Sozialinspektion
@@ -1157,15 +1147,14 @@ der Wohnsituation,
 der Arbeitsfähigkeit und
 der Einkommens- und Vermögensverhältnisse.
 
+860.1
+
+22
+
 Art. 50c * 3. Beweismittel
 1
 Im Rahmen von Sozialinspektionen werden Beweismittel nach Artikel 19
 VRPG erhoben.
-
-22
-
-860.1
-
 2
 
 Soweit erforderlich können insbesondere auch folgende Beweismittel herangezogen werden:
@@ -1203,8 +1192,7 @@ Sozialinspektionen dürfen nur von fachlich qualifizierten Personen durchgeführ
 Der Regierungsrat erlässt Vorschriften über die Anforderungen an die Sozialinspektorinnen und Sozialinspektoren durch Verordnung.
 Art. 50f * 6. Anordnung von Sozialinspektionen
 1
-Die Anordnung einer Sozialinspektion erfolgt durch die Leitung des Sozialdienstes und wird mit Angaben über die den Verdacht begründenden Tatsachen
-in das Dossier der betroffenen Person eingetragen.
+Die Anordnung einer Sozialinspektion erfolgt durch die Leitung des Sozialdienstes und wird mit Angaben über die den Verdacht begründenden Tatsachen in das Dossier der betroffenen Person eingetragen.
 2
 
 In einem schriftlichen Sozialinspektionsauftrag wird insbesondere festgelegt,
@@ -1213,14 +1201,14 @@ welche Beweismittel die Sozialinspektorinnen und Sozialinspektoren verwenden dü
 
 Mit der Anordnung erhalten die Sozialinspektorinnen und Sozialinspektoren
 die zur Abklärung erforderlichen Daten.
-4
-
-Der Regierungsrat kann weitere Vorschriften über den Inhalt der Sozialinspektionsaufträge erlassen.
 
 23
 
 860.1
 
+4
+
+Der Regierungsrat kann weitere Vorschriften über den Inhalt der Sozialinspektionsaufträge erlassen.
 Art. 50g * 7. Abklärungsergebnisse
 1
 Die Sozialinspektorinnen und Sozialinspektoren erstatten dem Sozialdienst
@@ -1250,12 +1238,13 @@ Rechtsschutz *
 Gegen Verfügungen der Sozialdienste und von öffentlichen und privaten Trägerinnen oder Trägern im Zuständigkeitsbereich der Gemeinden kann bei der
 Regierungsstatthalterin oder beim Regierungsstatthalter Beschwerde erhoben
 werden. Gegen Verfügungen von öffentlichen oder privaten Trägerinnen oder
-Trägern im Zuständigkeitsbereich der Gesundheits- und Fürsorgedirektion kann
-Beschwerde an diese erhoben werden. *
+Trägern im Zuständigkeitsbereich der Gesundheits- und Fürsorgedirektion
+kann Beschwerde an diese erhoben werden. *
 2
 
-Anstelle der Regierungsstatthalterin oder des Regierungsstatthalters entscheidet die Oberwaisenkammer über Beschwerden gegen Verfügungen der Sozialhilfebehörden der Burgergemeinde Bern sowie ihrer Zünfte und Gesellschaften.
-Der Regierungsrat regelt die Organisation der Oberwaisenkammer durch Verordnung. *
+Anstelle der Regierungsstatthalterin oder des Regierungsstatthalters entscheidet die Oberwaisenkammer über Beschwerden gegen Verfügungen der
+Sozialhilfebehörden der Burgergemeinde Bern sowie ihrer Zünfte und Gesellschaften. Der Regierungsrat regelt die Organisation der Oberwaisenkammer
+durch Verordnung. *
 3
 
 Beschwerdeentscheide unterliegen der Beschwerde an das Verwaltungsgericht. *
@@ -1263,9 +1252,9 @@ Beschwerdeentscheide unterliegen der Beschwerde an das Verwaltungsgericht. *
 
 Zur Prozessvertretung vor den Beschwerdeinstanzen sind Personen und Organisationen nach freier Wahl der beschwerdeführenden Person zugelassen.
 
-24
-
 860.1
+
+24
 
 Art. 53
 Kosten
@@ -1301,9 +1290,9 @@ Art. 57 *
 Art. 58
 Institutionelle Leistungsangebote
 1
-Die institutionellen Leistungsangebote umfassen ambulante, teilstationäre und
-stationäre Leistungen in den verschiedenen Wirkungsbereichen gemäss Artikel
-2. *
+Die institutionellen Leistungsangebote umfassen ambulante, teilstationäre
+und stationäre Leistungen in den verschiedenen Wirkungsbereichen gemäss
+Artikel 2. *
 2
 
 Die Leistungen werden vom Kanton, von Gemeinden oder von privaten Trägerschaften oder Personen erbracht (Leistungserbringer). *
@@ -1331,7 +1320,8 @@ Gemeinden und der Leistungserbringer.
 Art. 60 *
 Bereitstellung
 1
-Die Gesundheits- und Fürsorgedirektion stellt im Rahmen der verfügbaren Mittel und der strategischen Vorgaben des Regierungsrates die erforderlichen
+Die Gesundheits- und Fürsorgedirektion stellt im Rahmen der verfügbaren
+Mittel und der strategischen Vorgaben des Regierungsrates die erforderlichen
 Leistungsangebote bereit.
 2
 
@@ -1340,8 +1330,8 @@ b
 c
 
 Zu diesem Zweck
-schliesst die zuständige Stelle der Gesundheits- und Fürsorgedirektion mit
-Leistungserbringern Leistungsverträge ab,
+schliesst die zuständige Stelle der Gesundheits- und Fürsorgedirektion
+mit Leistungserbringern Leistungsverträge ab,
 ermächtigt die zuständige Stelle der Gesundheits- und Fürsorgedirektion
 Gemeinden zur Bereitstellung von Angeboten gemäss Artikel 71a,
 erbringt ausnahmsweise der Kanton Leistungen.
@@ -1360,7 +1350,9 @@ wenn diese mit der bereitstellenden Gemeinde einen Vertrag über die Benutzung d
 Art. 61
 Interkantonale Zusammenarbeit
 1
-Die Gesundheits- und Fürsorgedirektion und die Gemeinden können beim Bereitstellen der Leistungsangebote auch ausserkantonale Leistungserbringer berücksichtigen, soweit das zur Bedarfsdeckung nötig ist.
+Die Gesundheits- und Fürsorgedirektion und die Gemeinden können beim
+Bereitstellen der Leistungsangebote auch ausserkantonale Leistungserbringer
+berücksichtigen, soweit das zur Bedarfsdeckung nötig ist.
 2
 
 Der Regierungsrat kann bei Bedarf mit anderen Kantonen Verträge über die
@@ -1373,9 +1365,9 @@ Leistungsverträge
 1
 Leistungsverträge werden mit einzelnen Leistungserbringern oder mit Gruppen bzw. Verbänden von Leistungserbringern auf eine bestimmte Zeit abgeschlossen.
 
-26
-
 860.1
+
+26
 
 2
 
@@ -1429,11 +1421,11 @@ des Kantons unterstellt.
 
 2
 
-Die Gemeinden beaufsichtigen die Erbringer von Leistungen, die sie mit Ermächtigung der Gesundheits- und Fürsorgedirektion bereitstellen oder die einer
-kommunalen Bewilligungspflicht unterliegen.
+Die Gemeinden beaufsichtigen die Erbringer von Leistungen, die sie mit Ermächtigung der Gesundheits- und Fürsorgedirektion bereitstellen oder die einer kommunalen Bewilligungspflicht unterliegen.
 3
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion überprüft periodisch, ob die Leistungserbringer die gesetzlichen Voraussetzungen für ihre Tätigkeit erfüllen und ihre Leistungen in guter Qualität erbringen.
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion überprüft periodisch, ob die Leistungserbringer die gesetzlichen Voraussetzungen für ihre
+Tätigkeit erfüllen und ihre Leistungen in guter Qualität erbringen.
 Art. 66 *
 Bewilligungspflicht
 1
@@ -1472,9 +1464,9 @@ Art. 66b * Einschränkung der Bewilligung
 Die Bewilligung kann befristet, unter Bedingungen erteilt oder mit Auflagen
 verbunden werden.
 
-28
-
 860.1
+
+28
 
 Art. 66c * Entzug und Erlöschen der Bewilligung
 1
@@ -1487,9 +1479,9 @@ werden müssen.
 Die Bewilligung erlischt mit der Aufgabe des Betreuungs-, Pflege- oder Bildungsangebots.
 Art. 66d * Massnahmen gegen Inhaberinnen und Inhaber einer Bewilligung
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann bei Verletzung betrieblicher Pflichten, Missachtung von Auflagen oder Bedingungen oder
-Verstoss gegen die Vorschriften dieses Gesetzes oder der Ausführungserlasse
-gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung folgende Massnahmen anordnen:
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann bei Verletzung betrieblicher Pflichten, Missachtung von Auflagen oder Bedingungen
+oder Verstoss gegen die Vorschriften dieses Gesetzes oder der Ausführungserlasse gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung folgende
+Massnahmen anordnen:
 a
 b
 c
@@ -1578,9 +1570,9 @@ Beratungs- und Informationsstellen,
 Kinder- und Jugendheimen,
 Organisationen der Hilfe und Pflege zu Hause (Spitex-Organisationen),
 
-30
-
 860.1
+
+30
 
 d
 e
@@ -1606,12 +1598,11 @@ zur Prävention, Beratung und Information, Früherkennung, Betreuung und Behandl
 Art. 70
 2. Fonds für Suchtprobleme
 1
-Unter der Bezeichnung «Fonds für Suchtprobleme» besteht eine Spezialfinanzierung im Sinne von Artikel 10 des Finanzhaushaltgesetzes vom 10. November 1987 (FHG)1).
+Unter der Bezeichnung «Fonds für Suchtprobleme» besteht eine Spezialfinanzierung im Sinne von Artikel 10 des Finanzhaushaltgesetzes vom 10. No vember 1987 (FHG)1).
 2
 
-Der Fonds wird geäufnet aus dem Anteil des Kantons am Reinertrag der Eid genössischen Alkoholverwaltung, aus der Alkoholabgabe gemäss Artikel 41 Absatz 1 des Gastgewerbegesetzes vom 11. November 1993 (GGG) 2) und aus der
-Spielbankenabgabe gemäss Artikel 24a Absatz 5 des Gesetzes vom 4. November 1992 über Handel und Gewerbe (HGG) 3). Dem Fonds können von Dritten
-weitere Mittel zugewiesen werden.
+Der Fonds wird geäufnet aus dem Anteil des Kantons am Reinertrag der Eidgenössischen Alkoholverwaltung, aus der Alkoholabgabe gemäss Artikel 41 Absatz 1 des Gastgewerbegesetzes vom 11. November 1993 (GGG) 2) und aus
+der Spielbankenabgabe gemäss Artikel 24a Absatz 5 des Gesetzes vom 4. November 1992 über Handel und Gewerbe (HGG) 3). Dem Fonds können von Dritten weitere Mittel zugewiesen werden.
 3
 
 Die Mittel des Fonds werden zur Finanzierung von Massnahmen und Einrichtungen der allgemeinen Gesundheitsförderung, der Suchtprävention und der
@@ -1696,9 +1687,9 @@ Besondere Massnahmen
 Die Gesundheits- und Fürsorgedirektion kann zur Erreichung des Zwecks und
 der Wirkungsziele der Sozialhilfe besondere Massnahmen treffen.
 
-32
-
 860.1
+
+32
 
 2
 
@@ -1709,8 +1700,8 @@ Sie kann die Freiwilligenarbeit fördern und unterstützen.
 
 4
 
-Sie kann Forschungs- und Pilotprojekte fördern und unterstützen, insbesondere solche, die auf die Entwicklung und Umsetzung von neuen Präventions- und
-Integrationsmodellen, Anreizsystemen und Abgeltungsformen ausgerichtet sind.
+Sie kann Forschungs- und Pilotprojekte fördern und unterstützen, insbesondere solche, die auf die Entwicklung und Umsetzung von neuen Präventionsund Integrationsmodellen, Anreizsystemen und Abgeltungsformen ausgerichtet
+sind.
 
 4.4 Finanzierung *
 Art. 74
@@ -1743,10 +1734,9 @@ Art. 74b *
 Beiträge an Leistungsempfänger
 1. Voraussetzungen
 1
-Die Gesundheits- und Fürsorgedirektion gewährt Beiträge an Personen für die
-Inanspruchnahme von institutionellen Leistungsangeboten, soweit diese nicht
-mit Betriebsbeiträgen der Gesundheits- und Fürsorgedirektion, mit Leistungen
-Dritter oder mit Eigenleistungen der Leistungsempfänger finanziert werden können.
+Die Gesundheits- und Fürsorgedirektion gewährt Beiträge an Personen für
+die Inanspruchnahme von institutionellen Leistungsangeboten, soweit diese
+nicht mit Betriebsbeiträgen der Gesundheits- und Fürsorgedirektion, mit Leistungen Dritter oder mit Eigenleistungen der Leistungsempfänger finanziert werden können.
 2
 
 Sie gewährt die Beiträge aufgrund einer individuellen Bedarfsabklärung durch
@@ -1766,10 +1756,12 @@ die für die Beitragsgewährung anrechenbaren Kosten.
 
 Art. 74c * 2. Sicherung des Verwendungszwecks und Rückerstattung
 1
-Die Gesundheits- und Fürsorgedirektion kontrolliert die zweckkonforme Verwendung der Beiträge. Zur Sicherung des Verwendungszwecks können die Beiträge an Dritte ausgerichtet werden.
+Die Gesundheits- und Fürsorgedirektion kontrolliert die zweckkonforme Verwendung der Beiträge. Zur Sicherung des Verwendungszwecks können die
+Beiträge an Dritte ausgerichtet werden.
 2
 
-Personen, die unrechtmässig Beiträge bezogen oder die Beiträge nicht zweckbestimmt verwendet haben, sind zu deren Rückerstattung samt Zins verpflichtet.
+Personen, die unrechtmässig Beiträge bezogen oder die Beiträge nicht
+zweckbestimmt verwendet haben, sind zu deren Rückerstattung samt Zins verpflichtet.
 3
 
 Artikel 39 Absatz 2 und Artikel 45 sind sinngemäss anwendbar.
@@ -1782,7 +1774,8 @@ grundsätzlich leistungsorientiert und nach Möglichkeit prospektiv und aufgrund
 von Normkosten festgesetzt. *
 2
 
-Bei der Bemessung der Beiträge sind die Tariferträge und die Beiträge der So zialversicherer voll, die Eigenmittel angemessen anzurechnen.
+Bei der Bemessung der Beiträge sind die Tariferträge und die Beiträge der
+Sozialversicherer voll, die Eigenmittel angemessen anzurechnen.
 3
 
 Der Regierungsrat kann nähere Vorschriften zur Beitragsfestsetzung, zur Tarifierung der Leistungen und zur Anrechnung der Eigenmittel der Leistungserbringer erlassen.
@@ -1790,15 +1783,16 @@ Art. 75a * Finanzierung der Pflegekosten
 1
 Die Gesundheits- und Fürsorgedirektion vergütet den Leistungserbringern die
 nicht von den Sozialversicherungen und den Leistungsempfängern gedeckten
-Pflegekosten gemäss Artikel 25a des Bundesgesetzes vom 18. März 1994 über
-die Krankenversicherung (KVG)1).
+Pflegekosten gemäss Artikel 25a des Bundesgesetzes vom 18. März 1994
+über die Krankenversicherung (KVG)1).
 2
 
 Der Regierungsrat kann Pauschalen festsetzen und regelt die Kostenbeteiligung der Leistungsempfänger durch Verordnung.
 Art. 76
 Beiträge des Kantons
 1
-Der Kanton gewährt Beiträge an die Leistungserbringer, die im Auftrag der Gesundheits- und Fürsorgedirektion Leistungen anbieten und erbringen.
+Der Kanton gewährt Beiträge an die Leistungserbringer, die im Auftrag der
+Gesundheits- und Fürsorgedirektion Leistungen anbieten und erbringen.
 2
 
 Die entsprechenden Ausgaben werden abschliessend vom Regierungsrat bewilligt.
@@ -1806,9 +1800,9 @@ Die entsprechenden Ausgaben werden abschliessend vom Regierungsrat bewilligt.
 
 SR 832.10
 
-34
-
 860.1
+
+34
 
 3
 
@@ -1828,8 +1822,8 @@ Das Rechtsverhältnis zwischen den Leistungserbringern und den Leistungsempfäng
 4a.1 Allgemeines *
 Art. 77b *
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann Massnahmen im Bereich der Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen ergreifen, wenn die Sicherstellung des beruflichen Nachwuchses in den
-Betrieben der Leistungserbringer nach Absatz 2 gefährdet ist.
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann Massnahmen im Bereich der Aus- und Weiterbildung in nichtuniversitären Gesundheitsberufen ergreifen, wenn die Sicherstellung des beruflichen Nachwuchses in
+den Betrieben der Leistungserbringer nach Absatz 2 gefährdet ist.
 2
 
 Die Bestimmungen über die Aus- und Weiterbildung gelten für folgende Leistungserbringer:
@@ -1857,8 +1851,8 @@ Jeder Leistungserbringer erstellt ein Ausbildungskonzept.
 2
 
 Das Ausbildungskonzept beschreibt die betrieblichen Voraussetzungen sowie
-die Ziele und Schwerpunkte der praktischen Aus- und Weiterbildung in den vom
-Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen.
+die Ziele und Schwerpunkte der praktischen Aus- und Weiterbildung in den
+vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberufen.
 Art. 77e * Aus- und Weiterbildungsleistung
 1
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion legt gegenüber
@@ -1902,9 +1896,9 @@ Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann dem Leistung
 Der Regierungsrat regelt die Einzelheiten zur Entrichtung der Abgeltung durch
 Verordnung.
 
-36
-
 860.1
+
+36
 
 Art. 77g * Ausgleichszahlung
 1
@@ -1954,15 +1948,21 @@ theoretische Aus- und Weiterbildung ihres Personals gewähren.
 2
 
 Die Gesundheits- und Fürsorgedirektion erstattet dem Regierungsrat jährlich
-Bericht. Sie gibt darin insbesondere Auskunft über die Höhe der gewährten Beiträge.
+Bericht. Sie gibt darin insbesondere Auskunft über die Höhe der gewährten
+Beiträge.
 Art. 77m * Voraussetzungen
 1
-Beiträge können für eine Aus- oder Weiterbildung von Personal des Leistungserbringers gewährt werden, wenn es sich um einen vom Regierungsrat bezeichneten nichtuniversitären Gesundheitsberuf mit einem in der kantonalen
+Beiträge können für eine Aus- oder Weiterbildung von Personal des Leistungserbringers gewährt werden, wenn es sich um einen vom Regierungsrat
+bezeichneten nichtuniversitären Gesundheitsberuf mit einem in der kantonalen
 Versorgungsplanung ausgewiesenen Bedarf handelt.
 Art. 77n * Höhe der Beiträge
 1
 Die Beiträge decken die Kosten, welche die Institutionen, welche die Aus- und
 Weiterbildung durchführen, dem Leistungserbringer oder der beim Leistungserbringer angestellten Person in Rechnung stellen.
+
+860.1
+
+38
 
 5 Lastenausgleich
 Art. 78
@@ -1976,19 +1976,10 @@ Aufwand des Kantons
 1
 Lastenausgleichsberechtigt sind folgende Aufwendungen des Kantons:
 a*
+
+die Aufwendungen für die Finanzierung von institutionellen Leistungsangeboten, mit Ausnahme der Aufwendungen gemäss Artikel 67 für Pflegeund Betreuungsleistungen,
 b
-1)
-
-die Aufwendungen für die Finanzierung von institutionellen Leistungsangeboten, mit Ausnahme der Aufwendungen gemäss Artikel 67 für Pflege- und
-Betreuungsleistungen,
 die Aufwendungen für weitere Massnahmen,
-
-BSG 631.1
-
-38
-
-860.1
-
 c
 die Aufwendungen gemäss besonderer Gesetzgebung,
 d * die anrechenbaren Aufwendungen für die Sozialinspektionen.
@@ -2008,8 +1999,8 @@ d
 
 e
 f
-g
-h
+
+1)
 
 die Leistungen der wirtschaftlichen Hilfe für bedürftige Personen,
 die anrechenbaren Besoldungs- und Weiterbildungsaufwendungen für das
@@ -2020,8 +2011,19 @@ den Sozialdiensten,
 die anrechenbaren Aufwendungen für Leistungsangebote gemäss Artikel
 71a Absatz 1 Buchstabe d,
 die Aufwendungen gemäss besonderer Gesetzgebung,
+
+BSG 631.1
+
+39
+
+860.1
+
+g
+
 die anrechenbaren Aufwendungen für Sozialinspektionen und andere Beweiserhebungen,
 die Kosten für die Sicherstellung von Rückerstattungsansprüchen.
+
+h
 
 Art. 80a * 2. Nähere Vorschriften
 1
@@ -2038,11 +2040,6 @@ sowie von anderen Beweiserhebungen.
 2
 Er kann für den Einbezug der Besoldungs- und Weiterbildungsaufwendungen
 in den Lastenausgleich Pauschalen festlegen oder leistungsorientierte Abgeltungsformen vorsehen.
-
-39
-
-860.1
-
 Art. 80b * Ersatzabgabe
 1
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann eine
@@ -2064,8 +2061,12 @@ fällige Zahlungen zurückbehalten, bis die ergänzten oder korrigierten Daten g
 2
 Wenn der Sozialdienst die verbindlichen Bemessungsgrundlagen der
 wirtschaftlichen Hilfe systematisch missachtet, kann die zuständige Stelle der
-Gesundheits- und Fürsorgedirektion den Aufwand der Gemeinde im betroffenen
-Zeitraum vom Lastenausgleich ausschliessen.
+Gesundheits- und Fürsorgedirektion den Aufwand der Gemeinde im betroffenen Zeitraum vom Lastenausgleich ausschliessen.
+
+860.1
+
+40
+
 3
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter ergreift die erforderlichen aufsichtsrechtlichen Massnahmen.
@@ -2074,22 +2075,14 @@ Art. 80d *
 Anrechenbarer Aufwand der Gemeinden
 1. Bonus und Malus
 1
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion beurteilt jährlich
-die Wirkungen und Leistungen der Sozialdienste.
+Die zuständige Stelle der Gesundheits- und Fürsorgedirektion beurteilt jährlich die Wirkungen und Leistungen der Sozialdienste.
 2
 
 Die Überprüfung der Wirkungen und Leistungen erfolgt insbesondere aufgrund der Kosteneffizienz der Sozialdienste bei der Ausrichtung der wirtschaftlichen Hilfe.
 3
 
-Der Kanton richtet denjenigen Gemeinden, deren Sozialdienst im Durchschnitt
-während dreier Jahre Sozialhilfeaufwendungen pro Einwohner von mehr als 30
-Prozent unter dem kantonalen Durchschnitt (Vergleichswert) aufweist, einen
-Bonus aus.
-
-40
-
-860.1
-
+Der Kanton richtet denjenigen Gemeinden, deren Sozialdienst im Durchschnitt während dreier Jahre Sozialhilfeaufwendungen pro Einwohner von
+mehr als 30 Prozent unter dem kantonalen Durchschnitt (Vergleichswert) aufweist, einen Bonus aus.
 4
 
 Diejenigen Gemeinden, deren Sozialdienst im Durchschnitt während dreier
@@ -2117,14 +2110,19 @@ Der Malus beträgt zehn Prozent des Betrags, um den die tatsächlichen Aufwendun
 3
 
 Der Bonus oder Malus wird allen dem Sozialdienst angeschlossenen Gemeinden gutgeschrieben oder belastet.
+
+41
+
+860.1
+
 4
 
-Die Gesundheits- und Fürsorgedirektion eröffnet den Entscheid über die Ausrichtung eines Bonus oder Auferlegung eines Malus den Trägerschaften der Sozialdienste mit der Lastenausgleichsabrechnung.
+Die Gesundheits- und Fürsorgedirektion eröffnet den Entscheid über die Ausrichtung eines Bonus oder Auferlegung eines Malus den Trägerschaften der
+Sozialdienste mit der Lastenausgleichsabrechnung.
 Art. 80g * Datenlieferung der Gemeinden
 1
 Die Gemeinden sind verpflichtet, der zuständigen Stelle der Gesundheits- und
-Fürsorgedirektion regelmässig die erforderlichen Daten zur Verfügung zu stellen, damit die dem Lastenausgleich zugeführten Aufwendungen der Gemeinden
-überprüft werden können.
+Fürsorgedirektion regelmässig die erforderlichen Daten zur Verfügung zu stellen, damit die dem Lastenausgleich zugeführten Aufwendungen der Gemeinden überprüft werden können.
 2
 
 Im Bereich der individuellen Sozialhilfe liefern die Gemeinden die erforderlichen Daten, die eine auf das einzelne Sozialhilfedossier bezogene Auswertung
@@ -2132,11 +2130,6 @@ durch die zuständige Stelle ermöglichen.
 3
 
 Die Daten sollen Auswertungen über Aufwand, Ertrag und Umfang der Leistungen der Gemeinden ermöglichen.
-
-41
-
-860.1
-
 4
 
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion stellt sicher,
@@ -2156,15 +2149,26 @@ der Durchführung eines Benchmarkings,
 der Berechnung der Bonus- und Malusleistungen der Sozialdienste.
 6
 Die Verantwortung für den Datenschutz im Sinne von Artikel 8 Absatz 2 des
-Datenschutzgesetzes vom 19. Februar 1986 (KDSG) 1) trägt die zuständige Stelle der Gesundheits- und Fürsorgedirektion.
+Datenschutzgesetzes vom 19. Februar 1986 (KDSG) 1) trägt die zuständige
+Stelle der Gesundheits- und Fürsorgedirektion.
 7
 
-Einmal jährlich liefern die Gemeinden der zuständigen Stelle der Gesundheitsund Fürsorgedirektion die erforderlichen Angaben über die Zuschüsse.
+…*
+
 Art. 81
 Aufteilung
 1
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion ermittelt alljährlich den Gesamtbetrag des lastenausgleichsberechtigten Aufwandes des
 Kantons und der Gemeinden.
+
+1)
+
+BSG 152.04
+
+860.1
+
+42
+
 2
 
 Der Gesamtbetrag des lastenausgleichsberechtigten Aufwandes wird nach
@@ -2178,27 +2182,18 @@ Gemeinden zu tragenden Lastenanteile nach den Bestimmungen des FILAG.
 2
 
 Die Gesundheits- und Fürsorgedirektion ermittelt im Sinne von Artikel 80d bis
-80f die Gemeinden, denen ein Bonus zusteht oder ein Malus in Rechnung gestellt wird und verrechnet den Betrag mit dem Lastenanteil gemäss Absatz 3. *
+80f die Gemeinden, denen ein Bonus zusteht oder ein Malus in Rechnung ge stellt wird und verrechnet den Betrag mit dem Lastenanteil gemäss Absatz 3. *
 3
 
 Der Saldo aus den Bonus- und Maluszahlungen wird in die Lastenausgleichsabrechnung des Folgejahrs mit einbezogen. *
-
-1)
-
-BSG 152.04
-
-42
-
-860.1
-
 4
 
 Ist der Lastenanteil einer Gemeinde kleiner als ihr lastenausgleichsberechtigter Aufwand, wird ihr der Differenzbetrag von der Gesundheits- und Fürsorgedirektion vergütet. Ist der Lastenanteil einer Gemeinde grösser als ihr lastenausgleichsberechtigter Aufwand, hat sie den Differenzbetrag der Gesundheits- und
-Fürsorgedirektion zu vergüten.2)
+Fürsorgedirektion zu vergüten.1)
 5
 
 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion eröffnet den
-Gemeinden die Lastenanteile und die Differenzbeträge durch Verfügung. 3)
+Gemeinden die Lastenanteile und die Differenzbeträge durch Verfügung. 2)
 Art. 83
 Verfahren
 1
@@ -2212,8 +2207,18 @@ Ausführungsbestimmungen
 Der Regierungsrat erlässt die für den Vollzug erforderlichen Ausführungsbestimmungen.
 2
 
-Er kann seine Regelungsbefugnisse ganz oder teilweise der Gesundheits- und
-Fürsorgedirektion übertragen.
+Er kann seine Regelungsbefugnisse ganz oder teilweise der Gesundheitsund Fürsorgedirektion übertragen.
+
+1)
+2)
+
+Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
+Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
+
+43
+
+860.1
+
 Art. 85
 Strafbestimmung
 1
@@ -2230,23 +2235,10 @@ Die Rückerstattung von wirtschaftlicher Hilfe, die vor dem Inkrafttreten dieses
 Gesetzes bezogen worden ist, richtet sich nach den Bestimmungen des neuen
 Rechts. Bisheriges Recht bleibt hingegen insoweit massgebend, als es für die
 rückerstattungspflichtige Person günstiger ist.
-
-2)
-3)
-
-Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
-Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3
-
-43
-
-860.1
-
 3
 
-Die Aufwendungen des Kantons und der Gemeinden des Jahres 2001 werden
-beim Lastenausgleich im Jahre 2002 nach den Bestimmungen dieses Gesetzes
-abgerechnet. Die Korrekturen des Jahres 2000 werden nach bisherigem Recht
-abgerechnet.
+Die Aufwendungen des Kantons und der Gemeinden des Jahres 2001 werden beim Lastenausgleich im Jahre 2002 nach den Bestimmungen dieses Gesetzes abgerechnet. Die Korrekturen des Jahres 2000 werden nach bisherigem
+Recht abgerechnet.
 4
 
 Die Aufwendungen des Kantons und der Gemeinden für institutionelle Leistungsangebote sind bis zur Bereitstellung der Leistungsangebote nach den Bestimmungen dieses Gesetzes weiterhin lastenausgleichsberechtigt, sofern sie
@@ -2259,18 +2251,24 @@ Die Gemeinden haben bis spätestens 31. Dezember 2004 einen eigenen Sozialdienst
 zu betreiben oder sich dem Sozialdienst einer andern Gemeinde anzuschliessen.
 2
 
-Die Sozialdienste, die den Anforderungen dieses Gesetzes nicht genügen, haben sich bis spätestens 31. Dezember 2004 anzupassen.
+Die Sozialdienste, die den Anforderungen dieses Gesetzes nicht genügen,
+haben sich bis spätestens 31. Dezember 2004 anzupassen.
 3
 
 Der Regierungsrat bestimmt in einer Verordnung, bis zu welchem Zeitpunkt
 die Gemeinden im Bereich individuelle Sozialhilfe ein Controllingsystem nach
 den von der Gesundheits- und Fürsorgedirektion zu erlassenden Vorschriften
 einzuführen haben.
+
+860.1
+
+44
+
 4
 
 Der Regierungsrat bestimmt in einer Verordnung, bis zu welchem Zeitpunkt
-der Kanton und die Gemeinden die institutionellen Leistungsangebote nach den
-Bestimmungen dieses Gesetzes bereitzustellen haben.
+der Kanton und die Gemeinden die institutionellen Leistungsangebote nach
+den Bestimmungen dieses Gesetzes bereitzustellen haben.
 Art. 88
 Änderung von Erlassen
 1
@@ -2278,25 +2276,14 @@ Folgende Erlasse werden geändert:
 1.
 2.
 3.
-
-1)
-2)
-3)
+4.
+5.
 
 Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen
 Zivilgesetzbuches (EG ZGB)1)
 Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von
 Unterhaltsbeiträgen für Kinder2)
 Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG)3)
-BSG 211.1
-BSG 213.22
-Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
-
-44
-4.
-5.
-
-860.1
 Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG)4)
 Polizeigesetz vom 8. Juni 1997 (PolG)5)
 
@@ -2328,6 +2315,24 @@ Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 2002 in Kraft.
 
+1)
+2)
+3)
+4)
+
+5)
+
+BSG 211.1
+BSG 213.22
+Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+BSG 551.1
+
+45
+
+860.1
+
 T1 Übergangsbestimmungen der Änderung vom 01.02.2011 *
 Art. T1-1 *
 11
@@ -2341,21 +2346,13 @@ einbezogen.
 
 Bern, 11. Juni 2001
 
-4)
-
-5)
-
 Im Namen des Grossen Rates
 Die Präsidentin: Egger-Jenzer
 Der Vizestaatsschreiber: Krähenbühl
 
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
-BSG 551.1
-
-45
-
 860.1
+
+46
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2578,7 +2575,7 @@ BAG-Fundstelle
 11-104
 11-104
 
-46
+47
 Beschluss
 24.01.2011
 24.01.2011
@@ -2815,7 +2812,7 @@ BAG-Fundstelle
 11-105
 11-105
 
-47
+860.1
 Beschluss
 01.02.2011
 01.02.2011
@@ -2863,7 +2860,7 @@ Beschluss
 13.06.2013
 13.06.2013
 
-860.1
+48
 Inkrafttreten
 01.01.2012
 01.01.2012
@@ -3052,12 +3049,14 @@ BAG-Fundstelle
 13-89
 13-89
 
-48
+49
 Beschluss
 13.06.2013
 13.06.2013
 13.06.2013
 13.06.2013
+02.09.2014
+02.09.2014
 
 860.1
 Inkrafttreten
@@ -3065,28 +3064,36 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2016
+01.01.2016
 
 Element
 Titel 4a.3
 Art. 77l
 Art. 77m
 Art. 77n
+Art. 33
+Art. 80g Abs. 7
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 13-89
 13-89
 13-89
 13-89
-
-49
+15-16
+15-16
 
 860.1
+
+50
 
 Änderungstabelle - nach Artikel
 Element
@@ -3113,6 +3120,7 @@ Art. 19b
 Art. 20
 Art. 30 Abs. 2
 Art. 32 Abs. 3
+Art. 33
 Art. 34
 Art. 34 Abs. 4
 Art. 40
@@ -3131,7 +3139,6 @@ Art. 46a Abs. 1, a
 Art. 46a Abs. 2
 Art. 46a Abs. 3
 Art. 46a Abs. 4
-Art. 46b
 
 Beschluss
 11.06.2001
@@ -3157,6 +3164,7 @@ Beschluss
 24.01.2011
 24.01.2011
 08.09.2005
+02.09.2014
 24.01.2011
 16.06.2011
 24.01.2011
@@ -3171,7 +3179,6 @@ Beschluss
 28.03.2006
 24.01.2011
 20.01.2009
-24.01.2011
 24.01.2011
 24.01.2011
 24.01.2011
@@ -3201,6 +3208,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2007
+01.01.2016
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3215,7 +3223,6 @@ Inkrafttreten
 01.01.2010
 01.01.2012
 01.01.2010
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -3245,6 +3252,7 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -3263,7 +3271,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-eingefügt
 
 BAG-Fundstelle
 01-84
@@ -3289,6 +3296,7 @@ BAG-Fundstelle
 11-104
 11-104
 06-39
+15-16
 11-104
 11-116
 11-104
@@ -3307,10 +3315,10 @@ BAG-Fundstelle
 11-104
 11-104
 11-104
-11-104
 
-50
+51
 Element
+Art. 46b
 Art. 46c
 Art. 50 Abs. 2
 Art. 50 Abs. 3
@@ -3355,10 +3363,10 @@ Art. 67
 Art. 67 Abs. 3
 Art. 68
 Art. 68 Abs. 3
-Art. 69 Abs. 1
 
 860.1
 Beschluss
+24.01.2011
 24.01.2011
 01.02.2012
 01.02.2011
@@ -3403,9 +3411,9 @@ Beschluss
 01.02.2011
 01.02.2011
 01.02.2011
-01.02.2011
 
 Inkrafttreten
+01.01.2012
 01.01.2012
 01.01.2013
 01.01.2012
@@ -3450,10 +3458,10 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
 
 Änderung
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -3497,9 +3505,9 @@ geändert
 aufgehoben
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
+11-104
 11-104
 12-47
 11-105
@@ -3544,10 +3552,10 @@ BAG-Fundstelle
 11-105
 11-105
 11-105
-11-105
 
-51
+860.1
 Element
+Art. 69 Abs. 1
 Art. 71
 Art. 71 Abs. 1, e
 Art. 71a
@@ -3592,10 +3600,10 @@ Art. 80d
 Art. 80e
 Art. 80f
 Art. 80g
-Art. 82 Abs. 2
 
-860.1
+52
 Beschluss
+01.02.2011
 01.02.2011
 07.06.2012
 01.02.2011
@@ -3640,9 +3648,9 @@ Beschluss
 01.02.2011
 01.02.2011
 24.01.2011
-01.02.2011
 
 Inkrafttreten
+01.01.2012
 01.01.2012
 01.04.2013
 01.01.2012
@@ -3687,9 +3695,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
 
 Änderung
+geändert
 geändert
 eingefügt
 eingefügt
@@ -3734,9 +3742,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
 
 BAG-Fundstelle
+11-105
 11-105
 13-1
 11-105
@@ -3781,10 +3789,11 @@ BAG-Fundstelle
 11-105
 11-105
 11-104
-11-105
 
-52
+53
 Element
+Art. 80g Abs. 7
+Art. 82 Abs. 2
 Art. 82 Abs. 3
 Art. 85 Abs. 1
 Titel T1
@@ -3792,24 +3801,32 @@ Art. T1-1
 
 860.1
 Beschluss
+02.09.2014
+01.02.2011
 01.02.2011
 14.12.2004
 01.02.2011
 01.02.2011
 
 Inkrafttreten
+01.01.2016
+01.01.2012
 01.01.2012
 01.01.2007
 01.01.2012
 01.01.2012
 
 Änderung
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+15-16
+11-105
 11-105
 06-129
 11-105
