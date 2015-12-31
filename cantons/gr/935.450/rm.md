@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "935.450"
 title: "Gesetz über das Lotteriewesen"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/39703/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/39708/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7741"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 935.450
 
 Lescha davart las lottarias
-dals 24-04-2006 (versiun dals 01-01-2011)
+dals 24-04-2006 (versiun dals 01-01-2016)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin la lescha federala dals 8 da zercladur 1923 concernent las lottarias e
@@ -63,8 +63,7 @@ Art. 3
 Instanzas da permissiun e d'execuziun
 1
 La permissiun vegn concedida:
-a)
-da l'uffizi cirquital cumpetent per lottarias da divertiment;
+a) * da la vischnanca cumpetenta per lottarias da divertiment;
 b)
 dal post da servetsch cumpetent per ils ulteriurs geners da lottaria.
 2
@@ -158,9 +157,9 @@ la remartga: Lottaria permessa il(s) ... da ... dal chantun Grischun.
 Art. 9
 Tratga
 1
-La tratga è publica e sto vegnir fatga cun consultaziun da la presidenta cirquitala
-cumpetenta u dal president cirquital cumpetent, d'ina notara u d'in notar ubain da la
-notara cirquitala u dal notar cirquital.
+La tratga è publica e sto vegnir fatga cun consultaziun da la persuna designada da
+la suprastanza da la vischnanca cumpetenta, d'ina notara u d'in notar ubain da la
+notara regiunala u dal notar regiunal. *
 2
 Entaifer 14 dis dapi la tratga trametta la persuna d'uffizi cooperanta a l'instanza da
 permissiun il protocol davart l'andament da la tratga, ch'ella ha redigì, inclusiv la
@@ -364,9 +363,9 @@ excludì d'ulteriuras permissiuns.
 Art. 25 *
 Consegna da decisiuns e da permissiuns
 1
-Las autoritads penalas ed ils uffizis cirquitals ston trametter las decisiuns e las
+Las autoritads penalas e las vischnancas ston trametter las decisiuns e las
 permissiuns che pertutgan las lottarias al post da servetsch cumpetent, e quai senza
-vegnir intimads.
+vegnir intimadas. *
 Art. 26
 Directivas
 1
@@ -401,6 +400,9 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+13-01-2015
+13-01-2015
+13-01-2015
 
 8
 
@@ -410,6 +412,9 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -417,6 +422,9 @@ Art. 4 al. 2
 Art. 23 al. 1
 Art. 23 al. 2
 Art. 25
+Art. 3 al. 1, a)
+Art. 9 al. 1
+Art. 25 al. 1
 
 Modificaziun
 emprima versiun
@@ -424,48 +432,69 @@ midada
 midada
 aboliziun
 revisiun totala
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 3331
 2010, 2415
 2010, 2415
 2010, 2415
+2015-008
+2015-008
+2015-008
 
 935.450
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 3 al. 1, a)
 Art. 4 al. 2
+Art. 9 al. 1
 Art. 23 al. 1
 Art. 23 al. 2
 Art. 25
+Art. 25 al. 1
 
 Conclus
 24-04-2006
+13-01-2015
 31-08-2006
+13-01-2015
 16-06-2010
 16-06-2010
 16-06-2010
+13-01-2015
 
 Entrada en vigur
 22-08-2006
+01-01-2016
 01-01-2007
+01-01-2016
 01-01-2011
 01-01-2011
 01-01-2011
+01-01-2016
 
 Modificaziun
 emprima versiun
 midada
 midada
+midada
+midada
 aboliziun
 revisiun totala
+midada
 
 Publicaziun en la CUL
+2015-008
 2006, 3331
+2015-008
 2010, 2415
 2010, 2415
 2010, 2415
+2015-008
 
 9
