@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "815.100"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/41653/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/245059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7932"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über den Schutz der
 Gewässer (Kantonales Gewässerschutzgesetz, KGSchG)
-Vom 8. Juni 1997 (Stand 1. Dezember 2012)
+Vom 8. Juni 1997 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 45 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 19911)
 vom Volke angenommen am 8. Juni 19972)
@@ -29,7 +29,7 @@ Art. 2
 Zuständigkeit
 1
 Soweit nicht die Gemeinden oder Organe des Bundes zuständig sind, vollzieht der
-Kanton das Bundesgesetz über den Schutz der Gewässer 3) (Bundesgesetz).
+Kanton das Bundesgesetz über den Schutz der Gewässer3) (Bundesgesetz).
 2
 Den Gemeinden obliegt die unmittelbare Aufsicht und Kontrolle über die Einhaltung der Gewässerschutzvorschriften des Bundes und des Kantons sowie der gestützt darauf erlassenen Verfügungen.
 3
@@ -62,9 +62,9 @@ Gemeindeverbindungen sinngemäss Anwendung.
 Art. 4
 Übertragung von Befugnissen der Fachstelle
 1
-Verfügt eine Gemeinde für sich allein oder gemeinsam mit anderen über den erfor derlichen technischen Dienst, so kann ihr das Departement auf Gesuch hin Befugnisse der Fachstelle übertragen.
+Verfügt eine Gemeinde für sich allein oder gemeinsam mit anderen über den erforderlichen technischen Dienst, so kann ihr das Departement auf Gesuch hin Befugnisse der Fachstelle übertragen.
 2
-Die von den Gemeinden gestützt auf übertragene Befugnisse erlassenen Verfügun gen sind der Fachstelle mitzuteilen.
+Die von den Gemeinden gestützt auf übertragene Befugnisse erlassenen Verfügungen sind der Fachstelle mitzuteilen.
 Art. 5
 Beizug von Körperschaften und Privaten
 1
@@ -73,31 +73,31 @@ Körperschaften und fachlich ausgewiesene Private beiziehen.
 Art. 6
 Verursacherprinzip
 1
-Wer Massnahmen nach diesem Gesetz oder nach dem Bundesgesetz 1) verursacht,
+Wer Massnahmen nach diesem Gesetz oder nach dem Bundesgesetz 5) verursacht,
 trägt die Kosten dafür.
 Art. 7
 Information
 1
-Die zuständigen kantonalen Behörden und die Gemeinden informieren die Öffent lichkeit über den Gewässerschutz und den Zustand der Gewässer. Sie empfehlen
+Die zuständigen kantonalen Behörden und die Gemeinden informieren die Öffentlichkeit über den Gewässerschutz und den Zustand der Gewässer. Sie empfehlen
 Massnahmen zur Verhinderung und zur Verminderung nachteiliger Einwirkungen
 auf die Gewässer.
 Art. 8
 Zwangsmassnahmen
 1
 Die verfügenden Behörden können die von ihnen angeordneten Massnahmen
-zwangsweise durchsetzen. Das Verfahren richtet sich nach Artikel 41ff. des Bundesgesetzes über das Verwaltungsverfahren 2).
+zwangsweise durchsetzen. Das Verfahren richtet sich nach Artikel 41ff. des Bundesgesetzes über das Verwaltungsverfahren6).
 Art. 9
 Gebühren für Dienstleistungen
 1
 Der Kanton und die Gemeinden erheben Gebühren für Verfügungen, Kontrollen
-und besondere Dienstleistungen nach diesem Gesetz und dem Bundesgesetz 3).
+und besondere Dienstleistungen nach diesem Gesetz und dem Bundesgesetz7).
 2
 Die Gebührenordnung wird im Kanton von der Regierung, in den Gemeinden von
 der nach kommunalem Recht zuständigen Behörde erlassen.
 
-1)
-2)
-3)
+5)
+6)
+7)
 
 2
 
@@ -113,14 +113,16 @@ Genereller Entwässerungsplan
 1
 Die Gemeinden erstellen einen generellen Entwässerungsplan. Dieser bedarf der
 Genehmigung durch die Fachstelle.
+2
+Abwassertechnische Massnahmen, die nicht dem generellen Entwässerungsplan
+entsprechen, bedürfen der Zustimmung durch die Fachstelle. *
 
 2.2. VERSCHMUTZTES UND NICHT VERSCHMUTZTES
 ABWASSER
 Art. 11
 Grundsätze
 1
-Die Einleitung und Behandlung von Abwasser richtet sich nach folgenden
-Grundsätzen:
+Die Einleitung und Behandlung von Abwasser richtet sich nach folgenden Grundsätzen:
 a)
 verschmutztes Abwasser muss behandelt werden;
 b)
@@ -138,23 +140,24 @@ Art. 12
 Verschmutztes Abwasser
 1. Zuständigkeit der Gemeinden
 1
-Die Gemeinden sorgen dafür, dass im Bereich der öffentlichen Kanalisation ver schmutztes Abwasser in die Kanalisation eingeleitet und der Abwasserreinigungsanlage zugeführt wird.
+Die Gemeinden sorgen dafür, dass im Bereich der öffentlichen Kanalisation verschmutztes Abwasser in die Kanalisation eingeleitet und der Abwasserreinigungsanlage zugeführt wird.
 2
 Sie sorgen dafür, dass verschmutztes Abwasser aus kleineren Gebäuden und Anlagen, welche aus zwingenden Gründen noch nicht an die Kanalisation angeschlossen
 werden können, auf befriedigende Weise beseitigt wird; die Fachstelle ist anzuhören.
 3
-Bei Landwirtschaftsbetrieben entscheiden die Gemeinden nach Massgabe des Bundesgesetzes1), ob das häusliche Abwasser mit der Gülle verwertet werden darf.
-4
-Ausserhalb des Bereichs öffentlicher Kanalisationen sorgen die Gemeinden für die
-zweckmässige Beseitigung des verschmutzten Abwassers durch besondere Verfahren; die Fachstelle ist anzuhören.
+Bei Landwirtschaftsbetrieben entscheiden die Gemeinden nach Massgabe des Bundesgesetzes8), ob das häusliche Abwasser mit der Gülle verwertet werden darf.
 
-1)
+8)
 
 SR 814.20
 
 3
 
 815.100
+4
+
+Ausserhalb des Bereichs öffentlicher Kanalisationen sorgen die Gemeinden für die
+zweckmässige Beseitigung des verschmutzten Abwassers durch besondere Verfahren; die Fachstelle ist anzuhören.
 Art. 13
 2. Zuständigkeit der Fachstelle
 1
@@ -196,27 +199,31 @@ Bei gesetzeswidrigen Einleitungen oder Versickerungen durch Private verfügen di
 Gemeinden von Amtes wegen oder auf Antrag der Fachstelle die Herstellung des
 vorschriftsgemässen Zustandes.
 
+4
+
+815.100
 2.3. ABWASSERANLAGEN
 Art. 17
 Bau und Betrieb öffentlicher Abwasseranlagen
 1
-Bau und Betrieb öffentlicher Abwasseranlagen ist Sache der Gemeinden.
-4
-
-815.100
+Bau, Betrieb, Unterhalt, Sanierung und Ersatz öffentlicher Abwasseranlagen ist Sache der Gemeinden. *
 2
-
-Sie können diese Aufgaben einer anderen öffentlich-rechtlichen Körperschaft, einer
-öffentlich-rechtlichen Anstalt oder an Private übertragen.
+Sie können diese Aufgaben einer anderen öffentlich-rechtlichen Körperschaft, einer öffentlich-rechtlichen Anstalt oder an Private übertragen.
 3
 Die Regierung kann eine Gemeinde verpflichten:
-a)
-innert angemessener Frist eine zentrale Abwasserreinigungsanlage und das erforderliche Kanalisationsnetz zu erstellen und sachgemäss zu betreiben;
+a) * innert angemessener Frist eine zentrale Abwasserreinigungsanlage und das erforderliche Kanalisationsnetz zu erstellen sowie sachgemäss zu unterhalten
+und zu betreiben;
 b)
 sich gegen angemessene Entschädigung an eine bestehende Anlage anzuschliessen;
-c)
-zusammen mit anderen Gemeinden eines geographisch und wirtschaftlich zusammenhängenden Gebietes gemeinsame Abwasseranlagen zu bauen und zu
-betreiben.
+c) * zusammen mit anderen Gemeinden eines geografisch oder wirtschaftlich zusammenhängenden Gebietes gemeinsame Abwasseranlagen zu bauen und zu
+betreiben;
+d) * innert angemessener Frist bestehende öffentliche Abwasseranlagen zu sanieren, zu erweitern oder zu ersetzen sowie die Finanzierung sicherzustellen.
+Art. 17a *
+Anhörung der Fachstelle
+1
+Bauvorhaben, welche öffentliche Abwasseranlagen betreffen, sowie Massnahmen
+bei zentralen Abwasserreinigungsanlagen zur Erfüllung der Anforderungen an die
+Wasserqualität sind der Fachstelle zur Anhörung zu unterbreiten, bevor die Baubewilligung erteilt wird beziehungsweise bevor die Massnahmen beschlossen werden.
 Art. 18
 Mitbenützung öffentlicher Anlagen
 1
@@ -235,25 +242,26 @@ verpflichten, Dritten gegen angemessene Entschädigung die Mitbenützung zu gest
 hinaus entscheidet im Streitfall die Regierung.
 3
 Können sich die Parteien über die Höhe der Entschädigung nicht einigen, entscheidet die verfügende Behörde.
+
+5
+
+815.100
 Art. 20
 Überwachung und Ausbildung
 1
 Die Gemeinden überwachen die privaten Abwasseranlagen.
 2
-Die Fachstelle sorgt für die periodische Kontrolle der öffentlichen und privaten Abwasseranlagen und für die Ausbildung des Fachpersonals.
+Die Fachstelle sorgt für die periodische Kontrolle der öffentlichen und privaten
+Abwasseranlagen und für die Ausbildung des Fachpersonals.
 Art. 21
 Beiträge und Gebühren
 1
-Die Gemeinden erheben für Bau, Betrieb, Unterhalt, Sanierung und Ersatz öffentli cher Abwasseranlagen kostendeckende und verursachergerechte Beiträge und Gebühren.
+Die Gemeinden erheben für Bau, Betrieb, Unterhalt, Sanierung und Ersatz öffentlicher Abwasseranlagen kostendeckende und verursachergerechte Beiträge und Gebühren.
 2
 Soweit besondere Umstände vorliegen, tragen die Gemeinden die Restkosten aus
 allgemeinen Mitteln.
 3
 Die Inhaberinnen und Inhaber von Abwasseranlagen bilden für Unterhalt, Sanierung und Ersatz angemessene Rückstellungen.
-
-5
-
-815.100
 Art. 22
 Abwasserreglemente
 1
@@ -274,8 +282,13 @@ Die Schutzzonenpläne und die dazugehörigen Reglemente bedürfen zu ihrer Gült
 Art. 25
 Verfahren
 1
-Die Schutzzonenpläne und die dazugehörigen Reglemente werden in den betroffe nen Gemeinden während 30 Tagen öffentlich aufgelegt. Die betroffenen Grundeigentümerinnen und Grundeigentümer werden mit persönlicher Anzeige von der öffentlichen Auflage in Kenntnis gesetzt. *
+Die Schutzzonenpläne und die dazugehörigen Reglemente werden in den betroffenen Gemeinden während 30 Tagen öffentlich aufgelegt. Die betroffenen Grundeigentümerinnen und Grundeigentümer werden mit persönlicher Anzeige von der öffentlichen Auflage in Kenntnis gesetzt. *
+
+6
+
+815.100
 2
+
 Wer durch die Schutzzonenausscheidung berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung zu haben glaubt, kann während der Auflagefrist Einsprache erheben. Über die Einsprachen entscheidet der Gemeindevorstand.
 3
 Gegen Einspracheentscheide des Gemeindevorstands kann innert 30 Tagen seit
@@ -288,16 +301,10 @@ Entschädigung
 1
 Allfällige Entschädigungsansprüche bei der Ausscheidung von Schutzzonen um
 Grundwasser- und Quellfassungen werden sinngemäss nach den Bestimmungen des
-kantonalen Raumplanungsgesetzes1) beurteilt.
+kantonalen Raumplanungsgesetzes9) beurteilt.
 2
 Im Falle der vorsorglichen Ausscheidung können die Kosten auf diejenigen abgewälzt werden, welche künftig Wasser beziehen.
-1)
 
-6
-
-BR 801.100
-
-815.100
 4. Umgang mit wassergefährdenden Flüssigkeiten
 Art. 27
 Sammelstellen
@@ -322,90 +329,50 @@ Die Gemeinden und der Kanton organisieren und unterhalten gemeinsam einen den
 Private Betriebe, in denen wassergefährdende flüssige oder feste Stoffe hergestellt,
 verarbeitet, gelagert oder befördert werden, können von der Regierung verpflichtet
 werden, einen eigenen Schadendienst für Sofortmassnahmen zu organisieren.
-3
-Private Schadendienste können gegen Ersatz der Kosten jederzeit von den zuständigen Gemeinde- oder Kantonsbehörden zu Hilfeleistungen bei Unfällen mit wassergefährdenden Stoffen beigezogen werden.
-4
-Die Regierung erlässt durch Verordnung1) die näheren Vorschriften über den Schadendienst.
-Art. 30
-Vorsorgliche Massnahmen
-1
-Zur Abwehr einer unmittelbar drohenden Gefahr für die Gewässer können die für
-den Schadendienst zuständigen Behörden im Rahmen ihrer Zuständigkeit vorsorgli che Massnahmen anordnen.
 
-6. Kantonsbeiträge
-Art. 31
-Vom Bund unterstützte Vorhaben
-1
-Der Kanton leistet Beiträge von höchstens 30 Prozent an die durch den Bund unterstützten Vorhaben.
-1)
+9)
 
-BR 815.500
+BR 801.100
 
 7
 
 815.100
-2
-
-Für die vom Bund unterstützten Abfallanlagen und Einrichtungen zum Schutz von
-Gewässern bei Abfalldeponien beträgt der Beitragssatz des Kantons höchstens 25
-Prozent. *
-Art. 32
-Übrige Vorhaben
-1
-Der Kanton leistet ausserdem Beiträge von höchstens 30 Prozent an folgende Vorhaben:
-a)
-Erstellung und Erweiterung zentraler Abwasserreinigungsanlagen;
-b)
-zusätzliche Massnahmen bei zentralen Abwasserreinigungsanlagen zur Erfüllung der Anforderungen an die Wasserqualität;
-c)
-generelle Entwässerungsplanung;
-d)
-Sammelleitungen, die sich ausserhalb der Bauzone befinden;
-e)
-Sammelleitungen, die von mindestens zwei Gemeinden benutzt werden;
-f)
-Regenbecken;
-g)
-Anlagen zur Behandlung oder Verwertung von entwässertem und gefaultem
-Klärschlamm.
-2
-Für Anlagen zur Behandlung oder Verwertung von Siedlungsabfällen leistet der
-Kanton Beiträge von höchstens 25 Prozent.
-Art. 33
-Voraussetzungen und Höhe
-1
-Beiträge werden nur geleistet, wenn die vorgesehene Lösung auf einer zweckmäs sigen Planung beruht, einen sachgemässen Gewässerschutz gewährleistet, dem
-Stand der Technik entspricht und wirtschaftlich ist.
-2
-Beiträge werden an die anerkannten Kosten ausgerichtet und nach der Finanzkraft
-der Gemeinden abgestuft. Die Regierung erlässt Vorschriften über die anrechenbaren
-Kosten, die Berücksichtigung der Finanzkraft der Gemeinden und das Beitragsverfahren.
 3
-Dient eine Abwasseranlage auch der Ableitung oder der Reinigung von Abwasser
-aus einzelnen Industriebetrieben, so kann der Beitrag gekürzt werden.
+
+Private Schadendienste können gegen Ersatz der Kosten jederzeit von den zuständigen Gemeinde- oder Kantonsbehörden zu Hilfeleistungen bei Unfällen mit wassergefährdenden Stoffen beigezogen werden.
 4
-Betrieb, Unterhalt und Sanierung sowie der Ersatz von Anlagen oder Anlageteilen,
-an die bei der Erstellung Beiträge ausgerichtet wurden, sind nicht beitragsberechtigt.
-5
-Erfolgt der Baubeginn oder die Bestellung vor Erlass der Beitragsverfügung, entfällt die Beitragsberechtigung.
-Art. 34
-Finanzierung, Prioritätenordnung
+Die Regierung erlässt durch Verordnung10) die näheren Vorschriften über den
+Schadendienst.
+Art. 30
+Vorsorgliche Massnahmen
 1
-Die finanziellen Mittel des Kantons werden durch den Grossen Rat im Rahmen des
-Budgets bereitgestellt. *
-2
-Übersteigen die eingereichten oder zu erwartenden Gesuche die verfügbaren Mittel, so erstellt die Fachstelle eine Prioritätenordnung, nach der die Gesuche behandelt werden.
+Zur Abwehr einer unmittelbar drohenden Gefahr für die Gewässer können die für
+den Schadendienst zuständigen Behörden im Rahmen ihrer Zuständigkeit vorsorgliche Massnahmen anordnen.
 
-8
-
-815.100
-Art. 35
-Rückerstattung
+6. Kantonsbeiträge
+Art. 31
+Innovative Vorhaben *
 1
-Zu Unrecht bezogene Beiträge sind zurückzuerstatten, insbesondere auch, wenn die
-mit der Ausrichtung verbundenen Bedingungen und Auflagen nicht eingehalten werden.
+Der Kanton kann Beiträge an innovative Vorhaben und Anlagen zur Behandlung
+des Abwassers gewähren, sofern diese einen substantiellen Beitrag zur Schonung der
+natürlichen Ressourcen oder zur Verminderung der Umweltbelastung leisten. *
 2
-Der Rückerstattungsanspruch verjährt nach den Vorschriften des Bundesgesetzes.
+…*
+Art. 32 *
+
+…
+
+Art. 33 *
+
+…
+
+Art. 34 *
+
+…
+
+Art. 35 *
+
+…
 
 7. Rechtspflege
 Art. 36
@@ -414,11 +381,18 @@ Rechtsmittelverfahren
 Verfügungen von Gemeinden, Gemeindeverbindungen sowie der Fachstelle, die im
 Zusammenhang mit einer Baubewilligung stehen, können innert 30 Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden. *
 2
-Andere Verfügungen der Fachstelle unterliegen der Verwaltungsbeschwerde
-gemäss Verwaltungsrechtspflegegesetz 1). *
+Andere Verfügungen der Fachstelle unterliegen der Verwaltungsbeschwerde gemäss Verwaltungsrechtspflegegesetz11). *
 3
 …*
+10)
+11)
 
+8
+
+BR 815.500
+BR 370.100
+
+815.100
 8. Strafbestimmungen
 Art. 37
 Zuständige Behörde
@@ -426,7 +400,7 @@ Zuständige Behörde
 Die Verfolgung und Beurteilung der im Bundesgesetz genannten Vergehen obliegt
 den ordentlichen Strafbehörden.
 2
-Für die Verfolgung und Beurteilung der im Bundesgesetz 2) genannten Übertretungen ist das Departement zuständig.
+Für die Verfolgung und Beurteilung der im Bundesgesetz 12) genannten Übertretungen ist das Departement zuständig.
 Art. 38
 Beizug der Fachstelle
 1
@@ -437,26 +411,17 @@ Mitteilung
 Strafurteile, Ablehnungs- und Einstellungsverfügungen sind auch der Fachstelle
 mitzuteilen.
 
-1)
-2)
-
-BR 370.100
-SR 814.20
-
-9
-
-815.100
 9. Schlussbestimmungen
 Art. 40
 Vollziehungsverordnung
 1
-Der Grosse Rat erlässt eine Vollziehungsverordnung zu diesem Gesetz 1).
+Der Grosse Rat erlässt eine Vollziehungsverordnung zu diesem Gesetz13).
 Art. 41
 Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes sind alle damit in Widerspruch stehenden
 Vorschriften aufgehoben, insbesondere das Einführungsgesetz zum Bundesgesetz
-über den Schutz der Gewässer gegen Verunreinigung vom 4. Oktober 19592).
+über den Schutz der Gewässer gegen Verunreinigung vom 4. Oktober 195914).
 Art. 42
 
 Übergangsbestimmungen
@@ -468,15 +433,27 @@ a)
 sofern es die hydrologischen und geologischen Verhältnisse erlauben, ist es
 versickern zu lassen;
 b)
-ist eine Versickerung nicht möglich, ist es mit Bewilligung der kantonalen
-Behörde offen oder über Regenwasserleitungen in ein oberirdisches Gewässer
+ist eine Versickerung nicht möglich, ist es mit Bewilligung der kantonalen Behörde offen oder über Regenwasserleitungen in ein oberirdisches Gewässer
 einzuleiten;
+12)
+
+SR 814.20
+BR 815.200
+14)
+AGS 1960, 93 und AGS 1995, 3411
+13)
+
+9
+
+815.100
 c)
+
 ist keine der erwähnten Arten der Behandlung möglich, kann das unverschmutzte Abwasser der Abwasserreinigungsanlage zugeleitet werden.
+
 Art. 43
 2. Stetig anfallendes, nicht verschmutztes Abwasser
 1
-Die Gemeinden sorgen nach Massgabe des Bundesgesetzes 3) dafür, dass Beeinträchtigungen der Wirkung ihrer Abwasserreinigungsanlage durch stetig anfallendes,
+Die Gemeinden sorgen nach Massgabe des Bundesgesetzes 15) dafür, dass Beeinträchtigungen der Wirkung ihrer Abwasserreinigungsanlage durch stetig anfallendes,
 nicht verschmutztes Abwasser behoben werden.
 Art. 44
 3. Anpassung kommunaler Erlasse
@@ -487,17 +464,13 @@ Art. 45
 Inkrafttreten
 1
 Dieses Gesetz wird nach seiner Annahme durch das Volk von der Regierung in
-Kraft4) gesetzt.
+Kraft16) gesetzt.
 
-1)
-2)
-3)
-4)
+15)
+16)
 
 10
 
-BR 815.200
-AGS 1960, 93 und AGS 1995, 3411
 SR 814.20
 Mit RB vom 1. Juli 1997 auf den 1. Oktober 1997 in Kraft gesetzt.
 
@@ -513,6 +486,19 @@ Beschluss
 31.08.2006
 31.08.2006
 19.10.2011
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Inkrafttreten
 01.10.1997
@@ -523,6 +509,19 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.12.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -533,6 +532,19 @@ Art. 36 Abs. 1
 Art. 36 Abs. 2
 Art. 36 Abs. 3
 Art. 34 Abs. 1
+Art. 10 Abs. 2
+Art. 17 Abs. 1
+Art. 17 Abs. 3, a)
+Art. 17 Abs. 3, c)
+Art. 17 Abs. 3, d)
+Art. 17a
+Art. 31
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 32
+Art. 33
+Art. 34
+Art. 35
 
 Änderung
 Erstfassung
@@ -543,6 +555,19 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2006, 3326
@@ -550,7 +575,19 @@ AGS Fundstelle
 2006, 3326
 2006, 3326
 2006, 3326
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 
 11
 
@@ -559,10 +596,23 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 10 Abs. 2
+Art. 17 Abs. 1
+Art. 17 Abs. 3, a)
+Art. 17 Abs. 3, c)
+Art. 17 Abs. 3, d)
+Art. 17a
 Art. 25 Abs. 1
 Art. 25 Abs. 3
+Art. 31
+Art. 31 Abs. 1
 Art. 31 Abs. 2
+Art. 31 Abs. 2
+Art. 32
+Art. 33
+Art. 34
 Art. 34 Abs. 1
+Art. 35
 Art. 36 Abs. 1
 Art. 36 Abs. 2
 Art. 36 Abs. 3
@@ -571,37 +621,89 @@ Art. 36 Abs. 3
 
 Beschluss
 08.06.1997
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 31.08.2006
 31.08.2006
+18.11.2014
+18.11.2014
 02.12.2002
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 19.10.2011
+18.11.2014
 31.08.2006
 31.08.2006
 31.08.2006
 
 Inkrafttreten
 01.10.1997
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2007
 01.01.2007
+01.01.2016
+01.01.2016
 01.09.2002
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.12.2012
+01.01.2016
 01.01.2007
 01.01.2007
 01.01.2007
 
 Änderung
 Erstfassung
+eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
 
 AGS Fundstelle
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 2006, 3326
 2006, 3326
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 2006, 3326
 2006, 3326
 2006, 3326
