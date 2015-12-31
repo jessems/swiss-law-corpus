@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "613.31"
 title: "Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2011-02-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/613.31/versions/3402/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/613.31/versions/4438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15970"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 18.10.1994 (Stand 01.02.2011)
+Vom 18.10.1994 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 Veranlagungsbehörden; Art. 104 DBG
 
-<sup>1</sup> Die Veranlagungsbehörden nach § 121 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^4] unter der Leitung des Steuerpräsidenten oder der Steuerpräsidentin veranlagen die natürlichen Personen.
+<sup>1</sup> Die Veranlagungsbehörden nach § 121 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^4] veranlagen die natürlichen Personen.\*
 
 <sup>2</sup> Die juristischen Personen werden durch das Kantonale Steueramt veranlagt.
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 3 Hilfsorgane; Art. 122 DBG
 
-<sup>1</sup> Die nach § 124 des Gesetzes über die Staats- und Gemeindesteuern gewählten Staatssteuerregisterführer und -führerinnen bereiten nach Weisung des Kantonalen Steueramtes und des Steuerpräsidenten oder der Steuerpräsidentin die Veranlagung vor.
+<sup>1</sup> Die nach § 124 des Gesetzes über die Staats- und Gemeindesteuern gewählten Staatssteuerregisterführer und -führerinnen bereiten nach Weisung des Kantonalen Steueramtes und des Leiters oder der Leiterin der Veranlagungsbehörde die Veranlagung vor.\*
 
 ###### § 4 Kantonale Steuerrekurskommission; Art. 104 Abs. 3 DBG
 
@@ -79,15 +79,9 @@ beschliesst:
 
 <sup>1</sup> Die Kosten von Untersuchungsmassnahmen im Veranlagungs-, Einsprache- und Hinterziehungsverfahren sowie die Kosten des Beschwerdeverfahrens vor dem Kantonalen Steuergericht und jene des Erlassverfahrens werden nach dem Gebührentarif vom 24. Oktober 1979[^7] bestimmt.
 
-###### § 10<sup>bis</sup>\* Einjährige Steuerperiode; Art. 41 DBG
+###### § 10<sup>bis</sup>\* …
 
-<sup>1</sup> Die zeitliche Bemessung der direkten Bundessteuer richtet sich nach den Artikeln 41 sowie 208 bis 220 DBG.
-
-###### § 10<sup>ter</sup>\* Wechsel der zeitlichen Bemessung; Art. 218 Abs. 4 DBG
-
-<sup>1</sup> Beim Wechsel der zeitlichen Bemessung werden die ausserordentlichen Aufwendungen gemäss Artikel 218 Absatz 5 DBG von den steuerbaren Einkommen der Steuerperiode 1999/2000 abgezogen. Bereits rechtskräftige Veranlagungen werden zu Gunsten der steuerpflichtigen Person revidiert.
-
-<sup>2</sup> Die Veranlagung der Steuerperiode 1999/2000 wird nur revidiert, wenn die ausserordentlichen Aufwendungen insgesamt mindestens 1000 Franken betragen.
+###### § 10<sup>ter</sup>\* …
 
 # 3. Inventarisation
 
@@ -115,11 +109,11 @@ beschliesst:
 
 ###### § 14 Erlass; Art. 102 Abs. 4 und 167 DBG
 
-<sup>1</sup> Über Gesuche um Erlass der direkten Bundessteuer entscheidet, soweit die kantonale Behörde zuständig ist, das Finanzdepartement.
+<sup>1</sup> Über Gesuche um Erlass der direkten Bundessteuer entscheidet das Finanzdepartement.\*
 
 <sup>2</sup> Über Gesuche um Erlass der direkten Bundessteuer, die an der Quelle erhoben wird, entscheidet das Kantonale Steueramt.
 
-<sup>3</sup> Der Vorsteher oder die Vorsteherin des Finanzdepartementes vertritt die Kantonale Verwaltung für die direkte Bundessteuer in der Eidgenössischen Erlasskommission. Er oder sie kann den Leiter oder die Leiterin der Erlassabteilung des Finanzdepartementes dazu ganz oder teilweise ermächtigen.
+<sup>3</sup> …\*
 
 <sup>4</sup> Entscheide gemäss Absatz 1 und 2 können innert 30 Tagen mit Beschwerde beim Kantonalen Steuergericht angefochten werden.\*
 
@@ -172,6 +166,12 @@ GS 93, 286
 | 29.10.2007 | 01.01.2008 | § 12 Abs. 3 | eingefügt | - |
 | 29.10.2007 | 01.01.2008 | § 14 Abs. 4 | eingefügt | - |
 | 09.11.2010 | 01.02.2011 | § 19 Abs. 1 | geändert | - |
+| 31.08.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | GS 2015, 41 |
+| 31.08.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | GS 2015, 41 |
+| 31.08.2015 | 01.01.2016 | § 10<sup>bis</sup> | aufgehoben | GS 2015, 41 |
+| 31.08.2015 | 01.01.2016 | § 10<sup>ter</sup> | aufgehoben | GS 2015, 41 |
+| 31.08.2015 | 01.01.2016 | § 14 Abs. 1 | geändert | GS 2015, 41 |
+| 31.08.2015 | 01.01.2016 | § 14 Abs. 3 | aufgehoben | GS 2015, 41 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -179,10 +179,16 @@ GS 93, 286
 |---|---|---|---|---|
 | Erlass | 18.10.1994 | 01.01.1995 | Erstfassung | GS 93, 286 |
 | § 1 Abs. 2, c) | 29.10.2007 | 01.01.2008 | geändert | - |
+| § 2 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 41 |
+| § 3 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 41 |
 | § 10<sup>bis</sup> | 22.08.2000 | 01.01.2001 | eingefügt | - |
+| § 10<sup>bis</sup> | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 41 |
 | § 10<sup>ter</sup> | 22.08.2000 | 01.01.2001 | eingefügt | - |
+| § 10<sup>ter</sup> | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 41 |
 | § 12 Abs. 2 | 29.10.2007 | 01.01.2008 | geändert | - |
 | § 12 Abs. 3 | 29.10.2007 | 01.01.2008 | eingefügt | - |
+| § 14 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 41 |
+| § 14 Abs. 3 | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 41 |
 | § 14 Abs. 4 | 29.10.2007 | 01.01.2008 | eingefügt | - |
 | § 19 Abs. 1 | 09.11.2010 | 01.02.2011 | geändert | - |
 
