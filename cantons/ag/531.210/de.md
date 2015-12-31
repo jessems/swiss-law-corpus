@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.210"
 title: "Dekret über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/4472/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/251175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1257"
 format: "pdf"
 ---
@@ -14,26 +14,21 @@ format: "pdf"
 Dekret
 über die Gewährleistung der öffentlichen Sicherheit
 (Polizeidekret, PolD)
-Vom 6. Dezember 2005 (Stand 1. Januar 2007)
+Vom 6. Dezember 2005 (Stand 1. Januar 2016)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf die §§ 2 und 4 Abs. 4 des Gesetzes über die Gewährleistung der
-öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 1),
+gestützt auf die §§ 2 und 4 Abs. 4 des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005 1),
 beschliesst:
 § 1
 1. Grundssatz
-Die öffentliche Sicherheit wird von der Kantonspolizei und den Polizeikräften der
+1 Die öffentliche Sicherheit wird von der Kantonspolizei und den Polizeikräften der
 Gemeinden im Rahmen ihrer Zuständigkeiten gewährleistet.
-2
-Die Kantonspolizei stellt die einheitliche Einsatzdoktrin aller Polizeikräfte sicher.
-1
-
+2 Die Kantonspolizei stellt die einheitliche Einsatzdoktrin aller Polizeikräfte sicher.
 § 2
 
 2. Inhalt der lokalen Sicherheit
 a) Sicherheitspolizeiliche Aufgaben
-1l
-Die sicherheitspolizeilichen Aufgaben der Gemeinden sind
+1l Die sicherheitspolizeilichen Aufgaben der Gemeinden sind
 a)
 die lokale polizeiliche Anlaufstelle für die Bevölkerung,
 b)
@@ -46,72 +41,54 @@ e)
 die Kontrolle von verdächtigen Personen auf dem Gemeindegebiet,
 f)
 der Vollzug des kommunalen Polizeireglements,
-g)
-die Konfliktschlichtung und Intervention bei Streitigkeiten und die
-Intervention im Bereich der häuslichen Gewalt,
+g) * die Konfliktschlichtung und Intervention bei Streitigkeiten und die Intervention
+im Bereich der häuslichen Gewalt einschliesslich der Entgegennahme von Erklärungen der betroffenen Personen bei Vorliegen eines Antragsdelikts,
 h)
 die Sicherstellung von Waffen zu Handen des Polizeikommandos,
 i)
-der Sicherheitsdienst in den lokalen und regionalen öffentlichen
-Transportmitteln im Zuständigkeitsbereich,
+der Sicherheitsdienst in den lokalen und regionalen öffentlichen Transportmitteln im Zuständigkeitsbereich,
 k)
 die Alarmeinsätze,
+l)
+die dauernde Einsatzbereitschaft oder der Pikettdienst.
+2…*
 1)
 
 SAR 531.200
 
-AGS 2006 S. 101
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 531.210
-l)
-die dauernde Einsatzbereitschaft oder der Pikettdienst.
-2
-Die Zuständigkeit umfasst auch die Bearbeitung der im Rahmen der
-Wahrnehmung der sicherheitspolizeilichen Aufgaben festgestellten Übertretungen.
 § 3
 b) Verkehrspolizeiliche Aufgaben
-Die verkehrspolizeilichen Aufgaben der Gemeinden sind
+1 Die verkehrspolizeilichen Aufgaben der Gemeinden sind
 a)
-die Überwachung und Kontrolle des ruhenden Strassenverkehrs auf dem
-Gemeindegebiet,
+die Überwachung und Kontrolle des ruhenden Strassenverkehrs auf dem Gemeindegebiet,
 b)
-die Überwachung und Kontrolle des fliessenden Strassenverkehrs auf dem
-Gemeindegebiet (ausgenommen Kantonsstrassen ausserorts),
+die Überwachung und Kontrolle des fliessenden Strassenverkehrs auf dem Gemeindegebiet (ausgenommen Kantonsstrassen ausserorts),
 c)
 die Verkehrsregelung im Allgemeinen, bei besonderen Anlässen und soweit
 notwendig bei Unfällen,
 d)
-die Instruktion der Feuerwehr und des Zivilschutzes in Belangen des
-Verkehrsdienstes,
+die Instruktion der Feuerwehr und des Zivilschutzes in Belangen des Verkehrsdienstes,
 e)
-die Bearbeitung von Verkehrsanordnungen, Strassensignalisationen und
-Markierungen auf Gemeindestrassen,
+die Bearbeitung von Verkehrsanordnungen, Strassensignalisationen und Markierungen auf Gemeindestrassen,
 f)
-die Bearbeitung von Verkehrsanordnungen, Strassensignalisationen und
-Markierungen auf National- und Kantonsstrassen in Zusammenarbeit mit den
-zuständigen kantonalen Behörden,
+die Bearbeitung von Verkehrsanordnungen, Strassensignalisationen und Markierungen auf National- und Kantonsstrassen in Zusammenarbeit mit den zuständigen kantonalen Behörden,
 g)
 die Verkehrserziehung in den Kindergärten und Schulen,
 h)
-die Verkehrssicherheitsaktionen in Zusammenarbeit mit der Beratungsstelle
-für Unfallverhütung (bfu), dem Schweizerischen Verkehrssicherheitsrat und
-dem kantonalen Polizeikommando,
+die Verkehrssicherheitsaktionen in Zusammenarbeit mit der Beratungsstelle für
+Unfallverhütung (bfu), dem Schweizerischen Verkehrssicherheitsrat und dem
+kantonalen Polizeikommando,
 i)
-der Einzug von Kontrollschildern sowie von Fahrzeug-, Führer- und
-Lernfahrausweisen zu Handen des Strassenverkehrsamts.
-2
-Die Zuständigkeit umfasst auch die Bearbeitung der im Rahmen der
-Wahrnehmung der verkehrspolizeilichen Aufgaben festgestellten Übertretungen im
-Allgemeinen, der Übertretungen sowie Vergehen im Bereich des
-Strassenverkehrsrechts sowie der Diebstähle und Sachbeschädigungen von
-Fahrrädern sowie Motorfahrrädern.
-1
-
+der Einzug von Kontrollschildern sowie von Fahrzeug-, Führer- und Lernfahrausweisen zu Handen des Strassenverkehrsamts.
+2…*
 § 4
 c) Verwaltungspolizeiliche Aufgaben
-Die verwaltungspolizeilichen Aufgaben der Gemeinden sind
+1 Die verwaltungspolizeilichen Aufgaben der Gemeinden sind
 a)
 die Kontrolle
 1.
@@ -132,12 +109,6 @@ der Flur-, Forst- und Jagdpolizei,
 der Tierhaltung,
 9.
 des Pflanzenschutzes,
-
-1
-
-2
-
-531.210
 10. des Hundegesetzes,
 11. des Fischereiwesens,
 12. der Abfallbeseitigung,
@@ -145,69 +116,156 @@ des Pflanzenschutzes,
 14. der gesundheits- und seuchenpolizeilichen Vorschriften,
 b)
 die Entgegennahme von Fundsachen,
-c)
-die Zuführung auf das Betreibungsamt,
+c) * die Zuführung auf das zuständige Betreibungs- beziehungsweise Konkursamt
+auf dem Gebiet des Kantons Aargau,
 d)
 die Zustellung von Verfügungen und Urkunden,
+2
+
+531.210
 e)
-die Erledigung von Rechtshilfeersuchen im eigenen Zuständigkeitsbereich,
 f)
+
+die Erledigung von Rechtshilfeersuchen im eigenen Zuständigkeitsbereich,
 die Kontrolle der Arbeits- und Aufenthaltsbewilligungen von Ausländerinnen
 und Ausländern inklusive Logiskontrolle,
 g)
 die Überführung von Personen in Anstalten,
-h)
-die Haus- und Mietausweisungen.
-2
-Die Zuständigkeit umfasst auch die Bearbeitung der im Rahmen der
-Wahrnehmung der verwaltungspolizeilichen Aufgaben festgestellten Übertretungen.
-§ 5
-3. Einkauf bei der Kantonspolizei
-Die Aufgaben gemäss den §§ 2 Abs. 1 lit. c–l, 3 Abs. 1 und 4 Abs. 1 lit. c–h
-können als Gesamtpaket bei der Kantonspolizei eingekauft werden.
-
-1
-
-§ 6
-4. Übertragbare Aufgaben der Kriminalpolizei
-Die Kantonspolizei kann gemäss § 4 Abs. 3 des Polizeigesetzes (PolG) 1) folgende
-kriminalpolizeilichen Aufgaben auf die Polizeikräfte der Gemeinden übertragen:
+h) * die Haus- und Mietausweisungen,
+i) * die Zuführung von angehaltenen Personen an die ausschreibende Behörde oder
+Institution auf dem Gebiet des Kantons Aargau.
+2…*
+§ 4a * d) Bearbeitung von Widerhandlungen gegen Strafbestimmungen
+1 Die Regionalpolizeien bearbeiten die folgenden Widerhandlungen gegen Bestimmungen des Strafrechts, wenn sie diese im Rahmen der Wahrnehmung ihrer Aufgaben
+gemäss den §§ 2–4 feststellen:
 a)
-Ermittlungen bei Diebstählen bis zu einem Deliktsbetrag von maximal
-Fr. 5'000.–, unter Ausschluss der Entreiss-, Einschleich- und
-Einbruchdiebstähle,
+Übertretungen,
 b)
-Ermittlungen bei Sachbeschädigungen bis zu einem Deliktsbetrag von
-maximal Fr. 5'000.–,
+die folgenden Vergehen:
+1.
+Erschleichen einer Leistung gemäss Art. 150 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 2),
+2.
+Beschimpfung gemäss Art. 177 StGB,
+3.
+Hausfriedensbruch gemäss Art. 186 StGB,
+4.
+Gewalt und Drohung gegen Behörden und Beamte gemäss Art. 285
+StGB,
+5.
+Hinderung einer Amtshandlung gemäss Art. 286 StGB,
+6
+Ungehorsam gegen amtliche Verfügungen gemäss Art. 292 StGB,
+7.
+Ungehorsam des Schuldners im Betreibungs- und Konkursverfahren gemäss Art. 323 StGB,
+8.
+geringfügiger Besitz von Betäubungsmitteln,
+9.
+Vergehen und Übertretungen gemäss Art. 33 des Bundesgesetzes über
+Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom
+20. Juni 1997 3), soweit keine Feuerwaffen betroffen sind,
 c)
-Ermittlungen bei geringfügigem Besitz von Betäubungsmitteln zu
-Eigenkonsum und bei Konsum von Betäubungsmitteln.
+Vergehen im Bereich des Strassenverkehrsrechts.
 
-1
-
-§ 7
-5. Aufhebung bisherigen Rechts
-Mit dem Inkrafttreten dieses Dekrets wird das Dekret über die Organisation der
-Kantonspolizei vom 2. Juni 1976 2) aufgehoben.
-
-1
-
-1)
 2)
+3)
 
-SAR 531.200
-AGS Bd. 9 S. 304; 2001 S. 106
+SR 311.0
+SR 514.54
 
 3
 
 531.210
+§ 4b * e) Bearbeitung von Widerhandlungen gegen weitere Strafbestimmungen
+mit lokalem Bezug
+1 Die Regionalpolizeien bearbeiten die folgenden Widerhandlungen gegen Strafbestimmungen mit lokalem Bezug:
+a)
+widerrechtliches Verbrennen von Abfällen ausserhalb von Anlagen gemäss
+Art. 61 Abs. 1 lit. f in Verbindung mit Art. 30c Abs. 2 des Bundesgesetzes über
+den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983 4),
+b)
+Vergehen und Übertretungen gemäss Art. 68 Abs. 1 lit. a und Abs. 2 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungsund Zivilschutzgesetz, BZG) vom 4. Oktober 2002 5),
+c)
+Vergehen und Übertretungen gemäss den Art. 87 und 88 des Bundesgesetzes
+über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember
+1946 6) mit Ausnahme derjenigen Tatbestände, die nur Organe oder Funktionärinnen und Funktionäre, Revisorinnen und Revisoren oder deren Hilfspersonen
+begehen können,
+d)
+Vergehen und Übertretungen gemäss den Art. 105 und 106 des Bundesgesetzes
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. Juni 1982 7) mit Ausnahme derjenigen Tatbestände, die nur Angestellte einer Arbeitslosenkasse
+oder kantonalen Vollzugsstelle beziehungsweise Trägerorganisationen einer
+Verbandskasse begehen können,
+e)
+Verstösse gegen die Meldepflichten gemäss Art. 91 Abs. 1 in Verbindung mit
+den Art. 30 ff. der eidgenössischen Zivilstandsverordnung (ZStV) vom 28. April 2004 8),
+f)
+Benützung eines Fahrzeugs ohne gültigen Fahrausweis oder andere Berechtigung gemäss Art. 57 Abs. 2 lit. b des Bundesgesetzes über die Personenbeförderung (Personenbeförderungsgesetz, PBG) vom 20. März 2009 9),
+g)
+Verletzungen der Mitwirkungspflichten bei der Dokumentenbeschaffung gemäss Art. 120 Abs. 1 lit. e des Bundesgesetzes über die Ausländerinnen und
+Ausländer (Ausländergesetz, AuG) vom 16. Dezember 2005 10),
+h)
+Verstösse gegen richterliche Verbote im ruhenden Verkehr gemäss den
+Art. 258 ff. der Schweizerischen Zivilprozessordnung (Zivilprozessordnung,
+ZPO) vom 19. Dezember 2008 11),
+i)
+Nichtgenügen der Meldepflicht im Zusammenhang mit Parkiermanövern gemäss Art. 51 in Verbindung mit Art. 90 des Strassenverkehrsgesetzes (SVG)
+vom 19. Dezember 1985 12),
+4)
+
+SR 814.01
+SR 520.1
+6)
+SR 831.10
+7)
+SR 837.0
+8)
+SR 211.112.2
+9)
+SR 745.1
+10)
+SR 142.20
+11)
+SR 272
+12)
+SR 741.01
+5)
+
+4
+
+531.210
+k)
+l)
+
+m)
+
+Diebstähle und Sachbeschädigungen von Fahrrädern sowie Motorfahrrädern
+gemäss den Art. 139 und 144 StGB,
+unrechtmässiges Erwirken von Leistungen gemäss § 59 Abs. 1 des Gesetzes
+über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und
+Präventionsgesetz, SPG) vom 6. März 2001 13),
+Übertretungen gemäss den §§ 36a und 37 des Schulgesetzes vom 17. März
+1981 14).
+
+§ 5
+3. Einkauf bei der Kantonspolizei
+1 Die Aufgaben gemäss den §§ 2 Abs. 1 lit. c–l, 3 Abs. 1 und 4 Abs. 1 lit. c–i können
+als Gesamtpaket bei der Kantonspolizei eingekauft werden. *
+§ 6
+4. Übertragbare Aufgaben der Kriminalpolizei
+1 Die Kantonspolizei kann gemäss § 4 Abs. 3 des Polizeigesetzes (PolG) 15) folgende
+kriminalpolizeilichen Aufgaben den Polizeikräften der Gemeinden übertragen: *
+a)
+Ermittlungen bei Diebstählen bis zu einem Deliktsbetrag von maximal
+Fr. 5'000.–, unter Ausschluss der Entreiss-, Einschleich- und Einbruchdiebstähle,
+b) * …
+c) * …
+d) * Ermittlungen bei Vergehen.
+§ 7
+5. Aufhebung bisherigen Rechts
+1 Mit dem Inkrafttreten dieses Dekrets wird das Dekret über die Organisation der Kantonspolizei vom 2. Juni 1976 16) aufgehoben.
 § 8
 6. Publikation und Inkrafttreten
-1
-Dieses Dekret wird vom Regierungsrat auf den Zeitpunkt des Inkrafttretens des
-Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG)
-vom 6. Dezember 2005 1) in Kraft gesetzt. Es ist in der Gesetzessammlung zu
-publizieren.
+1 Dieses Dekret wird vom Regierungsrat auf den Zeitpunkt des Inkrafttretens des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom
+6. Dezember 2005 17) in Kraft gesetzt. Es ist in der Gesetzessammlung zu publizieren.
 
 Aarau, 6. Dezember 2005
 
@@ -216,12 +274,203 @@ EICHENBERGER
 Protokollführer
 SCHMID
 
-Inkrafttreten: 1. Januar 2007 2)
+13)
 
-1)
-2)
-
-4
-
+SAR 851.200
+SAR 401.100
+15)
+SAR 531.200
+16)
+AGS Bd. 9 S. 304; 2001 S. 106
+17)
 AGS 2006 S. 77 (SAR 531.200)
+14)
+
+5
+
+531.210
+Inkrafttreten: 1. Januar 2007 18)
+
+18)
+
+6
+
 RRB vom 3. Mai 2006
+
+531.210
+Änderungstabelle - Nach Beschluss
+Beschluss
+06.12.2005
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+
+Inkrafttreten
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Element
+Erlass
+§ 2 Abs. 1l, lit. g)
+§ 2 Abs. 2
+§ 3 Abs. 2
+§ 4 Abs. 1, lit. c)
+§ 4 Abs. 1, lit. h)
+§ 4 Abs. 1, lit. i)
+§ 4 Abs. 2
+§ 4a
+§ 4b
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1, lit. b)
+§ 6 Abs. 1, lit. c)
+§ 6 Abs. 1, lit. d)
+
+Änderung
+Erstfassung
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+
+AGS Fundstelle
+2006 S. 101
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+
+7
+
+531.210
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 2 Abs. 1l, lit. g)
+§ 2 Abs. 2
+§ 3 Abs. 2
+§ 4 Abs. 1, lit. c)
+§ 4 Abs. 1, lit. h)
+§ 4 Abs. 1, lit. i)
+§ 4 Abs. 2
+§ 4a
+§ 4b
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1, lit. b)
+§ 6 Abs. 1, lit. c)
+§ 6 Abs. 1, lit. d)
+
+8
+
+Beschluss
+06.12.2005
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+25.08.2015
+
+Inkrafttreten
+01.01.2007
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Änderung
+Erstfassung
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+
+AGS Fundstelle
+2006 S. 101
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
+2015/6-13
