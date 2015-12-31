@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/31/1"
 title: "Gesetz über die Glarner Kantonalbank"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/31/1/versions/1218/show_as_json"
+version: "2016-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/31/1/versions/1783/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7179"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Glarner Kantonalbank
 
 (Kantonalbankgesetz)
 
-Vom 04.05.2003 (Stand 01.01.2010)
+Vom 04.05.2003 (Stand 01.01.2016)
 
 (Erlassen von der Landsgemeinde am 4. Mai 2003)
 
@@ -61,9 +61,9 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 ###### Art. 5 Staatsgarantie
 
-<sup>1</sup> Der Kanton Glarus haftet für alle Verbindlichkeiten der Bank, soweit deren eigene Mittel nicht ausreichen. Die Bank leistet dem Kanton für die Staatsgarantie eine jährliche Abgeltung.
+<sup>1</sup> Der Kanton Glarus haftet für alle Verbindlichkeiten der Bank, soweit deren eigene Mittel nicht ausreichen und die Bank nicht in der Lage ist, ihren fälligen Verbindlichkeiten nachzukommen. Die Bank leistet dem Kanton für die Staatsgarantie eine jährliche Abgeltung. \*
 
-<sup>2</sup> Keine Staatsgarantie besteht für das Partizipationskapital und für nachrangige Verbindlichkeiten.
+<sup>2</sup> Keine Staatsgarantie besteht für das Aktienkapital, für ein allfälliges Partizipationskapital und für nachrangige Verbindlichkeiten. \*
 
 <sup>3</sup> Die Entschädigung bemisst sich nach dem Haftungsrisiko und der Höhe des Kostenvorteils, welcher der Bank bei der bonitätsabhängigen Fremdmittelbeschaffung durch die Staatsgarantie entsteht. Der Regierungsrat erlässt die Detailbestimmungen in einer Verordnung. \*
 
@@ -79,19 +79,19 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 ###### Art. 7 \* Eigenmittel
 
-<sup>1</sup> Eigenmittel der Bank sind das Aktien- und Partizipationskapital sowie die Reserven. Die Bank kann sich weitere Eigenmittel durch Aufnahme nachrangiger Verbindlichkeiten gemäss den Bestimmungen des Bundesgesetzes über die Banken und Sparkassen beschaffen.
+<sup>1</sup> Eigenmittel der Bank sind das Aktienkapital, ein allfälliges Partizipationskapital sowie die Reserven. Die Bank kann sich weitere Eigenmittel durch die Erhöhung des Aktienkapitals, die Schaffung bzw. Erhöhung von Partizipationskapital oder durch Aufnahme nachrangiger Verbindlichkeiten gemäss der Verordnung über die Eigenmittel und Risikoverteilung für Banken und Effektenhändler (Eigenmittelverordnung) beschaffen. Artikel 8 Absatz 3 bleibt vorbehalten. \*
 
 <sup>2</sup> Die Bank verfügt über eine gesunde Eigenmittelausstattung, welche die Grundlage für weitere Wertschöpfungen bildet und zur Risikoreduktion sowie zur Wahrung der strategischen Handlungsfähigkeit beiträgt.
 
-<sup>3</sup> Die Bank verfügt über einen Eigenmitteldeckungsgrad von mindestens 165 Prozent der regulatorisch benötigten Eigenmittel.
+<sup>3</sup> Die Bank verfügt über einen Eigenmitteldeckungsgrad von mindestens 165 Prozent der Mindesteigenmittel gemäss Eigenmittelverordnung. \*
 
-###### Art. 8 \* Dotationskapital
+###### Art. 8 \* Aktienkapital und Mehrheitsbeteiligung des Kantons \*
 
-<sup>1</sup> Das Aktienkapital der Bank beträgt derzeit 80 Millionen Franken und ist eingeteilt in 8 Millionen Inhaberaktien und/oder Namenaktien zu je 10 Franken Nennwert. Das Aktienkapital ist voll einbezahlt.
+<sup>1</sup> Das Aktienkapital der Bank ist eingeteilt in Namenaktien zu je 10 Franken Nennwert. Das Aktienkapital ist voll einbezahlt. \*
 
-<sup>2</sup> Das Aktienkapital der Bank kann durch Beschluss der Generalversammlung herabgesetzt oder in Form ordentlicher, genehmigter oder bedingter Kapitalerhöhung erhöht werden. Die entsprechenden Beschlüsse bedürfen der Genehmigung des Landrates.
+<sup>2</sup> Erhöhung und Herabsetzung des Aktienkapitals richten sich nach den Bestimmungen des Schweizerischen Obligationenrechts. Absatz 3 bleibt vorbehalten. \*
 
-<sup>3</sup> Die Mehrheit des Aktienkapitals befindet sich im Eigentum des Kantons. Der Regierungsrat kann das Risiko tragende Kapital streuen, indem er diejenigen Aktien der Bank veräussert, die für die Mehrheitsbeteiligung nicht notwendig sind.
+<sup>3</sup> Der Kanton ist Aktionär der Bank. Er hält stets wenigstens die Mehrheit des Aktienkapitals und der Aktienstimmen. \*
 
 ###### Art. 9 \* Partizipationskapital
 
@@ -120,17 +120,18 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 ## 3.1. Generalversammlung \*
 
-###### Art. 12a \*
+###### Art. 12a \* Generalversammlung \*
 
 <sup>1</sup> Die Generalversammlung nimmt die folgenden unübertragbaren Befugnisse wahr:
 
 - a. die Festsetzung und Änderung der Statuten;
-- b. die Wahl und Abberufung der Mitglieder des Verwaltungsrates, einschliesslich der Vertretung des Regierungsrates, des Verwaltungsratspräsidenten und der externen Revisionsstelle;
-- c. die Genehmigung des Reglements betreffend die Grundsätze und Bandbreiten zur Festlegung der Entschädigung des Verwaltungsrates und der mit der Geschäftsführung betrauten Personen;
-- d. die Genehmigung des Jahresberichts;
+- b. \* die Wahl und Abberufung der Mitglieder des Verwaltungsrates, einschliesslich der Vertretung des Regierungsrates, des Verwaltungsratspräsidenten und der aktienrechtlichen Revisionsstelle;
+- c. \* die Genehmigung des Reglements betreffend die Grundsätze und Bandbreiten zur Festlegung der Entschädigung des Verwaltungsrates und der Geschäftsleitung;
+- d. \* die Genehmigung des Geschäftsberichts;
 - e. die Genehmigung der Jahresrechnung sowie die Beschlussfassung über die Verwendung des Bilanzgewinnes, insbesondere die Festsetzung der Dividende;
-- f. die Entlastung der Mitglieder des Verwaltungsrates, der Geschäftsführung und der Revisionsstelle;
-- g. die Beschlussfassung über die Gegenstände, die der Generalversammlung durch das Gesetz oder die Statuten vorbehalten sind.
+- f. \* die Entlastung der Mitglieder des Verwaltungsrates, der Geschäftsleitung und der Revisionsstelle;
+- g. \* die Genehmigung des Gesamtbetrages der Vergütungen an die Mitglieder des Verwaltungsrates für das abgeschlossene Geschäftsjahr;
+- h. \* die Beschlussfassung über die Gegenstände, die der Generalversammlung durch das Gesetz oder die Statuten vorbehalten sind.
 
 ## 3.2. Verwaltungsrat \*
 
@@ -146,7 +147,7 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 ###### Art. 14 \* Vertretung des Regierungsrates und des Landrates, Unvereinbarkeiten und Verwandtenausschluss
 
-<sup>1</sup> Personen, die gleichzeitig für andere dem Bundesgesetz über die Banken und Sparkassen oder dem Bundesgesetz über die Börsen und den Effektenhandel unterstellte Unternehmen oder Finanzinstitute als Arbeitnehmer, Revisoren oder in Organstellung tätig sind, können nicht im Verwaltungsrat Einsitz nehmen. Dasselbe gilt für Mitglieder einer Steuerbehörde oder des Verwaltungsgerichts. Diese Regelung kommt nicht zur Anwendung für allfällige Minderheitsaktionäre.
+<sup>1</sup> … \*
 
 <sup>2</sup> Der Regierungsrat muss im Verwaltungsrat vertreten sein. Die Vertretung des Regierungsrates und allfällige Verwaltungsratsmitglieder aus dem Landrat dürfen zusammen nicht über die Mehrheit im Verwaltungsrat verfügen.
 
@@ -154,38 +155,38 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 ###### Art. 15 \* Pflichten und Befugnisse des Verwaltungsrates
 
-<sup>1</sup> Dem Verwaltungsrat steht die nicht delegierbare Oberleitung der Bank sowie die oberste Aufsicht und Kontrolle der Geschäftsführung zu. In diesem Rahmen hat er insbesondere folgende unübertragbare und unentziehbare Aufgaben:
+<sup>1</sup> Dem Verwaltungsrat steht die nicht delegierbare Oberleitung der Bank sowie die oberste Aufsicht und Kontrolle der Geschäftsleitung zu. In diesem Rahmen hat er insbesondere folgende unübertragbare und unentziehbare Aufgaben: \*
 
 - a. Erlass des für die Bank erforderlichen Geschäfts- und Organisationsreglements und Erteilung der dafür nötigen Weisungen;
 - b. Beschlussfassung über die Strategie der Bank im Rahmen dieses Gesetzes, über die Risikopolitik und über andere gemäss Geschäfts- und Organisationsreglement dem Verwaltungsrat vorbehaltene Gegenstände;
-- c. Ernennung und Abberufung der mit der Geschäftsführung und Vertretung betrauten Personen;
+- c. \* Ernennung und Abberufung der Mitglieder der Geschäftsleitung;
 - d. Verantwortung für die Einrichtung und Aufrechterhaltung einer den Erfordernissen der Bank und den gesetzlichen Bestimmungen genügenden Rechnungslegung und Finanzplanung sowie für ein den gesetzlichen Anforderungen genügendes Risikomanagement, internes Kontrollsystem (IKS) und internes sowie externes Revisionswesen;
-- e. Ernennung und Abberufung der banken- und börsengesetzlichen Revisionsstelle und Behandlung ihrer Berichte;
-- f. Ernennung und Abberufung des Leiters des Inspektorates;
-- g. Überwachung der mit der Geschäftsführung und Vertretung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, Reglemente und Weisungen;
+- e. \* Ernennung und Abberufung der aufsichtsrechtlichen Prüfgesellschaft und Behandlung ihrer Berichte;
+- f. \* Ernennung und Abberufung des Leiters der internen Revision;
+- g. \* Überwachung der Geschäfsleitung, namentlich im Hinblick auf die Befolgung der Gesetze, Statuten, Reglemente und Weisungen;
 - h. Erstellung des Geschäftsberichtes.
 
 <sup>2</sup> Dem Verwaltungsrat fallen überdies alle Aufgaben zu, die nicht nach Gesetz, Statuten oder Reglement einem anderen Organ der Bank übertragen sind.
 
-<sup>3</sup> Der Verwaltungsrat sorgt auch zwischen den Generalversammlungen für den laufenden Kontakt und den offenen Informationsaustausch mit dem Regierungsrat sowie mit den übrigen Aktionären.
+<sup>3</sup> … \*
 
 ###### Art. 16 Delegation von Pflichten und Befugnissen
 
 <sup>1</sup> Der Verwaltungsrat ist ermächtigt, Ausschüsse zu bilden und delegierbare Rechte und Pflichten nach Massgabe eines Organisationsreglementes ganz oder zum Teil an diese, an einzelne Mitglieder oder an Dritte zu übertragen. \*
 
-<sup>2</sup> Die Geschäftsführung wird durch das Organ der Geschäftsführung wahrgenommen.
+<sup>2</sup> Der Verwaltungsrat überträgt die Geschäftsführung unter Vorbehalt von Artikel 15 nach Massgabe des Geschäfts- und Organisationsreglements an die Geschäftsleitung. \*
 
 ###### Art. 17 \* Entschädigung
 
-<sup>1</sup> Die Mitglieder des Verwaltungsrates und die mit der Geschäftsführung betrauten Personen haben Anspruch auf eine angemessene, vom Verwaltungsrat festzusetzende Entschädigung und auf Ersatz der Auslagen.
+<sup>1</sup> Die Mitglieder des Verwaltungsrates und der Geschäftsleitung haben Anspruch auf eine angemessene Entschädigung und auf Ersatz der Auslagen. \*
 
 <sup>2</sup> Der Verwaltungsrat bestimmt die Grundsätze und Bandbreiten zur Festlegung dieser Entschädigungen in einem Reglement, welches von der Generalversammlung zu genehmigen ist.
 
-<sup>3</sup> Der Gesamtbetrag der Vergütungen an Mitglieder des Verwaltungsrates für das abgeschlossene Geschäftsjahr ist von der Generalversammlung jährlich zu genehmigen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Vergütungen des Verwaltungsrates sind sowohl als Gesamtdarstellung als auch individuell für jedes einzelne Verwaltungsratsmitglied unter Nennung des Namens und der Funktion des betreffenden Mitgliedes im Geschäftsbericht offen zu legen. Bei der Geschäftsführung müssen deren Gesamtvergütung und die höchste Einzelvergütung unter Nennung des Namens und der Funktion des betreffenden Mitglieds offen gelegt werden.
+<sup>4</sup> Die Vergütungen des Verwaltungsrates sind sowohl als Gesamtdarstellung als auch individuell für jedes einzelne Verwaltungsratsmitglied unter Nennung des Namens und der Funktion des betreffenden Mitgliedes im Geschäftsbericht offen zu legen. Bei der Geschäftsleitung müssen deren Gesamtvergütung und die höchste Einzelvergütung unter Nennung des Namens und der Funktion des betreffenden Mitgliedes offen gelegt werden. \*
 
-<sup>5</sup> Alle Darlehen und Kredite, die den Mitgliedern des Verwaltungsrates und der Geschäftsleitung gewährt wurden und noch ausstehen, sind im Geschäftsbericht je im Gesamtbetrag auszuweisen.
+<sup>5</sup> Alle Darlehen und Kredite, die den Mitgliedern des Verwaltungsrates und der Geschäftsleitung gewährt wurden und noch ausstehen, sind im Geschäftsbericht je im Gesamtbetrag auszuweisen. \*
 
 ## 3.3. Verwaltungsratspräsident \*
 
@@ -193,9 +194,9 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 <sup>1</sup> Der Verwaltungsratspräsident leitet die ihm zugehenden Informationen an den Verwaltungsrat weiter. Er leitet die Sitzungen des Verwaltungsrates.
 
-<sup>2</sup> Er vertritt die Bank im Rahmen der Kompetenzen des Verwaltungsrates nach aussen, insbesondere auch gegenüber dem Regierungsrat und Landrat.
+<sup>2</sup> Er vertritt die Bank im Rahmen der Kompetenzen des Verwaltungsrates nach aussen, insbesondere auch gegenüber den Aktionären sowie unter Vorbehalt gesetzlicher oder regulatorischer Vorschriften gegenüber dem Regierungsrat und dem Landrat. \*
 
-<sup>3</sup> Der Verwaltungsrat regelt die Aufgaben und Befugnisse des Verwaltungsratspräsidenten im Organisationsreglement.
+<sup>3</sup> Der Verwaltungsrat regelt die Aufgaben und Befugnisse des Verwaltungsratspräsidenten im Geschäfts- und Organisationsreglement. \*
 
 <sup>4</sup> Der Verwaltungsratspräsident darf nicht gleichzeitig dem Regierungsrat oder Landrat angehören.
 
@@ -207,30 +208,30 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 <sup>2</sup> Der Verwaltungsrat regelt Zusammensetzung, Aufgaben, Befugnisse und Organisation der Geschäftsführung im Organisationsreglement.
 
-## 3.5. Revisionsstellen \*
+## 3.5. Revisionsstellen und interne Revision \*
 
-###### Art. 20 Externe Revisionsstelle
+###### Art. 20 Aktienrechtliche Revisionsstelle \*
 
-<sup>1</sup> Die Bank wird von einer unabhängigen Revisionsstelle nach Artikel 727 des Schweizerischen Obligationenrechts (OR) überprüft. Diese Aufgabe kann der bankengesetzlichen Revisionsstelle übertragen werden.
+<sup>1</sup> Die Generalversammlung wählt jeweils für die Dauer eines Jahres eine von der eidgenössischen Revisionsaufsichtsbehörde zugelassene Revisionsstelle nach Massgabe von Artikel 727 ff. OR. Diese Aufgabe kann der aufsichtsrechtlichen Prüfgesellschaft übertragen werden. \*
 
-<sup>2</sup> Die Aufgaben der externen Revisionsstelle richten sich nach dem Obligationenrecht.
+<sup>2</sup> … \*
 
-###### Art. 21 \* Banken- und börsengesetzliche Revisionsstelle
+###### Art. 21 \* Aufsichtsrechtliche Prüfgesellschaft \*
 
-<sup>1</sup> Als banken- und börsengesetzliche Revisionsstelle amtet eine von der Eidgenössischen Finanzmarktaufsicht anerkannte Revisionsgesellschaft.
+<sup>1</sup> Als aufsichtsrechtliche Prüfgesellschaft amtet eine von der zuständigen Aufsichtsbehörde zugelassene Revisionsgesellschaft. \*
 
-<sup>2</sup> Die Aufgaben der banken- und börsengesetzlichen Revisionsstelle richten sich nach den Bestimmungen des Bundesgesetzes über die Banken und Sparkassen.
+<sup>2</sup> Die Aufgaben der aufsichtsrechtlichen Prüfgesellschaft richten sich nach den für die aufsichtsrechtliche Prüfgesellschaft massgebenden gesetzlichen Vorschriften. \*
 
-###### Art. 22 \* Inspektorat
+###### Art. 22 \* Interne Revision \*
 
-<sup>1</sup> Das Inspektorat ist eine von der Geschäftsführung unabhängige interne Revisionsstelle, die dem Verwaltungsrat unmittelbar unterstellt und ihm gegenüber verantwortlich ist.
+<sup>1</sup> Die interne Revision ist eine von der Geschäftsleitung unabhängige Revisionsstelle, die dem Verwaltungsrat unmittelbar unterstellt und ihm gegenüber verantwortlich ist. \*
 
-<sup>2</sup> Das Inspektorat nimmt die ihm vom Verwaltungsrat übertragenen Überwachungsaufgaben wahr.
+<sup>2</sup> Die interne Revision nimmt die ihm vom Verwaltungsrat übertragenen Überwachungsaufgaben wahr. \*
 
-<sup>3</sup> Anstatt ein eigenes Inspektorat zu führen, kann der Verwaltungsrat:
+<sup>3</sup> Anstatt eine eigene interne Revisionsstelle zu führen, kann der Verwaltungsrat: \*
 
-- a. die entsprechenden Aufgaben dem Inspektorat einer anderen Kantonalbank, einer von der Eidgenössischen Finanzmarktaufsicht anerkannten Revisionsstelle oder einem unabhängigen, sachkundigen Dritten übertragen, oder
-- b. das Inspektorat der Bank mit demjenigen einer anderen Kantonalbank zusammenlegen.
+- a. \* die entsprechenden Aufgaben der internen Revision einer anderen Kantonalbank, einer von der eidgenössischen Revisionsaufsichtsbehörde zugelassenen Revisionsstelle oder einem unabhängigen, sachkundigen Dritten übertragen, oder
+- b. \* die interne Revision der Bank mit derjenigen einer anderen Kantonalbank zusammenlegen.
 
 # 4. Kantonale Behörden
 
@@ -240,13 +241,13 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 <sup>2</sup> Wahlen in den Verwaltungsrat, der Geschäftsbericht, die Jahresrechnung sowie die Beschlussfassung über die Verwendung des Bilanzgewinns sind dem Landrat zur Kenntnisnahme zu unterbreiten.
 
-<sup>3</sup> Der Landrat ist befugt, vom Verwaltungsrat jederzeit schriftlich Auskunft über die Angelegenheiten der Bank und von der Revisionsstelle über die Durchführung und das Ergebnis ihrer Prüfung zu verlangen. Der Verwaltungsrat muss innert 90 Tagen schriftlich Auskunft erteilen, soweit dadurch keine Geschäftsgeheimnisse oder andere vorrangige Interessen der Gesellschaft gefährdet werden. Die Verweigerung der Auskunft ist schriftlich zu begründen. Die erteilten Antworten sind an der nächsten Generalversammlung zur Einsicht aufzulegen oder umgehend elektronisch zu publizieren.
+<sup>3</sup> Der Landrat ist befugt, vom Verwaltungsrat jederzeit schriftlich Auskunft über die Angelegenheiten der Bank und von der Revisionsstelle über die Durchführung und das Ergebnis ihrer Prüfung zu verlangen. Der Verwaltungsrat muss innert 90 Tagen schriftlich Auskunft erteilen, unter Vorbehalt gesetzlicher und regulatorischer Vorschriften. Die Verweigerung der Auskunft ist schriftlich zu begründen. Die erteilten Antworten sind gleichzeitig den Aktionären mitzuteilen oder elektronisch zu publizieren. \*
 
 ###### Art. 23a \* Befugnisse des Regierungsrates
 
-<sup>1</sup> Der Regierungsrat überwacht die Einhaltung der Bestimmungen des Kantonalbankgesetzes durch die Bank. Die Aufsicht der Eidgenössischen Finanzmarktaufsicht über die Bank in Bezug auf die Einhaltung der bankengesetzlichen Vorschriften bleibt vorbehalten.
+<sup>1</sup> Der Regierungsrat überwacht die Einhaltung der Bestimmungen dieses Gesetzes durch die Bank. Die Aufsicht der Eidgenössischen Finanzmarktaufsicht über die Bank in Bezug auf die Einhaltung der aufsichtsrechtlichen Vorschriften bleibt vorbehalten. \*
 
-<sup>2</sup> Der Regierungsrat vertritt die Befugnisse des Kantons in der Generalversammlung der Bank.
+<sup>2</sup> Der Regierungsrat übt die dem Kanton zustehenden Aktionärsrechte aus, soweit keine abweichenden Vorschriften bestehen. \*
 
 # 5. Jahresrechnung, Gewinnverteilung, Reserven
 
@@ -258,12 +259,14 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 ###### Art. 25 \* Reservebildung und Gewinnverteilung
 
-<sup>1</sup> Von dem sich aus der Bilanz ergebenden Jahresgewinn, der nach Vornahme der im Bankwesen üblichen Abschreibungen und Rückstellungen verbleibt, werden:
+<sup>1</sup> Von dem sich aus der Bilanz ergebenden Jahresgewinn werden zugewiesen: \*
 
-- a. 10 Prozent der gesetzlichen Reserve im Sinne von Artikel 5 des Bundesgesetzes über die Banken und Sparkassen und
+- a. \* 10 Prozent den gesetzlichen Reserven;
 - b. 10 Prozent den Strukturreserven, welche zur Erfüllung des Leistungsauftrages dienen, und
-- c. mindestens 35 Prozent den offenen Reserven zugewiesen und
-- d. vom verbleibenden Teil eine Dividende auf das Aktienkapital sowie ein allfälliges Partizipationskapital ausgerichtet. Eine Dividende darf nur ausgerichtet werden, wenn die gesetzlichen Eigenmittelerfordernisse erfüllt sind.
+- c. \* mindestens 20 Prozent den offenen Reserven.
+- d. \* …
+
+<sup>2</sup> Vom verbleibenden Teil wird eine Dividende auf das Aktienkapital sowie ein allfälliges Partizipationskapital ausgerichtet. Eine Dividende darf nur ausgerichtet werden, wenn die gesetzlichen Eigenmittelerfordernisse erfüllt sind. \*
 
 # 6. Weitere Bestimmungen
 
@@ -279,7 +282,7 @@ Vom 04.05.2003 (Stand 01.01.2010)
 
 <sup>1</sup> Die zivilrechtliche Verantwortlichkeit der Bank richtet sich nach den Vorschriften des Zivilgesetzbuches und des Obligationenrechts.
 
-<sup>2</sup> Die Mitglieder des Verwaltungsrates und des Inspektorats haften der Bank für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflicht verursachen. Ansprüche aus dieser Haftung sind beim Verwaltungsgericht geltend zu machen. \*
+<sup>2</sup> Die Mitglieder des Verwaltungsrates und der internen Revision haften der Bank für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflicht verursachen. Ansprüche aus dieser Haftung sind beim Verwaltungsgericht geltend zu machen. \*
 
 <sup>3</sup> Die Angestellten der Bank haften dieser für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Die Haftung richtet sich nach Artikel 321e OR, soweit nicht die Anstellungsbedingungen, Reglemente oder Dienstordnungen etwas anderes bestimmen. Ansprüche aus dieser Haftung sind von der Bank beim Zivilgericht geltend zu machen.
 
@@ -359,6 +362,57 @@ SBE VIII/8 429
 | 03.05.2009 | 01.01.2010 | Art. 32 | totalrevidiert | SBE XI/3 201 |
 | 03.05.2009 | 01.01.2010 | Art. 33 | totalrevidiert | SBE XI/3 201 |
 | 03.05.2009 | 01.01.2010 | Art. 34 | eingefügt | SBE XI/3 201 |
+| 03.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 5 Abs. 2 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 7 Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 7 Abs. 3 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 8 | Sachüberschrift geänd. | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 8 Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 8 Abs. 2 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 8 Abs. 3 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 12a | Sachüberschrift geänd. | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 12a Abs. 1, b. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 12a Abs. 1, c. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 12a Abs. 1, d. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 12a Abs. 1, f. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 12a Abs. 1, g. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 12a Abs. 1, h. | eingefügt | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 14 Abs. 1 | aufgehoben | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 15 Abs. 1, c. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 15 Abs. 1, e. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 15 Abs. 1, f. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 15 Abs. 1, g. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 15 Abs. 3 | aufgehoben | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 16 Abs. 2 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 17 Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 17 Abs. 3 | aufgehoben | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 17 Abs. 4 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 17 Abs. 5 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 18 Abs. 2 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 18 Abs. 3 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Titel 3.5. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 20 | Sachüberschrift geänd. | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 20 Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 20 Abs. 2 | aufgehoben | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 21 | Sachüberschrift geänd. | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 21 Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 21 Abs. 2 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 22 | Sachüberschrift geänd. | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 22 Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 22 Abs. 2 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 22 Abs. 3 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 22 Abs. 3, a. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 22 Abs. 3, b. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 23 Abs. 3 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 23a Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 23a Abs. 2 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 25 Abs. 1 | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 25 Abs. 1, a. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 25 Abs. 1, c. | geändert | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 25 Abs. 1, d. | aufgehoben | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 25 Abs. 2 | eingefügt | SBE 2015 22 |
+| 03.05.2015 | 01.01.2016 | Art. 28 Abs. 2 | geändert | SBE 2015 22 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -371,33 +425,84 @@ SBE VIII/8 429
 | Art. 2 Abs. 3 | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/3 201 |
 | Art. 3 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Art. 4 Abs. 1a | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/3 201 |
+| Art. 5 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 5 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 5 Abs. 3 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
 | Art. 5a | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/3 201 |
 | Art. 7 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 7 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 7 Abs. 3 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 8 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 8 | 03.05.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 22 |
+| Art. 8 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 8 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 8 Abs. 3 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 9 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Art. 12 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Titel 3.1. | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
 | Art. 12a | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/3 201 |
+| Art. 12a | 03.05.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 22 |
+| Art. 12a Abs. 1, b. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 12a Abs. 1, c. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 12a Abs. 1, d. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 12a Abs. 1, f. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 12a Abs. 1, g. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 12a Abs. 1, h. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 22 |
 | Titel 3.2. | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/3 201 |
 | Art. 13 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Art. 14 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 14 Abs. 1 | 03.05.2015 | 01.01.2016 | aufgehoben | SBE 2015 22 |
 | Art. 15 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 15 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 15 Abs. 1, c. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 15 Abs. 1, e. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 15 Abs. 1, f. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 15 Abs. 1, g. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 15 Abs. 3 | 03.05.2015 | 01.01.2016 | aufgehoben | SBE 2015 22 |
 | Art. 16 Abs. 1 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
+| Art. 16 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 17 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 17 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 17 Abs. 3 | 03.05.2015 | 01.01.2016 | aufgehoben | SBE 2015 22 |
+| Art. 17 Abs. 4 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 17 Abs. 5 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Titel 3.3. | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
 | Art. 18 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 18 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 18 Abs. 3 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Titel 3.4. | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
 | Art. 19 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Titel 3.5. | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
+| Titel 3.5. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 20 | 03.05.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 22 |
+| Art. 20 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 20 Abs. 2 | 03.05.2015 | 01.01.2016 | aufgehoben | SBE 2015 22 |
 | Art. 21 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 21 | 03.05.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 22 |
+| Art. 21 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 21 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 22 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 22 | 03.05.2015 | 01.01.2016 | Sachüberschrift geänd. | SBE 2015 22 |
+| Art. 22 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 22 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 22 Abs. 3 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 22 Abs. 3, a. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 22 Abs. 3, b. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 23 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 23 Abs. 3 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 23a | 03.05.2009 | 01.01.2010 | eingefügt | SBE XI/3 201 |
+| Art. 23a Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 23a Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 25 | 02.05.2004 | 01.01.2004 | totalrevidiert | SBE IX/2 98 |
 | Art. 25 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
+| Art. 25 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 25 Abs. 1, a. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 25 Abs. 1, c. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
+| Art. 25 Abs. 1, d. | 03.05.2015 | 01.01.2016 | aufgehoben | SBE 2015 22 |
+| Art. 25 Abs. 2 | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 22 |
 | Art. 27 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Art. 28 Abs. 2 | 03.05.2009 | 01.01.2010 | geändert | SBE XI/3 201 |
+| Art. 28 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 22 |
 | Art. 30 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Art. 32 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
 | Art. 33 | 03.05.2009 | 01.01.2010 | totalrevidiert | SBE XI/3 201 |
