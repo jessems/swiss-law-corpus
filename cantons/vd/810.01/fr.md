@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "810.01"
 title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/111605/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/111624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20738"
 format: "pdf"
 ---
 
-Adopté le 05.12.1978, entrée en vigueur le 06.02.1979 - Etat au 01.01.2013 (en vigueur)
+Adopté le 05.12.1978, entrée en vigueur le 06.02.1979 - Etat au 01.01.2016 (en vigueur)
 
 LOI
 810.01
@@ -335,37 +335,33 @@ Chapitre II
 Autorités et commissions: compétences
 
 Art. 7
-Le Grand Conseil 5, 6, 7, 9, 12, 14, 15, 16
+Le Grand Conseil 5, 6, 7, 9, 12, 14, 15, 16, 18
 1
 Le Grand Conseil se prononce sur la planification et le financement du réseau des établissements sanitaires d'intérêt
 public :
 1.
+
 en accordant, par voie de décret, les crédits d'ouvrage ou la garantie de l'Etat pour
 les investissements des établissements sanitaires cantonaux et des établissements
 sanitaires constitués en institution de droit public, dans les limites prévues par les
 dispositions légales régissant ces établissements ;
-2.
-en déterminant chaque année, par voie de décret, le montant maximum des
+2. en déterminant chaque année, par voie de décret, le montant maximum des
 garanties que le Conseil d’Etat peut octroyer au nom de l’Etat pour les emprunts
 contractés par des établissements sanitaires privés reconnus d’intérêt public afin de
-financer leurs investissements, le total des engagements de l’Etat sous cette
-forme ne pouvant dépasser 650 millions de francs ;
+financer leurs investissements le total des engagements de l’Etat sous cette
+forme ne pouvant dépasser 850 millions de francs ;
 2bis. ...
-3.
-en accordant, par la voie du budget ordinaire, les moyens destinés à financer la
+3. en accordant, par la voie du budget ordinaire, les moyens destinés à financer la
 participation de l'Etat aux dépenses d'exploitation et d'investissement des
 établissements sanitaires d'intérêt public conformément à la présente loi et aux
 dispositions fédérales applicables, cette participation s'étendant au financement des
 prestations d'intérêt général des hôpitaux ;
-4.
-...
-5.
-...
-6.
-...
-7.
-en accordant les moyens destinés au financement de programmes particuliers.
+4. ...
+5. ...
+6. ...
+7. en accordant les moyens destinés au financement de programmes particuliers.
 2
+
 Les contrats de prestations passés avec les établissements sanitaires d’intérêt public ainsi que les plans stratégiques de
 développement sont présentés au Grand Conseil à l’appui des demandes de subventions.
 Art. 8
@@ -942,7 +938,7 @@ de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entré
 Entrée en vigueur : 06.02.1979.
 
 en vigueur
-Etat au 01.01.2013
+Etat au 01.01.2016
 
 Tableau des modifications ( LPFES )
 
@@ -1613,7 +1609,7 @@ historique
 
 Inconnue
 
-Modification
+Caduc
 
 Cet article n'a pas fait l'objet historique
 d'entrée en vigueur
@@ -1622,7 +1618,7 @@ d'entrée en vigueur
 
 Inconnue
 
-Introduction
+Caduc
 
 Cet article n'a pas fait l'objet historique
 d'entrée en vigueur
@@ -1631,7 +1627,7 @@ d'entrée en vigueur
 
 Inconnue
 
-Abrogation
+Caduc
 
 Cet article n'a pas fait l'objet historique
 d'entrée en vigueur
@@ -1640,7 +1636,7 @@ d'entrée en vigueur
 
 Inconnue
 
-Modification
+Caduc
 
 Cet article n'a pas fait l'objet historique
 d'entrée en vigueur
@@ -1649,7 +1645,7 @@ d'entrée en vigueur
 
 Inconnue
 
-Introduction
+Caduc
 
 Cet article n'a pas fait l'objet historique
 d'entrée en vigueur
@@ -1666,7 +1662,7 @@ historique
 
 2,3
 
-Introduction
+Modification
 
 historique
 
@@ -1866,7 +1862,7 @@ historique
 
 810.01-10
 
-le 07.12.2004
+caduc le 07.12.2004
 
 ev le 01.01.2004
 
@@ -1876,8 +1872,8 @@ ev le 01.01.2004
 
 (RA/FAO 2004 916)
 
-En raison du rejet en votation populaire de la loi du 7.12.2004 sur les établissements médico-sociaux reconnus d'intérêt public (810.31.0) le
-17.04.2005, cette modification est caduque.
+En raison du rejet en votation populaire de la loi du 7.12.2004 sur les établissements médico-sociaux reconnus d'intérêt public (810.31.0)
+le 17.04.2005, cette modification est caduque.
 Art.
 
 Alinéa(s)
@@ -1890,13 +1886,15 @@ Etat
 
 3
 
-30.11.0002
-
 Introduction
 
 Modification caduque
 
 historique
+
+ev le 01.07.2006
+
+(RA/FAO 01.07.2006)
 
 810.01-11
 
@@ -1904,10 +1902,6 @@ modif. en
 bloc le 21.03.2006
 
 (RA/FAO 21.04.2006)
-
-ev le 01.07.2006
-
-(RA/FAO 01.07.2006)
 
 EMPL :
 07.03.2006 pm 8432
@@ -2683,15 +2677,41 @@ En vigueur le
 Alinéa(s)
 2
 
+810.01-18
+
+modif. en
+bloc le 08.12.2015
+
 (RA/FAO 21.12.2012)
+
+ev le 01.01.2013
+
+Actes liés
 
 Etat
 Modification
 
-ev le 01.01.2013
+(RA/FAO 15.12.2015)
 
 (RA/FAO 12.02.2013)
+
+historique
+
+ev le 01.01.2016
+
+(RA/FAO 08.03.2016)
 Actes liés
+
+Art.
+7
+
+Alinéa(s)
+1 ch.2
+
+En vigueur le
+
+Etat
+Modification
 
 historique
 
