@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/1447/show_as_json"
+version: "2016-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/1594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gymnasium \*
 
 (Maturitätsschule und Fachmittelschule)
 
-Vom 13.05.2003 (Stand 01.01.2015)
+Vom 13.05.2003 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -95,39 +95,39 @@ beschliesst:
 
 <sup>1</sup> Der Kanton Basel-Landschaft bietet an den Maturitätsabteilungen nach den eidgenössischen und interkantonalen Bestimmungen folgende Maturitätsprofile an: \*
 
-- a. \* Anwendungen der Mathematik und Physik,
-- b. \* Biologie und Chemie,
-- c. \* Latein,
-- d. \* Italienisch,
-- e. \* Spanisch,
-- f. \* Wirtschaft und Recht,
-- g. \* Bildnerisches Gestalten,
-- h. \* Musik (an den Gymnasien in Liestal, Münchenstein, Muttenz und Oberwil),
-- i. \* Griechisch (am Gymnasium Liestal),
+- a. \* Anwendungen der Mathematik und Physik;
+- b. \* Biologie und Chemie;
+- c. \* Latein;
+- d. \* Italienisch;
+- e. \* Spanisch;
+- f. \* Wirtschaft und Recht;
+- g. \* Bildnerisches Gestalten;
+- h. \* Musik (an den Gymnasien in Liestal, Münchenstein, Muttenz und Oberwil);
+- i. \* Griechisch (am Gymnasium Liestal);
 - j. \* Russisch (am Gymnasium Münchenstein).
 
 <sup>2</sup> Das Angebot eines Maturitätsprofils wird an einem kantonalen Gymnasium geführt, sofern mindestens 4 Schülerinnen und Schüler für die Bildung eines Kurses der 1. Klasse zusammengefasst werden können. \*
 
 <sup>3</sup> Der Kanton Basel-Landschaft bietet an Fachmittelschulen folgende Berufsfelder an: \*
 
-- a. Pädagogik,
-- b. Gesundheit,
-- c. Soziales,
+- a. Pädagogik;
+- b. Gesundheit;
+- c. Soziales;
 - d. Kunst.
 
 ###### § 8a \* Anmeldung
 
-<sup>1</sup> Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium bzw. eine Fachmittelschule des Kantons Basel-Landschaft, Basel-Stadt, Aargau oder Solothurn an.
+<sup>1</sup> Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium bzw. eine Fachmittelschule des Kantons Basel-Landschaft an. \*
 
 <sup>2</sup> Mit der Anmeldung geben sie 2 Prioritäten betreffend Schulort oder Maturitätsprofil an.
 
-<sup>3</sup> Mindestens 1 Schulort muss innerhalb des Kantons Basel-Landschaft gewählt werden.
+<sup>3</sup> … \*
 
-<sup>4</sup> Es sind nur Maturitätsprofile wählbar, die im Kanton Basel-Landschaft angeboten werden.
+<sup>4</sup> … \*
 
 ###### § 9 Klassenbildung
 
-<sup>1</sup> Die Dienststelle Gymnasien koordiniert die Klassenbildung der Gymnasien in interkantonaler Absprache und genehmigt deren Klassenbildungspläne. \*
+<sup>1</sup> Die Dienststelle Gymnasien koordiniert die Klassenbildung der Gymnasien und genehmigt deren Klassenbildungspläne. \*
 
 <sup>2</sup> Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 2008[^2], des Vertrags vom 27. November 2001[^3] über das Regionale Gymnasium Laufental-Thierstein und des Vertrags vom 2. Juni 1998[^4] über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien. \*
 
@@ -152,10 +152,10 @@ beschliesst:
 
 <sup>1</sup> Bei der Bildung von Kursen der Maturitätsschule sind zu Beginn eines Kurses folgende Kursgrössen einzuhalten (( )\* gilt für das Regionale Gymnasium Laufen-Thierstein): \*
 
-- a. Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)\*, max. 12
-- b. Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden : min. 8 (6)\*, max. 24
-- c. Übrige Freifächer: min. 10 (8)\*
-- d. Ergänzungsfach- und Wahlkurse: Durchschnitt 12 (8)\*
+- a. Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)\*, max. 12;
+- b. Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden : min. 8 (6)\*, max. 24;
+- c. übrige Freifächer: min. 10 (8)\*;
+- d. Ergänzungsfach- und Wahlkurse: Durchschnitt 12 (8)\*.
 
 <sup>2</sup> Der Instrumentalunterricht im Maturitätsprofil «Musik» wird in der Regel im Einzelunterricht erteilt.
 
@@ -169,28 +169,28 @@ beschliesst:
 
 <sup>1</sup> Die folgenden Stammfächer werden im Halbklassen-Unterricht von maximal 12 Schülerinnen und Schülern unterrichtet:
 
-- a. Computeranwendungen,
-- b. Biologie-Praktikum,
-- c. Chemie-Praktikum,
+- a. Computeranwendungen;
+- b. Biologie-Praktikum;
+- c. Chemie-Praktikum;
 - d. Physik-Praktikum.
 
 <sup>2</sup> ... \*
 
 <sup>3</sup> Bei den Berufsfeldfächern und den Berufsfeld-Ergänzungskursen sind folgende Zahlen einzuhalten:
 
-- a. Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden.
-- b. Die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen, die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24 Schülerinnen und Schüler.
-- c. \* Gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden. Die Berufsfeld-Ergänzungskurse Werken, Pädagogik / Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt.
-- d. Folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
+- a. Ein Berufsfeld wird geführt, wenn sich pro Schule mindestens 6 Schülerinnen und Schüler anmelden;
+- b. die Klassengrösse in Berufsfeld-Fächern und Berufsfeld-Ergänzungskursen, die nicht im Halbklassen-Unterricht geführt werden, beträgt maximal 24 Schülerinnen und Schüler;
+- c. \* gleiche Berufsfeldfächer verschiedener Berufsfelder können zusammengelegt werden; die Berufsfeld-Ergänzungskurse Werken, Pädagogik / Psychologie werden nach Möglichkeit mit den Berufsfeld-Fächern zusammengelegt;
+- d. folgende Berufsfeld-Fächer und Berufsfeld-Ergänzungskurse werden im Halbklassen-Unterricht mit maximal 12 Schülerinnen und Schülern geführt:
   -  Werken (Berufsfeld Pädagogik, Soziales, Kunst),
   -  Chemie-Praktikum (Berufsfeld Gesundheit),
   -  Physik-Praktikum (Berufsfeld Gesundheit),
   -  Gestalten am Computer (Berufsfeld Kunst),
   -  Hauswirtschaft (Berufsfeld-Ergänzungskurs),
   -  Textiles Gestalten (Berufsfeld-Ergänzungskurs),
-  -  Laborarbeit (Berufsfeld-Ergänzungskurs).
-- e. Für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl über alle Kurse mindestens 10 Schülerinnen und Schüler. Kurse, die mit andern Berufsfeld-Fächern oder Freifächern zusammengelegt werden, werden geführt, falls die entsprechenden Fächer zu Stande gekommen sind.
-- f. \* Der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung von Buchstabe e im Einzelunterricht erteilt und zählt nicht mit zur mittleren Teilnehmerzahl.
+  -  Laborarbeit (Berufsfeld-Ergänzungskurs);
+- e. für die Berufsfeld-Ergänzungskurse beträgt die mittlere Teilnehmerzahl über alle Kurse mindestens 10 Schülerinnen und Schüler; Kurse, die mit andern Berufsfeld-Fächern oder Freifächern zusammengelegt werden, werden geführt, falls die entsprechenden Fächer zustande gekommen sind;
+- f. \* der Berufsfeld-Ergänzungskurs Instrumentalunterricht wird in Abweichung von Buchstabe e im Einzelunterricht erteilt und zählt nicht mit zur mittleren Teilnehmerzahl.
 
 <sup>4</sup> Für den Methodenzentrierten Unterricht stehen zusätzlich 0,5 Jahreslektionen als Pool für die Arbeit am Portfolio, selbst organisierten Lernen und Lernberatung zur Verfügung. \*
 
@@ -198,12 +198,12 @@ beschliesst:
 
 <sup>6</sup> Für die Freifächer sind zu Beginn des Kurses folgende Schülerzahlen einzuhalten:
 
-- a. Italienisch: mindestens 6,
-- b. Ethik: mindestens 6,
-- c. Erziehungs- und Gemeinschaftskunde: mindestens 6,
-- d. Hauswirtschaft: mindestens 6,
-- e. Instrumentalunterricht: Einzelunterricht,
-- f. Übrige Freifächer: mindestens 10.
+- a. Italienisch: mindestens 6;
+- b. Ethik: mindestens 6;
+- c. Erziehungs- und Gemeinschaftskunde: mindestens 6;
+- d. Hauswirtschaft: mindestens 6;
+- e. Instrumentalunterricht: Einzelunterricht;
+- f. übrige Freifächer: mindestens 10.
 
 <sup>7</sup> Über Ausnahmen entscheidet die Schulleitung.
 
@@ -233,7 +233,8 @@ beschliesst:
 - h. die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
 - i. das Vorgehen in Konfliktfällen;
 - j. den Einsatz der finanziellen Mittel;
-- k. die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter.
+- k. \* die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik und der Gleichstellung der Geschlechter;
+- l. \* das Medienkonzept.
 
 ## 3.2 Interne Evaluation
 
@@ -345,7 +346,7 @@ beschliesst:
 
 <sup>1</sup> Der Lehrerinnen- und Lehrerkonvent hat insbesondere folgende Aufgaben:
 
-- a. er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
+- a. Er nimmt zuhanden des Schulrates Stellung zur Organisation der Schulleitung;
 - b. er arbeitet unter der Federführung der Schulleitung das Schulprogramm und schulinterne Erlasse aus und überarbeitet diese regelmässig;
 - c. er wählt die Lehrerinnen- und Lehrervertretung im Schulrat;
 - d. er nimmt zu wichtigen Fragen der Schule Stellung.
@@ -374,7 +375,7 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungen haben folgenden Auftrag:
 
-- a. sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
+- a. Sie sind für die pädagogischen, personellen, organisatorischen und administrativen Belange ihrer Schulen zuständig;
 - b. sie beteiligen die Lehrerinnen und Lehrer an wichtigen Entscheidungsprozessen ihrer Schulen;
 - c. sie sorgen für eine altersgemässe Mitwirkung der Schülerinnen und Schüler an wichtigen Entscheidungsprozessen ihrer Schulen;
 - d. sie gewährleisten die Mitwirkung der Erziehungsberechtigten am Entwicklungsprozess ihrer Schulen;
@@ -398,7 +399,7 @@ beschliesst:
 
 <sup>1</sup> Das Pflichtenheft der Schulleitung umfasst folgende Aufgaben:
 
-- a. sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
+- a. Sie teilt den Lehrerinnen und Lehrern die Klassen, Pensen und Räume zu;
 - b. sie genehmigt die Stundenpläne;
 - c. sie besucht die Lehrerinnen und Lehrer im Unterricht;
 - d. sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt die Personalakten;
@@ -433,7 +434,7 @@ beschliesst:
 
 <sup>1</sup> Der Schulrat hat insbesondere folgende Aufgaben:
 
-- a. \* er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet die Budgetanträge zuhanden der Dienststelle Gymnasien;
+- a. \* Er nimmt die Jahresrechnung der Schule zur Kenntnis und verabschiedet die Budgetanträge zuhanden der Dienststelle Gymnasien;
 - b. er legt auf Antrag der Schulleitung deren Organisation fest;
 - c. er unterstützt die Lehrkräfte in ihrem Auftrag.
 
@@ -453,7 +454,7 @@ beschliesst:
 
 ###### § 41 Schülerinnen- und Schülervertretung
 
-<sup>1</sup> Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von einem Jahr gewählt werden. Eine Wiederwahl ist möglich.
+<sup>1</sup> Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von 1 Jahr gewählt werden. Eine Wiederwahl ist möglich.
 
 # 6 Disziplinarwesen
 
@@ -461,14 +462,14 @@ beschliesst:
 
 <sup>1</sup> Die Lehrerin oder der Lehrer kann insbesondere folgende Massnahmen ergreifen:
 
-- a. mündliche Ermahnung,
-- b. zusätzliche Hausaufgaben,
-- c. kurze Wegweisung vom Unterricht,
-- d. \* Zusatzarbeit innerhalb der Unterrichtszeit,
-- e. Aussprache mit den Erziehungsberechtigten bzw. mit den volljährigen Schülerinnen und Schülern,
-- f. schriftlicher Verweis zuhanden der Erziehungsberechtigten bzw. der volljährigen Schülerinnen und Schüler,
+- a. mündliche Ermahnung;
+- b. zusätzliche Hausaufgaben;
+- c. kurze Wegweisung vom Unterricht;
+- d. \* Zusatzarbeit innerhalb der Unterrichtszeit;
+- e. Aussprache mit den Erziehungsberechtigten bzw. mit den volljährigen Schülerinnen und Schülern;
+- f. schriftlicher Verweis zuhanden der Erziehungsberechtigten bzw. der volljährigen Schülerinnen und Schüler;
 - g. \* ...
-- h. vorübergehendes Einziehen von Gegenständen, welche die körperliche, seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden,
+- h. vorübergehendes Einziehen von Gegenständen, welche die körperliche, seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 - i. Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines Schülers.
 
 <sup>2</sup> Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
@@ -592,6 +593,12 @@ GS 34.0985
 | 28.01.2014 | 01.01.2015 | § 10 Abs. 2 | eingefügt | GS 2014.010 |
 | 28.01.2014 | 01.01.2015 | § 10 Abs. 3 | eingefügt | GS 2014.010 |
 | 28.01.2014 | 01.01.2015 | § 10 Abs. 4 | eingefügt | GS 2014.010 |
+| 22.12.2015 | 01.01.2016 | § 14 Abs. 2, Bst. k. | geändert | GS 2015.095 |
+| 22.12.2015 | 01.01.2016 | § 14 Abs. 2, Bst. l. | eingefügt | GS 2015.095 |
+| 22.12.2015 | 01.01.2016 | § 8a Abs. 1 | geändert | GS 2015.098 |
+| 22.12.2015 | 01.01.2016 | § 8a Abs. 3 | aufgehoben | GS 2015.098 |
+| 22.12.2015 | 01.01.2016 | § 8a Abs. 4 | aufgehoben | GS 2015.098 |
+| 22.12.2015 | 01.01.2016 | § 9 Abs. 1 | geändert | GS 2015.098 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -620,8 +627,12 @@ GS 34.0985
 | § 8 Abs. 2 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 8 Abs. 3 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 8a | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 8a Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | GS 2015.098 |
+| § 8a Abs. 3 | 22.12.2015 | 01.01.2016 | aufgehoben | GS 2015.098 |
+| § 8a Abs. 4 | 22.12.2015 | 01.01.2016 | aufgehoben | GS 2015.098 |
 | § 9 Abs. 1 | 14.02.2012 | 01.03.2012 | geändert | GS 37.833 |
 | § 9 Abs. 1 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 9 Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | GS 2015.098 |
 | § 9 Abs. 2 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
 | § 9 Abs. 2, Bst. a. | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
 | § 9 Abs. 2, Bst. b. | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
@@ -646,6 +657,8 @@ GS 34.0985
 | § 12a Abs. 3, Bst. d., 7. | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.530 |
 | § 12a Abs. 3, Bst. f. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 12a Abs. 4 | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
+| § 14 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.095 |
+| § 14 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.095 |
 | § 21 | 11.05.2004 | 01.08.2004 | totalrevidiert | GS 35.145 |
 | § 34 Abs. 1, Bst. q. | 17.05.2011 | 01.08.2011 | geändert | GS 37.530 |
 | § 35 | 27.04.2010 | 01.08.2010 | aufgehoben | GS 37.69 |
@@ -664,10 +677,10 @@ GS 34.0985
 | § 43c | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.530 |
 | § 44a | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.530 |
 
-[^1]: SGS 100, GS 29.276
-[^2]: SGS 649.2, GS 37.189
-[^3]: SGS 643.12, GS 34.543
-[^4]: SGS 649.221, GS 34.548
+[^1]: GS 29.276, SGS 100
+[^2]: GS 37.189, SGS 649.2
+[^3]: GS 34.543, SGS 643.12
+[^4]: GS 34.548, SGS 649.212
 [^5]: GS 29.29, SGS 643.11
 [^6]: GS 34.617, SGS 643.111
 [^7]: GS 29.567, SGS 643.14
