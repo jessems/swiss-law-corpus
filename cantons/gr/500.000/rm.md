@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45928/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/45930/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart ils fatgs da sanadad dal chantun Grischun
 (lescha da sanadad)
-dals 02-12-1984 (versiun dals 01-01-2013)
+dals 02-12-1984 (versiun dals 01-01-2016)
 
 acceptada dal pievel ils 2 da december 19841)
 
@@ -117,16 +117,16 @@ Art. 8 *
 
 500.000
 Art. 9
-5. medis districtuals *
+5. medis uffizials *
 1
-Ils medis districtuals e lur substituts vegnan elegids da la regenza per quatter onns
-en uffizi secundar. Els èn ils organs da surveglianza e d'execuziun dal departament
-concernent la polizia sanitara ed adempleschan las incumbensas medicinalgiudizialas ed autras incumbensas dal medi uffizial.
+Ils medis uffizials e lur substituts vegnan elegids da la regenza per 4 onns en uffizi
+secundar. Els èn ils organs da surveglianza e d'execuziun dal departament
+concernent la polizia sanitara ed adempleschan las incumbensas medicinalgiudizialas ed autras incumbensas dal medi uffizial. *
 2
 Mintga medi che pratitgescha en il chantun po vegnir obligà da surpigliar
 incumbensas uffizialas, sche enconuschientschas spezialas fan da basegn u sch'il
-medi districtual respectivamain ses substitut ha prendì recusaziun u na stat betg a
-disposiziun.
+medi uffizial respectivamain ses substitut ha prendì recusaziun u na stat betg a
+disposiziun. *
 3
 La regenza regla tras ordinaziun ils dretgs e las obligaziuns dals medis districtuals.
 Art. 10 *
@@ -147,9 +147,8 @@ federalas e chantunalas.
 Ellas surveglian spezialmain l'igiena da l'ambient e d'abitar, prendan mesiras cunter
 facturs che pericliteschan e donnegeschan en general la sanadad, procuran per ils
 fatgs da santeri e da sepultura e procuran per purschidas staziunaras per la tgira e
-l'assistenza da pazients stabels e da persunas attempadas, la tgira ed assistenza a
-chasa, la cussegliaziun per mammas e babs, la tgira d'uffants pitschens, il servetsch
-medicinal e dentistic da scola. *
+l'assistenza da pazientas e pazients stabels e da persunas attempadas, per la tgira ed
+assistenza a chasa, per il servetsch medical e dentistic da scola. *
 3
 Las vischnancas pon delegar questas incumbensas er ad instituziuns adattadas
 publicas u privatas sco er a persunas privatas u las schliar en il rom da corporaziuns
@@ -167,8 +166,9 @@ a)
 incumbensas intercommunalas;
 b)
 il sustegn professiunal da las vischnancas;
-c)
-coordinar las activitads da las vischnancas.
+c) * coordinar las activitads da las vischnancas;
+d) * cussegliar gratuitamain las mammas ed ils babs en dumondas da la tgira e da
+l'assistenza da poppins e d'uffants pitschens.
 2
 El po surdar singulas incumbensas a terzas persunas. *
 
@@ -538,9 +538,9 @@ c)
 cun cumplenir il 70avel onn da vegliadetgna.
 2
 La permissiun na scada betg cun la cumplenida dal 70avel onn da vegliadetgna,
-sche la persuna pertutgada cumprova sin basa d'in attestat dal medi cirquital d'esser
+sche la persuna pertutgada cumprova sin basa d'in attestat dal medi uffizial d'esser
 abla – tant fisicamain sco er psichicamain – da pudair pratitgar vinavant la
-professiun. La cumprova sto mintgamai vegnir inoltrada mintga 2 onns.
+professiun. La cumprova sto mintgamai vegnir inoltrada mintga 2 onns. *
 
 9
 
@@ -1196,6 +1196,13 @@ Conclus
 31-08-2012
 31-08-2012
 31-08-2012
+18-11-2014
+18-11-2014
+18-11-2014
+13-01-2015
+13-01-2015
+13-01-2015
+13-01-2015
 
 Entrada en vigur
 01-04-2006
@@ -1243,6 +1250,13 @@ Entrada en vigur
 01-01-2013
 01-01-2013
 01-01-2013
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 Art. 53 al. 2
@@ -1290,6 +1304,13 @@ Art. 19
 Art. 23
 Art. 25 al. 1
 Art. 26
+Art. 12 al. 2
+Art. 13 al. 1, c)
+Art. 13 al. 1, d)
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 30a al. 2
 
 Modificaziun
 aboliziun
@@ -1337,6 +1358,13 @@ revisiun totala
 revisiun totala
 midada
 aboliziun
+midada
+midada
+integraziun
+midada dal titel
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 1799
@@ -1348,7 +1376,13 @@ Publicaziun en la CUL
 2010, 2405
 2010, 2405
 2010, 2405
--
+2014-031
+2014-031
+2014-031
+2015-005
+2015-005
+2015-005
+2015-005
 
 17
 
@@ -1369,11 +1403,17 @@ Art. 6a al. 1, g)
 Art. 7
 Art. 8
 Art. 9
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2
 Art. 10
 Art. 11
 Art. 12 al. 2
+Art. 12 al. 2
 Titel 3.
 Art. 13 al. 1
+Art. 13 al. 1, c)
+Art. 13 al. 1, d)
 Art. 13 al. 2
 Art. 13 al. 3
 Art. 14
@@ -1411,12 +1451,6 @@ Art. 28d
 Titel 6.
 Titel 6.1.
 Art. 29
-Art. 29a
-Art. 29b
-Art. 30
-Art. 30a
-Art. 31 al. 1, a)
-Art. 31 al. 3
 
 18
 
@@ -1434,11 +1468,17 @@ Conclus
 19-10-2005
 19-10-2005
 19-10-2005
+13-01-2015
+13-01-2015
+13-01-2015
 19-10-2005
 19-10-2005
 04-03-2001
+18-11-2014
 19-10-2005
 19-10-2005
+18-11-2014
+18-11-2014
 19-10-2005
 19-10-2005
 19-10-2005
@@ -1476,12 +1516,6 @@ Conclus
 19-10-2005
 19-10-2005
 19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
-19-10-2005
 
 Entrada en vigur
 01-01-1985
@@ -1497,11 +1531,17 @@ Entrada en vigur
 01-04-2006
 01-04-2006
 01-04-2006
+01-01-2016
+01-01-2016
+01-01-2016
 01-04-2006
 01-04-2006
 01-01-2002
+01-01-2016
 01-04-2006
 01-04-2006
+01-01-2016
+01-01-2016
 01-04-2006
 01-04-2006
 01-04-2006
@@ -1539,12 +1579,6 @@ Entrada en vigur
 01-04-2006
 01-04-2006
 01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
-01-04-2006
 
 Modificaziun
 emprima versiun
@@ -1560,11 +1594,17 @@ integraziun
 revisiun totala
 aboliziun
 midada dal titel
+midada dal titel
+midada
+midada
 aboliziun
 aboliziun
 midada
 midada
 midada
+midada
+midada
+integraziun
 integraziun
 integraziun
 revisiun totala
@@ -1602,21 +1642,28 @@ integraziun
 midada
 integraziun
 revisiun totala
-integraziun
-integraziun
-revisiun totala
-integraziun
-midada
-integraziun
 
 Publicaziun en la CUL
 2006, 1799
+2015-005
+2015-005
+2015-005
+2014-031
+2014-031
+2014-031
 2010, 2405
 2010, 2491
 -
 
 500.000
 Element
+Art. 29a
+Art. 29b
+Art. 30
+Art. 30a
+Art. 30a al. 2
+Art. 31 al. 1, a)
+Art. 31 al. 3
 Art. 32
 Titel 6.2.
 Art. 33
@@ -1668,6 +1715,13 @@ Conclus
 19-10-2005
 19-10-2005
 19-10-2005
+13-01-2015
+19-10-2005
+19-10-2005
+19-10-2005
+19-10-2005
+19-10-2005
+19-10-2005
 19-10-2005
 16-06-2011
 19-10-2005
@@ -1715,6 +1769,13 @@ Entrada en vigur
 01-04-2006
 01-04-2006
 01-04-2006
+01-01-2016
+01-04-2006
+01-04-2006
+01-04-2006
+01-04-2006
+01-04-2006
+01-04-2006
 01-04-2006
 01-01-2012
 01-04-2006
@@ -1758,6 +1819,13 @@ Entrada en vigur
 01-04-2006
 
 Modificaziun
+integraziun
+integraziun
+revisiun totala
+integraziun
+midada
+midada
+integraziun
 revisiun totala
 integraziun
 revisiun totala
@@ -1805,6 +1873,7 @@ aboliziun
 aboliziun
 
 Publicaziun en la CUL
+2015-005
 2010, 2405
 2010, 2405
 2010, 2405
