@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/134833/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/134835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "pdf"
 ---
 
-Adopté le 10.02.2004, entrée en vigueur le 01.01.2006 - Etat au 01.01.2015 (en vigueur)
+Adopté le 10.02.2004, entrée en vigueur le 01.01.2006 - Etat au 01.01.2016 (en vigueur)
 
 LOI
 sur les mesures d'aide et d'intégration pour personnes handicapées
@@ -889,7 +889,7 @@ d'égalisation des résultats.
 Le règlementAfixe les quotités et toutes les modalités relatives au Fonds d'égalisation des résultats et au Fonds de réserve
 affecté.
 Art. 43c
-Garantie de l'Etat - Principes7
+Garantie de l'Etat - Principes7, 9
 1
 L'Etat garantit les emprunts et prêts liés aux investissements immobiliers reconnus pour des frais de construction, de
 transformation et d'aménagement des institutions.
@@ -905,6 +905,10 @@ investissements, le total des engagements de l'Etat sous cette forme ne pouvant 
 4
 Le Conseil d'Etat décide, dans les limites fixées par le Grand Conseil, de l'octroi de la garantie de l'Etat pour les emprunts
 contractés par les établissements socio-éducatifs afin de financer leurs investissements.
+5
+Les décisions relevant de l'alinéa 4 sont prises par le Conseil d'Etat sur préavis de la Commission thématique du Grand
+Conseil en charge de la santé publique. La Commission des finances est régulièrement informée par le département des
+projets soumis à la Commission thématique du Grand Conseil en charge de la santé publique.
 Art. 44
 Garantie de l'Etat - Modalités7
 1
@@ -938,17 +942,17 @@ Art. 45
 Aide individuelle5, 7
 1
 Le département octroie l'aide individuelle, au sens de l'article 32 et suivants.
-2
-La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement
-cantonales vaudoises (ci-après : LHPS)Aest applicable en ce qui concerne le calcul du revenu déterminant et la composition
-de l'unité économique de référence.
 
 850.61
 
 L. mesures personnes handicapées
 
-3
+2
 
+La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement
+cantonales vaudoises (ci-après : LHPS)Aest applicable en ce qui concerne le calcul du revenu déterminant et la composition
+de l'unité économique de référence.
+3
 En dérogation à l'alinéa 2, les personnes handicapées ou en grandes difficultés sociales au bénéfice de prestations
 complémentaires AVS/AI sont exclues de la LHPS.
 4
@@ -1024,9 +1028,14 @@ est versée directement à l'établissement socio-éducatif, à l'organisme ou �
 La subvention ne peut dépasser l'excédent de charges de l'établissement socio-éducatif.
 4
 Le département peut contribuer à la rétribution financière des personnes occupées.
+
+Formation des handicapés
+
 Art. 53 7
 
 SECTION IV
+
+850.61
 
 …
 
@@ -1039,15 +1048,8 @@ Les établissements socio-éducatifs doivent obtenir une décision du départeme
 construction, transformation, réfection ou mise en conformité de leurs infrastructures.
 2
 La législation sur les marchés publicsAest réservée.
-
-Formation des handicapés
-
 3
-
-850.61
-
 Le département établit des Directives sur les infrastructures.
-
 Art. 53b
 Maintenance, réfection ou mise en conformité7
 1
@@ -1079,11 +1081,13 @@ Le règlementAfixe les critères et modalités de fonctionnement, ainsi que les 
 TITRE IV
 
 RÉPARTITION DES CHARGES
+
 Art. 54
 Participation des communes
 1
 La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente loi, s'effectue selon les
 principes établis dans la loi sur l'organisation et le financement de la politique sociale A.
+
 TITRE V
 
 DISPOSITIONS DISCIPLINAIRES, PÉNALES ET VOIES DE DROIT 4
@@ -1116,6 +1120,11 @@ Toute contravention à la présente loi, ses dispositions d'exécution ou à des
 d'une amende de CHF 500.– à CHF 200'000.–.
 2
 La poursuite a lieu conformément à la loi sur les contraventions A.
+
+850.61
+
+L. mesures personnes handicapées
+
 Art. 55b
 Fausse déclaration, contraventions 4
 1
@@ -1126,11 +1135,6 @@ gravement failli à ses obligations, sera puni d’une amende de CHF 500.– à 
 La violation de l’article 39, alinéa 4, est punie d’une amende jusqu’à CHF 5'000.–.
 3
 La poursuite a lieu conformément à la loi sur les contraventions A.
-
-850.61
-
-L. mesures personnes handicapées
-
 Art. 55c
 Obligation de rembourser 4
 1
@@ -1201,6 +1205,11 @@ en vigueur de la loi, mais au plus tard le 01.01.2014.
 2
 Les établissements socio-éducatifs disposent d'un délai d'un an dès l'entrée en vigueur de la loi pour mettre en œuvre une
 responsabilité médicale (art. 24g).
+
+Formation des handicapés
+
+850.61
+
 Art. 61
 Entrée en vigueur
 1
@@ -1209,7 +1218,7 @@ lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date
 Entrée en vigueur : 01.01.2006
 
 en vigueur
-Etat au 01.01.2015
+Etat au 01.01.2016
 
 Tableau des modifications ( LAIH )
 
@@ -1369,36 +1378,43 @@ Art.
 Alinéa(s)
 1
 
-850.61-03
-
 En vigueur le
-
-modif. en
-bloc le 28.10.2008
 
 Etat
 Modification
 
-(RA/FAO 11.11.2008)
-
 historique
 
-ev le 01.01.2009
+850.61-03
 
-(RA/FAO 30.12.2008)
-Actes liés
+modif. en
+bloc le 28.10.2008
+
+(RA/FAO 11.11.2008)
+
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat 368
+
+1er débat :
+TOME 6 Grand Conseil 356
+
+2ème débat :
+TOME 6 Grand Conseil 499
 
 Art.
 58
 
 Alinéa(s)
 
-58
+En vigueur le
 
 Etat
 Modification
 
 historique
+
+58
 
 2
 
@@ -1424,12 +1440,15 @@ historique
 
 850.61-04
 
-En vigueur le
-
 modif. en
 bloc le 17.03.2009
 
 (RA/FAO 03.04.2009)
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
+Actes liés
 
 ev le 01.10.2009
 
@@ -1767,13 +1786,13 @@ Modification
 
 historique
 
+Alinéa(s)
+
 T3, C2, S4
 
 Introduction
 
 historique
-
-Alinéa(s)
 
 1
 
@@ -1801,13 +1820,13 @@ historique
 
 3
 
+2,3
+
 Introduction
 
 historique
 
 3a
-
-2,3
 
 Introduction
 
@@ -2195,28 +2214,27 @@ Introduction
 
 historique
 
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
 53c
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
 57
 
 t,1
@@ -2245,8 +2263,6 @@ T1, C2, S3
 Alinéa(s)
 
 6j
-
-En vigueur le
 
 Etat
 Modification
@@ -2279,6 +2295,33 @@ historique
 
 1bis
 
+Introduction
+
+historique
+
+850.61-09
+
+En vigueur le
+
+modif. en
+bloc le 08.12.2015
+
+(RA/FAO 15.12.2015)
+
+ev le 01.01.2016
+
+(RA/FAO 08.03.2016)
+Actes liés
+
+Art.
+43c
+
+Alinéa(s)
+5
+
+En vigueur le
+
+Etat
 Introduction
 
 historique
