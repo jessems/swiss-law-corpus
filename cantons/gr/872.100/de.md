@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den öffentlichen Verkehr im Kanton Graubünden"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/40827/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/40833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über den öffentlichen Verkehr im Kanton
 Graubünden (GöV)
-Vom 7. März 1993 (Stand 1. Dezember 2012)
+Vom 7. März 1993 (Stand 1. Januar 2016)
 
 Gestützt auf Art. 42bis der Kantonsverfassung1)
 vom Volke angenommen am 7. März 19932)
@@ -146,8 +146,8 @@ Betriebsformen.
 Werden Leistungen gemäss Absatz 1 durch den Bund nicht mitfinanziert, kann sich
 der Kanton, wenn es das öffentliche Interesse einer oder mehrerer Gemeinden erfordert, an den ungedeckten Kosten beteiligen. *
 3
-Die Beiträge des Kantons gemäss Absatz 2 betragen 20 Prozent-55 Prozent und bemessen sich nach der Einwohnerzahl und der Finanzkraft der beteiligten Gemeinden.
-Dies gilt auch für den Anteil der Gemeinden, sofern diese keinen anderen Verteilungsschlüssel vereinbaren.
+Die Beiträge des Kantons gemäss Absatz 2 betragen 20 Prozent. Der Anteil der
+Gemeinden bemisst sich nach der Einwohnerzahl, sofern diese keinen anderen Verteilungsschlüssel vereinbaren. *
 Art. 16
 Beiträge der Gemeinden
 1
@@ -175,18 +175,18 @@ b)
 Tarifmassnahmen;
 c)
 Tarifverbunde;
+d)
+Bau von Parkplätzen bei Bahnhöfen von öffentlichen Verkehrsmitteln;
 
 4
 
 872.100
-d)
 e)
 f)
 g)
 h)
 i)
 
-Bau von Parkplätzen bei Bahnhöfen von öffentlichen Verkehrsmitteln;
 Bau von Anschlussgleisen;
 Bauten, Anlagen und Verkehrseinrichtungen für die öffentlichen Strassentransportdienste;
 Beteiligung an Bundesbeiträgen;
@@ -201,8 +201,8 @@ Betriebsformen
 1
 Während des Versuchsbetriebs zur Verlängerung bestehender und Einführung neuer
 Linien oder besonderer Betriebsformen der Strassentransportdienste übernimmt der
-Kanton einen Anteil von 20 Prozent-55 Prozent an den Betriebsfehlbeträgen. Die
-Bemessung der Beiträge des Kantons und der Gemeinden richtet sich nach Arti kel 15 Absatz 3.
+Kanton einen Anteil von 20 Prozent an den Betriebsfehlbeträgen. Die Bemessung
+der Beiträge des Kantons und der Gemeinden richtet sich nach Artikel 15 Absatz 3. *
 2
 Bei besonderen Betriebsformen nach Artikel 14 kann der Kanton für den Versuchsbetrieb den gesamten Fehlbetrag übernehmen.
 3
@@ -232,15 +232,13 @@ Tarifverbunde
 1. Grundsatz und Begriff
 1
 Der Kanton fördert die Zusammenarbeit zwischen den Unternehmen des öffentlichen Verkehrs und schafft die Voraussetzungen für die Einführung von Tarifverbunden.
-
-5
-
-872.100
 2
-
 Tarifverbunde sind Absprachen zwischen Verkehrsunternehmen. Sie ermöglichen
 die Verwendung eines einzigen Fahrausweises zu einem von Verkehrsmittel und
 Umsteigeort unabhängigen Tarif.
+5
+
+872.100
 Art. 24
 2. Anrechenbare Kosten
 1
@@ -251,8 +249,8 @@ Art. 25
 1
 Der Kanton übernimmt im Rahmen eines kantonalen Konzeptes höchstens 50 Prozent der anrechenbaren Kosten für Tarifverbunde nach Artikel 24.
 2
-Für die Bemessung der Gemeindebeiträge sind insbesondere die Einwohnerzahl
-und die Finanzkraft massgebend, sofern die Gemeinden keinen anderen Verteilungsschlüssel vereinbaren.
+Für die Bemessung der Gemeindebeiträge ist insbesondere die Einwohnerzahl
+massgebend, sofern die Gemeinden keinen anderen Verteilungsschlüssel vereinbaren. *
 3
 Kanton und Gemeinden regeln die Entschädigung in Vereinbarungen mit den öffentlichen Transportunternehmen.
 Art. 26
@@ -278,10 +276,6 @@ richten sich nach dem Bundesrecht, soweit der Kanton keine abweichenden Bestimmu
 2
 An den Bau von Anschlussgleisen entrichtet der Kanton höchstens 30 Prozent der
 anrechenbaren Kosten.
-
-6
-
-872.100
 Art. 29
 
 Bauten, Anlagen und Verkehrseinrichtungen für die öffentlichen
@@ -290,8 +284,13 @@ Strassentransportdienste
 Bauten, Anlagen und Verkehrseinrichtungen für die öffentlichen Strassentransportdienste können gefördert werden, sofern:
 a)
 durch neue Massnahmen die Verkehrsbedienung erheblich verbessert wird und
+6
+
+872.100
 b)
+
 die Betragsempfänger und weitere an der Massnahme Interessierte eine angemessene Eigenleistung erbringen.
+
 Art. 30 *
 Beteiligung an Bundesbeiträgen
 1
@@ -313,9 +312,9 @@ Mitspracherecht und Mitwirkung
 Der Kanton sichert sich bei der Gewährung von Beiträgen ein angemessenes Mitspracherecht in den Aufsichtsorganen der unterstützten Transportunternehmen oder
 eine entsprechende Kontrolle über die Verwendung der gewährten Beiträge.
 2
-Gemeinden und Regionalplanungsorganisationen wirken bei der Ausarbeitung von
-Konzepten und bei der Vorbereitung von Massnahmen zur Förderung des regionalen
-und überregionalen Verkehrs mit.
+Gemeinden und Regionen wirken bei der Ausarbeitung von Konzepten und bei der
+Vorbereitung von Massnahmen zur Förderung des regionalen und überregionalen
+Verkehrs mit. *
 Art. 33
 Finanzierung
 1
@@ -326,15 +325,17 @@ Steuerbefreiung
 …*
 2
 Die Rhätische Bahn und die Matterhorn Gotthard Bahn sind von jeglicher kantonaler und kommunaler Steuer befreit. *
+3
+Die Steuerbefreiung der übrigen öffentlichen Strassentransportunternehmen richtet
+sich nach dem kantonalen Steuergesetz 1).
+
+1)
+
+BR 720.000
 
 7
 
 872.100
-3
-
-Die Steuerbefreiung der übrigen öffentlichen Strassentransportunternehmen richtet
-sich nach dem kantonalen Steuergesetz 1).
-
 6. Organisation
 6.1. BEHÖRDEN
 Art. 35
@@ -343,7 +344,7 @@ Grosser Rat
 Der Grosse Rat legt mit dem Budget den Beitrag zur Förderung des öffentlichen
 Verkehrs fest. *
 2
-Das fakultative oder obligatorische Finanzreferendum gemäss Kantonsverfassung 2)
+Das fakultative oder obligatorische Finanzreferendum gemäss Kantonsverfassung 1)
 bleibt vorbehalten für:
 a)
 den Bau neuer Eisenbahnlinien (Art. 5);
@@ -373,24 +374,22 @@ Art. 37
 Departement
 1
 Das zuständige Departement bearbeitet alle Sachfragen im Zusammenhang mit
-dem öffentlichen Verkehr. Es bezeichnet hiefür eine Fachstelle 3).
+dem öffentlichen Verkehr. Es bezeichnet hiefür eine Fachstelle 2).
 2
 Das Departement äussert sich zur Erteilung von Verkehrsrechten der Strassentransportdienste, zu Bauvorhaben der Eisenbahnunternehmen und trifft Vereinbarungen
 mit Dritten.
+3
+Vorbehalten bleibt die Zuständigkeit der Regierung im Rahmen der kantonalen Finanzordnung.
+
 1)
 2)
-3)
 
 8
 
-BR 720.000
 BR 110.100
 Ab 1. Januar 2008 Amt für Energie und Verkehr, vgl. RB-Nr. 630 vom 22. Mai 2007
 
 872.100
-3
-
-Vorbehalten bleibt die Zuständigkeit der Regierung im Rahmen der kantonalen Finanzordnung.
 Art. 37a *
 Rechtsmittel
 1
@@ -429,34 +428,32 @@ b)
 das Gesetz betreffend die Beteiligung des Kantons am Ausbau des bündnerischen Schmalspurbahnnetzes vom 20. Juni 18972);
 c)
 die Ausführungsbestimmungen des Grossen Rates zum kantonalen Eisenbahngesetz vom 22. Mai 19023);
+d)
+das Gesetz über die Besteuerung der Eisenbahnen im Kanton Graubünden
+vom 3. November 18954).
 
 1)
 2)
 3)
+4)
 
 BR 873.100; AGS 1960, 124; AGS 1977, 242
 BR 873.200; aRB 1314
 BR 873.210; aRB 1317
+BR 873.300; aRB 1321
 
 9
 
 872.100
-d)
-
-das Gesetz über die Besteuerung der Eisenbahnen im Kanton Graubünden
-vom 3. November 18954).
-
 Art. 42
 Inkraftsetzung
 1
-Nach Annahme dieses Gesetzes durch das Volk bestimmt die Regierung den Zeit punkt der Inkraftsetzung4).
+Nach Annahme dieses Gesetzes durch das Volk bestimmt die Regierung den Zeit punkt der Inkraftsetzung5).
 
-4)
-4)
+5)
 
 10
 
-BR 873.300; aRB 1321
 Mit RB vom 17. Mai 1993 auf den 1. Januar 1994 in Kraft gesetzt.
 
 872.100
@@ -475,6 +472,10 @@ Beschluss
 18.04.2007
 15.06.2011
 19.10.2011
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Inkrafttreten
 01.01.1994
@@ -489,6 +490,10 @@ Inkrafttreten
 01.01.2008
 31.10.2011
 01.12.2012
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Element
 Erlass
@@ -503,6 +508,10 @@ Art. 36 Abs. 2
 Art. 38
 Art. 40
 Art. 35 Abs. 1
+Art. 15 Abs. 3
+Art. 20 Abs. 1
+Art. 25 Abs. 2
+Art. 32 Abs. 2
 
 Änderung
 Erstfassung
@@ -517,6 +526,10 @@ geändert
 aufgehoben
 totalrevidiert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2006, 3327
@@ -528,7 +541,10 @@ AGS Fundstelle
 2007, 1629
 2007, 1629
 2007, 1629
--
+2014-031
+2014-031
+2014-031
+2014-031
 
 11
 
@@ -539,8 +555,12 @@ Element
 Erlass
 Art. 6
 Art. 15 Abs. 2
+Art. 15 Abs. 3
+Art. 20 Abs. 1
+Art. 25 Abs. 2
 Art. 27
 Art. 30
+Art. 32 Abs. 2
 Art. 34 Abs. 1
 Art. 34 Abs. 2
 Art. 35 Abs. 1
@@ -555,8 +575,12 @@ Beschluss
 07.03.1993
 18.04.2007
 18.04.2007
+18.11.2014
+18.11.2014
+18.11.2014
 18.04.2007
 18.04.2007
+18.11.2014
 18.04.2007
 18.04.2007
 19.10.2011
@@ -569,8 +593,12 @@ Inkrafttreten
 01.01.1994
 01.01.2008
 01.01.2008
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2008
 01.01.2008
+01.01.2016
 01.01.2008
 01.01.2008
 01.12.2012
@@ -583,8 +611,12 @@ Inkrafttreten
 Erstfassung
 aufgehoben
 geändert
+geändert
+geändert
+geändert
 totalrevidiert
 totalrevidiert
+geändert
 aufgehoben
 geändert
 geändert
@@ -596,8 +628,12 @@ totalrevidiert
 AGS Fundstelle
 2007, 1629
 2007, 1629
+2014-031
+2014-031
+2014-031
 2007, 1629
 2007, 1629
+2014-031
 2007, 1629
 2007, 1629
 2007, 1629

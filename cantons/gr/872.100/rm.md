@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den öffentlichen Verkehr im Kanton Graubünden"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/40827/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/40833/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart il traffic public en il chantun Grischun
 (LTP)
-dals 07-03-1993 (versiun dals 01-12-2012)
+dals 07-03-1993 (versiun dals 01-01-2016)
 
 sa basond sin l'art. 42bis da la constituziun chantunala1)
 acceptada dal pievel ils 7 da mars 19932)
@@ -166,10 +166,9 @@ Sche la confederaziun na confinanziescha betg prestaziuns tenor l'alinea 1, po i
 chantun sa participar als custs betg cuvrids, sche l'interess public dad ina u da pliras
 vischnancas pretenda quai. *
 3
-Las contribuziuns dal chantun tenor l'alinea 2 importan 20 pertschient fin 55
-pertschient e vegnan calculadas tenor il dumber d'abitantas e d'abitants e tenor la
-forza finanziala da las vischnancas cumpigliadas. Quai vala er per la part da las
-vischnancas, sche quellas na fixeschan betg in'autra clav da repartiziun.
+Las contribuziuns dal chantun tenor l'alinea 2 importan 20 pertschient. La part da
+las vischnancas vegn calculada tenor il dumber d'abitantas e d'abitants, uschenavant
+ch'ellas na fixeschan betg in'autra clav da repartiziun. *
 Art. 16
 Contribuziuns da las vischnancas
 1
@@ -215,25 +214,22 @@ g)
 participaziun a contribuziuns federalas;
 h)
 mesiras transcunfinalas;
-
+i)
+ulteriuras mesiras che faciliteschan l'utilisaziun dals meds da traffic publics u
+che promovan la midada sin quels.
 4
 
 872.100
-i)
-
-ulteriuras mesiras che faciliteschan l'utilisaziun dals meds da traffic publics u
-che promovan la midada sin quels.
-
 Art. 20
 
 Prolungaziun da lingias existentas ed introducziun da novas lingias:
 furmas spezialas d'utilisaziun
 1
 Durant il manaschi d'emprova per prolungar lingias existentas u per introducir
-novas lingias u furmas spezialas d'utilisaziun dals servetschs da transport sin via
-surpiglia il chantun ina part da 20 pertschient fin 55 pertschient dals deficits da
-gestiun. La calculaziun da las contribuziuns dal chantun e da las vischnancas sa
-drizza tenor l'artitgel 15 alinea 3.
+novas lingias u furmas spezialas da gestiun dals servetschs da transport sin via
+surpiglia il chantun ina part da 20 pertschient dals deficits da gestiun. La calculaziun
+da las contribuziuns dal chantun e da las vischnancas sa drizza tenor l'artitgel 15
+alinea 3. *
 2
 En cas da furmas spezialas d'utilisaziun tenor l'artitgel 14 po il chantun surpigliar
 l'entir deficit da gestiun per il manaschi d'emprova.
@@ -275,19 +271,19 @@ Art. 24
 Custs imputabels tar consorzis tariffars èn ils custs administrativs e la cuvrida
 nunsuffizienta dals custs che resulta tras il consorzi tariffar tar las interpresas da
 transport cumpigliadas.
-
-5
-
-872.100
 Art. 25
 3. contribuziuns chantunalas
 1
 En il rom d'in concept chantunal surpiglia il chantun maximalmain 50 pertschient
 dals custs imputabels per consorzis tariffars tenor l'artitgel 24.
+5
+
+872.100
 2
-Per la calculaziun da las contribuziuns communalas èn decisivs spezialmain il
-dumber d'abitantas e d'abitants e la forza finanziala, uschenavant che las vischnancas
-na fixeschan betg in'autra clav da repartiziun.
+
+Per la calculaziun da las contribuziuns communalas è decisiv spezialmain il
+dumber d'abitantas e d'abitants, uschenavant che las vischnancas na fixeschan betg
+in'autra clav da repartiziun. *
 3
 Il chantun e las vischnancas reglan l'indemnisaziun en cunvegnas cun las
 interpresas da transport publicas.
@@ -330,10 +326,6 @@ il servetsch da transport vegn meglierà considerablamain tras novas mesiras e
 b)
 las retschavidras u ils retschaviders da las contribuziuns ed ulteriuras persunas
 interessadas a la mesira prestan in'atgna contribuziun adequata.
-
-6
-
-872.100
 Art. 30 *
 Participaziun a contribuziuns federalas
 1
@@ -341,6 +333,10 @@ Sche la confederaziun paja contribuziuns per promover il traffic public u per
 meglierar l'infrastructura da traffic en citads ed en aglomeraziuns, po il chantun sa
 participar als custs, premess ch'il dretg federal premettia prestaziuns dal chantun u
 da las vischnancas.
+
+6
+
+872.100
 Art. 31
 Mesiras transcunfinalas
 1
@@ -358,9 +354,8 @@ Cun il pajament da contribuziuns sa segirescha il chantun in dretg da cogestiun
 commensurà en ils organs da controlla da las interpresas da transport sustegnidas u
 ina controlla correspundenta da l'utilisaziun da las contribuziuns concedidas.
 2
-Vischnancas ed organisaziuns da planisaziun regiunalas coopereschan tar
-l'elavuraziun da concepts e tar la preparaziun da mesiras per promover il traffic
-regiunal e surregiunal.
+Vischnancas e regiuns coopereschan tar l'elavuraziun da concepts e tar la
+preparaziun da mesiras per promover il traffic regiunal e surregiunal. *
 Art. 33
 Finanziaziun
 1
@@ -377,13 +372,6 @@ chantunalas e communalas. *
 La liberaziun da taglia da las ulteriuras interpresas publicas da transport sin via sa
 drizza tenor la lescha chantunala da taglia 1).
 
-1)
-
-DG 720.000
-
-7
-
-872.100
 6. Organisaziun
 6.1. AUTORITADS
 Art. 35
@@ -393,16 +381,27 @@ Cun il budget fixescha il cussegl grond la contribuziun per promover il traffic
 public. *
 2
 Il referendum da finanzas facultativ u obligatoric tenor la constituziun
-chantunala1) resta resalvà per:
+chantunala2) resta resalvà per:
 a)
 la construcziun da novas lingias da viafier (art. 5);
+1)
+2)
+
+DG 720.000
+DG 110.100
+
+7
+
+872.100
 b)
-mesiras tenor l'artitgel 19 litera i;
 c)
+d)
+
+mesiras tenor l'artitgel 19 litera i;
 edifizis, implants ed indrizs da traffic dals servetschs publics da transport sin
 via (art. 29);
-d)
 la participaziun a contribuziuns federalas (art. 30).
+
 Art. 36
 Regenza
 1
@@ -426,7 +425,7 @@ Art. 37
 Departament
 1
 Il departament cumpetent elavura tut las dumondas specificas en connex cun il
-traffic public. Per quest intent designescha el in post spezialisà 2).
+traffic public. Per quest intent designescha el in post spezialisà 1).
 2
 Il departament s'exprima davart la concessiun da dretgs da traffic dals servetschs da
 transport sin via, davart projects da construcziun da las interpresas da viafier e fa
@@ -434,16 +433,6 @@ cunvegnas cun terzas persunas.
 3
 Resalvada resta la cumpetenza da la regenza en il rom da l'urden da finanzas
 chantunal.
-1)
-2)
-
-8
-
-DG 110.100
-a partir dal 1. da schaner 2008 uffizi d'energia e da traffic, cf. CR nr. 630 dals 22 da matg
-2007
-
-872.100
 Art. 37a *
 Meds legals
 1
@@ -456,8 +445,16 @@ nagin dretg legal, decida la regenza definitivamain.
 6.2. CUMISSIUN DA TRAFFIC E PROCEDURA D'URARI
 Art. 38 *
 
+1)
+
+8
+
 …
 
+a partir dal 1. da schaner 2008 uffizi d'energia e da traffic, cf. CR nr. 630 dals 22 da matg
+2007
+
+872.100
 Art. 39
 Procedura d'urari
 1
@@ -487,31 +484,25 @@ chantun Grischun dals 22 da matg 19023);
 d)
 la lescha davart l'imposiziun da taglia per las viafiers en il chantun Grischun
 dals 3 da november 18954).
-
-1)
-2)
-3)
-4)
-
-DG 873.100; CUL 1960, 124; CUL 1977, 242
-DG 873.200; vDG 1314
-DG 873.210; vDG 1317
-DG 873.300; vDG 1321
-
-9
-
-872.100
 Art. 42
 Entrada en vigur
 1
 Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data da
 l'entrada en vigur5).
 
+1)
+2)
+3)
+4)
 5)
 
-10
-
+DG 873.100; CUL 1960, 124; CUL 1977, 242
+DG 873.200; vDG 1314
+DG 873.210; vDG 1317
+DG 873.300; vDG 1321
 messa en vigur cun CR dals 17 da matg 1993 per il 1. da schaner 1994
+
+9
 
 872.100
 
@@ -529,6 +520,12 @@ Conclus
 18-04-2007
 15-06-2011
 19-10-2011
+18-11-2014
+18-11-2014
+18-11-2014
+18-11-2014
+
+10
 
 Entrada en vigur
 01-01-1994
@@ -543,6 +540,10 @@ Entrada en vigur
 01-01-2008
 31-10-2011
 01-12-2012
+01-01-2016
+01-01-2016
+01-01-2016
+01-01-2016
 
 Element
 relasch
@@ -557,6 +558,10 @@ Art. 36 al. 2
 Art. 38
 Art. 40
 Art. 35 al. 1
+Art. 15 al. 3
+Art. 20 al. 1
+Art. 25 al. 2
+Art. 32 al. 2
 
 Modificaziun
 emprima versiun
@@ -571,6 +576,10 @@ midada
 aboliziun
 revisiun totala
 midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2006, 3327
@@ -582,9 +591,10 @@ Publicaziun en la CUL
 2007, 1629
 2007, 1629
 2007, 1629
--
-
-11
+2014-031
+2014-031
+2014-031
+2014-031
 
 872.100
 
@@ -593,8 +603,12 @@ Element
 relasch
 Art. 6
 Art. 15 al. 2
+Art. 15 al. 3
+Art. 20 al. 1
+Art. 25 al. 2
 Art. 27
 Art. 30
+Art. 32 al. 2
 Art. 34 al. 1
 Art. 34 al. 2
 Art. 35 al. 1
@@ -603,14 +617,16 @@ Art. 37a
 Art. 38
 Art. 40
 
-12
-
 Conclus
 07-03-1993
 18-04-2007
 18-04-2007
+18-11-2014
+18-11-2014
+18-11-2014
 18-04-2007
 18-04-2007
+18-11-2014
 18-04-2007
 18-04-2007
 19-10-2011
@@ -623,8 +639,12 @@ Entrada en vigur
 01-01-1994
 01-01-2008
 01-01-2008
+01-01-2016
+01-01-2016
+01-01-2016
 01-01-2008
 01-01-2008
+01-01-2016
 01-01-2008
 01-01-2008
 01-12-2012
@@ -637,8 +657,12 @@ Modificaziun
 emprima versiun
 aboliziun
 midada
+midada
+midada
+midada
 revisiun totala
 revisiun totala
+midada
 aboliziun
 midada
 midada
@@ -650,11 +674,17 @@ revisiun totala
 Publicaziun en la CUL
 2007, 1629
 2007, 1629
+2014-031
+2014-031
+2014-031
 2007, 1629
 2007, 1629
+2014-031
 2007, 1629
 2007, 1629
 2007, 1629
 2006, 3327
 2007, 1629
 -
+
+11
