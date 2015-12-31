@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "932.100"
-title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung im Kanton Graubünden"
+title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "rm"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/39885/rm"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/39891/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7760"
 format: "pdf"
 ---
@@ -12,353 +12,322 @@ format: "pdf"
 932.100
 
 Lescha per promover il svilup economic en il chantun
-Grischun (LSE, lescha per il svilup economic)
-dals 11-02-2004 (versiun dals 01-09-2007)
+Grischun (lescha davart il svilup economic, LSE)
+dals 27-08-2015 (versiun dals 01-01-2016)
 
-Il cussegl grond dal chantun Grischun,
-sa basond sin l'art. 84 da la constituziun chantunala 1) suenter avair gì invista da la
-missiva da la regenza dals 18 da november 20032),
-concluda3)
+Il cussegl grond dal chantun Grischun1),
+sa basond sin l'art. 84 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 12 da matg 2015 3),
+concluda:
 
-1. Finamira
+1. Disposiziuns generalas
 Art. 1
-Princip
+Intent e finamiras
 1
-Il chantun promova il svilup economic en ses territori cun la finamira da garantir
-las plazzas da lavur existentas e da crear novas.
-Art. 2
-Coordinaziun
-1
-Il chantun coordinescha la promoziun dal svilup economic cun ses auters champs
-d'activitad per meglierar las cundiziuns generalas per ina prosperitad economica.
-
-2. Mesiras generalas
-Art. 3
-Mesiras generalas
-1
-Per promover l'economia dal Grischun po il chantun
+Il chantun promova il svilup economic sin ses territori, en spezial per:
 a)
-pajar contribuziuns per
-1.
-elavurar studis e concepts;
-2.
-perscrutar e sviluppar products e servetschs;
-3.
-la scolaziun e la furmaziun supplementara cun orientaziun al project;
+augmentar la cumpetitivitad e la capacitad d'innovaziun dal Grischun sco
+plazza economica;
+b)
+mantegnair u augmentar la creaziun da valurs en il chantun;
+c)
+segirar las plazzas da lavur existentas e crear novas plazzas da lavur.
+Art. 2
+Princips da la promoziun
+1
+La promoziun è orientada a l'export e resguarda il svilup duraivel da l'economia
+publica e dal spazi economic tenor aspects economics, ecologics e socials.
+2
+Degns da vegnir promovids èn projects che han in niz per l'economia publica.
+Art. 3
+Instruments da promoziun
+1
+Per promover il svilup economic po il chantun conceder contribuziuns ed emprests,
+surpigliar commembranzas e participaziuns, realisar atgnas activitads, surpigliar
+garanzias sco er acquistar e metter a disposiziun bains immobigliars.
 1)
 2)
 3)
 
+PCG 2015/2016, 40
 DG 110.100
-pagina 433
-PCG 2003/2004, 623
+pagina 43
 
 * tabellas da las modificaziuns a la fin dal relasch
 
 1
 
 932.100
-4.
-instituziuns;
-b)
-daventar commember d'instituziuns;
-c)
-surdar premis da promoziun;
-d)
-sustegnair projects da cooperaziun tranter manaschis.
-2
-Las contribuziuns importan maximalmain 50 pertschient dals custs.
 Art. 4
-Statistica
+Contribuziuns ed emprests
 1
-Il chantun sustegna las retschertgas statisticas da la confederaziun e po realisar
-atgnas mesiras.
-
-3. Marketing dal lieu
+Cun resalva da disposiziuns divergentas importan tenor questa lescha las
+contribuziuns ed ils emprests maximalmain 25 pertschient dals custs imputabels.
+2
+Las limitas maximalas per contribuziuns e per emprests ch'èn fixadas en questa
+lescha pon vegnir augmentadas sin il dubel, sch'i sa tracta d'in project che:
+a)
+ha in grond niz per l'economia publica; u
+b)
+pertutga l'infrastructura da svilup centrala d'ina vischnanca u d'in territori
+surcommunal, gida cumprovadamain a mantegnair l'urbanisaziun decentrala u
+rinforza ils centers regiunals.
+3
+Contribuziuns ed emprests vegnan pajads sco finanziaziun unica da cumplettaziun,
+cun excepziun da tals tenor ils artitgels 13, 14, 15, 17, 24 e 25.
+4
+Emprests vegnan concedids per ina durada da maximalmain 15 onns.
 Art. 5
-Promoziun dal lieu
+Participaziuns e commembranzas
 1
-Il chantun fa marketing per il Grischun sco lieu d'abitadi e sco plazza economica.
+Il chantun po surpigliar participaziuns e commembranzas tar instituziuns e tar
+organisaziuns che megliereschan – tras lur activitad – las cundiziuns generalas per il
+svilup economic sin ses territori.
 Art. 6
-Svilup dal lieu economic
+Atgnas activitads
 1
-Il chantun po sustegnair projects davart il svilup dal lieu.
-2
-Las contribuziuns importan maximalmain 25 pertschient dals custs.
-Art. 6a *
-Marca "graubünden"
-1
-Per promover e per tgirar la marca regiunala "graubünden" po il chantun – sa
-basond sin ina cunvegna da prestaziun – pajar contribuziuns e realisar atgnas
-activitads.
-2
-Las contribuziuns importan maximalmain 80 pertschient dals custs.
-
-4. Turissem e stabiliments da sport
+Il chantun po realisar atgnas activitads sco er sustegnair ils projects da terzas
+persunas.
 Art. 7
-Grischun vacanzas
+Garanzias per IPM
 1
-Il chantun paja, sa basond sin ina cunvegna da prestaziun, contribuziuns a l'uniun
-Grischun vacanzas.
+Il chantun po surpigliar garanzias en il rom da projects, per ils quals l'associaziun
+da garanzia per IPM AG OST-SID ha surpiglià ina garanzia. Dal princip da
+l'orientaziun a l'export poi vegnir divergià.
 2
-La contribuziun chantunala importa maximalmain 80 pertschient dals custs e vegn
-fixada annualmain.
+La garanzia po vegnir surpigliada maximalmain en la medema dimensiun.
 Art. 8
+Bains immobigliars
+1
+En lieus che han in potenzial per l'economia publica po il chantun metter a
+disposiziun bains immobigliars a favur dal svilup economic.
+2
+Per quest intent po el – suenter avair consultà la vischnanca da staziunament –
+acquistar, render accessibels u transferir a terzas persunas bains immobigliars.
+3
+L'acquisiziun ed il transferiment da bains immobigliars ha lieu a cundiziuns dal
+martgà.
+Art. 9
+Mesiras federalas
+1
+Il chantun surpiglia las obligaziuns per ils projects che vegnan promovids en il rom
+da la politica regiunala da la confederaziun.
+
+2
+
+932.100
+2
+
+El po sustegnair e realisar mesiras da promoziun da la confederaziun e
+d'organisaziuns internaziunalas.
+Art. 10
+Coordinaziun da las proceduras
+1
+Il chantun sustegna cun servetschs interpresas che vulan sa domiciliar en il
+Grischun u ch'èn gia activas en il Grischun.
+2
+Tals servetschs vegnan furnids en tut d'in unic post da contact.
+3
+Servetschs e process en projects cumplexs vegnan coordinads tras in post chantunal
+che ha abilitads da decider en dumondas da procedura.
+Art. 11
+Statistica e basas da l'economia publica
+1
+Il chantun sustegna las retschertgas statisticas da la confederaziun ed eruescha
+ulteriuras datas relevantas per l'economia publica.
+
+2. Innovaziun
+Art. 12
+Projects innovativs
+1
+Il chantun po promover projects per sviluppar novs products, novs process e novs
+servetschs.
+Art. 13
+Raits da cumpetenza
+1
+Il chantun po promover raits da cumpetenza che cumpiglian plirs secturs politics.
+Art. 14
+Transfer da savida e da tecnologia
+1
+Il chantun po:
+a)
+promover scolaziuns e furmaziuns supplementaras orientadas a projects per
+rinforzar il transfer da savida e da tecnologia sco er per il svilup da savida;
+b)
+promover projects en il rom da la strategia federala per rinforzar il transfer da
+savida e da tecnologia.
+Art. 15
+Instituziuns da perscrutaziun
+1
+Il chantun po promover instituziuns da perscrutaziun, sch'ellas:
+a)
+gidan cun lur activitad a rinforzar l'economia regiunala; u
+b)
+han il potenzial da colliar en ina rait lur activitads cun interpresas.
+
+3
+
+932.100
+3. Svilup da l'economia locala
+Art. 16
+Svilup regiunal
+1
+Il chantun po promover projects da vischnancas e d'autras instituziuns purtadras per
+sviluppar l'economia locala, cunzunt per rinforzar ils centers regiunals.
+2
+El po realisar agens projects che megliereschan las cundiziuns generalas per il
+svilup economic sin ses territori.
+Art. 17
+Instituziuns purtadras regiunalas
+1
+Il chantun po promover instituziuns purtadras regiunalas tar la realisaziun da
+mesiras per sustegnair l'economia.
+Art. 18
+Infrastructuras impurtantas per il sistem
+1
+Il cussegl grond conceda in credit d'impegn general ch'è limità fin l'onn 2023 per
+promover infrastructuras ch'èn impurtantas per il sistem.
+2
+Sa basond sin strategias regiunalas per sviluppar l'economia locala po il chantun
+promover projects d'infrastructuras ch'èn impurtantas per il sistem, sch'els:
+a)
+gidan a rinforzar il sistem dal turissem regiunal sco er la direcziun strategica
+da la destinaziun turistica ed han in'attracziun d'impurtanza chantunala;
+b)
+correspundan ad in basegn da l'economia generala.
+Art. 19
+Implants da sport
+1
+Il chantun po promover la construcziun e la renovaziun d'implants da sport ch'èn
+d'impurtanza naziunala, chantunala u regiunala.
+
+4. Turissem
+Art. 20
+
+Infrastructuras
+1. alloschament
+1
+Il chantun po promover projects d'infrastructura d'interpresas d'alloschament,
+sch'els:
+a)
+gidan a garantir ina purschida d'alloschament cumpetitiva; e
+b)
+gidan a sviluppar il turissem regiunal.
+Art. 21
+2. telefericas
+1
+Sa basond sin strategias regiunalas per sviluppar l'economia locala po il chantun
+promover la construcziun, la renovaziun e l'ulteriur svilup d'implants da transport e
+d'indrizs d'ennavar.
+
+4
+
+932.100
+Art. 22
+3. autras infrastructuras turisticas
+1
+Il chantun po promover la construcziun, la renovaziun e l'ulteriur svilup d'autras
+infrastructuras turisticas, sche quellas:
+a)
+correspundan ad in basegn da l'economia generala;
+b)
+vegnan coordinadas cun autras mesiras da promoziun; ed
+c)
+èn accessiblas a la publicitad.
+Art. 23
 Occurrenzas
 1
-Il chantun po pajar contribuziuns ad occurrenzas.
-2
-Las contribuziuns importan maximalmain 25 pertschient dals custs.
-
-2
-
-932.100
-Art. 9
-Alloschament
+Il chantun po promover occurrenzas.
+Art. 24
+Grischun vacanzas
 1
-Il chantun po sustegnair cun contribuziuns ed emprests da daners projects
-impurtants per l'economia regiunala u spezialmain innovativs d'interpresas
-d'alloschament.
+Il chantun po promover las activitads da Grischun vacanzas cun contribuziuns fin
+maximalmain 80 pertschient dals custs.
 2
-Las contribuziuns ed ils emprests da daners importan ensemen maximalmain 25
-pertschient dals custs d'investiziun. Emprests da daners vegnan concedids per
-maximalmain 10 onns. Excepziunalmain pon vegnir concedidas contribuziuns
-correspundentas als custs da tschains.
-Art. 10
-Infrastructuras
+La promoziun vegn colliada cun ina incarica da prestaziun.
+
+5. Ulteriuras mesiras
+Art. 25
+Instituziuns ed organisaziuns
 1
-Il chantun po pajar contribuziuns vi da la construcziun e vi da la renovaziun da
-a)
-telefericas ed implants da far naiv;
-b)
-stabiliments da sport d'impurtanza naziunala;
-c)
-stabiliments da sport d'impurtanza chantunala;
-d)
-ulteriurs implants turistics da recreaziun, da lieus da cura e da sport.
+Il chantun po promover instituziuns ed organisaziuns che megliereschan – tras lur
+activitad – las cundiziuns generalas per il svilup economic sin ses territori.
+Art. 26
+Promoziun da l'economia locala
+1
+Il chantun sustegna la promoziun da l'economia locala per il Grischun sco plazza
+economica e sco domicil.
+Art. 27
+Marca regiunala
+1
+Il chantun maina in'atgna marca regiunala. El po surdar a terzas persunas las
+incumbensas che stattan en connex cun quella.
 2
-Las contribuziuns importan maximalmain 25 pertschient dals custs d'investiziun.
+El po promover projects per derasar e per sviluppar vinavant la marca cun
+contribuziuns fin maximalmain 80 pertschient dals custs.
 3
-Las contribuziuns a stabiliments da sport d'impurtanza naziunala vegnan calculadas
-per regla uschia, che l'exauriment cumplet da las pussaivladads da contribuziun da la
-confederaziun è garantì.
-
-5. Industria, mastergn, servetschs
-Art. 11
-Creaziun ed amplificaziun dad IPM
+Las prestaziuns da contribuziun tenor questa lescha pon vegnir colliadas cun la
+cundiziun da duvrar la marca regiunala.
+Art. 28
+Cooperaziuns
 1
-Il chantun po sustegnair cun contribuziuns e cun emprests da daners la creaziun e
-l'amplificaziun d'interpresas pitschnas e mesaunas (IPM).
-2
-Las contribuziuns ed ils emprests da daners importan ensemen maximalmain 25
-pertschient dals custs d'investiziun. Emprests da daners vegnan concedids per
-maximalmain 10 onns. Excepziunalmain pon vegnir concedidas contribuziuns
-correspundentas als custs da tschains.
-Art. 12
-Avertura da martgads a l'exteriur
+Il chantun po promover projects da cooperaziun tranter interpresas.
+Art. 29
+Studis e concepts
 1
-Il chantun po sustegnair cun contribuziuns las stentas d'interpresas pitschnas e
-mesaunas per avrir martgads da l'exteriur.
-
-6. Tecnologias d'infurmaziun e da communicaziun
-Art. 13
-Avertura e manaschi
-1
-Il chantun po pajar contribuziuns u emprests da daners a l'avertura cun
-infrastructuras sco er al manaschi da servetschs, spezialmain a lur derasaziun.
-
-3
-
-932.100
-2
-
-Las contribuziuns u ils emprests da daners importan maximalmain 25 pertschient
-dals custs d'investiziun u 50 pertschient dals custs da gestiun.
-Art. 14
-Participaziun
-1
-En cas excepziunals po il chantun sa participar ad interpresas e prestar garanzias
-tenor la legislaziun federala davart agids d'investiziun, sche quai è d'in interess
-chantunal.
-
-7. Mesiras federalas
-Art. 15
-Obligaziun chantunala
-1
-Il chantun realisescha las mesiras federalas, sustegna quellas cun sias atgnas
-prestaziuns e surpiglia las obligaziuns chantunalas tenor la legislaziun federala.
-
-8. Programs d'organisaziuns internaziunalas
-Art. 16
-Organisaziuns internaziunalas
-1
-Il chantun po sustegnair programs d'organisaziuns internaziunalas, particularmain
-da l'uniun europeica.
-
-9. Organisaziuns regiunalas
-Art. 17
-Organisaziuns regiunalas
-1
-Il chantun po sustegnair activitads d'organisaziuns regiunalas per augmentar la
-cumpetitivitad da la regiun.
-
-10. Projects innovativs *
-Art. 17a *
-Fundaziun grischuna per innovaziun, svilup e perscrutaziun
-1
-Il chantun constituescha la fundaziun grischuna per innovaziun, svilup e
-perscrutaziun e la deditgescha 30 milliuns francs sco facultad da la fundaziun. En il
-rom da las cumpetenzas finanzialas po el – tenor la constituziun chantunala – la
-deditgar ulteriurs meds finanzials.
-2
-La regenza approvescha il document da fundaziun, elegia il cussegl da fundaziun e
-designescha sia presidenta u ses president.
-3
-La fundaziun rapporta periodicamain al cussegl grond davart sia activitad e davart
-il diever dals meds finanzials.
-
-4
-
-932.100
-Art. 17b *
-Novas colliaziuns da traffic
-1
-Il chantun po promover la planisaziun da novas colliaziuns da traffic, sch'ellas
-adempleschan almain la funcziun d'ina avertura regiunala e sch'ellas empermettan in
-niz supplementar per l'economia publica.
-2
-Per tals projects po il chantun laschar examinar l'utilitad ed incumbensar
-planisaziuns.
-3
-A terzas persunas pon vegnir pajadas contribuziuns da maximalmain 75 pertschient
-dals custs imputabels.
-4
-La regenza fixescha ils detagls per l'elavuraziun dal project e per
-l'accumpagnament dal project.
-Art. 17c *
-Structuras turisticas cumpetitivas
-1
-Il chantun po promover la creaziun da structuras turisticas cumpetitivas.
-2
-Per quest intent po el incumbensar studis e concepts e surdar incaricas da
-prestaziun u pajar contribuziuns vi da mesiras da terzas persunas.
-3
-Las contribuziuns a terzas persunas importan maximalmain 50 pertschient dals
-custs.
-
-11. Projects d'impurtanza extraordinaria *
-Art. 18
-Limitas spezialas
-1
-Sch'igl è necessari per realisar projects fitg impurtants da l'economia publica, pon
-vegnir redubladas excepziunalmain las limitas per contribuziuns ed emprests da
-daners fixadas en ils artitgels 6, 9 ed 11.
-
-12. Cumpetenzas *
-Art. 19
-Cussegl grond
-1
-En il preventiv fixescha il cussegl grond en atgna cumpetenza ils credits per ils
-custs dal chantun tenor questa lescha.
-Art. 20
-Regenza
-1
-L'execuziun da questa lescha è chaussa da la regenza. Ella po surdar singulas
-incumbensas al departament u al post da servetsch.
-Art. 20a *
-Fatgs da contribuziun
-1
-Decisiuns dal departament davart contribuziuns, per las qualas i n'exista nagin
-dretg legal, èn suttamessas al recurs tar la regenza. Quella decida definitivamain.
+Il chantun po promover l'elavuraziun da studis e da concepts.
 
 5
 
 932.100
-13. Disposiziuns finalas *
-Art. 21
-Aboliziun dal dretg vertent
+Art. 30
+Tecnologia d'infurmaziun e da communicaziun
 1
-Il mument che questa lescha entra en vigur vegn abolida la lescha per promover
-l'economia publica en il chantun Grischun dals 23 da settember 1990 1).
-Art. 22
-Disposiziun transitorica
-1
-Questa lescha vegn applitgada er per proceduras ch'èn gia pendentas il mument da
-sia entrada en vigur.
-2
-Per las contribuziuns gia garantidas valan las disposiziuns vertentas.
-Art. 23
-Referendum, entrada en vigur
-1
-Questa lescha è suttamessa al referendum facultativ 2).
-2
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 3).
+Il chantun po promover projects che portan a las interpresas in access a tecnologias
+d'infurmaziun e da communicaziun tenor lur basegns.
 
-1)
-2)
-
-3)
+6. Cumpetenzas e giurisdicziun
+Art. 31
+Cussegl grond
+1
+En il budget fixescha il cussegl grond en atgna cumpetenza ils credits per ils custs
+tenor questa lescha.
+Art. 32
+Regenza
+1
+L'execuziun da questa lescha è chaussa da la regenza.
+2
+La regenza è cumpetenta definitivamain per garantir la disponibladad da bains
+immobigliars a favur dal svilup economic tenor l'artitgel 8.
+3
+Sche plirs departaments èn participads a proceduras en il senn da l'artitgel 10 alinea
+3, ordinescha la regenza la coordinaziun da las proceduras.
+Art. 33
+Meds legals
+1
+Cunter las decisiuns dal departament davart prestaziuns da promoziun, per las
+qualas i n'exista nagin dretg legal, poi vegnir fatg recurs tar la regenza. Quella
+decida definitivamain.
 
 6
-
-CUL 1990, 2370
-Suenter la reussida dal referendum (cf. publicaziun en il FUC 2004, pagina 1974) ha il
-pievel acceptà il project ils 26 da settember 2004
-messa en vigur cun CR dals 26 d'october 2004 per il 1. da november 2004
 
 932.100
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
-11-02-2004
-12-12-2006
-17-04-2007
-17-04-2007
-17-04-2007
-17-04-2007
-17-04-2007
-17-04-2007
-17-04-2007
-17-04-2007
+27-08-2015
 
 Entrada en vigur
-01-11-2004
-01-01-2007
-01-09-2007
-01-09-2007
-01-09-2007
-01-09-2007
-01-09-2007
-01-09-2007
-01-09-2007
-01-09-2007
+01-01-2016
 
 Element
 relasch
-Art. 20a
-Art. 6a
-Titel 10.
-Art. 17a
-Art. 17b
-Art. 17c
-Titel 11.
-Titel 12.
-Titel 13.
 
 Modificaziun
 emprima versiun
-integraziun
-integraziun
-midada
-integraziun
-integraziun
-integraziun
-midada
-midada
-integraziun
 
 Publicaziun en la CUL
--
+2015-056
 
 7
 
@@ -367,53 +336,17 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-Art. 6a
-Titel 10.
-Art. 17a
-Art. 17b
-Art. 17c
-Titel 11.
-Titel 12.
-Art. 20a
-Titel 13.
 
 8
 
 Conclus
-11-02-2004
-17-04-2007
-17-04-2007
-17-04-2007
-17-04-2007
-17-04-2007
-17-04-2007
-17-04-2007
-12-12-2006
-17-04-2007
+27-08-2015
 
 Entrada en vigur
-01-11-2004
-01-09-2007
-01-09-2007
-01-09-2007
-01-09-2007
-01-09-2007
-01-09-2007
-01-09-2007
-01-01-2007
-01-09-2007
+01-01-2016
 
 Modificaziun
 emprima versiun
-integraziun
-midada
-integraziun
-integraziun
-integraziun
-midada
-midada
-integraziun
-integraziun
 
 Publicaziun en la CUL
--
+2015-056
