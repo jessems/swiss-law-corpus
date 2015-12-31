@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.1"
 title: "Verordnung über die Zuständigkeit der Gemeinden im Übertretungsstrafrecht"
 lang: "de"
-version: "2014-04-01"
-source: "https://zh.odat.ch/cc/321.1-084.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/321.1-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22644"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -61,15 +61,14 @@ Hält die zuständige Behörde eine ihre Kompetenz übersteigende Busse für ang
 
 # Anhang[^6]
 
-Gemeinden mit Befugnis zur Verfolgung und Beurteilung von Übertretungen:
+Gemeinden mit Befugnis zur Verfolgung und Beurteilung von Übertretungen:[^7]
 
-- 1. Dübendorf
-- 2. Kloten
-- 3. Uster
-- 4. Winterthur
-- 5. Zürich
-- 6. [^7] Dietikon
-- 7. [^7] Schlieren
+- 1. Kloten
+- 2. Uster
+- 3. Winterthur
+- 4. Zürich
+- 5. [^8] Dietikon
+- 6. [^8] Schlieren
 
 [^1]: OS 65, 761; Begründung siehe ABl 2010, 2429.
 [^2]: Inkrafttreten: 1. Januar 2011.
@@ -77,4 +76,5 @@ Gemeinden mit Befugnis zur Verfolgung und Beurteilung von Übertretungen:
 [^4]: Eingefügt durch RRB vom 7. Januar 2014 (OS 69, 97; ABl 2014-01-17). In Kraft seit 1. April 2014.
 [^5]: SR 272.
 [^6]: Eingefügt durch RRB vom 2. November 2011 (OS 66, 954; ABl 2011, 3213). In Kraft seit 1. Januar 2012.
-[^7]: Eingefügt durch RRB vom 30. November 2011 (OS 66, 984; ABl 2011, 3524). In Kraft seit 1. Januar 2012.
+[^7]: Fassung gemäss RRB vom 8. Dezember 2015 (OS 70, 446; ABl 2015-12-18). In Kraft seit 1. Januar 2016.
+[^8]: Eingefügt durch RRB vom 30. November 2011 (OS 66, 984; ABl 2011, 3524). In Kraft seit 1. Januar 2012.
