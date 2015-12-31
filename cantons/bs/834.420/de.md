@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/10538/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/10539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Pflegeheimliste: RRB
 
 Beschluss des Regierungsrates betreffend Liste der
 Pflegeheime für den Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2015)
+Vom 12. Dezember 1995 (Stand 1. Januar 2016)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime
 für den Kanton Basel-Stadt gemäss Anhang.
@@ -50,7 +50,7 @@ Anhang
 834.420
 
 Anhang1
-Liste der Pflegeheime für den Kanton Basel-Stadt 2015
+Liste der Pflegeheime für den Kanton Basel-Stadt 2016
 Heim
 
 Adresse
@@ -62,7 +62,7 @@ Mittlere Strasse 15
 4003 Basel
 
 Plätze
-213
+220
 
 Adullam Stiftung Basel
 Pflegeheim Riehen
@@ -70,7 +70,7 @@ Pflegeheim Riehen
 Schützengasse 60
 4125 Riehen
 
-67
+75
 
 Alterszentrum Alban-Breite
 
@@ -101,7 +101,7 @@ Pflegeabteilung
 Kohlenbergasse 20
 4051 Basel
 
-60
+70
 
 Bürgerspital Basel
 Pflegewohnheim am Bruderholz
@@ -164,12 +164,14 @@ Rosental
 
 Rosentalstrasse 70
 4058 Basel
+Schliessung per 30. April
+2016
 
 44
 
 1
 
-Anhang in der Fassung des RRB vom 3. 3. 2015 (wirksam seit 1. 1. 2015, publiziert 7. 3. 2015).
+Anhang in der Fassung des RRB vom 1. 3. 2016 (wirksam seit 1. 1. 2016, publiziert 5. 3. 2016).
 2
 PWG: Pflegewohngruppe
 1
@@ -191,8 +193,20 @@ Wettstein
 
 Fischerweg 2
 4058 Basel
+Schliessung per 30. April
+2016
 
 43
+
+CasaVita
+Lehenmatt
+
+Birsstrasse
+4052 Basel
+geplante Eröffnung per 1.
+Mai 2016
+
+63
 
 Dandelion
 Pflegezentrum
@@ -224,14 +238,6 @@ Chrischonarain 135
 4126 Bettingen
 
 40
-
-Felix Platter-Spital
-Passerelle
-
-Burgfelderstrasse 101
-4012 Basel
-
-59
 
 Generationenhaus Neubad
 
@@ -269,13 +275,6 @@ Inzlingerstrasse 50
 
 84
 
-Hildegard Hospiz
-
-St. Alban-Ring 151
-4052 Basel
-
-5
-
 APH Holbeinhof
 
 Leimenstrasse 67
@@ -288,7 +287,7 @@ APH Humanitas
 Inzlingerstrasse 230
 4125 Riehen
 
-90
+83
 
 APH Johanniter
 
@@ -304,13 +303,6 @@ St Alban-Vorstadt 85
 
 42
 
-APH Marienhaus
-
-Horburgstrasse 54
-4057 Basel
-
-77
-
 3
 
 2
@@ -324,6 +316,13 @@ Anhang
 834.420
 
 APH Marienhaus
+
+Horburgstrasse 54
+4057 Basel
+
+77
+
+APH Marienhaus
 PWG4 Markgräflerstrasse 47/49
 
 c/o Marienhaus, Horburgstrasse 54, 4057 Basel
@@ -334,8 +333,11 @@ APH Marthastift
 
 Peterskirchplatz 1
 4051 Basel
+ab Bezug des Neubaus
+Friedrich Miescher Str.
 
 41
+100
 
 Murtengasse Pflegehotel
 
@@ -345,7 +347,6 @@ Murtengasse 2
 23
 
 Senevita Erlenmatt
-(Aufnahme per 1. 12. 2014)
 
 Erlenmattstrasse 7
 4058 Basel
@@ -435,20 +436,6 @@ Meret Oppenheim-Str. 62
 
 28
 
-Tertianum St. Jakob-Park
-
-St. Jakobs-Strasse 395
-4052 Basel
-
-16
-
-Alterszentrum Wesley-Haus
-
-Hammerstrasse 88
-4057 Basel
-
-68
-
 4
 
 PWG: Pflegewohngruppe
@@ -468,6 +455,20 @@ PWG: Pflegewohngruppe
 834.420
 
 Spitäler / Sanitätsdienst
+
+Tertianum St. Jakob-Park
+
+St. Jakobs-Strasse 395
+4052 Basel
+
+16
+
+Alterszentrum Wesley-Haus
+
+Hammerstrasse 88
+4057 Basel
+
+68
 
 Alterszentrum Wesley-Haus
 PWG10
@@ -492,7 +493,7 @@ Giornicostrasse 144
 
 54
 
-Jahr 2015: Total
+Jahr 2016: Total
 
 10
 
@@ -500,4 +501,4 @@ Jahr 2015: Total
 
 PWG: Pflegewohngruppe
 
-3’145
+3’133
