@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2015-05-27"
-source: "https://www.lexfind.ch/tolv/180279/fr"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/180280/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -20,6 +20,7 @@ du 20 août 2014
 (Entrée en vigueur : 27 août 2014)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 69, 96, 97, 108, 152, 154 et 156 de la constitution de la République et canton de Genève, du 14 octobre 2012; (2)
 vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013,
 arrête :
 
@@ -93,8 +94,8 @@ d’Etat consulte la commission de gestion du pouvoir judiciaire pour les modifi
 Art. 13 Performance de l’action publique
 La performance de l’action publique mesure la capacité de l’Etat à atteindre ses objectifs en termes d’efficacité, d’efficience et de qualité de service :
 a) l’efficacité énonce le bénéfice attendu de l’action de l’Etat pour le citoyen en termes de modification de la réalité économique, sociale, environnementale, culturelle et sanitaire
-dans laquelle il vit;
 
+dans laquelle il vit;
 b) l’efficience correspond à l’optimisation du rapport entre les moyens engagés et les résultats fournis;
 c) la qualité de service implique que les processus de production des prestations doivent être optimisés en vue de la satisfaction des usagers du service public ainsi que des
 utilisateurs internes de l’administration.
@@ -180,8 +181,8 @@ octroyés.
 états financiers de l’Etat de Genève. Elles sont identifiées dans une liste spécifique.
 Art. 22 Reports de crédits en matière de dépenses générales
 1 En dérogation au principe de la spécialité temporelle, qui prévoit qu’un crédit est échu au terme de l’année concernée, le Conseil d’Etat peut décider de reporter sur l’exercice suivant
-une partie du solde des dépenses générales non utilisé, après le bouclement des comptes, à l’exception des diverses charges d’exploitation de nature non monétaire énumérées à
 
+une partie du solde des dépenses générales non utilisé, après le bouclement des comptes, à l’exception des diverses charges d’exploitation de nature non monétaire énumérées à
 l'article 33, alinéa 3, de la loi.(1)
 2 Ces reports de crédits sont autorisés selon la procédure de demande de crédit supplémentaire prévue aux articles 33 et 34 de la loi.
 3 La moitié des montants non dépensés est reportée sur le programme qui a permis l’économie, un quart est reporté sur le programme P01 « Etats-majors départementaux »; le quart
@@ -210,8 +211,8 @@ départements, ainsi que les directions générales transversales, sont responsa
 
 Chapitre IV Procédures en cas d’absence de vote de la loi budgétaire annuelle
 Art. 25 Principes et calcul des douzièmes provisoires
-1 Le montant des crédits budgétaires votés par programme au budget de l’année précédente est mensualisé, chaque tranche constituant une autorisation mensuelle de dépense
-appelée douzième provisoire.
+1 Le montant des crédits budgétaires par programme figurant au dernier budget voté est mensualisé, chaque tranche constituant une autorisation mensuelle de dépense appelée
+douzième provisoire.(2)
 2 L’ensemble des natures budgétaires, à l’exception de celles mentionnées ci‑après, constituent le périmètre d’application des douzièmes provisoires :
 a) les engagements découlant des dispositions du droit fédéral;
 b) les subventions aux personnes physiques faisant l’objet d’une loi de portée générale;
@@ -219,8 +220,8 @@ c) les accords internationaux ou intercantonaux;
 d) les provisions, les dépréciations d’actifs et les amortissements;
 e) les intérêts financiers;
 f) les autres charges découlant de l’application des normes comptables.
-3 Les crédits supplémentaires de l’année précédente, à l’exception des reports de crédits accordés, sont ajoutés aux crédits budgétaires de l’année pour toutes les natures du périmètre
-d’application.
+3 Les crédits supplémentaires accordés depuis le dernier budget voté, à l'exception des reports de crédits accordés, sont ajoutés aux crédits budgétaires de l'année pour toutes les
+natures du périmètre d'application.(2)
 4 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat.
 Art. 26 Exécution budgétaire sous le régime des douzièmes provisoires
 1 Le Conseil d’Etat peut engager les montants relevant de l’accomplissement de son activité ordinaire en respectant les budgets mensuels provisoires prévus.
@@ -235,6 +236,8 @@ principe des douzièmes provisoires.
 Art. 27 Vote du budget
 1 Le vote du budget par le Grand Conseil rend caduc le budget temporaire construit sur le principe des douzièmes provisoires.
 2 Les crédits supplémentaires octroyés sont annulés à la fin de la période des douzièmes provisoires.
+Art. 27A(2) Centimes additionnels
+Les centimes additionnels cantonaux au sens de l'article 289 de la loi générale sur les contributions publiques, du 9 novembre 1887, sont perçus selon la dernière loi budgétaire votée.
 
 Chapitre V Aspects budgétaires des financements spéciaux et fonds affectés
 Art. 28 Principes
@@ -266,7 +269,6 @@ figurant dans ces tableaux.
 
 Chapitre VII Systèmes de contrôle interne
 Art. 32 Systèmes de contrôle interne
-
 1 Les départements et autres entités instaurent et maintiennent les systèmes de contrôle interne définis par les articles 50 et 51 de la loi.
 2 Les départements et autres entités sont garants de la qualité, de l’exhaustivité, de l’exactitude et de la justification de l’information budgétaire et comptable transmise à la direction
 générale des finances de l’Etat.
@@ -358,11 +360,11 @@ e) de l’inventaire des actifs corporels et incorporels des systèmes d’infor
 f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre d.
 2 Pour le surplus, la direction générale des systèmes d’information exerce les compétences qui lui sont attribuées par le règlement sur l’organisation et la gouvernance des systèmes
+
 d’information et de communication, du 26 juin 2013.
 Art. 42 Départements et autres entités
 1 Les départements et autres entités, soit pour eux, en fonction de l’organisation choisie, leur secrétariat général ou leur direction financière, sont notamment responsables :
 a) de l’organisation et de la coordination du processus de planification financière du département ou de l’entité;
-
 b) du contrôle de la cohérence de leur planification financière avec le programme de législature;
 c) de l’identification de leurs besoins de fonctionnement et de l’estimation adéquate des ressources disponibles;
 d) de la présentation exhaustive de leurs charges et revenus dans le cadre du processus de préparation du budget;
@@ -453,11 +455,11 @@ H05 Admission à la circulation routière et à la navigation
 H06 Exécution des poursuites et faillites
 H07 Privation de liberté et mesures d’encadrement
 H09 Sécurité civile et armée
+
 I Justice
 I01 Pouvoir judiciaire
 J Mobilité
 J01 Transports et mobilité
-
 J02 Infrastructures routières et de transports publics
 K Santé
 K01 Réseau de soins
@@ -509,8 +511,11 @@ Entrée en vigueur
 27.08.2014
 
 20.05.2015
+29.06.2016
 
 27.05.2015
+01.01.2016
 
-Modification :
+Modifications :
 1. n.t. : 22/1
+2. n. : 1°cons., 27A; n.t. : 25/1, 25/3
