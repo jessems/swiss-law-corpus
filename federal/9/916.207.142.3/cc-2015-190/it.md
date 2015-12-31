@@ -4,8 +4,8 @@ sr: "916.207.142.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/190"
 title: "Ordinanza dell'UFAG del 24 marzo 2015 concernente il divieto di importare alcuni prodotti ortofrutticoli originari dell'India"
 lang: "it"
-version: "2015-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/190/20150415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-190-20150415-it-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/190/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-190-20160101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’UFAG
 concernente il divieto di importare alcuni prodotti
 ortofrutticoli originari dell’India
-del 24 marzo 2015 (Stato 15 aprile 2015)
+del 24 marzo 2015 (Stato 1° gennaio 2016)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 visto l’articolo 52 capoverso 6 dell’ordinanza del 27 ottobre 20101
@@ -46,14 +46,22 @@ Art. 4
 
 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 15 aprile 2015 con effetto sino al
+1 La
+
+presente ordinanza entra in vigore il 15 aprile 2015 con effetto sino al
 31 dicembre 2015.
+2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+
+2016.3
 
 RU 2015 1005
 1
 RS 916.20
 2
 [RU 2014 1263]
+3
+Introdotto dal n. I dell’O dell’UFAG del 7 dic. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5817).
 
 1
 
