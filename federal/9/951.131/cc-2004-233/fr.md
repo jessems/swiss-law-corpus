@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordonnance du 18 mars 2004 relative à la loi fédérale sur la Banque nationale suisse (Ordonnance de la Banque nationale, OBN)"
 short: "OBN"
 lang: "fr"
-version: "2015-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20150310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20150310-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la Banque nationale suisse
 (Ordonnance de la Banque nationale, OBN)
-du 18 mars 2004 (Etat le 10 mars 2015)
+du 18 mars 2004 (Etat le 1er janvier 2016)
 
 La Banque nationale suisse,
 vu les art. 15, al. 3, 17, al. 2, 18, al. 5, 20, al. 3, et 23, al. 1, de la loi
@@ -41,7 +41,7 @@ l’obligation faite aux banques de détenir des réserves minimales;
 
 c.2
 
-la surveillance des infrastructures des marchés financiers.
+la surveillance des infrastructures des marchés financiers d’importance systémique.
 
 Art. 2
 
@@ -63,12 +63,13 @@ c.5 direction d’un fonds de placement: toute société au sens de l’art. 28 
 du 23 juin 2006 sur les placements collectifs6;
 d.7 représentant d’un fonds de placement étranger: toute personne ou société au
 sens de l’art. 123 de la loi du 23 juin 2006 sur les placements collectifs;
+
 RO 2004 2033
 1
 RS 951.11
 2
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
 3
 RS 952.0
 4
@@ -78,9 +79,6 @@ Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avr. 2007, en vigueur de
 1er juil. 2007 (RO 2007 2791).
 6
 RS 951.31
-7
-Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avr. 2007, en vigueur depuis le
-1er juil. 2007 (RO 2007 2791).
 
 1
 
@@ -102,20 +100,18 @@ société de placement et société holding: toute personne morale, société ou
 corporation de droit public qui a pour but principal la gestion durable de participations et qui remplit les conditions fixées dans l’annexe à la présente
 ordonnance;
 
-h.11 infrastructure des marchés financiers: système de paiement, système de
-règlement des opérations sur titres, dépositaire central ou contrepartie centrale;
-i.12 système de paiement: tout dispositif qui repose sur des règles et procédures
-communes, formellement convenues, et sert à la compensation et au règlement de créances et engagements monétaires;
-j.13 système de règlement des opérations sur titres: tout dispositif qui repose sur
-des règles et procédures communes, formellement convenues, et sert à la
-compensation et au règlement d’opérations sur instruments financiers, en
-particulier sur titres;
-k.14 dépositaire central: tout dispositif qui repose sur des règles et procédures
-communes, formellement convenues, et sert à la conservation centralisée de
-titres;
-l.15 contrepartie centrale: tout dispositif qui repose sur des règles et procédures
-communes, formellement convenues, et intervient entre les parties à un contrat négocié sur un ou plusieurs marchés en se substituant au vendeur vis-àvis de chaque acheteur et à l’acheteur vis-à-vis de chaque vendeur;
-m.16 exploitant: toute personne ou société qui exploite une infrastructure des marchés financiers;
+h.11 infrastructure des marchés financiers d’importance systémique: un système
+de paiement, un dépositaire central ou une contrepartie centrale au sens de
+l’art. 22, al. 1, de la loi du 19 juin 2015 sur l’infrastructure des marchés
+financiers (LIMF)12;
+i.13 système de paiement: une organisation au sens de l’art. 81 LIMF;
+j.14 …
+k.15 dépositaire central: un exploitant au sens de l’art. 61, al. 1, LIMF;
+l.16 contrepartie centrale: une organisation au sens de l’art. 48 LIMF;
+m.17 exploitant: un dépositaire central ainsi que toute personne ou société qui
+exploite un système de paiement ou une contrepartie centrale;
+n.18 participant indirect: toute personne au sens de l’art. 2, let. e, LIMF;
+7
 8
 9
 10
@@ -124,43 +120,56 @@ m.16 exploitant: toute personne ou société qui exploite une infrastructure des
 13
 14
 15
+
 16
+
+17
+
+18
 
 2
 
+Nouvelle teneur selon le ch. I de l’O de la BNS du 12 avr. 2007, en vigueur depuis le
+1er juil. 2007 (RO 2007 2791).
 Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1987).
 RS 961.01
 RS 831.40
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+RS 958.1
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Abrogée par le ch. I de l’O de la BNS du 26 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 5307).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013 (RO 2013 1987). Nouvelle teneur
+selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5307).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013 (RO 2013 1987). Nouvelle teneur
+selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5307).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013 (RO 2013 1987). Nouvelle teneur
+selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5307).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013 (RO 2013 1987). Nouvelle teneur
+selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5307).
 
 O de la Banque nationale
 
 951.131
 
-n.17 participant indirect: toute société qui recourt aux services d’une infrastructure des marchés financiers par l’intermédiaire d’un participant direct;
-o.18 risque opérationnel: risque de dysfonctionnement d’une infrastructure des
+o.19 risque opérationnel: risque de dysfonctionnement d’une infrastructure des
 marchés financiers ou de pertes financières lié à l’inadéquation ou à la
 défaillance de procédures internes, aux personnes ou aux systèmes ou encore
 à des facteurs externes;
-p.19 risque commercial général: risque de perte, pour l’exploitant d’une infrastructure des marchés financiers, qui n’est pas lié directement à la défaillance
+p.20 risque commercial général: risque de perte, pour l’exploitant d’une infrastructure des marchés financiers, qui n’est pas lié directement à la défaillance
 d’un participant ou à d’autres risques de crédit et de liquidité. Les risques
 commerciaux généraux comprennent également le risque de pertes financières découlant de risques opérationnels ou stratégiques;
-q.20 fonds propres: fonds propres de base pouvant être pris en compte au sens de
-l’art. 18 de l’ordonnance du 29 septembre 2006 sur les fonds propres21;
-r.22 liquidités nettes: actifs réalisables à court terme, déduction faite des engagements à court terme;
-s.23 conditions de marché extrêmes mais plausibles: conditions définies en tenant
+q.21 fonds propres: fonds propres de base durs au sens des art. 21 à 26 de
+l’ordonnance du 1er juin 2012 sur les fonds propres22;
+r.23 liquidités nettes: actifs réalisables à court terme, déduction faite des engagements à court terme;
+s.24 conditions de marché extrêmes mais plausibles: conditions définies en tenant
 compte des fluctuations extrêmes de prix au cours des 30 dernières années,
 et des fluctuations de prix qui peuvent se produire à l’avenir.
 2 La Banque nationale définit d’autres termes dans l’annexe à la présente ordon-
@@ -169,41 +178,7 @@ nance et dans les formules utilisées pour les enquêtes.
 3 Pour le reste, les définitions utilisées par l’Autorité fédérale de surveillance des
 
 marchés financiers (FINMA) dans ses dispositions relatives à l’établissement des
-comptes des banques24 sont déterminantes.25
-
-17
-18
-19
-20
-21
-22
-23
-24
-25
-
-Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-RS 952.03
-Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Art. 23 à 27 de l’O du 17 mai 1972 sur les banques et les caisses d’épargne
-(RS 952.02) et Circ.-FINMA 2008/2 Comptabilité – banques, du 20 nov. 2008.
-Nouvelle teneur selon le ch. I de l’O de la BNS du 3 sept. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6373).
-
-3
-
-951.131
-
-Instituts de crédit
+comptes des banques25 sont déterminantes.26
 
 Chapitre 2
 Section 1
@@ -217,14 +192,42 @@ Objet
 
 La Banque nationale collecte les données statistiques nécessaires:
 a.
+19
+20
+21
+
+22
+23
+24
+25
+26
 
 à l’accomplissement de ses tâches de politique monétaire;
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013 (RO 2013 1987). Nouvelle teneur
+selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 5307).
+RS 952.03
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Introduite par le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Art. 23 à 27 de l’O du 17 mai 1972 sur les banques et les caisses d’épargne (RS 952.02) et
+Circ.-FINMA 2008/2 Comptabilité – banques, du 20 nov. 2008.
+Nouvelle teneur selon le ch. I de l’O de la BNS du 3 sept. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6373).
 
-b.
+3
 
-à l’accomplissement de ses tâches dans le domaine de la surveillance des
-systèmes de paiement et systèmes de règlement des opérations sur titres;
+951.131
 
+Instituts de crédit
+
+b.27 à l’accomplissement de ses tâches dans le domaine de la surveillance des
+infrastructures des marchés financiers d’importance systémique;
 c.
 
 au titre de sa contribution à la stabilité du système financier suisse;
@@ -263,6 +266,8 @@ Enquêtes
 
 1 L’annexe à la présente ordonnance fixe pour chaque enquête:
 
+27
+
 4
 
 a.
@@ -288,8 +293,6 @@ le plan de l’organisation, l’enquête porte sur l’ensemble des comptoirs (
 à l’étranger ou sur l’ensemble du groupe (comptoirs et filiales en Suisse et à
 l’étranger),
 
-O de la Banque nationale
-
 f.
 
 la fréquence à laquelle l’enquête doit être réalisée;
@@ -302,6 +305,11 @@ h.
 
 les autres modalités de l’enquête.
 
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+
+O de la Banque nationale
+
 951.131
 
 2 Si, pour remplir une tâche légale, la Banque nationale doit disposer d’urgence des
@@ -309,7 +317,7 @@ les autres modalités de l’enquête.
 données d’une enquête déterminée, elle fixe pour celle-ci, pendant une période
 limitée, un délai de remise et une fréquence s’écartant de ceux prévus dans l’annexe
 à la présente ordonnance.
-3 …26
+3 …28
 
 Art. 6
 
@@ -340,8 +348,8 @@ d.
 des mesures prévues pour la protection des données.
 
 3 Si une personne soumise à l’obligation de renseigner en fait la demande, la Banque
-
 nationale rend une décision en application de l’art. 52 LBN sur l’obligation de renseigner, sur l’objet de cette obligation et sur son étendue.
+
 Art. 7
 
 Consultation des personnes soumises à l’obligation de renseigner
@@ -350,7 +358,7 @@ La Banque nationale donne aux personnes soumises à l’obligation de renseigner
 leurs associations la possibilité de prendre position avant qu’elle adapte la présente
 ordonnance en vue:
 
-26
+28
 
 a.
 
@@ -410,7 +418,7 @@ nationale.
 3 Les tiers doivent démontrer qu’ils ont pris toutes les mesures techniques et organi-
 
 sationnelles nécessaires pour traiter ces données conformément à l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données27.
+14 juin 1993 relative à la loi fédérale sur la protection des données29.
 Art. 10
 
 Mode de communication des données
@@ -431,10 +439,10 @@ nées collectées de manière confidentielle. Elles veillent à ce que les donn�
 2 Les communications fournies par les personnes soumises à l’obligation de rensei-
 
 gner sont conservées, après leur exploitation, conformément à la loi fédérale du
-26 juin 1998 sur l’archivage28.
+26 juin 1998 sur l’archivage30.
 
-27
-28
+29
+30
 
 6
 
@@ -467,6 +475,7 @@ a.
 
 les pièces de monnaie courantes (sans les monnaies
 commémoratives ni les monnaies de thésaurisation):
+
 à 100 %
 
 b.
@@ -481,7 +490,7 @@ les avoirs en comptes de virement à la Banque nationale:
 
 à 100 %
 
-Art. 1429
+Art. 1431
 
 Engagements déterminants
 
@@ -523,7 +532,7 @@ détenir des réserves minimales en vertu des art. 17 et 18 LBN ne sont pas dét
 banques et la Banque nationale ne sont pas déterminants pour le calcul des réserves
 minimales.
 
-29
+31
 
 Nouvelle teneur selon le ch. I de l’O de la BNS du 7 mai 2014, en vigueur depuis le
 1er janv. 2015 (RO 2014 3023).
@@ -538,17 +547,24 @@ Instituts de crédit
 Montant des réserves minimales et accomplissement de l’exigence
 en matière de réserves minimales
 
-1 Les réserves minimales à détenir s’élèvent à 2,5 % de la moyenne des montants
+1 Les banques, les infrastructures des marchés financiers, les négociants en valeurs
 
-que les engagements déterminants ont atteints à la fin de chacun des trois mois précédant la période d’application concernée.
-2 L’exigence en matière de réserves minimales doit être remplie en moyenne d’une
+mobilières et les titulaires d’une autorisation visés à l’art. 13, al. 2, de la loi du
+23 juin 2006 sur les placements collectifs32 sont tenus de fournir à la Banque nationale des données statistiques sur leurs activités.33
+2 La Banque nationale peut collecter auprès d’autres personnes physiques et morales,
 
-période d’application qui va du 20 d’un mois au 19 du mois suivant.
+notamment auprès des émetteurs d’instruments de paiement ou des exploitants de
+systèmes de traitement, de compensation et de règlement du trafic des paiements,
+des assurances, des institutions de prévoyance professionnelle, des sociétés de
+placement et des sociétés holding, des données statistiques relatives à leurs activités
+dans la mesure où ces données sont nécessaires pour suivre l’évolution des marchés
+financiers, pour acquérir une vue d’ensemble du trafic des paiements et pour établir
+la balance des paiements et la statistique de la position extérieure nette.
 3 La moyenne selon l’al. 2 est obtenue en divisant la somme des montants que les
-
 actifs prévus à l’art. 13 atteignent chaque jour, à la clôture, par le nombre de jours
 civils de la période d’application. Pour les samedis, dimanches et jours fériés, les
 montants du jour ouvrable qui précède sont pris en compte.
+
 Art. 16
 
 Obligation de fournir des preuves
@@ -557,6 +573,69 @@ Les banques remettent à la Banque nationale, au plus tard à la fin du mois qui
 l’achèvement d’une période d’application, un relevé attestant qu’elles détenaient
 pendant cette période les réserves minimales prescrites. La Banque nationale définit,
 dans des directives, la forme et les autres modalités du relevé.
+
+Section 1a
+
+Stabilité du système financier34
+
+Art. 16a35
+1 Les participants aux marchés financiers fournissent à la Banque nationale, lorsque
+
+celle-ci le demande, tous les renseignements et documents dont elle a besoin pour
+s’acquitter de ses tâches au sens de l’art. 5, al. 2, let. e. Ils fournissent notamment
+des informations sur:
+
+32
+33
+34
+35
+
+8
+
+a.
+
+leur évaluation de l’évolution du marché et l’identification des facteurs de
+risque importants;
+
+b.
+
+leur exposition aux facteurs de risque à déterminer par la Banque nationale;
+
+RS 951.31
+Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Introduit par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Introduit par le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés
+financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+
+O de la Banque nationale
+
+c.
+
+951.131
+
+leur capacité de résistance face aux atteintes portées à la stabilité du système
+financier.
+
+2 La Banque nationale informe la FINMA de son intention de demander des renseignements et des documents. Elle renonce à sa demande si les informations sont
+disponibles ailleurs ou accessibles facilement, notamment auprès de la FINMA.
+3 Elle informe le participant aux marchés financiers concerné:
+
+a.
+
+du but de sa demande;
+
+b.
+
+de la nature et de la portée des renseignements et des documents demandés;
+
+c.
+
+de l’utilisation prévue des renseignements et des documents.
+
+4 Elle communique à la FINMA le résultat de sa demande d’informations.
+
 Art. 17
 
 Pénalité sous forme d’intérêts
@@ -568,136 +647,120 @@ Banque nationale pour le nombre de jours de la période d’application concern�
 taux d’intérêt est supérieur de 4 points à la moyenne, pour la période d’application
 concernée, du taux de l’argent au jour le jour en francs. Le SARON (fixing à la fin
 de la journée de négoce) sert de base de calcul. Un montant minimal de 500 francs
-est dû en cas de non-respect de l’exigence.30
+est dû en cas de non-respect de l’exigence.36
 2 La Banque nationale invite la banque à verser les intérêts au plus tard à la fin du
 
 deuxième mois qui suit l’achèvement de la période d’application. Si la banque
 n’accepte pas de verser les intérêts, elle peut demander, dans un délai de 30 jours,
 qu’une décision susceptible de recours soit rendue en vertu de l’art. 52 LBN.
 
-30
-
-8
-
-Nouvelle teneur selon le ch. I de l’O de la BNS du 3 sept. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6373).
-
-O de la Banque nationale
-
-951.131
-
-Chapitre 4 Surveillance des infrastructures des marchés financiers31
-Section 132
+Chapitre 4
+Surveillance des infrastructures des marchés financiers d’importance
+systémique37
+Section 138
 Détermination des infrastructures des marchés
 financiers et des processus opérationnels d’importance systémique
 Art. 18
 
 Obligation d’informer
 
-1 L’obligation
-
-d’informer au sens de l’art. 20, al. 1, LBN visant les exploitants
-d’infrastructures des marchés financiers, s’applique:
-a.
-
-aux exploitants de systèmes de paiement par lesquels des paiements pour
-une somme (brute) dépassant 25 milliards de francs sont réglés au cours
-d’un exercice annuel;
-
-b.
-
-aux exploitants de systèmes de règlement des opérations sur titres, de dépositaires centraux et de contreparties centrales.
-
-2 L’obligation d’informer s’applique avant même que l’infrastructure des marchés
-
-financiers n’entre en activité; les exploitants de systèmes de paiement sont soumis à
-cette exigence uniquement s’il faut s’attendre à ce que la somme prévue à l’al. 1,
-let. a, soit atteinte dans la première année qui suit le commencement de l’activité.
-Art. 19
-
-Procédure
-
-1 La Banque nationale établit:
+1 L’obligation d’informer au sens de l’art. 20, al. 1, LBN s’applique:
 
 a.
 
-si une infrastructure des marchés financiers est importante pour la stabilité
-du système financier suisse au sens de l’art. 20, al. 2, LBN; et
+36
+37
+38
 
-b.
-
-quels processus opérationnels d’une infrastructure des marchés financiers
-d’importance systémique sont importants pour la stabilité du système financier suisse.
-
-2 Elle demande à l’exploitant de lui fournir les informations et documents néces-
-
-saires dans un délai donné et fixe la forme sous laquelle ils doivent être remis.
-3 Avant d'établir le constat au sens de l’al. 1, elle donne à l’exploitant la possibilité
-
-de prendre position et consulte la FINMA.
-4 Elle informe par écrit l’exploitant de son constat au sens de l’al. 1.
-5 Si l’exploitant n’est pas d’accord avec le constat de la Banque nationale, il peut
-
-demander, dans un délai de 30 jours, qu’elle rende une décision sujette à recours, au
-sens de l’art. 52 LBN.
-
-31
-32
-
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
+aux systèmes de paiement par lesquels des paiements d’un montant (brut)
+supérieur à 25 milliards de francs sont effectués au cours d’un exercice;
+Nouvelle teneur selon le ch. I de l’O de la BNS du 3 sept. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6373).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
 
 9
 
 951.131
-Art. 20
 
 Instituts de crédit
+
+b.
+
+aux dépositaires centraux;
+
+c.
+
+aux contreparties centrales.
+
+2 Le taux des réserves minimales ne doit pas dépasser 4 % des engagements à court
+
+terme en francs suisses des banques. Sont considérés comme engagements à court
+terme les engagements à vue ou d’une durée résiduelle de trois mois au plus ainsi
+que les engagements résultant de dépôts de clients résiliables (sans les capitaux de la
+prévoyance liée). Dans la mesure où le but de la loi le permet, certaines catégories
+d’engagements peuvent être libérées partiellement ou totalement de l’obligation
+d’être couvertes par des réserves minimales.39
+Art. 19
+
+Procédure
+
+1 La Banque nationale détermine par voie de décision les infrastructures des marchés
+
+financiers et leurs processus opérationnels qui sont d’importance systémique au sens
+de l’art. 22 LIMF40.
+2 Elle demande à l’exploitant de lui fournir les informations et documents néces-
+
+saires dans un délai donné et fixe la forme sous laquelle ils doivent être remis.
+3 Avant de déterminer qu’une infrastructure des marchés financiers est d’importance
+
+systémique et quels sont ses processus opérationnels d’importance systémique, elle
+donne à l’exploitant la possibilité de prendre position. S’il s’agit d’une infrastructure
+des marchés financiers soumise à autorisation au sens de l’art. 4 LIMF, elle consulte
+la FINMA.
+Art. 20
 
 Critères définissant les infrastructures des marchés financiers
 d’importance systémique
 
-1 Une infrastructure des marchés financiers est importante pour la stabilité du sys-
+Pour déterminer si un système de paiement, un dépositaire central ou une contrepartie centrale est d’importance systémique au sens de l’art. 22, al. 1, LIMF41, la
+Banque nationale tient compte en particulier:
 
-tème financier suisse:
+39
+40
+41
+
+10
+
 a.
 
-si sa non-disponibilité, découlant en particulier de problèmes techniques ou
-opérationnels ou de difficultés financières de l’exploitant, peut causer de
-lourdes pertes ou de graves problèmes de liquidités ou opérationnels à des
-intermédiaires financiers ou à d’autres infrastructures des marchés financiers, ou provoquer des perturbations graves sur les marchés financiers; ou
-
-b.
-
-si des difficultés de paiement ou de livraison chez certains de ses participants peuvent se répercuter par cette infrastructure à d’autres participants ou
-à des infrastructures des marchés financiers liées, et peuvent causer à ceux-ci
-de lourdes pertes ou de graves problèmes de liquidités ou opérationnels, ou
-provoquer des perturbations graves sur les marchés financiers.
-
-2 La Banque nationale détermine si une infrastructure des marchés financiers est
-
-importante pour la stabilité du système financier suisse en tenant compte en particulier:
-a.
-
-des opérations qui sont compensées ou réglées par cette infrastructure; à cet
-effet, elle examine notamment s’il s’agit d’opérations de change, si elles sont
+des opérations qui sont compensées ou réglées par l’infrastructure; à cet effet, elle examine notamment s’il s’agit d’opérations de change, si elles sont
 passées sur le marché monétaire ou sur le marché des capitaux, si elles portent sur des produits dérivés ou si elles facilitent la mise en œuvre de la politique monétaire;
 
 b.
 
 du nombre et du montant des opérations qui sont compensées ou réglées par
-cette infrastructure;
+l’infrastructure;
 
 c.
 
 des monnaies dans lesquelles les opérations sont compensées ou réglées par
-cette infrastructure;
+l’infrastructure;
 
 d.
 
-du nombre, de la valeur nominale et de la monnaie d’émission des instruments financiers conservés de façon centralisée;
+du nombre, de la valeur nominale et de la monnaie d’émission des instruments financiers conservés ou gérés de façon centralisée par l’infrastructure;
+
+Nouvelle teneur selon le ch. 8 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des
+marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+RS 958.1
+RS 958.1
+
+O de la Banque nationale
+
+951.131
 
 e.
 
@@ -710,57 +773,31 @@ des liens existant avec d’autres infrastructures des marchés financiers;
 g.
 
 de la possibilité, pour les participants, de recourir à court terme à une autre
-infrastructure des marchés financiers ou à d’autres processus de compensation et de règlement pour leurs opérations et des risques qui en découlent;
+infrastructure des marchés financiers ou à d’autres processus de compensation et de règlement pour leurs opérations, et des risques qui en découlent;
 
 h.
 
-des risques de crédit et de liquidité liés à l’exploitation de cette infrastructure.
+des risques de crédit et de liquidité liés à l’exploitation de l’infrastructure.
 
-Art. 20a
+Art. 20a et 21
+Abrogés
 
-Critères définissant les processus opérationnels
-d’importance systémique
+Section 242
+Exigences spéciales applicables aux infrastructures des marchés
+financiers d’importance systémique43
+Art. 21a44
 
-Un processus opérationnel d’une infrastructure des marchés financiers est d’importance systémique:
+Applicabilité des exigences spéciales
 
-10
+1 Les infrastructures des marchés financiers d’importance systémique qui ne sont pas
 
-O de la Banque nationale
+soumises à l’autorisation ni à la surveillance de la FINMA au sens de l’art. 4 LIMF45
+sont assujetties à l’ensemble des exigences spéciales ci-après.
+2 Les infrastructures des marchés financiers d’importance systémique soumises à
 
-951.131
-
-a.
-
-si sa non-disponibilité peut causer de lourdes pertes ou de graves problèmes
-de liquidités ou opérationnels à des intermédiaires financiers ou à d’autres
-infrastructures des marchés financiers, ou provoquer des perturbations
-graves sur les marchés financiers; et
-
-b.
-
-si les participants ne peuvent lui substituer à court terme aucun autre processus opérationnel.
-
-Art. 21
-
-Exemption de l’obligation de respecter des exigences minimales
-
-La Banque nationale peut exempter totalement ou partiellement l’exploitant d’une
-infrastructure des marchés financiers ayant son siège à l’étranger de l'obligation de
-respecter les exigences minimales définies aux art. 22 à 34 et les obligations définies
-aux art. 35 à 37:
-a.
-
-si cette infrastructure est soumise à une surveillance équivalente de la part
-d’une autorité étrangère; et
-
-b.
-
-si cette autorité est prête à collaborer avec la Banque nationale au sens de
-l’art. 21 LBN.
-
-Section 233
-Exigences minimales relatives aux infrastructures des marchés
-financiers d’importance systémique
+l’autorisation et à la surveillance de la FINMA au sens de l’art. 4 LIMF sont assujetties uniquement aux exigences prévues aux art. 23, 24, al. 4 à 6, 24a, 25c, 27, al. 1 et
+2, 28, 28a à 28d, 29, 30, al. 1 et 3, 32 à 32c et 34, ainsi qu’aux obligations prévues à
+la section 3 à l’exception de l’art. 36, al. 1, let. h.
 Art. 22
 
 Gestion d’entreprise et organisation
@@ -768,6 +805,12 @@ Gestion d’entreprise et organisation
 1 L’exploitant établit des règles et des procédures appropriées en matière de gestion
 
 d’entreprise. Il met en place en particulier:
+
+42
+43
+44
+45
+
 a.
 
 une structure et des principes organisationnels réglant les tâches, les responsabilités, les compétences et les obligations de rendre compte du conseil
@@ -778,7 +821,20 @@ b.
 une gestion des risques permettant d’identifier, de mesurer, de piloter et de
 surveiller les risques;
 
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Introduit par le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+RS 958.1
+
+11
+
+951.131
 c.
+
+Instituts de crédit
 
 un système de contrôle interne garantissant notamment le respect des dispositions légales, des dispositions des autorités de surveillance et de contrôle et
 des prescriptions internes de l’entreprise (compliance).
@@ -786,26 +842,8 @@ des prescriptions internes de l’entreprise (compliance).
 2 Il se dote d’instruments permettant de déterminer les besoins des participants en
 
 matière de prestations de l’infrastructure des marchés financiers.
-3 La contrepartie centrale dispose d’un comité des risques comprenant des représen-
+3 et 4 …46
 
-tants des participants directs et indirects et des membres non exécutifs du conseil
-d’administration.
-
-33
-
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-
-11
-
-951.131
-
-Instituts de crédit
-
-4 Les exigences selon les al. 1 à 3 ne s’appliquent pas si l’exploitant est soumis à la
-
-surveillance de la FINMA et qu’il est de ce fait tenu d’appliquer des dispositions
-identiques.
 Art. 22a
 
 Conseil d’administration, direction et révision interne
@@ -825,10 +863,8 @@ sens de l’art. 32b, al. 4.
 au conseil d’administration ou à l’un de ses comités. Elle dispose de ressources
 suffisantes, d’un droit d’examen et d’un droit d’accès illimités pour l’ensemble des
 documents, supports de données et systèmes de traitement de l’information.
-5 Les exigences selon les al. 1 à 4 ne s’appliquent pas si l’exploitant est soumis à la
+5 …47
 
-surveillance de la FINMA et qu’il est de ce fait tenu d’appliquer des dispositions
-identiques.
 Art. 22b
 
 Documentation et conservation
@@ -836,14 +872,8 @@ Documentation et conservation
 1 L’exploitant enregistre les principales prestations fournies et les principales activi-
 
 tés exercées, et conserve la totalité des enregistrements pour une durée de dix ans.
-2 La contrepartie centrale assure notamment l’enregistrement standardisé de tous les
+2 et 3 …48
 
-détails des opérations qu’elle compense, des créances et engagements de ses participants, et de ses communications à des personnes morales qui collectent et conservent
-les enregistrements relatifs aux produits dérivés (référentiels centraux).
-3 Les exigences selon les al. 1 et 2 ne s’appliquent pas si l’exploitant est soumis à la
-
-surveillance de la FINMA et qu’il est de ce fait tenu d’appliquer des dispositions
-identiques.
 Art. 23
 
 Bases contractuelles
@@ -851,6 +881,10 @@ Bases contractuelles
 1 Les bases contractuelles de l’infrastructure des marchés financiers fixent notam-
 
 ment:
+
+46
+47
+48
 
 12
 
@@ -863,13 +897,20 @@ b.
 
 les droits et obligations de l’exploitant et des participants;
 
-c.
-
-les règles et procédures régissant l’exploitation de l’infrastructure des marchés financiers;
+Abrogés par le ch. I de l’O de la BNS du 26 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 5307).
+Abrogé par le ch. I de l’O de la BNS du 26 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 5307).
+Abrogés par le ch. I de l’O de la BNS du 26 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 5307).
 
 O de la Banque nationale
 
 951.131
+
+c.
+
+les règles et procédures régissant l’exploitation de l’infrastructure des marchés financiers;
 
 d.
 
@@ -915,21 +956,15 @@ e.
 
 les règles et procédures applicables en cas de défaillance d’un participant;
 
-f.
+f.49
 
-les règles et procédures au sens de l’art. 24b qui lui permettent de détenir,
-d’enregistrer et de transférer de façon séparée les garanties et les créances et
-engagements de participants directs et indirects;
+…
 
 g.
 
 le nombre et le montant agrégés des opérations;
 
-h.
-
-le nombre, la valeur nominale et la monnaie d’émission des titres conservés
-de façon centralisée;
-
+h.50 …
 i.
 
 la tarification des prestations fournies par l’infrastructure des marchés financiers, ainsi que les conditions d’octroi de réductions.
@@ -946,10 +981,14 @@ Admission et exclusion
 
 d’accroître l’efficacité de l’infrastructure des marchés financiers et que ces effets ne
 peuvent être atteints par d’autres mesures. Il peut notamment soumettre la participation à des critères opérationnels, techniques, financiers ou juridiques.
-3 S’il souhaite restreindre l’accès à ses prestations pour des raisons d’efficacité, la
 
-Banque nationale, lorsqu’elle examine le cas, consulte la Commission de la concurrence.
-4 Il surveille en permanence le respect des conditions de participation.
+49
+50
+
+Abrogée par le ch. I de l’O de la BNS du 26 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 5307).
+Abrogée par le ch. I de l’O de la BNS du 26 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 5307).
 
 13
 
@@ -957,6 +996,10 @@ Banque nationale, lorsqu’elle examine le cas, consulte la Commission de la con
 
 Instituts de crédit
 
+3 S’il souhaite restreindre l’accès à ses prestations pour des raisons d’efficacité, la
+
+Banque nationale, lorsqu’elle examine le cas, consulte la Commission de la concurrence.
+4 Il surveille en permanence le respect des conditions de participation.
 5 Il fixe les critères et les modalités de suspension et d’exclusion des participants qui
 
 ne remplissent plus les conditions.
@@ -994,58 +1037,7 @@ après la défaillance d’un participant.
 
 3 L’exploitant vérifie et teste ces règles et procédures au moins une fois par an.
 
-Art. 24b
-
-Séparation et transmissibilité
-
-1 La contrepartie centrale conserve des enregistrements et tient une comptabilité
-
-séparés qui lui permettent de distinguer:
-a.
-
-les garanties, créances et engagements de ses participants de ses propres actifs, créances et engagements;
-
-b.
-
-les garanties, créances et engagements d’un participant direct de ceux des
-autres participants directs;
-
-c.
-
-les garanties, créances et engagements détenus au nom d’un participant indirect de ceux du participant direct correspondant, pour autant que le participant direct ne fasse pas lui-même une telle distinction ou ne soit pas tenu de
-le faire.
-
-2 La
-
-contrepartie centrale propose à chaque participant direct de détenir et
-d’enregistrer ensemble (ségrégation collective des clients) ou séparément (ségrégation individuelle par client) les garanties, créances et engagements des participants
-indirects qui ont accès à elle par le participant direct.
-
-3 Elle prévoit des procédures permettant le transfert des garanties, créances et enga-
-
-gements détenus par un participant défaillant pour le compte d’un participant indirect vers un autre participant désigné par ce dernier pour autant:
-a.
-
-14
-
-que la transmissibilité soit autorisée dans le cadre des ordres juridiques déterminants; et
-
-O de la Banque nationale
-
-b.
-
-951.131
-
-que l’autre participant se soit engagé par contrat vis-à-vis du participant indirect à reprendre ses garanties et ses créances et engagements.
-
-4 Si la transmissibilité aux termes de l’al. 3 n’est pas possible, les contreparties
-
-centrales prévoient une procédure qui offre une protection comparable des garanties
-et créances et engagements des participants indirects.
-5 Les dépositaires centraux de titres séparent, dans les titres dont ils assurent la
-
-conservation centralisée, ceux de chaque participant d’avec ceux de tous les autres et
-d’avec leurs propres actifs. Ils favorisent la séparation des titres de chaque participant direct d’avec ceux des participants indirects qui ont accès à eux par le participant direct.
+Art. 24b51
 Art. 25
 
 Moyens de paiement
@@ -1066,44 +1058,47 @@ Règlement définitif
 1 Les règles de l’infrastructure des marchés financiers fixent le moment à partir
 
 duquel:
+
+51
+
+14
+
+Abrogé par le ch. I de l’O de la BNS du 26 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 5307).
+
+O de la Banque nationale
+
+951.131
+
 a.
 
-un ordre de paiement ou de transfert de titres ne peut plus être modifié ou
-révoqué;
+l’ordre de paiement d’un participant ne peut plus être modifié ou révoqué;
 
 b.
 
-un paiement ou un transfert de titres est réglé.
+un paiement est réglé.52
 
 2 L’infrastructure des marchés financiers règle les paiements et les transferts de titres
 
 en temps réel, et au plus tard à la fin du jour de valeur.
-Art. 25b
+Art. 25b53
 
-Infrastructures des marchés financiers pour le règlement
-d’engagements liés
+Règlement d’engagements liés
 
-L’exploitant d’une infrastructure des marchés financiers destinée au règlement
-d’engagements liés entre eux permet aux participants d’éviter les risques de règlement; à cette fin, il garantit qu’un engagement n’est réglé que si le règlement de
-l’autre engagement est assuré.
+L’exploitant d’une infrastructure des marchés financiers permet aux participants
+d’éviter les risques de règlement; à cette fin, il garantit qu’en cas d’engagements liés
+entre eux, l’un n’est réglé que si le règlement de l’autre est assuré.
 Art. 25c
 
-Dépositaires centraux de titres
+Dépositaires centraux54
 
-1 Les dépositaires centraux de titres établissent des règles, des procédures et des
+1 Les dépositaires centraux établissent des règles, des procédures et des mécanismes
 
-mécanismes de contrôle permettant de réduire au minimum les risques découlant de
-la conservation et du transfert de titres.
+de contrôle permettant de limiter le plus possible les risques découlant de la conservation et du transfert de titres.55
 2 Ils offrent à leurs participants la possibilité de détenir les titres sous une forme
 
 immobilisée ou sous une forme dématérialisée en les inscrivant dans un compte de
 titres.
-15
-
-951.131
-
-Instituts de crédit
-
 3 Pour les titres qu’ils conservent de façon centralisée, ils interdisent aux participants
 
 tout découvert sur les comptes de titres.
@@ -1131,6 +1126,27 @@ processus opérationnels d’importance systémique.
 2 Le plan comprend notamment une description des mesures que l’exploitant doit
 
 prendre et des ressources nécessaires à la mise en œuvre de ces mesures. Il prévoit
+
+52
+53
+54
+55
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+
+15
+
+951.131
+
+Instituts de crédit
+
 un délai approprié permettant aux participants de se raccorder à une autre infrastructure.
 Art. 27
 
@@ -1139,7 +1155,8 @@ Principes de la gestion des risques
 1 L’exploitant
 
 établit une méthode d’identification, de mesure, de gestion et de
-surveillance intégrés des principaux risques, et particulièrement des risques juridiques, des risques opérationnels, des risques de crédit et des risques de liquidité.
+surveillance intégrées des principaux risques, et particulièrement des risques juridiques, des risques commerciaux, des risques opérationnels, des risques de crédit et
+des risques de liquidité.56
 
 2 Il met en place des procédures et des instruments de gestion des risques de crédit et
 
@@ -1160,6 +1177,10 @@ procédures et d’instruments adéquats.
 
 à-vis de chaque participant, les risques de crédit, tant effectifs que potentiels, avec
 un niveau de confiance élevé. Il vérifie régulièrement que cette exigence est respectée.
+3 Il évite toute concentration de risques liés aux garanties. Il fixe des limites de
+
+concentration afin de favoriser la diversification des garanties et vérifie que ces
+limites sont respectées. Il s’assure que les participants ne fournissent pas de garanties susceptibles de subir de fortes pertes de valeur s’ils sont défaillants.57
 Art. 28a
 
 Garanties
@@ -1167,12 +1188,6 @@ Garanties
 1 Pour couvrir les risques, l’exploitant accepte exclusivement des garanties liquides
 
 présentant de faibles risques de crédit et de marché.
-16
-
-O de la Banque nationale
-
-951.131
-
 2 Il évalue les garanties avec prudence. Il applique des décotes qui sont appropriées
 
 même dans des conditions de marché extrêmes mais plausibles, et les valide régulièrement.
@@ -1181,6 +1196,21 @@ même dans des conditions de marché extrêmes mais plausibles, et les valide r�
 concentration afin de favoriser la diversification des garanties et vérifie que ces
 limites sont respectées. Il s’assure que les participants ne livrent pas de garanties
 susceptibles de subir de fortes pertes de valeur s’ils sont défaillants.
+
+56
+57
+
+16
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Introduit par le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+
+O de la Banque nationale
+
+951.131
+
 4 Il veille à pouvoir disposer des garanties en temps opportun. Cela s’applique no-
 
 tamment aux garanties:
@@ -1237,12 +1267,7 @@ d.
 
 contributions au fonds de défaillance des participants non défaillants.
 
-17
-
-951.131
 Art. 28c
-
-Instituts de crédit
 
 Calcul des marges des contreparties centrales
 
@@ -1250,13 +1275,22 @@ Calcul des marges des contreparties centrales
 
 auxquels serait exposée la contrepartie centrale concernée en cas de défaillance du
 participant, en raison des variations de prix de marché attendues sur une durée
-appropriée, avec un niveau de confiance d’au moins 99,5 % pour les produits dérivés
-négociés hors bourse et 99% pour les autres instruments financiers.
+appropriée, avec un niveau de confiance d’au moins 99 %. Le niveau de confiance
+est d’au moins 99,5 % pour les produits dérivés négociés hors bourse, sauf s’ils
+
+17
+
+951.131
+
+Instituts de crédit
+
+présentent les mêmes caractéristiques de risque que les produits dérivés négociés en
+bourse.58
 2 La durée appropriée visée à l’al. 1 correspond à la durée écoulée entre le dernier
 
 versement de marge de variation et la date attendue pour la liquidation ou la couverture des créances et engagements en cas de défaillance d’un participant. Elle est d’au
-moins cinq jours ouvrables pour les produits dérivés négociés hors bourse et d’au
-moins deux jours ouvrables pour les autres instruments financiers.
+moins deux jours ouvrables. Elle est d’au moins cinq jours ouvrables pour les produits dérivés négociés hors bourse, sauf s’ils présentent les mêmes caractéristiques
+de risque que les produits dérivés négociés en bourse.59
 3 Pour calculer les dépôts de garantie initiaux, les contreparties centrales se réfèrent
 
 aux variations de prix de marché des instruments financiers sous-jacents aux
@@ -1305,7 +1339,15 @@ de crédit et sa mise en œuvre.
 
 l’al. 1, elles prennent les mesures nécessaires pour satisfaire aux exigences.
 
+58
+59
+
 18
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
 
 O de la Banque nationale
 
@@ -1344,47 +1386,16 @@ la défaillance du principal fournisseur de liquidités pour chacune des cinq
 monnaies dans lesquelles l’infrastructure des marchés financiers présente les
 obligations de paiement les plus élevées.
 
-4 Sont considérés comme liquidités au sens de l'al. 2 dans une monnaie dite de
+4 Sont considérés comme liquidités au sens de l’al. 2 dans une monnaie dite de
 
-référence:
-a.
-
-les avoirs en espèces détenus dans cette monnaie auprès d’une banque centrale ou d’un établissement financier solvable;
-
-b.
-
-les avoirs en espèces qui sont libellés dans d’autres monnaies et qu’il est
-possible de convertir en temps opportun dans la monnaie de référence par
-des opérations de change;
-
-c.
-
-les limites non couvertes (lignes de crédit) fixées par contrat, ouvertes et utilisables sans nouvelle décision d’octroi de crédit, dans la monnaie de référence, auprès d’un établissement financier solvable;
-
-d.
-
-les garanties, au sens de l’art. 28a, et actifs qu’il est possible de convertir en
-temps opportun, par des opérations de vente, en avoirs en espèces dans la
-monnaie de référence;
-
-e.
-
-les garanties, au sens de l’art. 28a, et actifs qu’il est possible, en temps
-opportun, de convertir en avoirs en espèces dans la monnaie de référence
-auprès de banques centrales ou d’établissements financiers solvables, au
-moyen de lignes de crédit couvertes fixées par contrat ou de limites pour
-pensions de titres fixées par contrat.
-
+référence les avoirs en espèces, les lignes de crédit et les garanties visés aux art. 50,
+al. 1, et 58, al. 1, de l’ordonnance du 25 novembre 2015 sur l’infrastructure des
+marchés financiers, (OIMF)60.61
 5 L’exploitant diversifie ses fournisseurs de liquidités et évite la concentration de
 
-risques pour les garanties et les actifs au sens de l’al. 4, let. d et e.
+risques pour les garanties et les actifs au sens des art. 50, al. 1, let. d et e, et 58, al. 1,
+let. d et e, OIMF.62
 6 L’exploitant:
-
-19
-
-951.131
-
-Instituts de crédit
 
 a.
 
@@ -1405,6 +1416,22 @@ placement au moyen de procédures et d’instruments appropriés.
 2 S’il conserve auprès de tiers ses propres actifs ou des garanties et des actifs appar-
 
 tenant à des participants, il est tenu de réduire les risques y afférents. Il conserve
+60
+61
+62
+
+RS 958.11
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+
+19
+
+951.131
+
+Instituts de crédit
+
 notamment les garanties et les actifs auprès d’établissements financiers solvables
 faisant si possible l’objet d’une surveillance et prend les mesures nécessaires pour
 que ces garanties et ces actifs soient disponibles en cas de besoin.
@@ -1426,12 +1453,13 @@ au moyen de procédures et d’instruments appropriés.
 des fonds propres et des liquidités nettes. Ceux-ci doivent permettre la mise en
 œuvre du plan au sens de l’art. 26; les dépenses courantes d’exploitation doivent
 toutefois être couvertes pendant une période d’au moins six mois.
-3 Les garanties et autres ressources financières spécialement affectées, notamment
+3 Les
 
-les fonds propres au sens de l’art. 28b, al. 4, let. c, qui sont utilisées pour couvrir les
-pertes résultant de la défaillance de participants ou d’autres risques de crédit et de
-liquidité conformément aux art. 28, 28b, 28c et 29, ne sont pas prises en compte
-pour satisfaire à l’exigence définie à l’al. 2.
+garanties et autres ressources financières spécialement affectées qui sont
+utilisées pour couvrir les pertes résultant de la défaillance de participants ou d’autres
+risques de crédit et de liquidité conformément aux art. 28 et 29 ne sont pas prises en
+compte pour satisfaire à l’exigence définie à l’al. 2.63
+
 4 L’exploitant établit un plan pour se procurer des fonds propres supplémentaires si
 
 ceux-ci ne remplissent plus l’exigence au sens de l’al. 2.
@@ -1443,14 +1471,7 @@ L’exploitant identifie, mesure, gère et surveille ses risques opérationnels 
 de procédures et d’instruments appropriés en vue de garantir notamment la sécurité
 de l’information et la continuité des processus opérationnels. Ce faisant, il se base
 sur des normes reconnues.
-
-20
-
-O de la Banque nationale
-
 Art. 32a
-
-951.131
 
 Sécurité de l’information
 
@@ -1464,6 +1485,18 @@ confidentialité, la reproductibilité, l’authenticité, l’imputabilité et 
 des informations, notamment des données relatives aux opérations compensées ou
 réglées par l’intermédiaire de l’infrastructure des marchés financiers (objectifs de
 sécurité de l’information).
+
+63
+
+20
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+
+O de la Banque nationale
+
+951.131
+
 3 Il prend des mesures organisationnelles et techniques afin d’atteindre les objectifs
 
 de sécurité de l’information, et ce tant en période normale d’exploitation que lors de
@@ -1514,20 +1547,13 @@ enregistrer et surveiller les interventions dans le système de traitement de
 l’information, telles que les adaptations de logiciels ou les modifications de
 paramètres;
 
-j.
-
-enregistrer et évaluer rapidement et de manière standardisée les erreurs de
-traitement et les perturbations affectant le système de traitement de l’information.
-
+j.64 enregistrer, évaluer et corriger rapidement et de manière standardisée les
+erreurs de traitement et les perturbations affectant le système de traitement
+de l’information, et éviter qu’elles ne se reproduisent.
 4 L’exploitant réexamine régulièrement la pertinence et la réalisation des objectifs de
 sécurité de l’information au sens de l’al. 2.
 
-21
-
-951.131
 Art. 32b
-
-Instituts de crédit
 
 Continuité de l’activité
 
@@ -1540,6 +1566,18 @@ d’importance systémique, ou de les rétablir en temps opportun.
 techniques, données, prestataires externes) pour chaque domaine d’activité et évalue
 les conséquences d’une défaillance partielle ou complète de ces ressources sur les
 processus opérationnels, et notamment ceux d’importance systémique (analyse des
+
+64
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+
+21
+
+951.131
+
+Instituts de crédit
+
 incidences opérationnelles). Cette évaluation porte également sur les interdépendances entre domaines et les dépendances vis-à-vis de prestataires externes.
 3 L’exploitant détermine, sur la base de l’analyse des incidences opérationnelles, la
 
@@ -1573,26 +1611,30 @@ l’exploitant est, en particulier, en mesure de poursuivre dans un autre centre
 processus opérationnels d’importance systémique, dans les deux heures suivant la
 défaillance et sans perte de données sur les opérations qui ont été confirmées aux
 participants.
-Art. 32d
+Art. 32d65
 
 Externalisation
 
-1 Si l’exploitant externalise des fonctions essentielles, il sélectionne les prestataires
+1 Si l’exploitant externalise des prestations essentielles, il sélectionne les prestataires
 
 avec soin et les instruit.
+2 Il tient compte des prestations externalisées dans son système de contrôle interne et
+
+surveille en permanence les prestations qui lui sont fournies.
+3 Il garde la responsabilité, pour les prestations externalisées, du respect des exi-
+
+gences spéciales prévues dans le présent chapitre.
+4 Le contrat d’externalisation comprend notamment:
+65
+
 22
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
 
 O de la Banque nationale
 
 951.131
-
-2 Il tient compte des fonctions externalisées dans son système de contrôle interne et
-
-surveille en permanence les prestations qui lui sont fournies.
-3 Il garde la responsabilité, pour les fonctions externalisées, du respect des exigences
-
-minimales au sens des art. 22 à 34.
-4 Le contrat d’externalisation comprend notamment:
 
 a.
 
@@ -1600,8 +1642,9 @@ une liste des prestations à fournir;
 
 b.
 
-une disposition selon laquelle la Banque nationale, l’exploitant ou un organe
-extérieur mandaté ont la possibilité d’examiner intégralement et sans restriction les fonctions confiées au prestataire.
+une disposition donnant à la Banque nationale, à l’exploitant ou à un organe
+extérieur mandaté la possibilité d’examiner intégralement et sans restriction
+les prestations externalisées.
 
 Art. 33
 
@@ -1618,31 +1661,44 @@ des marchés financiers
 1 L’exploitant identifie, mesure, gère et surveille les risques découlant de liens avec
 
 d’autres infrastructures des marchés financiers.
-2 Si un dépositaire central ou un système de règlement des opérations sur titres
+2 Si un dépositaire central établit des liens avec un autre dépositaire central:
 
-établit des liens avec un autre dépositaire central ou un autre système de règlement
-des opérations sur titres:
 a.
 
-le premier dépositaire central ou système couvre avec un niveau de confiance élevé les risques de crédit découlant de tout crédit accordé au second
-dépositaire central ou système, par des mesures de couverture appropriées;
+il couvre par des mesures de couverture appropriées et avec un niveau de
+confiance élevé les risques de crédit découlant de tout crédit qu’il lui
+accorde;
 
 b.
 
-le premier dépositaire central ou système n’autorise l’utilisation des titres
-reçus provisoirement du second dépositaire central ou système que si le
-transfert initial ne peut plus être modifié ou révoqué;
+il n’autorise l’utilisation des titres qu’il reçoit provisoirement de l’autre
+dépositaire central que si le transfert initial ne peut plus être modifié ou révoqué;
 
 c.
 
-l’exploitant du premier dépositaire central ou système identifie, mesure, gère
-et surveille, en cas de liens indirects, les risques découlant de l’intervention
-d’intermédiaires financiers.
+il identifie, mesure, gère et surveille, si les liens sont indirects, les risques
+découlant de l’intervention d’intermédiaires financiers;
+
+d.
+
+il procède quotidiennement à un rapprochement comptable entre les titres
+qu’il détient indirectement et ceux qu’il détient auprès d’autres dépositaires
+centraux et auprès d’autres dépositaires;
+
+e.
+
+il s’efforce de permettre le règlement de transactions par livraison contre
+paiement entre ses participants et ceux de l’autre dépositaire central.66
 
 3 Si une contrepartie centrale établit des liens avec une autre contrepartie centrale,
 
 elle couvre les risques de crédit effectifs et potentiels qui en découlent avec un
 niveau de confiance élevé en prélevant des garanties sur les dépôts de l’autre conformément à l’art. 28a.
+
+66
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
 
 23
 
@@ -1652,16 +1708,16 @@ Instituts de crédit
 
 Section 3
 
-Evaluation du respect des exigences minimales34
+Evaluation du respect des exigences spéciales 67
 
-Art. 3535
+Art. 3568
 
 Obligation de renseigner
 
 L’exploitant fournit à la Banque nationale ou à tout tiers désigné par elle tous les
-renseignements et documents nécessaires à celle-ci pour déterminer s’il respecte les
-exigences minimales.
-Art. 3636
+renseignements et documents dont elle a besoin pour déterminer s’il respecte les
+exigences spéciales définies dans le présent chapitre.
+Art. 3669
 
 Remise de rapports et obligation d’informer
 
@@ -1723,20 +1779,18 @@ les résultats des tests sur les plans de continuité de l’activité au sens d
 l’art. 32b, al. 5;
 
 m. un rapport sur le déroulement de la procédure d’exclusion, en cas de défaillance d’un participant;
-n.
-
-34
-35
-36
+n.70 un rapport sur le respect des exigences spéciales définies dans le présent
+chapitre.
+67
+68
+69
 
 24
 
-un rapport sur le respect des exigences minimales.
-
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
 Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
 1er juil. 2013 (RO 2013 1987).
 
@@ -1789,11 +1843,8 @@ a.
 
 de tout litige important;
 
-b.
-
-de tout événement pouvant entraver notablement la réalisation des objectifs
-de sécurité de l’information au sens de l’art. 32a;
-
+b.71 de tout événement pouvant entraver notablement la réalisation des objectifs
+de sécurité de l’information au sens de l’art. 32a et des objectifs de continuité de l’activité au sens de l’art. 32b;
 c.
 
 du non-respect des exigences applicables à la gestion des risques de crédit et
@@ -1807,14 +1858,32 @@ exclusion d’un participant.
 
 transmission, ainsi que le format des données et documents à communiquer en vertu
 des al. 1 à 4.
-Art. 3737
+Art. 3772
 
 Vérifications sur place
 
-1 La
+1 Afin d’évaluer le respect des exigences spéciales définies dans le présent chapitre,
 
-Banque nationale peut, afin d’évaluer le respect des exigences minimales,
-procéder à des vérifications dans les locaux de l’infrastructure des marchés financiers, ou charger un tiers de le faire.
+la Banque nationale peut procéder à des vérifications dans les locaux de l’infrastructure des marchés financiers, ou charger un tiers de le faire.73
+70
+71
+72
+73
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
+1er juil. 2013 (RO 2013 1987).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+
+25
+
+951.131
+
+Instituts de crédit
 
 2 L’exploitant fait régulièrement vérifier l’opportunité et l’efficacité de sa gestion
 
@@ -1824,88 +1893,94 @@ des risques par un organe interne ou externe qualifié. La Banque nationale peut
 
 fait vérifier une fois par an, par un organe externe qualifié,
 l’opportunité et l’efficacité des procédures et instruments utilisés pour gérer les
-
-37
-
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-
-25
-
-951.131
-
-Instituts de crédit
-
 risques opérationnels. La Banque nationale fixe, en accord avec l’exploitant, l’étendue et le niveau des vérifications.
-Art. 38
+Art. 3874
 
-Recommandations38
+Procédure en cas de non-respect des exigences spéciales
 
-1 Si une infrastructure des marchés financiers ne satisfait pas aux exigences mini-
+1 Si une infrastructure des marchés financiers ne satisfait pas aux exigences spéciales
 
-males du présent chapitre, la Banque nationale adresse une recommandation à
-l’exploitant.39
-2 Avant d’adresser une recommandation, la Banque nationale consulte la FINMA et
+définies dans le présent chapitre, la Banque nationale adresse une recommandation à
+l’exploitant.
+2 Si l’exploitant ne suit pas une recommandation à lui adressée conformément à
 
-donne à l’exploitant la possibilité de prendre position.
-Art. 39
+l’al. 1, la Banque nationale rend une décision.
+3 Avant d’adresser une recommandation à l’exploitant au sens de l’al. 1 ou de rendre
 
-Décisions de la Banque nationale
-
-1 Si l’exploitant ne suit pas la recommandation de la Banque nationale ou demande
-
-qu’une décision soit prise, la Banque nationale rend une décision en vertu de
-l’art. 52 LBN.
-2 Avant de rendre cette décision, la Banque nationale consulte la FINMA et donne à
-l’exploitant la possibilité de prendre position.
+une décision au sens de l’al. 2, la Banque nationale donne à l’exploitant la possibilité
+de prendre position. Si l’infrastructure des marchés financiers concernée est soumise
+à l’autorisation et à la surveillance de la FINMA au sens de l’art. 4 LIMF75, la
+Banque nationale consulte au préalable la FINMA.
+Art. 3976
 
 Chapitre 5
 
 Contrôle
 
-Art. 40
-1 Les organes de révision agréés des banques, des bourses, des négociants en valeurs
+Art. 4077
+1 Les sociétés d’audit vérifient que l’obligation de fournir des données à des fins
 
-mobilières et des fonds de placement doivent s’assurer, lors de la révision des
-comptes annuels, que les obligations de renseigner à des fins statistiques et de détenir des réserves minimales sont respectées.
-2 Dans son rapport de révision, l’organe de révision doit se prononcer sur ces points
+statistiques et l’obligation de détenir des réserves minimales sont respectées.
+2 La vérification a lieu en règle générale lors de l’audit prévu par l’art. 24 de la loi
 
-et faire parvenir les passages concernés à la Banque nationale dans les six mois qui
-suivent la clôture des comptes annuels.
+du 22 juin 2007 sur la surveillance des marchés financiers78. Il convient d’éviter
+autant que possible les vérifications redondantes. Le rapport de vérification doit être
+communiqué à la Banque nationale dans les six mois qui suivent la clôture des
+comptes annuels.
+
+74
+75
+76
+77
+78
+
+26
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+RS 958.1
+Abrogé par le ch. I de l’O de la BNS du 26 nov. 2015, avec effet au 1er janv. 2016
+(RO 2015 5307).
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+RS 956.1
+
+O de la Banque nationale
 
 Chapitre 6
 
 Dispositions finales
 
-Art. 4140
+Art. 4179
 
 Dispositions transitoires
 
-La Banque nationale fixe, en accord avec l’exploitant, l’entrée en vigueur de chacune des exigences minimales au sens des art. 22 à 34 et des obligations au sens des
-art. 35 et 36. Les exigences minimales doivent être satisfaites au plus tard douze
-mois après l’entrée en vigueur de la modification du 10 juin 2013.
-38
-39
-40
-
-26
-
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-Nouvelle teneur selon le ch. I de l’O de la BNS du 10 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1987).
-
-O de la Banque nationale
-
-Art. 42
-
 951.131
+
+1 Pour les infrastructures des marchés financiers d’importance systémique soumises
+
+à l’autorisation et à la surveillance de la FINMA, les exigences spéciales définies
+aux art. 21a à 34 et les obligations énoncées à l’art. 36 s’appliquent à compter de
+l’entrée en vigueur de la décision d’autorisation au sens de l’art. 25 LIMF80. Jusqu’à
+cette date, le droit actuel continue de s’appliquer.
+2 Pour
+
+les infrastructures des marchés financiers d’importance systémique non
+soumises à l’autorisation et à la surveillance de la FINMA, les exigences spéciales
+définies aux art. 22 à 34 et les obligations énoncées à l’art. 36 s’appliquent à compter de l’entrée en vigueur de la modification du 26 novembre 2015 de la présente
+ordonnance.
+Art. 42
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
+
+79
+80
+
+Nouvelle teneur selon le ch. I de l’O de la BNS du 26 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 5307).
+RS 958.1
 
 27
 
@@ -1913,7 +1988,7 @@ La présente ordonnance entre en vigueur le 1er mai 2004.
 
 Instituts de crédit
 
-Annexe41
+Annexe81
 
 Enquêtes
 Désignation de l’enquête:
@@ -1923,22 +1998,25 @@ Bilan mensuel détaillé
 Objet de l’enquête:
 
 postes du bilan et opérations fiduciaires sur la base
-des dispositions du Conseil fédéral42 et de la
-FINMA43 régissant l’établissement des comptes des
+des dispositions du Conseil fédéral82 et de la
+FINMA83 régissant l’établissement des comptes des
 banques; ventilation selon la durée résiduelle, selon
 la monnaie (franc suisse, dollar des Etats-Unis, euro,
 yen), selon le siège ou le domicile des clients (Suisse
 ou étranger) et selon le secteur économique; créances
-et engagements monétaires inscrits au bilan et résultant de pensions de titres et de garanties en espèces
-destinées à couvrir des prêts et d’autres opérations;
-crédits accordés en collaboration avec des banques à
-l’étranger et portés au bilan de ces dernières
+et engagements monétaires inscrits au bilan et
+résultant de pensions de titres et de garanties en
+espèces destinées à couvrir des prêts et d’autres
+opérations; crédits accordés en collaboration avec
+des banques à l’étranger et portés au bilan de ces
+dernières
 
 Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 banques dont la somme du bilan et les opérations
 fiduciaires portent au total sur un montant supérieur
@@ -1957,16 +2035,17 @@ Fréquence:
 mensuelle
 
 Délai de remise des données à 15 jours
-compter de la date de réfé17 jours (banques appelées à fournir des données
-rence de l’enquête:
+compter de la date de
+17 jours (banques appelées à fournir des données
+référence de l’enquête:
 pour l’enquête sur les postes du bilan entrant dans la
 statistique monétaire)
 Dispositions particulières:
 
-41
+81
 
-42
-43
+82
+83
 
 28
 
@@ -1974,9 +2053,9 @@ Dispositions particulières:
 
 Nouvelle teneur selon le ch. II de l’O de la BNS du 3 sept. 2009 (RO 2009 6373). Mise à
 jour selon le ch. I de l’O de la BNS du 23 juin 2011 (RO 2011 5043), le ch. II des O de la
-BNS du 10 juin 2013 (RO 2013 1987) et du 7 mai 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 3023). Errata du 24 fév. 2015 (RO 2015 643) et du 10 mars 2015
-(RO 2015 767).
+BNS du 10 juin 2013 (RO 2013 1987), du 7 mai 2014 (RO 2014 3023), les errata du
+24 fév. 2015 (RO 2015 643), du 10 mars 2015 (RO 2015 767) et le ch. II de l’O de la
+BNS du 26 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5307).
 Chap. 4, art. 25 à 42 de l’O du 30 avr. 2014 sur les banques et les caisses d’épargne
 (RS 952.02).
 Circ.-FINMA 2015/1 Comptabilité banques, du 27 mars 2014.
@@ -1987,17 +2066,21 @@ O de la Banque nationale
 
 Désignation de l’enquête:
 
-Postes du bilan entrant dans la statistique monétaire
+Postes du bilan entrant dans la statistique
+monétaire
 
 Objet de l’enquête:
 
-collecte de données sur les postes du bilan permettant une première estimation des masses monétaires
+collecte de données sur les postes du bilan
+permettant une première estimation des masses
+monétaires
 
 Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 banques dont les postes du bilan entrant dans M3
 dépassent 1,5 milliard de francs
@@ -2011,7 +2094,8 @@ Fréquence:
 mensuelle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 10 jours
 Dispositions particulières:
 
@@ -2030,8 +2114,8 @@ Statistique détaillée de fin d’année
 Objet de l’enquête:
 
 postes du bilan et opérations hors bilan sur la base
-des dispositions du Conseil fédéral44 et de la
-FINMA45 régissant l’établissement des comptes des
+des dispositions du Conseil fédéral84 et de la
+FINMA85 régissant l’établissement des comptes des
 banques; ventilation selon la durée résiduelle, selon
 la monnaie (franc suisse, dollar des Etats-Unis, euro,
 yen), selon le siège ou le domicile des clients (Suisse
@@ -2047,7 +2131,8 @@ Type d’enquête:
 enquête exhaustive
 enquête partielle pour la répartition par pays
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 toutes les banques
 répartition par pays: banques devant participer à la
@@ -2063,12 +2148,13 @@ Fréquence:
 annuelle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 3 mois
 Dispositions particulières:
 
-44
-45
+84
+85
 
 30
 
@@ -2091,15 +2177,18 @@ Objet de l’enquête:
 encours des crédits (limites, utilisation, corrections
 de valeur, amortissements) et créances compromises;
 subdivision des crédits en créances hypothécaires et
-créances sur la clientèle (gagées et en blanc), ventilation selon la durée résiduelle, selon la branche économique, selon le siège ou le domicile du débiteur
-(Suisse ou étranger) et selon la taille de l’entreprise
-débitrice
+créances sur la clientèle (gagées et en blanc),
+ventilation selon la durée résiduelle, selon la branche
+économique, selon le siège ou le domicile du
+débiteur (Suisse ou étranger) et selon la taille de
+l’entreprise débitrice
 
 Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 banques dont les crédits octroyés au secteur non
 bancaire en Suisse dépassent 280 millions de francs
@@ -2113,7 +2202,8 @@ Fréquence:
 mensuelle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 20 jours
 Dispositions particulières:
 
@@ -2140,8 +2230,8 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de
+renseigner:
 
 banques dont les crédits au secteur non bancaire en
 Suisse dépassent 15 milliards de francs
@@ -2155,7 +2245,8 @@ Fréquence:
 trimestrielle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 2 mois
 Dispositions particulières:
 
@@ -2169,21 +2260,24 @@ O de la Banque nationale
 
 Désignation de l’enquête:
 
-Statistique des taux d’intérêt appliqués
-aux crédits
+Statistique des taux d’intérêt appliqués aux
+crédits
 
 Objet de l’enquête:
 
-type de crédit, montant, garanties, notation du débiteur, taux d’intérêt et modalités y afférentes, commissions, durée, modalités de remboursement et
+type de crédit, montant, garanties, notation du
+débiteur, taux d’intérêt et modalités y afférentes,
+commissions, durée, modalités de remboursement et
 caractéristiques du débiteur; les crédits – tous les
-nouveaux contrats de crédit – sont à annoncer séparément
+nouveaux contrats de crédit – sont à annoncer
+séparément
 
 Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus
-de renseigner:
+Etablissements tenus de
+renseigner:
 
 banques dont les crédits à des établissements non
 financiers en Suisse dépassent 2 milliards de francs
@@ -2196,12 +2290,10 @@ Fréquence:
 
 mensuelle
 
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
+Délai de remise des données à
+compter de la date de référence
+de l’enquête:
 1 mois
-
 Dispositions particulières:
 
 –
@@ -2219,9 +2311,11 @@ Enquête sur l’octroi de crédits
 Objet de l’enquête:
 
 indications relatives aux changements dans les
-critères d’octroi de crédits, dans les conditions appliquées aux crédits et dans la demande de crédits;
-ventilation des débiteurs selon le type d’agent économique (entreprise ou ménage), selon la taille des
-entreprises, selon le type de crédit, selon la durée
+critères d’octroi de crédits, dans les conditions
+appliquées aux crédits et dans la demande de crédits;
+ventilation des débiteurs selon le type d’agent
+économique (entreprise ou ménage), selon la taille
+des entreprises, selon le type de crédit, selon la durée
 résiduelle et selon le siège ou le domicile des clients
 (Suisse ou étranger)
 indications sur le rôle des taux d’intérêt du marché
@@ -2234,7 +2328,8 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 banques dont les crédits au secteur non bancaire en
 Suisse dépassent 8 milliards de francs
@@ -2253,7 +2348,8 @@ trimestrielle
 tous les 2 ans
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 20 jours
 Dispositions particulières:
 
@@ -2281,7 +2377,8 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 banques dont le total des dépôts de la clientèle et des
 obligations de caisse, libellés en francs suisses et
@@ -2297,7 +2394,8 @@ Fréquence:
 mensuelle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 10 jours
 Dispositions particulières:
 
@@ -2315,27 +2413,30 @@ Stocks de titres
 
 Objet de l’enquête:
 
-stocks de papiers-valeurs dans les dépôts ouverts de
-la clientèle; ventilation des titres selon la catégorie
-(en particulier papiers monétaires, obligations de
-caisse, obligations, actions, parts de placements collectifs de capitaux, produits structurés), selon la
-provenance de l’émetteur (Suisse ou étranger) et
-selon la monnaie; ventilation des titulaires de dépôts
-selon leur secteur économique et selon leur siège ou
-leur domicile (Suisse ou étranger); titres prêtés
+stocks de titres dans les dépôts ouverts de la
+clientèle; ventilation des titres selon la catégorie (en
+particulier papiers monétaires, obligations de caisse,
+obligations, actions, parts de placements collectifs de
+capitaux, produits structurés), selon l’origine de
+l’émetteur (Suisse ou étranger) et selon la monnaie;
+ventilation des titulaires de dépôts selon leur secteur
+économique et selon leur siège ou leur domicile
+(Suisse ou étranger); stocks de titres prêtés
 
 Type d’enquête:
 
 enquête partielle; enquête exhaustive
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
-enquête mensuelle pour les banques dont les stocks
-de titres dans les dépôts de la clientèle dépassent
-4,3 milliards de francs; enquête annuelle, pour toutes
-les autres banques
+banques, dépositaires centraux et contreparties
+centrales dont les stocks de titres dépassent
+4,3 milliards de francs pour l’enquête mensuelle;
+l’ensemble des autres banques, dépositaires centraux
+et contreparties centrales pour l’enquête annuelle
 
-Niveau de consolidation:
+Périmètre de consolidation:
 
 comptoir
 
@@ -2343,15 +2444,18 @@ Fréquence:
 
 mensuelle; annuelle
 
-Délai de remise des données à
-compter de la date de réféenquête mensuelle: 25 jours
-rence des enquêtes:
+Délai de remise des données
+à compter de la date de
+référence de l’enquête:
+
+enquête mensuelle: 25 jours
 enquête annuelle: 3 mois
+
 Dispositions particulières:
 
-36
-
 –
+
+36
 
 951.131
 
@@ -2363,25 +2467,28 @@ Mouvement dans les dépôts de titres
 
 Objet de l’enquête:
 
-mouvement, dû à des achats et ventes, dans les
+mouvements dus à des achats et ventes dans les
 dépôts ouverts de titres de la clientèle; ventilation
 des titulaires de dépôts selon le siège ou le domicile
-(Suisse ou étranger); ventilation du mouvement selon
-la catégorie de titres (en particulier papiers monétaires, obligations de caisse, obligations, actions,
-parts de placements collectifs de capitaux, produits
-structurés), selon la provenance de l’émetteur (Suisse
-ou étranger) et selon la monnaie
+(Suisse ou étranger); ventilation des mouvements
+selon la catégorie de titres (en particulier papiers
+monétaires, obligations de caisse, obligations,
+actions, parts de placements collectifs de capitaux,
+produits structurés), selon l’origine de l’émetteur
+(Suisse ou étranger) et selon la monnaie
 
 Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
-banques devant fournir des données mensuelles sur
-les stocks de titres en fin de mois
+banques, dépositaires centraux et contreparties
+centrales tenus de participer à l’enquête mensuelle
+sur les stocks de titres
 
-Niveau de consolidation:
+Périmètre de consolidation:
 
 comptoir
 
@@ -2389,9 +2496,12 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données à
-compter de la date de référence de l’enquête:
+Délai de remise des données
+à compter de la date de
+référence de l’enquête:
+
 25 jours
+
 Dispositions particulières:
 
 –
@@ -2413,24 +2523,28 @@ collectifs de capitaux; valeur des parts émises et
 rachetées par les placements collectifs de capitaux;
 ventilation de la fortune entre placements en Suisse
 et placements à l’étranger, selon la monnaie et selon
-le genre de placement (instruments du marché monétaire, créances résultant de pensions de titres, obligations, actions et autres titres de participation, parts
-d’autres placements collectifs de capitaux, produits
-structurés, immeubles [terrains et constructions],
-autres papiers-valeurs); ventilation entre engagements en Suisse et engagements envers l’étranger;
-ventilation des placements collectifs de capitaux
-selon leur forme juridique et selon les types légaux
-de placements collectifs ouverts prévus par la loi;
-compte de résultat
+le genre de placement (instruments du marché
+monétaire, créances résultant de pensions de titres,
+obligations, actions et autres titres de participation,
+parts d’autres placements collectifs de capitaux,
+produits structurés, immeubles [terrains et
+constructions], autres papiers-valeurs); ventilation
+entre engagements en Suisse et engagements envers
+l’étranger; ventilation des placements collectifs de
+capitaux selon leur forme juridique et selon les types
+légaux de placements collectifs ouverts prévus par la
+loi; compte de résultat
 
 Type d’enquête:
 
 enquête exhaustive
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 directions des fonds suisses, sociétés suisses pour
 placements collectifs de capitaux selon la loi du
-23 juin 2006 sur les placements collectifs46
+23 juin 2006 sur les placements collectifs86
 
 Niveau de consolidation:
 
@@ -2441,11 +2555,12 @@ Fréquence:
 trimestrielle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 20 jours
 Dispositions particulières:
 
-46
+86
 
 38
 
@@ -2459,8 +2574,8 @@ O de la Banque nationale
 
 Désignation de l’enquête:
 
-Risques de défaillance de contreparties dans
-le domaine interbancaire
+Risques de défaillance de contreparties dans le
+domaine interbancaire
 
 Objet de l’enquête:
 
@@ -2472,7 +2587,8 @@ Type d’enquête:
 
 enquête exhaustive
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 toutes les banques ou tous les groupements de
 banques
@@ -2486,7 +2602,8 @@ Fréquence:
 trimestrielle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 2 mois
 Dispositions particulières:
 
@@ -2501,27 +2618,28 @@ Instituts de crédit
 
 Désignation de l’enquête:
 
-Répartition par pays des papiers-valeurs
-d’émetteurs étrangers dans les dépôts de la
-clientèle (IMF Coordinated Portfolio Investment
-Survey)
+Répartition par pays des stocks de titres d’émetteurs étrangers dans les dépôts de la clientèle
+(IMF Coordinated Portfolio Investment Survey)
 
 Objet de l’enquête:
 
-recensement des papiers-valeurs d’émetteurs étrangers dans les dépôts ouverts de la clientèle suisse;
-ventilation selon le genre de papiers-valeurs (papiers
-monétaires, obligations, actions, parts de placements
-collectifs de capitaux, produits structurés et autres
-titres) et selon le pays d’origine des émetteurs
+recensement des titres d’émetteurs étrangers dans les
+dépôts ouverts de la clientèle suisse; ventilation selon
+la catégorie de titres (papiers monétaires, obligations,
+actions, parts de placements collectifs de capitaux,
+produits structurés et autres titres) et selon le pays
+d’origine des émetteurs
 
 Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
-banques dont les dépôts de titres concernés dépassent
-1,8 milliard de francs
+banques, dépositaires centraux et contreparties
+centrales dont les dépôts de titres concernés
+dépassent 1,8 milliard de francs
 
 Niveau de consolidation:
 
@@ -2531,14 +2649,17 @@ Fréquence:
 
 trimestrielle
 
-Délai de remise des données à
-compter de la date de référence de l’enquête:
+Délai de remise des données
+à compter de la date de
+référence de l’enquête:
+
 25 jours
+
 Dispositions particulières:
 
-40
-
 –
+
+40
 
 951.131
 
@@ -2553,8 +2674,9 @@ Objet de l’enquête:
 
 répartition par pays des postes de l’actif et du passif
 et des opérations hors bilan; créances et engagements
-résultant des opérations locales des filiales et succursales; ventilation selon le secteur, la durée résiduelle
-et le type de garantie
+résultant des opérations locales des filiales et
+succursales; ventilation selon le secteur, la durée
+résiduelle et le type de garantie
 L’enquête repose sur les directives de la Banque des
 Règlements Internationaux
 
@@ -2562,11 +2684,13 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
-banques devant participer à l’enquête sur la statistique des euro-monnaies et qui sont en mains suisses
-ou dont la société mère à l’étranger ne dispose pas
-d’une autorisation bancaire
+banques devant participer à l’enquête sur la
+statistique des euro-monnaies et qui sont en mains
+suisses ou dont la société mère à l’étranger ne
+dispose pas d’une autorisation bancaire
 
 Niveau de consolidation:
 
@@ -2577,7 +2701,8 @@ Fréquence:
 trimestrielle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 2 mois
 Dispositions particulières:
 
@@ -2606,7 +2731,8 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 les banques dont la somme des actifs et des actifs à
 titre fiduciaire à l’étranger ou la somme des passifs et
@@ -2622,7 +2748,8 @@ Fréquence:
 trimestrielle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 25 jours
 Dispositions particulières:
 
@@ -2648,9 +2775,11 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
-statistique semestrielle: 2 principaux groupes bancaires
+statistique semestrielle: 2 principaux groupes
+bancaires
 tous les trois ans: banques dont le volume du sousjacent pour instruments financiers dérivés ouverts
 dépasse 8 milliards de francs (enquête sur le chiffre
 d’affaires) ou 3,5 milliards de francs (enquête sur
@@ -2666,7 +2795,8 @@ chiffre d’affaires: tous les trois ans
 état: semestriellement et tous les trois ans
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 2 mois
 Dispositions particulières:
 
@@ -2685,23 +2815,27 @@ transactions courantes
 
 Objet de l’enquête:
 
-négoce transfrontière de marchandises (hors commerce extérieur, déjà recensé par l’Administration
-fédérale des douanes) et de services, commerce de
-transit, négoce en rapport avec les services de production manufacturière et la production à l’étranger,
-revenus transfrontières de facteurs (travail et capitaux) et transferts selon les règles du Fonds
-monétaire international (FMI) et les exigences de
-l’Union européenne (UE) telles qu’elles ressortent de
-l’accord du 26 octobre 2004 entre la Confédération
-suisse et la Communauté européenne relatif à la
-coopération dans le domaine statistique47; ventilation
-par pays, selon le genre de transaction et selon le
-secteur économique
+négoce transfrontière de marchandises (hors
+commerce extérieur, déjà recensé par
+l’Administration fédérale des douanes) et de
+services, commerce de transit, négoce en rapport
+avec les services de production manufacturière et la
+production à l’étranger, revenus transfrontières de
+facteurs (travail et capitaux) et transferts selon les
+règles du Fonds monétaire international (FMI) et les
+exigences de l’Union européenne (UE) telles qu’elles
+ressortent de l’accord du 26 octobre 2004 entre la
+Confédération suisse et la Communauté européenne
+relatif à la coopération dans le domaine statistique87;
+ventilation par pays, selon le genre de transaction et
+selon le secteur économique
 
 Type d’enquête:
 
 enquêtes partielles
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 personnes morales et sociétés dont le montant des
 transactions dépasse 100 000 francs par objet
@@ -2714,19 +2848,22 @@ Fréquence:
 
 trimestrielle ou annuelle
 
-Délai de remise des données à enquête trimestrielle: 1 mois
-compter de la date de réféenquête annuelle: 3 mois
-rence de l’enquête:
+Délai de remise des données à
+compter de la date de
+enquête trimestrielle: 1 mois
+référence de l’enquête:
+enquête annuelle: 3 mois
 Dispositions particulières:
 
-47
+87
 
 44
 
 RS 0.431.026.81
 
 l’obligation de fournir des données est remplie
-également lorsque la banque participant au mouvement de fonds annonce la transaction
+également lorsque la banque participant au
+mouvement de fonds annonce la transaction
 
 951.131
 
@@ -2739,26 +2876,32 @@ l’étranger
 
 Objet de l’enquête:
 
-mouvements transfrontières de capitaux (transactions), encours (actifs à l’étranger et passifs envers
-l’étranger) et revenus de capitaux selon les règles du
-Fonds monétaire international (FMI) et les exigences
-de l’Union européenne (UE) telles qu’elles ressortent
-de l’accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la
-coopération dans le domaine statistique48. L’enquête
-porte sur les relations aussi bien au sein d’un groupe
-(investissements directs) qu’avec des tiers;
+mouvements transfrontières de capitaux
+(transactions), encours (actifs à l’étranger et passifs
+envers l’étranger) et revenus de capitaux selon les
+règles du Fonds monétaire international (FMI) et les
+exigences de l’Union européenne (UE) telles qu’elles
+ressortent de l’accord du 26 octobre 2004 entre la
+Confédération suisse et la Communauté européenne
+relatif à la coopération dans le domaine statistique88.
+L’enquête porte sur les relations aussi bien au sein
+d’un groupe (investissements directs) qu’avec des
+tiers;
 les investisseurs directs fournissent également des
-données opérationnelles sur les participations majoritaires à l’étranger (effectifs, chiffre d’affaires,
+données opérationnelles sur les participations
+majoritaires à l’étranger (effectifs, chiffre d’affaires,
 nombre d’entreprises); les entreprises
 d’investissements directs déclarent en outre leurs
 effectifs en Suisse. Ventilation par pays, selon le
-type de capitaux, la monnaie et la branche économique
+type de capitaux, la monnaie et la branche
+économique
 
 Type d’enquête:
 
 enquêtes partielles
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 personnes morales et sociétés dont le montant des
 transactions dépasse 1 million de francs par objet ou
@@ -2774,12 +2917,14 @@ Fréquence:
 
 trimestrielle ou annuelle
 
-Délai de remise des données à enquête trimestrielle: 1 mois
-compter de la date de réféenquête annuelle: 3 mois
-rence de l’enquête:
+Délai de remise des données à
+compter de la date de
+enquête trimestrielle: 1 mois
+référence de l’enquête:
+enquête annuelle: 3 mois
 Dispositions particulières:
 
-48
+88
 
 L’obligation de fournir des données est également
 remplie lorsque la banque participant au trafic des
@@ -2797,8 +2942,8 @@ Instituts de crédit
 
 Désignation de l’enquête:
 
-Paiements sans numéraire – Systèmes
-de paiement
+Paiements sans numéraire –
+Systèmes de paiement
 
 Objet de l’enquête:
 
@@ -2810,7 +2955,8 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 exploitants de systèmes de paiement réglant, au
 cours d’un exercice annuel, des paiements pour une
@@ -2826,7 +2972,8 @@ Fréquence:
 mensuelle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 1 mois
 Dispositions particulières:
 
@@ -2845,30 +2992,37 @@ et autres instruments de paiement
 
 Objet de l’enquête:
 
-données sur les cartes de paiement et autres instruments de paiement, avec subdivision en cartes de
-crédit, en cartes de débit et en monnaie électronique:
-montant et nombre des transactions effectuées, avec
-ventilation selon le lieu de la transaction (Suisse ou
-étranger) et le type de transaction (achat de marchandises ou de services sur place ou à distance,
-retrait d’espèces), selon la provenance des cartes
-(Suisse ou étranger) et la branche d’activité du
-commerçant; nombre de cartes; nombre de terminaux; pour la monnaie électronique: opérations de
-chargement et float (montant total à disposition sous
-forme électronique)
+données sur les cartes de paiement et autres
+instruments de paiement, avec subdivision en cartes
+de crédit, en cartes de débit et en monnaie
+électronique: montant et nombre des transactions
+effectuées, avec ventilation selon le lieu de la
+transaction (Suisse ou étranger) et le type de
+transaction (achat de marchandises ou de services sur
+place ou à distance, retrait d’espèces), selon la
+provenance des cartes (Suisse ou étranger) et la
+branche d’activité du commerçant; nombre de cartes;
+nombre de terminaux; pour la monnaie électronique:
+opérations de chargement et float (montant total à
+disposition sous forme électronique)
 
 Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
-émetteurs et acquéreurs de cartes de crédit (y compris les acquéreurs en charge de distributeurs automatiques de billets) qui effectuent des paiements
+émetteurs et acquéreurs de cartes de crédit (y
+compris les acquéreurs en charge de distributeurs
+automatiques de billets) qui effectuent des paiements
 pour un montant brut supérieur à 100 millions de
 francs par exercice;
 émetteurs et acquéreurs de cartes de débit (y compris
-les acquéreurs en charge de distributeurs automatiques de billets) qui effectuent des paiements pour
-un montant brut supérieur à 100 millions de francs
-par exercice;
+les acquéreurs en charge de distributeurs
+automatiques de billets) qui effectuent des paiements
+pour un montant brut supérieur à 100 millions de
+francs par exercice;
 émetteurs et acquéreurs de monnaie électronique (y
 compris les acquéreurs en charge de distributeurs
 automatiques de billets) qui effectuent des paiements
@@ -2884,7 +3038,8 @@ Fréquence:
 mensuelle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 1 mois
 Dispositions particulières:
 
@@ -2903,7 +3058,8 @@ Paiements de la clientèle
 Objet de l’enquête:
 
 paiements de la clientèle auprès des banques au
-cours d’un trimestre; répartition en paiements entrants et en paiements sortants, chacune des deux
+cours d’un trimestre; répartition en paiements
+entrants et en paiements sortants, chacune des deux
 catégories étant en outre subdivisée en paiements
 intérieurs et en paiements transfrontières, mais aussi
 ventilée selon la monnaie; de plus, les paiements
@@ -2914,7 +3070,8 @@ Type d’enquête:
 
 enquête partielle
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 les 26 banques les plus importantes dans le trafic des
 paiements en Suisse
@@ -2928,7 +3085,8 @@ Fréquence:
 trimestrielle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 1 mois
 Dispositions particulières:
 
@@ -2952,7 +3110,8 @@ Type d’enquête:
 
 enquête exhaustive
 
-Etablissements tenus de renseigner:
+Etablissements tenus de
+renseigner:
 
 exploitants de réseaux de distributeurs automatiques
 de billets
@@ -2966,7 +3125,8 @@ Fréquence:
 mensuelle
 
 Délai de remise des données à
-compter de la date de référence de l’enquête:
+compter de la date de
+référence de l’enquête:
 1 mois
 Dispositions particulières:
 
