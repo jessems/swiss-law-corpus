@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.05"
 title: "Steuerverordnung Nr. 5: Organisation des Steuerbezuges für die Haupt- und Nebensteuern des Staates"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.05/versions/3405/show_as_json"
+version: "2016-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.05/versions/4434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15983"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 5: Organisation des Steuerbezuges für die Haupt- und Nebensteuern des Staates
 
-Vom 16.09.1997 (Stand 01.01.2008)
+Vom 16.09.1997 (Stand 01.01.2016)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -40,7 +40,7 @@ beschliesst:
 
 ###### § 2\* b) Nebensteuern
 
-<sup>1</sup> Die Zentralen Dienste der Amtschreibereien beziehen die Handänderungssteuer, die Nachlasstaxe und die Erbschaftssteuer inklusive Zinsen und Kosten, nicht aber Nachsteuern und Bussen in diesem Zusammenhang.
+<sup>1</sup> Die Betriebswirtschaftlichen Dienste des Finanzdepartements beziehen die Handänderungssteuer, die Nachlasstaxe und die Erbschaftssteuer inklusive Zinsen und Kosten, nicht aber Nachsteuern und Bussen in diesem Zusammenhang.\*
 
 <sup>2</sup> Das Rechtsinkasso der in Absatz 1 genannten Steuern, Zinsen und Kosten obliegt dem Amt für Finanzen.
 
@@ -79,6 +79,7 @@ GS 94, 242
 | 29.10.2007 | 01.01.2008 | § 1 Abs. 3 | geändert | - |
 | 29.10.2007 | 01.01.2008 | § 2 | totalrevidiert | - |
 | 29.10.2007 | 01.01.2007 | § 4 Abs. 2 | geändert | - |
+| 31.08.2015 | 01.01.2016 | § 2 Abs. 1 | geändert | GS 2015, 37 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -90,6 +91,7 @@ GS 94, 242
 | § 1 Abs. 3 | 29.10.2007 | 01.01.2008 | geändert | - |
 | § 1 Abs. 3 | 29.10.2007 | 01.01.2008 | geändert | - |
 | § 2 | 29.10.2007 | 01.01.2008 | totalrevidiert | - |
+| § 2 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 37 |
 | § 4 Abs. 2 | 29.10.2007 | 01.01.2007 | geändert | - |
 
 [^1]: BGS 614.11.
