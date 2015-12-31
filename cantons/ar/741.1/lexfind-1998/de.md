@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "741.1"
 title: "Gesetz über den Wasserbau und die Gewässernutzung"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/741.1/versions/491/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/741.1/versions/1026/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wasserbau und die Gewässernutzung
 
 (Wasserbaugesetz; WBauG)
 
-vom 25.09.2006 (Stand 01.01.2011)
+vom 25.09.2006 (Stand 01.01.2016)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Private Gewässer sind insbesondere Quellen mit Ausnahme der Bach- und Flussquellen. Teiche, Kanäle, Staubecken und andere künstlich geschaffene Wasserableitungen und Wasserfassungsanlagen stehen in der Regel im privaten Eigentum. Die Nutzung des Wassers, das aus öffentlichen Gewässern abgeleitet ist, richtet sich nach dem öffentlichen Recht.
 
-<sup>3</sup> Bei Streitigkeiten über die Rechtsnatur von Gewässern entscheidet das Departement Bau und Umwelt. Der Regierungsrat legt in der Verordnung die rechtliche Bedeutung des Gewässerkatasters fest.
+<sup>3</sup> Bei Streitigkeiten über die Rechtsnatur von Gewässern entscheidet das Departement Bau und Volkswirtschaft. Der Regierungsrat legt in der Verordnung die rechtliche Bedeutung des Gewässerkatasters fest. \*
 
 ###### Art. 4 Gewässerhoheit
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### Art. 5 Zuständigkeiten
 
-<sup>1</sup> Der Regierungsrat übt die Oberaufsicht, das Departement Bau und Umwelt die Aufsicht über den Vollzug dieses Gesetzes aus.
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht, das Departement Bau und Volkswirtschaft die Aufsicht über den Vollzug dieses Gesetzes aus. \*
 
 <sup>2</sup> Das Tiefbauamt ist die Fachstelle gemäss diesem Gesetz und seinen Ausführungserlassen. Sie vollzieht das Gesetz, die darauf gestützten Verordnungen sowie generell alle übergeordneten wasserbaulichen Erlasse, soweit keine anderen Zuständigkeiten festgelegt sind. Im Rahmen ihres Zuständigkeitsbereichs hat die Fachstelle Verfügungsbefugnis.
 
@@ -108,9 +108,9 @@ beschliesst:
 
 <sup>1</sup> Die Eigentümerinnen und Eigentümer der an die öffentlichen Gewässer angrenzenden Grundstücke sind zum Unterhalt der Gewässer verpflichtet, soweit dies technisch möglich und wirtschaftlich tragbar ist. Die Ufer sind in gutem Zustand zu halten. Der freie Wasserlauf darf nicht behindert werden. Spezielle Regelungen in Unterhaltsperimetern bleiben vorbehalten.
 
-<sup>2</sup> Unterhaltsmassnahmen, die für Grundeigentümerinnen und Grundeigentümerim Sinne von Abs. 1 weder technisch möglich noch wirtschaftlich tragbar sind sowie Ausbaumassnahmen beschliesst der Regierungsrat. Bei Wasserbauprojekten von untergeordneter Bedeutung liegt diese Zuständigkeit beim Departement Bau und Umwelt. Der Regierungsrat verfügt über eine Ausgabenkompetenz von Fr. 1.0 Mio. für nicht gebundene Ausgaben. Das Departement Bau und Umwelt verfügt über eine Ausgabenkompetenz von Fr. 250 000.– sowohl für gebundene als auch für nicht gebundene Ausgaben.
+<sup>2</sup> Unterhaltsmassnahmen, die für Grundeigentümerinnen und Grundeigentümer im Sinne von Abs. 1 weder technisch möglich noch wirtschaftlich tragbar sind sowie Ausbaumassnahmen beschliesst der Regierungsrat. Bei Wasserbauprojekten von untergeordneter Bedeutung liegt diese Zuständigkeit beim Departement Bau und Volkswirtschaft. Der Regierungsrat verfügt über eine Ausgabenkompetenz von Fr. 1.0 Mio. für nicht gebundene Ausgaben. Das Departement Bau und Volkswirtschaft verfügt über eine Ausgabenkompetenz von Fr. 250 000.– sowohl für gebundene als auch für nicht gebundene Ausgaben. \*
 
-<sup>3</sup> Träger entsprechender Projekte können auch die Gemeinden sein. Die Gemeinde spricht sich vor Projektierungsbeginn mit der Fachstelle ab. Das Departement Bau und Umwelt legt die einzuhaltenden Projektierungsbedingungen fest. Vor Baubeginn ist die Bewilligung des Departements einzuholen.
+<sup>3</sup> Träger entsprechender Projekte können auch die Gemeinden sein. Die Gemeinde spricht sich vor Projektierungsbeginn mit der Fachstelle ab. Das Departement Bau und Volkswirtschaft legt die einzuhaltenden Projektierungsbedingungen fest. Vor Baubeginn ist die Bewilligung des Departements einzuholen. \*
 
 <sup>4</sup> Für mehrjährige Programmvereinbarungen mit dem Bund bis zur Höhe von Fr. 5.0 Mio. ist der Regierungsrat abschliessend zuständig.
 
@@ -120,19 +120,19 @@ beschliesst:
 
 <sup>1</sup> Die Gefahrenhinweiskarte wird im Rahmen der kantonalen Richtplanung[^12] erstellt und in den Richtplan integriert. Sie orientiert über mutmassliche, von Gewässern ausgehende Gefahrenpotenziale.
 
-<sup>2</sup> Die Gefahrenkarte wird durch das Departement Bau und Umwelt erlassen. Art. 6 Baugesetz ist sinngemäss anzuwenden. Die Gefahrenkarte weist behördenverbindlichen Charakter auf.
+<sup>2</sup> Die Gefahrenkarte wird durch das Departement Bau und Volkswirtschaft erlassen. Art. 6 Baugesetz ist sinngemäss anzuwenden. Die Gefahrenkarte weist behördenverbindlichen Charakter auf. \*
 
 <sup>3</sup> Die weiteren planerischen Massnahmen erfolgen mit den üblichen raumplanerischen Instrumenten und Verfahren.
 
 ###### Art. 13 Wasserbauprojekte
 
-<sup>1</sup> Der Regierungsrat, oder in den Fällen von Art. 11 Abs. 2 das Departement Bau und Umwelt, beschliesst über die Projekt- und die Kreditgenehmigung von Wasserbauprojekten und erteilt die Freigabe zur öffentlichen Auflage. Betroffene Grundeigentümerinnen und Grundeigentümer sowie die betroffenen Gemeinden sind in geeigneter Weise rechtzeitig über das Projekt zu informieren und einzubeziehen. Neubau- und Korrektionsprojekte sind dem Gemeinderat zur Vernehmlassung zuzustellen.
+<sup>1</sup> Der Regierungsrat, oder in den Fällen von Art. 11 Abs. 2 das Departement Bau und Volkswirtschaft, beschliesst über die Projekt- und die Kreditgenehmigung von Wasserbauprojekten und erteilt die Freigabe zur öffentlichen Auflage. Betroffene Grundeigentümerinnen und Grundeigentümer sowie die betroffenen Gemeinden sind in geeigneter Weise rechtzeitig über das Projekt zu informieren und einzubeziehen. Neubau- und Korrektionsprojekte sind dem Gemeinderat zur Vernehmlassung zuzustellen. \*
 
 <sup>2</sup> Die Projektpläne von Wasserbauprojekten gemäss Art. 11 Abs. 2 oder 3 sind während 20 Tagen auf der Gemeinde öffentlich aufzulegen. Der Bau- und Unterhaltsperimeter wird in der Regel gleichzeitig aufgelegt. Die Projekte sind, wo technisch möglich, während dieser Zeit zu visieren.
 
 <sup>3</sup> Die Auflage wird im Amtsblatt angezeigt. Direkt anstossende Grundeigentümerinnen und Grundeigentümer werden schriftlich benachrichtigt. Die Verordnung bestimmt, in welchen Fällen auf die öffentliche Auflage verzichtet werden kann.
 
-<sup>4</sup> Innerhalb der Auflagefrist können Einsprachen schriftlich, mit bestimmten Begehren und begründet beim Departement Bau und Umwelt eingereicht werden. Die Legitimation zur Einsprache richtet sich nach Art. 111 Baugesetz.
+<sup>4</sup> Innerhalb der Auflagefrist können Einsprachen schriftlich, mit bestimmten Begehren und begründet beim Departement Bau und Volkswirtschaft eingereicht werden. Die Legitimation zur Einsprache richtet sich nach Art. 111 Baugesetz. \*
 
 ###### Art. 14 Einspracheverfahren
 
@@ -212,7 +212,7 @@ beschliesst:
 
 ###### Art. 22 Wasserkraftnutzung
 
-<sup>1</sup> Die Nutzung der Wasserkraft eines privaten Gewässers bedarf der Bewilligung des Departements Bau und Umwelt. Die Fachstelle sorgt dafür, dass die wasserbaupolizeilichen und naturschutzrelevanten Vorschriften des Bundes und des Kantons beachtet und dass bestehende Nutzungsrechte nicht verletzt werden[^18].
+<sup>1</sup> Die Nutzung der Wasserkraft eines privaten Gewässers bedarf der Bewilligung des Departements Bau und Volkswirtschaft. Die Fachstelle sorgt dafür, dass die wasserbaupolizeilichen und naturschutzrelevanten Vorschriften des Bundes und des Kantons beachtet und dass bestehende Nutzungsrechte nicht verletzt werden[^18]. \*
 
 ## (4.2.) II. Öffentliche Gewässer
 
@@ -249,7 +249,7 @@ beschliesst:
 - b) das Recht zur Entnahme von Wasser aus öffentlichen Gewässern zur Verwendung als Trink- oder Gebrauchswasser und
 - c) das Recht zur Entnahme von Wasser aus öffentlichen Gewässern zur Verwendung bei Wärmepumpen.
 
-<sup>4</sup> Der Regierungsrat regelt in der Verordnung die Einzelheiten über die Konzessionierungs- und Bewilligungsverfahren sowie den Inhalt und die Dauer von Konzessionen und Bewilligungen. Für Konzessionsübertragungen und Konzessionsänderungen ist das Departement Bau und Umwelt zuständig.
+<sup>4</sup> Der Regierungsrat regelt in der Verordnung die Einzelheiten über die Konzessionierungs- und Bewilligungsverfahren sowie den Inhalt und die Dauer von Konzessionen und Bewilligungen. Für Konzessionsübertragungen und Konzessionsänderungen ist das Departement Bau und Volkswirtschaft zuständig. \*
 
 <sup>5</sup> Ausreichende öffentliche Interessen vorausgesetzt, gewährt der Regierungsrat den Konzessionsnehmern das Recht zur Enteignung[^19]. Die regierungsrätliche Verordnung regelt die Einzelheiten.
 
@@ -259,7 +259,7 @@ beschliesst:
 
 <sup>2</sup> Nutzungsrechte, die seit unvordenklicher Zeit als solche ausgeübt und anerkannt waren, gelten als wohlerworben und geniessen den Schutz der Eigentumsgarantie in dem Umfange, in dem sie im Zeitpunkt des Inkrafttretens dieses Gesetzes ausgeübt wurden. Vorbehalten bleibt Art. 80 GSchG.
 
-<sup>3</sup> Das Departement Bau und Umwelt kann vorbestehende Nutzungsrechte mit Verfügung aufheben, sofern die Berechtigten das Interesse an der Nutzung verloren haben oder öffentliche Nutzungsinteressen entgegenstehen. Von der Verfügung Betroffene sind vorgängig anzuhören.
+<sup>3</sup> Das Departement Bau und Volkswirtschaft kann vorbestehende Nutzungsrechte mit Verfügung aufheben, sofern die Berechtigten das Interesse an der Nutzung verloren haben oder öffentliche Nutzungsinteressen entgegenstehen. Von der Verfügung Betroffene sind vorgängig anzuhören. \*
 
 ###### Art. 28 Verhältnis der Nutzungsberechtigten untereinander
 
@@ -331,12 +331,32 @@ Lf. Nr. / Abl. 960
 |---|---|---|---|---|
 | 25.09.2006 | 01.01.2007 | Erlass | Erstfassung | 960 |
 | 13.09.2010 | 01.01.2011 | Art. 30 Abs. 3 | geändert | 1173 / 2010, S. 1124 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 11 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 12 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 13 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 22 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 26 Abs. 4 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 27 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 25.09.2006 | 01.01.2007 | Erstfassung | 960 |
+| Art. 3 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 12 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 13 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 22 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 26 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 27 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 30 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 
 [^1]: WBG (SR 721.100)
