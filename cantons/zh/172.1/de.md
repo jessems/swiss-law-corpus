@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2013-04-01"
-source: "https://zh.odat.ch/cc/172.1-080.html"
+version: "2016-01-01"
+source: "https://zh.odat.ch/cc/172.1-093.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -427,6 +427,16 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 - a. Das Kantonsratsgesetz vom 5. April 1981[^5]: . . .[^11]
 - b. Das Planungs- und Baugesetz vom 7. September 1975[^12]: . . .[^11]
 
+## Übergangsbestimmung zur Änderung vom 2. November 2015[^13]
+
+(OS 71, 153)
+
+Der Regierungsrat legt dem Kantonsrat die Verordnung gemäss
+
+§ 40 a Abs. 6
+
+bis zum 1. Juli 2016 zur Genehmigung vor.
+
 [^1]: OS 60, 334.
 [^2]: Inkrafttreten: 1. September 2007 (OS 62, 272). § 48 lit. b in Kraft seit 1. Januar 2006 (OS 60, 344).
 [^3]: ABl 2004, 41.
@@ -439,3 +449,4 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^10]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
 [^11]: Text siehe OS 60, 334.
 [^12]: LS 700.1.
+[^13]: Eingefügt durch G vom 2. November 2015 (OS 71, 153). In Kraft seit 1. Januar 2016.
