@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.31"
 title: "LOI sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2015-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f867ca48-f349-481f-8396-7b4c814d7dd5/html"
+version: "2016-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/61a456af-044d-4517-9167-2afd4840abe1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32165"
 format: "portal-html"
 ---
@@ -468,13 +468,13 @@ décrète
 
 ###### Art. 53e Taxe d'exploitation[^60]
 
-<sup>1</sup> Le département prélève une taxe d'exploitation auprès des commerces au bénéfice d'une autorisation simple de débit de boissons alcooliques à l'emporter.
+<sup>1</sup> Le département prélève une taxe d'exploitation auprès des magasins au bénéfice d'une licence de débit de boissons alcooliques à l'emporter.
 
-<sup>2</sup> Cette taxe est fixée à 0,8% du chiffre d'affaires moyen réalisé sur les boissons alcooliques au cours des deux années précédentes.
+<sup>2</sup> Cette taxe est fixée à 2% au maximum du chiffre d'affaires moyen, net de TVA, réalisé sur les boissons alcooliques au cours des deux années précédentes.
 
-<sup>3</sup> La taxe est perçue annuellement et ne peut être inférieure à Fr. 100.- par an.
+<sup>3</sup> La taxe est perçue annuellement et ne peut être inférieure à CHF 200.- par an.
 
-<sup>4</sup> Le Conseil d'Etat fixe, par voie réglementaire, les modalités de perception de la taxe.
+<sup>4</sup> Le Conseil d'Etat fixe, par voie réglementaire, le calcul et les modalités de perception de la taxe.
 
 ###### Art. 53f Régime spécial[^61]
 
@@ -490,11 +490,9 @@ décrète
 
 <sup>1</sup> Le département taxe d'office des titulaires de licences de débits de boissons alcooliques à l'emporter qui ne fournissent pas les renseignements demandés ou qui donnent sciemment des renseignements inexacts.
 
-###### Art. 53i Taxe communale[^64]
+###### Art. 53i Répartition[^64]
 
-<sup>1</sup> Les communes sont autorisées à percevoir également une taxe d'exploitation auprès des titulaires d'autorisations simples de débits de boissons alcooliques à l'emporter.
-
-<sup>2</sup> Le montant de la taxe communale ne peut pas être supérieur à la taxe cantonale.
+<sup>1</sup> Le produit de la taxe d'exploitation, après déduction des frais de taxation et de perception qui incombent à l'Etat, est réparti par moitié entre l'Etat et les communes selon le lieu d'exploitation des débits de boissons alcooliques à l'emporter.
 
 ## Chapitre III Emoluments et contributions[^65]
 
