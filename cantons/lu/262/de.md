@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2015-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/262/versions/2551/show_as_json"
+version: "2016-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/262/versions/2905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10472"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Gesetz über die Organisation der Gerichte und Behörden in Zi
 
 (Justizverordnung, JusV)
 
-vom 26.03.2013 (Stand 01.01.2015)
+vom 26.03.2013 (Stand 01.01.2016)
 
 Das Kantonsgericht des Kantons Luzern,
 
-gestützt auf die §§ 12 Absatz 6, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1, 56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010[^1], § 20 Absatz 3 des Archivgesetzes vom 16. Juni 2003[^2] und § 23 Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^3],
+gestützt auf die §§ 12 Absatz 6, 20 Absatz 2, 26 Absatz 2, 27 Absatz 1, 42 Absatz 1, 56 Absatz 2 und 78 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010[^1], § 38a Absatz 2 des Enteignungsgesetzes vom 29. Juni 1970[^2], § 20 Absatz 3 des Archivgesetzes vom 16. Juni 2003[^3] und § 23 Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September 2010[^4], \*
 
 beschliesst:
 
@@ -73,7 +73,8 @@ beschliesst:
 - d. das Jugendgericht,
 - e. das Zwangsmassnahmengericht,
 - f. die Schlichtungsbehörde Arbeit,
-- g. die Schlichtungsbehörde Gleichstellung.
+- g. \* die Schlichtungsbehörde Gleichstellung,
+- h. \* die Schätzungskommission gemäss Enteignungsgesetz[^5].
 
 #### 1.1.2.2 Organe
 
@@ -572,12 +573,12 @@ beschliesst:
 
 - a. Protokollführung an Gerichtsverhandlungen,
 - b. Erteilen von Rechtsauskünften,
-- c. Protokollieren von Klagen (Art. 244 Abs. 1 Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^4]; ZPO) und Gesuchen (Art. 252 Abs. 1 ZPO),
+- c. Protokollieren von Klagen (Art. 244 Abs. 1 Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^6]; ZPO) und Gesuchen (Art. 252 Abs. 1 ZPO),
 - d. Mitwirken bei der Entscheidfällung mit beratender Stimme,
 - e. Motivieren von Entscheiden und Verfügungen,
 - f. Mitunterzeichnen von Entscheiden,
 - g. Betreuen von Rechtspraktikantinnen und -praktikanten,
-- h. Beglaubigungen (nach § 10 Unterabs. b des Beurkundungsgesetzes vom 18. September 1973[^5]).
+- h. Beglaubigungen (nach § 10 Unterabs. b des Beurkundungsgesetzes vom 18. September 1973[^7]).
 
 <sup>2</sup> Die Gerichte können für die Aufgaben von Absatz 1a–c und e auch Rechtspraktikantinnen und -praktikanten und für die Aufgaben von Absatz 1a und c auch Kanzleiangestellte einsetzen.
 
@@ -593,7 +594,7 @@ beschliesst:
 
 <sup>4</sup> Es darf höchstens ein Richter oder eine Richterin gleichzeitig mehr als einer Abteilung des Gerichts fest zugewiesen werden. In begründeten Ausnahmefällen kann das Kantonsgericht eine abweichende Regelung gestatten.
 
-<sup>5</sup> Diese Regelung gilt nicht für das Arbeitsgericht und das Zwangsmassnahmengericht.
+<sup>5</sup> Diese Regelung gilt nicht für das Arbeitsgericht, das Zwangsmassnahmengericht und die Schätzungskommission gemäss Enteignungsgesetz. \*
 
 ###### § 61 Summe der Stellenprozente
 
@@ -673,6 +674,8 @@ beschliesst:
 
 <sup>2</sup> Der Präsident oder die Präsidentin des Zwangsmassnahmengerichts und der Präsident oder die Präsidentin des Jugendgerichts haben die Funktion eines Abteilungspräsidenten oder einer Abteilungspräsidentin.
 
+<sup>2<sup>bis</sup></sup> Der Präsident oder die Präsidentin der Schätzungskommission gemäss Enteignungsgesetz hat in seinem oder ihrem Zuständigkeitsbereich die Funktion eines Abteilungspräsidenten oder einer Abteilungspräsidentin. Die Aufgaben können an den Vizepräsidenten oder die Vizepräsidentin delegiert werden. Der Präsident oder die Präsidentin und der Vizepräsident oder die Vizepräsidentin vertreten sich gegenseitig. \*
+
 <sup>3</sup> Der Abteilungspräsident oder die Abteilungspräsidentin führt seine oder ihre Abteilung in organisatorischer Hinsicht.
 
 <sup>4</sup> Er oder sie ist auch als Einzelrichter oder Einzelrichterin tätig.
@@ -728,7 +731,9 @@ beschliesst:
 
 <sup>2</sup> Die Summe der Stellenprozente beträgt 960. \*
 
-<sup>3</sup> Der für das Jugendgericht zu leistende Aufwand ist in den Absätzen 1 und 2 berücksichtigt.
+<sup>3</sup> Der für das Jugendgericht und die Schätzungskommission gemäss Enteignungsgesetz zu leistende Aufwand ist in den Absätzen 1 und 2 berücksichtigt. \*
+
+<sup>4</sup> Das Bezirksgericht Luzern erfüllt mit seinen Mitteln die Aufgaben der Schätzungskommission gemäss Enteignungsgesetz. \*
 
 ###### § 74 Bezirksgericht Kriens
 
@@ -951,7 +956,7 @@ beschliesst:
 
 ###### § 101 Art und Umfang der Tätigkeit
 
-<sup>1</sup> Massgebend sind die Bestimmungen der §§ 47–49 der Verordnung zum Personalgesetz (Personalverordnung) vom 24. September 2002[^6]. Für die Mitglieder des Kantonsgerichtes gilt das Behördengesetz vom 17. November 1970[^7].
+<sup>1</sup> Massgebend sind die Bestimmungen der §§ 47–49 der Verordnung zum Personalgesetz (Personalverordnung) vom 24. September 2002[^8]. Für die Mitglieder des Kantonsgerichtes gilt das Behördengesetz vom 17. November 1970[^9].
 
 <sup>2</sup> Das Kantonsgericht kann jederzeit Auskunft über die zeitliche Beanspruchung durch die Nebenbeschäftigung verlangen.
 
@@ -1010,11 +1015,11 @@ beschliesst:
 
 ###### § 107 Geltungsbereich
 
-<sup>1</sup> Die Bestimmungen über die Verwaltung und Aufbewahrung der Akten gelten für das Kantonsgericht, die erstinstanzlichen Zivil- und Strafgerichte, die Schlichtungsbehörden, die Schätzungskommission nach Enteignungsgesetz und die Wildschaden-Schätzungskommission sowie die vom Kantonsgericht eingesetzten Aufsichtsbehörden und Prüfungskommissionen.
+<sup>1</sup> Die Bestimmungen über die Verwaltung und Aufbewahrung der Akten gelten für das Kantonsgericht, die erstinstanzlichen Zivil- und Strafgerichte, die Schlichtungsbehörden, die Schätzungskommission gemäss Enteignungsgesetz und die Wildschaden-Schätzungskommission sowie die vom Kantonsgericht eingesetzten Aufsichtsbehörden und Prüfungskommissionen.
 
-<sup>2</sup> Für die Betreibungs- und Konkursämter ist die Verordnung des Bundesgerichts über die Aufbewahrung der Betreibungs- und Konkursakten vom 5. Juni 1996[^8] und für das Grundbuchwesen die eidgenössische Verordnung betreffend das Grundbuch vom 22. Februar 1910[^9] massgebend.
+<sup>2</sup> Für die Betreibungs- und Konkursämter ist die Verordnung des Bundesgerichts über die Aufbewahrung der Betreibungs- und Konkursakten vom 5. Juni 1996[^10] und für das Grundbuchwesen die eidgenössische Verordnung betreffend das Grundbuch vom 22. Februar 1910[^11] massgebend.
 
-<sup>3</sup> Für Akten, die sich im Staatsarchiv befinden, gilt das Gesetz über das Archivwesen (Archivgesetz) vom 16. Juni 2003[^10].
+<sup>3</sup> Für Akten, die sich im Staatsarchiv befinden, gilt das Gesetz über das Archivwesen (Archivgesetz) vom 16. Juni 2003[^12].
 
 ###### § 108 Begriffe
 
@@ -1046,9 +1051,9 @@ beschliesst:
 
 <sup>1</sup> Nach rechtskräftigem Abschluss des Zivilverfahrens sind die Urkunden (Art. 177 ff. ZPO) den Berechtigten in der Regel zurückzugeben.
 
-<sup>2</sup> Nach rechtskräftigem Abschluss des Strafverfahrens sind die zu den Akten genommenen Originaldokumente den berechtigten gegen Empfangsschein zurückzugeben (Art. 103 Schweizerische Strafprozessordnung vom 5. Oktober 2007[^11], StPO).
+<sup>2</sup> Nach rechtskräftigem Abschluss des Strafverfahrens sind die zu den Akten genommenen Originaldokumente den berechtigten gegen Empfangsschein zurückzugeben (Art. 103 Schweizerische Strafprozessordnung vom 5. Oktober 2007[^13], StPO).
 
-<sup>3</sup> Nach rechtskräftigem Abschluss der Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 (VRG)[^12] sind die Parteibelege den Berechtigten in der Regel zurückzugeben. Zu den Parteibelegen gehören die Urkunden und Augenscheinsobjekte, nicht aber die Eingaben und Rechtsschriften. Bei Privatpersonen oder bei Behörden edierte Originalakten sind zurückzugeben. Fotokopien bleiben in der Regel bei den Gerichtsakten.
+<sup>3</sup> Nach rechtskräftigem Abschluss der Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 (VRG)[^14] sind die Parteibelege den Berechtigten in der Regel zurückzugeben. Zu den Parteibelegen gehören die Urkunden und Augenscheinsobjekte, nicht aber die Eingaben und Rechtsschriften. Bei Privatpersonen oder bei Behörden edierte Originalakten sind zurückzugeben. Fotokopien bleiben in der Regel bei den Gerichtsakten.
 
 ###### § 112 Aktenaufbewahrung
 
@@ -1100,7 +1105,7 @@ beschliesst:
 
 ###### § 117 Kosten
 
-<sup>1</sup> Für Dienstleistungen im Zusammenhang mit dem Akteneinsichtsrecht Dritter können Gebühren und Auslagen nach den §§ 36 und 37 der Verordnung des Kantonsgerichtes über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justiz-Kostenverordnung) vom 26. März 2013[^13] erhoben werden.
+<sup>1</sup> Für Dienstleistungen im Zusammenhang mit dem Akteneinsichtsrecht Dritter können Gebühren und Auslagen nach den §§ 36 und 37 der Verordnung des Kantonsgerichtes über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justiz-Kostenverordnung) vom 26. März 2013[^15] erhoben werden.
 
 ### 4.3.2 Strafverfahren
 
@@ -1122,7 +1127,7 @@ beschliesst:
 
 ###### § 120 Akteneinsicht
 
-<sup>1</sup> Das Einsichtsrecht richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach dem Datenschutzgesetz vom 2. Juli 1990[^14].
+<sup>1</sup> Das Einsichtsrecht richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach dem Datenschutzgesetz vom 2. Juli 1990[^16].
 
 <sup>2</sup> Nach rechtskräftiger Erledigung des Verfahrens können Personen die Akten einsehen, wenn sie ein schutzwürdiges Interesse geltend machen können. Insbesondere haben sie ein Einsichtsrecht, wenn sie
 
@@ -1144,7 +1149,7 @@ beschliesst:
 
 ###### § 122 Begriff
 
-<sup>1</sup> Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen gestützt auf Artikel 6 Ziffer 1 der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)[^15], Artikel 14 Ziffer 1 des Internationalen Pakts über bürgerliche und politische Rechte vom 18. September 1992 (IPBPR)[^16], Artikel 30 Absatz 3 Satz 1 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV)[^17] sowie auf eidgenössisches oder kantonales Verfahrensrecht eine mündliche Verhandlung durchzuführen ist und die Öffentlichkeit nicht im Einklang mit diesen Bestimmungen ausgeschlossen wird.
+<sup>1</sup> Als Verfahren mit öffentlicher Verhandlung gelten Verfahren, in denen gestützt auf Artikel 6 Ziffer 1 der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)[^17], Artikel 14 Ziffer 1 des Internationalen Pakts über bürgerliche und politische Rechte vom 18. September 1992 (IPBPR)[^18], Artikel 30 Absatz 3 Satz 1 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV)[^19] sowie auf eidgenössisches oder kantonales Verfahrensrecht eine mündliche Verhandlung durchzuführen ist und die Öffentlichkeit nicht im Einklang mit diesen Bestimmungen ausgeschlossen wird.
 
 ###### § 123 Bekanntgabe von öffentlichen Verhandlungen und Entscheiden
 
@@ -1197,7 +1202,7 @@ beschliesst:
 
 <sup>2</sup> Jede Art von Vorverurteilung, unnötiger Blossstellung oder suggestiver Berichterstattung ist zu vermeiden.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über den Datenschutz vom 19. Juni 1992[^18].
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über den Datenschutz vom 19. Juni 1992[^20].
 
 ###### § 128 Weitere Pflichten der akkreditierten Journalistinnen und Journalisten
 
@@ -1276,9 +1281,9 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafsachen (Verordnung zum OGB) vom 17. Dezember 2010[^19],
-- b. Reglement über die Nebenbeschäftigung hauptamtlicher Verwaltungsrichterinnen und -richter vom 12. Februar 1997[^20],
-- c. Verordnung über die Verwaltung und Aufbewahrung von Akten durch das Verwaltungsgericht und die seiner Aufsicht unterstellten Schätzungskommissionen vom 3. November 2004[^21].
+- a. Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafsachen (Verordnung zum OGB) vom 17. Dezember 2010[^21],
+- b. Reglement über die Nebenbeschäftigung hauptamtlicher Verwaltungsrichterinnen und -richter vom 12. Februar 1997[^22],
+- c. Verordnung über die Verwaltung und Aufbewahrung von Akten durch das Verwaltungsgericht und die seiner Aufsicht unterstellten Schätzungskommissionen vom 3. November 2004[^23].
 
 ###### § 137 Inkrafttreten
 
@@ -1291,7 +1296,14 @@ G 2013 65
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.03.2013 | 01.06.2013 | Erstfassung | G 2013 65 |
+| Ingress | 12.10.2015 | 01.01.2016 | geändert | G 2015 245 |
+| § 3 Abs. 1, g. | 12.10.2015 | 01.01.2016 | geändert | G 2015 245 |
+| § 3 Abs. 1, h. | 12.10.2015 | 01.01.2016 | eingefügt | G 2015 245 |
+| § 60 Abs. 5 | 12.10.2015 | 01.01.2016 | geändert | G 2015 245 |
+| § 69 Abs. 2<sup>bis</sup> | 12.10.2015 | 01.01.2016 | eingefügt | G 2015 245 |
 | § 73 Abs. 2 | 04.09.2013 | 01.01.2015 | geändert | G 2013 441 |
+| § 73 Abs. 3 | 12.10.2015 | 01.01.2016 | geändert | G 2015 245 |
+| § 73 Abs. 4 | 12.10.2015 | 01.01.2016 | eingefügt | G 2015 245 |
 | § 74 Abs. 1, c. | 04.09.2013 | 01.01.2015 | geändert | G 2013 441 |
 | § 74 Abs. 2 | 04.09.2013 | 01.01.2015 | geändert | G 2013 441 |
 | § 75 Abs. 1, c. | 04.09.2013 | 01.01.2015 | geändert | G 2013 441 |
@@ -1313,25 +1325,34 @@ G 2013 65
 | 04.09.2013 | 01.01.2015 | § 76 Abs. 1, c. | geändert | G 2013 441 |
 | 04.09.2013 | 01.01.2015 | § 76 Abs. 2 | geändert | G 2013 441 |
 | 04.09.2013 | 01.01.2015 | § 81 Abs. 3 | geändert | G 2013 441 |
+| 12.10.2015 | 01.01.2016 | Ingress | geändert | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 3 Abs. 1, g. | geändert | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 3 Abs. 1, h. | eingefügt | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 60 Abs. 5 | geändert | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 69 Abs. 2<sup>bis</sup> | eingefügt | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 73 Abs. 3 | geändert | G 2015 245 |
+| 12.10.2015 | 01.01.2016 | § 73 Abs. 4 | eingefügt | G 2015 245 |
 
-[^1]: SRL Nr. 260, in der Fassung vom 14. Mai 2012 (G 2012 189)
-[^2]: SRL Nr. 585
-[^3]: SRL Nr. 600
-[^4]: SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^5]: SRL Nr. 255
-[^6]: SRL Nr. 52. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^7]: SRL Nr. 50
-[^8]: SR 281.33
-[^9]: SR 211.432.1
-[^10]: SRL Nr. 585
-[^11]: SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^12]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^13]: SRL Nr. 265 (G 2013 116)
-[^14]: SRL Nr. 38
-[^15]: SR 0.101
-[^16]: SR 0.103.2
-[^17]: SR 101
-[^18]: SR 235.1
-[^19]: G 2010 415 (SRL Nr. 262)
-[^20]: G 1997 90 (SRL Nr. 42a)
-[^21]: G 2004 469 (SRL Nr. 47)
+[^1]: SRL Nr. 260
+[^2]: SRL Nr. 730
+[^3]: SRL Nr. 585
+[^4]: SRL Nr. 600
+[^5]: SRL Nr. 730. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^6]: SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^7]: SRL Nr. 255
+[^8]: SRL Nr. 52. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^9]: SRL Nr. 50
+[^10]: SR 281.33
+[^11]: SR 211.432.1
+[^12]: SRL Nr. 585
+[^13]: SR 312.0 (AS 2010 1881). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^14]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^15]: SRL Nr. 265 (G 2013 116)
+[^16]: SRL Nr. 38
+[^17]: SR 0.101
+[^18]: SR 0.103.2
+[^19]: SR 101
+[^20]: SR 235.1
+[^21]: G 2010 415 (SRL Nr. 262)
+[^22]: G 1997 90 (SRL Nr. 42a)
+[^23]: G 2004 469 (SRL Nr. 47)
