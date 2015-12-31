@@ -1,21 +1,19 @@
 ---
 jurisdiction: "TG"
 number: "642.11"
-title: "Verordnung des Regierungsrates zum Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)"
+title: "Verordnung des Regierungsrates zum Bundesgesetz über die direkte Bundessteuer (DBG)"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/642.11/versions/591/show_as_json"
+version: "2016-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/642.11/versions/2356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18076"
 format: "lexwork"
 ---
 
 642.11
 
-Verordnung des Regierungsrates zum Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer
+Verordnung des Regierungsrates zum Bundesgesetz über die direkte Bundessteuer (DBG)
 
-(DBG)
-
-vom 18.10.1994 (Stand 01.01.2013)
+vom 18.10.1994 (Stand 01.01.2016)
 
 # 1. Behörden
 
@@ -34,7 +32,7 @@ vom 18.10.1994 (Stand 01.01.2013)
 
 <sup>1</sup> Die kantonale Aufsicht obliegt dem Departement.
 
-<sup>2</sup> Es bezeichnet den kantonalen Vertreter in der eidgenössischen Erlasskommission und entscheidet über strittige Ausstandsbegehren gemäss Artikel 109 Absatz 3 des Gesetzes.
+<sup>2</sup> Es entscheidet über strittige Ausstandsbegehren gemäss Art. 109 Abs. 3 des Gesetzes. \*
 
 ###### § 3 Steuerverwaltung
 
@@ -44,11 +42,11 @@ vom 18.10.1994 (Stand 01.01.2013)
 
 <sup>3</sup> Sie ist insbesondere zuständig für:
 
-- 1. die Abrechnung mit dem Bund (Artikel 89, 101 und 196);
+- 1. die Abrechnung mit dem Bund (Art. 89, Art. 101 und Art. 196);
 - 2. Bezug und Sicherung der Steuer;
-- 3. \* Erlassentscheide über weniger als Fr. 25 000.– pro Jahr (Artikel 4 Absatz 2 der Verordnung über die Behandlung von Erlassgesuchen für die direkte Bundessteuer);
-- 4. die Verfolgung der Steuerhinterziehungen und der Verletzungen von Verfahrenspflichten (Artikel 182 Absatz 4);
-- 5. die Strafanzeige wegen Steuerbetrugs und Veruntreuung von Quellensteuern (Artikel 188 Absatz 1).
+- 3. \* die Behandlung von Erlassgesuchen;
+- 4. die Verfolgung der Steuerhinterziehungen und der Verletzungen von Verfahrenspflichten (Art. 182 Abs. 4);
+- 5. die Strafanzeige wegen Steuerbetrugs und Veruntreuung von Quellensteuern (Art. 188 Abs. 1).
 
 ###### § 4 \* Veranlagungsbehörde
 
@@ -60,17 +58,17 @@ vom 18.10.1994 (Stand 01.01.2013)
 
 ###### § 5a \* Beschwerdeberechtigung
 
-<sup>1</sup> Gegen Entscheide der Steuerrekurskommission kann neben dem Steuerpflichtigen auch die Steuerverwaltung Beschwerde beim kantonalen Verwaltungsgericht führen.
+<sup>1</sup> Gegen Entscheide der Steuerrekurskommission kann neben dem Steuerpflichtigen und der Eidgenössischen Steuerverwaltung auch die Steuerverwaltung Beschwerde beim kantonalen Verwaltungsgericht führen. \*
 
 ###### § 6 Notariat
 
-<sup>1</sup> Inventaraufnahme und Siegelung erfolgen durch das Notariat (Artikel 159 Absatz 1).
+<sup>1</sup> Inventaraufnahme und Siegelung erfolgen durch das Notariat (Art. 159 Abs. 1).
 
 ###### § 7 Mitwirkung der Gemeinden
 
 <sup>1</sup> Die Politischen Gemeinden haben bei den Vorbereitungsarbeiten, bei der Veranlagung und beim Bezug nach den Weisungen der Steuerverwaltung mitzuwirken. Sie haben die notwendigen Auskünfte zu erteilen. \*
 
-<sup>2</sup> In der allgemeinen Mitwirkungsentschädigung nach § 201 Absatz 1 des Gesetzes über die Staats- und Gemeindesteuern[^2] ist die Entschädigung für die Mitarbeit der Gemeinden bei der direkten Bundessteuer enthalten. Gleiches gilt mit Bezug auf § 52 Absatz 1 der Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern[^3], wenn eine Gemeinde bei der Veranlagung natürlicher Personen mitwirkt.
+<sup>2</sup> In der allgemeinen Mitwirkungsentschädigung nach § 201 Abs. 1 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz, StG)[^2] ist die Entschädigung für die Mitarbeit der Gemeinden bei der direkten Bundessteuer enthalten. Gleiches gilt mit Bezug auf § 52 Abs. 1 der Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern (Steuerverordnung, StV)[^3], wenn eine Gemeinde bei der Veranlagung natürlicher Personen mitwirkt.
 
 # 2. Verfahren
 
@@ -86,19 +84,21 @@ vom 18.10.1994 (Stand 01.01.2013)
 
 <sup>1</sup> Die Steuerverwaltung erhebt für die von ihr bezogenen Bundessteuerbetreffnisse und Bussen Mahn- und Inkassogebühren. Geht nach Ablauf der Zahlungsfrist keine Zahlung ein, so wird der steuerpflichtigen Person eine gebührenfreie Zahlungserinnerung zugestellt.
 
-<sup>2</sup> Bleibt die Zahlungserinnerung ohne Wirkung, wird die steuerpflichtige Person gemahnt. Jede Mahnung löst eine Mahngebühr von Fr. 50.– aus und wird mit dieser in Rechnung gestellt. Deren Anfechtung richtet sich sinngemäss nach § 191a des Gesetzes über die Staats- und Gemeindesteuern[^4].
+<sup>2</sup> Bleibt die Zahlungserinnerung ohne Wirkung, wird die steuerpflichtige Person gemahnt. Jede Mahnung löst eine Mahngebühr von Fr. 50 aus und wird mit dieser in Rechnung gestellt. Deren Anfechtung richtet sich sinngemäss nach § 191a StG.
 
-<sup>3</sup> Bleibt auch die Mahnung ohne Wirkung und muss die offene Forderung auf dem Betreibungsweg eingetrieben werden, ist der steuerpflichtigen Person eine Inkassogebühr von Fr. 80.– aufzuerlegen.
+<sup>3</sup> Bleibt auch die Mahnung ohne Wirkung und muss die offene Forderung auf dem Betreibungsweg eingetrieben werden, ist der steuerpflichtigen Person eine Inkassogebühr von Fr. 80 aufzuerlegen.
 
-<sup>4</sup> Rechtskräftige Gebührenrechnungen sind vollstreckbaren gerichtlichen Entscheiden im Sinne von Artikel 80 Absatz 2 SchKG[^5] gleichgestellt.
+<sup>4</sup> Rechtskräftige Gebührenrechnungen sind vollstreckbaren gerichtlichen Entscheiden im Sinne von Art. 80 Abs. 2 SchKG[^4] gleichgestellt.
 
 ###### § 10 Erlass
 
 <sup>1</sup> Das Gesuch um Erlass rechtskräftig festgesetzter Steuern, Zinsen oder Bussen wegen Übertretung ist mit schriftlicher Begründung und unter Beilage der nötigen Beweismittel der Steuerverwaltung einzureichen.
 
-<sup>2</sup> Im Gesuch ist die Notlage darzulegen, die zur Folge hat, dass die Bezahlung der geschuldeten Beträge eine grosse Härte bedeuten würde.
+<sup>2</sup> Die Voraussetzungen für die Gewährung eines Erlasses sowie das Verfahren richten sich nach dem Gesetz und der Steuererlassverordnung[^5]. \*
 
-<sup>3</sup> Gegen den Entscheid der Steuerverwaltung kann innert 30 Tagen Beschwerde an die Steuerrekurskommission erhoben werden. Das Verfahren richtet sich nach den Bestimmungen von Artikel 140 bis 144 des Gesetzes. \*
+<sup>3</sup> Gegen den Entscheid der Steuerverwaltung kann innert 30 Tagen Beschwerde an die Steuerrekurskommission erhoben werden. Das Verfahren richtet sich nach den Bestimmungen von Art. 140 bis Art. 144 des Gesetzes. \*
+
+<sup>4</sup> Gegen Entscheide der Steuerrekurskommission kann neben dem Steuerpflichtigen und der Eidgenössischen Steuerverwaltung auch die Steuerverwaltung nach Massgabe des Bundesgesetzes über das Bundesgericht[^6] Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Bundesgericht führen. \*
 
 # 3. Schlussbestimmungen
 
@@ -106,7 +106,7 @@ vom 18.10.1994 (Stand 01.01.2013)
 
 <sup>1</sup> Der Wechsel zur einjährigen Gegenwartsbemessung für die natürlichen Personen erfolgt auf den 1. Januar 1999.
 
-<sup>2</sup> Die im Durchschnitt der Jahre 1997 und 1998 angefallenen ausserordentlichen Aufwendungen sind gemäss Artikel 218 Absatz 4 Buchstabe b des Gesetzes zusätzlich von den für die Steuerperiode 1999 und 2000 zugrundegelegten steuerbaren Einkommen abzuziehen, solange die Steuerpflicht im Kanton besteht.
+<sup>2</sup> Die im Durchschnitt der Jahre 1997 und 1998 angefallenen ausserordentlichen Aufwendungen sind gemäss Art. 218 Abs. 4 lit. b des Gesetzes zusätzlich von den für die Steuerperiode 1999 und 2000 zugrundegelegten steuerbaren Einkommen abzuziehen, solange die Steuerpflicht im Kanton besteht.
 
 ###### § 12 Inkrafttreten
 
@@ -122,18 +122,25 @@ ABl. 42/1994
 | § 1 Abs. 1, 3. | 12.01.2010 | 01.01.2010 | geändert | 2/2010 |
 | § 1 Abs. 1, 5. | 07.12.2004 | 01.01.2005 | geändert | 49/2004 |
 | § 1 Abs. 1, 6. | 07.12.2004 | 01.01.2005 | eingefügt | 49/2004 |
+| § 2 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | 48/2015 |
 | § 3 Abs. 3, 3. | 12.01.2010 | 01.01.2010 | geändert | 2/2010 |
+| § 3 Abs. 3, 3. | 24.11.2015 | 01.01.2016 | geändert | 48/2015 |
 | § 4 | 12.01.2010 | 01.01.2010 | geändert | 2/2010 |
 | § 5a | 07.12.2004 | 01.01.2005 | eingefügt | 49/2004 |
+| § 5a Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | 48/2015 |
+| § 5a Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | 52/2015 |
 | § 7 Abs. 1 | 12.01.2010 | 01.01.2010 | geändert | 2/2010 |
 | § 8 | 07.12.2004 | 01.01.2005 | geändert | 49/2004 |
 | § 9 | 07.12.2004 | 01.01.2005 | geändert | 49/2004 |
 | § 9a | 04.12.2012 | 01.01.2013 | eingefügt | 49/2012 |
+| § 10 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | 48/2015 |
 | § 10 Abs. 3 | 04.12.2007 | 01.01.2008 | eingefügt | 49/2007 |
+| § 10 Abs. 4 | 22.12.2015 | 01.01.2016 | eingefügt | 52/2015 |
 | § 11 | 18.08.1998 | 01.01.1999 | geändert | 33/1998 |
 
 [^1]: SR 642.11
-[^2]: 640.1
-[^3]: 640.11
-[^4]: 640.1
-[^5]: SR 281.1
+[^2]: RB 640.1
+[^3]: RB 640.11
+[^4]: SR 281.1
+[^5]: SR 642.121
+[^6]: SR 173.110
