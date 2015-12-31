@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "282"
 title: "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/55239/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/55240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10398"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 Ausübung des Anwaltsberufes erforderlichen
 Prüfungen
 (APV)
-vom 16. Mai 2002 (Stand 1. Juni 2013)
+vom 16. Mai 2002 (Stand 1. Januar 2016)
 
 Das Obergericht des Kantons Luzern,
 gestützt auf die §§ 3 Absatz 4, 4, 19 und 20 des Gesetzes über das Anwaltspatent und die
@@ -566,7 +566,7 @@ Es dauert in der Regel zwei Stunden und kann einmal wiederholt werden.
 1
 
 Gebühr für die Anwaltsprüfung und die Eignungsprüfung
-Die Prüfungsgebühr beträgt 1500 Franken.
+Die Prüfungsgebühr beträgt 2000 Franken. *
 
 2
 
@@ -676,6 +676,7 @@ Erlass
 § 20 Abs. 2
 § 29 Abs. 1
 § 33 Abs. 1
+§ 36 Abs. 1
 
 Beschlussdatum
 16.05.2002
@@ -688,6 +689,7 @@ Beschlussdatum
 23.03.2010
 14.12.2012
 14.12.2012
+12.10.2015
 
 Inkrafttreten
 01.06.2002
@@ -700,9 +702,11 @@ Inkrafttreten
 28.03.2010
 01.01.2013
 01.01.2013
+01.01.2016
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -724,6 +728,7 @@ G 2010 59
 G 2010 59
 G 2012 429
 G 2012 429
+G 2015 247
 
 Nr. 282
 
@@ -741,6 +746,7 @@ Beschlussdatum
 14.12.2012
 14.12.2012
 14.12.2012
+12.10.2015
 
 Inkrafttreten
 01.06.2002
@@ -753,6 +759,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2016
 
 Element
 Erlass
@@ -765,9 +772,11 @@ Erlass
 §7
 § 29 Abs. 1
 § 33 Abs. 1
+§ 36 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -789,3 +798,4 @@ G 2012 429
 G 2012 429
 G 2012 429
 G 2012 429
+G 2015 247
