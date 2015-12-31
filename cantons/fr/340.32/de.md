@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.32"
 title: "Verordnung über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/20353/de"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/20356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4677"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ vom 12. Dezember 2006
 über die beratende Kommission für die bedingte
 Strafentlassung und die Abklärung der
 Gemeingefährlichkeit
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 62d, 64b, 86 und 75a des Schweizerischen
 Strafgesetzbuches vom 21. Dezember 1937, mit den Änderungen vom
@@ -26,16 +27,13 @@ auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-
 Allgemeines
-
 1 Es wird eine beratende Kommission für die bedingte Strafentlassung und
-
 die Abklärung der Gemeingefährlichkeit (die Kommission) eingesetzt. Die
 Mitglieder der Kommission und ihre Stellvertreter werden vom Staatsrat
-für eine Dauer von vier Jahren ernannt.
+für eine Amtsperiode gemäss der Gesetzgebung über die Dauer der
+öffentlichen Nebenämter ernannt.
 2 Die Kommission untersteht der Sicherheits- und Justizdirektion.
-
 Art. 2
 
 Zusammensetzung
@@ -49,14 +47,15 @@ eine Staatsanwältin oder einen Staatsanwalt delegieren kann;
 c) einer Präsidentin oder einem Präsidenten eines Bezirksgerichts;
 d) der Direktorin oder dem Direktor der Anstalten von Bellechasse, die
 oder der eine Adjunktin oder einen Adjunkten delegieren kann;
-e) der Chefin oder dem Chef des Amts für Bewährungshilfe, die oder der
-eine Adjunktin oder einen Adjunkten delegieren kann;
+
 1
 
 Bedingte Strafentlassung, beratende Kommission – V
 
 340.32
 
+e) der Chefin oder dem Chef des Amts für Bewährungshilfe, die oder der
+eine Adjunktin oder einen Adjunkten delegieren kann;
 f) einer Psychiaterin oder einem Psychiater, die oder der über eine
 Stellvertretung verfügt;
 g) einer Psychologin-Psychotherapeutin oder einem PsychologenPsychotherapeuten, die oder der über eine Stellvertretung verfügt.
@@ -68,8 +67,12 @@ Kommission mit beratender Stimme teil.
 4 Das Sekretariat wird vom Amt für Straf- und Massnahmenvollzug und
 Gefängnisse geführt.
 Art. 3
+
 Aufgaben
-1 Die Kommission nimmt zu Handen des Amtes für Straf- und
+
+1
+
+Die Kommission nimmt zu Handen des Amtes für Straf- und
 Massnahmenvollzug und Gefängnisse Stellung:
 a) bevor dieses die bedingte Entlassung einer Person anordnet, die zu
 einer Strafe von mehr als zwei Jahren (Art. 86 StGB), zu einer
@@ -84,21 +87,14 @@ verurteilten Person ab (Art. 75a Abs. 1 StGB).
 anderen kantonalen Behörde liegen. Die Modalitäten werden in einer
 Vereinbarung festgelegt.
 Art. 4
-
 Arbeitsweise
-
 1 Die Kommission tagt so oft wie nötig, jedoch mindestens ein Mal pro
-
 Quartal.
-
 2 Bei Bedarf hört die Kommission oder eine von ihr bezeichnete Delegation
-
 die verurteilten Personen an.
 3 Die Kommissionsmitglieder haben das Recht, die verurteilten Personen,
 deren Fall geprüft wird, in der Einrichtung oder Anstalt zu besuchen und zu
 befragen.
-4 Die Kommission fällt ihre Entscheide in der Sitzung. In dringenden Fällen
-kann sie jedoch auf dem Zirkulationsweg entscheiden.
 
 2
 
@@ -106,8 +102,13 @@ Bedingte Strafentlassung, beratende Kommission – V
 
 340.32
 
+4 Die Kommission fällt ihre Entscheide in der Sitzung. In dringenden Fällen
+
+kann sie jedoch auf dem Zirkulationsweg entscheiden.
 Art. 5
+
 Aufhebung
+
 Der Beschluss vom 27. Januar 1975 betreffend die beratende Kommission
 für die bedingte Strafentlassung (SGF 340.32) wird aufgehoben.
 Art. 6
