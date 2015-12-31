@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "163.100"
 title: "Legge sulla protezione dei dati personali"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/118479/it"
+version: "2016-01-01"
+source: "https://www.lexfind.ch/tolv/118483/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21501"
 format: "pdf"
 ---
@@ -54,47 +54,60 @@ mentale o fisico, come pure quelle sui reati commessi, le relative pene inflitte
 adottati.
 3È considerata elaborazione di dati personali ogni operazione intesa, segnatamente, a raccogliere,
 conservare, utilizzare, modificare, trasmettere o distruggere questi dati.
-4È considerato archivio di dati una raccolta di dati personali predisposta o predisponibile per
+4È considerata elaborazione sistematica l’operazione che implica regolarità o durata (per
+4
+opposizione all’elaborazione di dati nel singolo caso di necessità).
+5È considerato archivio di dati una raccolta di dati personali predisposta o predisponibile per
 l’identificazione delle persone interessate.
-5È considerato organo responsabile l’autorità amministrativa iscritta al Registro centrale che decide
+6È considerato organo responsabile l’autorità amministrativa iscritta al Registro centrale che decide
 sul contenuto e sul tipo di utilizzazione dei dati, assicurandone il controllo come pure la gestione.
-6Sono considerati organi partecipanti le unità amministrative che hanno diritto di elaborare i dati in
+7Sono considerati organi partecipanti le unità amministrative che hanno diritto di elaborare i dati in
 modo autonomo, ma che non hanno la facoltà di definire lo scopo o la struttura dell’archivio.
-7Sono considerati dati neutri il cognome, il nome, l’indirizzo.
-Eccezione
+8Sono considerati dati neutri il cognome, il nome, l’indirizzo.
 1
 
 Titolo modificato dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
 Cpv. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 3
 Art. modificato dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
+4
+Cpv. introdotto dalla L 23.9.2015; in vigore dal 1.1.2016 - BU 2015, 514.
 2
 
+Eccezione
 Art. 5
 
 Agli archivi della polizia cantonale, si applica la legislazione speciale.
 TITOLO II
 Principi per l’elaborazione dei dati personali
+5
 
-Liceità
-1I dati personali possono essere elaborati qualora esista una base legale o se
+Motivi giustificativi
+6
+1I dati personali possono essere elaborati in modo sistematico qualora esista una base
 Art. 6
-l’elaborazione serve all’adempimento di un compito legale.
-2I dati personali ed il modo della loro elaborazione devono essere idonei e necessari
-all’adempimento del compito.
-3I dati personali non possono essere utilizzati o trasmessi per uno scopo che, secondo la buona
-fede, sarebbe incompatibile con quello per il quale originariamente erano stati raccolti.
-4I dati personali meritevoli di particolare protezione possono essere elaborati soltanto se:
-a) lo prevede esplicitamente una legge o lo esige, in modo perentorio, l’adempimento di un
-compito legale, oppure
-b) la persona interessata vi ha acconsentito esplicitamente o il suo consenso può essere
-presunto siccome essa beneficia di prestazioni pubbliche.
-Esattezza
+legale. Se i dati sono meritevoli di particolare protezione, la base legale deve essere di rango
+formale.
+2L’elaborazione di dati nel singolo caso può essere giustificata anche dalla necessità per
+l’adempimento di un compito legale o dal consenso della persona interessata.
+3La base legale prevede, in particolare, l’oggetto e lo scopo dell’elaborazione, l’organo
+responsabile, gli organi partecipanti e gli utenti, i destinatari di dati, le modalità e le condizioni, la
+cerchia delle persone interessate, la durata di conservazione dei dati e le misure di sicurezza.
+7
+
+Principi
+8
+1I dati personali possono essere elaborati soltanto in modo lecito.
 Art. 7
-I dati personali devono essere esatti e, nella misura in cui lo scopo dell’elaborazione lo
-richieda, completi.
+2L’elaborazione dei dati deve essere conforme al principio della buona fede.
+3I dati personali e il modo della loro elaborazione devono essere idonei e necessari
+all’adempimento del compito.
+4I dati personali non possono essere utilizzati o trasmessi per uno scopo che, secondo la buona
+fede, sarebbe incompatibile con quello per il quale originariamente erano stati raccolti.
+5I dati personali devono essere esatti e, nella misura in cui lo scopo dell’elaborazione lo richieda,
+completi.
 Responsabilità
-4
+9
 1L’organo che elabora o fa elaborare dati personali per lo svolgimento dei suoi compiti
 Art. 8
 legali è responsabile della protezione dei dati.
@@ -110,7 +123,7 @@ vanno comunicate, su richiesta, alla persona interrogata, purché le stesse non 
 l’adempimento dei compiti legali.
 Trasmissione.
 a) a organi pubblici
-5
+10
 Art. 10
 Dati personali possono essere trasmessi ad altri organi pubblici se:
 a) l’organo responsabile vi è obbligato o autorizzato dalla legge, oppure
@@ -121,26 +134,30 @@ permettono di presumerlo; trattandosi di dati personali meritevoli di particolar
 consenso deve essere esplicito.
 b) a persone private
 1) in generale
-6
+11
 1Dati personali possono essere trasmessi a persone private se:
 Art. 11
-a) l’organo responsabile vi è autorizzato o obbligato dalla legge, oppure
-b) la persona interessata ha reso i suoi dati accessibili a chiunque e non si è formalmente
+5
+
+Nota marginale modificata dalla L 23.9.2015; in vigore dal 1.1.2016 - BU 2015, 514.
+Art. modificato dalla L 23.9.2015; in vigore dal 1.1.2016 - BU 2015, 514.
+7
+Nota marginale modificata dalla L 23.9.2015; in vigore dal 1.1.2016 - BU 2015, 514.
+8
+Art. modificato dalla L 23.9.2015; in vigore dal 1.1.2016 - BU 2015, 514.
+9
+Art. modificato dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
+10
+Art. modificato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
+6
+
+l’organo responsabile vi è autorizzato o obbligato dalla legge, oppure
+la persona interessata ha reso i suoi dati accessibili a chiunque e non si è formalmente
 opposta, ai sensi e nei limiti dell’art. 25a, alla loro trasmissione, oppure
 c) la persona interessata, nel caso specifico, ha dato il suo consenso o le circostanze
 permettono di presumerlo; trattandosi di dati personali meritevoli di particolare protezione, il
 consenso deve essere esplicito.
-
-4
-
-Art. modificato dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
-Art. modificato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
-6
-Art. modificato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
-5
-
 2Nell’ambito dell’informazione ufficiale del pubblico l’organo responsabile può trasmettere dati
-
 personali anche d’ufficio o in virtù della legge del 15 marzo 2011 sull’informazione e la trasparenza
 dello Stato se:
 a) i dati personali da trasmettere sono in rapporto con l’adempimento di compiti pubblici, e
@@ -150,8 +167,11 @@ richiesta, essere trasmessi nella stessa misura e secondo gli stessi criteri uti
 pubblicazione.
 4Il Consiglio di Stato disciplina la trasmissione di dati personali per indirizzari e pubblicazioni simili
 di interesse generale.
+a)
+b)
+
 2) Tramite l’Ufficio controllo abitanti e il Municipio
-7
+12
 1L’Ufficio controllo abitanti trasmette, su richiesta scritta, le indicazioni concernenti il
 Art. 12
 cognome, il nome, il sesso, l’indirizzo, la data di arrivo e di partenza, la professione, il luogo di
@@ -160,10 +180,10 @@ origine e la data di nascita di una singola persona, se l’istante fa valere un
 garantita la loro utilizzazione unicamente per scopi ideali.
 3Il Municipio può trasmettere altri dati su una singola persona, purchè l’istante dimostri un
 interesse particolarmente meritevole di tutela.
-8
+13
 
 3) Tramite servizi cantonali
-9
+14
 Art. 13
 Il servizio che gestisce il registro cantonale della popolazione trasmette agli istanti e alle
 medesime condizioni i dati di cui all’art. 12 cpv. 1; fino alla funzionalità di detto registro, il servizio
@@ -180,20 +200,37 @@ interessata.
 3L’organo responsabile può permettere l’accesso a dati personali mediante una procedura di
 richiamo, qualora ciò sia previsto esplicitamente. Dati personali meritevoli di particolare protezione
 possono essere resi accessibili mediante una procedura di richiamo soltanto se lo prevede
-10
+15
 esplicitamente una legge in senso formale.
 4L’organo responsabile può rendere accessibili a chiunque dati personali mediante servizi di
 informazione e comunicazione automatizzati se una base legale prevede la pubblicazione di questi
 dati oppure se rende accessibili informazioni al pubblico in virtù dell’art. 11 cpv. 2. Se non sussiste
 più l’interesse pubblico a renderli accessibili, questi dati devono essere tolti dal servizio di
-11
+16
 informazione e comunicazione automatizzato.
 d) trasmissione all’estero
-12
+17
 Art. 14a 1I dati personali non possono essere trasmessi all’estero qualora la personalità della
 persona interessata possa subirne grave pregiudizio, dovuto in particolare all’assenza di una
 legislazione che assicuri una protezione adeguata.
+11
+
+Art. modificato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
+Art. modificato dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
+13
+Nota marginale modificata dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
+14
+Art. modificato dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
+15
+Cpv. introdotto dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
+16
+Cpv. introdotto dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
+17
+Art. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+12
+
 2Se manca una legislazione che assicuri una protezione adeguata, dati personali possono essere
+
 trasmessi all’estero soltanto se:
 a) garanzie sufficienti, segnatamente contrattuali, assicurano una protezione adeguata all’estero;
 b) la persona interessata ha dato il suo consenso nel caso specifico;
@@ -201,30 +238,14 @@ c) nel caso specifico la trasmissione è indispensabile per tutelare un interess
 preponderante oppure per accertare, esercitare o far valere un diritto in giustizia;
 d) nel caso specifico la trasmissione è necessaria per proteggere la vita o l’incolumità fisica della
 persona interessata;
-7
-
-Art. modificato dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
-Nota marginale modificata dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
-9
-Art. modificato dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
-10
-Cpv. introdotto dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
-11
-Cpv. introdotto dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426.
-12
-Art. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-8
-
-e)
-
-la persona interessata ha reso i dati accessibili a chiunque e non si è opposta formalmente
+e) la persona interessata ha reso i dati accessibili a chiunque e non si è opposta formalmente
 alla loro elaborazione.
 3L’organo responsabile informa l’Incaricato cantonale della protezione dei dati sulle garanzie ai
 sensi del cpv. 2 lett. a). Il Consiglio di Stato disciplina i particolari.
 4Laddove una protezione adeguata sia assicurata, la trasmissione è lecita se sono adempiute le
 condizioni valide per la trasmissione di dati in Svizzera.
 Elaborazione senza riferimento a persone specifiche
-13
+18
 1L’organo responsabile può elaborare o trasmettere a terzi dati personali senza
 Art. 15
 riferimento a persone specifiche, segnatamente per scopi statistici, pianificatori, scientifici e di
@@ -251,14 +272,14 @@ perdita, il furto, l’elaborazione e la consultazione illecita.
 TITOLO III
 Norme per gli archivi di dati
 Automazione.
-14
+19
 Informazione
 1Ogni progetto di elaborazione automatizzata dei dati personali deve tener conto, sin
 Art. 18
 dall’inizio, delle esigenze della protezione delle persone interessate.
 2Prima della messa in opera di elaborazioni di dati che potenzialmente presentano rischi specifici
 per i diritti e le libertà delle persone, l’organo responsabile ne informa l’Incaricato cantonale della
-15
+20
 protezione dei dati.
 Registro
 1L’organo responsabile tiene un registro dei suoi archivi di dati. Il registro è pubblico.
@@ -268,32 +289,34 @@ dell’elaborazione, la natura e l’origine dei dati personali elaborati come p
 comune l’archivio e i destinatari regolari dei dati personali.
 3Non vanno iscritti nel registro gli archivi di dati che non servono a giudicare le persone interessate
 e che:
-a) sono utilizzati solo a breve termine;
-b) sono pubblicati conformemente alla legge;
-c) sono solo copie o strumenti di lavoro.
-Registro centrale
-16
-1L’incaricato cantonale della protezione dei dati gestisce il registro centrale degli archivi
-Art. 20
-di dati.
-13
+18
 
 Art. modificato dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
 Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-15
+20
 Cpv. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-16
-Art. modificato dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
-14
+19
 
+a)
+b)
+c)
+
+sono utilizzati solo a breve termine;
+sono pubblicati conformemente alla legge;
+sono solo copie o strumenti di lavoro.
+
+Registro centrale
+21
+1L’incaricato cantonale della protezione dei dati gestisce il registro centrale degli archivi
+Art. 20
+di dati.
 2Il Consiglio di Stato regola, in particolare, il contenuto e la pubblicazione di questo registro.
 3È riservata la facoltà ai Comuni di istituire un proprio registro centrale, qualora, conformemente
-
 all’art. 31b nominano una propria autorità di vigilanza.
 Conservazione, archiviazione e
-17
+22
 distruzione
-18
+23
 1I dati personali sono conservati fintanto che siano date specifiche e obiettive esigenze
 Art. 21
 di utilizzazione e che, pertanto, siano necessari per gli scopi per i quali sono stati lecitamente
@@ -338,25 +361,25 @@ a) la stessa comporta un eccessivo onere amministrativo e l’istante non ne int
 spese;
 b) i dati personali sono definitivamente archiviati;
 c) i dati personali sono elaborati senza riferimento a persone specifiche.
+21
+
+Art. modificato dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
+Nota marginale modificata dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
+23
+Art. modificato dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
+22
+
 Rettifica
 1Chiunque dimostri un interesse meritevole di tutela può esigere dall’organo
 Art. 25
 responsabile che dati personali inesatti siano rettificati.
 2Se l’organo responsabile contesta l’inesattezza, gli incombe di produrre la prova dell’esattezza dei
 dati personali, se ciò non può senz’altro essere preteso dall’istante.
-
-17
-18
-
-Nota marginale modificata dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
-Art. modificato dalla L 15.3.2011; in vigore dal 1.6.2012 - BU 2012, 128.
-
 3Qualora non fosse possibile provare né l’esattezza né l’inesattezza di dati personali, in particolare
-
 se si tratta di dati che implicano una valutazione del comportamento umano, la persona interessata
 può richiedere che la propria versione sia anch’essa annotata.
 Diritto di blocco
-19
+24
 Art. 25a 1La persona interessata può far bloccare in ogni momento la trasmissione dei suoi dati;
 l’organo responsabile può esigere che la domanda venga formulata per iscritto.
 2Nonostante il blocco, la trasmissione è permessa se:
@@ -382,54 +405,55 @@ informa i terzi che hanno fornito o ricevuto i dati, ritenuto che la persona int
 interesse meritevole di tutela oppure una norma legale lo esiga.
 Procedura:
 norme applicabili
-20
+25
 Art. 28
 In difetto di norme particolari della presente legge, alla procedura sono applicabili i
 disposti della legge sulla procedura amministrativa del 24 settembre 2013.
 Art. 29
 
-21
+26
 
 …
 
 TITOLO V
-22
+27
 Vigilanza, rimedi giuridici e sanzioni
 Incaricato cantonale della protezione dei dati
-23
+28
 a) Funzione e organizzazione
-24
+29
 1Il Consiglio di Stato nomina un Incaricato cantonale della protezione dei dati quale
 Art. 30
 autorità di vigilanza e controllo. Egli è sottoposto all’alta vigilanza del Gran Consiglio, che conferma
 la nomina, ed è attribuito amministrativamente alla Cancelleria dello Stato.
+
+24
+
+Art. modificato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426; precedente modifica: BU
+2000, 383.
+25
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+26
+Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+27
+Sottotitolo modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+28
+Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente
+modifica: BU 2000, 383.
+29
+Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modfica: BU
+2000, 383.
+
 2L’Incaricato adempie la missione in modo autonomo e indipendente. Gli sono attribuite risorse
+
 adeguate.
 3All’Incaricato sottostanno le elaborazioni di dati personali alle quali è applicabile la presente legge,
 come pure le elaborazioni di uffici e Istituti cantonali cui siano demandati compiti di diritto pubblico
 federale.
+30
+
 b) Compiti generali
-19
-
-25
-
-Art. modificato dalla L 15.3.2011; in vigore dal 1.1.2013 - BU 2012, 426; precedente modifica: BU
-2000, 383.
-20
-Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-21
-Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-22
-Sottotitolo modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-23
-Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente
-modifica: BU 2000, 383.
-24
-Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modfica: BU
-2000, 383.
-
-26
-
+31
 Art. 30a L’Incaricato cantonale della protezione dei dati segnatamente:
 a) sorveglia l’applicazione delle norme sulla protezione dei dati da parte dei soggetti ai sensi
 dell’articolo 2 capoverso 2;
@@ -453,9 +477,9 @@ collabora, nella misura necessaria allo svolgimento dei propri compiti, con le a
 controllo dei Cantoni, della Confederazione e degli altri Paesi, in particolare scambiando con
 loro ogni informazione utile.
 c) Competenze
-27
+32
 e modo d’intervento
-28 1
+33 1
 Art. 30b
 L’Incaricato cantonale della protezione dei dati quale autorità di vigilanza e di controllo
 interviene di propria iniziativa o su segnalazione di terzi.
@@ -478,35 +502,33 @@ comunicata con atto formale alla persona interessata e all’Incaricato.
 7L’Incaricato è legittimato a ricorrere contro la decisione di cui al capoverso 6 e contro la decisione
 dell’autorità di ricorso.
 Commissione cantonale per la protezione dei dati
-29
+34
 a) Funzione e composizione
 30
-1
+
+Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
+2000, 383.
+32
+Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+33
+Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
+2000, 383.
+34
+Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+31
+
+35
+
+1Il Consiglio di Stato nomina ogni quattro anni una Commissione cantonale per la
 Art. 31
-Il Consiglio di Stato nomina ogni quattro anni una Commissione cantonale per la
 protezione dei dati. Il Gran Consiglio ne conferma la nomina.
 2La Commissione è indipendente. Essa è composta da cinque membri, compreso un magistrato o
 un ex magistrato dell’ordine giudiziario che ne assume la presidenza.
 3La Commissione giudica nei casi previsti dalla legge.
-25
-
-Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
-2000, 383.
-27
-Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-28
-Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
-2000, 383.
-29
-Nota marginale modificata dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-30
-Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
-2000, 383.
-26
 
 b) Competenze e procedura
-31
+36
 Art. 31a 1Ogni persona dei cui dati si tratta può far valere i diritti istituiti dalla presente legge
 chiedendo il giudizio della Commissione cantonale per la protezione dei dati.
 2La richiesta di giudizio è fatta di regola come ricorso contro una decisione dell’organo che elabora
@@ -520,19 +542,19 @@ l’Incaricato cantonale della protezione dei dati.
 Sono legittimati a ricorrere la persona dei cui dati si tratta, l’organo che elabora i dati e l’Incaricato
 cantonale della protezione dei dati.
 Autorità di vigilanza comunali
-32
+37
 Art. 31b I comuni possono nominare una propria autorità di vigilanza, secondo le modalità
 previste dal regolamento di applicazione.
-33
+38
 
 Sanzioni
 Art. 32
 Chiunque elabori dati personali su mandato e, intenzionalmente, non si attenga alle
 condizioni stipulate, è punito a querela di parte con la multa sino a fr. 10’000.--.
-34
+39
 
 Segreto d’ufficio
-35
+40
 1L’organo che elabora i dati, le autorità di vigilanza e di ricorso, e i loro membri e
 Art. 33
 funzionari, sono sottoposti all’obbligo di mantenere il segreto, riservati i casi in cui la trasmissione
@@ -553,53 +575,52 @@ TITOLO VII
 Art. 35
 Art. 36
 
+35
+
+41
+
+42
+
+…
+43
+…
+
+Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedente modifica: BU
+2000, 383.
 36
-
+Art. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 37
-
-…
+Art. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
 38
-…
+Nota marginale modificata dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
+39
+Nota marginale modificata dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
+40
+Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+41
+Titolo abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+42
+Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
+
 TITOLO VIII
 Norme finali
-
 Disposizioni esecutive
 1Il Consiglio di Stato emana le disposizioni necessarie all’esecuzione di questa legge.
 Art. 37
 2Esso regolamenta in particolare:
-31
-
-Art. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-Art. introdotto dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-33
-Nota marginale modificata dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
-34
-Nota marginale modificata dalla L 13.12.1999; in vigore dal 1.1.2001 - BU 2000, 383.
-35
-Art. modificato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-36
-Titolo abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-37
-Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549.
-38
-Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedenti modifiche: BU
-2000, 383; BU 2002, 130.
-32
-
-a)
-b)
-
-i principi della sicurezza dei dati;
-l’organizzazione e la gestione della autorità cantonale di vigilanza.
-
+a) i principi della sicurezza dei dati;
+b) l’organizzazione e la gestione della autorità cantonale di vigilanza.
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 38
 pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.39
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.44
 
 Pubblicata nel BU 1990, 209.
 
-39
+43
 
+Art. abrogato dalla L 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 549; precedenti modifiche: BU
+2000, 383; BU 2002, 130.
+44
 Entrata in vigore: 10 luglio 1990 - BU 1990, 209.
