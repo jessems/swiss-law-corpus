@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/125"
 title: "Ordonnance du 2 février 2000 sur les installations de transport par conduites (OITC)"
 short: "OITC"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20130401-fr-pdf-a.pdf"
+version: "2016-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/125/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-125-20160101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de transport par conduites
 746.11
 
 (OITC)
-du 2 février 2000 (Etat le 1er avril 2013)
+du 2 février 2000 (Etat le 1er janvier 2016)
 
 Le Conseil fédéral suisse,
 vu l’art. 52, al. 2, de la loi fédérale du 4 octobre 1963 sur les installations
@@ -137,21 +137,19 @@ taires.
 4 A la demande des autorités qui délivrent l’autorisation, le requérant doit présenter
 
 les sources des documents fournis.
-
-2
-
-746.11
-
-Ordonnance
-
 Art. 6
 
 Rapport technique
 
 Le rapport technique comprend notamment:
 a.
+2
 
 des informations sur l’entreprise;
+
+Installations de transport par conduite. O
+
+746.11
 
 b.
 
@@ -196,6 +194,10 @@ b.4 un rapport succinct selon l’art. 5, al. 3, de l’ordonnance du 27 févrie
 sur les accidents majeurs (OPAM)5;
 c.6 une étude de risque selon l’annexe 4.4 de l’OPAM si l’évaluation des dommages effectuée en vertu de l’art. 6 de cette même ordonnance impose une
 telle étude;
+d.7 un rapport hydrogéologique sur les secteurs comportant des eaux souterraines utilisables, sur les captages et les installations d’alimentation artificielle, sur les périmètres de protection des eaux souterraines, sur la nature
+des sols et sur les conditions de terrain représentant un danger pour la conduite (comme les glissements ou les affaissements, les chutes de pierres, les
+avalanches ou l’érosion);
+e.
 
 2
 
@@ -204,26 +206,22 @@ telle étude;
 5
 6
 7
-
-d.
-
-un rapport hydro-géologique sur les secteurs comportant des eaux souterraines utilisables, sur les captages de sources et d’eaux souterraines, sur les
-zones de protection des eaux souterraines, sur la nature des sols et sur les
-conditions de terrain (telles que glissements ou affaissements, chutes de pierres, avalanches ou érosion) représentant un danger pour la conduite;
-
-e.
+8
 
 des cartes de la protection des sols selon les directives en la matière publiées
-par l’office le 1er janvier 19977.
-[RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avril 2007
+par l’office le 1er janvier 19978.
+
+[RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avr. 2007
 concernant les prescriptions de sécurité pour les installations de transports par conduites
 (RS 746.12).
 RS 814.011
-Nouvelle teneur selon le ch. III de l’O du 13 fév. 2013, en vigueur depuis le
-1er avril 2013 (RO 2013 749).
+Nouvelle teneur selon le ch. III de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
+(RO 2013 749).
 RS 814.012
-Nouvelle teneur selon le ch. III de l’O du 13 fév. 2013, en vigueur depuis le
-1er avril 2013 (RO 2013 749).
+Nouvelle teneur selon le ch. III de l’O du 13 fév. 2013, en vigueur depuis le 1er avr. 2013
+(RO 2013 749).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 4 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4791).
 A retirer auprès de l’Office fédéral de l’énergie, Monbijoustrasse 74, 3003 Berne
 
 3
@@ -260,7 +258,7 @@ des plans des installations annexes, y compris des bâtiments et des ouvrages
 de génie civil, avec des plans des façades et de l’aménagement des alentours
 indiquant les zones de protection selon les art. 15 et 19 de l’ordonnance du
 20 avril 1983 concernant les prescriptions de sécurité pour les installations
-de transport par conduites8;
+de transport par conduites9;
 
 f.
 
@@ -282,45 +280,49 @@ d’ensemble.
 3 Les limites cantonales et communales, les voies de communication, les cours d’eau
 
 et les limites des zones forestières doivent être indiqués.
-4 Doivent également figurer dans les plans d’ensemble les captages de sources et
+4 Doivent également figurer dans les plans d’ensemble les captages et les installa-
 
-d’eaux souterraines, les zones à bâtir, les zones agricoles et les zones protégées, les
-monuments et sites placés sous la protection publique, ainsi que les projets de construction de nature à exercer des effets sur l’organisation du territoire, comme les
-projets de chemins de fer ou de routes.
+tions d’alimentation artificielle, les zones à bâtir, les zones agricoles et les zones
+protégées, les monuments et sites placés sous la protection publique, ainsi que les
+projets de construction de nature à exercer des effets sur l’organisation du territoire,
+comme les projets de chemins de fer ou de routes.10
 Art. 10
 
 Contenu des plans de situation
 
 Les plans de situation comprennent:
+a.
 
-8
+9
+
+10
 
 4
-
-a.
 
 la position et la couverture à l’échelle exacte de la conduite et des installations annexes, bâtiments, talus, etc. y compris, par rapport aux autres objets
 jusqu’à une distance de 100 m de part et d’autre de la conduite; les objets
 plus éloignés qui sont d’importance pour l’approbation des plans sont signalés;
+
+[RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avr. 2007
+concernant les prescriptions de sécurité pour les installations de transports par conduites
+(RS 746.12).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 4 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4791).
+
+Installations de transport par conduite. O
+
+746.11
 
 b.
 
 les limites et les numéros des parcelles, leur appartenance à la commune ou
 au canton, le nom et l’adresse de leur propriétaire;
 
-[RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avril 2007
-concernant les prescriptions de sécurité pour les installations de transports par conduites
-(RS 746.12).
-
-746.11
-
-Ordonnance
-
 c.
 
 les zones de protection et l’indication des distances de sécurité selon les
 art. 10 à 19 de l’ordonnance du 20 avril 1983 concernant les prescriptions de
-sécurité pour les installations de transport par conduites9;
+sécurité pour les installations de transport par conduites11;
 
 d.
 
@@ -344,10 +346,7 @@ h.
 
 les bandes de terrain nécessaires à la construction, les limites de défrichement;
 
-i.
-
-les captages d’eau et les zones de protection;
-
+i.12 les captages et installations d’alimentation artificielle et les zones de protection;
 j.
 
 les secteurs comportant des eaux souterraines utilisables, les zones de protection des eaux souterraines;
@@ -369,7 +368,9 @@ Documents techniques relatifs à la conduite
 
 Les documents suivants doivent être remis à l’inspection:
 
-9
+11
+
+12
 
 a.
 
@@ -398,9 +399,11 @@ f.
 profils en long et calculs d’hydraulique, pour les conduites destinées aux
 produits liquides.
 
-[RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avril 2007
+[RO 1983 579, 1996 2422. RO 2007 1823 art. 62]. Voir actuellement l’O du 4 avr. 2007
 concernant les prescriptions de sécurité pour les installations de transports par conduites
 (RS 746.12).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 4 nov. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 4791).
 
 5
 
@@ -487,11 +490,11 @@ qu’aux opposants, à moins que leur opposition ait fait l’objet d’une déc
 
 6
 
-746.11
-
-Ordonnance
+Installations de transport par conduite. O
 
 Art. 16
+
+746.11
 
 Délais de traitement
 
@@ -509,7 +512,7 @@ Section 3
 
 Construction
 
-Art. 1710
+Art. 1713
 
 Plans de construction
 
@@ -554,7 +557,7 @@ Demande de permis d’exploitation
 d’exploitation existant.
 2 La demande doit être accompagnée:
 
-10
+13
 
 Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 21 mai 2008, en vigueur depuis le
 1er juil. 2008 (RO 2008 2745).
@@ -660,9 +663,9 @@ les rapports entre l’entreprise et les tiers pour lesquels l’installation es
 exploitée ou qui exploitent l’installation ou une partie de celle-ci pour
 l’entreprise.
 
-746.11
+Installations de transport par conduite. O
 
-Ordonnance
+746.11
 
 2 En ce qui concerne l’exploitation de l’installation, le règlement d’exploitation doit
 
@@ -851,9 +854,9 @@ sens de l’art. 28 de la loi doivent demander l’autorisation de l’office su
 tôt avant le début des travaux.
 10
 
-746.11
+Installations de transport par conduite. O
 
-Ordonnance
+746.11
 
 2 Sont réputés projets de construction au sens de l’art. 28 de la loi:
 
@@ -917,7 +920,7 @@ Section 7
 
 …
 
-Art. 29 à 3311
+Art. 29 à 3314
 
 Section 8
 
@@ -970,7 +973,7 @@ Dispositions pénales
 Art. 36
 Est punissable au sens de l’art. 45 de la loi:
 
-11
+14
 
 12
 
@@ -986,9 +989,9 @@ fournit des informations inexactes ou incomplètes;
 Abrogée par le ch. 4 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
 avec effet au 1er janv. 2007 (RO 2006 4889).
 
-746.11
+Installations de transport par conduite. O
 
-Ordonnance
+746.11
 
 c.
 
@@ -1008,7 +1011,7 @@ Art. 37
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 11 septembre 1968 sur les installations de transport par conduites12
+L’ordonnance du 11 septembre 1968 sur les installations de transport par conduites15
 est abrogée.
 Art. 38
 
@@ -1030,7 +1033,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2000.
 
-12
+15
 
 [RO 1968 1162 1404, 1970 969, 1976 789, 1983 600, 1986 1436, 1991 748 art. 24 ch. 2,
 1993 879 annexe 3 ch. 15 2609, 1996 2418]
