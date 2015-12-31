@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "421.15"
 title: "Verordnung über die Kantonsbibliothek"
 lang: "de"
-version: "2009-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/421.15/versions/394/show_as_json"
+version: "2016-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/421.15/versions/997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2126"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Kantonsbibliothek
 
-vom 07.04.2009 (Stand 01.06.2009)
+vom 07.04.2009 (Stand 01.01.2016)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -57,7 +57,7 @@ verordnet:
 
 <sup>4</sup> Die Benützerinnen und Benützer haften gegenüber dem Gemeinwesen für Schäden, die sie bei der Benützung der Bestände verursachen.
 
-<sup>5</sup> Das Departement Inneres und Kultur erlässt ein Benützungs- sowie ein Gebührenreglement.
+<sup>5</sup> Das Departement Bildung und Kultur erlässt ein Benützungs- sowie ein Gebührenreglement. \*
 
 ###### Art. 5 Aufhebung bisherigen Rechts
 
@@ -74,12 +74,14 @@ Lf. Nr. / Abl. 1108
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 07.04.2009 | 01.06.2009 | Erlass | Erstfassung | 1108 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 5 | geändert | 1287 / 2015, S. 588 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 07.04.2009 | 01.06.2009 | Erstfassung | 1108 |
+| Art. 4 Abs. 5 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
 [^1]: bGS 420.1
 [^2]: bGS 421.14
